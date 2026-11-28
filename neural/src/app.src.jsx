@@ -248,13 +248,25 @@ const NG_CAM_LIFT_SOFT = 6;     // the soft clamp's knee, px
 //   BOARD the reader section fades in and rides up the node's remaining rise on that same progress,
 //         so node and board share one velocity; the heading glides into the band with them.
 //   A restart first breathes out to the overview (NG_CAM_OPEN_OUT) while the old board fades and sinks.
-const NG_CAM_OPEN_PICK = 3.2;      // the intro hands over to the first roll at 3.2s (updateCamera)
-const NG_CAM_OPEN_LAND = 6.0;      // the camera lands this long after the pick (the old arrival settled at 5.9-6.2)
-const NG_CAM_OPEN_RISE = 2.0;      // the rise and the board's entrance, from the reveal
+//   NAME  the state's name is ONE text (OPEN1, owner 28 Nov: "the letters shouldnt fade out and fade in, rather they
+//         should be the same component ... becoming left aligned (which initially it was centered)"): the map's own
+//         label, drawn first where the heading's name stands (centred under the kicker, at the heading's size) and
+//         carried to its place beside the orbs on the rise's progress (`_arriveName`, draw()); see NG_ARRIVE_FADE.
+// THE CLOCK, x0.4 (OPEN1, owner 28 Nov: "the initial auto zoom in ... should be faster, 1/3 to 1/2 the time"): every
+// constant below and the three NG_ARRIVE_* together, each rounded to 0.1 s (was 3.2 / 6.0 / 2.0 / 0.8 / 1.4 and
+// 2.0 / 2.4 / 1.8): first frame to rest 3.7 s (was 9.4). The law's shape is the one he picked at v1.237.0; only its time.
+const NG_CAM_OPEN_PICK = 1.3;      // the intro hands over to the first roll (updateCamera; a URL arrival keeps NG_INTRO_HANDOVER)
+const NG_CAM_OPEN_LAND = 2.4;      // the camera lands this long after the pick
+const NG_CAM_OPEN_RISE = 0.8;      // the rise and the board's entrance, from the reveal
 const NG_CAM_OPEN_EASE = [0.4, 0, 0.2, 1]; // the rise; its velocity peaks at 30% of NG_CAM_OPEN_RISE
 const NG_CAM_OPEN_V0 = 0.15;       // the first opening's zoom speed at frame 0, of the mean: under the fade-in
-const NG_CAM_OPEN_ANCHOR = 0.8;    // s: the named node's inherited drift eases to rest (and the landing width takes over)
-const NG_CAM_OPEN_OUT = 1.4;       // s: a restart's breath out to the overview, rest to rest (sine)
+const NG_CAM_OPEN_ANCHOR = 0.3;    // s: the named node's inherited drift eases to rest (and the landing width takes over)
+// s: a restart's breath out to the overview, rest to rest (sine). NOT ALWAYS ITS TIME: a long one is held to the zoom speed
+// NG_CAM_OPEN_OUT_SPEED, which keeps every frame inside camera-continuity's zoom bound (1.07 a frame); from a landing it
+// needs ~1.2 s, more than the kicker, so a restart's board waits for it (`_openRestartPath`, `op.kick`)
+const NG_CAM_OPEN_OUT = 0.6;
+const NG_CAM_OPEN_OUT_SPEED = 3.2; // ln-width/s at the breath out's peak (sine: pi/2 x travel / duration)
+const NG_INTRO_HANDOVER = 3.2;     // s: the intro hands a URL arrival (and a boot with no opening) its board, as before OPEN1
 const NG_CAM_OPEN_GOAL_W = 14;     // rad/s: the landing framing is followed through a spring, as a flight's goal is
 // THE BOARD'S STYLES live in ONE rule set keyed to the app wrap's state (`_openingBoard`), never on a row
 // (PR #320's review, B1/B2). The deferred reader adopts the Moves, Videos and card rows by MOVING them (and
@@ -286,7 +298,12 @@ const NG_CAM_OPEN_CSS = "@property --ng-open-o{syntax:'<number>';inherits:false;
   // the index was not faded at all, and either still takes the wheel, which pauses the game as reading (v1.280.3, STAR1: a
   // round's end board held so under its verdict); hidden, the map takes it
   + "[data-ng-open=faint] :is(.ng-reader,.ng-reader-toc){visibility:hidden}"
-  + "[data-ng-open=release] :is(.ng-reader," + NG_CAM_OPEN_ROWS + "){transition:opacity .2s ease,translate .2s ease}";
+  + "[data-ng-open=release] :is(.ng-reader," + NG_CAM_OPEN_ROWS + "){transition:opacity .2s ease,translate .2s ease}"
+  // THE CENTRE BLOCK NAMES NOTHING DURING AN ARRIVAL (OPEN1, `data-ng-name` on the block, set by startRoll, released by
+  // showCenter): its name and role lines keep their text and their layout, the places the map's label sets out from, and
+  // paint nothing; the role line stands on the side of the name it lands on (above, for the upper seat)
+  + "[data-ng-name] :is(.ng-evc-name,.ng-evc-sub){visibility:hidden}"
+  + "[data-ng-name=above] .ng-evc-name{order:1}[data-ng-name=above] .ng-evc-sub{margin:0 0 8px!important}";
 // Below this the board's rows and shelf are HIDDEN, not merely transparent: an opacity-0 row still takes a
 // tap and focus (CLAUDE.md 6.1; review m3 measured a tap on the first card at effective opacity 0.066). The
 // rise passes it in its first ~0.24s, and a restart's breath out in its last ~0.3s.
@@ -551,13 +568,19 @@ class Component extends DCLogic {
   // label, which is at full strength exactly when the flight settles. Total 6.2s, owner-tuned
   // on the "Between Rolls" motion prototype (2.0 / 2.4 / 1.8). The verdict holds in endRound
   // grew round(x1.5) in the same ruling, with a "New roll in 3s…" countdown on their tail.
-  NG_ARRIVE_KICKER = 2.0;   // "Restarting the roll", alone, camera wide
-  NG_ARRIVE_NAME = 2.4;     // the state fades in; the flight to the landing framing begins
-  NG_ARRIVE_HANDOFF = 1.8;  // centre block out, canvas label in — a cross-fade, not a cut
+  // x0.4 with the camera's clock (OPEN1, NG_CAM_OPEN_*): was 2.0 / 2.4 / 1.8. The hand-off is no longer a cross-fade of two
+  // names: the name is the map's label throughout (NG_ARRIVE_FADE); what the centre still fades is the kicker alone.
+  NG_ARRIVE_KICKER = 0.8;   // the kicker and the state, the camera diving; the reveal mounts the board after it
+  NG_ARRIVE_NAME = 1.0;     // from the reveal: the board rises, the name travels to its label, the kicker fades
+  NG_ARRIVE_HANDOFF = 0.7;  // the centre block's last fade, then the arrival ends (`_endArrival`)
+  // THE NAME FADES IN ONCE, when the state is named (the pick), over the centre block's own stock fade (xdc-template.html,
+  // `transition:opacity .55s`), so the kicker and the name arrive together. Then it never fades again (OPEN1).
+  NG_ARRIVE_FADE = 0.55;
+  NG_ARRIVE_STAR_IN = 0.3;  // s: the label's seat star, a control, fades in only once the name rests (it takes no tap in flight)
   /** Every arrival stamp dies here — the complete lifter set is this call (§6.5): the normal
    *  path (enterLand), and both user takeovers (rollFromPosition, stageRollAt). `_arriveWide`
    *  also carries its own deadline in updateCamera, so a missed lifter costs 2s, not forever. */
-  _endArrival() { this._arriveWide = false; this._arriveGlideUntil = null; this._arriveLabelT = null; this._retireCamOpen(); }
+  _endArrival() { this._arriveWide = false; this._arriveGlideUntil = null; this._arriveLabelT = null; this._arriveName = null; this._retireCamOpen(); }
   /** The resting light on the state you are STANDING IN — present always, hugging the orb.
    *  Not the retired halo: a third of its alpha and a quarter of its reach. See v1.114.1. */
   REST_GLOW = 0.42;
@@ -16240,15 +16263,15 @@ class Component extends DCLogic {
   showCenter(kicker, text, sub, tone, small) {
     const col = this.toneColor(tone);
     const k = this.evcKickerRef.current, t = this.evcTextRef.current, s = this.evcSubRef.current, box = this.evCenterRef.current;
-    // EVERY WRITE RELEASES THE ARRIVAL'S STYLING (§6.5 — the stamp rule). `_centerReveal` fades
-    // the text/sub in with inline opacity, and `_centerHandoff` stretches the box's fade to the
-    // hand-off length; if a verdict or capstone writes next while either is mid-flight, it must
-    // get the stock instant text and .55s box fade back, not the arrival's leftovers.
+    // EVERY WRITE RELEASES THE ARRIVAL'S STYLING (§6.5 — the stamp rule). The arrival hides the name and role lines
+    // (`data-ng-name`, OPEN1), fades the kicker with the rise (`_frameArrivalHeading`) and `_centerHandoff` stretches the
+    // box's fade to the hand-off length; if a verdict or capstone writes next while any is mid-flight, it must get the
+    // stock text and .55s box fade back, not the arrival's leftovers.
     // ...and its LAYER (v1.280.3, STAR1-R1): over everything ambient (z 7 in the wrap) only while the round's end is up, whose
     // notice must never be under anything (the board is away then, or the verdict docked clear of it: `_endBoard`); every other
     // write (an opening's heading) keeps its old place UNDER the board, as before: at z 7 an ordinary opening's heading crossed
     // the article's own text at 390 ("Flattened Half Guard" over "Also known as"), where the article used to cover it
-    if (box) { box.style.transitionDuration = ""; box.style.top = "0px"; box.style.bottom = "0px"; box.firstElementChild.style.transform = ""; box.style.zIndex = this.endZoom ? "7" : ""; }
+    if (box) { box.style.transitionDuration = ""; box.style.top = "0px"; box.style.bottom = "0px"; box.firstElementChild.style.transform = ""; box.style.zIndex = this.endZoom ? "7" : ""; delete box.dataset.ngName; }
     for (const el of [t, s]) if (el) { el.style.transition = ""; el.style.opacity = ""; }
     if (k) { k.textContent = kicker; k.style.color = col; }
     if (t) { t.textContent = text; t.style.color = tone === "good" ? "#cfe6ff" : tone === "bad" ? "#ffd6d6" : "#eef1f6"; t.style.fontSize = small ? "clamp(26px,3.2vw,38px)" : "clamp(40px,6vw,68px)"; }
@@ -16272,10 +16295,13 @@ class Component extends DCLogic {
       if (box) { box.style.top = box.style.bottom = "0px"; box.firstElementChild.style.transform = ""; }
     } else { this._openBoardEnd(true); this._frameArrivalHeading(); }
   }
-  /** Beat 2 of the staged arrival: the name and the role fade into the already-showing centre
-   *  block. Inline opacity + transition, both reset by the next showCenter (see above). */
-  _frameArrivalHeading(rise) {
+  /** The centre block's place: on a directed arrival's rise (`rise`), from the screen's centre into the band; otherwise in
+   *  the band (an undirected arrival, a round's end held by a pause). Inline styles, all reset by the next showCenter. */
+  _frameArrivalHeading(rise, fade) {
     const box = this.evCenterRef.current; if (!box) return;
+    // ...and (`fade`, a directed arrival's own rise) the kicker leaves with it: the name it stood over is on its way to its
+    // label (OPEN1), and the block shows nothing else. On the camera's clock, so no transition runs under it.
+    if (fade && rise > 0) { box.style.transitionDuration = "0s"; box.style.opacity = String(Math.max(0, 1 - rise)); }
     const band = this._viewRect();
     if (rise != null && rise < 1) {
       // A DIRECTED ARRIVAL: the heading rides the rise from the screen's centre into the band on the
@@ -16294,18 +16320,19 @@ class Component extends DCLogic {
     const block = box.firstElementChild;
     block.style.transform = "scale(" + Math.min(1, Math.max(1, band.height - 8) / Math.max(1, block.offsetHeight)) + ")";
   }
-  _centerReveal(text, sub) {
-    for (const [el, val] of [[this.evcTextRef.current, text], [this.evcSubRef.current, sub]]) {
-      if (!el) continue;
-      el.textContent = val;
-      el.style.transition = "opacity .6s ease";
-      el.style.opacity = "0";
-      requestAnimationFrame(() => requestAnimationFrame(() => { el.style.opacity = "1"; }));
-    }
-    this._frameArrivalHeading();
+  /** Where the arrival's name and role set out from (OPEN1, `drawTravel`): the centre block's own places for them, which
+   *  it keeps as layout and paints nothing in (`data-ng-name`). Read as offsets, which the block's ride (a transform) does
+   *  not move, against the canvas; once per arrival and per resize. */
+  _arriveStartPose() {
+    const box = this.evCenterRef.current, t = this.evcTextRef.current, s = this.evcSubRef.current, cv = this.canvas;
+    if (!box || !t || !s || !cv) return null;
+    const br = box.getBoundingClientRect(), cr = cv.getBoundingClientRect(), ox = br.left - cr.left, oy = br.top - cr.top;
+    const at = (el) => ({ cx: ox + el.offsetLeft + el.offsetWidth / 2, top: oy + el.offsetTop, h: el.offsetHeight });
+    const c = (getComputedStyle(s).color.match(/[\d.]+/g) || [170, 180, 202]).map(Number);
+    return { px: parseFloat(getComputedStyle(t).fontSize) || 26, name: at(t), sub: at(s), subCol: { r: c[0], g: c[1], b: c[2] } };
   }
-  /** Beat 3: the centre block fades out over the whole hand-off while the canvas label ramps in
-   *  (draw() reads `_arriveLabelT`) — the state is never named twice at full strength. */
+  /** Beat 3: the centre block fades out over the hand-off. Since OPEN1 it holds the kicker alone (the name is the map's
+   *  label from the pick on), and a directed arrival has already faded that with its rise; this is the undirected path's fade. */
   _centerHandoff() {
     const box = this.evCenterRef.current; if (!box) return;
     box.style.transitionDuration = this.NG_ARRIVE_HANDOFF + "s";
@@ -21524,6 +21551,20 @@ class Component extends DCLogic {
       opening && !opening.cancelled ? this.posFamily(this.nodes[this.currentPos].t) : "",
       opening && !opening.cancelled ? this.roleLabel() : "", "muted", true);
     if (opening?.cancelled) this.hideCenter();
+    // THE NAME IS THE MAP'S LABEL, NEVER A SECOND COPY HERE (OPEN1). The block keeps its name and role lines as text
+    // (a reader of the DOM still finds them) and as layout, the places the label starts from, but they paint nothing
+    // (`data-ng-name`, NG_CAM_OPEN_CSS): the kicker is all the centre shows. A directed arrival in motion then carries
+    // the label from those places to its own on the rise (`_arriveName`); under reduced motion, or with no directed
+    // arrival (a first roll under a camera lease), the label simply stands beside its node. `showCenter` releases it.
+    this._arriveName = null;
+    const cbox = this.evCenterRef.current, seatN = this.nodes[this.currentPos];
+    if (cbox && !opening?.cancelled) {
+      this._openCss();
+      // the role line stands on the side of the name it will stand on beside the orbs: above for the upper seat
+      const above = !(seatN.pi >= 0 && (seatN.z || 0) < 0);
+      cbox.dataset.ngName = above ? "above" : "below";
+      if (opening && !this._reducedMotion()) this._arriveName = { op: opening, above, start: null, restT: null };
+    }
     // nobody took the board over: release it (a reduced-motion restart has no breath out to take a round's end board over)
     if (this._openHandOff && (!opening?.restart || this._reducedMotion())) this._openBoardEnd(true);
     this._openHandOff = false;
@@ -21531,16 +21572,20 @@ class Component extends DCLogic {
     this.camFocus = this.pairMid(this.nodes[this.currentPos]);
     this.prevPosVal = this.myVal(this.nodes[this.currentPos]);
     this._played = false;
+    // WHEN THE BOARD MOUNTS (`kick`): the kicker's time after the pick, or a restart's longer breath out (`_openRestartPath`,
+    // decided here from the camera at its pick, now that the new node is drawn)
+    if (opening?.restart && !opening.cancelled && !this._reducedMotion()) this._openRestartPath(opening);
+    const kick = opening?.kick ?? this.NG_ARRIVE_KICKER;
+    if (opening) opening.kick = kick;
     this._arriveWide = true;   // camera beat 1 — updateCamera also holds this to a hard deadline
-    this._arriveWideUntil = this.now + this.NG_ARRIVE_KICKER + 0.5;
-    this._arriveGlideUntil = this.now + this.NG_ARRIVE_KICKER + this.NG_ARRIVE_NAME + this.NG_ARRIVE_HANDOFF;
-    this._arriveLabelT = this.now + this.NG_ARRIVE_KICKER + this.NG_ARRIVE_NAME; // hand-off start
-    const reveal = this.after(this.NG_ARRIVE_KICKER, () => {
+    this._arriveWideUntil = this.now + kick + 0.5;
+    this._arriveGlideUntil = this.now + kick + this.NG_ARRIVE_NAME + this.NG_ARRIVE_HANDOFF;
+    // the label's one fade in: at the pick, when a directed arrival names the state; else at the reveal, with its node's focus
+    this._arriveLabelT = this.now + (opening && !opening.cancelled ? 0 : kick);
+    const reveal = this.after(kick, () => {
       this._arriveWide = false;
       // Reveal identity, URL, highlight and measured content in the same frame.
       this.enterLand(true, true);
-      // a directed arrival named the state at the pick, and its heading glides on the rise (updateCamera)
-      if (!opening) this._centerReveal(this.posFamily(this.nodes[this.currentPos].t), this.roleLabel());
       // THE ROWS MOUNT ON THIS WALL-CLOCK TIMER, which can fire a frame or more before the rAF clock reaches the
       // reveal (re-review F4: 2 of 16 first openings painted Moves and Videos at full opacity for 52 and 82ms). The
       // board is styled here, at the mount, and holds faint until the clock's rise begins.
@@ -21549,8 +21594,8 @@ class Component extends DCLogic {
     if (opening) opening.reveal = reveal;   // the mount's own timer: a spec fires it early (opening-camera, MOUNT)
     // UNCONDITIONAL, as before the directed arrival: a lease (`holdCamera`: a share cue, a session) retires the
     // token mid-arrival, and a hide gated on it left "Mount / Top" up for good (review M1)
-    this.after(this.NG_ARRIVE_KICKER + this.NG_ARRIVE_NAME, () => this._centerHandoff());
-    this.after(this.NG_ARRIVE_KICKER + this.NG_ARRIVE_NAME + this.NG_ARRIVE_HANDOFF, () => {
+    this.after(kick + this.NG_ARRIVE_NAME, () => this._centerHandoff());
+    this.after(kick + this.NG_ARRIVE_NAME + this.NG_ARRIVE_HANDOFF, () => {
       this.hideCenter(); this._endArrival();
     });
   }
@@ -23559,6 +23604,7 @@ class Component extends DCLogic {
     this._camOpenChecked = true;
     if (this.introDone || this._urlSeeded || this._refPage || this._staged != null
       || this.currentPos != null || this.camHeld()) return null;
+    this._openBoot = true;   // this boot's intro hands over on the opening's clock (NG_CAM_OPEN_PICK), even once the token is gone
     return (this._camOpen = { pick: null, cancelled: false });
   }
   _retireCamOpen() {
@@ -23591,10 +23637,10 @@ class Component extends DCLogic {
     const lstar = Math.log(this.graphW * this.ROLL_ZOOM);   // the landing width before there is a node
     const sm = (x) => { x = Math.max(0, Math.min(1, x)); return x * x * x * (x * (x * 6 - 15) + 10); };
     if (op.land == null) {
-      // the first opening's clock starts on its first frame; the pick is due at the intro's 3.2s
+      // the first opening's clock starts on its first frame; the pick is due at NG_CAM_OPEN_PICK
       op.t0 = t; op.land = t + NG_CAM_OPEN_PICK + NG_CAM_OPEN_LAND; op.L0 = Math.log(this.cam.vw);
       op.v0 = NG_CAM_OPEN_V0;
-      op.up = (NG_CAM_OPEN_PICK + this.NG_ARRIVE_KICKER + 0.3 * NG_CAM_OPEN_RISE) / (op.land - op.t0);
+      op.up = (NG_CAM_OPEN_PICK + this.NG_ARRIVE_KICKER + 0.3 * NG_CAM_OPEN_RISE) / (op.land - op.t0);   // a first opening's kick is the kicker
     }
     if (op.landed) return null;
     if (op.pick == null) {   // the intro: the same zoom curve, about the graph's centre
@@ -23602,12 +23648,8 @@ class Component extends DCLogic {
     }
     // the node named at the pick stays the subject even if the landing canonicalises the seat
     const n = this.nodes && this.nodes[op.idx ?? (op.idx = this.currentPos)]; if (!n) return null;
-    const q = this.pairMid(n), frac = this.cam._paneFraction || 0;
+    const q = this.pairMid(n);
     const scr = (p, v) => ({ x: (p.x - v.x) * W / v.w + W / 2, y: (p.y - v.y) * W / v.w + H / 2 });
-    const safe = (p) => {   // a node is never pinned under a screen edge
-      const m = Math.max(48, 0.1 * Math.min(W, H));
-      return { x: Math.max(m, Math.min(W - m, p.x)), y: Math.max(m, Math.min(H - m, p.y)) };
-    };
     // THE LANDING FRAMING, re-read every frame and followed through a fast spring: the reader band
     // is re-measured when the section mounts, and a step in it must bend the path, never jump it.
     const F = this.rollCamTarget(q, false, this.currentPos);
@@ -23622,23 +23664,7 @@ class Component extends DCLogic {
     if (t >= op.land) { op.landed = true; op.rise = 1; op.riseDy = 0; return { ...goal, last: true }; }
     let w, Ph = op.P0;
     if (op.restart) {
-      if (!op.ov) {
-        // the overview the restart breathes out to: the whole graph, moved the least distance that
-        // keeps the NEW node off the screen edge (the old one may be anywhere)
-        const a = { x: this.cam.cx + frac * this.cam.vw, y: this.cam.cy, w: this.cam.vw };
-        const ov = { x: this.gcx, y: this.gcy, w: this.graphW };
-        const p = scr(q, ov), s = safe(p);
-        ov.x += (p.x - s.x) * ov.w / W; ov.y += (p.y - s.y) * ov.w / W;
-        const sx = (ov.x - a.x) / a.w * W + W / 2, sy = (ov.y - a.y) / a.w * W + H / 2;
-        const pk = sx >= -0.25 * W && sx <= 1.25 * W && sy >= -0.25 * H && sy <= 1.25 * H ? "pivot" : "arc";
-        const path = this._camPath(a, ov, pk), travel = pk === "pivot" ? Math.abs(Math.log(ov.w / a.w)) : NG_CAM_RHO * path.S;
-        op.ov = ov; op.path = path; op.tin = op.pick + Math.max(NG_CAM_OPEN_OUT, Math.PI / 2 * travel / 3.2);
-        op.P0 = scr(q, ov); op.Lov = Math.log(ov.w);
-        const E = op.pick + this.NG_ARRIVE_KICKER;
-        op.up = (E + 0.3 * NG_CAM_OPEN_RISE - op.tin) / (op.land - op.tin);
-        const o = this.nodes[op.from];
-        if (o) { op.oldQ = this.pairMid(o); op.oldY0 = scr(op.oldQ, a).y; }
-      }
+      if (!op.ov) this._openRestartPath(op);
       Ph = op.P0;
       if (t < op.tin) {   // the breath out: rest to rest, the old board leaving with it
         const x = (t - op.pick) / (op.tin - op.pick), pose = op.path.at((1 - Math.cos(Math.PI * x)) / 2);
@@ -23658,13 +23684,13 @@ class Component extends DCLogic {
       if (!op.P0) {
         const Pk = scr(q, { x: this.gcx, y: this.gcy, w: Math.exp(lw(op.pick)) }), rate = (lw(op.pick + 1e-3) - lw(op.pick - 1e-3)) / 2e-3;
         op.Pk = Pk; op.V = { x: -(Pk.x - W / 2) * rate, y: -(Pk.y - H / 2) * rate };
-        op.Pfree = { x: Pk.x + op.V.x * T / 2, y: Pk.y + op.V.y * T / 2 }; op.P0 = safe(op.Pfree);
+        op.Pfree = { x: Pk.x + op.V.x * T / 2, y: Pk.y + op.V.y * T / 2 }; op.P0 = this._openSafe(op.Pfree);
       }
       const g = x - x * x * x + x * x * x * x / 2;   // the integral of 1 - smoothstep: 1/2 at x = 1
       Ph = { x: op.Pk.x + op.V.x * T * g + (op.P0.x - op.Pfree.x) * sm(x), y: op.Pk.y + op.V.y * T * g + (op.P0.y - op.Pfree.y) * sm(x) };
     }
     // the node holds where it was named until the board it rises FOR exists, then rises with it
-    const E = op.pick + this.NG_ARRIVE_KICKER, r = t < E ? 0 : ngBezier(NG_CAM_OPEN_EASE, (t - E) / NG_CAM_OPEN_RISE);
+    const E = op.pick + (op.kick ?? this.NG_ARRIVE_KICKER), r = t < E ? 0 : ngBezier(NG_CAM_OPEN_EASE, (t - E) / NG_CAM_OPEN_RISE);
     const P = { x: Ph.x + (P1.x - op.P0.x) * r, y: Ph.y + (P1.y - op.P0.y) * r };
     // The board rides by the node's distance from its landing as the band stands NOW, not from the spring's
     // goal: the band is measured from the board's own rows, so a step in it moves the rows and the landing
@@ -23675,6 +23701,38 @@ class Component extends DCLogic {
     const cx = q.x - (P.x - W / 2) * w / W, cy = q.y - (P.y - H / 2) * w / W;
     return { x: cx, y: cy, w };
   }
+  /** A screen point the opening may pin its node at: never under a screen edge (one rule for the first opening and a restart). */
+  _openSafe(p) {
+    const W = this.W || 1200, H = this.H || 800, m = Math.max(48, 0.1 * Math.min(W, H));
+    return { x: Math.max(m, Math.min(W - m, p.x)), y: Math.max(m, Math.min(H - m, p.y)) };
+  }
+  /** A restart's breath out, decided ONCE from the camera at its pick (startRoll calls this the moment the new node is
+   *  drawn, so its timers know it; `_openingPose` only for a token minted without it): the overview it breathes out to,
+   *  the path, and `op.tin`, when it is out. A long breath out is held to NG_CAM_OPEN_OUT_SPEED, and the board waits for
+   *  it: the reveal is `op.kick` after the pick, never sooner than NG_ARRIVE_KICKER, and the landing moves with it, so
+   *  the zoom in, the rise and the landing keep their own scaled times (OPEN1). */
+  _openRestartPath(op) {
+    const W = this.W || 1200, H = this.H || 800, n = this.nodes && this.nodes[op.idx ?? (op.idx = this.currentPos)]; if (!n) return;
+    const q = this.pairMid(n), frac = this.cam._paneFraction || 0;
+    const scr = (p, v) => ({ x: (p.x - v.x) * W / v.w + W / 2, y: (p.y - v.y) * W / v.w + H / 2 });
+    // the overview the restart breathes out to: the whole graph, moved the least distance that
+    // keeps the NEW node off the screen edge (the old one may be anywhere)
+    const a = { x: this.cam.cx + frac * this.cam.vw, y: this.cam.cy, w: this.cam.vw };
+    const ov = { x: this.gcx, y: this.gcy, w: this.graphW };
+    const p = scr(q, ov), s = this._openSafe(p);
+    ov.x += (p.x - s.x) * ov.w / W; ov.y += (p.y - s.y) * ov.w / W;
+    const sx = (ov.x - a.x) / a.w * W + W / 2, sy = (ov.y - a.y) / a.w * W + H / 2;
+    const pk = sx >= -0.25 * W && sx <= 1.25 * W && sy >= -0.25 * H && sy <= 1.25 * H ? "pivot" : "arc";
+    const path = this._camPath(a, ov, pk), travel = pk === "pivot" ? Math.abs(Math.log(ov.w / a.w)) : NG_CAM_RHO * path.S;
+    op.ov = ov; op.path = path; op.tin = op.pick + Math.max(NG_CAM_OPEN_OUT, Math.PI / 2 * travel / NG_CAM_OPEN_OUT_SPEED);
+    op.P0 = scr(q, ov); op.Lov = Math.log(ov.w);
+    // the board waits for the breath out; whatever it waits, the landing waits too
+    if (op.kick == null) { op.kick = Math.max(this.NG_ARRIVE_KICKER, op.tin - op.pick); op.land += op.kick - this.NG_ARRIVE_KICKER; }
+    const E = op.pick + op.kick;
+    op.up = (E + 0.3 * NG_CAM_OPEN_RISE - op.tin) / (op.land - op.tin);
+    const o = this.nodes[op.from];
+    if (o) { op.oldQ = this.pairMid(o); op.oldY0 = scr(op.oldQ, a).y; }
+  }
   /** The board on the opening's clock, as state on the app wrap (NG_CAM_OPEN_CSS): `data-ng-open` is board,
    *  faint (rows hidden) or release, `--ng-open-o` / `--ng-open-y` its opacity and ride. A restart first
    *  takes the PREVIOUS board out with the breath out, from wherever it stood; every board enters with the
@@ -23682,7 +23740,7 @@ class Component extends DCLogic {
   _openingBoard(op) {
     if (!op || op.cancelled || op.pick == null || op.boardDone || this._reducedMotion()) return;
     const wrap = this.wrapRef?.current; if (!wrap) return;
-    const t = this.now, E = op.pick + this.NG_ARRIVE_KICKER, sec = this._readerEl || this._reader?.root;
+    const t = this.now, E = op.pick + (op.kick ?? this.NG_ARRIVE_KICKER), sec = this._readerEl || this._reader?.root;
     if (t < E && !op.restart && !op.mounted) return;   // a first opening has no board before its rows mount
     let o, y;
     if (t < E) {
@@ -23718,11 +23776,14 @@ class Component extends DCLogic {
   /** The board's two values on the elements that read them (NG_CAM_OPEN_CSS registers both as not inherited): the
    *  wrap (the state record), the reader section, its shelf and the three rows. A row mounted between frames reads
    *  the initial values (shown) until the next frame stamps it; `_openUnstamp` takes every stamp off at the end. */
+  /** The opening's stylesheet (NG_CAM_OPEN_CSS), installed once: by the first stamp (the opening's, or a round's end
+   *  putting the board away) or the first arrival that hides the centre's name (startRoll). */
+  _openCss() {
+    if (document.getElementById("ng-open-css")) return;
+    const st = document.createElement("style"); st.id = "ng-open-css"; st.textContent = NG_CAM_OPEN_CSS; document.head.appendChild(st);
+  }
   _openStamp(ov, yv) {
-    // the board's stylesheet, installed by the first stamp (the opening's, or a round's end putting the board away)
-    if (!document.getElementById("ng-open-css")) {
-      const st = document.createElement("style"); st.id = "ng-open-css"; st.textContent = NG_CAM_OPEN_CSS; document.head.appendChild(st);
-    }
+    this._openCss();
     const S = this._openStamped || (this._openStamped = new Set());
     for (const el of [this.wrapRef?.current, this._readerEl || this._reader?.root, this._layerDockEl, this._landFilmEl, this._landEl, this.optionsRef?.current]) {
       if (!el || !el.style) continue;
@@ -23823,46 +23884,48 @@ class Component extends DCLogic {
       if (el < 1.6) tgt = { cx: this.gcx, cy: this.gcy, vw: this.graphW * 2.3 - this.graphW * 0.3 * (el / 1.6) };
       else {
         tgt = { cx: this.gcx, cy: this.gcy, vw: this.graphW * 1.0 };
-        // A URL ARRIVAL'S ROWS MOUNT WHEN THE INTRO HANDS OVER (3.2s, below). Make room for them
+        // A URL ARRIVAL'S ROWS MOUNT WHEN THE INTRO HANDS OVER (NG_INTRO_HANDOVER, below). Make room for them
         // during the parting overview, so they mount over a node that is already clear (v1.219.0).
         if (this._urlSeeded && this._urlSeedIdx >= 0) tgt = this._liftForLanding(tgt, this._urlSeedIdx);
-        // LEGAL3: while a legal page's box is up on arrival the intro does not hand over (nothing is dealt); closing it lets this run
-        if (el > 3.2 && !this._legalHold) {
-          this.introDone = true;
-          // HAND THE INTRO'S CAMERA TO A FLIGHT THAT WAS ASKED FOR DURING IT. A share link is
-          // decoded at ingest — t=0, 3.2 seconds before this line — so its frameNodes() ran while
-          // the intro owned the camera and was simply lost. Re-assert it here, with a fresh lease,
-          // and let it fly instead of the intro's parting overview.
-          if (this.camHeld() && this._camHoldTarget) {
-            const h = this._camHoldTarget;
-            this.camTarget = { ...h };
-            this._camHoldUntil = this.now + this.camHoldSec;
-            tgt = null;
-          }
-          // A URL ARRIVAL SETS THE BOARD AND HOLDS THE CLOCK — it never starts a roll (v1.114.2).
-          // Deliberately NOT `stageRollAt`: that fires `roll_staged`, which is the White objective
-          // "Start a roll here", whose own copy is *click any node on the graph to roam there*.
-          // Typing an address is not that, and crediting it would be the same false tick the
-          // retired coach used to hand out.
-          if (this._urlSeeded && this._urlSeedIdx >= 0) {
-            this.rollFromPosition(this._urlSeedIdx, true, this._urlSeedRole, true);   // the page's own arrival (`_sessionShown`)
-            this._staged = this.currentPos;
-            tgt = null;   // ...and the intro's parting overview must not overwrite that framing
-          } else if (this._refPage) {
-            // A REFERENCE PAGE STARTS NOTHING (owner's rule; see _seedPageFromUrl). Not a seat and
-            // not a draw — the reader asked to read about a principle, a system or a lesson, and a
-            // roll they did not ask for is the thing being fixed. The board stays empty until they
-            // click a position, transition or submission; the pane holds the entry and the graph
-            // holds its lit set, whose own camera lease is re-asserted by the camHeld() branch
-            // above. `currentPos` stays undefined here, which is the same state the whole intro
-            // runs in, so nothing downstream meets a shape it has not already seen.
-          } else if (this._staged != null) {
-            // A BOARD STAGED DURING THE INTRO (a shared-list item read in the first 3.2s) owns it:
-            // starting a fresh roll here moved the map to a random start while the article still
-            // read the chosen node, leaving D-318's role change (its other half) off-screen.
-          } else {
-            this.startRoll(opening, true);   // the first roll's deal keeps a session the panel shows (EARLY1, `_sessionShown`)
-          }
+      }
+      // LEGAL3: while a legal page's box is up on arrival the intro does not hand over (nothing is dealt); closing it lets this run.
+      // A boot that minted an opening hands over on ITS clock (OPEN1: before the undirected intro's 1.6 s, so outside that
+      // branch), whether or not a pause or a drag has since ended it; every other boot at NG_INTRO_HANDOVER, as before
+      if (el > (this._openBoot ? NG_CAM_OPEN_PICK : NG_INTRO_HANDOVER) && !this._legalHold) {
+        this.introDone = true;
+        // HAND THE INTRO'S CAMERA TO A FLIGHT THAT WAS ASKED FOR DURING IT. A share link is
+        // decoded at ingest — t=0, 3.2 seconds before this line — so its frameNodes() ran while
+        // the intro owned the camera and was simply lost. Re-assert it here, with a fresh lease,
+        // and let it fly instead of the intro's parting overview.
+        if (this.camHeld() && this._camHoldTarget) {
+          const h = this._camHoldTarget;
+          this.camTarget = { ...h };
+          this._camHoldUntil = this.now + this.camHoldSec;
+          tgt = null;
+        }
+        // A URL ARRIVAL SETS THE BOARD AND HOLDS THE CLOCK — it never starts a roll (v1.114.2).
+        // Deliberately NOT `stageRollAt`: that fires `roll_staged`, which is the White objective
+        // "Start a roll here", whose own copy is *click any node on the graph to roam there*.
+        // Typing an address is not that, and crediting it would be the same false tick the
+        // retired coach used to hand out.
+        if (this._urlSeeded && this._urlSeedIdx >= 0) {
+          this.rollFromPosition(this._urlSeedIdx, true, this._urlSeedRole, true);   // the page's own arrival (`_sessionShown`)
+          this._staged = this.currentPos;
+          tgt = null;   // ...and the intro's parting overview must not overwrite that framing
+        } else if (this._refPage) {
+          // A REFERENCE PAGE STARTS NOTHING (owner's rule; see _seedPageFromUrl). Not a seat and
+          // not a draw — the reader asked to read about a principle, a system or a lesson, and a
+          // roll they did not ask for is the thing being fixed. The board stays empty until they
+          // click a position, transition or submission; the pane holds the entry and the graph
+          // holds its lit set, whose own camera lease is re-asserted by the camHeld() branch
+          // above. `currentPos` stays undefined here, which is the same state the whole intro
+          // runs in, so nothing downstream meets a shape it has not already seen.
+        } else if (this._staged != null) {
+          // A BOARD STAGED DURING THE INTRO (a shared-list item read in the first 3.2s) owns it:
+          // starting a fresh roll here moved the map to a random start while the article still
+          // read the chosen node, leaving D-318's role change (its other half) off-screen.
+        } else {
+          this.startRoll(opening, true);   // the first roll's deal keeps a session the panel shows (EARLY1, `_sessionShown`)
         }
       }
     } else if (this.userActiveNow() && !stagedIdle) {
@@ -23986,7 +24049,7 @@ class Component extends DCLogic {
     if (directed && this._camOpen === opening) {
       // the board and the heading read the rise this frame's pose just computed: one clock
       this._openingBoard(opening);
-      if (this._arriveGlideUntil != null && !this._arriveWide && !opening.cancelled) this._frameArrivalHeading(opening.rise ?? 1);
+      if (this._arriveGlideUntil != null && !this._arriveWide && !opening.cancelled) this._frameArrivalHeading(opening.rise ?? 1, opening.rise != null);
     }
   }
 
@@ -24821,7 +24884,10 @@ class Component extends DCLogic {
     this._warmMapPaint();
     const W = this.W, H = this.H, dpr = this.dpr;
     // A directed arrival lights the chosen seat from the pick, without focusing or dealing it before enterLand.
-    const drawFocus = this._camOpen && !this._camOpen.cancelled && this._camOpen.pick != null ? this.currentPos : this.focusIdx;
+    // ...and once an arrival has named its state (`_arriveLabelT`, OPEN1), whatever ends its flight before the board (a drag, a
+    // pause) leaves the state named: its label, at rest; the reveal then sets the same focus
+    const drawFocus = this._camOpen && !this._camOpen.cancelled && this._camOpen.pick != null
+      || this.focusIdx < 0 && this._arriveLabelT != null && this.now >= this._arriveLabelT && this.currentPos != null ? this.currentPos : this.focusIdx;
     const scale = W / this.cam.vw;
     // ── THE LIFT IS RE-APPLIED PER FRAME, AND IT COLLAPSES WITH ZOOM (v1.113.1) ────────────────
     // `nodeK` rescales every orb by up to 2.5x across the zoom range, so a lift baked into the
@@ -24850,13 +24916,12 @@ class Component extends DCLogic {
     const rsOk = this._rulesetMask();
     const cfg = this.cfg();
     const A = this.alpha;
-    // ARRIVAL HAND-OFF RAMP (v1.168.0): 0 while the centre block is the only thing naming the
-    // state, easing to 1 across the hand-off so the canvas label is at full strength exactly
-    // when the flight settles. `_arriveLabelT` is a stamp on the game clock; null (or any past
-    // arrival) reads as 1, so every non-arrival frame draws exactly what it always drew — and a
-    // takeover clears the stamp in _endArrival(), so a NEW focus is never born half-invisible.
+    // THE NAME'S ONE FADE IN (OPEN1; it was the v1.168.0 hand-off ramp, the canvas label fading in as the centre's copy
+    // faded out): 0 before the state is named, easing to 1 over NG_ARRIVE_FADE, with the kicker's own fade. `_arriveLabelT`
+    // is a stamp on the game clock; null (or any past arrival) reads as 1, so every non-arrival frame draws exactly what it
+    // always drew — and a takeover clears the stamp in _endArrival(), so a NEW focus is never born half-invisible.
     const arriveA = this._arriveLabelT == null ? 1
-      : Math.max(0, Math.min(1, (this.now - this._arriveLabelT) / this.NG_ARRIVE_HANDOFF));
+      : Math.max(0, Math.min(1, (this.now - this._arriveLabelT) / this.NG_ARRIVE_FADE));
     // slow-mo finish: dim the map for a beat while the finishing flare burns, then recover
     let dim = 1;
     if (this._slowmo) {
@@ -25442,6 +25507,65 @@ class Component extends DCLogic {
         this._lastPosCand = { usual: { l: x0, r: x0 + w, t, b }, mirror: { l: x1 - w, r: x1, t, b }, pad: 3, claims: claims.length, at: pu ? "usual" : pm ? "mirror" : null };
         return pu ? x0 : pm ? x1 - w : null;
       };
+      // ── THE ONE NAME IN FLIGHT (OPEN1, owner 28 Nov) ────────────────────────────────────────────────────────────
+      // "the letters shouldnt fade out and fade in, rather they should be the same component, fluidly from one state to
+      // another ... becoming left aligned (which initially it was centered)". The heading's name and this label were two
+      // texts, the one fading out over the other fading in 27 px away (390x631). Now, while a directed arrival owns it
+      // (`_arriveName`, from the pick until the rise ends), the current state's label is LAID OUT where it rests, exactly
+      // as on any frame (its side, its claims: other names are placed as before), and DRAWN on its way there: from the
+      // places the centre block keeps for its name and role (painted by nothing, NG_CAM_OPEN_CSS `data-ng-name`), at the
+      // heading's size and centred, to its own place, size and left edge, on the rise's progress (`op.rise`, the camera's
+      // own clock, so the name, the node and the board move as one). No second element ever: at p = 1 it IS the label.
+      // Every exit (a pause, a drag, a takeover, a retirement, reduced motion) reads p = 1: the label in its place.
+      const tvl = this._arriveName, tOp = tvl && tvl.op;
+      const holdPair = !!tvl && tOp === this._camOpen && !tOp.cancelled;   // the landing's layout (the pair) from the pick on
+      let trav = null;
+      if (tvl) {
+        const p = holdPair && tOp.pick != null && drawFocus >= 0 ? Math.max(0, Math.min(1, tOp.rise ?? 0)) : 1;
+        if (p < 1) { trav = tvl; tvl.p = p; tvl.rest = null; } else if (tvl.restT == null) tvl.restT = this.now;
+      }
+      // the seat star is a control: none while the name moves, then in over NG_ARRIVE_STAR_IN
+      const starA = !tvl ? 1 : trav ? 0 : Math.min(1, (this.now - tvl.restT) / this.NG_ARRIVE_STAR_IN);
+      if (tvl && !trav && starA >= 1 && !holdPair) this._arriveName = null;
+      this._lastArriveName = null;
+      // where a line of the label stands at rest: what this frame lays out, the travel draws towards
+      const restLine = (text, weight, px, x, y, col, a, role) => ({ text, weight, px, x, y, col, a, role });
+      const drawTravel = () => {
+        let rest = trav.rest || trav.lastRest, still = false;
+        if (!rest) {
+          // NOT ON THE MAP YET (a restart's node at its pick, the camera still on the old one): the name stands where the
+          // heading's stands, unmoved, as the label it will be (its role word and size), until the label has a place to go to
+          const n = this.nodes[drawFocus]; if (!n) return;
+          still = true;
+          rest = [restLine(this.seatWord(n.ty, trav.above), "700", n.pi >= 0 ? 12 : 11, NaN, NaN, this.myColor(n), 1, true),
+            restLine(this.graphName(n), "700", this.nameFontPx(), NaN, NaN, { r: 240, g: 243, b: 248 }, 1)];
+        } else trav.lastRest = rest;
+        const dfam = this._displayFam || "'Space Grotesk'", font = (l, px) => l.weight + " " + px + "px " + dfam + ", sans-serif";
+        const nm = rest.find((l) => !l.role && l.weight === "700") || rest[0];
+        // the start: the centre block's own places for the name and the role, measured once per layout (a resize re-measures)
+        if (!trav.start || trav.sW !== W || trav.sH !== H) { trav.start = this._arriveStartPose(); trav.sW = W; trav.sH = H; }
+        const st = trav.start; if (!st) return;
+        ctx.font = font(nm, st.px);
+        const w0 = ctx.measureText(nm.text).width, sPx = w0 > W - 48 ? st.px * (W - 48) / w0 : st.px, k0 = sPx / nm.px;
+        const met = (l, px) => { ctx.font = font(l, px); const m = ctx.measureText(l.text || "M"); return { a: m.fontBoundingBoxAscent, d: m.fontBoundingBoxDescent }; };
+        const base = (box, l, px) => { const m = met(l, px); return box.top + (box.h - (m.a + m.d)) / 2 + m.a; };
+        const e = still ? 0 : trav.p, lerp = (u, v) => (e <= 0 ? u : u + (v - u) * e);
+        const nameY0 = base(st.name, nm, sPx), out = {};
+        ctx.shadowColor = "rgba(0,0,0,0.92)"; ctx.shadowBlur = 8; ctx.textBaseline = "alphabetic";
+        for (const l of rest) {
+          const px0 = l.px * k0, px = lerp(px0, l.px);
+          const y0 = l.role ? base(st.sub, l, px0) : l === nm ? nameY0 : nameY0 + (l.y - nm.y) * k0;
+          const c0 = l.role ? st.subCol : l.col, col = { r: lerp(c0.r, l.col.r), g: lerp(c0.g, l.col.g), b: lerp(c0.b, l.col.b) };
+          ctx.font = font(l, px);
+          const w = ctx.measureText(l.text).width, x = lerp(l.role ? st.sub.cx : st.name.cx, l.x) - 0.5 * (1 - e) * w, y = lerp(y0, l.y);
+          ctx.fillStyle = this.rgba(col, A * arriveA * l.a);
+          ctx.fillText(l.text, x, y);
+          out[l === nm ? "name" : l.role ? "role" : "qual"] = { text: l.text, x, y, px, w, rest: { x: l.x, y: l.y, px: l.px } };
+        }
+        ctx.shadowBlur = 0;
+        // PUBLISHED, as the label's own geometry is (`_lastPairLabel`): what this frame drew and where it is going
+        this._lastArriveName = { p: e, alpha: A * arriveA, ...out };
+      };
       // Rich labels own the graph's naming structure: role + short headline + optional qualifier.
       // Callers cannot pass a pre-composed name; that is how the merge-scale fallback used to put
       // "from Mount" back into the headline while the split pair rendered it as a subtitle.
@@ -25474,22 +25598,26 @@ class Component extends DCLogic {
         ctx.shadowColor = "rgba(0,0,0,0.92)"; ctx.shadowBlur = 8;
         ctx.textBaseline = "alphabetic";
         const dfam = this._displayFam || "'Space Grotesk'";
+        // in flight (OPEN1): laid out and claimed here, as always; drawn by `drawTravel`, on its way here
+        const tr = big && trav, put = (t, x, y) => { if (!tr) ctx.fillText(t, x, y); };
         ctx.font = "700 " + (big ? 11 : 10) + "px " + dfam + ", sans-serif";
         ctx.fillStyle = this.rgba(roleCol, lA);
-        ctx.fillText(role.toUpperCase(), ox, roleY); ink(role.toUpperCase(), ox, roleY);
-        if (big) star({ idx, roleX: ox, x: ox + ctx.measureText(role.toUpperCase()).width + 15, y: roleY - 4, alpha: lA });
+        put(role.toUpperCase(), ox, roleY); ink(role.toUpperCase(), ox, roleY);
+        if (big) star({ idx, roleX: ox, x: ox + ctx.measureText(role.toUpperCase()).width + 15, y: roleY - 4, alpha: lA * starA });
         const rNamePx = big ? this.nameFontPx() : 13;
         ctx.font = (big ? "700 " : "600 ") + rNamePx + "px " + dfam + ", sans-serif";
         ctx.fillStyle = this.rgba({ r: 240, g: 243, b: 248 }, lA);
         const drawnMain = this._fitText(ctx, main, maxW);
-        ctx.fillText(drawnMain, ox, nameY); ink(drawnMain, ox, nameY);
+        put(drawnMain, ox, nameY); ink(drawnMain, ox, nameY);
         let drawnQual = "";
         if (qual) {
           ctx.font = "600 " + (big ? "11.5px " : "10.5px ") + dfam + ", sans-serif";
           drawnQual = this._fitText(ctx, qual, maxW);
           ctx.fillStyle = this.rgba({ r: 240, g: 243, b: 248 }, lA * 0.62);
-          ctx.fillText(drawnQual, ox, qualY); ink(drawnQual, ox, qualY);
+          put(drawnQual, ox, qualY); ink(drawnQual, ox, qualY);
         }
+        if (tr) trav.rest = [restLine(role.toUpperCase(), "700", 11, ox, roleY, roleCol, 1, true), restLine(drawnMain, "700", rNamePx, ox, nameY, { r: 240, g: 243, b: 248 }, 1),
+          drawnQual && restLine(drawnQual, "600", 11.5, ox, qualY, { r: 240, g: 243, b: 248 }, 0.62)].filter(Boolean);
         ctx.shadowBlur = 0;
         // Published draw output: canvas has no DOM, and `ox`/baselines are draw-local geometry.
         this._lastRichLabel = { idx: idx, kicker: role, name: drawnMain, qual: drawnQual, big: !!big, ox: ox, roleY: roleY, nameY: nameY, qualY: qual ? qualY : null, namePx: rNamePx };
@@ -25539,7 +25667,9 @@ class Component extends DCLogic {
       // other pair on the screen, which is exactly the case the owner is asking about.
       const pairGroup = (n, act, focused) => {
         const partner = n.pi >= 0 ? this.nodes[n.pi] : null;
-        if (!partner || kLOD < 0.5) return false;   // merged: one site, nothing to point at
+        // merged: one site, nothing to point at. Except the state an arrival is naming: it keeps the layout it lands in from
+        // the pick on (OPEN1), or its name would change layout under the eye as the orbs part, mid-flight
+        if (!partner || (kLOD < 0.5 && !(focused && holdPair))) return false;
         const mid = this.pairMid(n);
         const sx = (mid.x - this.cam.cx) * scale + W / 2;
         const sy = (mid.y - this.cam.cy) * scale + H / 2;
@@ -25616,16 +25746,18 @@ class Component extends DCLogic {
         const ox = focused ? place(sx + hw2 + 11, Math.min(gw, Math.max(60, W - sx - hw2 - 23)), gt, gb, sx - hw2 - 11) : side(sx + hw2 + 11, gw, gt, gb, sx - hw2 - 11, this._pickAnchor?.getAttribute("data-seat-star") === String(act.idx));
         if (ox == null) { this._lastPairLabel = null; return true; }
         const gMaxW = Math.max(60, ox > sx ? W - ox - 12 : sx - hw2 - 11 - ox);
+        // in flight (OPEN1): laid out and claimed here, as always; drawn by `drawTravel`, on its way here
+        const tr = focused && trav, put = (t, x, y) => { if (!tr) ctx.fillText(t, x, y); };
         ctx.font = fN;
         const drawnMain = this._fitText(ctx, nm, gMaxW);
         ctx.fillStyle = this.rgba({ r: 240, g: 243, b: 248 }, aF);
-        ctx.fillText(drawnMain, ox, nameY); ink(drawnMain, ox, nameY);
+        put(drawnMain, ox, nameY); ink(drawnMain, ox, nameY);
         let drawnQual = "";
         if (qual) {
           ctx.font = fQ;
           drawnQual = this._fitText(ctx, qual, gMaxW);
           ctx.fillStyle = this.rgba({ r: 240, g: 243, b: 248 }, aF * 0.62);
-          ctx.fillText(drawnQual, ox, qualY); ink(drawnQual, ox, qualY);
+          put(drawnQual, ox, qualY); ink(drawnQual, ox, qualY);
         }
         // PUBLISH WHAT WAS ACTUALLY DRAWN — the `this._LY = LY` pattern. `ox` comes from `halfW`,
         // a draw-local closure, so a spec that recomputes it measures the wrong strip: chasing the
@@ -25637,11 +25769,13 @@ class Component extends DCLogic {
         // and there is no DOM to read it back from, so a spec asserting the type hierarchy would
         // otherwise have to re-type the number and agree with a broken build by construction
         // (CLAUDE.md 6.3). Read by e2e/journeys/announcer-coherence.spec.ts.
-        this._lastPairLabel = { idx: n.idx, ox: ox, sy: sy, main: drawnMain, qual: drawnQual, sub: sub, above: above, focused: focused, midY: sy, nameY: nameY, qualY: qual ? qualY : null, subY: subY, namePx: namePx };
+        this._lastPairLabel = { idx: n.idx, ox: ox, sy: sy, main: drawnMain, qual: drawnQual, sub: sub, above: above, focused: focused, midY: sy, nameY: nameY, qualY: qual ? qualY : null, subY: subY, namePx: namePx, travel: tr ? trav.p : null };
         ctx.font = fS;
         ctx.fillStyle = this.rgba(subCol, aF);
-        ctx.fillText(sub, ox, subY); ink(sub, ox, subY);
-        star({ idx: act.idx, roleX: ox, x: ox + ctx.measureText(sub).width + 15, y: subY - 4, alpha: aF });
+        put(sub, ox, subY); ink(sub, ox, subY);
+        star({ idx: act.idx, roleX: ox, x: ox + ctx.measureText(sub).width + 15, y: subY - 4, alpha: focused ? aF * starA : aF });
+        if (tr) trav.rest = [restLine(sub, "700", 12, ox, subY, subCol, 1, true), restLine(drawnMain, "700", namePx, ox, nameY, { r: 240, g: 243, b: 248 }, 1),
+          drawnQual && restLine(drawnQual, "600", 11.5, ox, qualY, { r: 240, g: 243, b: 248 }, 0.62)].filter(Boolean);
         ctx.shadowBlur = 0;
         return true;
       };
@@ -25660,7 +25794,8 @@ class Component extends DCLogic {
       if (drawFocus >= 0 && !this.pulse) {
         const n = this.nodes[drawFocus];
         const partner = n.pi >= 0 ? this.nodes[n.pi] : null;
-        const act = (partner && _hovNode && (_hovNode === n || _hovNode === partner)) ? _hovNode : n;
+        // in flight the name's role line keeps the side it set out on: a pointer over the partner waits for it to rest
+        const act = (!trav && partner && _hovNode && (_hovNode === n || _hovNode === partner)) ? _hovNode : n;
         // a pair too merged to carry the group still needs naming — fall through to the single
         // label rather than leaving the state you are standing in anonymous.
         if (!partner || !pairGroup(n, act, true)) {
@@ -25682,6 +25817,7 @@ class Component extends DCLogic {
           richLabel(drawFocus, kick, this.myColor(n), true);
         }
       }
+      if (trav) drawTravel();   // the name in flight, after its resting place has been laid out and claimed
       // ...and the SAME group for whatever pair the cursor is over, when it is not the focus's.
       let _hovPairDrawn = false;
       if (_hovNode) { gid++; what = "hover"; whom = _hovNode.idx; }   // the pointer's name claims second (v1.275.0)

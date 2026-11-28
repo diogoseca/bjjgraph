@@ -23,7 +23,7 @@ import { casualWeek1 } from "./personas"
  * Clean signal separation (why the drain-to-<=4.5s matters): the old clock is abandoned
  * with <=4.5s remaining, so IF it survived teardown it MUST fire (warnings + auto_pick)
  * inside the post-remount watch; the fresh life's own legit expiry_warning cannot fire
- * before ~11.2s (3.2s intro + NG_ARRIVE_KICKER 2.0s + (dsec-3)s with dsec>=9 — premise-asserted).
+ * before ~8.1s (OPEN1: the 1.3s pick + NG_ARRIVE_KICKER 0.8s + (dsec-3)s with dsec>=9 — premise-asserted).
  * Any forbidden beat inside the watch is therefore unambiguously a ghost.
  *
  * WATCH LENGTH (v1.168.0 a562ae73b "The restart becomes a sequence: countdown, one line, the
@@ -175,14 +175,15 @@ test("mid-roll soft nav: old life torn down silent, remount residue-free, fresh 
     const a = (window as any).__neural
     const idx = a.nodes.findIndex((n: any) => n.ty === "positions" && n.t === pos)
     if (idx < 0) throw new Error(`position not found: ${pos}`)
-    a.rigStart(idx) // the remount's 3.2s intro auto-starts a roll that consumes this
+    a.rigStart(idx) // the remount's intro (its opening's 1.3s pick, OPEN1) auto-starts a roll that consumes this
   }, POSITION)
-  // watch = intro 3.2s + the staged arrival's kicker (v1.168.0) + 1s: the fresh `land` falls
-  // inside it, an alive old clock (<=4.5s) would too, the fresh life's own warning (>=~11.2s) cannot
+  // watch = the intro's hand-over (3.2s, the longest: the opening's pick is 1.3s since OPEN1) + the staged arrival's kicker
+  // (v1.168.0) + 1s: the fresh `land` falls inside it, an alive old clock (<=4.5s) would too, the fresh life's own warning
+  // (>=~8.1s since OPEN1) cannot
   const kicker = await page.evaluate(() => (window as any).__neural.NG_ARRIVE_KICKER)
   expect(typeof kicker === "number" && kicker > 0, "the staged arrival's kicker is a live constant").toBe(true)
   const watchSteps = Math.ceil(((3.2 + kicker + 1.0) * 1000) / 500)
-  expect(watchSteps * 500, "the watch ends well before the fresh life's own earliest warning (~11.2s)").toBeLessThan(11000)
+  expect(watchSteps * 500, "the watch ends well before the fresh life's own earliest warning (~8.1s since OPEN1)").toBeLessThan(8000)
   for (let i = 0; i < watchSteps; i++) await j.advance(500)
   const watch = (await j.beats()).map((b) => b.beat)
   expect(watch.filter((b) => FORBIDDEN.includes(b)), "no ghost beat inside the watch").toEqual([])

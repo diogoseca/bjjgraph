@@ -337,13 +337,14 @@ for (const viewport of VIEWPORTS) {
       const j = journey(page);
       await j.boot("/");
       await j.rig("ai-skill", [0.5]); await j.rig("role", [0]); await j.rig("max-moves", [0.5]);
-      const S = await record(page, 60 * 10);   // intro 3.2 s + arrival 6.2 s + settle
+      const S = await record(page, 60 * 5);   // the opening to rest, 3.7 s since OPEN1 (was 9.4), + settle
       const m = expectContinuous(S, W, "roll start");
       expectClearOfRows(S, W, "roll start");
       // v1.237.0: the opening is a directed pose per frame (`_openingPose`), not a flight. Either way a
       // run that drove neither measures only the spring.
       const directed = await page.evaluate(() => (window as any).__neural._camPoses || 0);
-      expect(directed, "the arrival was directed (a run with no directed frame measures only the spring)").toBeGreaterThan(300);
+      // ~222 directed frames since OPEN1 (first frame to landing 3.7 s; was ~550)
+      expect(directed, "the arrival was directed (a run with no directed frame measures only the spring)").toBeGreaterThan(180);
       test.info().annotations.push({ type: "motion", description: JSON.stringify(m) });
     });
 

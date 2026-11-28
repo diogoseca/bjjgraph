@@ -22962,3 +22962,65 @@ action line). MDP re-pinned, its 62 parts identical; the app rows re-seeded last
 36 of 112 unsettled → 0); R3, the pull of damaged mark cells now tested (mutant D6 red). NOT COVERED, R1: two devices still on
 v1.304.x can push one card at each other on every pull; nobody sees it, it costs writes (re_srs_pingpong.mjs). R4, R5: noted.
 Payload: deferred 565,009 unchanged; eager gzip +52 to 395,264 (4,736 under the action line); MDP re-pinned, parts identical.
+
+## v1.306.0 — The opening lands in 3.7 s, and the state's name is one text that travels into its label (OPEN1, the owner, 28 Nov 2026)
+
+The owner, 28 Nov, in chat: "two things, the initial auto zoom in to a randomly selected node should be faster, 1/3 to 1/2
+the time ... and 2) the letters shouldnt fade out and fade in, rather they should be the same component, fluidly from one state
+to another the current node letters should becoming the other e.g. retaining/changing things like becoming left aligned (which
+initially it was centered) so that when zooming in closer align to the left of its composite component".
+
+**Measured first, by seeking** (the game clock pumped 1/60 s, every CSS transition paused and seeked to the game time since it
+began; Mount Top, same rigs; 390x631, 390x844, 1440x900 alike): pick 3.217 s, board 5.217, rise end 7.20, landing 9.20, the
+cross-fade over at 9.417. Peak screen speed (the fastest screen corner) 0.91 / 1.34 / 0.56 screen widths per second, peak zoom
+0.57 ln-width/s, worst per-frame kick 0.20 px. The two texts: the centre block's name (`evCenterRef`, centred, 26-38 px) and the
+map's label (left-aligned beside the orbs, 18/24 px), 27 px apart at rest at 390x631, the one fading out over the other.
+
+**The reading the app corrected.** The brief read "its composite component" as the reader section's heading. The reader's `h1`
+is screen-reader-only on every game page (reading.css); the left-aligned end state is the canvas label, whose role line and
+name share one left edge beside the pair of orbs. So the name travels from the heading into the label.
+
+**Time.** Every opening constant x0.4, rounded to 0.1 s (PICK 1.3, LAND 2.4, RISE 0.8, ANCHOR 0.3, OUT 0.6, KICKER 0.8, NAME
+1.0, HANDOFF 0.7): pick 1.3, board 2.1, rise end 2.9, landing and rest 3.7 s. Peaks x2.5 exactly (2.27 / 3.36 / 1.40 W/s, zoom
+1.42 ln/s, kick 1.25 px), every one inside camera-continuity's bounds. The intro's hand-over was a literal 3.2 inside the
+undirected intro's `el >= 1.6` branch: it is `NG_CAM_OPEN_PICK` for a boot that minted an opening (`_openBoot`), outside that
+branch; a URL arrival keeps `NG_INTRO_HANDOVER` (3.2). A restart differs in one place: its breath out is held to a zoom speed
+(`NG_CAM_OPEN_OUT_SPEED`, 3.2 ln/s, about 1.055 a frame); from a landing it needs ~1.2 s, so scaling that too would zoom out
+11% a frame (over the 1.07 bound), and keeping it with the scaled kicker would raise the board while the camera still pulls
+out. The board now waits for it (`op.kick`, `_openRestartPath`, decided in startRoll), and the landing with it. After a
+round's end the camera is already wide and the kicker decides, as before.
+
+**One name.** The canvas label IS the name from the pick: laid out where it rests and claimed there as on any frame (so other
+names are placed as before), and drawn on its way (`_arriveName`, `drawTravel`): from the centre block's own places for its
+name and role (kept as layout and text, painted by nothing: `data-ng-name`, NG_CAM_OPEN_CSS; the role line on the side it lands
+on), centred and at the heading's size, to its place, size and left edge, on `op.rise`. The kicker fades with the rise. The
+landing's pair layout holds from the pick (the orbs part mid-flight). The seat star stays out until the name rests. Every exit
+reads progress 1: a pause, a drag, a lease, `_endArrival`; reduced motion never travels. A restart's node starts off the screen:
+the name stands at the heading's place until it has a place to go to. Smallest truly-one: a travelling DOM heading would have
+to hand over to the canvas on some frame, because the resting place is canvas.
+
+**Specs.** opening-camera: the clock read from the token (`kick`, `land`), new claims TIME, ONE, TRAVEL, REST, BREATH, EXIT,
+STILL, HIT, the copies counted from each frame's own fillText calls; the one-name cases boot as a fresh visitor
+(`keepTutorial`): the harness pre-completes the White track, the first landing mints a patch whose card covers the band at
+390, and the label rule (no name under paint) withholds the name there. Relaxed, with their reasons and re-proofs: FADE 0.02 ->
+0.1 (the section lays out a few frames after the reveal, 2.5x more of a shorter rise), RIDE counts frames the board shows (the
+hidden loose frames now carry 2-4% opacity), SOFT and the unit's touch-down against their own peak, the unit's velocity and
+zoom-rate continuity as differentials (the braking into the landing changes the rate 0.037 a frame, all smooth).
+restart-notice: hidden lines are not the notice; the new kicker window; I2 at 1.2 / 1.7 s. camera-continuity: 180 directed
+frames. spa-nav (gen): the fresh life's floor 8.1 s.
+
+**Mutants** (each red at its own message against a green control; the mutant scripts are the seat's, outside the repo):
+M1 the clock back to x1 → TIME; M2 the label drawn at rest during the flight → ONE; M3 the name snapped to its rest →
+TRAVEL; M4 a takeover that does not end the flight → EXIT; M5 reduced motion ignored → STILL. The relaxed assertions re-proved:
+the board popping at full opacity → FADE, no ride → RIDE, a zoom landing at speed → SOFT (e2e) and touch-down (unit); a step
+in the zoom rate, a one-frame width jump → the unit's no-step. **The unit's "no velocity step at the pick" was blind** before
+and after the relaxation: the pick frame's pose is the intro's by construction, so a node stopping dead at the pick (U1b) and
+an anchor drift of 1 ms (U1) passed it; it now reads the frame after as well, and both are red. Equivalent, not killable in
+that fixture: the landing width taken at once (its framing equals the estimate there).
+**Counted on the real page** (fillText calls plus the centre block's computed paint, every frame from 0.1 s after the pick):
+before, 73 of 440 instants per viewport show two names (7.72 to 8.92 s, the cross-fade), none show none; after, 246 of 246
+show exactly one, at 390x631, 390x844 and 1440x900.
+
+**Payload.** Eager gzip 395,264 → 396,907 B (+1,643; 3,093 under the action line, +4,040 against the committed baseline,
+inside the 5,000 delta cap), both measured here with `check_payload_budget.py` on the same served site; exit 0. No ceiling or
+baseline moved. `docs/Neural.md`'s paragraph rewritten in place, 27 characters shorter. App rows re-seeded last.
