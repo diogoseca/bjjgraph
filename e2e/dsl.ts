@@ -195,6 +195,13 @@ export class Journey {
       noPairs?: boolean;
     } = {},
   ) {
+    // A SLOWER CPU, ON REQUEST (OPENFIX2): NG_CPU_THROTTLE=4 slows this page's CPU 4x through CDP, the stress the v1.306.1
+    // stability proofs ran under (5 repeats each, zero reds). Off unless set; Chromium only; once per page.
+    if (process.env.NG_CPU_THROTTLE && !(this.page as any).__ngThrottle) {
+      (this.page as any).__ngThrottle = true;
+      const cdp = await this.page.context().newCDPSession(this.page);
+      await cdp.send("Emulation.setCPUThrottlingRate", { rate: Number(process.env.NG_CPU_THROTTLE) });
+    }
     if (!(this.page as any).__ngInit) {
       (this.page as any).__ngInit = true;
       await this.page.addInitScript(() => {
