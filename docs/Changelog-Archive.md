@@ -23141,8 +23141,10 @@ the PR's e2e-full (the house rule: no local full suite per branch); a local run'
 
 The owner, 29 November: spare usage to "find and fill missing youtube videos, or correct poor ones". A time box
 (17:26 to 20:45), not a target. Seat clips, scratch `bjj-orchestrator/scratch/clips-1129/`, report
-`reports/clips-1129.md`. Three commits: 1/3 the source JSON of the new fronts, the replacement and the better starts;
-2/3 their regenerated pages; 3/3, droppable, the fronts that show another move or another seat lose `front`.
+`reports/clips-1129.md`. This version ships the gains only: 1/3 the source JSON of the new fronts, the replacement and
+the better starts; 2/3 their regenerated pages. A third commit that took `front` off 39 clips was reverted in the same
+PR (ruling CLIP2-R1): those removals are HELD for the owner on the branch `content-clips-1129-wrong`, not in this
+version.
 
 **Why captions.** On 16 Nov the title route was exhausted (1,462 cards searched, 36 clips; 922 "found none"): a title
 does not name a threat half or a micro-action escape, but the instructor says it. The mirror served captions all
@@ -23160,9 +23162,9 @@ only when both calls accept it, "wrong" only when two calls reject it on move, s
 
 **What shipped.** 9 cards got their first video (6 technique halves, 3 escape cards), 1 wrong front was replaced, 28
 fronts start where the move begins (two of those starts were proposed by the seat from the transcript and then judged
-twice), and 39 fronts lose `front` in 3/3 (29 of them threat halves; most often the video teaches the other seat, next it escapes the
-position the move ENDS in). 444 gap cards were searched (244 halves, 200 escape cards). Only
-on-demand dossier chunks move: 70 files, +831 B gzip; no eager or deferred byte.
+twice). 39 fronts the seat's read calls wrong (29 of them threat halves; most often the video teaches the other seat,
+next it escapes the position the move ENDS in) are held for the owner and still show here. 444 gap cards were searched (244 halves, 200 escape cards). Only
+on-demand dossier chunks move: 38 files, +840 B gzip; no eager or deferred byte.
 
 **A fault found in the tooling, fixed the same evening.** The mirror's video record carries an EMPTY description (119
 of 121 videos), so the sales rule read "(none)" and could not fail: a check that never ran read as a pass. Every pick
