@@ -23040,3 +23040,50 @@ leaves `_defendSub` set) passed every odds read, because both refresh paths now 
 on that assertion. Re-proofs: LL (setLayer forgets the stamp) and MM (no inside gold) red. Survey: 66 spec files that read the
 opening, the centre block or the label, or wait on the opening by time, run locally: 813 passed, the 8 reds legal-pages on the
 borrowed 10 Nov site (identical on dev's source), the 6 generated specs green.
+
+## v1.306.1 — restart-hygiene reads the player's transition cards once every card is settled; map-press presses a node only where a touch is all map (OPENFIX2, 29 Nov 2026)
+
+Dev's push run of e2e-full at d8ad1cfbe (PR #474's merge, run 46223566167) went red on shard 4: `restart-hygiene.spec.ts:88`,
+three own cards "shown NaN". Not a flake: OPENFIX1's rewrite waited until ONE own card showed a number and then read them all,
+while the refresh it calls restarts the choice values ("Calculating…"). Measured on that tree: 11 of 30 red locally; the
+previous spec on dev 5cfb6d604's tree 30 of 30 green, because it compared no card at all. Fixed in two steps, each found by
+running it 30 to 60 times: wait until every own card shows a number that is not stale (`data-choice-stale`, the previous figure
+shown while it updates: 55 shown, 52 true, 1 of 30), refresh, wait again; and compare TRANSITION cards only. A submission's
+Works % is the choice view's figure for the finish and differs from moveChance by 1 to 3 points (Ezekiel Choke 49 vs 48, Can
+Opener 21 vs 20, Heel Hook 27 vs 24, settled), which moves-mastery's spec already allows for by picking a transition; whether
+that difference is intended is left to its owners. The restart is rigged (Closed Guard Top, top seat). 60 of 60 green; re-proofs
+RH (the defense left armed) and PAINT (a card painted one point off) red. Spec only; no app change.
+
+**Then the class, not the next red (the orchestrator, 29 Nov: "Stop fixing one red per CI round").** PR #475's first run went
+red on shard 3 at 2a4a4ac7e: map-press-closes-page, its third CI red. Each red so far had one of three mechanisms. **W**, wall
+clock: the journeys pump the GAME clock, and what a landing sets off on the WALL clock (the reader module and its layout, deck
+fetches, the values worker) finished inside the old opening's ~10 pumps before `j.land` returned and does not inside ~4
+(land-layers, momentum, restart-hygiene's second form). **G**, game clock: the landing's after-effects that the longer arrival
+absorbed (moves-mastery's ripple, restart-hygiene's first form). **T**, a touch is an area: map-press pressed a node centre that
+was map at that pixel and 2-3 px below the collapsed question card; traced at 4x CPU, 3 of 3, nothing moved and every touch,
+pointer and click event of the tap went to the card's ✕ (Chromium's touch adjustment). Which node the spec picks depends on
+where the camera stands at the measure, which the shorter opening changed; DRAW2's CI had met it once before OPEN1. I had read
+it as W twice (OPENFIX1's reader-layout wait, then a full settle) and it stayed red 5 of 5 at 4x CPU with both. Fixed where the
+press point is chosen: `someNode(page, touch)` takes a node for a touch only where a 14 px ring around its centre is all map,
+the ring `bare` already used: 5 of 5 green at 4x.
+
+**W is the app's, measured in real time** (the app's own clock, a fresh visitor, CDP for CPU and link, 390x631, 3 to 8 runs a
+profile). The question card never moved. The Moves row makes two layout moves on every profile and both builds: a visible one as
+the film strip takes its place, and a re-placement when the reader module adopts it. At CPU 1x on a fast link the reader is in
+1.2-1.3 s before the rest and nothing moves after it. At 4x on a fast link the row vanishes and comes back 11-29 px higher AT the
+rest (3 of 3); at 1x on a 400 ms link it is re-placed just after (2 of 3); at 4x on that link it jumps 28-46 px while visible up to
+0.6 s after the rest (5 of 8) and is re-placed 0.7-1.5 s after. Dev's previous opening on that last profile: still after the rest,
+6 of 6, both moves over at least 1.3 s before it. So the faster opening comes to rest before its rows on a slow phone or link, and
+a tap on a move as the board stops can miss it. The journeys pump the game clock faster than any device runs the opening, so the
+suite is always that slow device, which is why W kept turning specs red. A wall-clock settle in `j.land` was built and held (the
+full core suite once 2,111 passed with 9 site-artefact reds, all green on CI's own site; gen 103 of 103; the five red files 265 of
+265 at 4x), and is NOT shipped: it would make the suite model a quick device and hide the move. The recommended fix is the app's
+(the landing holds, bounded, until its rows are placed), for its own PR. G stays in its two specs.
+
+**Survey** (a scan of every e2e/journeys and e2e/gen spec): `land` in 223 files, 14 pressing or reading within three lines of it;
+`boot` 308 and 19; `nextHand` 62 and 10; an `async` page.evaluate awaiting `hydrateDeck(s)` in 20; 40 files land while they route
+or hold a payload. `NG_CPU_THROTTLE=4` (DSL, CDP, off unless set) is how the 4x runs were made.
+
+**Stability, at 4x CPU (`NG_CPU_THROTTLE=4`), 5 repeats each, one worker:** the five files that went red after #474
+(land-layers, map-press-closes-page, momentum, moves-mastery, restart-hygiene) 265 of 265 on this tree; before the touch ring
+(on a tree that also had the settle) 5 of 265 red, all the map-press touch test.
