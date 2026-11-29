@@ -23040,3 +23040,16 @@ leaves `_defendSub` set) passed every odds read, because both refresh paths now 
 on that assertion. Re-proofs: LL (setLayer forgets the stamp) and MM (no inside gold) red. Survey: 66 spec files that read the
 opening, the centre block or the label, or wait on the opening by time, run locally: 813 passed, the 8 reds legal-pages on the
 borrowed 10 Nov site (identical on dev's source), the 6 generated specs green.
+
+## v1.306.1 — restart-hygiene reads the player's transition cards once every card is settled (OPENFIX2, 29 Nov 2026)
+
+Dev's push run of e2e-full at d8ad1cfbe (PR #474's merge, run 46223566167) went red on shard 4: `restart-hygiene.spec.ts:88`,
+three own cards "shown NaN". Not a flake: OPENFIX1's rewrite waited until ONE own card showed a number and then read them all,
+while the refresh it calls restarts the choice values ("Calculating…"). Measured on that tree: 11 of 30 red locally; the
+previous spec on dev 5cfb6d604's tree 30 of 30 green, because it compared no card at all. Fixed in two steps, each found by
+running it 30 to 60 times: wait until every own card shows a number that is not stale (`data-choice-stale`, the previous figure
+shown while it updates: 55 shown, 52 true, 1 of 30), refresh, wait again; and compare TRANSITION cards only. A submission's
+Works % is the choice view's figure for the finish and differs from moveChance by 1 to 3 points (Ezekiel Choke 49 vs 48, Can
+Opener 21 vs 20, Heel Hook 27 vs 24, settled), which moves-mastery's spec already allows for by picking a transition; whether
+that difference is intended is left to its owners. The restart is rigged (Closed Guard Top, top seat). 60 of 60 green; re-proofs
+RH (the defense left armed) and PAINT (a card painted one point off) red. Spec only; no app change.

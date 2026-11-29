@@ -99,24 +99,39 @@ test("odds refresh routes back to normal math after a defense is abandoned", asy
   await j.pick(options[0]) // attempt the finish from the established submission
   await j.advanceUntil("caught", 20000)
 
-  await page.evaluate(() => (window as any).__neural.resetRoll())
+  // the restart's start and seat rigged (OPENFIX2): an unrigged `start-pos` chose a different hand on every run (CLAUDE.md 6.3)
+  await j.rig("role", [0])
+  await page.evaluate(() => { const a = (window as any).__neural; a.rigStart(a.nodes.findIndex((n: any) => n.ty === "positions" && n.t === "Closed Guard Top")); a.resetRoll() })
   await j.advanceUntil("options_dealt", 20000)
   // THE PLAYER'S OWN CARDS, ONCE THEY CARRY THEIR ODDS (OPEN1). This read used to be one fixed second after the deal: on the
   // old 9.4 s opening that was before the faint board's cards existed, so it compared NOTHING and passed (0 cards, measured on
   // dev 5cfb6d604). At x0.4 the hand is up within that second and the loop met the OPPONENT's threat cards, whose odds are
   // the authored base by design (`choiceChance`: "opponent previews show the authored base"), never the player's moveChance.
   // The claim is the player's math, so it reads the player's cards, waits for them, and refuses an empty comparison.
-  const own = () => page.evaluate(() => ((window as any).__neural._optionCards || []).filter((oc: any) => !oc.opt.threat && /^\d+$/.test(oc.card.querySelector(".ngodds")?.textContent || "")).length)
-  for (let i = 0; i < 50 && !(await own()); i++) await j.advance(200)
+  // EVERY OWN CARD PAINTED AND SETTLED, not one (OPENFIX2). OPENFIX1 waited until ONE own card showed a number and then read them
+  // all, and the refresh below restarts the choice values: cards still "Calculating…" read as NaN (red on dev's push run at
+  // d8ad1cfbe, run 46223566167, 3 cards; 11 of 30 locally on that tree). And a number can be the PREVIOUS one, shown on purpose
+  // while it updates (`data-choice-stale`: 55 shown, 52 true, 1 of 30 with only the first half of this fix). So: wait until
+  // every own card shows a number that is not stale, refresh, and wait for that again.
+  const painted = () => page.evaluate(() => {
+    const own = ((window as any).__neural._optionCards || []).filter((oc: any) => !oc.opt.threat && oc.card.querySelector(".ngodds"))
+    return own.length > 0 && own.every((oc: any) => { const el = oc.card.querySelector(".ngodds"); return /^\d+$/.test(el.textContent || "") && !el.hasAttribute("data-choice-stale") })
+  })
+  const allPainted = (why: string) => expect.poll(async () => { await j.advance(100); return painted() }, { message: why, timeout: 60000 }).toBe(true)
+  await allPainted("premise: every one of the player's own cards shows its odds, settled")
+  await page.evaluate(() => (window as any).__neural.refreshOptionOdds()) // the poisoned path rerouted this to escapeChance before the fix
+  await allPainted("premise: ...and shows them again after the refresh")
 
-  // every visible card's % must equal moveChance (escape math would diverge)
+  // every visible TRANSITION card's % must equal moveChance (escape math would diverge). A transition's Move % is the move's own
+  // odds; a submission's Works % is the choice view's figure for the finish, which can differ from moveChance (measured on
+  // this tree: Ezekiel Choke 49 vs 48, Can Opener 21 vs 20, Heel Hook 27 vs 24, settled, not stale; moves-mastery.spec.ts picks
+  // a transition for the same reason), so only transitions state this claim
   const r = await page.evaluate(() => {
     const a = (window as any).__neural
-    a.refreshOptionOdds() // the poisoned path rerouted this to escapeChance before the fix
     const out: string[] = []
     let compared = 0
     for (const oc of a._optionCards || []) {
-      if (oc.opt.threat) continue
+      if (oc.opt.threat || oc.node.ty !== "transitions") continue
       const el = oc.card.querySelector(".ngodds")
       if (!el) continue
       const shown = parseInt(el.textContent, 10)
@@ -126,7 +141,7 @@ test("odds refresh routes back to normal math after a defense is abandoned", asy
     }
     return { out, compared }
   })
-  expect(r.compared, "premise: the player's own cards were compared (on dev 5cfb6d604 this read compared none and passed)").toBeGreaterThan(0)
+  expect(r.compared, "premise: the player's own transition cards were compared (on dev 5cfb6d604 this read compared none and passed)").toBeGreaterThan(0)
   expect(r.out).toEqual([])
   // ...and the routing itself (OPENFIX1): both refresh paths now paint a threat card with the same `choiceChance`, and the
   // player's cards are stamped by the choice view, so a restart that left the defense armed changes no card's text (mutant
