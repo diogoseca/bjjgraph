@@ -301,6 +301,16 @@ test("the card's seal and the map's gold: known, then the flashcards learned too
   // v1.272.0: was "level 1 on the card: the 1px gold border and a .5px ring" ({ attr: "", border: "1px rgba(232, 196, 106, 0.9)", ring: "0.5" })
   // v1.280.0: was "known on the card: the filled seal" ({ seal: "known" })
   await expect.poll(() => ring(page), { message: "recalled on the card: the ring, on the ordinary border" }).toEqual({ seal: "recalled", disc: true, border: "ordinary" })
+  // ...on a map whose landing light is over (OPEN1). The landing's ripple flares the dealt orbs one after another for
+  // seconds, each glow lasting 1.9 s; the old 9.4 s opening let it finish before this point, and at x0.4 it was still
+  // running here (18 ripples to go, 7 orbs lit), its light under the known orb's gold so fewer of its pixels read gold
+  // (86 -> 128 against dev's 89 -> 140). Pumped out on the game clock, the counts are dev's (89 -> 139).
+  for (let i = 0; i < 60; i++) {
+    const lit = await page.evaluate(() => { const a = (window as W).__neural; return (a.ripples || []).length > 0 || a.nodes.some((n: W) => n.lit != null && a.now - n.lit < 3.2) })
+    if (!lit) break
+    await j.advance(250)
+  }
+  expect(await page.evaluate(() => { const a = (window as W).__neural; return (a.ripples || []).length + a.nodes.filter((n: W) => n.lit != null && a.now - n.lit < 3.2).length }), "premise: the landing's light is over").toBe(0)
   // the seeded known move (DUE) is gold on the map too: its own window, so nothing else may change
   const m1 = await mapGold(page, ids.y, ids.u, [DUE])
   expect(m1.repeat, "the frame is deterministic (control)").toBe(0)

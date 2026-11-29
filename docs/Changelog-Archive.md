@@ -23024,3 +23024,19 @@ show exactly one, at 390x631, 390x844 and 1440x900.
 **Payload.** Eager gzip 395,264 → 396,907 B (+1,643; 3,093 under the action line, +4,040 against the committed baseline,
 inside the 5,000 delta cap), both measured here with `check_payload_budget.py` on the same served site; exit 0. No ceiling or
 baseline moved. `docs/Neural.md`'s paragraph rewritten in place, 27 characters shorter. App rows re-seeded last.
+
+### v1.306.0, OPENFIX1 — PR #474's three e2e-full reds were stale specs, each reading at an instant the old opening set
+
+All three reproduced locally and passed on dev 5cfb6d604's own source; none was an app break. **land-layers** ("the choice
+survives a reload"): `j.land` returns on the game clock, ~6 s sooner at x0.4, before the reader (a deferred module, wall clock)
+had laid out the card it adopted (x 259, then 235 a frame later); `clickByMouse` measured the old spot and pressed the map behind
+the ✕ (`land_q_declined:bg`, the roll closed), so no stamp. Fixed with `readerLayoutSettled()` before the press (CLAUDE.md 6.3).
+**moves-mastery** ("the map's gold", 86 -> 128 against > 129): the landing's ripple still flared the dealt orbs at the
+measurement (18 to go, 7 lit), its light under the gold; the old opening let it finish. Pumped out first: 89 -> 139, dev's
+numbers. **restart-hygiene** ("odds refresh routes back to normal math"): on dev its read compared NO card (the hand was empty,
+the board still faint); at x0.4 it met the opponent's threat cards, whose odds are the authored base by design. Now the
+player's cards only, waited for, a non-empty premise, and the disarmed defense read where it lives: mutant RH (a restart that
+leaves `_defendSub` set) passed every odds read, because both refresh paths now paint the same `choiceChance`; it is red only
+on that assertion. Re-proofs: LL (setLayer forgets the stamp) and MM (no inside gold) red. Survey: 66 spec files that read the
+opening, the centre block or the label, or wait on the opening by time, run locally: 813 passed, the 8 reds legal-pages on the
+borrowed 10 Nov site (identical on dev's source), the 6 generated specs green.

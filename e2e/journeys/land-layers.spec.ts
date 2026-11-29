@@ -233,6 +233,11 @@ test("the choice survives a reload (persisted, read live at the next landing)", 
   const j = journey(page)
   await j.boot("/")
   await j.land("Mount Top")
+  // the press waits for the reader's layout (CLAUDE.md 6.3, `clickByMouse` before a layout settles). OPEN1: `j.land` returns on
+  // the game clock, and with the opening x0.4 it returns about 6 s of game time sooner, before the reader (a deferred module,
+  // wall clock) has finished laying out the card it adopted: the card stood 24 px right of its place for one frame, the press
+  // measured there and landed on the map behind the ✕ (`land_q_declined:bg`, the roll closed), so no stamp was written
+  await j.readerLayoutSettled()
   // through the real handle, and through setLayer's OWN save — no _flushSave here, so a writer
   // that forgets `this.set` (M2) leaves nothing for the next boot to find
   await j.clickByMouse("[data-land-close]", "the card's ✕")

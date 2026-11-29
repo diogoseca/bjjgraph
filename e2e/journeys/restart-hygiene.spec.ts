@@ -101,21 +101,35 @@ test("odds refresh routes back to normal math after a defense is abandoned", asy
 
   await page.evaluate(() => (window as any).__neural.resetRoll())
   await j.advanceUntil("options_dealt", 20000)
-  await j.advance(1000)
+  // THE PLAYER'S OWN CARDS, ONCE THEY CARRY THEIR ODDS (OPEN1). This read used to be one fixed second after the deal: on the
+  // old 9.4 s opening that was before the faint board's cards existed, so it compared NOTHING and passed (0 cards, measured on
+  // dev 5cfb6d604). At x0.4 the hand is up within that second and the loop met the OPPONENT's threat cards, whose odds are
+  // the authored base by design (`choiceChance`: "opponent previews show the authored base"), never the player's moveChance.
+  // The claim is the player's math, so it reads the player's cards, waits for them, and refuses an empty comparison.
+  const own = () => page.evaluate(() => ((window as any).__neural._optionCards || []).filter((oc: any) => !oc.opt.threat && /^\d+$/.test(oc.card.querySelector(".ngodds")?.textContent || "")).length)
+  for (let i = 0; i < 50 && !(await own()); i++) await j.advance(200)
 
   // every visible card's % must equal moveChance (escape math would diverge)
-  const mismatches = await page.evaluate(() => {
+  const r = await page.evaluate(() => {
     const a = (window as any).__neural
     a.refreshOptionOdds() // the poisoned path rerouted this to escapeChance before the fix
     const out: string[] = []
+    let compared = 0
     for (const oc of a._optionCards || []) {
+      if (oc.opt.threat) continue
       const el = oc.card.querySelector(".ngodds")
       if (!el) continue
       const shown = parseInt(el.textContent, 10)
       const truth = Math.round(a.moveChance(oc.node) * 100)
+      compared++
       if (shown !== truth) out.push(`${oc.node.t}: shown ${shown} vs moveChance ${truth}`)
     }
-    return out
+    return { out, compared }
   })
-  expect(mismatches).toEqual([])
+  expect(r.compared, "premise: the player's own cards were compared (on dev 5cfb6d604 this read compared none and passed)").toBeGreaterThan(0)
+  expect(r.out).toEqual([])
+  // ...and the routing itself (OPENFIX1): both refresh paths now paint a threat card with the same `choiceChance`, and the
+  // player's cards are stamped by the choice view, so a restart that left the defense armed changes no card's text (mutant
+  // RH: `clearEngagement` without `_defendSub = null` passed every read above). The disarmed defense is read where it lives.
+  expect(await page.evaluate(() => (window as any).__neural._defendSub ?? null), "the abandoned defense is disarmed: odds refresh by the normal path").toBeNull()
 })

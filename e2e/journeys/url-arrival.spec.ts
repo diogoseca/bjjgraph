@@ -251,7 +251,7 @@ test("answering the landing card starts play, and only then can the roll reach h
 test("the front door is untouched — / still deals its own first impression", async ({ page }) => {
   const j = journey(page)
   await j.boot("/")
-  await j.advance(10200) // intro 3.2s + the staged arrival 6.2s (v1.168.0) + the deal
+  await j.advance(10200) // past the opening and the deal (3.7 s since OPEN1, was intro 3.2s + the staged arrival 6.2s)
   const a = await arrival(page)
   expect(a.seeded, "no node was named, so nothing was seeded").toBe(false)
   expect(a.paused, "and the roll is running, as it always has been").toBe(false)
