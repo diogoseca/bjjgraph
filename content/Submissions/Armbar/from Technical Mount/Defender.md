@@ -222,7 +222,7 @@ The critical defensive principle is that a bent arm cannot be armbarred. As long
 
 </div>
 
-<div class="film-clip">
+<div class="film-clip film-clip--vertical">
 
 ![](https://www.youtube.com/watch?v=kNdKfUdgO4I)
 

@@ -206,7 +206,7 @@ Defensive strategy follows a time-based hierarchy: prevent the initial arm isola
 <p class="section-subtitle">Watch Spinning Armbar from Closed Guard (Defender) in action — curated instructionals</p>
 
 
-<div class="film-clip">
+<div class="film-clip film-clip--vertical">
 
 ![](https://www.youtube.com/watch?v=kNdKfUdgO4I)
 

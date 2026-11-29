@@ -191,7 +191,7 @@ As the top player in flattened half guard, your opponent's underhook recovery at
 <p class="section-subtitle">Watch Underhook Recovery from Flattened (Defender) in action — curated instructionals</p>
 
 
-<div class="film-clip">
+<div class="film-clip film-clip--vertical">
 
 ![](https://www.youtube.com/watch?v=dOdO6xJ-TcU)
 
