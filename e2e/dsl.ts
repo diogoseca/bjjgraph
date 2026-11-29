@@ -1217,8 +1217,9 @@ export class Journey {
       if (idx < 0) throw new Error(`position not found: ${pos}`);
       a.rigStart(idx); // test rail: next startRoll begins here (deterministic role=top)
     }, position);
-    // intro (3.2s) + the staged arrival (6.2s, v1.168.0: kicker → name → hand-off) + landing +
-    // options dealt — pump until the hand exists
+    // the opening (3.7 s to rest since OPEN1; was the intro's 3.2 s + the staged arrival's 6.2 s) + landing + options
+    // dealt — pump until the hand exists. It returns on the GAME clock: the reader (a deferred module, wall clock) may still
+    // be laying out what it adopted, so a press right after this waits for `readerLayoutSettled()` (CLAUDE.md 6.3)
     for (let i = 0; i < 16; i++) {
       await this.advance(1000);
       const ready = await this.page.evaluate(() => {

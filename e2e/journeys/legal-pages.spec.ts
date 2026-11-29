@@ -166,7 +166,7 @@ for (const vp of VIEWPORTS) {
         const s = await expectPageBox(page, path, path)
         j.releasePayload("graph-data.json")
         await page.waitForFunction(() => { const a = (window as W).__neural; return !!a?.nodes?.length && typeof a.advance === "function" }, undefined, { timeout: 120_000 })
-        await j.advance(4000)   // past the intro's hand-over (3.2 s), where an arrival on "/" deals its first hand
+        await j.advance(4000)   // past the intro's hand-over (1.3 s on "/" since OPEN1, 3.2 s elsewhere), where an arrival on "/" deals its first hand
         const r = await roll(page)
         expect({ path: r.path, title: r.title }, `${path}: its own address and the server's title`).toEqual({ path, title: s.tab })
         expect({ hold: r.hold, pos: r.pos, hand: r.hand, landCard: r.landCard, decision: r.decision }, `${path}: the hold: nothing dealt, no question clock`)

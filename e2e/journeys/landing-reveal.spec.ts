@@ -92,7 +92,8 @@ for (const viewport of [{ width: 1440, height: 900 }, { width: 390, height: 844 
         const idx = a.nodes.findIndex((n: any) => n.id === 'Positions/Half-Guard');
         if (idx < 0) throw new Error('Half Guard Top missing');
         a.rigStart(idx); a.rig('role', [0]); a.lastInteract = a.now; a.resetRoll();
-        return { path: location.pathname, focus: a.focusIdx, history: history.length, kicker: a.NG_ARRIVE_KICKER };
+        // the restart's own reveal (OPEN1): its kicker, or longer when its breath out from this landing outlasts it (`op.kick`)
+        return { path: location.pathname, focus: a.focusIdx, history: history.length, kicker: a._camOpen?.kick ?? a.NG_ARRIVE_KICKER };
       });
       expect(before.focus).toBe(-1);
       await j.advance(before.kicker * 1000 - 100);
