@@ -113,7 +113,8 @@ const someNode = (page: Page) => page.evaluate(() => {
       const x = rect.left + a.W / 2 + (n.x - a.cam.cx) * s, y = rect.top + a.H / 2 + (ly(n) - a.cam.cy) * s
       if (x < 20 || y < 46 || x > innerWidth - 20 || y > innerHeight - 20 || document.elementFromPoint(x, y) !== a.canvas) continue
       a._hover = null; a._updateHover({ type: "pointerup", clientX: x, clientY: y })
-      if (a._hover?.idx === n.idx) return { x, y, idx: n.idx as number, id: n.id as string }
+      // `pending`: the reader had a layout frame still to run when this point was measured (CLAUDE.md 6.3); `whole` settles it
+      if (a._hover?.idx === n.idx) return { x, y, idx: n.idx as number, id: n.id as string, pending: !!a._reader?.layoutFrame }
     }
     return null
   } finally { a._hover = was }
@@ -212,7 +213,17 @@ for (const size of SIZES) {
     }
     /** the page back whole after a history step or a press (the reader and its parts settle over a few frames) */
     const whole = async (page: Page, why: string) => {
-      await expect.poll(async () => { await frames(page, 300); const s = await seen(page); return !!s && s.sections > 3 && s.question && s.hand > 0 && !s.roam }, { message: why, timeout: 30000 }).toBe(true)
+      try {
+        await expect.poll(async () => { await frames(page, 300); const s = await seen(page); return !!s && s.sections > 3 && s.question && s.hand > 0 && !s.roam }, { message: why, timeout: 30000 }).toBe(true)
+      } catch (e) {
+        // SAY WHAT HAPPENED (OPENFIX1): CI's two reds here left only "false"; the page, its seen parts and the last beats name it
+        const at = await page.evaluate(() => { const a = (window as W).__neural; return { path: location.pathname, beats: (a?.beats || []).slice(-10).map((b: W) => b.beat + (b.layer ? ":" + b.layer : "") + (b.src ? ":" + b.src : "") + (b.reason ? ":" + b.reason : "")) } }).catch(() => null)
+        throw new Error(`${why}: ${JSON.stringify({ seen: await seen(page).catch(() => null), ...at })}\n${(e as Error).message}`)
+      }
+      // ...and laid out: the next press is MEASURED on this page (`someNode`, `bare`), and a press measured before the reader's
+      // pending layout frame lands where that frame then puts a control (CLAUDE.md 6.3). OPENFIX1: on CI's timing (2 of 2 at
+      // 38d10df81, once on DRAW2's before it) the second node's press left the page standing with its question card gone
+      await journey(page).readerLayoutSettled()
       return seen(page)
     }
     /** the map alone, on a remounted app whose opening is over (so "no roll" is said after the root's own boot would have dealt one) */
@@ -509,6 +520,7 @@ for (const size of SIZES) {
       const n2 = await page.evaluate(() => location.pathname)
       node = await someNode(page)
       expect(node, "premise: another node is drawn and pressable").not.toBeNull()
+      console.log(`[map-press] the second node: ${node!.id} at ${Math.round(node!.x)},${Math.round(node!.y)}, the reader's layout pending: ${node!.pending}`)
       await press(page, node!)
       await whole(page, "premise: the second node's page opens")
       const d = await twoMoves(page, j)
