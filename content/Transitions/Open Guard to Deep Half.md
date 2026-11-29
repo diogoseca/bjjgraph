@@ -36,6 +36,27 @@ description: "Learn Open Guard to Deep Half transition in BJJ. Step-by-step exec
 
 
 
+<!-- Schema Markup - VideoObject (curated film-study clips) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "Open Guard to Deep Half \u2014 Film Study",
+  "itemListElement": [
+    {
+      "@type": "VideoObject",
+      "position": 1,
+      "name": "Deep Half-Guard Sweep From Open Guard Knee Cut Attempt",
+      "description": "Open Guard to Deep Half film study: Deep Half-Guard Sweep From Open Guard Knee Cut Attempt.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/fwDc07B1UTQ/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/fwDc07B1UTQ?start=57",
+      "url": "https://www.youtube.com/watch?v=fwDc07B1UTQ",
+      "duration": "PT142S"
+    }
+  ]
+}
+</script>
+
 
 
 <script type="application/ld+json">
@@ -74,6 +95,24 @@ The open guard to deep half pathway is most effective against opponents who comm
 
 </section>
 
+
+<section id="film-study" class="content-section">
+
+## Film Study
+
+<p class="section-subtitle">Watch Open Guard to Deep Half in action — curated instructionals</p>
+
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=fwDc07B1UTQ&start=57)
+
+<p class="clip-credit"><strong>Deep Half-Guard Sweep From Open Guard Knee Cut Attempt</strong> · 2:22 · <a href="https://www.youtube.com/watch?v=fwDc07B1UTQ&t=57s" rel="noopener">Watch on YouTube from 0:57</a></p>
+
+</div>
+
+
+</section>
 
 
 <section id="possible-outcomes" class="content-section">

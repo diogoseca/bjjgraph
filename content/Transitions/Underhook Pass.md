@@ -49,7 +49,7 @@ description: "Master the Underhook Pass from Half Guard. Complete guide with ste
       "name": "Half Guard Passing - Basic Under Hook \u0026 Cross Face PLUS CONCEPTS",
       "description": "Underhook Pass film study: Half Guard Passing - Basic Under Hook \u0026 Cross Face PLUS CONCEPTS.",
       "thumbnailUrl": "https://i.ytimg.com/vi/rL6lzwo0W8U/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/rL6lzwo0W8U",
+      "embedUrl": "https://www.youtube.com/embed/rL6lzwo0W8U?start=124",
       "url": "https://www.youtube.com/watch?v=rL6lzwo0W8U",
       "duration": "PT780S"
     }
@@ -105,9 +105,9 @@ The Underhook Pass integrates naturally with other pressure passing sequences, c
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=rL6lzwo0W8U)
+![](https://www.youtube.com/watch?v=rL6lzwo0W8U&start=124)
 
-<p class="clip-credit"><strong>Half Guard Passing - Basic Under Hook &amp; Cross Face PLUS CONCEPTS</strong> · 13:00 · <a href="https://www.youtube.com/watch?v=rL6lzwo0W8U" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Half Guard Passing - Basic Under Hook &amp; Cross Face PLUS CONCEPTS</strong> · 13:00 · <a href="https://www.youtube.com/watch?v=rL6lzwo0W8U&t=124s" rel="noopener">Watch on YouTube from 2:04</a></p>
 
 </div>
 

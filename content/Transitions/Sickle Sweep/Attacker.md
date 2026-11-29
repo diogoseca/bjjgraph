@@ -183,7 +183,7 @@ description: "How to execute the Sickle Sweep from De La Riva Guard in BJJ. Atta
       "name": "De La Riva open Guard - to the Tripod and the Sickle Sweep.",
       "description": "Sickle Sweep (Attacker) film study: De La Riva open Guard - to the Tripod and the Sickle Sweep..",
       "thumbnailUrl": "https://i.ytimg.com/vi/hc36A8soSKQ/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/hc36A8soSKQ",
+      "embedUrl": "https://www.youtube.com/embed/hc36A8soSKQ?start=128",
       "url": "https://www.youtube.com/watch?v=hc36A8soSKQ",
       "duration": "PT248S"
     }
@@ -217,9 +217,9 @@ The Sickle Sweep serves as a cornerstone technique in modern De La Riva Guard sy
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=hc36A8soSKQ)
+![](https://www.youtube.com/watch?v=hc36A8soSKQ&start=128)
 
-<p class="clip-credit"><strong>De La Riva open Guard - to the Tripod and the Sickle Sweep.</strong> · 4:08 · <a href="https://www.youtube.com/watch?v=hc36A8soSKQ" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>De La Riva open Guard - to the Tripod and the Sickle Sweep.</strong> · 4:08 · <a href="https://www.youtube.com/watch?v=hc36A8soSKQ&t=128s" rel="noopener">Watch on YouTube from 2:08</a></p>
 
 </div>
 

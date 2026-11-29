@@ -169,7 +169,7 @@ description: "How to defend and counter the Bridge and Roll escape from mount in
       "name": "maintaining mount - preventing the bridge escape",
       "description": "Bridge and Roll (Defender) film study: maintaining mount - preventing the bridge escape.",
       "thumbnailUrl": "https://i.ytimg.com/vi/0dzzXGjWKWI/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/0dzzXGjWKWI",
+      "embedUrl": "https://www.youtube.com/embed/0dzzXGjWKWI?start=38",
       "url": "https://www.youtube.com/watch?v=0dzzXGjWKWI",
       "duration": "PT337S"
     }
@@ -199,9 +199,9 @@ Defending the Bridge and Roll from the top mount position requires understanding
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=0dzzXGjWKWI)
+![](https://www.youtube.com/watch?v=0dzzXGjWKWI&start=38)
 
-<p class="clip-credit"><strong>maintaining mount - preventing the bridge escape</strong> · 5:37 · <a href="https://www.youtube.com/watch?v=0dzzXGjWKWI" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>maintaining mount - preventing the bridge escape</strong> · 5:37 · <a href="https://www.youtube.com/watch?v=0dzzXGjWKWI&t=38s" rel="noopener">Watch on YouTube from 0:38</a></p>
 
 </div>
 

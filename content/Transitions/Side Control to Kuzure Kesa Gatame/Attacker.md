@@ -189,7 +189,7 @@ description: "How to execute the transition from side control to Kuzure Kesa Gat
       "name": "Side Control to Sideways Side Control (Kuzure Kesa Gatame) Transition Drill\u2026",
       "description": "Side Control to Kuzure Kesa Gatame (Attacker) film study: Side Control to Sideways Side Control (Kuzure Kesa Gatame) Transition Drill\u2026.",
       "thumbnailUrl": "https://i.ytimg.com/vi/suuUxpNKU5g/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/suuUxpNKU5g",
+      "embedUrl": "https://www.youtube.com/embed/suuUxpNKU5g?start=132",
       "url": "https://www.youtube.com/watch?v=suuUxpNKU5g",
       "duration": "PT296S"
     }
@@ -219,9 +219,9 @@ Executing the transition to Kuzure Kesa Gatame from side control centers on one 
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=suuUxpNKU5g)
+![](https://www.youtube.com/watch?v=suuUxpNKU5g&start=132)
 
-<p class="clip-credit"><strong>Side Control to Sideways Side Control (Kuzure Kesa Gatame) Transition Drill…</strong> · 4:56 · <a href="https://www.youtube.com/watch?v=suuUxpNKU5g" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Side Control to Sideways Side Control (Kuzure Kesa Gatame) Transition Drill…</strong> · 4:56 · <a href="https://www.youtube.com/watch?v=suuUxpNKU5g&t=132s" rel="noopener">Watch on YouTube from 2:12</a></p>
 
 </div>
 

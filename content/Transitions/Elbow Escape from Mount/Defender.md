@@ -163,7 +163,7 @@ description: "Defend against the Elbow Escape from Mount by maintaining pressure
       "name": "maintaining mount - preventing the elbow escape",
       "description": "Elbow Escape from Mount (Defender) film study: maintaining mount - preventing the elbow escape.",
       "thumbnailUrl": "https://i.ytimg.com/vi/iS017eyM0eQ/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/iS017eyM0eQ",
+      "embedUrl": "https://www.youtube.com/embed/iS017eyM0eQ?start=54",
       "url": "https://www.youtube.com/watch?v=iS017eyM0eQ",
       "duration": "PT264S"
     }
@@ -193,9 +193,9 @@ Defending against the Elbow Escape from Mount means maintaining your dominant mo
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=iS017eyM0eQ)
+![](https://www.youtube.com/watch?v=iS017eyM0eQ&start=54)
 
-<p class="clip-credit"><strong>maintaining mount - preventing the elbow escape</strong> · 4:24 · <a href="https://www.youtube.com/watch?v=iS017eyM0eQ" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>maintaining mount - preventing the elbow escape</strong> · 4:24 · <a href="https://www.youtube.com/watch?v=iS017eyM0eQ&t=54s" rel="noopener">Watch on YouTube from 0:54</a></p>
 
 </div>
 

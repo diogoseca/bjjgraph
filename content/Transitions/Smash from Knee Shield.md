@@ -36,6 +36,27 @@ description: "Master the Smash from Knee Shield pass in BJJ. Complete guide to c
 
 
 
+<!-- Schema Markup - VideoObject (curated film-study clips) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "Smash from Knee Shield \u2014 Film Study",
+  "itemListElement": [
+    {
+      "@type": "VideoObject",
+      "position": 1,
+      "name": "How to Smash the Knee Shield \u2013 Pressure Passing for No-Gi Grapplers",
+      "description": "Smash from Knee Shield film study: How to Smash the Knee Shield \u2013 Pressure Passing for No-Gi Grapplers.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/_9l1Lc6Zgqg/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/_9l1Lc6Zgqg?start=168",
+      "url": "https://www.youtube.com/watch?v=_9l1Lc6Zgqg",
+      "duration": "PT679S"
+    }
+  ]
+}
+</script>
+
 
 
 <script type="application/ld+json">
@@ -74,6 +95,24 @@ Strategically, the smash from knee shield occupies a critical role in the guard 
 
 </section>
 
+
+<section id="film-study" class="content-section">
+
+## Film Study
+
+<p class="section-subtitle">Watch Smash from Knee Shield in action — curated instructionals</p>
+
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=_9l1Lc6Zgqg&start=168)
+
+<p class="clip-credit"><strong>How to Smash the Knee Shield – Pressure Passing for No-Gi Grapplers</strong> · 11:19 · <a href="https://www.youtube.com/watch?v=_9l1Lc6Zgqg&t=168s" rel="noopener">Watch on YouTube from 2:48</a></p>
+
+</div>
+
+
+</section>
 
 
 <section id="possible-outcomes" class="content-section">

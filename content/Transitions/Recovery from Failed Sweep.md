@@ -49,7 +49,7 @@ description: "Master the recovery from a failed sweep in BJJ. Convert unsuccessf
       "name": "Open Guard Sweep Failed Koala To Ankle Pick",
       "description": "Recovery from Failed Sweep film study: Open Guard Sweep Failed Koala To Ankle Pick.",
       "thumbnailUrl": "https://i.ytimg.com/vi/WnRVGlhBSAw/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/WnRVGlhBSAw",
+      "embedUrl": "https://www.youtube.com/embed/WnRVGlhBSAw?start=33",
       "url": "https://www.youtube.com/watch?v=WnRVGlhBSAw",
       "duration": "PT152S"
     }
@@ -105,9 +105,9 @@ The scramble from failed sweep also serves as a critical mental framework. Pract
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=WnRVGlhBSAw)
+![](https://www.youtube.com/watch?v=WnRVGlhBSAw&start=33)
 
-<p class="clip-credit"><strong>Open Guard Sweep Failed Koala To Ankle Pick</strong> · 2:32 · <a href="https://www.youtube.com/watch?v=WnRVGlhBSAw" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Open Guard Sweep Failed Koala To Ankle Pick</strong> · 2:32 · <a href="https://www.youtube.com/watch?v=WnRVGlhBSAw&t=33s" rel="noopener">Watch on YouTube from 0:33</a></p>
 
 </div>
 

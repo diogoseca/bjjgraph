@@ -49,7 +49,7 @@ description: "Master the side control to Kesa Gatame transition in BJJ. Step-by-
       "name": "Side Control - Kesa-gatame Series",
       "description": "Side Control to Kesa Gatame film study: Side Control - Kesa-gatame Series.",
       "thumbnailUrl": "https://i.ytimg.com/vi/k5V2_rdKXW8/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/k5V2_rdKXW8",
+      "embedUrl": "https://www.youtube.com/embed/k5V2_rdKXW8?start=30",
       "url": "https://www.youtube.com/watch?v=k5V2_rdKXW8",
       "duration": "PT172S"
     }
@@ -105,9 +105,9 @@ The critical element of this transition is the hip rotation: the top player must
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=k5V2_rdKXW8)
+![](https://www.youtube.com/watch?v=k5V2_rdKXW8&start=30)
 
-<p class="clip-credit"><strong>Side Control - Kesa-gatame Series</strong> · 2:52 · <a href="https://www.youtube.com/watch?v=k5V2_rdKXW8" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Side Control - Kesa-gatame Series</strong> · 2:52 · <a href="https://www.youtube.com/watch?v=k5V2_rdKXW8&t=30s" rel="noopener">Watch on YouTube from 0:30</a></p>
 
 </div>
 

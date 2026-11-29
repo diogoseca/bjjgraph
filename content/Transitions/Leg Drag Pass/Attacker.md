@@ -183,7 +183,7 @@ description: "How to execute Leg Drag Pass in BJJ. Attacking perspective with se
       "name": "Headquarters Position - Leg Drag",
       "description": "Leg Drag Pass (Attacker) film study: Headquarters Position - Leg Drag.",
       "thumbnailUrl": "https://i.ytimg.com/vi/RZ9cDa-7s1o/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/RZ9cDa-7s1o",
+      "embedUrl": "https://www.youtube.com/embed/RZ9cDa-7s1o?start=26",
       "url": "https://www.youtube.com/watch?v=RZ9cDa-7s1o",
       "duration": "PT550S"
     }
@@ -213,9 +213,9 @@ The Leg Drag Pass is one of the most fundamental and high-percentage guard passi
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=RZ9cDa-7s1o)
+![](https://www.youtube.com/watch?v=RZ9cDa-7s1o&start=26)
 
-<p class="clip-credit"><strong>Headquarters Position - Leg Drag</strong> · 9:10 · <a href="https://www.youtube.com/watch?v=RZ9cDa-7s1o" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Headquarters Position - Leg Drag</strong> · 9:10 · <a href="https://www.youtube.com/watch?v=RZ9cDa-7s1o&t=26s" rel="noopener">Watch on YouTube from 0:26</a></p>
 
 </div>
 

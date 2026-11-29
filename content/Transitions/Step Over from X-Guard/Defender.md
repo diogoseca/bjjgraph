@@ -142,6 +142,27 @@ description: "Defend and counter the Step Over pass from X-Guard. Recognition cu
 
 
 
+<!-- Schema Markup - VideoObject (curated film-study clips) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "Step Over from X-Guard (Defender) \u2014 Film Study",
+  "itemListElement": [
+    {
+      "@type": "VideoObject",
+      "position": 1,
+      "name": "X-Guard Stepover Counter Sweep",
+      "description": "Step Over from X-Guard (Defender) film study: X-Guard Stepover Counter Sweep.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/kfBDdx0t_fo/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/kfBDdx0t_fo",
+      "url": "https://www.youtube.com/watch?v=kfBDdx0t_fo",
+      "duration": "PT70S"
+    }
+  ]
+}
+</script>
+
 
 
 <main class="content-wrapper" style="display: flex; flex-direction: column;">
@@ -154,6 +175,24 @@ As the defender in X-Guard bottom when the top player attempts the Step Over pas
 
 </section>
 
+
+<section id="film-study" class="content-section">
+
+## Film Study
+
+<p class="section-subtitle">Watch Step Over from X-Guard (Defender) in action — curated instructionals</p>
+
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=kfBDdx0t_fo)
+
+<p class="clip-credit"><strong>X-Guard Stepover Counter Sweep</strong> · 1:10 · <a href="https://www.youtube.com/watch?v=kfBDdx0t_fo" rel="noopener">Watch on YouTube</a></p>
+
+</div>
+
+
+</section>
 
 
 <section id="recognition-cues" class="content-section">

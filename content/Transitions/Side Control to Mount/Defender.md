@@ -163,7 +163,7 @@ description: "How to defend against Side Control to Mount in BJJ. Recognition cu
       "name": "Preventing the Mount from Side Control.",
       "description": "Side Control to Mount (Defender) film study: Preventing the Mount from Side Control..",
       "thumbnailUrl": "https://i.ytimg.com/vi/zPaf6wCX1OE/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/zPaf6wCX1OE",
+      "embedUrl": "https://www.youtube.com/embed/zPaf6wCX1OE?start=30",
       "url": "https://www.youtube.com/watch?v=zPaf6wCX1OE",
       "duration": "PT230S"
     }
@@ -193,9 +193,9 @@ Defending the side control to mount transition is one of the most critical defen
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=zPaf6wCX1OE)
+![](https://www.youtube.com/watch?v=zPaf6wCX1OE&start=30)
 
-<p class="clip-credit"><strong>Preventing the Mount from Side Control.</strong> · 3:50 · <a href="https://www.youtube.com/watch?v=zPaf6wCX1OE" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Preventing the Mount from Side Control.</strong> · 3:50 · <a href="https://www.youtube.com/watch?v=zPaf6wCX1OE&t=30s" rel="noopener">Watch on YouTube from 0:30</a></p>
 
 </div>
 

@@ -189,7 +189,7 @@ description: "How to execute Double Under Pass in BJJ. Attacking perspective wit
       "name": "No-Gi Double Under Guard Pass | Brazilian Jiu-Jitsu",
       "description": "Double Under Pass (Attacker) film study: No-Gi Double Under Guard Pass | Brazilian Jiu-Jitsu.",
       "thumbnailUrl": "https://i.ytimg.com/vi/wBZrTpuXV50/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/wBZrTpuXV50",
+      "embedUrl": "https://www.youtube.com/embed/wBZrTpuXV50?start=22",
       "url": "https://www.youtube.com/watch?v=wBZrTpuXV50",
       "duration": "PT62S"
     }
@@ -223,9 +223,9 @@ The Double Under Pass is particularly effective in gi grappling where grips can 
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=wBZrTpuXV50)
+![](https://www.youtube.com/watch?v=wBZrTpuXV50&start=22)
 
-<p class="clip-credit"><strong>No-Gi Double Under Guard Pass | Brazilian Jiu-Jitsu</strong> · 1:02 · <a href="https://www.youtube.com/watch?v=wBZrTpuXV50" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>No-Gi Double Under Guard Pass | Brazilian Jiu-Jitsu</strong> · 1:02 · <a href="https://www.youtube.com/watch?v=wBZrTpuXV50&t=22s" rel="noopener">Watch on YouTube from 0:22</a></p>
 
 </div>
 

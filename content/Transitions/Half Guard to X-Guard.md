@@ -49,7 +49,7 @@ description: "Master the Half Guard to X-Guard transition in BJJ. Comprehensive 
       "name": "X-Guard Entry from Half Guard",
       "description": "Half Guard to X-Guard film study: X-Guard Entry from Half Guard.",
       "thumbnailUrl": "https://i.ytimg.com/vi/MVpjF7Pd8IA/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/MVpjF7Pd8IA",
+      "embedUrl": "https://www.youtube.com/embed/MVpjF7Pd8IA?start=100",
       "url": "https://www.youtube.com/watch?v=MVpjF7Pd8IA",
       "duration": "PT341S"
     }
@@ -105,9 +105,9 @@ Strategically, this transition is highest percentage when the top player commits
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=MVpjF7Pd8IA)
+![](https://www.youtube.com/watch?v=MVpjF7Pd8IA&start=100)
 
-<p class="clip-credit"><strong>X-Guard Entry from Half Guard</strong> · 5:41 · <a href="https://www.youtube.com/watch?v=MVpjF7Pd8IA" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>X-Guard Entry from Half Guard</strong> · 5:41 · <a href="https://www.youtube.com/watch?v=MVpjF7Pd8IA&t=100s" rel="noopener">Watch on YouTube from 1:40</a></p>
 
 </div>
 

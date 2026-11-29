@@ -49,7 +49,7 @@ description: "Master the Transition to Old School from half guard bottom. Learn 
       "name": "The lockdown into the old school sweep training for mixed martial\u2026",
       "description": "Half Guard to Old School film study: The lockdown into the old school sweep training for mixed martial\u2026.",
       "thumbnailUrl": "https://i.ytimg.com/vi/l79h-oYC96k/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/l79h-oYC96k",
+      "embedUrl": "https://www.youtube.com/embed/l79h-oYC96k?start=15",
       "url": "https://www.youtube.com/watch?v=l79h-oYC96k",
       "duration": "PT181S"
     }
@@ -105,9 +105,9 @@ The transition demands precise timing and sequencing rather than explosive athle
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=l79h-oYC96k)
+![](https://www.youtube.com/watch?v=l79h-oYC96k&start=15)
 
-<p class="clip-credit"><strong>The lockdown into the old school sweep training for mixed martial…</strong> · 3:01 · <a href="https://www.youtube.com/watch?v=l79h-oYC96k" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>The lockdown into the old school sweep training for mixed martial…</strong> · 3:01 · <a href="https://www.youtube.com/watch?v=l79h-oYC96k&t=15s" rel="noopener">Watch on YouTube from 0:15</a></p>
 
 </div>
 

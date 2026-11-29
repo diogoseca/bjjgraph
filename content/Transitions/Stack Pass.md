@@ -49,7 +49,7 @@ description: "Master the Stack Pass in BJJ. High-pressure guard passing techniqu
       "name": "24AUG Closed Guard Break to Stack Pass",
       "description": "Stack Pass film study: 24AUG Closed Guard Break to Stack Pass.",
       "thumbnailUrl": "https://i.ytimg.com/vi/ZhB5ipMXXPQ/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/ZhB5ipMXXPQ",
+      "embedUrl": "https://www.youtube.com/embed/ZhB5ipMXXPQ?start=57",
       "url": "https://www.youtube.com/watch?v=ZhB5ipMXXPQ",
       "duration": "PT363S"
     }
@@ -105,9 +105,9 @@ When executed properly, the Stack Pass transitions seamlessly into dominant side
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=ZhB5ipMXXPQ)
+![](https://www.youtube.com/watch?v=ZhB5ipMXXPQ&start=57)
 
-<p class="clip-credit"><strong>24AUG Closed Guard Break to Stack Pass</strong> · 6:03 · <a href="https://www.youtube.com/watch?v=ZhB5ipMXXPQ" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>24AUG Closed Guard Break to Stack Pass</strong> · 6:03 · <a href="https://www.youtube.com/watch?v=ZhB5ipMXXPQ&t=57s" rel="noopener">Watch on YouTube from 0:57</a></p>
 
 </div>
 

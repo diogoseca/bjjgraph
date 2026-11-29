@@ -186,6 +186,16 @@ description: "Attack the Kimura from High Mount with precise figure-four grip me
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "Kimura From Mount",
+      "description": "Kimura from High Mount (Attacker) film study: Kimura From Mount.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/G2jMAJ37vKo/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/G2jMAJ37vKo?start=9",
+      "url": "https://www.youtube.com/watch?v=G2jMAJ37vKo",
+      "duration": "PT222S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "Kimura from the mount",
       "description": "Kimura from High Mount (Attacker) film study: Kimura from the mount.",
       "thumbnailUrl": "https://i.ytimg.com/vi/oDVXJw48OMU/hqdefault.jpg",
@@ -217,6 +227,14 @@ Attacking the Kimura from High Mount requires securing the figure-four grip on t
 
 <p class="section-subtitle">Watch Kimura from High Mount (Attacker) in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=G2jMAJ37vKo&start=9)
+
+<p class="clip-credit"><strong>Kimura From Mount</strong> · 3:42 · <a href="https://www.youtube.com/watch?v=G2jMAJ37vKo&t=9s" rel="noopener">Watch on YouTube from 0:09</a></p>
+
+</div>
 
 <div class="film-clip">
 

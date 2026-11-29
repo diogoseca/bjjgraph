@@ -163,7 +163,7 @@ description: "Learn to defend against the Trap and Roll reversal from top mount.
       "name": "maintaining mount - preventing the bridge escape",
       "description": "Trap and Roll from Mount (Defender) film study: maintaining mount - preventing the bridge escape.",
       "thumbnailUrl": "https://i.ytimg.com/vi/0dzzXGjWKWI/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/0dzzXGjWKWI",
+      "embedUrl": "https://www.youtube.com/embed/0dzzXGjWKWI?start=30",
       "url": "https://www.youtube.com/watch?v=0dzzXGjWKWI",
       "duration": "PT337S"
     }
@@ -193,9 +193,9 @@ Defending the Trap and Roll from the top mount position requires awareness of th
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=0dzzXGjWKWI)
+![](https://www.youtube.com/watch?v=0dzzXGjWKWI&start=30)
 
-<p class="clip-credit"><strong>maintaining mount - preventing the bridge escape</strong> · 5:37 · <a href="https://www.youtube.com/watch?v=0dzzXGjWKWI" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>maintaining mount - preventing the bridge escape</strong> · 5:37 · <a href="https://www.youtube.com/watch?v=0dzzXGjWKWI&t=30s" rel="noopener">Watch on YouTube from 0:30</a></p>
 
 </div>
 
