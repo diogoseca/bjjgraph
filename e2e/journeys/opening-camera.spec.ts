@@ -100,7 +100,7 @@ type F = { t: number; el: number; W: number; H: number; cx: number; cy: number; 
   film: number | null; filmO: number | null; filmVis: string | null; secLive: number; askHit: boolean | null;
   // OPEN1, the one name: the token's land and kick, the name as the frame drew it in flight (`_lastArriveName`), the label
   // at rest (`_lastPairLabel`/`_lastRichLabel`, null `travel`), and the VISIBLE COPIES of the state's name this frame
-  t0: number; land: number | null; kick: number | null; name: string | null; copies: number;
+  t0: number; land: number | null; kick: number | null; wait: number; name: string | null; copies: number;
   tv: { p: number; alpha: number; name?: Line; role?: Line } | null; label: { ox: number; nameY: number; travel: number | null } | null; domName: number };
 // `article` is measured from the board's own top: in a restart the board sinks while it fades, on purpose
 
@@ -149,7 +149,7 @@ const frame = (page: Page) => page.evaluate(() => {
   const copies = (domName > 0.05 ? 1 : 0) + painted;
   const op = a._camOpen;
   return { t: a.now, el: a.now - a.startTime, W, H, cx: a.cam.cx, cy: a.cam.cy, vw: a.cam.vw, t0: a.startTime,
-    land: op?.land ?? null, kick: op?.kick ?? null, name, copies, domName, tv: tv ? JSON.parse(JSON.stringify(tv)) : null,
+    land: op?.land ?? null, kick: op?.kick ?? null, wait: op?.waitRate || 0, name, copies, domName, tv: tv ? JSON.parse(JSON.stringify(tv)) : null,
     label: pl ? { ox: pl.ox, nameY: pl.nameY, travel: pl.travel ?? null } : null,
     node: mid ? { x: W / 2 + (mid.x - a.cam.cx) * s, y: H / 2 + (mid.y - a.cam.cy) * s } : null,
     pick: a._camOpen?.pick ?? null, secO, open,
@@ -176,13 +176,25 @@ const rigAmbient = async (j: ReturnType<typeof journey>) => { await j.rig("ai-sk
 // `fresh` (OPEN1): a first visitor's White track, as `keepTutorial` keeps it. The harness otherwise pre-completes it, so the first
 // landing mints a patch whose card (`ng-challenge-reward`) covers the band at 390 wide, and the map's label rule (POSNAME: no
 // name under paint) rightly withholds the state's name under it: a case about the one name must not be about that card
+// A QUICK DEVICE (OPEN2, v1.306.2): these cases are the opening a quick device sees, 3.7 s to rest. Since OPEN2 the landing
+// waits for its rows (NG_CAM_OPEN_WAIT_E) when the reader module is not in by the rise's end, and this spec pumps the game clock
+// a frame per round trip, faster than any device runs the opening, so the module (a wall-clock fetch) arrived late and the
+// landing waited: measured, SOFT read a camera still easing in at 3.7 s. A quick device has the module in well before the rise
+// ends (measured in real time at CPU 1x on a fast link: 0.4-0.5 s before it), so the boot loads it first, as such a device's
+// cache has it, and TIME reads the landing the token reached, so a wait fails it by name. The slow device is opening-rows-wait's.
 const bootTo = async (page: Page, title: string, book: "on" | "off" = "on", fresh = false) => {
   const j = journey(page);
   // v1.253.0 (U114 a): readerBook is no longer read; every boot shows the article.
   await j.boot("/", fresh ? { keepTutorial: true } : {});
+  // no await inside the page (a collected promise reads as "context destroyed"): started there, polled from here
+  await page.evaluate(() => { const w = window as any; w.__readerWarm = 0; import(w.__neural._appAsset("reader.js")).then(() => { w.__readerWarm = 1; }, () => { w.__readerWarm = -1; }); });
+  await expect.poll(() => page.evaluate(() => (window as any).__readerWarm), { message: "premise: a quick device: the reader module is in before the opening" }).toBe(1);
   await rigAmbient(j); await rigStart(page, title);
   return j;
 };
+/** the landing the token reached (OPEN2: it can wait for its rows; the first frame with a token shows the unwaited 3.7 s) */
+const landed = (S: F[]) => S.filter((f) => f.land != null).at(-1)!.land!;
+const quick = (S: F[]) => expect(Math.max(0, ...S.map((f) => f.wait)), "premise: a quick device: the rows were placed when the rise ended, so the landing did not wait").toBe(0);
 
 /** camera-continuity's three per-frame bounds (its header has the derivation). */
 const motion = (S: F[]) => {
@@ -243,7 +255,8 @@ test.describe(`the directed arrival, Book ${book}`, () => {
     expect(pick, "premise: the first opening was directed (a token with a pick)").toBeTruthy();
     const at = (t: number) => S.reduce((b, f) => (Math.abs(f.t - t) < Math.abs(b.t - t) ? f : b));
     const tok = S.find((f) => f.pick != null && f.land != null && f.kick != null)!;
-    const E = pick! + tok.kick!, land = tok.land!;
+    const E = pick! + tok.kick!, land = landed(S);
+    quick(S);
     // TIME (OPEN1, owner 28 Nov: "faster, 1/3 to 1/2 the time"): the whole clock x0.4, first frame to landing 3.7 s (was 9.2)
     expect(land - S[0].t0, "TIME: the opening lands 3.7 s after its first frame (x0.4 of 9.2)").toBeLessThan(3.75);
     expect(pick! - S[0].t0, "TIME: ...and names its node 1.3 s in (was 3.2)").toBeLessThan(1.35);
@@ -565,7 +578,8 @@ test.describe("the one name at 390x844 and 1440x900 (OPEN1)", () => {
     await bootTo(page, "Mount Top", "on", true);
     const S = await record(page, 282);
     const tok = S.find((f) => f.pick != null && f.land != null)!;
-    expect(tok.land! - S[0].t0, "TIME: lands 3.7 s after its first frame").toBeLessThan(3.75);
+    quick(S);
+    expect(landed(S) - S[0].t0, "TIME: lands 3.7 s after its first frame").toBeLessThan(3.75);
     expectOneName(S, tok.pick!);
   });
 });

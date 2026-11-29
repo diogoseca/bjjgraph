@@ -10,7 +10,7 @@ import { knowledgeSource } from "./_knowledge_profile_harness.mjs";
 const source = readFileSync(new URL("../neural/src/app.src.jsx", import.meta.url), "utf8");
 const evalApp = (tail) => new Function("DCLogic", "React", `${knowledgeSource}\n${source}\n${tail}`)(class {}, { createRef: () => ({ current: null }) });
 const Component = evalApp("return Component;");
-const K = evalApp("return { ngOpenZoom, ngBezier, NG_CAM_OPEN_EASE, NG_CAM_OPEN_LAND, NG_CAM_OPEN_RISE, NG_CAM_OPEN_ANCHOR, NG_CAM_OPEN_OUT, NG_CAM_OPEN_OUT_SPEED, NG_CAM_OPEN_PICK, NG_CAM_OPEN_STALL_MS, NG_CAM_OPEN_FAINT, NG_READER_FIRST_LAYOUT_MS };");
+const K = evalApp("return { ngOpenZoom, ngBezier, NG_CAM_OPEN_EASE, NG_CAM_OPEN_LAND, NG_CAM_OPEN_RISE, NG_CAM_OPEN_ANCHOR, NG_CAM_OPEN_OUT, NG_CAM_OPEN_OUT_SPEED, NG_CAM_OPEN_PICK, NG_CAM_OPEN_STALL_MS, NG_CAM_OPEN_FAINT, NG_READER_FIRST_LAYOUT_MS, NG_CAM_OPEN_WAIT_E, NG_CAM_OPEN_WAIT_TAU, NG_CAM_OPEN_WAIT_OUT };");
 // the app's own kicker (an instance field, which Object.create skips): the reveal is this long after the pick (OPEN1: 0.8 s)
 const KICK = Number(/\n  NG_ARRIVE_KICKER = ([\d.]+);/.exec(source)[1]);
 const make = () => Object.assign(Object.create(Component.prototype), {
@@ -61,6 +61,8 @@ const world = () => {
   a.nodes = [{ idx: 0 }, { idx: 1 }]; a.pairMid = (n) => (n.idx === 0 ? q : { x: 300, y: 200 });
   a.rollCamTarget = () => ({ cx: q.x + 32 * Fw / 390, cy: q.y + 251 * Fw / 390, vw: Fw, _paneFraction: 0 });
   a._reducedMotion = () => false;
+  // a reader in place with nothing to adopt (no card or hand mounted in this world): the rows are placed (OPEN2)
+  a._reader = { on: () => true }; a.optionsRef = { current: null }; a._handShown = () => false;
   return { a, q };
 };
 const fly = (a, q, op, frames, start = 0, onFrame = () => {}) => {
@@ -392,4 +394,53 @@ test("a gesture cancels the arrival at once, releases the board, and completion 
   });
 });
 
-console.log("camera opening: 12 cases (scope, zoom curve, first opening, restart, integrator, board state, release, restart hand-off, last resort, reduced motion, pause, gesture)");
+// THE LANDING WAITS FOR ITS ROWS (OPEN2, v1.306.2): a reader not yet in leaves the rows not placed.
+// The law, on the frame clock: rows never placed lands 1.5 s late (the bound) and leaves the rows refusing taps (`_rowsLate`);
+// placed at 3.3, 3.7 or 4.2 s it lands within a second of them; placed before the rise ends it lands at 3.7 s as before. From
+// the rise's end to the landing the zoom never stops, and its speed never recovers more than 2% of its lowest (the rate falls
+// back over NG_CAM_OPEN_WAIT_OUT once the rows are placed: no stop and start, no visible speed-up).
+test("the landing waits for its rows: bounded at 1.5 s, the zoom only slowing, never stopping; on placed rows at 3.7 s", () => {
+  const run = (placeAt) => {
+    const { a, q } = world();
+    a._reader = undefined; a._readerLoad = {};   // a reader on its way, not in: the rows are not placed
+    const op = { pick: null, cancelled: false };
+    const live = fly(a, q, op, 600, 0, (t) => {
+      if (op.pick == null && t - op.t0 > K.NG_CAM_OPEN_PICK) { op.pick = t; op.kick = KICK; }
+      if (placeAt != null && t - op.t0 >= placeAt && !a._reader) { a._reader = { on: () => true }; }   // in; no card or hand mounted in this world, so nothing left to adopt
+    }).filter(Boolean);
+    const E = op.pick + KICK + K.NG_CAM_OPEN_RISE, last = live.at(-1);
+    const after = live.filter((f) => f.t > E && !f.pose.last);
+    const rates = after.slice(1).map((f, i) => Math.log(after[i].pose.w / f.pose.w) / dt);
+    return { a, op, land: last.t - op.t0, last, rates, b: bounds(live) };
+  };
+  const never = run(null), early = run(2.5), mids = [3.3, 3.7, 4.2].map((p) => [p, run(p)]);
+  const full = K.NG_CAM_OPEN_PICK + K.NG_CAM_OPEN_LAND;
+  assert.ok(never.last.pose.last, "rows never placed: it still lands (a rate under 1)");
+  assert.ok(Math.abs(never.land - (full + 1.5)) < 0.06, `...1.5 s late, the bound: ${never.land.toFixed(3)} s`);
+  assert.equal(never.a._rowsLate, true, "...and leaves the rows refusing taps until placed");
+  for (const [p, mid] of mids) {
+    assert.ok(mid.land > p && mid.land < p + 1.0 && mid.land < full + 1.5, `placed at ${p} s: lands within a second of it (${mid.land.toFixed(3)} s)`);
+    assert.ok(!mid.a._rowsLate, `placed at ${p} s: on placed rows, so none refuses a tap`);
+  }
+  assert.ok(Math.abs(early.land - full) < dt, `placed before the rise ends: lands at ${full} s as before (${early.land.toFixed(3)} s)`);
+  // A LONG FRAME (a slow phone's busy main thread): `now` takes the whole step while `_mdt` is clamped to 0.05 s, so the
+  // wait extends the landing by its own step (measured in real time at CPU 4x before this: one leap landed at 3.74 s)
+  {
+    const { a: b, q: qb } = world(); b._reader = undefined; b._readerLoad = {};
+    const ob = { pick: null, cancelled: false };
+    const E = K.NG_CAM_OPEN_PICK + KICK + K.NG_CAM_OPEN_RISE;
+    const before = fly(b, qb, ob, Math.round((E + 0.05) / dt), 0, (t) => { if (ob.pick == null && t - ob.t0 > K.NG_CAM_OPEN_PICK) { ob.pick = t; ob.kick = KICK; } });
+    b.now += 1.0;   // one frame of a whole second; `_mdt` stays 1/60
+    const leap = b._openingPose(ob);
+    assert.ok(before.at(-1) && leap && !leap.last && !ob.landed, `a 1 s frame after the rise does not land the rows-unplaced opening (land at ${(ob.land - ob.t0).toFixed(3)} s)`);
+  }
+  for (const [name, r] of [["never", never], ...mids.map(([p, m]) => ["placed at " + p, m])]) {
+    assert.ok(r.rates.length > 30 && r.rates.every((x) => x > 0), `${name}: the zoom never stops before it lands`);
+    let low = Infinity, back = 0;
+    for (const x of r.rates) { low = Math.min(low, x); back = Math.max(back, x / low - 1); }
+    assert.ok(back < 0.02, `${name}: the zoom's speed never recovers more than 2% of its lowest (${(back * 100).toFixed(2)}%)`);
+    assert.ok(r.b.spike < 0.05, `${name}: no step in the zoom rate (${r.b.spike.toFixed(4)})`);
+  }
+});
+
+console.log("camera opening: 13 cases (scope, zoom curve, first opening, restart, integrator, board state, release, restart hand-off, last resort, reduced motion, pause, gesture, the landing waits for its rows)");

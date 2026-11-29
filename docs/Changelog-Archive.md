@@ -23087,3 +23087,52 @@ or hold a payload. `NG_CPU_THROTTLE=4` (DSL, CDP, off unless set) is how the 4x 
 **Stability, at 4x CPU (`NG_CPU_THROTTLE=4`), 5 repeats each, one worker:** the five files that went red after #474
 (land-layers, map-press-closes-page, momentum, moves-mastery, restart-hygiene) 265 of 265 on this tree; before the touch ring
 (on a tree that also had the settle) 5 of 265 red, all the map-press touch test.
+
+## v1.306.2 — the opening's landing waits for its rows, bounded; a late row takes no tap (OPEN2, 29 Nov 2026)
+
+The orchestrator, 29 Nov (OPEN2-GO): "the board's rest waits, bounded (about 1.5 s; say the figure and why), until the reader
+has adopted and laid out the landing's rows and the film strip has docked; a quick device still lands at 3.7 s; on the bound's
+expiry it lands anyway and the rows must not take a tap until placed (so the worst case is a late row, never a mis-tap); the
+camera must not stall visibly while it waits".
+
+**Why** (OPENFIX2, measured in real time at 390x631, the app's own clock): with v1.306.0 on a slow CPU or link the Moves row was
+still being placed when the opening came to rest: a visible jump of 28-46 px up to 0.6 s after the rest (CPU 4x, a 400 ms
+link, 5 of 8 runs), or the reader module's adoption hiding the row and showing it again 6-29 px off up to 1.5 s after. The old
+9.4 s opening ended after both on the slowest profile.
+
+**The law** (`NG_CAM_OPEN_WAIT_E` 0.71, `_TAU` 0.2 s, `_OUT` 1.2 s; `_rowsPlaced`, `_rowsComing`, `_rowsLate`). After the rise,
+until the rows are placed, the landing moves later at a rate that eases from 0 toward 0.71: the camera keeps easing in, slower.
+Placed means the reader in and every row it adopts adopted (or the reader failed), plus the card's and the hand's boxes holding
+still for a frame (on the wait's first frame placed is enough). Each part was found by measuring, in this order: a first
+version read `layoutFrame`, which the reader has queued on nearly every app frame during the arrival, so it never saw its rows
+placed (the new journey, 12 of 12 red); comparing boxes across the rise's end always saw the ride's last move (opening-camera's
+new QUICK premise: one frame of wait on every quick device); "no reader coming" was read from the reader's state, but the
+landing asks for its reader only once the real hand has mounted (`_queueReader`), so on a slow device nothing was in flight at
+the rise's end and the landing never waited (real time, CPU 4x and a 400 ms link: rate 0, the row jumping 28 px after the rest);
+the wait extended by `_mdt`, clamped to 0.05 s while `now` takes the whole step, so one long frame leapt past the landing (real
+time at CPU 4x: 3.74 s), and it extends by its own step now; and waiting for the card's article hold (D-351,
+`data-reader-pending`) moved a quick device's landing to 3.93-3.98 s with neither box moving: a held row is `visibility:hidden`,
+so no tap reaches it, and it publishes where it stands, so the hold is not part of "placed". Once placed, the rate falls back over 1.2 s, slowly enough that the zoom's
+speed never recovers more than 2% of its lowest; a rate held instead lands up to 1.45 s after the rows, one falling back in
+0.3 s speeds the camera up again by up to 39% (simulated). A rate under 1 always lands: rows never placed land 1.45 s late
+(5.15 s), which is the bound; 1.5 s is the latest the rows were placed on the slowest profile measured. A landing the bound
+ends leaves the rows refusing presses until placed, or until nothing is coming that could move them (`_rowsComing`: never a row
+refusing taps for good), asked at the press itself, a document capture listener, since no frame runs between presses in test
+mode. The arrival's end timer moves with the landing.
+
+**Proof.** Units (camera_opening, 19 of 19): the law on the frame clock, rows never placed land at 5.15 s (1.45 s late, the
+bound) and leave them late; placed at 3.0 to 4.8 s it lands 0.3 to 1.0 s after them, the zoom never stopping and its speed
+recovering at most 1.6%; placed before the rise ends it lands at 3.717 s (3.7 and a frame); a 1 s frame after the rise does not
+land (a mutant of the step back to `_mdt` lands at 3.703 s, red). The journey `opening-rows-wait` (the reader held by
+`page.route`, 390 by touch and 1440 by mouse): W1 the reader released during the wait, the landing waits, the camera never stops
+and no step zooms 25% faster than the one before, no row moves for 1.5 s after the rest, a tap at the rest picks the move under
+it; W2 the reader never released, the landing comes 1.0-1.6 s after 3.7 s, a tap is refused and closes nothing, released, a tap
+picks the move under it. opening-camera: a quick device made explicit (the reader module in before the opening, as a quick
+device's cache has it) and TIME read at the landing the token reached. Both files 3 times: 57 of 57. Mutants, each red by its
+claim: the wait removed (W1, W2, 4 tests), the bound removed (W2: it never lands), the guard removed (W2: the late tap picks a
+move), the rate falling back at once (W1: a step 25% faster). Real time (390x631, the served site, 5 runs a profile): CPU 1x fast
+lands at 3.70 s 5 of 5; CPU 4x fast 4.59-4.99 s; CPU 1x and a 400 ms link 4.69-4.80 s; CPU 4x and that link 5.09-5.34 s, 1 of 5
+reaching the bound (its rows refusing taps until placed); in all 34 runs no row moved after the rest, the camera never stopped
+and never sped up a quarter. Payload: neural.js +510 B gzip (+525 B over every file that changed), eager 397,417 B against dev's
+app's 396,907 B (2,583 B of room to the action line, 450 B to the delta cap). First-hand gzip core 416,971 B against 416,458 B on dev's app (+513 B). The full core and gen suites are
+the PR's e2e-full (the house rule: no local full suite per branch); a local run's count is in the OPEN2 report.
