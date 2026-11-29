@@ -491,12 +491,21 @@
     ],
     "clips": [
       {
+        "id": "l3YMP2JSt4w",
+        "title": "Monoplata from Guard",
+        "channel": "Submissions101",
+        "duration": 190,
+        "vertical": false,
+        "start": 38,
+        "front": true,
+        "verified": "2026-11-29"
+      },
+      {
         "id": "u9fF8OCRDks",
         "title": "Monoplata from Triangle Choke",
         "channel": "Waza Brazilian Jiu Jitsu",
         "duration": 110,
-        "vertical": false,
-        "front": true
+        "vertical": false
       },
       {
         "id": "5J6Gtv1hAMo",
