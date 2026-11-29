@@ -571,7 +571,8 @@
         "title": "Body Lock Pass Counter",
         "channel": "Roaming Rolls",
         "duration": 232,
-        "vertical": false
+        "vertical": false,
+        "front": true
       }
     ]
   },

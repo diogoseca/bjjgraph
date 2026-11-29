@@ -552,7 +552,8 @@
         "title": "DEFENDING AND ESCAPING DIAMOND GUARD",
         "channel": "GRAPPLING GAME CHANGER",
         "duration": 73,
-        "vertical": false
+        "vertical": false,
+        "front": true
       }
     ]
   }

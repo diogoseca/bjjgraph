@@ -575,6 +575,7 @@
         "duration": 63,
         "vertical": false,
         "start": 25,
+        "front": true,
         "verified": "2026-11-04"
       }
     ]

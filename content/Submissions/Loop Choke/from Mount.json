@@ -485,7 +485,8 @@
         "title": "Awesome \"Standing\" attack : Loop Choke",
         "channel": "Johnny Jitsu",
         "duration": 98,
-        "vertical": false
+        "vertical": false,
+        "front": true
       }
     ]
   },

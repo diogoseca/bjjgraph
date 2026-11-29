@@ -386,7 +386,8 @@
         "title": "Side Control Escapes Series - Reverse Hip Escape",
         "channel": "Fox Den Martial Arts",
         "duration": 24,
-        "vertical": false
+        "vertical": false,
+        "front": true
       },
       {
         "id": "br0-osUjx7c",

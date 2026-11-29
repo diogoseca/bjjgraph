@@ -655,7 +655,8 @@
         "title": "Loop choke escape",
         "channel": "Ninja Pinto",
         "duration": 60,
-        "vertical": false
+        "vertical": false,
+        "front": true
       },
       {
         "id": "11PEV0xVadQ",

@@ -392,7 +392,8 @@
         "title": "12. Half Guard Top Cross Body Pass",
         "channel": "SBG New Braunfels BJJ",
         "duration": 120,
-        "vertical": false
+        "vertical": false,
+        "front": true
       }
     ]
   },

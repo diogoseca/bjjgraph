@@ -597,7 +597,8 @@
         "title": "Kesa Gatame escape",
         "channel": "SBG Australia",
         "duration": 42,
-        "vertical": false
+        "vertical": false,
+        "front": true
       },
       {
         "id": "fvp5_BVEtLg",

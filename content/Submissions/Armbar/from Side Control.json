@@ -696,7 +696,8 @@
         "title": "Armbar Escape To Side Control.",
         "channel": "Evolve Mixed Martial Arts",
         "duration": 60,
-        "vertical": false
+        "vertical": false,
+        "front": true
       },
       {
         "id": "kNdKfUdgO4I",

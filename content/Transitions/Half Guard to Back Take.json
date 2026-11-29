@@ -432,7 +432,8 @@
         "title": "Backtake from half guard | BJJ passes",
         "channel": "BJJ Recap",
         "duration": 39,
-        "vertical": false
+        "vertical": false,
+        "front": true
       }
     ]
   },
@@ -622,7 +623,8 @@
         "title": "Top Deep Half Guard Counter to Back Take",
         "channel": "JiuJitsu.com",
         "duration": 63,
-        "vertical": false
+        "vertical": false,
+        "front": true
       }
     ]
   },

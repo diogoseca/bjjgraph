@@ -564,7 +564,8 @@
         "title": "Simple (but risky) rubber guard escape",
         "channel": "BJJ4Breakfast",
         "duration": 131,
-        "vertical": false
+        "vertical": false,
+        "front": true
       }
     ]
   }

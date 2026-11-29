@@ -446,7 +446,8 @@
         "title": "Prevent the leg weave with Lasso",
         "channel": "Grand Union Jiu Jitsu",
         "duration": 54,
-        "vertical": false
+        "vertical": false,
+        "front": true
       },
       {
         "id": "9i-U4ivd108",

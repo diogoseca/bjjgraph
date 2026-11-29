@@ -692,7 +692,8 @@
         "id": "SG-B04vtGwo",
         "title": "Kneebar Escape",
         "channel": "Carnage BJJ",
-        "duration": 120
+        "duration": 120,
+        "front": true
       },
       {
         "id": "NHyBpBC4apY",

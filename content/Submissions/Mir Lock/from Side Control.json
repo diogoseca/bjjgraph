@@ -506,6 +506,7 @@
         "duration": 179,
         "vertical": false,
         "start": 32,
+        "front": true,
         "verified": "2026-11-04"
       },
       {
@@ -716,6 +717,7 @@
         "channel": "BJJ Techniques",
         "duration": 73,
         "vertical": false,
+        "front": true,
         "verified": "2026-11-04"
       }
     ]

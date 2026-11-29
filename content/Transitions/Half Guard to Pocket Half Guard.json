@@ -380,6 +380,7 @@
         "channel": "BJJ focus camps",
         "duration": 241,
         "vertical": false,
+        "front": true,
         "verified": "2026-11-04"
       }
     ]

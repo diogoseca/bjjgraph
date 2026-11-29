@@ -396,7 +396,8 @@
         "title": "Reverse Armdrag from Butterfly to Back Take Gi",
         "channel": "Jerry Musquiz",
         "duration": 41,
-        "vertical": false
+        "vertical": false,
+        "front": true
       }
     ]
   },
