@@ -23136,3 +23136,41 @@ reaching the bound (its rows refusing taps until placed); in all 34 runs no row 
 and never sped up a quarter. Payload: neural.js +510 B gzip (+525 B over every file that changed), eager 397,417 B against dev's
 app's 396,907 B (2,583 B of room to the action line, 450 B to the delta cap). First-hand gzip core 416,971 B against 416,458 B on dev's app (+513 B). The full core and gen suites are
 the PR's e2e-full (the house rule: no local full suite per branch); a local run's count is in the OPEN2 report.
+
+## v1.307.0 — Videos found on what the instructor says, and the clips already shown checked at their start second (CLIP2, 29 Nov 2026)
+
+The owner, 29 November: spare usage to "find and fill missing youtube videos, or correct poor ones". A time box
+(17:26 to 20:45), not a target. Seat clips, scratch `bjj-orchestrator/scratch/clips-1129/`, report
+`reports/clips-1129.md`. Three commits: 1/3 the source JSON of the new fronts, the replacement and the better starts;
+2/3 their regenerated pages; 3/3, droppable, the fronts that show another move or another seat lose `front`.
+
+**Why captions.** On 16 Nov the title route was exhausted (1,462 cards searched, 36 clips; 922 "found none"): a title
+does not name a threat half or a micro-action escape, but the instructor says it. The mirror served captions all
+evening at about one video every 7 to 10 s; direct YouTube captions answered 429 twice (18:25, 19:01) and were left
+for the day. Transcripts were a private check: nothing of their text is committed.
+
+**The method, per gap card** (most-met first, today's meetings per 100 games from the browser's own game kernel):
+candidates from the 16 Nov cached searches for the card and its other half, the clips already on the same technique,
+its sibling submissions and its starting position; the ban list first (782 ids everywhere and 3,949 card bans,
+rebuilt from the surviving October and November ledgers and the 16 Nov rejects); Haiku screened titles; Haiku read
+the transcript and gave the start second where the card's thing is shown from the card's seat; Sonnet judged that
+stretch and the video's own description on two separate calls; the seat read every accept. **The front check**: the
+254 most-met cards that show a clip, each front judged the same way at its start second, a better start shipping
+only when both calls accept it, "wrong" only when two calls reject it on move, seat or origin and the seat agrees.
+
+**What shipped.** 9 cards got their first video (6 technique halves, 3 escape cards), 1 wrong front was replaced, 28
+fronts start where the move begins (two of those starts were proposed by the seat from the transcript and then judged
+twice), and 39 fronts lose `front` in 3/3 (29 of them threat halves; most often the video teaches the other seat, next it escapes the
+position the move ENDS in). 444 gap cards were searched (244 halves, 200 escape cards). Only
+on-demand dossier chunks move: 70 files, +831 B gzip; no eager or deferred byte.
+
+**A fault found in the tooling, fixed the same evening.** The mirror's video record carries an EMPTY description (119
+of 121 videos), so the sales rule read "(none)" and could not fail: a check that never ran read as a pass. Every pick
+now reads YouTube's own page, a pick whose description was not read is refused, and every accept judged before the
+fix was judged again: 3 of the 7 were refused for selling (a promo code, a paid community, a 15% gear code), 1 did
+not hold its start on the second reading, 3 stayed. The sales
+pattern gained the community and mentoring offers it missed.
+
+**Not searched, so nobody takes it as covered:** technique halves past the 244 most-met gaps and escape cards past
+the 200 most-met; the 46 next most-met cards that show a clip (the front check stopped at 254 of the 300 the brief bounded);
+46 of the 254 fronts had no transcript, no speech or a mirror error and were not judged.
