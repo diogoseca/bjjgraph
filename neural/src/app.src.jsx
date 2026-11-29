@@ -268,6 +268,25 @@ const NG_CAM_OPEN_OUT = 0.6;
 const NG_CAM_OPEN_OUT_SPEED = 3.2; // ln-width/s at the breath out's peak (sine: pi/2 x travel / duration)
 const NG_INTRO_HANDOVER = 3.2;     // s: the intro hands a URL arrival (and a boot with no opening) its board, as before OPEN1
 const NG_CAM_OPEN_GOAL_W = 14;     // rad/s: the landing framing is followed through a spring, as a flight's goal is
+// THE LANDING WAITS FOR ITS ROWS (OPEN2, v1.306.2; the orchestrator's GO, 29 Nov 2026). At x0.4 (v1.306.0) a slow phone, or a
+// quick one on a slow link, reached the landing before its rows: measured in real time at 390x631 (CPU 4x, a 400 ms link), the
+// Moves row jumped 28-46 px while shown up to 0.6 s after the rest, and the reader module's adoption hid it and showed it again
+// 6-29 px off up to 1.5 s after; a tap on a move as the board stopped could miss it. The old 9.4 s opening ended after both.
+// So after the rise, while the rows are not placed (`_rowsPlaced`: the reader not yet in, or a row it adopts not yet adopted;
+// then their boxes holding still for a frame), the landing moves later at a rate that eases from 0 toward NG_CAM_OPEN_WAIT_E over
+// NG_CAM_OPEN_WAIT_TAU: the camera keeps easing in, slower, and never stops and starts again. Once the rows are placed the rate
+// falls back over NG_CAM_OPEN_WAIT_OUT, slowly enough that the camera's speed never recovers more than 2% of its lowest
+// (simulated for rows placed 3.0 to 4.8 s in: at most 1.8%, landing 0.3-1.0 s after the rows; a rate held instead lands up to
+// 1.45 s after them, one falling back in 0.3 s speeds the camera up again by up to 39%); a device whose rows are placed before
+// the rise ends lands at 3.7 s as before. A rate under 1 always lands: with nothing ever placed, the 0.8 s of approach left at
+// the rise's end takes d where (1 - E) d + E tau = 0.8, d = 2.25 s, so it lands 1.45 s after its own unwaited landing (5.15 s,
+// tests/camera_opening.test.mjs): that is the bound, "about 1.5 s". Why: the latest the rows were placed on the slowest profile
+// measured (0.7-1.5 s after the old rest), so every measured profile lands on placed rows, and the slowest landing stays well
+// inside the old 9.4 s. A landing that the bound ends before its rows are placed leaves them refusing taps until they are, or
+// until nothing is coming that could move them (`_rowsLate`, `_rowsComing`, attachInput): a late row, never a mis-tap.
+const NG_CAM_OPEN_WAIT_E = 0.71;
+const NG_CAM_OPEN_WAIT_TAU = 0.2;   // s
+const NG_CAM_OPEN_WAIT_OUT = 1.2;   // s
 // THE BOARD'S STYLES live in ONE rule set keyed to the app wrap's state (`_openingBoard`), never on a row
 // (PR #320's review, B1/B2). The deferred reader adopts the Moves, Videos and card rows by MOVING them (and
 // can hand them back), marking them `data-reader-game-part`; the cascade restyles a moved row at once, with no
@@ -21595,9 +21614,12 @@ class Component extends DCLogic {
     // UNCONDITIONAL, as before the directed arrival: a lease (`holdCamera`: a share cue, a session) retires the
     // token mid-arrival, and a hide gated on it left "Mount / Top" up for good (review M1)
     this.after(kick + this.NG_ARRIVE_NAME, () => this._centerHandoff());
-    this.after(kick + this.NG_ARRIVE_NAME + this.NG_ARRIVE_HANDOFF, () => {
+    // ...after the landing: one that waits for its rows (NG_CAM_OPEN_WAIT_E) moves the end with it, still unconditional
+    const end = () => {
+      if (opening && opening === this._camOpen && !opening.cancelled && !opening.landed && opening.waitRate) return this.after(Math.max(0.05, opening.land - this.now + 0.1), end);
       this.hideCenter(); this._endArrival();
-    });
+    };
+    this.after(kick + this.NG_ARRIVE_NAME + this.NG_ARRIVE_HANDOFF, end);
   }
 
   startLandRipple(centerIdx, neighborIdxs) {
@@ -23661,7 +23683,26 @@ class Component extends DCLogic {
     const goal = { x: G.x, y: G.y, w: Math.exp(G.l) }, P1 = scr(q, goal);
     // ...and the landing as the band stands THIS frame, unsprung: what the board rides against (below)
     const Pb = scr(q, { x: Fx, y: F.cy, w: F.vw });
-    if (t >= op.land) { op.landed = true; op.rise = 1; op.riseDy = 0; return { ...goal, last: true }; }
+    // the landing waits for its rows (NG_CAM_OPEN_WAIT_E): after the rise, a rate that grows until they are first seen placed
+    // (`op.placed`: asked no more after, so a later re-layout of a card's text cannot nudge the landing), then falls back slowly
+    const Ew = op.pick + (op.kick ?? this.NG_ARRIVE_KICKER) + NG_CAM_OPEN_RISE, wait = t > Ew;
+    if (wait && !op.placed) {
+      // placed, and the card's and the hand's boxes where they were the frame before; on the wait's FIRST frame placed is
+      // enough: the rise's ride is written a frame late and released as it ends, so the rows always move into that frame
+      // (measured: compared there, every quick device waited one frame), and a quick device's reader adopted them long before
+      const at = this._rowsPlaced() && [this._landEl, this.optionsRef?.current].map((el) => { const b = el?.isConnected && el.getBoundingClientRect(); return b ? b.left + "," + b.top + "," + b.height : ""; }).join("|");
+      op.placed = !!at && (at === op.rowsAt || op.rowsAt === undefined);
+      op.rowsAt = at;
+    }
+    if (wait) {
+      // ...over the game time since the last frame, NOT `_mdt`: that is clamped to 0.05 s while `now` takes the whole step, so
+      // a long frame on a slow phone (the reader arriving at CPU 4x) leapt past the landing (measured in real time: 3.74 s)
+      const step = t - (op.waitT ?? Ew); op.waitT = t;
+      if (!op.placed) op.waitRate = NG_CAM_OPEN_WAIT_E - (NG_CAM_OPEN_WAIT_E - (op.waitRate || 0)) * Math.exp(-step / NG_CAM_OPEN_WAIT_TAU);
+      else if (op.waitRate) op.waitRate *= Math.exp(-step / NG_CAM_OPEN_WAIT_OUT);
+      op.land += (op.waitRate || 0) * step;
+    }
+    if (t >= op.land) { op.landed = true; op.rise = 1; op.riseDy = 0; if (!op.placed && !this._rowsPlaced()) this._rowsLate = true; return { ...goal, last: true }; }
     let w, Ph = op.P0;
     if (op.restart) {
       if (!op.ov) this._openRestartPath(op);
@@ -23700,6 +23741,29 @@ class Component extends DCLogic {
     op.rise = r; op.riseDy = Math.max(0, P.y - Pb.y);
     const cx = q.x - (P.x - W / 2) * w / W, cy = q.y - (P.y - H / 2) * w / W;
     return { x: cx, y: cy, w };
+  }
+  /** The landing's rows are where the reader puts them (OPEN2, NG_CAM_OPEN_WAIT_E): it is in and every row it adopts adopted
+   *  (the card when its layer is on, the hand when shown: the reader's own two tests, `layoutNow`); or it failed. NOT its hold
+   *  for the article (D-351, `data-reader-pending`): a held row is `visibility:hidden` (helmet.html), so no tap reaches it, and
+   *  it publishes where it stands (measured on a quick device: waiting for it moved the landing to 3.93-3.98 s with neither box
+   *  moving). A game landing's reader always comes (U114 a), and adopting the rows is what moves
+   *  them, so its absence is never "placed": the landing asks for it only once the real hand has mounted (`_queueReader`), so on
+   *  a slow device nothing is in flight yet when the rise ends (measured in real time: read as "nothing coming", the landing
+   *  never waited). STRUCTURAL ON PURPOSE: during the arrival the reader has a layout frame queued on nearly every app frame,
+   *  so `layoutFrame` is never clear where this is asked (a version reading it never saw its rows placed); the opening adds the
+   *  boxes holding still (`_openingPose`), and a tap asks this alone, at the moment it lands (`_rowsLate`). */
+  _rowsPlaced() {
+    const r = this._reader;
+    if (this._readerFailed) return true;
+    if (!r) return false;
+    const c = this._landEl, h = this._handShown() && this.optionsRef?.current;
+    return [r.on("card") && c, h].every((el) => !el || el.hasAttribute("data-reader-game-part"));
+  }
+  /** Something will still move the rows (OPEN2, `_rowsLate`): the reader in, in flight, asked for, or about to be (a dealt hand
+   *  asks for it). With none of these nothing will, and a late row takes taps again: never a row refusing them for good. */
+  _rowsComing() {
+    const q = this._readerQueued;
+    return !this._readerFailed && !!(this._reader || this._readerLoad || q && !q.skip || this.optionsRef?.current?.querySelector("[data-tech]"));
   }
   /** A screen point the opening may pin its node at: never under a screen edge (one rule for the first opening and a restart). */
   _openSafe(p) {
@@ -23856,6 +23920,7 @@ class Component extends DCLogic {
   }
   updateCamera(dt) {
     const opening = this._firstOpening();
+    if (this._rowsLate && (this._rowsPlaced() || !this._rowsComing())) this._rowsLate = false;   // late rows placed, or nothing coming: they take taps again (OPEN2)
     // The pane's inset is re-applied to every TARGET each frame; the camera itself takes it in
     // `_camStep`, which displays its pane-free pose at the current inset.
     if (!this._camOpenManual) Object.assign(this.camTarget, this._paneCameraTarget(this.camTarget));
@@ -24418,6 +24483,14 @@ class Component extends DCLogic {
       const eng = () => this._engage();
       for (const ev of ["pointerdown", "pointermove", "keydown"])
         this._on(document, ev, eng, { once: true, capture: true });
+      // A LATE ROW TAKES NO TAP (OPEN2, NG_CAM_OPEN_WAIT_E): a landing the bound ended before its rows were placed leaves
+      // them refusing presses until they are, asked at the press itself (in test mode no frame runs between presses)
+      const late = (e) => {
+        if (!this._rowsLate) return;
+        if (this._rowsPlaced() || !this._rowsComing()) { this._rowsLate = false; return; }
+        if (this._landTarget(e.target) || this.optionsRef.current?.contains(e.target)) { e.preventDefault(); e.stopImmediatePropagation(); }
+      };
+      for (const ev of ["pointerdown", "click"]) this._on(document, ev, late, { capture: true });
     }
     const el = this.wrapRef.current;
     let dragging = false, lx = 0, ly = 0, dsx = 0, dsy = 0, moved = 0, closing = false, spent = false, czTap = false;   // czTap: a press that may be a cloze look's way back (S3)
