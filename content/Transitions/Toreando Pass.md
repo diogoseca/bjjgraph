@@ -50,7 +50,7 @@ description: "Master the Toreando Pass in BJJ. Control opponent's legs, create a
       "name": "Torreando/Bull Fighter Pass Quick Instructional",
       "description": "Toreando Pass film study: Torreando/Bull Fighter Pass Quick Instructional.",
       "thumbnailUrl": "https://i.ytimg.com/vi/wVcOSPR18y8/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/wVcOSPR18y8",
+      "embedUrl": "https://www.youtube.com/embed/wVcOSPR18y8?start=48",
       "url": "https://www.youtube.com/watch?v=wVcOSPR18y8",
       "duration": "PT194S"
     },
@@ -117,9 +117,9 @@ Entry against inversion: Neutralize obstructing grips before securing both legs;
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=wVcOSPR18y8)
+![](https://www.youtube.com/watch?v=wVcOSPR18y8&start=48)
 
-<p class="clip-credit"><strong>Torreando/Bull Fighter Pass Quick Instructional</strong> · 3:14 · <a href="https://www.youtube.com/watch?v=wVcOSPR18y8" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Torreando/Bull Fighter Pass Quick Instructional</strong> · 3:14 · <a href="https://www.youtube.com/watch?v=wVcOSPR18y8&t=48s" rel="noopener">Watch on YouTube from 0:48</a></p>
 
 </div>
 

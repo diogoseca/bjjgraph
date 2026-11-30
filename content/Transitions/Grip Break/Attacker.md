@@ -183,7 +183,7 @@ description: "How to execute Grip Break in BJJ. Attacking perspective with setup
       "name": "Double Sleeve Guard Drill - Grip Break to Bicep Ride",
       "description": "Grip Break (Attacker) film study: Double Sleeve Guard Drill - Grip Break to Bicep Ride.",
       "thumbnailUrl": "https://i.ytimg.com/vi/EPAOODLwCj4/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/EPAOODLwCj4",
+      "embedUrl": "https://www.youtube.com/embed/EPAOODLwCj4?start=118",
       "url": "https://www.youtube.com/watch?v=EPAOODLwCj4",
       "duration": "PT168S"
     }
@@ -215,9 +215,9 @@ Effective grip breaking requires reading which grips pose the greatest tactical 
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=EPAOODLwCj4)
+![](https://www.youtube.com/watch?v=EPAOODLwCj4&start=118)
 
-<p class="clip-credit"><strong>Double Sleeve Guard Drill - Grip Break to Bicep Ride</strong> · 2:48 · <a href="https://www.youtube.com/watch?v=EPAOODLwCj4" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Double Sleeve Guard Drill - Grip Break to Bicep Ride</strong> · 2:48 · <a href="https://www.youtube.com/watch?v=EPAOODLwCj4&t=118s" rel="noopener">Watch on YouTube from 1:58</a></p>
 
 </div>
 

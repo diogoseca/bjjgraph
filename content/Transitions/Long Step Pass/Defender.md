@@ -163,7 +163,7 @@ description: "How to defend against Long Step Pass in BJJ. Recognition cues, def
       "name": "Deep De la Riva Counter to Long Step",
       "description": "Long Step Pass (Defender) film study: Deep De la Riva Counter to Long Step.",
       "thumbnailUrl": "https://i.ytimg.com/vi/6td9ZiochpY/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/6td9ZiochpY",
+      "embedUrl": "https://www.youtube.com/embed/6td9ZiochpY?start=20",
       "url": "https://www.youtube.com/watch?v=6td9ZiochpY",
       "duration": "PT80S"
     }
@@ -195,9 +195,9 @@ The defensive hierarchy against the Long Step Pass follows three stages: prevent
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=6td9ZiochpY)
+![](https://www.youtube.com/watch?v=6td9ZiochpY&start=20)
 
-<p class="clip-credit"><strong>Deep De la Riva Counter to Long Step</strong> · 1:20 · <a href="https://www.youtube.com/watch?v=6td9ZiochpY" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Deep De la Riva Counter to Long Step</strong> · 1:20 · <a href="https://www.youtube.com/watch?v=6td9ZiochpY&t=20s" rel="noopener">Watch on YouTube from 0:20</a></p>
 
 </div>
 

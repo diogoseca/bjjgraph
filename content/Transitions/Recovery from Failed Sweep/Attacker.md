@@ -189,7 +189,7 @@ description: "Learn to convert failed sweep attempts into productive scrambles f
       "name": "Open Guard Sweep Failed Koala To Ankle Pick",
       "description": "Recovery from Failed Sweep (Attacker) film study: Open Guard Sweep Failed Koala To Ankle Pick.",
       "thumbnailUrl": "https://i.ytimg.com/vi/WnRVGlhBSAw/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/WnRVGlhBSAw",
+      "embedUrl": "https://www.youtube.com/embed/WnRVGlhBSAw?start=33",
       "url": "https://www.youtube.com/watch?v=WnRVGlhBSAw",
       "duration": "PT152S"
     }
@@ -219,9 +219,9 @@ As the attacker in the scramble from failed sweep, you are the guard player who 
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=WnRVGlhBSAw)
+![](https://www.youtube.com/watch?v=WnRVGlhBSAw&start=33)
 
-<p class="clip-credit"><strong>Open Guard Sweep Failed Koala To Ankle Pick</strong> · 2:32 · <a href="https://www.youtube.com/watch?v=WnRVGlhBSAw" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Open Guard Sweep Failed Koala To Ankle Pick</strong> · 2:32 · <a href="https://www.youtube.com/watch?v=WnRVGlhBSAw&t=33s" rel="noopener">Watch on YouTube from 0:33</a></p>
 
 </div>
 

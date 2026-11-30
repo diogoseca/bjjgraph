@@ -49,7 +49,7 @@ description: "Master grip breaking in BJJ with systematic hand fighting methods.
       "name": "Double Sleeve Guard Drill - Grip Break to Bicep Ride",
       "description": "Grip Break film study: Double Sleeve Guard Drill - Grip Break to Bicep Ride.",
       "thumbnailUrl": "https://i.ytimg.com/vi/EPAOODLwCj4/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/EPAOODLwCj4",
+      "embedUrl": "https://www.youtube.com/embed/EPAOODLwCj4?start=118",
       "url": "https://www.youtube.com/watch?v=EPAOODLwCj4",
       "duration": "PT168S"
     }
@@ -105,9 +105,9 @@ Mastery of grip breaking transcends the physical technique itself and becomes a 
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=EPAOODLwCj4)
+![](https://www.youtube.com/watch?v=EPAOODLwCj4&start=118)
 
-<p class="clip-credit"><strong>Double Sleeve Guard Drill - Grip Break to Bicep Ride</strong> · 2:48 · <a href="https://www.youtube.com/watch?v=EPAOODLwCj4" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Double Sleeve Guard Drill - Grip Break to Bicep Ride</strong> · 2:48 · <a href="https://www.youtube.com/watch?v=EPAOODLwCj4&t=118s" rel="noopener">Watch on YouTube from 1:58</a></p>
 
 </div>
 

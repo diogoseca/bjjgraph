@@ -163,7 +163,7 @@ description: "How to defend against Flower Sweep in BJJ. Recognition cues, defen
       "name": "Flower Sweep Counter",
       "description": "Flower Sweep (Defender) film study: Flower Sweep Counter.",
       "thumbnailUrl": "https://i.ytimg.com/vi/cpjRXgi3FE4/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/cpjRXgi3FE4",
+      "embedUrl": "https://www.youtube.com/embed/cpjRXgi3FE4?start=115",
       "url": "https://www.youtube.com/watch?v=cpjRXgi3FE4",
       "duration": "PT217S"
     }
@@ -197,9 +197,9 @@ Advanced defenders recognize that the Flower Sweep rarely comes in isolation. It
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=cpjRXgi3FE4)
+![](https://www.youtube.com/watch?v=cpjRXgi3FE4&start=115)
 
-<p class="clip-credit"><strong>Flower Sweep Counter</strong> · 3:37 · <a href="https://www.youtube.com/watch?v=cpjRXgi3FE4" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Flower Sweep Counter</strong> · 3:37 · <a href="https://www.youtube.com/watch?v=cpjRXgi3FE4&t=115s" rel="noopener">Watch on YouTube from 1:55</a></p>
 
 </div>
 

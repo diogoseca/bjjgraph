@@ -163,7 +163,7 @@ description: "How to defend against the Upa Escape from mount in BJJ. Recognitio
       "name": "maintaining mount - preventing the bridge escape",
       "description": "Upa Escape (Defender) film study: maintaining mount - preventing the bridge escape.",
       "thumbnailUrl": "https://i.ytimg.com/vi/0dzzXGjWKWI/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/0dzzXGjWKWI",
+      "embedUrl": "https://www.youtube.com/embed/0dzzXGjWKWI?start=24",
       "url": "https://www.youtube.com/watch?v=0dzzXGjWKWI",
       "duration": "PT337S"
     }
@@ -193,9 +193,9 @@ Defending the Upa Escape from the mounted position requires the top player to ma
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=0dzzXGjWKWI)
+![](https://www.youtube.com/watch?v=0dzzXGjWKWI&start=24)
 
-<p class="clip-credit"><strong>maintaining mount - preventing the bridge escape</strong> · 5:37 · <a href="https://www.youtube.com/watch?v=0dzzXGjWKWI" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>maintaining mount - preventing the bridge escape</strong> · 5:37 · <a href="https://www.youtube.com/watch?v=0dzzXGjWKWI&t=24s" rel="noopener">Watch on YouTube from 0:24</a></p>
 
 </div>
 

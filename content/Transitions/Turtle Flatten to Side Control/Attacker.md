@@ -176,6 +176,27 @@ description: "How to execute Turtle Flatten to Side Control in BJJ. Attacking pe
 
 
 
+<!-- Schema Markup - VideoObject (curated film-study clips) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "Turtle Flatten to Side Control (Attacker) \u2014 Film Study",
+  "itemListElement": [
+    {
+      "@type": "VideoObject",
+      "position": 1,
+      "name": "Flattening Out a Turtle",
+      "description": "Turtle Flatten to Side Control (Attacker) film study: Flattening Out a Turtle.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/aE0FsRZGKdU/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/aE0FsRZGKdU?start=30",
+      "url": "https://www.youtube.com/watch?v=aE0FsRZGKdU",
+      "duration": "PT148S"
+    }
+  ]
+}
+</script>
+
 
 
 <main class="content-wrapper" style="display: flex; flex-direction: column;">
@@ -188,6 +209,24 @@ From turtle top, the flatten is your structural answer to an opponent who is shu
 
 </section>
 
+
+<section id="film-study" class="content-section">
+
+## Film Study
+
+<p class="section-subtitle">Watch Turtle Flatten to Side Control (Attacker) in action — curated instructionals</p>
+
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=aE0FsRZGKdU&start=30)
+
+<p class="clip-credit"><strong>Flattening Out a Turtle</strong> · 2:28 · <a href="https://www.youtube.com/watch?v=aE0FsRZGKdU&t=30s" rel="noopener">Watch on YouTube from 0:30</a></p>
+
+</div>
+
+
+</section>
 
 
 <section id="key-principles" class="content-section">

@@ -582,6 +582,7 @@
         "title": "Bump Sweep Defense",
         "channel": "Gladiators Academy of Lafayette",
         "duration": 109,
+        "start": 60,
         "vertical": false,
         "front": true
       }

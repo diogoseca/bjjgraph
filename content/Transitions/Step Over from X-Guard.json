@@ -531,6 +531,16 @@
         "description": "Start in X-Guard bottom against a partner using all passing techniques including step over. Defend and counter using the full range of defensive options. Build the ability to select the appropriate response based on the specific passing attempt in real time."
       }
     ],
-    "clips": []
+    "clips": [
+      {
+        "id": "kfBDdx0t_fo",
+        "title": "X-Guard Stepover Counter Sweep",
+        "channel": "BJJBaylor",
+        "duration": 70,
+        "vertical": false,
+        "front": true,
+        "verified": "2026-11-29"
+      }
+    ]
   }
 }

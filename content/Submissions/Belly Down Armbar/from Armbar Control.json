@@ -646,6 +646,23 @@
         "channel": "Submissions101",
         "duration": 84
       }
+    ],
+    "escape_clips": [
+      {
+        "escape": "Turn into the attacker",
+        "clips": [
+          {
+            "id": "AApmPQUUmYI",
+            "title": "Belly down arm bar escape breakdown",
+            "channel": "Anchorlinefitness",
+            "duration": 61,
+            "vertical": false,
+            "start": 26,
+            "front": true,
+            "verified": "2026-11-29"
+          }
+        ]
+      }
     ]
   }
 }

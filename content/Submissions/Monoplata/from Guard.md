@@ -46,6 +46,16 @@ description: "Master the Monoplata from Guard in BJJ. Complete guide with safety
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "Monoplata from Guard",
+      "description": "Monoplata from Guard film study: Monoplata from Guard.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/l3YMP2JSt4w/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/l3YMP2JSt4w?start=38",
+      "url": "https://www.youtube.com/watch?v=l3YMP2JSt4w",
+      "duration": "PT190S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "Monoplata from Triangle Choke",
       "description": "Monoplata from Guard film study: Monoplata from Triangle Choke.",
       "thumbnailUrl": "https://i.ytimg.com/vi/u9fF8OCRDks/hqdefault.jpg",
@@ -55,7 +65,7 @@ description: "Master the Monoplata from Guard in BJJ. Complete guide with safety
     },
     {
       "@type": "VideoObject",
-      "position": 2,
+      "position": 3,
       "name": "MONOPLATA \"TRAP SYSTEM\" for BJJ",
       "description": "Monoplata from Guard film study: MONOPLATA \"TRAP SYSTEM\" for BJJ.",
       "thumbnailUrl": "https://i.ytimg.com/vi/5J6Gtv1hAMo/hqdefault.jpg",
@@ -114,6 +124,14 @@ Emerging from the rubber guard and omoplata systems of modern no-gi grappling, t
 
 <p class="section-subtitle">Watch Monoplata from Guard in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=l3YMP2JSt4w&start=38)
+
+<p class="clip-credit"><strong>Monoplata from Guard</strong> · 3:10 · <a href="https://www.youtube.com/watch?v=l3YMP2JSt4w&t=38s" rel="noopener">Watch on YouTube from 0:38</a></p>
+
+</div>
 
 <div class="film-clip">
 

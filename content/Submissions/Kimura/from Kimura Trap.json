@@ -898,6 +898,23 @@
         "duration": 100,
         "vertical": false
       }
+    ],
+    "escape_clips": [
+      {
+        "escape": "Straighten the trapped arm",
+        "clips": [
+          {
+            "id": "ZmxCd-zmc_w",
+            "title": "How To Escape From The Kimura Trap - BJJ Escapes",
+            "channel": "MMA Leech",
+            "duration": 131,
+            "vertical": false,
+            "start": 50,
+            "front": true,
+            "verified": "2026-11-29"
+          }
+        ]
+      }
     ]
   }
 }

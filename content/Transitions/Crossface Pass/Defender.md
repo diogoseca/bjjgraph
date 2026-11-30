@@ -155,7 +155,7 @@ description: "How to defend against the Crossface Pass in BJJ. Recognition cues,
       "name": "2 Half Guard Cross Face \u0026 Underhook Counters",
       "description": "Crossface Pass (Defender) film study: 2 Half Guard Cross Face \u0026 Underhook Counters.",
       "thumbnailUrl": "https://i.ytimg.com/vi/ur34e6zRGd4/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/ur34e6zRGd4",
+      "embedUrl": "https://www.youtube.com/embed/ur34e6zRGd4?start=55",
       "url": "https://www.youtube.com/watch?v=ur34e6zRGd4",
       "duration": "PT460S"
     }
@@ -187,9 +187,9 @@ The defender's primary objective is to prevent the passer from achieving the fla
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=ur34e6zRGd4)
+![](https://www.youtube.com/watch?v=ur34e6zRGd4&start=55)
 
-<p class="clip-credit"><strong>2 Half Guard Cross Face &amp; Underhook Counters</strong> · 7:40 · <a href="https://www.youtube.com/watch?v=ur34e6zRGd4" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>2 Half Guard Cross Face &amp; Underhook Counters</strong> · 7:40 · <a href="https://www.youtube.com/watch?v=ur34e6zRGd4&t=55s" rel="noopener">Watch on YouTube from 0:55</a></p>
 
 </div>
 
