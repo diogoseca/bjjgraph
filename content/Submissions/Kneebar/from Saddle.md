@@ -49,7 +49,7 @@ description: "Master the kneebar from Saddle position in BJJ. Expert guide cover
       "name": "Knee Bar from Saddle",
       "description": "Kneebar from Saddle film study: Knee Bar from Saddle.",
       "thumbnailUrl": "https://i.ytimg.com/vi/fig6JjjU-bE/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/fig6JjjU-bE",
+      "embedUrl": "https://www.youtube.com/embed/fig6JjjU-bE?start=59",
       "url": "https://www.youtube.com/watch?v=fig6JjjU-bE",
       "duration": "PT88S"
     }
@@ -111,9 +111,9 @@ Safety awareness is paramount when training this technique. The combination of t
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=fig6JjjU-bE)
+![](https://www.youtube.com/watch?v=fig6JjjU-bE&start=59)
 
-<p class="clip-credit"><strong>Knee Bar from Saddle</strong> · 1:28 · <a href="https://www.youtube.com/watch?v=fig6JjjU-bE" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Knee Bar from Saddle</strong> · 1:28 · <a href="https://www.youtube.com/watch?v=fig6JjjU-bE&t=59s" rel="noopener">Watch on YouTube from 0:59</a></p>
 
 </div>
 

@@ -155,7 +155,7 @@ description: "Defend against the arm drag from clinch with early recognition, pu
       "name": "Standing Arm Drag Counter",
       "description": "Arm Drag from Clinch (Defender) film study: Standing Arm Drag Counter.",
       "thumbnailUrl": "https://i.ytimg.com/vi/T3ChZk__H9c/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/T3ChZk__H9c",
+      "embedUrl": "https://www.youtube.com/embed/T3ChZk__H9c?start=22",
       "url": "https://www.youtube.com/watch?v=T3ChZk__H9c",
       "duration": "PT141S"
     }
@@ -185,9 +185,9 @@ Defending the arm drag from clinch requires recognizing the setup before the dra
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=T3ChZk__H9c)
+![](https://www.youtube.com/watch?v=T3ChZk__H9c&start=22)
 
-<p class="clip-credit"><strong>Standing Arm Drag Counter</strong> · 2:21 · <a href="https://www.youtube.com/watch?v=T3ChZk__H9c" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Standing Arm Drag Counter</strong> · 2:21 · <a href="https://www.youtube.com/watch?v=T3ChZk__H9c&t=22s" rel="noopener">Watch on YouTube from 0:22</a></p>
 
 </div>
 

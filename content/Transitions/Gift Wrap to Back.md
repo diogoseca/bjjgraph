@@ -46,6 +46,16 @@ description: "Master Gift Wrap to Back in BJJ. Transition from S Mount to Back C
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "S-Mount Gift Wrap Back Take",
+      "description": "Gift Wrap to Back film study: S-Mount Gift Wrap Back Take.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/yVW9SqCTIyU/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/yVW9SqCTIyU?start=30",
+      "url": "https://www.youtube.com/watch?v=yVW9SqCTIyU",
+      "duration": "PT345S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "3 Back Takes From Mount Using The Gift Wrap Control",
       "description": "Gift Wrap to Back film study: 3 Back Takes From Mount Using The Gift Wrap Control.",
       "thumbnailUrl": "https://i.ytimg.com/vi/UIWX13Sx-zw/hqdefault.jpg",
@@ -102,6 +112,14 @@ The strategic value of this transition lies in its forcing function—the oppone
 
 <p class="section-subtitle">Watch Gift Wrap to Back in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=yVW9SqCTIyU&start=30)
+
+<p class="clip-credit"><strong>S-Mount Gift Wrap Back Take</strong> · 5:45 · <a href="https://www.youtube.com/watch?v=yVW9SqCTIyU&t=30s" rel="noopener">Watch on YouTube from 0:30</a></p>
+
+</div>
 
 <div class="film-clip">
 

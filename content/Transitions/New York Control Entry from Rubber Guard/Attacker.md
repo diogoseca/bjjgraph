@@ -189,7 +189,7 @@ description: "How to execute the New York Control entry from Rubber Guard in BJJ
       "name": "Rubber Guard 101: Zombie, New York, Chill Dog, Jiu Claw (omoplata)",
       "description": "New York Control Entry from Rubber Guard (Attacker) film study: Rubber Guard 101: Zombie, New York, Chill Dog, Jiu Claw (omoplata).",
       "thumbnailUrl": "https://i.ytimg.com/vi/wUDqbU2jwxg/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/wUDqbU2jwxg",
+      "embedUrl": "https://www.youtube.com/embed/wUDqbU2jwxg?start=82",
       "url": "https://www.youtube.com/watch?v=wUDqbU2jwxg",
       "duration": "PT278S"
     }
@@ -221,9 +221,9 @@ Timing is everything. The cleanest entry happens when the opponent's posture is 
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=wUDqbU2jwxg)
+![](https://www.youtube.com/watch?v=wUDqbU2jwxg&start=82)
 
-<p class="clip-credit"><strong>Rubber Guard 101: Zombie, New York, Chill Dog, Jiu Claw (omoplata)</strong> · 4:38 · <a href="https://www.youtube.com/watch?v=wUDqbU2jwxg" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Rubber Guard 101: Zombie, New York, Chill Dog, Jiu Claw (omoplata)</strong> · 4:38 · <a href="https://www.youtube.com/watch?v=wUDqbU2jwxg&t=82s" rel="noopener">Watch on YouTube from 1:22</a></p>
 
 </div>
 

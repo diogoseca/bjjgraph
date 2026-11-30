@@ -49,7 +49,7 @@ description: "Master the Deep Half to X-Guard transition in BJJ. Complete guide 
       "name": "Deep Half to X-Guard",
       "description": "Deep Half to X-Guard film study: Deep Half to X-Guard.",
       "thumbnailUrl": "https://i.ytimg.com/vi/WWclVTFqucc/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/WWclVTFqucc",
+      "embedUrl": "https://www.youtube.com/embed/WWclVTFqucc?start=24",
       "url": "https://www.youtube.com/watch?v=WWclVTFqucc",
       "duration": "PT137S"
     }
@@ -105,9 +105,9 @@ Strategically, this transition creates a powerful dilemma for the top player in 
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=WWclVTFqucc)
+![](https://www.youtube.com/watch?v=WWclVTFqucc&start=24)
 
-<p class="clip-credit"><strong>Deep Half to X-Guard</strong> · 2:17 · <a href="https://www.youtube.com/watch?v=WWclVTFqucc" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Deep Half to X-Guard</strong> · 2:17 · <a href="https://www.youtube.com/watch?v=WWclVTFqucc&t=24s" rel="noopener">Watch on YouTube from 0:24</a></p>
 
 </div>
 

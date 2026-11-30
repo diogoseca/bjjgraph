@@ -163,7 +163,7 @@ description: "Defend the guard pull from clinch in BJJ. Recognition cues, sprawl
       "name": "Countering the no-gi 2 on 1 guard pull",
       "description": "Guard Pull from Clinch (Defender) film study: Countering the no-gi 2 on 1 guard pull.",
       "thumbnailUrl": "https://i.ytimg.com/vi/HC0O_1S2r9g/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/HC0O_1S2r9g",
+      "embedUrl": "https://www.youtube.com/embed/HC0O_1S2r9g?start=34",
       "url": "https://www.youtube.com/watch?v=HC0O_1S2r9g",
       "duration": "PT169S"
     }
@@ -193,9 +193,9 @@ As the defender against a guard pull from clinch, your primary objective is to e
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=HC0O_1S2r9g)
+![](https://www.youtube.com/watch?v=HC0O_1S2r9g&start=34)
 
-<p class="clip-credit"><strong>Countering the no-gi 2 on 1 guard pull</strong> · 2:49 · <a href="https://www.youtube.com/watch?v=HC0O_1S2r9g" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Countering the no-gi 2 on 1 guard pull</strong> · 2:49 · <a href="https://www.youtube.com/watch?v=HC0O_1S2r9g&t=34s" rel="noopener">Watch on YouTube from 0:34</a></p>
 
 </div>
 

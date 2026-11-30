@@ -709,6 +709,7 @@
         "title": "Mounted Americana Defenses - Technique #1 - Prevention and Early Phase Escapes",
         "channel": "Força Martial Arts & Fitness",
         "duration": 199,
+        "start": 32,
         "vertical": false,
         "front": true
       }
@@ -740,6 +741,21 @@
             "start": 25,
             "front": true,
             "verified": "2026-11-04"
+          }
+        ]
+      },
+      {
+        "escape": "Grab your own lapel",
+        "clips": [
+          {
+            "id": "QTqfMmK8qQo",
+            "title": "BJJ Beginner Tutorial - Americana Defence",
+            "channel": "Chess Club Jiu-Jitsu",
+            "duration": 288,
+            "vertical": false,
+            "start": 48,
+            "front": true,
+            "verified": "2026-11-30"
           }
         ]
       }

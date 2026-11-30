@@ -136,6 +136,27 @@ description: "Defend against bridge escapes from Kuzure Kesa Gatame top. Learn r
 
 
 
+<!-- Schema Markup - VideoObject (curated film-study clips) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "Bridge from Kuzure Kesa Gatame (Defender) \u2014 Film Study",
+  "itemListElement": [
+    {
+      "@type": "VideoObject",
+      "position": 1,
+      "name": "Kuzure-Kesa-Gatame Tips",
+      "description": "Bridge from Kuzure Kesa Gatame (Defender) film study: Kuzure-Kesa-Gatame Tips.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/9LwgMBBFmR0/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/9LwgMBBFmR0?start=166",
+      "url": "https://www.youtube.com/watch?v=9LwgMBBFmR0",
+      "duration": "PT265S"
+    }
+  ]
+}
+</script>
+
 
 
 <main class="content-wrapper" style="display: flex; flex-direction: column;">
@@ -148,6 +169,24 @@ As the defender against the Bridge from Kuzure Kesa Gatame, you are the top play
 
 </section>
 
+
+<section id="film-study" class="content-section">
+
+## Film Study
+
+<p class="section-subtitle">Watch Bridge from Kuzure Kesa Gatame (Defender) in action — curated instructionals</p>
+
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=9LwgMBBFmR0&start=166)
+
+<p class="clip-credit"><strong>Kuzure-Kesa-Gatame Tips</strong> · 4:25 · <a href="https://www.youtube.com/watch?v=9LwgMBBFmR0&t=166s" rel="noopener">Watch on YouTube from 2:46</a></p>
+
+</div>
+
+
+</section>
 
 
 <section id="recognition-cues" class="content-section">

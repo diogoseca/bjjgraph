@@ -408,6 +408,7 @@
         "title": "Kids BJJ Yellow / White Belt - Open Guard Pull",
         "channel": "Absolute MMA",
         "duration": 79,
+        "start": 23,
         "vertical": false,
         "front": true
       }
@@ -590,12 +591,21 @@
     ],
     "clips": [
       {
+        "id": "B4ATLQtL1ok",
+        "title": "How to defend the guard pull!",
+        "channel": "Team Osiris HTX",
+        "duration": 206,
+        "vertical": false,
+        "start": 30,
+        "front": true,
+        "verified": "2026-11-30"
+      },
+      {
         "id": "Cnht4EL_Ato",
         "title": "The guard pull counter the editor wish he'd watched before his competition...…",
         "channel": "JeanJacquesMachado",
         "duration": 161,
         "vertical": false,
-        "front": true,
         "verified": "2026-11-04"
       },
       {

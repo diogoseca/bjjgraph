@@ -195,7 +195,7 @@ description: "Master the Leg Extraction Escape execution from leg entanglements.
       "name": "Escaping Ashi Garami- Leg Lock Defense.",
       "description": "Leg Extraction Escape from Entanglement (Attacker) film study: Escaping Ashi Garami- Leg Lock Defense..",
       "thumbnailUrl": "https://i.ytimg.com/vi/AQbJMBiWYfU/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/AQbJMBiWYfU",
+      "embedUrl": "https://www.youtube.com/embed/AQbJMBiWYfU?start=29",
       "url": "https://www.youtube.com/watch?v=AQbJMBiWYfU",
       "duration": "PT140S"
     }
@@ -225,9 +225,9 @@ As the person executing the Leg Extraction Escape, your objective is to systemat
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=AQbJMBiWYfU)
+![](https://www.youtube.com/watch?v=AQbJMBiWYfU&start=29)
 
-<p class="clip-credit"><strong>Escaping Ashi Garami- Leg Lock Defense.</strong> · 2:20 · <a href="https://www.youtube.com/watch?v=AQbJMBiWYfU" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Escaping Ashi Garami- Leg Lock Defense.</strong> · 2:20 · <a href="https://www.youtube.com/watch?v=AQbJMBiWYfU&t=29s" rel="noopener">Watch on YouTube from 0:29</a></p>
 
 </div>
 

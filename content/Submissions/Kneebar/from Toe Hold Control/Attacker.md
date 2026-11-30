@@ -189,7 +189,7 @@ description: "Learn to attack the kneebar from toe hold control. Step-by-step gu
       "name": "Top Half Guard Toe Hold to Knee Bar Attack",
       "description": "Kneebar from Toe Hold Control (Attacker) film study: Top Half Guard Toe Hold to Knee Bar Attack.",
       "thumbnailUrl": "https://i.ytimg.com/vi/-HT8Vfiq5Pk/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/-HT8Vfiq5Pk",
+      "embedUrl": "https://www.youtube.com/embed/-HT8Vfiq5Pk?start=39",
       "url": "https://www.youtube.com/watch?v=-HT8Vfiq5Pk",
       "duration": "PT67S"
     },
@@ -230,9 +230,9 @@ Executing the kneebar from toe hold control requires reading your opponent's def
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=-HT8Vfiq5Pk)
+![](https://www.youtube.com/watch?v=-HT8Vfiq5Pk&start=39)
 
-<p class="clip-credit"><strong>Top Half Guard Toe Hold to Knee Bar Attack</strong> · 1:07 · <a href="https://www.youtube.com/watch?v=-HT8Vfiq5Pk" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Top Half Guard Toe Hold to Knee Bar Attack</strong> · 1:07 · <a href="https://www.youtube.com/watch?v=-HT8Vfiq5Pk&t=39s" rel="noopener">Watch on YouTube from 0:39</a></p>
 
 </div>
 

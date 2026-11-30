@@ -49,7 +49,7 @@ description: "Master the Breadcutter Choke from Kuzure Kesa Gatame with expert c
       "name": "The Timeless Bread Cutter Choke!",
       "description": "Breadcutter Choke from Kuzure Kesa Gatame film study: The Timeless Bread Cutter Choke!.",
       "thumbnailUrl": "https://i.ytimg.com/vi/xab75xOnHqk/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/xab75xOnHqk",
+      "embedUrl": "https://www.youtube.com/embed/xab75xOnHqk?start=23",
       "url": "https://www.youtube.com/watch?v=xab75xOnHqk",
       "duration": "PT70S"
     },
@@ -121,9 +121,9 @@ Strategically, this choke functions as the apex of a multi-threat attack chain f
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=xab75xOnHqk)
+![](https://www.youtube.com/watch?v=xab75xOnHqk&start=23)
 
-<p class="clip-credit"><strong>The Timeless Bread Cutter Choke!</strong> · 1:10 · <a href="https://www.youtube.com/watch?v=xab75xOnHqk" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>The Timeless Bread Cutter Choke!</strong> · 1:10 · <a href="https://www.youtube.com/watch?v=xab75xOnHqk&t=23s" rel="noopener">Watch on YouTube from 0:23</a></p>
 
 </div>
 

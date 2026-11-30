@@ -49,7 +49,7 @@ description: "Learn the Triangle to Omoplata transition in BJJ. Convert failed t
       "name": "Finishing the triangle or transitioning to the omplata",
       "description": "Triangle to Omoplata film study: Finishing the triangle or transitioning to the omplata.",
       "thumbnailUrl": "https://i.ytimg.com/vi/ELRgwbUyZ1U/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/ELRgwbUyZ1U",
+      "embedUrl": "https://www.youtube.com/embed/ELRgwbUyZ1U?start=70",
       "url": "https://www.youtube.com/watch?v=ELRgwbUyZ1U",
       "duration": "PT155S"
     }
@@ -105,9 +105,9 @@ At the highest levels, this transition functions as part of a three-way attackin
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=ELRgwbUyZ1U)
+![](https://www.youtube.com/watch?v=ELRgwbUyZ1U&start=70)
 
-<p class="clip-credit"><strong>Finishing the triangle or transitioning to the omplata</strong> · 2:35 · <a href="https://www.youtube.com/watch?v=ELRgwbUyZ1U" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Finishing the triangle or transitioning to the omplata</strong> · 2:35 · <a href="https://www.youtube.com/watch?v=ELRgwbUyZ1U&t=70s" rel="noopener">Watch on YouTube from 1:10</a></p>
 
 </div>
 

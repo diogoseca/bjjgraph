@@ -189,7 +189,7 @@ description: "Master the Body Lock Takedown from the attacker's perspective. Det
       "name": "Body Lock Clinch Take Down",
       "description": "Body Lock Takedown (Attacker) film study: Body Lock Clinch Take Down.",
       "thumbnailUrl": "https://i.ytimg.com/vi/GOwulE_PIMg/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/GOwulE_PIMg",
+      "embedUrl": "https://www.youtube.com/embed/GOwulE_PIMg?start=27",
       "url": "https://www.youtube.com/watch?v=GOwulE_PIMg",
       "duration": "PT73S"
     },
@@ -229,9 +229,9 @@ The Body Lock Takedown from the attacker's perspective is a systematic process o
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=GOwulE_PIMg)
+![](https://www.youtube.com/watch?v=GOwulE_PIMg&start=27)
 
-<p class="clip-credit"><strong>Body Lock Clinch Take Down</strong> · 1:13 · <a href="https://www.youtube.com/watch?v=GOwulE_PIMg" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Body Lock Clinch Take Down</strong> · 1:13 · <a href="https://www.youtube.com/watch?v=GOwulE_PIMg&t=27s" rel="noopener">Watch on YouTube from 0:27</a></p>
 
 </div>
 

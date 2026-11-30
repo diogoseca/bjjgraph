@@ -189,7 +189,7 @@ description: "Learn to execute the Reguard from Half Butterfly as the bottom pla
       "name": "Half Butterfly Guard - Retaining Butterfly and Butterfly Sweep",
       "description": "Reguard from Half Butterfly (Attacker) film study: Half Butterfly Guard - Retaining Butterfly and Butterfly Sweep.",
       "thumbnailUrl": "https://i.ytimg.com/vi/MBBwCFkk3aQ/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/MBBwCFkk3aQ",
+      "embedUrl": "https://www.youtube.com/embed/MBBwCFkk3aQ?start=206",
       "url": "https://www.youtube.com/watch?v=MBBwCFkk3aQ",
       "duration": "PT495S"
     }
@@ -219,9 +219,9 @@ Executing the reguard from half butterfly requires coordinating hip movement, fr
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=MBBwCFkk3aQ)
+![](https://www.youtube.com/watch?v=MBBwCFkk3aQ&start=206)
 
-<p class="clip-credit"><strong>Half Butterfly Guard - Retaining Butterfly and Butterfly Sweep</strong> · 8:15 · <a href="https://www.youtube.com/watch?v=MBBwCFkk3aQ" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Half Butterfly Guard - Retaining Butterfly and Butterfly Sweep</strong> · 8:15 · <a href="https://www.youtube.com/watch?v=MBBwCFkk3aQ&t=206s" rel="noopener">Watch on YouTube from 3:26</a></p>
 
 </div>
 

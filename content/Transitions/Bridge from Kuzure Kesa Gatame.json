@@ -518,6 +518,17 @@
         "description": "Start in Kuzure Kesa Gatame during live rolling with full resistance. Partner uses bridge as part of a complete escape game including chains to hip escape, turtle, and guard recovery. Defend the bridge while maintaining offensive threat and positional awareness."
       }
     ],
-    "clips": []
+    "clips": [
+      {
+        "id": "9LwgMBBFmR0",
+        "title": "Kuzure-Kesa-Gatame Tips",
+        "channel": "Riki Judo Dojo",
+        "duration": 265,
+        "vertical": false,
+        "start": 166,
+        "front": true,
+        "verified": "2026-11-29"
+      }
+    ]
   }
 }

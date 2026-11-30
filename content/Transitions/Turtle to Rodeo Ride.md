@@ -46,6 +46,16 @@ description: "Master the Transition to Rodeo Ride from turtle top in BJJ. Learn 
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "Spiral Ride to Seated Rodeo Ride",
+      "description": "Turtle to Rodeo Ride film study: Spiral Ride to Seated Rodeo Ride.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/S6o_HLxqd3c/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/S6o_HLxqd3c?start=10",
+      "url": "https://www.youtube.com/watch?v=S6o_HLxqd3c",
+      "duration": "PT230S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "TOP RIDE TO SEATED RODEO RIDE AGAINST TURTLE POSITION",
       "description": "Turtle to Rodeo Ride film study: TOP RIDE TO SEATED RODEO RIDE AGAINST TURTLE POSITION.",
       "thumbnailUrl": "https://i.ytimg.com/vi/EWDM-ozukW8/hqdefault.jpg",
@@ -102,6 +112,14 @@ This transition is particularly valuable because it converts a position with lim
 
 <p class="section-subtitle">Watch Turtle to Rodeo Ride in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=S6o_HLxqd3c&start=10)
+
+<p class="clip-credit"><strong>Spiral Ride to Seated Rodeo Ride</strong> · 3:50 · <a href="https://www.youtube.com/watch?v=S6o_HLxqd3c&t=10s" rel="noopener">Watch on YouTube from 0:10</a></p>
+
+</div>
 
 <div class="film-clip">
 

@@ -49,7 +49,7 @@ description: "Master the Seat Belt to Full Back Control transition in BJJ. Secur
       "name": "Getting the Second Hook with an Over/Under Seatbelt Grip on the Back",
       "description": "Seat Belt to Full Back Control film study: Getting the Second Hook with an Over/Under Seatbelt Grip on the Back.",
       "thumbnailUrl": "https://i.ytimg.com/vi/twk68LOuCWY/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/twk68LOuCWY",
+      "embedUrl": "https://www.youtube.com/embed/twk68LOuCWY?start=22",
       "url": "https://www.youtube.com/watch?v=twk68LOuCWY",
       "duration": "PT142S"
     }
@@ -105,9 +105,9 @@ Strategically, this transition distinguishes practitioners who simply arrive at 
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=twk68LOuCWY)
+![](https://www.youtube.com/watch?v=twk68LOuCWY&start=22)
 
-<p class="clip-credit"><strong>Getting the Second Hook with an Over/Under Seatbelt Grip on the Back</strong> · 2:22 · <a href="https://www.youtube.com/watch?v=twk68LOuCWY" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Getting the Second Hook with an Over/Under Seatbelt Grip on the Back</strong> · 2:22 · <a href="https://www.youtube.com/watch?v=twk68LOuCWY&t=22s" rel="noopener">Watch on YouTube from 0:22</a></p>
 
 </div>
 

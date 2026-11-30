@@ -641,12 +641,20 @@
     ],
     "clips": [
       {
+        "id": "iTr1-K7N9S4",
+        "title": "Cross Collar Choke Defense part 2: “Down and Over” from bottom Mount",
+        "channel": "Six Blades NOVA Emil Takeuchi",
+        "duration": 79,
+        "vertical": false,
+        "front": true,
+        "verified": "2026-11-29"
+      },
+      {
         "id": "6rMCDkWRlgg",
         "title": "Cross Collar Choke Defense Part 1: “Down and Over”",
         "channel": "Six Blades NOVA Emil Takeuchi",
         "duration": 93,
-        "vertical": false,
-        "front": true
+        "vertical": false
       },
       {
         "id": "be-iHHhJGng",

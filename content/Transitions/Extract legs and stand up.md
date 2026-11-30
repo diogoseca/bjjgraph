@@ -49,7 +49,7 @@ description: "Learn Extract Legs and Stand Up escape from 50-50 Guard. Step-by-s
       "name": "Standing Up Safely From 50/50",
       "description": "Extract legs and stand up film study: Standing Up Safely From 50/50.",
       "thumbnailUrl": "https://i.ytimg.com/vi/kvDnNTzT2wc/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/kvDnNTzT2wc",
+      "embedUrl": "https://www.youtube.com/embed/kvDnNTzT2wc?start=39",
       "url": "https://www.youtube.com/watch?v=kvDnNTzT2wc",
       "duration": "PT284S"
     }
@@ -105,9 +105,9 @@ Strategically, this escape reflects modern competitive reality: when facing a su
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=kvDnNTzT2wc)
+![](https://www.youtube.com/watch?v=kvDnNTzT2wc&start=39)
 
-<p class="clip-credit"><strong>Standing Up Safely From 50/50</strong> · 4:44 · <a href="https://www.youtube.com/watch?v=kvDnNTzT2wc" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Standing Up Safely From 50/50</strong> · 4:44 · <a href="https://www.youtube.com/watch?v=kvDnNTzT2wc&t=39s" rel="noopener">Watch on YouTube from 0:39</a></p>
 
 </div>
 

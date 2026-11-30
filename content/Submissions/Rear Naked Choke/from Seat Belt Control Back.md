@@ -46,6 +46,16 @@ description: "Master the Rear Naked Choke from Seat Belt Control Back. Complete 
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "Details on finishing the rear naked choke",
+      "description": "Rear Naked Choke from Seat Belt Control Back film study: Details on finishing the rear naked choke.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/8tdVE2zgjXw/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/8tdVE2zgjXw?start=33",
+      "url": "https://www.youtube.com/watch?v=8tdVE2zgjXw",
+      "duration": "PT56S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "RNC Details From Seatbelt",
       "description": "Rear Naked Choke from Seat Belt Control Back film study: RNC Details From Seatbelt.",
       "thumbnailUrl": "https://i.ytimg.com/vi/3H5ZyHEHfpI/hqdefault.jpg",
@@ -55,7 +65,7 @@ description: "Master the Rear Naked Choke from Seat Belt Control Back. Complete 
     },
     {
       "@type": "VideoObject",
-      "position": 2,
+      "position": 3,
       "name": "Short Choke from Back Position (Jiu Jitsu)",
       "description": "Rear Naked Choke from Seat Belt Control Back film study: Short Choke from Back Position (Jiu Jitsu).",
       "thumbnailUrl": "https://i.ytimg.com/vi/Sb-atqD_TqQ/hqdefault.jpg",
@@ -118,6 +128,14 @@ Finishing mechanics require precise bilateral compression of both carotid arteri
 
 <p class="section-subtitle">Watch Rear Naked Choke from Seat Belt Control Back in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=8tdVE2zgjXw&start=33)
+
+<p class="clip-credit"><strong>Details on finishing the rear naked choke</strong> · 0:56 · <a href="https://www.youtube.com/watch?v=8tdVE2zgjXw&t=33s" rel="noopener">Watch on YouTube from 0:33</a></p>
+
+</div>
 
 <div class="film-clip">
 

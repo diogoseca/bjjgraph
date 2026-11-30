@@ -392,12 +392,21 @@
     "safety_considerations": "The arm drag to back is generally a low-risk technique with minimal injury potential when practiced correctly. However, several safety considerations should be observed. When drilling, ensure controlled speed initially to prevent neck injuries since rapid rotation combined with resistance can cause the partner's neck to torque unexpectedly. Start slow and gradually increase speed as both partners develop comfort with the movement. Be cautious with grip strength on wrist and triceps, particularly with smaller or beginner partners, as overly aggressive gripping can cause hand and forearm injuries. When your partner is learning to counter the arm drag, communicate clearly about resistance levels to prevent sudden explosive counters that might cause injury. During the rotation phase, be aware of your training partner's knee and ankle position since awkward angles during the circular movement can stress these joints if they cannot adjust properly. In competition or live sparring, be prepared for opponent to sit back suddenly to prevent back take, which can create collision risks. Always maintain awareness of training area boundaries to avoid rotating off the mat.",
     "clips": [
       {
+        "id": "Z8d4Kc2jeos",
+        "title": "Arm drag to back take from butterfly guard",
+        "channel": "BJJ4Breakfast",
+        "duration": 308,
+        "vertical": false,
+        "start": 9,
+        "front": true,
+        "verified": "2026-11-29"
+      },
+      {
         "id": "MFed9IE8afA",
         "title": "Reverse Armdrag from Butterfly to Back Take Gi",
         "channel": "Jerry Musquiz",
         "duration": 41,
-        "vertical": false,
-        "front": true
+        "vertical": false
       }
     ]
   },

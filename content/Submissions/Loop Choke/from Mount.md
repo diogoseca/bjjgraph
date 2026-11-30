@@ -46,6 +46,16 @@ description: "Master the Loop Choke from Mount in BJJ. Complete guide with safet
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "Loop choking from mount is amazing!",
+      "description": "Loop Choke from Mount film study: Loop choking from mount is amazing!.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/Cmt1Fh2TzqY/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/Cmt1Fh2TzqY?start=68",
+      "url": "https://www.youtube.com/watch?v=Cmt1Fh2TzqY",
+      "duration": "PT135S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "Awesome \"Standing\" attack : Loop Choke",
       "description": "Loop Choke from Mount film study: Awesome \"Standing\" attack : Loop Choke.",
       "thumbnailUrl": "https://i.ytimg.com/vi/Ku6XZn4SMEY/hqdefault.jpg",
@@ -104,6 +114,14 @@ Prized by pressure passers for letting them strangle an opponent with their own 
 
 <p class="section-subtitle">Watch Loop Choke from Mount in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=Cmt1Fh2TzqY&start=68)
+
+<p class="clip-credit"><strong>Loop choking from mount is amazing!</strong> · 2:15 · <a href="https://www.youtube.com/watch?v=Cmt1Fh2TzqY&t=68s" rel="noopener">Watch on YouTube from 1:08</a></p>
+
+</div>
 
 <div class="film-clip">
 

@@ -189,7 +189,7 @@ description: "How to execute Butterfly Pass in BJJ. Attacking perspective with s
       "name": "Butterfly Guard pass into Knee on belly",
       "description": "Butterfly Pass (Attacker) film study: Butterfly Guard pass into Knee on belly.",
       "thumbnailUrl": "https://i.ytimg.com/vi/IGpcox5vWkw/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/IGpcox5vWkw",
+      "embedUrl": "https://www.youtube.com/embed/IGpcox5vWkw?start=27",
       "url": "https://www.youtube.com/watch?v=IGpcox5vWkw",
       "duration": "PT88S"
     },
@@ -229,9 +229,9 @@ The Butterfly Pass is a fundamental guard passing technique designed to neutrali
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=IGpcox5vWkw)
+![](https://www.youtube.com/watch?v=IGpcox5vWkw&start=27)
 
-<p class="clip-credit"><strong>Butterfly Guard pass into Knee on belly</strong> · 1:28 · <a href="https://www.youtube.com/watch?v=IGpcox5vWkw" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Butterfly Guard pass into Knee on belly</strong> · 1:28 · <a href="https://www.youtube.com/watch?v=IGpcox5vWkw&t=27s" rel="noopener">Watch on YouTube from 0:27</a></p>
 
 </div>
 

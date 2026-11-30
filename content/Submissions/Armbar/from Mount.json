@@ -733,12 +733,21 @@
         "escape": "Hitchhiker escape",
         "clips": [
           {
+            "id": "qIheG_HFAvg",
+            "title": "Hitchhiker Escape: Armbar Defense",
+            "channel": "Gracie Barra Aliso Viejo",
+            "duration": 168,
+            "vertical": false,
+            "start": 43,
+            "front": true,
+            "verified": "2026-11-30"
+          },
+          {
             "id": "B2bUgWXoRvQ",
             "title": "MUST Know Hitchhiker Armbar ESCAPE!",
             "channel": "TeachMeGrappling Coach Brian",
             "duration": 569,
             "vertical": false,
-            "front": true,
             "verified": "2026-11-09"
           }
         ]

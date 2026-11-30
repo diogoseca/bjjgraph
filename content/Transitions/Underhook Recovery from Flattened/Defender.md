@@ -160,6 +160,16 @@ description: "Learn to prevent underhook recovery when maintaining flattened hal
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "Defending Against the Under Hook - Half Guard Top",
+      "description": "Underhook Recovery from Flattened (Defender) film study: Defending Against the Under Hook - Half Guard Top.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/PxmQekq5Zow/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/PxmQekq5Zow?start=38",
+      "url": "https://www.youtube.com/watch?v=PxmQekq5Zow",
+      "duration": "PT598S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "Stop the half guard underhook with this simple Jiu Jitsu tip!",
       "description": "Underhook Recovery from Flattened (Defender) film study: Stop the half guard underhook with this simple Jiu Jitsu tip!.",
       "thumbnailUrl": "https://i.ytimg.com/vi/dOdO6xJ-TcU/hqdefault.jpg",
@@ -190,6 +200,14 @@ As the top player in flattened half guard, your opponent's underhook recovery at
 
 <p class="section-subtitle">Watch Underhook Recovery from Flattened (Defender) in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=PxmQekq5Zow&start=38)
+
+<p class="clip-credit"><strong>Defending Against the Under Hook - Half Guard Top</strong> · 9:58 · <a href="https://www.youtube.com/watch?v=PxmQekq5Zow&t=38s" rel="noopener">Watch on YouTube from 0:38</a></p>
+
+</div>
 
 <div class="film-clip">
 

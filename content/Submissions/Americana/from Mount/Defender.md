@@ -163,7 +163,7 @@ description: "How to defend against Americana from Mount in BJJ. Recognition, es
       "name": "Mounted Americana Defenses - Technique #1 - Prevention and Early Phase Escapes",
       "description": "Americana from Mount (Defender) film study: Mounted Americana Defenses - Technique #1 - Prevention and Early Phase Escapes.",
       "thumbnailUrl": "https://i.ytimg.com/vi/Ny_l7GHApo0/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/Ny_l7GHApo0",
+      "embedUrl": "https://www.youtube.com/embed/Ny_l7GHApo0?start=32",
       "url": "https://www.youtube.com/watch?v=Ny_l7GHApo0",
       "duration": "PT199S"
     }
@@ -198,9 +198,9 @@ From a strategic perspective, the most effective americana defense creates offen
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=Ny_l7GHApo0)
+![](https://www.youtube.com/watch?v=Ny_l7GHApo0&start=32)
 
-<p class="clip-credit"><strong>Mounted Americana Defenses - Technique #1 - Prevention and Early Phase Escapes</strong> · 3:19 · <a href="https://www.youtube.com/watch?v=Ny_l7GHApo0" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Mounted Americana Defenses - Technique #1 - Prevention and Early Phase Escapes</strong> · 3:19 · <a href="https://www.youtube.com/watch?v=Ny_l7GHApo0&t=32s" rel="noopener">Watch on YouTube from 0:32</a></p>
 
 </div>
 

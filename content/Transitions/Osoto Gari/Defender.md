@@ -164,7 +164,7 @@ description: "How to defend against Osoto Gari in BJJ. Recognition cues, defensi
       "name": "No gi osoto gari counter",
       "description": "Osoto Gari (Defender) film study: No gi osoto gari counter.",
       "thumbnailUrl": "https://i.ytimg.com/vi/st_61V1EcVE/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/st_61V1EcVE",
+      "embedUrl": "https://www.youtube.com/embed/st_61V1EcVE?start=34",
       "url": "https://www.youtube.com/watch?v=st_61V1EcVE",
       "duration": "PT127S"
     }
@@ -197,9 +197,9 @@ Defending Osoto Gari requires understanding the throw's mechanical sequence so y
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=st_61V1EcVE)
+![](https://www.youtube.com/watch?v=st_61V1EcVE&start=34)
 
-<p class="clip-credit"><strong>No gi osoto gari counter</strong> · 2:07 · <a href="https://www.youtube.com/watch?v=st_61V1EcVE" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>No gi osoto gari counter</strong> · 2:07 · <a href="https://www.youtube.com/watch?v=st_61V1EcVE&t=34s" rel="noopener">Watch on YouTube from 0:34</a></p>
 
 </div>
 

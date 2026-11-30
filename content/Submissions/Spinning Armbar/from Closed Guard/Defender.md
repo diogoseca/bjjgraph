@@ -160,6 +160,16 @@ description: "How to defend against the Spinning Armbar from Closed Guard in BJJ
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "How to Defend the Spinning Armbar | BJJ Submission Defense",
+      "description": "Spinning Armbar from Closed Guard (Defender) film study: How to Defend the Spinning Armbar | BJJ Submission Defense.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/NHAKwREKvjQ/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/NHAKwREKvjQ?start=15",
+      "url": "https://www.youtube.com/watch?v=NHAKwREKvjQ",
+      "duration": "PT366S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "THIS is my favorite armbar escape! #jiujitsu #jiujitsutips",
       "description": "Spinning Armbar from Closed Guard (Defender) film study: THIS is my favorite armbar escape! #jiujitsu #jiujitsutips.",
       "thumbnailUrl": "https://i.ytimg.com/vi/kNdKfUdgO4I/hqdefault.jpg",
@@ -169,7 +179,7 @@ description: "How to defend against the Spinning Armbar from Closed Guard in BJJ
     },
     {
       "@type": "VideoObject",
-      "position": 2,
+      "position": 3,
       "name": "My Best Armbar Escape in BJJ When They\u2019re Close To Finishing",
       "description": "Spinning Armbar from Closed Guard (Defender) film study: My Best Armbar Escape in BJJ When They\u2019re Close To Finishing.",
       "thumbnailUrl": "https://i.ytimg.com/vi/_ntIcP_zf4s/hqdefault.jpg",
@@ -205,6 +215,14 @@ Defensive strategy follows a time-based hierarchy: prevent the initial arm isola
 
 <p class="section-subtitle">Watch Spinning Armbar from Closed Guard (Defender) in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=NHAKwREKvjQ&start=15)
+
+<p class="clip-credit"><strong>How to Defend the Spinning Armbar | BJJ Submission Defense</strong> · 6:06 · <a href="https://www.youtube.com/watch?v=NHAKwREKvjQ&t=15s" rel="noopener">Watch on YouTube from 0:15</a></p>
+
+</div>
 
 <div class="film-clip">
 

@@ -195,7 +195,7 @@ description: "Master the attacker's perspective for smashing through butterfly h
       "name": "Passing Butterfly Half with a Side Smash",
       "description": "Smash from Butterfly Half (Attacker) film study: Passing Butterfly Half with a Side Smash.",
       "thumbnailUrl": "https://i.ytimg.com/vi/TaiXKQlwj3g/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/TaiXKQlwj3g",
+      "embedUrl": "https://www.youtube.com/embed/TaiXKQlwj3g?start=24",
       "url": "https://www.youtube.com/watch?v=TaiXKQlwj3g",
       "duration": "PT153S"
     }
@@ -225,9 +225,9 @@ The attacker in the Smash from Butterfly Half is the top player who must solve t
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=TaiXKQlwj3g)
+![](https://www.youtube.com/watch?v=TaiXKQlwj3g&start=24)
 
-<p class="clip-credit"><strong>Passing Butterfly Half with a Side Smash</strong> · 2:33 · <a href="https://www.youtube.com/watch?v=TaiXKQlwj3g" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Passing Butterfly Half with a Side Smash</strong> · 2:33 · <a href="https://www.youtube.com/watch?v=TaiXKQlwj3g&t=24s" rel="noopener">Watch on YouTube from 0:24</a></p>
 
 </div>
 

@@ -186,6 +186,16 @@ description: "Execute the Americana shoulder lock from Technical Mount. Step-by-
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "Finishing the Americana",
+      "description": "Americana from Technical Mount (Attacker) film study: Finishing the Americana.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/mk4jR6Anm8g/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/mk4jR6Anm8g?start=23",
+      "url": "https://www.youtube.com/watch?v=mk4jR6Anm8g",
+      "duration": "PT70S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "\ud83d\udee1\ufe0f Americana from Mount Explained | BJJ Submission Guide",
       "description": "Americana from Technical Mount (Attacker) film study: \ud83d\udee1\ufe0f Americana from Mount Explained | BJJ Submission Guide.",
       "thumbnailUrl": "https://i.ytimg.com/vi/N-bZMbI2jSo/hqdefault.jpg",
@@ -195,7 +205,7 @@ description: "Execute the Americana shoulder lock from Technical Mount. Step-by-
     },
     {
       "@type": "VideoObject",
-      "position": 2,
+      "position": 3,
       "name": "Americana to armbar from mount",
       "description": "Americana from Technical Mount (Attacker) film study: Americana to armbar from mount.",
       "thumbnailUrl": "https://i.ytimg.com/vi/IGcqUUmdi3A/hqdefault.jpg",
@@ -227,6 +237,14 @@ The Americana from Technical Mount leverages the asymmetric leg positioning to c
 
 <p class="section-subtitle">Watch Americana from Technical Mount (Attacker) in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=mk4jR6Anm8g&start=23)
+
+<p class="clip-credit"><strong>Finishing the Americana</strong> · 1:10 · <a href="https://www.youtube.com/watch?v=mk4jR6Anm8g&t=23s" rel="noopener">Watch on YouTube from 0:23</a></p>
+
+</div>
 
 <div class="film-clip">
 

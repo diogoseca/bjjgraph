@@ -643,12 +643,21 @@
     ],
     "clips": [
       {
+        "id": "3nbeNMmvF-c",
+        "title": "How to Defend: Head-Arm Triangle Choke",
+        "channel": "fightTIPS",
+        "duration": 405,
+        "vertical": false,
+        "start": 63,
+        "front": true,
+        "verified": "2026-11-29"
+      },
+      {
         "id": "Fx6qjR6a_xE",
         "title": "3 Arm Triangle Choke Defenses - From Prevention To Late Defense",
         "channel": "MMA Leech",
         "duration": 273,
-        "vertical": false,
-        "front": true
+        "vertical": false
       },
       {
         "id": "Jxd9UkmU5Co",

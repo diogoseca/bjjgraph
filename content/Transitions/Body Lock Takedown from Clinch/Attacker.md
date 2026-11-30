@@ -189,7 +189,7 @@ description: "Learn to execute the body lock takedown from clinch. Step-by-step 
       "name": "Body Lock Clinch Take Down",
       "description": "Body Lock Takedown from Clinch (Attacker) film study: Body Lock Clinch Take Down.",
       "thumbnailUrl": "https://i.ytimg.com/vi/GOwulE_PIMg/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/GOwulE_PIMg",
+      "embedUrl": "https://www.youtube.com/embed/GOwulE_PIMg?start=26",
       "url": "https://www.youtube.com/watch?v=GOwulE_PIMg",
       "duration": "PT73S"
     },
@@ -229,9 +229,9 @@ The body lock takedown from clinch is a power-based takedown that leverages your
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=GOwulE_PIMg)
+![](https://www.youtube.com/watch?v=GOwulE_PIMg&start=26)
 
-<p class="clip-credit"><strong>Body Lock Clinch Take Down</strong> · 1:13 · <a href="https://www.youtube.com/watch?v=GOwulE_PIMg" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Body Lock Clinch Take Down</strong> · 1:13 · <a href="https://www.youtube.com/watch?v=GOwulE_PIMg&t=26s" rel="noopener">Watch on YouTube from 0:26</a></p>
 
 </div>
 

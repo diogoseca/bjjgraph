@@ -186,6 +186,16 @@ description: "Learn to execute the hip escape from side control consolidation. S
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "Elbow Escape- Shrimping to Replace Guard from Side Control",
+      "description": "Hip Escape from Side Control (Attacker) film study: Elbow Escape- Shrimping to Replace Guard from Side Control.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/myIsFYohrNA/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/myIsFYohrNA",
+      "url": "https://www.youtube.com/watch?v=myIsFYohrNA",
+      "duration": "PT32S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "Side Control Escapes Series - Reverse Hip Escape",
       "description": "Hip Escape from Side Control (Attacker) film study: Side Control Escapes Series - Reverse Hip Escape.",
       "thumbnailUrl": "https://i.ytimg.com/vi/4L25UQntnPg/hqdefault.jpg",
@@ -195,7 +205,7 @@ description: "Learn to execute the hip escape from side control consolidation. S
     },
     {
       "@type": "VideoObject",
-      "position": 2,
+      "position": 3,
       "name": "Side Control recovery to guard",
       "description": "Hip Escape from Side Control (Attacker) film study: Side Control recovery to guard.",
       "thumbnailUrl": "https://i.ytimg.com/vi/br0-osUjx7c/hqdefault.jpg",
@@ -205,7 +215,7 @@ description: "Learn to execute the hip escape from side control consolidation. S
     },
     {
       "@type": "VideoObject",
-      "position": 3,
+      "position": 4,
       "name": "Side Control (Bottom): Guard Recovery (Cross Face)",
       "description": "Hip Escape from Side Control (Attacker) film study: Side Control (Bottom): Guard Recovery (Cross Face).",
       "thumbnailUrl": "https://i.ytimg.com/vi/QH9-1I5XqO4/hqdefault.jpg",
@@ -236,6 +246,14 @@ As the bottom player executing the hip escape from consolidated side control, yo
 
 <p class="section-subtitle">Watch Hip Escape from Side Control (Attacker) in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=myIsFYohrNA)
+
+<p class="clip-credit"><strong>Elbow Escape- Shrimping to Replace Guard from Side Control</strong> · 0:32 · <a href="https://www.youtube.com/watch?v=myIsFYohrNA" rel="noopener">Watch on YouTube</a></p>
+
+</div>
 
 <div class="film-clip">
 

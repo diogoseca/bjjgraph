@@ -596,13 +596,22 @@
     ],
     "clips": [
       {
+        "id": "guHPx-OKi0M",
+        "title": "Preventing the sucker drag during the anaconda",
+        "channel": "Drew Darce",
+        "duration": 158,
+        "vertical": false,
+        "start": 22,
+        "front": true,
+        "verified": "2026-11-30"
+      },
+      {
         "id": "Qnxy36vyAms",
         "title": "ARM-DRAG FROM FRONT HEADLOCK and COUNTER",
         "channel": "LI MMA",
         "duration": 117,
         "vertical": false,
         "start": 80,
-        "front": true,
         "verified": "2026-11-04"
       }
     ]

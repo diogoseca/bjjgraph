@@ -692,12 +692,21 @@
     ],
     "clips": [
       {
+        "id": "yWmSp1_dOfI",
+        "title": "Armbar Defense Escape Brazilian Jiu Jitsu",
+        "channel": "Wesley Chapel MMA",
+        "duration": 171,
+        "vertical": false,
+        "start": 5,
+        "front": true,
+        "verified": "2026-11-29"
+      },
+      {
         "id": "fRhm4gy-kxo",
         "title": "Armbar Escape To Side Control.",
         "channel": "Evolve Mixed Martial Arts",
         "duration": 60,
-        "vertical": false,
-        "front": true
+        "vertical": false
       },
       {
         "id": "kNdKfUdgO4I",

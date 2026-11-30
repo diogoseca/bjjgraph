@@ -23176,3 +23176,46 @@ pattern gained the community and mentoring offers it missed.
 **Not searched, so nobody takes it as covered:** technique halves past the 244 most-met gaps and escape cards past
 the 200 most-met; the 46 next most-met cards that show a clip (the front check stopped at 254 of the 300 the brief bounded);
 46 of the 254 fronts had no transcript, no speech or a mirror error and were not judged.
+
+## v1.308.0 — The night shift: the clips already shown checked to the end of the list, wrong ones replaced, and the wrong ones with nothing better listed for the owner (CLIP3, 29 to 30 Nov 2026)
+
+The owner, 29 November: the video work goes on through the night. A time box (21:46 to 03:15 by `date`), not a
+target. Seat clips, scratch `bjj-orchestrator/scratch/clips-1129/night/`, report `reports/clips-1129.md` (`## CLIP3`).
+Built on PR #477's head (v1.307.0), which merges after the 30 Nov promotion: 1/2 the source JSON, 2/2 the regenerated
+pages. Clips only: no title, node, URL or ordinal moves.
+
+**What changed from CLIP2.** Sonnet does every model stage (in CLIP2 the seat's hand-proposed starts found moves the
+smaller model had passed over). A wrong front is replaced only by a NEW search, 4 to 6 Sonnet-written queries a card.
+A front is judged on what the instructor says from its start second, twice, and "wrong" needs both calls and the
+seat's read.
+
+**What shipped.** 2 cards got their first video, 37 wrong fronts were replaced
+(19 your-move halves, 15 threat halves, 3 escape cards), and 106 fronts now start where
+their move begins. 1,225 fronts were checked on their transcript and 56 more on their own page (no English captions);
+298 gap and wrong cards were searched.
+
+**What did NOT ship.** 302 fronts the seat's read calls wrong, with nothing better found, are a list for the owner
+(U227), NOT in this version: 127 sell in their own description, 13 are videos October or
+November refused, 133 show another move, side or start, 29 show the escape from where the move
+ends. 30 of them are CLIP2's held fronts that tonight did not replace. **A replacement removes nothing** (gains only,
+ruling CLIP2-R1): the wrong old front stays as its card's second clip, and 26 of the 37 sell or are on the ban list,
+so they are listed too. One card already held 4 clips, the cap: there the wrong old front left, not a clean clip.
+
+**Holes found in what was already shown, fixed the same night.**
+- **Descriptions of fronts were never read** (29 Nov: the mirror's record is empty, and fronts got no page request). A
+  sample sweep (one video per channel with 3 or more fronts, 79 channels) found 9 selling templates; then the
+  front judges found sales on channels whose sample was clean, so **one sample does not speak for a channel**: every
+  front of those channels got its own page read (139 videos, 33 selling). Every shipped better start's
+  video had its own description read before the branch was built.
+- **84 fronts were on the ban list**, so "a refused clip never comes back" was not holding for fronts. A guard now
+  refuses any better start on a banned video; the fronts are on the list.
+- **The judges saw only the first 700 characters of a description** (the sales pattern always read all of it): now
+  2,000, and the pattern knows gym-lead offers. One accept was overturned for a pitch at the end of its description.
+- **A discount code written in styled Unicode letters** passed the sales pattern: the rule now also reads the
+  normalized (NFKC) text, and every shipped video's description was run through it again (no new sale).
+
+**Payload.** Only on-demand dossier chunks move: 136 files, +2,503 B gzip (+5,562 B raw), measured against PR #477's head; no eager or deferred byte.
+
+**Not searched, so nobody takes it as covered:** see the report's `## CLIP3` end: fronts never checked, fronts with no
+captions, no speech or split calls, the gap cards past the lanes, and every front description outside the swept
+channels (read when it was approved, not tonight).

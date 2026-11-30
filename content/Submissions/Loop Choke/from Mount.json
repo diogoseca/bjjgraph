@@ -481,12 +481,21 @@
     ],
     "clips": [
       {
+        "id": "Cmt1Fh2TzqY",
+        "title": "Loop choking from mount is amazing!",
+        "channel": "Sticks and Stones BJJ",
+        "duration": 135,
+        "vertical": false,
+        "start": 68,
+        "front": true,
+        "verified": "2026-11-29"
+      },
+      {
         "id": "Ku6XZn4SMEY",
         "title": "Awesome \"Standing\" attack : Loop Choke",
         "channel": "Johnny Jitsu",
         "duration": 98,
-        "vertical": false,
-        "front": true
+        "vertical": false
       }
     ]
   },

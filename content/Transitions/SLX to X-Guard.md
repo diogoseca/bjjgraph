@@ -49,7 +49,7 @@ description: "Master the SLX to X-Guard transition in BJJ. Learn leg threading m
       "name": "A Single Leg X to X Guard Drill",
       "description": "SLX to X-Guard film study: A Single Leg X to X Guard Drill.",
       "thumbnailUrl": "https://i.ytimg.com/vi/XELDoBTfGpM/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/XELDoBTfGpM",
+      "embedUrl": "https://www.youtube.com/embed/XELDoBTfGpM?start=62",
       "url": "https://www.youtube.com/watch?v=XELDoBTfGpM",
       "duration": "PT176S"
     },
@@ -115,9 +115,9 @@ Strategically, this transition serves as the bridge between SLX's leg-lock-orien
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=XELDoBTfGpM)
+![](https://www.youtube.com/watch?v=XELDoBTfGpM&start=62)
 
-<p class="clip-credit"><strong>A Single Leg X to X Guard Drill</strong> · 2:56 · <a href="https://www.youtube.com/watch?v=XELDoBTfGpM" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>A Single Leg X to X Guard Drill</strong> · 2:56 · <a href="https://www.youtube.com/watch?v=XELDoBTfGpM&t=62s" rel="noopener">Watch on YouTube from 1:02</a></p>
 
 </div>
 

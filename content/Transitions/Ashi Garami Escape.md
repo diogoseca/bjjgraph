@@ -49,7 +49,7 @@ description: "Master Ashi Garami escape techniques in BJJ. Learn systematic leg 
       "name": "Escaping Ashi Garami- Leg Lock Defense.",
       "description": "Ashi Garami Escape film study: Escaping Ashi Garami- Leg Lock Defense..",
       "thumbnailUrl": "https://i.ytimg.com/vi/AQbJMBiWYfU/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/AQbJMBiWYfU",
+      "embedUrl": "https://www.youtube.com/embed/AQbJMBiWYfU?start=27",
       "url": "https://www.youtube.com/watch?v=AQbJMBiWYfU",
       "duration": "PT140S"
     }
@@ -105,9 +105,9 @@ The technique emphasizes hip positioning, frame management, and timing to create
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=AQbJMBiWYfU)
+![](https://www.youtube.com/watch?v=AQbJMBiWYfU&start=27)
 
-<p class="clip-credit"><strong>Escaping Ashi Garami- Leg Lock Defense.</strong> · 2:20 · <a href="https://www.youtube.com/watch?v=AQbJMBiWYfU" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Escaping Ashi Garami- Leg Lock Defense.</strong> · 2:20 · <a href="https://www.youtube.com/watch?v=AQbJMBiWYfU&t=27s" rel="noopener">Watch on YouTube from 0:27</a></p>
 
 </div>
 

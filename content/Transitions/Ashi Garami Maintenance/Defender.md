@@ -163,7 +163,7 @@ description: "Master defending against Ashi Garami maintenance with systematic e
       "name": "Escaping Ashi Garami- Leg Lock Defense.",
       "description": "Ashi Garami Maintenance (Defender) film study: Escaping Ashi Garami- Leg Lock Defense..",
       "thumbnailUrl": "https://i.ytimg.com/vi/AQbJMBiWYfU/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/AQbJMBiWYfU",
+      "embedUrl": "https://www.youtube.com/embed/AQbJMBiWYfU?start=26",
       "url": "https://www.youtube.com/watch?v=AQbJMBiWYfU",
       "duration": "PT140S"
     }
@@ -193,9 +193,9 @@ Defending against Ashi Garami maintenance requires recognizing the quality of yo
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=AQbJMBiWYfU)
+![](https://www.youtube.com/watch?v=AQbJMBiWYfU&start=26)
 
-<p class="clip-credit"><strong>Escaping Ashi Garami- Leg Lock Defense.</strong> · 2:20 · <a href="https://www.youtube.com/watch?v=AQbJMBiWYfU" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Escaping Ashi Garami- Leg Lock Defense.</strong> · 2:20 · <a href="https://www.youtube.com/watch?v=AQbJMBiWYfU&t=26s" rel="noopener">Watch on YouTube from 0:26</a></p>
 
 </div>
 

@@ -576,11 +576,20 @@
     ],
     "clips": [
       {
+        "id": "ODecb0D7Ux4",
+        "title": "BJJ Beginners Tutorial - Armbar Defence",
+        "channel": "Chess Club Jiu-Jitsu",
+        "duration": 401,
+        "vertical": false,
+        "start": 6,
+        "front": true,
+        "verified": "2026-11-29"
+      },
+      {
         "id": "DLvoR1NORh4",
         "title": "Preventing the Armbar from mount - Jiu Jitsu",
         "channel": "Renato Migliaccio",
-        "duration": 19,
-        "front": true
+        "duration": 19
       }
     ]
   },

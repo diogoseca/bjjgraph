@@ -183,7 +183,7 @@ description: "How to execute Kneebar from Ushiro in BJJ. Attacking perspective w
       "name": "Top Ushiro To Knee Bar #877",
       "description": "Kneebar from Ushiro (Attacker) film study: Top Ushiro To Knee Bar #877.",
       "thumbnailUrl": "https://i.ytimg.com/vi/g3j7TZYoW14/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/g3j7TZYoW14",
+      "embedUrl": "https://www.youtube.com/embed/g3j7TZYoW14?start=36",
       "url": "https://www.youtube.com/watch?v=g3j7TZYoW14",
       "duration": "PT115S"
     }
@@ -217,9 +217,9 @@ Strategically, the kneebar from ushiro functions as a chain attack within the le
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=g3j7TZYoW14)
+![](https://www.youtube.com/watch?v=g3j7TZYoW14&start=36)
 
-<p class="clip-credit"><strong>Top Ushiro To Knee Bar #877</strong> · 1:55 · <a href="https://www.youtube.com/watch?v=g3j7TZYoW14" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Top Ushiro To Knee Bar #877</strong> · 1:55 · <a href="https://www.youtube.com/watch?v=g3j7TZYoW14&t=36s" rel="noopener">Watch on YouTube from 0:36</a></p>
 
 </div>
 

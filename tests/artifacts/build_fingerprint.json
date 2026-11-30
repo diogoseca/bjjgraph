@@ -1,15 +1,15 @@
 {
  "_meta": {
-  "capture_tree": "/home/user/bjj-orchestrator/scratch/clips-1129/capture/capc2-e27fc0148/pr-clip2-e27fc0148",
+  "capture_tree": "/home/user/bjj-orchestrator/scratch/clips-1129/capture/capc3-fc55fe261/pr-clip3-fc55fe261",
   "content_provenance": {
-   "capture_git_head": "e27fc0148f8035e8e77e4b086234565b75e406de",
-   "capture_id": "d596f824fbd949bd9ccaeced090aa93b",
+   "capture_git_head": "fc55fe261b879f863fa8ad220e637bc51edec4c5",
+   "capture_id": "4f5f8732aa4545a799c714fe189805ac",
    "content_clean_at_end": true,
    "content_clean_at_start": true,
    "content_files": 6331,
    "content_md": 4549,
    "content_scope": "content-excluding-obsidian-v1",
-   "content_tree": "8195d413776262ccaa3df1e6d3932d42c8b63c5f",
+   "content_tree": "d1c2192914b81981d5ded5e2f3b9c958914be87a",
    "dirty_paths_end": [],
    "dirty_paths_start": [],
    "environment_assertions": {
@@ -34,11 +34,11 @@
    },
    "output_identity": {
     "files": 15836,
-    "sha256": "d78085cf95f989fa2a41488dc70407657905edff981affdc29a0b225d204f1eb"
+    "sha256": "9452365caa1c3b9db1452cf8fc24c0d9e3a92bc3886dc82e60c10083ab16823a"
    },
    "output_roots": [
     "/home/user/bjj-orchestrator/qz/capture-origin-coherence-p2b/source/public",
-    "/home/user/bjj-orchestrator/scratch/clips-1129/capture/capc2-e27fc0148/pr-clip2-e27fc0148"
+    "/home/user/bjj-orchestrator/scratch/clips-1129/capture/capc3-fc55fe261/pr-clip3-fc55fe261"
    ],
    "schema": "quartz-content-provenance-v1",
    "state": "complete"
@@ -159,15 +159,15 @@
   "tags": 73
  },
  "census": {
-  "article_headings": 90048,
-  "article_links": 193974,
+  "article_headings": 90051,
+  "article_links": 194049,
   "files": 15836,
   "gzip_files": 1,
   "head_links": 49199,
   "html_pages": 6142,
-  "jsonld_blocks": 31108,
+  "jsonld_blocks": 31111,
   "meta_tags": 128627,
-  "outside_links": 144995,
+  "outside_links": 144998,
   "pages_with_article": 6131,
   "pages_with_canonical": 6134,
   "pages_with_description": 6137,
@@ -190,7 +190,7 @@
   "DefinedTerm": 3075,
   "FAQPage": 3085,
   "HowTo": 2935,
-  "ItemList": 3875,
+  "ItemList": 3878,
   "Organization": 6131,
   "WebApplication": 2,
   "WebPage": 5894,

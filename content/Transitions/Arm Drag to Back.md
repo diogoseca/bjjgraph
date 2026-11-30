@@ -46,6 +46,16 @@ description: "Master the Arm Drag to Back technique in BJJ. Complete guide cover
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "Arm drag to back take from butterfly guard",
+      "description": "Arm Drag to Back film study: Arm drag to back take from butterfly guard.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/Z8d4Kc2jeos/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/Z8d4Kc2jeos?start=9",
+      "url": "https://www.youtube.com/watch?v=Z8d4Kc2jeos",
+      "duration": "PT308S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "Reverse Armdrag from Butterfly to Back Take Gi",
       "description": "Arm Drag to Back film study: Reverse Armdrag from Butterfly to Back Take Gi.",
       "thumbnailUrl": "https://i.ytimg.com/vi/MFed9IE8afA/hqdefault.jpg",
@@ -102,6 +112,14 @@ From the butterfly guard specifically, the arm drag pairs naturally with the hoo
 
 <p class="section-subtitle">Watch Arm Drag to Back in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=Z8d4Kc2jeos&start=9)
+
+<p class="clip-credit"><strong>Arm drag to back take from butterfly guard</strong> · 5:08 · <a href="https://www.youtube.com/watch?v=Z8d4Kc2jeos&t=9s" rel="noopener">Watch on YouTube from 0:09</a></p>
+
+</div>
 
 <div class="film-clip">
 

@@ -157,7 +157,7 @@ description: "Defend the Rear Naked Choke from Russian Cowboy. Recognition cues,
       "name": "Rear Naked Choke Defense",
       "description": "Rear Naked Choke from Russian Cowboy (Defender) film study: Rear Naked Choke Defense.",
       "thumbnailUrl": "https://i.ytimg.com/vi/0ubZ65hvM2M/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/0ubZ65hvM2M",
+      "embedUrl": "https://www.youtube.com/embed/0ubZ65hvM2M?start=26",
       "url": "https://www.youtube.com/watch?v=0ubZ65hvM2M",
       "duration": "PT153S"
     }
@@ -188,9 +188,9 @@ Defending the Rear Naked Choke from Russian Cowboy requires addressing the immed
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=0ubZ65hvM2M)
+![](https://www.youtube.com/watch?v=0ubZ65hvM2M&start=26)
 
-<p class="clip-credit"><strong>Rear Naked Choke Defense</strong> · 2:33 · <a href="https://www.youtube.com/watch?v=0ubZ65hvM2M" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Rear Naked Choke Defense</strong> · 2:33 · <a href="https://www.youtube.com/watch?v=0ubZ65hvM2M&t=26s" rel="noopener">Watch on YouTube from 0:26</a></p>
 
 </div>
 

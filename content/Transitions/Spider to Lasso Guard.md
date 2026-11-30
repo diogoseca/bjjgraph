@@ -49,7 +49,7 @@ description: "Master the Spider to Lasso Guard transition in BJJ. Learn grip mec
       "name": "Spider Guard: Transition to Lasso or feet on hip",
       "description": "Spider to Lasso Guard film study: Spider Guard: Transition to Lasso or feet on hip.",
       "thumbnailUrl": "https://i.ytimg.com/vi/PVNVyU6xFWk/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/PVNVyU6xFWk",
+      "embedUrl": "https://www.youtube.com/embed/PVNVyU6xFWk?start=49",
       "url": "https://www.youtube.com/watch?v=PVNVyU6xFWk",
       "duration": "PT154S"
     }
@@ -105,9 +105,9 @@ Strategically, this transition is most effective when the opponent begins settli
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=PVNVyU6xFWk)
+![](https://www.youtube.com/watch?v=PVNVyU6xFWk&start=49)
 
-<p class="clip-credit"><strong>Spider Guard: Transition to Lasso or feet on hip</strong> · 2:34 · <a href="https://www.youtube.com/watch?v=PVNVyU6xFWk" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Spider Guard: Transition to Lasso or feet on hip</strong> · 2:34 · <a href="https://www.youtube.com/watch?v=PVNVyU6xFWk&t=49s" rel="noopener">Watch on YouTube from 0:49</a></p>
 
 </div>
 

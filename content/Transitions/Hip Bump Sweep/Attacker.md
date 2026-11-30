@@ -181,6 +181,16 @@ description: "How to execute the Hip Bump Sweep in BJJ. Attacking perspective wi
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "Hip Bump Sweep From Closed Guard - Brazilian Jiu Jitsu Fundamentals",
+      "description": "Hip Bump Sweep (Attacker) film study: Hip Bump Sweep From Closed Guard - Brazilian Jiu Jitsu Fundamentals.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/jh04Qp8n32Y/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/jh04Qp8n32Y?start=25",
+      "url": "https://www.youtube.com/watch?v=jh04Qp8n32Y",
+      "duration": "PT184S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "Hip Bump Sweep: competition tips",
       "description": "Hip Bump Sweep (Attacker) film study: Hip Bump Sweep: competition tips.",
       "thumbnailUrl": "https://i.ytimg.com/vi/O1hBu9yZkX0/hqdefault.jpg",
@@ -190,7 +200,7 @@ description: "How to execute the Hip Bump Sweep in BJJ. Attacking perspective wi
     },
     {
       "@type": "VideoObject",
-      "position": 2,
+      "position": 3,
       "name": "Hip Bump Sweep",
       "description": "Hip Bump Sweep (Attacker) film study: Hip Bump Sweep.",
       "thumbnailUrl": "https://i.ytimg.com/vi/h8_sHO2W44Q/hqdefault.jpg",
@@ -200,7 +210,7 @@ description: "How to execute the Hip Bump Sweep in BJJ. Attacking perspective wi
     },
     {
       "@type": "VideoObject",
-      "position": 3,
+      "position": 4,
       "name": "Hip Bump Sweep and 3 Submissions",
       "description": "Hip Bump Sweep (Attacker) film study: Hip Bump Sweep and 3 Submissions.",
       "thumbnailUrl": "https://i.ytimg.com/vi/kGjbaMDs65g/hqdefault.jpg",
@@ -238,6 +248,14 @@ The Hip Bump Sweep is also an excellent technique for developing timing, hip mob
 
 <p class="section-subtitle">Watch Hip Bump Sweep (Attacker) in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=jh04Qp8n32Y&start=25)
+
+<p class="clip-credit"><strong>Hip Bump Sweep From Closed Guard - Brazilian Jiu Jitsu Fundamentals</strong> · 3:04 · <a href="https://www.youtube.com/watch?v=jh04Qp8n32Y&t=25s" rel="noopener">Watch on YouTube from 0:25</a></p>
+
+</div>
 
 <div class="film-clip">
 

@@ -160,6 +160,16 @@ description: "Defend and escape the omoplata from De La Riva Guard. Recognition 
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "Escape the omoplata with good posture",
+      "description": "Omoplata from De La Riva Guard (Defender) film study: Escape the omoplata with good posture.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/yXAmZh6fG2k/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/yXAmZh6fG2k?start=12",
+      "url": "https://www.youtube.com/watch?v=yXAmZh6fG2k",
+      "duration": "PT83S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "Omoplata escape, jump over",
       "description": "Omoplata from De La Riva Guard (Defender) film study: Omoplata escape, jump over.",
       "thumbnailUrl": "https://i.ytimg.com/vi/_2dhd21ffbc/hqdefault.jpg",
@@ -169,7 +179,7 @@ description: "Defend and escape the omoplata from De La Riva Guard. Recognition 
     },
     {
       "@type": "VideoObject",
-      "position": 2,
+      "position": 3,
       "name": "Omoplata defense",
       "description": "Omoplata from De La Riva Guard (Defender) film study: Omoplata defense.",
       "thumbnailUrl": "https://i.ytimg.com/vi/mC8Vc-n3twQ/hqdefault.jpg",
@@ -179,7 +189,7 @@ description: "Defend and escape the omoplata from De La Riva Guard. Recognition 
     },
     {
       "@type": "VideoObject",
-      "position": 3,
+      "position": 4,
       "name": "Technique Breakdown - [Omoplata Defense]",
       "description": "Omoplata from De La Riva Guard (Defender) film study: Technique Breakdown - [Omoplata Defense].",
       "thumbnailUrl": "https://i.ytimg.com/vi/WpdIBfxbUbo/hqdefault.jpg",
@@ -211,6 +221,14 @@ Defending the omoplata from De La Riva Guard starts with recognizing the leg swi
 
 <p class="section-subtitle">Watch Omoplata from De La Riva Guard (Defender) in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=yXAmZh6fG2k&start=12)
+
+<p class="clip-credit"><strong>Escape the omoplata with good posture</strong> · 1:23 · <a href="https://www.youtube.com/watch?v=yXAmZh6fG2k&t=12s" rel="noopener">Watch on YouTube from 0:12</a></p>
+
+</div>
 
 <div class="film-clip">
 

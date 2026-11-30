@@ -195,7 +195,7 @@ description: "Learn to attack the belly down armbar from lasso guard. Step-by-st
       "name": "Lasso of Truth - Lasso to Armlock / Belly Down Armbar\u2026",
       "description": "Belly Down Armbar from Lasso Guard (Attacker) film study: Lasso of Truth - Lasso to Armlock / Belly Down Armbar\u2026.",
       "thumbnailUrl": "https://i.ytimg.com/vi/tWjTkBq_Fgc/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/tWjTkBq_Fgc",
+      "embedUrl": "https://www.youtube.com/embed/tWjTkBq_Fgc?start=174",
       "url": "https://www.youtube.com/watch?v=tWjTkBq_Fgc",
       "duration": "PT425S"
     }
@@ -226,9 +226,9 @@ Attacking the belly down armbar from lasso guard leverages the pre-existing arm 
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=tWjTkBq_Fgc)
+![](https://www.youtube.com/watch?v=tWjTkBq_Fgc&start=174)
 
-<p class="clip-credit"><strong>Lasso of Truth - Lasso to Armlock / Belly Down Armbar…</strong> · 7:05 · <a href="https://www.youtube.com/watch?v=tWjTkBq_Fgc" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Lasso of Truth - Lasso to Armlock / Belly Down Armbar…</strong> · 7:05 · <a href="https://www.youtube.com/watch?v=tWjTkBq_Fgc&t=174s" rel="noopener">Watch on YouTube from 2:54</a></p>
 
 </div>
 

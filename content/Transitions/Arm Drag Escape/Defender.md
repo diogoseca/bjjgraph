@@ -160,6 +160,16 @@ description: "How to defend against Arm Drag Escape in BJJ. Recognition cues, de
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "Preventing the sucker drag during the anaconda",
+      "description": "Arm Drag Escape (Defender) film study: Preventing the sucker drag during the anaconda.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/guHPx-OKi0M/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/guHPx-OKi0M?start=22",
+      "url": "https://www.youtube.com/watch?v=guHPx-OKi0M",
+      "duration": "PT158S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "ARM-DRAG FROM FRONT HEADLOCK and COUNTER",
       "description": "Arm Drag Escape (Defender) film study: ARM-DRAG FROM FRONT HEADLOCK and COUNTER.",
       "thumbnailUrl": "https://i.ytimg.com/vi/Qnxy36vyAms/hqdefault.jpg",
@@ -194,6 +204,14 @@ Strategically, the most effective defense combines grip denial with offensive pr
 
 <p class="section-subtitle">Watch Arm Drag Escape (Defender) in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=guHPx-OKi0M&start=22)
+
+<p class="clip-credit"><strong>Preventing the sucker drag during the anaconda</strong> · 2:38 · <a href="https://www.youtube.com/watch?v=guHPx-OKi0M&t=22s" rel="noopener">Watch on YouTube from 0:22</a></p>
+
+</div>
 
 <div class="film-clip">
 

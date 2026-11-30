@@ -247,12 +247,20 @@
     "safety_considerations": "This is a control entry, not a submission, and no joint should be loaded during it. Closing the figure four captures the shoulder but must not rotate it: the finish is a separate, deliberate decision made from the established trap. Threading fast into a partner's committed arm can hyperextend an elbow that is already straight, so build the grip progressively and never snap it closed.",
     "clips": [
       {
+        "id": "_sOOFebck4s",
+        "title": "Kimura Trap from Bottom Half Guard",
+        "channel": "BJJ Declassified",
+        "duration": 231,
+        "vertical": false,
+        "front": true,
+        "verified": "2026-11-29"
+      },
+      {
         "id": "5F3ZM01oPVo",
         "title": "BJJ | How To Kimura From Bottom Half Guard",
         "channel": "Evolve Mixed Martial Arts",
         "duration": 41,
-        "vertical": false,
-        "front": true
+        "vertical": false
       }
     ]
   },

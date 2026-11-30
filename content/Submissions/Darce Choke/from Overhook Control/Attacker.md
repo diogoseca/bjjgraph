@@ -183,7 +183,7 @@ description: "Learn to execute the Darce Choke from Overhook Control with expert
       "name": "Dogfight Overhook Series- Part 1 Darce from the overhook.",
       "description": "Darce Choke from Overhook Control (Attacker) film study: Dogfight Overhook Series- Part 1 Darce from the overhook..",
       "thumbnailUrl": "https://i.ytimg.com/vi/pJcwan8Mza4/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/pJcwan8Mza4",
+      "embedUrl": "https://www.youtube.com/embed/pJcwan8Mza4?start=25",
       "url": "https://www.youtube.com/watch?v=pJcwan8Mza4",
       "duration": "PT81S"
     },
@@ -224,9 +224,9 @@ Executing the Darce Choke from Overhook Control requires converting your existin
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=pJcwan8Mza4)
+![](https://www.youtube.com/watch?v=pJcwan8Mza4&start=25)
 
-<p class="clip-credit"><strong>Dogfight Overhook Series- Part 1 Darce from the overhook.</strong> · 1:21 · <a href="https://www.youtube.com/watch?v=pJcwan8Mza4" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Dogfight Overhook Series- Part 1 Darce from the overhook.</strong> · 1:21 · <a href="https://www.youtube.com/watch?v=pJcwan8Mza4&t=25s" rel="noopener">Watch on YouTube from 0:25</a></p>
 
 </div>
 

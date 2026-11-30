@@ -49,7 +49,7 @@ description: "Master the Stack Pass from Double Unders in BJJ. Learn to stack op
       "name": "No-Gi Double Under Guard Pass | Brazilian Jiu-Jitsu",
       "description": "Stack Pass from Double Unders film study: No-Gi Double Under Guard Pass | Brazilian Jiu-Jitsu.",
       "thumbnailUrl": "https://i.ytimg.com/vi/wBZrTpuXV50/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/wBZrTpuXV50",
+      "embedUrl": "https://www.youtube.com/embed/wBZrTpuXV50?start=24",
       "url": "https://www.youtube.com/watch?v=wBZrTpuXV50",
       "duration": "PT63S"
     },
@@ -115,9 +115,9 @@ This technique fits within the broader pressure passing system as a direct finis
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=wBZrTpuXV50)
+![](https://www.youtube.com/watch?v=wBZrTpuXV50&start=24)
 
-<p class="clip-credit"><strong>No-Gi Double Under Guard Pass | Brazilian Jiu-Jitsu</strong> · 1:03 · <a href="https://www.youtube.com/watch?v=wBZrTpuXV50" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>No-Gi Double Under Guard Pass | Brazilian Jiu-Jitsu</strong> · 1:03 · <a href="https://www.youtube.com/watch?v=wBZrTpuXV50&t=24s" rel="noopener">Watch on YouTube from 0:24</a></p>
 
 </div>
 

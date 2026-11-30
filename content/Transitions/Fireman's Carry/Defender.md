@@ -164,7 +164,7 @@ description: "How to defend against Fireman's Carry in BJJ. Recognition cues, de
       "name": "The Syracuse, a sneaky trap, and how to defend a fireman\u0027s carry!",
       "description": "Fireman\u0027s Carry (Defender) film study: The Syracuse, a sneaky trap, and how to defend a fireman\u0027s carry!.",
       "thumbnailUrl": "https://i.ytimg.com/vi/xbol7GnN63I/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/xbol7GnN63I",
+      "embedUrl": "https://www.youtube.com/embed/xbol7GnN63I?start=118",
       "url": "https://www.youtube.com/watch?v=xbol7GnN63I",
       "duration": "PT194S"
     }
@@ -197,9 +197,9 @@ Defending the Fireman's Carry requires understanding the technique's sequential 
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=xbol7GnN63I)
+![](https://www.youtube.com/watch?v=xbol7GnN63I&start=118)
 
-<p class="clip-credit"><strong>The Syracuse, a sneaky trap, and how to defend a fireman&#39;s carry!</strong> · 3:14 · <a href="https://www.youtube.com/watch?v=xbol7GnN63I" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>The Syracuse, a sneaky trap, and how to defend a fireman&#39;s carry!</strong> · 3:14 · <a href="https://www.youtube.com/watch?v=xbol7GnN63I&t=118s" rel="noopener">Watch on YouTube from 1:58</a></p>
 
 </div>
 

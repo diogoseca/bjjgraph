@@ -189,7 +189,7 @@ description: "How to execute Mat Return to Back Mount in BJJ. Attacking perspect
       "name": "Mat Return: BJJ takedowns from standing Back Control.",
       "description": "Mat Return to Back Mount (Attacker) film study: Mat Return: BJJ takedowns from standing Back Control..",
       "thumbnailUrl": "https://i.ytimg.com/vi/HWrsepCcaUk/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/HWrsepCcaUk",
+      "embedUrl": "https://www.youtube.com/embed/HWrsepCcaUk?start=58",
       "url": "https://www.youtube.com/watch?v=HWrsepCcaUk",
       "duration": "PT194S"
     }
@@ -221,9 +221,9 @@ The critical decision point is choosing the correct takedown direction. Your che
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=HWrsepCcaUk)
+![](https://www.youtube.com/watch?v=HWrsepCcaUk&start=58)
 
-<p class="clip-credit"><strong>Mat Return: BJJ takedowns from standing Back Control.</strong> · 3:14 · <a href="https://www.youtube.com/watch?v=HWrsepCcaUk" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Mat Return: BJJ takedowns from standing Back Control.</strong> · 3:14 · <a href="https://www.youtube.com/watch?v=HWrsepCcaUk&t=58s" rel="noopener">Watch on YouTube from 0:58</a></p>
 
 </div>
 
