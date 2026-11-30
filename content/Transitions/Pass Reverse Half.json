@@ -374,6 +374,7 @@
         "title": "Jiu Jitsu Fundamentals - Reverse Half Guard Passing - Shotgun Pass",
         "channel": "The Base Jiu Jitsu",
         "duration": 86,
+        "start": 35,
         "vertical": false,
         "front": true
       }
@@ -560,6 +561,7 @@
         "title": "Reverse Half Guard Basic Escapes",
         "channel": "TeamMaxwell JiuJitsu",
         "duration": 388,
+        "start": 51,
         "vertical": false,
         "front": true,
         "verified": "2026-11-04"

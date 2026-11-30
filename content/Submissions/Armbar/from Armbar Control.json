@@ -467,6 +467,7 @@
         "title": "Stop Racking Yourself with Armbars in BJJ",
         "channel": "Chewjitsu",
         "duration": 146,
+        "start": 29,
         "front": true
       },
       {
@@ -702,12 +703,21 @@
         "escape": "Hitchhiker escape",
         "clips": [
           {
+            "id": "qIheG_HFAvg",
+            "title": "HITCHHIKER ESCAPE/ ARM BAR DEFENSE",
+            "channel": "Gracie Barra Aliso Viejo",
+            "duration": 168,
+            "vertical": false,
+            "start": 43,
+            "front": true,
+            "verified": "2026-11-29"
+          },
+          {
             "id": "B2bUgWXoRvQ",
             "title": "MUST Know Hitchhiker Armbar ESCAPE!",
             "channel": "TeachMeGrappling Coach Brian",
             "duration": 569,
             "vertical": false,
-            "front": true,
             "verified": "2026-11-09"
           }
         ]

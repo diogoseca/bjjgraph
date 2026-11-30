@@ -364,12 +364,21 @@
     "safety_considerations": "The Gift Wrap to Back transition is generally low-risk for injury when performed correctly. The primary safety concern is shoulder strain on the trapped arm if excessive force is applied to the gift wrap grip. Always apply control progressively rather than jerking the arm into position. During training, communicate with your partner if the shoulder position feels compromised. Avoid cranking the arm beyond its natural range of motion—the technique works through positional control, not joint manipulation. When drilling, release immediately if your partner taps or indicates discomfort in the shoulder.",
     "clips": [
       {
+        "id": "yVW9SqCTIyU",
+        "title": "S-Mount Gift Wrap Back Take",
+        "channel": "Cauliflower Ear Family",
+        "duration": 345,
+        "vertical": false,
+        "start": 30,
+        "front": true,
+        "verified": "2026-11-30"
+      },
+      {
         "id": "UIWX13Sx-zw",
         "title": "3 Back Takes From Mount Using The Gift Wrap Control",
         "channel": "MMA Leech",
         "duration": 224,
         "vertical": false,
-        "front": true,
         "verified": "2026-11-04"
       }
     ]

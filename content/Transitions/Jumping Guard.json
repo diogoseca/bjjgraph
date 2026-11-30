@@ -426,6 +426,7 @@
         "title": "Jump guard",
         "channel": "BJJInAction",
         "duration": 90,
+        "start": 25,
         "vertical": false,
         "front": true
       }

@@ -613,11 +613,20 @@
     ],
     "clips": [
       {
+        "id": "fLEjqZrQNzI",
+        "title": "North South Choke Counter",
+        "channel": "Chewjitsu",
+        "duration": 110,
+        "vertical": false,
+        "start": 38,
+        "front": true,
+        "verified": "2026-11-30"
+      },
+      {
         "id": "CC8b5mR79OI",
         "title": "NORTH SOUTH CHOKE DEFENSE - Simple and Effective",
         "channel": "MMA Leech",
-        "duration": 159,
-        "front": true
+        "duration": 159
       }
     ]
   }

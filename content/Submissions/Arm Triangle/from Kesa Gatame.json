@@ -643,12 +643,21 @@
     ],
     "clips": [
       {
+        "id": "CmXniIPFMhU",
+        "title": "Two variations of arm triangle (kata gatame) escapes",
+        "channel": "Adam Urbanski MMA",
+        "duration": 88,
+        "vertical": false,
+        "start": 14,
+        "front": true,
+        "verified": "2026-11-30"
+      },
+      {
         "id": "D2vkZGTD78I",
         "title": "The Fastest Escape Out Of The Arm Triangle",
         "channel": "Adam Bradley",
         "duration": 31,
         "vertical": false,
-        "front": true,
         "verified": "2026-11-04"
       },
       {

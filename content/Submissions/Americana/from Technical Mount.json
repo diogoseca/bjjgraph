@@ -485,12 +485,21 @@
     ],
     "clips": [
       {
+        "id": "mk4jR6Anm8g",
+        "title": "Finishing the Americana",
+        "channel": "The Muscular Octopus",
+        "duration": 70,
+        "vertical": false,
+        "start": 23,
+        "front": true,
+        "verified": "2026-11-30"
+      },
+      {
         "id": "N-bZMbI2jSo",
         "title": "🛡️ Americana from Mount Explained | BJJ Submission Guide",
         "channel": "Gabriel Gonzaga",
         "duration": 110,
-        "vertical": false,
-        "front": true
+        "vertical": false
       },
       {
         "id": "IGcqUUmdi3A",

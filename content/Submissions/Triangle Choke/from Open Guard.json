@@ -624,12 +624,20 @@
     ],
     "clips": [
       {
+        "id": "86HW-HEhWas",
+        "title": "Triangle stack escape",
+        "channel": "Carnage BJJ",
+        "duration": 124,
+        "vertical": false,
+        "front": true,
+        "verified": "2026-11-29"
+      },
+      {
         "id": "XE7KCUjLpqg",
         "title": "Triangle Escape To Side Control",
         "channel": "Evolve Mixed Martial Arts",
         "duration": 72,
-        "vertical": false,
-        "front": true
+        "vertical": false
       },
       {
         "id": "DLmrzSs1hWI",
@@ -651,13 +659,22 @@
         "escape": "Posture up immediately",
         "clips": [
           {
+            "id": "DLmrzSs1hWI",
+            "title": "Triangle defense/escape",
+            "channel": "Daniel Frank",
+            "duration": 23,
+            "vertical": false,
+            "start": 3,
+            "front": true,
+            "verified": "2026-11-30"
+          },
+          {
             "id": "szAvJFvIzx4",
             "title": "How to Escape the Triangle Choke from Guard",
             "channel": "Stephan Kesting",
             "duration": 590,
             "vertical": false,
             "start": 116,
-            "front": true,
             "verified": "2026-11-04"
           }
         ]

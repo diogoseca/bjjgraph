@@ -598,12 +598,21 @@
     ],
     "clips": [
       {
+        "id": "PxmQekq5Zow",
+        "title": "Defending Against the Under Hook - Half Guard Top",
+        "channel": "Great Grappling",
+        "duration": 598,
+        "vertical": false,
+        "start": 38,
+        "front": true,
+        "verified": "2026-11-29"
+      },
+      {
         "id": "dOdO6xJ-TcU",
         "title": "Stop the half guard underhook with this simple Jiu Jitsu tip!",
         "channel": "Malachy Friedman",
         "duration": 97,
-        "vertical": false,
-        "front": true
+        "vertical": false
       }
     ]
   }
