@@ -49,7 +49,7 @@ description: "Master the escape from twister side control in BJJ. Complete guide
       "name": "Twister Side Control \u0026 Escaping It",
       "description": "Escape Twister Side Control film study: Twister Side Control \u0026 Escaping It.",
       "thumbnailUrl": "https://i.ytimg.com/vi/AUyR1rmVzo4/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/AUyR1rmVzo4",
+      "embedUrl": "https://www.youtube.com/embed/AUyR1rmVzo4?start=63",
       "url": "https://www.youtube.com/watch?v=AUyR1rmVzo4",
       "duration": "PT204S"
     },
@@ -115,9 +115,9 @@ What distinguishes this escape from standard side control escapes is the necessi
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=AUyR1rmVzo4)
+![](https://www.youtube.com/watch?v=AUyR1rmVzo4&start=63)
 
-<p class="clip-credit"><strong>Twister Side Control &amp; Escaping It</strong> · 3:24 · <a href="https://www.youtube.com/watch?v=AUyR1rmVzo4" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Twister Side Control &amp; Escaping It</strong> · 3:24 · <a href="https://www.youtube.com/watch?v=AUyR1rmVzo4&t=63s" rel="noopener">Watch on YouTube from 1:03</a></p>
 
 </div>
 

@@ -195,7 +195,7 @@ description: "Complete attacking guide for finishing the Americana shoulder lock
       "name": "Scarf hold Americana",
       "description": "Americana from Kesa Gatame (Attacker) film study: Scarf hold Americana.",
       "thumbnailUrl": "https://i.ytimg.com/vi/M7KvRNUC7FE/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/M7KvRNUC7FE",
+      "embedUrl": "https://www.youtube.com/embed/M7KvRNUC7FE?start=22",
       "url": "https://www.youtube.com/watch?v=M7KvRNUC7FE",
       "duration": "PT104S"
     },
@@ -236,9 +236,9 @@ Executing the Americana from Kesa Gatame requires precise sequencing of grip tra
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=M7KvRNUC7FE)
+![](https://www.youtube.com/watch?v=M7KvRNUC7FE&start=22)
 
-<p class="clip-credit"><strong>Scarf hold Americana</strong> · 1:44 · <a href="https://www.youtube.com/watch?v=M7KvRNUC7FE" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Scarf hold Americana</strong> · 1:44 · <a href="https://www.youtube.com/watch?v=M7KvRNUC7FE&t=22s" rel="noopener">Watch on YouTube from 0:22</a></p>
 
 </div>
 

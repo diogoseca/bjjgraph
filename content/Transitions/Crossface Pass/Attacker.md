@@ -180,6 +180,16 @@ description: "How to execute Crossface Pass in BJJ. Attacking perspective with s
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "Half Guard Pass - cross face, underhook, and shoulder pressure",
+      "description": "Crossface Pass (Attacker) film study: Half Guard Pass - cross face, underhook, and shoulder pressure.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/6eVu3JvalvI/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/6eVu3JvalvI?start=12",
+      "url": "https://www.youtube.com/watch?v=6eVu3JvalvI",
+      "duration": "PT273S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "12. Half Guard Top Cross Body Pass",
       "description": "Crossface Pass (Attacker) film study: 12. Half Guard Top Cross Body Pass.",
       "thumbnailUrl": "https://i.ytimg.com/vi/qqaMVmLxklI/hqdefault.jpg",
@@ -212,6 +222,14 @@ Once the crossface is established and shoulder pressure is driving the opponent 
 
 <p class="section-subtitle">Watch Crossface Pass (Attacker) in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=6eVu3JvalvI&start=12)
+
+<p class="clip-credit"><strong>Half Guard Pass - cross face, underhook, and shoulder pressure</strong> · 4:33 · <a href="https://www.youtube.com/watch?v=6eVu3JvalvI&t=12s" rel="noopener">Watch on YouTube from 0:12</a></p>
+
+</div>
 
 <div class="film-clip">
 

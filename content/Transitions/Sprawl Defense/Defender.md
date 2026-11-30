@@ -171,7 +171,7 @@ description: "How to counter the sprawl in BJJ. Strategies for completing takedo
       "name": "Double Leg Take Down to Back Attacks! Never Get Sprawled on Again!",
       "description": "Sprawl Defense (Defender) film study: Double Leg Take Down to Back Attacks! Never Get Sprawled on Again!.",
       "thumbnailUrl": "https://i.ytimg.com/vi/CZ-TUSCkvSs/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/CZ-TUSCkvSs",
+      "embedUrl": "https://www.youtube.com/embed/CZ-TUSCkvSs?start=52",
       "url": "https://www.youtube.com/watch?v=CZ-TUSCkvSs",
       "duration": "PT127S"
     },
@@ -211,9 +211,9 @@ As the person shooting the takedown, having your attack met with a sprawl is one
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=CZ-TUSCkvSs)
+![](https://www.youtube.com/watch?v=CZ-TUSCkvSs&start=52)
 
-<p class="clip-credit"><strong>Double Leg Take Down to Back Attacks! Never Get Sprawled on Again!</strong> · 2:07 · <a href="https://www.youtube.com/watch?v=CZ-TUSCkvSs" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Double Leg Take Down to Back Attacks! Never Get Sprawled on Again!</strong> · 2:07 · <a href="https://www.youtube.com/watch?v=CZ-TUSCkvSs&t=52s" rel="noopener">Watch on YouTube from 0:52</a></p>
 
 </div>
 

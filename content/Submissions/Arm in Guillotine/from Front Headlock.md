@@ -49,7 +49,7 @@ description: "Master the arm-in guillotine from front headlock with expert grip 
       "name": "Front Headlock Setup to Arm In Guillotine Choke Finish",
       "description": "Arm in Guillotine from Front Headlock film study: Front Headlock Setup to Arm In Guillotine Choke Finish.",
       "thumbnailUrl": "https://i.ytimg.com/vi/6mk44HMm720/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/6mk44HMm720",
+      "embedUrl": "https://www.youtube.com/embed/6mk44HMm720?start=155",
       "url": "https://www.youtube.com/watch?v=6mk44HMm720",
       "duration": "PT233S"
     }
@@ -111,9 +111,9 @@ Strategically, the arm-in guillotine from front headlock serves as a powerful de
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=6mk44HMm720)
+![](https://www.youtube.com/watch?v=6mk44HMm720&start=155)
 
-<p class="clip-credit"><strong>Front Headlock Setup to Arm In Guillotine Choke Finish</strong> · 3:53 · <a href="https://www.youtube.com/watch?v=6mk44HMm720" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Front Headlock Setup to Arm In Guillotine Choke Finish</strong> · 3:53 · <a href="https://www.youtube.com/watch?v=6mk44HMm720&t=155s" rel="noopener">Watch on YouTube from 2:35</a></p>
 
 </div>
 

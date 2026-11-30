@@ -154,6 +154,16 @@ description: "Defend the Cross Collar Choke from Mount with grip stripping, post
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "Cross Collar Choke Defense part 2: \u201cDown and Over\u201d from bottom Mount",
+      "description": "Cross Collar Choke from Mount (Defender) film study: Cross Collar Choke Defense part 2: \u201cDown and Over\u201d from bottom Mount.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/iTr1-K7N9S4/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/iTr1-K7N9S4",
+      "url": "https://www.youtube.com/watch?v=iTr1-K7N9S4",
+      "duration": "PT79S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "Cross Collar Choke Defense Part 1: \u201cDown and Over\u201d",
       "description": "Cross Collar Choke from Mount (Defender) film study: Cross Collar Choke Defense Part 1: \u201cDown and Over\u201d.",
       "thumbnailUrl": "https://i.ytimg.com/vi/6rMCDkWRlgg/hqdefault.jpg",
@@ -163,7 +173,7 @@ description: "Defend the Cross Collar Choke from Mount with grip stripping, post
     },
     {
       "@type": "VideoObject",
-      "position": 2,
+      "position": 3,
       "name": "Juji Jime Escape - Cross Collar Choke Defense - Advanced BJJ",
       "description": "Cross Collar Choke from Mount (Defender) film study: Juji Jime Escape - Cross Collar Choke Defense - Advanced BJJ.",
       "thumbnailUrl": "https://i.ytimg.com/vi/be-iHHhJGng/hqdefault.jpg",
@@ -195,6 +205,14 @@ Defending the Cross Collar Choke from Mount requires early recognition of grip e
 
 <p class="section-subtitle">Watch Cross Collar Choke from Mount (Defender) in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=iTr1-K7N9S4)
+
+<p class="clip-credit"><strong>Cross Collar Choke Defense part 2: “Down and Over” from bottom Mount</strong> · 1:19 · <a href="https://www.youtube.com/watch?v=iTr1-K7N9S4" rel="noopener">Watch on YouTube</a></p>
+
+</div>
 
 <div class="film-clip">
 

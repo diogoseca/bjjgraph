@@ -49,7 +49,7 @@ description: "Learn Meathook to Gogoplata Control in BJJ. Transition from Rubber
       "name": "No Gi BJJ - Rubberguard Near-side Meathook Gogoplata",
       "description": "Meathook to Gogoplata Control film study: No Gi BJJ - Rubberguard Near-side Meathook Gogoplata.",
       "thumbnailUrl": "https://i.ytimg.com/vi/aBfXnTglIrk/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/aBfXnTglIrk",
+      "embedUrl": "https://www.youtube.com/embed/aBfXnTglIrk?start=55",
       "url": "https://www.youtube.com/watch?v=aBfXnTglIrk",
       "duration": "PT126S"
     }
@@ -107,9 +107,9 @@ Strategically, this transition exemplifies the dilemma-creation philosophy centr
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=aBfXnTglIrk)
+![](https://www.youtube.com/watch?v=aBfXnTglIrk&start=55)
 
-<p class="clip-credit"><strong>No Gi BJJ - Rubberguard Near-side Meathook Gogoplata</strong> · 2:06 · <a href="https://www.youtube.com/watch?v=aBfXnTglIrk" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>No Gi BJJ - Rubberguard Near-side Meathook Gogoplata</strong> · 2:06 · <a href="https://www.youtube.com/watch?v=aBfXnTglIrk&t=55s" rel="noopener">Watch on YouTube from 0:55</a></p>
 
 </div>
 

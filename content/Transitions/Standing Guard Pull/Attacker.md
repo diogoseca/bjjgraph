@@ -189,7 +189,7 @@ description: "Learn to execute the Standing Guard Pull as the attacker. Step-by-
       "name": "Kids BJJ Yellow / White Belt - Open Guard Pull",
       "description": "Standing Guard Pull (Attacker) film study: Kids BJJ Yellow / White Belt - Open Guard Pull.",
       "thumbnailUrl": "https://i.ytimg.com/vi/P7mhNq9atUo/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/P7mhNq9atUo",
+      "embedUrl": "https://www.youtube.com/embed/P7mhNq9atUo?start=23",
       "url": "https://www.youtube.com/watch?v=P7mhNq9atUo",
       "duration": "PT79S"
     }
@@ -219,9 +219,9 @@ As the attacker executing the Standing Guard Pull, your objective is to transiti
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=P7mhNq9atUo)
+![](https://www.youtube.com/watch?v=P7mhNq9atUo&start=23)
 
-<p class="clip-credit"><strong>Kids BJJ Yellow / White Belt - Open Guard Pull</strong> · 1:19 · <a href="https://www.youtube.com/watch?v=P7mhNq9atUo" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Kids BJJ Yellow / White Belt - Open Guard Pull</strong> · 1:19 · <a href="https://www.youtube.com/watch?v=P7mhNq9atUo&t=23s" rel="noopener">Watch on YouTube from 0:23</a></p>
 
 </div>
 

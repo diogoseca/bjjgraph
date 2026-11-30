@@ -189,7 +189,7 @@ description: "Master attacking Ashi Garami maintenance with systematic connectio
       "name": "Understanding The Leglock Ashi Garami Control",
       "description": "Ashi Garami Maintenance (Attacker) film study: Understanding The Leglock Ashi Garami Control.",
       "thumbnailUrl": "https://i.ytimg.com/vi/TfphXCUTdIk/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/TfphXCUTdIk",
+      "embedUrl": "https://www.youtube.com/embed/TfphXCUTdIk?start=31",
       "url": "https://www.youtube.com/watch?v=TfphXCUTdIk",
       "duration": "PT426S"
     }
@@ -219,9 +219,9 @@ Maintaining Ashi Garami from the attacking perspective requires constant vigilan
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=TfphXCUTdIk)
+![](https://www.youtube.com/watch?v=TfphXCUTdIk&start=31)
 
-<p class="clip-credit"><strong>Understanding The Leglock Ashi Garami Control</strong> · 7:06 · <a href="https://www.youtube.com/watch?v=TfphXCUTdIk" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Understanding The Leglock Ashi Garami Control</strong> · 7:06 · <a href="https://www.youtube.com/watch?v=TfphXCUTdIk&t=31s" rel="noopener">Watch on YouTube from 0:31</a></p>
 
 </div>
 

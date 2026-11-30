@@ -189,7 +189,7 @@ description: "Master attacking the Gift Wrap Armbar in BJJ. Learn arm isolation 
       "name": "Gift Wrap Arm Bar From Mount! - BJJ No Gi Techniques",
       "description": "Gift Wrap Armbar from Gift Wrap (Attacker) film study: Gift Wrap Arm Bar From Mount! - BJJ No Gi Techniques.",
       "thumbnailUrl": "https://i.ytimg.com/vi/2YWKQ0q2bCU/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/2YWKQ0q2bCU",
+      "embedUrl": "https://www.youtube.com/embed/2YWKQ0q2bCU?start=61",
       "url": "https://www.youtube.com/watch?v=2YWKQ0q2bCU",
       "duration": "PT194S"
     },
@@ -230,9 +230,9 @@ The Gift Wrap Armbar from the attacker's perspective demands precise coordinatio
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=2YWKQ0q2bCU)
+![](https://www.youtube.com/watch?v=2YWKQ0q2bCU&start=61)
 
-<p class="clip-credit"><strong>Gift Wrap Arm Bar From Mount! - BJJ No Gi Techniques</strong> · 3:14 · <a href="https://www.youtube.com/watch?v=2YWKQ0q2bCU" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Gift Wrap Arm Bar From Mount! - BJJ No Gi Techniques</strong> · 3:14 · <a href="https://www.youtube.com/watch?v=2YWKQ0q2bCU&t=61s" rel="noopener">Watch on YouTube from 1:01</a></p>
 
 </div>
 

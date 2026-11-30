@@ -155,7 +155,7 @@ description: "Master defending the level change takedown in BJJ. Recognition cue
       "name": "How to Sprawl against a Double Leg!",
       "description": "Level Change Takedown (Defender) film study: How to Sprawl against a Double Leg!.",
       "thumbnailUrl": "https://i.ytimg.com/vi/Io79xaXZx_c/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/Io79xaXZx_c",
+      "embedUrl": "https://www.youtube.com/embed/Io79xaXZx_c?start=22",
       "url": "https://www.youtube.com/watch?v=Io79xaXZx_c",
       "duration": "PT56S"
     }
@@ -185,9 +185,9 @@ Defending the level change takedown requires early recognition of the attack fol
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=Io79xaXZx_c)
+![](https://www.youtube.com/watch?v=Io79xaXZx_c&start=22)
 
-<p class="clip-credit"><strong>How to Sprawl against a Double Leg!</strong> · 0:56 · <a href="https://www.youtube.com/watch?v=Io79xaXZx_c" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>How to Sprawl against a Double Leg!</strong> · 0:56 · <a href="https://www.youtube.com/watch?v=Io79xaXZx_c&t=22s" rel="noopener">Watch on YouTube from 0:22</a></p>
 
 </div>
 

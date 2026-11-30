@@ -49,7 +49,7 @@ description: "Master the Omoplata from Spider Guard in BJJ. Complete guide cover
       "name": "Spider Guard to Triangle or Omoplata",
       "description": "Omoplata from Spider Guard film study: Spider Guard to Triangle or Omoplata.",
       "thumbnailUrl": "https://i.ytimg.com/vi/wl48JJRddV8/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/wl48JJRddV8",
+      "embedUrl": "https://www.youtube.com/embed/wl48JJRddV8?start=25",
       "url": "https://www.youtube.com/watch?v=wl48JJRddV8",
       "duration": "PT54S"
     }
@@ -111,9 +111,9 @@ Strategically, the omoplata from spider guard creates a powerful dilemma: oppone
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=wl48JJRddV8)
+![](https://www.youtube.com/watch?v=wl48JJRddV8&start=25)
 
-<p class="clip-credit"><strong>Spider Guard to Triangle or Omoplata</strong> · 0:54 · <a href="https://www.youtube.com/watch?v=wl48JJRddV8" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Spider Guard to Triangle or Omoplata</strong> · 0:54 · <a href="https://www.youtube.com/watch?v=wl48JJRddV8&t=25s" rel="noopener">Watch on YouTube from 0:25</a></p>
 
 </div>
 

@@ -189,7 +189,7 @@ description: "Master executing the Half Butterfly to Dogfight transition. Comple
       "name": "Butterfly Guard System - Half Butterfly - Half Guard - Dog\u2026",
       "description": "Half Butterfly to Dogfight (Attacker) film study: Butterfly Guard System - Half Butterfly - Half Guard - Dog\u2026.",
       "thumbnailUrl": "https://i.ytimg.com/vi/xl67taBKp3g/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/xl67taBKp3g?start=24",
+      "embedUrl": "https://www.youtube.com/embed/xl67taBKp3g?start=103",
       "url": "https://www.youtube.com/watch?v=xl67taBKp3g",
       "duration": "PT362S"
     }
@@ -219,9 +219,9 @@ As the attacker, you are the bottom player in half butterfly guard working to el
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=xl67taBKp3g&start=24)
+![](https://www.youtube.com/watch?v=xl67taBKp3g&start=103)
 
-<p class="clip-credit"><strong>Butterfly Guard System - Half Butterfly - Half Guard - Dog…</strong> · 6:02 · <a href="https://www.youtube.com/watch?v=xl67taBKp3g&t=24s" rel="noopener">Watch on YouTube from 0:24</a></p>
+<p class="clip-credit"><strong>Butterfly Guard System - Half Butterfly - Half Guard - Dog…</strong> · 6:02 · <a href="https://www.youtube.com/watch?v=xl67taBKp3g&t=103s" rel="noopener">Watch on YouTube from 1:43</a></p>
 
 </div>
 

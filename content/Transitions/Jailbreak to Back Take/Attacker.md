@@ -183,7 +183,7 @@ description: "How to execute Jailbreak to Back Take in BJJ. Attacking perspectiv
       "name": "Jailbreak - 9 - To Rollover Back Take",
       "description": "Jailbreak to Back Take (Attacker) film study: Jailbreak - 9 - To Rollover Back Take.",
       "thumbnailUrl": "https://i.ytimg.com/vi/WPSKz2fTCg4/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/WPSKz2fTCg4",
+      "embedUrl": "https://www.youtube.com/embed/WPSKz2fTCg4?start=75",
       "url": "https://www.youtube.com/watch?v=WPSKz2fTCg4",
       "duration": "PT250S"
     }
@@ -217,9 +217,9 @@ This transition exemplifies the principle of using opponent reactions to your ad
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=WPSKz2fTCg4)
+![](https://www.youtube.com/watch?v=WPSKz2fTCg4&start=75)
 
-<p class="clip-credit"><strong>Jailbreak - 9 - To Rollover Back Take</strong> · 4:10 · <a href="https://www.youtube.com/watch?v=WPSKz2fTCg4" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Jailbreak - 9 - To Rollover Back Take</strong> · 4:10 · <a href="https://www.youtube.com/watch?v=WPSKz2fTCg4&t=75s" rel="noopener">Watch on YouTube from 1:15</a></p>
 
 </div>
 

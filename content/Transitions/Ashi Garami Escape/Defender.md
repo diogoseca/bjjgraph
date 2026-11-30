@@ -155,7 +155,7 @@ description: "How to prevent and counter the Ashi Garami Escape in BJJ. Retentio
       "name": "Understanding The Leglock Ashi Garami Control",
       "description": "Ashi Garami Escape (Defender) film study: Understanding The Leglock Ashi Garami Control.",
       "thumbnailUrl": "https://i.ytimg.com/vi/TfphXCUTdIk/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/TfphXCUTdIk",
+      "embedUrl": "https://www.youtube.com/embed/TfphXCUTdIk?start=237",
       "url": "https://www.youtube.com/watch?v=TfphXCUTdIk",
       "duration": "PT426S"
     }
@@ -187,9 +187,9 @@ Effective ashi garami retention demands active grip management, constant hip fol
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=TfphXCUTdIk)
+![](https://www.youtube.com/watch?v=TfphXCUTdIk&start=237)
 
-<p class="clip-credit"><strong>Understanding The Leglock Ashi Garami Control</strong> · 7:06 · <a href="https://www.youtube.com/watch?v=TfphXCUTdIk" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Understanding The Leglock Ashi Garami Control</strong> · 7:06 · <a href="https://www.youtube.com/watch?v=TfphXCUTdIk&t=237s" rel="noopener">Watch on YouTube from 3:57</a></p>
 
 </div>
 

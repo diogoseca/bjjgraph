@@ -46,6 +46,16 @@ description: "Learn Half Guard to Kimura Trap in BJJ. Thread the inside arm, loc
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "Kimura Trap from Bottom Half Guard",
+      "description": "Half Guard to Kimura Trap film study: Kimura Trap from Bottom Half Guard.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/_sOOFebck4s/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/_sOOFebck4s",
+      "url": "https://www.youtube.com/watch?v=_sOOFebck4s",
+      "duration": "PT231S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "BJJ | How To Kimura From Bottom Half Guard",
       "description": "Half Guard to Kimura Trap film study: BJJ | How To Kimura From Bottom Half Guard.",
       "thumbnailUrl": "https://i.ytimg.com/vi/5F3ZM01oPVo/hqdefault.jpg",
@@ -102,6 +112,14 @@ Once the grip closes, the position inverts. The Kimura grip controls the opponen
 
 <p class="section-subtitle">Watch Half Guard to Kimura Trap in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=_sOOFebck4s)
+
+<p class="clip-credit"><strong>Kimura Trap from Bottom Half Guard</strong> · 3:51 · <a href="https://www.youtube.com/watch?v=_sOOFebck4s" rel="noopener">Watch on YouTube</a></p>
+
+</div>
 
 <div class="film-clip">
 

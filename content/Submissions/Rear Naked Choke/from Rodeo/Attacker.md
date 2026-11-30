@@ -189,7 +189,7 @@ description: "Learn to finish the Rear Naked Choke from Rodeo Ride. Step-by-step
       "name": "Details on finishing the rear naked choke",
       "description": "Rear Naked Choke from Rodeo (Attacker) film study: Details on finishing the rear naked choke.",
       "thumbnailUrl": "https://i.ytimg.com/vi/8tdVE2zgjXw/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/8tdVE2zgjXw",
+      "embedUrl": "https://www.youtube.com/embed/8tdVE2zgjXw?start=34",
       "url": "https://www.youtube.com/watch?v=8tdVE2zgjXw",
       "duration": "PT57S"
     }
@@ -220,9 +220,9 @@ Executing the Rear Naked Choke from Rodeo Ride requires integrating positional c
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=8tdVE2zgjXw)
+![](https://www.youtube.com/watch?v=8tdVE2zgjXw&start=34)
 
-<p class="clip-credit"><strong>Details on finishing the rear naked choke</strong> · 0:57 · <a href="https://www.youtube.com/watch?v=8tdVE2zgjXw" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Details on finishing the rear naked choke</strong> · 0:57 · <a href="https://www.youtube.com/watch?v=8tdVE2zgjXw&t=34s" rel="noopener">Watch on YouTube from 0:34</a></p>
 
 </div>
 

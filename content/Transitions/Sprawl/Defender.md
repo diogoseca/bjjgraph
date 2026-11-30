@@ -163,7 +163,7 @@ description: "How to continue your takedown against a sprawl in BJJ. Recognition
       "name": "Move of the week - Double leg when they sprawl",
       "description": "Sprawl (Defender) film study: Move of the week - Double leg when they sprawl.",
       "thumbnailUrl": "https://i.ytimg.com/vi/suLByvCIBN4/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/suLByvCIBN4",
+      "embedUrl": "https://www.youtube.com/embed/suLByvCIBN4?start=34",
       "url": "https://www.youtube.com/watch?v=suLByvCIBN4",
       "duration": "PT145S"
     }
@@ -193,9 +193,9 @@ As the defender against a sprawl, you are the person whose takedown attempt has 
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=suLByvCIBN4)
+![](https://www.youtube.com/watch?v=suLByvCIBN4&start=34)
 
-<p class="clip-credit"><strong>Move of the week - Double leg when they sprawl</strong> · 2:25 · <a href="https://www.youtube.com/watch?v=suLByvCIBN4" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Move of the week - Double leg when they sprawl</strong> · 2:25 · <a href="https://www.youtube.com/watch?v=suLByvCIBN4&t=34s" rel="noopener">Watch on YouTube from 0:34</a></p>
 
 </div>
 

@@ -189,7 +189,7 @@ description: "How to execute Jumping Guard in BJJ. Attacking perspective with se
       "name": "Jump guard",
       "description": "Jumping Guard (Attacker) film study: Jump guard.",
       "thumbnailUrl": "https://i.ytimg.com/vi/at-wrp51-_Q/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/at-wrp51-_Q",
+      "embedUrl": "https://www.youtube.com/embed/at-wrp51-_Q?start=25",
       "url": "https://www.youtube.com/watch?v=at-wrp51-_Q",
       "duration": "PT90S"
     }
@@ -219,9 +219,9 @@ As the attacker executing Jumping Guard, your objective is to explosively close 
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=at-wrp51-_Q)
+![](https://www.youtube.com/watch?v=at-wrp51-_Q&start=25)
 
-<p class="clip-credit"><strong>Jump guard</strong> · 1:30 · <a href="https://www.youtube.com/watch?v=at-wrp51-_Q" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Jump guard</strong> · 1:30 · <a href="https://www.youtube.com/watch?v=at-wrp51-_Q&t=25s" rel="noopener">Watch on YouTube from 0:25</a></p>
 
 </div>
 

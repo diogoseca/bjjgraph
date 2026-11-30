@@ -163,7 +163,7 @@ description: "Defend against Reverse Half Guard passing in BJJ. Recognition cues
       "name": "Reverse Half Guard Basic Escapes",
       "description": "Pass Reverse Half (Defender) film study: Reverse Half Guard Basic Escapes.",
       "thumbnailUrl": "https://i.ytimg.com/vi/wZbDX4X6ZCM/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/wZbDX4X6ZCM",
+      "embedUrl": "https://www.youtube.com/embed/wZbDX4X6ZCM?start=51",
       "url": "https://www.youtube.com/watch?v=wZbDX4X6ZCM",
       "duration": "PT388S"
     },
@@ -203,9 +203,9 @@ As the defender against Pass Reverse Half, you are in reverse half guard bottom�
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=wZbDX4X6ZCM)
+![](https://www.youtube.com/watch?v=wZbDX4X6ZCM&start=51)
 
-<p class="clip-credit"><strong>Reverse Half Guard Basic Escapes</strong> · 6:28 · <a href="https://www.youtube.com/watch?v=wZbDX4X6ZCM" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Reverse Half Guard Basic Escapes</strong> · 6:28 · <a href="https://www.youtube.com/watch?v=wZbDX4X6ZCM&t=51s" rel="noopener">Watch on YouTube from 0:51</a></p>
 
 </div>
 

@@ -163,7 +163,7 @@ description: "How to defend against Rolling to Guard in BJJ. Recognition cues, c
       "name": "Turtle Position in BJJ: Countering the Shoulder Roll",
       "description": "Rolling to Guard (Defender) film study: Turtle Position in BJJ: Countering the Shoulder Roll.",
       "thumbnailUrl": "https://i.ytimg.com/vi/fbBUFqO6Pso/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/fbBUFqO6Pso",
+      "embedUrl": "https://www.youtube.com/embed/fbBUFqO6Pso?start=35",
       "url": "https://www.youtube.com/watch?v=fbBUFqO6Pso",
       "duration": "PT324S"
     },
@@ -203,9 +203,9 @@ As the defender against Rolling to Guard, you are the top player in turtle who m
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=fbBUFqO6Pso)
+![](https://www.youtube.com/watch?v=fbBUFqO6Pso&start=35)
 
-<p class="clip-credit"><strong>Turtle Position in BJJ: Countering the Shoulder Roll</strong> · 5:24 · <a href="https://www.youtube.com/watch?v=fbBUFqO6Pso" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Turtle Position in BJJ: Countering the Shoulder Roll</strong> · 5:24 · <a href="https://www.youtube.com/watch?v=fbBUFqO6Pso&t=35s" rel="noopener">Watch on YouTube from 0:35</a></p>
 
 </div>
 

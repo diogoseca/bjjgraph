@@ -195,7 +195,7 @@ description: "How to execute the Omoplata to Back transition in BJJ. Step-by-ste
       "name": "Omoplata to Back Take + 2 Choke options.(Did they escape or did you let them?)",
       "description": "Omoplata to Back (Attacker) film study: Omoplata to Back Take + 2 Choke options.(Did they escape or did you let them?).",
       "thumbnailUrl": "https://i.ytimg.com/vi/gJlOvuUYr4E/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/gJlOvuUYr4E",
+      "embedUrl": "https://www.youtube.com/embed/gJlOvuUYr4E?start=55",
       "url": "https://www.youtube.com/watch?v=gJlOvuUYr4E",
       "duration": "PT204S"
     }
@@ -225,9 +225,9 @@ The Omoplata to Back transition converts your opponent's forward roll escape int
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=gJlOvuUYr4E)
+![](https://www.youtube.com/watch?v=gJlOvuUYr4E&start=55)
 
-<p class="clip-credit"><strong>Omoplata to Back Take + 2 Choke options.(Did they escape or did you let them?)</strong> · 3:24 · <a href="https://www.youtube.com/watch?v=gJlOvuUYr4E" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Omoplata to Back Take + 2 Choke options.(Did they escape or did you let them?)</strong> · 3:24 · <a href="https://www.youtube.com/watch?v=gJlOvuUYr4E&t=55s" rel="noopener">Watch on YouTube from 0:55</a></p>
 
 </div>
 

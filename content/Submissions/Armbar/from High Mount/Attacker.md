@@ -189,7 +189,7 @@ description: "Execute the Armbar from High Mount in BJJ. Step-by-step mechanics 
       "name": "Super tight Armbar from high mount",
       "description": "Armbar from High Mount (Attacker) film study: Super tight Armbar from high mount.",
       "thumbnailUrl": "https://i.ytimg.com/vi/d2bpsh45KQE/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/d2bpsh45KQE",
+      "embedUrl": "https://www.youtube.com/embed/d2bpsh45KQE?start=25",
       "url": "https://www.youtube.com/watch?v=d2bpsh45KQE",
       "duration": "PT109S"
     },
@@ -240,9 +240,9 @@ Attacking the Armbar from High Mount is a systematic process that begins well be
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=d2bpsh45KQE)
+![](https://www.youtube.com/watch?v=d2bpsh45KQE&start=25)
 
-<p class="clip-credit"><strong>Super tight Armbar from high mount</strong> · 1:49 · <a href="https://www.youtube.com/watch?v=d2bpsh45KQE" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Super tight Armbar from high mount</strong> · 1:49 · <a href="https://www.youtube.com/watch?v=d2bpsh45KQE&t=25s" rel="noopener">Watch on YouTube from 0:25</a></p>
 
 </div>
 

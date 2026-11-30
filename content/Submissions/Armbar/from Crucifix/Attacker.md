@@ -183,7 +183,7 @@ description: "How to execute Armbar from Crucifix in BJJ. Attacking perspective 
       "name": "opponent turtled \u2013 crucifix arm bar",
       "description": "Armbar from Crucifix (Attacker) film study: opponent turtled \u2013 crucifix arm bar.",
       "thumbnailUrl": "https://i.ytimg.com/vi/JRaAEvCjz0A/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/JRaAEvCjz0A",
+      "embedUrl": "https://www.youtube.com/embed/JRaAEvCjz0A?start=35",
       "url": "https://www.youtube.com/watch?v=JRaAEvCjz0A",
       "duration": "PT129S"
     },
@@ -224,9 +224,9 @@ The Armbar from Crucifix represents one of the most dominant finishing positions
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=JRaAEvCjz0A)
+![](https://www.youtube.com/watch?v=JRaAEvCjz0A&start=35)
 
-<p class="clip-credit"><strong>opponent turtled – crucifix arm bar</strong> · 2:09 · <a href="https://www.youtube.com/watch?v=JRaAEvCjz0A" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>opponent turtled – crucifix arm bar</strong> · 2:09 · <a href="https://www.youtube.com/watch?v=JRaAEvCjz0A&t=35s" rel="noopener">Watch on YouTube from 0:35</a></p>
 
 </div>
 

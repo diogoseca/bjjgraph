@@ -169,7 +169,7 @@ description: "How to defend against Spider Guard Pass in BJJ. Recognition cues, 
       "name": "Spider Guard Retention Drill with feet in the Biceps",
       "description": "Spider Guard Pass (Defender) film study: Spider Guard Retention Drill with feet in the Biceps.",
       "thumbnailUrl": "https://i.ytimg.com/vi/P0MjwfaMlFE/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/P0MjwfaMlFE",
+      "embedUrl": "https://www.youtube.com/embed/P0MjwfaMlFE?start=41",
       "url": "https://www.youtube.com/watch?v=P0MjwfaMlFE",
       "duration": "PT185S"
     }
@@ -199,9 +199,9 @@ Defending the Spider Guard Pass means you are the bottom player working to retai
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=P0MjwfaMlFE)
+![](https://www.youtube.com/watch?v=P0MjwfaMlFE&start=41)
 
-<p class="clip-credit"><strong>Spider Guard Retention Drill with feet in the Biceps</strong> · 3:05 · <a href="https://www.youtube.com/watch?v=P0MjwfaMlFE" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Spider Guard Retention Drill with feet in the Biceps</strong> · 3:05 · <a href="https://www.youtube.com/watch?v=P0MjwfaMlFE&t=41s" rel="noopener">Watch on YouTube from 0:41</a></p>
 
 </div>
 

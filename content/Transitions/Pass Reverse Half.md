@@ -49,7 +49,7 @@ description: "Master passing Reverse Half Guard in BJJ. Complete guide to leg ex
       "name": "Jiu Jitsu Fundamentals - Reverse Half Guard Passing - Shotgun Pass",
       "description": "Pass Reverse Half film study: Jiu Jitsu Fundamentals - Reverse Half Guard Passing - Shotgun Pass.",
       "thumbnailUrl": "https://i.ytimg.com/vi/4mHVpST5lLw/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/4mHVpST5lLw",
+      "embedUrl": "https://www.youtube.com/embed/4mHVpST5lLw?start=35",
       "url": "https://www.youtube.com/watch?v=4mHVpST5lLw",
       "duration": "PT86S"
     }
@@ -105,9 +105,9 @@ Successful execution demands reading the bottom player's defensive reactions. Wh
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=4mHVpST5lLw)
+![](https://www.youtube.com/watch?v=4mHVpST5lLw&start=35)
 
-<p class="clip-credit"><strong>Jiu Jitsu Fundamentals - Reverse Half Guard Passing - Shotgun Pass</strong> · 1:26 · <a href="https://www.youtube.com/watch?v=4mHVpST5lLw" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Jiu Jitsu Fundamentals - Reverse Half Guard Passing - Shotgun Pass</strong> · 1:26 · <a href="https://www.youtube.com/watch?v=4mHVpST5lLw&t=35s" rel="noopener">Watch on YouTube from 0:35</a></p>
 
 </div>
 

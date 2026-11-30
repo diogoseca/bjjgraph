@@ -163,7 +163,7 @@ description: "Defend and counter the Sweep from Electric Chair in BJJ. Recogniti
       "name": "Lockdown and Electric Chair counters and escapes for Jiu-Jitsu, MMA and\u2026",
       "description": "Sweep from Electric Chair (Defender) film study: Lockdown and Electric Chair counters and escapes for Jiu-Jitsu, MMA and\u2026.",
       "thumbnailUrl": "https://i.ytimg.com/vi/3A6oRsDf3oU/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/3A6oRsDf3oU",
+      "embedUrl": "https://www.youtube.com/embed/3A6oRsDf3oU?start=182",
       "url": "https://www.youtube.com/watch?v=3A6oRsDf3oU",
       "duration": "PT285S"
     }
@@ -193,9 +193,9 @@ Defending the Sweep from Electric Chair requires early recognition of the lockdo
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=3A6oRsDf3oU)
+![](https://www.youtube.com/watch?v=3A6oRsDf3oU&start=182)
 
-<p class="clip-credit"><strong>Lockdown and Electric Chair counters and escapes for Jiu-Jitsu, MMA and…</strong> · 4:45 · <a href="https://www.youtube.com/watch?v=3A6oRsDf3oU" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Lockdown and Electric Chair counters and escapes for Jiu-Jitsu, MMA and…</strong> · 4:45 · <a href="https://www.youtube.com/watch?v=3A6oRsDf3oU&t=182s" rel="noopener">Watch on YouTube from 3:02</a></p>
 
 </div>
 

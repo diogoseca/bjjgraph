@@ -46,6 +46,16 @@ description: "Master the Short Choke from Back Control in BJJ. Learn cross-colla
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "Short Choke to Rear Naked Choke",
+      "description": "Short Choke from Back Control film study: Short Choke to Rear Naked Choke.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/EJaBa7Q3qVI/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/EJaBa7Q3qVI?start=21",
+      "url": "https://www.youtube.com/watch?v=EJaBa7Q3qVI",
+      "duration": "PT187S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "Lapel Choke from Back Control",
       "description": "Short Choke from Back Control film study: Lapel Choke from Back Control.",
       "thumbnailUrl": "https://i.ytimg.com/vi/qkqvg7SEwzc/hqdefault.jpg",
@@ -55,7 +65,7 @@ description: "Master the Short Choke from Back Control in BJJ. Learn cross-colla
     },
     {
       "@type": "VideoObject",
-      "position": 2,
+      "position": 3,
       "name": "Cross Collar Choke from the Back",
       "description": "Short Choke from Back Control film study: Cross Collar Choke from the Back.",
       "thumbnailUrl": "https://i.ytimg.com/vi/poQVy53KJ_A/hqdefault.jpg",
@@ -118,6 +128,14 @@ Strategically, the Short Choke serves as a high-percentage complement to the Rea
 
 <p class="section-subtitle">Watch Short Choke from Back Control in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=EJaBa7Q3qVI&start=21)
+
+<p class="clip-credit"><strong>Short Choke to Rear Naked Choke</strong> · 3:07 · <a href="https://www.youtube.com/watch?v=EJaBa7Q3qVI&t=21s" rel="noopener">Watch on YouTube from 0:21</a></p>
+
+</div>
 
 <div class="film-clip">
 

@@ -189,7 +189,7 @@ description: "How to execute Worm Guard Entry in BJJ. Attacking perspective with
       "name": "Basic WORM GUARD Entry and Sweeps",
       "description": "Worm Guard Entry (Attacker) film study: Basic WORM GUARD Entry and Sweeps.",
       "thumbnailUrl": "https://i.ytimg.com/vi/wsqvp8j9H6c/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/wsqvp8j9H6c",
+      "embedUrl": "https://www.youtube.com/embed/wsqvp8j9H6c?start=22",
       "url": "https://www.youtube.com/watch?v=wsqvp8j9H6c",
       "duration": "PT574S"
     }
@@ -223,9 +223,9 @@ Strategically, completing the Worm Guard Entry represents a significant position
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=wsqvp8j9H6c)
+![](https://www.youtube.com/watch?v=wsqvp8j9H6c&start=22)
 
-<p class="clip-credit"><strong>Basic WORM GUARD Entry and Sweeps</strong> · 9:34 · <a href="https://www.youtube.com/watch?v=wsqvp8j9H6c" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Basic WORM GUARD Entry and Sweeps</strong> · 9:34 · <a href="https://www.youtube.com/watch?v=wsqvp8j9H6c&t=22s" rel="noopener">Watch on YouTube from 0:22</a></p>
 
 </div>
 

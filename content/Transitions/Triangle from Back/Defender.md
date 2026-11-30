@@ -163,7 +163,7 @@ description: "How to defend against Triangle from Back in BJJ. Recognition cues,
       "name": "Back triangle escapes",
       "description": "Triangle from Back (Defender) film study: Back triangle escapes.",
       "thumbnailUrl": "https://i.ytimg.com/vi/qZ5ahQCqrTE/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/qZ5ahQCqrTE",
+      "embedUrl": "https://www.youtube.com/embed/qZ5ahQCqrTE?start=43",
       "url": "https://www.youtube.com/watch?v=qZ5ahQCqrTE",
       "duration": "PT110S"
     }
@@ -197,9 +197,9 @@ Successful defense against this technique demands a balance between defending th
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=qZ5ahQCqrTE)
+![](https://www.youtube.com/watch?v=qZ5ahQCqrTE&start=43)
 
-<p class="clip-credit"><strong>Back triangle escapes</strong> · 1:50 · <a href="https://www.youtube.com/watch?v=qZ5ahQCqrTE" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Back triangle escapes</strong> · 1:50 · <a href="https://www.youtube.com/watch?v=qZ5ahQCqrTE&t=43s" rel="noopener">Watch on YouTube from 0:43</a></p>
 
 </div>
 

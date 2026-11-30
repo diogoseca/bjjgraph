@@ -49,7 +49,7 @@ description: "Learn Back Control to Crucifix in BJJ. Step-by-step execution from
       "name": "Back control to crucifix choke",
       "description": "Back Control to Crucifix film study: Back control to crucifix choke.",
       "thumbnailUrl": "https://i.ytimg.com/vi/iwVX3CUXEKM/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/iwVX3CUXEKM",
+      "embedUrl": "https://www.youtube.com/embed/iwVX3CUXEKM?start=24",
       "url": "https://www.youtube.com/watch?v=iwVX3CUXEKM",
       "duration": "PT126S"
     },
@@ -115,9 +115,9 @@ Understanding this positional flow is essential for any serious back attack spec
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=iwVX3CUXEKM)
+![](https://www.youtube.com/watch?v=iwVX3CUXEKM&start=24)
 
-<p class="clip-credit"><strong>Back control to crucifix choke</strong> · 2:06 · <a href="https://www.youtube.com/watch?v=iwVX3CUXEKM" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Back control to crucifix choke</strong> · 2:06 · <a href="https://www.youtube.com/watch?v=iwVX3CUXEKM&t=24s" rel="noopener">Watch on YouTube from 0:24</a></p>
 
 </div>
 

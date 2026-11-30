@@ -49,7 +49,7 @@ description: "Master the Butterfly Pass in BJJ. Complete guide to neutralizing b
       "name": "Butterfly Guard pass into Knee on belly",
       "description": "Butterfly Pass film study: Butterfly Guard pass into Knee on belly.",
       "thumbnailUrl": "https://i.ytimg.com/vi/IGpcox5vWkw/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/IGpcox5vWkw",
+      "embedUrl": "https://www.youtube.com/embed/IGpcox5vWkw?start=27",
       "url": "https://www.youtube.com/watch?v=IGpcox5vWkw",
       "duration": "PT88S"
     },
@@ -111,9 +111,9 @@ Within a pressure-passing game, the Butterfly Pass is the disciplined answer to 
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=IGpcox5vWkw)
+![](https://www.youtube.com/watch?v=IGpcox5vWkw&start=27)
 
-<p class="clip-credit"><strong>Butterfly Guard pass into Knee on belly</strong> · 1:28 · <a href="https://www.youtube.com/watch?v=IGpcox5vWkw" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Butterfly Guard pass into Knee on belly</strong> · 1:28 · <a href="https://www.youtube.com/watch?v=IGpcox5vWkw&t=27s" rel="noopener">Watch on YouTube from 0:27</a></p>
 
 </div>
 

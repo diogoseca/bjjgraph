@@ -157,7 +157,7 @@ description: "Defend the Ezekiel Choke from mount bottom. Recognize sleeve grip 
       "name": "Defense to the Ezekiel Choke",
       "description": "Ezekiel Choke from Mount (Defender) film study: Defense to the Ezekiel Choke.",
       "thumbnailUrl": "https://i.ytimg.com/vi/AaZPuF7ppY8/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/AaZPuF7ppY8",
+      "embedUrl": "https://www.youtube.com/embed/AaZPuF7ppY8?start=58",
       "url": "https://www.youtube.com/watch?v=AaZPuF7ppY8",
       "duration": "PT176S"
     },
@@ -198,9 +198,9 @@ Defending the Ezekiel Choke from mount bottom compounds the challenge of an alre
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=AaZPuF7ppY8)
+![](https://www.youtube.com/watch?v=AaZPuF7ppY8&start=58)
 
-<p class="clip-credit"><strong>Defense to the Ezekiel Choke</strong> · 2:56 · <a href="https://www.youtube.com/watch?v=AaZPuF7ppY8" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Defense to the Ezekiel Choke</strong> · 2:56 · <a href="https://www.youtube.com/watch?v=AaZPuF7ppY8&t=58s" rel="noopener">Watch on YouTube from 0:58</a></p>
 
 </div>
 

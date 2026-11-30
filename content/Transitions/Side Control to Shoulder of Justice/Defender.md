@@ -152,6 +152,16 @@ description: "How to prevent and defend the Transition to Shoulder of Justice fr
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "Side control escape (Shoulder trick)",
+      "description": "Side Control to Shoulder of Justice (Defender) film study: Side control escape (Shoulder trick).",
+      "thumbnailUrl": "https://i.ytimg.com/vi/kYcMvSDftVo/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/kYcMvSDftVo?start=17",
+      "url": "https://www.youtube.com/watch?v=kYcMvSDftVo",
+      "duration": "PT187S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "How To Easily Escape From Side Control Even Under Crushing Shoulder Pressure",
       "description": "Side Control to Shoulder of Justice (Defender) film study: How To Easily Escape From Side Control Even Under Crushing Shoulder Pressure.",
       "thumbnailUrl": "https://i.ytimg.com/vi/nP9qNUwpRO0/hqdefault.jpg",
@@ -182,6 +192,14 @@ Defending the Transition to Shoulder of Justice requires recognizing the attack 
 
 <p class="section-subtitle">Watch Side Control to Shoulder of Justice (Defender) in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=kYcMvSDftVo&start=17)
+
+<p class="clip-credit"><strong>Side control escape (Shoulder trick)</strong> · 3:07 · <a href="https://www.youtube.com/watch?v=kYcMvSDftVo&t=17s" rel="noopener">Watch on YouTube from 0:17</a></p>
+
+</div>
 
 <div class="film-clip">
 

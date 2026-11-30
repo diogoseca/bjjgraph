@@ -160,6 +160,16 @@ description: "How to defend the Clock Choke in BJJ. Recognition cues, grip defen
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "Clock Choke Escape Late Stage",
+      "description": "Clock Choke (Defender) film study: Clock Choke Escape Late Stage.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/FFK5Y8dBDTg/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/FFK5Y8dBDTg?start=17",
+      "url": "https://www.youtube.com/watch?v=FFK5Y8dBDTg",
+      "duration": "PT227S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "Clock choke escape",
       "description": "Clock Choke (Defender) film study: Clock choke escape.",
       "thumbnailUrl": "https://i.ytimg.com/vi/5DnhNOvP66I/hqdefault.jpg",
@@ -169,7 +179,7 @@ description: "How to defend the Clock Choke in BJJ. Recognition cues, grip defen
     },
     {
       "@type": "VideoObject",
-      "position": 2,
+      "position": 3,
       "name": "Clock Choke from Turtle Escape Jiu Jitsu",
       "description": "Clock Choke (Defender) film study: Clock Choke from Turtle Escape Jiu Jitsu.",
       "thumbnailUrl": "https://i.ytimg.com/vi/bHIR07WZ8yI/hqdefault.jpg",
@@ -179,7 +189,7 @@ description: "How to defend the Clock Choke in BJJ. Recognition cues, grip defen
     },
     {
       "@type": "VideoObject",
-      "position": 3,
+      "position": 4,
       "name": "Clock choke counter",
       "description": "Clock Choke (Defender) film study: Clock choke counter.",
       "thumbnailUrl": "https://i.ytimg.com/vi/RiBLBO9zinA/hqdefault.jpg",
@@ -212,6 +222,14 @@ The most effective defensive window is during grip establishment. Tucking the ch
 
 <p class="section-subtitle">Watch Clock Choke (Defender) in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=FFK5Y8dBDTg&start=17)
+
+<p class="clip-credit"><strong>Clock Choke Escape Late Stage</strong> · 3:47 · <a href="https://www.youtube.com/watch?v=FFK5Y8dBDTg&t=17s" rel="noopener">Watch on YouTube from 0:17</a></p>
+
+</div>
 
 <div class="film-clip">
 

@@ -49,7 +49,7 @@ description: "Master the Triangle from Clamp Guard in BJJ. Complete guide to con
       "name": "The Clamp To Triangle Choke #833",
       "description": "Triangle from Clamp Guard film study: The Clamp To Triangle Choke #833.",
       "thumbnailUrl": "https://i.ytimg.com/vi/UWdTY2pVj08/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/UWdTY2pVj08",
+      "embedUrl": "https://www.youtube.com/embed/UWdTY2pVj08?start=37",
       "url": "https://www.youtube.com/watch?v=UWdTY2pVj08",
       "duration": "PT94S"
     }
@@ -105,9 +105,9 @@ Strategically, the Triangle from Clamp Guard creates a powerful dilemma within t
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=UWdTY2pVj08)
+![](https://www.youtube.com/watch?v=UWdTY2pVj08&start=37)
 
-<p class="clip-credit"><strong>The Clamp To Triangle Choke #833</strong> · 1:34 · <a href="https://www.youtube.com/watch?v=UWdTY2pVj08" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>The Clamp To Triangle Choke #833</strong> · 1:34 · <a href="https://www.youtube.com/watch?v=UWdTY2pVj08&t=37s" rel="noopener">Watch on YouTube from 0:37</a></p>
 
 </div>
 

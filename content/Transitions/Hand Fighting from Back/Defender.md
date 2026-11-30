@@ -163,7 +163,7 @@ description: "How to counter hand fighting defense from back control in BJJ. Mai
       "name": "Finish Every Rear Naked Choke, Even If They Hand Fight!",
       "description": "Hand Fighting from Back (Defender) film study: Finish Every Rear Naked Choke, Even If They Hand Fight!.",
       "thumbnailUrl": "https://i.ytimg.com/vi/51cmLSANvsw/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/51cmLSANvsw",
+      "embedUrl": "https://www.youtube.com/embed/51cmLSANvsw?start=35",
       "url": "https://www.youtube.com/watch?v=51cmLSANvsw",
       "duration": "PT153S"
     }
@@ -197,9 +197,9 @@ Advanced back controllers use hand fighting exchanges as opportunities rather th
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=51cmLSANvsw)
+![](https://www.youtube.com/watch?v=51cmLSANvsw&start=35)
 
-<p class="clip-credit"><strong>Finish Every Rear Naked Choke, Even If They Hand Fight!</strong> · 2:33 · <a href="https://www.youtube.com/watch?v=51cmLSANvsw" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Finish Every Rear Naked Choke, Even If They Hand Fight!</strong> · 2:33 · <a href="https://www.youtube.com/watch?v=51cmLSANvsw&t=35s" rel="noopener">Watch on YouTube from 0:35</a></p>
 
 </div>
 

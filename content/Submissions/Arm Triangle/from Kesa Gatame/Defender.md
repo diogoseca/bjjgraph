@@ -160,6 +160,16 @@ description: "Learn to defend the Arm Triangle from Kesa Gatame. Recognize the g
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "Two variations of arm triangle (kata gatame) escapes",
+      "description": "Arm Triangle from Kesa Gatame (Defender) film study: Two variations of arm triangle (kata gatame) escapes.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/CmXniIPFMhU/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/CmXniIPFMhU?start=14",
+      "url": "https://www.youtube.com/watch?v=CmXniIPFMhU",
+      "duration": "PT88S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "The Fastest Escape Out Of The Arm Triangle",
       "description": "Arm Triangle from Kesa Gatame (Defender) film study: The Fastest Escape Out Of The Arm Triangle.",
       "thumbnailUrl": "https://i.ytimg.com/vi/D2vkZGTD78I/hqdefault.jpg",
@@ -169,7 +179,7 @@ description: "Learn to defend the Arm Triangle from Kesa Gatame. Recognize the g
     },
     {
       "@type": "VideoObject",
-      "position": 2,
+      "position": 3,
       "name": "How to Escape the Head \u0026 Arm Triangle in Jiu Jitsu for all you Whiners",
       "description": "Arm Triangle from Kesa Gatame (Defender) film study: How to Escape the Head \u0026 Arm Triangle in Jiu Jitsu for all you Whiners.",
       "thumbnailUrl": "https://i.ytimg.com/vi/Jxd9UkmU5Co/hqdefault.jpg",
@@ -179,7 +189,7 @@ description: "Learn to defend the Arm Triangle from Kesa Gatame. Recognize the g
     },
     {
       "@type": "VideoObject",
-      "position": 3,
+      "position": 4,
       "name": "How to Escape Arm Triangles (Head and Arm Chokes) and Return with a Scarf Hold",
       "description": "Arm Triangle from Kesa Gatame (Defender) film study: How to Escape Arm Triangles (Head and Arm Chokes) and Return with a Scarf Hold.",
       "thumbnailUrl": "https://i.ytimg.com/vi/BuTIktWWudo/hqdefault.jpg",
@@ -211,6 +221,14 @@ Defending the Arm Triangle from Kesa Gatame requires recognizing the critical tr
 
 <p class="section-subtitle">Watch Arm Triangle from Kesa Gatame (Defender) in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=CmXniIPFMhU&start=14)
+
+<p class="clip-credit"><strong>Two variations of arm triangle (kata gatame) escapes</strong> · 1:28 · <a href="https://www.youtube.com/watch?v=CmXniIPFMhU&t=14s" rel="noopener">Watch on YouTube from 0:14</a></p>
+
+</div>
 
 <div class="film-clip">
 

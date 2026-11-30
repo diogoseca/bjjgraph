@@ -49,7 +49,7 @@ description: "Aoki Lock from Aoki Lock Control uses the turned-out foot and hip 
       "name": "Aoki Lock",
       "description": "Aoki Lock from Aoki Lock Control film study: Aoki Lock.",
       "thumbnailUrl": "https://i.ytimg.com/vi/47RpYri32QE/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/47RpYri32QE",
+      "embedUrl": "https://www.youtube.com/embed/47RpYri32QE?start=34",
       "url": "https://www.youtube.com/watch?v=47RpYri32QE",
       "duration": "PT121S"
     },
@@ -143,9 +143,9 @@ Instructional sources: [Stephan Kesting and Rob Biernacki — the Aoki lock](htt
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=47RpYri32QE)
+![](https://www.youtube.com/watch?v=47RpYri32QE&start=34)
 
-<p class="clip-credit"><strong>Aoki Lock</strong> · 2:01 · <a href="https://www.youtube.com/watch?v=47RpYri32QE" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Aoki Lock</strong> · 2:01 · <a href="https://www.youtube.com/watch?v=47RpYri32QE&t=34s" rel="noopener">Watch on YouTube from 0:34</a></p>
 
 </div>
 

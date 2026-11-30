@@ -155,7 +155,7 @@ description: "How to prevent the Turtle to Standing escape in BJJ. Recognition c
       "name": "Attacking When They Stand Up from Turtle: the 4-Point Position (No Gi\u2026",
       "description": "Turtle to Standing (Defender) film study: Attacking When They Stand Up from Turtle: the 4-Point Position (No Gi\u2026.",
       "thumbnailUrl": "https://i.ytimg.com/vi/v37tHX8oKuY/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/v37tHX8oKuY",
+      "embedUrl": "https://www.youtube.com/embed/v37tHX8oKuY?start=73",
       "url": "https://www.youtube.com/watch?v=v37tHX8oKuY",
       "duration": "PT355S"
     },
@@ -195,9 +195,9 @@ As the top player in turtle, your objective when the bottom player attempts to s
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=v37tHX8oKuY)
+![](https://www.youtube.com/watch?v=v37tHX8oKuY&start=73)
 
-<p class="clip-credit"><strong>Attacking When They Stand Up from Turtle: the 4-Point Position (No Gi…</strong> · 5:55 · <a href="https://www.youtube.com/watch?v=v37tHX8oKuY" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Attacking When They Stand Up from Turtle: the 4-Point Position (No Gi…</strong> · 5:55 · <a href="https://www.youtube.com/watch?v=v37tHX8oKuY&t=73s" rel="noopener">Watch on YouTube from 1:13</a></p>
 
 </div>
 

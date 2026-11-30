@@ -160,6 +160,16 @@ description: "Defend and escape the Triangle Choke from Open Guard. Recognition 
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "Triangle stack escape",
+      "description": "Triangle Choke from Open Guard (Defender) film study: Triangle stack escape.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/86HW-HEhWas/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/86HW-HEhWas",
+      "url": "https://www.youtube.com/watch?v=86HW-HEhWas",
+      "duration": "PT124S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "Triangle Escape To Side Control",
       "description": "Triangle Choke from Open Guard (Defender) film study: Triangle Escape To Side Control.",
       "thumbnailUrl": "https://i.ytimg.com/vi/XE7KCUjLpqg/hqdefault.jpg",
@@ -169,7 +179,7 @@ description: "Defend and escape the Triangle Choke from Open Guard. Recognition 
     },
     {
       "@type": "VideoObject",
-      "position": 2,
+      "position": 3,
       "name": "Triangle defense/escape",
       "description": "Triangle Choke from Open Guard (Defender) film study: Triangle defense/escape.",
       "thumbnailUrl": "https://i.ytimg.com/vi/DLmrzSs1hWI/hqdefault.jpg",
@@ -179,7 +189,7 @@ description: "Defend and escape the Triangle Choke from Open Guard. Recognition 
     },
     {
       "@type": "VideoObject",
-      "position": 3,
+      "position": 4,
       "name": "Escaping triangles vs big opponents",
       "description": "Triangle Choke from Open Guard (Defender) film study: Escaping triangles vs big opponents.",
       "thumbnailUrl": "https://i.ytimg.com/vi/Z-CsRn4K0vg/hqdefault.jpg",
@@ -211,6 +221,14 @@ Defending the Triangle from Open Guard requires early recognition of the setup c
 
 <p class="section-subtitle">Watch Triangle Choke from Open Guard (Defender) in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=86HW-HEhWas)
+
+<p class="clip-credit"><strong>Triangle stack escape</strong> · 2:04 · <a href="https://www.youtube.com/watch?v=86HW-HEhWas" rel="noopener">Watch on YouTube</a></p>
+
+</div>
 
 <div class="film-clip">
 

@@ -49,7 +49,7 @@ description: "Master SLX to Ashi Garami in BJJ. Complete guide to transitioning 
       "name": "Single Leg X to Ashi Garami + straight ankle breakdown",
       "description": "SLX to Ashi Garami film study: Single Leg X to Ashi Garami + straight ankle breakdown.",
       "thumbnailUrl": "https://i.ytimg.com/vi/fdGGvKijGtw/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/fdGGvKijGtw",
+      "embedUrl": "https://www.youtube.com/embed/fdGGvKijGtw?start=92",
       "url": "https://www.youtube.com/watch?v=fdGGvKijGtw",
       "duration": "PT272S"
     }
@@ -105,9 +105,9 @@ Strategically, this transition serves as the gateway to the entire hierarchical 
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=fdGGvKijGtw)
+![](https://www.youtube.com/watch?v=fdGGvKijGtw&start=92)
 
-<p class="clip-credit"><strong>Single Leg X to Ashi Garami + straight ankle breakdown</strong> · 4:32 · <a href="https://www.youtube.com/watch?v=fdGGvKijGtw" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Single Leg X to Ashi Garami + straight ankle breakdown</strong> · 4:32 · <a href="https://www.youtube.com/watch?v=fdGGvKijGtw&t=92s" rel="noopener">Watch on YouTube from 1:32</a></p>
 
 </div>
 

@@ -160,6 +160,16 @@ description: "How to defend against Mount to Armbar in BJJ. Recognition cues, de
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "BJJ Beginners Tutorial - Armbar Defence",
+      "description": "Mount to Armbar (Defender) film study: BJJ Beginners Tutorial - Armbar Defence.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/ODecb0D7Ux4/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/ODecb0D7Ux4?start=6",
+      "url": "https://www.youtube.com/watch?v=ODecb0D7Ux4",
+      "duration": "PT401S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "Preventing the Armbar from mount - Jiu Jitsu",
       "description": "Mount to Armbar (Defender) film study: Preventing the Armbar from mount - Jiu Jitsu.",
       "thumbnailUrl": "https://i.ytimg.com/vi/DLvoR1NORh4/hqdefault.jpg",
@@ -192,6 +202,14 @@ The defender's strategy centers on three priorities in sequence: first, prevent 
 
 <p class="section-subtitle">Watch Mount to Armbar (Defender) in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=ODecb0D7Ux4&start=6)
+
+<p class="clip-credit"><strong>BJJ Beginners Tutorial - Armbar Defence</strong> · 6:41 · <a href="https://www.youtube.com/watch?v=ODecb0D7Ux4&t=6s" rel="noopener">Watch on YouTube from 0:06</a></p>
+
+</div>
 
 <div class="film-clip">
 

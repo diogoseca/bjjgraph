@@ -152,6 +152,16 @@ description: "Complete defensive guide against the North-South Choke from Side C
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "North South Choke Counter",
+      "description": "North-South Choke from Side Control (Defender) film study: North South Choke Counter.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/fLEjqZrQNzI/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/fLEjqZrQNzI?start=38",
+      "url": "https://www.youtube.com/watch?v=fLEjqZrQNzI",
+      "duration": "PT110S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "NORTH SOUTH CHOKE DEFENSE - Simple and Effective",
       "description": "North-South Choke from Side Control (Defender) film study: NORTH SOUTH CHOKE DEFENSE - Simple and Effective.",
       "thumbnailUrl": "https://i.ytimg.com/vi/CC8b5mR79OI/hqdefault.jpg",
@@ -183,6 +193,14 @@ Defending against the North-South Choke from Side Control requires early recogni
 
 <p class="section-subtitle">Watch North-South Choke from Side Control (Defender) in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=fLEjqZrQNzI&start=38)
+
+<p class="clip-credit"><strong>North South Choke Counter</strong> · 1:50 · <a href="https://www.youtube.com/watch?v=fLEjqZrQNzI&t=38s" rel="noopener">Watch on YouTube from 0:38</a></p>
+
+</div>
 
 <div class="film-clip">
 

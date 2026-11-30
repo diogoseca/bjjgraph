@@ -183,7 +183,7 @@ description: "How to execute 50-50 Entry in BJJ. Attacking perspective with setu
       "name": "ZGuard Inversion To 50/50 HeelHook - BJJ",
       "description": "50-50 Entry (Attacker) film study: ZGuard Inversion To 50/50 HeelHook - BJJ.",
       "thumbnailUrl": "https://i.ytimg.com/vi/PF4pdmp7Plk/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/PF4pdmp7Plk",
+      "embedUrl": "https://www.youtube.com/embed/PF4pdmp7Plk?start=45",
       "url": "https://www.youtube.com/watch?v=PF4pdmp7Plk",
       "duration": "PT137S"
     }
@@ -217,9 +217,9 @@ From a systematic perspective, the 50-50 Entry functions as a gateway to the ent
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=PF4pdmp7Plk)
+![](https://www.youtube.com/watch?v=PF4pdmp7Plk&start=45)
 
-<p class="clip-credit"><strong>ZGuard Inversion To 50/50 HeelHook - BJJ</strong> · 2:17 · <a href="https://www.youtube.com/watch?v=PF4pdmp7Plk" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>ZGuard Inversion To 50/50 HeelHook - BJJ</strong> · 2:17 · <a href="https://www.youtube.com/watch?v=PF4pdmp7Plk&t=45s" rel="noopener">Watch on YouTube from 0:45</a></p>
 
 </div>
 

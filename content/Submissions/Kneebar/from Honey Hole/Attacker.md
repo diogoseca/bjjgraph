@@ -189,7 +189,7 @@ description: "Learn to attack the kneebar from Honey Hole position. Step-by-step
       "name": "Knee bar from side saddle/honey hole position",
       "description": "Kneebar from Honey Hole (Attacker) film study: Knee bar from side saddle/honey hole position.",
       "thumbnailUrl": "https://i.ytimg.com/vi/tm98rJZCvdc/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/tm98rJZCvdc",
+      "embedUrl": "https://www.youtube.com/embed/tm98rJZCvdc?start=22",
       "url": "https://www.youtube.com/watch?v=tm98rJZCvdc",
       "duration": "PT252S"
     },
@@ -230,9 +230,9 @@ Attacking the kneebar from Honey Hole leverages the inside leg triangle control 
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=tm98rJZCvdc)
+![](https://www.youtube.com/watch?v=tm98rJZCvdc&start=22)
 
-<p class="clip-credit"><strong>Knee bar from side saddle/honey hole position</strong> · 4:12 · <a href="https://www.youtube.com/watch?v=tm98rJZCvdc" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Knee bar from side saddle/honey hole position</strong> · 4:12 · <a href="https://www.youtube.com/watch?v=tm98rJZCvdc&t=22s" rel="noopener">Watch on YouTube from 0:22</a></p>
 
 </div>
 

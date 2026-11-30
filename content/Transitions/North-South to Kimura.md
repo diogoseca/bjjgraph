@@ -46,6 +46,16 @@ description: "Master North-South to Kimura transition in BJJ. Step-by-step arm i
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "BJJ Beginners Tutorial - North South Kimura",
+      "description": "North-South to Kimura film study: BJJ Beginners Tutorial - North South Kimura.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/nPie9yUU4LM/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/nPie9yUU4LM?start=20",
+      "url": "https://www.youtube.com/watch?v=nPie9yUU4LM",
+      "duration": "PT472S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "How to do the Kimura from the North South Position in 116 Seconds",
       "description": "North-South to Kimura film study: How to do the Kimura from the North South Position in 116 Seconds.",
       "thumbnailUrl": "https://i.ytimg.com/vi/VGJ88g6aqxA/hqdefault.jpg",
@@ -102,6 +112,14 @@ Once the Kimura Trap is established from North-South, the position offers branch
 
 <p class="section-subtitle">Watch North-South to Kimura in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=nPie9yUU4LM&start=20)
+
+<p class="clip-credit"><strong>BJJ Beginners Tutorial - North South Kimura</strong> · 7:52 · <a href="https://www.youtube.com/watch?v=nPie9yUU4LM&t=20s" rel="noopener">Watch on YouTube from 0:20</a></p>
+
+</div>
 
 <div class="film-clip">
 
