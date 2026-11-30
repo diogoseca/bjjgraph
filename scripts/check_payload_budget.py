@@ -131,7 +131,10 @@ GATE = "scripts/check_payload_budget.py"  # how this gate names itself in the po
 # The Neural app's data root, and the subdirectories inside it that hold ON-DEMAND chunks
 # (fetched per deck / per node, never at boot). Everything else under NEURAL_DIR is eager.
 NEURAL_DIR = "static/neural"
-CHUNK_DIRS = ("flashcards", "content", "submission-details", "mdp")
+# `carry` (CARD1-S3, v1.304.0): the one-time carry's files (scripts/regenerate_neural_data.py `write_card_carry`), fetched
+# only by a record that may hold a key v1.182.2's rewrite orphaned, once, never at boot by a fresh visitor
+# (e2e/journeys/payload-first-hand.spec.ts bans it from the boot path by name).
+CHUNK_DIRS = ("flashcards", "content", "submission-details", "mdp", "carry")
 
 # Top-level payloads the app deliberately does NOT fetch at boot. Kept as an explicit, tiny list
 # because the alternative — silently scoring them as eager — makes this gate measure something
@@ -281,7 +284,14 @@ NEURAL_TARGET = {
     # v1.298.0 L2b S4 (a row lights its way: ngClozeWay and the tablet's tap, master-cloze.src.js; the line, map-light.src.js):
     # 560_127, +2_109 B on S3's 558_018 (dev 2a340a5ce); S4-R0: 560_344, +217 B (a place opened under the pointer waits for
     # its first move, master-cloze.src.js); S4-R1: 560_379, +35 B (a mouse move gives the hover back after a touch).
-    "deferred_raw_bytes": 560_379,
+    # v1.298.1 LEAK1 (every page-wide listener of an app or a reader goes with it): 560_576, +197 B (reader.js +219: its own
+    # AbortController, `on` and the cleared `downOn`; gameplan.js -22: the cloze's two adds through `_on`).
+    # v1.298.2 SETH1-SETH4 (Settings: the group headings, one row for what a place shows, Recall, the choice cards; the owner, 23-24
+    # Nov 2026): 564_386, +3_810 B, all settings-ui.js (25_034 -> 28_844: SETH4's cards and their radio-group helper, SETH1's
+    # heading rule, the row of three and the kept caveats' lines; the orchestrator's SETH-GO, under the owner's 600_000, U207 a).
+    # v1.301.0 MODS1 slice 3 (a saved modifier's row gets touch targets of 40 px, 44 on a phone; the owner's U212 a): 564_712,
+    # +326 B, all settings-ui.js (28_859 -> 29_185, dev v1.300.1 merged; the orchestrator's go on this figure).
+    "deferred_raw_bytes": 564_712,
 }
 
 # Metric names under budget["neural"] that MOVED to the policy file. A ceiling left behind for one

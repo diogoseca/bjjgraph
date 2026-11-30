@@ -437,8 +437,15 @@ def needs_enrichment(data: dict, category: str) -> bool:
 # TEMPLATE LOADING
 # =============================================================================
 
+# CARD1-S2-R1 (v1.303.0): a flashcard's `id` (its card key, scripts/_card_key.py) is never the model's to write, so the
+# schema text the model is SHOWN leaves it out (the schema the output is VALIDATED against keeps it: get_template_path).
+# `restore_questions` strips any id the model writes anyway; this only stops inviting one. tests/question_restore.py
+# counts every property removed, template by template, against the ids the template declares.
+_CARD_ID_SHOWN = re.compile(r'\n[ \t]*"id": \{\s*"type": "string",\s*"pattern": "\^\[0-9a-f\]\{8\}\$",\s*"description": "[^"]*"\s*\},')
+
+
 def get_template_content(category: str, template_type: str = None) -> str:
-    """Load the appropriate template file content."""
+    """Load the appropriate template file content, as the model is shown it (no card `id`: `_CARD_ID_SHOWN`)."""
     template_map = {
         "Positions": {
             "SINGLE": "templates/Positions/TEMPLATE-SINGLE.json",
@@ -470,7 +477,7 @@ def get_template_content(category: str, template_type: str = None) -> str:
 
     try:
         with open(template_path, 'r') as f:
-            return f.read()
+            return _CARD_ID_SHOWN.sub("", f.read())
     except:
         return "Template not available"
 
@@ -745,11 +752,12 @@ EXAMPLES:
 ✗ WRONG: {"name": "Positions/Ashi Garami/Honey Hole", "content_type": "Position"}
 """
 
+# ARCHETYPES, NEVER NAMED PEOPLE (CARD1-S1a; the owner's rule): the three perspectives were three real coaches until v1.301.4.
 EXPERT_GUIDELINES = """
 EXPERT GUIDELINES:
-1. John Danaher Perspective: Emphasize systematic technical precision, biomechanical analysis, and theoretical frameworks
-2. Gordon Ryan Perspective: Focus on high-percentage techniques, competition-proven methods, and winning strategies
-3. Eddie Bravo Perspective: Include innovative variations, 10th Planet methodology, and creative applications
+1. Systems-coach perspective: Emphasize systematic technical precision, biomechanical analysis, and theoretical frameworks
+2. Competition-coach perspective: Focus on high-percentage techniques, competition-proven methods, and winning strategies
+3. Innovator perspective: Include innovative variations, alternative no-gi systems, and creative applications
 
 CRITICAL DESCRIPTION RULES:
 - Write descriptions in your own expert voice
@@ -781,6 +789,12 @@ REQUIREMENTS:
 # DOMAIN-SPECIFIC PROMPTS
 # =============================================================================
 
+# FLASHCARDS ARE ADDED, NEVER REWORDED (CARD1-S1a, v1.301.4; the orchestrator's ruling on CARD1). A card's progress (its
+# grade and its review schedule, for every player) is keyed by a hash of its exact question text, so a reworded question
+# resets that card for everyone, and the old row is left behind for good (DUE1, CARD1: the v1.182.2 rewrite orphaned
+# 10,679 questions). Until the card key ships (CARD1 slice 2: a card keeps its key through a rewording), every flashcards
+# section below tells the bot to KEEP each existing question character for character and only ADD, with new questions at
+# a soft 70 characters (the schema's hard 100 stays). Pinned by tests/content_bot_prompts.test.mjs.
 # EVERY *_PROMPT below is a str.format TEMPLATE: `{name}` is a substitution and a
 # literal brace must be DOUBLED. A single `{` in prose does not fail at import — it
 # fails inside build_prompt, on every file of that category, with the unhelpful
@@ -818,7 +832,10 @@ POSITION_PROMPT = '''You are an expert Brazilian Jiu-Jitsu black belt instructor
 - `attempt_probability` is `{{"gi": N, "nogi": N}}`. A null cell means this move DOES NOT EXIST in that ruleset, which is NOT the same as 0 (exists, ~never attempted): keep every null exactly where it is, never fill one in, and never null one that carries a number.
 - Do NOT invent transitions that lack a content file; only adjust probabilities across the existing set.
 
-### 3. Add/Improve flashcards (8-12 Q&A pairs)
+### 3. Add flashcards (8-12 Q&A pairs in all)
+- KEEP every existing flashcard's `question` EXACTLY as it is written, character for character: never reword, shorten, merge, split or delete an existing question. A changed question resets every player's progress on that card. You may correct an existing card's `answer`.
+- ADD new flashcards only to bring the deck to 8-12 in all.
+- Each NEW question: one clear question, 70 characters or fewer where the meaning holds, never over the schema's 100.
 **Focus: RETENTION (maintaining this stable position)**
 
 **Mix of question types (50/50):**
@@ -924,7 +941,10 @@ Transitions model THREE types of technique attempts. Classify this transition co
 - `outcomes[].to` MUST reference existing Position names (from the valid references list) or "game-over"
 - Only Type A transitions may have "game-over" in outcomes
 
-### 3. Add/Improve flashcards (8-12 Q&A pairs)
+### 3. Add flashcards (8-12 Q&A pairs in all)
+- KEEP every existing flashcard's `question` EXACTLY as it is written, character for character: never reword, shorten, merge, split or delete an existing question. A changed question resets every player's progress on that card. You may correct an existing card's `answer`.
+- ADD new flashcards only to bring the deck to 8-12 in all.
+- Each NEW question: one clear question, 70 characters or fewer where the meaning holds, never over the schema's 100.
 **Focus: EXECUTION (performing the motion)**
 
 **Mix of question types (50/50):**
@@ -1003,7 +1023,10 @@ Submissions MUST have:
 
 Probabilities MUST sum to 100%.
 
-### 3. Add/Improve flashcards (8-12 Q&A pairs)
+### 3. Add flashcards (8-12 Q&A pairs in all)
+- KEEP every existing flashcard's `question` EXACTLY as it is written, character for character: never reword, shorten, merge, split or delete an existing question. A changed question resets every player's progress on that card. You may correct an existing card's `answer`.
+- ADD new flashcards only to bring the deck to 8-12 in all.
+- Each NEW question: one clear question, 70 characters or fewer where the meaning holds, never over the schema's 100.
 **Focus: FINISHING (mechanics that cause the tap)**
 
 **Mix of question types (50/50):**
@@ -1103,6 +1126,8 @@ PRINCIPLES_PROMPT = '''You are an expert Brazilian Jiu-Jitsu black belt instruct
 
 ### 5. Author flashcards (6-12 Q&A pairs — REQUIRED for the training deck)
 - Add a `flashcards` array of 6-12 {{question, answer}} pairs covering recognition, application, key mechanics, and common errors of this principle.
+- KEEP every existing flashcard's `question` EXACTLY as it is written, character for character: never reword, shorten, merge, split or delete an existing question. A changed question resets every player's progress on that card. You may correct an existing card's `answer`.
+- ADD new flashcards only to bring the deck to 6-12 in all. Each NEW question: one clear question, 70 characters or fewer where the meaning holds, never over the schema's 100.
 - Each `answer` must be 50+ characters and self-contained; each `question` ends with "?".
 
 ## Valid References by Category (ONLY use names from these lists):
@@ -1681,6 +1706,144 @@ def restore_attempt_probabilities(original: dict, fixed: dict) -> int:
     return restored
 
 
+def _flashcard_arrays(o, path=()):
+    """Every flashcards array in a record, by its path: (path, list) for each key starting with "flashcards" whose value is
+    a list, at any depth (the root, a role, a tier)."""
+    out = []
+    if isinstance(o, dict):
+        for k, v in o.items():
+            if k.startswith("flashcards") and isinstance(v, list):
+                out.append((path + (k,), v))
+            else:
+                out.extend(_flashcard_arrays(v, path + (k,)))
+    elif isinstance(o, list):
+        for i, v in enumerate(o):
+            out.extend(_flashcard_arrays(v, path + (i,)))
+    return out
+
+
+def _at(o, path):
+    for k in path:
+        if isinstance(o, dict) and k in o:
+            o = o[k]
+        elif isinstance(o, list) and isinstance(k, int) and 0 <= k < len(o):
+            o = o[k]
+        else:
+            return None
+    return o
+
+
+# CARD1-S2 (v1.303.0): may the bot's rewording of an existing question stand, keyed by the card's id? NO until the
+# orchestrator says so, with the prompt's "add, never reword" in the same change (tests/content_bot_prompts.test.mjs).
+BOT_KEEPS_REWORDS = False
+
+
+def _carry_id(card: dict, oc: dict | None, key: str | None = None) -> None:
+    """A card's `id` is never the model's to write (CARD1-S2): an existing card keeps its original's id (put back if the
+    model dropped or changed it; removed if the original had none), a NEW card carries none (its key is its question's
+    hash), and a reworded card that is kept writes `key`, the key of the text it replaced."""
+    if key is not None:
+        card["id"] = key
+    elif oc is not None and "id" in oc:
+        card["id"] = oc["id"]
+    else:
+        card.pop("id", None)
+
+
+def restore_questions(original: dict, fixed: dict, keep_rewords: bool | None = None) -> int:
+    """Curation-safety (CARD1, v1.301.5; the orchestrator's ruling): an EXISTING flashcard's question is never changed by the
+    bot. A card's progress, for every player, is keyed by its KEY (its `id`, else a hash of its question: scripts/
+    _card_key.py), so a question reworded without its id resets that card for everyone. The prompt says so; this is what
+    holds when the model does not listen. Pure: it edits `fixed` in place and returns how many existing questions it put
+    back (or, kept, how many it gave their id).
+    IDS (CARD1-S2, v1.303.0): every existing card leaves with its original's `id` (or none), and a new card with none
+    (`_carry_id`). With `keep_rewords` (default `BOT_KEEPS_REWORDS`, off), a card reworded with its answer kept (step 2)
+    keeps the model's question and writes `id: <the key of the text it replaced>`, so its players keep its progress; the
+    weaker pairings (3, 4) are restored either way.
+
+    Each flashcards array is paired with the ORIGINAL's array at the same path (a question shared by two arrays is restored
+    in each on its own). In that array, an original card is matched to the model's, in this order:
+      1. the same question text: kept as the model left it (its answer may have been corrected, which is allowed);
+      2. the same answer, a different question: the model reworded it: the original question is put back, and counted;
+      3. the same position (index), neither text kept: reworded with its answer: the original question AND answer are put
+         back (so the card still answers its question), and counted;
+      4. no card left to match: the model deleted it: the original card is put back whole, and counted.
+    Existing cards keep their ORIGINAL order (a deck's positions stay stable); the model's NEW cards (matched to no original)
+    follow, in the model's order. A whole array the model dropped comes back whole. Items that are not cards pass through.
+    LAST, every card the original does not account for, in EVERY flashcards array of `fixed` (one the original lacks, one
+    it held empty, at any depth), leaves with no id: the walk above sees only the original's non-empty arrays, so an id
+    the model wrote in a new or empty array used to survive it, and the bot's PRs run no ci-validate (the PR #469 read,
+    F1). An invented id is never removable after it ships, and two decks given the same one would share progress."""
+    if not isinstance(fixed, dict):
+        return 0
+    if not isinstance(original, dict):
+        original = {}
+    from _card_key import card_key
+    keep = BOT_KEEPS_REWORDS if keep_rewords is None else keep_rewords
+    restored = 0
+    carried = set()                                         # id() of every card that leaves as an original's
+    for path, orig in _flashcard_arrays(original):
+        ocards = [c for c in orig if isinstance(c, dict) and isinstance(c.get("question"), str)]
+        if not ocards:
+            continue
+        parent = _at(fixed, path[:-1])
+        if not isinstance(parent, (dict, list)):
+            continue
+        got = _at(fixed, path)
+        if not isinstance(got, list):
+            if isinstance(parent, dict):
+                parent[path[-1]] = copy.deepcopy(orig)
+                carried.update(id(c) for c in parent[path[-1]])
+                restored += len(ocards)
+            continue
+        cards = [c for c in got if isinstance(c, dict) and isinstance(c.get("question"), str)]
+        others = [c for c in got if not (isinstance(c, dict) and isinstance(c.get("question"), str))]
+        used = [False] * len(cards)
+        match = [None] * len(ocards)
+        for i, oc in enumerate(ocards):                     # 1. the same question
+            for j, c in enumerate(cards):
+                if not used[j] and c["question"] == oc["question"]:
+                    _carry_id(c, oc); match[i] = j; used[j] = True; break
+        for i, oc in enumerate(ocards):                     # 2. the same answer: reworded
+            if match[i] is not None or not oc.get("answer"):
+                continue
+            for j, c in enumerate(cards):
+                if not used[j] and c.get("answer") == oc["answer"]:
+                    if keep:
+                        _carry_id(c, oc, card_key(oc))      # the reword stands, under the card's key
+                    else:
+                        c["question"] = oc["question"]; _carry_id(c, oc)
+                    match[i] = j; used[j] = True; restored += 1; break
+        for i, oc in enumerate(ocards):                     # 3. the same position: reworded with its answer
+            if match[i] is not None:
+                continue
+            j = orig.index(oc) if oc in orig else i
+            j = next((k for k, c in enumerate(cards) if c is got[j]), None) if j < len(got) else None
+            if j is not None and not used[j]:
+                cards[j]["question"] = oc["question"]
+                if "answer" in oc:
+                    cards[j]["answer"] = oc["answer"]
+                _carry_id(cards[j], oc)
+                match[i] = j; used[j] = True; restored += 1
+        out = []
+        for i, oc in enumerate(ocards):                     # 4. deleted: put back whole
+            if match[i] is None:
+                out.append(copy.deepcopy(oc)); restored += 1
+            else:
+                out.append(cards[match[i]])
+            carried.add(id(out[-1]))
+        for j, c in enumerate(cards):                       # the model's NEW cards: no id of the model's making
+            if not used[j]:
+                _carry_id(c, None); out.append(c)
+        out.extend(others)
+        got[:] = out
+    for _path, arr in _flashcard_arrays(fixed):             # every card no original accounts for: no id, in ANY array
+        for c in arr:
+            if isinstance(c, dict) and isinstance(c.get("question"), str) and id(c) not in carried:
+                _carry_id(c, None)
+    return restored
+
+
 def restore_mc(original: dict, fixed: dict) -> int:
     """Curation-safety: one-line `answer_line` + graded `distractors` are curated MC data
     excluded from the AI response contract. Re-merge the ORIGINAL by flashcard question text
@@ -2021,6 +2184,10 @@ def process_file(file_path: Path, refs: Dict[str, List[str]], dry_run: bool = Fa
         # AI response contract (all categories). Restore root + role-nested arrays verbatim.
         if isinstance(original_data, dict):
             n_clips = restore_clips(original_data, fixed_content)
+            # CARD1: an existing question back verbatim BEFORE the MC re-merge, which finds a card's MC by its question text
+            n_q = restore_questions(original_data, fixed_content)
+            if n_q:
+                tprint(f"{tag}Restored {n_q} existing flashcard question(s) the model changed")
             restore_mc(original_data, fixed_content)  # curated one-line MC re-merge
             if n_clips:
                 tprint(f"{tag}Restored {n_clips} curated clips array(s)")

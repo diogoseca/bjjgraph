@@ -131,8 +131,8 @@ the screen or is inert behind the pane or video viewer (`_recallLive`). An open 
 shortcuts; exposed landing controls still accept pointers. Grading releases the key. Space goes to a study surface and a
 focused mini-row first.
 
-**Answer mode, one switch for every card** (v1.282.0): Auto (nothing stored, never written), Front Back cards
-(`classic`), Multiple choice (`mc`); `_cardAsksMc` decides everywhere but checkpoints and the defence drill.
+**Answer mode, one switch for every card** (v1.282.0): Auto (nothing stored, never written), Multiple choice
+(`mc`), Recall (`classic`); `_cardAsksMc` decides everywhere but checkpoints and the defence drill.
 Auto: multiple choice until the question reaches stage 2 in any deck, then front and back for good (the grade's floor). `recallInPlay`, `recallCarry`, `quizOnPages`, `focus`: kept, read by nothing. `renderChallengeCue` only removes a stale cue card. **Win chance explains itself** in the score tooltip (§4).
 
 **Technique navigation** keeps the chosen node's camera (`camFocus`), URL (`_syncUrl`),
@@ -655,19 +655,18 @@ Horizontally it parks the node at ~44% of the width on desktop, because a name r
 on the drawn silhouette.
 
 **The opening and every staged restart are directed** (v1.237.0, owner U50 d, "S2 · Z2"; `_openingPose`,
-`NG_CAM_OPEN_*`). One log-width zoom runs from the first frame to the landing (pick + 6.0 s) and touches down
-at rest. The state is named at the pick, and the named node holds on the glass until the reader section
-mounts (pick + 2.0 s, unchanged). It then rises into the band on `cubic-bezier(.4,0,.2,1)` over 2 s, the board
-fading in and riding up a fixed distance below it, the heading gliding with them; with the Book put away the
-rows are the board. The board's state is on the app wrap (`data-ng-open`, `NG_CAM_OPEN_CSS`) and its two values,
-registered not to inherit, are stamped on the parts that read them, so the reader adopting a row restyles it at
-once and no frame restyles the article; below 10% opacity the rows are hidden, not merely transparent, so they
-take no tap, and the Win chance is asked again the frame they show. A restart first breathes out to the overview while the old board fades, its
-article held in place. Reduced motion snaps twice (the overview, then the landing once the reader has adopted
-the rows); a pan, pinch or drag hands the camera over at once, and it stays the player's until their next
-move, navigation or roll. A pause or a camera lease ends the arrival without taking the camera, and the
-heading still goes down. Pinned by
-`e2e/journeys/opening-camera.spec.ts` and `tests/camera_opening.test.mjs`.
+`NG_CAM_OPEN_*`; clock x0.4 at OPEN1). One log-width zoom runs from the first frame to the landing (pick at 1.3
+s, landing pick + 2.4 s) and touches down at rest. The named node holds until the reader section mounts (pick +
+0.8 s), then rises into the band on `cubic-bezier(.4,0,.2,1)` over 0.8 s, the board riding a fixed distance
+below it. **The name is one text** (`_arriveName`): the map's label, drawn from the pick where the heading's
+name stands (centred, its size) and carried on the rise to its place by the orbs; the kicker fades with the
+rise. The board's state is on the app wrap (`data-ng-open`, `NG_CAM_OPEN_CSS`), its two values stamped (not
+inherited) on the parts that read them, so adoption restyles a row at once; below 10% opacity the rows are
+hidden, so take no tap, and the Win chance is asked again the frame they show. A restart first breathes out
+while the old board fades, its article held; the board waits for a long breath out. Reduced motion snaps twice,
+the name never travelling; a pan, pinch or drag hands the camera over at once, and it stays the player's until
+their next move, navigation or roll. A pause or a lease ends the arrival without taking the camera; every exit
+leaves the label at rest. Pinned by `e2e/journeys/opening-camera.spec.ts` and `tests/camera_opening.test.mjs`.
 
 A focus flight takes a **lease** (`holdCamera`, ~7s). While it is live every automatic retarget
 yields; a real pan, pinch or wheel releases it, as do the user's own "go somewhere else" paths. The
@@ -844,8 +843,8 @@ tuning knob: attempt probabilities sum to 100 on **272 of 272** role-nodes, so `
 Positions share one third of score mass, like attacking and defending technique knowledge.
 
 **Nothing about the score decays.** `deckMastery` moves only on answers — the score cannot drop
-because time passed (a failed card can lower it; it can never lower a belt, below). Retention-vs-pressure is the schedule's (`ngKnowledgeScheduleRow`: his ladder, 1 day to 8 years and
-doubling; a late right answer earns a step, a miss 1 day): *what you are shown*, never what a deck is *worth*. A card
+because time passed (a failed card can lower it; it can never lower a belt, below). Retention-vs-pressure is the schedule's (`ngKnowledgeScheduleRow`: his ladder, 1 day to 8 years,
+then a fitted curve; a late right answer earns more than a step, a miss 1 day): *what you are shown*, never what a deck is *worth*. A card
 climbs its step at a steady pace: each day you waited before answering right earns the same share of the step, whenever
 you answer (his formula, at the ratio of the step the card is in). So an early right answer never leaves a card due sooner
 than without it. A card can end ahead of answering on time only by whole days, never in exact days: at most 3 in the

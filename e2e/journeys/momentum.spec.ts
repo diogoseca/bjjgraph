@@ -229,26 +229,32 @@ test("ignoring an asked question breaks it; a landing that asks nothing carries 
   // coincidence. Ranked by EDGE the first transition is `Consolidate Mount`, whose `o.res` is
   // Half Guard Top while `rig("outcome",[0.01])` lands it in High Mount Top: the wrong deck got
   // pre-proven, the landing asked a question, and the streak broke for "neglect" it never had.
-  const destKey = await page.evaluate(async () => {
+  // NO await INSIDE page.evaluate (OPENFIX1): this was one async evaluate that awaited `hydrateDeck` and then wrote stages,
+  // and under CI load Chromium collects such a promise ("Promise was collected"), which Playwright reports as "Execution
+  // context was destroyed, most likely because of a navigation" with nothing navigating (red at 1 of 4 shard-3 runs of PR
+  // #474; the class and this fix: the memory note project_playwright_promise_collected). The destination is chosen here,
+  // synchronously, by the deck's card count (`_deckCardCount`: the manifest's `n` until the cards arrive, what the old loop learned by fetching); its cards are asked for without
+  // awaiting in the page, polled resident, and proved in one synchronous evaluate.
+  const dest = await page.evaluate(() => {
     const a = (window as any).__neural
     for (const o of a._optList || []) {
       if (o.node.ty !== "transitions") continue
       const outs = (o.node.cal && o.node.cal.outcomes) || []
       const r = outs.length && a.resolveOutcomeTo(outs[0].to) // rig takes the FIRST bucket
       if (!r || r.idx < 0) continue
-      const key = a.deckKeyFor(a.nodes[r.idx]).key
-      // the destination's cards may not have arrived yet (on-demand residency, v1.80.4) —
-      // ask for them, since proving them all is the whole point of this step
-      await a.hydrateDeck(key)
-      const cards = a._cardsOf(a.flashcards.decks[key])
-      if (cards && cards.length) {
-        for (const c of cards) a._bumpStage(key, c.q, 4)
-        return o.node.t
-      }
+      const key = a.deckKeyFor(a.nodes[r.idx]).key, d = a.flashcards.decks[key]
+      if (d && a._deckCardCount(d) > 0) return { t: o.node.t as string, key: key as string }
     }
-    return ""
+    return null
   })
-  expect(destKey, "a destination whose deck we can pre-prove").toBeTruthy()
+  expect(dest, "a destination whose deck we can pre-prove").toBeTruthy()
+  // the destination's cards may not have arrived yet (on-demand residency, v1.80.4) — ask for them, since proving them all is
+  // the whole point of this step
+  await page.evaluate((key) => { void (window as any).__neural.hydrateDeck(key) }, dest!.key)
+  await expect.poll(() => page.evaluate((key) => { const a = (window as any).__neural; return (a._cardsOf(a.flashcards.decks[key]) || []).length }, dest!.key),
+    { message: "premise: the destination's cards are resident", timeout: 30000 }).toBeGreaterThan(0)
+  await page.evaluate((key) => { const a = (window as any).__neural; for (const c of a._cardsOf(a.flashcards.decks[key])) a._bumpStage(key, c.q, 4) }, dest!.key)
+  const destKey = dest!.t
   await j.rig("resolve", [0.01])
   await j.rig("outcome", [0.01])
   await j.pick(destKey)
@@ -264,19 +270,23 @@ test("ignoring an asked question breaks it; a landing that asks nothing carries 
   // target (o.res is the legacy estimate — probing it boomerangs), and the question must build
   // from AUTHORED mc tiers (pool-built distractors depend on random sibling draws).
   for (let hop = 0; hop < 4; hop++) {
-    // the candidates' decks must be resident before questionFor() can judge them (v1.80.4)
-    await page.evaluate(async () => {
+    // the candidates' decks must be resident before questionFor() can judge them (v1.80.4); asked for without awaiting in the
+    // page and polled (no await inside page.evaluate: see the destination above)
+    const keys = await page.evaluate(() => {
       const a = (window as any).__neural
-      const keys = []
+      const keys: string[] = []
       for (const o of a._optList || []) {
         if (!o.node || o.node.ty !== "transitions") continue
         const outs = (o.node.cal && o.node.cal.outcomes) || []
-        const win = outs.find((x) => x.result === "success") || outs[0]
+        const win = outs.find((x: any) => x.result === "success") || outs[0]
         const r = win && a.resolveOutcomeTo(win.to)
         if (r && r.idx >= 0) keys.push(a.deckKeyFor(a.nodes[r.idx]).key)
       }
-      await a.hydrateDecks(keys)
+      void a.hydrateDecks(keys)
+      return keys
     })
+    await expect.poll(() => page.evaluate((keys) => { const a = (window as any).__neural; return keys.every((k) => { const d = a.flashcards.decks[k]; return !d || !(a._deckCardCount(d) > 0) || (a._cardsOf(d) || []).length > 0 }) }, keys),
+      { message: "premise: the candidates' decks are resident", timeout: 30000 }).toBe(true)
     const target = await page.evaluate(() => {
       const a = (window as any).__neural
       const destOf = (node: any) => {

@@ -104,20 +104,27 @@ const seen = (page: Page) => page.evaluate(() => {
 /** frames, for whichever app is mounted now (Back and Forward mount a new one; it is skipped while it boots) */
 const frames = (page: Page, ms: number) => page.evaluate((ms) => { const a = (window as W).__neural; if (a && a.nodes && a.cam && !a.__ngDestroyed) a.advance(ms) }, ms)
 /** a node drawn on the map that a press picks (any but the one stood on and its other half), with the page it names */
-const someNode = (page: Page) => page.evaluate(() => {
+const someNode = (page: Page, touch = false) => page.evaluate((touch) => {
   const a = (window as W).__neural, rect = a.canvas.getBoundingClientRect(), s = a.W / a.cam.vw, was = a._hover, ly = a._LY || ((q: W) => q.y)
   const here = a.nodes[a.currentPos]
+  // A TOUCH IS AN AREA, NOT A PIXEL (OPENFIX2). Traced under a 4x CPU, 3 of 3: the second node drawn at (368,525), the map at that
+  // pixel, 3 px under the question card's bottom edge and 1 px inside its right one; every touch, pointer and click event of the
+  // tap went to the card's ✕ (Chromium's touch adjustment gives a near miss to the control), and nothing on the page had moved.
+  // A touch press is therefore taken only where `bare` takes one: its 14 px ring all map. Which node lies there depends on the
+  // camera's framing at that moment, which is why it came and went (PR #474 x2, PR #475, DRAW2's CI once before OPEN1).
+  const ring = touch ? [[0, 0], [14, 0], [-14, 0], [0, 14], [0, -14], [10, 10], [-10, 10], [10, -10], [-10, -10]] : [[0, 0]]
   try {
     for (const kind of ["positions", "transitions", "submissions"]) for (const n of a.nodes) {
       if (n.ty !== kind || (here && (n.idx === here.idx || n.idx === here.pi))) continue
       const x = rect.left + a.W / 2 + (n.x - a.cam.cx) * s, y = rect.top + a.H / 2 + (ly(n) - a.cam.cy) * s
-      if (x < 20 || y < 46 || x > innerWidth - 20 || y > innerHeight - 20 || document.elementFromPoint(x, y) !== a.canvas) continue
+      if (x < 20 || y < 46 || x > innerWidth - 20 || y > innerHeight - 20 || !ring.every(([dx, dy]) => document.elementFromPoint(x + dx, y + dy) === a.canvas)) continue
       a._hover = null; a._updateHover({ type: "pointerup", clientX: x, clientY: y })
-      if (a._hover?.idx === n.idx) return { x, y, idx: n.idx as number, id: n.id as string }
+      // `pending`: the reader had a layout frame still to run when this point was measured (CLAUDE.md 6.3); `whole` settles it
+      if (a._hover?.idx === n.idx) return { x, y, idx: n.idx as number, id: n.id as string, pending: !!a._reader?.layoutFrame }
     }
     return null
   } finally { a._hover = was }
-})
+}, touch)
 /** Back and Forward mount a NEW app (Quartz morphs the page; the loader remounts). The app that is up is marked before the
  *  step, and the step is over when an app without the mark has booted. */
 const markApp = (page: Page) => page.evaluate(() => { (window as W).__neural.__bgcloseOld = true })
@@ -212,7 +219,18 @@ for (const size of SIZES) {
     }
     /** the page back whole after a history step or a press (the reader and its parts settle over a few frames) */
     const whole = async (page: Page, why: string) => {
-      await expect.poll(async () => { await frames(page, 300); const s = await seen(page); return !!s && s.sections > 3 && s.question && s.hand > 0 && !s.roam }, { message: why, timeout: 30000 }).toBe(true)
+      try {
+        await expect.poll(async () => { await frames(page, 300); const s = await seen(page); return !!s && s.sections > 3 && s.question && s.hand > 0 && !s.roam }, { message: why, timeout: 30000 }).toBe(true)
+      } catch (e) {
+        // SAY WHAT HAPPENED (OPENFIX1): CI's two reds here left only "false"; the page, its seen parts and the last beats name it
+        const at = await page.evaluate(() => { const a = (window as W).__neural; return { path: location.pathname, beats: (a?.beats || []).slice(-10).map((b: W) => b.beat + (b.layer ? ":" + b.layer : "") + (b.src ? ":" + b.src : "") + (b.reason ? ":" + b.reason : "")) } }).catch(() => null)
+        throw new Error(`${why}: ${JSON.stringify({ seen: await seen(page).catch(() => null), ...at })}\n${(e as Error).message}`)
+      }
+      // ...and laid out: the next press is MEASURED on this page (`someNode`, `bare`), and a press measured before the reader's
+      // pending layout frame lands where that frame then puts a control (CLAUDE.md 6.3). NOT what turned this journey red on CI
+      // (OPENFIX1 read it so; traced in OPENFIX2, nothing moved): a touch 2-3 px from the question card's ✕ went to the ✕. That is
+      // `someNode`'s, which now keeps a touch 14 px clear of everything but the map
+      await journey(page).readerLayoutSettled()
       return seen(page)
     }
     /** the map alone, on a remounted app whose opening is over (so "no roll" is said after the root's own boot would have dealt one) */
@@ -259,7 +277,7 @@ for (const size of SIZES) {
       expect([fwd.title, fwd.entries, fwd.mark], "Forward closes it again: the root's title, no new entry").toEqual([SITE_TITLE, shut.entries, true])
 
       // A PRESS ON A NODE opens its page, as from free roam always
-      const node = await someNode(page)
+      const node = await someNode(page, size.touch)
       expect(node, "premise: a node is drawn on the map and pressable there").not.toBeNull()
       await press(page, node!)
       const opened = await whole(page, "a press on a node opens its page")
@@ -437,7 +455,7 @@ for (const size of SIZES) {
       const back = await seen(page)
       expect([back.address, back.mark, partsOf(back)], "Master the game's Back leaves the closed entry marked, the map alone").toEqual(["/", true, NOTHING])
       if (back.drawer) { await pressOn(page, ".ng-explorer-close", "shut the drawer"); await frames(page, 800) }
-      const node = await someNode(page)
+      const node = await someNode(page, size.touch)
       expect(node, "premise: a node is drawn on the map and pressable there").not.toBeNull()
       await press(page, node!)
       const opened = await whole(page, "a press on a node opens its page")
@@ -486,7 +504,7 @@ for (const size of SIZES) {
       await press(page, at!)
       await frames(page, 800)
       expect(await shelfNow(page), "premise: the close filed nothing (nothing was played)").toEqual([])
-      let node = await someNode(page)
+      let node = await someNode(page, size.touch)
       expect(node, "premise: a node is drawn on the closed map and pressable there").not.toBeNull()
       await press(page, node!)
       await whole(page, "premise: the node's page opens")
@@ -501,14 +519,15 @@ for (const size of SIZES) {
       await page.waitForTimeout(700)
       let by = await storedBy(page, before)
       expect([by.days.length, by.days[0]?.[1] - by.days[0]?.[0], by.other], "and it stored what a filing stores: the day's count up by one, nothing else").toEqual([1, 1, []])
-      node = await someNode(page)
+      node = await someNode(page, size.touch)
       expect(node, "premise: a node is drawn on the closed map").not.toBeNull()
       await press(page, node!)
       await whole(page, "premise: a node again: its page opens")
       expect(await shelfNow(page), "a node again: Last rolls still holds that roll, and nothing more").toEqual(held)
       const n2 = await page.evaluate(() => location.pathname)
-      node = await someNode(page)
+      node = await someNode(page, size.touch)
       expect(node, "premise: another node is drawn and pressable").not.toBeNull()
+      console.log(`[map-press] the second node: ${node!.id} at ${Math.round(node!.x)},${Math.round(node!.y)}, the reader's layout pending: ${node!.pending}`)
       await press(page, node!)
       await whole(page, "premise: the second node's page opens")
       const d = await twoMoves(page, j)
@@ -555,7 +574,7 @@ for (const size of SIZES) {
         expect([wheeled.sections > 3, wheeled.question, wheeled.hand, wheeled.address, wheeled.roam], "a wheel zooms the map and closes nothing").toEqual([true, true, was.hand, PAGE, false])
       }
       // A PRESS ON A NODE: another place, drawn on the map and pressable there. Its page opens; nothing is "closed".
-      const other = await someNode(page)
+      const other = await someNode(page, size.touch)
       expect(other, "premise: another node is drawn on the map and pressable").not.toBeNull()
       await press(page, other!)
       const opened = await whole(page, "a press on a node opens that node's page")
@@ -631,7 +650,7 @@ for (const size of SIZES) {
       await frames(page, 600)
       await pressOn(page, ".ngAcctChip", "the account's badge")
       await expect.poll(async () => (await seen(page)).menu, { message: "premise: the account's menu is open" }).toBe(true)
-      let node = await someNode(page)
+      let node = await someNode(page, size.touch)
       expect(node, "premise: a node is drawn beside the drawer and pressable").not.toBeNull()
       await press(page, node!)
       await frames(page, 800)
@@ -643,7 +662,7 @@ for (const size of SIZES) {
       await pressOn(page, "[data-seat-star]", "the seat's star")
       await frames(page, 600)
       await expect(page.locator("[data-list-picker]"), "premise: the list menu is open").toHaveCount(1)
-      node = await someNode(page)
+      node = await someNode(page, size.touch)
       expect(node, "premise: another node is drawn and pressable").not.toBeNull()
       await press(page, node!)
       await frames(page, 800)
@@ -663,7 +682,7 @@ for (const size of SIZES) {
       await pressOn(page, `[data-replay-roll="${ts}"]`, "the filed roll's replay control")
       await j.advance(1500)
       expect((await seen(page)).film, "premise: a film is running").toBe(true)
-      node = await someNode(page)
+      node = await someNode(page, size.touch)
       expect(node, "premise: a node is drawn beside the drawer and pressable").not.toBeNull()
       await press(page, node!)
       await frames(page, 800)
@@ -747,7 +766,7 @@ test.describe("a touch the system cancels, 390x631 by touch", () => {
     expect([after.sections > 3, after.question, after.videos, after.hand, after.address, after.entries, after.roam], "a cancelled touch on the bare map closes nothing: the page whole, its address, no entry")
       .toEqual([true, true, true, was.hand, PAGE, was.entries, false])
     expect((await beatsFrom(page, from)).filter((b) => ["land_q_declined", "land_dismissed", "roam_entered"].includes(b)), "and declines nothing").toEqual([])
-    const node = await someNode(page)
+    const node = await someNode(page, true)
     expect(node, "premise: a node is drawn on the map and pressable there").not.toBeNull()
     await cancelAt(node!)
     const onNode = await seen(page)

@@ -195,6 +195,13 @@ export class Journey {
       noPairs?: boolean;
     } = {},
   ) {
+    // A SLOWER CPU, ON REQUEST (OPENFIX2): NG_CPU_THROTTLE=4 slows this page's CPU 4x through CDP, the stress the v1.306.1
+    // stability proofs ran under (5 repeats each, zero reds). Off unless set; Chromium only; once per page.
+    if (process.env.NG_CPU_THROTTLE && !(this.page as any).__ngThrottle) {
+      (this.page as any).__ngThrottle = true;
+      const cdp = await this.page.context().newCDPSession(this.page);
+      await cdp.send("Emulation.setCPUThrottlingRate", { rate: Number(process.env.NG_CPU_THROTTLE) });
+    }
     if (!(this.page as any).__ngInit) {
       (this.page as any).__ngInit = true;
       await this.page.addInitScript(() => {
@@ -417,7 +424,18 @@ export class Journey {
     } catch {
       await this.page.goto(path, { waitUntil: "commit" }); // one retry: teardown races are transient
     }
-    const seedError = await this.page.evaluate(() => window.__ngSeedError || null);
+    // AN ALIAS PAGE REDIRECTS ITSELF (the reader of PR #460, its O2): Quartz's lowercase `/game-over` is a stub whose
+    // <meta http-equiv=refresh> navigates on to `/Game-Over` right after commit, so this first read could land in the
+    // document being left ("Execution context was destroyed": 1 of 6 boots on dev, 2 of 6 on #460). Read it again in the
+    // document the redirect lands on (pinned by rails-infra.spec.ts, "boot onto an alias page…").
+    let seedError: unknown = null;
+    for (let attempt = 0; ; attempt++) {
+      try { seedError = await this.page.evaluate(() => window.__ngSeedError || null); break; }
+      catch (e) {
+        if (attempt >= 4 || !/Execution context was destroyed|navigation/i.test(String(e))) throw e;
+        await this.page.waitForLoadState("domcontentloaded").catch(() => {});
+      }
+    }
     expect(seedError, "ngseed fixture must contain valid JSON; seed raw owned corruption explicitly").toBeNull();
     if (opts.unready) {
       // the app instance and its constructor-time rails exist; the graph does not. Nothing below
@@ -1099,19 +1117,27 @@ export class Journey {
     await expect(this.page.locator("[data-practice-page] .ng-corridor"), "the corridor is drawn in Master the game").toHaveCount(1, { timeout: 30_000 })
     // L1 (v1.290.0): the shelf sits folded under Master the game's "Belt lessons" row, the list's last; its row unfolds it,
     // pressed here by mouse the way a player does (a corridor door, `openCorridor`, opens it unfolded: nothing is pressed)
-    const folded = this.page.locator('[data-master-belts][aria-expanded="false"]')
-    if (await folded.count()) {
-      await folded.scrollIntoViewIfNeeded()
-      await this.clickByMouse('[data-master-belts][aria-expanded="false"]', "Belt lessons")
-      await expect(this.page.locator('[data-master-belts][aria-expanded="true"]')).toHaveCount(1)
-    }
-    const earlier = this.page.locator('[data-earlier-belts][aria-expanded="false"]')
-    if (opts.allBelts !== false && await earlier.count()) {
-      await earlier.scrollIntoViewIfNeeded()
-      await this.clickByMouse('[data-earlier-belts][aria-expanded="false"]', "Show earlier belts")
-      await expect(this.page.locator('[data-earlier-belts][aria-expanded="true"]')).toHaveCount(1)
-    }
+    // A ROW A REDRAW CAN REPLACE (LEAK1-R3): the press that opened Master the game draws its list, and the press's own
+    // deferred step (`_afterPress` → `_practiceAppend` → `renderSession`) draws it again 70 to 360 ms later, a new Belt lessons
+    // row in the old one's place. A count then an act on the same locator met the old row detached once in some 500 CI runs
+    // ("locator.scrollIntoViewIfNeeded: Element is not attached to the DOM"). Each step now looks the row up fresh and is
+    // taken again, whole, if a redraw replaced it under the act; the claim is kept: exactly one row expanded at the end.
+    await this.unfold('[data-master-belts]', "Belt lessons")
+    if (opts.allBelts !== false) await this.unfold('[data-earlier-belts]', "Show earlier belts")
     return this
+  }
+
+  /** a folded row (`[aria-expanded="false"]`) pressed open by mouse, if it is folded: looked up fresh, and pressed again, whole,
+   *  when a redraw replaced it under the act (LEAK1-R3); the claim kept: exactly one `sel` expanded at the end, or none there */
+  async unfold(sel: string, what: string) {
+    await expect(async () => {
+      const folded = this.page.locator(`${sel}[aria-expanded="false"]`)
+      if (await folded.count()) {
+        await folded.first().scrollIntoViewIfNeeded({ timeout: 2_000 })
+        await this.clickByMouse(`${sel}[aria-expanded="false"]`, what)
+        await expect(this.page.locator(`${sel}[aria-expanded="true"]`), `${what}: exactly one expanded`).toHaveCount(1, { timeout: 2_000 })
+      }
+    }, `${what}: unfolded, whatever redraws the list`).toPass({ timeout: 30_000 })
   }
 
   /** U104 (v1.252.0): at 1440x900 an opened question can end below the reader's scrollport, so its last answer needs a scroll
@@ -1198,8 +1224,9 @@ export class Journey {
       if (idx < 0) throw new Error(`position not found: ${pos}`);
       a.rigStart(idx); // test rail: next startRoll begins here (deterministic role=top)
     }, position);
-    // intro (3.2s) + the staged arrival (6.2s, v1.168.0: kicker → name → hand-off) + landing +
-    // options dealt — pump until the hand exists
+    // the opening (3.7 s to rest since OPEN1; was the intro's 3.2 s + the staged arrival's 6.2 s) + landing + options
+    // dealt — pump until the hand exists. It returns on the GAME clock: the reader (a deferred module, wall clock) may still
+    // be laying out what it adopted, so a press right after this waits for `readerLayoutSettled()` (CLAUDE.md 6.3)
     for (let i = 0; i < 16; i++) {
       await this.advance(1000);
       const ready = await this.page.evaluate(() => {

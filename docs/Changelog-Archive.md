@@ -21407,3 +21407,1732 @@ one), 15 and 16 a row after Show at 1440, 17 and 18 a tablet's tap at 820x1180.
 level, the first commit after that merge): eager gzip 384,654 B, +375 on 384,279; first-hand core 404,128 B, +397 on
 403,731; deferred 560,379 B, +2,361 B on S3's 558,018 (560,127, then +217 in S4-R0 and +35 in S4-R1), the ceiling moved to
 it in its own commits (39,621 B remain of the owner's 600,000).
+
+## v1.298.1 — An app and its reader leave nothing behind (LEAK1; found by the reader of PR #456, 23 Nov 2026)
+
+**What a player sees: nothing.** Every Quartz navigation (a page, Back, Forward, a closed page) mounts a new app. The old
+app and its reader stayed alive, each with its whole graph, so the page's memory grew with every remount and every dead
+app still answered every tap and key. Now nothing of them is left.
+
+**The survey** (from source, the 55 build inputs; the table is in the seat's report under "LEAK1, survey"):
+- **The 22 the reader counted** were all anonymous, so nothing could remove them:
+  - 13 in the app's `boot()`: document wheel; window keydown, keyup, pointerdown, pointerup, pointercancel and blur; the
+    drill's pointerup plus click, pointercancel, touchcancel, contextmenu and blur.
+  - 9 in `installReader()`: document keydown and pointerdown; seven window types for the shield.
+- **Five more of the same kind**, left behind only in some states: the local-only bar's `online`, a drag's
+  visibilitychange, the never-fired members of the first-gesture trio and of the reader's `up`, and the reader's
+  module-level `downOn` (the last pressed element, which can be a dead app's).
+- **Removed today by name**, and left as they were: the app's resize, keydown, popstate, pagehide and visibility listeners,
+  the account menu's and the list picker's outside press, sound's unlock, the cloze's tap and fit (v1.298.0), and the
+  reader's `selectionEnd`. Observers, the interval, the worker and the main frame loop were already ended at teardown.
+- **Once a page, holding no instance**, left as they are: the cloze's module-level pointerdown and pointermove, the
+  reader's `down` (one function), and the glue's DOMContentLoaded. `ngShelf`, the handover, crosses on purpose and is
+  untouched.
+
+**The fix: one mechanism, so a new listener is covered by default.**
+- The app adds every page-wide listener through `_on(target, type, fn, opts)`, which passes the signal of one
+  AbortController a life (`_life`). `componentWillUnmount` aborts it first. All 22 of the app's direct adds go through it,
+  and so do sound's and the cloze's.
+- The reader has its own (`reader.life`): the hook's listeners pass it (`on`), and so do its two `listen(document, …)`
+  waits. `destroy()` aborts it and clears `downOn`.
+- **The gate:** `tests/page_listeners.test.mjs` scans the build inputs and fails on any direct page-wide add outside an
+  instance's life that is not listed as once a page with its reason. A listed one that matches nothing fails too, so the
+  list cannot rot (CLAUDE.md §6.7).
+
+**The heap check found two more holders, each enough alone to keep a dead app** (the shortest strong path from the GC
+roots, walked in a heap snapshot with a marker object on the old app):
+- **The reading stylesheet's link.** It is spa-preserve, so it outlives its app. Its `onload`, set once and never dropped,
+  kept its app through the closure's context, and every app added another link. Now there is one link a page: an app finds
+  it and waits on it, and the waits go through `_on` with `once`.
+- **The mount glue's `__ngRefs`.** It was a module-level array of every ref every app ever made, read by nothing. A dead
+  app's `ng-sharecue` element, through its listener, kept the app. Each ref now lives with its app alone.
+
+**Pinned.** `e2e/journeys/page-listeners.spec.ts`, by real navigation (Quartz's router to a page, then Back):
+- every listener on document and window from our own scripts, keyed by its code place, stays one a place, with the same
+  places at the end as at the start (66 in all, 33 ours, at each step);
+- one reading link;
+- the first app and its reader collected after a forced GC.
+
+Mutants, each built alone after a green control, each red at its named step:
+- L1: the app's abort dropped.
+- L2: the reader's abort dropped.
+- L3: a link per app.
+- L4: the glue's ref array back.
+- L5: the link's `onload` kept.
+
+The gate's G1 (a direct window add in the app) and G2 (a once-a-page line gone) are red in the unit.
+
+**Runs (local, under the lock).**
+- Every journey that remounts, closes a page, uses Back or Forward, signs in, or opens the reader: 108 files, 1,421 tests
+  (grepped whole: goBack, goForward, spaNavigate, remount, `__ngDestroyed`, `_closePage`, sign-in and `__bjjAuth`,
+  `_reader`, `ngShelf`, Last rolls, reload).
+- 1,411 passed and one was skipped. Nine went red in two files, at two premises that read the built site, not the bundle:
+  - `legal-pages.spec.ts`, 8, at "the privacy page names its data controller": this box's privacy page was built on 10 Nov,
+    before the content change of 12 Nov;
+  - `bundle-version.spec.ts`, 1, at "/postscript.js carries no stamp": only a full site build writes the stamp.
+- The same two files on dev's own sources and version (4e32f0f2e), in the same site, give the same 9 reds and the same two
+  messages, so they are not this change.
+- The shelf handover (`ngShelf`) still crosses: Last rolls' places are among the 1,411.
+
+**LEAK1-RED (23 Nov 2026; PR #457's shards 2 and 4 red on its first head, 131bffd27).**
+- **The break:** the sound engine called its host's `_on` unconditionally, but it is built by more than the app.
+  - `sound.spec.ts`'s own engines and the Forward sound lab (`forward/sounds/app.js`, the /dev sound lab, a shipped page)
+    pass only `{ isTest, get }`.
+  - So the engine threw (`p._on is not a function`) at `sound.spec.ts:34`, and at `forward-components.spec.ts:451` (the
+    lab's preview) and `:716` (its narrow-route rail).
+- **The fix:** the engine takes its host's life where the host has one, and otherwise a plain add that its own `destroy()`
+  removes, as before.
+- **Callers, the whole list:** the app (has `_on`); `sound.spec.ts`'s `playScene` and the Forward lab (no `_on`); and
+  `scripts/build_forward_components.mjs`, which only checks that the engine exists.
+- **Pinned:**
+  - a unit builds the engine from its own source with the lab's host and with the app's (G3, the fallback removed, is red);
+  - in the browser, with the lab rebuilt by `build:forward`, the three tests are green on the fix and red with CI's own
+    messages on the head as shipped.
+- **Why the first local run missed it:** `sound.spec.ts` was not in that run, whose grep chose files by navigation and the
+  reader, not by what the change touched. And this box's built lab (`/dev/sounds/sound-engine.js`) was from 10 Nov, so even
+  the lab's own test there ran the old engine.
+- **The full core suite then:** 2,046 tests, 2,032 passed, 5 skipped, and the same 9 reds of the stale built site.
+
+**LEAK1-R1 (23 Nov 2026; the reader of PR #457, MERGE AFTER 1 FIX, test only, and the orchestrator's ruling).**
+- **The reader's `downOn` clearing is pinned.**
+  - The journey never pressed, so `downOn` was null and its clearing in `destroy()` went unseen. The reader's L7 left
+    everything green, yet a real press keeps the first app and its reader alive until the next press anywhere.
+  - The journey now presses the first app's logo by the mouse and shuts the drawer with Esc, so the logo stays the page's
+    last pressed element.
+  - It counts the places on each app as it lands, with the deferred bundle brought in first by the app's own loader (its
+    two module listeners are once a page).
+  - L7 and the reader's L6 (the reduced-motion query's removal dropped) are red at "the first app is collected".
+- **The gate sees more, and says what it cannot.**
+  - It strips comments first, which removes a false red.
+  - It sees `window.visualViewport`, `document.body` / `documentElement` / `head`, any `on<event> =` on window or
+    document, and a stored media query's add. G4 to G7 are red.
+  - The reduced-motion query is listed as removed by name, with its removal line checked (L6 red there too).
+  - **UNGUARDED** by the scan, written in its header: an alias, and `EventTarget.prototype.addEventListener.call`. The
+    journey's heap step is the backstop.
+  - Widening found no real direct add.
+- **Missed by the first survey:** the reduced-motion query, which was already removed by name.
+
+**LEAK1-R3 (23 Nov 2026; shard 3 red once on 2c2b860d0, `mc-flashcards.spec.ts:576`, "locator.scrollIntoViewIfNeeded:
+Element is not attached to the DOM" in `openCorridor`).**
+- **The cause is the DSL, not the app.** The press that opens Master the game draws its list (`openPlanSession` →
+  `renderSession`). The press's own deferred step (`_afterPress` → `_practiceAppend` → `renderSession`) draws it again
+  50 to 490 ms later, with a new Belt lessons row in the old one's place. `openCorridor` counted the folded row, then
+  scrolled the same locator, and once the scroll's stability wait met the old row detached.
+- **LEAK1 does not move it.** The second render is dev's own, and the gap between the two renders is the same on dev
+  4e32f0f2e and on this head (median 72 against 80 ms fast, 415 against 360 ms throttled 6x).
+- **Not reproduced naturally here:** 0 of 100 fast and 0 of 100 throttled 6x on dev's own bundle, and the same on this
+  head.
+- **The frame sought:** the app's own redraw forced once, in the act's next frame. It gives CI's exact error with the old
+  step (3 of 20 fast, 1 of 10 throttled) and none with the new one (20 of 20, 10 of 10).
+- **The fix:** a DSL step, `unfold(sel, what)`, used for both folded rows. It looks the row up fresh and is taken again,
+  whole, when a redraw replaced it under the act, and the claim is kept: exactly one expanded at the end.
+- **Runs with it:** the 16 journey files that go through `openCorridor`, 154 of 154; the test 100 of 100 fast and 100 of 100 throttled 6x.
+- **Said for a ruling, not changed:** the list is drawn twice within half a second of the press, the second time whole,
+  so a player's press on a row in that window meets a row that is about to be replaced.
+
+**Bytes** (the served app folders emptied first, against PAY-L5, dev v1.297.1's own level): eager gzip 384,795 B, +516
+(+141 on v1.298.0); first-hand core 404,270 B, +539; deferred 560,576 B, +197 B on 560,379 (reader.js +219, gameplan.js
+-22), the ceiling moved in its own commit (39,424 B remain of the owner's 600,000).
+
+## v1.298.2 — Settings: a group's heading reads as a label, General first, one row for what a place shows, Recall, and choice cards (SETH1–SETH4; the owner, 23–24 Nov 2026)
+
+Four asks of the owner's, one PR, each in its own commit (SETH4's alone, so his "old look" is one revert).
+
+**SETH1. The owner, 23 Nov:** "section headers in settings need to be better diferentiates, otherwise i think they're options,
+type is too similar". **Measured before** (dev's build): a group's heading was 17 px / 700 / rgb(238, 241, 246) over the first
+option's grey line; an option's title 14 px / 600 / rgb(238, 241, 246) over the same line. One face, one colour, one two-line
+shape, 3 px apart.
+- **Now:** a 12 px uppercase eyebrow (700, .08em) in #96b4ff, the hue of the selected tab's border (rgba(150,180,255,.45)) at full
+  strength: 8.0:1 on the card's top, 6.8:1 on its lightest point (the radial tint plus the grain). It stands on a full-width
+  hairline whose first 32 px is that blue; its grey line stays under it; the first control below drops its own top line.
+- **The rule over the bar:** both drawn on the real app at 390 and 1074 (injected into the built page, the scratch screens
+  `v1-*` and `v2-*`). A 16 px dash before the word read as a bullet at 390 and as a cousin of the grey uppercase "On screen
+  during a roll" sub-heading; the hairline marks a group's edge across the whole column, which is what a long page is scanned by.
+- **Space:** above a group, the last row's 16 plus the group's own 40 (56 px) against 16 on each side of the line between two
+  options; the space is the previous group's padding, so the groups still tile the panel and the scroll-spy's "group in view"
+  is unchanged. The first group has no extra gap.
+- **Not sticky, measured** (`sticky-probe.mjs` in the seat's scratch: Shift+Tab backwards through every control from the last):
+  a heading held at the panel's top covered the focused control on 11 of 59 steps at 390x631 and 16 of 59 at 1074x796;
+  Chromium holds it below the panel's padding (24 px, 16 on the phone), with controls passing visibly above it on 6 and 11
+  steps; and it needs an opaque surface over the card's gradient. The spy lit the right group for every group either way. The
+  group list already shows the group in view, so it stays out.
+- **Pinned** by settings-tabs.spec.ts: every heading against every option title at 1440, 1074, 800 and 390 (colour apart by
+  48 or more, and uppercase or 4 px of size), nothing in the panel wider than it, and a real wheel to each group's heading in
+  turn lights the group whose box holds the line a third down the panel (1074 and 390).
+
+**SETH2 A. The owner:** "move general section to the top". General, Practice, Rolling, Articles, Your odds, (Email), Keyboard.
+A plain opening lands on the FIRST group, read from the list (openSettings and renderSettings no longer name "flashcards");
+every named opening still opens its group (callers surveyed: the badge menu's plain opening; the reader's notice, "rolling" or
+"reading"). **Telemetry:** a plain opening's `neural_settings_opened` now carries `tab: "app"` (it carried "flashcards").
+start-from.spec.ts's "it sits above the Gi / No-gi choice" (DOM order since v1.165.0, when both were Rolling's rows) is his to
+reverse; it now says what stays true: the row is filed under Rolling, the choice under General.
+
+**SETH2 B. The owner:** "isnt 'Questions while you roll …' a bit duplicate of 'Question card: Off = no card and no question.
+(Turning questions off above keeps the card.)'? or are they diff things?". Different things (`landQuestions`: does a landing
+ask; the `card` layer: is the card on screen at all), two ticks for three states that matter and a fourth equal to the third.
+Now one row, "During a roll, each place shows": A question (landQuestions on, the card on) · The card only (landQuestions off,
+the card on) · No card (the card off, landQuestions left as it is, so the card's Undo returns to the player's own choice). No
+key added or removed; the row writes through the two setters the rows used, the question key first; a pick that leaves
+landQuestions where it is does not write it. **The survey, before building:** a defence drill asks whatever landQuestions says
+(`wantQ = defense || …`), so The card only says so; the film is its own layer (Articles > Video), docked with or without the
+card, so "Nothing" would have been false for the default player. The orchestrator ruled "No card" with the film's switch named
+in its line, and no third key.
+
+**SETH3. The owner, 24 Nov:** "instead of Auto, Front Back cards, Multiple choice, say Multiple Choice cards / Front Back cards or
+instead multiple choice, or what would the teacher call it instead of front/back?". The teacher's word is Recall (recall against
+recognition). Auto, Multiple choice, Recall; the stored values (auto / mc / classic), the default and what each does unchanged.
+His U194 answer stays the second sentence of Multiple choice, and "Checkpoints and the defence drill stay multiple choice."
+stays on Recall (the orchestrator's ruling, after the seat found both would have been dropped).
+
+**SETH4. The owner, 24 Nov, on Answer mode:** "that option can be improved wrt ux i think". Three small buttons and a box that
+explained only the chosen one: to learn what the others do you had to choose them. Now Answer mode and the SETH2 B row are
+radio groups of full-width cards, stacked, every line always shown, Auto tagged "Recommended"; the chosen card has the selected
+tab's fill and border; the chosen card is the one tab stop, the arrows choose and wrap, and the redraw a choice makes puts focus
+back on it (the tabs' refocus rule). **Stacked at every width, measured** (three across injected on the built page): each card
+would be 173 px wide at 1074 and at 1440 alike (Settings is at most 760 px), its line at 14–17 characters a line, under the 28 a
+row needs; stacked, 53–75. Contrast: a card's line 5.8:1 (4.8 at the lightest point), on the chosen card 7.1:1, the tag 8.1:1.
+
+**Proof.**
+- **Mutants**, each after a green baseline of its own test (tests/artifacts/settings_layout_mutants.mjs, which takes a spec per
+  mutant since this version):
+
+  | mutant | what it breaks | red at |
+  |---|---|---|
+  | heads-as-options (1074), heads-as-options-phone (390) | the heading back in the title's look | "the General heading and the Uniform title are 0 apart in colour" |
+  | heads-colour-only | the blue kept, the title's case and size back | "another case, or 4 px apart" |
+  | spy-dead-every-group | the spy blinded | "wheeled to flashcards: the group in view is lit" |
+  | shows-question-asks-nothing · shows-card-keeps-question · shows-none-keeps-card | each mapping of the row | "pressed question / card / none: the row shows it" |
+  | cards-lines-hidden (1074, 390) | the lines hidden | "Auto (chosen): its line is shown inside its card" |
+  | cards-never-checked | aria-checked never set | "exactly one chosen" |
+  | cards-arrows-choose-nothing | the arrows | "ArrowDown chooses mc" |
+  | cards-focus-lost-on-redraw | the refocus | "ArrowDown: focus is on the new choice after the redraw" |
+
+  12 of 12 killed. Units: the old group order turns 6 of the 15 Settings unit tests red; five source mutants of the row's
+  mapping each turn its unit test red.
+- **Local runs** (this worktree's build, under the build lock, the core config and the generated suite's): settings-tabs and
+  settings-choices; answer-mode, everything-opens, hidden-sections, notifications-tab, pane-chrome, land-layers, reading-mode,
+  account-menu, start-from (96 passed); mastery-gold, recall-badge, settings-lazy, defending-landing, weak-spots-acceptance,
+  no-identity-in-analytics, belt-row, alias-search, keyboard, card-section, landing-priority and settings-tabs again (112
+  passed); option-edge, article-order, white-challenges, article-dashboard, article-sections, hidden-moves, loss-aversion,
+  sidebar and pane-history (202 passed); and the eleven generated specs that seed `landQuestions` or carry the renamed prose,
+  under the generated suite's config (11 passed). `npm run ci:validate`: 26 of 26. One red met on the way: settings-tabs'
+  keyboard test opened "flashcards" assuming it was the first group; it opens plainly now, claims unchanged.
+- **Screens** (artifacts/briefing/img/settings/): `heads-before-*` / `heads-after-*` (390, 800, 1074, 1440 and mid-page at
+  1074), `q3-before-*`, `q3-question-*`, `q3-card-only-*`, `q3-no-card-*`, `mode-before-*`, `mode-auto-*`,
+  `mode-multiple-choice-*`, `mode-recall-*`, and the old look against the cards: `mode-old-*` / `mode-cards-*`, `q3-old-*` /
+  `q3-cards-*` (390 and 1074), each from the build of its own commit.
+- **Bytes** (check_payload_budget.py, the served app folders emptied first, dev ad96b01a7 plus this branch): eager gzip
+  384,799 B, +4 B on dev's own 384,795 (neural.js +12 B raw: the group list's order) and +520 on the PAY-L5 baseline 384,279;
+  deferred 564,386 B, +3,810 B, all settings-ui.js (25,034 -> 28,844: SETH4's cards and their helper, about 2,650 B, SETH1's
+  rule, the row of three, the kept caveats). The ceiling moved to it in its own commit on the orchestrator's approval (SETH-GO),
+  35,614 B under the owner's 600,000 (U207 a). The app rows were re-seeded in their own commit (settings-ui.js, neural.js; four
+  model files by the version they carry only).
+- **Order of work:** the branch was relabelled v1.299.1 for a while (PR #458 was to land first), then back to v1.298.2 when the
+  orchestrator sent this PR first; both times before any push, so no pushed commit was rewritten.
+
+## v1.299.0 — "Add to…" beside "Move to…" in a list item's menu (ADD1; the owner, 23 Nov 2026)
+
+**What a player sees.** The owner: "i was hoping to see in the lists also Add to.. beside Move to... option makesesense?"
+- **The item's ⋮:** Share · Move up · Move down · **Add to…** · Move to… · Remove from list. "Add to…" sits directly above
+  "Move to…".
+- **"Add to…"** opens the star's own menu in an add mode, headed "Add to list". The list the item is in now is shown and
+  off ("here"). A list that already holds the item is shown and off ("already there"). A full list is off. "New list"
+  makes a list with the item in it.
+- **The item stays where it was** and is in the list chosen too.
+- **Its Undo** is the row a move uses: "Added “<item>” to “<list>” · Undo". It takes the item out of that list only.
+- **Unchanged:** "Move to…", and the desktop drag, which stays a move.
+
+**The rulings** (the orchestrator's, prompts/mapshows-addto.md):
+1. The menu's order.
+2. The picker: "here", "already there" and a full list are off; "+ New list" keeps the source.
+3. The Undo row, taking the item out of the target only (and a list this action made, if still as made).
+4. Storage and sync: nothing new. It is the existing add on the target, and no write on the source.
+5. The drag stays a move.
+6. 44 px targets, and the menu whole at 390x631.
+
+**How** (`app.src.jsx`).
+- `openItemMenu` gains `addto`. `openListPicker` has an add mode beside the move mode (`_pickAdd`; the same keys), with
+  rows from `_pickAddRow`.
+- `pickAddTo` and `createListAddTo` call the star's own `addToList(nodeId, toId)` and nothing else.
+- The Undo is a fourth kind, "add", in the one slot `_undoList`. The row's text, its press and the delete's guard are each
+  widened, so an add's Undo can never fall through to the list's delete.
+- `undoAddListItem` takes the item out of the target, puts the target's `t` back, and writes the target's "out" cell at a
+  later stamp, as a move's Undo writes. Lists merge add-wins, so a plain removal would come back from a device that
+  already pulled the add. It is an existing field and existing merge code, the design the survey proposed.
+- A list the add made, still as made, goes.
+
+**One correction to the brief, from the source:** an ordinary add writes no `listItemAt` cell. It writes one only where
+that list holds a cell for that item already (a re-add after a move). So "the same record a star into that list makes"
+is exactly what "Add to…" makes, and in the ordinary case that record has no cell.
+
+**Tests.**
+- **Units** (`tests/list_moves_sync.test.mjs`, 24 and 25, the file's own harness: the real app class, the progress host,
+  memory storage, the clock held):
+  - the stored record after "Add to…" equals a twin's after a plain add, field for field;
+  - the list it stays in is byte-identical (items, `t`, cell, order record);
+  - every captured older validator takes the record;
+  - the Undo touches the target only, puts its `t` back and writes its "out" cell;
+  - a list the add made goes, and one changed since stays.
+  - **two devices** (the orchestrator's cases, since the Undo writes a cell): device B pulled the add before A's Undo,
+    and when they meet, both ways, the item is out of the target on both and they agree (26). The same holds when B also
+    added another technique to that list in between: its addition stays on both (27).
+  - A1 (the source's `t` bumped), A2 (the Undo taking the item out of every list) and U1 (the Undo a plain removal, no
+    "out" cell: red at 25, 26 and 27) are red after a control.
+- **Journey** (`e2e/journeys/lists-add-to.spec.ts`, by mouse at 1440 and touch at 390x631):
+  - the ⋮'s order;
+  - "here", "already there" and full all off;
+  - the add, and the source read back untouched;
+  - the Undo row, and the Undo;
+  - New list and its Undo;
+  - a reload keeps the add;
+  - at 390, the item menu one row longer and the add menu whole on the screen, every row 44 px.
+  - D1 ("already there" not off), D2 (the source rewritten), D3 (the Undo out of the source too) and D4 ("Add to…"
+    missing) are each red at its named step after a green control.
+- `lists-item-menu.spec.ts` reads the ⋮ in its ruled order now.
+- **Screens** 18 to 20 (390 and 1440) in the briefing's `img/lists/`: the ⋮, the add menu, the Undo row. They start at
+  18, because 16 and 17 were the lists seat's.
+
+**Runs (local, under the lock).**
+- The 14 files that read the item menu or the picker: 128 of 129. The one red was `lists-item-menu.spec.ts`'s old
+  order, which now reads the ruled order, 3 of 3.
+- **The full core suite:** 2,049 tests, 2,035 passed and 5 skipped.
+- Nine were red, the same nine of this box's stale built site at premises that read static files (`legal-pages` 8: the
+  privacy page built before its 12 Nov content change; `bundle-version` 1: the stamp only a full build writes). They are
+  red the same way on dev's own sources in that site (v1.298.1's control).
+
+**ADD1-R1 (24 Nov 2026; the lists reader of PR #458, MERGE AFTER 2 FIXES, both in the Undo, and one unpinned path).**
+- **Never the last list.** If another device moved the same item from the source into the same target, a pull can leave
+  it standing only in the target, and the Undo then took it out of every list: a real loss, 9 of 12,000 fuzzed runs. Now
+  the Undo does nothing in that case and the row says, for 5 s: "Kept in “<list>”: it is in no other list now." Unit 28
+  pins it in both meeting orders, with a fresh device finding the item. 28b: when the item was moved into a third list,
+  the Undo is taken. 28c, the reader's class: undone WITHOUT having pulled the other device's move, the Undo is taken and
+  the merge's no-loss guard (`ngListsApplyMarks`) keeps the item in the target on both (G1, the guard removed, red there).
+  A touch journey at 390 shows the line whole for a 60-character name, with no Undo button, gone in seconds (K1, K2).
+- **The out cell in every branch.** The new-list branch and the emptied branch deleted the list without the cell, so a
+  device that had pulled the add brought both back (add-wins). The cell is now written first, before any delete. The
+  target then follows `removeFromList`'s emptied-list rule (deleted at once, its light off), with no case of its own for a
+  list the add made (the orchestrator's ruling). Unit 29, both orders: a plain new list is gone on both; one renamed on the
+  other device, holding only the item, is gone on both; one the other device added a technique to keeps that one only.
+- **The add mode's keys** are pinned by the twin of the move's key journey.
+- **A cost noted at the Undo, not new:** another device's later add to the target, made without pulling first, is undone
+  on both, as a move's Undo does on dev today.
+- **Mutants**, each red after a green control: R1 (the guard removed) at 28, R2 (no cell when emptied) at 29, D5 (no keys)
+  at "focus is in the add menu"; D1 to D4 again at their steps.
+
+**Bytes after ADD1-R1:** eager gzip 385,483 B (+1,204 on PAY-L5); first-hand core 404,940 B; deferred unchanged.
+
+**Bytes** (the served app folders emptied first, against PAY-L5): eager gzip 385,372 B, +1,093 (+577 on v1.298.1);
+first-hand core 404,836 B; deferred unchanged (560,576 B, its ceiling).
+
+## v1.299.1 — The opponent's landing stands on the player's orb (OPP1-S0; the owner's own play, 24 Nov 2026)
+
+**What a player sees.** The owner, playing the preview: "seems to be going into butterfly guard or something now? why?".
+- **Before:** after every one of the opponent's moves, the landing stood on the OPPONENT's orb of the pair, because his
+  outcome is written from his side ("Butterfly Guard/Top") and `resolveOutcomeTo` returns that side's member.
+  - The pulse ran on to the other orb of the position it had just left: a failed pass read as "going into Butterfly
+    Guard", from Butterfly Guard.
+  - The address named the opponent's side (`/Positions/Mount/Bottom` with the player on top), and a reload of it seated
+    the player there.
+  - Measured on dev in OPP1 Part A: 39 of 39 landings at 1048, 41 of 41 at 390.
+- **Now:** the landing stands on the player's orb (and so his next miss that stays costs no travel move, and the hand
+  leads where it should: see "Corrected" below). A move of the opponent's that fails and stays comes back to it
+  ([P, O, P]), and the address names the player's side.
+- **Also fixed, found by the survey of `currentPos`'s readers:** Last rolls' per-row "Roll from here" on a Bottom row
+  seated the player bottom on the TOP orb (`nodeForKey` answers both sides with the top orb), and the address said Top.
+
+**How** (`app.src.jsx`):
+- `opponentDefend`'s positional branch mirrors the seat through `_seatMember` before the travel, as its escape branch
+  always did. It mirrors again on arrival for a move with no table.
+- `rollFromPosition` seats the orb of the side played for every caller (identity where the orb already plays it). A
+  chosen technique keeps its node.
+- No rng draw added, removed or moved.
+
+**The survey** (reports/mapshows.md, OPP1-S0). Wrong before, right now:
+- the address and the reload's seat;
+- the seat's ring, name and star on the map;
+- Last rolls' places, the in-document shelf, and the film;
+- the next attempt's pulse start.
+
+Right before and after, because they key on the player's role: the article, the question deck, the hand's titles,
+values and colours (`myVal`), `explored`, the flow ledger, `prep`/`rec`/`stage`/`srs`.
+
+**Corrected (v1.300.0, after the reader of PR #460; the sentence above first said "the hand, Win chance, values" were
+right before and after).** Same seeds, dev against the fix, 839 of 839 rng draws identical. Three things DID change after
+an opponent's move, each dev's own fault showing:
+- **The move budget.** On dev, his miss that "stays" after an opponent's move travelled to his own orb and cost a move.
+  More moves were used in 10 of 26 rolls, never fewer; a round and a capstone's "N moves left" now last their full budget.
+- **The hand's destinations.** From the opponent's orb, 385 of 1,350 cards (128 of 242 seats) carried another
+  destination (`resultPos` takes the first adjacent position that is not the orb it stands on: from the opponent's, his
+  own orb). A fresh roll at that seat matches the fix in 31 of 31 cards, dev in 12 of 31.
+- **Win %.** On 15 of 31 cards after an opponent's move it differs by 1 to 2 points: the worker valued the opponent's orb,
+  a state the player was not in (S0-F3, read-only, the reader's W8 at Closed Guard bottom, values settled):
+
+  | the same seat, reached as | orb | moves used / 11 | bar | against the fix |
+  |---|---|---|---|---|
+  | dev before the fix, after the opponent's move | his | 1 | 83% | 15 of 31 cards differ, by 1 to 2 points |
+  | the fix, after the same move | the player's | 1 | 83% | — |
+  | a fresh roll there, same skill and budget | the player's | 0 | 84% | 31 of 31 differ, by its one move more left |
+  | that fresh roll given the same moves used | the player's | 1 | 83% | **31 of 31 equal** |
+
+  So the fix values the state the player is really in, and the fresh roll differs only by its budget (Win % is this
+  roll's chance within its own budget, by design). Accepted by the orchestrator; nothing about how a number is computed
+  changed.
+
+Pinned since by `opponent-landing-seat.spec.ts`: the hand equals a fresh roll's, and the stay costs no move.
+
+Nothing stored recorded the opponent's side, so nothing is rewritten. Browser history entries from before the fix still
+name it.
+
+**Tests:**
+- `e2e/journeys/opponent-landing-seat.spec.ts`, by real input with every draw that can end or redirect the exchange
+  rigged. Each case checks the landing on his orb, the pulse ending on it, the address and a reload:
+  - Mount top: Trap and Roll seats him bottom in Closed Guard;
+  - Mount top: Trap and Roll fails and stays;
+  - his own case (Arm Drag to Back from its page; Body Lock Pass fails at Butterfly Guard);
+  - Last rolls' ▶ on a Bottom row.
+- All four are red on dev's own app.
+- Mutants S0a (the mirror removed), S0b (the stay's path back to two nodes), S0c (the mirror on arrival only) and S0d (the
+  seam in `rollFromPosition` removed) are each red after a green control.
+
+**Runs (local, under the lock):**
+- The 14 core journeys and 10 generated specs that touch the opponent's turn: 135 and 10 passed.
+- The full core suite: 2,063 tests, 2,049 passed, 5 skipped. The 9 reds are this box's stale-site nine (`legal-pages` 8,
+  `bundle-version` 1).
+
+**Bytes** (the served app folders emptied first): eager gzip 385,546 B (+59 on dev 127e38938's 385,487; +1,267 on
+PAY-L5); first-hand core 404,998 B; deferred unchanged (564,386 B, its ceiling).
+
+## v1.300.0 — The opponent's turn, made readable (OPP1 S1 to S4; the owner's own play, 24 Nov 2026)
+
+**What a player sees.** The owner, on the preview: "maybe it would be if we, since the failed attempt keep the map zoomed
+out to keep the failed attempt node + every other node that follows the opponent's decision and chances taken until the
+current node so the path is visible on the graph". From his failed attempt until he can act again:
+- **one framing for the whole chain.** When the opponent's choice completes it, the camera glides once to hold every node:
+  where he stood, his move (and where its miss left him), the opponent's move, and where it lands (or the submission that
+  catches him). It is fitted in the calm area of the visible map, never closer than the roll's zoom, and held to the
+  hand. His own miss is seen up close first, as before.
+- **the path, with direction.** Each leg is a line with an arrowhead at its destination. His failed leg is dashed, dimmed
+  and crossed; the opponent's is solid in the opponent's colour. The chain is named, and the rest of the map steps back
+  under the light. All of it fades as the hand comes in.
+- **the banner as one sentence,** the line before kept above it: "Your Arm Drag to Back failed" → "Opponent goes for Body
+  Lock Pass" → "It fails: you stay in Butterfly Guard, bottom".
+- **the article steps back** (dimmed), never swapped for the opponent's move's page.
+- **the opponent's legs last at most 1.0 s each** (his Body Lock Pass at Butterfly Guard took 4.3 s and 4.0 s).
+- **a reward notice waits** through his turn and shows when the hand comes.
+
+**The rulings** (prompts/mapshows-oppturn-go.md):
+1. S0 alone first (v1.299.1, PR #460).
+2. The glide at the opponent's choice.
+3. The article stepped back, not swapped.
+4. The light's one exception, scoped to the chain.
+5. The opponent's legs capped at 1.0 s.
+6. The orchestrator's own three points: the reward notice held; the names and lines readable at the widest framing; at 390
+   the banner's two lines clear of the chain.
+
+**How** (`app.src.jsx`, NG_CHAIN):
+- **The chain:** `_chain`, from the miss (`enterFailCal`, `enterFail`) and completed at the opponent's choice
+  (`opponentDefend`, all three branches).
+- **The framing:** `_chainFrame`, using `_fitView` in the calm box plus a lease, glided to once.
+- **The path:** `_drawChain`, published as `_lastChain`.
+- **The names:** a "chain" pass of `_planNames`; the lit trail never names one of its nodes twice.
+- **The light:** `_drawLight`'s one exception, written at the rule's code site: lit from the opponent's choice, out over
+  0.6 s; every other light still never over a running game.
+- **The banner:** `_chainLine`, whole sentences from the outcome's own `result`. The landing keeps the last line shown
+  (`_chainSaidAt`). An opponent's turn with no miss before it keeps today's line.
+- **The article:** `_chainArticle`, set inline on the reader's article, head and contents (no deferred CSS).
+- **The opponent's pace:** `startTravel`'s cap, his legs only.
+- **The reward notice:** `showNextChallengeReward` reads `_chainOpen`.
+- **Lifters:** `_chainEnd` from the landing, the drill's start, the round's end and `clearTimers`. A film over the chain
+  frames it again when it stops.
+- **Fixed alongside:** the reader of #460's follow-ups. The v1.299.1 entry is corrected, three behaviours are pinned, and
+  the boot onto an alias page is fixed.
+
+**Measured** (seeded, real input, N = 70 at 1048 and 390; probes in design/opp-turn/tools):
+
+| | dev (OPP1 Part A) | v1.300.0 |
+|---|---|---|
+| a place of the chain off the visible map, once the framing settled | 97% / 93% of attempts at some frame (no framing to settle) | 0 of 777 / 0 of 940 settled frames |
+| the chain named | 39% / 41% of its nodes never named during the travel | the first name 0.1 s after the opponent's choice (median); never unnamed (0 of 70 / 0 of 70); named for 87% / 91% of his turn |
+| name overlaps; the smallest name | — | 0; 10 px, at the widest framing too (5,879 units at 1048, 2,353 at 390) |
+| landings on the opponent's orb | 39 of 39 / 41 of 41 | 0 of 45 / 0 of 46 |
+| travel per failed attempt | median 5.2 s, p90 9.3 | median 3.9 / 3.8 s, p90 7.0 / 6.7 |
+| from the press to the next moment he can act | median 8.2 / 8.3 s | median 7.1 / 7.0 s |
+
+- **The drill's window with his legs capped:** ten finishes at Closed Guard, each on a fresh page with the CPU throttled 4x;
+  every drill started on its own defend deck, 0.30 to 0.35 s after the travel. The shortest leg is pinned, its deck cold
+  by construction.
+- **Frame time** (`_map_names_frametime.mjs --ab chain`, paired frames, 4x throttle): held +0.3 ms and dragging +0.2 ms,
+  at 390x631 and at 1440x900.
+- **One cost:** the light's draw is the deferred `gameplan.js` (22,010 B gzip), fetched at the first miss for a player
+  who never opened the drawer. Until it is in, the chain draws its path and names without the light, and says so once
+  (`light_cold`).
+
+**Tests.** e2e/journeys/opponent-turn-chain.spec.ts (15), tests/map_light.test.mjs (+2), and opponent-landing-seat.spec.ts
+(+2, S0-F2). Each mutant is red after a green control:
+
+- **Controls:** CC0 15 of 15, SC0 6 of 6, UC0 green.
+- C1 (no framing) 10 red; C2 (no lease) 10; C3 (his legs uncapped) 1; C4 (the reward not held) 2; C5 (no arrowheads) 3;
+  C6 (no chain names) 3; C7 (the light's exception taken away) 3, and its unit; C8 (the rule gone for every light): the
+  unit "out at once when the game starts again"; C9 (the result word fixed) 1; C10 (the article not stepped back) 1;
+  C11 (the landing hides the last line) 3.
+- The reader's X2 1; S0a 5.
+- B1 (no second read on an alias boot) threw on 16 of 40 boots, against 0 of 40 with the fix; the journey boots twelve
+  times.
+
+**Runs and bytes:**
+
+- **The full core suite** at b782458a3: 2,081 tests, 2,063 passed, 5 skipped. 13 red:
+  - the stale nine (`legal-pages` 8, `bundle-version` 1);
+  - `announcer-coherence` 2: the opponent's turn driven with no miss before it was given an invented kicker; such a
+    chain now keeps today's line;
+  - `roll-execution` 2: it read "Failed" and "Countered", and now reads S3's "Your <move> failed / was countered".
+- **On the corrected head,** the announcer, chain, reading, article, map-light and opponent-turn specs: 390 passed. The
+  3 reds were the drill test's timing-dependent cold premise (now cold by construction) and `roll-execution` 2; after
+  those fixes the three files passed 92 of 92 (twice each).
+- **The 10 generated specs** on the opponent's turn: 10 of 10.
+- **The units:** 1,905 of 1,905, after the framing learned to stand down without a map drawn: `tests/mdp_corpus.test.mjs`
+  replays the game in Node and reached `_chainFrame`'s layout read (ci:validate's unit step, 'window is not defined').
+- **`npm run ci:validate`:** 26 of 26 at the head.
+- **Bytes** (the served app folders emptied first):
+  - eager gzip 387,616 B, +2,070 on PAY-L6 (385,546);
+  - first-hand core 407,134 B, +2,152 on 404,982;
+  - deferred unchanged, 564,386 B at its ceiling (S4's step back is set inline, not in `reading.css`).
+- The app rows were re-seeded in their own commit.
+
+**OPP1-R1 (the reader of PR #461 and the orchestrator's rulings; Tier 2).** The reader confirmed the game unchanged
+exactly (1,444 of 1,444 draws; the sentence matched the drawn outcome 61 of 61) and asked for one fix. Three rulings came
+from its measurements, plus its one surviving mutant:
+- **The banner clears the top-left buttons.** The opponent's sentence keeps the line before it as the kicker, and at 390
+  the kicker's first line ran under the sidebar and search targets (261 of 274 lines in the reader's sweep, none at 1048).
+  `_evStepBelowControls` now measures the kicker's lines with the sentence's and steps the first line shown. The sentence
+  is also written before the chain is framed, so the visible map is measured with the banner's real height. Pinned for
+  the corpus's ten longest titles and places, three sentence forms each, at 390x631, 360x640 and 1048, nothing cut.
+- **The camera is back when he can act.** It was 24.4x the roll's zoom at 1048 (9.0x at 390) when the hand was dealt,
+  and back within 5% only 1.5 s (1.0 s) later. At the opponent's last leg (`_chainBack`) the chain's lease is given
+  back, and the camera goes to the roll's zoom at the place he is left in, in NG_CHAIN.back (0.45 s, the exchange's
+  quick pace). The path and the light fade on the same clock; the article and the reward notice wait for the hand
+  (`_chainEnd`). The camera's own zoom-speed floor (a flight's zoom peaks at 3.2 log units a second) would have made
+  that return 1.57 s at 1048 and 1.08 s at 390, past the hand, so this one flight takes its time exactly (`ctx.exact`):
+  its zoom peaks 3.5x the floor's rate at 1048 and 2.4x at 390. The hand is not held.
+- **The reward notice comes after the hand has settled:** 1.2 s after it (NG_CHAIN.settle), or after his next exchange
+  if he presses first (D-326's hold). At 1048 it does not cover the seat's name. At 390 its place (12-378 x 82-184)
+  covers the middle of the visible map, the seat's name and the banner's kept last line; per the ruling that was
+  reported with a screen and the notice was not moved.
+- **U6:** the defence drill's start ends the chain (the article back at full, nothing of the chain drawn over the
+  drill), pinned.
+- **Two notes, left as comments:** the drawer freezes the chain on purpose (the game is paused); a resize mid-turn is
+  not framed again (several lines, not one).
+
+## v1.300.1 — Master the game's list is drawn once per opening (DRAW2; found in LEAK1-R3, 24 Nov 2026)
+
+**The fault.** The press that opens Master the game drew its list (`openPlanSession` → `renderSession` →
+`_renderPractice`). The press's own deferred step (`_afterPress` → `_practiceAppend` → `renderSession`) then drew the
+whole list again, every control replaced: the button, the positions' rows and Belt lessons. It came 40 to 50 ms after
+the press locally (measured on dev, at 1440 by mouse and 390 by touch, planner in or still loading), and 70 to 490 ms
+on CI. A press on a row in that window could meet a row about to be replaced; the DSL had learned to retry (`unfold`,
+LEAK1-R3, kept as it is).
+
+**The fix** (`app.src.jsx`):
+- **A planner already in** draws the plan with the list, once. `openPlanSession` takes the plan before the first draw
+  (`_practiceAppend` draws it, nothing touched yet: `started` is read at the open), and the deferred step does not take
+  the same plan again (`adopted`). If that plan draws nothing (a deck already revealed), the list is drawn as before.
+- **A planner still loading** draws the list as it opens ("Loading your positions…", Belt lessons). When the plan lands,
+  it fills that page in place (`_practiceRefill`): the controls stay the same nodes. What the plan decides is filled in:
+  the session's own cards (hidden under the list until the press), the queue, "Why these decks?", the button's words,
+  and the rows painted by place. The guard's re-take of a plan (`_practiceGuard`) goes through the same path.
+- **A card already open when the plan lands** is drawn again, as before (L2 keeps the open cloze). This happens only when
+  the player opened a card inside the planner's load.
+- Nothing stored changes, and neither does the plan or its order.
+
+**Tests.** `master-list.spec.ts`, two journeys at 1440 by mouse and 390 by touch:
+- **The planner in:** a row pressed 80 ms after the press opens that row. One draw in the first second, and every
+  control at 1 s is the first draw's own node.
+- **The planner held, then let in:** Belt lessons pressed 80 ms after the press stays the same row, still unfolded, when
+  the plan lands. One draw, and the plan's rows then open as pressed.
+- **Mutant DRAW2a** (dev's `openPlanSession` and `_practiceAppend` put back): 4 of 4 red at "one draw", against a green
+  control.
+
+## v1.300.2 — Where the opponent has finishes only, a finish every time (O1; the owner's ruling, 24 Nov 2026)
+
+**The owner's ruling** (U209 a, 24 Nov 2026): "Every time in those spots." Where the opponent's options at the player's
+seat are finishes only, the opponent now goes for a finish 100% of the time, not 90%.
+
+**Why it mattered.** The other 10% played a finish through the positional branch. That branch draws the move's outcome
+and reads a drawn tap as a stay, so the player stayed put and no defence drill started (S0-F4's O1, reproduced by real
+input at Twister Control).
+
+**The seats, from the data** (every seat swept, both sides):
+
+| ruleset | seats swept | finishes only |
+|---|---|---|
+| gi | 242 | Twister Control, the player bottom |
+| no-gi | 218 | Twister Control, the player bottom; Backside 50-50, the player bottom |
+
+A belt test adds no seat: it filters finishes to the belt's pool, and it keeps every positional counter when none of
+them is in the pool.
+
+**How** (`app.src.jsx`):
+- `opponentDefend`'s walk over the opponent's options moved, unchanged, into `_oppOptions()`.
+- The chance moved into `_oppFinishChance(subs, trans)`: 0 with no finish, **1 with finishes only** (it was 0.9), and
+  otherwise the dominance formula as it was.
+- `opp-finish` is still drawn, so the random stream keeps its shape.
+- **The Win % model plays the same rule** (`mdp-adapter.src.js`, the opponent's forced action): with finishes only, the
+  attack every time (`pf` 1, it was .9), and no positional row drawn from a finish there. The corpus replay that ties the
+  model to the game (`tests/mdp_corpus.test.mjs`, "live routing replay") caught the game changing alone ("unexpected RNG
+  opp-sub-pick"). Win % at the three seats now counts the opponent's turn as it is played.
+  - **And upstream of them, by one point** (the map reader of PR #464, v1.301.2's follow-up). A card whose move leads
+    into one of the seats is valued with the opponent's turn there, so it moves too, by one point. The bars at the seats
+    move by one point:
+
+    | ruleset | where the player stands | the card | the card's Win % | the bar at the seat |
+    |---|---|---|---|---|
+    | gi | Cross-Body-Ride bottom | the opponent's Twister Entry | 65 → 64 | 64 → 63 |
+    | no-gi | Inside Ashi bottom | Backside 50-50 Entry from Ashi | 65 → 64 | 64 → 63 |
+    | no-gi | Honey Hole bottom | Grip Break | 57 → 56 | 63 → 62 |
+  - The adapter's exposure pin moved (`b9ebcf…` → `7fc826…`), with a changelog line in `mdp-exposure.src.js`. The change is
+    label-neutral, since opponent rows read no player knowledge.
+  - Measured: emitted before and after, every MDP shard part byte-identical (63 of 63); only provenance hashes and the
+    variants' `mechanicsHash` moved.
+  - Two tests held the old law and now hold the new one, nothing else in them changed: `mdp_adapter.test.mjs`'s
+    submissions-only law (was ".9 attack and .1 full-outcome fallback") and the corpus replay's copy.
+
+**Proof:**
+- **`tests/opp_finish_chance.test.mjs`** sweeps every seat in both rulesets with the app's own walk:
+  - the finishes-only seats are exactly the three listed;
+  - there the chance is 1 (dev's 0.9);
+  - everywhere else it is dev's, byte for byte (`Object.is`).
+- **`opponent-turn-chain.spec.ts`**, at Twister Control with the player bottom and `opp-finish` at 0.95: the defence
+  drill starts, on one of that seat's finishes.
+- **Mutant O1a** (the chance back to 0.9 there): the journey red, and the unit red in both rulesets.
+- **Mutant O1m** (the model back to .9): `mdp_adapter.test.mjs` red, 2 of 11.
+- **Same seeds, the base's build against this one:** the reader of PR #461's seeded sweep (seeds 4471 and 9001,
+  sixteen starts). It met none of the three seats. Everything matched:
+
+  | compared | identical |
+  |---|---|
+  | exchanges | 185 of 185 |
+  | rng draws, tags and values in order | 1,444 of 1,444 |
+  | outcome draws | 183 of 183 |
+  | landings | 177 of 177 |
+  | the opponent's turns | 94 of 94 |
+  | round ends | 23 of 23, same order |
+
+## v1.301.0 — "Your odds" are saved: the player's modifiers kept with their progress and synced (MODS1; the owner's U212 a, 24 Nov 2026)
+
+**What a player sees.** The owner was told "The per-technique overrides under 'Your odds' are never saved: they vanish on
+reload" and answered "Save them". Now:
+- a modifier made in Settings > Your odds (its odds, its pause) is still there after a reload, and on the player's other
+  devices once each has synced;
+- a guest's are kept on that browser, and join the account when the guest signs in;
+- one quiet line under the panel's heading says where they are kept: for an account "Saved with your progress, on every
+  device you sign in on."; for a guest "Saved on this device. Sign in to have them on your other devices." (ruling 3 b);
+- a row's dot, − / + and bin are real touch targets now (40 px, 44 on a phone); they draw as before, and the bin stands a
+  few pixels further from "+";
+- Add does what it did, except that a name already in the list keeps its odds and is turned on (no second row), and past
+  200 techniques, removed ones counted, it says "You have used all 200 slots for odds, counting ones you removed. Edit an
+  existing one, or add back one you removed." (ruling 4; the words MODS1-R1's: no slot ever frees on that account).
+
+**The rulings** (the orchestrator's MODS1-GO, on Part A, `reports/mods.md`):
+1. Where they live: settings keys, `mod:<name>`, one per technique.
+2. A guest who only set modifiers: they join at sign-in and nothing is said (the line speaks of practice).
+3. The quiet line's two wordings, above.
+4. The bound: 200 techniques, removed ones counted. What Add accepts does not change in this PR (a follow-up: accept only
+   a real move's name, which would also bound the keys by the corpus and end silent typos).
+
+**How.**
+- **The shape** (`progress-owner.src.js` above `NG_MOD_PREFIX`): `settings["mod:" + name] = [pct, on, cat, born]`, or `0`
+  once removed, each stamped in `settingsAt` at the press. The settings merge is per key, the later stamp winning, in every
+  build since before v1.252.0, so "the later press on a technique wins, per technique" needed no new merge. A removal is a
+  later press of its own key, so a device still holding the old value cannot bring it back; a key is never deleted (the
+  `0` is the tombstone, CLAUDE.md §6.6).
+- **Why not a new top-level key** (Part A, proved on production's own source): an older build keeps its own first copy of
+  any top-level key it does not know (`_progressExtras`, local-wins) and pushes it back on every pull, the loop PR #452
+  had to back off from. `tests/artifacts/_old_settings_carry.mjs` builds five releases' own app classes from git (v1.252.0,
+  v1.280.4, v1.293.3, v1.294.0, production v1.298.0): each keeps the keys through its load and save, takes a newer
+  removal and a newer modifier at a pull, keeps its own newer edit, merges idempotently and writes no such key itself.
+  Control 1, a local-wins settings merge, fails 2 of 6; control 2, the same keys as a top-level field, is pinned by
+  production.
+- **The app** (`app.src.jsx`): `userMods` is a view of those keys, rebuilt after every load, pull, cross-tab merge and join
+  (`_hydrateProgressBlob` → `_modsFromSettings`) and after every press (`_writeMod`, `_editMod`, `_addMod`). A press stamps
+  past any stamp this device holds for that key (`ngModStamp`), so another device's clock running ahead never beats a
+  later press here. The read never throws: damaged keys are skipped or clamped, and counted (`_modsBad`).
+- **The guest join** (rule 4 of the join): the guest part keeps the guest's live `mod:` keys (a copy with none keeps no
+  settings, so every guest copy saved before hashes as it did); the merge drops every key the account already holds, live
+  or removed (the account wins on a clash, whatever the stamps), and joins the guest's only while the account holds fewer
+  than 200 keys (MODS1-R1; the rest stay on the guest copy); the practice key leaves them out, and `joinGuest` returns
+  `quiet` when only modifiers joined.
+- **One fix found on the way**: `hl()` put the name into `innerHTML` unescaped. Harmless while names lived in one tab;
+  stored and synced, and able to join another account from a shared browser's guest copy, it would have been markup run on
+  every device of that account. Every slice is escaped now.
+- **The touch targets** (`settings-ui.src.js`, the foot of `NG_SETTINGS_CSS`): a centred `::before` of the target on each of
+  the row's four controls; the bin's centre was 35 px from "+", so it stands 6 px (10 on a phone) further off.
+
+**The sync reader's read (MODS1-R1, `reports/review-mods.md`): merge after two fixes, both made.**
+- **F1, two tabs.** The cross-tab store (`mergeExternal`) kept a field of this tab's whole when that field on disk still
+  equalled this tab's base, one top-level field at a time, so `settings` and `settingsAt` came apart: when the other tab's
+  writes took a value A→B→A, this tab's stale value stayed under the newer stamp, and a tie keeps the local copy. A removed
+  modifier came back in one tab for good; dev does the same to an ordinary setting (`dailyGoal` 35 in one tab and 25 in the
+  other, at one stamp). The loop now skips both: each key carries its own stamp, and no settings key is ever deleted.
+- **F2, ties.** A press stamps one past the stamp its device holds, so two devices behind a clock that ran ahead stamp the
+  same, and each kept its own value (65% and 55%). On an equal stamp a `mod:` key is now decided the same on every device
+  (`ngModTieTakes`): a removal wins, then the smaller JSON string. Every other setting keeps today's rule. Part A called
+  this case unreachable by hand; with one clock off, it is reachable.
+- Also: "Add" on a paused name turning it on is pinned (the reader's surviving mutant N4); the join is bounded; the
+  bound's words say it is for good.
+
+**What is accepted, stated in the code.** A device that already pulled pushes its whole record on its next save, as for
+every field, so for a moment the cloud can hold a stale device's old value over a removal; the device holding the later
+stamp heals it at its next pull (`tests/mods_sync.test.mjs` 5). A clock that runs ahead wins until real time catches up, as
+for every setting. An older build holding one side of a tie keeps its own copy, and pushes it only after a pull that
+differs: the heal trickle of PR #452. A modifier made on an
+older build is not saved there (as before); an older build shows no modifiers and plays the move's own odds.
+
+**Bytes** (measured by `scripts/check_payload_budget.py` on this tree, dev v1.300.1 merged, the served app folder emptied
+first): `neural.js` 787,979 -> 791,864 B raw (+3,885: the read, the writers, the bound, the guest join's rule, the tie
+rule, the escape, the line); `neural.eager_gzip_bytes` 389,438 B, +3,892 B over its baseline 385,546 B (v1.299.1), under
+the 5,000 B cap per change and the 400,000 B action level (dev's own v1.300.0 and v1.300.1 growth is inside that figure);
+`settings-ui.js` 28,859 -> 29,185 B (+326: the row's touch targets), which takes the deferred raw total to 564,712 B,
+326 B over its ceiling of 564,386 B: the ceiling moves by exactly that, on the orchestrator's ruling (the owner's limit
+is 600,000 B, U207 a).
+
+**Tests.**
+- `tests/mods_sync.test.mjs` (16, new; the real class, host and merge; devices sharing a cloud that holds data; a clock the
+  test moves): two devices, two techniques and one; a removal against a later edit, both orders; a stale device; a pause
+  against a later step (the row is per technique, not per field); a reload; a press before the first pull; a clock an hour
+  ahead; no `mod:` key for an account without modifiers; every captured older validator; the bound (and N4); damaged keys;
+  two tabs; two accounts on one browser; a full storage; and R1's: the two tabs' A→B→A for a modifier and for `dailyGoal`
+  (17, 18), the reader's tie and a removal-against-live tie, each in both meeting orders (19, 20).
+- `tests/guest_join_safety.test.mjs` M1 to M6 (the real sign-in path; M6 the join at the bound, at 199 and 200).
+- `tests/settings_presentation.test.mjs` (3 new: the panel pressed, the stored name as text and the bound's line, the two
+  wordings; the harness now prepends `progress-owner.src.js`, as the bundle does).
+- `tests/progress_owner.integration.test.mjs`: one assertion changed, not loosened: "`userMods` is undefined on the new
+  account" became "its list is exactly []".
+- `e2e/journeys/mods-saved.spec.ts` (new): at 1440 by mouse and 390x631 by touch, every press is stored and a real reload
+  brings back the row, its odds, its pause and the roll's chance; a removal stays removed; each control's target answers
+  to it at every edge and its drawn size equals a control frame's.
+- **Mutants**, each alone with a clean control before and after: slice 1, 9 of 9 killed; slice 2, 8 of 8 killed; slice 3,
+  the bin's spacing taken out, killed at both sizes ("+"'s right edge answers to the bin); R1, each fix taken back alone,
+  6 of 6 red (F1 at the save in 17 and 18: for a modifier the tie rule alone would heal it at the next pull, so the read at
+  the save is the one that pins F1; F2 taken back or its order flipped; N4; the join unbounded; removed keys uncounted at
+  the join).
+
+## v1.301.2 — "N due" counts only what can be asked (DUE1; the orchestrator's DUE1-GO, 24 Nov 2026)
+
+**The fault** (found by the questions study, measured in DUE1). A question a content pass reworded or retired keeps its
+schedule row for good, since nothing deletes one: `_pruneStaleGrades` heals a deck's grades when its chunk lands, but not
+its schedule, and the cloud merge keeps every row. So the row came due on its ladder, could never be asked, and
+`dueCount()` counted it for ever. It counted in:
+- "Everything owed, oldest first · N cards";
+- the drawer's dot;
+- `openDueSession`'s gate;
+- analytics `due_remaining`.
+
+Measured: of the 21,199 distinct questions a player could hold rows for before v1.182.2 (the decks emitted at
+`90ceb6207^`), 10,679 (50.4%) are in no deck on dev. A player who answered 300 cards then carried about 150 phantom due
+cards.
+
+**The fix** (count-side; nothing stored changes, no row is deleted). `duePool` skips a row the app KNOWS is retired
+(`_rowLive` false), read per question as the planner files one:
+- a deck the manifest no longer has: retired (the rating's `unknownDeck`);
+- a shared question: live while the manifest's index lists it. The planner asks it at its home deck even when the due row
+  sits in a deck the index no longer lists. The rating, reading per row, would book that row retired: the one place the
+  two readings differ.
+- any other question: its loaded deck's cards say it, or else its deck's live set (`_ratingLiveNow`, 16 bits).
+
+A row not known yet (no live set, deck not loaded) stays counted, as the rating counts it. The live set is read once the
+drawer has opened, and Master the game loads the decks it owes. So the dot and the owed door are true by their existing
+paints. A first build added a repaint at the live check's landing; its mutant survived, so it was taken out.
+
+**Tests:**
+- **`tests/due_count_live.test.mjs`:** one player state (six live owed cards, four retired, one row in a gone deck, a
+  shared question filed elsewhere, two not owed). `dueCount()` equals the planner's own owed cards (`ngPracticeItems`,
+  `ngMasterOwedIn`'s test) with the live set (7), on a fresh page (11) and with every deck loaded (7). Dev counted 12.
+- **`e2e/journeys/due-count-retired.spec.ts`:** every due row retired: once the drawer has read the deck the dot is out,
+  and "Everything owed" is not offered (1440 by mouse, 390 by touch). One live due card among them: "Everything owed,
+  oldest first · 1 card".
+- **Mutant D1** (`duePool` without the check): the unit red in all three states, the journey 3 of 3.
+- **One old assertion changed with its reason:** `tests/due_cover.test.mjs` (v1.172.0) expected a ghost deck's row
+  counted ("the wire, not the manifest, is its domain"). It now expects it not counted.
+
+**O1's follow-ups** (the map reader of PR #464), the first commits of this version:
+- the v1.300.2 entry names the 1-point Win % moves upstream of the three seats;
+- the Twister Control journey's finish draw is also rigged at 0.999; O1a is red at both.
+
+## v1.301.3 — The save lines: four quiet lines for a guest, each where he has just made something (SAVE1; the owner's U215 a, 24 Nov 2026)
+
+**What a player sees.** The owner asked on 23 Nov to "rethink feat-save-offer a lot better"; the orchestrator proposed four
+quiet lines, each at the moment a guest has just made something he would lose, each naming that thing, never a modal and
+never in the way of play, and the owner said "Go" (U215 a, 24 Nov). In the drawer, for a guest only:
+- **his belt:** the first day his number shows, under the belt row: "Your belt lives in this browser only." [Save] [✕]
+- **his first list:** once it holds a technique, on its own row: "Kept in this browser only." [Save] [✕]
+- **a session done:** in Master the game's Done card: "Today's 20 answers are kept in this browser only." [Save] [✕]
+- **a later day:** over the badge: "In this browser only: 86 cards, 2 lists and your blue belt." [✕], and its Save is the
+  badge's own Save beside it (that pill now reaches 44 px tall, by an `::after`, with no visible change).
+Save opens the sign-in there already is (`openAuth("create")`). One line on screen at a time; each at most once a local
+day; a ✕ hides that one for a week; never for an account (or one played offline), and gone for good once anyone has
+signed in on the browser.
+
+**What was rejected before, and not rebuilt.** The G6 build (`feat/save-offer`, never merged) put four variants of one
+offer at the finish moment, behind a URL switch, with an open state that held the next roll. None of it is reused: no
+variant switch, no modal, no pause, nothing at the finish.
+
+**Decisions taken here, each said in the PR.**
+- **"this browser", not "this device".** The draft said "on this device only"; the progress is in this browser's storage,
+  so another browser on the same phone has none of it. The words say what is true.
+- **An empty first list gets no line.** `ngListsNormalize` drops a list with no items at the next load ("an empty list is not
+  a list"), so it is kept nowhere; the line comes when his first technique goes in.
+- **On a later day the badge's line says it, not the belt's.** Both are met on opening the drawer; the badge's names the
+  belt too, so a day carries one of the two. The belt's is therefore his first day's line, which is what "the first time
+  his number appears" asked.
+- **A moment takes the slot; a line come upon does not.** A list made or a session done replaces a belt or badge line on
+  screen (that one is spent for the day); a belt or badge line never replaces another.
+- **The mark** (`bjj_save_lines`, approved by the orchestrator before building): a plain browser key, never in the blob,
+  never a setting, never synced. `{in, belt, list, done, badge}`, each line two local epoch days [shown, hidden], under
+  100 B. A ✕ and a sign-in write it at once; a showing is written when it ends (the drawer closes, the page hides, the app
+  goes), so an open drawer writes nothing, which is what `belt-row.spec.ts` and `master-cloze.spec.ts` compare storage
+  across. Unreadable storage shows no line.
+- **The list's line stands under its row, not inside it (found by the area journeys):** inside, it made the row two lines and a
+  press on its words opened the list (lists-menu.spec.ts), and it moved lists-drag.spec.ts's drop targets. Under the row,
+  as a sibling, both are green.
+
+**A LOSS, by ruling (SAVE1-R0, the orchestrator, 24 Nov): the save toast is deleted.** What it was: `maybeShowSaveHint`, one
+muted announcer toast, "Save your progress / Open the sidebar to keep it", with a `save_hint` beat. When it fired: once a
+page, for a guest, after his second answered card (`noteCardAnswered`) or his twentieth move (`bumpBounce`, whose only
+purpose it was; both counters went with it). Why: the four lines say the same thing where it is true, its second line no
+longer was (the sidebar keeps nothing; the account does), and five nudges were one too many. What replaces it: the four
+save lines above. Its tests: pane-law.spec.ts's "the save nudge asks for the pane instead of forcing it open" became
+"answering cards never opens the pane, and nothing outside it asks to save" (the law's half, at the same threshold), and
+sidebar.spec.ts's two toast halves ("a guest still gets the one save toast", "no save toast for a signed-in player") left
+with it; the lines' signed-in half is save-lines.spec.ts's. `bumpBounce` also left four unit stub lists (mdp_adapter,
+mdp_corpus, seat_staging, submission_states). The Forward catalog's two mock frames of the toast stay, as that mock keeps
+retired rows, and its comment calling it live now says it is retired; `tests/artifacts/sidebar_capabilities.md` row 133
+reads REMOVED. Mutant (the toast put back): the pane-law test is red.
+
+**Pinned by** `e2e/journeys/save-lines.spec.ts` (8 tests, 1440 by mouse and 390x631 by touch), with one mutant per line,
+each red on a named test against a green baseline: M1 belt (`_paintBeltRow` stops placing the line), M2 list (the line on
+an empty list), M3 done (the Done card stops asking), M4 badge (a ✕ hides for 1 day, not 7).
+
+## v1.301.4 — The content bot adds flashcards and never rewords one; no named coach as a style (CARD1-S1a, 24 Nov 2026)
+
+**Why.** A card's progress (its grade and its review schedule, for every player) is keyed by a hash of its exact question
+text (CARD1). So the weekly content bot's "Add/Improve flashcards" reset every card it reworded, for everyone, every
+Saturday. Until the card key ships (CARD1 slice 2, waiting for the owner), the bot only adds.
+
+**What changed** (scripts only; no content file, no regeneration):
+- **`scripts/regenerate_content_json.py`**, the flashcards sections of the position, transition, submission and principle
+  prompts:
+  - keep every existing flashcard's `question` exactly as written, character for character: never reword, shorten,
+    merge, split or delete one ("A changed question resets every player's progress on that card");
+  - an existing card's `answer` may be corrected;
+  - add new cards only up to the deck's range;
+  - each new question at a soft 70 characters where the meaning holds, never over the schema's 100.
+
+  The heading reads "Add flashcards", and the reason is a comment at the prompts. `check_prompt_templates()`: 6 templates,
+  0 errors.
+- **The owner's archetypes-only rule:**
+  - `scripts/rewrite_questions.py`'s style line named two real coaches; it now reads "a patient coach explaining to a
+    white belt";
+  - the content bot's EXPERT_GUIDELINES named three real coaches as "Perspectives"; they are now a systems coach, a
+    competition coach and an innovator;
+  - `scripts/draft_curriculum.py`'s rubric named one; it is now "a systems-minded curriculum designer".
+- **Kept on purpose, each with its reason in the guard:**
+  - `scripts/source_clips.py`, whose footage to search for;
+  - `scripts/calibrate_probabilities.py`, the calibration panel's personas: changing them changes future calibration
+    numbers, which is the owner's call;
+  - `scripts/solve_flow.py`, a review note's factual attribution.
+
+**The guard,** `tests/content_bot_prompts.test.mjs` (in the units, so it runs on every push):
+- every flashcards section keeps the rule and the target, and none tells the bot to improve or reword existing cards
+  (sections found counted, none found fails);
+- no file under `scripts/` names any removed coach. The names are held only as SHA-256 hashes, taken from the removed
+  lines' git blobs, and matched against every word pair. A hit names file:line, never the name; a kept file that no
+  longer names anyone fails.
+- **Mutants:** the old heading back → the first test red; the style line back, or the bot's three perspectives back → the
+  second.
+
+## v1.301.5 — A grade is never deleted, and the content bot puts back any question it changed (CARD1-S0; 24 Nov 2026)
+
+**Why** (CARD1). A card's progress is keyed by a hash of its exact question text. When a deck landed,
+`_pruneStaleGrades` deleted the grade of every question the deck no longer held, so a reworded card's grade was gone for
+good. CARD1's recovery (slice 3) needs those grades. And once a card keeps its key through a rewording (slice 2), an
+older build's prune must not be able to delete it.
+
+**The design: a marker, not count-side** (the orchestrator's option 2 of the CARD1-S0 note). The first ruling was to skip
+rows "the loaded deck or the live set says are gone". It could not meet its own test (nothing a player sees changes):
+- after a reboot, grades dev had deleted would count again until the live set landed;
+- in decks dev had never loaded, skipping by the live set would LOWER a player's mastery, gold, score and belt, against the
+  owner's "scoring changes only add".
+
+So:
+- When a deck lands, its stale grades are MARKED gone (`stageGone`, {deck: {question hash: 1}}) and kept in `stage`.
+- The readers that sum `stage` by its keys skip a marked grade, as if it were deleted (`_gradeGone`): `deckMastery`'s
+  unloaded branch (feeding the score, the belt and the map's gold), the deck glyph `seenGlyph`, and the challenge
+  evidence's `recallCount`. Readers by a live card's own key never meet one.
+- **The marker is the browser's own** (CARD1-S0-R1, below): kept beside `<owner>:device` (`ngProgressLocalKey(owner,
+  "gone")`, host `goneRead`/`goneWrite`, read leniently by `ngProgressGoneParse`, which refuses `__proto__`,
+  `constructor` and `prototype`). It is never in the record, never merged, pushed or joined.
+- A marked question live again (a rewording reverted) is unmarked and counts: the one place it differs from a deletion,
+  in the player's favour.
+
+**What it costs.** A kept grade is ~13 bytes in `stage`, synced; it was already stored before the prune would have shrunk
+the record. Its mark, ~13 more plus a deck key per marked deck, stays in that browser's own storage and is never synced. A
+player with 300 cards answered before v1.182.2 keeps ~150 stale grades: ~2 KB in the record and ~3 KB of marks. The most
+extreme record (every card answered before v1.182.2: 10,964 deck rows in up to 2,896 decks) keeps ~140 KB of grades in the
+record and ~250 KB of marks per browser. Nothing prunes either. The record has no size cap (the cloud keeps it as JSON),
+and the browser's ~5 MB per site is far above.
+
+**Proof:**
+- **`tests/stale_grades_kept.test.mjs`** (7). One player and its PRUNED TWIN (the same record with the grades deleted:
+  what dev leaves), read by the same code. Every number is equal after the landing and after a reboot with the deck not
+  loaded and no live set: mastery, the glyph, `recallCount`, `masteredDeckCount`, gameScore, the due count. Also:
+  - the stored record holds the grades and the marker;
+  - a player with no stale grade writes dev's record;
+  - a sync round-trip in both orders, against a fake cloud with no marker, keeps both;
+  - the practice key matches the twin's;
+  - unmarking works, and a malformed marker is dropped.
+
+  Five mutants red: the prune deleting again; `deckMastery` or `recallCount` not skipping; the pull dropping the cloud's
+  marker; the practice key keeping marked grades.
+- **On dev's build against this one, in a browser:** a player with three stale grades and one without; seeded, the deck
+  landed, rebooted from storage, then Master the game. Every number (mastery, glyph, recall, mastered decks, score, belt,
+  due, the map's gold) and Master the game's rows are identical on both builds. The only difference is the stored record
+  after the landing and after the reboot: dev 3 grades, this build 6 with 3 marked.
+
+**CARD1-S0-R1** (the sync reader of PR #468: MERGE AFTER 1 fix). As first built, the marker was SYNCED (union-merged).
+Each browser marks against the deck as IT loaded it, so:
+- a browser on older content (a tab open across a content deploy, or production against the preview on one account) hid a
+  grade live on an up-to-date browser at every pull;
+- a browser that never loaded a deck took the marks and read LOWER than dev: the score in 95 of 100 records;
+- production's build pinned its first copy of the key and pushed it back.
+
+The marker now stays on the device. A record that already carries a synced `stageGone` (the preview's, from this PR's
+first builds; none in production) is ignored, and kept as it is through `_progressExtras`: never deleted by us.
+
+The orchestrator's ruling 2, written where the marker is read (`_gradeGone`): after a pull, a browser that already landed
+a deck keeps hidden a grade another copy brings back. Dev counted it until its next landing (its own climb); this build
+shows dev's settled number, and the two are equal after the next landing. Also from the read:
+- the rating's diagnostic `stageOnly` skips a marked grade;
+- the chunk-count guard is pinned (a partial deck marks nothing).
+
+**R1's proof:**
+- **The reader's `hide.mjs`** ends with A's numbers equal to dev's (mastery 0.571, "4 of 7 met", recall 4), with C not
+  marked on A.
+- **The reader's differential**, run by the seat with a marker store per device (100 records, five batches of 20), on dev
+  against this build: identical after boot, the landing, a second landing, a reboot with and without the live set, a pull
+  and then a landing, and on a device that never loaded the decks after a sync. The marker is in no pushed record (0 of
+  100), so production's build is never sent it. The pull state differs as ruled (dev's climb, 232 deck readings), and the
+  practice key's value differs where stale grades are kept.
+
+  The practice key feeds one decision: at sign-in, "your practice from before you signed in is saved". That differs from
+  dev only for a guest whose only additions are grades on questions gone from decks it loaded. Those grades now join, so
+  the line is true.
+- **`tests/stale_grades_kept.test.mjs`** is rebuilt on per-device stores (11 tests). Eight mutants red: the prune
+  deleting; `deckMastery` or `recallCount` not skipping; the marker written into the record; the marker not read back on a
+  reboot; the chunk-count guard removed; the unsafe-key guard removed; `stageOnly` not skipping.
+
+**CARD1-S0-R2** (the reader's re-read: its three faults closed; MERGE AFTER 1 fix, a test):
+- **The real host's marker store is now pinned.** `tests/stale_grades_host.test.mjs` drives the real class through
+  `ngProgressCreateHost` on a memory storage:
+  - land, then reboot: the marker is read back;
+  - guest → account A → sign out → account B → guest: each owner keeps its own marker;
+  - a storage that throws for the key: nothing throws, and no live grade is hidden;
+  - two tabs, in both orders.
+
+  The reader's three mutants of `goneRead`/`goneWrite` (one key for every owner, never read back, never written) passed
+  every unit before; each is red here.
+- **Two small changes, ruled yes:**
+  - `goneWrite` writes only the deck that landed, over the map the store holds now, so two tabs never drop each other's
+    decks (a mark or an unmark);
+  - `ngProgressGoneParse` builds on `Object.create(null)` at both levels.
+- **Known, and left:** an older build deletes a stale grade at each landing and pushes, and this build's MAX merge keeps
+  the cloud's row and pushes it back. Pushes, never data. It touches only an account signed in on both production and the
+  preview, and ends when production runs this build. Written at the merge line.
+
+**And the content bot's stronger guard** (the orchestrator's ruling, its own commit). `restore_questions`, beside
+`restore_mc` and `restore_clips`, runs after the model answers and before the MC re-merge. It puts back every EXISTING
+flashcard question verbatim, per array:
+- matched first by the same text, then by the same answer (a reword: the question back), then by the same position
+  (reworded with its answer: both back);
+- a deleted card comes back whole;
+- existing cards keep their original order, and new cards follow.
+
+It is a pure function, unit-tested on a recorded content file (`tests/question_restore.py`, 12 cases, run by
+`tests/question_restore.test.mjs`). Mutants: step 2, step 4 and the order each red; step 2 had survived until "a reword
+that also moved" was added. The bot is not run.
+## v1.302.0 — The opponent's "Off" is a no-opponent study (OFF1; the owner's U218 b, 25 Nov 2026)
+
+**Why.** The owner's answer to U218: "b, Two choices: Normal · Off (new)". Until this, "Off" only set the opponent's
+sampled skill (`aiSkill`) to 0: the opponent's position still counted against a move, the 95% cap held, so moves still
+missed, and after every miss the opponent's turn ran exactly as on Normal (OFF1 Part A, reports/mapshows.md). It was a
+weaker opponent, not no opponent; and a belt test started under it ran at skill 0.
+
+**What a study is** (the design of OFF1 Part A's section 2, approved as written). One latch, `_studyRoll`, set beside
+`aiSkill` at both roll starts (`rollFromPosition`, `startRoll`) and kept for the whole roll:
+- every move the player picks lands at its own success destination (`_studyLand`: the first success row that is not a
+  finish, the row `_tableLanding` names, else its finish), with no draw at all: no needle, no `resolve`, no `outcome`.
+  155 of the wire's tables carry two or three success rows, and a study plays the move's own one, not a lottery;
+- so there is never a miss, and the opponent's turn, which only a miss reaches, never comes; an escape picked in a
+  defender seat staged from the map lands too (no `escape` draw, no tap-out); the danger animation needs the opponent's catch, so
+  never shows;
+- no move budget; a finish ends the roll quietly (`_studyFinish`): no verdict, ladder, cascade, slow motion, `roll_end`,
+  countdown or automatic restart, and the board does not step aside. The submission's page and card stay (the card is
+  dealt again: the commit had put it away), the banner says "You finish with X", and the hand's place holds New roll;
+- no threats row and no Win %: not on the cards (an entry's "Works" prints its finish's own chance, which on Normal only
+  the solve gives), not in the value line, not on the win bar, not on the film's row; the Win % solve is never asked for;
+- it earns nothing a roll earns: the roll beats never reach challenges or coins (`NG_STUDY_UNCOUNTED`, filtered in `fx`;
+  the beat is still logged and sounded), it is never filed in Last rolls or counted in today's rolls (not even as "This
+  roll" while it runs), and it writes nothing to the weak-spots ledger (`_noteFlow`: a certain landing is no evidence of
+  a move's odds). The cards the player answers count exactly as before;
+- a belt test never studies: `startBeltTest` sets `_beltTest` before it seats the roll, and the latch reads it.
+
+**Part A's finding.** There is no tutorial roll to exempt: the tutorial overlay went in v1.133.0, and "the tutorial" is
+the White challenges, which tick from ordinary roll beats. By point 4 their roll steps tick on Normal rolls only; the rest
+(read your hand, answer, video, flashcards, roam, lesson) tick in a study as anywhere.
+
+**Settings.** The Opponent row is two choice cards (SETH4's pattern), Normal (Recommended) and Off, each one line. The
+stored value keeps its name (`difficulty` "off" / "normal"): no new key, no migration. A player who had "off" plays the
+new Off from their next roll. The three lines were cut to fit the deferred set's ceiling (settings-ui.js +6 B on dev's
+29,170; the set 564,703 of 564,712); no ceiling moved.
+
+**Normal is the game it was, draw for draw.** A seeded roll (Math.random replaced by a seeded generator before any page
+script; only the DSL's own `land()` rigs) recorded every draw (tag and value), every hand in tray order with each card's
+move % and Win %, the win bar and the beats, picking the first card at each decision, from Closed Guard and from Mount
+(18 decisions each; 158 and 151 draws; 17 hands with a Win % each). Dev's bundle twice: byte-identical (the recording is
+deterministic). This build: byte-identical to dev's.
+
+**Proof.** `e2e/journeys/opponent-off.spec.ts` (11 tests, mouse at 1440x900 and 1074x796, touch at 390x631 with the fold
+claims: a card's move % and New roll wholly on screen and owning their centres) and `tests/study_uncounted.test.mjs` (the
+challenge catalogue classified; the `fx` filter; every table's landing over the whole wire, gi and no-gi, with an rng that
+throws). Every miss in the journey is rigged (`resolve` 0.999), and a Normal control shows the rig misses. Mutants, each
+alone, red at the named test: the study branch in `tensionSweep` removed ("every move lands"); rollFromPosition's latch
+false ("a roll staged from the map", at its no-opponent assertion); the belt-test exemption removed ("a belt test"); and
+the unit's three ("commit" counted, the filter inverted, the last success row).
+
+**Bytes.** neural.js +2,580 B raw, +775 B gzip on dev's; the eager gzip figure is +3,260 B over the accepted baseline
+(v1.301.0) with dev's own share, under the 5,000 delta cap.
+
+**Not done, on purpose.** No "Study" line in Last rolls (the brief's default; not worth it yet). The hand layer put away
+hides New roll with the hand, as it hides the hand; the layer dock brings both back.
+
+**OFF1-R1** (the independent reader of #470: no fault in Normal or in any way into a roll; three small faults a player can
+meet, fixed here, the rest left for the next PR's first commits):
+- the badge's "Today: … rolls" counted a running study (`_paintBadge` read `rollLog` alone; the two Last rolls readers had
+  the latch, the badge did not: one question answered in three places, §6.5);
+- New roll sat in the tray, so putting the hand layer away took it too, the only way on (`_syncHandLayer` keeps the tray
+  shown while it holds New roll);
+- its style wrote `font:600 14px/1 inherit`, which drops the whole shorthand (`inherit` is not allowed inside it), so it
+  wore the browser's button type.
+Pinned in `opponent-off.spec.ts`; the pre-fix app is red at the badge and at the type (the hand-layer assertion follows the
+type and was not reached by that control). Two comments corrected: the value module may still load through its other
+callers (no solve is asked), and an entry's "Works" is priced from where the player stands (24 of 260 no-gi entries differ
+from the Submit % once in, the reader's measure). Left, listed in reports/oppoff.md: the defender seat's escape, the
+ledger, the win bar's Normal control and the drawer's roll count are not pinned; the game-plan panel still models an
+opponent in a study; a capstone left through free roam still holds `_beltTest` (older, Normal too).
+
+**OFF1-R2** (the orchestrator's press on b527e314d: a new guest at 390x631, Off picked in Settings, a reload, a tap on Kimura
+from Mount; a `challenge_completed` and a `tut_step` followed the first move). Reproduced exactly as a journey, it is
+"Read your hand" (`white.coach1`, step `coach1`), completed by `options_dealt`, the hand dealt after the move: a study step,
+counted in a study by design. `commit` fired and "Execute a move" stayed undone. A new guest meets it on the first move
+because a page arrival's own hand emits no `options_dealt` (the reader's arrival holds it). Pinned by name in
+`opponent-off.spec.ts` ("a new guest's first study move…", a guest with nothing stored, the real press and a reload); with
+"commit" counted in a study it is red.
+
+## v1.303.0 — A card keeps its key (CARD1-S2; the owner's U220 a, "a short unique hash key", 25 Nov 2026)
+
+**Why** (CARD1, Part A′). A card's progress (`stage`, `srs`, the undelivered-answer journal, its place in the manifest's
+shared index, the live files) was filed under the FNV-1a of its exact question, so any rewording reset the card for every
+player (the v1.182.2 sweep orphaned 10,679 questions, DUE1). It is now filed under the card's KEY: `k` when the wire
+carries one, else the question's hash.
+
+**The key:**
+- **Content:** a flashcard MAY carry `id` (8 lowercase hex). Every flashcard schema in `templates/` accepts it. It is
+  written once, by whatever rewords the question, as the key of the text it replaces, and never changes after.
+- **graph.json:** carries it (`regenerate_graph.py` `_qa_id`).
+- **The neural emitter:** writes it to the wire as `k`, ONLY when it differs from the question's hash (`_qa_cards`). It
+  files every card by `_card_key` in the shared index and the live files.
+  - In the shared index, a key whose texts all hash to it keeps the old rule to the letter, so the index is byte-identical
+    with no ids. A key under two wordings counts all its slots together.
+  - It refuses a wire deck in which one key is held by two different questions and one of them carries `k`
+    (`_card_key_census`, printed every run).
+- **The app** keys a card by `cardKey(c)` = `c.k` (8 hex) or `qhash(c.q)`, at the 23 sites that keyed a card by its text.
+  The text-taking helpers (`cardStage`, `_cardDue`, `_schedule`, `_bumpStage`, `_sharedDecksFor`, `_cardStageShared`)
+  take the card, or still a text (the rails and the journeys pass one), which reads as its hash. The resident-deck
+  fallback of `_sharedDecksFor` and the session latch `cardDone` go by the key too. `cardDone` is never stored.
+- **The knowledge law** (`ngKnowledgeCardKey`): the grade (`ngKnowledgeApplyGrade`) and the shared lookup
+  (`ngKnowledgeSharedDecks`, and its legacy scan) key by the card, and `creditedQuestions` holds keys.
+  - **The law's pin moves:** the exposure law's `expected.knowledge` (`mdp-exposure.src.js`, with its history line) and
+    its unit's fixture, 19460d… → 9d15d6…. It is label-neutral: the grade is the app's alone, and none of the eight
+    knowledge laws the worker binds changed.
+  - **Measured:** the MDP regenerated before and after, and every shard part is byte-identical. Only provenance hashes
+    (the emitter, gameplay, knowledge-law, model and source hashes) and the two variants' `mechanicsHash` moved. The MDP
+    reads no card.
+- **Unchanged, by design:** the UI's own lookups inside one loaded deck (`c.q === card.q`), which never cross a rewording.
+
+**The tools** (CARD1 slice 1's tools half):
+- **The gate, `scripts/check_card_keys.py`,** runs in ci-validate with `--baseline-ref HEAD^1`.
+  - It checks every flashcards array as it stands: a malformed id fails, and so does one key held by two different
+    questions.
+  - It pairs every card at the base with the working tree's (`_card_key.pair_changes`): by its key; or else the same
+    question (an id dropped or changed); or the same answer, or the same place (a question reworded without its id).
+    Each such fault fails, naming the id to write.
+  - A card deleted or added passes, counted. A new card with an id of its own declares itself another card.
+  - It prints a positive count, and fails on no content, on an unknown base, and on zero cards compared. A file the
+    base's tree does not list is never counted as compared (`git diff` shows no untracked file: found by its own unit).
+- **`rewrite_questions.py`** writes `id` = the replaced text's hash before a question changes, and keeps an existing id.
+  It refuses a rewording that would split one key between two questions.
+- **The bot's `restore_questions`:**
+  - every existing card leaves with its original's id;
+  - an id the model invented is removed, from an existing card or a new one;
+  - a reword found by its answer is put back, as before. With `keep_rewords`, it would instead stand under the old key.
+    The bot's `BOT_KEEPS_REWORDS = False`, and the prompt stays "add, never reword" until the orchestrator says otherwise.
+
+**No content file carries an id in this release.** Proof 1:
+- Dev's emitter (0a4a55e70) and this one, on the same inputs, wrote the same 4,976 files byte for byte: every deck chunk,
+  the manifest's shared index, the two live files, graph-data, curriculum and the rest. graph.json is identical but for
+  its timestamp.
+- 100 seeded records ran through dev's code and this one, with no difference in any number a player sees, any saved
+  byte (but the save's clock) or any journal row. The records had 954 grades (100 on shared cards), unanswered reveals,
+  landings, two reboots, a pull each way and the practice key. The sweep was checked against a broken `cardKey`: it
+  finds the break in 3 records.
+
+**Proof 2** (`tests/card_key.test.mjs`, on the real wire): a shared card is graded on its old text, then reworded with
+its key in both decks holding it, and read five days later.
+- On this build it keeps its grade, its schedule and due state, its answer mode and its shared group, and the deck's
+  mastery holds.
+- The prune marks nothing. Its next grade moves its schedule in both decks, under the key, and nothing is filed under
+  the new text's hash.
+- The control, the same rewording with no key, resets all of it.
+
+**What the older builds do with that record and that wire** (measured on each one's own code): **production (v1.298.0)**
+deletes the card's grade when the deck lands. **Dev (v1.301.5)** keeps it, marked gone on that device. On both:
+- the card reads as new and is asked as multiple choice;
+- the deck's mastery falls from 0.067 to 0;
+- the next grade files under the new text's hash, in that deck only;
+- the old schedule stays in the record, unread.
+
+So no content id may ship until production runs this build (slice 4's precondition): a player on both builds would see
+the older one reset the card, and its grades under the new text's hash count for nothing here.
+
+**The escape key** (`"e" + qhash(label)` in `moves`) is the same class, left for its own slice:
+- its label is clipped from the authored `defensive_options[].action` (`submission_choices.py` `short_response`), so an
+  edit to that prose, or to the clip, re-keys its row;
+- its content home has no id;
+- it is another stored field, with other readers.
+
+**Tests (all in the units):**
+- `card_key.test.mjs`: one rule in three places, proof 2, and the emitter half `card_key_emitter.py`.
+- `card_keys_gate.test.mjs`: the gate on fixture git repositories.
+- `question_restore.py`: six cases on ids.
+- `question_rewrite.test.mjs`: the ids written and kept.
+- `stale_grades_host.test.mjs` test 4: a tab adopts the map `goneWrite` hands back, the reader's last survivor from
+  PR #468.
+- Two journeys' due seams (`answer-mode`, `landcard-modes`) stubbed `_cardDue` by comparing its second argument to the
+  question's text. The app now hands it the card, so the stub matched nothing and the landing asked another, new card
+  (both red on this build's first run). The stubs read the card's question now; no assertion changed.
+
+**Mutants, each red there:**
+- `cardKey` ignoring `k`;
+- the law's `ngKnowledgeCardKey` ignoring `k`;
+- `_sharedDecksFor` by the text;
+- the prune by the text;
+- the law's shared lookup by the text;
+- `k` on every id;
+- the shared index by the text;
+- the live files by the text;
+- the census's refusal removed;
+- the gate's id check, its same-answer step and its zero floor;
+- three of `restore_questions`' id carries;
+- the rewrite's id;
+- the tab's adoption.
+
+**R1, after the sync reader's read of PR #469:**
+- **`restore_questions`** now strips every id the original does not carry, in ANY flashcards array: a new one, an empty
+  one, or a nested one. Before, it walked only the original's non-empty arrays. The schema text the bot is shown leaves
+  `id` out (`_CARD_ID_SHOWN`).
+- **`card_key.test.mjs`** now pins `_rowLive` (test 2b, a card of one deck), the planner's `questions` and
+  `noteCardDone`'s latch, each by the key. `_mcWarmKey` stays unpinned, with the reason in the test's header.
+- **What must hold before the first id** is written in `scripts/check_card_keys.py`'s docstring, under BEFORE THE FIRST
+  ID: the gate's id rule, where it runs, the emitter's text dedupe, `was:`, and the deploy rule.
+
+## v1.304.0 — The one-time carry: the rows v1.182.2 orphaned come back (CARD1-S3; the owner's U220 a, the orchestrator's CARD1-S3-GO, 25 Nov 2026)
+
+**Why** (CARD1, slice 3). v1.182.2 (90ceb6207, "Enforce concise authored flashcard questions") rewrote about half the
+corpus's questions. It reached the dev preview on 10 Sept 2026 and production on 15 Sept (v1.182.13, main 7494c317c); an
+earlier note here said 21 September, which was loose. A card's progress was keyed by its question's hash, so every grade
+(`stage`) and schedule (`srs`) a player had on a reworded card stayed under the OLD key, which no deck holds since (DUE1).
+CARD1-S2 made the key stable from now on; this gives back, once, what that rewrite took.
+
+**The source** (`scripts/build_card_carry.py` -> `neural/card-carry.json`, committed, never hand-edited):
+- three emits, each made by its own commit's emitter in a scratch worktree: 90ceb6207^ (98340ba10, v1.182.1), the
+  rewrite (90ceb6207) and today (3947d4418, v1.303.0; content unchanged since 510d3b25a);
+- per deck, card i of the old emit pairs with card i of the rewrite (all 2,896 decks pair); a changed text gives old key A
+  -> the rewrite's key B. A is carried only if deck d today no longer holds A, and either holds B (direct) or, with as
+  many cards as at the rewrite, holds another card in that place (second hop: its key C). Every key is the card key.
+- corpus counts: 9,553 (deck, old -> new) pairs over 9,320 old questions in 2,585 decks: 9,197 direct, 356 by a second
+  hop. LEFT OUT and counted: 293 in decks gone, 66 not recovered, 0 collisions (an heir that was another card's old text),
+  0 splits (one old key with two heirs IN ONE DECK). 1,002 old questions were orphaned by other changes and are not this
+  carry's. The 48 shared questions reworded differently per deck have one heir in each deck, and each deck's row goes to
+  its own (R1, the reader's F4; the first build left all 102 of their pairs out as "splits"). Part A counted 9,325
+  questions globally; by deck it is 9,320, because a target must be live in the SAME deck.
+- deterministic: two runs on the same emits write the same bytes (`--check` re-derives the committed file).
+
+**The wire** (`write_card_carry`, scripts/regenerate_neural_data.py):
+- every pair is checked against the decks the run emits, by the card key: a deck gone, a target not live, an old key live
+  again, a malformed pair are dropped and counted, printed every run; under half kept, none kept, a split in the source,
+  or two carried decks under one chunk-name hash are REFUSED (a split: one old key with two heirs in one deck). So a target card reworded later WITH its id keeps its pair.
+- data chunks in their own directory, `static/neural/carry/<i>.json` (never `flashcards/`, whose 33 readers skip only
+  `live-*` and `_*`), each under 36,000 B; a deck in file int(fnv1a32(deck key), 16) % n. Today: 6 files, 28,935 to
+  32,965 B, 189,284 B raw, 107,663 B gzip, all 9,553 pairs kept.
+- its descriptor {id, n} rides `curriculum.json` (`cardCarry`), never the pinned `_index.json` (LIVE3). The payload gate
+  counts `carry/` as an on-demand chunk directory; payload-first-hand bans it from the boot path.
+
+**Who fetches, and when** (the orchestrator's ruling 1 on Part A):
+- a record with a schedule row answered before 15 Oct 2026 (production's release plus a month for stale tabs and cached
+  chunks), or a grade with no schedule row (records before v1.105.0 wrote none): a superset of the records that hold an old
+  key, with no fetch to decide, no live set, no eager byte. Only the files its candidate decks fall in are asked for.
+- a guest at its load; a signed-in owner only after a successful pull for that user (pull before write); a local-only bind
+  waits for its pull. One attempt a boot, ten a browser (counted in localStorage, never in the record). Any failure
+  applies nothing.
+- decided by content, per owner on this browser (R1, below): when a need is pending, or the record holds more September
+  rows than at this browser's last successful step. A run over rows already carried is a no-op.
+
+**The step** (`ngCarryApply`, progress-owner.src.js), exactly as briefed: `srs[d][new] = ngKnowledgeMergeRow(srs[d][new],
+srs[d][old], today)`, `stage[d][new] = max(stage[d][new], stage[d][old])`, nothing deleted (the old rows stay, hidden as
+today). A player who answered the new text later keeps that row. This browser's gone mark on a carried grade is lifted. A
+carry that moved nothing keeps the marker on this browser only (no save, so no push).
+
+**The done marker: `cardCarry: 1`, a constant, frozen.** An older build keeps a top-level field it does not know through
+`_progressExtras` LOCAL-WINS and pushes its own copy back at every pull (PR #452's loop; MODS1 Part A). So a marker two
+devices could write differently (a day, a list, the carry's id) could ping-pong between an older and a newer device for
+good. One value cannot differ. Merged as an OR; dropped from the guest part (the account carries its own rows; a guest's
+carried rows join as grades) and so not practice. A later carry, if ever, takes its own key. Since R1 it decides nothing:
+an older build's device keeps it whether or not THIS browser carried.
+
+**All at once (the owner's U222 a, 25 Nov 2026; asked as (a) all at once or (b) the carried rows paced at 5 a day).** A
+carried row is owed by its own schedule from the moment it lands, like any row: a returning player's due count rises by every
+carried row already due, which is most of them (the old ladder's steps up to 60 days have all elapsed since September), and
+Practice asks them due first, as it asks the September rows the rewrite did not touch. Nothing paces them; the seam built
+while U222 was open went with the answer, so every owed reader reads the stored schedule exactly as on dev, and the marker
+holds nothing for pacing. Until the live set lands (the drawer's check) an old row is "not known yet" and stays counted beside
+the carried one, as dev counts it today (DUE1); once it lands the pool holds the carried rows alone.
+
+**The differential** (dev 3947d4418 against this build, the same wire, kept outside the repo as the reader's is): 100
+seeded records, 50 with September rows under real old keys and 50 without, 966 grades, 505 rows carried. Each record: the
+load, its decks landed, 14 acts (mc, recall, expiry, right and wrong, a legacy credit, a reveal left unanswered), two
+reboots, a pull, the pull then a landing, the practice key, another device's pull, a second tab merged back, a guest join.
+Three arms: A dev, B this build, C dev on the record with the carry pre-applied.
+- without September rows: B == A on every reading, 0 fetches, 0 markers;
+- with them: B == C on every reading but one kind, named below; all 50 marked; the B-vs-A differences are the carried rows
+  and what follows from them (mastery, stage, due, the answer mode, the glyph, score, recall, rating, mastered decks, the
+  journal rows, the record);
+- at the step no reading is lower in B than in A, but one mastery read 0.5666666666666665 against 0.5666666666666667: the
+  same sum in another order, 2e-16. (Measured before R1's F3, which lowers two kinds of reading to the deck's own true
+  value; the claim since is NO READING BELOW THE DECK'S OWN TRUE READING: R2, below.)
+- THE ONE KIND (13 of 50 records, 26 stage readings, all at the guest join): the account's own carry runs over the joined
+  copy (the guest's marker does not join), and `stage = max(stage[new], stage[old])` raises a carried card the player
+  MISSED after the carry back to its September stage, because the old row stays. Its schedule keeps the later row, so the
+  card is still due when the miss set it. It is what the app's stage MAX does at any pull from a copy holding a higher
+  stage. Left as briefed, for the orchestrator's ruling (one line: carry stage only where the target has no schedule row
+  answered after the source's).
+
+**Older builds** (tests/artifacts/_old_carry_marker.mjs, each release's real class from git): production v1.298.0, dev
+v1.301.5 and v1.303.0 each write the marker and every row back on load and save; take the cloud's marker into a copy
+without it and keep their own against a cloud without; merge idempotently; never write the marker. An older device that
+has not carried and this build's device that has, pulling in turn from one cloud, push once and then never (1, 0, 0, 0,
+0, 0), the cloud ending with the marker and every row of both: 21 of 21. Its control, this build writing a marker that
+differs at every save, keeps pushing (1, 1, 2, 2, 2, 2).
+
+**Tests:** tests/card_carry.test.mjs (15: the dates test, the files, the step, a guest's load, an untouched guest, a
+record with nothing reworded, pull before write, failures and the bound, done is done, a target reworded later with its
+id, the gone mark, the marker, all at once, late rows) and tests/card_carry_build.py (11: the generator on fixture emits, the
+emitter's checks and files, the committed source). Mutants, each red: the merge's direction, the marker never written,
+pull before write removed, the left-out splits carried, the tries bound removed, the late-rows rule removed, the
+emitter's split refusal removed, the emitter's target check and keep floor removed, the generator's collision check removed.
+
+**Payload** (check_payload_budget.py on the final build, the served app folders moved aside first; payload-first-hand):
+- the carry ships no eager byte and no deferred one: its 6 files are on-demand chunks (largest 32,693 B of the 40,000 B
+  ceiling), fetched only by a record the dates test names;
+- eager gzip 394,390 B: +1,523 B on dev's 392,867, all of it the carry's code (neural.js +4,521 B raw); deferred 564,703 B,
+  dev's own, under its 564,712 B ceiling; the first-hand core 413,933 B. No ceiling and no baseline moved.
+- Against the policy's v1.301.0 baselines the two delta-capped figures now read +4,894 of 5,000 (eager) and +4,948 of 6,000
+  (the core): the next app change meets the caps, so a checkpoint at dev's level is due (the orchestrator's call).
+- A first build with the U222 seam still in measured 564,727 B deferred (+15 B, the seam's call in master-list.src.js); it
+  went with the seam.
+
+**Journeys** (the touched ones, by the build lock, never the full suite): the 56 that seed a record's grades or schedule
+and assert on pushes, requests or the stored record, the fake-cloud ones, payload-first-hand, due-count-retired and
+guest-join: 799 of 799 on the final build (batch A, 360, also on the build before the seam went).
+
+**The build census** (`validate:build-shape`, PR only): the 6 carry files move `static_files` and the JSON class counts;
+they are re-seeded by a guarded capture, never by hand. The app rows are re-seeded (`validate:build-shape:app`).
+
+**R1, after the sync reader's read of PR #471** (the step sound over 1,200 fuzz seeds: no row lost, no stage down,
+idempotent, no #452 loop; MERGE AFTER 2 fixes):
+- **(F1) Decided by content, per owner on this browser, never by the synced marker.** The reader's traces (seeds 26 and
+  75)
+  showed a device that can miss its own September rows for good: the marker arrives in a pull, its own attempt failed or
+  was spent that boot, and from the next boot it read "done". Now each browser keeps, per owner and never in the record,
+  `{n, pending, tries}` (`<owner>:carry`): it carries when a need is pending, or when the record holds more September rows
+  than at its last successful step. A pull that grows the count makes the need pending at once, answered rows bring `n`
+  down, and a fresh browser fetches once. Tests 15 and 16 replay the two traces; 18 the count followed down.
+- **(F2) The bound:** ten answers from the SERVER that were not a carry, per owner, cleared by a success. A network
+  failure,
+  or a browser offline, is no try. Ten offline openings then one online carries, and a guest's spent tries do not bind an
+  account (test 7).
+- **(F3) The due badge counted each carried row twice until the live set landed** (the reader: 492 for a true 298). Each
+  carried old key is now marked gone on this browser, and `_rowLive` reads a gone-marked row as not live: 298 for 298 on a
+  fixture where the double count read 448 (test 17). The marks are written one deck at a time, because `_goneSave` hands
+  back the store's map (a first build marked one deck of many).
+- **(F4) The 48 shared questions reworded per deck are carried**, each deck's row to its own heir; only a split inside
+  one
+  deck would stay out (there is none).
+- **The stage MAX at a second run ships as designed** (the orchestrator's ruling, on the reader's measure: the one-liner
+  withholds the September grade on the most active players' cards, 270 pairs against 7).
+- Mutants, each red: the pending flag never set, the pull's growth rule removed, a network failure counted, the tries per
+  browser, a success not clearing them, the old keys not marked, `_rowLive` not reading the marks, the count not followed
+  down, the synced marker deciding again, the split rule global again, the emitter's per-deck refusal removed.
+
+**R2, after the sync reader's re-read at beb63d38f** (every fix holds over 1,200 seeds), tests and words only:
+- **The survivor: "the carry state kept per browser, not per owner"** (the real host's `carryRead`/`carryWrite` keyed per
+  browser) survived every unit, because `card_carry.test.mjs`'s `boot` keys the state in the test and never runs the host's
+  own key. Test 7 now ends on the REAL owner host
+  (`ngProgressCreateHost`, the test's `hostBrowser`, one memory storage, a reload a new host over it): a guest spends ten
+  server answers and an eleventh opening asks for nothing, then an account signing in on the SAME storage fetches and carries,
+  and each owner's state stays under its own key. Both forms of the mutant (the guest's key for every owner; one fixed key)
+  are red at test 7 alone, at "the account fetches the carry files"; 19 of 19 clean before and after.
+- **The claim, restated (the orchestrator's ruling): NO READING BELOW THE DECK'S OWN TRUE READING, not "no reading
+  lower".** The badge fix (F3) lowers some readings at the step: deck mastery on a deck not opened since #468, and the due
+  count before the live set, wherever dev itself counts a carried row twice. Each lowered reading equals the deck's own true
+  value once opened, and dev makes the same drop at that deck's next landing. Restated in `app.src.jsx` (above `_carryState`)
+  and in test 4, which now also asserts it: the deck's mastery after the carry, before it lands, is not below what it reads
+  once opened. The differential's "no reading is lower in B than in A" (above) predates F3.
+- **Its optional (the prune also marking schedule-only keys) goes to a follow-up**, not this PR.
+- `app.src.jsx`'s comment moves the four MDP-bound bundles' hash (the manifest's `gameplayHash` digests its raw bytes), so the
+  app rows are re-seeded in their own commit; no content path moves, and the capture's content proof stands.
+
+
+## v1.304.1 — A tab switch never stops, restarts or rewinds a video (VIDTAB1, 27 Nov 2026)
+
+**Why.** The owner, 27 Nov: "omg i just noticed the youtube video stops when i go to another tab , why, how, pls fix it".
+The rule (the orchestrator's, from his words): a tab switch never stops, restarts or rewinds a video; only the player's
+own pause, closing it, or leaving the page does.
+
+**What stopped, measured in a real browser with two tabs.** Playwright cannot hide a page: it turns on DevTools focus
+emulation for every page it drives, and that keeps a background tab reading `visible` (measured: Playwright's Chromium,
+Chrome and Firefox, headless and headed on a private Xvfb display, by `newPage` + `bringToFront`, `window.open` and a
+minimised window, all read `visible`). So the repro drives Chrome over raw CDP: tab A on the app, then
+`Target.createTarget` opens a second tab in the foreground. Tab A's own `visibilitychange` listener recorded `hidden`,
+and `visible` again after `Target.activateTarget`. Each video was started by a real press (`Input.dispatchMouseEvent`,
+or `dispatchTouchEvent` at 390x844 with touch emulation), the real providers played (Bunny for the course intro, the
+only provider of all 67 authored intros; YouTube for a technique clip), and the video's own `currentTime` / `paused`
+were read inside the provider's cross-origin frame (an auto-attached OOPIF session). Google Chrome 145.0.7632.75,
+headed on Xvfb; 6-8 s on the other tab.
+
+| what, on dev 0e3fcf1ad | while on the other tab | back on the app tab |
+|---|---|---|
+| course intro (a System's drawer), 1440 and 390 | the player is GONE at once (`_onVisHide` -> `_stopSystemPreview()`) | a NEW player, from 0:00, muted (`_renderPaneBody()` remounted it) |
+| technique clip in the theater, with sound, 1440 and 390 | same player, kept playing (its clock moved 7.4 s from the last read before the switch to 6.6 s into it) | same player, still playing |
+| technique clip, MUTED (by the player API) | same player, PAUSED by the browser | same player, resumed where it paused |
+
+The clip was never the app's: nothing in the app pauses it on a hidden page. The muted pause is CHROME's own, proven on a
+plain `<video>` with no provider code (a VP8+Opus webm recorded in the page, one copy muted, one with sound, the same
+tab switch): Chrome 145 and Chromium 149 both paused the muted copy at once and resumed it on return, and played the one
+with sound throughout. No code here works round it. Phone browsers were NOT measured (no phone on this box); a phone's
+own rule for a video in a background tab is likewise the browser's.
+
+**The fix** (`neural/src/app.src.jsx`, `neural/src/system-preview.src.js`, `scripts/system_guide_media.js`):
+- `_onVisHide` no longer calls `_stopSystemPreview()` on `hidden`. Kept: the Undo release, the flush, `_csAbandon`, and
+  on return the hand repaint. The return re-renders the System pane only when it holds NO media
+  (`!this._systemMedia`): that re-render came with the hidden stop in v1.190.0 to remount it, and round a live player it
+  kept the iframe (`keepSystem`) but rebuilt the prose, closing an open Sources fold on every return.
+- `_renderSystemMedia` keeps a live player through any re-render, a hidden tab's included; only a NEW intro waits for
+  a hidden tab (mounted by the return). Its import callback mounts even if the tab hid while the module loaded (with
+  the return now re-rendering only round no media, its `|| document.hidden` would have left the cover for good).
+- `ngMountSystemPreview`'s YouTube `onReady` plays even in a hidden tab (it held one to v1.304.0; Bunny's URL autoplay
+  never did): a muted video there is the browser's to hold. Dormant today, no authored intro is YouTube.
+- The static guide page (`scripts/system_guide_media.js`, shown when the app does not load) had the same exit:
+  `visibilitychange` paused (destroyed) the player and the return mounted a new one. Now only a new player waits for a
+  hidden tab, and the return mounts one that waited. Beyond the brief's two surfaces: same rule, same v1.190.0 origin.
+
+**After the fix, the same two-tab run** (course intro; clip unchanged):
+
+| course intro | while on the other tab (8.6 s) | back on the app tab |
+|---|---|---|
+| muted, as it starts, 1440 / 390 | same player; Chrome paused it at 2.29 / 2.77 | same player, resumed: 5.34 / 5.88 at +3 s |
+| sound on, 1440 / 390 | same player, playing: +8.78 / +9.13 s | same player, still playing: 15.41 / 16.10 |
+
+**Gates.** `e2e/journeys/systems-surface.spec.ts`: the `hidden` exit leaves the destroy loop (back, pane-close and
+pagehide stay); "survives a tab switch" asserts the same iframe element, still present, still `_systemPlayer`, through
+the hide, a re-render while hidden, and the return, with one provider request in all and an open Sources fold still open;
+"opened in a hidden tab mounts when the tab comes back" keeps the waiting case. The page is hidden by hand there
+(defineProperty + a dispatched `visibilitychange`), the harness being unable to hide it. `tests/system_guide_media.test.mjs`:
+the backgrounding half is flipped (same frame through hide, a resize while hidden, and the return; `pagehide` still ends
+it) and the waiting case added (`tabHidden`). Mutants, each red against a green baseline, originals restored and green after:
+
+| mutant | red at |
+|---|---|
+| `_onVisHide` calls `_stopSystemPreview()` on hidden again | systems-surface "survives a tab switch", the count right after hiding |
+| `_renderSystemMedia` stops a live player while `document.hidden` | the same test, the re-render while hidden |
+| the static guide pauses on hidden again (`if (document.hidden) pause(); else init()`) | system_guide_media "...a tab switch keeps it" |
+
+Not mutated, so not claimed as gated: the open-fold assertion, the waiting cases' return mount, and the YouTube
+`onReady` playing in a hidden tab.
+
+**Bytes.** `app/neural.js` 807,309 -> 807,288 raw, 254,685 -> 254,692 gzip -9 (+7, compression noise on a shorter file).
+`system-preview.js` is copied to the site as it is, so its comment-free change is -22 raw. The four MDP-bound bundles
+(`game-model.worker.js`, `game-study.js`, `game-study.worker.js`, `game-values.js`) move by -3..+3 gzip bytes because the
+manifest's `gameplayHash` digests `app.src.jsx`, so the app rows are re-seeded (`validate:build-shape:app`).
+
+## v1.305.0 — A late right answer earns twice the days since its last answer (LATE1; the owner's rule, 25 Nov 2026, ruled U223 b, 26 Nov 2026)
+
+**The rule, his words (25 Nov):** "when answering late, [the] elapsed time in days is doubled, that is the time in days for
+the next repetition space"; "i agree with the edges. also remember the rule where if it's answered earlier, there's already
+a formula for that right which discounts it". On the measured card (U223, 26 Nov): "b, Your rule, no cap". So a right answer
+on or after the due day earns max(one step from the interval it reads, 2 × the days since the last answer); early answers and
+wrong answers exactly as before; no ceiling of ours. The study it was ruled on is LATE1, Part A (a seat's read-only
+simulation, kept outside the repo): it saves 1 to 3% of reviews and costs about a point of recall at each review on the cards
+answered late; a returning player who clears the pile ends knowing more (+9 to +13), a player whose roll answers keep the pile
+full ends knowing less (−14 to −18 from month 9).
+
+**The code.** One small named function, `ngKnowledgeLate(step, elapsed)` (neural/src/knowledge-profile.src.js), called by the
+writer's late branch (`ngKnowledgeNext`). It is the only place the shape lives: the owner is reconsidering the top end (should
+the wait saturate?), and a later shape is a swap of its body. The row keeps its shape; the cell stays one of the seven old
+rungs, so every older build reads the row and climbs from it.
+
+**What a player sees.** A card answered late comes back later than before: a 30-day card answered 10 days late, in 80 days
+(one step gave 60); a 3-day card answered 75 days after its last answer, in 150 (one step gave 7); two years late, four years
+and more. On its due day a card takes one step, except where a step is under double (31 to 89 days): the 60-day card goes to
+120, past the 90 rung (ruled). A day later never earns less.
+
+**What it changes that was a pinned claim.** 23 unit tests in 6 files assumed "at most one step" (the study counted the same
+23). Each is restated in its file. The single values became the rule's values, with the one-step value kept beside them. The
+path searches of schedule_rung and schedule_linear are split by a differential against the captured one-step client
+(tests/artifacts/schedule_onestep_client.json, v1.304.0's writer cut from git; tests/_onestep_client.mjs). On the histories
+the doubled wait never decided, every old claim holds exactly. On the ones it decided, the measured counts are pinned. And 4
+study-engine tests were red only for the knowledge law's sha pin, which is re-pinned: label-neutral, every MDP shard part
+byte-identical with dev's file and with this one.
+
+**Two findings, both properties of the rule itself, not of the code:**
+- THE DOUBLED WAIT COUNTS FROM THE LAST ANSWER, so an early answer restarts it: an extra early answer can leave a card due
+  sooner, after a later late answer, than without it. In the reader's long extra-answer search (whose answers sit up to
+  decades apart), 228,947 of 1,130,994 comparisons came out sooner, the worst by 74,553 days; on time, on the 60-day rung, by
+  up to 30 days (an early answer, then the due day: the card is still early there and takes the 90 rung, where without the
+  early answer it would have taken 120). It never makes the card due sooner at the answer itself (the never-sooner guard),
+  and the next answer never earns less than one step from where the early answer left it.
+- TWO DEVICES OFFLINE: a device that answers without having seen the other's answers doubles the whole wait since the last
+  answer IT knows, and when its push lands first the merge's heal keeps that longer interval: the card ends ahead of the
+  in-time-order copy, never behind (8 days where in order 7; a 60-day card, 300 where in order 210.83). The journal replay
+  gets it right whenever the other device's answer reached the cloud first (tests/answers_before_sync.test.mjs, "a late
+  answer's doubled wait meets an older client's row…").
+
+**Mutants of the rule (commit 1), each applied alone to knowledge-profile.src.js and run against the six schedule unit files
+(schedule_late, schedule_ladder, schedule_linear, schedule_rung, knowledge_profile, answers_before_sync); each turned the named
+test red (with others):**
+
+| mutant | red, named | reds in all |
+|---|---|---|
+| T1 the max dropped (2 × the days only) | "on its due day: one step, except where a step is under double…" | 23 |
+| T2 the factor 2 → 1 | "the 60-day card answered on its due day goes to 120…" | 22 |
+| T3 `>=` → `>` at the due | "the 60-day card answered on its due day goes to 120…" | 17 |
+| T4 a cap sneaked in (the 2,922-day rung) | "very late: twice the days since the last answer, however many (no cap of ours)" | 10 |
+| T5a the early formula touched (its credit × 1.01) | "an early right answer: byte for byte the one-step client's…" | 28 |
+| T5b the early formula touched (the walk's `>=` → `>`) | "an early right answer: byte for byte the one-step client's…" | 10 |
+| J17 (NEXT2-R2's, in progress-owner) the replay's row always taken | "two offline devices, only right answers…" (its new case, rung 180) | 1 |
+
+**The rating's correction (commit 2, the late mark).** Under the rule the rating (and Practice's worth, which reads the same
+function) read a stretched interval as better recall. The row alone cannot say a row was stretched: a 30-day card on its due
+and a 3-day card answered 30 days after its last answer both store `[last + 60, 60, last]`, and every interval value can be
+held by a row written before this build. So a stretched row stores two more numbers after the pair's slot, `[R, I]`. R is the
+interval the one-step schedule would hold after the same answers (the one-step writer run on the row, or on the row its mark
+stands for, so a chain of answers keeps it). I is the row's own exact interval, which is the mark's check. The rating reads R;
+the schedule never reads the mark. An older build's next answer leaves a stale mark that fails its check; a clamped pull fails
+it too. This build's pull merge carries the mark, its heal keeps the longer of the two one-step readings, and a full tie keeps
+the longer reading before the text decides, so a second pull still writes nothing. NOT COVERED: an older build's pull drops a
+cloud row's cells after the pair, so that row reads uncorrected from then on (higher, never lower, never a schedule's day).
+
+Proved: every row the four captured older writers produce, and the rating journey's stored record, reads bit for bit as
+v1.304.0's rating reads it (no rating moves at the update). On one device every card reads as the one-step client reads its
+own row for the same answers: 64,000 of 64,000 readings equal, over 800 histories, srs and moves.
+
+**The rating before and after, the study's four players** (the study's own memory model; the rating as the app reads full
+rows, `ngRatingRecall`; "today" = v1.304.0's one-step schedule):
+
+| player | true recall, today → the rule | rating, today | rating, the rule uncorrected | rating, the rule corrected |
+|---|---|---|---|---|
+| returning, 240 owed, day 180 | 1,433.0 → 1,443.7 | 1,158.1 | 1,174.1 | 1,165.0 |
+| returning, 434 owed, day 180 | 1,466.4 → 1,479.8 | 1,204.1 | 1,223.7 | 1,211.1 |
+| steady, skips 1 day in 5, day 365 | 1,449.5 → 1,458.6 | 1,179.9 | 1,194.7 | 1,187.6 |
+| steady with rolls (qsim policy A, 5 seeds), day 730 | 1,443.9 → 1,417.0 (corrected: 1,445.6) | 1,390.1 | 1,428.0 | 1,384.1 |
+
+(The first three players' rating counts an unseen card as 0 over a 4,000-card world, so it sits far below the truth, which
+counts an unseen card's prior chance; read the columns side by side.) Uncorrected, the rating rose more than true recall: in
+the fourth player by 37.9 points while true recall fell by 26.9. Corrected, it rises less than true recall, or falls a little
+with it. In the fourth player, Practice's order (which reads the same recall) also stops favouring the stretched cards, and
+true recall comes back to today's level (1,445.6 against 1,443.9) while 554 fewer cards are owed at day 730.
+
+**Mutants of the mark (commit 2), each applied alone and run against the schedule, rating, moves and practice unit files:**
+
+| mutant | red, named | reds in all |
+|---|---|---|
+| K1 the rating ignores the mark | "a stretched row reads at the one-step interval…" | 4 |
+| K2 the shadow ignores the prior's mark (no chain) | "on one device, every card reads as the one-step client reads its own row…" | 7 |
+| K3 the mark's check dropped | "the mark checks itself…" | 2 |
+| K4 the pull merge drops the cloud's mark | "the pull merge carries the mark, and the heal writes its own…" | 5 |
+| K5 the heal writes no mark | "the pull merge carries the mark, and the heal writes its own…" | 2 |
+| K6 a full tie without the reading | schedule_linear, "the srs merge…" (a second pull writes nothing) | 1 |
+
+**Payload** (check_payload_budget.py, both builds from clean folders, the same tree with dev's four files and with these):
+eager raw 1,527,230 → 1,528,316 B (+1,086, all neural.js); eager gzip 394,723 → 395,125 B (+402; 4,875 B of room under the
+400,000 B action line). Deferred raw 564,703 → 564,792 B (+89, all gameplan.js, which bundles the rating's corrected reading),
+80 B over its ceiling of 564,712 B, which left 9 B of room: moved to exactly its measured use, 564,792 B, in its own commit at
+the orchestrator's go (LATEGO2, under the owner's standing rule U207 a: 600,000 B, 35,208 B remain). The app rows re-seeded
+in their own commit (validate:build-shape:app); `npm run ci:validate` 27 of 27.
+
+### v1.305.0, LATE2 — the late rule's final form and the ladder's top (the owner, 28 Nov 2026, card U226 a: "The fitted curve: power 1/6")
+
+**The rule.** One function for the whole schedule (`ngKnowledgeLate`): on or after the due, max(step(I), t × min(step(I) ÷ I,
+C(t) ÷ t)), C(x) = x × (1 + (1461 ÷ x)^(1/6)), C(t) ÷ t = 2 up to 4 years. On the due day exactly one step (60 → 90; LATE1's
+first form gave 120 and every on-time step after it a third above his rungs); after it twice the wait where his step at least
+doubles, the step's own multiple where it does not (1.5 × on the 60-day rung), past 4 years the ladder's own step for the days
+waited. The rungs past 2,922 are C(the one before), rounded: 5,525, 9,951, 17,179, 28,571 … (on time 4 → 8 → 15.1 → 27.2 → 47
+years), in all three copies; 1,461 and 1/6 are named constants with their reasons. Built as min(t × s ÷ I, t × M): the study's
+t × min(…) lands 1e-12 of a day above one step on 23,070 of 700,000 whole-day due-day answers past 4 years. Largest gap to the
+exact curve from 4 to 60 years: 0.4036% (2,030 days, 15.9 under). Exact C(x) was not built: Math.pow in every answer past 4
+years is not bound to agree across engines, for at most 0.4%. The brief's day figures 10,472 and 19,917 were the study's
+5,844-day card (on its due, twice late), pinned as such; the chain is 9,951, 17,179.
+
+**Findings.** (1) An early answer restarts the wait the late rule pays: never on a due day now (the rung table's "one early
+answer, then the next, never costs the card" holds on the shipped writer, every rung); after a later late answer a 30-day card
+answered on days 12, 56, 86 is due on 177, with one more on day 19 on 174 (LATE1: 28 days); search: 234,909 of 799,356 decided
+comparisons sooner. (2) Two offline devices: 8 where in order 7; 225 where in order 180 (LATE1 300, 211). (3) An older build's
+pull drops the late mark (unchanged, NOT COVERED). (4) THE PART DAY: a card whose exact due falls inside a day, answered on that
+whole due day, is late by the part day and paid at the step's rate (60.5 → 92.26, one step 91.5); answered on every due day from
+such a start, about 5% above the one-step path (63.8, 101.7, 204.1 for 62.1, 96.4, 193.2); kept as approved (t ≥ I in whole
+days). (5) A check that never ran: "the copies' ladders are the module's" read rows whose pair can never check (4,286 rows, all
+read 1), so a copy left doubling passed; rewritten to a checking pair on every stretch. An older build's row past 4 years reads
+on the curve's line, under a day either way; none exists before 2030. Every row below 4 years, the four captured writers' and
+the rating journey's record, reads bit for bit as v1.304.0's rating: no rating falls at the update.
+
+**Tests.** The one-step baseline is the captured v1.304.0 code on his ladder (`onestepNow`, one substitution checked once;
+`late`, `latePath`). Restated, none removed, in schedule_late (rewritten: due day, continuous form, the top, very late, the
+study's four conditions, the gap, early), schedule_late_mark (3), schedule_linear (5), schedule_ladder (4), schedule_rung (11),
+knowledge_profile, answers_before_sync (the fake-cloud sync: 135 alone, 110 replayed in order), moves_account_safety. The
+journey: a 60-day card 100 days on, by mouse and touch tap, stores [day + 150, 120, day, 0, 0, 90, 150].
+
+| mutant (each alone, green control) | red | named |
+|---|---|---|
+| M1 `min(t × s ÷ I, …)` dropped | 20 | "on its due day: exactly one step…"; srs-late in the bundle (200) |
+| M2 power → 1/2 · M3 power → 0 · M4 start → 2,922 · M10 the writer's ladder doubling | 18 · 19 · 19 · 19 | "the top: past 4 years…" |
+| M5 `>=` → `>` at the due · M6 the max dropped | 11 · 25 | "on its due day…" (M5 by the part day) |
+| M7a early credit × 1.01 · M7b the walk's `>=` | 30 · 11 | "an early right answer: byte for byte…" |
+| M8 rating's copy doubling · M9 progress-owner's | 4 · 2 | schedule_linear "the three readers…" |
+| K1–K6 (the mark, re-run) | 4, 7, 2, 5, 2, 1 | as in LATE1's table |
+
+**The study's four players** (true recall today → LATE2; rating today / uncorrected / corrected): returning 240 owed 1,433.0 →
+1,442.6, 1,158.1 / 1,172.7 / 1,164.7; returning 434 owed 1,466.4 → 1,476.2, 1,204.1 / 1,219.1 / 1,208.9; steady skipping 1 day in
+5 1,449.5 → 1,455.4, 1,179.9 / 1,190.1 / 1,185.5; steady with rolls 1,443.9 → 1,420.2 (corrected 1,440.3), 1,390.1 / 1,432.4 /
+1,380.6, 517 fewer owed.
+
+**Payload** (both trees from emptied folders): eager raw +203 (neural.js), gzip 395,134 → 395,212 (4,788 under the action line).
+Deferred 564,792 → 564,994 (+202: the worker core +79 and game-study.js +79, which bundle the writer whole; gameplan.js +44, the
+rating's ladder copy): the ceiling moved to exactly 564,994 in its own commit at the orchestrator's GO (LATEGO3, the owner's U207
+a: 600,000, 35,006 remain). Follow-up, not done: the two worker bundles carry the schedule writer they never call; splitting it
+out would save several KB but moves the MDP's pinned law file. MDP re-pinned (5e11af…), all 62 shard parts byte-identical to
+LATE1's; the app rows re-seeded in their own commit. `docs/Neural.md`'s sentence trimmed to its ceiling, not the ceiling moved.
+
+### v1.305.0, LATEFIX1 — the late mark tied to its answer; a moves tie settled as older builds settle it (the reader of PR #472, F1, F2)
+
+**F1.** v1.281.0 to v1.304.x keep the cells after the pair (writer on every answer, moves merge, journal replay); their
+answers can bring a card back to exactly the mark's I (a miss, then on-time answers), and the stale [R, I] checked again: a
+rung low for good (60 where the one-step schedule reads 90). The mark is now [R, I, L], read only when L is the row's last; an
+older build's answer always moves last, except a same-day one, which keeps the row or sends it to 1 day. Storage only adds;
+every captured validator takes the rows. Test: an older chain through v1.304.0's writer, moves merge (now captured) and
+replay; mutant L1 red. Mixed fuzz: 0 readings below one step (was 1). The LATE1 and LATE2 finding 3 holds for the srs pull only.
+
+**F2.** One schedule, two marks that both check: the longer reading here, the tail's text on older builds, so the cloud flipped.
+Moves now tie by the text, and a same-day heal keeps the beaten row; srs keeps the reading tie (older srs pulls hold the
+unmarked row; the text tie left 2,118 of 6,000 mixed syncs unsettled). The reader's flip script is the test; L2, L3 red. Sync
+fuzz with four rounds: 0 of 72,000 unsettled (previous head 6). F3, F4: as built.
+
+**Payload.** Deferred 564,994 → 565,009 B (+15, gameplan.js: the rating's day check); the ceiling moved to it in its own commit
+(the orchestrator's GO in advance, U207 a: 34,991 of 600,000 remain). Eager raw +8, gzip 395,212 unchanged (4,788 under the
+action line). MDP re-pinned, its 62 parts identical; the app rows re-seeded last.
+
+### v1.305.0, LATEFIX2 (the reader's re-check): R2 fixed, the srs pull keeps a later build's cells after the mark (pr-pr ties
+36 of 112 unsettled → 0); R3, the pull of damaged mark cells now tested (mutant D6 red). NOT COVERED, R1: two devices still on
+v1.304.x can push one card at each other on every pull; nobody sees it, it costs writes (re_srs_pingpong.mjs). R4, R5: noted.
+Payload: deferred 565,009 unchanged; eager gzip +52 to 395,264 (4,736 under the action line); MDP re-pinned, parts identical.
+
+## v1.306.0 — The opening lands in 3.7 s, and the state's name is one text that travels into its label (OPEN1, the owner, 28 Nov 2026)
+
+The owner, 28 Nov, in chat: "two things, the initial auto zoom in to a randomly selected node should be faster, 1/3 to 1/2
+the time ... and 2) the letters shouldnt fade out and fade in, rather they should be the same component, fluidly from one state
+to another the current node letters should becoming the other e.g. retaining/changing things like becoming left aligned (which
+initially it was centered) so that when zooming in closer align to the left of its composite component".
+
+**Measured first, by seeking** (the game clock pumped 1/60 s, every CSS transition paused and seeked to the game time since it
+began; Mount Top, same rigs; 390x631, 390x844, 1440x900 alike): pick 3.217 s, board 5.217, rise end 7.20, landing 9.20, the
+cross-fade over at 9.417. Peak screen speed (the fastest screen corner) 0.91 / 1.34 / 0.56 screen widths per second, peak zoom
+0.57 ln-width/s, worst per-frame kick 0.20 px. The two texts: the centre block's name (`evCenterRef`, centred, 26-38 px) and the
+map's label (left-aligned beside the orbs, 18/24 px), 27 px apart at rest at 390x631, the one fading out over the other.
+
+**The reading the app corrected.** The brief read "its composite component" as the reader section's heading. The reader's `h1`
+is screen-reader-only on every game page (reading.css); the left-aligned end state is the canvas label, whose role line and
+name share one left edge beside the pair of orbs. So the name travels from the heading into the label.
+
+**Time.** Every opening constant x0.4, rounded to 0.1 s (PICK 1.3, LAND 2.4, RISE 0.8, ANCHOR 0.3, OUT 0.6, KICKER 0.8, NAME
+1.0, HANDOFF 0.7): pick 1.3, board 2.1, rise end 2.9, landing and rest 3.7 s. Peaks x2.5 exactly (2.27 / 3.36 / 1.40 W/s, zoom
+1.42 ln/s, kick 1.25 px), every one inside camera-continuity's bounds. The intro's hand-over was a literal 3.2 inside the
+undirected intro's `el >= 1.6` branch: it is `NG_CAM_OPEN_PICK` for a boot that minted an opening (`_openBoot`), outside that
+branch; a URL arrival keeps `NG_INTRO_HANDOVER` (3.2). A restart differs in one place: its breath out is held to a zoom speed
+(`NG_CAM_OPEN_OUT_SPEED`, 3.2 ln/s, about 1.055 a frame); from a landing it needs ~1.2 s, so scaling that too would zoom out
+11% a frame (over the 1.07 bound), and keeping it with the scaled kicker would raise the board while the camera still pulls
+out. The board now waits for it (`op.kick`, `_openRestartPath`, decided in startRoll), and the landing with it. After a
+round's end the camera is already wide and the kicker decides, as before.
+
+**One name.** The canvas label IS the name from the pick: laid out where it rests and claimed there as on any frame (so other
+names are placed as before), and drawn on its way (`_arriveName`, `drawTravel`): from the centre block's own places for its
+name and role (kept as layout and text, painted by nothing: `data-ng-name`, NG_CAM_OPEN_CSS; the role line on the side it lands
+on), centred and at the heading's size, to its place, size and left edge, on `op.rise`. The kicker fades with the rise. The
+landing's pair layout holds from the pick (the orbs part mid-flight). The seat star stays out until the name rests. Every exit
+reads progress 1: a pause, a drag, a lease, `_endArrival`; reduced motion never travels. A restart's node starts off the screen:
+the name stands at the heading's place until it has a place to go to. Smallest truly-one: a travelling DOM heading would have
+to hand over to the canvas on some frame, because the resting place is canvas.
+
+**Specs.** opening-camera: the clock read from the token (`kick`, `land`), new claims TIME, ONE, TRAVEL, REST, BREATH, EXIT,
+STILL, HIT, the copies counted from each frame's own fillText calls; the one-name cases boot as a fresh visitor
+(`keepTutorial`): the harness pre-completes the White track, the first landing mints a patch whose card covers the band at
+390, and the label rule (no name under paint) withholds the name there. Relaxed, with their reasons and re-proofs: FADE 0.02 ->
+0.1 (the section lays out a few frames after the reveal, 2.5x more of a shorter rise), RIDE counts frames the board shows (the
+hidden loose frames now carry 2-4% opacity), SOFT and the unit's touch-down against their own peak, the unit's velocity and
+zoom-rate continuity as differentials (the braking into the landing changes the rate 0.037 a frame, all smooth).
+restart-notice: hidden lines are not the notice; the new kicker window; I2 at 1.2 / 1.7 s. camera-continuity: 180 directed
+frames. spa-nav (gen): the fresh life's floor 8.1 s.
+
+**Mutants** (each red at its own message against a green control; the mutant scripts are the seat's, outside the repo):
+M1 the clock back to x1 → TIME; M2 the label drawn at rest during the flight → ONE; M3 the name snapped to its rest →
+TRAVEL; M4 a takeover that does not end the flight → EXIT; M5 reduced motion ignored → STILL. The relaxed assertions re-proved:
+the board popping at full opacity → FADE, no ride → RIDE, a zoom landing at speed → SOFT (e2e) and touch-down (unit); a step
+in the zoom rate, a one-frame width jump → the unit's no-step. **The unit's "no velocity step at the pick" was blind** before
+and after the relaxation: the pick frame's pose is the intro's by construction, so a node stopping dead at the pick (U1b) and
+an anchor drift of 1 ms (U1) passed it; it now reads the frame after as well, and both are red. Equivalent, not killable in
+that fixture: the landing width taken at once (its framing equals the estimate there).
+**Counted on the real page** (fillText calls plus the centre block's computed paint, every frame from 0.1 s after the pick):
+before, 73 of 440 instants per viewport show two names (7.72 to 8.92 s, the cross-fade), none show none; after, 246 of 246
+show exactly one, at 390x631, 390x844 and 1440x900.
+
+**Payload.** Eager gzip 395,264 → 396,907 B (+1,643; 3,093 under the action line, +4,040 against the committed baseline,
+inside the 5,000 delta cap), both measured here with `check_payload_budget.py` on the same served site; exit 0. No ceiling or
+baseline moved. `docs/Neural.md`'s paragraph rewritten in place, 27 characters shorter. App rows re-seeded last.
+
+### v1.306.0, OPENFIX1 — PR #474's three e2e-full reds were stale specs, each reading at an instant the old opening set
+
+All three reproduced locally and passed on dev 5cfb6d604's own source; none was an app break. **land-layers** ("the choice
+survives a reload"): `j.land` returns on the game clock, ~6 s sooner at x0.4, before the reader (a deferred module, wall clock)
+had laid out the card it adopted (x 259, then 235 a frame later); `clickByMouse` measured the old spot and pressed the map behind
+the ✕ (`land_q_declined:bg`, the roll closed), so no stamp. Fixed with `readerLayoutSettled()` before the press (CLAUDE.md 6.3).
+**moves-mastery** ("the map's gold", 86 -> 128 against > 129): the landing's ripple still flared the dealt orbs at the
+measurement (18 to go, 7 lit), its light under the gold; the old opening let it finish. Pumped out first: 89 -> 139, dev's
+numbers. **restart-hygiene** ("odds refresh routes back to normal math"): on dev its read compared NO card (the hand was empty,
+the board still faint); at x0.4 it met the opponent's threat cards, whose odds are the authored base by design. Now the
+player's cards only, waited for, a non-empty premise, and the disarmed defense read where it lives: mutant RH (a restart that
+leaves `_defendSub` set) passed every odds read, because both refresh paths now paint the same `choiceChance`; it is red only
+on that assertion. Re-proofs: LL (setLayer forgets the stamp) and MM (no inside gold) red. Survey: 66 spec files that read the
+opening, the centre block or the label, or wait on the opening by time, run locally: 813 passed, the 8 reds legal-pages on the
+borrowed 10 Nov site (identical on dev's source), the 6 generated specs green.
+
+## v1.306.1 — restart-hygiene reads the player's transition cards once every card is settled; map-press presses a node only where a touch is all map (OPENFIX2, 29 Nov 2026)
+
+Dev's push run of e2e-full at d8ad1cfbe (PR #474's merge, run 46223566167) went red on shard 4: `restart-hygiene.spec.ts:88`,
+three own cards "shown NaN". Not a flake: OPENFIX1's rewrite waited until ONE own card showed a number and then read them all,
+while the refresh it calls restarts the choice values ("Calculating…"). Measured on that tree: 11 of 30 red locally; the
+previous spec on dev 5cfb6d604's tree 30 of 30 green, because it compared no card at all. Fixed in two steps, each found by
+running it 30 to 60 times: wait until every own card shows a number that is not stale (`data-choice-stale`, the previous figure
+shown while it updates: 55 shown, 52 true, 1 of 30), refresh, wait again; and compare TRANSITION cards only. A submission's
+Works % is the choice view's figure for the finish and differs from moveChance by 1 to 3 points (Ezekiel Choke 49 vs 48, Can
+Opener 21 vs 20, Heel Hook 27 vs 24, settled), which moves-mastery's spec already allows for by picking a transition; whether
+that difference is intended is left to its owners. The restart is rigged (Closed Guard Top, top seat). 60 of 60 green; re-proofs
+RH (the defense left armed) and PAINT (a card painted one point off) red. Spec only; no app change.
+
+**Then the class, not the next red (the orchestrator, 29 Nov: "Stop fixing one red per CI round").** PR #475's first run went
+red on shard 3 at 2a4a4ac7e: map-press-closes-page, its third CI red. Each red so far had one of three mechanisms. **W**, wall
+clock: the journeys pump the GAME clock, and what a landing sets off on the WALL clock (the reader module and its layout, deck
+fetches, the values worker) finished inside the old opening's ~10 pumps before `j.land` returned and does not inside ~4
+(land-layers, momentum, restart-hygiene's second form). **G**, game clock: the landing's after-effects that the longer arrival
+absorbed (moves-mastery's ripple, restart-hygiene's first form). **T**, a touch is an area: map-press pressed a node centre that
+was map at that pixel and 2-3 px below the collapsed question card; traced at 4x CPU, 3 of 3, nothing moved and every touch,
+pointer and click event of the tap went to the card's ✕ (Chromium's touch adjustment). Which node the spec picks depends on
+where the camera stands at the measure, which the shorter opening changed; DRAW2's CI had met it once before OPEN1. I had read
+it as W twice (OPENFIX1's reader-layout wait, then a full settle) and it stayed red 5 of 5 at 4x CPU with both. Fixed where the
+press point is chosen: `someNode(page, touch)` takes a node for a touch only where a 14 px ring around its centre is all map,
+the ring `bare` already used: 5 of 5 green at 4x.
+
+**W is the app's, measured in real time** (the app's own clock, a fresh visitor, CDP for CPU and link, 390x631, 3 to 8 runs a
+profile). The question card never moved. The Moves row makes two layout moves on every profile and both builds: a visible one as
+the film strip takes its place, and a re-placement when the reader module adopts it. At CPU 1x on a fast link the reader is in
+1.2-1.3 s before the rest and nothing moves after it. At 4x on a fast link the row vanishes and comes back 11-29 px higher AT the
+rest (3 of 3); at 1x on a 400 ms link it is re-placed just after (2 of 3); at 4x on that link it jumps 28-46 px while visible up to
+0.6 s after the rest (5 of 8) and is re-placed 0.7-1.5 s after. Dev's previous opening on that last profile: still after the rest,
+6 of 6, both moves over at least 1.3 s before it. So the faster opening comes to rest before its rows on a slow phone or link, and
+a tap on a move as the board stops can miss it. The journeys pump the game clock faster than any device runs the opening, so the
+suite is always that slow device, which is why W kept turning specs red. A wall-clock settle in `j.land` was built and held (the
+full core suite once 2,111 passed with 9 site-artefact reds, all green on CI's own site; gen 103 of 103; the five red files 265 of
+265 at 4x), and is NOT shipped: it would make the suite model a quick device and hide the move. The recommended fix is the app's
+(the landing holds, bounded, until its rows are placed), for its own PR. G stays in its two specs.
+
+**Survey** (a scan of every e2e/journeys and e2e/gen spec): `land` in 223 files, 14 pressing or reading within three lines of it;
+`boot` 308 and 19; `nextHand` 62 and 10; an `async` page.evaluate awaiting `hydrateDeck(s)` in 20; 40 files land while they route
+or hold a payload. `NG_CPU_THROTTLE=4` (DSL, CDP, off unless set) is how the 4x runs were made.
+
+**Stability, at 4x CPU (`NG_CPU_THROTTLE=4`), 5 repeats each, one worker:** the five files that went red after #474
+(land-layers, map-press-closes-page, momentum, moves-mastery, restart-hygiene) 265 of 265 on this tree; before the touch ring
+(on a tree that also had the settle) 5 of 265 red, all the map-press touch test.
+
+## v1.306.2 — the opening's landing waits for its rows, bounded; a late row takes no tap (OPEN2, 29 Nov 2026)
+
+The orchestrator, 29 Nov (OPEN2-GO): "the board's rest waits, bounded (about 1.5 s; say the figure and why), until the reader
+has adopted and laid out the landing's rows and the film strip has docked; a quick device still lands at 3.7 s; on the bound's
+expiry it lands anyway and the rows must not take a tap until placed (so the worst case is a late row, never a mis-tap); the
+camera must not stall visibly while it waits".
+
+**Why** (OPENFIX2, measured in real time at 390x631, the app's own clock): with v1.306.0 on a slow CPU or link the Moves row was
+still being placed when the opening came to rest: a visible jump of 28-46 px up to 0.6 s after the rest (CPU 4x, a 400 ms
+link, 5 of 8 runs), or the reader module's adoption hiding the row and showing it again 6-29 px off up to 1.5 s after. The old
+9.4 s opening ended after both on the slowest profile.
+
+**The law** (`NG_CAM_OPEN_WAIT_E` 0.71, `_TAU` 0.2 s, `_OUT` 1.2 s; `_rowsPlaced`, `_rowsComing`, `_rowsLate`). After the rise,
+until the rows are placed, the landing moves later at a rate that eases from 0 toward 0.71: the camera keeps easing in, slower.
+Placed means the reader in and every row it adopts adopted (or the reader failed), plus the card's and the hand's boxes holding
+still for a frame (on the wait's first frame placed is enough). Each part was found by measuring, in this order: a first
+version read `layoutFrame`, which the reader has queued on nearly every app frame during the arrival, so it never saw its rows
+placed (the new journey, 12 of 12 red); comparing boxes across the rise's end always saw the ride's last move (opening-camera's
+new QUICK premise: one frame of wait on every quick device); "no reader coming" was read from the reader's state, but the
+landing asks for its reader only once the real hand has mounted (`_queueReader`), so on a slow device nothing was in flight at
+the rise's end and the landing never waited (real time, CPU 4x and a 400 ms link: rate 0, the row jumping 28 px after the rest);
+the wait extended by `_mdt`, clamped to 0.05 s while `now` takes the whole step, so one long frame leapt past the landing (real
+time at CPU 4x: 3.74 s), and it extends by its own step now; and waiting for the card's article hold (D-351,
+`data-reader-pending`) moved a quick device's landing to 3.93-3.98 s with neither box moving: a held row is `visibility:hidden`,
+so no tap reaches it, and it publishes where it stands, so the hold is not part of "placed". Once placed, the rate falls back over 1.2 s, slowly enough that the zoom's
+speed never recovers more than 2% of its lowest; a rate held instead lands up to 1.45 s after the rows, one falling back in
+0.3 s speeds the camera up again by up to 39% (simulated). A rate under 1 always lands: rows never placed land 1.45 s late
+(5.15 s), which is the bound; 1.5 s is the latest the rows were placed on the slowest profile measured. A landing the bound
+ends leaves the rows refusing presses until placed, or until nothing is coming that could move them (`_rowsComing`: never a row
+refusing taps for good), asked at the press itself, a document capture listener, since no frame runs between presses in test
+mode. The arrival's end timer moves with the landing.
+
+**Proof.** Units (camera_opening, 19 of 19): the law on the frame clock, rows never placed land at 5.15 s (1.45 s late, the
+bound) and leave them late; placed at 3.0 to 4.8 s it lands 0.3 to 1.0 s after them, the zoom never stopping and its speed
+recovering at most 1.6%; placed before the rise ends it lands at 3.717 s (3.7 and a frame); a 1 s frame after the rise does not
+land (a mutant of the step back to `_mdt` lands at 3.703 s, red). The journey `opening-rows-wait` (the reader held by
+`page.route`, 390 by touch and 1440 by mouse): W1 the reader released during the wait, the landing waits, the camera never stops
+and no step zooms 25% faster than the one before, no row moves for 1.5 s after the rest, a tap at the rest picks the move under
+it; W2 the reader never released, the landing comes 1.0-1.6 s after 3.7 s, a tap is refused and closes nothing, released, a tap
+picks the move under it. opening-camera: a quick device made explicit (the reader module in before the opening, as a quick
+device's cache has it) and TIME read at the landing the token reached. Both files 3 times: 57 of 57. Mutants, each red by its
+claim: the wait removed (W1, W2, 4 tests), the bound removed (W2: it never lands), the guard removed (W2: the late tap picks a
+move), the rate falling back at once (W1: a step 25% faster). Real time (390x631, the served site, 5 runs a profile): CPU 1x fast
+lands at 3.70 s 5 of 5; CPU 4x fast 4.59-4.99 s; CPU 1x and a 400 ms link 4.69-4.80 s; CPU 4x and that link 5.09-5.34 s, 1 of 5
+reaching the bound (its rows refusing taps until placed); in all 34 runs no row moved after the rest, the camera never stopped
+and never sped up a quarter. Payload: neural.js +510 B gzip (+525 B over every file that changed), eager 397,417 B against dev's
+app's 396,907 B (2,583 B of room to the action line, 450 B to the delta cap). First-hand gzip core 416,971 B against 416,458 B on dev's app (+513 B). The full core and gen suites are
+the PR's e2e-full (the house rule: no local full suite per branch); a local run's count is in the OPEN2 report.

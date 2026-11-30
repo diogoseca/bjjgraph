@@ -55,7 +55,8 @@ const noticeOnTop = (page: Page) => page.evaluate(() => {
     all.forEach((e) => { e.style.pointerEvents = "auto" })
     try {
       for (const el of parts) {
-        const text = (el?.textContent || "").trim(); if (!text || el.style.opacity === "0") continue
+        // a line that paints nothing is not on screen: an arrival keeps its name and role lines as layout only (OPEN1, `data-ng-name`)
+        const text = (el?.textContent || "").trim(); if (!text || el.style.opacity === "0" || getComputedStyle(el).visibility === "hidden") continue
         out.texts.push(text)
         const rg = document.createRange(); rg.selectNodeContents(el)
         for (const r of [...rg.getClientRects()].filter((r) => r.width > 2 && r.height > 2)) for (const f of [0.1, 0.3, 0.5, 0.7, 0.9]) {
@@ -97,7 +98,7 @@ const headingOverArticle = (page: Page) => page.evaluate(() => {
   if (!art?.isConnected || box.style.opacity === "0" || getComputedStyle(art).visibility !== "visible") return out
   const heads: DOMRect[] = []
   for (const el of [a.evcKickerRef.current, a.evcTextRef.current, a.evcSubRef.current] as HTMLElement[]) {
-    if (!(el.textContent || "").trim() || el.style.opacity === "0") continue
+    if (!(el.textContent || "").trim() || el.style.opacity === "0" || getComputedStyle(el).visibility === "hidden") continue   // OPEN1: layout only
     const rg = document.createRange(); rg.selectNodeContents(el); heads.push(...[...rg.getClientRects()].filter((r) => r.width > 2 && r.height > 2))
   }
   if (!heads.length) return out
@@ -204,9 +205,9 @@ const VIEWS = [
   { name: "390x631 touch", viewport: { width: 390, height: 631 }, touch: true },
 ]
 // the samples through the hold (endRound's win: verdict to 6.6 s, "New roll in 3s/2s/1s" at 3.6/4.6/5.6 s, the new roll at
-// 7.4 s with "Restarting the roll" alone for NG_ARRIVE_KICKER, then the reveal and the new position's name)
+// 7.4 s with "Restarting the roll" over the new position's name for NG_ARRIVE_KICKER (0.8 s since OPEN1), then the reveal)
 const HOLD = [[300, "the verdict"], [2500, "the verdict"], [3900, "the countdown, 3s"], [5000, "the countdown, 2s"], [6000, "the countdown, 1s"],
-  [7000, "the countdown alone"], [7700, "Restarting the roll"], [8800, "Restarting the roll"]] as const
+  [7000, "the countdown alone"], [7700, "Restarting the roll"], [8100, "Restarting the roll"]] as const
 
 for (const v of VIEWS) test.describe(v.name, () => {
   test.use({ viewport: v.viewport, hasTouch: v.touch })
@@ -259,13 +260,13 @@ for (const v of VIEWS) test.describe(v.name, () => {
       if (backAt == null && (await state(page)).board == null && vis === "visible") backAt = await sim(page)
     }
     expect(named, "the new roll's opening words were on screen at some sample").toBeGreaterThan(0)
-    // THE BOUND (I2): the article shows again within 3 s of the new roll starting (the rising board leaves faint at about 2.25 s),
-    // and is fully back (the board's styling over) by the end of the rise: the reveal at NG_ARRIVE_KICKER (2.0 s) plus
-    // NG_CAM_OPEN_RISE (2.0 s), so 4.0 s, never later (measured 4.02 s with the harness's 1/60 s frames)
+    // THE BOUND (I2), on OPEN1's clock (x0.4): the article shows again within 1.2 s of the new roll starting (the rising board
+    // leaves faint about 0.1 s after the reveal at NG_ARRIVE_KICKER, 0.8 s), and is fully back (the board's styling over) by the
+    // end of the rise: the reveal plus NG_CAM_OPEN_RISE (0.8 s), so 1.6 s, never later (+0.1 s for the samples' 100 ms steps)
     expect(shownAt, "the article showed again within the samples").not.toBeNull()
-    expect(shownAt! - op!.pick, `shows again ${Math.round(shownAt! - op!.pick)} ms after the new roll started: within 3 s`).toBeLessThanOrEqual(3000)
+    expect(shownAt! - op!.pick, `shows again ${Math.round(shownAt! - op!.pick)} ms after the new roll started: within 1.2 s`).toBeLessThanOrEqual(1200)
     expect(backAt, "the article was fully back within the samples").not.toBeNull()
-    expect(backAt! - op!.pick, `fully back ${Math.round(backAt! - op!.pick)} ms after the new roll started: by the end of the rise (4.0 s)`).toBeLessThanOrEqual(4100)
+    expect(backAt! - op!.pick, `fully back ${Math.round(backAt! - op!.pick)} ms after the new roll started: by the end of the rise (1.6 s)`).toBeLessThanOrEqual(1700)
     expect((await articleOf(page)).scroll, "back at the scroll position it had when the round ended").toBe(before.scroll)
     // the new roll lands: the reader is shown again, where it was
     await expect.poll(async () => { await j.advance(500); return (await state(page)).landed }, { timeout: 30000, message: "the new roll lands" }).toBe(true)

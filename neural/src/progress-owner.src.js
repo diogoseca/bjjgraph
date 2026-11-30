@@ -102,8 +102,10 @@ export function ngProgressValidateBlob(value) {
 // THE SCHEDULE'S EXACT INTERVAL (v1.281.0, LIN1), a copy of knowledge-profile's `ngKnowledgeInterval` (that file's bytes
 // are pinned by the study engine's law hashes, and a group file cannot import): the ladder, one step on along the straight
 // line between rungs, and the pair at `at` read only when it reproduces the row's due day. tests/schedule_linear.test.mjs
-// pins it equal to the original over every row shape the writer makes.
-const NG_PROGRESS_SCHED_LADDER = (() => { const L = [1, 3, 7, 14, 30, 60, 90, 180, 365, 730, 1461, 2922]; while (L.length < 24) L.push(L[L.length - 1] * 2); return L; })();
+// pins it equal to the original over every row shape the writer makes. THE LADDER since v1.305.0 (LATE2, U226 a): his rungs
+// to 2,922 days, then each rung C(the one before), C(x) = x × (1 + (1461 ÷ x)^(1/6)), rounded (knowledge-profile's
+// NG_KNOWLEDGE_TOP_FROM and NG_KNOWLEDGE_TOP_POWER, his numbers, where their reasons are)
+const NG_PROGRESS_SCHED_LADDER = (() => { const L = [1, 3, 7, 14, 30, 60, 90, 180, 365, 730, 1461, 2922]; while (L.length < 24) { const x = L[L.length - 1]; L.push(Math.round(x * (1 + Math.pow(1461 / x, 1 / 6)))); } return L; })();
 function ngProgressSchedStep(ivl) {
   const L = NG_PROGRESS_SCHED_LADDER, n = L.length - 1, x = Math.max(L[0], ivl);
   for (let i = 0; i < n; i++) {
@@ -119,6 +121,13 @@ function ngProgressSchedPair(row, at = 4) {
     if (Math.ceil(last + ivl - 1e-6) === row[0]) return ivl;
   }
   return null;
+}
+// THE LATE MARK (v1.305.0, LATE1), a copy of knowledge-profile's `ngKnowledgeMark` (this group file cannot import it; tests/
+// schedule_late_mark.test.mjs pins the two equal): a stretched row's [R, I, L] after the pair's slot, R its one-step interval,
+// read only when R ≥ 1, R < I, I is the row's exact interval and L (its answer's day, LATEFIX1) the row's last; else null
+export function ngProgressMark(row, at = 4) {
+  const R = row[at + 2], I = row[at + 3];
+  return Number.isFinite(R) && R >= 1 && Number.isFinite(I) && R < I && row[2] === row[at + 4] && ngProgressSchedInterval(row, at) === I ? R : null;
 }
 export function ngProgressSchedInterval(row, at) {
   const p = ngProgressSchedPair(row, at);
@@ -142,7 +151,7 @@ export function ngProgressMergeMoves(local, cloud, today) {
   const tail = r => JSON.stringify(r.slice(4)), ed = r => r[2] + ngProgressSchedInterval(r, 4);
   const first = (a, b) => a[2] !== b[2] ? (a[2] > b[2] ? a : b) : a[1] !== b[1] ? (a[1] < b[1] ? a : b)
     : a[3] !== b[3] ? (a[3] < b[3] ? a : b) : ed(a) !== ed(b) ? (ed(a) < ed(b) ? a : b)
-    : a[0] !== b[0] ? (a[0] < b[0] ? a : b) : tail(a) <= tail(b) ? a : b;
+    : a[0] !== b[0] ? (a[0] < b[0] ? a : b) : tail(a) <= tail(b) ? a : b;   // a full tie: the tail's text, late mark and all, as every build (LATEFIX1 F2)
   const out = {};
   for (const side of [local, cloud]) for (const s in side || {}) {
     const l = (out[s] = out[s] || {});
@@ -156,13 +165,19 @@ export function ngProgressMergeMoves(local, cloud, today) {
       // tests/schedule_linear.test.mjs pins the two equal), the beaten row's own cell kept: a beaten row of the winner's own
       // day as it is, its pair with it (a second pull then writes nothing); one from an earlier day as a fresh anchor at the
       // winner's last, a pair only when that interval is not whole; the winner's answer and its cells after the pair ride
+      // the late mark (v1.305.0): marked only while its reading is shorter than the interval kept (below); the winner's cells
+      // after its mark ride
       const tw = ngProgressSchedInterval(w, 4), to = ngProgressSchedInterval(o, 4);
       if (tw > 1 && to > tw) {
-        const rest = w.length > 6 ? w.slice(6) : [], none = rest.length ? [0, 0] : [];
-        if (o[2] === w[2]) w = o.slice(0, 3).concat(w[3], ngProgressSchedPair(o) ? o.slice(4, 6) : none, rest);
+        // a beaten row of the winner's own day is kept as it is, read as it reads (its own mark, or none: LATEFIX1, the reader's
+        // F2; with the text tie above, the winner's longer reading here could hand the row back on the next pull); a fresh
+        // anchor at the winner's later day reads at the longer of the two rows' one-step readings, as `ngKnowledgeMergeRow`
+        const mw = ngProgressMark(w), mo = ngProgressMark(o), own = mo === null ? to : mo, R = o[2] === w[2] ? own : Math.max(mw === null ? tw : mw, own);
+        const rest = w.length > 9 ? w.slice(9) : [], mark = R < to ? [R, to, w[2]] : rest.length ? [0, 0, 0] : [], none = mark.length ? [0, 0] : [];
+        if (o[2] === w[2]) w = o.slice(0, 3).concat(w[3], ngProgressSchedPair(o) ? o.slice(4, 6) : none, mark, rest);
         else {
           const A = to;   // the beaten interval as read, not rounded (v1.281.3, as `ngKnowledgeMergeRow`)
-          w = [Math.ceil(w[2] + A - 1e-6), o[1], w[2], w[3]].concat(Number.isInteger(A) ? none : [A, w[2]], rest);
+          w = [Math.ceil(w[2] + A - 1e-6), o[1], w[2], w[3]].concat(Number.isInteger(A) ? none : [A, w[2]], mark, rest);
         }
       }
       l[mv] = w;
@@ -334,7 +349,7 @@ export function ngProgressJournalAfter(journal, replay, drop) {
 // signs in next receives what was practised signed out there, a second account too: the owner's pick, knowing that.
 // The rule (`ngProgressGuestMerge`) is the cloud pull's own merge (`_mergeProgressBlobs`: MAX, union, add-wins) with two
 // changes that make it ONLY ADD (his standing rule: no account loses a %, a boost, gold or a belt):
-//   1. the guest's settings never move (`settings`, `settingsAt`, `updatedAt` are dropped; `openAt`, the open rule's
+//   1. the guest's settings never move, its modifiers apart (4) (`settings`, `settingsAt`, `updatedAt` are dropped; `openAt`, the open rule's
 //      stamp, is left out of the part's hash and practice key but joins the merge as the earlier stamp, see
 //      `ngProgressGuestPart`), as the old Import did:
 //      the account's email consent, ruleset and goal stay the account's;
@@ -348,6 +363,10 @@ export function ngProgressJournalAfter(journal, replay, drop) {
 //      the ledger then kept the 6 newest device partitions (NG_FLOW_CAP, 32 since v1.262.11), so a guest partition added
 //      to an account already at the cap pushed its oldest out (the second reader: 60 rolls became 51). The guest's partition joins as itself while there is
 //      room or while the account already holds it; at the cap it is not joined (its rolls stay in the guest copy).
+//   4. the guest's modifiers, "Your odds" (v1.301.0, MODS1), are the one setting that moves, and only into a technique the
+//      account has no key for, live or removed: the account wins on a clash (`ngProgressGuestMerge`; the part keeps the
+//      guest's live keys, `ngProgressGuestPart`); and only while the account holds fewer than NG_MOD_CAP keys (MODS1-R1). They are not practice: a copy holding only modifiers joins them and says
+//      nothing (`joinGuest`'s `quiet`, ruling 2 a). tests/guest_join_safety.test.mjs M1 to M5.
 // Every other field of that merge already only adds (prep/rec/stage/days MAX, belts.held MAX and won union,
 // badges/coins/explored/tut union, challenges MAX progress, lists add-wins). Units, `belts.won` records, `dayLog.w` and
 // fields from later builds keep the account's value where it has one: the account's value AFTER the first pull, i.e.
@@ -357,6 +376,65 @@ export function ngProgressJournalAfter(journal, replay, drop) {
 // longer turns the account's mature card into one day, and a guest's miss still brings it back. The rating reads the
 // schedule's interval since v1.279.0, so a shortened row cost a player rating. tests/guest_join_safety.test.mjs,
 // tests/answers_before_sync.test.mjs.
+// ═══ THE PLAYER'S MODIFIERS, "Your odds" (v1.301.0, MODS1: the owner's U212 a "Save them"; the orchestrator's MODS1-GO) ═══
+// A modifier replaces one move's chance (`ngKnowledgeOverride`, matched by the move's exact title). Until v1.301.0 the list
+// lived in memory only and was gone after a reload. It is stored as SETTINGS, one key per technique, each stamped in
+// `settingsAt` at the press:
+//   settings["mod:" + name] = [pct, on, cat, born]   live: pct 0..100, on 1|0, cat "S"|"T"|"P", born = when first added (ms)
+//   settings["mod:" + name] = 0                       removed
+// WHY SETTINGS AND NOT A NEW TOP-LEVEL KEY (MODS1 Part A, proved on production's own source, v1.298.0 and v1.294.0): the
+// settings merge is per key, the later stamp winning (`_mergeProgressFields`), in every build since before v1.252.0, so "the
+// later press on a technique wins, per technique" needs no new merge, and a removal is a later press of its own key (the
+// stamped 0), which no device still holding the old value can bring back. An older build keeps the keys through its load and
+// save and TAKES a newer one at a pull. Given a top-level key instead it keeps its own first copy for good (`_progressExtras`
+// merges local-wins) and pushes it back on every pull: the loop PR #452 had to back off from (`_onlyListFieldsBehind`).
+// A KEY IS NEVER DELETED (CLAUDE.md §6.6: the settings merge has no tombstone, so a deleted key comes back from the next pull;
+// the 0 IS the tombstone). tests/mods_sync.test.mjs; tests/artifacts/_old_settings_carry.mjs runs the older builds' classes.
+// THE BOUND: a name of at most NG_MOD_NAME_MAX characters, and at most NG_MOD_CAP keys, live and removed together. A NEW name
+// past it is refused at Add, for good on that account (no slot ever frees: a key is never deleted), and the line says so;
+// a removed name comes back under its own key, so it always can. Two devices adding at once can
+// merge past the cap, and nothing is trimmed then (a trim is a delete). THE READ NEVER THROWS: a value that is not a live row
+// reads as removed, a name that breaks the bound is skipped; both are counted (`bad`), so a damaged key never stops a load.
+// The order is `born`, then the name (a strict total order, its last key content: every device shows one order, and a press
+// on − or + never moves a row, because it keeps `born`).
+export const NG_MOD_PREFIX = "mod:";
+export const NG_MOD_CAP = 200;
+export const NG_MOD_NAME_MAX = 80;
+const NG_MOD_CATS = Object.freeze({ S: "Submission", T: "Transition", P: "Position" });
+export function ngModLive(v) { return Array.isArray(v) && typeof v[0] === "number" && Number.isFinite(v[0]); }
+export function ngModsRead(settings) {
+  const mods = [];
+  let keys = 0, bad = 0;
+  if (!ngProgressObject(settings)) return { mods, keys, bad };
+  for (const k of Object.keys(settings)) {
+    if (!k.startsWith(NG_MOD_PREFIX)) continue;
+    keys++;
+    const name = k.slice(NG_MOD_PREFIX.length), v = settings[k];
+    if (!name || name.length > NG_MOD_NAME_MAX) { bad++; continue; }
+    if (!ngModLive(v)) { if (v !== 0) bad++; continue; }
+    mods.push({ name, cat: NG_MOD_CATS[v[2]] || "Transition", pct: Math.max(0, Math.min(100, Math.round(v[0]))), on: v[1] === 1,
+      born: Number.isSafeInteger(v[3]) && v[3] > 0 ? v[3] : 0 });
+  }
+  mods.sort((a, b) => a.born - b.born || (a.name < b.name ? -1 : a.name > b.name ? 1 : 0));
+  return { mods, keys, bad };
+}
+// AN EQUAL STAMP ON A `mod:` KEY (v1.301.0, MODS1-R1, the sync reader's F2): REACHABLE. A press stamps one past the newest
+// stamp its device holds (`ngModStamp`), so two devices whose clocks are behind that stamp both write `held + 1` (the reader:
+// one device an hour ahead presses, two on-time devices pull it and press four minutes apart, and end at 65% and 55% for
+// good). The settings merge keeps the local value on a tie, so they never agreed. For these keys only, a tie is decided the
+// same way on every device: a removal (0) wins, and between two live values the smaller JSON string. Every other setting
+// keeps today's rule. Does the cloud's value take the local one's place on that tie?
+export function ngModTieTakes(local, cloud) {
+  const rank = (v) => (v === 0 ? "0" : "1" + JSON.stringify(v));
+  return rank(cloud) < rank(local);
+}
+// a press's stamp: later than any this device holds for that key, one from a clock that runs ahead included (else the press
+// would lose to it at the next merge, as a list move once did: tests/list_moves_sync.test.mjs 18); a damaged stamp (not a
+// positive safe integer below 2^52, PR #452's F5) is not built on
+export function ngModStamp(held, now) {
+  const ok = Number.isSafeInteger(held) && held > 0 && held < 2 ** 52;
+  return Math.max(Math.floor(now), ok ? held + 1 : 0);
+}
 // THE OPEN RULE'S TWO VALUES (v1.270.0, U163 c; the app's `_syncBelt`, `_recallCarryLive`; read by nothing since v1.282.0). `openAt`, when the open rule
 // first ran for an owner, is left out of the guest PART, so it is neither in the copy's hash nor in the practice key (a
 // bare landing writes one: tests/guest_join_safety.test.mjs 20). It joins the MERGE all the same (`ngProgressGuestMerge`
@@ -366,9 +444,24 @@ export function ngProgressJournalAfter(journal, replay, drop) {
 // carry is frozen before the join (`_joinGuestPractice`), so the earlier stamp cannot un-carry the account's own pre-rule
 // belt. `recallCarry` (only ever `true`: a belt held before the rule kept timed recall) joins as an OR with the belt it
 // came from (MAX): the join only adds. Tests 20, 21 and R1, R1b, R3.
+// THE GUEST'S MODIFIERS (v1.301.0, MODS1; NG_MOD_PREFIX above) are the one kind of setting the part keeps: its LIVE `mod:` keys
+// and their stamps, never a removed one (a guest's removal has nothing to take from an account: the join only adds). So they
+// enter the copy's hash (a modifier set after a join is new) and the merge. A copy with none keeps no `settings` at all, so
+// every guest copy saved before v1.301.0 hashes exactly as it did, and no "seen" mark changes. What the merge does with them
+// (the account wins on a clash) is `ngProgressGuestMerge`'s; they are not practice (`ngProgressPracticeKey`).
 function ngProgressGuestPart(blob) {
   const out = ngProgressClone(blob);
+  const settings = ngProgressObject(out.settings) ? out.settings : {}, at = ngProgressObject(out.settingsAt) ? out.settingsAt : {};
+  const mods = Object.keys(settings).filter((k) => k.startsWith(NG_MOD_PREFIX) && ngModLive(settings[k]));
   delete out.settings; delete out.settingsAt; delete out.updatedAt; delete out.openAt;
+  // THE CARRY'S DONE MARKER (CARD1-S3, `cardCarry`, below at NG_CARRY_BEFORE) is the copy's own, never the account's: a
+  // guest's carried rows join as grades, and the account carries its own rows (joined, its marker would tell a fresh browser
+  // that the account's older rows were carried when no device of the account ever did). So it is not practice either.
+  delete out.cardCarry;
+  if (mods.length) {
+    out.settings = {}; out.settingsAt = {};
+    for (const k of mods) { out.settings[k] = settings[k]; if (typeof at[k] === "number" && Number.isFinite(at[k]) && at[k] >= 0) out.settingsAt[k] = at[k]; }
+  }
   return out;
 }
 // FNV-1a over the guest copy's cloud key: the mark that says "this account already took THIS guest copy here".
@@ -421,10 +514,153 @@ export function ngProgressExploredKeys(list) {
 }
 export function ngProgressPracticeKey(blob) {
   const b = ngProgressGuestPart(blob);
+  // CARD1-S0-R1 (v1.301.5): the marker of grades gone is this browser's, never in a record (`goneRead` below). A record that
+  // already carries a synced `stageGone` (the preview's, written by this PR's first CI builds; none in production) is not
+  // practice: the key ignores it, and nothing deletes it (it rides `_progressExtras` like any field a build does not know).
+  delete b.stageGone;
+  // the modifiers (v1.301.0, MODS1) are odds a player SET, not practice: they join (`joinGuest` counts them apart, as
+  // `ngProgressModsKey`), but alone they never say "Your practice from before you signed in is saved" (ruling 2 a)
+  delete b.settings; delete b.settingsAt;
   delete b.explored; delete b.tut; delete b.recallCarry;
   if (ngProgressObject(b.belts)) { delete b.belts.gf; delete b.belts.lvl; }
   if (ngProgressObject(b.challenges)) for (const id of NG_PROGRESS_TRAIL_CHALLENGES) delete b.challenges[id];
   return ngProgressCloudKey(b);
+}
+// ═══ THE ONE-TIME CARRY (CARD1-S3, v1.304.0; the owner's U220 a, the orchestrator's CARD1-S3-GO) ══════════════════════
+// v1.182.2 (90ceb6207) rewrote about half the corpus's questions; it reached the dev preview on 10 Sept 2026 and production
+// on 15 Sept (v1.182.13, main 7494c317c). A card's progress was keyed by its question's hash, so a player's grade (`stage`)
+// and schedule (`srs`) on a reworded card stayed under the OLD key, which no deck holds since (DUE1). The carry gives them
+// back ONCE, additively, to the card's key today: per (deck, old key -> new key) pair of the build's carry chunks (scripts/
+// regenerate_neural_data.py `write_card_carry`, from the committed neural/card-carry.json),
+//     srs[deck][new]   = ngKnowledgeMergeRow(srs[deck][new], srs[deck][old], today)   the later answer wins, as at a pull
+//     stage[deck][new] = max(stage[deck][new], stage[deck][old])
+// and NOTHING is deleted: the old rows stay (hidden as today: no deck holds their key). A player who already answered the new
+// text keeps the later row. A second run changes nothing, byte for byte. The app drives it (`_carryMaybe`, app.src.jsx):
+//   · WHO FETCHES (the orchestrator's ruling 1 on CARD1-S3 Part A): only a record that may hold an old key, known from its
+//     own dates (`ngCarryDecks`): a schedule row last answered before NG_CARRY_BEFORE (15 Oct 2026: production's release
+//     plus a month for stale tabs and cached chunks), or a grade with no schedule row (a record from before v1.105.0
+//     wrote none). It is a SUPERSET of the records that hold one: no fetch to decide, no live set, no eager byte. A record
+//     begun after the rewrite never fetches; one from before it with nothing reworded fetches once, carries nothing, and is
+//     marked done. Only the files its candidate decks fall in are asked for (`ngCarryFiles`).
+//   · WHEN, DECIDED BY CONTENT ON THIS BROWSER (CARD1-S3-R1, the sync reader of PR #471, F1): per owner, this browser keeps
+//     `{n, pending, tries}` (`<owner>:carry`, host `carryRead`/`carryWrite`, never in the record): `n` the record's
+//     `ngCarryCount` at this browser's last SUCCESSFUL step, `pending` a need it has not met yet. It carries when `pending`, or
+//     when the record now holds MORE September rows than `n` (they came in since: a pull, another tab, a guest joined); a pull
+//     that grows the count sets `pending` at once (so answers given in the same session cannot cancel it out); a record holding
+//     FEWER (rows answered since) brings `n` down to it. A need is kept until a step succeeds, across failures and reboots. A
+//     browser with no state starts at n = 0, so every browser of an account from before the rewrite fetches ONCE (at most the
+//     files its decks fall in): the synced marker is never what decides, because an older build's device keeps it whether or
+//     not THIS browser carried (the reader's traces, seeds 26 and 75: tests/card_carry.test.mjs 15 and 16).
+//   · THE BOUND (F2): NG_CARRY_TRIES answers FROM THE SERVER that were not a carry (a 404, a file not the one asked for, a
+//     malformed one), per owner, cleared by a success; one attempt a boot. A network failure (the fetch rejected, or the
+//     browser offline) is not a try. A fetch, a file or a storage that fails leaves the record exactly as it was.
+//   · THE DONE MARKER, `cardCarry: 1`, a top-level field. IT IS A CONSTANT, ON PURPOSE, AND FROZEN: an older build keeps a
+//     top-level field it does not know through `_progressExtras` LOCAL-WINS and pushes its own copy back at every pull (the
+//     loop PR #452 backed off from; MODS1 Part A, above at NG_MOD_PREFIX), so a marker two devices could write differently
+//     (a day, a list, the carry's id) could ping-pong between an older device and a newer one for good. One value can
+//     never differ. A later carry, if ever, takes a key of its own. Merged as an OR; dropped from the guest part (above).
+//   · ALL AT ONCE (the owner's U222 a, 25 Nov 2026): a carried row is owed by its own schedule from the moment it lands, like
+//     any row, so a returning player's due count rises by every carried row already due (most of them: the old ladder's
+//     steps up to 60 days have all elapsed since September). Nothing paces them, and the marker holds nothing for it.
+//     tests/card_carry.test.mjs.
+export const NG_CARRY_BEFORE = 20741;          // epoch day of 2026-10-15
+export const NG_CARRY_TRIES = 10;
+export const NG_CARRY_MAX_FILES = 64;          // what the emitter can write (write_card_carry); a claim of more is refused
+export const NG_CARRY_DONE = 1;
+// the decks of a record that may hold a key the rewrite orphaned (a Set; empty: nothing to fetch)
+export function ngCarryDecks(blob, before = NG_CARRY_BEFORE) {
+  const out = new Set();
+  if (!ngProgressObject(blob)) return out;
+  const srs = ngProgressObject(blob.srs) ? blob.srs : {}, stage = ngProgressObject(blob.stage) ? blob.stage : {};
+  for (const dk of Object.keys(srs)) {
+    const m = srs[dk];
+    if (!ngProgressObject(m)) continue;
+    for (const q of Object.keys(m)) { const r = m[q]; if (Array.isArray(r) && typeof r[2] === "number" && r[2] < before) { out.add(dk); break; } }
+  }
+  for (const dk of Object.keys(stage)) {
+    const s = stage[dk], m = ngProgressObject(srs[dk]) ? srs[dk] : {};
+    if (!ngProgressObject(s)) continue;
+    for (const q of Object.keys(s)) if (s[q] > 0 && !Object.prototype.hasOwnProperty.call(m, q)) { out.add(dk); break; }
+  }
+  return out;
+}
+// how many rows of a record may hold a key the rewrite orphaned (the same test, counted): a pull that makes this GROW brought
+// in rows another copy kept to itself since September (an older build's device that synced late): carried then, too (the
+// app's `_pullAndMerge`)
+export function ngCarryCount(blob, before = NG_CARRY_BEFORE) {
+  if (!ngProgressObject(blob)) return 0;
+  const srs = ngProgressObject(blob.srs) ? blob.srs : {}, stage = ngProgressObject(blob.stage) ? blob.stage : {};
+  let n = 0;
+  for (const dk of Object.keys(srs)) { const m = srs[dk]; if (ngProgressObject(m)) for (const q of Object.keys(m)) { const r = m[q]; if (Array.isArray(r) && typeof r[2] === "number" && r[2] < before) n++; } }
+  for (const dk of Object.keys(stage)) {
+    const s = stage[dk], m = ngProgressObject(srs[dk]) ? srs[dk] : {};
+    if (ngProgressObject(s)) for (const q of Object.keys(s)) if (s[q] > 0 && !Object.prototype.hasOwnProperty.call(m, q)) n++;
+  }
+  return n;
+}
+// the carry files those decks fall in: a deck is in file int(fnv1a32(deck key), 16) % n (`hash` is the app's qhash)
+export function ngCarryFiles(decks, n, hash) {
+  if (!Number.isInteger(n) || n < 1 || n > NG_CARRY_MAX_FILES) return [];
+  const out = new Set();
+  for (const dk of decks) out.add(parseInt(hash(dk), 16) % n);
+  return [...out].sort((a, b) => a - b);
+}
+// one carry file, read only if it is the one asked for (its own id, n and i), every deck in its own file, every pair 16 hex:
+// Map(deck hash -> [[old, new], …]), or null (the whole attempt then fails and nothing is applied)
+export function ngCarryRead(body, want) {
+  if (!ngProgressObject(body) || !want || body.v !== 1 || body.id !== want.id || body.n !== want.n || body.i !== want.i || !ngProgressObject(body.d)) return null;
+  const out = new Map();
+  for (const h of Object.keys(body.d)) {
+    const s = body.d[h];
+    if (!/^[0-9a-f]{8}$/.test(h) || parseInt(h, 16) % want.n !== want.i) return null;
+    if (typeof s !== "string" || !s.length || s.length % 16 || !/^[0-9a-f]+$/.test(s)) return null;
+    const pairs = [];
+    for (let i = 0; i < s.length; i += 16) pairs.push([s.slice(i, i + 8), s.slice(i + 8, i + 16)]);
+    out.set(h, pairs);
+  }
+  return out;
+}
+// THE STEP, pure: {stage, srs} in, {stage, srs, carried, rows} out (new objects for every deck it touched, the input
+// untouched). `carried`: every [deck, new key, moved, old key] whose old key held a row; `rows`: the targets that changed. `mergeRow`
+// is the knowledge law's ngKnowledgeMergeRow(local, cloud, today), the pull's own row merge.
+export function ngCarryApply(rec, pairs, hash, today, mergeRow) {
+  const srs = Object.assign({}, (rec && rec.srs) || {}), stage = Object.assign({}, (rec && rec.stage) || {});
+  const carried = [];
+  let rows = 0;
+  for (const dk of [...new Set([...Object.keys(srs), ...Object.keys(stage)])].sort()) {
+    const P = pairs.get(hash(dk));
+    if (!P) continue;
+    for (const [old, nu] of P) {
+      if (old === nu) continue;
+      const so = ngProgressObject(srs[dk]) ? srs[dk][old] : undefined, st = ngProgressObject(stage[dk]) ? stage[dk][old] : undefined;
+      const hasRow = Array.isArray(so), hasStage = typeof st === "number" && st > 0;
+      if (!hasRow && !hasStage) continue;
+      let moved = false;
+      if (hasRow) {
+        const cur = Array.isArray(srs[dk][nu]) ? srs[dk][nu] : null, m = mergeRow(cur, so, today);
+        if (!cur || JSON.stringify(cur) !== JSON.stringify(m)) { srs[dk] = Object.assign({}, srs[dk], { [nu]: m }); moved = true; }
+      }
+      if (hasStage && !((ngProgressObject(stage[dk]) ? stage[dk][nu] || 0 : 0) >= st)) {
+        stage[dk] = Object.assign({}, stage[dk], { [nu]: st }); moved = true;
+      }
+      carried.push([dk, nu, moved, old]);
+      if (moved) rows++;
+    }
+  }
+  return { srs, stage, carried, rows };
+}
+export function ngCarryDone(v) { return v === NG_CARRY_DONE; }
+// this browser's carry state for an owner, read leniently: {n: September rows at the last successful step, pending, tries}
+export function ngCarryStateRead(v) {
+  const o = ngProgressObject(v) ? v : {}, int = (x) => (Number.isSafeInteger(x) && x >= 0 ? x : 0);
+  return { n: int(o.n), pending: o.pending === true, tries: Math.min(int(o.tries), NG_CARRY_TRIES) };
+}
+// what a copy holds of the modifiers, for "did the join add any?": every `mod:` key, its value and its stamp
+export function ngProgressModsKey(blob) {
+  const s = ngProgressObject(blob) && ngProgressObject(blob.settings) ? blob.settings : {};
+  const at = ngProgressObject(blob) && ngProgressObject(blob.settingsAt) ? blob.settingsAt : {};
+  const keys = Object.keys(s).filter((k) => k.startsWith(NG_MOD_PREFIX)).sort();
+  return JSON.stringify(keys.map((k) => [k, s[k], at[k] == null ? null : at[k]]));
 }
 // ═══ THE ROLL LEDGER'S PARTITIONS: the window, the cap and the trim (v1.262.11, FLOW1 + FLOW2) ═══════════════════════
 // `flow[code][state][move] = [tries, worked, lastDay]`: a G-counter, one partition per writer, MAX per partition on
@@ -563,6 +799,21 @@ export function ngProgressGuestMerge(merge, live, guestBlob, flowCap = NG_FLOW_C
   // the guest's open-rule stamp joins the MERGE only (as the earlier stamp), never the copy's hash or the practice key
   if (ngProgressObject(guestBlob) && typeof guestBlob.openAt === "number" && Number.isFinite(guestBlob.openAt) && guestBlob.openAt > 0) part.openAt = guestBlob.openAt;
   if (ngProgressObject(part.flow)) part.flow = ngProgressGuestFlow(live && live.flow, part.flow, flowCap);
+  // 4. the guest's modifiers join only where the ACCOUNT has no key for that technique, live or removed (v1.301.0, MODS1,
+  // the orchestrator's lean, ruled): the account wins on a clash, whatever the stamps. The account's keys are the cloud's
+  // too, because the join runs only after a successful pull; the merge then takes each remaining key as the account lacks it
+  // ...and only while the account is under NG_MOD_CAP keys, removed ones counted (MODS1-R1, the sync reader: an account at
+  // 200 went to 201 at a join). The account's own keys count first; the guest's join in the list's own order (`born`, then
+  // the name) until the account holds 200; the rest stay on the guest copy, untouched.
+  if (ngProgressObject(part.settings)) {
+    const held = live && ngProgressObject(live.settings) ? live.settings : {};
+    for (const k of Object.keys(part.settings)) if (Object.prototype.hasOwnProperty.call(held, k)) { delete part.settings[k]; delete part.settingsAt[k]; }
+    let room = NG_MOD_CAP - Object.keys(held).filter((k) => k.startsWith(NG_MOD_PREFIX)).length;
+    const joins = new Set();
+    for (const m of ngModsRead(part.settings).mods) if (room > 0) { room--; joins.add(NG_MOD_PREFIX + m.name); }
+    for (const k of Object.keys(part.settings)) if (!joins.has(k)) { delete part.settings[k]; delete part.settingsAt[k]; }
+    if (!Object.keys(part.settings).length) { delete part.settings; delete part.settingsAt; }
+  }
   const combined = merge(live, part);
   if (combined.moves) combined.moves = ngProgressGuestMoves(live.moves, combined.moves);
   return combined;
@@ -579,12 +830,31 @@ function ngProgressOwnerId(owner) {
 }
 function ngProgressSameOwner(a, b) { return ngProgressOwnerId(a) === ngProgressOwnerId(b); }
 
+// THE GRADES MARKED GONE (CARD1-S0, v1.301.5), as this browser keeps them (host `goneRead`): {deck: {8-hex question hash: 1}},
+// read leniently from a stored string or an object. Anything else is dropped, never a reason to refuse: a non-object, a
+// key that is not a question hash, a 0, and `__proto__` / `constructor` / `prototype` at either level (the list cells'
+// guard, `NGLM_UNSAFE`: a parsed `{"__proto__": {...}}` must never reach a prototype). Built on `Object.create(null)` at both
+// levels (CARD1-S0-R2, the reader's R4): a key like `toString` must find nothing inherited to write into.
+export function ngProgressGoneParse(v) {
+  const out = Object.create(null), unsafe = ["__proto__", "constructor", "prototype"];
+  if (typeof v === "string") { try { v = JSON.parse(v); } catch { return out; } }
+  if (!v || typeof v !== "object" || Array.isArray(v)) return out;
+  for (const dk of Object.keys(v)) {
+    if (!dk || unsafe.indexOf(dk) >= 0) continue;
+    const m = v[dk];
+    if (!m || typeof m !== "object" || Array.isArray(m)) continue;
+    for (const qh of Object.keys(m)) if (unsafe.indexOf(qh) < 0 && /^[0-9a-f]{8}$/.test(qh) && m[qh]) (out[dk] = out[dk] || Object.create(null))[qh] = 1;
+  }
+  return out;
+}
 export function ngProgressLocalKey(owner, field = "progress") {
   // `guest` (v1.262.0): on an account, the hash of the guest copy it last took (or found nothing in) on this device
   // `device` (v1.262.11): this browser's code for the owner's roll-ledger partition (host `flowDevice`, below)
   // `pending` (v1.280.2): the owner's answers this browser has not yet seen delivered (`ngProgressReplay`, host `journal`)
   // `taken` (v1.280.2): on an account, the guest rows it took in at a join, by card (`ngProgressTakenParse`)
-  if (!["progress", "ladder", "firstroll", "coached", "guest", "device", "pending", "taken"].includes(field)) throw new TypeError("Unknown account-owned local field");
+  // `gone` (v1.301.5, CARD1-S0-R1): the grades this browser marked gone from their decks (`ngProgressGoneParse`, host `goneRead`)
+  // `carry` (v1.304.0, CARD1-S3-R1): this browser's carry state for the owner (`ngCarryStateRead`, host `carryRead`)
+  if (!["progress", "ladder", "firstroll", "coached", "guest", "device", "pending", "taken", "gone", "carry"].includes(field)) throw new TypeError("Unknown account-owned local field");
   return NG_PROGRESS_OWNER_PREFIX + ngProgressOwnerId(owner) + ":" + field;
 }
 // A stored roll-ledger code: `b` + 16 hex as minted since v1.262.11, or any later short id (tolerant on purpose: a later
@@ -799,7 +1069,21 @@ export function ngProgressCreateHost({ storage, mount, hold, resolveUser }) {
       // A change in unrelated evidence is not a concurrent edit of this field.
       // Preserve ordinary local deletes/resets when that field on disk still equals
       // our observed base. Concurrent edits of the SAME field retain existing merge policy.
+      // NOT `settings` AND `settingsAt` (v1.301.0, MODS1-R1, the sync reader's F1). Taken one field at a time they came apart:
+      // when the other tab's writes took a value A→B→A, the stored `settings` equalled this tab's base again while
+      // `settingsAt` did not, so this tab's stale value was kept under the newer stamp, and a tie keeps the local copy: the
+      // two tabs never agreed (dev's `dailyGoal` stuck at 35 in one tab and 25 in the other; a removed modifier came back).
+      // They need nothing from this loop: each key carries its own stamp, which the merge above already decides by, and no
+      // settings key is ever deleted (CLAUDE.md §6.6), so there is no local removal to preserve.
+      // Every other field still needs it: its merge can only ADD, so a removal made here would come back from the other
+      // tab's copy. prep, rec, stage, days, rollDays: per-key MAX (a stale grade's prune, `_pruneStaleGrades`); srs, moves:
+      // per-row recency (a pruned row); units, tut, challenges, badges, coins, belts: union or MAX; lists: add-wins (a
+      // deleted list or a removed item); listItemAt, listOrderAt: the cells and records (their trims at the caps); flow:
+      // per-partition MAX (its window and cap trims); dayLog: per-day union (its 30-day trim); explored: a union. openAt
+      // (MIN) and recallCarry (OR) have no removal, and keeping them whole here is harmless.
+      // tests/mods_sync.test.mjs 17 and 18 (a modifier, then an ordinary setting, through the A→B→A sequence).
       for (const key of new Set([...Object.keys(base), ...Object.keys(live)])) {
+        if (key === "settings" || key === "settingsAt") continue;
         if (JSON.stringify(saved.blob[key]) === JSON.stringify(base[key])
           && JSON.stringify(live[key]) !== JSON.stringify(base[key])) {
           if (Object.prototype.hasOwnProperty.call(live, key)) combined[key] = ngProgressClone(live[key]);
@@ -978,6 +1262,43 @@ export function ngProgressCreateHost({ storage, mount, hold, resolveUser }) {
       storeCode(inst, code);
       return code;
     },
+    // ── CARD1-S0-R1 (v1.301.5; the sync reader of PR #468, F1): THE GRADES THIS BROWSER MARKED GONE ──
+    // `{deck: {question hash: 1}}`, the app's `_pruneStaleGrades`: the grade of a question the deck no longer holds, as THIS
+    // browser loaded the deck. KEPT HERE, beside `<owner>:device`, and never in the progress blob: never merged, never pushed,
+    // never joined at sign-in. A synced marker let a browser on older content (a tab open across a content deploy, or
+    // production against the preview on one account) hide a grade that is live on an up-to-date browser, at every pull; let
+    // a browser that never loaded the deck read LOWER than dev (the reader's 95 of 100 records); and production's build
+    // pinned its first copy and pushed it back. The grades themselves stay in `stage`, synced and merged by MAX, which is
+    // all CARD1's recovery needs. A marker this browser loses (site data cleared) costs a recount until the deck lands
+    // again, never a grade. Answers {} when it cannot say; a write that fails is not retried (the next landing writes it).
+    goneRead(inst) {
+      if (!host.current(inst)) return null;
+      try { return ngProgressGoneParse(storage.getItem(ngProgressLocalKey(inst._progressOwner, "gone"))); } catch { return {}; }
+    },
+    // ONE DECK AT A TIME (CARD1-S0-R2, the reader's R3): `deck`'s marks are written over the map the store holds NOW, so two
+    // tabs of one browser never drop each other's decks (a tab's older copy of the whole map used to win). Answers the map
+    // as stored, so the tab sees the other tabs' decks too; false when the store cannot be read or written (nothing thrown).
+    goneWrite(inst, marks, deck) {
+      if (!host.current(inst) || typeof deck !== "string") return false;
+      const key = ngProgressLocalKey(inst._progressOwner, "gone");
+      try {
+        const stored = ngProgressGoneParse(storage.getItem(key)), m = marks && marks[deck];
+        if (m && Object.keys(m).length) { stored[deck] = Object.create(null); for (const qh of Object.keys(m)) stored[deck][qh] = 1; }
+        else delete stored[deck];
+        if (Object.keys(stored).length) storage.setItem(key, JSON.stringify(stored)); else storage.removeItem(key);
+        return stored;
+      } catch { return false; }
+    },
+    // CARD1-S3-R1: the carry's state for this owner ON THIS BROWSER (`ngCarryStateRead`), never in the record; answers null when
+    // it cannot say (the app then decides on its in-memory copy); a write that fails is not retried (the next decision writes it)
+    carryRead(inst) {
+      if (!host.current(inst)) return null;
+      try { return ngCarryStateRead(JSON.parse(storage.getItem(ngProgressLocalKey(inst._progressOwner, "carry")) || "null")); } catch { return null; }
+    },
+    carryWrite(inst, state) {
+      if (!host.current(inst)) return false;
+      try { storage.setItem(ngProgressLocalKey(inst._progressOwner, "carry"), JSON.stringify(ngCarryStateRead(state))); return true; } catch { return false; }
+    },
     // ── v1.280.2 (NEXT2): the owner's undelivered answers (`ngProgressReplay`) ──
     // `rows`: [[field, bucket, item, ok, day, after], …] as the app's writers leave them. Appended in order, persisted at
     // once (an app closed before its next save keeps the answer), capped; this tab remembers its own ids for the tab merge.
@@ -1126,7 +1447,7 @@ export function ngProgressCreateHost({ storage, mount, hold, resolveUser }) {
       const key = guestKey(found.blob), mark = ngProgressLocalKey(inst._progressOwner, "guest");
       let seen; try { seen = storage.getItem(mark); } catch { return ngProgressFailure("storage-unreadable"); }
       if (seen === key) return { status: "seen" };
-      let live, combined, adds, taken = null;
+      let live, combined, adds, practised = false, taken = null;
       try {
         live = inst._progressBlob(); combined = guestMerge(live, found.blob);
         // v1.280.2: the guest's answers the account has not taken in yet (ids above the account journal's `g`) meet the
@@ -1149,7 +1470,10 @@ export function ngProgressCreateHost({ storage, mount, hold, resolveUser }) {
           }
           if (fresh.length) taken = { aj, tk, fresh, freshCards, r };
         }
-        adds = ngProgressPracticeKey(combined) !== ngProgressPracticeKey(semanticMerge(live, { v: 2 }));
+        const base = semanticMerge(live, { v: 2 });
+        practised = ngProgressPracticeKey(combined) !== ngProgressPracticeKey(base);
+        // the guest's modifiers (v1.301.0, MODS1) join too, and a copy holding nothing else joins them QUIETLY (ruling 2 a)
+        adds = practised || ngProgressModsKey(combined) !== ngProgressModsKey(base);
       } catch { return ngProgressFailure("merge-failed"); }
       if (!adds) { try { storage.setItem(mark, key); } catch { /* looked at again next time: harmless */ } return { status: "nothing" }; }
       if (!ngProgressBlob(combined)) return ngProgressFailure("merge-failed");
@@ -1178,7 +1502,8 @@ export function ngProgressCreateHost({ storage, mount, hold, resolveUser }) {
       // marked and stays silent; it says the line again only if the practice is in neither this browser's account copy
       // nor the cloud (the push failed and the copy was lost). Every merge step is idempotent, so nothing counts twice.
       try { storage.setItem(mark, key); } catch { /* see above */ }
-      return { status: "joined", blob: saved.blob || combined };
+      // `quiet`: only modifiers joined, so the app says nothing (the line speaks of practice)
+      return { status: "joined", blob: saved.blob || combined, quiet: !practised };
     },
   };
   return host;
