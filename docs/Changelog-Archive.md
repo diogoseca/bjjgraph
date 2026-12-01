@@ -23813,6 +23813,6 @@ nothing, and the next open builds the plan from the memo.
 - `tests/plan_blend.test.mjs`: the warm-up runs in more than one task. Its "the plan from the memo is the plan priced afresh"
   now runs through the sliced walk.
 
-**Bytes.** Eager gzip +83 B on dev v1.343.0 (397,692 → 397,775). Deferred +694 B raw, all gameplan.js; the ceiling moved to
+**Bytes.** Eager gzip +83 B on dev v1.343.0 (397,692 → 397,775), and +83 B again after the checkpoint, on dev v1.345.0 (397,683 → 397,766). Deferred +694 B raw, all gameplan.js; the ceiling moved to
 581,573 B in its own commit (U207 a).
 
