@@ -23254,7 +23254,45 @@ fake `claude -p` validates each answer against the request's own JSON schema. Mu
 the differing-answer refusal removed (6), the verifier's id check removed (1). `tests/question_rewrite.test.mjs` (the
 legacy path) unchanged and green.
 
-## v1.318.0 — One question, one answer: the shared questions split by what they answer, and a gate (SHARE1; the owner's U239 a, 1 Dec 2026)
+## v1.319.0 — 146 cards stop showing a video of something else; three portrait videos say so (VID1, the owner's U227 b, 1 Dec 2026)
+
+The owner, 1 December, on U227 ("175 clips show something else than their card"): take off the 146 that show another
+move, and keep the 29 that show the escape from where the move ends. On U228 (127 fronts whose own description sells):
+keep each until a clean replacement is found. Seat videos, scratch `bjj-orchestrator/scratch/videos/`, report
+`reports/videos.md`. The list is CLIP3's (`scratch/clips-1129/night/u227.json`), recounted on dev `be6c881dd`: all 302
+fronts it names were still the fronts of their cards, so every one of the 146 still applied.
+
+**What changed.** 146 cards lose `front: true` and keep the clip where it is, so each says "Video unavailable" (the house
+rule since v1.230.0: a demo of that move or nothing): 133 that show another move, the other player's side or another
+starting position, and 13 that October or November had already refused for that card. By seat: 79 your-move halves, 58
+threat halves, 9 escape cards; 118 distinct videos. Nothing is promoted: 41 of these cards hold 47 other clips, and the
+judgement ledgers of 16, 29 and 30 November hold no verdict on any of them for its own card (the same join finds a
+verdict for all 146 listed fronts, so the zero is real); one of them is on the ban list for its card and two are on the
+U227 list for others. They stay behind, without front, as they were.
+
+**What stayed, byte-identical.** The clip arrays of the 29 "escape from where the move ends" cards and the 127 "sells"
+cards equal dev's (asserted per card), except 2/3's `vertical` on nine "sells" cards below.
+
+**The held branch `content-clips-1129-wrong`** (CLIP2's 39 removals and the portrait rows) was a reference, not merged:
+of its 39, 20 are among the 146, 9 were replaced on 30 Nov, and 10 now stay by the owner's ruling (5 escape-from-the-end,
+5 sells).
+
+**2/3, three portrait videos.** `Xft_S7G_yeo`, `dOdO6xJ-TcU`, `kNdKfUdgO4I` are portrait Shorts (verify_clips' own
+format probe, 29 Nov) recorded as landscape: 21 rows in 21 records now say `vertical: true`, and 23 generated pages give
+the embed its vertical class. Nine "sells" cards the owner keeps hold one of these videos (four as their front, five
+as a second clip); on each only that row's `vertical` moved (118 "sells" and all 29 "end" cards are byte-identical). On
+the Submission Defense principle the reel is emitted Shorts first, so that video moves from third to second there.
+
+**Pages.** 1/3 moves none: the templates never read `front`. 2/3 moves the 23.
+
+**Payload.** Only on-demand dossier chunks move: 156 files, -276 B gzip (-1,919 B raw), against dev's own emit; no eager or
+deferred byte. The emitter's count agrees: approved fronts 1,632 to 1,495 (the 137 halves); escape rows joined 96, 0
+orphaned (the 9 escape rows stay, without front).
+
+**Not done here:** the 37 wrong old fronts that 30 Nov's replacements left as second clips (26 sell or are banned) were
+not in this ruling and stay; the 127 selling fronts wait for the owner's expert's replacements.
+
+## v1.329.0 — One question, one answer: the shared questions split by what they answer, and a gate (SHARE1; the owner's U239 a, 1 Dec 2026)
 
 **What a player sees.** 20 questions that sat word for word on several decks with DIFFERENT answers now name their move or
 position first ("Sweep from Matrix: what do your hips do?"), 50 cards in 46 files, mean 71 → 54 characters. Per text, the

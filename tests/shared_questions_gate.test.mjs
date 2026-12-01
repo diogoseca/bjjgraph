@@ -1,4 +1,4 @@
-// SHARE1 (v1.318.0): THE SHARED-QUESTION GATE, scripts/check_shared_questions.py (ci-validate), run on fixture trees: a
+// SHARE1 (v1.329.0): THE SHARED-QUESTION GATE, scripts/check_shared_questions.py (ci-validate), run on fixture trees: a
 // content/ folder and a reviewed list, then the gate.
 //   · cards sharing a question with ONE answer are an honest share: counted, never failed;
 //   · cards sharing a question, or a KEY, with different answers FAIL unless a reviewed row names exactly their copies;

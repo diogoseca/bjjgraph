@@ -565,8 +565,7 @@
         "title": "Crab Ride turn when your opponent tries to trap you on your back",
         "channel": "CMPTV",
         "duration": 61,
-        "vertical": false,
-        "front": true
+        "vertical": false
       }
     ]
   }

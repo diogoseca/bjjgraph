@@ -570,7 +570,7 @@ test("a hand that fails to deal fails the game", () => {
 });
 
 // the whole game known: every live question of every deck filed in every deck that holds it, under its card KEY (as a grade
-// files it: `k` when the card carries one, SHARE1 v1.318.0; its text hash before the first id), and
+// files it: `k` when the card carries one, SHARE1 v1.329.0; its text hash before the first id), and
 // every dealt move a Yes, all answered today — read from the cards themselves, not from the manifest's counts
 const complete = (frame) => {
   const a = ratingApp(DIR, frame), srs = {}, moves = {};

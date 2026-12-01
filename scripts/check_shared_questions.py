@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""THE SHARED-QUESTION GATE (SHARE1, v1.318.0; the owner's U239 a): one question, one answer.
+"""THE SHARED-QUESTION GATE (SHARE1, v1.329.0; the owner's U239 a): one question, one answer.
 
 A card's progress is filed under its KEY (scripts/_card_key.py: its `id`, else the hash of its question), and the app
 credits every deck whose card holds that key at once (the manifest's `shared` index: one grade, one schedule row per

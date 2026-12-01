@@ -224,7 +224,7 @@ Defensive strategy follows a time-based hierarchy: prevent the initial arm isola
 
 </div>
 
-<div class="film-clip">
+<div class="film-clip film-clip--vertical">
 
 ![](https://www.youtube.com/watch?v=kNdKfUdgO4I)
 

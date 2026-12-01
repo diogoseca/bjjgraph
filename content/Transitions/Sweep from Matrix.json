@@ -408,8 +408,7 @@
         "title": "The NoGi matrix backtake",
         "channel": "LangakerBjj",
         "duration": 96,
-        "vertical": false,
-        "front": true
+        "vertical": false
       },
       {
         "id": "H0SUb0Eo168",
@@ -601,8 +600,7 @@
         "title": "4. Matrix Defense (Leg Drag Series)",
         "channel": "BJJ Lab Zürich",
         "duration": 96,
-        "vertical": false,
-        "front": true
+        "vertical": false
       }
     ]
   }
