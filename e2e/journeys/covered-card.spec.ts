@@ -2,6 +2,7 @@ import { test, expect } from '@playwright/test'
 import { journey } from '../dsl'
 import { coveredCatch, coveredRolls } from '../fixtures/covered-card'
 import { questionGeometry, watchQuestionScroll, stopQuestionScroll } from '../fixtures/question-geometry'
+import { allDecks } from '../decks'
 
 // U47 d (owner, 27 October 2026) supersedes U34 a's in-card Reveal: a landing asks
 // with its question alone, and "Answer for Points" (or a tap on the question) shows
@@ -25,6 +26,20 @@ const state = (page: any) => page.evaluate(() => {
     takenUp: (a.beats || []).filter((b: any) => b.beat === 'land_q_taken_up').length }
 })
 const funnelMarks = (page: any) => page.evaluate(() => ((window as any).__neural.csBeats || []).filter((b: any) => b.beat === 'funnel').map((b: any) => b.step))
+// A REAL long question for the tests below, picked from the wire, not typed. They used Twister Control Top's card 1
+// (99 characters) until WORD1 B3 (U238 a) reworded it to 67, and later batches shorten more, so the spec takes the
+// position Top deck whose first card, the one a landing asks, is the longest at 90 to 99 characters: it must overflow
+// two phone lines and still stand whole on one desktop line, as the 99-character original did. Ties go by name.
+// Called inside a test, never at module load (e2e shards hold only source/public). The landing asking exactly this
+// card is asserted where the text matters (U47 d), so a change to which card a landing asks fails there by name.
+const longLanding = (): { at: string; question: string } => {
+  const pick = Object.entries(allDecks())
+    .filter(([key, d]) => key.endsWith('|Top') && d.cat === 'Position Top' && d.cards.length > 0 && d.cards[0].q.length >= 90 && d.cards[0].q.length <= 99)
+    .map(([key, d]) => ({ at: key.replace('|', ' '), question: d.cards[0].q }))
+    .sort((x, y) => y.question.length - x.question.length || (x.at < y.at ? -1 : x.at > y.at ? 1 : 0))
+  if (!pick.length) throw new Error('premise: no position Top deck opens with a 90-99 character question')
+  return pick[0]
+}
 // The measured, hit-tested centre of a control (the clickByMouse canon), for touch and double clicks.
 const centre = (page: any, selector: string) => page.evaluate((sel: string) => {
   const e = document.querySelector(sel)!, r = e.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2
@@ -242,13 +257,13 @@ test('U47 d following an article link declines an asking question, as on dev', a
 // APTS-R4 (1): a short phone (390x631, the real p10) shows Answer for Points at arrival. The asking line keeps the
 // deck's 16px gap after Moves (a take-up moves nothing, D-351), so under 700px tall the question is trimmed to ONE
 // line and the link shares it. At 1cf59ba38 the link sat on the second line, at y 540.5-554.5, under the reader's
-// end at 541. Real questions: Mount Top (59 characters) and Twister Control Top (99).
-for (const [label, at] of [['short', 'Mount Top'], ['long', 'Twister Control Top']] as const) {
+// end at 541. Real questions: Mount Top's card 1 and a 90-99 character one picked from the wire (longLanding).
+for (const [label, at] of [['short', 'Mount Top'], ['long', null]] as const) {
   test(`U52 b at 390x631 Answer for Points is on screen at arrival (${label} question)`, async ({ page }) => {
     await page.setViewportSize({ width: 390, height: 631 })
     const j = journey(page)
     await j.boot('/', { seedRolls: coveredRolls })
-    await j.land(at)
+    await j.land(at ?? longLanding().at)
     await j.readerLayoutSettled()
     const m = await page.evaluate(() => {
       const a = (window as any).__neural, go = a._landEl.querySelector('[data-land-ask-go]'), q = a._landEl.querySelector('[data-land-q]').firstElementChild
@@ -353,7 +368,7 @@ test('U52 b a landing rendered with the pane open shows the full card; focus sur
   expect(await page.evaluate(() => document.activeElement?.hasAttribute('data-land-ask-go')), 'keyboard focus moves to Answer for Points, not the page').toBe(true)
 })
 
-// A real 99-character question (Twister Control, Top, card 1), not injected text.
+// A real 90-99 character question, a landing's card 1 picked from the wire (longLanding), not injected text.
 // VIDEO3 supersedes the whole desktop invitation: it is one line while collapsed,
 // with the complete question restored on reveal. desktop-ask-fit-disabled now kills
 // this real-content desktop case as well as the three choices-band widths.
@@ -373,15 +388,16 @@ for (const viewport of [{ width: 390, height: 844 }, { width: 1440, height: 900 
     await page.setViewportSize(viewport)
     const j = journey(page)
     await j.boot('/', { seedRolls: coveredRolls })
-    await j.land('Twister Control Top')
+    const long = longLanding()
+    await j.land(long.at)
     const asking = await measure()
-    const QUESTION = 'What structural configuration defines Twister Control and separates it from ordinary back exposure?'
-    expect(asking.full).toBe(QUESTION)
+    const QUESTION = long.question
+    expect(asking.full, 'premise: the landing asks the deck\'s first card, the long question picked').toBe(QUESTION)
     expect(asking.goEnds, "Answer for Points ends the question's line").toBe(true)
     expect(asking.goHeight, 'the inline link keeps a 44px target').toBeGreaterThanOrEqual(44)
     if (viewport.width <= 640) {
       expect(asking, 'U47 d: a long question is cut to two lines on a phone').toMatchObject({ lines: 2, cut: true })
-    // v1.253.0 (owner, 2026-11-09): on a desktop the one-line tease spans the choices row, so this 99-character question stands whole
+    // v1.253.0 (owner, 2026-11-09): on a desktop the one-line tease spans the choices row, so a 99-character question stands whole
     // on its one line. desktop-ask-fit-disabled no longer has a real-content desktop case here to kill.
     } else expect(asking, 'VIDEO3 the collapsed question and Answer for Points occupy one line').toMatchObject({ lines: 1, cut: false })
     expect(QUESTION.startsWith(asking.text!.slice(0, -1).trimEnd()), 'the trim keeps the question\'s own words, in order').toBe(true)
