@@ -299,22 +299,32 @@ export function ngMasterPaint(app, s) {
 // and the card under it run 16 to 326 (at 1440x900: 57 to 331 against 16 to 343), the drawer row's own inset (helmet.html
 // `.ng-dr-rank`, 41 px left for that row's icon, 12 right) carried into a page that has no icon.
 export const NG_PRACTICE_LOOK = {
-  beltAlpha: 0.62,   // the belt line's opacity: quieter than the card it sits over
-  beltX: 0,          // its left and right inset from the page's content edges, which the count line and the card share (px)
-  beltBelow: 10,     // the room under it (px)
-  peekH: 44,         // how much of the next ask shows under the open one: its top edge, a thumb's height (px)
-  peekGap: 10,       // the room between the open card and the peek (px)
-  peekAlpha: 0.7,    // the peek's opacity
+  // the drill head, "White belt · 0 stripes · Gi": its padding (the content's 16 px sides), size and colour
+  head: { pad: "10px 16px 2px", size: 11, color: "rgba(154,162,189,.7)" },
+  // the belt row: its side inset from the content edges (both: today 41 left, 12 right), the room under it, the bar and
+  // number's opacity, the number, the line(s) and their bold figures
+  belt: { x: 0, below: 12, barAlpha: 0.75, numSize: 12, numColor: "#aab2c8", lineSize: 11.5, lineColor: "rgba(154,162,189,.8)", bold: "#c0c7da", boldWeight: 650 },
+  // the next ask under the open one: how much of it shows (its top edge, a thumb's height), the room above it, its opacity
+  peek: { h: 44, gap: 10, alpha: 0.7 },
+  // with a card open: `placeRow` the open place's own row drawn above its card; `slim` the count line ("Reviewed 2/20 ·
+  // Daily goal: 2 of 20 today") kept. The lab's patch #40 has the row and drops the line, because its foot slab carries
+  // the count; that slab is not built, so the count stays here (numbers up front) until it is
+  open: { placeRow: false, slim: true },
 };
-export const ngMasterLookCSS = (L) =>
-  "[data-master-top] .ng-dr-rank{margin:0 " + L.beltX + "px " + L.beltBelow + "px;opacity:" + L.beltAlpha + "}" +
-  // a card open: the belt line, the count, the card and its peek, the navigation; the list waits behind ≡
-  "[data-master-card]>[data-master-rows]>:not([data-master-ask]),[data-master-card]>[data-master-note],[data-master-card]>[data-plan-more],[data-master-card]>[data-master-belts],[data-master-card]>[data-master-shelf],[data-master-card]>[data-master-details]{display:none!important}" +
-  ".ng-mpeek{display:block;width:100%;height:" + L.peekH + "px;margin:" + L.peekGap + "px 0 0;padding:9px 14px 0;overflow:hidden;border:1px solid rgba(150,170,210,.2);border-bottom:0;border-radius:12px 12px 0 0;" +
-  "background:linear-gradient(180deg,rgba(40,48,78,.6),rgba(17,21,34,0));color:#c2cce0;font:inherit;font-size:12.5px;font-weight:600;text-align:left;opacity:" + L.peekAlpha + ";cursor:pointer;white-space:nowrap;text-overflow:ellipsis}" +
-  ".ng-mpeek i{font-style:normal;font-size:9.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#7e8aa3;margin-right:6px}.ng-mpeek em{font-style:normal;font-size:9px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#8fb0ff;margin-left:3px}.ng-mpeek small{font-size:10.5px;color:#7e8aa3;margin-left:6px}" +
-  // (an open cloze hides every other child of the ask, master-cloze.src.js `NG_CLOZE_CSS`: its peek is the exception)
-  "[data-master-ask][data-cz]>[data-master-peek]:not([hidden]){display:block!important}[data-master-card] .ng-mslim{border-bottom:0}";
+// (the values above are the lab's patch #39 for the belt line, "LIVE, awaiting his look" on 1 Dec 11:16, lab-settled.md)
+export const ngMasterLookCSS = (L) => {
+  const H = L.head, B = L.belt, P = L.peek, O = L.open, T = "[data-master-top] ";
+  return ".ng-drill[data-practice-page]>.ng-pane-drillhead{padding:" + H.pad + "!important}.ng-drill[data-practice-page]>.ng-pane-drillhead small{font-size:" + H.size + "px;color:" + H.color + "}" +
+    T + ".ng-dr-rank{margin:0 " + B.x + "px " + B.below + "px}" + T + ".ng-dr-rank-top{opacity:" + B.barAlpha + "}" + T + ".ng-belt-num{font-size:" + B.numSize + "px;color:" + B.numColor + "}" +
+    T + ".ng-dr-rank-line{font-size:" + B.lineSize + "px;color:" + B.lineColor + "}" + T + ".ng-dr-rank-line b{color:" + B.bold + ";font-weight:" + B.boldWeight + "}" +
+    // a card open: the belt line, the count, the card and its peek, the navigation; the list waits behind ≡
+    "[data-master-card]>[data-master-rows]>:not([data-master-ask])" + (O.placeRow ? ":not([data-on])" : "") + ",[data-master-card]>[data-master-note],[data-master-card]>[data-plan-more],[data-master-card]>[data-master-belts],[data-master-card]>[data-master-shelf],[data-master-card]>[data-master-details]" + (O.slim ? "" : ",[data-master-card]>[data-master-slim]") + "{display:none!important}" +
+    ".ng-mpeek{display:block;width:100%;height:" + P.h + "px;margin:" + P.gap + "px 0 0;padding:9px 14px 0;overflow:hidden;border:1px solid rgba(150,170,210,.2);border-bottom:0;border-radius:12px 12px 0 0;" +
+    "background:linear-gradient(180deg,rgba(40,48,78,.6),rgba(17,21,34,0));color:#c2cce0;font:inherit;font-size:12.5px;font-weight:600;text-align:left;opacity:" + P.alpha + ";cursor:pointer;white-space:nowrap;text-overflow:ellipsis}" +
+    ".ng-mpeek i{font-style:normal;font-size:9.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#7e8aa3;margin-right:6px}.ng-mpeek em{font-style:normal;font-size:9px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#8fb0ff;margin-left:3px}.ng-mpeek small{font-size:10.5px;color:#7e8aa3;margin-left:6px}" +
+    // (an open cloze hides every other child of the ask, master-cloze.src.js `NG_CLOZE_CSS`: its peek is the exception)
+    "[data-master-ask][data-cz]>[data-master-peek]:not([hidden]){display:block!important}[data-master-card] .ng-mslim{border-bottom:0}";
+};
 
 // what › opens next, named for the peek: the open deck's next card, else the next stop (a place's cloze or a deck, the cloze's
 // own order when moves are asked, else the session's next deck), else nothing (no peek)
