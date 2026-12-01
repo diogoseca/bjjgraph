@@ -34,7 +34,7 @@ const funnelMarks = (page: any) => page.evaluate(() => ((window as any).__neural
 // card is asserted where the text matters (U47 d), so a change to which card a landing asks fails there by name.
 const longLanding = (): { at: string; question: string } => {
   const pick = Object.entries(allDecks())
-    .filter(([key, d]) => key.endsWith('|Top') && d.cat === 'Position Top' && d.cards.length > 0 && d.cards[0].q.length >= 90 && d.cards[0].q.length <= 99)
+    .filter(([key, d]) => key.endsWith('|Top') && d.cat === 'Position' && d.role === 'Top' && d.cards.length > 0 && d.cards[0].q.length >= 90 && d.cards[0].q.length <= 99)
     .map(([key, d]) => ({ at: key.replace('|', ' '), question: d.cards[0].q }))
     .sort((x, y) => y.question.length - x.question.length || (x.at < y.at ? -1 : x.at > y.at ? 1 : 0))
   if (!pick.length) throw new Error('premise: no position Top deck opens with a 90-99 character question')
