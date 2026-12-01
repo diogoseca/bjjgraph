@@ -263,7 +263,7 @@
     ],
     "flashcards": [
       {
-        "question": "Which hip movement defines the switch to Kesa Gatame, and why must it be continuous?",
+        "question": "Kesa Gatame switch: how do your hips move?",
         "answer": "The critical movement is a roughly 90-degree hip rotation from perpendicular alignment (facing across opponent's body) to parallel alignment (facing toward opponent's head). This must be continuous because any pause during the rotation creates a window where your weight is partially distributed and your base is transitional. A paused rotation leaves you in a no-man's-land where you have neither the stability of side control nor the control of Kesa Gatame, allowing the opponent to exploit the compromised position with frames or guard recovery attempts.",
         "answer_line": "Continuous 90° hip rotation",
         "distractors": {
@@ -274,10 +274,11 @@
           "trap": [
             "Pause mid-rotation to reset grips"
           ]
-        }
+        },
+        "id": "4eeab341"
       },
       {
-        "question": "Why deepen the crossface into a full head wrap before rotating your hips into Kesa Gatame?",
+        "question": "Kesa Gatame: what do you do with the crossface before rotating?",
         "answer": "The crossface (forearm across the jaw) provides directional pressure but not the secure head immobilization needed for Kesa Gatame. If you rotate your hips before deepening to a full head wrap (arm threaded under the neck with bicep cupping the back of the head), the opponent can turn their head to face you during the rotation, which allows them to begin turning their body into you and threatening back takes. The deep head wrap locks their head position so they cannot follow your rotation with their own body movement, maintaining the control asymmetry that makes Kesa Gatame effective.",
         "answer_line": "Deepen to full head wrap first",
         "distractors": {
@@ -288,10 +289,11 @@
           "trap": [
             "Grip their far shoulder instead"
           ]
-        }
+        },
+        "id": "b743045e"
       },
       {
-        "question": "They frame on your face with their free arm during the Kesa Gatame entry — how do you adjust?",
+        "question": "Kesa Gatame entry, their free arm frames your face: how do you adjust?",
         "answer": "Rather than fighting the frame directly, use it as a submission opportunity. Their extended arm is vulnerable to americana by catching their wrist and rotating it toward the mat, or you can trap the framing arm with your near leg by posting it across their body. Alternatively, walk your head control deeper and close the space between their framing arm and their neck, threatening an arm triangle. The key principle is to convert their defensive action into an offensive opportunity rather than engaging in a strength contest against their frame.",
         "answer_line": "Convert frame into americana",
         "distractors": {
@@ -302,10 +304,11 @@
           "trap": [
             "Drop head wrap to fight the frame"
           ]
-        }
+        },
+        "id": "7c2e6182"
       },
       {
-        "question": "What grips and body position must be set before you rotate your hips into Kesa Gatame?",
+        "question": "Kesa Gatame: what grips and body position come before you rotate?",
         "answer": "Before rotation: your arm must be threaded deep under opponent's neck with bicep controlling the back of their head; their near arm must be isolated with your near-side arm positioned to trap it under your armpit; your chest must be heavy on their upper torso with no space between bodies; and your base must be stable enough to support a smooth rotation. Without all four elements secured, the rotation creates exploitable gaps. The most commonly skipped element is the deep head wrap, and this is the element most responsible for transition failures.",
         "answer_line": "Head wrap + arm trap + chest heavy",
         "distractors": {
@@ -316,10 +319,11 @@
           "trap": [
             "Secure base before any grips"
           ]
-        }
+        },
+        "id": "c20e9b82"
       },
       {
-        "question": "What is the optimal timing window for initiating the Kesa Gatame transition from side control?",
+        "question": "Side Control to Kesa Gatame: when is the best time to switch?",
         "answer": "The optimal timing windows are: immediately after the opponent finishes a failed escape attempt and is momentarily recovering energy, when they turn their head away from you in response to crossface pressure (making the head wrap easier to secure), when they attempt to frame with their near arm (creating the arm isolation opportunity), or when they are focused on defending a submission threat from standard side control and their positional defense lapses. The worst timing is when the opponent has fresh energy, active frames on both sides, and is not preoccupied with any particular threat.",
         "answer_line": "After a failed escape attempt",
         "distractors": {
@@ -330,10 +334,11 @@
           "trap": [
             "When opponent is fresh and framing"
           ]
-        }
+        },
+        "id": "afa9948b"
       },
       {
-        "question": "How does the base leg differ in Kesa Gatame versus side control, and why does it matter?",
+        "question": "Kesa Gatame: how does your leg base change from Side Control?",
         "answer": "In standard side control, base comes from knees and hip-to-hip connection. In Kesa Gatame, the far leg posts wide behind you at 45 degrees acting as a kickstand, while the near leg extends forward or hooks the opponent's far hip. This is critical during the transition because your base system fundamentally changes as you rotate. Midway through the rotation, if you have not yet established the wide posted leg, you are in a vulnerable phase with neither side control base nor Kesa Gatame base. The far leg must begin posting wide as soon as the hip rotation passes the halfway point.",
         "answer_line": "Far leg posts wide like kickstand",
         "distractors": {
@@ -344,10 +349,11 @@
           "trap": [
             "Wait until fully rotated to post"
           ]
-        }
+        },
+        "id": "68187c5f"
       },
       {
-        "question": "They bridge hard into your posted leg as you finish the Kesa Gatame rotation — response?",
+        "question": "Kesa Gatame, hard bridge into your posted leg as you finish: what now?",
         "answer": "Immediately widen your posted leg further and drive your hips lower to the mat, increasing your base width and lowering your center of gravity. Simultaneously increase shoulder pressure into their face by driving forward with your upper body. If the bridge is extremely powerful and threatens to roll you, abandon Kesa Gatame and rotate back to standard side control where your base is more symmetrical and bridge-resistant. The key error would be trying to hold Kesa Gatame against a strong bridge with a narrow base - it is always better to retreat to a stable side control than to be swept from a compromised Kesa Gatame.",
         "answer_line": "Widen base, drop hips, add pressure",
         "distractors": {
@@ -358,10 +364,11 @@
           "trap": [
             "Hold Kesa with a narrow base"
           ]
-        }
+        },
+        "id": "1d338c4f"
       },
       {
-        "question": "How does the Kesa Gatame threat combine with mount and north-south to create a dilemma?",
+        "question": "Kesa Gatame, mount, north-south: what dilemma do the threats create?",
         "answer": "From standard side control, the opponent must defend three directional threats simultaneously: mount transition (top player steps leg over), north-south transition (top player circles toward the head), and Kesa Gatame transition (top player rotates hips to face the head). Defending one threat opens the door to the others. If opponent focuses frames against the mount step-over, their near arm becomes available for the Kesa Gatame arm trap. If they focus on preventing the Kesa Gatame rotation, their far-side frames are compromised for mount. If they shrimp to prevent both, north-south becomes available. This three-way dilemma is what makes systematic side control top game effective at the advanced level.",
         "answer_line": "Defending one opens the others",
         "distractors": {
@@ -372,10 +379,11 @@
           "trap": [
             "Fully commit to stopping one threat"
           ]
-        }
+        },
+        "id": "157ad6ba"
       },
       {
-        "question": "What error makes the near-arm trap fail in Kesa Gatame, and how do you secure it?",
+        "question": "Kesa Gatame: how do you secure the near-arm trap?",
         "answer": "The most common error is attempting to trap the arm by grabbing the wrist or forearm with your hand rather than scooping the entire upper arm under your armpit. A hand grip on the wrist allows the opponent to pull free with relatively little force. The correct technique scoops their upper arm so that it is clamped between your armpit and your ribs, with your elbow squeezed tight against your side. The trap should feel like a vice on their bicep and shoulder, not a hand grip on their wrist. Test the trap by briefly releasing your hand while maintaining the armpit squeeze - if the arm stays trapped, your positioning is correct.",
         "answer_line": "Scoop the arm into your armpit",
         "distractors": {
@@ -386,10 +394,11 @@
           "trap": [
             "Grip the wrist tightly instead"
           ]
-        }
+        },
+        "id": "addddc53"
       },
       {
-        "question": "If the Kesa Gatame rotation is blocked, what chain options keep you dominant?",
+        "question": "Kesa Gatame rotation blocked: how do you choose your next attack?",
         "answer": "If the Kesa Gatame rotation is blocked, your immediate options depend on what stopped the transition. If opponent's underhook prevented arm trapping, attack the underhooking arm with kimura or switch to north-south where the underhook is less effective. If opponent bridged during rotation, settle back to standard side control and use the bridge recovery moment to advance to mount instead. If opponent created frames that stopped the rotation midway, you can attack the framing arm with americana from the partial angle, or retreat to side control and threaten knee on belly to force a different defensive reaction. Never force a blocked transition - accept the information about what defense they prioritized and attack the opening it created.",
         "answer_line": "Attack whatever defense they showed",
         "distractors": {
@@ -400,7 +409,8 @@
           "trap": [
             "Force through their resistance"
           ]
-        }
+        },
+        "id": "dfb5853a"
       }
     ],
     "safety_considerations": "The transition to Kesa Gatame is generally safe but requires awareness of several factors. The shoulder pressure and breathing restriction inherent in Kesa Gatame can be intense, especially for smaller training partners or those unfamiliar with the position. When drilling, apply pressure gradually rather than slamming into the full scarf hold. The arm trap must be controlled to avoid hyperextending the opponent's shoulder joint, particularly during the americana threat that naturally exists in the position. Partners should communicate immediately if they feel excessive pressure on their neck from the head wrap, as the combination of head pull and shoulder drive can create uncomfortable cervical compression. When training the bridge-and-roll counter, both partners should be aware of mat boundaries to avoid rolling off the training surface. Weight class differences should be considered, with heavier practitioners using less active pressure during early drilling phases.",

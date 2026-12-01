@@ -244,7 +244,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the primary objective of pressure passing compared to speed passing?",
+        "question": "Pressure Pass: what is its main objective?",
         "answer": "Pressure passing uses controlled, heavy weight distribution to limit the opponent's mobility and progressively break down their guard structure. Unlike speed passing, it does not try to quickly bypass the legs; it emphasizes control and methodical advancement over speed.",
         "distractors": {
           "plausible": [
@@ -255,7 +255,8 @@
             "Dive in fast and get swept"
           ]
         },
-        "answer_line": "Heavy control over speed"
+        "answer_line": "Heavy control over speed",
+        "id": "6dc12773"
       },
       {
         "question": "Why is it important to keep your hips low during a pressure pass?",
@@ -272,7 +273,7 @@
         "answer_line": "Drive weight through chest"
       },
       {
-        "question": "Pressure passing: they frame on your hips and extend their legs. How do you adjust?",
+        "question": "Pressure Pass, they frame your hips and extend legs: what do you do?",
         "answer": "Lower your hips beneath their frames so the frames ride up over your shoulders rather than blocking your advancement. Drive your chest forward over the top of their frames to collapse the structure, and use your grips to pin their knees down. If they fully commit to pushing, switch to a knee slice pass to exploit the angle they've created by extending.",
         "answer_line": "Go under frames, collapse them",
         "distractors": {
@@ -283,10 +284,11 @@
           "trap": [
             "Stand up to break the frames"
           ]
-        }
+        },
+        "id": "bc5edc0c"
       },
       {
-        "question": "Why does crossface control matter in pressure passing, and which side should you pass to?",
+        "question": "Pressure Pass: which side should you pass toward?",
         "answer": "Crossface control is important because it prevents the opponent from turning into you, establishing underhooks, or recovering half guard. You should pass toward the same side as your crossface (if crossfacing to their right, pass to your right) to use the crossface pressure to drive them flat and prevent defensive rotation.",
         "answer_line": "Pass toward the crossface side",
         "distractors": {
@@ -297,10 +299,11 @@
           "trap": [
             "Pass away, expose your back"
           ]
-        }
+        },
+        "id": "d24dd376"
       },
       {
-        "question": "Pressure passing: what is the timing window to stop their deep half underhook entry?",
+        "question": "Pressure Pass: what is the deadline to stop their deep half entry?",
         "answer": "The critical timing window is before they complete the turn to their side and thread their head under your armpit. As soon as you feel the turn initiating, drive your crossface harder to flatten them back, sprawl your hips away from their underhook side, and establish a whizzer on their underhooking arm. Once they fully establish deep half with head underneath, stopping it becomes significantly more difficult.",
         "answer_line": "Before head threads under arm",
         "distractors": {
@@ -311,10 +314,11 @@
           "trap": [
             "Wait until deep half is locked"
           ]
-        }
+        },
+        "id": "57a7473c"
       },
       {
-        "question": "What grip configuration do you need before initiating the pressure pass from combat base?",
+        "question": "Pressure Pass from Combat Base: what grip do you need before starting?",
         "answer": "You need at least one controlling grip on the opponent's lower body — pants at the knee or the belt/hip area — to anchor their hips against hip escape. The second hand should control the opposite knee or prepare for crossface/underhook establishment. In no-gi, wrist control on the near hand combined with an elbow-to-knee connection serves the same function of limiting hip mobility.",
         "distractors": {
           "plausible": [
@@ -325,10 +329,11 @@
             "Release grips to free hands"
           ]
         },
-        "answer_line": "Anchor grip on knee or belt"
+        "answer_line": "Anchor grip on knee or belt",
+        "id": "bdba70c5"
       },
       {
-        "question": "In pressure passing, what is incremental advancement and why is rushing counterproductive?",
+        "question": "Pressure Pass: how should you advance without rushing?",
         "answer": "Incremental advancement means passing in controlled steps, consolidating each position before moving to the next rather than finishing in one motion. Rushing is counterproductive because it costs you pressure and balance, handing the opponent your momentum to use for sweeps or guard recovery. Pressure passing requires patience and steady progression while maintaining constant heavy pressure throughout.",
         "distractors": {
           "plausible": [
@@ -339,10 +344,11 @@
             "Rush and hand them a sweep"
           ]
         },
-        "answer_line": "Consolidate each step first"
+        "answer_line": "Consolidate each step first",
+        "id": "9d9355f3"
       },
       {
-        "question": "Crossface set, clearing the near leg, but they post their far foot on your hip and push. Now what?",
+        "question": "Pressure Pass, crossface set, far foot pushes your hip: what now?",
         "answer": "Maintain your crossface pressure to keep them flat and prevent the push from creating an angle. Use your free hand to grip their far ankle or pant leg and pin it to the mat or push it across their body. If you cannot remove the foot, drive your weight diagonally toward that hip to collapse the post. You can also switch your passing angle to go over that leg instead, converting into a leg drag or knee slide to the opposite side.",
         "answer_line": "Crossface, pin or trap the foot",
         "distractors": {
@@ -353,10 +359,11 @@
           "trap": [
             "Back off to reset the pass"
           ]
-        }
+        },
+        "id": "b84cf317"
       },
       {
-        "question": "What is the most critical direction of force application during the chest pressure phase?",
+        "question": "Pressure Pass: what is the key direction for your chest pressure?",
         "answer": "The most critical direction is diagonally downward and forward through your chest into the opponent's torso, angled toward the side you intend to pass. This diagonal vector simultaneously pins their hips to the mat, prevents them from creating space, and drives them flat on their back. Straight downward pressure alone allows lateral hip escape, while straight forward pressure can be redirected into a sweep if you lose balance.",
         "answer_line": "Diagonal down toward pass side",
         "distractors": {
@@ -367,10 +374,11 @@
           "trap": [
             "Push straight up for leverage"
           ]
-        }
+        },
+        "id": "f1a027ad"
       },
       {
-        "question": "Pressure pass stalled by a strong knee shield: keep pressuring or chain to another pass?",
+        "question": "Pressure Pass, stalled by a strong knee shield: what do you do?",
         "answer": "Against a strong knee shield you should chain to another pass, such as a knee slice or leg weave, rather than continue pure forward pressure. Forward force is inefficient here because the knee shield is a structural frame that gets stronger the harder you drive into it. Chain to a knee slice by angling your trapped knee across their thigh while maintaining crossface pressure, or switch to a leg weave by threading your leg over their knee shield. The key is recognizing the stall point early and transitioning before the opponent consolidates their defensive structure.",
         "distractors": {
           "plausible": [
@@ -381,7 +389,8 @@
             "Bull forward and get swept"
           ]
         },
-        "answer_line": "Chain to knee slice or weave"
+        "answer_line": "Chain to knee slice or weave",
+        "id": "79a08572"
       }
     ],
     "safety_considerations": "Pressure passing is generally safe when practiced with control, but be mindful of the amount of weight you apply, especially when training with significantly smaller or less experienced partners. Avoid dropping your full weight suddenly onto opponent's chest or ribs. When applying crossface pressure, ensure you're not driving your forearm directly into partner's throat or face with excessive force. Communicate with training partners about pressure tolerance. If you're on the receiving end and pressure becomes uncomfortable or affects breathing, tap early and communicate. When practicing stacking variations, be cautious of putting extreme pressure on partner's neck or spine. Always release pressure immediately if partner taps or indicates discomfort.",

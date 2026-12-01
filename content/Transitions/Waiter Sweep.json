@@ -445,7 +445,7 @@
         }
       },
       {
-        "question": "Waiter Sweep (top): What must you preserve before the tipping direction is controlled?",
+        "question": "Waiter Sweep on top: what must you keep before they control your fall?",
         "answer": "Preserve hand or foot support before the opponent controls the tipping direction.",
         "answer_line": "A usable hand or foot post",
         "distractors": {
@@ -456,7 +456,8 @@
           "trap": [
             "A post opposite the tipping line"
           ]
-        }
+        },
+        "id": "2e854dcc"
       },
       {
         "question": "Waiter Sweep (top): Which hip position feeds the established shelf?",
@@ -487,7 +488,7 @@
         }
       },
       {
-        "question": "Waiter Sweep (top): Once the reversal removes your base, what is appropriate?",
+        "question": "Waiter Sweep on top, the reversal takes your base: what do you do?",
         "answer": "Accept a controlled reversal if balance is lost rather than risking a shoulder or knee.",
         "answer_line": "Follow fall, rebuild bottom frames",
         "distractors": {
@@ -498,7 +499,8 @@
           "trap": [
             "Stand free leg before landing frames"
           ]
-        }
+        },
+        "id": "873be32a"
       }
     ],
     "training_progressions": [

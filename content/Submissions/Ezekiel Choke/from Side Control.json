@@ -296,7 +296,7 @@
     ],
     "flashcards": [
       {
-        "question": "What anatomical structures does the Ezekiel Choke from side control primarily compress?",
+        "question": "Ezekiel from side control: what does it mainly compress?",
         "answer": "The Ezekiel Choke targets the carotid arteries on both sides of the neck through bilateral compression. The blade of the forearm presses against one carotid artery while the sleeve-grip forearm compresses the other side, creating a blood choke that restricts cerebral blood flow. Proper forearm angle is critical to ensure arterial compression rather than tracheal pressure, which would produce an air choke rather than the intended blood choke mechanism.",
         "safety_critical": false,
         "answer_line": "Both carotid arteries",
@@ -308,10 +308,11 @@
           "trap": [
             "The windpipe - crush it harder"
           ]
-        }
+        },
+        "id": "fc57f327"
       },
       {
-        "question": "They turn away as you place the blade forearm from side control — what adjustment saves it?",
+        "question": "Ezekiel from side control, they turn away: how do you save the choke?",
         "answer": "When the opponent turns away, follow their movement by walking your knees toward their head side while maintaining hip pressure. The turning motion can actually assist the choke by exposing more of the near-side carotid to the blade forearm. Drive the blade forearm deeper as they turn and use your chest weight to prevent them from completing the turn to turtle. If they create enough angle to threaten a full turn, abandon the choke and re-establish crossface to prevent giving up the back.",
         "safety_critical": false,
         "answer_line": "Follow the turn, blade deeper",
@@ -323,10 +324,11 @@
           "trap": [
             "Sit up to muscle the choke"
           ]
-        }
+        },
+        "id": "ca79f626"
       },
       {
-        "question": "What control must be established before committing to the Ezekiel finish from side control?",
+        "question": "Ezekiel from side control: what must you have before you finish?",
         "answer": "Before committing, you must have established crossface with the underhook arm positioned near the neck, heavy hip-to-hip pressure limiting the opponent's hip mobility, and ideally the opponent's hands occupied with framing rather than protecting their neck. The sleeve grip must be threaded four fingers deep past the inner seam for strip resistance. Without secured hip pressure especially, the opponent will hip escape during your grip transition, converting your dominant side control into a half guard situation.",
         "safety_critical": false,
         "answer_line": "Crossface, hips heavy, deep grip",
@@ -338,10 +340,11 @@
           "trap": [
             "Grab sleeve before securing hips"
           ]
-        }
+        },
+        "id": "f939e669"
       },
       {
-        "question": "How do you recognize the side control Ezekiel is locked past the point of no escape?",
+        "question": "Ezekiel from side control: what shows there is no escape left?",
         "answer": "The choke is fully locked when both forearms form a closed circuit around the neck with the blade forearm beneath the chin on the throat, no slack exists in the loop, and your chest weight is committed forward through the structure. The point of no escape is reached when your head drops beside theirs as a wedge preventing face turning, both elbows are tight to your body, and the opponent's attempts to push the forearm away with framing hands cannot overcome the combined body weight and scissoring tension in the structure.",
         "safety_critical": false,
         "answer_line": "No slack, head wedged, chest driving",
@@ -353,10 +356,11 @@
           "trap": [
             "They stop moving - finish harder"
           ]
-        }
+        },
+        "id": "868afe5e"
       },
       {
-        "question": "What common error turns the side control Ezekiel into a pressure hold rather than a choke?",
+        "question": "Ezekiel from side control: what error turns it into just a hold?",
         "answer": "The most common error is attempting to finish with forearm squeeze alone without driving upper body weight through the choking structure. From the perpendicular side control angle, arm strength alone cannot generate sufficient bilateral closing force to compress both carotid arteries simultaneously. The correction is to drop the head and chest into the structure, using the entire upper body as a unified pressure mechanism. Think of the forearms as the frame and your body weight as the force that closes it.",
         "safety_critical": false,
         "answer_line": "Squeezing arms without body weight",
@@ -368,10 +372,11 @@
           "trap": [
             "Cranking the neck to force a tap"
           ]
-        }
+        },
+        "id": "dda596c2"
       },
       {
-        "question": "Your sleeve grip slips on a sweat-soaked gi during the side control Ezekiel — what fixes it?",
+        "question": "Ezekiel from side control, sweaty sleeve grip slips: what fixes it?",
         "answer": "When the sleeve grip slips, deepen the grip by threading more of your fingers and palm through the cuff opening rather than gripping tighter with fingertips. Curl your fingers around the inner seam of the cuff to create a hook grip that resists slipping. If the cuff is too saturated, you can grip the sleeve material higher up the forearm where there is more fabric to bunch. As an immediate alternative, commit fully to the finish before the grip deteriorates further since the choke may already have sufficient closing force to produce a tap.",
         "safety_critical": false,
         "answer_line": "Deepen grip, hook the cuff seam",
@@ -383,10 +388,11 @@
           "trap": [
             "Sit up to re-grip, giving space"
           ]
-        }
+        },
+        "id": "7e83b85d"
       },
       {
-        "question": "Ezekiel from side control: what are the injury risks and what signals require instant release?",
+        "question": "Ezekiel from side control: what is the key safety rule?",
         "answer": "The primary risks are carotid compression causing unconsciousness within four to six seconds of bilateral occlusion, and tracheal damage from improper forearm angle favoring the windpipe over the arteries. You must release immediately upon any tap signal including hand taps, foot taps, verbal indication, or sudden loss of resistance indicating possible unconsciousness. Never spike or jerk the choke. Apply progressive pressure over three to five seconds minimum. If the opponent stops defending abruptly without tapping, assume they are losing consciousness and release all pressure immediately.",
         "safety_critical": true,
         "answer_line": "Carotid choke - release on any tap",
@@ -398,10 +404,11 @@
           "trap": [
             "Spike it hard for a fast tap"
           ]
-        }
+        },
+        "id": "b7bfc60e"
       },
       {
-        "question": "In competition, when should you time the Ezekiel from side control to catch them off guard?",
+        "question": "Ezekiel from side control, competition: when is the best time for it?",
         "answer": "The optimal timing is immediately after the opponent defends a different submission attempt such as an americana or kimura, when their hands are committed to grip fighting and their mental attention is focused on the arm threat rather than neck defense. Alternatively, initiate the sleeve grip during a positional transition when the opponent expects you to advance to mount or knee on belly, using the transition feint as camouflage for the grip entry. The first thirty seconds after establishing side control are usually too early because the opponent is still fully alert to all threats.",
         "safety_critical": false,
         "answer_line": "Right after they defend an arm lock",
@@ -413,10 +420,11 @@
           "trap": [
             "Attack before pinning their hips"
           ]
-        }
+        },
+        "id": "9f54444b"
       },
       {
-        "question": "They tuck the chin against your blade forearm from side control — how do you beat that defense?",
+        "question": "Ezekiel from side control, they tuck the chin: how do you beat it?",
         "answer": "From the side control angle, approach the throat laterally rather than attempting to drive over the chin. Use the sleeve-grip hand to momentarily push the jaw upward, creating a brief opening for the blade forearm to slide underneath to the carotid. If the chin tuck remains impenetrable, the choke can still apply effective pressure across the jaw because the mandible transmits compressive force to the underlying carotid structures. You can also switch to an arm triangle setup since the opponent's chin tuck often involves bringing their arms close to their neck, creating the arm-trapped configuration needed for that choke.",
         "safety_critical": false,
         "answer_line": "Push jaw up, thread blade under",
@@ -428,10 +436,11 @@
           "trap": [
             "Sit up to muscle it over"
           ]
-        }
+        },
+        "id": "b5e9058f"
       },
       {
-        "question": "How should you safely release the Ezekiel Choke upon receiving a tap signal during training?",
+        "question": "Ezekiel Choke in training, they tap: how do you release safely?",
         "answer": "Upon any tap signal, immediately release the sleeve grip and withdraw the blade forearm from the neck in a smooth, controlled motion. Do not release abruptly and scramble to another position. Maintain your side control position briefly to allow your partner to recover orientation and confirm consciousness. Make eye contact and verify verbally that they are responsive and feel okay before resuming training or resetting positions. If there is any doubt about consciousness or the partner seems disoriented, call for instructor assistance immediately and place them in the recovery position.",
         "safety_critical": true,
         "answer_line": "Slow release, then check on them",
@@ -443,7 +452,8 @@
           "trap": [
             "Keep squeezing until they go limp"
           ]
-        }
+        },
+        "id": "bf770d60"
       }
     ],
     "clips": [

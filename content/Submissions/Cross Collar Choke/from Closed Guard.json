@@ -291,7 +291,7 @@
     ],
     "flashcards": [
       {
-        "question": "Which structures does the cross collar choke target, and how does hand placement change that?",
+        "question": "Closed Guard cross collar choke: what do well-placed hands attack?",
         "answer": "The cross collar choke targets the carotid arteries on both sides of the neck, restricting blood flow to the brain to induce unconsciousness. Proper hand placement positions the bony edge of each forearm directly over a carotid artery, creating bilateral compression through the scissoring action of crossed forearms. If hands are placed too centrally, the pressure shifts to the trachea, creating a painful but less effective air choke that is easier to endure and defend. The thumb-in and palm-up grip orientations align the forearm bones optimally against the arterial targets.",
         "safety_critical": false,
         "answer_line": "Both carotids via forearm bones",
@@ -303,10 +303,11 @@
           "trap": [
             "Windpipe crush, central grip"
           ]
-        }
+        },
+        "id": "6043b850"
       },
       {
-        "question": "They posture up after your first collar grip in closed guard - what adjustment stops the escape?",
+        "question": "Closed Guard, they posture up after your first collar grip: what now?",
         "answer": "Immediately increase heel pressure into the opponent's lower back while pulling your knees toward your chest to counteract their upward posture movement. Simultaneously, use your free hand to re-engage a collar drag behind their head or grab the back of their collar to maintain broken posture. If they continue driving upward despite this, switch the free hand to an overhook or wrist control on their posting arm, which both prevents full posture recovery and sets up a transition to hip bump sweep if the choke opportunity closes completely.",
         "safety_critical": false,
         "answer_line": "Heels drive back, knees pull in",
@@ -318,10 +319,11 @@
           "trap": [
             "Release first grip to reset"
           ]
-        }
+        },
+        "id": "eb509800"
       },
       {
-        "question": "From closed guard, what tells you the cross collar choke is on the carotids, not the trachea?",
+        "question": "Cross Collar Choke: what shows it's on the arteries, not the windpipe?",
         "answer": "A properly positioned blood choke produces a sensation of pressure on the sides of the neck without significant pain or choking on the windpipe. The recipient will feel lightheadedness and visual narrowing within 5-8 seconds rather than the gagging and coughing associated with tracheal pressure. For the attacker, the forearms should feel resistance against the muscular sides of the neck rather than compressing the softer front of the throat. If the opponent coughs or makes gagging sounds, reposition your grips more laterally to shift pressure from the trachea to the arteries.",
         "safety_critical": true,
         "answer_line": "Pressure, no pain, dizzy fast",
@@ -333,10 +335,11 @@
           "trap": [
             "Push grips deeper centrally"
           ]
-        }
+        },
+        "id": "c7fbfd1b"
       },
       {
-        "question": "Why break posture fully before the second collar grip, and what happens if you skip it?",
+        "question": "Closed Guard choke: why break posture fully before the second grip?",
         "answer": "Breaking posture eliminates the opponent's ability to use their arm length and leverage advantage to strip grips or create distance. When posture is fully broken, the opponent's hands are trapped close to your body and their base is compromised, giving you a clear window to thread the second grip without interference. Skipping posture breaking means the opponent can extend their arms, push off your chest or hips, and easily strip the first collar grip with two free hands while sitting upright. This is the single most common reason the technique fails at intermediate levels.",
         "safety_critical": false,
         "answer_line": "Locks their hands, no grip strip",
@@ -348,10 +351,11 @@
           "trap": [
             "Sit up chasing the collar"
           ]
-        }
+        },
+        "id": "da7be548"
       },
       {
-        "question": "How should you immediately respond when your training partner taps to the cross collar choke?",
+        "question": "Cross Collar Choke, your training partner taps: what do you do?",
         "answer": "Release both collar grips immediately upon feeling or hearing the tap, without applying any additional pressure. Open your guard to give your partner space to separate and recover circulation. Do not hold the position while releasing grips slowly. Blood chokes restrict brain circulation, so even a few extra seconds of pressure after the tap can cause unnecessary dizziness or risk unconsciousness. Check that your partner is alert and responsive before resetting. If they appear disoriented, give them time to fully recover before continuing training.",
         "safety_critical": true,
         "answer_line": "Let go and open guard at once",
@@ -363,10 +367,11 @@
           "trap": [
             "Hold choke until they go limp"
           ]
-        }
+        },
+        "id": "00aa490b"
       },
       {
-        "question": "They tuck the chin against your closed guard collar choke - what grip adjustment finishes it?",
+        "question": "Closed Guard collar choke, they tuck their chin: how do you finish?",
         "answer": "Angle your hips further to one side to change the vector of forearm pressure, creating a diagonal line that bypasses the chin tuck by compressing the artery from a lateral angle rather than straight on. You can also walk your first grip deeper by incrementally regripping while maintaining leg pressure, forcing the forearm beneath their chin through progressive depth rather than brute force. Another option is to use your free hand to frame against their jaw, creating a small window to slide the second grip beneath the chin before they can re-tuck.",
         "safety_critical": false,
         "answer_line": "Angle hips, attack laterally",
@@ -378,10 +383,11 @@
           "trap": [
             "Open guard to sit up higher"
           ]
-        }
+        },
+        "id": "3ea40eaa"
       },
       {
-        "question": "Why do chest expansion and shoulder blade retraction choke better than squeezing with the arms?",
+        "question": "Cross Collar Choke: why is squeezing with your arms the weaker finish?",
         "answer": "The chest and back muscles (pectorals, rhomboids, trapezius) are significantly larger and more fatigue-resistant than the forearm flexors used for gripping. Chest expansion drives the forearms forward into the neck while shoulder blade retraction pulls the elbows backward and inward, creating a pinching action that compresses from both sides simultaneously. Arm squeezing alone engages only the forearm flexors, which fatigue within 15-20 seconds of maximum effort. The structural approach also maintains consistent pressure regardless of grip fatigue, making the choke sustainable over longer application periods.",
         "safety_critical": false,
         "answer_line": "Chest and back outlast the arms",
@@ -393,10 +399,11 @@
           "trap": [
             "Open guard to muscle the squeeze"
           ]
-        }
+        },
+        "id": "1276d875"
       },
       {
-        "question": "Which defenses to the closed guard collar choke open which follow-up attacks in competition?",
+        "question": "Closed Guard collar choke: which defense opens which follow-up?",
         "answer": "If the opponent uses both hands to strip your collar grips, their arms are occupied and unable to post, making them vulnerable to a hip bump sweep to mount. If they posture up aggressively while defending, the space created opens a triangle setup as their arm position separates during the posture recovery. If they turn their body to one side to reduce collar access, the exposed arm becomes available for a kimura or omoplata entry. The cross collar choke threat should be maintained as long as possible, because each defensive reaction opens a different high-percentage follow-up attack.",
         "safety_critical": false,
         "answer_line": "Grip strip opens the hip bump",
@@ -408,10 +415,11 @@
           "trap": [
             "Open guard to chase the choke"
           ]
-        }
+        },
+        "id": "d93f6fa3"
       },
       {
-        "question": "In the cross collar choke from closed guard, what do your legs do in each phase?",
+        "question": "Closed Guard cross collar choke: what is your legs' job throughout?",
         "answer": "The legs serve as the primary posture control mechanism through every phase. During posture breaking, heels drive into the lower back while knees squeeze the ribs to pull the opponent forward and down. During grip establishment, legs maintain the broken posture so both hands can work on collar entries without the opponent recovering distance. During the finish, legs pull the opponent's torso into the choke, adding their body weight to the compression force. Releasing leg pressure at any phase allows posture recovery, which defeats the choke regardless of grip quality. Active legs are what makes this choke viable from bottom position against gravity.",
         "safety_critical": false,
         "answer_line": "Legs control posture each phase",
@@ -423,10 +431,11 @@
           "trap": [
             "Release legs to free the hips"
           ]
-        }
+        },
+        "id": "ebb88429"
       },
       {
-        "question": "When does the cross collar choke from closed guard become nearly inescapable, and why?",
+        "question": "Closed Guard cross collar choke: when is it nearly inescapable?",
         "answer": "The point of no escape occurs once both grips are established deep in the collar and the elbows are retracted tight against the attacker's ribcage. At this stage, the opponent cannot strip either grip without the other hand maintaining choking pressure, creating a defensive dilemma. The crossed forearms lock each other into position, and any pulling on one arm tightens the other side's pressure against the neck. Before this point, the opponent can strip the first grip before the second is set. After both grips are locked with elbows in, the only viable defense is to prevent the finishing pressure by creating a frame, but the choke can usually be completed within 3-5 seconds from this position.",
         "safety_critical": false,
         "answer_line": "Both grips deep, elbows in tight",
@@ -438,7 +447,8 @@
           "trap": [
             "Release one grip to isolate arm"
           ]
-        }
+        },
+        "id": "b103b874"
       }
     ],
     "clips": [

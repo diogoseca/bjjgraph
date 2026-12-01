@@ -919,7 +919,7 @@
   },
   "flashcards_position": [
     {
-      "question": "What precise leg configuration defines the Lockdown and distinguishes it from ordinary half guard?",
+      "question": "Lockdown: what leg setup sets it apart from ordinary half guard?",
       "answer": "In Lockdown the bottom player's near-side leg threads over the opponent's trapped leg at knee level, then triangles back underneath so the ankles cross and lock, while the outside foot hooks under the opponent's shin. This figure-four entanglement of the legs is what separates Lockdown from ordinary half guard, where the trapped leg is merely pinched between the knees without a locking triangle. The crossed-ankle lock lets the bottom player actively stretch and immobilize the trapped leg rather than just hold it. That single mechanical difference converts a defensive hold into an offensive lever.",
       "answer_line": "Crossed ankles, figure-four",
       "distractors": {
@@ -930,7 +930,8 @@
         "trap": [
           "Loose knee pinch, no lock"
         ]
-      }
+      },
+      "id": "0b9c6798"
     },
     {
       "question": "How does extending the Lockdown physically off-balance the top player?",

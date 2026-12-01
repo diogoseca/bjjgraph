@@ -822,7 +822,7 @@
   },
   "flashcards_position": [
     {
-      "question": "What configuration defines Anaconda Control versus other front headlock positions?",
+      "question": "Anaconda Control: what setup sets it apart from other front headlocks?",
       "answer": "Anaconda Control is defined by an arm-in front headlock where the top player threads one arm under the opponent's near armpit and around the neck, then clasps the hands together on the far side to close a constricting loop. This arm-in element is the defining feature: the opponent's near arm is trapped inside the encirclement alongside the neck, so the choke compresses the neck and the trapped shoulder together as a single package. It differs from the guillotine, which encircles only the neck with the arm passing over the shoulder rather than under it. The trapped arm is what separates the anaconda from a bare front headlock and is the source of its distinctive vice-like compression.",
       "answer_line": "Arm-in front headlock, near arm",
       "distractors": {
@@ -833,10 +833,11 @@
         "trap": [
           "Same as rear naked choke"
         ]
-      }
+      },
+      "id": "5c224f80"
     },
     {
-      "question": "Why is the trapped near arm mechanically central to the anaconda, not incidental?",
+      "question": "Anaconda: what does the trapped near arm do for the choke?",
       "answer": "The trapped arm reinforces the choke by becoming part of the constricting structure itself, so the loop compresses the neck against the opponent's own shoulder and arm rather than against empty space. This turns the defender's limb into a wedge that increases carotid pressure as the loop tightens, which is why extracting the arm is the single most consequential change either player can make. With the arm in, neck defense and hand fighting from the bottom are severely limited because the primary framing arm is occupied inside the lock. The position's identity and its finishing power both depend on that arm staying trapped.",
       "answer_line": "Arm acts as wedge, boosts pressure",
       "distractors": {
@@ -847,7 +848,8 @@
         "trap": [
           "Arm has no effect on choke"
         ]
-      }
+      },
+      "id": "7f61944f"
     },
     {
       "question": "How is compression generated in Anaconda Control, and why is grip strength alone insufficient?",

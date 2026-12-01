@@ -848,7 +848,7 @@
   },
   "flashcards_position": [
     {
-      "question": "What leg configuration defines Ushiro Ashi-Garami versus standard outside ashi-garami?",
+      "question": "Ushiro Ashi-Garami: what sets it apart from standard outside ashi?",
       "answer": "Ushiro Ashi-Garami is a reversed figure-four leg entanglement in which the entangling player's outside leg crosses over the trapped leg's knee line while the inside leg stays underneath, but with the entangled player's hips inverted rather than facing the entangler. That inverted hip orientation is the defining feature: the identical crossed-leg structure now operates against a player who has rotated their hips away instead of keeping them squared. Standard outside ashi keeps the bottom player's hips oriented toward the entangler, whereas ushiro exists specifically because those hips have turned through an inversion. This reversal is what reshapes the heel hook attacks and escape paths available compared to standard configurations.",
       "answer_line": "Same figure-four, hips inverted",
       "distractors": {
@@ -859,7 +859,8 @@
         "trap": [
           "Hips squared, legs reversed"
         ]
-      }
+      },
+      "id": "9f32abd8"
     },
     {
       "question": "Why does the reversed hip orientation in ushiro change heel hook control mechanics?",

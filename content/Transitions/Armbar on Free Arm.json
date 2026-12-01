@@ -462,7 +462,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the earliest recognition cue that an armbar on your free arm is being attempted?",
+        "question": "Gift Wrap bottom: what's the first sign of an armbar on your free arm?",
         "answer": "The earliest cue is feeling the attacker's non-Gift-Wrap hand grab your free arm's wrist or forearm while still in Gift Wrap position. This secondary arm control precedes the hip pivot and leg swing. If you can deny this initial grip by keeping your arm retracted with elbow tight, the attacker cannot initiate the armbar sequence effectively.",
         "answer_line": "Free hand grabs your wrist",
         "distractors": {
@@ -473,7 +473,8 @@
           "trap": [
             "Extend arm to test their grip"
           ]
-        }
+        },
+        "id": "460bafe2"
       },
       {
         "question": "Why is the attacker's hip pivot phase the best window for escape?",
@@ -490,7 +491,7 @@
         }
       },
       {
-        "question": "Gift wrap bottom: your free arm is being extended and you cannot retract it — last-resort defense?",
+        "question": "Gift Wrap armbar, can't pull your free arm back: last-resort defense?",
         "answer": "Rotate your forearm so your thumb points toward the ceiling, which strengthens the elbow joint's resistance to hyperextension. Simultaneously grip your own wrist with whatever reach your trapped Gift Wrap arm allows, or clasp your hands together if possible. Bridge your hips toward the attacker to stack them and compromise their finishing angle. If extension continues, tap before feeling a pop - preserving your elbow is more important than the round.",
         "answer_line": "Thumb up, clasp hands, bridge",
         "distractors": {
@@ -501,10 +502,11 @@
           "trap": [
             "Push back with straight arm"
           ]
-        }
+        },
+        "id": "3083b4f9"
       },
       {
-        "question": "How does recovering your trapped arm from the Gift Wrap change the defensive equation?",
+        "question": "Gift Wrap: what do you gain by freeing your trapped arm?",
         "answer": "Recovering the trapped arm eliminates the core dilemma that makes the Armbar on Free Arm effective. With two hands available, you can defend the neck with one hand while protecting the other arm from isolation, or use both hands in coordinated grip fighting and framing. The attacker loses their systematic advantage because they can no longer force a choice between neck defense and arm protection.",
         "answer_line": "Two hands defend neck and arm",
         "distractors": {
@@ -515,10 +517,11 @@
           "trap": [
             "Push away with both arms"
           ]
-        }
+        },
+        "id": "a912acd9"
       },
       {
-        "question": "What is the correct defensive arm position when you sense the armbar is being set up?",
+        "question": "Gift Wrap, you sense an armbar setup: how do you hold your free arm?",
         "answer": "Keep the free arm bent at approximately 90 degrees with your elbow clamped tightly against your ribs. Grip your own collar, belt, or opposite shoulder to anchor the arm in place. Do not extend the arm to push, frame, or reach for anything. This bent, anchored position denies the attacker the extension angle they need and forces them to work much harder to isolate and straighten the limb.",
         "answer_line": "Bend 90, elbow tight, grip anchor",
         "distractors": {
@@ -529,7 +532,8 @@
           "trap": [
             "Post hand on mat for base"
           ]
-        }
+        },
+        "id": "7765caf8"
       }
     ],
     "training_progressions": [

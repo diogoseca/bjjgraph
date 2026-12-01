@@ -267,7 +267,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the best timing window to start a hip escape against consolidated side control?",
+        "question": "Side Control hip escape: when is the best window to start?",
         "answer": "The optimal timing window occurs when the opponent adjusts their position - reaching for new grips, shifting from crossface to underhook control, preparing to advance to mount or knee on belly, or during their exhalation when chest pressure naturally lightens. These transitional moments reduce their effective weight distribution and create brief windows where the bridge-and-shrimp sequence has the highest probability of creating sufficient space for knee insertion. Attempting the escape against fully settled, static pressure has the lowest success rate.",
         "answer_line": "During their transitions/exhale",
         "distractors": {
@@ -278,7 +278,8 @@
           "trap": [
             "Never move, wait them out"
           ]
-        }
+        },
+        "id": "6dbcd3e9"
       },
       {
         "question": "Why must you turn to your side before executing the shrimping motion?",
@@ -295,7 +296,7 @@
         }
       },
       {
-        "question": "They spike the crossface the moment you build a frame in side control; how do you proceed?",
+        "question": "Side Control, they spike the crossface as you frame: what do you do?",
         "answer": "Do not abandon the frame. Maintain the structural forearm wedge and ride out the increased pressure using controlled breathing. Their pressure increase is reactive and will stabilize within seconds. During this time, focus on turning slightly more onto your side and positioning your feet for the bridge. Once their pressure normalizes, execute the bridge-and-shrimp in rapid succession before they can react with another pressure increase. The key insight is that their counter-pressure is unsustainable at maximum intensity, and the escape window opens as they settle back to baseline.",
         "answer_line": "Hold frame, ride it, then move",
         "distractors": {
@@ -306,10 +307,11 @@
           "trap": [
             "Let go and turtle away"
           ]
-        }
+        },
+        "id": "48e54e78"
       },
       {
-        "question": "What are the critical grip and frame requirements before initiating the hip escape?",
+        "question": "Side Control hip escape: what frames and base do you need first?",
         "answer": "The minimum requirement is one active forearm frame against the opponent's hip or lower ribcage, positioned with the elbow bent at approximately 90 degrees for structural integrity. The near-side arm should create a secondary barrier at the neck or jaw area to prevent the crossface from deepening during the escape. Both feet must be flat on the mat with knees bent to generate bridging power. Optionally, gripping the opponent's far hip with your framing hand provides an anchor point that improves shrimping power by giving you something to push against.",
         "answer_line": "Forearm frame, near-arm, feet set",
         "distractors": {
@@ -320,10 +322,11 @@
           "trap": [
             "Push chest, ignore leg base"
           ]
-        }
+        },
+        "id": "48eb84c8"
       },
       {
-        "question": "Your shrimp makes space but they follow your hips before your knee enters; what do you do?",
+        "question": "Hip Escape, they follow before your knee gets in: what do you do?",
         "answer": "Immediately chain a second shrimp without pausing. The first shrimp moved you several inches away, and even though the opponent followed, they cannot settle their full weight while in motion. The second shrimp catches them mid-adjustment and creates additional displacement. Insert the knee during or immediately after the second shrimp. If two shrimps are still insufficient, execute a third while maintaining your frame. The key is continuous movement - stopping between shrimps allows the opponent to re-settle their pressure completely.",
         "answer_line": "Chain a second shrimp instantly",
         "distractors": {
@@ -334,10 +337,11 @@
           "trap": [
             "Stop and re-frame from scratch"
           ]
-        }
+        },
+        "id": "14a1929a"
       },
       {
-        "question": "How does bridge direction affect the success of the hip escape from consolidated side control?",
+        "question": "Side Control hip escape: which direction do you bridge and shrimp?",
         "answer": "The bridge should be directed slightly toward and into the opponent rather than straight up or away. Bridging into the opponent momentarily lifts their weight off your hips by redirecting their center of gravity forward, creating a gap between your hips and the mat. As your hips descend from the bridge, you execute the shrimp in the opposite direction, using the opponent's displaced weight to maximize lateral distance. Bridging straight up creates less space because the opponent's weight settles back into the same position, and bridging away from the opponent is ineffective because it drives you into the mat.",
         "answer_line": "Bridge into them, then shrimp away",
         "distractors": {
@@ -348,10 +352,11 @@
           "trap": [
             "Turn away and expose your back"
           ]
-        }
+        },
+        "id": "6e8d07d5"
       },
       {
-        "question": "They try to step over to mount during your side control hip escape; how do you adjust?",
+        "question": "Side Control hip escape, they step over to mount: how do you adjust?",
         "answer": "The moment you feel the opponent's leg lifting to step over for mount, immediately accelerate your knee insertion to block their hip before the step-over completes. Your near-side knee must race to position between their hip and your body. If the knee insertion beats their step-over, you establish half guard with a dominant knee shield. If you are too late, immediately transition to mount escape defense by establishing elbow-knee frames and preventing them from settling high mount. The recognition cue is their hip elevation, which you feel as a lightening of pressure on your near-side ribs.",
         "answer_line": "Race knee in to block their hip",
         "distractors": {
@@ -362,10 +367,11 @@
           "trap": [
             "Relax base and let mount land"
           ]
-        }
+        },
+        "id": "2a6e1f20"
       },
       {
-        "question": "How do you manage energy over repeated side control escape attempts against heavy pressure?",
+        "question": "Side Control escapes under heavy pressure: how do you manage energy?",
         "answer": "Adopt the 80/20 approach: spend 80% of the time in energy-conserving defensive posture maintaining frames and controlled breathing, and commit full effort only during genuine timing windows that represent the remaining 20% of the time. Between escape attempts, focus on breathing recovery and frame maintenance rather than constant movement. Each escape attempt should be a committed, multi-shrimp sequence rather than half-hearted single movements that waste energy without result. Recognize that failed attempts are not wasted if they force the opponent to adjust, as these adjustments often create the timing windows for subsequent attempts.",
         "answer_line": "80% conserve, 20% full commit",
         "distractors": {
@@ -376,7 +382,8 @@
           "trap": [
             "Explode maximally the entire time"
           ]
-        }
+        },
+        "id": "54059035"
       }
     ],
     "safety_considerations": "The hip escape from side control consolidation carries moderate physical risk primarily to the neck and shoulders. Avoid explosive bridging movements without proper head positioning, as forced bridges under heavy crossface pressure can strain the cervical spine. If the opponent's crossface is extremely deep and restricting breathing, prioritize frame creation for breathing space before attempting the full escape sequence. During training, communicate with partners about pressure intensity to prevent rib compression injuries. Practitioners with existing neck or shoulder injuries should modify the bridge height and focus on shrimping-dominant variants that reduce cervical loading.",

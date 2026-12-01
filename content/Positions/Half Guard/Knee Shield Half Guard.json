@@ -96,7 +96,7 @@
     ],
     "flashcards": [
       {
-        "question": "Your opponent drives their knee shield hard into your chest — what adjustment do you make?",
+        "question": "Knee Shield top, they drive it into your chest: how do you adjust?",
         "answer": "Angle your body at 45 degrees to the knee shield rather than facing it directly. This redirects the force of their frame away from your centerline, reducing its effectiveness. Simultaneously control their ankle or pants grip on the knee shield leg to limit their ability to adjust the shield angle. Apply shoulder pressure into their upper chest rather than pushing into the shield itself.",
         "answer_line": "Angle 45°, control the shield leg",
         "distractors": {
@@ -107,10 +107,11 @@
           "trap": [
             "Drive full weight into the shield"
           ]
-        }
+        },
+        "id": "c0019d51"
       },
       {
-        "question": "What are the essential grips for maintaining pressure while passing the knee shield?",
+        "question": "Knee Shield pass: which grips do you need to keep your pressure?",
         "answer": "The crossface grip controlling opponent's head and near shoulder is primary, preventing them from turning into you or establishing frames. Secondary grip should control the knee shield leg at the ankle, knee, or pants to limit shield mobility. For gi, collar and pants grips provide excellent control. In no-gi, underhook on far side and wrist control on near side prevent their offensive grip establishment.",
         "answer_line": "Crossface head, control shield leg",
         "distractors": {
@@ -121,10 +122,11 @@
           "trap": [
             "Both hands controlling their hips"
           ]
-        }
+        },
+        "id": "d6087c40"
       },
       {
-        "question": "How do you shut down the opponent's underhook attempt from bottom knee shield?",
+        "question": "Knee Shield top: how do you shut down their underhook?",
         "answer": "Maintain heavy crossface pressure driving your shoulder into their jaw to prevent them from turning their shoulder up to create underhook space. Control their near arm with an overhook or wrist grip. If they begin threading their arm through, immediately whizzer their underhook attempt while driving your weight forward. Never allow space between your chest and their shoulder on the near side.",
         "answer_line": "Crossface into jaw, whizzer the arm",
         "distractors": {
@@ -135,10 +137,11 @@
           "trap": [
             "Let space open, react after"
           ]
-        }
+        },
+        "id": "5287840d"
       },
       {
-        "question": "What grip priorities should you establish when entering knee shield top position?",
+        "question": "Knee Shield top, on entry: what is your grip priority order?",
         "answer": "First priority is crossface control to neutralize upper body mobility and underhook threats. Second is controlling the knee shield leg to limit frame adjustments. Third is far hip control to prevent hip escape and re-guard attempts. In gi, collar grip plus pants grip on shield leg creates excellent control. In no-gi, underhook plus head control accomplishes similar objectives.",
         "answer_line": "Crossface, then leg, then far hip",
         "distractors": {
@@ -149,10 +152,11 @@
           "trap": [
             "Grab both ankles, ignore torso"
           ]
-        }
+        },
+        "id": "bc1b3217"
       },
       {
-        "question": "How do you apply pressure effectively without overcommitting and getting swept?",
+        "question": "Knee Shield pass: how do you apply pressure without getting swept?",
         "answer": "Apply pressure in waves rather than constant maximum pressure. Drive weight through your shoulder into their upper chest, not directly into the knee shield. Keep your base wide with knees on either side of their hips. Distribute weight so you can post quickly if they attempt sweeps. Never fully extend your legs or bring knees together—maintain a tripod-like base that allows quick recovery.",
         "answer_line": "Pressure waves, wide tripod base",
         "distractors": {
@@ -163,10 +167,11 @@
           "trap": [
             "Fully extend legs, lean forward"
           ]
-        }
+        },
+        "id": "9aec9f82"
       },
       {
-        "question": "Your opponent starts to hip escape during your pass attempt—what immediate adjustment do you make?",
+        "question": "Knee Shield pass, they start to hip escape: how do you adjust?",
         "answer": "Immediately control their far hip with your free hand, blocking their hip escape motion. Drive your weight forward and down toward their upper body while maintaining crossface. Switch your passing angle to follow their hip movement rather than fighting against it. If they create significant space, consider transitioning to a different pass like the long step that capitalizes on the angle they've created.",
         "answer_line": "Control far hip, follow the angle",
         "distractors": {
@@ -177,10 +182,11 @@
           "trap": [
             "Back off and reset the position"
           ]
-        }
+        },
+        "id": "8a34018c"
       },
       {
-        "question": "How do you manage energy when facing a persistent knee shield that won't collapse?",
+        "question": "Knee Shield pass, the shield won't collapse: how do you save energy?",
         "answer": "Avoid burning energy pushing directly into a strong shield. Instead, create multiple angles of attack forcing them to constantly readjust. Use pressure waves—apply heavy pressure, release slightly to bait reactions, then capitalize on their adjustments. Switch between knee slice threats, smash pass setups, and long step opportunities. The goal is making them expend energy adjusting while you conserve energy through efficient positioning.",
         "answer_line": "Multiple angles, pressure waves",
         "distractors": {
@@ -191,10 +197,11 @@
           "trap": [
             "Muscle through with constant force"
           ]
-        }
+        },
+        "id": "01edc488"
       },
       {
-        "question": "You nearly passed but they recover their knee shield — how do you recover control?",
+        "question": "Knee Shield, they recover it as you near the pass: what comes first?",
         "answer": "Immediately re-establish crossface control before they can optimize their shield position. Control their near arm to prevent underhook re-establishment. Don't abandon position—consolidate what you have before restarting the pass sequence. Address any grip they established during the scramble. Reset your base with knees wide, then systematically work to collapse the recovered shield using the same methodical approach.",
         "answer_line": "Re-establish crossface immediately",
         "distractors": {
@@ -205,7 +212,8 @@
           "trap": [
             "Back away to reassess first"
           ]
-        }
+        },
+        "id": "61d4a528"
       }
     ],
     "decision_tree": [

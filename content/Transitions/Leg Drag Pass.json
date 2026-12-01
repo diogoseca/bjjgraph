@@ -251,7 +251,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the primary mechanical principle that makes the leg drag pass effective?",
+        "question": "Leg Drag: what main mechanic makes the pass work?",
         "answer": "The leg drag creates a structural collapse by removing one of the opponent's legs from their centerline and pinning it across their body. This eliminates their ability to create frames, insert hooks, or generate the hip mobility necessary for guard retention. By dragging the leg across rather than simply pushing it aside, the passer creates an angle where the opponent's legs work against each other rather than coordinating defensive movements. This positional disruption is what allows the passer to safely circle to the back or side without facing offensive threats.",
         "answer_line": "Drag leg off centerline",
         "distractors": {
@@ -262,10 +262,11 @@
           "trap": [
             "Abandon leg, chase collar"
           ]
-        }
+        },
+        "id": "7e52becf"
       },
       {
-        "question": "Why is chest pressure on the trapped leg crucial throughout the leg drag?",
+        "question": "Leg Drag: what is the main job of chest pressure on the trapped leg?",
         "answer": "Chest pressure pins the trapped leg 'dead', preventing the opponent from pulling it back to their centerline to recover guard. It also serves several other critical functions: it lets the passer use body weight rather than arm strength for control (making the pass more efficient), and it keeps the passer's base low and stable, making sweeps difficult. Without consistent chest pressure, the leg drag becomes merely a temporary leg grip that can be easily escaped.",
         "distractors": {
           "plausible": [
@@ -276,10 +277,11 @@
             "Post hands, lift hips up"
           ]
         },
-        "answer_line": "Pins leg dead, kills recovery"
+        "answer_line": "Pins leg dead, kills recovery",
+        "id": "a8a192a7"
       },
       {
-        "question": "What should you do if your opponent establishes a strong frame on your face during the leg drag?",
+        "question": "Leg Drag, they get a strong frame on your face: what do you do?",
         "answer": "Either swim your head underneath the frame toward the mat, or switch to a knee slice and drive your shoulder through the frame instead. In the first solution, you duck under their frame while maintaining the leg drag control with your arm and chest. In the second, you release the drag position and cut your knee across their bottom leg, using your shoulder rather than your head to drive through. Both solutions maintain forward passing pressure while addressing the frame obstacle. The key is to never abandon the leg control or allow the frame to create enough space for guard recovery.",
         "distractors": {
           "plausible": [
@@ -290,10 +292,11 @@
             "Bury forehead, get guillotined"
           ]
         },
-        "answer_line": "Swim head under or knee slice"
+        "answer_line": "Swim head under or knee slice",
+        "id": "0e04182f"
       },
       {
-        "question": "How does leg drag weight distribution and positioning differ from other guard passes?",
+        "question": "Leg Drag: what sets its weight and hips apart from other passes?",
         "answer": "The leg drag uses angular, diagonal chest pressure across the trapped leg while the hips stay mobile to circle around it. Unlike stack passes or pressure passes where weight is directed straight down through the opponent's center mass, the passer's chest pressure is diagonal rather than directly vertical, and the hips must remain capable of circling rather than being posted in a static position. This creates a dynamic pass where the passer constantly moves around an axis (the trapped leg) rather than driving through a fixed point. The body positioning is lower and tighter to the opponent compared to long-step or toreando passes, but more mobile than smash or knee slice variations.",
         "distractors": {
           "plausible": [
@@ -304,10 +307,11 @@
             "Square up, get elevated and swept"
           ]
         },
-        "answer_line": "Diagonal pressure, mobile hips"
+        "answer_line": "Diagonal pressure, mobile hips",
+        "id": "f85e2e3b"
       },
       {
-        "question": "When should you transition from attempting the leg drag to accepting a back take opportunity?",
+        "question": "Leg Drag: when do you switch to taking the back?",
         "answer": "You should immediately transition to back control when the opponent turns their shoulders away from you in an attempt to prevent the side control finish. This typically happens as you're circling toward their back and they recognize the pass is succeeding. Rather than forcing the completion to side control, recognize that their defensive turn has exposed their back, and immediately establish seat belt control (one arm over shoulder, one under armpit) and begin inserting hooks. This is often considered the ideal outcome of a leg drag as back control is a superior position. The key recognition point is seeing their chest turn away from you rather than staying square or turning into you.",
         "answer_line": "Shoulders turn away, take the back",
         "distractors": {
@@ -318,10 +322,11 @@
           "trap": [
             "Dive for the armbar, lose position"
           ]
-        }
+        },
+        "id": "ff287d52"
       },
       {
-        "question": "What are the most common grip configurations for initiating a leg drag, and when would you use each?",
+        "question": "Leg Drag: what are the most common starting grips?",
         "answer": "The main grips are same-side pant at the knee, two-hands-on-one-leg, ankle grip with a hip frame, and knee grip with an underhook. In detail: (1) Same-side pant grip at the knee with the opposite hand controlling collar or sleeve — most standard for gi, provides good control of upper and lower body; (2) Two-hands-on-one-leg grip — used when the opponent is strongly defending and you need maximum leg control before initiating the pass; (3) Ankle/foot grip with the opposite hand framing the hip — common in no-gi where pant grips aren't available, requires faster execution; (4) Knee grip with the opposite hand underhooking their same-side arm — creates upper body control that prevents sit-ups and frames. The choice depends on gi vs no-gi, the opponent's guard style, and your preferred passing strategy.",
         "distractors": {
           "plausible": [
@@ -332,10 +337,11 @@
             "Reach far collar, get triangled"
           ]
         },
-        "answer_line": "Knee pant grip or two-on-one"
+        "answer_line": "Knee pant grip or two-on-one",
+        "id": "a3392e89"
       },
       {
-        "question": "They insert a butterfly hook as you start the leg drag. What adjustment stops guard recovery?",
+        "question": "Leg Drag, they add a butterfly hook as you start: how do you stop it?",
         "answer": "Immediately increase downward pressure on the trapped leg while your free hand strips or flattens the hooking foot. Drive your shin across their thigh to pin the butterfly hook flat to the mat rather than allowing it to elevate under your hip. If the hook gets too deep, transition to a smash passing approach by driving your shoulder into their chest while using your shin to flatten both of their legs. The critical timing window is the first second of hook insertion — once established, the butterfly hook creates significant sweep and retention threats.",
         "distractors": {
           "plausible": [
@@ -346,10 +352,11 @@
             "Let hip rise, chase far arm"
           ]
         },
-        "answer_line": "Flatten hook, shin cross thigh"
+        "answer_line": "Flatten hook, shin cross thigh",
+        "id": "49f9005c"
       },
       {
-        "question": "What is the optimal direction of force when executing the initial drag motion?",
+        "question": "Leg Drag, first pull: what is the best direction of force?",
         "answer": "The force should be applied diagonally across the opponent's centerline toward their opposite shoulder, not simply laterally across their body. This diagonal vector creates maximum disruption to their guard structure because it simultaneously removes the leg from their centerline AND creates rotational momentum that turns their hips away from you. The pull should accelerate as it crosses their centerline, reaching maximum speed when the leg is fully across. Pulling straight laterally (parallel to their shoulders) allows them to rotate their hips toward you and recover, while the diagonal pull turns their hips away and opens the path to their back.",
         "answer_line": "Diagonal pull to far shoulder",
         "distractors": {
@@ -360,10 +367,11 @@
           "trap": [
             "Lean weight forward, get elevated"
           ]
-        }
+        },
+        "id": "4b9271bd"
       },
       {
-        "question": "What entry requirements must exist before you can successfully initiate a leg drag pass?",
+        "question": "Leg Drag: what must be in place before you start the pass?",
         "answer": "You need a won grip battle, an open guard, a stable sweep-resistant base, and the opponent committed to one side. Specifically, four conditions must be present: (1) You have won the initial grip battle, establishing control of at least one leg while preventing their dominant sleeve/collar grips; (2) The opponent's guard is open, with legs not locked in closed guard position; (3) Your base is stable with hips positioned to drive forward without vulnerability to sweeps; (4) The opponent has committed weight or attention to one side, creating an opening on the drag side. Attempting the leg drag without these prerequisites results in failed attempts, wasted energy, or exposure to sweeps and guard retention sequences.",
         "distractors": {
           "plausible": [
@@ -374,10 +382,11 @@
             "Dive in gripless, get triangled"
           ]
         },
-        "answer_line": "Grips won, guard open, base set"
+        "answer_line": "Grips won, guard open, base set",
+        "id": "7d900cb2"
       },
       {
-        "question": "Your leg drag is blocked. What chain attacks keep your passing pressure alive?",
+        "question": "Leg Drag blocked: how do you keep your passing pressure alive?",
         "answer": "Chain into a knee slice, toreando, or long step, or reset to headquarters — never return to neutral. The primary chains are: (1) Transition to knee slice pass by cutting your knee across their bottom leg when they successfully frame against the drag; (2) Switch to toreando pass by releasing the drag, gripping both pant legs, and throwing their legs to the opposite side; (3) Convert to a long step pass by stepping over their bottom leg while maintaining collar control; (4) Accept headquarters position by backing out slightly while maintaining leg control, resetting to threaten multiple passing options. The key principle is that every blocked attempt should flow into another passing threat rather than disengaging completely.",
         "distractors": {
           "plausible": [
@@ -388,10 +397,11 @@
             "Back off, get sucked into ashi"
           ]
         },
-        "answer_line": "Chain to knee slice or toreando"
+        "answer_line": "Chain to knee slice or toreando",
+        "id": "98ee420c"
       },
       {
-        "question": "How do you recognize the best timing window to start a leg drag on an active guard player?",
+        "question": "Leg Drag on an active guard: when is the best time to start?",
         "answer": "Attack the moment the opponent commits to an action that temporarily compromises their guard retention structure. The optimal windows occur when: (1) They reach for grips, momentarily removing their defensive frames; (2) They push with feet on hips to create distance, extending their legs into range for the drag; (3) They shift weight to one hip while attempting a sweep or guard transition; (4) They look away or become mentally focused on setting up their own attack. Elite passers develop the ability to bait these reactions through feints and pressure changes, creating timing windows rather than waiting for them.",
         "distractors": {
           "plausible": [
@@ -402,10 +412,11 @@
             "Stall in their guard, get swept"
           ]
         },
-        "answer_line": "Attack as they reach or push"
+        "answer_line": "Attack as they reach or push",
+        "id": "5e2b1a07"
       },
       {
-        "question": "What are the specific grip requirements on the controlled leg, and why does grip placement matter?",
+        "question": "Leg Drag: what is your main grip on the controlled leg?",
         "answer": "The primary grip should be at the knee or just below on the pant leg, not at the ankle or foot. Knee-level grip provides maximum mechanical leverage for the drag motion while allowing your forearm to control the direction of the leg. Ankle grips offer less control over the leg's trajectory and allow the opponent more freedom to bend their knee and recover. The grip strength should be firm but not death-grip tight - excessive tension wastes energy and reduces your ability to transition the grip as needed. Your thumb should be on the inside of the pant leg for gi, or hooking behind the knee for no-gi, creating a secure connection that doesn't slip during the drag motion.",
         "answer_line": "Knee-level pant grip",
         "distractors": {
@@ -416,7 +427,8 @@
           "trap": [
             "Chase the foot, get omoplata'd"
           ]
-        }
+        },
+        "id": "3d6b955f"
       }
     ],
     "safety_considerations": "The leg drag pass is generally one of the safer guard passing techniques for both practitioners when executed properly. However, several safety considerations should be observed. Avoid driving your head or shoulder into your training partner's face with excessive force, as this can cause neck injuries or facial trauma. When establishing chest pressure on the trapped leg, be mindful of knee torque - the leg should be dragged across the body's centerline without twisting the knee joint in dangerous angles. During drilling, communicate with your partner about pressure levels, especially when learning to establish heavy chest pressure. Partners defending the leg drag should avoid posting with extended arms as this can lead to wrist, elbow, or shoulder injuries when the passer's weight collapses the frame. Beginners should start with slow, controlled repetitions before adding speed and dynamic movement. When the pass is completed and opponent is flattened, be conscious of rib and chest pressure - effective control doesn't require crushing pressure that prevents breathing.",

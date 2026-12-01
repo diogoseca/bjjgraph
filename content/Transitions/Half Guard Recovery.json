@@ -252,7 +252,7 @@
         }
       },
       {
-        "question": "Why must you hip escape toward your opponent rather than away during the recovery?",
+        "question": "Half Guard Recovery: which way do you hip escape?",
         "answer": "Hip escaping toward the opponent closes the distance and creates the proper angle for knee shield insertion. Moving away opens space in the wrong direction, often exposing your back or allowing the opponent to follow and complete the pass. The shrimp toward them shortens the distance your knee must travel and puts you in position to establish the underhook immediately.",
         "answer_line": "Shrimp toward opponent, close space",
         "distractors": {
@@ -263,10 +263,11 @@
           "trap": [
             "Turn away, expose your back"
           ]
-        }
+        },
+        "id": "f0ae5807"
       },
       {
-        "question": "Your opponent maintains heavy static pressure in leg drag - what is your strategy?",
+        "question": "Leg Drag, they stay heavy and still: what do you do?",
         "answer": "Against heavy static pressure, do not waste energy attempting the recovery directly. Maintain your frames efficiently to manage the pressure while waiting for them to initiate their passing transition. When they begin to knee slice or pressure pass, their movement creates the space you need. Time your explosive recovery to coincide with their transition, not against their static weight.",
         "answer_line": "Frame, wait for their movement",
         "distractors": {
@@ -277,10 +278,11 @@
           "trap": [
             "Relax frames, rest and stall"
           ]
-        }
+        },
+        "id": "5be1ecd2"
       },
       {
-        "question": "What are the essential grips and frames needed before attempting the recovery?",
+        "question": "Leg Drag, before recovering half guard: what frames do you need?",
         "answer": "Before any hip movement, establish: 1) Free leg shin frame across opponent's hip to prevent forward drive, 2) Far-side arm frame on their shoulder or collar to create upper body distance and control their posture, 3) Near-side elbow tight to your body preventing crossface. These frames create the space necessary for the hip escape and protect you if the recovery fails.",
         "answer_line": "Shin frame, arm frame, tight elbow",
         "distractors": {
@@ -291,10 +293,11 @@
           "trap": [
             "Push off with both hands flat"
           ]
-        }
+        },
+        "id": "db147900"
       },
       {
-        "question": "Your opponent begins a backstep as you initiate the recovery - how do you respond?",
+        "question": "Half Guard Recovery, they start a backstep: what do you do?",
         "answer": "The backstep indicates they're taking your back rather than completing the pass. Immediately abort the half guard recovery and transition to back defense. Bring your elbows tight to your sides, tuck your chin, and either turn into them to recover guard or accept turtle position with proper defensive posture. Do not continue the half guard recovery as it will give them an easy back take.",
         "answer_line": "Abort recovery, defend the back",
         "distractors": {
@@ -305,10 +308,11 @@
           "trap": [
             "Keep fighting for knee shield"
           ]
-        }
+        },
+        "id": "a41a4a16"
       },
       {
-        "question": "What distinguishes a successful knee shield from one that gets easily cleared?",
+        "question": "Knee Shield: what keeps it from being easily cleared?",
         "answer": "A successful knee shield has proper angle (diagonal across torso, not horizontal), sufficient height (knee at or above hip line), and is immediately supported by an underhook battle. Weak knee shields are horizontal allowing easy push-down, too low giving opponent space above, or unsupported by underhook allowing crossface establishment. The knee shield alone is insufficient - it requires the underhook to maintain structural integrity.",
         "answer_line": "Diagonal knee shield + underhook",
         "distractors": {
@@ -319,10 +323,11 @@
           "trap": [
             "Low knee shield without support"
           ]
-        }
+        },
+        "id": "b14f8877"
       },
       {
-        "question": "When should you abandon half guard recovery and transition to deep half instead?",
+        "question": "Half Guard Recovery: when do you switch to deep half instead?",
         "answer": "Transition to deep half when: repeated knee shield attempts are being stuffed by opponent's pressure, opponent maintains heavy forward pressure but has a high base creating space underneath, or when their crossface is too strong to fight. Deep half bypasses the chest pressure by going under rather than creating distance, and the opponent's committed weight becomes a liability rather than an asset.",
         "answer_line": "Shield stuffed or crossface strong",
         "distractors": {
@@ -333,10 +338,11 @@
           "trap": [
             "Force knee shield harder each time"
           ]
-        }
+        },
+        "id": "a9179aa6"
       },
       {
-        "question": "Your recovery succeeds but opponent immediately clears your knee shield - what went wrong?",
+        "question": "Half Guard Recovery, knee shield cleared at once: what did you skip?",
         "answer": "The failure was not fighting for the underhook immediately upon knee shield establishment. Without the underhook, opponents can easily use shoulder pressure to collapse the knee shield and re-establish dominant position. The recovery is incomplete until you have both knee shield and underhook working together - they are a functional unit, not separate accomplishments.",
         "answer_line": "Never fought for the underhook",
         "distractors": {
@@ -347,10 +353,11 @@
           "trap": [
             "Should have crossfaced first"
           ]
-        }
+        },
+        "id": "86bb2a48"
       },
       {
-        "question": "How do you manage energy against a patient passer who waits in leg drag?",
+        "question": "Leg Drag bottom, patient passer: how do you manage your energy?",
         "answer": "Against patient passers, maintain frames with minimal expenditure - use bone structure rather than muscle tension. Do not attempt explosive recoveries against static pressure. Wait for them to commit to passing, as each transition creates specific recovery windows. If they truly will not move, establish lockdown on their trapped leg to force a reaction, or threaten their posting hand to disrupt their base. Make them move, then exploit the movement.",
         "answer_line": "Frame with bones, wait for movement",
         "distractors": {
@@ -361,10 +368,11 @@
           "trap": [
             "Relax completely and stall"
           ]
-        }
+        },
+        "id": "643bce55"
       },
       {
-        "question": "What role does the bottom leg play during and immediately after the recovery?",
+        "question": "Leg Drag recovery: what is your bottom leg's job during and after it?",
         "answer": "The bottom leg provides critical transitional control by establishing quarter guard hook around opponent's trapped leg. This hook prevents them from backing out to reset the leg drag, maintains connection during the scramble, and provides a foundation for upgrading to full half guard control. A passive bottom leg allows opponent to disengage and restart their passing sequence from a better angle.",
         "answer_line": "Hook the trapped leg, quarter guard",
         "distractors": {
@@ -375,7 +383,8 @@
           "trap": [
             "Let the leg go passive"
           ]
-        }
+        },
+        "id": "04791475"
       }
     ],
     "safety_considerations": "Half Guard Recovery is generally a safe technique with low injury risk when performed correctly. The primary safety concern is neck strain from attempting the recovery when opponent has established a strong crossface - always address the crossface with frames before explosive hip movement. Avoid explosive shrimping when your spine is twisted or compressed, as this can strain lower back muscles. When drilling, partners should release pressure if bottom player taps or verbally indicates discomfort. In competition or hard sparring, accept turtle position rather than fighting a losing recovery battle that could result in neck or back injury. Players with existing knee issues should be cautious about the twisting motion during knee shield insertion.",

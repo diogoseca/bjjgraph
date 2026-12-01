@@ -969,7 +969,7 @@
   },
   "flashcards_position": [
     {
-      "question": "What grip configuration defines collar sleeve guard and distinguishes it from other open guards?",
+      "question": "Collar Sleeve Guard: what grips set it apart from other open guards?",
       "answer": "Collar sleeve guard is defined by an asymmetric two-grip structure in which the bottom player pairs a cross-collar grip with a same-side sleeve grip on the opponent's forearm or wrist. The collar grip runs diagonally across the body to control posture and upper-body rotation, while the sleeve grip on the matching side pins one arm and governs engagement distance. This same-side pairing is the defining feature: while a supporting leg frame regulates range, control originates from the hands rather than from the leg-to-arm connections that primarily define spider or lasso guard. The mismatch between a diagonal collar pull and a straight-line sleeve extension is what generates the rotational forces central to the position.",
       "answer_line": "Cross-collar + same-side sleeve",
       "distractors": {
@@ -980,10 +980,11 @@
         "trap": [
           "Two collar grips, no sleeve"
         ]
-      }
+      },
+      "id": "8fd8dc9f"
     },
     {
-      "question": "Why does the same-side collar and sleeve pairing create rotational rather than linear force?",
+      "question": "Collar Sleeve Guard: what force do same-side collar and sleeve make?",
       "answer": "Because the two grips pull along different vectors, they form a couple, a pair of offset forces that produce torque rather than a single straight push or pull. The cross-collar grip draws one shoulder diagonally forward and down while the same-side sleeve grip anchors and extends that arm, so the opponent's upper body is twisted around its own spine instead of simply pulled forward. This rotational loading is far harder to resist than a linear pull because the opponent cannot brace against it by leaning into a single direction. The torque is what continually compromises the top player's square base and makes the position feel unstable even when their posture initially looks strong.",
       "answer_line": "Offset grips create torque",
       "distractors": {
@@ -994,7 +995,8 @@
         "trap": [
           "Rotation comes from leg hooks"
         ]
-      }
+      },
+      "id": "32860dfa"
     },
     {
       "question": "What role does the sleeve-side leg frame play in the shared mechanics of the position?",

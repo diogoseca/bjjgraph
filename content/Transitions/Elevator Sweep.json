@@ -254,7 +254,7 @@
     ],
     "flashcards": [
       {
-        "question": "Why stay upright instead of lying back when setting up the elevator sweep?",
+        "question": "Elevator Sweep setup: what posture should your upper body take?",
         "answer": "An upright posture is critical because it allows you to generate upward lifting force with your hooks and core muscles. When lying back, you lose the mechanical advantage of your legs and core working together, making it nearly impossible to lift opponent's weight effectively. The upright position also keeps your weight mobile and makes it easier to create angles, adjust grips, and transition if needed. Additionally, sitting up prevents opponent from easily stacking or flattening you, which would completely shut down the sweep.",
         "answer_line": "Sit up for hook and core lift",
         "distractors": {
@@ -265,10 +265,11 @@
           "trap": [
             "Recline flat, invite the pass"
           ]
-        }
+        },
+        "id": "e25f928b"
       },
       {
-        "question": "Why create a 15-20 degree angle before the elevator sweep, and which way should it face?",
+        "question": "Elevator Sweep: which way do you make your 15-20 degree angle?",
         "answer": "The angle is created toward the overhook side and serves to attack the corner of opponent's base rather than their strongest frontal base. When you sweep straight back, opponent can defend equally in all directions. By creating the angle, you're attacking where they have the least stability - the corner created by the overhook control. This angle also aligns your lifting force with the direction of the sweep, making the technique more efficient. The angle essentially loads more of their weight onto the side you're sweeping to, making it harder for them to post or recover.",
         "answer_line": "Angle to overhook, hit corner",
         "distractors": {
@@ -279,10 +280,11 @@
           "trap": [
             "Turn away, expose your back"
           ]
-        }
+        },
+        "id": "7258dc65"
       },
       {
-        "question": "How should the hook lift and arm pull be timed in the elevator sweep, and why?",
+        "question": "Elevator Sweep: how do you time the hook lift and arm pull?",
         "answer": "The hook lift and arm pull must fire simultaneously as one unified explosive movement, overwhelming the opponent's ability to defend both at once. Legs push up and extend while the arms pull down and rotate in the sweep direction. This coordination is essential because each component alone is insufficient: if you only pull with the arms, the opponent can base with their legs, and if you only lift with the hooks, they can post with their arms or counterbalance with their upper body. The simultaneous action creates an irresistible force that completes the sweep.",
         "distractors": {
           "plausible": [
@@ -293,10 +295,11 @@
             "Yank them onto you, get flattened"
           ]
         },
-        "answer_line": "Fire hooks and pull together"
+        "answer_line": "Fire hooks and pull together",
+        "id": "d7060011"
       },
       {
-        "question": "Your opponent posts their far hand on the mat as you begin the elevator sweep - how do you adjust?",
+        "question": "Elevator Sweep starts, they post their far hand: how do you adjust?",
         "answer": "When opponent posts their far hand, you have two primary responses. First, you can immediately switch to an arm drag on the posting arm, pulling it across their body and transitioning to a back take since the posting arm is now extended and vulnerable. Second, you can trap the posting arm by adjusting your hook on that side to pin their wrist or elbow against the mat, then continue the elevator sweep since their post is now neutralized. The key is recognizing the post early and reacting before they establish a strong base with it.",
         "answer_line": "Arm drag or trap the post",
         "distractors": {
@@ -307,10 +310,11 @@
           "trap": [
             "Release overhook to grab hand"
           ]
-        }
+        },
+        "id": "8fcd5568"
       },
       {
-        "question": "Which grips does the elevator sweep require, and how do they differ in gi and no-gi?",
+        "question": "Elevator Sweep: which upper-body grip do you use in gi and in no-gi?",
         "answer": "In gi, use a deep overhook gripping the lat or back of the gi; in no-gi, replace it with a seatbelt grip, hands clasped over the shoulder and under the armpit. In gi, the opposite hand controls their collar, sleeve, or establishes an underhook. Both configurations serve the same purpose: controlling the opponent's upper body rotation and preventing them from creating distance or posting. The grip must be tight enough that pulling with the arms creates immediate rotational force on the opponent's torso.",
         "distractors": {
           "plausible": [
@@ -321,10 +325,11 @@
             "Reach for a far grip, get passed"
           ]
         },
-        "answer_line": "Gi overhook, no-gi seatbelt"
+        "answer_line": "Gi overhook, no-gi seatbelt",
+        "id": "7d9f6885"
       },
       {
-        "question": "Why is head position on their chest critical for the elevator sweep, and what does it prevent?",
+        "question": "Elevator Sweep: how does your head stop their main defense?",
         "answer": "Pressing your head tight to the opponent's chest on the overhook side stops them posting the overhooked arm, the most common defense to this sweep. When your head creates pressure and connection, the opponent cannot extend or post that arm to create base, nor create any space to generate counterforce or adjust their posture. Keeping your head tight also makes it harder for them to apply a crossface or create angles for passing your guard. The ear-to-sternum connection makes your grips and hooks effective by eliminating space.",
         "distractors": {
           "plausible": [
@@ -335,10 +340,11 @@
             "Lift head, eat a crossface pass"
           ]
         },
-        "answer_line": "Head tight, stop arm post"
+        "answer_line": "Head tight, stop arm post",
+        "id": "0ded030b"
       },
       {
-        "question": "They sprawl heavily backward and block your elevator sweep — best chain attack?",
+        "question": "Elevator Sweep, they sprawl back hard: what's your best chain attack?",
         "answer": "Against a heavy backward sprawl, chain into single leg X-guard or X-guard by threading under their raised hips rather than re-attempting the sweep. Extend one hook and catch their far leg for single leg X, or thread under their hips for X-guard; if they sprawl extremely far back, deep half guard becomes available by diving under their sprawled body. The key insight is that the sprawl leaves their hips high and their weight behind their heels, making leg entanglement entries particularly effective. Never simply re-attempt the elevator sweep against a sprawled opponent.",
         "distractors": {
           "plausible": [
@@ -349,10 +355,11 @@
             "Force it, get front headlocked"
           ]
         },
-        "answer_line": "Chain to X-guard entries"
+        "answer_line": "Chain to X-guard entries",
+        "id": "026089ac"
       },
       {
-        "question": "When should you fire the elevator sweep, and which weight-distribution signals cue it?",
+        "question": "Elevator Sweep: when is the right moment to fire it?",
         "answer": "Initiate the elevator sweep the moment the opponent's weight shifts forward, either naturally or because you pulled them onto you with upper body control. Key signals include increased pressure on your hooks from their forward weight, their hands reaching toward your collar or head shifting their center of mass forward, or their chest driving into you. You can also create the timing artificially by pulling them forward with your grips and immediately lifting as their weight commits. The worst time to attempt the sweep is when the opponent is actively sitting back or posting their weight behind their hips.",
         "distractors": {
           "plausible": [
@@ -363,10 +370,11 @@
             "Lift as they sit back, get taken"
           ]
         },
-        "answer_line": "Attack as weight shifts forward"
+        "answer_line": "Attack as weight shifts forward",
+        "id": "634e1025"
       },
       {
-        "question": "Which way do the hooks drive in the elevator sweep, and how does that differ from butterfly?",
+        "question": "Elevator Sweep: how do your two hooks drive?",
         "answer": "Elevator sweep hooks drive primarily upward and slightly forward, both extending together with equal force to lift the hips vertically off the mat. This symmetrical lifting action raises the opponent like an elevator platform before you rotate them over. It differs from the standard butterfly sweep, where one hook drives diagonally while the other may disengage or play a secondary role, and the force is more lateral and rotational. The vertical elevation-before-rotation is what distinguishes the elevator sweep from momentum-driven angular sweeps.",
         "distractors": {
           "plausible": [
@@ -377,10 +385,11 @@
             "Extend legs away, guard passed"
           ]
         },
-        "answer_line": "Hooks lift up, symmetric force"
+        "answer_line": "Hooks lift up, symmetric force",
+        "id": "f3faaf98"
       },
       {
-        "question": "They whizzer your overhook during the elevator sweep — what are two effective responses?",
+        "question": "Elevator Sweep, they whizzer your overhook: which two attacks work?",
         "answer": "Against a whizzer, attack a shoulder lock on their rotated arm, or roll under the whizzer into the electric chair from half butterfly. The shoulder lock works because the whizzer leaves their shoulder in a vulnerable rotated position if you control their wrist and apply inward pressure; the electric chair traps their whizzer and threatens both sweeps and calf crush submissions. The key insight is that the whizzer, while preventing the original sweep direction, actually limits the opponent's mobility and creates new attacking opportunities. A third option is to switch your sweep direction entirely, using an underhook on the opposite side.",
         "distractors": {
           "plausible": [
@@ -391,7 +400,8 @@
             "Rip the arm out, get passed"
           ]
         },
-        "answer_line": "Shoulder lock or electric chair"
+        "answer_line": "Shoulder lock or electric chair",
+        "id": "29bd216a"
       }
     ],
     "safety_considerations": "The elevator sweep is generally a safe technique for both practitioners when executed properly, but several precautions should be observed. When drilling, the person being swept should be prepared to break fall appropriately, as the sweep can generate significant rotational force and speed. Beginners should start with slow, controlled repetitions to develop proper mechanics before adding explosive power. Partners should communicate about knee sensitivity, as the hooks can cause discomfort for those with knee issues - in such cases, reduce hook pressure or use alternative guards. When practicing the variation that lands in mount, the sweeping practitioner should control the landing to avoid dropping full body weight onto partner's ribs or torso. In live training, be mindful of your training partner's size - extremely large weight differentials may require modified application. If opponent attempts to guillotine during the sweep setup, immediately defend the neck before continuing the technique. Finally, when drilling the whizzer counter responses involving shoulder locks, practice these slowly and tap early as shoulder submissions can occur quickly and cause injury if applied with full force.",

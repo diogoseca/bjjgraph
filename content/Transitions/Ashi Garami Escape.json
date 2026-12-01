@@ -481,7 +481,7 @@
     ],
     "flashcards": [
       {
-        "question": "Holding ashi garami: when is the best moment to recompose the entanglement during their escape?",
+        "question": "Ashi Garami, they escape: when is the best moment to recompose?",
         "answer": "The critical recomposition window is immediately after the opponent clears your bottom leg but before they address the top leg. This is a brief transitional moment where their attention and free leg are focused on the bottom leg clearance, leaving a gap to re-triangle your legs and restore the full entanglement structure. Training this as an automatic response is essential because the window lasts less than a second against experienced escape artists.",
         "answer_line": "Right after bottom leg clears",
         "distractors": {
@@ -492,10 +492,11 @@
           "trap": [
             "Wait for full leg extraction"
           ]
-        }
+        },
+        "id": "0749dc97"
       },
       {
-        "question": "Holding ashi garami: how do you turn their escape attempt into positional advancement?",
+        "question": "Ashi Garami, they try to escape: how do you advance your position?",
         "answer": "When the opponent rotates their hips away and begins the clearing sequence, they create space between their hips and yours that can be exploited for a backstep. As they rotate away, your outside leg can step behind their trapped leg to achieve inside ashi or saddle position, which provides superior heel exposure and finishing angles. The opponent's escape movement actually facilitates your advancement because they are creating the very space and angle you need to backstep into a dominant entanglement.",
         "answer_line": "Backstep to saddle as they rotate",
         "distractors": {
@@ -506,10 +507,11 @@
           "trap": [
             "Chase a heel hook grip instead"
           ]
-        }
+        },
+        "id": "f61470be"
       },
       {
-        "question": "Holding ashi garami: why is committing fully to a heel hook risky while their frames are strong?",
+        "question": "Ashi Garami, strong frames block your heel hook: what's the best play?",
         "answer": "Committing both hands to a heel hook grip while the opponent has strong frames means you cannot simultaneously maintain your entanglement structure with your legs and upper body grips. If the heel hook fails because of the opponent's distance and frame strength, you have no fallback position because your entanglement has loosened during the finishing attempt. The opponent can then extract through the weakened structure easily. Better strategy is to maintain entanglement integrity and wait for a moment when frames collapse or heel exposure occurs naturally during the escape sequence.",
         "answer_line": "Keep entanglement, wait for opening",
         "distractors": {
@@ -520,10 +522,11 @@
           "trap": [
             "Commit both hands to the heel"
           ]
-        }
+        },
+        "id": "e4ce6a3b"
       },
       {
-        "question": "Holding ashi garami: what is the main cue that they are starting their escape sequence?",
+        "question": "Ashi Garami: what is the main cue they are starting to escape?",
         "answer": "The most reliable early cue is the opponent sitting up abruptly and posting both hands on your hips or knees to establish frames. This posture change signals the beginning of the escape sequence because frames are the prerequisite for creating the hip angle and distance needed for the clearing sequence. Recognizing this cue early allows you to preemptively tighten your grips on the trapped leg, begin hunting for heel control, and prepare to follow their hip rotation before they can establish the angle needed for effective leg clearing.",
         "answer_line": "Opponent sits up, posts frames",
         "distractors": {
@@ -534,7 +537,8 @@
           "trap": [
             "Opponent relaxes their legs"
           ]
-        }
+        },
+        "id": "b6252eff"
       }
     ],
     "training_progressions": [

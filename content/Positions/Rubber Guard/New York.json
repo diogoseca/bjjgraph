@@ -873,7 +873,7 @@
   },
   "flashcards_position": [
     {
-      "question": "What configuration defines the New York position versus ordinary closed guard?",
+      "question": "New York: what two controls set it apart from plain Closed Guard?",
       "answer": "New York is defined by two simultaneous control points held by the bottom player: a deep overhook wrapping one of the top player's arms, and the bottom player's own shin pulled high across the top player's upper back, secured by a same-side grip on that shin near the ankle. Unlike closed guard, where the legs simply encircle the waist and posture can be re-established by sitting up, the shin-across-the-back component actively pins the top player's head and shoulders forward so upright posture is mechanically blocked. The overhook removes one posting arm rather than merely framing against it. Together these create a closed kinetic chain between the bottom player's leg, hand, and the top player's upper body that neither player can ignore, which is why New York functions as an attacking hub rather than a neutral holding position.",
       "answer_line": "Deep overhook + shin across back",
       "distractors": {
@@ -884,7 +884,8 @@
         "trap": [
           "Same as closed guard, no shin"
         ]
-      }
+      },
+      "id": "4587ffec"
     },
     {
       "question": "Why is the shin-grip's closed kinetic chain central to how New York behaves?",

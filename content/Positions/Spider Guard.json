@@ -1009,7 +1009,7 @@
   },
   "flashcards_position": [
     {
-      "question": "What configuration defines Spider Guard rather than another open guard?",
+      "question": "Spider Guard: what setup sets it apart from other open guards?",
       "answer": "Spider Guard is defined by the bottom player gripping both of the opponent's sleeves while bracing the soles of the feet against the opponent's biceps or the crook of the elbows. The extended legs act as struts that transmit pushing force through the arms, while the deep sleeve grips anchor the levers. This sleeve-plus-bicep-brace combination is the signature: remove either the grips or the foot placement and it ceases to be Spider Guard. It is fundamentally gi-dependent because the sleeve cuffs provide the anchoring friction that no-gi cannot replicate.",
       "answer_line": "Sleeve grips plus bicep braces",
       "distractors": {
@@ -1020,10 +1020,11 @@
         "trap": [
           "Underhooks plus overhooks"
         ]
-      }
+      },
+      "id": "ab944057"
     },
     {
-      "question": "Why is Spider Guard built on legs against arms, and what does that mean for both players?",
+      "question": "Spider Guard: what strength matchup is it built on?",
       "answer": "The core mechanic pits the bottom player's leg muscles against the top player's arm muscles, a deliberate strength asymmetry. Legs are far stronger than arms, so the bottom player can hold distance and disrupt posture with relatively little effort while the top player fatigues quickly if they resist arm-to-leg. For the bottom player this means control is cheap to sustain; for the top player it means fighting the feet directly with the arms is a losing energy exchange, forcing them toward grip breaks and footwork instead. This asymmetry is why Spider Guard is favored by smaller practitioners against larger opponents.",
       "answer_line": "Strong legs versus weak arms",
       "distractors": {
@@ -1034,7 +1035,8 @@
         "trap": [
           "Arms overpower legs long term"
         ]
-      }
+      },
+      "id": "d1166130"
     },
     {
       "question": "Where should Spider Guard sleeve grips sit, and why does grip depth matter to both players?",

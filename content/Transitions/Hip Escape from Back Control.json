@@ -255,7 +255,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the optimal timing window for initiating the hip escape from back control?",
+        "question": "Back Escape: when is the best time to start your hip escape?",
         "answer": "The optimal timing window occurs when the opponent transitions between attacks, specifically when they release or adjust their seatbelt grip to attempt a choke entry or when they readjust hook placement. During these transitions, their control is momentarily reduced as they shift focus from maintenance to offense. You should also look for moments when the opponent shifts their weight to one side, as this creates a natural opening on the opposite side for your hip escape direction.",
         "answer_line": "When seatbelt/hook grips shift",
         "distractors": {
@@ -266,10 +266,11 @@
           "trap": [
             "Once choke is fully locked in"
           ]
-        }
+        },
+        "id": "b7f3125b"
       },
       {
-        "question": "In back escapes, why rotate toward the underhook side rather than the over-hook side?",
+        "question": "Back Escape: which side do you rotate toward?",
         "answer": "Escaping toward the underhook side reduces the opponent's choke leverage because you are turning away from the arm that crosses your neck. When you turn toward the over-hook (choking arm) side, you feed your neck deeper into their arm, tightening any choke attempt and making submission nearly unavoidable. The underhook side also provides a natural frame angle because the opponent's underhook arm is positioned to push you away rather than pull you in, creating mechanical advantage for your rotation.",
         "answer_line": "Toward underhook, away from choke",
         "distractors": {
@@ -280,10 +281,11 @@
           "trap": [
             "Toward the choking (over-hook) arm"
           ]
-        }
+        },
+        "id": "484fe908"
       },
       {
-        "question": "What is the most critical hip movement in the hip escape from back control?",
+        "question": "Back Escape: what is the most important hip movement?",
         "answer": "The controlled hip scoot downward is the most critical movement, where you slide your hips incrementally toward the opponent's feet in two-to-three-inch movements. This scooting motion progressively positions your hips below the opponent's hook placement, degrading their leg control without creating the rebound effect that explosive bridging causes. Each scoot must be maintained by a forearm frame to prevent the opponent from following. The cumulative effect of multiple small scoots creates enough separation to clear hooks and begin rotation.",
         "answer_line": "Small scoots toward their feet",
         "distractors": {
@@ -294,10 +296,11 @@
           "trap": [
             "Explosive bridge-and-roll escape"
           ]
-        }
+        },
+        "id": "be49dd67"
       },
       {
-        "question": "Your opponent tightens a body triangle as you start hip scooting; how do you adjust the escape?",
+        "question": "Back Escape, body triangle tightens as you scoot: how do you adjust?",
         "answer": "Against a body triangle, you must first address the triangle lock before standard hook removal applies. Turn your body toward the side where the triangle locks (the crossing ankle side) to reduce the squeeze pressure on your ribs and create an angle that loosens the triangle configuration. Once the squeeze is reduced, work to push their top foot past the lock point using your hands. Only after the body triangle is broken can you resume the standard hip escape scooting sequence against what are now standard hooks.",
         "answer_line": "Turn toward the locking ankle side",
         "distractors": {
@@ -308,10 +311,11 @@
           "trap": [
             "Try to bridge out immediately"
           ]
-        }
+        },
+        "id": "65be7685"
       },
       {
-        "question": "What grip control must you maintain on the opponent's choking arm throughout the escape?",
+        "question": "Back Escape: what grip control do you keep on their choking arm?",
         "answer": "You must maintain two-on-one grip control on the opponent's over-hook (choking) arm throughout the neck defense and seatbelt stripping phases. Both hands grip their wrist and forearm, pulling the arm below your chin line. During the hip scooting phase, you can transition to one hand controlling their wrist while your other hand establishes the frame against their hip, but you should never release grip control on the choking arm entirely until your hips are below their hooks and the rotation has begun. Even during rotation, maintain chin tuck as the final line of defense.",
         "answer_line": "Two-on-one grip on choking arm",
         "distractors": {
@@ -322,10 +326,11 @@
           "trap": [
             "Let go of arm to frame the hip"
           ]
-        }
+        },
+        "id": "f16e284d"
       },
       {
-        "question": "What direction of force should your frame apply against the opponent's hip during the escape?",
+        "question": "Back Escape: which way should your frame push on their hip?",
         "answer": "Your forearm frame should apply force diagonally away from you and slightly upward against the opponent's hip bone or upper thigh. This angle serves two purposes: it prevents them from following your downward hip scooting by creating a physical barrier, and it slightly lifts their hip which loosens their hook placement. The frame should use skeletal structure rather than muscular effort, with your forearm bone creating a rigid strut between your body and theirs. Avoid pushing straight back, as this is easily overcome and does not address the hook control angle.",
         "answer_line": "Diagonal, slightly upward on hip",
         "distractors": {
@@ -336,10 +341,11 @@
           "trap": [
             "Straighten arm, feed it to armbar"
           ]
-        }
+        },
+        "id": "36891247"
       },
       {
-        "question": "One hook cleared, but they re-establish the seatbelt and your escape stalls; what next?",
+        "question": "Back Escape, one hook cleared, they regain the seatbelt: what next?",
         "answer": "Return immediately to neck defense with chin tuck and hand fighting on the re-established seatbelt arm. Do not continue the rotation with one hook still engaged and the seatbelt re-established, as this exposes your neck during the turn. Re-strip the seatbelt using two-on-one control, then continue the escape from where you stalled. With one hook already cleared, you have a significant advantage and the second hook removal should require less hip scooting. Consider chaining into the back door escape as an alternative if the opponent has adjusted their positioning.",
         "answer_line": "Return to neck defense first",
         "distractors": {
@@ -350,10 +356,11 @@
           "trap": [
             "Keep turning, feed the choke"
           ]
-        }
+        },
+        "id": "657781b2"
       },
       {
-        "question": "How do you prevent the opponent from transitioning to mount as you rotate during the hip escape?",
+        "question": "Back Escape: what stops them from taking mount as you rotate?",
         "answer": "The key is controlling the pace of your rotation and maintaining frame contact throughout the turn. As you rotate, keep your forearm frame pressed firmly against the opponent's hip to prevent them from driving forward over your body. Simultaneously, actively insert your inside knee between your bodies as early as possible during the rotation. This knee acts as a physical barrier that prevents the opponent from swinging their leg over to complete the mount transition. If you feel their weight shifting forward over your hip, pause the rotation and re-establish your frame before continuing.",
         "answer_line": "Insert knee early as barrier",
         "distractors": {
@@ -364,7 +371,8 @@
           "trap": [
             "Let them mount, escape after"
           ]
-        }
+        },
+        "id": "0294752b"
       }
     ],
     "safety_considerations": "The hip escape from back control carries moderate injury risk primarily from neck strain during escape attempts while under choking pressure. Never attempt explosive neck movements while a choke is partially applied, as this can cause cervical spine injury. If a choke is fully locked with proper depth and angle, tap immediately rather than attempting to escape through the submission. During training, communicate with your partner about neck pressure intensity and practice at controlled speeds before increasing resistance. Rapid turning movements during the rotation phase can strain the lower back and shoulders when performed against strong resistance, so build up resistance gradually across training sessions. Always warm up the neck and spine thoroughly before drilling back escapes.",
@@ -460,7 +468,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the earliest tactile cue that the bottom player is starting a hip escape from back control?",
+        "question": "Back Control: what do you feel first when they start a hip escape?",
         "answer": "The earliest cue is aggressive two-on-one grip fighting on your seatbelt arm (the over-hook choking arm), where the bottom player's hands shift from passive neck protection to actively pulling your wrist and forearm away from their chin. This grip fighting precedes all hip movement in the proper escape sequence, giving you an early warning to tighten your control points before the scooting phase begins. Respond immediately by deepening hooks and driving your chin into their shoulder to increase upper body pressure.",
         "answer_line": "Two-on-one grip fight on your arm",
         "distractors": {
@@ -471,10 +479,11 @@
           "trap": [
             "Wait for visible hip movement"
           ]
-        }
+        },
+        "id": "78a71612"
       },
       {
-        "question": "During their hip escape, when do you abandon back control and take mount instead?",
+        "question": "Back Control, they hip escape: when do you switch to mount?",
         "answer": "Transition to mount when the opponent has cleared at least one hook and their hips have rotated past forty-five degrees toward you. At this point, re-establishing back control requires fighting against their established frames and cleared hooks, which is energetically expensive and low-probability. Instead, follow their rotation by driving your chest forward over their body and swinging your top leg over before they can insert a knee for half guard. The key indicator is feeling your remaining hook losing purchase as they complete the rotation.",
         "answer_line": "One hook gone, hips past 45 deg",
         "distractors": {
@@ -485,10 +494,11 @@
           "trap": [
             "Never give up back control"
           ]
-        }
+        },
+        "id": "1d945873"
       },
       {
-        "question": "How do you threaten the choke to stall their back escape without losing your control?",
+        "question": "Back Control, they're escaping: how do you stall them with the choke?",
         "answer": "Threaten the choke with short, controlled attacks that force the opponent to return both hands to neck defense without fully committing your own position. Slide your choking hand toward their chin line when they release your wrist to work frames, creating immediate danger that demands their attention. Do not chase the choke deep, as this requires loosening your seatbelt and hooks. The goal is not to finish the submission but to reset their escape progress back to phase one by forcing them to re-prioritize neck defense over hook removal.",
         "answer_line": "Short choke threats, don't chase",
         "distractors": {
@@ -499,10 +509,11 @@
           "trap": [
             "Chase the choke deep, lose grips"
           ]
-        }
+        },
+        "id": "1c5cb8d9"
       },
       {
-        "question": "They frame a forearm on your hip during the back escape; what adjustment do you make?",
+        "question": "Back Control, their forearm frames your hip: what do you do?",
         "answer": "Immediately address the frame before it becomes a permanent barrier. Swim your underhook arm underneath or over the top of their framing arm to neutralize the structure. Alternatively, shift your hip angle by moving to the opposite side of their frame, collapsing the mechanical advantage it provides. You can also drive your hips forward and down against the frame to overwhelm it with your body weight before they can begin the scooting sequence that the frame is designed to support.",
         "answer_line": "Swim your arm past their frame",
         "distractors": {
@@ -513,10 +524,11 @@
           "trap": [
             "Turn away and expose your back"
           ]
-        }
+        },
+        "id": "a1001245"
       },
       {
-        "question": "How does defending the body triangle version of the hip escape differ from the hooks version?",
+        "question": "Body Triangle, they hip escape: how does defending differ from hooks?",
         "answer": "With a body triangle, your positional control is inherently stronger because the triangle lock provides superior hip control compared to standard hooks. When the opponent turns toward the lock side to relieve squeeze pressure, follow their turn with slight adjustments but maintain the triangle lock as your primary anchor. Focus on preventing them from pushing your crossing foot past the lock point by keeping your ankles tight and driving your locking knee forward. The body triangle gives you more time to address their escape because hook removal requires breaking the triangle first, which is a significant additional step in their escape sequence.",
         "answer_line": "Triangle is stronger, hold the lock",
         "distractors": {
@@ -527,7 +539,8 @@
           "trap": [
             "Loosen ankles to relieve pressure"
           ]
-        }
+        },
+        "id": "2c0d0f3d"
       }
     ],
     "training_progressions": [

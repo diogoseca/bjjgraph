@@ -367,7 +367,7 @@
     ],
     "flashcards": [
       {
-        "question": "Buggy attack: how should you make room to reach your raised leg from bottom side control?",
+        "question": "Buggy Choke under side control: how do you get room to reach your leg?",
         "answer": "Use safe shoulder and hip frames to turn partly onto the side before reaching for the leg.",
         "answer_line": "Frame and turn partly onto your side",
         "distractors": {
@@ -378,7 +378,8 @@
           "trap": [
             "Push the chest with both arms long"
           ]
-        }
+        },
+        "id": "5d0e4105"
       },
       {
         "question": "Buggy attack: what must your connected arm and leg actually surround?",
@@ -395,7 +396,7 @@
         }
       },
       {
-        "question": "Buggy attack: how do you shorten the connection without wrenching your own foot?",
+        "question": "Buggy Choke: how do you close the gap without wrenching your own foot?",
         "answer": "Shorten the connection through body position, not by pulling the foot hard toward the face.",
         "answer_line": "Bring your elbow close to your knee",
         "distractors": {
@@ -406,7 +407,8 @@
           "trap": [
             "Flatten the torso; lift only ankle"
           ]
-        }
+        },
+        "id": "836dac48"
       },
       {
         "question": "Buggy attack: which movement closes space around the opponent's neck?",
@@ -423,7 +425,7 @@
         }
       },
       {
-        "question": "Buggy attack: the opponent withdraws and your loop opens; how can you recover position?",
+        "question": "Buggy Choke, they pull away and your loop opens: how do you recover?",
         "answer": "Use a disengaging opponent's movement to insert frames and knees if the choke is lost.",
         "answer_line": "Frame and bring the knees between",
         "distractors": {
@@ -434,10 +436,11 @@
           "trap": [
             "Hold the loose loop as they circle"
           ]
-        }
+        },
+        "id": "ad7bbfd9"
       },
       {
-        "question": "Buggy attack: what should you do when the opponent begins lifting you off the mat?",
+        "question": "Buggy Choke, they start lifting you off the mat: what do you do?",
         "answer": "Let go when the partner begins lifting you from the mat; do not hang from the choke or invite a slam.",
         "answer_line": "Open the arm-leg loop and disengage",
         "distractors": {
@@ -448,10 +451,11 @@
           "trap": [
             "Keep the grip until they kneel"
           ]
-        }
+        },
+        "id": "7b024b8d"
       },
       {
-        "question": "Buggy attack: how do you orient your torso in the reviewed bottom-side entry?",
+        "question": "Buggy Choke entry from bottom side: how do you angle your torso?",
         "answer": "Use a partly side-on angle under the pin to shorten the arm-to-leg reach around the head and arm. Do not substitute a headfirst turn to turtle for this entry.",
         "answer_line": "Partly toward them, under the pin",
         "distractors": {
@@ -462,10 +466,11 @@
           "trap": [
             "Face away beneath their chest"
           ]
-        }
+        },
+        "id": "56e837db"
       },
       {
-        "question": "Buggy attack: which attachment distinguishes this choke from a cross-collar choke?",
+        "question": "Buggy Choke: what connection sets it apart from a cross-collar choke?",
         "answer": "The bottom player supplies the arm-and-leg loop around the opponent's head and one arm. It does not require a collar grip, a turtle ride, or trapping the opponent's arm alone across their own throat.",
         "answer_line": "Your arm joins your own raised leg",
         "distractors": {
@@ -476,7 +481,8 @@
           "trap": [
             "Their sleeve loops around the neck"
           ]
-        }
+        },
+        "id": "319b958e"
       }
     ],
     "decision_tree": [
