@@ -186,6 +186,16 @@ description: "Execute the Escape from Reverse Half Guard as the bottom player. C
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "Reverse Half Guard Basic Escapes",
+      "description": "Escape Reverse Half Guard (Attacker) film study: Reverse Half Guard Basic Escapes.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/wZbDX4X6ZCM/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/wZbDX4X6ZCM?start=2",
+      "url": "https://www.youtube.com/watch?v=wZbDX4X6ZCM",
+      "duration": "PT388S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "How to ESCAPE from bottom Reverse Half Guard : 3 EASY Sweeps!",
       "description": "Escape Reverse Half Guard (Attacker) film study: How to ESCAPE from bottom Reverse Half Guard : 3 EASY Sweeps!.",
       "thumbnailUrl": "https://i.ytimg.com/vi/BkKzK5GQCZA/hqdefault.jpg",
@@ -216,6 +226,14 @@ As the bottom player trapped in Reverse Half Guard, your primary objective is re
 
 <p class="section-subtitle">Watch Escape Reverse Half Guard (Attacker) in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=wZbDX4X6ZCM&start=2)
+
+<p class="clip-credit"><strong>Reverse Half Guard Basic Escapes</strong> · 6:28 · <a href="https://www.youtube.com/watch?v=wZbDX4X6ZCM&t=2s" rel="noopener">Watch on YouTube from 0:02</a></p>
+
+</div>
 
 <div class="film-clip">
 

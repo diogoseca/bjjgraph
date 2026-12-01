@@ -46,6 +46,16 @@ description: "Learn how to flatten your opponent from half guard top in BJJ. Mas
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "No Gi Half Guard Passing - 2 Methods to Flatten out your Opponent\u2026",
+      "description": "Half Guard to Flattened Half Guard film study: No Gi Half Guard Passing - 2 Methods to Flatten out your Opponent\u2026.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/y9MAxM0jRzw/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/y9MAxM0jRzw?start=137",
+      "url": "https://www.youtube.com/watch?v=y9MAxM0jRzw",
+      "duration": "PT533S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "Shallow Cross Face",
       "description": "Half Guard to Flattened Half Guard film study: Shallow Cross Face.",
       "thumbnailUrl": "https://i.ytimg.com/vi/PTe4-NhLXf8/hqdefault.jpg",
@@ -102,6 +112,14 @@ From a strategic perspective, this transition represents the critical bridge bet
 
 <p class="section-subtitle">Watch Half Guard to Flattened Half Guard in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=y9MAxM0jRzw&start=137)
+
+<p class="clip-credit"><strong>No Gi Half Guard Passing - 2 Methods to Flatten out your Opponent…</strong> · 8:53 · <a href="https://www.youtube.com/watch?v=y9MAxM0jRzw&t=137s" rel="noopener">Watch on YouTube from 2:17</a></p>
+
+</div>
 
 <div class="film-clip">
 

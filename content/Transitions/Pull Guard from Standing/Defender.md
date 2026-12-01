@@ -160,6 +160,16 @@ description: "Defend the guard pull from standing in BJJ. Recognition cues, spra
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "Guard Pull Counter",
+      "description": "Pull Guard from Standing (Defender) film study: Guard Pull Counter.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/gstQuj57i_Y/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/gstQuj57i_Y",
+      "url": "https://www.youtube.com/watch?v=gstQuj57i_Y",
+      "duration": "PT180S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "The guard pull counter the editor wish he\u0027d watched before his competition...\u2026",
       "description": "Pull Guard from Standing (Defender) film study: The guard pull counter the editor wish he\u0027d watched before his competition...\u2026.",
       "thumbnailUrl": "https://i.ytimg.com/vi/Cnht4EL_Ato/hqdefault.jpg",
@@ -190,6 +200,14 @@ As the defender against a guard pull from standing, your primary objective is to
 
 <p class="section-subtitle">Watch Pull Guard from Standing (Defender) in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=gstQuj57i_Y)
+
+<p class="clip-credit"><strong>Guard Pull Counter</strong> · 3:00 · <a href="https://www.youtube.com/watch?v=gstQuj57i_Y" rel="noopener">Watch on YouTube</a></p>
+
+</div>
 
 <div class="film-clip">
 

@@ -186,6 +186,16 @@ description: "Complete attacking guide for the Dogfight Sweep. Step-by-step exec
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "BJJ Beginners Tutorial - Half Guard Dogfight Sweep",
+      "description": "Dogfight Sweep (Attacker) film study: BJJ Beginners Tutorial - Half Guard Dogfight Sweep.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/4G7QrGbNkVA/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/4G7QrGbNkVA?start=130",
+      "url": "https://www.youtube.com/watch?v=4G7QrGbNkVA",
+      "duration": "PT198S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "DOG FIGHT BASICS (Plan B \u0026 Oldschool Sweep)",
       "description": "Dogfight Sweep (Attacker) film study: DOG FIGHT BASICS (Plan B \u0026 Oldschool Sweep).",
       "thumbnailUrl": "https://i.ytimg.com/vi/fjDBmFzfhgI/hqdefault.jpg",
@@ -216,6 +226,14 @@ The Dogfight Sweep attacker is the bottom half guard player who has successfully
 
 <p class="section-subtitle">Watch Dogfight Sweep (Attacker) in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=4G7QrGbNkVA&start=130)
+
+<p class="clip-credit"><strong>BJJ Beginners Tutorial - Half Guard Dogfight Sweep</strong> · 3:18 · <a href="https://www.youtube.com/watch?v=4G7QrGbNkVA&t=130s" rel="noopener">Watch on YouTube from 2:10</a></p>
+
+</div>
 
 <div class="film-clip">
 

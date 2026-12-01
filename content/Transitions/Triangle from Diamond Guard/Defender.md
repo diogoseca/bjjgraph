@@ -160,6 +160,16 @@ description: "Defend the triangle setup from Diamond Guard. Recognition cues, de
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "Triangle Choke Escape: The Posture Method",
+      "description": "Triangle from Diamond Guard (Defender) film study: Triangle Choke Escape: The Posture Method.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/Pl-Rpmi1PKY/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/Pl-Rpmi1PKY?start=2",
+      "url": "https://www.youtube.com/watch?v=Pl-Rpmi1PKY",
+      "duration": "PT106S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "Six Triangle Choke Escapes | From Early to Very Late",
       "description": "Triangle from Diamond Guard (Defender) film study: Six Triangle Choke Escapes | From Early to Very Late.",
       "thumbnailUrl": "https://i.ytimg.com/vi/XvsneDpJ18Y/hqdefault.jpg",
@@ -190,6 +200,14 @@ Defending the triangle from Diamond Guard requires understanding that your defen
 
 <p class="section-subtitle">Watch Triangle from Diamond Guard (Defender) in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=Pl-Rpmi1PKY&start=2)
+
+<p class="clip-credit"><strong>Triangle Choke Escape: The Posture Method</strong> · 1:46 · <a href="https://www.youtube.com/watch?v=Pl-Rpmi1PKY&t=2s" rel="noopener">Watch on YouTube from 0:02</a></p>
+
+</div>
 
 <div class="film-clip">
 

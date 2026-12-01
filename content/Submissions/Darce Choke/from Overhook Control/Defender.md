@@ -160,6 +160,16 @@ description: "Defend the Darce Choke from Overhook Control with recognition cues
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "Darce Choke Defense Options",
+      "description": "Darce Choke from Overhook Control (Defender) film study: Darce Choke Defense Options.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/RfQErkvhZI4/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/RfQErkvhZI4",
+      "url": "https://www.youtube.com/watch?v=RfQErkvhZI4",
+      "duration": "PT192S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "Underhook Half Guard vs Darce and Guillotine",
       "description": "Darce Choke from Overhook Control (Defender) film study: Underhook Half Guard vs Darce and Guillotine.",
       "thumbnailUrl": "https://i.ytimg.com/vi/dM1xebWBFzc/hqdefault.jpg",
@@ -169,7 +179,7 @@ description: "Defend the Darce Choke from Overhook Control with recognition cues
     },
     {
       "@type": "VideoObject",
-      "position": 2,
+      "position": 3,
       "name": "D\u0027arce Defense",
       "description": "Darce Choke from Overhook Control (Defender) film study: D\u0027arce Defense.",
       "thumbnailUrl": "https://i.ytimg.com/vi/ug2Kxs54GuU/hqdefault.jpg",
@@ -201,6 +211,14 @@ Defending the Darce Choke from Overhook Control demands early recognition of the
 
 <p class="section-subtitle">Watch Darce Choke from Overhook Control (Defender) in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=RfQErkvhZI4)
+
+<p class="clip-credit"><strong>Darce Choke Defense Options</strong> · 3:12 · <a href="https://www.youtube.com/watch?v=RfQErkvhZI4" rel="noopener">Watch on YouTube</a></p>
+
+</div>
 
 <div class="film-clip">
 

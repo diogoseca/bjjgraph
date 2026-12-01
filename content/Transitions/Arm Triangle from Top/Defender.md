@@ -160,6 +160,16 @@ description: "How to defend against Arm Triangle from Top in BJJ. Recognition cu
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "Arm Triangle Escape to Armlock",
+      "description": "Arm Triangle from Top (Defender) film study: Arm Triangle Escape to Armlock.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/MhQE5oM5kQM/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/MhQE5oM5kQM?start=2",
+      "url": "https://www.youtube.com/watch?v=MhQE5oM5kQM",
+      "duration": "PT48S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "The Fastest Escape Out Of The Arm Triangle",
       "description": "Arm Triangle from Top (Defender) film study: The Fastest Escape Out Of The Arm Triangle.",
       "thumbnailUrl": "https://i.ytimg.com/vi/D2vkZGTD78I/hqdefault.jpg",
@@ -194,6 +204,14 @@ Once the choke is fully locked with the attacker sprawled on the finishing side,
 
 <p class="section-subtitle">Watch Arm Triangle from Top (Defender) in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=MhQE5oM5kQM&start=2)
+
+<p class="clip-credit"><strong>Arm Triangle Escape to Armlock</strong> · 0:48 · <a href="https://www.youtube.com/watch?v=MhQE5oM5kQM&t=2s" rel="noopener">Watch on YouTube from 0:02</a></p>
+
+</div>
 
 <div class="film-clip">
 

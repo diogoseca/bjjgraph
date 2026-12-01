@@ -186,6 +186,16 @@ description: "Complete guide to executing the arm drag from clinch bottom. Step-
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "Clinch Arm Drag to the Back",
+      "description": "Arm Drag from Clinch Bottom (Attacker) film study: Clinch Arm Drag to the Back.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/KcCBtWfmKZY/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/KcCBtWfmKZY",
+      "url": "https://www.youtube.com/watch?v=KcCBtWfmKZY",
+      "duration": "PT72S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "Arm Drag to Rear Clinch",
       "description": "Arm Drag from Clinch Bottom (Attacker) film study: Arm Drag to Rear Clinch.",
       "thumbnailUrl": "https://i.ytimg.com/vi/rc36jRToKOk/hqdefault.jpg",
@@ -216,6 +226,14 @@ As the attacker executing the arm drag from clinch bottom, your objective is to 
 
 <p class="section-subtitle">Watch Arm Drag from Clinch Bottom (Attacker) in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=KcCBtWfmKZY)
+
+<p class="clip-credit"><strong>Clinch Arm Drag to the Back</strong> · 1:12 · <a href="https://www.youtube.com/watch?v=KcCBtWfmKZY" rel="noopener">Watch on YouTube</a></p>
+
+</div>
 
 <div class="film-clip">
 

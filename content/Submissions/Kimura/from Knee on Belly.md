@@ -46,6 +46,16 @@ description: "Master the Kimura from Knee on Belly in BJJ. Learn how KOB pressur
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "Kimura Attack from Knee on Belly",
+      "description": "Kimura from Knee on Belly film study: Kimura Attack from Knee on Belly.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/2Ty8e7i4T40/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/2Ty8e7i4T40",
+      "url": "https://www.youtube.com/watch?v=2Ty8e7i4T40",
+      "duration": "PT97S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "Kimura Setup From Knee on Belly Using the Arm Trap",
       "description": "Kimura from Knee on Belly film study: Kimura Setup From Knee on Belly Using the Arm Trap.",
       "thumbnailUrl": "https://i.ytimg.com/vi/bKEhbrZaS7Y/hqdefault.jpg",
@@ -55,7 +65,7 @@ description: "Master the Kimura from Knee on Belly in BJJ. Learn how KOB pressur
     },
     {
       "@type": "VideoObject",
-      "position": 2,
+      "position": 3,
       "name": "Knee on belly to Kimura from North South",
       "description": "Kimura from Knee on Belly film study: Knee on belly to Kimura from North South.",
       "thumbnailUrl": "https://i.ytimg.com/vi/MEc9jBx5M14/hqdefault.jpg",
@@ -65,7 +75,7 @@ description: "Master the Kimura from Knee on Belly in BJJ. Learn how KOB pressur
     },
     {
       "@type": "VideoObject",
-      "position": 3,
+      "position": 4,
       "name": "Kimura from Knee on Belly",
       "description": "Kimura from Knee on Belly film study: Kimura from Knee on Belly.",
       "thumbnailUrl": "https://i.ytimg.com/vi/mEmlkI3zbeE/hqdefault.jpg",
@@ -126,6 +136,14 @@ The finishing mechanics differ from other positions because the top player can c
 
 <p class="section-subtitle">Watch Kimura from Knee on Belly in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=2Ty8e7i4T40)
+
+<p class="clip-credit"><strong>Kimura Attack from Knee on Belly</strong> · 1:37 · <a href="https://www.youtube.com/watch?v=2Ty8e7i4T40" rel="noopener">Watch on YouTube</a></p>
+
+</div>
 
 <div class="film-clip">
 

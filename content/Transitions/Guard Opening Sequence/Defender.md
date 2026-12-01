@@ -166,6 +166,16 @@ description: "How to defend against guard opening in BJJ. Recognition cues, guar
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "Closed Guard: When the Opponent Stands to Open Your Guard",
+      "description": "Guard Opening Sequence (Defender) film study: Closed Guard: When the Opponent Stands to Open Your Guard.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/bSiupGaXSeM/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/bSiupGaXSeM?start=12",
+      "url": "https://www.youtube.com/watch?v=bSiupGaXSeM",
+      "duration": "PT270S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "Keeping a standing opponent inside your closed guard",
       "description": "Guard Opening Sequence (Defender) film study: Keeping a standing opponent inside your closed guard.",
       "thumbnailUrl": "https://i.ytimg.com/vi/9PIbVkxs7I8/hqdefault.jpg",
@@ -196,6 +206,14 @@ As the defender against the Guard Opening Sequence, you are the closed guard bot
 
 <p class="section-subtitle">Watch Guard Opening Sequence (Defender) in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=bSiupGaXSeM&start=12)
+
+<p class="clip-credit"><strong>Closed Guard: When the Opponent Stands to Open Your Guard</strong> · 4:30 · <a href="https://www.youtube.com/watch?v=bSiupGaXSeM&t=12s" rel="noopener">Watch on YouTube from 0:12</a></p>
+
+</div>
 
 <div class="film-clip">
 

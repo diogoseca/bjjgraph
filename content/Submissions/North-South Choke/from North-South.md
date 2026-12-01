@@ -46,6 +46,16 @@ description: "Master the North-South Choke from North-South in BJJ. Expert guide
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "North-South Choke from a Kimura Set-Up",
+      "description": "North-South Choke from North-South film study: North-South Choke from a Kimura Set-Up.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/2YiwcA6bCPg/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/2YiwcA6bCPg?start=33",
+      "url": "https://www.youtube.com/watch?v=2YiwcA6bCPg",
+      "duration": "PT257S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "North South Choke \ud83e\udded\ud83e\udded\ud83e\udded",
       "description": "North-South Choke from North-South film study: North South Choke \ud83e\udded\ud83e\udded\ud83e\udded.",
       "thumbnailUrl": "https://i.ytimg.com/vi/u0sMEQrZemE/hqdefault.jpg",
@@ -108,6 +118,14 @@ Strategically, the North-South Choke creates a powerful dilemma when combined wi
 
 <p class="section-subtitle">Watch North-South Choke from North-South in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=2YiwcA6bCPg&start=33)
+
+<p class="clip-credit"><strong>North-South Choke from a Kimura Set-Up</strong> · 4:17 · <a href="https://www.youtube.com/watch?v=2YiwcA6bCPg&t=33s" rel="noopener">Watch on YouTube from 0:33</a></p>
+
+</div>
 
 <div class="film-clip">
 
