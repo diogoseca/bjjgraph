@@ -1759,6 +1759,9 @@ class Component extends DCLogic {
     // needed. Synchronous (not deferred through after()) so the lit graph and the list are
     // the first thing the recipient sees, on the first frame.
     try { this._openSharedListFromUrl(); } catch (e) { console.warn("[neural] share link failed:", e); }
+    // METER1 (neural/src/meter.src.js): `?meter=on` turns the monthly allowance on for this visit, held on the window (Quartz
+    // remounts the app on Back/Forward, the page stays) and never stored, so a reload without it is off again.
+    if (/[?&]meter=on\b/.test(location.search)) window.__NG_METER_VISIT__ = 1;
     // arriving on a node's own page rolls there; Back/Forward walk the nodes you chose.
     try { this._urlSeeded = this._seedFromUrl(); } catch (e) { console.warn("[neural] url seed failed:", e); }
     try {
@@ -20695,6 +20698,10 @@ class Component extends DCLogic {
   // ---------- roll state machine ----------
   rollFromPosition(nodeIdx, staged, roleOverride, pageArrival) {
     nodeIdx = this.canonicalState(nodeIdx, roleOverride || (this.nodes[nodeIdx] && this.nodes[nodeIdx].role));
+    // METER1: a STAGED seat is a place the player chose (a map tap, a row, a URL, Back/Forward, a reader arrival), and the one
+    // mark the deferred reader asks for it (`meter`, reader.src.js) when that place's page is shown; a roll's start and every
+    // landing a move reaches are never staged, so their pages stay free. In memory only: nothing here is stored.
+    if (staged) this._meterPick = nodeIdx;
     // THE SEAT FUNNEL, AND THEREFORE THE RULESET GUARD (v1.167.0). Every path that puts a player
     // somewhere arrives here: the ▶ on a list row, a dossier's "Roll from here", a belt capstone's
     // authored seat, a Back/Forward pop, and — the one that reaches strangers — a direct URL
