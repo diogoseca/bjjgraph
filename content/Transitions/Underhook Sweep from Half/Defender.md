@@ -160,6 +160,16 @@ description: "How to defend against Underhook Sweep from Half in BJJ. Recognitio
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "Defending Against the Under Hook - Half Guard Top",
+      "description": "Underhook Sweep from Half (Defender) film study: Defending Against the Under Hook - Half Guard Top.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/PxmQekq5Zow/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/PxmQekq5Zow?start=27",
+      "url": "https://www.youtube.com/watch?v=PxmQekq5Zow",
+      "duration": "PT598S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "Stop the half guard underhook with this simple Jiu Jitsu tip!",
       "description": "Underhook Sweep from Half (Defender) film study: Stop the half guard underhook with this simple Jiu Jitsu tip!.",
       "thumbnailUrl": "https://i.ytimg.com/vi/dOdO6xJ-TcU/hqdefault.jpg",
@@ -169,7 +179,7 @@ description: "How to defend against Underhook Sweep from Half in BJJ. Recognitio
     },
     {
       "@type": "VideoObject",
-      "position": 2,
+      "position": 3,
       "name": "How to Beat the Underhook in Half Guard | NO GI Jiu Jitsu",
       "description": "Underhook Sweep from Half (Defender) film study: How to Beat the Underhook in Half Guard | NO GI Jiu Jitsu.",
       "thumbnailUrl": "https://i.ytimg.com/vi/BoPodHPmDYY/hqdefault.jpg",
@@ -200,6 +210,14 @@ Defending the Underhook Sweep from Half Guard requires the top player to recogni
 
 <p class="section-subtitle">Watch Underhook Sweep from Half (Defender) in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=PxmQekq5Zow&start=27)
+
+<p class="clip-credit"><strong>Defending Against the Under Hook - Half Guard Top</strong> · 9:58 · <a href="https://www.youtube.com/watch?v=PxmQekq5Zow&t=27s" rel="noopener">Watch on YouTube from 0:27</a></p>
+
+</div>
 
 <div class="film-clip film-clip--vertical">
 

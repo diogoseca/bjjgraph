@@ -3,24 +3,24 @@
   "app_provenance": {
    "command": "npm run regenerate:neural",
    "esbuild": "0.27.0",
-   "git_head": "f9087bf0e96c932d7ee531888820bec7a7e7ee3c",
+   "git_head": "2a069a7238353c10c183066bcc8db6d3634e5f95",
    "inputs": {
-    "tree": "cf3369b70541ede492396dd9959afb4cabd84819"
+    "tree": "fc67c172bca28616b1f74ade17a792ca83bc3b66"
    },
-   "package_version": "1.339.0",
+   "package_version": "1.341.0",
    "rows_from": "neural/dist",
    "schema": "app-assets-rebuild-v2"
   },
-  "capture_tree": "/home/user/bjj-orchestrator/scratch/wording/capture/capwb1-b2c05f47d/pr-wordb1-b2c05f47d",
+  "capture_tree": "/home/user/bjj-orchestrator/scratch/finder/capture/capf1-abe7bfdff/pr-find1-abe7bfdff",
   "content_provenance": {
-   "capture_git_head": "b2c05f47d4f49e6a9462b1b59c3720ef67dca44a",
-   "capture_id": "409798ff8c894f9792be8462a2443cc9",
+   "capture_git_head": "abe7bfdffb885d953a541aecbd4dff69bb8526e8",
+   "capture_id": "27d626cf60fa42ab86709bad011386f5",
    "content_clean_at_end": true,
    "content_clean_at_start": true,
    "content_files": 6331,
    "content_md": 4549,
    "content_scope": "content-excluding-obsidian-v1",
-   "content_tree": "a3a9712ab6fac075858be361ad35101b22cc26c7",
+   "content_tree": "6aed41370489153d6408e679e6c8a1b9b37a18e8",
    "dirty_paths_end": [],
    "dirty_paths_start": [],
    "environment_assertions": {
@@ -45,11 +45,11 @@
    },
    "output_identity": {
     "files": 15836,
-    "sha256": "d15034bcece46402b244c0e6160ac6df51805f8c02e1e38440d511544fc363bc"
+    "sha256": "3624bb03df325ea1c1a9d98e916e46675790a8f69d3a7fd91779a2604771067a"
    },
    "output_roots": [
     "/home/user/bjj-orchestrator/qz/capture-origin-coherence-p2b/source/public",
-    "/home/user/bjj-orchestrator/scratch/wording/capture/capwb1-b2c05f47d/pr-wordb1-b2c05f47d"
+    "/home/user/bjj-orchestrator/scratch/finder/capture/capf1-abe7bfdff/pr-find1-abe7bfdff"
    ],
    "schema": "quartz-content-provenance-v1",
    "state": "complete"
@@ -66,21 +66,21 @@
    },
    "static/neural/app/game-model.worker.js": {
     "bytes": 2695,
-    "sha256": "552f7f05aaaeb328762f53d021cafb0eb56a85cb367870fa7569831d7188c033"
+    "sha256": "c3acfaffd7e7211c57c8f547098a4e075772e441a0f52d4f5721024f836d2f6c"
    },
    "static/neural/app/game-study.js": {
     "bytes": 78940,
-    "sha256": "f7be15f5b0989129a2043556315ef3a077ab18b933849317d2ef3970148519c2",
+    "sha256": "8cd4e61a6469797f2301566ad5bccaee9b97bd4d955856fbdfe5d1e1db369f14",
     "version_token": "normalised"
    },
    "static/neural/app/game-study.worker.js": {
     "bytes": 111618,
-    "sha256": "08ece47d78b43e0fc09af6d381a7a7eedec655e4fd97c11c19ea52bbe4e502e2",
+    "sha256": "ff792f4609df45a338f7dbbd317c9578c753ad22da3194a5bf2c2b97128b5ba5",
     "version_token": "normalised"
    },
    "static/neural/app/game-values.js": {
     "bytes": 28182,
-    "sha256": "a26bedf014885f19368a13b9a08e1b1b69384399d87f16b63d438ae619571d7c",
+    "sha256": "6fccec1838b5f366b2237c9f1bb9e3116769433629f9154f9d31ff310b64849e",
     "version_token": "normalised"
    },
    "static/neural/app/game-worker-core-0b2828268d2460f0a183b185c6f742fb3c456decc40d4ffa1ceba1d574889a65.js": {
@@ -88,8 +88,8 @@
     "sha256": "0b2828268d2460f0a183b185c6f742fb3c456decc40d4ffa1ceba1d574889a65"
    },
    "static/neural/app/gameplan.js": {
-    "bytes": 57016,
-    "sha256": "2f5924680eb8df2fbbd51aa849d7dfccb19db963ba46c54bbb7e7695176eb2e0"
+    "bytes": 66333,
+    "sha256": "51af31b21305d8e325500ef1ba8969d863eaa3194cbe5ecd7db18416c61d21d0"
    },
    "static/neural/app/mastery-gold.js": {
     "bytes": 892,
@@ -100,8 +100,8 @@
     "sha256": "552d6a03737c7fcc250900481e8fcdcc9b82219c1e6615efd9669c7751ba2f21"
    },
    "static/neural/app/neural.js": {
-    "bytes": 814476,
-    "sha256": "e5dcf7c86d5bc390628a85173bb77f2fb7ae8ecc13ff0f148073114f1ffdee14",
+    "bytes": 815177,
+    "sha256": "e63c3cdc4443e7ec71fc28ef4bddd0565a7ac299bf75f6ebc8c250f254ee37c0",
     "version_token": "normalised"
    },
    "static/neural/app/reader.js": {
@@ -171,7 +171,7 @@
  },
  "census": {
   "article_headings": 90051,
-  "article_links": 194049,
+  "article_links": 194087,
   "files": 15836,
   "gzip_files": 1,
   "head_links": 49199,

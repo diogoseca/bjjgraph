@@ -89,7 +89,7 @@ async function noDueHeader(page: any) {
 async function worthPlan(page: any) {
   await expect.poll(() => page.evaluate(() => (window as any).__neural._session?.plan?.order || null), { message: "the worth plan lands" }).toBe("worth");
   return page.evaluate(() => { const p = (window as any).__neural._session.plan;
-    return { queue: p.queue.slice(), dueCards: p.dueCards, newCards: p.newCards, total: p.total, overrun: p.overrun, positions: p.visits.length,
+    return { queue: p.queue.slice(), dueCards: p.dueCards, newCards: p.newCards, byValue: !!(p.value && p.value.status === "ok"), total: p.total, overrun: p.overrun, positions: p.visits.length,
       due: p.due.map((r: any) => r.key), fresh: p.fresh.length, first: p.visits[0].seat } });
 }
 async function worthLine(page: any, plan: any) {
@@ -98,7 +98,8 @@ async function worthLine(page: any, plan: any) {
     plan.positions + (plan.positions === 1 ? " position: " : " positions: ") + (plan.dueCards ? cards(plan.dueCards) + " to review \u00b7 " : "") +
     // ANKI1: new cards only when nothing is due, and a day of reviews says so; until then "N new, by how often they come up in
     // your rolls and how close you are to forgetting them"
-    (plan.newCards ? plan.newCards + " new, by how often they come up in your rolls" : "new cards come when nothing is due")));
+    // BLEND1 (v1.313.0): new cards that came by value say so; a plan priced without FLOW (cold) keeps the traffic words
+    (plan.newCards ? plan.newCards + (plan.byValue ? " new, by how much they raise your win chance" : " new, by how often they come up in your rolls") : "new cards come when nothing is due")));
 }
 // answer every card the session holds, through its own controls: Reveal, then Got it (or Review again for the first, when
 // `again`), the deck's next card, and the queue's own walk to the next unfinished row (`_sessionGraded`, 520 ms). ONE action

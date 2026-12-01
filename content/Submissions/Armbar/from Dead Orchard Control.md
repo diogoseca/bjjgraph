@@ -46,6 +46,16 @@ description: "The short armbar from Dead Orchard uses the high triangle around b
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "Dead Orchard Instructional (Part 1)",
+      "description": "Armbar from Dead Orchard Control film study: Dead Orchard Instructional (Part 1).",
+      "thumbnailUrl": "https://i.ytimg.com/vi/XoiB1D2WJwE/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/XoiB1D2WJwE?start=60",
+      "url": "https://www.youtube.com/watch?v=XoiB1D2WJwE",
+      "duration": "PT111S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "Dead Orchard Armbar from Rubber Guard",
       "description": "Armbar from Dead Orchard Control film study: Dead Orchard Armbar from Rubber Guard.",
       "thumbnailUrl": "https://i.ytimg.com/vi/jT4wPY2Dc_U/hqdefault.jpg",
@@ -110,6 +120,14 @@ Practice cooperatively with controlled movement. Stop at any tap, verbal signal,
 
 <p class="section-subtitle">Watch Armbar from Dead Orchard Control in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=XoiB1D2WJwE&start=60)
+
+<p class="clip-credit"><strong>Dead Orchard Instructional (Part 1)</strong> · 1:51 · <a href="https://www.youtube.com/watch?v=XoiB1D2WJwE&t=60s" rel="noopener">Watch on YouTube from 1:00</a></p>
+
+</div>
 
 <div class="film-clip">
 

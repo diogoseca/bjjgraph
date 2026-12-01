@@ -46,12 +46,12 @@ description: "Learn Harai Goshi in BJJ. Step-by-step judo throw execution from s
     {
       "@type": "VideoObject",
       "position": 1,
-      "name": "3 types of harai-goshi",
-      "description": "Harai Goshi film study: 3 types of harai-goshi.",
-      "thumbnailUrl": "https://i.ytimg.com/vi/aWPnGn9dthM/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/aWPnGn9dthM",
-      "url": "https://www.youtube.com/watch?v=aWPnGn9dthM",
-      "duration": "PT174S"
+      "name": "Harai Goshi: Sweeping Hip Throw",
+      "description": "Harai Goshi film study: Harai Goshi: Sweeping Hip Throw.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/UZyDGyvxWCY/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/UZyDGyvxWCY?start=3",
+      "url": "https://www.youtube.com/watch?v=UZyDGyvxWCY",
+      "duration": "PT103S"
     },
     {
       "@type": "VideoObject",
@@ -115,9 +115,9 @@ From a systems perspective, Harai Goshi functions as a high-reward option within
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=aWPnGn9dthM)
+![](https://www.youtube.com/watch?v=UZyDGyvxWCY&start=3)
 
-<p class="clip-credit"><strong>3 types of harai-goshi</strong> · 2:54 · <a href="https://www.youtube.com/watch?v=aWPnGn9dthM" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Harai Goshi: Sweeping Hip Throw</strong> · 1:43 · <a href="https://www.youtube.com/watch?v=UZyDGyvxWCY&t=3s" rel="noopener">Watch on YouTube from 0:03</a></p>
 
 </div>
 

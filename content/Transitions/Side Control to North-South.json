@@ -601,12 +601,21 @@
     ],
     "clips": [
       {
+        "id": "mrWijFgD2d0",
+        "title": "Preventing and escaping north-south",
+        "channel": "Inverted Gear",
+        "duration": 114,
+        "vertical": false,
+        "start": 8,
+        "front": true,
+        "verified": "2026-12-01"
+      },
+      {
         "id": "YTKbNwNaaPQ",
         "title": "Stuck and Confused in NORTH SOUTH?  How to ESCAPE #2 in BJJ and Counter",
         "channel": "John Connors, Old Man BJJ Black Belt",
         "duration": 216,
-        "vertical": false,
-        "front": true
+        "vertical": false
       }
     ]
   },

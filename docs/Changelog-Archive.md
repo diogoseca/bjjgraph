@@ -23574,7 +23574,93 @@ and holding the row's key (the gate's own match); anything less, or no list, ref
 answer line (none left as another copy's wrong option); the writer's rule and the judge's ask that each still answers.
 On this tree it accepts all 55 (48 over 70) and refuses none. `tests/question_batch.py`: 11 cases; 8 mutants, each red.
 
-## v1.3XX.0 (version given at capture) — 866 more questions, shorter and clearer, every card's progress kept; #484's follow-ups (WORD1 B2; the owner's U238 a, 1 Dec 2026)
+## v1.340.0 — Master the game's new material comes by how much it raises your chance of winning from standing; the plan prices your defence of a finish (BLEND1; the owner's U230 c, U243 and U244, 1 Dec 2026)
+
+**What a player sees.** When nothing is due, new moves and cards come in the order that most raises the chance of winning a
+roll from standing, the way the player plays (FLOW's exact adjoint; a loss counts as 3 wins until LOSS1). How often a place
+comes up is inside that gain; traffic only orders equal values, zero included. The plan prices again after every position's new
+things as if they were learned. Unchanged: what is due, the guard, a player with no answer yet, a cold FLOW (the traffic order,
+said in `value.status`), and the weak spots.
+
+**The plan prices your defence of a finish** as the game does (`ngKnowledgeEscapeChance`): the opponent's submission lands at
+its rate less your Defender mastery, floored at 0.08 (`ngFlowOppP`; Python twin `p_opp`). 261 Defender decks; the adjoint takes
+the derivative from V[ply-1], so the backward pass is the one before but for that rate, and matches finite differences to
+2.3e-9; at defence mastery 0, V0 equals the no-defence kernel's bit for bit; `flow_reference.json` regenerated.
+
+**The weak spots do not** (the independent reader's F1; the orchestrator's ruling). The PR as first opened ranked the new
+Defender decks there too. No number on screen moved, but the list did, for every player and at mastery 0: their gains grew the
+total that sets the tier cuts by 11 to 16%, and a white belt's "My weak spots" opened on 3 places instead of 8. The digest's
+stored line (`dayLog[day].w`) moved with it. `ngFlowScore` now reads defence mastery as 0 and ranks and counts no Defender deck.
+Its rows, tier words, "My weak spots" places and stored line are the earlier ones: 32 of 32 cases (8 players × gi/no-gi ×
+Anywhere/Standing) against dev's own flow.src.js; the PR's first head differed in all 32. Whether escapes belong in the weak
+spots is the owner's call.
+
+**Lazy** (the orchestrator's ruling on the phone cost, 0.5–0.8 s a plan at 4× CPU before): no plan solves in the call that
+asked; the solves are kept per mastery, priced after the frame one a task, reused until an answer changes mastery; the row's
+count never reads them. At 390×631, CPU 4×, after these fixes (four runs): count 79–127 ms, open after an answer 52–129, open
+with due cards 67–105, open with the value priced 141–225, no solve in any. Not in those figures: the first priced plan in a
+page, ~1 s, in the warm-up's last task after the frame (there before the fixes too). **The memo keeps pricers** (the reader's F2): each solve's per-deck gradient, a
+thing's value worked out when read. The first head kept a table of the ids it had met, so cards landing after a solve (every
+place a roll lands on) read as 0. The page still said "by value" while a place just rolled through was pushed down. The memo is
+also keyed by a rolled player's policy (by content), and a missing value is counted (`counts.unpriced`), never a silent 0.
+
+**Measured** (seven sample players × gi/no-gi; reports/planner.md): after 500 new things a fresh player's win chance from
+standing +32.4 points (traffic +25.7), at ~60% of traffic's share of the game; defending-submission cards 45 of the first 500
+(0 before); a strong player who cannot escape mount or side control is asked those escapes first, 8 a day (U171 a's cap).
+Not priced, for the owner: defending transitions (21.3% of the game) and mastery past the cap.
+
+**Bytes.** Eager +261 B gzip on dev v1.338.0 (397,257 → 397,518; ~270 accepted: putting the backward pass back paid for F1).
+Deferred +9,317 B raw, all gameplan.js; the ceiling moved to 580,879 B in its own commit (U207 a).
+
+**Proof.** `tests/plan_blend.test.mjs` (14; frozen `plan_value_first20.json`, unchanged by dev v1.336.0's 104 reworded
+questions, which moved no rate). Mutants V1–V10 and V12–V18 are red there. V11 is red in
+`e2e/journeys/practice-order.spec.ts`, where two weaker forms survived and are recorded. The first head's FLOW and planner turn
+both of the reader's tests red. `tests/flow.test.mjs` 26/26. The e2e DSL's `knowsPlanMoves` marks every seated move at once
+(the value order never ran out of places with a move left).
+
+## v1.341.0 — A right video for 50 cards of the owner's two lists, found and judged by script and small models (FIND1, the owner's U227 and U228, 1 Dec 2026)
+
+The owner, 1 December: "that way i dont have to copy paste it, you can do it for me. only if you fail should i take
+over and copy paste the remnants of what you couldnt". His two lists: 175 cards whose video shows something else (list
+A, U227; PR #486 took `front` off 146 of them and kept the 29 that show the escape from where the move ends) and 127
+whose video teaches the right move but whose description sells (list B, U228 c: "keep each until a clean replacement is
+found").
+
+**What shipped.** 50 cards get a right, clean video as their front: 18 of list A (13 of them cards #486 left with none;
+5 of the 29 kept ones, whose old video stays behind without `front`) and 32 of list B. Commit 3/3, droppable on its own,
+takes the 32 replaced selling videos off their list B cards (his "until a clean replacement is found").
+
+**How.** The caption route of CLIP2 and CLIP3 (`scratch/finder/tools/cap_route.py`, private scratch): Haiku wrote six new
+searches a list A card (aliases, the instructor's own words, the wider lesson that shows it at a later minute); list B
+started from the searches that had found its current video. Haiku screened 30 titles a card; transcripts came from a
+public Invidious mirror; Sonnet found the stretch and its start second; the pick's own YouTube page gave the
+description, oEmbed the embed check, the portrait thumbnail the shape; two Sonnet judges; then the seat read every
+accept (57 accepts, 50 kept). Yield, kept over searched: list A 18 of 132 (another move 12 of 96, refused before 1 of
+10, escape from the end 5 of 26), list B 32 of 127.
+
+**What the seat refused after two judges accepted** (7): a portrait video (the pipeline checked embedding, not shape:
+fixed before the next round); a description sending viewers to a gym's website and class schedule (November's R3);
+one video on two cards whose links lead to the channel's DVD shop (its own other video says "order our dvd at ..."); a
+link to "all our stuff" at the channel's online-academy site; a channel that re-posts short cuts of other instructors'
+paid material under one emoji title template (added to the farm list); captions too garbled to confirm what is shown.
+
+**Measured, not remembered (the owner's question about tools).** Every free route answered from this machine at 04:00:
+yt-dlp search, the watch page, the mirror's captions and search, direct captions (twice), oEmbed. Then, at 05:26,
+YouTube answered every watch-page read from this address with "Sign in to confirm you're not a bot" (yt-dlp's read, and
+a plain page GET, on three videos), while searches and the mirror still answered. The queue now pauses watch pages 30
+minutes at a time with one retry (refused at 06:00 and 06:30, answered at 07:00); picks needing a description waited and
+were judged at 07:21. Direct captions answered 429 at 04:41 and 05:43 and were off for the day. The free official key
+would give descriptions without the watch page but no transcripts of others' videos.
+
+**Checks.** Clips-only proof on every touched record (50 and 32); `validate_json --all`; the no-names gate on the
+source, the pages and this branch's emit; the emit against dev's, file by file: 50 on-demand dossier chunks, +768 B
+gzip, nothing eager, deferred or outside the chunk folders; a fresh oEmbed check: 50 of 50 up and embeddable, all
+landscape.
+
+**Not covered.** 43 list A cards were not reached (the four-hour box); the 157 list A and 95 list B cards left are back
+on the owner's lists, each with the three best wordings tried.
+
+## v1.344.0 — 866 more questions, shorter and clearer, every card's progress kept; #484's follow-ups (WORD1 B2; the owner's U238 a, 1 Dec 2026)
 
 **What a player sees:** the next 866 most-met long questions (927 cards), reworded under the owner's card style
 (`docs/Content.md`). Each card carries `id` = the hash of the question it replaced, so no grade, schedule or shared group
@@ -23594,7 +23680,7 @@ moves (CARD1-S2). Average 85.2 → 62.8 characters, longest 70, 240 at 60 or und
     two facts: each card now asks for its own ("Deep Half Entry: what is your first hip movement?" / "…: which way does
     your hip escape go?"). Ghost Escape from Side Control and Hitchhiker Escape from Armbar state ONE fact twice (the same
     answer in other words): reworded so the two questions differ, but a true fix changes one card's answer, which this
-    style rule forbids. Left for a ruling.
+    style rule forbids. Ruled (a): both pairs stay as reworded.
 - **e94b074f split:** "Why must you establish upper body control before attempting to clear a butterfly hook?" gave
   two reasons on two moves. Each copy now names its move. Butterfly Guard to Butterfly Half Guard keeps the key;
   Butterfly Guard to Half Butterfly takes an id of its own (171c55f9, its new text's hash), as #484's splits did. Its

@@ -160,12 +160,12 @@ description: "Defend and escape the Armbar from Technical Mount in BJJ. Recognit
     {
       "@type": "VideoObject",
       "position": 1,
-      "name": "Low effort armbar escape via foot capture",
-      "description": "Armbar from Technical Mount (Defender) film study: Low effort armbar escape via foot capture.",
-      "thumbnailUrl": "https://i.ytimg.com/vi/AfDEN3uK3W0/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/AfDEN3uK3W0",
-      "url": "https://www.youtube.com/watch?v=AfDEN3uK3W0",
-      "duration": "PT55S"
+      "name": "Fix your armbar defense",
+      "description": "Armbar from Technical Mount (Defender) film study: Fix your armbar defense.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/KuhIFZMNIKs/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/KuhIFZMNIKs?start=2",
+      "url": "https://www.youtube.com/watch?v=KuhIFZMNIKs",
+      "duration": "PT104S"
     },
     {
       "@type": "VideoObject",
@@ -216,9 +216,9 @@ The critical defensive principle is that a bent arm cannot be armbarred. As long
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=AfDEN3uK3W0)
+![](https://www.youtube.com/watch?v=KuhIFZMNIKs&start=2)
 
-<p class="clip-credit"><strong>Low effort armbar escape via foot capture</strong> · 0:55 · <a href="https://www.youtube.com/watch?v=AfDEN3uK3W0" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Fix your armbar defense</strong> · 1:44 · <a href="https://www.youtube.com/watch?v=KuhIFZMNIKs&t=2s" rel="noopener">Watch on YouTube from 0:02</a></p>
 
 </div>
 

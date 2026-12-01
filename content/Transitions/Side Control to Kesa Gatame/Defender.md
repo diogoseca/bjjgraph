@@ -160,6 +160,16 @@ description: "How to defend and prevent the side control to Kesa Gatame transiti
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "BJJ Blocking Scarf Hold Transition from Bottom Side Control Tutorial",
+      "description": "Side Control to Kesa Gatame (Defender) film study: BJJ Blocking Scarf Hold Transition from Bottom Side Control Tutorial.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/LyJhcKUYa4Y/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/LyJhcKUYa4Y?start=63",
+      "url": "https://www.youtube.com/watch?v=LyJhcKUYa4Y",
+      "duration": "PT165S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "Kesa Gatame escape",
       "description": "Side Control to Kesa Gatame (Defender) film study: Kesa Gatame escape.",
       "thumbnailUrl": "https://i.ytimg.com/vi/2M_6VytUaus/hqdefault.jpg",
@@ -169,7 +179,7 @@ description: "How to defend and prevent the side control to Kesa Gatame transiti
     },
     {
       "@type": "VideoObject",
-      "position": 2,
+      "position": 3,
       "name": "Kesa Gatame Pressure Defense Using Proper Framing",
       "description": "Side Control to Kesa Gatame (Defender) film study: Kesa Gatame Pressure Defense Using Proper Framing.",
       "thumbnailUrl": "https://i.ytimg.com/vi/fvp5_BVEtLg/hqdefault.jpg",
@@ -200,6 +210,14 @@ Defending the transition to Kesa Gatame requires recognizing the specific prepar
 
 <p class="section-subtitle">Watch Side Control to Kesa Gatame (Defender) in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=LyJhcKUYa4Y&start=63)
+
+<p class="clip-credit"><strong>BJJ Blocking Scarf Hold Transition from Bottom Side Control Tutorial</strong> · 2:45 · <a href="https://www.youtube.com/watch?v=LyJhcKUYa4Y&t=63s" rel="noopener">Watch on YouTube from 1:03</a></p>
+
+</div>
 
 <div class="film-clip">
 

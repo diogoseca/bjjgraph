@@ -46,6 +46,16 @@ description: "Master the Arm Triangle from Shoulder of Justice. Learn how intens
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "How to Perform the Arm Triangle Choke: Step by Step",
+      "description": "Arm Triangle from Shoulder of Justice film study: How to Perform the Arm Triangle Choke: Step by Step.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/eHRx79Xun6A/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/eHRx79Xun6A?start=72",
+      "url": "https://www.youtube.com/watch?v=eHRx79Xun6A",
+      "duration": "PT325S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "Head and arm triangle from closed guard",
       "description": "Arm Triangle from Shoulder of Justice film study: Head and arm triangle from closed guard.",
       "thumbnailUrl": "https://i.ytimg.com/vi/hSo_Km-MOtQ/hqdefault.jpg",
@@ -55,7 +65,7 @@ description: "Master the Arm Triangle from Shoulder of Justice. Learn how intens
     },
     {
       "@type": "VideoObject",
-      "position": 2,
+      "position": 3,
       "name": "Head and Arm Choke Variations - Arm Triangles",
       "description": "Arm Triangle from Shoulder of Justice film study: Head and Arm Choke Variations - Arm Triangles.",
       "thumbnailUrl": "https://i.ytimg.com/vi/QGiT5mFu_Qo/hqdefault.jpg",
@@ -65,7 +75,7 @@ description: "Master the Arm Triangle from Shoulder of Justice. Learn how intens
     },
     {
       "@type": "VideoObject",
-      "position": 3,
+      "position": 4,
       "name": "Head and Arm Choke from Mount Finishing Details",
       "description": "Arm Triangle from Shoulder of Justice film study: Head and Arm Choke from Mount Finishing Details.",
       "thumbnailUrl": "https://i.ytimg.com/vi/wrZCRBlAB3Y/hqdefault.jpg",
@@ -128,6 +138,14 @@ The finishing sequence involves locking the head-and-arm grip, walking to a perp
 
 <p class="section-subtitle">Watch Arm Triangle from Shoulder of Justice in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=eHRx79Xun6A&start=72)
+
+<p class="clip-credit"><strong>How to Perform the Arm Triangle Choke: Step by Step</strong> · 5:25 · <a href="https://www.youtube.com/watch?v=eHRx79Xun6A&t=72s" rel="noopener">Watch on YouTube from 1:12</a></p>
+
+</div>
 
 <div class="film-clip">
 

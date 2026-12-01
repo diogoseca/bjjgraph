@@ -168,12 +168,12 @@ description: "Defend against the mat return from standing rear clinch. Recogniti
     {
       "@type": "VideoObject",
       "position": 1,
-      "name": "Mat return defense",
-      "description": "Mat Return from Standing Rear Clinch (Defender) film study: Mat return defense.",
-      "thumbnailUrl": "https://i.ytimg.com/vi/uhGE2vjovBQ/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/uhGE2vjovBQ",
-      "url": "https://www.youtube.com/watch?v=uhGE2vjovBQ",
-      "duration": "PT55S"
+      "name": "The Best Way to Defend the Mat Return",
+      "description": "Mat Return from Standing Rear Clinch (Defender) film study: The Best Way to Defend the Mat Return.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/iyCDzxNfthI/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/iyCDzxNfthI",
+      "url": "https://www.youtube.com/watch?v=iyCDzxNfthI",
+      "duration": "PT140S"
     }
   ]
 }
@@ -203,9 +203,9 @@ The defensive hierarchy follows a strict sequence: first, recognize the mat retu
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=uhGE2vjovBQ)
+![](https://www.youtube.com/watch?v=iyCDzxNfthI)
 
-<p class="clip-credit"><strong>Mat return defense</strong> · 0:55 · <a href="https://www.youtube.com/watch?v=uhGE2vjovBQ" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>The Best Way to Defend the Mat Return</strong> · 2:20 · <a href="https://www.youtube.com/watch?v=iyCDzxNfthI" rel="noopener">Watch on YouTube</a></p>
 
 </div>
 

@@ -180,12 +180,12 @@ description: "Learn to attack the Kimura from Knee on Belly. Step-by-step guide 
     {
       "@type": "VideoObject",
       "position": 1,
-      "name": "Kimura Setup From Knee on Belly Using the Arm Trap",
-      "description": "Kimura from Knee on Belly (Attacker) film study: Kimura Setup From Knee on Belly Using the Arm Trap.",
-      "thumbnailUrl": "https://i.ytimg.com/vi/bKEhbrZaS7Y/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/bKEhbrZaS7Y",
-      "url": "https://www.youtube.com/watch?v=bKEhbrZaS7Y",
-      "duration": "PT31S"
+      "name": "Kimura Attack from Knee on Belly",
+      "description": "Kimura from Knee on Belly (Attacker) film study: Kimura Attack from Knee on Belly.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/2Ty8e7i4T40/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/2Ty8e7i4T40",
+      "url": "https://www.youtube.com/watch?v=2Ty8e7i4T40",
+      "duration": "PT97S"
     },
     {
       "@type": "VideoObject",
@@ -234,9 +234,9 @@ Attacking the Kimura from Knee on Belly requires understanding how to weaponize 
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=bKEhbrZaS7Y)
+![](https://www.youtube.com/watch?v=2Ty8e7i4T40)
 
-<p class="clip-credit"><strong>Kimura Setup From Knee on Belly Using the Arm Trap</strong> · 0:31 · <a href="https://www.youtube.com/watch?v=bKEhbrZaS7Y" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Kimura Attack from Knee on Belly</strong> · 1:37 · <a href="https://www.youtube.com/watch?v=2Ty8e7i4T40" rel="noopener">Watch on YouTube</a></p>
 
 </div>
 

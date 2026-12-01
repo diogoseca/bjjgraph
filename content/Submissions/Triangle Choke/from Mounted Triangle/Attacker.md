@@ -186,6 +186,16 @@ description: "Learn to finish the triangle choke from mounted triangle. Step-by-
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "Triangle from Mount",
+      "description": "Triangle Choke from Mounted Triangle (Attacker) film study: Triangle from Mount.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/kJl4h31H4Lk/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/kJl4h31H4Lk?start=215",
+      "url": "https://www.youtube.com/watch?v=kJl4h31H4Lk",
+      "duration": "PT317S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "Escape the Mount and Punish Your Opponent with a Mounted Triangle - Brazilian\u2026",
       "description": "Triangle Choke from Mounted Triangle (Attacker) film study: Escape the Mount and Punish Your Opponent with a Mounted Triangle - Brazilian\u2026.",
       "thumbnailUrl": "https://i.ytimg.com/vi/8f6rsOtI_HU/hqdefault.jpg",
@@ -195,7 +205,7 @@ description: "Learn to finish the triangle choke from mounted triangle. Step-by-
     },
     {
       "@type": "VideoObject",
-      "position": 2,
+      "position": 3,
       "name": "Triangle to reverse triangle and back to finish   short",
       "description": "Triangle Choke from Mounted Triangle (Attacker) film study: Triangle to reverse triangle and back to finish   short.",
       "thumbnailUrl": "https://i.ytimg.com/vi/XWR8C2xp1SU/hqdefault.jpg",
@@ -227,6 +237,14 @@ Finishing the triangle choke from mounted triangle demands precise angle control
 
 <p class="section-subtitle">Watch Triangle Choke from Mounted Triangle (Attacker) in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=kJl4h31H4Lk&start=215)
+
+<p class="clip-credit"><strong>Triangle from Mount</strong> · 5:17 · <a href="https://www.youtube.com/watch?v=kJl4h31H4Lk&t=215s" rel="noopener">Watch on YouTube from 3:35</a></p>
+
+</div>
 
 <div class="film-clip">
 

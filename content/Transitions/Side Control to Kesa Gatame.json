@@ -598,12 +598,21 @@
     ],
     "clips": [
       {
+        "id": "LyJhcKUYa4Y",
+        "title": "BJJ Blocking Scarf Hold Transition from Bottom Side Control Tutorial",
+        "channel": "Stuart Tomlinson",
+        "duration": 165,
+        "vertical": false,
+        "start": 63,
+        "front": true,
+        "verified": "2026-12-01"
+      },
+      {
         "id": "2M_6VytUaus",
         "title": "Kesa Gatame escape",
         "channel": "SBG Australia",
         "duration": 42,
-        "vertical": false,
-        "front": true
+        "vertical": false
       },
       {
         "id": "fvp5_BVEtLg",

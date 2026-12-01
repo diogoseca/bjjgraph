@@ -46,12 +46,12 @@ description: "Master the Kimura from Half Guard in BJJ. Complete guide with safe
     {
       "@type": "VideoObject",
       "position": 1,
-      "name": "BJJ | How To Kimura From Bottom Half Guard",
-      "description": "Kimura from Half Guard film study: BJJ | How To Kimura From Bottom Half Guard.",
-      "thumbnailUrl": "https://i.ytimg.com/vi/5F3ZM01oPVo/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/5F3ZM01oPVo",
-      "url": "https://www.youtube.com/watch?v=5F3ZM01oPVo",
-      "duration": "PT41S"
+      "name": "Kimura Trap from Bottom Half Guard",
+      "description": "Kimura from Half Guard film study: Kimura Trap from Bottom Half Guard.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/_sOOFebck4s/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/_sOOFebck4s",
+      "url": "https://www.youtube.com/watch?v=_sOOFebck4s",
+      "duration": "PT231S"
     },
     {
       "@type": "VideoObject",
@@ -117,9 +117,9 @@ The **Kimura from Half Guard** is one of the most versatile shoulder locks in Br
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=5F3ZM01oPVo)
+![](https://www.youtube.com/watch?v=_sOOFebck4s)
 
-<p class="clip-credit"><strong>BJJ | How To Kimura From Bottom Half Guard</strong> · 0:41 · <a href="https://www.youtube.com/watch?v=5F3ZM01oPVo" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Kimura Trap from Bottom Half Guard</strong> · 3:51 · <a href="https://www.youtube.com/watch?v=_sOOFebck4s" rel="noopener">Watch on YouTube</a></p>
 
 </div>
 
