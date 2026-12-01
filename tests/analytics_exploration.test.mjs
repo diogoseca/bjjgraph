@@ -11,7 +11,10 @@ const assert = new Proxy(nodeAssert, { get: (target, key) => typeof target[key] 
   ? (...args) => { assertions++; return target[key](...args); } : target[key] });
 after(() => { console.log(`asserted analytics_exploration: ${assertions} assertions (no optional dependencies or skips)`); nodeAssert.ok(assertions > 0); });
 const source = readFileSync(new URL("../neural/src/app.src.jsx", import.meta.url), "utf8");
-const readerSource = readFileSync(new URL("../neural/src/reader.src.js", import.meta.url), "utf8");
+// METER1 (v1.338.0): reader.src.js imports the meter module, which imports the deck-name helper. `new Function` takes no import,
+// so the three are inlined here in import order, their import lines removed (the bundle does the same joining).
+const readerSource = ["../neural/src/wire-keys.src.js", "../neural/src/meter.src.js", "../neural/src/reader.src.js"]
+  .map((p) => readFileSync(new URL(p, import.meta.url), "utf8").replace(/^import .*$/gm, "")).join("\n");
 const Component = new Function("DCLogic", "React", knowledgeSource + "\n" + source + "\nreturn Component;")(class {}, { createRef: () => ({ current: null }) });
 const { Reader, ROLES } = new Function(readerSource.replace(/^export /gm, "") + "\nreturn { Reader, ROLES };")();
 const exploration = events => events.filter(([name]) => /^neural_(node_opened|connection_followed|side_crossed)$/.test(name));

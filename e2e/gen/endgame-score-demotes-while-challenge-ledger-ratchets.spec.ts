@@ -85,7 +85,8 @@ test("demoting recalled decks drops score and crowns while master-three, its rat
     const deck = FLASH.decks[k]
     expect(deck?.cards?.length, `${k} deck exists with 8 cards`).toBe(8)
     stage[k] = {}
-    for (const c of deck.cards) stage[k][qhash(c.q)] = 3
+    // a card is filed under its KEY: its `k` when it carries one (a reworded card keeps its key, CARD1-S2), else its text's hash
+    for (const c of deck.cards) stage[k][/^[0-9a-f]{8}$/.test(c.k ?? "") ? c.k : qhash(c.q)] = 3
     cardTotal += deck.cards.length
   }
   expect(cardTotal, "32 recall-proven cards — clears brown.recall-thirty's 30 at boot").toBe(32)
@@ -235,7 +236,7 @@ test("demoting recalled decks drops score and crowns while master-three, its rat
       const a = (window as any).__neural
       const stages: number[] = []
       for (const k of keys as string[])
-        for (const c of a._cardsOf(a.flashcards.decks[k]) || []) stages.push(a._bumpStage(k, c.q, -1))
+        for (const c of a._cardsOf(a.flashcards.decks[k]) || []) stages.push(a._bumpStage(k, c, -1))
       const snap = a._challengeSnapshot()
       return {
         stages,

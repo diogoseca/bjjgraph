@@ -98,7 +98,7 @@ description: "Learn how to execute the Knee Shield to Closed Guard recovery as t
     },
     {
       "@type": "Question",
-      "name": "What is the most common reason this transition fails at the intermediate level?",
+      "name": "Knee Shield to Closed Guard: why does it most often fail?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The most common failure is releasing the knee shield frame too early during the extraction attempt. Practitioners retract the knee shield before their bottom leg is fully free, which allows the opponent to drive forward and flatten the position into an inferior half guard. The knee shield must remain active as a barrier until the extraction is complete and both legs can immediately close around the opponent."

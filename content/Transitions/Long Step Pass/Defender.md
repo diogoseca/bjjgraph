@@ -56,7 +56,7 @@ description: "How to defend against Long Step Pass in BJJ. Recognition cues, def
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest recognition cue that a Long Step Pass is being initiated?",
+      "name": "Long Step Pass: what is the earliest sign it is starting?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is the passer angling their body approximately 45 degrees to one side while pushing your knees down and away from center. This angle creation precedes the actual long step and provides the critical window for inserting defensive frames. Secondary cues include the passer's weight shifting to their lead leg and their rear foot repositioning for a deep lateral step."
@@ -64,7 +64,7 @@ description: "How to defend against Long Step Pass in BJJ. Recognition cues, def
     },
     {
       "@type": "Question",
-      "name": "Why is the knee shield the most effective single defensive structure against the Long Step Pass?",
+      "name": "Long Step Pass: what makes the knee shield your best defense?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The knee shield creates a structural barrier between your body and the passer that cannot be easily compressed with pressure alone. It prevents the passer from achieving chest-to-chest contact, which is the foundation of the Long Step Pass's effectiveness. The knee shield also controls distance, creates angles for guard recovery, and provides a platform for follow-up sweeps if the passer tries to force through it."
@@ -72,7 +72,7 @@ description: "How to defend against Long Step Pass in BJJ. Recognition cues, def
     },
     {
       "@type": "Question",
-      "name": "They landed the long step and are getting the crossface: what is your last-resort defense?",
+      "name": "Long Step Pass, crossface coming: what is your last-resort defense?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When the crossface is being established, immediately get your near-side forearm across the passer's throat or under their chin to create a frame that prevents full crossface completion. Simultaneously begin hip escaping toward the passer's legs (not away from them) to create angle. Use your far hand to fight for an underhook or frame on their far shoulder. Your goal shifts from preventing the pass to recovering half guard by inserting your near knee between their legs before they can circle to full side control."
@@ -80,7 +80,7 @@ description: "How to defend against Long Step Pass in BJJ. Recognition cues, def
     },
     {
       "@type": "Question",
-      "name": "How do you exploit the passer's forward weight commitment to set up a sweep counter?",
+      "name": "Long Step Pass, their weight comes forward: what sets up your sweep?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When the passer commits weight forward during the long step, their base becomes narrow in the lateral direction. Insert a butterfly hook with your near leg under their thigh and use their forward momentum combined with an underhook to elevate and off-balance them to the side. The timing must coincide with the stepping motion when both the passer's weight and momentum are directed forward and down. If you have collar access, a collar drag combined with the butterfly hook creates an even stronger sweeping vector."
@@ -88,7 +88,7 @@ description: "How to defend against Long Step Pass in BJJ. Recognition cues, def
     },
     {
       "@type": "Question",
-      "name": "Which grip fighting priorities keep them from ever initiating the Long Step Pass?",
+      "name": "Long Step Pass: which grips do you fight first to stop it starting?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "First priority is preventing the passer from controlling both of your knees or pants simultaneously, as this is the grip configuration that enables the angle creation. Use two-on-one grip breaks immediately when they grab your pants. Second priority is maintaining at least one foot on their hip to control distance and prevent them from closing the gap needed for the long step. Third priority is controlling one of their sleeves or wrists to limit their grip options and prevent them from establishing crossface or underhook control during the pass attempt."

@@ -13,6 +13,9 @@
 //    under scripts/ is hashed and compared; a hit names the file and line, never the name. THREE FILES KEEP NAMES ON PURPOSE,
 //    listed below with why (each is a decision of its own, not this guard's): a hit there is counted, never a failure.
 //    Mutants: the old "Add/Improve flashcards" heading back → the first test red; the removed style line back → the second.
+// 3. SHARE1 (v1.336.0): the three playable prompts tell the bot to name the position or move first in every NEW question.
+//    Their required-topic lists, with examples that never named the move, wrote the same question on many decks with
+//    different answers (75 texts on 1 Dec 2026). Mutant: the line removed from one prompt → the first test red.
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync, readdirSync, statSync } from "node:fs";
@@ -35,13 +38,20 @@ test("the content bot's flashcards sections keep every existing question and onl
       sections.push({ prompt: m[1], heading: lines[i], body: lines.slice(i, j).join("\n") });
     }
   }
+  let named = 0;
   assert.ok(sections.length >= 4, `premise: the four flashcards sections found (positions, transitions, submissions, principles): ${sections.length}`);
   for (const s of sections) {
     assert.doesNotMatch(s.heading, /improve/i, `${s.prompt}: its flashcards heading tells the bot to improve existing cards: "${s.heading}"`);
     assert.doesNotMatch(s.body, /(improve|rewrite|reword|rephrase|shorten)\s+(the\s+)?(existing\s+)?(flashcards?|questions?)/i, `${s.prompt}: its flashcards section asks for existing questions to be changed`);
     assert.match(s.body, /KEEP every existing flashcard's `question` EXACTLY as it is written/, `${s.prompt}: the keep rule`);
     assert.match(s.body, /70 characters or fewer/, `${s.prompt}: the soft target for new questions`);
+    // SHARE1 (v1.336.0): a deck's new question names its move first, so no two decks ask the same words for two facts
+    if (/^(POSITION|TRANSITION|SUBMISSION)_PROMPT$/.test(s.prompt)) {
+      named++;
+      assert.match(s.body, /names the position or move it is about first, then a colon/, `${s.prompt}: new questions name their move first (SHARE1)`);
+    }
   }
+  assert.equal(named, 3, "premise: the three playable prompts' flashcards sections (positions, transitions, submissions)");
 });
 
 // the removed names' SHA-256, each lowercased "first last" (taken from the removed lines' git blobs, never written here)

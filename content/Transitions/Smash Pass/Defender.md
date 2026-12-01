@@ -56,7 +56,7 @@ description: "How to defend the Smash Pass in BJJ. Recognition cues, defensive f
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Defending a smash pass from half guard bottom, what is your top defensive priority?",
+      "name": "Smash Pass, defending from bottom: what is your main priority?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The single most important priority is maintaining your side angle and preventing being flattened onto your back. Once your shoulders are pinned flat to the mat, the top player's crossface pressure becomes maximally effective and your hip mobility is severely compromised. All subsequent defensive options depend on maintaining enough side angle to create frames, generate hip escape movement, and threaten offensive counters. Fighting to stay on your side should take priority over every other defensive action."
@@ -64,7 +64,7 @@ description: "How to defend the Smash Pass in BJJ. Recognition cues, defensive f
     },
     {
       "@type": "Question",
-      "name": "Why is passive guard retention ineffective against a well-executed smash pass?",
+      "name": "Smash Pass: why does passive guard retention fail against it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Passive guard retention fails because the smash pass is specifically designed to systematically dismantle static defensive structures through incremental pressure. A passive defender allows the top player to address one frame at a time without urgency - clearing the knee shield, then establishing crossface, then flattening, then controlling the inside leg. Without offensive threats forcing the top player to react defensively, they can dedicate full attention to each passing stage. Active offense through sweep attempts and back take entries creates dilemmas that disrupt the passer's methodical progression."
@@ -72,7 +72,7 @@ description: "How to defend the Smash Pass in BJJ. Recognition cues, defensive f
     },
     {
       "@type": "Question",
-      "name": "A deep crossface is flattening you in half guard. Highest-percentage defensive response?",
+      "name": "Smash Pass, a deep crossface is flattening you: what's your best move?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "With a deep crossface already established, your highest-percentage response is to frame against their far hip with your near-side arm while hip escaping away from them to create enough space to re-insert your knee shield. Simultaneously, use your far-side hand to fight the crossface at their wrist or forearm. If you cannot strip the crossface, transitioning to deep half guard by ducking under their chest and securing their far leg gives you a new defensive platform with strong sweep options. The key is acting immediately rather than accepting the flattened position."
@@ -80,7 +80,7 @@ description: "How to defend the Smash Pass in BJJ. Recognition cues, defensive f
     },
     {
       "@type": "Question",
-      "name": "When during the smash pass sequence is the top player most vulnerable to being swept?",
+      "name": "Smash Pass: when are they most open to being swept?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The top player is most vulnerable during two specific moments: first, when they commit their free hand to push down your knee shield, because this removes one of their posting points and narrows their base. Second, during the leg extraction phase when they shift weight backward to walk their trapped leg free, which compromises their forward pressure and creates a gap in their control. Both moments involve the top player transitioning between control positions, temporarily reducing their base stability and creating windows for sweep entries."
@@ -88,7 +88,7 @@ description: "How to defend the Smash Pass in BJJ. Recognition cues, defensive f
     },
     {
       "@type": "Question",
-      "name": "How does defending a smash pass differ from defending a knee slice from half guard bottom?",
+      "name": "Smash Pass: how does defending it differ from defending a Knee Slice?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Against the smash pass, defense centers on preventing the crossface, maintaining side angle, and using frames to manage the slow progressive pressure. The defender has more time to react but must be proactive to avoid being incrementally crushed. Against the knee slice, defense requires faster reactions because the pass uses speed and angle changes rather than pressure. Knee slice defense focuses on blocking the knee cut with frames at the hip and maintaining inside leg hooks to prevent the knee from crossing. The smash pass defender needs endurance and frame management; the knee slice defender needs timing and hip mobility."

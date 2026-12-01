@@ -516,7 +516,7 @@
     ],
     "flashcards": [
       {
-        "question": "What single defensive action best stops a shrimp escape from your side control?",
+        "question": "Side Control: what single action best stops their shrimp escape?",
         "answer": "Maintaining heavy crossface pressure is the most critical defensive action because it prevents the opponent from turning onto their near-side hip, which is the essential prerequisite for any effective shrimp. Without the ability to rotate their hips, the shrimp becomes structurally impossible regardless of how strong their leg drive is. The crossface creates a wedge that pins their head and shoulders flat, denying the rotation needed to generate angular hip movement. All other defensive elements—hip pressure, following movement, blocking knee insertion—become secondary when the crossface is properly maintained.",
         "answer_line": "Maintain heavy crossface pressure",
         "distractors": {
@@ -527,10 +527,11 @@
           "trap": [
             "Ease pressure to switch hips"
           ]
-        }
+        },
+        "id": "ff27e2f4"
       },
       {
-        "question": "They shrimped and are inserting a knee shield — what is your immediate priority on top?",
+        "question": "Side Control, they shrimp and insert a knee shield: what comes first?",
         "answer": "Your immediate priority is to drive your near-side hip into the space between your bodies to block the knee insertion before it crosses your centerline. Simultaneously, drive your shoulder forward and downward to collapse any remaining space. If the knee is partially inserted, use your hand to control their shin and push it back down while re-establishing hip-to-hip pressure. Speed is critical here—once the knee shield is fully established, re-passing becomes a separate and more difficult task than simply maintaining side control through prevention.",
         "answer_line": "Drive near hip in to block knee",
         "distractors": {
@@ -541,10 +542,11 @@
           "trap": [
             "Back off and reset your base"
           ]
-        }
+        },
+        "id": "15899a0f"
       },
       {
-        "question": "How do you adjust your weight on top as they build frames for a shrimp escape?",
+        "question": "Side Control top, they frame to shrimp: how do you adjust?",
         "answer": "Shift your weight distribution lower by driving your hips downward into their hips rather than keeping weight primarily on their upper body. This denies the hip space needed for the shrimp. Simultaneously, use your near-side arm to control their framing elbow—either by pinning it to their body or redirecting their frame angle away from the effective pushing direction. Your chest weight should increase on their shoulder and face through the crossface while your hips sink heavily onto their pelvis, creating two anchor points that resist both the turning and the lateral hip movement.",
         "answer_line": "Sink hips low, control framing elbow",
         "distractors": {
@@ -555,10 +557,11 @@
           "trap": [
             "Lighten pressure to look for a pass"
           ]
-        }
+        },
+        "id": "dce8ef1e"
       },
       {
-        "question": "When is the optimal time to transition to mount during your opponent's shrimp escape attempt?",
+        "question": "Side Control, they shrimp: when is the best moment to take mount?",
         "answer": "The optimal moment is during the bridge phase of their shrimp—when they lift their hips off the mat to unweight for lateral movement. At this instant, their hips are elevated and mobile, creating space for your knee to slide across their waist. The bridge is necessary for their escape but simultaneously creates vulnerability to mount transition. You must recognize the bridge initiation immediately and move perpendicular to their intended shrimp direction, sliding your knee over before they can turn and move laterally. Waiting too long means they complete the turn and the mount window closes.",
         "answer_line": "During their bridge, hips unweighted",
         "distractors": {
@@ -569,10 +572,11 @@
           "trap": [
             "Wait until the shrimp fully lands"
           ]
-        }
+        },
+        "id": "841eda04"
       },
       {
-        "question": "They chain rapid shrimps and you can't stay connected — what systemic fix stops this?",
+        "question": "Side Control, chained shrimps shake you off: what's the best fix?",
         "answer": "The systemic adjustment is to address the root cause rather than chasing individual shrimps. First, improve your initial crossface to prevent the hip rotation that enables effective shrimping. Second, control their near-side elbow to deny frame re-establishment between shrimps. Third, rather than following multiple shrimps laterally, transition your pressure angle—switch to north-south or walk your body toward their head to change the dynamic entirely. The opponent is exploiting your pattern of lateral following; breaking that pattern with a positional transition forces them to abandon the shrimp chain and address your new angle.",
         "answer_line": "Switch angle instead of chasing",
         "distractors": {
@@ -583,7 +587,8 @@
           "trap": [
             "Post far hand to block the hips"
           ]
-        }
+        },
+        "id": "4e363183"
       }
     ],
     "training_progressions": [

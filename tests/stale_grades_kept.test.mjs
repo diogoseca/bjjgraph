@@ -30,7 +30,7 @@ import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { ngProgressPracticeKey, ngProgressGoneParse } from "../neural/src/progress-owner.src.js";
 import { ngRatingShare } from "../neural/src/rating.src.js";
-import { ngKnowledgeQuestionHash } from "../neural/src/knowledge-profile.src.js";
+import { ngKnowledgeQuestionHash, ngKnowledgeCardKey } from "../neural/src/knowledge-profile.src.js";
 import { knowledgeSource } from "./_knowledge_profile_harness.mjs";
 import { ratingLiveFiles } from "./_rating_fixture.mjs";
 
@@ -81,7 +81,7 @@ function land(a, key) { const d = a.flashcards.decks[key]; d.cards = CARDS[key].
 const probe = boot({});
 const U = probe._ratingGame("gi");
 const D = Object.keys(probe.flashcards.decks).filter((k) => typeof U.deckUnit.get(k) === "number" && CARDS[k] && CARDS[k].cards.length >= 6).sort()[0];
-const live = CARDS[D].cards.slice(0, 3).map((c) => ngKnowledgeQuestionHash(c.q));
+const live = CARDS[D].cards.slice(0, 3).map((c) => ngKnowledgeCardKey(c));
 const stale = [0, 1, 2].map((i) => ngKnowledgeQuestionHash("a question this deck no longer holds " + i));
 const day = probe._epochDay();
 const record = () => ({
@@ -98,7 +98,7 @@ const seen = (a) => {
 test("CARD1-S0 premise: a weighed deck, three live grades, three stale", () => {
   assert.ok(D, "a deck the gi table weighs");
   assert.equal(new Set([...live, ...stale]).size, 6);
-  assert.ok(stale.every((qh) => !CARDS[D].cards.some((c) => ngKnowledgeQuestionHash(c.q) === qh)), "the stale questions are not the deck's");
+  assert.ok(stale.every((qh) => !CARDS[D].cards.some((c) => ngKnowledgeCardKey(c) === qh)), "the stale questions are not the deck's");
 });
 
 test("CARD1-S0: the deck lands: the grades are kept, marked on the DEVICE, never in the record; every number as the twin's", () => {

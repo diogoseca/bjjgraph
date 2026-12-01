@@ -62,7 +62,7 @@ description: "How to defeat Knee Shield Retention in BJJ. Recognition cues, pass
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why is angling your body at 45 degrees more effective than driving straight into the knee shield?",
+      "name": "Knee Shield Pass: what body angle best gets you past the shield?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The knee shield operates as a structural frame that is strongest when force is applied perpendicular to the shin. By angling at 45 degrees, you redirect the force vector so it slides along the shin rather than being stopped by it. This reduces the frame's structural advantage and allows your body weight to progress past the barrier rather than stacking directly into it. The oblique angle also creates passing lanes that don't exist when facing the shield head-on."
@@ -70,7 +70,7 @@ description: "How to defeat Knee Shield Retention in BJJ. Recognition cues, pass
     },
     {
       "@type": "Question",
-      "name": "What should your first priority be before attempting to collapse or bypass the knee shield?",
+      "name": "Knee Shield Pass: what is your first priority?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Your first priority is winning the upper body grip battle, specifically establishing crossface or collar control while stripping the bottom player's controlling grips on your sleeves or wrists. The knee shield works as part of a coordinated system where their arm control supports the shield structure. Without neutralizing their grips first, the bottom player can adjust their shield angle and recover from any progress you make against the physical barrier. Grip dominance transforms the shield from an active defense into a static frame you can systematically dismantle."
@@ -78,7 +78,7 @@ description: "How to defeat Knee Shield Retention in BJJ. Recognition cues, pass
     },
     {
       "@type": "Question",
-      "name": "Passing knee shield, they keep redirecting the shield to your attack angle: how do you break it?",
+      "name": "Knee Shield Pass, the shield keeps following you: how do you beat it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "A dynamically adjusting shield indicates strong hip mobility from the bottom player. To break this pattern, control their shield leg at the ankle or knee with one hand to physically limit their ability to redirect. Simultaneously apply crossface pressure to limit their ability to see and react to your movement. If they are tracking your movement with the shield, feint a pass in one direction to draw the shield that way, then explosively change direction to the opposite side before they can readjust. You can also grab their shield foot and physically redirect it rather than trying to go around it."
@@ -86,7 +86,7 @@ description: "How to defeat Knee Shield Retention in BJJ. Recognition cues, pass
     },
     {
       "@type": "Question",
-      "name": "Passing knee shield, when should you stand and disengage instead of passing on the ground?",
+      "name": "Knee Shield Pass: when is it safe to stand up and disengage?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Stand up when repeated ground-based attempts have failed and the bottom player has established strong retention with coordinated shield and grip control. Standing changes the entire dynamic by removing your body from their shield's effective range and creating new passing angles. However, standing must be done with control of their legs to prevent X-guard or single leg X entries. Grab their pants or hook their legs before standing, and immediately threaten toreando or leg drag passes that exploit the new standing angle before they can adapt their retention system to the vertical threat."
@@ -94,7 +94,7 @@ description: "How to defeat Knee Shield Retention in BJJ. Recognition cues, pass
     },
     {
       "@type": "Question",
-      "name": "How do you prevent the bottom player from converting successful retention into an offensive sweep?",
+      "name": "Knee Shield Pass: how do you keep from getting swept?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Maintain a wide base at all times with your knees spread beyond their hip width to resist hip bump and elevation sweeps. Never fully commit your weight forward into the shield because the bottom player can redirect that momentum underneath them for sweeps like the Old School or lumberjack. Keep one hand posted or ready to post if you feel your base being compromised. If they begin threatening a sweep, immediately abandon the pass attempt and re-establish your base before they can complete the reversal. It is better to reset and try again than to lose the position entirely to a sweep."

@@ -739,7 +739,7 @@
         }
       },
       {
-        "question": "How do you manage energy expenditure during extended standing exchanges that last beyond 60 seconds?",
+        "question": "Standing Position past 60 seconds: how do you manage your energy?",
         "answer": "Energy management requires cycling between active and passive phases. During passive phases, maintain a neutral stance with relaxed grip hands and use minimal footwork to maintain position. During active phases, commit fully to grip sequences or attack entries for 5-10 second bursts. Avoid constant isometric grip tension by using a catch-and-release grip fighting approach where you break grips immediately rather than fighting sustained grip battles. Breathe rhythmically and avoid holding your breath during exchanges. If fatigue builds, consider pulling guard to a strong position rather than fighting exhausted on the feet.",
         "answer_line": "Cycle active bursts, passive rest",
         "distractors": {
@@ -750,10 +750,11 @@
           "trap": [
             "Pull guard every time you tire"
           ]
-        }
+        },
+        "id": "ce8301cf"
       },
       {
-        "question": "Standing: they break your grips and circle to your weak side — how do you recover position?",
+        "question": "Standing, they break grips and circle to your weak side: what now?",
         "answer": "Immediately re-center by pivoting on your lead foot to face the opponent squarely, denying them the angle advantage. Re-establish hand contact by extending your lead hand as a frame or post against their near shoulder or collar to reestablish distance control. Use your rear hand to fight for a secondary grip while circling your feet to match their movement pattern. Avoid chasing them with lunging steps, which compromise your base. Instead, use short shuffling steps that maintain your stance width and balance. Once facing them squarely, restart your grip fighting sequence from a neutral position.",
         "answer_line": "Pivot to square up, re-post hand",
         "distractors": {
@@ -764,7 +765,8 @@
           "trap": [
             "Turn your back to reset"
           ]
-        }
+        },
+        "id": "fe712010"
       },
       {
         "question": "What are the three most common standing base and posture errors, and why is each dangerous?",
@@ -1177,7 +1179,7 @@
         }
       },
       {
-        "question": "How do you manage energy expenditure during extended standing exchanges that last beyond 60 seconds?",
+        "question": "Standing Position past 60 seconds: how do you manage your energy?",
         "answer": "Energy management requires cycling between active and passive phases. During passive phases, maintain a neutral stance with relaxed grip hands and use minimal footwork to maintain position. During active phases, commit fully to grip sequences or attack entries for 5-10 second bursts. Avoid constant isometric grip tension by using a catch-and-release grip fighting approach where you break grips immediately rather than fighting sustained grip battles. Breathe rhythmically and avoid holding your breath during exchanges. If fatigue builds, consider pulling guard to a strong position rather than fighting exhausted on the feet.",
         "answer_line": "Cycle active bursts, passive rest",
         "distractors": {
@@ -1188,10 +1190,11 @@
           "trap": [
             "Hold your breath through scrambles"
           ]
-        }
+        },
+        "id": "ce8301cf"
       },
       {
-        "question": "Standing: they break your grips and circle to your weak side — how do you recover position?",
+        "question": "Standing, they break grips and circle to your weak side: what now?",
         "answer": "Immediately re-center by pivoting on your lead foot to face the opponent squarely, denying them the angle advantage. Re-establish hand contact by extending your lead hand as a frame or post against their near shoulder or collar to reestablish distance control. Use your rear hand to fight for a secondary grip while circling your feet to match their movement pattern. Avoid chasing them with lunging steps, which compromise your base. Instead, use short shuffling steps that maintain your stance width and balance. Once facing them squarely, restart your grip fighting sequence from a neutral position.",
         "answer_line": "Pivot to square up, re-post hand",
         "distractors": {
@@ -1202,7 +1205,8 @@
           "trap": [
             "Turn your back to reset"
           ]
-        }
+        },
+        "id": "fe712010"
       },
       {
         "question": "What are the three most common standing base and posture errors, and why is each dangerous?",
@@ -1231,7 +1235,7 @@
   },
   "flashcards_position": [
     {
-      "question": "What structural features define Standing Position and separate it from ground positions?",
+      "question": "Standing Position: what sets it apart from ground positions?",
       "answer": "The Standing Position is defined by both grapplers upright with feet as the only mat contact, on mobile two-legged bases with no dominant control established. Because neither player has established dominant control, the configuration is symmetric and neutral: both have equal access to offense and both carry equal risk of being off-balanced. Since the center of gravity is high and supported only by the feet, small disruptions in base translate quickly into falls or takedowns, which is why footwork and posture dominate the exchange. This contrasts sharply with ground positions where contact area is large, the base is low, and control hierarchies are already established.",
       "distractors": {
         "plausible": [
@@ -1242,7 +1246,8 @@
           "Reach tall for grips first"
         ]
       },
-      "answer_line": "Both upright, mobile two-foot base"
+      "answer_line": "Both upright, mobile two-foot base",
+      "id": "d73eefbc"
     },
     {
       "question": "Why is Standing Position scored as neutral and worth zero points?",

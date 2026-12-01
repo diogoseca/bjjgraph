@@ -92,7 +92,7 @@ description: "How to execute Single Leg X Transition in BJJ. Attacking perspecti
     },
     {
       "@type": "Question",
-      "name": "When is the optimal timing window to attempt this transition?",
+      "name": "Single Leg X Transition: when should you try it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The optimal window opens when the opponent shifts their weight forward toward your trapped leg, narrows their base attempting to engage, or steps toward you to initiate a pass. Their forward pressure loads weight onto the leg you are attacking, which actually assists the entry. Also effective when they attempt to step over your guard, as this commits their leg into your threading range and momentarily compromises their base."
@@ -100,7 +100,7 @@ description: "How to execute Single Leg X Transition in BJJ. Attacking perspecti
     },
     {
       "@type": "Question",
-      "name": "What is the most critical hip position during this transition and why?",
+      "name": "Single Leg X Transition: where must your hip be?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Your hip must remain tight against the back of opponent's trapped thigh throughout the entire transition. Zero space between your hip bone and their leg is the standard. This tight connection prevents leg extraction by eliminating the slack they need to pull free, and it creates the mechanical leverage needed for both control and subsequent sweeping or submission attacks. Loose hip positioning is the single most common cause of failed entries."

@@ -6,6 +6,11 @@
 // v1.253.0 (owner, U114 a, 2026-11-09: "retire those 2 components"): the article's ✕ and the shelf were the only writers of readerBook,
 // landMap and landFeedback, so those three are never read again either: a saved "off" can strand nobody. The article-away map view,
 // hiding the map and hiding the game's feedback went with them (his call).
+import { NG_METER, NG_METER_PAGE, ngMeterYM, ngMeterMonth, ngMeterSite, ngMeterRead, ngMeterAdd, ngMeterHalf, ngMeterCounts, ngMeterCards, ngMeterCardsLine } from "./meter.src.js";
+// METER1: the session replay and autocapture skip any element carrying the app's no-capture class (`NG_NO_CAPTURE` in app.src.jsx,
+// the same string; the eager constant cannot reach this bundle), so the meter's count line and its wall's panel are never recorded.
+const NO_CAPTURE = "ph-no-capture";
+let meterSaid = false;   // the meter's fail-open warning, said once a page (`meterFault`)
 const GAME_KEYS = { film: "landFilm", card: "landCard", hand: "landHand" };
 const CONTENT = /^\/(Positions|Transitions|Submissions|Principles|Learning|Systems)(?:\/|$)/i;
 const ROLES = /\/(Top|Bottom|Attacker|Defender)$/i;
@@ -174,6 +179,15 @@ export async function installReader(app) {
   };
   const attempt = app.enterAttempt;
   app.enterAttempt = function (...args) { reader.beginPlay(); return attempt.apply(this, args); };
+  // METER1: the allowance's one config, where journeys read it and flip `countRollLandings` both ways (reading-meter.spec.ts),
+  // and its counters (`_meterStat`: decisions made with the meter on, pages counted, walls built, faults it fell open on), which
+  // every meter journey asserts so that none can pass with the meter doing nothing.
+  // A grade, or a deck landing, can master a page: a walled one opens in place (`unwall`). A counted one gives its credit back by
+  // itself: the count is read as the opened pages NOT mastered now (`meter`), so nothing needs writing when a deck is learned.
+  app._meterCfg = NG_METER;
+  app._meterStat = app._meterStat || { decided: 0, counted: 0, walled: 0, free: 0, faults: 0 };
+  const knowledge = app._publishKnowledge;
+  app._publishKnowledge = function (...args) { const result = knowledge.apply(this, args); reader.unwall(); return result; };
   const apply = app._applyLayers;
   app._applyLayers = function (...args) { const result = apply.apply(this, args); reader.sync(); return result; };
   const deck = app.setDeckOpen;
@@ -327,7 +341,10 @@ class Reader {
     this.resize.observe(this.root);
     this.resize.observe(this.head);
   }
-  gameInput(event) { return event.composedPath().includes(this.game); }
+  // METER1 (the review of PR #479, F1): the wall's action is the game's, not reading. As reading, its press and its focus declined
+  // the landing's question (`readingInteraction` -> `_declineLandQ`) on a page a map tap had walled: "Keep playing" spent the very
+  // question that would earn the page.
+  gameInput(event) { const path = event.composedPath(); return path.includes(this.game) || !!this.meterAction && path.includes(this.meterAction); }
   extract(doc) {
     const article = doc.querySelector("article");
     if (!article) throw new Error("This page has no article.");
@@ -352,6 +369,10 @@ class Reader {
   cancel() { this.abort?.abort(); this.renderSerial++; if (this.root.dataset.readerReady !== "true") this.path = null; }
   async open({ path, intent, push }) {
     const url = new URL(path, location.href);
+    // METER1: the chosen-place mark (`_meterPick`, app.src.jsx) is spent by the first open after it, whatever that open shows, so
+    // it can never wait for a later landing a move reaches (`meter`)
+    const pick = this.app._meterPick;
+    this.app._meterPick = null;
     path = cleanPath(url.href);
     if (!intent && this.path === path) return;
     if (this.path !== path) {
@@ -370,7 +391,7 @@ class Reader {
       // Seat timestamps must use the frame clock's origin, never undefined.
       if (!Number.isFinite(this.app.now)) this.app.now = this.app.lastT || 0;
       try { this.app.rollFromPosition(hit.idx, true, hit.role, true); }   // an arrival: keeps a session the panel shows (REFSEARCH-2)
-      finally { this.seating = false; }
+      finally { this.seating = false; this.app._meterPick = null; }   // METER1: this open is the choice; its seat marks nothing more
       this.app._staged = this.app.currentPos;
       this.app._urlSeeded = true;
       this.app._refPage = false;
@@ -405,8 +426,11 @@ class Reader {
         if (roleLink) { context = record; guidePath = roleLink.pathname; guide = await this.page(guidePath, controller.signal); }
       }
       if (serial !== this.renderSerial || this.app.__ngDestroyed) return;
+      // METER1: decided once, here, for the page about to be shown (never for one that failed to load or was overtaken)
+      this.metered = this.meter(path, intent, hit, pick);
       this.app._writeUrl(push ? url : undefined, push && { ngReading: true });
-      this.render(record.title, guide, guidePath, context, hub);
+      this.render(...(this.last = [record.title, guide, guidePath, context, hub]));
+      this.whole = this.metered?.wall ? null : path;
       this.root.dataset.readerReady = "true";
       this.sync();
       // D-352: ready means laid out. A reference arrival's first layout moves the head (Study tools)
@@ -421,6 +445,87 @@ class Reader {
         button("Retry article", () => this.open({ path: url.href, intent, push }), { "data-reader-retry": "" }),
         element("a", { href: path, target: "_blank", rel: "noopener" }, "Open the original page in a new tab"));
     }
+  }
+  // METER1 (neural/src/meter.src.js says what counts and why). The verdict for one page: null = shown whole (off; not a metered kind;
+  // the page already on screen whole; a mastered page; a site in this month's opened or free list; a landing a played move reached,
+  // which joins the free list; a fault), else `{used}` (just counted: the month's count now) or `{wall, half, path}`. `pick`: the
+  // mark this open spent, the place a roll the PLAYER started started from (app.src.jsx `enterLand`), a chosen page like a reading
+  // open; the app's own starts (`startRoll`) leave no mark and are free like a move's landing (P11).
+  // `whole`: the page the reader last showed whole, so opening it again on purpose (its search hit, its Browse row) while it is
+  // on screen never turns it into a wall under the player. THE OPENED LIST IS NEVER TRIMMED (the re-check of PR #479, N1: a credit
+  // given back by deleting the site walled the very page it named on re-open, and walled it again after one wrong answer): a
+  // site in it stays open all month, whatever its mastery later does, and the count against the limit is the number of its sites
+  // NOT mastered NOW (ruling 2: 29 opened and one mastered are 29 used). Every throw, the storage's included, falls OPEN
+  // through `meterFault`.
+  meter(path, intent, hit, pick) {
+    const a = this.app, st = a._meterStat;
+    if (!(NG_METER.on || window.__NG_METER_VISIT__) || !NG_METER_PAGE.test(path)) return null;
+    try {
+      st.decided++;
+      const node = a.nodes[hit.idx], half = ngMeterHalf(a, hit), picked = a.nodes[pick], site = ngMeterSite(path);
+      const chosen = intent || NG_METER.countRollLandings || !!(node && picked && a.siteIdOf(picked.id) === a.siteIdOf(node.id));
+      // ONE COUNT RULE (`ngMeterCounts`, P9): a page whose site adds nothing to the count (mastered, either half) is never walled
+      if (path === this.whole || !ngMeterCounts(a, site)) { st.free++; return null; }
+      const store = window.localStorage, month = ngMeterMonth(a._epochDay()), s = ngMeterRead(store, month);
+      if (s.bad) this.meterFault("damaged");
+      if (s.p.includes(site) || s.f.includes(site)) { st.free++; return null; }
+      // a landing a played move reached: free, and free for the rest of the month (ruling 3)
+      if (!chosen) { ngMeterAdd(store, month, site, "f"); st.free++; return null; }
+      const used = s.p.filter(x => ngMeterCounts(a, x)).length;
+      if (used >= NG_METER.limit) { st.walled++; return { wall: 1, half, path }; }
+      ngMeterAdd(store, month, site, "p"); st.counted++;
+      return { used: used + 1 };
+    } catch (e) { this.meterFault("decide", e); return null; }
+  }
+  // THE METER FAILS OPEN AND SAYS SO (traps §6.6): counted for journeys (`_meterStat.faults`), and one console line a page.
+  meterFault(where, e) {
+    this.app._meterStat.faults++;
+    if (meterSaid) return;
+    meterSaid = true;
+    console.warn("[meter] fell open (" + where + "): the page is shown whole and nothing is counted", e || "");
+  }
+  // The wall: the page's name, its opening paragraph, and one panel with one action. Every section goes (the article is the
+  // allowance), the film stays in the game's home (it is not the article's: `mediaSlot` goes with the sections).
+  wallUp(m) {
+    // the opening's first paragraph: "How it works" where the page has one, else the first section that has prose
+    const a = this.app, p = s => !s.control && s.body.querySelector("p:not(.ng-section-provenance)");
+    const first = this.sections.find(s => s.type === "overview" && p(s)) || this.sections.find(p), lead = first && p(first).cloneNode(true);
+    // the month and the renewal in the site's English, day first ("1 January"), whatever the browser's own language
+    const [y, mo] = ngMeterYM(a._epochDay()), day = (k, o) => new Date(Date.UTC(y, mo + k, 1)).toLocaleDateString("en-GB", { timeZone: "UTC", ...o });
+    const wall = element("section", { class: "ng-section-card ng-meter-wall", "data-meter-wall": "", role: "region", "aria-labelledby": "ng-meter-title" });
+    const panel = element("div", { class: "ng-meter-panel " + NO_CAPTURE }), cards = ngMeterCards(a, m.half), slot = { play: ["Keep playing", () => this.scrollTo(this.game)] }[NG_METER.action];
+    panel.append(element("p", { class: "ng-meter-head" }, "You've opened your " + NG_METER.limit + " new pages for " + day(0, { month: "long" }) + "."),
+      element("p", {}, "New pages open again on " + day(1, { day: "numeric", month: "long" }) + ". Pages you've opened this month stay open, and so does every page whose questions are answered."));
+    if (cards) panel.append(element("p", { class: "ng-meter-own", "data-meter-cards": cards.join("/") }, ngMeterCardsLine(cards)));
+    // the game's input (`gameInput`): its press, its focus and its keys are play, never reading, and its keys stay its own
+    const act = this.meterAction = button(slot[0], slot[1], { "data-meter-action": NG_METER.action });
+    // its activation keys stay its own (the app reads Enter and Space as play); every other key, an answer's included, goes on
+    listen(act, "keydown", event => { if (event.key === "Enter" || event.key === " ") event.stopPropagation(); });
+    panel.append(act);
+    if (lead) lead.className = "ng-meter-lead";
+    wall.append(element("h2", { id: "ng-meter-title" }), element("div", { class: "ng-section-body" }, ""));
+    wall.lastChild.append(...(lead ? [lead] : []), panel);
+    // built whole before a section goes, so a throw above (caught in `render`) leaves the article as it was
+    for (const s of this.sections) this.tileSizer.unobserve(s.card);
+    this.sections = []; this.mediaSlot = null; this.body.replaceChildren();
+    return wall;
+  }
+  // A walled page whose half has just been mastered opens in place, whole: the same records, rendered again, nothing counted.
+  // Short of that, its count of cards at that stage follows the grades.
+  unwall() {
+    const m = this.metered;
+    if (!m?.wall || this.unwalling) return;
+    this.unwalling = setTimeout(() => {
+      this.unwalling = 0;
+      // only the walled page itself, rendered and still the reader's (never over a newer page still loading)
+      if (this.metered !== m || this.path !== m.path || this.root.dataset.readerReady !== "true" || this.app.__ngDestroyed) return;
+      try {
+        // the same rule as the decision (`ngMeterCounts`): the page opens once its site adds nothing to the count
+        if (!ngMeterCounts(this.app, ngMeterSite(m.path))) { this.metered = null; this.whole = m.path; this.render(...this.last); this.sync(); this.layoutNow(); return; }
+        const cards = ngMeterCards(this.app, m.half), line = this.root.querySelector("[data-meter-cards]");
+        if (cards && line) { line.dataset.meterCards = cards.join("/"); line.textContent = ngMeterCardsLine(cards); }
+      } catch (e) { this.meterFault("unwall", e); }
+    });
   }
   async highlightReference(path, serial) {
     const a = this.app, id = path.slice(1), system = path.startsWith("/Systems/");
@@ -526,6 +631,9 @@ class Reader {
     }
     body.append(this.pageArticle(record, path, "guide"));
     this.splitSections(body);
+    // METER1: no section survives a wall, so the index lists none; a wall that cannot be built falls open (`meterFault`)
+    let wall = null;
+    if (this.metered?.wall) try { wall = this.wallUp(this.metered); } catch (e) { this.metered = null; this.meterFault("wall", e); }
     this.contents?.remove();
     const contents = this.contents = this.app._readerTocEl = element("nav", { class: "ng-reader-toc", "aria-label": "Table of contents", id: "reader-contents", hidden: "" });
     // Ambient state (z:6), outside the native scrollport. Its inline hit surface
@@ -559,6 +667,14 @@ class Reader {
     }
     // U131 b2 retired U25 a's "Hidden sections" disclosure: a closed section stays where it is, hidden (syncSections).
     this.articleEl.append(body);
+    // METER1: the wall names the page as the index does (its heading here is the one a reader can see: the head's h1 is hidden),
+    // and a page that has just spent one of the last new pages says how many are left, once, above its first tile. Either is the
+    // body's first block, full width, and `sortColumns` starts it under the stage, as it starts a first tile (`meterEl`).
+    const used = this.metered?.used, left = NG_METER.limit - used;
+    this.meterEl = wall || used >= NG_METER.quiet && element("p", { class: "ng-meter-left " + NO_CAPTURE, "data-meter-left": left },
+      (left > 0 ? left + " new page" + (left == 1 ? "" : "s") + " left" : "Your last new page") + " this month · pages whose questions are answered stay open");
+    if (wall) wall.firstChild.append(...indexTitle.cloneNode(true).childNodes);
+    if (this.meterEl) body.prepend(this.meterEl);
     this.app.wrapRef.current.append(contents);
     this.syncSections();
   }
@@ -1616,6 +1732,9 @@ class Reader {
   }
   // U104: l and r are how far the stage's taller first-row cell reaches past the shorter one, so each column carries on under its own cell.
   sortColumns(l = 0, r = 0) {
+    // METER1: the meter's block (the wall, or the quiet line) starts under the stage's taller cell, and the tiles under it.
+    const m = this.meterEl;
+    if (m?.isConnected) { m.style.marginTop = Math.max(l, r) + "px"; l = r = 0; }
     const a = l, b = r;
     let last = 0;
     for (const s of this.sections) {

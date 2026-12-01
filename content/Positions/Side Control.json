@@ -829,7 +829,7 @@
   },
   "flashcards_family": [
     {
-      "question": "What makes every side control variant dominant regardless of the top player's grips?",
+      "question": "Side Control: what makes every version dominant, whatever the grips?",
       "answer": "All side control variants share a perpendicular chest-to-chest alignment past the legs, taking the opponent's guard entirely out of play. This perpendicular relationship maximizes control surface area while denying the bottom player the hip and leg leverage they would have in any guard. Because the legs are neutralized, the bottom player cannot use their strongest defensive tools and must rely on framing and hip movement alone. This shared geometry is why side control scores three IBJJF points and sits above guard in the positional hierarchy across all its scarf-hold and cross-side expressions.",
       "distractors": {
         "plausible": [
@@ -840,10 +840,11 @@
           "Stay inside opponent's guard"
         ]
       },
-      "answer_line": "Perpendicular, guard neutralized"
+      "answer_line": "Perpendicular, guard neutralized",
+      "id": "c7b64baa"
     },
     {
-      "question": "Why is weight through the hips rather than the arms universal to all side control variants?",
+      "question": "Side Control, top: where should your weight go in every version?",
       "answer": "In any side control variant, driving weight through the arms creates space beneath the chest that the bottom player can exploit with frames and hip escapes. Distributing weight low through the hips and torso instead keeps the connection heavy and eliminates the gaps needed for recovery. This lets the top player keep their hands light and mobile for grip fighting and submission entries rather than bearing load. The principle holds whether you are in a classic cross-side, a kesa-gatame scarf hold, or a reverse variant, because in all of them dead weight applied low is harder to move than propped-up weight applied high.",
       "answer_line": "Weight low through hips, not arms",
       "distractors": {
@@ -854,10 +855,11 @@
         "trap": [
           "Post on both hands for mobility"
         ]
-      }
+      },
+      "id": "aa48a312"
     },
     {
-      "question": "What two elements must the bottom player combine to escape any side control variant?",
+      "question": "Side Control, bottom: what two things must every escape combine?",
       "answer": "Escaping any side control variant requires combining hip movement that creates space with a frame that stops the top player from following it. Shrimping the hips away without a frame simply lets the opponent re-settle and follow, while framing without hip movement produces no room to recover guard or turn in. The frame typically braces against the opponent's hip and shoulder or neck, buying the moment needed to insert a knee or shrimp underneath. This frame-plus-motion pairing is the shared foundation of every escape, from elbow escapes to bridge-and-roll reversals.",
       "distractors": {
         "plausible": [
@@ -868,10 +870,11 @@
           "Push their face with your palm"
         ]
       },
-      "answer_line": "Frame and move hips together"
+      "answer_line": "Frame and move hips together",
+      "id": "bc66eeaf"
     },
     {
-      "question": "Why is head and far-arm control a shared priority in every side control variant?",
+      "question": "Side Control, top: which two body parts are the priority to control?",
       "answer": "Head and far-arm control cuts off the two structures the bottom player relies on to generate escape movement. Pinning the head with a crossface or headlock prevents them from turning toward you and creating the angle needed to shrimp or come to their knees. Trapping the far arm removes their ability to frame across your body or underhook to reverse the position. Whether the variant emphasizes a crossface, a scarf-hold head clamp, or an underhook, neutralizing these two points is what converts a loose pin into inescapable control.",
       "answer_line": "Control head and far arm",
       "distractors": {
@@ -882,7 +885,8 @@
         "trap": [
           "Free the head to attack legs"
         ]
-      }
+      },
+      "id": "444ee3ff"
     },
     {
       "question": "Why is timing rather than raw strength decisive for escaping side control?",
@@ -929,7 +933,7 @@
   ],
   "flashcards_position": [
     {
-      "question": "What body configuration structurally defines Side Control and distinguishes it from other pins?",
+      "question": "Side Control: what body position sets it apart from other pins?",
       "answer": "Side Control is defined by the top player lying chest-to-chest, perpendicular across the opponent's torso, past and clear of the legs. This transverse alignment is the essential feature: the two bodies form a rough cross rather than the parallel stacking seen in mount or the head-to-head reversal of north-south. Because the top player is past the legs, the bottom player cannot use guard or a knee shield to manage distance, which is precisely why guard recovery is the central escape objective. The perpendicular geometry maximizes the top player's control surface while minimizing the leverage the bottom player can generate with hips and knees.",
       "distractors": {
         "plausible": [
@@ -940,10 +944,11 @@
           "Stay inside guard, chest to chest"
         ]
       },
-      "answer_line": "Chest-to-chest, past the legs"
+      "answer_line": "Chest-to-chest, past the legs",
+      "id": "5f624ef5"
     },
     {
-      "question": "Why does side control's perpendicular alignment give so much control for so little effort?",
+      "question": "Side Control, top: why is the cross-body angle so easy to hold?",
       "answer": "The perpendicular alignment spreads the top player's body weight across the widest possible section of the opponent's torso, turning skeletal structure and gravity into the primary control mechanism rather than muscular tension. Because the load is distributed over the chest and hips simultaneously, the top player can remain relatively relaxed while the bottom player must work against the full weight to create any space. Being past the legs also removes the opponent's strongest levers, the hips and knees, from the equation. This combination is why Side Control is rated low energy cost and long time-sustainability for the top while being exhausting to defend from underneath.",
       "answer_line": "Weight spread, low effort to hold",
       "distractors": {
@@ -954,10 +959,11 @@
         "trap": [
           "Sit up to press down harder"
         ]
-      }
+      },
+      "id": "ac9f8108"
     },
     {
-      "question": "What are the primary control points that hold both players in the Side Control configuration?",
+      "question": "Side Control: what are the main control points?",
       "answer": "Side Control is anchored by three interlocking points: the crossface on the head, the near-hip block, and the perpendicular chest-to-chest connection. The crossface pins the head and prevents the bottom player from turning in to face the top player, which is the prerequisite for most escapes. The near-hip block, with the top player's near arm framing the far hip, denies the knee insertion needed to recover half guard. The heavy chest-to-chest connection eliminates the gap that framing and bridging depend on, so whoever controls these three points controls the exchange.",
       "distractors": {
         "plausible": [
@@ -968,10 +974,11 @@
           "Release crossface for guillotine"
         ]
       },
-      "answer_line": "Crossface, hip block, chest pressure"
+      "answer_line": "Crossface, hip block, chest pressure",
+      "id": "97bfdc2c"
     },
     {
-      "question": "Why is the creation or denial of space the governing dynamic of Side Control for both players?",
+      "question": "Side Control: what are both players mainly fighting over?",
       "answer": "Side Control is fundamentally a contest over the space between the two torsos and hips, because every meaningful action for either player depends on that gap. The top player wins by eliminating space, keeping hips low and chest heavy so the bottom player cannot insert a frame, a knee, or a bridge. The bottom player wins by manufacturing even a small amount of space, since a frame plus a shrimp is what reopens the room needed to recover guard or turn to turtle. Neither submissions from the top nor escapes from the bottom become available until this space question is resolved, which is why framing and pressure are the shared language of the position.",
       "answer_line": "Contest over space between hips",
       "distractors": {
@@ -982,7 +989,8 @@
         "trap": [
           "Top player opens space to attack"
         ]
-      }
+      },
+      "id": "f36fe97b"
     },
     {
       "question": "How does the connection between the players' hips shape what is possible from Side Control?",

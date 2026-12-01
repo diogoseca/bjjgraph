@@ -148,7 +148,7 @@ async function decks(page: Page) {
   await expect.poll(() => page.evaluate((keys) => Object.values(keys).every((k) => (window as W).__neural._deckHasCards(k)), keys), { message: "both decks landed" }).toBe(true)
   DECKS = await page.evaluate((keys) => {
     const a = (window as W).__neural
-    return Object.fromEntries(Object.entries(keys).map(([k, key]) => [k, { key, qh: a._cardsOf(a.flashcards.decks[key]).map((c: W) => a.qhash(c.q)) }]))
+    return Object.fromEntries(Object.entries(keys).map(([k, key]) => [k, { key, qh: a._cardsOf(a.flashcards.decks[key]).map((c: W) => a.cardKey(c)) }]))
   }, keys) as W
   expect(DECKS!.learnedDue.qh.length, "the learnedDue deck has more than one card").toBeGreaterThan(1)
   return DECKS!
@@ -460,7 +460,7 @@ test.describe("touch 320x631, moves shown, the long row", () => {
     await page.evaluate(({ keys, key }) => {
       const a = (window as W).__neural, b = a._progressBlob(), moves = { ...(b.moves || {}) }
       for (const [st, mv] of keys) moves[st] = { ...(moves[st] || {}), [mv]: [a._epochDay() + 5, 7, a._epochDay() - 1, 1] }
-      const stage = { ...(b.stage || {}), [key]: Object.fromEntries(a._cardsOf(a.flashcards.decks[key]).map((c: W) => [a.qhash(c.q), 3])) }
+      const stage = { ...(b.stage || {}), [key]: Object.fromEntries(a._cardsOf(a.flashcards.decks[key]).map((c: W) => [a.cardKey(c), 3])) }
       a._hydrateProgressBlob({ ...b, moves, stage })
     }, row)
     let played = 0
@@ -497,7 +497,7 @@ const mapFrame = (page: Page) => page.evaluate(async (ids) => {
   // (hydrated, as the landing card's deck is: its real cards at stage 3; a hydrated deck reads its cards, not the manifest)
   const seatKey = a.deckKeyFor(a.nodes[a.focusIdx]).key
   if (!a._deckHasCards(seatKey)) await a.hydrateDeck(seatKey)
-  a.stage[seatKey] = Object.fromEntries(a._cardsOf(a.flashcards.decks[seatKey]).map((c: W) => [a.qhash(c.q), 3]))
+  a.stage[seatKey] = Object.fromEntries(a._cardsOf(a.flashcards.decks[seatKey]).map((c: W) => [a.cardKey(c), 3]))
   a._publishKnowledge("test:twin-decks")
   const seeded = a._optionCards.filter((c: W) => !c.opt.threat && ids.includes(c.opt.node.id)).map((c: W) => c.opt.idx)
   const t = a._fitView(seeded, { minW: 0 })

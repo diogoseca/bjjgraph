@@ -326,7 +326,7 @@ test("the card's seal and the map's gold: known, then the flashcards learned too
     const a = (window as W).__neural
     if (!a._deckHasCards(key)) await a.hydrateDeck(key)
     const cards = a._cardsOf(a.flashcards.decks[key])
-    a.stage[key] = Object.fromEntries(cards.map((c: W) => [a.qhash(c.q), 3]))
+    a.stage[key] = Object.fromEntries(cards.map((c: W) => [a.cardKey(c), 3]))
     a._publishKnowledge("test:deck-learned")
   }, ids.key)
   expect(await page.evaluate((key) => (window as W).__neural.deckMastery(key), ids.key), "the deck reads learned").toBe(1)

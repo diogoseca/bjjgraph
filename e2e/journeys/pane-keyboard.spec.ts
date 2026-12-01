@@ -108,7 +108,7 @@ test("a recall page mounted under the pane receives Space when the pane closes",
     // front and back, which is this test's premise)
     const a = (window as any).__neural, key = a._landQ.key
     const card = a._landDeckCards(key)[1]
-    a.stage[key] ||= {}; a.stage[key][a.qhash(card.q)] = 2
+    a.stage[key] ||= {}; a.stage[key][a.cardKey(card)] = 2
   })
   await study(page, j)
   await j.openQuestion() // U47 d: the landing deck pages once its card is shown.

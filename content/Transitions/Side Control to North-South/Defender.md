@@ -56,7 +56,7 @@ description: "How to defend against Side Control to North-South in BJJ. Recognit
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest tactile cue that your opponent is beginning the transition to North-South?",
+      "name": "Side Control to North-South: what is the first cue you can feel?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is feeling their feet begin small stepping movements toward your head while their chest pressure remains constant. You may also feel their crossface pressure shift from a lateral drive to a rotational pull as they begin the circular walking path. This occurs before any visible position change and gives you the maximum defensive time window of 2-3 seconds."
@@ -64,7 +64,7 @@ description: "How to defend against Side Control to North-South in BJJ. Recognit
     },
     {
       "@type": "Question",
-      "name": "Why is it better to prevent the North-South transition than to escape after it is established?",
+      "name": "North-South: why is stopping it early better than escaping later?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "North-South is significantly harder to escape than Side Control because the perpendicular chest pressure restricts breathing and compresses the rib cage, both arms can be controlled simultaneously through underhooks, and the body alignment eliminates the lateral framing options that work in Side Control. Preventing the transition requires one well-timed defensive action, while escaping North-South requires a multi-step sequence under worse conditions and greater energy expenditure."
@@ -72,7 +72,7 @@ description: "How to defend against Side Control to North-South in BJJ. Recognit
     },
     {
       "@type": "Question",
-      "name": "Their feet are walking around your head from side control: what is your immediate priority?",
+      "name": "North-South spin just starting: what is your immediate priority?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Your immediate priority is inserting a frame against their hip or chest to slow the rotation while simultaneously hip escaping toward their legs. The frame buys you time by blocking their circular path, and the hip escape creates distance to insert your knee for guard recovery. You must act within the first 1-2 seconds of detecting the movement. If you delay beyond the halfway point of their rotation, switch to turning toward turtle instead."
@@ -80,7 +80,7 @@ description: "How to defend against Side Control to North-South in BJJ. Recognit
     },
     {
       "@type": "Question",
-      "name": "When is underhooking the opponent's far leg most effective as a defensive option?",
+      "name": "Side Control to North-South: when does a far-leg underhook work best?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Underhooking the far leg is most effective during the mid-point of the transition when their leg comes within reach as they walk around your head. It must be done before they complete the rotation to North-South. The underhook anchors their lower body and prevents the rotation from completing. However, you must be prepared for them to abandon the transition and step over to mount instead, so have a backup plan for knee shield insertion."
@@ -88,7 +88,7 @@ description: "How to defend against Side Control to North-South in BJJ. Recognit
     },
     {
       "@type": "Question",
-      "name": "They have north-south with double underhooks: what is your escape priority?",
+      "name": "North-South, they have double underhooks: what's your escape priority?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "With double underhooks established, your first priority is controlled breathing to prevent panic and energy depletion. Then begin small hip escapes to create incremental space, fighting for inside wrist control to break one underhook at a time. Target the weaker grip first and work to free that arm for framing. Once you have one arm free, frame against their chest and accelerate your hip escape to insert a knee. Accept that this will take multiple small movements rather than one explosive attempt."
@@ -96,7 +96,7 @@ description: "How to defend against Side Control to North-South in BJJ. Recognit
     },
     {
       "@type": "Question",
-      "name": "Their north-south spin is past halfway and frames won't stop it: how do you adjust?",
+      "name": "North-South spin past halfway, frames failing: how do you adjust?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When the transition is past the halfway point, abandon frame-based prevention and switch to following the opponent's rotation by turning to turtle position. Turn toward them with elbows tight and chin tucked, establishing defensive turtle before they can consolidate North-South. Turtle offers more escape options than North-South bottom, including standing up, granby rolls, and sit-out escapes. Protect your neck immediately upon reaching turtle to prevent front headlock submissions."

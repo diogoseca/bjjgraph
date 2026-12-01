@@ -191,7 +191,7 @@ const openCard = (page: Page) => page.evaluate(() => {
   const text = (html: string) => { const d = document.createElement("div"); d.innerHTML = html; return d.textContent }
   const card = el ? (a._cardsOf(a.flashcards.decks[k]) || []).find((c: W) => text(c.q || c.front || "") === el.textContent) : null
   if (!card) return null
-  const qh = a.qhash(card.q), r = a.srs[k] && a.srs[k][qh]
+  const qh = a.cardKey(card), r = a.srs[k] && a.srs[k][qh]
   return { key: k as string, qh: qh as string, today: !!(r && r[2] === a._epochDay()) }
 })
 const answeredToday = (page: Page, card: { key: string; qh: string }) => page.evaluate(({ key, qh }) => {
@@ -598,7 +598,7 @@ for (const touch of [true, false]) {
         const a = (window as W).__neural, day = a._epochDay()
         await a.hydrateDeck(seat)
         for (const c of a._cardsOf(a.flashcards.decks[seat]) || []) {
-          const qh = a.qhash(c.q), n = Object.values(a.srs[seat]).filter((r: W) => r[0] <= day && r[2] < day).length
+          const qh = a.cardKey(c), n = Object.values(a.srs[seat]).filter((r: W) => r[0] <= day && r[2] < day).length
           if (n >= 4) break
           if (!a.srs[seat][qh]) a.srs[seat][qh] = [day - 20, 7, day - 27]
         }
@@ -652,7 +652,7 @@ for (const touch of [true, false]) {
           if (!a.flashcards.decks[k]) continue
           await a.hydrateDeck(k)
           const c = (a._cardsOf(a.flashcards.decks[k]) || [])[0]; if (!c) continue
-          const qh = a.qhash(c.q)
+          const qh = a.cardKey(c)
           a.srs = { [k]: { [qh]: [day - 1, 365, day - 366] } }; const known = a.rating().points
           a.srs = { [k]: { [qh]: [day + 1, 1, day] } }; const missed = a.rating().points   // the row a miss leaves
           if (typeof known === "number" && typeof missed === "number" && (!best || known - missed > best.dip)) best = { key: k, qh, dip: known - missed }
@@ -717,7 +717,7 @@ for (const touch of [true, false]) {
           const a = (window as W).__neural, day = a._epochDay()
           await a.hydrateDeck(seat)
           for (const c of a._cardsOf(a.flashcards.decks[seat]) || []) {
-            const qh = a.qhash(c.q), n = Object.values(a.srs[seat]).filter((r: W) => r[0] <= day && r[2] < day).length
+            const qh = a.cardKey(c), n = Object.values(a.srs[seat]).filter((r: W) => r[0] <= day && r[2] < day).length
             if (n >= 4) break
             if (!a.srs[seat][qh]) a.srs[seat][qh] = [day - 20, 7, day - 27]
           }

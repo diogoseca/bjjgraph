@@ -59,9 +59,9 @@ async function landOnRecall(j: ReturnType<typeof journey>, page: Page) {
     const a = (window as W).__neural
     const key = a.deckKeyFor(a.nodes[a.currentPos]).key
     const cards = a._cardsOf(a.flashcards.decks[key])
-    a.stage[key] = { [a.qhash(cards[0].q)]: 3 }
+    a.stage[key] = { [a.cardKey(cards[0])]: 3 }
     const today = a._epochDay()
-    a.srs[key] = { [a.qhash(cards[0].q)]: [today - 1, 3, today - 4] }
+    a.srs[key] = { [a.cardKey(cards[0])]: [today - 1, 3, today - 4] }
     // (`a.settings.recallInPlay = true` stood here until v1.282.0; the switch decides nothing, and Auto asks this stage-3 card
     // front and back by itself)
     a._landQ = null

@@ -96,7 +96,7 @@ const presentMcCardRaw = (page: any) =>
     const a = (window as any).__neural;
     for (const c of a.deck || []) {
       if (a.mcClip(c.a)) {
-        const qh = a.qhash(c.q);
+        const qh = a.cardKey(c);
         a.presentCard(qh);
         return qh;
       }
@@ -299,7 +299,7 @@ test("mastered only via recall: MC caps at the gate, recall mints rec", async ({
     const a = (window as any).__neural;
     const cards = a.deck.filter((c: any) => a.mcClip(c.a)).slice(0, 3);
     for (const c of cards) {
-      const cqh = a.qhash(c.q);
+      const cqh = a.cardKey(c);
       (a.stage[k] = a.stage[k] || {})[cqh] = 2; // graduated to the recall gate
       a.presentCard(cqh);
       a.revealed = true;
@@ -429,7 +429,7 @@ test("mcMode setting: classic kills MC; mc still caps the stage at 2", async ({
     const card = a.flashcards.decks[dk].cards.find(
       (c) => a.mcClip(c.a) && a.mcDistractors(c, dk),
     );
-    const qh = a.qhash(card.q);
+    const qh = a.cardKey(card);
     (a.stage[dk] = a.stage[dk] || {})[qh] = 2;
     a.presentCard(qh);
   }, LESSON1.deckKey);

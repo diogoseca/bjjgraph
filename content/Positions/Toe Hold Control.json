@@ -296,7 +296,7 @@
         }
       },
       {
-        "question": "What is the primary escape your opponent will attempt and how do you shut it down?",
+        "question": "Toe Hold Control: how do you shut down their main escape?",
         "answer": "The primary escape is the sit-up combined with leg extraction through hip extension. Shut this down by maintaining constant forward pressure on the knee line with your chest, keeping their leg isolated from their hip. Control their free leg positioning with your hips or knees to prevent them from generating pushing power that creates the space needed for extraction.",
         "answer_line": "Chest pressure blocks the sit-up",
         "distractors": {
@@ -307,7 +307,8 @@
           "trap": [
             "Free their far leg for base"
           ]
-        }
+        },
+        "id": "885427a2"
       },
       {
         "question": "Your opponent rotates their knee outward attempting to clear the entanglement - what do you do?",

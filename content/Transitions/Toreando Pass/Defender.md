@@ -62,7 +62,7 @@ description: "How to defend against Toreando Pass in BJJ. Recognition cues, defe
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the single most important early-stage defensive action against the Toreando Pass?",
+      "name": "Toreando: what is your most important early defense?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The most important early-stage action is denying bilateral grip control through proactive grip fighting. If you prevent the passer from establishing strong grips on both of your knees or pant legs, the Toreando cannot be executed effectively. Use two-on-one grip breaks to strip any hand that reaches for your legs, and maintain at least one sleeve or wrist grip that occupies one of their hands. This forces the passer into a single-grip scenario where the pass is far less effective and gives you time to establish offensive guard positions."
@@ -70,7 +70,7 @@ description: "How to defend against Toreando Pass in BJJ. Recognition cues, defe
     },
     {
       "@type": "Question",
-      "name": "They grip both your knees and step left for a toreando — what should your hips do?",
+      "name": "Toreando, they grip both knees and step left: what do your hips do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately rotate your hips to face left, matching the direction of the passer's movement. Your belly button must track toward their chest at all times. Use a combination of hip escape toward the passing side and shoulder walk to maintain alignment. Simultaneously, fight to strip at least one grip — if you can free one knee while tracking their movement, the pass fails because they lose the bilateral control needed for effective leg redirection. If both grips remain, continue tracking with your hips while looking for an opportunity to insert a De La Riva or Reverse De La Riva hook on their lead leg."
@@ -78,7 +78,7 @@ description: "How to defend against Toreando Pass in BJJ. Recognition cues, defe
     },
     {
       "@type": "Question",
-      "name": "When should you invert against the toreando, and when should you avoid it?",
+      "name": "Toreando: when is the right time to invert?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Inversion via granby roll is appropriate when the passer has partially completed the pass — your legs have been redirected to one side and their hips are approaching your hip line, but they have not yet established chest-to-chest pressure. The granby creates distance and allows you to re-face the passer from a guard position. Inversion should be avoided when the passer has already established upper body connection or crossface, because inverting under pressure exposes your back and allows them to take back control. It should also be avoided if you lack the flexibility or timing to complete the roll cleanly, as a stalled inversion leaves you in the worst possible position."
@@ -86,7 +86,7 @@ description: "How to defend against Toreando Pass in BJJ. Recognition cues, defe
     },
     {
       "@type": "Question",
-      "name": "How does maintaining a collar grip change the defensive dynamics against the Toreando?",
+      "name": "Toreando: how does keeping a collar grip change your defense?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "A collar grip fundamentally changes the Toreando dynamic because it gives you a constant connection to the passer's upper body that their lateral step cannot break. As they step sideways, you can use the collar grip to pull them off-balance in the direction of their movement, amplifying their momentum beyond their control. This converts their passing energy into a sweep opportunity. The collar grip also prevents them from freely posturing up and establishing full extension on your legs, keeping the engagement closer where your feet-on-hips frames are most effective. The tradeoff is that one hand is committed to the collar rather than defending your legs, so this strategy works best when combined with active foot positioning."
@@ -94,7 +94,7 @@ description: "How to defend against Toreando Pass in BJJ. Recognition cues, defe
     },
     {
       "@type": "Question",
-      "name": "Your guard was toreando-passed and they are settling into side control — last-resort recovery?",
+      "name": "Toreando passed, side control settling: what is your last-resort move?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "In the brief window between the pass completion and full side control consolidation, your best recovery option is to insert your near-side knee between your bodies to establish a knee shield or half guard. Frame against their shoulder with your near-side forearm to create just enough space for the knee insertion. If the knee shield is blocked, immediately hip escape away and attempt to get your far foot on their hip as a secondary frame. The critical principle is to never accept the flat-on-back pinned position — any partial guard recovery (even quarter guard with just a foot hooked) gives you significantly better escape odds than allowing full side control consolidation with crossface and hip control established."

@@ -877,7 +877,7 @@
   },
   "flashcards_family": [
     {
-      "question": "What mechanical principle makes every butterfly variant a sweeping platform, not just defense?",
+      "question": "Butterfly Guard: what mechanic makes every version a sweeping guard?",
       "answer": "Every butterfly variant places at least one foot as an active elevation hook under the opponent's thigh, a lifting fulcrum beneath their center of mass. Because the hook sits inside and below the load, a small amount of leg drive translates into large vertical displacement of the opponent, unweighting their base. This inside-and-under position is what separates butterfly from guards that merely block or frame, and it is the common denominator whether both hooks are in or only one. The seated player leverages skeletal structure and elevation rather than raw strength, which is why the position rewards mechanical timing over athleticism.",
       "distractors": {
         "plausible": [
@@ -888,10 +888,11 @@
           "Lock ankles behind their back"
         ]
       },
-      "answer_line": "Hook elevates under their base"
+      "answer_line": "Hook elevates under their base",
+      "id": "503b8b9a"
     },
     {
-      "question": "Why must upper-body control and hook elevation act as one directional force in butterfly?",
+      "question": "Butterfly Guard: how must your arm pull and hook lift work together?",
       "answer": "The arm pull and the hook drive must point in the same direction, combining into one rotational vector that tips the opponent past their base edge. The hook alone can lift an opponent but cannot dictate where they fall; the upper-body connection (collar, sleeve, underhook, or head-and-arm control) supplies the steering. If the two act in different directions, the forces cancel and the opponent simply re-bases. This coordinated pull-and-lift is the universal engine of butterfly offense regardless of which specific grip or which side the hook is on.",
       "distractors": {
         "plausible": [
@@ -902,10 +903,11 @@
           "Push them away with straight arms"
         ]
       },
-      "answer_line": "Pull and lift aim same direction"
+      "answer_line": "Pull and lift aim same direction",
+      "id": "e00dd3af"
     },
     {
-      "question": "What posture do all butterfly variants require, and what breaks mechanically when it is lost?",
+      "question": "Butterfly Guard variants: what posture do they all require?",
       "answer": "Every butterfly variant demands a seated posture with the chest forward, spine stacked over the hips, and core engaged rather than lying flat on the back. This upright structure keeps the hips mobile and preserves the geometry needed to load the hook and reach the opponent's upper body. When the player is flattened, the hook loses its angle of elevation, the fulcrum collapses beneath the opponent, and the position degrades into a bottom pin with no sweeping leverage. Maintaining posture is therefore the shared survival-and-offense prerequisite that precedes any specific attack.",
       "answer_line": "Stay upright, chest forward",
       "distractors": {
@@ -916,10 +918,11 @@
         "trap": [
           "Post head down on the mat"
         ]
-      }
+      },
+      "id": "38eae408"
     },
     {
-      "question": "How is inside position the shared battleground of butterfly guard for both players?",
+      "question": "Butterfly Guard: what are you both fighting for with the hooks?",
       "answer": "Butterfly Guard is fundamentally a contest for inside position: hooks and elbows kept inside the opponent's thighs and arms control the leverage. The seated player fights to keep those connections inside while the passer fights to strip them to the outside, because inside hooks generate elevation and inside upper-body ties break posture, whereas outside control lets the passer flatten and circle. This dynamic holds in every variant because the hook is defined by its inside placement. The moment inside connection is lost the position converts toward a pass or a lesser guard, making inside-space retention the shared strategic priority.",
       "distractors": {
         "plausible": [
@@ -930,7 +933,8 @@
           "Let hooks slide to outside"
         ]
       },
-      "answer_line": "Fight to keep hooks inside"
+      "answer_line": "Fight to keep hooks inside",
+      "id": "badd1ea9"
     },
     {
       "question": "Why is butterfly guard a transitional hub rather than a static holding position?",
@@ -977,7 +981,7 @@
   ],
   "flashcards_position": [
     {
-      "question": "What structural configuration defines Butterfly Guard and distinguishes it from other open guards?",
+      "question": "Butterfly Guard: what leg setup sets it apart from other open guards?",
       "answer": "Butterfly Guard is a seated open guard with both feet inserted as hooks against the inside of the opponent's thighs, knees flared outward. The insteps or balls of the feet press against the inner thighs while the flared knees place the shins and feet inside the opponent's legs, establishing inside position beneath their center of mass. This differs from guards like Closed or Half Guard because the connection is made through active elevation hooks rather than a leg clamp or a trapped leg. The seated, hips-off-the-mat posture keeps the bottom player mobile and reactive rather than flattened, which is why it reads as a dynamic launching platform rather than a purely retentive position.",
       "distractors": {
         "plausible": [
@@ -988,10 +992,11 @@
           "Ankles crossed behind their back"
         ]
       },
-      "answer_line": "Both feet hook inner thighs"
+      "answer_line": "Both feet hook inner thighs",
+      "id": "ae93c42a"
     },
     {
-      "question": "Why do butterfly hooks sit under the thighs rather than crossed behind your opponent?",
+      "question": "Butterfly hooks: why go under the thighs, not crossed behind them?",
       "answer": "The under-thigh hooks act as a fulcrum directly beneath the opponent's center of mass, converting a small leg extension into significant vertical lift. Wrapping or crossing the ankles behind the opponent would eliminate this elevation vector and remove the independent action of each leg, collapsing the position's core mechanic. Keeping the hooks separate and unhooked lets either leg drive upward independently to unbalance the top player in any direction. This under-the-thigh placement is precisely what allows minimal energy input to produce large off-balancing output through leverage.",
       "distractors": {
         "plausible": [
@@ -1002,10 +1007,11 @@
           "Cross ankles behind their back"
         ]
       },
-      "answer_line": "Under-thigh fulcrum gives lift"
+      "answer_line": "Under-thigh fulcrum gives lift",
+      "id": "f85e071c"
     },
     {
-      "question": "Why is upright seated posture a defining property of butterfly guard, not an optional detail?",
+      "question": "Butterfly Guard: what posture do you keep as the bottom player?",
       "answer": "The upright seated posture with an engaged core keeps the bottom player's chest close to the opponent, which is what allows upper-body control and hook elevation to combine into a single unified force. If the bottom player is flattened onto the back, the hooks lose their lifting angle and the position degrades toward a supine open guard or gets passed. Sitting up also preserves hip mobility for angle changes and keeps the head off the mat, away from front-headlock and pressure dangers. The configuration only functions as Butterfly Guard while both players contest this vertical, connected relationship; flattening the bottom player fundamentally changes the position.",
       "answer_line": "Seated posture, chest close",
       "distractors": {
@@ -1016,10 +1022,11 @@
         "trap": [
           "Drop flat to your back"
         ]
-      }
+      },
+      "id": "4baca9f7"
     },
     {
-      "question": "How do upper-body control and hooks combine to create butterfly guard's central dynamic?",
+      "question": "Butterfly Guard: how should your grips and hooks combine?",
       "answer": "Butterfly Guard operates on the coordination of two force systems: the hooks generate elevation from below while grips on the collar, sleeves, or an underhook control the opponent's posture and weight from above. When these forces act in the same direction, the top player is lifted and rotated as a unit rather than being pushed against a braced base. This upper-lower coupling is what makes the position an off-balancing engine, and it is why neither the hooks alone nor the grips alone define the guard. The constant threat of this combined force keeps the exchange dynamic and forces the top player to manage both vectors simultaneously.",
       "answer_line": "Grips and hooks pull as one",
       "distractors": {
@@ -1030,7 +1037,8 @@
         "trap": [
           "Fall to your back for the sweep"
         ]
-      }
+      },
+      "id": "e8c36cd4"
     },
     {
       "question": "What role does inside position play in the shared dynamics of Butterfly Guard for both players?",

@@ -44,7 +44,7 @@ const parts = (page: Page) => page.evaluate(async () => {
   const D = Object.keys(a.flashcards.decks).filter((k) => k.endsWith("|Attacker") && L.decks.get(k) && L.decks.get(k).size > 2).sort()[0]
   await a.hydrateDeck(D)
   const cards = a._cardsOf(a.flashcards.decks[D]) || []
-  const live = cards.map((c: W) => a.qhash(c.q)).find((qh: string) => !shared.has(qh))
+  const live = cards.map((c: W) => a.cardKey(c)).find((qh: string) => !shared.has(qh))
   const set = L.decks.get(D), retired: string[] = []
   for (let i = 0; retired.length < 3; i++) { const qh = a.qhash("a card this deck no longer holds " + i); if (!set.has(parseInt(qh, 16) & 0xffff) && !shared.has(qh)) retired.push(qh) }
   return { D, live, retired, day: a._epochDay() }

@@ -97,7 +97,7 @@ test("restartTutorial resets exactly the white drip — and the reset survives a
       if (d && d.cards && d.cards.length >= 3) { key = k; break }
     }
     if (!key) return { key: "", weight: 0 }
-    for (let i = 0; i < 3; i++) a._bumpStage(key, a.flashcards.decks[key].cards[i].q, 3)
+    for (let i = 0; i < 3; i++) a._bumpStage(key, a.flashcards.decks[key].cards[i], 3)
     return { key, weight: w[key] }
   })
   expect(armed.key, "a weighted technique deck with >=3 cards exists").toBeTruthy()

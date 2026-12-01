@@ -92,7 +92,7 @@ description: "How to execute 50-50 Guard to Outside Ashi in BJJ. Attacking persp
     },
     {
       "@type": "Question",
-      "name": "When is the optimal timing window to attempt this transition?",
+      "name": "50-50 Guard to Outside Ashi: when should you try it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The optimal timing is when your opponent commits to defending their heel or maintaining static 50-50 structure rather than actively transitioning. Their defensive focus creates the moment where your extraction will meet minimal resistance. Also attempt when you have established superior heel grip and your inside leg has enough freedom to begin the rotation."

@@ -318,7 +318,7 @@
         }
       },
       {
-        "question": "When is the optimal timing window to attempt this transition?",
+        "question": "Leg Drag to Technical Mount: when should you try it?",
         "answer": "The optimal window is when you have maximum hip pressure established and the opponent commits to staying on their side rather than turning away. If they are actively fighting to turn toward you with frames, they are defending the mount. If they are protecting their back by facing you, they have conceded the mount position and you should transition immediately.",
         "answer_line": "When they stop fighting to turn in",
         "distractors": {
@@ -329,7 +329,8 @@
           "trap": [
             "While they still frame to turn in"
           ]
-        }
+        },
+        "id": "917040a7"
       },
       {
         "question": "How do you maintain pressure throughout the transition without creating space?",
