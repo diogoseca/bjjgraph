@@ -23482,6 +23482,40 @@ and look like one move filed twice (Ten Finger Guillotine, Arm-in Guillotine and
 and Worm Guard to Demi Guard; Lapel Clear and Pass from Demi Guard; Lockdown Break and Pass and Lockdown Escape to Half
 Guard Pass), untouched.
 
+## v1.338.0 — A monthly allowance of new pages per device, built OFF (METER1, 1 Dec 2026)
+
+The owner, 1 December: a number of new Positions, Transitions and Submissions pages a device opens each calendar month, then
+a wall; Concepts, Systems and pages whose questions are answered exempt, "so playing the game is an incentive to never run
+out". 30 for now. Seat meter, report `bjj-orchestrator/reports/meter.md`. Switched OFF: `?meter=on` tries it for one visit.
+
+**What shipped.** `neural/src/meter.src.js` (the rule, in its header) and the deferred reader's `meter`, `wallUp` and
+`unwall`: one decision per article at `Reader.open`, between the fetch and the render. A chosen page counts: any open on
+purpose, and the place a roll the PLAYER started starts from (`enterLand(true)`, `rollFromPosition`'s). A landing a played
+move reached, and a start the APP chose (`startRoll`'s), are free all month (`f`). The unit is the site. One count rule,
+`ngMeterCounts` (a site counts unless either half is mastered now), decides both the wall and the count; the opened list
+(`p`) is never trimmed. Past the limit: the page's name, its opening paragraph, one panel, Keep playing (game input,
+not reading). Every throw falls open and is said once (`[meter] fell open`). The key `bjj_meter` never syncs; the count line
+and the panel carry the no-capture class.
+
+**Reviews.** An independent reader read it twice (MERGE AFTER FIXES both times). Round 1: Keep playing declined the landing's
+question; a counted page kept its credit once mastered; a roll landing walled on Back, its other side and a reload. Round 2:
+giving a credit back by deleting the site walled the page it named on re-open; a roll started by Play from, Last rolls or a
+restart freed its place with no move played. The orchestrator ruled each (an opened page stays open; the player's starts
+count, the app's are free; one count rule decides the wall).
+
+**Places the rulings did not fit the app (Stage 1).** Every landing shows its complete article, so "pages seen" would have
+counted the game itself; the mastery test asks three right answers a card, the last by recall.
+
+**Proof.** `e2e/journeys/reading-meter.spec.ts` (24 journeys, each failing if the meter did nothing) and
+`tests/meter.test.mjs` (8 units: a fake cloud never carries the count; which roll starts mark). 18 mutants: 17 red on their
+named tests, and one equivalent since the one count rule (a mastered opened page is freed before the list is read).
+
+**Payload.** Eager gzip 397,497 B with dev v1.336.0 (this branch's part about 50 B). Deferred raw 571,562 B (+6,553 on dev's
+565,009: reader.js, reading.css), the ceiling at measured use in its own commits; 28,438 B left of 600,000.
+
+**Not done here.** Other wall actions are frames only; the owner chose a free account with a larger allowance (U233 b), the
+next job. A privacy-page sentence for the day the switch goes on; private windows (another seat).
+
 ## v1.340.0 — Master the game's new material comes by how much it raises your chance of winning from standing; the plan prices your defence of a finish (BLEND1; the owner's U230 c, U243 and U244, 1 Dec 2026)
 
 **What a player sees.** When nothing is due, new moves and cards come in the order that most raises the chance of winning a
