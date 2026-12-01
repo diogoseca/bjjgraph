@@ -1,0 +1,16 @@
+{
+  "_meta": {
+    "note": "THE QUESTION-LENGTH RATCHET (scripts/check_question_length.py, ci-validate): playable flashcard questions over 70 characters, counted per card in content/Positions, content/Submissions and content/Transitions. Any other count fails; move it only with `python3 scripts/check_question_length.py --accept --reason \"...\"`, never by hand.",
+    "min_cards": "a floor on the cards READ, not on the corpus's size: a walk that reads a fraction of content/ must fail rather than pass with a low count. Set at about half the 21,719 playable cards of 1 Dec 2026."
+  },
+  "over_target": 17745,
+  "min_cards": 10000,
+  "moves": [
+    {
+      "date": "2026-12-01",
+      "from": null,
+      "to": 17745,
+      "reason": "seeded on dev v1.348.0, after the rewording batches B1 to B3 (2,110 most-met texts at 70 or fewer); 17,745 of 21,719 playable cards still over 70"
+    }
+  ]
+}

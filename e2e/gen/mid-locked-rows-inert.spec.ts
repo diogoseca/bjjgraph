@@ -199,7 +199,7 @@ test("mid-curriculum: shut checkpoint/capstone gates are inert to clicks AND dir
 
   // ── delivery control B (the open-model inversion): an UNTOUCHED U2 lesson opens too —
   //    its unit's checkpoint is shut, yet the lesson is deliberately ungated ──
-  // PUX1 (v1.349.0): control A's lesson opened as Master the game's card, and the card view keeps the shelf behind ≡ in the
+  // PUX1 (v1.351.0): control A's lesson opened as Master the game's card, and the card view keeps the shelf behind ≡ in the
   // navigation; the player reaches U2's row the way the page offers it, ≡, the shelf still unfolded (`s.beltsOpen`). The claim
   // is unchanged: the untouched lesson's row is live and opens its inline Q&A. (Until PUX1 the shelf stayed under the card.)
   await j.masterList()

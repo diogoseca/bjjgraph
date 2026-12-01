@@ -717,6 +717,10 @@ for (const cold of [true, false]) test(`a defender content arrival stays calm af
  * Kills M6b (drop the `ty === "submissions"` gate → defense live, vignette, `caught` beat).
  * The camera half reads the node through `pairMid` (§6.2) and requires it ABOVE the docked
  * card's top edge — the differential the owner saw, not a camTarget read.
+ * ROLLCARD (1 Dec 2026): THE ARRIVAL IS WALL-CLOCK. A page address is staged inside `reader.open`, once the lazily
+ * imported reader.js has arrived; pumping the game clock does not settle a download, so the boot waits for the reader to
+ * be ready before the pumps and the one read. THE CLAIM IS UNCHANGED: the same arrival, read after it has happened.
+ * Measured with reader.js held 1.5 s by the harness: red without the wait, green with it.
  */
 test("arriving on a TRANSITION's defending side is a calm staged landing — no rush, state above the card", async ({ page }) => {
   const j = journey(page)
@@ -724,6 +728,7 @@ test("arriving on a TRANSITION's defending side is a calm staged landing — no 
   // Kesa Gatame` — its position was one of three filed twice and collapsed onto the judo name
   // (v1.176.0). Subject unchanged: a TOP-authored transition, so its Defender seat is bottom.
   await j.boot("/Transitions/Kuzure-Kesa-Gatame-to-Kesa-Gatame/Defender")
+  await expect(page.locator('[data-reader-ready="true"]')).toBeVisible()
   await j.advance(8000)
   for (let i = 0; i < 3; i++) {
     await page.evaluate(() => document.body.getBoundingClientRect().top) // force layout between frames (§6.2)
