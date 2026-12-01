@@ -155,7 +155,7 @@ test("PD2: 1440×900 each card's technique is flown to the free map beside the d
     expect(at.y >= 0 && at.y <= at.H, `PD2: on screen vertically ${where}`).toBe(true);
     expect(at.x, `PD2: right of the drawer ${where}`).toBeGreaterThan(at.right);
     expect(at.x, `PD2: on screen ${where}`).toBeLessThan(at.W);
-    // LOOSENED IN PUX1 (v1.347.0), this one check: a card's technique is now framed as a press on its orb frames it (`_lookAt`
+    // LOOSENED IN PUX1 (v1.349.0), this one check: a card's technique is now framed as a press on its orb frames it (`_lookAt`
     // → `rollCamTarget`; the owner, 1 Dec 2026: "exactly as selecting the current node does"), which sets the orb left of the
     // middle to leave its name room on the right: measured 178 px left of the free map's middle at 1440x900 (until PUX1,
     // `locateNode` centred it, and this read "within a tenth of the free width"). Still in the free map's middle HALF
