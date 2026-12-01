@@ -5168,12 +5168,14 @@ class Component extends DCLogic {
    *  the hidden reader's band in free roam (measured 74..386 px of 900 at 1440x900: the map press's framing), and the map is
    *  the whole screen once the page has gone. Esc has shut the drawer first, so the box starts at 0; a drawer opened later
    *  moves the target by `_paneCameraTarget`, as for every target. From rest (`_cm`), over NG_ESC_PULL on the frame clock
-   *  (updateCamera); under reduced motion the final framing on the first frame. `_pull`'s LIFTERS: its own deadline, and any
+   *  (updateCamera); under reduced motion the camera is put on the final framing at once (the snap `_chainFrame` uses: a
+   *  flight of zero length handed the tracking spring a huge velocity, vw 147 → 31 million → 2241 over 3 s). `_pull`'s LIFTERS: its own deadline, and any
    *  press or key (`_pullStop`, from the window's two capture listeners), which leaves the camera where it is, at rest. A
    *  wheel or a pinch writes the camera and its target whole, and takes over by itself. */
   _pullBack() {
     this.frameNodes(this.nodes.filter((n) => n.rep !== false && this.rsAllowsIdx(n.idx)).map((n) => n.idx), { left: 0, top: 64, width: this.W, height: this.H - 64, padding: 1.3 });
     this._cm = null; this._pull = this.now + NG_ESC_PULL;
+    this._reducedMotion() && Object.assign(this.cam, this.camTarget, { lvw: Math.log(this.camTarget.vw) });
   }
   _pullStop() { if (this.now < this._pull) { this._pull = 0; Object.assign(this.camTarget, this.cam); this._cm = null; } }
 
@@ -14349,6 +14351,11 @@ class Component extends DCLogic {
       this.camTarget = t;
       this.holdCamera();
     }
+    // ...AND FREE ROAM ENDS A STAGED BOARD'S FRAMING (ESC1). `_staged` outlives the close, and `stagedIdle` (updateCamera)
+    // re-aimed the camera at the closed page's node the moment the lease above ran out: measured on v1.308.0, the map press
+    // went back from vw 220 to the reading zoom (147) at 8 s, and Esc's whole map from 2241 to 147. A real pan ends it the
+    // same way (attachInput); staging again (`stageRollAt`) turns it back on. Pinned by esc-closes-article.spec.ts.
+    this._stagedCamFree = false;
     this.fx("roam_entered", {});
   }
   _suppressTray(hide) {
@@ -24112,8 +24119,8 @@ class Component extends DCLogic {
       && !this.camHeld() && !this.userActiveNow();
     const clamp = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
     const ctx = { holdLift: this.paused && !execution && !this.camHeld() && !this._conceptId };
-    // ESC'S PULL-BACK (`_pullBack`): its own exact time, first, so no other pace can take its flight; none under reduced motion
-    if (this.now < this._pull) { ctx.dur = () => this._reducedMotion() ? 0 : NG_ESC_PULL; ctx.exact = true; }
+    // ESC'S PULL-BACK (`_pullBack`): its own exact time, first, so no other pace can take its flight (reduced motion: snapped there)
+    if (this.now < this._pull) { ctx.dur = () => NG_ESC_PULL; ctx.exact = true; }
     else if (!this.introDone) {
       // the intro's parting overview must have landed before it hands over at 3.2s
       ctx.trackW = 3; ctx.dur = () => clamp(3.0 - el, 0.6, 1.4);

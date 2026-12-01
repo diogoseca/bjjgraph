@@ -2,7 +2,7 @@ import { expect, test, type Page } from "@playwright/test"
 import { journey } from "../dsl"
 
 /**
- * ESC CLOSES THE OPEN ARTICLE (ESC1, v1.321.0)
+ * ESC CLOSES THE OPEN ARTICLE (ESC1, v1.343.0)
  *
  * The owner, 1 Dec 2026: "pressing Esc should close current article (also change url without reloading the whole page and zoom
  * out slowly to reveal all nodes as visible in the viewport basically".
@@ -19,11 +19,16 @@ import { journey } from "../dsl"
  *     its drawing context are the SAME objects, the window was not reloaded and the app was not fetched again.
  *  2. The camera TRAVELS: on the frame after the press it has barely moved, half way through it is half way (in log width),
  *     and it comes to rest at the end with every node the map draws inside the visible map (below the top row, beside the
- *     drawer, above any bottom row), at 1440x900 and at 390x631.
+ *     drawer, above any bottom row), at 1440x900 and at 390x631. And it STAYS when the camera's 7 s lease ends: a staged
+ *     board's framing (`stagedIdle`) used to fly it back to the closed page's node at reading zoom, after Esc and after the
+ *     map press alike (measured on v1.308.0: Esc's 2241 → 147, the press's 220 → 147, at 8 s). Free roam now ends that
+ *     framing (`_enterRoam`); the map press's half is claim 7.
  *  3. Back brings the page back whole; Forward closes it again.
  *  4. A drag mid-flight takes over: the camera stays at the zoom the drag found and moves no more after it.
  *  5. Esc in the search field closes the drawer, never the page.
- *  6. Reduced motion: the final framing on the first frame, and no travel after it.
+ *  6. Reduced motion: the final framing on the first frame, and no travel after it (the camera is snapped there: a flight of
+ *     zero length once sent the zoom out to 31 million and back over 3 s).
+ *  7. The map press (`_tapBackground`, the same close): its camera stays where the press left it once the lease ends.
  *
  * §6.3's traps, as kept: keys are the keyboard's, the drag is the mouse's at a measured point the canvas owns; node points are
  * projected through the frame's own lift (`_LY`), never `n.y`; the camera is read from `cam` (what is drawn), never from
@@ -38,6 +43,8 @@ import { journey } from "../dsl"
  *   E6 a press mid-flight ignored (`_pullStop` off the pointerdown) → claim 4 at "the zoom stays where the drag took it"
  *   E7 reduced motion ignored → claim 6 at "the final framing on the first frame"
  *   E8 no pull-back at all (the press's small framing) → claim 2 at "every node the map draws is inside the visible map"
+ *   E9 free roam keeps the staged framing (`_enterRoam`'s `_stagedCamFree = false` dropped) → claim 2 at "the whole map stays
+ *      after the camera's lease has ended", and claim 7 at "the map press's camera stays after its lease"
  * NOT COVERED: `!typing` on the rung. Every text field today is in the drawer (whose rung takes Esc first) or stops Esc itself
  * (the list fields), so no journey reaches the guard; it stays as the rule for a field outside the drawer. A Principle, a
  * Learning entry or a System page (Esc stops where the map press stops: free-roam-article.spec.ts pins that `_closePage` does);
@@ -241,6 +248,21 @@ test.describe("Esc closes the open article, 1440x900", () => {
     expect(Math.abs(first.vw - rest.vw) / rest.vw, "the final framing on the first frame").toBeLessThan(0.002)
     expect(Math.hypot(first.cx - rest.cx, first.cy - rest.cy) * 1440 / rest.vw, "the final framing on the first frame (px)").toBeLessThan(1)
     expect([rest.out, rest.far], "every node the map draws is inside the visible map").toEqual([0, []])
+  })
+  test("the map press: its camera stays where the press left it after the lease ends", async ({ page }) => {
+    await arrived(page)
+    const at = await bare(page)
+    expect(at, "premise: a point of bare map to press").not.toBeNull()
+    await page.mouse.click(at!.x, at!.y)
+    await frames(page, 300)
+    const s = await seen(page)
+    expect([partsOf(s), s.address, s.roam], "premise: the press closed the page").toEqual([NOTHING, "/", true])
+    await frames(page, 2500)
+    const settled = await view(page)
+    await frames(page, 7000)
+    const late = await view(page)
+    expect([Math.abs(late.vw - settled.vw) / settled.vw < 0.002, Math.hypot(late.cx - settled.cx, late.cy - settled.cy) * 1440 / late.vw < 1],
+      `the map press's camera stays after its lease (vw ${Math.round(settled.vw)} → ${Math.round(late.vw)})`).toEqual([true, true])
   })
 })
 
