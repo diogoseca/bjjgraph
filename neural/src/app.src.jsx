@@ -20698,11 +20698,6 @@ class Component extends DCLogic {
   // ---------- roll state machine ----------
   rollFromPosition(nodeIdx, staged, roleOverride, pageArrival) {
     nodeIdx = this.canonicalState(nodeIdx, roleOverride || (this.nodes[nodeIdx] && this.nodes[nodeIdx].role));
-    // METER1: a STAGED seat is a place the player chose (a map tap, a row, a URL, Back/Forward, a reader arrival), and the one
-    // mark the deferred reader asks for it (`meter`, reader.src.js) when that place's page is shown; a roll's start and every
-    // landing a move reaches are never staged, so their pages stay free, and a roll's start clears a mark no page spent (the
-    // review of PR #479). In memory only: nothing here is stored.
-    this._meterPick = staged ? nodeIdx : null;
     // THE SEAT FUNNEL, AND THEREFORE THE RULESET GUARD (v1.167.0). Every path that puts a player
     // somewhere arrives here: the ▶ on a list row, a dossier's "Roll from here", a belt capstone's
     // authored seat, a Back/Forward pop, and — the one that reaches strangers — a direct URL
@@ -21654,6 +21649,12 @@ class Component extends DCLogic {
     this.clearExecution();
     const canonical = this.canonicalState(this.currentPos, this.playerRole);
     if (canonical !== this.currentPos) this.currentPos = canonical;
+    // METER1 (the orchestrator's ruling on the review of PR #479, N2): THE PLACE A ROLL STARTS FROM IS A CHOSEN PAGE, whatever
+    // started it (a map tap, a row's Play from, Last rolls, a share link, a URL, Back/Forward, Restart, the boot's first roll):
+    // every start comes through here with `first` (rollFromPosition and startRoll are its only two callers so), and marks the
+    // place its page will name, the staged move's or the seat's (`focusIdx` below). A landing a played move reached (`first`
+    // false) marks nothing, and only such a landing is free (`meter`, reader.src.js). In memory only: nothing here is stored.
+    this._meterPick = first ? (this._stagedTech ? this._stagedTech.idx : this.currentPos) : null;
     const pos = this.nodes[this.currentPos];
     if (pos.ty === "submissions") {
       const sub = this.submissionNode(pos);

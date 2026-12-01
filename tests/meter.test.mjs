@@ -183,5 +183,27 @@ test("7. the key is named in one module only", () => {
   const dir = new URL("../neural/src/", import.meta.url);
   const files = readdirSync(dir).filter((f) => /\.(src\.jsx?|css)$/.test(f)), text = (f) => readFileSync(new URL(f, dir), "utf8");
   assert.deepEqual(files.filter((f) => /bjj_meter/.test(text(f))), ["meter.src.js"], "only the meter module spells the key");
-  assert.deepEqual(files.filter((f) => /NG_METER_KEY/.test(text(f))), ["meter.src.js", "reader.src.js"], "and only the reader, the meter's one caller, imports it");
+  assert.deepEqual(files.filter((f) => /NG_METER_KEY/.test(text(f))), ["meter.src.js"], "and only the meter module reads or writes it, by its own functions");
+});
+
+// 8. EVERY ROLL START IS A CHOSEN PAGE (the re-check of PR #479, N2, ruled): the meter's start mark is set in `enterLand` when
+// `first`, so this pins that every start reaches it. The survey, read whole on 1 Dec 2026: `enterLand(true...)` is called in
+// exactly two functions, `rollFromPosition` (8 callers: Back/Forward, Last rolls' play, the history's Roll from, a capstone seat,
+// playFrom (Explore's Play from), stageRollAt (a map tap, a row, a share link's row), the URL seed, a reading arrival) and
+// `startRoll` (4 callers: Restart, the restart after a roll ends, the restart when no move is left, the boot's first roll). A new
+// start, or a new caller of either, changes a count below: read it, and say in its comment why it is (or is not) a chosen page.
+test("8. every roll start reaches the meter's start mark: two callers of enterLand(first), and their callers counted", () => {
+  const app = rd("neural/src/app.src.jsx");
+  const body = (name) => { const i = app.indexOf("\n  " + name + "("); const j = app.indexOf("\n  }\n", i); return app.slice(i, j); };
+  const firsts = [...app.matchAll(/enterLand\(true\b/g)].map((m) => m.index);
+  assert.equal(firsts.length, 2, "enterLand(true...) is called twice");
+  for (const [name, at] of [["rollFromPosition", firsts[0]], ["startRoll", firsts[1]]]) {
+    const i = app.indexOf("\n  " + name + "(");
+    assert.ok(at > i && at < app.indexOf("\n  }\n", i), "the start landing is " + name + "'s");
+  }
+  assert.match(body("enterLand"), /this\._meterPick = first \? \(this\._stagedTech \? this\._stagedTech\.idx : this\.currentPos\) : null;/, "enterLand marks every start, and only a start");
+  const callers = (name) => (app.match(new RegExp("[.]" + name + "\\(", "g")) || []).length;
+  assert.equal(callers("rollFromPosition"), 7, "rollFromPosition's callers in the app (the reader's arrival is the eighth)");
+  assert.equal(callers("startRoll"), 4, "startRoll's callers");
+  assert.equal((rd("neural/src/reader.src.js").match(/[.]rollFromPosition\(/g) || []).length, 1, "the reader's one arrival");
 });

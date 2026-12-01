@@ -105,6 +105,20 @@ test("off: today's article, nothing written and nothing decided, with or without
     expect(await stored(page), `off: ${path} writes nothing`).toBeNull()
     expect((await stat(page)).decided, `off: the meter decides nothing on ${path}`).toBe(0)
   }
+  // THE FOOTPRINT, as a differential (the review: no storage or DOM diff): the same page, the same stored month, read with the
+  // switch off and then on with the page already opened (so the meter decides it free): the article's DOM is the same, byte for
+  // byte once render-numbered ids are set aside, and the set of stored keys differs by nothing (the meter writes nothing then)
+  const footprint = () => page.evaluate(() => ({
+    article: (window as W).__neural._reader.articleEl.innerHTML.replace(/reader-(section-)?\d+-/g, "reader-$1N-"),
+    keys: Object.keys(localStorage).sort(),
+  }))
+  await seed(page, JSON.stringify({ m: MONTH, p: ["/Submissions/Americana"] }))
+  await arrive(page, j, "/Submissions/Americana", false)
+  const off = await footprint()
+  expect((await stat(page)).decided, "off: nothing decided").toBe(0)
+  await arrive(page, j, "/Submissions/Americana")
+  expect(await stat(page), "on: the meter decided the opened page free").toMatchObject({ decided: 1, free: 1 })
+  expect(await footprint(), "off and on-but-free: the same article, the same stored keys").toEqual(off)
   await seed(page, fakes(30))
   const s = await arrive(page, j, CONTROL, false)
   expect(s, "off: a spent month walls nothing").toMatchObject({ wall: false, left: null, walls: 0 })
@@ -231,28 +245,78 @@ test("a mastered page is free past the wall; a walled page mastered while shown 
   }
 })
 
-test("a counted page whose questions get answered gives its credit back, at once and on every later read", async ({ page }) => {
+test("a counted page whose questions get answered gives its credit back, and stays open: the count is its opened pages not mastered now", async ({ page }) => {
+  const j = journey(page)
+  const PATH = "/Transitions/100-percent-Sweep", opened = JSON.stringify({ m: MONTH, p: [...seeds(29), PATH] })
+  await j.boot("/")
+  await seed(page, opened)
+  // its questions answered on the counted page itself (a re-open, whole), through the app's grade seam
+  const s = await arrive(page, j, PATH)
+  expect(s.wall, "premise: a counted page re-opens whole").toBe(false)
+  expect((await masterTechnique(page, PATH, true)).answered, "premise: its half is mastered").toBe(true)
+  for (let i = 0; i < 5; i++) await j.advance(50)
+  expect(await stored(page), "the opened list is never trimmed: nothing is written when a page is mastered (N1)").toBe(opened)
+  // the credit spent again: 30 opened, one mastered, so the next new page is the 30th used, not a wall
+  const next = await arrive(page, j, "/Submissions/Americana")
+  expect(next, "29 used and one mastered: the next new page is the 30th").toMatchObject({ wall: false, left: "0", walls: 0 })
+  expect((await month(page))!.p, "kept whole, and this page added").toEqual([...seeds(29), PATH, "/Submissions/Americana"])
+  expect((await stat(page)).counted, "the meter counted it").toBe(1)
+  // the mastered page re-opens whole, and the next new page is walled: 30 used
+  expect((await arrive(page, j, PATH)).wall, "the mastered page, still opened this month: whole").toBe(false)
+  await controlWalls(page, j, "30 opened pages not mastered")
+})
+
+/** Learn a deck to stage `stage` on every card, or on every card but the first (left at 2: one wrong answer from 3 does that,
+ *  knowledge-profile.src.js `ngKnowledgeApplyGrade`), through the app's own stage seam; returns its size. */
+const learnDeck = (page: Page, key: string, stage = 3, oneShort = false) => page.evaluate(async ([key, stage, short]) => {
+  const a = (window as W).__neural
+  await a.hydrateDeck(key)
+  const cards = a._cardsOf(a.flashcards.decks[key])
+  a.stage[key] = a.stage[key] || {}
+  cards.forEach((c: unknown, i: number) => { a.stage[key][a.cardKey(c)] = short && i === 0 ? 2 : stage })
+  a._bumpStageVer(); a._saveProgress()
+  return cards.length
+}, [key, stage, oneShort] as const)
+const halvesAnswered = (page: Page, site: string) => page.evaluate((site) => {
+  const a = (window as W).__neural, n = a.nodes[a._nodeAndRoleForPath(site).idx], o = a.nodes[n.pi]
+  return { [n.role]: a._answered(n), [o.role]: a._answered(o) }
+}, site)
+
+test("a position with ONE half mastered gives its credit back, and its other half and its hub stay open (N1)", async ({ page }) => {
+  const j = journey(page)
+  await j.boot("/")
+  await seed(page, JSON.stringify({ m: MONTH, p: [...seeds(29), "/Positions/Mount"] }))
+  expect((await arrive(page, j, "/Positions/Mount/Bottom")).wall, "premise: an opened page re-opens whole").toBe(false)
+  await learnDeck(page, "Mount|Bottom")
+  expect(await halvesAnswered(page, "/Positions/Mount"), "premise: only the Bottom half is mastered").toEqual({ top: false, bottom: true })
+  // the credit comes back: one more new page is the 30th used
+  expect((await arrive(page, j, "/Submissions/Americana")), "one half mastered gives the site's credit back: this is the 30th").toMatchObject({ wall: false, left: "0" })
+  // the site stays OPENED: its other half and its hub re-open whole, never walled (the re-check's P6 walled both)
+  for (const path of ["/Positions/Mount/Top", "/Positions/Mount", "/Positions/Mount/Bottom"]) {
+    const r = await arrive(page, j, path)
+    expect(r, `${path}: opened this month, so whole, and no wall was ever built`).toMatchObject({ wall: false, walls: 0 })
+    expect(await stat(page), `${path}: the meter decided it free`).toMatchObject({ decided: 1, free: 1, counted: 0 })
+  }
+  await controlWalls(page, j, "30 used after the credit came back")
+})
+
+test("a mastered page that loses one card's stage (one wrong answer) re-opens whole, and counts again (N1)", async ({ page }) => {
   const j = journey(page)
   const PATH = "/Transitions/100-percent-Sweep"
   await j.boot("/")
   await seed(page, JSON.stringify({ m: MONTH, p: [...seeds(29), PATH] }))
-  // AT ONCE: on the counted page (a re-open, whole), its questions answered through the app's grade seam
-  const s = await arrive(page, j, PATH)
-  expect(s.wall, "premise: a counted page re-opens whole").toBe(false)
-  expect((await month(page))!.p.length, "premise: 30 used").toBe(30)
-  expect((await masterTechnique(page, PATH, true)).answered, "premise: its half is mastered").toBe(true)
-  await expect.poll(async () => { await j.advance(50); return (await month(page))!.p }, { message: "the credit comes back the moment its questions are answered" })
-    .toEqual(seeds(29))
-  // the credit spent again: the next new page is the 30th, not a wall
-  const next = await arrive(page, j, "/Submissions/Americana")
-  expect(next, "29 used and one mastered: the next new page is the 30th").toMatchObject({ wall: false, left: "0", walls: 0 })
-  expect((await month(page))!.p).toEqual([...seeds(29), "/Submissions/Americana"])
-  // ON EVERY LATER READ: a list stored with the mastered page in it (an older visit, another tab) reads one fewer
-  await seed(page, JSON.stringify({ m: MONTH, p: [...seeds(29), PATH] }))
-  const later = await arrive(page, j, "/Submissions/Achilles-Lock")
-  expect(later, "the stored list read with the mastered page given back: this one is the 30th").toMatchObject({ wall: false, left: "0" })
-  expect((await month(page))!.p, "and the list kept is 29 plus this page").toEqual([...seeds(29), "/Submissions/Achilles-Lock"])
-  expect((await stat(page)).counted, "the meter counted it").toBe(1)
+  await arrive(page, j, PATH)
+  // the technique's own deck: its Attacker half's (the app's name for it, read in the page)
+  const KEY = await page.evaluate((p) => { const a = (window as W).__neural; return a.nodes[a._nodeAndRoleForPath(p).idx].t + "|Attacker" }, PATH)
+  await learnDeck(page, KEY)
+  expect((await arrive(page, j, "/Submissions/Americana")).left, "premise: mastered, its credit came back: Americana is the 30th").toBe("0")
+  await learnDeck(page, KEY, 3, true)
+  expect(await page.evaluate((p) => { const a = (window as W).__neural; return a._answered(a.nodes[a._nodeAndRoleForPath(p).idx]) }, PATH), "premise: one card at 2, not mastered").toBe(false)
+  const again = await arrive(page, j, PATH)
+  expect(again, "opened this month, so whole after one wrong answer (the re-check's P8 walled it)").toMatchObject({ wall: false, walls: 0 })
+  expect(await stat(page), "decided free, nothing counted").toMatchObject({ decided: 1, free: 1, counted: 0 })
+  // it counts again: 31 opened and none mastered, so the next new page is walled
+  await controlWalls(page, j, "the lost mastery charged the count again")
 })
 
 test("a new month, or a clock set back, starts a fresh count", async ({ page }) => {
@@ -370,13 +434,13 @@ async function rollToNewPosition(page: Page, j: ReturnType<typeof journey>) {
 }
 const siteOf = (path: string) => path.replace(/\/(Top|Bottom|Attacker|Defender)$/, "")
 
-test("only a chosen place counts: a roll's landings are free and whole, a map tap is counted and walled", async ({ page }) => {
+test("only a chosen place counts: a roll's start counts, the landings its moves reach are free and whole, a map tap is walled", async ({ page }) => {
   const j = journey(page)
   await j.boot("/?meter=on")
   await landMountTop(page, j)
-  const start = await month(page)
-  expect(start?.p ?? [], "a roll's start counts nothing").toEqual([])
-  expect(start?.f, "a roll's start is free for the month: its site is in the free list").toContain("/Positions/Mount")
+  // THE PLACE A ROLL STARTS FROM IS CHOSEN (N2): the boot's first roll, rigged to Mount Top, is counted, not freed
+  expect(await month(page), "a roll's start is counted like any chosen page, and the free list stays empty").toEqual({ m: MONTH, p: ["/Positions/Mount"], f: [] })
+  expect((await stat(page)).counted, "the meter counted the start").toBe(1)
   await seed(page, fakes(30))
   // the allowance spent: a landing a move reaches is still free and whole
   const landed = await rollToNewPosition(page, j)
@@ -394,6 +458,36 @@ test("only a chosen place counts: a roll's landings are free and whole, a map ta
   expect((await shown(page)).wall, "a map tap past the allowance is walled").toBe(true)
   expect((await month(page))!.p, "a walled page is not counted").toEqual(seeds(30))
   expect((await stat(page)).walled, "the meter built that wall").toBeGreaterThan(0)
+})
+
+test("Explore's Play from starts a roll at a chosen place: past the allowance it is walled, and nothing joins the free list (N2)", async ({ page }) => {
+  const j = journey(page)
+  await j.boot("/?meter=on")
+  await landMountTop(page, j)
+  await seed(page, fakes(30))
+  // Explore's Positions section, as play-from-row.spec.ts opens it; then a row's ▶ and the confirm's Start, by mouse
+  await page.evaluate(() => (window as W).__neural.openPane("explore"))
+  await page.waitForTimeout(300)
+  await page.evaluate(() => { ([...document.querySelectorAll("[data-explore-section]")].find((e) => (e.textContent || "").startsWith("Positions")) as HTMLElement)?.click() })
+  await page.waitForTimeout(500)
+  const id = await page.evaluate(() => {
+    const a = (window as W).__neural, here = a.siteIdOf(a.nodes[a.currentPos].id)
+    const b = [...document.querySelectorAll("[data-play-from]")].find((e) => /^Positions\//.test(e.getAttribute("data-play-from") || "") && a.siteIdOf(e.getAttribute("data-play-from")) !== here) as HTMLElement | undefined
+    b?.scrollIntoView({ block: "center" })
+    return b?.getAttribute("data-play-from") ?? null
+  })
+  expect(id, "premise: a position row with its play").not.toBeNull()
+  const site = await page.evaluate((id) => "/" + (window as W).__neural._pageSlug((window as W).__neural.siteIdOf(id)), id)
+  await j.clickByMouse(`[data-play-from="${id}"]`, "the row's Play from")
+  await j.clickByMouse(".ng-cf-yes", "Start roll")
+  await pageOf(page, j, site, "the roll starts at the chosen place and its page renders")
+  await j.readerLayoutSettled()
+  expect(await page.evaluate(() => (window as W).__neural.moveCount || 0), "premise: no move was played").toBe(0)
+  expect((await shown(page)).wall, "the place a roll starts from is chosen: past the allowance, walled").toBe(true)
+  const held = (await month(page))!
+  expect({ p: held.p, f: held.f ?? [] }, "not counted (walled), and not freed: the free list stays empty").toEqual({ p: seeds(30), f: [] })
+  // and later by its address, both halves: still walled (nothing freed it)
+  for (const half of ["/Top", "/Bottom"]) expect((await arrive(page, j, site + half)).wall, `${site + half} later by its address: walled`).toBe(true)
 })
 
 test("countRollLandings turns it over: a roll landing then counts", async ({ page }) => {
