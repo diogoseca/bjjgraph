@@ -215,23 +215,22 @@ for (const touch of [true, false]) {
       const back = await look(page)
       expect([back.id, back.by], "1.1 s off the map: the look is the asked card's again").toEqual([card.id, 1])
       expect(await roll(page), "and still nothing of the roll touched").toEqual(r0)
-      // OVER A RUNNING ROLL a resting pointer names, and moves nothing (PUX1-M3)
+      // OVER A RUNNING ROLL a resting pointer names, and moves nothing (PUX1-M3). Counted as FLIGHTS (`hover_look`, one beat a
+      // flight, through a wrapper so the beat buffer's trimming cannot hide one): a look begun over a running roll is ended by
+      // the roll's own camera within a frame, so "no look held now" passed with the mutant in (the first cut of this step)
+      await page.evaluate(() => { const a = (window as W).__neural, f = a.fx; (window as W).__flights = 0; a.fx = function (b: string, p: W) { if (b === "hover_look") (window as W).__flights++; return f.call(this, b, p) } })
       await page.evaluate(() => { const a = (window as W).__neural; a.setDeckOpen(false) })
       await page.evaluate(() => { const a = (window as W).__neural; a.setPaused(false) })
       await j.advance(1000)
       const run = await page.evaluate(() => { const a = (window as W).__neural, n = a.nodes.find((q: W) => q.ty === "positions" && q.idx !== a.focusIdx && q.pi !== a.focusIdx && a.rsAllowsIdx(q.idx)); const ly = a._LY || ((q: W) => q.y), sc = a.W / a.cam.vw; return { id: n.id, x: (n.x - a.cam.cx) * sc + a.W / 2, y: (ly(n) - a.cam.cy) * sc + a.H / 2, shown: a._shown ? a._shown.i : null, paused: a.paused } })
       expect(run.paused, "premise: the roll runs").toBe(false)
-      const onScreen = run.x > 20 && run.x < 1420 && run.y > 20 && run.y < 880
-      if (onScreen) {
-        await page.mouse.move(run.x, run.y)
-        await j.advance(900)
-        expect(await page.evaluate(() => { const a = (window as W).__neural; return a._shown && a._shown.by === 2 ? a.nodes[a._shown.i].id : null }), "over a running roll a resting pointer moves nothing").toBeNull()
-      } else {
-        // the orb is off screen: hover it by the app's own hover record instead, the same rest
-        await page.evaluate((id) => { const a = (window as W).__neural, n = a.nodes.find((q: W) => q.id === id); a._hover = { idx: n.idx, t: a.now } }, run.id)
-        await j.advance(900)
-        expect(await page.evaluate(() => { const a = (window as W).__neural; return a._shown && a._shown.by === 2 ? a.nodes[a._shown.i].id : null }), "over a running roll a resting pointer moves nothing").toBeNull()
-      }
+      // the pointer a mouse on the map (moved there for real), and the app's own hover record on a position orb that is not
+      // the one stood on (the orb may sit under the running roll's own overlays, where no pointer reaches it): the same input
+      // the frame reads, held 0.9 s, well past the 0.4 s settle
+      await page.mouse.move(700, 200); await page.mouse.move(720, 210)
+      await page.evaluate((id) => { const a = (window as W).__neural, n = a.nodes.find((q: W) => q.id === id); a._hover = { idx: n.idx, t: a.now } }, run.id)
+      await j.advance(900)
+      expect(await page.evaluate(() => (window as W).__flights), "over a running roll a resting pointer moves nothing").toBe(0)
     })
   })
 }
