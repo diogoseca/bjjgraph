@@ -416,7 +416,6 @@
         "channel": "Nate Kleinfeld",
         "duration": 131,
         "vertical": false,
-        "front": true,
         "verified": "2026-11-09"
       }
     ]
@@ -612,7 +611,7 @@
         "title": "Stop the half guard underhook with this simple Jiu Jitsu tip!",
         "channel": "Malachy Friedman",
         "duration": 97,
-        "vertical": false
+        "vertical": true
       }
     ]
   }
