@@ -23551,8 +23551,8 @@ standing +32.4 points (traffic +25.7), at ~60% of traffic's share of the game; d
 (0 before); a strong player who cannot escape mount or side control is asked those escapes first, 8 a day (U171 a's cap).
 Not priced, for the owner: defending transitions (21.3% of the game) and mastery past the cap.
 
-**Bytes.** Eager +258 B gzip on dev v1.336.0 (397,200 → 397,458; ~270 accepted: putting the backward pass back paid for F1).
-Deferred +9,317 B raw, all gameplan.js; the ceiling moved to 574,326 B in its own commit (U207 a).
+**Bytes.** Eager +261 B gzip on dev v1.338.0 (397,257 → 397,518; ~270 accepted: putting the backward pass back paid for F1).
+Deferred +9,317 B raw, all gameplan.js; the ceiling moved to 580,879 B in its own commit (U207 a).
 
 **Proof.** `tests/plan_blend.test.mjs` (14; frozen `plan_value_first20.json`, unchanged by dev v1.336.0's 104 reworded
 questions, which moved no rate). Mutants V1–V10 and V12–V18 are red there. V11 is red in
