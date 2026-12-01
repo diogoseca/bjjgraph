@@ -23407,51 +23407,28 @@ pinned to leave defensive options byte-identical; a mutant of the batch writer t
 
 ## v1.326.0 — Master the game's new material comes by how much it raises your chance of winning from standing; your defence of a finish is priced (BLEND1; the owner's U230 c, U243 and U244, 1 Dec 2026)
 
-**What a player sees.** When nothing is due, the new moves and cards come in the order that most raises the chance of
-winning a roll from standing, the way the player plays: FLOW's exact adjoint, a loss counting as 3 wins until the loss-weight
-setting (LOSS1) lands. How often a place comes up is inside that gain (how often you reach it × how much it changes the result
-there); traffic only orders things of equal value, zero included. The plan prices again after every position's new things as if
-they were learned ("what's the node that mastering further increases that at this time? … then the next"). What is due, the
-three-due-longest guard, a player with no answer yet (still the weak-spot plan) and a cold FLOW (the traffic order, said in
-`value.status`) are unchanged. The words say it: "New cards, picked for how much they raise your chance of winning a roll from
-standing."
+**What a player sees.** When nothing is due, new moves and cards come in the order that most raises the chance of winning a
+roll from standing, the way the player plays (FLOW's exact adjoint; a loss counts as 3 wins until LOSS1). How often a place
+comes up is inside that gain; traffic only orders equal values, zero included. The plan prices again after every position's new
+things as if they were learned. Unchanged: what is due, the guard, a player with no answer yet, a cold FLOW (the traffic order,
+said in `value.status`).
 
 **FLOW prices your defence of a finish** as the game does (`ngKnowledgeEscapeChance`): the opponent's submission lands at its
-rate less your mastery of its Defender deck, floored at 0.08 (`NG_FLOW_DEF_LO`, `ngFlowOppP`; Python twin `p_opp`, `DEF_LO`).
-At mastery 0 nothing moves (V0 +0.054501 before and after); 261 Defender decks registered (no-gi gate); the adjoint matches
-finite differences to 2.3e-9 on both sides; `tests/artifacts/flow_reference.json` regenerated (26/26 JS-vs-Python).
+rate less your Defender mastery, floored at 0.08 (`ngFlowOppP`; Python twin `p_opp`). At mastery 0 nothing moves (V0 +0.054501);
+261 Defender decks; the adjoint matches finite differences to 2.3e-9; `flow_reference.json` regenerated.
 
-**Measured** (scratch/planner/plan2_defence.mjs, outside the repo; six sample players + a "chink" player × gi/no-gi, λ 3,
-from standing; the report is reports/planner.md, "BLEND1, defence options"):
-- after 20 / 100 / 500 new things the value order keeps 61 / 64 / 60% of the share of the game traffic teaches and gains
-  about 1.4 to 1.6 times the win chance traffic gains (a fresh player: +32.4 points from standing after 500, traffic +25.7);
-- defending-submission cards arrive by their value: 45 of a fresh player's first 500 (0 before);
-- the chink player (everything to the cap but the escapes from mount and side control): every valued new thing is one of those
-  escapes (178 in gi, 24 Defender decks among them); 8 a day, the most U171 a's 4-new-per-position rule allows at two positions;
-- greedy per position against per item: 9 of 14 frozen players' first 20 identical, 5 share 12-18; the win gain within 1% over
-  500 in the simulation, at a quarter of the solves (`NG_PQ_GREEDY` = "position", one constant).
+**Lazy** (the orchestrator's ruling on the phone cost, 0.5–0.8 s a plan at 4× CPU before): no plan solves in the call that
+asked; the solves are kept per mastery, priced after the frame one a task, reused until an answer changes mastery; the row's
+count never reads them. At 390×631, CPU 4×: count 77–98 ms, open after an answer 76–100, open with due cards 69–119, open with
+the value priced 124–167, no solve in any. The weak spots' FLOW solve after an answer: dev 807–868 ms, this 775–847.
 
-**The value is lazy** (the orchestrator's ruling on the phone cost: 0.5 to 0.8 s a plan at 4× CPU when the value was solved
-inside the call). No plan solves in the call that asked: the solves are kept for the player's mastery as it is (a fingerprint
-of every deck's), priced after the frame one solve a task (`ngPqWarm`), and reused until an answer changes mastery; the drawer
-row's count never reads the value (`planSummary(1)`); a plan that needs a value not priced yet is the traffic order, said
-("pending"). Measured at 390×631, touch, CPU 4× (scratch/planner/phone_timing.mjs and phone_answer.mjs, outside the repo):
-- the row's count 77–98 ms; an open right after an answer (not priced yet) 76–100 ms; an open with due cards filling the day
-  69–119 ms; an open with the value priced 124–167 ms; none of them makes a solve (before: 511–844 ms, five solves);
-- the warm-up: about 2 to 4 s of wall time after the frame, in tasks of 70–400 ms, off any tap;
-- right after an answer FLOW's weak-spots score is solved again (before BLEND1 too): dev 807–868 ms, BLEND1 775–847 ms once
-  the opponent's turn stopped allocating per state and move (it had cost ~30%).
-- Pinned: `tests/plan_blend.test.mjs` ("lazy: …", mutants V9, V10, V12) and `e2e/journeys/practice-order.spec.ts` ("opening
-  with due cards never prices the value": plans built, solves 0; mutant V11).
+**Measured** (seven sample players × gi/no-gi; reports/planner.md): after 500 new things a fresh player's win chance from
+standing +32.4 points (traffic +25.7), at ~60% of traffic's share of the game; defending-submission cards 45 of the first 500
+(0 before); a strong player who cannot escape mount or side control is asked those escapes first, 8 a day (U171 a's cap).
+Not priced, for the owner: defending transitions (21.3% of the game) and mastery past the cap.
 
-**Not priced, for the owner** (two decisions): defending TRANSITIONS (21.3% of the game; no odds read it anywhere: the game,
-the MDP's opponent and FLOW would all change) and mastery past the cap (the knowledge law; it must only add). Nothing in the
-cards joins a defending deck to its attacking deck (0 of 397 shared groups).
+**Bytes.** Eager +298 B gzip (accepted); deferred +9,238 B raw, the ceiling to 574,247 B in its own commit (U207 a).
 
-**Bytes.** Eager +298 B gzip against dev (FLOW's defence ~224, the planner join and its laziness ~70; accepted by the
-orchestrator: one FLOW for weak spots and the plan). Deferred +9,238 B raw (`gameplan.js` 57,016 → 66,254: FLOW's solver
-bundled into the planner, the law, the memo and its warm-up); the deferred ceiling moved to its measured use, 574,247 B, in its
-own commit (the owner's standing rule, within his 600,000).
-
-**Proof.** `tests/plan_blend.test.mjs` (11; frozen `tests/artifacts/plan_value_first20.json`), mutants V1-V8 each red on a
-named test (its header). `tests/flow.test.mjs` 26/26. Three journeys read the count line by `plan.value`.
+**Proof.** `tests/plan_blend.test.mjs` (12; frozen `plan_value_first20.json`), mutants V1–V10 and V12 red there, V11 red in
+`e2e/journeys/practice-order.spec.ts` (two weaker forms survived, recorded there); `tests/flow.test.mjs` 26/26; the e2e DSL's
+`knowsPlanMoves` marks every seated move at once (the value order never ran out of places with a move left).
