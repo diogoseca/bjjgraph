@@ -483,6 +483,7 @@ Numbers live where they are enforced, never in prose here — prose copies drift
 | `tests/artifacts/ruleset_surfaces.json` | `validate:surfaces` | one row per enumeration that deliberately skips the mask, each with a REASON; a row matching nothing fails |
 | `tests/artifacts/deploy_gate.json` | `tests/deploy_gate.test.mjs`, e2e-full's listing step, `posttest:curated` | one row per `@curated` test, with its tier and reason: a tag with no row fails, a row with no test fails, and so does a gate run whose passed tests are not exactly the rows; `tests/artifacts/deploy_gate_budget.json` holds the line, which both deploys' tripwire reads after the upload |
 | `tests/artifacts/wikilink_ambiguity_baseline.json` | `regenerate:md` | bare names no family decides; a new one fails, a cleared one fails `--all`; move with `--accept-ambiguity --reason` |
+| `tests/artifacts/question_length_baseline.json` | `validate:question-length` | playable questions over 70 characters: any other count fails, a fall too until locked; move with `--accept --reason` |
 
 **Suites own dedicated ports** (core :8133, gen :8127, share :8129, replay :8151), all with
 `reuseExistingServer:false`. A config that reuses another worktree's server tests *that worktree's*
