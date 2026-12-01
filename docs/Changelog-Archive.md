@@ -23220,7 +23220,41 @@ so they are listed too. One card already held 4 clips, the cap: there the wrong 
 captions, no speech or split calls, the gap cards past the lanes, and every front description outside the swept
 channels (read when it was approved, not tonight).
 
-## v1.309.0 — A monthly allowance of new pages per device, built OFF (METER1, 1 Dec 2026)
+## v1.316.0 — The question batch tool: shorter questions, most-met first, every key kept (WORD1 S2-0; the owner's U238 a and U239 a, 1 Dec 2026)
+
+**Why.** WORD1 Stage 1 (the census, outside the repo): 19,892 of the 21,719 playable questions are over the 70-character
+soft target (none over the schema's 100), and the long ones carry 92.2% of what players are asked by the practice queue's
+own weight; the 250 most-met carry 26% of all card traffic, the top 1,000 44.5%, the top 4,000 71%. The owner approved the
+card style with 24 hand-written samples (U238 a, "Yes, this style"), so the wording ships in batches by traffic.
+`rewrite_questions.py` could only reword questions over 100, which is none.
+
+**What.** `scripts/rewrite_questions.py` gains six steps on a batch folder (outside the repo, or the ignored
+`logs/question_sweep/`): `--select` (the units over `--target`, most-met first, by the rating's weight read from an emitted
+payload through `_neural_decks.py`), `--propose` (the writer, under `STYLE`, the owner's rule verbatim), `--judge` (a second
+model: same fact or not), `--sheet` (the reader's sheet, with every dropped qualifier word, safety card and multi-copy
+unit flagged), `--apply-batch` and `--verify-batch`. The legacy `--check` and `--apply` are unchanged. `docs/Content.md`
+carries the style.
+- **One TEXT is one unit.** Every card holding a text is reworded alike, so the emitter's dedupe by text and the shared
+  index keep seeing one card (`check_card_keys.py`, "BEFORE THE FIRST ID": a text held by two tiers of one deck, reworded
+  in one, would stop the emit).
+- **Refused, listed, never reworded:** a text whose copies carry DIFFERENT answer lines. On dev 75 texts, 165 cards: two
+  facts under one key, so the shared index credits one for the other. U239 a: another seat splits them.
+- **Every key kept.** A copy writes `id` = its key at the time (its own id, or the hash of the replaced text), the rule
+  CARD1-S2 gave the old `--apply`. Nothing is written unless every unit passes: each final text is one plain question
+  within 100, unique in the batch, held by no other card, hashing to no other card's key; each copy still holds the unit's
+  text; each file is in the house JSON format (one hand-formatted file, `Demi Guard.json`, would otherwise be
+  reformatted whole).
+- **`--verify-batch` sees what the gate cannot.** Against a git base it fails a WRONG id (the card-key gate passes any
+  8 hex: its own "THE ID RULE IS MISSING"), a reword outside the batch, a changed field other than the question and id,
+  an added, removed or moved card, and zero compared.
+- **Tokens** of every call are summed per step in the batch's `usage.json` and printed.
+
+**Proof.** `tests/question_batch.py` (10 cases, run by `tests/question_batch.test.mjs` in the units), no model called: the
+fake `claude -p` validates each answer against the request's own JSON schema. Mutants, each red: no id written (2 cases),
+the differing-answer refusal removed (6), the verifier's id check removed (1). `tests/question_rewrite.test.mjs` (the
+legacy path) unchanged and green.
+
+## v1.322.0 — A monthly allowance of new pages per device, built OFF (METER1, 1 Dec 2026)
 
 The owner, 1 December: a number of new Positions, Transitions and Submissions pages a device opens each calendar month,
 then a wall; Concepts and Systems exempt, and every page whose questions the player has answered exempt too, "so playing
@@ -23256,6 +23290,6 @@ Mutants, each red on a named test: limit ignored (the 31st page walled, `the 30t
 **Payload.** Eager gzip +48 B (the two lines above). Deferred raw +5,575 B (reader.js and reading.css), the
 ceiling moved to measured use in its own commit: 565,009 -> 570,584 B, 29,416 B left of the owner's 600,000.
 
-**Not done here, on purpose.** What the wall offers besides Keep playing: frames only here (an account, a trial); the owner
+**Not done here, on purpose.** What the wall offers besides Keep playing: other actions are frames only here; the owner
 then chose a free account with a larger allowance (U233 b, 1 Dec), the next job, with the account's count kept on the server.
 A sentence on the privacy page for the day the switch goes on; anything about private windows (another seat).
