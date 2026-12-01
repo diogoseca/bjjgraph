@@ -689,18 +689,8 @@ order: Search, **Explore** (an expandable list: Positions, Transitions, Submissi
 Principles, Learning — the category folds below), **Master the game** (U60 b: no Train header; the Path row left in
 v1.287.0), **Your lists**, **Last rolls**, and the **badge** at the foot, which shows today ("Today: 12
 of 20 cards · 2 rolls"; the day's rolls persist as `rollDays`) before it is opened and opens a short menu (Settings,
-Feedback, sign in/out; Terms · Privacy · GitHub small). Master the game opens ON ITS FIRST CARD (PUX1, owner 1 Dec
-2026): the belt line on top, the day's count, the card answerable at once, only the next ask peeking under it (a press
-on the peek is ›), the navigation (≡ ‹ Reveal ›) in the pinned foot. ≡ shows its list (L1): a button back to today's
-card, the places you have been to, each opening the session (§8), "More new cards", "Belt lessons" (the corridor) and
-the session's details. A corridor door, "Belt lessons" or the details fold opened before the plan lands, the day's goal
-met, or nothing to ask leave it on the list. Last rolls: the roll history. The brand leads back.
-THE NODE IN FOCUS, WITHOUT ITS ARTICLE (PUX1): one look, `_lookAt`: the camera at select's own framing (`rollCamTarget`),
-the node named and lit with every move it deals while the game is held. A Practice card being asked and a settled hover
-reach it; a press on an orb (select) stages, as before; "Show on the map" shares its state and keeps its wider framing
-(on a phone its tap rules are built on it). A hover settles after 0.4 s at rest on one
-orb, a mouse only, never over a running roll; after its flight hover waits for 24 px of movement; the pointer off the
-map for 0.7 s gives the look back (to the asked card's node while one is asked; else the camera stays).
+Feedback, sign in/out; Terms · Privacy · GitHub small). Master the game opens on its first card, the next one peeking
+(PUX1); ≡ is its list (L1). A card or a settled hover is the map's one look (`_lookAt`). Last rolls: the roll history.
 The view ids are `explore` · `history`; a request for `challenges` (or `collection`) opens Master the game
 (`openCorridor`), and a stored `challenges` lands on the list, not written back. A lit page fades the rest of the
 map to 20%, easing on the wall clock. The icon stays reachable during a catch (U16 b, U66 a);
