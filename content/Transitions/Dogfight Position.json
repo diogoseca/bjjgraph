@@ -179,7 +179,7 @@
     ],
     "flashcards": [
       {
-        "question": "Dogfight Position: what does recognize the pressure require?",
+        "question": "Dogfight Position: what pressure must you recognize?",
         "answer": "Begin underneath the arm-weaving passer, with a frame protecting the space around your upper body.",
         "answer_line": "Woven-arm pressure on the legs",
         "distractors": {
@@ -190,10 +190,11 @@
           "trap": [
             "A rear choke already secured"
           ]
-        }
+        },
+        "id": "3e50c793"
       },
       {
-        "question": "Dogfight Position: what does keep inside space require?",
+        "question": "Dogfight Position: what do you build before rising to keep space?",
         "answer": "Use the frame to make room for the underhook without reaching an unsupported arm away from the body.",
         "answer_line": "An upper-body frame before rising",
         "distractors": {
@@ -204,10 +205,11 @@
           "trap": [
             "A sweep without controlling the base"
           ]
-        }
+        },
+        "id": "4cb138d0"
       },
       {
-        "question": "Dogfight Position: what does establish the underhook require?",
+        "question": "Dogfight Position: what must the underhook connect to before you rise?",
         "answer": "Connect the underhook before trying to lift the shoulders and rise underneath the passer.",
         "answer_line": "Underhook connected to the torso",
         "distractors": {
@@ -218,10 +220,11 @@
           "trap": [
             "Side control immediately on rising"
           ]
-        }
+        },
+        "id": "8917621c"
       },
       {
-        "question": "Dogfight Position: what does connect to the far leg require?",
+        "question": "Dogfight Position: what do you connect to under their base?",
         "answer": "Add the far-leg connection described by the counter while keeping your head and shoulder supported.",
         "answer_line": "Far-leg control beneath the base",
         "distractors": {
@@ -232,10 +235,11 @@
           "trap": [
             "An ankle-only leg-lock grip"
           ]
-        }
+        },
+        "id": "ac455276"
       },
       {
-        "question": "Dogfight Position: what does rise with the connection require?",
+        "question": "Dogfight Position: how do you rise while keeping the connection?",
         "answer": "Come up through the available elbow and knee base while retaining the underhook and leg connection.",
         "answer_line": "Elbow-to-knee rise under control",
         "distractors": {
@@ -246,10 +250,11 @@
           "trap": [
             "A rear choke already secured"
           ]
-        }
+        },
+        "id": "230fffa5"
       },
       {
-        "question": "Dogfight Position: what does stop at dogfight require?",
+        "question": "Dogfight Position: where does this exchange end?",
         "answer": "The success is Dogfight Position/Bottom. A later reversal or pass requires its own completed action.",
         "answer_line": "Dogfight before any separate sweep",
         "distractors": {
@@ -260,7 +265,8 @@
           "trap": [
             "A sweep without controlling the base"
           ]
-        }
+        },
+        "id": "9a8607b8"
       }
     ],
     "safety_considerations": "Practice cooperatively with controlled movement. Stop at any tap, verbal signal, or distress; release all joint or neck pressure before changing direction. Do not force a trapped knee, shoulder, or neck to preserve the route."
@@ -348,9 +354,10 @@
         "answer": "Stop at a tap, verbal signal, distress, or a loaded joint or neck. Release before changing direction."
       },
       {
-        "question": "Against Dogfight Position, does interrupting one grip guarantee a new position?",
+        "question": "Dogfight Position: one grip broken, what do you check?",
         "answer": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed.",
-        "answer_line": "The remaining body and leg controls"
+        "answer_line": "The remaining body and leg controls",
+        "id": "bac26b2a"
       }
     ],
     "training_progressions": [

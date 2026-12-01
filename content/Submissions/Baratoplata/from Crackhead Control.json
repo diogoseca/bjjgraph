@@ -215,7 +215,7 @@
     ],
     "flashcards": [
       {
-        "question": "Baratoplata from Crackhead Control: what does recognize the starting clinch require?",
+        "question": "Baratoplata: what makes up the starting clinch?",
         "answer": "Start as the bottom holder of Crackhead Control with the first high leg and second reinforcing leg connected.",
         "answer_line": "Two high legs reinforce the clinch",
         "distractors": {
@@ -226,10 +226,11 @@
           "trap": [
             "A rear choke from back control"
           ]
-        }
+        },
+        "id": "fb1c0b62"
       },
       {
-        "question": "Baratoplata from Crackhead Control: what does keep posture controlled require?",
+        "question": "Baratoplata: where do you keep their upper body to control posture?",
         "answer": "Keep the upper body close while making room to isolate the arm, rather than assuming the high clinch already isolates it.",
         "answer_line": "The opponent stays close to guard",
         "distractors": {
@@ -240,10 +241,11 @@
           "trap": [
             "Explosive shoulder turn to finish"
           ]
-        }
+        },
+        "id": "9275eef9"
       },
       {
-        "question": "Baratoplata from Crackhead Control: what does establish the arm isolation require?",
+        "question": "Baratoplata from Crackhead Control: what arm control comes first?",
         "answer": "Establish the Duda-style arm isolation required for the Baratoplata before changing the leg and grip arrangement.",
         "answer_line": "Separate Duda-style arm control",
         "distractors": {
@@ -254,10 +256,11 @@
           "trap": [
             "The clinch already finishes the lock"
           ]
-        }
+        },
+        "id": "cbc451a0"
       },
       {
-        "question": "Baratoplata from Crackhead Control: what does enclose the shoulder require?",
+        "question": "Baratoplata: what do you keep controlled to enclose the shoulder?",
         "answer": "Build the shoulder enclosure while keeping the wrist and upper arm connected and the knee comfortably supported.",
         "answer_line": "Upper arm and wrist under control",
         "distractors": {
@@ -268,10 +271,11 @@
           "trap": [
             "A foot grip creating a kneebar"
           ]
-        }
+        },
+        "id": "b3ec27e8"
       },
       {
-        "question": "Baratoplata from Crackhead Control: what does apply gradual pressure require?",
+        "question": "Baratoplata from Crackhead Control: how do you apply the pressure?",
         "answer": "Take up slack slowly and stop before the joint is forced; do not add speed to compensate for missing isolation.",
         "answer_line": "Controlled shoulder loading",
         "distractors": {
@@ -282,10 +286,11 @@
           "trap": [
             "A rear choke from back control"
           ]
-        }
+        },
+        "id": "61d0fdb5"
       },
       {
-        "question": "Baratoplata from Crackhead Control: what does release on any signal require?",
+        "question": "Baratoplata: on a tap, what do you release first?",
         "answer": "Remove the shoulder pressure at once on a tap or verbal stop, then free the wrist and leg connection.",
         "answer_line": "Unload shoulder before unwrapping",
         "distractors": {
@@ -296,7 +301,8 @@
           "trap": [
             "Explosive shoulder turn to finish"
           ]
-        }
+        },
+        "id": "e8a18b2e"
       }
     ],
     "clips": [
@@ -393,9 +399,10 @@
         "answer": "Stop at a tap, verbal signal, distress, or a loaded joint or neck. Release before changing direction."
       },
       {
-        "question": "Against Baratoplata from Crackhead Control, does interrupting one grip guarantee a new position?",
+        "question": "Baratoplata from Crackhead Control: grip broken, what do you check?",
         "answer": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed.",
-        "answer_line": "The remaining body and leg controls"
+        "answer_line": "The remaining body and leg controls",
+        "id": "f1a97315"
       }
     ],
     "training_progressions": [

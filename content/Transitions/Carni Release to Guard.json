@@ -174,7 +174,7 @@
     ],
     "flashcards": [
       {
-        "question": "Carni Release to Guard: what does recognize the holding side require?",
+        "question": "Carni Release to Guard, bottom: what do you own before you release?",
         "answer": "Begin as the player applying Carni, with the opponent's upper arm and shoulder captured by your leg connection.",
         "answer_line": "Bottom player owns shoulder clamp",
         "distractors": {
@@ -185,10 +185,11 @@
           "trap": [
             "Pulling foot against a fixed knee"
           ]
-        }
+        },
+        "id": "8ce3bb45"
       },
       {
-        "question": "Carni Release to Guard: what does remove wrist leverage require?",
+        "question": "Carni Release to Guard: what must be released before the arm moves?",
         "answer": "Stop the submission loading before letting the opponent's arm move through the enclosure.",
         "answer_line": "Wrist and shoulder pressure released",
         "distractors": {
@@ -199,10 +200,11 @@
           "trap": [
             "Turn before shoulder pressure ends"
           ]
-        }
+        },
+        "id": "f3420bfa"
       },
       {
-        "question": "Carni Release to Guard: what does open the leg clamp require?",
+        "question": "Carni Release to Guard: how do you open the leg clamp?",
         "answer": "Support the knee and move through the hip to open the clamp; do not wrench the foot to free the arm.",
         "answer_line": "Hip-led release of the high leg",
         "distractors": {
@@ -213,10 +215,11 @@
           "trap": [
             "An ankle-release from a heel hook"
           ]
-        }
+        },
+        "id": "61b34cc4"
       },
       {
-        "question": "Carni Release to Guard: what does keep an inside frame require?",
+        "question": "Carni Release to Guard: what keeps an inside frame as you release?",
         "answer": "Retain a forearm barrier as the shoulder is released so you can remain facing the opponent.",
         "answer_line": "Forearm between the upper bodies",
         "distractors": {
@@ -227,10 +230,11 @@
           "trap": [
             "A reversal directly into top mount"
           ]
-        }
+        },
+        "id": "dcef4017"
       },
       {
-        "question": "Carni Release to Guard: what does restore the knees require?",
+        "question": "Carni Release to Guard: where do your knees return to restore guard?",
         "answer": "Bring the knees into a comfortable guard shape as the high-leg connection opens.",
         "answer_line": "Knees return between the torsos",
         "distractors": {
@@ -241,10 +245,11 @@
           "trap": [
             "Pulling foot against a fixed knee"
           ]
-        }
+        },
+        "id": "cc265df3"
       },
       {
-        "question": "Carni Release to Guard: what does confirm the guard reset require?",
+        "question": "Carni Release to Guard: what guard do you confirm underneath?",
         "answer": "Close ordinary guard when the distance permits. If it does not, maintain facing open guard rather than forcing the ankles together.",
         "answer_line": "Closed guard underneath",
         "distractors": {
@@ -255,7 +260,8 @@
           "trap": [
             "Turn before shoulder pressure ends"
           ]
-        }
+        },
+        "id": "03343967"
       }
     ],
     "safety_considerations": "Practice cooperatively with controlled movement. Stop at any tap, verbal signal, or distress; release all joint or neck pressure before changing direction. Do not force a trapped knee, shoulder, or neck to preserve the route."
@@ -343,9 +349,10 @@
         "answer": "Stop at a tap, verbal signal, distress, or a loaded joint or neck. Release before changing direction."
       },
       {
-        "question": "Against Carni Release to Guard, does interrupting one grip guarantee a new position?",
+        "question": "Carni Release to Guard: one grip broken, what do you check?",
         "answer": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed.",
-        "answer_line": "The remaining body and leg controls"
+        "answer_line": "The remaining body and leg controls",
+        "id": "1da8f8fb"
       }
     ],
     "training_progressions": [

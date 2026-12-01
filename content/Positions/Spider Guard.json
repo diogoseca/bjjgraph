@@ -390,7 +390,7 @@
     ],
     "flashcards": [
       {
-        "question": "Against Spider Guard with both feet on your biceps and sleeve grips, what is your first priority?",
+        "question": "Spider Guard top, feet on biceps, sleeve grips: what comes first?",
         "answer": "Your first priority must be systematically breaking the sleeve grips before attempting any passing sequence. With grips intact, any forward movement plays into the Spider Guard player's strength by loading their sweeping mechanisms. Use the thumb strip or two-hands-on-one break while maintaining upright posture. Only after breaking at least one grip should you initiate passing sequences.",
         "answer_line": "Break the sleeve grips first",
         "distractors": {
@@ -401,10 +401,11 @@
           "trap": [
             "Push arms through foot pressure"
           ]
-        }
+        },
+        "id": "310ceaf1"
       },
       {
-        "question": "What base and stance fundamentals should you maintain when facing Spider Guard?",
+        "question": "Spider Guard, top: what base and stance do you keep?",
         "answer": "Maintain a wide stance with feet outside the opponent's hips and weight distributed evenly between both legs. Keep knees slightly bent for mobility and your back straight with shoulders over hips to maintain strong posture. This base prevents the most common sweeps which rely on compromising your balance by catching you with weight committed to one side or with a narrow base.",
         "answer_line": "Wide base, even weight, bent knees",
         "distractors": {
@@ -415,10 +416,11 @@
           "trap": [
             "Straight legs, weight on toes"
           ]
-        }
+        },
+        "id": "8748cf03"
       },
       {
-        "question": "What signals a switch from Spider Guard to lasso, and how should you react immediately?",
+        "question": "Spider Guard, top: what do you feel that signals a switch to lasso?",
         "answer": "The transition signal is when one foot begins threading under your arm toward your shoulder rather than pushing against your bicep. You must act immediately during this transition window before the lasso is secured deeply. Either strip the sleeve grip on that side and step back, or circle toward the lasso side and begin a backstep passing sequence before the lasso is fully established.",
         "answer_line": "Foot threading under your arm",
         "distractors": {
@@ -429,10 +431,11 @@
           "trap": [
             "Push through and ignore it"
           ]
-        }
+        },
+        "id": "e3527673"
       },
       {
-        "question": "Why should you avoid using your arms to push against the foot pressure on your biceps?",
+        "question": "Spider Guard top: why avoid pushing the foot pressure with your arms?",
         "answer": "Using your arms to fight foot pressure creates rapid arm fatigue while the bottom player maintains control with minimal energy expenditure using their stronger leg muscles. This is an energy battle you cannot win. Instead, use posture, distance management, and systematic grip breaks to neutralize the Spider Guard. Step back to reduce foot pressure effectiveness rather than muscling through it.",
         "answer_line": "Arms fatigue, use posture instead",
         "distractors": {
@@ -443,10 +446,11 @@
           "trap": [
             "Muscle through with straight arms"
           ]
-        }
+        },
+        "id": "9a04b465"
       },
       {
-        "question": "After breaking the Spider Guard grips, what must you do at once to stop them re-establishing?",
+        "question": "Spider Guard, top: after breaking their grips, what do you do at once?",
         "answer": "Immediately control the opponent's pants at the knees or ankles and drive forward pressure to flatten their guard structure before they can re-establish grips. Simply breaking grips and pausing allows immediate Spider Guard recovery. The moment grips break, you must establish your own dominant grips and begin your passing sequence to capitalize on the positional advantage you've created.",
         "answer_line": "Control pants, drive forward",
         "distractors": {
@@ -457,10 +461,11 @@
           "trap": [
             "Back away to create space"
           ]
-        }
+        },
+        "id": "a32aadde"
       },
       {
-        "question": "They have single-side Spider Guard plus a collar grip - what passing opportunity does this open?",
+        "question": "Spider Guard, single side plus collar grip: which pass does this open?",
         "answer": "Single-side Spider Guard with collar grip creates an opening for knee slice or long step passing sequences on the uncontrolled side. The collar grip controls posture but doesn't control the passing lane on the side without the bicep hook. Address the collar grip with posture or strip it, then immediately attack with knee slice, cutting toward the side that has no Spider Guard hook defending it.",
         "answer_line": "Knee slice the open side",
         "distractors": {
@@ -471,10 +476,11 @@
           "trap": [
             "Stack pass into the hook"
           ]
-        }
+        },
+        "id": "7ff844b6"
       },
       {
-        "question": "When a Spider Guard player drops foot pressure to enter a triangle or omoplata, how do you pass?",
+        "question": "Spider Guard top, they drop feet to attack: how do you pass?",
         "answer": "The moment they release foot pressure for a submission entry, you have a window to either stack pass by driving your weight forward and stacking them on their shoulders, or execute a leg drag pass by controlling the attacking leg and dragging it across their body. Their commitment to the submission attempt temporarily removes their distance control, creating a passing opportunity if you recognize it immediately.",
         "answer_line": "Stack pass or leg drag now",
         "distractors": {
@@ -485,10 +491,11 @@
           "trap": [
             "Push straight forward into legs"
           ]
-        }
+        },
+        "id": "6b12d828"
       },
       {
-        "question": "How do you manage energy expenditure when facing a skilled Spider Guard player in a long match?",
+        "question": "Spider Guard top, long match: how do you manage your energy?",
         "answer": "Prioritize posture and distance over constant forward pressure. Step back when necessary to reset rather than fighting through strong grips. Use efficient grip-breaking mechanics rather than strength-based breaks. Wait for transition moments when they're moving between positions or switching grips to launch your passing attacks. Avoid prolonged static grip battles which favor the guard player's energy conservation.",
         "answer_line": "Prioritize posture over pressure",
         "distractors": {
@@ -499,7 +506,8 @@
           "trap": [
             "Grind through static grip fights"
           ]
-        }
+        },
+        "id": "b697a1eb"
       }
     ],
     "clips": [
@@ -864,7 +872,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the optimal grip position on the sleeves for maximum Spider Guard control?",
+        "question": "Spider Guard: where on the sleeves is the best grip?",
         "answer": "Grips should be established at or above the opponent's elbows using deep four-finger sleeve grips. This position maximizes the lever arm length, providing stronger control over the opponent's arm movement and posture. Gripping too low on the wrists or forearms creates weak control that opponents can easily strip, while gripping near the elbows gives you mechanical advantage for pulling, pushing, and redirecting their movement.",
         "answer_line": "Deep grip at or above elbow",
         "distractors": {
@@ -875,10 +883,11 @@
           "trap": [
             "Grip low on the forearm"
           ]
-        }
+        },
+        "id": "4b144c41"
       },
       {
-        "question": "Your opponent is driving forward with low posture trying to pressure pass - how should you respond?",
+        "question": "Spider Guard, they drive forward with low posture: what do you do?",
         "answer": "Against forward pressure with low posture, transition one leg to lasso by threading it under their arm and over their shoulder. This converts their forward pressure into a sweep setup. Alternatively, if they commit significant weight forward, use their momentum for a balloon sweep by extending both legs and elevating them overhead, or execute a scissor sweep by collapsing one bicep hook while extending the other leg. Never try to hold them out with straight arm strength against forward pressure.",
         "answer_line": "Convert pressure into a sweep",
         "distractors": {
@@ -889,10 +898,11 @@
           "trap": [
             "Hold them out with straight arms"
           ]
-        }
+        },
+        "id": "88f68d14"
       },
       {
-        "question": "Why must your hips remain elevated and mobile in Spider Guard rather than flat on the mat?",
+        "question": "Spider Guard: what does keeping your hips mobile and off the mat stop?",
         "answer": "Elevated, mobile hips are essential for three reasons: First, they enable quick angle creation for sweep setups and guard transitions. Second, they provide the ability to adjust foot placement instantly as the opponent moves. Third, they prevent stack passes because stacking requires your hips to be flat and compressed. Mobile hips also allow you to follow the opponent's lateral movement during passing attempts and maintain the perpendicular angle needed for effective sweeps.",
         "answer_line": "Mobile hips prevent stack passes",
         "distractors": {
@@ -903,10 +913,11 @@
           "trap": [
             "Flatten hips to add pressure"
           ]
-        }
+        },
+        "id": "8c5e06da"
       },
       {
-        "question": "Your opponent successfully breaks one of your sleeve grips - what should you do immediately?",
+        "question": "Spider Guard, they break a sleeve grip: what do you do first?",
         "answer": "Immediately recognize whether you can regain the grip or must transition to another position. If regaining is possible, use the foot pressure on that side to prevent them from withdrawing their arm while fighting for the grip. If they've withdrawn the arm completely, immediately transition to a guard that works with single-sleeve control such as collar-sleeve, lasso, or de la riva. Never remain in a compromised Spider Guard hoping to recover.",
         "answer_line": "Regain grip or switch guards",
         "distractors": {
@@ -917,7 +928,8 @@
           "trap": [
             "Stay in broken spider guard"
           ]
-        }
+        },
+        "id": "0a79c054"
       },
       {
         "question": "How do you manage grip endurance during a long Spider Guard exchange?",
@@ -934,7 +946,7 @@
         }
       },
       {
-        "question": "From Spider Guard, what opens up when your opponent stands tall to break your grips?",
+        "question": "Spider Guard, they stand tall to break your grips: what opens up?",
         "answer": "Standing tall with extended arms creates ideal conditions for triangle and omoplata entries. When they posture up, their arms become isolated and easier to manipulate. Pull one arm across your centerline using foot and grip pressure while the other arm is pushed away. This arm isolation combined with their extended posture creates the opening to throw your leg over their shoulder for triangle setup or pivot your hips for omoplata entry.",
         "answer_line": "Attack triangle or omoplata",
         "distractors": {
@@ -945,10 +957,11 @@
           "trap": [
             "Let go and reset grips"
           ]
-        }
+        },
+        "id": "ae72b8f4"
       },
       {
-        "question": "Your opponent circles to their left to pass your Spider Guard - how do you adjust?",
+        "question": "Spider Guard, they circle left to pass: how do you adjust?",
         "answer": "As they circle left, you must follow with your hips, maintaining perpendicular orientation to their body. Increase pressure with your right foot on their left bicep while your left foot can transition to de la riva hook on their left leg. Maintain your right sleeve grip strongly while the left grip can transition to collar or belt. The key is never letting them gain an angle without your hips following to maintain the guard structure.",
         "answer_line": "Follow hips, load right foot",
         "distractors": {
@@ -959,10 +972,11 @@
           "trap": [
             "Let the angle go, hold grips"
           ]
-        }
+        },
+        "id": "226bfbb0"
       },
       {
-        "question": "When should you abandon Spider Guard and transition to closed guard as a defensive recovery?",
+        "question": "Spider Guard: when do you switch to closed guard to recover?",
         "answer": "Transition to closed guard when you've lost significant grip control and the opponent has established dominant grips on your pants or legs, when they've successfully flattened your hips making angle creation impossible, or when they've broken both sleeve grips and are advancing rapidly. Closed guard provides a defensive reset where you can recover your grips and energy before re-establishing Spider Guard. Don't wait until you're being passed to transition - recognize the compromised position early.",
         "answer_line": "When grips and hips are lost",
         "distractors": {
@@ -973,7 +987,8 @@
           "trap": [
             "Never leave spider guard"
           ]
-        }
+        },
+        "id": "e99c1f92"
       }
     ],
     "clips": [

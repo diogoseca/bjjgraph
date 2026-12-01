@@ -174,7 +174,7 @@
     ],
     "flashcards": [
       {
-        "question": "Aoki Control Release to Ashi: what does identify the holding side require?",
+        "question": "Aoki Control Release to Ashi: what does the holding side own?",
         "answer": "Begin as the holder in Aoki Lock Control/Bottom with the foot grip and the leg connection established.",
         "answer_line": "Bottom player owns the foot grip",
         "distractors": {
@@ -185,10 +185,11 @@
           "trap": [
             "A rear seatbelt with both hooks"
           ]
-        }
+        },
+        "id": "df53fb77"
       },
       {
-        "question": "Aoki Control Release to Ashi: what does unload the foot require?",
+        "question": "Aoki Control Release to Ashi: what happens to foot pressure first?",
         "answer": "Remove the finishing pressure before allowing the captured foot to change angle.",
         "answer_line": "Finishing pressure fully released",
         "distractors": {
@@ -199,10 +200,11 @@
           "trap": [
             "A foot turn against a fixed knee"
           ]
-        }
+        },
+        "id": "185587aa"
       },
       {
-        "question": "Aoki Control Release to Ashi: what does open the grip require?",
+        "question": "Aoki Control Release to Ashi: what do your hands do to the foot?",
         "answer": "Open the foot grip without pulling the foot through a fixed knee angle.",
         "answer_line": "Hands release the foot capture",
         "distractors": {
@@ -213,10 +215,11 @@
           "trap": [
             "A finish held through the reset"
           ]
-        }
+        },
+        "id": "f45012c5"
       },
       {
-        "question": "Aoki Control Release to Ashi: what does retain the legs require?",
+        "question": "Aoki Control Release to Ashi: what must you keep as the grip opens?",
         "answer": "Keep the established Ashi Garami leg connection while the foot grip is released.",
         "answer_line": "Ashi connection stays controlled",
         "distractors": {
@@ -227,10 +230,11 @@
           "trap": [
             "A pass with legs still entwined"
           ]
-        }
+        },
+        "id": "f249afef"
       },
       {
-        "question": "Aoki Control Release to Ashi: what does confirm the reset require?",
+        "question": "Aoki Control Release to Ashi: what position confirms the reset?",
         "answer": "The completed reset is Ashi Garami/Bottom, with no foot-lock finishing pressure.",
         "answer_line": "Ashi Garami from underneath",
         "distractors": {
@@ -241,10 +245,11 @@
           "trap": [
             "A rear seatbelt with both hooks"
           ]
-        }
+        },
+        "id": "31a5e4a2"
       },
       {
-        "question": "Aoki Control Release to Ashi: what does recognize lost contact require?",
+        "question": "Aoki Control Release to Ashi: what do you have if the legs disengage?",
         "answer": "If the leg connection also opens, recognize Open Guard/Bottom before choosing another attack.",
         "answer_line": "Facing guard if legs disengage",
         "distractors": {
@@ -255,7 +260,8 @@
           "trap": [
             "A foot turn against a fixed knee"
           ]
-        }
+        },
+        "id": "40cf0a10"
       }
     ],
     "safety_considerations": "Practice cooperatively with controlled movement. Stop at any tap, verbal signal, or distress; release all joint or neck pressure before changing direction. Do not force a trapped knee, shoulder, or neck to preserve the route."
@@ -335,17 +341,19 @@
     ],
     "flashcards": [
       {
-        "question": "Against Aoki Control Release to Ashi, what connection do you address first?",
-        "answer": "Wait for joint pressure to release before moving the foot."
+        "question": "Aoki Control Release to Ashi, defending: what do you address first?",
+        "answer": "Wait for joint pressure to release before moving the foot.",
+        "id": "ae287aeb"
       },
       {
         "question": "Against Aoki Control Release to Ashi, when must you stop moving?",
         "answer": "Stop at a tap, verbal signal, distress, or a loaded joint or neck. Release before changing direction."
       },
       {
-        "question": "Against Aoki Control Release to Ashi, does interrupting one grip guarantee a new position?",
+        "question": "Aoki Control Release to Ashi: one grip broken, what do you check?",
         "answer": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed.",
-        "answer_line": "The remaining body and leg controls"
+        "answer_line": "The remaining body and leg controls",
+        "id": "efdc4e89"
       }
     ],
     "training_progressions": [

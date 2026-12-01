@@ -293,7 +293,7 @@
     ],
     "flashcards": [
       {
-        "question": "What anatomical structure does the belly down armbar from side control primarily attack?",
+        "question": "Belly down armbar from side control: which joint does it attack?",
         "answer": "The technique primarily attacks the elbow joint through hyperextension, targeting the ulnar collateral ligament and the joint capsule. The belly down position creates a fulcrum at the elbow by positioning the hip bones directly against the elbow crease while pulling the wrist in the opposite direction, generating extension force that exceeds the joint's physiological range of motion.",
         "safety_critical": false,
         "answer_line": "Elbow hyperextension",
@@ -305,10 +305,11 @@
           "trap": [
             "Torque the shoulder to finish"
           ]
-        }
+        },
+        "id": "3c460e0e"
       },
       {
-        "question": "Why is the belly down position more difficult to escape than a standard supine armbar?",
+        "question": "Belly Down Armbar: why is it harder to escape than a supine armbar?",
         "answer": "The belly down position eliminates the two primary armbar escapes: stacking (driving forward over the attacker) is impossible because the attacker is prone with their weight driving downward, and the hitchhiker escape (rotating the thumb toward the mat to relieve pressure) is neutralized because the attacker's body weight pins the arm in place. Additionally, the prone position uses gravity to assist the hyperextension rather than fighting against it.",
         "safety_critical": false,
         "answer_line": "No stacking or hitchhiker escape",
@@ -320,10 +321,11 @@
           "trap": [
             "Release the wrist to arch harder"
           ]
-        }
+        },
+        "id": "0a0db7d7"
       },
       {
-        "question": "What must be fully accomplished before committing to the step-over rotation?",
+        "question": "Belly Down Armbar: what must you have before the step-over rotation?",
         "answer": "The target arm must be completely isolated from the opponent's defensive grip structure with secure two-on-one wrist control established. Premature rotation before full isolation allows the opponent to retract the arm during the transition, leaving the attacker in an unstable position straddling the opponent's head with no submission control and high vulnerability to guard recovery.",
         "safety_critical": false,
         "answer_line": "Full arm isolation, secure grip",
@@ -335,10 +337,11 @@
           "trap": [
             "Start the rotation immediately"
           ]
-        }
+        },
+        "id": "d1f57919"
       },
       {
-        "question": "Where exactly should the opponent's elbow be positioned relative to your body once belly down?",
+        "question": "Belly Down Armbar: where is their elbow relative to your hips?",
         "answer": "The opponent's elbow crease must sit directly against your hip bones, with the elbow joint centered on the hip line. This positioning creates the fulcrum necessary for hyperextension. If the elbow is above the hip line, the force applies to the forearm ineffectively. If below, the leverage is diminished and the opponent can bend the arm to create an escape angle.",
         "safety_critical": false,
         "answer_line": "Elbow crease on your hip line",
@@ -350,10 +353,11 @@
           "trap": [
             "Slide elbow past your knees"
           ]
-        }
+        },
+        "id": "72df8477"
       },
       {
-        "question": "What is the correct application speed for the belly down armbar finish and why?",
+        "question": "Belly down armbar finish: how fast should you apply the extension?",
         "answer": "Extension must be applied slowly and progressively, never jerked or spiked. The belly down position creates extreme mechanical advantage that amplifies force far beyond what the attacker may realize. Rapid application can cause catastrophic elbow ligament damage before the opponent has time to process the pain and deliver a tap signal. Gradual pressure gives the defender time to tap safely.",
         "safety_critical": true,
         "answer_line": "Slow, progressive extension",
@@ -365,7 +369,8 @@
           "trap": [
             "Hip-spike it before they tap"
           ]
-        }
+        },
+        "id": "e250b503"
       },
       {
         "question": "Belly Down Armbar, they tap: how do you release it?",
@@ -384,7 +389,7 @@
         "id": "ce3162ee"
       },
       {
-        "question": "Your opponent clasps their hands as you try to isolate the arm from side control—your response?",
+        "question": "Belly Down Armbar, they clasp their hands: how do you break the clasp?",
         "answer": "Attack the grip connection directly using a kimura grip to pry the hands apart, drive your knee into the gap between their clasped hands as a wedge, or switch your attack to the other arm which is now less defended because both hands are committed to the clasp. You can also threaten a different submission like an americana to force them to release the clasp defensively.",
         "safety_critical": false,
         "answer_line": "Kimura grip or knee wedge",
@@ -396,10 +401,11 @@
           "trap": [
             "Sit back for the arm, lose top"
           ]
-        }
+        },
+        "id": "58c6193b"
       },
       {
-        "question": "What is the key breaking-point indicator that tells you the elbow is locked and ready to finish?",
+        "question": "Belly Down Armbar: what tells you the elbow is locked to finish?",
         "answer": "The decisive indicator is when the opponent's thumb points toward the ceiling with the elbow crease facing your hips and no slack remains anywhere in the arm. When the wrist is pinned to your chest, the upper arm is vised between your knees, and your hips are flush against the triceps with zero space, the joint is on its end range. From here even a few degrees of hip arch reaches the breaking point, so this is the moment to slow down and apply gradually rather than accelerate.",
         "safety_critical": true,
         "answer_line": "Thumb up, zero slack left",
@@ -411,10 +417,11 @@
           "trap": [
             "Arch before the arm is locked"
           ]
-        }
+        },
+        "id": "25af5037"
       },
       {
-        "question": "What happens if your knees stay apart instead of squeezing during the belly down finish?",
+        "question": "Belly down armbar finish, knees apart: what happens?",
         "answer": "The opponent can extract their elbow from between your legs, completely escaping the submission. Without the knee vice around the upper arm, there is nothing preventing the opponent from pulling the arm laterally to free the elbow. This is one of the most common finishing errors and results in losing both the submission and often the positional advantage as the opponent scrambles to guard recovery.",
         "safety_critical": false,
         "answer_line": "Elbow slips free, they escape",
@@ -426,10 +433,11 @@
           "trap": [
             "Knees open, they roll you over"
           ]
-        }
+        },
+        "id": "2d41dae7"
       },
       {
-        "question": "Your two-on-one grip slides toward their hand as you settle belly down—how do you adjust it?",
+        "question": "Belly Down Armbar, grip slides to their hand: how do you adjust?",
         "answer": "Walk both hands back up the forearm toward the wrist joint so your grip sits just above the wrist crease, not on the slippery hand or fingers. Switch to a palm-to-palm or thumbless monkey grip and clamp the wrist flat against your sternum, keeping your elbows pinched to your ribs so the opponent cannot peel a single finger. Controlling closer to the wrist shortens their lever and removes the rotational slack they need to spin the elbow free.",
         "safety_critical": false,
         "answer_line": "Walk grip up to the wrist",
@@ -441,10 +449,11 @@
           "trap": [
             "Let go and regrip lower"
           ]
-        }
+        },
+        "id": "3b9c4100"
       },
       {
-        "question": "How does the kimura grip transition create an entry to the belly down armbar?",
+        "question": "Kimura to Belly Down Armbar: what arm defense gives you the entry?",
         "answer": "When you attack a kimura from side control and the opponent defends by straightening and extending their arm to break the grip, the extended arm creates a direct entry to the armbar. Maintain the kimura grip on the wrist, redirect the straightened arm across your body, step over the head, and rotate to the belly down position. The opponent's own defensive extension actually assists your transition to the higher-percentage finish.",
         "safety_critical": false,
         "answer_line": "Opponent straightens arm vs kimura",
@@ -456,10 +465,11 @@
           "trap": [
             "Let go of the wrist entirely"
           ]
-        }
+        },
+        "id": "0a64200a"
       },
       {
-        "question": "What strategic advantage does the side control belly down armbar have over standard entries?",
+        "question": "Belly Down Armbar: what advantage does it have over other entries?",
         "answer": "The side control starting position means you maintain your 3-point pass advantage even if the armbar attempt fails, as you can return to side control rather than risking a guard recovery. The belly down finish has a significantly higher completion rate than supine armbars because it eliminates stacking and hitchhiker defenses. Additionally, opponents focused on defending standard side control attacks like americana and kimura often expose the arm configurations that create belly down armbar entries.",
         "safety_critical": false,
         "answer_line": "Keeps side control if it fails",
@@ -471,7 +481,8 @@
           "trap": [
             "Roll to your back for the arm"
           ]
-        }
+        },
+        "id": "f7be1475"
       }
     ],
     "clips": [

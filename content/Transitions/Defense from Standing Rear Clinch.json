@@ -518,7 +518,7 @@
     ],
     "flashcards": [
       {
-        "question": "What are the earliest tactile cues that your opponent is escaping your standing rear clinch?",
+        "question": "Holding a rear clinch: what is the surest early sign they escape?",
         "answer": "The earliest cues are changes in the opponent's grip fighting intensity on your clasped hands, sudden lowering of their center of gravity through knee bend, and lateral hip shifting that disrupts your chest-to-back alignment. These cues typically precede the actual escape attempt by one to two seconds, giving you a window to tighten your grip, increase forward pressure, and prepare to match their movement direction. The hip shift is the most reliable indicator because it signals the beginning of angle creation that precedes all rotation-based escapes.",
         "answer_line": "Hip shift disrupting alignment",
         "distractors": {
@@ -529,10 +529,11 @@
           "trap": [
             "Ignore small movements, hold tight"
           ]
-        }
+        },
+        "id": "359f7a1f"
       },
       {
-        "question": "When should you drag the standing rear clinch down to ground back control instead of holding it?",
+        "question": "Standing Rear Clinch: when do you drag it down to back control?",
         "answer": "Transition to ground back control when the opponent's hand fighting has created repeated partial grip breaks that you are increasingly struggling to re-lock, when their hip angle creation is consistently disrupting your chest-to-back alignment, or when they demonstrate that they have a timing advantage on your grip transitions. The key decision point is whether the standing clinch is becoming a net negative: if maintaining it requires more energy than transitioning to ground back control, the transition should happen immediately rather than risking a complete position loss.",
         "answer_line": "When grip control keeps failing",
         "distractors": {
@@ -543,10 +544,11 @@
           "trap": [
             "Never transition, stay standing"
           ]
-        }
+        },
+        "id": "d4aaf83b"
       },
       {
-        "question": "They start loading their hips below yours for a throw — how do you stop it from rear clinch?",
+        "question": "Rear Clinch, they load hips below yours: how do you stop the throw?",
         "answer": "Drive your hips forward and downward into the opponent's lower back to prevent them from getting their hips below yours, which is the prerequisite for any hip throw. Step to the same side they are rotating toward to maintain your position behind them. Pull their upper body backward using your grip to break their forward lean. If they have already partially loaded the throw, release one arm from the grip to post on their hip and block the rotation while maintaining the other arm's control. The critical detail is that a hip throw requires the thrower's hips to be lower than yours, so maintaining low hip position with forward pressure eliminates the mechanical possibility.",
         "answer_line": "Drive hips forward, stay low",
         "distractors": {
@@ -557,10 +559,11 @@
           "trap": [
             "Raise your hips to escape"
           ]
-        }
+        },
+        "id": "186f9315"
       },
       {
-        "question": "How should you respond when they feint a direction change during their lateral clinch escape?",
+        "question": "Rear Clinch, defending, they feint a direction change: what do you do?",
         "answer": "Avoid overcommitting to matching the first direction. Keep your weight centered and take smaller matching steps rather than large lunging steps that create momentum in one direction. When you feel the opponent change direction, use the split-second of their directional change to tighten your grip and increase chest-to-back pressure, because the direction change also momentarily disrupts their escape mechanics. The opponent is most vulnerable during the directional transition, so using that window to re-consolidate control is more effective than trying to match every direction change perfectly.",
         "answer_line": "Take small steps, don't overcommit",
         "distractors": {
@@ -571,7 +574,8 @@
           "trap": [
             "Commit fully to first direction"
           ]
-        }
+        },
+        "id": "eff1dff1"
       }
     ],
     "training_progressions": [

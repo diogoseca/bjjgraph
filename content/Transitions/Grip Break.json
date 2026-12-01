@@ -249,7 +249,7 @@
         }
       },
       {
-        "question": "Why must you re-grip or create distance right after breaking your opponent's grip?",
+        "question": "Grip Break: what must you do right after breaking their grip?",
         "answer": "Breaking a grip creates only a momentary window of advantage that lasts 1-2 seconds. If you don't capitalize on this window by establishing your own superior grips or creating distance with frames, your opponent will simply re-establish their grips and you've wasted energy without gaining any tactical advantage. The follow-up action is what transforms a grip break from a defensive reaction into an offensive opportunity.",
         "answer_line": "Re-grip or frame instantly",
         "distractors": {
@@ -260,10 +260,11 @@
           "trap": [
             "Let them re-grip freely"
           ]
-        }
+        },
+        "id": "8b4a113d"
       },
       {
-        "question": "How should you prioritize which grips to break when an opponent has multiple grips established?",
+        "question": "Grip Break, they have several grips: which grip do you break first?",
         "answer": "Prioritize breaking grips based on three factors: which grips most directly threaten your position, which grips prevent your intended technique, and which grips enable your opponent's most dangerous attacks. Generally, collar grips that break your posture, sleeve grips that prevent your frames, and pant grips near your knees that enable passing take highest priority. The specific priority depends on your position and tactical goals.",
         "answer_line": "Break the highest-threat grip",
         "distractors": {
@@ -274,10 +275,11 @@
           "trap": [
             "Ignore grips, attack directly"
           ]
-        }
+        },
+        "id": "d4ae23aa"
       },
       {
-        "question": "From open guard bottom, when should you break a deep cross-collar grip pulling you down?",
+        "question": "Open Guard bottom, deep cross-collar grip: when do you break it?",
         "answer": "The optimal timing is immediately, before the grip consolidates into full posture control. As soon as you feel the collar grip tighten and pressure begin on your neck, bring both hands to their gripping wrist and push their hand down toward your belt line while simultaneously extending your spine and framing with your legs. Waiting even 2-3 seconds allows them to establish head control and compound the grip with their other hand, making the break exponentially harder.",
         "answer_line": "Break instantly before it sets",
         "distractors": {
@@ -288,10 +290,11 @@
           "trap": [
             "Pull their arm toward you"
           ]
-        }
+        },
+        "id": "8d54a83e"
       },
       {
-        "question": "Your opponent switches sleeve to collar as you start a two-on-one break. How do you adjust?",
+        "question": "Two-on-one Grip Break, they switch sleeve to collar: what do you do?",
         "answer": "Immediately redirect your two-on-one to address the new collar grip since collar grips are almost always higher priority than sleeve grips due to posture and choke threats. Use the hand closest to their switching hand to intercept and control their wrist before the collar grip consolidates. The key is tracking their hand during the switch rather than completing the now-irrelevant sleeve break. This read-and-react ability separates intermediate from advanced grip fighters.",
         "answer_line": "Redirect to the new collar grip",
         "distractors": {
@@ -302,10 +305,11 @@
           "trap": [
             "Ignore the switch, keep pulling"
           ]
-        }
+        },
+        "id": "415d6b6d"
       },
       {
-        "question": "What grip configuration on your opponent's part signals they are about to attempt a toreando pass?",
+        "question": "Open Guard bottom: which grip setup signals a toreando pass is coming?",
         "answer": "Bilateral pant grips at or below your knees with their elbows tight to their body and weight shifting to their toes is the classic toreando setup. You may also feel them testing lateral movement by shifting your legs side to side. Address this by immediately breaking at least one pant grip with a two-on-one strip while simultaneously establishing a sleeve or collar grip on the same side. Keeping one foot on their hip prevents the lateral redirection even if they maintain one pant grip.",
         "answer_line": "Bilateral low pant grips, toes",
         "distractors": {
@@ -316,10 +320,11 @@
           "trap": [
             "Sit up and push their head"
           ]
-        }
+        },
+        "id": "4cb28266"
       },
       {
-        "question": "How do advanced practitioners prevent opponents from re-gripping after successful breaks?",
+        "question": "Grip Break: how do you stop them re-gripping after you break a grip?",
         "answer": "Advanced practitioners chain multiple grip breaks together, immediately control the opponent's sleeve or wrist after breaking their grip, use constant hand fighting to intercept re-gripping attempts, and follow grip breaks with offensive actions that force the opponent into defensive mode. They also use feints and misdirection to draw opponent's grips to less threatening positions, then break those grips while preventing access to the dangerous gripping positions.",
         "answer_line": "Chain breaks into offense",
         "distractors": {
@@ -330,7 +335,8 @@
           "trap": [
             "Release control after breaking"
           ]
-        }
+        },
+        "id": "7dc1c5e8"
       },
       {
         "question": "What grips do you need to break a collar grip from open guard bottom?",
@@ -347,7 +353,7 @@
         }
       },
       {
-        "question": "Your grip break fails and their grip gets deeper. What is the recovery sequence?",
+        "question": "Grip Break, their grip gets deeper: what is your recovery sequence?",
         "answer": "First, immediately re-establish your defensive frames with your legs to prevent positional advancement. Do not attempt the same grip break again right away. Instead, create distance with a hip escape to give yourself space and time. Reassess the grip - if it deepened because your angle was wrong, adjust your body position before the next attempt. If it deepened because they reinforced with their second hand, address the reinforcing hand first to isolate the primary grip again. Sometimes the best response is to transition to an offensive technique that the deep grip actually enables, such as using a deep collar grip against them for a sweep entry.",
         "answer_line": "Frame, hip escape, reassess",
         "distractors": {
@@ -358,7 +364,8 @@
           "trap": [
             "Yank the deep grip repeatedly"
           ]
-        }
+        },
+        "id": "fef00ef1"
       }
     ],
     "safety_considerations": "Grip breaking is generally a low-risk technique with minimal injury potential when practiced correctly. The primary safety consideration is controlling the force applied during training to avoid injuring your partner's fingers or thumb. When breaking grips, apply controlled progressive force rather than explosive jerking motions during cooperative drilling. Communicate with your partner about grip strength and breaking intensity, especially when drilling with partners who have previous finger or hand injuries. During live training, explosive grip breaks are appropriate, but be mindful not to intentionally target fingers with bending or twisting motions that could cause sprains or dislocations. Maintain awareness of your surroundings during grip fighting exchanges, as the dynamic hand fighting can sometimes cause practitioners to lose balance or move unexpectedly. Partners should tap or release grips if they feel any sharp pain in their fingers or wrists during drilling.",

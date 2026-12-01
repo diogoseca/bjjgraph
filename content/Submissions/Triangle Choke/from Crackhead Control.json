@@ -215,7 +215,7 @@
     ],
     "flashcards": [
       {
-        "question": "Triangle Choke from Crackhead Control: what does identify the high clinch require?",
+        "question": "Triangle Choke from Crackhead Control: what makes up the high clinch?",
         "answer": "Start from the bottom player's reinforced high guard; do not assume the starting leg connection is already a triangle choke.",
         "answer_line": "Two reinforcing high legs",
         "distractors": {
@@ -226,10 +226,11 @@
           "trap": [
             "A rear seatbelt and hooks"
           ]
-        }
+        },
+        "id": "fef36a87"
       },
       {
-        "question": "Triangle Choke from Crackhead Control: what does create the one-arm-out shape require?",
+        "question": "Triangle Choke from Crackhead Control: where must their other arm be?",
         "answer": "Separate the arm configuration so the head and only one arm remain in the intended triangle enclosure.",
         "answer_line": "One opposing arm outside the legs",
         "distractors": {
@@ -240,10 +241,11 @@
           "trap": [
             "Waiting for the partner to go limp"
           ]
-        }
+        },
+        "id": "d23f03e7"
       },
       {
-        "question": "Triangle Choke from Crackhead Control: what does place the choking leg require?",
+        "question": "Triangle Choke from Crackhead Control: where does the choking leg go?",
         "answer": "Bring the leg across the shoulder line while preserving a comfortable hip and knee angle.",
         "answer_line": "Leg across the shoulder line",
         "distractors": {
@@ -254,10 +256,11 @@
           "trap": [
             "Both arms inside a finished triangle"
           ]
-        }
+        },
+        "id": "f4a51034"
       },
       {
-        "question": "Triangle Choke from Crackhead Control: what does close and align the triangle require?",
+        "question": "Triangle Choke from Crackhead Control: what do you set before closing?",
         "answer": "Set the figure-four and body angle around the head and one arm before adding any closing pressure.",
         "answer_line": "Figure-four with a useful hip angle",
         "distractors": {
@@ -268,10 +271,11 @@
           "trap": [
             "An ankle lever against the knee"
           ]
-        }
+        },
+        "id": "10146010"
       },
       {
-        "question": "Triangle Choke from Crackhead Control: what does apply controlled pressure require?",
+        "question": "Triangle Choke from Crackhead Control: how do you apply pressure?",
         "answer": "Apply pressure gradually with close attention to the partner's signal; never wait for visible distress or fading resistance.",
         "answer_line": "Gradual closing without a neck crank",
         "distractors": {
@@ -282,10 +286,11 @@
           "trap": [
             "A rear seatbelt and hooks"
           ]
-        }
+        },
+        "id": "1f86dd46"
       },
       {
-        "question": "Triangle Choke from Crackhead Control: what does release immediately require?",
+        "question": "Triangle Choke from Crackhead Control: what do you do on a tap?",
         "answer": "Release fully on any tap or verbal signal. Any loss of responsiveness ends the drill immediately.",
         "answer_line": "Open legs and remove neck pressure",
         "distractors": {
@@ -296,7 +301,8 @@
           "trap": [
             "Waiting for the partner to go limp"
           ]
-        }
+        },
+        "id": "e195a8dc"
       }
     ],
     "clips": [
@@ -387,9 +393,10 @@
         "answer": "Stop at a tap, verbal signal, distress, or a loaded joint or neck. Release before changing direction."
       },
       {
-        "question": "Against Triangle Choke from Crackhead Control, does interrupting one grip guarantee a new position?",
+        "question": "Triangle from Crackhead Control: one grip broken, what do you check?",
         "answer": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed.",
-        "answer_line": "The remaining body and leg controls"
+        "answer_line": "The remaining body and leg controls",
+        "id": "21c546f8"
       }
     ],
     "training_progressions": [

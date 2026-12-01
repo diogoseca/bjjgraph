@@ -220,7 +220,7 @@
     ],
     "flashcards": [
       {
-        "question": "Why is the armpit seal more important than the hand grip when establishing the whizzer counter?",
+        "question": "Whizzer Counter: what do you set first to stop their underhook?",
         "answer": "The armpit seal over the opponent's shoulder is what actually neutralizes their underhook and elevates their arm out of its power angle. Reaching for a hand grip behind their back without first sealing the armpit leaves a gap the opponent drives back through to re-establish the underhook. The clamped armpit with the elbow tight to your ribs creates the vice-like connection that makes the overhook control effective, while the hand grip is secondary.",
         "answer_line": "Seal armpit to kill underhook",
         "distractors": {
@@ -231,10 +231,11 @@
           "trap": [
             "Grip hands before sealing arm"
           ]
-        }
+        },
+        "id": "b7a4db42"
       },
       {
-        "question": "What is the danger of overhooking the underhook but failing to flatten the opponent?",
+        "question": "Whizzer Counter, they stay on their side: what must you do?",
         "answer": "If you wrap the overhook but the bottom player stays on their side, they retain the platform for their entire underhook-based offense - the Old School sweep, coming up to take the back, and deep half entries remain available even with the arm elevated. The whizzer becomes a stalemate rather than a controlling position. You must use the elevated arm as a lever and drive chest and shoulder pressure to turn their shoulders flat to the mat, which removes that platform and converts the overhook into a passing or back-taking position.",
         "answer_line": "Flatten shoulders to kill offense",
         "distractors": {
@@ -245,10 +246,11 @@
           "trap": [
             "Let them stay on their side"
           ]
-        }
+        },
+        "id": "fb18d146"
       },
       {
-        "question": "When should you overhook the opponent's underhook relative to its establishment?",
+        "question": "Whizzer Counter: when do you wrap the overhook on their underhook?",
         "answer": "You should wrap the overhook as the underhook is being established - while their forearm is sliding under your armpit and before it locks deep and tight against your ribs. Early recognition and interception is far higher percentage than trying to overhook a fully settled underhook. If you are already late and the underhook is deep, do not force a late wrap into a gap; instead create space with a crossface and post first, then re-wrap the overhook.",
         "answer_line": "Wrap it as underhook is forming",
         "distractors": {
@@ -259,10 +261,11 @@
           "trap": [
             "Force wrap into a deep underhook"
           ]
-        }
+        },
+        "id": "5ee68930"
       },
       {
-        "question": "They drive up to their knees instead of staying flat under your whizzer—what do you do?",
+        "question": "Half Guard top whizzer, they drive to their knees: what do you do?",
         "answer": "Use their upward momentum rather than fighting to flatten them back down. Maintain the armpit seal and keep their arm elevated, then ride the whizzer up with them and convert directly to a back take or a front headlock as they come to their knees. The whizzer that controls their arm in half guard transitions cleanly to back control or front-headlock attacks when the opponent stands up into it, so read the drive and flow into the standing follow-up instead of resisting it.",
         "answer_line": "Ride it up to back or headlock",
         "distractors": {
@@ -273,10 +276,11 @@
           "trap": [
             "Fight to drag them back down"
           ]
-        }
+        },
+        "id": "5a613420"
       },
       {
-        "question": "With overhook control from the whizzer counter, how do you choose between passing and the back?",
+        "question": "Whizzer Counter: what decides whether you pass or take the back?",
         "answer": "Read the opponent's reaction. If they stay flat and defensive under your pressure, free your trapped leg and pass to side control while keeping the overhook to prevent guard recovery. If they turn away from the whizzer to escape the shoulder pressure, follow their hips and take the back, using the elevated arm and your free hand to ride into back control. Overhook control is a transitional position, so commit to the correct follow-up within a few seconds based on which way they react rather than holding statically.",
         "answer_line": "Read reaction: pass or take back",
         "distractors": {
@@ -287,10 +291,11 @@
           "trap": [
             "Hold position and wait it out"
           ]
-        }
+        },
+        "id": "0d50e5d1"
       },
       {
-        "question": "What base and weight principles prevent you from being reversed while holding the whizzer counter?",
+        "question": "Whizzer Counter: how do you set your hips and base to avoid reversal?",
         "answer": "Keep your hips heavy to maintain forward pressure through the overhook, but keep your base wide and reactive with your knees and feet positioned to absorb bridges and shrimps. Overcommitting your weight forward onto the overhook lets the bottom player use your momentum to roll you or recover guard underneath. The goal is constant forward pressure balanced with the mobility to instantly adjust if the opponent attempts to bridge, shrimp, or scramble out.",
         "answer_line": "Heavy hips, wide reactive base",
         "distractors": {
@@ -301,7 +306,8 @@
           "trap": [
             "Overcommit weight onto overhook"
           ]
-        }
+        },
+        "id": "6e0213e3"
       }
     ],
     "safety_considerations": "The whizzer counter itself is a control transition and is generally safe, but the elevated arm and shoulder pressure carry specific risks. Driving the overhooked arm too aggressively upward and across can stress the opponent's shoulder, so elevate to break structure rather than to crank, and never wrench the arm to finish a position. The crossface and shoulder pressure used to flatten the opponent should be applied with controlled weight, not by dropping your full bodyweight onto their face or neck. During live drilling, communicate clearly when transitioning toward back takes or Kimura threats so the partner can tap to shoulder pressure before any submission tension builds. Beginners should drill the flatten and seal at low intensity before adding speed to avoid accidental shoulder torque.",

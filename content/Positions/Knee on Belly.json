@@ -794,7 +794,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the first defensive priority when your opponent establishes Knee on Belly?",
+        "question": "Knee on Belly, bottom: what is your first defensive priority?",
         "answer": "The first priority is creating immediate defensive frames using forearms and elbows against the opponent's hips and knee. These frames prevent full weight settlement and create the structural foundation for all subsequent escapes. Without frames, the pressure becomes overwhelming and no escape is possible. Frame on their hip with your near elbow tight to your body, and use your far hand to control their knee or collar.",
         "answer_line": "Frame forearms on hip and knee",
         "distractors": {
@@ -805,7 +805,8 @@
           "trap": [
             "Push the knee with straight arms"
           ]
-        }
+        },
+        "id": "888d3d6b"
       },
       {
         "question": "Why is turning to your side essential for escaping Knee on Belly?",
@@ -822,7 +823,7 @@
         }
       },
       {
-        "question": "Your opponent lifts their knee to transition to mount - what opportunity does this create?",
+        "question": "Knee on Belly, bottom, they lift the knee to mount: what do you do?",
         "answer": "When the opponent lifts their knee to advance, they momentarily reduce the pinning pressure and create space. This is the optimal window to insert a knee shield or recover to open guard. React immediately by driving your knee between your bodies or shrimping your hips away to establish guard before they can complete the mount transition. The moment of transition is your best escape opportunity.",
         "answer_line": "Insert knee shield or shrimp out",
         "distractors": {
@@ -833,10 +834,11 @@
           "trap": [
             "Push their hips away with arms"
           ]
-        }
+        },
+        "id": "2fc9c514"
       },
       {
-        "question": "What makes extending your arms to push against the opponent's knee a critical error?",
+        "question": "Knee on Belly, bottom: why is pushing their knee straight-armed bad?",
         "answer": "Extended arms become immediately vulnerable to armbars and Americanas — the opponent can simply capture your extended arm and attack the submission. Additionally, pushing creates no effective escape angles because you're fighting their weight vertically rather than creating lateral space. The correct approach is keeping elbows tight and using structural frames that create angles for hip movement rather than vertical push.",
         "answer_line": "Exposes arm to armbar/Americana",
         "distractors": {
@@ -847,7 +849,8 @@
           "trap": [
             "Straight-arm pushing is safe"
           ]
-        }
+        },
+        "id": "e400903c"
       },
       {
         "question": "How should you chain escape attempts when your first escape fails?",
@@ -864,7 +867,7 @@
         }
       },
       {
-        "question": "Your opponent reaches for your collar while maintaining Knee on Belly - how do you respond?",
+        "question": "Knee on Belly, bottom, they reach for your collar: what do you do?",
         "answer": "When the opponent reaches for submissions, they must compromise their base and redistribute weight. Use this moment of instability to accelerate your escape. Their reaching hand means less control over your movement. Execute your hip escape while simultaneously defending the collar grip with your near hand. The submission attempt creates the opening for escape if you're ready to capitalize on their weight shift.",
         "answer_line": "Escape hips as base wobbles",
         "distractors": {
@@ -875,10 +878,11 @@
           "trap": [
             "Bridge straight up into them"
           ]
-        }
+        },
+        "id": "b54a7ec8"
       },
       {
-        "question": "What breathing strategy helps manage the intense pressure from Knee on Belly?",
+        "question": "Knee on Belly, bottom: which breathing strategy manages the pressure?",
         "answer": "Take short, controlled breaths using your diaphragm rather than chest breathing. Turning to your side shifts the pressure point and creates more breathing room. Don't panic or hold your breath — this depletes energy rapidly. Stay calm and breathe between escape attempts. The pressure is uncomfortable but manageable with proper technique and breathing. Mental composure is essential for executing technical escapes under duress.",
         "answer_line": "Short diaphragm breaths, turn side",
         "distractors": {
@@ -889,10 +893,11 @@
           "trap": [
             "Explosive bridge to gulp air"
           ]
-        }
+        },
+        "id": "e6c64096"
       },
       {
-        "question": "When is Deep Half Guard entry a better option than standard guard recovery from Knee on Belly?",
+        "question": "Knee on Belly, bottom: when is Deep Half better than guard recovery?",
         "answer": "Deep Half Guard entry becomes optimal when the opponent shifts their weight forward or moves their knee position toward your hips. This creates space under their base that you can penetrate with your underhook and head. If they're maintaining pressure high on your chest with good posture, standard hip escapes to half or closed guard are better. Deep half requires getting underneath them, which is only possible when space exists under their hips.",
         "answer_line": "When space opens under their hips",
         "distractors": {
@@ -903,7 +908,8 @@
           "trap": [
             "Dive deep half under full pressure"
           ]
-        }
+        },
+        "id": "ead31ed6"
       }
     ],
     "clips": [

@@ -189,7 +189,7 @@
     ],
     "flashcards": [
       {
-        "question": "Posture Recovery to Closed Guard (top): How do you avoid offering an arm-lock lever?",
+        "question": "Closed Guard recovery, top: how do you avoid offering an armbar?",
         "answer": "Keep the elbows compact while addressing the high clinch instead of straightening them to force posture.",
         "answer_line": "Keep the elbow compact in high guard",
         "distractors": {
@@ -200,10 +200,11 @@
           "trap": [
             "Pull wrist with shoulder still held"
           ]
-        }
+        },
+        "id": "b90bb33f"
       },
       {
-        "question": "Posture Recovery to Closed Guard (top): What reinforces Crackhead's restriction on your head?",
+        "question": "Crackhead Control, top: what reinforces the restriction on your head?",
         "answer": "The added high leg reinforces upper-body posture control; the lower guard must be assessed separately after release.",
         "answer_line": "The second leg rising behind it",
         "distractors": {
@@ -214,10 +215,11 @@
           "trap": [
             "High foot beside shoulder, head free"
           ]
-        }
+        },
+        "id": "5a345ebb"
       },
       {
-        "question": "Posture Recovery to Closed Guard (top): What can preserve space before high closure?",
+        "question": "Closed Guard recovery, top: what keeps space before high closure?",
         "answer": "Early inside frames manage the hip line before the upper-body clinch closes tightly.",
         "answer_line": "Inside hip or thigh frame and base",
         "distractors": {
@@ -228,10 +230,11 @@
           "trap": [
             "Straight post beyond their head"
           ]
-        }
+        },
+        "id": "34c094cb"
       },
       {
-        "question": "Posture Recovery to Closed Guard (top): How do you create slack without twisting a trapped arm?",
+        "question": "Posture recovery, top: how do you make slack without twisting the arm?",
         "answer": "Create space at the hip and thigh with the head and arm aligned, then use the released opening.",
         "answer_line": "Head/arm aligned as hip space opens",
         "distractors": {
@@ -242,10 +245,11 @@
           "trap": [
             "Lift head before upper arm follows"
           ]
-        }
+        },
+        "id": "662dc1b5"
       },
       {
-        "question": "Posture Recovery to Closed Guard (top): What must happen before the shoulder withdraws?",
+        "question": "Crackhead Control, top: what must open before your shoulder withdraws?",
         "answer": "Clear both the high-leg connection and any upper-arm overhook before withdrawing the shoulder and elbow.",
         "answer_line": "The high legs and overhook must open",
         "distractors": {
@@ -256,10 +260,11 @@
           "trap": [
             "Only your chin rises above the shin"
           ]
-        }
+        },
+        "id": "269f1b47"
       },
       {
-        "question": "Posture Recovery to Closed Guard (top): Upright with shoulders free, what confirms closed guard?",
+        "question": "Closed Guard recovery, shoulders free: what confirms closed guard?",
         "answer": "After upper-body clearance, closed guard exists only if the bottom player's legs reclose lower around the torso.",
         "answer_line": "Their ankles close below your waist",
         "distractors": {
@@ -270,10 +275,11 @@
           "trap": [
             "Ankles apart with one leg under arm"
           ]
-        }
+        },
+        "id": "0cbced6d"
       },
       {
-        "question": "Posture Recovery to Closed Guard (top): What body region is trapped at the start?",
+        "question": "Crackhead Control, top: what part of you is trapped at the start?",
         "answer": "This recovery starts inside Crackhead's upper-body clinch, not solely a low leg entanglement.",
         "answer_line": "Head and shoulders in the high legs",
         "distractors": {
@@ -284,10 +290,11 @@
           "trap": [
             "Only elbow beneath legs at the hips"
           ]
-        }
+        },
+        "id": "b5b0f7b1"
       },
       {
-        "question": "Posture Recovery to Closed Guard (top): Why is getting your chin higher insufficient?",
+        "question": "Closed Guard recovery, top: why isn't a higher chin enough?",
         "answer": "Confirm shoulder and arm freedom before interpreting head movement as recovered posture.",
         "answer_line": "Shoulder or overhook may stay caught",
         "distractors": {
@@ -298,10 +305,11 @@
           "trap": [
             "Head upright means overhook is gone"
           ]
-        }
+        },
+        "id": "25add832"
       },
       {
-        "question": "Posture Recovery to Closed Guard (top): Why avoid suddenly standing against the clinch?",
+        "question": "Crackhead Control, top: why is standing up suddenly risky?",
         "answer": "Sudden elevation through the retained enclosure is not controlled release; clear the upper connection first.",
         "answer_line": "Retained legs can load neck and arm",
         "distractors": {
@@ -312,10 +320,11 @@
           "trap": [
             "Raised shin follows without tension"
           ]
-        }
+        },
+        "id": "d171a0af"
       },
       {
-        "question": "Posture Recovery to Closed Guard (top): What still separates recovered posture from a guard pass?",
+        "question": "Closed Guard, top: what sets recovered posture apart from a pass?",
         "answer": "Upright posture inside closed guard leaves the lower guard to address in a separate passing exchange.",
         "answer_line": "Lower legs still encircle your torso",
         "distractors": {
@@ -326,7 +335,8 @@
           "trap": [
             "Head clear means hips past the knees"
           ]
-        }
+        },
+        "id": "84f270d1"
       }
     ],
     "safety_considerations": "Move through available space with a stable base. Stop and release any trapped neck, shoulder or knee before changing direction; do not force a roll or stack to preserve the route.",

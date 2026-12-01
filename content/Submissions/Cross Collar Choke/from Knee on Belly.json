@@ -546,7 +546,7 @@
     ],
     "flashcards": [
       {
-        "question": "How do you recognize that a cross collar choke is being set up from knee on belly?",
+        "question": "Cross Collar Choke from KOB, defending: what cue shows it coming?",
         "answer": "The primary recognition cue is the attacker's cross-side hand reaching toward your far collar while maintaining KOB. Secondary cues include a sudden increase in knee pressure designed to distract your hands, the attacker releasing their belt or pants grip to free a hand for collar insertion, and feeling knuckles pressing against the side of your neck through the collar. Early recognition before the first grip is secured gives you the best chance of successful defense.",
         "safety_critical": false,
         "answer_line": "Cross-side hand reaching collar",
@@ -558,10 +558,11 @@
           "trap": [
             "Ignore hand movement, watch hips"
           ]
-        }
+        },
+        "id": "bb89d56f"
       },
       {
-        "question": "When should you tap to the cross collar choke from knee on belly rather than continuing to fight?",
+        "question": "Cross Collar Choke from Knee on Belly: when do you tap?",
         "answer": "Tap immediately when you feel bilateral carotid compression and cannot strip either grip or create space. Signs that the choke is locked include tunnel vision, a rushing sensation in your ears, or lightheadedness. Do not wait for unconsciousness—tap early and tap clearly using a physical hand tap on the attacker's body, a verbal signal, or a foot tap on the mat. Tapping early in training preserves your health and allows you to drill the defensive sequence again. There is no benefit to going unconscious in practice.",
         "safety_critical": true,
         "answer_line": "When it's locked and escape fails",
@@ -573,10 +574,11 @@
           "trap": [
             "Wait until you nearly black out"
           ]
-        }
+        },
+        "id": "3ca788c8"
       },
       {
-        "question": "Why is defending the first collar grip more important than escaping the knee on belly position?",
+        "question": "Cross Collar Choke from KOB: why defend the first grip first?",
         "answer": "Once both collar grips are established deep, the choke becomes extremely difficult to defend regardless of your positional escape attempts. The attacker can drop to a finishing position and complete the choke faster than you can strip two established grips. However, a single collar grip alone cannot finish the choke. Stripping the first grip resets the entire attack and gives you time to work on positional escape from KOB without submission threat. Grip defense is time-critical; positional escape is important but secondary.",
         "safety_critical": false,
         "answer_line": "One grip alone cannot finish",
@@ -588,10 +590,11 @@
           "trap": [
             "Turn belly-down to escape"
           ]
-        }
+        },
+        "id": "343d220e"
       },
       {
-        "question": "They have the first collar grip and knee pressure is rising—what is your immediate response?",
+        "question": "Cross Collar Choke from KOB, first collar grip in: what do you do?",
         "answer": "Commit both hands to a two-on-one grip strip on the established collar grip immediately. Grab their gripping wrist and sleeve with both hands and peel their fingers from the collar while simultaneously turning your body slightly to the side to create an angle. The knee pressure increase is designed to pull your hands to the knee—resist this instinct and address the grip first. You can tolerate knee pressure temporarily, but you cannot tolerate both collar grips being established.",
         "safety_critical": false,
         "answer_line": "Two-on-one strip that grip now",
@@ -603,10 +606,11 @@
           "trap": [
             "Push the knee off with both hands"
           ]
-        }
+        },
+        "id": "2830acd4"
       },
       {
-        "question": "What is the best escape if both collar grips are already established before you can strip them?",
+        "question": "Knee on Belly, both collar grips set: what is your best escape?",
         "answer": "If both grips are set, your best option is to sit up explosively into the attacker and close the distance before they can drop to finishing position. Wrap your arms around their torso and pull them into you while working to recover closed guard with your legs. At close range, the collar grips lose their finishing leverage because the attacker cannot pull their elbows back toward their hips. From closed guard, you can work two-on-one grip strips from a more stable defensive position. This is a last-resort option that requires significant core strength under pressure.",
         "safety_critical": false,
         "answer_line": "Sit up, close the distance",
@@ -618,7 +622,8 @@
           "trap": [
             "Push away to create space"
           ]
-        }
+        },
+        "id": "149c217e"
       }
     ],
     "training_progressions": [

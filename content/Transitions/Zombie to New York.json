@@ -174,7 +174,7 @@
     ],
     "flashcards": [
       {
-        "question": "Zombie to New York: what does identify the contested pummel require?",
+        "question": "Zombie to New York: in a contested pummel, what is still happening?",
         "answer": "Begin in the Zombie hand-clearing checkpoint, before completed New York control has been secured.",
         "answer_line": "Bottom is still clearing the hand",
         "distractors": {
@@ -185,10 +185,11 @@
           "trap": [
             "A settled lockdown half guard"
           ]
-        }
+        },
+        "id": "ae64760c"
       },
       {
-        "question": "Zombie to New York: what does keep the first high connection require?",
+        "question": "Zombie to New York: which high connection do you keep while clearing?",
         "answer": "Retain the first high-leg connection while the opposing hand is being cleared.",
         "answer_line": "Mission Control connection retained",
         "distractors": {
@@ -199,10 +200,11 @@
           "trap": [
             "A knee hug before hand clearance"
           ]
-        }
+        },
+        "id": "bcfdad1a"
       },
       {
-        "question": "Zombie to New York: what does complete hand clearance require?",
+        "question": "Zombie to New York: where must their hand end up to be cleared?",
         "answer": "Complete the hand-clearing action rather than treating a partially displaced hand as success.",
         "answer_line": "Opposing hand reaches the mat",
         "distractors": {
@@ -213,10 +215,11 @@
           "trap": [
             "A sweep straight into top mount"
           ]
-        }
+        },
+        "id": "e585da6c"
       },
       {
-        "question": "Zombie to New York: what does establish the knee hug require?",
+        "question": "Zombie to New York: what does the knee hug complete?",
         "answer": "Establish the knee-hug connection after the hand reaches the mat.",
         "answer_line": "Knee hug completes the control",
         "distractors": {
@@ -227,10 +230,11 @@
           "trap": [
             "Rear hooks behind the opponent"
           ]
-        }
+        },
+        "id": "45cb5bc7"
       },
       {
-        "question": "Zombie to New York: what does confirm new york require?",
+        "question": "Zombie to New York: what position confirms you have arrived?",
         "answer": "The destination is New York/Bottom only after both the hand-to-mat and knee-hug checkpoints exist.",
         "answer_line": "Completed New York from bottom",
         "distractors": {
@@ -241,10 +245,11 @@
           "trap": [
             "A settled lockdown half guard"
           ]
-        }
+        },
+        "id": "95c5cca9"
       },
       {
-        "question": "Zombie to New York: what does recognize an interrupted pummel require?",
+        "question": "Zombie to New York: if their hand returns, what setup do you have?",
         "answer": "If the hand-clearing connection is lost, recognize the retained Mission Control configuration before starting again.",
         "answer_line": "Mission Control if hand returns",
         "distractors": {
@@ -255,7 +260,8 @@
           "trap": [
             "A knee hug before hand clearance"
           ]
-        }
+        },
+        "id": "fd7423af"
       }
     ],
     "safety_considerations": "Practice cooperatively with controlled movement. Stop at any tap, verbal signal, or distress; release all joint or neck pressure before changing direction. Do not force a trapped knee, shoulder, or neck to preserve the route.",
@@ -355,9 +361,10 @@
         "answer": "Stop at a tap, verbal signal, distress, or a loaded joint or neck. Release before changing direction."
       },
       {
-        "question": "Against Zombie to New York, does interrupting one grip guarantee a new position?",
+        "question": "Zombie to New York: one grip broken, what do you check?",
         "answer": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed.",
-        "answer_line": "The remaining body and leg controls"
+        "answer_line": "The remaining body and leg controls",
+        "id": "6c1f1fd9"
       }
     ],
     "training_progressions": [

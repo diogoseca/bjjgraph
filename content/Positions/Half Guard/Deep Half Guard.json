@@ -99,7 +99,7 @@
     ],
     "flashcards": [
       {
-        "question": "Your opponent elevates their hips with a deep underhook from deep half - how do you adjust?",
+        "question": "Deep Half, top, they elevate with a deep underhook: how do you adjust?",
         "answer": "Immediately shift your weight forward and drive your hips down toward the mat to counter their elevation attempt. Simultaneously widen your base with your free leg by posting it far to the side. This removes the space they need to complete the sweep and grounds your center of gravity below theirs. If possible, establish crossface pressure to flatten their upper body and disrupt their ability to generate lift.",
         "answer_line": "Drop hips, widen base, crossface",
         "distractors": {
@@ -110,10 +110,11 @@
           "trap": [
             "Release crossface, post hands"
           ]
-        }
+        },
+        "id": "a05c5af2"
       },
       {
-        "question": "What are the essential grips and contact points for maintaining position from deep half guard top?",
+        "question": "Deep Half, top: what grips and contact points keep your position?",
         "answer": "The essential contact points are: crossface control with your shoulder or forearm driving into opponent's face/jaw to limit their mobility, hip control with your free hand to monitor their elevation attempts, and a wide base with your free leg posted far to the side. Your trapped leg should maintain some downward pressure while you work extraction. The crossface is priority one as it shuts down most sweep mechanics.",
         "answer_line": "Crossface, hip control, wide base",
         "distractors": {
@@ -124,10 +125,11 @@
           "trap": [
             "Push their head up and away"
           ]
-        }
+        },
+        "id": "18c394fe"
       },
       {
-        "question": "How do you shut down the waiter sweep specifically when you feel your opponent loading it?",
+        "question": "Deep Half, top, they load the waiter sweep: how do you shut it down?",
         "answer": "When you feel the waiter sweep loading (opponent grabbing your belt or pants and beginning to sit up), immediately shift your weight backward and lower your hips toward the mat. Drive your crossface pressure downward to flatten them. Widen your base dramatically with your free leg and consider grabbing their far hip or pants to anchor yourself. The key is removing the elevation space they need while applying counter-pressure to their upper body.",
         "answer_line": "Shift weight back, widen base",
         "distractors": {
@@ -138,10 +140,11 @@
           "trap": [
             "Post forward and stand up"
           ]
-        }
+        },
+        "id": "9e9581eb"
       },
       {
-        "question": "What grip should be your highest priority when defending from deep half guard top?",
+        "question": "Deep Half Guard top: which grip is your highest priority?",
         "answer": "Crossface control should be your highest priority grip. Whether using your forearm across their jaw or shoulder driving into their face, this control limits their ability to look up and generate the rotation needed for sweeps. Without controlling their head and upper body, all other defenses become significantly harder as they can freely adjust angles and time their sweeps.",
         "answer_line": "Crossface control on jaw",
         "distractors": {
@@ -152,10 +155,11 @@
           "trap": [
             "Chase leg extraction over crossface"
           ]
-        }
+        },
+        "id": "115ebf52"
       },
       {
-        "question": "How do you apply pressure correctly from deep half guard top without getting swept?",
+        "question": "Deep Half Guard top: how do you apply pressure without getting swept?",
         "answer": "Apply pressure through your shoulder and chest into their upper body, not through your hips into their hips. Keep your hips light and mobile, ready to adjust, while your upper body does the controlling work. Maintain roughly 50/50 weight distribution between your legs with slight forward bias. Never drive all your weight forward as this enables the waiter sweep, and never sit back as this enables the old school sweep.",
         "answer_line": "Pressure through chest, hips light",
         "distractors": {
@@ -166,10 +170,11 @@
           "trap": [
             "Drive all weight forward"
           ]
-        }
+        },
+        "id": "a19873cc"
       },
       {
-        "question": "Your opponent momentarily releases their underhook grip - what is your immediate response?",
+        "question": "Deep Half, top, they release the underhook: what do you do right away?",
         "answer": "The moment they release their underhook, immediately begin extracting your trapped leg while maintaining crossface pressure. Use a circular motion with your knee (up, back, then down and out) rather than pulling straight back. This window is brief so move with urgency but not reckless speed. As your leg clears, transition immediately to side control or knee slide position to complete the pass.",
         "answer_line": "Circle knee out, pass to side",
         "distractors": {
@@ -180,10 +185,11 @@
           "trap": [
             "Release crossface to grab leg"
           ]
-        }
+        },
+        "id": "2c855744"
       },
       {
-        "question": "How do you manage energy expenditure when stuck in deep half guard top for extended periods?",
+        "question": "Deep Half Guard top, stuck for a long time: how do you save energy?",
         "answer": "Avoid explosive movements which drain energy and often facilitate sweeps. Instead, apply steady methodical pressure through your crossface while making small incremental adjustments to your base and positioning. Focus on disrupting their grips and controls through sustained pressure rather than burst movements. Remember that time actually favors the bottom player, so work systematically toward extraction rather than waiting indefinitely.",
         "answer_line": "Steady pressure, small adjustments",
         "distractors": {
@@ -194,10 +200,11 @@
           "trap": [
             "Explode with bursts to escape"
           ]
-        }
+        },
+        "id": "4c095d58"
       },
       {
-        "question": "Your opponent begins turning toward you underneath as if to take your back - how do you recover?",
+        "question": "Deep Half, top, they turn toward your back: how do you recover?",
         "answer": "If they're turning to take your back, immediately drive your weight into them and establish a strong whizzer (overhook) on their far arm to prevent the roll. Drop your hips and sprawl slightly to remove their leverage. You may need to accept giving up your leg from their grip to prevent the back take - extract and circle away from their rotation while maintaining the whizzer. Consider switching your hips to face them directly.",
         "answer_line": "Whizzer overhook, sprawl weight",
         "distractors": {
@@ -208,7 +215,8 @@
           "trap": [
             "Let them finish back take, reset"
           ]
-        }
+        },
+        "id": "c1c1794b"
       }
     ],
     "decision_tree": [

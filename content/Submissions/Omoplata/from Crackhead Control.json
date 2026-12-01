@@ -215,7 +215,7 @@
     ],
     "flashcards": [
       {
-        "question": "Omoplata from Crackhead Control: what does recognize the high clinch require?",
+        "question": "Omoplata from Crackhead Control: what makes up the high clinch?",
         "answer": "Begin as the bottom holder of the high two-leg clinch; the shoulder must still be separately isolated.",
         "answer_line": "Two legs control upper-body posture",
         "distractors": {
@@ -226,10 +226,11 @@
           "trap": [
             "A heel trapped against the ribs"
           ]
-        }
+        },
+        "id": "336dfdb0"
       },
       {
-        "question": "Omoplata from Crackhead Control: what does release the reinforcement require?",
+        "question": "Omoplata from Crackhead Control: what happens to the second leg?",
         "answer": "Open the reinforcing leg while retaining enough upper-body connection to organize the shoulder entry.",
         "answer_line": "Open the second high-leg connection",
         "distractors": {
@@ -240,10 +241,11 @@
           "trap": [
             "A forced rotation against the tap"
           ]
-        }
+        },
+        "id": "886a6261"
       },
       {
-        "question": "Omoplata from Crackhead Control: what does isolate one arm require?",
+        "question": "Omoplata from Crackhead Control: how do you isolate one arm?",
         "answer": "Bring the leg into the omoplata shoulder enclosure while keeping the opponent's wrist and upper arm controlled.",
         "answer_line": "One upper arm caught by the leg",
         "distractors": {
@@ -254,10 +256,11 @@
           "trap": [
             "A shoulder already isolated at start"
           ]
-        }
+        },
+        "id": "07018dfd"
       },
       {
-        "question": "Omoplata from Crackhead Control: what does build the finishing angle require?",
+        "question": "Omoplata from Crackhead Control: what builds the finishing angle?",
         "answer": "Establish the body angle and hip control that stop the opponent from freely following the shoulder movement.",
         "answer_line": "Torso angle and opponent hip control",
         "distractors": {
@@ -268,10 +271,11 @@
           "trap": [
             "A neck-only blood choke"
           ]
-        }
+        },
+        "id": "e23e85cf"
       },
       {
-        "question": "Omoplata from Crackhead Control: what does load the shoulder gradually require?",
+        "question": "Omoplata from Crackhead Control: how do you load the shoulder?",
         "answer": "Take up slack without bouncing or forcing the knee; stop before the shoulder is driven beyond its available range.",
         "answer_line": "Light, controlled load once isolated",
         "distractors": {
@@ -282,10 +286,11 @@
           "trap": [
             "A heel trapped against the ribs"
           ]
-        }
+        },
+        "id": "aebfea30"
       },
       {
-        "question": "Omoplata from Crackhead Control: what does release the whole enclosure require?",
+        "question": "Omoplata from Crackhead Control: in what order do you release the arm?",
         "answer": "Stop at a tap or verbal signal, remove the joint pressure, and release the leg clamp so the arm can move freely.",
         "answer_line": "Unload first, then free the arm",
         "distractors": {
@@ -296,7 +301,8 @@
           "trap": [
             "A forced rotation against the tap"
           ]
-        }
+        },
+        "id": "c049e147"
       }
     ],
     "clips": [
@@ -387,9 +393,10 @@
         "answer": "Stop at a tap, verbal signal, distress, or a loaded joint or neck. Release before changing direction."
       },
       {
-        "question": "Against Omoplata from Crackhead Control, does interrupting one grip guarantee a new position?",
+        "question": "Omoplata from Crackhead Control: one grip broken, what do you check?",
         "answer": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed.",
-        "answer_line": "The remaining body and leg controls"
+        "answer_line": "The remaining body and leg controls",
+        "id": "8d95112d"
       }
     ],
     "training_progressions": [

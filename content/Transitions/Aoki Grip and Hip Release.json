@@ -174,7 +174,7 @@
     ],
     "flashcards": [
       {
-        "question": "Aoki Grip and Hip Release: what does identify the capture require?",
+        "question": "Aoki Grip and Hip Release: what do they have that captures you?",
         "answer": "Begin as the caught player in Aoki Lock Control/Top; the opposing player controls your foot from underneath.",
         "answer_line": "Foot held in the rotated grip",
         "distractors": {
@@ -185,10 +185,11 @@
           "trap": [
             "A guard pass before leg clearance"
           ]
-        }
+        },
+        "id": "f8097a44"
       },
       {
-        "question": "Aoki Grip and Hip Release: what does respond before pressure require?",
+        "question": "Aoki Grip and Hip Release: what must stay unloaded to keep working?",
         "answer": "Work only while the foot and knee remain unloaded. Tap instead of turning against established joint pressure.",
         "answer_line": "An unloaded foot and knee",
         "distractors": {
@@ -199,10 +200,11 @@
           "trap": [
             "Hip rotation against a fixed foot"
           ]
-        }
+        },
+        "id": "cfb10d24"
       },
       {
-        "question": "Aoki Grip and Hip Release: what does open the foot grip require?",
+        "question": "Aoki Grip and Hip Release: what opens first?",
         "answer": "Address the foot grip before trying to rotate the hips through the retained leg connection.",
         "answer_line": "The foot grip opens first",
         "distractors": {
@@ -213,10 +215,11 @@
           "trap": [
             "Back hooks behind the opponent"
           ]
-        }
+        },
+        "id": "c3bf7f6a"
       },
       {
-        "question": "Aoki Grip and Hip Release: what does free the hip connection require?",
+        "question": "Aoki Grip and Hip Release: when do you move the hip to get free?",
         "answer": "Move the hip only after the foot is free to follow without twisting against the grip.",
         "answer_line": "Hip movement after grip release",
         "distractors": {
@@ -227,10 +230,11 @@
           "trap": [
             "A sleeve-and-collar choke"
           ]
-        }
+        },
+        "id": "bba4825d"
       },
       {
-        "question": "Aoki Grip and Hip Release: what does check retained legs require?",
+        "question": "Aoki Grip and Hip Release: what shows you still have legs tangled?",
         "answer": "If the leg entanglement remains, recognize Ashi Garami/Top rather than claiming complete disengagement.",
         "answer_line": "Ashi leg connection still present",
         "distractors": {
@@ -241,10 +245,11 @@
           "trap": [
             "A guard pass before leg clearance"
           ]
-        }
+        },
+        "id": "505235d6"
       },
       {
-        "question": "Aoki Grip and Hip Release: what does confirm disengagement require?",
+        "question": "Aoki Grip and Hip Release: what position confirms you are disengaged?",
         "answer": "If the entanglement also clears, remain facing the opponent in Open Guard/Top. A failed release remains Aoki Lock Control.",
         "answer_line": "Facing open guard after release",
         "distractors": {
@@ -255,7 +260,8 @@
           "trap": [
             "Hip rotation against a fixed foot"
           ]
-        }
+        },
+        "id": "f91a2638"
       }
     ],
     "safety_considerations": "Practice cooperatively with controlled movement. Stop at any tap, verbal signal, or distress; release all joint or neck pressure before changing direction. Do not force a trapped knee, shoulder, or neck to preserve the route."
@@ -344,9 +350,10 @@
         "answer": "Stop at a tap, verbal signal, distress, or a loaded joint or neck. Release before changing direction."
       },
       {
-        "question": "Against Aoki Grip and Hip Release, does interrupting one grip guarantee a new position?",
+        "question": "Aoki Grip and Hip Release: one grip broken, what do you check?",
         "answer": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed.",
-        "answer_line": "The remaining body and leg controls"
+        "answer_line": "The remaining body and leg controls",
+        "id": "0bb5852c"
       }
     ],
     "training_progressions": [

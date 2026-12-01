@@ -180,7 +180,7 @@
     ],
     "flashcards": [
       {
-        "question": "Backstep from Leg Weave: what does locate the controlling limb require?",
+        "question": "Backstep from Leg Weave: which of your limbs makes the weave?",
         "answer": "You are the top passer. The arm connecting the opponent's legs defines the weave, not a leg threaded through a trap.",
         "answer_line": "Your arm woven through the legs",
         "distractors": {
@@ -191,10 +191,11 @@
           "trap": [
             "Side control with both knees inside"
           ]
-        }
+        },
+        "id": "8f906841"
       },
       {
-        "question": "Backstep from Leg Weave: what does keep the upper body supported require?",
+        "question": "Backstep from Leg Weave: how do you keep your upper body supported?",
         "answer": "Control the upper body while keeping your weight supported; do not hang on the opponent's neck.",
         "answer_line": "Upper-body contact and stable base",
         "distractors": {
@@ -205,10 +206,11 @@
           "trap": [
             "Turning a knee held by a fixed hook"
           ]
-        }
+        },
+        "id": "57c433b5"
       },
       {
-        "question": "Backstep from Leg Weave: what does check the stepping leg require?",
+        "question": "Backstep from Leg Weave: what must be true of your stepping leg first?",
         "answer": "Before backstepping, make sure the moving leg and knee can turn without a retained hook fixing the lower leg.",
         "answer_line": "A free leg with an untrapped knee",
         "distractors": {
@@ -219,10 +221,11 @@
           "trap": [
             "A leg woven through their arms"
           ]
-        }
+        },
+        "id": "49fd4dba"
       },
       {
-        "question": "Backstep from Leg Weave: what does change the passing angle require?",
+        "question": "Backstep from Leg Weave: how do you change the passing angle?",
         "answer": "Move the free leg behind to change the angle while maintaining contact and watching the opponent's knees.",
         "answer_line": "A controlled step around the hips",
         "distractors": {
@@ -233,10 +236,11 @@
           "trap": [
             "Bottom position without a reversal"
           ]
-        }
+        },
+        "id": "7fbddb06"
       },
       {
-        "question": "Backstep from Leg Weave: what does clear the remaining hook require?",
+        "question": "Backstep from Leg Weave: what must be cleared before your hips pass?",
         "answer": "Remove the remaining hook or knee barrier before bringing the hips past the guard.",
         "answer_line": "Both knees cleared from the pass",
         "distractors": {
@@ -247,10 +251,11 @@
           "trap": [
             "Side control with both knees inside"
           ]
-        }
+        },
+        "id": "42b30bd8"
       },
       {
-        "question": "Backstep from Leg Weave: what does consolidate top control require?",
+        "question": "Backstep from Leg Weave: how do you settle into side control?",
         "answer": "Settle Side Control/Top only after leg clearance. If a leg remains caught after losing the weave, you are still the top player in half guard.",
         "answer_line": "Chest beside torso in side control",
         "distractors": {
@@ -261,7 +266,8 @@
           "trap": [
             "Turning a knee held by a fixed hook"
           ]
-        }
+        },
+        "id": "04add4c0"
       }
     ],
     "safety_considerations": "Practice cooperatively with controlled movement. Stop at any tap, verbal signal, or distress; release all joint or neck pressure before changing direction. Do not force a trapped knee, shoulder, or neck to preserve the route.",
@@ -361,9 +367,10 @@
         "answer": "Stop at a tap, verbal signal, distress, or a loaded joint or neck. Release before changing direction."
       },
       {
-        "question": "Against Backstep from Leg Weave, does interrupting one grip guarantee a new position?",
+        "question": "Backstep from Leg Weave: one grip broken, what do you check?",
         "answer": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed.",
-        "answer_line": "The remaining body and leg controls"
+        "answer_line": "The remaining body and leg controls",
+        "id": "9eebe564"
       }
     ],
     "training_progressions": [

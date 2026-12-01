@@ -174,7 +174,7 @@
     ],
     "flashcards": [
       {
-        "question": "Z Guard to Carni: what does keep the guard connection require?",
+        "question": "Z Guard to Carni: what is your starting position?",
         "answer": "Begin underneath in Z-Guard with a stable knee-shield connection and access to the opponent's shoulder.",
         "answer_line": "Bottom Z-Guard with shoulder access",
         "distractors": {
@@ -185,10 +185,11 @@
           "trap": [
             "The finish before shoulder capture"
           ]
-        }
+        },
+        "id": "aaa0c74a"
       },
       {
-        "question": "Z Guard to Carni: what does establish jersey control require?",
+        "question": "Z Guard to Carni: what connection do you make for jersey control?",
         "answer": "Use the Jersey intermediate taught with this entry rather than treating knee-shield contact as a completed Carni.",
         "answer_line": "The intermediate shoulder connection",
         "distractors": {
@@ -199,10 +200,11 @@
           "trap": [
             "A pull on the foot against the knee"
           ]
-        }
+        },
+        "id": "3ee6da9b"
       },
       {
-        "question": "Z Guard to Carni: what does make space by the head require?",
+        "question": "Z Guard to Carni: what makes space by their head?",
         "answer": "Use the frame and hip angle to give the high leg a clear path around the head without pulling on a fixed knee.",
         "answer_line": "An inside forearm frame",
         "distractors": {
@@ -213,10 +215,11 @@
           "trap": [
             "A lower-leg kneebar enclosure"
           ]
-        }
+        },
+        "id": "f5dae1d7"
       },
       {
-        "question": "Z Guard to Carni: what does clear the high leg require?",
+        "question": "Z Guard to Carni: how does your high leg clear their head?",
         "answer": "Move the high leg through the available space while keeping the opposing arm close.",
         "answer_line": "Leg clears the head under control",
         "distractors": {
@@ -227,10 +230,11 @@
           "trap": [
             "An ankle caught in a heel hook"
           ]
-        }
+        },
+        "id": "9eea8a85"
       },
       {
-        "question": "Z Guard to Carni: what does retain the upper arm require?",
+        "question": "Z Guard to Carni: how do you hold their upper arm?",
         "answer": "Hold the upper arm at the triceps as the leg and torso angle establish the shoulder enclosure.",
         "answer_line": "Triceps controlled by the leg clamp",
         "distractors": {
@@ -241,10 +245,11 @@
           "trap": [
             "The finish before shoulder capture"
           ]
-        }
+        },
+        "id": "a0b3b96f"
       },
       {
-        "question": "Z Guard to Carni: what does stop at carni control require?",
+        "question": "Z Guard to Carni: what do you secure before the finish?",
         "answer": "The entry succeeds at Carni/Bottom. Wrist leverage and finishing pressure belong to the separate shoulder-lock action.",
         "answer_line": "Shoulder enclosed before the finish",
         "distractors": {
@@ -255,7 +260,8 @@
           "trap": [
             "A pull on the foot against the knee"
           ]
-        }
+        },
+        "id": "aa5a3ddc"
       }
     ],
     "safety_considerations": "Practice cooperatively with controlled movement. Stop at any tap, verbal signal, or distress; release all joint or neck pressure before changing direction. Do not force a trapped knee, shoulder, or neck to preserve the route."
@@ -343,9 +349,10 @@
         "answer": "Stop at a tap, verbal signal, distress, or a loaded joint or neck. Release before changing direction."
       },
       {
-        "question": "Against Z Guard to Carni, does interrupting one grip guarantee a new position?",
+        "question": "Z Guard to Carni: one grip broken, what do you check?",
         "answer": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed.",
-        "answer_line": "The remaining body and leg controls"
+        "answer_line": "The remaining body and leg controls",
+        "id": "0138b066"
       }
     ],
     "training_progressions": [

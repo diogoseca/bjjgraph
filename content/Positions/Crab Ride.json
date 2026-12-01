@@ -97,7 +97,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the primary weight distribution principle for maintaining Crab Ride Top control?",
+        "question": "Crab Ride top: where does your main weight go?",
         "answer": "Weight should be distributed through your chest pressing into the opponent's shoulder blade and ribs, with your hooking leg serving as an anchor under their hip. The majority of pressure comes from your upper body driving into their back rather than sitting heavily on your base leg. This creates the flattening pressure that limits their mobility while keeping you mobile enough to follow their movements and adjust position.",
         "answer_line": "Chest drives into shoulder blade",
         "distractors": {
@@ -108,10 +108,11 @@
           "trap": [
             "Lean back off their back"
           ]
-        }
+        },
+        "id": "40e3f4e9"
       },
       {
-        "question": "Your opponent begins turning their shoulders toward you while in Crab Ride - how do you adjust?",
+        "question": "Crab Ride, top, they turn their shoulders toward you: what do you do?",
         "answer": "Increase chest pressure immediately while driving your hooking leg deeper to prevent the turn. Control their far arm by securing an overhook or wrist grip to eliminate their posting ability. If they continue turning, follow their rotation and transition to back control as their turn creates the opening for your second hook. Never resist the turn by pulling backward - instead, use their momentum to advance position.",
         "answer_line": "Follow turn into back take",
         "distractors": {
@@ -122,7 +123,8 @@
           "trap": [
             "Pull back to stop the turn"
           ]
-        }
+        },
+        "id": "856da374"
       },
       {
         "question": "What are the essential grip priorities from Crab Ride Top?",
@@ -139,7 +141,7 @@
         }
       },
       {
-        "question": "How do you prevent an opponent from sitting through to guard from Crab Ride?",
+        "question": "Crab Ride top: how do you stop them from sitting through to guard?",
         "answer": "The hooking leg must stay actively engaged under their hip, preventing forward hip movement that initiates the sit-through. Keep your hook foot positioned inside their legs rather than floating outside. Maintain forward chest pressure to keep their weight over their hands rather than allowing them to shift backward. If you feel them loading for a sit-through, drive your weight forward and lower your hips to increase the anchor effect of your hook.",
         "answer_line": "Hook deep, drive chest forward",
         "distractors": {
@@ -150,10 +152,11 @@
           "trap": [
             "Let hook float outside legs"
           ]
-        }
+        },
+        "id": "8c399511"
       },
       {
-        "question": "How does pressure from Crab Ride top relate to your submission opportunities?",
+        "question": "Crab Ride top: how does your pressure set up your submissions?",
         "answer": "Constant pressure creates the defensive reactions that open submission pathways. When you drive chest pressure into their back, opponents typically respond by dropping their head (opening darce/anaconda), extending their far arm (opening crucifix), or trying to turn (opening back take). The key is maintaining enough pressure to force a reaction while staying mobile enough to capitalize on it. Static pressure without attacking intent allows opponents to build defensive frames.",
         "answer_line": "Pressure baits their reactions",
         "distractors": {
@@ -164,10 +167,11 @@
           "trap": [
             "Hold static pressure and wait"
           ]
-        }
+        },
+        "id": "c4be7787"
       },
       {
-        "question": "Your opponent posts their far hand and begins driving forward - what adjustments maintain control?",
+        "question": "Crab Ride, top, they post their far hand and drive: what do you do?",
         "answer": "Follow their forward drive by walking your base leg forward while maintaining hook depth. Simultaneously work to break their far hand post by driving your chest weight through their shoulder blade angle toward their posting arm. If you can collapse the post, immediately threaten darce or anaconda. If they maintain the post strongly, use their extended arm to set up crucifix by trapping it under your knee as you adjust position.",
         "answer_line": "Follow drive, break their post",
         "distractors": {
@@ -178,10 +182,11 @@
           "trap": [
             "Release chest pressure to reset"
           ]
-        }
+        },
+        "id": "20c0213d"
       },
       {
-        "question": "How should you manage your base leg position for optimal Crab Ride Top control?",
+        "question": "Crab Ride top: how should your base leg act?",
         "answer": "The base leg should maintain a wide posting position with your knee and foot angled to allow quick adjustments in any direction. Keep it mobile rather than planted heavily - your primary weight goes through your chest and hooking leg, not your base. The base leg functions as a rudder for following opponent movement and as a launching point for transitions. Position it far enough from opponent that they cannot trap or attack it, but close enough to maintain balance.",
         "answer_line": "Base leg mobile, not planted",
         "distractors": {
@@ -192,7 +197,8 @@
           "trap": [
             "Cross base leg over their hip"
           ]
-        }
+        },
+        "id": "3da0e8fb"
       },
       {
         "question": "What are the warning signs that your Crab Ride Top control is failing?",
@@ -583,7 +589,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is your most critical defensive priority the moment you recognize Crab Ride bottom?",
+        "question": "Crab Ride, bottom: what is your first defensive priority?",
         "answer": "The first priority is preventing the second hook from being inserted while protecting your neck. If opponent only has one hook, you still have significant escape potential. Once both hooks are established, escape difficulty increases dramatically. Keep the leg on your exposed side active and ready to block hook attempts, while tucking your chin to prevent rear naked choke setups. Do not sacrifice neck safety to strip the first hook.",
         "answer_line": "Block second hook, protect neck",
         "distractors": {
@@ -594,10 +600,11 @@
           "trap": [
             "Expose neck to strip the hook"
           ]
-        }
+        },
+        "id": "f8fb66df"
       },
       {
-        "question": "Your opponent has one hook and is reaching for the second - how do you defend?",
+        "question": "Crab Ride, they have one hook and want the second: what do you do?",
         "answer": "Use your far leg actively to kick and block their incoming leg from establishing the second hook. Simultaneously, begin explosive hip movement away from the hooked side to create separation. If you can prevent the second hook for 2-3 seconds while moving, you create an escape window. Your hands should be controlling their grip on your upper body rather than reaching for their legs - let your legs defend hooks while hands manage upper body control.",
         "answer_line": "Block leg, hip away explosively",
         "distractors": {
@@ -608,10 +615,11 @@
           "trap": [
             "Both hands leave mat to defend"
           ]
-        }
+        },
+        "id": "d45b40c2"
       },
       {
-        "question": "How do you maintain base and prevent being flattened while in Crab Ride Bottom?",
+        "question": "Crab Ride, bottom: how do you keep base and stop being flattened?",
         "answer": "Keep weight distributed through all four points with particular emphasis on the arm opposite the hooked side. That arm is your primary post preventing the flattening. Keep your knees wide enough for stability but not so wide that you lose mobility. If you feel chest pressure increasing, drive that posting arm into the mat harder while simultaneously shifting your hips slightly toward the hooked side to counterbalance their weight. Never let both your hands leave the mat simultaneously.",
         "answer_line": "Post hard with far-side arm",
         "distractors": {
@@ -622,10 +630,11 @@
           "trap": [
             "Lift both hands off the mat"
           ]
-        }
+        },
+        "id": "3a3c3240"
       },
       {
-        "question": "When is the optimal time to attempt a Granby Roll escape from Crab Ride Bottom?",
+        "question": "Crab Ride, bottom: when is the best time to Granby Roll out?",
         "answer": "The best timing is when opponent shifts their weight forward to establish grips or attempt the second hook. Their forward weight commitment creates the momentum you need to roll while reducing their ability to follow. Feel for when their chest lifts slightly off your back or when they reach with their hands. Attempting the Granby when they're heavy and settled is much harder. Also watch for when they reposition their base leg - this transitional moment creates escape opportunity.",
         "answer_line": "Roll when they reach forward",
         "distractors": {
@@ -636,10 +645,11 @@
           "trap": [
             "Roll when they're heavy, settled"
           ]
-        }
+        },
+        "id": "2f15cf11"
       },
       {
-        "question": "How do you properly strip an established hook while in Crab Ride Bottom?",
+        "question": "Crab Ride, bottom: how do you strip an established hook?",
         "answer": "First, ensure your neck is protected and opponent's upper body control is being managed with frames. Then, use your same-side hand to cup their ankle or heel from the inside, pushing it toward the mat and away from your hip. Combine this with explosive hip movement away from the hook. The key is not to over-commit to the strip - if it doesn't come free immediately, return to protecting your neck and base, then attempt again when they adjust.",
         "answer_line": "Cup heel, push down and away",
         "distractors": {
@@ -650,7 +660,8 @@
           "trap": [
             "Fully commit, ignore neck safety"
           ]
-        }
+        },
+        "id": "59f1a408"
       },
       {
         "question": "What counter-attack opportunities exist from Crab Ride Bottom?",
@@ -667,7 +678,7 @@
         }
       },
       {
-        "question": "Your opponent flattens you to your stomach - what's the recovery protocol?",
+        "question": "Crab Ride, they flatten you to your stomach: what do you do first?",
         "answer": "Once flattened, immediately turn to your side toward the hooked leg rather than trying to return to turtle. Frame strongly with both arms to create space between your upper body and the mat. Work to get your bottom knee underneath you while preventing them from establishing a body triangle. If you can get to your side with hip facing them, you've created defensive options. The worst response is trying to muscle back up to turtle while they have full weight on you - turn first, frame, then rebuild position incrementally.",
         "answer_line": "Turn toward the hooked leg",
         "distractors": {
@@ -678,7 +689,8 @@
           "trap": [
             "Muscle straight back to turtle"
           ]
-        }
+        },
+        "id": "5d362844"
       },
       {
         "question": "How do you manage energy expenditure while defending Crab Ride Bottom?",
@@ -928,7 +940,7 @@
   },
   "flashcards_position": [
     {
-      "question": "What structural configuration makes a position Crab Ride rather than a generic turtle attack?",
+      "question": "Crab Ride: what setup sets it apart from a generic turtle attack?",
       "answer": "Crab Ride is defined by the riding player sitting perpendicular to the turtled player's spine with a single asymmetric hook threaded under the near hip, foot positioned inside the legs. This one-sided hooking leg is the signature control point, distinguishing it from balanced back rides that use two hooks or from a flat top pin. The perpendicular body angle combined with the lone inside hook creates the crab-like lateral orientation the position is named for. Both players organize their game around this asymmetry: one hip is anchored while the opposite side remains a contested lane.",
       "answer_line": "One hook, perpendicular angle",
       "distractors": {
@@ -939,10 +951,11 @@
         "trap": [
           "Hook floats outside their legs"
         ]
-      }
+      },
+      "id": "62a6e9b3"
     },
     {
-      "question": "Why is the perpendicular body angle at the mechanical core of Crab Ride?",
+      "question": "Crab Ride: what does your 90-degree angle to their spine do?",
       "answer": "Positioning the torso at a right angle to the opponent's spine maximizes control leverage while minimizing the turtled player's ability to use hip movement to escape. Perpendicular alignment lets weight cross the spine laterally rather than stacking front-to-back, which is harder to bridge against. For the turtled player, that same angle is what pins their escape vectors, forcing them to break the perpendicular relationship before any recovery becomes viable. When the angle collapses toward parallel, the position degrades toward standard turtle or back control for one side.",
       "answer_line": "Right angle blocks hip escape",
       "distractors": {
@@ -953,7 +966,8 @@
         "trap": [
           "Square up parallel to their spine"
         ]
-      }
+      },
+      "id": "a241ff3b"
     },
     {
       "question": "How does the single asymmetric hook create the position's characteristic escape-or-lose tempo?",

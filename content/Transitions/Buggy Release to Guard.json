@@ -174,7 +174,7 @@
     ],
     "flashcards": [
       {
-        "question": "Buggy Release to Guard: what does recognize the holder require?",
+        "question": "Buggy Release to Guard: which player controls the loop?",
         "answer": "Begin underneath the opponent with your arm-and-leg Buggy enclosure still present.",
         "answer_line": "Bottom player controls the loop",
         "distractors": {
@@ -185,10 +185,11 @@
           "trap": [
             "Half guard without catching a leg"
           ]
-        }
+        },
+        "id": "aee02994"
       },
       {
-        "question": "Buggy Release to Guard: what does unload the choke require?",
+        "question": "Buggy Release to Guard: what do you release before opening the loop?",
         "answer": "Remove the choke pressure before opening the enclosure or asking the partner to change direction.",
         "answer_line": "Head-and-arm pressure released",
         "distractors": {
@@ -199,10 +200,11 @@
           "trap": [
             "A finish held during the release"
           ]
-        }
+        },
+        "id": "4fc4622d"
       },
       {
-        "question": "Buggy Release to Guard: what does open the loop require?",
+        "question": "Buggy Release to Guard: which connection opens to free the loop?",
         "answer": "Release the loop through a comfortable hip angle without pulling the raised knee against resistance.",
         "answer_line": "Arm and leg connection opens",
         "distractors": {
@@ -213,10 +215,11 @@
           "trap": [
             "A Granby from a turtle base"
           ]
-        }
+        },
+        "id": "81c92962"
       },
       {
-        "question": "Buggy Release to Guard: what does restore inside frames require?",
+        "question": "Buggy Release to Guard: what do your inside frames protect?",
         "answer": "Place inside frames as the enclosure opens to preserve space between the bodies.",
         "answer_line": "Frames protect knee-entry space",
         "distractors": {
@@ -227,10 +230,11 @@
           "trap": [
             "A back escape through rear hooks"
           ]
-        }
+        },
+        "id": "a669a483"
       },
       {
-        "question": "Buggy Release to Guard: what does insert the knee require?",
+        "question": "Buggy Release to Guard: what enters first as you recover guard?",
         "answer": "Use the framed space to bring a knee inside and establish the required half-guard leg connection.",
         "answer_line": "Knee enters before leg capture",
         "distractors": {
@@ -241,10 +245,11 @@
           "trap": [
             "Half guard without catching a leg"
           ]
-        }
+        },
+        "id": "5218e3f4"
       },
       {
-        "question": "Buggy Release to Guard: what does confirm half guard require?",
+        "question": "Buggy Release to Guard: what must you keep to confirm half guard?",
         "answer": "The recovery is Half Guard/Bottom only once the leg connection exists; losing the loop without it leaves Side Control/Bottom.",
         "answer_line": "One opposing leg safely retained",
         "distractors": {
@@ -255,7 +260,8 @@
           "trap": [
             "A finish held during the release"
           ]
-        }
+        },
+        "id": "a0d55a11"
       }
     ],
     "safety_considerations": "Practice cooperatively with controlled movement. Stop at any tap, verbal signal, or distress; release all joint or neck pressure before changing direction. Do not force a trapped knee, shoulder, or neck to preserve the route."
@@ -343,9 +349,10 @@
         "answer": "Stop at a tap, verbal signal, distress, or a loaded joint or neck. Release before changing direction."
       },
       {
-        "question": "Against Buggy Release to Guard, does interrupting one grip guarantee a new position?",
+        "question": "Buggy Release to Guard: one grip broken, what do you check?",
         "answer": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed.",
-        "answer_line": "The remaining body and leg controls"
+        "answer_line": "The remaining body and leg controls",
+        "id": "2e163ec0"
       }
     ],
     "training_progressions": [

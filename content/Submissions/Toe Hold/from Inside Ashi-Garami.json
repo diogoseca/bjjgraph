@@ -735,7 +735,7 @@
     ],
     "flashcards": [
       {
-        "question": "How do you recognize the toe hold from Inside Ashi-Garami is being set up?",
+        "question": "Inside Ashi-Garami, defending: what shows the toe hold is coming?",
         "answer": "The primary cue is feeling the attacker's hand shift from your heel or Achilles area toward your toes and ball of the foot. You will feel them trying to wrap their fingers around your forefoot. The second cue is the threading of their opposite arm over the top of your foot to complete the figure-four configuration. After defending a straight ankle lock, if the attacker does not release but adjusts their grip downward, they are transitioning to the toe hold.",
         "safety_critical": false,
         "answer_line": "Hand shifts from heel to toes",
@@ -747,10 +747,11 @@
           "trap": [
             "Ignore it, they're still on ankle"
           ]
-        }
+        },
+        "id": "2830514b"
       },
       {
-        "question": "What is the safest response when a fully locked toe hold begins applying rotational pressure?",
+        "question": "Toe Hold, fully locked and rotating: what is the safest response?",
         "answer": "Tap immediately using any available signal - verbal tap, hand tap on the attacker or mat, or foot tap with the free leg. The toe hold attacks ankle ligaments that provide minimal warning before structural failure. There is no safe way to power through a locked toe hold with rotational pressure already being applied. Tapping early is always the correct decision in training. You can work on earlier defenses - toe curling and grip fighting - to prevent the situation from reaching this point in future training.",
         "safety_critical": true,
         "answer_line": "Tap immediately, any signal",
@@ -762,10 +763,11 @@
           "trap": [
             "Try to muscle out the leg"
           ]
-        }
+        },
+        "id": "8f1867ca"
       },
       {
-        "question": "What defensive options are available against the toe hold from Inside Ashi-Garami?",
+        "question": "Toe Hold from Inside Ashi-Garami: what defensive options do you have?",
         "answer": "The primary defense is immediate toe curling and foot flexion to prevent the figure-four grip from being established. If the grip is partially completed, use both hands to strip the figure-four before the attacker squeezes their elbows together. If the grip is locked, roll in the direction of the rotation to relieve pressure while kicking the free leg through to escape the entanglement. Pushing the attacker's hips away with the free leg can also create space for leg extraction. The best defense addresses the ashi-garami position itself rather than just the submission grip.",
         "safety_critical": false,
         "answer_line": "Curl toes, strip grip, roll with it",
@@ -777,10 +779,11 @@
           "trap": [
             "Yank leg out against rotation"
           ]
-        }
+        },
+        "id": "e18c7e5c"
       },
       {
-        "question": "Why is it critical to roll in the correct direction when escaping the toe hold?",
+        "question": "Toe Hold escape: which way do you roll relative to the rotation?",
         "answer": "The toe hold applies medial rotation to the foot, twisting it inward toward your other leg. Rolling in the same direction as the rotation (the direction your foot is being twisted) relieves the rotational pressure on your ankle ligaments. Rolling in the opposite direction amplifies the torque and can cause immediate ligament damage. Before attempting a rolling escape, you must identify the direction of the rotational force and ensure you roll with it, not against it.",
         "safety_critical": true,
         "answer_line": "Roll with the rotation, not against",
@@ -792,10 +795,11 @@
           "trap": [
             "Roll against the twist to escape"
           ]
-        }
+        },
+        "id": "64f32475"
       },
       {
-        "question": "After successfully defending the toe hold grip, what should your immediate next action be?",
+        "question": "Inside Ashi-Garami, toe hold grip defended: what do you do next?",
         "answer": "After stripping or preventing the toe hold grip, immediately address the underlying Inside Ashi-Garami leg entanglement. The attacker still controls your leg and can immediately re-attack with a straight ankle lock, heel hook, or kneebar. Use the window created by the failed toe hold to extract your leg by kicking through with the free leg, pushing the attacker's hips away, or rotating your hips to create space for leg extraction. Simply defending the submission grip without addressing the position means you will face another attack within seconds.",
         "safety_critical": false,
         "answer_line": "Extract leg from entanglement",
@@ -807,10 +811,11 @@
           "trap": [
             "Relax, let them re-attack"
           ]
-        }
+        },
+        "id": "2355e65c"
       },
       {
-        "question": "Why does the toe hold give little warning before damage, and how should you set your tap point?",
+        "question": "Toe Hold, defending: when do you tap?",
         "answer": "The toe hold's rotational mechanism attacks the MCL and ankle ligaments through torsion rather than linear hyperextension. Rotational ligament damage can occur with minimal pain warning because the spiraling force loads multiple structures simultaneously, and ligaments under rotational stress can fail catastrophically without the gradual pain progression seen in straight joint locks. This means defenders must tap at the first sign of significant rotational pressure rather than waiting for sharp pain, because by the time sharp pain arrives, structural damage may already be occurring. Training partners should establish a conservative tapping threshold well below their actual structural limits.",
         "safety_critical": true,
         "answer_line": "Tap before sharp pain arrives",
@@ -822,10 +827,11 @@
           "trap": [
             "Push through mild discomfort"
           ]
-        }
+        },
+        "id": "54a1f215"
       },
       {
-        "question": "Their hand reaches your foot but the figure-four isn't set—what is your best defence now?",
+        "question": "Toe Hold, hand on your foot, no figure-four yet: how do you defend?",
         "answer": "Immediately grip your own foot with both hands while simultaneously curling your toes toward your shin and rotating your knee inward. This combines active foot hiding with grip denial. Your hands create a physical barrier between the attacker's grip and your metatarsals, while the foot position eliminates the surface area they need for the figure-four cup. This defensive window before figure-four establishment is your highest percentage opportunity - prevention success rate is approximately 70-80% versus 25-35% for escape after the grip is locked.",
         "safety_critical": false,
         "answer_line": "Grip foot, curl toes, rotate knee",
@@ -837,10 +843,11 @@
           "trap": [
             "Wait and see their next move"
           ]
-        }
+        },
+        "id": "6bf0d852"
       },
       {
-        "question": "With the figure-four locked and your heel being pulled, is an explosive roll safe, and why?",
+        "question": "Toe Hold, figure-four locked, heel pulled: is a fast roll safe?",
         "answer": "No, explosive movement is extremely dangerous once the figure-four is locked and heel pull has begun. An explosive roll under these conditions can actually accelerate the rotational force on your ankle and MCL because your body rotation adds to the attacker's rotational vector. Instead, move slowly and deliberately: first attempt to strip the figure-four grip using your hands, then create distance with your free leg posting on their hip. If the attacker has begun medial (inward) rotation of your toe toward your centerline in addition to the heel pull, the safest option is to tap immediately rather than attempting any dynamic escape. The narrow margin between discomfort and structural damage makes controlled, methodical defense essential.",
         "safety_critical": true,
         "answer_line": "No—strip the grip or tap",
@@ -852,10 +859,11 @@
           "trap": [
             "Explode out with full force"
           ]
-        }
+        },
+        "id": "8f3aa226"
       },
       {
-        "question": "How do you tell a toe hold setup from a heel hook setup, and why does it change your defence?",
+        "question": "Inside Ashi-Garami: what sets a toe hold setup apart from a heel hook?",
         "answer": "The primary distinguishing cue is hand placement: toe hold setup involves the attacker cupping the ball of your foot at the metatarsals with the figure-four wrapping around the foot itself, while heel hook setup involves the attacker controlling your heel with their wrist behind your Achilles tendon. The toe hold grip is higher on the foot, the heel hook grip is lower around the heel. This distinction matters because defensive responses differ: against toe hold, curling toes and rotating knee inward removes the metatarsal surface; against heel hook, hiding the heel by tucking it close to your body is the priority. Misidentifying the attack leads to applying the wrong defensive mechanics.",
         "safety_critical": false,
         "answer_line": "Hand on toes vs hand on heel",
@@ -867,10 +875,11 @@
           "trap": [
             "Treat both attacks the same"
           ]
-        }
+        },
+        "id": "4601678f"
       },
       {
-        "question": "Your free-leg post on their hip keeps getting cleared—what defensive strategy do you switch to?",
+        "question": "Toe Hold, your free-leg hip post keeps getting cleared: what now?",
         "answer": "When single-leg posting fails, switch to a cycling strategy where you immediately re-post after each push-off. If the attacker is controlling your free leg, use your hands to push their controlling hand off your free leg before re-posting. Alternatively, angle your free leg post to their shoulder or bicep rather than hip, which is harder to push away. If posting continues to fail, shift to grip fighting on the figure-four itself using both hands to strip their secondary grip (the wrist-controlling hand). As a last resort, sit up to threaten their upper body, which forces them to choose between maintaining the toe hold and defending the counter-threat. Never remain passive - cycle between these options rapidly.",
         "safety_critical": false,
         "answer_line": "Cycle re-posts, target shoulder",
@@ -882,7 +891,8 @@
           "trap": [
             "Stop moving, let them control"
           ]
-        }
+        },
+        "id": "e6f8c645"
       }
     ],
     "training_progressions": [

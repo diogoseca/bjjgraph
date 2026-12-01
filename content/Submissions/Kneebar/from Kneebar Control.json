@@ -301,7 +301,7 @@
         }
       },
       {
-        "question": "Your opponent holds a strong bent-knee defense in kneebar control: what avoids a stalemate?",
+        "question": "Kneebar Control, they hold a bent-knee defense: what attack next?",
         "answer": "After 10 seconds of unsuccessful posture breaking, transition to an alternate attack rather than forcing the kneebar. Redirect your grip toward the foot for a toe hold, which attacks a different joint and forces the opponent to change their defensive posture. Alternatively, use the kneebar threat to create a reaction that opens pathways to heel hook by adjusting leg entanglement. Continuing to force against a locked defense wastes energy and reduces subsequent attack effectiveness.",
         "safety_critical": false,
         "answer_line": "Switch to toe hold attack",
@@ -313,10 +313,11 @@
           "trap": [
             "Force it till they escape and pass"
           ]
-        }
+        },
+        "id": "15ac0a94"
       },
       {
-        "question": "What control requirements must be established before committing to the kneebar finish?",
+        "question": "Kneebar Control, top: what control do you need before you finish?",
         "answer": "Before committing to the finish, you must have: tight arm control around the lower leg near the ankle with elbows squeezed together, hips positioned directly against the back of the opponent's knee with no gap, at least one leg entangling the opponent's body to prevent hip rotation, and the opponent's defensive posture at least partially compromised through initial pulling pressure. Attempting the finish without these prerequisites results in low-percentage attacks that waste positional advantage.",
         "safety_critical": false,
         "answer_line": "Full arm, hip, and leg control",
@@ -328,10 +329,11 @@
           "trap": [
             "Commit to finish immediately"
           ]
-        }
+        },
+        "id": "6784e29c"
       },
       {
-        "question": "At what point during the kneebar extension does the opponent reach the point of no escape?",
+        "question": "Kneebar: at what extension and hip position can they no longer escape?",
         "answer": "The point of no escape occurs when the opponent's leg has been straightened past approximately 160 degrees of extension while the attacker maintains tight hip connection and arm control. Once the leg passes this threshold with hips driving forward, the opponent cannot generate enough hamstring force to re-bend the knee against the attacker's full-body leverage. Before this point, defensive options remain viable. After this point, the tap becomes inevitable and the attacker must apply pressure slowly to allow time for the tap signal.",
         "safety_critical": true,
         "answer_line": "Past ~160 degrees with hip pressure",
@@ -343,10 +345,11 @@
           "trap": [
             "Wait until sharp pain arrives"
           ]
-        }
+        },
+        "id": "3209b70e"
       },
       {
-        "question": "How do you adjust your grip if your opponent rotates their foot during the kneebar finish?",
+        "question": "Kneebar finish, they rotate their foot: how do you adjust your grip?",
         "answer": "When the opponent rotates their foot, tighten elbow squeeze to prevent further rotation and adjust your grip to track the movement. If the foot rotates inward (toward your body), maintain kneebar angle by following with slight hip adjustment. If the foot rotates outward, this may expose the heel—consider transitioning to heel hook if the rotation is significant. The key is preventing the rotation from converting your hyperextension angle into a less threatening rotational angle where the knee joint has more tolerance.",
         "safety_critical": false,
         "answer_line": "Tighten elbows, track rotation",
@@ -358,10 +361,11 @@
           "trap": [
             "Release grip to reset the angle"
           ]
-        }
+        },
+        "id": "8e97a05a"
       },
       {
-        "question": "What are the most dangerous finishing errors that could injure a training partner?",
+        "question": "Kneebar finish, attacker: what is the most dangerous training error?",
         "answer": "The most dangerous errors are: jerking or spiking the extension rather than applying progressive pressure, continuing to apply pressure after receiving a tap signal, using competition-speed finishing in training, and failing to recognize that the submission is locked before full extension. The knee joint can sustain permanent damage in under one second of uncontrolled hyperextension. Always apply pressure over a minimum 3-5 second window in training and release immediately upon any tap, verbal signal, or distress vocalization.",
         "safety_critical": true,
         "answer_line": "Jerking or ignoring the tap",
@@ -373,10 +377,11 @@
           "trap": [
             "Assume they will tap in time"
           ]
-        }
+        },
+        "id": "b381adc2"
       },
       {
-        "question": "Your opponent partially extracts the leg and your kneebar grip slips: what is the best response?",
+        "question": "Kneebar, their leg half out and your grip slipping: what do you do?",
         "answer": "When grip is slipping during extraction, do not chase the leg with arm strength alone—this leads to a losing grip battle. Instead, immediately redirect to the closest available submission: if the ankle is exposed, transition to straight ankle lock by adjusting grip to the foot. If the opponent is pulling backward, use their momentum to enter 50-50 position which resets the leg entanglement. If extraction is nearly complete, let go cleanly and immediately re-establish guard to prevent the opponent from capitalizing on your compromised position.",
         "safety_critical": false,
         "answer_line": "Redirect to nearest submission",
@@ -388,10 +393,11 @@
           "trap": [
             "Fight the grip until they pass"
           ]
-        }
+        },
+        "id": "17b79caa"
       },
       {
-        "question": "How does competition strategy differ when finishing the kneebar under IBJJF versus ADCC rulesets?",
+        "question": "Kneebar finish: how does the IBJJF rule on reaping differ from ADCC?",
         "answer": "Under IBJJF rules, kneebars are only legal at brown and black belt levels, and the attacker must be aware that reaping penalties can result from certain leg entanglement configurations during the finish. Under ADCC rules, kneebars are legal at all levels with fewer positional restrictions, allowing more aggressive entanglement and finishing angles. In IBJJF competition, maintain clean leg positioning to avoid disqualification. In ADCC, use the broader ruleset to incorporate inside and outside reaping positions that increase finishing leverage but would be penalized under IBJJF.",
         "safety_critical": false,
         "answer_line": "IBJJF limits reaping, ADCC allows it",
@@ -403,7 +409,8 @@
           "trap": [
             "Reap the knee freely in IBJJF"
           ]
-        }
+        },
+        "id": "ea2b6eb8"
       }
     ],
     "clips": [
@@ -493,7 +500,7 @@
     ],
     "flashcards": [
       {
-        "question": "How do you recognize that a kneebar from kneebar control is being set up against you?",
+        "question": "Kneebar Control: what cues show the kneebar is being set up?",
         "answer": "Key recognition cues include the opponent wrapping both arms around your lower leg near the ankle with elbows squeezed tight, feeling their hips driving into contact with the back of your knee joint, and sensing their legs tightening around your body to restrict hip rotation. The earlier you recognize these cues, the more defensive options remain available. Once the grip is consolidated and hip pressure established, defensive difficulty increases dramatically.",
         "safety_critical": false,
         "answer_line": "Arm wrap, hip pressure on knee",
@@ -505,7 +512,8 @@
           "trap": [
             "React only once the leg extends"
           ]
-        }
+        },
+        "id": "eae8b3e3"
       },
       {
         "question": "What is the safest way to tap to a kneebar to prevent knee injury?",
@@ -523,7 +531,7 @@
         }
       },
       {
-        "question": "What defensive options are available against the kneebar from kneebar control at different stages?",
+        "question": "Kneebar Control, defending: what do you do at each stage?",
         "answer": "Early defense (before grip consolidation): fight grips, prevent arm wrap, kick leg free. Mid-stage defense (grip established but posture intact): maintain strong bent-knee position, rotate hips toward attacker to disrupt angle, use free leg to push and create distance. Late-stage defense (posture breaking): explosive extraction attempt if grip loosens, or immediate tap if leg begins straightening under force. The later the stage, the fewer options remain and the more critical timely tapping becomes.",
         "safety_critical": true,
         "answer_line": "Fight grips, keep knee bent, escape",
@@ -535,10 +543,11 @@
           "trap": [
             "Straighten the leg to slip free"
           ]
-        }
+        },
+        "id": "b7dfb99e"
       },
       {
-        "question": "Why is maintaining a bent-knee position the most critical first line of defense against the kneebar?",
+        "question": "Kneebar Control: why is a bent knee your first defense?",
         "answer": "A bent knee physically cannot be hyperextended because the hamstring contraction prevents the joint from reaching the range of motion where ligament damage occurs. As long as the knee remains significantly bent (below approximately 150 degrees of extension), the kneebar lacks sufficient leverage to create a submission threat regardless of how strong the attacker's hip drive is. This defense buys time for escape attempts and forces the attacker to invest energy in breaking your posture.",
         "safety_critical": false,
         "answer_line": "Bent knee blocks hyperextension",
@@ -550,10 +559,11 @@
           "trap": [
             "Straighten leg to create space"
           ]
-        }
+        },
+        "id": "2d529728"
       },
       {
-        "question": "The attacker uses rhythmic hip pulses on your bent-knee kneebar defense: how do you respond?",
+        "question": "Kneebar Control, bent knee, they pulse their hips: how do you respond?",
         "answer": "Counter rhythmic hip pulses by timing your hip rotation with their pulses—as they drive forward, rotate your hips toward them to redirect the force away from direct hyperextension. Simultaneously, use your free leg to push against their hip during each pulse to create incremental separation. If their pulses are weakening your defense over time, prioritize immediate escape attempts during the brief relaxation phase between pulses rather than waiting until your hamstring endurance fails completely.",
         "safety_critical": false,
         "answer_line": "Time hip rotation to their pulses",
@@ -565,7 +575,8 @@
           "trap": [
             "Let the leg straighten, then defend"
           ]
-        }
+        },
+        "id": "fc07ce3b"
       }
     ],
     "training_progressions": [

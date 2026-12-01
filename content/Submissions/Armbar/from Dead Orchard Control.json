@@ -174,7 +174,7 @@
     ],
     "flashcards": [
       {
-        "question": "Armbar from Dead Orchard Control: what does confirm the enclosure require?",
+        "question": "Armbar from Dead Orchard Control: what confirms the enclosure?",
         "answer": "Begin underneath with Dead Orchard's high figure-four containing both opposing arms at the shoulder line.",
         "answer_line": "Both arms inside the high triangle",
         "distractors": {
@@ -185,10 +185,11 @@
           "trap": [
             "Shoulder twisting past resistance"
           ]
-        }
+        },
+        "id": "9da93158"
       },
       {
-        "question": "Armbar from Dead Orchard Control: what does choose the captured arm require?",
+        "question": "Armbar from Dead Orchard Control: how do you choose the captured arm?",
         "answer": "Control one captured wrist without letting the other arm or shoulder escape the established high triangle.",
         "answer_line": "One wrist within the enclosure",
         "distractors": {
@@ -199,10 +200,11 @@
           "trap": [
             "A delayed release after the tap"
           ]
-        }
+        },
+        "id": "48ffbc83"
       },
       {
-        "question": "Armbar from Dead Orchard Control: what does keep the elbow controlled require?",
+        "question": "Armbar from Dead Orchard Control: what keeps the elbow controlled?",
         "answer": "Maintain the elbow's relationship to the leg frame before attempting any extension.",
         "answer_line": "Elbow retained against the leg frame",
         "distractors": {
@@ -213,10 +215,11 @@
           "trap": [
             "Neck pressure through a guillotine"
           ]
-        }
+        },
+        "id": "b80c031e"
       },
       {
-        "question": "Armbar from Dead Orchard Control: what does align the arm require?",
+        "question": "Armbar from Dead Orchard Control: what must line up to extend the arm?",
         "answer": "Adjust through a comfortable hip angle so the elbow extends along its natural line, with no wrist or shoulder twist.",
         "answer_line": "Wrist & elbow aligned for extension",
         "distractors": {
@@ -227,10 +230,11 @@
           "trap": [
             "An ankle lever from below the hips"
           ]
-        }
+        },
+        "id": "29e56bad"
       },
       {
-        "question": "Armbar from Dead Orchard Control: what does apply pressure gradually require?",
+        "question": "Armbar from Dead Orchard Control: how do you apply pressure gradually?",
         "answer": "Take up slack gradually. The trained partner taps before the elbow is forced beyond its range; never chase a late response.",
         "answer_line": "Small elbow extension, no jerking",
         "distractors": {
@@ -241,10 +245,11 @@
           "trap": [
             "Shoulder twisting past resistance"
           ]
-        }
+        },
+        "id": "98f7f1a1"
       },
       {
-        "question": "Armbar from Dead Orchard Control: what does release at the first signal require?",
+        "question": "Dead Orchard armbar: what do you do at the first tap signal?",
         "answer": "Stop immediately for a hand tap, foot tap, verbal stop, or other distress. Remove the extension before opening the high legs.",
         "answer_line": "Remove extension and free the arm",
         "distractors": {
@@ -255,7 +260,8 @@
           "trap": [
             "A delayed release after the tap"
           ]
-        }
+        },
+        "id": "dd28866e"
       }
     ],
     "clips": [
@@ -363,9 +369,10 @@
         "answer": "Stop at a tap, verbal signal, distress, or a loaded joint or neck. Release before changing direction."
       },
       {
-        "question": "Against Armbar from Dead Orchard Control, does interrupting one grip guarantee a new position?",
+        "question": "Armbar from Dead Orchard Control: one grip broken, what do you check?",
         "answer": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed.",
-        "answer_line": "The remaining body and leg controls"
+        "answer_line": "The remaining body and leg controls",
+        "id": "0222b6be"
       }
     ],
     "training_progressions": [

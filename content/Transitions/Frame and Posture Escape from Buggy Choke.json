@@ -174,7 +174,7 @@
     ],
     "flashcards": [
       {
-        "question": "Frame and Posture Escape from Buggy Choke: what does identify the caught side require?",
+        "question": "Frame and Posture Escape from Buggy Choke: where do you start?",
         "answer": "Begin as the physically overlying player caught in the bottom player's same-side arm-and-leg loop.",
         "answer_line": "Top is caught in the Buggy loop",
         "distractors": {
@@ -185,10 +185,11 @@
           "trap": [
             "A retained side pin after withdrawal"
           ]
-        }
+        },
+        "id": "30df45c9"
       },
       {
-        "question": "Frame and Posture Escape from Buggy Choke: what does establish framing space require?",
+        "question": "Frame and Posture Escape from Buggy Choke: which frames make space?",
         "answer": "Use the available inside frames to make space around the enclosure while protecting the neck.",
         "answer_line": "Inside frames protect head space",
         "distractors": {
@@ -199,10 +200,11 @@
           "trap": [
             "A neck twist against loaded pressure"
           ]
-        }
+        },
+        "id": "41f0e156"
       },
       {
-        "question": "Frame and Posture Escape from Buggy Choke: what does recover alignment require?",
+        "question": "Buggy Choke escape, top: what do you recover once there is space?",
         "answer": "Recover head and torso alignment without treating improved posture inside a closed loop as a completed escape.",
         "answer_line": "Head and torso align within space",
         "distractors": {
@@ -213,10 +215,11 @@
           "trap": [
             "Posture alone inside a closed loop"
           ]
-        }
+        },
+        "id": "b3838e24"
       },
       {
-        "question": "Frame and Posture Escape from Buggy Choke: what does clear the enclosure require?",
+        "question": "Frame and Posture Escape from Buggy Choke: what must leave the loop?",
         "answer": "Open the enclosure and clear the head and trapped arm before attempting to disengage.",
         "answer_line": "Head and arm leave the open loop",
         "distractors": {
@@ -227,10 +230,11 @@
           "trap": [
             "A reversal to the bottom seat"
           ]
-        }
+        },
+        "id": "6217f575"
       },
       {
-        "question": "Frame and Posture Escape from Buggy Choke: what does withdraw while facing require?",
+        "question": "Buggy Choke escape, top: how do you withdraw as their legs separate?",
         "answer": "Withdraw continuously and square up toward the opponent's legs, conceding the side pin.",
         "answer_line": "Face the opponent as legs separate",
         "distractors": {
@@ -241,10 +245,11 @@
           "trap": [
             "A retained side pin after withdrawal"
           ]
-        }
+        },
+        "id": "4c6341f6"
       },
       {
-        "question": "Frame and Posture Escape from Buggy Choke: what does confirm facing open guard require?",
+        "question": "Buggy Choke escape, top: what do you face once the loop is fully free?",
         "answer": "Recognize Open Guard/Top only after the loop is free. A caught triangle remains Triangle Control/Top, with the same physical actor.",
         "answer_line": "Open Guard/Top after full clearance",
         "distractors": {
@@ -255,7 +260,8 @@
           "trap": [
             "A neck twist against loaded pressure"
           ]
-        }
+        },
+        "id": "99390fee"
       }
     ],
     "safety_considerations": "Practice cooperatively with controlled movement. Stop at any tap, verbal signal, or distress; release all joint or neck pressure before changing direction. Do not force a trapped knee, shoulder, or neck to preserve the route."
@@ -335,17 +341,20 @@
     ],
     "flashcards": [
       {
-        "question": "Against Frame and Posture Escape from Buggy Choke, what connection do you address first?",
-        "answer": "Keep the Buggy enclosure connected while respecting neck safety."
+        "question": "Buggy Choke, they frame and posture to escape: what do you address?",
+        "answer": "Keep the Buggy enclosure connected while respecting neck safety.",
+        "id": "36e28f1e"
       },
       {
-        "question": "Against Frame and Posture Escape from Buggy Choke, when must you stop moving?",
-        "answer": "Stop at a tap, verbal signal, distress, or a loaded joint or neck. Release before changing direction."
+        "question": "Buggy Choke, frame and posture escape: when must you stop moving?",
+        "answer": "Stop at a tap, verbal signal, distress, or a loaded joint or neck. Release before changing direction.",
+        "id": "46334f02"
       },
       {
-        "question": "Does interrupting one grip complete the escape from Buggy Choke?",
+        "question": "Buggy Choke escape: one grip broken, what do you check?",
         "answer": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed.",
-        "answer_line": "The remaining body and leg controls"
+        "answer_line": "The remaining body and leg controls",
+        "id": "adaea913"
       }
     ],
     "training_progressions": [

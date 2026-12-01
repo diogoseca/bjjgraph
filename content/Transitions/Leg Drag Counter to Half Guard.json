@@ -433,7 +433,7 @@
     ],
     "flashcards": [
       {
-        "question": "Earliest cue that the bottom player is starting the leg drag counter to half guard?",
+        "question": "Leg Drag, top: what is the earliest cue of their half guard counter?",
         "answer": "The earliest cue is when the bottom player establishes a frame against your shoulder or bicep with their near-side elbow. This frame is the prerequisite for their hip escape—without it, they cannot generate the space needed for leg extraction. Collapsing this frame immediately shuts down the escape before it begins.",
         "answer_line": "Elbow frame on your shoulder",
         "distractors": {
@@ -444,10 +444,11 @@
           "trap": [
             "Ignore it, it's too early"
           ]
-        }
+        },
+        "id": "18e7d40e"
       },
       {
-        "question": "Why is active advancement from leg drag more effective than static retention against this counter?",
+        "question": "Leg Drag, top: why advance rather than hold against their counter?",
         "answer": "Static leg drag control inevitably creates the grip adjustments and weight shifts the bottom player exploits to time their escape. Every moment you stall, you generate micro-opportunities for their counter. Active advancement toward side control, mount, or back take eliminates these windows by forcing the bottom player to defend new threats rather than executing their escape sequence.",
         "answer_line": "Advance, don't stall in position",
         "distractors": {
@@ -458,10 +459,11 @@
           "trap": [
             "Stay static to save energy"
           ]
-        }
+        },
+        "id": "b16730c2"
       },
       {
-        "question": "Your leg drag grip is slipping as they extract their knee. What is your best response?",
+        "question": "Leg Drag, top, grip slipping as they extract the knee: what now?",
         "answer": "Immediately abandon the leg drag and drive laterally into side control consolidation. Trying to re-secure a failing grip wastes time and energy while the bottom player completes their escape. By releasing the leg and establishing crossface and hip control for side control, you trade the leg drag for a consolidated dominant position before they can lock half guard.",
         "answer_line": "Abandon leg, take side control",
         "distractors": {
@@ -472,10 +474,11 @@
           "trap": [
             "Hold on and fight the grip"
           ]
-        }
+        },
+        "id": "718a2e53"
       },
       {
-        "question": "How should you respond when you feel the bottom player's outside leg reaching for your near leg?",
+        "question": "Leg Drag, top, their outside leg reaches for yours: what do you do?",
         "answer": "This is a late-stage recognition cue meaning the escape is well advanced. Immediately sprawl your near leg back to deny the hook, or transition to side control by driving your chest over their torso and establishing crossface. If you can pull your leg free before they triangle, do so and consolidate. If they lock the triangle, accept half guard top and begin your passing sequence immediately.",
         "answer_line": "Sprawl leg back or crossface",
         "distractors": {
@@ -486,10 +489,11 @@
           "trap": [
             "Let them triangle, then relax"
           ]
-        }
+        },
+        "id": "856f360b"
       },
       {
-        "question": "How does your shoulder control affect their ability to hit the half guard counter from leg drag?",
+        "question": "Leg Drag, top: what does your shoulder control deny them?",
         "answer": "Your shoulder or head control prevents the bottom player from generating frames, which are the essential first step of their escape sequence. Without frames, they cannot create the hip separation needed for leg extraction. Maintaining constant shoulder pressure or crossface makes the counter nearly impossible to initiate. If you lose shoulder control, the escape becomes available regardless of how tight your leg grip is.",
         "answer_line": "Shoulder control blocks frames",
         "distractors": {
@@ -500,7 +504,8 @@
           "trap": [
             "Release shoulder, grip legs harder"
           ]
-        }
+        },
+        "id": "164ef3ab"
       }
     ],
     "training_progressions": [

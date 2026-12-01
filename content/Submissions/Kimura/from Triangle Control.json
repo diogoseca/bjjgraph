@@ -243,9 +243,10 @@
         "answer": "The opponent’s posture and the triangle entanglement."
       },
       {
-        "question": "Does entering Kimura from Triangle Control complete the submission?",
+        "question": "Kimura from Triangle Control: once you enter, what is still left?",
         "answer": "No. The attacker must still finish, and the defender can respond.",
-        "answer_line": "You must still finish it"
+        "answer_line": "You must still finish it",
+        "id": "8386fbd1"
       },
       {
         "question": "What must be released when a partner taps during Kimura from Triangle Control?",

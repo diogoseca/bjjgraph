@@ -183,7 +183,7 @@
     ],
     "flashcards": [
       {
-        "question": "Closed Guard to Hindulotine: what does start from closed guard require?",
+        "question": "Closed Guard to Hindulotine, bottom: how are you facing at the start?",
         "answer": "Begin as the bottom closed-guard player with both players facing one another.",
         "answer_line": "Bottom faces the opponent in guard",
         "distractors": {
@@ -194,10 +194,11 @@
           "trap": [
             "A finished choke on first contact"
           ]
-        }
+        },
+        "id": "85820596"
       },
       {
-        "question": "Closed Guard to Hindulotine: what does control the head safely require?",
+        "question": "Closed Guard to Hindulotine: how do you control the head safely?",
         "answer": "Establish comfortable head control while avoiding forced neck rotation.",
         "answer_line": "Head control without neck twisting",
         "distractors": {
@@ -208,10 +209,11 @@
           "trap": [
             "A physical sweep without reversal"
           ]
-        }
+        },
+        "id": "62668b2b"
       },
       {
-        "question": "Closed Guard to Hindulotine: what does make space for the leg require?",
+        "question": "Closed Guard to Hindulotine: what movement makes space for the leg?",
         "answer": "Adjust the hips to create space for the taught leg-in arrangement while keeping the raised knee supported.",
         "answer_line": "Hip movement supports leg entry",
         "distractors": {
@@ -222,10 +224,11 @@
           "trap": [
             "Spinal torque against resistance"
           ]
-        }
+        },
+        "id": "3652073f"
       },
       {
-        "question": "Closed Guard to Hindulotine: what does establish the leg-in enclosure require?",
+        "question": "Closed Guard to Hindulotine: how do you form the leg-in enclosure?",
         "answer": "Bring the leg into the Hindu Control head enclosure without forcing the knee or adding spinal torque.",
         "answer_line": "The leg joins the head enclosure",
         "distractors": {
@@ -236,10 +239,11 @@
           "trap": [
             "A high-elbow grip without the leg"
           ]
-        }
+        },
+        "id": "4814aa2f"
       },
       {
-        "question": "Closed Guard to Hindulotine: what does confirm hindu control require?",
+        "question": "Closed Guard to Hindulotine: who holds the finished enclosure?",
         "answer": "Recognize Hindulotine/Bottom only when the leg-in control is established; the legacy position identity is retained.",
         "answer_line": "Bottom holds the completed enclosure",
         "distractors": {
@@ -250,10 +254,11 @@
           "trap": [
             "A finished choke on first contact"
           ]
-        }
+        },
+        "id": "c19f3d8a"
       },
       {
-        "question": "Closed Guard to Hindulotine: what does pause before finishing require?",
+        "question": "Closed Guard to Hindulotine: what do you get before a separate finish?",
         "answer": "Stop at the control checkpoint. If the enclosure fails, recognize ordinary closed or open guard before trying another action.",
         "answer_line": "Control before a separate finish",
         "distractors": {
@@ -264,7 +269,8 @@
           "trap": [
             "A physical sweep without reversal"
           ]
-        }
+        },
+        "id": "642c9237"
       }
     ],
     "safety_considerations": "Practice cooperatively with controlled movement. Stop at any tap, verbal signal, or distress; release all joint or neck pressure before changing direction. Do not force a trapped knee, shoulder, or neck to preserve the route."
@@ -337,17 +343,19 @@
     ],
     "flashcards": [
       {
-        "question": "Against Closed Guard to Hindulotine, what connection do you address first?",
-        "answer": "Keep the head and shoulders aligned as the enclosure begins."
+        "question": "Closed Guard to Hindulotine, defending: what do you address first?",
+        "answer": "Keep the head and shoulders aligned as the enclosure begins.",
+        "id": "8f59a6c8"
       },
       {
         "question": "Against Closed Guard to Hindulotine, when must you stop moving?",
         "answer": "Stop at a tap, verbal signal, distress, or a loaded joint or neck. Release before changing direction."
       },
       {
-        "question": "Against Closed Guard to Hindulotine, does interrupting one grip guarantee a new position?",
+        "question": "Closed Guard to Hindulotine: one grip broken, what do you check?",
         "answer": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed.",
-        "answer_line": "The remaining body and leg controls"
+        "answer_line": "The remaining body and leg controls",
+        "id": "f5df5e24"
       }
     ],
     "training_progressions": [

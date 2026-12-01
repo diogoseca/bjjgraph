@@ -246,7 +246,7 @@
     ],
     "flashcards": [
       {
-        "question": "Why must the bottom hook be inserted before the top hook when taking the back from turtle?",
+        "question": "Turtle top: why does the bottom hook go in before the top hook?",
         "answer": "The bottom hook serves as your anchor point and base. It prevents opponent from rolling you over and provides the stability needed to safely work for the top hook. Inserting the top hook first compromises your base and makes you vulnerable to being swept or reversed. The bottom hook also blocks opponent's ability to sit back to guard, which is their most common escape from this position.",
         "answer_line": "Bottom hook first, it's your base",
         "distractors": {
@@ -257,10 +257,11 @@
           "trap": [
             "Skip bottom hook, rush the top"
           ]
-        }
+        },
+        "id": "1c65d5ff"
       },
       {
-        "question": "What is the optimal timing window for initiating the back take from turtle?",
+        "question": "Turtle top: when is the best timing window to start the back take?",
         "answer": "The optimal window is immediately after the opponent turtles, before they can establish a tight defensive structure with elbows to knees and begin active escape attempts. The first two to three seconds after they assume turtle offer the highest success rates because their grips are not yet set, their weight distribution is still adjusting, and they have not yet committed to an escape direction. Delayed attacks against a fully set turtle defense require significantly more technique and energy.",
         "answer_line": "First 2-3 seconds, before set-up",
         "distractors": {
@@ -271,10 +272,11 @@
           "trap": [
             "Wait for opponent to settle"
           ]
-        }
+        },
+        "id": "52a2e521"
       },
       {
-        "question": "What grip configuration must be established before attempting hook insertion and why?",
+        "question": "Turtle top: what grip must you have before inserting hooks?",
         "answer": "The seatbelt grip must be established first, with the choking-side arm under the near armpit across the chest and the other arm over the far shoulder with hands clasped. This grip is required because it prevents the opponent from rotating to face you, controls their upper body posture making it difficult to stand or roll, creates immediate submission threats that divide their defensive attention, and provides the leverage needed to lift their torso when inserting hooks.",
         "answer_line": "Seatbelt grip first",
         "distractors": {
@@ -285,10 +287,11 @@
           "trap": [
             "Skip grips, insert hooks first"
           ]
-        }
+        },
+        "id": "93c63307"
       },
       {
-        "question": "Your opponent posts their far hand on the mat as you attempt the second hook - how do you adjust?",
+        "question": "Turtle top, they post the far hand on your second hook: what next?",
         "answer": "A posted far hand means they have sacrificed one defensive frame to stabilize their base. Immediately threaten the crucifix by trapping their near arm with your leg while your seatbelt controls their upper body. The posted hand cannot defend both the crucifix and the hook insertion simultaneously. As they pull the near arm back to defend the crucifix, the space opens for your top hook. Alternatively, use the seatbelt to pull their upper body toward the posted hand side, collapsing their base and creating the angle for hook entry.",
         "answer_line": "Attack crucifix, trap near arm",
         "distractors": {
@@ -299,10 +302,11 @@
           "trap": [
             "Release seatbelt to grab wrist"
           ]
-        }
+        },
+        "id": "16fa3165"
       },
       {
-        "question": "What is the key detail for keeping control when they try to stand up from turtle?",
+        "question": "Turtle top, they try to stand: what is the key detail to keep control?",
         "answer": "The critical detail is maintaining your seatbelt grip while shifting your weight to hang below their center of gravity rather than staying on top. As they rise, transition from chest pressure on their back to hanging your bodyweight from the seatbelt below their shoulders. Your hooks or leg positioning should drag on their hips to prevent full extension. This hanging weight position makes it mechanically difficult for them to complete the standup and allows you to drag them back to the mat while maintaining all control points.",
         "answer_line": "Hang weight below their hips",
         "distractors": {
@@ -313,10 +317,11 @@
           "trap": [
             "Let go and reset from turtle"
           ]
-        }
+        },
+        "id": "18594831"
       },
       {
-        "question": "How should you respond if your opponent begins a granby roll while you have seatbelt but no hooks?",
+        "question": "Turtle top, seatbelt but no hooks, they granby roll: what do you do?",
         "answer": "Follow the roll while maintaining seatbelt grip and chest-to-back connection throughout the rotation. Do not fight the roll or try to stop it, as this often results in losing the grip. Instead, rotate with them, keeping your chest glued to their back. As they complete the granby and land, you often end up in an even better position to insert hooks because their defensive turtle structure has been disrupted by the rolling motion. The key is commitment to following rather than resisting their movement.",
         "answer_line": "Follow the roll, keep seatbelt",
         "distractors": {
@@ -327,10 +332,11 @@
           "trap": [
             "Fight the rotation directly"
           ]
-        }
+        },
+        "id": "4889393b"
       },
       {
-        "question": "What decides between direct hook insertion and the chair sit on the turtle back take?",
+        "question": "Turtle back take: when do you use the chair sit over direct hooks?",
         "answer": "The direct hook insertion is preferred when you have strong chest-to-back pressure and the opponent's turtle structure is beginning to break down, allowing you to work hooks in from the top position. The chair sit is preferable when the opponent maintains an exceptionally tight turtle with elbows locked to knees that resists top pressure, when you are fatiguing from sustained top pressure, or in no-gi where the lack of cloth grips makes top control less stable. The chair sit bypasses the elbow defense entirely by changing the angle of hook entry.",
         "answer_line": "Chair sit vs tight turtle/no-gi",
         "distractors": {
@@ -341,10 +347,11 @@
           "trap": [
             "Always force direct hooks first"
           ]
-        }
+        },
+        "id": "e6935cc3"
       },
       {
-        "question": "They defend your first hook by straightening that leg. What is the correct response?",
+        "question": "Turtle top, they straighten the leg you hooked first: what do you do?",
         "answer": "An extended leg is actually easier to hook than a tucked leg. Thread your hook inside their thigh and use your heel to pull their extended leg back toward their body, bending their knee and trapping the hook deep. If they continue to straighten aggressively, this creates a kneebar opportunity from the crab ride position, which forces a dilemma: they must bend the knee to defend the leg attack, which simultaneously allows your hook to set. The extended leg defense is tactically inferior and should be exploited immediately.",
         "answer_line": "Hook inside, heel pulls leg in",
         "distractors": {
@@ -355,10 +362,11 @@
           "trap": [
             "Force the hook over the thigh"
           ]
-        }
+        },
+        "id": "445cd90f"
       },
       {
-        "question": "What chain of attacks should you use when your initial direct back take is successfully defended?",
+        "question": "Turtle top, direct back take defended: what attack chain do you run?",
         "answer": "The primary chain flows from direct back take to crab ride when hooks are defended, then from crab ride to crucifix when the opponent posts defensively, then back to standard back take when the crucifix threat forces them to pull their arms tight. Each position in the chain creates a different threat that forces the opponent to adjust their defense, and each adjustment opens the path to the next attack in the chain. The cycle can be repeated until the defender makes an error. This systematic chain approach is far more effective than repeatedly attempting the same blocked technique.",
         "answer_line": "Back take to crab ride to crucifix",
         "distractors": {
@@ -369,10 +377,11 @@
           "trap": [
             "Abandon back, pass to side control"
           ]
-        }
+        },
+        "id": "a7d8414a"
       },
       {
-        "question": "How does your seatbelt pulling direction change from the control phase to hook insertion?",
+        "question": "Turtle top, seatbelt: how does your pull change from control to hooks?",
         "answer": "During the initial control phase, the seatbelt grip pulls the opponent's upper body toward you and slightly upward, preventing them from driving forward or flattening away from you. The force direction is primarily rearward and upward. During hook insertion, the force direction shifts to lifting their torso away from the mat, creating vertical space between their elbows and hips where your hooks need to thread through. This upward lifting force is what separates their defensive frames from their body and makes hook insertion mechanically possible against a tight turtle.",
         "answer_line": "Pull back, then lift up for hooks",
         "distractors": {
@@ -383,7 +392,8 @@
           "trap": [
             "Drive straight down on their spine"
           ]
-        }
+        },
+        "id": "2f1d630c"
       }
     ],
     "safety_considerations": "The turtle to back take is a relatively safe transition with minimal injury risk when practiced correctly. Primary safety concerns involve protecting both practitioners' knees during drilling, as repeated hook insertion pressure can cause discomfort on the inner thigh and knee ligaments. The bottom practitioner should avoid posting hands too far from their body, which can result in hyperextended elbows if the top person drives forward aggressively. When practicing at full resistance, both partners should be aware of potential neck strain from aggressive seatbelt grip fighting and sudden rotational movements. The top person should never drive full body weight onto opponent's neck or head region. Clear communication about tap signals is critical when transitioning to submissions from back control, especially during choke defense training.",
@@ -487,7 +497,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the correct priority sequence for defending the back take from turtle?",
+        "question": "Turtle: in what order do you defend against their back take?",
         "answer": "The priority sequence is: first, prevent seatbelt grip establishment by keeping elbows tight and fighting any arm that threads under your armpit; second, deny hook insertion by maintaining tight hip-to-elbow connection and actively kicking back against hook attempts; third, execute an explosive escape toward guard recovery or standing before the attacker can build additional control layers. This sequence addresses threats in order of severity, as the seatbelt enables everything else the attacker wants to do.",
         "answer_line": "Deny seatbelt, then deny hooks",
         "distractors": {
@@ -498,10 +508,11 @@
           "trap": [
             "Turn to face and give up back"
           ]
-        }
+        },
+        "id": "bda973ba"
       },
       {
-        "question": "They have chest pressure on your turtle but no grips yet. When should you escape?",
+        "question": "Turtle, they have chest pressure but no grips yet: when do you escape?",
         "answer": "This is the highest-percentage escape window because the attacker has only one control layer established. You should explode immediately into either a sit-through, standup, or granby roll before they can secure seatbelt grip. Once the seatbelt is locked, your escape probability drops by approximately half. The transition from chest pressure to seatbelt grip takes only one to two seconds, so this window is extremely brief and must be exploited with immediate decisive action rather than waiting to see what the attacker does next.",
         "answer_line": "Explode before seatbelt locks",
         "distractors": {
@@ -512,10 +523,11 @@
           "trap": [
             "Stall and conserve energy"
           ]
-        }
+        },
+        "id": "3ba135d8"
       },
       {
-        "question": "How should you determine whether to attempt a sit-through versus a standup escape from turtle?",
+        "question": "Turtle: what weight cue tells you to sit through instead of stand up?",
         "answer": "The decision depends on the attacker's weight distribution and control depth. Choose sit-through when the attacker's weight is forward on your shoulders and they have seatbelt or partial control, because their forward commitment makes it difficult to follow lateral rotation. Choose standup when the attacker's weight is light or high with minimal grip control, because you can drive through the standup before they can establish hooks. If the attacker has deep hooks and seatbelt already established, neither is ideal and you should focus on hand fighting the seatbelt first before committing to an escape direction.",
         "answer_line": "Weight forward = sit-through",
         "distractors": {
@@ -526,10 +538,11 @@
           "trap": [
             "Stand up against deep seatbelt"
           ]
-        }
+        },
+        "id": "a78eb2e4"
       },
       {
-        "question": "Why is it critical to escape toward the attacker's choking arm side rather than away from it?",
+        "question": "Turtle, they threaten a choke: which side do you escape toward?",
         "answer": "Escaping toward the choking arm side accomplishes two things simultaneously: it neutralizes the most dangerous submission threat by moving your neck away from the choking arm's reach, and it forces the attacker's underhook arm to bear the load of maintaining control at an awkward angle. Moving away from the choking arm exposes your neck further and allows the attacker to deepen their seatbelt as you rotate into the choke. The directional choice is the difference between escaping into a neutral guard position and escaping into a worse submission predicament.",
         "answer_line": "Escape toward the choking arm",
         "distractors": {
@@ -540,10 +553,11 @@
           "trap": [
             "Turn into the seatbelt to face them"
           ]
-        }
+        },
+        "id": "a9853bad"
       },
       {
-        "question": "They have one hook in and are working for the second. What is your best defensive action?",
+        "question": "Turtle, they have one hook in and want the second: what do you do?",
         "answer": "With one hook already set, your window for easy escape has narrowed significantly. Focus on preventing the second hook by pressing your elbow tight against your hip on the threatened side, trapping the attacker's leg between your elbow and hip. Simultaneously, begin working to clear the established hook by extending your trapped leg and using your same-side hand to push their heel out. If you can clear the first hook before the second is set, immediately explode into a sit-through toward the cleared side. The critical principle is that one hook is recoverable but two hooks plus seatbelt is extremely difficult to escape.",
         "answer_line": "Trap leg, clear hook, sit-through",
         "distractors": {
@@ -554,7 +568,8 @@
           "trap": [
             "Turn to face, expose your back"
           ]
-        }
+        },
+        "id": "036a0274"
       }
     ],
     "training_progressions": [

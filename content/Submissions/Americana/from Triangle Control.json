@@ -249,9 +249,10 @@
         "answer": "The opponent’s posture and the triangle entanglement."
       },
       {
-        "question": "Does entering Americana from Triangle Control complete the submission?",
+        "question": "Americana from Triangle Control: once you enter, what is still left?",
         "answer": "No. The attacker must still finish, and the defender can respond.",
-        "answer_line": "You must still finish it"
+        "answer_line": "You must still finish it",
+        "id": "a4215c3b"
       },
       {
         "question": "What must be released when a partner taps during Americana from Triangle Control?",

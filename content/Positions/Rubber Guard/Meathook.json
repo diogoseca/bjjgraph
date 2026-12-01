@@ -95,7 +95,7 @@
     ],
     "flashcards": [
       {
-        "question": "Caught in Meathook with their shin hook tightening, what is your first priority?",
+        "question": "Meathook, top, their shin hook tightens: what is your first priority?",
         "answer": "Immediate recognition and defensive mode shift is critical. Stop any passing attempts and prioritize arm extraction above all else. Widen your base with your free arm to create leverage, and prepare for an explosive rotational extraction attempt. Every second of delay increases submission danger as your opponent consolidates control and sets up attacks.",
         "answer_line": "Extract trapped arm immediately",
         "distractors": {
@@ -106,10 +106,11 @@
           "trap": [
             "Push forward to pass guard"
           ]
-        }
+        },
+        "id": "7358c822"
       },
       {
-        "question": "What are the essential grips and frames needed to survive and escape Meathook Top?",
+        "question": "Meathook, top: what should your free arm do to escape?",
         "answer": "Your free arm must post wide to create a triangular base structure that generates leverage for extraction. Avoid placing it close to your body. While arm extraction is primary, your free hand should also work to address the opponent's controlling grip on your head or collar when possible. After extracting, both hands establish base for immediate posture recovery.",
         "answer_line": "Post free arm wide for base",
         "distractors": {
@@ -120,10 +121,11 @@
           "trap": [
             "Keep free arm tucked in tight"
           ]
-        }
+        },
+        "id": "b1126dcc"
       },
       {
-        "question": "Why does attempting to pass guard while trapped in Meathook accelerate submissions?",
+        "question": "Meathook, top: what does your forward pressure from passing feed?",
         "answer": "Forward pressure from passing attempts drives your head deeper into gogoplata range and increases the mechanical advantage of the shin hook. Your weight moving forward amplifies the compression on your trapped arm and feeds directly into the opponent's attack chain. The correct response is accepting temporary disadvantage and executing escape sequences rather than forcing the pass.",
         "answer_line": "Forward pressure feeds gogoplata",
         "distractors": {
@@ -134,10 +136,11 @@
           "trap": [
             "Push through to escape faster"
           ]
-        }
+        },
+        "id": "e77b9ac7"
       },
       {
-        "question": "From Meathook, they shift hips toward a gogoplata: what defensive adjustment do you make?",
+        "question": "Meathook, top, they shift hips toward a gogoplata: how do you defend?",
         "answer": "When you recognize the hip shift toward gogoplata, immediately consider a stack defense by driving forward into them to disrupt their shin angle before it reaches your throat. Alternatively, time an explosive arm extraction to their transitional moment when the hook temporarily loosens during hip adjustment. The sprawl option puts you at Turtle but escapes the submission threat.",
         "answer_line": "Stack forward or extract arm",
         "distractors": {
@@ -148,7 +151,8 @@
           "trap": [
             "Let hips settle and wait"
           ]
-        }
+        },
+        "id": "f931840a"
       },
       {
         "question": "How should you manage energy during escape attempts from Meathook Top?",
@@ -165,7 +169,7 @@
         }
       },
       {
-        "question": "After successfully extracting your trapped arm, what must happen immediately?",
+        "question": "Meathook, top, trapped arm freed: what must happen immediately?",
         "answer": "Posture recovery must follow arm extraction without pause. Use the newly freed arm to establish base alongside your other arm, create space, and drive upward through proper spinal alignment to achieve neutral posture. The opponent will immediately attempt to re-establish Rubber Guard control or transition to traditional closed guard attacks—rapid posture recovery prevents this.",
         "answer_line": "Base out and recover posture",
         "distractors": {
@@ -176,7 +180,8 @@
           "trap": [
             "Stay low and control legs"
           ]
-        }
+        },
+        "id": "682c2b26"
       },
       {
         "question": "What common error leads to shoulder injuries when escaping Meathook?",
@@ -193,7 +198,7 @@
         }
       },
       {
-        "question": "Why is conceding closed guard or a sweep often correct when escaping Meathook?",
+        "question": "Meathook, top: why is giving up Closed Guard or a sweep often correct?",
         "answer": "Extracting the arm while maintaining top position is often mechanically impossible against a properly established Meathook. Remaining trapped guarantees submission completion. Accepting Closed Guard after arm extraction or conceding a sweep during escape creates neutral or recoverable positions, whereas staying in Meathook leads to certain submission. Strategic retreat enables survival.",
         "answer_line": "Accept guard to avoid submission",
         "distractors": {
@@ -204,7 +209,8 @@
           "trap": [
             "Refuse to give up position"
           ]
-        }
+        },
+        "id": "d5ea8b89"
       }
     ],
     "decision_tree": [
@@ -452,7 +458,7 @@
     ],
     "flashcards": [
       {
-        "question": "What grip and leg coordination is essential for maintaining Meathook control?",
+        "question": "Meathook: which grip works with the shin hook to keep control?",
         "answer": "The shin hook pressing against the opponent's tricep must work in coordination with the grip on the non-trapped side (overhook or deep collar control). These create opposing forces—the hook pulls the shoulder forward while the grip pulls the head down—compressing posture and preventing escape. Losing either element collapses the control structure.",
         "answer_line": "Shin hook plus head/collar grip",
         "distractors": {
@@ -463,10 +469,11 @@
           "trap": [
             "Grip on the trapped-side wrist"
           ]
-        }
+        },
+        "id": "f003ce6b"
       },
       {
-        "question": "How deep must the shin hook be placed to maintain proper Meathook control?",
+        "question": "Meathook: how deep must the shin hook go to keep control?",
         "answer": "The ankle must cross completely over the opponent's shoulder line, with the shin applying downward lever pressure against the tricep. A shallow hook where the ankle doesn't clear the shoulder allows the opponent to simply pull their arm backward and escape. Deep hook placement creates a mechanical trap that prevents extraction regardless of opponent's strength.",
         "answer_line": "Ankle crosses over shoulder line",
         "distractors": {
@@ -477,10 +484,11 @@
           "trap": [
             "Shallow hook on the forearm"
           ]
-        }
+        },
+        "id": "9a044e7e"
       },
       {
-        "question": "From Meathook, they drive forward with pressure: which submission opens up?",
+        "question": "Meathook, they drive forward with pressure: which submission opens up?",
         "answer": "Forward pressure drives the opponent's head into gogoplata range. As they drive forward to escape, transition to Gogoplata Control by adjusting your shin position to their throat. Their forward momentum actually assists the submission setup—the harder they drive, the deeper they enter the choke. This is why experienced practitioners never pressure forward against Meathook.",
         "answer_line": "Gogoplata Control opens up",
         "distractors": {
@@ -491,7 +499,8 @@
           "trap": [
             "Armbar Control opens up"
           ]
-        }
+        },
+        "id": "71416581"
       },
       {
         "question": "How should you manage the high energy cost of Meathook position?",
@@ -508,7 +517,7 @@
         }
       },
       {
-        "question": "Your opponent attempts to extract their trapped arm by pulling upward—what counter attack opens?",
+        "question": "Meathook, they pull their trapped arm up: what attack opens for you?",
         "answer": "Upward arm extraction attempts open the triangle angle. As they pull up, their head dips and their shoulder rises, creating the perfect alignment for Triangle Setup. Follow their upward movement by adjusting your hip angle and throwing your leg over their neck to establish Triangle Control. Their escape attempt becomes your submission entry.",
         "answer_line": "Triangle Control opens up",
         "distractors": {
@@ -519,10 +528,11 @@
           "trap": [
             "Armbar Control opens up"
           ]
-        }
+        },
+        "id": "2cf693f8"
       },
       {
-        "question": "What happens when you try to hold Meathook without adequate hip flexibility?",
+        "question": "Meathook, no hip flexibility: what happens when you try to hold it?",
         "answer": "Forcing Meathook beyond your natural range causes hip flexor strain and hamstring tears, compromises hook pressure allowing easy escape, and creates pain that distracts from proper technique execution. Test flexibility by bringing your knee to your chest while supine—if it doesn't reach shoulder level comfortably, continue flexibility development before attempting live Meathook.",
         "answer_line": "Injury risk and hook failure",
         "distractors": {
@@ -533,10 +543,11 @@
           "trap": [
             "Force it deeper for better hook"
           ]
-        }
+        },
+        "id": "b5f0b37f"
       },
       {
-        "question": "Your opponent is spinning their trapped arm to escape the hook—what submission chain activates?",
+        "question": "Meathook, they spin their trapped arm out: what chain do you start?",
         "answer": "Arm spinning opens the omoplata pathway. As they rotate, transition to Carni by adjusting your hip angle to follow their rotation, then continue into Omoplata Control. Their spinning motion actually assists your shoulder isolation. The rotation that frees them from the hook simultaneously threads them deeper into the omoplata attack chain.",
         "answer_line": "Carni into Omoplata Control",
         "distractors": {
@@ -547,7 +558,8 @@
           "trap": [
             "Kimura into Armbar Control"
           ]
-        }
+        },
+        "id": "02592273"
       },
       {
         "question": "Why is static hip positioning a critical error in Meathook?",

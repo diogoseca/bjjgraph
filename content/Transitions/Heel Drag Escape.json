@@ -244,7 +244,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the optimal timing window for initiating the heel drag during a mount escape sequence?",
+        "question": "Heel Drag Escape: when do you start the drag, relative to your bump?",
         "answer": "The optimal timing is immediately after a subtle hip bump or bridge that creates 2-3 inches of space between the opponent's foot and the mat. This momentary lift gives your heel access to hook over their ankle or instep. Attempting the drag without this space creation results in your heel sliding off the top of their foot without catching. The bump and hook should be nearly simultaneous actions.",
         "answer_line": "Small bump, then hook together",
         "distractors": {
@@ -255,10 +255,11 @@
           "trap": [
             "Turn belly down to free legs"
           ]
-        }
+        },
+        "id": "28797458"
       },
       {
-        "question": "What conditions must exist before you can attempt the heel drag escape?",
+        "question": "Heel drag from mount: what must be true before you try it?",
         "answer": "The opponent must have at least one foot planted flat on the mat within range of your hooking leg, typically near your hip line. Your legs must have freedom of movement, meaning the opponent cannot have full grapevine hooks locked. You also need enough hip mobility to generate a small bridge or bump to create space, and your arms should be framing on the opponent's hips rather than extended where they can be attacked.",
         "answer_line": "Foot flat in range, no grapevine",
         "distractors": {
@@ -269,10 +270,11 @@
           "trap": [
             "Straighten arms to push mount off"
           ]
-        }
+        },
+        "id": "13a80b45"
       },
       {
-        "question": "What is the most critical mechanical detail that determines whether the heel drag succeeds or fails?",
+        "question": "Heel Drag Escape: what detail of the hook decides if it works?",
         "answer": "The heel must hook over and around the outside of the opponent's foot, catching the ankle or instep with the heel bone before pulling inward. Using the toes or the top of the foot instead of the heel provides insufficient grip and leverage, causing the drag to slip. The hooking motion must engage the entire leg's pulling power from the hip rather than relying on ankle flexion alone, which lacks the force needed against a resisting opponent.",
         "answer_line": "Hook with heel bone, pull from hip",
         "distractors": {
@@ -283,10 +285,11 @@
           "trap": [
             "Reach down to grab their ankle"
           ]
-        }
+        },
+        "id": "af80730b"
       },
       {
-        "question": "What are the most common failure points when executing the heel drag escape?",
+        "question": "Heel Drag Escape: what are the most common ways it fails?",
         "answer": "The three primary failure points are: insufficient space creation before the hook attempt, causing the heel to slide off the opponent's foot without catching; failure to commit to a decisive inward pull once the heel catches, allowing the opponent time to retract their foot; and not immediately closing the legs after completing the drag, which permits the opponent to extract their leg before half guard is established. Each failure point represents a timing error rather than a strength deficiency.",
         "answer_line": "No space, weak pull, slow close",
         "distractors": {
@@ -297,10 +300,11 @@
           "trap": [
             "Give up and stay flat under mount"
           ]
-        }
+        },
+        "id": "5a190d72"
       },
       {
-        "question": "During the heel drag escape from mount, what frames stop them advancing?",
+        "question": "Heel Drag Escape from mount: what frames stop them advancing?",
         "answer": "Both hands should frame on the opponent's hips or lower ribcage using forearm frames rather than extended arms. This prevents advancement to high mount during the escape attempt while avoiding the arm exposure that creates Americana or armbar opportunities. The frames also provide the structural support needed for the directional bridging motion that creates the hooking space. Keep elbows pinned tight to your body throughout the entire sequence.",
         "answer_line": "Forearm frames on hips, elbows in",
         "distractors": {
@@ -311,10 +315,11 @@
           "trap": [
             "Extend arms, exposing them"
           ]
-        }
+        },
+        "id": "d3479dcf"
       },
       {
-        "question": "In which direction should force be applied during the heel drag motion?",
+        "question": "Heel Drag Escape: in what direction do you pull their foot?",
         "answer": "Force should be applied inward across your centerline, pulling the opponent's foot from outside your hip to between your legs. The direction is medial and slightly downward, using the natural curling motion of your entire leg from the hip. Pulling upward or outward dissipates the hooking force and allows the foot to escape the hook. Think of it as sweeping their foot toward your opposite knee in a curved arc rather than pulling it straight inward.",
         "answer_line": "Pull inward, curve to opposite knee",
         "distractors": {
@@ -325,10 +330,11 @@
           "trap": [
             "Roll belly down to yank it free"
           ]
-        }
+        },
+        "id": "3b857a17"
       },
       {
-        "question": "Heel drag countered: they lift the foot and drive the knee to your armpit. How do you adjust?",
+        "question": "Mount heel drag, they lift their foot: what do you switch to?",
         "answer": "When the opponent lifts their foot to avoid the hook, immediately switch to an elbow escape on the same side. The knee driving toward your armpit creates space on the opposite hip that you can exploit with a hip escape and knee insertion. The heel drag attempt becomes a setup for the elbow escape, creating a two-attack chain where defending one opens the other. This chain is the foundation of systematic mount defense.",
         "answer_line": "Switch to elbow escape, same side",
         "distractors": {
@@ -339,10 +345,11 @@
           "trap": [
             "Roll to belly away from pressure"
           ]
-        }
+        },
+        "id": "4561be76"
       },
       {
-        "question": "Heel drag half-works but they start extracting the leg before half guard. What follow-ups exist?",
+        "question": "Mount heel drag half-works, they start pulling the leg out: what now?",
         "answer": "Immediately reattempt the drag with a more decisive pull while simultaneously turning to your side to create the half guard angle. If the leg is almost free, transition to a deep half guard entry by threading underneath their body before they fully extract. Alternatively, use the partial entanglement to insert a butterfly hook that transitions to butterfly half guard, which offers different offensive options than standard half guard recovery.",
         "answer_line": "Re-pull hard, turn to half guard",
         "distractors": {
@@ -353,10 +360,11 @@
           "trap": [
             "Turn to belly to hide the leg"
           ]
-        }
+        },
+        "id": "170ef845"
       },
       {
-        "question": "How does the heel drag integrate with other mount escapes in a systematic escape hierarchy?",
+        "question": "Mount escapes: how do heel drag, upa and elbow escape work together?",
         "answer": "The heel drag forms part of a three-escape system alongside the upa and elbow escape. When the opponent defends the upa by posting wide, their planted foot becomes vulnerable to the heel drag. When they defend the heel drag by lifting their feet, they create the space needed for an elbow escape. When they drive weight forward to prevent the elbow escape, the upa bridge becomes available. Each escape's defense opens the next, creating an unsolvable defensive loop.",
         "answer_line": "Each defense opens next escape",
         "distractors": {
@@ -367,10 +375,11 @@
           "trap": [
             "Stall flat and wait for an opening"
           ]
-        }
+        },
+        "id": "98848e54"
       },
       {
-        "question": "How do near-side and cross-body heel drag escapes differ in setup and application?",
+        "question": "Heel drag: what sets the near-side version apart from cross-body?",
         "answer": "The near-side heel drag uses the same-side heel to hook the opponent's nearest foot, requiring less hip mobility and covering a shorter distance, making it the default high-percentage option. The cross-body variation uses the opposite foot to reach across, requiring greater hip mobility and a larger bridge for space creation. The cross-body version is primarily used when the near-side foot has been retracted or when the opponent has adapted to defend the standard version, offering a different angle of attack.",
         "answer_line": "Near side: shorter reach, default",
         "distractors": {
@@ -381,7 +390,8 @@
           "trap": [
             "Cross reach, turning your back"
           ]
-        }
+        },
+        "id": "521633be"
       }
     ],
     "safety_considerations": "The Heel Drag Escape is one of the lowest-risk mount escapes as it involves no explosive joint manipulation or significant neck-loading movements. However, practitioners should be mindful of knee and ankle stress during the dragging motion, particularly when training with larger partners whose weight may resist the hooking motion and create lateral torque on the knee. Partners maintaining mount should avoid driving weight through grapevines during initial drill work to prevent knee hyperextension on the bottom player. If any sharp knee pain occurs during the hooking motion, stop immediately and assess whether the angle of the drag is placing lateral stress on the knee joint. Training partners should communicate resistance levels clearly during progressive drilling phases.",

@@ -115,7 +115,7 @@
         }
       },
       {
-        "question": "How should you distribute your weight to maintain Guillotine Control Top effectively?",
+        "question": "Guillotine Control, top: how should you distribute your weight?",
         "answer": "Weight should be distributed forward through the hips and chest, keeping heavy pressure on the opponent to prevent them from creating space or closing guard. The head should control direction by pressing into the opponent's shoulder or back, while legs sprawl back to prevent guard closure. Avoid sitting back or pulling straight up, which allows opponent to establish defensive frames.",
         "answer_line": "Drive forward, sprawl legs back",
         "distractors": {
@@ -126,10 +126,11 @@
           "trap": [
             "Post up and lean away"
           ]
-        }
+        },
+        "id": "beedaf0a"
       },
       {
-        "question": "Your opponent begins turning into you to relieve choke pressure—what adjustment do you make?",
+        "question": "Guillotine Control, they turn into you: what adjustment do you make?",
         "answer": "When the opponent turns in, immediately transition to anaconda or darce choke setups by threading your arm deeper and switching the angle of attack. Use shoulder pressure and hip sprawl to prevent them from completing the turn while maintaining head control. The turn actually exposes them to more dangerous head-and-arm choke variations.",
         "answer_line": "Thread arm, switch to anaconda/darce",
         "distractors": {
@@ -140,7 +141,8 @@
           "trap": [
             "Let them complete the turn"
           ]
-        }
+        },
+        "id": "a64a27b7"
       },
       {
         "question": "Guillotine Control: how do you shut down their main escape?",
@@ -158,7 +160,7 @@
         "id": "3033fa2d"
       },
       {
-        "question": "How do you apply pressure without burning excessive energy from Guillotine Control Top?",
+        "question": "Guillotine Control top: how do you pressure without burning energy?",
         "answer": "Use skeletal structure rather than muscular strength by keeping elbows pinned to ribs and using body weight through proper positioning. Let gravity work by maintaining forward hip pressure and sprawling legs back. Make micro-adjustments rather than constantly squeezing—the threat of the choke often does more work than continuous maximum effort application.",
         "answer_line": "Elbows pinned, structure not squeeze",
         "distractors": {
@@ -169,10 +171,11 @@
           "trap": [
             "Crush nonstop with arm power"
           ]
-        }
+        },
+        "id": "6e5c1161"
       },
       {
-        "question": "Your opponent successfully tucks their chin and defends the finish—what is your response?",
+        "question": "Guillotine Control, top, they tuck and defend the finish: what now?",
         "answer": "When chin tuck defense succeeds, immediately pivot to positional advancement. Use their focus on neck defense to pass to mount, advance to north-south, or transition to side control. The opponent cannot defend both the choke and position simultaneously—exploit this dilemma by threatening finish to open positional opportunities.",
         "answer_line": "Abandon choke, advance position",
         "distractors": {
@@ -183,10 +186,11 @@
           "trap": [
             "Release all control and reset"
           ]
-        }
+        },
+        "id": "b0cd17cd"
       },
       {
-        "question": "Your opponent frames against your hip and begins creating space—how do you recover control?",
+        "question": "Guillotine Control, they frame on your hip: how do you recover?",
         "answer": "Immediately collapse their frame by driving your hip weight into their arm and sprawling your legs back to drop your center of gravity. Use shoulder pressure to drive their head back down while your free hand strips the frame. If they create significant space, follow their movement and re-establish heavy pressure before they can fully extend. Do not chase upward—drive forward and down to re-compress.",
         "answer_line": "Collapse frame, drive hips down",
         "distractors": {
@@ -197,10 +201,11 @@
           "trap": [
             "Jump guard to keep the choke"
           ]
-        }
+        },
+        "id": "2b635f6a"
       },
       {
-        "question": "How do you recover control if opponent begins extracting their head from the guillotine?",
+        "question": "Guillotine Control, head slipping out: how do you recover control?",
         "answer": "Immediately re-break their posture by pulling the head down while sprawling your hips forward. If they've created significant space, consider transitioning to front headlock control and re-establishing the guillotine with better depth, or use the remaining head control to advance position to side control or north-south rather than fighting for a compromised choke.",
         "answer_line": "Pull head down, sprawl hips forward",
         "distractors": {
@@ -211,7 +216,8 @@
           "trap": [
             "Flop to guard to keep the choke"
           ]
-        }
+        },
+        "id": "134f600f"
       }
     ],
     "decision_tree": [
@@ -546,7 +552,7 @@
     ],
     "flashcards": [
       {
-        "question": "What are the essential grips for maintaining Guillotine Control Bottom?",
+        "question": "Guillotine, bottom: which grips do you use to hold the choke?",
         "answer": "The primary grips include palm-to-palm, gable grip, and S-grip configurations with the choking arm wrapped around the opponent's neck. The blade of the wrist or forearm should cross the front of the throat targeting the trachea or carotid arteries. The supporting hand reinforces by clasping the choking wrist or forearm to create a closed loop, preventing opponent from peeling the grip.",
         "answer_line": "Clasp hands: palm, gable, or S-grip",
         "distractors": {
@@ -557,10 +563,11 @@
           "trap": [
             "Use a single-hand neck grip"
           ]
-        }
+        },
+        "id": "5c1507c6"
       },
       {
-        "question": "How should you position your hips to maintain control from Guillotine Control Bottom?",
+        "question": "Guillotine, bottom: how do you position your hips to keep control?",
         "answer": "Hips should be positioned underneath or slightly behind the opponent's center of gravity, angled toward the choking side. This creates a fulcrum point that amplifies choking pressure. Avoid flat-on-back positioning which allows opponent to drive forward and flatten you. Hip mobility allows you to follow the opponent's escape attempts and maintain optimal choking angle.",
         "answer_line": "Angle hips under, toward choke side",
         "distractors": {
@@ -571,10 +578,11 @@
           "trap": [
             "Lie flat on your back"
           ]
-        }
+        },
+        "id": "a685056d"
       },
       {
-        "question": "Your opponent begins driving their weight forward to flatten you—what adjustment do you make?",
+        "question": "Guillotine, bottom, they drive forward to flatten you: what do you do?",
         "answer": "Use the forward pressure against them by executing a hip bump sweep, leveraging their committed weight to roll them over your hip to mount while maintaining the guillotine grip. Alternatively, angle your hips away from the pressure and use butterfly hooks to elevate and redirect their weight. Never fight their pressure head-on—redirect it.",
         "answer_line": "Hip bump sweep, redirect pressure",
         "distractors": {
@@ -585,7 +593,8 @@
           "trap": [
             "Brace and push back head-on"
           ]
-        }
+        },
+        "id": "1f684373"
       },
       {
         "question": "Guillotine Control: how do you shut down their main escape?",
@@ -603,7 +612,7 @@
         "id": "3033fa2d"
       },
       {
-        "question": "How do you apply finishing pressure without exhausting yourself from bottom position?",
+        "question": "Guillotine, bottom: how do you add finishing pressure without tiring?",
         "answer": "Use leg control (closed guard or high guard) to do the work of compressing the opponent's posture rather than relying solely on arm strength. The choking pressure comes from the angle and connection—keep elbows tight to your body and let the forearm blade do the work against the neck structures. Adjust angle rather than squeezing harder when the choke stalls.",
         "answer_line": "Guard compresses, adjust the angle",
         "distractors": {
@@ -614,10 +623,11 @@
           "trap": [
             "Release legs to save energy"
           ]
-        }
+        },
+        "id": "7377ad53"
       },
       {
-        "question": "Your opponent successfully tucks their chin against the choke—what is your response?",
+        "question": "Guillotine, they tuck their chin: what is your response?",
         "answer": "Transition to alternative attacks that exploit their chin tuck. The high elbow guillotine attacks behind the chin by driving your elbow toward the ceiling. If they trap their arm inside, switch to arm-in guillotine mechanics. Their chin tuck also opens triangle and omoplata opportunities as they become preoccupied with neck defense.",
         "answer_line": "High elbow, or switch to triangle",
         "distractors": {
@@ -628,10 +638,11 @@
           "trap": [
             "Squeeze the tucked jaw harder"
           ]
-        }
+        },
+        "id": "4dc0dfff"
       },
       {
-        "question": "What leg position provides the best finishing platform for Guillotine Control Bottom?",
+        "question": "Guillotine Control, bottom: what leg position gives the best finish?",
         "answer": "High closed guard with legs positioned high on opponent's back provides the best finishing platform—it breaks posture, prevents escape, and creates a stable base for choking pressure. Alternatively, one-leg-up guard (same side as choking arm elevated, opposite leg controlling hip) creates excellent finishing angle while maintaining control.",
         "answer_line": "High closed guard, legs on back",
         "distractors": {
@@ -642,10 +653,11 @@
           "trap": [
             "Flatten legs out on the mat"
           ]
-        }
+        },
+        "id": "73b3bd4d"
       },
       {
-        "question": "How do you recover control if opponent begins passing your guard while defending the guillotine?",
+        "question": "Guillotine, bottom, they start passing: how do you recover control?",
         "answer": "If they begin passing, you must decide quickly: either fully commit to the guillotine finish before they complete the pass (risky but sometimes necessary), or release the choke and address the pass with standard guard retention. If releasing, maintain wrist control to prevent them from immediately posturing up and use the released arm to re-frame and recover guard before they consolidate.",
         "answer_line": "Finish fast, or release and retain",
         "distractors": {
@@ -656,7 +668,8 @@
           "trap": [
             "Hold the choke as they pass"
           ]
-        }
+        },
+        "id": "90ae7ba0"
       }
     ],
     "decision_tree": [

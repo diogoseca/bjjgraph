@@ -186,7 +186,7 @@
     ],
     "flashcards": [
       {
-        "question": "Buggy Choke to Triangle Control: what does identify the holder require?",
+        "question": "Buggy Choke to Triangle Control: which player holds the start?",
         "answer": "Begin as the bottom player holding the same-side arm-and-leg Buggy loop beneath side control.",
         "answer_line": "Bottom owns the Buggy enclosure",
         "distractors": {
@@ -197,10 +197,11 @@
           "trap": [
             "A settled guard counted as triangle"
           ]
-        }
+        },
+        "id": "616668a5"
       },
       {
-        "question": "Buggy Choke to Triangle Control: what does remove finishing pressure require?",
+        "question": "Buggy Choke to Triangle Control: what happens to neck pressure first?",
         "answer": "Unload the choke before changing the leg and arm connections.",
         "answer_line": "Neck pressure released for exchange",
         "distractors": {
@@ -211,10 +212,11 @@
           "trap": [
             "A role reversal without a turnover"
           ]
-        }
+        },
+        "id": "9f66e03c"
       },
       {
-        "question": "Buggy Choke to Triangle Control: what does recover the legs in front require?",
+        "question": "Buggy Choke to Triangle Control: what do you recover in front?",
         "answer": "Recover the legs in front through the available space while keeping the knee movement comfortable.",
         "answer_line": "Legs return during the exchange",
         "distractors": {
@@ -225,10 +227,11 @@
           "trap": [
             "A mounted triangle from a sweep"
           ]
-        }
+        },
+        "id": "73d39ca0"
       },
       {
-        "question": "Buggy Choke to Triangle Control: what does exchange the enclosure require?",
+        "question": "Buggy Choke to Triangle Control: what enters your legs in the swap?",
         "answer": "Exchange the Buggy loop for a leg triangle containing the opponent's neck and one arm.",
         "answer_line": "Neck and one arm enter the legs",
         "distractors": {
@@ -239,10 +242,11 @@
           "trap": [
             "A finish as soon as legs recover"
           ]
-        }
+        },
+        "id": "e9e8b27e"
       },
       {
-        "question": "Buggy Choke to Triangle Control: what does confirm bottom triangle control require?",
+        "question": "Buggy Choke to Triangle Control, bottom: what confirms the transition?",
         "answer": "Count the transition only once Triangle Control/Bottom is secured; the actor remains the bottom holder.",
         "answer_line": "Triangle Control/Bottom is secured",
         "distractors": {
@@ -253,10 +257,11 @@
           "trap": [
             "A settled guard counted as triangle"
           ]
-        }
+        },
+        "id": "561ca588"
       },
       {
-        "question": "Buggy Choke to Triangle Control: what does recognize an interrupted route require?",
+        "question": "Buggy Choke to Triangle Control: what can interrupt the entry?",
         "answer": "If ordinary guard settles before the triangle exists, use a separate valid guard entry. Losing the loop can also leave Side Control/Bottom.",
         "answer_line": "Open guard can interrupt the entry",
         "distractors": {
@@ -267,7 +272,8 @@
           "trap": [
             "A role reversal without a turnover"
           ]
-        }
+        },
+        "id": "6b75f774"
       }
     ],
     "safety_considerations": "Practice cooperatively with controlled movement. Stop at any tap, verbal signal, or distress; release all joint or neck pressure before changing direction. Do not force a trapped knee, shoulder, or neck to preserve the route."
@@ -347,17 +353,19 @@
     ],
     "flashcards": [
       {
-        "question": "Against Buggy Choke to Triangle Control, what connection do you address first?",
-        "answer": "Maintain head and shoulder alignment while the loop opens."
+        "question": "Buggy Choke to Triangle Control, defending: what do you address first?",
+        "answer": "Maintain head and shoulder alignment while the loop opens.",
+        "id": "138b1f3f"
       },
       {
         "question": "Against Buggy Choke to Triangle Control, when must you stop moving?",
         "answer": "Stop at a tap, verbal signal, distress, or a loaded joint or neck. Release before changing direction."
       },
       {
-        "question": "Against Buggy Choke to Triangle Control, does interrupting one grip guarantee a new position?",
+        "question": "Buggy Choke to Triangle Control: one grip broken, what do you check?",
         "answer": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed.",
-        "answer_line": "The remaining body and leg controls"
+        "answer_line": "The remaining body and leg controls",
+        "id": "bc3b721d"
       }
     ],
     "training_progressions": [

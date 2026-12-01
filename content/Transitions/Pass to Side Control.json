@@ -235,7 +235,7 @@
         }
       },
       {
-        "question": "What must you accomplish before attempting to extract your legs from 50-50?",
+        "question": "Passing 50-50: what must you do before extracting your legs?",
         "answer": "You must break opponent's grip control on your ankle or foot using two-on-one grip fighting. Attempting extraction while they control your leg allows immediate re-capture. After breaking grips, immediately drive chest pressure forward to prevent re-gripping.",
         "answer_line": "Break ankle grip first",
         "distractors": {
@@ -246,10 +246,11 @@
           "trap": [
             "Yank leg free by force"
           ]
-        }
+        },
+        "id": "9fd4a812"
       },
       {
-        "question": "Passing 50-50, they hip escape as you extract your inside leg. What adjustment stops guard recovery?",
+        "question": "50-50 Top, they hip escape as you extract: what stops the recovery?",
         "answer": "Drive forward pressure more aggressively with your chest and immediately plant your freed knee on their hip or in their hip crease. This blocks their knee insertion path. If their hip escape is faster than your knee plant, accelerate the entire sequence rather than slowing down - speed beats their recovery timing.",
         "answer_line": "Plant knee on hip fast",
         "distractors": {
@@ -260,10 +261,11 @@
           "trap": [
             "Release chest pressure to adjust"
           ]
-        }
+        },
+        "id": "7945b86f"
       },
       {
-        "question": "Passing 50-50, why extract the inside leg first rather than pulling both legs out at once?",
+        "question": "Passing 50-50: what do you keep by extracting one leg at a time?",
         "answer": "Extracting both legs simultaneously removes all control points from opponent's hip line, creating space for them to bump, roll, or recover guard. Sequential extraction maintains constant pressure - inside leg extracts and knee immediately plants on hip, then outside leg clears while that knee blocks. Always maintain at least one control point.",
         "answer_line": "Keep one control point always",
         "distractors": {
@@ -274,10 +276,11 @@
           "trap": [
             "Extract both legs together"
           ]
-        }
+        },
+        "id": "9584f292"
       },
       {
-        "question": "What signals indicate that passing to side control is a better option than continuing leg attacks?",
+        "question": "50-50 top: what signs say pass to side control, not leg attacks?",
         "answer": "Key signals include: opponent consistently hiding heel successfully making heel hook low percentage, opponent matching your inside position control creating stalemate, time running low in competition and needing points, opponent's leg lock defense superior to yours, or opponent becoming predictable in heel defense creating passing windows. Recognize when leg lock hunting yields diminishing returns.",
         "answer_line": "Heel hidden, attack low-percentage",
         "distractors": {
@@ -288,10 +291,11 @@
           "trap": [
             "Force finish despite stalemate"
           ]
-        }
+        },
+        "id": "0afb23c3"
       },
       {
-        "question": "Your opponent inverts and granby rolls as you begin extracting legs - how do you capitalize?",
+        "question": "50-50 Top, they invert and granby roll: what do you do?",
         "answer": "Their inversion exposes their back. Instead of completing the side control pass, follow their rotation with your pressure and circle toward their back as they roll. Their defensive movement becomes your entry to back control, which is superior to side control. Stay heavy on their upper body throughout their rotation.",
         "answer_line": "Follow rotation, take the back",
         "distractors": {
@@ -302,10 +306,11 @@
           "trap": [
             "Release upper body pressure"
           ]
-        }
+        },
+        "id": "1573183a"
       },
       {
-        "question": "What is the correct direction of force when establishing crossface after legs clear?",
+        "question": "Crossface after legs clear: which way do you drive your force?",
         "answer": "Drive shoulder pressure diagonally across opponent's face toward the mat on the far side. The force direction should prevent them from turning their head toward you. Your shoulder blade or deltoid creates pressure on their jaw/cheek. Simultaneously slide your arm under their head to lock the crossface position.",
         "answer_line": "Crossface drives head into mat",
         "distractors": {
@@ -316,10 +321,11 @@
           "trap": [
             "Let them face toward you"
           ]
-        }
+        },
+        "id": "70c37d36"
       },
       {
-        "question": "When should you abort the pass attempt and return to 50-50 leg attacks?",
+        "question": "Passing 50-50: when do you abort the pass and go back to leg attacks?",
         "answer": "Abort if: opponent successfully re-hooks your leg before it clears (restart grip fighting), opponent sits up and threatens your partially extracted leg, or you lose chest pressure and they create significant space. Forcing a failed pass often results in worse position than controlled return to 50-50. Recognize when pass timing is wrong early.",
         "answer_line": "Leg re-hooked, pressure lost",
         "distractors": {
@@ -330,10 +336,11 @@
           "trap": [
             "Force pass, ignore re-hook"
           ]
-        }
+        },
+        "id": "eecac56d"
       },
       {
-        "question": "What specific grip must you break first during the initial grip fighting phase?",
+        "question": "Passing 50-50 grip fight: which grip do you break first?",
         "answer": "Target the opponent's controlling grip on your ankle or foot first, as this is the primary mechanism they use to prevent leg extraction. Use two-on-one grip fighting where both your hands attack their single controlling hand. Peel their fingers from your ankle rather than pulling your leg away, as peeling requires less force and is more reliable against strong grips.",
         "answer_line": "Peel fingers off ankle grip",
         "distractors": {
@@ -344,10 +351,11 @@
           "trap": [
             "Yank leg against their grip"
           ]
-        }
+        },
+        "id": "d2bf2106"
       },
       {
-        "question": "Passing 50-50, they keep your ankle despite two-on-one grip fighting. How do you break the stall?",
+        "question": "50-50 Top, grip fighting fails to free your ankle: what now?",
         "answer": "Redirect to a submission threat rather than continuing to fight the grip directly. Threaten a kneebar or ankle lock on their exposed leg, which forces them to release your ankle to defend their own leg. This creates the window you need for extraction. The principle is that offensive threats break defensive grips more efficiently than pure grip fighting.",
         "answer_line": "Threaten kneebar to force release",
         "distractors": {
@@ -358,7 +366,8 @@
           "trap": [
             "Pull leg free, expose heel"
           ]
-        }
+        },
+        "id": "c6d2d6f8"
       }
     ],
     "safety_considerations": "Pass to Side Control from 50-50 is generally low-risk for both practitioners when executed properly. The primary injury concern is knee torque if your extracting leg gets caught at an awkward angle while you drive forward pressure. If you feel your knee binding during extraction, release pressure and restart rather than forcing through resistance. When drilling, partners should allow clean extraction initially before adding resistance to prevent knee tweaks. Avoid this pass if you have existing knee injuries as the rotational extraction motion can aggravate medial collateral ligament issues. Communication during training prevents accidental injury when partner's grip on your ankle remains tight during extraction.",
@@ -453,7 +462,7 @@
     ],
     "flashcards": [
       {
-        "question": "Defending the pass from bottom 50-50, which single grip matters most to maintain?",
+        "question": "Bottom 50-50, defending the pass: which single grip matters most?",
         "answer": "Two-handed control on opponent's ankle or foot is the most critical grip. This grip directly prevents leg extraction, which is the fundamental mechanism of the pass. Without ankle control, you cannot re-hook their leg or prevent extraction. Maintaining this grip forces opponent to spend time and energy grip fighting before they can begin any extraction sequence.",
         "answer_line": "Two-hand grip on their ankle",
         "distractors": {
@@ -464,10 +473,11 @@
           "trap": [
             "Release ankle, grab collar"
           ]
-        }
+        },
+        "id": "fd727a68"
       },
       {
-        "question": "Bottom 50-50: they broke your ankle grip and are extracting a leg. What is your top priority?",
+        "question": "Bottom 50-50, ankle grip broken, leg extracting: what comes first?",
         "answer": "Immediately re-hook their extracting leg with your own legs before it fully clears, while simultaneously framing against their shoulder with your near arm to prevent chest pressure from pinning you flat. If the re-hook fails, hip escape laterally and insert your knee to block their forward drive. The critical principle is acting during extraction, not after both legs clear.",
         "answer_line": "Re-hook leg, frame shoulder",
         "distractors": {
@@ -478,10 +488,11 @@
           "trap": [
             "Let leg clear, reset guard"
           ]
-        }
+        },
+        "id": "07dffc3e"
       },
       {
-        "question": "When does the counter heel hook opportunity present itself during opponent's pass attempt?",
+        "question": "Counter heel hook: when does the chance appear as they pass?",
         "answer": "The counter heel hook window opens when opponent commits their upper body forward for chest pressure during leg extraction. Their forward weight shift and focus on passing means they are not actively defending their own heel. Sit up explosively during this moment and attack their exposed heel with both hands. This threat forces them to abort the pass or risk the submission finish.",
         "answer_line": "Sit up when they drive forward",
         "distractors": {
@@ -492,10 +503,11 @@
           "trap": [
             "Attack heel while flat on back"
           ]
-        }
+        },
+        "id": "e5d674d8"
       },
       {
-        "question": "Your opponent is driving heavy crossface after clearing both legs - what defensive options remain?",
+        "question": "Pass to Side Control, defending, heavy crossface: what options remain?",
         "answer": "At this stage your options are limited but not zero. Frame against their crossface arm with both hands to create space, then hip escape hard away from them to insert your knee for half guard recovery. Alternatively, use the ghost escape by turning away and coming to turtle position. The key is accepting that full guard recovery is unlikely and focusing on preventing complete side control consolidation.",
         "answer_line": "Frame, hip escape, or ghost turtle",
         "distractors": {
@@ -506,10 +518,11 @@
           "trap": [
             "Turn face-up, look for guard"
           ]
-        }
+        },
+        "id": "593708de"
       },
       {
-        "question": "Defending the 50-50 pass, why defend during the grip fight rather than during leg extraction?",
+        "question": "Bottom 50-50 defense: what do you still have during the grip fight?",
         "answer": "During grip fighting, opponent has not yet established chest pressure or begun extracting legs, meaning you have maximum mobility and grip access. Once extraction begins, their chest weight pins you and their leg is already partially free, reducing your defensive options dramatically. Early defense when you have full range of motion and grip access has roughly double the success rate of late-stage defense.",
         "answer_line": "Full mobility before chest pins",
         "distractors": {
@@ -520,7 +533,8 @@
           "trap": [
             "Wait until legs fully clear"
           ]
-        }
+        },
+        "id": "d4f00834"
       }
     ],
     "training_progressions": [

@@ -576,7 +576,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the most dangerous error when caught in a half guard kneebar, and why is it so risky?",
+        "question": "Half Guard kneebar: what is the most dangerous error?",
         "answer": "The most dangerous mistake is pulling your trapped leg straight backward away from the attacker. This is catastrophically counterproductive because it extends your knee further into the hyperextension plane, loads more force onto the fulcrum point (the attacker's torso), and removes the bend in your knee that provides structural protection. Instead, you must drive your hips toward the attacker to collapse the space needed for the lever system while simultaneously bending your knee and rotating it inward to deny the extension angle.",
         "safety_critical": true,
         "answer_line": "Pulling the trapped leg back",
@@ -588,10 +588,11 @@
           "trap": [
             "Kicking straight to rip free"
           ]
-        }
+        },
+        "id": "22f47af6"
       },
       {
-        "question": "At what stage is kneebar defense most effective, and what actions should you take then?",
+        "question": "Half Guard kneebar: when do you defend, and with what?",
         "answer": "Defense is most effective during the early transition phase when the attacker begins rotating their hips to perpendicular alignment but has not yet established full leg isolation or hip control. At this stage, immediately drive heavy crossface pressure forward to flatten them back to the mat, use your free hand to control their top leg (preventing it from swinging over your back), and re-establish your base by widening your free leg. The goal is to deny perpendicular alignment entirely, which eliminates the kneebar threat at its source.",
         "safety_critical": false,
         "answer_line": "Early: crossface, block leg swing",
@@ -603,10 +604,11 @@
           "trap": [
             "Post hands and try to stand up"
           ]
-        }
+        },
+        "id": "cf880457"
       },
       {
-        "question": "The kneebar is locked with figure-four and hip control: what emergency defense comes before tapping?",
+        "question": "Kneebar locked in: what emergency defense comes before the tap?",
         "answer": "The emergency sequence is: (1) Immediately bend your trapped knee as much as possible by engaging your hamstring—a bent knee cannot be hyperextended; (2) Rotate your knee inward toward the attacker to misalign the hyperextension angle; (3) Use your hands to fight their hip grip, specifically prying their fingers off your hip or belt; (4) Drive your hips forward toward them to collapse the fulcrum distance; (5) If these actions create any slack in their leg isolation, immediately work to extract your leg. If at any point you feel sharp pain or cannot bend your knee, TAP IMMEDIATELY—the kneebar can cause ligament damage before pain fully registers.",
         "safety_critical": true,
         "answer_line": "Bend knee, rotate in, fight grip",
@@ -618,7 +620,8 @@
           "trap": [
             "Push through pain to escape"
           ]
-        }
+        },
+        "id": "200bdb67"
       }
     ],
     "training_progressions": [

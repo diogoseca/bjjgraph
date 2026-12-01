@@ -573,7 +573,7 @@
         "id": "f9ddfde8"
       },
       {
-        "question": "Combat Base: what three contact points form your base?",
+        "question": "Combat Base: which three body contacts give you a stable base?",
         "answer": "The three contact points are the posted knee with shin on the mat, the planted foot flat on the mat, and the hips positioned above the opponent's hip line. These three points form a geometric triangle that provides multi-directional stability, allowing the practitioner to resist forces from any angle while maintaining structural integrity for offensive passing pressure.",
         "answer_line": "Knee, foot, hips over hip line",
         "distractors": {
@@ -952,7 +952,7 @@
     },
     "flashcards": [
       {
-        "question": "The passer settles into combat base inside your guard — what is your first priority?",
+        "question": "Combat Base, they settle inside your guard: what do you do first?",
         "answer": "Contest grips immediately. Before the passer can secure the collar, sleeve, and pant grips needed to load your weight and choose a passing lane, break and redirect their hands while keeping at least one frame live on their shoulder or hip. Grip fighting at this earliest stage is far cheaper than escaping a settled crossface, and it denies the passer the control that makes every pass possible.",
         "answer_line": "Contest grips immediately",
         "distractors": {
@@ -963,10 +963,11 @@
           "trap": [
             "Let grips set, then explode"
           ]
-        }
+        },
+        "id": "4e83486b"
       },
       {
-        "question": "Why is the posted-knee-to-planted-foot diagonal the line to attack when sweeping combat base?",
+        "question": "Combat Base sweep: which line do you attack to topple them easily?",
         "answer": "Combat base is built for forward and backward stability through its triangulated base, but it has minimal resistance to lateral force running diagonally from the posted knee toward the planted foot. Neither support can effectively resist force along that line. By elevating a hook under the posted knee while dragging the passer's upper body toward the planted-foot side, you topple them along their weakest structural axis with minimal strength.",
         "answer_line": "Attack knee-to-foot diagonal",
         "distractors": {
@@ -977,10 +978,11 @@
           "trap": [
             "Push directly into their chest"
           ]
-        }
+        },
+        "id": "67c2adec"
       },
       {
-        "question": "The passer crossfaces hard and tries to flatten your shoulders — what is your recovery sequence?",
+        "question": "Combat Base, crossface flattens your shoulders: how do you recover?",
         "answer": "Do not fight the crossface with raw strength. Turn your face toward the crossface to relieve jaw pressure, shoot your near arm under their chin to build a new frame, and hip escape away from the direction their weight is committed. The space this creates lets you insert a knee shield across their hip, then reattach your far leg to close guard or settle into knee shield half guard before they can re-pressure.",
         "answer_line": "Turn into it, frame, hip escape",
         "distractors": {
@@ -991,10 +993,11 @@
           "trap": [
             "Turn away and turtle up"
           ]
-        }
+        },
+        "id": "e6feafec"
       },
       {
-        "question": "What tells you the passer's weight is loaded enough on your hook to finish an elevation sweep?",
+        "question": "Hook elevation sweep: what do you feel when their weight is loaded?",
         "answer": "You feel significant downward pressure on your instep, as if the hook is bearing a real share of their body weight. If the foot feels light, their weight is still centered or back and the lift will fail. Keep pulling their upper body forward and laterally with your collar and sleeve grips until you feel that load transfer, and only then extend your hip and knee to elevate and topple them.",
         "answer_line": "Heavy downward pressure on instep",
         "distractors": {
@@ -1005,10 +1008,11 @@
           "trap": [
             "Elevate the moment hook lands"
           ]
-        }
+        },
+        "id": "30f1618c"
       },
       {
-        "question": "The passer commits to a knee slice across your thigh — how do you respond?",
+        "question": "Combat Base, they knee slice across your thigh: how do you respond?",
         "answer": "Abandon any attempt at full closed guard and turn into the cut. Insert your bottom knee as a shield across their hip to stop the slicing knee, and fight hard for the near-side underhook to prevent the crossface and stop being flattened. From knee shield half guard you have a stable defensive base with sweep and recovery threats, which is a far better outcome than conceding the pass to side control.",
         "answer_line": "Knee shield, fight underhook",
         "distractors": {
@@ -1019,10 +1023,11 @@
           "trap": [
             "Turn away to escape the slice"
           ]
-        }
+        },
+        "id": "a8efe4f1"
       },
       {
-        "question": "Why is turning away to turtle the worst reaction when your guard is being passed from combat base?",
+        "question": "Combat Base, guard passed: why is turning away to turtle the worst?",
         "answer": "Turning away presents your back and gives the passer a direct path to back control with the seatbelt and hooks, which is positionally worse than side control. Always turn toward the passer instead, keeping your hips and shoulders oriented to the threat so you can re-frame, re-shrimp, and re-engage your guard. If you ever do turtle, you must recover guard immediately rather than stalling and surrendering the back.",
         "answer_line": "Gives up back control",
         "distractors": {
@@ -1033,10 +1038,11 @@
           "trap": [
             "Turn away and turtle up"
           ]
-        }
+        },
+        "id": "6a1c2059"
       },
       {
-        "question": "How does threatening a sweep make the rest of your bottom game more effective against combat base?",
+        "question": "Combat Base, bottom: how does a sweep threat help your other attacks?",
         "answer": "The passer must commit weight forward to pass, and that same commitment fuels your sweeps, so a credible sweep threat forces them to post and defend rather than advance. That defensive reaction interrupts their passing rhythm and opens windows to recover guard, enter a leg entanglement, or take the back when they overreact. The bottom of combat base is a launching point, not survival - you weaponize their need to advance.",
         "answer_line": "Forces them to defend, not pass",
         "distractors": {
@@ -1047,10 +1053,11 @@
           "trap": [
             "Ignore sweeps, focus on subs"
           ]
-        }
+        },
+        "id": "5dc03905"
       },
       {
-        "question": "When should you switch from a hook elevation sweep to an ankle pick against combat base?",
+        "question": "Combat Base: when do you switch from hook elevation to ankle pick?",
         "answer": "Use the hook elevation when the passer's weight is forward or centered, loading the posted knee your hook targets. Switch to the ankle pick when they sit back with weight settled on the planted foot, since that foot becomes the primary load-bearing point you can remove. The two attacks complement each other - the passer cannot defend both at once, so whichever way they distribute weight to stop one opens the other.",
         "answer_line": "Switch when weight sits back",
         "distractors": {
@@ -1061,7 +1068,8 @@
           "trap": [
             "Never switch, commit to one"
           ]
-        }
+        },
+        "id": "9a3531b3"
       }
     ],
     "clips": [
@@ -1091,7 +1099,7 @@
       "id": "60a6c37f"
     },
     {
-      "question": "Which three contact points form the triangulated base of Combat Base?",
+      "question": "Combat Base top: which three points make up the triangle of your base?",
       "answer": "The three points are the posted knee and shin on the mat, the planted foot flat on the mat, and the top player's hips positioned above the bottom player's hip line. Together these form a geometric triangle that resists forces from multiple directions and keeps the center of gravity low. Because the base is a triangle rather than a square, it is strongest against forward and backward loading and comparatively weak along one diagonal axis. This structure is what both players read: the top player to maintain it, the bottom player to attack it.",
       "answer_line": "Knee, foot, hips over hip line",
       "distractors": {
@@ -1102,7 +1110,8 @@
         "trap": [
           "Full weight on their chest"
         ]
-      }
+      },
+      "id": "87f55094"
     },
     {
       "question": "Why does Combat Base have a diagonal line of weakness, and where does that line run?",

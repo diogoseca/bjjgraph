@@ -554,7 +554,7 @@
         }
       },
       {
-        "question": "Why should you bridge toward the Kimura side rather than away from it when escaping?",
+        "question": "Kimura from Lasso Guard, defending: which way do you bridge?",
         "answer": "Bridging toward the Kimura side compresses the rotational arc available to the attacker, reducing the mechanical advantage they need to finish. Bridging away from the Kimura side actually increases the distance the arm can travel, making the submission tighter and giving the attacker more room to generate finishing pressure. The toward-side bridge also creates better hip escape angles for extracting the captured arm.",
         "safety_critical": false,
         "answer_line": "Toward the Kimura side",
@@ -566,7 +566,8 @@
           "trap": [
             "Turn away, give up your back"
           ]
-        }
+        },
+        "id": "ea6486df"
       },
       {
         "question": "In lasso guard, what do you do the instant you feel a figure-four thread under your arm?",

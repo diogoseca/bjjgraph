@@ -259,7 +259,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the optimal timing window for initiating the knee shield elevation to Z-Guard?",
+        "question": "Knee Shield to Z-Guard: when do you elevate the knee?",
         "answer": "The optimal window occurs when the opponent is transitioning between passing strategies, adjusting grips, or shifting their weight distribution. Specifically, look for the moment when they release one grip to establish another, when they shift from pressure passing to standing, or when they reposition their base. These transitions create brief periods of reduced pressure where the knee can travel upward without meeting full resistance.",
         "answer_line": "Grip release or weight shift",
         "distractors": {
@@ -270,10 +270,11 @@
           "trap": [
             "While they drive forward hard"
           ]
-        }
+        },
+        "id": "f03a78bb"
       },
       {
-        "question": "What conditions must exist in knee shield half guard before attempting the Z-guard transition?",
+        "question": "Knee Shield Half Guard: what must be true before you go to Z-Guard?",
         "answer": "Your hips must retain mobility and not be flattened to the mat. You need at least one controlling grip (underhook preferred) on the opponent's upper body. The opponent's crossface must be neutralized or absent so your head and shoulders can move. Your bottom leg hook must be secure on the opponent's trapped leg. Your current knee shield must have enough structural integrity to survive the momentary instability during elevation.",
         "answer_line": "Underhook, free hips, no crossface",
         "distractors": {
@@ -284,10 +285,11 @@
           "trap": [
             "Release leg hook to move faster"
           ]
-        }
+        },
+        "id": "4002612d"
       },
       {
-        "question": "Z-guard elevation: what mechanical detail separates a successful attempt from a failed one?",
+        "question": "Knee Shield to Z-Guard: what detail makes the elevation work?",
         "answer": "The coordination between hip elevation and knee travel is the critical mechanical detail. The hip bridge or hip escape must create vertical space before the knee begins its upward journey. If you try to drive the knee upward without first lifting the opponent's weight off the shield through hip movement, the knee meets direct resistance and the transition stalls or gets stuffed. The hip moves first, the knee follows into the created space.",
         "answer_line": "Hips lift first, knee follows",
         "distractors": {
@@ -298,10 +300,11 @@
           "trap": [
             "Force the knee through resistance"
           ]
-        }
+        },
+        "id": "8c5ca67b"
       },
       {
-        "question": "Why is the underhook so important during the Z-Guard transition specifically?",
+        "question": "Knee Shield to Z-Guard: what does your underhook do in the gap?",
         "answer": "The underhook provides structural support that prevents the opponent from collapsing the knee shield during the vulnerable transition phase. When the knee is traveling from mid-torso to shoulder height, there is a brief moment where the frame is neither in its old stable position nor its new one. The underhook creates an upper body connection that maintains distance during this gap, essentially serving as a backup frame while the primary frame is being repositioned.",
         "answer_line": "Backup frame during the gap",
         "distractors": {
@@ -312,10 +315,11 @@
           "trap": [
             "Let go of frame, all in on hook"
           ]
-        }
+        },
+        "id": "2b310573"
       },
       {
-        "question": "Your opponent grabs your knee shield leg at the ankle as you begin elevating. How do you adjust?",
+        "question": "Knee Shield to Z-Guard, they grab your ankle as you elevate: what now?",
         "answer": "Use your far hand to strip their grip on your ankle by peeling their fingers or slapping their hand away. Maintain your underhook with your near arm throughout the grip fight. Once the grip is broken, immediately continue the elevation before they can re-grip. If the grip is too strong to strip, use the grip fighting exchange as a distraction to deepen your underhook, then attempt the elevation with the enhanced upper body control that makes their leg grip less effective.",
         "answer_line": "Strip grip, keep underhook, elevate",
         "distractors": {
@@ -326,10 +330,11 @@
           "trap": [
             "Abandon underhook to fight grip"
           ]
-        }
+        },
+        "id": "efbe87d1"
       },
       {
-        "question": "What direction of force should the knee shield apply once it reaches the shoulder position?",
+        "question": "Knee Shield to Z-Guard: at what angle does the knee hit the shoulder?",
         "answer": "The knee should drive outward and slightly upward into the opponent's shoulder at approximately a 45-degree angle relative to the mat. This direction creates maximum distance by pushing the opponent's upper body away while simultaneously loading the frame like a spring. Pure horizontal pressure is less effective because it does not address the opponent's ability to drive downward. The upward component prevents them from settling their weight onto the frame.",
         "answer_line": "45-degree angle into shoulder",
         "distractors": {
@@ -340,10 +345,11 @@
           "trap": [
             "Pull knee down and in tight"
           ]
-        }
+        },
+        "id": "400bc182"
       },
       {
-        "question": "The opponent drives heavy crossface pressure the moment you begin elevating. What is your response?",
+        "question": "Knee Shield to Z-Guard, heavy crossface as you elevate: what now?",
         "answer": "Abort the Z-Guard transition immediately and address the crossface threat first. Frame on their bicep with your far hand to create space, then establish a collar tie or swim for an underhook to neutralize the crossface. If the crossface is already deep and your position is deteriorating, abandon the elevation entirely and transition to deep half guard using the opponent's forward pressure to facilitate the dive. Never continue an elevation attempt against established crossface control.",
         "answer_line": "Abort, frame bicep, fight crossface",
         "distractors": {
@@ -354,7 +360,8 @@
           "trap": [
             "Continue the Z-Guard transition"
           ]
-        }
+        },
+        "id": "35031398"
       },
       {
         "question": "How do chain attacks factor into the Z-Guard transition strategy?",
@@ -456,7 +463,7 @@
     ],
     "flashcards": [
       {
-        "question": "Passing knee shield: earliest cues the bottom player is about to switch to Z-guard?",
+        "question": "Knee Shield passing: what are the earliest cues of a Z-Guard switch?",
         "answer": "The earliest cues are hip movement and grip adjustment. A short bridge or lateral hip escape creates the space needed for knee elevation, and this always precedes the knee movement itself. Additionally, the bottom player will often release a controlling grip momentarily to establish a deeper underhook or collar tie, which signals preparation for the transition. Recognizing these pre-movement indicators allows you to respond before the knee begins traveling.",
         "answer_line": "Hip escape and grip release",
         "distractors": {
@@ -467,10 +474,11 @@
           "trap": [
             "Wait until knee reaches shoulder"
           ]
-        }
+        },
+        "id": "778ae658"
       },
       {
-        "question": "Why prevent the Z-guard transition rather than just passing Z-guard once it is set?",
+        "question": "Knee Shield Half Guard, top: why stop Z-Guard instead of passing it?",
         "answer": "Z-Guard is significantly harder to pass than standard knee shield half guard. The elevated frame creates better distance, superior sweep angles, and direct back take access. Preventing the transition keeps the bottom player in a less advantageous position where your passing strategies are more effective. Additionally, the bottom player builds momentum through successful transitions, and each positional upgrade increases their confidence and offensive output.",
         "answer_line": "Z-Guard is far harder to pass",
         "distractors": {
@@ -481,10 +489,11 @@
           "trap": [
             "Let it happen, pass it later"
           ]
-        }
+        },
+        "id": "f8383e08"
       },
       {
-        "question": "They hip escape and their knee shield creeps upward—what is your immediate response sequence?",
+        "question": "Knee Shield, their hips escape and knee shield rises: what do you do?",
         "answer": "First, drive your hips forward to apply a pressure surge that opposes their hip escape direction. Second, use your near hand to control their knee shield leg at the knee, pressing it downward to prevent further upward travel. Third, establish or re-establish your crossface with the far hand to limit their upper body mobility. The combination of forward pressure, leg control, and crossface addresses all three mechanical requirements the bottom player needs for a successful elevation.",
         "answer_line": "Press forward, pin knee, crossface",
         "distractors": {
@@ -495,10 +504,11 @@
           "trap": [
             "Post hands and lean back"
           ]
-        }
+        },
+        "id": "406581e8"
       },
       {
-        "question": "How do you balance preventing the Z-Guard transition with maintaining your own passing offense?",
+        "question": "Knee Shield Half Guard, top: how do you stop Z-Guard and still pass?",
         "answer": "The prevention should be integrated into your passing strategy rather than treated as a separate task. Maintain the grips and pressure that both prevent the transition and enable your passes. A strong crossface prevents the elevation and sets up knee slice passes. Controlling the knee shield leg blocks the transition and opens smash pass entries. The key insight is that good passing pressure inherently denies the Z-Guard transition because both require controlling the same contact points.",
         "answer_line": "Same grips serve both goals",
         "distractors": {
@@ -509,7 +519,8 @@
           "trap": [
             "Release control to speed up pass"
           ]
-        }
+        },
+        "id": "d37a6729"
       }
     ],
     "training_progressions": [

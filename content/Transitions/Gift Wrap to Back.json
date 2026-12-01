@@ -470,7 +470,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the earliest recognition cue that a Gift Wrap to Back is being attempted?",
+        "question": "Gift Wrap to Back, defending: what is the earliest cue you feel?",
         "answer": "The earliest cue is feeling the attacker's near hand control your wrist and begin pushing your arm across your body toward your opposite shoulder. This arm feed is the initiating movement of the entire technique. Recognizing this pressure immediately and reacting by keeping your elbow tight and retracting your arm is the highest-percentage defensive moment in the entire sequence.",
         "answer_line": "Feel wrist pushed across body",
         "distractors": {
@@ -481,10 +481,11 @@
           "trap": [
             "Wait until fully mounted to react"
           ]
-        }
+        },
+        "id": "6695ebed"
       },
       {
-        "question": "Why is turning away the worst reaction to arm pressure from S mount bottom?",
+        "question": "S Mount bottom, arm pressure: why is turning away the worst reaction?",
         "answer": "Turning away is the exact reaction the gift wrap technique requires. It simultaneously feeds your arm across your centerline (completing half the gift wrap setup) and exposes your back (completing the positional requirement for the back take). The attacker is deliberately creating arm threat pressure specifically to provoke this turning response. Facing the attacker instead denies both conditions simultaneously.",
         "answer_line": "It feeds arm and exposes back",
         "distractors": {
@@ -495,10 +496,11 @@
           "trap": [
             "Turn away fast to beat rotation"
           ]
-        }
+        },
+        "id": "fbe55d97"
       },
       {
-        "question": "What defensive dilemma does the Gift Wrap create, and how should you prioritize your responses?",
+        "question": "Gift Wrap defense from S Mount: which arm priority do you keep?",
         "answer": "The dilemma is that defending the arm tightly (keeping elbow clamped) creates armbar vulnerability, while allowing the arm to cross your body to avoid the armbar enables the gift wrap and back take. The priority should be keeping the elbow tight to prevent the gift wrap, because remaining in S Mount bottom with armbar threat is significantly better than conceding back control. You trade one bad position for a worse one by allowing the arm to cross.",
         "answer_line": "Keep elbow tight, risk armbar",
         "distractors": {
@@ -509,10 +511,11 @@
           "trap": [
             "Release elbow completely to escape"
           ]
-        }
+        },
+        "id": "1c5662f3"
       },
       {
-        "question": "They have the gift wrap and are rotating around your head: what is your best defense?",
+        "question": "Gift Wrap, they rotate around your head: what is your best defense?",
         "answer": "Block their rotation by posting your far arm against the mat and driving your shoulder into their path to prevent them from clearing your shoulder. Simultaneously hip escape toward their legs to create distance. If you can stall the rotation long enough, the attacker may need to reset or switch attacks. Accepting that stripping the grip is unlikely at this point and focusing on positional defense gives you the best chance of recovery.",
         "answer_line": "Post far arm, hip escape to legs",
         "distractors": {
@@ -523,10 +526,11 @@
           "trap": [
             "Turn further into the rotation"
           ]
-        }
+        },
+        "id": "681764b7"
       },
       {
-        "question": "How can you recover half guard during the Gift Wrap to Back transition?",
+        "question": "Gift Wrap to Back, defending: how do you recover half guard?",
         "answer": "Time your bridge and hip escape to coincide with the attacker's rotation, when their hips momentarily lift off your body as they walk around your head. Bridge explosively while hip escaping toward their legs, then insert your top knee between your bodies to establish half guard entanglement. The key is directional escape toward their legs combined with the bridge, not just bridging upward.",
         "answer_line": "Bridge, hip escape, insert knee",
         "distractors": {
@@ -537,7 +541,8 @@
           "trap": [
             "Push their hips down and stall"
           ]
-        }
+        },
+        "id": "ff10d164"
       }
     ],
     "training_progressions": [
