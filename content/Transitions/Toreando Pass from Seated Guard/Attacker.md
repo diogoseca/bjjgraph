@@ -186,6 +186,16 @@ description: "Master executing the Toreando Pass from Seated Guard. Step-by-step
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "Seated Guard Toreando Pass",
+      "description": "Toreando Pass from Seated Guard (Attacker) film study: Seated Guard Toreando Pass.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/zjSce0SSfcg/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/zjSce0SSfcg?start=22",
+      "url": "https://www.youtube.com/watch?v=zjSce0SSfcg",
+      "duration": "PT250S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "6 Passing to Leglocks - Toreando passing vs opponent\u0027s seated guard",
       "description": "Toreando Pass from Seated Guard (Attacker) film study: 6 Passing to Leglocks - Toreando passing vs opponent\u0027s seated guard.",
       "thumbnailUrl": "https://i.ytimg.com/vi/mrnOBANY1JE/hqdefault.jpg",
@@ -216,6 +226,14 @@ As the attacker executing the Toreando Pass from Seated Guard, your objective is
 
 <p class="section-subtitle">Watch Toreando Pass from Seated Guard (Attacker) in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=zjSce0SSfcg&start=22)
+
+<p class="clip-credit"><strong>Seated Guard Toreando Pass</strong> · 4:10 · <a href="https://www.youtube.com/watch?v=zjSce0SSfcg&t=22s" rel="noopener">Watch on YouTube from 0:22</a></p>
+
+</div>
 
 <div class="film-clip">
 

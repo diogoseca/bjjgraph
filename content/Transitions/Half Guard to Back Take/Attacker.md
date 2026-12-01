@@ -192,6 +192,16 @@ description: "How to execute Half Guard to Back Take in BJJ. Attacking perspecti
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "Half Guard to Back Take (Technique Video)",
+      "description": "Half Guard to Back Take (Attacker) film study: Half Guard to Back Take (Technique Video).",
+      "thumbnailUrl": "https://i.ytimg.com/vi/YSYEB6YZ-BM/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/YSYEB6YZ-BM?start=55",
+      "url": "https://www.youtube.com/watch?v=YSYEB6YZ-BM",
+      "duration": "PT516S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "Backtake from half guard | BJJ passes",
       "description": "Half Guard to Back Take (Attacker) film study: Backtake from half guard | BJJ passes.",
       "thumbnailUrl": "https://i.ytimg.com/vi/XqH1Bt0-AgY/hqdefault.jpg",
@@ -222,6 +232,14 @@ Half Guard to Back Take represents an advanced positional transition that transf
 
 <p class="section-subtitle">Watch Half Guard to Back Take (Attacker) in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=YSYEB6YZ-BM&start=55)
+
+<p class="clip-credit"><strong>Half Guard to Back Take (Technique Video)</strong> · 8:36 · <a href="https://www.youtube.com/watch?v=YSYEB6YZ-BM&t=55s" rel="noopener">Watch on YouTube from 0:55</a></p>
+
+</div>
 
 <div class="film-clip">
 

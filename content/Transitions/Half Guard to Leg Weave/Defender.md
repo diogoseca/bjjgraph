@@ -153,6 +153,16 @@ description: "Half Guard to Leg Weave (defender): The passer's arm connecting yo
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "Half Guard: Weave Pass Counters - The Guard Replace Series",
+      "description": "Half Guard to Leg Weave (Defender) film study: Half Guard: Weave Pass Counters - The Guard Replace Series.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/aG5dA6ckfkY/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/aG5dA6ckfkY?start=19",
+      "url": "https://www.youtube.com/watch?v=aG5dA6ckfkY",
+      "duration": "PT147S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "Prevent the leg weave with Lasso",
       "description": "Half Guard to Leg Weave (Defender) film study: Prevent the leg weave with Lasso.",
       "thumbnailUrl": "https://i.ytimg.com/vi/tO5rPtjfsGE/hqdefault.jpg",
@@ -162,7 +172,7 @@ description: "Half Guard to Leg Weave (defender): The passer's arm connecting yo
     },
     {
       "@type": "VideoObject",
-      "position": 2,
+      "position": 3,
       "name": "3 Step Defense Counter to the Weave Pass",
       "description": "Half Guard to Leg Weave (Defender) film study: 3 Step Defense Counter to the Weave Pass.",
       "thumbnailUrl": "https://i.ytimg.com/vi/9i-U4ivd108/hqdefault.jpg",
@@ -206,6 +216,14 @@ Frame across the passer's shoulder line to turn the head away while keeping the 
 
 <p class="section-subtitle">Watch Half Guard to Leg Weave (Defender) in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=aG5dA6ckfkY&start=19)
+
+<p class="clip-credit"><strong>Half Guard: Weave Pass Counters - The Guard Replace Series</strong> · 2:27 · <a href="https://www.youtube.com/watch?v=aG5dA6ckfkY&t=19s" rel="noopener">Watch on YouTube from 0:19</a></p>
+
+</div>
 
 <div class="film-clip">
 

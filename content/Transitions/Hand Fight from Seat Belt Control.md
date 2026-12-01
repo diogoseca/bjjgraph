@@ -46,12 +46,12 @@ description: "Master hand fighting defense from seat belt back control in BJJ. S
     {
       "@type": "VideoObject",
       "position": 1,
-      "name": "How to dismantle \"the seatbelt\" when someone takes your back",
-      "description": "Hand Fight from Seat Belt Control film study: How to dismantle \"the seatbelt\" when someone takes your back.",
-      "thumbnailUrl": "https://i.ytimg.com/vi/pUHtK1Apo3Q/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/pUHtK1Apo3Q",
-      "url": "https://www.youtube.com/watch?v=pUHtK1Apo3Q",
-      "duration": "PT149S"
+      "name": "Back Control (Defending) Seatbelt Grip",
+      "description": "Hand Fight from Seat Belt Control film study: Back Control (Defending) Seatbelt Grip.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/Wga4PfuShEg/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/Wga4PfuShEg",
+      "url": "https://www.youtube.com/watch?v=Wga4PfuShEg",
+      "duration": "PT114S"
     }
   ]
 }
@@ -105,9 +105,9 @@ Successful hand fighting creates cascading defensive advantages that compound th
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=pUHtK1Apo3Q)
+![](https://www.youtube.com/watch?v=Wga4PfuShEg)
 
-<p class="clip-credit"><strong>How to dismantle &#34;the seatbelt&#34; when someone takes your back</strong> · 2:29 · <a href="https://www.youtube.com/watch?v=pUHtK1Apo3Q" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Back Control (Defending) Seatbelt Grip</strong> · 1:54 · <a href="https://www.youtube.com/watch?v=Wga4PfuShEg" rel="noopener">Watch on YouTube</a></p>
 
 </div>
 

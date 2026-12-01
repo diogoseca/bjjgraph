@@ -46,6 +46,16 @@ description: "Learn Arm Drag Escape from front headlock in BJJ. Use arm drag mec
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "Arm Drag from the Front Headlock",
+      "description": "Arm Drag Escape film study: Arm Drag from the Front Headlock.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/VBeLYRHEhVM/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/VBeLYRHEhVM?start=75",
+      "url": "https://www.youtube.com/watch?v=VBeLYRHEhVM",
+      "duration": "PT356S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "FRONT HEADLOCK: ARM DRAG | TECHNIQUE",
       "description": "Arm Drag Escape film study: FRONT HEADLOCK: ARM DRAG | TECHNIQUE.",
       "thumbnailUrl": "https://i.ytimg.com/vi/muHh8bDzdSw/hqdefault.jpg",
@@ -102,6 +112,14 @@ Strategically, the arm drag escape is most effective when your opponent commits 
 
 <p class="section-subtitle">Watch Arm Drag Escape in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=VBeLYRHEhVM&start=75)
+
+<p class="clip-credit"><strong>Arm Drag from the Front Headlock</strong> · 5:56 · <a href="https://www.youtube.com/watch?v=VBeLYRHEhVM&t=75s" rel="noopener">Watch on YouTube from 1:15</a></p>
+
+</div>
 
 <div class="film-clip">
 

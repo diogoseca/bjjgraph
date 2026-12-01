@@ -186,6 +186,16 @@ description: "How to execute Kimura from Turtle in BJJ. Attacking perspective wi
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "Attacking the Kimura from the top turtle position",
+      "description": "Kimura from Turtle (Attacker) film study: Attacking the Kimura from the top turtle position.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/OCLcRT-T6v8/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/OCLcRT-T6v8?start=2",
+      "url": "https://www.youtube.com/watch?v=OCLcRT-T6v8",
+      "duration": "PT131S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "Kimura From Turtle Guard Catch Wrestling Style",
       "description": "Kimura from Turtle (Attacker) film study: Kimura From Turtle Guard Catch Wrestling Style.",
       "thumbnailUrl": "https://i.ytimg.com/vi/axrl5lhbE-A/hqdefault.jpg",
@@ -195,7 +205,7 @@ description: "How to execute Kimura from Turtle in BJJ. Attacking perspective wi
     },
     {
       "@type": "VideoObject",
-      "position": 2,
+      "position": 3,
       "name": "Stepover Kimura:  Top Finish",
       "description": "Kimura from Turtle (Attacker) film study: Stepover Kimura:  Top Finish.",
       "thumbnailUrl": "https://i.ytimg.com/vi/R_2_oKfgvfw/hqdefault.jpg",
@@ -205,7 +215,7 @@ description: "How to execute Kimura from Turtle in BJJ. Attacking perspective wi
     },
     {
       "@type": "VideoObject",
-      "position": 3,
+      "position": 4,
       "name": "Kimura sweep to kimura finish",
       "description": "Kimura from Turtle (Attacker) film study: Kimura sweep to kimura finish.",
       "thumbnailUrl": "https://i.ytimg.com/vi/IA4laaUMfD8/hqdefault.jpg",
@@ -237,6 +247,14 @@ The Kimura from Turtle is a powerful shoulder lock submission that capitalizes o
 
 <p class="section-subtitle">Watch Kimura from Turtle (Attacker) in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=OCLcRT-T6v8&start=2)
+
+<p class="clip-credit"><strong>Attacking the Kimura from the top turtle position</strong> · 2:11 · <a href="https://www.youtube.com/watch?v=OCLcRT-T6v8&t=2s" rel="noopener">Watch on YouTube from 0:02</a></p>
+
+</div>
 
 <div class="film-clip">
 
