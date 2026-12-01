@@ -59,7 +59,7 @@ systems and curriculum joins all still land. `adj` is per-SITE and **must not be
 
 **The z ladder** (documented in `neural/src/helmet.html`): 1–9 ambient state · 10–49 ambient fx ·
 50–79 coaching · **90–99 deliberate temporary screens**. The app wrap is `position:fixed`, so a
-deliberate screen must portal to the app root. Esc walks the ladder top-down, pane last.
+deliberate screen must portal to the app root. Esc walks the ladder top-down, page last.
 
 ### Seam index — the names to grep
 
