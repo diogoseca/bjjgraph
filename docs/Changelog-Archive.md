@@ -23253,3 +23253,47 @@ carries the style.
 fake `claude -p` validates each answer against the request's own JSON schema. Mutants, each red: no id written (2 cases),
 the differing-answer refusal removed (6), the verifier's id check removed (1). `tests/question_rewrite.test.mjs` (the
 legacy path) unchanged and green.
+
+## v1.318.0 — One question, one answer: the shared questions split by what they answer, and a gate (SHARE1; the owner's U239 a, 1 Dec 2026)
+
+**What a player sees.** 20 questions that sat word for word on several decks with DIFFERENT answers now name their move or
+position first ("Sweep from Matrix: what do your hips do?"), 50 cards in 46 files, mean 71 → 54 characters. Per text, the
+card met most in gi (the app's default ruleset; no-gi breaks a tie) keeps the old key, so its players keep their grade and
+schedule: `id` = the old text's hash (21 cards). The other 29 cards are new cards (`id` = the hash of their own new text, so
+the wire carries no `k`): a credit earned on one move's answer was never earned on another's (U239 a).
+
+**The count.** 104 texts sat on 2+ cards (231). 75 gave different answer lines (165 cards). Each was read with every copy's
+full answer and wrong options: 20 are two facts and split; 55 are one fact said two ways (most are one submission from two
+starts, cards copied between variant files on 10 Apr) and stay one card, listed in `tests/artifacts/shared_questions.json`
+with a reason each. The rule for a close call (the orchestrator's SHARE1-GO c): split only where the two answers would mark
+each other wrong; five close calls are one card by it. 29 more texts carry one answer on every copy: honest shares, counted.
+
+**Why they existed.** The weekly bot's position, transition and submission prompts (since 27 Jan) gave every card set the
+same 8 "required topics", with examples that never named the move; 18 of the 20 split texts are those topics. The 10 Sept
+rewrite (v1.182.2) merged none: its 6 shared texts were one text before, reworded alike. The three prompts now say: name
+the position or move first (`tests/content_bot_prompts.test.mjs` pins it).
+
+**The gate, `scripts/check_shared_questions.py`** (ci-validate, after the card-key gate). Every card is grouped by question
+text AND by key; a group whose answers differ fails unless a reviewed row names exactly its copies (file, array, index);
+a stale row fails; zero cards read fails. Grouping by key is the point: a split copy given back the old key passes
+`check_card_keys.py` (at the base every copy held that key, so even its planned "id rule" cannot see it) and the emitter,
+and fails here. Measured on the real tree: the Darce Control copy put back on `3033fa2d`: card keys OK, this gate red.
+Mutants (`tests/shared_questions_gate.test.mjs`, 8 tests), each red: grouping by key removed; grouping by text removed;
+a row matched by any overlap; the stale-row check removed; the zero-card floor removed.
+
+**Proof, on this branch's own emit against dev's.** The card-key gate: 22,328 compared, 22,299 kept (21 reworded with their
+id), 29 deleted and 29 added. Every wire card before and after: 21,219 unchanged, the 50 planned slots exactly (21 keep their
+key, 29 take a new one), the shared index 397 → 378 entries, only on the 20 split keys. No old text left in the payload
+(4,982 files) or in `graph.json`. The rating's own code (`rating.src.js`) on synthetic records, both wires: a player who
+recalls all 20 perfectly reads 0.365 points lower in gi and 0.353 in no-gi (an upper bound: moves left out of the
+denominator; a stripe is 32 to 40). A held belt never drops (`belts.lvl` only rises); the Path (`prep`) and Mastered (`rec`)
+are per deck and do not move; deck mastery and the map's gold lose one card in at most 29 decks.
+
+**Payload.** Eager: the manifest's shared index, `_index.json` 19,090 → 18,616 B (gzip -9 5,252 → 5,012). Deck chunks −538 B,
+live files +132 B. The study bundles bake the manifest's hash, so four app rows move with the census at the capture.
+
+**Left for others.** The wording seat: the 55 reviewed texts (as one unit each), 4 decks that ask one question twice (2 with
+two different answers) and 60 cards whose question holds its own answer. The owner: 8 file pairs that share 6 to 11 texts
+and look like one move filed twice (Ten Finger Guillotine, Arm-in Guillotine and Twister from two starts each; Half, Open
+and Worm Guard to Demi Guard; Lapel Clear and Pass from Demi Guard; Lockdown Break and Pass and Lockdown Escape to Half
+Guard Pass), untouched.
