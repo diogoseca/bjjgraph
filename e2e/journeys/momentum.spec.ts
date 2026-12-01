@@ -253,7 +253,7 @@ test("ignoring an asked question breaks it; a landing that asks nothing carries 
   await page.evaluate((key) => { void (window as any).__neural.hydrateDeck(key) }, dest!.key)
   await expect.poll(() => page.evaluate((key) => { const a = (window as any).__neural; return (a._cardsOf(a.flashcards.decks[key]) || []).length }, dest!.key),
     { message: "premise: the destination's cards are resident", timeout: 30000 }).toBeGreaterThan(0)
-  await page.evaluate((key) => { const a = (window as any).__neural; for (const c of a._cardsOf(a.flashcards.decks[key])) a._bumpStage(key, c.q, 4) }, dest!.key)
+  await page.evaluate((key) => { const a = (window as any).__neural; for (const c of a._cardsOf(a.flashcards.decks[key])) a._bumpStage(key, c, 4) }, dest!.key)
   const destKey = dest!.t
   await j.rig("resolve", [0.01])
   await j.rig("outcome", [0.01])

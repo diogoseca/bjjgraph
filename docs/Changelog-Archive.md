@@ -23515,3 +23515,61 @@ named tests, and one equivalent since the one count rule (a mastered opened page
 
 **Not done here.** Other wall actions are frames only; the owner chose a free account with a larger allowance (U233 b), the
 next job. A privacy-page sentence for the day the switch goes on; private windows (another seat).
+
+## v1.339.0 — The 248 most-met long questions, shorter and clearer, every card's progress kept (WORD1 B1; the owner's U238 a, 1 Dec 2026)
+
+**The largest set of content ids so far** (SHARE1, v1.336.0, shipped the first 50; 300 cards carry one now). 248 question
+texts (250 cards; two texts sit in a position's top and bottom decks with one answer) were reworded under the owner's card style (`docs/Content.md`), each card carrying `id` = the hash of
+the question it replaced, so every player keeps its grade, schedule and shared group (CARD1-S2). Production first ran a
+build at or after v1.301.5 on 30 Nov (v1.306.2), so by the card-key gate's own rule these ids may reach production no
+earlier than the promotion after it: **7 December**.
+
+**How they were chosen and written** (`scripts/rewrite_questions.py`, v1.316.0):
+- **Selection:** the 250 most-met questions over 70 characters, by the rating's weight. They are 26.0% of all card traffic
+  in gi. The 75 texts whose copies carry different answer lines were refused (U239 a: another seat split them, v1.336.0:
+  20 split, 55 reviewed as one fact each; none of B1's 248 texts, old or new, is one of SHARE1's or on its list).
+- **Written** by Sonnet 5.5 (medium effort), which matched the 24 samples the owner approved on 24 of 24 for meaning
+  (Haiku 5.5: 21).
+- **Judged** by Opus 5.5: 248 "same", 1 "changed", 1 "unsure".
+- **Read card by card by the wording seat,** who replaced 22. Twenty were corrections:
+  - a negative kept;
+  - a heel or a "locked legs" hint giving the answer away;
+  - a vague "what matters most";
+  - a role left unclear;
+  - an added condition the answer depended on;
+  - two over 70.
+
+  Two (Granby Roll to Guard and Dogfight Position, "does interrupting one grip guarantee a new position?") were SKIPPED:
+  they carry no answer line, so the app shows the first words of the full answer ("No. Confirm…"), and a question that is
+  not yes/no would make that answer wrong.
+- **Re-judged** after the corrections: 248 of 248 "same". None over 70: the 248 went from 21,616 to 15,487 characters (average 87.2 → 62.4, longest now 70; 69 at 60 or under, which a tall phone's fold always shows whole).
+
+**Checked** (on dev v1.336.0, merged in):
+- `--verify-batch` against the base: 21,719 cards compared, 250 reworded, 250 expected, 0 faults. Every id is the old
+  text's hash, and no other field or card moved.
+- `check_card_keys.py --baseline-ref`: 22,328 kept by their key, 250 of them reworded with their id; 1,049 escape cards
+  kept. `check_shared_questions.py`: 85 groups, the 55 with different answers all reviewed.
+- `validate:json`.
+- No old text is left in the emitted payload, the generated pages or graph.json; the positive control finds all 248 in
+  the pre-batch emit.
+- All 248 new texts are on the wire; 417 wire cards carry `k` (B1's 396 and SHARE1's 21).
+- No spec or unit quotes an old text (1,212 tracked files grepped). `tests/artifacts/coldstart/cold-start-observation.json`
+  quotes one, but it is written evidence that no assertion reads.
+
+**Payload** (against the capture of v1.336.0's content):
+- the eager files (curriculum.json, graph-data.json, the deck manifest) and the live-question files are byte-identical, so
+  the study bundles, which embed the manifest's sha256, do not move;
+- 133 on-demand deck chunks moved: −4,050 B raw but **+1,820 B gzip**, because the 8-hex ids are random and do not
+  compress while the shorter text does;
+- the largest changed chunk is 10,564 B.
+
+**Tokens (B1):**
+- the writer: 10 calls, 101,549 written to cache + 18,000 read + 40,722 output, $0.82;
+- the judge: 12 calls, 123,181 + 87,567 + 23,220, $1.47;
+- the seat's own reading is not counted here.
+
+**The batch tool reads the reviewed list** (`scripts/rewrite_questions.py`): a text with differing answers is one unit
+when a row of `tests/artifacts/shared_questions.json` names exactly its copies, each still giving the stored answer line
+and holding the row's key (the gate's own match); anything less, or no list, refuses it as before. Its job carries every
+answer line (none left as another copy's wrong option); the writer's rule and the judge's ask that each still answers.
+On this tree it accepts all 55 (48 over 70) and refuses none. `tests/question_batch.py`: 11 cases; 8 mutants, each red.

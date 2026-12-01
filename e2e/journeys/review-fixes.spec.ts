@@ -65,7 +65,7 @@ test("abandoned checkpoint does not contaminate the next deck or auto-pass the u
   for (let i = 0; i < 4; i++) {
     const mc = await page.evaluate(() => {
       const a = (window as any).__neural
-      for (const c of a.deck || []) if (a.mcClip(c.a) && a.cardStage(a._deckInfo.key, c.q) < 2) { a.presentCard(a.qhash(c.q)); return a._mc }
+      for (const c of a.deck || []) if (a.mcClip(c.a) && a.cardStage(a._deckInfo.key, c) < 2) { a.presentCard(a.cardKey(c)); return a._mc }
       return null
     })
     if (!mc) break
@@ -144,7 +144,7 @@ test("mastered is not inflatable: rec counts DISTINCT cards proven by recall", a
   const rec1 = await page.evaluate((k) => {
     const a = (window as any).__neural
     const card = a.deck.find((c: any) => a.mcClip(c.a))
-    const qh = a.qhash(card.q)
+    const qh = a.cardKey(card)
     ;(a.stage[k] = a.stage[k] || {})[qh] = 2 // graduated to the recall gate
     for (let n = 0; n < 5; n++) { a.presentCard(qh); a.revealed = true; a.recallGrade(true) }
     return a.rec[k] || 0
@@ -156,7 +156,7 @@ test("mastered is not inflatable: rec counts DISTINCT cards proven by recall", a
     const a = (window as any).__neural
     const cards = a.deck.filter((c: any) => a.mcClip(c.a)).slice(0, 3)
     for (const c of cards) {
-      const qh = a.qhash(c.q)
+      const qh = a.cardKey(c)
       ;(a.stage[k] = a.stage[k] || {})[qh] = 2
       a.presentCard(qh); a.revealed = true; a.recallGrade(true)
     }

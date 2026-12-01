@@ -161,7 +161,7 @@ test("MC-capping every card leaves masteredDeckCount at 0 through two snapshot r
   })
   const qhs: number[] = await page.evaluate(() => {
     const a = (window as any).__neural
-    return (a.deck || []).map((c: any) => a.qhash(c.q))
+    return (a.deck || []).map((c: any) => a.cardKey(c))
   })
   expect(qhs.length, "the derived deck is fully loaded in the drill").toBe(TARGET_CARDS)
 
@@ -207,7 +207,7 @@ test("MC-capping every card leaves masteredDeckCount at 0 through two snapshot r
       const a = (window as any).__neural
       const snap = a._challengeSnapshot()
       return {
-        stages: (a.deck || []).map((c: any) => (a.stage[k as string] || {})[a.qhash(c.q)] || 0),
+        stages: (a.deck || []).map((c: any) => (a.stage[k as string] || {})[a.cardKey(c)] || 0),
         dm: a.deckMastery(k as string),
         rec: a.rec[k as string] || 0,
         mcCorrectForDeck: (a.beats || []).filter(
@@ -247,7 +247,7 @@ test("MC-capping every card leaves masteredDeckCount at 0 through two snapshot r
     ([k, cid, tk]) => {
       const a = (window as any).__neural
       a.openStudy(k as string) // initial stage-0 render (rigged MC draws, by design)
-      const qh = a.qhash(a.deck[0].q)
+      const qh = a.cardKey(a.deck[0])
       ;(a.stage[k as string] = a.stage[k as string] || {})[qh] = 2 // pin AT the recall gate
       a.presentCard(qh) // stage 2 + auto → classic recall UI
       a.revealed = true

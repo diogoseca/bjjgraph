@@ -99,8 +99,8 @@ async function openPlan(page: Page, touch: boolean, withDebt = false) {
         if (!card) throw Error('missing real Mount review fixture');
         // a miss yesterday (interval 1, no stage): what the player is closest to forgetting, so the worth order (U171 a,
         // v1.278.0) asks it; until then an older right answer ([day - 1, 3, day - 4]) was owed, and owed was enough
-        a.srs[key] = { ...(a.srs[key] || {}), [a.qhash(card.q)]: [day, 1, day - 1] };
-        (window as any).__sharedQ = a.qhash(card.q);
+        a.srs[key] = { ...(a.srs[key] || {}), [a.cardKey(card)]: [day, 1, day - 1] };
+        (window as any).__sharedQ = a.cardKey(card);
       }
     }
     a.setViewMode('explore'); a.openExplorer(); a.renderExplorer();
@@ -140,7 +140,7 @@ test('explicit plan loads controls without a study worker; paging, touch and sta
     (window as any).__studyQueueRef = a._session;
     input.focus(); input.setSelectionRange(1, 3);
     const qh = (window as any).__sharedQ, rows = (a._session.plan?.due || []).filter((r: any) => r.questions.includes(qh)).map((r: any) => r.key);
-    return { keys: a._session.keys.slice(), due: rows, holds: rows.map((k: string) => a._cardsOf(a.flashcards.decks[k])?.some((c: any) => a.qhash(c.q) === qh) ?? true), idx: a._session.idx, srs: JSON.stringify(a.srs), revision: a._knowledgeRevision };
+    return { keys: a._session.keys.slice(), due: rows, holds: rows.map((k: string) => a._cardsOf(a.flashcards.decks[k])?.some((c: any) => a.cardKey(c) === qh) ?? true), idx: a._session.idx, srs: JSON.stringify(a.srs), revision: a._knowledgeRevision };
   });
   // The first Mount question is shared across both roles. The real planner
   // freezes one qhash review rather than charging the same question twice.

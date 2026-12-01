@@ -327,7 +327,7 @@ test("spa nav single-instance law: two soft navs → one root, fresh instance ea
     const a = (window as any).__neural;
     for (const c of a.deck || []) {
       if (a.mcClip(c.a)) {
-        const q = a.qhash(c.q);
+        const q = a.cardKey(c);
         a.presentCard(q); // rail: canvas-free choke point the drill UI itself uses
         return q;
       }

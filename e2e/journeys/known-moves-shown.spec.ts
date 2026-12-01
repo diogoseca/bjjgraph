@@ -119,7 +119,7 @@ async function decks(page: Page) {
   await expect.poll(() => page.evaluate((keys) => Object.values(keys).every((k) => (window as W).__neural._deckHasCards(k)), keys), { message: "both decks landed" }).toBe(true)
   DECKS = await page.evaluate((keys) => {
     const a = (window as W).__neural
-    return Object.fromEntries(Object.entries(keys).map(([k, key]) => [k, { key, qh: a._cardsOf(a.flashcards.decks[key]).map((c: W) => a.qhash(c.q)) }]))
+    return Object.fromEntries(Object.entries(keys).map(([k, key]) => [k, { key, qh: a._cardsOf(a.flashcards.decks[key]).map((c: W) => a.cardKey(c)) }]))
   }, keys) as W
   expect(DECKS!.learned.qh.length, "the learned move's deck has flashcards").toBeGreaterThan(0)
   expect(DECKS!.learnedDue.qh.length, "...and the other more than one, so one can be due while the rest are not").toBeGreaterThan(1)
@@ -432,7 +432,7 @@ test("a deck with no flashcards is never learned: none on today's wire (counted)
   await expect.poll(() => page.evaluate((key) => (window as W).__neural._deckHasCards(key), freshKey), { message: "the real deck landed" }).toBe(true)
   const control = await page.evaluate(() => {
     const a = (window as W).__neural, oc = a._optionCards.find((c: W) => c.card.getAttribute("data-ks") === "fresh"), key = a.deckKeyFor(oc.opt.node).key
-    const qh = a._cardsOf(a.flashcards.decks[key]).map((c: W) => a.qhash(c.q))
+    const qh = a._cardsOf(a.flashcards.decks[key]).map((c: W) => a.cardKey(c))
     a.stage[key] = Object.fromEntries(qh.map((q: string) => [q, 3]))
     a.srs[key] = Object.fromEntries(qh.map((q: string) => [q, [99999, 30, 1]]))
     a._publishKnowledge("test:real-deck-learned")

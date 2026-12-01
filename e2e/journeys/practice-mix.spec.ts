@@ -66,7 +66,7 @@ async function setup(page: any, seed: { due: number, answered: number }, beforeO
       if (dueKeys.length >= due) break;
       const c = (a._cardsOf(a.flashcards.decks[k]) || [])[0];
       if (!c) continue;
-      a.srs[k] = { [a.qhash(c.q)]: [day - 1 - dueKeys.length, 3, day - 4 - dueKeys.length] };
+      a.srs[k] = { [a.cardKey(c)]: [day - 1 - dueKeys.length, 3, day - 4 - dueKeys.length] };
       dueKeys.push(k);
     }
     // answered today: distinct questions graded today count toward the goal whatever deck they sit in

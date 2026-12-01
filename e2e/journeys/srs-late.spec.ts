@@ -39,7 +39,7 @@ test("a card answered late in Practice comes back after his late rule's interval
       .filter((l: any) => a._lessonLive(l)).map((l: any) => l.deckKey)[0];
     await a.hydrateDecks([key]);
     const c = a._cardsOf(a.flashcards.decks[key])[0];
-    const qh = a.qhash(c.q);
+    const qh = a.cardKey(c);
     a.srs[key] = { [qh]: [day - 40, 60, day - 100] };   // a 60-day card, last answered 100 days ago
     a.stage[key] = { [qh]: 3 };
     a.setViewMode("explore");

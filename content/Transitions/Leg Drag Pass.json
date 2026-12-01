@@ -525,7 +525,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the earliest moment you can defend a leg drag, and what specific action should you take?",
+        "question": "Leg Drag: what is your earliest defense?",
         "answer": "The earliest and most effective defense occurs the moment the passer establishes a committed pant grip on your knee. You should immediately address this grip using a two-on-one break (both hands stripping their grip hand), redirecting the grip by pushing their hand off your pants toward the mat. This must happen before they initiate the lateral pulling motion. Once the pull begins and your leg starts crossing your centerline, the difficulty of defense increases dramatically. Training yourself to react to the pant grip as the primary threat rather than waiting for the drag motion is the single biggest improvement most guard players can make against the leg drag.",
         "answer_line": "Strip the grip before the pull",
         "distractors": {
@@ -536,10 +536,11 @@
           "trap": [
             "Ignore grip, get passed flat"
           ]
-        }
+        },
+        "id": "4e619974"
       },
       {
-        "question": "They dragged your leg across and are settling chest pressure. What is your priority sequence?",
+        "question": "Leg Drag, leg across, chest settling: what do you do, in order?",
         "answer": "The priority sequence is: (1) Establish a forearm frame on their near shoulder to prevent them from fully settling their chest weight on your trapped leg; (2) Hip escape away from them to create space between your body and their chest; (3) Use the space created to bend your trapped knee and drive it back toward your own chest, pulling the leg back toward centerline; (4) If full leg recovery fails, immediately insert your free knee as a shield between your body and their chest to recover half guard. The critical principle is that you must create space through framing and hip movement before attempting leg recovery - trying to pull the leg back without first disrupting their pressure will fail against any competent passer.",
         "answer_line": "Frame, hip escape, recover knee",
         "distractors": {
@@ -550,10 +551,11 @@
           "trap": [
             "Grab far collar for a sub"
           ]
-        }
+        },
+        "id": "bcd834f1"
       },
       {
-        "question": "Why is a knee shield a strong recovery against a deep leg drag, and how do you execute it?",
+        "question": "Deep Leg Drag: how do you place the knee shield to recover?",
         "answer": "Knee shield recovery works because it creates a structural barrier between the passer's chest and your torso that they cannot simply pressure through. Even though you have conceded the drag position, the knee shield prevents side control consolidation and gives you a strong defensive platform from half guard. To execute it, hip escape slightly to create a gap between your body and the passer's advancing chest, then drive your inside knee upward into the space, positioning your shin across their chest or abdomen. Immediately clamp your legs on their near leg to establish half guard. From this position, you have legitimate sweep threats and can systematically work to re-guard.",
         "answer_line": "Shield knee across their chest",
         "distractors": {
@@ -564,10 +566,11 @@
           "trap": [
             "Turn belly-down to defend"
           ]
-        }
+        },
+        "id": "1e369863"
       },
       {
-        "question": "What framing structure is most effective against the leg drag passer, and why do head pushes fail?",
+        "question": "Leg Drag, defending: what is your most effective frame?",
         "answer": "The most effective frame places your forearm across the passer's near-side shoulder, with your elbow tight to your own body and your other hand reinforcing the frame or controlling their far arm. This creates a bone-on-bone structure that redirects the passer's forward momentum without requiring muscular effort to maintain. Head pushes fail because extended arms have poor mechanical leverage against the passer's body weight driving forward. The passer can easily swim under or around a head push, and extended arms are vulnerable to submission attacks. Shoulder frames work because they address the passer's weight at the point of delivery rather than trying to redirect their entire body from a distant contact point.",
         "answer_line": "Forearm frame on near shoulder",
         "distractors": {
@@ -578,10 +581,11 @@
           "trap": [
             "Straight-arm the head, get armbarred"
           ]
-        }
+        },
+        "id": "a29fec11"
       },
       {
-        "question": "How do you adjust when the leg drag passer is switching to a back take?",
+        "question": "Leg Drag, they switch to taking your back: how do you adjust?",
         "answer": "When the passer begins transitioning to back take (you feel them reaching for your far shoulder to establish seat belt rather than settling into side control), you must immediately stop any defensive turning that exposes your back and instead turn toward them aggressively. Use your inside elbow to block their underhook attempt while simultaneously hip escaping to create space for guard re-insertion. If they have partially established the seat belt, prioritize getting your back to the mat rather than trying to face them, as a flat-back position prevents hook insertion. The worst response is continuing to turn away, which gives them exactly the back exposure they are seeking.",
         "answer_line": "Turn in, block the underhook",
         "distractors": {
@@ -592,7 +596,8 @@
           "trap": [
             "Roll away to hide your back"
           ]
-        }
+        },
+        "id": "fc2f6b44"
       }
     ],
     "training_progressions": [

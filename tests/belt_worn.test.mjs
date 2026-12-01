@@ -127,7 +127,7 @@ function passCheckpoint(a, beltId, unitId) {
 function stageDecks(a, n, st) {
   for (const key of Object.keys(DECKS).slice(0, n)) {
     a.stage[key] = {};
-    for (const c of DECKS[key].cards) a.stage[key][a.qhash(c.q)] = st;
+    for (const c of DECKS[key].cards) a.stage[key][a.cardKey(c)] = st;
   }
   a._publishKnowledge("test-stage");
 }

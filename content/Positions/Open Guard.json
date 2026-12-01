@@ -538,7 +538,7 @@
     ],
     "flashcards": [
       {
-        "question": "Passing open guard, they start setting sleeve grips for spider guard - how do you respond?",
+        "question": "Open Guard top, they start spider guard sleeve grips: what do you do?",
         "answer": "Immediately address the grip by stripping it with a two-on-one break or circling your arm out before they can establish full bicep control. If they complete the grip, lower your elbow toward your hip to reduce their leverage, step back to create slack in your arm, and work to break the grip systematically rather than pulling straight back against their control.",
         "answer_line": "Strip grip before it's locked in",
         "distractors": {
@@ -549,10 +549,11 @@
           "trap": [
             "Pull arm straight back to escape"
           ]
-        }
+        },
+        "id": "c65c3fb8"
       },
       {
-        "question": "What are the essential grip priorities for maintaining passing pressure in open guard top?",
+        "question": "Open Guard top: what is your grip order for passing pressure?",
         "answer": "Control opponent's legs through pant grips at the knees or ankles as first priority, preventing them from establishing hooks or frames. Secondary priority is controlling their upper body through collar grip or head control to prevent them from sitting up. The combination of leg control and upper body pressure creates the foundation for all passing sequences.",
         "answer_line": "Pants first, then upper body",
         "distractors": {
@@ -563,10 +564,11 @@
           "trap": [
             "Smash chest down, ignore legs"
           ]
-        }
+        },
+        "id": "4757ccb4"
       },
       {
-        "question": "How do you shut down the primary sweep threat when opponent establishes butterfly hooks?",
+        "question": "Open Guard top, butterfly hooks: how do you stop their main sweep?",
         "answer": "Drive your hips back and down to flatten your center of gravity below their hooks, making elevation extremely difficult. Simultaneously control their near sleeve or wrist to prevent the underhook that powers butterfly sweeps. Apply forward shoulder pressure while keeping your hips heavy and low - this removes the space they need to elevate you.",
         "answer_line": "Hips low, control the sleeve",
         "distractors": {
@@ -577,10 +579,11 @@
           "trap": [
             "Lean back to create space"
           ]
-        }
+        },
+        "id": "9ad859f0"
       },
       {
-        "question": "They start recovering the De La Riva hook after you cleared it - how do you prevent that?",
+        "question": "De La Riva, they go to re-hook after you clear it: what stops it?",
         "answer": "Step your hooked leg backward immediately while maintaining control of their hooking leg with your hands. Push their knee across their centerline with your grip hand and shift your hips away from the recovering hook. Circling to the outside rather than driving forward prevents re-establishment and opens leg drag or toreando opportunities.",
         "answer_line": "Step back, push knee across",
         "distractors": {
@@ -591,10 +594,11 @@
           "trap": [
             "Yank leg straight up to clear"
           ]
-        }
+        },
+        "id": "e4a77088"
       },
       {
-        "question": "What weight distribution fundamentals maintain your passing position against constant framing?",
+        "question": "Open Guard top, they keep framing: how do you apply your weight?",
         "answer": "Keep your hips low and center of gravity over your base while distributing weight through your toes for mobility. Avoid putting weight on your hands as this allows opponent to redirect you. Apply pressure diagonally downward through your shoulder or chest rather than straight down, which creates angles that are harder to frame against and facilitates lateral passing movement.",
         "answer_line": "Diagonal pressure, weight on toes",
         "distractors": {
@@ -605,10 +609,11 @@
           "trap": [
             "Post heavy on both palms"
           ]
-        }
+        },
+        "id": "3940f2c7"
       },
       {
-        "question": "Your pass is partly stopped and they start recovering guard - how do you keep control?",
+        "question": "Guard pass stalls, they start recovering: how do you keep control?",
         "answer": "Immediately establish a new connection point before they complete guard recovery - hip control, collar grip, or pant grip. Rather than resetting completely, transition to headquarters position or leg weave to maintain passing pressure. Keep your chest connected to their body and circle toward their back rather than retreating, which allows them to fully re-establish guard structure.",
         "answer_line": "New grip now, circle to back",
         "distractors": {
@@ -619,10 +624,11 @@
           "trap": [
             "Dive chest-first over their legs"
           ]
-        }
+        },
+        "id": "ee034d5e"
       },
       {
-        "question": "What grip fighting sequence should you use when opponent has both sleeve grips established?",
+        "question": "Open Guard top, they have both sleeves: how do you break the grips?",
         "answer": "Address one grip at a time using two-on-one breaks, starting with the grip that most threatens your posture. Circle your wrist out while pushing their grip hand toward their centerline. Once free, immediately re-establish your own grip before addressing the second. Never try to break both simultaneously as this compromises your base and allows them to off-balance you.",
         "answer_line": "Break one grip at a time",
         "distractors": {
@@ -633,10 +639,11 @@
           "trap": [
             "Break both grips simultaneously"
           ]
-        }
+        },
+        "id": "5f3d5c9b"
       },
       {
-        "question": "How do you manage energy expenditure during extended guard passing sequences?",
+        "question": "Open Guard top: how do you save energy in a long passing battle?",
         "answer": "Use strategic pressure and body positioning rather than explosive movements. Let gravity do work by positioning your weight on top of their frames rather than fighting against them. Commit to passes fully rather than half-attempts that waste energy. Recognize when to reset to a stable headquarters position rather than continuously forcing through strong defensive structures.",
         "answer_line": "Weight, not explosive bursts",
         "distractors": {
@@ -647,7 +654,8 @@
           "trap": [
             "Force through every strong frame"
           ]
-        }
+        },
+        "id": "0d121500"
       }
     ],
     "clips": [
@@ -1277,7 +1285,7 @@
     ],
     "flashcards": [
       {
-        "question": "In open guard, they drive forward with shoulder pressure - what hip adjustment holds your guard?",
+        "question": "Open Guard, shoulder pressure drives in: how do you move your hips?",
         "answer": "Hip escape diagonally away from the pressure while keeping one foot on their hip and a frame on their knee or thigh. Never stay flat when pressure comes — angle your body to create space and prevent being flattened. This diagonal escape creates the space needed to insert hooks or establish a specific guard variation.",
         "distractors": {
           "plausible": [
@@ -1288,10 +1296,11 @@
             "Flatten out and turtle up"
           ]
         },
-        "answer_line": "Hip escape diagonally, frame knee"
+        "answer_line": "Hip escape diagonally, frame knee",
+        "id": "06dc44bb"
       },
       {
-        "question": "Which connection points maintain open guard control against a standing opponent?",
+        "question": "Open Guard, they stand: what connections keep you in control?",
         "answer": "Maintain at least two connections: one on their lower body (foot on hip, de la riva hook, or shin frame) and one on their upper body (collar, sleeve, or wrist). Without both connections the opponent can advance freely. The feet manage distance while the hands control their posture and movement direction.",
         "distractors": {
           "plausible": [
@@ -1302,10 +1311,11 @@
             "Let go of hands, hook both legs"
           ]
         },
-        "answer_line": "One lower, one upper connection"
+        "answer_line": "One lower, one upper connection",
+        "id": "b22c788c"
       },
       {
-        "question": "How do you shut down a toreando pass attempt when opponent grabs your pants at the knees?",
+        "question": "Toreando, they grab your pants at the knees: how do you shut it down?",
         "answer": "Immediately grip their sleeves or wrists to prevent them from redirecting your legs. Keep your knees pointed at them rather than allowing them to be pushed to one side. If they begin the lateral movement, follow with your hips and establish a hook on their near leg. The key is preventing the angle creation by keeping your legs between you and them.",
         "answer_line": "Grip sleeves, knees facing them",
         "distractors": {
@@ -1316,10 +1326,11 @@
           "trap": [
             "Turtle to your knees to stand"
           ]
-        }
+        },
+        "id": "b958b8fe"
       },
       {
-        "question": "They strip your collar grip but keep pant control - what recovery prevents the pass?",
+        "question": "Open Guard, they strip your collar grip but hold your pants: what now?",
         "answer": "Establish a new connection point immediately - either re-grip the collar from a different angle, control their same-side sleeve, or frame on their shoulder with your hand. Simultaneously create distance with your feet by pushing on their hips. Never allow them to have upper body freedom while controlling your legs - this is the passing configuration.",
         "answer_line": "New upper grip, push hips away",
         "distractors": {
@@ -1330,10 +1341,11 @@
           "trap": [
             "Give up upper body, defend legs"
           ]
-        }
+        },
+        "id": "c3b6f40d"
       },
       {
-        "question": "What weight distribution fundamentals allow you to maintain guard when being stacked?",
+        "question": "Open Guard, they stack you: how do you place your weight and body?",
         "answer": "Keep weight on your upper back and shoulders rather than rolling onto your neck. Post with one or both hands behind you to prevent being folded completely. Turn your body to the side rather than staying square - this makes stacking much more difficult and creates angles for guard retention or sweep opportunities.",
         "answer_line": "Weight on shoulders, turn sideways",
         "distractors": {
@@ -1344,10 +1356,11 @@
           "trap": [
             "Roll onto your neck to hold on"
           ]
-        }
+        },
+        "id": "6abd0a55"
       },
       {
-        "question": "How do you maintain control when your primary guard variation is being systematically dismantled?",
+        "question": "Open Guard, your main guard is breaking down: how do you keep control?",
         "answer": "Transition to a different guard variation before your current guard completely fails. Recognize early warning signs (losing key grips, opponent creating angle) and flow to complementary guards. For example, if spider guard grips are being stripped, transition to lasso or de la riva before losing all control. The transition itself can create sweep opportunities.",
         "answer_line": "Switch guards before this one fails",
         "distractors": {
@@ -1358,10 +1371,11 @@
           "trap": [
             "Turn belly-down to escape"
           ]
-        }
+        },
+        "id": "695a3497"
       },
       {
-        "question": "What framing priorities prevent opponent from achieving chest-to-chest pressure?",
+        "question": "Open Guard bottom: how do you frame to stop chest-to-chest pressure?",
         "answer": "Primary frame on their shoulder or bicep with your forearm - not extended arm. Secondary frame with your knee or shin across their hip line. Keep elbows tight to your body when framing to prevent kimura attacks. Create a structure that uses your skeleton's strength rather than muscular effort to maintain distance.",
         "answer_line": "Forearm frame, elbows tight",
         "distractors": {
@@ -1372,10 +1386,11 @@
           "trap": [
             "Push away with both arms straight"
           ]
-        }
+        },
+        "id": "8f556a3f"
       },
       {
-        "question": "How do you manage energy when defending sustained passing pressure for extended periods?",
+        "question": "Open Guard, long passing pressure: how do you save energy?",
         "answer": "Use efficient movements - small hip adjustments rather than large escapes when possible. Let your guard structure absorb pressure rather than fighting it directly. Threaten sweeps and submissions to force opponent to reset rather than continuously defending. Transition to half guard or closed guard periodically to recover if needed - these require less active maintenance.",
         "answer_line": "Small frames, threaten sweeps",
         "distractors": {
@@ -1386,7 +1401,8 @@
           "trap": [
             "Go flat and rest under them"
           ]
-        }
+        },
+        "id": "7c12e9b1"
       }
     ],
     "clips": [
@@ -1412,7 +1428,7 @@
   },
   "flashcards_position": [
     {
-      "question": "What structural configuration defines open guard and distinguishes it from closed guard?",
+      "question": "Open Guard: what leg setup sets it apart from closed guard?",
       "answer": "Open guard is any bottom guard where the legs remain unlocked and independently active rather than crossed and clamped around the opponent's torso. The legs function as separate frames and levers, using feet on hips, shins across thighs, or knees as barriers to manage the space between the two players. This trades the passive, self-sustaining security of a locked closed guard for mobility, angle creation, and a wider attacking menu. The defining tradeoff is that control must be continuously re-established rather than held by the mechanical lock of interlaced ankles.",
       "answer_line": "Legs unlocked, active frames",
       "distractors": {
@@ -1423,10 +1439,11 @@
         "trap": [
           "Let both legs lie flat and passive"
         ]
-      }
+      },
+      "id": "e7e64154"
     },
     {
-      "question": "Why is open guard considered a dynamic position that cannot be held statically?",
+      "question": "Open Guard: why can't you hold it by staying still?",
       "answer": "Open guard has no mechanical lock, so control exists only through active tension between the guard player's frames and the passer's advance. The moment either player stops adjusting, the balance of distance and angle shifts and control transfers to whoever is moving. Both players must therefore read and react within a two-to-three second window, constantly repositioning feet, grips, and hips. This is why open guard is more energy-intensive than closed guard and rewards the player with superior movement and pattern recognition.",
       "distractors": {
         "plausible": [
@@ -1437,7 +1454,8 @@
           "Stop moving to save energy"
         ]
       },
-      "answer_line": "No lock, only active tension"
+      "answer_line": "No lock, only active tension",
+      "id": "aab2b09e"
     },
     {
       "question": "What are the primary control points shared by both players in an open guard exchange?",

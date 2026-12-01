@@ -60,7 +60,7 @@ test("a reordered due subset uses question identity, then permits its next-day r
   a.day++;
   mini(a, [cards[0]]); a._miniReg.s0.enter(); a._miniReg.s0.enter();
   assert.equal(a.prep["Move|Defender"], 3);
-  assert.equal(a.srs["Move|Defender"][a.qhash(cards[0].q)][2], 101);
+  assert.equal(a.srs["Move|Defender"][a.cardKey(cards[0])][2], 101);
 });
 
 test("a still-mounted question can be reviewed after midnight; failure resolves today's due obligation", () => {

@@ -94,10 +94,10 @@ test("lapsed returner: daily counter restarts clean â€” 0 at boot, study grade â
     const a = (window as any).__neural;
     for (const c of a.deck || []) {
       if (!(skip as string[]).includes(c.q)) {
-        a.presentCard(a.qhash(c.q));
+        a.presentCard(a.cardKey(c));
         a.drillReveal();
         a.recallGrade(true);
-        return a.qhash(c.q);
+        return a.cardKey(c);
       }
     }
     return null;
