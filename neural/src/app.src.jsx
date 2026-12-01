@@ -6960,7 +6960,9 @@ class Component extends DCLogic {
       this._epochDay(), this._giMode || "gi", this.startFrom(),
       this.practiceGoal(), this._gameplanContextKey || ""]);
   }
-  planSummary() {
+  // `count`: only the plan's counts are read (the drawer row; the warm-up after an answer): the value is never read, only seen
+  // to be priced for this mastery (practice-queue.src.js, `lazy` 2)
+  planSummary(count) {
     if (!this._gameplanRuntime) return null;
     // EVERYTHING OPENS (U163 c, owner, 13 Nov): new cards come from every family. Until v1.270.0 a deck outside the worn
     // belt's families got no headroom (and a plan built with no curriculum said so once, `practice_belt_unfiltered`); the
@@ -6977,7 +6979,14 @@ class Component extends DCLogic {
       provider: this._gameplanProvider, fallback: this._gameplanWeakFallback(),
       // the rating's live set, only when it is already in hand (never fetched for this): a question its deck no longer has
       // is dropped and counted, and only a card known to be answerable takes one of the guard's places (ANKI1-R1, finding 2)
-      worth: { game, seats: this._practiceSeats(game), stage: this.stage, live: this._ratingLiveNow(),
+      // THE VALUE ORDER (v1.340.0, the owner's U230 c / U243): new things by how much a right answer raises the chance of winning a
+      // roll from standing (practice-queue.src.js `ngPracticeValue`, FLOW's adjoint): the FLOW score already built above for the
+      // weak spots (its kernel, and the player's own policy once they have rolled), and the game's mastery, moves included.
+      // LAZY: no plan ever solves inside the call that asked (a tap, the row's count); a value not yet priced for this mastery
+      // is the traffic order now, said, and its solves run after the frame; `ready` repaints when they are in
+      worth: { game, seats: this._practiceSeats(game), stage: this.stage, live: this._ratingLiveNow(), flow: this.flowScore(), mastery: (k) => this.mastery(k),
+        // `ready`: the solves are in; the plan is built here, after the frame, so the tap that opens it finds it made
+        lazy: count ? 2 : 1, ready: () => { this.planSummary(); this._refreshGameplanUI(); },
         // L2: the moves record and the seats its moves are asked at; never on "Multiple choice" (`_asksMoves`)
         ...(this._asksMoves() ? { moves: this.moves || {}, moveSeats: this._practiceSeatsAt.mseats, movesRev: this._movesRev || 0 } : {}) } });
     if (plan.orderStatus !== "ok" && this._orderBeat !== plan.orderStatus) { this._orderBeat = plan.orderStatus; this.fx("practice_order_fallback", { reason: plan.orderStatus }); }
@@ -7095,6 +7104,9 @@ class Component extends DCLogic {
       if (this.__ngDestroyed) return;
       this._paintTrain(); this._paintBadge();
       const s = this._session;
+      // an answer in a session changes mastery: ask for the plan here, after the frame, so the value warms up off the tap
+      // (v1.340.0) and "Keep practising" finds it priced
+      if (s && s.practice && this._gameplanRuntime) this.planSummary(1);
       if (s && (s.plan || s.review) && this._sessionInline()) {
         if (s.practice && !s.keys.length && this._gameplanRuntime) this._afterPress(() => {
           if (this._session === s && !s.keys.length) this._practiceAppend(s, this.planSummary());
@@ -9657,7 +9669,7 @@ class Component extends DCLogic {
     box = box || this.drillRef?.current?.querySelector("[data-explore-stats]");
     const pr = box && box.querySelector('[data-b="due"]'); if (!pr) return;
     this._ensureGameplanClock();
-    const plan = this.planSummary(), t = this.practiceToday();
+    const plan = this.planSummary(1), t = this.practiceToday();
     box.setAttribute("data-gameplan-status", this._gameStudyState?.phase || (plan ? plan.status : this._gameplanLoadState || "not-loaded"));
     if (plan) pr.setAttribute("data-new", plan.fresh.length); else pr.removeAttribute("data-new");
     // "N DUE" LEFT THE DRAWER (owner U171 a, 13 Nov): the owed pile is no longer the day's debt, so the row and its tooltip

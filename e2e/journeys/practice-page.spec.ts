@@ -647,11 +647,12 @@ test("P1-F: one owed card, one stripe and an unplanned visit read as plain count
     // until v1.278.0 the landed plan read "1 card to review across 1 technique · N new across K techniques, weakest first";
     // the untouched queue now becomes the worth plan whole (U171 a), and its count line prints the plan's own figures
     await expect.poll(() => page.evaluate(() => (window as any).__neural._session?.plan?.order || null)).toBe("worth");
-    const p = await page.evaluate(() => { const p = (window as any).__neural._session.plan; return { n: p.visits.length, due: p.dueCards, fresh: p.newCards }; });
+    const p = await page.evaluate(() => { const p = (window as any).__neural._session.plan; return { n: p.visits.length, due: p.dueCards, fresh: p.newCards, byValue: !!(p.value && p.value.status === "ok") }; });
     // ANKI1: new cards only when nothing is due (until then "N new, by how often they come up in your rolls and how close you are
     // to forgetting them")
     await expect(count).toHaveText(p.n + (p.n === 1 ? " position: " : " positions: ") + (p.due ? p.due + (p.due === 1 ? " card" : " cards") + " to review \u00b7 " : "") +
-      (p.fresh ? p.fresh + " new, by how often they come up in your rolls" : "new cards come when nothing is due"));
+      // BLEND1 (v1.313.0): new cards that came by value say so; a plan priced without FLOW (cold) keeps the traffic words
+      (p.fresh ? p.fresh + (p.byValue ? " new, by how much they raise your win chance" : " new, by how often they come up in your rolls") : "new cards come when nothing is due"));
   } finally { release(); }
 });
 

@@ -861,8 +861,8 @@ reader's early-only search, adding about a day per on-time answer as a card ages
 **Practice is one session** (v1.278.0, U171 a).
 It asks what is due first, position by position, worth most first (`practice-queue.src.js`), at most 6 a visit;
 the 3 due longest come every session (an untouched one planned before the live set lands is replanned:
-`_practiceGuard`). A new card comes only when nothing due in this ruleset is left (a card it hides waits
-in “Everything owed, oldest first”). A place's moves come first, as a cloze (L2; not on
+`_practiceGuard`). New cards come only when nothing due in this ruleset is left, by win-chance gain from standing (a hidden card
+waits in “Everything owed, oldest first”). A place's moves come first, as a cloze (L2; not on
 “Multiple choice”). The default goal is 20 (`dailyGoal`); it counts distinct graded questions and
 asked moves, mistakes included, once a day. Reveal earns nothing. With no game or answer yet, today's order serves, reviews
 first, and says so. “Keep practising” deals the next round into
