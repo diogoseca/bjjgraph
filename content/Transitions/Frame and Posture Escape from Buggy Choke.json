@@ -344,7 +344,8 @@
       },
       {
         "question": "Does interrupting one grip complete the escape from Buggy Choke?",
-        "answer": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed."
+        "answer": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed.",
+        "answer_line": "The remaining body and leg controls"
       }
     ],
     "training_progressions": [

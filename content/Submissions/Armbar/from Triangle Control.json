@@ -236,7 +236,8 @@
       },
       {
         "question": "Does entering Armbar from Triangle Control complete the submission?",
-        "answer": "No. The attacker must still finish, and the defender can respond."
+        "answer": "No. The attacker must still finish, and the defender can respond.",
+        "answer_line": "You must still finish it"
       },
       {
         "question": "What must be released when a partner taps during Armbar from Triangle Control?",
