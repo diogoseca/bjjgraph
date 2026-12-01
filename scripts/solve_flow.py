@@ -66,6 +66,14 @@ M_CAP = 0.15
 
 # `moveChance`'s clamp, app.src.jsx.
 P_LO, P_HI = 0.05, 0.95
+# YOUR DEFENCE OF A SUBMISSION (v1.340.0, BLEND1; the owner's U244 note, 1 Dec 2026: an escape must earn its place by how
+# likely you are to be there times how much escaping changes the result, "a chink in your armor"). The game prices it: when
+# the opponent goes for a finish, your escape chance is `ngKnowledgeEscapeChance` = 1 - the finish's rate + your mastery of
+# its Defender deck (the app's `defendKeyFor`), clamped to [0.08, 0.92]. So here the opponent's finish lands with its
+# authored rate LESS your mastery of that deck, never below 0.08 (the game's 0.92 escape ceiling) and never above the authored
+# rate: at mastery 0 every number is the one before v1.340.0. The JS kernel (neural/src/flow.src.js, NG_FLOW_DEF_LO) is the
+# same rule; tests/flow.test.mjs compares the two deck by deck.
+DEF_LO = 0.08
 
 
 # --------------------------------------------------------------------------- #
@@ -168,6 +176,21 @@ class Flow:
                 row.append(self._deck(k) if k else -1)
             self.tech_deck.append(row)
 
+        # YOUR DEFENCE (v1.340.0): the Defender deck of every finish the OPPONENT can go for at a priced state, registered where
+        # its drilling can move the finish (an authored rate above the floor): a deck that cannot move would be a registered
+        # deck with no gradient, which the coverage floor below rightly refuses
+        self.def_deck: list[list[int]] = []
+        for i, s in enumerate(self.states):
+            row = []
+            for a in self.model.opp_hands[i]:
+                k = -1
+                if s in priced and a.cat == "submissions" and a.p > DEF_LO:
+                    node = graph["submissions"].get(a.target + "/attacker")
+                    if node:
+                        k = self._deck(node["name"] + "|Defender")
+                row.append(k)
+            self.def_deck.append(row)
+
         # authored policy, renormalised per state (graph.json is exact; belt and braces)
         self.att = []
         for i in range(self.n):
@@ -224,6 +247,21 @@ class Flow:
             return P_HI, 0.0
         return raw, 1.0
 
+    def p_opp(self, m, i: int, t: int):
+        """
+        The opponent's move t at state i, as the game deals it against YOUR defence: a finish lands with its authored rate less
+        your mastery of its Defender deck (see DEF_LO). Returns (p, dp) with dp = dp/dm of that deck: -1, or 0 at the floor and
+        for every other move (its rate is not something you drill).
+        """
+        p0 = self.model.opp_hands[i][t].p
+        k = self.def_deck[i][t]
+        if k < 0:
+            return p0, 0.0
+        raw, floor = p0 - m[k], min(p0, DEF_LO)
+        if raw <= floor:
+            return floor, 0.0
+        return raw, -1.0
+
 
 # --------------------------------------------------------------------------- #
 # backward: policy evaluation
@@ -238,7 +276,9 @@ def backward(fl: Flow, m, lam=2.0, H=FLOW_H, pi=None, keep_ab=False):
     always samples the authored distribution: their rates are not something you drill.
 
     Returns (Vw, Vl, Uw, Ul, AB) with AB[ply][state][action] = (A, B) in V units when
-    `keep_ab` -- ply 1 is the first computed, ply H the last (the one V0 reads).
+    `keep_ab` -- ply 1 is the first computed, ply H the last (the one V0 reads). With `keep_ab` the OPPONENT's branch values
+    ride along, AB[ply] being (mine, theirs) from v1.340.0: theirs[state][action] = (S, M), the value to YOU of their success
+    and of their miss, which your defence trades between (`p_opp`).
     """
     n = fl.n
     P = pi if pi is not None else fl.att
@@ -254,6 +294,7 @@ def backward(fl: Flow, m, lam=2.0, H=FLOW_H, pi=None, keep_ab=False):
         # ---- THEIR turn: reads V[m-1] only, so it is well founded before mine
         nUw = [0.0] * n
         nUl = [0.0] * n
+        opp_ab = [None] * n if keep_ab else None
         for i in range(n):
             hand = fl.theirs[i]
             if not hand:
@@ -265,24 +306,34 @@ def backward(fl: Flow, m, lam=2.0, H=FLOW_H, pi=None, keep_ab=False):
                 continue
             oppacts = fl.model.opp_hands[i]
             w = l = 0.0
+            opp_row = [] if keep_ab else None
             for t, br in enumerate(hand):
                 a = oppacts[t]
+                p, _dp = fl.p_opp(m, i, t)
                 aw = al = 0.0
-                for bw, cells in ((a.p, br[0]), (1.0 - a.p, br[1])):
+                bvals = []
+                for bw, cells in ((p, br[0]), (1.0 - p, br[1])):
+                    cw_w = cw_l = 0.0
+                    for cw, kind, j, _keeps in cells:
+                        if kind is W:         # THEY win -> I lose
+                            cw_l += cw
+                        elif kind is L:
+                            cw_w += cw
+                        elif j >= 0:
+                            cw_w += cw * pVw[j]
+                            cw_l += cw * pVl[j]
+                    bvals.append((cw_w, cw_l))
                     if bw <= 0.0 or not cells:
                         continue
-                    for cw, kind, j, _keeps in cells:
-                        x = bw * cw
-                        if kind is W:         # THEY win -> I lose
-                            al += x
-                        elif kind is L:
-                            aw += x
-                        elif j >= 0:
-                            aw += x * pVw[j]
-                            al += x * pVl[j]
+                    aw += bw * cw_w
+                    al += bw * cw_l
                 w += a.weight * aw
                 l += a.weight * al
+                if keep_ab:
+                    opp_row.append((bvals[0][0] - lam * bvals[0][1], bvals[1][0] - lam * bvals[1][1]))
             nUw[i], nUl[i] = w, l
+            if keep_ab:
+                opp_ab[i] = opp_row
         Uw, Ul = nUw, nUl
 
         # ---- MY turn: may read U[m] at the SAME horizon (the free stay-put ply)
@@ -330,7 +381,7 @@ def backward(fl: Flow, m, lam=2.0, H=FLOW_H, pi=None, keep_ab=False):
                 ab_ply.append(ab_row)
         Vw, Vl = nVw, nVl
         if keep_ab:
-            AB.append(ab_ply)
+            AB.append((ab_ply, opp_ab))
 
     return Vw, Vl, Uw, Ul, AB
 
@@ -454,7 +505,7 @@ def adjoint(fl: Flow, m, lam=2.0, H=FLOW_H, pi=None, d0=None):
         rhoV[H][i] = d[i]
 
     for ply in range(H, 0, -1):
-        ab_ply = AB[ply - 1]
+        ab_ply, opp_ab = AB[ply - 1]
         rv = rhoV[ply]
         # ---- 1. distribute rho_V[ply]
         for i in range(n):
@@ -504,7 +555,11 @@ def adjoint(fl: Flow, m, lam=2.0, H=FLOW_H, pi=None, d0=None):
                 w = r * a.weight
                 if w == 0.0:
                     continue
-                for bw, cells in ((a.p, br[0]), (1.0 - a.p, br[1])):
+                p, dp = fl.p_opp(m, i, t)
+                if dp:
+                    v_succ, v_miss = opp_ab[i][t]
+                    grad[fl.def_deck[i][t]] += w * (v_succ - v_miss) * dp   # YOUR DEFENCE: less of their success, more of their miss
+                for bw, cells in ((p, br[0]), (1.0 - p, br[1])):
                     if bw <= 0.0 or not cells:
                         continue
                     for cw, kind, j, _keeps in cells:
@@ -571,6 +626,13 @@ def selfcheck(fl: Flow, lam=2.0, H=FLOW_H, eps=1e-4, samples=8) -> int:
     # -- 1. the adjoint against finite differences -------------------------- #
     order = sorted(range(len(grad)), key=lambda k: -abs(grad[k]))
     picks = order[:samples // 2] + order[len(order) // 2: len(order) // 2 + samples // 2]
+    # v1.340.0: the opponent's-turn derivative (your defence) is its own code path, so its two largest decks are checked too
+    defs = [k for k in order if fl.deck_keys[k].endswith("|Defender")]
+    picks += [k for k in defs[:2] if k not in picks]
+    print("  defender decks registered: %d" % len(defs))
+    if not defs:
+        bad += 1
+        print("  FAIL no Defender deck registered -- your defence of a submission is priced nowhere")
     worst = 0.0
     for k in picks:
         mp, mm = list(zero), list(zero)
