@@ -59,9 +59,9 @@ test("a due card is asked FIRST on landing — any stage, before new cards", asy
     const q = cards[2].q;
     const today = a._epochDay();
     a.srs[key] = a.srs[key] || {};
-    a.srs[key][a.qhash(q)] = [today - 1, 3, today - 4]; // due yesterday, last seen 4 days ago
+    a.srs[key][a.cardKey(cards[2])] = [today - 1, 3, today - 4]; // due yesterday, last seen 4 days ago
     a.stage[key] = a.stage[key] || {};
-    a.stage[key][a.qhash(q)] = 3; // recall-proven — due-first must STILL ask it
+    a.stage[key][a.cardKey(cards[2])] = 3; // recall-proven — due-first must STILL ask it
     return { key, q, firstQ: cards[0].q };
   });
   expect(plant, "a deck with 3+ cards").toBeTruthy();
@@ -135,8 +135,8 @@ test("MC grades schedule too — and can no longer demote a recall-proven card",
     // recall-proven card
     a.stage[key] = { [qh]: 3 };
     // the exact write _mcAnswer makes on a correct answer (cap 2) + the schedule call
-    const st = a._bumpStage(key, card.q, 1, 2);
-    a._schedule(key, card.q, true);
+    const st = a._bumpStage(key, card, 1, 2);
+    a._schedule(key, card, true);
     return { stage: st, srs: a.srs[key] && a.srs[key][qh] };
   });
   // THE PREREQUISITE FIX: min(2, 3+1) used to write 2 over 3 — the belt dropped on a RIGHT
@@ -280,7 +280,7 @@ test("the maintenance surfaces: every due figure is the CARD count, and the sess
     const cards: Card[] = a._cardsOf(a.flashcards.decks[key]);
     let shared: Card | null = null, other: string | undefined;
     for (const c of cards) {
-      const list: string[] | null = a._sharedDecksFor(c.q, key);
+      const list: string[] | null = a._sharedDecksFor(c, key);
       if (list) { shared = c; other = list.find((k) => k !== key && a._cardsOf(a.flashcards.decks[k])); if (other) break; }
     }
     if (!shared || !other) return { ok: false as const, reason: "no shared card resident in a second deck" };

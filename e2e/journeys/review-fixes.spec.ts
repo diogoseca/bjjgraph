@@ -65,7 +65,7 @@ test("abandoned checkpoint does not contaminate the next deck or auto-pass the u
   for (let i = 0; i < 4; i++) {
     const mc = await page.evaluate(() => {
       const a = (window as any).__neural
-      for (const c of a.deck || []) if (a.mcClip(c.a) && a.cardStage(a._deckInfo.key, c.q) < 2) { a.presentCard(a.cardKey(c)); return a._mc }
+      for (const c of a.deck || []) if (a.mcClip(c.a) && a.cardStage(a._deckInfo.key, c) < 2) { a.presentCard(a.cardKey(c)); return a._mc }
       return null
     })
     if (!mc) break

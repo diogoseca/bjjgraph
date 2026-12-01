@@ -236,7 +236,7 @@ test("demoting recalled decks drops score and crowns while master-three, its rat
       const a = (window as any).__neural
       const stages: number[] = []
       for (const k of keys as string[])
-        for (const c of a._cardsOf(a.flashcards.decks[k]) || []) stages.push(a._bumpStage(k, c.q, -1))
+        for (const c of a._cardsOf(a.flashcards.decks[k]) || []) stages.push(a._bumpStage(k, c, -1))
       const snap = a._challengeSnapshot()
       return {
         stages,

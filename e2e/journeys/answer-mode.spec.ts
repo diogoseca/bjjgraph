@@ -130,13 +130,13 @@ for (const touch of [false, true]) {
       const { key, q } = await practiceCard(page)
       expect(key && q, "the open card is known").toBeTruthy()
       // right twice: stage 2 (the journeys' seam, the grade's arithmetic: two right answers)
-      await page.evaluate(([k, qq]) => { const a = (window as W).__neural; a._bumpStage(k, qq, 2, 2); a.renderSession() }, [key, q])
+      await page.evaluate(([k, qq]) => { const a = (window as W).__neural, c = (a._cardsOf(a.flashcards.decks[k]) || []).find((x: W) => x.q === qq) || qq; a._bumpStage(k, c, 2, 2); a.renderSession() }, [key, q])
       await expect(page.locator(open + " [data-practice-mc-opt]"), "a card right twice asks front and back").toHaveCount(0)
       await press(page, "[data-master-bar] [data-mini-reveal]", "Reveal", touch)
       await press(page, "[data-master-bar] [data-mini-again]", "Again (a miss)", touch)
       const after = await page.evaluate(([k, qq]) => {
-        const a = (window as W).__neural, day = a._epochDay(), qh = a.qhash(qq)
-        return { stage: a.cardStage(k, qq), row: a.srs[k][qh], day, mc: a._cardAsksMc(k, { q: qq }) }
+        const a = (window as W).__neural, day = a._epochDay(), c = (a._cardsOf(a.flashcards.decks[k]) || []).find((x: W) => x.q === qq) || { q: qq }, qh = a.cardKey(c)
+        return { stage: a.cardStage(k, c), row: a.srs[k][qh], day, mc: a._cardAsksMc(k, c) }
       }, [key, q])
       expect(after.stage, "the floor: a miss at 2 keeps 2").toBe(2)
       expect(after.row, "the miss still resets its schedule: due tomorrow").toEqual([after.day + 1, 1, after.day])
@@ -193,7 +193,7 @@ test("Practice: a stored Recall asks a new card front and back; a stored Multipl
   await expect(page.locator("[data-master-bar] [data-mini-reveal]"), "Recall: a new card asks front and back").toHaveText(/Reveal/)
   await expect(page.locator(open + " [data-practice-mc-opt]")).toHaveCount(0)
   const { key, q } = await practiceCard(page)
-  await page.evaluate(([k, qq]) => { const a = (window as W).__neural; a.set("mcMode", "mc"); a._bumpStage(k, qq, 2, 2); a.renderSession() }, [key, q])
+  await page.evaluate(([k, qq]) => { const a = (window as W).__neural, c = (a._cardsOf(a.flashcards.decks[k]) || []).find((x: W) => x.q === qq) || qq; a.set("mcMode", "mc"); a._bumpStage(k, c, 2, 2); a.renderSession() }, [key, q])
   await expect(page.locator(open + " [data-practice-mc-opt]"), "Multiple choice: a card right twice still asks multiple choice").toHaveCount(3, { timeout: 20_000 })
 })
 
@@ -209,7 +209,7 @@ test("a roll: a stored Recall asks even a new card front and back; a stored Mult
   const reask = () => page.evaluate(() => {
     const a = (window as W).__neural
     const q = a._landQ
-    a._bumpStage(q.key, q.card.q, 2, 2)
+    a._bumpStage(q.key, q.card, 2, 2)
     const proven = q.card.q
     // the app hands `_cardDue` the card since v1.303.0 (CARD1-S2, `cardKey`): a text from an older caller still reads
     a._cardDue = (_k: string, qq: any) => (qq && typeof qq === "object" ? qq.q : qq) === proven
@@ -259,8 +259,8 @@ test("a question right twice in one deck asks front and back in every deck that 
   expect(await show(), "premise: the study view shows the shared question").toBe(true)
   await expect(page.locator(".ng-drill [data-mc-opt]"), "premise: unproven, the other deck asks it as multiple choice").toHaveCount(3, { timeout: 20_000 })
   // right twice in the first deck only: the stage is written there (the grade's own bucket)
-  await page.evaluate(({ A, q }) => (window as W).__neural._bumpStage(A, q, 2, 2), sh!)
-  expect(await page.evaluate(({ A, B, q }) => { const a = (window as W).__neural; return [a.cardStage(A, q), a.cardStage(B, q)] }, sh!), "premise: the stage lives in the first deck").toEqual([2, 0])
+  await page.evaluate(({ A, qh }) => { const a = (window as W).__neural; return a._bumpStage(A, (a._cardsOf(a.flashcards.decks[A]) || []).find((x: W) => a.cardKey(x) === qh), 2, 2) }, sh!)
+  expect(await page.evaluate(({ A, B, qh }) => { const a = (window as W).__neural; return [a.cardStage(A, { k: qh }), a.cardStage(B, { k: qh })] }, sh!), "premise: the stage lives in the first deck").toEqual([2, 0])
   await page.evaluate(() => (window as W).__neural.closeStudy?.())
   expect(await show()).toBe(true)
   await expect(page.locator(".ng-drill [data-reveal]"), "front and back in the deck that shares it").toBeVisible({ timeout: 20_000 })
@@ -280,7 +280,7 @@ test("the study view: Space on a multiple-choice card reveals nothing and grades
   await page.evaluate((k) => (window as W).__neural.openStudy(k), key)
   await expect(page.locator(".ng-drill [data-mc-opt]"), "nothing stored: Auto, a new card asks multiple choice").toHaveCount(3, { timeout: 20_000 })
   const read = () => page.evaluate(() => { const a = (window as W).__neural, c = a.deck[a.deckIdx]
-    return { stage: a.cardStage(a._deckInfo.key, c.q), attempts: Object.keys(a._knowledgeAttempts || {}).length, revealed: !!a.revealed, done: a.practiceToday().done } })
+    return { stage: a.cardStage(a._deckInfo.key, c), attempts: Object.keys(a._knowledgeAttempts || {}).length, revealed: !!a.revealed, done: a.practiceToday().done } })
   const before = await read()
   await page.evaluate(() => { const e = document.activeElement as HTMLElement | null; if (e && e.blur) e.blur() })   // Space goes to the app's key handler
   await page.keyboard.press("Space")
@@ -363,7 +363,7 @@ for (const touch of [false, true]) {
         return route.fallback()
       })
       const read = () => page.evaluate(() => { const a = (window as W).__neural, c = a.deck && a.deck[a.deckIdx]
-        return { attempts: Object.keys(a._knowledgeAttempts || {}).length, revealed: !!a.revealed, stage: c ? a.cardStage(a._deckInfo.key, c.q) : null } })
+        return { attempts: Object.keys(a._knowledgeAttempts || {}).length, revealed: !!a.revealed, stage: c ? a.cardStage(a._deckInfo.key, c) : null } })
       expect(await page.evaluate(({ key, qh }) => { const a = (window as W).__neural; a.openStudy(key); return a.presentCard(qh) }, { key: COLD_DECK, qh: cold!.qh }),
         "premise: the study view presents that card").toBe(true)
       const foot = page.locator(".ng-drill")
@@ -431,7 +431,7 @@ for (const touch of [false, true]) {
       const key = await page.evaluate(async () => {
         const a = (window as W).__neural, key = a.deckKeyFor(a.nodes[a.currentPos]).key
         await a.hydrateDeck(key)
-        for (const c of a._cardsOf(a.flashcards.decks[key]) || []) a._bumpStage(key, c.q, 2, 2)
+        for (const c of a._cardsOf(a.flashcards.decks[key]) || []) a._bumpStage(key, c, 2, 2)
         return key
       })
       const goal = () => page.evaluate(() => (window as W).__neural.challengeProgress("white.recall").done)

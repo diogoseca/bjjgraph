@@ -101,7 +101,7 @@ test("near-fresh player: first mastery is minted only at the 3rd distinct recall
     for (let i = 0; i < 3; i++) {
       a.prep[k] = (a.prep[k] || 0) + 1
       // mirror the MC cap (_mcAnswer bumps with cap 2): stage can never cross the recall gate via MC.
-      a._bumpStage(k, card.q, 1, 2)
+      a._bumpStage(k, card, 1, 2)
       a.noteCardDone(card, k)
     }
     ;(a as any).__probeQh = qh // stash for the stage read below (structural, not content)
