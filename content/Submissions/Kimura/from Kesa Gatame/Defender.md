@@ -50,7 +50,7 @@ description: "Complete defense guide for the Kimura from Kesa Gatame covering re
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do you recognize a Kesa Gatame Kimura setup before the grip is locked?",
+      "name": "Kesa Gatame Kimura, defending: what do you feel before the grip locks?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The primary recognition cues are: increased chest and shoulder pressure on your face as the opponent redistributes weight, loosening of the headlock arm as they prepare to release it, and their other hand tightening on your near wrist or forearm. The opponent's body may also rotate slightly to face your arm rather than maintaining standard Kesa Gatame angle. Recognizing these cues gives you the critical window to establish defensive grips before the figure-four is locked."
@@ -66,7 +66,7 @@ description: "Complete defense guide for the Kimura from Kesa Gatame covering re
     },
     {
       "@type": "Question",
-      "name": "What defensive options are available against the Kimura from Kesa Gatame at each stage?",
+      "name": "Kesa Gatame, Kimura figure-four set: what do you do to stop rotation?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Before the grip change: keep elbows tight to body to prevent arm isolation. During the grip transition: bridge into opponent to exploit the temporary loss of head control. After figure-four is established: immediately clasp hands together or grab your belt to prevent rotation. During early rotation: straighten arm forcefully or turn into opponent to reduce available rotational range. Once rotation is past midpoint: tap immediately, as defensive options are exhausted and injury risk becomes severe."
@@ -74,7 +74,7 @@ description: "Complete defense guide for the Kimura from Kesa Gatame covering re
     },
     {
       "@type": "Question",
-      "name": "Why is turning into them better than turning away when defending the Kesa Gatame Kimura?",
+      "name": "Kesa Gatame Kimura, defending: why turn into them rather than away?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Turning into the opponent reduces the available rotational range for the shoulder lock by changing the angle between your torso and arm. When you turn toward them, your body follows the direction of the forced rotation, effectively reducing the relative rotation at the shoulder joint. Turning away actually increases the rotational stress on the shoulder because your body moves opposite to the forced direction. Additionally, turning in disrupts the opponent's perpendicular angle and can create scramble opportunities."

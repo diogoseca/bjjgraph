@@ -56,7 +56,7 @@ description: "How to continue your takedown against a sprawl in BJJ. Recognition
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Your double is sprawled on and chest pressure collapses your posture: first priority?",
+      "name": "Sprawled on, chest pressure collapses your posture: what first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Your first priority is to tuck your chin tightly to your chest and bring your elbows close to your body to protect your neck from submission attempts. The opponent's immediate goal after sprawling is to establish front headlock control and attack with guillotines, darce chokes, or anacondas. If your neck is exposed during this transition, you are likely to be caught in a choke before you can execute any recovery. Secure the chin tuck first, then assess your remaining grip connections and available recovery options."
@@ -64,7 +64,7 @@ description: "How to continue your takedown against a sprawl in BJJ. Recognition
     },
     {
       "@type": "Question",
-      "name": "After your shot is stuffed, when should you re-shoot rather than fight from underneath?",
+      "name": "Shot stuffed: when do you re-shoot rather than fight from underneath?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Re-shooting is best attempted when you can create enough separation to stand up and the opponent has not yet locked up a front headlock grip. The window typically exists in the first two to three seconds after the sprawl lands, before the opponent transitions their hands from the mat to your head and neck. If you can push off their hips, circle away, and stand to an athletic stance, an immediate re-shot catches them while they are still recovering from the sprawl position. If the opponent already has front headlock grips, attempting to disengage and re-shoot is dangerous because they will snap you down as you try to stand."
@@ -72,7 +72,7 @@ description: "How to continue your takedown against a sprawl in BJJ. Recognition
     },
     {
       "@type": "Question",
-      "name": "How do you convert a stuffed double leg into a single leg finish after being sprawled on?",
+      "name": "Stuffed double leg: how do you turn it into a single leg finish?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When your double leg is sprawled, immediately redirect by releasing one leg and tightening your grip on the other. Change your angle by stepping your outside foot to the far side of their body while driving your head across to the opposite hip. This converts the straight-line double leg into an angled single leg that is much harder to defend with a sprawl alone. Drive laterally rather than forward, using the new angle to off-balance them in a direction their sprawl does not defend. From there, use standard single leg finishes such as the trip, the run the pipe, or the dump."
@@ -80,7 +80,7 @@ description: "How to continue your takedown against a sprawl in BJJ. Recognition
     },
     {
       "@type": "Question",
-      "name": "They stuff your shot and circle for a front headlock: what must you prevent most?",
+      "name": "Sprawl, they circle for a front headlock: what must you prevent most?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The most critical thing to prevent is allowing the opponent to get their arm deep around your neck while simultaneously controlling your far shoulder. This dual control is what makes front headlock dangerous, because it locks you in place and sets up all their submission chains. Use your hands to fight their incoming arm at the wrist or elbow, preventing them from threading under your chin. Simultaneously, circle in the opposite direction from where they are stepping to deny them the angle they need. If you can prevent the neck grip from being established, the front headlock remains loose and your escape options stay viable."
@@ -88,7 +88,7 @@ description: "How to continue your takedown against a sprawl in BJJ. Recognition
     },
     {
       "@type": "Question",
-      "name": "After being sprawled on, when is pulling guard right instead of fighting for the takedown?",
+      "name": "Sprawled on, standing: when is pulling guard right over fighting on?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Pulling guard is the correct response when the opponent has consolidated front headlock control with deep grips and active submission threats, making continued standing engagement more dangerous than conceding bottom position. Specifically, if their arm is already deep around your neck and their chest pressure is heavy, attempting to fight through creates high risk of guillotine or darce finishes. In this scenario, sitting through to closed guard or half guard while controlling their arms neutralizes the front headlock threats and puts you in a guard position you can work from. However, pulling guard should be a last resort when other recovery options have failed, not a default response to any sprawl."

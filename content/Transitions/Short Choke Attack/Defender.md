@@ -56,7 +56,7 @@ description: "How to defend against Short Choke Attack in BJJ. Recognition cues,
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the first defensive priority when you recognize the Short Choke Attack is being set up?",
+      "name": "Short Choke setup: what is your first defensive priority?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The first priority is establishing and maintaining a tight chin tuck to seal the space under your chin. This is your most immediate and effective defense because once the attacker's arm threads under the chin, the choke becomes exponentially harder to stop. Chin protection must come before trapped arm recovery, positional escapes, or any other defensive action."
@@ -64,7 +64,7 @@ description: "How to defend against Short Choke Attack in BJJ. Recognition cues,
     },
     {
       "@type": "Question",
-      "name": "They push your forehead to tilt your head for the short choke — how do you defend?",
+      "name": "Gift Wrap bottom, forehead push to tilt your head: how do you defend?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Resist the forehead pressure by driving your chin down hard toward your chest while simultaneously turning your face toward the side the attacker is trying to access. Use your free hand to grip fight their forehead hand away or redirect it. If you cannot prevent the tilt, use hip movement to change the angle and deny the threading path from the new head position."
@@ -72,7 +72,7 @@ description: "How to defend against Short Choke Attack in BJJ. Recognition cues,
     },
     {
       "@type": "Question",
-      "name": "When is the optimal moment to attempt trapped arm recovery during a Short Choke Attack sequence?",
+      "name": "Short Choke defense: when is the best time to free your trapped arm?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The optimal window is when the attacker begins transitioning their free arm from reinforcing the Gift Wrap to threading the choke. During this transition, their control on the Gift Wrap momentarily weakens as their attention divides between maintaining the arm trap and executing the choke. This divided focus creates the best opportunity for shoulder rotation and hip shrimping to extract the trapped arm."
@@ -80,7 +80,7 @@ description: "How to defend against Short Choke Attack in BJJ. Recognition cues,
     },
     {
       "@type": "Question",
-      "name": "Why is staying on your side critical when defending the Short Choke from Gift Wrap Bottom?",
+      "name": "Short Choke defense: what does staying on your side preserve?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Staying on your side preserves the hip mobility essential for bridging, shrimping, and creating escape angles. When flattened onto your back, you lose mechanical advantage for all defensive hip movements, the attacker's weight pins you more effectively, and the chin-to-chest seal becomes harder to maintain. Side positioning also reduces the attacker's ability to generate optimal choking angles."
@@ -88,7 +88,7 @@ description: "How to defend against Short Choke Attack in BJJ. Recognition cues,
     },
     {
       "@type": "Question",
-      "name": "Their arm is under your chin but the figure-four isn't locked yet — what do you do?",
+      "name": "Gift Wrap, their arm under your chin, figure-four not set: what now?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately use your free hand to grip their threading arm at the wrist and pull it down toward your chest, preventing the figure-four connection. Simultaneously turn your chin toward their threading arm to reduce the choking angle. This narrow window before grip completion is your last high-percentage defensive opportunity, so commit fully to stripping the arm rather than splitting focus between multiple defensive actions."
@@ -96,7 +96,7 @@ description: "How to defend against Short Choke Attack in BJJ. Recognition cues,
     },
     {
       "@type": "Question",
-      "name": "How does defending the short choke differ from defending an RNC from back control?",
+      "name": "Gift Wrap bottom short choke: what sets its defense apart from an RNC?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The critical difference is that you have only one free arm instead of two for defensive grip fighting. Standard RNC defense relies on two-on-one grip control on the choking arm, but from Gift Wrap Bottom your trapped arm cannot participate. This means every defensive action with your free arm must be more precise and efficiently timed, and you must supplement hand defense with chin positioning, hip angles, and shoulder shrugs that do not require arm involvement."

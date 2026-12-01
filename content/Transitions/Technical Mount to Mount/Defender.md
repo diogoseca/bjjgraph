@@ -56,7 +56,7 @@ description: "Defend against Technical Mount to Mount consolidation in BJJ. Lear
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which cue shows the top player is switching from technical mount to standard mount?",
+      "name": "Technical Mount defending: which cue shows they're going to mount?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The most reliable cue is the release of arm isolation grips—when the top player lets go of your wrist or elbow and transitions to crossface or collar control, they are abandoning the armbar pursuit and preparing to consolidate. This grip change typically precedes the leg movement by one to two seconds, giving you advance warning. The posted leg then begins sliding backward along the mat rather than maintaining its perpendicular position, confirming the consolidation is underway."
@@ -64,7 +64,7 @@ description: "Defend against Technical Mount to Mount consolidation in BJJ. Lear
     },
     {
       "@type": "Question",
-      "name": "Why is the moment of leg retraction the optimal time to attempt escape from technical mount?",
+      "name": "Technical Mount: why is their leg retraction your best escape window?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "During leg retraction, the top player transitions from a stable three-point tripod base (posted leg, inside knee, upper body) to a less stable configuration as the posted leg slides back. Their weight must redistribute from the asymmetric technical mount structure to the symmetric mount base, creating a brief period where downward pressure is reduced and their ability to post for balance is compromised. This is the only moment in the mount offense cycle where the top player voluntarily reduces their own base stability, making it the highest-percentage escape window."
@@ -72,7 +72,7 @@ description: "Defend against Technical Mount to Mount consolidation in BJJ. Lear
     },
     {
       "@type": "Question",
-      "name": "Which defensive structure should you hold before that transition starts to use the escape window?",
+      "name": "Technical Mount: what defensive setup do you hold before they switch?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Before the transition begins, you should have forearm frames established against the opponent's hips or lower chest with elbows bent and tight to your body. Your hips should be slightly angled rather than perfectly flat, with your escape-side leg coiled and ready to drive a hip escape. Your arms must be protected with elbows close to your ribs—never extended. This pre-positioned defensive structure allows you to react within the one-to-two second transition window rather than needing to build your escape from scratch when the cue appears."
@@ -80,7 +80,7 @@ description: "Defend against Technical Mount to Mount consolidation in BJJ. Lear
     },
     {
       "@type": "Question",
-      "name": "What is the most common mistake defenders make when attempting to counter this transition?",
+      "name": "Technical Mount to Mount, defending: what is the most common mistake?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The most common mistake is waiting too long to react—specifically, waiting until the posted leg has already reached mount position before attempting to escape. By this point, the transition window has closed and the top player has re-established full bilateral mount base with settled hip pressure. The defender must recognize the transition cues and initiate their hip escape or knee insertion during the leg movement, not after it. The second most common error is extending arms to push, which exposes them to submission attacks."
@@ -88,7 +88,7 @@ description: "Defend against Technical Mount to Mount consolidation in BJJ. Lear
     },
     {
       "@type": "Question",
-      "name": "They abort the switch to mount and return to technical mount. How do you respond?",
+      "name": "Technical Mount, they abort the switch to mount: how do you respond?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "If the top player aborts and re-posts their leg, immediately reset your defensive structure—re-establish forearm frames, return to your pre-escape positioning, and prepare for the next attempt. Do not continue your escape movement once the technical mount is re-established, as you will be moving into the tripod base rather than exploiting a transition gap. Stay patient and conserve energy for the next consolidation attempt, which will likely come soon since the top player clearly wanted to leave technical mount. Use the interim to improve your frame positioning for the next window."
@@ -96,7 +96,7 @@ description: "Defend against Technical Mount to Mount consolidation in BJJ. Lear
     },
     {
       "@type": "Question",
-      "name": "Why should you hip escape away from the retracting leg rather than toward it during this transition?",
+      "name": "Technical Mount: which way do you hip escape as their leg retracts?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Hip escaping toward the retracting leg moves your body directly into the path of the incoming knee as it slides to mount position, essentially helping the top player complete the consolidation over your body. Additionally, the top player's weight is shifting toward the retracting leg side during the transition, meaning you are fighting against their momentum. Escaping away from the retracting leg exploits the momentary gap on the opposite side where the inside knee bears the primary load, and your hip movement creates the angle needed for knee insertion on the side with less downward pressure and resistance."

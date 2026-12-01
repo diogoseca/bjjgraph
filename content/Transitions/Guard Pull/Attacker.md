@@ -76,7 +76,7 @@ description: "How to execute Guard Pull in BJJ. Attacking perspective with setup
     },
     {
       "@type": "Question",
-      "name": "They post heavily on their lead leg and lean forward — how do you exploit this to pull guard?",
+      "name": "Guard Pull, they lean forward on a posted lead leg: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Their forward weight commitment creates the ideal timing window. Grip their collar and sleeve, then sharply pull them further forward while simultaneously sitting back and to the side. Their forward lean means they cannot retract their hips fast enough to sprawl or step back. Use the momentum of their forward weight to pull them directly into your closed guard or De La Riva hook. The key is pulling in the same direction their weight is already moving rather than fighting against their base."
@@ -92,7 +92,7 @@ description: "How to execute Guard Pull in BJJ. Attacking perspective with setup
     },
     {
       "@type": "Question",
-      "name": "What grip configuration gives you the highest percentage closed guard pull in the gi?",
+      "name": "Guard Pull to closed guard, gi: which grips work best?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Cross-collar grip combined with same-side sleeve grip at the wrist provides maximum control for closed guard pull. The cross-collar grip allows you to break their posture downward as you sit, pulling their upper body toward you. The sleeve grip prevents them from posting their hand or framing against your pull. Together, these grips create a two-point control system that guides the opponent directly into your closed guard while denying their primary defensive reactions of posting and creating distance."
@@ -100,7 +100,7 @@ description: "How to execute Guard Pull in BJJ. Attacking perspective with setup
     },
     {
       "@type": "Question",
-      "name": "Your opponent breaks your collar grip as you begin sitting - what is your immediate response?",
+      "name": "Guard Pull, they break your collar grip as you sit: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "If the collar grip is broken mid-pull, immediately redirect your free hand to their head, behind their neck, or to their far lapel to maintain a pulling connection. Do not abandon the pull entirely as you are already committed to the sitting motion. Simultaneously accelerate your leg engagement by shooting your hips toward them and closing your guard faster than normal to compensate for the reduced upper body control. If connection is completely lost, abort and execute a technical stand-up rather than landing in a seated position with no grips."
@@ -108,7 +108,7 @@ description: "How to execute Guard Pull in BJJ. Attacking perspective with setup
     },
     {
       "@type": "Question",
-      "name": "How does the pulling force differ between pulling to closed guard and to De La Riva?",
+      "name": "Guard Pull: which way do you pull for closed guard versus De La Riva?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "For closed guard, the force is primarily downward and toward you, pulling the opponent's torso forward and down so you can wrap your legs around their waist at close range. For De La Riva, the force is more lateral and at an angle, pulling the opponent's upper body to one side while your bottom leg hooks behind their lead knee from the outside. The DLR pull requires you to sit slightly to the side rather than directly back, creating the angular displacement needed to insert the DLR hook effectively during the transition."

@@ -68,7 +68,7 @@ description: "A Baratoplata attempt from Crackhead Control requires a separate D
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Baratoplata from Crackhead Control: what does recognize the starting clinch require?",
+      "name": "Baratoplata: what makes up the starting clinch?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Start as the bottom holder of Crackhead Control with the first high leg and second reinforcing leg connected."
@@ -76,7 +76,7 @@ description: "A Baratoplata attempt from Crackhead Control requires a separate D
     },
     {
       "@type": "Question",
-      "name": "Baratoplata from Crackhead Control: what does keep posture controlled require?",
+      "name": "Baratoplata: where do you keep their upper body to control posture?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Keep the upper body close while making room to isolate the arm, rather than assuming the high clinch already isolates it."
@@ -84,7 +84,7 @@ description: "A Baratoplata attempt from Crackhead Control requires a separate D
     },
     {
       "@type": "Question",
-      "name": "Baratoplata from Crackhead Control: what does establish the arm isolation require?",
+      "name": "Baratoplata from Crackhead Control: what arm control comes first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Establish the Duda-style arm isolation required for the Baratoplata before changing the leg and grip arrangement."
@@ -92,7 +92,7 @@ description: "A Baratoplata attempt from Crackhead Control requires a separate D
     },
     {
       "@type": "Question",
-      "name": "Baratoplata from Crackhead Control: what does enclose the shoulder require?",
+      "name": "Baratoplata: what do you keep controlled to enclose the shoulder?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Build the shoulder enclosure while keeping the wrist and upper arm connected and the knee comfortably supported."
@@ -100,7 +100,7 @@ description: "A Baratoplata attempt from Crackhead Control requires a separate D
     },
     {
       "@type": "Question",
-      "name": "Baratoplata from Crackhead Control: what does apply gradual pressure require?",
+      "name": "Baratoplata from Crackhead Control: how do you apply the pressure?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Take up slack slowly and stop before the joint is forced; do not add speed to compensate for missing isolation."
@@ -108,7 +108,7 @@ description: "A Baratoplata attempt from Crackhead Control requires a separate D
     },
     {
       "@type": "Question",
-      "name": "Baratoplata from Crackhead Control: what does release on any signal require?",
+      "name": "Baratoplata: on a tap, what do you release first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Remove the shoulder pressure at once on a tap or verbal stop, then free the wrist and leg connection."

@@ -74,7 +74,7 @@ description: "Complete attacking guide for the Dogfight Sweep. Step-by-step exec
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which grip makes the dogfight sweep mechanically inevitable alongside underhook pressure?",
+      "name": "Dogfight Sweep: where do you grip the far leg alongside the underhook?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The grip behind the opponent's far knee or thigh is the critical element. This grip removes the opponent's primary posting base—their far leg—which is the only structure preventing them from being toppled by the underhook drive. Without this post, the opponent has no way to resist the diagonal force being applied through the underhook and head pressure. The grip should cup behind the knee for maximum control over the leg's position."
@@ -82,7 +82,7 @@ description: "Complete attacking guide for the Dogfight Sweep. Step-by-step exec
     },
     {
       "@type": "Question",
-      "name": "What direction should force be applied during the Dogfight Sweep execution?",
+      "name": "Dogfight Sweep: in what direction do you drive your force?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Force must be applied diagonally—forward and toward the side of the opponent's controlled far leg. A straight forward push is easily absorbed by symmetrical posting, but a diagonal drive creates a rotational off-balance that cannot be countered once the far leg post is removed. Think of driving your shoulder toward the spot on the mat where the opponent's far hip will land, not straight through their centerline."
@@ -90,7 +90,7 @@ description: "Complete attacking guide for the Dogfight Sweep. Step-by-step exec
     },
     {
       "@type": "Question",
-      "name": "They post the far leg wide and retract it when you reach for the grip: how do you adjust?",
+      "name": "Dogfight Sweep, they retract the far leg as you reach: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When the opponent retracts their far leg to deny the grip, their hips must turn away from you, exposing their back. This is the primary chain attack opportunity. Immediately abandon the far leg grip attempt and transition to a back take by deepening your underhook, driving your chest into their turning back, and working for seatbelt control. The sweep threat creates the back take opportunity, and vice versa—this dilemma is what makes the Dogfight system so effective."
@@ -98,7 +98,7 @@ description: "Complete attacking guide for the Dogfight Sweep. Step-by-step exec
     },
     {
       "@type": "Question",
-      "name": "What are the entry requirements that must exist before attempting the Dogfight Sweep?",
+      "name": "Dogfight Sweep: which two things do you need before you attempt it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Five conditions must exist: a deep underhook reaching the opponent's far lat or shoulder blade, head position at or above the opponent's head level with forward pressure, inside leg still entangled in half guard to anchor your position, outside leg posted for driving power, and forward pressure already loading the opponent's base before reaching for the far leg. Attempting the sweep without any of these conditions dramatically reduces success probability."
@@ -106,7 +106,7 @@ description: "Complete attacking guide for the Dogfight Sweep. Step-by-step exec
     },
     {
       "@type": "Question",
-      "name": "Your dogfight sweep stalls against a heavy whizzer: what is your chain attack?",
+      "name": "Dogfight Sweep, heavy whizzer stalls it: what chain attack follows?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "A heavy whizzer means the opponent is committing significant energy and weight to controlling your underhook arm. This creates two immediate chain opportunities: first, duck under the whizzer pressure and enter deep half guard where the whizzer becomes a structural disadvantage for the opponent; second, use the whizzer pressure against them by redirecting to a forward drive sweep that exploits their committed weight. Never fight a strong whizzer head-on—redirect the force into your next technique."
@@ -114,7 +114,7 @@ description: "Complete attacking guide for the Dogfight Sweep. Step-by-step exec
     },
     {
       "@type": "Question",
-      "name": "When is the optimal timing window to initiate the far leg grab during the Dogfight Sweep?",
+      "name": "Dogfight Sweep: when do you grab the far leg?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The optimal timing window is when the opponent loads weight onto their far leg, typically during their attempt to apply crossface pressure or when they push back against your forward drive. At this moment their far leg is load-bearing and cannot be easily retracted. Initiating the grab when the opponent is shifting weight to their near side or adjusting grips means the far leg is light and easily moved away, resulting in a failed grip attempt and lost offensive momentum."

@@ -76,7 +76,7 @@ description: "How to execute Darce Setup in BJJ. Attacking perspective with setu
     },
     {
       "@type": "Question",
-      "name": "What angle should your body create relative to your opponent's spine during the Darce setup?",
+      "name": "Darce setup: what angle should your body make to their spine?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Your body should be approximately perpendicular (90 degrees) to your opponent's spine. This angle maximizes leverage, prevents escape pathways, and creates the optimal position for threading your arm deep around their neck. Too shallow allows turning away; too deep loses control and allows them to roll through."
@@ -84,7 +84,7 @@ description: "How to execute Darce Setup in BJJ. Attacking perspective with setu
     },
     {
       "@type": "Question",
-      "name": "Your opponent grabs your threading arm and prevents deep penetration — how do you adjust?",
+      "name": "Darce setup, they grab your threading arm: what do you switch to?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Don't fight the grip — flow to an alternative attack like the Anaconda, crucifix, or back take that exploits their defensive commitment. Switching to an Anaconda means adjusting your grip configuration, the crucifix comes from controlling their defending arm, and their grip on your threading arm can itself open the transition to back control. The key is never to fight their grip directly but to punish their commitment to defending the Darce."
@@ -108,7 +108,7 @@ description: "How to execute Darce Setup in BJJ. Attacking perspective with setu
     },
     {
       "@type": "Question",
-      "name": "What grip configuration do you use to lock the Darce, and what direction should force be applied?",
+      "name": "Darce lock: which grip do you use, and which way do you squeeze?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The primary grip is a figure-four where your threading arm grabs your own bicep, and your free hand cups the back of the opponent's head. Force direction is critical — your threading arm pulls inward toward your own chest while the head-control hand drives the opponent's head forward and down. These opposing forces create the compression that makes the choke effective. The squeeze is inward and forward, not downward."

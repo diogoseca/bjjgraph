@@ -68,7 +68,7 @@ description: "The bottom Invisible Collar holder applies the vascular choke from
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Invisible Collar Choke: what does identify the holding side require?",
+      "name": "Invisible Collar Choke: who holds the high-leg enclosure?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Begin as the bottom holder of the established Invisible Collar enclosure, facing the opponent."
@@ -76,7 +76,7 @@ description: "The bottom Invisible Collar holder applies the vascular choke from
     },
     {
       "@type": "Question",
-      "name": "Invisible Collar Choke: what does confirm the enclosure require?",
+      "name": "Invisible Collar Choke: what confirms the enclosure?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Confirm the high-leg and arm connections before attempting any finishing pressure."
@@ -84,7 +84,7 @@ description: "The bottom Invisible Collar holder applies the vascular choke from
     },
     {
       "@type": "Question",
-      "name": "Invisible Collar Choke: what does support the high legs require?",
+      "name": "Invisible Collar Choke: what supports both raised knees?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Keep both raised knees supported through the hip angle while maintaining the enclosure."
@@ -92,7 +92,7 @@ description: "The bottom Invisible Collar holder applies the vascular choke from
     },
     {
       "@type": "Question",
-      "name": "Invisible Collar Choke: what does apply the choke carefully require?",
+      "name": "Invisible Collar Choke: how do you apply the choke carefully?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Use only the demonstrated vascular-choke configuration; do not substitute a neck crank when alignment is missing."
@@ -100,7 +100,7 @@ description: "The bottom Invisible Collar holder applies the vascular choke from
     },
     {
       "@type": "Question",
-      "name": "Invisible Collar Choke: what does recognize an interrupted finish require?",
+      "name": "Invisible Collar Choke, finish interrupted: what may still be intact?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "An interrupted finish may leave Invisible Collar intact; opening the second leg can return to Chill Dog."
@@ -108,7 +108,7 @@ description: "The bottom Invisible Collar holder applies the vascular choke from
     },
     {
       "@type": "Question",
-      "name": "Invisible Collar Choke: what does release immediately require?",
+      "name": "Invisible Collar Choke: what do you do at the first tap or signal?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Stop at a hand tap, foot tap, verbal signal or distress. Remove choke pressure before opening the legs."

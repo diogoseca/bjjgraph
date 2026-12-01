@@ -74,7 +74,7 @@ description: "How to execute De La Riva to X-Guard Transition in BJJ. Attacking 
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the primary timing trigger for initiating the De La Riva to X-Guard transition?",
+      "name": "DLR to X-Guard: what is the main timing trigger to start it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The optimal timing is when opponent has committed their weight forward onto their DLR-hooked leg with a relatively wide base. This weight distribution allows for effective elevation once X-Guard is established. Conversely, if opponent has backward weight or narrow base, maintaining DLR for direct sweeps is typically more effective."
@@ -82,7 +82,7 @@ description: "How to execute De La Riva to X-Guard Transition in BJJ. Attacking 
     },
     {
       "@type": "Question",
-      "name": "Why is establishing upper body control (underhook or grips) critical before transitioning hooks?",
+      "name": "DLR to X-Guard: why get an underhook or grips before switching hooks?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Upper body control prevents opponent from creating distance or backing away during the vulnerable moment when you're reconfiguring your hooks. Without this connection, opponent can simply step back as you release the DLR hook, causing complete loss of guard position. The underhook specifically pulls them into your elevation structure."
@@ -90,7 +90,7 @@ description: "How to execute De La Riva to X-Guard Transition in BJJ. Attacking 
     },
     {
       "@type": "Question",
-      "name": "How do the biomechanical functions of DLR and X-Guard hooks differ despite their similarities?",
+      "name": "DLR vs X-Guard hooks: how does each one off-balance them?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "DLR hooks create off-balancing primarily through horizontal disruption of opponent's base (pulling knee away from centerline), while X-Guard hooks create elevation through vertical lifting forces (one hook pulls down/in while the other pushes up/away). DLR is more effective for lateral sweeps while X-Guard excels at vertical elevation sweeps. Both use leg entanglement but with different force vectors."
@@ -106,7 +106,7 @@ description: "How to execute De La Riva to X-Guard Transition in BJJ. Attacking 
     },
     {
       "@type": "Question",
-      "name": "When should you abort the transition and return to DLR or switch to alternative guards?",
+      "name": "DLR to X-Guard: when do you abort and go back to DLR or another guard?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Abort when opponent successfully widens base and drops weight before you complete hook configuration, when they clear your bottom hook before top hook is established, or when they create significant distance during the transition. Alternative options include returning to De La Riva Guard, switching to Single Leg X Guard (both hooks on one leg), transitioning to Reverse De La Riva Guard if they're circling, or entering Deep Half Guard if they drop heavy weight."
@@ -114,7 +114,7 @@ description: "How to execute De La Riva to X-Guard Transition in BJJ. Attacking 
     },
     {
       "@type": "Question",
-      "name": "Why is hip positioning perpendicular to opponent's base line essential for effective X-Guard?",
+      "name": "X-Guard: why do you put your hips across their base line?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Perpendicular hip alignment places your body's structure directly underneath opponent's center of mass, maximizing elevation leverage. Side-on positioning (like in DLR) doesn't provide the correct angle for vertical elevation sweeps. The perpendicular alignment allows your legs to extend straight up into their base while your hips create the fulcrum point."

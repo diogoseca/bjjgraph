@@ -74,7 +74,7 @@ description: "Learn to attack with the Ezekiel Choke from closed guard top. Step
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What anatomical structures does the Ezekiel Choke from closed guard primarily attack?",
+      "name": "Ezekiel, Closed Guard: which part of the neck does the choke attack?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The Ezekiel Choke targets the carotid arteries on both sides of the neck through bilateral compression. The blade of the forearm presses against one carotid while the sleeve-grip forearm compresses the other, creating a blood choke that restricts cerebral blood flow. Proper forearm angle ensures arterial compression rather than tracheal pressure."
@@ -82,7 +82,7 @@ description: "Learn to attack with the Ezekiel Choke from closed guard top. Step
     },
     {
       "@type": "Question",
-      "name": "How do you know the Ezekiel from closed guard is locked past the point of no escape?",
+      "name": "Ezekiel, Closed Guard: what shows the choke is locked past escape?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The choke is properly locked when both the sleeve grip hand and blade forearm form a complete closed circuit around the neck with no space for the chin to tuck back in. The point of no escape is reached when your head drops beside theirs as a wedge, your chest weight commits forward through the structure, and both forearms are squeezing inward with no slack. At this stage, the opponent's attempts to pull the forearm away become biomechanically insufficient."
@@ -90,7 +90,7 @@ description: "Learn to attack with the Ezekiel Choke from closed guard top. Step
     },
     {
       "@type": "Question",
-      "name": "What control must be established before committing to the Ezekiel finish from closed guard?",
+      "name": "Ezekiel, Closed Guard: what control do you need before the finish?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Before committing, you must have a secure four-finger sleeve grip threaded deep into your opposite cuff past the inner seam, your weight settled onto the opponent's chest to limit hip mobility, and ideally their hands occupied with grips rather than neck defense. A wide knee base must be established to defend against sweeps. Rushing the finish without securing these prerequisites is the most common reason this technique fails from closed guard."
@@ -98,7 +98,7 @@ description: "Learn to attack with the Ezekiel Choke from closed guard top. Step
     },
     {
       "@type": "Question",
-      "name": "They hip escape as you set the sleeve grip for the Ezekiel — what adjustment saves the attack?",
+      "name": "Ezekiel, they hip escape as you set the sleeve grip: what saves it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Drop your hips heavy and drive forward into the opponent to flatten them and eliminate their hip escape angle. Keep your knees wide for lateral stability so their shrimping cannot off-balance you. If they create significant angle before you can flatten them, abandon the attempt, recover posture, and reset to try again when they return to a square position. Chasing the choke against a successful hip escape leads to positional disaster."
@@ -106,7 +106,7 @@ description: "Learn to attack with the Ezekiel Choke from closed guard top. Step
     },
     {
       "@type": "Question",
-      "name": "What is the most common finishing error when applying the Ezekiel from inside closed guard?",
+      "name": "Ezekiel, Closed Guard: what is the most common finishing mistake?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The most common error is attempting to finish with arm strength alone rather than incorporating chest weight and head position. Without dropping the head beside the opponent's head and committing chest pressure forward through the choking structure, the forearms lack sufficient closing force to compress both carotids simultaneously. The correction is to use the entire upper body as a unified mechanism, driving weight through the choke rather than relying on an arm squeeze that fatigues quickly."
@@ -114,7 +114,7 @@ description: "Learn to attack with the Ezekiel Choke from closed guard top. Step
     },
     {
       "@type": "Question",
-      "name": "Ezekiel from closed guard: how do you adjust when they tuck the chin against the blade forearm?",
+      "name": "Ezekiel, Closed Guard: how do you adjust when they tuck the chin?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When the opponent tucks their chin, angle the blade hand entry from the side of the neck rather than attempting to drive directly over the chin. Use your sleeve-grip hand to momentarily push their jaw upward, creating a brief opening for the blade forearm to slide underneath to the throat. In some cases, the choke still applies effective pressure across the chin because the jaw transmits compressive force to the underlying carotid structures, though this is less clean than direct throat contact."

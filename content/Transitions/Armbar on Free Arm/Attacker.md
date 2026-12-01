@@ -68,7 +68,7 @@ description: "How to execute Armbar on Free Arm in BJJ. Attacking perspective wi
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the optimal timing window to initiate the armbar attack from Gift Wrap?",
+      "name": "Gift Wrap, armbar on free arm: when is the best time to start?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The optimal timing is when the opponent extends their free arm to defend choke attempts, create framing distance, or break grips. These defensive actions necessarily extend and expose the arm, creating the vulnerability needed for armbar attack. Attacking before they extend makes arm isolation difficult, so you should threaten the choke first to bait the arm extension."
@@ -76,7 +76,7 @@ description: "How to execute Armbar on Free Arm in BJJ. Attacking perspective wi
     },
     {
       "@type": "Question",
-      "name": "What entry requirements must be present before you attempt this transition?",
+      "name": "Gift Wrap armbar on the free arm: what must you have before starting?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "You need established Gift Wrap control with one arm trapped across the opponent's body, maintained hooks or body triangle as your back control foundation, and the opponent's free arm must be extended or reaching away from their centerline. Your chest-to-back connection must be intact, and you need clear control of the free arm's wrist before initiating rotation."
@@ -84,7 +84,7 @@ description: "How to execute Armbar on Free Arm in BJJ. Attacking perspective wi
     },
     {
       "@type": "Question",
-      "name": "What is the most critical hip movement during the transition from Gift Wrap to armbar?",
+      "name": "Gift Wrap to armbar: what is the most important hip movement?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The hip pivot from behind the opponent to a perpendicular angle is the most critical movement. Your bottom hip must drive toward their shoulder as you rotate, creating the proper armbar angle where your hips sit tight against their shoulder joint. This perpendicular alignment is what generates effective hyperextension leverage when you bridge."
@@ -92,7 +92,7 @@ description: "How to execute Armbar on Free Arm in BJJ. Attacking perspective wi
     },
     {
       "@type": "Question",
-      "name": "Gift wrap: they post their free hand on the mat as a frame — how do you adjust the armbar?",
+      "name": "Gift Wrap, they post their free hand: how do you adjust the armbar?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "A posted hand is an ideal opportunity because the arm is extended and bearing weight, making it difficult to retract quickly. Secure wrist control on the posted hand with your non-Gift-Wrap arm, then immediately begin threading your leg over their head. The weight they have committed to the post actually works against them by preventing arm retraction during your transition."
@@ -100,7 +100,7 @@ description: "How to execute Armbar on Free Arm in BJJ. Attacking perspective wi
     },
     {
       "@type": "Question",
-      "name": "What grip configuration should you use on the free arm during the attack?",
+      "name": "Armbar on free arm from Gift Wrap: how do you grip the free arm?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Control the free arm at the wrist or lower forearm with your non-Gift-Wrap hand, pulling it toward your chest centerline. Your Gift Wrap arm maintains the trap on the opposite arm. During the finish, both hands coordinate on the free arm's wrist while your body positioning and the Gift Wrap's mechanical lock maintain the trapped arm. The wrist grip should orient their thumb toward the ceiling."
@@ -108,7 +108,7 @@ description: "How to execute Armbar on Free Arm in BJJ. Attacking perspective wi
     },
     {
       "@type": "Question",
-      "name": "In which direction should the breaking force be applied during the armbar finish?",
+      "name": "Armbar on free arm finish: what forces break the arm?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The primary breaking force comes from three simultaneous vectors: hip bridge driving upward into the elbow joint from below, wrist pull bringing their hand toward your chest along your centerline, and knee squeeze pinching the upper arm in place between your thighs. The hip bridge is the dominant force vector, driving the fulcrum up into the back of the elbow while the arm is held straight by the wrist control."

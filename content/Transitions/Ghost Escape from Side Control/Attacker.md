@@ -74,7 +74,7 @@ description: "Execute the Ghost Escape from Side Control to open guard. Step-by-
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the optimal timing window for initiating the ghost escape to open guard from side control?",
+      "name": "Ghost Escape to open guard: when is the best moment to start the turn?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The optimal timing is when the opponent shifts weight to their upper body for crossface pressure, adjusts grips, or initiates a submission setup that moves their hip pressure away from your midsection. Any moment when their hips lighten against yours creates the window because the knee thread requires hip freedom to rotate and insert. Attempting against fully settled hip pressure will fail regardless of technique quality."
@@ -82,7 +82,7 @@ description: "Execute the Ghost Escape from Side Control to open guard. Step-by-
     },
     {
       "@type": "Question",
-      "name": "What distinguishes this technique from the standard ghost escape that targets turtle?",
+      "name": "Ghost Escape variant: what sets it apart from the turtle version?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The critical distinction is the timing of the knee insertion. In the standard ghost escape, the practitioner completes the full rotation to hands and knees in turtle. In this variant, the near knee threads between the bodies during the turn itself, landing directly in open guard and bypassing turtle entirely. This eliminates back exposure but requires more precise timing and hip mechanics during the rotation phase."
@@ -90,7 +90,7 @@ description: "Execute the Ghost Escape from Side Control to open guard. Step-by-
     },
     {
       "@type": "Question",
-      "name": "What is the most critical mechanical detail during the knee threading phase?",
+      "name": "Ghost Escape, knee threading: what is the most important detail?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The knee must be driven through the gap between your midsection and the opponent's chest while the turn is actively creating that gap, not after the turn is complete. The gap is temporary and closes as the opponent adjusts position, so the knee insertion and hip rotation must occur simultaneously as one integrated movement. Attempting to insert the knee as a separate step after turning results in the gap closing before the knee can clear."
@@ -98,7 +98,7 @@ description: "Execute the Ghost Escape from Side Control to open guard. Step-by-
     },
     {
       "@type": "Question",
-      "name": "What two errors make the ghost escape end in turtle instead of direct guard recovery?",
+      "name": "Ghost Escape to guard: which two errors leave you in turtle instead?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The first is threading the knee too late, after the turn has completed and the gap has closed, which forces the standard ghost escape turtle outcome. The second is insufficient frame pressure against the opponent's hip during the turn, which allows them to follow your rotation closely enough that there is no gap for the knee to enter. Both failures convert the technique into the standard ghost escape rather than achieving direct guard recovery."
@@ -106,7 +106,7 @@ description: "Execute the Ghost Escape from Side Control to open guard. Step-by-
     },
     {
       "@type": "Question",
-      "name": "What frame must be established before initiating the turn, and what purpose does it serve?",
+      "name": "Ghost Escape to guard: which frame do you set before turning?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "A near-side forearm frame positioned against the opponent's hip bone or across their waist is essential before turning. This frame serves dual purposes: it creates initial separation between your midsection and the opponent's chest so the turn can begin, and it acts as a barrier that prevents the opponent from following your rotation. Without this frame, the opponent's chest stays connected to your torso throughout the turn, eliminating the gap needed for knee insertion."
@@ -114,7 +114,7 @@ description: "Execute the Ghost Escape from Side Control to open guard. Step-by-
     },
     {
       "@type": "Question",
-      "name": "They crossface heavily as you set up the ghost escape; how does that change your approach?",
+      "name": "Ghost Escape, they crossface heavily: how do you change your approach?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Heavy crossface pressure actually assists the ghost escape because you turn in the direction the crossface pushes you rather than fighting against it. The crossface energy converts into turning momentum. However, heavy crossface often comes with reduced hip pressure, which is exactly the condition this technique requires. Use the crossface direction to fuel your turn while exploiting the lighter hip contact to execute the knee thread."

@@ -72,7 +72,7 @@ description: "Recognize Armbar from Dead Orchard Control and interrupt its requi
     },
     {
       "@type": "Question",
-      "name": "Against Armbar from Dead Orchard Control, does interrupting one grip guarantee a new position?",
+      "name": "Armbar from Dead Orchard Control: one grip broken, what do you check?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed."

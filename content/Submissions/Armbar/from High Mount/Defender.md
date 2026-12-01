@@ -56,7 +56,7 @@ description: "Defend and escape the Armbar from High Mount in BJJ. Recognition c
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest recognition cue that an armbar from high mount is being initiated?",
+      "name": "Armbar from High Mount: what is the earliest cue it is starting?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is the attacker establishing a two-on-one grip on your wrist or forearm. This grip change from normal mount control to arm isolation signals the beginning of the submission sequence. Secondary cues include the attacker planting a foot near your head and shifting weight to one side. Recognizing the two-on-one grip gives you the maximum defensive window before the attack becomes difficult to stop."
@@ -64,7 +64,7 @@ description: "Defend and escape the Armbar from High Mount in BJJ. Recognition c
     },
     {
       "@type": "Question",
-      "name": "When should you tap to an armbar from high mount, and why is early recognition critical?",
+      "name": "High Mount Armbar, defending: when do you tap?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Tap immediately when your arm is fully extended with the attacker's hips positioned under your elbow and their knees pinched around your upper arm. At this point, any hip elevation produces direct hyperextension force on the elbow joint. Early recognition is critical because the elbow can be damaged in a fraction of a second once full extension is achieved. There is no benefit to resisting a fully locked armbar—the risk of permanent injury far outweighs any competitive advantage."
@@ -72,7 +72,7 @@ description: "Defend and escape the Armbar from High Mount in BJJ. Recognition c
     },
     {
       "@type": "Question",
-      "name": "What is the optimal timing window for the bridge escape against the armbar from high mount?",
+      "name": "High Mount Armbar, defending: when is the best moment to bridge?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The optimal timing window is during the attacker's leg swing—the moment they lift their far leg to clear your head. During this phase, the attacker is balanced on one leg and their posted hand, making them most vulnerable to being displaced by an explosive bridge. Before this window, the attacker has full mount base; after this window, the attacker has established the armbar position. The bridge must be explosive, directional, and immediately followed by hip escape to recover guard."
@@ -80,7 +80,7 @@ description: "Defend and escape the Armbar from High Mount in BJJ. Recognition c
     },
     {
       "@type": "Question",
-      "name": "How do you defend when the attacker has completed the armbar setup but has not yet finished?",
+      "name": "Armbar from High Mount, defending: how do you defend once it is set?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "In this late-stage defense, grip your own collar or clasp your hands together to prevent full arm extension. Simultaneously, turn your body toward the trapped arm so your elbow points down rather than up—this changes the angle and prevents clean hyperextension. Use your free arm to push on the attacker's near knee to create space. If you can sit up toward the attacker, you relieve extension pressure and may be able to stack them. If the arm becomes fully extended despite these efforts, tap immediately."
@@ -88,7 +88,7 @@ description: "Defend and escape the Armbar from High Mount in BJJ. Recognition c
     },
     {
       "@type": "Question",
-      "name": "Under high mount, how do you prioritize defense between the armbar and choke threats?",
+      "name": "High Mount, armbar and choke threats: which do you defend first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Protect the most immediate threat first. If the attacker has isolated your arm and begun rotating, arm defense takes priority—clasp hands and maintain the bent-arm position. If the attacker has collar grips threatening a choke, protect the neck with your hands near your collar. The critical principle is that you cannot defend everything simultaneously from high mount, so identify the active attack and address it specifically rather than trying to cover all threats with general positioning."

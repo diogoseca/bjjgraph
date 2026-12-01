@@ -56,7 +56,7 @@ description: "Learn to defend against butterfly hook consolidation in BJJ. Recog
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest cue that the bottom player is consolidating butterfly hook control?",
+      "name": "Butterfly Hooks, top: what is the earliest cue they're consolidating?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cues are: the bottom player posting a hand behind their hip to initiate a sit-up, increased curling pressure from one or both hooks driving deeper toward your hip creases, and aggressive grip fighting for collar or underhook control. These cues often appear in sequence—posture recovery first, then hook deepening, then grip establishment. Recognizing the first cue (the sit-up attempt) gives you the most time to intervene."
@@ -64,7 +64,7 @@ description: "Learn to defend against butterfly hook consolidation in BJJ. Recog
     },
     {
       "@type": "Question",
-      "name": "Why prevent consolidation rather than deal with established butterfly hook control?",
+      "name": "Butterfly Hook Control, top: why stop consolidation early?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Established butterfly hook control creates a loaded offensive system where the bottom player's hooks, posture, and grips work together as a unified sweeping mechanism. Preventing consolidation means the bottom player has disconnected elements—shallow hooks, poor posture, or missing grips—that cannot generate the coordinated force needed for high-percentage sweeps. Disrupting even one element of the consolidation degrades the entire system significantly."
@@ -72,7 +72,7 @@ description: "Learn to defend against butterfly hook consolidation in BJJ. Recog
     },
     {
       "@type": "Question",
-      "name": "They regain seated posture and deepen their left hook: what is your best defensive response?",
+      "name": "Butterfly Hooks, top, they sit up and deepen one: how do you defend?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Drive your right knee to the mat through the opponent's left hook insertion path to keep it shallow, while simultaneously fighting their upper body grips with your hands to deny the pulling control they need. If you cannot prevent the hook from deepening, immediately address the opposite hook before the bottom player achieves both deep hooks. Alternatively, stand up entirely to reset the engagement if both hooks are becoming deep—standing removes the fulcrum the hooks create."
@@ -80,7 +80,7 @@ description: "Learn to defend against butterfly hook consolidation in BJJ. Recog
     },
     {
       "@type": "Question",
-      "name": "How do you exploit the bottom player's focus on consolidation to create passing opportunities?",
+      "name": "Butterfly Hook Control, top: how do you exploit their consolidating?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "During consolidation, the bottom player's attention is divided between hook insertion, posture recovery, and grip establishment. When they commit focus to one element (for example, reaching for a collar grip), the other elements are momentarily unguarded. Use these windows to clear a hook, apply crossface pressure to flatten them, or initiate a quick passing movement that catches them mid-transition. The consolidation attempt itself creates the defensive vulnerabilities you exploit for passing."

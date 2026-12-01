@@ -68,7 +68,7 @@ description: "The turtled player rolls across the shoulder and upper back, keeps
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Granby Roll to Guard: what does identify the starting base require?",
+      "name": "Granby Roll to Guard: what position do you start from?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Begin on the knees and forearms in Turtle/Bottom, underneath or alongside the opponent's controlling ride."
@@ -76,7 +76,7 @@ description: "The turtled player rolls across the shoulder and upper back, keeps
     },
     {
       "@type": "Question",
-      "name": "Granby Roll to Guard: what does check free movement require?",
+      "name": "Granby Roll to Guard: what must be free before you start the recovery?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Check that the head and rolling shoulder can move safely before beginning the recovery."
@@ -84,7 +84,7 @@ description: "The turtled player rolls across the shoulder and upper back, keeps
     },
     {
       "@type": "Question",
-      "name": "Granby Roll to Guard: what does use the shoulder path require?",
+      "name": "Granby Roll to Guard: what takes your weight as you roll?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Roll diagonally across the shoulder and upper back rather than planting the head or loading the neck."
@@ -92,7 +92,7 @@ description: "The turtled player rolls across the shoulder and upper back, keeps
     },
     {
       "@type": "Question",
-      "name": "Granby Roll to Guard: what does bring the hips through require?",
+      "name": "Granby Roll to Guard: where do your hips go as you roll?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Bring the hips through the available space while keeping the neck unloaded and the knees free to move."
@@ -100,7 +100,7 @@ description: "The turtled player rolls across the shoulder and upper back, keeps
     },
     {
       "@type": "Question",
-      "name": "Granby Roll to Guard: what does reinsert the legs require?",
+      "name": "Granby Roll to Guard: where do your knees go to reinsert the legs?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Face the opponent and bring the knees back between the bodies as the rolling space opens."
@@ -108,7 +108,7 @@ description: "The turtled player rolls across the shoulder and upper back, keeps
     },
     {
       "@type": "Question",
-      "name": "Granby Roll to Guard: what does confirm the recovered guard require?",
+      "name": "Granby Roll to Guard: what confirms you recovered guard?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Settle Closed Guard/Bottom when the ankles can close comfortably, or facing Open Guard/Bottom when they cannot."

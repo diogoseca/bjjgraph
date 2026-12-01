@@ -72,7 +72,7 @@ description: "Recognize Hindu Control Head and Leg Release and interrupt its req
     },
     {
       "@type": "Question",
-      "name": "Against Hindu Control Head and Leg Release, does interrupting one grip guarantee a new position?",
+      "name": "Hindu Control Head and Leg Release: grip broken, what do you check?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed."

@@ -80,7 +80,7 @@ description: "Learn to recover the underhook from flattened half guard bottom. S
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What must you establish before attempting to thread the underhook from flattened half guard?",
+      "name": "Flattened half: what must you do before threading the underhook?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "You must first create a preliminary frame on the opponent's hip or shoulder and execute a measured hip escape to generate space. The frame maintains separation while the hip escape creates the clearance needed for the arm to thread through. Attempting to reach for the underhook without this space creation results in the arm being trapped between the bodies with no path to thread through, wasting energy and potentially exposing you to kimura attacks."
@@ -88,7 +88,7 @@ description: "Learn to recover the underhook from flattened half guard bottom. S
     },
     {
       "@type": "Question",
-      "name": "They crossface heavily as you start your hip escape from flattened half: how do you time it?",
+      "name": "Flattened half, heavy crossface as you hip escape: how do you time it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Accept the crossface rather than fighting it directly, and use the opponent's forward pressure commitment as a timing cue. When they drive forward, their weight shifts create a brief moment where your hips can escape more easily because their pressure is committed in one direction. Time your hip escape to coincide with their forward drive, using their momentum against them. The crossface becomes less effective once you secure the underhook and rotate to your side."
@@ -96,7 +96,7 @@ description: "Learn to recover the underhook from flattened half guard bottom. S
     },
     {
       "@type": "Question",
-      "name": "What is the most common reason underhook recovery attempts fail from flattened half guard?",
+      "name": "Flattened Half underhook recovery: why does it most often fail?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The most common failure is reaching for the underhook without first creating space through the frame and hip escape sequence. When practitioners skip the space creation steps, their arm has no path to thread under the opponent's armpit. The arm gets stuck between the bodies, the opponent feels the attempt and increases pressure, and the bottom player burns energy without making progress. The sequential pipeline of frame, hip escape, then underhook must be followed in order."
@@ -104,7 +104,7 @@ description: "Learn to recover the underhook from flattened half guard bottom. S
     },
     {
       "@type": "Question",
-      "name": "How deep should the underhook penetrate to be tactically effective against whizzer defense?",
+      "name": "Underhook vs their whizzer: how deep should your underhook go?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The underhook hand should reach at minimum to the opponent's far shoulder blade, with the elbow tight against their ribcage. This depth prevents effective whizzer neutralization because the opponent cannot generate sufficient overhook leverage against a deep underhook. A shallow underhook reaching only to the armpit area is easily controlled and redirected by whizzer pressure, leaving you on your side but without meaningful offensive leverage."
@@ -112,7 +112,7 @@ description: "Learn to recover the underhook from flattened half guard bottom. S
     },
     {
       "@type": "Question",
-      "name": "They whizzer as soon as you insert the underhook from flattened half: best response?",
+      "name": "Flattened Half, they whizzer your underhook: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "If the underhook has adequate depth, maintain your grip and use the whizzer connection to initiate a dogfight by driving up to your knees. The whizzer actually assists your rise because the opponent's arm is committed to controlling yours. Alternatively, duck your head under their armpit and use the whizzer commitment to enter an old school sweep position, converting their defensive reaction into your offensive opportunity. Never allow the whizzer to push your underhook shallow."
@@ -120,7 +120,7 @@ description: "Learn to recover the underhook from flattened half guard bottom. S
     },
     {
       "@type": "Question",
-      "name": "What direction should your hip escape move relative to your opponent, and why is this critical?",
+      "name": "Flattened half, hip escape: which direction do you shrimp?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Shrimp toward your trapped leg side, creating space away from the opponent while keeping your chest oriented toward them. This direction is critical because shrimping toward the free leg side or turning away from the opponent exposes your back. Skilled top players anticipate back exposure during escape attempts and will transition to back control. The trapped-leg-side direction maintains your defensive orientation while still generating the space required for underhook insertion."

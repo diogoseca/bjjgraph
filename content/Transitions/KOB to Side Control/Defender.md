@@ -56,7 +56,7 @@ description: "Master defending the KOB to Side Control transition. Learn to reco
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the first recognition cue that your opponent is transitioning from KOB to side control?",
+      "name": "Knee on Belly: what first cue shows they're going to side control?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The first cue is the opponent lowering their center of gravity and dropping their hips toward the mat while their knee begins sliding laterally off your torso. You may also feel a slight reduction in focused downward pressure as their weight begins redistributing from vertical knee pressure toward horizontal chest contact. Grip changes — particularly reaching for a crossface or collar grip — confirm the intent to consolidate to side control."
@@ -64,7 +64,7 @@ description: "Master defending the KOB to Side Control transition. Learn to reco
     },
     {
       "@type": "Question",
-      "name": "When during the KOB to side control transition is the optimal window to attempt guard recovery?",
+      "name": "Knee on Belly to side control, bottom: when can you recover guard?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The optimal window is the brief moment between when the opponent's knee lifts off your belly and when their chest establishes full perpendicular contact with your torso. During this phase, focused downward pressure has been removed but distributed chest pressure has not yet settled. This is when the total pinning force is at its lowest point, giving you the maximum opportunity to insert frames, shrimp, and recover guard before the weight resettles."
@@ -72,7 +72,7 @@ description: "Master defending the KOB to Side Control transition. Learn to reco
     },
     {
       "@type": "Question",
-      "name": "Defending the knee-on-belly to side control switch, why is a knee shield better than extended arms?",
+      "name": "Knee on Belly switch, defending: why a knee shield over arms?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "A knee shield uses your strongest body structure — the skeletal frame of your leg — to create a structural barrier that the opponent cannot simply pressure through. Extended arms are weaker, expose you to kimura and americana attacks, and create only vertical force against a horizontal settling motion. The knee shield simultaneously creates distance, blocks chest contact, and provides a foundation for further guard recovery. It addresses the mechanical problem of the transition directly."
@@ -80,7 +80,7 @@ description: "Master defending the KOB to Side Control transition. Learn to reco
     },
     {
       "@type": "Question",
-      "name": "Your opponent drops from KOB but you fail to recover guard — what should you do immediately?",
+      "name": "Side control bottom, guard not recovered: what do you do first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately establish defensive frames against their crossface and hip to prevent full side control consolidation. Protect your neck from the crossface by framing with your near forearm against their shoulder, tuck your elbows tight to prevent arm isolation for submissions, and begin working standard side control escape sequences. Do not panic or stop moving — chain escape attempts together and look for opportunities when the opponent transitions or attacks from their newly established side control."
@@ -88,7 +88,7 @@ description: "Master defending the KOB to Side Control transition. Learn to reco
     },
     {
       "@type": "Question",
-      "name": "How does defending the knee-on-belly to side control switch differ from escaping side control?",
+      "name": "Knee on Belly switch defense: how is it unlike side control escape?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Defending during the transition exploits a temporary vulnerability window where the opponent's pressure is in flux and not yet consolidated. The total pinning force is lower during the transition than in established side control, making frame insertion and hip escapes more achievable. In established side control, the opponent has settled their full weight, secured crossface control, and blocked your hips — requiring more energy and more complex escape sequences. The transition defense is proactive and opportunistic, while side control escape is reactive and grinding."

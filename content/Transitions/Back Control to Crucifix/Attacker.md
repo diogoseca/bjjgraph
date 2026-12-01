@@ -74,7 +74,7 @@ description: "How to execute Back Control to Crucifix in BJJ. Attacking perspect
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why is maintaining the bottom hook critical throughout the back control to crucifix transition?",
+      "name": "Back to crucifix: what does your bottom hook do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The bottom hook serves as your primary anchor and prevents opponent from turning into you during the transition. Removing both hooks simultaneously creates space for opponent to escape or reverse position. The bottom hook maintains back exposure and provides base stability while your top-side leg transitions to the shin-pin configuration. Without this hook, you lose the positional foundation that defines back control and risk complete position loss during the vulnerable transition phase."
@@ -82,7 +82,7 @@ description: "How to execute Back Control to Crucifix in BJJ. Attacking perspect
     },
     {
       "@type": "Question",
-      "name": "Which defensive reaction from your opponent opens the crucifix transition from back control?",
+      "name": "Back control: which reaction from them opens the crucifix?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When the opponent commits both hands to defending the rear naked choke by grabbing your choking wrist or their own collar, their arms become extended away from their body and vulnerable to control. This defensive posture is exactly what the crucifix transition exploits. The opponent's own defensive frames become the mechanism for their entrapment. Without this arm extension, attempting the transition is premature and likely to fail because there is no space to insert the knee over a tucked arm."
@@ -90,7 +90,7 @@ description: "How to execute Back Control to Crucifix in BJJ. Attacking perspect
     },
     {
       "@type": "Question",
-      "name": "How should your shin be positioned when pinning the opponent's near-side arm?",
+      "name": "Crucifix from back: where does your shin pin their near-side arm?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Your shin should cross perpendicular to the opponent's upper arm and shoulder, with the shin bone creating pressure that pins their arm to their own body. Your knee should drive all the way to the mat on the far side of their body, creating a wedge that prevents arm extraction. The shin placement should be high on their arm, close to the shoulder, rather than on their forearm where they have more mechanical advantage to pull free."
@@ -98,7 +98,7 @@ description: "How to execute Back Control to Crucifix in BJJ. Attacking perspect
     },
     {
       "@type": "Question",
-      "name": "They keep elbows glued to their ribs and won't defend the choke—how do you open the crucifix entry?",
+      "name": "Back control, they keep elbows tight: how do you open the crucifix?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Increase the choke threat intensity by adjusting your choking arm deeper under the chin and closing the rear naked choke grip tighter. Most opponents will eventually commit at least one hand to neck defense when the choke becomes credible. Alternatively, use a gift wrap by pulling their near arm across their own neck, or threaten an armbar by isolating one arm with your hands. Any genuine submission threat forces a defensive reaction that opens the crucifix entry window."
@@ -106,7 +106,7 @@ description: "How to execute Back Control to Crucifix in BJJ. Attacking perspect
     },
     {
       "@type": "Question",
-      "name": "What is the most critical mechanical detail in the knee threading phase of the transition?",
+      "name": "Crucifix knee thread: what is the most critical detail?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The knee must travel completely over the opponent's arm to the far side of their body, creating a fulcrum point with the shin bone perpendicular across the upper arm near the shoulder. If the knee stops short and does not reach the mat on the far side, the arm trap lacks the mechanical advantage needed to prevent extraction. The shin must be bone-on-arm contact at the upper arm, not the forearm, because the shoulder joint restricts the opponent's ability to pull free when trapped at this angle."
@@ -114,7 +114,7 @@ description: "How to execute Back Control to Crucifix in BJJ. Attacking perspect
     },
     {
       "@type": "Question",
-      "name": "Mid-crucifix transition you feel them rolling toward you—what adjustment keeps your attack?",
+      "name": "Crucifix transition, they roll toward you: how do you keep the attack?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately drop your weight through the bottom hook and drive your hips into their back to stop the roll momentum. If the roll has already started, maintain chest-to-back connection and follow the roll rather than fighting it, which allows you to end up in mounted crucifix or standard mount. The key is never separating from their back. If you lose connection during the roll, the position degrades to a scramble. Keep the shin locked on the near arm regardless of which direction the roll goes."

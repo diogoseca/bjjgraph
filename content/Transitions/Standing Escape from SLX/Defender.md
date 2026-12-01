@@ -56,7 +56,7 @@ description: "Defend against the Standing Escape from SLX by maintaining hooks, 
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the single most important upper body grip for preventing the standing escape, and why?",
+      "name": "SLX standing escape: which upper body grip best stops it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The same-side sleeve or wrist grip is most important because it prevents the top player from using that hand to clear your hooks. Since the escape requires systematically removing your hooks with their hands, controlling one wrist effectively cuts their clearing capacity in half and forces them to work one-handed. Additionally, this grip provides pulling leverage for sweep attempts during their escape, creating a dual threat that makes the escape significantly more difficult."
@@ -64,7 +64,7 @@ description: "Defend against the Standing Escape from SLX by maintaining hooks, 
     },
     {
       "@type": "Question",
-      "name": "They clear your top SLX hook: do you replace it or transition to another position?",
+      "name": "SLX, they clear your top hook: what decides your next move?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "This depends on the speed and commitment of their clearing. If they cleared it casually and have not yet addressed your bottom ankle wrap, immediately replace the top hook from a different angle while their attention is on celebrating the clear. However, if they cleared it decisively and are already reaching for your bottom hook, transition proactively to Ashi Garami or inside Ashi by redirecting your free leg into a leg entanglement configuration. Stubbornly fighting for a single hook re-insertion against a committed escape often results in losing everything."
@@ -72,7 +72,7 @@ description: "Defend against the Standing Escape from SLX by maintaining hooks, 
     },
     {
       "@type": "Question",
-      "name": "How do you recognize the optimal moment to attempt a sweep during the standing escape?",
+      "name": "SLX standing escape: when do you attempt the sweep?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The optimal sweep moment occurs when the top player reaches down with one or both hands to clear your hooks. This action narrows their base, shifts their weight distribution forward and toward the trapped leg, and removes their hands from posting position. Watch for the moment they grip your foot - their weight commitment to the clearing action creates a directional vulnerability away from their posted free leg. Extend your legs explosively toward that vulnerability before they complete the hook removal."
@@ -80,7 +80,7 @@ description: "Defend against the Standing Escape from SLX by maintaining hooks, 
     },
     {
       "@type": "Question",
-      "name": "Both your SLX hooks are cleared and they're stepping back. What's your last-resort defense?",
+      "name": "SLX bottom, hooks cleared, they step back: what's your last resort?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately sit up explosively and grab the nearest part of their retreating leg - ankle, heel, pants cuff, or shin. This arrests the extraction and creates a connection point you can use to pull yourself toward them or re-insert hooks from close range. Simultaneously, use your free leg to chase their retreating leg by inserting a butterfly hook or reaching for their far ankle. The key is speed - every fraction of a second they step further away reduces your ability to reconnect. If you cannot reach their leg, transition immediately to seated guard and prepare to re-engage from there."

@@ -68,7 +68,7 @@ description: "A triangle from Crackhead Control requires changing the two-leg hi
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Triangle Choke from Crackhead Control: what does identify the high clinch require?",
+      "name": "Triangle Choke from Crackhead Control: what makes up the high clinch?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Start from the bottom player's reinforced high guard; do not assume the starting leg connection is already a triangle choke."
@@ -76,7 +76,7 @@ description: "A triangle from Crackhead Control requires changing the two-leg hi
     },
     {
       "@type": "Question",
-      "name": "Triangle Choke from Crackhead Control: what does create the one-arm-out shape require?",
+      "name": "Triangle Choke from Crackhead Control: where must their other arm be?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Separate the arm configuration so the head and only one arm remain in the intended triangle enclosure."
@@ -84,7 +84,7 @@ description: "A triangle from Crackhead Control requires changing the two-leg hi
     },
     {
       "@type": "Question",
-      "name": "Triangle Choke from Crackhead Control: what does place the choking leg require?",
+      "name": "Triangle Choke from Crackhead Control: where does the choking leg go?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Bring the leg across the shoulder line while preserving a comfortable hip and knee angle."
@@ -92,7 +92,7 @@ description: "A triangle from Crackhead Control requires changing the two-leg hi
     },
     {
       "@type": "Question",
-      "name": "Triangle Choke from Crackhead Control: what does close and align the triangle require?",
+      "name": "Triangle Choke from Crackhead Control: what do you set before closing?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Set the figure-four and body angle around the head and one arm before adding any closing pressure."
@@ -100,7 +100,7 @@ description: "A triangle from Crackhead Control requires changing the two-leg hi
     },
     {
       "@type": "Question",
-      "name": "Triangle Choke from Crackhead Control: what does apply controlled pressure require?",
+      "name": "Triangle Choke from Crackhead Control: how do you apply pressure?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Apply pressure gradually with close attention to the partner's signal; never wait for visible distress or fading resistance."
@@ -108,7 +108,7 @@ description: "A triangle from Crackhead Control requires changing the two-leg hi
     },
     {
       "@type": "Question",
-      "name": "Triangle Choke from Crackhead Control: what does release immediately require?",
+      "name": "Triangle Choke from Crackhead Control: what do you do on a tap?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Release fully on any tap or verbal signal. Any loss of responsiveness ends the drill immediately."

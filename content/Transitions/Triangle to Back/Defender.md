@@ -56,7 +56,7 @@ description: "How to defend against Triangle to Back in BJJ. Recognition cues, d
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest cue that they are going to your back rather than finishing the triangle?",
+      "name": "Triangle defense: what's the earliest sign they're taking your back?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is feeling the opponent's hips begin rotating perpendicular to your spine rather than maintaining the standard triangle choking angle. Simultaneously, you will feel the choking pressure decrease as they redirect their leg from squeezing your neck to steering your rotation. The grip change from your head to your far shoulder confirms the transition. Recognizing the hip rotation is critical because it occurs before the grip change and gives you maximum time to initiate defensive action."
@@ -64,7 +64,7 @@ description: "How to defend against Triangle to Back in BJJ. Recognition cues, d
     },
     {
       "@type": "Question",
-      "name": "Why is turning back into the opponent the most effective initial defensive response?",
+      "name": "Triangle to back: what does turning into them do to their rotation?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Turning into the opponent directly opposes their rotational goal and forces them to fight through your resistance rather than following your movement. The back take requires them to rotate around your body, and turning into them collapses the rotational arc they need. This either forces them to return to the triangle position where you can resume established escape sequences, or creates a scramble where their control is compromised. Turning away from the opponent, conversely, provides the exact rotational energy they need to complete the back take."
@@ -72,7 +72,7 @@ description: "How to defend against Triangle to Back in BJJ. Recognition cues, d
     },
     {
       "@type": "Question",
-      "name": "They release the triangle and get one hook but no seat belt yet: what is your defensive priority?",
+      "name": "Triangle to back, one hook but no seatbelt: what is your priority?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Your immediate priority is preventing the seat belt grip from being established while simultaneously working to clear the single hook. With only one hook and no upper body control, the opponent's back position is unstable. Clamp your elbows to your ribs to block the underhook entry, then use hip movement to face toward the hook side and begin extracting the hook using standard back escape hip movements. The single hook without seat belt is the weakest phase of their back control and offers the highest probability escape window."
@@ -80,7 +80,7 @@ description: "How to defend against Triangle to Back in BJJ. Recognition cues, d
     },
     {
       "@type": "Question",
-      "name": "When during the triangle to back transition is the defender's best window for escape?",
+      "name": "Triangle to back, defending: when is your best window to escape?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The best escape window occurs during the opponent's grip change phase, when they release their head control grip to reach for the far shoulder overhook or collar grip. During this brief moment, the opponent's upper body control is at its weakest because neither the triangle's head pull nor the back take's overhook is fully established. Explosive posture recovery or a turn-in during this window catches the opponent between two control systems, neither of which is active. This is typically a one-to-two second window that requires pre-planned defensive response."
@@ -88,7 +88,7 @@ description: "How to defend against Triangle to Back in BJJ. Recognition cues, d
     },
     {
       "@type": "Question",
-      "name": "Caught in a triangle-to-back, how should your defense differ from a turtle back take?",
+      "name": "Triangle to back, defending: how does your defense differ from turtle?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Against the triangle to back, your primary advantage is that you can disrupt the transition before back control is established by turning back into the opponent and re-engaging the triangle defense position. In a standard turtle back take, the opponent already has back exposure and is working to insert hooks. The triangle to back defender should focus on preventing the transition from completing rather than accepting back control and working escapes. Specifically, the turn-in defense is available during triangle to back because the opponent must release their triangle to complete the take, creating a control gap that does not exist in a standard back take from turtle."

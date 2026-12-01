@@ -74,7 +74,7 @@ description: "How to execute the Arm Drag Sweep in BJJ. Attacking perspective wi
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why is creating a 45-degree hip angle essential to the arm drag sweep's effectiveness?",
+      "name": "Arm Drag Sweep: what does a 45-degree hip angle do for you?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The 45-degree hip angle serves multiple critical functions: it removes you from directly in front of your opponent, eliminating their ability to use their free arm and legs to post directly forward; it begins to expose their back, creating dual-threat opportunities between sweep and back take; it allows you to generate rotational force that adds to the off-balancing effect of the arm drag itself; and it creates a mechanical advantage where your entire body works together rather than just your arms pulling. Without this angle, you are fighting directly against their strongest defensive structure."
@@ -82,7 +82,7 @@ description: "How to execute the Arm Drag Sweep in BJJ. Attacking perspective wi
     },
     {
       "@type": "Question",
-      "name": "What tells you to take the back instead of finishing the arm drag sweep?",
+      "name": "Arm Drag Sweep: what tells you to take the back instead?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The primary indicator is when your opponent posts with their free arm to prevent the sweep. This posting action, while defensive against the sweep, creates space on their back-exposed side and signals that they are committed to preventing the sweep rather than defending their back. When you see the post, immediately abandon the sweep and swim your inside arm around their waist to establish the first hook for back control. Secondary indicators include their hips turning away, upper body rotating to expose the back, or weight shifting heavily onto the posted arm."
@@ -90,7 +90,7 @@ description: "How to execute the Arm Drag Sweep in BJJ. Attacking perspective wi
     },
     {
       "@type": "Question",
-      "name": "They posture upright with both hands on your hips. How do you set up the arm drag sweep?",
+      "name": "Arm Drag Sweep, hands on your hips, upright: how do you set it up?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When opponent has strong posture with hands on your hips, you must first break that structure before the arm drag becomes viable. Use your legs to pull them forward with heel pressure into their lower back while simultaneously pulling one arm off your hip using a two-on-one grip break. Once one hand is freed, immediately secure wrist control and begin threatening the hip bump sweep, which forces them to post a hand forward. That posting hand becomes your arm drag target. The key is creating a preceding threat that generates the forward weight commitment the arm drag requires."
@@ -106,7 +106,7 @@ description: "How to execute the Arm Drag Sweep in BJJ. Attacking perspective wi
     },
     {
       "@type": "Question",
-      "name": "How deep should you pull the arm during the drag, and why does this depth matter?",
+      "name": "Arm Drag: how far past their body do you pull their arm?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "You should pull the arm deep enough that their hand reaches or passes their opposite hip, as if placing their hand in their opposite pocket. This depth is critical because it maximizes the rotational force on their upper body, prevents them from simply pulling the arm back to recover, removes their ability to post with that arm at any useful angle, and creates maximum structural compromise to their base. Shallow arm drags that only pull across the chest are easily defended because the opponent can circle their elbow back and recover the posting position."
@@ -114,7 +114,7 @@ description: "How to execute the Arm Drag Sweep in BJJ. Attacking perspective wi
     },
     {
       "@type": "Question",
-      "name": "How do your legs contribute to the arm drag sweep versus a pure arm drag to the back?",
+      "name": "Arm Drag Sweep: what do your legs supply that a back-take drag lacks?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "In the arm drag sweep, your legs provide the primary sweeping force (60-70% of total power), working in coordination with the arm drag. Depending on guard type: closed guard legs scissor, butterfly hooks elevate, seated guard legs block and sweep. This active leg engagement is what differentiates a sweep from a back take. In a pure arm drag to back take, the legs primarily maintain guard structure and help you come up, but they do not generate sweeping force. The sweep requires greater hip and leg activation to actually off-balance and topple the opponent, while the back take focuses more on climbing and establishing position behind them."

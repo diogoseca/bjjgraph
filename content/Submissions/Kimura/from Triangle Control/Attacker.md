@@ -92,7 +92,7 @@ description: "Kimura from an established triangle entanglement, with attack and 
     },
     {
       "@type": "Question",
-      "name": "Does entering Kimura from Triangle Control complete the submission?",
+      "name": "Kimura from Triangle Control: once you enter, what is still left?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "No. The attacker must still finish, and the defender can respond."

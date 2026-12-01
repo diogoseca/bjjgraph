@@ -56,7 +56,7 @@ description: "Defensive guide for surviving and escaping the Gift Wrap from Back
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest recognition cue that a Gift Wrap from Back is being attempted?",
+      "name": "Gift Wrap from back: what is the earliest cue it's being attempted?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is feeling the attacker's grip change on your wrist or forearm—specifically, one hand leaving the seatbelt clasp and gripping your wrist individually. This grip change precedes the actual threading motion and provides the maximum defensive reaction window. Training tactile sensitivity to distinguish between a wrist grip for the gift wrap versus a grip adjustment for the rear naked choke is essential for early recognition."
@@ -64,7 +64,7 @@ description: "Defensive guide for surviving and escaping the Gift Wrap from Back
     },
     {
       "@type": "Question",
-      "name": "Why is their seatbelt release during Gift Wrap threading your best moment to escape the back?",
+      "name": "Gift Wrap: why is their seatbelt release your best moment to escape?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When the attacker releases the seatbelt to free the threading arm, their upper body control is at its weakest point during the entire back control sequence. They have transitioned from a connected two-arm control to a single-arm wrist grip plus a free arm that is mid-motion. This momentary gap in upper body control reduces the force they can apply to prevent your hip escape or bridge, creating the widest escape window before the gift wrap re-establishes superior control."
@@ -72,7 +72,7 @@ description: "Defensive guide for surviving and escaping the Gift Wrap from Back
     },
     {
       "@type": "Question",
-      "name": "They thread an arm under your armpit from back control: what is your immediate defense?",
+      "name": "Back defense, an arm threads under your armpit: how do you defend?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately clamp your elbow tight to your ribs and rotate your shoulder inward to close the space under your armpit. This blocks the threading path and prevents the arm from passing through. Simultaneously, begin a hip escape away from the threading side to create distance and reduce the attacker's chest-to-back pressure. If the arm is already partially through, rotate your entire torso toward the attacker to shorten the threading path and prevent the arm from crossing your midline."
@@ -80,7 +80,7 @@ description: "Defensive guide for surviving and escaping the Gift Wrap from Back
     },
     {
       "@type": "Question",
-      "name": "How should you manage energy expenditure while defending the Gift Wrap from Back?",
+      "name": "Gift Wrap, defending from back control: how do you save energy?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Conserve energy by maintaining defensive posture through structural positioning—elbows tight to ribs, chin tucked, hips angled—rather than through constant muscular tension. Reserve explosive energy for properly timed escape attempts during the attacker's grip transitions. Avoid sustained pushing or pulling against the arm trap, which exhausts you without producing meaningful defensive progress. Time your explosive bursts to coincide with the attacker's movement or grip changes when their control is temporarily disrupted."
@@ -88,7 +88,7 @@ description: "Defensive guide for surviving and escaping the Gift Wrap from Back
     },
     {
       "@type": "Question",
-      "name": "What is the relationship between gift wrap defense and rear naked choke defense from back control?",
+      "name": "Back control: how do gift wrap and rear naked choke defense relate?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "These defenses exist in direct tension with each other. Defending the choke requires keeping hands near the neck, which exposes the arms for gift wrap capture. Defending the gift wrap may require moving a hand away from the neck, which creates a choke opportunity. Skilled attackers exploit this dilemma by feinting one attack to create openings for the other. The defender must develop the ability to address both threats simultaneously through positional defense—elbow tight, chin tucked, hips active—rather than dedicating hands to only one threat at a time."

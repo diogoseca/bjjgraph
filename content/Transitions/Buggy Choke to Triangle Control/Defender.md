@@ -56,7 +56,7 @@ description: "Recognize Buggy Choke to Triangle Control and interrupt its requir
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Against Buggy Choke to Triangle Control, what connection do you address first?",
+      "name": "Buggy Choke to Triangle Control, defending: what do you address first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Maintain head and shoulder alignment while the loop opens."
@@ -72,7 +72,7 @@ description: "Recognize Buggy Choke to Triangle Control and interrupt its requir
     },
     {
       "@type": "Question",
-      "name": "Against Buggy Choke to Triangle Control, does interrupting one grip guarantee a new position?",
+      "name": "Buggy Choke to Triangle Control: one grip broken, what do you check?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed."

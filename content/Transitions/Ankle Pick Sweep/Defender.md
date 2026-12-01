@@ -56,7 +56,7 @@ description: "How to defend against Ankle Pick Sweep in BJJ. Recognition cues, d
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which grip should you strip first when defending the ankle pick sweep setup?",
+      "name": "Ankle Pick Sweep setup, defending: which grip do you strip first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Strip the upper body grip (collar, wrist, or sleeve control) first, as it provides the pulling force that creates the rotational off-balancing necessary for the sweep to work. Without this grip, the opponent can grab your ankle all they want but cannot generate the diagonal pulling force needed to topple you. The upper body grip is the engine of the sweep - remove it and the technique stalls completely."
@@ -64,7 +64,7 @@ description: "How to defend against Ankle Pick Sweep in BJJ. Recognition cues, d
     },
     {
       "@type": "Question",
-      "name": "Why does a narrow, square stance make you especially vulnerable to the ankle pick sweep?",
+      "name": "Ankle Pick Sweep, defending: what makes a narrow, square stance weak?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "A narrow stance places both ankles within easy reaching distance of the seated player and provides minimal lateral stability against the diagonal pulling force. When your feet are close together, even a small off-balancing pull creates a large angular displacement, making it easy for the opponent to remove your base. A wide, staggered stance forces the opponent to reach further for the ankle, gives you greater base width to resist rotational forces, and allows you to quickly shift weight to your back leg when the lead ankle is attacked."
@@ -72,7 +72,7 @@ description: "How to defend against Ankle Pick Sweep in BJJ. Recognition cues, d
     },
     {
       "@type": "Question",
-      "name": "They have your ankle and the sweep is starting: what's your best immediate response?",
+      "name": "Ankle Pick Sweep, they grab your ankle: what do you do right away?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Your best immediate response depends on the sweep's progression. If the pull hasn't committed your weight yet, sprawl backward sharply to extract your ankle while driving your hips low. If you're already being pulled off balance, post your free hand to the mat with a bent elbow and immediately circle your feet toward the sweep direction to recover base. As a last resort, if the sweep is succeeding, hook one of their legs between yours as you fall to retain half guard rather than conceding full top position. The worst response is to freeze or try to stand still and resist the rotational force purely through leg strength."
@@ -80,7 +80,7 @@ description: "How to defend against Ankle Pick Sweep in BJJ. Recognition cues, d
     },
     {
       "@type": "Question",
-      "name": "How does forward-leaning posture increase your vulnerability to the ankle pick sweep?",
+      "name": "Ankle Pick Sweep defense: why does leaning forward hurt you?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Leaning forward shifts your center of gravity over your lead foot, loading most of your weight onto the very ankle the opponent is targeting. This concentrated weight makes the lead leg extremely difficult to retract when grabbed and provides the opponent with a heavy, committed target that amplifies their sweeping force. Additionally, forward lean reduces your ability to sprawl backward since your weight must first shift rearward before you can move your hips back. Keeping weight centered or slightly posterior allows rapid backward adjustment when the ankle is threatened."
@@ -88,7 +88,7 @@ description: "How to defend against Ankle Pick Sweep in BJJ. Recognition cues, d
     },
     {
       "@type": "Question",
-      "name": "What movement pattern should you adopt to make the ankle pick sweep harder to execute against you?",
+      "name": "Ankle Pick Sweep, defending: what movement makes you harder to sweep?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Constant footwork with small lateral movements, stance switches, and level changes makes you a moving target that is extremely difficult to time attacks against. Specifically, avoid standing in one spot for more than 2-3 seconds. Use small circling steps that change the angle between you and the seated player, making their hip adjustments constantly outdated. Combine this with active grip fighting to prevent them from establishing the upper body control needed to initiate the sweep, and you create a compounding defensive challenge where they must solve multiple problems simultaneously."

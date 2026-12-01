@@ -56,7 +56,7 @@ description: "Learn to defend the Re-flatten from Dogfight as the bottom player.
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Earliest cue from bottom dogfight that the top player is starting a re-flatten?",
+      "name": "Dogfight bottom: what's your earliest cue they start a re-flatten?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is the tightening of the whizzer grip combined with the opponent beginning to shift their shoulder toward your jaw for crossface placement. Before the hip drive phase begins, you can feel increased whizzer torque pulling your underhook arm downward and the opponent's chest beginning to lower as they prepare to drive forward. Recognizing these preparatory adjustments gives you the maximum response window to counter."
@@ -64,7 +64,7 @@ description: "Learn to defend the Re-flatten from Dogfight as the bottom player.
     },
     {
       "@type": "Question",
-      "name": "They have a strong crossface and are driving their hips in — your best option from dogfight?",
+      "name": "Dogfight bottom, they crossface and drive hips in: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "At this stage, maintaining upright dogfight posture is becoming difficult, so the best option is to drop your level and enter deep half guard before the flattening pressure completes. Duck under the opponent's driving pressure by threading your body underneath them, using your underhook arm to control their far leg as you transition. This converts a deteriorating defensive position into an offensive deep half guard where you have strong sweeping options available."
@@ -72,7 +72,7 @@ description: "Learn to defend the Re-flatten from Dogfight as the bottom player.
     },
     {
       "@type": "Question",
-      "name": "Why is maintaining a wide base with the outside posting leg critical for defending the re-flatten?",
+      "name": "Dogfight defending: why a wide base on your outside posting leg?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The outside posting leg provides the lateral stability necessary to resist the top player's diagonal driving pressure. A wide base creates a broad triangle of support between your two knees and your posted foot, requiring the opponent to generate significantly more force to tip you past your balance point. Without this wide base, even moderate forward pressure can collapse your structure because your center of gravity has minimal lateral support against angled force vectors."
@@ -80,7 +80,7 @@ description: "Learn to defend the Re-flatten from Dogfight as the bottom player.
     },
     {
       "@type": "Question",
-      "name": "How can you convert a failed re-flatten attempt into an offensive opportunity?",
+      "name": "Dogfight bottom, their re-flatten fails: how do you attack?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When the top player fails to flatten you, they have typically committed significant weight forward and their whizzer grip may have loosened from the effort. This creates a window to deepen your underhook toward their far hip, circle your posting leg forward, and attack with a sweep or back take entry. The opponent's forward weight commitment and momentary grip relaxation provide the opening you need to transition from defense to offense immediately."

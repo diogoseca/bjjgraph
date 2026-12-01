@@ -74,7 +74,7 @@ description: "Complete guide to executing the sit-out escape from BJJ side contr
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Mechanically, how does the sit-out differ from shrimping escapes from side control bottom?",
+      "name": "Sit-out vs shrimping from Side Control: how does the movement differ?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The sit-out generates rotational force around a posted hand pivot point, creating a completely different escape vector than lateral shrimping. While shrimping moves the hips laterally to create space for guard recovery, the sit-out rotates the entire body 180 degrees to face the opponent directly. This rotational movement is harder for the top player to follow because it requires them to change their entire control orientation, whereas they can easily chase lateral shrimps by following hip movement along the same plane."
@@ -82,7 +82,7 @@ description: "Complete guide to executing the sit-out escape from BJJ side contr
     },
     {
       "@type": "Question",
-      "name": "A crushing crossface blocks base-building: how do you modify the sit-out entry?",
+      "name": "Sit-out, crossface on you: how do you change the entry?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Use the peek-out variation by first clearing your head underneath the opponent's near arm. Create an initial frame with your far arm against their hip, bridge explosively to create momentary space, then slide your head under their crossface arm. Once your head is clear of the obstruction, you can build base without the crossface blocking your movement. The bridge timing is critical and must be sharp enough to create the space for head clearance before the opponent can re-settle their weight."
@@ -90,7 +90,7 @@ description: "Complete guide to executing the sit-out escape from BJJ side contr
     },
     {
       "@type": "Question",
-      "name": "What is the most critical timing window for initiating the sit-out from side control bottom?",
+      "name": "Side Control bottom: when is the best moment to start the sit-out?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The optimal timing occurs when the opponent transitions between attacks or adjusts their control position. Specifically when they lift their hips to switch from crossface to north-south, when they reach for a submission grip with the far hand, or when they shift weight toward your head to set up a mount transition. These moments create brief hip-space opportunities and compromise their base, making it significantly harder for them to respond to the explosive sit-out. Attempting the sit-out against a settled and stabilized opponent is the most common timing error."
@@ -98,7 +98,7 @@ description: "Complete guide to executing the sit-out escape from BJJ side contr
     },
     {
       "@type": "Question",
-      "name": "Your posted hand collapses mid sit-out rotation: what went wrong and how do you fix it?",
+      "name": "Sit-out, your post collapses mid-rotation: how do you fix the post?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The post likely failed because the hand was placed too close to the body, positioned too far underneath the shoulder, or the wrist was not locked firm. The correction is to plant the hand slightly forward and outside shoulder width with a straight locked wrist and fingers pointing away from the opponent. The arm should have a slight bend to absorb force without collapsing. Additionally, driving off the far foot too aggressively without sufficient post structural strength creates the collapse. Build post strength through specific drilling before attempting at full speed."
@@ -106,7 +106,7 @@ description: "Complete guide to executing the sit-out escape from BJJ side contr
     },
     {
       "@type": "Question",
-      "name": "What grips or frames do you need before starting a sit-out from side control bottom?",
+      "name": "Sit-out from Side Control bottom: what grips or frames come first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "You do not need traditional grappling grips to execute the sit-out. Instead you need structural frames. Your near-side forearm should create space against the opponent's hip or ribcage, and your far hand should control their crossface arm or post against their head. The critical requirement is that your frames have created enough separation at the hips to insert a knee and begin building a turtle-like base. Once in the base position, your hands transition from defensive frames to the posting configuration needed for the sit-out pivot."
@@ -114,7 +114,7 @@ description: "Complete guide to executing the sit-out escape from BJJ side contr
     },
     {
       "@type": "Question",
-      "name": "Mid sit-out they circle to your back and start inserting hooks: what do you do?",
+      "name": "Sit-out, they circle to your back and start a hook: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Accelerate the rotation to complete the sit-out before hooks can be fully secured. If the near hook is partially inserted, immediately sit your hips to the mat on the opposite side and turn to face them while using your hands to fight the hook out. If both hooks begin entering, abandon the sit-out and address the back control threat by getting your shoulders to the mat and fighting the seatbelt grip. The worst outcome is a half-completed sit-out where you are in unstable turtle with hooks partially established. Commit fully in one direction."

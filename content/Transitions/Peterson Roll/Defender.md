@@ -56,7 +56,7 @@ description: "How to defend against Peterson Roll in BJJ. Recognition cues, defe
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest recognition cue that a Peterson Roll is being attempted?",
+      "name": "Turtle top: what is the earliest cue of a Peterson Roll?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is when the bottom player reaches back with their near arm to capture your wrist or sleeve instead of maintaining their standard defensive turtle posture with elbows tight to knees. This reaching motion indicates they are initiating the arm trap that is essential for the Peterson Roll. Recognizing this immediately allows you to either withdraw the targeted arm or post your free hand before the roll can develop."
@@ -64,7 +64,7 @@ description: "How to defend against Peterson Roll in BJJ. Recognition cues, defe
     },
     {
       "@type": "Question",
-      "name": "Why is over-committing forward pressure the most common mistake when defending the Peterson Roll?",
+      "name": "Peterson Roll defense: why does overcommitting forward hurt you?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The Peterson Roll specifically exploits forward weight commitment by channeling that momentum into rotational force for the reversal. When you drive straight forward into a turtled opponent, you provide exactly the energy they need to fuel the roll. The more you push forward, the easier the roll becomes. Instead, distribute weight at an angle through shoulder pressure while keeping hips back and low, maintaining the ability to sprawl instantly without providing rollable momentum."
@@ -72,7 +72,7 @@ description: "How to defend against Peterson Roll in BJJ. Recognition cues, defe
     },
     {
       "@type": "Question",
-      "name": "Your opponent captures your wrist and you feel their hip begin to load - is it too late to defend?",
+      "name": "Peterson Roll, wrist caught and hip loading: too late to defend?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Not if you respond immediately. The critical window between wrist capture and full roll initiation is approximately one to two seconds. In that window, you can either strip the grip by sharply pulling your arm toward your own hip while circling your hand, or sprawl your hips back forcefully while posting your free hand on the mat. If you feel full rotational momentum already carrying you, switch to the follow strategy - maintain chest-to-back connection and follow the roll to secure back control rather than fighting the physics."
@@ -80,7 +80,7 @@ description: "How to defend against Peterson Roll in BJJ. Recognition cues, defe
     },
     {
       "@type": "Question",
-      "name": "How should you modify your turtle top attacks to minimize Peterson Roll vulnerability?",
+      "name": "Turtle top: how do you attack while avoiding the Peterson Roll?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Never extend a single arm for underhook or harness without maintaining a secondary post or control point with your other hand. Use sequential grips rather than diving both arms in simultaneously. Approach the seatbelt by first establishing one control point securely, then adding the second while the first provides your base. When attacking from turtle top against a Peterson Roll-aware opponent, consider using front headlock entries that control the head rather than reaching behind for harness, reducing the arm exposure that the Peterson Roll requires."
@@ -88,7 +88,7 @@ description: "How to defend against Peterson Roll in BJJ. Recognition cues, defe
     },
     {
       "@type": "Question",
-      "name": "When is following the Peterson Roll to maintain back control a better option than trying to stop it?",
+      "name": "Peterson Roll: when is following the roll better than stopping it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Following the roll is the better option when the roll has already developed significant rotational momentum that posting alone cannot stop, typically when your wrist has been captured and the bottom player's hip has already threaded underneath. At this point, fighting the roll wastes energy and usually fails. By maintaining tight chest-to-back connection, keeping your seatbelt grip, and threading your hooks during the rotation, you can convert their reversal attempt into your advancement to full back control with hooks."

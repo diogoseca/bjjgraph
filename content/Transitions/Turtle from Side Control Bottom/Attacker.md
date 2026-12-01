@@ -74,7 +74,7 @@ description: "Master the turtle turn execution from side control bottom. Learn f
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the most critical body connection to maintain during the turning motion and why?",
+      "name": "Side Control bottom, turtle turn: which body connection matters most?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The elbow-to-knee connection on the near side is the most critical body structure during the turn. This connection creates a sealed defensive shell that prevents the opponent from inserting underhooks, hooks, or reaching your neck as you rotate from your back to your hands and knees. Without this connection, the gap between your upper and lower body becomes an entry point for back control establishment, making the turn counterproductive."
@@ -82,7 +82,7 @@ description: "Master the turtle turn execution from side control bottom. Learn f
     },
     {
       "@type": "Question",
-      "name": "When is the optimal timing window to initiate the turtle turn from side control bottom?",
+      "name": "Side Control bottom: when do you start the turtle turn?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The optimal timing window occurs when the opponent shifts their weight during transitions or submission setups. Specifically, when they lift their hips to attempt an americana, adjust for a kimura, or shift weight toward your head for a north-south transition. These moments create momentary gaps in hip pressure that allow the turning motion to succeed. Attempting the turn against settled, heavy side control pressure has a significantly lower success rate."
@@ -90,7 +90,7 @@ description: "Master the turtle turn execution from side control bottom. Learn f
     },
     {
       "@type": "Question",
-      "name": "Turning to turtle from side control bottom, a heavy crossface blocks you. How do you adjust?",
+      "name": "Side Control bottom, crossface blocks your turn: how do you adjust?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When the crossface blocks the turn, switch strategies rather than fighting through it. Options include using a stronger bridge combined with far-side underhook to create more space, switching to a hip escape toward the opponent instead of away, or threatening a guard recovery with your far-side leg to force the opponent to address a different threat. This may lighten the crossface pressure enough for a subsequent turn attempt from a different angle."
@@ -98,7 +98,7 @@ description: "Master the turtle turn execution from side control bottom. Learn f
     },
     {
       "@type": "Question",
-      "name": "What frame must be established before initiating the turn and where should it be positioned?",
+      "name": "Side Control bottom: what frame do you set before turning to turtle?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The near-side forearm frame against the opponent's hip crease or across their shoulder is the essential pre-turn structure. This frame creates the initial separation between your body and the opponent's, preventing them from simply following your rotation with their chest pressure. The far-side arm should simultaneously control the opponent's upper body through collar grip, underhook, or wrist control to manage their positioning throughout the turn."
@@ -106,7 +106,7 @@ description: "Master the turtle turn execution from side control bottom. Learn f
     },
     {
       "@type": "Question",
-      "name": "Why is remaining static in turtle position dangerous after completing the turn?",
+      "name": "Turtle from Side Control, you stay static: what do they get?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Static turtle is dangerous because it gives the opponent unlimited time to systematically establish back control through seatbelt grip, hook insertion, and harness control. The opponent transitions from side control top to turtle top, where they have multiple high-percentage attack pathways including back takes, front headlock submissions, and crucifix entries. The turtle should be treated as a momentary waypoint with immediate continuation to guard recovery or standing."
@@ -114,7 +114,7 @@ description: "Master the turtle turn execution from side control bottom. Learn f
     },
     {
       "@type": "Question",
-      "name": "They start inserting a hook as you finish turning to turtle. What is your immediate response?",
+      "name": "Turtle turn from Side Control, they insert a hook: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately kick your leg back and away from the hooking foot while simultaneously initiating a sit-through to the opposite side. Do not allow the hook to settle because the window for defending a single hook is small. If the hook sets before you can clear it, shift your defensive priority to preventing the second hook and the seatbelt grip while working a sit-through or granby roll escape. Speed of response is critical during this transition moment."

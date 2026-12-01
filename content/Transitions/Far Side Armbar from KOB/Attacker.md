@@ -74,7 +74,7 @@ description: "Master the attacking mechanics of the far side armbar from knee on
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the optimal timing window to initiate the far side armbar from knee on belly?",
+      "name": "Far Side Armbar from KOB: when do you start the attack?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The optimal timing is when the opponent extends their far arm to push against your knee or reaches across their body to frame. This defensive reaction exposes the far wrist and momentarily commits their arm away from their torso. Initiating before this reaction means the arm is tucked and inaccessible. Waiting too long allows the opponent to retract the arm after relieving pressure. The window is typically one to two seconds of arm extension."
@@ -82,7 +82,7 @@ description: "Master the attacking mechanics of the far side armbar from knee on
     },
     {
       "@type": "Question",
-      "name": "What conditions must exist before attempting the far side armbar from knee on belly?",
+      "name": "Far Side Armbar from KOB: what must be true before you start it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "You need established knee on belly with your knee on the solar plexus and a stable base, a collar or upper body grip with your near hand to prevent turning, the opponent's far arm extended or accessible rather than tucked tight, and sufficient balance to release your far hand and reach across without losing the position. If the opponent is already turned significantly to their side, the far arm angle makes this attack very difficult to execute."
@@ -90,7 +90,7 @@ description: "Master the attacking mechanics of the far side armbar from knee on
     },
     {
       "@type": "Question",
-      "name": "What is the most critical hip movement during the transition from knee on belly to armbar control?",
+      "name": "KOB to armbar: where must your hips land when you sit back?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The most critical movement is using the knee on belly as a pivot point while swinging the leg over the head, then dropping your hips directly next to the opponent's shoulder with zero gap. Your hip bone should contact their deltoid immediately upon sitting back. If your hips land even a few inches away from the shoulder, the opponent can retract their arm or create enough space to begin an escape sequence that compromises the entire position."
@@ -98,7 +98,7 @@ description: "Master the attacking mechanics of the far side armbar from knee on
     },
     {
       "@type": "Question",
-      "name": "What is the most common reason practitioners fail the far side armbar from knee on belly?",
+      "name": "Far Side Armbar from KOB: what is the most common reason it fails?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The most common failure is initiating the leg swing before establishing secure wrist control on the far arm. Without the wrist locked down, the leg swing becomes a positional sacrifice — you abandon knee on belly's dominant pressure without securing the submission pathway. The opponent can easily turn, recover guard, or scramble during the transition when their arm remains free and they have no reason to stay flat."
@@ -106,7 +106,7 @@ description: "Master the attacking mechanics of the far side armbar from knee on
     },
     {
       "@type": "Question",
-      "name": "What specific grips are required at each phase of the far side armbar execution?",
+      "name": "Far Side Armbar from KOB: which grips do you use, in order?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Phase one requires a collar grip with the near hand and belt or hip grip with the far hand for KOB stability. Phase two requires the near hand to release the collar and reach across to capture the far wrist while the far hand can briefly post for balance. Phase three requires both hands on the captured arm — one at the wrist and one supporting above the elbow — as you sit back into armbar control. The grip transitions must be smooth and deliberate to avoid creating defensive windows."
@@ -114,7 +114,7 @@ description: "Master the attacking mechanics of the far side armbar from knee on
     },
     {
       "@type": "Question",
-      "name": "Finishing the far side armbar from KOB, in which directions do you apply force?",
+      "name": "Far Side Armbar from KOB, finish: which directions do you apply force?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "In the finishing position, force is applied in two coordinated vectors: hips drive upward against the back of the elbow while both hands pull the wrist downward toward your sternum. These opposing forces create the hyperextension leverage across the elbow joint. During the initial wrist capture, pull the far arm toward your body and across the opponent's centerline to begin isolation. During the leg swing, rotational momentum carries you perpendicular to the opponent's body."
