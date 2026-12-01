@@ -325,10 +325,13 @@ function ngFlowP(K, m, i, t) {
  * Defender deck (NG_FLOW_DEF_LO). [p, dp]: dp = dp/dm of that deck, −1, or 0 at the floor and for every other move.
  */
 function ngFlowOppP(m, a) {
-  if (!(a.ddeck >= 0)) return [a.p0, 0];
+  if (!(a.ddeck >= 0)) return a.p0;
   const raw = a.p0 - m[a.ddeck], floor = Math.min(a.p0, NG_FLOW_DEF_LO);
-  return raw <= floor ? [floor, 0] : [raw, -1];
+  return raw <= floor ? floor : raw;
 }
+// its derivative: −1 above the floor, 0 at it or for a move your defence does not reach (no array: this runs per state,
+// move and ply, and an allocation there cost the weak spots' solve ~30% on a phone)
+function ngFlowOppD(m, a) { return a.ddeck >= 0 && a.p0 - m[a.ddeck] > Math.min(a.p0, NG_FLOW_DEF_LO) ? -1 : 0; }
 
 /**
  * Policy evaluation. `solve_edge_values.solve()` with argmax replaced by pi — the initiative
@@ -357,24 +360,25 @@ export function ngFlowBackward(K, m, lam, H, pi, keepAB) {
       let w = 0, l = 0;
       const aboRow = keepAB ? [] : null;
       for (let t = 0; t < hand.length; t++) {
-        const a = acts[t], p = ngFlowOppP(m, a)[0];
-        let aw = 0, al = 0;
-        const bv = [];
-        for (let b = 0; b < 2; b++) {
-          const bw = b === 0 ? p : 1 - p, cells = hand[t][b];
-          let cw = 0, cl = 0;
-          for (let c = 0; c < cells.length; c++) {
-            const cell = cells[c];
-            if (cell[1] === KW) cl += cell[0];        // THEY win -> I lose
-            else if (cell[1] === KL) cw += cell[0];
-            else if (cell[2] >= 0) { cw += cell[0] * pVw[cell[2]]; cl += cell[0] * pVl[cell[2]]; }
-          }
-          bv.push([cw, cl]);
-          if (bw <= 0 || !cells.length) continue;
-          aw += bw * cw; al += bw * cl;
+        const a = acts[t], p = ngFlowOppP(m, a), S = hand[t][0], M = hand[t][1];
+        let sw = 0, sl = 0, mw = 0, ml = 0;
+        for (let c = 0; c < S.length; c++) {
+          const cell = S[c];
+          if (cell[1] === KW) sl += cell[0];          // THEY win -> I lose
+          else if (cell[1] === KL) sw += cell[0];
+          else if (cell[2] >= 0) { sw += cell[0] * pVw[cell[2]]; sl += cell[0] * pVl[cell[2]]; }
         }
+        for (let c = 0; c < M.length; c++) {
+          const cell = M[c];
+          if (cell[1] === KW) ml += cell[0];
+          else if (cell[1] === KL) mw += cell[0];
+          else if (cell[2] >= 0) { mw += cell[0] * pVw[cell[2]]; ml += cell[0] * pVl[cell[2]]; }
+        }
+        let aw = 0, al = 0;
+        if (p > 0 && S.length) { aw += p * sw; al += p * sl; }
+        if (1 - p > 0 && M.length) { aw += (1 - p) * mw; al += (1 - p) * ml; }
         w += a.att * aw; l += a.att * al;         // the opponent always SAMPLES
-        if (keepAB) aboRow.push([bv[0][0] - lam * bv[0][1], bv[1][0] - lam * bv[1][1]]);
+        if (keepAB) aboRow.push([sw - lam * sl, mw - lam * ml]);
       }
       nUw[i] = w; nUl[i] = l;
       if (keepAB) aboPly[i] = aboRow;
@@ -492,8 +496,8 @@ export function ngFlowAdjoint(K, m, lam, H, pi, d0) {
       for (let t = 0; t < hand.length; t++) {
         const a = acts[t], w = r * a.att;
         if (w === 0) continue;
-        const op = ngFlowOppP(m, a), p = op[0];
-        if (op[1]) grad[a.ddeck] += w * (abo[i][t][0] - abo[i][t][1]) * op[1];   // YOUR DEFENCE: less of their success
+        const p = ngFlowOppP(m, a), dp = ngFlowOppD(m, a);
+        if (dp) grad[a.ddeck] += w * (abo[i][t][0] - abo[i][t][1]) * dp;   // YOUR DEFENCE: less of their success
         for (let b = 0; b < 2; b++) {
           const bw = b === 0 ? p : 1 - p, cells = hand[t][b];
           if (bw <= 0 || !cells.length) continue;

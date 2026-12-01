@@ -23334,12 +23334,27 @@ from standing; the report is reports/planner.md, "BLEND1, defence options"):
 - greedy per position against per item: 9 of 14 frozen players' first 20 identical, 5 share 12-18; the win gain within 1% over
   500 in the simulation, at a quarter of the solves (`NG_PQ_GREEDY` = "position", one constant).
 
+**The value is lazy** (the orchestrator's ruling on the phone cost: 0.5 to 0.8 s a plan at 4× CPU when the value was solved
+inside the call). No plan solves in the call that asked: the solves are kept for the player's mastery as it is (a fingerprint
+of every deck's), priced after the frame one solve a task (`ngPqWarm`), and reused until an answer changes mastery; the drawer
+row's count never reads the value (`planSummary(1)`); a plan that needs a value not priced yet is the traffic order, said
+("pending"). Measured at 390×631, touch, CPU 4× (scratch/planner/phone_timing.mjs and phone_answer.mjs, outside the repo):
+- the row's count 77–98 ms; an open right after an answer (not priced yet) 76–100 ms; an open with due cards filling the day
+  69–119 ms; an open with the value priced 124–167 ms; none of them makes a solve (before: 511–844 ms, five solves);
+- the warm-up: about 2 to 4 s of wall time after the frame, in tasks of 70–400 ms, off any tap;
+- right after an answer FLOW's weak-spots score is solved again (before BLEND1 too): dev 807–868 ms, BLEND1 775–847 ms once
+  the opponent's turn stopped allocating per state and move (it had cost ~30%).
+- Pinned: `tests/plan_blend.test.mjs` ("lazy: …", mutants V9, V10, V12) and `e2e/journeys/practice-order.spec.ts` ("opening
+  with due cards never prices the value": plans built, solves 0; mutant V11).
+
 **Not priced, for the owner** (two decisions): defending TRANSITIONS (21.3% of the game; no odds read it anywhere: the game,
 the MDP's opponent and FLOW would all change) and mastery past the cap (the knowledge law; it must only add). Nothing in the
 cards joins a defending deck to its attacking deck (0 of 397 shared groups).
 
-**Bytes.** Eager +268 B gzip (FLOW's defence ~224, the planner join ~40; accepted by the orchestrator: one FLOW for weak spots
-and the plan). Deferred +6,755 B raw (`gameplan.js`: FLOW's solver bundled into the planner ~3,486, the law ~2,956).
+**Bytes.** Eager +298 B gzip against dev (FLOW's defence ~224, the planner join and its laziness ~70; accepted by the
+orchestrator: one FLOW for weak spots and the plan). Deferred +9,238 B raw (`gameplan.js` 57,016 → 66,254: FLOW's solver
+bundled into the planner, the law, the memo and its warm-up); the deferred ceiling moved to its measured use, 574,247 B, in its
+own commit (the owner's standing rule, within his 600,000).
 
 **Proof.** `tests/plan_blend.test.mjs` (11; frozen `tests/artifacts/plan_value_first20.json`), mutants V1-V8 each red on a
 named test (its header). `tests/flow.test.mjs` 26/26. Three journeys read the count line by `plan.value`.

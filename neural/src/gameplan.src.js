@@ -2,7 +2,9 @@
 // writer or game probability lives here. Units are distinct question hashes, not
 // deck copies, prep credits, or predicted real-world wins.
 import { ngGameplanReviewed, ngGameplanDebt } from "./gameplan-debt.src.js";
-import { ngPracticeOrder } from "./practice-queue.src.js";
+import { ngPracticeOrder, ngPracticeValueGen } from "./practice-queue.src.js";
+// the value order's counters (v1.326.0): plans built, solves made, warm-ups landed; read by the journeys through the runtime
+export { ngPracticeCounts } from "./practice-queue.src.js";
 // Master the game's list (L1, v1.290.0) rides this deferred bundle: the runtime the page already waits for
 export { ngMasterRows, ngMasterStart, ngMasterWhen, ngMasterPaint } from "./master-list.src.js";
 // the cloze (L2, v1.292.0): a position's moves, asked in the list; the app calls these through the runtime
@@ -256,7 +258,7 @@ function ngGameplanOrder(input) {
   // is rebuilt on every roll exchange (its ledger), and a value rebuilt per exchange would cost a solve a move while nothing the
   // player answered changed; the personal policy it carries refreshes at the next answer (`revision`) or a new kernel
   const key = [input.srs, input.stage, input.game, input.seats, input.day, input.goal, input.revision, exact, input.live,
-    input.moves, input.moveSeats, input.movesRev, input.flow ? input.flow.kernel : input.flow, input.lam];
+    input.moves, input.moveSeats, input.movesRev, input.flow ? input.flow.kernel : input.flow, input.lam, ngPracticeValueGen(), input.lazy];
   const c = ngGameplanOrderAt;
   if (c && c.key.every((v, i) => v === key[i])) return c.order;
   const order = ngPracticeOrder(input);

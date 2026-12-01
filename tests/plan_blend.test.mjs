@@ -22,6 +22,13 @@
 //   V7  the opponent's finish ignores your defence (ngFlowOppP returns p0)    → "your defence of a finish is priced in FLOW…" and
 //                                                                             "the chink in your armor…"
 //   V8  greedy off (the value function priced once, never again)            → "greedy: the value is asked again after every new thing…"
+//   V9  the app's plan solved in the call (not lazy)                         → "lazy: no plan solves in the call that asked…"
+//   V10 the memo ignores mastery (an old value served after an answer)       → the same
+//   V11 the value priced up front, before the day is known to reach new material
+//                                                                             → e2e/journeys/practice-order.spec.ts "opening with due cards
+//                                                                               never prices the value…" (built into the bundle; two
+//                                                                               weaker forms survived there, recorded in its comment)
+//   V12 the row's count reads the value (count mode as the open path)          → "lazy: …" ("the count reads no value")
 //
 // NOT COVERED here: the page in a browser (the Master-the-game journeys read the plan's words: e2e/journeys/srs-due.spec.ts,
 // practice-page.spec.ts, gameplan-learning-loop.spec.ts); how long one solve takes on a phone (16 ms in node on the build box).
@@ -117,6 +124,16 @@ function app(frame, rec = {}) {
   a.setGameplanRuntime(gameplanRuntime);
   return a;
 }
+// THE APP IS LAZY (v1.326.0): its first plan for a mastery not yet priced is the traffic order, "pending", and the solves run
+// after (setTimeout here: no frames in node). `settled` asks again until they are in, as the page's `ready` does.
+async function settled(a) {
+  let p = a.planSummary();
+  for (let i = 0; i < 2000 && p && p.value && p.value.status === "pending"; i++) {
+    await new Promise((r) => setTimeout(r, 0));
+    if (!gameplanRuntime.ngPracticeCounts().pending) p = a.planSummary();
+  }
+  return p;
+}
 const fnv = (s) => { let h = 0x811c9dc5; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 0x01000193) >>> 0; } return ("0000000" + h.toString(16)).slice(-8); };
 // PLAN2's six players (and the chink, below), as stored records: every card of a deck set answered right (none due), or overdue for "returning"
 function players(a) {
@@ -186,8 +203,8 @@ test("on the real wire every new thing is priced or counted, and the defending h
 
 // ── Part 3: the app's join and the six players ──────────────────────────────────────────────────────────────────────
 
-test("the app prices new things by value, and says so; a cold FLOW is today's order, named", () => {
-  const a = app("gi", players(app("gi")).one), plan = a.planSummary();
+test("the app prices new things by value, and says so; a cold FLOW is today's order, named", async () => {
+  const a = app("gi", players(app("gi")).one), plan = await settled(a);
   assert.equal(plan.order, "worth");
   assert.equal(plan.value && plan.value.status, "ok", "the plan's new things came by value");
   assert.deepEqual([plan.value.lam, plan.value.start], [3, "standing-position"]);
@@ -208,12 +225,12 @@ test("the app prices new things by value, and says so; a cold FLOW is today's or
 });
 
 const FIRST20 = R("tests/artifacts/plan_value_first20.json");
-test("the six players' first 20 new things are frozen; what is due never moves", () => {
+test("the six players' first 20 new things are frozen; what is due never moves", async () => {
   const got = {};
   for (const frame of ["gi", "nogi"]) {
     const P = players(app(frame));
     for (const [name, rec] of Object.entries(P)) {
-      const a = app(frame, rec), plan = a.planSummary(), game = a._ratingGame(frame);
+      const a = app(frame, rec), plan = await settled(a), game = a._ratingGame(frame);
       // the order as it was before v1.313.0: the same law and inputs, no FLOW handed in
       const base = ngPracticeOrder({ day: a._epochDay(), goal: plan.target - plan.reviewed.length, srs: a.srs, stage: a.stage,
         decks: a._gameplanDecks(true), game, seats: a._practiceSeats(game), moves: {}, moveSeats: a._practiceSeatsAt.mseats });
@@ -295,11 +312,11 @@ function chink(a, frame) {
   }
   return { rec, weak, CH, seats };
 }
-test("the chink in your armor: a strong player who cannot escape mount or side control is asked those escapes first", () => {
+test("the chink in your armor: a strong player who cannot escape mount or side control is asked those escapes first", async () => {
   for (const frame of ["gi", "nogi"]) {
     const probe = app(frame), C = chink(probe, frame);
     const a = app(frame, C.rec);
-    const plan = a.planSummary();
+    const plan = await settled(a);
     assert.equal(plan.value && plan.value.status, "ok", frame);
     // the first positions are the two it cannot escape, each taking every new thing a position may take in a day (2 moves and
     // cards to 4: U171 a's rule); only then does the day go on, to deeper cards that add nothing more to winning (by traffic)
@@ -330,4 +347,41 @@ test("the chink in your armor: a strong player who cannot escape mount or side c
     const defs = items.filter((it) => it.kind === "card" && it.deck.endsWith("|Defender") && C.weak(it.deck));
     assert.ok(defs.length >= 20 && defs.every((it) => val.g.get(it.id) > 0), `${frame}: ${defs.length} defences of a finish there, each priced`);
   }
+});
+
+// THE ORCHESTRATOR'S RULING ON THE PHONE COST (v1.326.0): no plan solves inside the call that asked; the value is priced once per
+// mastery, after, and reused until an answer changes mastery
+test("lazy: no plan solves in the call that asked; the value is priced after, once per mastery, and reused", async () => {
+  const a = app("gi", players(app("gi")).one), C = () => gameplanRuntime.ngPracticeCounts();
+  const c0 = C(), p1 = a.planSummary(), c1 = C();
+  assert.equal(p1.value.status, "pending", "a mastery not priced yet: the traffic order now, said");
+  assert.equal(c1.solves, c0.solves, "and not one solve inside the call");
+  assert.ok(c1.plans > c0.plans, "a plan was built (the counter looked)");
+  for (const r of p1.fresh) assert.equal(r.reason, "New cards, picked for how often this comes up in your rolls.", "the words of the order it is");
+  const p2 = await settled(a), c2 = C();
+  assert.equal(p2.value.status, "ok");
+  assert.ok(c2.solves > c1.solves && c2.warmed === c1.warmed + 1, "the warm-up priced it, once");
+  a._knowledgeRevision = (a._knowledgeRevision || 0) + 1;   // asked again, nothing learned: the same mastery
+  const p3 = a.planSummary(), c3 = C();
+  assert.equal(p3.value.status, "ok", "reused");
+  assert.equal(c3.solves, c2.solves, "no solve: the mastery did not change");
+  a.prep = { ...a.prep, "Side Control|Bottom": 1 }; a._knowledgeRevision++;   // an answer that changes mastery
+  const p4 = a.planSummary(), c4 = C();
+  assert.equal(p4.value.status, "pending", "a new mastery: priced again, after");
+  assert.equal(c4.solves, c3.solves, "still never inside the call");
+  // the drawer row's count (`planSummary(1)`): the plain law, never a solve, never the value read; it starts the warm-up
+  await settled(a);
+  a.prep = { ...a.prep, "Mount|Top": 1 }; a._knowledgeRevision++;
+  const c5 = C(), pc = a.planSummary(1), c6 = C();
+  assert.equal(pc.value.status, "skipped", "the count reads no value");
+  assert.equal(c6.solves, c5.solves, "and solves nothing in the call");
+  assert.ok(c6.pending, "but the warm-up for this mastery has started");
+  const p6 = await settled(a);
+  assert.equal(p6.value.status, "ok", "and the next plan finds it priced");
+  // with something due filling the day, nothing is priced at all
+  const due = app("gi", players(app("gi")).returning), d0 = C(), pd = due.planSummary(), d1 = C();
+  assert.ok(d1.plans > d0.plans, "a plan was built");
+  assert.equal(pd.value.status, "unused", "a day of reviews needs no value");
+  assert.equal(d1.solves, d0.solves, "and asks for none");
+  await settled(a);
 });
