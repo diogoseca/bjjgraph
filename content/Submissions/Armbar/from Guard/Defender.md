@@ -210,7 +210,7 @@ Defending the armbar from guard requires understanding the attacker's sequential
 
 </div>
 
-<div class="film-clip">
+<div class="film-clip film-clip--vertical">
 
 ![](https://www.youtube.com/watch?v=kNdKfUdgO4I)
 
