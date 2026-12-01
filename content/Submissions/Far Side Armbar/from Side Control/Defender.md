@@ -232,7 +232,7 @@ From a strategic perspective, the best defense against the far side armbar is ne
 
 </div>
 
-<div class="film-clip">
+<div class="film-clip film-clip--vertical">
 
 ![](https://www.youtube.com/watch?v=kNdKfUdgO4I)
 
