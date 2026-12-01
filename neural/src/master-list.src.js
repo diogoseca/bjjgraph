@@ -318,7 +318,7 @@ export const ngMasterLookCSS = (L) => {
     T + ".ng-dr-rank{margin:0 " + B.x + "px " + B.below + "px}" + T + ".ng-dr-rank-top{opacity:" + B.barAlpha + "}" + T + ".ng-belt-num{font-size:" + B.numSize + "px;color:" + B.numColor + "}" +
     T + ".ng-dr-rank-line{font-size:" + B.lineSize + "px;color:" + B.lineColor + "}" + T + ".ng-dr-rank-line b{color:" + B.bold + ";font-weight:" + B.boldWeight + "}" +
     // a card open: the belt line, the count, the card and its peek, the navigation; the list waits behind ≡
-    "[data-master-card]>[data-master-rows]>:not([data-master-ask])" + (O.placeRow ? ":not([data-on])" : "") + ",[data-master-card]>[data-master-note],[data-master-card]>[data-plan-more],[data-master-card]>[data-master-belts],[data-master-card]>[data-master-shelf],[data-master-card]>[data-master-details]" + (O.slim ? "" : ",[data-master-card]>[data-master-slim]") + "{display:none!important}" +
+    "[data-master-card]>[data-master-rows]>:not([data-master-ask])" + (O.placeRow ? ":not([data-on])" : "") + ",[data-master-card]>[data-master-note],[data-master-card]>[data-plan-more],[data-master-card=ask]>[data-master-belts],[data-master-card=ask]>[data-master-shelf],[data-master-card]>[data-master-details]" + (O.slim ? "" : ",[data-master-card]>[data-master-slim]") + "{display:none!important}" +
     ".ng-mpeek{display:block;width:100%;height:" + P.h + "px;margin:" + P.gap + "px 0 0;padding:9px 14px 0;overflow:hidden;border:1px solid rgba(150,170,210,.2);border-bottom:0;border-radius:12px 12px 0 0;" +
     "background:linear-gradient(180deg,rgba(40,48,78,.6),rgba(17,21,34,0));color:#c2cce0;font:inherit;font-size:12.5px;font-weight:600;text-align:left;opacity:" + P.alpha + ";cursor:pointer;white-space:nowrap;text-overflow:ellipsis}" +
     ".ng-mpeek i{font-style:normal;font-size:9.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#7e8aa3;margin-right:6px}.ng-mpeek em{font-style:normal;font-size:9px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#8fb0ff;margin-left:3px}.ng-mpeek small{font-size:10.5px;color:#7e8aa3;margin-left:6px}" +
@@ -358,7 +358,12 @@ export function ngMasterCard(app, s) {
   const page = s.top && s.top.parentNode;
   if (!page || !s.rows) return;
   if (!document.getElementById("ng-master-look")) { const st = document.createElement("style"); st.id = "ng-master-look"; st.textContent = ngMasterLookCSS(NG_PRACTICE_LOOK); document.head.appendChild(st); }
-  page.toggleAttribute("data-master-card", !s.list);
+  // A LESSON FROM THE SHELF KEEPS ITS LADDER (dev's own rule, challenge-curriculum.spec.ts: "its deck opens in the session, the
+  // ladder staying put"): a card the player opened from Belt lessons (its row's `source` "lesson", or a curriculum lesson
+  // the plan does not hold) shows with the shelf still under it ("shelf"); today's own asks show the card alone ("ask")
+  const k = s.keys[s.idx || 0], r = k != null && s.plan ? s.plan.due.concat(s.plan.fresh).find((x) => x.key === k) : null;
+  const shelf = !s.list && s.czOpen == null && (r ? r.source === "lesson" : !!(app._lessonIndex && app._lessonIndex[k]));
+  if (s.list) page.removeAttribute("data-master-card"); else if (page.getAttribute("data-master-card") !== (shelf ? "shelf" : "ask")) page.setAttribute("data-master-card", shelf ? "shelf" : "ask");
   // THE BELT LINE BESIDE AN OPEN CARD READS AFTER EACH ANSWER. It was hidden while a card was open, so the number was read on the
   // drawer's open and on ≡ only (`_askBeltRow`, BELTROW); on screen now, it is read again when the knowledge moved (a card's
   // answer, a cloze's Done or Undo: the revisions `rating()` keys its cache on, so a read with nothing moved costs nothing)

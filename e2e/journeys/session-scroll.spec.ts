@@ -186,6 +186,7 @@ test("a Practice queue jump made far below the card, then walked with ↓ and �
     await page.waitForTimeout(100);
   };
   await j.readerLayoutSettled();   // opening the pane moves the reader; clickByMouse measures, then presses (§6.3)
+  await j.masterList();   // PUX1: the session's queue is on the list, behind ≡ while a card is open
   await scrollListTo("[data-practice-details] > summary");
   await j.clickByMouse("[data-practice-details] > summary", "open the session queue");
   await page.waitForTimeout(200);

@@ -23794,7 +23794,8 @@ press in flight; not after a corridor door, "Belt lessons" or the details fold o
 goal met, or nothing to ask. With a card open the page wears `data-master-card`: the belt line on top (no longer hidden),
 the count, the card, ONE peek naming what › opens (a press is ›), the foot's navigation; the list waits behind ≡ with
 everything it held. "More new cards" lives on the list while cards are asked and under the end card once the session is done.
-The planner seat's plan row has an empty slot under the belt line (`data-master-plan`).
+The planner seat's plan row has an empty slot under the belt line (`data-master-plan`). A lesson opened from the Belt lessons shelf keeps its ladder: its card shows with the shelf still under it
+(`data-master-card="shelf"`; dev's own rule, challenge-curriculum.spec.ts), today's own asks show the card alone (`"ask"`).
 
 **One look (`_lookAt`).** "Show this node on the map" had four answers: select (`rollFromPosition`: the roll framing,
 named, its hand ringed), hover (a name for 0.5 s), a Practice card (`locateNode`: a wider framing and a flare), "Show on
