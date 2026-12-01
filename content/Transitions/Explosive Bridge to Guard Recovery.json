@@ -265,7 +265,7 @@
         }
       },
       {
-        "question": "When is the optimal timing window to execute this escape?",
+        "question": "Explosive Bridge to Guard Recovery: when should you try it?",
         "answer": "The optimal window occurs when the opponent shifts weight to transition to mount, set up a submission, or adjust their base position. During these micro-transitions, the perpendicular chest pressure momentarily decreases as they redistribute weight. Bridge timing must coincide with this weight shift rather than fighting against consolidated pressure.",
         "answer_line": "Bridge when they shift weight",
         "distractors": {
@@ -276,7 +276,8 @@
           "trap": [
             "Bridge continuously to wear them"
           ]
-        }
+        },
+        "id": "a7cd224b"
       },
       {
         "question": "What are the critical frames needed after completing the bridge?",

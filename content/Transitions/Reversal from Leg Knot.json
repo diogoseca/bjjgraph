@@ -329,7 +329,7 @@
         }
       },
       {
-        "question": "In which direction should the primary sweeping force be applied?",
+        "question": "Reversal from Leg Knot: in which direction do you sweep?",
         "answer": "Force should be applied diagonally across the opponent's body toward the side where their base is weakest, typically the side where their hands are occupied with grips rather than posting. The driving force comes from hip extension through the posted free leg combined with rotational momentum from the hip turn, creating a compound force vector the opponent cannot resist with a single posting hand.",
         "answer_line": "Diagonal, toward their weak base",
         "distractors": {
@@ -340,7 +340,8 @@
           "trap": [
             "Straight up, lifting their hips"
           ]
-        }
+        },
+        "id": "f96fca5e"
       },
       {
         "question": "Your opponent defends the reversal by tightening the leg knot - what is your chain attack?",

@@ -285,7 +285,7 @@
         "answer_line": "Knee hook, hip cross, ankle grip"
       },
       {
-        "question": "What is the most critical mechanical detail that determines success or failure of this transition?",
+        "question": "X-Guard to Single Leg X: what detail matters most?",
         "answer": "The staggered overlap of leg controls is the most critical mechanical detail. The inside leg must establish the SLX ankle wrap around the opponent's Achilles area before the outside leg releases from the hip-crossing X-Guard position. This overlapping control ensures there is never a moment where neither leg is actively controlling the opponent's trapped leg. Releasing both controls simultaneously is the single most common cause of failure in this transition.",
         "answer_line": "New hook in before old hook out",
         "distractors": {
@@ -296,7 +296,8 @@
           "trap": [
             "Release both hooks at once"
           ]
-        }
+        },
+        "id": "92323fb4"
       },
       {
         "question": "Your opponent posts on your chest and drives forward during your X-Guard to SLX switch—what now?",
