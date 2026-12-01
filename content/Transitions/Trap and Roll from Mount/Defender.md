@@ -56,7 +56,7 @@ description: "Learn to defend against the Trap and Roll reversal from top mount.
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest recognition cue that a trap and roll is being set up from bottom mount?",
+      "name": "Mount top: what is the earliest sign of a Trap and Roll setup?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is the bottom player walking their feet in close to their hips while reaching for your arm with both hands. This foot positioning loads their bridge power, and the two-handed reach indicates the arm trap is imminent. Recognizing this setup in the loading phase gives you maximum time to retract the targeted arm or advance position before the explosive bridge phase begins."
@@ -64,7 +64,7 @@ description: "Learn to defend against the Trap and Roll reversal from top mount.
     },
     {
       "@type": "Question",
-      "name": "Why is addressing the foot hook equally important as defending the arm trap?",
+      "name": "Mount top: why does their foot hook matter as much as the arm trap?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The foot hook removes your ability to step out and post with your leg on the trapped side, which is the most reliable defense against the bridge. Without the foot hook, you can simply step your base wide to absorb any bridge force regardless of whether your arm is trapped. The foot hook is the structural element that makes the bridge effective, so breaking it neutralizes the entire technique even if the arm trap is secure."
@@ -72,7 +72,7 @@ description: "Learn to defend against the Trap and Roll reversal from top mount.
     },
     {
       "@type": "Question",
-      "name": "How should you adjust your base when you feel the bottom player begin to bridge explosively?",
+      "name": "Mount, they start to bridge explosively: how do you adjust your base?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Drive your hips forward and low while posting your free hand at a 45-degree angle toward the bridge direction. Keep your head low and your weight centered rather than leaning away from the bridge. Grapevining your legs provides additional base stability by widening your contact area with the mat. The key is absorbing the bridge force through your structural base rather than fighting it with upper body strength."
@@ -80,7 +80,7 @@ description: "Learn to defend against the Trap and Roll reversal from top mount.
     },
     {
       "@type": "Question",
-      "name": "What offensive opportunity does a failed trap and roll create for the mounted player?",
+      "name": "Mount top, their Trap and Roll fails: what attack chance do you get?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "A failed trap and roll leaves the bottom player's arms extended and committed from the trapping attempt, creating immediate submission opportunities. The arm that was reaching for the trap is now exposed for Americana or armbar attacks. Additionally, the failed bridge often leaves the bottom player slightly turned to one side, opening the path for gift wrap control or technical mount transition toward back control."
@@ -88,7 +88,7 @@ description: "Learn to defend against the Trap and Roll reversal from top mount.
     },
     {
       "@type": "Question",
-      "name": "How do you prevent the bottom player from chaining the trap and roll into an elbow escape?",
+      "name": "Trap and Roll defended: how do you stop them chaining an elbow escape?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "After defending the trap and roll, immediately re-center your weight and drive your hips down before the bottom player can capitalize on any weight shift your defense created. Close any space that opened on the posting side by sliding your knee back to the mat and re-establishing hip-to-hip pressure. Threaten a submission on the arm they extended during the trap attempt to freeze their offensive momentum and force them back to a defensive posture."

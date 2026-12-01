@@ -114,7 +114,7 @@ description: "Master executing the Half Butterfly Sweep. Step-by-step guide cove
     },
     {
       "@type": "Question",
-      "name": "What grip configuration provides the strongest platform for this sweep?",
+      "name": "Half Butterfly Sweep: what grip gives you the most power?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "A deep underhook on the butterfly hook side with your arm threaded under the opponent's armpit and your hand controlling their lat muscle or belt line. This grip provides maximum pulling leverage along the diagonal sweep trajectory. In gi, supplement with a far-side collar grip for added rotational control. In no-gi, an overhook or collar tie on the same side provides alternative pulling leverage when the underhook is contested."

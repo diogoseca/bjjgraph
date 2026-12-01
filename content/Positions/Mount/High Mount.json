@@ -1040,7 +1040,7 @@
   },
   "flashcards_position": [
     {
-      "question": "What positional configuration defines High Mount and distinguishes it from standard mount?",
+      "question": "High Mount: what sets it apart from standard mount?",
       "answer": "In High Mount, the top player's knees have walked up from the hips to sit high near the bottom player's armpits or shoulders, placing the top player's weight and hips over the upper chest and sternum rather than the belt line. Standard mount centers control on the hips, whereas High Mount shifts the entire base upward so the top player is effectively riding the ribcage. This upward migration is the single defining trait, trading a lower center of gravity and broad base for compression of the upper torso and proximity to the neck and arms. The configuration exists on a continuum, and the higher the knees climb, the more the position's characteristic dynamics intensify.",
       "answer_line": "Knees high near the armpits",
       "distractors": {
@@ -1051,7 +1051,8 @@
         "trap": [
           "Both knees off the ground, floating"
         ]
-      }
+      },
+      "id": "59f61434"
     },
     {
       "question": "Why does the elevated hip position of High Mount neutralize the bottom player's bridge?",

@@ -493,7 +493,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the earliest point in the arm drag sequence where defensive intervention is most effective?",
+        "question": "Arm Drag, defending: what is the earliest way to shut it down?",
         "answer": "The earliest and most effective intervention point is at the grip establishment phase, before the attacker has secured both the wrist grip and the triceps grip. By denying the two-point grip control through elbow retraction and active hand fighting, you prevent the attacker from generating the diagonal pulling force needed to cross your arm past your centerline. Once both grips are secured and the pull begins, your defensive options narrow significantly and require more energy to execute.",
         "answer_line": "Deny grips before they're set",
         "distractors": {
@@ -504,10 +504,11 @@
           "trap": [
             "Extend arms to hand-fight"
           ]
-        }
+        },
+        "id": "4786b7a0"
       },
       {
-        "question": "Defending a partial arm drag, why turn into the attacker instead of away?",
+        "question": "Partial Arm Drag, you're defending: which way do you turn?",
         "answer": "Turning away from the attacker exposes more of your back and accelerates their circular path to back control, essentially completing their rotation for them. Turning into the attacker forces them back to a front-facing position where their angular advantage is neutralized. Your crossface and forward drive can collapse their guard structure and create a scramble that favors you since their hooks are disengaged during the rotation attempt. Additionally, turning in keeps you facing the attacker so you can see and defend any subsequent attacks.",
         "answer_line": "Turn into them, face them",
         "distractors": {
@@ -518,10 +519,11 @@
           "trap": [
             "Turn away, give up your back"
           ]
-        }
+        },
+        "id": "91845b8e"
       },
       {
-        "question": "How does the whizzer counter work against the arm drag, and what is its primary risk?",
+        "question": "Arm Drag, you counter with a whizzer: how does it stop them?",
         "answer": "The whizzer establishes an overhook connection on the dragged arm that physically blocks the attacker's rotational path around your body. By driving your hip into theirs and clamping down with the overhook, you create a fixed point that prevents them from circling to your back. The primary risk is that a high or lazy whizzer without accompanying hip pressure can be exploited through a duck under, where the attacker dives beneath your whizzer arm to access back control from the opposite side. The whizzer must be accompanied by aggressive hip-to-hip contact and shoulder pressure to be effective.",
         "answer_line": "Overhook blocks their circle to back",
         "distractors": {
@@ -532,10 +534,11 @@
           "trap": [
             "Turn belly-down to escape"
           ]
-        }
+        },
+        "id": "291e5676"
       },
       {
-        "question": "What weight distribution error makes you most vulnerable to the arm drag from butterfly guard top?",
+        "question": "Butterfly Guard top: what weight mistake most invites the arm drag?",
         "answer": "Excessive forward weight commitment is the primary weight distribution error. When you lean forward into the opponent's butterfly hooks and extend your arms for grips, your center of mass shifts anterior to your base of support. This forward loading provides the exact momentum vector the attacker needs to pull you off balance with the diagonal arm drag. A balanced or slightly rear-weighted distribution allows you to retract your arms quickly and square your shoulders before the attacker can cross your arm past your centerline.",
         "answer_line": "Leaning forward, arms extended",
         "distractors": {
@@ -546,7 +549,8 @@
           "trap": [
             "Reach across their centerline"
           ]
-        }
+        },
+        "id": "72f6836a"
       }
     ],
     "training_progressions": [

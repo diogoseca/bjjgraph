@@ -620,7 +620,7 @@
   },
   "flashcards_position": [
     {
-      "question": "Hindulotine (position): What matters when you keep the knee supported?",
+      "question": "Hindulotine: what must you do as you turn onto your hip to make room?",
       "answer": "Hug the knee and turn onto the hip to create room for the arm path.",
       "answer_line": "Keep the knee supported",
       "distractors": {
@@ -631,10 +631,11 @@
         "trap": [
           "Force a trapped joint to move"
         ]
-      }
+      },
+      "id": "d7925731"
     },
     {
-      "question": "Hindulotine (position): What matters when you loop around the foot?",
+      "question": "Hindulotine: what path does your arm take instead of forcing through?",
       "answer": "Bring the elbow above the raised foot and the hand around the shoulder rather than forcing it straight through a closed gap.",
       "answer_line": "Loop around the foot",
       "distractors": {
@@ -645,10 +646,11 @@
         "trap": [
           "Force a trapped joint to move"
         ]
-      }
+      },
+      "id": "d2b76012"
     },
     {
-      "question": "Hindulotine (position): What matters when you establish Hindu Control?",
+      "question": "Hindulotine: what do you secure before seeking the second hand?",
       "answer": "Hold the head and leg enclosure without finishing pressure before seeking the second hand.",
       "answer_line": "Establish Hindu Control",
       "distractors": {
@@ -659,10 +661,11 @@
         "trap": [
           "Force a trapped joint to move"
         ]
-      }
+      },
+      "id": "20a2b93a"
     },
     {
-      "question": "Hindulotine (position): What matters when you connect a controlled grip?",
+      "question": "Hindulotine, your second hand arrives: what do you do?",
       "answer": "Use the grip taught by your instructor; the later S-grip teaching differs from the early reverse-gable demonstration.",
       "answer_line": "Connect a controlled grip",
       "distractors": {
@@ -673,10 +676,11 @@
         "trap": [
           "Force a trapped joint to move"
         ]
-      }
+      },
+      "id": "f65529d5"
     },
     {
-      "question": "Hindulotine (position): What matters when you treat a pass as a new check?",
+      "question": "Hindulotine, they clear your lower leg: what does that call for?",
       "answer": "Do not assume the choke has disappeared merely because the opponent clears the lower leg.",
       "answer_line": "Treat a pass as a new check",
       "distractors": {
@@ -687,10 +691,11 @@
         "trap": [
           "Force a trapped joint to move"
         ]
-      }
+      },
+      "id": "b8a5768b"
     },
     {
-      "question": "Hindulotine (position): What matters when you release the entire enclosure?",
+      "question": "Hindulotine, they tap or stop responding normally: what do you do?",
       "answer": "Open the hands and move the controlling leg away immediately when a partner taps or stops responding normally.",
       "answer_line": "Release the entire enclosure",
       "distractors": {
@@ -701,7 +706,8 @@
         "trap": [
           "Force a trapped joint to move"
         ]
-      }
+      },
+      "id": "d2bf395b"
     },
     {
       "question": "Hindulotine (position): What configuration must exist before this sequence?",

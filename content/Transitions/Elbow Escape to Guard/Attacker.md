@@ -84,7 +84,7 @@ description: "How to execute Elbow Escape to Guard in BJJ. Step-by-step attackin
     },
     {
       "@type": "Question",
-      "name": "What is the critical structural element that makes the elbow wedge effective?",
+      "name": "Elbow Escape: what key structure makes your wedge work?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The elbow wedge works because your skeletal structure—the point of your elbow—forms a mechanical barrier the choking forearm cannot compress through. You are relying on bone alignment rather than muscular strength, placing a hard obstacle between your neck and the opponent's forearm. Reinforcing by grabbing your own collar or reaching to your far shoulder creates an even stronger structural frame."
@@ -92,7 +92,7 @@ description: "How to execute Elbow Escape to Guard in BJJ. Step-by-step attackin
     },
     {
       "@type": "Question",
-      "name": "Your opponent increases downward chest pressure as you begin the escape—how do you adjust?",
+      "name": "Elbow Escape, they add chest pressure as you start: how do you adjust?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When opponent increases pressure, prioritize maintaining the elbow wedge structure to prevent choke completion while waiting for them to adjust their position. Their increased pressure often means reduced mobility. Use smaller hip escape movements rather than large ones, and consider transitioning to back control acceptance if the choke threat becomes too severe. The elbow wedge buys time even if immediate guard recovery isn't possible."
@@ -108,7 +108,7 @@ description: "How to execute Elbow Escape to Guard in BJJ. Step-by-step attackin
     },
     {
       "@type": "Question",
-      "name": "How do you counter when opponent releases the choke to take your back during the escape?",
+      "name": "Elbow Escape, they drop the choke for your back: how do you counter?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "If the opponent abandons the choke to take your back, immediately lower your near-side hip to the mat and turn into them rather than continuing to turtle. The elbow that was wedging can now frame on their hip or thigh to address the hook insertion. The key is recognizing this transition early and not continuing the guard recovery motion when the back take is imminent."

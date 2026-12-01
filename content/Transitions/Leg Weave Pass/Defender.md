@@ -56,7 +56,7 @@ description: "Leg Weave Pass (defender): The passer's arm connecting your legs i
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Leg Weave Pass (bottom): What is the control you must recognize between your legs?",
+      "name": "Leg Weave Pass bottom: what control must you spot between your legs?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The passer's arm connecting your legs is the relevant control, not a leg threaded across your hip."
@@ -72,7 +72,7 @@ description: "Leg Weave Pass (defender): The passer's arm connecting your legs i
     },
     {
       "@type": "Question",
-      "name": "Leg Weave Pass (bottom): When the connection is still loose, how do you recover guard space?",
+      "name": "Leg Weave Pass bottom, still loose: how do you recover guard space?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Move the hips and pummel the knee back between the bodies while the weave is still loose."
@@ -80,7 +80,7 @@ description: "Leg Weave Pass (defender): The passer's arm connecting your legs i
     },
     {
       "@type": "Question",
-      "name": "Leg Weave Pass (bottom): What upper-body change makes the leg control harder to escape?",
+      "name": "Leg Weave Pass bottom: what upper-body change makes escape harder?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Prevent the passer from flattening your shoulders while controlling the legs."
@@ -88,7 +88,7 @@ description: "Leg Weave Pass (defender): The passer's arm connecting your legs i
     },
     {
       "@type": "Question",
-      "name": "Leg Weave Pass (bottom): If an underhook opens a sit-up, what must stay connected?",
+      "name": "Leg Weave Pass bottom, underhook sit-up: what must stay connected?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Use the available underhook while the shoulder is free, keeping a stable facing base against an overhook response."

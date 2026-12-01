@@ -286,7 +286,7 @@
         }
       },
       {
-        "question": "New York Control to Invisible Collar (bottom): What precedes adding the second leg?",
+        "question": "New York to Invisible Collar: what control do you need first?",
         "answer": "New York supplies posture control and an isolated arm; then clear the head-side arm before reinforcing the high clinch.",
         "answer_line": "Facing, posture low, one arm trapped",
         "distractors": {
@@ -297,10 +297,11 @@
           "trap": [
             "Posture low, but both elbows inside"
           ]
-        }
+        },
+        "id": "6cdd7676"
       },
       {
-        "question": "New York Control to Invisible Collar (bottom): What precedes the second-leg closure?",
+        "question": "New York to Invisible Collar: what comes just before the second leg?",
         "answer": "Clear the head-side arm through the Chill Dog checkpoint while preserving the overhook and knee hug before adding the second leg.",
         "answer_line": "Clear neck; keep knee hug connected",
         "distractors": {
@@ -311,7 +312,8 @@
           "trap": [
             "Release knee hug for free-leg room"
           ]
-        }
+        },
+        "id": "481bc2dd"
       }
     ],
     "safety_considerations": "Move through available space with a stable base. Stop and release any trapped neck, shoulder or knee before changing direction; do not force a roll or stack to preserve the route.",

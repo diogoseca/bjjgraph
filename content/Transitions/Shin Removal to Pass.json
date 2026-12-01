@@ -220,7 +220,7 @@
         }
       },
       {
-        "question": "Why does pulling straight backward fail as an escape from gogoplata?",
+        "question": "Gogoplata: why does pulling straight back fail as an escape?",
         "answer": "The foot-behind-head configuration creates a closed loop system. Pulling backward actually tightens the choke because the shin is locked in place by the foot behind your head. You must address the foot position first or change angles laterally to break the mechanical structure.",
         "answer_line": "Foot anchor tightens the closed loop",
         "distractors": {
@@ -231,7 +231,8 @@
           "trap": [
             "Backward pull opens triangle entry"
           ]
-        }
+        },
+        "id": "3ac4e78f"
       },
       {
         "question": "What are the key grips and hand positions needed for Shin Removal to Pass?",

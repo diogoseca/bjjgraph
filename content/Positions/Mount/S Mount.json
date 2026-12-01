@@ -908,7 +908,7 @@
   },
   "flashcards_position": [
     {
-      "question": "What body configuration defines S Mount and gives the position its name?",
+      "question": "S Mount: what body setup defines it and gives it its name?",
       "answer": "S Mount is a mounted position where the top player sits perpendicular to a flattened opponent, one leg posted over the head and the other bent across the torso so the shins form an S-shape around the opponent's near shoulder. The top player's hips rotate off the sternum and shift toward the opponent's head, trading the square chest-to-chest alignment of standard mount for an angled attacking base. The near arm is funneled into the channel between the top player's legs, which is the whole point of the shape. This perpendicular geometry is what isolates the shoulder and preloads the armbar line before any submission is applied.",
       "answer_line": "Perpendicular legs form an S shape",
       "distractors": {
@@ -919,7 +919,8 @@
         "trap": [
           "Sit back with legs flat"
         ]
-      }
+      },
+      "id": "ddf900cc"
     },
     {
       "question": "Which control points make S Mount function for the top player and constrain the bottom player?",

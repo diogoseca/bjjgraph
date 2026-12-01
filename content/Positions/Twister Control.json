@@ -529,7 +529,7 @@
   },
   "flashcards_family": [
     {
-      "question": "What is the fundamental control mechanism that defines every variant of Twister Control?",
+      "question": "Twister Control: what control mechanism defines every variant?",
       "answer": "Every variant of Twister Control forces rotational torque through the spine so the shoulders face one direction while the hips face another. This misalignment prevents the core from firing in a coordinated way, which is what normally powers bridges, hip escapes, and explosive scrambles. Whether the entry is from the truck or a lateral side-control configuration, the shared engine is spinal rotation under load rather than simple pinning weight. Break the rotation and you no longer have Twister Control regardless of which variant you started in.",
       "distractors": {
         "plausible": [
@@ -540,7 +540,8 @@
           "Squaring hips to match shoulders"
         ]
       },
-      "answer_line": "Spinal rotation, shoulders vs hips"
+      "answer_line": "Spinal rotation, shoulders vs hips",
+      "id": "dfc85ffd"
     },
     {
       "question": "Why is trapping a leg the non-negotiable foundation of every Twister Control variant?",

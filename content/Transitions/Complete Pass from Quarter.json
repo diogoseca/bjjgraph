@@ -277,7 +277,7 @@
         }
       },
       {
-        "question": "What is the most critical mechanical detail during the leg extraction phase?",
+        "question": "Half guard pass, freeing your leg: what detail matters most?",
         "answer": "Maintaining continuous upper body pressure throughout extraction is the single most critical detail. The trapped leg must be extracted using a circular backward-then-across motion rather than pulling straight back, which creates exploitable space. Chest weight must increase proportionally as the leg moves, ensuring the bottom player cannot use the transitional moment to insert frames or recover their guard structure.",
         "answer_line": "Keep pressure while extracting",
         "distractors": {
@@ -288,7 +288,8 @@
           "trap": [
             "Release pressure to reposition"
           ]
-        }
+        },
+        "id": "5ad4116f"
       },
       {
         "question": "What are the most common reasons this pass attempt fails at the quarter guard stage?",

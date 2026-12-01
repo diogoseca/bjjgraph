@@ -416,7 +416,7 @@
         }
       },
       {
-        "question": "How should you release the belly down armbar after receiving a tap signal?",
+        "question": "Belly Down Armbar, they tap: in what order do you release it?",
         "answer": "Release extension pressure first by lowering your hips back to the mat and dropping the wrist downward, removing all hyperextension force from the elbow immediately. Then release your knee squeeze to free the arm from the thigh clamp. Finally, disengage completely by rolling off and creating space. Do not release in reverse order because opening the knees while maintaining wrist tension can cause the arm to jerk into a different hyperextension angle. Monitor your partner's arm mobility after release and check for signs of injury before continuing training.",
         "safety_critical": true,
         "answer_line": "Drop hips and wrist, then knees",
@@ -428,7 +428,8 @@
           "trap": [
             "Open knees, wrist still locked"
           ]
-        }
+        },
+        "id": "e4c05779"
       },
       {
         "question": "Their elbow stays bent and posture low—how do you open the belly down armbar from New York?",

@@ -844,7 +844,7 @@
     ],
     "flashcards": [
       {
-        "question": "In Single Leg X, your opponent lowers their base and drives forward—what adjustment do you make?",
+        "question": "Single Leg X, they lower their base and drive forward: what do you do?",
         "answer": "When the opponent drives forward, immediately angle your hips to the side rather than accepting direct pressure. Extend your top hook aggressively into their hip to create distance while maintaining the bottom hook wrapped around their ankle. If pressure continues, this is your cue to transition to Ashi Garami by following their forward momentum - their weight commitment forward makes their leg more vulnerable to entanglement attacks.",
         "answer_line": "Angle hips, extend top hook, go Ashi",
         "distractors": {
@@ -855,10 +855,11 @@
           "trap": [
             "Sit back and disengage hooks"
           ]
-        }
+        },
+        "id": "bafaff7a"
       },
       {
-        "question": "What are the essential hooks and grips for maintaining Single Leg X-Guard?",
+        "question": "Single Leg X: which hooks and grips keep the position?",
         "answer": "Maintain SLX with the inside leg wrapped around the opponent's ankle, the outside foot hooking their hip, and upper-body grips. The inside leg wraps tightly around the ankle or lower calf to prevent extraction, while the outside foot actively hooks the hip or inner thigh to create elevation and off-balancing pressure. Upper body control comes through sleeve grips, collar ties, or overhooks to prevent them from posturing up and controlling distance. Both legs must work in coordination — the bottom hook controls, the top hook elevates.",
         "distractors": {
           "plausible": [
@@ -869,10 +870,11 @@
             "Relax leg tension to conserve gas"
           ]
         },
-        "answer_line": "Ankle wrap, hip hook, upper grips"
+        "answer_line": "Ankle wrap, hip hook, upper grips",
+        "id": "455cd4e3"
       },
       {
-        "question": "How do you shut down the opponent's primary escape of simply pulling their leg free?",
+        "question": "Single Leg X: how do you stop them from simply pulling their leg free?",
         "answer": "Prevent leg extraction by maintaining constant tension in your inside leg wrap around their ankle and calf - never let this grip loosen. Keep their leg elevated by extending your hips upward, which stretches their leg out and makes extraction mechanically difficult. Position your hips directly underneath their center of gravity so they cannot generate the power needed to pull free. If they begin pulling, follow their movement by scooting your hips forward to maintain connection.",
         "answer_line": "Constant ankle tension, hips under",
         "distractors": {
@@ -883,7 +885,8 @@
           "trap": [
             "Loosen grip to reposition hips"
           ]
-        }
+        },
+        "id": "992eb193"
       },
       {
         "question": "What grip priorities allow you to maximize sweeping power from SLX?",
@@ -900,7 +903,7 @@
         }
       },
       {
-        "question": "How should you apply elevation pressure through your hooks without over-extending?",
+        "question": "Single Leg X: how do you lift with your hooks without over-extending?",
         "answer": "Apply elevation through hip extension rather than straightening your legs completely. Keep your knees bent slightly while driving your hips upward - this maintains hook tension while creating lift. Your top hook pushes into their hip with the ball of your foot, creating upward and outward pressure. Avoid fully extending your legs, which actually reduces control and makes it easier for them to step over or clear your hooks. Think of elevating their weight onto your hooks rather than pushing them away.",
         "answer_line": "Extend hips, knees stay bent",
         "distractors": {
@@ -911,10 +914,11 @@
           "trap": [
             "Drop low and pull them onto you"
           ]
-        }
+        },
+        "id": "2d864e7d"
       },
       {
-        "question": "They clear your Single Leg X top hook but you keep the ankle wrap—how do you recover position?",
+        "question": "Single Leg X, top hook cleared, ankle wrap kept: how do you recover?",
         "answer": "Immediately use your retained ankle control as an anchor point and re-insert your top hook before they can fully pass. Hip escape slightly to create the angle needed for hook reinsertion. If they continue advancing, transition to a backup position - you can go to seated guard, butterfly guard, or even use the ankle control to stand up for a single leg attempt. Never release the ankle wrap until you have transitioned to another controlling position.",
         "answer_line": "Anchor on ankle, reinsert top hook",
         "distractors": {
@@ -925,10 +929,11 @@
           "trap": [
             "Let go of the leg and turn away"
           ]
-        }
+        },
+        "id": "e24c9a0c"
       },
       {
-        "question": "How do you manage energy expenditure when an opponent is methodically working to pass your SLX?",
+        "question": "Single Leg X, they work a slow, steady pass: how do you save energy?",
         "answer": "Conserve energy by letting your structural positioning do the work rather than constantly muscling for control. Keep your hips underneath their center of gravity and maintain frame through your hooks - this requires less energy than constantly readjusting. Attack when opportunities present rather than forcing sweeps against a well-based opponent. Use their movements against them - when they shift weight or adjust position, that's when you attack with minimal energy expenditure.",
         "answer_line": "Let structure work, attack openings",
         "distractors": {
@@ -939,10 +944,11 @@
           "trap": [
             "Force a sweep every exchange"
           ]
-        }
+        },
+        "id": "25e13742"
       },
       {
-        "question": "After recovering Single Leg X from a near pass, how do you stop them repeating that pass?",
+        "question": "Single Leg X recovered after a near pass: how do you stop a repeat?",
         "answer": "Immediately re-establish tight ankle control and aggressive elevation to remind them of the sweeping threat. Change your angle slightly from your previous position so they cannot simply repeat the same passing sequence. Consider attacking immediately with a sweep or leg lock entry while they are still adjusting - their near-success often means they over-committed in a way that creates vulnerability. Re-grip their sleeve or establish different upper body control to disrupt their grip pattern and prevent them from re-initiating the same passing chain.",
         "answer_line": "Re-angle, re-grip, attack now",
         "distractors": {
@@ -953,7 +959,8 @@
           "trap": [
             "Release ankle to regroup"
           ]
-        }
+        },
+        "id": "679939a3"
       }
     ],
     "clips": [
@@ -979,7 +986,7 @@
   },
   "flashcards_position": [
     {
-      "question": "What leg configuration defines Single Leg X-Guard rather than a partial entanglement?",
+      "question": "Single Leg X-Guard: what leg setup defines the full position?",
       "answer": "SLX traps ONE leg: an inside-leg wrap on the ankle while the outside foot hooks the hip or inner thigh, forming an X on that leg. The two controls have distinct jobs: the inside wrap locks the ankle or lower calf against extraction, and the outside hook (hip, inner thigh, or beltline) manages the knee/hip line and elevation. The single-leg isolation is the defining trait, separating it from full X-Guard, which wraps both legs. Because only one leg is trapped, the standing player keeps a free posting leg, so the position is an ongoing balance contest rather than a settled trap.",
       "distractors": {
         "plausible": [
@@ -990,7 +997,8 @@
           "Knee alone traps, ankle stays free"
         ]
       },
-      "answer_line": "Only one leg trapped, not both"
+      "answer_line": "Only one leg trapped, not both",
+      "id": "e8ac4bf1"
     },
     {
       "question": "What are the two control points on the trapped leg, and what job does each perform?",

@@ -655,7 +655,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the earliest recognition cue that your opponent is attempting a hitchhiker escape?",
+        "question": "Armbar, they start a Hitchhiker Escape: what do you feel first?",
         "answer": "The first cue is feeling the trapped arm rotate so the thumb begins pointing toward the opponent's own head rather than toward the ceiling. This rotation precedes the body turn and is the earliest warning that the hitchhiker sequence has begun. Immediately respond by squeezing your knees together and re-gripping the wrist to prevent further rotation before momentum builds.",
         "answer_line": "Thumb turns toward own head",
         "distractors": {
@@ -666,7 +666,8 @@
           "trap": [
             "Wrist grip suddenly loosens"
           ]
-        }
+        },
+        "id": "b8519615"
       },
       {
         "question": "How should you adjust your hip position when you feel rotation beginning?",
@@ -725,7 +726,7 @@
         }
       },
       {
-        "question": "What is the earliest recognition cue that your opponent is attempting a Hitchhiker Escape?",
+        "question": "Hitchhiker Escape: what moves first, before their body turns?",
         "answer": "The earliest cue is the thumb rotating outward away from their body. Before any significant body rotation occurs, the opponent must initiate the hitchhiker thumb motion to change the joint angle. Recognizing this subtle forearm rotation before the full body turn develops gives you the maximum window to counter by securing shoulder control and extending hips decisively.",
         "answer_line": "Thumb rotates outward, pre-turn",
         "distractors": {
@@ -736,7 +737,8 @@
           "trap": [
             "Hips lift off the mat"
           ]
-        }
+        },
+        "id": "9b6fe395"
       },
       {
         "question": "Why is wrist-only control insufficient to prevent the Hitchhiker Escape?",

@@ -80,7 +80,7 @@ description: "How to defend against Americana from Mount in BJJ. Recognition, es
     },
     {
       "@type": "Question",
-      "name": "After straightening your arm to defend the americana from mount, what attack must you expect?",
+      "name": "Americana from Mount, you straighten your arm: what attack comes next?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Straightening your arm to defend the americana directly exposes you to the mounted armbar. A skilled attacker will maintain wrist control, swing their leg over your face, and transition to the armbar finish. You must be prepared to immediately bend your arm again and pull it across your chest if you feel them beginning the armbar transition, or follow their rotation and use the positional change to escape mount. The straight arm defense should be viewed as a temporary measure that buys time for a bridge or hip escape, not as a final defensive position."

@@ -82,7 +82,7 @@ description: "How to defend against the kneebar from Single Leg X-Guard in BJJ. 
     },
     {
       "@type": "Question",
-      "name": "Why is an explosive rotational escape the most dangerous error under kneebar finishing pressure?",
+      "name": "Kneebar under pressure: why is an explosive spinning escape so risky?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Explosive rotation while the knee is under hyperextension pressure adds torque to the joint in a plane it is not designed to resist. The knee primarily moves in flexion and extension; adding rotational force under hyperextension load attacks the anterior cruciate ligament (ACL) in addition to the posterior cruciate ligament (PCL) already under stress. This compound loading mechanism can cause simultaneous multi-ligament injury, which is catastrophically worse than a single-ligament tear. Multi-ligament knee injuries often require multiple surgeries, 12 or more months of rehabilitation, and may result in permanent joint instability. A controlled tap preserves all ligaments intact."

@@ -106,7 +106,7 @@ description: "Learn to attack with the belly down armbar from Kesa Gatame. Step-
     },
     {
       "@type": "Question",
-      "name": "How should you release the belly down armbar after your training partner taps?",
+      "name": "Belly Down Armbar, they tap: how do you release it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Release extension pressure first by lowering the wrist back toward neutral position, removing the hyperextension force on the elbow. Then release your knee squeeze to free the trapped arm. Finally, disengage your body position completely and allow your partner to recover. Never maintain the position after a tap even momentarily. Check on your partner's arm mobility and comfort before continuing training."

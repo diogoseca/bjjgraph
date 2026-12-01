@@ -646,7 +646,7 @@
   },
   "flashcards_position": [
     {
-      "question": "Invisible Collar (position): What matters when you retain the isolated arm?",
+      "question": "Invisible Collar: what must you do before closing the second leg?",
       "answer": "Keep the elbow separated from an inside frame before closing the second leg.",
       "answer_line": "Retain the isolated arm",
       "distractors": {
@@ -657,10 +657,11 @@
         "trap": [
           "Force a trapped joint to move"
         ]
-      }
+      },
+      "id": "59211f96"
     },
     {
-      "question": "Invisible Collar (position): What matters when you preserve neck clearance?",
+      "question": "Invisible Collar: as your free leg comes higher, what do you maintain?",
       "answer": "Maintain the cleared hand position and knee hug as the free leg comes higher.",
       "answer_line": "Preserve neck clearance",
       "distractors": {
@@ -671,10 +672,11 @@
         "trap": [
           "Force a trapped joint to move"
         ]
-      }
+      },
+      "id": "1aeaf420"
     },
     {
-      "question": "Invisible Collar (position): What matters when you close without knee torque?",
+      "question": "Invisible Collar: how do you add the second leg to the high clinch?",
       "answer": "Bring the second leg into the high clinch through hip motion; do not pull the foot into position against resistance.",
       "answer_line": "Close without knee torque",
       "distractors": {
@@ -685,10 +687,11 @@
         "trap": [
           "Force a trapped joint to move"
         ]
-      }
+      },
+      "id": "bd49d99a"
     },
     {
-      "question": "Invisible Collar (position): What matters when you use connected leg pressure?",
+      "question": "Invisible Collar: how do you hold their upper body close?",
       "answer": "Hold the upper body close with the whole leg configuration rather than squeezing or wrenching the neck.",
       "answer_line": "Use connected leg pressure",
       "distractors": {
@@ -699,10 +702,11 @@
         "trap": [
           "Force a trapped joint to move"
         ]
-      }
+      },
+      "id": "5508680e"
     },
     {
-      "question": "Invisible Collar (position): What matters when you read the free arm?",
+      "question": "Invisible Collar: what do you watch so your control isn't undone?",
       "answer": "Monitor frames and posture so an arm extraction does not silently undo the control.",
       "answer_line": "Read the free arm",
       "distractors": {
@@ -713,10 +717,11 @@
         "trap": [
           "Force a trapped joint to move"
         ]
-      }
+      },
+      "id": "4c8a4564"
     },
     {
-      "question": "Invisible Collar (position): What matters when you open to recover guard?",
+      "question": "Invisible Collar, you get stacked or a knee feels wrong: what now?",
       "answer": "Release the high clinch and rebuild ordinary frames if the position becomes a stack or causes knee discomfort.",
       "answer_line": "Open to recover guard",
       "distractors": {
@@ -727,7 +732,8 @@
         "trap": [
           "Force a trapped joint to move"
         ]
-      }
+      },
+      "id": "35d250bf"
     },
     {
       "question": "Invisible Collar (position): What configuration must exist before this sequence?",

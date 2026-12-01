@@ -275,7 +275,7 @@
         "answer_line": "Invert spine, kill hip mobility"
       },
       {
-        "question": "How should you adjust your passing direction based on the opponent's defensive reactions?",
+        "question": "Stack Pass, they turn their knees: which way do you pass?",
         "answer": "Always pass opposite to the direction the opponent turns their knees. If they turn their knees to their right (your left), you should pass to your right (their left). This uses their defensive momentum against them, as their turning action carries their legs away from your passing path rather than into it. Attempting to pass in the same direction they are turning forces you to fight against their momentum, making the pass significantly harder and lower percentage.",
         "answer_line": "Pass opposite their knee turn",
         "distractors": {
@@ -286,10 +286,11 @@
           "trap": [
             "Bull through their moving legs"
           ]
-        }
+        },
+        "id": "772fa3f5"
       },
       {
-        "question": "They pull your head down by the collar as you start the stack: how do you respond?",
+        "question": "Stack Pass start, they pull your head by the collar: what do you do?",
         "answer": "First, do not continue driving forward with a compromised head position, as this feeds directly into a guillotine. Strip the collar grip immediately using a two-on-one grip break by grabbing their wrist with both hands and pushing toward their thumb while rotating away. Once freed, re-establish your passing grips and tuck your chin to the side before resuming forward pressure. If the grip is too deep, posture up fully to break their pulling angle before stripping, then re-initiate the stack with proper head placement on the passing side.",
         "answer_line": "Strip grip, then resume stack",
         "distractors": {
@@ -300,7 +301,8 @@
           "trap": [
             "Drive forward despite collar pull"
           ]
-        }
+        },
+        "id": "d5bb0540"
       },
       {
         "question": "What is the optimal timing window to initiate the stack pass?",
@@ -345,7 +347,7 @@
         }
       },
       {
-        "question": "Your opponent begins a Granby roll as you reach full stack depth - what is your response?",
+        "question": "Stack Pass at full depth, they start a Granby roll: what do you do?",
         "answer": "Do not release your grips or fight against their rolling momentum. Instead, follow their inversion while maintaining tight control of their legs. As they roll, use their momentum to advance past their legs since their roll actually carries their defensive structure away from you. If they roll toward your passing side, immediately secure side control as their legs clear. If they roll away, follow to the opposite side or transition to back control as their turtle position becomes exposed. The key is staying connected and advancing rather than resetting.",
         "answer_line": "Follow roll, keep leg control",
         "distractors": {
@@ -356,10 +358,11 @@
           "trap": [
             "Fight the roll, hold ground"
           ]
-        }
+        },
+        "id": "8a7c4a2e"
       },
       {
-        "question": "How does the stack pass create chain passing opportunities when the initial attempt is defended?",
+        "question": "Stack Pass is defended: how does it still set up your next pass?",
         "answer": "The stacking pressure forces specific defensive reactions that each open different passing lanes. When the opponent widens their knees to prevent being stacked, it creates space for knee slice or leg drag entries. When they turn to one side to escape the stack, it sets up toreando passes on the opposite side. If they frame aggressively on your hips, their arms are occupied and cannot defend against collar or wrist control that enables other passes. Even a failed stack attempt that generates forward pressure keeps the opponent reactive, which maintains your initiative for the next passing attempt in the chain.",
         "answer_line": "Reactions open knee slice, drag",
         "distractors": {
@@ -370,10 +373,11 @@
           "trap": [
             "Abandon pressure after first fail"
           ]
-        }
+        },
+        "id": "c9eb19c5"
       },
       {
-        "question": "What entry conditions must exist before you can realistically attempt the stack pass?",
+        "question": "Stack Pass: what must be in place before you attempt it?",
         "answer": "The guard must be open or in the process of being broken, you must have bilateral control of the opponent's legs through pants grips or behind-the-knee cups, your posture must be upright with a stable base, and your head must be positioned to the passing side with chin tucked before initiating the forward drive. Attempting the stack with the guard still fully closed results in the opponent simply re-closing and controlling your posture. Attempting without proper grips means you cannot direct the leg position needed for the stack. Attempting with compromised posture invites immediate guillotine or sweep counters.",
         "answer_line": "Open guard, grips, posture, head",
         "distractors": {
@@ -384,10 +388,11 @@
           "trap": [
             "Drive forward with no grips set"
           ]
-        }
+        },
+        "id": "05cca1d5"
       },
       {
-        "question": "They attack a triangle from the stack: how do you prevent and counter it?",
+        "question": "Stack Pass, they attack a triangle: how do you shut it down?",
         "answer": "Prevent the triangle by keeping both arms inside the opponent's legs or posted wide with elbows flared — never one arm in and one out. If they begin closing the triangle angle, immediately stack even harder, driving your weight forward and down to compress their locking mechanism so the triangle cannot close tightly, and use your free hand to push on their locking ankle to break the closure. Maintained stacking pressure during the triangle defense can actually accelerate the pass if you keep your composure and continue working the stack while defending.",
         "distractors": {
           "plausible": [
@@ -398,7 +403,8 @@
             "Leave an arm outside their legs"
           ]
         },
-        "answer_line": "Both arms in, stack harder"
+        "answer_line": "Both arms in, stack harder",
+        "id": "a65cea06"
       }
     ],
     "safety_considerations": "The stack pass places significant pressure on the opponent's neck, cervical spine, and lower back due to the spinal inversion created by the stacking action. Always apply pressure gradually and be aware of your partner's flexibility limitations, particularly in their hamstrings and lower back. Beginners should avoid excessive stacking that drives the opponent's knees too far toward their face, as this can cause neck compression injuries or aggravate existing spinal conditions. When practicing, communicate with your partner about pressure levels and stop immediately if they tap or show signs of discomfort. Be especially cautious with partners who have neck, back, or shoulder injuries. The passer should also be aware that poor head position during the forward drive can result in neck strain from guillotine pressure, and should never jerk their head violently to escape a guillotine grip.",

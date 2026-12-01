@@ -90,7 +90,7 @@ description: "How to execute Leg Extraction to Combat Base in BJJ. Attacking per
     },
     {
       "@type": "Question",
-      "name": "What upper body control must be established before attempting leg extraction?",
+      "name": "Leg Extraction: what upper body control do you need before you try?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Crossface control with heavy shoulder pressure must be established before any extraction attempt. This flattens the opponent and prevents them from executing the whip-up motion that enables Old School sweeps and dogfight transitions. Without this control, extraction attempts leave you vulnerable to being swept. The shoulder drives into their jaw or chest while the arm wraps around their head."

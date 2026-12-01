@@ -985,7 +985,7 @@
   },
   "flashcards_position": [
     {
-      "question": "What structural configuration defines Headquarters rather than a generic top passing position?",
+      "question": "Headquarters: what setup sets it apart from a generic passing spot?",
       "answer": "Headquarters is defined by the passer trapping exactly one of the bottom player's legs between their own knees, pinning that knee toward the mat while the passer's opposite leg posts wide to form a triangular base. This single-leg entrapment is the load-bearing feature: it splits the bottom player's lower body so one leg is neutralized while the other remains free. The upright, spine-vertical posture of the top player distinguishes it from smashing or chest-to-chest pressure passes. The result is a stable hub configuration rather than a committed pass, which is why either player can hold or contest it for a meaningful window.",
       "answer_line": "One leg trapped, base posts wide",
       "distractors": {
@@ -996,10 +996,11 @@
         "trap": [
           "A flattened chest-to-chest smash"
         ]
-      }
+      },
+      "id": "3283d4a0"
     },
     {
-      "question": "Why is Headquarters described as a decision hub rather than a finished pass or a settled pin?",
+      "question": "Headquarters: what kind of position is it in the passing game?",
       "answer": "Because the passer's leg-trap and wide base do not by themselves complete a guard pass; they create a neutral platform from which multiple passing routes branch based on the bottom player's reaction. Knee cut, toreando, and leg drag all launch from the identical starting structure, so the configuration compresses many passing options into one reusable stance. The bottom player is likewise not pinned but caught in a time-sensitive predicament they can still contest. This shared undecided quality is the essence of the position: it is a fork in the exchange, not a resolution of it.",
       "answer_line": "Neutral hub, many passes branch out",
       "distractors": {
@@ -1010,7 +1011,8 @@
         "trap": [
           "Same as a finished knee cut"
         ]
-      }
+      },
+      "id": "746fef19"
     },
     {
       "question": "In Headquarters, what roles do the trapped leg and the free leg each play?",

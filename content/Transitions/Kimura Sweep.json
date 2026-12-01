@@ -479,7 +479,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the earliest recognition cue that your opponent is setting up the Kimura Sweep?",
+        "question": "Kimura Sweep: what is the earliest sign they are setting it up?",
         "answer": "The earliest cue is feeling your opponent grab your wrist with their same-side hand. This is the entry point for the figure-four grip. Immediately pull your elbow back to your hip and circle your wrist free before they can thread their opposite arm under your tricep to complete the lock.",
         "answer_line": "Feel same-side wrist grab",
         "distractors": {
@@ -490,10 +490,11 @@
           "trap": [
             "Let them finish the grip first"
           ]
-        }
+        },
+        "id": "242f173e"
       },
       {
-        "question": "Your opponent has secured the Kimura grip and begins hip escaping. What is your immediate priority?",
+        "question": "Kimura Sweep, they get the grip and hip escape: what do you do first?",
         "answer": "Drive your weight forward and down onto their chest while simultaneously widening your knees for base. This denies the hip escape angle that creates the rotational leverage for the sweep. Do not try to posture up, as this lifts your weight and makes the sweep easier.",
         "answer_line": "Smash weight, widen knees",
         "distractors": {
@@ -504,10 +505,11 @@
           "trap": [
             "Posture up to escape the grip"
           ]
-        }
+        },
+        "id": "67335315"
       },
       {
-        "question": "Why is extending your trapped arm to escape the grip a dangerous mistake?",
+        "question": "Kimura grip on you: what is the danger of straightening your arm?",
         "answer": "Extending the arm straightens it into a position where your opponent can transition directly to an armbar attack. The figure-four grip controls a straight arm effectively, so extension does not break the grip but instead opens a more dangerous submission threat while weakening your base.",
         "answer_line": "Extending arm invites armbar",
         "distractors": {
@@ -518,10 +520,11 @@
           "trap": [
             "Straighten arm to escape"
           ]
-        }
+        },
+        "id": "e25d4607"
       },
       {
-        "question": "How can you turn a defended Kimura Sweep into a guard passing opportunity?",
+        "question": "Kimura Sweep, you shut it down: how do you turn it into a pass?",
         "answer": "When your opponent commits both arms to the Kimura grip and opens their guard to create sweep angle, their legs are no longer fully controlling your hips. After neutralizing the sweep by flattening your weight or stripping the grip, immediately drive your hips through the open guard space and work to pass before they can re-close their guard.",
         "answer_line": "Pass through their open guard",
         "distractors": {
@@ -532,10 +535,11 @@
           "trap": [
             "Pass while the arm stays trapped"
           ]
-        }
+        },
+        "id": "54db5b2f"
       },
       {
-        "question": "Defending the Kimura sweep, they open guard and post a foot to drive — what adjustment do you make?",
+        "question": "Kimura Sweep, they open guard and post a foot: how do you adjust?",
         "answer": "Post your free hand on the mat on the side they are sweeping you toward while dropping your hip on the opposite side. The posted hand creates a tripod base absorbing the sweep momentum. Simultaneously, attempt to trap their posted foot with your leg to eliminate their driving platform and collapse the sweep mechanics.",
         "answer_line": "Post hand, trap their foot",
         "distractors": {
@@ -546,7 +550,8 @@
           "trap": [
             "Post hand away from the sweep"
           ]
-        }
+        },
+        "id": "fe36ed85"
       }
     ],
     "training_progressions": [

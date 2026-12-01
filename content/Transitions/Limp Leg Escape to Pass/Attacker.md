@@ -92,7 +92,7 @@ description: "How to execute Limp Leg Escape to Pass in BJJ. Attacking perspecti
     },
     {
       "@type": "Question",
-      "name": "What upper body control must be established before attempting leg extraction?",
+      "name": "Leg Extraction: what upper body control do you need before you try?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Strong crossface control with your nearside arm positioned so your shoulder drives into opponent's jaw and chin. This limits their ability to adjust angle, prevents back take attempts, and maintains the forward pressure that makes limp leg effective."

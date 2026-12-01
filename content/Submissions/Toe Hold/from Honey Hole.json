@@ -444,7 +444,7 @@
         }
       },
       {
-        "question": "How should you release the toe hold after your training partner taps?",
+        "question": "Toe Hold, they tap: how do you release it?",
         "answer": "Upon hearing or feeling a tap, immediately stop all rotational pressure but do not abruptly release the foot. Gradually unwind the figure-four grip over 1-2 seconds while maintaining light contact on the foot. Allow the opponent's foot to return to its natural position without being dropped. Then release your leg triangle. Abrupt release after sustained pressure can cause injury to already-stressed ligaments. Always ask your partner if they are okay before resuming.",
         "safety_critical": true,
         "answer_line": "Unwind grip gradually, then release",
@@ -456,7 +456,8 @@
           "trap": [
             "Yank the grip off in one motion"
           ]
-        }
+        },
+        "id": "fe59e81e"
       }
     ],
     "clips": [

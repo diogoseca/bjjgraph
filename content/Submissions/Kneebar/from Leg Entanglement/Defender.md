@@ -82,7 +82,7 @@ description: "How to defend the kneebar from leg entanglement in BJJ. Recognitio
     },
     {
       "@type": "Question",
-      "name": "Why is an explosive rotational escape the most dangerous error under kneebar finishing pressure?",
+      "name": "Kneebar under pressure: why is an explosive spinning escape so risky?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Explosive rotation while the knee is under hyperextension pressure introduces torsional force in a plane the knee joint is not designed to resist. The knee primarily functions in flexion and extension; adding rotational torque under hyperextension load attacks the anterior cruciate ligament in addition to the posterior cruciate ligament already under stress. This compound loading mechanism can cause simultaneous multi-ligament injury, which is catastrophically worse than a single-ligament tear. Multi-ligament knee injuries often require multiple surgeries, 12+ months of rehabilitation, and may result in permanent joint instability. A controlled tap preserves all ligaments intact and allows immediate return to training."

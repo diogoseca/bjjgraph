@@ -68,7 +68,7 @@ description: "How to execute Scissor Sweep in BJJ. Attacking perspective with se
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What body angle to your opponent should you create when setting up the scissor sweep?",
+      "name": "Scissor Sweep setup: what angle should your body make to them?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Your body should be positioned approximately 45-90 degrees perpendicular to your opponent. This angle is critical because it creates the leverage necessary for the scissoring leg motion to be effective. Being too square to the opponent reduces leverage and makes the sweep much weaker."
@@ -76,7 +76,7 @@ description: "How to execute Scissor Sweep in BJJ. Attacking perspective with se
     },
     {
       "@type": "Question",
-      "name": "Why is breaking your opponent's posture essential before attempting the Scissor Sweep?",
+      "name": "Scissor Sweep: why must you break their posture first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Breaking posture accomplishes several critical objectives: it brings the opponent's weight forward over their knees, disrupting their base; it prevents them from posting effectively with their hands; it positions their center of gravity where the sweep can be most effective; and it makes it difficult for them to generate counter-pressure or maintain their balance during the sweep."
@@ -84,7 +84,7 @@ description: "How to execute Scissor Sweep in BJJ. Attacking perspective with se
     },
     {
       "@type": "Question",
-      "name": "What should you do if your opponent posts their free hand when you attempt the Scissor Sweep?",
+      "name": "Scissor Sweep, they post their free hand: what should you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Rather than forcing the original sweep, you should capitalize on their reaction by attacking the posted arm. Options include switching to a kimura on the posted arm, attempting an armbar, or recognizing that their weight has shifted and transitioning to an alternative sweep like the Hip Bump Sweep that exploits their new positioning."
@@ -92,7 +92,7 @@ description: "How to execute Scissor Sweep in BJJ. Attacking perspective with se
     },
     {
       "@type": "Question",
-      "name": "Where should your bottom pushing leg sit for an effective scissor sweep?",
+      "name": "Scissor Sweep: where should your bottom, pushing leg sit?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The bottom leg should be positioned across the opponent's lower abdomen or belt line, with your shin making firm contact. This placement provides optimal leverage - too high (near the chest) loses sweeping power and allows the opponent to step over easily, while too low (near the hips) reduces the mechanical advantage of the scissor motion."
@@ -100,7 +100,7 @@ description: "How to execute Scissor Sweep in BJJ. Attacking perspective with se
     },
     {
       "@type": "Question",
-      "name": "How does the Scissor Sweep integrate into a systematic closed guard attack strategy?",
+      "name": "Scissor Sweep: how does it fit into your closed guard attacks?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The Scissor Sweep works as part of a complementary system with other closed guard attacks. When opponents defend the Scissor Sweep by pulling their weight back, you can transition to the Hip Bump Sweep. If they defend by posting on one side, you can attack that arm or switch to a Pendulum Sweep on the opposite side. This creates a dilemma-based system where defending one attack opens opportunities for others, forcing the opponent to make difficult choices."

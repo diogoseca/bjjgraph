@@ -108,7 +108,7 @@ description: "How to execute Kneebar from Guard in BJJ. Attacking perspective wi
     },
     {
       "@type": "Question",
-      "name": "What are the primary tap signals you must recognize immediately when applying a kneebar?",
+      "name": "Kneebar: what signals must make you release at once?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "You must immediately recognize verbal taps (preferred for leg locks due to injury danger), multiple rapid hand taps on you or the mat, multiple foot taps, any vocalization of distress or pain, and frantic or panicked movement. Leg locks like the kneebar can cause injury extremely quickly, so any indication of submission must result in immediate release. Unlike some chokes where there may be a brief delay in tap response, knee joint submissions require instant recognition and release because the injury threshold is reached much faster than unconsciousness in a choke."

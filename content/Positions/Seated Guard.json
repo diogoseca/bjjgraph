@@ -981,7 +981,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the optimal hand posting position for maintaining seated guard, and why does it matter?",
+        "question": "Seated Guard: what is the best way to post your hands?",
         "answer": "Post hands slightly wider than shoulder-width apart, fingers pointing away from body, elbows slightly bent like springs. This creates a stable tripod base with your hips while allowing mobility. Too narrow collapses under pressure, too wide limits your ability to move laterally. The slight elbow bend creates a spring-like structure that absorbs pressure without collapsing, while engaging your lats provides additional structural support.",
         "answer_line": "Shoulder-width, elbows springy",
         "distractors": {
@@ -992,10 +992,11 @@
           "trap": [
             "Post hands far behind hips"
           ]
-        }
+        },
+        "id": "69ef29d2"
       },
       {
-        "question": "From seated guard, your opponent stands at distance without passing: what is the best response?",
+        "question": "Seated Guard, they stay back without passing: what is your best move?",
         "answer": "When opponent maintains distance without engaging, the technical standup is often the highest-percentage response. You have space to stand safely, and standing resets the position to neutral where you can re-engage on equal terms or shoot takedowns. Alternatively, you can scoot forward to force engagement, but this requires reading their reaction. A passive opponent at distance is an opportunity to improve your position.",
         "answer_line": "Technical standup to reset",
         "distractors": {
@@ -1006,10 +1007,11 @@
           "trap": [
             "Lie back and invite them in"
           ]
-        }
+        },
+        "id": "36f0aa07"
       },
       {
-        "question": "How should your feet function in seated guard, and what happens if they become passive?",
+        "question": "Seated Guard: what should your feet be doing?",
         "answer": "Your feet should actively manage distance by pushing, pulling, framing, and probing. They detect opponent's weight distribution and act as barriers to prevent advancement. Active feet push on hips to maintain space, hook ankles for sweep setups, and frame against knees to prevent passes. Passive feet allow opponent to close distance at will, establish pressure, and pass without meaningful resistance. The difference between good and poor seated guard is primarily foot activity.",
         "answer_line": "Feet actively push, frame, hook",
         "distractors": {
@@ -1020,10 +1022,11 @@
           "trap": [
             "Keep feet passive, save energy"
           ]
-        }
+        },
+        "id": "7d715425"
       },
       {
-        "question": "Opponent steps forward aggressively - what sweep options become available and why?",
+        "question": "Seated Guard, they step forward hard: how do you attack for a sweep?",
         "answer": "When opponent steps forward, their weight shifts onto their lead leg, compromising their base. This opens scissor sweep (catch stepping leg with your shin while driving with other leg), tripod sweep (feet on hip and ankle while pulling their sleeve), and butterfly sweep (insert hook and elevate as their weight commits forward). The key is recognizing the weight shift and attacking during the transition when their base is weakest.",
         "answer_line": "Attack the weight-shifted leg",
         "distractors": {
@@ -1034,10 +1037,11 @@
           "trap": [
             "Retreat to create distance"
           ]
-        }
+        },
+        "id": "0c2abdc4"
       },
       {
-        "question": "What is the correct response when opponent achieves chest-to-chest pressure in seated guard?",
+        "question": "Seated Guard, they get chest-to-chest pressure: what do you do?",
         "answer": "Once chest-to-chest pressure is established, seated guard has failed - you must immediately transition. Frame with forearms or elbows against their shoulders/chest to create space, then shrimp your hips away to recover half guard or butterfly guard. The key is not to accept the pressure but to immediately work to recover a more defensible position. Trying to maintain seated guard under chest pressure is futile and leads to getting passed.",
         "answer_line": "Frame and shrimp to half guard",
         "distractors": {
@@ -1048,10 +1052,11 @@
           "trap": [
             "Flatten out and turtle up"
           ]
-        }
+        },
+        "id": "884dda4f"
       },
       {
-        "question": "Why is constant hip movement essential in seated guard, and what should this movement look like?",
+        "question": "Seated Guard: what kind of hip movement should you use?",
         "answer": "Constant hip adjustment prevents opponent from establishing static control and timing their passes. Movement should include small lateral shifts, forward scoots to close distance for attacks, and backward movements to create space. You should always be micro-adjusting based on opponent's positioning. If opponent seems comfortable and is slowly advancing their position, you're too static. The movement makes it impossible for them to time grips and passes precisely.",
         "answer_line": "Constant micro hip adjustments",
         "distractors": {
@@ -1062,10 +1067,11 @@
           "trap": [
             "Lie back to reset position"
           ]
-        }
+        },
+        "id": "939dcd89"
       },
       {
-        "question": "When opponent controls one of your legs, what is the correct defensive response?",
+        "question": "Seated Guard, they control one of your legs: what do you do?",
         "answer": "Immediately activate your free leg as both a defensive and offensive tool. The free leg can push on their hip to create distance, frame against their knee to prevent advancement, hook their ankle for sweep attempts, or set up Single Leg X-Guard entry. Never allow both legs to be controlled simultaneously. Think of your legs as independent systems - when one is compromised, the other compensates. The worst response is to try to free the controlled leg while leaving the other passive.",
         "answer_line": "Use free leg to push/frame/hook",
         "distractors": {
@@ -1076,10 +1082,11 @@
           "trap": [
             "Let both legs go passive"
           ]
-        }
+        },
+        "id": "ff3b3005"
       },
       {
-        "question": "What visual cues indicate it's time to execute a technical standup rather than stay in seated guard?",
+        "question": "Seated Guard: what cue says it's time for a technical standup?",
         "answer": "Execute technical standup when: opponent commits to standing passes and is focused on leg control rather than pressure; when you've created enough distance that they can't immediately close; when opponent hesitates or resets their position; when grip fighting has stalemated and neither has dominant control; or when you need to reset after a near-pass. The key cue is space - if you have room to stand without opponent immediately driving into you, the standup is available.",
         "answer_line": "Space opens, they hesitate",
         "distractors": {
@@ -1090,7 +1097,8 @@
           "trap": [
             "Wait until fully passed"
           ]
-        }
+        },
+        "id": "0285b73a"
       }
     ],
     "clips": [
@@ -1116,7 +1124,7 @@
   },
   "flashcards_position": [
     {
-      "question": "What physical configuration defines Seated Guard and distinguishes it from other open guards?",
+      "question": "Seated Guard: what setup sets it apart from other open guards?",
       "answer": "Seated Guard is defined by the bottom player sitting with hips flat on the mat, torso upright, hands posted behind for a tripod base, and legs extended or bent toward a standing or kneeling opponent. Unlike closed or butterfly guard, no legs are wrapped or hooked around the opponent, preserving maximum freedom of leg movement for distance management. The upright posture with posted hands is the signature trait, because it keeps the sitting player one motion away from a technical standup. This makes the position simultaneously grounded and mobile rather than committed to a wrap or entanglement.",
       "answer_line": "Upright, hands posted, legs free",
       "distractors": {
@@ -1127,10 +1135,11 @@
         "trap": [
           "Wrapped closed guard on the mat"
         ]
-      }
+      },
+      "id": "491085c1"
     },
     {
-      "question": "Why is the distance between the two players the central battleground in Seated Guard?",
+      "question": "Seated Guard: what does the distance between you two decide?",
       "answer": "Distance is central because it determines which player's tools are active: at range the sitting player's feet and legs act as frames and probes to keep the standing player out, while up close the standing player's chest pressure and grips take over. The sitting player fights to preserve a gap where their legs can push, pull, and hook, whereas the passer fights to collapse that gap and reach chest-to-chest. Whoever controls the engagement distance dictates the exchange, so the position is essentially a continuous negotiation over that spacing. This is why passive feet or an uncommitted approach both surrender ground instantly.",
       "answer_line": "Distance decides whose tools work",
       "distractors": {
@@ -1141,7 +1150,8 @@
         "trap": [
           "Distance barely matters here"
         ]
-      }
+      },
+      "id": "515f7050"
     },
     {
       "question": "What role do the posted hands play in the mechanics of Seated Guard for the seated player?",

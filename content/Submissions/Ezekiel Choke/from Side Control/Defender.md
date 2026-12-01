@@ -50,7 +50,7 @@ description: "Defend the Ezekiel Choke from side control bottom. Recognize cross
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do you recognize that an Ezekiel Choke is being set up from side control top?",
+      "name": "Ezekiel from Side Control: what is the clearest sign of the setup?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest recognition cue is the attacker's crossface hand transitioning from positional control to threading fingers into their own opposite gi sleeve while maintaining proximity to your neck. Additional cues include a subtle change in crossface pressure quality, the free hand moving toward your throat rather than your hips, increased hip pressure compensating for the grip change, and the attacker's head dropping beside yours. The sleeve grip entry is the definitive warning sign and the trigger point for immediate defensive action."
@@ -58,7 +58,7 @@ description: "Defend the Ezekiel Choke from side control bottom. Recognize cross
     },
     {
       "@type": "Question",
-      "name": "When should you tap to an Ezekiel Choke rather than continue attempting to defend?",
+      "name": "Ezekiel Choke, defending: when should you stop fighting and tap?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Tap immediately if the blade forearm has crossed your throat, both of the attacker's arms are locked in the closed choking structure with their head wedged beside yours, and your attempts to push the forearm away with both hands are failing to create space. Blood chokes can cause unconsciousness in as little as four to six seconds once both carotid arteries are fully compressed. In training, there is no benefit to fighting a fully locked Ezekiel. Tap early, analyze how you missed the setup, and focus on earlier recognition next time."
@@ -66,7 +66,7 @@ description: "Defend the Ezekiel Choke from side control bottom. Recognize cross
     },
     {
       "@type": "Question",
-      "name": "What escape window does the attacker's Ezekiel setup open for you on side control bottom?",
+      "name": "Ezekiel setup, you're under Side Control: what escape window opens?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The Ezekiel setup creates escape opportunities because the attacker must transition their crossface hand from positional control to sleeve grip duty, briefly weakening their head control. This window allows hip escapes that would normally be blocked by the crossface. Additionally, the attacker's mental focus shifts from maintaining position to establishing the choke, creating a split-attention moment that experienced defenders can exploit. The hip escape to half guard recovery is the highest percentage counter, timed specifically to the grip transition phase."
@@ -74,7 +74,7 @@ description: "Defend the Ezekiel Choke from side control bottom. Recognize cross
     },
     {
       "@type": "Question",
-      "name": "On side control bottom, they set the sleeve grip and blade forearm — what is your first priority?",
+      "name": "Side Control Ezekiel, sleeve grip and blade set: what comes first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Your highest priority is an immediate chin tuck combined with a two-on-one forearm block using both hands against the incoming blade forearm before it crosses the center of your throat. Do not attempt a hip escape at this stage because your hands are needed for the forearm defense. Once you successfully block the forearm and the attacker either abandons or loosens the attempt, immediately transition both hands to framing against the shoulder and hip for a hip escape before they can re-attempt the choke."
@@ -82,7 +82,7 @@ description: "Defend the Ezekiel Choke from side control bottom. Recognize cross
     },
     {
       "@type": "Question",
-      "name": "Why is turning away from the attacker a dangerous answer to the Ezekiel from side control?",
+      "name": "Ezekiel from Side Control: why is turning away dangerous?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Turning away from the attacker exposes your back, which is an even more dominant position for the opponent. They can abandon the Ezekiel attempt and immediately transition to back control by inserting hooks, establishing a seatbelt grip, or even finishing the choke from the back position where it becomes harder to defend. If you must turn, always turn toward the attacker to close the choking angle and fight for an underhook, which gives you a constructive escape path rather than a positional disaster."

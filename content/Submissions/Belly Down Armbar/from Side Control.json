@@ -368,7 +368,7 @@
         }
       },
       {
-        "question": "How should you release the belly down armbar after your training partner taps?",
+        "question": "Belly Down Armbar, they tap: how do you release it?",
         "answer": "Release extension pressure first by lowering the wrist toward the mat and relaxing hip pressure. Then release the knee squeeze around the upper arm. Finally, disengage completely and allow your partner to retract their arm. Check their arm mobility and ask about any discomfort before resuming training. Never hold the position for even a fraction of a second after the tap.",
         "safety_critical": true,
         "answer_line": "Extension pressure off first",
@@ -380,7 +380,8 @@
           "trap": [
             "Hold a beat to prove control"
           ]
-        }
+        },
+        "id": "ce3162ee"
       },
       {
         "question": "Your opponent clasps their hands as you try to isolate the arm from side control—your response?",

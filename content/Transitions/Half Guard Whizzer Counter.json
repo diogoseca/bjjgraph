@@ -382,7 +382,7 @@
     ],
     "flashcards": [
       {
-        "question": "Why is keeping your underhook deep the best defense against the whizzer counter?",
+        "question": "Half Guard bottom: what is your best defense against the whizzer?",
         "answer": "A deep, tight underhook with your shoulder pressed up into the top player's armpit leaves no room for them to wrap their arm over the top of yours. The whizzer counter relies on having space to overhook over a shallow or loose underhook. By burying the underhook deep before they can react, you deny them the entry to the overhook entirely and keep your most important half guard grip alive for sweeps and back takes.",
         "answer_line": "Bury underhook, deny overhook",
         "distractors": {
@@ -393,7 +393,8 @@
           "trap": [
             "Keep underhook shallow, stay mobile"
           ]
-        }
+        },
+        "id": "c5d11977"
       },
       {
         "question": "How can the top player's whizzer attempt actually become your sweep?",
@@ -410,7 +411,7 @@
         }
       },
       {
-        "question": "What is the single most important thing to prevent once the top player wraps the overhook?",
+        "question": "Half Guard bottom, they wrap the overhook: what must you prevent most?",
         "answer": "Prevent being flattened. Staying on your side is what preserves the entire half guard bottom offense - the Old School sweep, the back take, and guard recovery all require you to be on your side rather than flat on your back. The moment the top player tries to drive your shoulders to the mat, fight to stay on your side by framing on their hips, keeping your bottom shoulder off the mat, and shrimping to maintain your angle before overhook control solidifies.",
         "answer_line": "Prevent being flattened onto back",
         "distractors": {
@@ -421,7 +422,8 @@
           "trap": [
             "Turn flat to bridge them off"
           ]
-        }
+        },
+        "id": "56bd9338"
       }
     ],
     "training_progressions": [

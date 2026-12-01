@@ -23723,6 +23723,61 @@ itself), a held Esc's repeats, and a phone (no Esc).
 baseline, 2,308 B under the action line. The orchestrator took all of it (option A, ~160 B estimated) over a 60 B brief:
 the whole-map fit alone is ~45 B, the 2.5 s branch ~21, the stop on any input ~43, the two fixes ~34.
 
+## v1.344.0 — 866 more questions, shorter and clearer, every card's progress kept; #484's follow-ups (WORD1 B2; the owner's U238 a, 1 Dec 2026)
+
+**What a player sees:** the next 866 most-met long questions (927 cards), reworded under the owner's card style
+(`docs/Content.md`). Each card carries `id` = the hash of the question it replaced, so no grade, schedule or shared group
+moves (CARD1-S2). Average 85.2 → 62.8 characters, longest 70, 240 at 60 or under.
+
+**What was in the batch** (`scripts/rewrite_questions.py`, one batch of 873 texts, 7 skipped):
+- **The original ranks 251 to 1,000** by the rating's weight: the same traffic window on this tree, 755 texts. They are
+  B1's two skipped cards, the 750 texts prepared before B1 landed, and three reviewed shared texts whose traffic places
+  them inside it.
+- **#484's follow-ups**, added by name with a reviewer's note (`--texts`, new in this version):
+  - **the 54 reviewed one-fact texts** (`tests/artifacts/shared_questions.json`): each now names what its copies share,
+    and every copy's answer line still answers it. The writer and the judge saw all the answer lines;
+  - **the 60 cards whose question held its own answer** ("Aoki Lock Control (position): What matters when you enclose the
+    foot?" answered "Enclose the foot"): each now asks for the action without its words ("Aoki Lock Control: what do you
+    do rather than rely on a calf squeeze?");
+  - **the 4 decks that asked one question twice** (8 cards). Deep Half Entry and New York Control to Invisible Collar had
+    two facts: each card now asks for its own ("Deep Half Entry: what is your first hip movement?" / "…: which way does
+    your hip escape go?"). Ghost Escape from Side Control and Hitchhiker Escape from Armbar state ONE fact twice (the same
+    answer in other words): reworded so the two questions differ, but a true fix changes one card's answer, which this
+    style rule forbids. Ruled (a): both pairs stay as reworded.
+- **e94b074f split:** "Why must you establish upper body control before attempting to clear a butterfly hook?" gave
+  two reasons on two moves. Each copy now names its move. Butterfly Guard to Butterfly Half Guard keeps the key;
+  Butterfly Guard to Half Butterfly takes an id of its own (171c55f9, its new text's hash), as #484's splits did. Its
+  reviewed row left the list (54 rows, 113 copies).
+- **Skipped (7):** the yes/no grip template ("does interrupting one grip guarantee a new position?": no answer line, the
+  shown answer starts "No.") and one card whose answer line is itself yes/no.
+
+**Written** by Sonnet 5.5, **judged** by Opus 5.5, **read card by card** by the wording seat: 19 corrections, 7 skips.
+Re-judged: all 866 final texts "same".
+
+**Checked:**
+- `--verify-batch` against dev: 21,719 cards compared, 927 reworded, 927 expected, 0 faults.
+- `check_card_keys.py --baseline-ref origin/dev`: 22,328 cards, 928 reworded with their id (the batch, and the split copy
+  that keeps e94b074f), 1 out and 1 in (the split); 1,229 cards carry an id; 1,049 escape cards kept.
+- `check_shared_questions.py`: 84 groups, the 54 with different answers all reviewed.
+  The list's rows keep the question text they were reviewed under: the gate matches a row by its copies' places, answer lines and key, never by the text, so a rewording in place leaves it matching.
+- No old text in the payload, the 157 pages or graph.json. The controls find 822 in dev's payload (45 texts sit on no wire
+  deck), 867 in dev's graph.json and 505 in the same pages on dev.
+- graph.json: 2,048 card objects moved, each in its question and id only. The pages: 541 FAQ question names, nothing else.
+- One journey named a reworded card by its text (`mc-oneline.spec.ts`, the Upa Escape golden card): it now finds the card
+  by its key `b533a03c`, with no assertion changed. No other spec, unit or app source quotes an old text.
+
+**Payload** (against FIND1's capture, dev's content):
+- 239 on-demand deck chunks: −7,746 B raw, +3,255 B gzip (the random 8-hex ids do not compress);
+- the deck manifest: −21 B (gzip −10 B), its `shared` index one group fewer (the split);
+- one live-question file +4 B, and `curriculum.json`'s `ratingLive` with it;
+- graph-data.json is byte-identical.
+- The two study bundles embed the manifest's sha256, so they move with it, as #484's did.
+
+**Tokens (B2):**
+- the writer: 36 calls, 354,442 written to cache + 63,127 read + 143,137 output, $2.86;
+- the judge: 39 calls, 371,551 + 171,449 + 64,746, $4.30;
+- the seat's own reading is not counted here.
+
 ## v1.346.0 — Master the game opens on its first card; one look for the node in focus, reached by a card and a settled hover (PUX1, 1 Dec 2026)
 
 The owner, 1 December, on the page under the belt line: "should instead show the first card open ready to be solved, with
