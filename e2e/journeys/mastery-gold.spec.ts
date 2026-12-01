@@ -228,7 +228,7 @@ for (const width of [1440, 390]) {
       const a=(window as any).__neural, n=a.nodes[a.currentPos], p=a.nodes[n.pi];
       const key=a._mapPaint[n.idx].key;
       await a.hydrateDeck(key);
-      for(const card of a._cardsOf(a.flashcards.decks[key])) a._bumpStage(key,card.q,3,3);
+      for(const card of a._cardsOf(a.flashcards.decks[key])) a._bumpStage(key,card,3,3);
       const mid=a.pairMid(n); a.cam={...a.cam,cx:mid.x,cy:mid.y,vw:a.W/3,lvw:Math.log(a.W/3)};
       // Observe the material calls actually made by draw. Labels/DOM still read
       // their original sources. No colour-space or position math is copied here.
