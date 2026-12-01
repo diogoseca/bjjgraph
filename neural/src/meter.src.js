@@ -1,4 +1,4 @@
-// THE MONTHLY ALLOWANCE OF NEW PAGES (METER1, v1.322.0; the owner, 1 Dec 2026: a number of new Positions, Transitions and
+// THE MONTHLY ALLOWANCE OF NEW PAGES (METER1, v1.338.0; the owner, 1 Dec 2026: a number of new Positions, Transitions and
 // Submissions pages a device opens in a calendar month, then a wall). Bundled into the deferred reader (reader.src.js), which is
 // the one place an article is shown: `Reader.open` asks `meter()` once per article, between the fetch and the render.
 //
