@@ -23423,15 +23423,13 @@ started from the searches that had found its current video. Haiku screened 30 ti
 public Invidious mirror; Sonnet found the stretch and its start second; the pick's own YouTube page gave the
 description, oEmbed the embed check, the portrait thumbnail the shape; two Sonnet judges; then the seat read every
 accept (57 accepts, 50 kept). Yield, kept over searched: list A 18 of 132 (another move 12 of 96, refused before 1 of
-10, escape from the end 5 of 26), list B 32 of 127. The two "wider lesson" searches found 5 of the first 8 new-search
-finds.
+10, escape from the end 5 of 26), list B 32 of 127.
 
 **What the seat refused after two judges accepted** (7): a portrait video (the pipeline checked embedding, not shape:
 fixed before the next round); a description sending viewers to a gym's website and class schedule (November's R3);
 one video on two cards whose links lead to the channel's DVD shop (its own other video says "order our dvd at ..."); a
 link to "all our stuff" at the channel's online-academy site; a channel that re-posts short cuts of other instructors'
 paid material under one emoji title template (added to the farm list); captions too garbled to confirm what is shown.
-The description screen gained the gym-invitation phrases and the shop's two hostnames.
 
 **Measured, not remembered (the owner's question about tools).** Every free route answered from this machine at 04:00:
 yt-dlp search, the watch page, the mirror's captions and search, direct captions (twice), oEmbed. Then, at 05:26,
@@ -23439,7 +23437,7 @@ YouTube answered every watch-page read from this address with "Sign in to confir
 a plain page GET, on three videos), while searches and the mirror still answered. The queue now pauses watch pages 30
 minutes at a time with one retry (refused at 06:00 and 06:30, answered at 07:00); picks needing a description waited and
 were judged at 07:21. Direct captions answered 429 at 04:41 and 05:43 and were off for the day. The free official key
-would give descriptions without the watch page (1 unit for up to 50 videos) but no transcripts of others' videos.
+would give descriptions without the watch page but no transcripts of others' videos.
 
 **Checks.** Clips-only proof on every touched record (50 and 32); `validate_json --all`; the no-names gate on the
 source, the pages and this branch's emit; the emit against dev's, file by file: 50 on-demand dossier chunks, +768 B
