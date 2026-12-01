@@ -229,6 +229,34 @@ for (const touch of [true, false]) {
     // ANKI1-R1 (the reader's finding 4): eight cards due at one position. The law asks them in two visits (6, then 2: a
     // position comes round again while its cards are due), and the page folds the second into the first: one position showing
     // all eight, its heading "position 1 of N". The rule is per visit; the page's position holds every card the law asked there.
+    // THE VALUE IS LAZY (v1.340.0; the orchestrator's ruling on the phone cost, 0.5 to 0.8 s a plan at 4x CPU): the value order
+    // (practice-queue.src.js, FLOW's solves) is needed only when NEW material is reached. This player owes 24 cards, so the 20
+    // are due and nothing new is reached: opening Master the game builds plans (the counter looked, positive) and prices
+    // nothing (`solves` stays 0), and no warm-up waits. MUTANT V11 (the value priced up front, before the plan knows whether the
+    // day reaches new material: one solve in practice-queue.src.js's value branch, built into the bundle) turns this red, touch
+    // and mouse, at "not one value was priced". Two weaker mutants SURVIVED and are recorded so nobody reads them as covered:
+    // the `law.fresh > 0` check dropped (the warm-up then replays a law that never asks for a value), and the value asked
+    // before the due phase (a lazy plan with no memo runs the plain law, which is handed no value at all)
+    test(`opening with due cards never prices the value: plans are built, no solve is made (${touch ? "touch" : "mouse"})`, async ({ page }) => {
+      const { orderFixture } = await import("../../tests/_practice_order_fixture.mjs")
+      const fx = orderFixture(SERVED)
+      await boot(page, fx.day, fx.blob, {}, DEFAULT)
+      await press(page, ".ng-logo", "open the drawer", touch)
+      await press(page, '[data-explore-stats] [data-b="due"]', "the Practice row", touch)
+      await expect.poll(() => page.evaluate(() => (window as W).__neural._session?.plan?.order || null), { timeout: 30_000, message: "the worth plan lands" }).toBe("worth")
+      await start(page, touch)
+      const got = await page.evaluate(() => {
+        const a = (window as W).__neural, rt = a._gameplanRuntime
+        return { counts: rt && rt.ngPracticeCounts ? rt.ngPracticeCounts() : null, value: a._session.plan.value || null, due: a._session.plan.dueCards, fresh: a._session.plan.newCards }
+      })
+      expect(got.counts, "the planner's counters are there").not.toBeNull()
+      expect(got.counts.plans, "plans were built: the counter looked").toBeGreaterThan(0)
+      expect([got.due, got.fresh], "the 20 are due cards, none new").toEqual([20, 0])
+      expect(got.value && got.value.status, "the plan says no value was needed").toBe("unused")
+      expect(got.counts.solves, "not one value was priced").toBe(0)
+      expect(got.counts.pending, "nor is one waiting to be").toBe(false)
+    })
+
     test(`a position the law visits twice is one position on the page, with all its cards (${touch ? "touch" : "mouse"})`, async ({ page }) => {
       const { secondVisitFixture } = await import("../../tests/_practice_order_fixture.mjs")
       const fx = secondVisitFixture(SERVED)

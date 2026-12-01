@@ -65,8 +65,24 @@
 // answer (`r[3] === 1`, the rating's rule), never a card's interval rule, and a row without that answer is a bad row,
 // counted, as the rating counts it.
 //
-// research: docs/Changelog-Archive.md (v1.278.0).
+// THE VALUE ORDER (v1.340.0, BLEND1; the owner's U230 c and U243, 1 Dec 2026: "this is where those RL/qlearning algos actually
+// tell you the answer by having each node having a win chance (that's the best metric / score)"). It changes ONE thing: the
+// order NEW things come in, and only when nothing is due (the Anki rule stands; what is due, the guard and every owed worth are
+// untouched). A new thing comes by its VALUE g: what a right answer to it adds to your chance of winning a roll from standing,
+// less λ × what it adds to your chance of losing one (`ngPracticeValue`), read off FLOW's exact adjoint (flow.src.js): one
+// sweep prices every deck at once, from how you actually play (your attempt shares, your own rolls' rates once you have
+// rolled), so how OFTEN a place comes up is already inside its value (how often you reach it × how much it changes the result
+// there). No weight blends traffic in: traffic orders only things whose value is EQUAL, or zero (a deck past FLOW's 0.15 cap,
+// a place the roll never reaches from standing). g: a card adds its deck's gradient × one answer's mastery step (0.03, to the
+// 0.15 cap, `ngKnowledgeMastery`); a move takes its technique deck to the cap and adds its seat's share (`_movesCount` /
+// `_seatShare`: a known move counts 5, a seat 5 × the share of its dealt moves known). A negative g (FLOW's "backfiring"
+// class) counts 0: that thing waits behind every positive one, by traffic, and is never hidden. With no FLOW kernel yet (a
+// cold boot), the value is said to be missing (`value.status`) and the order is traffic, as before v1.340.0, field for field.
+// Measured: reports/planner.md (PLAN2, "BLEND1, revised").
+//
+// research: docs/Changelog-Archive.md (v1.278.0, v1.340.0).
 import { ngRatingRecall, ngRatingQ16, ngRatingNewerRow } from "./rating.src.js";
+import { ngFlowAdjoint, ngFlowStart, NG_FLOW_H, NG_FLOW_MCAP } from "./flow.src.js";
 
 const NG_PQ_CAP = 6;          // things asked at one position in a visit, at most (U171 a)
 const NG_PQ_EACH = 2;         // a visit's new moves at most; its new things, moves and cards, at most twice that
@@ -74,6 +90,18 @@ const NG_PQ_BEST = 6;         // a position's owed worth is its six best
 const NG_PQ_NEW = 0.75;       // what an answer to a never-answered thing brings back
 const NG_PQ_GUARD = 3;        // the owed things due longest, asked every session whatever their worth
 const NG_PQ_SLOTS = 4;        // new cards a deck can give in one day: its visit's 4
+// how much worse a loss is than a win in the value: his "you'd have to win 3 to compensate for 1 loss" (1 Dec). LOSS1 makes it
+// the player's own setting; until then this is the value's λ, and nothing else reads it (Win chance and the dealt order keep theirs)
+export const NG_PQ_LOSS = 3;
+// where the value is measured from: standing (his note, and U80 b, 30 Oct: Practice gains from a standardized standing start)
+export const NG_PQ_START = "standing-position";
+// HOW OFTEN THE PLAN PRICES AGAIN while it picks today's new things (the owner's U244, "then the next, then the next"): "item",
+// after every new thing (one solve each), or "position", after every position's (one solve per up to 4). Measured both ways
+// (reports/planner.md, "BLEND1, defence options"; six players and the chink, gi and no-gi): the same first 20 in all 14 runs,
+// the win gain within 1% after 500, at a quarter of the solves; so "position". The plan itself is built again after every
+// answer (the knowledge revision keys the order), so what is priced always starts from what the player has learned NOW
+export const NG_PQ_GREEDY = "position";
+const NG_PQ_STEP = 0.03;      // one right answer's mastery step (`ngKnowledgeMastery`: min(0.15, 0.03 × count))
 
 function ngPqNum(v) { return typeof v === "number" && Number.isFinite(v); }
 function ngPqRow(r) { return Array.isArray(r) && r.length >= 3 && ngPqNum(r[0]) && ngPqNum(r[1]) && ngPqNum(r[2]) && r[1] > 0; }
@@ -85,10 +113,14 @@ function ngPqRow(r) { return Array.isArray(r) && r.length >= 3 && ngPqNum(r[0]) 
  *   stage  a card's highest stage (a row of interval 1 with a stage is read as right, the rating's rule)
  *   sure   false when the thing is not known to be answerable yet (never guarded, and counted in `counts.short` when it
  *          is one of the due longest); absent or true otherwise
+ *   g      its value (`ngPracticeValue`): read only for a NEW thing, and only when `value` is true (THE VALUE ORDER, above);
+ *          `value` may instead be a function (new ids asked so far → a pricer, thing → value, or a Map(id → value)), asked
+ *          again after each position (GREEDY). A new thing with no number for a value is counted (`counts.unpriced`), and
+ *          ordered as a zero: never a silent 0 (v1.340.0, BLEND1's reader, F2)
  * Returns {visits: [{seat, ids}], guard: [ids], asked: [ids in order], counts, n, fresh}. `goal` is what is left of the
  * day's goal. A position can have more than one visit (what is due, asked again past its 6; its new things).
  */
-export function ngPracticeVisits({ items = [], day, goal = 20, guard = NG_PQ_GUARD, cap = NG_PQ_CAP } = {}) {
+export function ngPracticeVisits({ items = [], day, goal = 20, guard = NG_PQ_GUARD, cap = NG_PQ_CAP, value = false, perItem = false } = {}) {
   const counts = { items: 0, owed: 0, fresh: 0, outside: 0, today: 0, later: 0, badRow: 0, twice: 0, short: 0 };
   const seatIx = new Map(), seatList = [], seatItems = [], worth = new Map(), owed = new Map(), isNew = new Set(), seen = new Set();
   const owedList = [];
@@ -143,27 +175,65 @@ export function ngPracticeVisits({ items = [], day, goal = 20, guard = NG_PQ_GUA
       if (ids.length) { visits.push({ seat: seatList[k] || null, ids }); more = true; }
     }
   }
-  // 2. NEW, ONLY WHEN NOTHING IS DUE: positions by their next new move's and next new card's worth
+  // 2. NEW, ONLY WHEN NOTHING IS DUE: positions by their next new move's and next new card's worth. In THE VALUE ORDER (`value`)
+  // VALUE decides first, at a position and between positions; traffic orders only equal values (zero included): a sort whose
+  // ties keep the input's own traffic order. GREEDY (the owner's U244: "what's the node that mastering further increases that at
+  // this time? … let's do that, then the next"): `value` may be a function of the new things asked so far, and it is asked
+  // again after every position's new things, as if they were learned; the best position is then picked from what remains. With
+  // `value` true (each thing's `g`) or false (no value: every value reads 0, the order before v1.340.0), picking the best
+  // remaining position each time is the one sort the law always made, step for step
   if (n < goal) {
-    const firstNew = (k, kind) => seatItems[k].find((it) => isNew.has(it.id) && it.kind === kind);
-    const fresh0 = [];
-    for (let k = 0; k < seatList.length; k++) {
-      const m = firstNew(k, "move"), c = firstNew(k, "card"), v = (m ? W(m) : 0) + (c ? W(c) : 0);
-      if (v > 0) fresh0.push([k, v]);
-    }
-    fresh0.sort((a, b) => b[1] - a[1] || a[0] - b[0]);
-    for (const [k] of fresh0) {
-      if (n >= goal) break;
-      const newM = [], newC = [];
-      for (const it of seatItems[k]) {
-        if (!isNew.has(it.id)) continue;
-        if (it.kind === "move") { if (newM.length < NG_PQ_EACH) newM.push(it); } else if (newC.length < 2 * NG_PQ_EACH) newC.push(it);
-        if (newM.length >= NG_PQ_EACH && newC.length >= 2 * NG_PQ_EACH) break;
+    const askedNew = [];
+    let gmap = typeof value === "function" ? value(askedNew) : null;
+    const raw = (it) => (gmap ? (typeof gmap === "function" ? gmap(it) : gmap.get(it.id)) : it.g);
+    const V = (it) => { const g = raw(it); return value && ngPqNum(g) && g > 0 ? g : 0; };
+    // a position's new things in the order they are taken, kept until the value changes (v1.340.0: re-sorting every position,
+    // "Other cards" and its thousands included, at every pick cost a phone 0.3 s a plan at 4x CPU)
+    let sorted = new Map();
+    const reprice = () => { gmap = value(askedNew.slice()); sorted = new Map(); };
+    const newOf = (k) => {
+      let L = sorted.get(k);
+      if (!L) {
+        L = seatItems[k].filter((it) => isNew.has(it.id));
+        if (value) L = L.map((it, i) => [it, i, V(it)]).sort((a, b) => b[2] - a[2] || a[1] - b[1]).map((e) => e[0]);
+        sorted.set(k, L);
       }
-      newC.splice(2 * NG_PQ_EACH - newM.length);
-      const plan = [...newM, ...newC].slice(0, Math.max(0, cap - (at.get(k) || 0))), ids = [];
-      for (const it of plan) { if (n >= goal) break; ask(it, k); ids.push(it.id); }
-      if (ids.length) visits.push({ seat: seatList[k] || null, ids });
+      return L;
+    };
+    const firstNew = (k, kind) => newOf(k).find((it) => it.kind === kind);
+    if (value) {
+      counts.valued = counts.unpriced = 0;
+      for (const L of seatItems) for (const it of L) if (isNew.has(it.id)) { const g = raw(it); if (!ngPqNum(g)) counts.unpriced++; else if (g > 0) counts.valued++; }
+    }
+    const left0 = new Set(seatList.keys());
+    while (n < goal && left0.size) {
+      let best = null;
+      for (const k of left0) {
+        const m = firstNew(k, "move"), c = firstNew(k, "card"), v = (m ? W(m) : 0) + (c ? W(c) : 0), g = (m ? V(m) : 0) + (c ? V(c) : 0);
+        if (!(v > 0 || g > 0)) { left0.delete(k); continue; }
+        if (!best || g > best[2] || (g === best[2] && (v > best[1] || (v === best[1] && k < best[0])))) best = [k, v, g];
+      }
+      if (!best) break;
+      const k = best[0];
+      left0.delete(k);
+      // the position's new things: up to 2 moves, then cards to 4 new things in all, never past `cap` in the day; each the best
+      // remaining by value NOW. With a value function and `perItem`, priced again after every one (the owner's "then the next"),
+      // else after the position; at a fixed value both are the one order the law always took, moves first, then cards
+      const room = Math.max(0, cap - (at.get(k) || 0)), ids = [];
+      const newM = newOf(k).filter((it) => it.kind === "move").length, newC = newOf(k).length - newM;
+      const nm = Math.min(NG_PQ_EACH, newM), nc = Math.min(2 * NG_PQ_EACH - nm, newC);
+      for (const [kind, want] of [["move", nm], ["card", nc]]) {
+        for (let q = 0; q < want && ids.length < room && n < goal; q++) {
+          const it = newOf(k).find((x) => (kind === "move" ? x.kind === "move" : x.kind !== "move") && !ids.includes(x.id));
+          if (!it) break;
+          ask(it, k); ids.push(it.id); askedNew.push(it.id);
+          if (typeof value === "function" && perItem && n < goal) reprice();
+        }
+      }
+      if (ids.length) {
+        visits.push({ seat: seatList[k] || null, ids });
+        if (typeof value === "function" && !perItem && n < goal) reprice();
+      }
     }
   }
   return { visits, guard: [...kept.keys()], asked: out, counts, n, fresh };
@@ -311,10 +381,74 @@ export function ngPracticeItems({ day, srs, stage, decks, game, seats, live, mov
  * owed}], `owed` true for a move with a row (due), false for a new one; `counts.askedMoves` counts them. Without it, no
  * field is added anywhere: the page's shape is today's.
  */
-export function ngPracticeOrder({ day, goal, srs, stage, decks, game, seats, live, moves, moveSeats } = {}) {
+export function ngPracticeOrder({ day, goal, srs, stage, decks, game, seats, live, moves, moveSeats, flow, mastery, lam = NG_PQ_LOSS,
+  start = NG_PQ_START, greedy = NG_PQ_GREEDY, lazy = false, ready } = {}) {
   const built = ngPracticeItems({ day, srs, stage, decks, game, seats, live, moves, moveSeats });
   if (built.status !== "ok") return { status: built.status, rows: [], visits: [], counts: { built: built.counts } };
-  const law = ngPracticeVisits({ items: built.items, day, goal: Math.max(0, goal) });
+  ngPqCounts.plans++;
+  // THE VALUE ORDER (v1.340.0): asked for by handing `flow` (the app's FLOW score: its kernel, and its personal
+  // policy once the player has rolled; null while FLOW is cold) and `mastery`; only NEW things read it, and only when nothing
+  // is due. THE VALUE, ONCE PER MASTERY (the orchestrator's ruling on the phone cost: 0.5–0.8 s a plan at 4× CPU): the solves
+  // are kept (`ngPqMemo`) for the player's mastery as it is (`mk`, every deck's, and the policy it was priced under),
+  // so a plan built again with nothing learned in between costs no solve, and the law runs ONCE, with them. A solve is kept as
+  // its PRICER (`ngPracticeValue`'s `price`), never as a table of the ids it met, so a thing that appears after it (a deck's
+  // cards landing) is priced when read (BLEND1's reader, F2), and `value.counts` is tallied over the things as they are now. LAZY (the app's way): a plan that needs a solve the memo
+  // does not hold is the traffic order NOW, said ("pending"), and the solves run later, one a task after the frame
+  // (`ngPqWarm`), never inside the call that asked; `ready` is called when they are in. Not lazy (units, research): solved
+  // here. GREEDY: priced again after every position's new things, as if they were learned. `value.status`: "ok", "unused"
+  // (nothing new today), "pending", or why not ("no-flow", "no-start").
+  const goal0 = Math.max(0, goal), plain = () => ngPracticeVisits({ items: built.items, day, goal: goal0 });
+  let law = null, value = { status: "unused", lam, start, counts: null };
+  const K = flow && flow.kernel;
+  if (flow === undefined) law = plain();
+  else if (!K || !K.n || !(K.deckIdx instanceof Map) || typeof mastery !== "function") { law = plain(); if (law.fresh > 0) value = { status: "no-flow", lam, start, counts: null }; }
+  else if (ngFlowStart(K, { posId: start }).miss) { law = plain(); if (law.fresh > 0) value = { status: "no-start", lam, start, counts: null }; }
+  else {
+    // the key: the mastery's fingerprint, and the personal policy's once the player has rolled (its CONTENT: the FLOW score is
+    // rebuilt after every answer with a policy object of its own, and the same policy must keep its solves)
+    const m = ngPqMasteryOf(K, mastery), pi = flow.personal && flow.personal.pi, mk = ngPqKey(m) + (pi ? "/" + ngPqKey(pi) : "");
+    const perItem = greedy === "item", job = { K, flow, game, lam, start, mk, m, day, goal: goal0, perItem, items: built.items, ready, byId: null };
+    const memo = ngPqMemoFor(job, !lazy);
+    // COUNT ONLY (`lazy` 2: the drawer row's count, the warm-up after an answer): the plain law, today's cost; it only sees to it
+    // that the value is being priced for this mastery, never reads it
+    if (lazy === 2) {
+      law = plain();
+      if (law.fresh > 0) {
+        value = { status: "skipped", lam, start, counts: null };
+        if (!(memo && memo.whole)) { job.byId = new Map(built.items.map((it) => [it.id, it])); ngPqWarm(job); }
+      }
+    }
+    let asked = false;
+    const fromMemo = (askedIds) => {
+      asked = true;
+      const k = askedIds.join("\n"), g = memo && memo.solves.get(k);
+      if (g) return g;
+      if (lazy) throw NG_PQ_MISS;
+      job.byId = job.byId || new Map(built.items.map((it) => [it.id, it]));
+      const v = ngPqSolve(job, askedIds);
+      if (v.status !== "ok") throw NG_PQ_MISS;
+      memo.solves.set(k, v.price);
+      return v.price;
+    };
+    if (!law && (memo || !lazy)) {
+      try {
+        law = ngPracticeVisits({ items: built.items, day, goal: goal0, value: fromMemo, perItem });
+        if (asked) {
+          const c = { valued: 0, zero: 0, negative: 0, unmatched: 0 }, p0 = memo.solves.get(""), seen = new Set();
+          for (const it of built.items) if (it.row == null && !seen.has(it.id)) { seen.add(it.id); p0(it, c); }
+          value = { status: "ok", lam, start, counts: c, solves: memo.solves.size };
+        }
+      } catch (e) { if (e !== NG_PQ_MISS) throw e; law = null; }
+    }
+    if (!law) {
+      law = plain();
+      if (law.fresh > 0) {
+        value = { status: "pending", lam, start, counts: null };
+        job.byId = new Map(built.items.map((it) => [it.id, it]));
+        ngPqWarm(job);
+      }
+    }
+  }
   const byId = new Map(built.items.map((it) => [it.id, it]));
   const withMoves = moveSeats != null && typeof moveSeats === "object";
   const visits = [], seatVisit = new Map(), rows = new Map(), asks = [];
@@ -337,5 +471,142 @@ export function ngPracticeOrder({ day, goal, srs, stage, decks, game, seats, liv
   // position into its first (ANKI1-R1, the reader's finding 4: the page then shows them all, in order)
   return { status: "ok", rows: list, visits, counts: { built: built.counts, law: law.counts, asked: law.n, askedNew: law.fresh,
     lawVisits: law.visits.map((v) => [v.seat, v.ids.length]), ...(withMoves ? { askedMoves: asks.length } : {}) }, law,
-    ...(withMoves ? { moves: asks } : {}) };
+    ...(withMoves ? { moves: asks } : {}), ...(flow !== undefined ? { value } : {}) };
+}
+
+// ── THE VALUE'S MEMO AND ITS WARM-UP (v1.340.0) ──────────────────────────────────────────────────────────────────────
+// ONE memo: the solves of the last mastery priced (a player has one mastery at a time; a ruleset flip is a new kernel, a new
+// memo; a roll that changes the player's policy, a new `pi`). Keyed inside by the new things already asked today ("\n"-joined
+// ids), as the greedy law asks them; each holds a PRICER, so the things it prices are the ones there when it is read.
+let ngPqMemo = null, ngPqJob = null, ngPqGen = 0;
+const NG_PQ_MISS = { miss: true };
+// what the journeys and units read (positive, so "never priced" is a number they can see is zero while plans were built)
+const ngPqCounts = { plans: 0, solves: 0, warmed: 0 };
+export function ngPracticeCounts() { return { ...ngPqCounts, gen: ngPqGen, pending: !!ngPqJob }; }
+// the memo's generation: a warm-up that lands bumps it, and the planner's own memo keys on it
+export function ngPracticeValueGen() { return ngPqGen; }
+function ngPqMasteryOf(K, mastery) {
+  const m = new Float64Array(K.deckKeys.length);
+  for (let k = 0; k < m.length; k++) { const v = Number(mastery(K.deckKeys[k])); m[k] = ngPqNum(v) ? Math.max(0, Math.min(NG_FLOW_MCAP, v)) : 0; }
+  return m;
+}
+// the mastery's own fingerprint (fnv-1a over the figures): the same mastery, the same solves. The policy's too (an array of
+// per-state rows: `join` writes every figure of every row)
+function ngPqKey(m) {
+  let h = 0x811c9dc5;
+  const s = Array.prototype.join.call(m, ",");
+  for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 0x01000193) >>> 0; }
+  return h + ":" + m.length;
+}
+function ngPqMemoFor(job, make) {
+  const M = ngPqMemo;
+  if (M && M.K === job.K && M.lam === job.lam && M.start === job.start && M.mk === job.mk) return M;
+  if (!make) return null;
+  return (ngPqMemo = { K: job.K, lam: job.lam, start: job.start, mk: job.mk, solves: new Map() });
+}
+// one solve at the job's snapshot of mastery (never the app's mastery as it is when the solve runs)
+function ngPqSolve(job, asked) {
+  const m = job.m, idx = job.K.deckIdx;
+  return ngPracticeValue({ items: job.items, flow: job.flow, game: job.game, lam: job.lam, start: job.start,
+    mastery: (k) => { const i = idx.get(k); return i == null ? 0 : m[i]; }, learned: asked.map((id) => job.byId.get(id)) });
+}
+const ngPqLater = (f) => (typeof requestAnimationFrame === "function" ? requestAnimationFrame(() => setTimeout(f, 0)) : setTimeout(f, 0));
+// THE WARM-UP: replays the greedy law on the memo; at the first solve it lacks, it makes that one solve and waits for the next
+// task; when the law runs through, the memo is whole: `ready` is called once. A newer job replaces an older one.
+function ngPqWarm(job) {
+  if (ngPqJob && ngPqJob.mk === job.mk && ngPqJob.K === job.K && ngPqJob.lam === job.lam && ngPqJob.start === job.start) {
+    ngPqJob.items = job.items; ngPqJob.byId = job.byId; ngPqJob.ready = job.ready || ngPqJob.ready; return;
+  }
+  ngPqJob = job;
+  const step = () => {
+    if (ngPqJob !== job) return;
+    const memo = ngPqMemoFor(job, true);
+    let missing = null;
+    try {
+      ngPracticeVisits({ items: job.items, day: job.day, goal: job.goal, perItem: job.perItem,
+        value: (asked) => { const g = memo.solves.get(asked.join("\n")); if (g) return g; missing = asked.slice(); throw NG_PQ_MISS; } });
+    } catch (e) { if (e !== NG_PQ_MISS) { ngPqJob = null; throw e; } }
+    if (missing) {
+      // a solve that throws or prices nothing ends the job, so a later plan can start one again (the reader's small note)
+      let v = null;
+      try { v = ngPqSolve(job, missing); } finally { if (!(v && v.status === "ok")) ngPqJob = null; }
+      if (ngPqJob !== job) return;
+      memo.solves.set(missing.join("\n"), v.price);
+      ngPqLater(step);
+      return;
+    }
+    ngPqJob = null; ngPqGen++; ngPqCounts.warmed++; memo.whole = true;
+    if (typeof job.ready === "function") job.ready();
+  };
+  ngPqLater(step);
+}
+
+// a kernel's technique decks by share ordinal, built once per kernel (the kernel is rebuilt on a ruleset flip)
+const ngPqTechAt = new WeakMap();
+function ngPqTech(K) {
+  let t = ngPqTechAt.get(K);
+  if (!t) {
+    t = new Map();
+    for (const hand of K.hands || []) for (const a of hand) if (a && a.ord >= 0 && a.deck >= 0 && !t.has(a.ord)) t.set(a.ord, a.deck);
+    ngPqTechAt.set(K, t);
+  }
+  return t;
+}
+
+/**
+ * THE VALUE OF EACH NEW THING (v1.340.0, THE VALUE ORDER above): what a right answer to it adds to `win − λ·loss` over a
+ * roll from `start`, from FLOW's exact adjoint at the player's mastery. Pure. `flow` is the app's FLOW score ({kernel,
+ * personal}: the kernel of this ruleset's game, and the player's own policy once they have rolled), `mastery` the app's
+ * `mastery(deckKey)` (the game's: answers and known moves, 0..0.15), `game` the rating's game (a seat's dealt hand, for a
+ * move's share of its seat). `lam` 0 prices the chance of winning alone. Returns {status, g: Map(id → value), counts}:
+ * status "ok", "no-flow" (no kernel yet) or "no-start" (the kernel holds no seat of `start`); counts (positive, so a join
+ * that met nothing cannot pass for a world of zero values): `valued` things priced above 0, `zero`, `negative` (FLOW's
+ * backfiring class: they count 0 in the order), `unmatched` (a card's deck or a move's technique the kernel does not hold).
+ * `price(thing, counts?)`: the same value for ANY new thing, worked out when asked (the memo keeps this, never `g`).
+ * `spread` is a research switch (PLAN2's cap question): a card priced at its deck's gradient × the deck's whole headroom
+ * shared by its cards, so a deck past the cap still says which of its cards is worth more. The app does not set it.
+ * `learned`: things to count as answered right before pricing (the plan's own greedy pass: what it has already asked today).
+ */
+export function ngPracticeValue({ items = [], flow, mastery, game, lam = NG_PQ_LOSS, start = NG_PQ_START, spread = false, learned = [] } = {}) {
+  const counts = { valued: 0, zero: 0, negative: 0, unmatched: 0 };
+  const K = flow && flow.kernel;
+  if (!K || !K.n || !(K.deckIdx instanceof Map) || typeof mastery !== "function") return { status: "no-flow", g: null, counts };
+  const st = ngFlowStart(K, { posId: start });
+  if (st.miss) return { status: "no-start", g: null, counts };
+  const m = new Float64Array(K.deckKeys.length);
+  for (let k = 0; k < m.length; k++) { const v = Number(mastery(K.deckKeys[k])); m[k] = ngPqNum(v) ? Math.max(0, Math.min(NG_FLOW_MCAP, v)) : 0; }
+  // GREEDY: things the plan has already asked today count as learned, exactly as a right answer would count (a card one step on
+  // its deck; a move its technique deck to the cap and its seat's share), so the next pick is priced from there
+  const tech0 = ngPqTech(K), handN = (it) => { const h = game && game.seats instanceof Map ? game.seats.get(it.key) : null; let n = 0; if (h) for (const x of h.values()) if (ngPqNum(x)) n++; return n; };
+  for (const it of learned) {
+    if (!it) continue;
+    if (it.kind === "move") {
+      const kt = tech0.get(Number(it.move)), kp = K.deckIdx.get(it.seat), n = handN(it);
+      if (kt != null) m[kt] = NG_FLOW_MCAP;
+      if (kp != null && n) m[kp] = Math.min(NG_FLOW_MCAP, m[kp] + NG_FLOW_MCAP / n);
+    } else { const k = K.deckIdx.get(it.deck); if (k != null) m[k] = Math.min(NG_FLOW_MCAP, m[k] + NG_PQ_STEP); }
+  }
+  const pi = flow.personal && flow.personal.pi ? flow.personal.pi : null;
+  ngPqCounts.solves++;
+  const grad = ngFlowAdjoint(K, m, lam, NG_FLOW_H, pi, st.d0).grad;
+  const head = (k) => Math.max(0, NG_FLOW_MCAP - m[k]), tech = ngPqTech(K), g = new Map();
+  // THE PRICER (v1.340.0, BLEND1's reader, F2): a thing's value from this solve's per-deck gradient, worked out when it is
+  // READ, so a thing that exists only after the solve (a deck whose cards landed: its "dk#i" placeholders became question
+  // ids; the answer mode adding moves) is priced like the rest, never read as a missing 0. `c`, when given, is tallied
+  const price = (it, c) => {
+    let v = 0;
+    if (it.kind === "move") {
+      const kt = tech.get(Number(it.move)), kp = K.deckIdx.get(it.seat), n = handN(it);
+      if (kt == null) { if (c) c.unmatched++; } else v += grad[kt] * head(kt);             // the technique deck, to the cap
+      if (kp != null && n) v += grad[kp] * Math.min(NG_FLOW_MCAP / n, head(kp));             // its seat's share
+    } else {
+      const k = K.deckIdx.get(it.deck), n = game && game.deckN instanceof Map ? game.deckN.get(it.deck) : 0;
+      if (k == null) { if (c) c.unmatched++; }
+      else v = grad[k] * (spread && n > 0 ? NG_FLOW_MCAP / n : Math.min(NG_PQ_STEP, head(k)));
+    }
+    if (c) { if (v > 0) c.valued++; else if (v < 0) c.negative++; else c.zero++; }
+    return v;
+  };
+  for (const it of items) if (it && it.row == null && !g.has(it.id)) g.set(it.id, price(it, counts));   // new things only, once
+  return { status: "ok", g, counts, price };
 }
