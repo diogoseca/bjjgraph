@@ -21655,12 +21655,14 @@ class Component extends DCLogic {
     this.clearExecution();
     const canonical = this.canonicalState(this.currentPos, this.playerRole);
     if (canonical !== this.currentPos) this.currentPos = canonical;
-    // METER1 (the orchestrator's ruling on the review of PR #479, N2): THE PLACE A ROLL STARTS FROM IS A CHOSEN PAGE, whatever
-    // started it (a map tap, a row's Play from, Last rolls, a share link, a URL, Back/Forward, Restart, the boot's first roll):
-    // every start comes through here with `first` (rollFromPosition and startRoll are its only two callers so), and marks the
-    // place its page will name, the staged move's or the seat's (`focusIdx` below). A landing a played move reached (`first`
-    // false) marks nothing, and only such a landing is free (`meter`, reader.src.js). In memory only: nothing here is stored.
-    this._meterPick = first ? (this._stagedTech ? this._stagedTech.idx : this.currentPos) : null;
+    // METER1 (the orchestrator's rulings on the review of PR #479, N2 and P11): A ROLL START THE PLAYER CHOSE IS A CHOSEN PAGE.
+    // Every start comes through here with `first`: `rollFromPosition` (the player's: a map tap, a row's Play from, Last rolls,
+    // the history's Roll from, a capstone, a share link's row, a URL, Back/Forward, a reading arrival) calls `enterLand(true)`,
+    // and marks the place its page will name, the staged move's or the seat's (`focusIdx` below); `startRoll` (the APP's: the
+    // front door's first roll, Restart, the restarts after a roll ends or with no move left, its place set by "Where the roll
+    // starts") calls `enterLand(true, true)` and marks nothing, so its page is free like a landing a played move reached (`first`
+    // false). The reader asks the mark (`meter`, reader.src.js). In memory only: nothing here is stored.
+    this._meterPick = first && !arriving ? (this._stagedTech ? this._stagedTech.idx : this.currentPos) : null;
     const pos = this.nodes[this.currentPos];
     if (pos.ty === "submissions") {
       const sub = this.submissionNode(pos);

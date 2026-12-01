@@ -3,26 +3,29 @@
 // the one place an article is shown: `Reader.open` asks `meter()` once per article, between the fetch and the render.
 //
 // WHAT COUNTS. A page the player CHOSE: a map tap that stages a place, a URL arrival, Back/Forward, a search hit, a Browse or
-// list row, a technique row inside a Principle or System, an article link, the pair switch, AND THE PLACE ANY ROLL STARTS FROM,
-// whatever started it (the re-check of PR #479, N2, ruled: a row's Play from, Last rolls, Restart and the boot's first roll
-// count like a map tap; until then they read as unchosen and filled the free list with no move played). The app marks every
-// start in `enterLand` (`_meterPick`, set when `first`: `rollFromPosition` and `startRoll` are its only two callers so, pinned by
-// tests/meter.test.mjs 8); the first article open after it spends the mark whatever it shows, so a mark never waits for a later
-// landing; and every open through the reader's intent is chosen by definition. A page already on screen whole, opened again on
-// purpose, stays whole and costs nothing.
+// list row, a technique row inside a Principle or System, an article link, the pair switch, AND A ROLL START THE PLAYER CHOSE
+// (the re-check of PR #479, N2, and the last look's P11, ruled): every `rollFromPosition` start (a row's Play from, Last rolls,
+// the history's Roll from, a capstone, a map tap, a share link's row, a URL, Back/Forward, a reading arrival). A start the APP
+// chose (every `startRoll`: the front door's first roll, Restart, the restart after a roll ends or when no move is left; its place
+// is the app's, by the "Where the roll starts" setting) is free like a landing a move reached. The app marks the player's starts
+// in `enterLand` (`_meterPick`, set when `first` and not `arriving`: `rollFromPosition` calls `enterLand(true)`, `startRoll`
+// calls `enterLand(true, true)`, its only two callers so, pinned by tests/meter.test.mjs 8); the first article open after it
+// spends the mark whatever it shows, so a mark never waits for a later landing; and every open through the reader's intent is
+// chosen by definition. A page already on screen whole, opened again on purpose, stays whole and costs nothing.
 // Practice runs in the drawer and never reaches the reader, so it is never counted. Principles, Learning, Systems, legal pages,
 // the root and Game Over are not under `NG_METER_PAGE` and never count.
-// A LANDING A PLAYED MOVE REACHED IS FREE FOR THE REST OF THE MONTH (the orchestrator's rulings A and 3, 1 Dec: "playing the game
+// A LANDING A PLAYED MOVE REACHED, OR A START THE APP CHOSE, IS FREE FOR THE REST OF THE MONTH (the orchestrator's rulings A and 3, 1 Dec: "playing the game
 // is an incentive to never run out"): shown whole, never counted, and its site joins the month's FREE list (`f`), so Back, its
 // other side, a reload and a restored phone tab show it whole too. `countRollLandings` turns it over.
 // THE UNIT IS THE SITE: the path without its role (`/Positions/Mount` for /Top, /Bottom and the hub), because the reader shows a
 // hub with either half; one credit opens the place's every page for the month. A page in either list is never walled again.
-// MASTERED PAGES ARE FREE: the app's one test, `_answered(n)` (the map's inside gold, the seal's "Its questions are answered":
-// the half's own deck at `deckMastery` 1, every card at stage 3 or more), read for the half the page names; a Defender page reads
-// its Attacker half, the only deck the exchange has. A free page is neither counted nor walled. AND A MASTERED PAGE GIVES ITS
-// CREDIT BACK (ruling 2): the count against the limit is the number of opened sites (`p`) NOT mastered NOW (either half,
-// `ngMeterMastered`), read at every decision, so 29 opened and one mastered are 29 used; the opened list itself is never trimmed
-// (the re-check, N1, ruled), so a page opened this month stays open whatever its mastery later does.
+// ONE COUNT RULE (`ngMeterCounts`, the last look's P9, ruled): a site counts unless it is MASTERED NOW, by the app's one test,
+// `_answered(n)` (the map's inside gold, the seal's "Its questions are answered": a half's own deck at `deckMastery` 1, every card
+// at stage 3 or more), on EITHER of its halves (a Defender twin has no deck, so a technique's is its Attacker's). The wall
+// decision and the count read the same function, so they cannot disagree: a page whose opening would add nothing to the count
+// (its site mastered, on its own half or the other) is never walled and not added; the count against the limit is the opened
+// sites (`p`) that count NOW, read at every decision, so 29 opened and one mastered are 29 used (ruling 2); and the opened list
+// is never trimmed (the re-check, N1), so a page opened this month stays open whatever its mastery later does.
 // THE KEY, `bjj_meter`: a plain browser key beside `bjj_save_lines`, `{m: "YYYY-MM" (the device's local month), p: [opened sites],
 // f: [free sites, landed by a played move]}` (`f` arrived with the review of PR #479; a stored `{m, p}` reads as `f: []`). Never in the
 // progress blob, never a setting, never read for an account: the allowance is per DEVICE, so no sync, pull or guest join can carry
@@ -73,12 +76,14 @@ export function ngMeterHalf(app, hit) {
   if (!n) return null;
   return n.ty === "positions" ? app.nodes[app._seatMember(hit.idx, hit.role)] : n.role === "defender" ? app.nodes[n.pi] : n;
 }
-/** A site whose credit comes back: either of its halves mastered (`_answered`; a Defender twin never is, so a technique's is its
- *  Attacker). A site the graph cannot resolve keeps its credit. */
+/** A site mastered now: either of its halves `_answered` (a Defender twin never is, so a technique's is its Attacker). A site the
+ *  graph cannot resolve is not. */
 export function ngMeterMastered(app, site) {
   const n = app.nodes[app._nodeAndRoleForPath(site).idx];
   return !!n && [n, app.nodes[n.pi]].some((h) => h && app._answered(h));
 }
+/** THE ONE COUNT RULE: does this site add to the month's count? Read by the wall decision, the count and the in-place opening. */
+export const ngMeterCounts = (app, site) => !ngMeterMastered(app, site);
 /** The half's cards at the stage `_answered` asks for, and its card count: the same per-card test as `deckMastery`'s 1 (stage
  *  3 or more), resident or not, so `done == total` exactly when the page is free. Null when the half has no deck, or the ruleset
  *  masks it (as `_answered` does). */

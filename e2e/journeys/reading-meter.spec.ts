@@ -300,6 +300,22 @@ test("a position with ONE half mastered gives its credit back, and its other hal
   await controlWalls(page, j, "30 used after the credit came back")
 })
 
+test("a never-opened position with ONE half mastered adds nothing to the count: past the limit, its other half and its hub show whole (P9)", async ({ page }) => {
+  const j = journey(page)
+  await j.boot("/")
+  await learnDeck(page, "Mount|Bottom")
+  expect(await halvesAnswered(page, "/Positions/Mount"), "premise: only the Bottom half is mastered").toEqual({ top: false, bottom: true })
+  await seed(page, fakes(30))
+  // the ONE count rule decides both: Mount adds nothing to the count, so no page of it walls, and none is added
+  for (const path of ["/Positions/Mount/Top", "/Positions/Mount", "/Positions/Mount/Bottom"]) {
+    const r = await arrive(page, j, path)
+    expect(r, `${path}: its site adds nothing to the count, so past the limit it is whole, never walled`).toMatchObject({ wall: false, walls: 0 })
+    expect(await stored(page), `${path}: nothing counted`).toBe(fakes(30))
+    expect(await stat(page), `${path}: the meter decided it free`).toMatchObject({ decided: 1, free: 1, counted: 0 })
+  }
+  await controlWalls(page, j, "the same spent month")
+})
+
 test("a mastered page that loses one card's stage (one wrong answer) re-opens whole, and counts again (N1)", async ({ page }) => {
   const j = journey(page)
   const PATH = "/Transitions/100-percent-Sweep"
@@ -434,13 +450,14 @@ async function rollToNewPosition(page: Page, j: ReturnType<typeof journey>) {
 }
 const siteOf = (path: string) => path.replace(/\/(Top|Bottom|Attacker|Defender)$/, "")
 
-test("only a chosen place counts: a roll's start counts, the landings its moves reach are free and whole, a map tap is walled", async ({ page }) => {
+test("only a chosen place counts: the app's own start and the landings moves reach are free and whole, a map tap is walled", async ({ page }) => {
   const j = journey(page)
   await j.boot("/?meter=on")
   await landMountTop(page, j)
-  // THE PLACE A ROLL STARTS FROM IS CHOSEN (N2): the boot's first roll, rigged to Mount Top, is counted, not freed
-  expect(await month(page), "a roll's start is counted like any chosen page, and the free list stays empty").toEqual({ m: MONTH, p: ["/Positions/Mount"], f: [] })
-  expect((await stat(page)).counted, "the meter counted the start").toBe(1)
+  // A START THE APP CHOSE IS FREE (P11): the front door's first roll (startRoll; rigged to Mount Top here, as `land` does) is
+  // not a chosen page: its site joins the free list, nothing is counted
+  expect(await month(page), "the app's own start is free: in the free list, not counted").toEqual({ m: MONTH, p: [], f: ["/Positions/Mount"] })
+  expect(await stat(page), "the meter decided it free").toMatchObject({ counted: 0, free: 1 })
   await seed(page, fakes(30))
   // the allowance spent: a landing a move reaches is still free and whole
   const landed = await rollToNewPosition(page, j)

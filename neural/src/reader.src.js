@@ -6,7 +6,7 @@
 // v1.253.0 (owner, U114 a, 2026-11-09: "retire those 2 components"): the article's ✕ and the shelf were the only writers of readerBook,
 // landMap and landFeedback, so those three are never read again either: a saved "off" can strand nobody. The article-away map view,
 // hiding the map and hiding the game's feedback went with them (his call).
-import { NG_METER, NG_METER_PAGE, ngMeterYM, ngMeterMonth, ngMeterSite, ngMeterRead, ngMeterAdd, ngMeterHalf, ngMeterMastered, ngMeterCards, ngMeterCardsLine } from "./meter.src.js";
+import { NG_METER, NG_METER_PAGE, ngMeterYM, ngMeterMonth, ngMeterSite, ngMeterRead, ngMeterAdd, ngMeterHalf, ngMeterCounts, ngMeterCards, ngMeterCardsLine } from "./meter.src.js";
 // METER1: the session replay and autocapture skip any element carrying the app's no-capture class (`NG_NO_CAPTURE` in app.src.jsx,
 // the same string; the eager constant cannot reach this bundle), so the meter's count line and its wall's panel are never recorded.
 const NO_CAPTURE = "ph-no-capture";
@@ -449,7 +449,8 @@ class Reader {
   // METER1 (neural/src/meter.src.js says what counts and why). The verdict for one page: null = shown whole (off; not a metered kind;
   // the page already on screen whole; a mastered page; a site in this month's opened or free list; a landing a played move reached,
   // which joins the free list; a fault), else `{used}` (just counted: the month's count now) or `{wall, half, path}`. `pick`: the
-  // mark this open spent, the place a roll STARTED from (app.src.jsx `enterLand`), which is a chosen page like a reading open.
+  // mark this open spent, the place a roll the PLAYER started started from (app.src.jsx `enterLand`), a chosen page like a reading
+  // open; the app's own starts (`startRoll`) leave no mark and are free like a move's landing (P11).
   // `whole`: the page the reader last showed whole, so opening it again on purpose (its search hit, its Browse row) while it is
   // on screen never turns it into a wall under the player. THE OPENED LIST IS NEVER TRIMMED (the re-check of PR #479, N1: a credit
   // given back by deleting the site walled the very page it named on re-open, and walled it again after one wrong answer): a
@@ -463,13 +464,14 @@ class Reader {
       st.decided++;
       const node = a.nodes[hit.idx], half = ngMeterHalf(a, hit), picked = a.nodes[pick], site = ngMeterSite(path);
       const chosen = intent || NG_METER.countRollLandings || !!(node && picked && a.siteIdOf(picked.id) === a.siteIdOf(node.id));
-      if (path === this.whole || half && a._answered(half)) { st.free++; return null; }
+      // ONE COUNT RULE (`ngMeterCounts`, P9): a page whose site adds nothing to the count (mastered, either half) is never walled
+      if (path === this.whole || !ngMeterCounts(a, site)) { st.free++; return null; }
       const store = window.localStorage, month = ngMeterMonth(a._epochDay()), s = ngMeterRead(store, month);
       if (s.bad) this.meterFault("damaged");
       if (s.p.includes(site) || s.f.includes(site)) { st.free++; return null; }
       // a landing a played move reached: free, and free for the rest of the month (ruling 3)
       if (!chosen) { ngMeterAdd(store, month, site, "f"); st.free++; return null; }
-      const used = s.p.filter(x => !ngMeterMastered(a, x)).length;
+      const used = s.p.filter(x => ngMeterCounts(a, x)).length;
       if (used >= NG_METER.limit) { st.walled++; return { wall: 1, half, path }; }
       ngMeterAdd(store, month, site, "p"); st.counted++;
       return { used: used + 1 };
@@ -512,13 +514,14 @@ class Reader {
   // Short of that, its count of cards at that stage follows the grades.
   unwall() {
     const m = this.metered;
-    if (!m?.wall || !m.half || this.unwalling) return;
+    if (!m?.wall || this.unwalling) return;
     this.unwalling = setTimeout(() => {
       this.unwalling = 0;
       // only the walled page itself, rendered and still the reader's (never over a newer page still loading)
       if (this.metered !== m || this.path !== m.path || this.root.dataset.readerReady !== "true" || this.app.__ngDestroyed) return;
       try {
-        if (this.app._answered(m.half)) { this.metered = null; this.whole = m.path; this.render(...this.last); this.sync(); this.layoutNow(); return; }
+        // the same rule as the decision (`ngMeterCounts`): the page opens once its site adds nothing to the count
+        if (!ngMeterCounts(this.app, ngMeterSite(m.path))) { this.metered = null; this.whole = m.path; this.render(...this.last); this.sync(); this.layoutNow(); return; }
         const cards = ngMeterCards(this.app, m.half), line = this.root.querySelector("[data-meter-cards]");
         if (cards && line) { line.dataset.meterCards = cards.join("/"); line.textContent = ngMeterCardsLine(cards); }
       } catch (e) { this.meterFault("unwall", e); }

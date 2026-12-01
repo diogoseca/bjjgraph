@@ -16,7 +16,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync, readdirSync } from "node:fs";
-import { NG_METER, NG_METER_KEY, NG_METER_PAGE, ngMeterMonth, ngMeterYM, ngMeterSite, ngMeterRead, ngMeterWrite, ngMeterAdd, ngMeterCards, ngMeterHalf, ngMeterMastered } from "../neural/src/meter.src.js";
+import { NG_METER, NG_METER_KEY, NG_METER_PAGE, ngMeterMonth, ngMeterYM, ngMeterSite, ngMeterRead, ngMeterWrite, ngMeterAdd, ngMeterCards, ngMeterHalf, ngMeterMastered, ngMeterCounts } from "../neural/src/meter.src.js";
 import { knowledgeSource } from "./_knowledge_profile_harness.mjs";
 
 const day = (y, m, d) => Date.UTC(y, m - 1, d) / 864e5;
@@ -106,6 +106,9 @@ test("5. the wall counts the cards deckMastery counts at 1, resident or not, and
   assert.equal(ngMeterMastered(at([1]), "/Positions/Mount"), true, "its Bottom half mastered");
   assert.equal(ngMeterMastered(at([2]), "/Transitions/Sweep"), true, "a technique's Attacker");
   assert.equal(ngMeterMastered(at([0, 1, 2, 3]), "/Positions/Nowhere"), false, "a site the graph cannot resolve keeps its credit");
+  // THE ONE COUNT RULE (P9): the wall decision and the count both ask it, so a site that adds nothing is never walled
+  for (const [answered, site, counts] of [[[], "/Positions/Mount", true], [[1], "/Positions/Mount", false], [[0], "/Positions/Mount", false], [[2], "/Transitions/Sweep", false], [[], "/Positions/Nowhere", true]])
+    assert.equal(ngMeterCounts(at(answered), site), counts, site + " with " + JSON.stringify(answered) + " answered");
 });
 
 // ── 6. the real class and owner host against a fake cloud (tests/flow_device_per_browser.test.mjs's harness) ─────────────
@@ -186,22 +189,26 @@ test("7. the key is named in one module only", () => {
   assert.deepEqual(files.filter((f) => /NG_METER_KEY/.test(text(f))), ["meter.src.js"], "and only the meter module reads or writes it, by its own functions");
 });
 
-// 8. EVERY ROLL START IS A CHOSEN PAGE (the re-check of PR #479, N2, ruled): the meter's start mark is set in `enterLand` when
-// `first`, so this pins that every start reaches it. The survey, read whole on 1 Dec 2026: `enterLand(true...)` is called in
-// exactly two functions, `rollFromPosition` (8 callers: Back/Forward, Last rolls' play, the history's Roll from, a capstone seat,
-// playFrom (Explore's Play from), stageRollAt (a map tap, a row, a share link's row), the URL seed, a reading arrival) and
-// `startRoll` (4 callers: Restart, the restart after a roll ends, the restart when no move is left, the boot's first roll). A new
-// start, or a new caller of either, changes a count below: read it, and say in its comment why it is (or is not) a chosen page.
-test("8. every roll start reaches the meter's start mark: two callers of enterLand(first), and their callers counted", () => {
+// 8. A ROLL START THE PLAYER CHOSE IS A CHOSEN PAGE; ONE THE APP CHOSE IS FREE (the re-check of PR #479, N2, and the last
+// look's P11, ruled). The meter's start mark is set in `enterLand` when `first` and not `arriving`, so this pins which starts
+// reach it. The survey, read whole on 1 Dec 2026: `enterLand(true...)` is called in exactly two functions.
+//   PLAYER'S, counted: `rollFromPosition` calls `enterLand(true)`; its 8 callers: Back/Forward, Last rolls' per-state play,
+//     the history's Roll from, a capstone seat, playFrom (Explore's Play from), stageRollAt (a map tap, a list or reference row,
+//     a share link's row), the URL seed, a reading arrival (the reader).
+//   APP'S, free: `startRoll` calls `enterLand(true, true)`; its 4 callers: Restart (a study's new roll), the restart after a
+//     roll ends, the restart when no move is left, the front door's first roll; its place is the app's ("Where the roll starts").
+// A new start, or a new caller of either, changes a count below: read it, and say in its comment which kind it is.
+test("8. which roll starts are chosen: rollFromPosition's (the player's) mark, startRoll's (the app's) do not; their callers counted", () => {
   const app = rd("neural/src/app.src.jsx");
-  const body = (name) => { const i = app.indexOf("\n  " + name + "("); const j = app.indexOf("\n  }\n", i); return app.slice(i, j); };
-  const firsts = [...app.matchAll(/enterLand\(true\b/g)].map((m) => m.index);
-  assert.equal(firsts.length, 2, "enterLand(true...) is called twice");
-  for (const [name, at] of [["rollFromPosition", firsts[0]], ["startRoll", firsts[1]]]) {
-    const i = app.indexOf("\n  " + name + "(");
-    assert.ok(at > i && at < app.indexOf("\n  }\n", i), "the start landing is " + name + "'s");
+  const span = (name) => { const i = app.indexOf("\n  " + name + "("); return [i, app.indexOf("\n  }\n", i)]; };
+  const firsts = [...app.matchAll(/this\.(enterLand\(true\b[^)]*\))/g)].map((m) => [m.index, m[1]]);
+  assert.deepEqual(firsts.map((f) => f[1]), ["enterLand(true)", "enterLand(true, true)"], "two start landings: the player's, then the app's arriving one");
+  for (const [[at], name] of [[firsts[0], "rollFromPosition"], [firsts[1], "startRoll"]]) {
+    const [i, j] = span(name);
+    assert.ok(at > i && at < j, "the start landing is " + name + "'s");
   }
-  assert.match(body("enterLand"), /this\._meterPick = first \? \(this\._stagedTech \? this\._stagedTech\.idx : this\.currentPos\) : null;/, "enterLand marks every start, and only a start");
+  const [i, j] = span("enterLand");
+  assert.match(app.slice(i, j), /this\._meterPick = first && !arriving \? \(this\._stagedTech \? this\._stagedTech\.idx : this\.currentPos\) : null;/, "enterLand marks a player's start, and nothing else");
   const callers = (name) => (app.match(new RegExp("[.]" + name + "\\(", "g")) || []).length;
   assert.equal(callers("rollFromPosition"), 7, "rollFromPosition's callers in the app (the reader's arrival is the eighth)");
   assert.equal(callers("startRoll"), 4, "startRoll's callers");
