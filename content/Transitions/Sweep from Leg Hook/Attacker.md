@@ -96,7 +96,7 @@ description: "Learn to execute the Sweep from Leg Hook in BJJ. Step-by-step mech
     },
     {
       "@type": "Question",
-      "name": "What is the most critical hip movement during the sweep execution?",
+      "name": "Sweep from Leg Hook: what do your hips do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The hip bridge combined with rotational elevation through the hooked leg is the primary power source. Your hips must drive upward and laterally simultaneously, creating a diagonal force vector that lifts the opponent off their base while rolling them over the fulcrum of the hook. Without this coordinated hip action, the upper body alone cannot generate sufficient force to complete the sweep against a competent opponent."

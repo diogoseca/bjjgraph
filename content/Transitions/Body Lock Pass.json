@@ -473,7 +473,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the earliest and most effective point to defend the body lock pass?",
+        "question": "Body Lock Pass: when is the earliest and best time to defend it?",
         "answer": "The earliest and most effective defense occurs before the body lock is established, by maintaining a proactive knee shield or forearm frame that prevents chest-to-chest contact. Once the body lock is clasped with tight connection, your defensive options decrease dramatically. Prevention through framing is far more energy-efficient and higher percentage than escaping a fully established body lock pass.",
         "answer_line": "Frame before the lock forms",
         "distractors": {
@@ -484,7 +484,8 @@
           "trap": [
             "Turn belly-down to escape"
           ]
-        }
+        },
+        "id": "b5b7afc3"
       },
       {
         "question": "Why is being flattened so damaging when defending the body lock pass?",
@@ -501,7 +502,7 @@
         }
       },
       {
-        "question": "They have the body lock and are flattening you: what defensive action takes priority?",
+        "question": "Body Lock Pass, they are flattening you: what is your top priority?",
         "answer": "The highest priority is fighting to maintain or recover your side angle through aggressive underhook battles and hip movement. Turn into the passer and fight for the underhook on the trapped leg side. Even maintaining a partial angle dramatically increases your defensive options compared to being completely flat. If you cannot get the underhook, at minimum keep your near-side elbow connected to your knee to maintain some frame structure.",
         "answer_line": "Fight underhook, recover angle",
         "distractors": {
@@ -512,10 +513,11 @@
           "trap": [
             "Go flat and turtle up"
           ]
-        }
+        },
+        "id": "3c5469cb"
       },
       {
-        "question": "When do you apply the lockdown against the body lock pass, and what must follow immediately?",
+        "question": "Body Lock Pass, you're flat: how should you use the lockdown?",
         "answer": "Apply the lockdown when you have been flattened and the passer begins hip-walking to clear their trapped leg. However, the lockdown is only a temporary stalling measure. Immediately after applying it, you must work to get back to your side by using the lockdown's control to create an angle, then fight for frames and underhook position. Staying flat with only a lockdown is a losing strategy against a patient passer.",
         "answer_line": "Apply, then fight back to side",
         "distractors": {
@@ -526,10 +528,11 @@
           "trap": [
             "Hold flat and stall on lockdown"
           ]
-        }
+        },
+        "id": "3a1eca5b"
       },
       {
-        "question": "What defensive framing structure prevents the body lock from being established effectively?",
+        "question": "Body Lock Pass: what setup best stops them from getting the lock?",
         "answer": "A knee shield with your shin positioned diagonally across the passer's torso prevents chest-to-chest contact entirely. Supplement this with a forearm frame against their far shoulder to control distance. This two-layer frame structure means the passer must address both the knee shield and your arm frame before they can close the distance needed for the body lock. Keep your elbows tight to your body to avoid arm isolation attacks.",
         "answer_line": "Diagonal knee shield plus frame",
         "distractors": {
@@ -540,7 +543,8 @@
           "trap": [
             "Flare elbows out wide"
           ]
-        }
+        },
+        "id": "84b455f8"
       }
     ],
     "training_progressions": [
@@ -571,8 +575,7 @@
         "title": "Body Lock Pass Counter",
         "channel": "Roaming Rolls",
         "duration": 232,
-        "vertical": false,
-        "front": true
+        "vertical": false
       }
     ]
   },

@@ -276,7 +276,7 @@
         }
       },
       {
-        "question": "When is the optimal timing window to attempt this reversal?",
+        "question": "Reverse the entanglement to Outside Ashi: when should you try it?",
         "answer": "The optimal window occurs when opponent commits weight forward during submission attempt, during grip transitions between attacks, or when they shift weight to advance position. Never attempt when opponent has neutral balanced base. Look for micro-movements indicating weight commitment before initiating reversal.",
         "answer_line": "When opponent commits weight forward",
         "distractors": {
@@ -287,7 +287,8 @@
           "trap": [
             "Anytime, speed beats timing"
           ]
-        }
+        },
+        "id": "4cb8eff8"
       },
       {
         "question": "What is the critical mechanical detail that makes or breaks this technique?",

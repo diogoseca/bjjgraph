@@ -288,7 +288,7 @@
         }
       },
       {
-        "question": "What is the most critical hip movement during the sweep execution?",
+        "question": "Sweep from Leg Hook: what do your hips do?",
         "answer": "The hip bridge combined with rotational elevation through the hooked leg is the primary power source. Your hips must drive upward and laterally simultaneously, creating a diagonal force vector that lifts the opponent off their base while rolling them over the fulcrum of the hook. Without this coordinated hip action, the upper body alone cannot generate sufficient force to complete the sweep against a competent opponent.",
         "answer_line": "Bridge and rotate through hook",
         "distractors": {
@@ -299,7 +299,8 @@
           "trap": [
             "Push straight up with the arms"
           ]
-        }
+        },
+        "id": "7ffb09f8"
       },
       {
         "question": "Your opponent posts their far hand on the mat as you initiate the sweep - how do you adjust?",
@@ -381,7 +382,6 @@
         "duration": 494,
         "vertical": false,
         "start": 89,
-        "front": true,
         "verified": "2026-11-04"
       }
     ]

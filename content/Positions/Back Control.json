@@ -809,7 +809,7 @@
   },
   "flashcards_family": [
     {
-      "question": "Why is back control the most dominant position regardless of the leg variation used?",
+      "question": "Back Control: what mainly makes it so dominant with any leg setup?",
       "answer": "Back control is dominant because it combines maximum attacking potential with minimal defensive risk: the person on the back can see and reach every target while the defender cannot see or directly reach the attacker. Every variant maintains three simultaneous control layers - lower-body connection through hooks or a body triangle, upper-body control through the harness or seatbelt, and chest-to-back connection that removes the defender's ability to create distance or turn in. Because the attacker faces the defender's exposed spine and neck, the primary submission threats stay hidden while the defender must fight blind. This asymmetry of vision and reach is what makes the position the highest-percentage finishing platform in the sport across every leg configuration.",
       "answer_line": "Attacker sees, defender can't",
       "distractors": {
@@ -820,10 +820,11 @@
         "trap": [
           "Crossing feet for max squeeze"
         ]
-      }
+      },
+      "id": "01e688f3"
     },
     {
-      "question": "What three control layers must be present for any back control variant to be secured?",
+      "question": "Back Control: what three control layers make any variation secure?",
       "answer": "Every variant relies on the same three reinforcing layers of control. The lower-body layer - hooks inside the thighs or a locked body triangle - controls the hips and prevents rotation. The upper-body layer - the harness or seatbelt grip with one arm over the shoulder and one under the armpit - restricts arm movement and creates submission angles. The connecting layer is constant chest-to-back pressure that eliminates space and prevents the defender from turning to face the attacker. A variant that has only one or two of these layers is transitional, not secured, because the missing layer becomes the defender's escape route.",
       "answer_line": "Hooks + harness + chest pressure",
       "distractors": {
@@ -834,10 +835,11 @@
         "trap": [
           "Cross feet in front for lock"
         ]
-      }
+      },
+      "id": "9b328787"
     },
     {
-      "question": "How does chest-to-back connection function as the foundation of every back control variant?",
+      "question": "Back Control: what does chest-to-back contact do in every variation?",
       "answer": "Chest-to-back connection is the constant that every back control variant depends on, because space is the currency of every escape. When the attacker's chest stays glued to the defender's back with forward pressure, the defender cannot create the distance needed to turn in, insert frames, or slip a shoulder to the mat. Losing this connection - by sitting up high or leaning back - immediately gives the defender room to rotate toward the attacker and clear the hooks. Whether the legs are in standard hooks, a body triangle, or the position is standing, maintaining low, forward chest pressure is what keeps the other two control layers viable and prevents the defender from initiating any escape sequence.",
       "answer_line": "Chest pressure kills all space",
       "distractors": {
@@ -848,10 +850,11 @@
         "trap": [
           "Sit up high for leverage"
         ]
-      }
+      },
+      "id": "c4597159"
     },
     {
-      "question": "What is the escape order from any back control variant, and why must that order be kept?",
+      "question": "Back Control, defending: in what order do you escape?",
       "answer": "From every back control variant the defender must address control points in a strict sequence: defend the neck first, then strip the upper-body grip, then remove the lower-body control, and finally rotate to face the attacker. The order is non-negotiable because the neck carries the immediate submission threat - fighting hooks or hips while the choking arm is live simply results in getting strangled. Only after two-on-one hand fighting and chin protection have neutralized the choke can the defender safely invest energy in clearing the seatbelt and the hooks or triangle. Skipping steps, such as attacking the legs before securing neck defense, is the single most common cause of tapping from the bottom regardless of which variation the attacker is using.",
       "answer_line": "Neck, then grip, then hooks, turn",
       "distractors": {
@@ -862,7 +865,8 @@
         "trap": [
           "Buck and bridge, ignore the choke"
         ]
-      }
+      },
+      "id": "85cc550b"
     },
     {
       "question": "Why does position before submission matter even more from back control than elsewhere?",
@@ -937,7 +941,7 @@
       }
     },
     {
-      "question": "Why is the seatbelt (harness) grip diagonal across the torso rather than symmetric?",
+      "question": "Seatbelt: what does the diagonal grip across their torso create?",
       "answer": "The harness runs one arm over the same-side shoulder and the other under the opposite armpit, crossing the torso diagonally. This asymmetry is deliberate: it creates a strong \"over\" shoulder and a weak \"under\" arm side, which orients the entire exchange. The over-shoulder arm is the natural choking arm and the reference point both players fight around, while the under-arm side becomes the direction the bottom player tries to escape toward and the top player must defend. The diagonal also locks the shoulders so the bottom player cannot square their spine to the mat, keeping their upper body pinned to the attacker's chest.",
       "answer_line": "Creates strong-arm choking side",
       "distractors": {
@@ -948,10 +952,11 @@
         "trap": [
           "Hug the waist with both arms"
         ]
-      }
+      },
+      "id": "4074ee6c"
     },
     {
-      "question": "How does hook placement inside the thighs determine who controls the hips?",
+      "question": "Back Control: how should your hooks sit to control their hips?",
       "answer": "Hooks are the feet threaded inside the thighs near the groin, with toes pointed outward to catch on the inner leg. Placed deep, the hooks let the top player spread or lift the legs to steer the hips and prevent the bottom player from turning. Placed too high near the beltline, the hooks lose their wedge and the bottom player can pinch their knees to strip them. The battle over hook depth is therefore the battle over hip control: whoever wins it dictates whether the bottom player can rotate toward the escape or stays hip-locked facing away.",
       "answer_line": "Deep hooks steer the hips",
       "distractors": {
@@ -962,10 +967,11 @@
         "trap": [
           "Hook outside the thighs"
         ]
-      }
+      },
+      "id": "60072c5b"
     },
     {
-      "question": "What mechanical trade-off distinguishes the body triangle from standard hooks?",
+      "question": "Body Triangle: what is the trade-off compared with standard hooks?",
       "answer": "The body triangle locks one leg over the other behind the opponent's knee, replacing two independent hooks with a single closed frame around the waist. This trades away the steering and lifting ability of free hooks for far greater hip immobilization and constant abdominal compression that drains the bottom player. The cost is a slight vulnerability: because the legs are crossed and committed, a bottom player who turns hard into the triangle can attack the ankle or apply pressure to the locked knee. Hooks stay mobile and re-adjustable; the body triangle is heavier and tighter but more committed.",
       "answer_line": "Locks hips, less mobile control",
       "distractors": {
@@ -976,7 +982,8 @@
         "trap": [
           "Ignore your exposed crossed ankle"
         ]
-      }
+      },
+      "id": "c6420ba8"
     },
     {
       "question": "Why does the fight over the bottom player's shoulders on the mat matter to both players?",

@@ -523,8 +523,7 @@
         "title": "Counter to the Sit Out right into the Crucifix position!",
         "channel": "The Art of Fighting",
         "duration": 60,
-        "vertical": false,
-        "front": true
+        "vertical": true
       }
     ]
   }

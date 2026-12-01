@@ -120,7 +120,7 @@ test("a proven deck asks nothing — the landing keeps only its remaining contro
   await page.evaluate(() => {
     const a = (window as any).__neural
     const key = a.deckKeyFor(a.nodes[a.currentPos]).key
-    for (const c of a.flashcards.decks[key].cards) a._bumpStage(key, c.q, 4)
+    for (const c of a.flashcards.decks[key].cards) a._bumpStage(key, c, 4)
     a.renderLandCard(a.nodes[a.currentPos], "land", null)
   })
 
@@ -151,7 +151,7 @@ test("nothing stored is Auto: a new card asks multiple choice in the roll and in
   const paneMc = await page.evaluate(() => {
     const a = (window as any).__neural
     const key = a.deckKeyFor(a.nodes[a.currentPos]).key
-    const card = a.flashcards.decks[key].cards.find((c: any) => a.cardStage(key, c.q) < 2)
+    const card = a.flashcards.decks[key].cards.find((c: any) => a.cardStage(key, c) < 2)
     return a.mcActive(key, card)
   })
   expect(paneMc, "the sidebar asks the same new card as multiple choice too").toBe(true)

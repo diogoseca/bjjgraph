@@ -280,7 +280,7 @@
         }
       },
       {
-        "question": "What are the entry requirements that must exist before you can attempt this reguard?",
+        "question": "Reguard from Pocket Half Guard: what must be in place first?",
         "answer": "Four conditions must be present: the half guard leg entanglement must still be intact with the opponent's leg trapped, sufficient hip mobility must remain for a shrimp, the pocket half guard must be recognizably compromised through underhook stripping or crossface establishment, and enough upper body mobility must exist to transition from underhook to frame without the opponent intercepting the movement. If hip mobility is already gone, transition to deep half guard instead.",
         "answer_line": "Leg trap intact, hips still free",
         "distractors": {
@@ -291,7 +291,8 @@
           "trap": [
             "Attempt even if hips are flattened"
           ]
-        }
+        },
+        "id": "080610c5"
       },
       {
         "question": "From pocket half guard, they knee slice the instant your hip escape makes space—what now?",

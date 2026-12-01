@@ -49,7 +49,7 @@ import { fileURLToPath } from "node:url";
 import { dirname, resolve } from "node:path";
 import * as G from "../neural/src/gameplan.src.js";
 import * as GD from "../neural/src/gameplan-debt.src.js";
-import { ngKnowledgeQuestionHash, ngKnowledgeScheduleRow } from "../neural/src/knowledge-profile.src.js";
+import { ngKnowledgeQuestionHash, ngKnowledgeCardKey, ngKnowledgeScheduleRow } from "../neural/src/knowledge-profile.src.js";
 import { ratingApp, ratingLiveFiles } from "./_rating_fixture.mjs";
 import { orderFixture, guardFixture } from "./_practice_order_fixture.mjs";
 
@@ -122,7 +122,7 @@ function deepPile(day) {
     .sort((x, y) => U.deckUnit.get(y) - U.deckUnit.get(x) || (x < y ? -1 : 1)).slice(0, 50);
   const srs = {}, stage = {};
   for (const dk of decks) for (const c of CARDS[dk].cards.slice(0, 4)) {
-    const qh = ngKnowledgeQuestionHash(c.q), list = U.shared.get(qh) || [dk];
+    const qh = ngKnowledgeCardKey(c), list = U.shared.get(qh) || [dk];
     for (const k of list) { (srs[k] = srs[k] || {})[qh] = [day, 1, day - 1]; (stage[k] = stage[k] || {})[qh] = 0; }
   }
   return { srs, stage };
@@ -156,7 +156,7 @@ test("Keep practising deals the next round into the same session, its positions 
   const first = { keys: s.keys.slice(), visits: s.plan.visits.length };
   // every card of the first round answered (a grade replaces the record, as the app's does)
   for (const r of s.plan.due.concat(s.plan.fresh)) {
-    const cards = (CARDS[r.key] ? CARDS[r.key].cards : []).map((c) => ngKnowledgeQuestionHash(c.q));
+    const cards = (CARDS[r.key] ? CARDS[r.key].cards : []).map((c) => ngKnowledgeCardKey(c));
     const qs = r.questions.concat(cards.filter((q) => !r.questions.includes(q) && !(a.srs[r.key] || {})[q]).slice(0, r.pending || 0));
     a.srs = structuredClone(a.srs);
     for (const qh of qs) (a.srs[r.key] = a.srs[r.key] || {})[qh] = ngKnowledgeScheduleRow((a.srs[r.key] || {})[qh] || null, true, day);
@@ -194,7 +194,7 @@ test("Everything owed is the whole owed pile, oldest first, priced or not, and n
   const probe = page(blob, day).a, W = probe.scoreWeights("gi");
   const unpriced = Object.keys(probe.flashcards.decks).filter((k) => !(k in W) && CARDS[k] && probe.nodeForKey && (() => { const i = probe.constructor.prototype.nodeForKey.call(probe, k); return i >= 0 && probe.rsAllowsIdx(i); })()).sort()[0];
   assert.ok(unpriced, "premise: a deck allowed in gi with no gi weight");
-  const q = ngKnowledgeQuestionHash(CARDS[unpriced].cards[0].q);
+  const q = ngKnowledgeCardKey(CARDS[unpriced].cards[0]);
   blob.srs[unpriced] = { [q]: [day - 2, 3, day - 5] };
   const { a } = page(blob, day);
   const debt = GD.ngGameplanDebt({ srs: a.srs, day, decks: a._gameplanDecks() });
@@ -291,7 +291,7 @@ test("a session whose row turns out gone from its deck completes, and Keep pract
   a._practiceAppend(s, plan);
   // every card the session can show answered (a grade writes every deck that holds it, as the app's does)
   for (const r of s.plan.due.concat(s.plan.fresh)) {
-    const deckQs = (CARDS[r.key] ? CARDS[r.key].cards : []).map((c) => ngKnowledgeQuestionHash(c.q));
+    const deckQs = (CARDS[r.key] ? CARDS[r.key].cards : []).map((c) => ngKnowledgeCardKey(c));
     const qs = r.questions.concat(deckQs.filter((q) => !r.questions.includes(q) && !(a.srs[r.key] || {})[q]).slice(0, r.pending || 0)).filter((q) => q !== "dead0000");
     a.srs = structuredClone(a.srs);
     for (const qh of qs) for (const dk of new Set([r.key, ...Object.keys(a.srs).filter((k) => a.srs[k][qh])])) (a.srs[dk] = a.srs[dk] || {})[qh] = ngKnowledgeScheduleRow((a.srs[dk] || {})[qh] || null, true, day);
@@ -339,7 +339,7 @@ function guardSession(opts = {}) {
   // at the deck's inline index: `_sessionRow` and `_miniDeck`)
   const shown = () => {
     const k = s.keys[s.idx], row = s.plan.due.concat(s.plan.fresh).find((r) => r.key === k), st = a._deckState[k];
-    const only = (a._cardsOf(a.flashcards.decks[k]) || []).filter((c) => row && row.questions.includes(a.qhash(c.q)));
+    const only = (a._cardsOf(a.flashcards.decks[k]) || []).filter((c) => row && row.questions.includes(a.cardKey(c)));
     return k + " :: " + ((only[st ? st.idx : 0] || {}).q || "(no card loaded)");
   };
   return { fx, a, s, painted, tracked, release, rows, asked, shown };
@@ -419,10 +419,10 @@ function adversarialRecord() {
   const s0 = coldSession(probe, fx.day); probe._practiceAppend(s0, probe.planSummary());
   const first = s0.keys[s0.idx], game = probe._ratingGame("gi"), seats = probe._practiceSeats(game), decks = probe._gameplanDecks(true);
   const decksOf = new Map();
-  for (const [dk, d] of Object.entries(CARDS)) for (const c of (d && d.cards) || []) { const q = ngKnowledgeQuestionHash(c.q); decksOf.set(q, (decksOf.get(q) || new Set()).add(dk)); }
+  for (const [dk, d] of Object.entries(CARDS)) for (const c of (d && d.cards) || []) { const q = ngKnowledgeCardKey(c); decksOf.set(q, (decksOf.get(q) || new Set()).add(dk)); }
   const held = new Set(Object.values(fx.blob.srs).flatMap((r) => Object.keys(r)));
   for (const dk of Object.keys(seats).filter((k) => seats[k] === seats[first] && k !== first && CARDS[k] && typeof game.deckUnit.get(k) === "number" && decks[k] && decks[k].allowed !== false).sort()) {
-    const q = CARDS[dk].cards.map((c) => ngKnowledgeQuestionHash(c.q)).find((h) => !(game.shared && game.shared.get(h)) && !held.has(h) && decksOf.get(h).size === 1);
+    const q = CARDS[dk].cards.map((c) => ngKnowledgeCardKey(c)).find((h) => !(game.shared && game.shared.get(h)) && !held.has(h) && decksOf.get(h).size === 1);
     if (!q) continue;
     const blob = structuredClone(fx.blob);
     (blob.srs[dk] = blob.srs[dk] || {})[q] = [fx.day - 500, 7, fx.day - 507]; (blob.stage[dk] = blob.stage[dk] || {})[q] = 1;

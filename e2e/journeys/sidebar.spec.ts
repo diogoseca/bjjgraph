@@ -189,7 +189,7 @@ test("the badge shows today's cards and rolls before it is opened, a real grade 
     const key = Object.keys(a.flashcards.decks).find((k: string) => k.endsWith("|Top") && a._deckCardCount(a.flashcards.decks[k]) >= 2)
     await a.hydrateDecks([key])
     const c = a._cardsOf(a.flashcards.decks[key])[0]
-    a.srs[key] = { [a.qhash(c.q)]: [day - 2, 3, day - 5] }   // one review owed
+    a.srs[key] = { [a.cardKey(c)]: [day - 2, 3, day - 5] }   // one review owed
     // one roll archived today through the real seam (`_closeRoll` counts the day's rolls, SIDE-R2 M4)
     a.rollLog = [{ name: "Mount", idx: 0, role: "Top" }, { name: "Armbar", idx: 0 }]; a._played = true; a._lastOutcome = "win"
     a._closeRoll()
@@ -224,7 +224,7 @@ test("@curated Practice and Last rolls open their views, and the brand leads bac
     const a = (window as W).__neural, day = a._epochDay()
     const key = Object.keys(a.flashcards.decks).find((k: string) => k.endsWith("|Top") && a._deckCardCount(a.flashcards.decks[k]) >= 2)
     await a.hydrateDecks([key])
-    a.srs = { [key]: Object.fromEntries(a._cardsOf(a.flashcards.decks[key]).slice(0, 2).map((c: any) => [a.qhash(c.q), [day - 1, 3, day - 4]])) }
+    a.srs = { [key]: Object.fromEntries(a._cardsOf(a.flashcards.decks[key]).slice(0, 2).map((c: any) => [a.cardKey(c), [day - 1, 3, day - 4]])) }
     a.srs["Seed|Top"] = { s0: [day + 1, 1, day] }
   })
   await openDrawer(j, page)

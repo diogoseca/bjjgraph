@@ -120,7 +120,7 @@ description: "Master executing the Overhook Control Sweep from bottom position. 
     },
     {
       "@type": "Question",
-      "name": "What is the primary direction of force during the sweep execution?",
+      "name": "Overhook Control Sweep: in which direction do you sweep?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The force direction is diagonal: upward and toward the overhook side simultaneously. The overhook arm pulls horizontally across your body while the legs or hips drive vertically upward. The resultant vector is a diagonal arc that rolls the opponent over the fulcrum point created by your leg positioning. Purely horizontal pulling or purely vertical lifting are both insufficient; the combined diagonal vector is what makes the sweep mechanically sound."

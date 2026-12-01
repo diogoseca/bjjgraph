@@ -56,7 +56,7 @@ description: "How to defend against Consolidate Mount in BJJ. Recognition cues, 
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why is it critical to begin your escape attempt within the first 3-5 seconds of being mounted?",
+      "name": "Mount, just mounted: why escape within the first 3-5 seconds?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The first seconds after mount is achieved represent the highest escape probability because the attacker has not yet settled their weight, inserted grapevines, or eliminated your frames. Once the consolidation sequence progresses past the weight-settling and grapevine phase, escape probabilities drop dramatically because your bridging power, hip mobility, and framing ability are all compromised."
@@ -64,7 +64,7 @@ description: "How to defend against Consolidate Mount in BJJ. Recognition cues, 
     },
     {
       "@type": "Question",
-      "name": "Your opponent is starting to insert grapevine hooks from mount — what is your first priority?",
+      "name": "Mount, they start inserting grapevines: what is your first priority?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Your immediate priority is preventing the grapevines from being fully established. Straighten your legs and use heel pressure to push the attacker's feet outward before they can hook inside your thighs. If one grapevine is already in, focus on preventing the second while simultaneously framing on the hips and attempting a hip escape to the side of the free leg."
@@ -72,7 +72,7 @@ description: "How to defend against Consolidate Mount in BJJ. Recognition cues, 
     },
     {
       "@type": "Question",
-      "name": "How do you recognize the mounted opponent moving from low mount toward high mount?",
+      "name": "Low Mount, defending: what tells you they're moving to high mount?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The key recognition cues are: the attacker releases grapevines and begins shifting weight forward, you feel knee pressure advancing along your ribs toward your armpits, and the attacker's frames shift from controlling your arms at hip level to controlling your arms at shoulder level. This transition creates a brief window where the attacker's base is compromised as they move one knee at a time."
@@ -80,7 +80,7 @@ description: "How to defend against Consolidate Mount in BJJ. Recognition cues, 
     },
     {
       "@type": "Question",
-      "name": "What makes the upa escape a viable option during mount consolidation, and when should you avoid it?",
+      "name": "Mount consolidation: what makes the upa escape viable?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The upa is viable when you can trap the attacker's arm and same-side foot simultaneously, typically during a weight shift as they reach for grips or begin walking knees up. Avoid the upa when the attacker has wide base with grapevines fully inserted, as the trapped legs prevent the rolling motion. Also avoid it when neither arm nor foot can be properly trapped, as an incomplete upa wastes energy and exposes your back."
@@ -88,7 +88,7 @@ description: "How to defend against Consolidate Mount in BJJ. Recognition cues, 
     },
     {
       "@type": "Question",
-      "name": "Your frames are gone and they're walking knees to high mount — what is your last option?",
+      "name": "High Mount coming, your frames are gone: what is your last option?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "At this late stage, your best option is to time an explosive hip escape to the moment the attacker lifts one knee to advance. As they shift weight to walk that knee up, their base becomes asymmetric for a split second. Use that instant to shrimp hard toward the side of the advancing knee, creating enough space to insert your elbow and then knee between bodies for half guard recovery."

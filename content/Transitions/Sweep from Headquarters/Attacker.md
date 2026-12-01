@@ -90,7 +90,7 @@ description: "Master executing the Sweep from Headquarters as the bottom player.
     },
     {
       "@type": "Question",
-      "name": "What is the most critical mechanical detail that determines sweep success or failure?",
+      "name": "Sweep from Headquarters: what detail matters most?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The direction of sweep force is the most critical mechanical detail. The force must travel diagonally across the opponent's centerline rather than directly sideways or forward. This diagonal vector targets the gap in the opponent's base between their posting leg and the trapped leg side, where they have minimal structural resistance. A purely lateral sweep is easily absorbed by the wide headquarters base because the triangulated posting structure resists lateral forces effectively."

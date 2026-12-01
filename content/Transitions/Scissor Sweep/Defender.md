@@ -56,7 +56,7 @@ description: "How to defend against Scissor Sweep in BJJ. Recognition cues, defe
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is your first priority when you feel a scissor sweep starting inside closed guard?",
+      "name": "Scissor Sweep, you feel it starting: what is your first priority?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Your first priority is maintaining or recovering upright posture with your head over your hips. The Scissor Sweep requires your weight to be committed forward, so strong posture is the single most important defensive element. Simultaneously, you should strip the collar grip that is being used to break your posture. Without broken posture, the mechanical advantage of the scissor motion is dramatically reduced and you can defend with base alone."
@@ -64,7 +64,7 @@ description: "How to defend against Scissor Sweep in BJJ. Recognition cues, defe
     },
     {
       "@type": "Question",
-      "name": "Why is the sleeve grip more critical to strip than the collar grip when defending the Scissor Sweep?",
+      "name": "Scissor Sweep: why strip the sleeve grip before the collar grip?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The sleeve grip prevents you from posting your hand on the mat when the sweep is executed, which is your primary emergency defense. Even with good posture, if you cannot post, a well-timed scissor motion will sweep you because you have no way to create a tripod base to absorb the lateral force. The collar grip breaks posture (which is important), but you can survive a sweep with broken posture if you can post. You cannot survive it with perfect posture if your posting arm is controlled."
@@ -72,7 +72,7 @@ description: "How to defend against Scissor Sweep in BJJ. Recognition cues, defe
     },
     {
       "@type": "Question",
-      "name": "They open guard and put a shin across your abdomen: what base adjustment stops the sweep?",
+      "name": "Scissor Sweep, shin across your belly: how do you adjust your base?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately widen your knees as far as possible to create maximum lateral resistance. Drop your hips low by sitting back slightly to lower your center of gravity. Angle your body slightly toward the sweep direction so your weight counterbalances the incoming force. If possible, step your knee on the sweep side outward and back to create a wider triangular base that the scissoring motion cannot collapse. This base adjustment must happen instantly upon recognizing the shin placement."
@@ -80,7 +80,7 @@ description: "How to defend against Scissor Sweep in BJJ. Recognition cues, defe
     },
     {
       "@type": "Question",
-      "name": "When is it too late to prevent the Scissor Sweep and what should you do at that point?",
+      "name": "Scissor Sweep, too late to stop it: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The point of no return occurs when the opponent has both their angle established and their scissoring motion has begun with coordinated grip pull. At this stage, prevention has failed and you must manage the landing. Tuck your chin to protect your neck, keep your elbows tight to prevent arm isolation during the transition, and begin framing immediately as you land to prevent the opponent from consolidating mount. If you can control one of their legs as you go over, you may recover to half guard instead of conceding full mount."
@@ -88,7 +88,7 @@ description: "How to defend against Scissor Sweep in BJJ. Recognition cues, defe
     },
     {
       "@type": "Question",
-      "name": "How does defending the scissor sweep differ from defending the hip bump sweep?",
+      "name": "Scissor Sweep: how does defending it differ from the Hip Bump Sweep?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Against the Scissor Sweep, your defense is primarily lateral - you resist sideways displacement through wide base and posting. Against the Hip Bump Sweep, your defense is primarily rearward - the opponent sits up into you and you must resist being pushed backward by driving your weight forward or posting behind you. The critical tactical awareness is that these two sweeps create a dilemma: defending the Scissor by pulling your weight back makes you vulnerable to the Hip Bump, while leaning forward to prevent the Hip Bump makes you vulnerable to the Scissor. Maintaining centered posture with a wide base addresses both threats simultaneously."

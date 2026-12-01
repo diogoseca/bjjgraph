@@ -68,7 +68,7 @@ description: "How to defend and counter the Knee Slice Pass in BJJ. Recognition 
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "From half guard bottom, what is the earliest cue that a knee slice is coming?",
+      "name": "Knee Slice, you're in bottom half guard: what is the earliest cue?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is the passer establishing a collar grip or crossface with their lead hand while their trailing hand reaches for your far hip or pant leg. This dual grip setup is the prerequisite for the slice and should trigger immediate defensive framing. Additionally, watch for their head positioning to the far side and their knee beginning to angle diagonally across your thigh."
@@ -76,7 +76,7 @@ description: "How to defend and counter the Knee Slice Pass in BJJ. Recognition 
     },
     {
       "@type": "Question",
-      "name": "Why is the knee shield the most important initial defensive structure against the knee slice?",
+      "name": "Knee Slice: what makes the knee shield your key first defense?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The knee shield creates a structural barrier across the passer's chest and hip line that physically prevents the knee from completing its diagonal cut. Unlike arm frames which can be driven through with pressure, a properly positioned shin frame creates a bone-on-bone barrier that requires the passer to either smash through it or switch to an entirely different pass. This buys the defender time to establish offensive grips and threaten sweeps."
@@ -84,7 +84,7 @@ description: "How to defend and counter the Knee Slice Pass in BJJ. Recognition 
     },
     {
       "@type": "Question",
-      "name": "Their knee slice is halfway across your thigh: what are your best options now?",
+      "name": "Knee Slice halfway across your thigh: what are your best options?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "At the halfway point, your best options are a deep half guard entry by ducking under their hips as they drive forward, or an aggressive underhook on the trapped-leg side combined with a hip escape to create enough angle to re-insert your knee. A direct knee shield is likely too late at this stage. If neither option is available, prepare to turn to turtle as a last resort to avoid conceding side control, then immediately work to stand or reguard from turtle."
@@ -92,7 +92,7 @@ description: "How to defend and counter the Knee Slice Pass in BJJ. Recognition 
     },
     {
       "@type": "Question",
-      "name": "When is the optimal timing window to attempt a sweep against a knee slice pass?",
+      "name": "Knee Slice, you're defending: when is the best time to sweep?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The optimal sweep timing is during the passer's forward driving phase when they have committed their body weight forward and their base is compromised. As they load forward to complete the slice, their trailing leg is light and their center of gravity is ahead of their support base. This is when underhook sweeps and deep half sweeps have maximum effectiveness because you are redirecting their already-committed momentum rather than fighting against a stable base."
@@ -100,7 +100,7 @@ description: "How to defend and counter the Knee Slice Pass in BJJ. Recognition 
     },
     {
       "@type": "Question",
-      "name": "Why is reaching for the underhook risky once the passer has the crossface locked?",
+      "name": "Knee Slice, crossface locked: what's the risk in an underhook reach?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When the passer has an established crossface, reaching for the underhook exposes your arm to kimura attacks because the crossface pins your shoulder and limits your ability to withdraw the reaching arm. The passer can catch the reaching arm with their far hand while maintaining crossface with the near arm, isolating your shoulder in a vulnerable position. You must first address the crossface by framing against it or pummeling your head free before committing to the underhook battle."
@@ -108,7 +108,7 @@ description: "How to defend and counter the Knee Slice Pass in BJJ. Recognition 
     },
     {
       "@type": "Question",
-      "name": "After recovering your knee shield, how do you stop them re-establishing the knee slice?",
+      "name": "Knee Slice, you got your knee shield back: how do you stop a restart?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "After recovering knee shield, immediately establish offensive grips that keep the passer reactive: collar grip to threaten collar drags, sleeve grip to prevent them re-establishing their own grips, and use the knee shield to create distance for angle creation. Threatening sweeps from the knee shield position forces the passer to defend rather than re-setup. A purely defensive knee shield without offensive threat will eventually be passed as the passer methodically works to smash or circumvent it."

@@ -836,6 +836,7 @@ POSITION_PROMPT = '''You are an expert Brazilian Jiu-Jitsu black belt instructor
 - KEEP every existing flashcard's `question` EXACTLY as it is written, character for character: never reword, shorten, merge, split or delete an existing question. A changed question resets every player's progress on that card. You may correct an existing card's `answer`.
 - ADD new flashcards only to bring the deck to 8-12 in all.
 - Each NEW question: one clear question, 70 characters or fewer where the meaning holds, never over the schema's 100.
+- Each NEW question names the position or move it is about first, then a colon ("Kimura from Side Control: when do you tap?"), never "this position" or "this technique": the same words on two decks are one card to the app, so two answers under one question credit each other (SHARE1; scripts/check_shared_questions.py fails it).
 **Focus: RETENTION (maintaining this stable position)**
 
 **Mix of question types (50/50):**
@@ -945,6 +946,7 @@ Transitions model THREE types of technique attempts. Classify this transition co
 - KEEP every existing flashcard's `question` EXACTLY as it is written, character for character: never reword, shorten, merge, split or delete an existing question. A changed question resets every player's progress on that card. You may correct an existing card's `answer`.
 - ADD new flashcards only to bring the deck to 8-12 in all.
 - Each NEW question: one clear question, 70 characters or fewer where the meaning holds, never over the schema's 100.
+- Each NEW question names the position or move it is about first, then a colon ("Kimura from Side Control: when do you tap?"), never "this position" or "this technique": the same words on two decks are one card to the app, so two answers under one question credit each other (SHARE1; scripts/check_shared_questions.py fails it).
 **Focus: EXECUTION (performing the motion)**
 
 **Mix of question types (50/50):**
@@ -1027,6 +1029,7 @@ Probabilities MUST sum to 100%.
 - KEEP every existing flashcard's `question` EXACTLY as it is written, character for character: never reword, shorten, merge, split or delete an existing question. A changed question resets every player's progress on that card. You may correct an existing card's `answer`.
 - ADD new flashcards only to bring the deck to 8-12 in all.
 - Each NEW question: one clear question, 70 characters or fewer where the meaning holds, never over the schema's 100.
+- Each NEW question names the position or move it is about first, then a colon ("Kimura from Side Control: when do you tap?"), never "this position" or "this technique": the same words on two decks are one card to the app, so two answers under one question credit each other (SHARE1; scripts/check_shared_questions.py fails it).
 **Focus: FINISHING (mechanics that cause the tap)**
 
 **Mix of question types (50/50):**
@@ -1844,6 +1847,77 @@ def restore_questions(original: dict, fixed: dict, keep_rewords: bool | None = N
     return restored
 
 
+def restore_escape_labels(original: dict, fixed: dict, category: str | None = None) -> int:
+    """Curation-safety (EKEY1, v1.334.0): an EXISTING escape card's printed label is never changed by the bot. A player's
+    answers on an escape card (the defender's way out of a submission) are filed under the card's KEY: its option's `id`,
+    else the hash of its label, which `short_response` (scripts/submission_choices.py) clips from the opening words of
+    `defender.defensive_options[].action`. So an action reworded so its label changes moves that card's row away from every
+    player who answered it. Until EKEY1 nothing put such a reword back: only a CLIPPED card's was refused (953 of 1,049
+    cards could be re-keyed by any Saturday run; none was). Pure: it edits `fixed` in place and returns how many options it
+    put back. The rest of an action, and every other field of an option, stays the model's to improve.
+    ONLY WHERE ESCAPE CARDS ARE MADE (EKEY1-R1, the PR #483 read, M3): a non-family submission with outcomes, the records
+    `compile_choices` compiles; a transition's options (1,011 files carry them) make no card, so its words stay the model's.
+    Each original option is matched to the model's, in this order: the same action text; the same LABEL (its words after the
+    label improved); the same place with the same `targets_outcome`; the same `targets_outcome`, one option on each side.
+    A matched option whose label the model changed gets the original's action back.
+    IT REFUSES TO GUESS (EKEY1-R1, F1): when an original option is still unmatched and an unmatched model option leads to
+    the same `targets_outcome`, that model option may be the original reworded after an insertion, a deletion or a move
+    (821 of the 1,049 escapes share a destination with a sibling, so a place or a lone destination cannot tell), so the
+    original `defensive_options` are put back WHOLE, ids and all: no player loses an answer, and the model's changes to
+    this list are dropped for this run. An option the model simply deleted (nothing new at its destination) stays deleted:
+    the gate counts it, as it counts a deleted card.
+    Every option leaves with its original's `id` (or none), and a NEW option with none: an id is never the model's to write
+    (the schema the model is shown leaves it out, `_CARD_ID_SHOWN`)."""
+    if not isinstance(fixed, dict) or category != "Submissions":
+        return 0
+    if not isinstance(original, dict) or original.get("is_family") or not original.get("outcomes"):
+        return 0
+    from submission_choices import short_response
+    odef = original.get("defender") if isinstance(original.get("defender"), dict) else {}
+    fdef = fixed.get("defender") if isinstance(fixed.get("defender"), dict) else None
+    orig = [o for o in (odef.get("defensive_options") or []) if isinstance(o, dict) and isinstance(o.get("action"), str)] \
+        if isinstance(odef.get("defensive_options"), list) else []
+    got = fdef.get("defensive_options") if fdef is not None else None
+    if not isinstance(got, list) or not orig:
+        return 0
+    opts = [o for o in got if isinstance(o, dict) and isinstance(o.get("action"), str)]
+    used, restored = [False] * len(opts), 0
+    to = lambda o: o.get("targets_outcome")
+    steps = (lambda i, j: opts[j]["action"] == orig[i]["action"],
+             lambda i, j: short_response(opts[j]["action"]) == short_response(orig[i]["action"]),
+             lambda i, j: i == j and to(opts[j]) == to(orig[i]),
+             lambda i, j: to(opts[j]) == to(orig[i])
+             and sum(1 for o in orig if to(o) == to(orig[i])) == 1
+             and sum(1 for o in opts if to(o) == to(orig[i])) == 1)
+    match = [None] * len(orig)
+    for rule in steps:
+        for i in range(len(orig)):
+            if match[i] is not None:
+                continue
+            j = next((j for j in range(len(opts)) if not used[j] and rule(i, j)), None)
+            if j is not None:
+                match[i] = j; used[j] = True
+    # the shape it cannot tell from a rewording: an original left over, and a model option left over at its destination
+    if any(match[i] is None and any(not used[j] and to(opts[j]) == to(orig[i]) for j in range(len(opts))) for i in range(len(orig))):
+        fdef["defensive_options"] = copy.deepcopy(odef["defensive_options"])
+        return len(orig)
+    for i, oc in enumerate(orig):
+        j = match[i]
+        if j is None:
+            continue
+        o = opts[j]
+        if short_response(o["action"]) != short_response(oc["action"]):
+            o["action"] = oc["action"]; restored += 1
+        if "id" in oc:
+            o["id"] = oc["id"]
+        else:
+            o.pop("id", None)
+    for j, o in enumerate(opts):                            # the model's NEW options: no id of the model's making
+        if not used[j]:
+            o.pop("id", None)
+    return restored
+
+
 def restore_mc(original: dict, fixed: dict) -> int:
     """Curation-safety: one-line `answer_line` + graded `distractors` are curated MC data
     excluded from the AI response contract. Re-merge the ORIGINAL by flashcard question text
@@ -2188,6 +2262,10 @@ def process_file(file_path: Path, refs: Dict[str, List[str]], dry_run: bool = Fa
             n_q = restore_questions(original_data, fixed_content)
             if n_q:
                 tprint(f"{tag}Restored {n_q} existing flashcard question(s) the model changed")
+            # EKEY1: an existing escape card's label back (its action's opening words), so no player's answer on it moves
+            n_e = restore_escape_labels(original_data, fixed_content, category)
+            if n_e:
+                tprint(f"{tag}Restored {n_e} defensive option action(s) whose escape card label the model changed")
             restore_mc(original_data, fixed_content)  # curated one-line MC re-merge
             if n_clips:
                 tprint(f"{tag}Restored {n_clips} curated clips array(s)")

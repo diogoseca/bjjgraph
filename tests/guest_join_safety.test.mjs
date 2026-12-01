@@ -99,7 +99,7 @@ function randomBlob(a, r) {
     if (r() < 0.7) b.prep[k] = (r() * 6) | 0;
     if (r() < 0.5) b.rec[k] = (r() * 5) | 0;
     DECKS[k].cards.forEach((c, i) => {
-      const h = a.qhash(c.q);
+      const h = a.cardKey(c);
       if (r() < 0.6) (b.stage[k] = b.stage[k] || {})[h] = 1 + ((r() * 4) | 0);
       if (r() < 0.5) { const last = DAY - ((r() * 3) | 0), ivl = 1 + ((r() * 9) | 0); (b.srs[k] = b.srs[k] || {})[h] = [last + ivl, ivl, last]; }
     });

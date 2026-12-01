@@ -834,7 +834,7 @@
   },
   "flashcards_position": [
     {
-      "question": "What configuration defines Flattened Half Guard and distinguishes it from standard half guard?",
+      "question": "Flattened Half Guard: what sets it apart from standard half guard?",
       "answer": "Flattened Half Guard occurs when the bottom player's frames collapse and the top player settles chest-to-chest with the bottom player's back flat on the mat, while one of the top player's legs remains trapped in the half guard hook. Standard half guard retains the bottom player's active frames, hip mobility, and space to work sweeps and submissions. In the flattened variation that space is gone, so the position reduces to a compression pin held together by chest pressure over a still-hooked leg. It is defined by the simultaneous presence of a completed upper-body pin and an incomplete lower-body pass.",
       "answer_line": "Pinned flat, leg still hooked",
       "distractors": {
@@ -845,7 +845,8 @@
         "trap": [
           "Same as standard half guard"
         ]
-      }
+      },
+      "id": "ebc9755b"
     },
     {
       "question": "Why does the trapped leg hook function as the central technical tension of this position?",

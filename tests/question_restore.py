@@ -232,7 +232,7 @@ class RestoreQuestions(unittest.TestCase):
                 self.assertNotIn("^[0-9a-f]{8}$", shown, f"{cat}/{t}: the card id is still shown")
                 self.assertEqual(shown.count('"id"'), raw.count('"id"') - declared, f"{cat}/{t}: only the card id goes")
                 removed += declared
-            self.assertEqual(removed, 13, "every card-id property the nine schemas declare was found and hidden")
+            self.assertEqual(removed, 14, "every card-id property the nine schemas declare (13) and the escape option's (EKEY1) was found and hidden")
         finally:
             os.chdir(here)
 

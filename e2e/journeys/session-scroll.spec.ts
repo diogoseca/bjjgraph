@@ -77,10 +77,10 @@ const plantReviews = () => {
   let planted = 0;
   for (const k of Object.keys(decks).sort()) {
     const cards = a._cardsOf(decks[k]);
-    if (!cards || !cards.length || a._sharedDecksFor(cards[0].q, k)) continue;   // a shared card would be covered by ONE row
+    if (!cards || !cards.length || a._sharedDecksFor(cards[0], k)) continue;   // a shared card would be covered by ONE row
     const i = a.nodeForKey(k);
     if (i >= 0 && !a.rsAllowsIdx(i)) continue;
-    a.srs[k] = { [a.qhash(cards[0].q)]: [today - 1, 3, today - 4] };
+    a.srs[k] = { [a.cardKey(cards[0])]: [today - 1, 3, today - 4] };
     a.prep[k] = 1;   // puts the deck in the "reviewing" bucket too
     if (++planted >= 30) break;
   }

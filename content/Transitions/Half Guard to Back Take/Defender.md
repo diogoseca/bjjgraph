@@ -56,7 +56,7 @@ description: "How to defend against Half Guard to Back Take in BJJ. Recognition 
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest and most effective point to shut down the half guard to back take?",
+      "name": "Half Guard Back Take: when is the earliest, best time to stop it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest and most effective defensive point is during underhook establishment, before the bottom player threads their arm deep under your armpit. Driving immediate crossface and shoulder pressure when you feel the underhook attempt prevents the primary control point from being established, making all subsequent phases of the back take impossible."
@@ -64,7 +64,7 @@ description: "How to defend against Half Guard to Back Take in BJJ. Recognition 
     },
     {
       "@type": "Question",
-      "name": "Why is turning away from the opponent the wrong response when you feel them climbing to your back?",
+      "name": "Half Guard Back Take, they climb to your back: how do you respond?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Turning away exposes more of your back to the attacker, accelerating hook insertion and seatbelt establishment rather than preventing it. The correct response is to turn into the opponent because facing them directly denies back exposure, creates a scramble where you can recover guard or top position, and eliminates the angle they need to complete the back take."
@@ -72,7 +72,7 @@ description: "How to defend against Half Guard to Back Take in BJJ. Recognition 
     },
     {
       "@type": "Question",
-      "name": "They have a deep underhook and are rotating perpendicular—what is your best defense now?",
+      "name": "Half Guard Back Take, deep underhook, they rotate: your best defense?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "At this stage, apply a strong whizzer overhook on the underhook arm while driving your hip into their chest to stall the rotation. If the angle has progressed too far for the whizzer to work, turn into the opponent aggressively by rotating your torso toward them and driving through with your chest to deny back exposure and force a scramble."
@@ -80,7 +80,7 @@ description: "How to defend against Half Guard to Back Take in BJJ. Recognition 
     },
     {
       "@type": "Question",
-      "name": "What cue shows the half guard back take has passed the point of easy prevention?",
+      "name": "Half Guard Back Take: what cue shows it's past easy prevention?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When the bottom player's top knee drives across to block your bottom hip while they maintain perpendicular angle and deep underhook, the back take has progressed past easy prevention. At this point the bottom player has established the three critical controls needed for the climb phase: underhook leverage, perpendicular angle, and hip block. Your defense must shift from prevention to emergency turn-in response."
@@ -88,7 +88,7 @@ description: "How to defend against Half Guard to Back Take in BJJ. Recognition 
     },
     {
       "@type": "Question",
-      "name": "Why should you prioritize addressing the underhook over extracting your trapped leg from half guard?",
+      "name": "Half Guard, leg trapped: what makes their underhook more urgent?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The underhook is the primary offensive lever for the back take and creates an immediate positional threat, while a trapped leg in half guard without an underhook is merely a stalling mechanism. If you focus on leg extraction while ignoring the underhook, the bottom player establishes the back take control structure before you complete your pass. A trapped leg with strong crossface control is a passing position; an uncontested underhook is an imminent back take."

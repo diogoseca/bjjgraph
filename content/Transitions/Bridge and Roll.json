@@ -540,7 +540,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is your single most important response when they start an explosive bridge under mount?",
+        "question": "Mount, they bridge explosively: what is your most important response?",
         "answer": "The single most important response is posting your free arm on the mat at a 45-degree angle toward the direction of the bridge. This creates a tripod structure that absorbs the rolling force and prevents the reversal. The post must be placed close to your body with a slightly bent elbow for structural strength—an extended arm post can be overwhelmed. This response must be trained to the point of automatic reflex, as the explosive bridge happens too fast for conscious decision-making. If both arms are trapped, the bridge and roll will succeed, which is why maintaining at least one free arm is a prerequisite for effective defense.",
         "answer_line": "Post free arm at 45°",
         "distractors": {
@@ -551,10 +551,11 @@
           "trap": [
             "Both arms stay trapped, relax"
           ]
-        }
+        },
+        "id": "5b9a0e71"
       },
       {
-        "question": "How does transitioning to high mount specifically counter the bridge and roll escape attempt?",
+        "question": "High Mount: what makes it counter the bridge and roll?",
         "answer": "High mount counters the bridge and roll through multiple mechanisms. First, with knees near the opponent's armpits, their arms are pinned closer to their body, making the cross-body arm trap significantly harder to execute. Second, your weight is positioned higher on their torso, far from their hip power center, meaning their bridge generates less rotational force on your body. Third, from high mount, the opponent's feet must be much further from their buttocks to accommodate your higher knee position, reducing their bridging leverage. Fourth, high mount creates immediate submission threats (armbar, triangle) that force the bottom player to prioritize defense over escape setup. The positional advancement simultaneously defends the escape and improves your offensive options.",
         "answer_line": "High mount pins arms, less leverage",
         "distractors": {
@@ -565,10 +566,11 @@
           "trap": [
             "Stay low mount, add weight"
           ]
-        }
+        },
+        "id": "e7be9462"
       },
       {
-        "question": "They trap your right arm and hook your right foot in mount - options before the bridge comes?",
+        "question": "Mount, right arm and foot trapped: what first, before they bridge?",
         "answer": "You have a narrow window between the trapping completion and the bridge execution. Primary option: immediately post your left hand on the mat at a 45-degree angle to your left hip, creating a tripod that will absorb the incoming bridge. Secondary option: if you have time, strip your right wrist free by circling it toward their thumb (the weakest point of any grip) before they can secure it against their chest—this eliminates the trap entirely. Third option: drive your hips forward aggressively to flatten their body and reduce their bridging angle, while simultaneously pulling your right foot free from their hook by straightening your leg. The worst response is freezing or attempting to push down with your trapped arm, as this plays directly into the escape mechanics.",
         "answer_line": "Post free hand as a tripod",
         "distractors": {
@@ -579,10 +581,11 @@
           "trap": [
             "Push up with the trapped arm"
           ]
-        }
+        },
+        "id": "2eccbc38"
       },
       {
-        "question": "Why do grapevines from mount stop the bridge and roll but help the elbow escape?",
+        "question": "Mount grapevines: what makes them stop bridges yet aid elbow escapes?",
         "answer": "Grapevine hooks thread your legs inside the opponent's legs and hook their ankles outward, which prevents hip extension—the fundamental movement required for any bridging escape. Without full hip extension, the opponent cannot generate the elevation needed to roll you over. However, the grapevine inherently narrows your base by bringing your knees closer together and lower on their body. This narrow base creates the exact condition the elbow escape exploits: the opponent only needs to shrimp their hips laterally and insert a knee between your narrowed knees to begin guard recovery. This is why mount maintenance requires constantly reading the opponent's escape intention and adjusting between wide base (anti-bridge) and grapevine (anti-bridge) versus pressure with posting readiness (anti-elbow escape).",
         "answer_line": "Grapevine blocks hips, narrows base",
         "distractors": {
@@ -593,10 +596,11 @@
           "trap": [
             "Grapevine invites easy sweep"
           ]
-        }
+        },
+        "id": "7809a8c1"
       },
       {
-        "question": "In mount, how should you shift your weight when you feel them loading a bridge?",
+        "question": "Mount, you feel them load a bridge: how do you shift your weight?",
         "answer": "When you sense the bridge loading (feet planting, core tensing, hips shifting), immediately drive your hips forward and downward into their solar plexus, increasing the weight they must lift. Simultaneously shift your center of gravity slightly toward the direction you anticipate the bridge by leaning your chest forward and angling your shoulders. Keep your head positioned over or slightly past your hips on the anticipated bridge side. Avoid shifting weight backward as this effectively reduces the load on their bridge. The goal is to make yourself as structurally heavy as possible in the direction of their roll while maintaining your posting arm free on the opposite side. Think of it as loading the spring in the opposite direction—the more weight they must move at the start, the less likely they can generate sufficient momentum to complete the reversal.",
         "answer_line": "Drive hips forward, load them",
         "distractors": {
@@ -607,7 +611,8 @@
           "trap": [
             "Relax and go limp to absorb"
           ]
-        }
+        },
+        "id": "ffbe0224"
       }
     ],
     "training_progressions": [

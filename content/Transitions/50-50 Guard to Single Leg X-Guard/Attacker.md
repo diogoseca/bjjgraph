@@ -106,7 +106,7 @@ description: "How to execute 50-50 Guard to Single Leg X-Guard in BJJ. Complete 
     },
     {
       "@type": "Question",
-      "name": "When is the optimal timing window to initiate this transition?",
+      "name": "50-50 Guard to Single Leg X-Guard: when should you try it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The optimal window occurs when opponent commits to attacking your heel, meaning their focus shifts from position maintenance to submission offense, or when they release hip pressure to adjust their grips or reposition. Both moments create brief windows where their defensive reactions to your positional change are delayed because their attention and physical commitment are directed elsewhere."

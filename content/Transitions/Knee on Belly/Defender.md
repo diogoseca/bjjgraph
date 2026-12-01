@@ -56,7 +56,7 @@ description: "How to defend against Knee on Belly in BJJ. Recognition cues, defe
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the first thing you should do when your opponent establishes Knee on Belly?",
+      "name": "Knee on Belly, they just got it: what do you do first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately create frames using your near elbow against the opponent's knee and your far hand on their hip. Do not push with extended arms. Simultaneously begin turning to your side facing away from the knee to reduce pressure surface area and enable hip escape mechanics. Speed of initial response is critical because the opponent is waiting for panicked reactions to exploit."
@@ -64,7 +64,7 @@ description: "How to defend against Knee on Belly in BJJ. Recognition cues, defe
     },
     {
       "@type": "Question",
-      "name": "Why is pushing the opponent's knee with extended arms the most dangerous defensive reaction?",
+      "name": "Knee on Belly: what is the main danger of straight-arm knee pushes?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Extended arms are the primary submission entry point the attacker is waiting for. When you push with straight arms, you expose both limbs to armbars and Kimuras while your hands are occupied and unable to defend. The pushing motion also fails to create lateral escape angles, making it ineffective mechanically. The correct approach uses tight elbow frames that create angles without exposing limbs."
@@ -72,7 +72,7 @@ description: "How to defend against Knee on Belly in BJJ. Recognition cues, defe
     },
     {
       "@type": "Question",
-      "name": "They are moving from side control to knee on belly—when is the optimal moment to defend?",
+      "name": "Knee on Belly, they come from side control: when is it best to defend?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The best moment to defend is during the transition itself, when the opponent lifts their chest to place the knee. This is the brief window where their weight is reduced and their control is weakest. Use this moment to shrimp your hips away and insert a knee shield before they can settle. Once the knee is established with full weight, escape becomes significantly harder."
@@ -88,7 +88,7 @@ description: "How to defend against Knee on Belly in BJJ. Recognition cues, defe
     },
     {
       "@type": "Question",
-      "name": "Your initial hip escape is blocked and you remain under Knee on Belly - what do you do next?",
+      "name": "Knee on Belly, your first hip escape is blocked: what do you do next?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately chain into a secondary escape without pausing. If shrimping away was blocked, bridge toward the opponent's posting foot to disrupt their base, then reattempt the hip escape during their rebalancing. If both fail, try the opposite-side shrimp or look for a deep half entry. Each attempt creates incremental space improvement, and pausing allows the opponent to resettle their weight and punish your inactivity."
@@ -96,7 +96,7 @@ description: "How to defend against Knee on Belly in BJJ. Recognition cues, defe
     },
     {
       "@type": "Question",
-      "name": "When is turning to turtle position an acceptable escape from Knee on Belly?",
+      "name": "Knee on Belly: when is turning to turtle an acceptable escape?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Turtle is a last-resort escape when lateral hip escapes are completely blocked and the opponent is threatening imminent submissions. It provides immediate pressure relief but exposes your back to back takes and collar choke threats. If you turn to turtle, you must immediately work to face the opponent, stand up, or pull guard - never settle in turtle under a skilled top player who will transition to back control."

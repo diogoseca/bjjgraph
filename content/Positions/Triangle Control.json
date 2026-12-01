@@ -635,7 +635,7 @@
   },
   "flashcards_family": [
     {
-      "question": "Why does every triangle variation trap exactly one arm rather than both or neither?",
+      "question": "Triangle: what does the one trapped arm do for the choke?",
       "answer": "The triangle finishes by compressing both carotid arteries at once, and it needs one arm trapped inside the configuration to complete that geometry. The trapped arm's own shoulder and bicep are wedged against the near-side carotid while the attacker's thigh or shin closes the far side, turning the opponent's own limb into half of the strangle. With neither arm in, the opponent's two shoulders shield both carotids and the neck-only lock rarely closes; with both arms in, there is no shoulder wedging one artery and the figure-four cannot seat behind a single trapped shoulder. This one-arm-in, one-arm-out asymmetry is the defining structural constant across the front, rear, mounted, and inverted triangles alike.",
       "answer_line": "Trapped arm blocks one carotid",
       "distractors": {
@@ -646,10 +646,11 @@
         "trap": [
           "Release the arm to squeeze harder"
         ]
-      }
+      },
+      "id": "61754712"
     },
     {
-      "question": "What leverage advantage keeps the triangle high-percentage across every variation?",
+      "question": "Triangle: what leverage edge keeps every version high-percentage?",
       "answer": "Every triangle pits the attacker's legs and hips — the body's largest and strongest muscle groups — against the opponent's neck and single trapped arm, which cannot generate comparable force in defense. The figure-four lock lets the attacker sustain compression skeletally rather than through continuous muscular effort, so the strangle tightens over time while the defender fatigues. This strength-versus-structure mismatch is why the position favors the attacker across weight classes and rulesets. It embodies the core Jiu-Jitsu principle of directing your strongest mechanics against the opponent's most vulnerable anatomy.",
       "answer_line": "Legs and hips overpower neck",
       "distractors": {
@@ -660,10 +661,11 @@
         "trap": [
           "Muscle the squeeze non-stop"
         ]
-      }
+      },
+      "id": "4c1a0529"
     },
     {
-      "question": "Why does creating an angle off the opponent's centerline matter in any triangle configuration?",
+      "question": "Triangle: how do you set your angle and choking knee?",
       "answer": "A triangle applied square to the opponent's centerline leaves the choking leg roughly parallel to their shoulders, which lets them posture and defend almost indefinitely. Rotating to an angle — the position cites roughly 30-45 degrees off centerline, toward perpendicular to their spine — points the choking leg's knee at the trapped shoulder and lines the calf and thigh directly across both carotids. This rotation also shortens the distance the opponent must be pulled forward, deepening compression without extra squeezing. Whether the triangle is frontal, mounted, rear, or inverted, the finish generally lives in the angle rather than in raw leg strength.",
       "answer_line": "Angle 30-45°, knee to shoulder",
       "distractors": {
@@ -674,10 +676,11 @@
         "trap": [
           "Flatten hips back to the mat"
         ]
-      }
+      },
+      "id": "2e33e58e"
     },
     {
-      "question": "What makes any triangle function as an attacking hub rather than a single isolated finish?",
+      "question": "Triangle: what makes it an attacking hub, not just one finish?",
       "answer": "The same leg configuration that threatens the strangle also controls the isolated arm and the opponent's posture, so each defensive reaction opens a different attack. Posturing up to relieve the neck extends the trapped arm and exposes the armbar; driving forward to stack collapses the angle and opens the omoplata or a sweep; extracting the arm concedes the back. Every escape attempt therefore trades one danger for another, creating a branching dilemma that deepens as fatigue accumulates. The triangle's power lies as much in this forcing-function quality as in the strangle itself.",
       "answer_line": "Every escape opens a new attack",
       "distractors": {
@@ -688,7 +691,8 @@
         "trap": [
           "Extract the arm to escape safely"
         ]
-      }
+      },
+      "id": "e0ecdd27"
     },
     {
       "question": "In every triangle variation, why does head and posture control matter as much as the leg lock?",
@@ -749,7 +753,7 @@
       }
     },
     {
-      "question": "Why is the 30-45 degree angle off the centerline central to how Triangle Control works?",
+      "question": "Triangle Control: what does the 30-45 degree angle do for you?",
       "answer": "The angled position is what converts a loose leg wrap into a finishing-capable strangle, so it governs the entire positional battle regardless of who holds the advantage. When the guard player's hips are square to the opponent's centerline, the choking leg cannot direct its knee across toward the trapped shoulder, and the carotids are only partially compressed. Angling to 30-45 degrees points the choking knee toward the trapped shoulder, so the trapped arm presses one carotid while the choking leg compresses the other. This is why the angle is simultaneously the attacker's primary finishing objective and the defender's primary thing to deny.",
       "answer_line": "Angle points knee at the shoulder",
       "distractors": {
@@ -760,10 +764,11 @@
         "trap": [
           "Flatten out to save energy"
         ]
-      }
+      },
+      "id": "31f3c06f"
     },
     {
-      "question": "How does the trapped arm contribute to the compression rather than simply being controlled?",
+      "question": "Triangle: how does their trapped arm add to the choke?",
       "answer": "The trapped arm is a mechanical component of the choke, not just a limb that happens to be inside the legs. Pulled across the opponent's own neck, it presses into one carotid artery while the choking leg attacks the other, so the strangle closes from two sides using the opponent's own structure as a lever. This is why a triangle with the arm pulled tight across the neck finishes far faster than one where the arm hangs loose inside the loop. The shared consequence is that arm position is contested by both players: extracting or repositioning that arm materially changes how much pressure the configuration can generate.",
       "answer_line": "Arm presses one carotid too",
       "distractors": {
@@ -774,10 +779,11 @@
         "trap": [
           "Let the trapped arm hang loose"
         ]
-      }
+      },
+      "id": "e07e6713"
     },
     {
-      "question": "What role does breaking and controlling the opponent's posture play in the Triangle Control dynamic?",
+      "question": "Triangle Control: what role does their posture play?",
       "answer": "The position only holds its choking potential while the trapped player's head and shoulders are pulled down and forward, eliminating the vertical space needed to relieve pressure. A postured-up, spine-aligned opponent can defend a locked triangle almost indefinitely because straightening the torso opens breathing room and slackens the leg lock's angle. Consequently, head-and-posture control through grips on the head, neck, or sleeve is the connective tissue that keeps the whole configuration alive. Posture is the central lever both players fight over: one works to keep it broken, the other to recover vertical alignment.",
       "answer_line": "Broken posture keeps choke alive",
       "distractors": {
@@ -788,7 +794,8 @@
         "trap": [
           "Let posture recover, squeeze harder"
         ]
-      }
+      },
+      "id": "b8708eb4"
     },
     {
       "question": "Why does lifting the hips change the pressure in a triangle versus a flat, static squeeze?",

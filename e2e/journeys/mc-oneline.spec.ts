@@ -51,7 +51,7 @@ const presentByQ = (page: any, q: string) =>
     const a = (window as any).__neural
     const c = (a.deck || []).find((x: any) => x.q === qq)
     if (!c) return null
-    a.presentCard(a.qhash(c.q))
+    a.presentCard(a.cardKey(c))
     return true
   }, q)
 
@@ -108,7 +108,7 @@ test("recall reveal: one-liner answer + a 'More detail' tooltip expanding the fu
   await page.evaluate((qq) => {
     const a = (window as any).__neural
     const c = a.deck.find((x: any) => x.q === qq)
-    const qh = a.qhash(c.q)
+    const qh = a.cardKey(c)
     ;(a.stage[a._deckInfo.key] = a.stage[a._deckInfo.key] || {})[qh] = 2
     a.presentCard(qh)
     a.revealed = true

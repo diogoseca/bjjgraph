@@ -72,7 +72,7 @@ description: "Defend the North-South Choke from North-South position. Recognitio
     },
     {
       "@type": "Question",
-      "name": "What defensive options are available at each stage of the North-South Choke setup?",
+      "name": "North-South Choke from North-South: how do you defend each stage?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Before the opponent slides to the choking side: maintain frames and work standard North-South escapes. During the slide: frame against their chest and hip escape to disrupt alignment, or chin tuck and shoulder shrug to block the arm path. During arm threading: fight the arm with both hands before the grip locks while hip escaping away. After grip locks: tap immediately, as the hip drop will complete the choke within seconds and late escapes carry high risk of unconsciousness."

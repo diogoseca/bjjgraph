@@ -228,7 +228,7 @@ for (const width of [1440, 390]) {
       const a=(window as any).__neural, n=a.nodes[a.currentPos], p=a.nodes[n.pi];
       const key=a._mapPaint[n.idx].key;
       await a.hydrateDeck(key);
-      for(const card of a._cardsOf(a.flashcards.decks[key])) a._bumpStage(key,card.q,3,3);
+      for(const card of a._cardsOf(a.flashcards.decks[key])) a._bumpStage(key,card,3,3);
       const mid=a.pairMid(n); a.cam={...a.cam,cx:mid.x,cy:mid.y,vw:a.W/3,lvw:Math.log(a.W/3)};
       // Observe the material calls actually made by draw. Labels/DOM still read
       // their original sources. No colour-space or position math is copied here.
@@ -292,8 +292,8 @@ test("a real landing-card grade that completes the deck turns the map's test on 
     // A due stage-2 card is eligible for the real recall landing surface. Its
     // successful grade can still increase deckMastery, unlike a stage-3 fixture.
     // v1.280.0: every OTHER card at stage 3 (was: none), so this one grade completes the deck: the map's test is all or nothing
-    a.stage[key]={...Object.fromEntries(cards.slice(1).map((c:any)=>[a.qhash(c.q),3])),[a.qhash(q)]:2};
-    const today=a._epochDay(); a.srs[key]={[a.qhash(q)]:[today-1,3,today-4]};
+    a.stage[key]={...Object.fromEntries(cards.slice(1).map((c:any)=>[a.cardKey(c),3])),[a.cardKey(cards[0])]:2};
+    const today=a._epochDay(); a.srs[key]={[a.cardKey(cards[0])]:[today-1,3,today-4]};
     a._publishKnowledge("grade-fixture"); a._landQ=null; a.renderLandCard(n,"land",null);
     a.draw();
     return {idx:n.idx,key,m:a.deckMastery(key),answered:a._answered(n),paint:a._mapPaint[n.idx].halfPaint,col:n.col};

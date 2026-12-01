@@ -106,7 +106,7 @@ description: "Master executing the Sweep from Reverse Half Guard. Step-by-step m
     },
     {
       "@type": "Question",
-      "name": "What grip configuration provides the best control during the sweep?",
+      "name": "Sweep from Reverse Half Guard: which grips control it best?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The primary grip is the leg entanglement itself, maintained through active clamping with both legs. For upper body control, the near hand defends the neck while the far hand assists rotation by posting on the mat or framing against the opponent's body. In gi, collar or sleeve grips can supplement control, but the legs must provide the majority of control. Over-relying on upper body grips compromises the hip-driven mechanics that power the sweep."
