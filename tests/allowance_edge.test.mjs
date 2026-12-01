@@ -1,4 +1,4 @@
-// site/allowance-edge.mjs (v1.325.0): the monthly allowance of new pages, held at the edge.
+// site/allowance-edge.mjs (v1.335.0): the monthly allowance of new pages, held at the edge.
 //
 // The middleware is driven exactly as Pages drives it: a Request, an env, and `next()` standing for the rest of the chain.
 // The network store is a D1 stand-in over node:sqlite (tests/_fake_d1.mjs), recording every call; subrequests (the account

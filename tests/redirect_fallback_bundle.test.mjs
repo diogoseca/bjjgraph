@@ -64,7 +64,7 @@ test("the Function entry bundles the built table and answers a category rule bef
   }
 });
 
-// v1.325.0: the monthly allowance (site/allowance-edge.mjs) wraps this entry. Off it changes nothing (the test above runs
+// v1.335.0: the monthly allowance (site/allowance-edge.mjs) wraps this entry. Off it changes nothing (the test above runs
 // with no METER_HOLD); ON, the bundled entry itself must count and hold back, or the allowance is not wired in.
 test("the Function entry runs the monthly allowance when METER_HOLD is on: it is wired into functions/_middleware.js", async () => {
   const root = layout(true);

@@ -1,4 +1,4 @@
--- The edge store of the monthly allowance (site/allowance-edge.mjs, v1.325.0): a Cloudflare D1
+-- The edge store of the monthly allowance (site/allowance-edge.mjs, v1.335.0): a Cloudflare D1
 -- database bound to the Pages project as METER_DB. Run once per database (production and preview):
 --   wrangler d1 execute <database> --remote --file=site/allowance-d1.sql
 -- The middleware also creates what it needs on first use, so this file is the schema's record and
