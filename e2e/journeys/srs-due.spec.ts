@@ -376,7 +376,7 @@ test("the maintenance surfaces: every due figure is the CARD count, and the sess
   await expect(page.locator('[data-session-section="Practice"]')).toBeVisible();
   const plan = await page.evaluate(() => {
     const s = (window as any).__neural._session, p = s.plan;
-    return { practice: !!s.practice, anchor: s.anchor, dueCards: p.dueCards, owed: p.due.flatMap((x: any) => x.owed || []), keys: p.due.map((x: any) => x.key), positions: p.visits.length, newCards: p.newCards };
+    return { practice: !!s.practice, anchor: s.anchor, dueCards: p.dueCards, owed: p.due.flatMap((x: any) => x.owed || []), keys: p.due.map((x: any) => x.key), positions: p.visits.length, newCards: p.newCards, byValue: !!(p.value && p.value.status === "ok") };
   });
   expect({ practice: plan.practice, anchor: plan.anchor }).toEqual({ practice: true, anchor: "due" });
   expect(new Set(plan.owed).size, "a cover: each owed card the plan asks, once").toBe(plan.owed.length);
@@ -387,7 +387,8 @@ test("the maintenance surfaces: every due figure is the CARD count, and the sess
     plan.positions + (plan.positions === 1 ? " position: " : " positions: ") + (plan.dueCards ? cards(plan.dueCards) + " to review \u00b7 " : "") +
     // ANKI1: new cards only when nothing is due (until then "N new, by how often they come up in your rolls and how close you
     // are to forgetting them")
-    (plan.newCards ? plan.newCards + " new, by how often they come up in your rolls" : "new cards come when nothing is due"));
+    // BLEND1 (v1.313.0): new cards that came by value say so; a plan priced without FLOW (cold) keeps the traffic words
+    (plan.newCards ? plan.newCards + (plan.byValue ? " new, by how much they raise your win chance" : " new, by how often they come up in your rolls") : "new cards come when nothing is due"));
   await expect(page.locator("[data-plan-goal-progress]"), "the session heading counts cards too").toContainText("Reviewed 0/");
 
   // (the Challenges band printed today's count here while something was owed, as the Practice row does; it left the drawer

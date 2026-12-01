@@ -252,8 +252,11 @@ let ngGameplanOrderAt = null;
 function ngGameplanOrder(input) {
   const exact = Object.values(input.decks).reduce((n, d) => n + (d.exact ? 1 : 0), 0);
   // S0: the moves record is edited IN PLACE by its writer (`_gradeMove`), like `srs` by `_schedule`, so its revision is a key
+  // THE VALUE ORDER (v1.313.0): the FLOW kernel and the loss weight are keys too. The kernel, not the whole FLOW score: the score
+  // is rebuilt on every roll exchange (its ledger), and a value rebuilt per exchange would cost a solve a move while nothing the
+  // player answered changed; the personal policy it carries refreshes at the next answer (`revision`) or a new kernel
   const key = [input.srs, input.stage, input.game, input.seats, input.day, input.goal, input.revision, exact, input.live,
-    input.moves, input.moveSeats, input.movesRev];
+    input.moves, input.moveSeats, input.movesRev, input.flow ? input.flow.kernel : input.flow, input.lam];
   const c = ngGameplanOrderAt;
   if (c && c.key.every((v, i) => v === key[i])) return c.order;
   const order = ngPracticeOrder(input);
@@ -266,8 +269,12 @@ function ngGameplanOrder(input) {
 // · more new cards" keeps today's ranking (the comparison, else the weak spots), whole decks, as it always has.
 function ngGameplanWorth({ day, ruleset, revision, stamp, budget, decks, debt, reviewed, ranking, comparison, order, movesToday = 0 }) {
   const card = (n) => n + (n === 1 ? " card" : " cards");
+  // THE VALUE ORDER (v1.313.0): when new things came by value, the words say so; when it could not be priced (FLOW cold), the
+  // order was traffic and the words are the ones before
+  const byValue = !!(order.value && order.value.status === "ok");
   const rows = order.rows.map((r) => ({ ...r, kind: r.owed.length ? "due" : "new",
-    reason: !r.owed.length ? "New cards, picked for how often this comes up in your rolls." : r.count > r.owed.length
+    reason: !r.owed.length ? (byValue ? "New cards, picked for how much they raise your chance of winning a roll from standing."
+      : "New cards, picked for how often this comes up in your rolls.") : r.count > r.owed.length
       ? card(r.owed.length) + " due for review, so you keep what you've learned, and " + (r.count - r.owed.length) + " new." : undefined }));
   const due = rows.filter((r) => r.kind === "due"), fresh = rows.filter((r) => r.kind === "new"), keys = new Set(rows.map((r) => r.key));
   const used = new Set([...reviewed, ...rows.flatMap((r) => r.questions)]), more = [];
@@ -296,6 +303,8 @@ function ngGameplanWorth({ day, ruleset, revision, stamp, budget, decks, debt, r
     // S0: the asked moves pass through as the order listed them (each visit's `moves` too), with today's move answers. The
     // card figures above stay the cards' (`total`, `dueCards`, `newCards`); only `overrun` counts the moves, and only when asked
     ...(order.moves ? { moves: order.moves, movesToday } : {}),
+    // the value order's own record ({status, lam, start, counts}): what the page says, and what a spec reads
+    ...(order.value ? { value: order.value } : {}),
     // ANKI1-R1: "at most 6" is a visit's, not the page's (a position comes round again while its cards are due, the
     // reader's finding 4); "nothing is due" is this ruleset's game (a card in a deck it hides waits in "Everything owed",
     // finding 1); and "Keep practising" deals the next round, "More new cards" adds whole techniques (finding 5)
@@ -304,7 +313,8 @@ function ngGameplanWorth({ day, ruleset, revision, stamp, budget, decks, debt, r
     why: "Master the game asks the cards that are due first, position by position, starting where it is worth most: what comes up most in " +
       "your rolls and what you are closest to forgetting. It asks about six at a position at a time, and a position comes round again " +
       "while its cards are due. " + (guarded ? "The three cards due longest come every day, " + (order.moves ? "moves among them, " : "") + "so none waits forever. " : "") + "New cards come only when nothing " +
-      "due in this game is left; a card due in a deck this ruleset leaves out waits in \u201cEverything owed, oldest first\u201d. " +
+      "due in this game is left" + (byValue ? ", the ones that most raise your chance of winning a roll from standing first, the way you " +
+      "play, a loss counting as " + order.value.lam + " wins" : "") + "; a card due in a deck this ruleset leaves out waits in \u201cEverything owed, oldest first\u201d. " +
       "Correct answers make your moves more likely to work in the game; that is not a measure of real grappling. A question two decks " +
       "share counts once. \u201cKeep practising\u201d deals the next round; \u201cMore new cards\u201d adds whole new techniques: " +
       ranking.assumptions.join(" "),
@@ -330,7 +340,8 @@ export function ngGameplanLines(plan, live, key) {
   const fresh = plan.newCards - extra - path;
   return { heading: !row ? "Master the game" : placed(row) ? name(row.seat) + " \u00b7 position " + (row.visit + 1) + " of " + n : lesson(row) ? "Belt lessons" : place(row) ? name(row.seat || row.key) + (row.owed && row.owed.length ? "" : " \u00b7 free review") : "More new cards",
     count: n + (n === 1 ? " position" : " positions") + ": " + (live.dueCards ? cards(live.dueCards) + " to review \u00b7 " : "") +
-      (fresh ? fresh + " new, by how often they come up in your rolls" : "new cards come when nothing is due") +
+      (fresh ? fresh + (plan.value && plan.value.status === "ok" ? " new, by how much they raise your win chance" : " new, by how often they come up in your rolls")
+        : "new cards come when nothing is due") +
       (extra ? "; " + extra + " more new, " + (plan.status === "weak-spots" ? "weakest first" : "ranked by your study comparison") : "") +
       (path ? "; " + path + " from belt lessons" : "") +
       // a card due in a deck this ruleset hides or does not price never stops new cards (ANKI1-R1, finding 1): the line says
@@ -414,7 +425,8 @@ export function ngGameplanSummary(plan) {
   // v1.256.2 (STAGE2H A a): ranked decks THEN kept ones read "ranked by your study comparison, then your weakest
   // spots", the partial status keeping its second sentence. A plan with no kept deck reads as it always did.
   const from = plan.status === "weak-spots" ? "comparison" : plan.newFrom;
-  const source = plan.order === "worth" ? "Positions come in order of what is worth most: what comes up most in your rolls and what you are closest to forgetting." : {
+  const source = plan.order === "worth" ? "Positions come in order of what is worth most: what comes up most in your rolls and what you are closest to forgetting" +
+    (plan.value && plan.value.status === "ok" ? "; new ones by how much they raise your chance of winning from standing." : ".") : {
     "weak-spots": "New techniques are your weakest spots first.",
     ready: "New techniques are ranked by your study comparison.",
     partial: "New techniques are ranked by your study comparison. Some could not be compared, which does not mean you've mastered them.",

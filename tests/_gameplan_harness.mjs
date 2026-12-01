@@ -16,4 +16,7 @@ const knowledge = strip(read("wire-keys.src.js")) + "\n" + (existsSync(path("kno
 // v1.276.0 the merge's `belts.lvl` line and the drawer's belt row call it too. ONCE: a second copy is a duplicate `const`
 const order = strip(read("rating.src.js")) + "\n" + strip(read("practice-queue.src.js"));
 export const gameplanAppSource = knowledge + "\n" + strip(read("belt.src.js")) + "\n" + strip(read("gameplan-debt.src.js")) + "\n" + strip(read("progress-owner.src.js")) + "\n" + order + "\n" + masterList + "\n" + strip(read("gameplan.src.js")) + "\n" + read("app.src.jsx");
-export const gameplanRuntime = new Function(strip(read("gameplan-debt.src.js")) + "\n" + order + "\n" + masterList + "\n" + strip(read("gameplan.src.js")) + "\nreturn {ngGameplanBuild,ngGameplanBind,ngGameplanProgress,ngGameplanSummary,ngGameplanFromModel,ngGameplanLines,ngGameplanMovesToday};")();
+// flow.src.js since v1.313.0 (BLEND1): the deferred planner's value order (practice-queue.src.js `ngPracticeValue`) imports FLOW's
+// adjoint, and its bundle carries it, so the stitched runtime does too. Only here: the app source above takes FLOW from its
+// callers (tests/flow.test.mjs hands it in), and a second copy there would be a duplicate declaration
+export const gameplanRuntime = new Function(strip(read("flow.src.js")) + "\n" + strip(read("gameplan-debt.src.js")) + "\n" + order + "\n" + masterList + "\n" + strip(read("gameplan.src.js")) + "\nreturn {ngGameplanBuild,ngGameplanBind,ngGameplanProgress,ngGameplanSummary,ngGameplanFromModel,ngGameplanLines,ngGameplanMovesToday};")();

@@ -6952,7 +6952,10 @@ class Component extends DCLogic {
       provider: this._gameplanProvider, fallback: this._gameplanWeakFallback(),
       // the rating's live set, only when it is already in hand (never fetched for this): a question its deck no longer has
       // is dropped and counted, and only a card known to be answerable takes one of the guard's places (ANKI1-R1, finding 2)
-      worth: { game, seats: this._practiceSeats(game), stage: this.stage, live: this._ratingLiveNow(),
+      // THE VALUE ORDER (v1.313.0, the owner's U230 c / U243): new things by how much a right answer raises the chance of winning a
+      // roll from standing (practice-queue.src.js `ngPracticeValue`, FLOW's adjoint): the FLOW score already built above for the
+      // weak spots (its kernel, and the player's own policy once they have rolled), and the game's mastery, moves included
+      worth: { game, seats: this._practiceSeats(game), stage: this.stage, live: this._ratingLiveNow(), flow: this.flowScore(), mastery: (k) => this.mastery(k),
         // L2: the moves record and the seats its moves are asked at; never on "Multiple choice" (`_asksMoves`)
         ...(this._asksMoves() ? { moves: this.moves || {}, moveSeats: this._practiceSeatsAt.mseats, movesRev: this._movesRev || 0 } : {}) } });
     if (plan.orderStatus !== "ok" && this._orderBeat !== plan.orderStatus) { this._orderBeat = plan.orderStatus; this.fx("practice_order_fallback", { reason: plan.orderStatus }); }
