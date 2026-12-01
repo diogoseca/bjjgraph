@@ -82,7 +82,7 @@ export function ngStudyCreateInputs({ identity: M, knowledge: K, readDeclaration
         if (at >= 0) weighted = [{ idx: at,mass: [1n,1n] }]; else fallback = 'standing-not-playable';
       }
       if (setting === 'weak') {
-        const key = (app._stageVer || 0)+'/'+(app._flowVer || 0)+'/'+Math.max(0,view._evLamIdx())+'/'+view._epochDay()+'/'+app._giMode;
+        const key = view._flowScoreKey();   // the app's own key builder: a second one drifted (5 segments against 6)
         need(app._flowScoreCache?.k === key, 'weak-start-ranking-not-captured');
         view.flowScore = () => app._flowScoreCache.out;
         const window = view._weakStates(pool);

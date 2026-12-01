@@ -5809,12 +5809,19 @@ class Component extends DCLogic {
   // the start law does, `ngFlowStart`). A settings pull from another device changes `startFrom`
   // without passing through any setter, which is why the key reads it rather than a setter
   // invalidating it.
+  // THE ONE KEY of `flowScore`'s cache, read by the study inputs too (game-study-inputs.src.js, the My weak spots start): each built
+  // its own, theirs kept 5 segments when this one gained the start in v1.208.0, so "Compare practice choices → Next roll" never
+  // found the ranking under My weak spots (`weak-start-ranking-not-captured`; #498's reader). tests/game_study_inputs.test.mjs
+  _flowScoreKey() {
+    const lam = typeof this._evLamIdx === "function" ? Math.max(0, this._evLamIdx()) : 0, start = this._flowStartSpec();
+    return (this._stageVer || 0) + "/" + (this._flowVer || 0) + "/" + lam + "/" + this._epochDay() + "/" + (this._giMode === "nogi" ? "nogi" : "gi") + "/" + (start ? start.posId : "uniform");
+  }
   flowScore() {
     this._checkKnowledgeDay();
     const lam = typeof this._evLamIdx === "function" ? Math.max(0, this._evLamIdx()) : 0;
     const frame = this._giMode === "nogi" ? "nogi" : "gi";
     const start = this._flowStartSpec();
-    const key = (this._stageVer || 0) + "/" + (this._flowVer || 0) + "/" + lam + "/" + this._epochDay() + "/" + frame + "/" + (start ? start.posId : "uniform");
+    const key = this._flowScoreKey();
     if (this._flowScoreCache && this._flowScoreCache.k === key) return this._flowScoreCache.out;
     let out = null;
     try {
