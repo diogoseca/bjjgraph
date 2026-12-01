@@ -160,12 +160,12 @@ description: "How to defend against Triangle from Spider Guard in BJJ. Recogniti
     {
       "@type": "VideoObject",
       "position": 1,
-      "name": "Triangle choke from Guard \"Posture Up Escape",
-      "description": "Triangle Choke from Spider Guard (Defender) film study: Triangle choke from Guard \"Posture Up Escape.",
-      "thumbnailUrl": "https://i.ytimg.com/vi/dJOw0ZEyXXc/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/dJOw0ZEyXXc",
-      "url": "https://www.youtube.com/watch?v=dJOw0ZEyXXc",
-      "duration": "PT72S"
+      "name": "How to Escape the Front Triangle",
+      "description": "Triangle Choke from Spider Guard (Defender) film study: How to Escape the Front Triangle.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/wvIXcxW-a1s/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/wvIXcxW-a1s?start=13",
+      "url": "https://www.youtube.com/watch?v=wvIXcxW-a1s",
+      "duration": "PT208S"
     },
     {
       "@type": "VideoObject",
@@ -204,9 +204,9 @@ Defending the triangle from spider guard requires understanding both the spider 
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=dJOw0ZEyXXc)
+![](https://www.youtube.com/watch?v=wvIXcxW-a1s&start=13)
 
-<p class="clip-credit"><strong>Triangle choke from Guard &#34;Posture Up Escape</strong> · 1:12 · <a href="https://www.youtube.com/watch?v=dJOw0ZEyXXc" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>How to Escape the Front Triangle</strong> · 3:28 · <a href="https://www.youtube.com/watch?v=wvIXcxW-a1s&t=13s" rel="noopener">Watch on YouTube from 0:13</a></p>
 
 </div>
 

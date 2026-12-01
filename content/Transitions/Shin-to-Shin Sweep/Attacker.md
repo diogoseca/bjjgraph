@@ -186,12 +186,12 @@ description: "Master executing the Shin-to-Shin Sweep in BJJ. Step-by-step guide
     {
       "@type": "VideoObject",
       "position": 1,
-      "name": "Easy Shin To Shin Sweep",
-      "description": "Shin-to-Shin Sweep (Attacker) film study: Easy Shin To Shin Sweep.",
-      "thumbnailUrl": "https://i.ytimg.com/vi/lyXznrhM-po/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/lyXznrhM-po",
-      "url": "https://www.youtube.com/watch?v=lyXznrhM-po",
-      "duration": "PT197S"
+      "name": "Shin-to-Shin Double Ankle Sweep",
+      "description": "Shin-to-Shin Sweep (Attacker) film study: Shin-to-Shin Double Ankle Sweep.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/Aoe-e4AsujI/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/Aoe-e4AsujI?start=532",
+      "url": "https://www.youtube.com/watch?v=Aoe-e4AsujI",
+      "duration": "PT1116S"
     }
   ]
 }
@@ -219,9 +219,9 @@ Executing the Shin-to-Shin Sweep requires precise coordination of three biomecha
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=lyXznrhM-po)
+![](https://www.youtube.com/watch?v=Aoe-e4AsujI&start=532)
 
-<p class="clip-credit"><strong>Easy Shin To Shin Sweep</strong> · 3:17 · <a href="https://www.youtube.com/watch?v=lyXznrhM-po" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Shin-to-Shin Double Ankle Sweep</strong> · 18:36 · <a href="https://www.youtube.com/watch?v=Aoe-e4AsujI&t=532s" rel="noopener">Watch on YouTube from 8:52</a></p>
 
 </div>
 

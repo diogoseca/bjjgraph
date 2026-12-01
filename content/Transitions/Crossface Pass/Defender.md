@@ -152,12 +152,12 @@ description: "How to defend against the Crossface Pass in BJJ. Recognition cues,
     {
       "@type": "VideoObject",
       "position": 1,
-      "name": "2 Half Guard Cross Face \u0026 Underhook Counters",
-      "description": "Crossface Pass (Defender) film study: 2 Half Guard Cross Face \u0026 Underhook Counters.",
-      "thumbnailUrl": "https://i.ytimg.com/vi/ur34e6zRGd4/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/ur34e6zRGd4?start=55",
-      "url": "https://www.youtube.com/watch?v=ur34e6zRGd4",
-      "duration": "PT460S"
+      "name": "Defeating The Cross Face And Eliminating The Under-hook From Half Guard",
+      "description": "Crossface Pass (Defender) film study: Defeating The Cross Face And Eliminating The Under-hook From Half Guard.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/az0WF2YhaNA/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/az0WF2YhaNA?start=12",
+      "url": "https://www.youtube.com/watch?v=az0WF2YhaNA",
+      "duration": "PT102S"
     }
   ]
 }
@@ -187,9 +187,9 @@ The defender's primary objective is to prevent the passer from achieving the fla
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=ur34e6zRGd4&start=55)
+![](https://www.youtube.com/watch?v=az0WF2YhaNA&start=12)
 
-<p class="clip-credit"><strong>2 Half Guard Cross Face &amp; Underhook Counters</strong> · 7:40 · <a href="https://www.youtube.com/watch?v=ur34e6zRGd4&t=55s" rel="noopener">Watch on YouTube from 0:55</a></p>
+<p class="clip-credit"><strong>Defeating The Cross Face And Eliminating The Under-hook From Half Guard</strong> · 1:42 · <a href="https://www.youtube.com/watch?v=az0WF2YhaNA&t=12s" rel="noopener">Watch on YouTube from 0:12</a></p>
 
 </div>
 

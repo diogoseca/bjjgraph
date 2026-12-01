@@ -180,6 +180,16 @@ description: "Master attacking the Short Choke from Harness in BJJ. Step-by-step
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "Back Control: Principles, Arm Traps and Short Chokes",
+      "description": "Short Choke from Harness (Attacker) film study: Back Control: Principles, Arm Traps and Short Chokes.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/JleGIo7t5QU/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/JleGIo7t5QU?start=137",
+      "url": "https://www.youtube.com/watch?v=JleGIo7t5QU",
+      "duration": "PT309S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "Ezekiel Choke from the Back",
       "description": "Short Choke from Harness (Attacker) film study: Ezekiel Choke from the Back.",
       "thumbnailUrl": "https://i.ytimg.com/vi/7txa2emuwfI/hqdefault.jpg",
@@ -189,7 +199,7 @@ description: "Master attacking the Short Choke from Harness in BJJ. Step-by-step
     },
     {
       "@type": "VideoObject",
-      "position": 2,
+      "position": 3,
       "name": "3 Ezekiel Chokes From The Back.",
       "description": "Short Choke from Harness (Attacker) film study: 3 Ezekiel Chokes From The Back..",
       "thumbnailUrl": "https://i.ytimg.com/vi/sOCBEA5IX7M/hqdefault.jpg",
@@ -221,6 +231,14 @@ Attacking with the Short Choke from Harness requires precise grip threading and 
 
 <p class="section-subtitle">Watch Short Choke from Harness (Attacker) in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=JleGIo7t5QU&start=137)
+
+<p class="clip-credit"><strong>Back Control: Principles, Arm Traps and Short Chokes</strong> · 5:09 · <a href="https://www.youtube.com/watch?v=JleGIo7t5QU&t=137s" rel="noopener">Watch on YouTube from 2:17</a></p>
+
+</div>
 
 <div class="film-clip">
 

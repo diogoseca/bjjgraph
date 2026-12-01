@@ -46,12 +46,12 @@ description: "Master the kneebar from leg entanglement in BJJ. Learn setup from 
     {
       "@type": "VideoObject",
       "position": 1,
-      "name": "Ashi Garami Followup: Kneebar Transition from Irimi (BJJ / No Gi Jiu-Jitsu /\u2026",
-      "description": "Kneebar from Leg Entanglement film study: Ashi Garami Followup: Kneebar Transition from Irimi (BJJ / No Gi Jiu-Jitsu /\u2026.",
-      "thumbnailUrl": "https://i.ytimg.com/vi/reb8ennYps8/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/reb8ennYps8",
-      "url": "https://www.youtube.com/watch?v=reb8ennYps8",
-      "duration": "PT280S"
+      "name": "The Kneebar from Reverse Ashi, from Top",
+      "description": "Kneebar from Leg Entanglement film study: The Kneebar from Reverse Ashi, from Top.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/ZjUjsfoUGGQ/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/ZjUjsfoUGGQ?start=350",
+      "url": "https://www.youtube.com/watch?v=ZjUjsfoUGGQ",
+      "duration": "PT691S"
     }
   ]
 }
@@ -111,9 +111,9 @@ This technique demands precise understanding of perpendicular hip alignment, tig
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=reb8ennYps8)
+![](https://www.youtube.com/watch?v=ZjUjsfoUGGQ&start=350)
 
-<p class="clip-credit"><strong>Ashi Garami Followup: Kneebar Transition from Irimi (BJJ / No Gi Jiu-Jitsu /…</strong> · 4:40 · <a href="https://www.youtube.com/watch?v=reb8ennYps8" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>The Kneebar from Reverse Ashi, from Top</strong> · 11:31 · <a href="https://www.youtube.com/watch?v=ZjUjsfoUGGQ&t=350s" rel="noopener">Watch on YouTube from 5:50</a></p>
 
 </div>
 

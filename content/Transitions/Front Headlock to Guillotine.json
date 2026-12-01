@@ -592,12 +592,21 @@
     ],
     "clips": [
       {
+        "id": "yRBifx2FEwA",
+        "title": "Front Headlock Escapes: Preventing the Guillotine",
+        "channel": "Flow Theory Grappling",
+        "duration": 558,
+        "vertical": false,
+        "start": 110,
+        "front": true,
+        "verified": "2026-12-01"
+      },
+      {
         "id": "OQYU2BXdEEw",
         "title": "Guillotine Choke Defense",
         "channel": "Hendrickson Combatives",
         "duration": 51,
-        "vertical": false,
-        "front": true
+        "vertical": false
       }
     ]
   },

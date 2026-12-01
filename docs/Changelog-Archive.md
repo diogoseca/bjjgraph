@@ -23618,6 +23618,48 @@ questions, which moved no rate). Mutants V1–V10 and V12–V18 are red there. V
 both of the reader's tests red. `tests/flow.test.mjs` 26/26. The e2e DSL's `knowsPlanMoves` marks every seated move at once
 (the value order never ran out of places with a move left).
 
+## v1.341.0 — A right video for 50 cards of the owner's two lists, found and judged by script and small models (FIND1, the owner's U227 and U228, 1 Dec 2026)
+
+The owner, 1 December: "that way i dont have to copy paste it, you can do it for me. only if you fail should i take
+over and copy paste the remnants of what you couldnt". His two lists: 175 cards whose video shows something else (list
+A, U227; PR #486 took `front` off 146 of them and kept the 29 that show the escape from where the move ends) and 127
+whose video teaches the right move but whose description sells (list B, U228 c: "keep each until a clean replacement is
+found").
+
+**What shipped.** 50 cards get a right, clean video as their front: 18 of list A (13 of them cards #486 left with none;
+5 of the 29 kept ones, whose old video stays behind without `front`) and 32 of list B. Commit 3/3, droppable on its own,
+takes the 32 replaced selling videos off their list B cards (his "until a clean replacement is found").
+
+**How.** The caption route of CLIP2 and CLIP3 (`scratch/finder/tools/cap_route.py`, private scratch): Haiku wrote six new
+searches a list A card (aliases, the instructor's own words, the wider lesson that shows it at a later minute); list B
+started from the searches that had found its current video. Haiku screened 30 titles a card; transcripts came from a
+public Invidious mirror; Sonnet found the stretch and its start second; the pick's own YouTube page gave the
+description, oEmbed the embed check, the portrait thumbnail the shape; two Sonnet judges; then the seat read every
+accept (57 accepts, 50 kept). Yield, kept over searched: list A 18 of 132 (another move 12 of 96, refused before 1 of
+10, escape from the end 5 of 26), list B 32 of 127.
+
+**What the seat refused after two judges accepted** (7): a portrait video (the pipeline checked embedding, not shape:
+fixed before the next round); a description sending viewers to a gym's website and class schedule (November's R3);
+one video on two cards whose links lead to the channel's DVD shop (its own other video says "order our dvd at ..."); a
+link to "all our stuff" at the channel's online-academy site; a channel that re-posts short cuts of other instructors'
+paid material under one emoji title template (added to the farm list); captions too garbled to confirm what is shown.
+
+**Measured, not remembered (the owner's question about tools).** Every free route answered from this machine at 04:00:
+yt-dlp search, the watch page, the mirror's captions and search, direct captions (twice), oEmbed. Then, at 05:26,
+YouTube answered every watch-page read from this address with "Sign in to confirm you're not a bot" (yt-dlp's read, and
+a plain page GET, on three videos), while searches and the mirror still answered. The queue now pauses watch pages 30
+minutes at a time with one retry (refused at 06:00 and 06:30, answered at 07:00); picks needing a description waited and
+were judged at 07:21. Direct captions answered 429 at 04:41 and 05:43 and were off for the day. The free official key
+would give descriptions without the watch page but no transcripts of others' videos.
+
+**Checks.** Clips-only proof on every touched record (50 and 32); `validate_json --all`; the no-names gate on the
+source, the pages and this branch's emit; the emit against dev's, file by file: 50 on-demand dossier chunks, +768 B
+gzip, nothing eager, deferred or outside the chunk folders; a fresh oEmbed check: 50 of 50 up and embeddable, all
+landscape.
+
+**Not covered.** 43 list A cards were not reached (the four-hour box); the 157 list A and 95 list B cards left are back
+on the owner's lists, each with the three best wordings tried.
+
 ## v1.342.0 — Master the game opens on its first card; one look for the node in focus, reached by a card and a settled hover (PUX1, 1 Dec 2026)
 
 The owner, 1 December, on the page under the belt line: "should instead show the first card open ready to be solved, with
