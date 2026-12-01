@@ -204,7 +204,7 @@ The defender must understand that the rolling armbar attack typically emerges fr
 <p class="section-subtitle">Watch Rolling Armbar from Closed Guard (Defender) in action — curated instructionals</p>
 
 
-<div class="film-clip">
+<div class="film-clip film-clip--vertical">
 
 ![](https://www.youtube.com/watch?v=kNdKfUdgO4I)
 

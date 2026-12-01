@@ -237,7 +237,7 @@ The urgency of execution cannot be overstated. Unlike many positional escapes wh
 
 </div>
 
-<div class="film-clip">
+<div class="film-clip film-clip--vertical">
 
 ![](https://www.youtube.com/watch?v=kNdKfUdgO4I)
 

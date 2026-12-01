@@ -103,7 +103,7 @@ This reversal occupies a critical decision point in the flattened half guard gam
 <p class="section-subtitle">Watch Reversal from Flattened Half Guard in action — curated instructionals</p>
 
 
-<div class="film-clip">
+<div class="film-clip film-clip--vertical">
 
 ![](https://www.youtube.com/watch?v=dOdO6xJ-TcU)
 
