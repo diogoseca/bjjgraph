@@ -1,5 +1,16 @@
 {
  "_meta": {
+  "app_provenance": {
+   "command": "npm run regenerate:neural",
+   "esbuild": "0.27.0",
+   "git_head": "2a069a7238353c10c183066bcc8db6d3634e5f95",
+   "inputs": {
+    "tree": "fc67c172bca28616b1f74ade17a792ca83bc3b66"
+   },
+   "package_version": "1.341.0",
+   "rows_from": "neural/dist",
+   "schema": "app-assets-rebuild-v2"
+  },
   "capture_tree": "/home/user/bjj-orchestrator/scratch/finder/capture/capf1-abe7bfdff/pr-find1-abe7bfdff",
   "content_provenance": {
    "capture_git_head": "abe7bfdffb885d953a541aecbd4dff69bb8526e8",
@@ -43,18 +54,7 @@
    "schema": "quartz-content-provenance-v1",
    "state": "complete"
   },
-  "format": 5,
-  "app_provenance": {
-   "command": "npm run regenerate:neural",
-   "esbuild": "0.27.0",
-   "git_head": "728f6dc3a934faca312b29132607483558136748",
-   "inputs": {
-    "tree": "5d05fdc34c5776833c1cdc3ec482ad43deddccbb"
-   },
-   "package_version": "1.340.0",
-   "rows_from": "neural/dist",
-   "schema": "app-assets-rebuild-v2"
-  }
+  "format": 5
  },
  "_note": "Committed census for scripts/check_build_fingerprint.py. Re-seed with --update (and a guarded capture's receipt) whenever the emit legitimately changes (content edits move article_links and the @type histogram), or with --update-app-assets when only static/neural/app/** moved, and say in the commit message what moved and why. This is the cheap shape gate; per-page byte/field comparison is scripts/emit_diff.py against an external golden snapshot.",
  "app_assets": {
