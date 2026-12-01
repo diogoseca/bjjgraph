@@ -23510,8 +23510,8 @@ counted the game itself; the mastery test asks three right answers a card, the l
 `tests/meter.test.mjs` (8 units: a fake cloud never carries the count; which roll starts mark). 18 mutants: 17 red on their
 named tests, and one equivalent since the one count rule (a mastered opened page is freed before the list is read).
 
-**Payload.** Eager gzip 397,492 B with dev v1.334.0 (this branch's part about 50 B). Deferred raw 571,560 B (+6,551 on dev's
-565,009: reader.js, reading.css), the ceiling at measured use in its own commits; 28,440 B left of 600,000.
+**Payload.** Eager gzip 397,497 B with dev v1.336.0 (this branch's part about 50 B). Deferred raw 571,562 B (+6,553 on dev's
+565,009: reader.js, reading.css), the ceiling at measured use in its own commits; 28,438 B left of 600,000.
 
 **Not done here.** Other wall actions are frames only; the owner chose a free account with a larger allowance (U233 b), the
 next job. A privacy-page sentence for the day the switch goes on; private windows (another seat).
