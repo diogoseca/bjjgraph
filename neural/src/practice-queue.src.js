@@ -82,7 +82,7 @@
 //
 // research: docs/Changelog-Archive.md (v1.278.0, v1.340.0).
 import { ngRatingRecall, ngRatingQ16, ngRatingNewerRow } from "./rating.src.js";
-import { ngFlowAdjoint, ngFlowStart, NG_FLOW_H, NG_FLOW_MCAP } from "./flow.src.js";
+import { ngFlowAdjointSteps, ngFlowRun, ngFlowStart, NG_FLOW_H, NG_FLOW_MCAP } from "./flow.src.js";
 
 const NG_PQ_CAP = 6;          // things asked at one position in a visit, at most (U171 a)
 const NG_PQ_EACH = 2;         // a visit's new moves at most; its new things, moves and cards, at most twice that
@@ -120,11 +120,23 @@ function ngPqRow(r) { return Array.isArray(r) && r.length >= 3 && ngPqNum(r[0]) 
  * Returns {visits: [{seat, ids}], guard: [ids], asked: [ids in order], counts, n, fresh}. `goal` is what is left of the
  * day's goal. A position can have more than one visit (what is due, asked again past its 6; its new things).
  */
-export function ngPracticeVisits({ items = [], day, goal = 20, guard = NG_PQ_GUARD, cap = NG_PQ_CAP, value = false, perItem = false } = {}) {
+export function ngPracticeVisits(o) {
+  const g = ngPqLaw(o || {}), value = o && o.value;
+  let r = g.next();
+  while (!r.done) r = g.next(Array.isArray(r.value) ? value(r.value[1]) : undefined);
+  return r.value;
+}
+// THE LAW AS STEPS (fix-plan-warmup, the orchestrator's ruling: no task of the value's warm-up may keep a tap waiting). The law
+// is a generator: it yields [1, ids] where it needs the value of the new things asked so far (and is handed it back), and 0 at
+// every place it may stop (every 256 things read, every position weighed). `ngPracticeVisits` drives it straight through,
+// asking `value`; the warm-up (`ngPqWarm`) drives it a few milliseconds a task, pricing what it needs in slices of its own
+function* ngPqLaw({ items = [], day, goal = 20, guard = NG_PQ_GUARD, cap = NG_PQ_CAP, value = false, perItem = false } = {}) {
   const counts = { items: 0, owed: 0, fresh: 0, outside: 0, today: 0, later: 0, badRow: 0, twice: 0, short: 0 };
   const seatIx = new Map(), seatList = [], seatItems = [], worth = new Map(), owed = new Map(), isNew = new Set(), seen = new Set();
   const owedList = [];
+  let tick = 0;
   for (const it of items) {
+    if (!(++tick & 255)) yield 0;
     if (!it) continue;
     if (seen.has(it.id)) { counts.twice++; continue; }   // one thing, asked once
     seen.add(it.id); counts.items++;
@@ -173,6 +185,7 @@ export function ngPracticeVisits({ items = [], day, goal = 20, guard = NG_PQ_GUA
         ask(it, k); ids.push(it.id); if (g) left--;
       }
       if (ids.length) { visits.push({ seat: seatList[k] || null, ids }); more = true; }
+      yield 0;
     }
   }
   // 2. NEW, ONLY WHEN NOTHING IS DUE: positions by their next new move's and next new card's worth. In THE VALUE ORDER (`value`)
@@ -184,13 +197,12 @@ export function ngPracticeVisits({ items = [], day, goal = 20, guard = NG_PQ_GUA
   // remaining position each time is the one sort the law always made, step for step
   if (n < goal) {
     const askedNew = [];
-    let gmap = typeof value === "function" ? value(askedNew) : null;
+    let gmap = typeof value === "function" ? (yield [1, askedNew.slice()]) : null;
     const raw = (it) => (gmap ? (typeof gmap === "function" ? gmap(it) : gmap.get(it.id)) : it.g);
     const V = (it) => { const g = raw(it); return value && ngPqNum(g) && g > 0 ? g : 0; };
     // a position's new things in the order they are taken, kept until the value changes (v1.340.0: re-sorting every position,
     // "Other cards" and its thousands included, at every pick cost a phone 0.3 s a plan at 4x CPU)
     let sorted = new Map();
-    const reprice = () => { gmap = value(askedNew.slice()); sorted = new Map(); };
     const newOf = (k) => {
       let L = sorted.get(k);
       if (!L) {
@@ -203,12 +215,16 @@ export function ngPracticeVisits({ items = [], day, goal = 20, guard = NG_PQ_GUA
     const firstNew = (k, kind) => newOf(k).find((it) => it.kind === kind);
     if (value) {
       counts.valued = counts.unpriced = 0;
-      for (const L of seatItems) for (const it of L) if (isNew.has(it.id)) { const g = raw(it); if (!ngPqNum(g)) counts.unpriced++; else if (g > 0) counts.valued++; }
+      for (const L of seatItems) for (const it of L) if (isNew.has(it.id)) {
+        if (!(++tick & 255)) yield 0;
+        const g = raw(it); if (!ngPqNum(g)) counts.unpriced++; else if (g > 0) counts.valued++;
+      }
     }
     const left0 = new Set(seatList.keys());
     while (n < goal && left0.size) {
       let best = null;
       for (const k of left0) {
+        yield 0;
         const m = firstNew(k, "move"), c = firstNew(k, "card"), v = (m ? W(m) : 0) + (c ? W(c) : 0), g = (m ? V(m) : 0) + (c ? V(c) : 0);
         if (!(v > 0 || g > 0)) { left0.delete(k); continue; }
         if (!best || g > best[2] || (g === best[2] && (v > best[1] || (v === best[1] && k < best[0])))) best = [k, v, g];
@@ -227,12 +243,12 @@ export function ngPracticeVisits({ items = [], day, goal = 20, guard = NG_PQ_GUA
           const it = newOf(k).find((x) => (kind === "move" ? x.kind === "move" : x.kind !== "move") && !ids.includes(x.id));
           if (!it) break;
           ask(it, k); ids.push(it.id); askedNew.push(it.id);
-          if (typeof value === "function" && perItem && n < goal) reprice();
+          if (typeof value === "function" && perItem && n < goal) { gmap = yield [1, askedNew.slice()]; sorted = new Map(); }
         }
       }
       if (ids.length) {
         visits.push({ seat: seatList[k] || null, ids });
-        if (typeof value === "function" && !perItem && n < goal) reprice();
+        if (typeof value === "function" && !perItem && n < goal) { gmap = yield [1, askedNew.slice()]; sorted = new Map(); }
       }
     }
   }
@@ -481,7 +497,7 @@ export function ngPracticeOrder({ day, goal, srs, stage, decks, game, seats, liv
 let ngPqMemo = null, ngPqJob = null, ngPqGen = 0;
 const NG_PQ_MISS = { miss: true };
 // what the journeys and units read (positive, so "never priced" is a number they can see is zero while plans were built)
-const ngPqCounts = { plans: 0, solves: 0, warmed: 0 };
+const ngPqCounts = { plans: 0, solves: 0, warmed: 0, slices: 0, sliceMax: 0 };
 export function ngPracticeCounts() { return { ...ngPqCounts, gen: ngPqGen, pending: !!ngPqJob }; }
 // the memo's generation: a warm-up that lands bumps it, and the planner's own memo keys on it
 export function ngPracticeValueGen() { return ngPqGen; }
@@ -504,41 +520,68 @@ function ngPqMemoFor(job, make) {
   if (!make) return null;
   return (ngPqMemo = { K: job.K, lam: job.lam, start: job.start, mk: job.mk, solves: new Map() });
 }
-// one solve at the job's snapshot of mastery (never the app's mastery as it is when the solve runs)
-function ngPqSolve(job, asked) {
+// one solve at the job's snapshot of mastery (never the app's mastery as it is when the solve runs), as steps: its pricer alone
+function ngPqSolveSteps(job, asked) {
   const m = job.m, idx = job.K.deckIdx;
-  return ngPracticeValue({ items: job.items, flow: job.flow, game: job.game, lam: job.lam, start: job.start,
+  return ngPqValueSteps({ items: job.items, flow: job.flow, game: job.game, lam: job.lam, start: job.start, table: false,
     mastery: (k) => { const i = idx.get(k); return i == null ? 0 : m[i]; }, learned: asked.map((id) => job.byId.get(id)) });
 }
+function ngPqSolve(job, asked) { return ngFlowRun(ngPqSolveSteps(job, asked)); }
 const ngPqLater = (f) => (typeof requestAnimationFrame === "function" ? requestAnimationFrame(() => setTimeout(f, 0)) : setTimeout(f, 0));
-// THE WARM-UP: replays the greedy law on the memo; at the first solve it lacks, it makes that one solve and waits for the next
-// task; when the law runs through, the memo is whole: `ready` is called once. A newer job replaces an older one.
-function ngPqWarm(job) {
-  if (ngPqJob && ngPqJob.mk === job.mk && ngPqJob.K === job.K && ngPqJob.lam === job.lam && ngPqJob.start === job.start) {
-    ngPqJob.items = job.items; ngPqJob.byId = job.byId; ngPqJob.ready = job.ready || ngPqJob.ready; return;
+const ngPqNow = () => (typeof performance === "object" && performance.now ? performance.now() : Date.now());
+// THE WARM-UP, IN SLICES (fix-plan-warmup; the orchestrator's ruling, 1 Dec 2026: on a phone slowed 4x it ran as tasks of 0.24
+// to 1.2 s, and a tap that landed in one waited for it). ONE walk of the greedy law (`ngPqLaw`), which stops wherever it needs
+// a value: the memo answers it, or a solve is made, FLOW's adjoint a ply at a time (`ngFlowAdjointSteps`). The walk runs
+// NG_PQ_SLICE ms of the page's clock a task, then gives the page back (its first slice after the frame, every next one a task
+// of its own), so a tap waits at most a slice and the step in hand (one ply; one position's things sorted). Waiting a frame per
+// slice made it 11 to 17 s on that phone, whose page draws ~0.1-0.4 s a frame at 4x CPU. Every slice is timed: `ngPracticeCounts()` gives
+// `slices` and `sliceMax` (ms), positive, so a warm-up that never ran is a 0 a test can see. When the walk is through, the
+// memo is whole and `ready` is called once. A newer job (another mastery, other things) replaces an older one; a solve the
+// memo already holds is never made again. Measured: reports/planner.md, "fix-plan-warmup". Pinned by
+// e2e/journeys/practice-order.spec.ts ("the value warms up in slices…") and tests/plan_blend.test.mjs ("lazy: …").
+export const NG_PQ_SLICE = 10;
+const ngPqAsk = () => null;   // the law asks for each value (a function, so it yields); the warm-up answers
+function* ngPqWarmSteps(job) {
+  const memo = ngPqMemoFor(job, true), law = ngPqLaw({ items: job.items, day: job.day, goal: job.goal, perItem: job.perItem, value: ngPqAsk });
+  let r = law.next();
+  while (!r.done) {
+    let reply;
+    if (Array.isArray(r.value)) {
+      const k = r.value[1].join("\n");
+      reply = memo.solves.get(k);
+      if (!reply) {
+        const v = yield* ngPqSolveSteps(job, r.value[1]);
+        if (v.status !== "ok") return false;   // a solve that prices nothing ends the job: a later plan may start one again
+        memo.solves.set(k, (reply = v.price));
+      }
+    } else yield 0;
+    r = law.next(reply);
   }
+  memo.whole = true;
+  return true;
+}
+function ngPqWarm(job) {
+  const J = ngPqJob;
+  if (J && J.items === job.items && J.mk === job.mk && J.K === job.K && J.lam === job.lam && J.start === job.start) { J.ready = job.ready || J.ready; return; }
   ngPqJob = job;
-  const step = () => {
+  const steps = ngPqWarmSteps(job);
+  // a slice is timed whole: its steps and, in the last, `ready` (the app's repaint runs inside the task it times)
+  const slice = () => {
     if (ngPqJob !== job) return;
-    const memo = ngPqMemoFor(job, true);
-    let missing = null;
-    try {
-      ngPracticeVisits({ items: job.items, day: job.day, goal: job.goal, perItem: job.perItem,
-        value: (asked) => { const g = memo.solves.get(asked.join("\n")); if (g) return g; missing = asked.slice(); throw NG_PQ_MISS; } });
-    } catch (e) { if (e !== NG_PQ_MISS) { ngPqJob = null; throw e; } }
-    if (missing) {
-      // a solve that throws or prices nothing ends the job, so a later plan can start one again (the reader's small note)
-      let v = null;
-      try { v = ngPqSolve(job, missing); } finally { if (!(v && v.status === "ok")) ngPqJob = null; }
-      if (ngPqJob !== job) return;
-      memo.solves.set(missing.join("\n"), v.price);
-      ngPqLater(step);
-      return;
+    const t0 = ngPqNow();
+    let r;
+    try { do r = steps.next(); while (!r.done && ngPqNow() - t0 < NG_PQ_SLICE); }
+    catch (e) { ngPqJob = null; throw e; }
+    if (!r.done) setTimeout(slice, 0);   // the next slice: a task of its own, input and the page's frames between; not a frame each
+    else {
+      ngPqJob = null;
+      if (r.value) { ngPqGen++; ngPqCounts.warmed++; if (typeof job.ready === "function") job.ready(); }
     }
-    ngPqJob = null; ngPqGen++; ngPqCounts.warmed++; memo.whole = true;
-    if (typeof job.ready === "function") job.ready();
+    const dt = ngPqNow() - t0;
+    ngPqCounts.slices++;
+    if (dt > ngPqCounts.sliceMax) ngPqCounts.sliceMax = dt;
   };
-  ngPqLater(step);
+  ngPqLater(slice);
 }
 
 // a kernel's technique decks by share ordinal, built once per kernel (the kernel is rebuilt on a ruleset flip)
@@ -567,7 +610,10 @@ function ngPqTech(K) {
  * shared by its cards, so a deck past the cap still says which of its cards is worth more. The app does not set it.
  * `learned`: things to count as answered right before pricing (the plan's own greedy pass: what it has already asked today).
  */
-export function ngPracticeValue({ items = [], flow, mastery, game, lam = NG_PQ_LOSS, start = NG_PQ_START, spread = false, learned = [] } = {}) {
+export function ngPracticeValue(o) { return ngFlowRun(ngPqValueSteps(o)); }
+// the same, as steps (FLOW's adjoint yields after every ply): the warm-up prices in slices. `table` false: the pricer alone (no
+// `g` and no `counts`, which a memo never reads)
+function* ngPqValueSteps({ items = [], flow, mastery, game, lam = NG_PQ_LOSS, start = NG_PQ_START, spread = false, learned = [], table = true } = {}) {
   const counts = { valued: 0, zero: 0, negative: 0, unmatched: 0 };
   const K = flow && flow.kernel;
   if (!K || !K.n || !(K.deckIdx instanceof Map) || typeof mastery !== "function") return { status: "no-flow", g: null, counts };
@@ -588,7 +634,7 @@ export function ngPracticeValue({ items = [], flow, mastery, game, lam = NG_PQ_L
   }
   const pi = flow.personal && flow.personal.pi ? flow.personal.pi : null;
   ngPqCounts.solves++;
-  const grad = ngFlowAdjoint(K, m, lam, NG_FLOW_H, pi, st.d0).grad;
+  const grad = (yield* ngFlowAdjointSteps(K, m, lam, NG_FLOW_H, pi, st.d0)).grad;
   const head = (k) => Math.max(0, NG_FLOW_MCAP - m[k]), tech = ngPqTech(K), g = new Map();
   // THE PRICER (v1.340.0, BLEND1's reader, F2): a thing's value from this solve's per-deck gradient, worked out when it is
   // READ, so a thing that exists only after the solve (a deck whose cards landed: its "dk#i" placeholders became question
@@ -607,6 +653,6 @@ export function ngPracticeValue({ items = [], flow, mastery, game, lam = NG_PQ_L
     if (c) { if (v > 0) c.valued++; else if (v < 0) c.negative++; else c.zero++; }
     return v;
   };
-  for (const it of items) if (it && it.row == null && !g.has(it.id)) g.set(it.id, price(it, counts));   // new things only, once
+  if (table) for (const it of items) if (it && it.row == null && !g.has(it.id)) g.set(it.id, price(it, counts));   // new things only, once
   return { status: "ok", g, counts, price };
 }

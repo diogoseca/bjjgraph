@@ -257,6 +257,35 @@ for (const touch of [true, false]) {
       expect(got.counts.pending, "nor is one waiting to be").toBe(false)
     })
 
+    // THE WARM-UP IN SLICES (fix-plan-warmup; the orchestrator's ruling, 1 Dec 2026): on a phone slowed 4x the value's warm-up
+    // ran as tasks of 0.24 to 1.2 s (its solves whole, then `ready` building the whole plan, FLOW's weak spots scored again
+    // inside it), and a tap that landed in one waited for it. It now walks the law and FLOW's plies NG_PQ_SLICE ms a task
+    // (practice-queue.src.js `ngPqWarm`), `ready` repaints only an empty session, and the warm-up times every one of its tasks
+    // whole, `ready` included (`ngPracticeCounts().sliceMax`). This player answered one card and owes nothing, so the plan
+    // reaches new material and the value is priced; the CPU is slowed 4x through CDP, as the phone measurements were. The bound:
+    // no task of the warm-up over 50 ms. Positive: values were priced and the work came in more than one slice (a warm-up that
+    // never ran, or ran whole, cannot pass). MUTANTS: NG_PQ_SLICE = Infinity (the walk whole, a task) and `ready` building the
+    // plan again turn it red at "no task of the warm-up ran over 50 ms".
+    test(`the value warms up in slices: no task of it runs over 50 ms on a phone slowed 4x (${touch ? "touch" : "mouse"})`, async ({ page }) => {
+      const { newMaterialFixture } = await import("../../tests/_practice_order_fixture.mjs")
+      const fx = newMaterialFixture(SERVED)
+      await boot(page, fx.day, fx.blob, {}, DEFAULT, "asked")
+      const cdp = await page.context().newCDPSession(page)
+      await cdp.send("Emulation.setCPUThrottlingRate", { rate: 4 })
+      try {
+        await press(page, ".ng-logo", "open the drawer", touch)
+        await press(page, '[data-explore-stats] [data-b="due"]', "the Practice row", touch)
+        await expect.poll(() => page.evaluate(() => { const rt = (window as W).__neural._gameplanRuntime; return !!(rt && rt.ngPracticeCounts().warmed > 0 && !rt.ngPracticeCounts().pending) }),
+          { timeout: 90_000, message: "the value warmed up" }).toBe(true)
+        const c = await page.evaluate(() => (window as W).__neural._gameplanRuntime.ngPracticeCounts())
+        expect(c.solves, "values were priced: the warm-up ran").toBeGreaterThan(0)
+        expect(c.slices, "in more than one task: the counter looked").toBeGreaterThan(1)
+        expect(c.sliceMax, `no task of the warm-up ran over 50 ms (the longest: ${Math.round(c.sliceMax)} ms, of ${c.slices})`).toBeLessThanOrEqual(50)
+      } finally {
+        await cdp.send("Emulation.setCPUThrottlingRate", { rate: 1 })
+      }
+    })
+
     test(`a position the law visits twice is one position on the page, with all its cards (${touch ? "touch" : "mouse"})`, async ({ page }) => {
       const { secondVisitFixture } = await import("../../tests/_practice_order_fixture.mjs")
       const fx = secondVisitFixture(SERVED)
