@@ -98,7 +98,7 @@ description: "Attack the toe hold from Backside 50-50 with precision. Step-by-st
     },
     {
       "@type": "Question",
-      "name": "How should you release the toe hold after your training partner taps?",
+      "name": "Toe Hold, they tap: how do you release it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Stop all rotational pressure immediately upon the tap. Then release your figure-four grip completely before releasing any heel or ankle control. Allow the opponent's foot to return to its natural neutral position without forcing it in any direction. Maintain light contact until your partner signals they are comfortable. Do not release abruptly as this can cause secondary injury from sudden position change. Always check with your partner before resuming training."

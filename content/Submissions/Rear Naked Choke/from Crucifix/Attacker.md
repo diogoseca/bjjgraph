@@ -92,7 +92,7 @@ description: "Complete guide to finishing the Rear Naked Choke from Crucifix. St
     },
     {
       "@type": "Question",
-      "name": "What is the correct forearm placement to ensure a blood choke rather than an air choke?",
+      "name": "Rear Naked Choke: how do you place the forearm for a blood choke?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The crook of the elbow must align with the center of the opponent's throat so that the radius and ulna compress one carotid artery while the bicep compresses the other. If the forearm sits across the front of the trachea, it creates an air choke that is less effective and significantly more dangerous to the training partner. Confirm correct placement by checking that pressure is felt on the sides of the neck, not the front. Adjust by sliding the arm deeper if needed."

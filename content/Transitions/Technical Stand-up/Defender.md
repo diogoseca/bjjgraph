@@ -56,7 +56,7 @@ description: "How to defend against Technical Stand-up in BJJ. Recognition cues,
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "When must you disrupt a technical stand-up, and what changes if you miss that window?",
+      "name": "Technical Stand-up: when must you disrupt theirs?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The critical window is during the hip elevation phase — the 1-2 seconds between when the opponent's hips begin to leave the mat and when their trail leg completes its swing through. During this window, the opponent is committed to the movement but has only two stable base points (posting hand and lead foot), making them structurally vulnerable to forward pressure or base collapse. If you miss this window and the trail leg plants, the opponent now has a strong sprinter stance with full weight on both feet, making them extremely difficult to drive backward and giving them access to defensive sprawls, snap-downs, and counter-attacks."
@@ -64,7 +64,7 @@ description: "How to defend against Technical Stand-up in BJJ. Recognition cues,
     },
     {
       "@type": "Question",
-      "name": "Why is controlling the posting arm the top defensive priority against a technical stand-up?",
+      "name": "Technical Stand-up: why is controlling their posting arm top priority?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The posting arm is the structural keystone of the tripod base — without it, the opponent cannot elevate their hips high enough for the trail leg to swing through, and the entire movement collapses. The posting arm supports approximately 30-40% of body weight during hip elevation, so removing it eliminates the mechanical foundation of the technique. Unlike the lead leg barrier, which primarily blocks your advance, the posting arm is load-bearing and cannot be easily replaced mid-movement. Controlling it early forces the opponent to abort entirely, while controlling the lead leg only partially disrupts the sequence."
@@ -72,7 +72,7 @@ description: "How to defend against Technical Stand-up in BJJ. Recognition cues,
     },
     {
       "@type": "Question",
-      "name": "Your opponent completes a technical stand-up from seated guard: what do you do immediately?",
+      "name": "Technical Stand-up, they complete it from seated guard: what now?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "If the stand-up completes successfully, immediately close distance and re-engage with grips rather than allowing neutral standing at distance. Establish a collar tie or underhook to prevent them from simply disengaging. If you had strong grips before the stand-up, use them to immediately snap down to front headlock or shoot for a takedown while opponent is still finding their balance in the new stance. The worst response is to stand at distance passively — this rewards the stand-up and resets completely. Alternatively, if you are a guard player yourself, consider pulling guard to transition to your own bottom game rather than engaging in a standing battle."
@@ -80,7 +80,7 @@ description: "How to defend against Technical Stand-up in BJJ. Recognition cues,
     },
     {
       "@type": "Question",
-      "name": "How do you tell a committed technical stand-up from a feint set up to bait a sweep?",
+      "name": "Technical Stand-up: what tells you theirs is real, not sweep bait?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "A genuine stand-up shows full commitment: posting hand firmly planted with a supported elbow and active shoulder, hip elevation beginning immediately after posting, and trail leg actively preparing to swing. A feint typically shows posting hand placement without weight commitment, partial hip elevation that stalls, and the opponent's eyes tracking your reaction rather than focused on completing the movement. The key tell is weight transfer — in a real stand-up, the opponent shifts significant weight onto the posting hand and lead foot, which you can feel through your grips. In a feint, weight stays centered on the hips. If you rush forward against a feint, you overcommit and walk into the sweep they actually intended."
@@ -88,7 +88,7 @@ description: "How to defend against Technical Stand-up in BJJ. Recognition cues,
     },
     {
       "@type": "Question",
-      "name": "Which grip combination best stops a technical stand-up from starting in seated guard?",
+      "name": "Seated Guard: which grips best stop their Technical Stand-up starting?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "A cross-collar grip combined with same-side sleeve or wrist control on the arm the opponent intends to post with is the most effective prevention grip. The collar grip breaks their posture and prevents them from sitting fully upright, which is required to establish the posting hand behind their hip. The sleeve grip on the posting arm directly prevents them from placing the hand on the mat. This combination forces them to spend time fighting grips before they can even begin the stand-up sequence, giving you time to advance your passing position. The collar grip is particularly important because even without the sleeve grip, it alone prevents the upright posture needed for effective posting."

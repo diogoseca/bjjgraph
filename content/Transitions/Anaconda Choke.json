@@ -318,7 +318,7 @@
         }
       },
       {
-        "question": "How do you manage energy expenditure during extended anaconda control exchanges?",
+        "question": "Anaconda Control: how do you hold it long without burning out?",
         "answer": "Rely on skeletal structure and body weight rather than muscular squeezing. Keep grip locked but relatively relaxed between submission attempts - constant maximum squeezing exhausts forearms without benefit. Use chest pressure from body positioning rather than pushing with arms. The position energetically favors the attacker because the defender must actively fight both the choke and positional control simultaneously.",
         "answer_line": "Relaxed lock, weight not squeeze",
         "distractors": {
@@ -329,7 +329,8 @@
           "trap": [
             "Open grip to rest forearms"
           ]
-        }
+        },
+        "id": "c77fa924"
       },
       {
         "question": "When should you transition from anaconda to back take instead of continuing the choke attempt?",

@@ -56,7 +56,7 @@ description: "Defend the guard pull from standing in BJJ. Recognition cues, spra
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What are the earliest recognition cues that your opponent is about to pull guard from standing?",
+      "name": "Standing Guard Pull: what are the earliest signs it is coming?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cues are a sudden change in grip configuration — the opponent shifts from active reciprocal hand fighting to committed collar and sleeve grips established simultaneously — combined with their hips beginning to drop backward while their upper body maintains forward connection through pulling tension in the grips. You may also notice their lead foot stepping outside your stance to create the angular descent path. Recognizing these cues within the first half-second provides sufficient time to sprawl, strip grips, or drive forward to counter the pull before it develops."

@@ -100,7 +100,7 @@ description: "Complete attacking guide for the Kimura from Knee Shield Half Guar
     },
     {
       "@type": "Question",
-      "name": "How should you release the Kimura after your training partner taps?",
+      "name": "Kimura, they tap: how do you release it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately stop all rotational pressure the instant the tap is detected. Slowly return the arm toward its neutral position by externally rotating back to the starting alignment. Release the figure-four grip completely and allow your partner to self-assess their shoulder mobility before continuing. Never release suddenly or let the arm spring back uncontrolled, as the momentum can cause injury even after the submission pressure has been removed."

@@ -64,7 +64,7 @@ description: "How to defend and escape the Ten Finger Guillotine from Front Head
     },
     {
       "@type": "Question",
-      "name": "What is the safest way to tap to the Ten Finger Guillotine to prevent injury?",
+      "name": "Ten Finger Guillotine: what is the safest way to tap?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Tap immediately using the clearest available signal—verbal tap (saying 'tap'), physical hand tap on the attacker's body or the mat, or foot tap on the mat. Use multiple signals simultaneously for clarity. Do not wait to see if you can escape once you feel blood flow restriction or lightheadedness beginning. The ten finger grip tightens rapidly and consciousness can be lost within 4-6 seconds of full carotid compression. Tap early in training—there is no benefit to risking unconsciousness."
@@ -72,7 +72,7 @@ description: "How to defend and escape the Ten Finger Guillotine from Front Head
     },
     {
       "@type": "Question",
-      "name": "Why is posture recovery more important than grip fighting when defending the Ten Finger Guillotine?",
+      "name": "Ten Finger Guillotine defense: why does posture beat grip fighting?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The ten finger interlocked grip is the strongest hand configuration in grappling and is nearly impossible to peel once fully established. Fighting the grip directly wastes energy with minimal chance of success. However, recovering posture—driving your spine upright and creating distance between your neck and the attacker's chest—removes the primary compression mechanism regardless of grip strength. With posture recovered, the choke loses leverage even if the grip remains intact."

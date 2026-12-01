@@ -58,7 +58,7 @@ description: "Defend the Ezekiel Choke from closed guard bottom. Recognize sleev
     },
     {
       "@type": "Question",
-      "name": "When should you tap to an Ezekiel Choke rather than continue attempting to defend?",
+      "name": "Ezekiel Choke, defending: when should you stop fighting and tap?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Tap immediately if the blade forearm has crossed your throat, both of the attacker's arms are locked in the closed choking structure, and your attempts to push the forearm away with both hands are failing to create space. Blood chokes can cause unconsciousness in as little as four to six seconds once fully applied. In training, there is no benefit to fighting a fully locked Ezekiel. Tap early, analyze how you missed the setup cues, and focus on earlier prevention next time."

@@ -98,7 +98,7 @@ description: "How to execute Cross Ashi Transition in BJJ. Attacking perspective
     },
     {
       "@type": "Question",
-      "name": "What grip configuration must be maintained throughout the entire transition?",
+      "name": "Moving to Cross Ashi: what grip must you keep the whole way?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "At minimum, one hand must maintain control on opponent's heel or ankle throughout the entire transition. Ideally, a two-hand cup grip on the heel is maintained. Never release both hands to use for balance or repositioning - this creates immediate escape opportunity and eliminates submission threat."

@@ -104,7 +104,7 @@ description: "How to execute Inside Ashi-Garami to Cross Ashi in BJJ. Attacking 
     },
     {
       "@type": "Question",
-      "name": "What grip configuration must be maintained throughout the entire transition?",
+      "name": "Moving to Cross Ashi: what grip must you keep the whole way?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "At minimum, one hand must maintain control on opponent's heel or ankle throughout the entire transition. Ideally, a two-hand cup grip with palm across Achilles and fingers toward toes is maintained. Never release both hands for balance or repositioning as this eliminates submission threat and creates immediate escape opportunity."

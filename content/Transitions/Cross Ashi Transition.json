@@ -265,7 +265,7 @@
         }
       },
       {
-        "question": "What grip configuration must be maintained throughout the entire transition?",
+        "question": "Moving to Cross Ashi: what grip must you keep the whole way?",
         "answer": "At minimum, one hand must maintain control on opponent's heel or ankle throughout the entire transition. Ideally, a two-hand cup grip on the heel is maintained. Never release both hands to use for balance or repositioning - this creates immediate escape opportunity and eliminates submission threat.",
         "answer_line": "One hand on heel at all times",
         "distractors": {
@@ -276,7 +276,8 @@
           "trap": [
             "Post both hands to stay balanced"
           ]
-        }
+        },
+        "id": "c0dd77aa"
       },
       {
         "question": "How do you recognize when Cross Ashi offers better finishing angles than staying in Ushiro?",

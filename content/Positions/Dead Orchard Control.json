@@ -634,7 +634,7 @@
   },
   "flashcards_position": [
     {
-      "question": "Dead Orchard Control (position): What matters when you break posture first?",
+      "question": "Dead Orchard Control: what must you do before your legs climb?",
       "answer": "Bring the shoulders close before climbing the legs; reaching for a distant head leaves the guard loose.",
       "answer_line": "Break posture first",
       "distractors": {
@@ -645,10 +645,11 @@
         "trap": [
           "Force a trapped joint to move"
         ]
-      }
+      },
+      "id": "66d6e724"
     },
     {
-      "question": "Dead Orchard Control (position): What matters when you enclose both arms?",
+      "question": "Dead Orchard Control: what must your high leg triangle do?",
       "answer": "Confirm that both shoulders remain inside the high leg triangle rather than treating a one-arm triangle as Dead Orchard.",
       "answer_line": "Enclose both arms",
       "distractors": {
@@ -659,10 +660,11 @@
         "trap": [
           "Force a trapped joint to move"
         ]
-      }
+      },
+      "id": "04338bd6"
     },
     {
-      "question": "Dead Orchard Control (position): What matters when you keep the knee supported?",
+      "question": "Dead Orchard Control, moving your foot: what do you look after?",
       "answer": "Turn the hips and bring the knee toward the torso instead of hauling the foot across a fixed knee.",
       "answer_line": "Keep the knee supported",
       "distractors": {
@@ -673,10 +675,11 @@
         "trap": [
           "Force a trapped joint to move"
         ]
-      }
+      },
+      "id": "0a8c9bca"
     },
     {
-      "question": "Dead Orchard Control (position): What matters when you control an elbow?",
+      "question": "Dead Orchard Control, they expose an arm: what do you do with it?",
       "answer": "Hold an exposed arm without straightening it to its limit; leg control should carry the posture work.",
       "answer_line": "Control an elbow",
       "distractors": {
@@ -687,10 +690,11 @@
         "trap": [
           "Force a trapped joint to move"
         ]
-      }
+      },
+      "id": "0a1e1346"
     },
     {
-      "question": "Dead Orchard Control (position): What matters when you follow the shoulder line?",
+      "question": "Dead Orchard Control, they pull away: what do your hips track?",
       "answer": "Adjust the hip angle if the opponent starts withdrawing a shoulder, and recover guard if the enclosure opens.",
       "answer_line": "Follow the shoulder line",
       "distractors": {
@@ -701,10 +705,11 @@
         "trap": [
           "Force a trapped joint to move"
         ]
-      }
+      },
+      "id": "1cb57147"
     },
     {
-      "question": "Dead Orchard Control (position): What matters when you release before loading?",
+      "question": "Dead Orchard Control, tap, pain or unsafe stack: what do you do?",
       "answer": "Uncross the legs and let the arm go immediately on a tap, pain, or unsafe stacking pressure.",
       "answer_line": "Release before loading",
       "distractors": {
@@ -715,7 +720,8 @@
         "trap": [
           "Force a trapped joint to move"
         ]
-      }
+      },
+      "id": "e0fcbbf3"
     },
     {
       "question": "Dead Orchard Control (position): What configuration must exist before this sequence?",

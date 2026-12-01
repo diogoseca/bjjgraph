@@ -56,7 +56,7 @@ description: "Learn to defend and escape the Bow and Arrow Choke from back contr
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What are the earliest recognition cues that a Bow and Arrow Choke is being set up from back control?",
+      "name": "Bow and Arrow, defending the back: what is the earliest warning sign?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cues are the attacker's top seatbelt hand releasing from the harness to reach toward the far collar, a lateral hip shift as they begin sliding to the choking side, and the sensation of collar material being gathered or fed across the front of your neck. Recognizing these cues allows you to begin defensive grip fighting before the collar is locked, which is the most effective defensive window."
@@ -64,7 +64,7 @@ description: "Learn to defend and escape the Bow and Arrow Choke from back contr
     },
     {
       "@type": "Question",
-      "name": "When should you tap to the Bow and Arrow Choke, and what tap signals should you use?",
+      "name": "Bow and Arrow Choke: when should you tap?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Tap immediately when you feel effective blood restriction to the brain, indicated by dimming vision, lightheadedness, or a tightening sensation in your head. Do not wait to see if you can escape once the choke is fully locked and applied from the perpendicular position. Use clear signals: tap your hand on the attacker's body or the mat repeatedly, tap your foot on the mat, or verbally say tap. In training, err on the side of tapping early to prevent loss of consciousness."
@@ -72,7 +72,7 @@ description: "Learn to defend and escape the Bow and Arrow Choke from back contr
     },
     {
       "@type": "Question",
-      "name": "Why is the transition phase when the attacker releases a hook the best defensive window?",
+      "name": "Bow and Arrow, they drop a hook: what does that give your escape?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When the attacker releases one hook to reach for the far leg, their lower body control is temporarily reduced from two hooks to one. This creates a window where your hip movement is less restricted, making it possible to turn into the attacker and recover guard. Once both grips are established and the attacker reaches the perpendicular finishing position, their mechanical advantage is overwhelming and escape becomes extremely difficult. The hook release is often your last realistic opportunity for a successful escape."
@@ -80,7 +80,7 @@ description: "Learn to defend and escape the Bow and Arrow Choke from back contr
     },
     {
       "@type": "Question",
-      "name": "The bow and arrow collar grip is locked and you cannot strip it — what body position do you take?",
+      "name": "Bow and Arrow, grip locked and you can't strip it: how do you defend?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Curl your body forward into a compact ball with knees drawn toward your chest, chin tucked firmly to your sternum, and both hands controlling the choking wrist with a two-on-one grip. This shortened body position reduces the attacker's bow-and-arrow leverage by denying the extension they need to generate maximum compression. Simultaneously use hip movement to prevent the attacker from establishing the perpendicular angle. Never bridge or extend your spine, as this assists the attacker's finishing mechanics."

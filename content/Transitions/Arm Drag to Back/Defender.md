@@ -56,7 +56,7 @@ description: "How to defend against Arm Drag to Back in BJJ. Recognition cues, d
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest point in the arm drag sequence where defensive intervention is most effective?",
+      "name": "Arm Drag, defending: what is the earliest way to shut it down?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest and most effective intervention point is at the grip establishment phase, before the attacker has secured both the wrist grip and the triceps grip. By denying the two-point grip control through elbow retraction and active hand fighting, you prevent the attacker from generating the diagonal pulling force needed to cross your arm past your centerline. Once both grips are secured and the pull begins, your defensive options narrow significantly and require more energy to execute."
@@ -64,7 +64,7 @@ description: "How to defend against Arm Drag to Back in BJJ. Recognition cues, d
     },
     {
       "@type": "Question",
-      "name": "Defending a partial arm drag, why turn into the attacker instead of away?",
+      "name": "Partial Arm Drag, you're defending: which way do you turn?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Turning away from the attacker exposes more of your back and accelerates their circular path to back control, essentially completing their rotation for them. Turning into the attacker forces them back to a front-facing position where their angular advantage is neutralized. Your crossface and forward drive can collapse their guard structure and create a scramble that favors you since their hooks are disengaged during the rotation attempt. Additionally, turning in keeps you facing the attacker so you can see and defend any subsequent attacks."
@@ -72,7 +72,7 @@ description: "How to defend against Arm Drag to Back in BJJ. Recognition cues, d
     },
     {
       "@type": "Question",
-      "name": "How does the whizzer counter work against the arm drag, and what is its primary risk?",
+      "name": "Arm Drag, you counter with a whizzer: how does it stop them?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The whizzer establishes an overhook connection on the dragged arm that physically blocks the attacker's rotational path around your body. By driving your hip into theirs and clamping down with the overhook, you create a fixed point that prevents them from circling to your back. The primary risk is that a high or lazy whizzer without accompanying hip pressure can be exploited through a duck under, where the attacker dives beneath your whizzer arm to access back control from the opposite side. The whizzer must be accompanied by aggressive hip-to-hip contact and shoulder pressure to be effective."
@@ -80,7 +80,7 @@ description: "How to defend against Arm Drag to Back in BJJ. Recognition cues, d
     },
     {
       "@type": "Question",
-      "name": "What weight distribution error makes you most vulnerable to the arm drag from butterfly guard top?",
+      "name": "Butterfly Guard top: what weight mistake most invites the arm drag?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Excessive forward weight commitment is the primary weight distribution error. When you lean forward into the opponent's butterfly hooks and extend your arms for grips, your center of mass shifts anterior to your base of support. This forward loading provides the exact momentum vector the attacker needs to pull you off balance with the diagonal arm drag. A balanced or slightly rear-weighted distribution allows you to retract your arms quickly and square your shoulders before the attacker can cross your arm past your centerline."

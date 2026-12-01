@@ -937,7 +937,7 @@
   },
   "flashcards_position": [
     {
-      "question": "What leg configuration defines Technical Mount and gives it the alternate name S-mount?",
+      "question": "Technical Mount: what leg setup defines it?",
       "answer": "Technical Mount is an asymmetric mount where the top player steps one leg up so its shin runs across or above the opponent's head or shoulder line, while the other leg stays hooked underneath near the armpit or hip. Viewed from the side, the posted stepped-up leg and the tucked inside leg form an S shape, which is why the position is also called S-mount. This trades the symmetrical two-knee base of regular mount for a stepped-leg structure oriented around one of the opponent's arms. The defining feature is that leg placement, not chest pressure alone, dictates the position's geometry.",
       "answer_line": "One leg stepped up, S-shaped legs",
       "distractors": {
@@ -948,7 +948,8 @@
         "trap": [
           "Both legs crossed behind back"
         ]
-      }
+      },
+      "id": "40859a7f"
     },
     {
       "question": "Why does the stepped-over leg make a single isolated arm the organizing center of Technical Mount?",

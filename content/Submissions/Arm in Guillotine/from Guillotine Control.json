@@ -314,7 +314,7 @@
         }
       },
       {
-        "question": "How should you adjust your grip when the opponent's arm becomes trapped inside the guillotine?",
+        "question": "Arm-In Guillotine, their arm is trapped: how do you adjust your grip?",
         "answer": "Rather than attempting to remove the trapped arm, immediately adjust your grip deeper so the blade of your wrist or forearm sits directly against the near-side carotid artery. Clasp your hands in a palm-to-palm or gable grip behind the opponent's head near the crown of their skull. Pull your choking elbow tight against your ribs to eliminate any space between your arm and their neck. The trapped arm now serves as a compression wedge against the far-side carotid.",
         "safety_critical": false,
         "answer_line": "Wrist blade deep, gable grip",
@@ -326,10 +326,11 @@
           "trap": [
             "Release grip to reset position"
           ]
-        }
+        },
+        "id": "7560f10b"
       },
       {
-        "question": "What physical signs indicate your opponent is close to tapping to the arm-in guillotine?",
+        "question": "Arm-In Guillotine: what physical signs show they are close to tapping?",
         "answer": "Signs include rapid facial color change (reddening then potential purple discoloration), increased desperation in escape attempts, weakening of defensive hand fighting, audible breathing changes or gurgling sounds, and involuntary body tension followed by sudden relaxation. The most critical sign is the opponent going limp, which indicates loss of consciousness rather than a tap. Release immediately if you observe any sudden change in muscle tone or responsiveness.",
         "safety_critical": true,
         "answer_line": "Face reddening, frantic escapes",
@@ -341,7 +342,8 @@
           "trap": [
             "Hips walking away means near tap"
           ]
-        }
+        },
+        "id": "61ffb7de"
       },
       {
         "question": "What must be established before finishing the arm-in guillotine from guillotine control?",
@@ -389,7 +391,7 @@
         }
       },
       {
-        "question": "At what point during the arm-in guillotine execution is escape most difficult for the defender?",
+        "question": "Arm-In Guillotine, finishing: when is their escape hardest?",
         "answer": "Escape becomes extremely difficult once the attacker has closed all gaps between the choking arm and torso, established the body angle toward the choking side, and engaged hip pressure forward. At this point the defender has no arm to hand fight, limited posturing ability, and the compression is structural rather than muscular. The critical threshold is when the attacker's forearm blade seats fully against the carotid and the angle eliminates any slack in the choking loop—from this point, even small increases in pressure produce submission.",
         "safety_critical": false,
         "answer_line": "Gaps closed, angle set, hips in",
@@ -401,10 +403,11 @@
           "trap": [
             "Wait until fully locked to defend"
           ]
-        }
+        },
+        "id": "82593e88"
       },
       {
-        "question": "What safety precautions are essential when training the arm-in guillotine in the gym?",
+        "question": "Arm-In Guillotine in the gym: how do you apply it safely?",
         "answer": "Always apply pressure progressively over 3-5 seconds rather than explosively. Monitor your partner continuously for tap signals including hand taps, foot taps, verbal taps, and signs of distress. The arm-in variation can cause unconsciousness in under 5 seconds of full bilateral compression, so release immediately upon any signal. Ensure your partner's free hand is accessible for tapping. Never hold the submission after a tap, and always check your partner's alertness before resuming training.",
         "safety_critical": true,
         "answer_line": "Progressive pressure, watch for taps",
@@ -416,10 +419,11 @@
           "trap": [
             "Pin the free arm and squeeze hard"
           ]
-        }
+        },
+        "id": "d5cac993"
       },
       {
-        "question": "How do you set up the arm-in guillotine in competition when opponents are actively defending?",
+        "question": "Arm-In Guillotine: how do you set it up in competition if they defend?",
         "answer": "In competition, the arm-in opportunity commonly arises during sprawl defense when the opponent shoots and leaves their arm inside during head-and-arm contact. Deliberately bait the arm-in by leaving slight space that invites the opponent to swim their arm inside your standard guillotine grip. You can also create the setup from front headlock by threatening the standard guillotine to force hand fighting, then trapping the arm when it enters the space. Chain the arm-in with standard guillotine and high elbow variations to create a multi-threat system.",
         "safety_critical": false,
         "answer_line": "Bait the arm in during sprawl",
@@ -431,7 +435,8 @@
           "trap": [
             "Jump guard to force the finish"
           ]
-        }
+        },
+        "id": "4d5b7c93"
       },
       {
         "question": "Their trapped arm starts sliding out of your arm-in guillotine from guillotine control—what now?",
@@ -556,7 +561,7 @@
         }
       },
       {
-        "question": "When should you tap to the arm-in guillotine to prevent injury?",
+        "question": "Arm-In Guillotine on you: when should you tap to avoid injury?",
         "answer": "Tap immediately when you feel bilateral compression on both carotid arteries with no viable escape path available. Warning signs requiring immediate tap include darkening vision, ringing ears, a feeling of lightheadedness, or the sensation that the choke is fully locked with no remaining space to relieve pressure. In training, there is no benefit to waiting until the last second—the arm-in guillotine can produce unconsciousness in under 5 seconds. Tap early and learn from the position rather than risking a blackout.",
         "safety_critical": true,
         "answer_line": "Tap once locked with no escape",
@@ -568,7 +573,8 @@
           "trap": [
             "Jump to guard and ride it out"
           ]
-        }
+        },
+        "id": "aae9ac37"
       },
       {
         "question": "Caught in an arm-in guillotine from guillotine control, what is your highest-priority defense?",
@@ -601,7 +607,7 @@
         }
       },
       {
-        "question": "What is the key mechanical principle behind escaping the arm-in guillotine?",
+        "question": "Arm-In Guillotine: what is the key mechanic for escaping it?",
         "answer": "The arm-in guillotine relies on a closed loop around the neck with the trapped arm acting as a compression wedge. The mechanical escape principle is to break the loop's geometry by creating rotational space through body turning rather than linear pulling. By turning your body toward the trapped arm side, you change the angle of your shoulder and arm relative to the loop, allowing the arm to slide free along the path of least resistance. Simultaneously, posturing or driving forward opens the compression angle, reducing the force applied to the carotid arteries.",
         "safety_critical": false,
         "answer_line": "Turn body to unwind the loop",
@@ -613,7 +619,8 @@
           "trap": [
             "Yank your head back hard"
           ]
-        }
+        },
+        "id": "4d0b2330"
       }
     ],
     "training_progressions": [

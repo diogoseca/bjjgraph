@@ -56,7 +56,7 @@ description: "Learn to prevent and counter the Heel Drag Escape from mount. Foot
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What foot positioning prevents the heel drag escape from being initiated?",
+      "name": "Heel Drag: what foot position stops it from getting started?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Keep your feet tucked tight against the opponent's hips with toes curled under rather than flat on the mat. Positioning feet close to the opponent's body reduces the angle available for their heel to hook over your ankle. Alternatively, drive your knees wide and maintain pressure through the balls of your feet rather than flat foot placement, which keeps your ankles elevated and inaccessible to the hooking motion."
@@ -64,7 +64,7 @@ description: "Learn to prevent and counter the Heel Drag Escape from mount. Foot
     },
     {
       "@type": "Question",
-      "name": "How do you distinguish a heel drag setup from a standard bridge escape attempt?",
+      "name": "Heel Drag setup: what sets it apart from a standard bridge escape?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The heel drag setup involves subtle lateral leg movement and a controlled directional hip bump rather than the explosive upward hip thrust of a bridge-based upa. Watch for the opponent's feet moving toward your ankles rather than planting flat for a vertical bridge. The preceding hip bump is typically smaller and directed toward one side, and the opponent's arms maintain hip-level frames rather than attempting to trap your arm and leg for a bridge reversal."
@@ -72,7 +72,7 @@ description: "Learn to prevent and counter the Heel Drag Escape from mount. Foot
     },
     {
       "@type": "Question",
-      "name": "Escaping mount, when should you switch to technical mount instead of fighting a heel drag?",
+      "name": "Heel Drag on your mount: when do you switch to technical mount?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Transition when the opponent's heel has partially caught your foot and their legs are actively closing. Rather than fighting to extract your foot from an increasingly tight entanglement, use the leg activity and space to insert your far hook behind their body. This converts their successful escape attempt into a more dominant position for you and threatens back control. The decision point is roughly one second after the heel catches; if you cannot free your foot in that window, transition immediately."
@@ -80,7 +80,7 @@ description: "Learn to prevent and counter the Heel Drag Escape from mount. Foot
     },
     {
       "@type": "Question",
-      "name": "What is your immediate priority when you feel your foot being hooked during a heel drag attempt?",
+      "name": "Heel Drag, they hook your foot: what is your first priority?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The immediate priority is to lift the threatened foot off the mat and drive that knee upward toward the opponent's armpit. Speed is critical because once the heel catches and the opponent begins the inward drag, the entanglement becomes progressively harder to break. Secondary priority is driving heavy downward hip pressure with your posted leg to flatten the opponent and eliminate their ability to close their legs around your trapped leg."

@@ -3,8 +3,9 @@
 // A card's progress (its grade `stage`, its schedule `srs`, the undelivered-answer journal, its place among the decks that
 // share it) is filed under its KEY: `k` when the wire carries one, else the FNV-1a of its question. The emitter writes `k`
 // only for a card whose authored `id` differs from its question's hash: a card whose question was reworded, keeping the
-// key of the text it replaced. No content file carries an id yet, so every key is the text's hash, as before (proved on the
-// whole corpus in the PR: the wire byte-identical, and 100 seeded records read and written identically).
+// key of the text it replaced. When this shipped no content file carried an id, so every key was the text's hash (proved on
+// the whole corpus in the PR: the wire byte-identical, and 100 seeded records read and written identically); since SHARE1
+// and WORD1 B1/B2 (v1.336.0 on) reworded real cards carry ids, so a real card on the wire may carry `k`.
 //   1. ONE RULE, THREE PLACES: the app's `cardKey`, the knowledge law's `ngKnowledgeCardKey` and the emitter's `_card_key`
 //      give every card the same key (real cards from the wire, and cards with a `k`).
 //   2. PROOF 2: a shared card graded on its old text, then reworded on the wire WITH its key: on this build it keeps its
@@ -105,7 +106,12 @@ test("one rule in three places: the app's cardKey, the law's ngKnowledgeCardKey 
   assert.deepEqual(app, law, "the app and the law");
   assert.deepEqual(app, JSON.parse(py.stdout), "the app and the emitter");
   assert.deepEqual(app.slice(real.length), ["0badc0de", H(NEW), "1234abcd"], "a card's k is its key");
-  assert.deepEqual(app.slice(0, real.length), real.map((c) => H(c.q)), "a card with no k: its question's hash, as before");
+  // the real cards, split by whether the wire gives them a `k` (WORD1 B2 rewords some of this sample): the claim for each half
+  // is the rule's own, with a floor so the no-k half can never pass empty
+  const pairs = real.map((c, i) => [c, app[i]]), bare = pairs.filter(([c]) => c.k === undefined), keyedReal = pairs.filter(([c]) => c.k !== undefined);
+  assert.ok(bare.length > 100, `premise: real cards with no k read (${bare.length})`);
+  assert.deepEqual(bare.map(([, k]) => k), bare.map(([c]) => H(c.q)), "a card with no k: its question's hash, as before");
+  assert.deepEqual(keyedReal.map(([, k]) => k), keyedReal.map(([c]) => c.k), "a real card's k is its key");
   // the text-taking callers (rails, the journeys) still read a text as its hash
   assert.equal(probe.cardKey(S.c.q), H(S.c.q));
   assert.equal(ngKnowledgeCardKey(S.c.q), H(S.c.q));

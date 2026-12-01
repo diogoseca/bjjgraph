@@ -62,7 +62,7 @@ description: "Complete guide to defending the Old School Sweep from half guard t
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What are the earliest recognition cues that the Old School Sweep is being initiated?",
+      "name": "Old School Sweep: what is the earliest sign they are starting it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cues are the opponent turning to their side toward the underhook rather than staying flat, increased lockdown tension with rhythmic pumping extensions, and their head control arm pulling your head down while the underhook tightens. The side angle is the most critical indicator—once they have their shoulder positioned under your center of gravity with tight connection, the sweep is imminent. Recognizing and responding to the side angle before the sweep develops is far more effective than trying to stop a sweep already in motion."
@@ -70,7 +70,7 @@ description: "Complete guide to defending the Old School Sweep from half guard t
     },
     {
       "@type": "Question",
-      "name": "How should you distribute your weight to maximize sweep resistance from Old School top?",
+      "name": "Old School, top: how do you place your weight to resist the sweep?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Drive your weight forward and downward through your chest into the opponent's sternum, keeping hips low and heavy against their hips. Your crossface shoulder should create uncomfortable pressure across their face and neck. The free leg posts wide with knee out at 45 degrees for base. Weight should come from body positioning and gravity rather than muscular effort—this creates sustainable pressure that exhausts the bottom player while conserving your own energy for defensive adjustments."
@@ -78,7 +78,7 @@ description: "Complete guide to defending the Old School Sweep from half guard t
     },
     {
       "@type": "Question",
-      "name": "They have deep underhook, head control and tight lockdown: your top-priority defensive action?",
+      "name": "Old School, their deep underhook, head control, lockdown: what first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Your highest priority is driving the whizzer deep and clamping your elbow tight to your body to control their underhooking arm's rotation. Simultaneously increase crossface pressure dramatically to turn their head away and prevent them from maintaining the side angle. The whizzer is priority because it directly addresses the rotational lever that powers the sweep. Without controlling the underhook, crossface and base alone will eventually fail against a committed sweep attempt."
@@ -94,7 +94,7 @@ description: "Complete guide to defending the Old School Sweep from half guard t
     },
     {
       "@type": "Question",
-      "name": "If you successfully defend the Old School Sweep, what offensive opportunity opens up?",
+      "name": "Old School Sweep defended: what attacking chance opens up for you?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Successfully defending the sweep often creates passing opportunities because the bottom player has committed energy and position to an attack that failed. Their lockdown may loosen as they fatigue, their underhook may become shallow, or they may transition to deep half guard which creates different passing angles. The most direct opportunity is advancing to side control through a knee slice or smash pass while the bottom player recovers from the failed sweep attempt and resets their controls."
@@ -102,7 +102,7 @@ description: "Complete guide to defending the Old School Sweep from half guard t
     },
     {
       "@type": "Question",
-      "name": "What are the first three warning signs they are setting up the Old School Sweep on you?",
+      "name": "Old School Sweep setup: what are the first warning signs, in order?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "First, you feel the lockdown tighten on your trapped leg with active extension tension. Second, the opponent begins fighting aggressively for an underhook on one side while turning onto their side. Third, their free arm reaches for your head, attempting to wrap around and pull your posture down. Recognizing this sequence early allows you to intervene at the underhook stage before all three controls are established, which is far easier than defending a fully loaded sweep."

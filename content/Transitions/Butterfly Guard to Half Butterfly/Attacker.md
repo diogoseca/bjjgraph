@@ -74,7 +74,7 @@ description: "How to execute the Transition to Half Butterfly in BJJ. Systematic
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why must you establish upper body control before attempting to clear a butterfly hook?",
+      "name": "Butterfly Guard to Half Butterfly: why control the upper body first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Upper body control prevents the opponent from using your weight shift during the clearing sequence as a trigger for sweeps. Without a crossface, collar grip, or underhook controlling their posture and movement, the bottom player can turn into you, establish dominant grips, and redirect your forward momentum into a sweep. The upper body control also prevents them from scooting their hips to maintain hook depth as you attempt to clear."

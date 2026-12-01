@@ -90,7 +90,7 @@ description: "Learn to execute the Rear Naked Choke from Harness. Step-by-step g
     },
     {
       "@type": "Question",
-      "name": "What is the correct forearm placement to ensure a blood choke rather than an air choke?",
+      "name": "Rear Naked Choke: how do you place the forearm for a blood choke?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The blade of the wrist (the bony edge of the radius) should contact one carotid artery while the bicep contacts the other. The crook of the elbow must be centered directly under the chin, creating a V-shaped pocket around the trachea that avoids windpipe compression. If you feel your forearm bone pressing against the front of the throat, you are on the trachea and must adjust laterally. The forearm should angle slightly so the radius targets the side of the neck, not the front."

@@ -56,7 +56,7 @@ description: "How to defend against Frame and Shrimp to Guard in BJJ. Maintain l
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What are the two mechanisms you must address to prevent Frame and Shrimp to Guard?",
+      "name": "Frame and Shrimp to Guard: what two things can stop it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "You must address both the framing structure and the hip escape motion. The frames (shoulder frame and hip frame) prevent you from following their movement, while the shrimp creates the lateral space needed for leg extraction. Eliminating either mechanism defeats the escape—collapsing frames means the shrimp cannot generate separation, while eliminating hip space means frames alone accomplish nothing."
@@ -64,7 +64,7 @@ description: "How to defend against Frame and Shrimp to Guard in BJJ. Maintain l
     },
     {
       "@type": "Question",
-      "name": "You feel your opponent's forearm pressing against your shoulder—what is your immediate response?",
+      "name": "Leg Drag, their forearm presses your shoulder: what do you do now?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Drive your shoulder weight forward and slightly past their forearm before they can align the frame with their skeleton. Simultaneously increase your crossface pressure to limit their ability to establish the secondary hip frame. You have approximately one to two seconds before the frame becomes structural and much harder to collapse. Acting on the first frame prevents the escape structure from completing."
@@ -72,7 +72,7 @@ description: "How to defend against Frame and Shrimp to Guard in BJJ. Maintain l
     },
     {
       "@type": "Question",
-      "name": "They shrimp explosively out of your leg drag — chase the leg or transition?",
+      "name": "Leg Drag, they explosively shrimp away: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Transition rather than chase. If a single explosive shrimp creates meaningful separation, trying to re-establish leg drag control from the new distance is a losing proposition—they will chain additional shrimps while you chase. Instead, immediately release the leg and drive into side control consolidation before they can insert a knee or establish guard. Converting to side control preserves your dominant position."
@@ -80,7 +80,7 @@ description: "How to defend against Frame and Shrimp to Guard in BJJ. Maintain l
     },
     {
       "@type": "Question",
-      "name": "Why is maintaining hip-level pressure more important than upper body pressure against this escape?",
+      "name": "Frame and Shrimp: why does hip pressure beat upper body pressure?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The shrimp motion generates space at the hip line, not at the chest. Upper body pressure that is positioned too high leaves the hip area unweighted, which is exactly where the bottom player needs freedom of movement. By keeping your chest driving into their near hip with low weight distribution, you directly oppose the shrimping force at its point of origin and make leg extraction mechanically impossible."
@@ -88,7 +88,7 @@ description: "How to defend against Frame and Shrimp to Guard in BJJ. Maintain l
     },
     {
       "@type": "Question",
-      "name": "How long should you maintain leg drag control before transitioning to a consolidated position?",
+      "name": "Leg Drag: how long do you hold it before moving to a pin?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Leg drag control should be treated as a 3-5 second transitional window, not a holding position. Within that time, you should be actively advancing to side control, mount, or back take. Staying longer invites the frame and shrimp escape as the bottom player reads your position and establishes their defensive structure. The longer you hold without advancing, the higher the probability of a successful escape."

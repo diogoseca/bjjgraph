@@ -68,7 +68,7 @@ description: "How to execute Mount Control in BJJ. Attacking perspective with se
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the primary difference between Mount Control and Consolidate Mount?",
+      "name": "Mount: what mainly sets Mount Control apart from Consolidate Mount?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Consolidate Mount is the initial process of securing mount after achieving it - settling weight, inserting grapevines, and eliminating initial frames. Mount Control is the ongoing maintenance against active escape attempts throughout the position. Consolidation happens once; control is continuous. You consolidate first, then control."
@@ -76,7 +76,7 @@ description: "How to execute Mount Control in BJJ. Attacking perspective with se
     },
     {
       "@type": "Question",
-      "name": "Your mounted opponent loads to their right side to bridge: what do you do before they explode?",
+      "name": "Mount, they load their right side: what do you do before they bridge?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Post your right hand wide on the mat to their right side and shift your hips slightly right to load that base. As they bridge, sprawl your hips back while keeping the post firm. This preemptive positioning means their bridge pushes into your strongest base rather than catching you off-balance."
@@ -92,7 +92,7 @@ description: "How to execute Mount Control in BJJ. Attacking perspective with se
     },
     {
       "@type": "Question",
-      "name": "How do grapevine hooks contribute to Mount Control beyond preventing bridges?",
+      "name": "Mount grapevines: what do they do beyond stopping bridges?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Grapevines control your opponent's entire lower body, not just bridges. They prevent hip escapes by limiting hip rotation, reduce the power of any upper body movements by eliminating leg drive, and create a psychological sense of trapped helplessness that accelerates defensive fatigue. They also allow you to stretch your opponent's spine slightly, reducing their core stability."
@@ -100,7 +100,7 @@ description: "How to execute Mount Control in BJJ. Attacking perspective with se
     },
     {
       "@type": "Question",
-      "name": "Your mounted opponent chains bridge into hip escape: how do you break the chain?",
+      "name": "Mount, they chain a bridge into a hip escape: how do you break it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "After countering the bridge, don't fully re-settle your weight before the hip escape comes. Instead, keep your blocking knee on their hip and maintain sprawled hips until they commit to abandoning the hip escape. Only then re-establish full mount pressure. The key is recognizing that re-centering too quickly invites the chain; stay in counter-position longer than feels necessary."
@@ -108,7 +108,7 @@ description: "How to execute Mount Control in BJJ. Attacking perspective with se
     },
     {
       "@type": "Question",
-      "name": "When is it appropriate to transition from Mount Control to attacking submissions?",
+      "name": "Mount Control: when should you start attacking submissions?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Attack when: your opponent's escape attempts have lost power and coordination (indicating fatigue), they've stopped attempting escapes (resigned defense), you've achieved high mount with their arms controlled, or their defensive movement has created an obvious opening like an extended arm. Never attack while actively countering an escape attempt - finish the counter first, then attack."

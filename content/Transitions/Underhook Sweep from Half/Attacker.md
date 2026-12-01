@@ -68,7 +68,7 @@ description: "How to execute Underhook Sweep from Half in BJJ. Attacking perspec
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why is creating a 45-degree angle essential before executing the underhook sweep?",
+      "name": "Underhook Sweep: what is the main reason to angle 45 degrees first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The angle creates mechanical advantage by positioning your body perpendicular to your opponent's center of gravity rather than directly underneath them. This allows you to sweep them over your body using leverage instead of attempting to lift their full weight vertically, which would be inefficient and require excessive strength. The angle also positions your underhook arm at the optimal trajectory for driving upward and forward."
@@ -76,7 +76,7 @@ description: "How to execute Underhook Sweep from Half in BJJ. Attacking perspec
     },
     {
       "@type": "Question",
-      "name": "What is the primary purpose of controlling your opponent's far hip during the underhook sweep?",
+      "name": "Underhook Sweep: what is the main job of your far hip control?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Controlling the far hip stops your opponent from posting their far leg out for base, the most common defense against this sweep. By pulling the far hip toward you, you restrict their ability to extend that leg for support while also helping to load their weight onto the sweeping trajectory. This grip essentially removes one of their primary defensive options before they can employ it."
@@ -84,7 +84,7 @@ description: "How to execute Underhook Sweep from Half in BJJ. Attacking perspec
     },
     {
       "@type": "Question",
-      "name": "They whizzer hard and start flattening you in half guard bottom: what adjustments do you make?",
+      "name": "Half Guard bottom, hard whizzer flattening you: how do you adjust?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When caught in a strong whizzer that is flattening you, you should not fight the whizzer with strength. Instead, redirect to techniques where the whizzer becomes a liability: transition to the Old School Sweep by posting on your free hand and extending the trapped leg outward, enter deep half guard by sliding your head under their hips where the whizzer loses leverage, or use the whizzer pressure itself to climb up their back for a back take by maintaining your underhook and inserting your bottom hook as they overcommit to the overhook."
@@ -100,7 +100,7 @@ description: "How to execute Underhook Sweep from Half in BJJ. Attacking perspec
     },
     {
       "@type": "Question",
-      "name": "Why must the underhook be maintained throughout the entire sweep and into top position?",
+      "name": "Underhook Sweep: what does keeping the underhook into top mainly stop?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Keeping the underhook the entire time prevents your opponent from framing, turning away, or escaping during the transition to top. If you release the underhook too early, your opponent can use the scramble to recover guard or escape to neutral position. The underhook that initiates the sweep should be the same connection that controls them as you establish side control, creating a seamless chain of control from bottom to top position."

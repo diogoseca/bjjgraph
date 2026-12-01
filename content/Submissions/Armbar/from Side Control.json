@@ -593,7 +593,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the earliest cue of an armbar from side control, and what is your immediate response?",
+        "question": "Armbar, they leave the crossface to grab your wrist: what do you do?",
         "answer": "The earliest cue is when the attacker releases their crossface to begin controlling your near wrist or forearm, often accompanied by a weight shift toward your head. Your immediate response should be to pull your elbow tight to your ribs, denying the arm isolation. If you can prevent the arm from being separated from your body, the armbar sequence cannot proceed. This is your highest-percentage defensive window.",
         "safety_critical": false,
         "answer_line": "Pull elbow tight to ribs",
@@ -605,10 +605,11 @@
           "trap": [
             "Post that arm flat on the mat"
           ]
-        }
+        },
+        "id": "459718da"
       },
       {
-        "question": "Why is turning into the attacker during the step-over the most effective defensive action?",
+        "question": "Armbar, they step over your head: what is your best defense?",
         "answer": "Turning into the attacker prevents them from establishing the perpendicular position needed to finish the armbar. When you turn toward them, your body rotates to face them, which denies the angle their hips need to create the extension fulcrum. Additionally, turning in can transition you toward half guard recovery or even create back-take opportunities if the attacker overcommits to the step-over. The attacker needs you flat on your back to complete the submission.",
         "safety_critical": false,
         "answer_line": "Turn into attacker, deny angle",
@@ -620,10 +621,11 @@
           "trap": [
             "Roll away from the pressure"
           ]
-        }
+        },
+        "id": "223e9994"
       },
       {
-        "question": "Caught in a finished armbar, what immediate action prevents the finish and what must follow it?",
+        "question": "Armbar, you're caught: what two moves, in order, stop the finish?",
         "answer": "Immediately clasp your hands together (gable grip, S-grip, or grabbing your own wrist) to prevent the arm from extending. This is an emergency defense that buys 3-10 seconds at most. You must immediately follow with an active escape: stack forward by driving your weight over the attacker to close the hip extension angle, or begin rotating your elbow toward the mat to extract the arm. Stalling in the clasped-hand position without working an escape will result in the grip being broken and the submission finished.",
         "safety_critical": false,
         "answer_line": "Clasp hands, then stack forward",
@@ -635,10 +637,11 @@
           "trap": [
             "Relax arm to reduce pressure"
           ]
-        }
+        },
+        "id": "d53432c7"
       },
       {
-        "question": "What is the key safety consideration when defending an armbar already pressuring your elbow?",
+        "question": "Armbar, you already feel pressure on your elbow: what do you do?",
         "answer": "If the attacker has already begun extending your elbow and you feel pressure on the joint, you must tap immediately rather than attempting a last-second escape. The elbow joint can be permanently damaged in less than a second once extension pressure is applied past the joint's natural limit. No positional recovery is worth risking a torn ligament or dislocated elbow. Tap early, tap often, and learn to defend the position earlier in the sequence during drilling.",
         "safety_critical": true,
         "answer_line": "Tap immediately, don't fight it",
@@ -650,10 +653,11 @@
           "trap": [
             "Power through and posture up"
           ]
-        }
+        },
+        "id": "df390602"
       },
       {
-        "question": "Your arm is isolated but they haven't stepped over your head — what stops the armbar progressing?",
+        "question": "Armbar, arm isolated, leg not yet over your head: how do you stop it?",
         "answer": "With the arm isolated but the leg not yet over your head, you have multiple options: grip fight aggressively to recover your arm to your body by bending the elbow and pulling it across your chest; bridge toward the attacker to disrupt their base before they can lift their leg; begin turning your hips toward the attacker to deny the perpendicular angle; or grab the attacker's leg as it begins to lift to physically prevent the step-over. This is the golden window for defense—exploit it aggressively.",
         "safety_critical": false,
         "answer_line": "Grip fight, bridge, deny the angle",
@@ -665,7 +669,8 @@
           "trap": [
             "Straighten the arm and yank back"
           ]
-        }
+        },
+        "id": "10361176"
       }
     ],
     "training_progressions": [

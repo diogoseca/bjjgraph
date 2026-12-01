@@ -492,7 +492,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the earliest recognition cue that a Back Step Pass is about to be initiated?",
+        "question": "Back Step Pass: what is the earliest cue it's coming?",
         "answer": "The earliest cue is the passer shifting their weight noticeably onto one leg while the other becomes lighter in your hooks. This weight transfer is a mechanical prerequisite for the back step and precedes the actual stepping motion by a fraction of a second, giving you the maximum reaction window.",
         "answer_line": "Weight shifts onto one leg",
         "distractors": {
@@ -503,10 +503,11 @@
           "trap": [
             "Wait for the step to land"
           ]
-        }
+        },
+        "id": "790c844e"
       },
       {
-        "question": "Why should you target the passer's base leg rather than chasing the retreating leg?",
+        "question": "Back Step Pass: why target their base leg, not the retreating leg?",
         "answer": "The base leg bears the passer's full body weight during the back step and cannot move until the stepping leg touches down. This makes it a stationary target ideal for ashi garami entries. The retreating leg, by contrast, is actively moving away with mechanical advantage, making it extremely difficult to control or recapture.",
         "answer_line": "Base leg is stationary, weighted",
         "distractors": {
@@ -517,10 +518,11 @@
           "trap": [
             "Chase the retreating leg"
           ]
-        }
+        },
+        "id": "294403cb"
       },
       {
-        "question": "Your reinversion fails and the passer's leg clears your hooks - what is your immediate priority?",
+        "question": "Back Step Pass clears your hooks: what is your immediate priority?",
         "answer": "Your immediate priority is preventing the crossface from establishing before the forward drive consolidates side control. Frame with your forearms against the passer's shoulders, turn to your side to avoid being flattened, and insert a knee or butterfly hook between your bodies. Preventing the crossface preserves your ability to recover guard.",
         "answer_line": "Frame, turn in, block crossface",
         "distractors": {
@@ -531,10 +533,11 @@
           "trap": [
             "Let crossface land, then bridge"
           ]
-        }
+        },
+        "id": "f9c705b8"
       },
       {
-        "question": "Why is the back step especially dangerous against inverted guard compared to other passes?",
+        "question": "Back Step Pass: why is it extra dangerous to Inverted Guard?",
         "answer": "The back step specifically targets inverted guard's primary weakness: the reliance on maintaining continuous leg contact with the passer. By extracting backward at an angle rather than driving through the guard, the passer avoids feeding into your sweeping and entanglement mechanics while simultaneously opening a direct path to side control.",
         "answer_line": "Exploits reliance on leg contact",
         "distractors": {
@@ -545,10 +548,11 @@
           "trap": [
             "Barrel through their hooks head-on"
           ]
-        }
+        },
+        "id": "654d7b2f"
       },
       {
-        "question": "How do you adjust your inverted guard against an opponent who back steps often?",
+        "question": "Inverted Guard, they back step often: how do you adjust?",
         "answer": "Maintain deeper hooks with your legs wrapped further behind the passer's knees rather than shallow shin-on-shin contact. Keep your secondary leg ready to immediately redirect to the base leg if the primary hook is stripped. Accelerate your attack timeline from inverted—commit to sweeps or leg entries faster to force the passer to defend rather than initiate their back step.",
         "answer_line": "Deepen hooks, attack faster",
         "distractors": {
@@ -559,10 +563,11 @@
           "trap": [
             "Turn away, conceding your back"
           ]
-        }
+        },
+        "id": "7e3b29e3"
       },
       {
-        "question": "At what point during the Back Step Pass is the passer most vulnerable to a counter-attack?",
+        "question": "Back Step Pass: when are they most open to your counter?",
         "answer": "The passer is most vulnerable during the weight transfer phase immediately before the stepping leg begins its arc. At this moment, their weight is concentrated on a single leg, their balance is transitional, and they cannot defend the base leg without aborting the pass. This is the optimal window for shooting into ashi garami on the weighted leg.",
         "answer_line": "Weight transfer before the step",
         "distractors": {
@@ -573,7 +578,8 @@
           "trap": [
             "After they achieve side control"
           ]
-        }
+        },
+        "id": "fbb738de"
       }
     ],
     "training_progressions": [

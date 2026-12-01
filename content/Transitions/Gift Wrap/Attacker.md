@@ -82,7 +82,7 @@ description: "How to execute Gift Wrap in BJJ. Attacking perspective with setup,
     },
     {
       "@type": "Question",
-      "name": "What is the optimal height to maintain the trapped arm across the opponent's body?",
+      "name": "Gift Wrap: where across their body should the trapped arm sit?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The trapped arm should be pulled high across the opponent's chest toward their opposite shoulder. This high positioning prevents arm recovery through shoulder rotation and maintains maximum control effectiveness. If the arm drifts too low toward the hip or waist, the opponent gains mechanical advantage to extract the arm through rotational movements."

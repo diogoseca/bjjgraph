@@ -82,7 +82,7 @@ description: "Learn to pass the Pocket Half Guard with systematic pressure techn
     },
     {
       "@type": "Question",
-      "name": "What is the most critical mechanical detail during the leg extraction phase?",
+      "name": "Half guard pass, freeing your leg: what detail matters most?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Keeping your hips low and in constant contact with the opponent throughout extraction is the most critical detail. Rising your hips to create pulling leverage is the primary mechanical error that opens space for deep half guard entry and sweep attempts. The extraction should use lateral knee sliding or hip rotation rather than upward hip lifting to free the trapped leg while maintaining pressure."

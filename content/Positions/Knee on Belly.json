@@ -326,7 +326,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the optimal knee placement for maximum pressure and control in Knee on Belly?",
+        "question": "Knee on Belly: where does your knee go for most pressure and control?",
         "answer": "The knee should be positioned directly on the opponent's solar plexus or lower ribs, with the shin perpendicular to their centerline. This placement creates direct downward pressure on the diaphragm, disrupting breathing and limiting their ability to generate power for escapes. Placing the knee too high on the chest reduces pressure effectiveness and makes it easier for the opponent to frame.",
         "answer_line": "Solar plexus, shin perpendicular",
         "distractors": {
@@ -337,10 +337,11 @@
           "trap": [
             "Knee on the hip bone"
           ]
-        }
+        },
+        "id": "da29abb0"
       },
       {
-        "question": "How should weight be distributed to maintain both pressure and mobility from Knee on Belly Top?",
+        "question": "Knee on Belly top: how do you place weight to press and stay mobile?",
         "answer": "Weight should be distributed forward through the knee contact point while keeping the feet light and mobile. The hips stay high and mobile, allowing quick weight shifts. The opposite leg extends wide with the foot planted firmly, creating a stable tripod structure. Avoid committing full weight to the knee as this sacrifices mobility and makes you vulnerable to sweeps. Think of pressing down through the knee like a piston while your body remains ready to spring in any direction.",
         "answer_line": "Piston knee, light mobile feet",
         "distractors": {
@@ -351,10 +352,11 @@
           "trap": [
             "Full weight committed to knee"
           ]
-        }
+        },
+        "id": "262e3042"
       },
       {
-        "question": "Your opponent frames with hands on your knee in knee on belly—what adjustment do you make?",
+        "question": "Knee on Belly, their hands frame on your knee: how do you adjust?",
         "answer": "When the opponent extends their arms to frame, this creates an immediate submission opportunity. Their extended arms become vulnerable to armbars and kimuras. Capitalize by attacking the extended arm with a far side armbar or trapping the far arm for a kimura. Alternatively, use their pushing reaction to slide your knee through and transition to mount. Never allow them to frame for free — punish every arm extension.",
         "answer_line": "Attack the extended arm",
         "distractors": {
@@ -365,7 +367,8 @@
           "trap": [
             "Let them frame and settle in"
           ]
-        }
+        },
+        "id": "060db359"
       },
       {
         "question": "What are the essential grips for maintaining Knee on Belly control?",
@@ -382,7 +385,7 @@
         }
       },
       {
-        "question": "Why is Knee on Belly considered a transitional rather than settling position?",
+        "question": "Knee on Belly: why is it a transitional position, not a settling one?",
         "answer": "Knee on Belly's value comes from its mobility and attack versatility rather than static control. The position creates multiple dilemmas — defend submissions, prevent mount transition, or escape pressure — but prolonged stillness allows the opponent to solve these problems sequentially. Maintaining offensive momentum through constant threats keeps the opponent reactive and prevents them from executing coordinated defense. The position degrades quickly when you stop attacking.",
         "answer_line": "Multi-threat beats stillness",
         "distractors": {
@@ -393,10 +396,11 @@
           "trap": [
             "Settle in and grind it out"
           ]
-        }
+        },
+        "id": "a94fd459"
       },
       {
-        "question": "Your opponent begins to bridge and turn away from you - how do you respond?",
+        "question": "Knee on Belly, they bridge and turn away: how do you respond?",
         "answer": "When the opponent turns away, follow their movement and look for back control. Their turning motion exposes their back, creating an opportunity to transition to back control by inserting hooks or taking the seat belt grip. Alternatively, use their turning motion to slide into north-south position if back control isn't available. Never fight their turning momentum directly — redirect it into a positional advancement that benefits you.",
         "answer_line": "Follow and take the back",
         "distractors": {
@@ -407,10 +411,11 @@
           "trap": [
             "Fight the turn, stay chest up"
           ]
-        }
+        },
+        "id": "89c04763"
       },
       {
-        "question": "How do you recover position when an opponent partially escapes by creating space with hip movement?",
+        "question": "Knee on Belly, they hip escape partway: how do you recover position?",
         "answer": "When the opponent creates space through shrimping, immediately transition back to side control rather than fighting to maintain Knee on Belly. Use your grips to follow their movement and re-establish chest-to-chest pressure. From solid side control, you can re-establish Knee on Belly once they're flattened again. Chasing a compromised Knee on Belly often leads to guard recovery by the opponent.",
         "answer_line": "Reset to side control first",
         "distractors": {
@@ -421,7 +426,8 @@
           "trap": [
             "Force the knee back on belly"
           ]
-        }
+        },
+        "id": "6eaa83bb"
       },
       {
         "question": "What role does the base leg play in effective Knee on Belly control?",
@@ -933,7 +939,7 @@
   },
   "flashcards_position": [
     {
-      "question": "What structural configuration defines Knee on Belly and distinguishes it from other top pins?",
+      "question": "Knee on Belly: what body setup sets it apart from other top pins?",
       "answer": "Knee on Belly is defined by the top player driving one knee across the bottom player's torso onto the solar plexus or lower ribs while posting the other leg wide with the foot flat on the mat, keeping the bottom player flat on their back. Unlike side control or mount, the top player's bodyweight funnels through a single narrow contact point rather than spreading across a chest-to-chest or hip-to-hip connection. This concentrated pressure trades the broad stability of those pins for mobility and a sharper, more painful pressure vector. The wide base leg and elevated hips are integral to the position, not incidental, because they enable the constant weight adjustments that keep the position alive.",
       "answer_line": "Knee on torso, base leg wide",
       "distractors": {
@@ -944,10 +950,11 @@
         "trap": [
           "Full body weight flat on top"
         ]
-      }
+      },
+      "id": "c725488f"
     },
     {
-      "question": "Why is the knee on the solar plexus such a decisive pressure point for both players?",
+      "question": "Knee on Belly: why is knee pressure on the solar plexus so decisive?",
       "answer": "The knee acts as a fulcrum that channels the top player's bodyweight into a small area over the diaphragm and solar plexus, compressing the region that governs breathing and core power generation. Because the force is concentrated rather than distributed, even a moderate amount of weight produces disproportionate respiratory distress and pain for the bottom player. This drives panicked reactions such as pushing with extended arms or bridging, which in turn open predictable attacking and escaping windows. For both players the solar-plexus contact point is the pivot around which the entire exchange revolves, so control of that point effectively controls the position.",
       "answer_line": "Concentrated force stops breathing",
       "distractors": {
@@ -958,7 +965,8 @@
         "trap": [
           "It's just a resting spot"
         ]
-      }
+      },
+      "id": "19367487"
     },
     {
       "question": "How does weight distribution in knee on belly differ from a settled pin, and why does that matter?",

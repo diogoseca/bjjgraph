@@ -114,7 +114,7 @@ description: "Learn to attack the belly down armbar from side control. Step-by-s
     },
     {
       "@type": "Question",
-      "name": "How should you release the belly down armbar after your training partner taps?",
+      "name": "Belly Down Armbar, they tap: how do you release it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Release extension pressure first by lowering the wrist toward the mat and relaxing hip pressure. Then release the knee squeeze around the upper arm. Finally, disengage completely and allow your partner to retract their arm. Check their arm mobility and ask about any discomfort before resuming training. Never hold the position for even a fraction of a second after the tap."

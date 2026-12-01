@@ -232,7 +232,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the primary function of the inside leg hook in Single Leg X Entry?",
+        "question": "Single Leg X entry: what is the main job of the inside leg hook?",
         "answer": "The inside leg hook clamps behind the opponent's knee, preventing their backward escape step and pulling their leg into you to break their base. It works in conjunction with your ankle grip to create two-point control on the same leg, and the clamping pressure attacks one pillar of their stance to compromise their balance. Position the hook deep behind their knee with your heel pulling toward their hamstring for maximum effectiveness.",
         "distractors": {
           "plausible": [
@@ -243,10 +243,11 @@
             "Release ankle to grip deeper"
           ]
         },
-        "answer_line": "Clamp knee, block backstep"
+        "answer_line": "Clamp knee, block backstep",
+        "id": "87c120b5"
       },
       {
-        "question": "Why must your hips remain elevated during Single Leg X Entry rather than flat on the mat?",
+        "question": "Single Leg X entry: where should your hips be?",
         "answer": "Hip elevation is essential because it creates the lifting, off-balancing angle that defines effective Single Leg X position. When hips are elevated, you generate upward and angular pressure that pulls opponent forward and across your centerline, compromising their balance. Flat hips eliminate this leverage, making the position static and allowing opponent to maintain centered base. The elevation also keeps you mobile and able to adjust angles as opponent attempts to counter.",
         "answer_line": "Hips high for lifting angle",
         "distractors": {
@@ -257,10 +258,11 @@
           "trap": [
             "Drop hips to flatten opponent"
           ]
-        }
+        },
+        "id": "0a1a0a51"
       },
       {
-        "question": "What is the correct placement for the outside leg frame and why is this positioning important?",
+        "question": "Single Leg X entry: where does your outside foot go?",
         "answer": "The outside leg should be positioned across opponent's hip or lower abdomen, with your foot pressing into their hip bone. This placement is crucial because it controls distance and prevents opponent from driving their weight directly down onto you, which would flatten you and eliminate your off-balancing leverage. Positioning too high (at ribs or shoulders) allows them to drive past your frame. Too low provides insufficient distance control. Hip-level positioning maintains optimal leverage while keeping you safe from passes.",
         "answer_line": "Frame foot on opponent's hip",
         "distractors": {
@@ -271,10 +273,11 @@
           "trap": [
             "Drop the frame, grab collar"
           ]
-        }
+        },
+        "id": "2072c5ba"
       },
       {
-        "question": "Your opponent begins backstopping away from your entry attempt - how do you adjust?",
+        "question": "Single Leg X entry, they start to backstep away: how do you adjust?",
         "answer": "When opponent backsteps, you must immediately follow their movement by scooting your hips forward while maintaining your ankle grip. Pursue the inside hook persistently as you move with them. If they create too much distance and you cannot complete the entry, transition to alternative positions like De La Riva Guard or Reverse De La Riva Guard that work at longer range. The key is never surrendering your ankle grip prematurely, as this grip prevents complete escape and maintains your attacking connection.",
         "answer_line": "Follow: scoot hips, keep grip",
         "distractors": {
@@ -285,7 +288,8 @@
           "trap": [
             "Let go of the ankle grip"
           ]
-        }
+        },
+        "id": "6d7d5167"
       },
       {
         "question": "What are the three main offensive pathways from Single Leg X?",
@@ -302,7 +306,7 @@
         "answer_line": "Sweep, entangle, or submit"
       },
       {
-        "question": "In Single Leg X, why angle toward the captured leg instead of staying square?",
+        "question": "Single Leg X: how should you angle your body?",
         "answer": "Angling toward the captured leg creates oblique off-balancing pressure that pulls opponent diagonally forward rather than straight down. This diagonal pull is much harder to defend because it attacks their base at an angle where they have less structural stability. When you stay square, any pressure you generate is directly into their stance where they are strongest. The angle, typically around 45 degrees, also facilitates smoother transitions to connected positions and creates more difficult recovery problems for the opponent.",
         "answer_line": "Angle 45° toward captured leg",
         "distractors": {
@@ -313,10 +317,11 @@
           "trap": [
             "Turn away, expose your back"
           ]
-        }
+        },
+        "id": "49361d9b"
       },
       {
-        "question": "They sprawl with heavy chest pressure as you enter Single Leg X: what is the optimal response?",
+        "question": "Single Leg X entry, they sprawl heavy on you: what is your best move?",
         "answer": "When opponent sprawls forward with pressure, do not fight against the force. Instead, use their momentum by retracting your outside leg from the hip frame and swimming it deeper underneath their hips to transition toward X-Guard or Deep Half Guard. Their forward commitment actually assists this transition because their weight is already moving in a direction that favors your positional change. Maintain ankle grip throughout and redirect their energy into the new position rather than absorbing it.",
         "answer_line": "Swim leg under to X-Guard",
         "distractors": {
@@ -327,10 +332,11 @@
           "trap": [
             "Post your hand, risk the pass"
           ]
-        }
+        },
+        "id": "d03635cb"
       },
       {
-        "question": "What grip must you secure first, and why is the sequence of grip acquisition critical?",
+        "question": "Single Leg X entry: what grip must you get first?",
         "answer": "The ankle or lower leg grip must be secured first because it is the foundational control point for the entire entry. This grip prevents backward escape, anchors your connection to their leg, and enables all subsequent steps (inside hook, outside frame, hip elevation). Gripping higher first (at the knee or thigh) leaves their foot and ankle free, allowing them to simply step away or reposition before you can establish your hooks. The ankle grip also gives you the longest lever arm for controlling their leg direction during the entry.",
         "answer_line": "Grip the ankle first",
         "distractors": {
@@ -341,10 +347,11 @@
           "trap": [
             "Reach high, get passed"
           ]
-        }
+        },
+        "id": "71d15cad"
       },
       {
-        "question": "Your opponent posts their free leg wide and drops their weight - how does this change your attack?",
+        "question": "Single Leg X, they post wide and drop their weight: how do you attack?",
         "answer": "A wide base with dropped weight actually creates vulnerability because their weight is now distributed laterally rather than centered. This makes off-balancing easier in the direction perpendicular to their base. Execute your sweep earlier before they fully settle, directing the sweep laterally across their wide base. Alternatively, their posted leg is now isolated and accessible, allowing you to transition your outside leg from hip frame to attacking the posted leg for an Ashi Garami entry. The wide base compromises their ability to recover in any single direction quickly.",
         "answer_line": "Sweep laterally across base",
         "distractors": {
@@ -355,10 +362,11 @@
           "trap": [
             "Release the leg, pass instead"
           ]
-        }
+        },
+        "id": "286b0406"
       },
       {
-        "question": "What conditions must exist in your seated guard before you can realistically attempt this entry?",
+        "question": "Single Leg X entry: what must be in place before you can try it?",
         "answer": "You need mobile, elevated hips, an accessible opponent leg within gripping range, a free inside leg, and their weight shifting forward or base narrowed. Your hips must not be flat on the mat, and your inside leg must be free to insert the hook without being controlled. If the opponent is perfectly centered with a wide base and you have no grips, attempting the entry cold will fail. Create the conditions by using foot pushes, grip fighting, or threatening a technical standup to draw them forward before committing to the entry.",
         "distractors": {
           "plausible": [
@@ -369,7 +377,8 @@
             "Attempt cold vs wide, centered base"
           ]
         },
-        "answer_line": "Hips mobile, leg accessible"
+        "answer_line": "Hips mobile, leg accessible",
+        "id": "4ee50832"
       }
     ],
     "safety_considerations": "Single Leg X Entry is generally a safe technique when practiced with proper control, but several safety considerations must be observed. When inserting the inside hook behind opponent's knee, do so smoothly without jerking or twisting their leg suddenly, as aggressive hooking can stress knee ligaments. If transitioning directly to leg locks from this position, ensure you and your training partners understand appropriate submission progression and tap early protocols, particularly with heel hooks which can cause severe injury. During the entry, be aware that aggressive backward resistance from opponent while you have deep grips can create awkward falling situations, so maintain control of your own balance. When drilling with elevated hips, ensure adequate mat space behind you as rapid angle changes can cause backward rolling if not properly controlled. Communicate with training partners during learning phases and start with cooperative drilling before adding resistance. For beginners, focus on position establishment rather than immediate submissions until mechanics are solid. As with all leg entanglement work, tap early and often to protect knee and ankle joints from cumulative stress.",
@@ -485,7 +494,7 @@
         }
       },
       {
-        "question": "They have your ankle and are threading the inside leg: when is your window to defend?",
+        "question": "Single Leg X, ankle gripped, inside leg threading in: what do you do?",
         "answer": "The critical window is between ankle grip and inside hook completion. Once both are established, defensive difficulty increases dramatically. In this window, you should simultaneously strip the ankle grip with your hand while backstopping or circling the targeted leg away from their threading direction. This two-action defense attacks both their primary control point and their hook insertion at the same time, maximizing your chance of derailing the entry before it locks in.",
         "answer_line": "Strip grip, circle the leg",
         "distractors": {
@@ -496,10 +505,11 @@
           "trap": [
             "Pull straight back, hold ground"
           ]
-        }
+        },
+        "id": "d1adbfea"
       },
       {
-        "question": "Why is circling away from the inside hook more effective than pulling straight backward?",
+        "question": "Single Leg X, inside hook on your leg: how do you move to escape?",
         "answer": "Circling creates a lateral angle that the inside hook cannot follow efficiently, because the hook is designed to prevent linear backward escape. When you circle, the hook's clamping force is directed into empty space rather than against your retreating leg. Additionally, circling changes the angle between your knee and their shin, making the hook less mechanically effective. Pulling straight back, conversely, loads directly into the hook's strongest gripping direction, often tightening their control rather than loosening it.",
         "answer_line": "Circle away from the hook",
         "distractors": {
@@ -510,10 +520,11 @@
           "trap": [
             "Stand up, get dumped forward"
           ]
-        }
+        },
+        "id": "8dfa480a"
       },
       {
-        "question": "They have Single Leg X locked with deep hooks and ankle grip: what is your best option?",
+        "question": "Single Leg X, deep hooks and ankle grip set: what is your best move?",
         "answer": "Once the position is fully established, your best option is to immediately address the bottom hook (behind your knee) by pressing your trapped knee toward the mat and angling it inward to create space for extraction. Simultaneously establish upper body control through collar tie or cross-face to prevent them from elevating their hips and completing sweeps. If you can neutralize the bottom hook, the remaining control becomes manageable. Avoid simply standing tall and hoping to step free, as this gives them maximum sweeping leverage. Lowering your base and working systematically is essential.",
         "answer_line": "Press knee down, collar tie",
         "distractors": {
@@ -524,10 +535,11 @@
           "trap": [
             "Stand tall and step free"
           ]
-        }
+        },
+        "id": "4af5e858"
       },
       {
-        "question": "How should your standing stance change against a seated guard threatening leg entries?",
+        "question": "Standing vs Seated Guard leg entries: how do you set your stance?",
         "answer": "Widen your stance beyond shoulder width with knees bent and weight distributed evenly between both feet. Keep your hips low rather than standing fully upright, reducing the leverage available if they do obtain grips. Position your feet at angles rather than parallel, making it harder for them to line up a clean ankle grip on either side. Actively manage distance so their feet cannot reach your hips, and keep your hands low to intercept any reaching grips toward your ankles before they connect.",
         "answer_line": "Wide stance, hips low, feet angled",
         "distractors": {
@@ -538,7 +550,8 @@
           "trap": [
             "Parallel feet, hands high"
           ]
-        }
+        },
+        "id": "10de1b14"
       }
     ],
     "training_progressions": [

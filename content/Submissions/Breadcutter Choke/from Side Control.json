@@ -524,7 +524,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the earliest and most effective point to defend the Breadcutter Choke?",
+        "question": "Breadcutter Choke: what is your earliest and best defense?",
         "answer": "The most effective defensive window is when the attacker first attempts to feed the lapel behind your neck. At this stage, a simple two-handed grip strip on their wrist completely resets the attack. Waiting until both collar grips are established makes defense significantly harder because you must overcome both the grip strength and the attacker's body weight simultaneously.",
         "safety_critical": false,
         "answer_line": "Strip wrist during lapel feed",
@@ -536,10 +536,11 @@
           "trap": [
             "Wait for both grips first"
           ]
-        }
+        },
+        "id": "e0b5e82c"
       },
       {
-        "question": "Why should you turn toward the attacker rather than away when defending this choke?",
+        "question": "Breadcutter Choke from Side Control: how do you move to defend?",
         "answer": "Turning toward the attacker compresses the space behind your neck, making it harder for them to feed the lapel deeper. Turning away stretches the collar across your neck, actually tightening the existing grip and exposing more of your far collar. Additionally, turning away can expose your back, creating a worse position than the original side control bottom.",
         "safety_critical": false,
         "answer_line": "Turn in toward the attacker",
@@ -551,7 +552,8 @@
           "trap": [
             "Roll away and give up your back"
           ]
-        }
+        },
+        "id": "85bd9ebb"
       },
       {
         "question": "Breadcutter Choke from Side Control: when should you tap?",
@@ -570,7 +572,7 @@
         "id": "4df219d4"
       },
       {
-        "question": "How does the attacker releasing hip control for collar grips create a defensive opportunity?",
+        "question": "Breadcutter Choke, they free your hips to grip the collar: what now?",
         "answer": "When the attacker moves their hip-controlling hand to establish collar grips behind your neck, your hips are momentarily free from direct control. This creates a window to hip escape, insert your near knee between bodies, and recover half guard or closed guard. Recognizing this timing window is critical because the attacker cannot simultaneously control your hips and establish collar grips.",
         "safety_critical": false,
         "answer_line": "Hip escape, recover guard",
@@ -582,10 +584,11 @@
           "trap": [
             "Turn away, expose your back"
           ]
-        }
+        },
+        "id": "2844f56f"
       },
       {
-        "question": "What defensive structure should you maintain against your neck while under Breadcutter Choke threat?",
+        "question": "Breadcutter Choke threat: how do you protect your neck?",
         "answer": "Keep your near-side hand at collar level with fingers inside your own collar to block the attacker's hand from gripping the fabric behind your neck. Your far-side hand should be ready to strip any grip that gets past your initial defense. Elbows stay tight to your ribs to deny the hand path to the collar and maintain framing capability against the forearm if the cross grip is established.",
         "safety_critical": false,
         "answer_line": "Fingers inside your own collar",
@@ -597,7 +600,8 @@
           "trap": [
             "Straight-arm their chest away"
           ]
-        }
+        },
+        "id": "6d8472a8"
       }
     ],
     "training_progressions": [

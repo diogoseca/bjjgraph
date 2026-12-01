@@ -498,7 +498,7 @@
     ],
     "flashcards": [
       {
-        "question": "Which control point matters most when the bottom player bridges and shrimps?",
+        "question": "Side Control top, they bridge and shrimp: which control matters most?",
         "answer": "The crossface is the most critical control point because it prevents the bottom player from turning their hips toward you, which is the essential step for guard recovery. Without hip rotation, even successful bridging and shrimping cannot lead to guard recovery because the bottom player cannot insert their knees between your bodies. By driving your forearm or bicep across their face and neck, you control their head position which dictates their spine and hip orientation. If you must choose between maintaining crossface or hip-to-hip pressure, prioritize the crossface because you can resettle your hips afterward, but losing head control allows immediate hip rotation that is very difficult to reverse.",
         "answer_line": "Maintain crossface over hips",
         "distractors": {
@@ -509,10 +509,11 @@
           "trap": [
             "Release crossface to resettle hips"
           ]
-        }
+        },
+        "id": "ab7e994b"
       },
       {
-        "question": "How do you respond on top once they create space and start inserting a knee shield?",
+        "question": "Side Control top, they start a knee shield: what do you do?",
         "answer": "Once the bottom player begins inserting a knee shield, attempting to drive back into tight side control is usually a losing battle because their shin creates a powerful structural frame. Instead, immediately transition your strategy: either step over for mount before the knee shield is fully established by bringing your far leg over their body, or accept the transitional position and begin working a half guard passing sequence using crossface pressure and knee slice mechanics. You can also retreat to knee on belly to maintain top control while resetting your passing approach. The critical mistake is fighting the knee shield directly, which wastes energy and allows the bottom player to consolidate their recovered guard.",
         "answer_line": "Step over top or pass half guard",
         "distractors": {
@@ -523,10 +524,11 @@
           "trap": [
             "Fight the knee shield directly"
           ]
-        }
+        },
+        "id": "6eb75b8f"
       },
       {
-        "question": "Why treat their side control escape attempts as triggers to advance rather than just resettling?",
+        "question": "Side Control top, they bridge to escape: what is your best response?",
         "answer": "The bottom player's escape movements create predictable reactions and body positions that actually facilitate position advancement when recognized correctly. When they bridge, their hips elevate creating space for you to slide your knee across for mount. When they turn their hips, they expose their back for potential back take sequences. When they extend frames, their arms become vulnerable to submission attacks. Simply resettling after each escape attempt creates a war of attrition that the bottom player eventually wins through cumulative progress. By converting their escape movements into triggers for advancement, you transform a defensive exchange into an offensive one where their best defensive option still results in positional degradation for them.",
         "answer_line": "Convert bridges into mount slide",
         "distractors": {
@@ -537,10 +539,11 @@
           "trap": [
             "Reset to neutral each time"
           ]
-        }
+        },
+        "id": "858cd0c1"
       },
       {
-        "question": "What weight distribution adjustments prevent the bottom player's bridge from being effective?",
+        "question": "Side Control top: how do you place your weight to beat their bridge?",
         "answer": "Effective weight distribution against bridges requires keeping your center of gravity low and driving pressure through your hips rather than your chest. Sprawl your legs back with toes on the mat for maximum base width, and angle your body slightly so the bridge cannot lift you directly upward. When you feel a bridge initiating, immediately drive your crossface shoulder forward and down, countering the upward force with horizontal pressure that redirects the bridge energy. Keep your hips heavy against their hips so their bridge must lift your entire body weight rather than just your upper body. Never allow your weight to shift onto your hands during a bridge, as this creates the space the bottom player needs for their immediate shrimp follow-up.",
         "answer_line": "Sprawl low, counter with shoulder",
         "distractors": {
@@ -551,7 +554,8 @@
           "trap": [
             "Shift weight onto your hands"
           ]
-        }
+        },
+        "id": "a3455ab0"
       }
     ],
     "training_progressions": [

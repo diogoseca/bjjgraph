@@ -405,7 +405,7 @@
         }
       },
       {
-        "question": "How do you manage energy expenditure in Dogfight to avoid gassing out during extended exchanges?",
+        "question": "Dogfight: how do you save energy and avoid gassing out?",
         "answer": "Energy management in Dogfight requires prioritizing structural efficiency over muscular effort. Use your skeleton and body positioning rather than arm strength to maintain the underhook—drive with your legs and hips rather than pulling with your arms. Commit fully to technique attempts rather than half-heartedly engaging in prolonged grip battles. If your first sweep attempt is defended after two seconds of committed effort, immediately flow to the next technique rather than burning energy forcing a failed attack. Rest momentarily in transitions between techniques, and recognize that Dogfight is a short-duration position—if you haven't advanced within 30-45 seconds, consider resetting to a more sustainable guard like knee shield or deep half.",
         "answer_line": "Use structure, not muscle",
         "distractors": {
@@ -416,7 +416,8 @@
           "trap": [
             "Hold rigid position all match long"
           ]
-        }
+        },
+        "id": "d5fd9383"
       },
       {
         "question": "They swim their arm inside your Dogfight underhook—how do you recover the position?",
@@ -433,7 +434,7 @@
         }
       },
       {
-        "question": "What pressure application separates a high-level Dogfight player from an intermediate one?",
+        "question": "Dogfight: what kind of pressure sets a high-level player apart?",
         "answer": "High-level Dogfight players use directional pressure changes rather than constant unidirectional driving. Instead of simply pushing forward, they alternate between driving forward into the opponent, pulling laterally to off-balance, and momentarily releasing pressure to create reactions. This push-pull rhythm forces the opponent to constantly readjust their base, creating the split-second windows needed for sweeps and back takes. The advanced practitioner also uses their head as a fifth limb, pressing it into the opponent's chest or chin to create additional control vectors and make the opponent carry extra weight through awkward angles.",
         "answer_line": "Alternate push-pull pressure",
         "distractors": {
@@ -444,7 +445,8 @@
           "trap": [
             "Drop the head down and away"
           ]
-        }
+        },
+        "id": "2dd44374"
       }
     ],
     "clips": [
@@ -821,7 +823,7 @@
         }
       },
       {
-        "question": "How do you manage energy expenditure in Dogfight to avoid gassing out during extended exchanges?",
+        "question": "Dogfight: how do you save energy and avoid gassing out?",
         "answer": "Energy management in Dogfight requires prioritizing structural efficiency over muscular effort. Use your skeleton and body positioning rather than arm strength to maintain the underhook—drive with your legs and hips rather than pulling with your arms. Commit fully to technique attempts rather than half-heartedly engaging in prolonged grip battles. If your first sweep attempt is defended after two seconds of committed effort, immediately flow to the next technique rather than burning energy forcing a failed attack. Rest momentarily in transitions between techniques, and recognize that Dogfight is a short-duration position—if you haven't advanced within 30-45 seconds, consider resetting to a more sustainable guard like knee shield or deep half.",
         "answer_line": "Use structure, not muscle",
         "distractors": {
@@ -832,7 +834,8 @@
           "trap": [
             "Hold rigid position all match long"
           ]
-        }
+        },
+        "id": "d5fd9383"
       },
       {
         "question": "Your opponent swims their arm inside your Dogfight underhook. How do you recover the position?",
@@ -849,7 +852,7 @@
         }
       },
       {
-        "question": "What pressure application separates a high-level Dogfight player from an intermediate one?",
+        "question": "Dogfight: what kind of pressure sets a high-level player apart?",
         "answer": "High-level Dogfight players use directional pressure changes rather than constant unidirectional driving. Instead of simply pushing forward, they alternate between driving forward into the opponent, pulling laterally to off-balance, and momentarily releasing pressure to create reactions. This push-pull rhythm forces the opponent to constantly readjust their base, creating the split-second windows needed for sweeps and back takes. The advanced practitioner also uses their head as a fifth limb, pressing it into the opponent's chest or chin to create additional control vectors and make the opponent carry extra weight through awkward angles.",
         "answer_line": "Alternate push-pull pressure",
         "distractors": {
@@ -860,7 +863,8 @@
           "trap": [
             "Drop the head down and away"
           ]
-        }
+        },
+        "id": "2dd44374"
       }
     ],
     "clips": [
@@ -887,7 +891,7 @@
   },
   "flashcards_position": [
     {
-      "question": "What structural configuration defines the Dogfight and distinguishes it from flat half guard?",
+      "question": "Dogfight: what setup sets it apart from flat half guard?",
       "answer": "The Dogfight is an elevated half guard in which both players have come up off their hips onto their knees, facing each other in an upright or semi-upright kneeling posture. One player's leg remains trapped between the other's thighs, preserving the half guard relationship, but the shared elevation replaces the flat, layered stacking of standard half guard with a face-to-face scramble. Because neither player is pinned to the mat, weight rides through the knees and posts rather than through back-flattening pressure. This kneeling equilibrium is inherently unstable, which is precisely why the position resolves quickly into sweeps, back exposure, or a re-flattening rather than settling into a stable hold.",
       "answer_line": "Both up on knees, half guard trapped",
       "distractors": {
@@ -898,10 +902,11 @@
         "trap": [
           "One player flat-stacked passing"
         ]
-      }
+      },
+      "id": "e9f1fa8c"
     },
     {
-      "question": "Why is the underhook versus whizzer battle considered the central control mechanism of the Dogfight?",
+      "question": "Dogfight: what decides who controls the position?",
       "answer": "The Dogfight is organized around a single dominant lever: one player secures an underhook around the torso while the other answers with a whizzer, or overhook, pulling that arm back and down. Whoever wins the deeper underhook controls the upper-body connection and therefore dictates whether the position advances toward sweeps and the back or collapses back to the mat. The whizzer exists specifically to neutralize that underhook by trapping the arm and generating downward flattening pressure. This mirrored underhook-whizzer contest is what makes the position a genuine battle rather than a settled control, and its outcome usually decides who emerges on top.",
       "answer_line": "Deepest underhook wins control",
       "distractors": {
@@ -912,7 +917,8 @@
         "trap": [
           "Abandon the underhook fight early"
         ]
-      }
+      },
+      "id": "11703d01"
     },
     {
       "question": "How is weight distributed in the Dogfight, and why does that make the position so transient?",

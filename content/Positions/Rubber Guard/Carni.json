@@ -605,7 +605,7 @@
   },
   "flashcards_position": [
     {
-      "question": "Carni (position): What matters when you set the upper-body angle?",
+      "question": "Carni: what must you do before moving the high leg?",
       "answer": "Use the guard and shoulder connection to bring the opponent close before moving the high leg.",
       "answer_line": "Set the upper-body angle",
       "distractors": {
@@ -616,10 +616,11 @@
         "trap": [
           "Force a trapped joint to move"
         ]
-      }
+      },
+      "id": "0c8f67c1"
     },
     {
-      "question": "Carni (position): What matters when you frame before clearing?",
+      "question": "Carni: what must be set before your leg comes off their head?",
       "answer": "Manage the shoulder and neck line with a forearm frame as the leg clears the head.",
       "answer_line": "Frame before clearing",
       "distractors": {
@@ -630,10 +631,11 @@
         "trap": [
           "Force a trapped joint to move"
         ]
-      }
+      },
+      "id": "78659edd"
     },
     {
-      "question": "Carni (position): What matters when you anchor through the hips?",
+      "question": "Carni: how do you stay tight without wrenching your leg over the head?",
       "answer": "Turn partly belly down with the knee close and foot supported rather than wrenching the leg across the head.",
       "answer_line": "Anchor through the hips",
       "distractors": {
@@ -644,10 +646,11 @@
         "trap": [
           "Force a trapped joint to move"
         ]
-      }
+      },
+      "id": "694deda5"
     },
     {
-      "question": "Carni (position): What matters when you hold the triceps?",
+      "question": "Carni: what do you grab to stop them rolling or pulling free?",
       "answer": "Keep the captured arm connected so the opponent cannot freely roll or withdraw the shoulder.",
       "answer_line": "Hold the triceps",
       "distractors": {
@@ -658,10 +661,11 @@
         "trap": [
           "Force a trapped joint to move"
         ]
-      }
+      },
+      "id": "dd720af0"
     },
     {
-      "question": "Carni (position): What matters when you control before finishing?",
+      "question": "Carni: what must come first, since the shoulder loads very fast?",
       "answer": "Hold the wrist and elbow at a comfortable angle; a small change can load the shoulder rapidly.",
       "answer_line": "Control before finishing",
       "distractors": {
@@ -672,10 +676,11 @@
         "trap": [
           "Force a trapped joint to move"
         ]
-      }
+      },
+      "id": "c0dc7e6d"
     },
     {
-      "question": "Carni (position): What matters when you let the lock go?",
+      "question": "Carni, they tap or need to roll to stay safe: what do you do?",
       "answer": "Release the wrist and leg clamp immediately on a tap or when the partner needs to roll safely.",
       "answer_line": "Let the lock go",
       "distractors": {
@@ -686,7 +691,8 @@
         "trap": [
           "Force a trapped joint to move"
         ]
-      }
+      },
+      "id": "bf7ffa6b"
     },
     {
       "question": "Carni (position): What configuration must exist before this sequence?",

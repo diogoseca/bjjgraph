@@ -74,7 +74,7 @@ description: "Learn to attack with the belly down armbar finish from armbar cont
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What anatomical structure does the belly down armbar finish primarily attack?",
+      "name": "Belly Down Armbar: what does the finish mainly attack?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The belly down armbar primarily attacks the elbow joint by forcing hyperextension against the ulnar collateral ligament and joint capsule. The prone position creates a lever where the hip crease acts as the fulcrum against the posterior elbow, and the downward body weight combined with wrist curl generates extension force that stresses the ligaments preventing the elbow from bending backward."

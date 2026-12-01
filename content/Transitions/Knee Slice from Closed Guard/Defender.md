@@ -56,7 +56,7 @@ description: "Learn to defend and counter the knee slice pass from closed guard 
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "From closed guard bottom, what is the earliest cue they are setting up a knee slice?",
+      "name": "Closed Guard bottom: what first warns you of a Knee Slice?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cues include the opponent posturing up strongly with hands driving on your hips, their weight shifting to one side as they angle the lead knee toward your thigh line, and their shoulder beginning to drive toward your jaw for crossface establishment. You may also feel them pinning your near-side knee downward after breaking your ankle lock and their posting foot repositioning behind them to generate forward driving force."
@@ -64,7 +64,7 @@ description: "Learn to defend and counter the knee slice pass from closed guard 
     },
     {
       "@type": "Question",
-      "name": "When is the best timing to re-close your guard during a knee slice attempt?",
+      "name": "Knee Slice defense: when is the best time to re-close your guard?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Re-close your guard before the knee crosses your thigh centerline. Once the knee passes the midpoint of your thigh, re-closing becomes nearly impossible due to the structural block of their shin. The optimal window is during the guard break itself when the opponent's attention is split between opening the guard and preparing the knee insertion. Use active legs to fight ankle separation and re-lock immediately when their grip weakens."
@@ -72,7 +72,7 @@ description: "Learn to defend and counter the knee slice pass from closed guard 
     },
     {
       "@type": "Question",
-      "name": "What is the primary risk of attempting an underhook sweep during the knee slice transition?",
+      "name": "Knee Slice defense: what is the main risk of an underhook sweep?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The primary risk is that a failed underhook sweep turns your body toward the opponent and surrenders your frame, making it significantly easier for them to establish crossface control and flatten you. A failed sweep attempt essentially accelerates the pass because you have removed your own defensive barriers and turned into the pressure rather than away from it. Only commit to the sweep when timing is clearly favorable."
@@ -80,7 +80,7 @@ description: "Learn to defend and counter the knee slice pass from closed guard 
     },
     {
       "@type": "Question",
-      "name": "How should you position your inside knee to defend against the knee slice?",
+      "name": "Knee Slice defense: how do you position your inside knee?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Insert your inside knee as a shield by driving it across the opponent's hip line, creating a structural frame between your shin and their torso. This knee shield must be established before their knee crosses your thigh, and should angle slightly outward to redirect their driving pressure away from your centerline. The knee shield creates a barrier their knee cannot pass without first dealing with your frame through smashing or stepping around."
@@ -88,7 +88,7 @@ description: "Learn to defend and counter the knee slice pass from closed guard 
     },
     {
       "@type": "Question",
-      "name": "What defensive option should you prioritize if the crossface is already established?",
+      "name": "Knee Slice defense, crossface already set: what comes first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "If the crossface is already established, prioritize hip escape and guard recovery over fighting the underhook. Frame against their crossface shoulder with both hands, execute a strong hip escape away from them, and work to insert your knee shield or recover guard through leg pummeling. Trying to fight for the underhook when already crossfaced typically worsens your position because the crossface controls your head and torso rotation."
@@ -96,7 +96,7 @@ description: "Learn to defend and counter the knee slice pass from closed guard 
     },
     {
       "@type": "Question",
-      "name": "Why is it dangerous to remain flat on your back when defending the knee slice?",
+      "name": "Knee Slice defense: what is the main danger of staying flat?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Remaining flat eliminates hip mobility, which is your primary defensive tool for creating angles and executing hip escapes. Without the ability to shrimp or create angles, you become a stationary target the passer can methodically work around. Flat positioning weakens your frames because effective shoulder-based resistance requires rotation, and it gives the top player maximum chest pressure surface area to pin you while completing the pass."

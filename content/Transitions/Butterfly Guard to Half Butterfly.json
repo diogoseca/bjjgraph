@@ -267,7 +267,7 @@
     ],
     "flashcards": [
       {
-        "question": "Why must you establish upper body control before attempting to clear a butterfly hook?",
+        "question": "Butterfly Guard to Half Butterfly: why control the upper body first?",
         "answer": "Upper body control prevents the opponent from using your weight shift during the clearing sequence as a trigger for sweeps. Without a crossface, collar grip, or underhook controlling their posture and movement, the bottom player can turn into you, establish dominant grips, and redirect your forward momentum into a sweep. The upper body control also prevents them from scooting their hips to maintain hook depth as you attempt to clear.",
         "answer_line": "Stops sweep off your weight shift",
         "distractors": {
@@ -278,7 +278,8 @@
           "trap": [
             "Skip it, drive knee first"
           ]
-        }
+        },
+        "id": "171c55f9"
       },
       {
         "question": "How do you identify which butterfly hook to clear first?",

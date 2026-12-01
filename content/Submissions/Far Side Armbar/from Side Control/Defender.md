@@ -56,7 +56,7 @@ description: "How to defend against Far Side Armbar in BJJ. Recognition, escape 
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the single most important timing window for defending the far side armbar?",
+      "name": "Far Side Armbar defense: when is the most important time to act?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The most important timing window is the moment the attacker first grips your far wrist or forearm. At this stage, a simple hand clasp or bicep grip combined with turning toward the attacker can shut down the entire submission sequence. Every second of delay allows the attacker to progress further into the submission, with each subsequent defensive stage having a progressively lower success rate. Early recognition and immediate reaction are far more effective than technically perfect escapes attempted after the armbar is nearly locked."
@@ -64,7 +64,7 @@ description: "How to defend against Far Side Armbar in BJJ. Recognition, escape 
     },
     {
       "@type": "Question",
-      "name": "Why should you turn toward the attacker rather than away when defending the far side armbar?",
+      "name": "Far Side Armbar: what does turning toward them take away?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Turning toward the attacker denies them the perpendicular hip angle they need to finish the armbar. When you drive your shoulder into the attacker, it collapses their body alignment and prevents their hips from creating the T-shape fulcrum against your elbow. Turning away from the attacker does the opposite: it facilitates their rotation, accelerates perpendicular alignment, and may additionally expose your back for a transition to back control, making your situation worse."
@@ -72,7 +72,7 @@ description: "How to defend against Far Side Armbar in BJJ. Recognition, escape 
     },
     {
       "@type": "Question",
-      "name": "When should you tap to the far side armbar instead of defending, and why does it matter?",
+      "name": "Far Side Armbar: when should you tap instead of defending?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "You should tap immediately when you feel hyperextension pressure on your elbow that you cannot relieve through positional adjustment. If your arm is fully extended, the attacker's hips are driving upward, and your grip fighting has failed, continuing to resist risks ligament tears or elbow dislocation. The elbow joint has very little tolerance for hyperextension beyond its natural range. In training, tap early and tap often; the cost of tapping is a reset, while the cost of a torn ligament is months of recovery. Never let ego override joint safety."
@@ -80,7 +80,7 @@ description: "How to defend against Far Side Armbar in BJJ. Recognition, escape 
     },
     {
       "@type": "Question",
-      "name": "They swing a leg over your head for the far side armbar — what is your best escape sequence?",
+      "name": "Far Side Armbar, their leg swings over your head: your best move?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "As the leg swings over, this is your last high-percentage escape window because the attacker's base is momentarily compromised during the transition. Immediately clasp your hands together if not already clasped, then explosively bridge toward the attacker and roll over the trapped arm side. Time the bridge to coincide with their weight shift during the leg swing. If the bridge fails, immediately begin the hitchhiker escape by rotating your thumb toward your head and spinning your body before they can settle their legs and begin hip extension. Speed and commitment are essential at this stage."
@@ -88,7 +88,7 @@ description: "How to defend against Far Side Armbar in BJJ. Recognition, escape 
     },
     {
       "@type": "Question",
-      "name": "How does the hitchhiker escape work mechanically, and what are its limitations?",
+      "name": "Hitchhiker Escape: how do you rotate your trapped arm?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The hitchhiker escape works by rotating the trapped arm so that your thumb points toward your head rather than your feet, which realigns the elbow joint relative to the attacker's hip pressure and relieves the hyperextension angle. You then spin your body in the direction of your thumb, rolling to your knees and extracting your arm. The primary limitation is that skilled attackers control thumb direction by ensuring it points toward your feet, which blocks the rotation needed for the escape. It also requires the attacker to have slightly loose leg control, and attempting it too late when significant pressure is already applied risks self-inflicted injury during the rotation."

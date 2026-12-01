@@ -2,7 +2,7 @@ import { test, expect } from "@playwright/test"
 import { readFileSync } from "node:fs"
 import { resolve } from "node:path"
 import { journey } from "../dsl"
-import { allDecks } from "../decks"
+import { allDecks, fnv1a32 } from "../decks"
 
 /**
  * PHASE A — one-line MC options + graded traps that actually SHIP (the audit found the P2b
@@ -20,7 +20,11 @@ import { allDecks } from "../decks"
 // so it assembles the corpus from those chunks; allDecks() is the one loader tests share.
 const DECKS = allDecks()
 const GOLDEN_DECK = "Upa Escape|Attacker"
-const GOLDEN_Q = "Why must you trap the arm and leg on the same side rather than opposite sides?"
+// The golden card by its KEY, never its text (WORD1 B2 rewords its question, CARD1-S2): b533a03c is the hash of the question
+// it was authored with ("Why must you trap the arm and leg on the same side rather than opposite sides?"), and a reworded
+// card carries it as its id (`k` on the wire), so this finds the same card under any wording.
+const GOLDEN_KEY = "b533a03c"
+const keyOf = (c: any) => c.k ?? fnv1a32(c.q)
 const MC_LINE = 36
 
 async function openDeck(j: any, page: any, deckKey: string) {
@@ -46,14 +50,14 @@ async function openDeck(j: any, page: any, deckKey: string) {
     timeout: 20_000,
   })
 }
-const presentByQ = (page: any, q: string) =>
-  page.evaluate((qq) => {
+const presentByKey = (page: any, key: string) =>
+  page.evaluate((kk) => {
     const a = (window as any).__neural
-    const c = (a.deck || []).find((x: any) => x.q === qq)
+    const c = (a.deck || []).find((x: any) => a.cardKey(x) === kk)
     if (!c) return null
     a.presentCard(a.cardKey(c))
     return true
-  }, q)
+  }, key)
 
 test("payload wiring: graded traps + tooltip detail actually ship (were 0 before)", () => {
   let mc = 0,
@@ -64,7 +68,7 @@ test("payload wiring: graded traps + tooltip detail actually ship (were 0 before
 })
 
 test("golden card: one-line options + authored plausible/trap tiers, straight from the payload", async ({ page }) => {
-  const g = (DECKS[GOLDEN_DECK].cards as any[]).find((c) => c.q === GOLDEN_Q)
+  const g = (DECKS[GOLDEN_DECK].cards as any[]).find((c) => keyOf(c) === GOLDEN_KEY)
   expect(g, "golden card in payload").toBeTruthy()
   expect(g.a.length).toBeLessThanOrEqual(MC_LINE) // one-line answer
   expect((g.mc.p.length + g.mc.t.length)).toBeGreaterThanOrEqual(3) // 2 plausible + 1 trap AUTHORED
@@ -76,7 +80,7 @@ test("golden card: one-line options + authored plausible/trap tiers, straight fr
   await j.boot("/")
   await j.land("Mount Top")
   await openDeck(j, page, GOLDEN_DECK)
-  expect(await presentByQ(page, GOLDEN_Q), "golden card found in the open deck").toBeTruthy()
+  expect(await presentByKey(page, GOLDEN_KEY), "golden card found in the open deck").toBeTruthy()
   // the MC block mounts once its distractor pool is resident (v1.80.4) — truth still lives only
   // in a._mc; this waits for it rather than reading a half-built surface
   await page.waitForFunction(() => !!(window as any).__neural._mc, null, { timeout: 20_000 })
@@ -107,13 +111,13 @@ test("recall reveal: one-liner answer + a 'More detail' tooltip expanding the fu
   // graduate the golden card to recall, reveal it
   await page.evaluate((qq) => {
     const a = (window as any).__neural
-    const c = a.deck.find((x: any) => x.q === qq)
+    const c = a.deck.find((x: any) => a.cardKey(x) === qq)
     const qh = a.cardKey(c)
     ;(a.stage[a._deckInfo.key] = a.stage[a._deckInfo.key] || {})[qh] = 2
     a.presentCard(qh)
     a.revealed = true
     a.renderDrill()
-  }, GOLDEN_Q)
+  }, GOLDEN_KEY)
 
   const more = page.locator("[data-mc-more]").first()
   await expect(more, "More-detail toggle present").toBeVisible()

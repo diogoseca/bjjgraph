@@ -56,7 +56,7 @@ description: "Defend and counter the Half Guard to X-Guard transition. Recogniti
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Half guard top: earliest cue that the bottom player is entering X-guard?",
+      "name": "Half Guard top: what is the earliest cue they're entering X-Guard?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is aggressive hip escaping toward your trapped leg side combined with angle creation underneath your base. This hip escape precedes any hook insertion and represents the moment when defensive action is easiest and most effective. Responding at this stage with forward pressure and crossface prevents the entire transition sequence from developing."
@@ -64,7 +64,7 @@ description: "Defend and counter the Half Guard to X-Guard transition. Recogniti
     },
     {
       "@type": "Question",
-      "name": "They get a shallow butterfly hook behind your knee — highest percentage defense from top?",
+      "name": "Half Guard, shallow hook behind your knee: what is the best defense?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Drive your trapped knee firmly to the mat while simultaneously sprawling your hips backward. This removes the space underneath you that powers the X-Guard elevation and makes it impossible for the bottom player to deepen the hook further. Combine this with crossface pressure to flatten them and prevent the outside leg from crossing your hip to complete the X-pattern."
@@ -72,7 +72,7 @@ description: "Defend and counter the Half Guard to X-Guard transition. Recogniti
     },
     {
       "@type": "Question",
-      "name": "Why is standing up dangerous when your opponent already has a butterfly hook behind your knee?",
+      "name": "Butterfly hook already behind your knee: why is standing up risky?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Standing up with a hook behind your knee creates the exact X-Guard entry conditions your opponent wants. Your standing posture elevates their hook, creates space underneath for their hips to slide into position, and raises your center of gravity, making you highly susceptible to powerful elevation sweeps. You must address the hook through knee driving and sprawling before considering standing."
@@ -80,7 +80,7 @@ description: "Defend and counter the Half Guard to X-Guard transition. Recogniti
     },
     {
       "@type": "Question",
-      "name": "What passing strategy should you employ after successfully defending the X-Guard entry attempt?",
+      "name": "X-Guard entry stopped from top: which pass do you use next?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "After preventing the X-Guard entry, immediately capitalize on the bottom player's compromised position by driving a knee slice pass through their half guard. Their hip escape to attempt the X-Guard entry has already created the angle your knee slice needs for completion. Follow with heavy crossface pressure and consolidate to side control before they can reset their guard structure and attempt another transition."

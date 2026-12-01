@@ -1035,7 +1035,7 @@
       }
     },
     {
-      "question": "Why is chest-to-back connection the central control mechanic of the front headlock for both players?",
+      "question": "Front Headlock: what is the central contest for both players?",
       "answer": "The controlling player's chest driving down onto the opponent's upper back is what collapses posture and denies the space needed to stand or rebuild base. That same connection defines the contest from the bottom: any air the controlled player wins between their back and the opponent's chest is the exact space they need to circle, shrimp, or stand. Because the position lives or dies on this contact, both players fight over the same seam rather than over the arms alone. When the connection is tight the top player's weight does the work; when it opens, the position begins to dissolve regardless of grips.",
       "answer_line": "Chest-to-back seam is the contest",
       "distractors": {
@@ -1046,7 +1046,8 @@
         "trap": [
           "A little space under you is fine"
         ]
-      }
+      },
+      "id": "a9935214"
     },
     {
       "question": "How do head control and far-side arm or shoulder control cage the front headlock?",
