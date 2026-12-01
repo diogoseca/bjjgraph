@@ -120,7 +120,7 @@ Content URLs and links prepare dormant controls (`NG_READING_DEFAULT_ON_CONTENT_
 A move or answer starts play, without a Practice gate, prior clock or miss.
 Principle, Learning, System and content-only pages have no seat. Automatic articles never pause
 a move; scrolling, selection or prose focus declines the live question and pauses without a
-miss. Reading keys, links, minimizing and Escape never start play or discard the
+miss. Reading keys, links and minimizing never start play or discard the
 article. See [Reading delivery](Architecture.md#reading-delivery) for source and media ownership.
 
 **A revealed answer can be put back.** `_recallBlock` builds Show / Hide / Review again / Got it

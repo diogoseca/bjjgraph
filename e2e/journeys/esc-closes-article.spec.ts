@@ -14,8 +14,8 @@ import { journey } from "../dsl"
  *
  * THE CLAIMS, by real keys and a real mouse on the real page (its article, its question and its videos are routed, not the
  * harness's empty ones; the video provider is the hermetic fixture of video-theater.spec.ts):
- *  1. One press per layer, top first: Esc with the video player open closes only the player; with the drawer open, only the
- *     drawer; then Esc closes the page whole. The address is the map's (`/`), pushed as a new entry; the app, its canvas and
+ *  1. One press per layer, top first: Esc with the video player open closes only the player; with the drawer open (the keys
+ *     on one of its controls, not in its search field), only the drawer; then Esc closes the page whole. The address is the map's (`/`), pushed as a new entry; the app, its canvas and
  *     its drawing context are the SAME objects, the window was not reloaded and the app was not fetched again.
  *  2. The camera TRAVELS: on the frame after the press it has barely moved, half way through it is half way (in log width),
  *     and it comes to rest at the end with every node the map draws inside the visible map (below the top row, beside the
@@ -39,7 +39,8 @@ import { journey } from "../dsl"
  *   E2 the drawer and the page in one press (the rung's `else` dropped) → claim 1 at "Esc closes only the drawer"
  *   E3 the address not written → claim 1 at "the address is the map's"
  *   E4 a reload on close (`location.assign`) → claim 1 at "the same app, not reloaded, not fetched again"
- *   E5 the camera jumps (no duration) → claim 2 at "the frame after the press: the camera has barely moved"
+ *   E5 the camera jumps (snapped onto the whole map at the press) → claim 2 at "the frame after the press: the camera has
+ *      barely moved"
  *   E6 a press mid-flight ignored (`_pullStop` off the pointerdown) → claim 4 at "the zoom stays where the drag took it"
  *   E7 reduced motion ignored → claim 6 at "the final framing on the first frame"
  *   E8 no pull-back at all (the press's small framing) → claim 2 at "every node the map draws is inside the visible map"
@@ -157,6 +158,12 @@ test.describe("Esc closes the open article, 1440x900", () => {
     // the drawer is above the page: Esc closes it, and only it
     await j.clickByMouse(".ng-logo", "the drawer button")
     await expect.poll(async () => { await frames(page, 100); return (await seen(page)).drawer }, { message: "premise: the drawer is open" }).toBe(true)
+    // the logo hands a desktop's keys to the search field (`toggleExplorer`), where Esc is the field's (the search test below);
+    // Tab takes them to the drawer's next control, so this press is the drawer's rung alone, with no text field to guard the page
+    await page.keyboard.press("Tab")
+    await frames(page, 100)
+    expect(await page.evaluate(() => { const t = document.activeElement as HTMLElement | null; return !!t && t !== document.body && !(t.tagName === "INPUT" || t.tagName === "TEXTAREA" || t.isContentEditable) }),
+      "premise: the keys are on a control of the drawer, not in a text field").toBe(true)
     await page.keyboard.press("Escape")
     await frames(page, 300)
     s = await seen(page)
@@ -180,6 +187,7 @@ test.describe("Esc closes the open article, 1440x900", () => {
     for (const ms of [608, 625, 625, 625, 1000]) { await frames(page, ms); at.push(await view(page)) }
     const rest = at[at.length - 1], end = at[at.length - 2]
     const p = (v: W) => progress(before, rest, v)
+    expect([rest.n > 1000, rest.out, rest.far], `every node the map draws is inside the visible map ${JSON.stringify(rest.rect)}`).toEqual([true, 0, []])
     expect(rest.vw / before.vw, "premise: the camera pulled back (the whole map is several times wider than the page's view)").toBeGreaterThan(4)
     expect(p(first), "the frame after the press: the camera has barely moved (it travels, it does not jump)").toBeLessThan(0.05)
     expect([p(at[0]) > 0.05, p(at[0]) < 0.4], "a quarter of the way: under way, not near the end").toEqual([true, true])
@@ -187,7 +195,6 @@ test.describe("Esc closes the open article, 1440x900", () => {
     expect(p(at[2]), "three quarters of the way: most of the zoom").toBeGreaterThan(0.6)
     expect(Math.abs(p(end) - 1), "at the end of the pull-back it has arrived").toBeLessThan(0.02)
     expect(Math.abs(end.vw - rest.vw) / rest.vw, "and comes to rest there").toBeLessThan(0.002)
-    expect([rest.n > 1000, rest.out, rest.far], `every node the map draws is inside the visible map ${JSON.stringify(rest.rect)}`).toEqual([true, 0, []])
     expect(fetched, "nothing of the app or the page was fetched again by the close").toEqual([])
     listen = false
     // ...and it stays: the pull-back's lease ends at 7 s and nothing takes the camera back to the page's node
@@ -279,7 +286,7 @@ test.describe("Esc closes the open article, 390x631", () => {
     const first = await view(page)
     await frames(page, 3500)
     const rest = await view(page)
-    expect(progress(before, rest, first), "the frame after the press: the camera has barely moved").toBeLessThan(0.05)
     expect([rest.n > 1000, rest.out, rest.far], `every node the map draws is inside the visible map ${JSON.stringify(rest.rect)}`).toEqual([true, 0, []])
+    expect(progress(before, rest, first), "the frame after the press: the camera has barely moved").toBeLessThan(0.05)
   })
 })
