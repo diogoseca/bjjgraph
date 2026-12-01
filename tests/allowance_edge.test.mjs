@@ -1,0 +1,494 @@
+// site/allowance-edge.mjs (v1.335.0): the monthly allowance of new pages, held at the edge.
+//
+// The middleware is driven exactly as Pages drives it: a Request, an env, and `next()` standing for the rest of the chain.
+// The network store is a D1 stand-in over node:sqlite (tests/_fake_d1.mjs), recording every call; subrequests (the account
+// database, crawler ranges, DNS) go through a recorded stub, never the network. So "off" can be proved to make ZERO store
+// calls and ZERO subrequests, and every verdict is read from what the middleware RETURNED.
+//
+// What a held page may keep is checked against REAL built pages, one of each kind (tests/artifacts/allowance_pages, copied
+// from the site's build), and against source/public itself whenever a build is present.
+// That the allowance is WIRED into functions/_middleware.js is pinned by tests/redirect_fallback_bundle.test.mjs, which
+// bundles the real entry. Not covered here: the Workers runtime itself and the platform's own request headers (checked on
+// the preview before the switch).
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import { readFileSync, existsSync } from "node:fs";
+import { gunzipSync } from "node:zlib";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+import { fakeD1 } from "./_fake_d1.mjs";
+import { makeAllowance, withAllowance, meterNumbers, networkOf, inCidr, crawlerCheck, isPrefetch, siteOf, METER_DEFAULTS } from "../site/allowance-edge.mjs";
+import { readdirSync, statSync } from "node:fs";
+import { withRedirects } from "../site/agent-response.mjs";
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+const LEAD = "The sweep starts from a seated guard: you pull the opponent's weight over your shin and lift as they post.";
+const PAGE = (title) => `<!DOCTYPE html><html><head><title>${title} | BJJ Graph</title>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"${title}","description":"HELD-DESCRIPTION repeated from the body"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why?","acceptedAnswer":{"@type":"Answer","text":"HELD-FAQ-ANSWER"}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HowTo","name":"How","step":[{"@type":"HowToStep","text":"HELD-STEP"}]}</script>
+<link rel="alternate" type="text/markdown" href="/markdown/x.md"/>
+</head><body><h1 class="article-title">${title}</h1><article class="popover-hint"><p>Also known as: a short line</p>
+<h2 id="how-it-works">How it works</h2><p>${LEAD}</p><h2 id="details">HELD-HEADING Details</h2><p>HELD-BODY with $& and $1 in it.</p></article>
+<div class="toc desktop-only"><button>Table of Contents</button><div id="toc-content"><ul><li class="depth-0"><a href="#details">HELD-HEADING Details</a></li><li class="depth-1"><div>nested</div><a href="#x">HELD-TOC-LINE</a></li></ul></div></div>
+</body></html>`;
+
+function stubFetch(routes = {}) {
+  const calls = [];
+  const fn = async (url, init = {}) => {
+    calls.push({ url: String(url), init });
+    for (const [prefix, answer] of Object.entries(routes)) if (String(url).startsWith(prefix)) return answer(url, init);
+    throw new Error("no route for " + url);
+  };
+  fn.calls = calls;
+  return fn;
+}
+const json = (v, status = 200) => () => new Response(JSON.stringify(v), { status, headers: { "content-type": "application/json" } });
+const ON = (over = {}) => ({ METER_HOLD: "on", METER_DB: fakeD1(), ...over });
+const verdictOf = (res) => Object.fromEntries((res.headers.get("x-bjj-allowance") || "").split(";").filter(Boolean).map((kv) => kv.trim().split("=")));
+
+async function hit(mw, p, { env, headers = {}, page, status = 200, type = "text/html; charset=utf-8", method = "GET", link } = {}) {
+  const request = new Request("https://site.test" + p, { method, headers: { "CF-Connecting-IP": "203.0.113.7", ...headers } });
+  const extra = link ? { link } : {};
+  const served = new Response(method === "HEAD" ? null : (page ?? PAGE(p.split("/").filter(Boolean).pop())), { status, headers: { "content-type": type, "cache-control": "public, max-age=300, stale-while-revalidate=3600", "x-content-type-options": "nosniff", etag: '"abc"', ...extra } });
+  let nexts = 0;
+  const res = await mw({ request, env, next: async () => { nexts++; return served; } });
+  return { res, served, nexts, verdict: verdictOf(res), body: res === served ? null : await res.text() };
+}
+const page = (i) => `/Transitions/Technique-${i}`;
+// Node's AbortSignal.timeout runs on an UNREFERENCED timer: with nothing else pending, the process would end before an
+// abort fires (the Workers runtime has no such quirk). Tests that wait on an abort hold the event loop open.
+// Bounded: if the abort never comes (a broken build), the loop is let go after 4 s and the test fails instead of hanging.
+const awake = async (fn) => { const keep = setInterval(() => {}, 50); const stop = setTimeout(() => clearInterval(keep), 4000); try { return await fn(); } finally { clearInterval(keep); clearTimeout(stop); } };
+const notes = (db) => Object.fromEntries(db.db.prepare("SELECT what, n FROM meter_daily").all().map((r) => [r.what, r.n]));
+
+test("the numbers are named variables with defaults: a visitor's 30, a connection's 90 (factor 3); anything but digits is the default", () => {
+  assert.deepEqual(METER_DEFAULTS, { visitorLimit: 30, netFactor: 3 });
+  assert.deepEqual(meterNumbers({}), { visitorLimit: 30, netFactor: 3, networkLimit: 90 });
+  assert.deepEqual(meterNumbers({ METER_VISITOR_LIMIT: " 20 ", METER_NET_FACTOR: "2" }), { visitorLimit: 20, netFactor: 2, networkLimit: 40 });
+  for (const bad of ["", " ", "x", "-1", "1.5", "3e2"]) assert.deepEqual(meterNumbers({ METER_VISITOR_LIMIT: bad, METER_NET_FACTOR: bad }), { visitorLimit: 30, netFactor: 3, networkLimit: 90 }, JSON.stringify(bad));
+});
+
+test("OFF (no switch, or anything but \"on\"): the very same response, zero store calls, zero subrequests, no log", async () => {
+  const logs = [];
+  const orig = { log: console.log, warn: console.warn, error: console.error };
+  for (const k of Object.keys(orig)) console[k] = (...a) => logs.push(a.join(" "));
+  try {
+    for (const env of [{}, { METER_HOLD: "off" }, { METER_HOLD: "ON" }, { METER_HOLD: "1" }]) {
+      const db = fakeD1(), f = stubFetch();
+      const mw = makeAllowance({ fetch: f });
+      for (const [p, headers] of [[page(1), {}], ["/Positions/Mount/Top", { authorization: "Bearer t", "x-bjj-free": "answered" }],
+        [page(2), { "user-agent": "Googlebot/2.1" }], [page(3), { "sec-purpose": "prefetch" }], ["/Principles/Alignment", {}], ["/", {}]]) {
+        const r = await hit(mw, p, { env: { ...env, METER_DB: db, SUPABASE_URL: "https://db.test", SUPABASE_ANON_KEY: "k" }, headers });
+        assert.equal(r.res, r.served, `${JSON.stringify(env)} ${p}: the response object itself`);
+        assert.equal(r.nexts, 1);
+      }
+      assert.equal(db.calls.length, 0, "no store call");
+      assert.equal(f.calls.length, 0, "no subrequest");
+    }
+  } finally { Object.assign(console, orig); }
+  assert.deepEqual(logs, []);
+});
+
+test("the entry functions/_middleware.js uses: off, the site's own middleware gets the ORIGINAL context and its very response comes back", async () => {
+  let seen = null, made = null;
+  const inner = withRedirects(null);
+  const spy = async (ctx) => { seen = ctx; made = await inner(ctx); return made; };
+  const f = stubFetch();
+  const onRequest = withAllowance(spy, { fetch: f });
+  const context = { request: new Request("https://site.test/Transitions/Arm-Drag"), env: {},
+    next: async () => new Response("<html><head></head><body><article>x</article></body></html>", { headers: { "content-type": "text/html" } }) };
+  const res = await onRequest(context);
+  assert.equal(seen, context, "the original context, its own next() included");
+  assert.equal(res, made, "the response object the site's middleware made");
+  assert.equal(f.calls.length, 0);
+});
+
+test("ON, signed out: 90 new pages for a connection, then the article is held back; a page opened already stays free", async () => {
+  const env = ON(), mw = makeAllowance({ fetch: stubFetch() });
+  for (let i = 1; i <= 90; i++) {
+    const r = await hit(mw, page(i), { env, headers: { "sec-fetch-mode": "navigate" } });
+    assert.equal(r.verdict.state, "open"); assert.equal(Number(r.verdict.used), i);
+  }
+  const link = '<https://site.test/sitemap.xml>; rel="sitemap"; type="application/xml", <https://site.test/markdown/Transitions/Technique-91.md>; rel="alternate"; type="text/markdown"';
+  const over = await hit(mw, page(91), { env, link });
+  assert.deepEqual([over.verdict.state, over.verdict.scope, over.verdict.used, over.verdict.limit], ["over", "network", "90", "90"]);
+  assert.equal(over.res.headers.get("cache-control"), "private, no-store");
+  for (const held of ["HELD-BODY", "HELD-FAQ-ANSWER", "HELD-STEP", "HELD-DESCRIPTION", "HELD-HEADING", "HELD-TOC-LINE", "How it works", "/markdown/x.md"]) {
+    assert.ok(!over.body.includes(held), `${held} is held back`);
+  }
+  assert.equal(over.res.headers.get("link"), '<https://site.test/sitemap.xml>; rel="sitemap"; type="application/xml"', "the alternate-format link goes");
+  assert.ok(over.body.includes(LEAD), "the opening paragraph stays");
+  assert.ok(over.body.includes('<h1 class="article-title">Technique-91</h1>'), "the title stays");
+  assert.match(over.body, /<div id="toc-content"><\/div>/, "the table of contents is emptied, its frame kept");
+  assert.match(over.body, /data-allowance-wall/);
+  assert.match(over.body, /New pages open again on 1 /);
+  const again = await hit(mw, page(1), { env, link });
+  assert.equal(again.verdict.state, "counted");
+  assert.ok(again.body.includes("HELD-BODY with $& and $1 in it.") && again.body.includes("HELD-TOC-LINE"), "whole, its text untouched by the rewrite");
+  assert.equal(again.res.headers.get("link"), link, "a whole page keeps its links");
+  assert.equal(again.res.headers.get("cache-control"), "private, max-age=300");
+  for (const h of ["etag", "content-length"]) assert.equal(again.res.headers.get(h), null, `${h} described the old body`);
+  assert.equal(again.res.headers.get("x-content-type-options"), "nosniff", "the chain's own headers are kept");
+});
+
+test("ON: every article carries the paywalled-content markup, the class it names is on the article exactly once", async () => {
+  const r = await hit(makeAllowance({ fetch: stubFetch() }), page(1), { env: ON() });
+  assert.match(r.body, /"isAccessibleForFree":false,"hasPart":\{"@type":"WebPageElement","isAccessibleForFree":false,"cssSelector":"\.bjj-metered"\}/);
+  assert.equal(r.body.match(/class="bjj-metered popover-hint"/g)?.length, 1);
+});
+
+test("one place, one page: two sides and the hub, either pair, a trailing slash; a missing page, HEAD, a non-article and a Markdown answer are never counted", async () => {
+  const env = ON(), mw = makeAllowance({ fetch: stubFetch() });
+  assert.equal((await hit(mw, "/Positions/Mount/Top", { env })).verdict.state, "open");
+  for (const same of ["/Positions/Mount/Bottom", "/Positions/Mount", "/Positions/Mount/"]) assert.equal((await hit(mw, same, { env })).verdict.state, "counted", same);
+  assert.equal((await hit(mw, "/Positions/K-Guard/bottom", { env })).verdict.state, "open");
+  assert.equal((await hit(mw, "/Positions/K-Guard/Bottom", { env })).verdict.state, "counted", "a role in another case is the same place");
+  assert.equal((await hit(mw, "/Transitions/Arm-Drag/Attacker", { env })).verdict.state, "open");
+  for (const same of ["/Transitions/Arm-Drag/Defender", "/Transitions/Arm-Drag", "/Transitions/Arm-Drag/"]) assert.equal((await hit(mw, same, { env })).verdict.state, "counted", same);
+  const before = env.METER_DB.calls.length;
+  for (const [p, opts] of [[page(7), { status: 404 }], [page(8), { method: "HEAD" }], [page(9), { type: "text/markdown; charset=utf-8" }],
+    ["/Principles/Alignment", {}], ["/Systems/Some-System", {}], ["/Positions", {}]]) {
+    const r = await hit(mw, p, { env, ...opts });
+    assert.equal(r.res, r.served, p + " passes untouched");
+  }
+  assert.equal(env.METER_DB.calls.length, before, "and the store is not touched");
+  assert.equal((await hit(mw, page(10), { env })).verdict.used, "4", "only Mount, K-Guard, Arm-Drag and Technique-10 were counted");
+});
+
+// Quartz's own slug rule (source/quartz/util/path.ts, sluggify); content/'s generated pages ARE the published addresses.
+const sluggify = (rel) => rel.split("/").map((seg) => seg.replace(/\s/g, "-").replace(/&/g, "-and-").replace(/%/g, "-percent").replace(/\?/g, "").replace(/#/g, "")).join("/");
+test("every address the site publishes belongs to exactly one place, the role folded in any case, as the database folds it", () => {
+  const addresses = [];
+  const walk = (dir) => {
+    for (const name of readdirSync(path.join(ROOT, dir))) {
+      const rel = path.join(dir, name);
+      if (statSync(path.join(ROOT, rel)).isDirectory()) walk(rel);
+      else if (name.endsWith(".md")) addresses.push("/" + sluggify(rel.split(path.sep).slice(1).join("/").replace(/\.md$/, "")));
+    }
+  };
+  for (const kind of ["Positions", "Transitions", "Submissions"]) walk(path.join("content", kind));
+  assert.ok(addresses.length >= 4000, `built ${addresses.length} published addresses from content/ (a positive count: zero fails)`);
+  const places = new Map();
+  for (const a of addresses) {
+    const place = a.replace(/\/(top|bottom|attacker|defender)$/i, "");
+    places.set(place, (places.get(place) || new Set()).add(siteOf(a)));
+  }
+  assert.deepEqual([...places].filter(([, s]) => s.size !== 1).map(([p]) => p), [], "a place counted under more than one key");
+  assert.ok(places.size >= 1000);
+  assert.equal(siteOf("/Positions/K-Guard/bottom"), siteOf("/Positions/K-Guard/Bottom"));
+});
+
+test("a prefetch is never served and never counted: Sec-Purpose, Purpose, X-Purpose and X-Moz", async () => {
+  const env = ON(), mw = makeAllowance({ fetch: stubFetch() });
+  for (const headers of [{ "sec-purpose": "prefetch" }, { "sec-purpose": "prefetch;prerender" }, { "sec-purpose": "prefetch;anonymous-client-ip" },
+    { purpose: "prefetch" }, { "x-purpose": "preview" }, { "x-moz": "prefetch" }]) {
+    const r = await hit(mw, page(1), { env, headers });
+    assert.equal(r.res.status, 503, JSON.stringify(headers));
+    assert.equal(r.res.headers.get("cache-control"), "no-store");
+    assert.equal(r.body, "");
+    assert.equal(r.res.headers.get("x-content-type-options"), "nosniff", "the chain's security headers are kept");
+  }
+  assert.equal(env.METER_DB.calls.length, 0, "nothing counted");
+  assert.equal(isPrefetch(new Headers({ "sec-fetch-mode": "navigate" })), false);
+  assert.equal((await hit(mw, page(1), { env })).verdict.used, "1", "the real load counts once");
+});
+
+test("the app's free claims open a page on its own fetch, never on a navigation", async () => {
+  const env = ON(), mw = makeAllowance({ fetch: stubFetch() });
+  for (let i = 1; i <= 90; i++) await hit(mw, page(i), { env });
+  for (const claim of ["answered", "landing", "opened"]) {
+    const r = await hit(mw, page(100), { env, headers: { "x-bjj-free": claim, "sec-fetch-mode": "cors" } });
+    assert.deepEqual([r.verdict.state, r.verdict.scope], ["free", "device"]);
+    assert.ok(r.body.includes("HELD-BODY"));
+  }
+  const nav = await hit(mw, page(100), { env, headers: { "x-bjj-free": "answered", "sec-fetch-mode": "navigate" } });
+  assert.equal(nav.verdict.state, "over", "a navigation's claim is not read");
+  const odd = await hit(mw, page(100), { env, headers: { "x-bjj-free": "because" } });
+  assert.equal(odd.verdict.state, "over", "only the three claims exist");
+});
+
+test("the device's own count, sent by the app, can only hold a page back", async () => {
+  const env = ON(), mw = makeAllowance({ fetch: stubFetch() });
+  const r = await hit(mw, page(1), { env, headers: { "x-bjj-device": "used=30" } });
+  assert.deepEqual([r.verdict.state, r.verdict.scope, r.verdict.limit], ["over", "device", "30"]);
+  assert.equal(env.METER_DB.calls.length, 0, "decided without the store");
+  assert.equal((await hit(mw, page(1), { env, headers: { "x-bjj-device": "used=29" } })).verdict.state, "open");
+  assert.equal((await hit(mw, page(2), { env, headers: { "x-bjj-device": "used=30", "sec-fetch-mode": "navigate" } })).verdict.state, "open", "not read on a navigation");
+});
+
+// What supabase/allowance_v1.sql's open_page answers through the API gateway (SQLSTATE -> HTTP, the gateway's mapping):
+// a verdict (200); "sign in first" / anonymous / no grant (42501 -> 401 signed out, 403 signed in); "not a counted page"
+// (22023 -> 400); an account deleted under a still-valid token (23503 -> 409); and the gateway's own failures.
+const RPC = "https://db.test/rest/v1/rpc/open_page";
+const pgError = (code, message, status) => json({ code, details: null, hint: null, message }, status);
+test("signed in: the database decides; 401/403 are a visitor; 'not a counted page' is served uncounted; anything else fails open and is noted", async () => {
+  const answers = {
+    over: json({ state: "over", used: 100, limit: 100, renews: "2027-01-01" }),
+    401: pgError("42501", "open_page: sign in first", 401), 403: pgError("42501", "permission denied for function open_page", 403),
+    notPage: pgError("22023", "open_page: not a counted page", 400), bad400: pgError("PGRST102", "Empty or invalid json", 400),
+    409: pgError("23503", "insert or update on table \"page_allowance\" violates foreign key constraint", 409),
+    500: json({ message: "upstream" }, 500), garbage: () => new Response("{not json", { status: 200 }),
+  };
+  let mode = "over";
+  const f = stubFetch({ [RPC]: (url, init) => answers[mode](url, init) });
+  const env = ON({ SUPABASE_URL: "https://db.test/", SUPABASE_ANON_KEY: "public-key" }), mw = makeAllowance({ fetch: f });
+  const over = await hit(mw, "/Positions/Mount/Top", { env, headers: { authorization: "Bearer tok" } });
+  assert.deepEqual([over.verdict.state, over.verdict.scope, over.verdict.limit], ["over", "account", "100"]);
+  assert.ok(!over.body.includes("HELD-BODY"));
+  const sent = f.calls.at(-1);
+  assert.equal(sent.init.headers.authorization, "Bearer tok");
+  assert.equal(sent.init.headers.apikey, "public-key");
+  assert.ok(sent.init.signal, "the call carries an abort signal");
+  assert.deepEqual(JSON.parse(sent.init.body), { page: "/Positions/Mount/Top" });
+  assert.equal(env.METER_DB.calls.length, 0, "a signed-in open is not counted on the network");
+  for (const m of ["401", "403"]) {
+    mode = m;
+    const r = await hit(mw, page(Number(m)), { env, headers: { authorization: "Bearer tok" } });
+    assert.deepEqual([r.verdict.state, r.verdict.scope], ["open", "network"], m + ": a visitor, counted on the network");
+  }
+  mode = "notPage";
+  const calls = env.METER_DB.calls.length;
+  const np = await hit(mw, page(5), { env, headers: { authorization: "Bearer tok" } });
+  assert.deepEqual([np.verdict.state, np.verdict.scope, np.verdict.reason], ["free", "account", "not-a-counted-page"]);
+  assert.ok(np.body.includes("HELD-BODY"));
+  assert.equal(env.METER_DB.calls.filter((c, i) => i >= calls && /reads_/.test(c)).length, 0, "counted nowhere");
+  for (const [m, reason] of [["bad400", "account-400"], ["409", "account-409"], ["500", "account-500"], ["garbage", "account-answer"]]) {
+    mode = m;
+    const r = await hit(mw, page(6), { env, headers: { authorization: "Bearer tok" } });
+    assert.deepEqual([r.verdict.state, r.verdict.scope, r.verdict.reason], ["unknown", "account", reason], m);
+    assert.ok(r.body.includes("HELD-BODY"), m + ": fail open");
+  }
+  assert.deepEqual(notes(env.METER_DB), { "not-a-counted-page": 1, "account-400": 1, "account-409": 1, "account-500": 1, "account-answer": 1 });
+  const nav = await hit(mw, page(7), { env, headers: { authorization: "Bearer tok", "sec-fetch-mode": "navigate" } });
+  assert.equal(nav.verdict.scope, "network", "a navigation's token is not read");
+  const noConfig = await hit(mw, page(8), { env: { ...env, SUPABASE_ANON_KEY: undefined }, headers: { authorization: "Bearer tok" } });
+  assert.equal(noConfig.verdict.scope, "network");
+  assert.equal(notes(env.METER_DB)["account-config"], 1);
+});
+
+test("signed in: a database that does not answer is abandoned at 800 ms (the call is aborted), served whole and noted", { timeout: 5000 }, async () => {
+  // this stub answers only by honouring the abort: without the signal the request never ends
+  const hang = stubFetch({ [RPC]: (url, init) => new Promise((_, no) => init.signal?.addEventListener("abort", () => no(init.signal.reason))) });
+  const env = ON({ SUPABASE_URL: "https://db.test", SUPABASE_ANON_KEY: "k" });
+  const t0 = Date.now();
+  const r = await awake(() => hit(makeAllowance({ fetch: hang }), page(1), { env, headers: { authorization: "Bearer tok" } }));
+  const took = Date.now() - t0;
+  assert.ok(took >= 700 && took < 2000, `abandoned after ${took} ms`);
+  assert.deepEqual([r.verdict.state, r.verdict.reason], ["unknown", "account-timeout"]);
+  assert.ok(r.body.includes("HELD-BODY"));
+  assert.equal(notes(env.METER_DB)["account-timeout"], 1);
+});
+
+test("a crawler is verified by its engine's published ranges, never by its user-agent alone; unreachable ranges fail open, noted", async () => {
+  const ranges = stubFetch({ "https://developers.google.com/": json({ prefixes: [{ ipv4Prefix: "66.249.64.0/27" }, { ipv6Prefix: "2001:4860:4801:10::/64" }] }) });
+  const env = ON(), mw = makeAllowance({ fetch: ranges });
+  for (let i = 1; i <= 90; i++) await hit(mw, page(i), { env });
+  const ua = { "user-agent": "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)" };
+  const real = await hit(mw, page(200), { env, headers: { ...ua, "CF-Connecting-IP": "66.249.64.5" } });
+  assert.deepEqual([real.verdict.state, real.verdict.scope], ["free", "crawler"]);
+  assert.ok(real.body.includes("HELD-BODY") && real.body.includes("HELD-FAQ-ANSWER"), "the whole article and its structured data");
+  assert.match(real.body, /"isAccessibleForFree":false/);
+  assert.ok(ranges.calls.every((c) => c.init.signal), "every range fetch carries an abort signal");
+  assert.ok(ranges.calls.every((c) => !/user-triggered/.test(c.url)), "only the search crawlers' lists");
+  const v6 = await hit(mw, page(200), { env, headers: { ...ua, "CF-Connecting-IP": "2001:4860:4801:10::abcd" } });
+  assert.equal(v6.verdict.scope, "crawler");
+  const fake = await hit(mw, page(200), { env, headers: ua });
+  assert.deepEqual([fake.verdict.state, fake.verdict.scope], ["over", "network"], "the claim alone gets a person's verdict");
+  // ranges are remembered for an hour per isolate, so the unreachable case uses an engine not fetched in this file
+  const nobody = makeAllowance({ fetch: stubFetch({ "https://www.bing.com/": json({}, 503) }) });
+  const unreachable = await hit(nobody, page(200), { env, headers: { "user-agent": "Mozilla/5.0 (compatible; bingbot/2.0)" } });
+  assert.deepEqual([unreachable.verdict.state, unreachable.verdict.reason], ["unknown", "ranges-unreachable"]);
+  assert.ok(unreachable.body.includes("HELD-BODY"), "fail open");
+  assert.equal(notes(env.METER_DB)["ranges-unreachable"], 1);
+});
+
+test("other engines are verified by reverse and forward DNS; a DNS check that fails, times out or floods is a PERSON", { timeout: 8000 }, async () => {
+  const dns = (routes) => stubFetch(Object.fromEntries(Object.entries(routes).map(([k, v]) => ["https://cloudflare-dns.com/dns-query?name=" + k, v])));
+  const ok = dns({ "7.113.0.203.in-addr.arpa&type=PTR": json({ Answer: [{ data: "crawl-203-0-113-7.applebot.apple.com." }] }),
+    "crawl-203-0-113-7.applebot.apple.com&type=A": json({ Answer: [{ data: "203.0.113.7" }] }),
+    "8.113.0.203.in-addr.arpa&type=PTR": json({ Answer: [{ data: "spoof.applebot.apple.com." }] }),
+    "spoof.applebot.apple.com&type=A": json({ Answer: [{ data: "198.51.100.1" }] }) });
+  assert.equal(await crawlerCheck("Applebot/0.1", "203.0.113.7", ok), "verified");
+  assert.equal(await crawlerCheck("Applebot/0.1", "203.0.113.8", ok), "refused", "a forward lookup that does not come back refuses");
+  assert.equal(await crawlerCheck("Mozilla/5.0 Safari", "203.0.113.7", ok), null);
+  assert.ok(ok.calls.every((c) => c.init.signal), "every DNS lookup carries an abort signal");
+  // failures: the resolver unreachable, a refused forward lookup, a PTR answer that floods, a resolver that never answers
+  const throwing = stubFetch();
+  assert.equal(await crawlerCheck("Applebot/0.1", "203.0.113.9", throwing), "refused");
+  const badForward = dns({ "10.113.0.203.in-addr.arpa&type=PTR": json({ Answer: [{ data: "x.applebot.apple.com." }] }), "x.applebot.apple.com&type=A": json({}, 400) });
+  assert.equal(await crawlerCheck("Applebot/0.1", "203.0.113.10", badForward), "refused");
+  const flood = stubFetch({ "https://cloudflare-dns.com/dns-query?name=11.113.0.203.in-addr.arpa&type=PTR": json({ Answer: Array.from({ length: 60 }, (_, i) => ({ data: `h${i}.applebot.apple.com.` })) }),
+    "https://cloudflare-dns.com/": json({ Answer: [] }) });
+  assert.equal(await crawlerCheck("Applebot/0.1", "203.0.113.11", flood), "refused");
+  assert.ok(flood.calls.length <= 4, `at most one reverse and three forward lookups (${flood.calls.length})`);
+  const hang = stubFetch({ "https://cloudflare-dns.com/": (url, init) => new Promise((_, no) => init.signal?.addEventListener("abort", () => no(init.signal.reason))) });
+  const t0 = Date.now();
+  assert.equal(await awake(() => crawlerCheck("Applebot/0.1", "203.0.113.12", hang)), "refused");
+  assert.ok(Date.now() - t0 < 2000, "a resolver that never answers is abandoned");
+  // through the middleware: such a visitor gets a person's verdict, here the device's own count
+  const r = await hit(makeAllowance({ fetch: throwing }), page(1), { env: ON(), headers: { "user-agent": "Applebot/0.1", "CF-Connecting-IP": "203.0.113.13", "x-bjj-device": "used=999" } });
+  assert.deepEqual([r.verdict.state, r.verdict.scope], ["over", "device"]);
+  assert.ok(!r.body.includes("HELD-BODY"));
+});
+
+test("the store failing, missing or slow: the page is served whole (fail open), the reason noted", async () => {
+  const broken = { prepare: () => { throw new Error("D1 down"); }, batch: async () => { throw new Error("D1 down"); } };
+  const mw = makeAllowance({ fetch: stubFetch() });
+  for (const [env, reason] of [[ON({ METER_DB: broken }), "store-error"], [ON({ METER_DB: undefined }), "store-missing"]]) {
+    const r = await hit(mw, page(1), { env });
+    assert.deepEqual([r.verdict.state, r.verdict.reason], ["unknown", reason]);
+    assert.ok(r.body.includes("HELD-BODY"));
+  }
+  const slow = { prepare: () => ({ bind() { return this; }, first: () => new Promise(() => {}), run: () => new Promise(() => {}), all: () => new Promise(() => {}) }), batch: () => new Promise(() => {}) };
+  const t0 = Date.now(), r = await hit(mw, page(1), { env: ON({ METER_DB: slow }) });
+  assert.deepEqual([r.verdict.state, r.verdict.reason], ["unknown", "store-timeout"]);
+  assert.ok(Date.now() - t0 < 1000, "the store's budget, and the note's, are short");
+});
+
+test("the address is never stored and never logged; the network is the IPv4 address or the IPv6 /64", async () => {
+  assert.equal(networkOf("203.0.113.7"), "203.0.113.7");
+  assert.equal(networkOf("2001:db8:aa:bb:1:2:3:4"), "2001:db8:aa:bb::/64");
+  assert.equal(networkOf("2001:db8:aa:bb::9"), networkOf("2001:db8:aa:bb:ffff::1"), "one /64, one network");
+  assert.notEqual(networkOf("2001:db8:aa:bb::9"), networkOf("2001:db8:aa:bc::9"));
+  assert.equal(networkOf("not an address"), null);
+  assert.ok(inCidr("66.249.64.31", "66.249.64.0/27") && !inCidr("66.249.64.32", "66.249.64.0/27"));
+  const logs = [], orig = { log: console.log, warn: console.warn, error: console.error };
+  for (const k of Object.keys(orig)) console[k] = (...a) => logs.push(a.join(" "));
+  const env = ON();
+  try {
+    const mw = makeAllowance({ fetch: stubFetch() });
+    for (const ip of ["198.51.100.23", "2001:db8:77:88::5"]) for (let i = 1; i <= 3; i++) await hit(mw, page(i), { env, headers: { "CF-Connecting-IP": ip } });
+    await hit(mw, page(1), { env, headers: { "CF-Connecting-IP": "garbage" } });   // noted as no-address, nothing else
+  } finally { Object.assign(console, orig); }
+  const store = JSON.stringify(env.METER_DB.db.prepare("SELECT name FROM sqlite_master WHERE type='table'").all()
+    .flatMap(({ name }) => env.METER_DB.db.prepare(`SELECT * FROM ${name}`).all()));
+  for (const needle of ["198.51.100.23", "198.51.100", "2001:db8:77:88", "garbage", "Technique-1"]) {
+    assert.ok(!store.includes(needle), `${needle} is not in the store`);
+    assert.ok(!logs.join("\n").includes(needle), `${needle} is not in a log line`);
+  }
+  assert.equal(notes(env.METER_DB)["no-address"], 1);
+});
+
+test("the limit holds EXACTLY under concurrency: 20 new pages at once at 89 of 90 admit one; 20 of one page admit it once", async () => {
+  const env = ON({ METER_DB: fakeD1({ latency: 3 }) }), mw = makeAllowance({ fetch: stubFetch() });
+  for (let i = 1; i <= 89; i++) await hit(mw, page(i), { env });
+  const burst = await Promise.all(Array.from({ length: 20 }, (_, k) => hit(mw, page(1000 + k), { env })));
+  assert.deepEqual([burst.filter((r) => r.verdict.state === "open").length, burst.filter((r) => r.verdict.state === "over").length], [1, 19]);
+  assert.equal(env.METER_DB.db.prepare("SELECT COUNT(*) AS n FROM reads_" + new Date().toISOString().slice(0, 7).replace("-", "")).get().n, 90);
+  const fresh = ON({ METER_DB: fakeD1({ latency: 3 }) });
+  const same = await Promise.all(Array.from({ length: 20 }, () => hit(mw, page(1), { env: fresh })));
+  assert.deepEqual([same.filter((r) => r.verdict.state === "open").length, same.filter((r) => r.verdict.state === "counted").length], [1, 19]);
+});
+
+test("a new month drops only EARLIER months: a late request dated the old month fails open and deletes nothing; one network, one code", async () => {
+  const iso1 = await import("../site/allowance-edge.mjs?isolate=1"), iso2 = await import("../site/allowance-edge.mjs?isolate=2"), iso3 = await import("../site/allowance-edge.mjs?isolate=3");
+  const env = ON();
+  const dec = new Date(Date.UTC(2026, 11, 31, 23, 59, 59, 990)), jan = new Date(Date.UTC(2027, 0, 1, 0, 0, 0, 10));
+  const via = (mod, now) => mod.makeAllowance({ fetch: stubFetch(), now: () => now });
+  for (let i = 1; i <= 3; i++) await hit(via(iso1, dec), page(i), { env });
+  const before = env.METER_DB.db.prepare("SELECT net FROM reads_202612 LIMIT 1").get().net;
+  const first = await hit(via(iso1, jan), page(1), { env });
+  assert.deepEqual([first.verdict.state, first.verdict.used, first.verdict.renews], ["open", "1", "2027-02-01"]);
+  // a cold isolate finishes a request whose clock was read in December
+  const lateOne = await hit(via(iso2, dec), page(60), { env });
+  assert.deepEqual([lateOne.verdict.state, lateOne.verdict.reason], ["unknown", "store-late-month"]);
+  const tables = env.METER_DB.db.prepare("SELECT name FROM sqlite_master WHERE type='table' AND name GLOB 'reads_*' ORDER BY name").all().map((t) => t.name);
+  assert.deepEqual(tables, ["reads_202701"], "December's table went at the rollover, January's stays");
+  assert.deepEqual(env.METER_DB.db.prepare("SELECT month FROM salts").all().map((r) => r.month), ["2027-01"]);
+  assert.equal((await hit(via(iso1, jan), page(2), { env })).verdict.used, "2", "the warm isolate goes on");
+  assert.equal((await hit(via(iso3, jan), page(3), { env })).verdict.used, "3", "a cold one counts on the same code");
+  assert.equal(env.METER_DB.db.prepare("SELECT COUNT(DISTINCT net) AS n FROM reads_202701").get().n, 1, "one network, one code");
+  assert.notEqual(env.METER_DB.db.prepare("SELECT net FROM reads_202701 LIMIT 1").get().net, before, "and not last month's");
+});
+
+test("a rollover never drops the current month or a later one, even when the store holds a later table but no later salt", async () => {
+  // a January request created its table, then could not mint January's salt (the store failed in between)
+  const env = ON();
+  env.METER_DB.db.exec("CREATE TABLE reads_202701 (net TEXT NOT NULL, page TEXT NOT NULL, PRIMARY KEY (net, page)) WITHOUT ROWID; INSERT INTO reads_202701 VALUES ('n', 'p')");
+  const dec = new Date(Date.UTC(2026, 11, 31, 23, 59, 59));
+  const r = await hit(makeAllowance({ fetch: stubFetch(), now: () => dec }), page(1), { env });
+  assert.equal(r.verdict.state, "open", "December's request is counted in December");
+  const tables = env.METER_DB.db.prepare("SELECT name FROM sqlite_master WHERE type='table' AND name GLOB 'reads_*' ORDER BY name").all().map((x) => x.name);
+  assert.deepEqual(tables, ["reads_202612", "reads_202701"], "January's table is still there");
+  assert.equal(env.METER_DB.db.prepare("SELECT COUNT(*) AS n FROM reads_202701").get().n, 1);
+});
+
+test("a page whose article is not found exactly once is served whole, the reason noted", async () => {
+  const env = ON(), mw = makeAllowance({ fetch: stubFetch() });
+  for (let i = 1; i <= 90; i++) await hit(mw, page(i), { env });
+  const twice = PAGE("x").replace("</body>", "<article>another</article></body>");
+  const r = await hit(mw, page(300), { env, page: twice });
+  assert.deepEqual([r.verdict.state, r.verdict.reason], ["unknown", "no-single-article"]);
+  assert.ok(r.body.includes("HELD-BODY"));
+  assert.equal(r.res.headers.get("cache-control"), "private, max-age=300");
+  assert.equal(notes(env.METER_DB)["no-single-article"], 1);
+});
+
+// ── a held REAL page keeps no sentence of the article, no heading but the title, none of its structured data ──────────
+const decode = (s) => s.replace(/&(#\d+|#x[0-9a-f]+|amp|lt|gt|quot|apos|nbsp);/gi, (m, e) => {
+  if (e[0] === "#") return String.fromCodePoint(e[1] === "x" || e[1] === "X" ? parseInt(e.slice(2), 16) : Number(e.slice(1)));
+  return { amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", nbsp: " " }[e.toLowerCase()];
+}).replace(/\\u([0-9a-f]{4})/gi, (m, h) => String.fromCharCode(parseInt(h, 16))).replace(/\\"/g, '"').replace(/\s+/g, " ");
+const texts = (html) => html.replace(/<(script|style)\b[\s\S]*?<\/\1>/gi, " ").split(/<[^>]+>/).map((t) => decode(t).trim()).filter(Boolean);
+const strings = (v, out = []) => { if (typeof v === "string") out.push(decode(v).trim()); else if (v && typeof v === "object") for (const x of Object.values(v)) strings(x, out); return out; };
+function forbidden(html) {
+  const art = /<article\b[^>]*>([\s\S]*?)<\/article>/.exec(html)[1];
+  const title = decode(/<h1\b[^>]*>([\s\S]*?)<\/h1>/.exec(html)?.[1].replace(/<[^>]+>/g, "") || "").trim();
+  const lead = [...art.matchAll(/<p\b[^>]*>[\s\S]*?<\/p>/g)].map((m) => m[0]).find((p) => p.replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim().length >= 80) || "";
+  const kept = decode(lead.replace(/<[^>]+>/g, " ")) + " " + title;
+  // a link to another place shows that place's name, which the site-wide list the app boots from (__rollPositions, the same
+  // on every page) carries anyway: a name, not a sentence of this article
+  const places = new Set([...(/window\.__rollPositions=(\[[\s\S]*?\]);?\s*<\/script>/.exec(html)?.[1] || "").matchAll(/"n":"((?:[^"\\]|\\.)*)"/g)].map((m) => decode(m[1]).trim()));
+  const names = [...places].join("\n");   // a place's name, with or without its side ("… Control" in "… Control Bottom")
+  const sentences = texts(art).filter((t) => t.length >= 25 && !kept.includes(t) && !names.includes(t));
+  const headings = [...art.matchAll(/<h([2-6])\b[^>]*>([\s\S]*?)<\/h\1>/g)].map((m) => decode(m[2].replace(/<[^>]+>/g, " ")).trim()).filter((h) => h.length >= 4 && h !== title);
+  // the page's own short search description (meta, og, twitter) stays: the plan keeps it, and structured data repeats it
+  const described = [...html.matchAll(/<meta (?:name|property)="(?:description|og:description|twitter:description)" content="([^"]*)"/g)].map((m) => decode(m[1]).trim()).join("\n");
+  const data = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map((m) => JSON.parse(m[1]))
+    .filter((j) => !["Organization", "BreadcrumbList"].includes(j["@type"])).flatMap((j) => strings(j))
+    .filter((t) => t.length >= 25 && !kept.includes(t) && !t.startsWith("http") && !described.includes(t));
+  const cards = JSON.parse(/<script\b[^>]*\bid="page-graph-data"[^>]*>([\s\S]*?)<\/script>/.exec(html)?.[1] || "{}").flashcards || [];
+  data.push(...cards.flatMap((c) => [c.question, c.answer]).filter((t) => typeof t === "string" && t.length >= 25).map((t) => decode(t).trim()));
+  return { sentences, headings, data, lead };
+}
+async function holdReal(html, p) {
+  const env = ON({ METER_VISITOR_LIMIT: "1", METER_NET_FACTOR: "1" }), mw = makeAllowance({ fetch: stubFetch() });
+  await hit(mw, "/Positions/Closed-Guard/Top", { env, page: html });   // spends the connection's one page
+  return hit(mw, p, { env, page: html });
+}
+const manifest = JSON.parse(readFileSync(path.join(ROOT, "tests/artifacts/allowance_pages/manifest.json"), "utf8")).pages;
+const realPages = Object.entries(manifest).map(([name, { path: p, descriptionQuotesArticle }]) => [name, p, () => gunzipSync(readFileSync(path.join(ROOT, `tests/artifacts/allowance_pages/${name}.html.gz`))).toString("utf8"), !!descriptionQuotesArticle]);
+const built = path.join(ROOT, "source/public");
+if (existsSync(path.join(built, "Positions/Mount/Top.html"))) {
+  for (const [name, p] of Object.entries(manifest).map(([n, v]) => [n, v.path])) realPages.push([name + " (this build)", p, () => readFileSync(path.join(built, p + ".html"), "utf8"), false]);
+}
+// The head's existing search description (meta, og, twitter) is kept as today, by design: search results already show it.
+// On some pages it quotes a sentence or two of the article; one sample is such a page, so the exception is exercised.
+const DESCRIPTION_TAGS = /<meta (?:name|property)="(?:description|og:description|twitter:description)" content="[^"]*"\s*\/?>/g;
+for (const [name, p, load, quotes] of realPages) {
+  test(`a held real page withholds its body, headings, contents list and structured data; its search description is kept as today: ${name} ${p}`, async () => {
+    const html = load();
+    const f = forbidden(html);
+    assert.ok(f.sentences.length >= 20 && f.headings.length >= 2, `the page has an article to hold (${f.sentences.length} sentences, ${f.headings.length} headings)`);
+    const r = await holdReal(html, p);
+    assert.equal(r.verdict.state, "over");
+    const description = html.match(DESCRIPTION_TAGS) || [];
+    assert.deepEqual(r.body.match(DESCRIPTION_TAGS) || [], description, "the search description is kept exactly as today");
+    const quoted = f.sentences.filter((t) => decode(description.join(" ")).includes(t));
+    if (quotes) assert.ok(quoted.length > 0, "this sample's search description quotes its article, the case the exception is for");
+    const everywhere = decode(r.body.replace(DESCRIPTION_TAGS, "")) + "\n" + [...r.res.headers].map(([k, v]) => k + ": " + v).join("\n");
+    const left = (list) => list.filter((t) => everywhere.includes(t));
+    assert.deepEqual(left(f.sentences), [], "article sentences left outside the kept search description");
+    assert.deepEqual(left(f.headings), [], "article headings left (the table of contents included)");
+    assert.deepEqual(left(f.data), [], "structured data left");
+    assert.ok(f.lead && r.body.includes(f.lead), "the opening paragraph stays, as it was");
+    assert.match(r.body, /data-allowance-wall/);
+    assert.equal(r.res.headers.get("cache-control"), "private, no-store");
+    // control: the same page served whole keeps all of it
+    const whole = await hit(makeAllowance({ fetch: stubFetch() }), p, { env: ON(), page: html });
+    const all = decode(whole.body);
+    assert.equal(whole.verdict.state, "open");
+    assert.deepEqual(f.headings.filter((t) => !all.includes(t)), [], "a whole page keeps its headings");
+  });
+}

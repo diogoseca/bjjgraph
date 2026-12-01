@@ -35,16 +35,11 @@ ROLES = ('attacker', 'defender')
 
 
 def legacy_cards(cards):
-    """The pre-D-321 submission wire, including key order and the safety flag. A card that carries an authored `id`
-    (CARD1-S2, v1.303.0: a reworded card keeps its key) carries it between the answer and the flag, as
-    scripts/regenerate_graph.py `_qa_id` writes it; the first content ids shipped with WORD1 B1 (v1.317.0)."""
-    def one(c):
-        out = {'question': c.get('question', ''), 'answer': c.get('answer', '')}
-        if c.get('id'):
-            out['id'] = c['id']
-        out['safetyCritical'] = c.get('safety_critical', False)
-        return out
-    return [one(c) for c in cards]
+    """The pre-D-321 submission wire, including key order and the safety flag. A card's authored `id` rides between the
+    answer and the flag, as graph.json writes it since CARD1-S2 (`_qa_id`); the first content ids came with SHARE1, v1.336.0."""
+    return [{'question': c.get('question', ''), 'answer': c.get('answer', ''),
+             **({'id': c['id']} if c.get('id') is not None else {}),
+             'safetyCritical': c.get('safety_critical', False)} for c in cards]
 
 
 def encoded(value):

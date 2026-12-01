@@ -288,7 +288,7 @@
         }
       },
       {
-        "question": "When is the optimal timing window to attempt this transition?",
+        "question": "Reverse X-Guard to Standard X-Guard: when should you try it?",
         "answer": "The optimal time is when your opponent successfully defends your Reverse X-Guard sweep by widening their base or shifting weight to the attacked side. Their defensive commitment creates vulnerability to opposite-side attacks. It is also effective when they begin dropping weight to smash, as you can use their forward pressure to facilitate the hip rotation needed for hook repositioning.",
         "answer_line": "When they defend by widening base",
         "distractors": {
@@ -299,7 +299,8 @@
           "trap": [
             "When they retreat to standing"
           ]
-        }
+        },
+        "id": "3084ca8c"
       },
       {
         "question": "How do you handle an opponent who drops their weight and drives forward during the transition?",

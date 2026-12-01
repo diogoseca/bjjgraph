@@ -100,7 +100,7 @@ description: "How to execute Reverse the entanglement to Outside Ashi in BJJ. At
     },
     {
       "@type": "Question",
-      "name": "When is the optimal timing window to attempt this reversal?",
+      "name": "Reverse the entanglement to Outside Ashi: when should you try it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The optimal window occurs when opponent commits weight forward during submission attempt, during grip transitions between attacks, or when they shift weight to advance position. Never attempt when opponent has neutral balanced base. Look for micro-movements indicating weight commitment before initiating reversal."

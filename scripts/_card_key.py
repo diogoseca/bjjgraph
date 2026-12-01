@@ -16,7 +16,9 @@ import re
 
 from _neural_content import fnv1a32
 
-CARD_ID = re.compile(r"^[0-9a-f]{8}$")
+# `\Z`, never `$` (EKEY1-R1, the PR #483 read, M1): Python's `$` also matches before a final newline, so "<an id>\n" passed
+# here while the app's /^[0-9a-f]{8}$/ refuses it, and a key nothing reads shipped. Every `.match` caller is exact through this.
+CARD_ID = re.compile(r"^[0-9a-f]{8}\Z")
 
 
 def is_card(c) -> bool:

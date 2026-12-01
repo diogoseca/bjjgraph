@@ -83,6 +83,7 @@
     "yargs": "^17.7.2"
   },
   "devDependencies": {
+    "@electric-sql/pglite": "0.6.1",
     "@types/cli-spinner": "^0.2.3",
     "@types/hast": "^3.0.4",
     "@types/js-yaml": "^4.0.9",

@@ -90,7 +90,7 @@ description: "How to execute Inverted Guard Elevation Sweep in BJJ. Attacking pe
     },
     {
       "@type": "Question",
-      "name": "What grip configuration provides the best control during the sweep?",
+      "name": "Inverted Guard Elevation Sweep: which grips control it best?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Grips on the opponent's ankles, heels, or pants near the ankle area provide the best control. These grips serve a dual purpose: preventing the opponent from stepping back to recover base, and providing additional pulling leverage during the hip elevation phase that supplements your leg hook control."

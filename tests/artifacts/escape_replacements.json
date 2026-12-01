@@ -1,0 +1,4 @@
+{
+ "_note": "EKEY1-R2 (v1.334.0): an escape card REPLACED by a new escape at its destination, recorded by the author with its reason (python3 scripts/check_card_keys.py --accept-escape-replacement \"<submission>\" <old key> --reason \"...\"). The card-key gate then reads that old card as deleted, not as a rewording without its id; its players' answers stay under a key nothing reads, by this record, which the reviewer reads in the diff. A rewording is never recorded here: it keeps its old key as its id.",
+ "replacements": []
+}

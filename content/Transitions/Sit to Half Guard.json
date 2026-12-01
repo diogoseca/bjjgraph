@@ -241,7 +241,7 @@
         }
       },
       {
-        "question": "When is the optimal timing window to execute this escape?",
+        "question": "Sit to Half Guard: when should you try it?",
         "answer": "Execute after opponent establishes grip access but before they apply full perpendicular body pressure with the choke locked. This window typically occurs during their weight transition while deepening grips. Too early exposes your back unnecessarily; too late and the sitting motion tightens an already-locked choke.",
         "answer_line": "Before choke fully locks",
         "distractors": {
@@ -252,7 +252,8 @@
           "trap": [
             "Wait for perpendicular pressure"
           ]
-        }
+        },
+        "id": "86b0f102"
       },
       {
         "question": "What is the most critical body part to position immediately as your hip contacts the mat?",

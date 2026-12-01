@@ -44,6 +44,8 @@ import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { spawnSync } from "node:child_process";
 import { ngKnowledgeQuestionHash as H, ngKnowledgeCardKey as K, ngKnowledgeMergeRow } from "../neural/src/knowledge-profile.src.js";
+// A WIRE CARD IS MATCHED BY ITS KEY (`K`: its `k`, else its question's hash), as the app and the carry file key it (SHARE1,
+// v1.336.0: the first content ids put a `k` on the wire, so a card matched by its text hash stopped matching its own key).
 import { ngCarryDecks, ngCarryFiles, ngCarryRead, ngCarryApply, ngCarryDone, ngCarryCount, ngCarryStateRead, NG_CARRY_BEFORE, NG_CARRY_TRIES,
   ngProgressPracticeKey, ngProgressGuestMerge } from "../neural/src/progress-owner.src.js";
 import { knowledgeSource } from "./_knowledge_profile_harness.mjs";

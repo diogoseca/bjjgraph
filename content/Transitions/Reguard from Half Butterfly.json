@@ -308,7 +308,7 @@
         }
       },
       {
-        "question": "What are the entry requirements that must exist before you can attempt this reguard?",
+        "question": "Reguard from Half Butterfly: what must be in place first?",
         "answer": "Four conditions must be present: an active butterfly hook with upward pressure capability on the free leg, at least one upper body frame or grip controlling the opponent's posture on the trapped-leg side, sufficient hip mobility with shoulders not completely flattened to the mat, and the opponent's weight not fully committed to pinning the trapped leg. If any condition is missing, address it first—recover posture, establish a frame, or reactivate the hook before attempting extraction.",
         "answer_line": "Active hook, frame, hips, gap",
         "distractors": {
@@ -319,7 +319,8 @@
           "trap": [
             "Force it even if flattened"
           ]
-        }
+        },
+        "id": "664fd84a"
       },
       {
         "question": "What is the correct path for the trapped knee during extraction and why is it circular?",

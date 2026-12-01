@@ -282,7 +282,7 @@
         }
       },
       {
-        "question": "What is the most critical hip position during this transition and why?",
+        "question": "Leg Drag to North-South: where must your hips be?",
         "answer": "Your hips must stay extremely low throughout the entire transition—sliding across the mat rather than lifting. Lifting your hips creates space that allows the opponent to insert frames, recover guard with a knee, or turn to turtle. Low hips maintain constant pressure and prevent defensive reactions.",
         "answer_line": "Hips low, slide across the mat",
         "distractors": {
@@ -293,7 +293,8 @@
           "trap": [
             "Lift hips to walk around faster"
           ]
-        }
+        },
+        "id": "5e894750"
       },
       {
         "question": "Circling from leg drag toward north-south, they turn into you — what adjustment?",

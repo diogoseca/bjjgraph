@@ -66,7 +66,7 @@ description: "Defend the Breadcutter Choke from Side Control. Recognition cues, 
     },
     {
       "@type": "Question",
-      "name": "When should you tap to the Breadcutter Choke to prevent injury?",
+      "name": "Breadcutter Choke from Side Control: when should you tap?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Tap immediately when you feel bilateral pressure on both sides of your neck and cannot effectively strip either collar grip. Blood chokes can cause unconsciousness in as few as four to six seconds once fully locked. Do not wait to see if you can tough it out. Use verbal tap, hand tap on opponent or mat, or foot tap on mat. Tap early and tap often in training."

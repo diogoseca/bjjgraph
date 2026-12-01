@@ -214,7 +214,7 @@ The most critical defensive principle is urgency during the transition combined 
 
 </div>
 
-<div class="film-clip">
+<div class="film-clip film-clip--vertical">
 
 ![](https://www.youtube.com/watch?v=kNdKfUdgO4I)
 

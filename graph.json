@@ -47437,7 +47437,7 @@
           }
         },
         {
-          "question": "What is the primary escape your opponent will attempt and how do you shut it down?",
+          "question": "Toe Hold Control: how do you shut down their main escape?",
           "answer": "The primary escape is the sit-up combined with leg extraction through hip extension. Shut this down by maintaining constant forward pressure on the knee line with your chest, keeping their leg isolated from their hip. Control their free leg positioning with your hips or knees to prevent them from generating pushing power that creates the space needed for extraction.",
           "answer_line": "Chest pressure blocks the sit-up",
           "distractors": {
@@ -47448,7 +47448,8 @@
             "trap": [
               "Free their far leg for base"
             ]
-          }
+          },
+          "id": "885427a2"
         },
         {
           "question": "Your opponent rotates their knee outward attempting to clear the entanglement - what do you do?",
@@ -47667,7 +47668,7 @@
             }
           },
           {
-            "question": "What is the primary escape your opponent will attempt and how do you shut it down?",
+            "question": "Toe Hold Control: how do you shut down their main escape?",
             "answer": "The primary escape is the sit-up combined with leg extraction through hip extension. Shut this down by maintaining constant forward pressure on the knee line with your chest, keeping their leg isolated from their hip. Control their free leg positioning with your hips or knees to prevent them from generating pushing power that creates the space needed for extraction.",
             "answer_line": "Chest pressure blocks the sit-up",
             "distractors": {
@@ -47678,7 +47679,8 @@
               "trap": [
                 "Free their far leg for base"
               ]
-            }
+            },
+            "id": "885427a2"
           },
           {
             "question": "Your opponent rotates their knee outward attempting to clear the entanglement - what do you do?",
@@ -48245,7 +48247,7 @@
           }
         },
         {
-          "question": "What is the primary escape your opponent will attempt and how do you shut it down?",
+          "question": "Toe Hold Control: how do you shut down their main escape?",
           "answer": "The primary escape is the sit-up combined with leg extraction through hip extension. Shut this down by maintaining constant forward pressure on the knee line with your chest, keeping their leg isolated from their hip. Control their free leg positioning with your hips or knees to prevent them from generating pushing power that creates the space needed for extraction.",
           "answer_line": "Chest pressure blocks the sit-up",
           "distractors": {
@@ -48256,7 +48258,8 @@
             "trap": [
               "Free their far leg for base"
             ]
-          }
+          },
+          "id": "885427a2"
         },
         {
           "question": "Your opponent rotates their knee outward attempting to clear the entanglement - what do you do?",
@@ -56814,7 +56817,7 @@
           }
         },
         {
-          "question": "What is the primary escape your opponent will attempt and how do you shut it down?",
+          "question": "Darce Control: how do you shut down their main escape?",
           "answer": "The primary escape is arm extraction where the opponent works to pull their trapped arm free from the choke configuration. Shut this down by maintaining constant inward pressure with your choking arm's bicep against their neck, keeping your elbow past their spine with your hand reaching toward their far hip. If they begin extracting, immediately drive your shoulder deeper and increase chest pressure to eliminate the space they need to complete the extraction.",
           "answer_line": "Inward elbow pressure past spine",
           "distractors": {
@@ -56825,7 +56828,8 @@
             "trap": [
               "Loosen grip to feel for movement"
             ]
-          }
+          },
+          "id": "966e4ece"
         },
         {
           "question": "How do you apply shoulder pressure correctly from Darce control top?",
@@ -57044,7 +57048,7 @@
             }
           },
           {
-            "question": "What is the primary escape your opponent will attempt and how do you shut it down?",
+            "question": "Darce Control: how do you shut down their main escape?",
             "answer": "The primary escape is arm extraction where the opponent works to pull their trapped arm free from the choke configuration. Shut this down by maintaining constant inward pressure with your choking arm's bicep against their neck, keeping your elbow past their spine with your hand reaching toward their far hip. If they begin extracting, immediately drive your shoulder deeper and increase chest pressure to eliminate the space they need to complete the extraction.",
             "answer_line": "Inward elbow pressure past spine",
             "distractors": {
@@ -57055,7 +57059,8 @@
               "trap": [
                 "Loosen grip to feel for movement"
               ]
-            }
+            },
+            "id": "966e4ece"
           },
           {
             "question": "How do you apply shoulder pressure correctly from Darce control top?",
@@ -57622,7 +57627,7 @@
           }
         },
         {
-          "question": "What is the primary escape your opponent will attempt and how do you shut it down?",
+          "question": "Darce Control: how do you shut down their main escape?",
           "answer": "The primary escape is arm extraction where the opponent works to pull their trapped arm free from the choke configuration. Shut this down by maintaining constant inward pressure with your choking arm's bicep against their neck, keeping your elbow past their spine with your hand reaching toward their far hip. If they begin extracting, immediately drive your shoulder deeper and increase chest pressure to eliminate the space they need to complete the extraction.",
           "answer_line": "Inward elbow pressure past spine",
           "distractors": {
@@ -57633,7 +57638,8 @@
             "trap": [
               "Loosen grip to feel for movement"
             ]
-          }
+          },
+          "id": "966e4ece"
         },
         {
           "question": "How do you apply shoulder pressure correctly from Darce control top?",
@@ -62673,7 +62679,7 @@
           }
         },
         {
-          "question": "What is the primary escape your opponent will attempt and how do you shut it down?",
+          "question": "Guillotine Control: how do you shut down their main escape?",
           "answer": "The most common escape involves posturing up and hand fighting to create space for head extraction. Counter by keeping your elbows tight, maintaining constant downward pressure on the head, and using your hips to follow their movement. If they begin to posture, immediately adjust angle and increase choking pressure or transition to positional advancement before they can fully escape.",
           "answer_line": "Pin head down, legs block posture",
           "distractors": {
@@ -62684,7 +62690,8 @@
             "trap": [
               "Release legs to re-angle"
             ]
-          }
+          },
+          "id": "3033fa2d"
         },
         {
           "question": "How do you apply pressure without burning excessive energy from Guillotine Control Top?",
@@ -62903,7 +62910,7 @@
             }
           },
           {
-            "question": "What is the primary escape your opponent will attempt and how do you shut it down?",
+            "question": "Guillotine Control: how do you shut down their main escape?",
             "answer": "The most common escape involves posturing up and hand fighting to create space for head extraction. Counter by keeping your elbows tight, maintaining constant downward pressure on the head, and using your hips to follow their movement. If they begin to posture, immediately adjust angle and increase choking pressure or transition to positional advancement before they can fully escape.",
             "answer_line": "Pin head down, legs block posture",
             "distractors": {
@@ -62914,7 +62921,8 @@
               "trap": [
                 "Release legs to re-angle"
               ]
-            }
+            },
+            "id": "3033fa2d"
           },
           {
             "question": "How do you apply pressure without burning excessive energy from Guillotine Control Top?",
@@ -63104,7 +63112,7 @@
           }
         },
         {
-          "question": "What is the primary escape your opponent will attempt and how do you shut it down?",
+          "question": "Guillotine Control: how do you shut down their main escape?",
           "answer": "The most common escape is posturing up and hand fighting to extract the head. Counter by maintaining downward pressure on the head with your choking arm while your legs actively prevent posture through closed guard, butterfly hooks, or high guard. If they begin creating space, immediately close the distance with your legs and pull the head back down before they can fully posture.",
           "answer_line": "Pin head down, legs block posture",
           "distractors": {
@@ -63115,7 +63123,8 @@
             "trap": [
               "Release legs to re-angle"
             ]
-          }
+          },
+          "id": "3033fa2d"
         },
         {
           "question": "How do you apply finishing pressure without exhausting yourself from bottom position?",
@@ -63334,7 +63343,7 @@
             }
           },
           {
-            "question": "What is the primary escape your opponent will attempt and how do you shut it down?",
+            "question": "Guillotine Control: how do you shut down their main escape?",
             "answer": "The most common escape is posturing up and hand fighting to extract the head. Counter by maintaining downward pressure on the head with your choking arm while your legs actively prevent posture through closed guard, butterfly hooks, or high guard. If they begin creating space, immediately close the distance with your legs and pull the head back down before they can fully posture.",
             "answer_line": "Pin head down, legs block posture",
             "distractors": {
@@ -63345,7 +63354,8 @@
               "trap": [
                 "Release legs to re-angle"
               ]
-            }
+            },
+            "id": "3033fa2d"
           },
           {
             "question": "How do you apply finishing pressure without exhausting yourself from bottom position?",
@@ -63457,7 +63467,7 @@
           }
         },
         {
-          "question": "What is the primary escape your opponent will attempt and how do you shut it down?",
+          "question": "Guillotine Control: how do you shut down their main escape?",
           "answer": "The most common escape involves posturing up and hand fighting to create space for head extraction. Counter by keeping your elbows tight, maintaining constant downward pressure on the head, and using your hips to follow their movement. If they begin to posture, immediately adjust angle and increase choking pressure or transition to positional advancement before they can fully escape.",
           "answer_line": "Pin head down, legs block posture",
           "distractors": {
@@ -63468,7 +63478,8 @@
             "trap": [
               "Release legs to re-angle"
             ]
-          }
+          },
+          "id": "3033fa2d"
         },
         {
           "question": "How do you apply pressure without burning excessive energy from Guillotine Control Top?",
@@ -128002,7 +128013,7 @@
           }
         },
         {
-          "question": "What is the primary escape your opponent will attempt and how do you shut it down?",
+          "question": "New York: how do you shut down their main escape?",
           "answer": "The primary escape is overhook extraction by pulling their elbow back toward their hip. Shut this down by maintaining shoulder-to-armpit pressure and deepening your overhook whenever you feel them pulling. If they begin successful extraction, immediately transition to triangle control by shooting your leg over their shoulder as their arm comes free. Their extraction attempt actually creates the opening for the triangle because their arm is positioned inside your guard as it extracts.",
           "answer_line": "Deepen overhook, then triangle",
           "distractors": {
@@ -128013,7 +128024,8 @@
             "trap": [
               "Loosen overhook to let them move"
             ]
-          }
+          },
+          "id": "693f6b1d"
         },
         {
           "question": "Your opponent drives forward aggressively trying to flatten you - how do you use this against them?",
@@ -128331,7 +128343,7 @@
             }
           },
           {
-            "question": "What is the primary escape your opponent will attempt and how do you shut it down?",
+            "question": "New York: how do you shut down their main escape?",
             "answer": "The primary escape is overhook extraction by pulling their elbow back toward their hip. Shut this down by maintaining shoulder-to-armpit pressure and deepening your overhook whenever you feel them pulling. If they begin successful extraction, immediately transition to triangle control by shooting your leg over their shoulder as their arm comes free. Their extraction attempt actually creates the opening for the triangle because their arm is positioned inside your guard as it extracts.",
             "answer_line": "Deepen overhook, then triangle",
             "distractors": {
@@ -128342,7 +128354,8 @@
               "trap": [
                 "Loosen overhook to let them move"
               ]
-            }
+            },
+            "id": "693f6b1d"
           },
           {
             "question": "Your opponent drives forward aggressively trying to flatten you - how do you use this against them?",
@@ -128566,7 +128579,7 @@
           }
         },
         {
-          "question": "What is the primary escape your opponent will attempt and how do you shut it down?",
+          "question": "New York: how do you shut down their main escape?",
           "answer": "The primary escape is overhook extraction by pulling their elbow back toward their hip. Shut this down by maintaining shoulder-to-armpit pressure and deepening your overhook whenever you feel them pulling. If they begin successful extraction, immediately transition to triangle control by shooting your leg over their shoulder as their arm comes free. Their extraction attempt actually creates the opening for the triangle because their arm is positioned inside your guard as it extracts.",
           "answer_line": "Deepen overhook, then triangle",
           "distractors": {
@@ -128577,7 +128590,8 @@
             "trap": [
               "Loosen overhook to let them move"
             ]
-          }
+          },
+          "id": "693f6b1d"
         },
         {
           "question": "Your opponent drives forward aggressively trying to flatten you - how do you use this against them?",
@@ -190659,7 +190673,7 @@
           }
         },
         {
-          "question": "When is the optimal timing window to initiate this transition?",
+          "question": "50-50 Guard to Single Leg X-Guard: when should you try it?",
           "answer": "The optimal window occurs when opponent commits to attacking your heel, meaning their focus shifts from position maintenance to submission offense, or when they release hip pressure to adjust their grips or reposition. Both moments create brief windows where their defensive reactions to your positional change are delayed because their attention and physical commitment are directed elsewhere.",
           "answer_line": "Their heel attack or hip release",
           "distractors": {
@@ -190670,7 +190684,8 @@
             "trap": [
               "Wait for opponent to pass guard"
             ]
-          }
+          },
+          "id": "4a5c2bac"
         },
         {
           "question": "What is the correct sequence for establishing hooks during the transition?",
@@ -190907,7 +190922,7 @@
           }
         },
         {
-          "question": "When is the optimal timing window to initiate this transition?",
+          "question": "50-50 Guard to Single Leg X-Guard: when should you try it?",
           "answer": "The optimal window occurs when opponent commits to attacking your heel, meaning their focus shifts from position maintenance to submission offense, or when they release hip pressure to adjust their grips or reposition. Both moments create brief windows where their defensive reactions to your positional change are delayed because their attention and physical commitment are directed elsewhere.",
           "answer_line": "Their heel attack or hip release",
           "distractors": {
@@ -190918,7 +190933,8 @@
             "trap": [
               "Wait for opponent to pass guard"
             ]
-          }
+          },
+          "id": "4a5c2bac"
         },
         {
           "question": "What is the correct sequence for establishing hooks during the transition?",
@@ -214397,7 +214413,7 @@
           }
         },
         {
-          "question": "When is the optimal timing window to execute this escape?",
+          "question": "Sit to Half Guard: when should you try it?",
           "answer": "Execute after opponent establishes grip access but before they apply full perpendicular body pressure with the choke locked. This window typically occurs during their weight transition while deepening grips. Too early exposes your back unnecessarily; too late and the sitting motion tightens an already-locked choke.",
           "answer_line": "Before choke fully locks",
           "distractors": {
@@ -214408,7 +214424,8 @@
             "trap": [
               "Wait for perpendicular pressure"
             ]
-          }
+          },
+          "id": "86b0f102"
         },
         {
           "question": "What is the most critical body part to position immediately as your hip contacts the mat?",
@@ -214659,7 +214676,7 @@
           }
         },
         {
-          "question": "When is the optimal timing window to execute this escape?",
+          "question": "Sit to Half Guard: when should you try it?",
           "answer": "Execute after opponent establishes grip access but before they apply full perpendicular body pressure with the choke locked. This window typically occurs during their weight transition while deepening grips. Too early exposes your back unnecessarily; too late and the sitting motion tightens an already-locked choke.",
           "answer_line": "Before choke fully locks",
           "distractors": {
@@ -214670,7 +214687,8 @@
             "trap": [
               "Wait for perpendicular pressure"
             ]
-          }
+          },
+          "id": "86b0f102"
         },
         {
           "question": "What is the most critical body part to position immediately as your hip contacts the mat?",
@@ -251818,7 +251836,7 @@
           }
         },
         {
-          "question": "What is the primary direction of force during the sweep execution?",
+          "question": "Overhook Control Sweep: in which direction do you sweep?",
           "answer": "The force direction is diagonal: upward and toward the overhook side simultaneously. The overhook arm pulls horizontally across your body while the legs or hips drive vertically upward. The resultant vector is a diagonal arc that rolls the opponent over the fulcrum point created by your leg positioning. Purely horizontal pulling or purely vertical lifting are both insufficient; the combined diagonal vector is what makes the sweep mechanically sound.",
           "answer_line": "Diagonal: up and across",
           "distractors": {
@@ -251829,7 +251847,8 @@
             "trap": [
               "Push straight down first"
             ]
-          }
+          },
+          "id": "05c8d6a3"
         },
         {
           "question": "They rip their shoulder free of your overhook during the sweep: what do you do?",
@@ -252024,7 +252043,7 @@
           }
         },
         {
-          "question": "What is the primary direction of force during the sweep execution?",
+          "question": "Overhook Control Sweep: in which direction do you sweep?",
           "answer": "The force direction is diagonal: upward and toward the overhook side simultaneously. The overhook arm pulls horizontally across your body while the legs or hips drive vertically upward. The resultant vector is a diagonal arc that rolls the opponent over the fulcrum point created by your leg positioning. Purely horizontal pulling or purely vertical lifting are both insufficient; the combined diagonal vector is what makes the sweep mechanically sound.",
           "answer_line": "Diagonal: up and across",
           "distractors": {
@@ -252035,7 +252054,8 @@
             "trap": [
               "Push straight down first"
             ]
-          }
+          },
+          "id": "05c8d6a3"
         },
         {
           "question": "They rip their shoulder free of your overhook during the sweep: what do you do?",
@@ -262824,7 +262844,7 @@
           }
         },
         {
-          "question": "What grip configuration provides the best control during the sweep?",
+          "question": "Sweep from Reverse Half Guard: which grips control it best?",
           "answer": "The primary grip is the leg entanglement itself, maintained through active clamping with both legs. For upper body control, the near hand defends the neck while the far hand assists rotation by posting on the mat or framing against the opponent's body. In gi, collar or sleeve grips can supplement control, but the legs must provide the majority of control. Over-relying on upper body grips compromises the hip-driven mechanics that power the sweep.",
           "answer_line": "Legs entangle; hands guard/frame",
           "distractors": {
@@ -262835,7 +262855,8 @@
             "trap": [
               "Let go of legs to grab both sleeves"
             ]
-          }
+          },
+          "id": "5dc993d6"
         },
         {
           "question": "In which direction should force be applied during the sweep rotation?",
@@ -263030,7 +263051,7 @@
           }
         },
         {
-          "question": "What grip configuration provides the best control during the sweep?",
+          "question": "Sweep from Reverse Half Guard: which grips control it best?",
           "answer": "The primary grip is the leg entanglement itself, maintained through active clamping with both legs. For upper body control, the near hand defends the neck while the far hand assists rotation by posting on the mat or framing against the opponent's body. In gi, collar or sleeve grips can supplement control, but the legs must provide the majority of control. Over-relying on upper body grips compromises the hip-driven mechanics that power the sweep.",
           "answer_line": "Legs entangle; hands guard/frame",
           "distractors": {
@@ -263041,7 +263062,8 @@
             "trap": [
               "Let go of legs to grab both sleeves"
             ]
-          }
+          },
+          "id": "5dc993d6"
         },
         {
           "question": "In which direction should force be applied during the sweep rotation?",
@@ -263862,7 +263884,7 @@
           }
         },
         {
-          "question": "What is the most common reason this transition fails at the intermediate level?",
+          "question": "Combat Base to Headquarters: why does it most often fail?",
           "answer": "The most common failure is attempting the knee drive while the opponent still has active hooks or grips that provide leverage for countering. Intermediate practitioners often focus on their own mechanics without adequately clearing the opponent's defensive structures first. The solution is disciplined adherence to the clearing phase—stripping hooks, breaking grips, and creating a clean path before committing weight forward. Patience in the setup phase dramatically increases completion rate.",
           "answer_line": "Driving knee before clearing hooks",
           "distractors": {
@@ -263873,7 +263895,8 @@
             "trap": [
               "Muscling through active grips"
             ]
-          }
+          },
+          "id": "9e993672"
         },
         {
           "question": "Passing to headquarters, they insert a butterfly hook under your thigh: how do you adjust?",
@@ -264082,7 +264105,7 @@
           }
         },
         {
-          "question": "What is the most common reason this transition fails at the intermediate level?",
+          "question": "Combat Base to Headquarters: why does it most often fail?",
           "answer": "The most common failure is attempting the knee drive while the opponent still has active hooks or grips that provide leverage for countering. Intermediate practitioners often focus on their own mechanics without adequately clearing the opponent's defensive structures first. The solution is disciplined adherence to the clearing phase—stripping hooks, breaking grips, and creating a clean path before committing weight forward. Patience in the setup phase dramatically increases completion rate.",
           "answer_line": "Driving knee before clearing hooks",
           "distractors": {
@@ -264093,7 +264116,8 @@
             "trap": [
               "Muscling through active grips"
             ]
-          }
+          },
+          "id": "9e993672"
         },
         {
           "question": "Passing to headquarters, they insert a butterfly hook under your thigh: how do you adjust?",
@@ -265271,7 +265295,7 @@
           }
         },
         {
-          "question": "What is the most common reason this transition fails at the intermediate level?",
+          "question": "Truck to Back Control: why does it most often fail?",
           "answer": "The most common failure is releasing seatbelt grip or lifting chest off the opponent's back during the leg switch to facilitate hook threading. This creates upper body separation that allows the opponent to turn, frame, or execute a hip escape. The seatbelt must be maintained throughout the entire transition, and hooks must be threaded using leg movement alone without any upper body compromise.",
           "answer_line": "Releasing seatbelt during switch",
           "distractors": {
@@ -265282,7 +265306,8 @@
             "trap": [
               "Crossing ankles once hooks are in"
             ]
-          }
+          },
+          "id": "c08f7dad"
         },
         {
           "question": "What grips must be maintained throughout the entire transition from truck to back control?",
@@ -265505,7 +265530,7 @@
           }
         },
         {
-          "question": "What is the most common reason this transition fails at the intermediate level?",
+          "question": "Truck to Back Control: why does it most often fail?",
           "answer": "The most common failure is releasing seatbelt grip or lifting chest off the opponent's back during the leg switch to facilitate hook threading. This creates upper body separation that allows the opponent to turn, frame, or execute a hip escape. The seatbelt must be maintained throughout the entire transition, and hooks must be threaded using leg movement alone without any upper body compromise.",
           "answer_line": "Releasing seatbelt during switch",
           "distractors": {
@@ -265516,7 +265541,8 @@
             "trap": [
               "Crossing ankles once hooks are in"
             ]
-          }
+          },
+          "id": "c08f7dad"
         },
         {
           "question": "What grips must be maintained throughout the entire transition from truck to back control?",
@@ -267459,7 +267485,7 @@
           }
         },
         {
-          "question": "When is the optimal timing window to attempt this transition?",
+          "question": "50-50 Guard to Outside Ashi: when should you try it?",
           "answer": "The optimal timing is when your opponent commits to defending their heel or maintaining static 50-50 structure rather than actively transitioning. Their defensive focus creates the moment where your extraction will meet minimal resistance. Also attempt when you have established superior heel grip and your inside leg has enough freedom to begin the rotation.",
           "answer_line": "Opponent static, defending heel",
           "distractors": {
@@ -267470,7 +267496,8 @@
             "trap": [
               "During opponent's own transition"
             ]
-          }
+          },
+          "id": "64dc2167"
         },
         {
           "question": "Why is internal hip rotation essential for successful leg extraction?",
@@ -267693,7 +267720,7 @@
           }
         },
         {
-          "question": "When is the optimal timing window to attempt this transition?",
+          "question": "50-50 Guard to Outside Ashi: when should you try it?",
           "answer": "The optimal timing is when your opponent commits to defending their heel or maintaining static 50-50 structure rather than actively transitioning. Their defensive focus creates the moment where your extraction will meet minimal resistance. Also attempt when you have established superior heel grip and your inside leg has enough freedom to begin the rotation.",
           "answer_line": "Opponent static, defending heel",
           "distractors": {
@@ -267704,7 +267731,8 @@
             "trap": [
               "During opponent's own transition"
             ]
-          }
+          },
+          "id": "64dc2167"
         },
         {
           "question": "Why is internal hip rotation essential for successful leg extraction?",
@@ -270699,7 +270727,7 @@
           }
         },
         {
-          "question": "What is the optimal timing window for initiating this transition?",
+          "question": "Kesa Gatame to Side Control: when should you try it?",
           "answer": "The best window is when the bottom player has just finished an unsuccessful escape attempt and is resettling, or when they are passively defending without actively threatening bridges or turns. Avoid initiating during active escape sequences, immediately after they establish new frames, or when their hips are loaded for a bridge. The bottom player should be in a relatively static defensive posture for the transition to succeed at highest probability.",
           "answer_line": "Just after a failed escape attempt",
           "distractors": {
@@ -270710,7 +270738,8 @@
             "trap": [
               "When their hips load for a bridge"
             ]
-          }
+          },
+          "id": "08d5638d"
         },
         {
           "question": "What must your near hand do immediately after releasing the arm trap?",
@@ -270891,7 +270920,7 @@
           }
         },
         {
-          "question": "What is the optimal timing window for initiating this transition?",
+          "question": "Kesa Gatame to Side Control: when should you try it?",
           "answer": "The best window is when the bottom player has just finished an unsuccessful escape attempt and is resettling, or when they are passively defending without actively threatening bridges or turns. Avoid initiating during active escape sequences, immediately after they establish new frames, or when their hips are loaded for a bridge. The bottom player should be in a relatively static defensive posture for the transition to succeed at highest probability.",
           "answer_line": "Just after a failed escape attempt",
           "distractors": {
@@ -270902,7 +270931,8 @@
             "trap": [
               "When their hips load for a bridge"
             ]
-          }
+          },
+          "id": "08d5638d"
         },
         {
           "question": "What must your near hand do immediately after releasing the arm trap?",
@@ -287398,7 +287428,7 @@
           }
         },
         {
-          "question": "When is the optimal timing window to attempt this transition?",
+          "question": "Reverse X-Guard to Standard X-Guard: when should you try it?",
           "answer": "The optimal time is when your opponent successfully defends your Reverse X-Guard sweep by widening their base or shifting weight to the attacked side. Their defensive commitment creates vulnerability to opposite-side attacks. It is also effective when they begin dropping weight to smash, as you can use their forward pressure to facilitate the hip rotation needed for hook repositioning.",
           "answer_line": "When they defend by widening base",
           "distractors": {
@@ -287409,7 +287439,8 @@
             "trap": [
               "When they retreat to standing"
             ]
-          }
+          },
+          "id": "3084ca8c"
         },
         {
           "question": "How do you handle an opponent who drops their weight and drives forward during the transition?",
@@ -287632,7 +287663,7 @@
           }
         },
         {
-          "question": "When is the optimal timing window to attempt this transition?",
+          "question": "Reverse X-Guard to Standard X-Guard: when should you try it?",
           "answer": "The optimal time is when your opponent successfully defends your Reverse X-Guard sweep by widening their base or shifting weight to the attacked side. Their defensive commitment creates vulnerability to opposite-side attacks. It is also effective when they begin dropping weight to smash, as you can use their forward pressure to facilitate the hip rotation needed for hook repositioning.",
           "answer_line": "When they defend by widening base",
           "distractors": {
@@ -287643,7 +287674,8 @@
             "trap": [
               "When they retreat to standing"
             ]
-          }
+          },
+          "id": "3084ca8c"
         },
         {
           "question": "How do you handle an opponent who drops their weight and drives forward during the transition?",
@@ -289506,7 +289538,7 @@
           }
         },
         {
-          "question": "What is the primary direction of force during the sweep execution?",
+          "question": "Sweep from Honey Hole: in which direction do you sweep?",
           "answer": "The primary force direction is upward and diagonally toward the opponent's weak side—the side where their base is least stable. The bridge provides the vertical component lifting the opponent off their base, while the pull and pendulum provide the horizontal component that tips them over. The exact angle depends on the opponent's weight distribution, but generally targets the space between their far hip and far shoulder where they have the least ability to post or resist.",
           "answer_line": "Up and toward their weak side",
           "distractors": {
@@ -289517,7 +289549,8 @@
             "trap": [
               "Pull straight down and in"
             ]
-          }
+          },
+          "id": "24f4bd3c"
         },
         {
           "question": "Your opponent posts their far hand on the mat to stop your sweep—how do you adjust?",
@@ -289712,7 +289745,7 @@
           }
         },
         {
-          "question": "What is the primary direction of force during the sweep execution?",
+          "question": "Sweep from Honey Hole: in which direction do you sweep?",
           "answer": "The primary force direction is upward and diagonally toward the opponent's weak side—the side where their base is least stable. The bridge provides the vertical component lifting the opponent off their base, while the pull and pendulum provide the horizontal component that tips them over. The exact angle depends on the opponent's weight distribution, but generally targets the space between their far hip and far shoulder where they have the least ability to post or resist.",
           "answer_line": "Up and toward their weak side",
           "distractors": {
@@ -289723,7 +289756,8 @@
             "trap": [
               "Pull straight down and in"
             ]
-          }
+          },
+          "id": "24f4bd3c"
         },
         {
           "question": "Your opponent posts their far hand on the mat to stop your sweep—how do you adjust?",
@@ -293179,7 +293213,7 @@
           }
         },
         {
-          "question": "What is the most critical hip movement during the sweep execution?",
+          "question": "Sweep from Inverted Guard: what do your hips do?",
           "answer": "The decisive hip movement is a forceful lateral rotation toward the hook side combined with a simultaneous pulling motion through your grips. Your hips must rotate as a unified structure rather than segmenting, generating torque that transfers through the hook to destabilize the opponent's base. The rotation should feel like spinning on your shoulder blades while your legs sweep the opponent in an arc beneath their center of gravity, with continuous momentum throughout.",
           "answer_line": "Rotate hips toward hook side",
           "distractors": {
@@ -293190,7 +293224,8 @@
             "trap": [
               "Push through heels, stay flat"
             ]
-          }
+          },
+          "id": "db3e8df1"
         },
         {
           "question": "What is the primary direction of force application during the sweep?",
@@ -293385,7 +293420,7 @@
           }
         },
         {
-          "question": "What is the most critical hip movement during the sweep execution?",
+          "question": "Sweep from Inverted Guard: what do your hips do?",
           "answer": "The decisive hip movement is a forceful lateral rotation toward the hook side combined with a simultaneous pulling motion through your grips. Your hips must rotate as a unified structure rather than segmenting, generating torque that transfers through the hook to destabilize the opponent's base. The rotation should feel like spinning on your shoulder blades while your legs sweep the opponent in an arc beneath their center of gravity, with continuous momentum throughout.",
           "answer_line": "Rotate hips toward hook side",
           "distractors": {
@@ -293396,7 +293431,8 @@
             "trap": [
               "Push through heels, stay flat"
             ]
-          }
+          },
+          "id": "db3e8df1"
         },
         {
           "question": "What is the primary direction of force application during the sweep?",
@@ -301639,7 +301675,7 @@
           }
         },
         {
-          "question": "What role does your free leg play in defending against this transition?",
+          "question": "Fallback to Inside Ashi-Garami: what does your free leg do?",
           "answer": "Your free leg serves two critical functions: framing on the attacker's hip to create distance during the escape attempt, and pummeling to prevent their inside leg from crossing your hip to establish the ashi structure. The frame creates the space needed for your trapped leg to extract, while the pummel disrupts the foundation of their new position. Prioritize the frame first (distance creation is more important than position denial), then pummel if the frame alone does not create sufficient escape opportunity.",
           "answer_line": "Frame for space, then pummel",
           "distractors": {
@@ -301650,7 +301686,8 @@
             "trap": [
               "Tuck free leg, protect it fully"
             ]
-          }
+          },
+          "id": "676facaf"
         }
       ],
       "strength": {
@@ -301917,7 +301954,7 @@
           }
         },
         {
-          "question": "What role does your free leg play in defending against this transition?",
+          "question": "Fallback to Inside Ashi-Garami: what does your free leg do?",
           "answer": "Your free leg serves two critical functions: framing on the attacker's hip to create distance during the escape attempt, and pummeling to prevent their inside leg from crossing your hip to establish the ashi structure. The frame creates the space needed for your trapped leg to extract, while the pummel disrupts the foundation of their new position. Prioritize the frame first (distance creation is more important than position denial), then pummel if the frame alone does not create sufficient escape opportunity.",
           "answer_line": "Frame for space, then pummel",
           "distractors": {
@@ -301928,7 +301965,8 @@
             "trap": [
               "Tuck free leg, protect it fully"
             ]
-          }
+          },
+          "id": "676facaf"
         }
       ],
       "commonCounters": [],
@@ -310347,7 +310385,7 @@
           }
         },
         {
-          "question": "What grip configuration must be established before attempting the sweep?",
+          "question": "Piranha Guard Sweep: which grips must you have first?",
           "answer": "Both hands must control the threaded lapel with thumb-inside grips at two strategic points: one grip near where the lapel exits your legs to maintain the threading integrity, and a second grip further along the material to generate pulling leverage. The spacing between grips determines your mechanical advantage, with too-close spacing reducing control range and too-wide spacing weakening individual grip strength.",
           "answer_line": "Two thumb-inside grips on lapel",
           "distractors": {
@@ -310358,10 +310396,11 @@
             "trap": [
               "Pinky-inside grip for strength"
             ]
-          }
+          },
+          "id": "49b422d0"
         },
         {
-          "question": "What is the most critical hip movement during the sweep execution?",
+          "question": "Piranha Guard Sweep: what do your hips do?",
           "answer": "The diagonal hip bridge combined with rotation is the primary force generator. Rather than bridging straight upward, drive your hips diagonally toward the opposite shoulder while rotating your torso in the sweep direction. This creates a spiraling force that is significantly harder to defend than linear elevation because the opponent cannot simply drop their weight to counter the rotational component.",
           "answer_line": "Diagonal bridge toward shoulder",
           "distractors": {
@@ -310372,7 +310411,8 @@
             "trap": [
               "Flatten hips and push forward"
             ]
-          }
+          },
+          "id": "4a8483cb"
         },
         {
           "question": "Your opponent posts their hand on the mat to block the sweep—how do you adjust?",
@@ -310581,7 +310621,7 @@
           }
         },
         {
-          "question": "What grip configuration must be established before attempting the sweep?",
+          "question": "Piranha Guard Sweep: which grips must you have first?",
           "answer": "Both hands must control the threaded lapel with thumb-inside grips at two strategic points: one grip near where the lapel exits your legs to maintain the threading integrity, and a second grip further along the material to generate pulling leverage. The spacing between grips determines your mechanical advantage, with too-close spacing reducing control range and too-wide spacing weakening individual grip strength.",
           "answer_line": "Two thumb-inside grips on lapel",
           "distractors": {
@@ -310592,10 +310632,11 @@
             "trap": [
               "Pinky-inside grip for strength"
             ]
-          }
+          },
+          "id": "49b422d0"
         },
         {
-          "question": "What is the most critical hip movement during the sweep execution?",
+          "question": "Piranha Guard Sweep: what do your hips do?",
           "answer": "The diagonal hip bridge combined with rotation is the primary force generator. Rather than bridging straight upward, drive your hips diagonally toward the opposite shoulder while rotating your torso in the sweep direction. This creates a spiraling force that is significantly harder to defend than linear elevation because the opponent cannot simply drop their weight to counter the rotational component.",
           "answer_line": "Diagonal bridge toward shoulder",
           "distractors": {
@@ -310606,7 +310647,8 @@
             "trap": [
               "Flatten hips and push forward"
             ]
-          }
+          },
+          "id": "4a8483cb"
         },
         {
           "question": "Your opponent posts their hand on the mat to block the sweep—how do you adjust?",
@@ -323978,7 +324020,7 @@
           }
         },
         {
-          "question": "What is the most common reason this transition fails at the intermediate level?",
+          "question": "Knee Shield to Closed Guard: why does it most often fail?",
           "answer": "The most common failure is releasing the knee shield frame too early during the extraction attempt. Practitioners retract the knee shield before their bottom leg is fully free, which allows the opponent to drive forward and flatten the position into an inferior half guard. The knee shield must remain active as a barrier until the extraction is complete and both legs can immediately close around the opponent.",
           "answer_line": "Dropping knee shield too early",
           "distractors": {
@@ -323989,7 +324031,8 @@
             "trap": [
               "Turning belly-down to yank leg free"
             ]
-          }
+          },
+          "id": "4a12af11"
         },
         {
           "question": "What grip configuration provides the best control during the guard closure sequence?",
@@ -324170,7 +324213,7 @@
           }
         },
         {
-          "question": "What is the most common reason this transition fails at the intermediate level?",
+          "question": "Knee Shield to Closed Guard: why does it most often fail?",
           "answer": "The most common failure is releasing the knee shield frame too early during the extraction attempt. Practitioners retract the knee shield before their bottom leg is fully free, which allows the opponent to drive forward and flatten the position into an inferior half guard. The knee shield must remain active as a barrier until the extraction is complete and both legs can immediately close around the opponent.",
           "answer_line": "Dropping knee shield too early",
           "distractors": {
@@ -324181,7 +324224,8 @@
             "trap": [
               "Turning belly-down to yank leg free"
             ]
-          }
+          },
+          "id": "4a12af11"
         },
         {
           "question": "What grip configuration provides the best control during the guard closure sequence?",
@@ -337740,7 +337784,7 @@
           }
         },
         {
-          "question": "What role does your free leg play in defending against this transition?",
+          "question": "Half Guard to Quarter Guard: what does your free leg do?",
           "answer": "Your free leg serves as a critical defensive tool that should be actively employed rather than left passive. Use it to create knee shield frames against their chest to prevent forward advancement, push against their hip to create space for hip escaping, insert a butterfly hook to elevate and disrupt their base, or post on the mat to generate power for sweeping attempts. A passive free leg is wasted defensive potential that allows the top player to advance unopposed through your guard structure.",
           "answer_line": "Knee shield, frame, or hook",
           "distractors": {
@@ -337751,7 +337795,8 @@
             "trap": [
               "Extend leg straight, no frame"
             ]
-          }
+          },
+          "id": "19a120b9"
         }
       ],
       "strength": {
@@ -338018,7 +338063,7 @@
           }
         },
         {
-          "question": "What role does your free leg play in defending against this transition?",
+          "question": "Half Guard to Quarter Guard: what does your free leg do?",
           "answer": "Your free leg serves as a critical defensive tool that should be actively employed rather than left passive. Use it to create knee shield frames against their chest to prevent forward advancement, push against their hip to create space for hip escaping, insert a butterfly hook to elevate and disrupt their base, or post on the mat to generate power for sweeping attempts. A passive free leg is wasted defensive potential that allows the top player to advance unopposed through your guard structure.",
           "answer_line": "Knee shield, frame, or hook",
           "distractors": {
@@ -338029,7 +338074,8 @@
             "trap": [
               "Extend leg straight, no frame"
             ]
-          }
+          },
+          "id": "19a120b9"
         }
       ],
       "commonCounters": [],
@@ -350864,7 +350910,7 @@
           }
         },
         {
-          "question": "When is the optimal timing window to attempt this reversal?",
+          "question": "Reverse the entanglement to Outside Ashi: when should you try it?",
           "answer": "The optimal window occurs when opponent commits weight forward during submission attempt, during grip transitions between attacks, or when they shift weight to advance position. Never attempt when opponent has neutral balanced base. Look for micro-movements indicating weight commitment before initiating reversal.",
           "answer_line": "When opponent commits weight forward",
           "distractors": {
@@ -350875,7 +350921,8 @@
             "trap": [
               "Anytime, speed beats timing"
             ]
-          }
+          },
+          "id": "4cb8eff8"
         },
         {
           "question": "What is the critical mechanical detail that makes or breaks this technique?",
@@ -351098,7 +351145,7 @@
           }
         },
         {
-          "question": "When is the optimal timing window to attempt this reversal?",
+          "question": "Reverse the entanglement to Outside Ashi: when should you try it?",
           "answer": "The optimal window occurs when opponent commits weight forward during submission attempt, during grip transitions between attacks, or when they shift weight to advance position. Never attempt when opponent has neutral balanced base. Look for micro-movements indicating weight commitment before initiating reversal.",
           "answer_line": "When opponent commits weight forward",
           "distractors": {
@@ -351109,7 +351156,8 @@
             "trap": [
               "Anytime, speed beats timing"
             ]
-          }
+          },
+          "id": "4cb8eff8"
         },
         {
           "question": "What is the critical mechanical detail that makes or breaks this technique?",
@@ -379353,7 +379401,7 @@
           }
         },
         {
-          "question": "What is the most critical mechanical detail that determines success or failure of this transition?",
+          "question": "X-Guard to Single Leg X: what detail matters most?",
           "answer": "The staggered overlap of leg controls is the most critical mechanical detail. The inside leg must establish the SLX ankle wrap around the opponent's Achilles area before the outside leg releases from the hip-crossing X-Guard position. This overlapping control ensures there is never a moment where neither leg is actively controlling the opponent's trapped leg. Releasing both controls simultaneously is the single most common cause of failure in this transition.",
           "answer_line": "New hook in before old hook out",
           "distractors": {
@@ -379364,7 +379412,8 @@
             "trap": [
               "Release both hooks at once"
             ]
-          }
+          },
+          "id": "92323fb4"
         },
         {
           "question": "Your opponent posts on your chest and drives forward during your X-Guard to SLX switch—what now?",
@@ -379545,7 +379594,7 @@
           }
         },
         {
-          "question": "What is the most critical mechanical detail that determines success or failure of this transition?",
+          "question": "X-Guard to Single Leg X: what detail matters most?",
           "answer": "The staggered overlap of leg controls is the most critical mechanical detail. The inside leg must establish the SLX ankle wrap around the opponent's Achilles area before the outside leg releases from the hip-crossing X-Guard position. This overlapping control ensures there is never a moment where neither leg is actively controlling the opponent's trapped leg. Releasing both controls simultaneously is the single most common cause of failure in this transition.",
           "answer_line": "New hook in before old hook out",
           "distractors": {
@@ -379556,7 +379605,8 @@
             "trap": [
               "Release both hooks at once"
             ]
-          }
+          },
+          "id": "92323fb4"
         },
         {
           "question": "Your opponent posts on your chest and drives forward during your X-Guard to SLX switch—what now?",
@@ -397249,7 +397299,7 @@
           }
         },
         {
-          "question": "What is the most critical hip position during this transition and why?",
+          "question": "Leg Drag to North-South: where must your hips be?",
           "answer": "Your hips must stay extremely low throughout the entire transition—sliding across the mat rather than lifting. Lifting your hips creates space that allows the opponent to insert frames, recover guard with a knee, or turn to turtle. Low hips maintain constant pressure and prevent defensive reactions.",
           "answer_line": "Hips low, slide across the mat",
           "distractors": {
@@ -397260,7 +397310,8 @@
             "trap": [
               "Lift hips to walk around faster"
             ]
-          }
+          },
+          "id": "5e894750"
         },
         {
           "question": "Circling from leg drag toward north-south, they turn into you — what adjustment?",
@@ -397511,7 +397562,7 @@
           }
         },
         {
-          "question": "What is the most critical hip position during this transition and why?",
+          "question": "Leg Drag to North-South: where must your hips be?",
           "answer": "Your hips must stay extremely low throughout the entire transition—sliding across the mat rather than lifting. Lifting your hips creates space that allows the opponent to insert frames, recover guard with a knee, or turn to turtle. Low hips maintain constant pressure and prevent defensive reactions.",
           "answer_line": "Hips low, slide across the mat",
           "distractors": {
@@ -397522,7 +397573,8 @@
             "trap": [
               "Lift hips to walk around faster"
             ]
-          }
+          },
+          "id": "5e894750"
         },
         {
           "question": "Circling from leg drag toward north-south, they turn into you — what adjustment?",
@@ -405068,7 +405120,7 @@
           }
         },
         {
-          "question": "What is the most critical mechanical detail that determines sweep success or failure?",
+          "question": "Sweep from Z-Guard: what detail matters most?",
           "answer": "The simultaneous coordination of knee shield extension and underhook pull is the single most critical mechanic. These two forces must work together as a push-pull system creating rotational force. If the knee shield extends without the underhook pull, you merely push the opponent away. If you pull without extending, you lack the displacement to tip them. The synchronized timing of both actions creates the rotational torque needed to sweep.",
           "answer_line": "Shield push + underhook pull sync",
           "distractors": {
@@ -405079,7 +405131,8 @@
             "trap": [
               "Push shield, skip the underhook"
             ]
-          }
+          },
+          "id": "f91da34e"
         },
         {
           "question": "Why does the sweep fail most commonly at the intermediate level?",
@@ -405288,7 +405341,7 @@
           }
         },
         {
-          "question": "What is the most critical mechanical detail that determines sweep success or failure?",
+          "question": "Sweep from Z-Guard: what detail matters most?",
           "answer": "The simultaneous coordination of knee shield extension and underhook pull is the single most critical mechanic. These two forces must work together as a push-pull system creating rotational force. If the knee shield extends without the underhook pull, you merely push the opponent away. If you pull without extending, you lack the displacement to tip them. The synchronized timing of both actions creates the rotational torque needed to sweep.",
           "answer_line": "Shield push + underhook pull sync",
           "distractors": {
@@ -405299,7 +405352,8 @@
             "trap": [
               "Push shield, skip the underhook"
             ]
-          }
+          },
+          "id": "f91da34e"
         },
         {
           "question": "Why does the sweep fail most commonly at the intermediate level?",
@@ -424249,7 +424303,7 @@
           }
         },
         {
-          "question": "What grip configuration provides the best control during the sweep?",
+          "question": "Inverted Guard Elevation Sweep: which grips control it best?",
           "answer": "Grips on the opponent's ankles, heels, or pants near the ankle area provide the best control. These grips serve a dual purpose: preventing the opponent from stepping back to recover base, and providing additional pulling leverage during the hip elevation phase that supplements your leg hook control.",
           "answer_line": "Grips on ankles, heels, pants",
           "distractors": {
@@ -424260,7 +424314,8 @@
             "trap": [
               "Grip opponent's wrists tight"
             ]
-          }
+          },
+          "id": "71e34bcc"
         },
         {
           "question": "Your opponent widens their base and sits back against inverted guard. How do you adjust?",
@@ -424483,7 +424538,7 @@
           }
         },
         {
-          "question": "What grip configuration provides the best control during the sweep?",
+          "question": "Inverted Guard Elevation Sweep: which grips control it best?",
           "answer": "Grips on the opponent's ankles, heels, or pants near the ankle area provide the best control. These grips serve a dual purpose: preventing the opponent from stepping back to recover base, and providing additional pulling leverage during the hip elevation phase that supplements your leg hook control.",
           "answer_line": "Grips on ankles, heels, pants",
           "distractors": {
@@ -424494,7 +424549,8 @@
             "trap": [
               "Grip opponent's wrists tight"
             ]
-          }
+          },
+          "id": "71e34bcc"
         },
         {
           "question": "Your opponent widens their base and sits back against inverted guard. How do you adjust?",
@@ -432772,7 +432828,7 @@
           }
         },
         {
-          "question": "When is the optimal timing window to attempt this transition?",
+          "question": "Single Leg X Transition: when should you try it?",
           "answer": "The optimal window opens when the opponent shifts their weight forward toward your trapped leg, narrows their base attempting to engage, or steps toward you to initiate a pass. Their forward pressure loads weight onto the leg you are attacking, which actually assists the entry. Also effective when they attempt to step over your guard, as this commits their leg into your threading range and momentarily compromises their base.",
           "answer_line": "When they shift weight forward",
           "distractors": {
@@ -432783,10 +432839,11 @@
             "trap": [
               "When they sprawl back hard"
             ]
-          }
+          },
+          "id": "3aedef88"
         },
         {
-          "question": "What is the most critical hip position during this transition and why?",
+          "question": "Single Leg X Transition: where must your hip be?",
           "answer": "Your hip must remain tight against the back of opponent's trapped thigh throughout the entire transition. Zero space between your hip bone and their leg is the standard. This tight connection prevents leg extraction by eliminating the slack they need to pull free, and it creates the mechanical leverage needed for both control and subsequent sweeping or submission attacks. Loose hip positioning is the single most common cause of failed entries.",
           "answer_line": "Hip tight against trapped thigh",
           "distractors": {
@@ -432797,7 +432854,8 @@
             "trap": [
               "Hips pulled back for space"
             ]
-          }
+          },
+          "id": "c709a912"
         },
         {
           "question": "Your opponent posts their hands on your hips to create distance - how do you adjust your entry?",
@@ -433006,7 +433064,7 @@
           }
         },
         {
-          "question": "When is the optimal timing window to attempt this transition?",
+          "question": "Single Leg X Transition: when should you try it?",
           "answer": "The optimal window opens when the opponent shifts their weight forward toward your trapped leg, narrows their base attempting to engage, or steps toward you to initiate a pass. Their forward pressure loads weight onto the leg you are attacking, which actually assists the entry. Also effective when they attempt to step over your guard, as this commits their leg into your threading range and momentarily compromises their base.",
           "answer_line": "When they shift weight forward",
           "distractors": {
@@ -433017,10 +433075,11 @@
             "trap": [
               "When they sprawl back hard"
             ]
-          }
+          },
+          "id": "3aedef88"
         },
         {
-          "question": "What is the most critical hip position during this transition and why?",
+          "question": "Single Leg X Transition: where must your hip be?",
           "answer": "Your hip must remain tight against the back of opponent's trapped thigh throughout the entire transition. Zero space between your hip bone and their leg is the standard. This tight connection prevents leg extraction by eliminating the slack they need to pull free, and it creates the mechanical leverage needed for both control and subsequent sweeping or submission attacks. Loose hip positioning is the single most common cause of failed entries.",
           "answer_line": "Hip tight against trapped thigh",
           "distractors": {
@@ -433031,7 +433090,8 @@
             "trap": [
               "Hips pulled back for space"
             ]
-          }
+          },
+          "id": "c709a912"
         },
         {
           "question": "Your opponent posts their hands on your hips to create distance - how do you adjust your entry?",
@@ -472796,7 +472856,7 @@
           }
         },
         {
-          "question": "When is the optimal timing window to initiate this transition?",
+          "question": "Reverse X to Single Leg X Entry: when should you try it?",
           "answer": "The optimal timing is when your opponent begins stepping back, widening their base, or actively working to clear your far hook from behind their knee. Their backward or lateral movement provides the momentum and space needed to reconfigure your hooks safely. Avoid attempting this transition when the opponent is driving forward aggressively - instead use their forward pressure for elevation sweeps from Reverse X or transition to Deep Half Guard, which benefits from their committed forward weight.",
           "answer_line": "Opponent retreats or widens base",
           "distractors": {
@@ -472807,7 +472867,8 @@
             "trap": [
               "When opponent drives forward hard"
             ]
-          }
+          },
+          "id": "efe61413"
         },
         {
           "question": "They post a hand on your hip as you start the single leg X entry. How do you adjust?",
@@ -473030,7 +473091,7 @@
           }
         },
         {
-          "question": "When is the optimal timing window to initiate this transition?",
+          "question": "Reverse X to Single Leg X Entry: when should you try it?",
           "answer": "The optimal timing is when your opponent begins stepping back, widening their base, or actively working to clear your far hook from behind their knee. Their backward or lateral movement provides the momentum and space needed to reconfigure your hooks safely. Avoid attempting this transition when the opponent is driving forward aggressively - instead use their forward pressure for elevation sweeps from Reverse X or transition to Deep Half Guard, which benefits from their committed forward weight.",
           "answer_line": "Opponent retreats or widens base",
           "distractors": {
@@ -473041,7 +473102,8 @@
             "trap": [
               "When opponent drives forward hard"
             ]
-          }
+          },
+          "id": "efe61413"
         },
         {
           "question": "They post a hand on your hip as you start the single leg X entry. How do you adjust?",
@@ -487029,7 +487091,7 @@
           }
         },
         {
-          "question": "What is the most critical mechanical detail that determines success or failure of this transition?",
+          "question": "Cross Body to Back Control: what detail matters most?",
           "answer": "Maintaining unbroken chest-to-back contact throughout the entire rotation is the single most critical mechanical detail. Any separation between your chest and the opponent's back—even momentarily to insert hooks—creates the space necessary for granby rolls, sit-throughs, and turns that defeat the transition. The chest connection functions as continuous compression that pins the opponent's defensive options. Every other element of the technique serves this principle.",
           "answer_line": "Never break chest-to-back contact",
           "distractors": {
@@ -487040,7 +487102,8 @@
             "trap": [
               "Break contact to insert hooks fast"
             ]
-          }
+          },
+          "id": "b316e6af"
         },
         {
           "question": "Your opponent posts their near arm outward as you begin rotating—how do you adjust?",
@@ -487235,7 +487298,7 @@
           }
         },
         {
-          "question": "What is the most critical mechanical detail that determines success or failure of this transition?",
+          "question": "Cross Body to Back Control: what detail matters most?",
           "answer": "Maintaining unbroken chest-to-back contact throughout the entire rotation is the single most critical mechanical detail. Any separation between your chest and the opponent's back—even momentarily to insert hooks—creates the space necessary for granby rolls, sit-throughs, and turns that defeat the transition. The chest connection functions as continuous compression that pins the opponent's defensive options. Every other element of the technique serves this principle.",
           "answer_line": "Never break chest-to-back contact",
           "distractors": {
@@ -487246,7 +487309,8 @@
             "trap": [
               "Break contact to insert hooks fast"
             ]
-          }
+          },
+          "id": "b316e6af"
         },
         {
           "question": "Your opponent posts their near arm outward as you begin rotating—how do you adjust?",
@@ -504552,7 +504616,7 @@
           }
         },
         {
-          "question": "What is the most critical hip movement during the sweep execution?",
+          "question": "Sweep from Matrix: what do your hips do?",
           "answer": "The explosive hip elevation above shoulder level is the most critical movement. Your hips must rise high enough to create mechanical advantage over the opponent's base, providing the fulcrum platform from which the sweeping rotation generates force. Insufficient hip height produces a weak sweep that the opponent defends simply by maintaining base width. Think of it as creating a lever point that your sweeping legs rotate around to displace the opponent's center of gravity.",
           "answer_line": "Explosive hip rise above shoulder",
           "distractors": {
@@ -504563,7 +504627,8 @@
             "trap": [
               "Keep hips flat, drive forward"
             ]
-          }
+          },
+          "id": "0d183bca"
         },
         {
           "question": "Your opponent posts their hand wide to resist the sweep—how do you adjust?",
@@ -504594,7 +504659,7 @@
           }
         },
         {
-          "question": "In which direction should the primary sweeping force be applied?",
+          "question": "Sweep from Matrix: in which direction do you sweep?",
           "answer": "Apply the sweeping force perpendicular to the opponent's spine in the direction of their existing weight commitment. If they are loaded forward, sweep them over their head. If loaded laterally, sweep in that lateral direction. The force must cross their center of gravity beyond their support boundary to break their balance. Sweeping directly against their strongest base angle wastes energy and has low success probability. Reading their weight distribution before committing determines the sweep's success.",
           "answer_line": "Toward their committed weight",
           "distractors": {
@@ -504605,7 +504670,8 @@
             "trap": [
               "Drive straight into their post"
             ]
-          }
+          },
+          "id": "8fcd3cac"
         },
         {
           "question": "Your opponent begins counter-rotating as you initiate the sweep—what is your best response?",
@@ -504786,7 +504852,7 @@
           }
         },
         {
-          "question": "What is the most critical hip movement during the sweep execution?",
+          "question": "Sweep from Matrix: what do your hips do?",
           "answer": "The explosive hip elevation above shoulder level is the most critical movement. Your hips must rise high enough to create mechanical advantage over the opponent's base, providing the fulcrum platform from which the sweeping rotation generates force. Insufficient hip height produces a weak sweep that the opponent defends simply by maintaining base width. Think of it as creating a lever point that your sweeping legs rotate around to displace the opponent's center of gravity.",
           "answer_line": "Explosive hip rise above shoulder",
           "distractors": {
@@ -504797,7 +504863,8 @@
             "trap": [
               "Keep hips flat, drive forward"
             ]
-          }
+          },
+          "id": "0d183bca"
         },
         {
           "question": "Your opponent posts their hand wide to resist the sweep—how do you adjust?",
@@ -504828,7 +504895,7 @@
           }
         },
         {
-          "question": "In which direction should the primary sweeping force be applied?",
+          "question": "Sweep from Matrix: in which direction do you sweep?",
           "answer": "Apply the sweeping force perpendicular to the opponent's spine in the direction of their existing weight commitment. If they are loaded forward, sweep them over their head. If loaded laterally, sweep in that lateral direction. The force must cross their center of gravity beyond their support boundary to break their balance. Sweeping directly against their strongest base angle wastes energy and has low success probability. Reading their weight distribution before committing determines the sweep's success.",
           "answer_line": "Toward their committed weight",
           "distractors": {
@@ -504839,7 +504906,8 @@
             "trap": [
               "Drive straight into their post"
             ]
-          }
+          },
+          "id": "8fcd3cac"
         },
         {
           "question": "Your opponent begins counter-rotating as you initiate the sweep—what is your best response?",
@@ -523461,7 +523529,7 @@
           }
         },
         {
-          "question": "What are the entry requirements that must exist before you can attempt this reguard?",
+          "question": "Reguard from Pocket Half Guard: what must be in place first?",
           "answer": "Four conditions must be present: the half guard leg entanglement must still be intact with the opponent's leg trapped, sufficient hip mobility must remain for a shrimp, the pocket half guard must be recognizably compromised through underhook stripping or crossface establishment, and enough upper body mobility must exist to transition from underhook to frame without the opponent intercepting the movement. If hip mobility is already gone, transition to deep half guard instead.",
           "answer_line": "Leg trap intact, hips still free",
           "distractors": {
@@ -523472,7 +523540,8 @@
             "trap": [
               "Attempt even if hips are flattened"
             ]
-          }
+          },
+          "id": "080610c5"
         },
         {
           "question": "From pocket half guard, they knee slice the instant your hip escape makes space—what now?",
@@ -523667,7 +523736,7 @@
           }
         },
         {
-          "question": "What are the entry requirements that must exist before you can attempt this reguard?",
+          "question": "Reguard from Pocket Half Guard: what must be in place first?",
           "answer": "Four conditions must be present: the half guard leg entanglement must still be intact with the opponent's leg trapped, sufficient hip mobility must remain for a shrimp, the pocket half guard must be recognizably compromised through underhook stripping or crossface establishment, and enough upper body mobility must exist to transition from underhook to frame without the opponent intercepting the movement. If hip mobility is already gone, transition to deep half guard instead.",
           "answer_line": "Leg trap intact, hips still free",
           "distractors": {
@@ -523678,7 +523747,8 @@
             "trap": [
               "Attempt even if hips are flattened"
             ]
-          }
+          },
+          "id": "080610c5"
         },
         {
           "question": "From pocket half guard, they knee slice the instant your hip escape makes space—what now?",
@@ -548160,7 +548230,7 @@
           }
         },
         {
-          "question": "When is the optimal timing window to attempt this transition?",
+          "question": "Leg Drag to Technical Mount: when should you try it?",
           "answer": "The optimal window is when you have maximum hip pressure established and the opponent commits to staying on their side rather than turning away. If they are actively fighting to turn toward you with frames, they are defending the mount. If they are protecting their back by facing you, they have conceded the mount position and you should transition immediately.",
           "answer_line": "When they stop fighting to turn in",
           "distractors": {
@@ -548171,7 +548241,8 @@
             "trap": [
               "While they still frame to turn in"
             ]
-          }
+          },
+          "id": "917040a7"
         },
         {
           "question": "How do you maintain pressure throughout the transition without creating space?",
@@ -548422,7 +548493,7 @@
           }
         },
         {
-          "question": "When is the optimal timing window to attempt this transition?",
+          "question": "Leg Drag to Technical Mount: when should you try it?",
           "answer": "The optimal window is when you have maximum hip pressure established and the opponent commits to staying on their side rather than turning away. If they are actively fighting to turn toward you with frames, they are defending the mount. If they are protecting their back by facing you, they have conceded the mount position and you should transition immediately.",
           "answer_line": "When they stop fighting to turn in",
           "distractors": {
@@ -548433,7 +548504,8 @@
             "trap": [
               "While they still frame to turn in"
             ]
-          }
+          },
+          "id": "917040a7"
         },
         {
           "question": "How do you maintain pressure throughout the transition without creating space?",
@@ -551201,7 +551273,7 @@
           }
         },
         {
-          "question": "When is the optimal timing window to attempt this reversal?",
+          "question": "Reversal from Flattened Half Guard: when should you try it?",
           "answer": "The optimal timing occurs when the top player is maintaining static pressure without actively transitioning or initiating a passing sequence. During static moments, their weight distribution is predictable and forward-committed, making them vulnerable to the diagonal bridge. Attempting the reversal during active passing is dangerous because the dynamic movement disrupts your mechanics and may accelerate the pass. The ideal moment is when the top player settles their crossface and chest pressure and pauses before their next action.",
           "answer_line": "During static crossface pause",
           "distractors": {
@@ -551212,7 +551284,8 @@
             "trap": [
               "Mid-scramble during a pass"
             ]
-          }
+          },
+          "id": "d42fbe7b"
         },
         {
           "question": "How does threatening the reversal improve your frame recovery success rate?",
@@ -551407,7 +551480,7 @@
           }
         },
         {
-          "question": "When is the optimal timing window to attempt this reversal?",
+          "question": "Reversal from Flattened Half Guard: when should you try it?",
           "answer": "The optimal timing occurs when the top player is maintaining static pressure without actively transitioning or initiating a passing sequence. During static moments, their weight distribution is predictable and forward-committed, making them vulnerable to the diagonal bridge. Attempting the reversal during active passing is dangerous because the dynamic movement disrupts your mechanics and may accelerate the pass. The ideal moment is when the top player settles their crossface and chest pressure and pauses before their next action.",
           "answer_line": "During static crossface pause",
           "distractors": {
@@ -551418,7 +551491,8 @@
             "trap": [
               "Mid-scramble during a pass"
             ]
-          }
+          },
+          "id": "d42fbe7b"
         },
         {
           "question": "How does threatening the reversal improve your frame recovery success rate?",
@@ -558546,7 +558620,7 @@
           }
         },
         {
-          "question": "What is the most critical hip position during this transition and why?",
+          "question": "Half Guard to Old School: where must your hips be?",
           "answer": "You must be on your side angled toward the underhook direction throughout the entire transition. This side angle creates the geometric alignment necessary for both the underhook thread and the subsequent sweeping leverage. Being flat on your back eliminates all mechanical advantage because the underhook has no sweeping power without hip angle, the lockdown pumps lose their directional disruption, and the top player can apply chest-to-chest smashing pressure that kills all offensive options.",
           "answer_line": "Stay on your side, angled in",
           "distractors": {
@@ -558557,7 +558631,8 @@
             "trap": [
               "Flatten out to relieve pressure"
             ]
-          }
+          },
+          "id": "26cbb454"
         },
         {
           "question": "Which three controls define complete Old School, and in what order do you establish them?",
@@ -558766,7 +558841,7 @@
           }
         },
         {
-          "question": "What is the most critical hip position during this transition and why?",
+          "question": "Half Guard to Old School: where must your hips be?",
           "answer": "You must be on your side angled toward the underhook direction throughout the entire transition. This side angle creates the geometric alignment necessary for both the underhook thread and the subsequent sweeping leverage. Being flat on your back eliminates all mechanical advantage because the underhook has no sweeping power without hip angle, the lockdown pumps lose their directional disruption, and the top player can apply chest-to-chest smashing pressure that kills all offensive options.",
           "answer_line": "Stay on your side, angled in",
           "distractors": {
@@ -558777,7 +558852,8 @@
             "trap": [
               "Flatten out to relieve pressure"
             ]
-          }
+          },
+          "id": "26cbb454"
         },
         {
           "question": "Which three controls define complete Old School, and in what order do you establish them?",
@@ -559100,7 +559176,7 @@
           }
         },
         {
-          "question": "What are the entry requirements that must exist before you can attempt this reguard?",
+          "question": "Reguard from Half Butterfly: what must be in place first?",
           "answer": "Four conditions must be present: an active butterfly hook with upward pressure capability on the free leg, at least one upper body frame or grip controlling the opponent's posture on the trapped-leg side, sufficient hip mobility with shoulders not completely flattened to the mat, and the opponent's weight not fully committed to pinning the trapped leg. If any condition is missing, address it first—recover posture, establish a frame, or reactivate the hook before attempting extraction.",
           "answer_line": "Active hook, frame, hips, gap",
           "distractors": {
@@ -559111,7 +559187,8 @@
             "trap": [
               "Force it even if flattened"
             ]
-          }
+          },
+          "id": "664fd84a"
         },
         {
           "question": "What is the correct path for the trapped knee during extraction and why is it circular?",
@@ -559306,7 +559383,7 @@
           }
         },
         {
-          "question": "What are the entry requirements that must exist before you can attempt this reguard?",
+          "question": "Reguard from Half Butterfly: what must be in place first?",
           "answer": "Four conditions must be present: an active butterfly hook with upward pressure capability on the free leg, at least one upper body frame or grip controlling the opponent's posture on the trapped-leg side, sufficient hip mobility with shoulders not completely flattened to the mat, and the opponent's weight not fully committed to pinning the trapped leg. If any condition is missing, address it first—recover posture, establish a frame, or reactivate the hook before attempting extraction.",
           "answer_line": "Active hook, frame, hips, gap",
           "distractors": {
@@ -559317,7 +559394,8 @@
             "trap": [
               "Force it even if flattened"
             ]
-          }
+          },
+          "id": "664fd84a"
         },
         {
           "question": "What is the correct path for the trapped knee during extraction and why is it circular?",
@@ -573266,7 +573344,7 @@
           }
         },
         {
-          "question": "What is the most critical hip movement during the sweep execution?",
+          "question": "Ringworm Sweep to Back Control: what do your hips do?",
           "answer": "The explosive hip drive upward and toward the wrapped leg side is the primary force generator. This hip movement must be coordinated simultaneously with the downward pull on the secondary grip to create rotational torque. The hip drive should follow the angle established during the setup phase hip escape, directing force along the diagonal line that maximizes the mechanical disadvantage of the opponent's trapped leg.",
           "answer_line": "Hip drive toward wrapped leg",
           "distractors": {
@@ -573277,7 +573355,8 @@
             "trap": [
               "Pull with arms, hips stay still"
             ]
-          }
+          },
+          "id": "4a7ffb59"
         },
         {
           "question": "Your opponent posts their free hand wide to prevent the sweep - how do you adjust?",
@@ -573500,7 +573579,7 @@
           }
         },
         {
-          "question": "What is the most critical hip movement during the sweep execution?",
+          "question": "Ringworm Sweep to Back Control: what do your hips do?",
           "answer": "The explosive hip drive upward and toward the wrapped leg side is the primary force generator. This hip movement must be coordinated simultaneously with the downward pull on the secondary grip to create rotational torque. The hip drive should follow the angle established during the setup phase hip escape, directing force along the diagonal line that maximizes the mechanical disadvantage of the opponent's trapped leg.",
           "answer_line": "Hip drive toward wrapped leg",
           "distractors": {
@@ -573511,7 +573590,8 @@
             "trap": [
               "Pull with arms, hips stay still"
             ]
-          }
+          },
+          "id": "4a7ffb59"
         },
         {
           "question": "Your opponent posts their free hand wide to prevent the sweep - how do you adjust?",
@@ -589646,7 +589726,7 @@
           }
         },
         {
-          "question": "What grip configuration must be established before attempting the sweep?",
+          "question": "Lasso Sweep: which grips must you have first?",
           "answer": "Three control points are needed simultaneously: the sleeve grip maintaining lasso tension, a secondary pulling grip on the collar or pants that directs the sweep, and foot contact on the opponent's hip or behind their leg for the push element. Attempting the sweep with only the lasso and one other grip significantly reduces success because the opponent can resist the one-dimensional force vector.",
           "answer_line": "Sleeve, collar/pants, foot on hip",
           "distractors": {
@@ -589657,7 +589737,8 @@
             "trap": [
               "Lasso alone with both hands free"
             ]
-          }
+          },
+          "id": "b996064f"
         },
         {
           "question": "The opponent sits back on their heels to neutralize your sweep threat—what is your response?",
@@ -589838,7 +589919,7 @@
           }
         },
         {
-          "question": "What grip configuration must be established before attempting the sweep?",
+          "question": "Lasso Sweep: which grips must you have first?",
           "answer": "Three control points are needed simultaneously: the sleeve grip maintaining lasso tension, a secondary pulling grip on the collar or pants that directs the sweep, and foot contact on the opponent's hip or behind their leg for the push element. Attempting the sweep with only the lasso and one other grip significantly reduces success because the opponent can resist the one-dimensional force vector.",
           "answer_line": "Sleeve, collar/pants, foot on hip",
           "distractors": {
@@ -589849,7 +589930,8 @@
             "trap": [
               "Lasso alone with both hands free"
             ]
-          }
+          },
+          "id": "b996064f"
         },
         {
           "question": "The opponent sits back on their heels to neutralize your sweep threat—what is your response?",
@@ -653650,7 +653732,7 @@
           }
         },
         {
-          "question": "What is the most critical mechanical detail that determines sweep success or failure?",
+          "question": "Sweep from Headquarters: what detail matters most?",
           "answer": "The direction of sweep force is the most critical mechanical detail. The force must travel diagonally across the opponent's centerline rather than directly sideways or forward. This diagonal vector targets the gap in the opponent's base between their posting leg and the trapped leg side, where they have minimal structural resistance. A purely lateral sweep is easily absorbed by the wide headquarters base because the triangulated posting structure resists lateral forces effectively.",
           "answer_line": "Diagonal force across centerline",
           "distractors": {
@@ -653661,7 +653743,8 @@
             "trap": [
               "Push straight forward into base"
             ]
-          }
+          },
+          "id": "6dda1368"
         },
         {
           "question": "What is the most common reason sweep attempts from headquarters fail?",
@@ -653842,7 +653925,7 @@
           }
         },
         {
-          "question": "What is the most critical mechanical detail that determines sweep success or failure?",
+          "question": "Sweep from Headquarters: what detail matters most?",
           "answer": "The direction of sweep force is the most critical mechanical detail. The force must travel diagonally across the opponent's centerline rather than directly sideways or forward. This diagonal vector targets the gap in the opponent's base between their posting leg and the trapped leg side, where they have minimal structural resistance. A purely lateral sweep is easily absorbed by the wide headquarters base because the triangulated posting structure resists lateral forces effectively.",
           "answer_line": "Diagonal force across centerline",
           "distractors": {
@@ -653853,7 +653936,8 @@
             "trap": [
               "Push straight forward into base"
             ]
-          }
+          },
+          "id": "6dda1368"
         },
         {
           "question": "What is the most common reason sweep attempts from headquarters fail?",
@@ -661361,7 +661445,7 @@
           }
         },
         {
-          "question": "What is the optimal timing window for initiating this transition?",
+          "question": "Half Butterfly to Dogfight: when should you try it?",
           "answer": "The best timing window occurs when the top player shifts their weight for a passing attempt—typically a knee slice, smash pass, or hip switch. During these moments, their weight distribution is uneven and their base is temporarily compromised, making them more vulnerable to the butterfly hook elevation. Other good windows include when they adjust grips (momentary loss of control), when they post a hand to the mat (reduced ability to crossface), or when they attempt to extract the trapped leg (their weight shifts backward, opening the elevation path).",
           "answer_line": "When they shift to pass",
           "distractors": {
@@ -661372,7 +661456,8 @@
             "trap": [
               "When they settle into base"
             ]
-          }
+          },
+          "id": "8823dab5"
         },
         {
           "question": "They backstep to extract the trapped leg as you rise to dogfight—how do you counter?",
@@ -661567,7 +661652,7 @@
           }
         },
         {
-          "question": "What is the optimal timing window for initiating this transition?",
+          "question": "Half Butterfly to Dogfight: when should you try it?",
           "answer": "The best timing window occurs when the top player shifts their weight for a passing attempt—typically a knee slice, smash pass, or hip switch. During these moments, their weight distribution is uneven and their base is temporarily compromised, making them more vulnerable to the butterfly hook elevation. Other good windows include when they adjust grips (momentary loss of control), when they post a hand to the mat (reduced ability to crossface), or when they attempt to extract the trapped leg (their weight shifts backward, opening the elevation path).",
           "answer_line": "When they shift to pass",
           "distractors": {
@@ -661578,7 +661663,8 @@
             "trap": [
               "When they settle into base"
             ]
-          }
+          },
+          "id": "8823dab5"
         },
         {
           "question": "They backstep to extract the trapped leg as you rise to dogfight—how do you counter?",
@@ -667681,7 +667767,7 @@
           }
         },
         {
-          "question": "In which direction should the primary sweeping force be applied?",
+          "question": "Reversal from Leg Knot: in which direction do you sweep?",
           "answer": "Force should be applied diagonally across the opponent's body toward the side where their base is weakest, typically the side where their hands are occupied with grips rather than posting. The driving force comes from hip extension through the posted free leg combined with rotational momentum from the hip turn, creating a compound force vector the opponent cannot resist with a single posting hand.",
           "answer_line": "Diagonal, toward their weak base",
           "distractors": {
@@ -667692,7 +667778,8 @@
             "trap": [
               "Straight up, lifting their hips"
             ]
-          }
+          },
+          "id": "f96fca5e"
         },
         {
           "question": "Your opponent defends the reversal by tightening the leg knot - what is your chain attack?",
@@ -667887,7 +667974,7 @@
           }
         },
         {
-          "question": "In which direction should the primary sweeping force be applied?",
+          "question": "Reversal from Leg Knot: in which direction do you sweep?",
           "answer": "Force should be applied diagonally across the opponent's body toward the side where their base is weakest, typically the side where their hands are occupied with grips rather than posting. The driving force comes from hip extension through the posted free leg combined with rotational momentum from the hip turn, creating a compound force vector the opponent cannot resist with a single posting hand.",
           "answer_line": "Diagonal, toward their weak base",
           "distractors": {
@@ -667898,7 +667985,8 @@
             "trap": [
               "Straight up, lifting their hips"
             ]
-          }
+          },
+          "id": "f96fca5e"
         },
         {
           "question": "Your opponent defends the reversal by tightening the leg knot - what is your chain attack?",
@@ -677044,7 +677132,7 @@
           }
         },
         {
-          "question": "When is the optimal timing window to execute this escape?",
+          "question": "Explosive Bridge to Guard Recovery: when should you try it?",
           "answer": "The optimal window occurs when the opponent shifts weight to transition to mount, set up a submission, or adjust their base position. During these micro-transitions, the perpendicular chest pressure momentarily decreases as they redistribute weight. Bridge timing must coincide with this weight shift rather than fighting against consolidated pressure.",
           "answer_line": "Bridge when they shift weight",
           "distractors": {
@@ -677055,7 +677143,8 @@
             "trap": [
               "Bridge continuously to wear them"
             ]
-          }
+          },
+          "id": "a7cd224b"
         },
         {
           "question": "What are the critical frames needed after completing the bridge?",
@@ -677278,7 +677367,7 @@
           }
         },
         {
-          "question": "When is the optimal timing window to execute this escape?",
+          "question": "Explosive Bridge to Guard Recovery: when should you try it?",
           "answer": "The optimal window occurs when the opponent shifts weight to transition to mount, set up a submission, or adjust their base position. During these micro-transitions, the perpendicular chest pressure momentarily decreases as they redistribute weight. Bridge timing must coincide with this weight shift rather than fighting against consolidated pressure.",
           "answer_line": "Bridge when they shift weight",
           "distractors": {
@@ -677289,7 +677378,8 @@
             "trap": [
               "Bridge continuously to wear them"
             ]
-          }
+          },
+          "id": "a7cd224b"
         },
         {
           "question": "What are the critical frames needed after completing the bridge?",
@@ -693999,7 +694089,7 @@
           }
         },
         {
-          "question": "What is the most critical hip movement during the sweep execution?",
+          "question": "Sweep from Leg Hook: what do your hips do?",
           "answer": "The hip bridge combined with rotational elevation through the hooked leg is the primary power source. Your hips must drive upward and laterally simultaneously, creating a diagonal force vector that lifts the opponent off their base while rolling them over the fulcrum of the hook. Without this coordinated hip action, the upper body alone cannot generate sufficient force to complete the sweep against a competent opponent.",
           "answer_line": "Bridge and rotate through hook",
           "distractors": {
@@ -694010,7 +694100,8 @@
             "trap": [
               "Push straight up with the arms"
             ]
-          }
+          },
+          "id": "7ffb09f8"
         },
         {
           "question": "Your opponent posts their far hand on the mat as you initiate the sweep - how do you adjust?",
@@ -694205,7 +694296,7 @@
           }
         },
         {
-          "question": "What is the most critical hip movement during the sweep execution?",
+          "question": "Sweep from Leg Hook: what do your hips do?",
           "answer": "The hip bridge combined with rotational elevation through the hooked leg is the primary power source. Your hips must drive upward and laterally simultaneously, creating a diagonal force vector that lifts the opponent off their base while rolling them over the fulcrum of the hook. Without this coordinated hip action, the upper body alone cannot generate sufficient force to complete the sweep against a competent opponent.",
           "answer_line": "Bridge and rotate through hook",
           "distractors": {
@@ -694216,7 +694307,8 @@
             "trap": [
               "Push straight up with the arms"
             ]
-          }
+          },
+          "id": "7ffb09f8"
         },
         {
           "question": "Your opponent posts their far hand on the mat as you initiate the sweep - how do you adjust?",
@@ -710946,8 +711038,9 @@
           "safetyCritical": false
         },
         {
-          "question": "When should you tap to the Breadcutter Choke to prevent injury?",
+          "question": "Breadcutter Choke from Side Control: when should you tap?",
           "answer": "Tap immediately when you feel bilateral pressure on both sides of your neck and cannot effectively strip either collar grip. Blood chokes can cause unconsciousness in as few as four to six seconds once fully locked. Do not wait to see if you can tough it out. Use verbal tap, hand tap on opponent or mat, or foot tap on mat. Tap early and tap often in training.",
+          "id": "4df219d4",
           "safetyCritical": true
         },
         {
@@ -711096,8 +711189,9 @@
           "safetyCritical": false
         },
         {
-          "question": "When should you tap to the Breadcutter Choke to prevent injury?",
+          "question": "Breadcutter Choke from Side Control: when should you tap?",
           "answer": "Tap immediately when you feel bilateral pressure on both sides of your neck and cannot effectively strip either collar grip. Blood chokes can cause unconsciousness in as few as four to six seconds once fully locked. Do not wait to see if you can tough it out. Use verbal tap, hand tap on opponent or mat, or foot tap on mat. Tap early and tap often in training.",
+          "id": "4df219d4",
           "safetyCritical": true
         },
         {
@@ -711207,8 +711301,9 @@
           "safetyCritical": false
         },
         {
-          "question": "When should you tap to the Breadcutter Choke to prevent injury?",
+          "question": "Breadcutter Choke from Kuzure Kesa Gatame: when should you tap?",
           "answer": "Tap as soon as you feel the forearm blade set against your neck and the attacker begin their sprawl. Do not attempt to endure the choke once the grip is deep and the finishing pressure has begun, as unconsciousness from bilateral carotid compression occurs within seconds and without warning. In training, tap early to signal your partner before full pressure is applied. Use verbal, hand, or foot taps, whichever is accessible.",
+          "id": "2b5449c3",
           "safetyCritical": true
         },
         {
@@ -711367,8 +711462,9 @@
           "safetyCritical": false
         },
         {
-          "question": "When should you tap to the Breadcutter Choke to prevent injury?",
+          "question": "Breadcutter Choke from Kuzure Kesa Gatame: when should you tap?",
           "answer": "Tap as soon as you feel the forearm blade set against your neck and the attacker begin their sprawl. Do not attempt to endure the choke once the grip is deep and the finishing pressure has begun, as unconsciousness from bilateral carotid compression occurs within seconds and without warning. In training, tap early to signal your partner before full pressure is applied. Use verbal, hand, or foot taps, whichever is accessible.",
+          "id": "2b5449c3",
           "safetyCritical": true
         },
         {
@@ -727477,8 +727573,9 @@
           "safetyCritical": true
         },
         {
-          "question": "How should you release the calf slicer after your training partner taps?",
+          "question": "Calf Slicer from 50-50 Guard: how do you release after the tap?",
           "answer": "Upon any tap signal, immediately release your grip on the opponent's foot, then slowly remove your shin pressure from the calf without jerking. Carefully unwrap your figure-four or triangle lock, and allow your partner to extend their leg naturally at their own pace before fully disengaging from the position. Check that your partner has full mobility and normal sensation in the affected leg before continuing to train. Never hold any compression after a tap to practice the finishing position.",
+          "id": "75462627",
           "safetyCritical": true
         },
         {
@@ -727582,8 +727679,9 @@
           "safetyCritical": true
         },
         {
-          "question": "How should you release the calf slicer after your training partner taps?",
+          "question": "Calf Slicer from 50-50 Guard: how do you release after the tap?",
           "answer": "Upon any tap signal, immediately release your grip on the opponent's foot, then slowly remove your shin pressure from the calf without jerking. Carefully unwrap your figure-four or triangle lock, and allow your partner to extend their leg naturally at their own pace before fully disengaging from the position. Check that your partner has full mobility and normal sensation in the affected leg before continuing to train. Never hold any compression after a tap to practice the finishing position.",
+          "id": "75462627",
           "safetyCritical": true
         },
         {
@@ -728004,8 +728102,9 @@
           "safetyCritical": false
         },
         {
-          "question": "How should you release the calf slicer after your training partner taps?",
+          "question": "Calf Slicer from Russian Cowboy: how do you release after the tap?",
           "answer": "Immediately stop all hip extension force and relax your pulling grip on their foot. Do not simply let go and spring away, as this can cause a sudden positional shift that jars the compressed tissue. Instead, gradually remove tension by bringing your hips back to neutral, then slowly release your grip on their foot allowing their leg to unfold naturally. Remove your shin from behind their knee in a controlled motion without twisting. Allow your partner to extend their leg fully at their own pace, then check that they have normal sensation and range of motion in the calf before continuing training.",
+          "id": "e089700f",
           "safetyCritical": true
         },
         {
@@ -728104,8 +728203,9 @@
           "safetyCritical": false
         },
         {
-          "question": "How should you release the calf slicer after your training partner taps?",
+          "question": "Calf Slicer from Russian Cowboy: how do you release after the tap?",
           "answer": "Immediately stop all hip extension force and relax your pulling grip on their foot. Do not simply let go and spring away, as this can cause a sudden positional shift that jars the compressed tissue. Instead, gradually remove tension by bringing your hips back to neutral, then slowly release your grip on their foot allowing their leg to unfold naturally. Remove your shin from behind their knee in a controlled motion without twisting. Allow your partner to extend their leg fully at their own pace, then check that they have normal sensation and range of motion in the calf before continuing training.",
+          "id": "e089700f",
           "safetyCritical": true
         },
         {
@@ -739394,8 +739494,9 @@
           "safetyCritical": true
         },
         {
-          "question": "What defensive options are available at each stage of the North-South Choke setup?",
+          "question": "North-South Choke from Kuzure Kesa Gatame: how do you defend it?",
           "answer": "During early setup when the arm begins threading: fight the arm with both hands to prevent deep placement, or frame on the hip to block the slide. During mid-transition as the opponent rotates: bridge and turn toward the choking arm to collapse the shoulder angle, or shrimp hips away to create guard recovery space. During late-stage with shoulder seated: roll toward the choking arm as a last resort, or tap immediately if the choke is fully locked. Defensive effectiveness decreases dramatically at each stage, making early intervention critical.",
+          "id": "1d28375f",
           "safetyCritical": false
         },
         {
@@ -739544,8 +739645,9 @@
           "safetyCritical": true
         },
         {
-          "question": "What defensive options are available at each stage of the North-South Choke setup?",
+          "question": "North-South Choke from Kuzure Kesa Gatame: how do you defend it?",
           "answer": "During early setup when the arm begins threading: fight the arm with both hands to prevent deep placement, or frame on the hip to block the slide. During mid-transition as the opponent rotates: bridge and turn toward the choking arm to collapse the shoulder angle, or shrimp hips away to create guard recovery space. During late-stage with shoulder seated: roll toward the choking arm as a last resort, or tap immediately if the choke is fully locked. Defensive effectiveness decreases dramatically at each stage, making early intervention critical.",
+          "id": "1d28375f",
           "safetyCritical": false
         },
         {
@@ -739660,8 +739762,9 @@
           "safetyCritical": true
         },
         {
-          "question": "What defensive options are available at each stage of the North-South Choke setup?",
+          "question": "North-South Choke from North-South: how do you defend each stage?",
           "answer": "Before the opponent slides to the choking side: maintain frames and work standard North-South escapes. During the slide: frame against their chest and hip escape to disrupt alignment, or chin tuck and shoulder shrug to block the arm path. During arm threading: fight the arm with both hands before the grip locks while hip escaping away. After grip locks: tap immediately, as the hip drop will complete the choke within seconds and late escapes carry high risk of unconsciousness.",
+          "id": "8f4c20e0",
           "safetyCritical": false
         },
         {
@@ -739820,8 +739923,9 @@
           "safetyCritical": true
         },
         {
-          "question": "What defensive options are available at each stage of the North-South Choke setup?",
+          "question": "North-South Choke from North-South: how do you defend each stage?",
           "answer": "Before the opponent slides to the choking side: maintain frames and work standard North-South escapes. During the slide: frame against their chest and hip escape to disrupt alignment, or chin tuck and shoulder shrug to block the arm path. During arm threading: fight the arm with both hands before the grip locks while hip escaping away. After grip locks: tap immediately, as the hip drop will complete the choke within seconds and late escapes carry high risk of unconsciousness.",
+          "id": "8f4c20e0",
           "safetyCritical": false
         },
         {
@@ -808384,7 +808488,7 @@
     }
   },
   "meta": {
-    "generated": "2026-12-01T04:29:37.274423Z",
+    "generated": "2026-12-01T09:50:48.646924Z",
     "positionCount": 400,
     "transitionCount": 3033,
     "submissionCount": 923,

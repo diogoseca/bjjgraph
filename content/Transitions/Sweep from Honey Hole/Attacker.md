@@ -120,7 +120,7 @@ description: "Execute the Sweep from Honey Hole to reverse dangerous leg entangl
     },
     {
       "@type": "Question",
-      "name": "What is the primary direction of force during the sweep execution?",
+      "name": "Sweep from Honey Hole: in which direction do you sweep?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The primary force direction is upward and diagonally toward the opponent's weak side—the side where their base is least stable. The bridge provides the vertical component lifting the opponent off their base, while the pull and pendulum provide the horizontal component that tips them over. The exact angle depends on the opponent's weight distribution, but generally targets the space between their far hip and far shoulder where they have the least ability to post or resist."

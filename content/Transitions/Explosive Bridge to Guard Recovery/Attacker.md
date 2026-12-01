@@ -90,7 +90,7 @@ description: "How to execute Explosive Bridge to Guard Recovery in BJJ. Attackin
     },
     {
       "@type": "Question",
-      "name": "When is the optimal timing window to execute this escape?",
+      "name": "Explosive Bridge to Guard Recovery: when should you try it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The optimal window occurs when the opponent shifts weight to transition to mount, set up a submission, or adjust their base position. During these micro-transitions, the perpendicular chest pressure momentarily decreases as they redistribute weight. Bridge timing must coincide with this weight shift rather than fighting against consolidated pressure."

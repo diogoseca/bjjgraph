@@ -90,7 +90,7 @@ description: "Complete guide to executing the X-Guard to Single Leg X transition
     },
     {
       "@type": "Question",
-      "name": "What is the most critical mechanical detail that determines success or failure of this transition?",
+      "name": "X-Guard to Single Leg X: what detail matters most?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The staggered overlap of leg controls is the most critical mechanical detail. The inside leg must establish the SLX ankle wrap around the opponent's Achilles area before the outside leg releases from the hip-crossing X-Guard position. This overlapping control ensures there is never a moment where neither leg is actively controlling the opponent's trapped leg. Releasing both controls simultaneously is the single most common cause of failure in this transition."
