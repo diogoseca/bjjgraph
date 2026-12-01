@@ -23659,3 +23659,66 @@ landscape.
 
 **Not covered.** 43 list A cards were not reached (the four-hour box); the 157 list A and 95 list B cards left are back
 on the owner's lists, each with the three best wordings tried.
+
+## v1.343.0 — Esc closes the open page, the address becomes the map's, and the camera pulls back to the whole map (ESC1; the owner, 1 Dec 2026)
+
+The owner, 1 December: "pressing Esc should close current article (also change url without reloading the whole page and
+zoom out slowly to reveal all nodes as visible in the viewport basically". Seat esc, report `bjj-orchestrator/reports/esc.md`.
+
+**What it was.** With nothing open, Esc did nothing: the ladder in `_onKey` ended at the drawer (measured at 1440x900 and
+390x631). One ladder answers Esc, in this order: the video player (`_filmTheater`, which takes the key), "not that" before
+the data (`_earlyOpen`), the fresh-roll confirm, the modal, a list chooser, the account menu, a film (`stopReplay`), a
+cloze's look, the drawer. The list pickers and the list rename field stop Esc themselves.
+
+**What shipped.** The ladder's last rung is the page, reached only when nothing above it is up and the keys are not in a
+text field: the bare map's own close (`_closePage`, so there is one close; it pushes `/` with the `ngMap` mark, so Back
+brings the page back and Forward closes it again, and nothing is fetched or reloaded), then `_pullBack`. That is the
+Principle map's whole-map fit (`frameNodes`, padding 1.3, under the top row) over `NG_ESC_PULL` = 2.5 s on the frame clock,
+sine-eased from rest to rest. Its own box, because `_viewRect` still answers the hidden reader's band in free roam (74..386
+px of 900). Any key or press stops the pull-back where it is (`_pullStop`, from the window's two capture listeners); a wheel
+or pinch already writes the camera whole. Under reduced motion the camera is put on the final framing at once. A roll in
+play is filed in Last rolls exactly as the map press files it, never discarded. A Principle, Learning or System page stays,
+as for the map press.
+
+**Duration.** The stock pace for the same zoom is ~1.3 s; the opening lands 2.4 s after its pick. Shot at 1.5 s and 2.5 s
+at the same eight moments: 1.5 s reads as the usual cut (done by 1.5 s: vw 177 / 296 / 596 / 1184 / 1906 / 2241 at
+0.25-s steps), 2.5 s as a pull-back (157 / 192 / 262 / 387 / 596 / 913, then 1775 at 2.0 and 2241 at 2.5).
+
+**Two faults found on the way.** (1) On dev, for the map press too: after a page arrival `_staged` outlives the close, and
+when the 7 s lease ended the staged follow-camera flew back to the closed page's node at reading zoom (the press 220 → 147,
+Esc's whole map 2241 → 147, at 8 s). Free roam now ends that framing (`_enterRoam` clears `_stagedCamFree`, as a real pan
+does); staging again turns it back on. (2) Mine, in the draft: a zero-length flight under reduced motion handed the tracking
+spring a huge velocity (vw 147 → 31 million → 2241 over 3 s); the camera is snapped instead, as `_chainFrame` does.
+
+**The Escape-pressing specs.** 48 files (46 journeys, 2 generated) press Escape 79 times, in 142 tests. They ran on a
+survey bundle whose page rung reported each time it was reached (correlated to the running test by time, none unplaced).
+Exactly two presses reached it, both with nothing open, both removed with the reason at the site:
+`roll-execution.spec.ts` (an Esc after Shift+1, which opens nothing; it now closed the page and the hand the test commits
+from) and `pane-keyboard.spec.ts` (a second Esc asserting the article stays, the rule the owner reversed; the pane's own
+press stays the claim). 140 passed as they were.
+
+**Proof.** `e2e/journeys/esc-closes-article.spec.ts` (6 tests, 1440x900 and 390x631): one press per layer (player, drawer,
+page), the address, the same app, canvas and drawing context, nothing fetched, the camera's travel by quarters, every node
+inside the visible map at rest, the whole map still there after the lease, Back and Forward, a drag mid-flight, Esc in the
+search field, reduced motion, and the map press's camera after its lease. Mutants (each alone, after a clean control):
+
+| mutant | red at |
+|---|---|
+| E1 the player's Esc goes on down the ladder | "Esc closes only the video player: the page is whole" |
+| E2 the drawer and the page in one press (`else` dropped) | first SURVIVED: the logo hands a desktop's keys to the search field, so the `!typing` guard saved the page alone; with a Tab first, "Esc closes only the drawer: it is shut and the page is whole" |
+| E3 the address not written | "the address is the map's, written as a new entry with the close's mark" |
+| E4 a reload on close (`location.assign`) | the harness's navigation tripwire ("UNDECLARED page-initiated navigation"), 4 tests |
+| E5 the camera jumps (snapped at the press) | "the frame after the press: the camera has barely moved", both sizes |
+| E6 a press mid-flight ignored | "the zoom stays where the drag took it" |
+| E7 reduced motion ignored | "the final framing on the first frame" |
+| E8 no pull-back (the press's small framing) | "every node the map draws is inside the visible map", both sizes |
+| E9 free roam keeps the staged framing | "the whole map stays after the camera's lease has ended"; "the map press's camera stays after its lease (vw 220 → 147)" |
+
+Also run, all local: `npm run test:curated` (64 of 64, the deploy gate's count exact) and `npm run ci:validate`. Here the
+borrowed site build's `/postscript.js` carried another branch's stamp (1.310.0), so bundle-version.spec.ts was red until a copy
+stamped with this version was served. Not covered: the `!typing` guard on the rung alone (every field is in the drawer, whose rung takes Esc first, or stops Esc
+itself), a held Esc's repeats, and a phone (no Esc).
+
+**Bytes.** Eager gzip +174 B on dev v1.340.0 (397,518 → 397,692; raw +552), +4,825 of the 5,000 per-change cap since the
+baseline, 2,308 B under the action line. The orchestrator took all of it (option A, ~160 B estimated) over a 60 B brief:
+the whole-map fit alone is ~45 B, the 2.5 s branch ~21, the stop on any input ~43, the two fixes ~34.

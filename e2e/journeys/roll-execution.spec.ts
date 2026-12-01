@@ -153,7 +153,8 @@ test("shifted digits are inert, plain digits commit, and hidden hands ignore bot
   await page.keyboard.press("Shift+Digit1")
   await expect(page.locator("[data-go]")).toHaveCount(0)
   expect(await commits(page)).toBe(before)
-  await page.keyboard.press("Escape")
+  // WAS an Esc here, with nothing open (the line above proves Shift+1 opened nothing), so it did nothing; NOW (ESC1, v1.343.0)
+  // Esc with nothing above the page closes it and files the roll, and the hand this test commits from is gone. Removed.
   await page.evaluate(() => (window as any).__neural.setLayer("hand", false, "test"))
   await page.keyboard.press("1"); await page.keyboard.press("Shift+Digit1")
   expect(await commits(page)).toBe(before)
