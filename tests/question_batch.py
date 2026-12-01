@@ -12,7 +12,10 @@ What is pinned, by claim:
     passes; a rewrite that another card already holds, or that hashes to another card's key, is refused;
   · the verifier fails a WRONG id (which check_card_keys.py cannot see), a reword outside the batch, and zero compared;
   · (EKEY1, v1.334.0) a file the batch rewrites keeps its defensive options byte-identical: an escape card's key is its
-    option's label, and this tool rewords questions only (no escape mode, by the orchestrator's ruling).
+    option's label, and this tool rewords questions only (no escape mode, by the orchestrator's ruling);
+  · (SHARE1 list, v1.337.0) a text with differing answers is one unit only when tests/artifacts/shared_questions.json
+    holds a reviewed row for exactly its copies, each still giving the stored answer line and holding the row's key; its
+    job then carries every answer line (never one of them as a wrong option), and the writer, judge and sheet see them.
 """
 import copy
 import json
@@ -105,6 +108,72 @@ class Units(unittest.TestCase):
             self.assertEqual([u["text"] for u in R.select_batch(root, t, 70, 1, 5, 100)["units"]], [LONG_A, LONG_B])
             with self.assertRaises(ValueError):
                 R.select_batch(root, traffic(), 200, 1, 5, 100)
+
+
+def reviewed_row(lines=("Frame and turn", "Elbow to ribs"), key=None, copies=2):
+    """A SHARE1 reviewed row for LONG_C, in the list's own format (file, array, index, path, answer_line per copy)."""
+    places = [("content/Positions/Half Guard.json", "bottom/flashcards", ["bottom", "flashcards", 0]),
+              ("content/Submissions/Kimura.json", "attacker/flashcards", ["attacker", "flashcards", 0])][:copies]
+    return {"key": key or fnv1a32(LONG_C), "question": LONG_C, "verdict": "one fact", "reason": "fixture",
+            "copies": [{"file": f, "array": a, "index": path[-1], "path": path, "answer_line": line}
+                       for (f, a, path), line in zip(places, lines)]}
+
+
+class Reviewed(unittest.TestCase):
+    def test_a_reviewed_shared_text_is_one_unit_with_every_answer_and_anything_less_refuses(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = pathlib.Path(tmp); corpus(root)
+            listed = root / R.SHARED_LIST
+            listed.parent.mkdir(parents=True)
+
+            def units_with(*rows):
+                listed.write_text(json.dumps({"_meta": {}, "rows": list(rows)}))
+                return R.text_units(root)
+            units, refused = units_with(reviewed_row())
+            self.assertIn(LONG_C, units)
+            self.assertNotIn(LONG_C, refused)
+            job = R._unit_job(LONG_C, units[LONG_C])
+            self.assertEqual(job["answer_lines"], ["Frame and turn", "Elbow to ribs"])
+            b = R.select_batch(root, traffic(), 70, 1, 10, 100)
+            self.assertEqual([u["text"] for u in b["units"]], [LONG_C, LONG_B, LONG_A])   # most-met first, now eligible
+            self.assertEqual((b["counts"]["reviewed_shared"], b["counts"]["refused_texts"]), (1, 0))
+            # anything less than the gate's own match refuses the text, as before the list
+            for name, row in [("a stale answer line", reviewed_row(("Frame and turn", "Elbow to hip"))),
+                              ("another key", reviewed_row(key="0badc0de")),
+                              ("one copy of two", reviewed_row(copies=1))]:
+                units, refused = units_with(row)
+                self.assertIn(LONG_C, refused, name)
+                self.assertNotIn(LONG_C, units, name)
+            listed.unlink()
+            self.assertIn(LONG_C, R.text_units(root)[1], "no list refuses, never accepts")
+            # one answer line is never another copy's wrong option, and the writer, the judge and the sheet see both lines
+            k = json.loads((root / "content/Submissions/Kimura.json").read_text())
+            k["attacker"]["flashcards"][0]["distractors"]["plausible"][0] = "Frame and turn"
+            write(root, "content/Submissions/Kimura.json", k)
+            units, _ = units_with(reviewed_row())
+            self.assertNotIn("Frame and turn", R._unit_job(LONG_C, units[LONG_C])["wrong_options"])
+            d = root / "batch"
+            d.mkdir()
+            (d / "batch.json").write_text(json.dumps(R.select_batch(root, traffic(), 70, 1, 1, 100)))
+            seen = []
+
+            def answer(prompt, cmd):
+                seen.append((cmd[cmd.index("--system-prompt") + 1], prompt))
+                items = json.loads(prompt[prompt.index("\n") + 1:].split("\nThe previous")[0])
+                if "rewrites" in json.loads(cmd[cmd.index("--json-schema") + 1])["properties"]:
+                    return {"rewrites": {i["id"]: "Half Guard bottom: how do you stop their main escape?" for i in items}}
+                return {"verdicts": {i["id"]: {"verdict": "same", "reason": "r"} for i in items}}
+            with patch("rewrite_questions.subprocess.run", side_effect=fake_claude(answer)):
+                R.propose(d, "m", "low", 60, 1)
+                R.judge(d, "m2", "low", 60, 1)
+            self.assertEqual(len(seen), 2)
+            for system, prompt in seen:
+                self.assertIn("answer_lines", system)
+                self.assertIn('"answer_lines":["Frame and turn","Elbow to ribs"]', prompt)
+            R.write_sheet(d)
+            sheet = (d / "sheet.md").read_text()
+            self.assertIn("REVIEWED SHARED, 2 ANSWERS", sheet)
+            self.assertIn("- answer: Frame and turn · Elbow to ribs |", sheet)
 
 
 class Traffic(unittest.TestCase):
