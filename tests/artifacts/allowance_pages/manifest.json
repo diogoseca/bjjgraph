@@ -1,5 +1,5 @@
 {
- "note": "Real pages as the site's build emits them, one of each kind, for tests/allowance_edge.test.mjs: what a held page may keep is asserted against these. Re-copy them from a fresh build (source/public/<path>.html, gzipped) when the page layout changes; the test also checks source/public itself whenever a build is present.",
+ "note": "Real pages as the site's build emits them, one of each kind, for tests/allowance_edge.test.mjs: what a held page may keep is asserted against these. Re-copy them from a fresh build (source/public/<path>.html, gzipped) when the page layout changes; the test also checks source/public itself whenever a build is present. `descriptionQuotesArticle` marks a page whose head search description quotes article sentences (kept as today, by design).",
  "pages": {
   "position-side": {
    "path": "/Positions/Mount/Top",
@@ -24,6 +24,11 @@
   "family-side": {
    "path": "/Positions/Ashi-Garami/Honey-Hole/Top",
    "bytes": 70673
+  },
+  "description-quotes-side": {
+   "path": "/Positions/Aoki-Lock-Control/Bottom",
+   "bytes": 55247,
+   "descriptionQuotesArticle": true
   }
  }
 }

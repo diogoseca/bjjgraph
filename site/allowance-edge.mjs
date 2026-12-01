@@ -32,11 +32,12 @@
 //     stored only as an HMAC with a random salt minted per month; a new month drops every EARLIER
 //     month's table and salt (never the current one, never a later one), so last month's codes can
 //     be linked to nothing. The address itself is never stored and never logged.
-// Past the allowance the article is HELD BACK: the response keeps the page's head minus every
-// structured-data block but the organisation and the breadcrumb (its short search description
-// stays), the title, the article's opening paragraph and a short panel; the table of contents
-// (outside the article) is emptied, the inline graph slice (with the page's flashcards) is
-// dropped, and so is the pointer to the page's plain-text twin. It is never cached
+// Past the allowance the article is HELD BACK: the body, its headings, the contents list (it sits
+// outside the article) and the structured data are withheld; the response keeps the page's head
+// minus every structured-data block but the organisation and the breadcrumb, the title, the
+// article's opening paragraph and a short panel. The head's existing search description is kept
+// as today, by design: search results already show it. The inline graph slice (with the page's
+// flashcards) is dropped, and so is the page's alternate-format link. It is never cached
 // (`private, no-store`). A whole response stays reusable by this browser for five minutes
 // (`private, max-age=300`). Every metered response says what was decided in `X-Bjj-Allowance`,
 // which the app follows. While the hold is on, every article carries the paywalled-content markup

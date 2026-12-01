@@ -117,7 +117,7 @@ test("ON, signed out: 90 new pages for a connection, then the article is held ba
   for (const held of ["HELD-BODY", "HELD-FAQ-ANSWER", "HELD-STEP", "HELD-DESCRIPTION", "HELD-HEADING", "HELD-TOC-LINE", "How it works", "/markdown/x.md"]) {
     assert.ok(!over.body.includes(held), `${held} is held back`);
   }
-  assert.equal(over.res.headers.get("link"), '<https://site.test/sitemap.xml>; rel="sitemap"; type="application/xml"', "the plain-text twin's pointer goes");
+  assert.equal(over.res.headers.get("link"), '<https://site.test/sitemap.xml>; rel="sitemap"; type="application/xml"', "the alternate-format link goes");
   assert.ok(over.body.includes(LEAD), "the opening paragraph stays");
   assert.ok(over.body.includes('<h1 class="article-title">Technique-91</h1>'), "the title stays");
   assert.match(over.body, /<div id="toc-content"><\/div>/, "the table of contents is emptied, its frame kept");
@@ -437,7 +437,11 @@ function forbidden(html) {
   const title = decode(/<h1\b[^>]*>([\s\S]*?)<\/h1>/.exec(html)?.[1].replace(/<[^>]+>/g, "") || "").trim();
   const lead = [...art.matchAll(/<p\b[^>]*>[\s\S]*?<\/p>/g)].map((m) => m[0]).find((p) => p.replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim().length >= 80) || "";
   const kept = decode(lead.replace(/<[^>]+>/g, " ")) + " " + title;
-  const sentences = texts(art).filter((t) => t.length >= 25 && !kept.includes(t));
+  // a link to another place shows that place's name, which the site-wide list the app boots from (__rollPositions, the same
+  // on every page) carries anyway: a name, not a sentence of this article
+  const places = new Set([...(/window\.__rollPositions=(\[[\s\S]*?\]);?\s*<\/script>/.exec(html)?.[1] || "").matchAll(/"n":"((?:[^"\\]|\\.)*)"/g)].map((m) => decode(m[1]).trim()));
+  const names = [...places].join("\n");   // a place's name, with or without its side ("… Control" in "… Control Bottom")
+  const sentences = texts(art).filter((t) => t.length >= 25 && !kept.includes(t) && !names.includes(t));
   const headings = [...art.matchAll(/<h([2-6])\b[^>]*>([\s\S]*?)<\/h\1>/g)].map((m) => decode(m[2].replace(/<[^>]+>/g, " ")).trim()).filter((h) => h.length >= 4 && h !== title);
   // the page's own short search description (meta, og, twitter) stays: the plan keeps it, and structured data repeats it
   const described = [...html.matchAll(/<meta (?:name|property)="(?:description|og:description|twitter:description)" content="([^"]*)"/g)].map((m) => decode(m[1]).trim()).join("\n");
@@ -454,21 +458,28 @@ async function holdReal(html, p) {
   return hit(mw, p, { env, page: html });
 }
 const manifest = JSON.parse(readFileSync(path.join(ROOT, "tests/artifacts/allowance_pages/manifest.json"), "utf8")).pages;
-const realPages = Object.entries(manifest).map(([name, { path: p }]) => [name, p, () => gunzipSync(readFileSync(path.join(ROOT, `tests/artifacts/allowance_pages/${name}.html.gz`))).toString("utf8")]);
+const realPages = Object.entries(manifest).map(([name, { path: p, descriptionQuotesArticle }]) => [name, p, () => gunzipSync(readFileSync(path.join(ROOT, `tests/artifacts/allowance_pages/${name}.html.gz`))).toString("utf8"), !!descriptionQuotesArticle]);
 const built = path.join(ROOT, "source/public");
 if (existsSync(path.join(built, "Positions/Mount/Top.html"))) {
-  for (const [name, p] of Object.entries(manifest).map(([n, v]) => [n, v.path])) realPages.push([name + " (this build)", p, () => readFileSync(path.join(built, p + ".html"), "utf8")]);
+  for (const [name, p] of Object.entries(manifest).map(([n, v]) => [n, v.path])) realPages.push([name + " (this build)", p, () => readFileSync(path.join(built, p + ".html"), "utf8"), false]);
 }
-for (const [name, p, load] of realPages) {
-  test(`a held real page keeps no sentence of its article, no heading but its title, none of its structured data: ${name} ${p}`, async () => {
+// The head's existing search description (meta, og, twitter) is kept as today, by design: search results already show it.
+// On some pages it quotes a sentence or two of the article; one sample is such a page, so the exception is exercised.
+const DESCRIPTION_TAGS = /<meta (?:name|property)="(?:description|og:description|twitter:description)" content="[^"]*"\s*\/?>/g;
+for (const [name, p, load, quotes] of realPages) {
+  test(`a held real page withholds its body, headings, contents list and structured data; its search description is kept as today: ${name} ${p}`, async () => {
     const html = load();
     const f = forbidden(html);
     assert.ok(f.sentences.length >= 20 && f.headings.length >= 2, `the page has an article to hold (${f.sentences.length} sentences, ${f.headings.length} headings)`);
     const r = await holdReal(html, p);
     assert.equal(r.verdict.state, "over");
-    const everywhere = decode(r.body) + "\n" + [...r.res.headers].map(([k, v]) => k + ": " + v).join("\n");
+    const description = html.match(DESCRIPTION_TAGS) || [];
+    assert.deepEqual(r.body.match(DESCRIPTION_TAGS) || [], description, "the search description is kept exactly as today");
+    const quoted = f.sentences.filter((t) => decode(description.join(" ")).includes(t));
+    if (quotes) assert.ok(quoted.length > 0, "this sample's search description quotes its article, the case the exception is for");
+    const everywhere = decode(r.body.replace(DESCRIPTION_TAGS, "")) + "\n" + [...r.res.headers].map(([k, v]) => k + ": " + v).join("\n");
     const left = (list) => list.filter((t) => everywhere.includes(t));
-    assert.deepEqual(left(f.sentences), [], "article sentences left");
+    assert.deepEqual(left(f.sentences), [], "article sentences left outside the kept search description");
     assert.deepEqual(left(f.headings), [], "article headings left (the table of contents included)");
     assert.deepEqual(left(f.data), [], "structured data left");
     assert.ok(f.lead && r.body.includes(f.lead), "the opening paragraph stays, as it was");
