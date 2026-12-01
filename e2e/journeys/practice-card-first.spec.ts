@@ -176,6 +176,10 @@ for (const touch of [true, false]) {
       await settle(j)
       const k2 = await page.evaluate(() => { const a = (window as W).__neural; return a._session.keys[a._session.idx] })
       expect((await look(page)).id, "the next place's card: the look moved to it").toBe(await seatOf(page, k2))
+      // ≡: no card is asked, and the map lets the card's node go (the first cut kept it named over the list and a cloze)
+      await press(page, "[data-master-list]", "≡ in the navigation", touch)
+      await j.advance(300)
+      expect((await look(page)).id, "the list shown: the map holds no card's node").toBeNull()
     })
 
     if (!touch) test("a settled hover is the same look, and touches nothing of the roll (mouse)", async ({ page }) => {

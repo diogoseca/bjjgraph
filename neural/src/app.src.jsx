@@ -1062,8 +1062,10 @@ class Component extends DCLogic {
   }
   // (A LOOK BEGUN ON A PHONE keeps its place whatever the width, S2-R1, ruling 3: turned to 844x390 a phone stopped counting
   // as one, its look's drawer is shut, and the show was dropped for good; dev kept it lit at all three sizes)
-  // (PUX1: a Practice card's look lives while its page is shown, a hover's by its own rules, `ngHoverLook`)
-  _shownRow(s) { return s.by ? s.by > 1 || this._sessionInline() : s.rid == null || ((s.phone || this.deckShown) && this._viewMode === "history" && !this._paneStudyActive() && this._openRow === s.rid); }
+  // (PUX1: a Practice card's look lives while its card is the open ask: its page shown, not the list, no cloze over it, which
+  // the map shows its own way, `_czAt` (the first cut kept it through ≡ and a cloze, and the map went on naming the card's
+  // node over the cloze's place); a hover's by its own rules, `ngHoverLook`)
+  _shownRow(s) { return s.by ? s.by > 1 || (this._sessionInline() && !this._session.list && this._session.czOpen == null) : s.rid == null || ((s.phone || this.deckShown) && this._viewMode === "history" && !this._paneStudyActive() && this._openRow === s.rid); }
   /**
    * THE LIGHT (L2b S1, v1.295.0): what "Show on the map" shows, lit. Until now the map NAMED the shown place and lit
    * nothing, so the name was tied to its orb by nothing at a glance (L3 ruling, v1.293.0: "names, does not yet LIGHT").
