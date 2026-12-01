@@ -464,8 +464,7 @@
         "title": "Single leg defensive kimura roll to Americana",
         "channel": "The Art of Fighting",
         "duration": 79,
-        "vertical": false,
-        "front": true
+        "vertical": false
       }
     ]
   },
@@ -653,7 +652,6 @@
         "channel": "Kevin Conan Bankens",
         "duration": 42,
         "vertical": false,
-        "front": true,
         "verified": "2026-11-04"
       },
       {
