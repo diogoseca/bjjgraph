@@ -283,6 +283,8 @@ jobs:
             - Broken links (use content catalog to fix)
             - Success rates: ensure beginner ≤ intermediate ≤ advanced
             - Missing required fields (check template)
+            - Flashcards: never change an existing `question`; every question you add is 70 characters or fewer, the
+              position or move named first (ci-validate's question-length ratchet fails a new playable question over 70)
 
             ## 4. PAA Data (if available)
 
