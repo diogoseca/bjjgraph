@@ -56,7 +56,7 @@ description: "How to defend against Knee Slice from Half in BJJ. Recognition cue
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What should you address first when you recognize a knee slice pass starting?",
+      "name": "Knee Slice starting on you: what do you address first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The first priority is denying the crossface. Frame on the opponent's bicep or shoulder with your forearm to prevent their shoulder from crossing your face. Without the crossface, the passer cannot flatten you or control your head orientation, which severely limits the effectiveness of the entire pass. This should happen before you worry about the knee position or underhook battle."
@@ -64,7 +64,7 @@ description: "How to defend against Knee Slice from Half in BJJ. Recognition cue
     },
     {
       "@type": "Question",
-      "name": "They have the crossface and their knee is sliding across your thigh: what defense is best now?",
+      "name": "Knee Slice, crossface set, knee crossing your thigh: what's best now?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "At this late stage, your highest-percentage option is diving into deep half guard. Use their committed forward pressure to slide your head underneath their hip line while wrapping your arm around their far thigh. Their forward momentum actually assists your entry into deep half. From there, their knee slice is completely neutralized and you gain access to powerful sweeps like the waiter sweep and old school sweep that can reverse the position entirely."
@@ -72,7 +72,7 @@ description: "How to defend against Knee Slice from Half in BJJ. Recognition cue
     },
     {
       "@type": "Question",
-      "name": "Why is maintaining a side angle more important than trying to push the opponent away?",
+      "name": "Knee Slice defense: what matters more than pushing them away?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Staying on your side preserves hip mobility needed for shrimping, sweeping, and transitioning between half guard variations. Pushing creates temporary space but does not address the fundamental positional problem. When you push, your arms extend away from your body, creating submission opportunities for the passer (kimura, americana) while your flat position gives them maximum pressure advantage. Your side angle keeps your elbows tight, frames strong, and maintains access to the underhook and knee shield that are your primary defensive weapons."
@@ -80,7 +80,7 @@ description: "How to defend against Knee Slice from Half in BJJ. Recognition cue
     },
     {
       "@type": "Question",
-      "name": "How should you use the knee shield to defend against the knee slice specifically?",
+      "name": "Knee Slice defense: how do you set your knee shield and frame?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Position your shin diagonally across the opponent's torso, with your knee near their shoulder and your foot near their opposite hip. Your shin acts as a structural beam that prevents chest-to-chest contact. Combine it with a forearm frame on their bicep (same side as your knee shield) to create an interconnected defensive structure. The shield must be established before they get the crossface - once they flatten you, the knee shield loses much of its effectiveness because you cannot maintain the angle needed to keep it engaged."
@@ -88,7 +88,7 @@ description: "How to defend against Knee Slice from Half in BJJ. Recognition cue
     },
     {
       "@type": "Question",
-      "name": "What offensive opportunities does a failed knee slice attempt create for the defender?",
+      "name": "Knee Slice fails against you: what are your best attacks?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When the passer commits to the knee slice and fails, they have typically shifted their weight forward and committed their arms to crossface and underhook positions, leaving them vulnerable to several attacks. If you have the underhook, you can execute an underhook sweep or old school sweep as they reset. If they committed deeply, a back take is available by coming up on their underhook side. The deep half entry also creates immediate sweep threats. The key insight is that every passing commitment creates a corresponding vulnerability - the defender who recognizes these windows transforms defense into offense."

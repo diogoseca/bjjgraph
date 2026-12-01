@@ -56,7 +56,7 @@ description: "How to defend against Deep Half Entry in BJJ. Recognition cues, de
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest recognition cue that your opponent is attempting a deep half entry?",
+      "name": "Deep Half Entry: what is the earliest sign they are attempting it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is the opponent's hip escape creating space between their torso and your chest, combined with their bottom arm beginning to thread underneath your near thigh. These precursor movements happen before the rotation begins. Recognizing these cues gives you the largest defensive window. By the time their head drops below your hip line, you are already late in your defensive response."
@@ -64,7 +64,7 @@ description: "How to defend against Deep Half Entry in BJJ. Recognition cues, de
     },
     {
       "@type": "Question",
-      "name": "Why is driving your weight forward dangerous once they have the deep underhook on your leg?",
+      "name": "Deep Half, deep underhook on your leg: why is driving forward risky?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Driving forward when the underhook is established loads your weight directly onto the fulcrum that the opponent has created with their shoulder against your inner thigh. This is exactly the weight distribution they need for the waiter sweep, where they sit up underneath you and dump you over their shoulder. Your forward pressure becomes the force that sweeps you. Instead, sit your hips back, establish crossface, and work to extract the trapped leg before committing any forward pressure."
@@ -72,7 +72,7 @@ description: "How to defend against Deep Half Entry in BJJ. Recognition cues, de
     },
     {
       "@type": "Question",
-      "name": "What is the correct defensive sequence as you feel a deep underhook set on your near leg?",
+      "name": "Deep Half Entry, deep underhook on your near leg: what's the sequence?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The correct sequence is: first, immediately apply crossface pressure with your shoulder to prevent the head from dropping below your hip line. Second, widen your base by posting your free leg far to the side. Third, attempt to limp leg your trapped leg backward in a circular motion while maintaining upper body pressure. Fourth, if the limp leg fails, apply a whizzer overhook on their underhooking arm to pin their shoulder and prevent rotation. Speed matters more than force in this sequence."
@@ -80,7 +80,7 @@ description: "How to defend against Deep Half Entry in BJJ. Recognition cues, de
     },
     {
       "@type": "Question",
-      "name": "They have deep half and are loading the waiter sweep — what is your emergency defense?",
+      "name": "Deep Half, they load the waiter sweep: what is your emergency defense?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "If you are already in deep half and feeling the waiter sweep loading, immediately shift your weight backward and downward, driving your hips toward the mat. Widen your base dramatically with your free leg. Apply crossface pressure to flatten their upper body and prevent them from sitting up. Grab their far hip or belt with your free hand to anchor your position. If the sweep is imminent, post your hand on the mat behind you as a last resort to prevent being rolled over, then work back to extracting your trapped leg."
@@ -88,7 +88,7 @@ description: "How to defend against Deep Half Entry in BJJ. Recognition cues, de
     },
     {
       "@type": "Question",
-      "name": "How do you manage your base on top against an opponent who often enters deep half?",
+      "name": "Half Guard top vs a frequent deep half player: how do you stay safe?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Against a known deep half player, maintain a wider base from the start in half guard top. Keep your free leg posted further from your body than normal, lowering your center of gravity. Apply constant crossface pressure to limit their ability to create space. Keep your hips heavy and avoid being drawn into forward-pressure passing that feeds their entry. Consider using a backstep passing approach that takes your near leg further from their reach rather than driving it forward into their underhook range."
@@ -96,7 +96,7 @@ description: "How to defend against Deep Half Entry in BJJ. Recognition cues, de
     },
     {
       "@type": "Question",
-      "name": "What is the earliest recognition cue that a Deep Half Entry is being attempted?",
+      "name": "Deep Half Entry: what is the earliest cue that it is being attempted?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is the bottom player executing a sharp hip escape that creates a diagonal angle rather than remaining square underneath you. This hip escape creates the entry pathway and is the foundational movement of the entire entry sequence. Recognizing this angle creation before the head threading begins gives you maximum time to apply defensive measures and shut down the entry."

@@ -74,7 +74,7 @@ description: "How to execute Deep Half Entry in BJJ. Attacking perspective with 
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the primary control point that must be established first during deep half entry?",
+      "name": "Deep Half Entry: what main control point must you get first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The deep underhook on the opponent's near leg is the primary control that must be established first. Your shoulder should be positioned against the inside of their thigh with your hand gripping behind their knee or reaching toward their far hip. This underhook serves as the anchor point for the entire rotation and provides the foundational control necessary to complete the entry safely."
@@ -82,7 +82,7 @@ description: "How to execute Deep Half Entry in BJJ. Attacking perspective with 
     },
     {
       "@type": "Question",
-      "name": "During deep half entry, where should your head be and why is that position critical?",
+      "name": "Deep Half Entry: where should your head be?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Proper head position is critical because it prevents the opponent from applying shoulder pressure that could flatten you out and shut down the entry. Your head should be positioned below the line of the opponent's hips, with your face looking toward their far hip rather than up at their chest. This low head position removes the angle they need to apply downward pressure and allows you to complete the rotation underneath their center of gravity."
@@ -90,7 +90,7 @@ description: "How to execute Deep Half Entry in BJJ. Attacking perspective with 
     },
     {
       "@type": "Question",
-      "name": "Your opponent posts and limp legs out of your deep half underhook — how do you adjust?",
+      "name": "Deep Half, they post and limp leg out of your underhook: what now?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately follow the retreating leg by scooting your hips forward to maintain connection. If you can re-secure the underhook, pull the leg tight and continue with the entry. If the leg is fully extracted, do not remain flat on your back. Transition to single leg X guard by hooking their remaining leg with your feet, or sit up aggressively to pursue a single leg takedown on the retreating leg. The key is recognizing the counter within the first second and transitioning rather than fighting to save a lost position."
@@ -98,7 +98,7 @@ description: "How to execute Deep Half Entry in BJJ. Attacking perspective with 
     },
     {
       "@type": "Question",
-      "name": "What is the most critical hip movement in the deep half entry sequence?",
+      "name": "Deep Half Entry: what is your first hip movement?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The most critical hip movement is the initial shrimp/hip escape that creates the 2-3 inches of space needed to begin rotation. Without this space creation, the entire entry is impossible because your opponent's chest pressure pins you flat. The hip escape must be performed while maintaining frame contact with your top arm. The secondary critical hip movement is the rotation itself, where your hips swing away from your opponent as your upper body threads underneath them, creating the perpendicular T-shape body alignment."
@@ -106,7 +106,7 @@ description: "How to execute Deep Half Entry in BJJ. Attacking perspective with 
     },
     {
       "@type": "Question",
-      "name": "What grip requirements must be met before you commit to the full rotation into deep half?",
+      "name": "Deep Half Entry: what grip do you need before the full rotation?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "You need a deep underhook on the opponent's near leg, shoulder wedged into their inner thigh and hand reaching at least behind their knee. Your top arm must be free and actively framing against their shoulder or hip to manage distance during rotation. No grips on the opponent's upper body are needed for the entry itself, but the underhook depth is absolutely non-negotiable. A shallow underhook that only reaches their knee will fail against any sprawl counter."

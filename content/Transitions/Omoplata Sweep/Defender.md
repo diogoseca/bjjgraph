@@ -56,7 +56,7 @@ description: "How to defend the Omoplata Sweep in BJJ. Recognition cues, defensi
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why is driving your weight forward the worst response to omoplata shoulder pressure?",
+      "name": "Omoplata shoulder pressure: why is driving forward your worst move?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The omoplata sweep is a reaction-based technique that specifically exploits forward weight commitment. When you drive forward, your center of gravity moves past your base of support, which is exactly the momentum the attacker needs to complete the sweep. Your forward drive combines with their hip rotation and leg leverage to create irresistible rotational force. Instead, you should sit your hips back, widen your base, and work to extract your arm or manage the leg across your back. Denying the forward reaction forces the attacker to choose between a static omoplata submission attempt (which you can address systematically) and an under-powered sweep that you can resist."
@@ -64,7 +64,7 @@ description: "How to defend the Omoplata Sweep in BJJ. Recognition cues, defensi
     },
     {
       "@type": "Question",
-      "name": "What is the highest-percentage defensive window for preventing the omoplata sweep?",
+      "name": "Omoplata Sweep, defending: when is your best window to stop it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The highest-percentage window is during the initial grip fight before your arm is pulled across the attacker's centerline and before they open their guard to pivot. At this stage, a strong two-on-one grip break combined with posture recovery completely neutralizes the attack before it develops. Once the arm crosses centerline and the attacker begins their hip pivot, the defense becomes significantly harder. The second window is after the leg swings over but before the attacker sits up and applies shoulder pressure. During this brief window, you can still extract your arm by pulling your elbow tight and circling it out. After the attacker sits up with full pressure, your options narrow to rolling forward or stalling with wide base."
@@ -72,7 +72,7 @@ description: "How to defend the Omoplata Sweep in BJJ. Recognition cues, defensi
     },
     {
       "@type": "Question",
-      "name": "Your arm is trapped in a fully locked omoplata: what is your safest escape?",
+      "name": "Fully locked Omoplata on your arm: what is your safest escape?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The safest escape from a fully consolidated omoplata is the forward roll over your trapped shoulder. Tuck your chin firmly to protect your neck, keep your free arm posted for controlled rotation, and roll forward in the direction the attacker is applying pressure. This relieves the shoulder lock by removing the angle that creates the submission. As you roll, maintain awareness of your back exposure because experienced attackers will attempt to follow your roll and take back control. The roll should end with you facing the opponent in their guard, where you can immediately begin working to pass. Time the roll when the attacker commits to sitting up, as this makes it harder for them to follow the roll to your back."
@@ -80,7 +80,7 @@ description: "How to defend the Omoplata Sweep in BJJ. Recognition cues, defensi
     },
     {
       "@type": "Question",
-      "name": "After rolling out of the omoplata, how do you stop them taking your back?",
+      "name": "Omoplata, you roll out: how do you stop them taking your back?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "As you roll, keep your elbows tight and your chin tucked, and aim to complete the roll facing the opponent rather than turning away. The moment you feel the roll completing, immediately square your shoulders to the attacker and establish grips on their legs or hips to prevent them from climbing onto your back. Experienced attackers will try to maintain their leg hooks and seat belt grip during your roll to convert directly to back control. By completing the roll quickly and immediately establishing a defensive posture facing them, you deny the back take angle. Post your inside arm on the mat to prevent them from rotating behind you."

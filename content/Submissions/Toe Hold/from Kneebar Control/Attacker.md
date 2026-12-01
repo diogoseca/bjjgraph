@@ -98,7 +98,7 @@ description: "Learn to attack with the toe hold from kneebar control. Step-by-st
     },
     {
       "@type": "Question",
-      "name": "How should you properly release the toe hold after your training partner taps?",
+      "name": "Toe Hold, your partner taps: how do you let go properly?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately stop all rotational pressure upon hearing or feeling the tap. Release the toe grip completely, then release heel control. Allow the opponent's foot to return to neutral position naturally without abrupt release. Maintain light contact until they signal they are comfortable. Check verbally with your training partner before resuming any activity. Never continue applying any pressure after a tap signal."

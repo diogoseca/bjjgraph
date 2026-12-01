@@ -68,7 +68,7 @@ description: "How to execute Side Control to North-South in BJJ. Attacking persp
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the primary control point that must be maintained throughout the transition to North-South?",
+      "name": "Side Control to North-South: what main contact do you keep throughout?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Chest-to-chest pressure must be maintained throughout the entire transition. Breaking this connection creates space for opponent to insert frames, recover guard, or escape. Your sternum should remain heavy on their torso from start to finish of the movement, functioning like a rolling pin that never lifts off the surface."
@@ -76,7 +76,7 @@ description: "How to execute Side Control to North-South in BJJ. Attacking persp
     },
     {
       "@type": "Question",
-      "name": "Why is the transition to North-South more effective when opponent attempts to turn into you?",
+      "name": "Side Control, they turn into you: why is North-South easier now?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When opponents turn into you from Side Control, they shift their weight and remove their defensive frames momentarily. This movement creates the perfect timing window for transition because they cannot simultaneously defend the position change and complete their escape attempt. Their turning motion actually helps you complete the circular path to North-South faster by providing momentum in the direction you want to travel."
@@ -92,7 +92,7 @@ description: "How to execute Side Control to North-South in BJJ. Attacking persp
     },
     {
       "@type": "Question",
-      "name": "They underhook your far leg during the side control to north-south walk: how do you adjust?",
+      "name": "Side Control to North-South, they underhook your far leg: what now?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "If opponent secures an underhook on your far leg, the North-South transition is compromised. You should immediately abandon it and either return to Side Control, transition to mount by stepping over with your hooked leg using their grip as leverage, or attack the underhook arm with a kimura. Forcing the transition against a leg underhook gives opponent leverage to recover guard or sweep you."
@@ -100,7 +100,7 @@ description: "How to execute Side Control to North-South in BJJ. Attacking persp
     },
     {
       "@type": "Question",
-      "name": "Which submissions open up in north-south that were hard from side control?",
+      "name": "North-South: which submissions get easier than from Side Control?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "North-South position offers superior access to the kimura on the far arm by reaching under their body, the North-South choke by controlling the head with your arm and chest, and simultaneous arm attacks on both sides. The perpendicular angle eliminates many defensive frames that work in Side Control and allows you to isolate limbs more effectively because the opponent cannot use lateral hip escapes to create defensive angles."
@@ -108,7 +108,7 @@ description: "How to execute Side Control to North-South in BJJ. Attacking persp
     },
     {
       "@type": "Question",
-      "name": "Why must you establish new grips immediately upon reaching North-South position?",
+      "name": "North-South, on arrival: when must your new grips be in place?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The moment you complete the transition is when the opponent has the best opportunity to begin their escape sequence because your old grips have been released and new ones are not yet secured. If you don't immediately secure arm controls such as double underhooks, kimura grip, or hugging the far arm, they can create frames, bridge, or start rolling to turtle. The first 1-2 seconds after arrival are critical for establishing dominant grips."

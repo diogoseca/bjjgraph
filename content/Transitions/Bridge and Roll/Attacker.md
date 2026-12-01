@@ -74,7 +74,7 @@ description: "How to execute the Bridge and Roll escape from mount in BJJ. Compl
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why must you trap the arm and same-side foot together rather than just the arm?",
+      "name": "Bridge and Roll: why trap their same-side foot as well as the arm?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The foot trap is essential because it prevents the opponent from posting with that leg to maintain base. Even with the arm trapped, if they can post with the same-side foot, they can resist the bridge and prevent the roll. The arm and foot on the same side work together as a complete base removal system—eliminating both prevents any posting possibility on that side, forcing them to roll over the trapped shoulder. Without the foot trap, the escape has almost zero success rate against any technical opponent."
@@ -82,7 +82,7 @@ description: "How to execute the Bridge and Roll escape from mount in BJJ. Compl
     },
     {
       "@type": "Question",
-      "name": "What is the optimal angle for bridging and why is bridging straight up ineffective?",
+      "name": "Bridge and Roll: what is the best angle for your bridge?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The optimal bridging angle is approximately 45 degrees toward the trapped side, rolling over the opponent's trapped shoulder. Bridging straight up is ineffective because the opponent can easily base out with their free arm and leg, creating a strong triangular base that resists vertical force. The angled bridge attacks their structural weakness—the trapped side where they cannot post—forcing their weight distribution to collapse toward that compromised side. This angular approach uses leverage and mechanics rather than trying to overpower their base with pure strength."
@@ -90,7 +90,7 @@ description: "How to execute the Bridge and Roll escape from mount in BJJ. Compl
     },
     {
       "@type": "Question",
-      "name": "How do you generate maximum bridging power and which muscle groups should be engaged?",
+      "name": "Bridge and Roll: how do you get the most power into your bridge?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Maximum bridging power comes from full hip extension driven primarily by the glutes, hamstrings, and core muscles, not the lower back. The planted foot (opposite the trapped side) should be positioned close to the buttocks with the knee bent at approximately 90 degrees to create optimal leverage. The explosive drive comes from pressing through this planted foot while simultaneously extending the hips upward and toward the angled direction. The lower back should remain relatively stable while the power generates from the larger muscle groups of the posterior chain. Many beginners make the mistake of trying to lift with their back, which produces weak bridges and risks injury."
@@ -98,7 +98,7 @@ description: "How to execute the Bridge and Roll escape from mount in BJJ. Compl
     },
     {
       "@type": "Question",
-      "name": "Your opponent posts with their free arm mid-bridge to prevent the roll—how do you adjust?",
+      "name": "Bridge and Roll, their free arm posts mid-bridge: how do you adjust?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "If the opponent posts with their free arm mid-bridge, either switch to an elbow escape or attack the opposite side with a new bridge and roll. The elbow escape (shrimp) uses the space created by their committed post; alternatively, their post on one side creates a base weakness on the opposite side that you can attack explosively with a bridge and roll. Never continue forcing a failed bridge and roll against a successful post, as this wastes energy and keeps you in an inferior position. Reading their counter and flowing to the appropriate response is critical for escape success."
@@ -106,7 +106,7 @@ description: "How to execute the Bridge and Roll escape from mount in BJJ. Compl
     },
     {
       "@type": "Question",
-      "name": "Why must defensive frames be established before attempting the bridge and roll escape?",
+      "name": "Bridge and Roll: what must come before you try the escape?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Frames must come first because attempting any escape while under immediate submission threat is tactically unsound and typically gets you submitted. Frames create the necessary space to prevent attacks like the Americana, armbar, ezekiel choke, or collar chokes that opponents frequently threaten from mount. They also prevent the opponent from establishing high mount or grapevining the legs, both of which make the bridge and roll significantly less effective or impossible. This is the principle of survival before escape: you must neutralize immediate threats before attempting to improve position. Only when frames are established and submission threats are managed can you safely commit to the escape sequence."
@@ -114,7 +114,7 @@ description: "How to execute the Bridge and Roll escape from mount in BJJ. Compl
     },
     {
       "@type": "Question",
-      "name": "How does timing affect the bridge and roll, and when is the best moment to explode?",
+      "name": "Bridge and Roll: when is the best moment to explode?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Timing is critical because bridging against a well-based, stationary opponent is significantly more difficult than attacking during their movement. The optimal moments to execute are when the opponent shifts their weight forward (making their base narrow), reaches for a submission attack (committing one or both arms), or adjusts their position (creating momentary base instability). These moments create windows where their base is compromised and they cannot immediately counter your bridge. Attempting the escape when they are perfectly balanced and settled in mount has a much lower success rate, especially against experienced opponents. Advanced practitioners develop the sensitivity to feel these weight shifts and timing windows, allowing them to explode precisely when the opponent is most vulnerable to the reversal."

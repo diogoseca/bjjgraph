@@ -80,7 +80,7 @@ description: "Defend against the Twister from Twister Control with recognition c
     },
     {
       "@type": "Question",
-      "name": "Why is addressing the leg entanglement more important than purely defending the chin strap?",
+      "name": "Twister on you: what matters more than defending the chin strap?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The leg entanglement creates the rotational foundation that makes the Twister mechanically possible. Even if you successfully defend the chin strap temporarily, the opponent can reset and reattempt as many times as needed while maintaining leg control. Freeing the trapped leg eliminates the spinal rotation entirely, making the Twister mechanically impossible regardless of upper body positioning. Leg extraction provides a permanent solution while chin defense is only a temporary delay."

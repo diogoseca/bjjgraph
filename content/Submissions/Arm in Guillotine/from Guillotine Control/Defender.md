@@ -58,7 +58,7 @@ description: "Learn to defend and escape the arm-in guillotine from guillotine c
     },
     {
       "@type": "Question",
-      "name": "When should you tap to the arm-in guillotine to prevent injury?",
+      "name": "Arm-In Guillotine on you: when should you tap to avoid injury?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Tap immediately when you feel bilateral compression on both carotid arteries with no viable escape path available. Warning signs requiring immediate tap include darkening vision, ringing ears, a feeling of lightheadedness, or the sensation that the choke is fully locked with no remaining space to relieve pressure. In training, there is no benefit to waiting until the last second—the arm-in guillotine can produce unconsciousness in under 5 seconds. Tap early and learn from the position rather than risking a blackout."
@@ -82,7 +82,7 @@ description: "Learn to defend and escape the arm-in guillotine from guillotine c
     },
     {
       "@type": "Question",
-      "name": "What is the key mechanical principle behind escaping the arm-in guillotine?",
+      "name": "Arm-In Guillotine: what is the key mechanic for escaping it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The arm-in guillotine relies on a closed loop around the neck with the trapped arm acting as a compression wedge. The mechanical escape principle is to break the loop's geometry by creating rotational space through body turning rather than linear pulling. By turning your body toward the trapped arm side, you change the angle of your shoulder and arm relative to the loop, allowing the arm to slide free along the path of least resistance. Simultaneously, posturing or driving forward opens the compression angle, reducing the force applied to the carotid arteries."

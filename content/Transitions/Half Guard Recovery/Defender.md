@@ -56,7 +56,7 @@ description: "How to prevent Half Guard Recovery in BJJ. Top player strategies f
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What are the earliest cues they're setting up half guard recovery from under your leg drag?",
+      "name": "Leg Drag: what first signals that they're recovering half guard?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The first sign is the bottom player posting their far-side hand on your shoulder or collar to create an upper body frame. This is followed by their free leg shin being placed across your hip as a lower body frame. Together, these two frames form the prerequisite structure for the recovery. If you see the shoulder post, the shin frame is coming next - strip the arm frame immediately before the structure is complete."
@@ -64,7 +64,7 @@ description: "How to prevent Half Guard Recovery in BJJ. Top player strategies f
     },
     {
       "@type": "Question",
-      "name": "They insert a partial knee shield but have no underhook yet—what is your immediate response?",
+      "name": "Leg Drag, they get a partial knee shield, no underhook yet: what now?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "This is a critical window where the recovery is incomplete and vulnerable. Immediately drive your shoulder into their knee shield to collapse it before the underhook arrives. Simultaneously establish or re-establish your crossface to prevent them from turning into you. The knee shield without underhook support can be collapsed with committed shoulder pressure - once the underhook connects, the recovery becomes far more difficult to reverse."
@@ -72,7 +72,7 @@ description: "How to prevent Half Guard Recovery in BJJ. Top player strategies f
     },
     {
       "@type": "Question",
-      "name": "How do you maintain leg drag control without creating the transitional windows that enable recovery?",
+      "name": "Leg Drag Control: how do you shift without letting them recover?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The key is minimizing the number and duration of weight shifts. When you need to adjust position, maintain chest contact with their hip throughout the movement rather than lifting and resettling. Use small incremental adjustments instead of large positional changes. If you must make a significant transition, first strip their frames so no recovery structure exists during your weight shift, or commit fully to advancement so you pass through the window before they can exploit it."
@@ -80,7 +80,7 @@ description: "How to prevent Half Guard Recovery in BJJ. Top player strategies f
     },
     {
       "@type": "Question",
-      "name": "They keep threatening recovery and you can't advance—stay patient or force it?",
+      "name": "Leg Drag, you can't advance as they keep recovering: what's your plan?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Patience is correct only if you are actively degrading their recovery structure each cycle. Strip their frames, control their far arm, and deny their hip loading. Each failed recovery costs them energy. However, if they rebuild frames faster than you strip them, you need to change strategy - backstep to threaten the back take, which forces them to defend a different threat and abandons their recovery sequence. Creating offensive dilemmas prevents them from committing fully to recovery."
@@ -88,7 +88,7 @@ description: "How to prevent Half Guard Recovery in BJJ. Top player strategies f
     },
     {
       "@type": "Question",
-      "name": "When is the backstep to back take the correct response versus driving pressure to maintain leg drag?",
+      "name": "Leg Drag, they recover half guard: when do you backstep to the back?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Backstep when the bottom player commits to turning their shoulders toward you during the recovery - their rotation creates natural back exposure. Drive pressure when they are loading hips but keeping shoulders relatively flat. The distinction is in their upper body orientation. A flat-shouldered recovery attempt is best met with downward pressure and frame stripping. A turned-shoulder recovery attempt is best met by following their rotation around to the back. Read the shoulders, not just the hips."

@@ -106,7 +106,7 @@ description: "Learn to attack the toe hold from Inside Sankaku with expert grip 
     },
     {
       "@type": "Question",
-      "name": "How should you release the toe hold after your training partner taps?",
+      "name": "Toe Hold, they tap: how do you release it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately stop all rotational pressure upon hearing or feeling the tap. Slowly release your figure-four grip while maintaining light contact with the foot rather than dropping it abruptly. Allow the opponent's foot to return to its neutral position naturally. Release the Inside Sankaku leg entanglement and give your partner space to assess their ankle. Verbally confirm they are okay before resuming training."

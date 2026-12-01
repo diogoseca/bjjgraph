@@ -82,7 +82,7 @@ description: "Learn to execute the arm-in guillotine from guillotine control wit
     },
     {
       "@type": "Question",
-      "name": "How should you adjust your grip when the opponent's arm becomes trapped inside the guillotine?",
+      "name": "Arm-In Guillotine, their arm is trapped: how do you adjust your grip?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Rather than attempting to remove the trapped arm, immediately adjust your grip deeper so the blade of your wrist or forearm sits directly against the near-side carotid artery. Clasp your hands in a palm-to-palm or gable grip behind the opponent's head near the crown of their skull. Pull your choking elbow tight against your ribs to eliminate any space between your arm and their neck. The trapped arm now serves as a compression wedge against the far-side carotid."
@@ -90,7 +90,7 @@ description: "Learn to execute the arm-in guillotine from guillotine control wit
     },
     {
       "@type": "Question",
-      "name": "What physical signs indicate your opponent is close to tapping to the arm-in guillotine?",
+      "name": "Arm-In Guillotine: what physical signs show they are close to tapping?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Signs include rapid facial color change (reddening then potential purple discoloration), increased desperation in escape attempts, weakening of defensive hand fighting, audible breathing changes or gurgling sounds, and involuntary body tension followed by sudden relaxation. The most critical sign is the opponent going limp, which indicates loss of consciousness rather than a tap. Release immediately if you observe any sudden change in muscle tone or responsiveness."

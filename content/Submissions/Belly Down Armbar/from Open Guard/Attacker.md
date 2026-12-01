@@ -74,7 +74,7 @@ description: "Learn to attack the belly down armbar finish from open guard. Step
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What anatomical structure does the belly down armbar finish primarily attack?",
+      "name": "Belly Down Armbar: what does the finish mainly attack?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The belly down armbar finish targets the elbow joint by hyperextending it beyond its natural range of motion. Specifically, it attacks the ulnar collateral ligament and the joint capsule of the elbow, applying pressure against the natural hinge direction. The belly-down position amplifies this force because hip bridge pressure acts directly against the posterior aspect of the extended elbow, creating substantial mechanical advantage."

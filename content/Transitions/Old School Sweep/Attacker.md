@@ -82,7 +82,7 @@ description: "Complete guide to executing the Old School Sweep from half guard l
     },
     {
       "@type": "Question",
-      "name": "What three controls must be simultaneously established before attempting the Old School Sweep?",
+      "name": "Old School Sweep: which three controls do you need before you start?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The three simultaneous controls are the lockdown on the trapped leg, a deep underhook, and head control pulling posture down. Specifically: a lockdown figure-four with active extension, an underhook with the elbow tight to your ribs and the hand gripping high on the opponent's back, and the opposite arm wrapping behind the opponent's neck to pull their posture down. All three must work in concert — losing any single control point dramatically reduces sweep success probability because the opponent can either base, posture, or post to defend."
@@ -90,7 +90,7 @@ description: "Complete guide to executing the Old School Sweep from half guard l
     },
     {
       "@type": "Question",
-      "name": "Why must the sweep execute in a circular arc rather than pushing the opponent straight over?",
+      "name": "Old School Sweep: what path should you send them on?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "A circular arc uses rotational mechanics that the opponent cannot resist by simply posting or widening their base. Linear pushing gives the opponent a clear axis to post against with their free hand. The circular sweep spirals from your side position around to mount, using your shoulder as a fulcrum and the underhook as a lever arm. This rotational path also maintains chest-to-chest contact throughout, preventing the opponent from creating defensive space during the transition."
@@ -98,7 +98,7 @@ description: "Complete guide to executing the Old School Sweep from half guard l
     },
     {
       "@type": "Question",
-      "name": "What happens if you attempt the Old School Sweep flat on your back instead of on your side?",
+      "name": "Old School Sweep: what happens if you try it flat on your back?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Being flat on your back eliminates the geometric advantage needed for the sweep. Without the side angle, your shoulder cannot position under the opponent's center of gravity to create a fulcrum, your underhook loses its rotational leverage because the pulling angle becomes suboptimal, and your hip drive cannot generate upward force effectively. The flat position also makes you vulnerable to smash passing because the opponent can drive crossface pressure to maintain the flattened posture."
@@ -106,7 +106,7 @@ description: "Complete guide to executing the Old School Sweep from half guard l
     },
     {
       "@type": "Question",
-      "name": "How deep should the underhook be and where should your hand grip for maximum sweep leverage?",
+      "name": "Old School Sweep: where should your underhook hand grip?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Thread the underhook deep enough that your hand grips the shoulder blade or over the far shoulder, elbow pinned to your ribs. A shallow underhook where the hand only reaches the opponent's side provides insufficient lever arm length. The depth creates the long lever needed for rotation, and keeping the elbow tight prevents the opponent from stripping the underhook or converting it into a defensive whizzer."
@@ -114,7 +114,7 @@ description: "Complete guide to executing the Old School Sweep from half guard l
     },
     {
       "@type": "Question",
-      "name": "In which direction should your hips drive during the sweep and why is this critical?",
+      "name": "Old School Sweep: which way should your hips drive?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Your hips should drive forward and upward simultaneously during the sweep execution. Forward drive pushes your body into the opponent to maintain tight connection, while upward drive lifts their weight off the mat and feeds into the rotational momentum. Driving only forward without upward component keeps the opponent's weight grounded, making rotation extremely difficult. Driving only upward creates space between bodies that the opponent can exploit to recover base. The combined vector creates the spiral motion that makes the sweep mechanically efficient."

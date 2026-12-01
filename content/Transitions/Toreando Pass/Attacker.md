@@ -74,7 +74,7 @@ description: "How to execute Toreando Pass in BJJ. Attacking perspective with se
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the primary mechanical principle that makes the Toreando Pass effective?",
+      "name": "Toreando Pass: what main mechanical principle makes it work?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The Toreando Pass works by moving your body laterally in one direction while forcefully redirecting the opponent's legs the opposite way. This creates opposing vectors of movement that separate the guard player's upper and lower body, breaking their ability to maintain connection and opening a clear passing lane. The effectiveness comes from the simultaneous nature of these opposing movements, preventing the opponent from adjusting their position in time to maintain guard."
@@ -82,7 +82,7 @@ description: "How to execute Toreando Pass in BJJ. Attacking perspective with se
     },
     {
       "@type": "Question",
-      "name": "How should you modify the Toreando Pass when facing an opponent with strong De La Riva guard?",
+      "name": "Toreando vs a strong De La Riva guard: how do you adjust?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Against strong De La Riva guard, you must first address the hook before attempting the Toreando. Clear the De La Riva hook by pushing the hooking leg across the opponent's body or stepping back to create space. Once the hook is cleared, establish your knee grips and execute the Toreando immediately before they can re-establish the hook. Alternatively, use a specific De La Riva pass first to clear the position, then chain into Toreando as they attempt to recover to open guard."
@@ -90,7 +90,7 @@ description: "How to execute Toreando Pass in BJJ. Attacking perspective with se
     },
     {
       "@type": "Question",
-      "name": "Why is the angle of your lateral step critical to the success of the Toreando Pass?",
+      "name": "Toreando Pass: what angle do you step at?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Stepping at 45-90 degrees creates a geometric advantage that prevents the opponent's hips from tracking your movement while keeping forward pressure. If you step too far forward (less than 45 degrees), the opponent can easily adjust their hips to follow you and maintain guard. If you step truly perpendicular (90+ degrees), you may lose forward pressure and create space for guard recovery. The optimal 45-90 degree angle combines lateral movement with forward advancement, making it impossible for the opponent to maintain guard structure while keeping you close enough to immediately establish upper body control."
@@ -98,7 +98,7 @@ description: "How to execute Toreando Pass in BJJ. Attacking perspective with se
     },
     {
       "@type": "Question",
-      "name": "What are the most common grip variations used in the Toreando Pass and when should each be employed?",
+      "name": "Toreando Pass: how do you choose which grips to use?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The main Toreando grips are knee grips, pant grips below the knee, ankle/cuff grips, sleeve-and-knee combination, and two-on-one leg control. Knee grips are the standard default in gi, providing good control and leverage. Pant grips below the knees give stronger control but require closer proximity. Ankle/cuff grips offer maximum leg immobilization, best against flexible opponents or strong frames. The sleeve and knee combination is used when you already have sleeve control from standing—maintain it while adding knee control. Two-on-one leg control puts both hands on one leg with body positioning controlling the other, used when the opponent's grips prevent bilateral control. The choice depends on the opponent's guard style, their grip fighting, and your current grip configuration."
@@ -106,7 +106,7 @@ description: "How to execute Toreando Pass in BJJ. Attacking perspective with se
     },
     {
       "@type": "Question",
-      "name": "How does the Toreando Pass integrate into a comprehensive guard passing system?",
+      "name": "Toreando Pass: what role does it play in your passing system?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The Toreando Pass functions as a high-level entry point in a guard passing system that chains with multiple other passes. When executed from standing, it complements knee cut passes, double under passes, and leg drag sequences. If the opponent defends the Toreando by following your movement, you can transition to over-under pass or back take. If they create distance to counter, you can switch to long step or knee slice passes. The Toreando's primary value in a system is its ability to quickly clear open guard configurations and create binary defensive choices - either the opponent allows the pass or they expose themselves to complementary passing sequences. Elite passers use the Toreando as both a primary pass and a setup for their entire passing game."
@@ -114,7 +114,7 @@ description: "How to execute Toreando Pass in BJJ. Attacking perspective with se
     },
     {
       "@type": "Question",
-      "name": "What is the most critical timing element in executing the Toreando Pass?",
+      "name": "Toreando Pass: what is the most critical timing element?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The most critical timing element is the simultaneous execution of the lateral step and leg redirection. These two movements must happen as one coordinated action, not as separate sequential steps. If you redirect the legs first and then step, the opponent has time to recognize the pass and defend. If you step first and then redirect the legs, they can establish hooks or frames during your movement. The explosive, simultaneous nature of coordinating these elements is what creates the 'bullfighter' effect where you evade in one direction as the opponent's 'charge' (their legs) goes the other direction, unable to change course mid-movement."

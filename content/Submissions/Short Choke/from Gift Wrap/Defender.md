@@ -64,7 +64,7 @@ description: "Defend the Short Choke from Gift Wrap position. Recognition cues, 
     },
     {
       "@type": "Question",
-      "name": "When should you tap to the Short Choke rather than continue defending?",
+      "name": "Short Choke on you: when do you stop defending and tap?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Tap immediately when the forearm is fully seated beneath your chin with the attacker's shoulder driving into the back of your head. At this stage, the bilateral carotid compression is locked and unconsciousness can occur within eight to twelve seconds. Continued defense after this point risks going unconscious before you can tap. There is no shame in tapping to a properly locked blood choke - the defensive window has passed."

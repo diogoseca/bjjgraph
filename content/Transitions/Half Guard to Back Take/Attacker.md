@@ -80,7 +80,7 @@ description: "How to execute Half Guard to Back Take in BJJ. Attacking perspecti
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the primary control point that enables the half guard to back take transition?",
+      "name": "Half Guard Back Take: what is the main control that makes it work?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The far-side underhook is the primary control point that anchors the entire transition from half guard to back control. It provides the leverage for angle creation, prevents the opponent's crossface pressure, and remains the main anchor from the initial half guard position all the way to full back control."
@@ -96,7 +96,7 @@ description: "How to execute Half Guard to Back Take in BJJ. Attacking perspecti
     },
     {
       "@type": "Question",
-      "name": "What is the most common technical error when attempting this transition and how is it corrected?",
+      "name": "Half Guard Back Take: how do you avoid the most common error?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The most common error is releasing the underhook too early, which loses control and lets the opponent crossface and flatten you. The correction is to maintain the underhook connection throughout the entire sequence, keeping it until back control is fully established with both hooks inserted and secured."
@@ -104,7 +104,7 @@ description: "How to execute Half Guard to Back Take in BJJ. Attacking perspecti
     },
     {
       "@type": "Question",
-      "name": "How do you effectively counter an opponent's crossface pressure when attempting the back take?",
+      "name": "Half Guard to Back Take, they crossface: how do you counter?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Frame against their neck or shoulder with your inside arm while the underhook still drives you to the perpendicular angle. The defensive frame blunts the crossface as you angle out anyway; if the crossface becomes too dominant, transition to deep half guard or lockdown positions that nullify their crossface advantage."
@@ -112,7 +112,7 @@ description: "How to execute Half Guard to Back Take in BJJ. Attacking perspecti
     },
     {
       "@type": "Question",
-      "name": "Why is blocking the opponent's bottom hip critical to the success of this technique?",
+      "name": "Half Guard Back Take: why block their bottom hip with your knee?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Blocking the bottom hip with your top knee stops the opponent from turning into you to recover guard during the climb. It also maintains your perpendicular angle; without this hip block, opponents can easily rotate toward you and nullify the back take, recovering to standard half guard or even passing to top position."
@@ -120,7 +120,7 @@ description: "How to execute Half Guard to Back Take in BJJ. Attacking perspecti
     },
     {
       "@type": "Question",
-      "name": "How does the Kimura Grip variation differ from the standard underhook approach?",
+      "name": "Half Guard Back Take, Kimura version: what replaces the underhook?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The Kimura Grip variation uses a kimura grip on opponent's near arm instead of the traditional far side underhook, creating back exposure through submission threat rather than positional leverage. This forces opponent to defend by turning away from the kimura, which exposes their back for the take, making it effective when traditional underhook is well-defended."

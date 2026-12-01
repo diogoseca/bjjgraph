@@ -50,7 +50,7 @@ description: "How to defend the Half Guard Whizzer Counter in BJJ. Bottom-game p
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why is keeping your underhook deep the best defense against the whizzer counter?",
+      "name": "Half Guard bottom: what is your best defense against the whizzer?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "A deep, tight underhook with your shoulder pressed up into the top player's armpit leaves no room for them to wrap their arm over the top of yours. The whizzer counter relies on having space to overhook over a shallow or loose underhook. By burying the underhook deep before they can react, you deny them the entry to the overhook entirely and keep your most important half guard grip alive for sweeps and back takes."
@@ -66,7 +66,7 @@ description: "How to defend the Half Guard Whizzer Counter in BJJ. Bottom-game p
     },
     {
       "@type": "Question",
-      "name": "What is the single most important thing to prevent once the top player wraps the overhook?",
+      "name": "Half Guard bottom, they wrap the overhook: what must you prevent most?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Prevent being flattened. Staying on your side is what preserves the entire half guard bottom offense - the Old School sweep, the back take, and guard recovery all require you to be on your side rather than flat on your back. The moment the top player tries to drive your shoulders to the mat, fight to stay on your side by framing on their hips, keeping your bottom shoulder off the mat, and shrimping to maintain your angle before overhook control solidifies."

@@ -74,7 +74,7 @@ description: "Execute the Elbow Escape from Mount with systematic hip movement, 
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Where do you frame to start the mount elbow escape, and why not on their chest?",
+      "name": "Mount elbow escape: where do you frame to start?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The forearm or elbow frames against the opponent's hip or inner thigh on the escape side. This placement prevents the top player from following your lateral hip movement and creates a structural lever for generating horizontal space. Framing on the chest pushes the opponent upward but does not prevent them from sliding laterally to follow your hips, and extended arms on the chest create immediate armbar and Americana vulnerability."
@@ -82,7 +82,7 @@ description: "Execute the Elbow Escape from Mount with systematic hip movement, 
     },
     {
       "@type": "Question",
-      "name": "Why are chained hip escapes more effective than a single explosive movement for this escape?",
+      "name": "Mount elbow escape: how do you best hip escape to build space?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Each individual hip escape creates incremental space that is preserved by frame adjustment before the next movement. A single explosive hip escape rarely generates sufficient distance for reliable knee insertion and depletes energy rapidly. Chaining two to three smaller movements creates cumulative space while maintaining frame integrity, and each successive shrimp builds on the space preserved from the previous one rather than starting from zero."
@@ -90,7 +90,7 @@ description: "Execute the Elbow Escape from Mount with systematic hip movement, 
     },
     {
       "@type": "Question",
-      "name": "What is the optimal timing window for attempting the elbow escape from mount?",
+      "name": "Mount elbow escape: when is the best time to attempt it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The best timing is when the top player shifts weight forward to initiate submissions, reaches upward for collar grips, or adjusts their knee position. These moments temporarily reduce their base stability on the escape side. A preliminary small bridge forces a posting reaction from the top player, and the immediate hip escape during their recovery creates the optimal window when their weight is momentarily displaced."
@@ -98,7 +98,7 @@ description: "Execute the Elbow Escape from Mount with systematic hip movement, 
     },
     {
       "@type": "Question",
-      "name": "They block your knee insertion by driving their hip into your frame — how do you adjust?",
+      "name": "Elbow Escape, their hip blocks your knee: how do you adjust?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately chain a second hip escape in the same direction to create additional cumulative space, or switch to the opposite side if they have overcommitted their weight following the first direction. A small bridge before the second hip escape can disrupt their re-centering momentum. The frame must stay active throughout, and if neither direction works, combine with an upa attempt to force them to post their hands, then hip escape during their recovery."
@@ -106,7 +106,7 @@ description: "Execute the Elbow Escape from Mount with systematic hip movement, 
     },
     {
       "@type": "Question",
-      "name": "What grip or frame must be established before the hip escape movement begins?",
+      "name": "Mount elbow escape: what frame and grip come before the hip escape?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "A forearm frame against the opponent's hip on the escape side with your elbow tight to your own body is the minimum prerequisite. Your other hand should control their opposite knee or pants to prevent them from posting during your escape. Without this frame established first, the hip escape creates space that the opponent immediately closes by sliding their hips to follow your movement, rendering the escape ineffective."
@@ -114,7 +114,7 @@ description: "Execute the Elbow Escape from Mount with systematic hip movement, 
     },
     {
       "@type": "Question",
-      "name": "How does the elbow escape create an unsolvable dilemma when combined with the upa escape?",
+      "name": "Elbow Escape: how do you pair it with the upa to create a dilemma?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The upa requires the top player to post their hands wide to maintain base against the bridge, which shifts their weight upward and forward. This forward weight shift creates the exact conditions favorable for the elbow escape. Conversely, defending the elbow escape requires the top player to drive hips low and stay tight to follow hip movement, making them vulnerable to the upa when they lack posting ability. Alternating between the two forces the top player into a constant lose-lose defensive cycle."

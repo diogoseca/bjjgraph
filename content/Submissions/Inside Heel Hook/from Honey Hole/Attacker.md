@@ -98,7 +98,7 @@ description: "Learn to execute the Inside Heel Hook from Honey Hole. Step-by-ste
     },
     {
       "@type": "Question",
-      "name": "At what point during the finishing sequence can the defender no longer safely escape?",
+      "name": "Inside Heel Hook: when can they no longer escape safely?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The point of no escape occurs once the figure-four finishing grip is established (Kimura grip on your own wrist) with the heel tucked into the armpit AND rotational tension has begun. At this stage, the mechanical advantage is overwhelming and any explosive escape attempt by the defender risks catastrophic knee damage because the rotational force is already loaded through the joint. The defender's only safe option is to tap immediately. As the attacker, recognizing this threshold means you must apply the remaining pressure with extreme control because your partner's safety depends entirely on your discipline."
@@ -114,7 +114,7 @@ description: "Learn to execute the Inside Heel Hook from Honey Hole. Step-by-ste
     },
     {
       "@type": "Question",
-      "name": "How do you adjust your grip when their heel is sweaty and slipping during the finish?",
+      "name": "Inside Heel Hook, sweaty heel slipping: how do you change your grip?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "In sweaty conditions, shift from cupping the smooth heel bone to gripping the Achilles tendon directly with a C-grip, hooking your fingers around the tendon itself which provides more texture and friction. Alternatively, use a palm-to-palm Gable grip around the ankle and heel for maximum surface contact. The key is maintaining wrist blade contact with the Achilles as the primary control point while using your armpit as a backstop to prevent the foot from sliding out. Wiping your hands on your shorts between grip attempts also helps, but never sacrifice positional control to dry your hands."
