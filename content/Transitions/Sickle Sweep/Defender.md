@@ -56,7 +56,7 @@ description: "How to defend against the Sickle Sweep from De La Riva Guard in BJ
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest recognition cue that a Sickle Sweep is being set up from De La Riva Guard?",
+      "name": "Sickle Sweep: what is the first sign they are setting it up?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is when the guard player begins shifting their hips to create a 45-degree angle from your centerline while establishing a deep collar grip behind your neck. This hip angle shift is the foundation of the entire sweep - without it, the sickle motion lacks the mechanical advantage needed to generate sufficient off-balancing force. Recognizing this angle change before the collar grip is fully established gives you maximum time to respond."
@@ -64,7 +64,7 @@ description: "How to defend against the Sickle Sweep from De La Riva Guard in BJ
     },
     {
       "@type": "Question",
-      "name": "When defending the Sickle Sweep, why strip the collar grip before the De La Riva hook?",
+      "name": "Sickle Sweep: why strip the collar grip before the De La Riva hook?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The collar grip serves as the multiplying factor that makes the sweep finish. Without it, even a perfect sickle motion can be defended by posting your hands on the mat. The collar grip prevents posting, adds directional pull force to the sweep, and controls your posture. Stripping the hook alone still leaves you vulnerable to being swept if the collar grip pull breaks your posture forward, whereas stripping the collar grip gives you immediate posting ability regardless of the hook's position."
@@ -72,7 +72,7 @@ description: "How to defend against the Sickle Sweep from De La Riva Guard in BJ
     },
     {
       "@type": "Question",
-      "name": "The sickle is loaded and you're falling — what is your emergency response?",
+      "name": "Sickle Sweep, it's loaded and you're falling: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Post your hand firmly on the mat on the side you are being swept toward and lower your center of gravity as much as possible. Accept that the sweep may partially succeed but focus on preventing the complete topple that gives them mount. From the posted hand position, immediately look to transition your defense into an offensive scramble - you can pull guard, shoot for a single leg from the kneeling position, or use the post to backstep and establish side control before they complete the transition to top."
@@ -80,7 +80,7 @@ description: "How to defend against the Sickle Sweep from De La Riva Guard in BJ
     },
     {
       "@type": "Question",
-      "name": "How can you use the opponent's Sickle Sweep commitment as a passing opportunity?",
+      "name": "Sickle Sweep, they commit to it: how do you pass their guard?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When the guard player commits to the sickle motion, they necessarily extend both legs and shift their weight to one side, creating a momentary opening. If you can maintain your base through the initial off-balance, their extended legs and committed hips create an excellent opportunity for a backstep pass over the extended hook, a leg drag by grabbing their extending leg and driving it across your body, or a pressure pass by dropping your weight into their extended structure. Their commitment means they cannot quickly retract to a defensive guard position."
@@ -88,7 +88,7 @@ description: "How to defend against the Sickle Sweep from De La Riva Guard in BJ
     },
     {
       "@type": "Question",
-      "name": "Which base setup best resists the diagonal sweeping angle of the Sickle Sweep?",
+      "name": "Sickle Sweep: what stance best resists its diagonal angle?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "A wide, staggered stance with your far leg positioned back and laterally to the side provides maximum resistance to the diagonal sweep. This creates a triangular base where the widest dimension is aligned against the sweep's primary force vector. Your hooked leg should have a slight bend with your weight distributed toward your far leg rather than centered or forward. This configuration forces the guard player to overcome a much wider base structure and gives you more time to recognize and react to the sweep attempt."

@@ -427,7 +427,7 @@
     ],
     "flashcards": [
       {
-        "question": "Posture Recovery to Closed Guard (bottom): What is retained before adding the high reinforcement?",
+        "question": "Posture Recovery to Closed Guard: what's kept before the backup leg?",
         "answer": "The first high leg and its supporting hand form the foundation before the second leg reinforces it.",
         "answer_line": "First shin held to control posture",
         "distractors": {
@@ -438,10 +438,11 @@
           "trap": [
             "Neck pull with high knee unsupported"
           ]
-        }
+        },
+        "id": "5f8c500f"
       },
       {
-        "question": "Posture Recovery to Closed Guard (bottom): How should a reinforcing leg follow the opponent?",
+        "question": "Posture Recovery to Closed Guard: how does the backup leg follow them?",
         "answer": "Use a comfortable hip-supported angle; release the high clinch if posture cannot be followed safely.",
         "answer_line": "Hip-led movement with knee supported",
         "distractors": {
@@ -452,10 +453,11 @@
           "trap": [
             "Foot rises while knee drifts away"
           ]
-        }
+        },
+        "id": "f5cce6d8"
       },
       {
-        "question": "Posture Recovery to Closed Guard (bottom): What separates high posture control from Dead Orchard?",
+        "question": "High posture control: what sets Dead Orchard apart from it?",
         "answer": "Check actual elbow positions and leg closure rather than equating a two-leg clinch with Dead Orchard.",
         "answer_line": "Both arms inside a high leg triangle",
         "distractors": {
@@ -466,10 +468,11 @@
           "trap": [
             "One-arm triangle with far arm free"
           ]
-        }
+        },
+        "id": "c600c92d"
       },
       {
-        "question": "Posture Recovery to Closed Guard (bottom): As the legs lower, how do you protect space for a knee?",
+        "question": "Posture Recovery to Closed Guard, legs lowering: what keeps knee room?",
         "answer": "Frame inside against chest pressure and move the hips enough to return the knees around the torso.",
         "answer_line": "Inside frame and a small hip escape",
         "distractors": {
@@ -480,10 +483,11 @@
           "trap": [
             "Frame shoulder with hips pinned"
           ]
-        }
+        },
+        "id": "dae2538c"
       },
       {
-        "question": "Posture Recovery to Closed Guard (bottom): If the second high leg lowers, what remains possible?",
+        "question": "Posture Recovery to Closed Guard, second high leg lowers: what's left?",
         "answer": "Lowering the reinforcement can leave Mission Control; closed guard requires a separate lower leg closure.",
         "answer_line": "Mission Control with first shin held",
         "distractors": {
@@ -494,7 +498,8 @@
           "trap": [
             "Pass completed with first shin held"
           ]
-        }
+        },
+        "id": "4cd63b01"
       }
     ],
     "training_progressions": [

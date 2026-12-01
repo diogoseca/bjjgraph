@@ -50,7 +50,7 @@ description: "Defend against the belly down armbar finish from armbar control. R
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What are the earliest cues that they are switching to a belly-down armbar finish?",
+      "name": "Belly-Down Armbar: what early cues show they are switching to it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cues are the attacker posting their far foot on the mat, consolidating both hands specifically onto your wrist in a tight monkey grip, and their near leg beginning to swing over your face in an arc. You may also feel a rotational pulling force on your trapped arm combined with their body weight shifting from beside you to over your arm. Recognizing these cues immediately is critical because the defensive window closes within 1-2 seconds."
@@ -58,7 +58,7 @@ description: "Defend against the belly down armbar finish from armbar control. R
     },
     {
       "@type": "Question",
-      "name": "When should you tap to the belly down armbar finish rather than continuing to defend?",
+      "name": "Belly-Down Armbar fully set: when do you tap?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Tap immediately when the attacker has established the prone position with knees pinched and hips tight, and your arm begins to straighten against your resistance. The belly-down position amplifies force dramatically beyond the standard armbar, meaning the elbow reaches its structural limit much faster than you expect. If you feel your arm extending despite maximum defensive effort, tap before you feel a pop or sharp pain. There is no technical defense once the arm begins to straighten under prone body weight."
@@ -66,7 +66,7 @@ description: "Defend against the belly down armbar finish from armbar control. R
     },
     {
       "@type": "Question",
-      "name": "What defensive options are available during the attacker's rotational transition?",
+      "name": "Belly-Down Armbar, as they rotate: what are your defensive options?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "During the transition, you can turn into the attacker and sit up to prevent the rotation from completing, explosively retract your arm during the mid-rotation grip vulnerability when dynamic movement stresses their grip, or hip escape away to recover closed guard while the attacker is committed to the rotational movement. All three options must be executed during the 1-2 second transition window before prone position is established."
@@ -74,7 +74,7 @@ description: "Defend against the belly down armbar finish from armbar control. R
     },
     {
       "@type": "Question",
-      "name": "Why does the hitchhiker escape fail against the belly-down armbar position?",
+      "name": "Belly-Down Armbar: why does the hitchhiker escape fail?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The hitchhiker escape works against the standard supine armbar by rotating the arm under the attacker's hips and sliding the elbow across to escape. In the belly-down position, the attacker's entire body weight pins the arm against the mat, eliminating the space required for the rotational escape. The downward pressure vector makes it mechanically impossible to slide the elbow underneath, rendering the hitchhiker completely ineffective against the prone finish."
@@ -82,7 +82,7 @@ description: "Defend against the belly down armbar finish from armbar control. R
     },
     {
       "@type": "Question",
-      "name": "How should you bridge when defending against the established belly-down armbar?",
+      "name": "Belly-Down Armbar established: which way do you bridge?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Bridge laterally toward the trapped arm side rather than directly upward. Bridging up feeds energy into the attacker's downward pressure system and can accelerate arm extension by lifting the elbow into their hip fulcrum. Bridging laterally creates rotation that may shift the attacker off your arm and disrupt their knee pinch. However, if the prone position is fully established with tight control, bridging alone is unlikely to create escape and you should prioritize tapping safely over continued resistance."

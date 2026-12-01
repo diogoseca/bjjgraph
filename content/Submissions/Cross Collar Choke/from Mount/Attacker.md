@@ -74,7 +74,7 @@ description: "Learn to finish the Cross Collar Choke from Mount with proper grip
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What does the cross collar choke from mount primarily target to cause the submission?",
+      "name": "Cross Collar Choke from Mount: what does it target to finish?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The Cross Collar Choke targets both carotid arteries on the lateral sides of the neck. The forearm bones from each gripping arm compress these arteries bilaterally, restricting blood flow to the brain. This produces unconsciousness within 4-8 seconds when properly applied, unlike trachea-based chokes which restrict airflow and take much longer to become effective."
@@ -82,7 +82,7 @@ description: "Learn to finish the Cross Collar Choke from Mount with proper grip
     },
     {
       "@type": "Question",
-      "name": "They strip your first collar grip with both hands from mount—what attack does that open?",
+      "name": "Mount, both their hands strip your collar grip: what attack opens?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When the opponent uses both hands to strip your collar grip, both of their arms are occupied above their torso and away from their body. This creates an immediate Americana or Kimura opportunity on either arm since they cannot defend the shoulder lock while gripping your wrist. Alternatively, their elevated elbows create space to advance to high mount where collar access improves dramatically."
@@ -90,7 +90,7 @@ description: "Learn to finish the Cross Collar Choke from Mount with proper grip
     },
     {
       "@type": "Question",
-      "name": "How do you tell effective carotid compression from dangerous trachea crushing?",
+      "name": "Cross Collar Choke: what makes it a blood choke, not a throat crush?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Carotid compression targets the sides of the neck where the arteries are superficial, producing a sensation of pressure and lightheadedness without pain or difficulty breathing. Trachea crushing targets the front of the throat, causing coughing, gagging, and sharp pain. The wrist blade should be positioned laterally at mid-neck height. If your partner reports throat pain or coughing, your hand position is too centered and needs to shift to the side of the neck."
@@ -98,7 +98,7 @@ description: "Learn to finish the Cross Collar Choke from Mount with proper grip
     },
     {
       "@type": "Question",
-      "name": "Why must the first collar grip be deep behind the neck before attempting the second grip?",
+      "name": "Cross Collar Choke: what is the main point of a deep first grip?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "A shallow first grip positions the forearm across the trachea rather than the carotid artery, producing pain without effective blood restriction. Deep insertion places the wrist blade directly against the artery, ensuring that when the X-formation is completed with the second grip, bilateral compression occurs immediately. Additionally, a shallow first grip is easier for the opponent to strip, wasting the setup work and compromising your mount stability."
@@ -106,7 +106,7 @@ description: "Learn to finish the Cross Collar Choke from Mount with proper grip
     },
     {
       "@type": "Question",
-      "name": "They tuck the chin and clasp hands behind the head—how do you keep attacking from mount?",
+      "name": "Mount, they tuck chin, hands behind head: how do you keep attacking?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Use forearm cross-face pressure to turn their head and expose collar on one side, or transition to an Ezekiel Choke using the gi sleeve as the choking surface since this attack does not require collar access. You can also dig the first grip in by wedging your fingers between their clasped hands and the collar, using their own chin tuck to anchor the grip deeper as you pry the collar open with your wrist."
@@ -114,7 +114,7 @@ description: "Learn to finish the Cross Collar Choke from Mount with proper grip
     },
     {
       "@type": "Question",
-      "name": "What is the correct finishing mechanic once both grips are established in the X-formation?",
+      "name": "Cross Collar Choke, both grips set in an X: how do you finish?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Pull both elbows down toward the mat and apart from each other while simultaneously driving your chest weight forward over the opponent's face. This creates a scissoring action where each forearm compresses one carotid artery. The force comes from body weight driving through the forearms, not from arm squeezing strength. Your forehead should drop toward the mat beside their head to maximize the weight transfer into the choke."

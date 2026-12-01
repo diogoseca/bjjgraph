@@ -56,7 +56,7 @@ description: "How to defend against Rolling to Guard in BJJ. Recognition cues, c
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest recognition cue that your opponent is about to attempt Rolling to Guard?",
+      "name": "Rolling to Guard: what is the first sign they are about to try it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is frame creation - when the bottom player begins placing their hands on your hips, shoulders, or biceps and pushing to generate space. This precedes the shoulder loading and hip shifting that follow. Frame creation is the necessary first step because the roll cannot be executed without initial separation. Recognizing this moment allows you to counter-pressure immediately by driving your hips forward and chest down, denying the space before the roll sequence can develop further."
@@ -64,7 +64,7 @@ description: "How to defend against Rolling to Guard in BJJ. Recognition cues, c
     },
     {
       "@type": "Question",
-      "name": "They are halfway through rolling from turtle to guard; what is your best response?",
+      "name": "Turtle Top, they're halfway through rolling to guard: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Follow the roll by keeping your chest attached to their back and circling in the same direction as their rotation. Do not resist or pull backward, as this creates separation that guarantees they complete the roll into guard. Instead, use their rolling momentum to advance your own position - insert the near-side hook during the rotation and secure seatbelt control. When they complete the roll, you should arrive in back control rather than being separated. The key is maintaining physical connection throughout the transition rather than fighting against the rotation's direction."
@@ -72,7 +72,7 @@ description: "How to defend against Rolling to Guard in BJJ. Recognition cues, c
     },
     {
       "@type": "Question",
-      "name": "From turtle top, how do you tell a committed roll attempt from a feint?",
+      "name": "Turtle Top: what shows their roll is committed and not a feint?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "A genuine roll attempt shows committed shoulder loading where the bottom player's weight transfers onto one shoulder with chin tucked and hips beginning to elevate. A feint typically shows the initial frame creation and shoulder movement but without the full weight commitment to the rolling shoulder. Watch for hip elevation - if their hips begin driving upward with real force, the roll is committed. If the hip movement is minimal or reverses direction, they are likely setting up a sit-through, technical standup, or directional change. Respond to feints by maintaining centered pressure rather than over-committing to one counter direction."
@@ -80,7 +80,7 @@ description: "How to defend against Rolling to Guard in BJJ. Recognition cues, c
     },
     {
       "@type": "Question",
-      "name": "What positional adjustments make you most resistant to Rolling to Guard attempts from turtle top?",
+      "name": "Turtle Top: how do you position your body to best stop their roll?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Three adjustments create maximum resistance: First, maintain constant chest-to-back pressure with your weight driving forward and down at approximately 45 degrees, eliminating the space needed for rotation. Second, control the near-side hip and far-side shoulder simultaneously, which prevents the diagonal body rotation that initiates the roll. Third, keep your hips close to theirs rather than leaving them elevated, as high hips create space underneath that the bottom player can exploit for hip drive. A compact, heavy, connected turtle top position with good hip-to-hip contact is extremely difficult to roll from."
@@ -88,7 +88,7 @@ description: "How to defend against Rolling to Guard in BJJ. Recognition cues, c
     },
     {
       "@type": "Question",
-      "name": "Your opponent chains a failed roll attempt directly into a sit-through - how should you adjust?",
+      "name": "Turtle Top, their failed roll becomes a sit-through: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When the roll fails and they immediately redirect into a sit-through, their hips will drop and rotate toward you rather than continuing overhead. Immediately shift your weight to the side they are sitting through toward, using a crossface or head control to drive them back to their knees. If they complete the sit-through partially, switch from back-pressure to front-headlock positioning by circling to the side their head is facing. The critical principle is recognizing the transition between escape types within the first half-second and adjusting your weight placement and grip targets accordingly rather than continuing to defend the roll that is no longer happening."

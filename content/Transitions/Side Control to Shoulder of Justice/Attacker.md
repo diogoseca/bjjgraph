@@ -74,7 +74,7 @@ description: "Complete guide to executing the Transition to Shoulder of Justice 
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What shoulder angle best applies Shoulder of Justice pressure from side control?",
+      "name": "Shoulder of Justice: what shoulder angle gives the best pressure?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The optimal angle is approximately 45 degrees directed toward the opponent's far shoulder, using the shoulder blade as the primary contact point against the jaw and temporomandibular joint. This angle prevents the opponent from turning their head back toward you and creates a pressure vector through their cervical spine. Driving straight down is less effective because it allows head rotation and escape initiation."
@@ -82,7 +82,7 @@ description: "Complete guide to executing the Transition to Shoulder of Justice 
     },
     {
       "@type": "Question",
-      "name": "Why must hip connection never break during the chest walk-up to Shoulder of Justice?",
+      "name": "Shoulder of Justice chest walk-up: what is the rule for your hips?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Any momentary disconnection of your hips from the opponent's near hip line during the walk-up creates a window for shrimping escape. The chest walk-up is the most vulnerable phase of the transition because your weight is shifting forward, and if your hips lift even briefly, a skilled opponent will exploit that space to insert a knee for half guard recovery or begin a shrimping sequence that defeats the transition entirely."
@@ -90,7 +90,7 @@ description: "Complete guide to executing the Transition to Shoulder of Justice 
     },
     {
       "@type": "Question",
-      "name": "They frame a forearm on your neck as you begin the chest walk-up: how do you respond?",
+      "name": "Shoulder of Justice walk-up, they frame your neck: what now?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "You have two primary options depending on frame strength. First, use your body weight to collapse the frame by walking your pressure into it incrementally rather than trying to push through it with arm strength. Second, if the frame is structurally sound with elbow-to-knee connection, attack the extended arm with a kimura grip, converting their defensive frame into an offensive opportunity. Never try to muscle through a well-structured frame."
@@ -106,7 +106,7 @@ description: "Complete guide to executing the Transition to Shoulder of Justice 
     },
     {
       "@type": "Question",
-      "name": "Why should the chest walk-up use incremental movements rather than one large positional shift?",
+      "name": "Shoulder of Justice walk-up: how do you move without giving space?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Incremental movements maintain constant chest-to-chest contact and pressure throughout the transition, preventing the creation of space that opponents can exploit. A single large movement creates a brief moment of instability and space where the opponent can frame, shrimp, or bridge effectively. Small steps ensure your weight stays on the opponent and your base remains stable at every point of the transition."
@@ -114,7 +114,7 @@ description: "Complete guide to executing the Transition to Shoulder of Justice 
     },
     {
       "@type": "Question",
-      "name": "Your opponent shrimps away explosively during your transition attempt. What is the correct response?",
+      "name": "Shoulder of Justice entry, they shrimp away hard: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately drop your hips back to their hip line and assess the space created. If the space is minimal, re-consolidate standard side control and attempt the transition again when their near arm retracts. If they created significant distance, capitalize by transitioning to knee on belly or mount rather than forcing the Shoulder of Justice from a compromised angle. Their successful shrimp means your hip connection was insufficient during that attempt."

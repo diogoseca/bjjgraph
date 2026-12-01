@@ -74,7 +74,7 @@ description: "Learn to attack with the Breadcutter Choke from Side Control. Step
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What anatomical structures does the Breadcutter Choke primarily attack?",
+      "name": "Breadcutter Choke: what does it mainly attack?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The Breadcutter Choke primarily compresses both carotid arteries using a scissors-like action between the behind-the-neck collar grip and the cross-collar forearm. The collar pulls against one carotid while the forearm drives across the other, creating bilateral vascular compression that restricts blood flow to the brain."
@@ -82,7 +82,7 @@ description: "Learn to attack with the Breadcutter Choke from Side Control. Step
     },
     {
       "@type": "Question",
-      "name": "Why is the depth of the behind-the-neck collar grip critical to finishing the choke?",
+      "name": "Breadcutter Choke: why does a deep behind-the-neck grip matter?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "A deeper grip behind the neck means less distance is required to close the choking mechanism and more of the collar fabric contacts the far-side carotid artery. A shallow grip leaves slack that the opponent can exploit to create defensive space, and the collar may slide off the artery during the finishing sprawl, reducing compression effectiveness significantly."
@@ -90,7 +90,7 @@ description: "Learn to attack with the Breadcutter Choke from Side Control. Step
     },
     {
       "@type": "Question",
-      "name": "What control must be maintained before initiating the collar feed to prevent escape?",
+      "name": "Breadcutter Choke: what control must you keep before the collar feed?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "You must have established heavy side control with crossface pressure driving the opponent's face away, chest-to-chest perpendicular contact, and your near knee blocking their far hip. Without settled positional control, the opponent will escape during the grip transition phase when one of your hands is occupied with the lapel feed rather than controlling their body."
@@ -98,7 +98,7 @@ description: "Learn to attack with the Breadcutter Choke from Side Control. Step
     },
     {
       "@type": "Question",
-      "name": "Breadcutter from side control: they tuck their chin hard — how do you adjust?",
+      "name": "Side Control Breadcutter, they tuck their chin: how do you adjust?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Drive the forearm blade across the jawline rather than directly across the throat. The jaw acts as a lever that forces the chin up and exposes the neck. Alternatively, use the crossface hand to push their chin upward before sliding the choking forearm into position. The chin tuck defense becomes ineffective once the forearm gains purchase on the jaw."
@@ -106,7 +106,7 @@ description: "Learn to attack with the Breadcutter Choke from Side Control. Step
     },
     {
       "@type": "Question",
-      "name": "What happens if the opponent bridges explosively during your finishing sprawl?",
+      "name": "Breadcutter Choke, grips set, they bridge into your sprawl: what now?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "If the grips are fully secured, maintain the sprawl and ride the bridge by keeping chest weight committed through the forearm. The bridge actually helps close the choke if your position is correct. If the grips are not fully set, the bridge may create enough space for them to turn in and recover guard, so you must abandon the choke and secure side control."
@@ -114,7 +114,7 @@ description: "Learn to attack with the Breadcutter Choke from Side Control. Step
     },
     {
       "@type": "Question",
-      "name": "Why should you never spike or jerk the Breadcutter Choke during training?",
+      "name": "Breadcutter Choke in training: why should you never spike or jerk it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Sudden explosive force on the neck can cause tracheal damage, cervical spine injury, and carotid artery trauma that may require surgery and weeks to months of recovery. Blood chokes compress the carotid arteries and can cause unconsciousness within seconds, so a gradual controlled application gives the training partner adequate time to recognize the choke and tap before losing consciousness."

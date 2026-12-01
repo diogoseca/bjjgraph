@@ -68,7 +68,7 @@ description: "John Wayne Sweep (attacker): Contain one opposing leg while keepin
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "John Wayne Sweep (bottom): What must your half-guard leg connection leave available?",
+      "name": "John Wayne Sweep: what must your half guard legs leave available?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Contain one opposing leg while keeping your own knee free to act as a lever."
@@ -76,7 +76,7 @@ description: "John Wayne Sweep (attacker): Contain one opposing leg while keepin
     },
     {
       "@type": "Question",
-      "name": "John Wayne Sweep (bottom): Against a whizzer, where should the underhooking elbow stay?",
+      "name": "John Wayne Sweep, they whizzer: where does your underhook elbow stay?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Williams keeps the underhooking elbow outside the hip to preserve leverage and reduce Darce exposure."
@@ -84,7 +84,7 @@ description: "John Wayne Sweep (attacker): Contain one opposing leg while keepin
     },
     {
       "@type": "Question",
-      "name": "John Wayne Sweep (bottom): Where does the shallow lower-leg anchor sit?",
+      "name": "John Wayne Sweep: where does your shallow lower-leg anchor sit?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Place a shallow foot connection over the ankle or shin rather than locking the knee into a deep hook."
@@ -108,7 +108,7 @@ description: "John Wayne Sweep (attacker): Contain one opposing leg while keepin
     },
     {
       "@type": "Question",
-      "name": "John Wayne Sweep (bottom): Where does Williams settle immediately after the sweep?",
+      "name": "John Wayne Sweep: where do you settle right after the sweep?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Establish top half guard before attempting to free the remaining leg or advance to mount."

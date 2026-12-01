@@ -56,7 +56,7 @@ description: "Defend the Knee on Belly to Mount transition. Recognition cues, fr
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest recognition cue that signals a KOB to Mount transition attempt?",
+      "name": "Knee on Belly to Mount: what is the earliest cue it's coming?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is the top player securing a far-hip grip in addition to their collar control. This bilateral grip setup is unnecessary for maintaining KOB but essential for controlling the step-over. A secondary early cue is the base foot repositioning closer to your body, which shortens the arc the swinging leg needs to travel and indicates imminent transition commitment."
@@ -64,7 +64,7 @@ description: "Defend the Knee on Belly to Mount transition. Recognition cues, fr
     },
     {
       "@type": "Question",
-      "name": "When is the optimal moment to execute your defensive frame during this transition?",
+      "name": "Knee on Belly to Mount: when is the best time to frame?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The optimal moment is during the preparation phase before the step-over begins—when you detect grip changes or base foot movement. Framing on the hip at this stage can prevent the transition entirely by creating space that makes the step-over impossible. Once the leg is already swinging, your defense shifts from prevention to damage control through knee shield insertion."
@@ -72,7 +72,7 @@ description: "Defend the Knee on Belly to Mount transition. Recognition cues, fr
     },
     {
       "@type": "Question",
-      "name": "They start swinging their leg over you from knee on belly — highest-percentage defense?",
+      "name": "Knee on Belly, their leg is swinging over: what's your best defense?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Insert a knee shield immediately by driving your inside knee across the top player's hip line during the swing. The step-over momentarily reduces driving knee pressure, creating a gap for your knee to enter. Even a partial knee shield that prevents full mount consolidation puts you in half guard, which is dramatically more defensible than mount. Time the insertion to coincide with the weight transfer, not after it completes."
@@ -80,7 +80,7 @@ description: "Defend the Knee on Belly to Mount transition. Recognition cues, fr
     },
     {
       "@type": "Question",
-      "name": "Why is pushing the knee off before the KOB to mount step-over better than defending mid-transition?",
+      "name": "Knee on Belly: what does removing the knee before the step-over do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Preemptive KOB defense disrupts the entire transition sequence at its source. If you successfully dislodge the knee through framing and shrimping before the step-over begins, the top player must re-establish KOB entirely before attempting the mount transition again. Mid-transition defense, while still viable, operates within a much smaller time window and against a committed movement that has momentum. Early defense also preserves more energy than reactive scrambling."
@@ -88,7 +88,7 @@ description: "Defend the Knee on Belly to Mount transition. Recognition cues, fr
     },
     {
       "@type": "Question",
-      "name": "How do you transition from successful KOB defense directly into a guard recovery sequence?",
+      "name": "Knee on Belly to Mount, your knee shield is in: how do you get guard?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "After disrupting the step-over with a knee shield, immediately establish an active half guard position by securing an underhook on the trapped-leg side and positioning your hips on your side facing the opponent. From this established half guard, you have access to sweeps, back takes, and further guard recovery sequences. Do not simply block the mount and remain passive—convert the defensive success into an offensive guard position immediately."

@@ -56,7 +56,7 @@ description: "Posture Recovery from Carni (defender): Use the guard and shoulder
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Posture Recovery from Carni (bottom): What keeps the opponent close while you arrange the leg?",
+      "name": "Carni bottom: what keeps them close while you set your leg?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Use the guard and close shoulder relationship before moving the high leg."
@@ -64,7 +64,7 @@ description: "Posture Recovery from Carni (defender): Use the guard and shoulder
     },
     {
       "@type": "Question",
-      "name": "Posture Recovery from Carni (bottom): Where does the forearm prevent incoming chest pressure?",
+      "name": "Carni bottom: where does your forearm go to stop their chest pressure?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The neck-side forearm frame creates room while the head-side leg clears."
@@ -72,7 +72,7 @@ description: "Posture Recovery from Carni (defender): Use the guard and shoulder
     },
     {
       "@type": "Question",
-      "name": "Posture Recovery from Carni (bottom): Which anchor helps keep the shoulder from rising?",
+      "name": "Carni bottom: which anchor helps keep the shoulder from rising?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "In the demonstration, the supported foot and close knee anchor the partly belly-down shoulder-control angle."
@@ -80,7 +80,7 @@ description: "Posture Recovery from Carni (defender): Use the guard and shoulder
     },
     {
       "@type": "Question",
-      "name": "Posture Recovery from Carni (bottom): The shoulder has escaped; how do you protect guard?",
+      "name": "Carni bottom, the shoulder escapes: how do you protect your guard?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Once the clamp opens, use an inside frame and hip movement to return a knee shield rather than chasing the freed arm."

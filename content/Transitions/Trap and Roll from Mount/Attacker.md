@@ -80,7 +80,7 @@ description: "Learn to execute the Trap and Roll reversal from bottom mount. Ste
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the optimal timing window to initiate the trap and roll bridge?",
+      "name": "Trap and Roll: when is the best time to bridge?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Bridge just as the opponent commits an arm forward and their weight is centered or shifting toward the trapped side. Bridging during a weight shift amplifies the force needed to break their base. Bridging against a fully settled, centered opponent wastes energy because their balanced base can absorb the bridge force."
@@ -88,7 +88,7 @@ description: "Learn to execute the Trap and Roll reversal from bottom mount. Ste
     },
     {
       "@type": "Question",
-      "name": "What conditions must exist before you can successfully attempt the trap and roll?",
+      "name": "Trap and Roll: what setup do you need before you try it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "You need a trapped arm, a hooked foot on the same side, feet walked close to your hips, and the opponent not in high mount. The committed arm must be capturable, and the corresponding same-side foot must be hookable with your leg; feet close to your hips give maximum bridge power, while high mount severely compromises your bridge leverage. Missing any one condition dramatically reduces success probability."
@@ -96,7 +96,7 @@ description: "Learn to execute the Trap and Roll reversal from bottom mount. Ste
     },
     {
       "@type": "Question",
-      "name": "Why must the bridge direction be at a 45-degree angle rather than straight upward?",
+      "name": "Trap and Roll: which direction do you bridge?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "A straight-up bridge lifts the opponent but leaves their base intact on both sides, allowing them to simply settle back down when the bridge expires. The 45-degree angle directs force over the shoulder where the arm and foot are trapped, targeting the exact line where the opponent has no base to catch themselves. This converts the bridge energy into rotational force that topples them over their weakest structural point."
@@ -104,7 +104,7 @@ description: "Learn to execute the Trap and Roll reversal from bottom mount. Ste
     },
     {
       "@type": "Question",
-      "name": "What is the most common reason the trap and roll fails at the moment of the bridge?",
+      "name": "Trap and Roll: what most often makes it fail as you bridge?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The most common failure point is neglecting to trap the corresponding foot before bridging. Without the foot hook, the opponent can simply step their leg out wide to post on the mat and maintain base regardless of how powerful the bridge is. Even a technically perfect arm trap and explosive bridge will fail if the opponent has a free leg to post with on the bridge side."
@@ -120,7 +120,7 @@ description: "Learn to execute the Trap and Roll reversal from bottom mount. Ste
     },
     {
       "@type": "Question",
-      "name": "Your opponent posts their free hand when you bridge - how do you adjust your escape strategy?",
+      "name": "Trap and Roll, they post their free hand as you bridge: what next?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately abandon the trap and roll and switch to an elbow escape on the side where they posted. Their posting hand has shifted their weight and created a high frame on one side, opening space on the opposite hip for your knee to slide through. The failed trap and roll has actually improved your elbow escape setup by forcing the opponent to compromise their base distribution. This chain is the fundamental mount escape dilemma."

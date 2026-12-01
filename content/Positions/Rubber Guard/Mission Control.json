@@ -874,7 +874,7 @@
   },
   "flashcards_position": [
     {
-      "question": "What configuration defines Mission Control versus an ordinary high guard?",
+      "question": "Mission Control: what sets it apart from an ordinary high guard?",
       "answer": "Mission Control is defined by the bottom player threading the inside leg high across the top player's back while the outside leg drapes over and pins the far shoulder, and both hands pull the top player's head down into a broken posture. The signature element is that the shoulder is actively isolated by the outside leg and welded to the trapped head, rather than the leg being left as a passive hook that lets the opponent posture. This locked, self-reinforcing shoulder trap is what separates Mission Control from a generic high guard, where the leg floats freely and the top player can still square up and rebuild posture. The captured head and isolated shoulder are pinned together beneath the leg, defining the whole position.",
       "answer_line": "Leg welds shoulder to pulled head",
       "distractors": {
@@ -885,7 +885,8 @@
         "trap": [
           "Leg floats loose, no head pull"
         ]
-      }
+      },
+      "id": "d54edbfd"
     },
     {
       "question": "Why is shoulder isolation the central control mechanism of Mission Control?",

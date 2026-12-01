@@ -50,7 +50,7 @@ description: "How to defend the Buggy Choke from top side control. Recognition c
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why does heavy, head-forward pressure from side control make you vulnerable to the buggy choke?",
+      "name": "Side Control top: how does head-forward pressure risk a Buggy Choke?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Driving your head down and forward to flatten the bottom player feeds your neck directly into their near-arm frame. The buggy choke uses the bottom player's own arm, sealed by a leg over your shoulder, to compress your carotid - and your forward pressure supplies the neck. The pin that feels most dominant is precisely the one that feeds the strangle, so keep your head high."
@@ -58,7 +58,7 @@ description: "How to defend the Buggy Choke from top side control. Recognition c
     },
     {
       "@type": "Question",
-      "name": "Their near arm threads across your neck from bottom side control: what is your immediate priority?",
+      "name": "Buggy Choke, their near arm crosses your neck: what do you do first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Posture your head up and pull your neck straight back out of the framing line before any leg comes over your shoulder. Simultaneously work to strip or pin their near arm so it cannot become the choking limb. This earliest window, before the leg clamps and the figure locks, is your highest-percentage chance to neutralize the entry without conceding position."
@@ -66,7 +66,7 @@ description: "How to defend the Buggy Choke from top side control. Recognition c
     },
     {
       "@type": "Question",
-      "name": "What should you do if the buggy figure has fully locked with your head trapped?",
+      "name": "Buggy Choke, fully locked on your head: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Stop driving forward immediately, since forward pressure only tightens the strangle. Posture up as much as the lock allows, work to clear the leg off your shoulder, and accept conceding a transition or even giving up the pass to get your head out. Once the figure is sealed, survival outranks position, and stubbornly holding the pin risks getting choked unconscious."

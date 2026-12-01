@@ -74,7 +74,7 @@ description: "Master the grip sequencing, timing, and foot placement needed to e
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why must the cross-collar grip be established before the sleeve grip in this transition?",
+      "name": "Collar Sleeve entry: why get the cross-collar grip before the sleeve?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The collar grip anchors your control over the opponent's posture, which creates the off-balancing reaction that makes sleeve capture dramatically easier. When you pull the collar, the opponent must post or adjust their base, momentarily freeing the arm you need to grip. Without collar control, the opponent can freely strip an isolated sleeve grip using their other hand while maintaining upright posture. The collar-first sequence is a force multiplier that converts a difficult two-grip problem into two sequential single-grip tasks."
@@ -82,7 +82,7 @@ description: "Master the grip sequencing, timing, and foot placement needed to e
     },
     {
       "@type": "Question",
-      "name": "What is the optimal timing window for reaching for the initial collar grip?",
+      "name": "Collar Sleeve entry: when is the best time to reach for the collar?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The best window occurs during opponent transitions: when they shift from standing to kneeling, when they change their base, when they reset after a failed pass attempt, or when they reach down to grip your pants. During these moments, their hands are occupied and cannot immediately defend the collar reach. Reaching during static moments when the opponent is set and their hands are free makes the grip fight significantly harder and often results in your reach being blocked before contact."
@@ -90,7 +90,7 @@ description: "Master the grip sequencing, timing, and foot placement needed to e
     },
     {
       "@type": "Question",
-      "name": "Your opponent strips your collar grip just as you reach for the sleeve - how do you adjust?",
+      "name": "Collar Sleeve, they strip your collar mid sleeve reach: what now?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Rather than fighting to re-establish the same collar grip, immediately evaluate whether you can transition to an alternative guard system using whatever grip connection you have. If your hand is already near their arm, capture a sleeve for spider guard or lasso guard entry. If you have foot positioning, use De La Riva or reverse De La Riva hooks. The key principle is to flow into an alternative guard rather than resetting to zero and re-attempting the exact same collar reach against an opponent who is now specifically defending it."
@@ -98,7 +98,7 @@ description: "Master the grip sequencing, timing, and foot placement needed to e
     },
     {
       "@type": "Question",
-      "name": "What foot placement is most critical during the collar grip establishment phase?",
+      "name": "Collar Sleeve entry: what is the key foot spot as you get the collar?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Feet on the opponent's hips are the most critical placement because they create the distance frame that buys time for grip establishment while preventing the opponent from closing distance into pressure passing range. The hip frames also give you the ability to push the opponent away if they drive forward aggressively, creating reset opportunities. Without feet on hips, you are vulnerable to being smashed or stacked before your hands can complete the grip fighting sequence."
@@ -106,7 +106,7 @@ description: "Master the grip sequencing, timing, and foot placement needed to e
     },
     {
       "@type": "Question",
-      "name": "How deep should the cross-collar grip be inserted and why does depth matter?",
+      "name": "Collar Sleeve entry: how deep does your cross-collar grip go?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Insert four fingers inside the collar to the depth of at least the second knuckle, ideally reaching the shoulder seam area. Grip depth directly correlates with leverage and strip resistance. A shallow fingertip grip provides minimal rotational force and can be broken with a simple posture-up, while a deep grip near the shoulder creates maximum leverage over the opponent's upper body and requires a deliberate two-on-one grip break to remove. The deeper the grip, the more effective every subsequent pull and angle change becomes."
@@ -114,7 +114,7 @@ description: "Master the grip sequencing, timing, and foot placement needed to e
     },
     {
       "@type": "Question",
-      "name": "They drive forward heavily as you reach for the collar from open guard: what do you do?",
+      "name": "Open Guard, they drive in hard as you reach for the collar: what now?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Absorb the forward drive with your feet on their hips, using leg extension to maintain distance. If your feet are already positioned, you can use their forward momentum against them by pulling the collar during their drive, which amplifies the off-balancing force. If the pressure is too strong to maintain distance, abandon the collar sleeve attempt and transition to butterfly guard hooks (using their forward pressure for elevation sweeps) or close your legs for closed guard. Never fight for collar sleeve grips from a compromised, compressed position."

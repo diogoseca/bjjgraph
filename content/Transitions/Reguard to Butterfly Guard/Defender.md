@@ -56,7 +56,7 @@ description: "Master the Reguard to Butterfly Guard defense from the top perspec
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What are the earliest cues that they are reguarding to butterfly guard from hook control?",
+      "name": "Butterfly Guard reguard from hook control: what are the first signs?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Watch for sudden framing on your shoulders or biceps combined with increased hook pumping activity. You will feel the opponent begin driving their hooks upward with more urgency while simultaneously creating structural frames to generate separation. The combination of increased hook activity and upper body framing signals the reguard attempt, and your window to prevent it is before the hip escape completes—typically a one-to-two second window from first recognition."
@@ -72,7 +72,7 @@ description: "Master the Reguard to Butterfly Guard defense from the top perspec
     },
     {
       "@type": "Question",
-      "name": "How should you capitalize when you successfully prevent the reguard attempt?",
+      "name": "Butterfly Guard reguard stopped: what do you do next?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When the reguard fails and the opponent's hooks become shallow or are cleared, immediately advance to a passing position rather than maintaining the current top position. Drive your knee through the center to split any remaining hooks and transition to headquarters or half guard passing position. The failed reguard leaves the bottom player temporarily disorganized with grips out of position, creating a two-to-three second passing window you must exploit before they initiate another recovery attempt."
@@ -80,7 +80,7 @@ description: "Master the Reguard to Butterfly Guard defense from the top perspec
     },
     {
       "@type": "Question",
-      "name": "Your opponent partially recovers one hook during the reguard attempt—how do you respond?",
+      "name": "Butterfly Guard reguard, one hook partly back: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Address the recovered hook immediately by pinching your knee against it and driving it back toward the mat using your same-side hand to control their knee. Push their knee down and to the outside while applying crossface pressure to prevent them from sitting up. Do not allow them to reinsert the second hook—once both hooks are deep, the reguard is essentially complete and you face a fully functional butterfly guard again."
@@ -88,7 +88,7 @@ description: "Master the Reguard to Butterfly Guard defense from the top perspec
     },
     {
       "@type": "Question",
-      "name": "How do you maintain energy efficiency while preventing repeated reguard attempts?",
+      "name": "Stopping repeat Butterfly Guard reguards: how do you save energy?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Use body positioning and gravity rather than muscular effort to deny the reguard. Keep your weight distributed through your chest and shoulders onto the opponent rather than holding yourself up with your arms. Use knee positioning and hip pressure to control hook depth rather than actively pushing hooks away with your hands. A properly positioned crossface and knee drive requires minimal energy to maintain but effectively prevents the hip escape and hook reinsertion that the reguard demands."

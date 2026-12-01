@@ -897,7 +897,7 @@
   },
   "flashcards_position": [
     {
-      "question": "What geometric configuration defines Guillotine Control regardless of which player is on top?",
+      "question": "Guillotine Control: what body setup defines it, whoever is on top?",
       "answer": "Guillotine Control is a front-headlock configuration where one player encircles the opponent's neck with the choking arm and clasps both hands to form a closed loop around the head and throat. The blade of the forearm or bicep crosses the front of the neck while the opponent's head is trapped between that arm and the attacker's torso. The defining feature is that the head is pulled lower than the hips, breaking the opponent's posture forward. This head-below-hips relationship is what separates a genuine control from a loose, escapable headlock.",
       "answer_line": "Front headlock, head below hips",
       "distractors": {
@@ -908,10 +908,11 @@
         "trap": [
           "Loose wrap, let them posture up"
         ]
-      }
+      },
+      "id": "49ac3c4d"
     },
     {
-      "question": "Where are the control points in Guillotine Control, and why do they matter to both players?",
+      "question": "Guillotine Control: what are the two main control points?",
       "answer": "The two primary control points are the clasped-hands loop compressing the neck and the connection between the choking arm and the attacker's torso. Compression on the trachea or carotids comes not from arm strength alone but from the closed loop plus the head being pulled into the chest. Any gap opening between the choking forearm and the torso instantly relieves pressure, which is why both the attacker guards that seam and the defender attacks it. The head, neck, and that arm-to-body seam are the shared battleground for both roles.",
       "answer_line": "Hand loop and arm-to-torso seam",
       "distractors": {
@@ -922,7 +923,8 @@
         "trap": [
           "Squeeze hard, gaps don't matter"
         ]
-      }
+      },
+      "id": "b12b2dc5"
     },
     {
       "question": "Why is head-below-hip posture the central requirement of Guillotine Control for both sides?",

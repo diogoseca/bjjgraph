@@ -252,7 +252,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the optimal timing window for initiating the knee slice after opening the closed guard?",
+        "question": "Knee Slice: how soon do you start it after opening closed guard?",
         "answer": "The knee slice should be initiated immediately upon ankle separation, within the first one to two seconds of the guard opening. Any delay allows the bottom player to establish alternative guard positions like butterfly guard, spider guard, or De La Riva guard. The transition from guard break to knee insertion should be pre-planned and seamless, functioning as a single continuous movement rather than two separate actions with a pause between them.",
         "answer_line": "Instant, within 1-2 seconds",
         "distractors": {
@@ -263,10 +263,11 @@
           "trap": [
             "Stall with head low inside guard"
           ]
-        }
+        },
+        "id": "3219de36"
       },
       {
-        "question": "What conditions must exist before you can attempt the knee slice from closed guard?",
+        "question": "Knee Slice from Closed Guard: what must be in place before you try it?",
         "answer": "Four conditions must be met: established posture with spine straight and head over hips, the guard opened or actively opening with ankles separated, a dominant hand positioned to control the opponent's far hip or establish crossface on the jaw, and base established with the posting foot ready to drive body weight forward through the knee slice. Missing any condition significantly reduces success probability.",
         "answer_line": "Posture, guard open, hip grip, base",
         "distractors": {
@@ -277,7 +278,8 @@
           "trap": [
             "Rush the slice, skip posture"
           ]
-        }
+        },
+        "id": "f1532ee0"
       },
       {
         "question": "What is the critical hip position during the knee slice execution?",
@@ -308,7 +310,7 @@
         }
       },
       {
-        "question": "What grip should your lead hand maintain during the knee slice transition?",
+        "question": "Knee Slice: what should your lead hand control?",
         "answer": "Your lead hand should control the opponent's far hip, pinning it to the mat or blocking hip escape. This grip prevents shrimping away to create distance, turning into you for underhook battles, or recovering to a better guard position. In gi, the belt or pants grip at the hip provides excellent control. In no-gi, cupping the far hip bone or hooking the far thigh with an underhook achieves similar positional control.",
         "answer_line": "Pin the far hip, block escape",
         "distractors": {
@@ -319,10 +321,11 @@
           "trap": [
             "Post both hands on the mat"
           ]
-        }
+        },
+        "id": "cd14771a"
       },
       {
-        "question": "Your opponent blocks the knee slice by inserting a knee shield. How do you adjust?",
+        "question": "Knee Slice, they insert a knee shield: how do you adjust?",
         "answer": "Do not force the knee through a strong knee shield. Switch to a smash pass approach by driving your chest weight into their knee shield while circling your hips to flatten the shield leg against their body. Alternatively, backstep to the opposite side for a reverse half guard pass, or disengage slightly and reset from headquarters position with a different angle such as a long step or toreando pass.",
         "answer_line": "Switch to smash pass or backstep",
         "distractors": {
@@ -333,10 +336,11 @@
           "trap": [
             "Muscle through and get elevated"
           ]
-        }
+        },
+        "id": "c7ef6570"
       },
       {
-        "question": "What is the correct direction of force during the knee slide across the thigh?",
+        "question": "Knee Slice: which way do you drive as the knee crosses their thigh?",
         "answer": "The force direction is diagonal, driving from the near hip toward the far shoulder at approximately forty-five degrees. This angle is critical because a straight-forward drive allows the bottom player to frame directly against your momentum and stall the pass. The diagonal angle slides past their defensive structures and creates the clearing path needed for the knee to cross the centerline and complete the pass to half guard top.",
         "answer_line": "Diagonal, toward far shoulder",
         "distractors": {
@@ -347,10 +351,11 @@
           "trap": [
             "Drive forward with head down"
           ]
-        }
+        },
+        "id": "07b3061a"
       },
       {
-        "question": "Your opponent posts their hand on your hip as you begin the knee slice. How do you respond?",
+        "question": "Knee Slice from Closed Guard, they post a hand on your hip: what now?",
         "answer": "Address the frame immediately rather than trying to power through it. Swim your arm inside their frame to collapse it at the elbow, or shift your angle to make their frame structurally weak by moving off their centerline. Alternatively, pin their framing elbow to their body using your chest weight and then continue the knee slice once the frame is neutralized. Forcing through a strong frame wastes energy and gives them leverage to shrimp.",
         "answer_line": "Kill the frame before slicing",
         "distractors": {
@@ -361,10 +366,11 @@
           "trap": [
             "Post both hands and bull forward"
           ]
-        }
+        },
+        "id": "513808da"
       },
       {
-        "question": "What chain attacks are available if the initial knee slice stalls in half guard?",
+        "question": "Knee Slice stalls in half guard: what can you chain into?",
         "answer": "From half guard top after a stalled knee slice, chain into crossface pressure pass, underhook pass, backstep pass, or switch to a darce choke if the opponent turns into you. You can also retreat to headquarters position and re-enter with a different pass like toreando or long step. The key principle is using the opponent's defensive reaction to select your next attack rather than forcing a single technique repeatedly.",
         "answer_line": "Crossface, underhook, or darce",
         "distractors": {
@@ -375,7 +381,8 @@
           "trap": [
             "Give up the underhook and grind"
           ]
-        }
+        },
+        "id": "20cdaf70"
       },
       {
         "question": "What is the most common reason the knee slice fails from closed guard?",

@@ -411,7 +411,7 @@
         }
       },
       {
-        "question": "What are the essential grips and leg positions for maintaining S Mount control?",
+        "question": "S Mount: where do your legs and hips go to keep control?",
         "answer": "Your near leg extends over their head with foot firmly planted on the mat beyond their far shoulder. Your far leg crosses their torso at chest level, creating a structural barrier. Hands grip their wrist and control the isolated arm - one hand on the wrist, the other securing the elbow or bicep. Your hips must stay glued to their shoulder to eliminate space.",
         "answer_line": "Head leg, chest leg, glued hips",
         "distractors": {
@@ -422,10 +422,11 @@
           "trap": [
             "Release wrist to grip both legs"
           ]
-        }
+        },
+        "id": "a9bdf488"
       },
       {
-        "question": "How do you shut down the primary escape where opponent tries to pull their arm back to their body?",
+        "question": "S Mount, they pull their arm back to their body: how do you stop it?",
         "answer": "Maintain constant two-on-one control of their wrist, keeping their arm extended across your centerline. Drive your hip weight into their shoulder to pin it to the mat. If they start pulling, immediately transition to the armbar finish or switch to a mounted triangle by threading your leg under their chin as they expose the neck.",
         "answer_line": "Keep two-on-one wrist, pin shoulder",
         "distractors": {
@@ -436,10 +437,11 @@
           "trap": [
             "Release wrist to block their hip"
           ]
-        }
+        },
+        "id": "0baa346d"
       },
       {
-        "question": "What grip priorities should you maintain from S Mount top when the opponent is actively defending?",
+        "question": "S Mount top, they're defending: what grip matters most?",
         "answer": "Primary grip is wrist control on the isolated arm - never release this without transitioning to another control. Secondary grip pins their far arm or posts on the mat for base. If attacking armbar, add elbow control with your second hand. The wrist grip is non-negotiable; losing it typically means losing the position or submission opportunity.",
         "answer_line": "Wrist grip primary, never release",
         "distractors": {
@@ -450,10 +452,11 @@
           "trap": [
             "Switch grips to their far arm"
           ]
-        }
+        },
+        "id": "0f3d3b91"
       },
       {
-        "question": "How should you apply pressure from S Mount to drain opponent's energy while maintaining control?",
+        "question": "S Mount: how do you apply pressure to tire them out?",
         "answer": "Drive your hip bone into their shoulder joint, creating constant grinding pressure. Your weight should flow through this hip connection, not through your hands. The perpendicular body angle allows you to apply focused pressure on their shoulder while your legs control their movement. This pressure forces them to carry your weight through their trapped arm, fatiguing them rapidly.",
         "answer_line": "Grind hip bone into their shoulder",
         "distractors": {
@@ -464,10 +467,11 @@
           "trap": [
             "Lean weight onto their chest"
           ]
-        }
+        },
+        "id": "7c8d9e4c"
       },
       {
-        "question": "They hip escape from S Mount bottom and regain space - what stops the full escape?",
+        "question": "S Mount, they hip escape and make space: how do you stop the escape?",
         "answer": "Follow their hip movement by scooting your hips with them, maintaining the hip-to-shoulder connection. Do not chase with your upper body first - lead with hip pressure. If space opens, either complete the armbar immediately before they recover, or abandon S Mount and drop back to standard mount to reset. The worst option is staying in compromised S Mount with space.",
         "answer_line": "Follow with hips, finish or reset",
         "distractors": {
@@ -478,10 +482,11 @@
           "trap": [
             "Stay put and grip harder"
           ]
-        }
+        },
+        "id": "df656d3f"
       },
       {
-        "question": "How do you manage energy expenditure when opponent is actively defending from S Mount bottom?",
+        "question": "S Mount top, they keep defending: how do you save energy?",
         "answer": "Use structural control rather than muscular effort - let your skeletal frame and body weight do the work through proper positioning. Avoid death-gripping the wrist; instead, use body position to make escape mechanically difficult. If they're defending successfully, return to mount to rest rather than burning energy forcing a low-percentage finish. Patient pressure eventually creates openings.",
         "answer_line": "Use structure, reset to mount",
         "distractors": {
@@ -492,10 +497,11 @@
           "trap": [
             "Release position to re-attack"
           ]
-        }
+        },
+        "id": "5907942f"
       },
       {
-        "question": "They free the arm from S Mount but you keep positional control - what do you do next?",
+        "question": "S Mount, they free the arm but you keep position: what next?",
         "answer": "Immediately transition back to standard mount and consolidate control before they can fully escape. Once in mount, reset your grips and wait for another arm isolation opportunity. Do not chase the escaped arm or attempt to re-enter S Mount while unstable. Secure the position first, then look for the next submission opportunity from a position of control.",
         "answer_line": "Return to mount, consolidate first",
         "distractors": {
@@ -506,7 +512,8 @@
           "trap": [
             "Dive for a new submission now"
           ]
-        }
+        },
+        "id": "3c55e0c0"
       }
     ],
     "clips": [

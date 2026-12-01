@@ -56,7 +56,7 @@ description: "How to defend against Triangle Choke Side in BJJ. Recognition, esc
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the most important early defense when you see a side triangle being set up on you?",
+      "name": "Side Triangle being set up on you: what is your key early defense?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The most important early action is immediately retracting your near-side arm before it crosses your own centerline. Pull your elbow tight to your ribs and rotate your shoulder away from your neck to clear the arm from the potential choking position. This eliminates the trapped-arm wedge that the entire side triangle mechanism depends on. Without your arm across your neck, the attacker cannot create the bilateral carotid compression needed for the choke. Every second of delay makes retraction more difficult as the attacker applies increasing chest pressure to pin the arm in place."
@@ -64,7 +64,7 @@ description: "How to defend against Triangle Choke Side in BJJ. Recognition, esc
     },
     {
       "@type": "Question",
-      "name": "You feel lightheaded in a locked side triangle — what is the correct response?",
+      "name": "Side Triangle locked and you feel lightheaded: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "If you feel lightheadedness, this indicates the blood choke is compressing your carotid arteries and you have only seconds before potential unconsciousness. You must tap immediately - do not attempt a heroic last-second escape when blood flow to your brain is already compromised. Tap clearly with your free hand on the attacker's body or the mat, or tap with your feet, or verbally signal. There is no submission worth risking unconsciousness in training. Lightheadedness means the choke is working and your window for safe escape has likely closed. Continuing to fight after lightheadedness begins creates serious risk of going unconscious without warning."
@@ -72,7 +72,7 @@ description: "How to defend against Triangle Choke Side in BJJ. Recognition, esc
     },
     {
       "@type": "Question",
-      "name": "The side triangle is locked but your free arm is uncontrolled — what defensive sequence do you use?",
+      "name": "Side Triangle locked, your free arm is loose: what do you do first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "With the triangle locked but your free arm available, immediately insert your free hand palm-first into the space between your neck and the attacker's inner thigh on the choking side. This wedge prevents full carotid compression and buys you critical time. Next, use that wedged hand to push against their thigh while simultaneously turning your body toward the attacker to disrupt their perpendicular angle. As space opens, begin working your head toward the triangle opening by ducking your chin and pulling your head through. Throughout this sequence, never extend your free arm where the attacker can grab your wrist - keep it working inside the triangle space where it serves as both wedge and escape tool."
@@ -80,7 +80,7 @@ description: "How to defend against Triangle Choke Side in BJJ. Recognition, esc
     },
     {
       "@type": "Question",
-      "name": "How does your body angle to the attacker affect the side triangle, and how should you use that?",
+      "name": "Side Triangle on you: how do you angle your body to weaken it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The side triangle requires the attacker to maintain a perpendicular (90-degree) body angle relative to your torso for optimal bilateral compression. When you turn your body toward the attacker, you reduce this angle toward parallel, which distributes the choking pressure less effectively across your neck. Conversely, turning away can actually increase the perpendicular alignment and help the attacker. Therefore, your defensive body movement should always be toward the attacker - bridging into them, turning your chest toward their hips, and stacking their position. This angular disruption weakens the choke even if you cannot fully escape, buying time for systematic escape work."

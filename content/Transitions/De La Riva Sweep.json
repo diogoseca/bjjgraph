@@ -245,7 +245,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the primary mechanical lever that generates sweeping force in the De La Riva Sweep?",
+        "question": "De La Riva Sweep: what is the main lever that powers it?",
         "answer": "The De La Riva hook (leg wrapped behind opponent's knee from outside) acts as the primary lever. When extended forcefully while maintaining the hook position, it elevates the opponent's leg and disrupts their base, creating the sweeping motion when combined with strategic grip pulls.",
         "answer_line": "DLR hook behind the knee",
         "distractors": {
@@ -256,10 +256,11 @@
           "trap": [
             "Kick straight out with hook"
           ]
-        }
+        },
+        "id": "8be9fa42"
       },
       {
-        "question": "In the De La Riva sweep, why control the sleeve on the same side as your hook?",
+        "question": "De La Riva Sweep: why control the sleeve on your hook side?",
         "answer": "Controlling the sleeve prevents the opponent from posting their hand on that side to block the sweep. Without sleeve control, the opponent can easily base out with their arm, stopping the sweeping motion and maintaining their position. The sleeve grip also provides directional control to pull opponent off-balance.",
         "answer_line": "Stops them posting to block",
         "distractors": {
@@ -270,10 +271,11 @@
           "trap": [
             "Drop the hook, sleeve is enough"
           ]
-        }
+        },
+        "id": "e68cef0b"
       },
       {
-        "question": "They step the hooked leg back to defend your De La Riva sweep. How do you respond?",
+        "question": "De La Riva Sweep, they step the hooked leg back: how do you respond?",
         "answer": "Follow their backward step by extending your body forward and switching to X-Guard, Single Leg X-Guard, or the Kiss of the Dragon back take. Forcing the original sweep against this counter is ineffective and wastes energy; the step back actually feeds their leg into these follow-up entries, so attacking pressure is maintained by flowing rather than resisting.",
         "distractors": {
           "plausible": [
@@ -284,10 +286,11 @@
             "Release hook, stand up"
           ]
         },
-        "answer_line": "Flow to X-Guard or back take"
+        "answer_line": "Flow to X-Guard or back take",
+        "id": "32fdbf5f"
       },
       {
-        "question": "What role does the opposite leg (non-hook leg) play in executing an effective De La Riva Sweep?",
+        "question": "De La Riva Sweep: what does your non-hooking leg do?",
         "answer": "The opposite leg creates crucial framing pressure on the opponent's far hip or knee, preventing them from posting wide with that leg to maintain base. It also controls their rotational movement and can push to enhance the off-balancing effect, working in coordination with the hook and grips to complete the sweep.",
         "answer_line": "Frames the far hip or knee",
         "distractors": {
@@ -298,7 +301,8 @@
           "trap": [
             "Kick it out straight, get passed"
           ]
-        }
+        },
+        "id": "34749a6c"
       },
       {
         "question": "Explain the optimal timing window for initiating the De La Riva Sweep?",
@@ -315,7 +319,7 @@
         "answer_line": "When they commit weight forward"
       },
       {
-        "question": "What are three common transitions if the De La Riva Sweep attempt is countered or fails?",
+        "question": "De La Riva Sweep countered: what are three common follow-ups?",
         "answer": "The three key follow-ups are the Kiss of the Dragon back take, the omoplata, and X-Guard or Single Leg X-Guard. Each answers a specific defense: Kiss of the Dragon when the opponent steps back, omoplata when they post an arm to defend, and X-Guard or Single Leg X when they create distance. Maintaining attacking pressure through these transitions prevents the opponent from consolidating a passing position.",
         "distractors": {
           "plausible": [
@@ -326,10 +330,11 @@
             "Release guard, reset neutral"
           ]
         },
-        "answer_line": "Back take, omoplata, X-Guard"
+        "answer_line": "Back take, omoplata, X-Guard",
+        "id": "39800aff"
       },
       {
-        "question": "Mid De La Riva sweep they strip your collar grip; you keep sleeve and hook. How do you adjust?",
+        "question": "De La Riva Sweep, collar grip stripped: what does that hand grab?",
         "answer": "Without the collar grip, redirect your free hand to grab their far knee or pants at the ankle to prevent them from posting with their far leg. You can also reach behind their near ankle with your free hand to create a two-on-one leg control that makes the sweep even more powerful, essentially trapping their base leg while the hook and sleeve control handle the near side.",
         "answer_line": "Grab far knee or ankle",
         "distractors": {
@@ -340,10 +345,11 @@
           "trap": [
             "Let go of sleeve to re-grip"
           ]
-        }
+        },
+        "id": "7a9c8ebc"
       },
       {
-        "question": "In what direction should the primary sweeping force be applied relative to your opponent's body?",
+        "question": "De La Riva Sweep: what direction does the main sweeping force go?",
         "answer": "The sweeping force should be applied diagonally across the opponent's body, toward the side of the hooked leg and slightly backward. The hook extends to elevate their near leg while the grips pull them laterally and downward in the opposite direction, creating a rotational torque that rolls them over their compromised base. The force vector is not straight sideways but angled to exploit the weakest line of their stance.",
         "answer_line": "Diagonal, toward hook side",
         "distractors": {
@@ -354,10 +360,11 @@
           "trap": [
             "Pull them forward on top"
           ]
-        }
+        },
+        "id": "c49eb936"
       },
       {
-        "question": "They base wide and lower their hips against your DLR sweep. What grip change opens an angle?",
+        "question": "De La Riva Sweep, they base wide and low: how do you change grips?",
         "answer": "Switch your collar grip to a belt grip or reach behind to grab their far pants at the knee. This deeper grip allows you to pull them forward over your body rather than sweeping laterally. Combined with elevating your hips and extending both legs, you can convert to a balloon sweep or waiter sweep that attacks their base from underneath rather than from the side, exploiting the forward direction where their wide base is most vulnerable.",
         "answer_line": "Belt grip, pull forward",
         "distractors": {
@@ -368,10 +375,11 @@
           "trap": [
             "Push their hips down harder"
           ]
-        }
+        },
+        "id": "21d25dc9"
       },
       {
-        "question": "What specific grip configuration gives the highest percentage De La Riva Sweep in gi competition?",
+        "question": "De La Riva Sweep, gi competition: what two grips work best?",
         "answer": "The highest-percentage setup pairs a same-side sleeve grip on the arm of the leg you are hooking with a cross collar grip in the other hand. The sleeve grip eliminates their strongest posting defense while the collar grip controls posture and provides pulling power. This two-grip system creates maximum control because it addresses the upper and lower body simultaneously, giving you leverage at two distant points on their frame.",
         "distractors": {
           "plausible": [
@@ -382,7 +390,8 @@
             "Both collar grips, 2-on-1"
           ]
         },
-        "answer_line": "Same-side sleeve + collar"
+        "answer_line": "Same-side sleeve + collar",
+        "id": "a9637dc1"
       }
     ],
     "safety_considerations": "The De La Riva Sweep should be executed with controlled force to protect both practitioners from injury. When sweeping, be mindful of the rotational torque placed on the opponent's knee from the hook position—avoid jerking or explosive movements that could stress knee ligaments. Ensure training partners understand proper falling technique (breakfalls) before practicing at full speed. The bottom player should maintain awareness of their own knee and ankle positioning in the De La Riva hook to prevent hyperextension injuries. When practicing, start slowly and gradually increase speed as both partners develop familiarity with the technique. Communication is essential, particularly when partner is airborne during sweep completion. Practice on appropriate mat surfaces with adequate padding. If you experience knee or ankle discomfort while in De La Riva Guard, release the position immediately and assess before continuing.",

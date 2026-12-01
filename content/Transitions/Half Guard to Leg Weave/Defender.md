@@ -64,7 +64,7 @@ description: "Half Guard to Leg Weave (defender): The passer's arm connecting yo
     },
     {
       "@type": "Question",
-      "name": "Half Guard to Leg Weave (bottom): How can you support the shield before it folds?",
+      "name": "Leg Weave from bottom: how do you support your shield before it folds?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Maintain a useful knee angle and upper-body frame before the passer folds the legs together."
@@ -72,7 +72,7 @@ description: "Half Guard to Leg Weave (defender): The passer's arm connecting yo
     },
     {
       "@type": "Question",
-      "name": "Half Guard to Leg Weave (bottom): While the weave is loose, how do you regain inside space?",
+      "name": "Leg Weave defense, still loose: how do you regain inside space?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Move the hips and pummel the knee back between the bodies while the weave is still loose."
@@ -80,7 +80,7 @@ description: "Half Guard to Leg Weave (defender): The passer's arm connecting yo
     },
     {
       "@type": "Question",
-      "name": "Half Guard to Leg Weave (bottom): What does a shoulder-line frame help prevent?",
+      "name": "Leg Weave from bottom: what does a shoulder-line frame help prevent?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Prevent the passer from flattening your shoulders while controlling the legs."

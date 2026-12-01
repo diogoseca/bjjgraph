@@ -68,7 +68,7 @@ description: "The top player escapes Dead Orchard by protecting both captured ar
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Escape Dead Orchard Control: what does recognize both-arm capture require?",
+      "name": "Escape Dead Orchard Control: where are your arms when caught?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "You are the top player facing the guard holder. Both of your arms are enclosed by the high leg triangle."
@@ -92,7 +92,7 @@ description: "The top player escapes Dead Orchard by protecting both captured ar
     },
     {
       "@type": "Question",
-      "name": "Escape Dead Orchard Control: what does clear the shoulder line require?",
+      "name": "Escape Dead Orchard Control: how do you clear the shoulder line?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Withdraw the shoulder and elbow together through the opening without pulling against a trapped wrist."

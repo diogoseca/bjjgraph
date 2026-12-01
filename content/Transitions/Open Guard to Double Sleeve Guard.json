@@ -457,7 +457,7 @@
     ],
     "flashcards": [
       {
-        "question": "Why is preventing the first sleeve grip more important than breaking it after establishment?",
+        "question": "Open Guard: why stop their first sleeve grip instead of breaking it?",
         "answer": "The first grip provides the bottom player with a lever to manipulate your posture through diagonal pulling combined with foot pressure. This postural manipulation naturally brings your second arm forward and into gripping range, making the second grip acquisition far easier. By preventing the first grip entirely, you deny the cascading effect that makes bilateral control almost inevitable once the sequence begins.",
         "answer_line": "Stops the grip cascade early",
         "distractors": {
@@ -468,10 +468,11 @@
           "trap": [
             "Fight the grip once it's set"
           ]
-        }
+        },
+        "id": "965fcfc4"
       },
       {
-        "question": "Why does wrist rotation break cuff grips better than pulling straight back?",
+        "question": "Cuff Grip Break: which way do you rotate your wrist?",
         "answer": "Cuff grips with four fingers inside the sleeve opening are strongest against linear pulling forces because the grip wraps around the cylindrical wrist. Wrist rotation toward the opponent's thumb attacks the weakest axis of their grip, where only the thumb opposes the breaking force. Combined with hip movement and stepping, the rotational break uses your entire body against their isolated grip strength rather than matching forearm against forearm.",
         "answer_line": "Rotate toward thumb, weak axis",
         "distractors": {
@@ -482,10 +483,11 @@
           "trap": [
             "Match strength, pull straight back"
           ]
-        }
+        },
+        "id": "30cc944b"
       },
       {
-        "question": "They have one sleeve and are pulling you diagonally for the second: what is your priority?",
+        "question": "Open Guard, they hold one sleeve and pull diagonally: what first?",
         "answer": "Your immediate priority is preventing the postural break rather than fighting the grip directly. Widen your base, sit your hips back, and engage your core to resist the diagonal pull. Post your free hand on the mat briefly if needed to maintain balance. Once your posture is stabilized, address the grip using wrist rotation while the opponent's diagonal force strategy has been neutralized. Fighting the grip while your posture is compromised leads to worse positions.",
         "answer_line": "Stabilize posture before gripping",
         "distractors": {
@@ -496,10 +498,11 @@
           "trap": [
             "Extend arms to fight the grip"
           ]
-        }
+        },
+        "id": "37d757c2"
       },
       {
-        "question": "How should you exploit the moment when your opponent reaches for your second sleeve?",
+        "question": "Open Guard, they reach for your second sleeve: how do you punish it?",
         "answer": "When the opponent reaches for your second sleeve, they momentarily have only one hand contributing to guard retention and one foot may come off your hip to create the extending angle. This creates a passing window. Drive forward aggressively toward the side of their reaching arm, using their overextension against them. Their reaching arm cannot defend the pass and their compromised foot positioning reduces their ability to retain guard. This is the highest-percentage moment for passing during the entire double sleeve establishment sequence.",
         "answer_line": "Drive pass toward reaching arm",
         "distractors": {
@@ -510,7 +513,8 @@
           "trap": [
             "Wait for them to finish gripping"
           ]
-        }
+        },
+        "id": "7bf0c187"
       }
     ],
     "training_progressions": [

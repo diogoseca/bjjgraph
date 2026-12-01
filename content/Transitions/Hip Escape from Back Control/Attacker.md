@@ -80,7 +80,7 @@ description: "Master executing the hip escape from back control bottom in BJJ. D
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the optimal timing window for initiating the hip escape from back control?",
+      "name": "Back Escape: when is the best time to start your hip escape?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The optimal timing window occurs when the opponent transitions between attacks, specifically when they release or adjust their seatbelt grip to attempt a choke entry or when they readjust hook placement. During these transitions, their control is momentarily reduced as they shift focus from maintenance to offense. You should also look for moments when the opponent shifts their weight to one side, as this creates a natural opening on the opposite side for your hip escape direction."
@@ -88,7 +88,7 @@ description: "Master executing the hip escape from back control bottom in BJJ. D
     },
     {
       "@type": "Question",
-      "name": "In back escapes, why rotate toward the underhook side rather than the over-hook side?",
+      "name": "Back Escape: which side do you rotate toward?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Escaping toward the underhook side reduces the opponent's choke leverage because you are turning away from the arm that crosses your neck. When you turn toward the over-hook (choking arm) side, you feed your neck deeper into their arm, tightening any choke attempt and making submission nearly unavoidable. The underhook side also provides a natural frame angle because the opponent's underhook arm is positioned to push you away rather than pull you in, creating mechanical advantage for your rotation."
@@ -96,7 +96,7 @@ description: "Master executing the hip escape from back control bottom in BJJ. D
     },
     {
       "@type": "Question",
-      "name": "What is the most critical hip movement in the hip escape from back control?",
+      "name": "Back Escape: what is the most important hip movement?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The controlled hip scoot downward is the most critical movement, where you slide your hips incrementally toward the opponent's feet in two-to-three-inch movements. This scooting motion progressively positions your hips below the opponent's hook placement, degrading their leg control without creating the rebound effect that explosive bridging causes. Each scoot must be maintained by a forearm frame to prevent the opponent from following. The cumulative effect of multiple small scoots creates enough separation to clear hooks and begin rotation."
@@ -104,7 +104,7 @@ description: "Master executing the hip escape from back control bottom in BJJ. D
     },
     {
       "@type": "Question",
-      "name": "Your opponent tightens a body triangle as you start hip scooting; how do you adjust the escape?",
+      "name": "Back Escape, body triangle tightens as you scoot: how do you adjust?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Against a body triangle, you must first address the triangle lock before standard hook removal applies. Turn your body toward the side where the triangle locks (the crossing ankle side) to reduce the squeeze pressure on your ribs and create an angle that loosens the triangle configuration. Once the squeeze is reduced, work to push their top foot past the lock point using your hands. Only after the body triangle is broken can you resume the standard hip escape scooting sequence against what are now standard hooks."
@@ -112,7 +112,7 @@ description: "Master executing the hip escape from back control bottom in BJJ. D
     },
     {
       "@type": "Question",
-      "name": "What grip control must you maintain on the opponent's choking arm throughout the escape?",
+      "name": "Back Escape: what grip control do you keep on their choking arm?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "You must maintain two-on-one grip control on the opponent's over-hook (choking) arm throughout the neck defense and seatbelt stripping phases. Both hands grip their wrist and forearm, pulling the arm below your chin line. During the hip scooting phase, you can transition to one hand controlling their wrist while your other hand establishes the frame against their hip, but you should never release grip control on the choking arm entirely until your hips are below their hooks and the rotation has begun. Even during rotation, maintain chin tuck as the final line of defense."
@@ -120,7 +120,7 @@ description: "Master executing the hip escape from back control bottom in BJJ. D
     },
     {
       "@type": "Question",
-      "name": "What direction of force should your frame apply against the opponent's hip during the escape?",
+      "name": "Back Escape: which way should your frame push on their hip?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Your forearm frame should apply force diagonally away from you and slightly upward against the opponent's hip bone or upper thigh. This angle serves two purposes: it prevents them from following your downward hip scooting by creating a physical barrier, and it slightly lifts their hip which loosens their hook placement. The frame should use skeletal structure rather than muscular effort, with your forearm bone creating a rigid strut between your body and theirs. Avoid pushing straight back, as this is easily overcome and does not address the hook control angle."

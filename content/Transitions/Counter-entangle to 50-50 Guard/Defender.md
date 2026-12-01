@@ -56,7 +56,7 @@ description: "How to defend against Counter-entangle to 50-50 Guard in BJJ. Reco
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest recognition cue that your opponent is setting up the counter-entangle to 50-50?",
+      "name": "Counter-entangle to 50-50: what is your earliest warning sign?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is when your opponent retracts their free leg from your hip frame and brings their knee toward their chest. This coiling motion is the preparation phase for threading. Combined with their hips beginning to rotate toward you (rather than away), this is a near-certain indicator of an imminent counter-entangle attempt. Reacting at this stage gives you maximum time to block or advance position."
@@ -64,7 +64,7 @@ description: "How to defend against Counter-entangle to 50-50 Guard in BJJ. Reco
     },
     {
       "@type": "Question",
-      "name": "Your opponent has already threaded their leg halfway through - is it too late to prevent 50-50?",
+      "name": "50-50 entry, their leg is halfway through: how do you stop it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Not necessarily, but your options narrow significantly. Use your free hand to grip their threading leg at the ankle and push it back out before they lock ankles. Simultaneously drive your hips forward to reduce the space they need to complete the configuration. If their leg is past the halfway point with strong hip rotation, your best option shifts to immediately attacking the heel hook while their heel is exposed during rotation, or accelerating to Saddle before they secure the ankle lock."
@@ -72,7 +72,7 @@ description: "How to defend against Counter-entangle to 50-50 Guard in BJJ. Reco
     },
     {
       "@type": "Question",
-      "name": "Why is accelerating to Saddle an effective response to the counter-entangle threat?",
+      "name": "Counter-entangle to 50-50: why does jumping to Saddle stop it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Saddle position eliminates the counter-entangle option entirely because of its perpendicular alignment and tighter leg configuration. In Saddle, the opponent's free leg cannot thread between your legs due to the figure-four structure and your hip positioning across their body. Additionally, the opponent's hip rotation toward you during the counter-entangle setup actually assists your Saddle entry angle, making their offensive movement work against them."
@@ -80,7 +80,7 @@ description: "How to defend against Counter-entangle to 50-50 Guard in BJJ. Reco
     },
     {
       "@type": "Question",
-      "name": "How should you adjust your hip pressure when you detect a counter-entangle attempt?",
+      "name": "Counter-entangle to 50-50, you spot it: what do your hips do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Increase your hip pressure by driving forward into the opponent's trapped leg. This serves dual purposes: it reduces the space between your legs that the opponent needs for threading, and it pins their hips making the rotational movement needed for the counter-entangle more difficult. Never reduce hip pressure in response to a counter-entangle threat, as this creates the exact transitional window the technique requires to succeed."
@@ -88,7 +88,7 @@ description: "How to defend against Counter-entangle to 50-50 Guard in BJJ. Reco
     },
     {
       "@type": "Question",
-      "name": "What should you do immediately after successfully blocking a counter-entangle attempt?",
+      "name": "Counter-entangle to 50-50, you block it: what do you do next?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Capitalize on the failed attempt by immediately advancing your position. The opponent's free leg is now in a compromised position after the blocked threading motion, meaning their primary defensive frame is gone. Use this window to advance to Saddle, tighten your Leg Knot control, or attack a submission. Do not simply return to the status quo, as the opponent will attempt the counter-entangle again once they re-establish their free leg frame."

@@ -74,7 +74,7 @@ description: "How to execute Arm Drag to Back in BJJ. Attacking perspective with
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why is it critical to coordinate the arm drag with hip movement rather than just pulling the arm?",
+      "name": "Arm Drag: what must go with the arm pull to make it work?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The hip movement away from the dragged arm creates the angle necessary to move perpendicular to the opponent's body. Without this angle creation, you remain directly in front of the opponent where they can easily recover or counter. The hip escape generates the momentum needed to circle behind them and also prevents you from being pulled into their guard if they counter by sitting back. The arm pull alone cannot create the angular displacement required for back access."
@@ -82,7 +82,7 @@ description: "How to execute Arm Drag to Back in BJJ. Attacking perspective with
     },
     {
       "@type": "Question",
-      "name": "Your opponent posts their far hand on the mat as you begin the drag - how do you adjust?",
+      "name": "Arm Drag, they post the far hand as you start: how do you adjust?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The far hand post means they are defending the angle but committing weight to one side. Continue your rotation and use your butterfly hook on the posting side to elevate that hip, disrupting their base. Alternatively, switch your circling direction and attack the space behind their posting arm. Their post creates a fixed point you can use as a pivot rather than an obstacle. If they post very strongly, transition to a front headlock or snap-down to break their post before resuming the back take."
@@ -90,7 +90,7 @@ description: "How to execute Arm Drag to Back in BJJ. Attacking perspective with
     },
     {
       "@type": "Question",
-      "name": "What is the optimal timing window for initiating the arm drag from butterfly guard?",
+      "name": "Butterfly arm drag: when is the best moment to start it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The optimal window is when the opponent's weight shifts forward, whether pressuring into your guard, reaching for grips, or setting up a pass. Forward weight commitment means their arms are extended and available for gripping, and their base is vulnerable to being pulled off-center. The moment just after they establish a grip on your collar or sleeve is particularly effective because their hand is occupied and they cannot retract quickly enough to defend the drag."
@@ -98,7 +98,7 @@ description: "How to execute Arm Drag to Back in BJJ. Attacking perspective with
     },
     {
       "@type": "Question",
-      "name": "What grip configuration must exist before you can execute the arm drag?",
+      "name": "Butterfly arm drag: what two grips do you need before you drag?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "You need a two-point grip: a same-side wrist grip in a C-grip or monkey grip, plus a cross-side grip on their triceps, lat, or upper arm. The wrist grip provides directional control to pull the arm across their centerline, while the triceps grip provides the pushing force that accelerates the arm across their body. Without both grip points, the drag lacks the mechanical advantage to turn their shoulders and create the angle. In gi, the collar can substitute for the triceps grip."
@@ -106,7 +106,7 @@ description: "How to execute Arm Drag to Back in BJJ. Attacking perspective with
     },
     {
       "@type": "Question",
-      "name": "How should you respond if the opponent whizzers your dragging arm immediately?",
+      "name": "Arm Drag, they whizzer your dragging arm right away: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The whizzer actually creates new opportunities rather than shutting down the attack. Switch to a duck under by diving under their whizzer arm to access the opposite side back take. Their whizzer commits their weight forward and creates a fixed contact point you can rotate around. Alternatively, if they whizzer high, use your butterfly hooks to elevate them off their base since their whizzer arm is occupied and cannot post. The key is never fighting the whizzer directly but using it as leverage for alternative attacks."

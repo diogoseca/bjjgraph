@@ -64,7 +64,7 @@ description: "How to defend against the transition to feet on hips guard in BJJ.
     },
     {
       "@type": "Question",
-      "name": "Why is preemptive ankle control the highest-percentage defensive option against this transition?",
+      "name": "Feet on Hips entry: why is early ankle control your best defense?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Preemptive ankle control defeats the transition at its source by preventing foot placement entirely. When you control both ankles, the bottom player cannot place their feet on your hips regardless of their hip elevation or grip fighting. This gives you complete control over their leg positioning and immediately opens passing opportunities (toreando by redirecting legs to one side, stack pass by driving legs over their head). No other defensive option provides this level of complete neutralization because all other options allow feet to at least partially contact the hips."
@@ -72,7 +72,7 @@ description: "How to defend against the transition to feet on hips guard in BJJ.
     },
     {
       "@type": "Question",
-      "name": "Their feet just landed on your hips with no grips yet: how do you use that window?",
+      "name": "Feet on Hips just set, no grips yet: how do you use that window?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "This half-second window between foot placement and grip establishment is your best opportunity for an aggressive response. The frames are structurally incomplete because the bottom player cannot coordinate push-pull forces without grips—their feet push but nothing pulls. Drive forward explosively with your weight low and inside their feet to collapse the unsupported frames, or immediately grab both ankles and redirect their legs to one side for a toreando pass. This window closes the moment they secure a sleeve or collar grip, so immediate action is essential."
@@ -80,7 +80,7 @@ description: "How to defend against the transition to feet on hips guard in BJJ.
     },
     {
       "@type": "Question",
-      "name": "How does an existing collar grip change your defense against feet on hips?",
+      "name": "Feet on Hips, they already hold your collar: what do you do first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "A pre-existing collar grip means the bottom player can immediately coordinate push-pull forces once feet land. Strip the collar grip first before addressing the foot placement—use a two-on-one grip break on their collar hand while stepping back to deny hip access. If the collar grip cannot be broken quickly, accept that aggressive forward pressure is too dangerous (the collar grip enables sweep setups) and instead focus on lateral movement and ankle control to prevent bilateral frame establishment. Address the grip problem before the feet problem because the grip is what makes the feet dangerous."
@@ -88,7 +88,7 @@ description: "How to defend against the transition to feet on hips guard in BJJ.
     },
     {
       "@type": "Question",
-      "name": "What stops the bottom player from tracking your lateral movement by hip walking?",
+      "name": "Feet on Hips, you circle: what stops their hip walk from tracking you?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Move faster than they can hip-walk by taking large lateral steps rather than small shuffles, and change direction unpredictably rather than circling in one direction continuously. Pair your lateral movement with downward pressure on their near-side knee or ankle to pin their hip mobility on one side. If you can control one ankle while circling, they can only track you with one foot, which creates the asymmetric frame you need for a passing angle. The key is combining lateral movement with grip control—movement alone is matched by their hip walking, but movement plus an anchor point on their legs creates genuine angle advantage."

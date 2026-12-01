@@ -274,7 +274,7 @@
         "answer_line": "Near shoulder frame, far hip frame"
       },
       {
-        "question": "Your frames collapse as they drive forward during your leg drag escape — what adjustment?",
+        "question": "Leg Drag escape, they drive in and your frames collapse: what now?",
         "answer": "When frames collapse, do not continue the shrimp escape attempt. Instead, immediately turn into your opponent and fight aggressively for an underhook on the side they're driving. Accept transitioning to half guard rather than losing the position entirely. The frame collapse indicates the escape window has closed.",
         "answer_line": "Turn in, fight for underhook",
         "distractors": {
@@ -285,7 +285,8 @@
           "trap": [
             "Bridge and roll belly-down"
           ]
-        }
+        },
+        "id": "ca41b0ed"
       },
       {
         "question": "When is the best time to attempt Frame and Shrimp to Guard?",
@@ -302,7 +303,7 @@
         }
       },
       {
-        "question": "Why must you keep your shoulders flat rather than turning away during the shrimp?",
+        "question": "Leg Drag escape: why keep your shoulders flat as you shrimp?",
         "answer": "Turning your shoulders away exposes your back for an easy back take—opponent simply follows your rotation and inserts hooks. The shrimp should move your hips laterally while your chest stays facing the ceiling. This maintains your frame integrity and prevents the more dangerous back control position.",
         "answer_line": "Prevents back exposure",
         "distractors": {
@@ -313,10 +314,11 @@
           "trap": [
             "Turn shoulders to create space"
           ]
-        }
+        },
+        "id": "be05507f"
       },
       {
-        "question": "Your shrimp made space but they keep the leg drag — what's your response?",
+        "question": "Leg Drag, your shrimp made space but they stay on it: what next?",
         "answer": "Chain multiple shrimps in the same direction, each building more separation. Alternatively, suddenly switch shrimping direction to catch opponent off-balance as they commit to following one direction. Re-establish frames after each shrimp and continue until sufficient space exists for leg extraction.",
         "answer_line": "Chain shrimps, or switch direction",
         "distractors": {
@@ -327,10 +329,11 @@
           "trap": [
             "Turn away to run out the back"
           ]
-        }
+        },
+        "id": "cc2d58a0"
       },
       {
-        "question": "What is the correct direction of force when extracting your trapped leg?",
+        "question": "Leg Drag escape: which way do you pull your trapped leg free?",
         "answer": "Pull your knee in a circular path toward your chest, not straight back. The knee travels through the space created by your hip escape, following a curved trajectory. Attempting to pull straight back works against opponent's grip and body weight, making extraction impossible.",
         "answer_line": "Circular path toward chest",
         "distractors": {
@@ -341,7 +344,8 @@
           "trap": [
             "Straighten leg, roll belly-down"
           ]
-        }
+        },
+        "id": "07251e2e"
       },
       {
         "question": "How do you maintain frame efficiency without exhausting yourself?",
@@ -358,7 +362,7 @@
         }
       },
       {
-        "question": "They drop the leg drag and move to side control during your escape — success or failure?",
+        "question": "Leg Drag escape, they move to side control: how did your escape go?",
         "answer": "This is a success—the leg drag threat is removed. Immediately capitalize by inserting a knee shield or continuing your hip escape to establish guard before they consolidate side control. Your escape forced them to abandon the leg drag, achieving your primary objective of removing that specific control.",
         "answer_line": "Success — leg drag removed",
         "distractors": {
@@ -369,10 +373,11 @@
           "trap": [
             "Flatten out and wait to breathe"
           ]
-        }
+        },
+        "id": "2f6fb44e"
       },
       {
-        "question": "What grip on your trapped leg should you prioritize breaking before attempting the shrimp?",
+        "question": "Leg Drag bottom, before you shrimp: what grip do you break first?",
         "answer": "Prioritize breaking or reducing opponent's control on your near-side hip and pants grip, as this is the anchor that keeps your leg pinned across your body. Use your far-side hand to push their grip hand toward their centerline while simultaneously framing their shoulder with your near-side arm. You do not need to fully break the grip—reducing its effectiveness enough to allow your shrimp to generate separation is sufficient.",
         "answer_line": "Near-side hip and pants grip",
         "distractors": {
@@ -383,10 +388,11 @@
           "trap": [
             "Two hands on wrist, no frames"
           ]
-        }
+        },
+        "id": "8790141c"
       },
       {
-        "question": "How does the direction of your shrimp differ from a standard side control hip escape?",
+        "question": "Leg Drag bottom: which way do you shrimp to escape?",
         "answer": "You shrimp at roughly 45 degrees away and slightly toward your trapped-leg side, rather than directly away as in side control. This angled shrimp accounts for the crossed-leg configuration of the leg drag, creating space specifically along the line where your leg is pinned and along the path your knee needs to travel for extraction.",
         "distractors": {
           "plausible": [
@@ -397,7 +403,8 @@
             "Roll to knees under their weight"
           ]
         },
-        "answer_line": "45° toward trapped-leg side"
+        "answer_line": "45° toward trapped-leg side",
+        "id": "8712bf18"
       }
     ],
     "safety_considerations": "Frame and Shrimp to Guard is a relatively low-risk defensive technique, but proper execution is important to prevent injury. Avoid explosive movements when cold—always warm up hip flexors, lower back, and shoulders before drilling. When practicing with partners, communicate about frame pressure intensity to prevent shoulder or rib injuries from overly aggressive framing. The shrimping motion should not strain your lower back if performed correctly; if you feel back pain, check that you're using leg drive rather than back extension. During drilling, tap or verbally indicate if partner's leg drag control creates uncomfortable knee or hip pressure before attempting escape.",

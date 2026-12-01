@@ -74,7 +74,7 @@ description: "Complete guide to finishing the triangle choke from triangle contr
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What anatomical structures does the triangle choke from triangle control primarily attack?",
+      "name": "Triangle Choke: what does it mainly attack?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The triangle choke primarily attacks both carotid arteries through bilateral compression. The choking leg's thigh compresses one carotid artery while the shin and the opponent's own trapped arm compress the other. This creates a blood choke that restricts cerebral blood flow, producing unconsciousness in 4-8 seconds of sustained arterial occlusion. The brachial plexus may also experience secondary compression."
@@ -82,7 +82,7 @@ description: "Complete guide to finishing the triangle choke from triangle contr
     },
     {
       "@type": "Question",
-      "name": "Why is cutting the angle to 30-45 degrees essential before applying the finishing squeeze?",
+      "name": "Triangle: why cut a 30-45 degree angle before the finishing squeeze?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Without the proper angle, the thigh and shin compress the trachea (windpipe) rather than the carotid arteries, creating a slow air choke instead of a fast blood choke. At 30-45 degrees with the choking leg's knee pointing toward the trapped shoulder, the compression geometry aligns with both carotid arteries simultaneously, creating efficient bilateral occlusion that produces a tap far more quickly and reliably."
@@ -90,7 +90,7 @@ description: "Complete guide to finishing the triangle choke from triangle contr
     },
     {
       "@type": "Question",
-      "name": "Your opponent postures up in your locked triangle: what adjustment prevents the escape?",
+      "name": "Locked Triangle, they posture up: how do you stop the escape?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately increase downward pulling force on the back of their head with both hands while simultaneously elevating your hips to maintain the compression angle. If they achieve partial posture despite this, transition to the armbar by controlling their isolated arm and swinging your leg over their face. The posture recovery actually exposes the arm for the armbar, turning their defense into your next attack opportunity."
@@ -98,7 +98,7 @@ description: "Complete guide to finishing the triangle choke from triangle contr
     },
     {
       "@type": "Question",
-      "name": "What role does the opponent's trapped arm play in the finishing mechanics of the triangle choke?",
+      "name": "Triangle finish: what does their trapped arm do to the choke?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The trapped arm functions as an internal wedge that amplifies carotid compression from inside the triangle. When pulled diagonally across the opponent's own neck toward the attacker's opposite hip, the forearm presses against the carotid artery on the side not covered by the choking leg's thigh. This means the opponent's own limb contributes to the choking pressure, making the submission significantly tighter without requiring additional leg force."
@@ -106,7 +106,7 @@ description: "Complete guide to finishing the triangle choke from triangle contr
     },
     {
       "@type": "Question",
-      "name": "How does hip elevation change the pressure dynamics of the triangle choke finish?",
+      "name": "Triangle finish: how do you use your hips to add choke pressure?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Hip elevation transforms the pressure from a horizontal squeeze into a combination of horizontal squeeze plus a downward force vector. By bridging the hips upward using the upper back as a base, the attacker drives the thigh and shin downward into the neck while simultaneously squeezing inward. This creates opposing forces—hips pushing up, hands pulling the head down—that compress the neck from multiple angles, increasing finishing effectiveness by approximately 40% compared to a flat squeeze alone."
@@ -114,7 +114,7 @@ description: "Complete guide to finishing the triangle choke from triangle contr
     },
     {
       "@type": "Question",
-      "name": "What signs show a partner is losing consciousness in your triangle, and what must you do?",
+      "name": "Triangle, your partner may be passing out: what must you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Signs include sudden loss of resistance or going limp, changes in skin color (face turning red or purple), gurgling sounds, eyes rolling back, or any unusual cessation of defensive movement. You must release the triangle immediately by uncrossing ankles, removing all leg pressure, and releasing grips. Check consciousness and breathing, place them in recovery position if unconscious, elevate their legs, and alert the instructor immediately. Never assume they are still fighting—treat any ambiguous signal as a tap."

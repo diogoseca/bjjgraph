@@ -50,7 +50,7 @@ description: "How to defend against the Mount Escape to Half Guard Back Take cha
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why is crossface the first priority after your mount is escaped to half guard?",
+      "name": "Mount escaped to Half Guard: what does an early crossface achieve?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The crossface serves two critical functions: it prevents the opponent from establishing the underhook by controlling their head and shoulder position, and it flattens their posture which makes the come-up phase of the back take impossible. Without crossface, the opponent can freely swim the underhook and begin rising to your hip. The crossface must be established in the same motion as the mount escape recovery—not as a separate action after settling."
@@ -58,7 +58,7 @@ description: "How to defend against the Mount Escape to Half Guard Back Take cha
     },
     {
       "@type": "Question",
-      "name": "How do you recognize when the opponent is baiting your leg extraction for a back take?",
+      "name": "Half Guard top: what shows your leg pull is bait for a back take?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Key indicators: their half guard control feels intentionally loose rather than defensive, they have a deep underhook established with their head driving toward your armpit, and their body is angled toward your side rather than flat on their back. A defensive half guard player would be framing, fighting grips, and maintaining tight half guard—the opposite of what the back take chain requires. When you sense these indicators, slow down and consolidate rather than extracting."
@@ -66,7 +66,7 @@ description: "How to defend against the Mount Escape to Half Guard Back Take cha
     },
     {
       "@type": "Question",
-      "name": "Defending the half guard back take, what mechanics stop their come-up as you extract your leg?",
+      "name": "Half Guard Back Take, you free your leg: what stops their come-up?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Drive your shoulder and chest weight forward into the opponent as you extract, keeping your hips low and heavy rather than lifting upward. Your crossface arm should maintain constant pressure across their jaw, turning their head away from the underhook side and breaking their spinal alignment. Post your free leg wide with the knee angled outward to create a stable base that resists their upward drive. The combined effect of forward pressure, head control, and wide base eliminates the space corridor they need to rise to your hip."
@@ -74,7 +74,7 @@ description: "How to defend against the Mount Escape to Half Guard Back Take cha
     },
     {
       "@type": "Question",
-      "name": "You feel them coming up on the underhook as you extract your leg: what is the counter?",
+      "name": "Half Guard leg pull, they come up on the underhook: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Stop the extraction immediately and drive your shoulder into them with a hard crossface, sprawling your hips back and down to create downward pressure. If they have already risen partially, use a whizzer (overhook) on their underhook arm and drive them back to the mat by circling toward their head. The whizzer counters the underhook directly and can be used to spin them back flat. If they are too far into the come-up for the whizzer to work, abandon the half guard entirely and re-mount by stepping your free leg over their hip while they are still transitioning."
@@ -82,7 +82,7 @@ description: "How to defend against the Mount Escape to Half Guard Back Take cha
     },
     {
       "@type": "Question",
-      "name": "Why is settling for half guard top sometimes better than fighting to keep the mount?",
+      "name": "Losing Mount: what makes settling for Half Guard top worth it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Half guard top with a strong crossface and underhook denial is a stable, low-risk position where you maintain clear passing pathways and the opponent has limited offensive options. Attempting to re-mount or aggressively extracting against an opponent with a deep underhook and back take setup carries significant risk of giving up back control—the worst possible outcome. By accepting half guard top and passing methodically, you trade a small positional concession for complete elimination of the back take threat. The scoring math supports this: losing mount costs no points if you already scored them, but giving up the back costs four points."

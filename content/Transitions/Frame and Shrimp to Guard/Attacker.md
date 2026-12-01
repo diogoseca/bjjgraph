@@ -92,7 +92,7 @@ description: "How to execute Frame and Shrimp to Guard in BJJ. Attacking perspec
     },
     {
       "@type": "Question",
-      "name": "Your frames collapse as they drive forward during your leg drag escape — what adjustment?",
+      "name": "Leg Drag escape, they drive in and your frames collapse: what now?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When frames collapse, do not continue the shrimp escape attempt. Instead, immediately turn into your opponent and fight aggressively for an underhook on the side they're driving. Accept transitioning to half guard rather than losing the position entirely. The frame collapse indicates the escape window has closed."
@@ -108,7 +108,7 @@ description: "How to execute Frame and Shrimp to Guard in BJJ. Attacking perspec
     },
     {
       "@type": "Question",
-      "name": "Why must you keep your shoulders flat rather than turning away during the shrimp?",
+      "name": "Leg Drag escape: why keep your shoulders flat as you shrimp?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Turning your shoulders away exposes your back for an easy back take—opponent simply follows your rotation and inserts hooks. The shrimp should move your hips laterally while your chest stays facing the ceiling. This maintains your frame integrity and prevents the more dangerous back control position."
