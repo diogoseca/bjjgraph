@@ -222,7 +222,7 @@ Strategically, the defender must recognize the difference between early-phase de
 
 </div>
 
-<div class="film-clip">
+<div class="film-clip film-clip--vertical">
 
 ![](https://www.youtube.com/watch?v=kNdKfUdgO4I)
 

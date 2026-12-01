@@ -242,7 +242,7 @@ Defensive hierarchy follows a strict sequence: prevent arm isolation first, disr
 
 </div>
 
-<div class="film-clip">
+<div class="film-clip film-clip--vertical">
 
 ![](https://www.youtube.com/watch?v=kNdKfUdgO4I)
 

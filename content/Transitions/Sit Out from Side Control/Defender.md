@@ -175,7 +175,7 @@ As the top player in side control, defending against the sit-out requires recogn
 <p class="section-subtitle">Watch Sit Out from Side Control (Defender) in action — curated instructionals</p>
 
 
-<div class="film-clip">
+<div class="film-clip film-clip--vertical">
 
 ![](https://www.youtube.com/watch?v=Xft_S7G_yeo)
 

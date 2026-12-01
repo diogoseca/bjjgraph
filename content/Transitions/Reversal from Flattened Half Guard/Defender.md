@@ -183,7 +183,7 @@ As the defender against this reversal, you are the top player in flattened half 
 <p class="section-subtitle">Watch Reversal from Flattened Half Guard (Defender) in action — curated instructionals</p>
 
 
-<div class="film-clip">
+<div class="film-clip film-clip--vertical">
 
 ![](https://www.youtube.com/watch?v=dOdO6xJ-TcU)
 
