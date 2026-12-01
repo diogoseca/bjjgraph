@@ -2,61 +2,91 @@
 // the site's own middleware in it: `onRequest = withAllowance(withRedirects(table))`, so it sees
 // every request first and `next()` is site/agent-response.mjs exactly as before. It stays ONE
 // function (not a Pages middleware array) so tests/redirect_fallback_bundle.test.mjs still calls
-// the bundled entry the way Pages does.
+// the bundled entry the way Pages does (and, with the hold on, proves this module is wired there).
 //
 // OFF UNLESS `METER_HOLD` IS "on". Off, `allowance` returns `context.next()` itself: the same
 // Response object the site serves today, with no store read, no subrequest and no log line
-// (tests/allowance_edge.test.mjs proves all three). Turning it on is a Pages variable, the
-// owner's word.
+// (tests/allowance_edge.test.mjs proves all three). Turning it on is a Pages variable.
 //
-// ON, for a GET of a Positions, Transitions or Submissions article, one verdict per response:
+// ON, for a GET of a Positions, Transitions or Submissions article that the site serves as HTML,
+// one verdict per response:
+//   · A PREFETCH is never counted and never served: a request whose `Sec-Purpose`, `Purpose` or
+//     `X-Purpose` says prefetch, prerender or preview, or whose `X-Moz` says prefetch, gets 503
+//     with `no-store`, so the browser loads the page for real if the reader opens it.
 //   · FREE (served whole, counted nowhere) when the app says so on its own fetch: the page's
 //     questions are answered, it was reached by a move in a roll, or the device opened it already
 //     this month (`X-Bjj-Free`). A navigation carries no such header, and one that claims to be a
 //     navigation is never read for it.
 //   · A VERIFIED search crawler gets the whole article: its address must fall in the ranges its
-//     engine publishes, or (other engines) pass a reverse and forward DNS check. A user-agent
-//     alone verifies nothing.
+//     engine publishes, or (engines without published ranges) pass a reverse and forward DNS
+//     check of at most three names. A user-agent alone verifies nothing. Ranges that cannot be
+//     fetched in time fail open (whole); a DNS check that fails or times out is a PERSON.
 //   · SIGNED IN (the app's fetch carries the reader's token): the database decides
-//     (supabase/allowance_v1.sql, `open_page`), counted on the account.
+//     (supabase/allowance_v1.sql, `open_page`), counted on the account. 401 and 403 mean "not
+//     signed in" (the visitor's count follows); a 400 with SQLSTATE 22023 means "not a counted
+//     page" (served whole, counted nowhere); anything else fails open and is noted.
 //   · SIGNED OUT: the device's own count, when the app sends it (`X-Bjj-Device: used=N`, which can
 //     only ever restrict), then the network's: distinct new pages per network per UTC month,
-//     limit METER_VISITOR_LIMIT × METER_NET_FACTOR. The network is the address (IPv4) or its /64
-//     (IPv6), stored only as an HMAC with a random salt minted per month and dropped with that
-//     month, so last month's codes can be linked to nothing. The address itself is never stored
-//     and never logged.
-// Past the allowance the article is HELD BACK: the response carries the page's head (minus the
-// structured data that repeats the article: FAQ and step lists), the title, the article's
-// opening paragraph and a short panel; it is never cached (`private, no-store`). A whole
-// response stays reusable by this browser for five minutes (`private, max-age=300`). Every
-// metered response says what was decided in `X-Bjj-Allowance`, which the app follows. While the
-// hold is on, every article carries the paywalled-content markup the search engines document
-// (`isAccessibleForFree: false`, `hasPart` → `.bjj-metered`).
+//     limit METER_VISITOR_LIMIT × METER_NET_FACTOR, admitted by ONE conditional insert, so the
+//     limit holds exactly under concurrency. The network is the address (IPv4) or its /64 (IPv6),
+//     stored only as an HMAC with a random salt minted per month; a new month drops every EARLIER
+//     month's table and salt (never the current one, never a later one), so last month's codes can
+//     be linked to nothing. The address itself is never stored and never logged.
+// Past the allowance the article is HELD BACK: the response keeps the page's head minus every
+// structured-data block but the organisation and the breadcrumb (its short search description
+// stays), the title, the article's opening paragraph and a short panel; the table of contents
+// (outside the article) is emptied, the inline graph slice (with the page's flashcards) is
+// dropped, and so is the pointer to the page's plain-text twin. It is never cached
+// (`private, no-store`). A whole response stays reusable by this browser for five minutes
+// (`private, max-age=300`). Every metered response says what was decided in `X-Bjj-Allowance`,
+// which the app follows. While the hold is on, every article carries the paywalled-content markup
+// the search engines document (`isAccessibleForFree: false`, `hasPart` → `.bjj-metered`).
 //
-// FAIL OPEN, every case: a store that cannot be read or written in time, a database that does
-// not answer, ranges that cannot be fetched, a page whose article cannot be found exactly once:
-// the page is served whole, and the header says `state=unknown` where nothing was decided.
+// CACHING. Every metered answer is `private`, and site/agent-response.mjs keeps the CDN at
+// no-store, so a per-reader answer never reaches another reader. `Vary` carries only `accept`:
+// that is safe ONLY while both hold, so never make a whole page `public`. scripts/
+// check_headers_cache.py reads `functions/` only, so it does not see these values; they differ
+// from `_headers`'s page tier on purpose (a per-reader answer must be private), and only while on.
 //
-// THE NUMBERS are named Pages variables with the owner's defaults (U240 a, U242 b): a visitor's
-// 30 new pages a month (METER_VISITOR_LIMIT) and a factor of 3 for a connection
-// (METER_NET_FACTOR), so a connection of signed-out visitors is held at 90.
-import { prefersMarkdown } from "./agent-response.mjs";
+// FAIL OPEN, every case: a store that cannot be read or written in 300 ms (a bound, not an abort:
+// the store call may still finish), a database that fails or takes 800 ms, ranges that cannot be
+// fetched, a request dated before the store's newest month, a page whose article or table of
+// contents cannot be read: the page is served whole, the header says `state=unknown` with its
+// `reason`, and the reason is counted per UTC day in the store's `meter_daily` (no identifiers).
+//
+// THE NUMBERS are named Pages variables with defaults: a visitor's 30 new pages a month
+// (METER_VISITOR_LIMIT) and a factor of 3 for a connection (METER_NET_FACTOR), so a connection of
+// signed-out visitors is held at 90. A value that is not whole digits is the default.
 
 export const METER_DEFAULTS = Object.freeze({ visitorLimit: 30, netFactor: 3 });
 const ARTICLE_PAGE = /^\/(Positions|Transitions|Submissions)\/.+/;
+// a role in ANY case: the site publishes some role pages in lower case beside their capitalised twins
 const ROLE = /\/(Top|Bottom|Attacker|Defender)$/i;
+/** The place a page belongs to: its address without its role. One place, one count. */
+export const siteOf = (path) => path.replace(ROLE, "");
 const FREE_CLAIMS = new Set(["answered", "landing", "opened"]);
 const STORE_MS = 300;
 const ACCOUNT_MS = 800;
+const RANGES_MS = 1500;
+const DNS_MS = 800;
+const DNS_NAMES = 3;
+const DNS_MEMO = 512;
 const WHOLE_CACHE = "private, max-age=300";
 const WALL_CACHE = "private, no-store";
 
 // ── numbers ─────────────────────────────────────────────────────────────────────────────────
-const whole = (v, d) => (Number.isInteger(Number(v)) && Number(v) >= 0 && v !== "" && v != null ? Number(v) : d);
+const digits = (v, d) => (/^\d+$/.test(String(v ?? "").trim()) ? Number(String(v).trim()) : d);
 export function meterNumbers(env) {
-  const visitorLimit = whole(env.METER_VISITOR_LIMIT, METER_DEFAULTS.visitorLimit);
-  const netFactor = Math.max(1, whole(env.METER_NET_FACTOR, METER_DEFAULTS.netFactor));
+  const visitorLimit = digits(env.METER_VISITOR_LIMIT, METER_DEFAULTS.visitorLimit);
+  const netFactor = Math.max(1, digits(env.METER_NET_FACTOR, METER_DEFAULTS.netFactor));
   return { visitorLimit, netFactor, networkLimit: visitorLimit * netFactor };
+}
+
+// ── prefetches ──────────────────────────────────────────────────────────────────────────────
+/** True for a speculative load: Sec-Purpose / Purpose / X-Purpose naming prefetch, prerender or preview, or X-Moz: prefetch. */
+export function isPrefetch(headers) {
+  const purpose = ["sec-purpose", "purpose", "x-purpose"].map((h) => headers.get(h) || "").join(" ").toLowerCase();
+  return /\b(prefetch|prerender|preview)\b/.test(purpose) || /\bprefetch\b/i.test(headers.get("x-moz") || "");
 }
 
 // ── addresses ───────────────────────────────────────────────────────────────────────────────
@@ -93,21 +123,21 @@ export function inCidr(ip, cidr) {
 
 // ── crawlers ────────────────────────────────────────────────────────────────────────────────
 // Each engine: the user-agent token that CLAIMS it, then how the claim is VERIFIED. Range files
-// are the engines' own published lists; `dns` is the host suffixes a reverse lookup must end in.
+// are the engines' own published lists for their search crawlers; `dns` is the host suffixes a
+// reverse lookup must end in.
 export const CRAWLERS = [
   { name: "google", ua: /Googlebot|Google-InspectionTool|GoogleOther|Storebot-Google|AdsBot-Google/i,
     ranges: ["https://developers.google.com/static/search/apis/ipranges/googlebot.json",
-      "https://developers.google.com/static/search/apis/ipranges/special-crawlers.json",
-      "https://developers.google.com/static/search/apis/ipranges/user-triggered-fetchers-google.json"] },
+      "https://developers.google.com/static/search/apis/ipranges/special-crawlers.json"] },
   { name: "bing", ua: /bingbot|BingPreview|msnbot/i, ranges: ["https://www.bing.com/toolbox/bingbot.json"] },
   { name: "apple", ua: /Applebot/i, dns: [".applebot.apple.com"] },
   { name: "yandex", ua: /YandexBot|YandexImages/i, dns: [".yandex.ru", ".yandex.net", ".yandex.com"] },
 ];
-const rangeMemo = new Map(); // url -> { at, prefixes }
+const rangeMemo = new Map(); // url -> { at, prefixes }: the engines' public lists, per isolate
 async function prefixesFrom(url, fetcher) {
   const hit = rangeMemo.get(url);
   if (hit && Date.now() - hit.at < 36e5) return hit.prefixes;
-  const res = await fetcher(url, { cf: { cacheTtl: 86400, cacheEverything: true } });
+  const res = await fetcher(url, { cf: { cacheTtl: 86400, cacheEverything: true }, signal: AbortSignal.timeout(RANGES_MS) });
   if (!res.ok) throw new Error("ranges " + res.status);
   const json = await res.json();
   const prefixes = (json.prefixes || []).map((p) => p.ipv4Prefix || p.ipv6Prefix).filter(Boolean);
@@ -115,10 +145,12 @@ async function prefixesFrom(url, fetcher) {
   rangeMemo.set(url, { at: Date.now(), prefixes });
   return prefixes;
 }
+// Verdicts of the DNS check, per isolate: bounded, oldest first out, for a day. The key is the
+// address, held in memory only and only for a request claiming an engine checked this way.
 const dnsMemo = new Map(); // ip -> { at, host }
 async function dohJson(name, type, fetcher) {
   const res = await fetcher("https://cloudflare-dns.com/dns-query?name=" + encodeURIComponent(name) + "&type=" + type,
-    { headers: { accept: "application/dns-json" } });
+    { headers: { accept: "application/dns-json" }, signal: AbortSignal.timeout(DNS_MS) });
   if (!res.ok) throw new Error("dns " + res.status);
   return (await res.json()).Answer || [];
 }
@@ -131,29 +163,36 @@ async function verifiedByDns(ip, suffixes, fetcher) {
   const hit = dnsMemo.get(ip);
   let host = hit && Date.now() - hit.at < 864e5 ? hit.host : undefined;
   if (host === undefined) {
-    const ptr = (await dohJson(reverseName(ip), "PTR", fetcher)).map((a) => String(a.data).replace(/\.$/, "").toLowerCase());
+    // at most DNS_NAMES names, and only those with the engine's own suffix are looked up forward
+    const ptr = (await dohJson(reverseName(ip), "PTR", fetcher)).map((a) => String(a.data).replace(/\.$/, "").toLowerCase())
+      .filter((name) => suffixes.some((s) => name.endsWith(s))).slice(0, DNS_NAMES);
     host = null;
     for (const name of ptr) {
       const back = (await dohJson(name, ip.includes(":") ? "AAAA" : "A", fetcher)).map((a) => String(a.data));
       if (back.some((x) => (ip.includes(":") ? v6Num(x) === v6Num(ip) : x === ip))) { host = name; break; }
     }
+    if (dnsMemo.size >= DNS_MEMO) dnsMemo.delete(dnsMemo.keys().next().value);
     dnsMemo.set(ip, { at: Date.now(), host });
   }
-  return !!host && suffixes.some((s) => host.endsWith(s));
+  return !!host;
 }
-/** "verified" | "refused" | "unknown" (could not check: fail open) | null (no crawler claimed). */
+/** "verified" | "refused" | "unknown" (published ranges could not be read: fail open) | null (no crawler claimed). */
 export async function crawlerCheck(ua, ip, fetcher = fetch) {
   const engine = CRAWLERS.find((c) => c.ua.test(ua || ""));
   if (!engine) return null;
   if (!ip) return "refused";
-  try {
-    if (engine.ranges) {
+  if (engine.ranges) {
+    try {
       for (const url of engine.ranges) if ((await prefixesFrom(url, fetcher)).some((c) => inCidr(ip, c))) return "verified";
       return "refused";
+    } catch {
+      return "unknown";
     }
+  }
+  try {
     return (await verifiedByDns(ip, engine.dns, fetcher)) ? "verified" : "refused";
   } catch {
-    return "unknown";
+    return "refused";   // a DNS check that fails or times out verifies nothing: a person
   }
 }
 
@@ -165,31 +204,41 @@ async function hmac(keyHex, msg) {
   return hex(await crypto.subtle.sign("HMAC", key, enc.encode(msg)));
 }
 const monthOf = (now) => now.toISOString().slice(0, 7);
+const dayOf = (now) => now.toISOString().slice(0, 10);
 const renewsOf = (now) => new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth() + 1, 1)).toISOString().slice(0, 10);
 const tableOf = (month) => "reads_" + month.replace("-", "");   // reads_YYYYMM, from a validated month only
-const ready = new WeakMap(); // the store -> { month, salt }, per isolate (keyed on the store, so a new binding starts over)
+const late = (reason) => Object.assign(new Error(reason), { reason });
+const salts = new WeakMap(); // the store -> Map(month -> salt), per isolate: a salt is only ever used for its own month
 async function monthSalt(db, month) {
-  const known = ready.get(db);
-  if (known && known.month === month) return known.salt;
+  const known = salts.get(db)?.get(month);
+  if (known) return known;
+  await db.prepare("CREATE TABLE IF NOT EXISTS salts (month TEXT PRIMARY KEY, salt TEXT NOT NULL)").run();
+  // A request dated before the newest month the store knows (a late request across midnight) mints
+  // and deletes nothing: it fails open.
+  const newest = (await db.prepare("SELECT MAX(month) AS m FROM salts").first())?.m;
+  if (newest && newest > month) throw late("store-late-month");
   const table = tableOf(month);
   await db.batch([
-    db.prepare("CREATE TABLE IF NOT EXISTS salts (month TEXT PRIMARY KEY, salt TEXT NOT NULL)"),
     db.prepare(`CREATE TABLE IF NOT EXISTS ${table} (net TEXT NOT NULL, page TEXT NOT NULL, PRIMARY KEY (net, page)) WITHOUT ROWID`),
+    db.prepare("CREATE TABLE IF NOT EXISTS meter_daily (day TEXT NOT NULL, what TEXT NOT NULL, n INTEGER NOT NULL, PRIMARY KEY (day, what)) WITHOUT ROWID"),
   ]);
   let row = await db.prepare("SELECT salt FROM salts WHERE month = ?").bind(month).first();
   if (!row) {
-    // The month's first request: mint its salt, then DROP every earlier month's table and salt,
-    // so no earlier code can be linked again, by anyone. One table per month: a DROP, never a
-    // delete of every row.
+    // The month's first request: mint its salt, then DROP every EARLIER month's table and salt, so no
+    // earlier code can be linked again. Never the current month, never a later one. One table per
+    // month: a DROP, never a delete of every row. The daily notes keep two months.
     await db.prepare("INSERT OR IGNORE INTO salts (month, salt) VALUES (?, ?)")
       .bind(month, hex(crypto.getRandomValues(new Uint8Array(32)))).run();
-    const old = await db.prepare("SELECT name FROM sqlite_master WHERE type = 'table' AND name GLOB 'reads_[0-9][0-9][0-9][0-9][0-9][0-9]' AND name <> ?")
+    const old = await db.prepare("SELECT name FROM sqlite_master WHERE type = 'table' AND name GLOB 'reads_[0-9][0-9][0-9][0-9][0-9][0-9]' AND name < ?")
       .bind(table).all();
     const drops = (old.results || []).map((r) => db.prepare(`DROP TABLE IF EXISTS ${tableOf(r.name.slice(6, 10) + "-" + r.name.slice(10))}`));
-    await db.batch([...drops, db.prepare("DELETE FROM salts WHERE month <> ?").bind(month)]);
+    const [y, m] = month.split("-").map(Number);
+    const keepFrom = new Date(Date.UTC(y, m - 2, 1)).toISOString().slice(0, 10);
+    await db.batch([...drops, db.prepare("DELETE FROM salts WHERE month < ?").bind(month),
+      db.prepare("DELETE FROM meter_daily WHERE day < ?").bind(keepFrom)]);
     row = await db.prepare("SELECT salt FROM salts WHERE month = ?").bind(month).first();
   }
-  ready.set(db, { month, salt: row.salt });
+  salts.set(db, new Map([[month, row.salt]]));
   return row.salt;
 }
 export async function countNetwork(db, now, network, site, limit) {
@@ -197,42 +246,87 @@ export async function countNetwork(db, now, network, site, limit) {
   const salt = await monthSalt(db, month);
   const net = (await hmac(salt, "net|" + network)).slice(0, 32);
   const page = (await hmac(salt, "page|" + site)).slice(0, 16);
-  const r = await db.prepare(`SELECT COUNT(*) AS n, COALESCE(SUM(page = ?), 0) AS seen FROM ${table} WHERE net = ?`).bind(page, net).first();
+  // ONE statement admits a new page only while the network is under its limit: concurrent requests
+  // are serialised by the store, so the limit holds exactly.
+  const ins = await db.prepare(`INSERT OR IGNORE INTO ${table} (net, page) SELECT ?1, ?2 WHERE (SELECT COUNT(*) FROM ${table} WHERE net = ?1) < ?3`)
+    .bind(net, page, limit).run();
+  const added = Number(ins?.meta?.changes ?? 0) > 0;
+  const r = await db.prepare(`SELECT COUNT(*) AS n, COALESCE(SUM(page = ?2), 0) AS seen FROM ${table} WHERE net = ?1`).bind(net, page).first();
   const used = Number(r?.n) || 0;
+  if (added) return { state: "open", used };
   if (Number(r?.seen) > 0) return { state: "counted", used };
-  if (used >= limit) return { state: "over", used };
-  await db.prepare(`INSERT OR IGNORE INTO ${table} (net, page) VALUES (?, ?)`).bind(net, page).run();
-  return { state: "open", used: used + 1 };
+  return { state: "over", used };
+}
+// A fail-open's reason, counted per UTC day: no address, no page, no account. Best effort and
+// bounded like the count itself: a note that cannot be written in time is dropped.
+async function note(env, now, reason) {
+  if (!env.METER_DB) return;
+  const db = env.METER_DB;
+  try {
+    await within(STORE_MS, Promise.resolve().then(() => db.batch([
+      db.prepare("CREATE TABLE IF NOT EXISTS meter_daily (day TEXT NOT NULL, what TEXT NOT NULL, n INTEGER NOT NULL, PRIMARY KEY (day, what)) WITHOUT ROWID"),
+      db.prepare("INSERT INTO meter_daily (day, what, n) VALUES (?, ?, 1) ON CONFLICT (day, what) DO UPDATE SET n = n + 1").bind(dayOf(now), reason),
+    ])), "note-timeout");
+  } catch { /* a note is never worth an error */ }
 }
 
 // ── the account count (Supabase) ────────────────────────────────────────────────────────────
+// -> a verdict, or { signedOut }, or { notCounted }, or throws { reason } (fail open, noted)
 async function countAccount(env, token, path, fetcher) {
-  const res = await fetcher(env.SUPABASE_URL.replace(/\/$/, "") + "/rest/v1/rpc/open_page", {
-    method: "POST",
-    headers: { apikey: env.SUPABASE_ANON_KEY, authorization: "Bearer " + token, "content-type": "application/json" },
-    body: JSON.stringify({ page: path }),
-    signal: AbortSignal.timeout(ACCOUNT_MS),
-  });
-  if (res.status === 401 || res.status === 403) return null;   // not a valid sign-in: counted as signed out
-  if (!res.ok) throw new Error("account " + res.status);
-  const v = await res.json();
-  if (!v || !["open", "counted", "over"].includes(v.state)) throw new Error("account answer");
+  let res;
+  try {
+    res = await fetcher(env.SUPABASE_URL.replace(/\/$/, "") + "/rest/v1/rpc/open_page", {
+      method: "POST",
+      headers: { apikey: env.SUPABASE_ANON_KEY, authorization: "Bearer " + token, "content-type": "application/json" },
+      body: JSON.stringify({ page: path }),
+      signal: AbortSignal.timeout(ACCOUNT_MS),
+    });
+  } catch (e) {
+    throw late(e?.name === "TimeoutError" || e?.name === "AbortError" ? "account-timeout" : "account-unreachable");
+  }
+  if (res.status === 401 || res.status === 403) return { signedOut: true };
+  if (res.status === 400) {
+    const body = await res.json().catch(() => null);
+    if (body?.code === "22023") return { notCounted: true };
+  }
+  if (!res.ok) throw late("account-" + res.status);
+  const v = await res.json().catch(() => null);
+  if (!v || !["open", "counted", "over"].includes(v.state)) throw late("account-answer");
   return { state: v.state, used: Number(v.used) || 0, limit: v.limit ?? "none" };
 }
-const within = (ms, p) => Promise.race([p, new Promise((_, no) => setTimeout(() => no(new Error("timeout")), ms))]);
+const within = (ms, p, reason) => Promise.race([p, new Promise((_, no) => setTimeout(() => no(late(reason)), ms))]);
 
 // ── the page ────────────────────────────────────────────────────────────────────────────────
 const PAYWALL = '<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","isAccessibleForFree":false,"hasPart":{"@type":"WebPageElement","isAccessibleForFree":false,"cssSelector":".bjj-metered"}}</script>';
 const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 const ARTICLE = /<article\b([^>]*)>([\s\S]*?)<\/article>/g;
+const LD = /<script type="application\/ld\+json">([\s\S]*?)<\/script>/g;
+const KEPT_LD = /^\s*\{"@context":"https:\/\/schema\.org","@type":"(Organization|BreadcrumbList)"/;
+const MD_LINK = /<link\b[^>]*type="text\/markdown"[^>]*>/gi;
+// the page's inline graph slice carries its flashcards (questions and answers); nothing the app boots from reads it
+const PAGE_DATA = /<script\b[^>]*\bid="page-graph-data"[^>]*>[\s\S]*?<\/script>/g;
+
+/** [innerStart, innerEnd, outerEnd] of the element whose opening tag starts at `at`, or null. */
+function elementAt(html, at) {
+  const name = /^<([a-zA-Z][a-zA-Z0-9-]*)/.exec(html.slice(at))?.[1];
+  if (!name) return null;
+  const tags = new RegExp(`<(/?)${name}\\b[^>]*>`, "gi");
+  tags.lastIndex = at;
+  let depth = 0, inner = -1, m;
+  while ((m = tags.exec(html))) {
+    if (m[1]) { if (--depth === 0) return [inner, m.index, tags.lastIndex]; }
+    else if (!m[0].endsWith("/>") && ++depth === 1) inner = tags.lastIndex;
+  }
+  return null;
+}
 /** Marks the one article for the paywall markup; null when the page has no single article. */
 function markArticle(html) {
   const found = [...html.matchAll(ARTICLE)];
   if (found.length !== 1 || !html.includes("</head>")) return null;
-  const [all, attrs] = found[0];
+  const [all, attrs, inner] = found[0];
   const tag = /\bclass="/.test(attrs) ? "<article" + attrs.replace(/\bclass="/, 'class="bjj-metered ') + ">" : '<article class="bjj-metered"' + attrs + ">";
-  return { html: html.replace("</head>", () => PAYWALL + "</head>"), tag, all, inner: found[0][2] };
+  return { html: html.replace("</head>", () => PAYWALL + "</head>"), tag, all, inner };
 }
 function wallFor(inner, renews) {
   const lead = [...inner.matchAll(/<p\b[^>]*>[\s\S]*?<\/p>/g)].map((m) => m[0])
@@ -242,26 +336,45 @@ function wallFor(inner, renews) {
     "<p>This page is part of this month's free pages.</p>" +
     `<p>New pages open again on ${d} ${esc(MONTHS[m - 1])} ${y}. Pages you've opened stay open, and so does every page whose questions are answered.</p></section>`;
 }
-const REPEATS_ARTICLE = /<script type="application\/ld\+json">(?:(?!<\/script>)[\s\S])*?"@type"\s*:\s*"(?:FAQPage|HowTo)"[\s\S]*?<\/script>/g;
+/** The held page, or null when it cannot be held safely (then it is served whole: fail open). */
+function holdPage(marked, renews) {
+  // every structured-data block but the organisation's and the breadcrumb repeats the article
+  let html = marked.html.replace(LD, (block, json) => (KEPT_LD.test(json) || json.includes('"isAccessibleForFree":false') ? block : ""));
+  html = html.replace(MD_LINK, "").replace(PAGE_DATA, "");
+  // the table of contents sits OUTSIDE the article and lists every heading of it: empty it
+  const toc = html.search(/<[a-zA-Z][a-zA-Z0-9-]*\b[^>]*\bid="toc-content"[^>]*>/);
+  if (toc >= 0) {
+    const at = elementAt(html, toc);
+    if (!at) return null;
+    html = html.slice(0, at[0]) + html.slice(at[1]);
+  } else if (/\bclass="[^"]*\btoc\b/.test(html)) {
+    return null;   // a table of contents this code cannot find the body of
+  }
+  if (html.split(marked.all).length !== 2) return null;
+  return html.replace(marked.all, () => marked.tag + wallFor(marked.inner, renews) + "</article>");
+}
 
 async function respond(res, verdict, renews, wall) {
   const html = await res.text();
   const marked = markArticle(html);
   const headers = new Headers(res.headers);
   for (const h of ["content-length", "content-encoding", "etag", "last-modified"]) headers.delete(h);
-  let body = html, held = false;
+  let body = html, held = false, reason = verdict.reason;
   if (marked) {
-    // function replacements: an article's own text may hold `$&` or `$1`, which a string replacement would expand
-    body = wall
-      ? marked.html.replace(REPEATS_ARTICLE, "").replace(marked.all, () => marked.tag + wallFor(marked.inner, renews) + "</article>")
-      : marked.html.replace(marked.all, () => marked.tag + marked.inner + "</article>");
-    held = wall;
+    const heldHtml = wall && holdPage(marked, renews);
+    if (heldHtml) { body = heldHtml; held = true; }
+    else body = marked.html.replace(marked.all, () => marked.tag + marked.inner + "</article>");   // function replacement: an article may hold `$&`
   }
-  const state = wall && !held ? "unknown" : verdict.state;   // no single article: nothing held (fail open)
+  if (wall && !held) reason = "no-single-article";
+  const state = wall && !held ? "unknown" : verdict.state;
   headers.set("Cache-Control", held ? WALL_CACHE : WHOLE_CACHE);
+  if (held && headers.has("link")) {
+    const links = headers.get("link").split(/,(?=\s*<)/).filter((l) => !/type="text\/markdown"/.test(l)).map((l) => l.trim());
+    links.length ? headers.set("link", links.join(", ")) : headers.delete("link");
+  }
   headers.set("X-Bjj-Allowance", [`state=${state}`, `scope=${verdict.scope}`, `used=${verdict.used ?? 0}`,
-    `limit=${verdict.limit ?? "none"}`, `renews=${renews}`].join("; "));
-  return new Response(body, { status: res.status, statusText: res.statusText, headers });
+    `limit=${verdict.limit ?? "none"}`, `renews=${renews}`, ...(reason ? [`reason=${reason}`] : [])].join("; "));
+  return { response: new Response(body, { status: res.status, statusText: res.statusText, headers }), reason: reason || null };
 }
 
 /** The middleware. `deps` exists for tests: { fetch, now }. */
@@ -271,31 +384,49 @@ export function makeAllowance(deps = {}) {
     if (env.METER_HOLD !== "on" || request.method !== "GET") return context.next();
     let path;
     try { path = decodeURIComponent(new URL(request.url).pathname).replace(/\.html$/, "").replace(/\/$/, ""); } catch { return context.next(); }
-    if (!ARTICLE_PAGE.test(path) || prefersMarkdown(request.headers.get("accept") || "")) return context.next();
+    if (!ARTICLE_PAGE.test(path)) return context.next();
 
     const fetcher = deps.fetch || fetch, now = deps.now ? deps.now() : new Date();
     const res = await context.next();
-    if (!res.ok || !(res.headers.get("content-type") || "").includes("text/html")) return res;   // only an article that exists
+    // only an article that exists and is served as HTML (a Markdown answer is never counted)
+    if (!res.ok || !(res.headers.get("content-type") || "").includes("text/html")) return res;
+    if (isPrefetch(request.headers)) {
+      await res.body?.cancel();
+      const headers = new Headers(res.headers);
+      for (const h of ["content-length", "content-encoding", "etag", "last-modified", "content-type"]) headers.delete(h);
+      headers.set("Cache-Control", "no-store");
+      return new Response(null, { status: 503, statusText: "Prefetch not served", headers });
+    }
 
-    const renews = renewsOf(now), site = path.replace(ROLE, "");
+    const renews = renewsOf(now), site = siteOf(path);
     const numbers = meterNumbers(env);
     const ip = request.headers.get("CF-Connecting-IP");
     const navigation = request.headers.get("sec-fetch-mode") === "navigate";
-    const send = (v) => respond(res, v, renews, v.state === "over");
+    const later = (p) => (typeof context.waitUntil === "function" ? context.waitUntil(p) : p);
+    const send = async (v) => {
+      const out = await respond(res, v, renews, v.state === "over");
+      if (out.reason) await later(note(env, now, out.reason));
+      return out.response;
+    };
 
     const crawler = await crawlerCheck(request.headers.get("user-agent"), ip, fetcher);
-    if (crawler === "verified" || crawler === "unknown") return send({ state: crawler === "verified" ? "free" : "unknown", scope: "crawler" });
+    if (crawler === "verified") return send({ state: "free", scope: "crawler" });
+    if (crawler === "unknown") return send({ state: "unknown", scope: "crawler", reason: "ranges-unreachable" });
 
     const claim = !navigation && request.headers.get("x-bjj-free");
     if (claim && FREE_CLAIMS.has(claim.trim())) return send({ state: "free", scope: "device" });
 
     const token = !navigation && (request.headers.get("authorization") || "").match(/^Bearer\s+(\S+)$/i)?.[1];
-    if (token && env.SUPABASE_URL && env.SUPABASE_ANON_KEY) {
-      try {
-        const v = await countAccount(env, token, path, fetcher);
-        if (v) return send({ ...v, scope: "account" });
-      } catch {
-        return send({ state: "unknown", scope: "account" });
+    if (token) {
+      if (!env.SUPABASE_URL || !env.SUPABASE_ANON_KEY) await later(note(env, now, "account-config"));
+      else {
+        try {
+          const v = await countAccount(env, token, path, fetcher);
+          if (v.notCounted) return send({ state: "free", scope: "account", reason: "not-a-counted-page" });
+          if (!v.signedOut) return send({ ...v, scope: "account" });
+        } catch (e) {
+          return send({ state: "unknown", scope: "account", reason: e.reason || "account-error" });
+        }
       }
     }
 
@@ -303,12 +434,13 @@ export function makeAllowance(deps = {}) {
     if (device != null && Number(device) >= numbers.visitorLimit) return send({ state: "over", scope: "device", used: Number(device), limit: numbers.visitorLimit });
 
     const network = networkOf(ip);
-    if (!network || !env.METER_DB) return send({ state: "unknown", scope: "network" });
+    if (!network) return send({ state: "unknown", scope: "network", reason: "no-address" });
+    if (!env.METER_DB) return send({ state: "unknown", scope: "network", reason: "store-missing" });
     try {
-      const v = await within(STORE_MS, countNetwork(env.METER_DB, now, network, site, numbers.networkLimit));
+      const v = await within(STORE_MS, countNetwork(env.METER_DB, now, network, site, numbers.networkLimit), "store-timeout");
       return send({ ...v, scope: "network", limit: numbers.networkLimit });
-    } catch {
-      return send({ state: "unknown", scope: "network" });
+    } catch (e) {
+      return send({ state: "unknown", scope: "network", reason: e.reason || "store-error" });
     }
   };
 }

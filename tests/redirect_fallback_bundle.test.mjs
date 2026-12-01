@@ -64,6 +64,32 @@ test("the Function entry bundles the built table and answers a category rule bef
   }
 });
 
+// v1.325.0: the monthly allowance (site/allowance-edge.mjs) wraps this entry. Off it changes nothing (the test above runs
+// with no METER_HOLD); ON, the bundled entry itself must count and hold back, or the allowance is not wired in.
+test("the Function entry runs the monthly allowance when METER_HOLD is on: it is wired into functions/_middleware.js", async () => {
+  const root = layout(true);
+  try {
+    const result = await build(options(root));
+    const out = path.join(root, "bundle.mjs");
+    fs.writeFileSync(out, result.outputFiles[0].text);
+    const { onRequest } = await import(pathToFileURL(out));
+    const { fakeD1 } = await import("./_fake_d1.mjs");
+    const env = { METER_HOLD: "on", METER_VISITOR_LIMIT: "1", METER_NET_FACTOR: "1", METER_DB: fakeD1(),
+      ASSETS: { fetch: async () => new Response("", { status: 404 }) } };
+    const article = () => new Response(`<html><head></head><body><h1>T</h1><article><p>${"x".repeat(90)}</p><p>WHOLE-BODY</p></article></body></html>`,
+      { headers: { "content-type": "text/html; charset=utf-8" } });
+    const ask = (p) => onRequest({ request: new Request("https://bjjgraph.org" + p, { headers: { "CF-Connecting-IP": "203.0.113.5" } }), env, next: async () => article() });
+    const first = await ask("/Transitions/Wired-One");
+    assert.match(first.headers.get("x-bjj-allowance") || "", /^state=open; scope=network; used=1; limit=1/);
+    assert.equal(first.headers.get("x-content-type-options"), "nosniff", "the site's own middleware still answers inside it");
+    const second = await ask("/Transitions/Wired-Two");
+    assert.match(second.headers.get("x-bjj-allowance") || "", /^state=over/);
+    assert.ok(!(await second.text()).includes("WHOLE-BODY"), "the bundled entry holds the article back");
+  } finally {
+    fs.rmSync(root, { recursive: true, force: true });
+  }
+});
+
 test("a build that did not write the table cannot bundle the Function (fail closed)", async () => {
   const root = layout(false);
   try {
