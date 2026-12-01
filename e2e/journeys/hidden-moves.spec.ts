@@ -471,9 +471,12 @@ test("the escape tray is face down too, and an escape files by its own name", as
   const filed = await page.evaluate(() => {
     const a = (window as W).__neural, o = a._optionCards.find((c: W) => c.card.getAttribute("data-hm-esc") === "0").opt
     const k = a._moveKey(o)
-    return { k, row: k && a.moves[k[0]] && a.moves[k[0]][k[1]], expect: "e" + a.qhash(o.label) }
+    // its KEY (EKEY1): the wire choice's `k` when the content gave it one, else its label's hash, so this stays true the day
+    // this escape is reworded with its id (the PR #483 read, M4)
+    const key = o.defense && typeof o.defense.k === "string" ? o.defense.k : a.qhash(o.label)
+    return { k, row: k && a.moves[k[0]] && a.moves[k[0]][k[1]], expect: "e" + key }
   })
-  expect(filed.k && filed.k[1], "an escape files by its label (two escapes may share a destination)").toBe(filed.expect)
+  expect(filed.k && filed.k[1], "an escape files by its own key: its k, else its label (two escapes may share a destination)").toBe(filed.expect)
   expect(filed.row && filed.row[3]).toBe(1)
 })
 

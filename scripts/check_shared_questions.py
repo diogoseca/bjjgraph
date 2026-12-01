@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""THE SHARED-QUESTION GATE (SHARE1, v1.329.0; the owner's U239 a): one question, one answer.
+"""THE SHARED-QUESTION GATE (SHARE1, v1.336.0; the owner's U239 a): one question, one answer.
 
 A card's progress is filed under its KEY (scripts/_card_key.py: its `id`, else the hash of its question), and the app
 credits every deck whose card holds that key at once (the manifest's `shared` index: one grade, one schedule row per
@@ -25,7 +25,7 @@ A ROW THAT MATCHES NOTHING FAILS (a stale row would let a future group with the 
 a row without a key, a verdict "one fact", a reason, and an answer line for every copy. When a reviewed text is reworded,
 its copies stay the same, so its row still matches: rewording keeps every copy's key (scripts/rewrite_questions.py).
 
-A ROW REVIEWED WHAT IT STORES, NOT WHAT SITS AT ITS PLACES NOW (the PR #484 reader's fault, v1.329.0). Matching by place
+A ROW REVIEWED WHAT IT STORES, NOT WHAT SITS AT ITS PLACES NOW (the PR #484 reader's fault, v1.336.0). Matching by place
 alone let a reviewed copy's answer be rewritten into another fact and pass under the old review: two answers, one key, one
 credit, unread. So every matched row's copies must still give the answer line it stores and still hold the key it reviewed;
 a copy whose answer or key moved since FAILS, naming the row, until it is reviewed again (two facts: split it; one fact:

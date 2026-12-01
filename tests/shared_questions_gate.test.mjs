@@ -1,11 +1,11 @@
-// SHARE1 (v1.329.0): THE SHARED-QUESTION GATE, scripts/check_shared_questions.py (ci-validate), run on fixture trees: a
+// SHARE1 (v1.336.0): THE SHARED-QUESTION GATE, scripts/check_shared_questions.py (ci-validate), run on fixture trees: a
 // content/ folder and a reviewed list, then the gate.
 //   · cards sharing a question with ONE answer are an honest share: counted, never failed;
 //   · cards sharing a question, or a KEY, with different answers FAIL unless a reviewed row names exactly their copies;
 //   · a split copy given back the old key fails here (the card-key gate and the emitter both pass it);
 //   · a reviewed text copied onto one more card fails; a row that matches nothing fails;
 //   · a reviewed row stores each copy's answer line and the key it reviewed: a copy whose answer was rewritten into another
-//     fact, or that took an id of its own, fails until reviewed again (the PR #484 reader's fault, v1.329.0);
+//     fact, or that took an id of its own, fails until reviewed again (the PR #484 reader's fault, v1.336.0);
 //   · ABSENCE IS NEVER A PASS: no content at all, or no reviewed list, FAILS;
 //   · the repository's own content passes.
 // MUTANTS (the gate's header; each red here): grouping by key removed → "a split copy given back the old key"; grouping by
