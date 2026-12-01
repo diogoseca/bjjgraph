@@ -23778,7 +23778,7 @@ Re-judged: all 866 final texts "same".
 - the judge: 39 calls, 371,551 + 171,449 + 64,746, $4.30;
 - the seat's own reading is not counted here.
 
-## v1.346.0 — Master the game opens on its first card; one look for the node in focus, reached by a card and a settled hover (PUX1, 1 Dec 2026)
+## v1.347.0 — Master the game opens on its first card; one look for the node in focus, reached by a card and a settled hover (PUX1, 1 Dec 2026)
 
 The owner, 1 December, on the page under the belt line: "should instead show the first card open ready to be solved, with
 card navigation buttons on the bottom there should only be space for the current and the next to peek after right? and it
