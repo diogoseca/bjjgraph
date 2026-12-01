@@ -1262,7 +1262,7 @@ def _hard_clip(a: str):
     return (cut + "…") if cut else None
 
 
-CARD_ID = re.compile(r"^[0-9a-f]{8}$")
+CARD_ID = re.compile(r"^[0-9a-f]{8}\Z")   # `\Z`, never `$`: "<id>\n" must not pass (EKEY1-R1, M1; scripts/_card_key.py)
 
 
 def _card_key(card: dict) -> str:
