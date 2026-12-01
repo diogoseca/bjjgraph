@@ -168,6 +168,16 @@ description: "How to defend against Side Control to North-South in BJJ. Recognit
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "Preventing and escaping north-south",
+      "description": "Side Control to North-South (Defender) film study: Preventing and escaping north-south.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/mrWijFgD2d0/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/mrWijFgD2d0?start=8",
+      "url": "https://www.youtube.com/watch?v=mrWijFgD2d0",
+      "duration": "PT114S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "Stuck and Confused in NORTH SOUTH?  How to ESCAPE #2 in BJJ and Counter",
       "description": "Side Control to North-South (Defender) film study: Stuck and Confused in NORTH SOUTH?  How to ESCAPE #2 in BJJ and Counter.",
       "thumbnailUrl": "https://i.ytimg.com/vi/YTKbNwNaaPQ/hqdefault.jpg",
@@ -200,6 +210,14 @@ The critical defensive window is narrow. Once your opponent begins walking their
 
 <p class="section-subtitle">Watch Side Control to North-South (Defender) in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=mrWijFgD2d0&start=8)
+
+<p class="clip-credit"><strong>Preventing and escaping north-south</strong> · 1:54 · <a href="https://www.youtube.com/watch?v=mrWijFgD2d0&t=8s" rel="noopener">Watch on YouTube from 0:08</a></p>
+
+</div>
 
 <div class="film-clip">
 

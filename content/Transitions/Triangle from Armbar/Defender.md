@@ -160,6 +160,16 @@ description: "Learn to defend the Triangle from Armbar transition in BJJ. Recogn
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "Stop Getting Tapped by the Armbar: Principles, Defence and Escapes",
+      "description": "Triangle from Armbar (Defender) film study: Stop Getting Tapped by the Armbar: Principles, Defence and Escapes.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/jWsd_dZsm-I/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/jWsd_dZsm-I?start=423",
+      "url": "https://www.youtube.com/watch?v=jWsd_dZsm-I",
+      "duration": "PT551S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "Armbar \u0026 Triangle Escapes",
       "description": "Triangle from Armbar (Defender) film study: Armbar \u0026 Triangle Escapes.",
       "thumbnailUrl": "https://i.ytimg.com/vi/zwjI3DYP6Z0/hqdefault.jpg",
@@ -190,6 +200,14 @@ As the defender facing a Triangle from Armbar transition, you are caught in a di
 
 <p class="section-subtitle">Watch Triangle from Armbar (Defender) in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=jWsd_dZsm-I&start=423)
+
+<p class="clip-credit"><strong>Stop Getting Tapped by the Armbar: Principles, Defence and Escapes</strong> · 9:11 · <a href="https://www.youtube.com/watch?v=jWsd_dZsm-I&t=423s" rel="noopener">Watch on YouTube from 7:03</a></p>
+
+</div>
 
 <div class="film-clip">
 

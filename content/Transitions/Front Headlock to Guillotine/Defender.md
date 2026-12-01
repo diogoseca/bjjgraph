@@ -160,6 +160,16 @@ description: "How to defend against Front Headlock to Guillotine in BJJ. Recogni
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "Front Headlock Escapes: Preventing the Guillotine",
+      "description": "Front Headlock to Guillotine (Defender) film study: Front Headlock Escapes: Preventing the Guillotine.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/yRBifx2FEwA/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/yRBifx2FEwA?start=110",
+      "url": "https://www.youtube.com/watch?v=yRBifx2FEwA",
+      "duration": "PT558S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "Guillotine Choke Defense",
       "description": "Front Headlock to Guillotine (Defender) film study: Guillotine Choke Defense.",
       "thumbnailUrl": "https://i.ytimg.com/vi/OQYU2BXdEEw/hqdefault.jpg",
@@ -194,6 +204,14 @@ The critical defensive window occurs during the grip change phase - the moment y
 
 <p class="section-subtitle">Watch Front Headlock to Guillotine (Defender) in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=yRBifx2FEwA&start=110)
+
+<p class="clip-credit"><strong>Front Headlock Escapes: Preventing the Guillotine</strong> · 9:18 · <a href="https://www.youtube.com/watch?v=yRBifx2FEwA&t=110s" rel="noopener">Watch on YouTube from 1:50</a></p>
+
+</div>
 
 <div class="film-clip">
 

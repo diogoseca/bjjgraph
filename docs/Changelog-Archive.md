@@ -23617,3 +23617,108 @@ questions, which moved no rate). Mutants V1–V10 and V12–V18 are red there. V
 `e2e/journeys/practice-order.spec.ts`, where two weaker forms survived and are recorded. The first head's FLOW and planner turn
 both of the reader's tests red. `tests/flow.test.mjs` 26/26. The e2e DSL's `knowsPlanMoves` marks every seated move at once
 (the value order never ran out of places with a move left).
+
+## v1.341.0 — A right video for 50 cards of the owner's two lists, found and judged by script and small models (FIND1, the owner's U227 and U228, 1 Dec 2026)
+
+The owner, 1 December: "that way i dont have to copy paste it, you can do it for me. only if you fail should i take
+over and copy paste the remnants of what you couldnt". His two lists: 175 cards whose video shows something else (list
+A, U227; PR #486 took `front` off 146 of them and kept the 29 that show the escape from where the move ends) and 127
+whose video teaches the right move but whose description sells (list B, U228 c: "keep each until a clean replacement is
+found").
+
+**What shipped.** 50 cards get a right, clean video as their front: 18 of list A (13 of them cards #486 left with none;
+5 of the 29 kept ones, whose old video stays behind without `front`) and 32 of list B. Commit 3/3, droppable on its own,
+takes the 32 replaced selling videos off their list B cards (his "until a clean replacement is found").
+
+**How.** The caption route of CLIP2 and CLIP3 (`scratch/finder/tools/cap_route.py`, private scratch): Haiku wrote six new
+searches a list A card (aliases, the instructor's own words, the wider lesson that shows it at a later minute); list B
+started from the searches that had found its current video. Haiku screened 30 titles a card; transcripts came from a
+public Invidious mirror; Sonnet found the stretch and its start second; the pick's own YouTube page gave the
+description, oEmbed the embed check, the portrait thumbnail the shape; two Sonnet judges; then the seat read every
+accept (57 accepts, 50 kept). Yield, kept over searched: list A 18 of 132 (another move 12 of 96, refused before 1 of
+10, escape from the end 5 of 26), list B 32 of 127.
+
+**What the seat refused after two judges accepted** (7): a portrait video (the pipeline checked embedding, not shape:
+fixed before the next round); a description sending viewers to a gym's website and class schedule (November's R3);
+one video on two cards whose links lead to the channel's DVD shop (its own other video says "order our dvd at ..."); a
+link to "all our stuff" at the channel's online-academy site; a channel that re-posts short cuts of other instructors'
+paid material under one emoji title template (added to the farm list); captions too garbled to confirm what is shown.
+
+**Measured, not remembered (the owner's question about tools).** Every free route answered from this machine at 04:00:
+yt-dlp search, the watch page, the mirror's captions and search, direct captions (twice), oEmbed. Then, at 05:26,
+YouTube answered every watch-page read from this address with "Sign in to confirm you're not a bot" (yt-dlp's read, and
+a plain page GET, on three videos), while searches and the mirror still answered. The queue now pauses watch pages 30
+minutes at a time with one retry (refused at 06:00 and 06:30, answered at 07:00); picks needing a description waited and
+were judged at 07:21. Direct captions answered 429 at 04:41 and 05:43 and were off for the day. The free official key
+would give descriptions without the watch page but no transcripts of others' videos.
+
+**Checks.** Clips-only proof on every touched record (50 and 32); `validate_json --all`; the no-names gate on the
+source, the pages and this branch's emit; the emit against dev's, file by file: 50 on-demand dossier chunks, +768 B
+gzip, nothing eager, deferred or outside the chunk folders; a fresh oEmbed check: 50 of 50 up and embeddable, all
+landscape.
+
+**Not covered.** 43 list A cards were not reached (the four-hour box); the 157 list A and 95 list B cards left are back
+on the owner's lists, each with the three best wordings tried.
+
+## v1.343.0 — Esc closes the open page, the address becomes the map's, and the camera pulls back to the whole map (ESC1; the owner, 1 Dec 2026)
+
+The owner, 1 December: "pressing Esc should close current article (also change url without reloading the whole page and
+zoom out slowly to reveal all nodes as visible in the viewport basically". Seat esc, report `bjj-orchestrator/reports/esc.md`.
+
+**What it was.** With nothing open, Esc did nothing: the ladder in `_onKey` ended at the drawer (measured at 1440x900 and
+390x631). One ladder answers Esc, in this order: the video player (`_filmTheater`, which takes the key), "not that" before
+the data (`_earlyOpen`), the fresh-roll confirm, the modal, a list chooser, the account menu, a film (`stopReplay`), a
+cloze's look, the drawer. The list pickers and the list rename field stop Esc themselves.
+
+**What shipped.** The ladder's last rung is the page, reached only when nothing above it is up and the keys are not in a
+text field: the bare map's own close (`_closePage`, so there is one close; it pushes `/` with the `ngMap` mark, so Back
+brings the page back and Forward closes it again, and nothing is fetched or reloaded), then `_pullBack`. That is the
+Principle map's whole-map fit (`frameNodes`, padding 1.3, under the top row) over `NG_ESC_PULL` = 2.5 s on the frame clock,
+sine-eased from rest to rest. Its own box, because `_viewRect` still answers the hidden reader's band in free roam (74..386
+px of 900). Any key or press stops the pull-back where it is (`_pullStop`, from the window's two capture listeners); a wheel
+or pinch already writes the camera whole. Under reduced motion the camera is put on the final framing at once. A roll in
+play is filed in Last rolls exactly as the map press files it, never discarded. A Principle, Learning or System page stays,
+as for the map press.
+
+**Duration.** The stock pace for the same zoom is ~1.3 s; the opening lands 2.4 s after its pick. Shot at 1.5 s and 2.5 s
+at the same eight moments: 1.5 s reads as the usual cut (done by 1.5 s: vw 177 / 296 / 596 / 1184 / 1906 / 2241 at
+0.25-s steps), 2.5 s as a pull-back (157 / 192 / 262 / 387 / 596 / 913, then 1775 at 2.0 and 2241 at 2.5).
+
+**Two faults found on the way.** (1) On dev, for the map press too: after a page arrival `_staged` outlives the close, and
+when the 7 s lease ended the staged follow-camera flew back to the closed page's node at reading zoom (the press 220 → 147,
+Esc's whole map 2241 → 147, at 8 s). Free roam now ends that framing (`_enterRoam` clears `_stagedCamFree`, as a real pan
+does); staging again turns it back on. (2) Mine, in the draft: a zero-length flight under reduced motion handed the tracking
+spring a huge velocity (vw 147 → 31 million → 2241 over 3 s); the camera is snapped instead, as `_chainFrame` does.
+
+**The Escape-pressing specs.** 48 files (46 journeys, 2 generated) press Escape 79 times, in 142 tests. They ran on a
+survey bundle whose page rung reported each time it was reached (correlated to the running test by time, none unplaced).
+Exactly two presses reached it, both with nothing open, both removed with the reason at the site:
+`roll-execution.spec.ts` (an Esc after Shift+1, which opens nothing; it now closed the page and the hand the test commits
+from) and `pane-keyboard.spec.ts` (a second Esc asserting the article stays, the rule the owner reversed; the pane's own
+press stays the claim). 140 passed as they were.
+
+**Proof.** `e2e/journeys/esc-closes-article.spec.ts` (6 tests, 1440x900 and 390x631): one press per layer (player, drawer,
+page), the address, the same app, canvas and drawing context, nothing fetched, the camera's travel by quarters, every node
+inside the visible map at rest, the whole map still there after the lease, Back and Forward, a drag mid-flight, Esc in the
+search field, reduced motion, and the map press's camera after its lease. Mutants (each alone, after a clean control):
+
+| mutant | red at |
+|---|---|
+| E1 the player's Esc goes on down the ladder | "Esc closes only the video player: the page is whole" |
+| E2 the drawer and the page in one press (`else` dropped) | first SURVIVED: the logo hands a desktop's keys to the search field, so the `!typing` guard saved the page alone; with a Tab first, "Esc closes only the drawer: it is shut and the page is whole" |
+| E3 the address not written | "the address is the map's, written as a new entry with the close's mark" |
+| E4 a reload on close (`location.assign`) | the harness's navigation tripwire ("UNDECLARED page-initiated navigation"), 4 tests |
+| E5 the camera jumps (snapped at the press) | "the frame after the press: the camera has barely moved", both sizes |
+| E6 a press mid-flight ignored | "the zoom stays where the drag took it" |
+| E7 reduced motion ignored | "the final framing on the first frame" |
+| E8 no pull-back (the press's small framing) | "every node the map draws is inside the visible map", both sizes |
+| E9 free roam keeps the staged framing | "the whole map stays after the camera's lease has ended"; "the map press's camera stays after its lease (vw 220 → 147)" |
+
+Also run, all local: `npm run test:curated` (64 of 64, the deploy gate's count exact) and `npm run ci:validate`. Here the
+borrowed site build's `/postscript.js` carried another branch's stamp (1.310.0), so bundle-version.spec.ts was red until a copy
+stamped with this version was served. Not covered: the `!typing` guard on the rung alone (every field is in the drawer, whose rung takes Esc first, or stops Esc
+itself), a held Esc's repeats, and a phone (no Esc).
+
+**Bytes.** Eager gzip +174 B on dev v1.340.0 (397,518 → 397,692; raw +552), +4,825 of the 5,000 per-change cap since the
+baseline, 2,308 B under the action line. The orchestrator took all of it (option A, ~160 B estimated) over a 60 B brief:
+the whole-map fit alone is ~45 B, the 2.5 s branch ~21, the stop on any input ~43, the two fixes ~34.

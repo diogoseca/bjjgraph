@@ -146,12 +146,12 @@ description: "The top half guard player denying the arm and preventing the figur
     {
       "@type": "VideoObject",
       "position": 1,
-      "name": "Escaping \u0026 Preventing the Kimura from Half Guard | BJJ Submission Defence",
-      "description": "Half Guard to Kimura Trap (Defender) film study: Escaping \u0026 Preventing the Kimura from Half Guard | BJJ Submission Defence.",
-      "thumbnailUrl": "https://i.ytimg.com/vi/7dU6lsfyowU/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/7dU6lsfyowU",
-      "url": "https://www.youtube.com/watch?v=7dU6lsfyowU",
-      "duration": "PT258S"
+      "name": "The Unbreakable Shoulder!! How To Escape The Kimura Shoulder Lock",
+      "description": "Half Guard to Kimura Trap (Defender) film study: The Unbreakable Shoulder!! How To Escape The Kimura Shoulder Lock.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/K-jNAtORHf8/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/K-jNAtORHf8?start=617",
+      "url": "https://www.youtube.com/watch?v=K-jNAtORHf8",
+      "duration": "PT778S"
     }
   ]
 }
@@ -179,9 +179,9 @@ As the top player your defence is decided before the grip closes, not after. Onc
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=7dU6lsfyowU)
+![](https://www.youtube.com/watch?v=K-jNAtORHf8&start=617)
 
-<p class="clip-credit"><strong>Escaping &amp; Preventing the Kimura from Half Guard | BJJ Submission Defence</strong> · 4:18 · <a href="https://www.youtube.com/watch?v=7dU6lsfyowU" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>The Unbreakable Shoulder!! How To Escape The Kimura Shoulder Lock</strong> · 12:58 · <a href="https://www.youtube.com/watch?v=K-jNAtORHf8&t=617s" rel="noopener">Watch on YouTube from 10:17</a></p>
 
 </div>
 

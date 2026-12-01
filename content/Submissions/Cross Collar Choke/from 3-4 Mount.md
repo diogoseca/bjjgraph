@@ -46,6 +46,16 @@ description: "Master the cross collar choke from 3-4 mount in BJJ. Complete guid
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "Three-Quarter Mount Sneaky Choke to Cross Collar",
+      "description": "Cross Collar Choke from 3-4 Mount film study: Three-Quarter Mount Sneaky Choke to Cross Collar.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/mLxSUdEZEy4/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/mLxSUdEZEy4?start=57",
+      "url": "https://www.youtube.com/watch?v=mLxSUdEZEy4",
+      "duration": "PT277S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "Palm up cross choke variation",
       "description": "Cross Collar Choke from 3-4 Mount film study: Palm up cross choke variation.",
       "thumbnailUrl": "https://i.ytimg.com/vi/DrAxA8KUxbo/hqdefault.jpg",
@@ -108,6 +118,14 @@ The 3-4 mount also allows the attacker to use their posted leg to drive forward 
 
 <p class="section-subtitle">Watch Cross Collar Choke from 3-4 Mount in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=mLxSUdEZEy4&start=57)
+
+<p class="clip-credit"><strong>Three-Quarter Mount Sneaky Choke to Cross Collar</strong> · 4:37 · <a href="https://www.youtube.com/watch?v=mLxSUdEZEy4&t=57s" rel="noopener">Watch on YouTube from 0:57</a></p>
+
+</div>
 
 <div class="film-clip">
 

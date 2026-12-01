@@ -160,12 +160,12 @@ description: "Complete defensive guide against the guillotine choke from guillot
     {
       "@type": "VideoObject",
       "position": 1,
-      "name": "Guillotine Escape Secrets - 4 Pointing From Bottom Side Head\u2026",
-      "description": "Guillotine Choke from Guillotine Control (Defender) film study: Guillotine Escape Secrets - 4 Pointing From Bottom Side Head\u2026.",
-      "thumbnailUrl": "https://i.ytimg.com/vi/bkTJD6RIyKY/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/bkTJD6RIyKY",
-      "url": "https://www.youtube.com/watch?v=bkTJD6RIyKY",
-      "duration": "PT117S"
+      "name": "How To Escape The Guillotine Choke",
+      "description": "Guillotine Choke from Guillotine Control (Defender) film study: How To Escape The Guillotine Choke.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/BBenNflzVSg/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/BBenNflzVSg?start=71",
+      "url": "https://www.youtube.com/watch?v=BBenNflzVSg",
+      "duration": "PT313S"
     },
     {
       "@type": "VideoObject",
@@ -206,9 +206,9 @@ The most critical defensive principle is that prevention is vastly easier than e
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=bkTJD6RIyKY)
+![](https://www.youtube.com/watch?v=BBenNflzVSg&start=71)
 
-<p class="clip-credit"><strong>Guillotine Escape Secrets - 4 Pointing From Bottom Side Head…</strong> · 1:57 · <a href="https://www.youtube.com/watch?v=bkTJD6RIyKY" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>How To Escape The Guillotine Choke</strong> · 5:13 · <a href="https://www.youtube.com/watch?v=BBenNflzVSg&t=71s" rel="noopener">Watch on YouTube from 1:11</a></p>
 
 </div>
 

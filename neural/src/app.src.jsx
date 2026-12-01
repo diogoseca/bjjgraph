@@ -229,6 +229,11 @@ const NG_CAM_RHO = 1.2;         // van Wijk's rho: how far a long flight zooms o
 const NG_CAM_TRACK_W = 6;       // the tracking spring, rad/s (critically damped)
 const NG_CAM_EDGE_SEC = 0.3;    // how long the lift's band edge takes to reach a new band
 const NG_CAM_LIFT_SOFT = 6;     // the soft clamp's knee, px
+// ESC'S PULL-BACK TO THE WHOLE MAP (ESC1; the owner, 1 Dec 2026: "zoom out slowly to reveal all nodes"), seconds on the frame
+// clock, exact, sine-eased from rest to rest by `_camStep`. Measured beside it: the stock pace for the same zoom is ~1.3 s
+// (pi/2 x 2.7 ln-units / 3.2 at 1440x900), and the opening lands 2.4 s after its pick (NG_CAM_OPEN_LAND). At 1.5 the
+// pull-back read as the usual cut; at 2.5 as a pull-back (the frames of both are in the PR, ESC1).
+const NG_ESC_PULL = 2.5;
 // ── THE OPENING AND EVERY STAGED RESTART ARE DIRECTED (v1.237.0, owner U48 → U50 d) ─────────────────
 // Owner, 2026-10-27, on the round-1 preview: "It seems weird that the graph ... moves up. It would make
 // sense if the scaffold was already appearing ... the zoom should already have started in the first
@@ -1426,6 +1431,13 @@ class Component extends DCLogic {
         if (this.stopReplay("esc")) return;  // a film is ambient chrome: it stops before the pane closes
         if (this._czLookBack("esc")) return;   // a cloze's look: back to its drawer (S3)
         if (this.deckShown) this.setDeckOpen(false);
+        // ...AND LAST, THE PAGE (ESC1; the owner, 1 Dec 2026: "pressing Esc should close current article (also change url
+        // without reloading the whole page and zoom out slowly to reveal all nodes as visible in the viewport"). Only when
+        // nothing above is up, one press per layer. The bare map's own close (`_closePage`: the page whole, free roam, the
+        // address pushed, a roll under way filed in Last rolls as the press files it), then the whole map (`_pullBack`).
+        // Never from a text field (its Esc is the drawer's, above). It stops where the press stops: free roam, and a
+        // Principle, a Learning entry or a System (reference law). Pinned by e2e/journeys/esc-closes-article.spec.ts.
+        else if (!typing && this._closePage()) this._pullBack();
       } else if (!typing && this.deckShown && this._viewMode === "history" && this._drillView === "home" && !this._paneStudyActive() && (e.key === "ArrowLeft" || e.key === "ArrowRight" || e.key === "ArrowUp" || e.key === "ArrowDown")) {
         // LAST ROLLS' KEYS (L3, ruling 2): ↑ ↓ walk the places; ← → do nothing here (they paged the deck a row held until
         // v1.293.0), and are still taken, so they never reach the branches below. ⏎ and Space are further down (`_placeOpen`).
@@ -1546,9 +1558,12 @@ class Component extends DCLogic {
     // a click carries no `repeat`, so the card's own listener asks here (FOLLOW2-R1: a held Enter must not play the
     // card it has just shown, nor play on into the next hand). LIFTERS: the next keydown (it writes the flag again) and
     // any keyup, so the flag is set only while a key is held and repeating.
-    this._on(window, "keydown", (e) => { this._kbNav = true; this._keyRepeat = !!e.repeat; }, true);
+    // ...and a key or a press anywhere ends Esc's pull-back where the camera is (`_pullStop`, ESC1). A held key's repeats are not
+    // new input: a held Esc must not stop the pull-back its own first press began.
+    this._on(window, "keydown", (e) => { if (!e.repeat) this._pullStop(); this._kbNav = true; this._keyRepeat = !!e.repeat; }, true);
     this._on(window, "keyup", () => { this._keyRepeat = false; }, true);
     this._on(window, "pointerdown", (event) => {
+      this._pullStop();
       this._kbNav = false;
       // Track before the deferred reader exists too: adopting or resizing a
       // pressed control changes pointerup's target and loses the native click.
@@ -5148,6 +5163,21 @@ class Component extends DCLogic {
     } else this.setFocusIdxSet(idxs, noFrame);
   }
   closeConcept() { this.clearFocus(); this.showExplorerList(); }
+  /** ESC'S PULL-BACK TO THE WHOLE MAP (ESC1; `_onKey`, after `_closePage`). The Principle map's own fit (`focusConcept`, above):
+   *  every node the map shows, padding 1.3, under the top row (64, as there). Its own box, because `_viewRect` still answers
+   *  the hidden reader's band in free roam (measured 74..386 px of 900 at 1440x900: the map press's framing), and the map is
+   *  the whole screen once the page has gone. Esc has shut the drawer first, so the box starts at 0; a drawer opened later
+   *  moves the target by `_paneCameraTarget`, as for every target. From rest (`_cm`), over NG_ESC_PULL on the frame clock
+   *  (updateCamera); under reduced motion the camera is put on the final framing at once (the snap `_chainFrame` uses: a
+   *  flight of zero length handed the tracking spring a huge velocity, vw 147 → 31 million → 2241 over 3 s). `_pull`'s LIFTERS: its own deadline, and any
+   *  press or key (`_pullStop`, from the window's two capture listeners), which leaves the camera where it is, at rest. A
+   *  wheel or a pinch writes the camera and its target whole, and takes over by itself. */
+  _pullBack() {
+    this.frameNodes(this.nodes.filter((n) => n.rep !== false && this.rsAllowsIdx(n.idx)).map((n) => n.idx), { left: 0, top: 64, width: this.W, height: this.H - 64, padding: 1.3 });
+    this._cm = null; this._pull = this.now + NG_ESC_PULL;
+    this._reducedMotion() && Object.assign(this.cam, this.camTarget, { lvw: Math.log(this.camTarget.vw) });
+  }
+  _pullStop() { if (this.now < this._pull) { this._pull = 0; Object.assign(this.camTarget, this.cam); this._cm = null; } }
 
   // Deliberately NO speculative warm for systems.json. An idle callback fires long before a
   // hand exists on a cold boot, so "warm it at idle" simply put all 324KB back on the
@@ -14267,8 +14297,9 @@ class Component extends DCLogic {
     this._closePage();
   }
   /**
-   * THE PAGE OF A PLACE, CLOSED: the map alone, and the address the site's root (BGCLOSE). One caller: a press on the
-   * bare map (`_tapBackground`).
+   * THE PAGE OF A PLACE, CLOSED: the map alone, and the address the site's root (BGCLOSE). Two callers: a press on the
+   * bare map (`_tapBackground`), and Esc when nothing is above the page (`_onKey`, ESC1, which then pulls back to the whole
+   * map, `_pullBack`).
    *  · NOT WHEN NOTHING OF A PLACE IS UP (`_roam`): free roam already, or a Principle, a Learning entry or a System,
    *    which is a page opened on purpose and stays (reference law, U123: `_leaveRollForReference` sets the same flag).
    *  · A ROLL UNDER WAY is closed with it and filed in Last rolls exactly as free roam always filed it (`_closeRoll`,
@@ -14335,6 +14366,11 @@ class Component extends DCLogic {
       this.camTarget = t;
       this.holdCamera();
     }
+    // ...AND FREE ROAM ENDS A STAGED BOARD'S FRAMING (ESC1). `_staged` outlives the close, and `stagedIdle` (updateCamera)
+    // re-aimed the camera at the closed page's node the moment the lease above ran out: measured on v1.308.0, the map press
+    // went back from vw 220 to the reading zoom (147) at 8 s, and Esc's whole map from 2241 to 147. A real pan ends it the
+    // same way (attachInput); staging again (`stageRollAt`) turns it back on. Pinned by esc-closes-article.spec.ts.
+    this._stagedCamFree = false;
     this.fx("roam_entered", {});
   }
   _suppressTray(hide) {
@@ -24098,7 +24134,9 @@ class Component extends DCLogic {
       && !this.camHeld() && !this.userActiveNow();
     const clamp = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
     const ctx = { holdLift: this.paused && !execution && !this.camHeld() && !this._conceptId };
-    if (!this.introDone) {
+    // ESC'S PULL-BACK (`_pullBack`): its own exact time, first, so no other pace can take its flight (reduced motion: snapped there)
+    if (this.now < this._pull) { ctx.dur = () => NG_ESC_PULL; ctx.exact = true; }
+    else if (!this.introDone) {
       // the intro's parting overview must have landed before it hands over at 3.2s
       ctx.trackW = 3; ctx.dur = () => clamp(3.0 - el, 0.6, 1.4);
     } else if (this._arriveWide && this.now < (this._arriveWideUntil || 0)) {
