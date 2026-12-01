@@ -23722,3 +23722,42 @@ itself), a held Esc's repeats, and a phone (no Esc).
 **Bytes.** Eager gzip +174 B on dev v1.340.0 (397,518 → 397,692; raw +552), +4,825 of the 5,000 per-change cap since the
 baseline, 2,308 B under the action line. The orchestrator took all of it (option A, ~160 B estimated) over a 60 B brief:
 the whole-map fit alone is ~45 B, the 2.5 s branch ~21, the stop on any input ~43, the two fixes ~34.
+
+## v1.347.0 — The plan's value warms up in slices of a few milliseconds, so a tap never waits for it (fix-plan-warmup; the orchestrator's ruling, 1 Dec 2026)
+
+**What was wrong.** On a phone slowed 4× (CDP, 390×631) the value's warm-up (v1.340.0) ran as whole tasks. Each step took
+0.24–0.39 s: the law replayed from the start, then one whole adjoint. Its end took 1.1–1.2 s: `ready` built the whole plan, and
+inside it `_gameplanWeakFallback` → `weakSpots` → `flowScore` scored FLOW's weak spots again (0.81 s in a CPU profile), because
+a deck's cards had landed meanwhile (`_publishKnowledge("deck-hydrated")` clears that score). A tap that landed in one of them
+waited for it.
+
+**The fix.** FLOW's backward pass and adjoint are generators that yield after every ply (`ngFlowBackwardSteps`,
+`ngFlowAdjointSteps`). The sync names drive them through (`ngFlowRun`), so the weak spots run the same code. The adjoint
+generator is a `const`, since every export-strip reads `export function ` with a space. The law is a generator (`ngPqLaw`)
+that yields where it needs a value, and every 256 things or position. The warm-up is one walk of it, pricing a ply at a time,
+`NG_PQ_SLICE` = 10 ms a task: the first slice after the frame, every next one a task of its own. Every slice is timed whole,
+`ready` included (`ngPracticeCounts().slices`, `sliceMax`). `ready` now repaints only a practice session still empty; it builds
+nothing, and the next open builds the plan from the memo.
+
+**Measured** (390×631, touch, CPU 4×, 3 runs each; the taps inert, recorded and swallowed on `window` before any app listener):
+- **The warm-up's longest task:** 1,131–1,175 ms before; 19.6–30.6 ms after, every slice, 6 runs on 2 pages.
+- **A tap during it, on the map page:** median 412–504 → 347–554 ms, worst 1,065–1,734 → 862–1,294 ms. With no warm-up at all,
+  the same page gives a median of 293–510 ms and a worst of 565–930 ms.
+- **The floor:** the app's own draw loop (`startLoop` → `_tick` every animation frame, on a 2D canvas, also when idle) costs
+  0.1–0.4 s a frame at 4×. With no warm-up and no taps the page runs about 10 s of long tasks in a 10 s window.
+- **The warm-up's wall time:** 4.3–5.7 s → 16–19 s on the map page, and 8.5–11 s on the practice page (before, it ended before
+  that page opened). The browser runs about one slice between two of the page's slow frames: a frame per slice gave 11–17 s,
+  a timer per slice 16–19 s. In the journeys, where the app's loop does not run, the warm-up ends in a few seconds. While it
+  runs, a plan opened is the traffic order, and says so. The options (a bigger slice, a worker, the draw loop) are in
+  reports/planner.md.
+
+**Pinned.**
+- `e2e/journeys/practice-order.spec.ts` "the value warms up in slices: no task of it runs over 50 ms on a phone slowed 4x",
+  touch and mouse. Positive checks: values priced, more than one slice. Mutants W1 (`NG_PQ_SLICE = Infinity`) and W2 (`ready`
+  building the plan) turn it red; under W2 the longest slice was 170–215 ms.
+- `tests/plan_blend.test.mjs`: the warm-up runs in more than one task. Its "the plan from the memo is the plan priced afresh"
+  now runs through the sliced walk.
+
+**Bytes.** Eager gzip +83 B on dev v1.343.0 (397,692 → 397,775). Deferred +694 B raw, all gameplan.js; the ceiling moved to
+581,573 B in its own commit (U207 a).
+
