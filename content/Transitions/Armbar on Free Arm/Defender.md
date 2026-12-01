@@ -56,7 +56,7 @@ description: "How to defend against Armbar on Free Arm in BJJ. Recognition cues,
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest recognition cue that an armbar on your free arm is being attempted?",
+      "name": "Gift Wrap bottom: what's the first sign of an armbar on your free arm?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is feeling the attacker's non-Gift-Wrap hand grab your free arm's wrist or forearm while still in Gift Wrap position. This secondary arm control precedes the hip pivot and leg swing. If you can deny this initial grip by keeping your arm retracted with elbow tight, the attacker cannot initiate the armbar sequence effectively."
@@ -72,7 +72,7 @@ description: "How to defend against Armbar on Free Arm in BJJ. Recognition cues,
     },
     {
       "@type": "Question",
-      "name": "Gift wrap bottom: your free arm is being extended and you cannot retract it — last-resort defense?",
+      "name": "Gift Wrap armbar, can't pull your free arm back: last-resort defense?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Rotate your forearm so your thumb points toward the ceiling, which strengthens the elbow joint's resistance to hyperextension. Simultaneously grip your own wrist with whatever reach your trapped Gift Wrap arm allows, or clasp your hands together if possible. Bridge your hips toward the attacker to stack them and compromise their finishing angle. If extension continues, tap before feeling a pop - preserving your elbow is more important than the round."
@@ -80,7 +80,7 @@ description: "How to defend against Armbar on Free Arm in BJJ. Recognition cues,
     },
     {
       "@type": "Question",
-      "name": "How does recovering your trapped arm from the Gift Wrap change the defensive equation?",
+      "name": "Gift Wrap: what do you gain by freeing your trapped arm?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Recovering the trapped arm eliminates the core dilemma that makes the Armbar on Free Arm effective. With two hands available, you can defend the neck with one hand while protecting the other arm from isolation, or use both hands in coordinated grip fighting and framing. The attacker loses their systematic advantage because they can no longer force a choice between neck defense and arm protection."
@@ -88,7 +88,7 @@ description: "How to defend against Armbar on Free Arm in BJJ. Recognition cues,
     },
     {
       "@type": "Question",
-      "name": "What is the correct defensive arm position when you sense the armbar is being set up?",
+      "name": "Gift Wrap, you sense an armbar setup: how do you hold your free arm?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Keep the free arm bent at approximately 90 degrees with your elbow clamped tightly against your ribs. Grip your own collar, belt, or opposite shoulder to anchor the arm in place. Do not extend the arm to push, frame, or reach for anything. This bent, anchored position denies the attacker the extension angle they need and forces them to work much harder to isolate and straighten the limb."

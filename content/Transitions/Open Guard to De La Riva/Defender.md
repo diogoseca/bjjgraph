@@ -56,7 +56,7 @@ description: "Defend against the Open Guard to De La Riva transition as the top 
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest cue your opponent is entering De La Riva from open guard?",
+      "name": "Open Guard: what's the first sign they're entering De La Riva?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is your opponent reaching for your near ankle or pant leg on the hooking side while simultaneously angling their hips to create a perpendicular relationship to your stance. This grip attempt precedes the hook thread and represents the ideal intervention point where a simple grip strip or backstep denies the entire entry sequence."
@@ -64,7 +64,7 @@ description: "Defend against the Open Guard to De La Riva transition as the top 
     },
     {
       "@type": "Question",
-      "name": "Why is early intervention critical when defending against the DLR hook entry?",
+      "name": "De La Riva entry: why stop the hook early?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Once the DLR hook is fully seated behind your knee with complementary grips established, dismantling the position requires significantly more energy and exposes you to sweep and back take threats during the removal process. Early intervention when the opponent is still reaching for grips or beginning to thread requires minimal effort and keeps you in a passing position."
@@ -72,7 +72,7 @@ description: "Defend against the Open Guard to De La Riva transition as the top 
     },
     {
       "@type": "Question",
-      "name": "How does your weight distribution affect vulnerability to the DLR hook during guard passing?",
+      "name": "De La Riva entry, you're passing: where do you keep your weight?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Committing excessive weight to your lead leg makes the DLR hook entry significantly easier because the bottom player can thread the hook against a planted leg that cannot be retracted quickly. Distributing weight evenly or keeping it slightly rearward allows you to retract the lead leg when you recognize the hook attempt, denying entry before it develops."
@@ -80,7 +80,7 @@ description: "Defend against the Open Guard to De La Riva transition as the top 
     },
     {
       "@type": "Question",
-      "name": "What happens if you drive forward with pressure after the opponent has partially set the DLR hook?",
+      "name": "De La Riva hook partly set: what happens if you drive forward?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Driving forward into a partially established DLR hook is dangerous because forward momentum feeds directly into the guard player's berimbolo and inversion entries. The hook creates a pivot point, and your forward pressure provides the energy they need to rotate underneath you toward back control. Address the hook first through backstep or lateral movement."
@@ -88,7 +88,7 @@ description: "Defend against the Open Guard to De La Riva transition as the top 
     },
     {
       "@type": "Question",
-      "name": "They have your ankle but have not threaded the DLR hook: what is your optimal response?",
+      "name": "De La Riva entry, they have your ankle but no hook yet: what now?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately strip the ankle grip using a two-on-one break or by circling your foot and pulling your leg back sharply. This is the highest-value intervention point because the ankle grip is the prerequisite for the hook entry. Without it, the opponent cannot anchor their threading attempt. After stripping, immediately advance passing pressure before they re-grip."

@@ -74,7 +74,7 @@ description: "Learn to execute the cross collar choke from closed guard with dee
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which structures does the cross collar choke target, and how does hand placement change that?",
+      "name": "Closed Guard cross collar choke: what do well-placed hands attack?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The cross collar choke targets the carotid arteries on both sides of the neck, restricting blood flow to the brain to induce unconsciousness. Proper hand placement positions the bony edge of each forearm directly over a carotid artery, creating bilateral compression through the scissoring action of crossed forearms. If hands are placed too centrally, the pressure shifts to the trachea, creating a painful but less effective air choke that is easier to endure and defend. The thumb-in and palm-up grip orientations align the forearm bones optimally against the arterial targets."
@@ -82,7 +82,7 @@ description: "Learn to execute the cross collar choke from closed guard with dee
     },
     {
       "@type": "Question",
-      "name": "They posture up after your first collar grip in closed guard - what adjustment stops the escape?",
+      "name": "Closed Guard, they posture up after your first collar grip: what now?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately increase heel pressure into the opponent's lower back while pulling your knees toward your chest to counteract their upward posture movement. Simultaneously, use your free hand to re-engage a collar drag behind their head or grab the back of their collar to maintain broken posture. If they continue driving upward despite this, switch the free hand to an overhook or wrist control on their posting arm, which both prevents full posture recovery and sets up a transition to hip bump sweep if the choke opportunity closes completely."
@@ -90,7 +90,7 @@ description: "Learn to execute the cross collar choke from closed guard with dee
     },
     {
       "@type": "Question",
-      "name": "From closed guard, what tells you the cross collar choke is on the carotids, not the trachea?",
+      "name": "Cross Collar Choke: what shows it's on the arteries, not the windpipe?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "A properly positioned blood choke produces a sensation of pressure on the sides of the neck without significant pain or choking on the windpipe. The recipient will feel lightheadedness and visual narrowing within 5-8 seconds rather than the gagging and coughing associated with tracheal pressure. For the attacker, the forearms should feel resistance against the muscular sides of the neck rather than compressing the softer front of the throat. If the opponent coughs or makes gagging sounds, reposition your grips more laterally to shift pressure from the trachea to the arteries."
@@ -98,7 +98,7 @@ description: "Learn to execute the cross collar choke from closed guard with dee
     },
     {
       "@type": "Question",
-      "name": "Why break posture fully before the second collar grip, and what happens if you skip it?",
+      "name": "Closed Guard choke: why break posture fully before the second grip?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Breaking posture eliminates the opponent's ability to use their arm length and leverage advantage to strip grips or create distance. When posture is fully broken, the opponent's hands are trapped close to your body and their base is compromised, giving you a clear window to thread the second grip without interference. Skipping posture breaking means the opponent can extend their arms, push off your chest or hips, and easily strip the first collar grip with two free hands while sitting upright. This is the single most common reason the technique fails at intermediate levels."
@@ -106,7 +106,7 @@ description: "Learn to execute the cross collar choke from closed guard with dee
     },
     {
       "@type": "Question",
-      "name": "How should you immediately respond when your training partner taps to the cross collar choke?",
+      "name": "Cross Collar Choke, your training partner taps: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Release both collar grips immediately upon feeling or hearing the tap, without applying any additional pressure. Open your guard to give your partner space to separate and recover circulation. Do not hold the position while releasing grips slowly. Blood chokes restrict brain circulation, so even a few extra seconds of pressure after the tap can cause unnecessary dizziness or risk unconsciousness. Check that your partner is alert and responsive before resetting. If they appear disoriented, give them time to fully recover before continuing training."
@@ -114,7 +114,7 @@ description: "Learn to execute the cross collar choke from closed guard with dee
     },
     {
       "@type": "Question",
-      "name": "They tuck the chin against your closed guard collar choke - what grip adjustment finishes it?",
+      "name": "Closed Guard collar choke, they tuck their chin: how do you finish?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Angle your hips further to one side to change the vector of forearm pressure, creating a diagonal line that bypasses the chin tuck by compressing the artery from a lateral angle rather than straight on. You can also walk your first grip deeper by incrementally regripping while maintaining leg pressure, forcing the forearm beneath their chin through progressive depth rather than brute force. Another option is to use your free hand to frame against their jaw, creating a small window to slide the second grip beneath the chin before they can re-tuck."

@@ -56,7 +56,7 @@ description: "Defend the Deep Half Sweep in BJJ. Recognition cues, defensive cou
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What cue shows the bottom player is loading the deep half sweep rather than another attack?",
+      "name": "Deep Half Sweep: what early cue sets it apart from other attacks?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is the bottom player walking their feet in small steps toward your head. This angle creation is unique to the hip-lift sweep and distinguishes it from the rolling back take which involves turning away from you or the Waiter Sweep which involves their free hand reaching for your far leg. When you feel the foot walking combined with increased shoulder pressure against your inner thigh, the hip-lift sweep is being loaded."
@@ -64,7 +64,7 @@ description: "Defend the Deep Half Sweep in BJJ. Recognition cues, defensive cou
     },
     {
       "@type": "Question",
-      "name": "Why is driving heavy crossface pressure a risky defensive strategy against the Deep Half Sweep?",
+      "name": "Deep Half Sweep: what is the main risk of a heavy crossface?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Heavy crossface pressure requires committing your weight forward toward the bottom player's head side. This forward weight commitment is exactly what powers the Deep Half Sweep, as the bottom player uses your forward pressure combined with their hip elevation to tip you over. A skilled deep half player will deliberately bait the crossface to load the sweep. Instead, use crossface to control their head direction without driving your full weight forward."
@@ -72,7 +72,7 @@ description: "Defend the Deep Half Sweep in BJJ. Recognition cues, defensive cou
     },
     {
       "@type": "Question",
-      "name": "What is the optimal timing window for executing the backstep counter against the Deep Half Sweep?",
+      "name": "Deep Half Sweep: when is the best time to backstep against it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The optimal backstep timing is immediately after you feel the bottom player commit to their foot walking but before they begin the hip elevation. At this point, their focus is on creating angle rather than maintaining leg control, creating a brief window where your trapped leg is less actively restrained. If you backstep too early they have not committed and can easily readjust. If you backstep too late during the elevation their upward pressure makes extraction much more difficult."
@@ -80,7 +80,7 @@ description: "Defend the Deep Half Sweep in BJJ. Recognition cues, defensive cou
     },
     {
       "@type": "Question",
-      "name": "How should you adjust your weight distribution when you feel the sweep elevation beginning?",
+      "name": "Deep Half Sweep, you feel the lift start: where does your weight go?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately shift your weight backward by dropping your hips away from the bottom player's shoulder and posting your free leg wider behind you. Do not try to drive forward to counter the elevation as this feeds the sweep. The goal is to remove your weight from their shoulder fulcrum point so their elevation lifts nothing. Simultaneously widen your base laterally to create stability against the forward-directed sweep force."

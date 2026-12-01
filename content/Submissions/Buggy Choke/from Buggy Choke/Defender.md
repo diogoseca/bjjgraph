@@ -56,7 +56,7 @@ description: "Recognize Buggy Choke from Buggy Choke and interrupt its required 
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Against Buggy Choke from Buggy Choke, what connection do you address first?",
+      "name": "Buggy Choke defense: what connection do you deal with first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Recognize the head-and-arm enclosure before pressure develops."

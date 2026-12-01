@@ -68,7 +68,7 @@ description: "The top player opens the high Invisible Collar enclosure before re
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Invisible Collar Posture Recovery: what does identify the defending side require?",
+      "name": "Invisible Collar Posture Recovery: where do you start?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Begin as the top player caught by the bottom holder's high Invisible Collar leg enclosure."
@@ -76,7 +76,7 @@ description: "The top player opens the high Invisible Collar enclosure before re
     },
     {
       "@type": "Question",
-      "name": "Invisible Collar Posture Recovery: what does protect alignment require?",
+      "name": "Invisible Collar Posture Recovery: what protects your posture?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Keep the head and shoulders aligned instead of forcing posture through a closed enclosure."
@@ -84,7 +84,7 @@ description: "The top player opens the high Invisible Collar enclosure before re
     },
     {
       "@type": "Question",
-      "name": "Invisible Collar Posture Recovery: what does open the high connection require?",
+      "name": "Invisible Collar Posture Recovery: what must the high connection do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Release the high enclosure while respecting the position of the head, arm and raised knees."
@@ -92,7 +92,7 @@ description: "The top player opens the high Invisible Collar enclosure before re
     },
     {
       "@type": "Question",
-      "name": "Invisible Collar Posture Recovery: what does free the shoulders require?",
+      "name": "Invisible Collar Posture Recovery: what frees your shoulders?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Clear the shoulder line before trying to rebuild upright posture."
@@ -100,7 +100,7 @@ description: "The top player opens the high Invisible Collar enclosure before re
     },
     {
       "@type": "Question",
-      "name": "Invisible Collar Posture Recovery: what does recover closed-guard posture require?",
+      "name": "Invisible Collar Posture Recovery: where are you if legs close lower?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When ordinary guard closes, recognize Closed Guard/Top with the high enclosure removed."
@@ -108,7 +108,7 @@ description: "The top player opens the high Invisible Collar enclosure before re
     },
     {
       "@type": "Question",
-      "name": "Invisible Collar Posture Recovery: what does recover facing open guard require?",
+      "name": "Invisible Collar Posture Recovery: where are you if legs cannot close?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When the legs cannot close, recognize facing Open Guard/Top; an intact high enclosure remains a failed recovery."

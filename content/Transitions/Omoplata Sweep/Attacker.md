@@ -74,7 +74,7 @@ description: "How to execute the Omoplata Sweep in BJJ. Attacking perspective wi
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the primary defensive reaction that creates the opportunity for the omoplata sweep?",
+      "name": "Omoplata Sweep: what mainly creates your chance to sweep?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The opponent's reaction to genuine omoplata submission pressure creates the sweep opportunity. When you establish the omoplata position and apply real shoulder lock pressure, the opponent must drive their weight forward, attempt to roll toward their trapped shoulder, or try to posture up. This defensive movement compromises their base and creates momentum you redirect into the sweep. Without genuine submission pressure, the opponent has no reason to react, and the sweep becomes a predictable strength-based movement that experienced grapplers defend easily."
@@ -82,7 +82,7 @@ description: "How to execute the Omoplata Sweep in BJJ. Attacking perspective wi
     },
     {
       "@type": "Question",
-      "name": "Your opponent posts their free hand firmly on the mat as you attempt the sweep. How do you adjust?",
+      "name": "Omoplata Sweep, they post their free hand: how do you adjust?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When the opponent posts their free hand, immediately attack that posted arm rather than trying to power through the post. Control their posting wrist with your free hand and threaten a kimura by sliding your arm under their elbow. This creates a new submission dilemma that forces them to abandon the post to defend their arm. Alternatively, trap their wrist against the mat and change the sweep angle to go diagonally over the posted arm. The key principle is that a solid post cannot be overcome with force but can always be attacked or circumvented with technique."
@@ -90,7 +90,7 @@ description: "How to execute the Omoplata Sweep in BJJ. Attacking perspective wi
     },
     {
       "@type": "Question",
-      "name": "What is the most critical hip movement in the omoplata sweep execution?",
+      "name": "Omoplata Sweep: what is the most critical hip movement?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The initial hip pivot to achieve a perpendicular angle relative to your opponent is the most critical hip movement. Without this pivot to approximately 90 degrees, the sweep becomes a linear push against the opponent's weight rather than an angular rotation using leverage. The perpendicular angle transforms the mechanics from a direct lift (requiring significant strength) into a rotational lever system where your body angle multiplies force. This pivot must happen before the leg swings over the shoulder and before the sweep is initiated. Attempting the sweep from a parallel or shallow angle dramatically reduces success percentage."
@@ -98,7 +98,7 @@ description: "How to execute the Omoplata Sweep in BJJ. Attacking perspective wi
     },
     {
       "@type": "Question",
-      "name": "Why is maintaining sleeve or wrist control throughout the entire sweep non-negotiable?",
+      "name": "Omoplata Sweep: what does constant sleeve or wrist control do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Arm control eliminates the opponent's primary defense against the sweep: posting. If the opponent can extend their trapped arm and post on the mat, they create a tripod base that absorbs the sweep force and prevents rotation. Additionally, maintaining arm control preserves the omoplata submission threat throughout the sweep, meaning the opponent must simultaneously defend the shoulder lock and the sweep. Finally, arm isolation that survives the sweep gives you an immediate submission threat from mount, converting positional advantage directly into finishing opportunity without needing to re-establish control."
@@ -106,7 +106,7 @@ description: "How to execute the Omoplata Sweep in BJJ. Attacking perspective wi
     },
     {
       "@type": "Question",
-      "name": "They back away as you establish the omoplata: which grip and leg adjustments stop the escape?",
+      "name": "Omoplata, they back away: what is your main tool to stop them?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately deepen your right leg hook around their hip to anchor them and prevent backward movement. Pull their trapped sleeve toward your hip to shorten the distance and load their weight forward. If you have a collar grip with your free hand, pull it aggressively to break their posture and prevent the retreat. If they manage partial distance, follow their hips with yours by scooting forward rather than reaching with your arms. The right leg hook is the primary retention tool here because it creates a closed circuit around their hip that they cannot simply back out of."
@@ -114,7 +114,7 @@ description: "How to execute the Omoplata Sweep in BJJ. Attacking perspective wi
     },
     {
       "@type": "Question",
-      "name": "When is the optimal moment to fire the omoplata sweep relative to their defensive reaction?",
+      "name": "Omoplata Sweep: when is the best moment to sweep as they react?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The optimal moment is when the opponent's weight has shifted forward past their base but before they have completed their defensive movement and re-established stability. This window typically opens 0.5-1 second after they begin reacting to the omoplata pressure. If you sweep too early, before they commit their weight, they can simply sit back. If you sweep too late, after they have completed their forward roll or re-established base, you miss the momentum. The sweep should coincide with the apex of their forward weight shift, when their center of gravity is most displaced from their base of support."

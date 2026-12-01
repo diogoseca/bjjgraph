@@ -56,7 +56,7 @@ description: "How to defend against Back Door Escape in BJJ. Recognition cues, d
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What earliest cue shows they're doing a Back Door Escape rather than extracting the trapped arm?",
+      "name": "Back Door Escape: what first cue sets it apart from an arm pull-out?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is the defender placing their free hand on your near hip as a frame while simultaneously turning their shoulders toward you rather than pulling their trapped arm laterally. This combination of hip frame plus inward shoulder rotation is unique to the back door setup and distinct from arm extraction, where the defender pulls their arm across their body and turns away from you."
@@ -64,7 +64,7 @@ description: "How to defend against Back Door Escape in BJJ. Recognition cues, d
     },
     {
       "@type": "Question",
-      "name": "They rotate toward you with a strong hip frame against your Darce—what is your first priority?",
+      "name": "Darce Control, they hip frame and turn toward you: what comes first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Your immediate priority is closing the gap behind your choking arm by walking your hips backward and driving your elbow tight to your own hip. This must happen before the defender's head can thread through the opening. Simultaneously, increase downward chest pressure to flatten them and eliminate the base they need for rotation. Do not focus on squeezing the choke—address the positional escape first."
@@ -72,7 +72,7 @@ description: "How to defend against Back Door Escape in BJJ. Recognition cues, d
     },
     {
       "@type": "Question",
-      "name": "When should you drop the Darce and go to north-south instead of fighting for the choke?",
+      "name": "Darce Control: when do you drop the choke and go to north-south?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Abandon the Darce and transition to north-south when the defender's head has already begun clearing your choking arm and you cannot close the gap. At this point, the choking structure is compromised and continuing to squeeze wastes energy while the defender completes the escape. By releasing proactively and sprawling to north-south, you convert a failed submission into dominant top control rather than losing all positional advantage."
@@ -80,7 +80,7 @@ description: "How to defend against Back Door Escape in BJJ. Recognition cues, d
     },
     {
       "@type": "Question",
-      "name": "How does your hip positioning throughout Darce control prevent the Back Door Escape preemptively?",
+      "name": "Darce Control: where do your hips stay to block the Back Door Escape?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Keeping your hips low and tight against the defender's body throughout Darce control eliminates the gap between your elbow and hip that the back door requires. Your hip should be close enough to your own choking elbow that there is no physical space for the defender to thread their head through. This preventive positioning is far more effective than reacting after the escape has started, because once the defender establishes the hip frame and begins rotating, closing the gap becomes a race you may lose."
@@ -88,7 +88,7 @@ description: "How to defend against Back Door Escape in BJJ. Recognition cues, d
     },
     {
       "@type": "Question",
-      "name": "Their back door escape gets them to turtle: how do you capitalize from your Darce control?",
+      "name": "Darce, their Back Door Escape reaches turtle: how do you capitalize?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "As the defender exits through the back door into turtle, immediately release the Darce grip and transition to turtle top attack. Establish a seatbelt or harness control on their upper body before they can complete their guard recovery. The defender's escape direction naturally brings them close to your body, which is actually advantageous for taking the back. Insert your near-side hook while driving chest pressure onto their upper back to prevent the standup or granby roll that would complete their escape to guard."

@@ -62,7 +62,7 @@ description: "How to defend against the Armbar from Back Transition in BJJ. Reco
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest recognition cue that the attacker is transitioning from choke to armbar?",
+      "name": "Armbar from Back: what is the earliest sign they've left the choke?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is feeling the attacker's hand shift from attempting to slide under your chin to gripping your wrist or forearm. This tactile change indicates they have abandoned the choke threat and are beginning the arm isolation phase. Recognizing this shift immediately gives you the largest defensive window to retract your arm before the leg swing begins."
@@ -70,7 +70,7 @@ description: "How to defend against the Armbar from Back Transition in BJJ. Reco
     },
     {
       "@type": "Question",
-      "name": "Defending back control: they grab your wrist and swing a leg over your shoulder — best option now?",
+      "name": "Armbar from Back, they grip your wrist and swing a leg: best move?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "At this stage, your best option is to turn explosively into the attacker while the leg swing creates structural instability in their back control. The act of swinging the leg requires them to shift their weight and momentarily reduce chest-to-back pressure. Rotate your shoulders toward them aggressively to disrupt the perpendicular angle they need. If the turn fails, immediately drop to turtle to change the transition dynamics."
@@ -78,7 +78,7 @@ description: "How to defend against the Armbar from Back Transition in BJJ. Reco
     },
     {
       "@type": "Question",
-      "name": "Why is clasping your hands together a temporary defense rather than a long-term solution?",
+      "name": "Armbar from Back: what is the tradeoff of clasping your hands?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Clasping hands prevents immediate arm isolation but commits both hands to grip defense, leaving your neck completely undefended. A skilled attacker will either break the grip through leverage techniques or switch back to the choke since your hands are occupied. The grip buys time - use those seconds to plan a more complete defensive action like turning in or dropping to turtle, rather than hoping to hold the grip indefinitely."
@@ -86,7 +86,7 @@ description: "How to defend against the Armbar from Back Transition in BJJ. Reco
     },
     {
       "@type": "Question",
-      "name": "How does dropping to turtle help defend against this specific transition?",
+      "name": "Armbar from Back: how does dropping to turtle help your defense?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Dropping to turtle fundamentally changes the geometry of the transition. The attacker's rotational mechanics are designed for a standing opponent - when you drop, the angle of their leg swing is disrupted, the descent trajectory changes, and your curled turtle posture makes it much harder to maintain the arm extension needed for the armbar. Additionally, your knees and elbows can close tight to your body, providing structural protection for the trapped arm."
@@ -94,7 +94,7 @@ description: "How to defend against the Armbar from Back Transition in BJJ. Reco
     },
     {
       "@type": "Question",
-      "name": "How does defending a standing armbar from the back differ from defending a grounded one?",
+      "name": "Standing Armbar from Back: what can you use that the ground one lacks?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The standing transition provides a unique defensive advantage: the attacker must manage balance and momentum during a standing-to-ground movement, which creates structural instability you can exploit. In the grounded version, the attacker has a stable base throughout. Use the standing instability by timing defensive turns or drops to the exact moment the attacker commits to the rotation, when their control is weakest. However, the standing version also carries higher injury risk due to the momentum of the descent."

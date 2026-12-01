@@ -74,7 +74,7 @@ description: "Learn to execute the knee slice pass from closed guard top. Guard 
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the optimal timing window for initiating the knee slice after opening the closed guard?",
+      "name": "Knee Slice: how soon do you start it after opening closed guard?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The knee slice should be initiated immediately upon ankle separation, within the first one to two seconds of the guard opening. Any delay allows the bottom player to establish alternative guard positions like butterfly guard, spider guard, or De La Riva guard. The transition from guard break to knee insertion should be pre-planned and seamless, functioning as a single continuous movement rather than two separate actions with a pause between them."
@@ -82,7 +82,7 @@ description: "Learn to execute the knee slice pass from closed guard top. Guard 
     },
     {
       "@type": "Question",
-      "name": "What conditions must exist before you can attempt the knee slice from closed guard?",
+      "name": "Knee Slice from Closed Guard: what must be in place before you try it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Four conditions must be met: established posture with spine straight and head over hips, the guard opened or actively opening with ankles separated, a dominant hand positioned to control the opponent's far hip or establish crossface on the jaw, and base established with the posting foot ready to drive body weight forward through the knee slice. Missing any condition significantly reduces success probability."
@@ -106,7 +106,7 @@ description: "Learn to execute the knee slice pass from closed guard top. Guard 
     },
     {
       "@type": "Question",
-      "name": "What grip should your lead hand maintain during the knee slice transition?",
+      "name": "Knee Slice: what should your lead hand control?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Your lead hand should control the opponent's far hip, pinning it to the mat or blocking hip escape. This grip prevents shrimping away to create distance, turning into you for underhook battles, or recovering to a better guard position. In gi, the belt or pants grip at the hip provides excellent control. In no-gi, cupping the far hip bone or hooking the far thigh with an underhook achieves similar positional control."
@@ -114,7 +114,7 @@ description: "Learn to execute the knee slice pass from closed guard top. Guard 
     },
     {
       "@type": "Question",
-      "name": "Your opponent blocks the knee slice by inserting a knee shield. How do you adjust?",
+      "name": "Knee Slice, they insert a knee shield: how do you adjust?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Do not force the knee through a strong knee shield. Switch to a smash pass approach by driving your chest weight into their knee shield while circling your hips to flatten the shield leg against their body. Alternatively, backstep to the opposite side for a reverse half guard pass, or disengage slightly and reset from headquarters position with a different angle such as a long step or toreando pass."

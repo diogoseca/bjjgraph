@@ -74,7 +74,7 @@ description: "How to execute Kimura Sweep in BJJ. Attacking perspective with set
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the primary mechanical advantage that makes the Kimura Sweep effective?",
+      "name": "Kimura Sweep: what gives you the main mechanical advantage?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The figure-four grip forms a lever that lets your whole arm strength control the opponent's shoulder and disrupt their base. Because their limb is trapped in this lever system, your hip drive translates directly into the rotational force needed for the sweep, turning their own arm into the handle that tips them over."
@@ -90,7 +90,7 @@ description: "How to execute Kimura Sweep in BJJ. Attacking perspective with set
     },
     {
       "@type": "Question",
-      "name": "Your opponent straightens their trapped arm when you secure the Kimura grip. How do you adjust?",
+      "name": "Kimura grip, they straighten their trapped arm: how do you adjust?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Attack a straight armlock on the extended arm, or switch to a hip bump sweep while their attention is on defending the arm. The straightened arm hands you a new submission threat, and their focus on grip-fighting means their base maintenance is neglected — exactly the moment a sweep succeeds."
@@ -98,7 +98,7 @@ description: "How to execute Kimura Sweep in BJJ. Attacking perspective with set
     },
     {
       "@type": "Question",
-      "name": "What distinguishes when to finish the Kimura submission versus executing the sweep?",
+      "name": "Kimura Sweep: what decides between finishing the lock and sweeping?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Finish the submission when opponent's weight drops and they flatten to defend. Execute the sweep when opponent maintains posture or shifts weight backward to create base, as this weight distribution makes them vulnerable to being rolled."
@@ -106,7 +106,7 @@ description: "How to execute Kimura Sweep in BJJ. Attacking perspective with set
     },
     {
       "@type": "Question",
-      "name": "Why is it critical to keep the trapped arm pinned to your chest throughout the sweep?",
+      "name": "Kimura Sweep: why keep their trapped arm pinned to your chest?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Pinning the arm to your chest stops them straightening to break the grip and keeps the lever intact so hip drive becomes rotation. This preserves your mechanical advantage for the whole movement, ensuring the force you generate transfers directly into turning their body rather than leaking out through a loose connection."
@@ -114,7 +114,7 @@ description: "How to execute Kimura Sweep in BJJ. Attacking perspective with set
     },
     {
       "@type": "Question",
-      "name": "Your opponent posts their free hand wide to resist the sweep. How do you capitalize on this?",
+      "name": "Kimura Sweep, they post their free hand wide: how do you capitalize?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The wide post exposes that extended arm to an armbar, or you can drive your hips harder through their now wider, weaker base. A hand posted far from their center spreads their weight across a less stable platform, so either attack the offered arm or add explosive hip drive to power through the compromised structure."

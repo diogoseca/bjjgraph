@@ -56,7 +56,7 @@ description: "X Pass (defender): Control on the knee line plus a light passing l
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "X Pass (bottom): What cue suggests the passer is preparing a kick back?",
+      "name": "X Pass, defending: what cue shows they are setting up a kick back?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Control on the knee line plus a light passing leg signals a kick-pass attempt."
@@ -72,7 +72,7 @@ description: "X Pass (defender): Control on the knee line plus a light passing l
     },
     {
       "@type": "Question",
-      "name": "X Pass (bottom): What helps prevent the passer collapsing onto your upper body?",
+      "name": "X Pass, defending: what stops them collapsing onto your upper body?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Use safe hand and foot frames to prevent upper-body collapse."
@@ -88,7 +88,7 @@ description: "X Pass (defender): Control on the knee line plus a light passing l
     },
     {
       "@type": "Question",
-      "name": "X Pass (bottom): If the passer reaches your side, what should you rebuild first?",
+      "name": "X Pass, they reach your side: what do you rebuild first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Frame at the shoulders and hips if the passer reaches knee on belly or side control."

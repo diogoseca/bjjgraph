@@ -56,7 +56,7 @@ description: "Learn to defend against scramble attempts after stuffing sweeps in
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Most important defensive action when they scramble after their failed sweep?",
+      "name": "Failed sweep, they scramble: what is your most important defense?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately drive your crossface through their jawline to the far side while dropping your hips low and applying forward sprawl pressure. The crossface prevents the underhook that powers the entire scramble entry sequence. Without the underhook, the opponent cannot build a stable base to their knees and their scramble attempt collapses. Timing is critical because the crossface must be established before the opponent turns fully to their side and threads their arm for the underhook."
@@ -64,7 +64,7 @@ description: "Learn to defend against scramble attempts after stuffing sweeps in
     },
     {
       "@type": "Question",
-      "name": "How do you distribute your weight as the bottom player starts building up in the scramble?",
+      "name": "Scramble top, they start building up: how do you place your weight?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Drop your hips low and drive weight forward through your chest and shoulder into the opponent's upper body, pressing diagonally downward toward the mat rather than straight down. Avoid having your weight centered over your own knees, which creates space underneath for deep half guard entries or underhook access. The goal is to compress the space between the opponent and the mat, making it mechanically impossible for them to build up. Keep your base wide enough to prevent being tipped if they redirect the scramble laterally."
@@ -72,7 +72,7 @@ description: "Learn to defend against scramble attempts after stuffing sweeps in
     },
     {
       "@type": "Question",
-      "name": "They get an underhook during the scramble entry: what is your recovery sequence?",
+      "name": "Scramble entry, they get an underhook: how do you recover?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "First, immediately overhook the underhooking arm with a deep whizzer to prevent them from driving through to top position. Second, circle your hips away from the underhook side to reduce their leverage and create a less favorable angle for their drive. Third, use the whizzer to pull their elbow above their shoulder, weakening the underhook structurally. Fourth, drive your crossface back through as you strip the underhook. If the underhook is too deep to strip, switch to a front headlock position by circling toward their head side and applying a snap-down."
@@ -80,7 +80,7 @@ description: "Learn to defend against scramble attempts after stuffing sweeps in
     },
     {
       "@type": "Question",
-      "name": "When is it strategically better to disengage and reset rather than fighting the scramble from top?",
+      "name": "Scramble top: when is it better to let go than to keep fighting?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Disengage when the scramble has reached a neutral position where neither player has clear advantage and continued fighting risks conceding a worse position than a clean reset. If the opponent has achieved a solid base with good head position and a deep underhook, fighting the scramble from a compromised angle is likely to result in losing top position entirely. A clean reset to standing allows you to re-engage from your preferred passing stance with full posture and base. The typical decision point is 2-3 seconds into a scramble where the opponent has matched your intensity."

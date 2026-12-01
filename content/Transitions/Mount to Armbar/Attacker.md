@@ -74,7 +74,7 @@ description: "How to execute Mount to Armbar in BJJ. Attacking perspective with 
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the most critical control to establish before pivoting for the Mount to Armbar?",
+      "name": "Mount to Armbar: what is the key control to get before you pivot?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Control of the target arm is paramount - the arm must be pinned to your chest or securely gripped before initiating any pivot. Additionally, controlling or posting on the opposite arm prevents the hitchhiker escape. Without both controls established, the opponent can simply withdraw their arms defensively and the attack fails before it begins."
@@ -82,7 +82,7 @@ description: "How to execute Mount to Armbar in BJJ. Attacking perspective with 
     },
     {
       "@type": "Question",
-      "name": "Why should you slide your leg across the opponent's face rather than stepping over their head?",
+      "name": "Mount Armbar: how do you get your leg past their head?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Sliding the leg across maintains continuous hip pressure against the opponent's shoulder, eliminating escape space throughout the transition. Stepping over creates a moment where your weight lifts off the opponent, allowing them to turn into you or pull their arm free. The sliding motion also provides better base and balance, making the technique more secure and controllable against resisting opponents."
@@ -90,7 +90,7 @@ description: "How to execute Mount to Armbar in BJJ. Attacking perspective with 
     },
     {
       "@type": "Question",
-      "name": "Your opponent begins turning into you during the leg slide - what is your immediate response?",
+      "name": "Armbar leg slide, they begin turning into you: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "If the opponent turns into you during the leg slide, you have two primary options based on how far the turn has progressed. If caught early, tighten your leg across their face and drive your hip back into their shoulder to halt the rotation. If they have committed to the turn, abandon the armbar and use their momentum to take the back by establishing a harness grip, or transition to triangle by swinging your leg over their turning shoulder."
@@ -98,7 +98,7 @@ description: "How to execute Mount to Armbar in BJJ. Attacking perspective with 
     },
     {
       "@type": "Question",
-      "name": "What creates the optimal timing window for initiating the Mount to Armbar?",
+      "name": "Mount to Armbar: when is the best time to start the attack?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The optimal timing window opens when the opponent extends their arms to frame against your chest pressure. By driving heavy chest pressure forward from high mount, you force this framing response. The moment their arm extends and their elbow rises above your belt line is the ideal entry point. Attacking before they frame means no arm is exposed; attacking after they retract means the window has closed. Reading this defensive rhythm is the key timing skill."
@@ -106,7 +106,7 @@ description: "How to execute Mount to Armbar in BJJ. Attacking perspective with 
     },
     {
       "@type": "Question",
-      "name": "What grip configuration do you need on the target arm before committing to the pivot?",
+      "name": "Mount to Armbar: how do you grip the target arm before you pivot?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The most secure configuration is hugging their arm to your chest with your same-side arm while your opposite hand controls their wrist or forearm. This two-point control prevents them from retracting the arm and gives you directional control during the pivot. A single wrist grip alone is insufficient because strong opponents can pull through it. The arm must be pinned against your torso, not just held at the end."
@@ -114,7 +114,7 @@ description: "How to execute Mount to Armbar in BJJ. Attacking perspective with 
     },
     {
       "@type": "Question",
-      "name": "What is the primary direction of force you apply during the finishing phase of the armbar?",
+      "name": "Armbar finish: how do you apply the main force?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The primary force vector is a combination of upward hip elevation against the back of their elbow and a pull of their wrist toward your chest centerline. These two forces create a scissors-like hyperextension across the elbow joint. Your hips generate the dominant force while your hands direct the arm into the correct angle. Pulling to the side rather than toward your centerline dissipates the force and allows defensive rotation."
