@@ -23332,8 +23332,15 @@ text AND by key; a group whose answers differ fails unless a reviewed row names 
 a stale row fails; zero cards read fails. Grouping by key is the point: a split copy given back the old key passes
 `check_card_keys.py` (at the base every copy held that key, so even its planned "id rule" cannot see it) and the emitter,
 and fails here. Measured on the real tree: the Darce Control copy put back on `3033fa2d`: card keys OK, this gate red.
-Mutants (`tests/shared_questions_gate.test.mjs`, 8 tests), each red: grouping by key removed; grouping by text removed;
-a row matched by any overlap; the stale-row check removed; the zero-card floor removed.
+Mutants (`tests/shared_questions_gate.test.mjs`, 9 tests), each red: grouping by key removed; grouping by text removed;
+a row matched by any overlap; the stale-row check removed; the zero-card floor removed; the stored answer line or the
+reviewed key not compared; a list without rows read as empty.
+**The independent reader's fault, fixed before merge.** A reviewed row first matched by place alone (file, array, index),
+so a reviewed copy's answer rewritten into another fact passed: the reader rewrote Arm in Guillotine from Guillotine
+Control's line to "Release the grip and stand up", the gate printed OK, and its twin from Front Headlock kept the other
+answer under one key. Every matched row's copies must now still give the answer line the row stores and hold the key it
+reviewed, or the row fails until reviewed again. That scenario, replayed on a copy of the real content: the old gate exit
+0, the fixed one exit 1, naming the row.
 
 **Proof, on this branch's own emit against dev's.** The card-key gate: 22,328 compared, 22,299 kept (21 reworded with their
 id), 29 deleted and 29 added. Every wire card before and after: 21,219 unchanged, the 50 planned slots exactly (21 keep their
@@ -23341,7 +23348,8 @@ key, 29 take a new one), the shared index 397 → 378 entries, only on the 20 sp
 (4,982 files) or in `graph.json`. The rating's own code (`rating.src.js`) on synthetic records, both wires: a player who
 recalls all 20 perfectly reads 0.365 points lower in gi and 0.353 in no-gi (an upper bound: moves left out of the
 denominator; a stripe is 32 to 40). A held belt never drops (`belts.lvl` only rises); the Path (`prep`) and Mastered (`rec`)
-are per deck and do not move; deck mastery and the map's gold lose one card in at most 29 decks.
+are per deck and do not move. Deck mastery drops in 27 decks, which hold the 29 new cards (two decks take two), by 8 to
+20 percent; the map's inside gold leaves any of them a player had fully learned, until the new card is learned too.
 
 **Tests the first ids exposed.** These are the first content ids, so the first `k` on the real wire. Four unit tests read the
 wire and matched a card by its question's hash where they meant its key: `rating.test.mjs` ("everything known reads exactly
@@ -23352,7 +23360,8 @@ No assertion was loosened. The journeys that key cards by text: `answer-mode` sk
 derives its expected number from the record it seeds, and no other names one of the 21 keyed decks.
 
 **Payload.** Eager: the manifest's shared index, `_index.json` 19,090 → 18,616 B (gzip -9 5,252 → 5,012). Deck chunks −538 B,
-live files +132 B. The study bundles bake the manifest's hash, so four app rows move with the census at the capture.
+live files +132 B. The study bundles bake the manifest's hash, so two app rows move with the census at the capture
+(`game-study.js`, `game-study.worker.js`; the two other game rows embed the MDP manifest, which this PR does not move).
 
 **Left for others.** The wording seat: the 55 reviewed texts (as one unit each), 4 decks that ask one question twice (2 with
 two different answers) and 60 cards whose question holds its own answer. The owner: 8 file pairs that share 6 to 11 texts

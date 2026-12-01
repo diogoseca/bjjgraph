@@ -22,8 +22,14 @@ here the key's group then holds two answers. Grouping by TEXT catches a question
 A group whose copies all give one answer is an honest share (one fact, one credit) and is only counted.
 
 A ROW THAT MATCHES NOTHING FAILS (a stale row would let a future group with the same copies through unread), and so does
-a row without a verdict "one fact" and a reason. When a reviewed text is reworded, its copies stay the same, so its row
-still matches: rewording keeps every copy's key (scripts/rewrite_questions.py).
+a row without a key, a verdict "one fact", a reason, and an answer line for every copy. When a reviewed text is reworded,
+its copies stay the same, so its row still matches: rewording keeps every copy's key (scripts/rewrite_questions.py).
+
+A ROW REVIEWED WHAT IT STORES, NOT WHAT SITS AT ITS PLACES NOW (the PR #484 reader's fault, v1.329.0). Matching by place
+alone let a reviewed copy's answer be rewritten into another fact and pass under the old review: two answers, one key, one
+credit, unread. So every matched row's copies must still give the answer line it stores and still hold the key it reviewed;
+a copy whose answer or key moved since FAILS, naming the row, until it is reviewed again (two facts: split it; one fact:
+store the new answer line). The question text is not compared: rewording in place keeps the key, and the row with it.
 
 ABSENCE MUST NOT READ AS A PASS (CLAUDE.md §6): it prints a positive count of files, arrays, cards and groups, and fails on
 zero cards, on a missing or unreadable list, and on a list with no rows array.
@@ -31,7 +37,9 @@ zero cards, on a missing or unreadable list, and on a list with no rows array.
 Mutants (tests/shared_questions_gate.test.mjs; each red there): grouping by key removed → "a split copy given back the old
 key"; grouping by text removed → "a question copied onto a card with an id of its own"; a row matched by any overlap
 instead of its exact copies → "a reviewed text copied onto one more card"; the stale-row check removed → "a row that
-matches nothing"; the zero-card floor removed → "no content at all".
+matches nothing"; the zero-card floor removed → "no content at all"; the stored answer line not compared → "a reviewed
+copy's answer rewritten"; the reviewed key not compared → the same test's copy given an id of its own; a list without a
+rows array read as empty → "no content at all" (its no-rows case).
 """
 from __future__ import annotations
 
@@ -99,15 +107,25 @@ def check(root: Path, list_path: Path) -> int:
     reviewed = {}
     for n, r in enumerate(rows):
         cs = r.get("copies") if isinstance(r, dict) else None
-        if not cs or not isinstance(cs, list) or r.get("verdict") != "one fact" or not r.get("reason"):
-            faults.append(f"{list_path} row {n}: needs copies, verdict \"one fact\" and a reason")
+        if (not cs or not isinstance(cs, list) or r.get("verdict") != "one fact" or not r.get("reason")
+                or not isinstance(r.get("key"), str) or not all(isinstance(c, dict) and isinstance(c.get("answer_line"), str) for c in cs)):
+            faults.append(f"{list_path} row {n}: needs a key, copies each with its answer line, verdict \"one fact\" and a reason")
             continue
         reviewed.setdefault(where(cs), []).append(n)
+    at = {(c["file"], c["array"], c["index"]): c for c in copies}
     matched = set()
     for g in two:
         ident = where(g["copies"])
         if ident in reviewed:
             matched.add(ident)
+            for n in reviewed[ident]:     # the row reviewed the answers and the key it stores, not whatever sits there now
+                for st in rows[n]["copies"]:
+                    cur = at[(st["file"], st["array"], int(st["index"]))]
+                    if st["answer_line"].strip() != cur["answer"] or cur["key"] != rows[n]["key"]:
+                        faults.append(
+                            f"{list_path} row {n}: {cur['file']} {cur['array']}[{cur['index']}] moved since it was reviewed "
+                            f"(answer {st['answer_line'][:40]!r} → {cur['answer'][:40]!r}, key {rows[n]['key']} → {cur['key']}): "
+                            "re-review it (two facts: split; one fact: store the new answer line)")
             continue
         c0 = g["copies"][0]
         faults.append(

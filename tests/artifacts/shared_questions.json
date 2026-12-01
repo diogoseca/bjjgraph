@@ -2,10 +2,10 @@
  "_meta": {
   "what": "Question texts held by two or more flashcards whose answer lines differ, reviewed as ONE fact: they stay one card, sharing one key and one credit (SHARE1, v1.329.0; the owner's U239 a and the orchestrator's SHARE1-GO a, c).",
   "read_by": [
-   "scripts/check_shared_questions.py (ci-validate): a group of 2+ cards sharing a question or a key with different answers fails unless a row names exactly its copies (file, array); a row matching nothing fails",
+   "scripts/check_shared_questions.py (ci-validate): a group of 2+ cards sharing a question or a key with different answers fails unless a row names exactly its copies (file, array, index) and every copy still gives the answer line the row stores and holds the row's key; a row matching nothing fails",
    "scripts/rewrite_questions.py may read it to reword a listed text as one unit, every copy keeping its key"
   ],
-  "how_to_change": "Add a row only after reading every copy's full answer and wrong options: one fact (no answer wrong on another copy's card) stays one card; two facts are split (each copy names its move; the card met most in gi keeps the key, every other takes an id of its own). Remove a row when its copies are split.",
+  "how_to_change": "Add a row only after reading every copy's full answer and wrong options: one fact (no answer wrong on another copy's card) stays one card; two facts are split (each copy names its move; the card met most in gi keeps the key, every other takes an id of its own). Remove a row when its copies are split. When a listed copy's answer line changes, read the copies again: one fact, store the new line; two facts, split.",
   "rows": 55,
   "copies": 115
  },
