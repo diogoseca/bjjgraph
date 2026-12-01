@@ -153,7 +153,7 @@ Submission-choice waits preserve it and reject stale callbacks, even after same-
 Deferred alias defense cannot create a catch. Live MC mechanics and timing remain unchanged:
 `_panicKey` freezes the existing residency-based odds bonus independently of the displayed deck.
 
-The sticky ✕ persists `landCard`; a press on the bare map closes the page. Counts open nothing;
+The sticky ✕ persists `landCard`; a press on the bare map or Esc closes the page. Counts open nothing;
 Master the game is the study route. The generic defending card uses `_landCardChrome`, reads the
 Defender article, and hydrates its own deck. Hiding the question leaves catch and escapes live.
 
@@ -966,7 +966,7 @@ retiring one means deleting it. Test mode records `{beat, patch, volume}` withou
 **The z ladder** (in `neural/src/helmet.html`): 1–9 ambient state chrome · 10–49 ambient fx ·
 50–79 coaching · **90–99 deliberate temporary screens**. The app wrap is `position:fixed` and
 therefore its own stacking context, so anything that must sit above root-plane chrome **portals to
-the app root**. Esc walks the ladder top-down, pane last. New overlay → pick a band, never a loose
+the app root**. Esc walks the ladder top-down: pane, then page (`_pullBack`). New overlay → pick a band, never a loose
 number.
 
 **Dock from measurements.** `_landDatum` measures the hand; fixed card/film writers yield to
