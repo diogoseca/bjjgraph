@@ -23482,30 +23482,46 @@ and look like one move filed twice (Ten Finger Guillotine, Arm-in Guillotine and
 and Worm Guard to Demi Guard; Lapel Clear and Pass from Demi Guard; Lockdown Break and Pass and Lockdown Escape to Half
 Guard Pass), untouched.
 
-## v1.326.0 — Master the game's new material comes by how much it raises your chance of winning from standing; your defence of a finish is priced (BLEND1; the owner's U230 c, U243 and U244, 1 Dec 2026)
+## v1.340.0 — Master the game's new material comes by how much it raises your chance of winning from standing; the plan prices your defence of a finish (BLEND1; the owner's U230 c, U243 and U244, 1 Dec 2026)
 
 **What a player sees.** When nothing is due, new moves and cards come in the order that most raises the chance of winning a
 roll from standing, the way the player plays (FLOW's exact adjoint; a loss counts as 3 wins until LOSS1). How often a place
 comes up is inside that gain; traffic only orders equal values, zero included. The plan prices again after every position's new
 things as if they were learned. Unchanged: what is due, the guard, a player with no answer yet, a cold FLOW (the traffic order,
-said in `value.status`).
+said in `value.status`), and the weak spots.
 
-**FLOW prices your defence of a finish** as the game does (`ngKnowledgeEscapeChance`): the opponent's submission lands at its
-rate less your Defender mastery, floored at 0.08 (`ngFlowOppP`; Python twin `p_opp`). At mastery 0 nothing moves (V0 +0.054501);
-261 Defender decks; the adjoint matches finite differences to 2.3e-9; `flow_reference.json` regenerated.
+**The plan prices your defence of a finish** as the game does (`ngKnowledgeEscapeChance`): the opponent's submission lands at
+its rate less your Defender mastery, floored at 0.08 (`ngFlowOppP`; Python twin `p_opp`). 261 Defender decks; the adjoint takes
+the derivative from V[ply-1], so the backward pass is the one before but for that rate, and matches finite differences to
+2.3e-9; at defence mastery 0, V0 equals the no-defence kernel's bit for bit; `flow_reference.json` regenerated.
+
+**The weak spots do not** (the independent reader's F1; the orchestrator's ruling). The PR as first opened ranked the new
+Defender decks there too. No number on screen moved, but the list did, for every player and at mastery 0: their gains grew the
+total that sets the tier cuts by 11 to 16%, and a white belt's "My weak spots" opened on 3 places instead of 8. The digest's
+stored line (`dayLog[day].w`) moved with it. `ngFlowScore` now reads defence mastery as 0 and ranks and counts no Defender deck.
+Its rows, tier words, "My weak spots" places and stored line are the earlier ones: 32 of 32 cases (8 players × gi/no-gi ×
+Anywhere/Standing) against dev's own flow.src.js; the PR's first head differed in all 32. Whether escapes belong in the weak
+spots is the owner's call.
 
 **Lazy** (the orchestrator's ruling on the phone cost, 0.5–0.8 s a plan at 4× CPU before): no plan solves in the call that
 asked; the solves are kept per mastery, priced after the frame one a task, reused until an answer changes mastery; the row's
-count never reads them. At 390×631, CPU 4×: count 77–98 ms, open after an answer 76–100, open with due cards 69–119, open with
-the value priced 124–167, no solve in any. The weak spots' FLOW solve after an answer: dev 807–868 ms, this 775–847.
+count never reads them. At 390×631, CPU 4×, after these fixes (four runs): count 79–127 ms, open after an answer 52–129, open
+with due cards 67–105, open with the value priced 141–225, no solve in any. Not in those figures: the first priced plan in a
+page, ~1 s, in the warm-up's last task after the frame (there before the fixes too). **The memo keeps pricers** (the reader's F2): each solve's per-deck gradient, a
+thing's value worked out when read. The first head kept a table of the ids it had met, so cards landing after a solve (every
+place a roll lands on) read as 0. The page still said "by value" while a place just rolled through was pushed down. The memo is
+also keyed by a rolled player's policy (by content), and a missing value is counted (`counts.unpriced`), never a silent 0.
 
 **Measured** (seven sample players × gi/no-gi; reports/planner.md): after 500 new things a fresh player's win chance from
 standing +32.4 points (traffic +25.7), at ~60% of traffic's share of the game; defending-submission cards 45 of the first 500
 (0 before); a strong player who cannot escape mount or side control is asked those escapes first, 8 a day (U171 a's cap).
 Not priced, for the owner: defending transitions (21.3% of the game) and mastery past the cap.
 
-**Bytes.** Eager +298 B gzip (accepted); deferred +9,238 B raw, the ceiling to 574,247 B in its own commit (U207 a).
+**Bytes.** Eager +258 B gzip on dev v1.336.0 (397,200 → 397,458; ~270 accepted: putting the backward pass back paid for F1).
+Deferred +9,317 B raw, all gameplan.js; the ceiling moved to 574,326 B in its own commit (U207 a).
 
-**Proof.** `tests/plan_blend.test.mjs` (12; frozen `plan_value_first20.json`), mutants V1–V10 and V12 red there, V11 red in
-`e2e/journeys/practice-order.spec.ts` (two weaker forms survived, recorded there); `tests/flow.test.mjs` 26/26; the e2e DSL's
-`knowsPlanMoves` marks every seated move at once (the value order never ran out of places with a move left).
+**Proof.** `tests/plan_blend.test.mjs` (14; frozen `plan_value_first20.json`, unchanged by dev v1.336.0's 104 reworded
+questions, which moved no rate). Mutants V1–V10 and V12–V18 are red there. V11 is red in
+`e2e/journeys/practice-order.spec.ts`, where two weaker forms survived and are recorded. The first head's FLOW and planner turn
+both of the reader's tests red. `tests/flow.test.mjs` 26/26. The e2e DSL's `knowsPlanMoves` marks every seated move at once
+(the value order never ran out of places with a move left).
