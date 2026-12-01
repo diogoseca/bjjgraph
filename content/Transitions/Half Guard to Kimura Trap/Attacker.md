@@ -68,7 +68,7 @@ description: "The bottom half guard player threading the inside arm to close a f
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why is Half Guard to Kimura Trap authored as a transition rather than a submission?",
+      "name": "Half Guard to Kimura Trap: why is it a transition, not a submission?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Because its success outcome establishes a position — Kimura Trap/Bottom — rather than reaching the game-over sink. A move whose success edge reaches game-over is a submission and is authored as one; this one's success edge reaches a position, so it is a transition."
@@ -92,7 +92,7 @@ description: "The bottom half guard player threading the inside arm to close a f
     },
     {
       "@type": "Question",
-      "name": "Why does the half guard leg entanglement have to stay live during the entry?",
+      "name": "Half Guard to Kimura Trap: what do your live legs stop them doing?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The grip only converts into control because the legs stop the opponent standing up or stepping away to pull the arm free. Release the entanglement and you hold a grip on someone who can simply disengage from it."

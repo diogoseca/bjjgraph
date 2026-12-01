@@ -519,7 +519,7 @@
     ],
     "flashcards": [
       {
-        "question": "Most important defensive grip when they begin the RNC setup on your back?",
+        "question": "RNC Setup on your back: what is your most important defensive grip?",
         "answer": "Two-on-one control on the choking arm is the most important defensive grip. One hand grips the attacker's wrist while the other controls their forearm or tricep, pulling the entire arm down toward your chest. This grip prevents the choking arm from reaching your neck at all, stalling the entire setup sequence at its earliest and most defensible phase. A single grip on the wrist alone is insufficient because the attacker can strip it with their free hand.",
         "answer_line": "Two-on-one on the choking arm",
         "distractors": {
@@ -530,10 +530,11 @@
           "trap": [
             "Push both hands into their face"
           ]
-        }
+        },
+        "id": "15508463"
       },
       {
-        "question": "They strip your top grip and slide the choking arm toward your chin: immediate response?",
+        "question": "RNC, top grip stripped, choking arm nears your chin: what do you do?",
         "answer": "Immediately increase your chin tuck by driving your chin hard into your chest while simultaneously raising your shoulder on the choking side to create a physical wall. Use your remaining grip on their wrist to pull the arm down and away from your neck. With your freed hand, re-establish the two-on-one by gripping their forearm above your existing wrist grip. Do not attempt an escape at this moment—focus entirely on re-establishing hand control before the arm gets beneath your chin.",
         "answer_line": "Chin down, wall shoulder, regrip arm",
         "distractors": {
@@ -544,10 +545,11 @@
           "trap": [
             "Bridge and roll to escape"
           ]
-        }
+        },
+        "id": "42cd25fe"
       },
       {
-        "question": "Escaping the RNC setup, why turn toward the underhook side rather than the overhook side?",
+        "question": "RNC Setup: what does turning to the underhook side do to their attack?",
         "answer": "Turning toward the underhook side disrupts the attacker's structural alignment because it compresses the space on the choking side where they need room for arm insertion. It also positions your shoulder as a barrier against the choking arm and creates the optimal angle for hip escape to turtle. Turning toward the overhook side opens the neck on the choking side, plays into the attacker's angle change, and makes arm insertion significantly easier.",
         "answer_line": "Underhook side blocks their arm",
         "distractors": {
@@ -558,10 +560,11 @@
           "trap": [
             "Turn toward the choking arm"
           ]
-        }
+        },
+        "id": "eee5e342"
       },
       {
-        "question": "Their arm is under your chin but the figure-four is not locked: what can you still do?",
+        "question": "RNC, arm under your chin, no figure-four yet: what can you still do?",
         "answer": "This is your last high-percentage defensive window. Target the non-choking hand before it reaches behind your head to complete the figure-four. Grab their wrist and pull it forward over your shoulder, preventing the lock. Simultaneously work to pull the choking arm wrist down and forward to reduce the depth of their forearm across your neck. You can also attempt an explosive bridge and rotation toward the choking arm side to dislodge the partially set arm during the transition. Without the figure-four completed, the choke lacks full mechanical advantage.",
         "answer_line": "Block free hand, pull wrist down",
         "distractors": {
@@ -572,10 +575,11 @@
           "trap": [
             "Turtle up and hide the neck"
           ]
-        }
+        },
+        "id": "be0facf7"
       },
       {
-        "question": "When is the optimal moment to attempt a positional escape during your opponent's RNC setup sequence?",
+        "question": "RNC Setup: when is your best window to escape the position?",
         "answer": "The optimal escape window opens when the attacker commits both hands to the choke insertion sequence, which momentarily reduces their hook or body control pressure. Watch for the moment they release their clasped seatbelt grip to begin stripping your defenses—this is when their positional control is weakest because their hands are occupied with your arms rather than controlling your body. Time your hip escape for this transition point, maintaining your grip on the choking arm throughout the escape movement.",
         "answer_line": "When both hands leave your hips",
         "distractors": {
@@ -586,7 +590,8 @@
           "trap": [
             "Let go of the arm and buck hard"
           ]
-        }
+        },
+        "id": "8fdda519"
       }
     ],
     "training_progressions": [

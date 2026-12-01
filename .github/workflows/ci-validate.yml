@@ -218,6 +218,14 @@ jobs:
       - name: Shared questions (one question, one answer, hard gate)
         run: python3 scripts/check_shared_questions.py
 
+      # WORD1 (after B1 to B3): the owner's card style holds a question to 70 characters (U238 a), and the schema's 100
+      # cannot say it while 17,745 playable cards are still over. So the count of playable questions over 70 may only
+      # fall: any other count than tests/artifacts/question_length_baseline.json's fails (a fall too, until the same PR
+      # locks it with --accept --reason), a rise names the new long cards against HEAD^1, and it fails on a walk that read
+      # under the baseline's floor of cards.
+      - name: Question length (playable questions over 70 may only fall, ratchet)
+        run: python3 scripts/check_question_length.py --baseline-ref HEAD^1
+
       # THE CATEGORY INDEX PAGES MATCH THEIR GENERATOR (v1.215.7). content/<Category>.md is rendered
       # from every leaf JSON in its category, but regeneration is keyed on the EDITED file, so a leaf
       # edit leaves its index page stale — and a stale page looks exactly like a fresh one

@@ -56,7 +56,7 @@ description: "Recognize Leg Weave Escape to Half Guard and interrupt its require
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Against Leg Weave Escape to Half Guard, what connection do you address first?",
+      "name": "Leg Weave Escape to Half Guard defense: which connection comes first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Keep the knees connected through the woven arm without twisting either knee."

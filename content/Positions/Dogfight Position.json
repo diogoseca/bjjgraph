@@ -753,7 +753,7 @@
     },
     "flashcards": [
       {
-        "question": "From the bottom in Dogfight, which single grip is the priority and where should it reach?",
+        "question": "Dogfight bottom: what is your priority grip?",
         "answer": "The deep underhook is the primary grip priority in Dogfight. Your underhook arm should reach around the opponent's torso and ideally connect to their far shoulder or lat. A shallow underhook that only reaches the near hip provides insufficient control and is easily stripped by the whizzer. The deeper the underhook penetrates, the more leverage you generate for sweeps and the harder it becomes for your opponent to flatten you back to the mat.",
         "answer_line": "Deep underhook to far shoulder",
         "distractors": {
@@ -764,10 +764,11 @@
           "trap": [
             "Grip collar instead of underhook"
           ]
-        }
+        },
+        "id": "5218e0da"
       },
       {
-        "question": "From the bottom in Dogfight, how should weight be distributed to avoid being flattened?",
+        "question": "Dogfight bottom: where does your weight go to avoid being flattened?",
         "answer": "Weight should be driven forward and slightly diagonal through your underhook into the opponent's body. Your center of gravity stays over your knees with your hips slightly behind your shoulders to create a wedge-like driving angle. Avoid sitting back on your heels, which invites flattening. Your outside posting leg carries approximately 30-40% of your weight and acts as a dynamic kickstand, while the majority of your weight channels through your underhook side into the opponent, creating constant forward pressure that makes flattening extremely difficult.",
         "answer_line": "Drive forward through underhook",
         "distractors": {
@@ -778,10 +779,11 @@
           "trap": [
             "Lean back to avoid pressure"
           ]
-        }
+        },
+        "id": "f10c7f58"
       },
       {
-        "question": "From bottom Dogfight, their whizzer and crossface threaten to flatten you—what adjustment?",
+        "question": "Dogfight, their whizzer and crossface start to flatten you: what move?",
         "answer": "Rather than fighting the pressure head-on, redirect it by dropping your level and transitioning to a Deep Half Guard entry. Use the opponent's forward momentum against them by ducking under their driving pressure, threading your body beneath them to establish deep half guard. Alternatively, if you still have frame integrity, angle your body slightly offline to redirect their force past you rather than absorbing it directly, then immediately attack with a sweep or back take as their weight shifts forward past your center line.",
         "answer_line": "Duck under to deep half guard",
         "distractors": {
@@ -792,10 +794,11 @@
           "trap": [
             "Release grips and turtle up"
           ]
-        }
+        },
+        "id": "ade043a6"
       },
       {
-        "question": "In Dogfight bottom, what three frames prevent flattening, and when is each appropriate?",
+        "question": "Dogfight bottom: what three frames stop you being flattened?",
         "answer": "The three primary frames are: (1) the knee shield, placed across the opponent's hip or midsection when you need maximum distance and the opponent is pressuring forward aggressively; (2) the butterfly hook, using your inside foot hooked under the opponent's thigh when you need elevation for sweeps and mobility for transitions; and (3) the posted outside leg, used as a kickstand for base when driving forward with your underhook. The knee shield is defensive, the butterfly hook is offensive, and the posted leg is for maintaining balance during active exchanges.",
         "answer_line": "Knee shield, hook, posted leg",
         "distractors": {
@@ -806,10 +809,11 @@
           "trap": [
             "Flatten hips to the mat for base"
           ]
-        }
+        },
+        "id": "d19fb0e9"
       },
       {
-        "question": "You have the Dogfight underhook and they drop the whizzer to circle behind you. Response?",
+        "question": "Dogfight, they drop the whizzer to circle behind you: what do you do?",
         "answer": "This is a back take opportunity for you, not a defensive crisis. When the opponent releases the whizzer to circle, they momentarily lose their primary defensive tool against your underhook. Immediately deepen your underhook grip toward their far hip, drive your chest into their back as they turn, and work to secure a seatbelt grip or harness. Use your outside leg to hook their near leg and begin establishing back control. The key is recognizing this moment instantly and committing to the back take before they can re-establish the whizzer or complete their circle.",
         "answer_line": "Deepen underhook, take the back",
         "distractors": {
@@ -820,7 +824,8 @@
           "trap": [
             "Release underhook to re-grip"
           ]
-        }
+        },
+        "id": "43c0f6a2"
       },
       {
         "question": "Dogfight: how do you save energy and avoid gassing out?",
@@ -838,7 +843,7 @@
         "id": "d5fd9383"
       },
       {
-        "question": "Your opponent swims their arm inside your Dogfight underhook. How do you recover the position?",
+        "question": "Dogfight, their arm swims inside your underhook: how do you recover?",
         "answer": "When the underhook is partially compromised, immediately create a frame with your outside hand against the opponent's neck or shoulder to prevent them from completing the crossface. Use this momentary frame to re-pummel your underhook arm back inside before they can consolidate their inside position. If re-pummeling is not immediately possible, transition to a defensive position—either sit back to knee shield half guard to reset the grip fight, or duck under into deep half guard where the underhook is less critical. The worst response is to remain in Dogfight posture without the underhook, as this leaves you exposed to flattening and passing with no offensive tools.",
         "answer_line": "Frame the neck, re-pummel arm",
         "distractors": {
@@ -849,7 +854,8 @@
           "trap": [
             "Stay in Dogfight without underhook"
           ]
-        }
+        },
+        "id": "4fe82321"
       },
       {
         "question": "Dogfight: what kind of pressure sets a high-level player apart?",

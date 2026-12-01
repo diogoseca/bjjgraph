@@ -23816,3 +23816,96 @@ nothing, and the next open builds the plan from the memo.
 **Bytes.** Eager gzip +83 B on dev v1.343.0 (397,692 → 397,775), and +83 B again after the checkpoint, on dev v1.345.0 (397,683 → 397,766). Deferred +694 B raw, all gameplan.js; the ceiling moved to
 581,573 B in its own commit (U207 a).
 
+## v1.348.0 — 996 more questions, shorter and clearer, every card's progress kept (WORD1 B3; the owner's U238 a, 1 Dec 2026)
+
+**What a player sees:** the next 996 most-met long questions (ranks 1,001 to 2,000 by the rating's weight; 996 cards,
+13.0% of card traffic), reworded under the owner's card style (`docs/Content.md`). Each card carries `id` = the hash of the
+question it replaced, so no grade, schedule or shared group moves (CARD1-S2). Average 87.0 → 63.3 characters, longest 70,
+242 at 60 or under; 42 are safety-critical cards.
+
+**The batch** (`scripts/rewrite_questions.py`, one batch of 1,007 texts in traffic order): B1 and B2 took the first 1,000,
+so the window is now the top of the list. **11 skipped:** B2's 7 (the yes/no grip template with no answer line, and one
+card whose answer line is itself yes/no), 3 more copies of that template, and one more yes/no answer line.
+
+**Written** by Sonnet 5.5, **judged** by Opus 5.5, **read card by card** by the wording seat: 40 corrections.
+- **On the read, 33:** 20 rewrites came back over 70 (71-75); the other 13 named a step instead of the move, asked a
+  negative, read as a choice ("top or bottom?"), narrowed the card's own condition, got the subject wrong, read awkwardly,
+  or borrowed words from the answer.
+- **After the judge, 3:** of 996, 992 "same", 3 "changed", 1 "unsure". Each "changed" was right: the rewrite had dropped the
+  context its answer line needs (a set crossface, a knee shield, a feet-on-hips entry). The "unsure" is a card with no
+  answer line to check against; its wording is kept close to the original.
+- **At apply, 4:** the tool refused two cards rewritten to one question with different answers (Knee Slice from Closed
+  Guard / from Half, now each named), and one rewrite equal to another card's question (Standing Position's top card, from
+  an earlier batch), now worded apart; one more over 70 that the read missed.
+- Re-judged: all 996 final texts "same" but the one "unsure".
+
+**Checked:**
+- `--verify-batch` against dev: 21,719 cards compared, 996 reworded, 996 expected, 0 faults.
+- `check_card_keys.py --baseline-ref origin/dev`: 22,328 cards kept by their key, 996 reworded with their id; 2,225 carry an id.
+- `check_shared_questions.py`: 84 groups, the 54 with different answers all reviewed; `validate_json --all` valid.
+- No old text in the payload, the 130 pages or graph.json. The controls find all 996 in dev's payload and graph.json, and
+  606 in the same pages on dev.
+- The pages: 606 FAQ question names, nothing else. graph.json: 2,250 card objects moved, each in its question and id only.
+- **Three family hubs list one more card in graph.json** (Arm Triangle, Armbar, Ezekiel Choke). `curate_hub_flashcards`
+  collapses near-duplicates by a loose key (the question minus a trailing "from <position>"), which had folded two
+  variants' near-identical questions into one; the rewording made them differ. No page and no wire deck moves by it: the
+  hub pages keep their 3 FAQ entries, graph-data.json is byte-identical, every deck keeps its card count.
+- One journey typed a reworded card: `covered-card.spec.ts` used Twister Control Top's 99-character card 1 as its real
+  long question (now 67). Its two long-question tests now pick, from the wire, the position Top deck whose first card is
+  the longest at 90-99 characters, so later batches cannot empty them; their assertions are unchanged.
+
+**Payload** (against B2's capture, dev's content):
+- 212 on-demand deck chunks: −9,469 B raw, +2,788 B gzip (the random 8-hex ids do not compress); largest 10,689 B;
+- the deck manifest, the live files, `curriculum.json` and graph-data.json are byte-identical, so no study bundle moves.
+
+**Tokens (B3):**
+- the writer: 41 calls, 387,739 written to cache + 87,949 read + 176,972 output, $3.33;
+- the judge: 43 calls (the first pass and three re-judges), 393,626 + 195,252 + 71,445, $4.62;
+- total $7.95; the seat's own reading is not counted here.
+
+## v1.350.0 — Playable questions over 70 characters may only fall: a ratchet in ci-validate, and the content bots ask for 70 or fewer (WORD1 RATCHET; the owner's U238 a, the orchestrator's ruling after B3, 1 Dec 2026)
+
+**Why:** the owner's card style holds a question to 70 characters (a tall phone's two-line question fold shows it whole).
+The schemas keep their hard 100, because 17,745 of the 21,719 playable cards were still over 70 after B1 to B3 had
+reworded the 2,110 most-met texts. Nothing stopped a new long card: the content bots' prompts asked for 70 "where the
+meaning holds", and the weekly bot's agent prompt had no flashcard rule at all. The ranked sweep stops after B4 (the
+owner's call, on the orchestrator's word), so the gain has to be kept by a gate, not by more batches.
+
+**The gate:** `scripts/check_question_length.py`, a hard ci-validate step (`npm run validate:question-length`), replayed
+by `npm run ci:validate`.
+- It counts every card of every flashcards array (the card-key gate's walk) in the three playable categories (the batch
+  tool's `CATEGORIES`, pinned equal), once per copy, by code points.
+- The count must equal `over_target` in `tests/artifacts/question_length_baseline.json`, seeded at 17,745 on dev v1.348.0
+  (`a2e214b4e`).
+  - A rise fails and names each new long card against `HEAD^1`.
+  - A fall fails until the same PR runs `--accept --reason`, because an unrecorded fall is room the next long card spends.
+  - `--accept` records the date, the counts and the reason in `moves`. It refuses a reason under 10 characters and an
+    unmoved count.
+- Absence is never a pass: it prints the cards, arrays and files read, and fails under a floor of 10,000 cards, on an
+  unreadable file, a missing baseline, or an unknown base.
+
+**The bots:** "70 characters or fewer where the meaning holds, never over the schema's 100" becomes "70 characters or
+fewer, always: ci-validate's question-length ratchet fails a new playable question over 70" in the four flashcards
+sections of `scripts/regenerate_content_json.py`. The weekly bot's agent prompt and the analytics bot ask for it too.
+`docs/Content.md` (rule 8) and CLAUDE.md §8 name the gate.
+
+**Proof:**
+- `tests/question_length_gate.test.mjs`: 9 tests on fixture git repositories.
+- `tests/content_bot_prompts.test.mjs`: tightened, plus the two workflows.
+- 11 mutants, each red on its named test, with clean controls green:
+
+| mutant | red test |
+|---|---|
+| `>` made `>=` | exactly 70 characters is not over |
+| the fall branch removed | a fall fails until it is accepted |
+| the floor removed | fewer cards than the floor |
+| the categories widened | Principles and Systems cards are not counted |
+| length in UTF-8 bytes | exactly 70 characters is not over (the em dash card) |
+| the naming removed | a rise fails and names the new card |
+| copies compared by set, not count | the same (its copied card) |
+| a reason not required | --accept refuses a short reason |
+| an unknown base skipped | a base that is not a commit |
+| the old escape back in one prompt section | the content bot's flashcards sections |
+| the workflow prompt line removed | the two workflow bots |
+
+**Next:** B4's content PR runs `--accept --reason "B4: …"` in the same commit as its rewording.

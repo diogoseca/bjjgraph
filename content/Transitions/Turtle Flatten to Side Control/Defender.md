@@ -56,7 +56,7 @@ description: "How to defend against Turtle Flatten to Side Control in BJJ. Recog
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest cue that they are setting up a turtle flatten rather than a back take?",
+      "name": "Turtle Flatten: what first tells you it's coming, not a back take?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is the attacker's near hand dropping from upper body control (seatbelt or collar grip) to grip your far hip, belt, or waistband. Back take setups prioritize maintaining upper body harness control and inserting hooks, while the flatten requires a hip anchor grip to direct the lateral drive. Additionally, the attacker walks their near knee tight against your near hip as a wedge, which is unnecessary for back take entries. Recognizing this grip change gives you the maximum window to respond before the drive begins."
@@ -64,7 +64,7 @@ description: "How to defend against Turtle Flatten to Side Control in BJJ. Recog
     },
     {
       "@type": "Question",
-      "name": "Their weight shifts laterally and their knee drives your near hip in turtle. Best response?",
+      "name": "Turtle, their knee drives your near hip sideways: best response?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The highest-percentage response depends on timing. If you catch the shift early before full commitment, the granby roll away from the flatten direction is most effective because it uses the attacker's lateral momentum against them and can lead directly to guard recovery. If the drive has already begun and you feel your base collapsing, the sit-through to the opposite side is higher percentage because it requires less hip elevation than the granby and exploits the gap the attacker creates behind them by committing weight forward. If you are already being driven flat, immediately default to knee insertion for half guard recovery."
@@ -72,7 +72,7 @@ description: "How to defend against Turtle Flatten to Side Control in BJJ. Recog
     },
     {
       "@type": "Question",
-      "name": "Why is fighting their hip grip more important than their upper body control against the flatten?",
+      "name": "Turtle Flatten: why is their hip grip a bigger threat than upper body?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The hip grip is the directional anchor for the entire flatten mechanic. Without the hip grip, the attacker cannot control which direction the lateral drive collapses your base and cannot prevent you from rolling away from the pressure. Upper body control alone is insufficient for the flatten because it does not provide the rotational force needed to collapse the four-point base laterally. By stripping or preventing the hip grip, you remove the attacker's ability to execute the flatten regardless of their upper body positioning, forcing them to either re-establish the grip or abandon the flatten for a different attack."
@@ -80,7 +80,7 @@ description: "How to defend against Turtle Flatten to Side Control in BJJ. Recog
     },
     {
       "@type": "Question",
-      "name": "Your granby fails and they follow your rotation. Where are you, and how do you recover?",
+      "name": "Failed Granby, they follow your roll: how do you recover?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "A failed granby where the attacker follows typically results in them establishing a harness or seatbelt grip on your back during your rotation, potentially with partial hook insertion. You are now in a worse position than the original turtle because the attacker has progressed toward back control. Recovery requires immediate hand fighting to strip the choking hand grip, preventing the opponent from locking a rear naked choke. Simultaneously, work to remove any hooks that were inserted during the follow by kicking your legs free. Turn into the opponent toward the underhook side to begin working toward guard recovery rather than continuing to roll, which only exposes your back further."
@@ -88,7 +88,7 @@ description: "How to defend against Turtle Flatten to Side Control in BJJ. Recog
     },
     {
       "@type": "Question",
-      "name": "What structural adjustment makes your turtle base most resistant to the lateral flatten?",
+      "name": "Turtle Flatten: what base shape resists their sideways drive best?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Dropping your hips low and widening your knees while maintaining elbows tight to the inside of your knees creates maximum lateral resistance. A low, wide base distributes the attacker's lateral force across a broader surface area, requiring significantly more force to collapse. Additionally, keeping your weight centered rather than shifted to either side prevents the attacker from finding a weaker structural axis. However, this wide-and-low position sacrifices some mobility for stability, so it should be used as a momentary defensive structure while you plan your escape, not as a permanent posture that allows the attacker to reset and try alternative attacks."

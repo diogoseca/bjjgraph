@@ -870,7 +870,7 @@
   },
   "flashcards_position": [
     {
-      "question": "What structural configuration defines the crucifix and gives it its name?",
+      "question": "Crucifix: what arm control defines it and gives it its name?",
       "answer": "The crucifix is defined by the simultaneous isolation of both of the opponent's arms through two distinct mechanisms operating at once. One arm—typically the near arm—is trapped by the legs in a figure-four or triangle configuration, while the other arm is controlled by the hands via a wrist grip, overhook, or kimura. Because both arms are pulled away from the centerline and extended outward, the trapped player's body takes on the cross-like shape that gives the position its name. This bilateral arm control, achieved through two different limbs of the controlling player, is the defining feature that separates the crucifix from ordinary back or side control.",
       "answer_line": "Legs trap one arm, hands the other",
       "distractors": {
@@ -881,10 +881,11 @@
         "trap": [
           "Both hands on the same arm"
         ]
-      }
+      },
+      "id": "75788a9c"
     },
     {
-      "question": "Why does isolating both arms through separate mechanisms make the crucifix so dominant?",
+      "question": "Crucifix: what makes the position so dominant?",
       "answer": "Bilateral arm isolation produces a complete collapse of the trapped player's defensive architecture because the arms are the primary tools for framing, hand-fighting, and protecting the neck. By committing the legs to one arm and the hands to the other, the controlling player denies both defensive weapons simultaneously rather than trading control of one for freedom of the other. This creates an extreme asymmetric advantage: the top player retains offensive freedom while the bottom player cannot create frames, defend chokes, or generate escape momentum. The position embodies the principle of weapons denial, which is why escape rates drop sharply once both arms are genuinely isolated.",
       "answer_line": "Denies both arms as weapons",
       "distractors": {
@@ -895,7 +896,8 @@
         "trap": [
           "Frees one arm to bait defense"
         ]
-      }
+      },
+      "id": "2afd92c9"
     },
     {
       "question": "What are the two primary control points that hold the crucifix together?",

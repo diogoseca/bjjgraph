@@ -869,7 +869,7 @@
   },
   "flashcards_position": [
     {
-      "question": "What structural configuration defines the Kimura Trap regardless of who is on top?",
+      "question": "Kimura Trap: what setup defines it, whoever is on top?",
       "answer": "A figure-four grip on one arm defines it: one hand grips their wrist while your other arm threads under their upper arm and grips your own wrist. This double-lever attachment isolates the opponent's shoulder girdle by controlling the bend of the elbow and the rotation of the shoulder independently of any pin. What makes it a distinct position rather than a passing grip is that this closed loop is the primary control point rather than weight or a pin. Both players orient everything they do around the state of this grip.",
       "distractors": {
         "plausible": [
@@ -880,10 +880,11 @@
           "Bodyweight pin, no arm grip"
         ]
       },
-      "answer_line": "Figure-four isolating the shoulder"
+      "answer_line": "Figure-four isolating the shoulder",
+      "id": "76d0c4c9"
     },
     {
-      "question": "Why does the Kimura grip invert the usual relationship between position and control?",
+      "question": "Kimura Trap: what gives you control, even from underneath?",
       "answer": "Control comes from mechanically owning the opponent's shoulder joint through the figure-four, not from top position or weight. In most positions, control flows from being on top and applying weight; here, because a compromised shoulder cannot post, frame, or generate pushing power, the player holding the grip dictates the exchange even from underneath. This is why a bottom player with the grip can off-balance and sweep a top player who nominally has positional dominance. The grip, not the pin, is the currency of control, which is the position's defining paradigm shift.",
       "distractors": {
         "plausible": [
@@ -894,7 +895,8 @@
           "Release grip, rely on top pressure"
         ]
       },
-      "answer_line": "Grip owns shoulder, not position"
+      "answer_line": "Grip owns shoulder, not position",
+      "id": "33c6919d"
     },
     {
       "question": "Which of the opponent's capabilities does the figure-four grip specifically take away?",

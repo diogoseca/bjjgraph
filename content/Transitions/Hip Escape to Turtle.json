@@ -481,7 +481,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the earliest recognition cue that your opponent is initiating Hip Escape to Turtle?",
+        "question": "Hip Escape to Turtle: what is the earliest sign they are starting?",
         "answer": "The earliest cue is the opponent beginning to rotate their shoulders toward your triangle leg side. This turning motion precedes the hip escape and lock clearing attempts. Recognizing this rotation early allows you to counter by increasing squeeze pressure and pulling them back to center before they establish an escape angle. By the time they are posting their elbow or reaching for your ankle, the escape is already in its middle phases.",
         "answer_line": "Shoulders turn toward leg side",
         "distractors": {
@@ -492,10 +492,11 @@
           "trap": [
             "Wait until they post the elbow"
           ]
-        }
+        },
+        "id": "c412c042"
       },
       {
-        "question": "Why should you attack the neck when your opponent moves their hands to work on the triangle lock?",
+        "question": "Body Triangle: why attack the neck as their hands go to the lock?",
         "answer": "Attacking the neck creates a defensive dilemma: the opponent cannot simultaneously defend their neck and clear the triangle with the same hands. Every time they redirect a hand from neck defense to triangle work, you have a window to advance your choking grip. This forces them to constantly interrupt their escape to re-defend the neck, preventing them from building the sustained momentum needed to complete the multi-step escape sequence.",
         "answer_line": "Forces them to keep defending",
         "distractors": {
@@ -506,10 +507,11 @@
           "trap": [
             "Let go of neck to save grips"
           ]
-        }
+        },
+        "id": "d13e8e27"
       },
       {
-        "question": "They break your body triangle and frame with an elbow: what should you do?",
+        "question": "Body Triangle broken, they frame with an elbow: what do you do?",
         "answer": "If re-establishing the body triangle is not immediately possible due to the elbow frame, transition to standard hooks by threading your feet inside their thighs before they can rotate to turtle. Maintain your seatbelt grip throughout this transition. Fighting to re-lock the triangle against a well-placed elbow frame wastes time and energy while the opponent continues progressing toward turtle. Accept the downgrade to hooks rather than losing back control entirely.",
         "answer_line": "Switch to hooks, not re-lock",
         "distractors": {
@@ -520,10 +522,11 @@
           "trap": [
             "Keep fighting to re-lock triangle"
           ]
-        }
+        },
+        "id": "366015f7"
       },
       {
-        "question": "How do you prevent your body triangle from becoming shallow over repeated escape attempts?",
+        "question": "Body Triangle: how do you stop it going shallow as they keep escaping?",
         "answer": "Periodically check your lock depth during moments when the opponent is focused on neck defense rather than triangle clearing. Pull your locking foot deeper behind your knee and squeeze your legs together to re-set the configuration. Use your free hand to physically adjust the foot position if needed. A deep lock requires significantly more force to clear than a shallow one, so proactive maintenance is far more energy-efficient than trying to hold a deteriorating lock.",
         "answer_line": "Periodically reset lock depth",
         "distractors": {
@@ -534,10 +537,11 @@
           "trap": [
             "Ignore depth, just squeeze harder"
           ]
-        }
+        },
+        "id": "c9d85808"
       },
       {
-        "question": "What is the risk of following their hip escape too aggressively from back control?",
+        "question": "Back Control: what is the risk of chasing their hip escape too hard?",
         "answer": "Over-committing your hip movement to follow their escape can compromise your own base and stability. If they suddenly reverse direction or execute a granby roll, your forward momentum makes it difficult to adjust and you may lose chest-to-back connection entirely. Follow their movement with controlled adjustments rather than lunging, and maintain enough base on the mat to absorb directional changes without losing your position.",
         "answer_line": "Lose base if they reverse",
         "distractors": {
@@ -548,7 +552,8 @@
           "trap": [
             "Lunge forward to smother them"
           ]
-        }
+        },
+        "id": "bb25133b"
       }
     ],
     "training_progressions": [

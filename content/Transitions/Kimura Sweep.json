@@ -240,7 +240,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the primary mechanical advantage that makes the Kimura Sweep effective?",
+        "question": "Kimura Sweep: what gives you the main mechanical advantage?",
         "answer": "The figure-four grip forms a lever that lets your whole arm strength control the opponent's shoulder and disrupt their base. Because their limb is trapped in this lever system, your hip drive translates directly into the rotational force needed for the sweep, turning their own arm into the handle that tips them over.",
         "distractors": {
           "plausible": [
@@ -251,7 +251,8 @@
             "Turn away to force the roll"
           ]
         },
-        "answer_line": "Trapped arm becomes a lever"
+        "answer_line": "Trapped arm becomes a lever",
+        "id": "10bdb13c"
       },
       {
         "question": "Why must you hip escape before attempting the sweep motion?",
@@ -268,7 +269,7 @@
         }
       },
       {
-        "question": "Your opponent straightens their trapped arm when you secure the Kimura grip. How do you adjust?",
+        "question": "Kimura grip, they straighten their trapped arm: how do you adjust?",
         "answer": "Attack a straight armlock on the extended arm, or switch to a hip bump sweep while their attention is on defending the arm. The straightened arm hands you a new submission threat, and their focus on grip-fighting means their base maintenance is neglected — exactly the moment a sweep succeeds.",
         "distractors": {
           "plausible": [
@@ -279,10 +280,11 @@
             "Turn belly-down to finish"
           ]
         },
-        "answer_line": "Attack straight-arm lock, or sweep"
+        "answer_line": "Attack straight-arm lock, or sweep",
+        "id": "e18fc573"
       },
       {
-        "question": "What distinguishes when to finish the Kimura submission versus executing the sweep?",
+        "question": "Kimura Sweep: what decides between finishing the lock and sweeping?",
         "answer": "Finish the submission when opponent's weight drops and they flatten to defend. Execute the sweep when opponent maintains posture or shifts weight backward to create base, as this weight distribution makes them vulnerable to being rolled.",
         "answer_line": "Finish if flat, sweep if based",
         "distractors": {
@@ -293,10 +295,11 @@
           "trap": [
             "Hold the sub as they stack-pass"
           ]
-        }
+        },
+        "id": "1caeb54e"
       },
       {
-        "question": "Why is it critical to keep the trapped arm pinned to your chest throughout the sweep?",
+        "question": "Kimura Sweep: why keep their trapped arm pinned to your chest?",
         "answer": "Pinning the arm to your chest stops them straightening to break the grip and keeps the lever intact so hip drive becomes rotation. This preserves your mechanical advantage for the whole movement, ensuring the force you generate transfers directly into turning their body rather than leaking out through a loose connection.",
         "distractors": {
           "plausible": [
@@ -307,10 +310,11 @@
             "Let go to push their knee down"
           ]
         },
-        "answer_line": "Keeps the lever from slipping"
+        "answer_line": "Keeps the lever from slipping",
+        "id": "8248a2f4"
       },
       {
-        "question": "Your opponent posts their free hand wide to resist the sweep. How do you capitalize on this?",
+        "question": "Kimura Sweep, they post their free hand wide: how do you capitalize?",
         "answer": "The wide post exposes that extended arm to an armbar, or you can drive your hips harder through their now wider, weaker base. A hand posted far from their center spreads their weight across a less stable platform, so either attack the offered arm or add explosive hip drive to power through the compromised structure.",
         "distractors": {
           "plausible": [
@@ -321,7 +325,8 @@
             "Release Kimura to attack post"
           ]
         },
-        "answer_line": "Attack posted arm or drive hips"
+        "answer_line": "Attack posted arm or drive hips",
+        "id": "e9f6bca8"
       },
       {
         "question": "What leg positioning optimizes the sweep power during execution?",
@@ -338,7 +343,7 @@
         "answer_line": "Post near foot, hook far hip"
       },
       {
-        "question": "How does the Kimura Sweep integrate with the hip bump sweep as a combination attack?",
+        "question": "Kimura Sweep: how does it combine with the hip bump sweep?",
         "answer": "Attempt hip bump first to force opponent to post their hand for base. The posting hand becomes the target for Kimura grip, and the sweep executes in the opposite direction from the hip bump, catching opponent in transition between defensive positions.",
         "answer_line": "Hip bump baits post-hand kimura",
         "distractors": {
@@ -349,10 +354,11 @@
           "trap": [
             "Turn your back to force the bump"
           ]
-        }
+        },
+        "id": "a2ab2cce"
       },
       {
-        "question": "What is the optimal timing window for initiating the sweep once the Kimura grip is secured?",
+        "question": "Kimura Sweep, grip secured: when is the best time to sweep?",
         "answer": "The optimal window is immediately after breaking posture and completing the hip escape to angle, before the opponent has time to establish a defensive base. Hesitation allows them to widen their knees, post a hand, or begin stripping your grip.",
         "answer_line": "Sweep right after angling",
         "distractors": {
@@ -363,10 +369,11 @@
           "trap": [
             "Stall while they posture and pass"
           ]
-        }
+        },
+        "id": "622eb26f"
       },
       {
-        "question": "They stack forward to kill your angle for the Kimura sweep from closed guard — what chain attack?",
+        "question": "Kimura Sweep, they stack forward to kill your angle: what's next?",
         "answer": "Use their forward momentum against them by switching to a pendulum sweep or elevator sweep. Their committed forward weight shift eliminates their ability to post backward, making them highly vulnerable to sweeps that redirect their momentum over your head or to the side.",
         "answer_line": "Pendulum or elevator sweep",
         "distractors": {
@@ -377,7 +384,8 @@
           "trap": [
             "Turn away and give up your back"
           ]
-        }
+        },
+        "id": "1e14b52f"
       }
     ],
     "safety_considerations": "The Kimura Sweep is relatively low-risk compared to submission techniques, but attention to shoulder safety remains important. During drilling, avoid cranking the Kimura grip aggressively as the sweep completes, as landing momentum can add unexpected force to the shoulder joint. Partners should tap immediately if shoulder pressure becomes uncomfortable during sweep practice. When learning, focus on smooth technique rather than explosive power to prevent accidental joint strain. Avoid this sweep if you have existing wrist or elbow injuries, as the gripping demands can aggravate these conditions.",

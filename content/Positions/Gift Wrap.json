@@ -583,7 +583,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the correct priority sequence when defending from Gift Wrap Bottom?",
+        "question": "Gift Wrap Bottom: what is the correct order of defensive priorities?",
         "answer": "The priority sequence is: first, prevent immediate submissions (especially the rear naked choke) by protecting the neck with your free hand; second, work to recover the trapped arm to restore defensive capability; third, address the back position through hip escapes or guard recovery. Attempting these out of order typically results in submission or position advancement by the attacker.",
         "answer_line": "Neck, then arm, then position",
         "distractors": {
@@ -594,10 +594,11 @@
           "trap": [
             "Ignore neck, sprint for guard"
           ]
-        }
+        },
+        "id": "bab929cb"
       },
       {
-        "question": "Their arm is already under your chin from Gift Wrap - what is your immediate response?",
+        "question": "Gift Wrap, their arm is already under your chin: what do you do first?",
         "answer": "Immediately use your free hand to grip fight the choking arm, pulling it down and away from your neck while simultaneously tucking your chin hard toward your chest. Turn your body slightly toward the choking arm side to reduce the angle. Do not waste time on arm recovery when a choke is imminent - defend the choke first, then address the position.",
         "answer_line": "Grip fight arm, tuck chin hard",
         "distractors": {
@@ -608,10 +609,11 @@
           "trap": [
             "Push chin up to create space"
           ]
-        }
+        },
+        "id": "3a219547"
       },
       {
-        "question": "What is the proper technique for recovering the trapped arm in Gift Wrap?",
+        "question": "Gift Wrap: how do you recover your trapped arm?",
         "answer": "Keep the trapped arm relaxed rather than pushing against the control. Use your hips and shoulder movement to create rotational space. The key mechanics involve rotating your trapped shoulder forward while shrimping your hips in the same direction. This creates an angle that allows you to withdraw the arm along the path of least resistance. Timing the recovery when opponent shifts for a submission attempt often creates the necessary space.",
         "answer_line": "Rotate shoulder, shrimp hips",
         "distractors": {
@@ -622,7 +624,8 @@
           "trap": [
             "Push their face with free arm"
           ]
-        }
+        },
+        "id": "bedd5e60"
       },
       {
         "question": "Why is staying on your side critical for escaping Gift Wrap Bottom?",
@@ -639,7 +642,7 @@
         }
       },
       {
-        "question": "Your opponent moves toward mount while keeping the Gift Wrap - how do you respond?",
+        "question": "Gift Wrap, they move toward mount: how do you respond?",
         "answer": "As they shift toward mount, use this weight transfer to bridge and create hip movement. Shrimp your hips away from the direction they are moving and try to insert a knee or shin as a frame. The mount transition momentarily reduces their back control pressure, creating an escape window. Time your hip escape to coincide with their weight shift rather than fighting against settled control.",
         "answer_line": "Bridge, shrimp away, frame knee",
         "distractors": {
@@ -650,10 +653,11 @@
           "trap": [
             "Push them off with free hand"
           ]
-        }
+        },
+        "id": "825505c3"
       },
       {
-        "question": "How do you prevent exhausting yourself while defending Gift Wrap Bottom?",
+        "question": "Gift Wrap Bottom: how do you avoid wearing yourself out?",
         "answer": "Keep your trapped arm completely relaxed instead of constantly fighting against the control. Focus on using hip movement and body positioning rather than arm strength. Wait for your opponent to attack or adjust before attempting explosive escapes. Maintain steady breathing and conserve energy for properly timed escape attempts rather than continuous struggling that accomplishes nothing.",
         "answer_line": "Relax arm, wait for their move",
         "distractors": {
@@ -664,10 +668,11 @@
           "trap": [
             "Go flat on your back to rest"
           ]
-        }
+        },
+        "id": "82829187"
       },
       {
-        "question": "What common mistake leads defenders to get submitted while focusing on arm recovery?",
+        "question": "Gift Wrap: what common mistake gets you submitted as you free the arm?",
         "answer": "The most common mistake is neglecting neck defense while prioritizing arm recovery. When defenders focus entirely on freeing the trapped arm, they often remove their free hand from neck protection, creating an immediate rear naked choke opportunity. The attacker expects this mistake and waits for the opening. Always maintain neck defense with the free hand while using hip and shoulder mechanics for arm recovery.",
         "answer_line": "Dropping neck defense for arm",
         "distractors": {
@@ -678,10 +683,11 @@
           "trap": [
             "Tucking your chin too early"
           ]
-        }
+        },
+        "id": "232ed1d7"
       },
       {
-        "question": "Your opponent is attacking your free arm for an armbar - what is your defensive protocol?",
+        "question": "Gift Wrap, they attack your free arm for an armbar: what do you do?",
         "answer": "Immediately retract the free arm close to your body, keeping the elbow tight to your ribs. Turn toward the arm being attacked to reduce extension angles. If they begin isolating the arm, you may need to accept giving up the arm momentarily to roll through the armbar attempt, using the rotation to potentially escape to turtle. Never fully extend the free arm or you lose your last defensive tool.",
         "answer_line": "Tuck elbow to ribs, turn in",
         "distractors": {
@@ -692,7 +698,8 @@
           "trap": [
             "Extend the arm to push away"
           ]
-        }
+        },
+        "id": "b3d3f2cb"
       }
     ],
     "decision_tree": [

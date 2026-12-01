@@ -90,7 +90,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the most critical element for maintaining offensive advantage in 50-50 Guard Top?",
+        "question": "50-50 Guard, top: what matters most for keeping your attacking edge?",
         "answer": "Inside position control with your leg is the most critical element. When your leg maintains the inside angle against opponent's leg structure, you control the submission hierarchy and prevent them from attacking your legs effectively. Loss of inside position immediately equalizes the position or puts you at disadvantage.",
         "answer_line": "Inside leg position control",
         "distractors": {
@@ -101,10 +101,11 @@
           "trap": [
             "Chase the heel hook first"
           ]
-        }
+        },
+        "id": "327bda41"
       },
       {
-        "question": "In 50-50 top, they hip escape for an angle - what adjustment stops them equalizing?",
+        "question": "50-50 top, they hip escape for an angle: what do you do?",
         "answer": "Drive your hips forward and downward while following their hip movement with your own hip pressure. Simultaneously tighten your inside leg control by pressing your shin deeper into their leg structure. This reestablishes vertical pressure and prevents them from creating the angle needed to escape or counter-attack.",
         "answer_line": "Drive hips forward, follow angle",
         "distractors": {
@@ -115,10 +116,11 @@
           "trap": [
             "Release legs, pass to side"
           ]
-        }
+        },
+        "id": "52c71a54"
       },
       {
-        "question": "What are the essential grips for maintaining control and attacking from 50-50 Guard Top?",
+        "question": "50-50 Guard top: what are the key grips to control and attack?",
         "answer": "Two-handed control on opponent's heel or ankle is essential - one hand cups the heel while the other controls the ankle or Achilles area. These grips enable heel hook attacks, prevent leg extraction, and allow you to control opponent's leg rotation. Never release both grips simultaneously when adjusting.",
         "answer_line": "Two-handed heel and ankle grip",
         "distractors": {
@@ -129,10 +131,11 @@
           "trap": [
             "Release both grips to adjust"
           ]
-        }
+        },
+        "id": "07325c37"
       },
       {
-        "question": "How should you distribute your weight and apply pressure to maintain top position effectively?",
+        "question": "50-50 Guard top: how do you apply your weight to hold position?",
         "answer": "Weight should drive primarily through your hips and pelvis into opponent's lower abdomen, not through your hands or upper body. Maintain upright torso posture with chest up and spine relatively vertical. This creates maximum downward pressure while keeping your base stable and preventing forward rolls. Use skeletal alignment rather than muscular tension for sustained pressure.",
         "answer_line": "Hips drive into their abdomen",
         "distractors": {
@@ -143,10 +146,11 @@
           "trap": [
             "Muscle it with constant tension"
           ]
-        }
+        },
+        "id": "8a7cbdf2"
       },
       {
-        "question": "In 50-50 top, your opponent hides their heel by tucking it in - what should you do?",
+        "question": "50-50 top, they tuck and hide their heel: what do you do?",
         "answer": "Do not stubbornly chase the hidden heel. After 3-5 seconds of attempted heel exposure fails, immediately transition to alternative attacks: kneebar by controlling above the knee, back take by releasing legs and circling to their back, or transition to Inside Ashi-Garami or Honey Hole for better heel exposure angles.",
         "answer_line": "Switch attack after 3-5 seconds",
         "distractors": {
@@ -157,10 +161,11 @@
           "trap": [
             "Keep chasing the hidden heel"
           ]
-        }
+        },
+        "id": "25bd509a"
       },
       {
-        "question": "They partly free their outside leg in 50-50 but have no hook yet - how do you recover control?",
+        "question": "50-50, their outside leg slips partly free, no hook yet: what now?",
         "answer": "Immediately drive your hips forward to close the extraction gap while using your inside leg to re-triangle around their remaining trapped leg. Simultaneously tighten your ankle grip with both hands and use your outside leg to pull their freed leg back into the entanglement configuration. The critical recovery window is 1-2 seconds between initial extraction and hook establishment. If they have already placed a butterfly hook behind your knee, do not drive forward—instead backstep to disengage entirely and re-engage from a passing position.",
         "answer_line": "Drive hips forward, retriangle leg",
         "distractors": {
@@ -171,7 +176,8 @@
           "trap": [
             "Hold still and wait them out"
           ]
-        }
+        },
+        "id": "b3a5d730"
       },
       {
         "question": "How do you manage energy expenditure during extended 50-50 exchanges?",
@@ -188,7 +194,7 @@
         }
       },
       {
-        "question": "What signals indicate opponent is about to attempt leg extraction, and how do you counter?",
+        "question": "50-50 Guard, they start pulling their leg out: how do you counter?",
         "answer": "Signals include opponent breaking your ankle grip, straightening their trapped leg, turning their hips away, or dropping their inside leg control to push off. Counter by immediately tightening your leg triangle around their leg, driving hips forward to pin them flat, and transitioning to back take as they create space by extracting.",
         "answer_line": "Tighten triangle, drive hips in",
         "distractors": {
@@ -199,7 +205,8 @@
           "trap": [
             "Let them extract, re-engage after"
           ]
-        }
+        },
+        "id": "0a58cb3e"
       }
     ],
     "decision_tree": [

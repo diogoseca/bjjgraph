@@ -240,7 +240,7 @@
         }
       },
       {
-        "question": "What position do you start S-Mount Transition from and why is it ideal?",
+        "question": "S-Mount Transition: which position do you start from?",
         "answer": "This technique starts from Modified Mount Top, where you have one leg posted to the side for stability and your other knee crosses the opponent's torso. The posted leg configuration naturally facilitates the S-Mount entry by already having one leg partially positioned for the transition, and the across-body knee provides the rotational axis for the hip perpendicularity shift. It can also start from Mount/Top.",
         "answer_line": "Modified Mount Top, leg posted",
         "distractors": {
@@ -251,7 +251,8 @@
           "trap": [
             "Guard, opponent's legs wrapped"
           ]
-        }
+        },
+        "id": "ac527c78"
       },
       {
         "question": "What are the key grips needed before initiating S-Mount Transition?",
@@ -268,7 +269,7 @@
         }
       },
       {
-        "question": "Your opponent posts their free hand on your hip as you begin transitioning - how do you respond?",
+        "question": "S-Mount Transition, their free hand posts on your hip: what now?",
         "answer": "Strip the posting hand by using your near-side hand to peel it off your hip, or accept the post and use it offensively by transitioning the defending arm into a kimura grip. The posting arm is now extended and vulnerable. You can also increase forward pressure to make their post ineffective before continuing the transition.",
         "answer_line": "Strip post or set up kimura",
         "distractors": {
@@ -279,7 +280,8 @@
           "trap": [
             "Release your grip to fight it"
           ]
-        }
+        },
+        "id": "7f45358c"
       },
       {
         "question": "When is the best time to attempt S-Mount Transition?",
@@ -296,7 +298,7 @@
         }
       },
       {
-        "question": "Why must the posted leg slide under the shoulder before the top leg swings over?",
+        "question": "S-Mount: why does the posted leg go under their shoulder first?",
         "answer": "The posted leg sliding first creates the base that supports the transition and begins trapping the opponent's shoulder. If you swing the top leg first without the base leg positioned, you create space for the opponent to turn into you or recover guard. The proper sequence ensures continuous control throughout the movement.",
         "answer_line": "Creates base before leg swings",
         "distractors": {
@@ -307,10 +309,11 @@
           "trap": [
             "Swing top leg first for speed"
           ]
-        }
+        },
+        "id": "ba6177fd"
       },
       {
-        "question": "What should you do if your opponent bridges explosively as your leg is swinging over their head?",
+        "question": "S-Mount Transition, they bridge as your leg swings: what do you do?",
         "answer": "Keep your head low toward their hip and weight forward on your hands to absorb the bridge. If the bridge succeeds in moving you, roll through in the direction of the bridge while maintaining arm control - you can often finish the armbar from your back or side position. The key is never releasing the arm grip during the bridge.",
         "answer_line": "Head low, weight forward, hold arm",
         "distractors": {
@@ -321,10 +324,11 @@
           "trap": [
             "Release arm, base out with hands"
           ]
-        }
+        },
+        "id": "9d657d2f"
       },
       {
-        "question": "How do you counter an opponent who turns toward you during the S-Mount Transition?",
+        "question": "S-Mount Transition, they turn toward you: what do you do?",
         "answer": "Abort the S-Mount attempt and capitalize on their turning motion by transitioning to technical mount or pursuing back control. When they turn toward you, they expose their back and create the hook insertion angle. This is actually a favorable defensive reaction to exploit rather than fight against.",
         "answer_line": "Abort, take the back instead",
         "distractors": {
@@ -335,10 +339,11 @@
           "trap": [
             "Force the S-Mount through anyway"
           ]
-        }
+        },
+        "id": "6bb84a66"
       },
       {
-        "question": "What are the consequences of hesitating midway through the S-Mount Transition?",
+        "question": "S-Mount Transition: what happens if you hesitate midway?",
         "answer": "Hesitating creates a vulnerable position with your legs split and minimal control over the opponent. You lose the benefits of both Modified Mount (stability) and S-Mount (arm isolation). The opponent can capitalize by turning, bridging, or framing effectively. Once initiated, commit fully to completing the transition or return cleanly to Modified Mount.",
         "answer_line": "Legs split, lose all control",
         "distractors": {
@@ -349,7 +354,8 @@
           "trap": [
             "Stay split to bait a tap"
           ]
-        }
+        },
+        "id": "c262e87b"
       },
       {
         "question": "How does the S-Mount Transition differ in no-gi compared to gi?",
@@ -366,7 +372,7 @@
         }
       },
       {
-        "question": "What is the critical direction of force during the leg swing phase of the transition?",
+        "question": "S-Mount Transition: which way do you drive force as your leg swings?",
         "answer": "The force during the leg swing must be directed downward and across, not upward. Your bottom knee drives toward the mat on the far side of the opponent's head while the top leg arcs over in a controlled sweep. The weight simultaneously transfers forward through your hands into their chest. Any upward lifting motion during the swing creates the space opponents need to bridge or turn.",
         "answer_line": "Downward and across, not up",
         "distractors": {
@@ -377,10 +383,11 @@
           "trap": [
             "Lift upward to clear the head"
           ]
-        }
+        },
+        "id": "05aef9a3"
       },
       {
-        "question": "If the armbar is blocked after completing S-Mount Transition, what chain attacks are available?",
+        "question": "S-Mount, they block the armbar: which submissions can you chain to?",
         "answer": "From established S-Mount with a defended armbar, you can transition to mounted triangle by threading your head-side leg under their chin as they bring the free arm across. You can attack the defending arm with a kimura or americana. You can also return to Modified Mount or high mount to reset and attack again. The key is treating S-Mount as a branching point in your mount attack system rather than a dead end.",
         "answer_line": "Mounted triangle or kimura",
         "distractors": {
@@ -391,7 +398,8 @@
           "trap": [
             "Release the arm to re-grip"
           ]
-        }
+        },
+        "id": "fdd89502"
       }
     ],
     "safety_considerations": "The S-Mount Transition itself carries minimal injury risk as it is a positional movement rather than a joint attack. However, be aware that completing this transition sets up immediate armbar threats, so training partners should be prepared to tap quickly once S-Mount is established. During drilling, perform the transition at controlled speed to avoid accidentally kneeing your partner in the face during the leg swing. When receiving this technique, avoid explosive escapes that could result in your arm being hyperextended if the attacker maintains grip during your escape attempt. Ensure adequate mat space as the transition can cause both practitioners to move significantly. Practitioners with neck issues should communicate before drilling, as the leg over the head can create pressure on the cervical spine.",

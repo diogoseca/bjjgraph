@@ -68,7 +68,7 @@ description: "How to execute the Hip Bump Sweep in BJJ. Attacking perspective wi
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the primary purpose of controlling your opponent's arm during the Hip Bump Sweep?",
+      "name": "Hip Bump Sweep: what is the main purpose of controlling their arm?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Arm control stops the opponent from posting to block the sweep and sets up the Kimura chain if they post with their other arm. These two purposes work together: denying the near-side post forces them to either concede the sweep or reach with the far arm, which feeds directly into the Kimura. The arm control is the linchpin that makes the entire closed guard attack system work together."
@@ -84,7 +84,7 @@ description: "How to execute the Hip Bump Sweep in BJJ. Attacking perspective wi
     },
     {
       "@type": "Question",
-      "name": "How do the Hip Bump Sweep, Kimura, and Guillotine form an attack triangle in closed guard?",
+      "name": "Closed Guard: what links Hip Bump, Kimura and Guillotine as a chain?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "These three techniques form a chain attack system where defending one technique opens another. When you attempt the Hip Bump, if the opponent posts their free hand, that arm is perfectly positioned for a Kimura. If they defend the Kimura by pulling their arm back, their head comes forward into Guillotine position. If they defend the Guillotine by pulling back, you return to Hip Bump opportunity. This creates a continuous cycle with no safe defensive option."
@@ -92,7 +92,7 @@ description: "How to execute the Hip Bump Sweep in BJJ. Attacking perspective wi
     },
     {
       "@type": "Question",
-      "name": "They post a hand on the mat as you start the hip bump sweep — how do you adjust?",
+      "name": "Hip Bump Sweep, they post a hand as you start: how do you adjust?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The moment you feel them post, abandon the sweep and immediately transition to the Kimura. Their posting hand is planted on the mat with elbow exposed, which is the ideal Kimura setup. Release their other wrist, reach over their posting arm to secure the figure-four grip on their wrist, and rotate the Kimura by driving their hand toward their back. The key is recognizing the post instantly and switching without hesitation."
@@ -100,7 +100,7 @@ description: "How to execute the Hip Bump Sweep in BJJ. Attacking perspective wi
     },
     {
       "@type": "Question",
-      "name": "What is the most critical hip movement in the Hip Bump Sweep and how should force be directed?",
+      "name": "Hip Bump Sweep: what is the most important hip movement?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The critical movement is an explosive diagonal hip drive at approximately 45 degrees toward the controlled arm side, not straight forward. Force must be generated simultaneously from the posting hand pushing off the mat and the driving foot pushing into the mat. The hip and shoulder on the sweeping side make contact with the opponent's torso, creating a unified driving force. The diagonal direction exploits the structural weakness in their base where they cannot post because you control that arm."
@@ -108,7 +108,7 @@ description: "How to execute the Hip Bump Sweep in BJJ. Attacking perspective wi
     },
     {
       "@type": "Question",
-      "name": "What grip adjustments are necessary when performing the Hip Bump Sweep in no-gi compared to gi?",
+      "name": "Hip Bump Sweep in no-gi: how do your grips change from gi?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "In no-gi, you cannot grip sleeves or collar, so you must control the opponent's wrist directly with a C-grip or monkey grip. The free hand wraps around the back of their head in an overhook style or controls their tricep for posture breaking. The mechanics of the bump remain identical, but the explosive commitment must be greater because no-gi grips are inherently less secure due to sweat. Timing becomes even more critical since you cannot sustain prolonged grip control."

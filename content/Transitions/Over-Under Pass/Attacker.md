@@ -74,7 +74,7 @@ description: "How to execute the Over-Under Pass in BJJ. Attacking perspective w
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the primary purpose of the stacking angle in the Over-Under Pass?",
+      "name": "Over-Under Pass: what is the main purpose of the stacking angle?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The stacking angle elevates the opponent's hips and loads their weight onto their shoulders, eliminating their hip mobility and leg power. With their weight stacked onto their shoulders, they cannot hip escape or recover guard, and their defensive frames are compromised. The stack also creates a psychological pressure that can force defensive errors."
@@ -82,7 +82,7 @@ description: "How to execute the Over-Under Pass in BJJ. Attacking perspective w
     },
     {
       "@type": "Question",
-      "name": "Why is it critical to maintain chest-to-chest connection throughout the entire passing sequence?",
+      "name": "Over-Under Pass: why stay chest-to-chest through the whole pass?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Chest-to-chest connection ensures continuous pressure on the opponent and prevents them from creating the space needed to re-guard or escape. This connection allows you to feel their movements and reactions while maintaining control. If you break chest-to-chest contact during hip circulation, the opponent can immediately hip escape, turn away, or recover their guard structure. The connection also allows you to distribute your weight effectively through their torso."
@@ -90,7 +90,7 @@ description: "How to execute the Over-Under Pass in BJJ. Attacking perspective w
     },
     {
       "@type": "Question",
-      "name": "How does the under-hook control prevent the opponent's most common escape?",
+      "name": "Over-Under Pass: how does your underhook block their main escape?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "A deep under-hook that reaches and controls the far hip blocks the hip escape toward that side, the opponent's primary escape from the stack. Controlling the far hip removes their ability to create the angle an effective hip escape requires. Depth is critical: a shallow under-hook can be defeated by a determined hip escape, while a deep under-hook reaching the far hip creates an insurmountable barrier."
@@ -98,7 +98,7 @@ description: "How to execute the Over-Under Pass in BJJ. Attacking perspective w
     },
     {
       "@type": "Question",
-      "name": "Your opponent successfully frames against your neck during the stack - how do you adjust?",
+      "name": "Over-Under Pass stack, they frame on your neck: how do you adjust?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Drive through the neck frame with increased shoulder pressure and a tight head, adjusting your attack angle instead of backing away. Maintain your under-hook depth while doing so, and keep your head tight to their body on the over-hook side to make framing difficult. You can also switch to a crossface variation by threading your over-hook arm across their face, or transition to an alternative pass like the knee slice if the frame is too strong."
@@ -106,7 +106,7 @@ description: "How to execute the Over-Under Pass in BJJ. Attacking perspective w
     },
     {
       "@type": "Question",
-      "name": "Why is lateral hip movement preferred over backward movement during the pass completion?",
+      "name": "Over-Under Pass finish: how should your hips move?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Lateral (sideways) hip movement allows you to maintain chest-to-chest connection and forward pressure while simultaneously clearing the opponent's legs. Moving backward would create space between you and the opponent, giving them the opportunity to re-guard, follow you, or escape. The lateral movement keeps you heavy on top while your hips circle around their defensive structure. This concept is fundamental to all pressure-based passing - maintain connection while changing angles."
@@ -114,7 +114,7 @@ description: "How to execute the Over-Under Pass in BJJ. Attacking perspective w
     },
     {
       "@type": "Question",
-      "name": "What is the optimal timing window for initiating the Over-Under Pass from half guard top?",
+      "name": "Over-Under Pass from half guard: when is the best time to start?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The window opens once you have won the upper body battle - crossface or head control established and the opponent's frames broken or weakened. Initiating the pass before establishing upper body dominance leads to premature attempts that fail against active frames. A secondary window occurs when the opponent is recovering from a failed sweep or submission attempt, as their grips and frames are momentarily disrupted and their hips are not set for defense."

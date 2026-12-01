@@ -441,7 +441,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the single most important defensive priority when you recognize a Darce setup beginning?",
+        "question": "Darce Setup starting: what is your top defensive priority?",
         "answer": "Preventing or reversing the arm trap is the single most important priority. The Darce choke requires your arm trapped against your neck to create the compression needed for the choke to function. If you can keep your elbows pinched tight or extract a trapped arm before the figure-four grip locks, the entire Darce mechanism fails regardless of how deep the threading arm penetrates.",
         "answer_line": "Prevent or reverse the arm trap",
         "distractors": {
@@ -452,10 +452,11 @@
           "trap": [
             "Yank the trapped arm free hard"
           ]
-        }
+        },
+        "id": "a027b2d0"
       },
       {
-        "question": "Why should you move toward the choking arm rather than away when defending the Darce setup?",
+        "question": "Darce Setup: what does moving toward the choking arm do to the choke?",
         "answer": "Moving toward the choking arm reduces the angle the attacker needs to complete the choke. The Darce requires the attacker's body to be perpendicular to your spine — by turning into them you flatten that angle and make it geometrically harder for the choke to close on your carotid arteries. Moving away actually opens the angle and creates space for deeper arm penetration making the choke tighter.",
         "answer_line": "It flattens the choking angle",
         "distractors": {
@@ -466,10 +467,11 @@
           "trap": [
             "Turning away feels safer"
           ]
-        }
+        },
+        "id": "31520cb4"
       },
       {
-        "question": "They're threading the darce arm but haven't locked the grip. What is your best defense?",
+        "question": "Darce, arm threading, grip not locked yet: what is your best defense?",
         "answer": "Circle toward the choking arm side and sit through to recover guard. At this stage the threading arm has some depth but no locked grip meaning you can still move your body freely enough to change the positional dynamic. By turning into the attacker and pulling your hips through you transition from front headlock bottom to guard which eliminates the Darce threat entirely. You must act before the grip locks because once the figure-four is secured this escape becomes dramatically harder.",
         "answer_line": "Turn into choke arm, sit to guard",
         "distractors": {
@@ -480,10 +482,11 @@
           "trap": [
             "Turn your back and roll away"
           ]
-        }
+        },
+        "id": "48499958"
       },
       {
-        "question": "How do you recognize that a Darce setup is being attempted versus a standard front headlock hold?",
+        "question": "Darce Setup: what sets it apart from a standard front headlock?",
         "answer": "The key recognition cues are your far arm being actively pinned by increased chest pressure rather than just head control, the opponent releasing their far hand from your shoulder to begin threading under your armpit, and the opponent stepping their near leg forward across your centerline to create a perpendicular angle. Standard front headlock maintains bilateral control on head and shoulder — the Darce setup requires releasing one hand to thread creating a distinctive shift in pressure and hand positioning you can feel.",
         "answer_line": "Far-arm pin, released hand, angle",
         "distractors": {
@@ -494,10 +497,11 @@
           "trap": [
             "Ignore it, treat as headlock"
           ]
-        }
+        },
+        "id": "98cc3c32"
       },
       {
-        "question": "What should you do if the Darce grip is already locked and the opponent has secured the figure-four?",
+        "question": "Darce, figure-four already locked: what do you do?",
         "answer": "Once the grip is locked your options narrow significantly but escape is still possible. Immediately tuck your chin to your chest to block deeper penetration. Use your free hand to grip your trapped arm's wrist and pull it toward your body while turning your shoulders into the attacker. If extraction fails attempt a granby roll or forward roll toward the choking arm side to create a scramble and potentially land in guard. The critical point is acting immediately — every second with a locked Darce grip allows the attacker to tighten further.",
         "answer_line": "Tuck chin, extract arm, roll",
         "distractors": {
@@ -508,7 +512,8 @@
           "trap": [
             "Turn away from the choking arm"
           ]
-        }
+        },
+        "id": "c0a385e0"
       }
     ],
     "training_progressions": [

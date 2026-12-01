@@ -794,7 +794,9 @@ REQUIREMENTS:
 # resets that card for everyone, and the old row is left behind for good (DUE1, CARD1: the v1.182.2 rewrite orphaned
 # 10,679 questions). Until the card key ships (CARD1 slice 2: a card keeps its key through a rewording), every flashcards
 # section below tells the bot to KEEP each existing question character for character and only ADD, with new questions at
-# a soft 70 characters (the schema's hard 100 stays). Pinned by tests/content_bot_prompts.test.mjs.
+# 70 characters or fewer (the schema's hard 100 stays, while older cards are over 70; since WORD1's ratchet the count of
+# playable questions over 70 may only fall: scripts/check_question_length.py, ci-validate). Pinned by
+# tests/content_bot_prompts.test.mjs.
 # EVERY *_PROMPT below is a str.format TEMPLATE: `{name}` is a substitution and a
 # literal brace must be DOUBLED. A single `{` in prose does not fail at import — it
 # fails inside build_prompt, on every file of that category, with the unhelpful
@@ -835,7 +837,7 @@ POSITION_PROMPT = '''You are an expert Brazilian Jiu-Jitsu black belt instructor
 ### 3. Add flashcards (8-12 Q&A pairs in all)
 - KEEP every existing flashcard's `question` EXACTLY as it is written, character for character: never reword, shorten, merge, split or delete an existing question. A changed question resets every player's progress on that card. You may correct an existing card's `answer`.
 - ADD new flashcards only to bring the deck to 8-12 in all.
-- Each NEW question: one clear question, 70 characters or fewer where the meaning holds, never over the schema's 100.
+- Each NEW question: one clear question, 70 characters or fewer, always: ci-validate's question-length ratchet fails a new playable question over 70.
 - Each NEW question names the position or move it is about first, then a colon ("Kimura from Side Control: when do you tap?"), never "this position" or "this technique": the same words on two decks are one card to the app, so two answers under one question credit each other (SHARE1; scripts/check_shared_questions.py fails it).
 **Focus: RETENTION (maintaining this stable position)**
 
@@ -945,7 +947,7 @@ Transitions model THREE types of technique attempts. Classify this transition co
 ### 3. Add flashcards (8-12 Q&A pairs in all)
 - KEEP every existing flashcard's `question` EXACTLY as it is written, character for character: never reword, shorten, merge, split or delete an existing question. A changed question resets every player's progress on that card. You may correct an existing card's `answer`.
 - ADD new flashcards only to bring the deck to 8-12 in all.
-- Each NEW question: one clear question, 70 characters or fewer where the meaning holds, never over the schema's 100.
+- Each NEW question: one clear question, 70 characters or fewer, always: ci-validate's question-length ratchet fails a new playable question over 70.
 - Each NEW question names the position or move it is about first, then a colon ("Kimura from Side Control: when do you tap?"), never "this position" or "this technique": the same words on two decks are one card to the app, so two answers under one question credit each other (SHARE1; scripts/check_shared_questions.py fails it).
 **Focus: EXECUTION (performing the motion)**
 
@@ -1028,7 +1030,7 @@ Probabilities MUST sum to 100%.
 ### 3. Add flashcards (8-12 Q&A pairs in all)
 - KEEP every existing flashcard's `question` EXACTLY as it is written, character for character: never reword, shorten, merge, split or delete an existing question. A changed question resets every player's progress on that card. You may correct an existing card's `answer`.
 - ADD new flashcards only to bring the deck to 8-12 in all.
-- Each NEW question: one clear question, 70 characters or fewer where the meaning holds, never over the schema's 100.
+- Each NEW question: one clear question, 70 characters or fewer, always: ci-validate's question-length ratchet fails a new playable question over 70.
 - Each NEW question names the position or move it is about first, then a colon ("Kimura from Side Control: when do you tap?"), never "this position" or "this technique": the same words on two decks are one card to the app, so two answers under one question credit each other (SHARE1; scripts/check_shared_questions.py fails it).
 **Focus: FINISHING (mechanics that cause the tap)**
 
@@ -1130,7 +1132,7 @@ PRINCIPLES_PROMPT = '''You are an expert Brazilian Jiu-Jitsu black belt instruct
 ### 5. Author flashcards (6-12 Q&A pairs — REQUIRED for the training deck)
 - Add a `flashcards` array of 6-12 {{question, answer}} pairs covering recognition, application, key mechanics, and common errors of this principle.
 - KEEP every existing flashcard's `question` EXACTLY as it is written, character for character: never reword, shorten, merge, split or delete an existing question. A changed question resets every player's progress on that card. You may correct an existing card's `answer`.
-- ADD new flashcards only to bring the deck to 6-12 in all. Each NEW question: one clear question, 70 characters or fewer where the meaning holds, never over the schema's 100.
+- ADD new flashcards only to bring the deck to 6-12 in all. Each NEW question: one clear question, 70 characters or fewer, always: ci-validate's question-length ratchet fails a new playable question over 70.
 - Each `answer` must be 50+ characters and self-contained; each `question` ends with "?".
 
 ## Valid References by Category (ONLY use names from these lists):

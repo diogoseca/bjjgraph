@@ -453,7 +453,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the earliest recognition cue that the bottom player is initiating Turn In and Face?",
+        "question": "Turn In and Face: what is the first sign they are starting it?",
         "answer": "The near-side knee beginning to swing underneath the body toward the far side is the earliest reliable cue. This knee drive generates the rotational momentum that powers the entire escape. You may also feel their near hand reaching for your threading wrist and their far hand posting on the mat. Recognizing the knee drive within the first half-second gives you maximum time to respond with flattening pressure or transition to a back take.",
         "answer_line": "Near knee swinging underneath",
         "distractors": {
@@ -464,10 +464,11 @@
           "trap": [
             "React only once they face you"
           ]
-        }
+        },
+        "id": "bb9bc906"
       },
       {
-        "question": "Why is static resistance to the rotation an ineffective defensive strategy?",
+        "question": "Turn In and Face: why does holding still against their turn fail?",
         "answer": "The Turn In and Face exploits a geometric vulnerability in the buggy choke — once the bottom player squares their hips to face you, the perpendicular choking angle collapses regardless of how tightly you grip. Static resistance with arm strength alone cannot overcome this geometric reality. Additionally, fighting the rotation statically wastes the brief transition window where you could convert to a back take or alternative submission.",
         "answer_line": "Geometry beats grip strength",
         "distractors": {
@@ -478,10 +479,11 @@
           "trap": [
             "Squeeze harder as they rotate"
           ]
-        }
+        },
+        "id": "6f103724"
       },
       {
-        "question": "They're halfway through the turn in and face—what is your highest-percentage response?",
+        "question": "Turn In and Face, they're halfway round: what is your best response?",
         "answer": "At the halfway point, preventing the rotation through pressure alone is unlikely to succeed because momentum has built. Your highest-percentage response is to release the buggy choke grips and immediately follow the rotation by inserting your near hook and establishing seat belt control for a back take. The bottom player's own turning momentum carries you into back control if you follow their hips rather than fighting the rotation. This converts their escape attempt into a worse position for them.",
         "answer_line": "Follow hips, take the back",
         "distractors": {
@@ -492,10 +494,11 @@
           "trap": [
             "Force choke as they rotate"
           ]
-        }
+        },
+        "id": "035cfa7d"
       },
       {
-        "question": "What body pressure distribution prevents the Turn In and Face from being initiated?",
+        "question": "Turn In and Face: how do you place your weight to stop it starting?",
         "answer": "Drive your chest perpendicular onto the bottom player's back and near shoulder while keeping your hips heavy on their near hip. This creates a flattening force that pins their hips to the mat, eliminating the mobility required to swing the near knee underneath and generate rotational momentum. Your head should stay tight to their far shoulder as an additional control point blocking the rotational pathway. Weight must be distributed through your chest and hips, not through your arms.",
         "answer_line": "Chest and hips heavy, not arms",
         "distractors": {
@@ -506,10 +509,11 @@
           "trap": [
             "Lift hips high to drive forward"
           ]
-        }
+        },
+        "id": "30cd59b5"
       },
       {
-        "question": "How do you convert a Turn In and Face attempt into a guillotine or front headlock attack?",
+        "question": "Turn In and Face: how do you catch a guillotine or front headlock?",
         "answer": "As the bottom player's head comes around during the mid-rotation phase, shift your threading arm from the collar grip to a chin strap or around-the-neck position before they complete the turn. Your opposite hand secures the lock by connecting to your choking hand. This works best when you recognize the rotation early enough to adjust grips but the turn has progressed too far for flattening pressure to stop it. The key timing is during the head exposure window of mid-rotation.",
         "answer_line": "Chin strap during head exposure",
         "distractors": {
@@ -520,7 +524,8 @@
           "trap": [
             "Abandon base to chase the neck"
           ]
-        }
+        },
+        "id": "6d7572e5"
       }
     ],
     "training_progressions": [

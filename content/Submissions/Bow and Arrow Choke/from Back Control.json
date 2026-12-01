@@ -296,7 +296,7 @@
     ],
     "flashcards": [
       {
-        "question": "What does the Bow and Arrow Choke target, and how does the collar create compression?",
+        "question": "Bow and Arrow: what gets squeezed, and by what?",
         "answer": "The Bow and Arrow Choke targets both carotid arteries on the sides of the neck. The gi collar material wraps across the front of the neck with the reinforced seam and wrist blade pressing into one carotid while the collar fabric compresses the other. The two-directional pull between the collar hand and the leg grip tightens this loop progressively, creating bilateral blood flow restriction that leads to unconsciousness within seconds of full application.",
         "safety_critical": true,
         "answer_line": "Both carotids, collar plus blade",
@@ -308,10 +308,11 @@
           "trap": [
             "Crush the windpipe to finish"
           ]
-        }
+        },
+        "id": "7b287beb"
       },
       {
-        "question": "From back control, they fight your collar grip with both hands — what attack opens up?",
+        "question": "Back Control, both their hands fight your collar grip: what opens up?",
         "answer": "When the opponent commits both hands to fighting the collar grip, their neck is completely undefended against the rear naked choke. Transition immediately to an RNC attempt by releasing or maintaining the collar while your free arm snakes under the chin. The opponent cannot simultaneously fight the collar and defend the RNC, creating a fundamental dilemma. If they release the collar to defend the RNC, re-establish the collar grip deeper.",
         "safety_critical": false,
         "answer_line": "Transition to naked choke",
@@ -323,10 +324,11 @@
           "trap": [
             "Release back control entirely"
           ]
-        }
+        },
+        "id": "647d0eb3"
       },
       {
-        "question": "What is the correct depth for the collar grip, and how do you recognize when it is too shallow?",
+        "question": "Bow and Arrow: how deep should your collar grip be?",
         "answer": "The correct depth positions the blade of your wrist directly across the carotid artery, with the collar seam past the opponent's chin line and sitting on the front of the neck. A grip is too shallow when the collar material sits on the jaw or chin rather than the neck, when the opponent can relieve pressure by simply tucking their chin, or when the choke produces pain in the jaw but no blood restriction sensation. Walk the grip deeper using a caterpillar motion if the initial placement is above the chin.",
         "safety_critical": false,
         "answer_line": "Wrist blade past chin, on neck",
@@ -338,10 +340,11 @@
           "trap": [
             "Crank across the jaw to finish"
           ]
-        }
+        },
+        "id": "da575133"
       },
       {
-        "question": "Why is controlling the far leg essential to the bow and arrow finish, and what happens without it?",
+        "question": "Bow and Arrow: why is far leg control key to the finish?",
         "answer": "The far leg grip creates the opposing force vector that gives the bow and arrow its mechanical advantage. Without the leg control, the choke relies solely on collar pull, which generates insufficient compression because the opponent can simply follow the direction of pull and close the gap. The leg grip stretches the opponent's body into an arc, preventing them from tucking or rotating to relieve pressure, and multiplies the effective force on the collar by creating a longer lever arm between the two grip points.",
         "safety_critical": false,
         "answer_line": "Leg creates opposing force arc",
@@ -353,10 +356,11 @@
           "trap": [
             "Let go and dive for both legs"
           ]
-        }
+        },
+        "id": "a6e5862f"
       },
       {
-        "question": "What are the immediate steps when your partner goes unconscious from the bow and arrow?",
+        "question": "Bow and Arrow, partner goes unconscious: what do you do right away?",
         "answer": "Immediately release all grips and pressure the moment you detect unconsciousness, which presents as sudden loss of muscle tension, arms dropping, or no response to verbal cues. Place the partner on their back, elevate their legs above heart level to restore blood flow to the brain, and monitor for breathing. Most people regain consciousness within 10-20 seconds. Do not shake them or apply stimulation. If they do not regain consciousness within 20 seconds, call for medical assistance immediately. Stay with them until they are fully alert and oriented.",
         "safety_critical": true,
         "answer_line": "Release, elevate legs, monitor",
@@ -368,10 +372,11 @@
           "trap": [
             "Reapply choke briefly to check"
           ]
-        }
+        },
+        "id": "4a321f22"
       },
       {
-        "question": "They start turning toward you during the seatbelt-to-collar transition — what do you do?",
+        "question": "Seatbelt to Collar Grip, they turn toward you: what do you do?",
         "answer": "If you have already established the collar grip, maintain it and use your remaining hook to slow their rotation. Pull the collar tight to prevent them from completing the turn, as the collar itself becomes a rotation check. If the collar is not yet secured, abandon the bow and arrow attempt and re-establish the seatbelt to maintain back control, as losing the back is a far worse outcome than missing one submission attempt. Position retention always takes priority over submission attempts.",
         "safety_critical": false,
         "answer_line": "Hold collar or resecure seatbelt",
@@ -383,10 +388,11 @@
           "trap": [
             "Let go and grab a leg instead"
           ]
-        }
+        },
+        "id": "17533aa5"
       },
       {
-        "question": "How should you progressively apply finishing pressure to allow safe tap recognition?",
+        "question": "Bow and Arrow: how do you apply the finish so they can tap safely?",
         "answer": "Apply the finishing squeeze over a minimum of 3-5 seconds by gradually increasing the pull on the collar and the extension against the leg. Start at moderate tension and increase incrementally while monitoring for tap signals including verbal tap, hand tap on your body or the mat, foot tapping, or any audible distress. Never jerk or spike the choke to full pressure instantly, as this does not allow the opponent adequate time to recognize the danger and signal submission. In training, err on the side of slower application.",
         "safety_critical": true,
         "answer_line": "Squeeze gradually over 3-5 sec",
@@ -398,10 +404,11 @@
           "trap": [
             "Jerk to full pressure instantly"
           ]
-        }
+        },
+        "id": "2587bccb"
       },
       {
-        "question": "Their chin tuck blocks your collar entry for the bow and arrow — what grip adjustment beats it?",
+        "question": "Bow and Arrow, chin tuck blocks your collar grip: how do you beat it?",
         "answer": "Use a caterpillar grip motion to walk the collar deeper incrementally rather than trying to force it past the chin in one motion. Grip the collar, pull slack through with small adjustments, regrip deeper, and repeat. You can also use your free hand to push the opponent's chin up momentarily while the collar hand feeds underneath, or switch to feeding the collar from below the chin line rather than over the top. If the chin tuck is very strong, transition to a short choke variation that works with a shallower grip placement.",
         "safety_critical": false,
         "answer_line": "Caterpillar grip, walk deeper",
@@ -413,10 +420,11 @@
           "trap": [
             "Crush jaw to force compliance"
           ]
-        }
+        },
+        "id": "f5a7e206"
       },
       {
-        "question": "In the bow and arrow, how do you tell a proper blood choke from a jaw crush or airway choke?",
+        "question": "Bow and Arrow: what does your partner feel in a proper blood choke?",
         "answer": "A correctly applied blood choke positions the collar across the sides of the neck compressing the carotid arteries, producing a sensation of dimming vision and lightheadedness without significant pain. A jaw crush positions the collar too high across the mandible, causing sharp pain without effective blood restriction. An airway choke places pressure on the trachea at the front of the throat, causing choking, coughing, and potential tracheal damage. The correction is ensuring the collar sits below the chin and across the lateral neck, with the pulling direction angled to compress the sides rather than crushing the front.",
         "safety_critical": true,
         "answer_line": "Dizzy, no pain = blood choke",
@@ -428,10 +436,11 @@
           "trap": [
             "Press harder on the trachea"
           ]
-        }
+        },
+        "id": "85c7b720"
       },
       {
-        "question": "Your bow and arrow grip is set but they defend the far leg grab — what finishing option remains?",
+        "question": "Bow and Arrow, they defend the far leg grab: how can you still finish?",
         "answer": "If you cannot secure the far leg, you can use your free arm to push against the opponent's far shoulder or hip to create the opposing force instead. Another option is to hook the far leg with your own leg rather than gripping it with your hand, freeing both hands for collar work. You can also transition to a sliding collar choke by bringing your free hand to grip the other side of the collar, creating a cross-collar strangle from the back. The key is maintaining collar tension throughout any grip transition so the opponent cannot use the adjustment window to escape.",
         "safety_critical": false,
         "answer_line": "Hook far leg, free hands for collar",
@@ -443,7 +452,8 @@
           "trap": [
             "Sit back to finish a leglock"
           ]
-        }
+        },
+        "id": "434343f5"
       }
     ],
     "clips": [

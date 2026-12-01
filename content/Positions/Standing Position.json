@@ -1115,7 +1115,7 @@
     },
     "flashcards": [
       {
-        "question": "They shoot a double leg from distance — what is your immediate defensive priority and positioning?",
+        "question": "Standing, they shoot a double leg from distance: what do you do first?",
         "answer": "Your immediate priority is to sprawl by driving your hips down and back while posting your hands on the opponent's head and shoulders. Drop your weight onto their upper back to kill the shot's forward momentum. Avoid stepping backward, which gives them penetration depth. Once the shot is stuffed, transition to a front headlock by circling toward their head side to establish control and prevent them from completing the finish.",
         "answer_line": "Sprawl hips back, post on head",
         "distractors": {
@@ -1126,10 +1126,11 @@
           "trap": [
             "Jump for a guillotine choke"
           ]
-        }
+        },
+        "id": "08763569"
       },
       {
-        "question": "Which three grip configurations should you prioritize when engaging standing in the gi?",
+        "question": "Standing in the gi: which three grip setups should you prioritize?",
         "answer": "The three priority grip configurations are: (1) collar and sleeve grip, which provides control of distance and the ability to set up both throws and guard pulls; (2) double sleeve control, which neutralizes the opponent's offensive options while creating pulling and off-balancing opportunities; and (3) collar tie with wrist control, which allows snapdowns, Russian tie transitions, and close-range throw entries. Each configuration should be established proactively through deliberate hand fighting sequences rather than passively accepted.",
         "answer_line": "Collar-sleeve, 2-sleeve, collar tie",
         "distractors": {
@@ -1140,10 +1141,11 @@
           "trap": [
             "Head down, reaching cross grip"
           ]
-        }
+        },
+        "id": "202877f5"
       },
       {
-        "question": "How should you set your feet and weight standing to resist both pulling and pushing forces?",
+        "question": "Standing: how do you set feet and weight to resist pushes and pulls?",
         "answer": "Weight should be distributed roughly 50/50 between both feet with slightly more emphasis on the balls of the feet rather than the heels. Feet should be approximately shoulder-width apart in a staggered stance with the lead foot slightly forward. Knees stay bent at roughly 15-20 degrees to lower the center of gravity without compromising mobility. The hips sit slightly behind the shoulders to create a strong base against pulls, while the slight forward lean of the torso provides resistance to being driven backward. This balanced distribution allows rapid adjustment in any direction.",
         "answer_line": "Bent knees, weight on balls of feet",
         "distractors": {
@@ -1154,10 +1156,11 @@
           "trap": [
             "Stand tall back on your heels"
           ]
-        }
+        },
+        "id": "ad14fff0"
       },
       {
-        "question": "They have a cross collar grip and are loading their hip for a throw — what do you do?",
+        "question": "Standing, they cross-grip your collar and load a hip throw: what now?",
         "answer": "Immediately address the grip by using your same-side hand to strip or break the collar grip through a two-on-one peel or circular grip break. Simultaneously lower your center of gravity by bending your knees and widening your base slightly to resist the rotational force. Step your near-side foot backward and away from the direction of the throw to deny their hip entry. If you cannot break the grip in time, consider sitting to guard by pulling them into your closed guard or De La Riva before they complete the throw, converting their offensive momentum into your guard game entry.",
         "answer_line": "Strip grip, drop level, step back",
         "distractors": {
@@ -1168,7 +1171,8 @@
           "trap": [
             "Try to out-muscle the throw"
           ]
-        }
+        },
+        "id": "23f35667"
       },
       {
         "question": "Standing, they grip sleeves, round shoulders, step in: what do you do?",

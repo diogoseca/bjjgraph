@@ -56,7 +56,7 @@ description: "How to defend against Rear Naked Choke Setup in BJJ. Recognition c
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Most important defensive grip when they begin the RNC setup on your back?",
+      "name": "RNC Setup on your back: what is your most important defensive grip?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Two-on-one control on the choking arm is the most important defensive grip. One hand grips the attacker's wrist while the other controls their forearm or tricep, pulling the entire arm down toward your chest. This grip prevents the choking arm from reaching your neck at all, stalling the entire setup sequence at its earliest and most defensible phase. A single grip on the wrist alone is insufficient because the attacker can strip it with their free hand."
@@ -64,7 +64,7 @@ description: "How to defend against Rear Naked Choke Setup in BJJ. Recognition c
     },
     {
       "@type": "Question",
-      "name": "They strip your top grip and slide the choking arm toward your chin: immediate response?",
+      "name": "RNC, top grip stripped, choking arm nears your chin: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately increase your chin tuck by driving your chin hard into your chest while simultaneously raising your shoulder on the choking side to create a physical wall. Use your remaining grip on their wrist to pull the arm down and away from your neck. With your freed hand, re-establish the two-on-one by gripping their forearm above your existing wrist grip. Do not attempt an escape at this moment—focus entirely on re-establishing hand control before the arm gets beneath your chin."
@@ -72,7 +72,7 @@ description: "How to defend against Rear Naked Choke Setup in BJJ. Recognition c
     },
     {
       "@type": "Question",
-      "name": "Escaping the RNC setup, why turn toward the underhook side rather than the overhook side?",
+      "name": "RNC Setup: what does turning to the underhook side do to their attack?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Turning toward the underhook side disrupts the attacker's structural alignment because it compresses the space on the choking side where they need room for arm insertion. It also positions your shoulder as a barrier against the choking arm and creates the optimal angle for hip escape to turtle. Turning toward the overhook side opens the neck on the choking side, plays into the attacker's angle change, and makes arm insertion significantly easier."
@@ -80,7 +80,7 @@ description: "How to defend against Rear Naked Choke Setup in BJJ. Recognition c
     },
     {
       "@type": "Question",
-      "name": "Their arm is under your chin but the figure-four is not locked: what can you still do?",
+      "name": "RNC, arm under your chin, no figure-four yet: what can you still do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "This is your last high-percentage defensive window. Target the non-choking hand before it reaches behind your head to complete the figure-four. Grab their wrist and pull it forward over your shoulder, preventing the lock. Simultaneously work to pull the choking arm wrist down and forward to reduce the depth of their forearm across your neck. You can also attempt an explosive bridge and rotation toward the choking arm side to dislodge the partially set arm during the transition. Without the figure-four completed, the choke lacks full mechanical advantage."
@@ -88,7 +88,7 @@ description: "How to defend against Rear Naked Choke Setup in BJJ. Recognition c
     },
     {
       "@type": "Question",
-      "name": "When is the optimal moment to attempt a positional escape during your opponent's RNC setup sequence?",
+      "name": "RNC Setup: when is your best window to escape the position?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The optimal escape window opens when the attacker commits both hands to the choke insertion sequence, which momentarily reduces their hook or body control pressure. Watch for the moment they release their clasped seatbelt grip to begin stripping your defenses—this is when their positional control is weakest because their hands are occupied with your arms rather than controlling your body. Time your hip escape for this transition point, maintaining your grip on the choking arm throughout the escape movement."

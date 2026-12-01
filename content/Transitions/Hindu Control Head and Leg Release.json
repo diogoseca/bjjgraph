@@ -174,7 +174,7 @@
     ],
     "flashcards": [
       {
-        "question": "Hindu Control Head and Leg Release: what does identify the caught side require?",
+        "question": "Hindu Control Head and Leg Release: what setup do you start in?",
         "answer": "Begin as the top player facing the bottom Hindu Control holder, with the head-and-leg enclosure still present.",
         "answer_line": "Top faces a bottom leg-in hold",
         "distractors": {
@@ -185,10 +185,11 @@
           "trap": [
             "A top rear choke with two hooks"
           ]
-        }
+        },
+        "id": "90d13e95"
       },
       {
-        "question": "Hindu Control Head and Leg Release: what does keep the neck unloaded require?",
+        "question": "Hindu Control Head and Leg Release: what keeps you safe from strain?",
         "answer": "Protect head and neck alignment; tap instead of rotating against established pressure.",
         "answer_line": "Comfortable head and neck alignment",
         "distractors": {
@@ -199,10 +200,11 @@
           "trap": [
             "Rising while the head stays trapped"
           ]
-        }
+        },
+        "id": "58bba5f6"
       },
       {
-        "question": "Hindu Control Head and Leg Release: what does open the enclosure require?",
+        "question": "Hindu Control Head and Leg Release: what shows the hold is opening?",
         "answer": "Work on releasing the enclosure while the head and leg can still move without forced joint pressure.",
         "answer_line": "Head-and-leg connection loosens",
         "distractors": {
@@ -213,10 +215,11 @@
           "trap": [
             "A spinal twist through resistance"
           ]
-        }
+        },
+        "id": "f310e5c4"
       },
       {
-        "question": "Hindu Control Head and Leg Release: what does clear before rising require?",
+        "question": "Hindu Control Head and Leg Release: what comes before you rise?",
         "answer": "Free the head from the enclosure before rebuilding upright posture.",
         "answer_line": "Head clears before posture rises",
         "distractors": {
@@ -227,10 +230,11 @@
           "trap": [
             "A guard pass before leg clearance"
           ]
-        }
+        },
+        "id": "b41dcc41"
       },
       {
-        "question": "Hindu Control Head and Leg Release: what does recognize closed guard require?",
+        "question": "Hindu Control Head and Leg Release, then ankles close: where are you?",
         "answer": "If the opponent closes ordinary guard, recognize Closed Guard/Top with the Hindu enclosure released.",
         "answer_line": "Top inside ordinary closed guard",
         "distractors": {
@@ -241,10 +245,11 @@
           "trap": [
             "A top rear choke with two hooks"
           ]
-        }
+        },
+        "id": "87138f86"
       },
       {
-        "question": "Hindu Control Head and Leg Release: what does recognize open guard require?",
+        "question": "Hindu Control Head and Leg Release, ankles stay open: where are you?",
         "answer": "If the ankles do not close, remain facing Open Guard/Top; retained Hindu Control means the release is incomplete.",
         "answer_line": "Facing legs after full clearance",
         "distractors": {
@@ -255,7 +260,8 @@
           "trap": [
             "Rising while the head stays trapped"
           ]
-        }
+        },
+        "id": "790be1fe"
       }
     ],
     "safety_considerations": "Practice cooperatively with controlled movement. Stop at any tap, verbal signal, or distress; release all joint or neck pressure before changing direction. Do not force a trapped knee, shoulder, or neck to preserve the route."

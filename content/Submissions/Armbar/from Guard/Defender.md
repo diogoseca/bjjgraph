@@ -56,7 +56,7 @@ description: "How to defend against Armbar from Guard in BJJ. Recognition, escap
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Inside closed guard, what is your top defensive priority against armbar attacks?",
+      "name": "Closed Guard top: what is your top defense priority against armbars?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Maintaining strong upright posture with your head over your hips and spine straight. Posture is the foundation of all closed guard defense because the attacker cannot initiate the armbar sequence without first breaking your posture down. With strong posture, arm isolation becomes nearly impossible, angle creation is denied, and your base remains intact to defend sweeps. Every armbar defense strategy becomes exponentially harder once posture is compromised, making posture maintenance the highest-priority defensive action."
@@ -64,7 +64,7 @@ description: "How to defend against Armbar from Guard in BJJ. Recognition, escap
     },
     {
       "@type": "Question",
-      "name": "Their leg just swung over your head and they're squeezing — best immediate armbar escape?",
+      "name": "Armbar, leg over your head and squeezing: best immediate escape?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately clasp both hands together in a gable grip or S-grip to prevent arm extension, then drive your weight forward into the attacker by posting your free-side knee forward and stacking their hips. The stack compresses their guard structure and removes the space they need for hip extension. As you stack, work to get your head to the mat on the far side of their body. This eliminates their perpendicular angle and their ability to generate finishing pressure. From the stacked position, you can then work to extract your arm and pass to side control."
@@ -72,7 +72,7 @@ description: "How to defend against Armbar from Guard in BJJ. Recognition, escap
     },
     {
       "@type": "Question",
-      "name": "Why is pulling your trapped arm straight back dangerous in the armbar from guard?",
+      "name": "Armbar from guard: why is pulling your arm straight back dangerous?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Pulling straight backward pits your single arm's pulling strength against the attacker's entire body—their legs, hips, and both arms are all working to maintain the position. This mechanical disadvantage means the escape almost never succeeds against a competent attacker. Worse, the pulling motion often inadvertently extends your arm further, tightening the submission. The backward pulling also prevents you from turning into the attacker, which is the body movement that actually collapses the armbar angle and creates real escape opportunities."
@@ -80,7 +80,7 @@ description: "How to defend against Armbar from Guard in BJJ. Recognition, escap
     },
     {
       "@type": "Question",
-      "name": "When does armbar defense from guard get much harder, and what should you do once there?",
+      "name": "Deep armbar from guard, both legs locked, hips tight: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Defense becomes significantly more difficult once the attacker achieves hip-to-shoulder tightness with both legs locked—one across your face and one across your chest—and your arm is fully extended between their legs. At this stage, your primary option is grip defense (clasping hands) to buy time while you assess stack or hitchhiker opportunities. You must act within 3-5 seconds because sustained hip pressure will eventually break any grip. If you cannot escape, tap early and decisively to protect your elbow—there is no shame in recognizing a completed submission."
@@ -88,7 +88,7 @@ description: "How to defend against Armbar from Guard in BJJ. Recognition, escap
     },
     {
       "@type": "Question",
-      "name": "How does the hitchhiker escape work biomechanically and when is it most effective?",
+      "name": "Hitchhiker Escape: what are the key arm and body movements?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The hitchhiker escape exploits the fact that the armbar attacks the elbow in one specific plane of hyperextension—with the thumb pointing up. By rotating your trapped arm so the thumb points toward the mat, you move the elbow joint out of the hyperextension plane, redirecting pressure to the shoulder rather than the elbow. You then walk your body in a circular path toward the attacker's head, using their own leg as a pivot point. This is most effective when the attacker has committed to the finish but has slight looseness in their knee squeeze, allowing the rotation. It becomes ineffective once they clamp knees tightly or transition to belly-down control."

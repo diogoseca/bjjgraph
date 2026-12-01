@@ -329,7 +329,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the minimum application time for the Americana in training, and why?",
+        "question": "Americana in training: what is the minimum time to apply it?",
         "answer": "The minimum application time is 3-5 seconds of progressive, controlled pressure from initial engagement to maximum safe training pressure. This is critical because the shoulder joint, particularly the rotator cuff, is extremely vulnerable to injury from sudden force. Slow application gives your partner adequate time to recognize the danger, assess their defensive options, and tap safely before injury occurs. Jerking or spiking the submission can cause rotator cuff tears, labral damage, or shoulder dislocation - all serious injuries requiring months of recovery.",
         "safety_critical": true,
         "answer_line": "3-5 sec of progressive pressure",
@@ -341,10 +341,11 @@
           "trap": [
             "Snap it on fast and hard"
           ]
-        }
+        },
+        "id": "7c2f75ff"
       },
       {
-        "question": "Which three controls must be secured before attacking the Americana from side control?",
+        "question": "Americana from Side Control: which three controls come first?",
         "answer": "First, you must have dominant side control with heavy chest pressure across the opponent's sternum to prevent escape. Second, you need strong cross-face control with your shoulder driving into their jaw to control their upper body rotation. Third, you must control their hips with your lower body positioning to prevent bridging or shrimping movements. Without all three components secured, the opponent can easily escape or reverse position during your submission attempt.",
         "safety_critical": false,
         "answer_line": "Chest, cross-face, hip control",
@@ -356,10 +357,11 @@
           "trap": [
             "Let hips free, control head only"
           ]
-        }
+        },
+        "id": "a12a13a1"
       },
       {
-        "question": "Why keep their elbow in front of the shoulder line in the Americana, and what if it drifts behind?",
+        "question": "Americana: where should their elbow stay?",
         "answer": "The elbow must stay in front of the shoulder line so the rotation targets the shoulder joint where it is most vulnerable to external rotation. This is where the submission mechanics work properly. If the elbow moves behind the shoulder line, the angle changes and the rotation no longer targets the shoulder joint effectively. Additionally, moving the elbow too far behind the shoulder line can create dangerous leverage on the AC joint and potentially cause different types of injury that are harder to control.",
         "safety_critical": false,
         "distractors": {
@@ -371,10 +373,11 @@
             "Crank the arm behind their back"
           ]
         },
-        "answer_line": "Elbow stays in front of shoulder"
+        "answer_line": "Elbow stays in front of shoulder",
+        "id": "e7536e44"
       },
       {
-        "question": "How should you respond the moment your partner taps to your Americana, and why?",
+        "question": "Americana, your partner taps: what do you do right away?",
         "answer": "When your partner taps, immediately stop all rotational pressure, release the wrist control, and slowly return the arm toward neutral. You should completely release all grips and move your weight off their torso. Failing to release immediately can cause serious shoulder injuries including rotator cuff tears (6-12 month recovery), labral tears (4-6 months), or shoulder dislocation (3-6 months). Beyond the injury to your partner, continuing after a tap violates fundamental training safety, can result in legal liability, and will cause you to lose training partners.",
         "safety_critical": true,
         "distractors": {
@@ -386,10 +389,11 @@
             "Hold to feel confirmation"
           ]
         },
-        "answer_line": "Stop, release grips, go neutral"
+        "answer_line": "Stop, release grips, go neutral",
+        "id": "c6f65ca7"
       },
       {
-        "question": "What is the ideal 90-degree arm configuration for the Americana, and why does it work?",
+        "question": "Americana: what is the ideal setup for their arm?",
         "answer": "The optimal configuration puts the upper arm in line with the shoulder and the forearm perpendicular to it, forming a 90-degree bend at the elbow. The upper arm sits parallel to their body, the wrist is pinned near their ribs or moving toward their hip, and the elbow stays close to and in front of their shoulder. This configuration maximizes effectiveness because it isolates the shoulder joint while preventing the opponent from straightening their arm or creating defensive angles. The rotation occurs purely at the shoulder through external rotation, which is the shoulder's weakest rotational plane.",
         "safety_critical": false,
         "distractors": {
@@ -401,10 +405,11 @@
             "Sit up and torque both hands"
           ]
         },
-        "answer_line": "90° at elbow to isolate shoulder"
+        "answer_line": "90° at elbow to isolate shoulder",
+        "id": "e33a5a41"
       },
       {
-        "question": "What are the three common Americana defenses from side control, and how do you counter each?",
+        "question": "Americana: how do you counter the three common defenses?",
         "answer": "The three most common defenses are grabbing their own belt or gi, straightening the arm completely, and rolling toward you to relieve shoulder pressure. Against the belt or gi grip that prevents arm isolation, counter by increasing cross-face pressure to break the grip or threatening mount to force them to release. Against the fully straightened arm that prevents the elbow bend, counter by using your body weight to collapse the straight arm or switching to a straight armbar. Against the roll toward you, counter by following their roll to mount or back control while maintaining your Americana grip, then finishing from the new position. Each defense requires you to maintain control while adapting to their movement rather than abandoning the attack.",
         "safety_critical": false,
         "distractors": {
@@ -416,10 +421,11 @@
             "Drop cross-face to two-hand wrist"
           ]
         },
-        "answer_line": "Break grip, bend arm, ride roll"
+        "answer_line": "Break grip, bend arm, ride roll",
+        "id": "354235c4"
       },
       {
-        "question": "Why is pulling the wrist away from their body dangerous in the Americana, and what is correct?",
+        "question": "Americana: how do you hold their wrist and elbow to finish safely?",
         "answer": "Pulling the wrist away from the body is dangerous because it changes the angle of attack from the shoulder joint to potentially the elbow or AC joint, creating unpredictable leverage that can cause injury in areas you're not controlling. It also reduces the effectiveness of the submission by removing pressure from the shoulder. The correct mechanical application keeps the wrist pinned near the ribs or moving toward the hip while the elbow is driven downward toward the mat. This creates pure external rotation at the shoulder joint, which is controllable, predictable, and allows for safe tapping before injury.",
         "safety_critical": true,
         "answer_line": "Keep wrist pinned, elbow down",
@@ -431,10 +437,11 @@
           "trap": [
             "Wrench the arm out sideways"
           ]
-        }
+        },
+        "id": "716ccd77"
       },
       {
-        "question": "Your opponent drives their trapped elbow up during your Americana — what stops the escape?",
+        "question": "Americana, they drive their trapped elbow up: what stops the escape?",
         "answer": "When the opponent tries to elevate their elbow, immediately drop your body weight lower and drive your chest into their trapped arm to pin it back down. Simultaneously, use your figure-four grip to pull their elbow toward your hip rather than allowing it to lift. If they continue fighting the position, briefly release rotational pressure to re-establish the proper 90-degree configuration before resuming the finish. The key is maintaining the elbow position - if they can lift it above shoulder level, the submission mechanics fail entirely.",
         "safety_critical": false,
         "answer_line": "Drop chest, drive elbow to hip",
@@ -446,10 +453,11 @@
           "trap": [
             "Rise off them to crank harder"
           ]
-        }
+        },
+        "id": "388eb5af"
       },
       {
-        "question": "What does the Americana attack, and what sensation signals the breaking point?",
+        "question": "Americana: what do you feel, and where, near the breaking point?",
         "answer": "The Americana primarily attacks the shoulder joint through external rotation, stressing the rotator cuff, shoulder capsule, and glenohumeral ligaments. Specifically it loads the rotator cuff muscles and tendons: supraspinatus, infraspinatus, subscapularis, and teres minor. The breaking point sensation is intense pressure deep in the shoulder joint accompanied by a feeling of the arm being twisted out of its socket. Training partners often describe a sharp, deep pain that differs from muscle fatigue - this is the point where tapping is essential to prevent injury. There is minimal warning before tissue damage occurs once this sensation begins.",
         "safety_critical": true,
         "distractors": {
@@ -461,10 +469,11 @@
             "Ride out the ache, no tap"
           ]
         },
-        "answer_line": "Shoulder joint, deep twisting"
+        "answer_line": "Shoulder joint, deep twisting",
+        "id": "1ce2c201"
       },
       {
-        "question": "What marks the point of no escape in the Americana, and how do you recognize it?",
+        "question": "Americana: what marks the point of no escape?",
         "answer": "The point of no escape occurs when the opponent's wrist is pinned near their hip, their elbow is locked in front of their shoulder line, and your figure-four grip has driven their elbow toward the mat. At this stage, their shoulder is fully externally rotated and any further movement will cause the tap. You recognize this point by the mechanical endpoint - their arm cannot move further toward their hip without the shoulder dislocating. The opponent's body will often involuntarily tense or arch, and their free arm may desperately reach for your grip. At this point, hold position and wait for the tap rather than applying additional force.",
         "safety_critical": false,
         "answer_line": "Wrist at hip, elbow locked front",
@@ -476,10 +485,11 @@
           "trap": [
             "Crank harder when they freeze"
           ]
-        }
+        },
+        "id": "564606d5"
       },
       {
-        "question": "Your Americana stalls against a strong defense in competition — what adjustments secure the tap?",
+        "question": "Americana stalls in competition: what adjustments get the tap?",
         "answer": "First, verify your weight distribution - shift more weight forward onto their chest to eliminate any space they're using to relieve pressure. Second, micro-adjust your elbow position by driving your elbows tighter to your own ribs, which increases the leverage on their shoulder. Third, try a slight hip switch where you drive your hip into their ribs while maintaining the grip - this added pressure often breaks defensive stalemates. Finally, consider the step-over variation where you bring your near leg over their head, eliminating their ability to roll and significantly increasing finishing pressure through the changed angle.",
         "safety_critical": false,
         "answer_line": "Weight forward, tight elbows",
@@ -491,10 +501,11 @@
           "trap": [
             "Rise onto your knees to crank"
           ]
-        }
+        },
+        "id": "8454262b"
       },
       {
-        "question": "How does the Americana grip differ between training and competition, and why?",
+        "question": "Americana: how does your grip differ in training and competition?",
         "answer": "In training, the figure-four grip should be relaxed enough to allow immediate release upon tap, with your grip hand loosely holding your own wrist. The priority is control and safety over maximum pressure. In competition, the grip becomes significantly tighter - your bottom hand grips their wrist firmly with all fingers, and your top hand death-grips your own wrist with your thumb wrapped over. Your elbows squeeze together creating a locked structure. This tighter competition grip makes the finish more secure but also makes release slower, which is why it's inappropriate for training where partner safety requires instant release capability.",
         "safety_critical": true,
         "answer_line": "Training loose, comp grip tight",
@@ -506,7 +517,8 @@
           "trap": [
             "Crush it in drilling too"
           ]
-        }
+        },
+        "id": "dd3df3dc"
       }
     ],
     "clips": [

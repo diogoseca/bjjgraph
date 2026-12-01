@@ -50,7 +50,7 @@ description: "How to defend against Body Triangle Lock in BJJ. Recognition cues,
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the primary defensive window for preventing the Body Triangle Lock?",
+      "name": "Body Triangle: when is your main chance to stop the lock?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The primary defensive window is the moment the attacker releases one hook to begin threading their leg across your midsection. This hook release temporarily reduces their leg control from two points to one, creating instability that you can exploit with explosive hip movement, turning, or leg blocking before the body triangle is secured."
@@ -58,7 +58,7 @@ description: "How to defend against Body Triangle Lock in BJJ. Recognition cues,
     },
     {
       "@type": "Question",
-      "name": "They thread a leg across your stomach while holding Gift Wrap: block the leg or protect your neck?",
+      "name": "Gift Wrap, they thread a leg across you: what do you defend first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Protect your neck first unless your chin is already deeply tucked and your shoulder is raised to provide structural neck protection. Losing to a rear naked choke is worse than conceding the body triangle. Only commit the free hand to leg defense when the neck is structurally defended, as the attacker will immediately attack the throat if they see it exposed."
@@ -66,7 +66,7 @@ description: "How to defend against Body Triangle Lock in BJJ. Recognition cues,
     },
     {
       "@type": "Question",
-      "name": "The body triangle has already locked - what is your immediate priority?",
+      "name": "Body Triangle locked: what is your immediate priority?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Shift strategy from preventing the lock to managing the position. Protect your neck as the immediate priority since the attacker will now aggressively hunt submissions. Then work to attack the figure-four lock by targeting the ankle behind their knee, using hip movement to create space rather than trying to pry the legs apart with arm strength."
@@ -74,7 +74,7 @@ description: "How to defend against Body Triangle Lock in BJJ. Recognition cues,
     },
     {
       "@type": "Question",
-      "name": "Why is staying on your side critical when defending the body triangle threading attempt?",
+      "name": "Body Triangle thread: what does staying on your side do for you?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Side positioning creates a physical barrier that makes the leg thread more difficult to complete across your body, preserves your ability to shrimp and create lateral hip displacement, and prevents the attacker from establishing the flat back-mount control that maximizes their threading angle. Flattening out removes all these advantages and actually assists the attacker."
@@ -82,7 +82,7 @@ description: "How to defend against Body Triangle Lock in BJJ. Recognition cues,
     },
     {
       "@type": "Question",
-      "name": "What trade-off comes with turning into the attacker to stop the body triangle thread?",
+      "name": "Body Triangle thread: what's the trade-off of turning into them?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Turning into the attacker prevents the body triangle thread by closing the cross-body path, but the turn may lead to a transition to technical mount or mounted position where the attacker maintains the Gift Wrap arm control. While these positions offer different escape options, they are still dangerous. The turn is worthwhile because body triangle plus Gift Wrap is harder to escape than mount plus Gift Wrap."

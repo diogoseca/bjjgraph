@@ -536,7 +536,7 @@
     ],
     "flashcards": [
       {
-        "question": "They frame strongly on your hips during your stack pass—how do you beat the frames?",
+        "question": "Stack Pass, strong frames on your hips: how do you beat them?",
         "answer": "You have several options: swim one arm inside their frame and collapse it by driving your elbow past their wrist, then chest-pressure through the gap; use a two-on-one grip to strip one of their framing hands and pin it to the mat or their body; or redirect your angle by stepping to one side to make their straight-ahead frames structurally ineffective. The swim-through is highest percentage when their frames are on your hips, while redirection works better when frames are on your shoulders. Avoid simply pushing harder into established frames as this wastes energy.",
         "answer_line": "Swim through, strip grip, or angle",
         "distractors": {
@@ -547,10 +547,11 @@
           "trap": [
             "Push harder into their frames"
           ]
-        }
+        },
+        "id": "08f34ead"
       },
       {
-        "question": "They hip escape right to a 45-degree angle during your stack pass—how do you finish the pass?",
+        "question": "Stack Pass, they hip escape right to 45 degrees: how do you pass?",
         "answer": "Their rightward hip escape opens a passing lane to your left. Immediately redirect from the stack to a knee cut pass by sliding your left knee across their right thigh, using the angle they created as your passing path rather than fighting against it. Control their right hip with your left hand and their far collar or shoulder with your right hand to prevent them from following your movement. Alternatively, if their legs are accessible, transition to a leg drag by pinning both legs to your right side and passing to their left, using their own hip escape angle against them.",
         "answer_line": "Knee cut through the open lane",
         "distractors": {
@@ -561,10 +562,11 @@
           "trap": [
             "Follow their hip escape directly"
           ]
-        }
+        },
+        "id": "901e09e9"
       },
       {
-        "question": "When is the best moment to secure ankle or pant grips during a stack pass?",
+        "question": "Stack Pass: when is the best moment to grip their ankles or pants?",
         "answer": "The optimal moment is after you have initially driven forward and broken their guard open but before they have established frames on your body. In this transitional window, their hands are typically still adjusting from guard grips to defensive frames, giving you a brief opportunity to control their ankles or pants without being framed away. If you wait until after frames are established, reaching for ankles means releasing pressure and allowing their defense to consolidate. Securing leg control early eliminates the hip escape foundation of their entire defensive sequence.",
         "answer_line": "Grab legs before frames are set",
         "distractors": {
@@ -575,10 +577,11 @@
           "trap": [
             "Release pressure to reach ankles"
           ]
-        }
+        },
+        "id": "48ff86a4"
       },
       {
-        "question": "How do you tell a granby roll from a standard hip escape during their stack defense?",
+        "question": "Stack Pass: what signals a granby roll rather than a hip escape?",
         "answer": "A granby roll is signaled by the opponent tucking their chin to one side, posting one hand behind their own shoulder on the mat, and beginning to shift weight onto their upper back and shoulder rather than their hips. Their eyes will look toward the direction of the intended roll. In contrast, a standard hip escape shows the opponent pushing off with their feet, turning their hips laterally, and maintaining frames with both hands against your body. Recognizing the granby setup allows you to counter by driving your weight forward and down through their chest, pinning their shoulders to the mat and preventing the inversion.",
         "answer_line": "Chin tuck and shoulder post = granby",
         "distractors": {
@@ -589,7 +592,8 @@
           "trap": [
             "Ignore it, keep driving forward"
           ]
-        }
+        },
+        "id": "89d87151"
       }
     ],
     "training_progressions": [

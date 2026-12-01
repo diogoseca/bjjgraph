@@ -228,7 +228,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the primary mechanical principle that makes the Pendulum Sweep effective?",
+        "question": "Pendulum Sweep: what is the main principle that makes it work?",
         "answer": "The primary mechanical principle is the creation of rotational force through the combination of the pendulum leg's arc motion, which generates momentum around the opponent's center of gravity, combined with simultaneous upper body control through grips. The straight leg acts as a lever arm, and when swung in an arc close to the opponent's body while pulling with the grips, it creates overwhelming rotational force that is extremely difficult to resist. The angle created by the hips is crucial because it positions your body perpendicular to the opponent, maximizing the leverage of this rotational force.",
         "answer_line": "Leg arc + grips create rotation",
         "distractors": {
@@ -239,10 +239,11 @@
           "trap": [
             "Push opponent straight up"
           ]
-        }
+        },
+        "id": "f710f5ac"
       },
       {
-        "question": "For the pendulum sweep, why angle your hips 45-90 degrees before starting the pendulum motion?",
+        "question": "Pendulum Sweep: why angle your hips 45 to 90 degrees before swinging?",
         "answer": "Creating the proper angle with your hips is essential because it positions your body perpendicular to the opponent's centerline, which maximizes the leverage and rotational force of the sweep. Without this angle, you would be trying to sweep from directly underneath the opponent where they have the strongest base. The angle also allows the pendulum leg to swing in a proper arc that generates maximum momentum. Additionally, this angle makes it mechanically easier to pull the opponent over your body rather than trying to push them straight up, which would require fighting against gravity instead of using it to your advantage.",
         "answer_line": "Angle gives perpendicular leverage",
         "distractors": {
@@ -253,10 +254,11 @@
           "trap": [
             "Stay square, angle isn't needed"
           ]
-        }
+        },
+        "id": "0c57a8b4"
       },
       {
-        "question": "Pendulum sweep: they rip their sleeve free as you start the pendulum motion. What should you do?",
+        "question": "Pendulum Sweep, their sleeve rips free as you start: what do you do?",
         "answer": "If the opponent pulls their sleeve free and posts on the mat, you should immediately abandon the pendulum sweep and attack the posted arm. The best options are to transition to a Kimura grip on the posted arm, which gives you a powerful submission and sweeping opportunity, or to switch to a different sweep that capitalizes on their new position. The key is to maintain your attacking initiative and not simply accept the defensive position. You can also consider transitioning to Triangle Choke if the posting creates the right angle and spacing for that attack.",
         "answer_line": "Attack the now-posted arm",
         "distractors": {
@@ -267,10 +269,11 @@
           "trap": [
             "Force the sweep anyway"
           ]
-        }
+        },
+        "id": "edc10700"
       },
       {
-        "question": "How does the Pendulum Sweep differ from other closed guard sweeps in terms of when it works best?",
+        "question": "Pendulum Sweep: what posture from them makes it work best?",
         "answer": "Unlike sweeps such as the Hip Bump or Flower Sweep which work best when the opponent's posture is broken forward and they're driving into you, the Pendulum Sweep is most effective when the opponent maintains upright or backward-leaning posture. This makes it an excellent complementary technique in a closed guard system because it covers the situations where forward-breaking sweeps won't work. The Pendulum Sweep also specifically capitalizes on the opponent posting their hand to defend other attacks, making it ideal as a follow-up technique when your initial attack forces a defensive reaction.",
         "answer_line": "Best vs upright/backward posture",
         "distractors": {
@@ -281,10 +284,11 @@
           "trap": [
             "Only works once grips are broken"
           ]
-        }
+        },
+        "id": "716964e8"
       },
       {
-        "question": "How does the pendulum sweep differ between gi and no-gi, and how do you adapt it?",
+        "question": "Pendulum Sweep: how do you adapt your control for no-gi?",
         "answer": "In gi, you can rely on strong collar and sleeve grips that provide superior control and won't slip even under heavy pressure. In no-gi, you must replace these with body locks, overhooks, or wrist controls that require tighter engagement and more precise timing because they're less secure. The core mechanics of the pendulum motion remain the same, but in no-gi you need to maintain closer contact with the opponent and may need to execute the sweep more explosively since your grips are less reliable. You also need to anticipate that the opponent may be able to pull their arms free more easily, so having immediate follow-up options ready is even more critical in no-gi situations.",
         "answer_line": "No-gi: body locks, not cloth grips",
         "distractors": {
@@ -295,10 +299,11 @@
           "trap": [
             "No-gi: grab the pants for control"
           ]
-        }
+        },
+        "id": "e38ff5a7"
       },
       {
-        "question": "Why must the pendulum leg remain straight throughout the sweeping motion rather than bent?",
+        "question": "Pendulum Sweep: what is the main reason your swing leg stays straight?",
         "answer": "The pendulum leg must remain straight because it functions as a rigid lever arm that transfers maximum momentum to the opponent. A straight leg maximizes the length of the lever and the arc of the swing, creating much greater rotational force. When the leg is bent, it shortens the effective lever arm and reduces the momentum generated, similar to how a bent crowbar has less leverage than a straight one. Additionally, a straight leg maintains consistent contact and pressure against the opponent throughout the arc, whereas a bent leg would create inconsistent force application that the opponent could more easily resist or escape.",
         "answer_line": "Straight leg is a longer lever",
         "distractors": {
@@ -309,10 +314,11 @@
           "trap": [
             "Bend the leg for more power"
           ]
-        }
+        },
+        "id": "72901aaa"
       },
       {
-        "question": "What specific grip configuration provides the strongest control for the Pendulum Sweep and why?",
+        "question": "Pendulum Sweep: which grips give you the strongest control?",
         "answer": "The optimal grip configuration is a deep cross-collar grip with the non-sweeping-side hand and a same-side sleeve grip at the wrist with the sweeping-side hand. The cross-collar grip provides rotational pulling power that breaks posture and controls the opponent's upper body throughout the sweep. The sleeve grip is critical because it prevents the opponent from posting their hand on the mat to stop the rotation. Together, these grips create asymmetric control that channels all force in the sweeping direction. The sleeve grip must be maintained until mount is fully established, as even momentary release allows the opponent to post and recover their base.",
         "answer_line": "Cross-collar plus sleeve grip",
         "distractors": {
@@ -323,10 +329,11 @@
           "trap": [
             "Release sleeve once mounting"
           ]
-        }
+        },
+        "id": "c5af8e80"
       },
       {
-        "question": "They defend your pendulum sweep by widening their base and posting the far arm: what chain follows?",
+        "question": "Pendulum Sweep, wide base and far arm posted: what attacks follow?",
         "answer": "When the opponent bases wide and posts their far arm, they have committed weight laterally away from you, which opens three immediate follow-up attacks. First, bring your pendulum leg over their posted arm and lock a triangle by cutting the angle with your hips, since their arm isolation is already done for you. Second, if the triangle angle is not available, use the same leg position to set up an Omoplata by threading your leg over their shoulder and rotating to face their feet. Third, redirect entirely and hit a Flower Sweep in the opposite direction, since their wide base has weakened their resistance to that vector. The key is reading which option their specific posting position exposes most and committing immediately without returning to neutral.",
         "answer_line": "Triangle, Omoplata, or Flower Sweep",
         "distractors": {
@@ -337,7 +344,8 @@
           "trap": [
             "Chase the posted arm to the mat"
           ]
-        }
+        },
+        "id": "6edc6a2e"
       },
       {
         "question": "They start standing up from your closed guard: should you go straight into the pendulum sweep?",
@@ -354,7 +362,7 @@
         }
       },
       {
-        "question": "What conditions must be met before you fully commit to the pendulum sweep instead of switching?",
+        "question": "Pendulum Sweep: what must be in place before you fully commit?",
         "answer": "Three conditions must be confirmed before full commitment. First, you must have secured the sleeve grip that prevents the opponent from posting on the sweep side, as this is the single most critical control point without which the sweep cannot succeed. Second, your hips must already be angled at least 30 degrees off the centerline to generate the mechanical advantage needed for the pendulum arc, because attempting the sweep from a square position produces insufficient rotational force. Third, the opponent's weight distribution must be neutral or slightly rearward rather than driving forward, since forward pressure converts your pendulum energy into their stack pass. If any of these conditions is missing, redirect to a complementary technique such as Hip Bump Sweep against forward pressure or Scissor Sweep if your angle is established but sleeve control is compromised.",
         "answer_line": "Sleeve grip, angle, neutral weight",
         "distractors": {
@@ -365,7 +373,8 @@
           "trap": [
             "Commit once leg is chambered"
           ]
-        }
+        },
+        "id": "f98ca1fe"
       }
     ],
     "safety_considerations": "The Pendulum Sweep is generally a very safe technique for both practitioners when executed properly. The primary safety concern is ensuring controlled execution during the sweeping motion to avoid the opponent falling awkwardly or having insufficient time to protect their head when landing. When drilling, start slowly and allow your partner to become familiar with the falling motion. For the person being swept, practice proper breakfall technique by tucking your chin and using your arms to absorb impact. Avoid forcefully swinging the pendulum leg into the opponent's face or head; the leg should pass close to their shoulder but not strike them. When teaching beginners, emphasize the importance of maintaining control throughout the sweep rather than executing it explosively before they understand the mechanics. As with all sweeps, be mindful of training surfaces and ensure adequate mat space to complete the technique safely.",

@@ -271,7 +271,7 @@
     ],
     "flashcards": [
       {
-        "question": "In what order do you establish control points to flatten your opponent from half guard top?",
+        "question": "Flattening Half Guard: in what order do you get your controls?",
         "answer": "Secure the crossface first, then deny the underhook, and only then walk your hips forward to collapse their frames. The crossface turns their head away and prevents near-side arm framing, and it comes first because it provides the most immediate structural advantage and enables everything else in the sequence. Deny the underhook by controlling their near arm with your far-side hand or a whizzer, then walk the hips forward to finish collapsing their frames.",
         "distractors": {
           "plausible": [
@@ -282,10 +282,11 @@
             "Skip crossface, walk hips only"
           ]
         },
-        "answer_line": "Crossface, underhook, then hips"
+        "answer_line": "Crossface, underhook, then hips",
+        "id": "dbef96f2"
       },
       {
-        "question": "Their knee shield blocks chest contact—how do you collapse it without using your hands?",
+        "question": "Flattening Half Guard, knee shield: how do you fold it without hands?",
         "answer": "Drive your hips and body weight directly into the knee shield's shin, using forward pressure to fold the shin flat against their body. Simultaneously pin their bottom knee to the mat with your near-side knee to remove the shield's structural foundation. The knee shield collapses under sustained body weight pressure, not from being pushed by hands, which would create space between your chest and theirs.",
         "answer_line": "Drive hips into shin, pin knee",
         "distractors": {
@@ -296,10 +297,11 @@
           "trap": [
             "Post both hands, lose chest contact"
           ]
-        }
+        },
+        "id": "e7faa6d0"
       },
       {
-        "question": "Why should you walk your hips forward in small increments rather than driving forward explosively?",
+        "question": "Flattening Half Guard: what is the main point of small hip steps?",
         "answer": "Small incremental hip advances maintain constant stable pressure and deny the bottom player momentum to redirect into sweeps. Sudden weight shifts create space and explosive lunges are telegraphed, generating exactly the type of momentum that skilled bottom players use to sweep. Small steps compound into full flattening without ever creating an exploitable moment.",
         "distractors": {
           "plausible": [
@@ -310,10 +312,11 @@
             "Explode forward to end it fast"
           ]
         },
-        "answer_line": "Small steps deny sweep momentum"
+        "answer_line": "Small steps deny sweep momentum",
+        "id": "7dd60ef0"
       },
       {
-        "question": "They fight hard for the underhook as you flatten them—what are your two primary responses?",
+        "question": "Flattening Half Guard, they fight for the underhook: what two options?",
         "answer": "Whizzer their underhook arm while driving the crossface harder, or switch to a Kimura grip if they overcommit the arm. The strong whizzer (overhook) combined with increased crossface pressure limits their leverage and prevents them from turning to their side. The Kimura option targets their exposed arm when they overcommit, creating a submission threat that forces them to retract the arm and abandon the underhook battle.",
         "distractors": {
           "plausible": [
@@ -324,10 +327,11 @@
             "Concede the underhook, sit back"
           ]
         },
-        "answer_line": "Whizzer plus crossface, or Kimura"
+        "answer_line": "Whizzer plus crossface, or Kimura",
+        "id": "fac20d6e"
       },
       {
-        "question": "You've flattened them but they start small hip escapes—what is the optimal response?",
+        "question": "Flattened Half Guard, they start small shrimps: what's your best move?",
         "answer": "Follow their hip escape with your pressure by adjusting your angle to close the gap they create. Use their shrimping motion as a trigger to initiate your passing sequence rather than fighting to reset the flat position. Their hip escape creates the angle needed for a knee slice pass, so time your knee advancement to coincide with their movement rather than resisting it.",
         "answer_line": "Follow angle, time knee slice",
         "distractors": {
@@ -338,10 +342,11 @@
           "trap": [
             "Release pressure to reposition"
           ]
-        }
+        },
+        "id": "ba9693c7"
       },
       {
-        "question": "Which control must be maintained without interruption throughout the flattening sequence?",
+        "question": "Flattening Half Guard: which control do you keep the whole time?",
         "answer": "The crossface must be maintained throughout the entire transition without interruption. Losing the crossface immediately allows the bottom player to turn to face you, re-establish frames, recover their knee shield, and return to active half guard. All other grip changes and position adjustments should happen sequentially while the crossface remains the constant anchor point.",
         "answer_line": "Maintain the crossface throughout",
         "distractors": {
@@ -352,10 +357,11 @@
           "trap": [
             "Trade crossface for an armbar grip"
           ]
-        }
+        },
+        "id": "e5c0bed2"
       },
       {
-        "question": "They dive under you for deep half as you walk your hips forward—how do you counter?",
+        "question": "Flattening Half Guard, they dive for deep half: how do you counter?",
         "answer": "Immediately sprawl your hips back and away while driving your crossface pressure downward to pin their head. This prevents them from getting underneath your center of gravity. If they achieve deep half anyway, shift your focus to a whizzer and hip pressure to prevent the sweep rather than continuing the flattening sequence. Prevention is better than recovery, so recognize the early signs of the dive and stop hip advancement before they get under you.",
         "distractors": {
           "plausible": [
@@ -366,10 +372,11 @@
             "Keep walking hips forward"
           ]
         },
-        "answer_line": "Sprawl hips back, drive crossface"
+        "answer_line": "Sprawl hips back, drive crossface",
+        "id": "a6fc2c95"
       },
       {
-        "question": "How should chest pressure and hip pressure be balanced while flattening half guard?",
+        "question": "Flattening Half Guard: how do you balance chest and hip pressure?",
         "answer": "Chest and hip pressure must work as a unified system distributed across a broad base. Using only chest pressure allows hip escape opportunities because your hips are too high. Using only hip pressure leaves their upper body free to frame and create angles. Drive pressure through both simultaneously, with your hips staying low and heavy while your chest drives forward through the crossface connection. This broad pressure base limits their mobility in all directions.",
         "answer_line": "Chest and hips together, broad base",
         "distractors": {
@@ -380,7 +387,8 @@
           "trap": [
             "Lean back for better leverage"
           ]
-        }
+        },
+        "id": "725b72c8"
       }
     ],
     "safety_considerations": "This technique involves sustained chest pressure that restricts your training partner's breathing. Always monitor your partner's comfort level and be responsive to tapping, which may indicate breathing distress rather than a submission. Avoid driving excessive pressure directly onto the throat or trachea through the crossface. In drilling, use moderate pressure that allows your partner to breathe shallowly rather than full competition-intensity pressure. Communicate with your training partner about pressure levels and allow breaks when needed. The crossface should pressure the jaw and cheek, not the neck or windpipe.",

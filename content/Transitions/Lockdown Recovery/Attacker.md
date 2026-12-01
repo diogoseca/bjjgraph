@@ -76,7 +76,7 @@ description: "How to execute Lockdown Recovery in BJJ. Attacking perspective wit
     },
     {
       "@type": "Question",
-      "name": "Why is Modified Mount specifically vulnerable to Lockdown Recovery compared to standard mount?",
+      "name": "Lockdown Recovery: why is Modified Mount more open to it than mount?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Modified Mount has one leg posted outward for stability rather than both knees pinching the torso. This posted leg is extended away from the opponent's body, creating an accessible target that doesn't exist in standard mount. The space between the posted leg and their hip allows you to thread your legs through for the capture. In standard mount with both knees tight, there's no exposed leg to target for this recovery."
@@ -84,7 +84,7 @@ description: "How to execute Lockdown Recovery in BJJ. Attacking perspective wit
     },
     {
       "@type": "Question",
-      "name": "What are the key grips and frames needed before attempting Lockdown Recovery?",
+      "name": "Lockdown Recovery: where do your arms go before you attempt it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Establish a frame with your far-side hand on opponent's hip on the posted leg side - this creates separation and prevents them from settling their weight. Keep your near-side arm completely tight against your body protecting from armbar attempts. No gripping is required for the leg capture itself, but the hip frame is essential for creating the space to turn your hips and thread your legs. After capturing, work for an underhook on the trapped leg side."
@@ -92,7 +92,7 @@ description: "How to execute Lockdown Recovery in BJJ. Attacking perspective wit
     },
     {
       "@type": "Question",
-      "name": "Your opponent starts retracting their posted leg when they feel your hip turn - how do you adapt?",
+      "name": "Lockdown Recovery, they retract the leg as you turn: what now?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Use their leg retraction as an opportunity rather than a failure. As they pull the posted leg back toward their body, they create space on that side and shift weight toward the across-body knee. Immediately hip escape toward the now-empty space where the posted leg was, using their defensive reaction to recover standard half guard or create distance for open guard. The Lockdown threat forced a reaction that opened another escape path."
@@ -100,7 +100,7 @@ description: "How to execute Lockdown Recovery in BJJ. Attacking perspective wit
     },
     {
       "@type": "Question",
-      "name": "What is the exact figure-four leg configuration for completing the Lockdown?",
+      "name": "Lockdown: how do you complete the figure-four with your legs?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Your bottom leg (closest to the mat on the posted leg side) threads between your body and their posted leg, hooking your instep behind their ankle. Your top leg crosses over their trapped leg and triangles with your bottom leg - typically your top foot hooks behind your bottom knee or calf. Once triangled, you extend your legs outward while squeezing together, straightening their trapped leg and locking their hip in place. This hyperextension prevents extraction."
@@ -108,7 +108,7 @@ description: "How to execute Lockdown Recovery in BJJ. Attacking perspective wit
     },
     {
       "@type": "Question",
-      "name": "What is the most critical timing window for attempting Lockdown Recovery?",
+      "name": "Lockdown Recovery: when is the best time to attempt it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The optimal timing is when the opponent commits weight forward or reaches for grips, collar, or submission setups. When they reach, their base becomes lighter and they cannot quickly retract the posted leg to defend. Additionally, during transitions - when they move from standard mount to Modified Mount, or adjust their posting - there's a window where their structure is temporarily compromised. Avoid attempting when they're settled with good base and attention on your hip movement."

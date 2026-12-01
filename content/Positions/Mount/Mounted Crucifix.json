@@ -892,7 +892,7 @@
   },
   "flashcards_position": [
     {
-      "question": "What configuration defines the mounted crucifix and distinguishes it from standard mount?",
+      "question": "Mounted Crucifix: what setup sets it apart from standard mount?",
       "answer": "The mounted crucifix is a hybrid where the top player holds mount while using their legs to trap one or both of the bottom player's arms, threading a leg over the arm near the shoulder or bicep. This fuses mount's positional dominance with the arm-isolation mechanics of the traditional crucifix. The defining feature is that the bottom player's arms are removed from play by leg entanglement rather than left free as in standard mount. This single structural change converts a strong control position into a near-inescapable submission platform.",
       "answer_line": "Mount plus legs trap the arms",
       "distractors": {
@@ -903,7 +903,8 @@
         "trap": [
           "Back control with legs hooked"
         ]
-      }
+      },
+      "id": "69145157"
     },
     {
       "question": "Why is arm isolation the mechanical linchpin that makes the mounted crucifix so dominant?",

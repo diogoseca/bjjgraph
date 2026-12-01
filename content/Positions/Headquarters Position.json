@@ -508,7 +508,7 @@
     },
     "flashcards": [
       {
-        "question": "What are the essential grips and contact points for maintaining headquarters position?",
+        "question": "Headquarters: what grips and contact points hold the position?",
         "answer": "The control hand grips the opponent's knee, thigh, or pants at the knee line to manage leg position, while the opposite hand controls the lapel, collar, or establishes an underhook to prevent frames. The trapped leg is pinned between your legs with knee driven toward the mat using shin or knee pressure. The posting leg is planted wide at 45-90 degrees from the controlled leg, creating a triangular base. These four contact points work together to restrict hip mobility and prevent guard recovery.",
         "answer_line": "Knee control, lapel grip, wide post",
         "distractors": {
@@ -519,10 +519,11 @@
           "trap": [
             "Let go of leg for double grips"
           ]
-        }
+        },
+        "id": "af06d584"
       },
       {
-        "question": "How should you distribute your weight to maintain headquarters against an active opponent?",
+        "question": "Headquarters: how do you carry your weight against an active opponent?",
         "answer": "Weight should be distributed primarily through the hips and the posting leg rather than through the hands or arms. Maintain an upright posture with spine vertical and perpendicular to the mat, keeping shoulders directly over hips. Avoid leaning forward, as this shifts weight onto the hands and creates vulnerability to forward rolls and granby escapes. The downward pressure on the trapped leg comes from hip engagement rather than upper body weight, allowing the hands to remain free for grip adjustments and frame neutralization.",
         "answer_line": "Weight through hips, stay upright",
         "distractors": {
@@ -533,10 +534,11 @@
           "trap": [
             "Drive weight forward onto chest"
           ]
-        }
+        },
+        "id": "0991c976"
       },
       {
-        "question": "Your opponent hip escapes hard toward their trapped-leg side — what adjustment do you make?",
+        "question": "Headquarters, they hip escape to the trapped-leg side: what do you do?",
         "answer": "Follow the hip escape by adjusting your posting leg position to maintain the triangular base relative to their new hip angle. Increase downward pressure on the trapped knee to limit further hip movement, and use the control hand to push their near-side knee back toward the mat. This reaction naturally loads the knee cut pass, so if the hip escape continues, transition directly into the knee cut by driving the knee through the gap their movement created. The key is matching their lateral movement with your base adjustments rather than trying to hold a static position.",
         "answer_line": "Follow hips, load the knee cut",
         "distractors": {
@@ -547,10 +549,11 @@
           "trap": [
             "Release the trapped leg to chase"
           ]
-        }
+        },
+        "id": "3220f624"
       },
       {
-        "question": "What base fundamentals stop sweeps from headquarters, and what is the most common base error?",
+        "question": "Headquarters: how do you place your posting leg to stop sweeps?",
         "answer": "The triangulated base structure with the posting leg wide and perpendicular to the opponent's body creates stability against both lateral and forward-backward sweeps. The most common error is positioning the posting leg too close to the opponent's body, which narrows the base and makes the passer vulnerable to being pushed or pulled off balance. The posting foot should be angled outward with weight on the ball of the foot, allowing rapid directional adjustment. When the base is correct, the opponent cannot generate sufficient leverage to off-balance the passer regardless of sweep direction.",
         "answer_line": "Post leg wide, angled outward",
         "distractors": {
@@ -561,10 +564,11 @@
           "trap": [
             "Narrow base for quick passing"
           ]
-        }
+        },
+        "id": "8dfa764a"
       },
       {
-        "question": "They set a strong knee shield and frame on your shoulder — how do you shut this down?",
+        "question": "Headquarters, knee shield plus shoulder frame: how do you beat both?",
         "answer": "Address the knee shield first by angling your hips to compress their knee toward the mat rather than fighting the frame directly. Use the control hand to grip below their knee shield and apply inward pressure while maintaining downward weight on the trapped leg. Strip the shoulder frame by swimming your elbow inside their wrist and pinning it to their body or by changing levels to slip underneath the frame. If the knee shield remains strong, transition to a smash pass by collapsing your weight laterally across their knee shield, using their own defensive structure against them by turning it into a passing lane.",
         "answer_line": "Compress knee shield, swim the frame",
         "distractors": {
@@ -575,10 +579,11 @@
           "trap": [
             "Fight the frame head-on with arms"
           ]
-        }
+        },
+        "id": "90b10bec"
       },
       {
-        "question": "How should you apply pressure from headquarters without overcommitting in any single direction?",
+        "question": "Headquarters: how do you pressure without overcommitting one way?",
         "answer": "Maintain constant forward pressure through hip engagement and downward leg control while keeping your center of gravity centered over your base. Use micro-adjustments rather than large movements - small shifts in hip angle, subtle grip changes, and incremental weight transfers that probe defensive reactions without exposing you to counters. Threaten multiple passing directions simultaneously by staying in a neutral headquarters alignment between passes. The pressure should feel like a slow grind that methodically eliminates defensive options rather than explosive bursts that risk losing position.",
         "answer_line": "Micro-adjustments, threaten options",
         "distractors": {
@@ -589,10 +594,11 @@
           "trap": [
             "Commit fully to one direction"
           ]
-        }
+        },
+        "id": "59bb93a7"
       },
       {
-        "question": "They get a foot on your hip while you still control one leg — how do you regain headquarters?",
+        "question": "Headquarters, foot on your hip, you still hold a leg: what's the fix?",
         "answer": "Do not release the controlled leg. Use your free hand to grip the foot on your hip at the ankle or heel and push it to the mat or past your hip line. Simultaneously increase downward pressure on the trapped leg to prevent the opponent from combining the foot-on-hip frame with a hip escape. Once the foot is cleared, immediately re-establish your posting base and upper body control grips before the opponent can create another frame. If the foot is too strong to clear directly, step your posting leg back slightly to change the angle, which often breaks the foot placement by changing the distance relationship.",
         "answer_line": "Pin the free foot, don't release leg",
         "distractors": {
@@ -603,10 +609,11 @@
           "trap": [
             "Let go of the trapped leg entirely"
           ]
-        }
+        },
+        "id": "78ade642"
       },
       {
-        "question": "How do you conserve energy from headquarters across repeated passing attempts in a long match?",
+        "question": "Headquarters, long match: how do you save energy while passing?",
         "answer": "Headquarters is designed as a low-energy control position because the structure does the work rather than muscular effort. Maintain position through skeletal alignment and gravity-based pressure rather than gripping strength or pushing force. Between passing attempts, return to a neutral headquarters stance and allow your grips to reset rather than maintaining death grips continuously. Use the opponent's reactions to dictate your passing choices rather than forcing techniques against resistance, which conserves energy while exhausting the bottom player who must continuously create defensive structures.",
         "answer_line": "Structure over strength, reset grips",
         "distractors": {
@@ -617,7 +624,8 @@
           "trap": [
             "Death-grip continuously to hold"
           ]
-        }
+        },
+        "id": "f9eeda63"
       }
     ],
     "clips": [
@@ -869,7 +877,7 @@
     },
     "flashcards": [
       {
-        "question": "Trapped under headquarters, what is your single highest priority in the first moments?",
+        "question": "Headquarters bottom: what is your highest priority early on?",
         "answer": "Your highest priority is preventing the passer from establishing crossface and upper body control, because once your head and shoulders are pinned your hip mobility collapses and every recovery and sweep becomes mechanically impossible. Immediately fight for a frame on the near shoulder and hip, fight to get onto your side rather than flat, and contest the underhook on the trapped-leg side. Buying that one to three second window before consolidation is what keeps re-guard, sweep, and inversion alive as options.",
         "answer_line": "Deny the crossface and underhook",
         "distractors": {
@@ -880,10 +888,11 @@
           "trap": [
             "Stay flat and wait for opening"
           ]
-        }
+        },
+        "id": "ebbeb925"
       },
       {
-        "question": "Why does staying flat doom your headquarters bottom defense, and what should you do instead?",
+        "question": "Headquarters bottom: how do you position your body to defend?",
         "answer": "Lying flat eliminates the hip rotation that powers shrimping, knee insertion, hooks, and sweeps, while also giving the passer maximum surface area to settle their weight and crossface. Instead, turn onto the side of your free leg so your hips can rotate through a full range, keep your elbows tight to your ribs for structural frames, and use the side position to create angle. Hip mobility is the engine of the entire bottom game, and it only exists when you are on your side rather than supine.",
         "answer_line": "Turn to your side, hips rotate",
         "distractors": {
@@ -894,10 +903,11 @@
           "trap": [
             "Bridge straight up into them"
           ]
-        }
+        },
+        "id": "2619b121"
       },
       {
-        "question": "What grips and frames should you prioritize to create the space needed to escape headquarters?",
+        "question": "Headquarters bottom: how do you use frames and grips to make space?",
         "answer": "Prioritize stiff-arm structural frames over grips first - a forearm frame on the passer's near hip and a second frame on the shoulder or biceps create distance without burning grip strength. Once space exists, add a near-side wrist or sleeve grip to stop the passer from posting and a far-side collar grip to block their forward drive. Avoid death-gripping early, which drains energy and telegraphs intent; frames build the space, grips refine the control after the space is created.",
         "answer_line": "Frame first, then add grips",
         "distractors": {
@@ -908,10 +918,11 @@
           "trap": [
             "Death-grip early to control them"
           ]
-        }
+        },
+        "id": "ae595419"
       },
       {
-        "question": "Your opponent commits weight forward for a knee cut — how do you exploit that shift?",
+        "question": "Knee Cut, they commit their weight forward: how do you exploit it?",
         "answer": "A forward weight commitment is exactly the directional vulnerability the sweep game targets. Insert your free-leg butterfly hook or shin-to-shin contact, secure your underhook or collar grip as the anchor, and time an explosive hip bridge that redirects their committed weight diagonally across their base toward the gap between their posting leg and trapped leg. Their own momentum, rather than your raw strength, carries them over, converting their pass attempt into your sweep to top position.",
         "answer_line": "Hook in, bridge into their weight",
         "distractors": {
@@ -922,10 +933,11 @@
           "trap": [
             "Post your free leg and stall"
           ]
-        }
+        },
+        "id": "4da5fafe"
       },
       {
-        "question": "When should you abandon sweeps and re-guards under headquarters for a structured fallback?",
+        "question": "Headquarters bottom, sweeps and re-guards keep failing: what now?",
         "answer": "Abandon active reversal attempts when the passer has secured a deep crossface and underhook, when you have burned two or three recovery attempts without creating space, or when your energy is depleting faster than theirs. At that decision point, accepting a structured fallback - deep half guard, knee shield half guard, or even a technical standup back to neutral - preserves fight sustainability rather than exhausting yourself in a lost position. A defensible structured position beats a flattened scramble against the mat.",
         "answer_line": "Fall back to half guard, don't grind",
         "distractors": {
@@ -936,10 +948,11 @@
           "trap": [
             "Grind indefinitely, never bail"
           ]
-        }
+        },
+        "id": "e9414707"
       },
       {
-        "question": "How do you read which direction to escape when the passer controls one of your legs in headquarters?",
+        "question": "Headquarters, they control one leg: which way do you escape?",
         "answer": "Work toward the side of your free, uncontrolled leg, because that leg has the freedom to recover first and the angle naturally facilitates knee insertion, hooks, and shin contact. If the passer traps your right leg, shrimp and turn to your left, recovering the left knee and inserting the left-side hook first; the trapped leg becomes the far-side leg in your recovery sequence. If the passer switches which leg they control, immediately change your escape direction to match - never work toward the controlled side, which only compounds their control.",
         "answer_line": "Escape toward your free leg",
         "distractors": {
@@ -950,10 +963,11 @@
           "trap": [
             "Push into the controlled side"
           ]
-        }
+        },
+        "id": "f94e8dde"
       },
       {
-        "question": "How do you manage energy under headquarters so you don't gas out before recovering?",
+        "question": "Headquarters bottom: how do you save energy until you recover guard?",
         "answer": "Spend energy on structure and timing rather than continuous muscular struggle. Hold frames with skeletal alignment - elbows stacked, arms acting as poles - so your bones do the work instead of your muscles, and release grips between attempts to let your forearms recover. Pick your moments: launch sweeps and recoveries only during the passer's weight transitions when their base is committed, rather than grinding against a settled base. Chaining a few well-timed efforts conserves far more energy than constant low-percentage thrashing.",
         "answer_line": "Skeletal frames, time weight shifts",
         "distractors": {
@@ -964,10 +978,11 @@
           "trap": [
             "Thrash constantly to find gaps"
           ]
-        }
+        },
+        "id": "164fefe5"
       },
       {
-        "question": "Knee insertion blocked and they are closing to side control — what is your emergency recovery?",
+        "question": "Headquarters, knee blocked, side control coming: what do you do?",
         "answer": "Switch immediately from knee recovery to a hip escape that turns you toward the passer rather than away, never exposing your back. If side control consolidation is imminent, hook the passer's near leg with your free-side leg to catch quarter guard or half guard while keeping both arm frames active against the crossface. From half guard you retain underhook, knee shield, and dogfight options with far more upside than a fully passed pin. The key is recognizing the lost recovery early and accepting the best structured fallback rather than fighting for a position that is already gone.",
         "answer_line": "Turn in, hook to half guard",
         "distractors": {
@@ -978,7 +993,8 @@
           "trap": [
             "Turn away and expose your back"
           ]
-        }
+        },
+        "id": "acf566d0"
       }
     ],
     "clips": []

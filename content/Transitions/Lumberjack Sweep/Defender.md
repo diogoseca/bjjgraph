@@ -56,7 +56,7 @@ description: "How to defend against Lumberjack Sweep in BJJ. Recognition cues, d
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest opportunity to shut down the lumberjack sweep before it develops?",
+      "name": "Lumberjack Sweep defense: what is the earliest way to shut it down?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest intervention point is when the bottom player begins swimming for the underhook. Immediately drive crossface pressure with your shoulder across their face and neck to flatten them before they can establish the underhook depth. If you can prevent the underhook from reaching your far shoulder blade, the sweep cannot generate sufficient leverage to succeed."
@@ -64,7 +64,7 @@ description: "How to defend against Lumberjack Sweep in BJJ. Recognition cues, d
     },
     {
       "@type": "Question",
-      "name": "Why sprawl your hips back rather than drive forward once the lumberjack sweep is in motion?",
+      "name": "Lumberjack Sweep in motion: what does sprawling your hips back do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Driving forward adds your own momentum to the rotational force the bottom player is generating, effectively helping them complete the sweep. Sprawling back removes your weight from above their hips, eliminates the forward pressure they are redirecting, and widens your base to resist rotation. The sweep requires your weight committed forward over their hips to work, so pulling away neutralizes the core mechanic."
@@ -72,7 +72,7 @@ description: "How to defend against Lumberjack Sweep in BJJ. Recognition cues, d
     },
     {
       "@type": "Question",
-      "name": "Their underhook lifts your armpit and their hips drive up: what is your defensive sequence?",
+      "name": "Lumberjack Sweep, their underhook lifts and hips drive: what sequence?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "First, post your near hand on the mat to create a third base point that resists rotation. Second, sprawl your hips back hard to pull your weight away from their underhook side. Third, apply whizzer pressure with your far arm to crush down on their underhook. Fourth, if you can stabilize, drive crossface to flatten them. If the sweep continues despite these defenses, extract your trapped leg during the scramble and work to complete the pass rather than getting swept to bottom."
@@ -80,7 +80,7 @@ description: "How to defend against Lumberjack Sweep in BJJ. Recognition cues, d
     },
     {
       "@type": "Question",
-      "name": "Why is your posted hand vulnerable during lumberjack sweep defense, and how do you protect it?",
+      "name": "Lumberjack Sweep, you post a hand: how do you keep that arm safe?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When you post your hand on the mat to block the sweep, the bottom player can release their sweep attempt and transition to a kimura attack on the posted arm, since the posting position exposes the shoulder joint. Protect against this by keeping your elbow slightly bent rather than locked straight, maintaining awareness of their free hand movement, and being prepared to retract the posted arm if you feel them shifting grip toward a shoulder lock. If they commit to the kimura, circle your hand toward their head and use your base to defend."
