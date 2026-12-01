@@ -562,12 +562,21 @@
     ],
     "clips": [
       {
+        "id": "j2Yo87312cg",
+        "title": "Z Guard Fundamentals",
+        "channel": "New World Jiu Jitsu",
+        "duration": 765,
+        "vertical": false,
+        "start": 165,
+        "front": true,
+        "verified": "2026-12-01"
+      },
+      {
         "id": "aL8RfesQL5k",
         "title": "Knee Shield Guard Retention Concepts | BJJ",
         "channel": "Cobrinha Brazilian Jiu-Jitsu & Fitness",
         "duration": 254,
-        "vertical": false,
-        "front": true
+        "vertical": false
       }
     ]
   }

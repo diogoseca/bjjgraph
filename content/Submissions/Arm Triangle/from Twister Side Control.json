@@ -640,12 +640,21 @@
     ],
     "clips": [
       {
+        "id": "3nbeNMmvF-c",
+        "title": "How to Defend: Head-Arm Triangle Choke",
+        "channel": "fightTIPS",
+        "duration": 405,
+        "vertical": false,
+        "start": 66,
+        "front": true,
+        "verified": "2026-12-01"
+      },
+      {
         "id": "D2vkZGTD78I",
         "title": "The Fastest Escape Out Of The Arm Triangle",
         "channel": "Adam Bradley",
         "duration": 31,
-        "vertical": false,
-        "front": true
+        "vertical": false
       },
       {
         "id": "Fx6qjR6a_xE",

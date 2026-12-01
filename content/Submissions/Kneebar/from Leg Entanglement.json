@@ -521,12 +521,21 @@
     ],
     "clips": [
       {
+        "id": "ZjUjsfoUGGQ",
+        "title": "The Kneebar from Reverse Ashi, from Top",
+        "channel": "Mads H. BJJ",
+        "duration": 691,
+        "vertical": false,
+        "start": 350,
+        "front": true,
+        "verified": "2026-12-01"
+      },
+      {
         "id": "reb8ennYps8",
         "title": "Ashi Garami Followup: Kneebar Transition from Irimi (BJJ / No Gi Jiu-Jitsu /…",
         "channel": "Brian Glick",
         "duration": 280,
         "vertical": false,
-        "front": true,
         "verified": "2026-11-04"
       }
     ]

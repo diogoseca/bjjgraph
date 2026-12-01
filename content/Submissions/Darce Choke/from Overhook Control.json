@@ -650,12 +650,20 @@
     ],
     "clips": [
       {
+        "id": "RfQErkvhZI4",
+        "title": "Darce Choke Defense Options",
+        "channel": "New Concept BJJ",
+        "duration": 192,
+        "vertical": false,
+        "front": true,
+        "verified": "2026-12-01"
+      },
+      {
         "id": "dM1xebWBFzc",
         "title": "Underhook Half Guard vs Darce and Guillotine",
         "channel": "Absolute MMA St Kilda - Melbourne",
         "duration": 369,
-        "vertical": false,
-        "front": true
+        "vertical": false
       },
       {
         "id": "ug2Kxs54GuU",

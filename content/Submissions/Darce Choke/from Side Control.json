@@ -496,13 +496,22 @@
         "escape": "Block the threading arm",
         "clips": [
           {
+            "id": "d1YBV8UTKds",
+            "title": "Darce Choke defense",
+            "channel": "Animal",
+            "duration": 52,
+            "vertical": false,
+            "start": 8,
+            "front": true,
+            "verified": "2026-12-01"
+          },
+          {
             "id": "gl-SJlfjSDU",
             "title": "Counter a Darce Choke from Half Guard with a Sweep",
             "channel": "Chewjitsu",
             "duration": 247,
             "vertical": false,
             "start": 63,
-            "front": true,
             "verified": "2026-11-04"
           }
         ]

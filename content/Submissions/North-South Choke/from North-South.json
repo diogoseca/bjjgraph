@@ -450,12 +450,21 @@
     ],
     "clips": [
       {
+        "id": "2YiwcA6bCPg",
+        "title": "North-South Choke from a Kimura Set-Up",
+        "channel": "Hellfish Mixed Martial Arts",
+        "duration": 257,
+        "vertical": false,
+        "start": 33,
+        "front": true,
+        "verified": "2026-12-01"
+      },
+      {
         "id": "u0sMEQrZemE",
         "title": "North South Choke 🧭🧭🧭",
         "channel": "JeanJacquesMachado",
         "duration": 75,
         "vertical": false,
-        "front": true,
         "verified": "2026-11-04"
       }
     ]

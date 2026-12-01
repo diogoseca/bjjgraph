@@ -368,12 +368,20 @@
     "safety_considerations": "The arm drag from clinch bottom is generally a low-risk technique but requires awareness of several safety factors. Shoulder strain can occur if the two-on-one grip is applied with excessive rotational force on a planted opponent, particularly if their arm is locked straight. Execute the drag as a redirection of existing momentum rather than forcing rotation against a completely static base. During training, both partners should communicate about intensity levels and the attacker should release grip immediately if the defender signals discomfort. The transition to the mat after securing back control carries fall risk for both practitioners, so practice the sit-down back take on mats with adequate padding and avoid slamming or throwing during the descent phase.",
     "clips": [
       {
+        "id": "KcCBtWfmKZY",
+        "title": "Clinch Arm Drag to the Back",
+        "channel": "PitBlackBelt",
+        "duration": 72,
+        "vertical": false,
+        "front": true,
+        "verified": "2026-12-01"
+      },
+      {
         "id": "rc36jRToKOk",
         "title": "Arm Drag to Rear Clinch",
         "channel": "Jiu Jitsu Five-O // BJJ Training for the Street",
         "duration": 30,
-        "vertical": false,
-        "front": true
+        "vertical": false
       }
     ]
   },

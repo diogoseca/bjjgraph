@@ -384,12 +384,21 @@
     "safety_considerations": "The Complete Pass from Flattened Half Guard is a relatively low-risk transition from an injury perspective, as no joint locks or chokes are directly applied during the movement. However, the sustained chest pressure can be uncomfortable and restrict breathing for the bottom player, so training partners should be attentive to tapping for pressure and should release immediately when tapped. During the knee slice extraction, avoid driving your knee aggressively into the opponent's inner thigh as this can cause bruising or soft tissue injury. When drilling, establish clear communication about pressure intensity levels.",
     "clips": [
       {
+        "id": "0JPidMAIG0M",
+        "title": "BJJ Fundamentals - Passing Half Guard",
+        "channel": "SPECTRUM JIU JITSU",
+        "duration": 1185,
+        "vertical": false,
+        "start": 596,
+        "front": true,
+        "verified": "2026-12-01"
+      },
+      {
         "id": "8WbQvytyCX0",
         "title": "This is how to pass the flat half!",
         "channel": "Malachy Friedman",
         "duration": 62,
-        "vertical": false,
-        "front": true
+        "vertical": false
       }
     ]
   },

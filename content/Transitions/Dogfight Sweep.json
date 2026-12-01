@@ -351,12 +351,21 @@
     "safety_considerations": "The Dogfight Sweep is a relatively low-risk technique with no direct joint manipulation or choking pressure. Primary injury concerns involve knee strain on the trapped inside leg during explosive sweep attempts, particularly if the leg is twisted as both players topple. Shoulder strain can occur from deep underhook positioning under heavy whizzer pressure. Both partners should communicate immediately if knee or shoulder discomfort occurs during drilling. The sweeper should avoid jerking motions when controlling the far leg to prevent knee hyperextension on the opponent. During training, follow through smoothly rather than explosively to allow the partner to fall safely and breakfall properly.",
     "clips": [
       {
+        "id": "4G7QrGbNkVA",
+        "title": "BJJ Beginners Tutorial - Half Guard Dogfight Sweep",
+        "channel": "Chess Club Jiu-Jitsu",
+        "duration": 198,
+        "vertical": false,
+        "start": 130,
+        "front": true,
+        "verified": "2026-12-01"
+      },
+      {
         "id": "fjDBmFzfhgI",
         "title": "DOG FIGHT BASICS (Plan B & Oldschool Sweep)",
         "channel": "Brandon Mccaghren",
         "duration": 144,
-        "vertical": false,
-        "front": true
+        "vertical": false
       }
     ]
   },

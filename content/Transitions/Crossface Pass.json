@@ -574,13 +574,22 @@
     ],
     "clips": [
       {
+        "id": "az0WF2YhaNA",
+        "title": "Defeating The Cross Face And Eliminating The Under-hook From Half Guard",
+        "channel": "BJJ BOSTON TEAM FORSA BRAZILIAN JIU JITSU",
+        "duration": 102,
+        "vertical": false,
+        "start": 12,
+        "front": true,
+        "verified": "2026-12-01"
+      },
+      {
         "id": "ur34e6zRGd4",
         "title": "2 Half Guard Cross Face & Underhook Counters",
         "channel": "MMA Leech",
         "duration": 460,
         "start": 55,
-        "vertical": false,
-        "front": true
+        "vertical": false
       }
     ]
   },

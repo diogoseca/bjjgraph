@@ -686,12 +686,21 @@
     ],
     "clips": [
       {
+        "id": "BBenNflzVSg",
+        "title": "How To Escape The Guillotine Choke",
+        "channel": "Ritchie Yip",
+        "duration": 313,
+        "vertical": false,
+        "start": 71,
+        "front": true,
+        "verified": "2026-12-01"
+      },
+      {
         "id": "bkTJD6RIyKY",
         "title": "Guillotine Escape Secrets - 4 Pointing From Bottom Side Head…",
         "channel": "BJJ Fanatics",
         "duration": 117,
         "vertical": false,
-        "front": true,
         "verified": "2026-11-04"
       },
       {
