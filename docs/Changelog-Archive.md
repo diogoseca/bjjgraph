@@ -23219,3 +23219,56 @@ so they are listed too. One card already held 4 clips, the cap: there the wrong 
 **Not searched, so nobody takes it as covered:** see the report's `## CLIP3` end: fronts never checked, fronts with no
 captions, no speech or split calls, the gap cards past the lanes, and every front description outside the swept
 channels (read when it was approved, not tonight).
+
+## v1.310.0 — An escape card keeps its answer, its schedule and its video when its label is reworded (EKEY1, 1 Dec 2026)
+
+The owner's U220 a ("cards that last for years") for the escape cards, the slice PR #469 left at `_moveKey`. A player's
+answers on an escape card (the defender's way out of a submission) are ONE cell of the `moves` record,
+`moves["<submission ordinal>/<role>"]["e" + key]`: the answer, the schedule with its pair, and the late mark together.
+Until now the key was the hash of the printed label, which `short_response` (scripts/submission_choices.py) clips from
+the opening words of `defender.defensive_options[].action`, so rewording those words moved the cell away from every
+player. Counted on this tree: 1,049 escape cards on 287 submissions, 96 clip rows on 80 of them, and **0 labels changed
+since v1.255.0** (when `moves` shipped), so no orphaned escape row exists and nothing needs carrying.
+
+**What shipped** (the card key's shape, PR #469):
+- an optional `id` (8 hex) on a defensive option (templates/Submissions/TEMPLATE-DUAL.json) and on an override row,
+  written once, by whatever rewords an action so its label changes: the hash of the label it replaces;
+- the emitter (`escape_k` in `compile_defenses`) ships it as `k` only when it differs from the label's hash, and never
+  as `id`: the MDP producer takes a choice's `id` as its defense id (`response_identity`) while the host hashes the
+  choice, so the two would disagree. It refuses a malformed id, two escapes of one submission under one key, and a keyed
+  option whose label collapses onto another's;
+- the app, one line: `_moveKey` keys an escape by `cardKey({ k, q: label })`, cardKey's own rule;
+- the clips stay joined by the current label; a rewording renames its `escape_clips` row in the same edit;
+- the card-key gate's escapes half (scripts/check_card_keys.py, already in ci-validate): each side compiled by ITS OWN
+  code (a `short_response` change re-keys every card and fails too), paired by key, then label, then the authored row
+  and destination, then the destination alone; a clipped card's row must follow its rename; counts printed, 0 fails;
+- the content bot's `restore_escape_labels`, beside `restore_questions`: a label the model changed gets its action
+  back, ids are carried or stripped, and the shown schema hides the new `id`. Until now any Saturday run could re-key
+  953 of the 1,049 cards (only the clipped ones were refused); none had been.
+
+**With no ids nothing moves.** The 1,049 compiled escapes are byte-identical under dev's code and this branch's; dev's
+emit and this one's write the same 5,051 wire files but for the MDP manifest and its two variant descriptors, whose
+provenance alone moved (the emitter's and the app's hashes, so the mechanics hashes): the details hash and all 63 MDP
+parts are unchanged. A differential of 100 seeded records (944 escape answers on each build: own and threat, Yes and
+No, Undo, pulls both ways, a guest join, reboots) read 9,776 readings on dev be6c881dd and on this build: 0 differ; a
+key one character off differs in 7,710.
+
+**An older build** keys an escape by the label it is shown. `tests/artifacts/_old_escape_key.mjs` ran the real class and
+host of production v1.306.2, of v1.298.0 (production until 30 Nov, possibly still open in a tab) and of dev v1.308.0 on a
+keyed row: each keeps it through load, save, a pull both ways, a guest join and a second tab beside this build, the
+pushes stop after round one, and it reads the reworded card as new, filing its answer under the new label's hash (hidden
+once that tab reloads). No build deletes a moves cell, so no step had to reach production first (ruling d). A control
+whose merge drops the keyed cell fails checks 2 to 7.
+
+**Mutants, each red on a named test** (13): `_moveKey` ignoring `k`, or keyed by the label alone (escape_key 2, 3); the
+emitter's `k` on every id, the field named `id` (escape_key 2), the collision refusal (escape_key 4); the gate's base
+compiled by the working tree's code (escape_keys_gate 5), its row step (2: a survivor until a case reworded two cards
+sharing a destination, since the destination step masks a single rewording), its label step (4), the clip-follow check
+(3), the zero floor (8); the bot's put-back, id strip and id carry (escape_restore).
+
+**Payload:** +22 B eager gzip (397,417 → 397,439 B, dev's app and this one built on one tree), +45 B raw; deferred
+and chunks unchanged.
+
+**Not covered:** an option the bot deletes is not put back (counted by the gate as a deletion, as a deleted card is);
+a renamed submission re-keys its state (the ordinals' rule, not this key's); no tool rewords an escape label yet
+(`rewrite_questions.py` touches flashcards only, pinned).
