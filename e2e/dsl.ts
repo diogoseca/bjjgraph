@@ -879,9 +879,11 @@ export class Journey {
    * record with no answer at all gets the older order and cards only, until its first answer). A journey whose subject
    * is the CARDS runs a player who knows those moves (a Yes on each, not due): no cloze stands before a card and nothing of
    * it counts toward the day. Call it after boot and BEFORE Master the game opens. It loads the planner as the page does,
-   * reads the plan the app itself builds (`planSummary`) and marks every move dealt at the places that plan asks moves at,
-   * again and again until the plan asks none (knowing a place's moves can change which places are worth most). Returns how
-   * many moves it marked. A journey about the moves (master-cloze.spec.ts) does not call it; and a journey that calls it
+   * marks every move dealt at every place the map can stand at (`_practiceSeatsAt.mseats`), and reads the plan the app itself
+   * builds (`planSummary`) to prove it asks none. Until v1.326.0 it marked only the places the plan asked moves at, round
+   * after round (16 at most); under THE VALUE ORDER (BLEND1) a move is worth five answers on its deck, so the plan keeps
+   * going to the next place with a move left and that walk ends only when every place's moves are known: the same end
+   * state, reached in one step. Returns how many moves it marked. A journey about the moves (master-cloze.spec.ts) does not call it; and a journey that calls it
    * says nothing about a new player's first day, where the cloze comes first. A planner that does not land (a journey
    * that holds or fails its chunk on purpose) marks nothing and returns -1: such a journey does not call this at all.
    */
@@ -891,13 +893,13 @@ export class Journey {
       const landed = await Promise.race([a._ensureGameplanRuntime(), new Promise((r) => setTimeout(() => r(false), 8_000))]);
       if (!landed || !a._gameplanRuntime) return -1;
       let marked = 0;
-      for (let round = 0; round < 16; round++) {
+      for (let round = 0; round < 2; round++) {
         const plan = a.planSummary(), asked = (plan && plan.moves) || [];
         if (!asked.length) return marked;
-        const seats = new Set(asked.map((m: any) => m.seat)), game = a._ratingGame(a._giMode === "nogi" ? "nogi" : "gi"), at = a._practiceSeatsAt.mseats;
+        const game = a._ratingGame(a._giMode === "nogi" ? "nogi" : "gi"), at = a._practiceSeatsAt.mseats;
         a.moves = a.moves || {};
         for (const [st, hand] of game.seats) {
-          if (!seats.has(at[st])) continue;
+          if (!at[st]) continue;   // a place the map cannot stand at is never asked (practice-queue's `movesUnseated`)
           for (const [mv, w] of hand) {
             if (typeof w !== "number") continue;
             const row = (a.moves[st] = a.moves[st] || {}), r = row[mv];
@@ -907,7 +909,7 @@ export class Journey {
         }
         a._movesRev = (a._movesRev || 0) + 1;
       }
-      throw new Error("knowsPlanMoves: the plan still asks moves after 16 rounds");
+      throw new Error("knowsPlanMoves: the plan still asks moves with every seated move known");
     });
   }
   /** Pump simulated time through the app in fixed ticks. */
