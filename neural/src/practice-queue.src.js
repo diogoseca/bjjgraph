@@ -389,7 +389,7 @@ export function ngPracticeOrder({ day, goal, srs, stage, decks, game, seats, liv
   // THE VALUE ORDER (v1.340.0): asked for by handing `flow` (the app's FLOW score: its kernel, and its personal
   // policy once the player has rolled; null while FLOW is cold) and `mastery`; only NEW things read it, and only when nothing
   // is due. THE VALUE, ONCE PER MASTERY (the orchestrator's ruling on the phone cost: 0.5–0.8 s a plan at 4× CPU): the solves
-  // are kept (`ngPqMemo`) for the player's mastery as it is (`mk`, every deck's) and the policy it was priced under (`pi`),
+  // are kept (`ngPqMemo`) for the player's mastery as it is (`mk`, every deck's, and the policy it was priced under),
   // so a plan built again with nothing learned in between costs no solve, and the law runs ONCE, with them. A solve is kept as
   // its PRICER (`ngPracticeValue`'s `price`), never as a table of the ids it met, so a thing that appears after it (a deck's
   // cards landing) is priced when read (BLEND1's reader, F2), and `value.counts` is tallied over the things as they are now. LAZY (the app's way): a plan that needs a solve the memo
@@ -404,8 +404,10 @@ export function ngPracticeOrder({ day, goal, srs, stage, decks, game, seats, liv
   else if (!K || !K.n || !(K.deckIdx instanceof Map) || typeof mastery !== "function") { law = plain(); if (law.fresh > 0) value = { status: "no-flow", lam, start, counts: null }; }
   else if (ngFlowStart(K, { posId: start }).miss) { law = plain(); if (law.fresh > 0) value = { status: "no-start", lam, start, counts: null }; }
   else {
-    const m = ngPqMasteryOf(K, mastery), mk = ngPqKey(m), perItem = greedy === "item", pi = (flow.personal && flow.personal.pi) || null;
-    const job = { K, flow, game, lam, start, mk, pi, m, day, goal: goal0, perItem, items: built.items, ready, byId: null };
+    // the key: the mastery's fingerprint, and the personal policy's once the player has rolled (its CONTENT: the FLOW score is
+    // rebuilt after every answer with a policy object of its own, and the same policy must keep its solves)
+    const m = ngPqMasteryOf(K, mastery), pi = flow.personal && flow.personal.pi, mk = ngPqKey(m) + (pi ? "/" + ngPqKey(pi) : "");
+    const perItem = greedy === "item", job = { K, flow, game, lam, start, mk, m, day, goal: goal0, perItem, items: built.items, ready, byId: null };
     const memo = ngPqMemoFor(job, !lazy);
     // COUNT ONLY (`lazy` 2: the drawer row's count, the warm-up after an answer): the plain law, today's cost; it only sees to it
     // that the value is being priced for this mastery, never reads it
@@ -488,7 +490,8 @@ function ngPqMasteryOf(K, mastery) {
   for (let k = 0; k < m.length; k++) { const v = Number(mastery(K.deckKeys[k])); m[k] = ngPqNum(v) ? Math.max(0, Math.min(NG_FLOW_MCAP, v)) : 0; }
   return m;
 }
-// the mastery's own fingerprint (fnv-1a over the figures): the same mastery, the same solves
+// the mastery's own fingerprint (fnv-1a over the figures): the same mastery, the same solves. The policy's too (an array of
+// per-state rows: `join` writes every figure of every row)
 function ngPqKey(m) {
   let h = 0x811c9dc5;
   const s = Array.prototype.join.call(m, ",");
@@ -497,9 +500,9 @@ function ngPqKey(m) {
 }
 function ngPqMemoFor(job, make) {
   const M = ngPqMemo;
-  if (M && M.K === job.K && M.lam === job.lam && M.start === job.start && M.mk === job.mk && M.pi === job.pi) return M;
+  if (M && M.K === job.K && M.lam === job.lam && M.start === job.start && M.mk === job.mk) return M;
   if (!make) return null;
-  return (ngPqMemo = { K: job.K, lam: job.lam, start: job.start, mk: job.mk, pi: job.pi, solves: new Map() });
+  return (ngPqMemo = { K: job.K, lam: job.lam, start: job.start, mk: job.mk, solves: new Map() });
 }
 // one solve at the job's snapshot of mastery (never the app's mastery as it is when the solve runs)
 function ngPqSolve(job, asked) {
@@ -511,7 +514,7 @@ const ngPqLater = (f) => (typeof requestAnimationFrame === "function" ? requestA
 // THE WARM-UP: replays the greedy law on the memo; at the first solve it lacks, it makes that one solve and waits for the next
 // task; when the law runs through, the memo is whole: `ready` is called once. A newer job replaces an older one.
 function ngPqWarm(job) {
-  if (ngPqJob && ngPqJob.mk === job.mk && ngPqJob.K === job.K && ngPqJob.lam === job.lam && ngPqJob.start === job.start && ngPqJob.pi === job.pi) {
+  if (ngPqJob && ngPqJob.mk === job.mk && ngPqJob.K === job.K && ngPqJob.lam === job.lam && ngPqJob.start === job.start) {
     ngPqJob.items = job.items; ngPqJob.byId = job.byId; ngPqJob.ready = job.ready || ngPqJob.ready; return;
   }
   ngPqJob = job;

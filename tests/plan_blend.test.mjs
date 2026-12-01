@@ -37,6 +37,8 @@
 //   V16 the memo keeps the table of ids it priced, not the pricer (both paths)           → "a deck whose cards land after the value
 //                                                                                          was priced…" (its plan is not the plan
 //                                                                                          priced afresh)
+//   V17 the policy keyed by its object, not its content (a new key every build)         → the same ("…its solves are kept")
+//   V18 the policy not in the memo's key                                                → the same ("a policy not priced yet…")
 //
 // NOT COVERED here: the page in a browser (the Master-the-game journeys read the plan's words: e2e/journeys/srs-due.spec.ts,
 // practice-page.spec.ts, gameplan-learning-loop.spec.ts); how long one solve takes on a phone (16 ms in node on the build box).
@@ -358,11 +360,11 @@ test("a deck whose cards land after the value was priced is priced when read, ne
   const a = app("gi", players(app("gi")).one), game = a._ratingGame("gi");
   const base = { day: a._epochDay(), goal: 20, srs: a.srs, stage: a.stage, game, seats: a._practiceSeats(game), moves: {},
     moveSeats: a._practiceSeatsAt.mseats, flow: a.flowScore(), mastery: (k) => a.mastery(k) };
-  const settle = async (decks) => {
-    let o = ngPracticeOrder({ ...base, decks, lazy: 1 });
+  const settle = async (decks, flow = base.flow) => {
+    let o = ngPracticeOrder({ ...base, flow, decks, lazy: 1 });
     for (let i = 0; i < 4000 && o.value && o.value.status === "pending"; i++) {
       await new Promise((r) => setTimeout(r, 0));
-      if (!ngPracticeCounts().pending) o = ngPracticeOrder({ ...base, decks, lazy: 1 });
+      if (!ngPracticeCounts().pending) o = ngPracticeOrder({ ...base, flow, decks, lazy: 1 });
     }
     return o;
   };
@@ -382,6 +384,15 @@ test("a deck whose cards land after the value was priced is priced when read, ne
   assert.ok(o2.law.asked.some((id) => id.startsWith("landed-")), "and is asked");
   assert.deepEqual(o2.law.asked, fresh.asked, "the plan from the memo is the plan priced afresh");
   assert.equal(o2.law.counts.unpriced, 0, "nothing read without a value");
+  // the policy it was priced under is in the key, by its CONTENT: a rolled player's policy prices again; the same policy in a
+  // new object (FLOW's score is rebuilt after every answer) keeps the solves
+  const policy = (pi) => ({ ...base.flow, personal: { pi } }), att = base.flow.kernel.att;
+  const p1 = ngPracticeOrder({ ...base, flow: policy(att.map((r) => r.slice())), decks: decks1, lazy: 1 });
+  assert.equal(p1.value.status, "pending", "a policy not priced yet: priced again, after");
+  assert.equal((await settle(decks1, policy(att.map((r) => r.slice())))).value.status, "ok");
+  const s1 = ngPracticeCounts().solves, p2 = ngPracticeOrder({ ...base, flow: policy(att.map((r) => r.slice())), decks: decks1, lazy: 1 });
+  assert.equal(p2.value.status, "ok", "the same policy in another object: its solves are kept");
+  assert.equal(ngPracticeCounts().solves, s1, "and nothing is solved");
   // a table that misses a thing says so: counted, never a silent 0
   const partial = ngPracticeVisits({ items: [card("p", "P|Top", 1, null), card("q", "Q|Top", 2, null)], day: D, goal: 20, value: () => new Map([["p", 0.2]]) });
   assert.deepEqual([partial.counts.valued, partial.counts.unpriced], [1, 1]);
