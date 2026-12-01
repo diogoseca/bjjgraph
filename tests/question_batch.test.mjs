@@ -12,5 +12,5 @@ test("the question batch steps keep every key and refuse what they cannot do saf
     encoding: "utf8",
   });
   assert.equal(result.status, 0, result.stdout + result.stderr);
-  assert.match(result.stderr, /Ran 11 tests/, "premise: all eleven cases ran");
+  assert.match(result.stderr, /Ran 12 tests/, "premise: all twelve cases ran");
 });

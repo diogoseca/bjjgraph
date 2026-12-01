@@ -15,7 +15,10 @@ What is pinned, by claim:
     option's label, and this tool rewords questions only (no escape mode, by the orchestrator's ruling);
   · (SHARE1 list, v1.337.0) a text with differing answers is one unit only when tests/artifacts/shared_questions.json
     holds a reviewed row for exactly its copies, each still giving the stored answer line and holding the row's key; its
-    job then carries every answer line (never one of them as a wrong option), and the writer, judge and sheet see them.
+    job then carries every answer line (never one of them as a wrong option), and the writer, judge and sheet see them;
+  · (--texts, WORD1 B2) a listed text joins the batch after the window whatever its length, with its reviewer's note in
+    its job, which the writer, the judge and the sheet see; a listed text in the window gets the note there; a listed text
+    that is not a unit (absent or refused), listed twice, or without a note is an error, never skipped.
 """
 import copy
 import json
@@ -174,6 +177,48 @@ class Reviewed(unittest.TestCase):
             sheet = (d / "sheet.md").read_text()
             self.assertIn("REVIEWED SHARED, 2 ANSWERS", sheet)
             self.assertIn("- answer: Frame and turn · Elbow to ribs |", sheet)
+
+
+class Listed(unittest.TestCase):
+    def test_listed_texts_join_with_their_note_and_anything_unclear_is_an_error(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = pathlib.Path(tmp); corpus(root)
+            note = "The question repeats its own answer: ask for the action without its words."
+            b = R.select_batch(root, traffic(), 70, 1, 1, 100, [{"text": SHORT, "note": note},
+                                                                {"text": LONG_B, "note": "In the window."}])
+            self.assertEqual([u["text"] for u in b["units"]], [LONG_B, SHORT])   # the window (LONG_B), then SHORT (25 chars)
+            self.assertEqual([u["rank"] for u in b["units"]], [1, 2])
+            self.assertEqual((b["units"][1]["job"]["note"], b["units"][1]["listed"]), (note, True))
+            self.assertEqual(b["units"][0]["job"]["note"], "In the window.")
+            self.assertEqual((b["counts"]["listed"], b["counts"]["listed_outside_window"]), (2, 1))
+            self.assertNotIn("note", R.select_batch(root, traffic(), 70, 1, 1, 100)["units"][0]["job"])
+            for name, listed in [("refused", [{"text": LONG_C, "note": "n"}]), ("absent", [{"text": "Not a card at all?", "note": "n"}]),
+                                 ("twice", [{"text": SHORT, "note": "n"}, {"text": SHORT, "note": "m"}]),
+                                 ("no note", [{"text": SHORT, "note": " "}])]:
+                with self.assertRaises(ValueError, msg=name):
+                    R.select_batch(root, traffic(), 70, 1, 1, 100, listed)
+            d = root / "batch"; d.mkdir()
+            (d / "batch.json").write_text(json.dumps(b))
+            seen = []
+
+            def answer(prompt, cmd):
+                seen.append((cmd[cmd.index("--system-prompt") + 1], prompt))
+                items = json.loads(prompt[prompt.index("\n") + 1:].split("\nThe previous")[0])
+                if "rewrites" in json.loads(cmd[cmd.index("--json-schema") + 1])["properties"]:
+                    return {"rewrites": {i["id"]: "Half Guard top: where does your elbow go?" for i in items}}
+                return {"verdicts": {i["id"]: {"verdict": "same", "reason": "r"} for i in items}}
+            with patch("rewrite_questions.subprocess.run", side_effect=fake_claude(answer)):
+                R.propose(d, "m", "low", 60, 1)
+                R.judge(d, "m2", "low", 60, 1)
+            self.assertEqual(len(seen), 2)
+            self.assertIn("An item with a note carries the reviewer's finding", seen[0][0])   # the writer's rule
+            self.assertIn("An item with a note carries a reviewer's finding", seen[1][0])     # the judge's ask
+            for system, prompt in seen:
+                self.assertIn(json.dumps(note), prompt)
+            R.write_sheet(d)
+            sheet = (d / "sheet.md").read_text()
+            self.assertIn("LISTED", sheet)
+            self.assertIn("- note: " + note, sheet)
 
 
 class Traffic(unittest.TestCase):
