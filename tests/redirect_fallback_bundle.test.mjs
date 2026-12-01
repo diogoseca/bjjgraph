@@ -18,7 +18,7 @@ const { build } = await deps.setup(() => requireFromSource("esbuild"));
 
 function layout(withTable) {
   const root = fs.mkdtempSync(path.join(os.tmpdir(), "redirect-bundle-"));
-  for (const rel of ["functions/_middleware.js", "site/agent-response.mjs", "site/redirect-fallback.mjs"]) {
+  for (const rel of ["functions/_middleware.js", "site/agent-response.mjs", "site/redirect-fallback.mjs", "site/allowance-edge.mjs"]) {
     fs.mkdirSync(path.dirname(path.join(root, rel)), { recursive: true });
     fs.copyFileSync(path.join(REPO, rel), path.join(root, rel));
   }

@@ -1,0 +1,16 @@
+-- The edge store of the monthly allowance (site/allowance-edge.mjs, v1.312.0): a Cloudflare D1
+-- database bound to the Pages project as METER_DB. Run once per database (production and preview):
+--   wrangler d1 execute <database> --remote --file=site/allowance-d1.sql
+-- The middleware also creates what it needs on first use, so this file is the schema's record and
+-- a check, not a precondition.
+--
+-- salts: one random value per calendar month (UTC). A network's code is an HMAC of its address
+-- under that month's salt; the address itself is never stored.
+CREATE TABLE IF NOT EXISTS salts (month TEXT PRIMARY KEY, salt TEXT NOT NULL);
+--
+-- reads_YYYYMM: one table per month, created by the middleware on the month's first request, with
+-- one row per (network code, page code) opened that month:
+--   CREATE TABLE IF NOT EXISTS reads_YYYYMM (net TEXT NOT NULL, page TEXT NOT NULL,
+--                                            PRIMARY KEY (net, page)) WITHOUT ROWID;
+-- On a new month's first request the earlier months' tables are DROPPED and their salts deleted,
+-- so no earlier code can be linked again.

@@ -5,7 +5,11 @@
 // whose build did not write it fails at bundling instead of shipping a Function without its table.
 // Other Pages Functions pass through unchanged. Behaviour: tests/agent_discovery.test.mjs and
 // tests/redirect_fallback.test.mjs (which also bundles this file).
+// v1.312.0: the monthly allowance of new pages wraps it (site/allowance-edge.mjs). It is OFF unless the
+// Pages variable METER_HOLD is "on", and off it returns this middleware's own response, untouched
+// (tests/allowance_edge.test.mjs).
 import table from "../source/public/static/redirect-fallback.json" with { type: "json" };
 import { withRedirects } from "../site/agent-response.mjs";
+import { withAllowance } from "../site/allowance-edge.mjs";
 
-export const onRequest = withRedirects(table);
+export const onRequest = withAllowance(withRedirects(table));
