@@ -3,7 +3,7 @@
 // deck copies, prep credits, or predicted real-world wins.
 import { ngGameplanReviewed, ngGameplanDebt } from "./gameplan-debt.src.js";
 import { ngPracticeOrder, ngPracticeValueGen } from "./practice-queue.src.js";
-// the value order's counters (v1.326.0): plans built, solves made, warm-ups landed; read by the journeys through the runtime
+// the value order's counters (v1.340.0): plans built, solves made, warm-ups landed; read by the journeys through the runtime
 export { ngPracticeCounts } from "./practice-queue.src.js";
 // Master the game's list (L1, v1.290.0) rides this deferred bundle: the runtime the page already waits for
 export { ngMasterRows, ngMasterStart, ngMasterWhen, ngMasterPaint } from "./master-list.src.js";
@@ -254,7 +254,7 @@ let ngGameplanOrderAt = null;
 function ngGameplanOrder(input) {
   const exact = Object.values(input.decks).reduce((n, d) => n + (d.exact ? 1 : 0), 0);
   // S0: the moves record is edited IN PLACE by its writer (`_gradeMove`), like `srs` by `_schedule`, so its revision is a key
-  // THE VALUE ORDER (v1.313.0): the FLOW kernel and the loss weight are keys too. The kernel, not the whole FLOW score: the score
+  // THE VALUE ORDER (v1.340.0): the FLOW kernel and the loss weight are keys too. The kernel, not the whole FLOW score: the score
   // is rebuilt on every roll exchange (its ledger), and a value rebuilt per exchange would cost a solve a move while nothing the
   // player answered changed; the personal policy it carries refreshes at the next answer (`revision`) or a new kernel
   const key = [input.srs, input.stage, input.game, input.seats, input.day, input.goal, input.revision, exact, input.live,
@@ -271,7 +271,7 @@ function ngGameplanOrder(input) {
 // · more new cards" keeps today's ranking (the comparison, else the weak spots), whole decks, as it always has.
 function ngGameplanWorth({ day, ruleset, revision, stamp, budget, decks, debt, reviewed, ranking, comparison, order, movesToday = 0 }) {
   const card = (n) => n + (n === 1 ? " card" : " cards");
-  // THE VALUE ORDER (v1.313.0): when new things came by value, the words say so; when it could not be priced (FLOW cold), the
+  // THE VALUE ORDER (v1.340.0): when new things came by value, the words say so; when it could not be priced (FLOW cold), the
   // order was traffic and the words are the ones before
   const byValue = !!(order.value && order.value.status === "ok");
   const rows = order.rows.map((r) => ({ ...r, kind: r.owed.length ? "due" : "new",

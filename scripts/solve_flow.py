@@ -66,12 +66,12 @@ M_CAP = 0.15
 
 # `moveChance`'s clamp, app.src.jsx.
 P_LO, P_HI = 0.05, 0.95
-# YOUR DEFENCE OF A SUBMISSION (v1.313.0, BLEND1; the owner's U244 note, 1 Dec 2026: an escape must earn its place by how
+# YOUR DEFENCE OF A SUBMISSION (v1.340.0, BLEND1; the owner's U244 note, 1 Dec 2026: an escape must earn its place by how
 # likely you are to be there times how much escaping changes the result, "a chink in your armor"). The game prices it: when
 # the opponent goes for a finish, your escape chance is `ngKnowledgeEscapeChance` = 1 - the finish's rate + your mastery of
 # its Defender deck (the app's `defendKeyFor`), clamped to [0.08, 0.92]. So here the opponent's finish lands with its
 # authored rate LESS your mastery of that deck, never below 0.08 (the game's 0.92 escape ceiling) and never above the authored
-# rate: at mastery 0 every number is the one before v1.313.0. The JS kernel (neural/src/flow.src.js, NG_FLOW_DEF_LO) is the
+# rate: at mastery 0 every number is the one before v1.340.0. The JS kernel (neural/src/flow.src.js, NG_FLOW_DEF_LO) is the
 # same rule; tests/flow.test.mjs compares the two deck by deck.
 DEF_LO = 0.08
 
@@ -176,7 +176,7 @@ class Flow:
                 row.append(self._deck(k) if k else -1)
             self.tech_deck.append(row)
 
-        # YOUR DEFENCE (v1.313.0): the Defender deck of every finish the OPPONENT can go for at a priced state, registered where
+        # YOUR DEFENCE (v1.340.0): the Defender deck of every finish the OPPONENT can go for at a priced state, registered where
         # its drilling can move the finish (an authored rate above the floor): a deck that cannot move would be a registered
         # deck with no gradient, which the coverage floor below rightly refuses
         self.def_deck: list[list[int]] = []
@@ -277,7 +277,7 @@ def backward(fl: Flow, m, lam=2.0, H=FLOW_H, pi=None, keep_ab=False):
 
     Returns (Vw, Vl, Uw, Ul, AB) with AB[ply][state][action] = (A, B) in V units when
     `keep_ab` -- ply 1 is the first computed, ply H the last (the one V0 reads). With `keep_ab` the OPPONENT's branch values
-    ride along, AB[ply] being (mine, theirs) from v1.313.0: theirs[state][action] = (S, M), the value to YOU of their success
+    ride along, AB[ply] being (mine, theirs) from v1.340.0: theirs[state][action] = (S, M), the value to YOU of their success
     and of their miss, which your defence trades between (`p_opp`).
     """
     n = fl.n
@@ -626,7 +626,7 @@ def selfcheck(fl: Flow, lam=2.0, H=FLOW_H, eps=1e-4, samples=8) -> int:
     # -- 1. the adjoint against finite differences -------------------------- #
     order = sorted(range(len(grad)), key=lambda k: -abs(grad[k]))
     picks = order[:samples // 2] + order[len(order) // 2: len(order) // 2 + samples // 2]
-    # v1.313.0: the opponent's-turn derivative (your defence) is its own code path, so its two largest decks are checked too
+    # v1.340.0: the opponent's-turn derivative (your defence) is its own code path, so its two largest decks are checked too
     defs = [k for k in order if fl.deck_keys[k].endswith("|Defender")]
     picks += [k for k in defs[:2] if k not in picks]
     print("  defender decks registered: %d" % len(defs))

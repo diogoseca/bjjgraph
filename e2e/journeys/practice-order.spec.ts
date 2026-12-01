@@ -229,7 +229,7 @@ for (const touch of [true, false]) {
     // ANKI1-R1 (the reader's finding 4): eight cards due at one position. The law asks them in two visits (6, then 2: a
     // position comes round again while its cards are due), and the page folds the second into the first: one position showing
     // all eight, its heading "position 1 of N". The rule is per visit; the page's position holds every card the law asked there.
-    // THE VALUE IS LAZY (v1.326.0; the orchestrator's ruling on the phone cost, 0.5 to 0.8 s a plan at 4x CPU): the value order
+    // THE VALUE IS LAZY (v1.340.0; the orchestrator's ruling on the phone cost, 0.5 to 0.8 s a plan at 4x CPU): the value order
     // (practice-queue.src.js, FLOW's solves) is needed only when NEW material is reached. This player owes 24 cards, so the 20
     // are due and nothing new is reached: opening Master the game builds plans (the counter looked, positive) and prices
     // nothing (`solves` stays 0), and no warm-up waits. MUTANT V11 (the value priced up front, before the plan knows whether the

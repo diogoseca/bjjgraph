@@ -6954,7 +6954,7 @@ class Component extends DCLogic {
       provider: this._gameplanProvider, fallback: this._gameplanWeakFallback(),
       // the rating's live set, only when it is already in hand (never fetched for this): a question its deck no longer has
       // is dropped and counted, and only a card known to be answerable takes one of the guard's places (ANKI1-R1, finding 2)
-      // THE VALUE ORDER (v1.326.0, the owner's U230 c / U243): new things by how much a right answer raises the chance of winning a
+      // THE VALUE ORDER (v1.340.0, the owner's U230 c / U243): new things by how much a right answer raises the chance of winning a
       // roll from standing (practice-queue.src.js `ngPracticeValue`, FLOW's adjoint): the FLOW score already built above for the
       // weak spots (its kernel, and the player's own policy once they have rolled), and the game's mastery, moves included.
       // LAZY: no plan ever solves inside the call that asked (a tap, the row's count); a value not yet priced for this mastery
@@ -7080,7 +7080,7 @@ class Component extends DCLogic {
       this._paintTrain(); this._paintBadge();
       const s = this._session;
       // an answer in a session changes mastery: ask for the plan here, after the frame, so the value warms up off the tap
-      // (v1.326.0) and "Keep practising" finds it priced
+      // (v1.340.0) and "Keep practising" finds it priced
       if (s && s.practice && this._gameplanRuntime) this.planSummary(1);
       if (s && (s.plan || s.review) && this._sessionInline()) {
         if (s.practice && !s.keys.length && this._gameplanRuntime) this._afterPress(() => {

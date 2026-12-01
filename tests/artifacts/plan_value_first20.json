@@ -1,5 +1,5 @@
 {
- "note": "BLEND1 (v1.313.0): the first 20 things Master the game asks PLAN2's six sample players and the owner's chink player, gi and no-gi, under the value order. Content edits move it: regenerate with PLAN_VALUE_UPDATE=1 node --test tests/plan_blend.test.mjs and say what moved.",
+ "note": "BLEND1 (v1.340.0): the first 20 things Master the game asks PLAN2's six sample players and the owner's chink player, gi and no-gi, under the value order. Content edits move it: regenerate with PLAN_VALUE_UPDATE=1 node --test tests/plan_blend.test.mjs and say what moved.",
  "players": {
   "gi fresh": {
    "order": "oldest",

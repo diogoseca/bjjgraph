@@ -880,7 +880,7 @@ export class Journey {
    * is the CARDS runs a player who knows those moves (a Yes on each, not due): no cloze stands before a card and nothing of
    * it counts toward the day. Call it after boot and BEFORE Master the game opens. It loads the planner as the page does,
    * marks every move dealt at every place the map can stand at (`_practiceSeatsAt.mseats`), and reads the plan the app itself
-   * builds (`planSummary`) to prove it asks none. Until v1.326.0 it marked only the places the plan asked moves at, round
+   * builds (`planSummary`) to prove it asks none. Until v1.340.0 it marked only the places the plan asked moves at, round
    * after round (16 at most); under THE VALUE ORDER (BLEND1) a move is worth five answers on its deck, so the plan keeps
    * going to the next place with a move left and that walk ends only when every place's moves are known: the same end
    * state, reached in one step. Returns how many moves it marked. A journey about the moves (master-cloze.spec.ts) does not call it; and a journey that calls it

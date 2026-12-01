@@ -1,4 +1,4 @@
-// THE VALUE ORDER (v1.313.0, BLEND1; the owner's U230 c and U243, 1 Dec 2026) — what Master the game's NEW material comes by:
+// THE VALUE ORDER (v1.340.0, BLEND1; the owner's U230 c and U243, 1 Dec 2026) — what Master the game's NEW material comes by:
 // the gain a right answer brings to `win − λ·loss` over a roll from standing, the way the player plays (FLOW's exact adjoint),
 // traffic ordering only equal values. neural/src/practice-queue.src.js (`ngPracticeValue`, `ngPracticeVisits({value})`,
 // `ngPracticeOrder({flow, mastery})`), the planner's words (neural/src/gameplan.src.js) and the app's join (`planSummary`).
@@ -11,7 +11,7 @@
 // (the Python twin's is checked by `validate:flow`), and a strong player who cannot escape mount or side control is asked those
 // escapes first.
 //
-// MUTANTS (v1.313.0), each applied alone to a clean tree and run against this file; each turned the NAMED test red:
+// MUTANTS (BLEND1), each applied alone to a clean tree and run against this file; each turned the NAMED test red:
 //   V1  the value term dropped (the law ignores `g`: traffic again)          → "by value first; traffic only between equal values"
 //                                                                             and "the six players' first 20 new things are frozen"
 //   V2  λ ignored (the adjoint always solved at λ 2)                         → "a card's value is FLOW's gain from standing, at its λ"
@@ -29,6 +29,14 @@
 //                                                                               never prices the value…" (built into the bundle; two
 //                                                                               weaker forms survived there, recorded in its comment)
 //   V12 the row's count reads the value (count mode as the open path)          → "lazy: …" ("the count reads no value")
+// MUTANTS (v1.340.0, BLEND1's reader, F1 and F2), the same way; and the PR's head before the fixes (3f0ec6dd6: flow.src.js and
+// practice-queue.src.js as they were) turned both new tests red:
+//   V13 weak spots rank and count the Defender decks (ngFlowScore's defence block gone) → "weak spots are the list they were…"
+//   V14 the weak-spots solve reads your defence mastery (only the Defender gradient dropped) → the same (the chink has drilled them)
+//   V15 the Defender decks ranked (defence mastery read as 0, their gradient kept)       → the same
+//   V16 the memo keeps the table of ids it priced, not the pricer (both paths)           → "a deck whose cards land after the value
+//                                                                                          was priced…" (its plan is not the plan
+//                                                                                          priced afresh)
 //
 // NOT COVERED here: the page in a browser (the Master-the-game journeys read the plan's words: e2e/journeys/srs-due.spec.ts,
 // practice-page.spec.ts, gameplan-learning-loop.spec.ts); how long one solve takes on a phone (16 ms in node on the build box).
@@ -39,7 +47,7 @@ import assert from "node:assert/strict";
 import { readFileSync, writeFileSync, existsSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, resolve } from "node:path";
-import { ngPracticeVisits, ngPracticeOrder, ngPracticeItems, ngPracticeValue, NG_PQ_LOSS, NG_PQ_START } from "../neural/src/practice-queue.src.js";
+import { ngPracticeVisits, ngPracticeOrder, ngPracticeItems, ngPracticeValue, ngPracticeCounts, NG_PQ_LOSS, NG_PQ_START } from "../neural/src/practice-queue.src.js";
 import { gameplanAppSource, gameplanRuntime } from "./_gameplan_harness.mjs";
 import {
   ngFlowBuild, ngFlowScore, ngFlowPersonal, ngFlowStart, ngFlowAdjoint, ngFlowV0, NG_FLOW_H, NG_FLOW_MCAP, NG_FLOW_DEF_LO,
@@ -124,7 +132,7 @@ function app(frame, rec = {}) {
   a.setGameplanRuntime(gameplanRuntime);
   return a;
 }
-// THE APP IS LAZY (v1.326.0): its first plan for a mastery not yet priced is the traffic order, "pending", and the solves run
+// THE APP IS LAZY (v1.340.0): its first plan for a mastery not yet priced is the traffic order, "pending", and the solves run
 // after (setTimeout here: no frames in node). `settled` asks again until they are in, as the page's `ready` does.
 async function settled(a) {
   let p = a.planSummary();
@@ -231,7 +239,7 @@ test("the six players' first 20 new things are frozen; what is due never moves",
     const P = players(app(frame));
     for (const [name, rec] of Object.entries(P)) {
       const a = app(frame, rec), plan = await settled(a), game = a._ratingGame(frame);
-      // the order as it was before v1.313.0: the same law and inputs, no FLOW handed in
+      // the order as it was before v1.340.0: the same law and inputs, no FLOW handed in
       const base = ngPracticeOrder({ day: a._epochDay(), goal: plan.target - plan.reviewed.length, srs: a.srs, stage: a.stage,
         decks: a._gameplanDecks(true), game, seats: a._practiceSeats(game), moves: {}, moveSeats: a._practiceSeatsAt.mseats });
       if (plan.order === "worth") {
@@ -247,9 +255,11 @@ test("the six players' first 20 new things are frozen; what is due never moves",
   }
   assert.equal(got["gi fresh"].order, "oldest", "a player with no answer keeps today's plan (the weak spots)");
   assert.equal(got["gi returning"].value, "unused", "a day of reviews never prices anything");
-  if (process.env.PLAN_VALUE_UPDATE || !existsSync(FIRST20)) writeFileSync(FIRST20, JSON.stringify({
-    note: "BLEND1 (v1.313.0): the first 20 things Master the game asks PLAN2's six sample players and the owner's chink player, gi and no-gi, under the value order. " +
+  if (process.env.PLAN_VALUE_UPDATE) writeFileSync(FIRST20, JSON.stringify({
+    note: "BLEND1 (v1.340.0): the first 20 things Master the game asks PLAN2's six sample players and the owner's chink player, gi and no-gi, under the value order. " +
       "Content edits move it: regenerate with PLAN_VALUE_UPDATE=1 node --test tests/plan_blend.test.mjs and say what moved.", players: got }, null, 1) + "\n");
+  // a deleted fixture is a red test, never a fresh one written to pass (BLEND1's reader)
+  assert.ok(existsSync(FIRST20), "tests/artifacts/plan_value_first20.json is missing: regenerate with PLAN_VALUE_UPDATE=1 and say why");
   assert.deepEqual(got, JSON.parse(readFileSync(FIRST20, "utf8")).players);
 });
 
@@ -285,8 +295,96 @@ test("your defence of a finish is priced in FLOW: a Defender deck carries value,
     const fd = (ngFlowV0(K, mp, lam, NG_FLOW_H, null, d0) - ngFlowV0(K, mm, lam, NG_FLOW_H, null, d0)) / (2 * eps);
     assert.ok(Math.abs(fd - run.grad[k]) <= 1e-6 * Math.max(Math.abs(fd), 1e-9), `${key}: adjoint ${run.grad[k]} vs finite difference ${fd}`);
   }
-  // at mastery 0 nothing moved: the floor never raises a finish above its authored rate
+  // at defence mastery 0 nothing moved: V0 is the V0 of the same kernel with no Defender deck wired, bit for bit (the floor
+  // never raises a finish above its authored rate)
   assert.equal(NG_FLOW_DEF_LO, 0.08, "the game's escape ceiling is 0.92 (ngKnowledgeEscapeChance)");
+  for (const lam2 of [0, lam]) assert.equal(ngFlowV0(K, m, lam2, NG_FLOW_H, null, d0), ngFlowV0(noDefence(K), m, lam2, NG_FLOW_H, null, d0), `λ ${lam2}`);
+  assert.ok(K.hands.some((h) => h.some((x) => x.ddeck >= 0)) && !noDefence(K).hands.some((h) => h.some((x) => x.ddeck >= 0)), "the two kernels differ in the defence alone");
+});
+
+// FLOW AS IT WAS BEFORE YOUR DEFENCE WAS PRICED (v1.340.0): the same kernel with no Defender deck wired (BLEND1's only change to
+// FLOW's build is that wiring, `ddeck`). scratch proof against dev's own flow.src.js: reports/planner.md, "BLEND1 FIXES"
+function noDefence(K) { return K && { ...K, hands: K.hands.map((h) => h.map((x) => ({ ...x, ddeck: -1 }))) }; }
+const CompBefore = new Function("DCLogic", "React", "ngFlowBuild", "ngFlowScore", "ngFlowPersonal", "ngFlowStart", "ngWireDecks", "ngWireScoreWeights",
+  `${gameplanAppSource}\nreturn Component;`)(class DCLogic {}, { createRef: () => ({ current: null }) },
+  (x, o) => noDefence(ngFlowBuild(x, o)), ngFlowScore, ngFlowPersonal, ngFlowStart, ngWireDecks, ngWireScoreWeights);
+
+// WEAK SPOTS STAY WHAT THEY WERE (BLEND1's reader, F1; the orchestrator's ruling): the plan prices your defence, the weak-spots
+// list does not. Its rows and tier words, the places "My weak spots" opens on, and the line the training-day digest stores
+// (`dayLog[day].w`, synced, read by the weekly email) are those of FLOW with no defence, for PLAN2's six players, a white belt
+// with 5 cards in each white-belt deck, and the chink (the one who has drilled Defender decks), from Anywhere (the default and
+// "My weak spots"' own start) in both rulesets, and from Standing for the chink. Mutants: V13–V15 in the header.
+test("weak spots are the list they were before defence was priced: rows, tiers, My weak spots' places and the digest's line", () => {
+  const view = (a) => {
+    const w = a.weakSpots(), rsOk = (i) => a.rsAllowsIdx(i);
+    // the pool `startRoll` hands `_weakStart`: every playable position of this ruleset
+    const pool = a.nodes.filter((n) => n.ty === "positions" && n.rep && rsOk(n.idx) && a.adj[n.idx].some((k) => a.nodes[k].ty !== "positions" && rsOk(k))).map((n) => n.idx);
+    return { rows: w.ranked.map((r) => [r.deck, r.tier, r.gain]), tiers: w.tiers, places: a._weakStates(pool).map((r) => [r.idx, r.role, r.deck, r.w]),
+      line: [w.n, w.word].concat(w.top || []) };
+  };
+  let looked = 0, drilled = 0;
+  for (const frame of ["gi", "nogi"]) {
+    const P = players(app(frame)), day = app(frame)._epochDay(), white5 = { prep: {}, stage: {}, srs: {} };
+    for (const dk of Object.keys(P.white.prep)) {
+      const n = Math.min(5, P.white.prep[dk]); white5.prep[dk] = n; white5.srs[dk] = {}; white5.stage[dk] = {};
+      for (let i = 0; i < n; i++) { const q = fnv(dk + "#" + i); white5.srs[dk][q] = [day + 25, 30, day - 5]; white5.stage[dk][q] = 3; }
+    }
+    const cases = [...Object.entries(P).map(([name, rec]) => [name, rec, undefined]), ["white5", white5, undefined], ["chink", P.chink, "standing"]];
+    for (const [name, rec, startFrom] of cases) {
+      const now = app(frame, rec), before = Object.assign(Object.create(CompBefore.prototype), now);
+      if (startFrom) { now.set("startFrom", startFrom); }
+      before.get = now.get; before.set = now.set; before._flowKernel = null; before._flowScoreCache = null;
+      const K = now.flowScore().kernel, wired = K.hands.flatMap((h) => h.filter((x) => x.ddeck >= 0));
+      assert.ok(wired.length > 200, `${frame}: the kernel prices your defence of ${wired.length} finishes`);
+      if (wired.some((x) => now._flashMastery(K.deckKeys[x.ddeck]) > 0)) drilled++;
+      const a = view(now), b = view(before);
+      assert.ok(b.rows.length > 0 && b.places.length > 0, `${frame} ${name}: a list to compare`);
+      assert.equal(a.rows.filter(([dk]) => /\|Defender$/.test(dk) && K.deckIdx.has(dk) && wired.some((x) => x.ddeck === K.deckIdx.get(dk))).length, 0, `${frame} ${name}: no priced Defender deck is a weak spot`);
+      assert.deepEqual(a.rows, b.rows, `${frame} ${name} from ${startFrom || "anywhere"}: the rows, their tiers and gains`);
+      assert.deepEqual(a.tiers, b.tiers, `${frame} ${name}: the tier words`);
+      assert.deepEqual(a.places, b.places, `${frame} ${name}: My weak spots' places`);
+      assert.deepEqual(a.line, b.line, `${frame} ${name}: the digest's stored line`);
+      looked++;
+    }
+  }
+  assert.equal(looked, 18, "nine players looked at in each ruleset");
+  assert.ok(drilled >= 2, `a player who has drilled a priced Defender deck was among them (${drilled})`);
+});
+
+// THE MEMO PRICES WHAT IS THERE WHEN IT IS READ (BLEND1's reader, F2): a deck's cards land (its "dk#i" placeholders become
+// question ids, as `_prefetchLandDeck` does for every place a roll lands on) with nothing learned, so the mastery and its memo
+// are the same; the plan read from that memo is the plan priced afresh, and the landed cards carry their value. Mutant V16.
+test("a deck whose cards land after the value was priced is priced when read, never as 0", async () => {
+  const a = app("gi", players(app("gi")).one), game = a._ratingGame("gi");
+  const base = { day: a._epochDay(), goal: 20, srs: a.srs, stage: a.stage, game, seats: a._practiceSeats(game), moves: {},
+    moveSeats: a._practiceSeatsAt.mseats, flow: a.flowScore(), mastery: (k) => a.mastery(k) };
+  const settle = async (decks) => {
+    let o = ngPracticeOrder({ ...base, decks, lazy: 1 });
+    for (let i = 0; i < 4000 && o.value && o.value.status === "pending"; i++) {
+      await new Promise((r) => setTimeout(r, 0));
+      if (!ngPracticeCounts().pending) o = ngPracticeOrder({ ...base, decks, lazy: 1 });
+    }
+    return o;
+  };
+  const decks0 = a._gameplanDecks(true), o1 = await settle(decks0);
+  assert.equal(o1.value.status, "ok");
+  const byId = new Map(ngPracticeItems({ ...base, decks: decks0 }).items.map((it) => [it.id, it]));
+  const slot = o1.law.asked.map((id) => byId.get(id)).find((it) => it && it.kind === "card" && it.slot);
+  assert.ok(slot, "the plan asks a deck whose cards have not landed");
+  const dk = slot.deck, decks1 = { ...decks0, [dk]: { ...decks0[dk], exact: true, questions: Array.from({ length: decks0[dk].count }, (_, i) => "landed-" + i) } };
+  const s0 = ngPracticeCounts().solves, o2 = await settle(decks1), made = ngPracticeCounts().solves - s0;
+  assert.equal(o2.value.status, "ok", "read from the memo, and said to be by value");
+  assert.ok(made < o2.value.solves, `the memo of before was kept (${made} new solves of ${o2.value.solves}): the same mastery`);
+  const items2 = ngPracticeItems({ ...base, decks: decks1 }).items, at = new Map(items2.map((it) => [it.id, it]));
+  const fresh = ngPracticeVisits({ items: items2, day: base.day, goal: 20,
+    value: (ids) => ngPracticeValue({ items: items2, flow: base.flow, mastery: base.mastery, game, learned: ids.map((id) => at.get(id)) }).g });
+  assert.ok(ngPracticeValue({ items: items2, flow: base.flow, mastery: base.mastery, game }).g.get("landed-0") > 0, "a landed card is worth something");
+  assert.ok(o2.law.asked.some((id) => id.startsWith("landed-")), "and is asked");
+  assert.deepEqual(o2.law.asked, fresh.asked, "the plan from the memo is the plan priced afresh");
+  assert.equal(o2.law.counts.unpriced, 0, "nothing read without a value");
+  // a table that misses a thing says so: counted, never a silent 0
+  const partial = ngPracticeVisits({ items: [card("p", "P|Top", 1, null), card("q", "Q|Top", 2, null)], day: D, goal: 20, value: () => new Map([["p", 0.2]]) });
+  assert.deepEqual([partial.counts.valued, partial.counts.unpriced], [1, 1]);
 });
 
 // THE OWNER'S "CHINK IN YOUR ARMOR" (U244): a strong player — every deck learned to the cap and every move known — who cannot
@@ -349,7 +447,7 @@ test("the chink in your armor: a strong player who cannot escape mount or side c
   }
 });
 
-// THE ORCHESTRATOR'S RULING ON THE PHONE COST (v1.326.0): no plan solves inside the call that asked; the value is priced once per
+// THE ORCHESTRATOR'S RULING ON THE PHONE COST (v1.340.0): no plan solves inside the call that asked; the value is priced once per
 // mastery, after, and reused until an answer changes mastery
 test("lazy: no plan solves in the call that asked; the value is priced after, once per mastery, and reused", async () => {
   const a = app("gi", players(app("gi")).one), C = () => gameplanRuntime.ngPracticeCounts();
