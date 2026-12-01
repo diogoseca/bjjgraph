@@ -5893,8 +5893,19 @@ class Component extends DCLogic {
       if (keys.length) tiers.push({ word: w === "leaking" ? "leaking" : w === "loose" ? "loose" : "worth polishing", keys: keys });
     }
     const head = tiers[0] || { word: "leaking", keys: [] };
+    // THE EMAIL'S TWO NAMES ARE TWO SETS OF CARDS (#498's reader, F3): one row per node lists both seats of a place, and 13 of 133
+    // places hold the same cards on both (Side Control, Half Guard, Mount…), so "And one for the road" could name the cards just
+    // named. The second name is the first later row of the same tier that brings a card the first does not: a card beyond the
+    // ones known (a deck's unshared cards are its own) or a known one the first lacks. The stored line keeps its shape
+    // `[n, word, key, key]`; when no row qualifies it names one, as a tier of one row always has
+    const known = (k) => { const d = decks[k], c = d && this._cardsOf(d);
+      if (c) return new Set(c.filter((x) => x.q).map((x) => this.cardKey(x)));
+      const ids = new Set(Object.keys((this.srs || {})[k] || {})); for (const [q, ks] of this._sharedQ || []) if (ks.includes(k)) ids.add(q); return ids; };
+    const top = head.keys.slice(0, 1), first = top.length ? known(top[0]) : null;
+    const second = first && head.keys.slice(1).find((k) => { const ids = known(k); return this._deckCardCount(decks[k]) > ids.size || [...ids].some((q) => !first.has(q)); });
+    if (second) top.push(second);
     return {
-      n: head.keys.length, word: head.word, top: head.keys.slice(0, 2),
+      n: head.keys.length, word: head.word, top,
       total: rows.length,
       tiers: tiers,
       // the ranked pool, richest first — what `bucketTechniques` and the session read
@@ -7048,7 +7059,7 @@ class Component extends DCLogic {
   /**
    * D1 (owner, 2026-09-30): "when no study comparison exists, fall back to the weak-spots ranking so
    * every player, a new one included, always has a plan". This is that ranking in the planner's
-   * shape: `weakSpots()` rows in order (one per family, ruleset-filtered there), each with ONE plain
+   * shape: `weakSpots()` rows in order (one per node since U248, ruleset-filtered there), each with ONE plain
    * sentence (item 9) from its own tier. The cold path (FLOW kernel not built yet) is the loud
    * `_weakSpotsLegacy` order, and its assumption line says so rather than passing it off as FLOW.
    */

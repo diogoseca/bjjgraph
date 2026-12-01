@@ -285,8 +285,9 @@ function ngGameplanWorth({ day, ruleset, revision, stamp, budget, decks, debt, r
     if (keys.has(r.key) || !d) continue;
     const questions = [...new Set(d.questions || [])].filter((q) => !used.has(q)), pending = d.exact ? 0 : Math.max(0, d.count - (d.questions || []).length);
     // A ROW OF "MORE NEW CARDS" BRINGS CARDS NO EARLIER ROW BROUGHT (U248): its questions are taken as it is listed. The weak
-    // spots list one row per node since U248, and a place's two seats are two nodes holding the SAME cards (all 133 places), so
-    // without this the button offered both and the second added nothing (10 offered, 6 came: practice-order.spec.ts)
+    // spots list one row per node since U248: a place's two seats are two nodes, and 13 of 133 places hold the same cards on both
+    // (Side Control, Half Guard, Mount…; the other 120 share 2 of about 10, measured with cards loaded: before they load, both lists
+    // hold only the shared ids). Without this the button offered both seats of those and the second added nothing (practice-order.spec.ts)
     if (questions.length + pending) { more.push({ ...r, rank: index + 1, questions, pending, count: questions.length + pending, kind: "optional" }); questions.forEach((q) => used.add(q)); }
   }
   for (const r of rows) {

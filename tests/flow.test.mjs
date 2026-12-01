@@ -484,12 +484,20 @@ test("one entry per node, and every row is a deck the user can actually open", (
 
 // THE SHORTLIST IS THE CALLER'S NUMBER, 0 INCLUDED (U248): the app asks for 0 (rank by the adjoint alone) and `o.shortlist || 40`
 // had made it 40 exact re-solves on every rebuild, 350-520 ms in node after an answer. With no number given it stays 40
-test("a shortlist of 0 re-solves nothing exactly; none given re-solves the first 40", () => {
+test("a shortlist of 0 re-solves nothing exactly, and still lists 40 rows; none given re-solves the first 40", () => {
   const a = fullApp(), K = ngFlowBuild(a, {});
   const none = ngFlowScore(a, { kernel: K, shortlist: 0 }), dflt = ngFlowScore(a, { kernel: K });
   assert.ok(none.ranked.length > 20, `ranked ${none.ranked.length}`);
   assert.equal(none.ranked.filter((r) => r.exact).length, 0, "shortlist 0: no exact re-solve");
-  assert.ok(none.ranked.every((r) => r.tier != null), "shortlist 0: the rows end at the last cut");
+  // ...and the LISTING is apart from it (#498's reader, F1): at least the first 40 positive rows, past the last cut too; a depth of
+  // 0 ends the list at the cut
+  assert.ok(none.ranked.length >= Math.min(40, dflt.ranked.length), "shortlist 0: still the first 40 rows listed");
+  // a player near the top of the game (every deck at the cap but every 17th): the cut comes early, so the depth is what lists
+  const near = fullApp({ prep: Object.fromEntries(Object.keys(a.flashcards.decks).filter((k, i) => i % 17).map((k) => [k, 5])) });
+  const Kn = ngFlowBuild(near, {}), m = (k) => near._flashMastery(k);
+  const deep = ngFlowScore(near, { kernel: Kn, shortlist: 0, mastery: m }), cut = ngFlowScore(near, { kernel: Kn, shortlist: 0, depth: 0, mastery: m });
+  assert.ok(cut.ranked.every((r) => r.tier != null), "depth 0: the rows end at the last cut");
+  assert.ok(deep.ranked.length >= 20 && cut.ranked.length < deep.ranked.length, `near the top: ${cut.ranked.length} rows at the cut, ${deep.ranked.length} listed`);
   assert.equal(dflt.ranked.slice(0, 40).filter((r) => r.exact).length, Math.min(40, dflt.ranked.length), "no shortlist given: the first 40 exact");
   assert.ok(a.flowScore().ranked.every((r) => !r.exact), "the app's own score re-solves nothing");
 });

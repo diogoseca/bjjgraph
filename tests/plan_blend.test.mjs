@@ -44,6 +44,9 @@
 //   U3  My weak spots' old rule (the leaking tier, widened only below 3)     → "My weak spots opens on the first 8 places…"
 //   U4  the places stop at the first untiered row                            → the same (tiers relabelled)
 //   U5  a move's chance reads the weak spots                                 → "no odds number moves…"
+//   U8  the listing depth dropped (the list ends at the 40% cut; #498's reader, F1) → "a player near the top of the game keeps a list…"
+//   U9  the line names the top tier's first two, whatever their cards (F3)  → "the stored line's second name brings a card…"
+//   U10 the worth builder's More new cards dedupe dropped (gameplan.src.js)   → "More new cards on the worth plan…"
 // NOT COVERED here: the page in a browser (the Master-the-game journeys read the plan's words: e2e/journeys/srs-due.spec.ts,
 // practice-page.spec.ts, gameplan-learning-loop.spec.ts); how long one solve takes on a phone (16 ms in node on the build box).
 //
@@ -350,8 +353,9 @@ test("weak spots hold every node the engine prices: a submission's defending hal
     if ([...fams.values()].some((c) => c > 1)) bothSeats++;
     // the line the training-day email reads (`dayLog[day].w`, [count, word, first, second]): its shape is kept
     const head = w.tiers[0];
-    assert.ok(head && w.n === head.keys.length && w.word === head.word && w.top.length <= 2, `${at}: the stored line's shape`);
-    assert.deepEqual(w.top, head.keys.slice(0, 2), `${at}: the line names the top tier's first two`);
+    assert.ok(head && w.n === head.keys.length && w.word === head.word && w.top.length >= 1 && w.top.length <= 2, `${at}: the stored line's shape`);
+    assert.equal(w.top[0], head.keys[0], `${at}: the line names the top tier's first row`);
+    assert.ok(w.top.every((k) => head.keys.includes(k)), `${at}: and its second, if any, from the same tier`);
     looked++;
   }
   assert.equal(looked, 18, "nine players looked at in each ruleset");
@@ -421,6 +425,63 @@ test("no odds number moves: Win %'s knowledge, a move's chance and an escape's c
     looked++;
   }
   assert.equal(looked, 8, "fresh, white and the chink (from Anywhere and from Standing), in each ruleset");
+});
+
+// THE LIST KEEPS ITS DEPTH (#498's reader, F1): how many rows are LISTED is apart from how many are re-solved exactly. With the
+// shortlist honoured and nothing else, the list ended at the 40% cut: EMPTY when one deck held over 40% of what was left to gain.
+// DEV's counts, measured on dev v1.350.0's own flow.src.js and app.src.jsx for these players (both rulesets alike; reports/
+// planner.md, "WEAK READER FIXES"): ranked rows, My weak spots' places, rows of the weak-spot plan. This tree may only hold as
+// many or more (one row per node can only add rows). Mutant U8 (the listing depth dropped) turns it red.
+test("a player near the top of the game keeps a list, its places and a plan: never fewer than on dev", () => {
+  const DEV = { "one place left": [1, 1, 1], "one move left": [1, 1, 1], "every 97th deck left": [15, 8, 15], "every 17th deck left": [39, 8, 39] };
+  let looked = 0;
+  for (const frame of ["gi", "nogi"]) {
+    const decks = Object.keys(app(frame).flashcards.decks), cap = (keep) => ({ prep: Object.fromEntries(decks.filter((k, i) => !keep(k, i)).map((k) => [k, 5])) });
+    const P = { "one place left": cap((k) => k === "Side Control|Top" || k === "Side Control|Bottom"), "one move left": cap((k) => k === "Elbow Escape to Guard|Attacker"),
+      "every 97th deck left": cap((k, i) => i % 97 === 0), "every 17th deck left": cap((k, i) => i % 17 === 0) };
+    for (const [who, rec] of Object.entries(P)) {
+      const a = app(frame, rec), w = a.weakSpots(), places = a._weakStates(weakPool(a)), plan = a._gameplanWeakFallback(), at = `${frame} ${who}`;
+      const [r, p, f] = DEV[who];
+      assert.ok(w.ranked.length >= r, `${at}: ${w.ranked.length} rows, dev ${r}`);
+      assert.ok(places.length >= p, `${at}: ${places.length} places, dev ${p}`);
+      assert.ok((plan.rows || []).length >= f, `${at}: the weak-spot plan ${(plan.rows || []).length} rows, dev ${f}`);
+      assert.ok(w.ranked.length > 0 && (plan.rows || []).length > 0, `${at}: every player has a plan (D1)`);
+      looked++;
+    }
+  }
+  assert.equal(looked, 8);
+});
+// THE EMAIL'S TWO NAMES ARE TWO SETS OF CARDS (#498's reader, F3): 13 of 133 places hold the same cards on both seats, so the
+// second name is the first later row of the top tier that brings a card the first does not. Mutant U9 (the first two, as before)
+test("the stored line's second name brings a card the first does not", () => {
+  let two = 0, one = 0;
+  for (const frame of ["gi", "nogi"]) for (const [name, rec, startFrom] of weakCases(frame)) {
+    const a = app(frame, rec); if (startFrom) a.set("startFrom", startFrom);
+    const w = a.weakSpots(), at = `${frame} ${name}`, decks = a.flashcards.decks;
+    const ids = (k) => new Set([...(a._sharedQ || [])].filter(([, ks]) => ks.includes(k)).map(([q]) => q).concat(Object.keys(a.srs[k] || {})));
+    if (w.top.length === 2) {
+      const A = ids(w.top[0]), Bq = ids(w.top[1]);
+      assert.ok(a._deckCardCount(decks[w.top[1]]) > Bq.size || [...Bq].some((q) => !A.has(q)), `${at}: ${w.top[1]} brings a card ${w.top[0]} does not`);
+      two++;
+    } else one++;
+  }
+  // the new player's top tier is Side Control's two seats, one set of cards: the line names one
+  const fresh = app("gi").weakSpots();
+  assert.deepEqual([fresh.n, fresh.word, ...fresh.top], [2, "leaking", "Side Control|Top"], "the new player's line");
+  assert.ok(two > 0 && one > 0, `both kinds seen (${two} with two names, ${one} with one)`);
+});
+// "MORE NEW CARDS" ON THE WORTH PLAN lists a deck only for cards no earlier row brought (gameplan.src.js, the worth builder; U7
+// pins the other builder through P1-C). Mutant U10 (this builder's dedupe dropped): the one-card player gets rows that add nothing
+test("More new cards on the worth plan: every row brings a card no earlier row brought", async () => {
+  for (const frame of ["gi", "nogi"]) {
+    const a = app(frame, players(app(frame)).one), p = await settled(a);
+    assert.equal(p.order, "worth", `${frame}: the worth plan`); assert.ok(p.more.length > 10, `${frame}: ${p.more.length} rows of More new cards`);
+    const used = new Set([...p.due, ...p.fresh].flatMap((r) => r.questions));
+    for (const r of p.more) {
+      assert.ok(r.pending > 0 || r.questions.some((q) => !used.has(q)), `${frame}: ${r.key} brings a card`);
+      r.questions.forEach((q) => used.add(q));
+    }
+  }
 });
 
 // THE MEMO PRICES WHAT IS THERE WHEN IT IS READ (BLEND1's reader, F2): a deck's cards land (its "dk#i" placeholders become

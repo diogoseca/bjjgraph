@@ -23929,8 +23929,9 @@ no-gi (`ddeck`, the finishes above NG_FLOW_DEF_LO); a transition's defending hal
 - `ngFlowScore`'s shortlist is the caller's number, 0 included. `o.shortlist || 40` turned the app's `shortlist: 0` into 40 exact
   re-solves on every rebuild (after every answer; inside the grade for a digest subscriber). At 390×631, 4×: the rebuild after an answer 820–1,317 ms → 212–304 ms. In node: 350–520 → 80–146 ms.
 
-- "More new cards" (gameplan.src.js, both builders) lists a deck only for cards no earlier row brought. All 133 places' two
-  seat decks hold the same cards, so with one row per node it offered both and the second added nothing: 10 offered, 6 came
+- "More new cards" (gameplan.src.js, both builders) lists a deck only for cards no earlier row brought. 13 of 133 places hold
+  the same cards on both seats (the other 120 share 2 of about 10, with cards loaded; the reader's F2 corrected "all 133"), so
+  with one row per node it offered both seats of those and the second added nothing: 10 offered, 6 came
   (practice-order.spec.ts:154 red before the fix). tests/gameplan_runtime.test.mjs P1-C now pins the copy offered once, and still
   the session's own guard.
 
@@ -23942,5 +23943,17 @@ The table the owner saw first used the 40 exact rows; without them a new player'
 **Tests and mutants.** tests/plan_blend.test.mjs: three tests replace F1's (every priced node listed, one per node, the line's
 shape; the first 8 places, never fewer when the total grows, tiers relabelled; no odds number reads the weak spots).
 tests/flow.test.mjs: one row per node; a shortlist of 0. Mutants U1–U6 each red on a named test.
+
+**The independent reader's fixes (FIX FIRST on #498).**
+- F1: with the shortlist honoured, the list ended at the 40% cut. It was EMPTY when one deck held over 40% of what was left to
+  gain (dev 1 row / 1 place / 1 plan row → 0 / 0 / 0), and a near-master fell from 8 places to 2. Fix: a listing `depth`
+  (default 40) apart from the exact re-solves. Every edge player now holds at least dev's counts, and the seven players' tiers,
+  places and line are unchanged; the guard player's list grows 28 → 39 rows. Test: the edge players against DEV's frozen counts,
+  both rulesets. Mutant U8 is killed.
+- F2: "all 133 places share every card" was measured before cards load. Loaded: 13 of 133; the rest share 2 of about 10.
+  Corrected here and in the comment; the code was right.
+- F3: the email line's second name is the first later row of the top tier that brings a card the first does not. The shape
+  `[n, word, key, key]` is kept; a new player's line names Side Control top alone. Mutant U9 is killed.
+- The worth builder's "More new cards" dedupe survived every unit; a test now kills it (U10).
 
 **Bytes.** Eager −105 B gzip on dev v1.350.0 (397,767 → 397,662; the same −105 on v1.346.0). Deferred +48 B raw (gameplan.js); the ceiling to 581,621 B in its own commit (U207 a).

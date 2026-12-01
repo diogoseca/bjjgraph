@@ -216,8 +216,8 @@ test("P1-C: continuation appends distinct questions at goal without clearing due
   a.flashcards.decks["Copy|Bottom"] = { cards: [{ q: "new shared", a: "answer" }] };
   a.weakSpots = () => ({ cold: true, keys: ["New|Top", "Copy|Bottom"], weak: [] });
   const plan = a.planSummary();
-  // U248: "More new cards" lists a deck only for cards no earlier row brought, so the copy is not offered (a place's two seats
-  // hold the same cards, and the weak spots list both since U248); it was offered, and the append below skipped it
+  // U248: "More new cards" lists a deck only for cards no earlier row brought, so the copy is not offered (13 of 133 places hold
+  // the same cards on both seats, and the weak spots list both since U248); it was offered, and the append below skipped it
   assert.equal(plan.fresh.length, 0); assert.deepEqual(plan.more.map((r) => r.key), ["New|Top"], "the shared copy is offered once");
   const s = a._session = { practice: true, plan, keys: ["Move|Defender"], idx: 0, started: 20 };
   a._practiceRows = () => {}; a._paintGameplanProgress = () => {};

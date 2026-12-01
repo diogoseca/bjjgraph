@@ -783,6 +783,11 @@ export function ngFlowScore(app, opts) {
   // (rank by the adjoint alone) re-solved 40 decks on every rebuild: 350-520 ms in node after an answer against 80-150 (U248,
   // 1 Dec), on the grade itself for a player with the training-day email on. The default, with no number given, stays 40
   const shortlist = o.shortlist != null ? o.shortlist : 40;
+  // HOW MANY ROWS ARE LISTED, apart from how many are re-solved (#498's reader, F1): at least the first `depth` positive rows,
+  // past the last cut too (their gain linear, their tier null). It was the shortlist's number, so a true 0 ended the list at the
+  // 40% cut: EMPTY when one deck held over 40% of what is left to gain (ranked 0, My weak spots 0 places, the fallback plan 0
+  // rows), and a player near the top of the game went from 8 places to 2. Default 40, the list the app held since v1.138.0
+  const depth = o.depth != null ? o.depth : 40;
 
   // the ledger, if there is one. Never a silent fallback: `personal` is null and says so.
   let personal = null;
@@ -827,7 +832,7 @@ export function ngFlowScore(app, opts) {
     const share = R0 > 0 ? cum / R0 : 1;
     let tier = null;
     for (let c = 0; c < NG_FLOW_CUTS.length; c++) if (share <= NG_FLOW_CUTS[c]) { tier = NG_FLOW_TIERS[c]; break; }
-    if (tier == null && r >= shortlist) break;            // past the last cut: stop paying for it
+    if (tier == null && r >= Math.max(shortlist, depth)) break;   // past the last cut and the listing depth: stop
     out.push({ deck: K.deckKeys[k], gain: gain, lin: lin, exact: exact != null,
                tier: tier, share: R0 > 0 ? gain / R0 : 0, pos: k < K.nPosDecks });
   }
