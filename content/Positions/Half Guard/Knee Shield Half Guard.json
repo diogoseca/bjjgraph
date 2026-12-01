@@ -1064,7 +1064,7 @@
   },
   "flashcards_position": [
     {
-      "question": "What structural feature defines Knee Shield Half Guard and separates it from flat half guard?",
+      "question": "Knee Shield Half Guard: what sets it apart from flat half guard?",
       "answer": "The defining feature is the bottom player's top-leg shin wedged horizontally across the top player's torso, converting the leg into a load-bearing frame. This shin barrier holds the two chests apart and prevents the chest-to-chest connection that flat half guard permits. In flat half guard the top player settles their weight and crushes downward, whereas the knee shield maintains a fixed distance that keeps weight off the bottom player. The position therefore trades the smothering contact of flat half guard for a spacing frame that both players must constantly manage.",
       "answer_line": "Shin wedge keeps chests apart",
       "distractors": {
@@ -1075,7 +1075,8 @@
         "trap": [
           "Chest-to-chest contact maintained"
         ]
-      }
+      },
+      "id": "6a41b94a"
     },
     {
       "question": "Why is the shin, rather than muscular effort, the primary control mechanism in this position?",

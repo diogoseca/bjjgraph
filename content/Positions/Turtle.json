@@ -897,7 +897,7 @@
     ],
     "flashcards": [
       {
-        "question": "What body position makes a defensive turtle safe from both chokes and back takes?",
+        "question": "Turtle: what body position protects against chokes and back takes?",
         "answer": "The essential defensive turtle requires a rounded back with chin tucked tightly to chest, elbows glued to the inside of your knees creating a protective shell, and hips elevated off the mat with weight distributed evenly across all four points of contact. This configuration protects the neck from chokes by eliminating space, prevents underhook penetration that leads to flattening and back takes, and maintains mobility for dynamic escapes. The rounded spine and tucked chin specifically defend the carotid arteries from arm-in chokes.",
         "answer_line": "Chin tucked, elbows to knees",
         "distractors": {
@@ -908,10 +908,11 @@
           "trap": [
             "Post hands wide, chest to mat"
           ]
-        }
+        },
+        "id": "1c79ebb7"
       },
       {
-        "question": "Your opponent establishes seatbelt control - what immediate actions should you take?",
+        "question": "Turtle, they get the seatbelt: what do you do right away?",
         "answer": "Immediately begin hand fighting to strip their grips, specifically targeting the choking hand first since this prevents finishing attacks. While hand fighting, create motion through hip movement and directional changes to disrupt their weight placement. Look for opportunities to either explode to standing if their weight is high, or execute a sit-through if they commit forward. The key is not allowing them time to settle and insert hooks - constant movement and grip fighting buys you time and creates escape opportunities.",
         "answer_line": "Strip choking hand, create motion",
         "distractors": {
@@ -922,10 +923,11 @@
           "trap": [
             "Stay still to conserve energy"
           ]
-        }
+        },
+        "id": "aed59fae"
       },
       {
-        "question": "How do you determine whether to attempt a granby roll versus a technical standup from turtle?",
+        "question": "Turtle: when do you pick a granby roll over a technical standup?",
         "answer": "The decision depends on opponent's weight distribution and control points. Choose granby roll when opponent's weight is high on your back and forward-leaning, as you can use their momentum against them and they cannot follow your rotation effectively. Choose technical standup when opponent's weight is relatively light or they have poor hip control, allowing you to post and drive through without being dragged back down. If opponent has deep underhooks and heavy chest pressure, neither may work - consider sit-through or deep half entry instead.",
         "answer_line": "Granby if weight's high forward",
         "distractors": {
@@ -936,10 +938,11 @@
           "trap": [
             "Granby when they have underhooks"
           ]
-        }
+        },
+        "id": "bd48e5cc"
       },
       {
-        "question": "In turtle, they start inserting a hook - what is your defensive response?",
+        "question": "Turtle, they start inserting a hook: how do you defend?",
         "answer": "Immediately kick your leg back and away from their hooking attempt while simultaneously rotating your hips away from that side. Do not let the hook settle - if you feel them threading their foot inside your thigh, extend your leg explosively to strip the hook before they can secure it. If the first hook is secured, immediately work to prevent the second hook by turning toward the hook side and looking to sit through or granby roll. A single hook is recoverable; allowing both hooks to set dramatically reduces escape probability.",
         "answer_line": "Kick leg back, rotate hips away",
         "distractors": {
@@ -950,10 +953,11 @@
           "trap": [
             "Roll toward the hooking side"
           ]
-        }
+        },
+        "id": "897bba62"
       },
       {
-        "question": "What role does grip fighting play in turtle bottom defense and what are the priority grips to fight?",
+        "question": "Turtle: which grip do you fight first?",
         "answer": "Grip fighting is critical because preventing dominant grip establishment buys time and creates escape windows. Priority grips to fight are: first, the choking hand in any seatbelt or harness configuration since this prevents finishing attacks; second, any wrist control they're using to flatten you or control your movement; third, grips on your hips or waist that control your base. Use two hands on one grip to strip efficiently rather than fighting multiple grips simultaneously. The goal is to create moments of loosened control where escapes become possible.",
         "answer_line": "Strip the choking hand first",
         "distractors": {
@@ -964,10 +968,11 @@
           "trap": [
             "Ignore grips, focus on base"
           ]
-        }
+        },
+        "id": "dee984f9"
       },
       {
-        "question": "In turtle, they commit weight forward for a front headlock - what does this open for you?",
+        "question": "Turtle, they drive forward for a front headlock: what opens for you?",
         "answer": "Forward weight commitment for front headlock creates excellent sit-through opportunities. As they drive forward, their base becomes compromised and they cannot follow you laterally. Execute a quick sit-through to the opposite side of their choking arm, threading your near leg through and turning to face them. This often leads directly to half guard or closed guard recovery. The key is timing - wait for them to commit their weight before initiating the sit-through, or they can easily follow and maintain control.",
         "answer_line": "Sit-through away from choke arm",
         "distractors": {
@@ -978,10 +983,11 @@
           "trap": [
             "Try to stand straight up"
           ]
-        }
+        },
+        "id": "2b7b9c09"
       },
       {
-        "question": "How should you manage energy expenditure while defending turtle position?",
+        "question": "Turtle: how do you manage your energy while defending?",
         "answer": "Energy management in turtle requires strategic effort distribution. Use defensive structure (tight elbows, rounded back, tucked chin) as your primary defense rather than explosive movement - this costs minimal energy. Save explosive movements for genuine escape opportunities when opponent makes errors or their weight shifts favorably. Avoid fighting every grip with maximum effort; instead, prioritize the most threatening controls. When escape attempts fail, immediately return to defensive structure rather than continuing to scramble. Recognize that turtle is unsustainable - invest energy in calculated escape attempts rather than extended grip fighting battles.",
         "answer_line": "Defensive structure, not thrashing",
         "distractors": {
@@ -992,10 +998,11 @@
           "trap": [
             "Open your elbows to rest them"
           ]
-        }
+        },
+        "id": "7f105b10"
       },
       {
-        "question": "Your granby roll attempt fails and opponent follows you - how should you recover?",
+        "question": "Granby Roll fails and they follow you: how do you recover?",
         "answer": "If opponent follows your granby roll, immediately chain into a second escape rather than returning to static turtle. Options include: executing a second granby roll in the opposite direction using their forward momentum against them, transitioning to a sit-out and scramble if they're heavy on top, or inverting into deep half guard if they end up with chest pressure on your torso. The key principle is continuous motion - a failed escape that flows into another escape attempt is far better than resetting to a static turtle where opponent can re-establish control points.",
         "answer_line": "Chain into a second escape",
         "distractors": {
@@ -1006,7 +1013,8 @@
           "trap": [
             "Flatten out and cover your head"
           ]
-        }
+        },
+        "id": "40bb832b"
       }
     ],
     "clips": [
@@ -1021,7 +1029,7 @@
   },
   "flashcards_position": [
     {
-      "question": "What body configuration defines turtle and separates it from a guard-passed pin?",
+      "question": "Turtle: what body setup sets it apart from a pin?",
       "answer": "Turtle is a four-point posture — hands under shoulders, knees under hips, back rounded, rear exposed — with no one pinned flat. Unlike a pin such as side control or mount, the bottom player is not flattened supine; they retain a live four-point base and mobility while the other player works from behind or the side. The tucked, rounded shell trades rear exposure for submission protection, denying the front of the body while giving up the back. It is the transitional junction between being passed and either recovering guard or conceding the back.",
       "distractors": {
         "plausible": [
@@ -1032,10 +1040,11 @@
           "Belly-up with shoulders pinned"
         ]
       },
-      "answer_line": "Four-point base, not flattened"
+      "answer_line": "Four-point base, not flattened",
+      "id": "fa4bf520"
     },
     {
-      "question": "Why is turtle transitional rather than a resting position for either player?",
+      "question": "Turtle: why is it not a resting position for either player?",
       "answer": "Turtle is transitional because it is unstable for both players: the bottom's back is exposed and the top has no hooks secured. The bottom player's base is mobile and their back is exposed, while the top player has not yet established harness, hooks, or a finish. Any pause lets the bottom recover guard or stand, or lets the top lock in control. Both players are racing the same clock — the bottom to escape before control sets, the top to advance before the escape fires — which is why constant motion, not settling, governs the exchange for both sides.",
       "distractors": {
         "plausible": [
@@ -1046,7 +1055,8 @@
           "Pause and reset both grips"
         ]
       },
-      "answer_line": "Unstable for both, no one settled"
+      "answer_line": "Unstable for both, no one settled",
+      "id": "bf745950"
     },
     {
       "question": "Which control points decide the turtle exchange for either player?",

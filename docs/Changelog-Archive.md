@@ -23253,3 +23253,52 @@ carries the style.
 fake `claude -p` validates each answer against the request's own JSON schema. Mutants, each red: no id written (2 cases),
 the differing-answer refusal removed (6), the verifier's id check removed (1). `tests/question_rewrite.test.mjs` (the
 legacy path) unchanged and green.
+
+## v1.317.0 — The 248 most-met long questions, shorter and clearer, every card's progress kept (WORD1 B1; the owner's U238 a, 1 Dec 2026)
+
+**The first content ids ever shipped.** 248 question texts (250 cards; two texts sit in a position's top and bottom decks
+with one answer) were reworded under the owner's card style (`docs/Content.md`), each card carrying `id` = the hash of
+the question it replaced, so every player keeps its grade, schedule and shared group (CARD1-S2). Production first ran a
+build at or after v1.301.5 on 30 Nov (v1.306.2), so by the card-key gate's own rule these ids may reach production no
+earlier than the promotion after it: **7 December**.
+
+**How they were chosen and written** (`scripts/rewrite_questions.py`, v1.316.0):
+- **Selection:** the 250 most-met questions over 70 characters, by the rating's weight. They are 26.0% of all card traffic
+  in gi. The 75 texts whose copies carry different answer lines were refused (U239 a: another seat splits them).
+- **Written** by Sonnet 5.5 (medium effort), which matched the 24 samples the owner approved on 24 of 24 for meaning
+  (Haiku 5.5: 21).
+- **Judged** by Opus 5.5: 248 "same", 1 "changed", 1 "unsure".
+- **Read card by card by the wording seat,** who replaced 22. Twenty were corrections:
+  - a negative kept;
+  - a heel or a "locked legs" hint giving the answer away;
+  - a vague "what matters most";
+  - a role left unclear;
+  - an added condition the answer depended on;
+  - two over 70.
+
+  Two (Granby Roll to Guard and Dogfight Position, "does interrupting one grip guarantee a new position?") were SKIPPED:
+  they carry no answer line, so the app shows the first words of the full answer ("No. Confirm…"), and a question that is
+  not yes/no would make that answer wrong.
+- **Re-judged** after the corrections: 248 of 248 "same". None over 70: the 248 went from 21,616 to 15,487 characters (average 87.2 → 62.4, longest now 70; 69 at 60 or under, which a tall phone's fold always shows whole).
+
+**Checked:**
+- `--verify-batch` against the base: 21,719 cards compared, 250 reworded, 250 expected, 0 faults. Every id is the old
+  text's hash, and no other field or card moved.
+- `check_card_keys.py --baseline-ref`: 22,328 kept by their key, 250 of them reworded with their id.
+- `validate:json`.
+- No old text is left in the emitted payload, the generated pages or graph.json; the positive control finds all 248 in
+  the pre-batch emit.
+- All 248 new texts are on the wire; 396 wire cards carry `k`.
+- No spec or unit quotes an old text (1,212 tracked files grepped). `tests/artifacts/coldstart/cold-start-observation.json`
+  quotes one, but it is written evidence that no assertion reads.
+
+**Payload:**
+- the eager files (curriculum.json, graph-data.json, the deck manifest) are byte-identical;
+- 133 on-demand deck chunks moved: −4,050 B raw but **+1,820 B gzip**, because the 8-hex ids are random and do not
+  compress while the shorter text does;
+- the largest changed chunk is 10,564 B.
+
+**Tokens (B1):**
+- the writer: 10 calls, 101,549 written to cache + 18,000 read + 40,722 output, $0.82;
+- the judge: 12 calls, 123,181 + 87,567 + 23,220, $1.47;
+- the seat's own reading is not counted here.

@@ -688,7 +688,7 @@
   },
   "flashcards_family": [
     {
-      "question": "Why does every X-Guard variant derive its control from leg structure rather than grips?",
+      "question": "X-Guard: what does every version mainly rely on for control?",
       "answer": "X-Guard variants control by wrapping the opponent's leg with the bottom player's own legs, so retention comes from bone-and-hip structure, not grips. Because there is no sleeve, collar, or pant grip to strip, the family is uniquely resistant to grip-breaking strategies and functions identically in gi and no-gi. The legs are structurally stronger than any arm-based retention, letting a lighter player control a heavier standing opponent. The hands are then freed to manage the trapped ankle or the opponent's free leg rather than being spent on primary retention.",
       "distractors": {
         "plausible": [
@@ -699,7 +699,8 @@
           "Free the leg to fix your grips"
         ]
       },
-      "answer_line": "Bone structure, not grip strength"
+      "answer_line": "Bone structure, not grip strength",
+      "id": "233c7376"
     },
     {
       "question": "What is the universal balance-breaking mechanism shared by all X-Guard variations?",
