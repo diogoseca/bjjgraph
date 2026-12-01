@@ -55,21 +55,21 @@
    },
    "static/neural/app/game-model.worker.js": {
     "bytes": 2695,
-    "sha256": "0e6d9b162700874c60349f4377064c8f6ca5d3a533664bfdc9c02f8e0e4ce9c7"
+    "sha256": "4bb119b613b128bf09353bf123987220af390208b4a7dcaa1e3cce5d2e7c99a2"
    },
    "static/neural/app/game-study.js": {
     "bytes": 78940,
-    "sha256": "ce94be5b652d2d8a77ccc4a61d0df295932c80de1126723aec3f4ca1fbdf8fe5",
+    "sha256": "f7b8e8f9ad705f682f516caddc7a5f630749fdc0615d29749fb3a3a1e913f765",
     "version_token": "normalised"
    },
    "static/neural/app/game-study.worker.js": {
     "bytes": 111618,
-    "sha256": "24a6b1bf1356264b7d9719f003f9c00d27e90eb58c42a05c01f203ae44230d5f",
+    "sha256": "525acb85c1ddc588b2410ed200c18e227a3bfecfad3d2da067a5b18b329793a1",
     "version_token": "normalised"
    },
    "static/neural/app/game-values.js": {
     "bytes": 28182,
-    "sha256": "d3d4d9bacc5f9d2cc6c93d07a32aae9062eec43a609d5deabb0d3bd00c4c7b6c",
+    "sha256": "d1c7d001ce9292ab7e5a0bc83a70fe8bc6d11057f1ea8f946367ffb4e24cfc94",
     "version_token": "normalised"
    },
    "static/neural/app/game-worker-core-0b2828268d2460f0a183b185c6f742fb3c456decc40d4ffa1ceba1d574889a65.js": {
@@ -77,8 +77,8 @@
     "sha256": "0b2828268d2460f0a183b185c6f742fb3c456decc40d4ffa1ceba1d574889a65"
    },
    "static/neural/app/gameplan.js": {
-    "bytes": 66333,
-    "sha256": "51af31b21305d8e325500ef1ba8969d863eaa3194cbe5ecd7db18416c61d21d0"
+    "bytes": 67027,
+    "sha256": "9e9531fd6fa362071b39faabcf1b9750e98c198b6b0b6a6df6302e002b3aceea"
    },
    "static/neural/app/mastery-gold.js": {
     "bytes": 892,
@@ -89,8 +89,8 @@
     "sha256": "552d6a03737c7fcc250900481e8fcdcc9b82219c1e6615efd9669c7751ba2f21"
    },
    "static/neural/app/neural.js": {
-    "bytes": 815729,
-    "sha256": "4ab012793dc517e1826dd06788d9a16f80243a4fecc46517c86f4a2dff73b84a",
+    "bytes": 815954,
+    "sha256": "371f1035e6a0337d54c8915d0c0f7b4b61b8a0e11bc4ee3f6ac508b494a4732c",
     "version_token": "normalised"
    },
    "static/neural/app/reader.js": {
