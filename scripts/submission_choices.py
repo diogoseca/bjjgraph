@@ -26,7 +26,7 @@ ESCAPE_ID = re.compile(r"^[0-9a-f]{8}\Z")   # `\Z`, never `$`: "<id>\n" must not
 
 
 def escape_k(row, label, name):
-    """AN ESCAPE CARD'S KEY (EKEY1, v1.323.0; the owner's U220 a, "cards that last for years"). A player's answers on an
+    """AN ESCAPE CARD'S KEY (EKEY1, v1.334.0; the owner's U220 a, "cards that last for years"). A player's answers on an
     escape card are filed under `"e" + its key` in the `moves` record (neural/src/app.src.jsx `_moveKey`): the grade, the
     schedule and the late mark are ONE row there. The key is the row's authored `id` (8 lowercase hex) when it carries one,
     else fnv1a32 of the printed label, which is every escape's key until something rewords one. Whatever rewords an action

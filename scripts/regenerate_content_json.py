@@ -1845,7 +1845,7 @@ def restore_questions(original: dict, fixed: dict, keep_rewords: bool | None = N
 
 
 def restore_escape_labels(original: dict, fixed: dict, category: str | None = None) -> int:
-    """Curation-safety (EKEY1, v1.323.0): an EXISTING escape card's printed label is never changed by the bot. A player's
+    """Curation-safety (EKEY1, v1.334.0): an EXISTING escape card's printed label is never changed by the bot. A player's
     answers on an escape card (the defender's way out of a submission) are filed under the card's KEY: its option's `id`,
     else the hash of its label, which `short_response` (scripts/submission_choices.py) clips from the opening words of
     `defender.defensive_options[].action`. So an action reworded so its label changes moves that card's row away from every

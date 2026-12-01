@@ -1,4 +1,4 @@
-// EKEY1 (v1.323.0): THE ESCAPE HALF OF THE CARD-KEY GATE, scripts/check_card_keys.py (ci-validate: `--baseline-ref HEAD^1`),
+// EKEY1 (v1.334.0): THE ESCAPE HALF OF THE CARD-KEY GATE, scripts/check_card_keys.py (ci-validate: `--baseline-ref HEAD^1`),
 // run on fixture git repositories that hold their OWN copy of the escape code (scripts/submission_choices.py and what it
 // imports): a base commit, then an edit in the working tree, then the gate.
 // A player's answers on an escape card are filed under "e" + the escape's key: its `k` (an authored `id` that differs from
@@ -20,7 +20,7 @@
 //   · ABSENCE IS NEVER A PASS: submission records with no code to compile them, a base without that code, no escape card
 //     compiled at all, nothing compared against the base: each FAILS. A tree with neither (the card half's own fixtures)
 //     is skipped, and says so.
-// MUTANTS (each alone, each red here, named in the archive's v1.323.0 entry, 21 with the app's, the emitter's and the
+// MUTANTS (each alone, each red here, named in the archive's v1.334.0 entry, 21 with the app's, the emitter's and the
 // bot's): the base compiled by the working tree's code → "short_response"; step 0 (the same label) removed → "an id
 // dropped"; the id rule removed → "F2"; the destination step removed → "F1", "reworded without its id"; the clip-follow
 // check removed → "the clip row"; the compile floor and the compared floor removed → "absence"; the escape pattern back

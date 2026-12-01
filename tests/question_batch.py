@@ -11,7 +11,7 @@ What is pinned, by claim:
   · every copy keeps its key (the id of the replaced text, or its own id), and nothing is written unless every unit
     passes; a rewrite that another card already holds, or that hashes to another card's key, is refused;
   · the verifier fails a WRONG id (which check_card_keys.py cannot see), a reword outside the batch, and zero compared;
-  · (EKEY1, v1.323.0) a file the batch rewrites keeps its defensive options byte-identical: an escape card's key is its
+  · (EKEY1, v1.334.0) a file the batch rewrites keeps its defensive options byte-identical: an escape card's key is its
     option's label, and this tool rewords questions only (no escape mode, by the orchestrator's ruling).
 """
 import copy
@@ -63,7 +63,7 @@ def corpus(root):
         "attacker": {"flashcards": [card(LONG_A, "One leg trapped", ("Both legs", "No legs", "Three legs"))]},
         "defender": {"flashcards": [card("Where do your knees point when you defend this pass, early on?", "At them",
                                          id="0badc0de")],
-                     # EKEY1 (v1.323.0): an escape card's key is its option's label, so no question writer touches these
+                     # EKEY1 (v1.334.0): an escape card's key is its option's label, so no question writer touches these
                      "defensive_options": [dict(OPTION)]}})
     write(root, "content/Submissions/Kimura.json", {
         "name": "Kimura", "attacker": {"flashcards": [card(LONG_C, "Elbow to ribs")]}, "defender": {"flashcards": []}})

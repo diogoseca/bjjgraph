@@ -26,7 +26,7 @@ previous commit; scripts/ci-local.sh replays it against the merge-base with orig
 Mutants (tests/card_keys_gate.test.mjs runs this file on fixture trees; each red there): the id check dropped from
 `array_faults`; step 1 (the same answer) dropped from `pair_changes`; the zero-compared floor removed.
 
-3. THE ESCAPE CARDS (EKEY1, v1.323.0; `check_escapes`): every submission's escape cards, compiled at the base and here, each
+3. THE ESCAPE CARDS (EKEY1, v1.334.0; `check_escapes`): every submission's escape cards, compiled at the base and here, each
    side by its OWN scripts/submission_choices.py, and paired by `pair_escapes`: kept by key; the same label with another
    key fails (an id dropped or changed); an authored id must be a key the submission's escapes held at the base, and
    nothing else, so a wrong first id, an id changed on a later rewording (the PR #483 read, F2) and an id equal to the
@@ -38,7 +38,7 @@ Mutants (tests/card_keys_gate.test.mjs runs this file on fixture trees; each red
    knowingly: a rewording that also moves the card to another destination (read as one card deleted and another
    added); a renamed submission (a new state: the ordinals' rule, not this key's); and a rewording an author records as
    a replacement (the record is the author's word, and the reviewer's to question).
-   Mutants (tests/escape_keys_gate.test.mjs; each red there, named in the archive's v1.323.0 entry).
+   Mutants (tests/escape_keys_gate.test.mjs; each red there, named in the archive's v1.334.0 entry).
 
 BEFORE THE FIRST ID (CARD1 slice 4, the first content `id`; none of this is built yet: the PR #469 read measured each case,
 its report's F2, F4, F5 and F6). Content carries no id today, so these gaps cost no player anything yet.
@@ -99,7 +99,7 @@ def _at(o, path):
     return o
 
 
-# ── ESCAPE CARDS (EKEY1, v1.323.0) ────────────────────────────────────────────────────────────────────────────────────────
+# ── ESCAPE CARDS (EKEY1, v1.334.0) ────────────────────────────────────────────────────────────────────────────────────────
 # A player's answers on an escape card (the defender's way out of a submission) are filed under "e" + the escape's KEY in
 # the `moves` record: the choice's `k` when the wire carries one, else fnv1a32 of its printed label (neural/src/app.src.jsx
 # `_moveKey`). The label is not authored: `short_response` (scripts/submission_choices.py) clips it from the defensive

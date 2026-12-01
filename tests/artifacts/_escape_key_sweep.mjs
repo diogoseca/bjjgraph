@@ -1,4 +1,4 @@
-// EKEY1 PROOF 1, THE DIFFERENTIAL (v1.323.0; committed for the PR #483 read, M7: a figure ships with the script that
+// EKEY1 PROOF 1, THE DIFFERENTIAL (v1.334.0; committed for the PR #483 read, M7: a figure ships with the script that
 // recomputes it, CLAUDE.md §6.9). With no content id, the base build (default origin/dev; SWEEP_BASE=<rev> for another)
 // and this tree must read and write every escape identically. 100 seeded records; each runs on BOTH builds' own app class
 // (git's copy of the base's sources, this tree's files), on this tree's real wire, through the same ops: load, escape
