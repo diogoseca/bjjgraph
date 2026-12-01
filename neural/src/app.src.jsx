@@ -7022,8 +7022,11 @@ class Component extends DCLogic {
       // LAZY: no plan ever solves inside the call that asked (a tap, the row's count); a value not yet priced for this mastery
       // is the traffic order now, said, and its solves run after the frame; `ready` repaints when they are in
       worth: { game, seats: this._practiceSeats(game), stage: this.stage, live: this._ratingLiveNow(), flow: this.flowScore(), mastery: (k) => this.mastery(k),
-        // `ready`: the solves are in; the plan is built here, after the frame, so the tap that opens it finds it made
-        lazy: count ? 2 : 1, ready: () => { this.planSummary(); this._refreshGameplanUI(); },
+        // `ready`: the solves are in. Nothing on screen reads them but a practice session still empty (an open session keeps the
+        // plan it opened with; the row's count never reads the value), so only that is repainted. It used to build the whole plan
+        // here: one task of 1.1 to 1.3 s on a 4x-slowed phone (FLOW's weak spots scored again, a deck having landed), and a tap
+        // waited for it (fix-plan-warmup); the next open builds it, from the memo
+        lazy: count ? 2 : 1, ready: () => { const s = this._session; if (s && s.practice && !s.keys.length) this._refreshGameplanUI(); },
         // L2: the moves record and the seats its moves are asked at; never on "Multiple choice" (`_asksMoves`)
         ...(this._asksMoves() ? { moves: this.moves || {}, moveSeats: this._practiceSeatsAt.mseats, movesRev: this._movesRev || 0 } : {}) } });
     if (plan.orderStatus !== "ok" && this._orderBeat !== plan.orderStatus) { this._orderBeat = plan.orderStatus; this.fx("practice_order_fallback", { reason: plan.orderStatus }); }
