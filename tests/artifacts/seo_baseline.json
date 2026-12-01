@@ -1625,14 +1625,14 @@
  },
  "_meta": {
   "content_provenance": {
-   "capture_git_head": "fc55fe261b879f863fa8ad220e637bc51edec4c5",
-   "capture_id": "4f5f8732aa4545a799c714fe189805ac",
+   "capture_git_head": "e1810f740424dcd3e185980754c27fdc96095efc",
+   "capture_id": "c88cc084dfe041d484bdc159a876e816",
    "content_clean_at_end": true,
    "content_clean_at_start": true,
    "content_files": 6331,
    "content_md": 4549,
    "content_scope": "content-excluding-obsidian-v1",
-   "content_tree": "d1c2192914b81981d5ded5e2f3b9c958914be87a",
+   "content_tree": "fcc2d0506c3f1137a09be520d422d2202165acf5",
    "dirty_paths_end": [],
    "dirty_paths_start": [],
    "environment_assertions": {
@@ -1657,11 +1657,11 @@
    },
    "output_identity": {
     "files": 15836,
-    "sha256": "9452365caa1c3b9db1452cf8fc24c0d9e3a92bc3886dc82e60c10083ab16823a"
+    "sha256": "2c73e09bf588d7197e66a53e6d80c7a07d55f261ebe5fdeaf8c07ac53e27a0ab"
    },
    "output_roots": [
     "/home/user/bjj-orchestrator/qz/capture-origin-coherence-p2b/source/public",
-    "/home/user/bjj-orchestrator/scratch/clips-1129/capture/capc3-fc55fe261/pr-clip3-fc55fe261"
+    "/home/user/bjj-orchestrator/scratch/videos/capture/capv1-e1810f740/pr-vid1-e1810f740"
    ],
    "schema": "quartz-content-provenance-v1",
    "state": "complete"

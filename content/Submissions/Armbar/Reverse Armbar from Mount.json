@@ -483,7 +483,6 @@
         "duration": 105,
         "start": 54,
         "vertical": false,
-        "front": true,
         "verified": "2026-11-16"
       }
     ]
@@ -673,7 +672,6 @@
             "duration": 119,
             "vertical": false,
             "start": 23,
-            "front": true,
             "verified": "2026-11-04"
           }
         ]

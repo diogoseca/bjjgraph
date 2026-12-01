@@ -201,7 +201,7 @@ Defending the Underhook Sweep from Half Guard requires the top player to recogni
 <p class="section-subtitle">Watch Underhook Sweep from Half (Defender) in action — curated instructionals</p>
 
 
-<div class="film-clip">
+<div class="film-clip film-clip--vertical">
 
 ![](https://www.youtube.com/watch?v=dOdO6xJ-TcU)
 
