@@ -2,11 +2,11 @@
 // the parts a journey reaches slowly or not at all:
 //   1. the config: built OFF, the owner's 30, roll landings free, the quiet count from the 21st, "Keep playing" the one action;
 //   2. the month is the app's own day, read as the device's local date, at every edge of a month and a year;
-//   3. the stored month: absent, damaged, another month (forward or back) are an empty month; storage that throws is null
-//      (nothing walled); an add re-reads and unions what another tab stored; a write that throws is false (nothing counted);
+//   3. the stored month: absent, damaged (flagged), another month (forward or back) are an empty month, both lists; storage that
+//      throws throws, for the reader's one guard to fall open and say so; an add re-reads and unions either list;
 //   4. the site: a page's role comes off, so the hub and both halves are one page;
 //   5. the cards the wall counts are the ones `deckMastery` counts at 1 (stage 3 or more), resident or not, so the count
-//      reaches the total exactly when `_answered` frees the page;
+//      reaches the total exactly when `_answered` frees the page; a site gives its credit back when either half is mastered;
 //   6. THE COUNT NEVER SYNCS, on the REAL app class and the REAL owner host against a fake cloud that holds an account already
 //      (tests/flow_device_per_browser.test.mjs's harness): two devices of one account, each with its own `bjj_meter`, signed
 //      in, pushed and pulled in both orders, signed out: the cloud never carries the key or a counted page, and neither
@@ -16,7 +16,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync, readdirSync } from "node:fs";
-import { NG_METER, NG_METER_KEY, NG_METER_PAGE, ngMeterMonth, ngMeterYM, ngMeterSite, ngMeterRead, ngMeterAdd, ngMeterCards, ngMeterHalf } from "../neural/src/meter.src.js";
+import { NG_METER, NG_METER_KEY, NG_METER_PAGE, ngMeterMonth, ngMeterYM, ngMeterSite, ngMeterRead, ngMeterWrite, ngMeterAdd, ngMeterCards, ngMeterHalf, ngMeterMastered } from "../neural/src/meter.src.js";
 import { knowledgeSource } from "./_knowledge_profile_harness.mjs";
 
 const day = (y, m, d) => Date.UTC(y, m - 1, d) / 864e5;
@@ -45,25 +45,28 @@ test("2. the month is the device's local date, at the edges of a month and a yea
   assert.deepEqual(ngMeterYM(day(2026, 12, 15)), [2026, 11]);
 });
 
-test("3. the stored month: empty when absent, damaged or another month; null when unreadable; an add unions; a failed write is false", () => {
-  const M = "2026-12";
-  assert.deepEqual(ngMeterRead(memory(), M), { m: M, p: [] }, "absent");
-  assert.deepEqual(ngMeterRead(memory({ bjj_meter: "{" }), M), { m: M, p: [] }, "damaged");
-  assert.deepEqual(ngMeterRead(memory({ bjj_meter: "[1,2]" }), M), { m: M, p: [] }, "not a month");
-  for (const other of ["2026-11", "2027-01"]) assert.deepEqual(ngMeterRead(memory({ bjj_meter: JSON.stringify({ m: other, p: ["/Positions/Mount"] }) }), M), { m: M, p: [] }, other + ": a fresh count");
-  assert.deepEqual(ngMeterRead(memory({ bjj_meter: JSON.stringify({ m: M, p: ["/Positions/Mount", 7, null] }) }), M), { m: M, p: ["/Positions/Mount"] }, "only page paths are read");
+test("3. the stored month: empty when absent, damaged or another month; storage that throws throws (the reader's guard falls open); an add unions either list", () => {
+  const M = "2026-12", E = { m: M, p: [], f: [] };
+  assert.deepEqual(ngMeterRead(memory(), M), { ...E, bad: false }, "absent: an empty month, not damaged");
+  assert.deepEqual(ngMeterRead(memory({ bjj_meter: "{" }), M), { ...E, bad: true }, "damaged: an empty month, flagged so the reader says so");
+  assert.deepEqual(ngMeterRead(memory({ bjj_meter: "[1,2]" }), M), { ...E, bad: true }, "not a month: damaged");
+  for (const other of ["2026-11", "2027-01"]) assert.deepEqual(ngMeterRead(memory({ bjj_meter: JSON.stringify({ m: other, p: ["/Positions/Mount"], f: ["/Positions/Back-Control"] }) }), M), { ...E, bad: false }, other + ": a fresh count, both lists");
+  assert.deepEqual(ngMeterRead(memory({ bjj_meter: JSON.stringify({ m: M, p: ["/Positions/Mount", 7, null], f: ["/Positions/Back-Control", {}] }) }), M), { m: M, p: ["/Positions/Mount"], f: ["/Positions/Back-Control"] }, "only page paths are read");
+  assert.deepEqual(ngMeterRead(memory({ bjj_meter: JSON.stringify({ m: M, p: ["/Positions/Mount"] }) }), M), { m: M, p: ["/Positions/Mount"], f: [] }, "a month stored before the free list reads with an empty one");
   const denied = { getItem() { throw new Error("SecurityError"); }, setItem() { throw new Error("SecurityError"); } };
-  assert.equal(ngMeterRead(denied, M), null, "unreadable: null, so nothing is walled");
-  assert.equal(ngMeterAdd(denied, M, "/Positions/Mount"), false, "unreadable: nothing counted");
-  // two tabs: the other tab stored a page after this one read; the add re-reads, so both stay
-  const s = memory({ bjj_meter: JSON.stringify({ m: M, p: ["/Positions/Mount"] }) });
-  assert.equal(ngMeterAdd(s, M, "/Submissions/Americana"), true);
-  assert.deepEqual(JSON.parse(s.getItem("bjj_meter")), { m: M, p: ["/Positions/Mount", "/Submissions/Americana"] });
-  assert.equal(ngMeterAdd(s, M, "/Submissions/Americana"), true, "a page already counted is not added twice");
-  assert.equal(JSON.parse(s.getItem("bjj_meter")).p.length, 2);
+  assert.throws(() => ngMeterRead(denied, M), /SecurityError/, "unreadable: it throws, so the reader's guard shows the page whole and says so");
+  assert.throws(() => ngMeterAdd(denied, M, "/Positions/Mount"), /SecurityError/);
+  // two tabs: the other tab stored a page after this one read; the add re-reads, so both stay, in either list
+  const s = memory({ bjj_meter: JSON.stringify({ m: M, p: ["/Positions/Mount"], f: ["/Positions/Back-Control"] }) });
+  ngMeterAdd(s, M, "/Submissions/Americana");
+  ngMeterAdd(s, M, "/Positions/Knee-on-Belly", "f");
+  assert.deepEqual(JSON.parse(s.getItem("bjj_meter")), { m: M, p: ["/Positions/Mount", "/Submissions/Americana"], f: ["/Positions/Back-Control", "/Positions/Knee-on-Belly"] });
+  ngMeterAdd(s, M, "/Submissions/Americana");
+  assert.equal(JSON.parse(s.getItem("bjj_meter")).p.length, 2, "a page already counted is not added twice");
   const full = memory({ bjj_meter: JSON.stringify({ m: M, p: ["/Positions/Mount"] }) });
   full.setItem = () => { throw new DOMException("full", "QuotaExceededError"); };
-  assert.equal(ngMeterAdd(full, M, "/Submissions/Americana"), false, "storage full: false, so the page opens uncounted");
+  assert.throws(() => ngMeterAdd(full, M, "/Submissions/Americana"), /full/, "storage full: it throws, so the page opens uncounted and the fault is said");
+  assert.throws(() => ngMeterWrite(full, { m: M, p: [], f: [] }), /full/);
   assert.deepEqual(JSON.parse(full.getItem("bjj_meter")).p, ["/Positions/Mount"]);
 });
 
@@ -87,6 +90,7 @@ test("5. the wall counts the cards deckMastery counts at 1, resident or not, and
   assert.deepEqual(ngMeterCards(app({ "Americana|Attacker": { a: 3, b: 4, c: 3, d: 3 } }, false, ["d"]), half), [3, 4], "a grade marked gone is not counted");
   assert.deepEqual(ngMeterCards(app({ "Americana|Attacker": { a: 3, b: 3, c: 3, d: 3, old: 3 } }, false), half), [4, 4], "a stale grade beyond n never counts past n");
   assert.equal(ngMeterCards(app(st, true), { ...half, role: "defender" }), null, "a defender twin has no deck of its own");
+  assert.equal(ngMeterCards({ ...app(st, true), rsAllowsIdx: () => false }, half), null, "a half the ruleset masks shows no count (as `_answered` reads it)");
   // the half a page names: a position's seat, a technique's attacker (its Defender twin reads it)
   const nodes = [{ idx: 0, ty: "positions", role: "top", pi: 1 }, { idx: 1, ty: "positions", role: "bottom", pi: 0 }, { idx: 2, ty: "transitions", role: "attacker", pi: 3 }, { idx: 3, ty: "transitions", role: "defender", pi: 2 }];
   const a = { nodes, _seatMember: (i, r) => (r && nodes[i].role !== r ? nodes[i].pi : i) };
@@ -95,6 +99,13 @@ test("5. the wall counts the cards deckMastery counts at 1, resident or not, and
   assert.equal(ngMeterHalf(a, { idx: 3, role: "top" }), nodes[2], "a Defender page reads its Attacker half");
   assert.equal(ngMeterHalf(a, { idx: 2, role: "bottom" }), nodes[2]);
   assert.equal(ngMeterHalf(a, { idx: -1 }), null);
+  // a counted site gives its credit back when EITHER half is mastered (ruling 2); a Defender twin is never `_answered`
+  const at = (answered) => ({ nodes, _nodeAndRoleForPath: (p) => ({ idx: { "/Positions/Mount": 0, "/Transitions/Sweep": 2 }[p] ?? -1 }), _answered: (n) => answered.includes(n.idx) });
+  assert.equal(ngMeterMastered(at([]), "/Positions/Mount"), false);
+  assert.equal(ngMeterMastered(at([0]), "/Positions/Mount"), true, "its Top half mastered");
+  assert.equal(ngMeterMastered(at([1]), "/Positions/Mount"), true, "its Bottom half mastered");
+  assert.equal(ngMeterMastered(at([2]), "/Transitions/Sweep"), true, "a technique's Attacker");
+  assert.equal(ngMeterMastered(at([0, 1, 2, 3]), "/Positions/Nowhere"), false, "a site the graph cannot resolve keeps its credit");
 });
 
 // ── 6. the real class and owner host against a fake cloud (tests/flow_device_per_browser.test.mjs's harness) ─────────────
@@ -170,6 +181,7 @@ test("6. the count never syncs: two devices of one account keep their own months
 
 test("7. the key is named in one module only", () => {
   const dir = new URL("../neural/src/", import.meta.url);
-  const named = readdirSync(dir).filter((f) => /\.(src\.jsx?|css)$/.test(f) && /bjj_meter|NG_METER_KEY/.test(readFileSync(new URL(f, dir), "utf8")));
-  assert.deepEqual(named, ["meter.src.js"], "only the meter module names the key: no other code can read or write it");
+  const files = readdirSync(dir).filter((f) => /\.(src\.jsx?|css)$/.test(f)), text = (f) => readFileSync(new URL(f, dir), "utf8");
+  assert.deepEqual(files.filter((f) => /bjj_meter/.test(text(f))), ["meter.src.js"], "only the meter module spells the key");
+  assert.deepEqual(files.filter((f) => /NG_METER_KEY/.test(text(f))), ["meter.src.js", "reader.src.js"], "and only the reader, the meter's one caller, imports it");
 });
