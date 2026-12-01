@@ -27,8 +27,25 @@ import { journey } from "../dsl"
  * NON-KILL, recorded so nobody reads this file as covering it: hover's deafness after its own flight (`NG_HOVER.deaf`). The
  * jiggle step below is green without it on this fixture, because no orb lands under the still pointer after the flight; a
  * player meets it only where the flight slides another orb under the pointer, which no fixture here arranges.
- * NOT COVERED: the cloze as the first ask (these journeys answer cards: `knowsPlanMoves`; master-cloze.spec.ts opens it), and
- * no-gi.
+ * NOT COVERED: the cloze as the first ask (these journeys answer cards: `knowsPlanMoves`; master-cloze.spec.ts opens it).
+ * THE READER OF PR #494 (PUX1-R1, reports/review-pr494.md): its findings 1-6 are the R1- tests below, each red on the head it
+ * was found on (3a82e83de) before its fix, each with its mutant (each red on the named test; the cloze's is in
+ * map-cloze-place.spec.ts, PD2's in practice-drawer.spec.ts, the open card's place in practice-order.spec.ts):
+ *   K1  ≡ does not spend the page's card-first (`_masterList` without `s.auto = 2`)              → R1-1 (all three)
+ *   K2  a card's or hover's look outlives the held game (`paused` out of `_shownRow`)           → R1-2b
+ *   K2rp that and `releaseCamera`'s end of a `by` look, both taken away                         → R1-2b, R1-2e
+ *   K2h the look takes the camera's 7 s lease again (`holdCamera()` in `_lookAt`)               → R1-2a, R1-2b
+ *   K2c a staged board's follow-cam takes the camera from a live look (updateCamera's line)     → R1-2c
+ *   K3  a corridor door with a card open does not show the list (`openCorridor`)               → R1-3 (both)
+ *   K4  `openMasterAt` leaves the queued card-first live (`s.auto = 1`)                         → R1-4
+ *   K5  `_lookAt` frames an orb the ruleset does not draw (no `rsAllowsIdx`)                    → R1-5
+ *   K6  no snap under reduced motion (`_lookAt`)                                                → R1-6
+ * NON-KILLS, recorded: K2 leaves R1-2a green (Esc also shuts the drawer, which ends a card's look by itself) and R1-2e green
+ * (a played move releases the camera, `releaseCamera`, which ends a `by` look too: two lifters on that route, so only K2rp,
+ * both taken away, turns it red; K2r, `releaseCamera`'s alone, turns nothing red); the queued card-first's run-time re-checks other than `s.auto === 1` (a shelf or
+ * the details fold opened, the drawer shut between the paint and the run: `!s.beltsOpen`, `!folds()`, `_sessionInline()`)
+ * have no journey that presses between the paint and the microtask; a card's look asked for during the intro's first ~3 s
+ * (updateCamera's handover) is not pressed by any journey here (they wait for the intro's deal).
  */
 
 type W = any
@@ -51,12 +68,12 @@ async function press(page: Page, selector: string, what: string, touch: boolean)
   else await page.mouse.click(at.x, at.y)
 }
 
-async function setup(page: Page) {
+async function setup(page: Page, o: { running?: boolean; moves?: boolean; path?: string; payloads?: W } = {}) {
   const { orderFixture } = await import("../../tests/_practice_order_fixture.mjs")
   const fx = orderFixture(SERVED)
   await page.addInitScript((d) => { (window as W).__NG_EPOCH_DAY__ = d }, fx.day)
   const j = journey(page, { answerMode: "classic" } as const)
-  await j.boot("/", { initialState: { ...fx.blob, explored: [...fx.heavy, ...fx.light] } })
+  await j.boot(o.path || "/", { initialState: { ...fx.blob, explored: [...fx.heavy, ...fx.light] }, ...(o.payloads ? { payloads: o.payloads } : {}) })
   await expect.poll(() => page.evaluate(() => {
     const a = (window as W).__neural
     return !!(a && a.nodes && a.nodes.length && a.flashcards && a.flashcards.decks && Object.keys(a.flashcards.decks).length && a.curriculum)
@@ -67,9 +84,10 @@ async function setup(page: Page) {
   for (let i = 0; i < 12 && (await page.evaluate(() => (window as W).__neural.currentPos == null)); i++) await j.advance(1000)
   expect(await page.evaluate(() => (window as W).__neural.currentPos != null), "premise: the intro has dealt its first roll").toBe(true)
   await j.advance(2000)
-  await page.evaluate(() => (window as W).__neural.setPaused(true))
-  // these journeys answer CARDS: the player knows the moves the plan would ask (the cloze has its own journeys)
-  await j.knowsPlanMoves()
+  if (!o.running) await page.evaluate(() => (window as W).__neural.setPaused(true))
+  // these journeys answer CARDS: the player knows the moves the plan would ask (the cloze has its own journeys); not when the
+  // planner is held (it is what knows the plan) or a journey asks for the cloze
+  if (!o.moves && !o.payloads) await j.knowsPlanMoves()
   return { fx, j }
 }
 
@@ -239,3 +257,225 @@ for (const touch of [true, false]) {
     })
   })
 }
+
+// ── THE READER OF PR #494 (PUX1-R1, 1 Dec 2026; reports/review-pr494.md): each finding reproduced here first, red on the
+// build it was found on, then fixed. Pressed the way a player presses; ≡ is pressed ONCE where a bounce is the claim (the DSL's
+// `masterList()` retries, which would press past it).
+const flights = (page: Page) => page.evaluate(() => { const a = (window as W).__neural, f = a.fx; (window as W).__flights = 0; (window as W).__firsts = 0
+  a.fx = function (b: string, p: W) { if (b === "hover_look") (window as W).__flights++; if (b === "master_card_first") (window as W).__firsts++; return f.call(this, b, p) } })
+const listShown = (page: Page) => page.evaluate(() => {
+  const a = (window as W).__neural, s = a._session, vis = (q: string) => { const e = document.querySelector(q) as HTMLElement | null; return !!e && e.offsetParent !== null && e.getBoundingClientRect().height > 0 }
+  return { list: !!(s && s.list), belts: vis("[data-master-belts]"), dock: vis("[data-master-dock]") }
+})
+
+for (const touch of [true, false]) {
+  test.describe(touch ? "the reader's findings, 390x631, touch" : "the reader's findings, 1440x900, mouse", () => {
+    test.use(touch ? { viewport: { width: 390, height: 631 }, hasTouch: true, isMobile: true } : { viewport: { width: 1440, height: 900 } })
+
+    // FINDING 1, route H: a corridor door (the list, its shelf unfolded), the shelf folded, "Start today's session", then ≡ ONCE
+    test(`R1-1: ≡ shows the list at its first press after a card the player opened (a corridor door, then the button) (${touch ? "touch" : "mouse"})`, async ({ page }) => {
+      const { j } = await setup(page)
+      await press(page, ".ng-logo", "open the drawer", touch)
+      await flights(page)
+      await page.evaluate(() => (window as W).__neural.openCorridor())   // a corridor door's own effect (View Collection, an objective)
+      await expect.poll(() => page.evaluate(() => { const s = (window as W).__neural._session; return !!(s && s.plan && s.view) }), { timeout: 30_000, message: "the plan is in" }).toBe(true)
+      await j.advance(600)
+      expect((await listShown(page)).list, "premise: a corridor door shows the list").toBe(true)
+      await page.locator("[data-master-belts]").scrollIntoViewIfNeeded()
+      await press(page, "[data-master-belts]", "Belt lessons: the shelf folded", touch)
+      await page.locator("[data-master-start]").scrollIntoViewIfNeeded()
+      await press(page, "[data-master-start]", "Start today's session", touch)
+      await expect(page.locator("[data-master-dock]"), "premise: the button opened a card").toBeVisible()
+      await j.advance(600)
+      await press(page, "[data-master-list]", "≡, once", touch)
+      await j.advance(800)
+      expect(await listShown(page), "one press of ≡ shows the list, and nothing opens a card again").toEqual({ list: true, belts: true, dock: false })
+      expect(await page.evaluate(() => (window as W).__firsts), "no card-first open after the player's own card").toBe(0)
+    })
+
+    // FINDING 3: "View Collection" on a reward card while a card is open: the corridor's door
+    test(`R1-3: View Collection while a card is open shows the list and its shelf (${touch ? "touch" : "mouse"})`, async ({ page }) => {
+      const { j } = await setup(page)
+      await openMaster(page, touch)
+      await expect(page.locator("[data-master-dock]"), "premise: a card is open").toBeVisible({ timeout: 30_000 })
+      await j.advance(600)
+      await page.evaluate(() => (window as W).__neural.queueChallengeReward("coin", "frame-job"))
+      await press(page, "[data-reward-collection]", "View Collection", touch)
+      await j.advance(800)
+      const shelf = "[data-practice-page] [data-rewards-shelf]"
+      const st = await page.evaluate((q) => { const d = document.querySelector(q) as HTMLDetailsElement | null; const r = d && d.getBoundingClientRect(); return { open: !!d && d.open, shown: !!d && d.offsetParent !== null && !!r && r.height > 0 } }, shelf)
+      expect([(await listShown(page)).list, st.open, st.shown], "the list shows, its rewards shelf open and on screen").toEqual([true, true, true])
+    })
+  })
+}
+
+test.describe("the reader's findings, 1440x900, mouse", () => {
+  test.use({ viewport: { width: 1440, height: 900 } })
+
+  // FINDING 1, route A: the button pressed before the planner is in; the plan lands; then ≡ ONCE
+  test("R1-1: ≡ shows the list at its first press after a card opened before the plan landed", async ({ page }) => {
+    const { j } = await setup(page, { payloads: { "app/gameplan.js": { never: true } } })
+    await press(page, ".ng-logo", "open the drawer", false)
+    await press(page, '[data-explore-stats] [data-b="due"]', "the Master the game row", false)
+    await expect(page.locator("[data-master-start]"), "premise: the planner is held, the list shows its button").toBeEnabled({ timeout: 30_000 })
+    await press(page, "[data-master-start]", "Start today's session, the planner not in", false)
+    await expect(page.locator("[data-master-dock]"), "premise: the button opened a card").toBeVisible()
+    await flights(page)
+    j.releasePayload("app/gameplan.js")
+    await expect.poll(() => page.evaluate(() => { const s = (window as W).__neural._session; return !!(s && s.plan && s.view) }), { timeout: 30_000, message: "the plan lands" }).toBe(true)
+    await j.advance(800)
+    await press(page, "[data-master-list]", "≡, once", false)
+    await j.advance(800)
+    expect(await listShown(page), "one press of ≡ shows the list").toEqual({ list: true, belts: true, dock: false })
+    expect(await page.evaluate(() => (window as W).__firsts), "no card-first open after the player's own card").toBe(0)
+  })
+
+  // FINDING 2 (a): a card's look, then Esc while the roll the drawer paused waits: the roll runs and the look lets the camera go
+  test("R1-2a: Esc after a card's look: the roll runs, and the look's hold and name are gone", async ({ page }) => {
+    const { j } = await setup(page, { running: true })
+    await openMaster(page, false)
+    await expect(page.locator("[data-master-dock]")).toBeVisible({ timeout: 30_000 })
+    await settle(j)
+    const t = await page.evaluate(() => { const a = (window as W).__neural; (window as W).__lookT = a._shown && a._shown.t; return { by: a._shown && a._shown.by, paused: a.paused, pane: a._paneAutoPaused } })
+    expect(t, "premise: a card's look, the game held by the drawer").toEqual({ by: 1, paused: true, pane: true })
+    await page.keyboard.press("Escape")
+    await j.advance(500)
+    const after = await page.evaluate(() => { const a = (window as W).__neural; return { paused: a.paused, held: a.camHeld(), shown: !!a._shownNode(), lit: !!(a._lastLight && a._lastLight.k > 0 && (a._lastLight.holes || []).some((h: W) => h.place)) } })
+    expect(after, "the roll runs; the look holds no camera, names nothing and lights nothing").toEqual({ paused: false, held: false, shown: false, lit: false })
+  })
+
+  // FINDING 2 (b): a hover's look, then Esc: the same
+  test("R1-2b: Esc after a settled hover's look: the roll runs, and the hover's hold and name are gone", async ({ page }) => {
+    const { j } = await setup(page, { running: true })
+    await openMaster(page, false)
+    await expect(page.locator("[data-master-dock]")).toBeVisible({ timeout: 30_000 })
+    await settle(j)
+    const tgt = await page.evaluate(() => {
+      const a = (window as W).__neural, L = a._lastLight, pane = a.sbOffset()
+      const h = (L && L.holes || []).find((x: W) => !x.place && x.x > pane + 40 && x.x < innerWidth - 40 && x.y > 80 && x.y < innerHeight - 120)
+      return h ? { x: h.x, y: h.y } : null
+    })
+    expect(tgt, "premise: a move on the visible map").not.toBeNull()
+    await page.mouse.move(tgt!.x - 30, tgt!.y - 30); await page.mouse.move(tgt!.x, tgt!.y)
+    await j.advance(600)
+    expect(await page.evaluate(() => { const a = (window as W).__neural; (window as W).__lookT = a._shown && a._shown.t; return a._shown && a._shown.by }), "premise: a hover's look").toBe(2)
+    await page.keyboard.press("Escape")
+    await j.advance(500)
+    const after = await page.evaluate(() => { const a = (window as W).__neural; return { paused: a.paused, held: a.camHeld(), shown: !!a._shownNode(), lit: !!(a._lastLight && a._lastLight.k > 0 && (a._lastLight.holes || []).some((h: W) => h.place)) } })
+    expect(after, "the roll runs; the hover's look holds no camera, names nothing and lights nothing").toEqual({ paused: false, held: false, shown: false, lit: false })
+  })
+
+  // FINDING 2 (a'): the other way the game resumes under a card: a move played from the hand beside the open drawer (a computer;
+  // S2-R1's case for the cloze, map-cloze-place.spec.ts). Esc above also shuts the drawer, which ends a card's look by itself;
+  // here the card stays open, and only the game running can end its look
+  test("R1-2e: a move played beside an open card: the game runs, and the card's look names, lights and holds nothing", async ({ page }) => {
+    const { j } = await setup(page)
+    // a board staged at a place, its hand dealt (as a press on the place stages it; map-cloze-place.spec.ts's setup)
+    await page.evaluate(() => { const a = (window as W).__neural; a.stageRollAt(a.nodeForKey("Half Guard|Top"), "top") })
+    for (let i = 0; i < 16; i++) { await j.advance(1000); if (await page.evaluate(() => ((window as W).__neural.optionIdxs || []).length > 0)) break }
+    await j.advance(2500)
+    await openMaster(page, false)
+    await expect(page.locator("[data-master-dock]")).toBeVisible({ timeout: 30_000 })
+    await settle(j)
+    expect((await look(page)).by, "premise: a card's look").toBe(1)
+    const t = await page.evaluate(() => {
+      const a = (window as W).__neural
+      for (const i of a.optionIdxs || []) {
+        const e = document.querySelector(`[data-tech="${a.nodes[i].t}"] .ng-choice-title-button`) as HTMLElement | null, r = e && e.getBoundingClientRect()
+        const top = r && document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2)
+        if (r && r.left >= 0 && r.right <= innerWidth && r.top >= 0 && r.bottom <= innerHeight && top && e!.contains(top)) return a.nodes[i].t as string
+      }
+      return ""
+    })
+    expect(t, "premise: a card of the hand dealt beside the drawer, where the mouse reaches it").not.toBe("")
+    await j.rig("resolve", [0.01]); await j.rig("outcome", [0.01])
+    await j.pick(t)
+    await j.advance(200)
+    const after = await page.evaluate(() => { const a = (window as W).__neural; return { paused: a.paused, card: !!document.querySelector("[data-master-dock]")?.getClientRects().length, shown: !!a._shownNode(), lit: !!(a._lastLight && a._lastLight.k > 0 && (a._lastLight.holes || []).some((h: W) => h.place)) } })
+    // (no read of `camHeld()` here: a played move may take the roll's own lease; the look takes none, R1-2a)
+    expect(after, "the game runs beside the open card; the card's look names nothing and lights nothing").toEqual({ paused: false, card: true, shown: false, lit: false })
+  })
+
+  // FINDING 2 (c): a page arrival (a staged board), a card open past the hold: the card's node stays framed and lit
+  test("R1-2c: on a page arrival, a card's look keeps its node framed past the hold: the staged board's camera does not take it back", async ({ page }) => {
+    const { j } = await setup(page, { path: "/Positions/Mount/Top" })
+    await openMaster(page, false)
+    await expect(page.locator("[data-master-dock]")).toBeVisible({ timeout: 30_000 })
+    await settle(j)
+    expect((await look(page)).by, "premise: a card's look").toBe(1)
+    await j.advance(4000); await j.advance(4000); await j.advance(1500)
+    const m = await look(page)
+    expect(m.lit && m.lit.place.includes(m.idx), "the card's node is still lit").toBe(true)
+    expect(m.xy!.x > m.view!.l && m.xy!.x < m.view!.r && m.xy!.y > m.view!.t && m.xy!.y < m.view!.b, `and still framed in the visible map past the 7 s hold (${JSON.stringify(m.xy)} in ${JSON.stringify(m.view)})`).toBe(true)
+  })
+
+  // FINDING 4: Last rolls' door (`openMasterAt`) opens its place, and nothing else first
+  test("R1-4: openMasterAt opens the place asked for and never today's first one first", async ({ page }) => {
+    const { j } = await setup(page)
+    await press(page, ".ng-logo", "open the drawer", false)
+    await expect.poll(() => page.evaluate(() => !!(window as W).__neural._gameplanRuntime), { timeout: 30_000 }).toBe(true)
+    const want = await page.evaluate(() => { const a = (window as W).__neural, v = a.planSummary().visits; return { second: v[1].seat, first: v[0].seat } })
+    expect(want.second, "premise: the plan's second place is not its first").not.toBe(want.first)
+    await flights(page)
+    await page.evaluate(() => { const a = (window as W).__neural, f = a._lookAt; (window as W).__looks = []; a._lookAt = function (i: number, by: number, rid: W) { (window as W).__looks.push(a.nodes[i].id); return f.call(this, i, by, rid) } })
+    await page.evaluate((k) => (window as W).__neural.openMasterAt(k), want.second)
+    await expect(page.locator("[data-master-dock]"), "the place opens").toBeVisible({ timeout: 30_000 })
+    await j.advance(800)
+    const r = await page.evaluate(() => ({ firsts: (window as W).__firsts, looks: (window as W).__looks, open: (() => { const a = (window as W).__neural, s = a._session; return s.czOpen != null ? s.czOpen : a._masterSeatOf(s, s.keys[s.idx]) })() }))
+    expect(r.open, "the place asked for is the one open").toBe(want.second)
+    expect(r.firsts, "no card-first open was run").toBe(0)
+    const seconds = await page.evaluate((k) => { const a = (window as W).__neural, i = a.nodeForKey(k); return [a.nodes[i].id, a.nodes[a.nodes[i].pi]?.id].filter(Boolean) }, want.second)
+    expect(r.looks.every((id: string) => seconds.includes(id)), `the map was only ever sent to the place asked for (${JSON.stringify(r.looks)})`).toBe(true)
+  })
+
+  // FINDING 5: no-gi: a card whose orb the ruleset does not draw names nothing on the map
+  test("R1-5: no-gi: a card whose orb the map does not draw is not the map's look", async ({ page }) => {
+    const { j } = await setup(page)
+    await page.evaluate(() => (window as W).__neural.setGiMode("nogi"))
+    await j.advance(600)
+    const key = await page.evaluate(() => {
+      const a = (window as W).__neural
+      for (const k of Object.keys(a._lessonIndex || {})) {
+        const i = a.nodeForKey(k); if (i < 0) continue
+        const m = a._seatMember(i, k.endsWith("|Bottom") ? "bottom" : "top")
+        if (!a.rsAllowsIdx(m) && a.beltUnlocked(a._lessonIndex[k].belt)) return k
+      }
+      return null
+    })
+    expect(key, "premise: a lesson whose orb no-gi does not draw").not.toBeNull()
+    await openMaster(page, false)
+    await expect(page.locator("[data-master-dock]")).toBeVisible({ timeout: 30_000 })
+    await settle(j)
+    await page.evaluate((k) => (window as W).__neural._practiceLesson(k), key)
+    await j.advance(800)
+    expect(await page.evaluate((k) => { const s = (window as W).__neural._session; return s.keys[s.idx] }, key), "premise: the lesson's card is the open one").toBe(key)
+    // nothing is the map's look: not the hidden orb, and not the card before's either (that would name what is not asked)
+    const n = await page.evaluate(() => { const a = (window as W).__neural, n = a._shownNode(); return n ? { id: n.id, drawn: a.rsAllowsIdx(n.idx) } : null })
+    expect(n, "the map names no orb for a card whose orb it does not draw").toBeNull()
+  })
+
+  // FINDING 6: reduced motion: a look is put there at once, as the app's other camera moves are (`_pullBack`, `_chainFrame`)
+  test("R1-6: reduced motion: a card's look and a settled hover's look move the camera at once, with no flight", async ({ page }) => {
+    await page.emulateMedia({ reducedMotion: "reduce" })
+    const { j } = await setup(page)
+    expect(await page.evaluate(() => (window as W).__neural._reducedMotion()), "premise: the app reads reduced motion").toBe(true)
+    await openMaster(page, false)
+    await expect(page.locator("[data-master-dock]")).toBeVisible({ timeout: 30_000 })
+    await settle(j)
+    const gap = () => page.evaluate(() => { const a = (window as W).__neural, c = a.cam, t = a.camTarget; return { by: a._shown && a._shown.by, d: Math.hypot(c.cx - t.cx, c.cy - t.cy) / t.vw + Math.abs(Math.log(c.vw / t.vw)) } })
+    // the card's look: read in the same task as the press that made it, before any frame could fly
+    const card = await page.evaluate(() => { const a = (window as W).__neural, s = a._session; a._cardLook(s.keys[s.idx]); const c = a.cam, t = a.camTarget; return Math.hypot(c.cx - t.cx, c.cy - t.cy) / t.vw + Math.abs(Math.log(c.vw / t.vw)) })
+    expect(card, "the card's look: the camera is on its framing at once").toBeLessThan(1e-6)
+    const tgt = await page.evaluate(() => {
+      const a = (window as W).__neural, L = a._lastLight, pane = a.sbOffset()
+      const h = (L && L.holes || []).find((x: W) => !x.place && x.x > pane + 40 && x.x < innerWidth - 40 && x.y > 80 && x.y < innerHeight - 120)
+      return h ? { x: h.x, y: h.y } : null
+    })
+    expect(tgt, "premise: a move on the visible map").not.toBeNull()
+    await page.mouse.move(tgt!.x - 30, tgt!.y - 30); await page.mouse.move(tgt!.x, tgt!.y)
+    await j.advance(450)
+    const h = await gap()
+    expect(h.by, "premise: a hover's look").toBe(2)
+    expect(h.d, "the hover's look: the camera is on its framing at once, no flight").toBeLessThan(1e-6)
+  })
+})

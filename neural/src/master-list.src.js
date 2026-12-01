@@ -282,10 +282,13 @@ export function ngMasterPaint(app, s) {
   // "Session details & queue" opened before the plan landed (FOLD1's player, practice-order.spec.ts), ≡ (the session's open
   // already spent), the day's goal met (its "Today's 20 are done" and "Keep practising" are the page then), nothing to ask
   // (the empty states are the list's words). Beat `master_card_first`, so the open is never silent (§6.6).
-  const folds = s.support && s.support.firstChild && s.support.firstChild.open;
-  if (s.list && !s.auto && !s.beltsOpen && !folds && v && s.plan && first && !w.met) {
+  // `s.auto`: 1 queued here, 2 SPENT by the list asked for again (≡, the one way back to it) or a door (`openMasterAt`). The queued open
+  // asks again when it runs, since a press or a door can come between (PUX1-R1, the reader of PR #494, findings 1 and 4: it
+  // was asked once, at the paint, and a door's own place, or a list the player had come back to, got today's first card).
+  const folds = () => s.support && s.support.firstChild && s.support.firstChild.open;
+  if (s.list && !s.auto && !s.beltsOpen && !folds() && v && s.plan && first && !w.met) {
     s.auto = 1;
-    const go = () => { if (app._session === s && s.list && app._practiceInDrawer()) { app._masterStart(s); app.fx("master_card_first", { seat: first.seat || "" }); } };
+    const go = () => { if (s.auto === 1 && app._session === s && s.list && !s.beltsOpen && !folds() && app._sessionInline()) { app._masterStart(s); app.fx("master_card_first", { seat: first.seat || "" }); } };
     Promise.resolve().then(() => { if (app._panePress) (app._paneOwed || (app._paneOwed = [])).push(go); else go(); });
   }
   return { w, open: !!first || !!w.keep || (!v && s.keys.length > 0) };
@@ -399,7 +402,9 @@ export function ngMasterCard(app, s) {
 //     it is, except that while a Practice card is asked the look goes back to that card's node, so the map still shows what
 //     is being asked. Over the map's empty space it stays: `_hover` is null there too, which is why the map is asked of the
 //     pointer's own target (the first cut read `_hover` and flew back after every flight that left no orb under the pointer);
-//   - a pan, a pinch, the wheel or a press ends it as they end every hold (`releaseCamera`).
+//   - a pan, a pinch, the wheel or a press ends it as they end every hold (`releaseCamera`), and so does the game resuming;
+//   - never while a cloze is open: the cloze holds the map on its place (PUX1-R1, the reader of PR #494);
+//   - under reduced motion the look is put there at once, as the app's other camera moves are (`_lookAt`).
 // Beat `hover_look` at each flight, so each is counted (§6.6).
 export const NG_HOVER = { settle: 0.4, deaf: 24, leave: 0.7 };
 // the pointer, as this module reads it: where, whether a mouse, and what it is over. ADDED ONCE, AS THIS BUNDLE LOADS, as the
@@ -417,10 +422,11 @@ export function ngHoverLook(app) {
   if (ngPtr.map) app._hoverOff = null; else if (app._hoverOff == null) app._hoverOff = now;
   if (sh && sh.by === 2 && app._hoverOff != null && now - app._hoverOff >= NG_HOVER.leave) {
     app._shown = null;
-    const s = app._session, k = s && s.practice && !s.list && app._sessionInline() ? (s.czOpen != null ? s.czOpen : s.keys[s.idx || 0]) : null, i = k ? app.nodeForKey(k) : -1;
-    if (i >= 0) app._lookAt(app._seatMember(i, k.endsWith("|Bottom") ? "bottom" : "top"), 1);   // the side the card asks about
+    const s = app._session;
+    if (s && s.practice && !s.list && s.czOpen == null && app._sessionInline()) app._cardLook(s.keys[s.idx || 0]);   // (a cloze shows its place its own way)
     return;
   }
+  if (app._czAt()) return;   // an open cloze holds the map (PUX1-R1, the reader of PR #494, finding 2)
   const d = app._hoverDeaf;
   if (d && Math.hypot(ngPtr.x - d.x, ngPtr.y - d.y) >= NG_HOVER.deaf) app._hoverDeaf = null;
   if (!h || !(h.idx >= 0) || !ngPtr.m || app._replay || app._hoverDeaf || now - (h.t || 0) < NG_HOVER.settle) return;

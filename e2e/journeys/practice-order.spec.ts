@@ -548,6 +548,14 @@ for (const touch of [true, false]) {
       // where the player is reading: the open card (PUX1: the queue's fold is on the list, behind ≡, so it is no longer read
       // beside the card; until PUX1 the untouched player opened it here, which was not a touch of the plan)
       const reading = await read(), readingCard = reading.card
+      // …and where it stands: the open card's own top, on screen (PUX1-R1, the reader of PR #494, finding 7: the fold's two
+      // position claims went with the fold, and this is the "nothing moves" they made, kept on the card the player reads).
+      // Mutant PUX1-R1 K7c (the re-take's scroll put back 40 px off, `_practiceGuard`) → red at 390x631 touch; at 1440x900 the
+      // list does not scroll, so the mouse run cannot see it. NON-KILLS: the restore taken away (K7d: on this fixture the
+      // re-take leaves the list's scroll where it was), and 16 px of padding put on the list at a paint after `guardSettled`
+      // (K7a: green at both sizes; why that paint moved nothing was not established)
+      const cardTop = () => page.evaluate((o) => { const d = document.querySelector(o + " [data-mini-deck]") as HTMLElement | null; return d ? Math.round(d.getBoundingClientRect().top * 10) / 10 : null }, open)
+      const topBefore = await cardTop()
       // the touch: an answer picked (on a multiple-choice card a pick is the touch; Reveal was, under Recall)
       if (touched) await press(page, open + ' [data-practice-mc-opt="0"]', "answer A", touch)
       expect(held().every((e) => e.releasedAtMs == null), "still held at the tap and after it").toBe(true)
@@ -569,12 +577,15 @@ for (const touch of [true, false]) {
         await expect(page.locator("[data-practice-section]"), "under the same heading").toHaveText(heading || "")
         expect(after.why, "and now the explanation says so").toContain("The three cards due longest come every day")
         expect(after.events, "taken again: no event").toEqual([])
-        // NOTHING MOVES BUT WHAT THE PLAN CHANGES: the open card, the same card, is not faded in a second time. (Until PUX1 also
-        // "the fold the player reads has not moved" and "is still open": RETIRED, the fold is no longer beside the card; a
-        // fold opened on the list before the plan lands keeps the list, no card opens over it, practice-card-first's rule.)
+        // NOTHING MOVES BUT WHAT THE PLAN CHANGES: the open card, the same card, is not faded in a second time, and stands where
+        // it stood. (Until PUX1 also "the fold the player reads has not moved" and "is still open": RETIRED, the fold is no
+        // longer beside the card; a fold opened on the list before the plan lands keeps the list, no card opens over it,
+        // practice-card-first's rule. Its "has not moved" is kept on the card itself, PUX1-R1.)
         const cardIn = await page.evaluate((o) => (document.querySelector(o + " [data-mini-deck]") as HTMLElement | null)?.style.cssText ?? null, open)
         expect(cardIn, "the open card is on the page").not.toBeNull()
         expect(cardIn, "laid out again in place, not faded in").not.toContain("ngCardIn")
+        expect(topBefore, "premise: the open card stood on screen").not.toBeNull()
+        expect(await cardTop(), "and it has not moved: its top where it was before the plan was taken again").toBe(topBefore)
       } else {
         await expect.poll(async () => (await read()).events.length, { message: "one event" }).toBe(1)
         const after = await read()

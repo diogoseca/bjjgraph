@@ -425,6 +425,38 @@ test.describe("1440x900, mouse", () => {
     expect(r.unlit, "premise: unlit, its ring is drawn there").toBeGreaterThan(20)
     expect(r.lit, "lit, the place's ring is not drawn: the frame is the same with the session's rings or without").toBeLessThanOrEqual(2)
   })
+
+  // PUX1-R1 (the reader of PR #494, finding 2): a settled hover is the map's one look (`ngHoverLook`), and an open cloze holds
+  // the map on its place: a mouse resting on another orb beside an open cloze flew the map off the cloze's place. Red on
+  // 3a82e83de (the reader read it; this reproduces it), green with the cloze guard. Mutant PUX1-R1 K2d (`ngHoverLook`'s
+  // `_czAt()` guard taken away) → red here.
+  test("a mouse resting on another orb beside an open cloze moves nothing: the cloze holds the map (no hover's look)", async ({ page }) => {
+    const j = await setup(page, { at: "Half Guard|Top" })
+    await openCloze(page, false)
+    await settle(j, page)
+    const v = await view(page)
+    expect(v.out, "premise: the place and its moves are in the calm area").toEqual([])
+    await page.evaluate(() => { const a = (window as W).__neural, f = a.fx; (window as W).__flights = 0
+      a.fx = function (b: string, p: W) { if (b === "hover_look") (window as W).__flights++; return f.call(this, b, p) } })
+    const tgt = await page.evaluate((seat) => {
+      const a = (window as W).__neural, R = a._viewRect(), sc = a.W / a.cam.vw, hub = a.nodeForKey(seat), c = a._session.cz.get(seat)
+      const mine = new Set([hub, a._seatMember(hub, "top"), a._seatMember(hub, "bottom")].concat(c ? c.rows.map((r: W) => r.idx) : []))
+      for (const n of a.nodes) {
+        if (n.rep === false || mine.has(n.idx) || mine.has(n.pi) || !a.rsAllowsIdx(n.idx)) continue
+        const p = a.pairMid(n), x = a.W / 2 + (p.x - a.cam.cx) * sc, y = a.H / 2 + (p.y - a.cam.cy) * sc
+        if (x > R.left + 40 && x < R.left + R.width - 40 && y > R.top + 40 && y < R.top + R.height - 40 && document.elementFromPoint(x, y) === a.canvas) return { x, y, id: n.id }
+      }
+      return null
+    }, SEAT)
+    expect(tgt, "premise: another orb on the visible map, the map itself under it").not.toBeNull()
+    await page.mouse.move(tgt!.x - 20, tgt!.y - 20); await page.mouse.move(tgt!.x, tgt!.y)
+    await j.advance(200)
+    expect(await page.evaluate(() => { const h = (window as W).__neural._hover; return !!h && h.idx >= 0 }), `premise: the pointer is over an orb (${tgt!.id})`).toBe(true)
+    await j.advance(1200)
+    const after = await view(page)
+    expect(await page.evaluate(() => (window as W).__flights), "no hover's look while a cloze is open").toBe(0)
+    expect(moved(after.placePt, v.placePt), "and the map has not moved off the cloze's place").toBeLessThan(2)
+  })
 })
 
 test.describe("390x631, touch", () => {
