@@ -56,7 +56,7 @@ description: "How to defend against Body Lock Pass in BJJ. Recognition cues, fra
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest and most effective point to defend the body lock pass?",
+      "name": "Body Lock Pass: when is the earliest and best time to defend it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest and most effective defense occurs before the body lock is established, by maintaining a proactive knee shield or forearm frame that prevents chest-to-chest contact. Once the body lock is clasped with tight connection, your defensive options decrease dramatically. Prevention through framing is far more energy-efficient and higher percentage than escaping a fully established body lock pass."
@@ -72,7 +72,7 @@ description: "How to defend against Body Lock Pass in BJJ. Recognition cues, fra
     },
     {
       "@type": "Question",
-      "name": "They have the body lock and are flattening you: what defensive action takes priority?",
+      "name": "Body Lock Pass, they are flattening you: what is your top priority?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The highest priority is fighting to maintain or recover your side angle through aggressive underhook battles and hip movement. Turn into the passer and fight for the underhook on the trapped leg side. Even maintaining a partial angle dramatically increases your defensive options compared to being completely flat. If you cannot get the underhook, at minimum keep your near-side elbow connected to your knee to maintain some frame structure."
@@ -80,7 +80,7 @@ description: "How to defend against Body Lock Pass in BJJ. Recognition cues, fra
     },
     {
       "@type": "Question",
-      "name": "When do you apply the lockdown against the body lock pass, and what must follow immediately?",
+      "name": "Body Lock Pass, you're flat: how should you use the lockdown?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Apply the lockdown when you have been flattened and the passer begins hip-walking to clear their trapped leg. However, the lockdown is only a temporary stalling measure. Immediately after applying it, you must work to get back to your side by using the lockdown's control to create an angle, then fight for frames and underhook position. Staying flat with only a lockdown is a losing strategy against a patient passer."
@@ -88,7 +88,7 @@ description: "How to defend against Body Lock Pass in BJJ. Recognition cues, fra
     },
     {
       "@type": "Question",
-      "name": "What defensive framing structure prevents the body lock from being established effectively?",
+      "name": "Body Lock Pass: what setup best stops them from getting the lock?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "A knee shield with your shin positioned diagonally across the passer's torso prevents chest-to-chest contact entirely. Supplement this with a forearm frame against their far shoulder to control distance. This two-layer frame structure means the passer must address both the knee shield and your arm frame before they can close the distance needed for the body lock. Keep your elbows tight to your body to avoid arm isolation attacks."

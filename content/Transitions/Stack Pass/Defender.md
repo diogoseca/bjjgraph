@@ -56,7 +56,7 @@ description: "How to defend against Stack Pass in BJJ. Recognition cues, defensi
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest recognition cue that a stack pass is being initiated?",
+      "name": "Stack Pass: what is the earliest sign that it is coming?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is when the top player secures bilateral grips on your pants at the knees or behind your calves while maintaining upright posture. This grip establishment is the prerequisite for the stack, and defending at this stage by stripping grips and re-establishing your own control is far more effective than defending once forward pressure has begun. Secondary cues include the passer standing up in base or shifting their weight onto the balls of their feet."
@@ -64,7 +64,7 @@ description: "How to defend against Stack Pass in BJJ. Recognition cues, defensi
     },
     {
       "@type": "Question",
-      "name": "Why is early hip movement more effective than late hip movement when defending the stack?",
+      "name": "Stack Pass: why does early hip movement beat late hip movement?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Early hip movement works because your hips are still on the mat with full range of motion and your spine is in a neutral position that allows powerful shrimping. Once the stack elevates your hips and inverts your spine, the same shrimping motion becomes mechanically impossible because your weight is on your shoulders, your core is compressed, and your legs cannot generate the lateral force needed to move your hips. The defensive window closes progressively as the stack deepens, making each second of delay exponentially more costly."
@@ -72,7 +72,7 @@ description: "How to defend against Stack Pass in BJJ. Recognition cues, defensi
     },
     {
       "@type": "Question",
-      "name": "You're fully stacked with knees near your ears: what's your best remaining option?",
+      "name": "Stack Pass, fully stacked: what is your best remaining option?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "At full stack depth, your best option is a dynamic escape through Granby roll or inversion rather than fighting the pressure statically. Turn to one side and use the momentum of your elevated hips to roll through, aiming to recover guard on the opposite side or transition to turtle. You can also attempt to walk your shoulders backward on the mat to gradually reduce the stack angle. Threatening a guillotine or triangle during the roll can slow the passer's follow-through and create the space needed to complete the inversion."
@@ -80,7 +80,7 @@ description: "How to defend against Stack Pass in BJJ. Recognition cues, defensi
     },
     {
       "@type": "Question",
-      "name": "How should you use the guillotine threat defensively without overcommitting?",
+      "name": "Stack Pass, defending: how do you use the guillotine threat safely?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The guillotine should be used primarily as a deterrent that forces the passer to address their head position before continuing the stack. Reach for the neck with your lead hand as they drive forward, making them redirect their head to the side and slow their advance. If you get a shallow grip, use it to stall their forward progress while your other hand frames on their hip and your hips create an angle. Only fully commit both hands to the guillotine if you achieve a deep grip with the blade of your forearm across their throat and can close your guard around their body to complete the submission."
@@ -88,7 +88,7 @@ description: "How to defend against Stack Pass in BJJ. Recognition cues, defensi
     },
     {
       "@type": "Question",
-      "name": "What defensive frame structure is most effective against the initial stacking pressure?",
+      "name": "Stack Pass: what frame works best against the first stacking pressure?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The most effective frame uses both forearms positioned against the passer's hip bones and lower abdomen, with elbows kept tight to your own ribs. This creates a structural bridge that redirects their forward drive upward and off your center line rather than absorbing it through your torso. Your forearms should be angled slightly outward so the pressure is distributed across the bone rather than collapsing inward. Combined with lateral hip movement, this frame creates enough space and angular disruption to prevent the stack from reaching full depth."

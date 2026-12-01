@@ -216,7 +216,7 @@ test("one belt_test_won completes white.capstone (event) AND purple.capstone-one
     const k = "Mount|Top"
     a.openStudy(k)
     const card = a.deck[0]
-    const qh = a.qhash(card.q)
+    const qh = a.cardKey(card)
     ;(a.stage[k] = a.stage[k] || {})[qh] = 2
     a.presentCard(qh)
     a.revealed = true

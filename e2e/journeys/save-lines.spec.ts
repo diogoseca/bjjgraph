@@ -194,7 +194,7 @@ test("done (1440 mouse): a Master the game session's Done card says what he just
     const keys = a.curriculum.belts.find((b: W) => b.id === "black").units.flatMap((u: W) => u.lessons).filter((l: W) => a._lessonLive(l)).map((l: W) => l.deckKey)
     const picked = [...new Set(keys)].slice(0, 1) as string[]
     await a.hydrateDecks(picked)
-    for (const key of picked) { const c = a._cardsOf(a.flashcards.decks[key])[0]; a.srs[key] = { [a.qhash(c.q)]: [day - 1, 3, day - 4] } }
+    for (const key of picked) { const c = a._cardsOf(a.flashcards.decks[key])[0]; a.srs[key] = { [a.cardKey(c)]: [day - 1, 3, day - 4] } }
     a.srs["Previous practice|Top"] = Object.fromEntries(Array.from({ length: 19 }, (_, i) => ["prior" + i, [day + 1, 1, day]]))
     a.setViewMode("explore")
   })

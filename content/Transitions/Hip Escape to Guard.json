@@ -506,7 +506,7 @@
     ],
     "flashcards": [
       {
-        "question": "Holding gift wrap, what connection matters most as they start hip escaping?",
+        "question": "Gift Wrap, they start hip escaping: what connection matters most?",
         "answer": "Chest-to-back connection is the most critical connection. When your chest stays glued to their back, their hip escapes generate minimal usable distance because your body follows their movement. Drive your hips forward to close any gap immediately, treating any separation as an emergency.",
         "answer_line": "Maintain chest-to-back connection",
         "distractors": {
@@ -517,10 +517,11 @@
           "trap": [
             "Release grips to re-angle"
           ]
-        }
+        },
+        "id": "828c7917"
       },
       {
-        "question": "From gift wrap, they drop their free hand to frame your hip: what do you do?",
+        "question": "Gift Wrap, their free hand drops to frame your hip: what do you do?",
         "answer": "Immediately attack the rear naked choke since their neck is now undefended. Their frame on your hip is less dangerous than the finishing opportunity their exposed neck presents. This forces them to abandon the escape and return to choke defense, resetting their escape progress entirely.",
         "answer_line": "Attack the choke immediately",
         "distractors": {
@@ -531,10 +532,11 @@
           "trap": [
             "Push away to create space"
           ]
-        }
+        },
+        "id": "09668a8d"
       },
       {
-        "question": "When should you transition from back control to mount during your opponent's hip escape sequence?",
+        "question": "Back Control, they hip escape: when should you move to mount?",
         "answer": "Transition to mount when your opponent has created enough lateral distance that maintaining back control requires significant effort and risks losing position entirely. The mount transition should happen proactively while you still have the arm trap secured, not reactively after control has already degraded. Mounted Gift Wrap preserves your advantage.",
         "answer_line": "Proactively, before control fades",
         "distractors": {
@@ -545,10 +547,11 @@
           "trap": [
             "Never transition, stay on back"
           ]
-        }
+        },
+        "id": "2d685cc7"
       },
       {
-        "question": "How does keeping the trapped arm high across the chest stop arm extraction in gift wrap?",
+        "question": "Gift Wrap: how does a high arm across the chest stop them freeing it?",
         "answer": "High arm positioning across the chest toward the opposite shoulder minimizes the gap between the arm trap and opponent's torso. When the arm is high, shoulder rotation alone cannot create enough space for extraction. If the arm drifts low toward the waist, the larger gap near the hip allows easier extraction through the natural rotation created by shrimping.",
         "answer_line": "High arm minimizes escape gap",
         "distractors": {
@@ -559,10 +562,11 @@
           "trap": [
             "Pull arm high to your chest"
           ]
-        }
+        },
+        "id": "b8474812"
       },
       {
-        "question": "From gift wrap, they chain three hip escapes and insert a knee frame: your counter?",
+        "question": "Gift Wrap, three hip escapes then their knee frame: best move?",
         "answer": "At this stage, closing the distance back to tight Gift Wrap is difficult. Your best option is to transition to mounted Gift Wrap by stepping over their bottom hip while maintaining the arm trap. Alternatively, attack the rear naked choke aggressively because the knee frame insertion often corresponds with weakened neck defense as they redirect their free hand to manage frames.",
         "answer_line": "Transition to mounted Gift Wrap",
         "distractors": {
@@ -573,7 +577,8 @@
           "trap": [
             "Let them stand up completely"
           ]
-        }
+        },
+        "id": "3b60c766"
       }
     ],
     "training_progressions": [

@@ -23,7 +23,7 @@ async function setup(page: Page, recall = false) {
     const key = a._landQ.key, cards = a._landDeckCards(key)
     if (recall) {
       // A due, proven deck is the production recall entry.
-      for (const c of cards) a._bumpStage(key, c.q, 2, 2)
+      for (const c of cards) a._bumpStage(key, c, 2, 2)
       a._cardDue = () => true
       // Until v1.270.0 the entry here was a BLUE belt (`a.belts.held = { id: "blue", t: Date.now() }`), which switched timed recall
       // on; from U163 c ("everything opens", 13 Nov) to v1.282.0 it was the Recall Mode switch (`a.set("recallInPlay", true)`).

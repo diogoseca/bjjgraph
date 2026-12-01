@@ -168,7 +168,7 @@ test("a state you have proven greets you without a question", async ({
   await page.evaluate(() => {
     const a = (window as any).__neural;
     const key = a.deckKeyFor(a.nodes[a.currentPos]).key;
-    for (const c of a.flashcards.decks[key].cards) a._bumpStage(key, c.q, 4);
+    for (const c of a.flashcards.decks[key].cards) a._bumpStage(key, c, 4);
     a._landQ = null;
     a.renderLandCard(a.nodes[a.currentPos], "land", null);
   });

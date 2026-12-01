@@ -529,7 +529,7 @@ test("a card right twice asks front and back in a roll under Auto; a belt decide
   await page.evaluate(() => {
     const a = (window as W).__neural
     const q = a._landQ
-    a._bumpStage(q.key, q.card.q, 2, 2)
+    a._bumpStage(q.key, q.card, 2, 2)
     // questionFor re-asks a proven card only when DUE — pin the due seam to this card
     const provenQ = q.card.q
     // the app hands `_cardDue` the card since v1.303.0 (CARD1-S2, `cardKey`): a text from an older caller still reads

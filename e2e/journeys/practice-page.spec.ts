@@ -26,7 +26,7 @@ async function seed(page: any, due = 1, answered = 0, belt = "white") {
     await a.hydrateDecks(picked);
     for (const key of picked) {
       const c = a._cardsOf(a.flashcards.decks[key])[0];
-      a.srs[key] = { [a.qhash(c.q)]: [day - 1, 3, day - 4] };
+      a.srs[key] = { [a.cardKey(c)]: [day - 1, 3, day - 4] };
     }
     if (answered) a.srs["Previous practice|Top"] = Object.fromEntries(Array.from({ length: answered }, (_, i) => ["prior" + i, [day + 1, 1, day]]));
     a.setViewMode("explore");
@@ -321,7 +321,7 @@ for (const viewport of [{ width: 390, height: 631 }, { width: 390, height: 844 }
     await a.hydrateDeck("Mount|Top");
     const cards = a._cardsOf(a.flashcards.decks["Mount|Top"]).filter((c: any) => a.mcClip(c.a)).slice(0, 2), c = cards[0];
     if (cards.length !== 2) throw Error("Need two authored recognition cards");
-    a.srs = { "Mount|Top": Object.fromEntries(cards.map((c: any) => [a.qhash(c.q), [a._epochDay() - 1, 3, a._epochDay() - 3]])) };
+    a.srs = { "Mount|Top": Object.fromEntries(cards.map((c: any) => [a.cardKey(c), [a._epochDay() - 1, 3, a._epochDay() - 3]])) };
     await a._warmMcPool(c, "Mount|Top", "practice");
   });
   let held = 0, release!: () => void;
@@ -422,7 +422,7 @@ async function openCard(page: any, j: any, deck: string, qh: string) {
   await j.clickByMouse("[data-open-card-jump]", "the queue's button for the card's row");
   await expect(page.locator('[data-session-row][aria-expanded="true"]')).toHaveAttribute("data-session-row", row);
   const on = () => page.evaluate(({ row, qh }: any) => { const a = (window as any).__neural, q = document.querySelector('[data-session-row][aria-expanded="true"] + div [data-mini-q]');
-    const c = (a._cardsOf(a.flashcards.decks[row]) || []).find((x: any) => a.qhash(x.q) === qh); return !!q && !!c && q.textContent!.includes(c.q.slice(0, 40)); }, { row, qh });
+    const c = (a._cardsOf(a.flashcards.decks[row]) || []).find((x: any) => a.cardKey(x) === qh); return !!q && !!c && q.textContent!.includes(c.q.slice(0, 40)); }, { row, qh });
   for (let i = 0; i < 8 && !(await on()); i++) { await page.keyboard.press("ArrowRight"); await page.waitForTimeout(150); }
   expect(await on(), "the card under test is the open one").toBe(true);
   await page.evaluate(() => { (window as any).__neural.drillListRef.current.scrollTop = 0; });
@@ -437,7 +437,7 @@ test("P1-E: an unpoolable recognition card falls back to keyboard recall", async
     const a = (window as any).__neural;
     a.settings.mcMode = "mc";
     await a.hydrateDeck("Mount|Top");
-    const c = a._cardsOf(a.flashcards.decks["Mount|Top"])[0], qh = a.qhash(c.q);
+    const c = a._cardsOf(a.flashcards.decks["Mount|Top"])[0], qh = a.cardKey(c);
     // ANKI1: this question is shared (Mount|Bottom carries it too), and under the owner's Anki rule the plan asks this one
     // owed card first, filed under its home deck, the first of its decks: Mount|Bottom. Until then the order never asked it,
     // so `openCard` appended Mount|Top's row, and only Mount|Top's copy wore the controlled answer. Now EVERY copy does and
@@ -445,12 +445,12 @@ test("P1-E: an unpoolable recognition card falls back to keyboard recall", async
     const keys = (a._sharedQ && a._sharedQ.get(qh)) || ["Mount|Top"];
     for (const k of keys) {
       await a.hydrateDeck(k);
-      for (const x of a._cardsOf(a.flashcards.decks[k]) || []) if (a.qhash(x.q) === qh) x.a = "Yes."; // controlled micro-answer: the real length-ratio guard rejects distractors
+      for (const x of a._cardsOf(a.flashcards.decks[k]) || []) if (a.cardKey(x) === qh) x.a = "Yes."; // controlled micro-answer: the real length-ratio guard rejects distractors
     }
     a.srs = { "Mount|Top": { [qh]: [a._epochDay() - 1, 3, a._epochDay() - 4] } };
-    for (const k of keys) { const x = (a._cardsOf(a.flashcards.decks[k]) || []).find((y: any) => a.qhash(y.q) === qh); if (x) await a._warmMcPool(x, k, "practice"); }
+    for (const k of keys) { const x = (a._cardsOf(a.flashcards.decks[k]) || []).find((y: any) => a.cardKey(y) === qh); if (x) await a._warmMcPool(x, k, "practice"); }
     await a._ensureGameplanRuntime();
-    (window as any).__unpoolable = a.qhash(c.q);
+    (window as any).__unpoolable = a.cardKey(c);
   });
   await door(page, j);
   // Until v1.278.0 the one owed card opened the queue (most overdue first); the day's queue is now what is worth most
@@ -496,9 +496,9 @@ test("P1-A: long authored answers and enlarged text scroll to an operable grade"
     await a.hydrateDecks(keys);
     const chosen = keys.flatMap((key: string) => (a._cardsOf(a.flashcards.decks[key]) || []).map((c: any) => ({ key, ...c })))
       .sort((x: any, y: any) => y.a.length - x.a.length)[0];
-    a.srs = { [chosen.key]: { [a.qhash(chosen.q)]: [a._epochDay() - 1, 3, a._epochDay() - 4] } };
+    a.srs = { [chosen.key]: { [a.cardKey(chosen)]: [a._epochDay() - 1, 3, a._epochDay() - 4] } };
     await a._ensureGameplanRuntime();
-    (window as any).__longCard = { key: chosen.key, qh: a.qhash(chosen.q) };
+    (window as any).__longCard = { key: chosen.key, qh: a.cardKey(chosen) };
     return chosen.a.length;
   });
   // Authored short answers top out at 160 characters in this corpus.
@@ -667,7 +667,7 @@ test("P1-E: an answered recognition card offers Next card to the mouse", async (
     await a.hydrateDeck("Mount|Top");
     const cards = a._cardsOf(a.flashcards.decks["Mount|Top"]).filter((c: any) => a.mcClip(c.a)).slice(0, 2);
     if (cards.length !== 2) throw Error("Need two authored recognition cards");
-    a.srs = { "Mount|Top": Object.fromEntries(cards.map((c: any) => [a.qhash(c.q), [a._epochDay() - 1, 3, a._epochDay() - 3]])) };
+    a.srs = { "Mount|Top": Object.fromEntries(cards.map((c: any) => [a.cardKey(c), [a._epochDay() - 1, 3, a._epochDay() - 3]])) };
     for (const c of cards) await a._warmMcPool(c, "Mount|Top", "practice");
   });
   await door(page, j);

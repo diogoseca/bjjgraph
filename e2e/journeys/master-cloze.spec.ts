@@ -144,7 +144,7 @@ async function setup(page: Page, opts: { at?: string; reduced?: boolean; cards?:
       for (const seat of seats) {
         await a.hydrateDeck(seat)
         a.srs[seat] = a.srs[seat] || {}
-        for (const c of (a._cardsOf(a.flashcards.decks[seat]) || []).slice(0, 2)) a.srs[seat][a.qhash(c.q)] = [day - 3, 7, day - 10]
+        for (const c of (a._cardsOf(a.flashcards.decks[seat]) || []).slice(0, 2)) a.srs[seat][a.cardKey(c)] = [day - 3, 7, day - 10]
         out.push(Object.keys(a.srs[seat]).length)
       }
       a._bumpStageVer && a._bumpStageVer()

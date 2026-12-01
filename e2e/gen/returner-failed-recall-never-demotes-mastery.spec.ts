@@ -142,9 +142,9 @@ test("returner blanks on three recalls of a proven deck: stages drop, masteredCo
   // meter moves) while rec and masteredCount hold (the ratchet does not). ──
   const qh = await page.evaluate((k) => {
     const a = (window as any).__neural
-    const q = a.deck[a.deckIdx].q
-    a._bumpStage(k, q, 3) // 0 → 3: proven-look, same stage a real recall crossing leaves behind
-    return a.qhash(q) // structural handle for the stage reads — never the card text itself
+    const card = a.deck[a.deckIdx]
+    a._bumpStage(k, card, 3) // 0 → 3: proven-look, same stage a real recall crossing leaves behind
+    return a.cardKey(card) // structural handle for the stage reads — never the card text itself
   }, KEY)
   expect(
     await page.evaluate((args) => (window as any).__neural.stage[args.k][args.qh], { k: KEY, qh }),

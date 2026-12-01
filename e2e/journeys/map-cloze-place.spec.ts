@@ -111,7 +111,7 @@ async function setup(page: Page, opts: { at: string; cards?: boolean }) {
       const a = (window as W).__neural, day = a._epochDay()
       await a.hydrateDeck(seat)
       a.srs[seat] = a.srs[seat] || {}
-      for (const c of (a._cardsOf(a.flashcards.decks[seat]) || []).slice(0, 2)) a.srs[seat][a.qhash(c.q)] = [day - 3, 7, day - 10]
+      for (const c of (a._cardsOf(a.flashcards.decks[seat]) || []).slice(0, 2)) a.srs[seat][a.cardKey(c)] = [day - 3, 7, day - 10]
       a._bumpStageVer && a._bumpStageVer()
       return Object.keys(a.srs[seat]).length
     }, SEAT)

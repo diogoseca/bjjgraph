@@ -123,7 +123,7 @@ import { ngRatingUniverse, ngRatingShare, ngRatingRecall } from "../neural/src/r
 import * as G from "../neural/src/gameplan.src.js";
 import { ratingApp, ratingFixture, ratingLiveFiles, RATING_DAY } from "./_rating_fixture.mjs";
 import { guardFixture } from "./_practice_order_fixture.mjs";
-import { ngKnowledgeQuestionHash, ngKnowledgeScheduleRow } from "../neural/src/knowledge-profile.src.js";
+import { ngKnowledgeQuestionHash, ngKnowledgeCardKey, ngKnowledgeScheduleRow } from "../neural/src/knowledge-profile.src.js";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const DIR = resolve(HERE, "../source/quartz/static/neural");
@@ -492,7 +492,7 @@ function heavySeat(a, frame) {
   const U = a._ratingGame(frame), map = a._practiceSeats(U);
   const decks = Object.keys(map).filter((k) => map[k] === k && U.deckUnit.has(k) && CARDS[k]).sort((x, y) => U.deckUnit.get(y) - U.deckUnit.get(x) || (x < y ? -1 : 1));
   for (const dk of decks) {
-    const qs = CARDS[dk].cards.map((c) => ngKnowledgeQuestionHash(c.q));
+    const qs = CARDS[dk].cards.map((c) => ngKnowledgeCardKey(c));
     const own = qs.filter((q) => !U.shared.has(q)).slice(0, 3), shared = qs.find((q) => U.shared.has(q) && U.shared.get(q).some((o) => o !== dk && U.deckUnit.has(o)));
     if (own.length === 3 && shared) return { dk, own, shared, sharedIn: U.shared.get(shared) };
   }
@@ -566,7 +566,7 @@ test("a card due in a deck this ruleset hides never stops new cards, and the lin
   const a = ratingApp(DIR, "gi"), decks = a._gameplanDecks(true);
   const k = Object.keys(decks).sort().find((x) => decks[x].allowed === false && CARDS[x] && CARDS[x].cards.length);
   assert.ok(k, "premise: a deck gi hides, with cards");
-  const qh = ngKnowledgeQuestionHash(CARDS[k].cards[0].q);
+  const qh = ngKnowledgeCardKey(CARDS[k].cards[0]);
   a.srs = { [k]: { [qh]: ago(9, 3) } }; a.stage = {}; a._epochDay = () => D; a._dayKey = () => "x"; a._days = {};
   a._gameplanRuntime = G; a.weakSpots = () => ({ cold: true, keys: [], veryWeak: [], weak: [] }); a.fx = () => {};
   a._checkKnowledgeDay = () => {}; a.startFrom = () => "standing";
@@ -591,7 +591,7 @@ test("a row Practice cannot show yet never takes a guard place (the reader's cas
   const srs = {}, stage = {};
   heavy.forEach((dk, i) => { srs[dk] = { ["dead000" + i]: [D - 300, 7, D - 307] }; stage[dk] = { ["dead000" + i]: 2 }; });
   const loaded = Object.keys(a.flashcards.decks).filter((k) => a.flashcards.decks[k].cards && typeof game.deckUnit.get(k) === "number").sort().slice(0, 30);
-  loaded.forEach((dk, i) => { const q = ngKnowledgeQuestionHash(a.flashcards.decks[dk].cards[0].q); (srs[dk] = srs[dk] || {})[q] = [D - 1 - i, 3, D - 4 - i]; (stage[dk] = stage[dk] || {})[q] = 2; });
+  loaded.forEach((dk, i) => { const q = ngKnowledgeCardKey(a.flashcards.decks[dk].cards[0]); (srs[dk] = srs[dk] || {})[q] = [D - 1 - i, 3, D - 4 - i]; (stage[dk] = stage[dk] || {})[q] = 2; });
   const decks = a._gameplanDecks(true);
   assert.deepEqual(heavy.map((k) => decks[k].exact), [false, false, false], "premise: their decks are not loaded");
   // no live set in hand: the dead rows are not known to be answerable, so none is guarded

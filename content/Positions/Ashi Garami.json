@@ -824,7 +824,7 @@
   },
   "flashcards_family": [
     {
-      "question": "Why does inside space control determine who dominates any Ashi Garami entanglement?",
+      "question": "Ashi Garami: what decides who dominates the entanglement?",
       "answer": "Whoever occupies the inside space between the two players' hips controls rotational access to the trapped leg's heel, and so dominates the exchange. Inside space is the pocket between your hip and the opponent's hip where the trapped leg's knee line sits. The player with inside position can rotate the trapped foot across their centerline to expose the heel while denying the opponent that same rotation on their own leg. This is why every variant, from Outside Ashi to Saddle, is fundamentally a fight to establish knee-inside pressure before submitting. Losing the inside space means your attack stalls and the opponent begins advancing their own hierarchy, so it is contested continuously rather than won once.",
       "distractors": {
         "plausible": [
@@ -835,7 +835,8 @@
           "Rush the finish before space is won"
         ]
       },
-      "answer_line": "Own inside space, control heel"
+      "answer_line": "Own inside space, control heel",
+      "id": "1cad0cf3"
     },
     {
       "question": "What makes the positional hierarchy the organizing principle of all leg entanglements?",
