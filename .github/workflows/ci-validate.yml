@@ -212,6 +212,12 @@ jobs:
       - name: Card keys (a reworded question keeps its id, hard gate)
         run: python3 scripts/check_card_keys.py --baseline-ref HEAD^1
 
+      # SHARE1 (v1.318.0): one question, one answer. Cards sharing a question text or a key share one credit, so a group of
+      # them with different answers fails unless tests/artifacts/shared_questions.json reviews exactly those copies as one
+      # fact. Grouped by key too: a split copy given back the old key passes the step above. Fails on zero cards read.
+      - name: Shared questions (one question, one answer, hard gate)
+        run: python3 scripts/check_shared_questions.py
+
       # THE CATEGORY INDEX PAGES MATCH THEIR GENERATOR (v1.215.7). content/<Category>.md is rendered
       # from every leaf JSON in its category, but regeneration is keyed on the EDITED file, so a leaf
       # edit leaves its index page stale — and a stale page looks exactly like a fresh one
