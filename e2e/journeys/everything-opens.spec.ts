@@ -47,6 +47,9 @@ const WHITE_FAMILIES = new Set<string>(CUR.belts.find((b: W) => b.id === "white"
 /** Press a control the way a player does: scroll it into view if a player would have to, confirm the point is the control
  *  (never an overlay above it), then a real mouse click or a touch tap at that point. */
 async function press(page: Page, selector: string, what: string, touch: boolean) {
+  // PUX1: while an ask is open the list (the places' rows, its button, Belt lessons, More new cards, the details) waits behind ≡
+  // in the navigation; a target of the list not on screen then is reached the way a player reaches it, ≡ first
+  if (selector !== "[data-master-list]" && await page.locator("[data-master-dock]").isVisible() && !(await page.locator(selector).first().isVisible())) await press(page, "[data-master-list]", "≡, the list", touch)
   await page.locator(selector).first().scrollIntoViewIfNeeded()
   const at = await page.evaluate((sel) => {
     const el = document.querySelector(sel) as HTMLElement | null

@@ -696,8 +696,9 @@ card, the places you have been to, each opening the session (§8), "More new car
 the session's details. A corridor door, "Belt lessons" or the details fold opened before the plan lands, the day's goal
 met, or nothing to ask leave it on the list. Last rolls: the roll history. The brand leads back.
 THE NODE IN FOCUS, WITHOUT ITS ARTICLE (PUX1): one look, `_lookAt`: the camera at select's own framing (`rollCamTarget`),
-the node named and lit with every move it deals while the game is held. A Practice card being asked, "Show on the map"
-and a settled hover reach it; a press on an orb (select) stages, as before. A hover settles after 0.4 s at rest on one
+the node named and lit with every move it deals while the game is held. A Practice card being asked and a settled hover
+reach it; a press on an orb (select) stages, as before; "Show on the map" shares its state and keeps its wider framing
+(on a phone its tap rules are built on it). A hover settles after 0.4 s at rest on one
 orb, a mouse only, never over a running roll; after its flight hover waits for 24 px of movement; the pointer off the
 map for 0.7 s gives the look back (to the asked card's node while one is asked; else the camera stays).
 The view ids are `explore` · `history`; a request for `challenges` (or `collection`) opens Master the game

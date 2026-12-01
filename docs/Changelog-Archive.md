@@ -23618,7 +23618,7 @@ questions, which moved no rate). Mutants V1–V10 and V12–V18 are red there. V
 both of the reader's tests red. `tests/flow.test.mjs` 26/26. The e2e DSL's `knowsPlanMoves` marks every seated move at once
 (the value order never ran out of places with a move left).
 
-## v1.342.0 — Master the game opens on its first card; one look for the node in focus, reached by a card, a hover and "Show on the map" (PUX1, 1 Dec 2026)
+## v1.342.0 — Master the game opens on its first card; one look for the node in focus, reached by a card and a settled hover (PUX1, 1 Dec 2026)
 
 The owner, 1 December, on the page under the belt line: "should instead show the first card open ready to be solved, with
 card navigation buttons on the bottom there should only be space for the current and the next to peek after right? and it
@@ -23638,9 +23638,10 @@ The planner seat's plan row has an empty slot under the belt line (`data-master-
 
 **One look (`_lookAt`).** "Show this node on the map" had four answers: select (`rollFromPosition`: the roll framing,
 named, its hand ringed), hover (a name for 0.5 s), a Practice card (`locateNode`: a wider framing and a flare), "Show on
-the map" (`locateNode` + the hold + the name + the light). Now a card, "Show on the map" and a settled hover come through
-`_lookAt`: select's framing (`rollCamTarget`), the hold, the flare, `_shown` (named, and lit with its moves while the game
-is held). A look with a `by` outlives the 7 s hold and ends when the camera is released. A card's look is on the SIDE it
+the map" (`locateNode` + the hold + the name + the light). Now a card and a settled hover come through `_lookAt`: select's
+framing (`rollCamTarget`), the hold, the flare, `_shown` (named, and lit with its moves while the game is held). "Show on
+the map" shares `_shown` and keeps `locateNode`'s wider framing: moved to select's zoom it broke the phone's tap rules
+built on it (T7, L3-R1/R2: a pair's halves on one pixel, the press after a look decided by the name), so it stays, said. A look with a `by` outlives the 7 s hold and ends when the camera is released. A card's look is on the SIDE it
 asks about (`_seatMember`: the first frames named "Open Guard, top" for a bottom card). The hover's rules are
 `ngHoverLook`'s (settle 0.4 s, a mouse only, never over a running roll, deaf for 24 px after its own flight, 0.7 s off the
 map gives the look back). The cloze keeps its own framing (`ngClozeMap` fits the place AND its moves, pinned by its own

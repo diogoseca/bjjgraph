@@ -360,7 +360,7 @@ for (const touch of [true, false]) {
       const seats = await planSeats(page)
       expect(await openSeat(page), "the place asked for is the one open").toBe(seats[1])
       // PUX1: with a card open the place's row is not drawn (the list waits behind ≡): the card it opened is what is in view
-      const inView = await page.locator("[data-master-ask] [data-mini-deck]").first().evaluate((el) => {
+      const inView = await page.locator("[data-master-ask] [data-mini-deck]:visible").evaluate((el) => {
         const r = el.getBoundingClientRect(), l = el.closest(".ng-pane-drillhead + div")!.getBoundingClientRect()
         return r.height > 0 && r.top >= l.top - 1 && r.top <= l.bottom - 40
       })
@@ -961,7 +961,7 @@ test.describe("1440x900, mouse: the reader's findings 4 to 6 (L1-R1)", () => {
       expect(await openSeat(page), "the place asked for").toBe(seat)
       await expect(page.locator(`[data-master-row="${seat}"]`), "its row is marked").toHaveAttribute("data-on", "")
       // PUX1: with a card open the row is behind ≡; the card it opened is what is in view
-      await expect(page.locator("[data-master-ask] [data-mini-deck]").first(), "and its card in view").toBeInViewport()
+      await expect(page.locator("[data-master-ask] [data-mini-deck]:visible"), "and its card in view").toBeInViewport()
     })
   }
 

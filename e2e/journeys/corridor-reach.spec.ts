@@ -62,6 +62,9 @@ const PURPLE_U1 = "purple/" + BELT.purple.units[0].id
 /** A press the way a player makes it: the point under it is the control (or inside it), the control is shown, and the press
  *  is a real mouse click or a real touch tap at that point. The drawer re-renders in place, so the element is re-queried. */
 async function press(page: Page, selector: string, what: string, touch: boolean) {
+  // PUX1: while an ask is open the list (the corridor's shelf with it) waits behind ≡ in the navigation; a target of the list
+  // not on screen then is reached the way a player reaches it, ≡ first
+  if (selector !== "[data-master-list]" && await page.locator("[data-master-dock]").isVisible() && !(await page.locator(selector).first().isVisible())) await press(page, "[data-master-list]", "≡, the list", touch)
   for (let i = 0; ; i++) {
     try { await page.locator(selector).first().scrollIntoViewIfNeeded({ timeout: 3_000 }); break }
     catch (e) { if (i >= 4) throw e; await page.waitForTimeout(250) }
@@ -249,7 +252,9 @@ for (const touch of [false, true]) {
       // the plan lands first and Master the game opens its first card (its own scroll, `_scrollFocusedDeck`); the reading
       // position is set after that, without a wheel or a touch the app could read, so only a repaint could move it
       await expect.poll(() => page.evaluate(() => !!(window as W).__neural._session?.plan), { message: "premise: the plan has landed", timeout: 20_000 }).toBe(true)
-      await expect(page.locator("[data-practice-page] [data-mini-deck]").first(), "premise: the first card is open").toBeVisible({ timeout: 20_000 })
+      // (PUX1: the shelf is on the list, behind ≡, so what is open here is the list with its shelf, not the first card: the
+      // card's own scroll, `_scrollFocusedDeck`, ran when it opened on arrival, before ≡)
+      await expect(page.locator('[data-master-belts][aria-expanded="true"]'), "premise: the list shows, its shelf unfolded").toBeVisible({ timeout: 20_000 })
       await page.evaluate(() => new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(() => setTimeout(r, 300)))))
       const at = await page.evaluate(() => { const l = (window as W).__neural.drillListRef.current; l.scrollTop = 1200; return l.scrollTop })
       expect(at, "premise: the page scrolls to 1,200 px").toBe(1200)

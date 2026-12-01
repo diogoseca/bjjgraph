@@ -1013,18 +1013,23 @@ class Component extends DCLogic {
       this.setDeckOpen(false);
       if (held) { this._lookAutoPaused = true; this.fx("look_held", {}); }
     }
-    this._lookAt(i, 0, rid);
+    // "Show on the map" keeps its own, wider framing (`locateNode`), not the look's (PUX1): on a phone a pair's two halves
+    // are drawn on one pixel at this zoom, and the press after a look is decided by the name (T7, L3-R1/R2, pinned by
+    // last-rolls-places.spec.ts); it shares the look's state, `_shown`, as before
+    this.locateNode(i); this.holdCamera();
+    this._shown = { i, t: this._camHoldTarget, rid, phone: this.isMobile() };   // `rid`: the Last rolls row it was shown from (S1-R1, `_shownNode`); `phone`: begun on a phone (S2-R1)
   }
   /**
    * ONE NODE IN FOCUS, WITHOUT ITS ARTICLE (PUX1; the owner, 1 Dec 2026: "whatever technique is open, just not with the article,
    * which is equivalent to navigating the graph and hovering it"). The question "show this node on the map" had FOUR answers
    * (CLAUDE.md §6.5): select (`rollFromPosition`: the roll framing, named, its hand ringed), hover (a name for 0.5 s and
    * nothing else), a Practice card (`locateNode`: a wider framing, a flare, no name) and "Show on the map" (`locateNode`, the
-   * 7 s hold, the name, the light). Now three of them come HERE and the fourth, select, frames through the same call: the
-   * camera at select's own framing (`rollCamTarget`, the zoom you get by pressing the orb), the 7 s hold, the flare, and
-   * `_shown`, which names it on the map and lights its pair and every move it deals while the game is held (`_lightOf`).
+   * 7 s hold, the name, the light). Now a Practice card and a settled hover come HERE, and select frames through the same
+   * call: the camera at select's own framing (`rollCamTarget`, the zoom you get by pressing the orb), the 7 s hold, the
+   * flare, and `_shown`, which names it on the map and lights its pair and every move it deals while the game is held
+   * (`_lightOf`). "Show on the map" shares `_shown` and keeps its wider framing (`_showPlace`, why there).
    * It never stages, never opens the article, never touches the roll, the hand or the session.
-   * `by`: 0 "Show on the map" (Last rolls; lives as long as its hold, as before), 1 a Practice card being asked (lives while the
+   * `by`: 1 a Practice card being asked (lives while the
    * session's page is shown), 2 a settled hover (master-list.src.js, `ngHoverLook`, which owns its rules). A look with a `by`
    * outlives the 7 s hold and ends when the camera is released (a pan, a pinch, the wheel, any other flight: `releaseCamera`).
    * `rid`: the Last rolls row it was shown from (S1-R1, `_shownNode`); `phone`: begun on a phone (S2-R1).
