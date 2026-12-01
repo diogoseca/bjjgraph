@@ -120,3 +120,10 @@ export function guardFixture(dir, day = ORDER_DAY) {
   light.forEach((dk, i) => { srs[dk] = { [oldest[i]]: [day - 200, 7, day - 207] }; stage[dk] = { [oldest[i]]: 1 }; });
   return { day, heavy, light, oldest, blob: { v: 2, srs, stage } };
 }
+
+/** fix-plan-warmup: a player with ONE card answered (yesterday, due in two days) and nothing due, so Master the game reaches
+ *  NEW material and the plan's value warms up after the frame. The card: the first of the heaviest position deck's own. */
+export function newMaterialFixture(dir, day = ORDER_DAY) {
+  const f = orderFixture(dir, day), deck = f.heavy[0], h = Object.keys(f.blob.srs[deck])[0];
+  return { day, deck, blob: { v: 2, srs: { [deck]: { [h]: [day + 2, 3, day - 1] } }, stage: { [deck]: { [h]: 1 } } } };
+}

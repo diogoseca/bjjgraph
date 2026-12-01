@@ -470,6 +470,8 @@ test("lazy: no plan solves in the call that asked; the value is priced after, on
   const p2 = await settled(a), c2 = C();
   assert.equal(p2.value.status, "ok");
   assert.ok(c2.solves > c1.solves && c2.warmed === c1.warmed + 1, "the warm-up priced it, once");
+  // in slices (fix-plan-warmup): the walk and FLOW's plies a few milliseconds a task, never the warm-up whole
+  assert.ok(c2.slices - c1.slices > 1, `the warm-up ran in ${c2.slices - c1.slices} tasks`);
   a._knowledgeRevision = (a._knowledgeRevision || 0) + 1;   // asked again, nothing learned: the same mastery
   const p3 = a.planSummary(), c3 = C();
   assert.equal(p3.value.status, "ok", "reused");

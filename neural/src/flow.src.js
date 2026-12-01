@@ -345,7 +345,14 @@ function ngFlowOppD(m, a) { return a.ddeck >= 0 && a.p0 - m[a.ddeck] > Math.min(
  * drill, so no personal policy is applied on their turn — except a finish of theirs, which your
  * defence of it lowers (ngFlowOppP, v1.340.0).
  */
-export function ngFlowBackward(K, m, lam, H, pi, keepAB) {
+export function ngFlowBackward(K, m, lam, H, pi, keepAB) { return ngFlowRun(ngFlowBackwardSteps(K, m, lam, H, pi, keepAB)); }
+// THE SOLVE IN SLICES (the orchestrator's fix-plan-warmup: a 4x-slowed phone ran the plan's value as tasks of 0.24-1.2 s, and a
+// tap waited for each). The backward pass and the adjoint are GENERATORS that yield after every ply; the sync names above and
+// below drive them straight through (`ngFlowRun`), so the weak spots and every other caller run one implementation, unchanged.
+// Only the plan's warm-up (practice-queue.src.js, `ngPqWarm`) steps them, a few plies a task. Pinned by
+// e2e/journeys/practice-order.spec.ts ("the value warms up in slices…") and tests/plan_blend.test.mjs.
+export function ngFlowRun(g) { let r; while (!(r = g.next()).done); return r.value; }
+function* ngFlowBackwardSteps(K, m, lam, H, pi, keepAB) {
   const n = K.n, P = pi || K.att;
   let Vw = new Float64Array(n), Vl = new Float64Array(n);
   let Uw = new Float64Array(n), Ul = new Float64Array(n);
@@ -414,6 +421,7 @@ export function ngFlowBackward(K, m, lam, H, pi, keepAB) {
     }
     Vw = nVw; Vl = nVl;
     if (keepAB) AB.push(abPly);
+    yield ply;
   }
   return { Vw: Vw, Vl: Vl, Uw: Uw, Ul: Ul, AB: AB, VS: VS };
 }
@@ -438,9 +446,11 @@ export function ngFlowV0(K, m, lam, H, pi, d0) {
  * horizon) AND from rho_V[ply+1] (hand-over, the previous iteration), so rho_V at a ply must be
  * distributed BEFORE rho_U at that same ply is read.
  */
-export function ngFlowAdjoint(K, m, lam, H, pi, d0) {
+export function ngFlowAdjoint(K, m, lam, H, pi, d0) { return ngFlowRun(ngFlowAdjointSteps(K, m, lam, H, pi, d0)); }
+// (a `const`, not `function*`: every export-strip in the build and the harnesses reads `export function `, a space after it)
+export const ngFlowAdjointSteps = function* (K, m, lam, H, pi, d0) {
   const n = K.n, P = pi || K.att;
-  const bk = ngFlowBackward(K, m, lam, H, P, true);
+  const bk = yield* ngFlowBackwardSteps(K, m, lam, H, P, true);
   let V0 = 0;
   const d = [];
   for (let i = 0; i < n; i++) { d.push(d0 ? d0[i] : 1 / n); V0 += d[i] * (bk.Vw[i] - lam * bk.Vl[i]); }
@@ -507,9 +517,10 @@ export function ngFlowAdjoint(K, m, lam, H, pi, d0) {
         if (dp) grad[a.ddeck] += w * dv * dp;
       }
     }
+    yield ply;
   }
   return { grad: grad, V0: V0, rhoV: rhoV };
-}
+};
 
 /**
  * The FINITE gain for one deck: V0 with it at the drill cap, minus V0 now.
