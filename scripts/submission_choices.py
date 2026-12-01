@@ -22,7 +22,7 @@ def short_response(action):
     return text[:1].upper() + text[1:]
 
 
-ESCAPE_ID = re.compile(r"^[0-9a-f]{8}$")
+ESCAPE_ID = re.compile(r"^[0-9a-f]{8}\Z")   # `\Z`, never `$`: "<id>\n" must not pass, as the app's regex refuses it (EKEY1-R1, M1)
 
 
 def escape_k(row, label, name):
@@ -33,9 +33,11 @@ def escape_k(row, label, name):
     so its LABEL changes writes `id: <the key of the label it replaces>` once (scripts/check_card_keys.py fails a reworded
     label without it), and the id never changes after: the card keeps its rows.
     Returns the wire's `k`: the id, only when it differs from the label's hash (so with no ids every choice, every
-    submission-details file and every MDP part is byte-identical to before), else None. NEVER `id` on the wire: the MDP
+    submission-details file and every MDP part is byte-identical to before), else None. NEVER `id` on a CHOICE: the MDP
     producer reads a choice's `id` as its defense id (scripts/_mdp_mechanics.py `response_identity`) while the app's host
-    hashes the choice (neural/src/mdp-identity.src.js `ngMdpDefenseId`), so the two would stop agreeing.
+    hashes the choice (neural/src/mdp-identity.src.js `ngMdpDefenseId`), so the two would stop agreeing. (The authored
+    option row itself rides in that file's `details`, its `id` with it; both MDP sides hash a detail whole and nothing
+    reads `detail.id`: the PR #483 read, M6.)
     The hash is the emitter's own (`_neural_content.fnv1a32`), imported only when an id is present: with none this module
     imports what it always did."""
     eid = row.get("id") if isinstance(row, dict) else None

@@ -26,6 +26,17 @@ previous commit; scripts/ci-local.sh replays it against the merge-base with orig
 Mutants (tests/card_keys_gate.test.mjs runs this file on fixture trees; each red there): the id check dropped from
 `array_faults`; step 1 (the same answer) dropped from `pair_changes`; the zero-compared floor removed.
 
+3. THE ESCAPE CARDS (EKEY1, v1.323.0; `check_escapes`): every submission's escape cards, compiled at the base and here, each
+   side by its OWN scripts/submission_choices.py, and paired by `pair_escapes`: kept by key; the same label with another
+   key fails (an id dropped or changed); an authored id must be a key the submission's escapes held at the base or the
+   escape's own label hash (a new escape declaring itself), so a wrong first id and an id changed on a later rewording
+   fail (the PR #483 read, F2); and a card gone with a card at its destination that carries no id fails closed, naming
+   both ways out (F1: until then an option inserted or deleted before a rewording sharing a destination passed, and 821
+   of the 1,049 escapes share one). A clipped card's `escape_clips` row must follow its rename. STILL PASSES, knowingly:
+   a rewording that also moves the card to another destination (read as one card deleted and another added), and a
+   renamed submission (a new state: the ordinals' rule, not this key's).
+   Mutants (tests/escape_keys_gate.test.mjs; each red there, named in the archive's v1.323.0 entry).
+
 BEFORE THE FIRST ID (CARD1 slice 4, the first content `id`; none of this is built yet: the PR #469 read measured each case,
 its report's F2, F4, F5 and F6). Content carries no id today, so these gaps cost no player anything yet.
   · THE ID RULE IS MISSING. A card's id must be its own key at the base, or a key no other card in the corpus holds. Today
@@ -113,7 +124,14 @@ for p in sorted((root / "content/Submissions").rglob("*.json")):
     rows = dfn.get("escape_clips") if isinstance(dfn.get("escape_clips"), list) else []
     clips = [r.get("escape") for r in rows if isinstance(r, dict)]
     try:
-        out[d["name"]] = {"file": rel, "choices": compile_defenses(d, None, cat), "clips": clips}
+        ch = compile_defenses(d, None, cat)
+        over = cat["defense_overrides"].get(d["name"])
+        opts = dfn.get("defensive_options") if isinstance(dfn.get("defensive_options"), list) else []
+        for i, c in enumerate(ch):
+            row = over[i] if over is not None and i < len(over) else (opts[c["detail"]] if isinstance(c.get("detail"), int) and c["detail"] < len(opts) else None)
+            if isinstance(row, dict) and "id" in row:
+                c = ch[i] = dict(c, _aid=row["id"])   # the authored id, for the gate's id rule (never on the wire)
+        out[d["name"]] = {"file": rel, "choices": ch, "clips": clips}
     except Exception as e:
         out[d["name"]] = {"file": rel, "error": str(e), "clips": clips}
 print(json.dumps(out))
@@ -140,16 +158,29 @@ def _compile_escapes(tree: Path) -> dict | str:
         return "its output was not JSON"
 
 
+def _similar(a: str, b: str) -> float:
+    import difflib
+    return difflib.SequenceMatcher(None, a.lower(), b.lower()).ratio()
+
+
 def pair_escapes(old: list, new: list) -> dict:
-    """Pair one submission's escape cards before and after an edit (the same shape as `pair_changes` for cards).
+    """Pair one submission's escape cards before and after an edit, and say which change takes a card's rows away.
     A card is the same card when its KEY is unchanged (a reworded label that carries its id keeps it). Of the cards left:
-      0. the same label, another key: its id was dropped or changed (`faults`);
-      1. the same authored row (`detail`, the option's index; an override's place in its list) and the same destination,
-         the new card carrying no id: its label was reworded without its id (`faults`);
-      2. the same destination, one card on each side left with it, the new one carrying no id: the same (`faults`).
-    A new card carrying an id of its own (a `k`) declares itself another card and is never paired by 1 or 2. What is left
-    is a card deleted or added: both allowed, and counted. Returns {compared, kept, reworded, deleted, added, faults,
-    renamed: [(old, new)] (kept by its key, its label changed)}."""
+      0. THE SAME LABEL, another key: its id was dropped or changed;
+      1. THE ID RULE (EKEY1-R1, the PR #483 read, F2): an authored id (`_aid`) is either a key this submission's escapes
+         held at the base (a rewording keeps the key the card has always had: its first id is its key at the base, and
+         an id never changes after) or the escape's OWN label hash (a new escape declaring itself, which changes no
+         byte on the wire). Any other id orphans the card it rewords, the first time (a wrong id) or a later time (an
+         id replaced by the hash of the label it just replaced, as the template's old sentence could be read): a fault;
+      2. FAIL CLOSED BY DESTINATION (EKEY1-R1, F1): a card gone at the base and a card at the same destination that
+         carries no id (or, when the gone card carried one, any card there) is a rewording the gate cannot tell from a
+         replacement, so it FAILS and names both ways out. Until R1 this paired by the option's absolute index and by a
+         destination held once on each side; 821 of the 1,049 escapes share a destination with a sibling, so an option
+         inserted, deleted or moved before a reworded one passed. Within a destination, the cards pair by the closest
+         label, so a reordered list names each card's own id.
+    What is left is a card deleted, or a card added: both allowed, and counted. Returns {compared, kept, reworded,
+    deleted, added, faults: [sentence], renamed: [(old, new)] (kept by its key, its label changed)}."""
+    from _neural_content import fnv1a32
     used = [False] * len(new)
     nkeys: dict[str, list[int]] = {}
     for j, c in enumerate(new):
@@ -163,27 +194,55 @@ def pair_escapes(old: list, new: list) -> dict:
         used[j] = True
         if new[j]["label"] != oc["label"]:
             renamed.append((oc, new[j]))
-    place = lambda c, i: (c.get("detail", i), c.get("to"))
+    kept = len(old) - len(left)
     faults = []
-    steps = ((lambda i, j: new[j]["label"] == old[i]["label"], lambda j: True, "its id was dropped or changed"),
-             (lambda i, j: place(new[j], j) == place(old[i], i), lambda j: "k" not in new[j],
-              "its label was reworded without its id"),
-             (lambda i, j: new[j].get("to") == old[i].get("to")
-              and sum(1 for ii in left if old[ii].get("to") == old[i].get("to")) == 1
-              and sum(1 for jj in range(len(new)) if not used[jj] and "k" not in new[jj] and new[jj].get("to") == old[i].get("to")) == 1,
-              lambda j: "k" not in new[j], "its label was reworded without its id"))
-    for rule, may, why in steps:
-        rest = []
-        for i in left:
-            j = next((j for j in range(len(new)) if not used[j] and may(j) and rule(i, j)), None)
-            if j is None:
-                rest.append(i)
-                continue
-            used[j] = True
-            faults.append((old[i], new[j], why))
-        left = rest
-    return {"compared": len(old), "kept": len(old) - len(left) - len(faults), "reworded": len(renamed),
-            "deleted": len(left), "added": sum(1 for u in used if not u), "faults": faults, "renamed": renamed}
+    own = lambda c: fnv1a32(c["label"])
+    # 0. the same label, another key
+    for i in list(left):
+        j = next((j for j in range(len(new)) if not used[j] and new[j]["label"] == old[i]["label"]), None)
+        if j is not None:
+            used[j] = True; left.remove(i)
+            faults.append(f"its id was dropped or changed: {old[i]['label']!r} keeps its key: write \"id\": \"{_escape_key(old[i])}\"")
+    # 1. the id rule
+    base_keys = {_escape_key(c) for c in old}
+    for j, c in enumerate(new):
+        aid = c.get("_aid")
+        if used[j] or aid is None or aid in base_keys or aid == own(c):
+            continue
+        near = [i for i in left if old[i].get("to") == c.get("to")] or left
+        i = max(near, key=lambda i: _similar(old[i]["label"], c["label"]), default=None)
+        used[j] = True
+        if i is None:
+            faults.append(f"{c['label']!r} carries the id {aid}, which no escape of this submission held at the base and which is "
+                          f"not its own label's hash: a new escape writes \"id\": \"{own(c)}\" or none")
+        else:
+            left.remove(i)
+            faults.append(f"{c['label']!r} carries the id {aid}, which is neither a key this submission's escapes held at the base "
+                          f"nor its own label's hash: an id is the key the card has always had and never changes; if it rewords "
+                          f"{old[i]['label']!r}, write \"id\": \"{_escape_key(old[i])}\"")
+    # 2. fail closed by destination: every leftover old card meets the leftover new cards at its destination, closest first
+    pairs = []
+    for i in left:
+        keyed = "k" in old[i]
+        for j in range(len(new)):
+            if not used[j] and new[j].get("to") == old[i].get("to") and (keyed or new[j].get("_aid") is None):
+                pairs.append((_similar(old[i]["label"], new[j]["label"]), -i, -j, i, j))
+    taken_i = set()
+    for _r, _a, _b, i, j in sorted(pairs, reverse=True):
+        if i in taken_i or used[j]:
+            continue
+        taken_i.add(i); used[j] = True
+        oc, nc = old[i], new[j]
+        if "k" in oc:
+            faults.append(f"{oc['label']!r} carried the id {oc['k']} and is gone, and {nc['label']!r} appeared at its destination "
+                          f"({oc.get('to')}): an id never changes; if it is that escape reworded, write \"id\": \"{oc['k']}\"")
+        else:
+            faults.append(f"its label was reworded without its id, or it was replaced: {oc['label']!r} is gone and {nc['label']!r} "
+                          f"appeared at the same destination ({oc.get('to')}) with no id. If it is that escape reworded, write "
+                          f"\"id\": \"{_escape_key(oc)}\"; if it is a new escape, write its own label's hash, \"id\": \"{own(nc)}\"")
+    left = [i for i in left if i not in taken_i]
+    return {"compared": len(old), "kept": kept, "reworded": len(renamed), "deleted": len(left),
+            "added": sum(1 for u in used if not u), "faults": faults, "renamed": renamed}
 
 
 def check_escapes(root: Path, base: str | None, faults: list) -> bool:
@@ -243,10 +302,8 @@ def check_escapes(root: Path, base: str | None, faults: list) -> bool:
         subs += 1
         r = pair_escapes(was["choices"], now["choices"])
         compared += r["compared"]; kept += r["kept"]; reworded += r["reworded"]; removed += r["deleted"]; added += r["added"]
-        for oc, nc, why in r["faults"]:
-            faults.append(f"{now['file']} escapes: {why}: {oc['label']!r} -> {nc['label']!r}; write \"id\": "
-                          f"\"{_escape_key(oc)}\" on that defensive option (or, if it is a new escape that replaced a "
-                          "deleted one, an id of its own)")
+        for why in r["faults"]:
+            faults.append(f"{now['file']} escapes: {why}")
         for oc, nc in r["renamed"]:
             if oc["label"] in was["clips"] and nc["label"] not in now["clips"]:
                 faults.append(f"{now['file']} escapes: {oc['label']!r} was reworded to {nc['label']!r} with its id, but "
@@ -367,6 +424,9 @@ def check(root: Path, base: str | None) -> int:
             return 1
 
     if not check_escapes(root, base, faults):
+        # the faults found before it stopped still print (EKEY1-R1, the PR #483 read, M5): the exit code alone named none
+        for line in faults[:60]:
+            print("  · " + line)
         return 1
 
     if faults:

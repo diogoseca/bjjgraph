@@ -11,5 +11,5 @@ test("the content bot puts back every existing escape card label the model chang
     encoding: "utf8",
   });
   assert.equal(result.status, 0, result.stdout + result.stderr);
-  assert.match(result.stderr, /Ran 7 tests/, "premise: all seven cases ran");
+  assert.match(result.stderr, /Ran 11 tests/, "premise: all eleven cases ran (seven, and four from the PR #483 read)");
 });

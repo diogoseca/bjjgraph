@@ -3,18 +3,25 @@
 // imports): a base commit, then an edit in the working tree, then the gate.
 // A player's answers on an escape card are filed under "e" + the escape's key: its `k` (an authored `id` that differs from
 // the label's hash) or else the hash of its printed label, which `short_response` clips from the option's `action`.
-//   · a label reworded without its id FAILS and names the id to write; with `id: <the old label's hash>` it passes, and the
-//     card counts as reworded with its id;
+//   · a label reworded without its id FAILS and names both ways out (the old key; or, for a new escape, its own label's
+//     hash); with `id: <the old label's hash>` it passes, and the card counts as reworded with its id;
+//   · FAIL CLOSED BY DESTINATION (the PR #483 read, F1): an option inserted, deleted or moved before a rewording among a
+//     shared destination (821 of the 1,049 escapes share one) fails, and a reordered list names each card's own id;
+//   · THE ID RULE (F2): an id is a key the submission's escapes held at the base, or the escape's own label hash; a wrong
+//     first id and an id changed or dropped on a later rewording FAIL; reworded again with the id kept, or back, passes;
 //   · a reworded card's clip row must follow its label (renamed in the same edit); left behind or deleted, it FAILS;
-//   · an id dropped or changed on an unchanged label FAILS;
 //   · a change to `short_response` ITSELF, which re-keys every card, FAILS: each side is compiled by its own code;
-//   · a new escape with an id of its own in a deleted one's place passes; an escape added or deleted passes, counted;
-//   · the emitter's refusals reach the gate: a malformed id, two escapes under one key;
+//   · a new escape declaring itself (its own label's hash) in a deleted one's place passes; added or deleted alone passes;
+//   · the emitter's refusals reach the gate: a malformed id (one ending in a newline too, M1), two escapes under one key;
+//   · an override row (a label authored in neural/submission-states.json) is gated as an option is;
 //   · ABSENCE IS NEVER A PASS: submission records with no code to compile them, a base without that code, no escape card
-//     compiled at all: each FAILS. A tree with neither (the card half's own fixtures) is skipped, and says so.
-// MUTANTS (each red here, named in the archive's v1.323.0 entry): the base compiled by the working tree's code → "short_response";
-// step 1 (the same row and destination) removed from `pair_escapes` → "reworded without its id"; step 0 (the same label)
-// removed → "an id dropped"; the clip-follow check removed → "the clip row"; the zero floor removed → "nothing compiled".
+//     compiled at all, nothing compared against the base: each FAILS. A tree with neither (the card half's own fixtures)
+//     is skipped, and says so.
+// MUTANTS (each alone, each red here, named in the archive's v1.323.0 entry, 21 with the app's, the emitter's and the
+// bot's): the base compiled by the working tree's code → "short_response"; step 0 (the same label) removed → "an id
+// dropped"; the id rule removed → "F2"; the destination step removed → "F1", "reworded without its id"; the clip-follow
+// check removed → "the clip row"; the compile floor and the compared floor removed → "absence"; the escape pattern back
+// to `$` → "a newline".
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { mkdtempSync, mkdirSync, writeFileSync, readFileSync, readdirSync, rmSync, copyFileSync } from "node:fs";
@@ -44,14 +51,15 @@ const card = (i) => ({ question: `What does the fixture card number ${i} ask?`, 
 
 /** a repository whose base holds the escape code, `base` (a submission record) and one card file; the working tree then
  *  holds `edit(clone of base)` (null: the record removed) and, with `code`, an edited submission_choices.py */
-function run(edit, { base = sub(), args = ["--baseline-ref", "HEAD"], code = null, withCode = true, baseCode = true } = {}) {
+function run(edit, { base = sub(), args = ["--baseline-ref", "HEAD"], code = null, withCode = true, baseCode = true, states = { defense_overrides: {} }, editStates = null, extra = {} } = {}) {
   const dir = mkdtempSync(join(tmpdir(), "escape-keys-"));
   try {
     const git = (...a) => { const r = spawnSync("git", a, { cwd: dir, env: ENV, encoding: "utf8" }); assert.equal(r.status, 0, r.stderr); return r; };
     git("init", "-q");
     for (const d of ["scripts", "neural", "content/Submissions", "content/Positions"]) mkdirSync(join(dir, d), { recursive: true });
     if (baseCode) for (const f of CODE) copyFileSync(join(ROOT, f), join(dir, f));
-    writeFileSync(join(dir, "neural/submission-states.json"), JSON.stringify({ defense_overrides: {} }));
+    writeFileSync(join(dir, "neural/submission-states.json"), JSON.stringify(states));
+    for (const [f, rec] of Object.entries(extra)) writeFileSync(join(dir, f), JSON.stringify(rec, null, 2));
     writeFileSync(join(dir, CARDS), JSON.stringify({ name: "Fixture", flashcards: [card(1), card(2)] }));
     if (base) writeFileSync(join(dir, SUB), JSON.stringify(base, null, 2));
     git("add", "-A"); git("commit", "-q", "-m", "base");
@@ -63,6 +71,7 @@ function run(edit, { base = sub(), args = ["--baseline-ref", "HEAD"], code = nul
       else writeFileSync(join(dir, SUB), JSON.stringify(now, null, 2));
     }
     if (code) { const p = join(dir, "scripts/submission_choices.py"); writeFileSync(p, code(readFileSync(p, "utf8"))); }
+    if (editStates) writeFileSync(join(dir, "neural/submission-states.json"), JSON.stringify(editStates(JSON.parse(JSON.stringify(states)))));
     const r = spawnSync("python3", ["-B", GATE, "--root", dir, ...args], { cwd: ROOT, encoding: "utf8" });
     return { status: r.status, out: r.stdout + r.stderr };
   } finally { rmSync(dir, { recursive: true, force: true }); }
@@ -80,13 +89,13 @@ test("unchanged: every escape compiled by its own code, compared and kept (a pos
 
 test("a label reworded without its id fails and names the id; with it (and its clip row renamed), it passes", () => {
   const r = run((d) => reword(d, 1, "Bridge high and roll over"));
-  fail(r, /its label was reworded without its id: 'Bridge and roll' -> 'Bridge high and roll over'/, "reworded");
+  fail(r, /its label was reworded without its id, or it was replaced: 'Bridge and roll' is gone and 'Bridge high and roll over' appeared/, "reworded");
   assert.ok(r.out.includes(`"id": "${H("Bridge and roll")}"`), "the message names the id to write");
-  // TWO cards to one destination (both lead to Mount/Top) reworded at once: only their own rows (step 1) pair them; by
-  // destination alone (step 2) neither is unique, and both would pass as one card deleted and one added
+  assert.ok(r.out.includes(`"id": "${H("Bridge high and roll over")}"`), "and the way to declare a new escape: its own label's hash");
+  // TWO cards to one destination (both lead to Mount/Top) reworded at once: each is named with its OWN key (the closest label)
   const both = run((d) => { reword(d, 0, "Frame on the far hip by turning in"); return reword(d, 2, "Hand fight late, then frame"); });
-  fail(both, /its label was reworded without its id: 'Hand fight first' -> 'Hand fight late, then frame'/, "two reworded, one destination");
-  assert.match(both.out, /its label was reworded without its id: 'Frame on the hip' -> 'Frame on the far hip'/, "and the other one");
+  fail(both, new RegExp(`'Hand fight first' is gone and 'Hand fight late, then frame' appeared[^\\n]*"id": "${H("Hand fight first")}"`), "two reworded, one destination");
+  assert.match(both.out, new RegExp(`'Frame on the hip' is gone and 'Frame on the far hip' appeared[^\\n]*"id": "${H("Frame on the hip")}"`), "and the other, with its own id");
   const ok = run((d) => { reword(d, 1, "Bridge high and roll over"); d.defender.defensive_options[1].id = H("Bridge and roll"); return d; });
   pass(ok, "reworded with its id");
   assert.match(ok.out, /3 kept by their key, 1 of them reworded with their id/);
@@ -96,6 +105,43 @@ test("a label reworded without its id fails and names the id; with it (and its c
     d.defender.escape_clips[0].escape = "Frame on the far hip"; return d;
   });
   pass(clipped, "a clipped card reworded with its id, its clip row renamed with it");
+});
+
+test("F1 (the PR #483 read): an option inserted, deleted or moved before a rewording sharing a destination still fails", () => {
+  // C2: a new option inserted FIRST (every index shifts), and the third (Mount/Top, shared) reworded with no id
+  const c2 = run((d) => { reword(d, 2, "Hand fight late, then frame"); d.defender.defensive_options.unshift(opt("Turn to your knees", "Mount/Top")); return d; });
+  fail(c2, new RegExp(`'Hand fight first' is gone and 'Hand fight late, then frame' appeared[^\\n]*"id": "${H("Hand fight first")}"`), "inserted first, a shared-destination escape reworded");
+  assert.doesNotMatch(c2.out, /'Turn to your knees' appeared/, "the inserted option is counted as added, never named for another card's id");
+  // I: one Mount/Top option deleted, the other reworded with no id
+  fail(run((d) => { reword(d, 2, "Hand fight late, then frame"); d.defender.defensive_options.splice(0, 1); d.defender.escape_clips = []; return d; }),
+    /'Hand fight first' is gone and 'Hand fight late, then frame' appeared/, "one of a shared destination deleted, the other reworded");
+  // C: reversed, and both Mount/Top cards reworded: each named with its own key
+  const c = run((d) => { reword(d, 0, "Frame on the far hip by turning in"); reword(d, 2, "Hand fight late, then frame"); d.defender.escape_clips[0].escape = "Frame on the far hip"; d.defender.defensive_options.reverse(); return d; });
+  fail(c, new RegExp(`'Frame on the hip' is gone and 'Frame on the far hip' appeared[^\\n]*"id": "${H("Frame on the hip")}"`), "reordered: the right id for each");
+  // the controls: an option added or deleted alone passes
+  pass(run((d) => { d.defender.defensive_options.unshift(opt("Turn to your knees", "Mount/Top")); return d; }), "inserted first, nothing reworded");
+  pass(run((d) => { d.defender.defensive_options.splice(2, 1); return d; }), "one of a shared destination deleted, nothing reworded");
+});
+
+test("F2 (the PR #483 read): an id is the card's key at the base and never changes; a wrong or changed id fails", () => {
+  // A: a first rewording with a WRONG id
+  fail(run((d) => { reword(d, 1, "Bridge high and roll over"); d.defender.defensive_options[1].id = "12345678"; return d; }),
+    new RegExp(`carries the id 12345678, which is neither a key this submission's escapes held at the base[^\\n]*"id": "${H("Bridge and roll")}"`), "a wrong first id");
+  // B: reworded twice, the id replaced by the hash of the label the second rewording replaces
+  const base = sub(); Object.assign(base.defender.defensive_options[1], { action: "Bridge high and roll over", id: H("Bridge and roll") });
+  fail(run((d) => { reword(d, 1, "Bridge, then roll to your knees"); d.defender.defensive_options[1].id = H("Bridge high and roll over"); return d; }, { base }),
+    new RegExp(`carries the id ${H("Bridge high and roll over")}[^\\n]*"id": "${H("Bridge and roll")}"`), "an id changed on a later rewording");
+  // B'': the id dropped on a later rewording
+  fail(run((d) => { reword(d, 1, "Bridge, then roll to your knees"); delete d.defender.defensive_options[1].id; return d; }, { base }),
+    /carried the id [0-9a-f]{8} and is gone[^\n]*an id never changes/, "an id dropped on a later rewording");
+  // the controls: reworded again with the id kept; reworded back to its first label with the id kept
+  pass(run((d) => reword(d, 1, "Bridge, then roll to your knees"), { base }), "reworded twice, the id kept");
+  pass(run((d) => reword(d, 1, "Bridge and roll"), { base }), "reworded back to its first label, the id kept");
+});
+
+test("an id ending in a newline is refused (Python's $ matched before it; the app's pattern does not)", () => {
+  fail(run((d) => { reword(d, 1, "Bridge high and roll over"); d.defender.defensive_options[1].id = H("Bridge and roll") + "\n"; return d; }),
+    /is not 8 lowercase hex digits/, "an escape id with a trailing newline");
 });
 
 test("the clip row must follow a reworded label: left behind or deleted, it fails", () => {
@@ -113,7 +159,7 @@ test("an id dropped or changed on an unchanged label fails", () => {
 
 test("a change to short_response itself re-keys every card: it fails, each side compiled by its own code", () => {
   const r = run((d) => d, { code: (t) => t.replace('return text[:1].upper() + text[1:]', 'return text.upper()') });
-  fail(r, /its label was reworded without its id: 'Frame on the hip' -> 'FRAME ON THE HIP'/, "short_response");
+  fail(r, /its label was reworded without its id, or it was replaced: 'Frame on the hip' is gone and 'FRAME ON THE HIP' appeared/, "short_response");
   assert.equal((r.out.match(/reworded without its id/g) || []).length, 3, "all three cards named");
 });
 
@@ -122,10 +168,12 @@ test("added, deleted, and a new escape with an id of its own in a deleted one's 
   pass(add, "added"); assert.match(add.out, /0 deleted, 1 added/);
   const del = run((d) => { d.defender.defensive_options.splice(2, 1); return d; });
   pass(del, "deleted"); assert.match(del.out, /1 deleted, 0 added/);
-  const own = run((d) => { d.defender.defensive_options[2] = opt("Shrimp out to the knees", "Mount/Top", { id: "0badc0de" }); return d; });
-  pass(own, "a new escape with an id of its own");
+  const own = run((d) => { d.defender.defensive_options[2] = opt("Shrimp out to the knees", "Mount/Top", { id: H("Shrimp out to the knees") }); return d; });
+  pass(own, "a new escape declaring itself: its own label's hash as its id (no byte on the wire moves)");
   fail(run((d) => { d.defender.defensive_options[2] = opt("Shrimp out to the knees", "Mount/Top"); return d; }),
-    /its label was reworded without its id/, "the same replacement without an id reads as a rewording (its way out: an id of its own)");
+    /its label was reworded without its id, or it was replaced/, "the same replacement without an id reads as a rewording (its way out: its own label's hash)");
+  fail(run((d) => { d.defender.defensive_options[2] = opt("Shrimp out to the knees", "Mount/Top", { id: "0badc0de" }); return d; }),
+    /carries the id 0badc0de, which is neither/, "any other id is refused: a new escape needs none but its own label's hash");
 });
 
 test("the emitter's refusals reach the gate: a malformed id, two escapes under one key", () => {
@@ -139,9 +187,22 @@ test("absence is never a pass: records without the code, a base without it, noth
   fail(run((d) => d, { baseCode: false }), /holds no scripts\/submission_choices\.py/, "a base without the code");
   const family = { name: "Fixture Family", is_family: true };
   fail(run((d) => d, { base: family, args: [] }), /no escape card was compiled/, "nothing compiled");
+  // compiled at the head, but nothing to compare at the base (the base holds no escape card): the compared floor
+  const famBase = { name: "Fixture Family", is_family: true };
+  fail(run(() => sub(), { base: famBase }), /no escape card was compared against the base/, "nothing compared");
   const none = run(null, { base: null, withCode: false, baseCode: false, args: [] });
   pass(none, "no records and no code: the card half's fixtures");
   assert.match(none.out, /escape keys: skipped/);
+});
+
+test("an override row (a label authored in neural/submission-states.json) is gated as an option is", () => {
+  const states = { defense_overrides: { "Override Choke": [{ label: "Posture up", to: "open-guard/top", action: "Recover posture." }, { label: "Stack escape", to: "half-guard/top" }] } };
+  const extra = { "content/Submissions/Override Choke.json": { name: "Override Choke", outcomes: [{ to: "game-over", probability: { gi: 50, nogi: 50 }, result: "success" }], defender: {} } };
+  const reworded = (withId) => (c) => { c.defense_overrides["Override Choke"][0].label = "Posture up tall"; if (withId) c.defense_overrides["Override Choke"][0].id = H("Posture up"); return c; };
+  fail(run((d) => d, { states, extra, editStates: reworded(false) }), /'Posture up' is gone and 'Posture up tall' appeared/, "an override label reworded without its id");
+  const ok = run((d) => d, { states, extra, editStates: reworded(true) });
+  pass(ok, "with its id");
+  assert.match(ok.out, /5 kept by their key, 1 of them reworded with their id/);
 });
 
 test("the labels the gate compiles are the game's: the real corpus, every escape, the same set the wire ships", () => {

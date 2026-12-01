@@ -23303,7 +23303,34 @@ sharing a destination, since the destination step masks a single rewording), its
 **Payload:** +22 B eager gzip (397,417 → 397,439 B, dev's app and this one built on one tree), +45 B raw; deferred
 and chunks unchanged.
 
-**Not covered:** an option the bot deletes is not put back (counted by the gate as a deletion, as a deleted card is);
+**R1, after the independent read of PR #483 (MERGE AFTER FIXES).** Both safety nets paired leftover escapes by the
+option's absolute index and by a destination held once on each side; 821 of the 1,049 escapes share a destination with a
+sibling (285 of 287 submissions), so an option inserted, deleted or moved before a rewording passed the gate and the bot's
+put-back alike (F1), and a CHANGED id passed the gate (F2: a second rewording writing the hash of the label it had just
+replaced, as the template's sentence could be read; a wrong first id). Fixed in the same PR:
+- the gate fails closed: a card gone, and a card at its destination with no id (any card there, when the gone one had an
+  id), is a rewording it cannot tell from a replacement, and the message names both ways out (the old key; or the new
+  escape's own label hash, which declares it new and moves no byte on the wire). Within a destination the cards pair by
+  the closest label, so a reordered list names each card's own id;
+- the id rule: an authored id is a key the submission's escapes held at the base, or the escape's own label hash; anything
+  else fails, the first time or later. The template sentence now reads "the escape's current key; an option that already
+  carries an id keeps it";
+- the bot matches by the same action, the same label, the same place, then a destination held once; when an original is
+  left over with a model option at its destination it refuses to guess and puts the original options back whole. It runs
+  only on submissions that make escape cards (not the 1,011 transitions that carry options);
+- an id ending in a newline: Python's `$` matched before it, the app's pattern does not; the three patterns (cards, the
+  card emitter, escapes) now end in `\Z`;
+- the hidden-moves journey asserts the escape's key rule, not its label's hash, so it stays true once that escape is keyed;
+- the gate prints the faults found before it stops; the sweep behind the 0-of-9,776 figure is committed
+  (`tests/artifacts/_escape_key_sweep.mjs`; re-run against dev 5b7d68045: 0 differ, its mutant 7,710);
+- PR #480's new question writer, `apply_batch`, is pinned to leave defensive options byte-identical.
+The reader's cases A to I through the new gate: every one that orphans a key fails; B' and H (the id kept) pass; D (a
+rewording that also changes its destination) still passes, read as a card deleted and another added. Mutants, each alone,
+each red on a named test: 21, the reader's three survivors among them (the gate's destination step, its compared-nothing
+floor, the bot's place step).
+
+**Not covered:** an option the bot deletes with nothing new at its destination is not put back (counted by the gate as a
+deletion, as a deleted card is); a rewording that also changes its destination;
 a renamed submission re-keys its state (the ordinals' rule, not this key's); no tool rewords an escape label yet
 (`rewrite_questions.py` touches flashcards only: both its writers, `apply_rewrites` and PR #480's `apply_batch`, are
 pinned to leave defensive options byte-identical; a mutant of the batch writer that touches one turns question_batch red).
