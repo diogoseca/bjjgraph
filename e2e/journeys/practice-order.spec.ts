@@ -203,6 +203,9 @@ for (const touch of [true, false]) {
       await press(page, "[data-practice-details] > summary", "Practice details & session queue", touch)
       await clean(page, "opening the session queue")
       await expect(page.locator("[data-practice-queue] [data-practice-visit]"), "a label per position").toHaveText(s.visits.map((v: W, i: number) => `${i + 1} · ${v.seat ? dot(v.seat) : "Other cards"}`))
+      // PUX1: the queue is on the list, behind ≡; back to the card the way a player goes back, the list's button
+      await press(page, "[data-master-start]", "back to today's card", touch)
+      await expect(page.locator("[data-master-dock]"), "the card is back").toBeVisible()
       // paging the queue moves the heading with the open card, and stores nothing
       for (let i = 1; i < Math.min(4, s.keys.length); i++) {
         await page.keyboard.press("ArrowDown")   // L1-R0: "Next technique" is a key now (↓); the foot's › walks cards and crosses decks
@@ -513,10 +516,9 @@ for (const touch of [true, false]) {
       const open = '[data-session-row][aria-expanded="true"] + div'
       // nothing stored: Auto, and this player's open card asks multiple choice (the reader of #423 saw it so at both sizes)
       await expect(page.locator(open + " [data-practice-mc-opt]"), "the open card is up, asking multiple choice").toHaveCount(3, { timeout: 10_000 })
-      // where the player is reading (untouched: the queue's fold opened and scrolled to, which is not a touch of the plan)
-      const foldTop = () => page.evaluate(() => Math.round(document.querySelector("[data-practice-details]")!.getBoundingClientRect().top))
-      if (!touched) await press(page, "[data-practice-details] > summary", "Practice details & session queue", touch)
-      const reading = await read(), readingAt = await foldTop(), readingCard = reading.card
+      // where the player is reading: the open card (PUX1: the queue's fold is on the list, behind ≡, so it is no longer read
+      // beside the card; until PUX1 the untouched player opened it here, which was not a touch of the plan)
+      const reading = await read(), readingCard = reading.card
       // the touch: an answer picked (on a multiple-choice card a pick is the touch; Reveal was, under Recall)
       if (touched) await press(page, open + ' [data-practice-mc-opt="0"]', "answer A", touch)
       expect(held().every((e) => e.releasedAtMs == null), "still held at the tap and after it").toBe(true)
@@ -538,10 +540,9 @@ for (const touch of [true, false]) {
         await expect(page.locator("[data-practice-section]"), "under the same heading").toHaveText(heading || "")
         expect(after.why, "and now the explanation says so").toContain("The three cards due longest come every day")
         expect(after.events, "taken again: no event").toEqual([])
-        // NOTHING MOVES BUT WHAT THE PLAN CHANGES: the fold the player reads stays where it was (it moved 30 px before the
-        // scroll was kept), and the open card, the same card, is not faded in a second time
-        expect(await foldTop(), "the fold the player reads has not moved").toBe(readingAt)
-        expect(await page.locator("[data-practice-details]").evaluate((d: W) => d.open), "and is still open").toBe(true)
+        // NOTHING MOVES BUT WHAT THE PLAN CHANGES: the open card, the same card, is not faded in a second time. (Until PUX1 also
+        // "the fold the player reads has not moved" and "is still open": RETIRED, the fold is no longer beside the card; a
+        // fold opened on the list before the plan lands keeps the list, no card opens over it, practice-card-first's rule.)
         const cardIn = await page.evaluate((o) => (document.querySelector(o + " [data-mini-deck]") as HTMLElement | null)?.style.cssText ?? null, open)
         expect(cardIn, "the open card is on the page").not.toBeNull()
         expect(cardIn, "laid out again in place, not faded in").not.toContain("ngCardIn")

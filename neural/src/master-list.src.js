@@ -332,7 +332,8 @@ function ngNextAsk(app, s) {
 // ("finishing … puts the end card and Keep practising on screen", practice-page.spec.ts)
 function ngMorePlace(s, page) {
   if (!s.more || !page || !s.end) return;
-  if (s.completion && s.completion.querySelector("[data-session-complete]")) { if (s.more.parentNode !== s.end) s.end.appendChild(s.more); }
+  // (brought into view as it lands: at 390x631 the belt line on top, PUX1, left it just under the fold, under the end card)
+  if (s.completion && s.completion.querySelector("[data-session-complete]")) { if (s.more.parentNode !== s.end) { s.end.appendChild(s.more); s.more.scrollIntoView({ block: "nearest" }); } }
   else if (s.more.parentNode !== page) s.note.after(s.more);
 }
 /**

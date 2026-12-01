@@ -414,6 +414,7 @@ async function openCard(page: any, j: any, deck: string, qh: string) {
     a._practiceAppend(s, s.plan, [{ key: deck, questions: [qh], pending: 0, reason: "The card under test." }]);
     return deck;
   }, { deck, qh });
+  await j.masterList();   // PUX1: the session's queue is on the list, behind ≡ while a card is open
   await page.locator("[data-practice-details] > summary").scrollIntoViewIfNeeded();
   await j.clickByMouse("[data-practice-details] > summary", "Practice details & session queue");
   await page.evaluate((k: string) => { document.querySelector("[data-open-card-jump]")?.removeAttribute("data-open-card-jump");
