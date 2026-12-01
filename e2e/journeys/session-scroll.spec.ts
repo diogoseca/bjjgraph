@@ -48,7 +48,9 @@ const fit = (page: Page): Promise<Fit> =>
     // the card's header: its deck's row, or, when that row only repeats its place and is not drawn (L1-R0, Master the game),
     // the place's own row above it
     const deckRow = (deck.parentElement as HTMLElement).previousElementSibling as HTMLElement;
-    const row = deckRow.offsetParent !== null ? deckRow : (document.querySelector("[data-master-row][data-on]") as HTMLElement) || deckRow;
+    // (PUX1: with a card open the place's row is behind ≡ and not drawn, so the header is the card's own top)
+    const place = document.querySelector("[data-master-row][data-on]") as HTMLElement | null;
+    const row = deckRow.offsetParent !== null ? deckRow : place && place.offsetParent !== null ? place : deck;
     const lr = list.getBoundingClientRect(), rr = row.getBoundingClientRect(), dr = deck.getBoundingClientRect();
     return {
       key: deck.getAttribute("data-mini-deck"),

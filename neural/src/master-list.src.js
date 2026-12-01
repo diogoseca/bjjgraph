@@ -402,15 +402,19 @@ export function ngMasterCard(app, s) {
 //   - a pan, a pinch, the wheel or a press ends it as they end every hold (`releaseCamera`).
 // Beat `hover_look` at each flight, so each is counted (§6.6).
 export const NG_HOVER = { settle: 0.4, deaf: 24, leave: 0.7 };
-let ngPtr = null;
+// the pointer, as this module reads it: where, whether a mouse, and what it is over. ADDED ONCE, AS THIS BUNDLE LOADS, as the
+// cloze's own pointer reads are (master-cloze.src.js): never per app and never later than the load, so an app's remount
+// finds the same listeners in the same places (LEAK1, page-listeners.spec.ts: the first cut added them lazily, on the first
+// held frame, and the places at the end were not the places at the start). Nothing of an app is kept: "on the map" is a
+// boolean (the map is the page's one canvas), never the element, which would hold a dead app through its subtree.
+const ngPtr = { x: 0, y: 0, m: false, map: false };
+if (typeof window !== "undefined" && window.addEventListener) {
+  window.addEventListener("pointermove", (e) => { ngPtr.x = e.clientX; ngPtr.y = e.clientY; ngPtr.m = e.pointerType === "mouse"; ngPtr.map = !!e.target && e.target.nodeName === "CANVAS"; }, { capture: true, passive: true });
+  window.addEventListener("pointerout", (e) => { if (!e.relatedTarget) ngPtr.map = false; }, { capture: true, passive: true });   // off the window
+}
 export function ngHoverLook(app) {
-  if (!ngPtr) {
-    ngPtr = { x: 0, y: 0, m: false, t: null };
-    addEventListener("pointermove", (e) => { ngPtr.x = e.clientX; ngPtr.y = e.clientY; ngPtr.m = e.pointerType === "mouse"; ngPtr.t = e.target; }, { capture: true, passive: true });
-    addEventListener("pointerout", (e) => { if (!e.relatedTarget) ngPtr.t = null; }, { capture: true, passive: true });   // off the window
-  }
   const h = app._hover, sh = app._shown, now = app.now || 0;
-  if (ngPtr.t === app.canvas) app._hoverOff = null; else if (app._hoverOff == null) app._hoverOff = now;
+  if (ngPtr.map) app._hoverOff = null; else if (app._hoverOff == null) app._hoverOff = now;
   if (sh && sh.by === 2 && app._hoverOff != null && now - app._hoverOff >= NG_HOVER.leave) {
     app._shown = null;
     const s = app._session, k = s && s.practice && !s.list && app._sessionInline() ? (s.czOpen != null ? s.czOpen : s.keys[s.idx || 0]) : null, i = k ? app.nodeForKey(k) : -1;
