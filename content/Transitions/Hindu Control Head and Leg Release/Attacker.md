@@ -68,7 +68,7 @@ description: "The top player releases the head-and-leg enclosure of Hindu Contro
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Hindu Control Head and Leg Release: what does identify the caught side require?",
+      "name": "Hindu Control Head and Leg Release: what setup do you start in?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Begin as the top player facing the bottom Hindu Control holder, with the head-and-leg enclosure still present."
@@ -76,7 +76,7 @@ description: "The top player releases the head-and-leg enclosure of Hindu Contro
     },
     {
       "@type": "Question",
-      "name": "Hindu Control Head and Leg Release: what does keep the neck unloaded require?",
+      "name": "Hindu Control Head and Leg Release: what keeps you safe from strain?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Protect head and neck alignment; tap instead of rotating against established pressure."
@@ -84,7 +84,7 @@ description: "The top player releases the head-and-leg enclosure of Hindu Contro
     },
     {
       "@type": "Question",
-      "name": "Hindu Control Head and Leg Release: what does open the enclosure require?",
+      "name": "Hindu Control Head and Leg Release: what shows the hold is opening?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Work on releasing the enclosure while the head and leg can still move without forced joint pressure."
@@ -92,7 +92,7 @@ description: "The top player releases the head-and-leg enclosure of Hindu Contro
     },
     {
       "@type": "Question",
-      "name": "Hindu Control Head and Leg Release: what does clear before rising require?",
+      "name": "Hindu Control Head and Leg Release: what comes before you rise?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Free the head from the enclosure before rebuilding upright posture."
@@ -100,7 +100,7 @@ description: "The top player releases the head-and-leg enclosure of Hindu Contro
     },
     {
       "@type": "Question",
-      "name": "Hindu Control Head and Leg Release: what does recognize closed guard require?",
+      "name": "Hindu Control Head and Leg Release, then ankles close: where are you?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "If the opponent closes ordinary guard, recognize Closed Guard/Top with the Hindu enclosure released."
@@ -108,7 +108,7 @@ description: "The top player releases the head-and-leg enclosure of Hindu Contro
     },
     {
       "@type": "Question",
-      "name": "Hindu Control Head and Leg Release: what does recognize open guard require?",
+      "name": "Hindu Control Head and Leg Release, ankles stay open: where are you?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "If the ankles do not close, remain facing Open Guard/Top; retained Hindu Control means the release is incomplete."

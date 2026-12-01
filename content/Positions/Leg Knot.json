@@ -833,7 +833,7 @@
   },
   "flashcards_position": [
     {
-      "question": "What structural configuration defines Leg Knot versus a clean one-sided leg entanglement?",
+      "question": "Leg Knot: what sets it apart from a clean one-sided entanglement?",
       "answer": "In Leg Knot both grapplers' legs are woven through one another so that each player simultaneously controls and is controlled by the other's lower body, rather than one player holding a clean ashi-garami on a passive leg. This mutual weaving means neither has secured a dominant inside position, so heel-hook, kneebar, and reversal threats exist in both directions at once. The knot-like interlacing creates multiple friction and pressure points that restrict everyone's hip rotation and knee extraction. It is precisely this shared, unresolved control that makes the position transitional rather than a stable finishing platform.",
       "answer_line": "Mutual weave, no dominant side",
       "distractors": {
@@ -844,10 +844,11 @@
         "trap": [
           "Treat it like a locked submission"
         ]
-      }
+      },
+      "id": "952cd8eb"
     },
     {
-      "question": "Why is hip distance, not leg-squeezing pressure, the master control variable in Leg Knot?",
+      "question": "Leg Knot: what mainly decides which attacks and reversals are open?",
       "answer": "The submissions and reversals available from Leg Knot all depend on the angle between the two players' centerlines, and that angle is governed by how close or far the hips sit relative to each other. When hips are pulled tight and correctly angled, the entangling player can load the knee line and expose the heel; when hips drift apart, slack appears and the trapped leg can be extracted. Squeezing the legs harder without correcting hip distance simply burns energy and can even open extraction space. Both players therefore fight primarily over hip positioning, using leg pressure only to preserve the distance they have already won.",
       "answer_line": "Hip distance sets the angle",
       "distractors": {
@@ -858,7 +859,8 @@
         "trap": [
           "Ignore hips, just crank pressure"
         ]
-      }
+      },
+      "id": "809f3279"
     },
     {
       "question": "What role does the knee line play in determining who is winning the Leg Knot exchange?",

@@ -841,7 +841,7 @@
   },
   "flashcards_position": [
     {
-      "question": "What structural configuration defines the kneebar control position regardless of who is on top?",
+      "question": "Kneebar Control: what setup defines it, whoever is on top?",
       "answer": "Kneebar control exists whenever one leg is isolated across the controller's torso with the knee joint aligned against a fulcrum, most commonly the controller's hip or thigh. The arms wrap the lower leg near the calf and ankle in a figure-four or gable grip to prevent extraction, while the hips press against the back of the knee to threaten hyperextension. This alignment of joint, fulcrum, and lever exists on a spectrum from loose control to full extension. It is the geometry of the knee stacked against a hard pivot point, not the top-or-bottom orientation, that makes the position what it is.",
       "answer_line": "Knee joint loaded against fulcrum",
       "distractors": {
@@ -852,10 +852,11 @@
         "trap": [
           "Grip strength defines the position"
         ]
-      }
+      },
+      "id": "97baacc1"
     },
     {
-      "question": "Why is hip-to-knee connection considered the primary control point of the position for both players?",
+      "question": "Kneebar Control: why do both players fight over hip-to-knee contact?",
       "answer": "The kneebar generates its finishing force by hyperextending the knee over a fixed fulcrum, and that fulcrum is the controller's hip pressed tight against the joint line. Any gap between hip and knee lets the defender bend the knee, rotate, or slide the leg out, collapsing both the control and the submission threat. This is why the shared maxim holds that distance equals escape: the entire position lives or dies on maintaining that connection. Both players fight over this single point, one to preserve it and one to open even a few centimeters of space.",
       "answer_line": "Hip-knee gap lets leg escape",
       "distractors": {
@@ -866,7 +867,8 @@
         "trap": [
           "Give space to readjust your grip"
         ]
-      }
+      },
+      "id": "d7ba3bd4"
     },
     {
       "question": "How does a kneebar attack the knee differently from a heel hook?",

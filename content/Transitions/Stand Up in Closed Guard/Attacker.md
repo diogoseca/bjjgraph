@@ -80,7 +80,7 @@ description: "Master the standing guard break from closed guard top. Step-by-ste
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the optimal hand placement before initiating the standing sequence and why?",
+      "name": "Closed Guard, before you stand: where do your hands go?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Place both hands firmly on your opponent's hips or lower abdomen with palms pressing downward and fingers pointing toward their head. This position serves three critical functions: it creates a stable base for the standing motion, it pins the opponent's hips to prevent them from creating offensive angles, and it maintains continuous connection that prevents them from sitting up to attack during the transition."
@@ -88,7 +88,7 @@ description: "Master the standing guard break from closed guard top. Step-by-ste
     },
     {
       "@type": "Question",
-      "name": "Why should you stand with a staggered stance rather than both feet parallel?",
+      "name": "Closed Guard stand-up: what foot stance best resists their pulls?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "A staggered stance creates a triangular base that resists the forward and backward pulling forces of the locked guard. With feet parallel, a strong collar pull directly forward or a hip extension pushing you backward can easily break your balance, since your anteroposterior support is minimal. The staggered stance resists forces from multiple directions while maintaining enough mobility for weight shifting and guard-breaking hip pressure."
@@ -96,7 +96,7 @@ description: "Master the standing guard break from closed guard top. Step-by-ste
     },
     {
       "@type": "Question",
-      "name": "They grab both collars as you post your first foot to stand in closed guard. Response?",
+      "name": "Closed Guard, one foot posted, they grab both collars: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Abort the standing attempt and immediately address the grips before continuing. Use a two-on-one grip break on the more dominant collar grip first, typically the cross collar grip, by grabbing their wrist with both hands and pushing it toward their centerline while pulling your collar free. Once the primary grip is broken, address the secondary grip. Only resume the standing sequence once both collar grips are neutralized, as standing into double collar grips virtually guarantees being pulled back down."
@@ -104,7 +104,7 @@ description: "Master the standing guard break from closed guard top. Step-by-ste
     },
     {
       "@type": "Question",
-      "name": "What is the critical weight distribution principle during the transition from kneeling to standing?",
+      "name": "Closed Guard stand-up, rising off your knees: where is your weight?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Keep your hips under your shoulders so your center of gravity stays directly over your base of support throughout the entire transition. The most common failure occurs when practitioners lean forward over their opponent during the stand-up, which shifts their weight past their base and makes them vulnerable to sweeps that use their forward momentum. Drive upward and slightly backward during the ascent, ensuring your weight stays over your own feet rather than projecting forward over the opponent's guard."
@@ -112,7 +112,7 @@ description: "Master the standing guard break from closed guard top. Step-by-ste
     },
     {
       "@type": "Question",
-      "name": "Once standing, how do you apply pressure to break the closed guard ankle lock?",
+      "name": "Standing in Closed Guard: how do you apply pressure to break it open?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Extend your hips forward while maintaining upright posture, pressing your lower abdomen and hip bones against the opponent's crossed ankles. This leverages your entire body weight through the strongest skeletal structure available—your pelvis—against the relatively weak ankle lock of crossed feet. Simultaneously push their hips toward the mat with your hands to prevent them from climbing higher and adjusting their lock. Never pry with your hands or try to reach behind to uncross their ankles, as this removes your control connection and exposes your arms."
@@ -120,7 +120,7 @@ description: "Master the standing guard break from closed guard top. Step-by-ste
     },
     {
       "@type": "Question",
-      "name": "They hip up for an armbar as you post to stand in closed guard. Cause and prevention?",
+      "name": "Closed Guard, posting to stand: how do you prevent their armbar?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "This vulnerability occurs when you lean forward during the foot post, placing your weight over the opponent's hips rather than keeping it over your own base. The forward lean brings your arm within range of their hip elevation for armbar attacks. Prevent this by driving upward and slightly backward when posting your foot, keeping your elbows tight to your body rather than extended, and maintaining both hands pressed down on their hips so they cannot create the upward hip angle needed for the armbar entry. If caught mid-transition, immediately drive your weight back and retract your arm."

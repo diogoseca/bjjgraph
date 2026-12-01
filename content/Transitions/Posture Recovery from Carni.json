@@ -412,7 +412,7 @@
     ],
     "flashcards": [
       {
-        "question": "Posture Recovery from Carni (bottom): What keeps the opponent close while you arrange the leg?",
+        "question": "Carni bottom: what keeps them close while you set your leg?",
         "answer": "Use the guard and close shoulder relationship before moving the high leg.",
         "answer_line": "A close knee and shoulder connection",
         "distractors": {
@@ -423,10 +423,11 @@
           "trap": [
             "Head grip with knee outside shoulder"
           ]
-        }
+        },
+        "id": "9c2c92cd"
       },
       {
-        "question": "Posture Recovery from Carni (bottom): Where does the forearm prevent incoming chest pressure?",
+        "question": "Carni bottom: where does your forearm go to stop their chest pressure?",
         "answer": "The neck-side forearm frame creates room while the head-side leg clears.",
         "answer_line": "Inside beside the opponent's neck",
         "distractors": {
@@ -437,10 +438,11 @@
           "trap": [
             "Behind shoulder with elbow outside"
           ]
-        }
+        },
+        "id": "c7e3eebf"
       },
       {
-        "question": "Posture Recovery from Carni (bottom): Which anchor helps keep the shoulder from rising?",
+        "question": "Carni bottom: which anchor helps keep the shoulder from rising?",
         "answer": "In the demonstration, the supported foot and close knee anchor the partly belly-down shoulder-control angle.",
         "answer_line": "Belly down a bit; knee in, foot down",
         "distractors": {
@@ -451,10 +453,11 @@
           "trap": [
             "Neck pull with the hips far away"
           ]
-        }
+        },
+        "id": "941f320a"
       },
       {
-        "question": "Posture Recovery from Carni (bottom): The shoulder has escaped; how do you protect guard?",
+        "question": "Carni bottom, the shoulder escapes: how do you protect your guard?",
         "answer": "Once the clamp opens, use an inside frame and hip movement to return a knee shield rather than chasing the freed arm.",
         "answer_line": "Frame inside and bring a knee back",
         "distractors": {
@@ -465,7 +468,8 @@
           "trap": [
             "Leave knees outside as chest settles"
           ]
-        }
+        },
+        "id": "a6a26707"
       }
     ],
     "training_progressions": [

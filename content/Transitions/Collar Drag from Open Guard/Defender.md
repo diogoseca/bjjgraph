@@ -56,7 +56,7 @@ description: "Defend and counter the collar drag from open guard. Recognition cu
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Defending open guard bottom, what's your first priority when they get a deep collar grip?",
+      "name": "Open Guard passing, they get a deep collar grip: what do you do first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Strip the grip immediately before it becomes the foundation for a collar drag. Use a two-on-one grip break where both hands address the gripping wrist, peeling fingers from the collar while pushing their hand toward their centerline. The collar drag cannot function without a secure grip, so grip prevention is the most energy-efficient defense. Do not ignore the grip and continue passing, as this leaves a loaded threat ready to fire at the worst possible moment."
@@ -64,7 +64,7 @@ description: "Defend and counter the collar drag from open guard. Recognition cu
     },
     {
       "@type": "Question",
-      "name": "How does your weight distribution affect your vulnerability to the collar drag?",
+      "name": "Collar Drag defense: where do you keep your weight?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Forward weight distribution dramatically increases vulnerability because the collar drag redirects forward momentum downward. If your center of gravity is ahead of your base when the drag initiates, the opponent needs minimal force to collapse your posture. Keeping your weight centered over or slightly behind your feet forces the attacker to overcome your structural balance rather than simply redirecting existing momentum. The safest passing posture against collar drag threats keeps hips back and spine upright."
@@ -72,7 +72,7 @@ description: "Defend and counter the collar drag from open guard. Recognition cu
     },
     {
       "@type": "Question",
-      "name": "A collar drag broke your posture and they circle to front headlock: your immediate recovery?",
+      "name": "Collar drag, they circle to front headlock: what do you do first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Drive upward explosively with your legs while tucking your chin to protect against guillotine attempts. Simultaneously, fight the head control with your hands by pushing against the opponent's controlling elbow or wrist. Circle your body toward the opponent rather than away, which creates the angle needed to recover posture and prevents them from establishing chest-to-back connection. If you cannot recover posture, immediately pull guard or shoot for a single leg to prevent the front headlock from being consolidated."
@@ -80,7 +80,7 @@ description: "Defend and counter the collar drag from open guard. Recognition cu
     },
     {
       "@type": "Question",
-      "name": "When should you choose to drive forward through a collar drag attempt rather than defend passively?",
+      "name": "Collar Drag defense: when do you drive forward into them?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Drive forward when the opponent sits up to execute the drag and simultaneously releases their foot frames from your hips. This is the moment when their guard structure is most compromised because they have sacrificed lower body control to power the upper body drag. Your forward drive exploits this opening by advancing past their legs before they can re-establish frames. However, this counter requires precise timing: drive too early and you feed into the drag, drive too late and the front headlock is already established."
@@ -88,7 +88,7 @@ description: "Defend and counter the collar drag from open guard. Recognition cu
     },
     {
       "@type": "Question",
-      "name": "Why is circling toward the drag direction more effective than pulling straight back when defending?",
+      "name": "Collar Drag defense: what makes circling beat pulling straight back?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The collar drag's force vector is diagonal, pulling you both downward and laterally. Pulling straight back only addresses one component of this force while your neck and back muscles fight against the rotational component powered by the opponent's core. Circling toward the drag direction neutralizes the rotational force by moving with it rather than against it, then allows you to reposition your base under your center of gravity from a new angle. This costs significantly less energy than a straight resistance and creates better positioning for continued passing."

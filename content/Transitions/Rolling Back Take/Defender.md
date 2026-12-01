@@ -56,7 +56,7 @@ description: "How to defend against Rolling Back Take in BJJ. Recognition cues, 
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest recognition cue that a rolling back take is being set up?",
+      "name": "Rolling Back Take, defending: what is the earliest sign of the setup?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is a shift in chest pressure from centered on your back to loading heavily onto one shoulder. This weight shift indicates the attacker is preparing to roll in that direction. You may also feel their arm threading under your far armpit, which is the grip they need to maintain connection during the roll. Recognizing this weight shift gives you the critical 1-2 second window to deploy your primary defense before momentum becomes irrecoverable."
@@ -64,7 +64,7 @@ description: "How to defend against Rolling Back Take in BJJ. Recognition cues, 
     },
     {
       "@type": "Question",
-      "name": "Why is posting the far arm the most effective primary defense against the rolling back take?",
+      "name": "Rolling Back Take: why is posting your far arm the best defense?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Posting the far arm creates a structural barrier in the path of the roll. The attacker needs a clear arc over your shoulder to complete the rotation, and a posted arm blocks this path entirely. The post also widens your base, making it much harder for the attacker to generate enough momentum to roll you. However, you must be aware that the posted arm can be targeted for armbar or crucifix transitions, so this defense should be paired with active grip fighting on your near side."
@@ -72,7 +72,7 @@ description: "How to defend against Rolling Back Take in BJJ. Recognition cues, 
     },
     {
       "@type": "Question",
-      "name": "You're being pulled over by a rolling back take from turtle — what's the best mid-roll defense?",
+      "name": "Rolling Back Take from turtle, mid-roll: what is your best defense?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Once the roll is committed and you are being pulled over, your best action is to aggressively turn your hips and shoulders toward the attacker during the rotation. Use their rolling momentum to help you face them rather than ending up with your back to them. This is essentially converting their back take attempt into a scramble where you recover guard. The key is turning toward the attacker, never away, and keeping your arms tight to prevent them from maintaining the connection needed to establish hooks upon landing."
@@ -80,7 +80,7 @@ description: "How to defend against Rolling Back Take in BJJ. Recognition cues, 
     },
     {
       "@type": "Question",
-      "name": "How does lateral movement in turtle help prevent the rolling back take setup?",
+      "name": "Rolling Back Take: how does moving side to side in turtle stop it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Lateral movement disrupts the attacker's ability to center their weight on your upper back, which is the prerequisite for loading the roll. By constantly shifting laterally, you prevent the attacker from establishing the stable platform they need to generate forward rolling momentum. Lateral movement also forces them to continuously readjust their grips and alignment, creating opportunities for you to strip grips or transition to escape sequences. The attacker needs you to be relatively stationary for the technique to work."
@@ -88,7 +88,7 @@ description: "How to defend against Rolling Back Take in BJJ. Recognition cues, 
     },
     {
       "@type": "Question",
-      "name": "What is the risk of attempting to stand up when you feel the rolling back take being initiated?",
+      "name": "Rolling Back Take starting: what is the risk of trying to stand up?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Attempting to stand during the roll initiation is extremely dangerous because your upward momentum gets redirected by the attacker's forward force, creating a compounding effect that pulls you backward with even greater momentum. The attacker essentially uses your standup energy to accelerate their roll. Additionally, standing raises your center of gravity, making you less stable and easier to rotate. The standup defense must be deployed before the attacker loads weight, not during or after the roll begins."

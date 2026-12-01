@@ -518,7 +518,7 @@
     ],
     "flashcards": [
       {
-        "question": "Under leg drag, they start advancing toward your back — what do you do immediately?",
+        "question": "Leg Drag bottom, they start toward your back: what do you do at once?",
         "answer": "Immediately fight for an underhook on the side they're advancing toward and drive your shoulder toward them, not away. This counters their back take angle. Simultaneously, use your free leg to create a frame against their hip or post on the mat to generate space. Never turn your back to them—stay chest-to-chest as much as possible while you work to free your leg.",
         "answer_line": "Fight underhook, face them",
         "distractors": {
@@ -529,10 +529,11 @@
           "trap": [
             "Turn away, hide your back"
           ]
-        }
+        },
+        "id": "6124f72b"
       },
       {
-        "question": "What are the essential frames for preventing advancement when caught in leg drag bottom?",
+        "question": "Leg Drag bottom: what frames are key to stop them advancing?",
         "answer": "Your primary frame is against their shoulder or bicep with your near-side arm, keeping them from settling their weight. Your secondary frame uses your far-side arm to control their head or crossface them back. Your free leg frames against their hip to create space or posts on the mat for leverage. All frames work together—losing one compromises the others.",
         "answer_line": "Shoulder/head frames + leg hip",
         "distractors": {
@@ -543,10 +544,11 @@
           "trap": [
             "Grab their far leg, drop frames"
           ]
-        }
+        },
+        "id": "7bee0802"
       },
       {
-        "question": "How do you shut down the opponent's primary attack of taking your back from leg drag bottom?",
+        "question": "Leg Drag bottom: how do you stop their main attack, the back take?",
         "answer": "Stay flat on your back as long as possible rather than turning away. When you feel them start to come around, fight aggressively for the underhook on that side and turn INTO them, not away. Your goal is to face them, not give them your back. If they're committed to the back take, immediately sit up and face them, accepting half guard rather than giving up back control.",
         "answer_line": "Turn into them, fight underhook",
         "distractors": {
@@ -557,7 +559,8 @@
           "trap": [
             "Roll to knees and turtle up"
           ]
-        }
+        },
+        "id": "3818aa64"
       },
       {
         "question": "What are your grip priorities when trying to escape leg drag bottom?",
@@ -574,7 +577,7 @@
         }
       },
       {
-        "question": "How should you create space in leg drag bottom without exposing your back?",
+        "question": "Leg Drag bottom: how do you make space without exposing your back?",
         "answer": "Use a shrimping motion away from them while keeping your shoulders flat—never turn onto your side. Push against their shoulder and hip simultaneously while hip escaping to create angle. Your free leg can push against their hip or hook behind their knee to generate space. The key is moving your hips away while keeping your chest facing them.",
         "answer_line": "Shrimp flat, push shoulder and hip",
         "distractors": {
@@ -585,10 +588,11 @@
           "trap": [
             "Turtle up and crawl away"
           ]
-        }
+        },
+        "id": "16a32305"
       },
       {
-        "question": "Under leg drag, how do you exploit the moment they shift weight toward side control?",
+        "question": "Leg Drag bottom, they shift weight to side control: what do you do?",
         "answer": "The transition from leg drag to side control is when they must release or adjust their leg control. This is your window. As they shift weight, immediately extract your trapped leg by pulling your knee to your chest. Time your hip escape to their weight shift. If you can get a knee inside before they settle, you can recover half guard or establish a knee shield.",
         "answer_line": "Extract your knee as they shift",
         "distractors": {
@@ -599,10 +603,11 @@
           "trap": [
             "Turn away and build to turtle"
           ]
-        }
+        },
+        "id": "abd3fadf"
       },
       {
-        "question": "How do you manage energy when defending leg drag bottom against an aggressive passer?",
+        "question": "Leg Drag bottom, aggressive passer: how do you manage your energy?",
         "answer": "Don't waste energy trying to escape when they have full control—you'll exhaust yourself. Instead, maintain minimum frames to prevent advancement and wait for them to attack or transition. Escape windows open when they move. Stay relaxed between escape attempts, keeping frames tight but not rigid. One well-timed explosive escape attempt is better than constant ineffective movement.",
         "answer_line": "Frame minimal, wait for a window",
         "distractors": {
@@ -613,10 +618,11 @@
           "trap": [
             "Give up frames to rest your arms"
           ]
-        }
+        },
+        "id": "92ab0fc0"
       },
       {
-        "question": "Your escape fails and they re-secure leg drag — how do you recover defensively?",
+        "question": "Leg Drag, your escape fails and they re-secure it: how do you recover?",
         "answer": "Immediately re-establish your primary frames at shoulder and hip before they can capitalize on your movement. Return to a flat position on your back rather than staying on your side. Assess where your failed escape left you—if they advanced, address the new threat first. Do not immediately attempt another escape; reset your breathing and frames, then look for the next opportunity when they adjust.",
         "answer_line": "Reset frames, go flat, reassess",
         "distractors": {
@@ -627,7 +633,8 @@
           "trap": [
             "Turn away to hide from pressure"
           ]
-        }
+        },
+        "id": "ef34ba0d"
       }
     ],
     "decision_tree": [

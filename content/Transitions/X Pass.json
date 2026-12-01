@@ -453,7 +453,7 @@
     ],
     "flashcards": [
       {
-        "question": "X Pass (bottom): What cue suggests the passer is preparing a kick back?",
+        "question": "X Pass, defending: what cue shows they are setting up a kick back?",
         "answer": "Control on the knee line plus a light passing leg signals a kick-pass attempt.",
         "answer_line": "Knee control, passing leg lightens",
         "distractors": {
@@ -464,7 +464,8 @@
           "trap": [
             "Hands leave knees, both feet retreat"
           ]
-        }
+        },
+        "id": "8af6eba0"
       },
       {
         "question": "X Pass (bottom): How do you keep your guard facing the passing angle?",
@@ -481,7 +482,7 @@
         }
       },
       {
-        "question": "X Pass (bottom): What helps prevent the passer collapsing onto your upper body?",
+        "question": "X Pass, defending: what stops them collapsing onto your upper body?",
         "answer": "Use safe hand and foot frames to prevent upper-body collapse.",
         "answer_line": "Hand/foot frames preserve distance",
         "distractors": {
@@ -492,7 +493,8 @@
           "trap": [
             "Hands on knee, shoulders unframed"
           ]
-        }
+        },
+        "id": "1a1fb74f"
       },
       {
         "question": "X Pass (bottom): When can a knee or hook restore your leg connection?",
@@ -509,7 +511,7 @@
         }
       },
       {
-        "question": "X Pass (bottom): If the passer reaches your side, what should you rebuild first?",
+        "question": "X Pass, they reach your side: what do you rebuild first?",
         "answer": "Frame at the shoulders and hips if the passer reaches knee on belly or side control.",
         "answer_line": "Shoulder/hip frames make knee space",
         "distractors": {
@@ -520,7 +522,8 @@
           "trap": [
             "Old guard grip without a body frame"
           ]
-        }
+        },
+        "id": "92094abb"
       }
     ],
     "training_progressions": [

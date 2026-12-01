@@ -76,7 +76,7 @@ description: "How to execute S-Mount Transition in BJJ. Attacking perspective wi
     },
     {
       "@type": "Question",
-      "name": "What position do you start S-Mount Transition from and why is it ideal?",
+      "name": "S-Mount Transition: which position do you start from?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "This technique starts from Modified Mount Top, where you have one leg posted to the side for stability and your other knee crosses the opponent's torso. The posted leg configuration naturally facilitates the S-Mount entry by already having one leg partially positioned for the transition, and the across-body knee provides the rotational axis for the hip perpendicularity shift. It can also start from Mount/Top."
@@ -92,7 +92,7 @@ description: "How to execute S-Mount Transition in BJJ. Attacking perspective wi
     },
     {
       "@type": "Question",
-      "name": "Your opponent posts their free hand on your hip as you begin transitioning - how do you respond?",
+      "name": "S-Mount Transition, their free hand posts on your hip: what now?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Strip the posting hand by using your near-side hand to peel it off your hip, or accept the post and use it offensively by transitioning the defending arm into a kimura grip. The posting arm is now extended and vulnerable. You can also increase forward pressure to make their post ineffective before continuing the transition."
@@ -108,7 +108,7 @@ description: "How to execute S-Mount Transition in BJJ. Attacking perspective wi
     },
     {
       "@type": "Question",
-      "name": "Why must the posted leg slide under the shoulder before the top leg swings over?",
+      "name": "S-Mount: why does the posted leg go under their shoulder first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The posted leg sliding first creates the base that supports the transition and begins trapping the opponent's shoulder. If you swing the top leg first without the base leg positioned, you create space for the opponent to turn into you or recover guard. The proper sequence ensures continuous control throughout the movement."

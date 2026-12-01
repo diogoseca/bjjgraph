@@ -74,7 +74,7 @@ description: "How to execute Closed Guard to Omoplata in BJJ. Attacking perspect
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What hip angle do you need before threading your leg over for the omoplata?",
+      "name": "Omoplata: what hip angle do you need before threading your leg over?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Approximately 45 degrees perpendicular to opponent's torso. Your hips should be angled so that your body forms an 'L' shape with the opponent's body. This angle allows proper leg threading while maintaining arm control and base breaking capability. Without this angle, the leg cannot be effectively positioned over the shoulder."
@@ -82,7 +82,7 @@ description: "How to execute Closed Guard to Omoplata in BJJ. Attacking perspect
     },
     {
       "@type": "Question",
-      "name": "Why is maintaining continuous arm control critical throughout the omoplata transition?",
+      "name": "Omoplata transition: why must you keep arm control throughout?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Continuous arm control prevents the opponent from withdrawing their arm before the leg position is secured, which would completely defeat the technique. The arm control also helps break their posture and prevents them from posting to maintain base. Once arm control is lost, the opponent can easily defend, escape, or even counter with guard passes. The grip serves as your anchor point for the entire transition sequence."
@@ -98,7 +98,7 @@ description: "How to execute Closed Guard to Omoplata in BJJ. Attacking perspect
     },
     {
       "@type": "Question",
-      "name": "What is the primary biomechanical purpose of the figure-four leg configuration in omoplata control?",
+      "name": "Omoplata, figure-four legs: what is their main job?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The figure-four leg lock traps the opponent's arm between your legs creating a wedge that prevents arm withdrawal, while simultaneously controlling their head and posture with the top leg. The bottom leg acts as a barrier against arm escape while the top leg creates downward pressure on their neck and shoulder. This configuration allows you to control both their arm and their entire upper body posture using just your leg positioning, freeing your hands for grip fighting and position adjustments."
@@ -114,7 +114,7 @@ description: "How to execute Closed Guard to Omoplata in BJJ. Attacking perspect
     },
     {
       "@type": "Question",
-      "name": "What are the three primary finishing options available from established omoplata control position?",
+      "name": "Omoplata control: what are your three main finishing options?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The three primary options are: 1) Finishing the shoulder lock submission by sitting up and creating rotational pressure on the shoulder joint, 2) Transitioning to back control when opponent rolls forward to escape the shoulder pressure, or 3) Completing a sweep to mount or side control by controlling their hips and using their compromised base. Advanced practitioners seamlessly flow between these options based on opponent's defensive reactions, making omoplata position extremely high percentage even without the submission finish."

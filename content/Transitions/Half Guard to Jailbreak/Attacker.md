@@ -68,7 +68,7 @@ description: "How to enter the Jailbreak from bottom half guard. Underhook timin
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What single control point must you secure before turning into the Jailbreak from half guard?",
+      "name": "Half Guard to Jailbreak: what must you secure before turning in?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The same-side underhook - the underhook on the same side as your trapped leg, with the elbow drawn tight to your own hip. It is the structural fulcrum that lets you turn in without exposing your back or neck, and it keeps you connected to the opponent so they cannot peel you off as you invert. Turning in without it feeds your back and leads straight to being passed."
@@ -76,7 +76,7 @@ description: "How to enter the Jailbreak from bottom half guard. Underhook timin
     },
     {
       "@type": "Question",
-      "name": "Why is the passer's forward pressure an advantage rather than a problem for this entry?",
+      "name": "Jailbreak, they drive forward to pass: how do you use that pressure?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When the passer drives their weight forward to flatten and pass you, their base narrows and their center of gravity advances over you. That forward commitment is exactly the energy you convert into rotational momentum for the inversion. Instead of fighting the pressure head-on, you turn into it and corkscrew under it, so a heavier forward drive actually makes the Jailbreak entry more available, not less."
@@ -84,7 +84,7 @@ description: "How to enter the Jailbreak from bottom half guard. Underhook timin
     },
     {
       "@type": "Question",
-      "name": "How do you decide between entering the Jailbreak versus diving to deep half?",
+      "name": "Half Guard, Jailbreak or deep half: what decides which you use?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Read the passer's base and weight. If they commit their weight forward over a narrow base, the Jailbreak turn-and-invert is viable because there is forward energy to redirect. If they sit back and base wide with their hips down, there is no forward weight to convert, so you dive underneath them to deep half instead. Both options use the same same-side underhook as the entry point - the passer's pressure dictates which you choose."
@@ -92,7 +92,7 @@ description: "How to enter the Jailbreak from bottom half guard. Underhook timin
     },
     {
       "@type": "Question",
-      "name": "What protects your neck during the inversion, and where should your eyes go?",
+      "name": "Jailbreak inversion: what do you do with your chin and eyes?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Tucking your chin hard to your chest and rounding your upper back protects the cervical spine and creates the granby-style rolling shape needed for a smooth turn. Your eyes should look toward your own belt rather than up at the opponent. Keeping the chin tucked throughout the turn is non-negotiable; failing to do so loads the neck and stalls the inversion."
@@ -100,7 +100,7 @@ description: "How to enter the Jailbreak from bottom half guard. Underhook timin
     },
     {
       "@type": "Question",
-      "name": "Your turn is only halfway done and you feel yourself stalling - what went wrong and what do you do?",
+      "name": "Jailbreak, you stall halfway through the turn: what's the fix?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Hesitation at the halfway point is the most dangerous failure: you have given up your half guard frames without arriving at the Jailbreak, so the passer can flatten you to side control. The fix is to commit fully once you begin the turn - drive the free leg and finish all the way to the junction. The deeper lesson is to make the decision before you turn so you never enter half-committed."

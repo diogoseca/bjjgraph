@@ -56,7 +56,7 @@ description: "How to defend against Americana from Mount in BJJ. Recognition, es
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest cue an americana is coming from mount, and your immediate response?",
+      "name": "Americana from Mount, they grab your wrist: what do you do right away?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is the opponent capturing your wrist with their same-side hand while shifting their weight forward onto your chest. Your immediate response should be to use your free hand to attack the grip at the thumb side while simultaneously pulling your captured wrist back toward your chest. You have approximately 1-2 seconds before the figure-four grip is established. If you cannot break the grip immediately, begin bridging toward the trapped arm side to disrupt their base and prevent them from completing the isolation."
@@ -64,7 +64,7 @@ description: "How to defend against Americana from Mount in BJJ. Recognition, es
     },
     {
       "@type": "Question",
-      "name": "Why bridge toward the trapped arm side rather than away when defending the americana?",
+      "name": "Americana from Mount, defending: where do you aim your bridge?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Bridging toward the trapped arm side is more effective because the attacker has committed their weight forward and to that side to pin your shoulder, creating a narrow base in that direction. Their posting arm is occupied controlling your wrist rather than maintaining base. Bridging into this compromised base has the highest chance of disrupting their position. Bridging the opposite direction drives into their strong side where they have a wider base and better ability to absorb the movement, wasting your energy without meaningful position change."
@@ -72,7 +72,7 @@ description: "How to defend against Americana from Mount in BJJ. Recognition, es
     },
     {
       "@type": "Question",
-      "name": "The americana is locked and pressure is starting — what is your emergency defense sequence?",
+      "name": "Locked Americana, pressure starting: what is your emergency sequence?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When caught in a locked americana with pressure being applied, execute the following sequence: First, attempt to straighten your trapped arm fully to remove the 90-degree angle required for the submission - this buys immediate time. Second, if you cannot straighten the arm, clasp your hands together or grab your own lapel to create a connection point that resists the rotation. Third, simultaneously bridge explosively toward the trapped arm side to disrupt the attacker's base. Fourth, use any momentary space created by the bridge to begin hip escaping. You must accept that this is an emergency situation and prioritize immediate action over energy conservation."
@@ -88,7 +88,7 @@ description: "How to defend against Americana from Mount in BJJ. Recognition, es
     },
     {
       "@type": "Question",
-      "name": "How should you position your arms under mount to prevent the americana entirely?",
+      "name": "Mount bottom, preventing the Americana: how do you hold your arms?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Maintain your elbows tight against your ribs with your hands positioned near your chin and collar area, creating a compact defensive shell. Never extend your arms to push on the opponent's chest, face, or hips - this is the most common way the americana setup begins. When you need to frame for escapes, use short forearm frames against the opponent's hips rather than extended arm pushes. If you must reach, keep your elbow bent and retract immediately after the frame is used. The goal is to never present a straight or isolated arm that the attacker can capture and control for the americana wrist isolation."

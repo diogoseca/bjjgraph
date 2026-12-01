@@ -90,7 +90,7 @@ description: "How to execute Back Step Pass in BJJ. Attacking perspective with s
     },
     {
       "@type": "Question",
-      "name": "Why should you step at a 45-degree angle rather than straight backward?",
+      "name": "Back Step Pass: why step at 45 degrees instead of straight back?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Stepping at an angle creates lateral distance that prevents the opponent's legs from tracking your movement. A straight backward step allows their entanglement to follow and potentially tighten, while the angled step breaks their control angle and opens a passing lane."
@@ -98,7 +98,7 @@ description: "How to execute Back Step Pass in BJJ. Attacking perspective with s
     },
     {
       "@type": "Question",
-      "name": "What are the critical grips or controls needed during the Back Step Pass?",
+      "name": "Back Step Pass: what two controls do you need during the pass?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "During execution, hands are used to strip, redirect, or pin opponent's legs as they clear. After the step, crossface control with forearm or bicep pressure across the neck is essential for completing the pass. Near hand blocks far hip to prevent guard recovery."
@@ -106,7 +106,7 @@ description: "How to execute Back Step Pass in BJJ. Attacking perspective with s
     },
     {
       "@type": "Question",
-      "name": "Your opponent begins rolling to follow your back step - how do you respond?",
+      "name": "Back Step Pass, they roll to follow you: how do you respond?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Accelerate your forward drive to beat their reinversion timing. Use their rolling momentum against them by driving your crossface as they rotate, flattening their inversion before they can reestablish the guard position. The key is not retreating further but committing forward."

@@ -917,7 +917,7 @@
   },
   "flashcards_position": [
     {
-      "question": "What structural feature distinguishes Kuzure Kesa Gatame from traditional Kesa-Gatame?",
+      "question": "Kuzure Kesa Gatame: what sets it apart from traditional Kesa-Gatame?",
       "answer": "Traditional Kesa-Gatame controls the opponent's head, wrapping the near arm around the head while their near arm is clamped under the top player's armpit. Kuzure Kesa Gatame ('broken' or modified scarf hold) abandons that head wrap and instead isolates one of the opponent's arms across the torso, clamped between the top player's armpit and chest. The primary line of control therefore runs through the trapped shoulder and the hip rather than through the head. This shift converts a largely holding position into a submission platform, because the isolated arm is immediately exposed to armlocks and shoulder locks.",
       "answer_line": "Isolates arm, not the head",
       "distractors": {
@@ -928,7 +928,8 @@
         "trap": [
           "Abandons hip control for headlock"
         ]
-      }
+      },
+      "id": "5406ce0e"
     },
     {
       "question": "How is the load split between hip and chest in Kuzure Kesa Gatame, and why does that matter?",

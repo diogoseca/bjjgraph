@@ -101,7 +101,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the optimal angle for driving shoulder pressure into the opponent's jaw?",
+        "question": "Shoulder of Justice: what is the best angle to drive into their jaw?",
         "answer": "The optimal angle is approximately 45 degrees toward the opponent's far shoulder, not straight down. This angle creates a pressure vector that travels through their cervical spine, limits head rotation completely, and makes it biomechanically impossible for them to turn their head back toward you. Straight-down pressure allows them to turn away and begin escape sequences.",
         "answer_line": "45° toward far shoulder",
         "distractors": {
@@ -112,10 +112,11 @@
           "trap": [
             "Straight down, full weight"
           ]
-        }
+        },
+        "id": "29f5fb27"
       },
       {
-        "question": "Your opponent starts bridging explosively - what adjustment do you make to maintain the position?",
+        "question": "Shoulder of Justice, they bridge hard: how do you stay on top?",
         "answer": "When opponent bridges, you should base out with your far knee posted even wider for stability, drop your hips heavier onto their near hip line, and wait for the bridge to exhaust itself. Do not fight the bridge directly - instead, ride it out while maintaining your shoulder pressure angle. As they return to the mat, immediately re-consolidate your pressure and look for submission opportunities created by their energy expenditure.",
         "answer_line": "Base wide, ride out bridge",
         "distractors": {
@@ -126,10 +127,11 @@
           "trap": [
             "Chase kimura mid-bridge"
           ]
-        }
+        },
+        "id": "8057c17d"
       },
       {
-        "question": "Why must your hips stay connected to the opponent's near hip line throughout the position?",
+        "question": "Shoulder of Justice: why keep your hips tight to their near hip?",
         "answer": "Connected hips serve multiple critical functions: they prevent shrimping movements by blocking the primary escape vector, they transfer your body weight efficiently through your center of mass into the shoulder pressure point, and they create unified body pressure rather than isolated upper body pressure. When hips disconnect or rise, opponent can shrimp underneath and begin guard recovery.",
         "answer_line": "Blocks shrimp, transfers weight",
         "distractors": {
@@ -140,10 +142,11 @@
           "trap": [
             "Raise hips for a better angle"
           ]
-        }
+        },
+        "id": "5e7e5f31"
       },
       {
-        "question": "What are the essential grip priorities when establishing Shoulder of Justice Top?",
+        "question": "Shoulder of Justice setup: what is your first grip priority?",
         "answer": "Primary priority is controlling or trapping the opponent's near-side arm to prevent defensive frames. Secondary is maintaining crossface control or head position. Tertiary is controlling the far arm if it becomes active. The near arm is most critical because extending it for relief immediately exposes high-percentage kimura attacks, making it the cornerstone of your submission dilemma system.",
         "answer_line": "Control near arm first",
         "distractors": {
@@ -154,10 +157,11 @@
           "trap": [
             "Extend near arm for control"
           ]
-        }
+        },
+        "id": "533bf66d"
       },
       {
-        "question": "How do you maintain shoulder pressure when opponent repositions their head defensively?",
+        "question": "Shoulder of Justice, they move their head: how do you keep pressure?",
         "answer": "Continuously adjust your shoulder blade angle and pressure direction based on their head position. Think of your shoulder as tracking their jaw - wherever they move their head, your shoulder follows and re-establishes the 45-degree angle toward their far shoulder. Use micro-adjustments of chest position and hip angle to maintain constant pressure without major positional changes that could create escape opportunities.",
         "answer_line": "Shoulder tracks their jaw",
         "distractors": {
@@ -168,10 +172,11 @@
           "trap": [
             "Release pressure, reset grip"
           ]
-        }
+        },
+        "id": "1769a412"
       },
       {
-        "question": "Your opponent attempts to shrimp away - what is the appropriate counter transition?",
+        "question": "Shoulder of Justice, they shrimp away: where do you advance?",
         "answer": "When opponent shrimps away, immediately transition to mount by stepping your near leg over their body, or advance to knee-on-belly if they create significant space. Their shrimping movement exposes their far side for these transitions. Alternatively, if they shrimp toward you, transition to north-south by spinning around their head while maintaining pressure. The key is capitalizing on their movement rather than simply trying to maintain the original position.",
         "answer_line": "Advance to mount or KOB",
         "distractors": {
@@ -182,10 +187,11 @@
           "trap": [
             "Extend arm to stop shrimp"
           ]
-        }
+        },
+        "id": "0f05dc76"
       },
       {
-        "question": "What common error causes rapid fatigue when applying shoulder pressure?",
+        "question": "Shoulder of Justice: what common pressure error tires you out fast?",
         "answer": "Using only shoulder and neck muscles to generate pressure without engaging full body weight and core causes rapid fatigue. The correction is to drive pressure through your center of mass - engage core, hips, and legs to transfer your body weight efficiently through the shoulder point of contact. Proper mechanics allow sustained pressure with minimal energy expenditure, while muscular pressing exhausts you quickly.",
         "answer_line": "Pressing with arms, not weight",
         "distractors": {
@@ -196,10 +202,11 @@
           "trap": [
             "Dropping full body weight down"
           ]
-        }
+        },
+        "id": "367b2ccb"
       },
       {
-        "question": "How do you recover if opponent partially escapes and establishes a frame?",
+        "question": "Shoulder of Justice, they half escape and frame: how do you recover?",
         "answer": "First, re-establish hip connection by dropping your hips back to their hip line. Then systematically collapse their frame using your body weight rather than arm strength - walk your pressure into their frame until it fails. If the frame is elbow-to-knee connected, you may need to switch to north-south or knee-on-belly to attack from a different angle. Never try to maintain Shoulder of Justice against an established structural frame.",
         "answer_line": "Re-connect hips, collapse frame",
         "distractors": {
@@ -210,7 +217,8 @@
           "trap": [
             "Keep pressing, ignore frame"
           ]
-        }
+        },
+        "id": "33bcb02c"
       }
     ],
     "decision_tree": [
@@ -855,7 +863,7 @@
   },
   "flashcards_position": [
     {
-      "question": "What structural feature distinguishes Shoulder of Justice from standard side control?",
+      "question": "Shoulder of Justice: what sets it apart from standard side control?",
       "answer": "Standard side control distributes the top player's weight broadly across the chest and torso, whereas Shoulder of Justice concentrates that weight into a single point by driving the shoulder blade into the opponent's jaw and chin line. This turns a wide pin into a narrow pressure vector aimed at the temporomandibular joint and cervical spine. The reduced contact area multiplies the felt pressure at that one point, making it far more uncomfortable than the even distribution of a classic pin. The configuration otherwise retains the perpendicular chest-to-chest orientation and hip connection common to all side control variants.",
       "answer_line": "Weight focused into jaw point",
       "distractors": {
@@ -866,10 +874,11 @@
         "trap": [
           "Even weight across the torso"
         ]
-      }
+      },
+      "id": "55bdb39f"
     },
     {
-      "question": "Why is the shoulder pressure directed at an angle toward the far shoulder rather than straight down?",
+      "question": "Shoulder of Justice: what does angling toward the far shoulder do?",
       "answer": "Angling the pressure vector at roughly 45 degrees toward the opponent's far shoulder routes force through the cervical spine and pins the head in a rotated position, eliminating the head mobility needed to begin most escapes. A straight-down vector lets the bottom player turn their head away and start creating the space that leads to framing and shrimping. The angled drive means whichever way the head is turned, it cannot rotate back toward the pressure source. This single geometric choice is what converts ordinary shoulder weight into the position's defining control.",
       "answer_line": "Locks cervical spine rotation",
       "distractors": {
@@ -880,7 +889,8 @@
         "trap": [
           "Straight down works just as well"
         ]
-      }
+      },
+      "id": "442d075b"
     },
     {
       "question": "In the Shoulder of Justice, how does tying your hips to their near hip define control?",

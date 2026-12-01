@@ -104,7 +104,7 @@ description: "How to execute hand fighting defense from back control in BJJ. Com
     },
     {
       "@type": "Question",
-      "name": "Your opponent switches their choking arm when you establish two-on-one - what is your response?",
+      "name": "Back bottom, they switch choking arms on your two-on-one: what now?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately redirect both hands to the new choking arm using the same two-on-one methodology. Keep chin tucked centrally and maintain awareness of both arms throughout. The switch itself creates a brief window where neither arm threatens, which can be used for escape initiation."

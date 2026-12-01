@@ -74,7 +74,7 @@ description: "Learn to attack the Bow and Arrow Choke from back control. Step-by
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What does the Bow and Arrow Choke target, and how does the collar create compression?",
+      "name": "Bow and Arrow: what gets squeezed, and by what?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The Bow and Arrow Choke targets both carotid arteries on the sides of the neck. The gi collar material wraps across the front of the neck with the reinforced seam and wrist blade pressing into one carotid while the collar fabric compresses the other. The two-directional pull between the collar hand and the leg grip tightens this loop progressively, creating bilateral blood flow restriction that leads to unconsciousness within seconds of full application."
@@ -82,7 +82,7 @@ description: "Learn to attack the Bow and Arrow Choke from back control. Step-by
     },
     {
       "@type": "Question",
-      "name": "From back control, they fight your collar grip with both hands — what attack opens up?",
+      "name": "Back Control, both their hands fight your collar grip: what opens up?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When the opponent commits both hands to fighting the collar grip, their neck is completely undefended against the rear naked choke. Transition immediately to an RNC attempt by releasing or maintaining the collar while your free arm snakes under the chin. The opponent cannot simultaneously fight the collar and defend the RNC, creating a fundamental dilemma. If they release the collar to defend the RNC, re-establish the collar grip deeper."
@@ -90,7 +90,7 @@ description: "Learn to attack the Bow and Arrow Choke from back control. Step-by
     },
     {
       "@type": "Question",
-      "name": "What is the correct depth for the collar grip, and how do you recognize when it is too shallow?",
+      "name": "Bow and Arrow: how deep should your collar grip be?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The correct depth positions the blade of your wrist directly across the carotid artery, with the collar seam past the opponent's chin line and sitting on the front of the neck. A grip is too shallow when the collar material sits on the jaw or chin rather than the neck, when the opponent can relieve pressure by simply tucking their chin, or when the choke produces pain in the jaw but no blood restriction sensation. Walk the grip deeper using a caterpillar motion if the initial placement is above the chin."
@@ -98,7 +98,7 @@ description: "Learn to attack the Bow and Arrow Choke from back control. Step-by
     },
     {
       "@type": "Question",
-      "name": "Why is controlling the far leg essential to the bow and arrow finish, and what happens without it?",
+      "name": "Bow and Arrow: why is far leg control key to the finish?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The far leg grip creates the opposing force vector that gives the bow and arrow its mechanical advantage. Without the leg control, the choke relies solely on collar pull, which generates insufficient compression because the opponent can simply follow the direction of pull and close the gap. The leg grip stretches the opponent's body into an arc, preventing them from tucking or rotating to relieve pressure, and multiplies the effective force on the collar by creating a longer lever arm between the two grip points."
@@ -106,7 +106,7 @@ description: "Learn to attack the Bow and Arrow Choke from back control. Step-by
     },
     {
       "@type": "Question",
-      "name": "What are the immediate steps when your partner goes unconscious from the bow and arrow?",
+      "name": "Bow and Arrow, partner goes unconscious: what do you do right away?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately release all grips and pressure the moment you detect unconsciousness, which presents as sudden loss of muscle tension, arms dropping, or no response to verbal cues. Place the partner on their back, elevate their legs above heart level to restore blood flow to the brain, and monitor for breathing. Most people regain consciousness within 10-20 seconds. Do not shake them or apply stimulation. If they do not regain consciousness within 20 seconds, call for medical assistance immediately. Stay with them until they are fully alert and oriented."
@@ -114,7 +114,7 @@ description: "Learn to attack the Bow and Arrow Choke from back control. Step-by
     },
     {
       "@type": "Question",
-      "name": "They start turning toward you during the seatbelt-to-collar transition — what do you do?",
+      "name": "Seatbelt to Collar Grip, they turn toward you: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "If you have already established the collar grip, maintain it and use your remaining hook to slow their rotation. Pull the collar tight to prevent them from completing the turn, as the collar itself becomes a rotation check. If the collar is not yet secured, abandon the bow and arrow attempt and re-establish the seatbelt to maintain back control, as losing the back is a far worse outcome than missing one submission attempt. Position retention always takes priority over submission attempts."

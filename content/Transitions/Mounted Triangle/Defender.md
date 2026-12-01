@@ -56,7 +56,7 @@ description: "How to defend against Mounted Triangle in BJJ. Recognition cues, d
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is your best defensive window against the mounted triangle, and what do you do in it?",
+      "name": "Mounted Triangle, they drag your arm before the leg swing: your move?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The highest-percentage window is during the arm isolation phase before the attacker's leg swings over your head. When you feel them gripping your wrist and pulling your arm across your centerline, immediately retract your elbow to your hip, turn your body toward the attacker, and grip your own collar or lapel to anchor the arm. Preventing the head-and-arm isolation entirely is far easier than escaping a locked triangle."
@@ -64,7 +64,7 @@ description: "How to defend against Mounted Triangle in BJJ. Recognition cues, d
     },
     {
       "@type": "Question",
-      "name": "The mounted triangle is locked but your free arm is loose — where do you place it and why?",
+      "name": "Mounted Triangle locked, one arm free: where do you place it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Place your free arm as a frame against the attacker's hip bone on the side you plan to hip escape toward. This creates a structural barrier that prevents them from settling their weight and generates the lateral space you need for hip escaping. Never push upward on their legs, as this fights their strongest leverage angle and wastes energy. The hip frame converts your arm strength into directional movement rather than a static battle against the triangle."
@@ -72,7 +72,7 @@ description: "How to defend against Mounted Triangle in BJJ. Recognition cues, d
     },
     {
       "@type": "Question",
-      "name": "Why is bridging straight up useless against the mounted triangle, and which direction works?",
+      "name": "Mounted Triangle: which way should you bridge?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Bridging straight up is ineffective because the attacker's triangle leg configuration still provides lateral base stability, and the figure-four lock around your neck absorbs upward force through the squeeze. Instead, bridge at a 45-degree angle toward the choking leg side where the attacker's base is weakest—that leg is committed to the triangle rather than posted for stability. This direction attacks their structural vulnerability and can displace their balance enough to create escape space."
@@ -80,7 +80,7 @@ description: "How to defend against Mounted Triangle in BJJ. Recognition cues, d
     },
     {
       "@type": "Question",
-      "name": "They shift from mounted triangle toward an armbar on your trapped arm — how do you protect it?",
+      "name": "Mounted Triangle to armbar: how do you protect your trapped arm?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately bend your trapped arm sharply and grip your own opposite bicep or wrist with your free hand to create a two-on-one defensive structure. Turn your body toward the attacker to prevent the hip rotation they need for the armbar angle. Their transition from triangle to armbar requires them to release some triangle pressure—use that moment to hip escape toward them and try to get your elbow back to your hip. The transition window is your escape opportunity."
@@ -88,7 +88,7 @@ description: "How to defend against Mounted Triangle in BJJ. Recognition cues, d
     },
     {
       "@type": "Question",
-      "name": "How should you manage your breathing and energy when trapped in a locked Mounted Triangle?",
+      "name": "Mounted Triangle locked: how do you manage breathing and energy?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Breathe deliberately through your nose with controlled exhales, avoiding the impulse to hold your breath or gasp. The triangle compresses blood flow, and panic breathing accelerates oxygen depletion. Between escape attempts, relax all muscles except those maintaining your defensive structure—chin tuck, arm protection, and hip frame. Save explosive efforts for genuine escape windows when you feel the attacker's weight shift. Accept discomfort as temporary and focus on technical execution rather than fighting panic."
@@ -96,7 +96,7 @@ description: "How to defend against Mounted Triangle in BJJ. Recognition cues, d
     },
     {
       "@type": "Question",
-      "name": "They walk their hips perpendicular to cut the triangle angle — what does that mean for your timing?",
+      "name": "Mounted Triangle, they start walking to cut the angle: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The angle cut is the finishing mechanic that converts a locked triangle into a tight choke—once perpendicular, the choke becomes extremely difficult to survive. This means your defensive urgency increases dramatically. Before they achieve full angle, you still have options: frame on their hip to prevent the walk, bridge to disrupt their base during the movement, or turn into them to collapse the angle. Once the angle is fully cut with their hips perpendicular and head control established, your survival window narrows to seconds."

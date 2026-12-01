@@ -68,7 +68,7 @@ description: "How to execute Knee Slice from Half in BJJ. Attacking perspective 
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why is establishing the crossface before attempting the knee slice critical to the pass's success?",
+      "name": "Knee Slice: what does getting the crossface first do to them?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The crossface eliminates the opponent's ability to turn into you and create defensive frames. It pins their bottom shoulder to the mat, flattening their posture and removing their strongest defensive position. Without the crossface, they can easily use their arms to create space, block your knee, or recover guard. The crossface also controls their head, which controls their entire body's orientation."
@@ -76,7 +76,7 @@ description: "How to execute Knee Slice from Half in BJJ. Attacking perspective 
     },
     {
       "@type": "Question",
-      "name": "What is the correct angle for the slicing knee, and why does this angle matter?",
+      "name": "Knee Slice: at what angle does your slicing knee travel?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The knee should slice at approximately 45 degrees toward the opponent's far hip, not straight across their body. This angle matters because it creates the most efficient cutting motion that separates their legs while avoiding getting stuck on their thigh. A straight angle creates too much resistance, while too wide an angle sacrifices pressure and allows them to recover. The diagonal motion also naturally positions you for the side control transition."
@@ -84,7 +84,7 @@ description: "How to execute Knee Slice from Half in BJJ. Attacking perspective 
     },
     {
       "@type": "Question",
-      "name": "How do you address an opponent who establishes a strong underhook during your knee slice attempt?",
+      "name": "Knee Slice, they get a strong underhook: how do you respond?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "First, recognize that their underhook significantly compromises your pass. You have several options: swim your arm over theirs to re-establish your underhook, grip their underhooking wrist and apply a kimura lock to neutralize the threat, or abandon the knee slice entirely and switch to a different passing angle such as the backstep or long step. Never force the pass against a strong underhook as it leads to scrambles or sweeps."
@@ -100,7 +100,7 @@ description: "How to execute Knee Slice from Half in BJJ. Attacking perspective 
     },
     {
       "@type": "Question",
-      "name": "Your opponent posts their hand on your hip as you initiate the knee slice - how do you adjust?",
+      "name": "Knee Slice from Half Guard, they post a hand on your hip: what now?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Their hand post creates a frame that prevents forward pressure. Address this by first tightening your crossface to limit their hip mobility, then use your underhook arm to strip their posting hand by cupping their elbow and driving it across their body. Alternatively, drive your hip into their hand while maintaining forward pressure to collapse their frame, or switch to a leg weave variation by stepping your free leg over their framing arm."
@@ -108,7 +108,7 @@ description: "How to execute Knee Slice from Half in BJJ. Attacking perspective 
     },
     {
       "@type": "Question",
-      "name": "In the knee slice, what force direction should your knee apply instead of pressing down?",
+      "name": "Knee Slice: which way should your knee drive instead of straight down?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The force should be diagonal - driving your knee toward their far hip at approximately 45 degrees while simultaneously applying downward hip pressure. This differs from pressing straight down because pure downward force gets blocked by their thigh and creates a stalemate. The diagonal vector cuts across the grain of their leg, separating their knees apart while your hip weight prevents them from simply rotating to follow your movement. Think of it as slicing across, not pressing through."

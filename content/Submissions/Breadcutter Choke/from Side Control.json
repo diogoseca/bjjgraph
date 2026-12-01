@@ -292,7 +292,7 @@
     ],
     "flashcards": [
       {
-        "question": "What anatomical structures does the Breadcutter Choke primarily attack?",
+        "question": "Breadcutter Choke: what does it mainly attack?",
         "answer": "The Breadcutter Choke primarily compresses both carotid arteries using a scissors-like action between the behind-the-neck collar grip and the cross-collar forearm. The collar pulls against one carotid while the forearm drives across the other, creating bilateral vascular compression that restricts blood flow to the brain.",
         "safety_critical": false,
         "answer_line": "Both carotid arteries",
@@ -304,10 +304,11 @@
           "trap": [
             "Crank the neck for a spine lock"
           ]
-        }
+        },
+        "id": "74ee97af"
       },
       {
-        "question": "Why is the depth of the behind-the-neck collar grip critical to finishing the choke?",
+        "question": "Breadcutter Choke: why does a deep behind-the-neck grip matter?",
         "answer": "A deeper grip behind the neck means less distance is required to close the choking mechanism and more of the collar fabric contacts the far-side carotid artery. A shallow grip leaves slack that the opponent can exploit to create defensive space, and the collar may slide off the artery during the finishing sprawl, reducing compression effectiveness significantly.",
         "safety_critical": false,
         "answer_line": "Deeper grip closes choke sooner",
@@ -319,10 +320,11 @@
           "trap": [
             "Sit up to reach deeper mid-feed"
           ]
-        }
+        },
+        "id": "f8118bfd"
       },
       {
-        "question": "What control must be maintained before initiating the collar feed to prevent escape?",
+        "question": "Breadcutter Choke: what control must you keep before the collar feed?",
         "answer": "You must have established heavy side control with crossface pressure driving the opponent's face away, chest-to-chest perpendicular contact, and your near knee blocking their far hip. Without settled positional control, the opponent will escape during the grip transition phase when one of your hands is occupied with the lapel feed rather than controlling their body.",
         "safety_critical": false,
         "answer_line": "Crossface plus knee block hip",
@@ -334,10 +336,11 @@
           "trap": [
             "Release hip control first"
           ]
-        }
+        },
+        "id": "0e35573c"
       },
       {
-        "question": "Breadcutter from side control: they tuck their chin hard — how do you adjust?",
+        "question": "Side Control Breadcutter, they tuck their chin: how do you adjust?",
         "answer": "Drive the forearm blade across the jawline rather than directly across the throat. The jaw acts as a lever that forces the chin up and exposes the neck. Alternatively, use the crossface hand to push their chin upward before sliding the choking forearm into position. The chin tuck defense becomes ineffective once the forearm gains purchase on the jaw.",
         "safety_critical": false,
         "answer_line": "Blade forearm across the jawline",
@@ -349,10 +352,11 @@
           "trap": [
             "Sit up and crank the head down"
           ]
-        }
+        },
+        "id": "f17888cc"
       },
       {
-        "question": "What happens if the opponent bridges explosively during your finishing sprawl?",
+        "question": "Breadcutter Choke, grips set, they bridge into your sprawl: what now?",
         "answer": "If the grips are fully secured, maintain the sprawl and ride the bridge by keeping chest weight committed through the forearm. The bridge actually helps close the choke if your position is correct. If the grips are not fully set, the bridge may create enough space for them to turn in and recover guard, so you must abandon the choke and secure side control.",
         "safety_critical": false,
         "answer_line": "Maintain sprawl, ride the bridge",
@@ -364,10 +368,11 @@
           "trap": [
             "Roll to back, finish from guard"
           ]
-        }
+        },
+        "id": "d66cac76"
       },
       {
-        "question": "Why should you never spike or jerk the Breadcutter Choke during training?",
+        "question": "Breadcutter Choke in training: why should you never spike or jerk it?",
         "answer": "Sudden explosive force on the neck can cause tracheal damage, cervical spine injury, and carotid artery trauma that may require surgery and weeks to months of recovery. Blood chokes compress the carotid arteries and can cause unconsciousness within seconds, so a gradual controlled application gives the training partner adequate time to recognize the choke and tap before losing consciousness.",
         "safety_critical": true,
         "answer_line": "Risks neck injury, no tap time",
@@ -379,10 +384,11 @@
           "trap": [
             "The risk is only minor bruising"
           ]
-        }
+        },
+        "id": "47a82c6a"
       },
       {
-        "question": "What is the proper release protocol when your partner taps to the Breadcutter Choke?",
+        "question": "Breadcutter Choke, your partner taps: what do you do?",
         "answer": "Immediately release the collar grip upon any tap signal, including verbal, physical hand or foot tap, or body going limp. Remove body weight and pressure from the opponent's neck, allow them to turn to a safe position, verify they are breathing normally and conscious, and give them recovery time before continuing. Never hold the choke even momentarily after a tap.",
         "safety_critical": true,
         "answer_line": "Release at once, check breathing",
@@ -394,10 +400,11 @@
           "trap": [
             "Hold until they go limp"
           ]
-        }
+        },
+        "id": "c0b5733c"
       },
       {
-        "question": "How does the Breadcutter Choke chain with other attacks when the opponent defends the collar grip?",
+        "question": "Breadcutter, they defend your collar grip: what submissions open up?",
         "answer": "When the opponent focuses on stripping collar grips, their arms move away from their body and their attention shifts to hand fighting. This opens opportunities for americana and kimura attacks on the exposed arms, arm triangle setups when they bring an arm across their neck defensively, and transitions to mount or knee on belly while they are occupied with grip defense rather than positional escape.",
         "safety_critical": false,
         "answer_line": "Americana or kimura on the arm",
@@ -409,7 +416,8 @@
           "trap": [
             "Stand up to reset the grip fight"
           ]
-        }
+        },
+        "id": "3e8e25c6"
       }
     ],
     "clips": [

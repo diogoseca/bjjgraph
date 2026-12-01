@@ -56,7 +56,7 @@ description: "How to defend against Triangle from Closed Guard in BJJ. Recogniti
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why is preventing a closed guard triangle more effective than escaping one that is locked?",
+      "name": "Closed Guard Triangle: what is the most reliable way to stay safe?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Once the attacker achieves all three structural elements - perpendicular angle, ankle locked behind the knee, and fully broken posture - the triangle creates bilateral compression of both carotid arteries that produces unconsciousness within 5-10 seconds. At this stage, even technically correct escape attempts may not succeed before the blood choke takes effect. Prevention through posture maintenance, tight elbows, and immediate response to wrist control prevents the attacker from ever establishing these three elements, keeping the defender in a position where their escape percentage remains high."
@@ -64,7 +64,7 @@ description: "How to defend against Triangle from Closed Guard in BJJ. Recogniti
     },
     {
       "@type": "Question",
-      "name": "Caught in a locked triangle, which way should you turn, and why is the other way worse?",
+      "name": "Triangle locked on you: which way should you turn?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Turn toward the choking leg - the leg whose knee is pressed against the side of your neck. Turning this direction compresses the space between your shoulder and the attacker's thigh, reducing the pressure the knee can apply to your neck. Turning away from the choking leg exposes the vulnerable back of your neck to the choking knee and actually increases the bilateral compression. Additionally, turning away creates the exact rotation the attacker needs to transition to omoplata on your trapped arm, adding a second submission threat."
@@ -72,7 +72,7 @@ description: "How to defend against Triangle from Closed Guard in BJJ. Recogniti
     },
     {
       "@type": "Question",
-      "name": "How does the 'two arms in or two arms out' rule guide your defense against triangle setups?",
+      "name": "Closed Guard, stopping triangles: what is the rule for your arms?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The triangle choke requires asymmetric arm position - one arm trapped inside and one outside - to create the shoulder wedge that produces choking pressure. If both your arms are inside the opponent's guard (elbows tight to body, hands on their hips), they cannot isolate one arm for the triangle. Similarly, if you can get both arms outside during a triangle attempt, the choke loses its shoulder wedge and becomes ineffective. The critical error is allowing one arm to drift inside while the other stays out, which is exactly the configuration the attacker needs. Maintaining disciplined arm position in closed guard eliminates the triangle threat before it begins."
@@ -80,7 +80,7 @@ description: "How to defend against Triangle from Closed Guard in BJJ. Recogniti
     },
     {
       "@type": "Question",
-      "name": "Caught in a triangle, why is yanking your trapped arm free dangerous, and what does it expose?",
+      "name": "Locked Triangle: what must you do before freeing your trapped arm?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Pulling the trapped arm straight back while the triangle is locked feeds directly into an armbar. The attacker simply pivots their legs over your face while your arm is already extended from the extraction attempt, creating a fully locked armbar position. The arm extraction movement also temporarily increases space in the triangle, allowing the attacker to adjust their angle or deepen the lock. Instead of pulling the arm out directly, you must first address the triangle structure by turning toward the choking leg or stacking to change the angle, then extract the arm from a position where the armbar transition is blocked by your body positioning."
@@ -88,7 +88,7 @@ description: "How to defend against Triangle from Closed Guard in BJJ. Recogniti
     },
     {
       "@type": "Question",
-      "name": "What physical signs mean you must tap now rather than keep escaping a locked triangle?",
+      "name": "Locked Triangle: which warning signs mean you must tap now?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Physical warning signs include: vision narrowing or darkening at the edges (tunnel vision), a feeling of pressure building in your head and face, hearing becoming muffled or distant, difficulty thinking clearly or processing defensive options, involuntary relaxation of your muscles despite wanting to resist, and a warm or tingling sensation in your face and ears from blood pooling. If you experience any of these signs, you must tap immediately rather than continuing escape attempts, as unconsciousness can follow within seconds. In training, there is no tactical benefit to pushing past these warning signs - tap, reset, and drill the defense from an earlier stage."

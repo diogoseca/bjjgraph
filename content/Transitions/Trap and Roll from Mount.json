@@ -256,7 +256,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the optimal timing window to initiate the trap and roll bridge?",
+        "question": "Trap and Roll: when is the best time to bridge?",
         "answer": "Bridge just as the opponent commits an arm forward and their weight is centered or shifting toward the trapped side. Bridging during a weight shift amplifies the force needed to break their base. Bridging against a fully settled, centered opponent wastes energy because their balanced base can absorb the bridge force.",
         "distractors": {
           "plausible": [
@@ -267,10 +267,11 @@
             "Wait until they climb to high mount"
           ]
         },
-        "answer_line": "When they reach and weight shifts"
+        "answer_line": "When they reach and weight shifts",
+        "id": "8bdabc5e"
       },
       {
-        "question": "What conditions must exist before you can successfully attempt the trap and roll?",
+        "question": "Trap and Roll: what setup do you need before you try it?",
         "answer": "You need a trapped arm, a hooked foot on the same side, feet walked close to your hips, and the opponent not in high mount. The committed arm must be capturable, and the corresponding same-side foot must be hookable with your leg; feet close to your hips give maximum bridge power, while high mount severely compromises your bridge leverage. Missing any one condition dramatically reduces success probability.",
         "distractors": {
           "plausible": [
@@ -281,10 +282,11 @@
             "Attempt anytime from mount"
           ]
         },
-        "answer_line": "Trapped arm, foot hook, feet close"
+        "answer_line": "Trapped arm, foot hook, feet close",
+        "id": "bfa89654"
       },
       {
-        "question": "Why must the bridge direction be at a 45-degree angle rather than straight upward?",
+        "question": "Trap and Roll: which direction do you bridge?",
         "answer": "A straight-up bridge lifts the opponent but leaves their base intact on both sides, allowing them to simply settle back down when the bridge expires. The 45-degree angle directs force over the shoulder where the arm and foot are trapped, targeting the exact line where the opponent has no base to catch themselves. This converts the bridge energy into rotational force that topples them over their weakest structural point.",
         "answer_line": "45° angle over trapped shoulder",
         "distractors": {
@@ -295,10 +297,11 @@
           "trap": [
             "Roll to the free side, giving back"
           ]
-        }
+        },
+        "id": "3c6b30b4"
       },
       {
-        "question": "What is the most common reason the trap and roll fails at the moment of the bridge?",
+        "question": "Trap and Roll: what most often makes it fail as you bridge?",
         "answer": "The most common failure point is neglecting to trap the corresponding foot before bridging. Without the foot hook, the opponent can simply step their leg out wide to post on the mat and maintain base regardless of how powerful the bridge is. Even a technically perfect arm trap and explosive bridge will fail if the opponent has a free leg to post with on the bridge side.",
         "answer_line": "Forgetting the foot hook",
         "distractors": {
@@ -309,7 +312,8 @@
           "trap": [
             "Push their chest away, offer armbar"
           ]
-        }
+        },
+        "id": "a400ea41"
       },
       {
         "question": "How should you secure the opponent's wrist during the arm trap phase?",
@@ -326,7 +330,7 @@
         }
       },
       {
-        "question": "Your opponent posts their free hand when you bridge - how do you adjust your escape strategy?",
+        "question": "Trap and Roll, they post their free hand as you bridge: what next?",
         "answer": "Immediately abandon the trap and roll and switch to an elbow escape on the side where they posted. Their posting hand has shifted their weight and created a high frame on one side, opening space on the opposite hip for your knee to slide through. The failed trap and roll has actually improved your elbow escape setup by forcing the opponent to compromise their base distribution. This chain is the fundamental mount escape dilemma.",
         "answer_line": "Switch to elbow escape that side",
         "distractors": {
@@ -337,10 +341,11 @@
           "trap": [
             "Turn belly down and give the back"
           ]
-        }
+        },
+        "id": "1aeabf2b"
       },
       {
-        "question": "Can you execute the trap and roll when the opponent is in high mount with knees near your armpits?",
+        "question": "High Mount, knees near your armpits: what comes before Trap and Roll?",
         "answer": "No, high mount destroys your bridge leverage; you must first push the opponent back to standard mount before rolling. With their weight positioned forward on your chest and knees near your armpits, you cannot generate sufficient hip extension to break their balance. Walk your elbows inside their knees to push them back down to standard mount, then attempt the trap and roll with restored bridge leverage.",
         "distractors": {
           "plausible": [
@@ -351,10 +356,11 @@
             "Push their hips with straight arms"
           ]
         },
-        "answer_line": "Push back to standard mount first"
+        "answer_line": "Push back to standard mount first",
+        "id": "5ea380fb"
       },
       {
-        "question": "Your trap and roll fails and they climb toward high mount — what do you do immediately?",
+        "question": "Failed Trap and Roll, they climb up your chest: what do you do now?",
         "answer": "Immediately shift to a defensive priority of preventing the high mount advancement. Walk your elbows inside their knees to block further upward progression, turn slightly to one side to avoid a flat position, and re-establish frames on their hips. Do not attempt another bridge-based escape from high mount. Instead, focus on returning them to standard mount height where trap and roll leverage is restored, or use frames and hip escapes to create space for guard recovery.",
         "answer_line": "Block knees, prevent high mount",
         "distractors": {
@@ -365,7 +371,8 @@
           "trap": [
             "Go flat and turn away"
           ]
-        }
+        },
+        "id": "a22d2762"
       },
       {
         "question": "Trapped arm: what grip do you use to control it?",
@@ -383,7 +390,7 @@
         "id": "986dfd9d"
       },
       {
-        "question": "How does the trap and roll integrate with the elbow escape to create a complete mount escape system?",
+        "question": "Mount bottom: how do Trap and Roll and Elbow Escape work together?",
         "answer": "The trap and roll and elbow escape create a binary dilemma for the mounted opponent. To prevent the trap and roll, they must keep their arms retracted and base wide, but this makes their weight distribution higher and more susceptible to hip escape. To prevent the elbow escape, they must keep tight pressure and low hips, but this brings their arms closer to trapping range. Each failed attempt of one escape improves the conditions for the other, creating a systematic escape engine.",
         "answer_line": "Each escape sets up the other",
         "distractors": {
@@ -394,7 +401,8 @@
           "trap": [
             "Bridge over and over till gassed"
           ]
-        }
+        },
+        "id": "7d3754cb"
       }
     ],
     "safety_considerations": "The trap and roll is one of the safest escape techniques in BJJ as it involves no joint manipulation or strangulation risk. The primary safety concern is neck strain during explosive bridging, which can be mitigated by driving through the shoulders and hips rather than the neck. Practitioners with cervical spine issues should modify the bridge angle and intensity. During training, the rolling partner should be prepared for the reversal to avoid landing awkwardly, and beginners should practice at controlled speeds before adding explosive power.",

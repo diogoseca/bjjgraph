@@ -1096,7 +1096,7 @@
   },
   "flashcards_position": [
     {
-      "question": "What structurally defines the clinch and distinguishes it from adjacent standing exchanges?",
+      "question": "Clinch: what sets it apart from other standing exchanges?",
       "answer": "The clinch is a close-range standing engagement where both grapplers have established upper-body contact through ties such as underhooks, overhooks, collar ties, or body locks, closing the distance from open striking or grip-fighting range into arm's-reach proximity. Unlike a neutral standing position where practitioners exchange sleeve, collar, or wrist grips at extension, the clinch is defined by connection at the head, shoulders, and torso, so both players' centers of mass are close and directly influence each other. This proximity removes the reaction time that distance provides, making the exchange one of continuous pressure and grip adjustment rather than discrete grip attempts. The defining feature is mutual upper-body attachment that couples the two bodies into a single dynamic control system.",
       "answer_line": "Mutual upper-body contact",
       "distractors": {
@@ -1107,10 +1107,11 @@
         "trap": [
           "Striking range with light grips"
         ]
-      }
+      },
+      "id": "66019dab"
     },
     {
-      "question": "Why is head position the master control point of the clinch for whoever wins it?",
+      "question": "Clinch: what does winning head position let you control?",
       "answer": "Whoever wins head position dictates the posture, angle, and leverage available to both players, because the head sits atop the spine and controlling it bends the opponent's posture and steers their base. The dominant player presses their forehead into the opponent's shoulder, chest, or the side of the neck, using skeletal pressure rather than muscular effort to break the opponent's upright structure and limit their offensive angles. A broken-posture opponent cannot generate power for takedowns or effectively fight grips, while the head-controlling player gains the leverage to snap down, circle to angles, or set up entries. This is why the head is contested continuously and why superior grips are difficult to exploit without first securing head control.",
       "answer_line": "Controls posture and leverage",
       "distractors": {
@@ -1121,7 +1122,8 @@
         "trap": [
           "Ignore it till grips are won"
         ]
-      }
+      },
+      "id": "cc4c07b1"
     },
     {
       "question": "How does pummeling function as the central mechanic both clinch players are constantly running?",
