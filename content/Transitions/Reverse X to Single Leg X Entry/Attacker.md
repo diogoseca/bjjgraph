@@ -106,7 +106,7 @@ description: "How to execute Reverse X to Single Leg X Entry in BJJ. Attacking p
     },
     {
       "@type": "Question",
-      "name": "When is the optimal timing window to initiate this transition?",
+      "name": "Reverse X to Single Leg X Entry: when should you try it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The optimal timing is when your opponent begins stepping back, widening their base, or actively working to clear your far hook from behind their knee. Their backward or lateral movement provides the momentum and space needed to reconfigure your hooks safely. Avoid attempting this transition when the opponent is driving forward aggressively - instead use their forward pressure for elevation sweeps from Reverse X or transition to Deep Half Guard, which benefits from their committed forward weight."

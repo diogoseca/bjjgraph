@@ -90,7 +90,7 @@ description: "Learn to execute the Reguard from Pocket Half Guard as the bottom 
     },
     {
       "@type": "Question",
-      "name": "What are the entry requirements that must exist before you can attempt this reguard?",
+      "name": "Reguard from Pocket Half Guard: what must be in place first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Four conditions must be present: the half guard leg entanglement must still be intact with the opponent's leg trapped, sufficient hip mobility must remain for a shrimp, the pocket half guard must be recognizably compromised through underhook stripping or crossface establishment, and enough upper body mobility must exist to transition from underhook to frame without the opponent intercepting the movement. If hip mobility is already gone, transition to deep half guard instead."

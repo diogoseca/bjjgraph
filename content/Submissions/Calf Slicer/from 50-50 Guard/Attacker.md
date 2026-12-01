@@ -114,7 +114,7 @@ description: "Learn to attack the calf slicer from 50-50 Guard with step-by-step
     },
     {
       "@type": "Question",
-      "name": "How should you release the calf slicer after your training partner taps?",
+      "name": "Calf Slicer from 50-50 Guard: how do you release after the tap?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Upon any tap signal, immediately release your grip on the opponent's foot, then slowly remove your shin pressure from the calf without jerking. Carefully unwrap your figure-four or triangle lock, and allow your partner to extend their leg naturally at their own pace before fully disengaging from the position. Check that your partner has full mobility and normal sensation in the affected leg before continuing to train. Never hold any compression after a tap to practice the finishing position."

@@ -106,7 +106,7 @@ description: "How to execute Reverse X-Guard to Standard X-Guard in BJJ. Attacki
     },
     {
       "@type": "Question",
-      "name": "When is the optimal timing window to attempt this transition?",
+      "name": "Reverse X-Guard to Standard X-Guard: when should you try it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The optimal time is when your opponent successfully defends your Reverse X-Guard sweep by widening their base or shifting weight to the attacked side. Their defensive commitment creates vulnerability to opposite-side attacks. It is also effective when they begin dropping weight to smash, as you can use their forward pressure to facilitate the hip rotation needed for hook repositioning."

@@ -90,7 +90,7 @@ description: "Execute the Z-Guard sweep as the bottom player. Step-by-step guide
     },
     {
       "@type": "Question",
-      "name": "What is the most critical mechanical detail that determines sweep success or failure?",
+      "name": "Sweep from Z-Guard: what detail matters most?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The simultaneous coordination of knee shield extension and underhook pull is the single most critical mechanic. These two forces must work together as a push-pull system creating rotational force. If the knee shield extends without the underhook pull, you merely push the opponent away. If you pull without extending, you lack the displacement to tip them. The synchronized timing of both actions creates the rotational torque needed to sweep."
