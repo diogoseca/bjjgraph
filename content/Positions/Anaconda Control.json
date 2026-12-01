@@ -172,7 +172,7 @@
         }
       },
       {
-        "question": "How do you manage energy expenditure during extended anaconda control exchanges?",
+        "question": "Anaconda Control: how do you hold it long without burning out?",
         "answer": "Energy management in anaconda control relies on structure over strength. Use your skeleton and body weight rather than muscular squeezing to maintain pressure. Keep your grip locked but relaxed between submission attempts - constant maximum squeezing exhausts your forearms without benefit. Breathe steadily and stay patient. The position favors the attacker energetically because the defender must actively fight against both the choke and the positional control simultaneously.",
         "answer_line": "Structure over strength, relax grip",
         "distractors": {
@@ -183,7 +183,8 @@
           "trap": [
             "Hold breath, clamp down hard"
           ]
-        }
+        },
+        "id": "c77fa924"
       },
       {
         "question": "Your opponent partially escapes and you feel the control slipping - how do you recover?",

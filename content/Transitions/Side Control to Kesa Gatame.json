@@ -499,7 +499,7 @@
     ],
     "flashcards": [
       {
-        "question": "What earliest cue tells you they're going to Kesa Gatame rather than mount or north-south?",
+        "question": "Kesa Gatame, not mount or north-south: what is the earliest cue?",
         "answer": "The earliest cue specific to Kesa Gatame is feeling their crossface arm threading deeper under your neck, converting from a forearm-across-jaw crossface to a full bicep-around-head wrap. This head wrap threading does not occur in mount or north-south transitions, making it the most reliable early indicator. The secondary cue is feeling their hips begin to rotate to face your head while maintaining seated contact near your shoulder, which differs from the hip elevation of a mount transition or the circling movement of a north-south transition.",
         "answer_line": "Crossface deepens to head wrap",
         "distractors": {
@@ -510,10 +510,11 @@
           "trap": [
             "Base leg posts wide immediately"
           ]
-        }
+        },
+        "id": "105380fb"
       },
       {
-        "question": "Why is turning in for the back the highest-reward escape from established Kesa Gatame?",
+        "question": "Kesa Gatame: what makes turning in the highest-reward escape?",
         "answer": "The Kesa Gatame position inherently exposes the top player's back because they sit perpendicular with their back facing the bottom player's legs. This geometric vulnerability does not exist in standard side control. By turning into the opponent and getting chest-to-chest, the bottom player can reach around the top player's back and begin establishing back control hooks. The reward is going from a terrible defensive position directly to the most dominant offensive position in BJJ. However, the risk is also significant because a failed turn-in can result in the opponent transitioning to mount.",
         "answer_line": "Exposed back allows hook entry",
         "distractors": {
@@ -524,10 +525,11 @@
           "trap": [
             "Turn in slowly to test grips first"
           ]
-        }
+        },
+        "id": "0d243e54"
       },
       {
-        "question": "Their Kesa Gatame has a shallow head wrap and narrow base — what escape sequence do you use?",
+        "question": "Kesa Gatame, shallow head wrap and narrow base: how do you escape?",
         "answer": "With a shallow head wrap and narrow base, you have two compounding vulnerabilities to exploit. First, use your far hand to fight the head wrap by pushing their arm out from under your neck while simultaneously shrugging your shoulder to close the space. Second, time an explosive bridge toward their narrow-based posted leg. The shallow head wrap means they cannot anchor your head during the bridge, and the narrow base means the bridge has high probability of rolling them over. Combine both attacks simultaneously: as you bridge toward their posted leg, push their wrapping arm away. Even if the sweep fails, the head wrap disruption alone returns you to a more defensible position.",
         "answer_line": "Bridge toward leg, fight head wrap",
         "distractors": {
@@ -538,10 +540,11 @@
           "trap": [
             "Bridge away from the posted leg"
           ]
-        }
+        },
+        "id": "eb291526"
       },
       {
-        "question": "How should your defense differ against Kesa Gatame versus a mount attempt from side control?",
+        "question": "Kesa Gatame, unlike a mount attempt: what does your defense focus on?",
         "answer": "Against mount, your primary defense is knee insertion between bodies and bridging toward the stepping side. Against Kesa Gatame, your primary defense targets the grip changes (preventing head wrap and arm trap) rather than leg positioning. The direction of your defensive hip movement also differs: against mount you shrimp your hips away to create space for knee insertion, while against Kesa Gatame you either frame against the rotating hips to disrupt the turn or turn into the opponent to exploit back exposure. The recognition speed is critical because choosing the wrong defensive template wastes the narrow window for effective intervention.",
         "answer_line": "Fight grips, not knee insertion",
         "distractors": {
@@ -552,10 +555,11 @@
           "trap": [
             "Insert knee like against mount"
           ]
-        }
+        },
+        "id": "897a08d7"
       },
       {
-        "question": "Why is the near arm your most important asset to protect during the Kesa Gatame transition?",
+        "question": "Kesa Gatame entry: why is your near arm so important to protect?",
         "answer": "The near arm serves triple duty in Kesa Gatame defense: it provides the frame against the opponent's hip that can disrupt the rotation, it is the arm that must stay free to prevent the armpit trap that anchors the position, and its loss immediately creates submission vulnerability to americana and armbar. Once the near arm is trapped under the opponent's armpit, the position becomes extremely difficult to escape because both your primary frame and your primary escape tool are eliminated simultaneously. All other defensive options (bridging, turning in, guard recovery) become dramatically less effective without the near arm free to assist.",
         "answer_line": "It's your frame and escape tool",
         "distractors": {
@@ -566,7 +570,8 @@
           "trap": [
             "Sacrifice it to free your other arm"
           ]
-        }
+        },
+        "id": "791a3711"
       }
     ],
     "training_progressions": [

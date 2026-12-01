@@ -512,7 +512,7 @@
     ],
     "flashcards": [
       {
-        "question": "What are the earliest recognition cues that your opponent is about to pull guard from standing?",
+        "question": "Standing Guard Pull: what are the earliest signs it is coming?",
         "answer": "The earliest cues are a sudden change in grip configuration — the opponent shifts from active reciprocal hand fighting to committed collar and sleeve grips established simultaneously — combined with their hips beginning to drop backward while their upper body maintains forward connection through pulling tension in the grips. You may also notice their lead foot stepping outside your stance to create the angular descent path. Recognizing these cues within the first half-second provides sufficient time to sprawl, strip grips, or drive forward to counter the pull before it develops.",
         "answer_line": "Sudden collar+sleeve grip commit",
         "distractors": {
@@ -523,7 +523,8 @@
           "trap": [
             "Wait for hips to hit the mat"
           ]
-        }
+        },
+        "id": "61b1f258"
       },
       {
         "question": "They have collar and sleeve grips and sit back to pull guard — best immediate response?",

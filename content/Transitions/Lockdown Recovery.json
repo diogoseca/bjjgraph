@@ -471,7 +471,7 @@
     ],
     "flashcards": [
       {
-        "question": "What's the earliest cue they're going for Lockdown Recovery from bottom modified mount?",
+        "question": "Modified Mount top: what is the earliest cue of Lockdown Recovery?",
         "answer": "The earliest cue is the bottom player turning their hips toward your posted leg side. Before they can thread any legs around your posted leg, they must first create an angle by rotating their hips in that direction. This hip rotation precedes the leg threading by a full beat, giving you a window to react. You will feel their hip turning under your across-body knee before their legs move. Secondary cues include their far-side hand framing on your hip and their near-side arm staying tight rather than reaching upward.",
         "answer_line": "Their hips turn toward your leg",
         "distractors": {
@@ -482,10 +482,11 @@
           "trap": [
             "Wait until legs are triangled"
           ]
-        }
+        },
+        "id": "b5ecddd5"
       },
       {
-        "question": "Why not pull your trapped leg straight back once the lockdown figure-four is set?",
+        "question": "Lockdown set: what happens if you pull your leg straight back?",
         "answer": "The Lockdown figure-four is mechanically designed to resist backward linear force - pulling straight back actually tightens the bottom player's grip because their legs extend with yours, maintaining the lock. Additionally, backward extraction extends your leg into the exact position needed for an Electric Chair setup, giving the bottom player their primary submission opportunity. Instead, use circular motion to extract: rotate your knee inward toward their centerline while driving hip pressure downward. This angle changes the force vector to one the Lockdown configuration is weakest against.",
         "answer_line": "Tightens lock, feeds Electric Chair",
         "distractors": {
@@ -496,10 +497,11 @@
           "trap": [
             "It's the fastest way to escape"
           ]
-        }
+        },
+        "id": "9ec19fcc"
       },
       {
-        "question": "They hooked your ankle but haven't finished the figure-four: what's your best response?",
+        "question": "Lockdown Recovery, ankle hooked but no figure-four yet: best move?",
         "answer": "This is the critical intervention window. Immediately drive your posted knee forward into their hip crease while simultaneously increasing crossface or shoulder pressure to flatten them. The forward knee drive crushes the space they need to wrap their top leg over to complete the triangle. If the hook is deep, use a windshield-wiper motion circling your foot outward and backward to strip their instep hook. The key is acting before the top leg wraps over - once both legs are triangled, extraction difficulty increases dramatically.",
         "answer_line": "Drive knee in, strip the hook",
         "distractors": {
@@ -510,10 +512,11 @@
           "trap": [
             "Relax and let them finish it"
           ]
-        }
+        },
+        "id": "10398610"
       },
       {
-        "question": "How should you set posting distance in modified mount to deny Lockdown Recovery?",
+        "question": "Modified Mount: how do you post your leg to deny Lockdown Recovery?",
         "answer": "The posted leg should be close enough to your body that the bottom player cannot fit both their legs through the gap between your posted leg and their torso, but far enough out to provide meaningful stability against bridge-and-roll attempts. A good reference is posting with your knee roughly at hip width, foot angled outward at approximately 45 degrees. If your opponent has long legs, you may need to post slightly closer. Continuously adjust based on their reach attempts - if they are getting close to threading, tighten the distance.",
         "answer_line": "Post tight, hip-width, 45 angle",
         "distractors": {
@@ -524,10 +527,11 @@
           "trap": [
             "Post far out for stability"
           ]
-        }
+        },
+        "id": "97eb8d19"
       },
       {
-        "question": "When the bottom player commits to the lockdown entry, what submission opens for you on top?",
+        "question": "Modified Mount, they commit to the lockdown: what submission opens?",
         "answer": "When the bottom player commits their hips and legs to the Lockdown capture, their near-side arm defense often loosens because their focus and physical energy shift to the leg threading motion. This creates an armbar opportunity from Modified Mount - their near-side arm may extend slightly or lose the tight defensive position against their body. You can immediately attack by controlling their wrist and swinging your posted leg over their head for the armbar. The irony is that their escape attempt exposes them to the very submission that Modified Mount naturally facilitates.",
         "answer_line": "Attack armbar as arm loosens",
         "distractors": {
@@ -538,7 +542,8 @@
           "trap": [
             "Wait for Lockdown to fully lock"
           ]
-        }
+        },
+        "id": "ffc3adaf"
       }
     ],
     "training_progressions": [

@@ -370,7 +370,7 @@
         }
       },
       {
-        "question": "How should you properly release the toe hold after your training partner taps?",
+        "question": "Toe Hold, your partner taps: how do you let go properly?",
         "answer": "Immediately stop all rotational pressure first, then release the figure-four wrist grip, followed by releasing the toe cup. Allow the opponent's foot to return to its natural position gradually rather than dropping it abruptly, as a sudden release can cause secondary injury to already-stressed ligaments. Maintain light contact with the ankle until your partner signals they are okay, then check in verbally before continuing the round.",
         "safety_critical": true,
         "answer_line": "Stop, then release grip slowly",
@@ -382,7 +382,8 @@
           "trap": [
             "Keep rotating until fully released"
           ]
-        }
+        },
+        "id": "e337eb43"
       },
       {
         "question": "Ushiro ashi-garami toe hold: how do you adjust when they work to counter-entangle your legs?",

@@ -259,7 +259,7 @@
         }
       },
       {
-        "question": "What is the limp leg concept and why is it critical for this technique?",
+        "question": "Lockdown: what should your trapped leg do to weaken their grip?",
         "answer": "The limp leg concept involves completely relaxing your trapped leg, removing all muscular tension. This is critical because a tensed leg creates a rigid structure that the lockdown can grip effectively, while a relaxed leg is much harder to control and creates space within the figure-four. The lockdown's power depends on controlling a rigid object—remove the rigidity, reduce the control.",
         "answer_line": "Relax leg, deny grip a rigid target",
         "distractors": {
@@ -270,7 +270,8 @@
           "trap": [
             "Flex hard to force separation"
           ]
-        }
+        },
+        "id": "4af8a6eb"
       },
       {
         "question": "They extend their hips for Electric Chair pressure: what's your immediate adjustment?",
@@ -287,7 +288,7 @@
         }
       },
       {
-        "question": "During extraction, your opponent begins transitioning to Deep Half Guard—how do you respond?",
+        "question": "Freeing your Lockdown leg, they go to Deep Half: what do you do?",
         "answer": "Immediately sprawl your hips back and away while establishing whizzer control on their underhooking arm. Do not allow them to fully secure the deep half position by preventing their hips from getting under yours. Use your free leg to backstep and block their hip movement while driving your weight forward to flatten them.",
         "answer_line": "Sprawl back, whizzer the underhook",
         "distractors": {
@@ -298,7 +299,8 @@
           "trap": [
             "Let them settle hips under you"
           ]
-        }
+        },
+        "id": "e046d5d3"
       },
       {
         "question": "What are the key grips and controls needed throughout the Lockdown Break and Pass?",
@@ -315,7 +317,7 @@
         }
       },
       {
-        "question": "Why should you not pause in half guard after successfully extracting your leg?",
+        "question": "Lockdown escape, leg just freed in half guard: what do you do next?",
         "answer": "Pausing in half guard allows your opponent to recover and re-establish the lockdown or transition to another guard variation. The momentum from extraction should flow directly into passing. The opponent is momentarily disrupted from losing their primary control structure—capitalize on this window before they can establish new defenses.",
         "answer_line": "Keep momentum, flow straight to pass",
         "distractors": {
@@ -326,10 +328,11 @@
           "trap": [
             "Release crossface to reset base"
           ]
-        }
+        },
+        "id": "462ecb9b"
       },
       {
-        "question": "When is the optimal timing to attempt the lockdown extraction?",
+        "question": "Lockdown: when is the best time to free your trapped leg?",
         "answer": "The optimal timing is when your opponent adjusts their grips, attempts a sweep, or initiates a submission setup. These moments create slight loosening in the lockdown configuration as they redistribute their focus. Attempting extraction against a fully engaged, static lockdown has much lower success rates than exploiting transitional moments.",
         "answer_line": "During their grip shifts or attacks",
         "distractors": {
@@ -340,10 +343,11 @@
           "trap": [
             "Force it against a tight lock"
           ]
-        }
+        },
+        "id": "fa30b3c0"
       },
       {
-        "question": "How do you prevent the Old School sweep during your extraction attempt?",
+        "question": "Freeing your Lockdown leg: how do you stop the Old School sweep?",
         "answer": "Establish a deep whizzer on opponent's underhooking arm before beginning extraction. When they attempt to roll backwards for the Old School, sprawl your hips away while driving your whizzer into them, flattening them rather than following the sweep. Your wide base with the free leg also provides stability against the rolling motion.",
         "answer_line": "Deep whizzer, sprawl and flatten",
         "distractors": {
@@ -354,10 +358,11 @@
           "trap": [
             "Follow their backward roll"
           ]
-        }
+        },
+        "id": "8a3402b6"
       },
       {
-        "question": "What determines whether to use hand separation versus knee pressure to break the foot triangle?",
+        "question": "Lockdown foot triangle: what decides hands or knee to break it?",
         "answer": "Use hand separation when you can safely release crossface without opponent achieving sweep angle, or when the triangle is loosely configured. Use knee pressure when maintaining upper body control is critical or when opponent's triangle is deeply set. Knee pressure keeps both hands engaged in control while the knee mechanics open the triangle.",
         "answer_line": "Hands when safe, knee when locked",
         "distractors": {
@@ -368,7 +373,8 @@
           "trap": [
             "Release crossface for both"
           ]
-        }
+        },
+        "id": "d5ea3f3b"
       },
       {
         "question": "They re-catch your ankle mid-extraction: which force direction do you use next?",

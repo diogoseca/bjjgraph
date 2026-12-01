@@ -236,7 +236,7 @@
     ],
     "flashcards": [
       {
-        "question": "Why is creating a 45-degree angle essential before executing the underhook sweep?",
+        "question": "Underhook Sweep: what is the main reason to angle 45 degrees first?",
         "answer": "The angle creates mechanical advantage by positioning your body perpendicular to your opponent's center of gravity rather than directly underneath them. This allows you to sweep them over your body using leverage instead of attempting to lift their full weight vertically, which would be inefficient and require excessive strength. The angle also positions your underhook arm at the optimal trajectory for driving upward and forward.",
         "answer_line": "Sweeps via leverage, not lift",
         "distractors": {
@@ -247,10 +247,11 @@
           "trap": [
             "Lift them vertically, get stuffed"
           ]
-        }
+        },
+        "id": "93a9f8aa"
       },
       {
-        "question": "What is the primary purpose of controlling your opponent's far hip during the underhook sweep?",
+        "question": "Underhook Sweep: what is the main job of your far hip control?",
         "answer": "Controlling the far hip stops your opponent from posting their far leg out for base, the most common defense against this sweep. By pulling the far hip toward you, you restrict their ability to extend that leg for support while also helping to load their weight onto the sweeping trajectory. This grip essentially removes one of their primary defensive options before they can employ it.",
         "distractors": {
           "plausible": [
@@ -261,10 +262,11 @@
             "Skip it, they post and flatten you"
           ]
         },
-        "answer_line": "Blocks their far leg post"
+        "answer_line": "Blocks their far leg post",
+        "id": "3cd891ac"
       },
       {
-        "question": "They whizzer hard and start flattening you in half guard bottom: what adjustments do you make?",
+        "question": "Half Guard bottom, hard whizzer flattening you: how do you adjust?",
         "answer": "When caught in a strong whizzer that is flattening you, you should not fight the whizzer with strength. Instead, redirect to techniques where the whizzer becomes a liability: transition to the Old School Sweep by posting on your free hand and extending the trapped leg outward, enter deep half guard by sliding your head under their hips where the whizzer loses leverage, or use the whizzer pressure itself to climb up their back for a back take by maintaining your underhook and inserting your bottom hook as they overcommit to the overhook.",
         "answer_line": "Redirect, don't fight the whizzer",
         "distractors": {
@@ -275,7 +277,8 @@
           "trap": [
             "Muscle through and get flattened"
           ]
-        }
+        },
+        "id": "85867842"
       },
       {
         "question": "What timing principle makes the underhook sweep most effective?",
@@ -292,7 +295,7 @@
         }
       },
       {
-        "question": "Why must the underhook be maintained throughout the entire sweep and into top position?",
+        "question": "Underhook Sweep: what does keeping the underhook into top mainly stop?",
         "answer": "Keeping the underhook the entire time prevents your opponent from framing, turning away, or escaping during the transition to top. If you release the underhook too early, your opponent can use the scramble to recover guard or escape to neutral position. The underhook that initiates the sweep should be the same connection that controls them as you establish side control, creating a seamless chain of control from bottom to top position.",
         "distractors": {
           "plausible": [
@@ -303,7 +306,8 @@
             "Let it go once you're on top"
           ]
         },
-        "answer_line": "Keeps them from framing, escaping"
+        "answer_line": "Keeps them from framing, escaping",
+        "id": "2300fdb4"
       },
       {
         "question": "What role does hip elevation play in generating sweeping power?",
@@ -320,7 +324,7 @@
         "answer_line": "Bridge hips, lever them over"
       },
       {
-        "question": "For the half guard underhook sweep, how deep and where must your underhook grip be?",
+        "question": "Underhook Sweep from half: where exactly must your underhook sit?",
         "answer": "The underhook must drive deep under the armpit so your shoulder connects to their ribs, with the hand gripping the far lat, shoulder, or gi. It is not enough for just your hand or forearm to enter the space — only shoulder-to-rib contact creates a complete wraparound connection. The elbow must stay close to your own body to maintain structural integrity. A shallow underhook where only the hand reaches under allows the opponent to easily strip it with a whizzer, while a deep underhook with shoulder-to-rib contact creates a structural lever they cannot easily remove.",
         "distractors": {
           "plausible": [
@@ -331,10 +335,11 @@
             "Flare the elbow out, get whizzered"
           ]
         },
-        "answer_line": "Shoulder to ribs, elbow tight"
+        "answer_line": "Shoulder to ribs, elbow tight",
+        "id": "a8c4de87"
       },
       {
-        "question": "In which direction should the primary sweeping force be applied relative to your opponent's body?",
+        "question": "Half Guard underhook sweep: which way should your sweeping force go?",
         "answer": "The sweeping force should be directed diagonally upward and over your body toward the underhook side, not straight upward or directly to the side. The underhook arm drives upward and forward while the far hip grip pulls laterally, creating a combined rotational force that tips the opponent over your body along the path of least resistance. This diagonal force vector exploits the angle you created during setup, ensuring the opponent's weight travels over your shoulder line rather than being lifted against gravity. Driving purely upward wastes energy, while driving purely sideways lacks the elevation needed to break their base.",
         "answer_line": "Diagonal, up and over shoulder",
         "distractors": {
@@ -345,10 +350,11 @@
           "trap": [
             "Drive them away, lose the underhook"
           ]
-        }
+        },
+        "id": "48cd6cbb"
       },
       {
-        "question": "They post their far hand on the mat to stop your half guard underhook sweep: how do you adjust?",
+        "question": "Underhook Sweep from half, they post a far hand: how do you adjust?",
         "answer": "When the opponent posts their hand instead of their leg, their upper body is momentarily committed to the mat-side, leaving their back exposed. Use this opportunity to switch from the sweep to a back take: maintain your underhook and use it to climb up their back as their hand post prevents them from turning back toward you. Insert your bottom hook first, then fight for the second hook or seat belt control. Alternatively, if the hand post is weak, increase your hip drive and far hip pull simultaneously to overwhelm the post, as a single hand provides far less base than a posted leg.",
         "answer_line": "Climb their back, insert hook",
         "distractors": {
@@ -359,10 +365,11 @@
           "trap": [
             "Release grips and reset guard"
           ]
-        }
+        },
+        "id": "729007b0"
       },
       {
-        "question": "How does the underhook sweep connect to other half guard attacks in a systematic approach?",
+        "question": "Underhook Sweep from half: how does it link to your other attacks?",
         "answer": "The underhook sweep is a central hub where every common defense — whizzer, sitting back, flattening you, posting the far leg — opens a different attack. When defended with a whizzer it opens back takes; when the opponent sits back it transitions to the waiter sweep; when they flatten you it allows entry to deep half; when the far leg posts it can chain to butterfly sweeps or single leg attacks. This interconnected system means every defense creates an opportunity for a different attack, embodying the principle of creating dilemmas from bottom position.",
         "distractors": {
           "plausible": [
@@ -373,7 +380,8 @@
             "Force it alone, get flattened"
           ]
         },
-        "answer_line": "Hub move: defenses open attacks"
+        "answer_line": "Hub move: defenses open attacks",
+        "id": "23b8f007"
       }
     ],
     "safety_considerations": "The underhook sweep is generally one of the safer techniques in Brazilian Jiu-Jitsu, with minimal injury risk when executed properly. However, practitioners should be aware that explosive bridging can strain the neck if head position is incorrect - always keep your head tight to opponent's body rather than bridging with an extended neck. When coming up on top, control your weight distribution to avoid driving knees into opponent's ribs or face during the scramble. Training partners should tap the mat if they feel themselves being swept too aggressively and are unable to breakfall safely, particularly on hard surfaces. Beginners should practice breakfalls separately before drilling this sweep at full speed. As with all sweeps, be conscious of the training space and ensure sufficient room to complete the technique without rolling into walls, equipment, or other practitioners.",

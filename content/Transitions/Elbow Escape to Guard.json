@@ -263,7 +263,7 @@
         "answer_line": "Bottom of buggy choke"
       },
       {
-        "question": "What is the critical structural element that makes the elbow wedge effective?",
+        "question": "Elbow Escape: what key structure makes your wedge work?",
         "answer": "The elbow wedge works because your skeletal structure—the point of your elbow—forms a mechanical barrier the choking forearm cannot compress through. You are relying on bone alignment rather than muscular strength, placing a hard obstacle between your neck and the opponent's forearm. Reinforcing by grabbing your own collar or reaching to your far shoulder creates an even stronger structural frame.",
         "distractors": {
           "plausible": [
@@ -274,10 +274,11 @@
             "Release wedge to grip fight"
           ]
         },
-        "answer_line": "Elbow bone blocks the choke"
+        "answer_line": "Elbow bone blocks the choke",
+        "id": "fba61e82"
       },
       {
-        "question": "Your opponent increases downward chest pressure as you begin the escape—how do you adjust?",
+        "question": "Elbow Escape, they add chest pressure as you start: how do you adjust?",
         "answer": "When opponent increases pressure, prioritize maintaining the elbow wedge structure to prevent choke completion while waiting for them to adjust their position. Their increased pressure often means reduced mobility. Use smaller hip escape movements rather than large ones, and consider transitioning to back control acceptance if the choke threat becomes too severe. The elbow wedge buys time even if immediate guard recovery isn't possible.",
         "answer_line": "Hold wedge, small hip escapes",
         "distractors": {
@@ -288,7 +289,8 @@
           "trap": [
             "Drop wedge and bridge hard"
           ]
-        }
+        },
+        "id": "ca171dc8"
       },
       {
         "question": "Why must the hip escape move diagonally rather than straight backward?",
@@ -305,7 +307,7 @@
         "answer_line": "Moves off their centerline"
       },
       {
-        "question": "How do you counter when opponent releases the choke to take your back during the escape?",
+        "question": "Elbow Escape, they drop the choke for your back: how do you counter?",
         "answer": "If the opponent abandons the choke to take your back, immediately lower your near-side hip to the mat and turn into them rather than continuing to turtle. The elbow that was wedging can now frame on their hip or thigh to address the hook insertion. The key is recognizing this transition early and not continuing the guard recovery motion when the back take is imminent.",
         "distractors": {
           "plausible": [
@@ -316,10 +318,11 @@
             "Continue the guard recovery"
           ]
         },
-        "answer_line": "Lower hip, turn in, frame elbow"
+        "answer_line": "Lower hip, turn in, frame elbow",
+        "id": "28ea4543"
       },
       {
-        "question": "What timing window offers the highest probability of successful escape?",
+        "question": "Elbow Escape: when is your best window to get out?",
         "answer": "The highest-percentage timing window is during the opponent's grip adjustment phase—after they've threaded the arm but before they've secured the second grip and applied full body pressure. Once both grips are locked with consolidated pressure, escape difficulty increases significantly. Recognizing the threading attempt through proprioception and initiating escape immediately offers the best success probability.",
         "answer_line": "During grip adjustment phase",
         "distractors": {
@@ -330,7 +333,8 @@
           "trap": [
             "Wait until pressure fully sets"
           ]
-        }
+        },
+        "id": "628529f1"
       },
       {
         "question": "How does this escape chain with other buggy choke defense options?",
@@ -347,7 +351,7 @@
         }
       },
       {
-        "question": "What error most commonly leads to the choke tightening during escape attempts?",
+        "question": "Elbow Escape: what error most often tightens the choke?",
         "answer": "The most common critical error is attempting the hip escape before properly establishing the elbow wedge and chin tuck. Without the protective structure in place, the hip escape motion can actually accelerate the choke by driving your neck deeper into the choking arm. Always secure defensive structure first, then create space. The sequence must be: chin tuck, elbow wedge, then hip escape.",
         "answer_line": "Hip escape before wedge is set",
         "distractors": {
@@ -358,7 +362,8 @@
           "trap": [
             "Yank your head straight out"
           ]
-        }
+        },
+        "id": "6b10eaad"
       },
       {
         "question": "How do you adapt this technique for no-gi application?",
@@ -375,7 +380,7 @@
         }
       },
       {
-        "question": "What grip must you establish on your own body to reinforce the elbow wedge in the gi?",
+        "question": "Elbow Escape, gi: what grip on yourself reinforces your elbow wedge?",
         "answer": "Grab your own far-side collar with the wedging hand after inserting the elbow. This converts your arm from a muscular frame into a reinforced skeletal structure anchored by the gi material. The collar grip prevents the opponent from stripping your elbow out of position and allows you to maintain the wedge with minimal energy expenditure while you execute the hip escape and leg insertion sequence.",
         "answer_line": "Grab your own far collar",
         "distractors": {
@@ -386,10 +391,11 @@
           "trap": [
             "Let go to hip escape faster"
           ]
-        }
+        },
+        "id": "ba0f4477"
       },
       {
-        "question": "Your first hip escape makes only partial space and they follow — what do you do immediately?",
+        "question": "Elbow Escape, partial space and they follow: what do you do at once?",
         "answer": "Execute a second hip escape in the same diagonal direction before the opponent can fully close the distance. Chain multiple smaller shrimps rather than relying on a single large one. Each successive hip escape compounds the space created. If the knee is partially inserted, use it as a frame to prevent the opponent from collapsing back in while you complete the second shrimp and finish establishing guard.",
         "answer_line": "Chain a second hip escape",
         "distractors": {
@@ -400,7 +406,8 @@
           "trap": [
             "Stop and reset your base"
           ]
-        }
+        },
+        "id": "b3485cd2"
       }
     ],
     "safety_considerations": "This escape technique is relatively low-risk when executed properly, but practitioners should be aware of several safety considerations. First, never continue attempting the escape if the choke is fully locked and you feel significant pressure on your carotid arteries—tap and reset rather than risk loss of consciousness. The elbow wedge should relieve pressure; if it doesn't, the choke may be too deep for this escape. Second, be cautious not to hyperextend your own neck while tucking your chin, especially if opponent is applying strong downward pressure. Third, when training this technique, partners applying the buggy choke should apply pressure gradually and release immediately on tap signals. The choke can come on fast once grips are secured. Finally, practitioners with neck injuries should approach this escape cautiously and may need to prioritize other defensive options that put less stress on cervical structures.",

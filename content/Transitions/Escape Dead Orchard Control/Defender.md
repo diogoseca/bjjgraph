@@ -56,7 +56,7 @@ description: "Recognize Escape Dead Orchard Control and interrupt its required c
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Against Escape Dead Orchard Control, what connection do you address first?",
+      "name": "Dead Orchard Control escape: what connection do you address first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Keep the high triangle connected while the opposing shoulders remain safely inside."

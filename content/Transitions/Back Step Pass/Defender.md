@@ -56,7 +56,7 @@ description: "How to defend against Back Step Pass in BJJ. Recognition cues, def
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest recognition cue that a Back Step Pass is about to be initiated?",
+      "name": "Back Step Pass: what is the earliest cue it's coming?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is the passer shifting their weight noticeably onto one leg while the other becomes lighter in your hooks. This weight transfer is a mechanical prerequisite for the back step and precedes the actual stepping motion by a fraction of a second, giving you the maximum reaction window."
@@ -64,7 +64,7 @@ description: "How to defend against Back Step Pass in BJJ. Recognition cues, def
     },
     {
       "@type": "Question",
-      "name": "Why should you target the passer's base leg rather than chasing the retreating leg?",
+      "name": "Back Step Pass: why target their base leg, not the retreating leg?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The base leg bears the passer's full body weight during the back step and cannot move until the stepping leg touches down. This makes it a stationary target ideal for ashi garami entries. The retreating leg, by contrast, is actively moving away with mechanical advantage, making it extremely difficult to control or recapture."
@@ -72,7 +72,7 @@ description: "How to defend against Back Step Pass in BJJ. Recognition cues, def
     },
     {
       "@type": "Question",
-      "name": "Your reinversion fails and the passer's leg clears your hooks - what is your immediate priority?",
+      "name": "Back Step Pass clears your hooks: what is your immediate priority?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Your immediate priority is preventing the crossface from establishing before the forward drive consolidates side control. Frame with your forearms against the passer's shoulders, turn to your side to avoid being flattened, and insert a knee or butterfly hook between your bodies. Preventing the crossface preserves your ability to recover guard."
@@ -80,7 +80,7 @@ description: "How to defend against Back Step Pass in BJJ. Recognition cues, def
     },
     {
       "@type": "Question",
-      "name": "Why is the back step especially dangerous against inverted guard compared to other passes?",
+      "name": "Back Step Pass: why is it extra dangerous to Inverted Guard?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The back step specifically targets inverted guard's primary weakness: the reliance on maintaining continuous leg contact with the passer. By extracting backward at an angle rather than driving through the guard, the passer avoids feeding into your sweeping and entanglement mechanics while simultaneously opening a direct path to side control."
@@ -88,7 +88,7 @@ description: "How to defend against Back Step Pass in BJJ. Recognition cues, def
     },
     {
       "@type": "Question",
-      "name": "How do you adjust your inverted guard against an opponent who back steps often?",
+      "name": "Inverted Guard, they back step often: how do you adjust?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Maintain deeper hooks with your legs wrapped further behind the passer's knees rather than shallow shin-on-shin contact. Keep your secondary leg ready to immediately redirect to the base leg if the primary hook is stripped. Accelerate your attack timeline from inverted—commit to sweeps or leg entries faster to force the passer to defend rather than initiate their back step."
@@ -96,7 +96,7 @@ description: "How to defend against Back Step Pass in BJJ. Recognition cues, def
     },
     {
       "@type": "Question",
-      "name": "At what point during the Back Step Pass is the passer most vulnerable to a counter-attack?",
+      "name": "Back Step Pass: when are they most open to your counter?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The passer is most vulnerable during the weight transfer phase immediately before the stepping leg begins its arc. At this moment, their weight is concentrated on a single leg, their balance is transitional, and they cannot defend the base leg without aborting the pass. This is the optimal window for shooting into ashi garami on the weighted leg."

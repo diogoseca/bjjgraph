@@ -56,7 +56,7 @@ description: "How to defend against X-Guard Sweep in BJJ. Recognition cues, defe
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the first structural element you should attack when defending the X-Guard Sweep?",
+      "name": "X-Guard Sweep, defending: what do you attack first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The ankle grip is the first priority because it anchors the entire X-Guard system. Without the ankle grip, the sweeper cannot prevent you from stepping backward to extract your trapped leg from the X-hook. Stripping this grip immediately collapses the three-point control system (X-hook, top hook, ankle grip) that powers the sweep, giving you freedom to extract your leg and begin passing."
@@ -64,7 +64,7 @@ description: "How to defend against X-Guard Sweep in BJJ. Recognition cues, defe
     },
     {
       "@type": "Question",
-      "name": "Why is lowering your center of gravity the first response once X-guard is established on you?",
+      "name": "X-Guard on you: why lower your center of gravity first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Lowering your hips reduces the distance the sweeper can elevate your legs, directly neutralizing the upward force vector that creates off-balancing. A low, wide base distributes your weight across a broader surface area, requiring significantly more force to displace. Standing tall concentrates all your weight on the single controlled leg, maximizing the sweeper's mechanical advantage and making any elevation translate directly into loss of balance."
@@ -72,7 +72,7 @@ description: "How to defend against X-Guard Sweep in BJJ. Recognition cues, defe
     },
     {
       "@type": "Question",
-      "name": "They have deep X-guard hooks and are lifting your far leg — what is your defensive sequence?",
+      "name": "X-Guard, deep hooks lift your far leg: what's your defense sequence?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "First, immediately lower your hips and widen your base to resist the elevation. Second, use your free hand to strip their ankle grip while maintaining a posting hand for balance recovery. Third, once the grip is broken, circle your far leg backward to extract it from the X-hook using a rotational stepping motion rather than a straight pull. If extraction fails, drive forward pressure through the trapped leg to flatten their hips and collapse the elevation angle before they can add rotational force."
@@ -80,7 +80,7 @@ description: "How to defend against X-Guard Sweep in BJJ. Recognition cues, defe
     },
     {
       "@type": "Question",
-      "name": "What is the primary risk of committing forward pressure as a defense against the X-Guard Sweep?",
+      "name": "X-Guard Sweep: what is the main risk of driving forward to defend?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Forward pressure plays directly into the sweeper's rotational mechanics if timed incorrectly. The X-Guard Sweep specifically exploits forward weight commitment by redirecting it into rotational momentum. If you drive forward while the sweeper has all three control points secured, your forward energy feeds their sweep rather than defending against it. Forward pressure should only be applied after breaking at least one control point, or must be directed downward to flatten their hips rather than forward over their body."
@@ -88,7 +88,7 @@ description: "How to defend against X-Guard Sweep in BJJ. Recognition cues, defe
     },
     {
       "@type": "Question",
-      "name": "How do you adjust when the X-guard sweeper switches to a leg entanglement entry?",
+      "name": "X-Guard Sweep, they switch to a leg entanglement: how do you adjust?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When the sweeper abandons the sweep for leg entanglements, your defensive priorities shift from base maintenance to leg extraction and knee line control. Immediately retract your hips away from the sweeper, keep your knee above their hip line, and avoid allowing them to consolidate ashi garami or saddle position. Use your free leg to pummel inside their hooks and create distance. The transition from sweep defense to leg lock defense requires recognizing the moment they release upper body grips in favor of leg control."

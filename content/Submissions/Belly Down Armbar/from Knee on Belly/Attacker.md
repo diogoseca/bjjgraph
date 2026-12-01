@@ -74,7 +74,7 @@ description: "Learn to execute the belly down armbar finish from knee on belly. 
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What anatomical structure does the belly down armbar finish primarily attack?",
+      "name": "Belly Down Armbar: what does the finish mainly attack?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The primary target is the elbow joint, specifically attacking hyperextension of the ulnar collateral ligament and the joint capsule. The belly-down position creates a lever system where the hip serves as the fulcrum against the back of the elbow while the wrist is lifted, forcing the joint beyond its natural range of extension. Secondary structures at risk include the biceps tendon and the anterior joint capsule."

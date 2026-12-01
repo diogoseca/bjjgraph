@@ -64,7 +64,7 @@ description: "Defend the Ghost Escape to guard from side control top. Recognitio
     },
     {
       "@type": "Question",
-      "name": "Why is hip-to-hip pressure more important than crossface for preventing this specific escape?",
+      "name": "Ghost Escape, they ride your crossface to turn: what stops the turn?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "This escape actually uses the crossface pressure to generate turning momentum by rotating in the direction the crossface pushes. More crossface pressure can inadvertently fuel the escape. Hip-to-hip pressure, however, directly prevents the hip rotation that initiates the turn and eliminates the space needed for knee insertion. Without hip freedom, the escape cannot begin regardless of how strong the bottom player's frames are."

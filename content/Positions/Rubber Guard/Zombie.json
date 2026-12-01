@@ -639,7 +639,7 @@
   },
   "flashcards_position": [
     {
-      "question": "Zombie (position): What matters when you keep Mission Control?",
+      "question": "Zombie: what do you maintain as you free the other arm to pummel?",
       "answer": "Maintain posture control while freeing the other arm for the pummel.",
       "answer_line": "Keep Mission Control",
       "distractors": {
@@ -650,10 +650,11 @@
         "trap": [
           "Force a trapped joint to move"
         ]
-      }
+      },
+      "id": "5cdc7893"
     },
     {
-      "question": "Zombie (position): What matters when you find inside space?",
+      "question": "Zombie, their elbow is clamped tight: what do you look for?",
       "answer": "Work through the opening near the hand rather than forcing a tightly clamped elbow straight outward.",
       "answer_line": "Find inside space",
       "distractors": {
@@ -664,10 +665,11 @@
         "trap": [
           "Force a trapped joint to move"
         ]
-      }
+      },
+      "id": "978e4a1c"
     },
     {
-      "question": "Zombie (position): What matters when you move the hand to the mat?",
+      "question": "Zombie, an opening appears: where do you guide their wrist?",
       "answer": "Guide the wrist and forearm through the available space without bending individual fingers.",
       "answer_line": "Move the hand to the mat",
       "distractors": {
@@ -678,10 +680,11 @@
         "trap": [
           "Force a trapped joint to move"
         ]
-      }
+      },
+      "id": "fd9743e6"
     },
     {
-      "question": "Zombie (position): What matters when you prevent the return pummel?",
+      "question": "Zombie, their hand reaches the mat: what must you stop next?",
       "answer": "Cover the cleared arm and close the knee hug as the hand reaches the mat.",
       "answer_line": "Prevent the return pummel",
       "distractors": {
@@ -692,10 +695,11 @@
         "trap": [
           "Force a trapped joint to move"
         ]
-      }
+      },
+      "id": "26170d04"
     },
     {
-      "question": "Zombie (position): What matters when you recognize New York?",
+      "question": "Zombie, their arm is now isolated: what should you notice?",
       "answer": "Once the arm is isolated, maintain that new control instead of repeatedly treating Zombie as a separate leg entanglement.",
       "answer_line": "Recognize New York",
       "distractors": {
@@ -706,10 +710,11 @@
         "trap": [
           "Force a trapped joint to move"
         ]
-      }
+      },
+      "id": "a95ae63e"
     },
     {
-      "question": "Zombie (position): What matters when you reset a blocked attempt?",
+      "question": "Zombie, they maintain inside frames: what do you do?",
       "answer": "Keep a safe guard and look for another opening when the opponent maintains inside frames.",
       "answer_line": "Reset a blocked attempt",
       "distractors": {
@@ -720,7 +725,8 @@
         "trap": [
           "Force a trapped joint to move"
         ]
-      }
+      },
+      "id": "a239dc7a"
     },
     {
       "question": "Zombie (position): What configuration must exist before this sequence?",

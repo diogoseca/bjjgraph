@@ -68,7 +68,7 @@ description: "How to execute the Smash Pass in BJJ. Attacking perspective with s
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "In the smash pass, why is shoulder pressure on their face and chest better than on their hips?",
+      "name": "Smash Pass: why put shoulder pressure on face and chest, not hips?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Shoulder pressure on the face and chest is more effective because the opponent has weaker structural frames in their upper body compared to their hips and legs. When you pressure their hips, they can use their strong leg muscles and hip structure to maintain frames and create space. Upper body pressure compromises their breathing, turns their head away, and makes it biomechanically difficult to maintain defensive structures. Additionally, crossface pressure on the head controls their entire spine, limiting their mobility far more than hip pressure would."
@@ -76,7 +76,7 @@ description: "How to execute the Smash Pass in BJJ. Attacking perspective with s
     },
     {
       "@type": "Question",
-      "name": "What mistake do beginners make extracting the trapped leg during the smash pass?",
+      "name": "Smash Pass: what is the right way to free your trapped leg?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The most common mistake is trying to explosively rip or yank the trapped leg out using force and speed. This causes the opponent's grip to reflexively tighten and wastes significant energy. The correct approach is to extract the leg slowly and methodically while the opponent is flattened and their retention is compromised by your control positions. Small backward steps with steady pressure, while maintaining crossface and inside leg control, is far more effective than violent extraction attempts."
@@ -92,7 +92,7 @@ description: "How to execute the Smash Pass in BJJ. Attacking perspective with s
     },
     {
       "@type": "Question",
-      "name": "Why is controlling the opponent's inside leg critical before attempting to extract your trapped leg?",
+      "name": "Smash Pass: why control their inside leg before freeing your leg?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Controlling the inside leg prevents the opponent from recovering full guard or transitioning to deep half guard as you extract your trapped leg. Without this control, the opponent can simply follow your leg extraction by bringing their outside leg across to close their guard, or they can use their inside leg to prevent your leg from clearing entirely. Inside leg control via underhook, grip, or pin eliminates their primary re-guarding mechanism and is a non-negotiable prerequisite for successful pass completion."
@@ -100,7 +100,7 @@ description: "How to execute the Smash Pass in BJJ. Attacking perspective with s
     },
     {
       "@type": "Question",
-      "name": "Smash passing half guard, they frame your shoulder against the crossface. How do you adjust?",
+      "name": "Smash Pass, they frame on your crossface shoulder: how do you adjust?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When the opponent posts a strong frame on your shoulder, do not try to power through it directly, as that plays into their strongest structural support. Instead, redirect your pressure angle by walking your hips higher toward their head, which changes the angle of force and makes their straight-arm frame less effective. You can also use your free hand to strip the frame at the wrist or elbow, or momentarily shift your weight to collapse the frame before immediately re-establishing crossface. Another option is to switch to an underhook smash variation, which attacks from under their arm rather than through the frame."
@@ -108,7 +108,7 @@ description: "How to execute the Smash Pass in BJJ. Attacking perspective with s
     },
     {
       "@type": "Question",
-      "name": "How does the smash pass differ from dynamic passing against half guard?",
+      "name": "Smash Pass: what sets it apart from dynamic half guard passing?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The smash pass emphasizes patient pressure application, heavy shoulder control, and systematic flattening of the opponent's structure. It relies on making the opponent progressively more uncomfortable until their retention fails. Dynamic passing, by contrast, uses speed, angle changes, and explosive movements to circumvent the opponent's guards rather than crushing through them. Smash passing is more energy efficient over time and works well against flexible opponents or strong guard players, while dynamic passing is faster but requires more cardiovascular capacity and works better against opponents who rely on pressure resistance rather than mobility."

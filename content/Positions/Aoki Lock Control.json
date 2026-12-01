@@ -578,7 +578,7 @@
   },
   "flashcards_position": [
     {
-      "question": "Aoki Lock Control (position): What matters when you identify the turned foot?",
+      "question": "Aoki Lock Control: what must you spot rather than force into place?",
       "answer": "Recognize the foot orientation without twisting it into position against resistance.",
       "answer_line": "Identify the turned foot",
       "distractors": {
@@ -589,10 +589,11 @@
         "trap": [
           "Force a trapped joint to move"
         ]
-      }
+      },
+      "id": "a42fe1ac"
     },
     {
-      "question": "Aoki Lock Control (position): What matters when you enclose the foot?",
+      "question": "Aoki Lock Control: what do you do rather than rely on a calf squeeze?",
       "answer": "Hold the instep and heel region securely beside the upper body rather than relying on calf compression.",
       "answer_line": "Enclose the foot",
       "distractors": {
@@ -603,10 +604,11 @@
         "trap": [
           "Force a trapped joint to move"
         ]
-      }
+      },
+      "id": "2c950235"
     },
     {
-      "question": "Aoki Lock Control (position): What matters when you control the hip connection?",
+      "question": "Aoki Lock: what do you secure to manage distance before finishing?",
       "answer": "Use the entanglement or foot-on-hip frame to manage distance before considering a finish.",
       "answer_line": "Control the hip connection",
       "distractors": {
@@ -617,10 +619,11 @@
         "trap": [
           "Force a trapped joint to move"
         ]
-      }
+      },
+      "id": "d78b93e0"
     },
     {
-      "question": "Aoki Lock Control (position): What matters when you keep pressure neutral?",
+      "question": "Aoki Lock drill: how hard do you push once the foot is secure?",
       "answer": "Stop the drill at a secure capture; the control can become a damaging rotation with very little movement.",
       "answer_line": "Keep pressure neutral",
       "distractors": {
@@ -631,10 +634,11 @@
         "trap": [
           "Force a trapped joint to move"
         ]
-      }
+      },
+      "id": "741f6992"
     },
     {
-      "question": "Aoki Lock Control (position): What matters when you respect counterattacks?",
+      "question": "Aoki Lock: what do you stay aware of while attacking their foot?",
       "answer": "Keep track of your own exposed feet while concentrating on the captured foot.",
       "answer_line": "Respect counterattacks",
       "distractors": {
@@ -645,10 +649,11 @@
         "trap": [
           "Force a trapped joint to move"
         ]
-      }
+      },
+      "id": "2f8930de"
     },
     {
-      "question": "Aoki Lock Control (position): What matters when you release before rotation?",
+      "question": "Aoki Lock, they tap, hurt or move suddenly: what do you do?",
       "answer": "Open the arm enclosure and remove leg pressure immediately on a tap, sudden movement, or pain.",
       "answer_line": "Release before rotation",
       "distractors": {
@@ -659,7 +664,8 @@
         "trap": [
           "Force a trapped joint to move"
         ]
-      }
+      },
+      "id": "bf817e41"
     },
     {
       "question": "Aoki Lock Control (position): What configuration must exist before this sequence?",

@@ -90,7 +90,7 @@ description: "How to execute Hip Escape to Guard in BJJ. Attacking perspective w
     },
     {
       "@type": "Question",
-      "name": "Why must you maintain neck defense throughout the entire escape sequence?",
+      "name": "Gift Wrap escape: why must you defend your neck the whole way?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The rear naked choke becomes the highest percentage attack from Gift Wrap because your trapped arm cannot assist with neck defense. Removing your free hand from neck protection even momentarily creates an immediate finishing opportunity. Survival takes absolute priority over positional escape at every stage."
@@ -98,7 +98,7 @@ description: "How to execute Hip Escape to Guard in BJJ. Attacking perspective w
     },
     {
       "@type": "Question",
-      "name": "What creates the space for arm extraction - arm strength or hip movement?",
+      "name": "Gift Wrap: what creates the space to free your trapped arm?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Hip movement creates the space for arm extraction. Attempting to muscle the arm free wastes energy and often tightens the trap through feedback. By shrimping your hips away and rotating your trapped shoulder forward, you create an angular path that allows the arm to withdraw along the path of least resistance."
@@ -106,7 +106,7 @@ description: "How to execute Hip Escape to Guard in BJJ. Attacking perspective w
     },
     {
       "@type": "Question",
-      "name": "They follow your first hip escape from gift wrap and keep chest connection; what adjustment?",
+      "name": "Gift Wrap, they follow your first hip escape, still tight: what next?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Continue with sequential hip escapes in the same direction rather than switching or stopping. Each escape creates incremental space, and the cumulative distance eventually becomes impossible to follow while maintaining Gift Wrap control. Three to four consecutive hip escapes typically create enough space for frame insertion and arm extraction."

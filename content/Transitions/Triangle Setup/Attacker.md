@@ -74,7 +74,7 @@ description: "How to execute Triangle Setup in BJJ. Attacking perspective with s
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why must you break your opponent's posture before attempting the triangle setup?",
+      "name": "Triangle setup: what is the main effect of breaking their posture?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Breaking posture commits the opponent's weight forward, prevents them from maintaining defensive base, and creates the necessary conditions for arm isolation and angle creation. Without broken posture, the opponent can easily defend by staying upright, making it impossible to throw your leg over their shoulder and allowing them to counter with guard passing."
@@ -82,7 +82,7 @@ description: "How to execute Triangle Setup in BJJ. Attacking perspective with s
     },
     {
       "@type": "Question",
-      "name": "What angle to their body should you create before throwing your leg over their shoulder?",
+      "name": "Triangle setup: what angle do you make before throwing your leg over?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Approximately 45 degrees, with your shoulders rotated off the mat toward the side of the trapped arm. This angle allows your hip to rotate naturally while maintaining control of their posture and trapped arm. Insufficient angle prevents proper leg positioning while excessive angle gives the opponent escape opportunities."
@@ -90,7 +90,7 @@ description: "How to execute Triangle Setup in BJJ. Attacking perspective with s
     },
     {
       "@type": "Question",
-      "name": "How do you prevent your opponent from pulling their trapped arm back during the setup sequence?",
+      "name": "Triangle setup: how do you stop them pulling the trapped arm back?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Maintain constant tension on the sleeve grip while pulling the arm completely across your centerline past the midpoint of your chest. Control should be maintained until your leg is fully over the shoulder and you have head control established. Additionally, pushing the opposite shoulder creates separation that makes it mechanically difficult for them to pull the arm back."
@@ -98,7 +98,7 @@ description: "How to execute Triangle Setup in BJJ. Attacking perspective with s
     },
     {
       "@type": "Question",
-      "name": "What is the most common timing mistake when opening your closed guard during triangle setup?",
+      "name": "Triangle setup: what is the most common guard-opening timing mistake?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Opening the closed guard too early before establishing proper arm control and angle creation. The guard should remain closed to maintain posture control until the exact moment of angle creation and leg throw. Opening prematurely allows the opponent to regain posture, establish base, or begin guard passing sequences."
@@ -106,7 +106,7 @@ description: "How to execute Triangle Setup in BJJ. Attacking perspective with s
     },
     {
       "@type": "Question",
-      "name": "They circle away as you create your triangle angle: what three responses work?",
+      "name": "Triangle angle, they circle away: what three responses work?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "First, follow their circular movement by continuing to adjust your angle further in the same direction, using their momentum against them. Second, use their turning motion to transition to a back take as they expose their back. Third, switch to an opposite-side triangle setup or omoplata by redirecting to the side they're giving you. The key is recognizing their defensive movement early and adapting rather than forcing the original attack."
@@ -114,7 +114,7 @@ description: "How to execute Triangle Setup in BJJ. Attacking perspective with s
     },
     {
       "@type": "Question",
-      "name": "How does the triangle setup position relate to other attacking options from closed guard?",
+      "name": "Triangle setup: how does it connect to other closed guard attacks?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The triangle setup creates a hub position that connects to multiple attacking chains. The arm isolation used for triangle also sets up kimura attacks. The angle creation can transition to omoplata or overhead sweeps. If opponent defends by posturing, you can switch to hip bump sweeps. If they stack, you can transition to armbar or back take. This interconnection makes the triangle setup valuable even when the triangle itself doesn't finish, as it forces defensive reactions that open other opportunities."

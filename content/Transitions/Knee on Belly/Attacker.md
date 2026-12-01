@@ -68,7 +68,7 @@ description: "How to execute Knee on Belly in BJJ. Attacking perspective with se
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the primary goal of establishing Knee on Belly from Side Control?",
+      "name": "Side Control to Knee on Belly: what is the main goal?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The primary goal is to create concentrated pressure through the knee that forces defensive reactions from the opponent. This accomplishes two objectives: scoring points in competition (2-3 points depending on ruleset) and creating submission opportunities when the opponent reacts predictably to escape the discomfort. The position transforms static control into dynamic attacking."
@@ -84,7 +84,7 @@ description: "How to execute Knee on Belly in BJJ. Attacking perspective with se
     },
     {
       "@type": "Question",
-      "name": "They push your knee with both hands from knee on belly—what submission does this open?",
+      "name": "Knee on Belly, both their hands push your knee: what do you attack?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When the opponent pushes your knee with both hands, their arms extend and become vulnerable. This creates an immediate armbar opportunity on the near arm. You can also attack with a Kimura by circling to the exposed arm. The key recognition is that hands occupied pushing the knee cannot defend submissions, making this defense self-defeating."
@@ -92,7 +92,7 @@ description: "How to execute Knee on Belly in BJJ. Attacking perspective with se
     },
     {
       "@type": "Question",
-      "name": "In knee on belly, how should weight be distributed instead of leaning forward?",
+      "name": "Knee on Belly: which way should you drive your weight?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Weight should be distributed vertically downward through the knee, not horizontally forward by leaning. Keep shoulders stacked directly above hips and drive pressure down like drilling into the mat. Leaning forward feels heavy but creates an unstable position easily disrupted by bridges and actually reduces effective pressure on the opponent's torso."
@@ -100,7 +100,7 @@ description: "How to execute Knee on Belly in BJJ. Attacking perspective with se
     },
     {
       "@type": "Question",
-      "name": "Your opponent explosively bridges while you're in Knee on Belly - what is the correct response?",
+      "name": "Knee on Belly, they bridge explosively: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Post firmly with your far foot while maintaining knee connection to ride the bridge. Do not fight the upward momentum directly. As the opponent returns to the mat, immediately increase pressure or transition to mount while they're recovering from the exertion. Their bridge creates space that facilitates your mount transition."
@@ -108,7 +108,7 @@ description: "How to execute Knee on Belly in BJJ. Attacking perspective with se
     },
     {
       "@type": "Question",
-      "name": "Why is it critical to clear frames before transitioning from Side Control to Knee on Belly?",
+      "name": "Side Control to Knee on Belly: what comes before your chest lifts?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The transition requires lifting your chest off the opponent, creating a momentary reduction in pressure. If frames exist, the opponent will immediately use this window to insert a knee shield or recover guard. Clearing frames while in Side Control ensures the opponent cannot capitalize on the brief pressure reduction during your transition."

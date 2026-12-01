@@ -56,7 +56,7 @@ description: "How to defend against De La Riva Sweep in BJJ. Recognition cues, d
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the single most important grip to strip when defending the De La Riva Sweep?",
+      "name": "De La Riva Sweep, defending: which grip is most vital to strip?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The sleeve grip on the same side as the DLR hook is the most critical grip to strip. This grip prevents you from posting your hand to block the sweep, which is your primary emergency defense. Without the sleeve grip, even a perfectly timed sweep can be stopped by simply posting your hand on the mat. Stripping this grip should be your first defensive priority before attempting to remove the hook."
@@ -64,7 +64,7 @@ description: "How to defend against De La Riva Sweep in BJJ. Recognition cues, d
     },
     {
       "@type": "Question",
-      "name": "Why does leaning forward make the De La Riva Sweep more dangerous rather than helping you resist it?",
+      "name": "De La Riva Sweep: why does leaning forward put you in more danger?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The DLR sweep converts forward momentum into lateral sweeping force through the hook and grip system. When you lean forward, you place your center of gravity directly over the lever (the DLR hook), which gives the bottom player maximum mechanical advantage to redirect your weight sideways. The bottom player is essentially waiting for you to commit weight forward so they can redirect it. Keeping weight back removes the energy source the sweep depends on."
@@ -72,7 +72,7 @@ description: "How to defend against De La Riva Sweep in BJJ. Recognition cues, d
     },
     {
       "@type": "Question",
-      "name": "Their DLR hook is deep and extending with a strong sleeve grip. What is your emergency response?",
+      "name": "De La Riva, deep hook extends, sleeve held: what is the emergency fix?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Post your free hand on the mat toward the direction you are being swept to create an emergency base point. Simultaneously drive your hooked knee toward the mat to flatten their hips and reduce the hook's leverage. This buys you time to then strip the sleeve grip and extract your leg. The posting hand is your emergency brake while the knee drive addresses the root cause of the sweeping force."
@@ -80,7 +80,7 @@ description: "How to defend against De La Riva Sweep in BJJ. Recognition cues, d
     },
     {
       "@type": "Question",
-      "name": "How can you convert a successful sweep defense directly into a guard passing opportunity?",
+      "name": "De La Riva, you step back free of the hook: what pass move follows?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When you successfully step back to extract from the DLR hook, immediately use the momentum of your backward step to circle to the opposite side and initiate a toreando or leg drag pass before the bottom player can re-establish their guard. If you flatten their hips by driving your knee down, you can flow directly into a knee slice pass through the compromised guard structure. The key principle is that every defensive action should transition into an offensive one without resetting to neutral."

@@ -967,7 +967,7 @@
   },
   "flashcards_position": [
     {
-      "question": "What geometric configuration defines Kesa Gatame and distinguishes it from standard side control?",
+      "question": "Kesa Gatame: what sets it apart from standard side control?",
       "answer": "Kesa Gatame is defined by the top player sitting perpendicular to a supine opponent, oriented roughly along the opponent's near shoulder line rather than across their torso as in standard cross-body side control. One of the top player's arms wraps around the opponent's head while the opponent's near arm is trapped under the armpit, creating a scarf-like upper-body lock. This perpendicular alignment, borrowed from judo newaza, changes the mechanics for both players: control pressure runs along the head-and-near-arm axis rather than chest-to-chest across the sternum. The angle is the single feature that makes standard shrimping and standard cross-face passing mechanics both behave differently here.",
       "answer_line": "Perpendicular, head-and-arm trap",
       "distractors": {
@@ -978,7 +978,8 @@
         "trap": [
           "Parallel to opponent's torso"
         ]
-      }
+      },
+      "id": "fc9212fc"
     },
     {
       "question": "Which control points immobilize the opponent's upper body in Kesa Gatame?",

@@ -68,7 +68,7 @@ description: "How to execute Single Leg X Entry in BJJ. Attacking perspective wi
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the primary function of the inside leg hook in Single Leg X Entry?",
+      "name": "Single Leg X entry: what is the main job of the inside leg hook?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The inside leg hook clamps behind the opponent's knee, preventing their backward escape step and pulling their leg into you to break their base. It works in conjunction with your ankle grip to create two-point control on the same leg, and the clamping pressure attacks one pillar of their stance to compromise their balance. Position the hook deep behind their knee with your heel pulling toward their hamstring for maximum effectiveness."
@@ -76,7 +76,7 @@ description: "How to execute Single Leg X Entry in BJJ. Attacking perspective wi
     },
     {
       "@type": "Question",
-      "name": "Why must your hips remain elevated during Single Leg X Entry rather than flat on the mat?",
+      "name": "Single Leg X entry: where should your hips be?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Hip elevation is essential because it creates the lifting, off-balancing angle that defines effective Single Leg X position. When hips are elevated, you generate upward and angular pressure that pulls opponent forward and across your centerline, compromising their balance. Flat hips eliminate this leverage, making the position static and allowing opponent to maintain centered base. The elevation also keeps you mobile and able to adjust angles as opponent attempts to counter."
@@ -84,7 +84,7 @@ description: "How to execute Single Leg X Entry in BJJ. Attacking perspective wi
     },
     {
       "@type": "Question",
-      "name": "What is the correct placement for the outside leg frame and why is this positioning important?",
+      "name": "Single Leg X entry: where does your outside foot go?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The outside leg should be positioned across opponent's hip or lower abdomen, with your foot pressing into their hip bone. This placement is crucial because it controls distance and prevents opponent from driving their weight directly down onto you, which would flatten you and eliminate your off-balancing leverage. Positioning too high (at ribs or shoulders) allows them to drive past your frame. Too low provides insufficient distance control. Hip-level positioning maintains optimal leverage while keeping you safe from passes."
@@ -92,7 +92,7 @@ description: "How to execute Single Leg X Entry in BJJ. Attacking perspective wi
     },
     {
       "@type": "Question",
-      "name": "Your opponent begins backstopping away from your entry attempt - how do you adjust?",
+      "name": "Single Leg X entry, they start to backstep away: how do you adjust?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When opponent backsteps, you must immediately follow their movement by scooting your hips forward while maintaining your ankle grip. Pursue the inside hook persistently as you move with them. If they create too much distance and you cannot complete the entry, transition to alternative positions like De La Riva Guard or Reverse De La Riva Guard that work at longer range. The key is never surrendering your ankle grip prematurely, as this grip prevents complete escape and maintains your attacking connection."
@@ -108,7 +108,7 @@ description: "How to execute Single Leg X Entry in BJJ. Attacking perspective wi
     },
     {
       "@type": "Question",
-      "name": "In Single Leg X, why angle toward the captured leg instead of staying square?",
+      "name": "Single Leg X: how should you angle your body?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Angling toward the captured leg creates oblique off-balancing pressure that pulls opponent diagonally forward rather than straight down. This diagonal pull is much harder to defend because it attacks their base at an angle where they have less structural stability. When you stay square, any pressure you generate is directly into their stance where they are strongest. The angle, typically around 45 degrees, also facilitates smoother transitions to connected positions and creates more difficult recovery problems for the opponent."

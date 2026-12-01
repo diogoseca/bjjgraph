@@ -703,7 +703,7 @@
       "id": "233c7376"
     },
     {
-      "question": "What is the universal balance-breaking mechanism shared by all X-Guard variations?",
+      "question": "X-Guard: how do all versions break their balance?",
       "answer": "Every variant removes one of the opponent's two posting bases, cutting their support structure roughly in half and destabilizing their standing platform. One of the bottom player's legs then acts as an elevating fulcrum placed beneath the opponent's center of gravity, lifting their weight off the compromised base. Because a person cannot post on a leg that has been isolated and elevated, they are forced to hop, step, or fall in the direction the bottom player dictates. This shared loss-of-base dynamic is what converts the guard's leg configuration into high-percentage off-balancing regardless of the specific hook arrangement.",
       "answer_line": "Remove a base, elevate it",
       "distractors": {
@@ -714,10 +714,11 @@
         "trap": [
           "Drop flat and pull them down"
         ]
-      }
+      },
+      "id": "d97b80d4"
     },
     {
-      "question": "Why must the bottom player keep their hips elevated off the mat in any X-Guard variant?",
+      "question": "X-Guard bottom: why keep your hips raised off the mat?",
       "answer": "Elevated hips are what load tension into the leg configuration and transmit lifting force into the opponent's isolated leg. When the hips drop flat, the structure goes slack, the elevating fulcrum loses its upward drive, and the opponent can settle their weight down to smash and pass. Bridging the hips up keeps constant pressure on the opponent's compromised base and preserves the off-balancing threat. This active hip engagement is a shared prerequisite for both sweeps and clean transitions across all variations of the family.",
       "answer_line": "Elevated hips load the lift",
       "distractors": {
@@ -728,10 +729,11 @@
         "trap": [
           "Settle flat to control weight"
         ]
-      }
+      },
+      "id": "f0d1c3a3"
     },
     {
-      "question": "What makes every X-Guard variant a dual threat rather than only a sweeping position?",
+      "question": "X-Guard: what makes every version a dual threat?",
       "answer": "Because the family already isolates and controls one of the opponent's legs, it sits directly at the mouth of the leg-entanglement game. When the opponent stands and defends the sweep, elevation off-balancing stays available; when they sit back or try to strip the leg free, that same isolated leg funnels naturally into ashi garami, single leg X, and related entries. This forces the opponent into a dilemma where addressing the sweep exposes the legs and defending the legs exposes their base. The shared threat of both sweeping to the top and entering lower-body attacks is what gives the whole family its strategic value.",
       "answer_line": "Threatens sweep and leg lock",
       "distractors": {
@@ -742,7 +744,8 @@
         "trap": [
           "Release the leg to chase a heel"
         ]
-      }
+      },
+      "id": "0331161d"
     },
     {
       "question": "Why can an X-Guard player threaten several off-balancing directions instead of one sweep line?",
@@ -789,7 +792,7 @@
   ],
   "flashcards_position": [
     {
-      "question": "What leg configuration defines X-Guard and gives the position its name?",
+      "question": "X-Guard: what leg setup gives it its name?",
       "answer": "X-Guard is defined by the bottom player trapping one of a standing opponent's legs between both of their own legs in a crossing pattern. The inside leg hooks deeply behind the opponent's near knee to create elevation, while the outside leg extends across the opponent's hip or beltline to control distance. These two legs cross underneath and around the trapped leg, forming the characteristic 'X' shape from which the position takes its name. This dual-leg structure isolates one of the opponent's two posting bases, which is the mechanical foundation of everything the position does.",
       "answer_line": "Both legs cross one trapped leg",
       "distractors": {
@@ -800,7 +803,8 @@
         "trap": [
           "Unhook and sit up flat to them"
         ]
-      }
+      },
+      "id": "6ccf0ff2"
     },
     {
       "question": "Why is X-Guard considered a leg-based rather than a grip-based guard?",

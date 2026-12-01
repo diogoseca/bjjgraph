@@ -267,7 +267,7 @@
     ],
     "flashcards": [
       {
-        "question": "What anatomical structure does the belly down armbar finish primarily attack?",
+        "question": "Belly Down Armbar: what does the finish mainly attack?",
         "answer": "The primary target is the elbow joint, specifically hyperextending it against its natural range of motion. The fulcrum of hip pressure against the posterior elbow stresses the ulnar collateral ligament and the joint capsule. Secondary stress falls on the biceps tendon as it resists forced extension. The belly-down position amplifies this force because the attacker's entire body weight drives the extension rather than just hip elevation.",
         "safety_critical": true,
         "answer_line": "Elbow joint hyperextension",
@@ -279,7 +279,8 @@
           "trap": [
             "Twist the wrist, lose arm control"
           ]
-        }
+        },
+        "id": "f3dc1747"
       },
       {
         "question": "From spider guard they bend the elbow to retract the arm as you angle your hips—what adjustment?",
