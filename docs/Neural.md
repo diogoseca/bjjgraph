@@ -120,7 +120,7 @@ Content URLs and links prepare dormant controls (`NG_READING_DEFAULT_ON_CONTENT_
 A move or answer starts play, without a Practice gate, prior clock or miss.
 Principle, Learning, System and content-only pages have no seat. Automatic articles never pause
 a move; scrolling, selection or prose focus declines the live question and pauses without a
-miss. Reading keys, links, minimizing and Escape never start play or discard the
+miss. Reading keys, links and minimizing never start play or discard the
 article. See [Reading delivery](Architecture.md#reading-delivery) for source and media ownership.
 
 **A revealed answer can be put back.** `_recallBlock` builds Show / Hide / Review again / Got it
@@ -153,7 +153,7 @@ Submission-choice waits preserve it and reject stale callbacks, even after same-
 Deferred alias defense cannot create a catch. Live MC mechanics and timing remain unchanged:
 `_panicKey` freezes the existing residency-based odds bonus independently of the displayed deck.
 
-The sticky ✕ persists `landCard`; a press on the bare map closes the page. Counts open nothing;
+The sticky ✕ persists `landCard`; a bare-map press or Esc closes the page. Counts open nothing;
 Master the game is the study route. The generic defending card uses `_landCardChrome`, reads the
 Defender article, and hydrates its own deck. Hiding the question leaves catch and escapes live.
 
@@ -966,7 +966,7 @@ retiring one means deleting it. Test mode records `{beat, patch, volume}` withou
 **The z ladder** (in `neural/src/helmet.html`): 1–9 ambient state chrome · 10–49 ambient fx ·
 50–79 coaching · **90–99 deliberate temporary screens**. The app wrap is `position:fixed` and
 therefore its own stacking context, so anything that must sit above root-plane chrome **portals to
-the app root**. Esc walks the ladder top-down, pane last. New overlay → pick a band, never a loose
+the app root**. Esc walks the ladder top-down, page last. New overlay → pick a band, never a loose
 number.
 
 **Dock from measurements.** `_landDatum` measures the hand; fixed card/film writers yield to

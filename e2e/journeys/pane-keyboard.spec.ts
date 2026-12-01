@@ -59,8 +59,8 @@ test("Esc closes the pane and leaves the independent article reading", async ({ 
   await page.keyboard.press("Escape")
   await expect(page.locator(".ng-drill")).toBeHidden()
   await expect(page.locator('[data-reader-ready="true"]')).toBeVisible()
-  await page.keyboard.press("Escape")
-  await expect(page.locator('[data-reader-ready="true"]')).toBeVisible()
+  // WAS a second Esc here, with nothing above the article, asserting it stayed. NOW (ESC1, v1.343.0; the owner, 1 Dec 2026)
+  // that press closes the page, one press per layer: esc-closes-article.spec.ts pins it. Removed; the pane's press is the claim.
   expect(await page.evaluate(() => {
     const a = (window as any).__neural
     return { reading: a._reader.interacting, clock: a._decision?.remaining ?? null, paused: a.paused }
