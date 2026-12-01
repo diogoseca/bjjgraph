@@ -23329,8 +23329,24 @@ rewording that also changes its destination) still passes, read as a card delete
 each red on a named test: 21, the reader's three survivors among them (the gate's destination step, its compared-nothing
 floor, the bot's place step).
 
+**R2, after the reader's re-check (F1, F2 and the minor items FIXED; one new fault).** N1: R1's way out for a new
+escape, "its own label's hash" as its id, was byte for byte a rewording whose id is the hash of its NEW label, so that
+rewording passed (key orphaned), and the gate's own message printed that value. Now:
+- an authored id is a key the submission's escapes held at the base, and nothing else; a new escape needs no id, and the
+  message says so and prints no hash for it;
+- a replacement (a new escape at a gone one's destination) is EXPLICIT: the author records it, with its reason, in
+  `tests/artifacts/escape_replacements.json` (`python3 scripts/check_card_keys.py --accept-escape-replacement
+  "<submission>" <old key> --reason "…"`), where the reviewer reads it in the diff; the gate then reads that card as
+  deleted, and counts it;
+- the template's sentence: a new escape writes nothing, ever; a replacement is recorded.
+The reader's cases A to K through it: J (an id equal to its new label's hash) and K (a replacement declared that way)
+now fail; B' and H pass; D passes, as listed below. Not fixed (the re-check's N2, content only, no key lost): the bot's
+place step can pair a newly inserted option, so an original's action can land on it while the reworded original stays as
+an extra option; every label, and so every key, is put back.
+
 **Not covered:** an option the bot deletes with nothing new at its destination is not put back (counted by the gate as a
-deletion, as a deleted card is); a rewording that also changes its destination;
+deletion, as a deleted card is); a rewording that also changes its destination; a rewording its author records as a
+replacement (the record is the author's word, read by the reviewer);
 a renamed submission re-keys its state (the ordinals' rule, not this key's); no tool rewords an escape label yet
 (`rewrite_questions.py` touches flashcards only: both its writers, `apply_rewrites` and PR #480's `apply_batch`, are
 pinned to leave defensive options byte-identical; a mutant of the batch writer that touches one turns question_batch red).

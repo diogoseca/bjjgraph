@@ -11,7 +11,10 @@
 //     first id and an id changed or dropped on a later rewording FAIL; reworded again with the id kept, or back, passes;
 //   · a reworded card's clip row must follow its label (renamed in the same edit); left behind or deleted, it FAILS;
 //   · a change to `short_response` ITSELF, which re-keys every card, FAILS: each side is compiled by its own code;
-//   · a new escape declaring itself (its own label's hash) in a deleted one's place passes; added or deleted alone passes;
+//   · a REPLACEMENT is explicit (the re-check, N1): a new escape in a deleted one's place passes only when the author has
+//     recorded it, with a reason, in tests/artifacts/escape_replacements.json (`--accept-escape-replacement`); a new escape
+//     needs no id, and an id equal to its own label's hash (R1's way out, which a rewording could take: J) is refused;
+//     added or deleted alone passes;
 //   · the emitter's refusals reach the gate: a malformed id (one ending in a newline too, M1), two escapes under one key;
 //   · an override row (a label authored in neural/submission-states.json) is gated as an option is;
 //   · ABSENCE IS NEVER A PASS: submission records with no code to compile them, a base without that code, no escape card
@@ -21,7 +24,8 @@
 // bot's): the base compiled by the working tree's code → "short_response"; step 0 (the same label) removed → "an id
 // dropped"; the id rule removed → "F2"; the destination step removed → "F1", "reworded without its id"; the clip-follow
 // check removed → "the clip row"; the compile floor and the compared floor removed → "absence"; the escape pattern back
-// to `$` → "a newline".
+// to `$` → "a newline"; (R2) the own-label-hash exception put back → "F2" (J), "a replacement"; the record ignored →
+// "a replacement"; the CLI's reason check removed → "the replacement record".
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { mkdtempSync, mkdirSync, writeFileSync, readFileSync, readdirSync, rmSync, copyFileSync } from "node:fs";
@@ -37,6 +41,7 @@ const ENV = { ...process.env, GIT_AUTHOR_NAME: "fixture", GIT_AUTHOR_EMAIL: "", 
 const CODE = ["scripts/submission_choices.py", "scripts/_slug.py", "scripts/_neural_content.py", "scripts/_ruleset.py"];
 const SUB = "content/Submissions/Fixture Choke.json";
 const CARDS = "content/Positions/Fixture.json";
+const REC = "tests/artifacts/escape_replacements.json";
 const opt = (action, to, extra = {}) => ({ action, when_to_use: "When the fixture says so.", targets_outcome: to, ...extra });
 // three escapes; their labels are what short_response keeps of each action
 const sub = () => ({
@@ -51,7 +56,7 @@ const card = (i) => ({ question: `What does the fixture card number ${i} ask?`, 
 
 /** a repository whose base holds the escape code, `base` (a submission record) and one card file; the working tree then
  *  holds `edit(clone of base)` (null: the record removed) and, with `code`, an edited submission_choices.py */
-function run(edit, { base = sub(), args = ["--baseline-ref", "HEAD"], code = null, withCode = true, baseCode = true, states = { defense_overrides: {} }, editStates = null, extra = {} } = {}) {
+function run(edit, { base = sub(), args = ["--baseline-ref", "HEAD"], code = null, withCode = true, baseCode = true, states = { defense_overrides: {} }, editStates = null, extra = {}, replacements = null } = {}) {
   const dir = mkdtempSync(join(tmpdir(), "escape-keys-"));
   try {
     const git = (...a) => { const r = spawnSync("git", a, { cwd: dir, env: ENV, encoding: "utf8" }); assert.equal(r.status, 0, r.stderr); return r; };
@@ -72,8 +77,10 @@ function run(edit, { base = sub(), args = ["--baseline-ref", "HEAD"], code = nul
     }
     if (code) { const p = join(dir, "scripts/submission_choices.py"); writeFileSync(p, code(readFileSync(p, "utf8"))); }
     if (editStates) writeFileSync(join(dir, "neural/submission-states.json"), JSON.stringify(editStates(JSON.parse(JSON.stringify(states)))));
+    if (replacements) { mkdirSync(join(dir, "tests/artifacts"), { recursive: true }); writeFileSync(join(dir, REC), typeof replacements === "string" ? replacements : JSON.stringify({ replacements })); }
     const r = spawnSync("python3", ["-B", GATE, "--root", dir, ...args], { cwd: ROOT, encoding: "utf8" });
-    return { status: r.status, out: r.stdout + r.stderr };
+    let rec = null; try { rec = JSON.parse(readFileSync(join(dir, REC), "utf8")); } catch { /* no record */ }
+    return { status: r.status, out: r.stdout + r.stderr, rec };
   } finally { rmSync(dir, { recursive: true, force: true }); }
 }
 const pass = (r, what) => assert.equal(r.status, 0, `${what}: should pass\n${r.out}`);
@@ -91,7 +98,9 @@ test("a label reworded without its id fails and names the id; with it (and its c
   const r = run((d) => reword(d, 1, "Bridge high and roll over"));
   fail(r, /its label was reworded without its id, or it was replaced: 'Bridge and roll' is gone and 'Bridge high and roll over' appeared/, "reworded");
   assert.ok(r.out.includes(`"id": "${H("Bridge and roll")}"`), "the message names the id to write");
-  assert.ok(r.out.includes(`"id": "${H("Bridge high and roll over")}"`), "and the way to declare a new escape: its own label's hash");
+  // R2 (the re-check, N1): the way out for a new escape is a RECORDED replacement, never a hash an author could copy
+  assert.ok(!r.out.includes(H("Bridge high and roll over")), "no hash of the new label is printed");
+  assert.match(r.out, /a new escape needs no id\), record the replacement: python3 scripts\/check_card_keys\.py --accept-escape-replacement "Fixture Choke" [0-9a-f]{8} --reason/, "the replacement's command");
   // TWO cards to one destination (both lead to Mount/Top) reworded at once: each is named with its OWN key (the closest label)
   const both = run((d) => { reword(d, 0, "Frame on the far hip by turning in"); return reword(d, 2, "Hand fight late, then frame"); });
   fail(both, new RegExp(`'Hand fight first' is gone and 'Hand fight late, then frame' appeared[^\\n]*"id": "${H("Hand fight first")}"`), "two reworded, one destination");
@@ -126,7 +135,7 @@ test("F1 (the PR #483 read): an option inserted, deleted or moved before a rewor
 test("F2 (the PR #483 read): an id is the card's key at the base and never changes; a wrong or changed id fails", () => {
   // A: a first rewording with a WRONG id
   fail(run((d) => { reword(d, 1, "Bridge high and roll over"); d.defender.defensive_options[1].id = "12345678"; return d; }),
-    new RegExp(`carries the id 12345678, which is neither a key this submission's escapes held at the base[^\\n]*"id": "${H("Bridge and roll")}"`), "a wrong first id");
+    new RegExp(`carries the id 12345678, which no escape of this submission held at the base[^\\n]*"id": "${H("Bridge and roll")}"`), "a wrong first id");
   // B: reworded twice, the id replaced by the hash of the label the second rewording replaces
   const base = sub(); Object.assign(base.defender.defensive_options[1], { action: "Bridge high and roll over", id: H("Bridge and roll") });
   fail(run((d) => { reword(d, 1, "Bridge, then roll to your knees"); d.defender.defensive_options[1].id = H("Bridge high and roll over"); return d; }, { base }),
@@ -134,6 +143,10 @@ test("F2 (the PR #483 read): an id is the card's key at the base and never chang
   // B'': the id dropped on a later rewording
   fail(run((d) => { reword(d, 1, "Bridge, then roll to your knees"); delete d.defender.defensive_options[1].id; return d; }, { base }),
     /carried the id [0-9a-f]{8} and is gone[^\n]*an id never changes/, "an id dropped on a later rewording");
+  // J (the re-check, N1): reworded, its id the hash of its NEW label: R1 read that as a new escape declaring itself
+  const j = run((d) => { reword(d, 1, "Bridge high and roll over"); d.defender.defensive_options[1].id = H("Bridge high and roll over"); return d; });
+  fail(j, new RegExp(`carries the id ${H("Bridge high and roll over")}, which no escape of this submission held at the base[^\\n]*"id": "${H("Bridge and roll")}"; a new escape needs no id`),
+    "an id equal to its own new label's hash");
   // the controls: reworded again with the id kept; reworded back to its first label with the id kept
   pass(run((d) => reword(d, 1, "Bridge, then roll to your knees"), { base }), "reworded twice, the id kept");
   pass(run((d) => reword(d, 1, "Bridge and roll"), { base }), "reworded back to its first label, the id kept");
@@ -163,17 +176,36 @@ test("a change to short_response itself re-keys every card: it fails, each side 
   assert.equal((r.out.match(/reworded without its id/g) || []).length, 3, "all three cards named");
 });
 
-test("added, deleted, and a new escape with an id of its own in a deleted one's place: pass, counted", () => {
+test("added, deleted, and a replacement at a deleted one's destination, which must be RECORDED: pass, counted", () => {
   const add = run((d) => { d.defender.defensive_options.push(opt("Turn to your knees", "Mount/Top")); return d; });
-  pass(add, "added"); assert.match(add.out, /0 deleted, 1 added/);
+  pass(add, "added"); assert.match(add.out, /0 deleted \(0 by a recorded replacement\), 1 added/);
   const del = run((d) => { d.defender.defensive_options.splice(2, 1); return d; });
-  pass(del, "deleted"); assert.match(del.out, /1 deleted, 0 added/);
-  const own = run((d) => { d.defender.defensive_options[2] = opt("Shrimp out to the knees", "Mount/Top", { id: H("Shrimp out to the knees") }); return d; });
-  pass(own, "a new escape declaring itself: its own label's hash as its id (no byte on the wire moves)");
-  fail(run((d) => { d.defender.defensive_options[2] = opt("Shrimp out to the knees", "Mount/Top"); return d; }),
-    /its label was reworded without its id, or it was replaced/, "the same replacement without an id reads as a rewording (its way out: its own label's hash)");
+  pass(del, "deleted"); assert.match(del.out, /1 deleted \(0 by a recorded replacement\), 0 added/);
+  const replace = (d) => { d.defender.defensive_options[2] = opt("Shrimp out to the knees", "Mount/Top"); return d; };
+  fail(run(replace), /its label was reworded without its id, or it was replaced[^\n]*--accept-escape-replacement "Fixture Choke"/,
+    "a replacement not recorded reads as a rewording, and names the record that would make it a replacement");
+  const recorded = run(replace, { replacements: [{ submission: "Fixture Choke", old_key: H("Hand fight first"), reason: "a new escape, not a rewording" }] });
+  pass(recorded, "the same replacement, recorded");
+  assert.match(recorded.out, /1 escape replacement\(s\) recorded/);
+  assert.match(recorded.out, /1 deleted \(1 by a recorded replacement\), 1 added/);
+  // R1's way out is gone (the re-check, N1): a new escape's own label hash as its id is refused, as is any other id
+  fail(run((d) => { d.defender.defensive_options[2] = opt("Shrimp out to the knees", "Mount/Top", { id: H("Shrimp out to the knees") }); return d; }),
+    /carries the id [0-9a-f]{8}, which no escape of this submission held at the base/, "a new escape needs no id: its own label's hash is refused");
   fail(run((d) => { d.defender.defensive_options[2] = opt("Shrimp out to the knees", "Mount/Top", { id: "0badc0de" }); return d; }),
-    /carries the id 0badc0de, which is neither/, "any other id is refused: a new escape needs none but its own label's hash");
+    /carries the id 0badc0de, which no escape of this submission held at the base/, "any other id is refused");
+});
+
+test("the replacement record: written by --accept-escape-replacement with a reason, refused without one; a bad record fails the gate", () => {
+  const key = H("Hand fight first");
+  const w = run(null, { args: ["--accept-escape-replacement", "Fixture Choke", key, "--reason", "a new escape, not a rewording"] });
+  pass(w, "recorded");
+  assert.deepEqual(w.rec.replacements, [{ submission: "Fixture Choke", old_key: key, reason: "a new escape, not a rewording" }], "the entry, as written");
+  const noReason = run(null, { args: ["--accept-escape-replacement", "Fixture Choke", key] });
+  assert.equal(noReason.status, 2, noReason.out); assert.match(noReason.out, /needs --reason/); assert.equal(noReason.rec, null, "nothing written");
+  const badKey = run(null, { args: ["--accept-escape-replacement", "Fixture Choke", key + "\n", "--reason", "x"] });
+  assert.equal(badKey.status, 2, badKey.out); assert.equal(badKey.rec, null, "nothing written");
+  fail(run((d) => d, { replacements: [{ submission: "Fixture Choke", old_key: key }] }), /is not a valid record: an entry needs a submission, an 8-hex old_key and a reason/, "an entry with no reason");
+  fail(run((d) => d, { replacements: "{ not json" }), /is not a valid record: unreadable/, "an unreadable record");
 });
 
 test("the emitter's refusals reach the gate: a malformed id, two escapes under one key", () => {
