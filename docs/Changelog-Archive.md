@@ -23515,3 +23515,34 @@ named tests, and one equivalent since the one count rule (a mastered opened page
 
 **Not done here.** Other wall actions are frames only; the owner chose a free account with a larger allowance (U233 b), the
 next job. A privacy-page sentence for the day the switch goes on; private windows (another seat).
+
+## v1.342.0 — Master the game opens on its first card; one look for the node in focus, reached by a card, a hover and "Show on the map" (PUX1, 1 Dec 2026)
+
+The owner, 1 December, on the page under the belt line: "should instead show the first card open ready to be solved, with
+card navigation buttons on the bottom there should only be space for the current and the next to peek after right? and it
+shows on the graph"; on the belt line: "aligned to the top and be more discrete… less contrasting text or more transparent,
+and left and right margins or padding smaller than the next or previous elements which fits strange"; on the map:
+"whatever technique is open, just not with the article, which is equivalent to navigating the graph and hovering it -
+currently it's not sadly". The look is being designed in the lab (seat uxlab); this change is the logic, with every visual
+value in one block (`NG_PRACTICE_LOOK`, master-list.src.js) for the lab's settled design. Seat practiceux, report
+`bjj-orchestrator/reports/practiceux.md` (its inventory: every capability of the old page and where it is now).
+
+**What shipped.** The page opens on the card its button would open (`ngMasterPaint`, deferred), once per session, after any
+press in flight; not after a corridor door, "Belt lessons" or the details fold opened before the plan landed, ≡, the day's
+goal met, or nothing to ask. With a card open the page wears `data-master-card`: the belt line on top (no longer hidden),
+the count, the card, ONE peek naming what › opens (a press is ›), the foot's navigation; the list waits behind ≡ with
+everything it held. "More new cards" lives on the list while cards are asked and under the end card once the session is done.
+The planner seat's plan row has an empty slot under the belt line (`data-master-plan`).
+
+**One look (`_lookAt`).** "Show this node on the map" had four answers: select (`rollFromPosition`: the roll framing,
+named, its hand ringed), hover (a name for 0.5 s), a Practice card (`locateNode`: a wider framing and a flare), "Show on
+the map" (`locateNode` + the hold + the name + the light). Now a card, "Show on the map" and a settled hover come through
+`_lookAt`: select's framing (`rollCamTarget`), the hold, the flare, `_shown` (named, and lit with its moves while the game
+is held). A look with a `by` outlives the 7 s hold and ends when the camera is released. A card's look is on the SIDE it
+asks about (`_seatMember`: the first frames named "Open Guard, top" for a bottom card). The hover's rules are
+`ngHoverLook`'s (settle 0.4 s, a mouse only, never over a running roll, deaf for 24 px after its own flight, 0.7 s off the
+map gives the look back). The cloze keeps its own framing (`ngClozeMap` fits the place AND its moves, pinned by its own
+journeys): a fifth answer left as it is, said here.
+
+**A latent fault found on the way.** `flare()` before the frame clock's first frame wrote `lit = undefined`; the bloom's age
+stayed NaN and every draw threw at `createRadialGradient`. `|| 0`.

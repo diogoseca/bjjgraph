@@ -76,14 +76,20 @@ async function door(page: any, j: any, keyboard = false, touch = false, belts = 
       await page.touchscreen.tap(b!.x + b!.width / 2, b!.y + b!.height / 2);
     } else { await page.locator(sel).scrollIntoViewIfNeeded(); await j.clickByMouse(sel, what); }
   };
-  const ready = await expect.poll(() => page.locator("[data-master-start]").isEnabled(), { timeout: 10_000 }).toBe(true).then(() => true, () => false);
-  if (ready) {
+  // PUX1: the page opens on its first card by itself once the plan is in; before that the button opens it, pressed as above
+  const shows = () => page.evaluate(() => {
+    const vis = (q: string) => { const el = document.querySelector(q) as HTMLButtonElement | null; return !!el && el.offsetParent !== null && !el.disabled; };
+    return vis("[data-master-dock]") ? "card" : vis("[data-master-start]") ? "button" : "";
+  });
+  const ready = await expect.poll(shows, { timeout: 10_000 }).not.toBe("").then(() => true, () => false);
+  if (ready && (await shows()) === "button") {
     await pressed("[data-master-start]", "Master the game's button");
     await expect(page.locator("[data-master-dock]"), "the press opens a card").toBeVisible();
   }
   // the shelf only for the journeys that use it: a press on "Belt lessons" scrolls the page to its foot and keeps the focus
   // on that row (where Space and ⏎ are its own), and the card journeys pin an unscrolled page and the keys on the card
   if (belts) {
+    if (await page.locator("[data-master-dock]").isVisible()) await pressed("[data-master-list]", "≡, the list (PUX1: the shelf is on it)");
     await pressed("[data-master-belts]", "Belt lessons");
     await expect(page.locator("[data-master-belts]")).toHaveAttribute("aria-expanded", "true");
   }
@@ -182,6 +188,7 @@ test("P1-C: explicit new practice reaches 21 before the due queue is cleared", a
     a.track = (name: string, data: any) => { if (name === "neural_find_more_weaknesses") (window as any).__p1More++; track(name, data); };
   });
   await expect(page.locator("[data-plan-more]")).toBeEnabled();
+  await j.masterList();   // PUX1: while cards are asked, "More new cards" is on the list, behind ≡
   await page.locator("[data-plan-more]").scrollIntoViewIfNeeded();
   await j.clickByMouse("[data-plan-more]", "continue while reviews remain");
   expect(await page.evaluate(() => (window as any).__p1More), "P1-F: one continuation event per deliberate press").toBe(1);
@@ -571,19 +578,10 @@ test("P1-F: a lesson finished in Practice opens its checkpoint without leaving t
   await expect(button).toHaveText("Start checkpoint");
 });
 
-test("P1-E: the open card's title row never blanks the card", async ({ page }) => {
-  const j = journey(page, CLASSIC); await j.boot("/");
-  await page.waitForFunction(() => !!(window as any).__neural.curriculum);
-  await page.evaluate(() => (window as any).__neural._ensureGameplanRuntime());
-  await seed(page, 2); await door(page, j);
-  // L1-R0 (v1.290.0): the card's title row is its place's row in Master the game's list (the deck row that only repeats the
-  // place is not drawn); a press on it keeps the card, as a press on the deck row did
-  await j.clickByMouse('[data-master-row][data-on]', "the card's own title row, its place's");
-  await expect(page.locator('[data-mini-q]:visible'), "P1-E: the title row keeps the card").toHaveCount(1);
-  await expect(page.locator('[data-master-row][data-on]'), "P1-E: and its title").toHaveCount(1);
-  await j.clickByMouse('[data-master-bar] [data-mini-reveal]', "reveal under the same title");
-  await expect(page.locator('[data-mini-a]:visible'), "P1-E: the card still answers").toHaveCount(1);
-});
+// P1-E ("the open card's title row never blanks the card") RETIRED IN PUX1: its subject was a press on the open card's title
+// row, which since L1-R0 was its place's row in the list; since PUX1 the page opens on the card with the list behind ≡ and no
+// place's row is drawn while a card is open (practice-card-first.spec.ts, "no place's row is on screen while a card is
+// open"), so there is no title row to press. The card's place is named by the slim line's heading.
 
 for (const viewport of [{ width: 390, height: 631 }, { width: 1440, height: 900 }]) test(`P1-C: finishing at ${viewport.width}×${viewport.height} puts the end card and Keep practising on screen`, async ({ page }) => {
   await page.setViewportSize(viewport);

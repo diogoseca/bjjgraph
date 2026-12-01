@@ -150,12 +150,11 @@ async function hit(page: any, selector: string, touch: boolean) {
   if (touch) await page.touchscreen.tap(point.x, point.y); else await page.mouse.click(point.x, point.y);
 }
 
-// L1 (v1.290.0): Master the game opens as a list with one button, and its first card opens only on the press. These journeys
-// were written when the page opened on its first card, so each opens it the way a player now does: the row, then the button.
+// PUX1: Master the game opens on its first card again, by itself once the plan is in (between L1, v1.290.0, and PUX1 it opened
+// as a list whose button opened it): the row, then the card, open by itself or by the button (`startMaster`).
 async function openPractice(page: any, touch: boolean) {
   await hit(page, '[data-explore-stats] [data-b="due"]', touch);
-  await expect(page.locator("[data-master-start]"), "Master the game's button is ready").toBeEnabled({ timeout: 20_000 });
-  await hit(page, "[data-master-start]", touch);
+  await journey(page).startMaster(touch);
 }
 
 test("dashboard and opened plan share counts, target overrun and keyboard-accessible reasons", async ({ page, isMobile }) => {
@@ -485,6 +484,7 @@ test("P1-C: completion celebrates the real ledger and continuation appends to th
   await expect(page.locator('[data-session-complete]'), "P1-C: the end card states the real ledger").toContainText("You reviewed " + before.total + " of " + before.total + " cards today.");
   await expect(page.locator('[data-plan-goal-progress]')).toHaveText("Reviewed " + before.total + "/" + before.total);
   await noDueHeader(page);
+  await journey(page).masterList();   // PUX1: "More new cards" is on the list, behind ≡
   await hit(page, '[data-plan-more]', isMobile);
   expect(await page.evaluate(() => (window as any).__originalSession === (window as any).__neural._session), "P1-C: same session after continuation").toBe(true);
   await expect.poll(() => page.locator('[data-session-row]').count()).toBeGreaterThan(before.keys);

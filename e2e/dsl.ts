@@ -1074,19 +1074,35 @@ export class Journey {
   }
 
   /**
-   * MASTER THE GAME'S BUTTON (L1, v1.290.0): Master the game opens as a list with one button, and its first card opens only on
-   * the press. Journeys that open Practice and then answer its first card press it here, by mouse, once the page is open;
-   * returns when a card is open. `touch` taps it at its measured centre instead.
+   * MASTER THE GAME'S FIRST CARD. Since PUX1 the page opens ON its first card by itself, once the plan is in (master-list.src.js,
+   * `ngMasterPaint`: the card its button would open); before that, or with the list shown (≡, a corridor door), its button
+   * ("Start/Continue today's session", L1, v1.290.0) opens it. Journeys that open Practice and then answer its first card call
+   * this once the page is open: a card already open is taken as it is, else the button is pressed by mouse (`touch`: tapped
+   * at its measured centre). Retried whole, since the card can open by itself between a look and a press. Returns with a card open.
    */
   async startMaster(touch = false) {
-    const sel = "[data-master-start]"
-    await expect(this.page.locator(sel), "Master the game's button").toBeVisible({ timeout: 30_000 })
-    await expect(this.page.locator(sel), "the button is ready").toBeEnabled({ timeout: 30_000 })
-    if (touch) {
-      const b = await this.page.locator(sel).boundingBox()
-      await this.page.touchscreen.tap(b!.x + b!.width / 2, b!.y + b!.height / 2)
-    } else await this.clickByMouse(sel, "Master the game's button")
-    await expect(this.page.locator("[data-master-dock]"), "the press opens a card: the navigation shows").toBeVisible({ timeout: 30_000 })
+    const sel = "[data-master-start]", dock = "[data-master-dock]"
+    await expect(async () => {
+      if (await this.page.locator(dock).isVisible()) return
+      await expect(this.page.locator(sel), "Master the game's button").toBeVisible({ timeout: 2_000 })
+      await expect(this.page.locator(sel), "the button is ready").toBeEnabled({ timeout: 2_000 })
+      if (await this.page.locator(dock).isVisible()) return
+      if (touch) {
+        const b = await this.page.locator(sel).boundingBox()
+        await this.page.touchscreen.tap(b!.x + b!.width / 2, b!.y + b!.height / 2)
+      } else await this.clickByMouse(sel, "Master the game's button")
+      await expect(this.page.locator(dock), "the press opens a card: the navigation shows").toBeVisible({ timeout: 5_000 })
+    }, "Master the game shows a card, open by itself or by its button").toPass({ timeout: 30_000 })
+    return this
+  }
+
+  /** MASTER THE GAME'S LIST (PUX1): the page opens on a card, and its list (the places' rows, Belt lessons, More new cards,
+   *  Session details) waits behind ≡ in the navigation. Pressed by mouse when a card shows; a list already shown is taken. */
+  async masterList() {
+    await expect(async () => {
+      if (await this.page.locator("[data-master-dock]").isVisible()) await this.clickByMouse("[data-master-list]", "≡: Master the game's list")
+      await expect(this.page.locator("[data-master-belts]"), "the list shows (Belt lessons on screen)").toBeVisible({ timeout: 2_000 })
+    }, "Master the game's list shown").toPass({ timeout: 30_000 })
     return this
   }
 
@@ -1122,7 +1138,19 @@ export class Journey {
     // row in the old one's place. A count then an act on the same locator met the old row detached once in some 500 CI runs
     // ("locator.scrollIntoViewIfNeeded: Element is not attached to the DOM"). Each step now looks the row up fresh and is
     // taken again, whole, if a redraw replaced it under the act; the claim is kept: exactly one row expanded at the end.
-    await this.unfold('[data-master-belts]', "Belt lessons")
+    // PUX1: the page opens on its first card once the plan is in, and the list (Belt lessons with it) waits behind ≡; the card
+    // can open by itself at any moment until the shelf is unfolded (an unfolded shelf is the player's choice, and no card opens
+    // over it), so ≡ and the unfold are ONE retried step
+    await expect(async () => {
+      if (await this.page.locator("[data-master-dock]").isVisible()) await this.clickByMouse("[data-master-list]", "≡: Master the game's list")
+      const folded = this.page.locator('[data-master-belts][aria-expanded="false"]')
+      if (await folded.count()) {
+        await folded.first().scrollIntoViewIfNeeded({ timeout: 2_000 })
+        await this.clickByMouse('[data-master-belts][aria-expanded="false"]', "Belt lessons")
+      }
+      await expect(this.page.locator('[data-master-belts][aria-expanded="true"]'), "Belt lessons: exactly one expanded").toHaveCount(1, { timeout: 2_000 })
+      await expect(this.page.locator("[data-master-belts]"), "Belt lessons on screen: the list, not a card").toBeVisible({ timeout: 2_000 })
+    }, "Belt lessons: unfolded on Master the game's list, whatever redraws it").toPass({ timeout: 30_000 })
     if (opts.allBelts !== false) await this.unfold('[data-earlier-belts]', "Show earlier belts")
     return this
   }

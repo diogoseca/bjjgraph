@@ -122,9 +122,8 @@ for (const touch of [false, true]) {
       await j.knowsPlanMoves()   // L2 (v1.292.0): a place's moves come before its cards; this journey is about the cards' answer form
       await press(page, '[data-explore-stats] [data-b="due"]', "Master the game", touch)
       await expect(page.locator("[data-practice-page]")).toHaveCount(1)
-      // L1 (v1.290.0): Master the game opens as a list with one button; its press opens the day's first card, as the row did by itself before
-      await expect(page.locator("[data-master-start]")).toBeEnabled({ timeout: 20_000 })
-      await press(page, "[data-master-start]", "Master the game's button", touch)
+      // PUX1: Master the game opens on the day's first card by itself once the plan is in (before it, its button opens it)
+      await j.startMaster(touch)
       const open = '[data-session-row][aria-expanded="true"] + div'
       await expect(page.locator(open + " [data-practice-mc-opt]"), "a new card asks multiple choice").toHaveCount(3, { timeout: 20_000 })
       const { key, q } = await practiceCard(page)

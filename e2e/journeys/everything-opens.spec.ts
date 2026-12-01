@@ -83,7 +83,9 @@ for (const touch of [false, true]) {
       await press(page, ".ng-logo", "open the drawer", touch)
       // v1.287.0: the Path row left the drawer; Master the game draws the same corridor (all five belts for a white belt)
       await press(page, '[data-explore-stats] [data-b="due"]', "Master the game", touch)
-      // L1 (v1.290.0): the shelf sits folded under "Belt lessons", the list's last row; a player unfolds it there
+      // L1 (v1.290.0): the shelf sits folded under "Belt lessons", the list's last row; a player unfolds it there (PUX1: the
+      // page opens on a card once the plan is in, and the list waits behind ≡)
+      await journey(page).masterList()
       await press(page, "[data-master-belts]", "Belt lessons", touch)
       await expect(page.locator('[data-belt="black"]'), "Master the game draws the Black section").toHaveCount(1)
       await expect(page.locator('[data-belt-toggle="black"]'), "the Black section has a fold toggle").toHaveCount(1)
@@ -99,6 +101,7 @@ for (const touch of [false, true]) {
       await expect(box.locator("[data-mini-q]"), "…with a question on its card").toHaveCount(1)
       const cp = `[data-checkpoint="black/${UNIT.id}"]`
       await expect(page.locator(cp), "the unit's checkpoint is offered").toHaveText("Start checkpoint")
+      await journey(page).masterList()   // PUX1: a lesson's cards are a card view; its shelf is back on the list, behind ≡
       await press(page, cp, "Start checkpoint", touch)
       await expect.poll(() => page.evaluate(() => (window as W).__neural._checkpoint?.uk || null), { message: "the Black checkpoint starts" }).toBe("black/" + UNIT.id)
       await expect(page.locator("[data-mc-opt]").first(), "its quiz asks").toBeVisible()
@@ -112,8 +115,8 @@ for (const touch of [false, true]) {
       await press(page, '[data-explore-stats] [data-b="due"]', "the Practice row", touch)
       await expect(page.locator("[data-practice-page]")).toHaveCount(1)
       await expect.poll(() => page.evaluate(() => !!(window as W).__neural._session?.plan), { message: "the plan lands" }).toBe(true)
-      // L1 (v1.290.0): "More new cards" sits under the open card, so the list's button comes first, as a player presses it
-      await press(page, "[data-master-start]", "Master the game's button", touch)
+      // PUX1: "More new cards" is on the list, behind ≡ (the page opens on its first card)
+      await journey(page).masterList()
       await press(page, "[data-plan-more]", "More new cards", touch)
       const later = await page.evaluate((white) => {
         const a = (window as W).__neural

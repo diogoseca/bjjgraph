@@ -101,6 +101,9 @@ const dot = (seat: string) => seat.replace("|", " · ")
 const GONE = "Gone Position|Top"
 
 async function press(page: Page, selector: string, what: string, touch: boolean, scroll = true) {
+  // PUX1: while an ask is open the list (the places' rows, its button, Belt lessons, More new cards, the details) waits behind ≡
+  // in the navigation; a target of the list not on screen then is reached the way a player reaches it, ≡ first
+  if (selector !== "[data-master-list]" && await page.locator("[data-master-dock]").isVisible() && !(await page.locator(selector).first().isVisible())) await press(page, "[data-master-list]", "≡, the list", touch, false)
   if (scroll) await page.locator(selector).first().scrollIntoViewIfNeeded()
   const at = await page.evaluate((sel) => {
     const el = document.querySelector(sel) as HTMLElement | null
@@ -162,6 +165,8 @@ async function openMaster(page: Page, touch: boolean) {
   await press(page, '[data-explore-stats] [data-b="due"]', "the Master the game row", touch)
   await expect(page.locator("[data-practice-page]")).toHaveCount(1)
   await expect.poll(() => page.evaluate(() => (window as W).__neural._session?.plan?.order || null), { timeout: 30_000, message: "the worth plan lands" }).toBe("worth")
+  // PUX1: the page opens on its first card (practice-card-first.spec.ts); the list these journeys are about is behind ≡
+  await journey(page).masterList()
   await expect(page.locator('[data-master-row][data-master-group="plan"]').first(), "the rows are painted").toBeVisible({ timeout: 30_000 })
 }
 

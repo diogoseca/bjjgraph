@@ -245,6 +245,12 @@ function ngClozeTo(app, s, stop, dir) {
   (app._deckState = app._deckState || {})[k] = { idx: dir > 0 ? 0 : -1, revealed: false };
   s.moved = true; app._sessionOpeners[stop.i]?.(); app._masterShow(s);
 }
+// what › would open next at the deck and cloze level, for the peek under the open ask (PUX1, master-list.src.js `ngMasterCard`):
+// a stop ({cz: seat} or {i: a deck's index}), {own: seat} for a place's own owed cards, or null when › has nowhere to go
+export function ngClozeNextStop(app, s) {
+  const n = ngClozeNext(app, s);
+  return n.at >= 0 ? n.stop : n.own ? { own: n.own } : null;
+}
 // ‹ › : true when the step was onto or off a cloze (the cards' own step does the rest)
 export function ngClozeStep(app, s, dir) {
   if (!app._asksMoves()) return false;

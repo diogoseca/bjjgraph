@@ -73,6 +73,9 @@ type W = any
 const SERVED = resolve(__dirname, "../../source/public/static/neural")
 
 async function press(page: Page, selector: string, what: string, touch: boolean) {
+  // PUX1: while an ask is open the list (the places' rows, its button, Belt lessons, More new cards, the details) waits behind ≡
+  // in the navigation; a target of the list not on screen then is reached the way a player reaches it, ≡ first
+  if (selector !== "[data-master-list]" && await page.locator("[data-master-dock]").isVisible() && !(await page.locator(selector).first().isVisible())) await press(page, "[data-master-list]", "≡, the list", touch)
   await page.locator(selector).first().scrollIntoViewIfNeeded()
   const at = await page.evaluate((sel) => {
     const el = document.querySelector(sel) as HTMLElement | null
@@ -141,10 +144,10 @@ async function answerOne(page: Page, touch: boolean) {
 // L1 (v1.290.0): Master the game opens as a list with one button, and its first card opens on the press. The button opens
 // the plan's first place and is no touch on the session (`s.moved` stays false), as the page opened it by itself before; the
 // journeys here whose claim is about the open card press it, the way a player does, once the plan has landed
+// PUX1: the page opens on that card by itself once the plan has landed (`s.moved` stays false there too); before it, the button
 async function start(page: Page, touch: boolean) {
-  await expect(page.locator("[data-master-start]"), "Master the game's button is ready").toBeEnabled({ timeout: 30_000 })
-  await press(page, "[data-master-start]", "Master the game's button", touch)
-  await expect(page.locator("[data-master-dock]"), "the press opens a card, and the navigation").toBeVisible()
+  await journey(page).startMaster(touch)
+  await expect(page.locator("[data-master-dock]"), "a card is open, and the navigation").toBeVisible()
 }
 
 for (const touch of [true, false]) {
@@ -213,6 +216,7 @@ for (const touch of [true, false]) {
       const more = await page.evaluate(() => Math.min(10, (window as W).__neural._session.plan.more.length))
       expect(more, "there is more to add").toBeGreaterThan(0)
       await expect(page.locator("[data-plan-more]"), "its label says what it adds").toHaveText(/^More new cards · (weakest first|ranked by your study comparison.*)$/)
+      await journey(page).masterList()   // PUX1: it is on the list, behind ≡
       await press(page, "[data-plan-more]", "More new cards", touch)
       await expect.poll(() => page.evaluate(() => (window as W).__neural._session.keys.length)).toBe(s.keys.length + more)
       await expect(page.locator('[data-practice-queue] [data-practice-visit="more"]'), "the added rows under their own name").toHaveText("More new cards")
