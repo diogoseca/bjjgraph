@@ -12,11 +12,14 @@
 -- digest_suppress throws, and that player is a `failures` entry, never a send), and
 -- functions/unsubscribe.js cannot record a stop. Applying it is the owner's call.
 --
--- NOT IN PRODUCTION until the owner runs it: allowance_v1.sql (v1.311.0), the monthly allowance
+-- NOT IN PRODUCTION until the owner runs it: allowance_v1.sql (v1.324.0), the monthly allowance
 -- of new pages counted per account. It adds public.allowance_settings, public.page_allowance and
--- the functions open_page(text), allowance_status() and allowance_limit(uuid), and changes nothing
--- below: user_training_data, its policies and its triggers are untouched. Nothing in the app
--- calls those functions while the allowance is switched off. Its own header says who writes what.
+-- the functions open_page(text), allowance_status(), set_allowance_tier(uuid, text),
+-- allowance_cleanup(), allowance_limit(uuid), allowance_page_key(text), allowance_month(timestamptz)
+-- and allowance_account(), and changes nothing below: user_training_data, its policies and its
+-- triggers are untouched (set_allowance_tier writes its subscription_tier column, as the service
+-- role would). Nothing in the app calls them while the allowance is switched off. Its own header
+-- says who writes what.
 -- =====================================================================================
 
 CREATE TABLE IF NOT EXISTS public.user_training_data (
