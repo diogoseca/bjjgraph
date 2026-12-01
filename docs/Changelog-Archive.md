@@ -23219,3 +23219,17 @@ so they are listed too. One card already held 4 clips, the cap: there the wrong 
 **Not searched, so nobody takes it as covered:** see the report's `## CLIP3` end: fronts never checked, fronts with no
 captions, no speech or split calls, the gap cards past the lanes, and every front description outside the swept
 channels (read when it was approved, not tonight).
+
+## v1.311.0 — The monthly allowance of new pages, counted per account on the server: the database half, shipped as a file the owner runs (ALLOWDB, 1 Dec 2026)
+
+**What ships.** `supabase/allowance_v1.sql` and its test; nothing is applied to any database and nothing in the app calls it yet. When the owner runs the file, a signed-in reader's count of new Positions, Transitions and Submissions pages for the month lives on the server, so it is the same in every window, browser and device the reader signs in on. The app half (reading the answer, the wall's copy) and the edge half come in later pull requests, each switched off until the owner's word.
+
+**Who writes the count.** Not the browser. `public.page_allowance` has row level security on and no policy, and every table privilege is taken back from the API roles, so a direct read or write is refused, not filtered. The only writer is `open_page(page)`, a `SECURITY DEFINER` function that takes the account from the signed-in request, the month from the server clock and only the three counted kinds of page; the reader can ask to open a page and nothing else. The progress table's own design (the row's owner may write it) was rejected for this on purpose: the test keeps it as a control and shows a reader emptying their own count under it.
+
+**The number.** `account_limit` in `public.allowance_settings`, default 100 (the owner's, U240 a), changed with one UPDATE, no deploy. Every account follows the same rule whenever it was created (U241 d: no founders rule now). A `premium` tier, writable only by the service role since v1.43.0, opens every page, so a grant to one account is one row and no schema change.
+
+**The unit.** A place's two sides and its hub are one page, the same unit as the app's device count (`ngMeterSite`).
+
+**How it was proved.** `tests/allowance_sql.test.mjs` loads `supabase/schema.sql` and the new file into PGlite (PostgreSQL in WebAssembly, a devDependency of `source/` pinned to an exact version, installed with `--ignore-scripts`, imported by nothing that ships; the test asserts both) with Supabase's roles, its default grants and `auth.uid()` from the request's claims. 13 tests. Twelve mutants of the file, each red on a named test, are listed in the pull request. Not covered: two requests racing at the limit (one connection), and PGlite's PostgreSQL major version against production's.
+
+**Two traps met while writing it.** A PostgreSQL regular expression's repetition bound stops at 255, so `{1,300}` failed every call with 2201B; the length is checked on its own. And PGlite leaves a failed script's transaction open, so the rollback test ends it with ROLLBACK, as the SQL Editor does.
