@@ -56,7 +56,7 @@ description: "How to defend against S-Mount Transition in BJJ. Recognition cues,
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the most critical defensive window during S-Mount Transition and why?",
+      "name": "S-Mount Transition: when is the most critical window to defend?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The most critical window is between when the attacker shifts weight forward and when the top leg clears your head. During this phase, the attacker's base is temporarily compromised as they move from stable Modified Mount to the perpendicular S-Mount configuration. Once the leg clears the head and knees pinch together, defensive options decrease dramatically and the armbar becomes nearly inevitable."
@@ -64,7 +64,7 @@ description: "How to defend against S-Mount Transition in BJJ. Recognition cues,
     },
     {
       "@type": "Question",
-      "name": "They grip your wrist two-on-one and load weight forward from mount—what do you do now?",
+      "name": "Mount, two-on-one on your wrist, weight forward: what do you do now?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately pull your near-side arm tight to your body, bending the elbow and gripping your own collar to prevent extension. Frame on their hip with your free hand and bridge explosively toward the posted leg side before their legs begin moving. This is the earliest and highest-percentage defensive window - acting now prevents the transition from starting rather than trying to stop it midway."
@@ -72,7 +72,7 @@ description: "How to defend against S-Mount Transition in BJJ. Recognition cues,
     },
     {
       "@type": "Question",
-      "name": "Why should you turn into the attacker rather than away when defending S-Mount Transition?",
+      "name": "S-Mount Transition: why turn into them instead of away?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Turning away from the attacker creates the exact space they need to swing the leg over your head and actually accelerates the transition. It also exposes your back for potential back takes. Turning into the attacker collapses the perpendicular angle they are trying to establish, jams their hip rotation, and creates the possibility of recovering half guard by getting underneath them."
@@ -80,7 +80,7 @@ description: "How to defend against S-Mount Transition in BJJ. Recognition cues,
     },
     {
       "@type": "Question",
-      "name": "The attacker's top leg is already swinging over your head - what is your last-resort defense?",
+      "name": "S-Mount, top leg swinging over your head: what is your last resort?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Hook the swinging leg behind the knee with your free arm to physically block it from clearing your head. Simultaneously keep your near-side arm bent and tight to your body. This is a last-resort option because extending your free arm to hook the leg temporarily reduces your framing ability, but preventing the leg from clearing your head is more important at this stage because once S-Mount is complete, the armbar is nearly guaranteed."
@@ -88,7 +88,7 @@ description: "How to defend against S-Mount Transition in BJJ. Recognition cues,
     },
     {
       "@type": "Question",
-      "name": "How should you protect your near-side arm throughout the entire S-Mount Transition defense?",
+      "name": "S-Mount Transition: how do you protect your near-side arm throughout?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Keep the near-side arm bent with your elbow glued to your hip and your hand gripping your own collar, opposite shoulder, or clasped to your other hand. Never straighten or extend this arm for any reason during the defense. All framing and pushing should be done with the far-side arm. The near-side arm is the primary target of S-Mount, and any extension gives the attacker the submission opportunity they are seeking."
@@ -96,7 +96,7 @@ description: "How to defend against S-Mount Transition in BJJ. Recognition cues,
     },
     {
       "@type": "Question",
-      "name": "What is the correct bridging direction when defending S-Mount Transition and why?",
+      "name": "S-Mount Transition: which way do you bridge to defend?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Bridge diagonally toward the attacker's posted leg side, not straight up. The posted leg side is the weakest point of their base during the transition because the leg is moving from its stability position inward under your shoulder. A vertical bridge is easily absorbed by their forward weight distribution, while a diagonal bridge toward the posted leg exploits the temporary instability in their base structure."

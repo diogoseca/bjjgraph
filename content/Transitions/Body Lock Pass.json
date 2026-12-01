@@ -235,7 +235,7 @@
     ],
     "flashcards": [
       {
-        "question": "What must you establish before trying to flatten them in the body lock pass?",
+        "question": "Body Lock Pass: what must you get before trying to flatten them?",
         "answer": "A completely tight body lock with zero space between your chest and the opponent's chest. Without this connection, the opponent can insert frames between your bodies and prevent flattening, which is the foundation for the entire passing sequence. The connection must be so tight that they cannot get their hands or elbows between your torsos.",
         "answer_line": "Zero-space chest-to-chest lock",
         "distractors": {
@@ -246,10 +246,11 @@
           "trap": [
             "Posture up to reset the grip"
           ]
-        }
+        },
+        "id": "627e98b6"
       },
       {
-        "question": "They get a strong knee shield before you secure the body lock: how do you address it?",
+        "question": "Body Lock Pass, strong knee shield before you clasp: what do you do?",
         "answer": "You must address the knee shield before attempting the body lock, because chest-to-chest contact is impossible with a knee between you. Use crossface pressure and hip-to-hip connection to walk past the knee shield first, or smash the knee shield flat by driving your weight into it and pinching your elbow inside their knee. Only once the knee shield is cleared or bypassed should you commit to clasping the body lock.",
         "answer_line": "Clear the knee shield first",
         "distractors": {
@@ -260,10 +261,11 @@
           "trap": [
             "Clasp over the knee shield"
           ]
-        }
+        },
+        "id": "d819872e"
       },
       {
-        "question": "Why must the opponent be fully flattened before you attempt to clear the trapped leg?",
+        "question": "Body Lock Pass: what does flattening them first do to them?",
         "answer": "A flattened opponent has dramatically reduced hip mobility, making it much harder for them to maintain knee shield, lockdown, or butterfly hook retention on your trapped leg. If you try to clear the leg while they still have angle and hip movement, they can re-guard, insert hooks, transition to deep half, or initiate sweeps. Flattening removes these options and makes the leg clearing phase significantly higher percentage.",
         "answer_line": "Kills their hip mobility",
         "distractors": {
@@ -274,10 +276,11 @@
           "trap": [
             "Clear the leg while still on side"
           ]
-        }
+        },
+        "id": "fecdae19"
       },
       {
-        "question": "Where is your head during the body lock pass, and what happens if you look at your trapped leg?",
+        "question": "Body Lock Pass: where does your head go?",
         "answer": "Your head should be driven to the mat on the opposite side from your trapped leg, with your forehead or temple on the mat creating crossface pressure. If you lift your head to look at your trapped leg, you remove the crossface effect, allowing the opponent to turn into you, create frames, or initiate an underhook battle. The pass should be executed by feel, not by sight. Your head position is non-negotiable.",
         "answer_line": "Forehead down, crossface pressure",
         "distractors": {
@@ -288,7 +291,8 @@
           "trap": [
             "Lift head to watch the leg"
           ]
-        }
+        },
+        "id": "eae0d1f7"
       },
       {
         "question": "What grip configuration should you use for the body lock, and why?",
@@ -305,7 +309,7 @@
         }
       },
       {
-        "question": "They lock down your trapped leg during the body lock pass: what is the correct response sequence?",
+        "question": "Body Lock Pass, they lock down your leg: what is the right order?",
         "answer": "First, stop trying to extract your leg and commit to flattening the opponent with maximum chest pressure and head control. A flattened opponent generates significantly less force through the lockdown. Once they are flat, control their far knee with one hand to prevent them from re-engaging the lockdown, then methodically work your trapped leg free through small hip adjustments. Attempting to rip the leg free before flattening wastes energy and creates space they can exploit.",
         "answer_line": "Flatten first, then free leg",
         "distractors": {
@@ -316,10 +320,11 @@
           "trap": [
             "Rip the leg free immediately"
           ]
-        }
+        },
+        "id": "769b15cd"
       },
       {
-        "question": "How does the hip walk clear your leg in the body lock pass, and what is the common mistake?",
+        "question": "Body Lock Pass: how do you hip walk to clear your trapped leg?",
         "answer": "The hip walk involves small incremental steps where you shift your hips toward the trapped leg side, advancing your knee line past the opponent's guard structure one centimeter at a time. The most common mistake is making large hip movements that lift the torso and create space underneath. Each step should be tiny and controlled, maintaining constant downward pressure throughout. Think of it as inching rather than stepping.",
         "answer_line": "Tiny steps, no torso lift",
         "distractors": {
@@ -330,10 +335,11 @@
           "trap": [
             "Big hip lift to swing the leg out"
           ]
-        }
+        },
+        "id": "579d9d57"
       },
       {
-        "question": "When should you release the body lock and transition to side control grips?",
+        "question": "Body Lock Pass: when do you release the lock for side control grips?",
         "answer": "Release the body lock only after your trapped leg is completely free and you can immediately establish side control grips in the same motion. Releasing too early creates a window where the opponent has no leg entanglement and no upper body control holding them down, which is the easiest moment to re-guard. The transition should feel like swapping one control system for another with no gap in between.",
         "answer_line": "Only after leg is fully free",
         "distractors": {
@@ -344,10 +350,11 @@
           "trap": [
             "Open the lock to grab the head"
           ]
-        }
+        },
+        "id": "878ba32b"
       },
       {
-        "question": "They turn to their side and fight an underhook during your body lock pass: what are your options?",
+        "question": "Body Lock Pass, they turn deep with an underhook: what do you do?",
         "answer": "You have two primary options depending on how far they turn. If they are only partially turned, squeeze the body lock tighter and use your head as a wedge to walk them back flat, driving your forehead into the mat to force their shoulder down. If they have turned significantly and established an underhook, abandon the body lock pass and transition to taking the back, as their turning motion exposes their back. Fighting to force them flat from a deep turn wastes energy and is low percentage.",
         "answer_line": "Deep turn: abandon, take the back",
         "distractors": {
@@ -358,10 +365,11 @@
           "trap": [
             "Reach across for their underhook"
           ]
-        }
+        },
+        "id": "4035613b"
       },
       {
-        "question": "What makes the body lock pass particularly effective in no-gi compared to other passing approaches?",
+        "question": "Body Lock Pass: what is its main edge over other passes in no-gi?",
         "answer": "In no-gi, the body lock creates control through body-on-body connection rather than grip-dependent control that can be stripped. Without gi grips, the bottom player has fewer options to create distance or manage the passer's posture, making the tight body lock exceptionally difficult to escape. The pass also minimizes the speed and athleticism advantages that no-gi scrambles typically favor, instead converting the exchange into a methodical pressure sequence where technique and weight placement determine the outcome.",
         "answer_line": "Body connection can't be stripped",
         "distractors": {
@@ -372,7 +380,8 @@
           "trap": [
             "Grip fight the wrists instead"
           ]
-        }
+        },
+        "id": "7222a59d"
       }
     ],
     "safety_considerations": "The body lock pass is generally safe for both practitioners when executed with awareness. The passer should apply chest pressure gradually rather than explosively to avoid causing rib injuries or breathing difficulties in their partner. When flattening the opponent, avoid driving your head into their jaw with excessive force, as this can cause TMJ issues or cervical strain. For the bottom player, tap early if you experience any breathing difficulty, rib pain, or neck discomfort from the crossface pressure. When training partners have significant size differences, the larger practitioner must modulate pressure appropriately. During drilling, communicate clearly about pressure levels and establish tap protocols before beginning.",

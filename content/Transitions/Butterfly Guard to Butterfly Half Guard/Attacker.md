@@ -74,7 +74,7 @@ description: "Master the top player's technique for clearing butterfly hooks to 
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why must you establish upper body control before attempting to clear a butterfly hook?",
+      "name": "Butterfly Guard to Butterfly Half Guard: why control the upper body?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Upper body control through crossface or collar tie restricts the opponent's ability to rotate their torso and follow your hip movement. Without it, the bottom player can freely adjust their hook angle to match any clearing attempt you make. The crossface specifically turns their head away, breaking the kinetic chain between their upper body and the hook side, creating the structural disconnect needed for the hook to be cleared against their resistance."

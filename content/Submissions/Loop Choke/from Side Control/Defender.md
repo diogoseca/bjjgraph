@@ -56,7 +56,7 @@ description: "How to defend the Loop Choke from Side Control in BJJ. Recognition
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest and most effective moment to defend the loop choke from side control?",
+      "name": "Loop Choke from Side Control: what is your earliest, best defense?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest and most effective moment is during the crossface-to-collar transition, when the attacker's hand begins sliding from standard crossface position into the far collar. At this stage, tucking the chin and placing your near-side hand over the collar opening can completely prevent the grip from establishing. This is far more effective than any late-stage defense because the loop choke requires deep collar penetration to function—blocking the entry entirely eliminates the threat before it develops and costs minimal energy compared to escaping a partially locked choke."
@@ -64,7 +64,7 @@ description: "How to defend the Loop Choke from Side Control in BJJ. Recognition
     },
     {
       "@type": "Question",
-      "name": "When should you tap to the loop choke from side control rather than continue attempting to escape?",
+      "name": "Loop Choke from Side Control: when should you stop escaping and tap?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "You should tap immediately when you feel bilateral carotid compression with both grips established in the loop configuration and the attacker's sprawl committed to the finish. Once the horizontal sprawl tension is applied with proper grip depth and diagonal vectors, unconsciousness can occur within 8-12 seconds. There is no safe escape window once the choke is fully applied with correct mechanics from side control. The sprawl-based finish creates stretching tension that only increases as you resist. In training, always err on the side of tapping early—the cost of resetting is negligible compared to the risk of losing consciousness."
@@ -72,7 +72,7 @@ description: "How to defend the Loop Choke from Side Control in BJJ. Recognition
     },
     {
       "@type": "Question",
-      "name": "From side control bottom, why strip the lapel grip instead of the deep collar grip?",
+      "name": "Loop Choke, under side control: what grip do you strip?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The near-side lapel grip is physically closer to your hands and requires less arm extension to reach, keeping your elbows tighter to your body and reducing exposure to arm attacks. The deep collar grip is buried behind your neck where you have extremely poor mechanical leverage—attempting to strip it requires reaching behind your own head with an extended arm, which is both mechanically weak and dangerously exposing. Since the loop choke requires both grips working in opposition to create the choking mechanism, breaking either grip is sufficient to defeat the choke. Targeting the easier, more accessible grip achieves the same result with far less risk."
@@ -80,7 +80,7 @@ description: "How to defend the Loop Choke from Side Control in BJJ. Recognition
     },
     {
       "@type": "Question",
-      "name": "How does the attacker releasing hip control during the loop choke setup open your best escape?",
+      "name": "Loop Choke, they release your hips to grab the lapel: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When the attacker releases their hip-control hand to grab the near-side lapel, both of their hands are momentarily occupied with collar and lapel work rather than maintaining side control structure. This creates a brief window where their base is significantly compromised—no posting hand, no hip block, and both arms committed above your torso. This is the optimal time for an explosive bridge or hip escape because the attacker cannot post to prevent the bridge and cannot block your hip movement to prevent guard recovery. Recognizing this specific moment and having a rehearsed escape response ready is the highest-percentage defensive strategy against the loop choke from side control."
@@ -88,7 +88,7 @@ description: "How to defend the Loop Choke from Side Control in BJJ. Recognition
     },
     {
       "@type": "Question",
-      "name": "What body positioning best prevents the loop choke finishing mechanics from side control bottom?",
+      "name": "Loop Choke, side control bottom: what body position best stops it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The optimal defensive position combines a strongly tucked chin pressed toward your chest to physically block collar insertion, your near-side hand actively covering the collar opening, elbows tight to your ribs to prevent arm isolation, and hips angled slightly rather than completely flat to create instability in the attacker's base. Additionally, keeping your shoulders slightly elevated through core engagement prevents the attacker from using their chest weight to create slack in the collar for deeper grip insertion. This combined posture addresses both the initial grip prevention and limits the attacker's ability to generate the horizontal sprawl tension needed for the finish."

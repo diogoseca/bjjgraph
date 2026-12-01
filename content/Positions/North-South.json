@@ -354,7 +354,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the optimal weight distribution for maintaining North-South control?",
+        "question": "North-South: what is the best way to place your weight?",
         "answer": "Your body weight should be distributed forward across your opponent's chest and shoulders, not sitting back toward their hips or stomach. The pressure point should be your sternum driving into their upper chest area, compressing their rib cage to restrict breathing. Keep your hips relatively low and base wide to prevent bridging escapes while maintaining the forward weight commitment. Think of draping your torso over theirs like a heavy blanket rather than sitting on them.",
         "answer_line": "Forward, chest pressure on sternum",
         "distractors": {
@@ -365,10 +365,11 @@
           "trap": [
             "Sit up, weight on their stomach"
           ]
-        }
+        },
+        "id": "7dd77655"
       },
       {
-        "question": "In North-South, they build forearm frames against your chest - how do you adjust?",
+        "question": "North-South, forearm frames on your chest: how do you adjust?",
         "answer": "When frames are being established, you have two primary options: either collapse the frames by driving your chest pressure forward and angling your shoulders to slip past their forearms, or recognize this as a signal to transition to mount or side control. Fighting against established frames wastes energy - instead, use their frame creation as a trigger to advance position by stepping over to mount when they commit both arms to framing. Their framing arms cannot simultaneously block your leg step-over.",
         "answer_line": "Step over to mount as they frame",
         "distractors": {
@@ -379,7 +380,8 @@
           "trap": [
             "Back off to reset position"
           ]
-        }
+        },
+        "id": "947c6d0f"
       },
       {
         "question": "What are the essential grip priorities from North-South top?",
@@ -396,7 +398,7 @@
         }
       },
       {
-        "question": "How do you shut down the primary bridge and roll escape attempt from North-South?",
+        "question": "North-South: how do you stop their main bridge and roll escape?",
         "answer": "Widen your base immediately when you feel them begin to bridge by sprawling your legs outward and lowering your hips. Your head should stay heavy on the mat beside their hip to block their turning momentum. Keep weight forward over their chest - if you're sitting back, you're vulnerable. The key is anticipating the bridge by feeling their hip movement and pre-emptively adjusting your base before they generate momentum. Their bridge must overcome both your weight and your base width.",
         "answer_line": "Widen base, head heavy on mat",
         "distractors": {
@@ -407,10 +409,11 @@
           "trap": [
             "Stand up to reset base"
           ]
-        }
+        },
+        "id": "f6573d41"
       },
       {
-        "question": "In North-South, they bridge explosively and lift you - what is your immediate response?",
+        "question": "North-South, they bridge hard and lift you: what do you do first?",
         "answer": "Immediately sprawl your hips back and widen your base, using your hands to post on the mat if needed. Ride the bridge rather than fighting it directly - their bridge will fail within 1-2 seconds due to fatigue. As they return to the mat, immediately reestablish your chest pressure and tighten your arm control. If the bridge was strong enough to create space, consider transitioning to mount during their descent when their energy is momentarily depleted.",
         "answer_line": "Sprawl, ride the bridge out",
         "distractors": {
@@ -421,10 +424,11 @@
           "trap": [
             "Release pressure, back away"
           ]
-        }
+        },
+        "id": "a82efe26"
       },
       {
-        "question": "How do you manage energy while maintaining North-South for extended periods?",
+        "question": "North-South, long holds: how do you manage your energy?",
         "answer": "North-South should be a low-energy position when maintained correctly. Use skeletal structure rather than muscular effort - let your body weight create pressure rather than actively pushing. Keep your breathing rhythmic and controlled. Avoid constant movement; instead, settle your weight and only adjust when your opponent moves. The position is designed for recovery while controlling, so relax your non-essential muscles and let gravity do the work. Your body should feel heavy and relaxed, not tense.",
         "answer_line": "Use structure, relax, stay heavy",
         "distractors": {
@@ -435,10 +439,11 @@
           "trap": [
             "Hold breath to add pressure"
           ]
-        }
+        },
+        "id": "b6335f22"
       },
       {
-        "question": "Your opponent partially escapes and gets one knee between you - how do you recover full control?",
+        "question": "North-South, they get one knee between you: how do you regain control?",
         "answer": "Address the knee immediately by hip switching to clear it before they can establish a full half guard frame. Drive your chest pressure forward while using your hand to push their knee down and away. If the knee is established, transition to passing their half guard rather than trying to force back to North-South. You can also switch your angle and attack side control on the opposite side where they haven't established the knee shield.",
         "answer_line": "Hip switch to clear the knee",
         "distractors": {
@@ -449,10 +454,11 @@
           "trap": [
             "Let them build full guard"
           ]
-        }
+        },
+        "id": "cdf353a1"
       },
       {
-        "question": "What determines whether you should hunt submissions from North-South versus transitioning to mount?",
+        "question": "North-South: when do you hunt submissions instead of moving to mount?",
         "answer": "Transition to mount when: your opponent has established strong defensive frames, they're defending their neck well making the North-South choke unavailable, or you feel their escape is progressing despite your control. Hunt submissions when: their arms are exposed or isolated, their neck is available for the choke, they're flat on their back without active frames, or they're exhausted and not actively defending. The decision also depends on the rule set - mount scores additional points, so in competition you may prioritize advancement over submission attempts.",
         "answer_line": "Submit if arms/neck exposed",
         "distractors": {
@@ -463,7 +469,8 @@
           "trap": [
             "Chase choke through strong frames"
           ]
-        }
+        },
+        "id": "df5a88e3"
       }
     ],
     "clips": [
@@ -889,7 +896,7 @@
   },
   "flashcards_position": [
     {
-      "question": "What body alignment defines North-South and distinguishes it from side control?",
+      "question": "North-South: what body alignment sets it apart from Side Control?",
       "answer": "North-South is defined by perpendicular, head-to-head body alignment in which the top player's torso faces the opposite direction from the bottom player, chest draped over the opponent's head and upper chest. Unlike side control, where the bodies lie roughly parallel and the top player faces the opponent's side, North-South positions the two heads near each other with torsos pointing away from one another. This 180-degree opposition is what gives the position its name and its signature downward compression across the sternum and shoulders. The perpendicular geometry trades some transitional fluidity for a uniquely heavy, breathing-restricting pin.",
       "answer_line": "Perpendicular, head-to-head bodies",
       "distractors": {
@@ -900,10 +907,11 @@
         "trap": [
           "Bodies stacked fully inverted"
         ]
-      }
+      },
+      "id": "ef98afdf"
     },
     {
-      "question": "Where is the primary pressure and contact concentrated in a correctly held North-South?",
+      "question": "North-South: where does the main pressure and contact go?",
       "answer": "The controlling pressure concentrates on the bottom player's upper chest, sternum, and shoulder girdle rather than the stomach, hips, or face. The top player's chest and rib cage press down onto the bottom player's rib cage, compressing lung expansion and restricting breathing. This upper-body focus is deliberate: weight placed too low toward the hips loses the breathing restriction and makes bridging easier. The contact point is therefore chest-to-chest across the top of the torso, which is the mechanical heart of the position for both maintaining and suffering the pin.",
       "answer_line": "Chest pressure on upper chest",
       "distractors": {
@@ -914,7 +922,8 @@
         "trap": [
           "Sit back on their stomach"
         ]
-      }
+      },
+      "id": "12dda401"
     },
     {
       "question": "Why does North-South's perpendicular alignment limit transitions compared with parallel pins?",

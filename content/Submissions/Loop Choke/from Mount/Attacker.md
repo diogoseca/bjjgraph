@@ -100,7 +100,7 @@ description: "How to execute Loop Choke from Mount in BJJ. Attacking perspective
     },
     {
       "@type": "Question",
-      "name": "What immediate actions must you take when your training partner taps to the loop choke?",
+      "name": "Loop Choke, they tap: what do you do right away?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Upon feeling or hearing a tap, you must immediately release both collar grips completely and remove all chest pressure by sitting back to neutral mount position. After release, check your partner's alertness and awareness before continuing training. Allow a minimum of 60 seconds recovery time before resuming. Never hesitate or delay the release, and never question whether the tap was 'real' - all tap signals must be honored instantly without exception. This immediate response is a fundamental safety requirement that prevents injury and maintains trust in the training environment."

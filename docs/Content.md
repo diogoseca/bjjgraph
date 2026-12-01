@@ -451,6 +451,10 @@ split by hand, never reworded together. The exception is a text reviewed as one 
 `tests/artifacts/shared_questions.json` naming exactly its copies (the shared-question gate's list). It is one unit, and
 its new question must be answered by every copy's answer line, which the writer, the judge and the sheet all see.
 
+`--select … --texts FILE` adds named texts to a batch whatever their length, each with a reviewer's note on what is
+wrong with the card (`[{"text", "note"}]`: a question that repeats its own answer, a deck asking one question twice). The
+writer must fix what the note names, the judge says "changed" if the fault remains, and the sheet shows it.
+
 There is no universal 5–20-card bound. DUAL/SINGLE position role decks use 6–8 cards, technique roles
 have the minima listed above, and Principles use 6–20; Systems have no minimum. FAMILY position role decks are not
 required in the same way as DUAL role decks. Follow the selected schema and author useful questions,

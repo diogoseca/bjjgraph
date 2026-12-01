@@ -88,7 +88,7 @@ description: "Master defending the Short Choke from Cross Body Ride. Recognition
     },
     {
       "@type": "Question",
-      "name": "When should you tap to the Short Choke rather than continue defending?",
+      "name": "Short Choke on you: when do you stop defending and tap?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Tap immediately when you feel the grip lock behind your neck and your chin defense has failed. Do not wait to feel the full compression effect, because blood chokes can cause unconsciousness within seconds of full application. If you feel lightheaded, see spots, or experience tingling, you are already past the safe defense window and must tap immediately. In training, there is never a good reason to risk unconsciousness when you can reset and practice your defense from an earlier stage of the sequence."

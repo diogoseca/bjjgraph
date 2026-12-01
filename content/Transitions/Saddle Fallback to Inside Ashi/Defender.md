@@ -74,7 +74,7 @@ description: "Learn to recognize and exploit the transition window when your opp
     },
     {
       "@type": "Question",
-      "name": "How should you time your hip escape relative to the attacker's leg reconfiguration?",
+      "name": "Saddle, they fall back to Inside Ashi: when do you hip escape?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Initiate your hip escape the moment you feel the deeper saddle leg configuration release—not before and not significantly after. Moving too early means fighting against intact saddle controls which wastes energy and risks joint stress from pulling against the entanglement. Moving too late means the inside ashi is already established with full control. The optimal timing is during the brief gap between configurations when the attacker's legs are transitioning and cannot generate full clamping force."

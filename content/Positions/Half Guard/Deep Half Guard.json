@@ -514,7 +514,7 @@
     ],
     "flashcards": [
       {
-        "question": "Your opponent crossfaces and flattens you in deep half guard - what adjustment do you make?",
+        "question": "Deep Half Guard, they crossface and flatten you: how do you adjust?",
         "answer": "When getting flattened by crossface, immediately focus on maintaining your deep underhook grip as the priority. Use your free hand to frame against their hip or bicep to create space. Shrimp your hips away to create angle and relieve the pressure. If severely flattened, consider transitioning to lockdown to reestablish control, then work back toward proper deep half positioning once you've regained some space.",
         "answer_line": "Keep underhook, frame and shrimp",
         "distractors": {
@@ -525,10 +525,11 @@
           "trap": [
             "Let go, sit up to escape"
           ]
-        }
+        },
+        "id": "37ea54a6"
       },
       {
-        "question": "What are the essential grips for maintaining deep half guard bottom position?",
+        "question": "Deep Half Guard bottom: what are the essential grips to keep it?",
         "answer": "The essential grips are: deep underhook around opponent's far thigh with your arm wrapped tightly and pulling the leg toward your chest, and your free hand controlling their near hip or pants to monitor their movement. Your head and shoulder wedged against their inner thigh serves as a critical contact point. The underhook is non-negotiable - if you lose it, you lose the position.",
         "answer_line": "Deep underhook, hip grip, wedge",
         "distractors": {
@@ -539,10 +540,11 @@
           "trap": [
             "Release underhook to frame"
           ]
-        }
+        },
+        "id": "b97a87a4"
       },
       {
-        "question": "How do you shut down your opponent's attempt to extract their trapped leg?",
+        "question": "Deep Half Guard: how do you stop them pulling out their trapped leg?",
         "answer": "To prevent leg extraction, constantly pull their far leg toward your chest with your underhook, keeping it tight to your body. Use your bottom leg hook around their far leg as secondary control. When they begin extraction attempts, elevate your hips to keep their weight loaded on you and maintain the mechanical advantage. Follow their leg movement with your body rather than letting them create separation.",
         "answer_line": "Pull leg tight, elevate hips",
         "distractors": {
@@ -553,10 +555,11 @@
           "trap": [
             "Let leg go, chase to X-guard"
           ]
-        }
+        },
+        "id": "b8733709"
       },
       {
-        "question": "What grip priority should you focus on when first entering deep half guard?",
+        "question": "Entering Deep Half Guard: what is your first grip priority?",
         "answer": "The deep underhook on opponent's far leg is the absolute priority grip when entering. Your shoulder should be against the inside of their thigh with your arm wrapped around and reaching toward their far hip or behind their knee. Without this underhook secured first, the position has no foundation. Secondary priority is positioning your head below their hip line to prevent shoulder pressure.",
         "answer_line": "Deep underhook on far leg first",
         "distractors": {
@@ -567,10 +570,11 @@
           "trap": [
             "Grab their belt, control base"
           ]
-        }
+        },
+        "id": "d9649e99"
       },
       {
-        "question": "How do you apply constant pressure on your opponent's base from deep half bottom?",
+        "question": "Deep Half Guard bottom: how do you keep pressure on their base?",
         "answer": "Apply pressure through continuous hip elevation and movement. Your hips should never be static - constantly make small elevation adjustments to test their balance. Pull their far leg toward you while pushing against their near hip with your free hand, creating opposing forces that destabilize them. Even small movements make it impossible for them to establish solid base for passing.",
         "answer_line": "Elevate hips, pull leg, push hip",
         "distractors": {
@@ -581,10 +585,11 @@
           "trap": [
             "Release hip push to save energy"
           ]
-        }
+        },
+        "id": "b75d8f59"
       },
       {
-        "question": "Your opponent steps their near leg over your bottom leg in deep half - what is your response?",
+        "question": "Deep Half Guard, their near leg steps over your bottom leg: response?",
         "answer": "This step-over attempt actually opens up the rolling back take. As they step over, maintain your underhook and begin rolling underneath them in the same direction they're stepping. Use their step-over momentum to roll through and establish back control. Alternatively, if the back take angle isn't there, use your bottom leg to hook their stepping leg and prevent the step-over while resetting to standard deep half.",
         "answer_line": "Roll under to take the back",
         "distractors": {
@@ -595,10 +600,11 @@
           "trap": [
             "Let them finish the step-over pass"
           ]
-        }
+        },
+        "id": "5c813d3e"
       },
       {
-        "question": "How do you manage energy when playing deep half guard bottom for extended periods?",
+        "question": "Deep Half Guard bottom: how do you manage energy over long periods?",
         "answer": "Deep half bottom is relatively energy efficient because you're using leverage rather than strength. Keep your grips tight but don't over-squeeze - let your body position do the work. Make small frequent adjustments rather than explosive movements. Time your sweep attempts for when opponent shifts their weight, using their movement against them. If fatigued, focus on grip retention and position maintenance until an optimal sweep opportunity presents itself.",
         "answer_line": "Small adjustments, time sweeps",
         "distractors": {
@@ -609,10 +615,11 @@
           "trap": [
             "Over-squeeze grips, burn out fast"
           ]
-        }
+        },
+        "id": "ce6033d0"
       },
       {
-        "question": "Your opponent pulls their far leg back, breaking your underhook - how do you recover?",
+        "question": "Deep Half Guard, far leg pulls back and breaks underhook: what now?",
         "answer": "If they break your underhook, immediately transition rather than trying to re-enter deep half. Follow their retreating leg into X-Guard or Single Leg X-Guard by hooking their leg with your feet. You can also immediately sit up and pursue a single leg takedown as they back away. The key is not to remain flat without control - either chase the leg into another guard or come up to attack.",
         "answer_line": "Chase leg into X-guard",
         "distractors": {
@@ -623,7 +630,8 @@
           "trap": [
             "Stay flat without control"
           ]
-        }
+        },
+        "id": "9e683a1c"
       }
     ],
     "decision_tree": [

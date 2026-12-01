@@ -651,7 +651,7 @@
         }
       },
       {
-        "question": "After straightening your arm to defend the americana from mount, what attack must you expect?",
+        "question": "Americana from Mount, you straighten your arm: what attack comes next?",
         "answer": "Straightening your arm to defend the americana directly exposes you to the mounted armbar. A skilled attacker will maintain wrist control, swing their leg over your face, and transition to the armbar finish. You must be prepared to immediately bend your arm again and pull it across your chest if you feel them beginning the armbar transition, or follow their rotation and use the positional change to escape mount. The straight arm defense should be viewed as a temporary measure that buys time for a bridge or hip escape, not as a final defensive position.",
         "safety_critical": false,
         "answer_line": "Mounted armbar follow-up",
@@ -663,7 +663,8 @@
           "trap": [
             "Relax the arm, defense is complete"
           ]
-        }
+        },
+        "id": "bc7f6a45"
       },
       {
         "question": "How should you position your arms under mount to prevent the americana entirely?",

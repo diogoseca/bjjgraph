@@ -322,7 +322,7 @@
         }
       },
       {
-        "question": "What grip configuration provides the strongest platform for this sweep?",
+        "question": "Half Butterfly Sweep: what grip gives you the most power?",
         "answer": "A deep underhook on the butterfly hook side is the primary grip, with your arm threaded under their armpit and your hand controlling their lat muscle or reaching their belt line. This provides maximum pulling power along the sweep trajectory. In the gi, supplementing with a far-side collar grip adds rotational control. In no-gi, an overhook or collar tie on the non-butterfly side provides additional pulling leverage for the toppling motion.",
         "answer_line": "Deep underhook, hook side",
         "distractors": {
@@ -333,7 +333,8 @@
           "trap": [
             "Underhook on far side"
           ]
-        }
+        },
+        "id": "709b2e76"
       },
       {
         "question": "How do you keep your butterfly hook alive when they drive their hips low and heavy?",
@@ -350,7 +351,7 @@
         }
       },
       {
-        "question": "What body position indicates the optimal moment to initiate this sweep?",
+        "question": "Half Butterfly Sweep: when is the best moment to start it?",
         "answer": "The optimal moment is when the opponent's weight shifts forward or they lean toward the butterfly hook side, either naturally or because they are attempting a pass or establishing crossface. Their forward commitment loads their weight onto your butterfly hook, creating perfect conditions for elevation. Additionally, when they reach with their far arm to attack or establish grips, their base is momentarily compromised. Recognizing these micro-adjustments in weight distribution is the key timing skill for high-percentage execution.",
         "answer_line": "Opponent leans toward hook side",
         "distractors": {
@@ -361,7 +362,8 @@
           "trap": [
             "Opponent sprawls hips back"
           ]
-        }
+        },
+        "id": "2da8611a"
       }
     ],
     "safety_considerations": "The Butterfly Half Guard Sweep is a relatively low-risk technique with minimal injury potential when executed correctly. Primary safety concerns include knee stress on the half guard trap leg during the sweep rotation and potential shoulder strain if the underhook is maintained aggressively during heavy opponent resistance. Partners should communicate immediately if they feel unusual pressure on their knee or ankle during the sweep motion. During drilling, allow complete sweep execution rather than resisting at dangerous angles that could torque joints. Tap immediately if caught in any joint lock during scrambles following a defended sweep attempt.",

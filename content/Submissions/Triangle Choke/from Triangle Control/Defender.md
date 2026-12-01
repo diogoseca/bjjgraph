@@ -50,7 +50,7 @@ description: "Essential guide to defending and escaping the triangle choke from 
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Caught in a triangle from triangle control, what is your first defensive priority?",
+      "name": "Triangle Control, you are caught: what is your first priority?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The immediate first priority is posture recovery—driving the spine vertical to create space between your neck and the attacker's compressing legs. Posture recovery relieves the direct choking pressure and creates the vertical space needed for all subsequent escape mechanics. Without recovering posture first, attempting arm extraction or other escapes typically makes the position worse by giving the attacker space to tighten their lock."
@@ -58,7 +58,7 @@ description: "Essential guide to defending and escaping the triangle choke from 
     },
     {
       "@type": "Question",
-      "name": "When should you tap to a triangle choke rather than continuing to defend?",
+      "name": "Triangle Choke: when should you tap instead of continuing to defend?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Tap immediately whenever you feel bilateral neck pressure that you cannot relieve through posture or positioning, when your vision begins to darken or narrow, when you feel lightheaded or disoriented, or when you recognize that the attacker has achieved full angle, arm control, and hip elevation with your posture completely broken. In training, tapping early preserves your safety and allows you to reset and practice the escape from an earlier defensive window. There is no tactical value in losing consciousness."
@@ -66,7 +66,7 @@ description: "Essential guide to defending and escaping the triangle choke from 
     },
     {
       "@type": "Question",
-      "name": "Why is squaring your shoulders to their hips important when defending the triangle?",
+      "name": "Triangle Choke: what does squaring your shoulders to their hips do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The triangle choke is most effective when the attacker achieves a 30-45 degree angle off your centerline, which aligns their thigh and shin with both carotid arteries. By squaring your shoulders to their hips, you eliminate this angle and force the compression onto the front of the throat (trachea) rather than the sides of the neck (carotid arteries). This dramatically reduces the blood choke efficiency and buys significant time for escape mechanics."
@@ -74,7 +74,7 @@ description: "Essential guide to defending and escaping the triangle choke from 
     },
     {
       "@type": "Question",
-      "name": "What defensive options open up as the attacker switches from triangle to armbar?",
+      "name": "Triangle, they switch to the armbar: what escape opens up?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When the attacker begins swinging their leg over your face for the armbar transition, they must partially open the triangle lock, which creates an escape window. You can pull your head free during the transition, stack your weight forward to prevent the leg from clearing your head, or extract the previously trapped arm as the attacker's grip shifts to control your wrist. The transition moment is often the best escape opportunity because the attacker temporarily sacrifices triangle tightness to change positions."
@@ -82,7 +82,7 @@ description: "Essential guide to defending and escaping the triangle choke from 
     },
     {
       "@type": "Question",
-      "name": "How does the stack defense work against the triangle choke and what is the main risk?",
+      "name": "Triangle Choke stack: what do you do, and what is the main risk?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The stack defense involves driving your weight forward over the attacker, lifting their hips onto their shoulders to compress their body and collapse the choking angle. This forward pressure reduces the space available for the attacker to extend their hips and squeeze. The main risk is that committing your weight forward exposes you to the omoplata transition—the attacker can release the triangle, swing their hips through, and attack your shoulder. To mitigate this, control the attacker's far hip with your free hand while stacking."

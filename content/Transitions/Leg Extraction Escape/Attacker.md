@@ -76,7 +76,7 @@ description: "How to execute Leg Extraction Escape in BJJ. Attacking perspective
     },
     {
       "@type": "Question",
-      "name": "Why does pulling straight backward fail as an escape from gogoplata?",
+      "name": "Gogoplata: why does pulling straight back fail as an escape?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Pulling straight backward fails because the foot-behind-head configuration creates a closed loop system. Backward movement actually tightens the choke by pulling the shin harder against the trachea. The structural anchor must be addressed through lateral movement and foot removal first."

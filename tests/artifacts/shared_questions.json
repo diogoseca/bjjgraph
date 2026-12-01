@@ -6,8 +6,8 @@
    "scripts/rewrite_questions.py may read it to reword a listed text as one unit, every copy keeping its key"
   ],
   "how_to_change": "Add a row only after reading every copy's full answer and wrong options: one fact (no answer wrong on another copy's card) stays one card; two facts are split (each copy names its move; the card met most in gi keeps the key, every other takes an id of its own). Remove a row when its copies are split. When a listed copy's answer line changes, read the copies again: one fact, store the new line; two facts, split.",
-  "rows": 55,
-  "copies": 115
+  "rows": 54,
+  "copies": 113
  },
  "rows": [
   {
@@ -1562,36 +1562,6 @@
       1
      ],
      "answer_line": "Grip locks, can't adjust after"
-    }
-   ]
-  },
-  {
-   "key": "e94b074f",
-   "question": "Why must you establish upper body control before attempting to clear a butterfly hook?",
-   "verdict": "one fact",
-   "reason": "SHARE1 review, 1 Dec 2026: one fact said two ways; no copy's answer is wrong on another copy's card. one fact on 2 moves. Close call (ruled one card): two compatible reasons for the same first step.",
-   "copies": [
-    {
-     "file": "content/Transitions/Butterfly Guard to Butterfly Half Guard.json",
-     "array": "attacker/flashcards",
-     "index": 0,
-     "path": [
-      "attacker",
-      "flashcards",
-      0
-     ],
-     "answer_line": "Crossface breaks the kinetic chain"
-    },
-    {
-     "file": "content/Transitions/Butterfly Guard to Half Butterfly.json",
-     "array": "attacker/flashcards",
-     "index": 0,
-     "path": [
-      "attacker",
-      "flashcards",
-      0
-     ],
-     "answer_line": "Stops sweep off your weight shift"
     }
    ]
   },

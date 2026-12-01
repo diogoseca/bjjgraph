@@ -56,7 +56,7 @@ description: "How to defend against Back Control Maintenance in BJJ. Recognition
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the correct escape hierarchy when defending against back control maintenance?",
+      "name": "Back Control defense: what is the correct order of escape priorities?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The hierarchy is strictly sequential: first protect the neck through chin tuck and two-on-one hand control on the choking arm, then strip the seatbelt or upper body grips to neutralize submission threats, then address hooks by removing them through hip escape or leg manipulation, and finally create rotation to face the attacker and establish guard. Skipping any step in this sequence, particularly attempting hook removal before securing neck defense, consistently results in submission."
@@ -64,7 +64,7 @@ description: "How to defend against Back Control Maintenance in BJJ. Recognition
     },
     {
       "@type": "Question",
-      "name": "They cycle between RNC threat and collar grip on your back—when do you launch your escape?",
+      "name": "Back Control, they alternate RNC and collar grip: when do you escape?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The optimal escape window is during the grip transition itself, when the attacker releases one grip configuration to establish another. During this brief moment, their integrated control system has a gap—the choking threat is temporarily reduced and their hands are repositioning. This is when you should execute a decisive movement such as stripping the transitioning grip or beginning your hip escape, because attempting the same escape against fully consolidated control requires far more energy and has significantly lower success probability."
@@ -72,7 +72,7 @@ description: "How to defend against Back Control Maintenance in BJJ. Recognition
     },
     {
       "@type": "Question",
-      "name": "Why is getting onto one hip critical for escaping back control maintenance?",
+      "name": "Back Control escape: what do you do with your hips?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Getting onto one hip disrupts the attacker's symmetric control structure that relies on equal pressure from both sides. Lateral hip positioning reduces the attacker's choking angle by misaligning their arms relative to your neck, creates rotational momentum needed to eventually turn and face them, and shifts your weight distribution in a way that makes one of their hooks less effective. Remaining flat gives the attacker optimal control angles from both sides and eliminates your ability to generate the turning force needed for escape."
@@ -80,7 +80,7 @@ description: "How to defend against Back Control Maintenance in BJJ. Recognition
     },
     {
       "@type": "Question",
-      "name": "Your opponent switches from hooks to a body triangle—how does your back escape strategy change?",
+      "name": "Back Control, they swap hooks for a body triangle: how do you escape?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Body triangle eliminates the hook-removal escape path because you cannot simply slide your hips past locked legs. Your strategy shifts to addressing the body triangle directly: turn toward the locking leg side to reduce the squeeze and compress the triangle angle, then work to unlock their feet by attacking the ankle lock on the crossing foot. Alternatively, accept that lower body escape is temporarily blocked and focus entirely on upper body grip stripping and creating enough rotation to eventually face the attacker despite the body triangle, which is less effective at preventing rotation than it is at preventing downward hip escape."
@@ -88,7 +88,7 @@ description: "How to defend against Back Control Maintenance in BJJ. Recognition
     },
     {
       "@type": "Question",
-      "name": "Defending the back against a control-first attacker, how should you manage your energy?",
+      "name": "Back Control, they put control first: how do you manage your energy?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Against a maintenance-focused attacker, energy conservation is paramount because their strategy explicitly relies on draining your energy through sustained pressure. Use structural defense—chin position, elbow placement against their arms, hip angle—rather than muscular resistance to maintain your defensive posture. Avoid explosive escape attempts against fully consolidated control. Instead, maintain calm breathing, accept the position temporarily, and invest energy only in calculated escape attempts timed to the attacker's grip transitions or adjustment moments. The attacker's patience is their weapon; your patience in waiting for genuine openings is the counter."

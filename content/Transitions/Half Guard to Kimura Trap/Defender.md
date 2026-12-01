@@ -66,7 +66,7 @@ description: "The top half guard player denying the arm and preventing the figur
     },
     {
       "@type": "Question",
-      "name": "Once the figure-four grip is closed, what is the better answer — the shoulder or the leg?",
+      "name": "Kimura Trap, their figure-four is closed: what is your best way out?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The leg. Fighting the closed grip pits arm strength against a lever built to beat it, while passing the entangled leg removes the anchor that makes the grip into control, and it takes you to side control."

@@ -499,7 +499,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the earliest recognition cue that an Over-Under Pass is being initiated?",
+        "question": "Over-Under Pass: what is the earliest sign it is starting?",
         "answer": "The earliest cue is feeling the opponent thread one arm deep under your near thigh while their opposite hand reaches toward your far knee or ankle. This two-handed grip configuration is the signature setup of the Over-Under Pass. Recognizing this grip pattern before the stack loads is the most important defensive timing point, because every second of delay after grip establishment makes defense exponentially harder. Train yourself to react to the under-hook threading as the primary trigger for defensive action.",
         "answer_line": "Arm threads under near thigh",
         "distractors": {
@@ -510,10 +510,11 @@
           "trap": [
             "Wait until stack is fully loaded"
           ]
-        }
+        },
+        "id": "8bfd469e"
       },
       {
-        "question": "Why should you hip escape toward the over-hook side rather than the under-hook side when defending?",
+        "question": "Over-Under Pass: why hip escape to the over-hook side, not under-hook?",
         "answer": "Hip escaping toward the over-hook side works against the passer's intended circulation path. The passer plans to circle their hips away from your free leg (the over-hook side), so moving your hips in that same direction disrupts their angle and creates the space needed to free your far leg. Escaping toward the under-hook side actually assists their passing motion because it moves your body in the direction they are already driving their pressure, making it easier for them to complete the lateral hip circulation.",
         "answer_line": "Disrupts their circulation path",
         "distractors": {
@@ -524,10 +525,11 @@
           "trap": [
             "Escape toward the under-hook side"
           ]
-        }
+        },
+        "id": "4448cfb2"
       },
       {
-        "question": "At what point should you abandon guard recovery and transition to turtle defense?",
+        "question": "Over-Under Pass: when do you stop re-guarding and go to turtle?",
         "answer": "You should transition to turtle when the opponent's hips have cleared past your legs and their lateral circulation is more than halfway complete. At this point, the mechanical advantage has shifted decisively in the passer's favor, and attempting to recover guard requires more space and time than is available. Turning to turtle before side control is fully established gives you defensive options including sit-outs, granby rolls, and guard pulls from turtle that are far more viable than trying to re-guard from under an established side control pin.",
         "answer_line": "Once hips clear past your legs",
         "distractors": {
@@ -538,10 +540,11 @@
           "trap": [
             "Keep fighting to re-guard late"
           ]
-        }
+        },
+        "id": "bd13f6ad"
       },
       {
-        "question": "What is the most critical frame to maintain when the opponent begins loading the stack?",
+        "question": "Over-Under Pass, they start the stack: what frame matters most?",
         "answer": "The frame against the opponent's shoulder on the over-hook side is the most critical because it serves dual purpose: it prevents chest-to-chest connection that enables full weight transfer, and it creates a lever point for hip escape movement. This frame should be established with your forearm across their shoulder or collar bone area, with your elbow connected to your knee for structural support. Losing this frame allows the opponent to collapse their weight onto your chest, which loads the stack fully and eliminates the space needed for any defensive hip movement.",
         "answer_line": "Forearm frame on over-hook shoulder",
         "distractors": {
@@ -552,10 +555,11 @@
           "trap": [
             "Drop the frame to hip escape"
           ]
-        }
+        },
+        "id": "edccfb7f"
       },
       {
-        "question": "They have the under-hook but not your far leg yet: what is your best defensive action?",
+        "question": "Over-Under Pass, underhook in but far leg still free: best defense?",
         "answer": "Your highest-percentage action is to immediately establish or reinforce a strong knee shield with your far leg while simultaneously framing against the opponent's shoulder on the over-hook side. The knee shield prevents the over-hook from being established, and without both grips the Over-Under Pass cannot proceed. From this recovered knee shield position, you can begin working sweeps and back takes from half guard. This is far more effective than trying to strip the existing under-hook, which is mechanically difficult once it is deep.",
         "answer_line": "Knee shield plus shoulder frame",
         "distractors": {
@@ -566,7 +570,8 @@
           "trap": [
             "Flatten out to relax defense"
           ]
-        }
+        },
+        "id": "07e9fb25"
       }
     ],
     "training_progressions": [

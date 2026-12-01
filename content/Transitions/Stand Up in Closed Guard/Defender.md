@@ -56,7 +56,7 @@ description: "Defend against the standing guard break in closed guard. Learn rec
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest recognition cue that your opponent is attempting to stand in your closed guard?",
+      "name": "Closed Guard: what is the earliest cue they are trying to stand?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is their hands relocating from your collar, sleeves, or body to your hips or lower abdomen, establishing the posting platform they need for the standing transition. This hand movement typically precedes any actual standing motion by one to two seconds, giving you a critical window to attack their posture with collar drags or sleeve pulls before they can post a foot and begin the ascent."
@@ -64,7 +64,7 @@ description: "Defend against the standing guard break in closed guard. Learn rec
     },
     {
       "@type": "Question",
-      "name": "You're standing and your closed guard is about to be broken by gravity. What's your best transition?",
+      "name": "Closed Guard, they stand and it's about to break: your best move?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Rather than desperately holding closed guard against unsustainable pressure, proactively open your guard and immediately establish feet on both hips with active collar and sleeve grips. This voluntary transition to open guard maintains your offensive capability and defensive structure, whereas being forcibly broken open typically results in your legs being controlled without any defensive grips in place. The key is making this transition before the guard breaks, not after."
@@ -72,7 +72,7 @@ description: "Defend against the standing guard break in closed guard. Learn rec
     },
     {
       "@type": "Question",
-      "name": "Which sweep is highest percentage as they move from kneeling to standing in your closed guard?",
+      "name": "Closed Guard, they go from kneeling to standing: which sweep is best?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The hip bump sweep is the highest percentage option during this transition because it directly exploits the primary vulnerability of the stand-up: the forward weight shift and narrowing base as one knee lifts off the mat. By timing the hip bump to coincide with their upward drive, you redirect their transitional momentum laterally against their compromised base. The flower sweep is a strong secondary option that uses their upward momentum against them when they commit to the standing motion."
@@ -80,7 +80,7 @@ description: "Defend against the standing guard break in closed guard. Learn rec
     },
     {
       "@type": "Question",
-      "name": "Why is it a mistake to attempt an armbar when your opponent is mid-stand in your closed guard?",
+      "name": "Closed Guard, they're mid-stand: what makes your armbar fail?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When your opponent is actively standing, their upward momentum and rapidly changing angle make the armbar extremely difficult to complete. The standing motion naturally pulls their arm away from your hips where you need it for the armbar, and their weight is moving in the opposite direction of your armbar pull. Additionally, the failed armbar attempt requires you to release guard control and offensive grips, leaving you worse off than before the attempt. Sweeps are far higher percentage during this transition because they work with the opponent's momentum rather than against it."
@@ -88,7 +88,7 @@ description: "Defend against the standing guard break in closed guard. Learn rec
     },
     {
       "@type": "Question",
-      "name": "Once they are stably standing, how should you adjust your closed guard retention plan?",
+      "name": "Closed Guard, they are fully standing and stable: what is your plan?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Once they are fully standing with a stable staggered stance, shift your strategy from trying to maintain closed guard to establishing the best possible open guard position. Climb your guard as high as possible on their torso to delay the break, then proactively open guard with feet on hips and established collar and sleeve grips before the guard is forcibly broken. This transitions you into an organized open guard with offensive capability rather than a scramble. Key grips to establish before opening are cross-collar and same-side sleeve, which provide immediate sweep and submission options from open guard."

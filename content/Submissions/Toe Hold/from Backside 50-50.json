@@ -329,7 +329,7 @@
         }
       },
       {
-        "question": "How should you release the toe hold after your training partner taps?",
+        "question": "Toe Hold, they tap: how do you release it?",
         "answer": "Stop all rotational pressure immediately upon the tap. Then release your figure-four grip completely before releasing any heel or ankle control. Allow the opponent's foot to return to its natural neutral position without forcing it in any direction. Maintain light contact until your partner signals they are comfortable. Do not release abruptly as this can cause secondary injury from sudden position change. Always check with your partner before resuming training.",
         "safety_critical": true,
         "answer_line": "Stop rotation the moment they tap",
@@ -341,7 +341,8 @@
           "trap": [
             "Give one last twist to be sure"
           ]
-        }
+        },
+        "id": "fe59e81e"
       },
       {
         "question": "From backside 50-50 they straighten the leg against your figure-four: what do you do?",

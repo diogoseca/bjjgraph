@@ -56,7 +56,7 @@ description: "How to defend against Sit Through to Guard in BJJ. Recognition cue
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest recognition cue that your opponent is setting up a sit through from turtle?",
+      "name": "Turtle top: what is the earliest sign of a sit through setup?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is the bottom player shifting weight onto one arm and planting it firmly forward of their shoulder as a posting point. This weight shift is necessary before they can lift the near knee to thread the leg through. Simultaneously, watch for their far arm breaking the tight defensive shell and beginning to push against your shoulder or hip to create a frame. These setup actions precede the actual sit through by one to two seconds, giving you time to respond."
@@ -64,7 +64,7 @@ description: "How to defend against Sit Through to Guard in BJJ. Recognition cue
     },
     {
       "@type": "Question",
-      "name": "Why is the far-side underhook the most effective preventive grip against the sit through?",
+      "name": "Turtle top: how does a far-side underhook best stop the sit through?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The far-side underhook directly neutralizes the framing arm that creates separation for the sit through. Without the frame, the bottom player cannot prevent you from following their rotation, making the escape mechanically impossible. The underhook also gives you superior control for your own offensive transitions including back takes and flatten sequences. It addresses the root cause of the escape rather than just reacting to symptoms."
@@ -72,7 +72,7 @@ description: "How to defend against Sit Through to Guard in BJJ. Recognition cue
     },
     {
       "@type": "Question",
-      "name": "Turtle top: they are already threading the leg on a sit through - best response?",
+      "name": "Turtle top, they're threading the leg to sit through: best response?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Follow their rotation by maintaining chest-to-back contact and circling with them rather than trying to stuff the leg back. As they rotate, you have a window to insert your near-side hook before they can fully face you and establish guard. Keep your hips glued to theirs throughout the movement and use the seatbelt grip to maintain upper body control. If executed correctly, their sit through actually assists your back take as their rotation creates hook entry opportunities."
@@ -80,7 +80,7 @@ description: "How to defend against Sit Through to Guard in BJJ. Recognition cue
     },
     {
       "@type": "Question",
-      "name": "Turtle top: how do you distribute weight to deny the sit through without overcommitting?",
+      "name": "Turtle top: how do you place your weight to stop a sit through?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Direct your pressure downward at approximately 45 degrees through your chest into their upper back, rather than driving horizontally forward. Keep your hips relatively heavy and positioned over their hips rather than stacking onto their shoulders. Maintain a mobile base by keeping your knees slightly wider than shoulder width. This distribution prevents the lateral movement needed for the sit through while keeping you balanced enough to follow any direction change without being redirected by their escape attempt."
@@ -88,7 +88,7 @@ description: "How to defend against Sit Through to Guard in BJJ. Recognition cue
     },
     {
       "@type": "Question",
-      "name": "Turtle top: they feint a sit through one way then go the other - how do you defend?",
+      "name": "Turtle top, they fake a sit through, then switch: how do you defend?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The key is responding to the feint with body positioning rather than committing to a specific counter. When you feel the initial lateral shift, maintain center position and follow with your hips rather than lunging to block. Keep your chest centered on their spine and let your hips stay heavy and neutral. When the real sit through comes to the opposite side, you are still in position to follow. If you overcommit to the feint side by driving laterally, you create the exact space they need on the opposite side for the real escape."

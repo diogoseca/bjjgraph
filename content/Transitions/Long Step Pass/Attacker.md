@@ -74,7 +74,7 @@ description: "How to execute Long Step Pass in BJJ. Attacking perspective with s
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the primary purpose of the long step in this passing technique?",
+      "name": "Long Step Pass: what is the main purpose of the long step?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The long step bypasses the opponent's guard structure by placing your knee past their hip line, creating the passing angle. That angle makes it extremely difficult for them to insert defensive frames or recover guard position. It also commits your weight forward and establishes the passing angle that will be maintained throughout the technique."
@@ -82,7 +82,7 @@ description: "How to execute Long Step Pass in BJJ. Attacking perspective with s
     },
     {
       "@type": "Question",
-      "name": "Why is crossface pressure critical to the success of the Long Step Pass?",
+      "name": "Long Step Pass: what is the main job of your crossface?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Crossface pressure controls the opponent's head and stops them turning into you, which shuts down guard recovery. It also creates significant discomfort that encourages defensive reactions rather than offensive guard retention. Finally, it helps maintain your chest-on-chest pressure, which is crucial for preventing space creation and re-guarding attempts."
@@ -90,7 +90,7 @@ description: "How to execute Long Step Pass in BJJ. Attacking perspective with s
     },
     {
       "@type": "Question",
-      "name": "How should you adjust the Long Step Pass when your opponent creates a knee shield?",
+      "name": "Long Step Pass, they make a knee shield: how do you adjust?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Against a knee shield, transition immediately to a Knee Slice Pass, using your underhook to flatten them while driving your knee through the shield. Alternatively, you can step back and switch to a different passing approach like the Toreando Pass. The key is recognizing the knee shield early and adapting rather than forcing the original passing angle."
@@ -98,7 +98,7 @@ description: "How to execute Long Step Pass in BJJ. Attacking perspective with s
     },
     {
       "@type": "Question",
-      "name": "What are the key differences between executing the Long Step Pass in gi versus no-gi?",
+      "name": "Long Step Pass: how do your grips change from gi to no-gi?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "In no-gi, the grip configurations shift from pants and belt grips to controlling the head, hips, and wrists. The mechanical principles remain identical but pressure application becomes even more critical without gi friction to assist control. Underhooks and overhooks replace collar grips, and you must be more conscious of maintaining constant contact since grips are less reliable. The pass often happens faster in no-gi due to reduced friction."
@@ -106,7 +106,7 @@ description: "How to execute Long Step Pass in BJJ. Attacking perspective with s
     },
     {
       "@type": "Question",
-      "name": "How does the Long Step Pass connect to the broader pressure passing system?",
+      "name": "Long Step Pass: what skills does it build for other pressure passes?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The Long Step Pass is foundational to pressure passing because it teaches distance control, forward pressure, and strategic stepping to create passing angles. It connects seamlessly with the Knee Slice Pass, Over-Under Pass, and Smash Pass, allowing the passer to flow between techniques based on the opponent's defensive reactions. The skills it develops — particularly crossface pressure and leg control — transfer directly to all other pressure-based passing approaches."
@@ -114,7 +114,7 @@ description: "How to execute Long Step Pass in BJJ. Attacking perspective with s
     },
     {
       "@type": "Question",
-      "name": "What should your weight distribution be during the long step execution?",
+      "name": "Long Step Pass: how are your weight and hips during the long step?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "During the long step, your weight should be distributed primarily forward over your lead leg, with your chest driving down toward the opponent's chest. Your hips should remain low but mobile, and your base should be wide enough to prevent being rolled or swept. The weight commitment should be full and forward while maintaining enough base to prevent being off-balanced by guard retention attempts."

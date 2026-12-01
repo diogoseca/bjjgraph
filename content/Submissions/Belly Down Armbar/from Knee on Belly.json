@@ -277,7 +277,7 @@
     ],
     "flashcards": [
       {
-        "question": "What anatomical structure does the belly down armbar finish primarily attack?",
+        "question": "Belly Down Armbar: what does the finish mainly attack?",
         "answer": "The primary target is the elbow joint, specifically attacking hyperextension of the ulnar collateral ligament and the joint capsule. The belly-down position creates a lever system where the hip serves as the fulcrum against the back of the elbow while the wrist is lifted, forcing the joint beyond its natural range of extension. Secondary structures at risk include the biceps tendon and the anterior joint capsule.",
         "safety_critical": false,
         "answer_line": "Elbow joint hyperextension",
@@ -289,7 +289,8 @@
           "trap": [
             "Rotator cuff — crank to test it"
           ]
-        }
+        },
+        "id": "f3dc1747"
       },
       {
         "question": "How do you recognize the optimal moment to initiate arm isolation from knee on belly?",
@@ -367,7 +368,7 @@
         }
       },
       {
-        "question": "How should you release the belly down armbar after receiving a tap signal?",
+        "question": "Belly Down Armbar, they tap: in what order do you release it?",
         "answer": "Release in a specific sequence to prevent injury: first lower the wrist to remove extension pressure from the elbow joint, then open your knees to release the compression on their upper arm, and finally disengage your hips and move away from their arm completely. Do not release everything simultaneously in a sudden motion, as the arm may rebound into an awkward position. After release, check your training partner's arm mobility and ask about any pain before continuing.",
         "safety_critical": true,
         "answer_line": "Lower wrist, then open knees",
@@ -379,7 +380,8 @@
           "trap": [
             "Yank arm away immediately"
           ]
-        }
+        },
+        "id": "e4c05779"
       },
       {
         "question": "How do you adjust your finishing strategy in competition when your opponent is defending well?",

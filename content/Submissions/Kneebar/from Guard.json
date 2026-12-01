@@ -410,7 +410,7 @@
         }
       },
       {
-        "question": "What are the primary tap signals you must recognize immediately when applying a kneebar?",
+        "question": "Kneebar: what signals must make you release at once?",
         "answer": "You must immediately recognize verbal taps (preferred for leg locks due to injury danger), multiple rapid hand taps on you or the mat, multiple foot taps, any vocalization of distress or pain, and frantic or panicked movement. Leg locks like the kneebar can cause injury extremely quickly, so any indication of submission must result in immediate release. Unlike some chokes where there may be a brief delay in tap response, knee joint submissions require instant recognition and release because the injury threshold is reached much faster than unconsciousness in a choke.",
         "safety_critical": true,
         "answer_line": "Verbal tap or rapid taps",
@@ -422,7 +422,8 @@
           "trap": [
             "Hold pressure until they still"
           ]
-        }
+        },
+        "id": "301a480a"
       },
       {
         "question": "Why break your opponent's defensive grips before committing to the kneebar entry from guard?",

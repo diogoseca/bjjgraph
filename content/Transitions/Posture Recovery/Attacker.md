@@ -74,7 +74,7 @@ description: "How to execute Posture Recovery in BJJ. Step-by-step guide for reg
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the primary movement that creates distance during posture recovery?",
+      "name": "Closed Guard posture recovery: what main movement creates distance?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Driving the hips backward and downward away from the opponent using the posterior chain is the primary movement. This hip drive creates the necessary distance to begin straightening the spine and recovering upright posture. The movement should be initiated from the legs and hips, not from pulling with the upper body or jerking the head back. The force vector is directly away from the opponent, not upward."
@@ -90,7 +90,7 @@ description: "How to execute Posture Recovery in BJJ. Step-by-step guide for reg
     },
     {
       "@type": "Question",
-      "name": "Your opponent pivots their hips for an armbar as you begin recovering posture - how do you adjust?",
+      "name": "Closed Guard, they pivot for an armbar as you posture: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately tuck the targeted elbow tight to your ribs and posture explosively to the opposite side of the armbar attempt. Drive your weight forward over their attacking leg to kill the hip angle they need to finish. Avoid pulling the arm straight back, which plays into their leverage. Instead, stack forward while keeping the elbow bent and connected to your body. Once the immediate threat passes, resume posture recovery with awareness that the arm attack may be re-attempted."
@@ -98,7 +98,7 @@ description: "How to execute Posture Recovery in BJJ. Step-by-step guide for reg
     },
     {
       "@type": "Question",
-      "name": "What grip must you address before committing to the major recovery movement?",
+      "name": "Closed Guard: which grip must you break before driving to posture?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Break the cross collar grip first, because it both holds your posture broken and threatens cross collar chokes during your recovery. Use a two-on-one grip break by grabbing their gripping wrist with both hands and pushing toward their thumb while rotating your shoulders away. Sleeve grips can often be managed during recovery, but a deep collar grip will pull you back down or choke you if not neutralized before committing to the hip drive."
@@ -106,7 +106,7 @@ description: "How to execute Posture Recovery in BJJ. Step-by-step guide for reg
     },
     {
       "@type": "Question",
-      "name": "What is the optimal timing window for initiating posture recovery against an active guard player?",
+      "name": "Closed Guard, active opponent: when is the best time to posture up?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The optimal window occurs when the opponent is transitioning between attacks or adjusting their grips. During grip changes, their pulling power temporarily drops as they release one hand to reposition. Similarly, after a failed submission attempt, there is a brief reset period where their leg and arm control is looser. Timing your explosive hip drive to coincide with these moments of reduced control dramatically increases recovery success rate and reduces the likelihood of being countered mid-recovery."
@@ -114,7 +114,7 @@ description: "How to execute Posture Recovery in BJJ. Step-by-step guide for reg
     },
     {
       "@type": "Question",
-      "name": "How does establishing a wide base contribute to successful posture recovery?",
+      "name": "Closed Guard posture recovery: how does a wide base help?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "A wide base with knees spread outward provides multi-directional stability and prevents sweeps during the recovery movement. It creates a strong triangular foundation that allows you to generate power from your legs to drive your hips backward without being toppled laterally. The wide base also makes it difficult for the opponent to execute scissor sweeps or hip bumps because your center of gravity is low and distributed across a broader area, requiring significantly more force to displace."

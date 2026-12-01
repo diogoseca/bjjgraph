@@ -56,7 +56,7 @@ description: "Recognize Hindu Control Head and Leg Release and interrupt its req
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Against Hindu Control Head and Leg Release, what connection do you address first?",
+      "name": "Against Hindu Control Head and Leg Release: what connection first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Keep the leg-in control connected while the opponent's neck remains unloaded."

@@ -74,7 +74,7 @@ description: "How to execute the Upa Escape from bottom mount in BJJ. Step-by-st
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why must you trap the arm and leg on the same side rather than opposite sides?",
+      "name": "Upa: why trap their arm and leg on the same side?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Trapping same-side limbs eliminates two of three base points on one side simultaneously. If you trap opposite sides (left arm, right leg), the opponent retains a stable tripod with their right arm, left leg, and body weight distributed in a triangular pattern that resists your bridge. Same-side trapping removes both support points from the direction you intend to roll, leaving only the far side to absorb the rotational force of your bridge — which is insufficient to prevent the reversal when combined with explosive hip extension at the correct 45-degree angle."
@@ -82,7 +82,7 @@ description: "How to execute the Upa Escape from bottom mount in BJJ. Step-by-st
     },
     {
       "@type": "Question",
-      "name": "What is the critical angle for the bridging motion and why does a vertical bridge fail?",
+      "name": "Upa: which way and at what angle do you bridge?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The bridge must drive at approximately 45 degrees over your shoulder toward the trapped side, combining vertical lift with rotational force directed diagonally. A purely vertical bridge (90 degrees) merely lifts the opponent temporarily but creates no rotational momentum. This gives them time to post their free hand on the mat, absorbing the vertical force with a stable tripod base. The 45-degree angle creates rolling momentum that carries both bodies over the shoulder, and the rotational component prevents posting because the force vector pushes the opponent past the point where a hand post can arrest motion."
@@ -90,7 +90,7 @@ description: "How to execute the Upa Escape from bottom mount in BJJ. Step-by-st
     },
     {
       "@type": "Question",
-      "name": "When is the optimal timing window to execute the upa during a mount exchange?",
+      "name": "Bottom Mount: when is the best window to hit the upa?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The best upa window is when the opponent's weight shifts forward onto their hands, typically while reaching for grips or choke setups. This forward shift — during collar-grip reaches, americana or cross-collar choke setups, or transitions between mount variations — compromises their rear base and commits their hands to tasks other than posting. Additional windows include the moment they initially achieve mount before settling their weight, adjustments between low and high mount, and when they lift a hand to strip your grips. Avoid attempting the upa when they sit back in high mount with upright posture, as their rearward weight distribution makes displacement extremely difficult."
@@ -98,7 +98,7 @@ description: "How to execute the Upa Escape from bottom mount in BJJ. Step-by-st
     },
     {
       "@type": "Question",
-      "name": "They post their free hand wide every time you upa from bottom mount: how do you adjust?",
+      "name": "Upa, they post their free hand wide every time: how do you adjust?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Time your upa only when their posting hand is committed to grips or submissions, and use fake upas to one side to draw the post before switching. Against habitual posters this becomes a multi-layered approach: first, escape exclusively in moments when the posting hand cannot post because it is occupied. Second, commit obviously to one side to draw their base shift, then switch explosively to the opposite side before they re-adjust. Third, use the upa threat to set up the elbow escape — as they widen their base to post, their knees lift and create space for knee insertion on the opposite side. Fourth, the gift wrap variation catches their posting arm as they reach across. The key insight is that at advanced levels the upa's greatest value is often as a threat that opens other escapes, not necessarily as the primary finishing technique."
@@ -106,7 +106,7 @@ description: "How to execute the Upa Escape from bottom mount in BJJ. Step-by-st
     },
     {
       "@type": "Question",
-      "name": "What biomechanics make the upa work for a smaller person against a much larger opponent?",
+      "name": "Upa on a much bigger opponent: what body mechanics make it work?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The upa lets smaller grapplers succeed because explosive hip extension tips the opponent over a compromised base rather than lifting their full weight. The glutes and hamstrings are among the strongest muscle groups relative to size, generating disproportionate force during hip extension, and the explosive bridge converts stored elastic energy into a sudden force spike that exceeds sustained pushing. Same-side trapping creates structural compromise in the opponent's base — you exploit a geometric weakness instead of winning a strength contest. The rotational 45-degree bridge angle means you never lift their full mass vertically; angular momentum tips them past their balance point. Finally, the technique is timing-dependent: the opponent's own forward reach creates the window, making their weight work against their base stability."
@@ -114,7 +114,7 @@ description: "How to execute the Upa Escape from bottom mount in BJJ. Step-by-st
     },
     {
       "@type": "Question",
-      "name": "How does the upa fit with elbow escape and hip escape as a mount escape system?",
+      "name": "Mount escapes: how do the upa, elbow and hip escapes work together?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The three escapes form an interlocking trilemma that makes mount defense progressively harder to shut down. Upa succeeds when opponent's weight is forward on hands, which is precisely when elbow escape is hardest because their knees are tight. Elbow escape succeeds when opponent sits back in high mount where their knees rise, which is exactly when upa lacks effectiveness due to rearward weight. Hip escape exploits lateral base weakness created when the opponent defends both other escapes. Defending upa by posting wide opens elbow escape space; sitting back to prevent elbow escape enables upa; maintaining tight low mount to prevent both opens hip escape angles. Advanced practitioners chain these continuously, reading reactions and switching between escapes without fully committing until optimal timing appears."

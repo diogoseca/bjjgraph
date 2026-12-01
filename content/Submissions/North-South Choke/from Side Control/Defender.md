@@ -56,7 +56,7 @@ description: "Complete defensive guide against the North-South Choke from Side C
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What are the earliest signs your opponent is setting up the north-south choke from side control?",
+      "name": "North-South Choke from Side Control: what early signs warn you?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest signs are the crossface deepening beyond normal side control pressure with the arm sliding further under your neck, the opponent actively clearing or pinning your near-side arm, and the opponent beginning to walk their body toward north-south by stepping their far leg over your head. Any combination of these three indicates a choke setup and requires immediate defensive action before the arm thread is completed."
@@ -64,7 +64,7 @@ description: "Complete defensive guide against the North-South Choke from Side C
     },
     {
       "@type": "Question",
-      "name": "When should you tap to the North-South Choke and what signals should you use?",
+      "name": "North-South Choke: when should you tap?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Tap immediately when you feel bilateral pressure on both sides of your neck and cannot breathe or feel lightheadedness beginning. Do not wait to see if you can escape — blood chokes produce unconsciousness within 5-10 seconds. Use rapid hand taps on the opponent's body, verbal tap, or rapid foot taps on the mat. If your arms are trapped, use verbal submission loudly. The key is tapping before you feel yourself fading, as reaction time decreases as consciousness diminishes."
@@ -72,7 +72,7 @@ description: "Complete defensive guide against the North-South Choke from Side C
     },
     {
       "@type": "Question",
-      "name": "Why is turning toward the attacker the correct defensive response rather than turning away?",
+      "name": "North-South Choke defense: which way do you turn?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Turning toward the attacker blocks the arm thread by keeping your near-side shoulder and arm between the opponent's bicep and your neck. It also allows you to fight for an underhook and prevents the opponent from achieving the north-south angle. Turning away exposes the back of the neck, makes the arm thread easier by removing obstructions, and eliminates your ability to frame effectively. The only scenario where turning away might work is a very early stage turtle transition, but this carries its own risks."
@@ -80,7 +80,7 @@ description: "Complete defensive guide against the North-South Choke from Side C
     },
     {
       "@type": "Question",
-      "name": "The choking arm is threaded but they have not sprawled in yet—what is your best defense?",
+      "name": "North-South Choke, arm in, no sprawl yet: what's your best defense?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Insert your near-side arm inside the choke space to block the carotid compression. Your forearm between the opponent's bicep and your neck prevents the blood choke from engaging. Simultaneously, hip escape aggressively and fight to turn into the attacker to disrupt their base. This is a temporary measure — the arm block buys time but is not sustainable. You must use the window to either escape to guard or force the attacker to abandon the choke and reset to side control."

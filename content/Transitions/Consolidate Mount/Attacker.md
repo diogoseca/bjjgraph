@@ -76,7 +76,7 @@ description: "How to execute Consolidate Mount in BJJ. Attacking perspective wit
     },
     {
       "@type": "Question",
-      "name": "What is the primary purpose of grapevine hooks during mount consolidation?",
+      "name": "Mount: what is the main job of grapevine hooks?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Grapevine hooks neutralize your opponent's lower body by preventing hip escapes and reducing bridging power. By hooking your feet inside their thighs, you control their leg movement and make it nearly impossible for them to generate the hip motion needed for standard mount escapes."
@@ -84,7 +84,7 @@ description: "How to execute Consolidate Mount in BJJ. Attacking perspective wit
     },
     {
       "@type": "Question",
-      "name": "Your opponent creates a strong frame on your hips with both hands. How do you eliminate this?",
+      "name": "Mount, they frame on your hips with both hands: how do you clear it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Swim your arms inside their frames using elbow-to-elbow connection, then drive your elbows to the mat to pin their arms. You can also use cross-face pressure to force one arm across their body, or trap their wrist to the mat with your hand while maintaining chest pressure."
@@ -92,7 +92,7 @@ description: "How to execute Consolidate Mount in BJJ. Attacking perspective wit
     },
     {
       "@type": "Question",
-      "name": "Why is it a mistake to attempt submissions immediately after achieving mount?",
+      "name": "Mount: what is the risk of going for a submission right away?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Attacking too early creates openings for escape. When you posture up or shift weight for a submission, you relieve the pressure that keeps your opponent pinned. Failed attempts create scrambles where opponents often recover guard. Consolidating first ensures your attacking platform is stable and your opponent's defensive resources are depleted."
@@ -100,7 +100,7 @@ description: "How to execute Consolidate Mount in BJJ. Attacking perspective wit
     },
     {
       "@type": "Question",
-      "name": "What is the correct timing and method for walking your knees to high mount?",
+      "name": "High Mount: when can you start walking your knees up?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Walk knees up incrementally only after frames are eliminated, maintaining heavy hip pressure throughout. Each knee advance should meet minimal resistance. If opponent creates space during your climb, stop and re-establish pressure before continuing. The climb should take 5-10 seconds of controlled advancement."
@@ -108,7 +108,7 @@ description: "How to execute Consolidate Mount in BJJ. Attacking perspective wit
     },
     {
       "@type": "Question",
-      "name": "Your opponent attempts an elbow-knee escape while you're consolidating. What is your response?",
+      "name": "Mount, they try an elbow-knee escape: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Block their hip with your knee on the escape side and increase chest pressure to prevent them from turning. If they begin creating space, immediately re-close the gap before they can insert a knee shield. Anticipate the escape direction and position your blocking knee before they commit to the movement."

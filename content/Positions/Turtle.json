@@ -457,7 +457,7 @@
     ],
     "flashcards": [
       {
-        "question": "Attacking turtle, what grip must be secured before hooks, and why first?",
+        "question": "Turtle top: what grip must you secure before your hooks?",
         "answer": "The seatbelt grip (over-under harness) is the primary control for turtle and must be secured before attempting hooks. One arm goes over the opponent's shoulder and the other under their armpit, with the hands clasped together. This upper-body control prevents the opponent from turning into you, sitting to guard, or standing up. Without upper body control first, hook attempts are easily defended and you risk losing the position entirely.",
         "distractors": {
           "plausible": [
@@ -468,10 +468,11 @@
             "Reach for a leg lock first"
           ]
         },
-        "answer_line": "Secure seatbelt before hooks"
+        "answer_line": "Secure seatbelt before hooks",
+        "id": "f2173dd3"
       },
       {
-        "question": "Your opponent starts shifting their hips to sit through - what adjustment should you make?",
+        "question": "Turtle top, they start to sit through: what adjustment do you make?",
         "answer": "Immediately drop your chest weight heavier onto their shoulders while using your near-side knee to block their hip movement. Simultaneously, sprawl your hips back slightly to create downward pressure that prevents their sit-through. If they continue the attempt, you can follow their movement into front headlock position or transition to crucifix if they expose an arm during the scramble.",
         "answer_line": "Weight down, knee blocks hips",
         "distractors": {
@@ -482,10 +483,11 @@
           "trap": [
             "Back off to create space"
           ]
-        }
+        },
+        "id": "facc65e7"
       },
       {
-        "question": "On top of turtle, they start a technical standup - how do you stop them reaching their feet?",
+        "question": "Turtle top, they start a technical standup: how do you stop it?",
         "answer": "Drive your chest weight forward and down at a 45-degree angle the moment they post a hand, collapsing their base before the hips rise. Simultaneously wedge your near-side knee tight against their hip bone to block the hip from elevating. If they manage to get one leg under them, hook that leg with your arm or underhook their far arm to pull them back to the mat. The critical window is before their trail leg swings through to plant, and prevention through constant heavy pressure is always preferable to reacting after they initiate.",
         "distractors": {
           "plausible": [
@@ -496,10 +498,11 @@
             "Release grip to reposition"
           ]
         },
-        "answer_line": "Chest drive down, knee blocks hip"
+        "answer_line": "Chest drive down, knee blocks hip",
+        "id": "caf1e740"
       },
       {
-        "question": "How should you manage energy expenditure while maintaining offensive pressure from turtle top?",
+        "question": "Turtle top: how do you keep attack pressure without burning energy?",
         "answer": "Use your body weight and skeletal structure for pressure rather than muscular effort. Your chest pressure on their back should come from proper positioning and gravity, not from pushing with your arms. Cycle through attacks at a measured pace rather than explosively attempting multiple techniques in quick succession. Focus your grip energy on maintaining the most important control point, typically the seatbelt or harness, and only intensify effort when executing specific techniques. Rest between attack attempts by settling your weight and re-establishing base. Recognize that turtle is a time-limited position for the bottom player, so sustained pressure works in your favor.",
         "answer_line": "Use weight/structure, not muscle",
         "distractors": {
@@ -510,7 +513,8 @@
           "trap": [
             "Release seatbelt to save energy"
           ]
-        }
+        },
+        "id": "3f5f3609"
       },
       {
         "question": "Your opponent begins a granby roll - should you follow or disengage?",
@@ -527,7 +531,7 @@
         }
       },
       {
-        "question": "What is the proper weight distribution for maintaining turtle top control?",
+        "question": "Turtle top: how should you spread your weight to keep control?",
         "answer": "Weight should be distributed primarily through your chest onto their upper back and shoulders, with approximately 70% of pressure through your upper body. Your hips should be relatively light and mobile, allowing you to adjust to their movements. Avoid putting too much weight on their lower back or hips as this allows them to sit through or stand. The angle of pressure should be forward and down at approximately 45 degrees, collapsing their turtle structure.",
         "answer_line": "70% chest weight, hips light",
         "distractors": {
@@ -538,10 +542,11 @@
           "trap": [
             "Heavy weight low on their hips"
           ]
-        }
+        },
+        "id": "c8302eaf"
       },
       {
-        "question": "Your opponent extends an arm to post during an escape attempt - what opportunities does this create?",
+        "question": "Turtle top, they post an arm to escape: what attacks open up?",
         "answer": "An extended posting arm opens multiple high-percentage attacks. The crucifix becomes available if you can trap their arm between your legs while maintaining upper body control. A kimura attack is possible by controlling their wrist and rotating the shoulder. You can also use their posted arm as an anchor to flatten them for an easier back take. The extended arm is a defensive error that should be immediately capitalized upon.",
         "answer_line": "Attack crucifix or kimura",
         "distractors": {
@@ -552,10 +557,11 @@
           "trap": [
             "Release seatbelt to grab wrist"
           ]
-        }
+        },
+        "id": "f058e044"
       },
       {
-        "question": "How do you maintain pressure while transitioning between attacks from turtle top?",
+        "question": "Turtle top: how do you keep pressure while switching attacks?",
         "answer": "The key principle is never releasing all control points simultaneously. Maintain at least one dominant grip or pressure point while establishing the next one. When moving from back attack to front headlock, keep chest pressure and transition hand controls systematically. Think of it as 'hand over hand' climbing - one connection always secure before releasing another. This continuous pressure prevents the opponent from creating movement or space during your transitions.",
         "answer_line": "Keep one control point always",
         "distractors": {
@@ -566,7 +572,8 @@
           "trap": [
             "Let go completely between moves"
           ]
-        }
+        },
+        "id": "a8c81d06"
       }
     ],
     "clips": [
