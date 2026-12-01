@@ -1,15 +1,15 @@
 {
  "_meta": {
-  "capture_tree": "/home/user/bjj-orchestrator/scratch/videos/capture/capv1-e1810f740/pr-vid1-e1810f740",
+  "capture_tree": "/home/user/bjj-orchestrator/scratch/shared/capture/capsq1-96fd3024f/pr-share1-96fd3024f",
   "content_provenance": {
-   "capture_git_head": "e1810f740424dcd3e185980754c27fdc96095efc",
-   "capture_id": "c88cc084dfe041d484bdc159a876e816",
+   "capture_git_head": "96fd3024fde9365009ef3a27e721400460527d31",
+   "capture_id": "e720adc7f83b4fda94c150f0cdec4a44",
    "content_clean_at_end": true,
    "content_clean_at_start": true,
    "content_files": 6331,
    "content_md": 4549,
    "content_scope": "content-excluding-obsidian-v1",
-   "content_tree": "fcc2d0506c3f1137a09be520d422d2202165acf5",
+   "content_tree": "497f0ba1eab1fb1bff9df885ddd2e476fa70a07f",
    "dirty_paths_end": [],
    "dirty_paths_start": [],
    "environment_assertions": {
@@ -34,11 +34,11 @@
    },
    "output_identity": {
     "files": 15836,
-    "sha256": "2c73e09bf588d7197e66a53e6d80c7a07d55f261ebe5fdeaf8c07ac53e27a0ab"
+    "sha256": "82a66cce283b41057f7f251cfa57db13815795baaeff67b95e1130537f99daed"
    },
    "output_roots": [
     "/home/user/bjj-orchestrator/qz/capture-origin-coherence-p2b/source/public",
-    "/home/user/bjj-orchestrator/scratch/videos/capture/capv1-e1810f740/pr-vid1-e1810f740"
+    "/home/user/bjj-orchestrator/scratch/shared/capture/capsq1-96fd3024f/pr-share1-96fd3024f"
    ],
    "schema": "quartz-content-provenance-v1",
    "state": "complete"
@@ -59,12 +59,12 @@
    },
    "static/neural/app/game-study.js": {
     "bytes": 78940,
-    "sha256": "424326c97230219ebce53688f6582af66e032d49b62c77455fc3ea3535816705",
+    "sha256": "40e2ba98509a87b31648c152aabecda808c3f1449047358203ce32767b4163d6",
     "version_token": "normalised"
    },
    "static/neural/app/game-study.worker.js": {
     "bytes": 111618,
-    "sha256": "c0f553627e6410301d96ddf743afe040605d7de1821c2c548a9b0fd24c2618d5",
+    "sha256": "bd709ff12b63f340fe1d55aaf30cbd2eaa4985aa3be4c983c39a041d4dd3c5a5",
     "version_token": "normalised"
    },
    "static/neural/app/game-values.js": {
