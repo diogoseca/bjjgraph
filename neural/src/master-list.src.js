@@ -339,11 +339,12 @@ function ngNextAsk(app, s) {
 }
 // "MORE NEW CARDS" (the player's own press for new cards past the plan, ANKI1-R1) lives on the list while cards are asked, so
 // under the open card only the next one peeks; with the session done it stands under the end card again, where P1-C put it
-// ("finishing … puts the end card and Keep practising on screen", practice-page.spec.ts)
+// ("finishing … puts the end card and Keep practising on screen", practice-page.spec.ts), and on the list whenever the list
+// is shown (≡ after the end: the end card is hidden with the card view, and the press must not go with it)
 function ngMorePlace(s, page) {
   if (!s.more || !page || !s.end) return;
   // (brought into view as it lands: at 390x631 the belt line on top, PUX1, left it just under the fold, under the end card)
-  if (s.completion && s.completion.querySelector("[data-session-complete]")) { if (s.more.parentNode !== s.end) { s.end.appendChild(s.more); s.more.scrollIntoView({ block: "nearest" }); } }
+  if (!s.list && s.completion && s.completion.querySelector("[data-session-complete]")) { if (s.more.parentNode !== s.end) { s.end.appendChild(s.more); s.more.scrollIntoView({ block: "nearest" }); } }
   else if (s.more.parentNode !== page) s.note.after(s.more);
 }
 /**

@@ -73,7 +73,9 @@ async function inDetails(page: any, read: () => Promise<void>) {
   await expect(page.locator('[data-session-section="Practice"]'), "the count line is visible").toBeVisible();
   await read();
   if (!was) { await d.locator("> summary").click(); await expect(d).not.toHaveAttribute("open", ""); }
-  if (listed) await journey(page).startMaster();
+  // (back to a card only when there is one to open: a finished session's list says "Today's N are done", its button disabled,
+  // and the list is where the player is then, with "More new cards" on it)
+  if (listed && await page.locator("[data-master-start]").isEnabled()) await journey(page).startMaster();
 }
 // P1 moves the live review count to the queue details; the title stays compact.
 async function dueHeader(page: any, text: string) {
