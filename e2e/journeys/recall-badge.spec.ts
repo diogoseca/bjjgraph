@@ -36,7 +36,7 @@ const stageEverything = (page: any, st: number) =>
       const cards = a._cardsOf(decks[k]);
       if (!cards) continue;
       a.stage[k] = a.stage[k] || {};
-      for (const c of cards) a.stage[k][a.qhash(c.q)] = stage;
+      for (const c of cards) a.stage[k][a.cardKey(c)] = stage;
     }
     a._bumpStageVer();
     return a.gameScore().belt;
@@ -142,10 +142,10 @@ test("with the badge on, a proven card lands as pure recall — and stays MC bel
     const cards = a._cardsOf(a.flashcards.decks[key]);
     // make card[0] proven, everything else unseen (the badge's toggle was turned on here too, `recallInPlay`, until v1.282.0:
     // the switch decides nothing since, and Auto asks a proven card front and back by itself)
-    a.stage[key] = { [a.qhash(cards[0].q)]: 3 };
+    a.stage[key] = { [a.cardKey(cards[0])]: 3 };
     // due, so due-first selection picks the PROVEN card — the exact composition W1+W2 create
     const today = a._epochDay();
-    a.srs[key] = { [a.qhash(cards[0].q)]: [today - 1, 3, today - 4] };
+    a.srs[key] = { [a.cardKey(cards[0])]: [today - 1, 3, today - 4] };
     a._landQ = null;
     a.renderLandCard(a.nodes[a.currentPos], "land", null);
     return { q: cards[0].q };

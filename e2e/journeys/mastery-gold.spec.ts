@@ -292,7 +292,7 @@ test("a real landing-card grade that completes the deck turns the map's test on 
     // A due stage-2 card is eligible for the real recall landing surface. Its
     // successful grade can still increase deckMastery, unlike a stage-3 fixture.
     // v1.280.0: every OTHER card at stage 3 (was: none), so this one grade completes the deck: the map's test is all or nothing
-    a.stage[key]={...Object.fromEntries(cards.slice(1).map((c:any)=>[a.qhash(c.q),3])),[a.qhash(q)]:2};
+    a.stage[key]={...Object.fromEntries(cards.slice(1).map((c:any)=>[a.cardKey(c),3])),[a.qhash(q)]:2};
     const today=a._epochDay(); a.srs[key]={[a.qhash(q)]:[today-1,3,today-4]};
     a._publishKnowledge("grade-fixture"); a._landQ=null; a.renderLandCard(n,"land",null);
     a.draw();

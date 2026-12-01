@@ -87,7 +87,7 @@ test("grading moves the schedule: success climbs the ladder, failure resets — 
     const a = (window as any).__neural;
     const key = a.deckKeyFor(a.nodes[a.currentPos]).key;
     const card = a._cardsOf(a.flashcards.decks[key])[0];
-    const qh = a.qhash(card.q);
+    const qh = a.cardKey(card);
     const today = a._epochDay();
 
     // plant: due today, ivl 3, last seen 3 days ago
@@ -131,7 +131,7 @@ test("MC grades schedule too — and can no longer demote a recall-proven card",
     const a = (window as any).__neural;
     const key = a.deckKeyFor(a.nodes[a.currentPos]).key;
     const card = a._cardsOf(a.flashcards.decks[key])[0];
-    const qh = a.qhash(card.q);
+    const qh = a.cardKey(card);
     // recall-proven card
     a.stage[key] = { [qh]: 3 };
     // the exact write _mcAnswer makes on a correct answer (cap 2) + the schedule call
@@ -161,8 +161,8 @@ test("the due session shows due cards only, and the filter survives hydration", 
     const today = a._epochDay();
     // two of N cards due
     a.srs[key] = {
-      [a.qhash(cards[0].q)]: [today - 2, 3, today - 5],
-      [a.qhash(cards[1].q)]: [today, 1, today - 1],
+      [a.cardKey(cards[0])]: [today - 2, 3, today - 5],
+      [a.cardKey(cards[1])]: [today, 1, today - 1],
     };
     a.openSession("due", "Due today — maintenance");
     const keys = a._session ? a._session.keys : [];
@@ -287,8 +287,8 @@ test("the maintenance surfaces: every due figure is the CARD count, and the sess
     const own = (a._cardsOf(a.flashcards.decks[other]) as Card[]).find((c) => c.q !== shared!.q);
     if (!own) return { ok: false as const, reason: other + " has only the one card" };
     const today = a._epochDay();
-    a.srs[key] = { [a.qhash(shared.q)]: [today - 1, 3, today - 4] };
-    a.srs[other] = { [a.qhash(shared.q)]: [today - 1, 3, today - 4], [a.qhash(own.q)]: [today - 1, 3, today - 4] };
+    a.srs[key] = { [a.cardKey(shared)]: [today - 1, 3, today - 4] };
+    a.srs[other] = { [a.cardKey(shared)]: [today - 1, 3, today - 4], [a.cardKey(own)]: [today - 1, 3, today - 4] };
     a.openPane("explore");
     return { ok: true as const, key, other, cards: a.dueCount(), decks: a.dueDeckCount(), rows: a.bucketTechniques("due") };
   });
@@ -406,7 +406,7 @@ test("due-ness NEVER moves the score — the belt cannot drop because time passe
     const key = "Mount|Top";
     const cards = a._cardsOf(a.flashcards.decks[key]);
     if (!cards) return null;
-    const qh = a.qhash(cards[0].q);
+    const qh = a.cardKey(cards[0]);
     a.stage[key] = { [qh]: 3 };
     a._bumpStageVer();
     const before = a.gameScore().score;

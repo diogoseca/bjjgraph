@@ -167,7 +167,7 @@ async function dip(page: Page, touch: boolean) {
 // ruleset's number on the row: the row reads again, or wears the belt and waits; it never paints the old number
 async function flip(page: Page, touch: boolean) {
   const { ratingFixture, ratingApp } = await import("../../tests/_rating_fixture.mjs")
-  const { ngKnowledgeQuestionHash } = await import("../../neural/src/knowledge-profile.src.js")
+  const { ngKnowledgeCardKey } = await import("../../neural/src/knowledge-profile.src.js")
   const fx = ratingFixture(SERVED)
   const num = (frame: string, srs: Record<string, unknown>) => {
     const a = ratingApp(SERVED, frame)
@@ -178,12 +178,12 @@ async function flip(page: Page, touch: boolean) {
   // the fixture reads alike in both rulesets once rounded down, so the record also answers decks only gi weighs, added deck by
   // deck (heaviest first) until the two numbers differ: then a number left over from gi is visible after the flip
   const wg = ratingApp(SERVED, "gi").scoreWeights("gi"), wn = ratingApp(SERVED, "nogi").scoreWeights("nogi")
-  const decks: Record<string, { cards: { q: string }[] }> = {}
+  const decks: Record<string, { cards: { q: string; k?: string }[] }> = {}
   for (const f of readdirSync(resolve(SERVED, "flashcards"))) if (f !== "_index.json" && !f.startsWith("live-")) Object.assign(decks, JSON.parse(readFileSync(resolve(SERVED, "flashcards", f), "utf8")))
   const srs: Record<string, Record<string, number[]>> = JSON.parse(JSON.stringify(fx.blob.srs))
   for (const k of Object.keys(decks).filter((k) => wg[k] > 0 && !(k in wn)).sort((a, b) => wg[b] - wg[a] || (a < b ? -1 : 1))) {
     if (num("gi", srs) !== num("nogi", srs)) break
-    srs[k] = Object.fromEntries(decks[k].cards.map((c) => [ngKnowledgeQuestionHash(c.q), [fx.day + 30, 30, fx.day - 1]]))
+    srs[k] = Object.fromEntries(decks[k].cards.map((c) => [ngKnowledgeCardKey(c), [fx.day + 30, 30, fx.day - 1]]))
   }
   const gi = num("gi", srs), nogi = num("nogi", srs)
   expect(gi, "non-trivial: the record has a number in gi").not.toBe("")

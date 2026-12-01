@@ -58,7 +58,7 @@ async function seed(page: Page, due: { key: string; q?: string }[] | number) {
       const c = r.q ? cards.find((x: any) => x.q.startsWith(r.q)) : cards[0];
       if (!c) throw Error("no card " + r.key + " " + r.q);
       // most overdue first, so the queue opens on the first row
-      a.srs[r.key] = { [a.qhash(c.q)]: [day - 9 + i, 3, day - 12] };
+      a.srs[r.key] = { [a.cardKey(c)]: [day - 9 + i, 3, day - 12] };
       return { key: r.key, a: c.a.length, d: (c.d || "").length, node: a.nodeForKey(r.key) };
     });
     await a._ensureGameplanRuntime();
@@ -282,7 +282,7 @@ for (const vp of [{ width: 390, height: 631 }, { width: 390, height: 844 }, { wi
       a.settings.mcMode = "mc";
       await a.hydrateDeck("Mount|Top");
       const c = a._cardsOf(a.flashcards.decks["Mount|Top"]).filter((x: any) => a.mcClip(x.a))[0];
-      a.srs = { "Mount|Top": { [a.qhash(c.q)]: [a._epochDay() - 1, 3, a._epochDay() - 3] } };
+      a.srs = { "Mount|Top": { [a.cardKey(c)]: [a._epochDay() - 1, 3, a._epochDay() - 3] } };
       await a._warmMcPool(c, "Mount|Top", "practice");
       await a._ensureGameplanRuntime();
     });

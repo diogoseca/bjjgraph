@@ -97,7 +97,7 @@ test("near-fresh player: first mastery is minted only at the 3rd distinct recall
   await page.evaluate((k) => {
     const a = (window as any).__neural
     const card = a.deck[0]
-    const qh = a.qhash(card.q)
+    const qh = a.cardKey(card)
     for (let i = 0; i < 3; i++) {
       a.prep[k] = (a.prep[k] || 0) + 1
       // mirror the MC cap (_mcAnswer bumps with cap 2): stage can never cross the recall gate via MC.
@@ -127,7 +127,7 @@ test("near-fresh player: first mastery is minted only at the 3rd distinct recall
       ([k, idx]) => {
         const a = (window as any).__neural
         const card = a.deck[idx as number]
-        const qh = a.qhash(card.q)
+        const qh = a.cardKey(card)
         ;(a.stage[k] = a.stage[k] || {})[qh] = 2 // graduate this card to the recall gate
         a.presentCard(qh) // sets deckIdx to this card (recallGrade grades deck[deckIdx])
         a.revealed = true
@@ -162,7 +162,7 @@ test("near-fresh player: first mastery is minted only at the 3rd distinct recall
     (k) => {
       const a = (window as any).__neural
       const card = a.deck[0] // the first proven card — its stage is already >=3, NOT reset here
-      const qh = a.qhash(card.q)
+      const qh = a.cardKey(card)
       a.presentCard(qh)
       a.revealed = true
       a.recallGrade(true) // wasProven true → rec does NOT increment

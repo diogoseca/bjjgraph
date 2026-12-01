@@ -21,7 +21,7 @@ async function setup(page: any, recommendations = true, runtime = true, beforeOp
     const cards = a._cardsOf(a.flashcards.decks[due]);
     const day = a._epochDay();
     a.prep[due] = 5; // old lesson credit used to cause false completion
-    a.srs[due] = Object.fromEntries(cards.slice(0, 2).map((c: any) => [a.qhash(c.q), [day - 1, 3, day - 4]]));
+    a.srs[due] = Object.fromEntries(cards.slice(0, 2).map((c: any) => [a.cardKey(c), [day - 1, 3, day - 4]]));
     a.settings.dailyGoal = recommendations ? 7 : 2;
     a._gameplanProvider = recommendations ? { status: "ready", kind: "learning-opportunity", stamp: a._gameplanStamp(),
       assumptions: ["Fixture: one declared Top start; gi; reoptimized model study scenario."],
@@ -290,9 +290,9 @@ test("post-grade callback can complete a mounted plan through shared-question cr
     let other = 0;
     for (const r of rows) for (const qh of r.questions) {
       const list: string[] = (a._sharedQ && a._sharedQ.get(qh)) || [r.key];
-      const via = list.find((k) => k !== r.key && (a._cardsOf(a.flashcards.decks[k]) || []).some((c: any) => a.qhash(c.q) === qh)) || r.key;
+      const via = list.find((k) => k !== r.key && (a._cardsOf(a.flashcards.decks[k]) || []).some((c: any) => a.cardKey(c) === qh)) || r.key;
       if (via !== r.key) { await a.hydrateDecks([via]); other++; }
-      const card = (a._cardsOf(a.flashcards.decks[via]) || []).find((c: any) => a.qhash(c.q) === qh);
+      const card = (a._cardsOf(a.flashcards.decks[via]) || []).find((c: any) => a.cardKey(c) === qh);
       if (!card) throw Error("no card for " + qh + " in " + via);
       a.gradeRecall(via, card, true);
     }
@@ -300,7 +300,7 @@ test("post-grade callback can complete a mounted plan through shared-question cr
     a._paintGameplanProgress(a._session);
     for (const r of a._session.plan.due.concat(a._session.plan.fresh)) for (const qh of r.questions) {
       if (a.srs[r.key] && a.srs[r.key][qh] && a.srs[r.key][qh][2] === a._epochDay()) continue;
-      const card = (a._cardsOf(a.flashcards.decks[r.key]) || []).find((c: any) => a.qhash(c.q) === qh);
+      const card = (a._cardsOf(a.flashcards.decks[r.key]) || []).find((c: any) => a.cardKey(c) === qh);
       if (card) a.gradeRecall(r.key, card, true);
     }
     // The learning owner's post-transaction seam; no inline onGrade is called.
@@ -477,7 +477,7 @@ test("P1-C: completion celebrates the real ledger and continuation appends to th
     await a.hydrateDecks(s.keys); a._gameplanProgress(s);
     for (const row of s.plan.due.concat(s.plan.fresh)) {
       const want = new Set(row.questions);
-      for (const c of a._cardsOf(a.flashcards.decks[row.key]).filter((c: any) => want.has(a.qhash(c.q)))) a.gradeRecall(row.key, c, true);
+      for (const c of a._cardsOf(a.flashcards.decks[row.key]).filter((c: any) => want.has(a.cardKey(c)))) a.gradeRecall(row.key, c, true);
     }
     a._onGameplanKnowledgeChanged({ reason: "grade", revision: a._knowledgeRevision });
   });

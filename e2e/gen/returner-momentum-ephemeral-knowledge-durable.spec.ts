@@ -40,7 +40,7 @@ const answerAndHarvest = async (page: any) => {
     const a = (window as any).__neural
     const lq = a._landQ
     if (!lq || !lq.card) return null
-    const qh = a.qhash(lq.card.q)
+    const qh = a.cardKey(lq.card)
     return { key: lq.key as string, qhash: qh as string, stage: ((a.stage || {})[lq.key] || {})[qh] ?? null }
   })
   expect(minted, "_landQ still readable post-answer (cleared only by the next landing render)").toBeTruthy()

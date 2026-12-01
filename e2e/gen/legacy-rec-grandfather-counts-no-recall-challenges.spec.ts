@@ -118,7 +118,7 @@ test("grandfathered v1 rec boots blue.recall-five at 0/5; five live card-proofs 
         const card = a.deck[i as number]
         a._bumpStage(k as string, card.q, 1, 2) // MC-graduation path: cap 2,
         const gated = a._bumpStage(k as string, card.q, 1, 2) // twice — pinned AT the gate
-        a.presentCard(a.qhash(card.q)) // sets deckIdx to this card
+        a.presentCard(a.cardKey(card)) // sets deckIdx to this card
         a.revealed = true
         a.recallGrade(true) // the ONLY rec minter: crosses 2→3, fires recall_proven
         return {

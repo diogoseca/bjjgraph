@@ -25,7 +25,7 @@
 import { readFileSync, readdirSync } from "node:fs";
 import { resolve } from "node:path";
 import { knowledgeSource } from "./_knowledge_profile_harness.mjs";
-import { ngKnowledgeQuestionHash } from "../neural/src/knowledge-profile.src.js";
+import { ngKnowledgeQuestionHash, ngKnowledgeCardKey } from "../neural/src/knowledge-profile.src.js";
 import { ngWireDecks, ngWireScoreWeights } from "../neural/src/wire-keys.src.js";
 
 const SRC = new URL("../neural/src/app.src.jsx", import.meta.url);
@@ -73,7 +73,7 @@ export function ratingFixture(dir) {
     .map((qh) => [qh, [...new Set(manifest.shared[qh].map((i) => keys[i]).filter(Boolean))]])
     .filter(([, l]) => l.length > 1 && l.every((k) => gi[k] > 0 && nogi[k] > 0));
   const isShared = new Set(Object.keys(manifest.shared || {}));
-  const own = (dk, n) => (cards[dk] ? cards[dk].cards : []).map((c) => ngKnowledgeQuestionHash(c.q)).filter((qh) => !isShared.has(qh)).slice(0, n);
+  const own = (dk, n) => (cards[dk] ? cards[dk].cards : []).map((c) => ngKnowledgeCardKey(c)).filter((qh) => !isShared.has(qh)).slice(0, n);
   const giOnlyDeck = keys.filter((k) => k.endsWith("|Attacker") && gi[k] > 0 && !(k in nogi) && cards[k]).sort()[0];
   const srs = {}, stage = {}, moves = {};
   const put = (m, dk, qh, v) => { (m[dk] = m[dk] || {})[qh] = v; };
@@ -94,7 +94,7 @@ export function ratingFixture(dir) {
   put(srs, ownDeck, "0badc0de", [D, 0, D]);
   // RETIRED (v1.273.0): questions this deck does not hold (chosen so their low 16 bits match none of its live cards), and
   // a shared question filed in a deck its index does not list
-  const live16 = new Set((cards[ownDeck] ? cards[ownDeck].cards : []).map((c) => parseInt(ngKnowledgeQuestionHash(c.q), 16) & 0xffff));
+  const live16 = new Set((cards[ownDeck] ? cards[ownDeck].cards : []).map((c) => parseInt(ngKnowledgeCardKey(c), 16) & 0xffff));
   const retired = [];
   for (let i = 0; retired.length < 2; i++) { const qh = ngKnowledgeQuestionHash("a card this deck no longer holds " + i); if (!live16.has(parseInt(qh, 16) & 0xffff)) retired.push(qh); }
   for (const qh of retired) { put(srs, ownDeck, qh, [D + 30, 30, D]); put(stage, ownDeck, qh, 3); }

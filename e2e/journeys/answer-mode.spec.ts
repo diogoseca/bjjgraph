@@ -79,7 +79,7 @@ const practiceCard = (page: Page) => page.evaluate(() => {
   const cards = a._cardsOf(a.flashcards.decks[key]) || []
   const qh = a._mc && a._mc.surface === "practice" && a._mc.key === key ? a._mc.qhash : null
   const text = (document.querySelector('[data-session-row][aria-expanded="true"] + div [data-mini-q]') as HTMLElement | null)?.textContent || ""
-  const card = cards.find((c: W) => (qh ? a.qhash(c.q) === qh : c.q.replace(/<[^>]+>/g, "") === text))
+  const card = cards.find((c: W) => (qh ? a.cardKey(c) === qh : c.q.replace(/<[^>]+>/g, "") === text))
   return { key, q: card ? card.q : null }
 })
 
@@ -244,8 +244,8 @@ test("a question right twice in one deck asks front and back in every deck that 
       const [A, B] = keys
       await a.hydrateDecks([A, B])
       const cA = a._cardsOf(a.flashcards.decks[A]) || [], cB = a._cardsOf(a.flashcards.decks[B]) || []
-      const card = cB.find((c: W) => a.qhash(c.q) === qh)
-      if (card && cA.some((c: W) => a.qhash(c.q) === qh) && a.mcDistractors(card, B, a.MC_DISTRACTORS, "probe")) return { A, B, qh, q: card.q }
+      const card = cB.find((c: W) => a.cardKey(c) === qh)
+      if (card && cA.some((c: W) => a.cardKey(c) === qh) && a.mcDistractors(card, B, a.MC_DISTRACTORS, "probe")) return { A, B, qh, q: card.q }
     }
     return null
   })
@@ -253,8 +253,8 @@ test("a question right twice in one deck asks front and back in every deck that 
   const show = () => page.evaluate(({ B, qh }) => {
     const a = (window as W).__neural
     a.openStudy(B)
-    a.deckIdx = Math.max(0, a.deck.findIndex((c: W) => a.qhash(c.q) === qh)); a.revealed = false; a.renderDrill()
-    return a.qhash(a.deck[a.deckIdx].q) === qh
+    a.deckIdx = Math.max(0, a.deck.findIndex((c: W) => a.cardKey(c) === qh)); a.revealed = false; a.renderDrill()
+    return a.cardKey(a.deck[a.deckIdx]) === qh
   }, sh!)
   expect(await show(), "premise: the study view shows the shared question").toBe(true)
   await expect(page.locator(".ng-drill [data-mc-opt]"), "premise: unproven, the other deck asks it as multiple choice").toHaveCount(3, { timeout: 20_000 })
@@ -347,7 +347,7 @@ for (const touch of [false, true]) {
           a._mcNeed = []; a._rngBegin()
           try { a.mcDistractors(c, key, a.MC_DISTRACTORS, null) } catch (e) { /* the pass aborts at the first cold deck */ } finally { a._rngRollback() }
           const need = a._mcNeed; a._mcNeed = null
-          if (need.length) return { qh: a.qhash(c.q), files: need.map((k: string) => a.qhash(k) + ".json") }
+          if (need.length) return { qh: a.cardKey(c), files: need.map((k: string) => a.qhash(k) + ".json") }
         }
         return null
       }, COLD_DECK)
@@ -490,7 +490,7 @@ for (const touch of [false, true]) {
       // (the way back opened the row it was pressed on, R6: its Practise here is there to press)
       await press(page, "[data-hist-current] + .ng-hact [data-hist-go]", "Practise here, again", touch)
       await expect(page.locator("[data-mini-q]:visible"), "the place's next card is up").toHaveCount(1, { timeout: 20_000 })
-      expect(await page.evaluate((qh) => { const a = (window as W).__neural, el = a._openMini && a._openMini.el.querySelector("[data-mini-q]"); const c = (a._cardsOf(a.flashcards.decks[a._session.keys[a._session.idx]]) || []).find((x: W) => { const d = document.createElement("div"); d.innerHTML = x.q; return d.textContent === el.textContent }); return !!c && a.qhash(c.q) !== qh }, live!.qh),
+      expect(await page.evaluate((qh) => { const a = (window as W).__neural, el = a._openMini && a._openMini.el.querySelector("[data-mini-q]"); const c = (a._cardsOf(a.flashcards.decks[a._session.keys[a._session.idx]]) || []).find((x: W) => { const d = document.createElement("div"); d.innerHTML = x.q; return d.textContent === el.textContent }); return !!c && a.cardKey(c) !== qh }, live!.qh),
         "premise: it is another card than the one just answered").toBe(true)
       await expect(deck.locator("[data-practice-mc-opt]"), "Auto asks a card right twice front and back").toHaveCount(0)
       await expect(page.locator(".ng-drill [data-mini-a]"), "the next card opens with its answer hidden").toHaveCount(0)
