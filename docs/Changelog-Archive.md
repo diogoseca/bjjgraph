@@ -23266,12 +23266,12 @@ switched OFF: nothing changes for anyone until the switch is turned on.
 render), whatever the route in. Past the allowance a new page shows its name, its opening paragraph and one panel (the
 allowance used, when it renews, what stays open, this page's answered cards, one action: Keep playing). From the 21st new
 page the page says how many are left. In the eager app: the visit switch (`?meter=on`, held on the window) and the
-chosen-place mark (`rollFromPosition`'s `staged`), +48 B gzip.
+chosen-place mark (`rollFromPosition`'s `staged`), +46 B gzip.
 
 **The rules, and who set them.** The orchestrator's rulings in the brief and at GO: a page counts only when the player
 CHOSE it (a map tap, a row, a search hit, an article link, a URL, Back/Forward); a landing a move reaches inside a roll is
-free and whole (`countRollLandings: false`, one field, pinned both ways) because 30 pages are spent in 2 or 3 rolls
-otherwise; the unit is the site (the hub and both halves are one page); mastery is the app's one test, `_answered` (no
+free and whole, for the rest of the month after the review (`countRollLandings: false`, one field, pinned both ways)
+because 30 pages are spent in 2 or 3 rolls otherwise; the unit is the site (the hub and both halves are one page); mastery is the app's one test, `_answered` (no
 second definition; it asks every card at stage 3, i.e. three right answers, the last by recall); the film stays on a
 walled page (game chrome). The key `bjj_meter` is a plain browser key, never in the progress blob, never a setting.
 
@@ -23283,12 +23283,30 @@ seen" would have counted the game itself; the existing mastery test is stricter 
 included, starts a fresh count. A page on screen whole, opened again on purpose, never turns into a wall under the player.
 A walled page whose half is mastered while it is shown opens in place.
 
-**Proof.** `e2e/journeys/reading-meter.spec.ts` (12 journeys) and `tests/meter.test.mjs` (7 units; 6 drives the real
-app class and owner host against a fake cloud: two devices of one account, both sign-in orders, never carry the count).
-Mutants, each red on a named test: limit ignored (the 31st page walled, `the 30th new page counts...`); a re-open counted (`a re-open is free`); a mastered page walled (`a mastered page is free...`, on the hub page itself once the journey counted every wall ever built: the first run caught it only on the Defender page, because the in-place opening rescued the hub a moment later); Principles counted (`Principles, Learning and Systems...`); the switch off still writing (`off: today's article...`); the count written into a setting (`the count never joins the saved progress`) and the saved blob reading the key (`tests/meter.test.mjs` 6 and 7); a roll landing counted and the chosen-place mark dropped (both `only a chosen place counts`).
+**The review of PR #479 (MERGE AFTER FIXES), and what changed.** An independent reader found three real faults, all with the
+meter on, and the orchestrator ruled on each. (1) Keep playing on a wall a map tap made declined the landing's question:
+its press and its focus were read as reading (`readingInteraction`). The wall's action is now the game's input
+(`gameInput`). (2) A page counted and then mastered still used a credit; ruling: a mastered page gives its credit back,
+the moment its questions are answered (`giveBack`, on a knowledge publish) and on every later read of the list
+(`meterRead`); either half of a site mastered returns it. (3) A roll landing was free for one render only: Back, its other
+side and a reload walled it; ruling: free for the rest of the month, kept in a second, uncounted list in the same key
+(`{m, p, f}`). Also: every throw falls open through one guard that counts the fault and warns once (`[meter] fell open`); the
+wall is built whole before a section goes; the count line and the wall's panel carry the no-capture class, so session replay
+never records them; a roll's start clears an unspent chosen-place mark. The journeys went from 12 to 20, each asserting that
+the meter did something, with the reader's probes as journeys.
 
-**Payload.** Eager gzip +48 B (the two lines above). Deferred raw +5,575 B (reader.js and reading.css), the
-ceiling moved to measured use in its own commit: 565,009 -> 570,584 B, 29,416 B left of the owner's 600,000.
+**Proof.** `e2e/journeys/reading-meter.spec.ts` (20 journeys, each asserting that the meter did something: a decision, a page
+counted, a wall built, a fault, or a control page walled in the same state) and `tests/meter.test.mjs` (7 units; 6 drives the
+real app class and owner host against a fake cloud: two devices of one account, both sign-in orders, never carry the count).
+Mutants, 14, each red on its named test (logs kept outside the repo, each naming the test it turned red): the limit ignored;
+a re-open counted; a mastered page walled (the hub itself, "never walled, not even for a moment"); Principles counted; the
+switch off still writing; the count written into a setting, and the saved progress reading the key (units 6 and 7); a roll
+landing counted; the chosen-place mark dropped; Keep playing read as reading (mouse and touch); the credit not returned; the
+free list ignored (a roll landing's other side walled); the fault silent; a fault walling.
+
+**Payload.** Eager gzip +46 B on dev (the visit switch and the chosen-place mark). Deferred raw +6,914 B (reader.js +5,798,
+reading.css +1,116), the ceiling moved to measured use in its own commits: 565,009 -> 570,584 -> 571,923 B, 28,077 B left of
+the owner's 600,000.
 
 **Not done here, on purpose.** What the wall offers besides Keep playing: other actions are frames only here; the owner
 then chose a free account with a larger allowance (U233 b, 1 Dec), the next job, with the account's count kept on the server.
