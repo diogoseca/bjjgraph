@@ -84,7 +84,7 @@ description: "How to execute the Transition to Old School from half guard bottom
     },
     {
       "@type": "Question",
-      "name": "What is the most critical hip position during this transition and why?",
+      "name": "Half Guard to Old School: where must your hips be?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "You must be on your side angled toward the underhook direction throughout the entire transition. This side angle creates the geometric alignment necessary for both the underhook thread and the subsequent sweeping leverage. Being flat on your back eliminates all mechanical advantage because the underhook has no sweeping power without hip angle, the lockdown pumps lose their directional disruption, and the top player can apply chest-to-chest smashing pressure that kills all offensive options."

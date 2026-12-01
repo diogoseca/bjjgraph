@@ -360,7 +360,7 @@
         }
       },
       {
-        "question": "How should you release the calf slicer after your training partner taps?",
+        "question": "Calf Slicer from 50-50 Guard: how do you release after the tap?",
         "answer": "Upon any tap signal, immediately release your grip on the opponent's foot, then slowly remove your shin pressure from the calf without jerking. Carefully unwrap your figure-four or triangle lock, and allow your partner to extend their leg naturally at their own pace before fully disengaging from the position. Check that your partner has full mobility and normal sensation in the affected leg before continuing to train. Never hold any compression after a tap to practice the finishing position.",
         "safety_critical": true,
         "answer_line": "Release grip, then shin slowly",
@@ -372,7 +372,8 @@
           "trap": [
             "Snap the leg straight quickly"
           ]
-        }
+        },
+        "id": "75462627"
       },
       {
         "question": "What role does inside position control play during the transition from heel hook to calf slicer?",

@@ -104,7 +104,7 @@ description: "Execute the Truck to Back Control transition with precise hook ins
     },
     {
       "@type": "Question",
-      "name": "What is the most common reason this transition fails at the intermediate level?",
+      "name": "Truck to Back Control: why does it most often fail?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The most common failure is releasing seatbelt grip or lifting chest off the opponent's back during the leg switch to facilitate hook threading. This creates upper body separation that allows the opponent to turn, frame, or execute a hip escape. The seatbelt must be maintained throughout the entire transition, and hooks must be threaded using leg movement alone without any upper body compromise."

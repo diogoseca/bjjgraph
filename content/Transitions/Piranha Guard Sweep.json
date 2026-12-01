@@ -270,7 +270,7 @@
         }
       },
       {
-        "question": "What grip configuration must be established before attempting the sweep?",
+        "question": "Piranha Guard Sweep: which grips must you have first?",
         "answer": "Both hands must control the threaded lapel with thumb-inside grips at two strategic points: one grip near where the lapel exits your legs to maintain the threading integrity, and a second grip further along the material to generate pulling leverage. The spacing between grips determines your mechanical advantage, with too-close spacing reducing control range and too-wide spacing weakening individual grip strength.",
         "answer_line": "Two thumb-inside grips on lapel",
         "distractors": {
@@ -281,10 +281,11 @@
           "trap": [
             "Pinky-inside grip for strength"
           ]
-        }
+        },
+        "id": "49b422d0"
       },
       {
-        "question": "What is the most critical hip movement during the sweep execution?",
+        "question": "Piranha Guard Sweep: what do your hips do?",
         "answer": "The diagonal hip bridge combined with rotation is the primary force generator. Rather than bridging straight upward, drive your hips diagonally toward the opposite shoulder while rotating your torso in the sweep direction. This creates a spiraling force that is significantly harder to defend than linear elevation because the opponent cannot simply drop their weight to counter the rotational component.",
         "answer_line": "Diagonal bridge toward shoulder",
         "distractors": {
@@ -295,7 +296,8 @@
           "trap": [
             "Flatten hips and push forward"
           ]
-        }
+        },
+        "id": "4a8483cb"
       },
       {
         "question": "Your opponent posts their hand on the mat to block the sweep—how do you adjust?",

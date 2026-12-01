@@ -90,7 +90,7 @@ description: "Execute the Sweep from Matrix in BJJ. Technical guide to hip eleva
     },
     {
       "@type": "Question",
-      "name": "What is the most critical hip movement during the sweep execution?",
+      "name": "Sweep from Matrix: what do your hips do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The explosive hip elevation above shoulder level is the most critical movement. Your hips must rise high enough to create mechanical advantage over the opponent's base, providing the fulcrum platform from which the sweeping rotation generates force. Insufficient hip height produces a weak sweep that the opponent defends simply by maintaining base width. Think of it as creating a lever point that your sweeping legs rotate around to displace the opponent's center of gravity."
@@ -114,7 +114,7 @@ description: "Execute the Sweep from Matrix in BJJ. Technical guide to hip eleva
     },
     {
       "@type": "Question",
-      "name": "In which direction should the primary sweeping force be applied?",
+      "name": "Sweep from Matrix: in which direction do you sweep?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Apply the sweeping force perpendicular to the opponent's spine in the direction of their existing weight commitment. If they are loaded forward, sweep them over their head. If loaded laterally, sweep in that lateral direction. The force must cross their center of gravity beyond their support boundary to break their balance. Sweeping directly against their strongest base angle wastes energy and has low success probability. Reading their weight distribution before committing determines the sweep's success."

@@ -58,7 +58,7 @@ description: "Defend against the Breadcutter Choke from Kuzure Kesa Gatame with 
     },
     {
       "@type": "Question",
-      "name": "When should you tap to the Breadcutter Choke to prevent injury?",
+      "name": "Breadcutter Choke from Kuzure Kesa Gatame: when should you tap?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Tap as soon as you feel the forearm blade set against your neck and the attacker begin their sprawl. Do not attempt to endure the choke once the grip is deep and the finishing pressure has begun, as unconsciousness from bilateral carotid compression occurs within seconds and without warning. In training, tap early to signal your partner before full pressure is applied. Use verbal, hand, or foot taps, whichever is accessible."

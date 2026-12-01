@@ -331,7 +331,7 @@
         }
       },
       {
-        "question": "What is the primary escape your opponent will attempt and how do you shut it down?",
+        "question": "Darce Control: how do you shut down their main escape?",
         "answer": "The primary escape is arm extraction where the opponent works to pull their trapped arm free from the choke configuration. Shut this down by maintaining constant inward pressure with your choking arm's bicep against their neck, keeping your elbow past their spine with your hand reaching toward their far hip. If they begin extracting, immediately drive your shoulder deeper and increase chest pressure to eliminate the space they need to complete the extraction.",
         "answer_line": "Inward elbow pressure past spine",
         "distractors": {
@@ -342,7 +342,8 @@
           "trap": [
             "Loosen grip to feel for movement"
           ]
-        }
+        },
+        "id": "966e4ece"
       },
       {
         "question": "How do you apply shoulder pressure correctly from Darce control top?",
