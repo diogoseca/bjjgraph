@@ -5895,14 +5895,14 @@ class Component extends DCLogic {
     const head = tiers[0] || { word: "leaking", keys: [] };
     // THE EMAIL'S TWO NAMES ARE TWO SETS OF CARDS (#498's reader, F3): one row per node lists both seats of a place, and 13 of 133
     // places hold the same cards on both (Side Control, Half Guard, Mount…), so "And one for the road" could name the cards just
-    // named. The second name is the first later row of the same tier that brings a card the first does not: a card beyond the
-    // ones known (a deck's unshared cards are its own) or a known one the first lacks. The stored line keeps its shape
-    // `[n, word, key, key]`; when no row qualifies it names one, as a tier of one row always has
-    const known = (k) => { const d = decks[k], c = d && this._cardsOf(d);
-      if (c) return new Set(c.filter((x) => x.q).map((x) => this.cardKey(x)));
-      const ids = new Set(Object.keys((this.srs || {})[k] || {})); for (const [q, ks] of this._sharedQ || []) if (ks.includes(k)) ids.add(q); return ids; };
-    const top = head.keys.slice(0, 1), first = top.length ? known(top[0]) : null;
-    const second = first && head.keys.slice(1).find((k) => { const ids = known(k); return this._deckCardCount(decks[k]) > ids.size || [...ids].some((q) => !first.has(q)); });
+    // named. The second name is the first later row of the same tier that brings a card the first does not. A deck's cards are its
+    // SHARED ids (every card two decks hold is in `_sharedQ`) and its own, counted by the manifest's `n`: it brings a new card
+    // when it has an own card, or a shared one the first lacks. Read only from the manifest, so the same progress stores the same
+    // line whether or not a deck has loaded (#498's reader, R2-1: loaded ids, and a stale grade counted as a card, made two devices
+    // differ). The stored line keeps its shape `[n, word, key, key]`; when no row qualifies it names one, as a tier of one row does
+    const shared = (k) => { const ids = new Set(); for (const [q, ks] of this._sharedQ || []) if (ks.includes(k)) ids.add(q); return ids; };
+    const top = head.keys.slice(0, 1), first = top.length ? shared(top[0]) : null;
+    const second = first && head.keys.slice(1).find((k) => { const ids = shared(k); return ((decks[k] && decks[k].n) || 0) > ids.size || [...ids].some((q) => !first.has(q)); });
     if (second) top.push(second);
     return {
       n: head.keys.length, word: head.word, top,

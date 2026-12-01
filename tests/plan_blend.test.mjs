@@ -47,6 +47,7 @@
 //   U8  the listing depth dropped (the list ends at the 40% cut; #498's reader, F1) → "a player near the top of the game keeps a list…"
 //   U9  the line names the top tier's first two, whatever their cards (F3)  → "the stored line's second name brings a card…"
 //   U10 the worth builder's More new cards dedupe dropped (gameplan.src.js)   → "More new cards on the worth plan…"
+//   U11 a deck's grades counted as its cards before it loads (round 2, R2-1)   → "the stored line's second name…" (the stale grade)
 // NOT COVERED here: the page in a browser (the Master-the-game journeys read the plan's words: e2e/journeys/srs-due.spec.ts,
 // practice-page.spec.ts, gameplan-learning-loop.spec.ts); how long one solve takes on a phone (16 ms in node on the build box).
 //
@@ -429,45 +430,68 @@ test("no odds number moves: Win %'s knowledge, a move's chance and an escape's c
 
 // THE LIST KEEPS ITS DEPTH (#498's reader, F1): how many rows are LISTED is apart from how many are re-solved exactly. With the
 // shortlist honoured and nothing else, the list ended at the 40% cut: EMPTY when one deck held over 40% of what was left to gain.
-// DEV's counts, measured on dev v1.350.0's own flow.src.js and app.src.jsx for these players (both rulesets alike; reports/
-// planner.md, "WEAK READER FIXES"): ranked rows, My weak spots' places, rows of the weak-spot plan. This tree may only hold as
-// many or more (one row per node can only add rows). Mutant U8 (the listing depth dropped) turns it red.
-test("a player near the top of the game keeps a list, its places and a plan: never fewer than on dev", () => {
-  const DEV = { "one place left": [1, 1, 1], "one move left": [1, 1, 1], "every 97th deck left": [15, 8, 15], "every 17th deck left": [39, 8, 39] };
+// THE FLOOR IS DERIVED, never a corpus literal (round 2, a): dev listed at least the first 40 positive rows (`o.shortlist || 40`),
+// so the list must hold, as its prefix, the first 40 of FLOW's whole positive ranking that the player can open, and My weak spots
+// as many places as those rows map (up to 8), and the weak-spot plan a row. Measured on dev v1.350.0's own code for these players
+// (rows · places · plan rows): one place left 1·1·1, one move left 1·1·1, every 97th deck left 15·8·15, every 17th 39·8·39; this
+// tree: 2·2·2, 1·1·1, 19·8·19 (no-gi 18·8·18), 39·8·39 (reports/planner.md, "#498, the reader's fixes"). A content change moves
+// those numbers and this test with them. Mutant U8 (the listing depth dropped) turns it red.
+test("a player near the top of the game keeps a list, its places and a plan: dev's first 40 rows, derived", () => {
   let looked = 0;
   for (const frame of ["gi", "nogi"]) {
     const decks = Object.keys(app(frame).flashcards.decks), cap = (keep) => ({ prep: Object.fromEntries(decks.filter((k, i) => !keep(k, i)).map((k) => [k, 5])) });
     const P = { "one place left": cap((k) => k === "Side Control|Top" || k === "Side Control|Bottom"), "one move left": cap((k) => k === "Elbow Escape to Guard|Attacker"),
       "every 97th deck left": cap((k, i) => i % 97 === 0), "every 17th deck left": cap((k, i) => i % 17 === 0) };
     for (const [who, rec] of Object.entries(P)) {
-      const a = app(frame, rec), w = a.weakSpots(), places = a._weakStates(weakPool(a)), plan = a._gameplanWeakFallback(), at = `${frame} ${who}`;
-      const [r, p, f] = DEV[who];
-      assert.ok(w.ranked.length >= r, `${at}: ${w.ranked.length} rows, dev ${r}`);
-      assert.ok(places.length >= p, `${at}: ${places.length} places, dev ${p}`);
-      assert.ok((plan.rows || []).length >= f, `${at}: the weak-spot plan ${(plan.rows || []).length} rows, dev ${f}`);
-      assert.ok(w.ranked.length > 0 && (plan.rows || []).length > 0, `${at}: every player has a plan (D1)`);
+      const a = app(frame, rec), w = a.weakSpots(), at = `${frame} ${who}`, K = a.flowScore().kernel, md = a.flashcards.decks;
+      // FLOW's whole positive ranking for this player, as the app asks it (its λ, its start, its mastery), listed to the end
+      const all = ngFlowScore(a, { kernel: K, lam: (a._evLam && a._evLam[Math.max(0, a._evLamIdx())]) || 2, shortlist: 0, depth: 1e9,
+        start: ngFlowStart(K, a._flowStartSpec()), mastery: (k) => a._flashMastery(k) }).ranked;
+      const opens = (r) => md[r.deck] && (a.nodeForKey(r.deck) < 0 || a.rsAllowsIdx(a.nodeForKey(r.deck)));
+      const first40 = all.slice(0, 40).filter(opens).map((r) => r.deck);
+      assert.ok(first40.length > 0, `${at}: something is left to gain`);
+      assert.deepEqual(w.ranked.slice(0, first40.length).map((r) => r.deck), first40, `${at}: the list holds dev's first 40 rows`);
+      const stub = Object.assign(Object.create(Object.getPrototypeOf(a)), a);
+      stub.weakSpots = () => ({ ...w, ranked: w.ranked.slice(0, first40.length) });
+      const want = stub._weakStates(weakPool(a)).length, places = a._weakStates(weakPool(a)).length, plan = a._gameplanWeakFallback();
+      assert.ok(places >= want && places > 0, `${at}: ${places} places, those rows map ${want}`);
+      assert.ok((plan.rows || []).length > 0, `${at}: every player has a plan (D1)`);
       looked++;
     }
   }
   assert.equal(looked, 8);
 });
-// THE EMAIL'S TWO NAMES ARE TWO SETS OF CARDS (#498's reader, F3): 13 of 133 places hold the same cards on both seats, so the
-// second name is the first later row of the top tier that brings a card the first does not. Mutant U9 (the first two, as before)
-test("the stored line's second name brings a card the first does not", () => {
+// THE EMAIL'S TWO NAMES ARE TWO SETS OF CARDS (#498's reader, F3), and THE SAME PROGRESS STORES THE SAME LINE whether or not a
+// deck has loaded (round 2, R2-1). This test LOADS cards (a spec that builds ids the way the app does cannot see a difference the
+// app makes, §6.3): the line with no deck loaded, with the top tier's decks loaded, and with one of them loaded must agree, and the
+// second name must bring a card the first does not by the LOADED cards. Mutants U9 (the first two names, as before) and U11 (a
+// deck's grades counted as its cards before it loads: one stale grade made two devices store different lines)
+const loadDeck = (a, k) => { const f = resolve(DIR, "flashcards", a.qhash(k) + ".json"); if (!existsSync(f)) return false;
+  const j = JSON.parse(readFileSync(f, "utf8")); a.flashcards.decks[k].cards = (j[k] || j).cards; a._flowScoreCache = null; return true; };
+const lineOf = (a) => { const w = a.weakSpots(); return [w.n, w.word, ...w.top]; };
+test("the stored line's second name brings a card the first does not, and loading a deck never changes the line", () => {
   let two = 0, one = 0;
   for (const frame of ["gi", "nogi"]) for (const [name, rec, startFrom] of weakCases(frame)) {
-    const a = app(frame, rec); if (startFrom) a.set("startFrom", startFrom);
-    const w = a.weakSpots(), at = `${frame} ${name}`, decks = a.flashcards.decks;
-    const ids = (k) => new Set([...(a._sharedQ || [])].filter(([, ks]) => ks.includes(k)).map(([q]) => q).concat(Object.keys(a.srs[k] || {})));
-    if (w.top.length === 2) {
-      const A = ids(w.top[0]), Bq = ids(w.top[1]);
-      assert.ok(a._deckCardCount(decks[w.top[1]]) > Bq.size || [...Bq].some((q) => !A.has(q)), `${at}: ${w.top[1]} brings a card ${w.top[0]} does not`);
+    const mk = () => { const a = app(frame, rec); if (startFrom) a.set("startFrom", startFrom); return a; };
+    const cold = mk(), want = lineOf(cold), head = cold.weakSpots().tiers[0].keys.slice(0, 6), at = `${frame} ${name}`;
+    const warm = mk(); for (const k of head) loadDeck(warm, k);
+    assert.deepEqual(lineOf(warm), want, `${at}: the top tier's decks loaded, the same line`);
+    const half = mk(); if (head[1]) loadDeck(half, head[1]);
+    assert.deepEqual(lineOf(half), want, `${at}: one of them loaded, the same line`);
+    if (want.length === 4) {
+      const ids = (k) => new Set(warm._cardsOf(warm.flashcards.decks[k]).filter((c) => c.q).map((c) => warm.cardKey(c)));
+      const A = ids(want[2]); assert.ok([...ids(want[3])].some((q) => !A.has(q)), `${at}: ${want[3]} brings a card ${want[2]} does not (loaded)`);
       two++;
     } else one++;
   }
   // the new player's top tier is Side Control's two seats, one set of cards: the line names one
-  const fresh = app("gi").weakSpots();
-  assert.deepEqual([fresh.n, fresh.word, ...fresh.top], [2, "leaking", "Side Control|Top"], "the new player's line");
+  assert.deepEqual(lineOf(app("gi")), [2, "leaking", "Side Control|Top"], "the new player's line");
+  // a stale grade (a card the deck no longer holds, kept on purpose) on Side Control's bottom seat changes nothing, loaded or not
+  for (const frame of ["gi", "nogi"]) {
+    const mk = () => { const a = app(frame), day = a._epochDay(); a.srs = { "Side Control|Bottom": { deadbeef: [day + 2, 3, day - 1] } }; return a; };
+    const lines = [mk(), mk(), mk()]; loadDeck(lines[1], "Side Control|Top"); loadDeck(lines[2], "Side Control|Top"); loadDeck(lines[2], "Side Control|Bottom");
+    for (const a of lines) assert.deepEqual(lineOf(a), [2, "leaking", "Side Control|Top"], `${frame}: a stale grade, decks loaded or not`);
+  }
   assert.ok(two > 0 && one > 0, `both kinds seen (${two} with two names, ${one} with one)`);
 });
 // "MORE NEW CARDS" ON THE WORTH PLAN lists a deck only for cards no earlier row brought (gameplan.src.js, the worth builder; U7

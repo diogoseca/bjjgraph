@@ -23947,13 +23947,17 @@ tests/flow.test.mjs: one row per node; a shortlist of 0. Mutants U1–U6 each re
 **The independent reader's fixes (FIX FIRST on #498).**
 - F1: with the shortlist honoured, the list ended at the 40% cut. It was EMPTY when one deck held over 40% of what was left to
   gain (dev 1 row / 1 place / 1 plan row → 0 / 0 / 0), and a near-master fell from 8 places to 2. Fix: a listing `depth`
-  (default 40) apart from the exact re-solves. Every edge player now holds at least dev's counts, and the seven players' tiers,
-  places and line are unchanged; the guard player's list grows 28 → 39 rows. Test: the edge players against DEV's frozen counts,
-  both rulesets. Mutant U8 is killed.
+  (default 40) apart from the exact re-solves. Every edge player holds at least dev's counts; F1 leaves the seven players' tiers,
+  places and lines as they were (the guard player's list grows 28 → 39 rows). F3 below then changes five of their lines. Test: the
+  edge players, floors derived from the corpus (dev's first 40 rows), both rulesets. Mutant U8 is killed.
 - F2: "all 133 places share every card" was measured before cards load. Loaded: 13 of 133; the rest share 2 of about 10.
   Corrected here and in the comment; the code was right.
 - F3: the email line's second name is the first later row of the top tier that brings a card the first does not. The shape
-  `[n, word, key, key]` is kept; a new player's line names Side Control top alone. Mutant U9 is killed.
+  `[n, word, key, key]` is kept. It changes the second name for five of the seven players (new, one card, white, returning, white
+  belt): a new player's line names Side Control top alone, a white player's Half Guard bottom and Closed Guard top. Mutant U9 is killed.
+- Round 2, R2-1: before a deck loaded, a grade of a card it no longer holds counted as one of its cards, so the same progress
+  stored two lines on two devices. A deck's cards are now read only from the manifest (shared ids and `n`). The test loads cards
+  and requires one line loaded or not. Mutant U11 is killed.
 - The worth builder's "More new cards" dedupe survived every unit; a test now kills it (U10).
 
 **Bytes.** Eager −105 B gzip on dev v1.350.0 (397,767 → 397,662; the same −105 on v1.346.0). Deferred +48 B raw (gameplan.js); the ceiling to 581,621 B in its own commit (U207 a).
