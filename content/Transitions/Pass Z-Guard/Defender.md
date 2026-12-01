@@ -158,16 +158,6 @@ description: "Complete defensive guide against the Z-Guard pass. Recognition cue
       "embedUrl": "https://www.youtube.com/embed/j2Yo87312cg?start=165",
       "url": "https://www.youtube.com/watch?v=j2Yo87312cg",
       "duration": "PT765S"
-    },
-    {
-      "@type": "VideoObject",
-      "position": 2,
-      "name": "Knee Shield Guard Retention Concepts | BJJ",
-      "description": "Pass Z-Guard (Defender) film study: Knee Shield Guard Retention Concepts | BJJ.",
-      "thumbnailUrl": "https://i.ytimg.com/vi/aL8RfesQL5k/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/aL8RfesQL5k",
-      "url": "https://www.youtube.com/watch?v=aL8RfesQL5k",
-      "duration": "PT254S"
     }
   ]
 }
@@ -198,14 +188,6 @@ As the defender against the Z-Guard pass, your primary objective is maintaining 
 ![](https://www.youtube.com/watch?v=j2Yo87312cg&start=165)
 
 <p class="clip-credit"><strong>Z Guard Fundamentals</strong> · 12:45 · <a href="https://www.youtube.com/watch?v=j2Yo87312cg&t=165s" rel="noopener">Watch on YouTube from 2:45</a></p>
-
-</div>
-
-<div class="film-clip">
-
-![](https://www.youtube.com/watch?v=aL8RfesQL5k)
-
-<p class="clip-credit"><strong>Knee Shield Guard Retention Concepts | BJJ</strong> · 4:14 · <a href="https://www.youtube.com/watch?v=aL8RfesQL5k" rel="noopener">Watch on YouTube</a></p>
 
 </div>
 

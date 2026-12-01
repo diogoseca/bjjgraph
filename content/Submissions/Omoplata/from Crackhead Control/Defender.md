@@ -148,16 +148,6 @@ description: "Recognize Omoplata from Crackhead Control and interrupt its requir
     {
       "@type": "VideoObject",
       "position": 2,
-      "name": "Omoplata escape, jump over",
-      "description": "Omoplata from Crackhead Control (Defender) film study: Omoplata escape, jump over.",
-      "thumbnailUrl": "https://i.ytimg.com/vi/_2dhd21ffbc/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/_2dhd21ffbc",
-      "url": "https://www.youtube.com/watch?v=_2dhd21ffbc",
-      "duration": "PT7S"
-    },
-    {
-      "@type": "VideoObject",
-      "position": 3,
       "name": "\ud83d\udcaf BEST WAY to ESCAPE THE OMOPLATA Shoulder Lock",
       "description": "Omoplata from Crackhead Control (Defender) film study: \ud83d\udcaf BEST WAY to ESCAPE THE OMOPLATA Shoulder Lock.",
       "thumbnailUrl": "https://i.ytimg.com/vi/ocIHY3jBYIQ/hqdefault.jpg",
@@ -197,14 +187,6 @@ Practice cooperatively with controlled movement. Stop at any tap, verbal signal,
 ![](https://www.youtube.com/watch?v=Sv1KP-8IQvI)
 
 <p class="clip-credit"><strong>Omoplata Defense: Stacking and Takroll</strong> · 2:37 · <a href="https://www.youtube.com/watch?v=Sv1KP-8IQvI" rel="noopener">Watch on YouTube</a></p>
-
-</div>
-
-<div class="film-clip">
-
-![](https://www.youtube.com/watch?v=_2dhd21ffbc)
-
-<p class="clip-credit"><strong>Omoplata escape, jump over</strong> · 0:07 · <a href="https://www.youtube.com/watch?v=_2dhd21ffbc" rel="noopener">Watch on YouTube</a></p>
 
 </div>
 

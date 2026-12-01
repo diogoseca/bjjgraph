@@ -192,16 +192,6 @@ description: "How to execute Deep Half Entry in BJJ. Attacking perspective with 
       "embedUrl": "https://www.youtube.com/embed/i_GRH8pQgU8?start=17",
       "url": "https://www.youtube.com/watch?v=i_GRH8pQgU8",
       "duration": "PT354S"
-    },
-    {
-      "@type": "VideoObject",
-      "position": 2,
-      "name": "Deep Half Guard Entry",
-      "description": "Deep Half Entry (Attacker) film study: Deep Half Guard Entry.",
-      "thumbnailUrl": "https://i.ytimg.com/vi/jRGAYd6UngU/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/jRGAYd6UngU",
-      "url": "https://www.youtube.com/watch?v=jRGAYd6UngU",
-      "duration": "PT157S"
     }
   ]
 }
@@ -232,14 +222,6 @@ The Deep Half Entry from the attacker's perspective is about converting a defens
 ![](https://www.youtube.com/watch?v=i_GRH8pQgU8&start=17)
 
 <p class="clip-credit"><strong>Deep Half Guard Entry from Knee Cut Defence</strong> · 5:54 · <a href="https://www.youtube.com/watch?v=i_GRH8pQgU8&t=17s" rel="noopener">Watch on YouTube from 0:17</a></p>
-
-</div>
-
-<div class="film-clip">
-
-![](https://www.youtube.com/watch?v=jRGAYd6UngU)
-
-<p class="clip-credit"><strong>Deep Half Guard Entry</strong> · 2:37 · <a href="https://www.youtube.com/watch?v=jRGAYd6UngU" rel="noopener">Watch on YouTube</a></p>
 
 </div>
 

@@ -170,16 +170,6 @@ description: "Learn to defend the Arm Triangle from Twister Side Control. Recogn
     {
       "@type": "VideoObject",
       "position": 2,
-      "name": "The Fastest Escape Out Of The Arm Triangle",
-      "description": "Arm Triangle from Twister Side Control (Defender) film study: The Fastest Escape Out Of The Arm Triangle.",
-      "thumbnailUrl": "https://i.ytimg.com/vi/D2vkZGTD78I/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/D2vkZGTD78I",
-      "url": "https://www.youtube.com/watch?v=D2vkZGTD78I",
-      "duration": "PT31S"
-    },
-    {
-      "@type": "VideoObject",
-      "position": 3,
       "name": "3 Arm Triangle Choke Defenses - From Prevention To Late Defense",
       "description": "Arm Triangle from Twister Side Control (Defender) film study: 3 Arm Triangle Choke Defenses - From Prevention To Late Defense.",
       "thumbnailUrl": "https://i.ytimg.com/vi/Fx6qjR6a_xE/hqdefault.jpg",
@@ -217,14 +207,6 @@ Defending the Arm Triangle from Twister Side Control requires recognizing the cr
 ![](https://www.youtube.com/watch?v=3nbeNMmvF-c&start=66)
 
 <p class="clip-credit"><strong>How to Defend: Head-Arm Triangle Choke</strong> · 6:45 · <a href="https://www.youtube.com/watch?v=3nbeNMmvF-c&t=66s" rel="noopener">Watch on YouTube from 1:06</a></p>
-
-</div>
-
-<div class="film-clip">
-
-![](https://www.youtube.com/watch?v=D2vkZGTD78I)
-
-<p class="clip-credit"><strong>The Fastest Escape Out Of The Arm Triangle</strong> · 0:31 · <a href="https://www.youtube.com/watch?v=D2vkZGTD78I" rel="noopener">Watch on YouTube</a></p>
 
 </div>
 

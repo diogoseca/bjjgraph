@@ -164,16 +164,6 @@ description: "Defend against the kneebar from kneebar control position. Recognit
     {
       "@type": "VideoObject",
       "position": 2,
-      "name": "Kneebar Escape",
-      "description": "Kneebar from Kneebar Control (Defender) film study: Kneebar Escape.",
-      "thumbnailUrl": "https://i.ytimg.com/vi/3zJthP57wXw/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/3zJthP57wXw",
-      "url": "https://www.youtube.com/watch?v=3zJthP57wXw",
-      "duration": "PT73S"
-    },
-    {
-      "@type": "VideoObject",
-      "position": 3,
       "name": "Defending Kneebar To Toe Hold",
       "description": "Kneebar from Kneebar Control (Defender) film study: Defending Kneebar To Toe Hold.",
       "thumbnailUrl": "https://i.ytimg.com/vi/hze1WyTvkzA/hqdefault.jpg",
@@ -211,14 +201,6 @@ Defending against the kneebar from kneebar control demands immediate recognition
 ![](https://www.youtube.com/watch?v=dnvVsPGHGtY)
 
 <p class="clip-credit"><strong>Knee bar defense fundamental #bjj #jiujitsu #brazilianjiujitsu #kneebar</strong> · 0:39 · <a href="https://www.youtube.com/watch?v=dnvVsPGHGtY" rel="noopener">Watch on YouTube</a></p>
-
-</div>
-
-<div class="film-clip">
-
-![](https://www.youtube.com/watch?v=3zJthP57wXw)
-
-<p class="clip-credit"><strong>Kneebar Escape</strong> · 1:13 · <a href="https://www.youtube.com/watch?v=3zJthP57wXw" rel="noopener">Watch on YouTube</a></p>
 
 </div>
 

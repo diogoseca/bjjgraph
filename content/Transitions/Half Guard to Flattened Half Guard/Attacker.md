@@ -192,16 +192,6 @@ description: "Master the half guard flattening technique to neutralize bottom pl
       "embedUrl": "https://www.youtube.com/embed/y9MAxM0jRzw?start=137",
       "url": "https://www.youtube.com/watch?v=y9MAxM0jRzw",
       "duration": "PT533S"
-    },
-    {
-      "@type": "VideoObject",
-      "position": 2,
-      "name": "Shallow Cross Face",
-      "description": "Half Guard to Flattened Half Guard (Attacker) film study: Shallow Cross Face.",
-      "thumbnailUrl": "https://i.ytimg.com/vi/PTe4-NhLXf8/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/PTe4-NhLXf8",
-      "url": "https://www.youtube.com/watch?v=PTe4-NhLXf8",
-      "duration": "PT23S"
     }
   ]
 }
@@ -232,14 +222,6 @@ As the top player in half guard, your ability to systematically flatten your opp
 ![](https://www.youtube.com/watch?v=y9MAxM0jRzw&start=137)
 
 <p class="clip-credit"><strong>No Gi Half Guard Passing - 2 Methods to Flatten out your Opponent…</strong> · 8:53 · <a href="https://www.youtube.com/watch?v=y9MAxM0jRzw&t=137s" rel="noopener">Watch on YouTube from 2:17</a></p>
-
-</div>
-
-<div class="film-clip">
-
-![](https://www.youtube.com/watch?v=PTe4-NhLXf8)
-
-<p class="clip-credit"><strong>Shallow Cross Face</strong> · 0:23 · <a href="https://www.youtube.com/watch?v=PTe4-NhLXf8" rel="noopener">Watch on YouTube</a></p>
 
 </div>
 

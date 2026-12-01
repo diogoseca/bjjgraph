@@ -198,16 +198,6 @@ description: "Master the hand fight from seat belt back control bottom position.
       "embedUrl": "https://www.youtube.com/embed/Wga4PfuShEg",
       "url": "https://www.youtube.com/watch?v=Wga4PfuShEg",
       "duration": "PT114S"
-    },
-    {
-      "@type": "VideoObject",
-      "position": 2,
-      "name": "How to dismantle \"the seatbelt\" when someone takes your back",
-      "description": "Hand Fight from Seat Belt Control (Attacker) film study: How to dismantle \"the seatbelt\" when someone takes your back.",
-      "thumbnailUrl": "https://i.ytimg.com/vi/pUHtK1Apo3Q/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/pUHtK1Apo3Q",
-      "url": "https://www.youtube.com/watch?v=pUHtK1Apo3Q",
-      "duration": "PT149S"
     }
   ]
 }
@@ -238,14 +228,6 @@ The hand fight from seat belt back control is the bottom player's most essential
 ![](https://www.youtube.com/watch?v=Wga4PfuShEg)
 
 <p class="clip-credit"><strong>Back Control (Defending) Seatbelt Grip</strong> · 1:54 · <a href="https://www.youtube.com/watch?v=Wga4PfuShEg" rel="noopener">Watch on YouTube</a></p>
-
-</div>
-
-<div class="film-clip">
-
-![](https://www.youtube.com/watch?v=pUHtK1Apo3Q)
-
-<p class="clip-credit"><strong>How to dismantle &#34;the seatbelt&#34; when someone takes your back</strong> · 2:29 · <a href="https://www.youtube.com/watch?v=pUHtK1Apo3Q" rel="noopener">Watch on YouTube</a></p>
 
 </div>
 

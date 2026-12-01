@@ -52,16 +52,6 @@ description: "Master the arm drag from clinch bottom in BJJ. Complete guide to g
       "embedUrl": "https://www.youtube.com/embed/KcCBtWfmKZY",
       "url": "https://www.youtube.com/watch?v=KcCBtWfmKZY",
       "duration": "PT72S"
-    },
-    {
-      "@type": "VideoObject",
-      "position": 2,
-      "name": "Arm Drag to Rear Clinch",
-      "description": "Arm Drag from Clinch Bottom film study: Arm Drag to Rear Clinch.",
-      "thumbnailUrl": "https://i.ytimg.com/vi/rc36jRToKOk/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/rc36jRToKOk",
-      "url": "https://www.youtube.com/watch?v=rc36jRToKOk",
-      "duration": "PT30S"
     }
   ]
 }
@@ -118,14 +108,6 @@ In competitive BJJ and submission grappling, the arm drag from clinch serves as 
 ![](https://www.youtube.com/watch?v=KcCBtWfmKZY)
 
 <p class="clip-credit"><strong>Clinch Arm Drag to the Back</strong> · 1:12 · <a href="https://www.youtube.com/watch?v=KcCBtWfmKZY" rel="noopener">Watch on YouTube</a></p>
-
-</div>
-
-<div class="film-clip">
-
-![](https://www.youtube.com/watch?v=rc36jRToKOk)
-
-<p class="clip-credit"><strong>Arm Drag to Rear Clinch</strong> · 0:30 · <a href="https://www.youtube.com/watch?v=rc36jRToKOk" rel="noopener">Watch on YouTube</a></p>
 
 </div>
 

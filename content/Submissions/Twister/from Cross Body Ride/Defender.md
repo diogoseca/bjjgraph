@@ -166,16 +166,6 @@ description: "Defend against the Twister from Cross Body Ride with recognition c
       "embedUrl": "https://www.youtube.com/embed/oNCcwLYDM_g?start=72",
       "url": "https://www.youtube.com/watch?v=oNCcwLYDM_g",
       "duration": "PT201S"
-    },
-    {
-      "@type": "VideoObject",
-      "position": 2,
-      "name": "Escape and counter the Twister!",
-      "description": "Twister from Cross Body Ride (Defender) film study: Escape and counter the Twister!.",
-      "thumbnailUrl": "https://i.ytimg.com/vi/Va1YNgx2E6M/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/Va1YNgx2E6M",
-      "url": "https://www.youtube.com/watch?v=Va1YNgx2E6M",
-      "duration": "PT165S"
     }
   ]
 }
@@ -207,14 +197,6 @@ Defending against the Twister from Cross Body Ride demands early recognition and
 ![](https://www.youtube.com/watch?v=oNCcwLYDM_g&start=72)
 
 <p class="clip-credit"><strong>Twister defense and escape breakdown</strong> · 3:21 · <a href="https://www.youtube.com/watch?v=oNCcwLYDM_g&t=72s" rel="noopener">Watch on YouTube from 1:12</a></p>
-
-</div>
-
-<div class="film-clip">
-
-![](https://www.youtube.com/watch?v=Va1YNgx2E6M)
-
-<p class="clip-credit"><strong>Escape and counter the Twister!</strong> · 2:45 · <a href="https://www.youtube.com/watch?v=Va1YNgx2E6M" rel="noopener">Watch on YouTube</a></p>
 
 </div>
 

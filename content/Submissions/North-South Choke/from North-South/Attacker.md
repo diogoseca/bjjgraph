@@ -192,16 +192,6 @@ description: "Learn to attack with the North-South Choke from North-South. Step-
       "embedUrl": "https://www.youtube.com/embed/2YiwcA6bCPg?start=33",
       "url": "https://www.youtube.com/watch?v=2YiwcA6bCPg",
       "duration": "PT257S"
-    },
-    {
-      "@type": "VideoObject",
-      "position": 2,
-      "name": "North South Choke \ud83e\udded\ud83e\udded\ud83e\udded",
-      "description": "North-South Choke from North-South (Attacker) film study: North South Choke \ud83e\udded\ud83e\udded\ud83e\udded.",
-      "thumbnailUrl": "https://i.ytimg.com/vi/u0sMEQrZemE/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/u0sMEQrZemE",
-      "url": "https://www.youtube.com/watch?v=u0sMEQrZemE",
-      "duration": "PT75S"
     }
   ]
 }
@@ -233,14 +223,6 @@ Attacking with the North-South Choke from the standard North-South position leve
 ![](https://www.youtube.com/watch?v=2YiwcA6bCPg&start=33)
 
 <p class="clip-credit"><strong>North-South Choke from a Kimura Set-Up</strong> · 4:17 · <a href="https://www.youtube.com/watch?v=2YiwcA6bCPg&t=33s" rel="noopener">Watch on YouTube from 0:33</a></p>
-
-</div>
-
-<div class="film-clip">
-
-![](https://www.youtube.com/watch?v=u0sMEQrZemE)
-
-<p class="clip-credit"><strong>North South Choke 🧭🧭🧭</strong> · 1:15 · <a href="https://www.youtube.com/watch?v=u0sMEQrZemE" rel="noopener">Watch on YouTube</a></p>
 
 </div>
 
