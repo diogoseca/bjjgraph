@@ -1,4 +1,4 @@
-// METER1 (v1.309.0): the monthly allowance of new pages (neural/src/meter.src.js; the wall is the deferred reader's). These pin
+// METER1 (v1.322.0): the monthly allowance of new pages (neural/src/meter.src.js; the wall is the deferred reader's). These pin
 // the parts a journey reaches slowly or not at all:
 //   1. the config: built OFF, the owner's 30, roll landings free, the quiet count from the 21st, "Keep playing" the one action;
 //   2. the month is the app's own day, read as the device's local date, at every edge of a month and a year;

@@ -9,7 +9,7 @@ import { readFileSync } from "node:fs";
 import { knowledgeSource } from "./_knowledge_profile_harness.mjs";
 
 const appSource = readFileSync(new URL("../neural/src/app.src.jsx", import.meta.url), "utf8");
-// METER1 (v1.309.0): reader.src.js imports the meter module, which imports the deck-name helper. `new Function` takes no import,
+// METER1 (v1.322.0): reader.src.js imports the meter module, which imports the deck-name helper. `new Function` takes no import,
 // so the three are inlined here in import order, their import lines removed (the bundle does the same joining).
 const readerSource = ["../neural/src/wire-keys.src.js", "../neural/src/meter.src.js", "../neural/src/reader.src.js"]
   .map((p) => readFileSync(new URL(p, import.meta.url), "utf8").replace(/^import .*$/gm, "")).join("\n");

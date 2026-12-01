@@ -2,7 +2,7 @@ import { expect, test, type Page } from "@playwright/test"
 import { journey } from "../dsl"
 
 /**
- * METER1 (v1.309.0): the monthly allowance of new pages (neural/src/meter.src.js says what counts and why; the wall is the
+ * METER1 (v1.322.0): the monthly allowance of new pages (neural/src/meter.src.js says what counts and why; the wall is the
  * deferred reader's, `meter`, `wallUp`, `unwall` and `giveBack` in neural/src/reader.src.js). Built OFF: `NG_METER.on` is false,
  * and `?meter=on` turns it on for one visit, which is how every journey here turns it on.
  *
