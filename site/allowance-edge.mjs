@@ -1,4 +1,4 @@
-// THE MONTHLY ALLOWANCE OF NEW PAGES, HELD AT THE EDGE (v1.312.0). functions/_middleware.js wraps
+// THE MONTHLY ALLOWANCE OF NEW PAGES, HELD AT THE EDGE (v1.325.0). functions/_middleware.js wraps
 // the site's own middleware in it: `onRequest = withAllowance(withRedirects(table))`, so it sees
 // every request first and `next()` is site/agent-response.mjs exactly as before. It stays ONE
 // function (not a Pages middleware array) so tests/redirect_fallback_bundle.test.mjs still calls
