@@ -23289,6 +23289,14 @@ recalls all 20 perfectly reads 0.365 points lower in gi and 0.353 in no-gi (an u
 denominator; a stripe is 32 to 40). A held belt never drops (`belts.lvl` only rises); the Path (`prep`) and Mastered (`rec`)
 are per deck and do not move; deck mastery and the map's gold lose one card in at most 29 decks.
 
+**Tests the first ids exposed.** These are the first content ids, so the first `k` on the real wire. Four unit tests read the
+wire and matched a card by its question's hash where they meant its key: `rating.test.mjs` ("everything known reads exactly
+2000" read 0.99949; the live files' count was 2 short), `card_carry.test.mjs` (the due badge read 297 for 298) and
+`submission_mc_export_test.py` (its pre-D-321 legacy shape had no `id`, which graph.json carries since CARD1-S2). Each now
+asks `ngKnowledgeCardKey`, as the app does; with no id that is the same hash, so on an id-free wire they read as before.
+No assertion was loosened. The journeys that key cards by text: `answer-mode` skips a key it cannot match, `belt-row`
+derives its expected number from the record it seeds, and no other names one of the 21 keyed decks.
+
 **Payload.** Eager: the manifest's shared index, `_index.json` 19,090 → 18,616 B (gzip -9 5,252 → 5,012). Deck chunks −538 B,
 live files +132 B. The study bundles bake the manifest's hash, so four app rows move with the census at the capture.
 

@@ -35,8 +35,10 @@ ROLES = ('attacker', 'defender')
 
 
 def legacy_cards(cards):
-    """The pre-D-321 submission wire, including key order and the safety flag."""
+    """The pre-D-321 submission wire, including key order and the safety flag. A card's authored `id` rides between the
+    answer and the flag, as graph.json writes it since CARD1-S2 (`_qa_id`); the first content ids came with SHARE1, v1.318.0."""
     return [{'question': c.get('question', ''), 'answer': c.get('answer', ''),
+             **({'id': c['id']} if c.get('id') is not None else {}),
              'safetyCritical': c.get('safety_critical', False)} for c in cards]
 
 
