@@ -13,7 +13,8 @@ import { journey } from "../dsl"
  *     naming what › opens, and its press is ›; ≡ shows the list with what it held (the places' rows, Belt lessons, More new
  *     cards, Session details);
  *   · the card's node is the map's one look (`_lookAt`): the side the card asks about, named, lit (a computer: the drawer
- *     stands beside the map), framed inside the visible map; on a phone the camera goes there under the drawer;
+ *     stands beside the map), framed inside the visible map; on a phone the camera goes there under the drawer; the next
+ *     place's card moves it there; ≡ lets it go (no card is asked: the map holds no card's node);
  *   · a hover that settles is the same look: nothing at 200 ms, the orb at 600 ms, framed and lit; the pointer off the map
  *     for 0.7 s gives the look back to the asked card; and none of it touches the roll, the hand, the session or the article;
  *     over a running roll a resting pointer does nothing but name the orb, as before.
