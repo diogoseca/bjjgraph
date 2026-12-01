@@ -80,7 +80,7 @@ description: "How to execute the Knee Slice Pass in BJJ. Complete attacking guid
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the optimal angle for driving your knee during the knee slice pass?",
+      "name": "Knee Slice: what is the best angle to drive your knee?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Approximately 45 degrees from outside to inside. This diagonal angle maximizes forward pressure while efficiently cutting through the opponent's guard structure. A perpendicular angle stalls against defensive frames, while a parallel angle loses cutting power and allows guard recovery underneath."
@@ -96,7 +96,7 @@ description: "How to execute the Knee Slice Pass in BJJ. Complete attacking guid
     },
     {
       "@type": "Question",
-      "name": "Your opponent establishes a strong knee shield as you begin your knee slice. How do you adjust?",
+      "name": "Knee Slice, they get a strong knee shield: how do you adjust?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Do not force the slice through an established knee shield. Instead, choose from several options: smash the knee shield by driving your shoulder into their knee while maintaining far hip control, transition to a long step pass around the frame, switch to a backstep pass that avoids the shield entirely, or use the stalling moment to attack a kimura on their framing arm. Read their reaction and chain accordingly."
@@ -104,7 +104,7 @@ description: "How to execute the Knee Slice Pass in BJJ. Complete attacking guid
     },
     {
       "@type": "Question",
-      "name": "What combination of pressure points makes the knee slice pass most effective?",
+      "name": "Knee Slice: what mix of pressures makes the pass work best?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Four simultaneous pressures create the pass: forward hip drive, crossface, far-hip control, and the knee slicing diagonally across the thighs. The forward hip drive sends your center of mass through theirs, while head and shoulder crossface pressure on the far side pins their shoulder flat. Your trailing hand controls the far hip to prevent rotation, and the knee driving diagonally across their thighs creates a barrier. All four must work in concert."
@@ -120,7 +120,7 @@ description: "How to execute the Knee Slice Pass in BJJ. Complete attacking guid
     },
     {
       "@type": "Question",
-      "name": "Your opponent turns to their knees as you are mid-slice. What is the correct response?",
+      "name": "Knee Slice, they turn to their knees mid-pass: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately transition from passing to back-taking. As they turn, swim your arm under their far armpit and secure a seatbelt grip. Follow their rotation rather than fighting it, then establish hooks for back control or perform a mat return to flatten them back down. Their turn exposes the back, which is a higher-value position than the side control you were pursuing."

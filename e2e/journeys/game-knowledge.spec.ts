@@ -36,9 +36,9 @@ const soloDeck = async (page: any) => {
     app._stageVer = (app._stageVer || 0) + 1;
     const cold = app.gameScore();
     const cards = app.flashcards.decks[key].cards;
-    for (const card of cards) app._bumpStage(key, card.q, 2, 2);
+    for (const card of cards) app._bumpStage(key, card, 2, 2);
     const recognised = app.gameScore();
-    for (const card of cards) app._bumpStage(key, card.q, 1);
+    for (const card of cards) app._bumpStage(key, card, 1);
     const recalled = app.gameScore();
     return { key, cold, recognised, recalled };
   });
@@ -159,7 +159,7 @@ test.describe("Game Knowledge", () => {
     const lower = await page.evaluate((deckKey) => {
       const app = (window as any).__neural;
       for (const card of app.flashcards.decks[deckKey].cards) {
-        app._bumpStage(deckKey, card.q, -1);
+        app._bumpStage(deckKey, card, -1);
       }
       return app.gameScore();
     }, key);
@@ -194,7 +194,7 @@ test.describe("Game Knowledge", () => {
       const app = (window as any).__neural;
       await app.hydrateDeck(key);
       for (const card of app._cardsOf(app.flashcards.decks[key]) || []) {
-        app._bumpStage(key, card.q, 3, 3);
+        app._bumpStage(key, card, 3, 3);
       }
       app._practiceCorridor(); // Master the game's corridor repaints (the Path's renderExplorer until v1.287.0)
     }, deckKey);

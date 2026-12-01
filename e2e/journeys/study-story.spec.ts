@@ -64,8 +64,8 @@ test("White Challenge study story: lesson → MC → recall → checkpoint → e
     const a = (window as any).__neural;
     for (const c of a.deck || [])
       if (a.mcClip(c.a)) {
-        a.presentCard(a.qhash(c.q));
-        return a.qhash(c.q);
+        a.presentCard(a.cardKey(c));
+        return a.cardKey(c);
       }
     return null;
   });

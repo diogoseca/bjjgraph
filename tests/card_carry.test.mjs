@@ -259,7 +259,7 @@ test("5. an untouched guest: nothing fetched, nothing written, no try counted", 
 
 test("5b. a record from before the rewrite with no reworded card: one fetch, nothing carried, nothing written, never again", async () => {
   const card = CARDS[DECK].cards.find((c) => !P.some(([, n]) => K(c) === n));
-  const rec = { stage: { [DECK]: { [H(card.q)]: 2 } }, srs: { [DECK]: { [H(card.q)]: [SEPT + 3, 3, SEPT] } } };
+  const rec = { stage: { [DECK]: { [K(card)]: 2 } }, srs: { [DECK]: { [K(card)]: [SEPT + 3, 3, SEPT] } } };
   const a = boot(rec);
   const r = await a._carryP;
   assert.deepEqual([r.status, r.rows], ["applied", 0]);

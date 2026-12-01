@@ -837,7 +837,7 @@
   },
   "flashcards_family": [
     {
-      "question": "What single mechanical principle makes every variation of mount dominant?",
+      "question": "Mount: what one mechanical idea makes every version dominant?",
       "answer": "Every mount variant places the top player's center of mass directly above the opponent's torso, so gravity does the controlling work instead of muscle. Because the bottom player must generate force upward against that entire load just to breathe or move their hips, the position drains their energy while the top player expends almost none. Whether it is low mount pinning the solar plexus, high mount riding the chest, or technical mount on the side, the constant is that the top player's weight sits above the base of support the bottom player has been denied. This gravitational asymmetry is why mount converts to submissions at a higher rate than almost any other position and why it is scored so heavily.",
       "distractors": {
         "plausible": [
@@ -848,10 +848,11 @@
           "Leaning back on your hands"
         ]
       },
-      "answer_line": "Weight stacked over torso"
+      "answer_line": "Weight stacked over torso",
+      "id": "d90695ea"
     },
     {
-      "question": "Why do the upa and elbow escape stay available to the bottom player in every mount variation?",
+      "question": "Mount: what keeps the upa and elbow escape open in every variation?",
       "answer": "No matter which mount variant is applied, the bottom player keeps their hips and their legs, and those are the two engines of mount escape. The upa (bridge-and-roll) exploits the top player's forward weight by trapping an arm and same-side leg and rolling them over their compromised base, while the elbow (knee) escape uses hip movement to reinsert a knee shield and recover guard. Because these two escapes attack the position from opposite directions, they form a dilemma for the top player that mirrors the submission dilemma imposed from above. This is why mount is never a static pin: the top player must continually neutralize bridge and shrimp even as they attack.",
       "answer_line": "Hips and legs stay free",
       "distractors": {
@@ -862,10 +863,11 @@
         "trap": [
           "Turning belly-down to escape"
         ]
-      }
+      },
+      "id": "cd7c1697"
     },
     {
-      "question": "How does the weight-distribution tradeoff govern the choice between mount variations?",
+      "question": "Mount variations: what is the trade-off in how high you sit?",
       "answer": "Every mount variation resolves the same tension between stability and submission access by sliding the top player's hips along the bottom player's body. Sitting lower and wider (toward the hips) maximizes base and control but keeps the arms and neck out of reach, while riding higher toward the armpits or shifting to an asymmetric platform surrenders base in exchange for direct access to arms and collar. There is no free lunch: each step toward finishing leverage is a step away from positional security. Skilled mounted players understand this exchange rate and only advance to a less stable variant once the bottom player's reactions have created the opening that pays for the lost stability.",
       "answer_line": "Higher position, less base",
       "distractors": {
@@ -876,10 +878,11 @@
         "trap": [
           "Always ride as high as possible"
         ]
-      }
+      },
+      "id": "ca30543a"
     },
     {
-      "question": "Why is the bottom player's defensive movement the top player's main attack source in mount?",
+      "question": "Mount, top: where do your attacks mainly come from?",
       "answer": "Mount is so oppressive statically that the bottom player is forced to move, and every defensive movement opens a specific offensive avenue for the top player. Extending an arm to push away invites the armbar or shoulder lock, bringing hands to the neck to defend a choke straightens the arms for isolation, and turning to the side to escape exposes the back for technical mount and the back take. This reactive dynamic is universal to the family because it stems from the position's core asymmetry: the top player can afford to wait while the bottom player cannot. Effective mount offense therefore reads and channels the escape rather than forcing a predetermined submission.",
       "answer_line": "Escape attempts open attacks",
       "distractors": {
@@ -890,7 +893,8 @@
         "trap": [
           "Forcing a submission early"
         ]
-      }
+      },
+      "id": "355ce85e"
     },
     {
       "question": "What escape priority order must the bottom player follow in any mount variation?",
@@ -951,7 +955,7 @@
       "answer_line": "Knee each side, hips centered"
     },
     {
-      "question": "Why is hip control the central battle that determines who dictates a Mount exchange?",
+      "question": "Mount: what mainly decides who controls the exchange?",
       "answer": "Whoever governs the connection between the two sets of hips controls the position. The top player pins by driving their hips low and heavy into the opponent's abdomen, flattening the bottom player's hips to the mat and stripping away the leverage needed to bridge or shrimp. The bottom player, conversely, must free their own hips to create the angle and space required for any escape. Because escape mechanics and retention mechanics both route through hip mobility, the exchange is fundamentally a contest over whose hips can move, which is why both roles orient their entire game around hip positioning rather than the arms.",
       "answer_line": "Hip connection decides control",
       "distractors": {
@@ -962,10 +966,11 @@
         "trap": [
           "Top sits tall, weight off them"
         ]
-      }
+      },
+      "id": "22ef3309"
     },
     {
-      "question": "How does riding higher up the torso in mount trade stability for submission access?",
+      "question": "Mount: what do you gain and lose by riding higher up their torso?",
       "answer": "Mount is not a single fixed height but a sliding scale along the opponent's torso. Low mount, with the top player's hips near the opponent's belt line and feet often grapevined, maximizes base and control but keeps the arms and neck out of easy reach. High mount, with knees driven up toward the armpits, pins the arms above the shoulder line and opens direct submission access, but sacrifices base and becomes easier to bridge against. Every vertical inch trades positional security for finishing leverage, so both players read the current height to know whether control or submission danger is the dominant factor in that moment.",
       "answer_line": "Higher = attacks, less base",
       "distractors": {
@@ -976,10 +981,11 @@
         "trap": [
           "Always climb to high mount"
         ]
-      }
+      },
+      "id": "90d5581c"
     },
     {
-      "question": "What role does the bottom player's bridging and framing play in the shared dynamics of Mount?",
+      "question": "Mount, bottom: what do your bridge and your frames each do?",
       "answer": "Bridging and framing are the bottom player's two levers for injecting instability into Mount, and the top player's entire retention game answers them. A bridge lifts and displaces the top player's base, momentarily unstacking the vertical weight, while frames wedge skeletal structure between the two torsos to create incremental space. These forces are why the position is dynamic rather than static: the top player must continuously re-center over the bridge and collapse the frames, and the bottom player must chain small displacements together. The interplay of bridge, frame, and re-center is the shared rhythm that defines active Mount for both roles.",
       "distractors": {
         "plausible": [
@@ -990,7 +996,8 @@
           "Pushing off opponent's face"
         ]
       },
-      "answer_line": "Bridge displaces, frames space"
+      "answer_line": "Bridge displaces, frames space",
+      "id": "60d5f832"
     },
     {
       "question": "How does Mount differ mechanically from side control and knee-on-belly?",

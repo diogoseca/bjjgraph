@@ -447,7 +447,9 @@ python3 scripts/rewrite_questions.py --verify-batch $B --base origin/dev
 ```
 
 A text held by cards with different answer lines is refused and listed in the batch: those are two facts under one key,
-split by hand, never reworded together.
+split by hand, never reworded together. The exception is a text reviewed as one fact said several ways: a row of
+`tests/artifacts/shared_questions.json` naming exactly its copies (the shared-question gate's list). It is one unit, and
+its new question must be answered by every copy's answer line, which the writer, the judge and the sheet all see.
 
 There is no universal 5–20-card bound. DUAL/SINGLE position role decks use 6–8 cards, technique roles
 have the minima listed above, and Principles use 6–20; Systems have no minimum. FAMILY position role decks are not

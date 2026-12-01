@@ -107,7 +107,7 @@ const DECKS = {};
 for (const k of ["Mount|Top", "Closed Guard|Bottom", "Armbar from Mount|Attacker", "Kimura from Mount|Attacker", "Side Control|Top", "Triangle Choke|Attacker"]) {
   DECKS[k] = { n: 4, cards: [0, 1, 2, 3].map((i) => ({ q: k + " — question " + i, a: "answer " + i })) };
 }
-const qh = (a, k, i) => a.qhash(DECKS[k].cards[i].q);
+const qh = (a, k, i) => a.cardKey(DECKS[k].cards[i]);
 function oldBlob(a) {
   const stage = {}, srs = {};
   const st = { "Mount|Top": [3, 3, 2, 1], "Closed Guard|Bottom": [3, 3, 3, 3], "Armbar from Mount|Attacker": [2, 1, 0, 0], "Kimura from Mount|Attacker": [4, 3, 3, 2], "Side Control|Top": [1, 0, 0, 0] };

@@ -349,7 +349,7 @@ for (const touch of [false, true]) {
       // already asks at another place (a question two decks share is asked once); a later visit asks what is left of it.
       const fr = await page.evaluate(() => {
         const a = (window as W).__neural, s = a._session, key = "Mount|Top", rows = s.plan.due.concat(s.plan.fresh)
-        const all = (a._cardsOf(a.flashcards.decks[key]) || []).map((c: W) => a.qhash(c.q) as string), mine = rows.filter((r: W) => r.key === key).flatMap((r: W) => r.questions as string[])
+        const all = (a._cardsOf(a.flashcards.decks[key]) || []).map((c: W) => a.cardKey(c) as string), mine = rows.filter((r: W) => r.key === key).flatMap((r: W) => r.questions as string[])
         const elsewhere = new Set(rows.filter((r: W) => r.key !== key).flatMap((r: W) => r.questions as string[]))
         return { whole: all.length, asked: mine.length, left: all.filter((q: string) => !mine.includes(q)), leftAskedElsewhere: all.filter((q: string) => !mine.includes(q) && elsewhere.has(q)),
           figure: (document.querySelector('[data-master-row="Mount|Top"] [data-master-prog]') as HTMLElement | null)?.textContent ?? null }

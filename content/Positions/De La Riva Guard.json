@@ -1024,7 +1024,7 @@
   },
   "flashcards_family": [
     {
-      "question": "How is the De La Riva hook a different control mechanism than a static frame-based guard?",
+      "question": "De La Riva hook: what sets it apart from a static frame?",
       "answer": "The De La Riva hook is a live, wrapped connection to the opponent's base whose tension can lengthen and shorten to actively steer their weight. Unlike a static frame that merely holds the opponent at distance, the hook wraps around the outside of the lead leg and pressures behind the knee, connecting the guard player directly to the opponent's base. Because the hook is wrapped rather than posted, the opponent's own base becomes the lever, so their attempts to step, stand, or drive forward feed off-balancing energy back into the sweep. Every De La Riva variant inherits this principle: the hook is an active steering wheel on the opponent's balance, not a wall.",
       "distractors": {
         "plausible": [
@@ -1035,10 +1035,11 @@
           "Post stiff frame and get stacked"
         ]
       },
-      "answer_line": "Live hook steers their base"
+      "answer_line": "Live hook steers their base",
+      "id": "b08cca08"
     },
     {
-      "question": "Why is the two-point connection of hook-plus-grip essential to every De La Riva variant?",
+      "question": "De La Riva: why is the two-point connection essential?",
       "answer": "A hook alone controls only the opponent's leg, allowing them to rotate their upper body, re-post their hands, and square up to smash the guard. Pairing the leg hook with a hand grip on a sleeve, collar, ankle, or pant creates a diagonal control line that simultaneously pins the base and disrupts the posture, so the opponent cannot align their hips and shoulders over their base. This two-point structure is what converts mere leg contact into genuine off-balancing power, because the grip prevents the opponent from recovering the posture they need to defend the sweep. Whether the hook is standard or reversed, losing either connection collapses the dilemma and lets the opponent begin passing.",
       "answer_line": "Hook plus grip breaks posture",
       "distractors": {
@@ -1049,10 +1050,11 @@
         "trap": [
           "Let go of sleeves, get smashed"
         ]
-      }
+      },
+      "id": "c4cbc259"
     },
     {
-      "question": "How does its dilemma-based reaction structure make De La Riva a system, not one sweep?",
+      "question": "De La Riva: what makes it a system rather than one sweep?",
       "answer": "De La Riva is a system because every reasonable defensive reaction opens a different pre-loaded attack, so it targets the opponent's decision itself. When the opponent drives forward, inversion and back-take entries open; when they stand tall or lean back, under-transitions to X-Guard and Single Leg X become available; when they strip grips, timing windows for direct sweeps appear. Because no single technique has to succeed, the guard player attacks the opponent's choice rather than any single limb. This reaction matrix is the strategic core shared by all variants, and reading which reaction is coming is what separates competent from dangerous De La Riva players.",
       "distractors": {
         "plausible": [
@@ -1063,10 +1065,11 @@
           "Commit to one plan, get passed"
         ]
       },
-      "answer_line": "Attacks reaction, not the limb"
+      "answer_line": "Attacks reaction, not the limb",
+      "id": "5a0c29c7"
     },
     {
-      "question": "Why does the De La Riva player constantly change angles instead of staying square to them?",
+      "question": "De La Riva: why keep changing angles instead of staying square?",
       "answer": "An angled, off-line hip position points the hook's force across the opponent's narrow base instead of into their strongest defensive posture. From a square, facing position the opponent can stack weight forward and smash, but from an angle their base becomes a narrow, tippable line. Constantly shifting the angle also keeps the opponent reactive and prevents them from settling into a stable passing platform. This is why every variant emphasizes mobile hips and shoulders slightly off the mat: the angle is the engine of the sweep, and a static angle is a defeated guard.",
       "distractors": {
         "plausible": [
@@ -1077,7 +1080,8 @@
           "Square up and get stacked flat"
         ]
       },
-      "answer_line": "Angle attacks their narrow base"
+      "answer_line": "Angle attacks their narrow base",
+      "id": "cd8ff020"
     },
     {
       "question": "What vulnerability does every De La Riva player accept for the hook's offensive power?",
@@ -1138,7 +1142,7 @@
       "answer_line": "Outside hook behind the knee"
     },
     {
-      "question": "How does the De La Riva hook generate off-balancing leverage on the top player?",
+      "question": "De La Riva: how does your hook knock the top player off balance?",
       "answer": "The hook pulls the trapped leg forward and inward from behind the knee while the ankle grip anchors it, loading the top player's base. This couples the trapped leg to the bottom player's core, so extending or retracting the hook directly loads or unloads the top player's base. Because the force is applied behind the knee at the end of a long lever, small hip movements translate into large disruptions of the top player's weight distribution. The top player is repeatedly pulled off their center of balance, which is the mechanical engine behind DLR's sweeps and entries.",
       "distractors": {
         "plausible": [
@@ -1149,10 +1153,11 @@
           "Sit flat and square your hips"
         ]
       },
-      "answer_line": "Hook pulls knee, loads their base"
+      "answer_line": "Hook pulls knee, loads their base",
+      "id": "44f74b66"
     },
     {
-      "question": "Why is the mid-range distance the critical battleground in De La Riva Guard?",
+      "question": "De La Riva: what distance should you fight to hold?",
       "answer": "DLR is mechanically strongest at mid-range, where the hook can wrap fully behind the knee and the arms can maintain their ankle and sleeve grips with tension. At this distance the hook-plus-grip system creates maximum sweeping leverage while still denying the top player a passing path. If the space collapses, the hook loses its wrap and the top player can smash and flatten the hips; if the space extends too far, the leg structure stretches thin and grips break. Both players therefore fight over this distance band, one trying to hold it and the other trying to escape it in either direction.",
       "answer_line": "Mid-range holds max sweep leverage",
       "distractors": {
@@ -1163,10 +1168,11 @@
         "trap": [
           "Let space collapse to smash"
         ]
-      }
+      },
+      "id": "a0309c43"
     },
     {
-      "question": "What role does the bottom player's non-hooking leg play in the shared dynamics of the position?",
+      "question": "De La Riva: what is the job of your non-hooking leg?",
       "answer": "The non-hooking leg manages distance and frames on the hip, knee, or bicep, protecting the hook and preserving the perpendicular angle. This second leg prevents the top player from closing space to smash the hook flat. It also serves as the pivot for angle changes, inversions, and transitions to X-Guard or Single Leg X. Control of this free leg is a central contest in the position, because whoever dictates it dictates whether distance and angle can be maintained or destroyed.",
       "distractors": {
         "plausible": [
@@ -1177,7 +1183,8 @@
           "Leave it loose on the mat"
         ]
       },
-      "answer_line": "Free leg frames and guards angle"
+      "answer_line": "Free leg frames and guards angle",
+      "id": "5fb7cc5f"
     },
     {
       "question": "Why is the perpendicular hip angle so important to how De La Riva Guard functions?",

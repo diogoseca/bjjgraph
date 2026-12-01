@@ -1068,7 +1068,7 @@
   },
   "flashcards_position": [
     {
-      "question": "What configuration distinguishes Combat Base from other kneeling guard-passing stances?",
+      "question": "Combat Base: what leg setup sets it apart from other kneeling passes?",
       "answer": "Combat Base is defined by an asymmetric stance in which one knee is posted on the mat while the opposite foot is planted flat, with the top player kneeling inside the bottom player's open guard. This deliberate asymmetry trades the pure lateral stability of a double-knee base for forward mobility, letting the top player circle, step, and drive pressure in one direction while staying low. The planted-foot knee is raised near the bottom player's hip, and the posted knee anchors the structure to the mat. It is the boundary state between merely being inside the guard and actively working to pass it.",
       "answer_line": "One knee posted, one foot planted",
       "distractors": {
@@ -1079,7 +1079,8 @@
         "trap": [
           "Chest pinned to their chest"
         ]
-      }
+      },
+      "id": "60a6c37f"
     },
     {
       "question": "Which three contact points form the triangulated base of Combat Base?",
