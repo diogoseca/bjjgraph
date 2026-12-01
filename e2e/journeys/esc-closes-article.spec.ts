@@ -15,7 +15,7 @@ import { journey } from "../dsl"
  * THE CLAIMS, by real keys and a real mouse on the real page (its article, its question and its videos are routed, not the
  * harness's empty ones; the video provider is the hermetic fixture of video-theater.spec.ts):
  *  1. One press per layer, top first: Esc with the video player open closes only the player; with the drawer open (the keys
- *     on one of its controls, not in its search field), only the drawer; then Esc closes the page whole. The address is the map's (`/`), pushed as a new entry; the app, its canvas and
+ *     out of its search field), only the drawer; then Esc closes the page whole. The address is the map's (`/`), pushed as a new entry; the app, its canvas and
  *     its drawing context are the SAME objects, the window was not reloaded and the app was not fetched again.
  *  2. The camera TRAVELS: on the frame after the press it has barely moved, half way through it is half way (in log width),
  *     and it comes to rest at the end with every node the map draws inside the visible map (below the top row, beside the
@@ -159,11 +159,12 @@ test.describe("Esc closes the open article, 1440x900", () => {
     await j.clickByMouse(".ng-logo", "the drawer button")
     await expect.poll(async () => { await frames(page, 100); return (await seen(page)).drawer }, { message: "premise: the drawer is open" }).toBe(true)
     // the logo hands a desktop's keys to the search field (`toggleExplorer`), where Esc is the field's (the search test below);
-    // Tab takes them to the drawer's next control, so this press is the drawer's rung alone, with no text field to guard the page
+    // Tab takes them out of the field (measured: to the page, a second Tab to the drawer's first row), so this press is the
+    // drawer's rung alone, with no text field to guard the page (mutant E2 survived without it)
     await page.keyboard.press("Tab")
     await frames(page, 100)
-    expect(await page.evaluate(() => { const t = document.activeElement as HTMLElement | null; return !!t && t !== document.body && !(t.tagName === "INPUT" || t.tagName === "TEXTAREA" || t.isContentEditable) }),
-      "premise: the keys are on a control of the drawer, not in a text field").toBe(true)
+    expect(await page.evaluate(() => { const t = document.activeElement as HTMLElement | null; return !!t && !(t.tagName === "INPUT" || t.tagName === "TEXTAREA" || t.isContentEditable) }),
+      "premise: the keys are out of the search field").toBe(true)
     await page.keyboard.press("Escape")
     await frames(page, 300)
     s = await seen(page)
