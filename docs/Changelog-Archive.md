@@ -23778,7 +23778,7 @@ Re-judged: all 866 final texts "same".
 - the judge: 39 calls, 371,551 + 171,449 + 64,746, $4.30;
 - the seat's own reading is not counted here.
 
-## v1.3XX.0 (version given at capture) — 996 more questions, shorter and clearer, every card's progress kept (WORD1 B3; the owner's U238 a, 1 Dec 2026)
+## v1.348.0 — 996 more questions, shorter and clearer, every card's progress kept (WORD1 B3; the owner's U238 a, 1 Dec 2026)
 
 **What a player sees:** the next 996 most-met long questions (ranks 1,001 to 2,000 by the rating's weight; 996 cards,
 13.0% of card traffic), reworded under the owner's card style (`docs/Content.md`). Each card carries `id` = the hash of the
