@@ -116,10 +116,10 @@ test("an account's count follows it into any new session: past the limit a new p
   assert.equal((await open(db, B, page(14))).state, "over");
 });
 
-test("a place's two sides, its hub and any letter case of its slug are one place", async () => {
+test("a place's two sides, its hub, and any letter case of its slug or its role are one place", async () => {
   const { db, A } = await project();
   assert.equal((await open(db, A, "/Positions/Mount/Top")).state, "open");
-  for (const same of ["/Positions/Mount/Bottom", "/Positions/Mount", "/Positions/mount", "/Positions/MOUNT/Top"]) {
+  for (const same of ["/Positions/Mount/Bottom", "/Positions/Mount", "/Positions/mount", "/Positions/MOUNT/Top", "/Positions/Mount/bottom", "/Positions/Mount/TOP"]) {
     assert.equal((await open(db, A, same)).state, "counted", same);
   }
   assert.equal((await open(db, A, "/Positions/Ashi-Garami/Honey-Hole/Top")).state, "open", "a family member is its own place");
@@ -135,8 +135,8 @@ test("only an address of exactly an article's shape is a page: everything else i
   assert.equal(long.length, 201);
   const refused = [
     "/Principles/Alignment", "/Systems/Anything", "/Learning/Anything", "/", "/privacy", "/Positions", "/Positions/",
-    "/positions/Mount", "/Positions/Mount/", "/Positions/Mount/Top/", "/Positions/Mount//Top", "/Positions/Mount/TOP",
-    "/Positions/Mount/top", "/Positions/Top", "/Positions/Mount%2FTop", "/Positions/%4Dount", "/Positions/Mount ",
+    "/positions/Mount", "/Positions/Mount/", "/Positions/Mount/Top/", "/Positions/Mount//Top", "/Positions/Top",
+    "/Positions/bottom", "/Positions/Mount%2FTop", "/Positions/%4Dount", "/Positions/Mount ",
     " /Positions/Mount", "/Positions/Mount\n", "/Positions/Mount.html", "/Positions/../Principles/Alignment",
     "/Positions/é", "/Positions/é", "/Positions/Mоunt", "/Transitions/x?y=1", "/Transitions/x#a",
     "Positions/Mount", "/privacy/Positions/Mount", "x/Positions/Mount", "/Positions/Mount/Top/x", "/Positions/a/b/c",
@@ -151,6 +151,37 @@ test("only an address of exactly an article's shape is a page: everything else i
   assert.equal((await open(db, A, just)).state, "open");
   const st = await request(db, "authenticated", A, "SELECT public.allowance_status() AS v");
   assert.equal(st.rows[0].v.used, 1, "nothing refused was stored");
+});
+
+// Quartz's own slug rule (source/quartz/util/path.ts, sluggify): per segment, whitespace -> "-", "&" -> "-and-",
+// "%" -> "-percent", "?" and "#" dropped. content/'s generated pages ARE the published addresses.
+const sluggify = (rel) => rel.split("/").map((seg) => seg.replace(/\s/g, "-").replace(/&/g, "-and-").replace(/%/g, "-percent").replace(/\?/g, "").replace(/#/g, "")).join("/");
+function publishedAddresses() {
+  const out = [];
+  const walk = (dir) => {
+    for (const name of readdirSync(path.join(ROOT, dir))) {
+      const rel = path.join(dir, name);
+      if (statSync(path.join(ROOT, rel)).isDirectory()) walk(rel);
+      else if (name.endsWith(".md")) out.push("/" + sluggify(rel.split(path.sep).slice(1).join("/").replace(/\.md$/, "")));
+    }
+  };
+  for (const kind of ["Positions", "Transitions", "Submissions"]) walk(path.join("content", kind));
+  return out;
+}
+test("every address the site publishes gets exactly one key, and one place's addresses share it", async () => {
+  const { db } = await project();
+  const addresses = publishedAddresses();
+  assert.ok(addresses.length >= 4000, `built ${addresses.length} published addresses from content/ (a positive count: zero fails)`);
+  const keys = (await db.query("SELECT p, public.allowance_page_key(p) AS k FROM unnest($1::text[]) AS p", [addresses])).rows;
+  assert.equal(keys.length, addresses.length);
+  assert.deepEqual(keys.filter((r) => r.k === null).map((r) => r.p), [], "addresses with no key");
+  const byPlace = new Map();
+  for (const { p, k } of keys) {
+    const place = p.replace(/\/(top|bottom|attacker|defender)$/i, "").toLowerCase();
+    byPlace.set(place, (byPlace.get(place) || new Set()).add(k));
+  }
+  assert.deepEqual([...byPlace].filter(([, ks]) => ks.size !== 1).map(([place]) => place), [], "a place with more than one key");
+  assert.ok(byPlace.size >= 1000, `${byPlace.size} places`);
 });
 
 test("a signed-out request is refused, by the grant and by the function; an anonymous sign-in is not an account", async () => {

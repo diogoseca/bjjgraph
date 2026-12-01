@@ -16,11 +16,13 @@
 --
 -- WHAT A PAGE IS (public.allowance_page_key). Exactly the shape of the site's article addresses,
 -- decoded: /Positions, /Transitions or /Submissions, then one or two slugs of letters, digits,
--- apostrophes and hyphens, then optionally /Top, /Bottom, /Attacker or /Defender in that case,
--- at most 200 characters. Anything else is refused (22023): a trailing slash, an empty segment,
--- an encoded character, whitespace, a dot, a letter outside ASCII, a role in another case. The
--- key folds the slug's letter case, so case variants of one address are one place: a shape
--- cannot know a slug's canonical case, and no two places on the site differ only by case.
+-- apostrophes and hyphens, then optionally /Top, /Bottom, /Attacker or /Defender in ANY case (the
+-- site publishes some role pages in lower case, for example /Positions/K-Guard/bottom beside
+-- /Bottom), at most 200 characters. Anything else is refused (22023): a trailing slash, an empty
+-- segment, an encoded character, whitespace, a dot, a letter outside ASCII, a role with no place.
+-- The key folds the slug's letter case too, so case variants of one address are one place: a
+-- shape cannot know a slug's canonical case, and no two places on the site differ only by case.
+-- tests/allowance_sql.test.mjs builds every published address from content/ and checks each one.
 --
 -- WHO WRITES. Row level security is ON with NO policy, and every table privilege (TRUNCATE
 -- included) is revoked from the API roles, so no request reads or writes a row directly (the
@@ -109,15 +111,10 @@ BEGIN
   IF page IS NULL OR length(page) > 200 THEN
     RETURN NULL;
   END IF;
-  IF page !~ '^/(Positions|Transitions|Submissions)(/[A-Za-z0-9''-]{1,120}){1,2}(/(Top|Bottom|Attacker|Defender))?$' THEN
+  -- the role first, in any case; then what is left must be exactly a place
+  site := regexp_replace(page, '/(top|bottom|attacker|defender)$', '', 'i');
+  IF site !~ '^/(Positions|Transitions|Submissions)(/[A-Za-z0-9''-]{1,120}){1,2}$' THEN
     RETURN NULL;
-  END IF;
-  IF page ~* '/(top|bottom|attacker|defender)$' AND page !~ '/(Top|Bottom|Attacker|Defender)$' THEN
-    RETURN NULL;   -- a role in another case: refused, never a second place
-  END IF;
-  site := regexp_replace(page, '/(Top|Bottom|Attacker|Defender)$', '');
-  IF site !~ '^/(Positions|Transitions|Submissions)/' THEN
-    RETURN NULL;   -- a role and no place
   END IF;
   RETURN hashtext(lower(site));
 END
