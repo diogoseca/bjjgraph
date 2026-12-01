@@ -23308,7 +23308,104 @@ not in this ruling and stay; the 127 selling fronts wait for the owner's expert'
 
 **After the independent reader (PR #481, MERGE AFTER FIXES), four fixes in the same pull request.** F1: an account with no limit stored every new address without bound (each call rewrites the whole array, so the write cost grew with the square of the calls); it now stops STORING at `stored_ceiling` (default 2000, `account_limit` may not exceed it) and still opens every page. F2: the header promised a one-row grant, but in the SQL Editor `enforce_subscription_tier` silently keeps the old tier (`auth.role()` is NULL there, so a bare UPDATE reports one row and changes nothing); the file now ships `set_allowance_tier(account, 'premium' | 'free')`, which only `postgres` may run, sets the tier as the service role for that one statement, puts the request's claims back, creates a missing progress row with an EMPTY progress column (the app reads it as no row) and raises if the tier did not take; the test runs the header's exact statement with no claims. F3: any string starting with a counted kind was a new page (a trailing slash, an encoded or Unicode character, whitespace, `..`): `allowance_page_key` now accepts exactly the decoded shape of the site's addresses, `/kind/slug` or `/kind/family/slug`, an optional role in ANY case, at most 200 characters, and folds the slug's case so case variants are one place. Two corrections came from measuring: the reader's draft regex allowed one slug only, while the site's family pages have two; and the site publishes eight role pages in lower case beside their capitalised twins (`/Positions/K-Guard/bottom` beside `/Bottom`), which a first version refused (the reader's re-check caught it). A test now builds every published address from `content/`'s file names with Quartz's own slug rule and requires exactly one key for each, and one key per place. F4: the file's assertion now checks every function's pinned `search_path` and SECURITY DEFINER flag, the FULL table privilege set (TRUNCATE, REFERENCES, TRIGGER and, on 17, MAINTAIN) and both tables' columns; the month is computed only by the immutable `allowance_month(at)`, in UTC, tested at fixed instants under four session time zones; the probe's anon check now tells a refused grant from the function's own refusal. Two-connection races cannot run in PGlite: `tests/artifacts/_allowance_race_probe.sh` proves them on a throwaway PostgreSQL 17 with a non-superuser owner (one "open" at 99 of 100 from 20 sessions; with a pause added, FOR UPDATE removed lets all 20 open), NOT pinned in CI; the unit test pins only that the line is there. Also new: `allowance_cleanup()` for a monthly schedule (old months were otherwise removed only when that account came back), and anonymous sign-ins (`is_anonymous`) refused like signed-out requests. The reader's five surviving mutants (search_path, the UTC month, the length cap, FOR UPDATE, the regex's start anchor) and the TRUNCATE gap now each turn a named test red; the start anchor needed a case of its own (a valid address behind junk), because the place check behind it refused the reader's example too.
 
-## v1.325.0 — The monthly allowance of new pages, held at the edge: a page past the allowance is sent without its article, switched off (ALLOWEDGE, 1 Dec 2026)
+## v1.334.0 — An escape card keeps its answer, its schedule and its video when its label is reworded (EKEY1, 1 Dec 2026)
+
+The owner's U220 a ("cards that last for years") for the escape cards, the slice PR #469 left at `_moveKey`. A player's
+answers on an escape card (the defender's way out of a submission) are ONE cell of the `moves` record,
+`moves["<submission ordinal>/<role>"]["e" + key]`: the answer, the schedule with its pair, and the late mark together.
+Until now the key was the hash of the printed label, which `short_response` (scripts/submission_choices.py) clips from
+the opening words of `defender.defensive_options[].action`, so rewording those words moved the cell away from every
+player. Counted on this tree: 1,049 escape cards on 287 submissions, 96 clip rows on 80 of them, and **0 labels changed
+since v1.255.0** (when `moves` shipped), so no orphaned escape row exists and nothing needs carrying.
+
+**What shipped** (the card key's shape, PR #469):
+- an optional `id` (8 hex) on a defensive option (templates/Submissions/TEMPLATE-DUAL.json) and on an override row,
+  written once, by whatever rewords an action so its label changes: the hash of the label it replaces;
+- the emitter (`escape_k` in `compile_defenses`) ships it as `k` only when it differs from the label's hash, and never
+  as `id`: the MDP producer takes a choice's `id` as its defense id (`response_identity`) while the host hashes the
+  choice, so the two would disagree. It refuses a malformed id, two escapes of one submission under one key, and a keyed
+  option whose label collapses onto another's;
+- the app, one line: `_moveKey` keys an escape by `cardKey({ k, q: label })`, cardKey's own rule;
+- the clips stay joined by the current label; a rewording renames its `escape_clips` row in the same edit;
+- the card-key gate's escapes half (scripts/check_card_keys.py, already in ci-validate): each side compiled by ITS OWN
+  code (a `short_response` change re-keys every card and fails too), paired by key, then label, then the authored row
+  and destination, then the destination alone; a clipped card's row must follow its rename; counts printed, 0 fails;
+- the content bot's `restore_escape_labels`, beside `restore_questions`: a label the model changed gets its action
+  back, ids are carried or stripped, and the shown schema hides the new `id`. Until now any Saturday run could re-key
+  953 of the 1,049 cards (only the clipped ones were refused); none had been.
+
+**With no ids nothing moves.** The 1,049 compiled escapes are byte-identical under dev's code and this branch's; dev's
+emit and this one's write the same 5,051 wire files but for the MDP manifest and its two variant descriptors, whose
+provenance alone moved (the emitter's and the app's hashes, so the mechanics hashes): the details hash and all 63 MDP
+parts are unchanged. A differential of 100 seeded records (944 escape answers on each build: own and threat, Yes and
+No, Undo, pulls both ways, a guest join, reboots) read 9,776 readings on dev be6c881dd and on this build: 0 differ; a
+key one character off differs in 7,710.
+
+**An older build** keys an escape by the label it is shown. `tests/artifacts/_old_escape_key.mjs` ran the real class and
+host of production v1.306.2, of v1.298.0 (production until 30 Nov, possibly still open in a tab) and of dev v1.308.0 on a
+keyed row: each keeps it through load, save, a pull both ways, a guest join and a second tab beside this build, the
+pushes stop after round one, and it reads the reworded card as new, filing its answer under the new label's hash (hidden
+once that tab reloads). No build deletes a moves cell, so no step had to reach production first (ruling d). A control
+whose merge drops the keyed cell fails checks 2 to 7.
+
+**Mutants, each red on a named test** (13): `_moveKey` ignoring `k`, or keyed by the label alone (escape_key 2, 3); the
+emitter's `k` on every id, the field named `id` (escape_key 2), the collision refusal (escape_key 4); the gate's base
+compiled by the working tree's code (escape_keys_gate 5), its row step (2: a survivor until a case reworded two cards
+sharing a destination, since the destination step masks a single rewording), its label step (4), the clip-follow check
+(3), the zero floor (8); the bot's put-back, id strip and id carry (escape_restore).
+
+**Payload:** +22 B eager gzip (397,417 → 397,439 B, dev's app and this one built on one tree), +45 B raw; deferred
+and chunks unchanged.
+
+**R1, after the independent read of PR #483 (MERGE AFTER FIXES).** Both safety nets paired leftover escapes by the
+option's absolute index and by a destination held once on each side; 821 of the 1,049 escapes share a destination with a
+sibling (285 of 287 submissions), so an option inserted, deleted or moved before a rewording passed the gate and the bot's
+put-back alike (F1), and a CHANGED id passed the gate (F2: a second rewording writing the hash of the label it had just
+replaced, as the template's sentence could be read; a wrong first id). Fixed in the same PR:
+- the gate fails closed: a card gone, and a card at its destination with no id (any card there, when the gone one had an
+  id), is a rewording it cannot tell from a replacement, and the message names both ways out (the old key; or the new
+  escape's own label hash, which declares it new and moves no byte on the wire). Within a destination the cards pair by
+  the closest label, so a reordered list names each card's own id;
+- the id rule: an authored id is a key the submission's escapes held at the base, or the escape's own label hash; anything
+  else fails, the first time or later. The template sentence now reads "the escape's current key; an option that already
+  carries an id keeps it";
+- the bot matches by the same action, the same label, the same place, then a destination held once; when an original is
+  left over with a model option at its destination it refuses to guess and puts the original options back whole. It runs
+  only on submissions that make escape cards (not the 1,011 transitions that carry options);
+- an id ending in a newline: Python's `$` matched before it, the app's pattern does not; the three patterns (cards, the
+  card emitter, escapes) now end in `\Z`;
+- the hidden-moves journey asserts the escape's key rule, not its label's hash, so it stays true once that escape is keyed;
+- the gate prints the faults found before it stops; the sweep behind the 0-of-9,776 figure is committed
+  (`tests/artifacts/_escape_key_sweep.mjs`; re-run against dev 5b7d68045: 0 differ, its mutant 7,710);
+- PR #480's new question writer, `apply_batch`, is pinned to leave defensive options byte-identical.
+The reader's cases A to I through the new gate: every one that orphans a key fails; B' and H (the id kept) pass; D (a
+rewording that also changes its destination) still passes, read as a card deleted and another added. Mutants, each alone,
+each red on a named test: 21, the reader's three survivors among them (the gate's destination step, its compared-nothing
+floor, the bot's place step).
+
+**R2, after the reader's re-check (F1, F2 and the minor items FIXED; one new fault).** N1: R1's way out for a new
+escape, "its own label's hash" as its id, was byte for byte a rewording whose id is the hash of its NEW label, so that
+rewording passed (key orphaned), and the gate's own message printed that value. Now:
+- an authored id is a key the submission's escapes held at the base, and nothing else; a new escape needs no id, and the
+  message says so and prints no hash for it;
+- a replacement (a new escape at a gone one's destination) is EXPLICIT: the author records it, with its reason, in
+  `tests/artifacts/escape_replacements.json` (`python3 scripts/check_card_keys.py --accept-escape-replacement
+  "<submission>" <old key> --reason "…"`), where the reviewer reads it in the diff; the gate then reads that card as
+  deleted, and counts it;
+- the template's sentence: a new escape writes nothing, ever; a replacement is recorded.
+The reader's cases A to K through it: J (an id equal to its new label's hash) and K (a replacement declared that way)
+now fail; B' and H pass; D passes, as listed below. Not fixed (the re-check's N2, content only, no key lost): the bot's
+place step can pair a newly inserted option, so an original's action can land on it while the reworded original stays as
+an extra option; every label, and so every key, is put back.
+
+**Not covered:** an option the bot deletes with nothing new at its destination is not put back (counted by the gate as a
+deletion, as a deleted card is); a rewording that also changes its destination; a rewording its author records as a
+replacement (the record is the author's word, read by the reviewer);
+a renamed submission re-keys its state (the ordinals' rule, not this key's); no tool rewords an escape label yet
+(`rewrite_questions.py` touches flashcards only: both its writers, `apply_rewrites` and PR #480's `apply_batch`, are
+pinned to leave defensive options byte-identical; a mutant of the batch writer that touches one turns question_batch red).
+
+## v1.335.0 — The monthly allowance of new pages, held at the edge: a page past the allowance is sent without its article, switched off (ALLOWEDGE, 1 Dec 2026)
 
 **What ships, OFF.** `site/allowance-edge.mjs` wraps the site's own middleware (`functions/_middleware.js`: `withAllowance(withRedirects(table))`). Unless the Pages variable `METER_HOLD` is `on`, it returns that middleware's own response object, with no store read, no subrequest and no log line; under workerd, 70 request pairs against the chain without it were byte-identical (status, every header but Date, body), and the store was never created.
 

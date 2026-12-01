@@ -42,6 +42,9 @@ with tempfile.TemporaryDirectory() as tmp:
         data = copy.deepcopy(original)
         if category != 'Positions':
             data['attacker'] = data.pop('top'); data['defender'] = data.pop('bottom')
+            # EKEY1: an escape card's key is its option's label (short_response of the action): this tool never touches it
+            data['defender']['defensive_options'] = [{'action': 'Frame on the hip by turning in', 'when_to_use': 'Early.',
+                                                      'targets_outcome': 'Mount/Top'}]
         (folder / 'Fixture.json').write_text(json.dumps(data))
     counts, too_long, jobs = scan(root, limit)
     assert sum(counts.values()) == len(jobs) == 12
@@ -64,6 +67,9 @@ with tempfile.TemporaryDirectory() as tmp:
         c = at(before[root / j['file']], j['path'])
         c['id'] = fnv1a32(j['question']); c['question'] = valid[j['id']]
     for p, expected in before.items(): assert json.loads(p.read_text()) == expected
+    # EKEY1: every defensive option left byte-identical (no escape mode here; the whole-file equality above covers it too)
+    opts = [json.dumps(json.loads(p.read_text())['defender']['defensive_options']) for p in before if 'Positions' not in str(p)]
+    assert len(opts) == len(CATEGORIES) - 1 and all(o == json.dumps(before[p]['defender']['defensive_options']) for o, p in zip(opts, [p for p in before if 'Positions' not in str(p)])), opts
     assert not scan(root, limit)[2]
     try: apply_rewrites(root, jobs, valid)
     except ValueError: pass
