@@ -23862,3 +23862,50 @@ card whose answer line is itself yes/no), 3 more copies of that template, and on
 - the writer: 41 calls, 387,739 written to cache + 87,949 read + 176,972 output, $3.33;
 - the judge: 43 calls (the first pass and three re-judges), 393,626 + 195,252 + 71,445, $4.62;
 - total $7.95; the seat's own reading is not counted here.
+
+## v1.350.0 — Playable questions over 70 characters may only fall: a ratchet in ci-validate, and the content bots ask for 70 or fewer (WORD1 RATCHET; the owner's U238 a, the orchestrator's ruling after B3, 1 Dec 2026)
+
+**Why:** the owner's card style holds a question to 70 characters (a tall phone's two-line question fold shows it whole).
+The schemas keep their hard 100, because 17,745 of the 21,719 playable cards were still over 70 after B1 to B3 had
+reworded the 2,110 most-met texts. Nothing stopped a new long card: the content bots' prompts asked for 70 "where the
+meaning holds", and the weekly bot's agent prompt had no flashcard rule at all. The ranked sweep stops after B4 (the
+owner's call, on the orchestrator's word), so the gain has to be kept by a gate, not by more batches.
+
+**The gate:** `scripts/check_question_length.py`, a hard ci-validate step (`npm run validate:question-length`), replayed
+by `npm run ci:validate`.
+- It counts every card of every flashcards array (the card-key gate's walk) in the three playable categories (the batch
+  tool's `CATEGORIES`, pinned equal), once per copy, by code points.
+- The count must equal `over_target` in `tests/artifacts/question_length_baseline.json`, seeded at 17,745 on dev v1.348.0
+  (`a2e214b4e`).
+  - A rise fails and names each new long card against `HEAD^1`.
+  - A fall fails until the same PR runs `--accept --reason`, because an unrecorded fall is room the next long card spends.
+  - `--accept` records the date, the counts and the reason in `moves`. It refuses a reason under 10 characters and an
+    unmoved count.
+- Absence is never a pass: it prints the cards, arrays and files read, and fails under a floor of 10,000 cards, on an
+  unreadable file, a missing baseline, or an unknown base.
+
+**The bots:** "70 characters or fewer where the meaning holds, never over the schema's 100" becomes "70 characters or
+fewer, always: ci-validate's question-length ratchet fails a new playable question over 70" in the four flashcards
+sections of `scripts/regenerate_content_json.py`. The weekly bot's agent prompt and the analytics bot ask for it too.
+`docs/Content.md` (rule 8) and CLAUDE.md §8 name the gate.
+
+**Proof:**
+- `tests/question_length_gate.test.mjs`: 9 tests on fixture git repositories.
+- `tests/content_bot_prompts.test.mjs`: tightened, plus the two workflows.
+- 11 mutants, each red on its named test, with clean controls green:
+
+| mutant | red test |
+|---|---|
+| `>` made `>=` | exactly 70 characters is not over |
+| the fall branch removed | a fall fails until it is accepted |
+| the floor removed | fewer cards than the floor |
+| the categories widened | Principles and Systems cards are not counted |
+| length in UTF-8 bytes | exactly 70 characters is not over (the em dash card) |
+| the naming removed | a rise fails and names the new card |
+| copies compared by set, not count | the same (its copied card) |
+| a reason not required | --accept refuses a short reason |
+| an unknown base skipped | a base that is not a commit |
+| the old escape back in one prompt section | the content bot's flashcards sections |
+| the workflow prompt line removed | the two workflow bots |
+
+**Next:** B4's content PR runs `--accept --reason "B4: …"` in the same commit as its rewording.
