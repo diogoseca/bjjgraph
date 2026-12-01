@@ -194,8 +194,10 @@ test("a Practice queue jump made far below the card, then walked with ↓ and �
   // nth-of-type, not nth-child: since v1.278.0 the queue names each position (a <p data-practice-visit>) before its decks
   const jump = "[data-practice-queue] button:nth-of-type(" + (idx + 1) + ")";
   await scrollListTo(jump);
-  const away = await fit(page);
-  expect(away.rowTop, "the open deck has left the top of the scroller").toBeLessThan(0);
+  // PUX1: the queue is on the list (≡), where no deck is open, so the premise is the scroll itself: the list was moved well
+  // down to reach the button (until PUX1: "the open deck has left the top of the scroller", the card and the queue together)
+  const away = await page.evaluate(() => ((document.querySelector("[data-session]") as HTMLElement).closest(".ng-pane-drillhead + div") as HTMLElement).scrollTop);
+  expect(away, "the list was scrolled down to the queue's button").toBeGreaterThan(100);
   await j.clickByMouse(jump, "a queue button far below the card");
   await page.waitForTimeout(400);
   const clicked = await fit(page);

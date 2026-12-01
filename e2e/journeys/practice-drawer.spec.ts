@@ -155,8 +155,12 @@ test("PD2: 1440×900 each card's technique is flown to the free map beside the d
     expect(at.y >= 0 && at.y <= at.H, `PD2: on screen vertically ${where}`).toBe(true);
     expect(at.x, `PD2: right of the drawer ${where}`).toBeGreaterThan(at.right);
     expect(at.x, `PD2: on screen ${where}`).toBeLessThan(at.W);
+    // LOOSENED IN PUX1 (v1.347.0), this one check: a card's technique is now framed as a press on its orb frames it (`_lookAt`
+    // → `rollCamTarget`; the owner, 1 Dec 2026: "exactly as selecting the current node does"), which sets the orb left of the
+    // middle to leave its name room on the right: measured 178 px left of the free map's middle at 1440x900 (until PUX1,
+    // `locateNode` centred it, and this read "within a tenth of the free width"). Still in the free map's middle HALF
     const mid = (at.right + at.W) / 2, free = at.W - at.right;
-    expect(Math.abs(at.x - mid), `PD2: in the middle of the free map (${Math.round(mid)}) ${where}`).toBeLessThanOrEqual(free * 0.1);
+    expect(Math.abs(at.x - mid), `PD2: in the middle half of the free map (${Math.round(mid)}) ${where}`).toBeLessThanOrEqual(free * 0.25);
     expect(at.map, `PD2: the topmost thing at the orb is the map itself ${where}`).toBe(true);
     expect(at.ringed, "PD2: the technique carries the session's ring").toBe(true);
   }
@@ -252,9 +256,12 @@ for (const vp of [{ width: 390, height: 631 }, { width: 390, height: 844 }, { wi
       const a = (window as any).__neural, s = a._session, d = a._gameplanDecks();
       a._practiceAppend(s, s.plan, keys.map((key) => ({ key, questions: d[key].questions, pending: 0, reason: "The longest cards." })));
     }, due.map((d) => d.key));
+    // PUX1: the session's queue is on the list, behind ≡ while a card is open: reached that way before each jump
+    await j.masterList();
     await page.locator("[data-practice-details] > summary").scrollIntoViewIfNeeded();
     await j.clickByMouse("[data-practice-details] > summary", "Practice details & session queue");
     for (const [i, card] of due.entries()) {
+      if (i) await j.masterList();
       await page.evaluate((k: string) => { const b = [...document.querySelectorAll("[data-practice-queue] button")].find((x) => x.textContent === k.replace("|", " \u00b7 ")); if (b) b.setAttribute("data-pd4-jump", k); }, card.key);
       await page.locator(`[data-pd4-jump="${card.key}"]`).scrollIntoViewIfNeeded();
       await j.clickByMouse(`[data-pd4-jump="${card.key}"]`, "the queue's button for " + card.key);
