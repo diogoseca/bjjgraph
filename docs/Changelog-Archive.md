@@ -23909,3 +23909,38 @@ sections of `scripts/regenerate_content_json.py`. The weekly bot's agent prompt 
 | the workflow prompt line removed | the two workflow bots |
 
 **Next:** B4's content PR runs `--accept --reason "B4: …"` in the same commit as its rewording.
+
+## v1.352.0 — Weak spots for every node: the defending halves join, one row per node, "My weak spots" on the first 8 places (feat-weak-spots-all-nodes; the owner's U248 note, 1 Dec 2026)
+
+**His words (U248, 1 Dec):** he ticked "keep weak spots as they are for now", and his note overrides it: "it should show all
+nodes (positions, transitions, submissions), if those escapes (transitions i imagine) are nodes in the graph then yes".
+
+**Which Defender decks are nodes.** All 1,298 in the manifest open a graph role-node: 1,011 transition defending halves and 287
+submission ones (graph.json: 1,011 transitions and 287 real submissions each carry an attacker and a defender role-node; the 62
+family hubs carry none). The escapes listed inside a submission are not nodes. FLOW prices 270 submission halves in gi and 254 in
+no-gi (`ddeck`, the finishes above NG_FLOW_DEF_LO); a transition's defending half prices 0 until U246.
+
+**What changed.**
+- `ngFlowScore` reads your defence of a finish (F1's block, v1.340.0, gone): the defending halves are ranked and count in R0.
+- `weakSpots()` keeps one row per node (deck), not per family.
+- `_weakStates` opens on the first 8 places of the list, whatever their tier. The old rule (the leaking tier, widened to 8 only
+  while it mapped fewer than 3) is what the reader's F1 measured: R0 +11–16% put a third place into "leaking" and took a white
+  belt from 8 places to 3.
+- `ngFlowScore`'s shortlist is the caller's number, 0 included. `o.shortlist || 40` turned the app's `shortlist: 0` into 40 exact
+  re-solves on every rebuild (after every answer; inside the grade for a digest subscriber). At 390×631, 4×: the rebuild after an answer 820–1,317 ms → 212–304 ms. In node: 350–520 → 80–146 ms.
+
+- "More new cards" (gameplan.src.js, both builders) lists a deck only for cards no earlier row brought. All 133 places' two
+  seat decks hold the same cards, so with one row per node it offered both and the second added nothing: 10 offered, 6 came
+  (practice-order.spec.ts:154 red before the fix). tests/gameplan_runtime.test.mjs P1-C now pins the copy offered once, and still
+  the session's own guard.
+
+**Measured** (seven players, Anywhere, gi and no-gi; the table is in the PR body): every player opens on 8 places, 6–8 of them
+today's. The leaking tier names both seats of a place (a new player: Side Control top and bottom). The digest's line keeps its
+shape; its values move. The defending halves are 3–15 rows a player; the first in gi is the 11th–17th row, in no-gi the 7th–14th.
+The table the owner saw first used the 40 exact rows; without them a new player's leaking tier holds 2 rows, not 3.
+
+**Tests and mutants.** tests/plan_blend.test.mjs: three tests replace F1's (every priced node listed, one per node, the line's
+shape; the first 8 places, never fewer when the total grows, tiers relabelled; no odds number reads the weak spots).
+tests/flow.test.mjs: one row per node; a shortlist of 0. Mutants U1–U6 each red on a named test.
+
+**Bytes.** Eager −105 B gzip on dev v1.350.0 (397,767 → 397,662; the same −105 on v1.346.0). Deferred +48 B raw (gameplan.js); the ceiling to 581,621 B in its own commit (U207 a).
