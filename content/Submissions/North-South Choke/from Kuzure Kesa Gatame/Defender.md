@@ -72,7 +72,7 @@ description: "Complete defensive guide against the North-South Choke from Kuzure
     },
     {
       "@type": "Question",
-      "name": "What defensive options are available at each stage of the North-South Choke setup?",
+      "name": "North-South Choke from Kuzure Kesa Gatame: how do you defend it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "During early setup when the arm begins threading: fight the arm with both hands to prevent deep placement, or frame on the hip to block the slide. During mid-transition as the opponent rotates: bridge and turn toward the choking arm to collapse the shoulder angle, or shrimp hips away to create guard recovery space. During late-stage with shoulder seated: roll toward the choking arm as a last resort, or tap immediately if the choke is fully locked. Defensive effectiveness decreases dramatically at each stage, making early intervention critical."

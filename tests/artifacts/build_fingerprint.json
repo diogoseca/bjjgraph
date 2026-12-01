@@ -3,24 +3,24 @@
   "app_provenance": {
    "command": "npm run regenerate:neural",
    "esbuild": "0.27.0",
-   "git_head": "1e6711f3762bad6d05949ad8e337e699192a5ef1",
+   "git_head": "a2a31e0bc80fb82e3f1dcc4a834a73a7c7695c13",
    "inputs": {
-    "tree": "f3ca2f593b2c1eb5af8af4257d961f3c98758f6c"
+    "tree": "e34db10590165eed527c8656a6faa1775167ae58"
    },
-   "package_version": "1.322.0",
+   "package_version": "1.336.0",
    "rows_from": "neural/dist",
    "schema": "app-assets-rebuild-v2"
   },
-  "capture_tree": "/home/user/bjj-orchestrator/scratch/videos/capture/capv1-e1810f740/pr-vid1-e1810f740",
+  "capture_tree": "/home/user/bjj-orchestrator/scratch/shared/capture/capsq1-96fd3024f/pr-share1-96fd3024f",
   "content_provenance": {
-   "capture_git_head": "e1810f740424dcd3e185980754c27fdc96095efc",
-   "capture_id": "c88cc084dfe041d484bdc159a876e816",
+   "capture_git_head": "96fd3024fde9365009ef3a27e721400460527d31",
+   "capture_id": "e720adc7f83b4fda94c150f0cdec4a44",
    "content_clean_at_end": true,
    "content_clean_at_start": true,
    "content_files": 6331,
    "content_md": 4549,
    "content_scope": "content-excluding-obsidian-v1",
-   "content_tree": "fcc2d0506c3f1137a09be520d422d2202165acf5",
+   "content_tree": "497f0ba1eab1fb1bff9df885ddd2e476fa70a07f",
    "dirty_paths_end": [],
    "dirty_paths_start": [],
    "environment_assertions": {
@@ -45,11 +45,11 @@
    },
    "output_identity": {
     "files": 15836,
-    "sha256": "2c73e09bf588d7197e66a53e6d80c7a07d55f261ebe5fdeaf8c07ac53e27a0ab"
+    "sha256": "82a66cce283b41057f7f251cfa57db13815795baaeff67b95e1130537f99daed"
    },
    "output_roots": [
     "/home/user/bjj-orchestrator/qz/capture-origin-coherence-p2b/source/public",
-    "/home/user/bjj-orchestrator/scratch/videos/capture/capv1-e1810f740/pr-vid1-e1810f740"
+    "/home/user/bjj-orchestrator/scratch/shared/capture/capsq1-96fd3024f/pr-share1-96fd3024f"
    ],
    "schema": "quartz-content-provenance-v1",
    "state": "complete"
@@ -66,21 +66,21 @@
    },
    "static/neural/app/game-model.worker.js": {
     "bytes": 2695,
-    "sha256": "589054470669ca73aeb57b1506f8e9b2188ba0e57a74f7eb5d4f729190deaf97"
+    "sha256": "b4904b5648e39f1228776c664f12b0107263badfbe6580812fbeff6ccce5deee"
    },
    "static/neural/app/game-study.js": {
     "bytes": 78940,
-    "sha256": "ca0b1cd1e20fbce405893e60324f405840ffcf403e1179d2223248b52a121e5e",
+    "sha256": "4f3156c5eb9f396155a602227a07da5fb6f1ff8e0b9c1c3216d0b1e2148df1d8",
     "version_token": "normalised"
    },
    "static/neural/app/game-study.worker.js": {
     "bytes": 111618,
-    "sha256": "76aa7a4a069b80df94ea2017ba7922953a0f799d65757e502928f52bc1c4b87a",
+    "sha256": "891ca4adad48fe10a99f3952d2f8a01f731fc3edcacf3ac1a9f04a4f809a54f4",
     "version_token": "normalised"
    },
    "static/neural/app/game-values.js": {
     "bytes": 28182,
-    "sha256": "a91989ff11189c6d23ffa908dca505e0669f777141fc7502e9899bf6b6d54d54",
+    "sha256": "1529a216813ed9a24bd14476d40b9c84960dfb70b0cfaa7ffd20eb3f6705ce90",
     "version_token": "normalised"
    },
    "static/neural/app/game-worker-core-0b2828268d2460f0a183b185c6f742fb3c456decc40d4ffa1ceba1d574889a65.js": {
@@ -100,17 +100,17 @@
     "sha256": "552d6a03737c7fcc250900481e8fcdcc9b82219c1e6615efd9669c7751ba2f21"
    },
    "static/neural/app/neural.js": {
-    "bytes": 814472,
-    "sha256": "5e0e0ccbee045655e3e18595ba20b1a23ab19c79da8c920ae7a14d6bdee173d7",
+    "bytes": 814325,
+    "sha256": "0b7dfd7e4d4085aa64892da30a17989e4eb5b09be9d22b0299648bd60dbee964",
     "version_token": "normalised"
    },
    "static/neural/app/reader.js": {
-    "bytes": 50102,
-    "sha256": "1c9171b4f90748587dec1c788d94722fbb69c6095cbaa27a7d268e89966d3dd8"
+    "bytes": 44667,
+    "sha256": "8b41a26a704ec581ff0d4e87cf28c6843cb7a01aa9c7bde63b48767b245229c3"
    },
    "static/neural/app/reading.css": {
-    "bytes": 11787,
-    "sha256": "38e2c24d81eacba354a99483b32337a74d250360d8a610a5413e0400669187ea"
+    "bytes": 10671,
+    "sha256": "a56e20be4a20107ceaafa39e633be0ffc94acd9fc6e04c4e6d4254e9251b9a25"
    },
    "static/neural/app/reference.css": {
     "bytes": 15146,

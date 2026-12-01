@@ -100,7 +100,7 @@ description: "Learn to attack with the calf slicer from Russian Cowboy. Step-by-
     },
     {
       "@type": "Question",
-      "name": "How should you release the calf slicer after your training partner taps?",
+      "name": "Calf Slicer from Russian Cowboy: how do you release after the tap?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately stop all hip extension force and relax your pulling grip on their foot. Do not simply let go and spring away, as this can cause a sudden positional shift that jars the compressed tissue. Instead, gradually remove tension by bringing your hips back to neutral, then slowly release your grip on their foot allowing their leg to unfold naturally. Remove your shin from behind their knee in a controlled motion without twisting. Allow your partner to extend their leg fully at their own pace, then check that they have normal sensation and range of motion in the calf before continuing training."

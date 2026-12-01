@@ -547,7 +547,7 @@
         }
       },
       {
-        "question": "What is the primary escape your opponent will attempt and how do you shut it down?",
+        "question": "New York: how do you shut down their main escape?",
         "answer": "The primary escape is overhook extraction by pulling their elbow back toward their hip. Shut this down by maintaining shoulder-to-armpit pressure and deepening your overhook whenever you feel them pulling. If they begin successful extraction, immediately transition to triangle control by shooting your leg over their shoulder as their arm comes free. Their extraction attempt actually creates the opening for the triangle because their arm is positioned inside your guard as it extracts.",
         "answer_line": "Deepen overhook, then triangle",
         "distractors": {
@@ -558,7 +558,8 @@
           "trap": [
             "Loosen overhook to let them move"
           ]
-        }
+        },
+        "id": "693f6b1d"
       },
       {
         "question": "Your opponent drives forward aggressively trying to flatten you - how do you use this against them?",

@@ -96,7 +96,7 @@ description: "Master the attacker perspective for Cross Body to Back Control. Le
     },
     {
       "@type": "Question",
-      "name": "What is the most critical mechanical detail that determines success or failure of this transition?",
+      "name": "Cross Body to Back Control: what detail matters most?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Maintaining unbroken chest-to-back contact throughout the entire rotation is the single most critical mechanical detail. Any separation between your chest and the opponent's back—even momentarily to insert hooks—creates the space necessary for granby rolls, sit-throughs, and turns that defeat the transition. The chest connection functions as continuous compression that pins the opponent's defensive options. Every other element of the technique serves this principle."

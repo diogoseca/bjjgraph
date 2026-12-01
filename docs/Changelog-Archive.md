@@ -23405,7 +23405,84 @@ a renamed submission re-keys its state (the ordinals' rule, not this key's); no 
 (`rewrite_questions.py` touches flashcards only: both its writers, `apply_rewrites` and PR #480's `apply_batch`, are
 pinned to leave defensive options byte-identical; a mutant of the batch writer that touches one turns question_batch red).
 
-## v1.322.0 — A monthly allowance of new pages per device, built OFF (METER1, 1 Dec 2026)
+## v1.335.0 — The monthly allowance of new pages, held at the edge: a page past the allowance is sent without its article, switched off (ALLOWEDGE, 1 Dec 2026)
+
+**What ships, OFF.** `site/allowance-edge.mjs` wraps the site's own middleware (`functions/_middleware.js`: `withAllowance(withRedirects(table))`). Unless the Pages variable `METER_HOLD` is `on`, it returns that middleware's own response object, with no store read, no subrequest and no log line; under workerd, 70 request pairs against the chain without it were byte-identical (status, every header but Date, body), and the store was never created.
+
+**ON, one verdict per article response**, said in `X-Bjj-Allowance` for the app to follow: free when the app's own fetch says the page is free for this reader (its questions answered, reached by a move in a roll, or opened already this month on the device); whole for a search crawler whose address is in the ranges its engine publishes (or, for engines without ranges, passes a reverse and forward DNS check; a user-agent alone verifies nothing); for a signed-in reader, the database's answer (`open_page`, supabase/allowance_v1.sql); for a signed-out one, the device's own count when the app sends it, then the connection's: distinct new pages per network per UTC month, the owner's 30 × 3 = 90 by default (`METER_VISITOR_LIMIT`, `METER_NET_FACTOR`). A network is the IPv4 address or the IPv6 /64, kept only as an HMAC under a random salt minted per month; the month's table and salt are dropped on the next month's first request (one table per month, so a rollover is a DROP, not a delete of every row). Past the allowance the response keeps the head (minus every structured-data block but the organisation's and the breadcrumb), the title, the opening paragraph and a short panel, with the table of contents emptied, and is never cached; a whole one stays reusable by the browser for five minutes, and every article carries the paywalled-content markup while the hold is on.
+
+**Fail open everywhere** (each one noted per day): a store that fails or takes longer than 300 ms, a database that fails or takes longer than 800 ms, ranges that cannot be fetched, a request dated before the store's newest month, a page whose article is not found exactly once — the page is served whole.
+
+**Why one function and not a Pages middleware array.** `tests/redirect_fallback_bundle.test.mjs` bundles the entry from a listed set of files and calls `onRequest` as Pages does; it gained the new module in that list and nothing else. `check_headers_cache.py` and `validate:redirect-limits` pass unchanged (the header logic lives under `site/`, as `agent-response.mjs`'s does).
+
+**Two traps met while writing it.** A salt remembered per isolate must be keyed on the store, not only the month, or a second binding (or a test's fresh store) is never set up. And the article rewrite uses function replacements: an article's own text can hold `$&`, which a string replacement expands.
+
+**Proved by** `tests/allowance_edge.test.mjs` (a D1 stand-in over node:sqlite, `tests/_fake_d1.mjs`; recorded subrequests; 27 tests) and `tests/redirect_fallback_bundle.test.mjs` (the real entry bundled, with the hold on); 32 mutants, each red on a named test (listed in the pull request); and locally under workerd with real built pages and real browser windows. Not covered here: the platform's own request headers and production D1's acceptance of the schema query and DROP (both checked on the preview before the switch).
+
+**After the independent reader (PR #482, MERGE AFTER FIXES), in the same pull request.** F1: a held page still carried the article's outline, because Quartz's table of contents sits OUTSIDE `<article>`; it is now emptied, and with it go every structured-data block but the organisation's and the breadcrumb, the inline graph slice (which carried the page's flashcards, questions and answers), and the page's alternate-format link. The head's existing search description is kept as today, by design, because search results already show it. The test now holds REAL built pages, one of each kind (`tests/artifacts/allowance_pages`, and `source/public` whenever a build is present), and asserts that the body, its headings, the contents list and the structured data are withheld everywhere in the response, while the head's existing search description is kept as today (on some pages it quotes a sentence or two of the article; one such page is among the samples); a synthetic fixture had hidden the outline. F2: count-then-insert let 20 simultaneous new pages at 89 of 90 all through; one conditional insert now admits a page only while the network is under its limit, so the limit is exact under concurrency (the earlier "off by one at most" was wrong). F3: a late request dated the old month could drop the NEW month's table and salt; a rollover now drops only earlier months, a request dated before the store's newest month fails open and mints nothing, and a salt is cached per month. F4: a crawler DNS check that failed served the page; it now verifies nothing (a person), at most three names are looked up forward, and every crawler subrequest is aborted on a timeout (unreachable published ranges still fail open). F5: prefetches (`Sec-Purpose`, `Purpose`, `X-Purpose`, `X-Moz`) were counted; they now get 503 with no-store and count nothing. F6: every database 4xx but 401/403 failed open silently; "not a counted page" (400, SQLSTATE 22023) is served uncounted, anything else fails open and is noted in a daily `meter_daily` count with no identifiers, which every fail-open now writes. F7: unwiring the allowance from the entry left every test green; the bundle test now runs the real entry with the hold on. The role is folded in any case, as the database folds it (the site publishes eight role pages in lower case), and a test checks every published address built from `content/`.
+
+## v1.336.0 — One question, one answer: the shared questions split by what they answer, and a gate (SHARE1; the owner's U239 a, 1 Dec 2026)
+
+**What a player sees.** 20 questions that sat word for word on several decks with DIFFERENT answers now name their move or
+position first ("Sweep from Matrix: what do your hips do?"), 50 cards in 46 files, mean 71 → 54 characters. Per text, the
+card met most in gi (the app's default ruleset; no-gi breaks a tie) keeps the old key, so its players keep their grade and
+schedule: `id` = the old text's hash (21 cards). The other 29 cards are new cards (`id` = the hash of their own new text, so
+the wire carries no `k`): a credit earned on one move's answer was never earned on another's (U239 a).
+
+**The count.** 104 texts sat on 2+ cards (231). 75 gave different answer lines (165 cards). Each was read with every copy's
+full answer and wrong options: 20 are two facts and split; 55 are one fact said two ways (most are one submission from two
+starts, cards copied between variant files on 10 Apr) and stay one card, listed in `tests/artifacts/shared_questions.json`
+with a reason each. The rule for a close call (the orchestrator's SHARE1-GO c): split only where the two answers would mark
+each other wrong; five close calls are one card by it. 29 more texts carry one answer on every copy: honest shares, counted.
+
+**Why they existed.** The weekly bot's position, transition and submission prompts (since 27 Jan) gave every card set the
+same 8 "required topics", with examples that never named the move; 18 of the 20 split texts are those topics. The 10 Sept
+rewrite (v1.182.2) merged none: its 6 shared texts were one text before, reworded alike. The three prompts now say: name
+the position or move first (`tests/content_bot_prompts.test.mjs` pins it).
+
+**The gate, `scripts/check_shared_questions.py`** (ci-validate, after the card-key gate). Every card is grouped by question
+text AND by key; a group whose answers differ fails unless a reviewed row names exactly its copies (file, array, index);
+a stale row fails; zero cards read fails. Grouping by key is the point: a split copy given back the old key passes
+`check_card_keys.py` (at the base every copy held that key, so even its planned "id rule" cannot see it) and the emitter,
+and fails here. Measured on the real tree: the Darce Control copy put back on `3033fa2d`: card keys OK, this gate red.
+Mutants (`tests/shared_questions_gate.test.mjs`, 9 tests), each red: grouping by key removed; grouping by text removed;
+a row matched by any overlap; the stale-row check removed; the zero-card floor removed; the stored answer line or the
+reviewed key not compared; a list without rows read as empty.
+**The independent reader's fault, fixed before merge.** A reviewed row first matched by place alone (file, array, index),
+so a reviewed copy's answer rewritten into another fact passed: the reader rewrote Arm in Guillotine from Guillotine
+Control's line to "Release the grip and stand up", the gate printed OK, and its twin from Front Headlock kept the other
+answer under one key. Every matched row's copies must now still give the answer line the row stores and hold the key it
+reviewed, or the row fails until reviewed again. That scenario, replayed on a copy of the real content: the old gate exit
+0, the fixed one exit 1, naming the row.
+
+**Proof, on this branch's own emit against dev's.** The card-key gate: 22,328 compared, 22,299 kept (21 reworded with their
+id), 29 deleted and 29 added. Every wire card before and after: 21,219 unchanged, the 50 planned slots exactly (21 keep their
+key, 29 take a new one), the shared index 397 → 378 entries, only on the 20 split keys. No old text left in the payload
+(4,982 files) or in `graph.json`. The rating's own code (`rating.src.js`) on synthetic records, both wires: a player who
+recalls all 20 perfectly reads 0.365 points lower in gi and 0.353 in no-gi (an upper bound: moves left out of the
+denominator; a stripe is 32 to 40). A held belt never drops (`belts.lvl` only rises); the Path (`prep`) and Mastered (`rec`)
+are per deck and do not move. Deck mastery drops in 27 decks, which hold the 29 new cards (two decks take two), by 8 to
+20 percent; the map's inside gold leaves any of them a player had fully learned, until the new card is learned too.
+
+**Tests the first ids exposed.** These are the first content ids, so the first `k` on the real wire. Four unit tests read the
+wire and matched a card by its question's hash where they meant its key: `rating.test.mjs` ("everything known reads exactly
+2000" read 0.99949; the live files' count was 2 short), `card_carry.test.mjs` (the due badge read 297 for 298) and
+`submission_mc_export_test.py` (its pre-D-321 legacy shape had no `id`, which graph.json carries since CARD1-S2). Each now
+asks `ngKnowledgeCardKey`, as the app does; with no id that is the same hash, so on an id-free wire they read as before.
+No assertion was loosened. The journeys that key cards by text: `answer-mode` skips a key it cannot match, `belt-row`
+derives its expected number from the record it seeds, and no other names one of the 21 keyed decks.
+
+**Payload.** Eager: the manifest's shared index, `_index.json` 19,090 → 18,616 B (gzip -9 5,252 → 5,012). Deck chunks −538 B,
+live files +132 B. The study bundles bake the manifest's hash, so two app rows move with the census at the capture
+(`game-study.js`, `game-study.worker.js`; the two other game rows embed the MDP manifest, which this PR does not move).
+
+**Left for others.** The wording seat: the 55 reviewed texts (as one unit each), 4 decks that ask one question twice (2 with
+two different answers) and 60 cards whose question holds its own answer. The owner: 8 file pairs that share 6 to 11 texts
+and look like one move filed twice (Ten Finger Guillotine, Arm-in Guillotine and Twister from two starts each; Half, Open
+and Worm Guard to Demi Guard; Lapel Clear and Pass from Demi Guard; Lockdown Break and Pass and Lockdown Escape to Half
+Guard Pass), untouched.
+
+## v1.338.0 — A monthly allowance of new pages per device, built OFF (METER1, 1 Dec 2026)
 
 The owner, 1 December: a number of new Positions, Transitions and Submissions pages a device opens each calendar month, then
 a wall; Concepts, Systems and pages whose questions are answered exempt, "so playing the game is an incentive to never run

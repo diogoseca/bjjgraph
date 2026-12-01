@@ -114,7 +114,7 @@ description: "Master executing the Half Butterfly to Dogfight transition. Comple
     },
     {
       "@type": "Question",
-      "name": "What is the optimal timing window for initiating this transition?",
+      "name": "Half Butterfly to Dogfight: when should you try it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The best timing window occurs when the top player shifts their weight for a passing attempt—typically a knee slice, smash pass, or hip switch. During these moments, their weight distribution is uneven and their base is temporarily compromised, making them more vulnerable to the butterfly hook elevation. Other good windows include when they adjust grips (momentary loss of control), when they post a hand to the mat (reduced ability to crossface), or when they attempt to extract the trapped leg (their weight shifts backward, opening the elevation path)."

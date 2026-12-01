@@ -108,7 +108,7 @@ description: "How to execute Leg Drag to North-South in BJJ. Attacking perspecti
     },
     {
       "@type": "Question",
-      "name": "What is the most critical hip position during this transition and why?",
+      "name": "Leg Drag to North-South: where must your hips be?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Your hips must stay extremely low throughout the entire transition—sliding across the mat rather than lifting. Lifting your hips creates space that allows the opponent to insert frames, recover guard with a knee, or turn to turtle. Low hips maintain constant pressure and prevent defensive reactions."
