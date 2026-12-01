@@ -16,6 +16,11 @@
 // 3. SHARE1 (v1.336.0): the three playable prompts tell the bot to name the position or move first in every NEW question.
 //    Their required-topic lists, with examples that never named the move, wrote the same question on many decks with
 //    different answers (75 texts on 1 Dec 2026). Mutant: the line removed from one prompt → the first test red.
+// 4. WORD1's ratchet (scripts/check_question_length.py, ci-validate): the count of playable questions over 70 may only
+//    fall, so every prompt that adds cards asks for 70 or fewer with no escape: the old "where the meaning holds" is gone
+//    from the four flashcards sections, and the two workflow bots that may write a card (the weekly content bot's agent,
+//    the analytics bot) ask for it too. Mutants: the escape put back in one section → the first test red; the line removed
+//    from either workflow → the last test red.
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync, readdirSync, statSync } from "node:fs";
@@ -44,7 +49,8 @@ test("the content bot's flashcards sections keep every existing question and onl
     assert.doesNotMatch(s.heading, /improve/i, `${s.prompt}: its flashcards heading tells the bot to improve existing cards: "${s.heading}"`);
     assert.doesNotMatch(s.body, /(improve|rewrite|reword|rephrase|shorten)\s+(the\s+)?(existing\s+)?(flashcards?|questions?)/i, `${s.prompt}: its flashcards section asks for existing questions to be changed`);
     assert.match(s.body, /KEEP every existing flashcard's `question` EXACTLY as it is written/, `${s.prompt}: the keep rule`);
-    assert.match(s.body, /70 characters or fewer/, `${s.prompt}: the soft target for new questions`);
+    assert.match(s.body, /70 characters or fewer, always/, `${s.prompt}: new questions at 70 or fewer (WORD1's ratchet)`);
+    assert.doesNotMatch(s.body, /where the meaning holds/, `${s.prompt}: an escape from the 70 the ratchet does not grant`);
     // SHARE1 (v1.336.0): a deck's new question names its move first, so no two decks ask the same words for two facts
     if (/^(POSITION|TRANSITION|SUBMISSION)_PROMPT$/.test(s.prompt)) {
       named++;
@@ -93,4 +99,12 @@ test("no prompt under scripts/ names a real coach as a style (CARD1-S1a; the own
   assert.deepEqual(hits, [], "a real coach is named in a prompt (archetypes only)");
   // the kept files still hold what they hold (a KEEPS row that matches nothing is stale and fails)
   for (const f of KEEPS.keys()) assert.ok(kept.some((h) => h.startsWith(f + ":")), `${f} is listed as keeping names, and names none: drop its row`);
+});
+
+test("the two workflow bots that may write a card ask for questions of 70 characters or fewer (WORD1's ratchet)", () => {
+  for (const wf of ["content-improvement-bot.yml", "analytics-content-improvement.yml"]) {
+    const text = readFileSync(resolve(ROOT, ".github/workflows", wf), "utf8");
+    assert.match(text, /question you add is 70 characters or fewer|new question is 70 characters\s+or fewer/, `${wf}: new questions at 70 or fewer`);
+    assert.match(text, /question-length ratchet fails a new playable question over 70/, `${wf}: names the gate that holds it`);
+  }
 });

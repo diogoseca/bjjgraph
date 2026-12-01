@@ -652,11 +652,19 @@ test("a mouse can drag the option row, and a drag is not a pick", async ({ page 
 // as loaded now); ONE press reaches what the second tap reached (the card and the hand gone, both steps' beats, free roam);
 // a node click from there stages fresh. What is no longer claimed, because it is no longer true: "the hand survived" a
 // press on the map. The address, the title, Back and Forward are map-press-closes-page.spec.ts's.
+// ROLLCARD (1 Dec 2026, dev 64cf05bde's push run, shard 4: "the card is up to begin with", false, at 757 ms; 1 red in 644
+// e2e-full runs since 14 Oct). THE ARRIVAL IS WALL-CLOCK: on a page address the first hand and this card are dealt inside
+// `reader.open`, which runs only once the lazily imported reader.js has arrived (`_readArticle`, since v1.225.0). Pumping the
+// game clock does not settle a download, so the read below raced the module and once lost. The boot now waits for the reader
+// to be ready, as the commit-camera test below always has and url-arrival.spec.ts has since v1.225.0. THE CLAIM IS UNCHANGED:
+// the card must still be up to begin with; only the moment of the read moved, to after the arrival. Measured with reader.js
+// held 1.5 s by the harness: red without the wait (CI's error), green with it.
 test("one press on the bare map closes the card and the hand at once (free roam), and a node click stages fresh", async ({
   page,
 }) => {
   const j = journey(page)
   await j.boot("/Positions/Side-Control/Bottom")
+  await expect(page.locator('[data-reader-ready="true"]')).toBeVisible()
   await j.advance(6000)
   for (let i = 0; i < 3; i++) {
     await page.evaluate(() => document.body.getBoundingClientRect().top)

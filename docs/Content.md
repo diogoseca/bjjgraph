@@ -430,7 +430,10 @@ question asks for exactly what that line says.
 6. **Said positively,** unless the negative is the fact ("their free hand can't reach to tap").
 7. **The answer does not move.** The answer line stays right and every distractor stays wrong. Keep timing, role, safety,
    gi or no-gi, direction, and "best" or "main" where a distractor is partly right.
-8. **70 characters or fewer** when the meaning allows (a tall phone's two-line fold shows it whole), never over 100.
+8. **70 characters or fewer** (a tall phone's two-line fold shows it whole). The schema still allows 100 for older
+   cards, but for playable cards the question-length ratchet (`npm run validate:question-length`, in ci-validate) lets the
+   count over 70 only fall: a new card over 70 fails, and a change that shortens long cards locks the gain in with
+   `python3 scripts/check_question_length.py --accept --reason "<what shortened them>"`.
 
 Rewording an existing question keeps its key (`id`, CARD1-S2), and rewords every card that holds the same text alike.
 The batch tool does both, most-met first, and verifies the result against git (WORD1, v1.316.0). Model calls and token
