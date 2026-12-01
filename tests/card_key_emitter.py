@@ -48,7 +48,7 @@ class CardKeyEmitter(unittest.TestCase):
         self.assertEqual([N._card_key(c) for c in (kept, own, plain)], [fnv1a32(OLD)] * 3)
 
     def test_a_malformed_id_is_refused(self):
-        for bad in ("XYZ", "0BADC0DE", "0badc0d", 12345678):
+        for bad in ("XYZ", "0BADC0DE", "0badc0d", 12345678, "0badc0de\n"):   # the last: EKEY1-R1, M1 (`\Z`, never `$`)
             with self.assertRaises(SystemExit, msg=repr(bad)):
                 N._qa_cards([{"question": NEW, "answer": ANSWER, "id": bad}])
 

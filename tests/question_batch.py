@@ -10,7 +10,9 @@ What is pinned, by claim:
   · the batch is most-met first by the practice queue's weight, read from an emitted wire by the app's Python reader;
   · every copy keeps its key (the id of the replaced text, or its own id), and nothing is written unless every unit
     passes; a rewrite that another card already holds, or that hashes to another card's key, is refused;
-  · the verifier fails a WRONG id (which check_card_keys.py cannot see), a reword outside the batch, and zero compared.
+  · the verifier fails a WRONG id (which check_card_keys.py cannot see), a reword outside the batch, and zero compared;
+  · (EKEY1, v1.334.0) a file the batch rewrites keeps its defensive options byte-identical: an escape card's key is its
+    option's label, and this tool rewords questions only (no escape mode, by the orchestrator's ruling).
 """
 import copy
 import json
@@ -46,6 +48,9 @@ def write(root, rel, data):
     p.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n")
 
 
+OPTION = {"action": "Frame on the hip by turning in", "when_to_use": "Early.", "targets_outcome": "Half Guard/Bottom"}
+
+
 def corpus(root):
     """Half Guard holds LONG_A in its family tier and LONG_B in its top deck; a transition holds LONG_A again (the same
     answer line: one unit, two copies) and LONG_C, which a submission also holds with ANOTHER answer line (refused)."""
@@ -57,7 +62,9 @@ def corpus(root):
         "name": "Half Guard Pass", "from_position": "Half Guard/Top",
         "attacker": {"flashcards": [card(LONG_A, "One leg trapped", ("Both legs", "No legs", "Three legs"))]},
         "defender": {"flashcards": [card("Where do your knees point when you defend this pass, early on?", "At them",
-                                         id="0badc0de")]}})
+                                         id="0badc0de")],
+                     # EKEY1 (v1.334.0): an escape card's key is its option's label, so no question writer touches these
+                     "defensive_options": [dict(OPTION)]}})
     write(root, "content/Submissions/Kimura.json", {
         "name": "Kimura", "attacker": {"flashcards": [card(LONG_C, "Elbow to ribs")]}, "defender": {"flashcards": []}})
 
@@ -253,6 +260,8 @@ class Steps(unittest.TestCase):
         for c in (fam, att):
             self.assertEqual((c["question"], c["id"]), (NEW[LONG_A], fnv1a32(LONG_A)))
         self.assertEqual(json.loads((self.root / "content/Positions/Half Guard.json").read_text())["top"]["flashcards"][0]["question"], LONG_B)
+        # EKEY1: the file it rewrote keeps its defensive options byte-identical (an escape card's key is its label)
+        self.assertEqual(json.loads((self.root / "content/Transitions/Half Guard Pass.json").read_text())["defender"]["defensive_options"], [OPTION])
         # a rerun finds it done; a source changed since --select is refused
         self.assertEqual(R.apply_batch(self.root, self.dir, 100)["already"], 2)
         (self.dir / "overrides.json").write_text(json.dumps({}))

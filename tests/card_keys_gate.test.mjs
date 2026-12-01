@@ -97,6 +97,8 @@ test("one array: two questions under one key, or a malformed id, fail", () => {
   fail(run((d) => { d.top.flashcards[0].id = "0badc0de"; d.top.flashcards[1].id = "0badc0de"; return d; }, { args: [] }), /held by 2 different questions/, "a duplicate id");
   fail(run((d) => { d.top.flashcards[0].id = H(card(2).question); return d; }, { args: [] }), /held by 2 different questions/, "an id equal to another card's text hash");
   fail(run((d) => { d.top.flashcards[0].id = "0BADC0DE"; return d; }, { args: [] }), /not 8 lowercase hex digits/, "malformed");
+  // EKEY1-R1 (the PR #483 read, M1): Python's `$` matched before a final newline, so this passed while the app refuses it
+  fail(run((d) => { d.top.flashcards[0].id = H(card(1).question) + "\n"; return d; }, { args: [] }), /not 8 lowercase hex digits/, "an id ending in a newline");
 });
 
 test("absence is never a pass: no content, a base that is not a commit, a base with no card", () => {

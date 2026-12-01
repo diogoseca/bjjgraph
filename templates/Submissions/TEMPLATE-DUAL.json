@@ -666,6 +666,11 @@
               "targets_outcome"
             ],
             "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{8}$",
+                "description": "The escape card's key (EKEY1): 8 lowercase hex digits. Leave it out while the option's printed card label (the opening words of its action, scripts/submission_choices.py short_response) has never been reworded: its key is then the hash of that label. The FIRST rewording that changes the label writes here the escape's current key, the hash of the label it was first shipped with; an option that already carries an id keeps it unchanged through every later rewording, whatever its label then says. A new escape writes nothing here, ever. An escape replaced by a new one at its destination is recorded, with its reason, by scripts/check_card_keys.py --accept-escape-replacement. That gate fails any other value, so every player keeps the escape's answer and schedule."
+              },
               "action": {
                 "type": "string"
               },
