@@ -60,6 +60,12 @@ async function setup(page: Page) {
     const a = (window as W).__neural
     return !!(a && a.nodes && a.nodes.length && a.flashcards && a.flashcards.decks && Object.keys(a.flashcards.decks).length && a.curriculum)
   }), { timeout: 60_000, message: "graph, deck manifest and curriculum in" }).toBe(true)
+  // the intro deals the first roll at about 3 s of its clock (`startRoll`, EARLY1); a player opens the drawer after it, so the
+  // journeys do: its deal (and its camera's opening) is not a look's doing, and would read as one (NOT COVERED: an open in
+  // those first seconds, where the deal's camera may take the map from a card's look)
+  for (let i = 0; i < 12 && (await page.evaluate(() => (window as W).__neural.currentPos == null)); i++) await j.advance(1000)
+  expect(await page.evaluate(() => (window as W).__neural.currentPos != null), "premise: the intro has dealt its first roll").toBe(true)
+  await j.advance(2000)
   await page.evaluate(() => (window as W).__neural.setPaused(true))
   // these journeys answer CARDS: the player knows the moves the plan would ask (the cloze has its own journeys)
   await j.knowsPlanMoves()
@@ -87,6 +93,10 @@ const page$ = (page: Page) => page.evaluate(() => {
     at: a._focusedMini && a._focusedMini() && a._focusedMini().at ? a._focusedMini().at() : null,
   }
 })
+/** the pumped clock RENDERS ONCE PER `advance()` (app `advance`: "sim every tick, RENDER once at the end"), and the light's first
+ *  render only sets its fade clock (dt 0): two pumps, so the second render is the one that lights. A browser's rAF renders
+ *  every frame, where the same fade takes its 250 ms. */
+const settle = async (j: W) => { await j.advance(1500); await j.advance(1500) }
 /** the map's one look: the node it holds (`_shownNode`), its frame's own light, and where the frame put it on screen */
 const look = (page: Page) => page.evaluate(() => {
   const a = (window as W).__neural, n = a._shownNode && a._shownNode(), L = a._lastLight
@@ -149,7 +159,7 @@ for (const touch of [true, false]) {
       const { j } = await setup(page)
       await openMaster(page, touch)
       await expect(page.locator("[data-master-dock]")).toBeVisible({ timeout: 30_000 })
-      await j.advance(3000)
+      await settle(j)
       const p = await page$(page), m = await look(page), want = await seatOf(page, p.key!)
       expect([m.id, m.by], "the map holds the card's node, on its side, as a Practice card's look").toEqual([want, 1])
       if (touch) {
@@ -163,7 +173,7 @@ for (const touch of [true, false]) {
       const next = await page.evaluate(() => { const a = (window as W).__neural, s = a._session; return s.keys.findIndex((k: string, i: number) => i > s.idx && a._masterSeatOf(s, k) !== a._masterSeatOf(s, s.keys[s.idx])) })
       expect(next, "premise: the session holds a second place").toBeGreaterThan(0)
       await page.evaluate((i) => { const a = (window as W).__neural; a._sessionOpeners[i]() }, next)
-      await j.advance(3000)
+      await settle(j)
       const k2 = await page.evaluate(() => { const a = (window as W).__neural; return a._session.keys[a._session.idx] })
       expect((await look(page)).id, "the next place's card: the look moved to it").toBe(await seatOf(page, k2))
     })
@@ -172,7 +182,7 @@ for (const touch of [true, false]) {
       const { j } = await setup(page)
       await openMaster(page, false)
       await expect(page.locator("[data-master-dock]")).toBeVisible({ timeout: 30_000 })
-      await j.advance(3000)
+      await settle(j)
       const card = await look(page), r0 = await roll(page)
       // an orb on the visible map that is not the card's: one of the moves its light shows, on screen and clear of the drawer
       const tgt = await page.evaluate(() => {
