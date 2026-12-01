@@ -1,4 +1,4 @@
-"""EKEY1 (v1.310.0): the content bot never changes an EXISTING escape card's label.
+"""EKEY1 (v1.323.0): the content bot never changes an EXISTING escape card's label.
 
 A player's answers on an escape card are filed under its key: its option's `id`, else the hash of its printed label, which
 `short_response` clips from the opening words of `defender.defensive_options[].action`. `restore_escape_labels`

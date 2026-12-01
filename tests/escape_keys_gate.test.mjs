@@ -1,4 +1,4 @@
-// EKEY1 (v1.310.0): THE ESCAPE HALF OF THE CARD-KEY GATE, scripts/check_card_keys.py (ci-validate: `--baseline-ref HEAD^1`),
+// EKEY1 (v1.323.0): THE ESCAPE HALF OF THE CARD-KEY GATE, scripts/check_card_keys.py (ci-validate: `--baseline-ref HEAD^1`),
 // run on fixture git repositories that hold their OWN copy of the escape code (scripts/submission_choices.py and what it
 // imports): a base commit, then an edit in the working tree, then the gate.
 // A player's answers on an escape card are filed under "e" + the escape's key: its `k` (an authored `id` that differs from
@@ -12,7 +12,7 @@
 //   · the emitter's refusals reach the gate: a malformed id, two escapes under one key;
 //   · ABSENCE IS NEVER A PASS: submission records with no code to compile them, a base without that code, no escape card
 //     compiled at all: each FAILS. A tree with neither (the card half's own fixtures) is skipped, and says so.
-// MUTANTS (each red here, named in the archive's v1.310.0 entry): the base compiled by the working tree's code → "short_response";
+// MUTANTS (each red here, named in the archive's v1.323.0 entry): the base compiled by the working tree's code → "short_response";
 // step 1 (the same row and destination) removed from `pair_escapes` → "reworded without its id"; step 0 (the same label)
 // removed → "an id dropped"; the clip-follow check removed → "the clip row"; the zero floor removed → "nothing compiled".
 import { test } from "node:test";

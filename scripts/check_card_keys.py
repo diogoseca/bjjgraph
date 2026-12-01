@@ -85,7 +85,7 @@ def _at(o, path):
     return o
 
 
-# ── ESCAPE CARDS (EKEY1, v1.310.0) ────────────────────────────────────────────────────────────────────────────────────────
+# ── ESCAPE CARDS (EKEY1, v1.323.0) ────────────────────────────────────────────────────────────────────────────────────────
 # A player's answers on an escape card (the defender's way out of a submission) are filed under "e" + the escape's KEY in
 # the `moves` record: the choice's `k` when the wire carries one, else fnv1a32 of its printed label (neural/src/app.src.jsx
 # `_moveKey`). The label is not authored: `short_response` (scripts/submission_choices.py) clips it from the defensive

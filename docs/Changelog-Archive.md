@@ -23305,4 +23305,5 @@ and chunks unchanged.
 
 **Not covered:** an option the bot deletes is not put back (counted by the gate as a deletion, as a deleted card is);
 a renamed submission re-keys its state (the ordinals' rule, not this key's); no tool rewords an escape label yet
-(`rewrite_questions.py` touches flashcards only, pinned).
+(`rewrite_questions.py` touches flashcards only: both its writers, `apply_rewrites` and PR #480's `apply_batch`, are
+pinned to leave defensive options byte-identical; a mutant of the batch writer that touches one turns question_batch red).

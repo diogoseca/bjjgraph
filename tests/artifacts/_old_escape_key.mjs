@@ -1,4 +1,4 @@
-// WHAT AN OLDER BUILD DOES WITH A KEYED ESCAPE CARD (EKEY1, v1.310.0; the orchestrator's ruling (d): "no production step
+// WHAT AN OLDER BUILD DOES WITH A KEYED ESCAPE CARD (EKEY1, v1.323.0; the orchestrator's ruling (d): "no production step
 // first, accepted on your proof against v1.306.2, which must be IN the PR"). Each older release's REAL app class and REAL
 // owner host, built from git's own copy of its sources (the pattern of tests/artifacts/_old_carry_marker.mjs), meets a
 // record holding an escape row filed under its KEY ("e" + the hash of the label it was first shipped with) and the wire

@@ -17716,7 +17716,7 @@ class Component extends DCLogic {
   //           ordinal (node_ordinals.json), never an index or a name; a threat is the OPPONENT's
   //           move from here, so it files under the opponent's role — the same fact.
   //   move  = the technique's site ordinal; an escape is "e" + ITS KEY, because two escapes of one
-  //           submission can share a destination and differ only by name. ITS KEY (EKEY1, v1.310.0; the
+  //           submission can share a destination and differ only by name. ITS KEY (EKEY1, v1.323.0; the
   //           owner's U220 a) is a card's, by `cardKey`'s own rule: the wire choice's `k` when it carries
   //           one, else the FNV-1a of its printed label, which is every escape's key until one is reworded.
   //           The label is clipped from the authored `defensive_options[].action` (scripts/submission_choices.py
