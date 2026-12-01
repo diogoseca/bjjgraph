@@ -570,7 +570,7 @@
     ],
     "flashcards": [
       {
-        "question": "Your opponent drives heavy pressure into your knee shield — how do you keep the frame?",
+        "question": "Knee Shield, they drive heavy pressure: how do you keep the frame?",
         "answer": "Brace your knee shield by keeping your shin at approximately 45 degrees across their chest while engaging your hip flexors to push outward. Support the frame with your elbow behind your knee for additional structural integrity. If they continue driving, hip escape away to create angle rather than absorbing pressure directly. Your free hand should frame on their shoulder or bicep to create secondary support.",
         "answer_line": "Shin at 45°, elbow braces the knee",
         "distractors": {
@@ -581,10 +581,11 @@
           "trap": [
             "Let the shield flatten, absorb it"
           ]
-        }
+        },
+        "id": "289bed7d"
       },
       {
-        "question": "What are the essential grips for maintaining knee shield half guard bottom?",
+        "question": "Knee Shield Half Guard bottom: what are the key grips?",
         "answer": "Primary grip should control opponent's near arm—sleeve grip in gi, wrist control in no-gi—preventing them from establishing crossface. Secondary grip controls far collar or behind their head to manage distance and prevent posture. In no-gi, an overhook on their near arm combined with head control provides excellent retention. Never allow both your arms to be controlled simultaneously.",
         "answer_line": "Control near arm, far collar/head",
         "distractors": {
@@ -595,10 +596,11 @@
           "trap": [
             "Let them control both your arms"
           ]
-        }
+        },
+        "id": "5deaa811"
       },
       {
-        "question": "How do you shut down the opponent's knee slice attempt through your knee shield?",
+        "question": "Knee Shield, they start a knee slice: how do you shut it down?",
         "answer": "As they begin the knee slice, lower your knee shield and drive your shin into their hip or thigh rather than their chest—this blocks the slice angle. Simultaneously frame on their shoulder with your hand to prevent forward pressure. Hip escape away from the direction of their slice while maintaining your bottom leg hook. If they persist, transition to deep half by diving under their weight as they commit forward.",
         "answer_line": "Lower shin to hip, escape the angle",
         "distractors": {
@@ -609,10 +611,11 @@
           "trap": [
             "Hold flat shin, absorb the slice"
           ]
-        }
+        },
+        "id": "71ef0db8"
       },
       {
-        "question": "What grip priorities should you establish when entering knee shield from flat half guard?",
+        "question": "Flat Half Guard to Knee Shield: what order do you build it in?",
         "answer": "First establish frame with near arm on their bicep or shoulder to create space for shield insertion. Second, hip escape and insert knee shield as high as possible across their chest. Third, establish collar or sleeve grip to prevent them from collapsing the newly established shield. Finally, secure your bottom leg hook behind their far leg. The sequence must be quick—any delay allows them to smash the shield before it's established.",
         "answer_line": "Frame arm, insert shield, then grip",
         "distractors": {
@@ -623,10 +626,11 @@
           "trap": [
             "Wait for space before framing"
           ]
-        }
+        },
+        "id": "4d870d16"
       },
       {
-        "question": "How do you effectively threaten sweeps while maintaining defensive integrity?",
+        "question": "Knee Shield Half Guard: how do you threaten sweeps and stay safe?",
         "answer": "Use your grips and hip movement to create sweep angles without fully committing your weight. Threaten the underhook sweep by attempting to swim for underhook, which forces opponent to defend and creates passing hesitation. Keep one hand ready to frame if the sweep fails. The threat of sweeps is often more valuable than the sweep itself—it prevents opponent from committing fully to passing, buying time for better opportunities.",
         "answer_line": "Threaten sweeps, don't fully commit",
         "distractors": {
@@ -637,10 +641,11 @@
           "trap": [
             "Throw both hands into the sweep"
           ]
-        }
+        },
+        "id": "26c0d49c"
       },
       {
-        "question": "Your opponent successfully flattens your knee shield slightly. What immediate recovery do you make?",
+        "question": "Knee Shield, they flatten it slightly: how do you recover right away?",
         "answer": "Immediately frame on their shoulder with both hands and explosive hip escape away from them to recreate space. As space opens, re-insert your knee shield at the highest position possible. If they maintain pressure preventing re-insertion, transition to alternative guards—deep half if they're committed forward, butterfly or closed guard if they create distance. Never fight to maintain a compromised knee shield position.",
         "answer_line": "Frame shoulder, re-escape hips",
         "distractors": {
@@ -651,10 +656,11 @@
           "trap": [
             "Fight to hold the flattened shield"
           ]
-        }
+        },
+        "id": "8c398883"
       },
       {
-        "question": "How do you manage energy when defending persistent passing pressure from knee shield?",
+        "question": "Knee Shield, constant passing pressure: how do you save energy?",
         "answer": "Rely on skeletal structure rather than muscle tension—your shin bone does the work, not your leg muscles. Use efficient hip escapes rather than pushing against their weight. Time your defensive movements to their pressure waves rather than maintaining constant tension. Create micro-rests by establishing strong frames then relaxing muscles while maintaining frame position. Attack periodically to make them defensive, creating recovery opportunities.",
         "answer_line": "Use bone structure, not muscle",
         "distractors": {
@@ -665,10 +671,11 @@
           "trap": [
             "Match their pressure force for force"
           ]
-        }
+        },
+        "id": "2f43aa94"
       },
       {
-        "question": "Your opponent stands up from knee shield top position. How do you immediately transition?",
+        "question": "Knee Shield, they stand up: what do you do right away?",
         "answer": "This is an opportunity, not a defensive crisis. Immediately hook their standing leg with your bottom leg and swim to X-guard or single leg X-guard by inverting your hips and establishing double hooks on their standing leg. Alternatively, elevate their standing leg with your knee shield while grabbing their ankle to enter technical stand-up or single leg attack. Standing creates space you can exploit—follow their hips with your hooks as they rise.",
         "answer_line": "Hook the leg, swim to X-guard",
         "distractors": {
@@ -679,7 +686,8 @@
           "trap": [
             "Let them stand, reset your guard"
           ]
-        }
+        },
+        "id": "aba5bfa3"
       }
     ],
     "decision_tree": [

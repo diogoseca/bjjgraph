@@ -346,7 +346,7 @@
         }
       },
       {
-        "question": "How should you release the toe hold after your training partner taps?",
+        "question": "Toe Hold, they tap: how do you release it?",
         "answer": "Immediately stop all rotational pressure upon hearing or feeling the tap. Slowly release your figure-four grip while maintaining light contact with the foot rather than dropping it abruptly. Allow the opponent's foot to return to its neutral position naturally. Release the Inside Sankaku leg entanglement and give your partner space to assess their ankle. Verbally confirm they are okay before resuming training.",
         "safety_critical": true,
         "answer_line": "Stop, release slowly, check in",
@@ -358,7 +358,8 @@
           "trap": [
             "Torque harder after the tap"
           ]
-        }
+        },
+        "id": "fe59e81e"
       },
       {
         "question": "They straighten the trapped leg to relieve your toe hold—what adjustment stops the escape?",

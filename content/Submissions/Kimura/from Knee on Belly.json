@@ -374,7 +374,7 @@
         }
       },
       {
-        "question": "How should you release the Kimura after your training partner taps?",
+        "question": "Kimura, they tap: how do you release it?",
         "answer": "Immediately stop all rotational pressure the instant the tap is detected. Reverse the rotation slowly and return the arm toward its neutral starting position. Release the figure-four grip completely and allow your partner to self-assess their shoulder mobility before continuing. Never release suddenly or allow the arm to spring back, as this can cause injury from recoil. The release should be as controlled as the application.",
         "safety_critical": true,
         "answer_line": "Stop pressure, lower arm slowly",
@@ -386,7 +386,8 @@
           "trap": [
             "Finish the rotation to be sure"
           ]
-        }
+        },
+        "id": "2c88249c"
       },
       {
         "question": "What grip adjustments maximize rotational torque during the Kimura finish?",

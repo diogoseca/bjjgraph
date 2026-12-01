@@ -349,9 +349,10 @@
         "answer_line": "A posted hand is the arm they want"
       },
       {
-        "question": "Once the figure-four grip is closed, what is the better answer — the shoulder or the leg?",
+        "question": "Kimura Trap, their figure-four is closed: what is your best way out?",
         "answer": "The leg. Fighting the closed grip pits arm strength against a lever built to beat it, while passing the entangled leg removes the anchor that makes the grip into control, and it takes you to side control.",
-        "answer_line": "Pass the leg, not the shoulder"
+        "answer_line": "Pass the leg, not the shoulder",
+        "id": "f1e95685"
       },
       {
         "question": "What is the danger of ripping the arm out late?",

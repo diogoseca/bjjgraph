@@ -248,7 +248,7 @@
         }
       },
       {
-        "question": "What is the optimal height to maintain the trapped arm across the opponent's body?",
+        "question": "Gift Wrap: where across their body should the trapped arm sit?",
         "answer": "The trapped arm should be pulled high across the opponent's chest toward their opposite shoulder. This high positioning prevents arm recovery through shoulder rotation and maintains maximum control effectiveness. If the arm drifts too low toward the hip or waist, the opponent gains mechanical advantage to extract the arm through rotational movements.",
         "answer_line": "Chest-high, toward far shoulder",
         "distractors": {
@@ -259,7 +259,8 @@
           "trap": [
             "Let it rest near the waist"
           ]
-        }
+        },
+        "id": "bceb482c"
       },
       {
         "question": "They keep both arms tight from mount bottom: how do you create the Gift Wrap entry?",

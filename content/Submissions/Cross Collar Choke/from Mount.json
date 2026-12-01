@@ -542,7 +542,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the most critical window of opportunity for defending the Cross Collar Choke from Mount?",
+        "question": "Cross Collar Choke from Mount: what is your best chance to defend?",
         "answer": "The most critical window is when the opponent inserts the first collar grip, before the second hand is established. At this stage, two-on-one grip stripping is highly effective because only one hand needs to be removed and the opponent's base is weakened from reaching. Once both grips form the X-formation, defense becomes exponentially harder as bilateral compression begins immediately.",
         "safety_critical": false,
         "answer_line": "Strip the first grip early",
@@ -554,10 +554,11 @@
           "trap": [
             "Extend arms to create distance"
           ]
-        }
+        },
+        "id": "cd0b5ec1"
       },
       {
-        "question": "When should you tap to a Cross Collar Choke from Mount during training?",
+        "question": "Cross Collar Choke from Mount, in training: when do you tap?",
         "answer": "Tap immediately when you feel bilateral pressure on both sides of your neck and cannot strip either grip. Blood chokes can cause unconsciousness in 4-8 seconds, leaving almost no margin for last-second escapes once the choke is fully locked. In training, tapping early preserves your safety and allows you to reset and practice the earlier defensive windows where prevention is most effective.",
         "safety_critical": true,
         "answer_line": "Tap at bilateral neck pressure",
@@ -569,10 +570,11 @@
           "trap": [
             "Fight it until vision goes dark"
           ]
-        }
+        },
+        "id": "d11d7898"
       },
       {
-        "question": "Why is pushing them away with extended arms a dangerous cross collar choke defense?",
+        "question": "Cross Collar Choke: what is the main risk of straight-arm pushing?",
         "answer": "Extended arms create immediate armbar and Americana opportunities from mount. The opponent can abandon the choke attempt and transition to a joint lock on the extended limb, which may be even harder to defend than the original choke. This compounds the danger by giving the attacker a second high-percentage submission option. Proper defense uses two-on-one grip control with elbows kept tight to the body.",
         "safety_critical": false,
         "answer_line": "Extended arms invite armbar",
@@ -584,10 +586,11 @@
           "trap": [
             "It's the fastest way to create space"
           ]
-        }
+        },
+        "id": "185e5338"
       },
       {
-        "question": "How do you use bridge timing to escape the Cross Collar Choke setup from Mount?",
+        "question": "Cross Collar Choke from Mount: when do you bridge to escape the setup?",
         "answer": "Time your bridge to coincide with the opponent reaching for the second collar grip, when their base is temporarily weakened by the forward weight shift required to thread the hand. The reaching motion lifts their center of gravity and removes one posting hand, making your bridge significantly more effective. Combine the bridge with trapping their remaining posting arm on the same side to eliminate their base entirely.",
         "safety_critical": false,
         "answer_line": "Bridge as second hand reaches",
@@ -599,10 +602,11 @@
           "trap": [
             "Bridge only once choke is locked"
           ]
-        }
+        },
+        "id": "5815ffe2"
       },
       {
-        "question": "What visual and tactile cues show a cross collar choke is being set up from mount?",
+        "question": "Cross Collar Choke from Mount: what sign shows they are setting it up?",
         "answer": "Visual cues include the opponent reaching cross-body toward your far collar, dropping chest weight forward, and threading a second hand under the first arm. Tactile cues include feeling fingers inserting inside your collar behind your neck, wrist bone pressure against the side of your neck, and increasing cross-face pressure from the forearm of the gripping arm. Recognizing these early allows defense at the grip stage rather than the finish.",
         "safety_critical": false,
         "answer_line": "Fingers deep inside your collar",
@@ -614,7 +618,8 @@
           "trap": [
             "Single grip, no real danger yet"
           ]
-        }
+        },
+        "id": "205980ad"
       }
     ],
     "training_progressions": [

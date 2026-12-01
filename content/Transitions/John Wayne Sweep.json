@@ -415,7 +415,7 @@
     ],
     "flashcards": [
       {
-        "question": "John Wayne Sweep (top): Which lower-body pairing signals the knee lever?",
+        "question": "John Wayne Sweep, top: what lower-body pairing signals the knee lever?",
         "answer": "A shallow lower-leg anchor with the opposing knee entering your hip signals the sweep.",
         "answer_line": "Shallow ankle hook, knee at your hip",
         "distractors": {
@@ -426,10 +426,11 @@
           "trap": [
             "Knee on hip, lower leg fully free"
           ]
-        }
+        },
+        "id": "6eb6538f"
       },
       {
-        "question": "John Wayne Sweep (top): What support matters before the sweep controls your posts?",
+        "question": "John Wayne Sweep, top: what support counts before your posts are tied?",
         "answer": "Keep a hand or foot able to support the tipping direction before the upper body is captured.",
         "answer_line": "Hand or foot supporting tipping side",
         "distractors": {
@@ -440,10 +441,11 @@
           "trap": [
             "Hand posted opposite the tip"
           ]
-        }
+        },
+        "id": "de657d0e"
       },
       {
-        "question": "John Wayne Sweep (top): What upper-body connection should you deny early?",
+        "question": "John Wayne Sweep, top: what upper-body link should you deny early?",
         "answer": "Avoid letting the bottom player connect their upper body directly under your base.",
         "answer_line": "Underhook joins torso under base",
         "distractors": {
@@ -454,10 +456,11 @@
           "trap": [
             "Wrist on ankle, shoulder outside hip"
           ]
-        }
+        },
+        "id": "6a80d1f9"
       },
       {
-        "question": "John Wayne Sweep (top): When is removing the ankle anchor most appropriate?",
+        "question": "John Wayne Sweep, top: when is it best to remove the ankle anchor?",
         "answer": "Address the shallow foot anchor while the knee and hip can still move safely.",
         "answer_line": "Before knee and hip are fixed",
         "distractors": {
@@ -468,10 +471,11 @@
           "trap": [
             "After opponent settles on top"
           ]
-        }
+        },
+        "id": "4354bb23"
       },
       {
-        "question": "John Wayne Sweep (top): Your base is already lost. How should you follow the reversal?",
+        "question": "John Wayne Sweep, top, base lost: how do you go with the reversal?",
         "answer": "Do not post a locked arm or twist a trapped knee to resist a completed reversal.",
         "answer_line": "Accept fall, rebuild landing frames",
         "distractors": {
@@ -482,7 +486,8 @@
           "trap": [
             "Turn trapped knee to stay chest-down"
           ]
-        }
+        },
+        "id": "a0130ad9"
       }
     ],
     "training_progressions": [

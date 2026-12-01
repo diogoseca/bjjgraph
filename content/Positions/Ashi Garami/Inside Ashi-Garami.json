@@ -93,7 +93,7 @@
     ],
     "flashcards": [
       {
-        "question": "In inside ashi top, they bridge explosively to clear your inside leg - what do you adjust?",
+        "question": "Inside Ashi top, they bridge to clear your inside leg: what do you do?",
         "answer": "Drop your weight into the inside leg, driving your shin deeper across their hip while simultaneously pulling their trapped leg tighter into your body. Use the bridging momentum against them by switching your angle toward their head slightly, which loads more weight onto the inside leg and makes it harder to clear. If they continue bridging, this often exposes their heel for immediate attack opportunities.",
         "answer_line": "Drop weight, drive shin deeper",
         "distractors": {
@@ -104,10 +104,11 @@
           "trap": [
             "Bail the leg, scramble to knees"
           ]
-        }
+        },
+        "id": "978687e9"
       },
       {
-        "question": "What are the essential grips and leg positions for maintaining Inside Ashi-Garami from top?",
+        "question": "Inside Ashi-Garami top: what grip and body angle hold the position?",
         "answer": "The inside leg must be positioned across opponent's near hip with your foot planted on their far side. The outside leg hooks behind their knee with your instep engaged against the back of their knee joint. Hands should secure their heel with a C-grip (fingers on heel, thumb on Achilles) or prepare for figure-four grip. Your chest stays connected to their trapped leg while maintaining perpendicular body alignment at approximately 90 degrees to their body.",
         "answer_line": "C-grip heel, 90-degree perpendicular",
         "distractors": {
@@ -118,10 +119,11 @@
           "trap": [
             "Face opponent's upper body directly"
           ]
-        }
+        },
+        "id": "f6bff07f"
       },
       {
-        "question": "In inside ashi top, how do you stop them pulling their leg back to extract the heel?",
+        "question": "Inside Ashi top, they pull their leg to free the heel: what stops it?",
         "answer": "Immediately clamp your legs tighter together and pull their heel toward your chest with increased grip pressure. Simultaneously drive your inside leg deeper across their hip to prevent them from creating space. If they continue pulling, follow their leg by scooting your hips forward to maintain connection. This defensive reaction often sets up a transition to Outside Ashi-Garami or Saddle as you follow their movement.",
         "answer_line": "Pinch knees, drag heel to chest",
         "distractors": {
@@ -132,10 +134,11 @@
           "trap": [
             "Open your legs and reset guard"
           ]
-        }
+        },
+        "id": "a87e166c"
       },
       {
-        "question": "What grip should you prioritize first when establishing Inside Ashi-Garami from top?",
+        "question": "Inside Ashi-Garami top: what grip do you get first?",
         "answer": "Prioritize controlling opponent's heel before anything else. Secure the C-grip with four fingers wrapped around the heel and thumb positioned on the Achilles tendon. This grip prevents them from rotating their knee away and establishes the foundation for all attacks. Secondary priority is ensuring your inside leg is across their hip - without heel control, all other positioning becomes meaningless as they can simply extract their leg.",
         "answer_line": "C-grip the heel first",
         "distractors": {
@@ -146,10 +149,11 @@
           "trap": [
             "Grab the collar for control"
           ]
-        }
+        },
+        "id": "5a849bdc"
       },
       {
-        "question": "How do you apply pressure in Inside Ashi-Garami without burning excessive energy?",
+        "question": "Inside Ashi-Garami top: how do you add pressure and save energy?",
         "answer": "Use structural pressure rather than muscular tension. Elevate your hips off the mat and let gravity create downward pressure on their trapped leg. Keep your legs clamped but rely on body positioning rather than constant squeezing. Maintain chest-to-leg connection to transfer your body weight into control. The perpendicular body angle naturally creates leverage without requiring continuous muscular effort - this allows you to sustain the position for extended periods while threatening submissions.",
         "answer_line": "Elevate hips, let gravity press",
         "distractors": {
@@ -160,10 +164,11 @@
           "trap": [
             "Cross ankles to lock the leg"
           ]
-        }
+        },
+        "id": "5a2f6cb5"
       },
       {
-        "question": "Your opponent rotates their knee inward toward you to defend the ankle lock - how do you respond?",
+        "question": "Inside Ashi ankle lock, they turn the knee inward: how do you respond?",
         "answer": "This is actually an opportunity rather than a problem. When they rotate their knee inward, their heel becomes exposed for inside heel hook attacks. Immediately transition your grip from C-grip to figure-four configuration around their heel, with your wrist behind their Achilles. Use this moment to advance to Honey Hole or Saddle by threading your outside leg deeper into the entanglement. Their defensive reaction has opened a more dominant position - don't chase the ankle lock, flow to the better position.",
         "answer_line": "Take the exposed inside heel hook",
         "distractors": {
@@ -174,10 +179,11 @@
           "trap": [
             "Let go and scramble to your feet"
           ]
-        }
+        },
+        "id": "c7dbb0f8"
       },
       {
-        "question": "How do you manage energy when an opponent is actively fighting to escape for an extended period?",
+        "question": "Inside Ashi-Garami, long escape fight: how do you manage energy?",
         "answer": "Relax between their escape attempts rather than maintaining maximum tension constantly. Use positional structure - perpendicular alignment, hip elevation, inside leg across hip - to hold position efficiently. When they rest, you rest. When they explode, match their intensity briefly then return to structural control. If they're burning significant energy on escapes, let them tire themselves while you maintain efficient positioning. Consider whether threatening a submission forces them to burn even more energy defending.",
         "answer_line": "Rest when they rest, hold structure",
         "distractors": {
@@ -188,10 +194,11 @@
           "trap": [
             "Muscle through with constant squeeze"
           ]
-        }
+        },
+        "id": "b8a21c38"
       },
       {
-        "question": "Your opponent partially extracts their leg and creates space - how do you recover control?",
+        "question": "Inside Ashi-Garami, they partly free their leg: what do you do first?",
         "answer": "Immediately reconnect your chest to their leg and re-clamp your legs around their trapped limb. Drive your inside leg back across their hip while pulling their heel back toward your torso. If they've created significant space, consider transitioning rather than forcing the original position - Outside Ashi-Garami or Saddle may now be more accessible than re-establishing pure Inside Ashi. Follow their leg movement rather than fighting against it, converting their escape attempt into a position advancement for you.",
         "answer_line": "Reconnect chest, re-clamp the leg",
         "distractors": {
@@ -202,7 +209,8 @@
           "trap": [
             "Kick legs open to chase the foot"
           ]
-        }
+        },
+        "id": "48fe347a"
       }
     ],
     "decision_tree": [
@@ -903,7 +911,7 @@
   },
   "flashcards_position": [
     {
-      "question": "What leg configuration defines Inside Ashi-Garami and distinguishes it from other ashi variations?",
+      "question": "Inside Ashi-Garami: what leg setup sets it apart from other ashi?",
       "answer": "In inside ashi-garami, the controlling player's inside leg crosses over the opponent's near hip with the foot planted on the far side of the body. The outside leg hooks behind the trapped knee, so the captured limb is pinned from hip to ankle by clamping pressure from both legs, with the opponent's leg trapped between the controller's legs. The \"inside\" designation refers specifically to the controlling leg lying across the near hip rather than the far hip, which is what separates it from outside ashi-garami. This near-hip placement is the single geometric feature that governs the position's rotational control and its pathways to more advanced entanglements.",
       "distractors": {
         "plausible": [
@@ -914,7 +922,8 @@
           "Outside leg pins across the chest"
         ]
       },
-      "answer_line": "Inside leg crosses the near hip"
+      "answer_line": "Inside leg crosses the near hip",
+      "id": "b8b7c18d"
     },
     {
       "question": "Why is perpendicular body alignment central to the mechanics of Inside Ashi-Garami?",

@@ -239,7 +239,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the primary control point that must be maintained throughout the transition to North-South?",
+        "question": "Side Control to North-South: what main contact do you keep throughout?",
         "answer": "Chest-to-chest pressure must be maintained throughout the entire transition. Breaking this connection creates space for opponent to insert frames, recover guard, or escape. Your sternum should remain heavy on their torso from start to finish of the movement, functioning like a rolling pin that never lifts off the surface.",
         "answer_line": "Keep chest-to-chest pressure",
         "distractors": {
@@ -250,10 +250,11 @@
           "trap": [
             "Release grips to move faster"
           ]
-        }
+        },
+        "id": "f5687ee2"
       },
       {
-        "question": "Why is the transition to North-South more effective when opponent attempts to turn into you?",
+        "question": "Side Control, they turn into you: why is North-South easier now?",
         "answer": "When opponents turn into you from Side Control, they shift their weight and remove their defensive frames momentarily. This movement creates the perfect timing window for transition because they cannot simultaneously defend the position change and complete their escape attempt. Their turning motion actually helps you complete the circular path to North-South faster by providing momentum in the direction you want to travel.",
         "answer_line": "Their turn removes their frames",
         "distractors": {
@@ -264,7 +265,8 @@
           "trap": [
             "Stop and reset your base"
           ]
-        }
+        },
+        "id": "540d9620"
       },
       {
         "question": "What is the correct path your feet should take during the transition?",
@@ -281,7 +283,7 @@
         }
       },
       {
-        "question": "They underhook your far leg during the side control to north-south walk: how do you adjust?",
+        "question": "Side Control to North-South, they underhook your far leg: what now?",
         "answer": "If opponent secures an underhook on your far leg, the North-South transition is compromised. You should immediately abandon it and either return to Side Control, transition to mount by stepping over with your hooked leg using their grip as leverage, or attack the underhook arm with a kimura. Forcing the transition against a leg underhook gives opponent leverage to recover guard or sweep you.",
         "answer_line": "Abandon it, attack the underhook",
         "distractors": {
@@ -292,10 +294,11 @@
           "trap": [
             "Force the walk to completion"
           ]
-        }
+        },
+        "id": "cad718cd"
       },
       {
-        "question": "Which submissions open up in north-south that were hard from side control?",
+        "question": "North-South: which submissions get easier than from Side Control?",
         "answer": "North-South position offers superior access to the kimura on the far arm by reaching under their body, the North-South choke by controlling the head with your arm and chest, and simultaneous arm attacks on both sides. The perpendicular angle eliminates many defensive frames that work in Side Control and allows you to isolate limbs more effectively because the opponent cannot use lateral hip escapes to create defensive angles.",
         "answer_line": "Kimura and North-South choke",
         "distractors": {
@@ -306,10 +309,11 @@
           "trap": [
             "Release pressure to check arms"
           ]
-        }
+        },
+        "id": "14a0e168"
       },
       {
-        "question": "Why must you establish new grips immediately upon reaching North-South position?",
+        "question": "North-South, on arrival: when must your new grips be in place?",
         "answer": "The moment you complete the transition is when the opponent has the best opportunity to begin their escape sequence because your old grips have been released and new ones are not yet secured. If you don't immediately secure arm controls such as double underhooks, kimura grip, or hugging the far arm, they can create frames, bridge, or start rolling to turtle. The first 1-2 seconds after arrival are critical for establishing dominant grips.",
         "answer_line": "Grips in the first 1-2 seconds",
         "distractors": {
@@ -320,10 +324,11 @@
           "trap": [
             "Relax pressure to catch breath"
           ]
-        }
+        },
+        "id": "dfbff65d"
       },
       {
-        "question": "Your opponent frames against your hip during the transition - how do you continue the movement?",
+        "question": "Side Control to North-South, they frame your hip: how do you continue?",
         "answer": "When opponent frames your hip, use your chest pressure to drive forward and collapse the frame by angling your body past it. Simultaneously accelerate your foot walk to stay ahead of their defensive structure. If the frame is strong, switch to attacking the extended arm with a kimura grip rather than fighting through the frame. The frame exposes the arm, creating an offensive opportunity from what was a defensive action.",
         "answer_line": "Collapse frame, attack the arm",
         "distractors": {
@@ -334,10 +339,11 @@
           "trap": [
             "Fight the frame with pure force"
           ]
-        }
+        },
+        "id": "96d72fd4"
       },
       {
-        "question": "What grip should you prioritize securing first upon reaching North-South position?",
+        "question": "North-South: what grip do you secure first when you arrive?",
         "answer": "Prioritize double underhooks on both arms, scooping underneath their triceps to pin their arms to their sides. This eliminates all framing ability and sets up multiple submission pathways including the North-South choke and kimura. If double underhooks are not available, secure control of the near arm with a kimura grip or hug the far arm tight to your chest. The key is denying arm mobility within the first 1-2 seconds after arrival.",
         "answer_line": "Double underhooks both arms",
         "distractors": {
@@ -348,10 +354,11 @@
           "trap": [
             "Grab both wrists immediately"
           ]
-        }
+        },
+        "id": "dc316846"
       },
       {
-        "question": "How does the direction of force change between Side Control and North-South positions?",
+        "question": "Side Control to North-South: how does your pressure direction change?",
         "answer": "In Side Control, your pressure drives laterally across opponent's body from shoulder to hip, creating a shearing force. In North-South, the pressure drives vertically downward through your chest into their sternum, creating a compressive force. This perpendicular force direction compresses their rib cage and restricts breathing more effectively. The transition requires smoothly shifting from lateral to vertical pressure without creating gaps during the rotational movement.",
         "answer_line": "Lateral in Side, vertical in NS",
         "distractors": {
@@ -362,7 +369,8 @@
           "trap": [
             "Push force toward their legs"
           ]
-        }
+        },
+        "id": "e5d50c63"
       },
       {
         "question": "They turn toward turtle as you spin to north-south: continue or abort?",

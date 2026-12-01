@@ -323,7 +323,7 @@
         }
       },
       {
-        "question": "What grip configuration provides the strongest platform for this sweep?",
+        "question": "Half Butterfly Sweep: what grip gives you the most power?",
         "answer": "A deep underhook on the butterfly hook side with your arm threaded under the opponent's armpit and your hand controlling their lat muscle or belt line. This grip provides maximum pulling leverage along the diagonal sweep trajectory. In gi, supplement with a far-side collar grip for added rotational control. In no-gi, an overhook or collar tie on the same side provides alternative pulling leverage when the underhook is contested.",
         "answer_line": "Deep underhook to lat or belt line",
         "distractors": {
@@ -334,7 +334,8 @@
           "trap": [
             "Grab both sleeves for control"
           ]
-        }
+        },
+        "id": "709b2e76"
       },
       {
         "question": "How do you prevent the opponent from extracting their trapped leg during the sweep setup phase?",
@@ -351,7 +352,7 @@
         }
       },
       {
-        "question": "What body position indicates the optimal moment to initiate this sweep?",
+        "question": "Half Butterfly Sweep: when is the best moment to start it?",
         "answer": "The optimal moment is when the opponent's weight shifts forward, either because they are initiating a pass, establishing crossface pressure, or reaching for grips. Their forward commitment loads weight onto your butterfly hook, creating ideal elevation conditions. Additionally, the moment after they commit to stripping your underhook with a whizzer is excellent timing because their defensive effort temporarily compromises their base positioning.",
         "answer_line": "When their weight shifts forward",
         "distractors": {
@@ -362,7 +363,8 @@
           "trap": [
             "Wait until they stand up"
           ]
-        }
+        },
+        "id": "2da8611a"
       },
       {
         "question": "The sweep is blocked but they're off-balance on one posted hand—what chain attack follows?",

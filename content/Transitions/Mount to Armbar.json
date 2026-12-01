@@ -482,7 +482,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the earliest recognition cue that a Mount to Armbar is being initiated?",
+        "question": "Mount to Armbar, defending: what is the earliest sign it is starting?",
         "answer": "The earliest cue is feeling the attacker shift their weight to one side while simultaneously hugging or gripping one of your arms against their chest. This weight shift and arm isolation combination signals the setup phase before any pivot begins. You may also feel them post their free hand near your opposite shoulder. Recognizing this moment gives you the maximum defensive window to retract your elbow and deny the isolation.",
         "answer_line": "Weight shift plus arm hug",
         "distractors": {
@@ -493,10 +493,11 @@
           "trap": [
             "Wait until arm is fully extended"
           ]
-        }
+        },
+        "id": "206ac1f1"
       },
       {
-        "question": "Why is controlling the attacker's leg across your face more important than pulling your arm free?",
+        "question": "Armbar: why control the leg over your face rather than pull your arm?",
         "answer": "The leg across your face is the primary mechanism that prevents you from sitting up, turning, or creating escape angles. Without that leg in place, the attacker cannot maintain armbar control regardless of their grip on your arm. By pushing this leg away or preventing it from crossing, you deny the structural foundation of the entire position. Pulling your arm against their full-body grip is a losing strength battle, while removing leg control changes the position fundamentally.",
         "answer_line": "Leg control enables the hold",
         "distractors": {
@@ -507,10 +508,11 @@
           "trap": [
             "Yank arm free with strength"
           ]
-        }
+        },
+        "id": "31ef1ae6"
       },
       {
-        "question": "When should you attempt the hitchhiker escape versus bridging to stack?",
+        "question": "Armbar escape: when do you hitchhike, and when do you bridge to stack?",
         "answer": "The hitchhiker escape is best attempted when the attacker's legs are not yet fully locked tight and you still have some rotational freedom in your trapped arm. It requires the ability to rotate your forearm and begin turning your body. Bridging to stack is better when the attacker is still in the sit-back phase with their hips elevated and base uncommitted. If their hips are already on the mat with knees pinched tight, neither option is ideal and you should focus on clasping hands to survive while creating incremental escape opportunities.",
         "answer_line": "Hitchhiker early, stack pre-lock",
         "distractors": {
@@ -521,10 +523,11 @@
           "trap": [
             "Muscle arm free once locked"
           ]
-        }
+        },
+        "id": "c5220b53"
       },
       {
-        "question": "How do you prevent the attacker from isolating your arm in the first place?",
+        "question": "Mount bottom: how do you stop them isolating your arm for an armbar?",
         "answer": "Keep your elbows tight against your ribs when framing from bottom mount. Use forearm frames against the attacker's hips rather than straight-arm pushes against their chest, which expose the elbow. When you feel them gripping one arm, immediately retract that elbow toward your hip and turn your body slightly toward that side, making it structurally difficult for them to pin the arm across their body. Grip-fighting the isolation is far more energy-efficient than escaping a completed armbar.",
         "answer_line": "Elbows tight, frame with forearms",
         "distractors": {
@@ -535,10 +538,11 @@
           "trap": [
             "Post hand near their shoulder"
           ]
-        }
+        },
+        "id": "9f3ac052"
       },
       {
-        "question": "Your arm is isolated and the attacker is mid-pivot for the armbar: what sequence do you use?",
+        "question": "Armbar, they pivot with your arm isolated: what sequence do you use?",
         "answer": "First, bend your trapped elbow aggressively and rotate your forearm so your thumb points toward the ceiling, creating the strongest anatomical position against extension. Second, use your free hand to grip the attacker's leg that is about to cross your face and push it toward their body. Third, bridge your hips upward and toward the attacker's head while simultaneously turning your body toward the trapped arm side. This three-action combination addresses the arm extension, leg control, and positional angle simultaneously.",
         "answer_line": "Thumb up, block leg, bridge in",
         "distractors": {
@@ -549,7 +553,8 @@
           "trap": [
             "Straighten arm to resist bend"
           ]
-        }
+        },
+        "id": "e97b6235"
       }
     ],
     "training_progressions": [

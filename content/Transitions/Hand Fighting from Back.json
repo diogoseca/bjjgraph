@@ -489,7 +489,7 @@
     ],
     "flashcards": [
       {
-        "question": "Attacking the back: why switch your choking arm instead of fighting their two-on-one directly?",
+        "question": "Back Control, their two-on-one: what does switching choke arms gain?",
         "answer": "The opponent's two-on-one grip provides inherent mechanical advantage with both hands controlling one arm. Fighting directly into this structure is a losing strength proposition. Switching arms forces them to release established grips and redirect both hands to a completely new threat, creating a transition window where your fresh arm can advance past their scrambling defense before new grips stabilize.",
         "answer_line": "Forces regrip, opens fresh window",
         "distractors": {
@@ -500,10 +500,11 @@
           "trap": [
             "Loosen your seatbelt to switch"
           ]
-        }
+        },
+        "id": "ca32bac2"
       },
       {
-        "question": "Holding the back: how do you adjust once they start systematic hand fighting?",
+        "question": "Back Control, they start steady hand fighting: how do you adjust?",
         "answer": "Tighten chest-to-back connection to eliminate escape space, squeeze hooks or body triangle to increase compression and drain grip endurance, and ensure your control arm maintains strong harness position. Adjust your angle so your choking arm side is higher, making it harder for them to strip your arm downward. Consider transitioning to gift wrap if their hand fighting is consistently defeating your direct choke attempts.",
         "answer_line": "Tighten and compress to drain grips",
         "distractors": {
@@ -514,10 +515,11 @@
           "trap": [
             "Release a hook to free your arm"
           ]
-        }
+        },
+        "id": "36d05cc4"
       },
       {
-        "question": "How does your opponent's hand fighting commitment create vulnerabilities you can exploit?",
+        "question": "Back Control, they commit to hand fighting: what leaves them open?",
         "answer": "When both of opponent's hands are committed to your choking arm, they cannot frame against your chest pressure, address your hooks, or initiate hip escape simultaneously. This creates opportunities for gift wrap entries with your control arm, tighter body compression through hooks, and positional adjustments that worsen their escape angle. Their narrow defensive focus trades overall positional defense for localized arm control.",
         "answer_line": "Two hands busy, can't defend rest",
         "distractors": {
@@ -528,10 +530,11 @@
           "trap": [
             "Loosen hooks to gift wrap fast"
           ]
-        }
+        },
+        "id": "c0306957"
       },
       {
-        "question": "Holding the back: your choking arm is stripped shallow but not cleared. What do you do?",
+        "question": "Back Control, choke arm pulled shallow, not cleared: what do you do?",
         "answer": "Drive your elbow tight against their ribcage and re-pummel underneath their gripping hands to regain deeper neck access. Use a swimming motion with your forearm to slide under their wrist control rather than pulling directly against their grip. Simultaneously tighten your control arm harness to limit their ability to adjust body position during the re-pummel sequence. This approach recovers attacking position without the risks of a full arm switch.",
         "answer_line": "Elbow tight, re-pummel under grips",
         "distractors": {
@@ -542,10 +545,11 @@
           "trap": [
             "Extend the arm to create space"
           ]
-        }
+        },
+        "id": "feb8fc9d"
       },
       {
-        "question": "Holding the back: when do you switch from choke hunting to positional maintenance?",
+        "question": "Back Control: when do you stop hunting chokes and just hold position?",
         "answer": "Transition to positional maintenance when repeated choke attempts are being consistently defeated and your arms are fatiguing. Focus on maintaining hooks, chest pressure, and basic harness control while using body compression to drain opponent's grip endurance over time. A patient approach preserves your energy advantage and allows you to re-attack when their defensive grips weaken from sustained isometric effort against your body weight and squeeze pressure.",
         "answer_line": "When attempts fail and arms fatigue",
         "distractors": {
@@ -556,7 +560,8 @@
           "trap": [
             "Keep forcing the same choke"
           ]
-        }
+        },
+        "id": "ea89f384"
       }
     ],
     "training_progressions": [

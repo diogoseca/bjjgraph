@@ -263,7 +263,7 @@
     ],
     "flashcards": [
       {
-        "question": "In the underhook pass, why secure the underhook before flattening your opponent?",
+        "question": "Underhook Pass: why get the underhook before flattening them?",
         "answer": "The underhook provides the primary control mechanism that prevents the bottom player from turning into you or establishing their own underhook. Without it, the opponent can easily create frames, turn to face you, or initiate sweeps. The underhook acts as both offensive control (allowing you to manipulate their posture) and defensive protection (preventing their offensive options from half guard). Attempting to flatten without the underhook results in a scramble situation where the bottom player has equal or superior control options.",
         "answer_line": "Stops them turning back into you",
         "distractors": {
@@ -274,10 +274,11 @@
           "trap": [
             "Rush the pass without underhook"
           ]
-        }
+        },
+        "id": "e73f4954"
       },
       {
-        "question": "In the underhook pass, why control their near hip, and what happens if you neglect it?",
+        "question": "Underhook Pass: why control their near hip?",
         "answer": "Controlling the near hip prevents the opponent from shrimping to create the angle and distance needed to recover guard or initiate sweeps. The hip is the mobility center of the bottom player's defensive movement. Without this control, even with a good underhook and crossface, the opponent can hip escape away, creating space to re-establish their guard structure or insert knee shields. The near hip control works in conjunction with the underhook to create a pinning system that immobilizes the opponent's core.",
         "distractors": {
           "plausible": [
@@ -288,10 +289,11 @@
             "Reach for the far leg, get swept"
           ]
         },
-        "answer_line": "Blocks the shrimp to recover guard"
+        "answer_line": "Blocks the shrimp to recover guard",
+        "id": "42d1f1f1"
       },
       {
-        "question": "How does driving your shoulder in while pulling the underhook flatten your opponent?",
+        "question": "Underhook Pass: how do shoulder drive and underhook pull flatten them?",
         "answer": "The shoulder drive creates a cross-body lever system where opposing forces work simultaneously. The underhook pulls their far shoulder toward you while your near shoulder pushes their near shoulder away from you. This creates rotational torque that flattens their spine against the mat. Additionally, the shoulder pressure on the chest restricts diaphragm expansion, making it uncomfortable to maintain a defensive posture on their side. The weight distribution through the shoulder transfers your body mass efficiently onto their frame, collapsing their structure without requiring you to lift your hips, which would create escape space.",
         "answer_line": "Opposing shoulder-underhook torque",
         "distractors": {
@@ -302,10 +304,11 @@
           "trap": [
             "Lift hips for more pressure"
           ]
-        }
+        },
+        "id": "92cc7bc8"
       },
       {
-        "question": "They lock a lockdown on your trapped leg while you hold the underhook — how do you respond?",
+        "question": "Underhook Pass, they lock a lockdown on your leg: how do you respond?",
         "answer": "First, maintain all upper body control (underhook and crossface) to prevent sweeps while addressing the lockdown. Focus on breaking the lockdown by driving your trapped ankle toward the mat, creating a figure-four breaking position with your legs. Keep your weight forward and low to prevent the opponent from using the lockdown to create angles for electric chair or other attacks. If necessary, temporarily abandon leg extraction and work to break the lockdown first, potentially by driving your free knee across their body to relieve pressure on the trapped leg, then return to standard passing mechanics once the lockdown is broken.",
         "answer_line": "Break lockdown, keep upper control",
         "distractors": {
@@ -316,10 +319,11 @@
           "trap": [
             "Posture up tall to yank the leg"
           ]
-        }
+        },
+        "id": "b5269a1f"
       },
       {
-        "question": "How does the underhook pass differ against a knee shield versus a flat half guard?",
+        "question": "Underhook Pass on a knee shield, not flat half guard: what changes?",
         "answer": "Against knee shield, the primary challenge is dealing with the extended frame that prevents chest-to-chest pressure. You must first address the knee shield by either controlling the knee and driving it to the mat, stepping over it, or transitioning to a different passing angle (like knee cut). The underhook remains important but the crossface pressure is harder to establish initially. Against traditional half guard without knee shield, you can more directly establish chest-to-chest pressure and begin the flattening process immediately. The traditional half guard allows faster entry into the flattening phase but may have stronger lockdown or underhook battle threats, while knee shield provides more initial defensive structure but less sweep threat once bypassed.",
         "answer_line": "Clear knee shield before crossface",
         "distractors": {
@@ -330,10 +334,11 @@
           "trap": [
             "Crash chest-to-chest into shield"
           ]
-        }
+        },
+        "id": "d9caffae"
       },
       {
-        "question": "Why keep your free leg base wide during the underhook pass, and how does it aid the pass?",
+        "question": "Underhook Pass: what is the main job of your wide free-leg base?",
         "answer": "A wide base with the free leg posted creates stability against the opponent's bridging, hip bump, and off-balancing attempts. With your weight forward and one leg trapped, you're potentially vulnerable to sweeps if your base is narrow. The wide post allows you to distribute weight effectively while maintaining mobility to adjust to the opponent's movements. It also creates the angle needed to drive your trapped knee across their thigh during leg extraction. A narrow base makes you top-heavy and easy to tip over, while a wide base allows you to stay heavy on top while remaining structurally sound and able to generate the hip movement needed to clear your trapped leg.",
         "answer_line": "Wide base resists sweeps and bridges",
         "distractors": {
@@ -344,10 +349,11 @@
           "trap": [
             "Bring feet together and lean in"
           ]
-        }
+        },
+        "id": "09bd4f09"
       },
       {
-        "question": "When is the optimal timing window to begin extracting the trapped leg during the underhook pass?",
+        "question": "Underhook Pass: when is the best time to free your trapped leg?",
         "answer": "Extract the trapped leg only after the opponent is fully flattened, with shoulder blades pinned to the mat and hip mobility neutralized. Specifically, you should feel their resistance to your shoulder pressure collapse, meaning they can no longer maintain a side-facing posture. Their near hip should be controlled by your free hand, and their frames should be broken or ineffective. Attempting extraction before this point allows the opponent to use residual hip mobility and framing to prevent the pass or initiate sweeps. The moment their body goes flat and heavy against the mat is your cue to begin small, methodical knee-driving movements to clear the leg.",
         "distractors": {
           "plausible": [
@@ -358,10 +364,11 @@
             "Rip the leg out, hand them your back"
           ]
         },
-        "answer_line": "Extract only after fully flattened"
+        "answer_line": "Extract only after fully flattened",
+        "id": "c481d7b1"
       },
       {
-        "question": "They post their far hand and start sitting up as you secure the underhook — how do you adjust?",
+        "question": "Underhook Pass, they post the far hand to sit up: what do you do?",
         "answer": "This posting hand indicates the opponent is attempting to create a frame to prevent flattening or set up their own offensive sequence. Immediately increase your shoulder drive into their chest while pulling harder with your underhook to collapse their posting structure. Use your free hand to strip their posting hand off the mat by controlling their wrist or elbow, removing their structural support. If they continue to sit up, transition your crossface pressure higher toward their jawline to force their head back and collapse their posture. The key is to deny them the structural base that the posting hand provides before they can build momentum into a defensive sequence or back take attempt.",
         "answer_line": "Strip the post, drive crossface up",
         "distractors": {
@@ -372,10 +379,11 @@
           "trap": [
             "Release underhook to strip hand"
           ]
-        }
+        },
+        "id": "f244b21b"
       },
       {
-        "question": "Underhook pass: which force direction through your shoulder and hips flattens them?",
+        "question": "Underhook Pass: which way do your shoulder and hips drive to flatten?",
         "answer": "Drive force diagonally forward and downward at roughly 45 degrees through your shoulder into their near pectoral and sternum. Your hips should drive forward into their hip line, not upward. The underhook arm simultaneously pulls their far shoulder toward you, creating a rotational shearing force that works in opposition to your shoulder drive. This opposing force pair generates torque around the opponent's spine axis, rotating them from their side position onto their back. The common mistake is driving force straight down (which the opponent can brace against) or straight forward (which allows them to absorb pressure on their side). The diagonal vector bypasses both defensive structures.",
         "distractors": {
           "plausible": [
@@ -386,10 +394,11 @@
             "Lift up and back for leverage"
           ]
         },
-        "answer_line": "Diagonal 45° shoulder-hip drive"
+        "answer_line": "Diagonal 45° shoulder-hip drive",
+        "id": "b3e12f7f"
       },
       {
-        "question": "After the underhook pass they frame and start recovering half guard: what attacks do you chain?",
+        "question": "Underhook Pass done, they frame for half guard: what attacks chain?",
         "answer": "Threaten the kimura on their near framing arm, then a darce or knee on belly if they insert the knee for half guard. The kimura punishes the frame creation and forces them to retract the arm; if they pull the arm back, transition to a heavy crossface and drive to north-south to reset your control. If they insert their knee for half guard recovery, immediately attack with a darce choke as the knee insertion creates the head-and-arm configuration, or switch to knee on belly to punish the space creation. The key principle is that every defensive action they take to recover guard should open a submission or positional advancement threat, creating a lose-lose scenario where recovering guard exposes them to worse outcomes than accepting side control.",
         "distractors": {
           "plausible": [
@@ -400,10 +409,11 @@
             "Release crossface to chase kimura"
           ]
         },
-        "answer_line": "Kimura the frame, darce the knee"
+        "answer_line": "Kimura the frame, darce the knee",
+        "id": "d47e6c9b"
       },
       {
-        "question": "Underhook pass: where should your underhook hand grip, and why does depth matter?",
+        "question": "Underhook Pass: where should your underhook hand grip?",
         "answer": "The underhook hand should reach deep across the opponent's back, gripping their far lat muscle, belt line, or opposite hip. In gi, a belt grip or far lapel grip provides the strongest anchor. In no-gi, cupping the far lat or hooking the far hip is optimal. Grip depth matters because a shallow underhook (hand only reaching the spine) allows the opponent to pummel and re-establish their own underhook, turning it into an underhook battle. A deep underhook where your hand reaches past their centerline gives you mechanical advantage in the rotation battle, makes their pummeling attempts significantly harder, and increases the pulling force you can generate to flatten them. The deeper the grip, the more your underhook functions as a controlling clamp rather than a loose contact point.",
         "answer_line": "Deep grip: far lat, belt, or hip",
         "distractors": {
@@ -414,10 +424,11 @@
           "trap": [
             "Overreach deep, exposing your back"
           ]
-        }
+        },
+        "id": "da59ffdf"
       },
       {
-        "question": "They shrimp away to recover closed guard mid underhook pass: how do you stop it?",
+        "question": "Underhook Pass, they shrimp for closed guard: how do you stop it?",
         "answer": "The opponent's shrimp creates momentary space that you must immediately collapse. Drive your hips forward and drop your weight into the space they created, following their hip movement rather than staying in place. Your near-hip grip hand becomes critical here - use it to block their far knee from crossing over your body to close the guard. Simultaneously drive your crossface shoulder forward to prevent them from turning their hips enough to insert both legs. If their shrimp creates enough distance that guard recovery seems imminent, transition to a standing pass posture by posting your free leg and converting to a toreando or leg drag angle rather than fighting to maintain half guard top. The worst response is to freeze and allow them to complete the hip escape sequence unopposed.",
         "answer_line": "Chase hips, block their far knee",
         "distractors": {
@@ -428,7 +439,8 @@
           "trap": [
             "Rush across, get caught in triangle"
           ]
-        }
+        },
+        "id": "64afd0aa"
       }
     ],
     "safety_considerations": "The underhook pass is generally a safe technique when executed properly, but practitioners should be aware of several safety considerations. Avoid driving excessive pressure into the opponent's neck or head, as the crossface should target the chest and shoulder, not the cervical spine. When extracting the trapped leg, move methodically to avoid hyperextending your own or your opponent's knee joints. Be cautious of cranking or twisting motions with the underhook that could stress the opponent's shoulder joint. When drilling, partners should communicate about pressure levels, especially when learning the flattening mechanics. Beginners should focus on positional control rather than explosive movements that could result in knee or shoulder injuries.",

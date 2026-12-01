@@ -644,7 +644,7 @@
   },
   "flashcards_position": [
     {
-      "question": "Chill Dog (position): What matters when you secure New York first?",
+      "question": "Chill Dog: what must be set before you change the head-side grip?",
       "answer": "Keep the opposing hand on the mat and hug the knee before changing the head-side grip.",
       "answer_line": "Secure New York first",
       "distractors": {
@@ -655,10 +655,11 @@
         "trap": [
           "Force a trapped joint to move"
         ]
-      }
+      },
+      "id": "7aea3acd"
     },
     {
-      "question": "Chill Dog (position): What matters when you turn onto the hip?",
+      "question": "Chill Dog: how do you bring your knee in without twisting it?",
       "answer": "Bring the knee toward the chest through hip movement so the neck-clearing motion does not twist the knee.",
       "answer_line": "Turn onto the hip",
       "distractors": {
@@ -669,10 +670,11 @@
         "trap": [
           "Force a trapped joint to move"
         ]
-      }
+      },
+      "id": "e143d944"
     },
     {
-      "question": "Chill Dog (position): What matters when you clear the neck?",
+      "question": "Chill Dog: what are you doing as your arm goes around their head?",
       "answer": "Move the controlling arm around the head while keeping the leg and trapped arm connected.",
       "answer_line": "Clear the neck",
       "distractors": {
@@ -683,10 +685,11 @@
         "trap": [
           "Force a trapped joint to move"
         ]
-      }
+      },
+      "id": "25eac9c2"
     },
     {
-      "question": "Chill Dog (position): What matters when you place the inside frame?",
+      "question": "Chill Dog: how do you manage their forward pressure?",
       "answer": "Use the forearm near the shoulder line to manage forward pressure; do not let the frame collapse across your own wrist.",
       "answer_line": "Place the inside frame",
       "distractors": {
@@ -697,10 +700,11 @@
         "trap": [
           "Force a trapped joint to move"
         ]
-      }
+      },
+      "id": "4aca118e"
     },
     {
-      "question": "Chill Dog (position): What matters when you maintain the arm trap?",
+      "question": "Chill Dog, moving to your next attack: what must you keep?",
       "answer": "Keep the knee hug while choosing further control such as Invisible Collar or an omoplata setup.",
       "answer_line": "Maintain the arm trap",
       "distractors": {
@@ -711,10 +715,11 @@
         "trap": [
           "Force a trapped joint to move"
         ]
-      }
+      },
+      "id": "db8c7df4"
     },
     {
-      "question": "Chill Dog (position): What matters when you recover when control opens?",
+      "question": "Chill Dog, they pull the elbow out or stack you: what do you do?",
       "answer": "Return the legs to a comfortable guard if the opponent withdraws the elbow or stacks your upper back.",
       "answer_line": "Recover when control opens",
       "distractors": {
@@ -725,7 +730,8 @@
         "trap": [
           "Force a trapped joint to move"
         ]
-      }
+      },
+      "id": "599974a5"
     },
     {
       "question": "Chill Dog (position): What configuration must exist before this sequence?",

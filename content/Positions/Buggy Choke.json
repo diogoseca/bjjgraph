@@ -654,7 +654,7 @@
   },
   "flashcards_position": [
     {
-      "question": "Buggy Choke (position): What matters when you build the angle?",
+      "question": "Buggy Choke: what must you do before reaching for your leg?",
       "answer": "Use safe shoulder and hip frames to turn partly onto the side before reaching for the leg.",
       "answer_line": "Build the angle",
       "distractors": {
@@ -665,10 +665,11 @@
         "trap": [
           "Force a trapped joint to move"
         ]
-      }
+      },
+      "id": "2d34c297"
     },
     {
-      "question": "Buggy Choke (position): What matters when you enclose head and arm?",
+      "question": "Buggy Choke: what must your loop do, beyond just hugging your leg?",
       "answer": "Check that the loop contains the necessary upper-body configuration rather than merely hugging your leg.",
       "answer_line": "Enclose head and arm",
       "distractors": {
@@ -679,10 +680,11 @@
         "trap": [
           "Force a trapped joint to move"
         ]
-      }
+      },
+      "id": "f4fdace9"
     },
     {
-      "question": "Buggy Choke (position): What matters when you keep elbow near knee?",
+      "question": "Buggy Choke: how do you tighten it without pulling hard on your foot?",
       "answer": "Shorten the connection through body position, not by pulling the foot hard toward the face.",
       "answer_line": "Keep elbow near knee",
       "distractors": {
@@ -693,10 +695,11 @@
         "trap": [
           "Force a trapped joint to move"
         ]
-      }
+      },
+      "id": "e351f1ea"
     },
     {
-      "question": "Buggy Choke (position): What matters when you use the torso connection?",
+      "question": "Buggy Choke: how do you close space without twisting your own knee?",
       "answer": "Close space with the arm, leg, and torso while avoiding twisting force on your own knee.",
       "answer_line": "Use the torso connection",
       "distractors": {
@@ -707,10 +710,11 @@
         "trap": [
           "Force a trapped joint to move"
         ]
-      }
+      },
+      "id": "ae67226c"
     },
     {
-      "question": "Buggy Choke (position): What matters when you recover guard when space opens?",
+      "question": "Buggy Choke lost, they pull away: what do you do?",
       "answer": "Use a disengaging opponent's movement to insert frames and knees if the choke is lost.",
       "answer_line": "Recover guard when space opens",
       "distractors": {
@@ -721,10 +725,11 @@
         "trap": [
           "Force a trapped joint to move"
         ]
-      }
+      },
+      "id": "0d17cd93"
     },
     {
-      "question": "Buggy Choke (position): What matters when you release if lifted?",
+      "question": "Buggy Choke, they start to raise you off the mat: what do you do?",
       "answer": "Let go when the partner begins lifting you from the mat; do not hang from the choke or invite a slam.",
       "answer_line": "Release if lifted",
       "distractors": {
@@ -735,7 +740,8 @@
         "trap": [
           "Force a trapped joint to move"
         ]
-      }
+      },
+      "id": "daf08a1f"
     },
     {
       "question": "Buggy Choke (position): What configuration must exist before this sequence?",
