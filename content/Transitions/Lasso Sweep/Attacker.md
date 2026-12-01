@@ -114,7 +114,7 @@ description: "Master executing the Lasso Sweep from bottom position. Learn grip 
     },
     {
       "@type": "Question",
-      "name": "What grip configuration must be established before attempting the sweep?",
+      "name": "Lasso Sweep: which grips must you have first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Three control points are needed simultaneously: the sleeve grip maintaining lasso tension, a secondary pulling grip on the collar or pants that directs the sweep, and foot contact on the opponent's hip or behind their leg for the push element. Attempting the sweep with only the lasso and one other grip significantly reduces success because the opponent can resist the one-dimensional force vector."

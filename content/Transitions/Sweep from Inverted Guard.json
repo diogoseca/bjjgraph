@@ -306,7 +306,7 @@
         }
       },
       {
-        "question": "What is the most critical hip movement during the sweep execution?",
+        "question": "Sweep from Inverted Guard: what do your hips do?",
         "answer": "The decisive hip movement is a forceful lateral rotation toward the hook side combined with a simultaneous pulling motion through your grips. Your hips must rotate as a unified structure rather than segmenting, generating torque that transfers through the hook to destabilize the opponent's base. The rotation should feel like spinning on your shoulder blades while your legs sweep the opponent in an arc beneath their center of gravity, with continuous momentum throughout.",
         "answer_line": "Rotate hips toward hook side",
         "distractors": {
@@ -317,7 +317,8 @@
           "trap": [
             "Push through heels, stay flat"
           ]
-        }
+        },
+        "id": "db3e8df1"
       },
       {
         "question": "What is the primary direction of force application during the sweep?",

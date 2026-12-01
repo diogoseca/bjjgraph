@@ -84,7 +84,7 @@ description: "How to execute Ringworm Sweep to Back Control in BJJ. Attacking pe
     },
     {
       "@type": "Question",
-      "name": "What is the most critical hip movement during the sweep execution?",
+      "name": "Ringworm Sweep to Back Control: what do your hips do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The explosive hip drive upward and toward the wrapped leg side is the primary force generator. This hip movement must be coordinated simultaneously with the downward pull on the secondary grip to create rotational torque. The hip drive should follow the angle established during the setup phase hip escape, directing force along the diagonal line that maximizes the mechanical disadvantage of the opponent's trapped leg."

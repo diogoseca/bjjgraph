@@ -300,7 +300,7 @@
         }
       },
       {
-        "question": "What is the most common reason this transition fails at the intermediate level?",
+        "question": "Combat Base to Headquarters: why does it most often fail?",
         "answer": "The most common failure is attempting the knee drive while the opponent still has active hooks or grips that provide leverage for countering. Intermediate practitioners often focus on their own mechanics without adequately clearing the opponent's defensive structures first. The solution is disciplined adherence to the clearing phase—stripping hooks, breaking grips, and creating a clean path before committing weight forward. Patience in the setup phase dramatically increases completion rate.",
         "answer_line": "Driving knee before clearing hooks",
         "distractors": {
@@ -311,7 +311,8 @@
           "trap": [
             "Muscling through active grips"
           ]
-        }
+        },
+        "id": "9e993672"
       },
       {
         "question": "Passing to headquarters, they insert a butterfly hook under your thigh: how do you adjust?",

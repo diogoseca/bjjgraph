@@ -115,7 +115,7 @@ import {
   ngRatingUniverse, ngRatingShare, ngRatingQ16, ngRatingLiveRev, ngRatingLiveDecode, ngRatingLiveFp, NG_RATING_LIVE_MAX_FILES,
 } from "../neural/src/rating.src.js";
 import { ngWireScoreWeights } from "../neural/src/wire-keys.src.js";
-import { ngKnowledgeQuestionHash } from "../neural/src/knowledge-profile.src.js";
+import { ngKnowledgeQuestionHash, ngKnowledgeCardKey } from "../neural/src/knowledge-profile.src.js";
 import { ratingApp, ratingFixture, ratingLiveFiles, RATING_DAY } from "./_rating_fixture.mjs";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
@@ -386,7 +386,7 @@ const CUR = JSON.parse(readFileSync(resolve(DIR, "curriculum.json"), "utf8"));
 const FIX = ratingFixture(DIR);
 const APP = { gi: ratingApp(DIR, "gi"), nogi: ratingApp(DIR, "nogi") };
 // a real deck's live question hashes, from its own chunk, and n hashes it does NOT hold whose low 16 bits match none of its
-const deckCards = (dk) => JSON.parse(readFileSync(resolve(DIR, "flashcards", ngKnowledgeQuestionHash(dk) + ".json"), "utf8"))[dk].cards.map((c) => ngKnowledgeQuestionHash(c.q));
+const deckCards = (dk) => JSON.parse(readFileSync(resolve(DIR, "flashcards", ngKnowledgeQuestionHash(dk) + ".json"), "utf8"))[dk].cards.map((c) => ngKnowledgeCardKey(c));
 // the test's own 16-bit key, never the module's (a mutated mask must not change what the test asks for)
 const k16 = (qh) => parseInt(qh, 16) & 0xffff;
 const retiredFor = (dk, n) => {
@@ -569,14 +569,15 @@ test("a hand that fails to deal fails the game", () => {
   assert.equal(a.rating().status, "ok", "and it was never kept: the next read deals again");
 });
 
-// the whole game known: every live question of every deck filed in every deck that holds it (as a grade files it), and
+// the whole game known: every live question of every deck filed in every deck that holds it, under its card KEY (as a grade
+// files it: `k` when the card carries one, SHARE1 v1.336.0; its text hash before the first id), and
 // every dealt move a Yes, all answered today — read from the cards themselves, not from the manifest's counts
 const complete = (frame) => {
   const a = ratingApp(DIR, frame), srs = {}, moves = {};
   for (const f of readdirSync(resolve(DIR, "flashcards"))) {
     if (f === "_index.json" || f.startsWith("live-")) continue;
     const decks = JSON.parse(readFileSync(resolve(DIR, "flashcards", f), "utf8"));
-    for (const [dk, d] of Object.entries(decks)) for (const c of d.cards) (srs[dk] = srs[dk] || {})[ngKnowledgeQuestionHash(c.q)] = [RATING_DAY + 30, 30, RATING_DAY];
+    for (const [dk, d] of Object.entries(decks)) for (const c of d.cards) (srs[dk] = srs[dk] || {})[ngKnowledgeCardKey(c)] = [RATING_DAY + 30, 30, RATING_DAY];
   }
   for (const [st, shares] of a._ratingGame(frame).seats) for (const mv of shares.keys()) (moves[st] = moves[st] || {})[mv] = [RATING_DAY + 30, 30, RATING_DAY, 1];
   a.srs = srs; a.stage = {}; a.moves = moves;

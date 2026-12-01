@@ -106,7 +106,7 @@ description: "Learn to execute the reversal from flattened half guard as the bot
     },
     {
       "@type": "Question",
-      "name": "When is the optimal timing window to attempt this reversal?",
+      "name": "Reversal from Flattened Half Guard: when should you try it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The optimal timing occurs when the top player is maintaining static pressure without actively transitioning or initiating a passing sequence. During static moments, their weight distribution is predictable and forward-committed, making them vulnerable to the diagonal bridge. Attempting the reversal during active passing is dangerous because the dynamic movement disrupts your mechanics and may accelerate the pass. The ideal moment is when the top player settles their crossface and chest pressure and pauses before their next action."

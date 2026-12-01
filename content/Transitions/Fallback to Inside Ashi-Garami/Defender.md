@@ -82,7 +82,7 @@ description: "Learn to recognize and exploit the transition window when your opp
     },
     {
       "@type": "Question",
-      "name": "What role does your free leg play in defending against this transition?",
+      "name": "Fallback to Inside Ashi-Garami: what does your free leg do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Your free leg serves two critical functions: framing on the attacker's hip to create distance during the escape attempt, and pummeling to prevent their inside leg from crossing your hip to establish the ashi structure. The frame creates the space needed for your trapped leg to extract, while the pummel disrupts the foundation of their new position. Prioritize the frame first (distance creation is more important than position denial), then pummel if the frame alone does not create sufficient escape opportunity."

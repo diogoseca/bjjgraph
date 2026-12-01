@@ -836,6 +836,7 @@ POSITION_PROMPT = '''You are an expert Brazilian Jiu-Jitsu black belt instructor
 - KEEP every existing flashcard's `question` EXACTLY as it is written, character for character: never reword, shorten, merge, split or delete an existing question. A changed question resets every player's progress on that card. You may correct an existing card's `answer`.
 - ADD new flashcards only to bring the deck to 8-12 in all.
 - Each NEW question: one clear question, 70 characters or fewer where the meaning holds, never over the schema's 100.
+- Each NEW question names the position or move it is about first, then a colon ("Kimura from Side Control: when do you tap?"), never "this position" or "this technique": the same words on two decks are one card to the app, so two answers under one question credit each other (SHARE1; scripts/check_shared_questions.py fails it).
 **Focus: RETENTION (maintaining this stable position)**
 
 **Mix of question types (50/50):**
@@ -945,6 +946,7 @@ Transitions model THREE types of technique attempts. Classify this transition co
 - KEEP every existing flashcard's `question` EXACTLY as it is written, character for character: never reword, shorten, merge, split or delete an existing question. A changed question resets every player's progress on that card. You may correct an existing card's `answer`.
 - ADD new flashcards only to bring the deck to 8-12 in all.
 - Each NEW question: one clear question, 70 characters or fewer where the meaning holds, never over the schema's 100.
+- Each NEW question names the position or move it is about first, then a colon ("Kimura from Side Control: when do you tap?"), never "this position" or "this technique": the same words on two decks are one card to the app, so two answers under one question credit each other (SHARE1; scripts/check_shared_questions.py fails it).
 **Focus: EXECUTION (performing the motion)**
 
 **Mix of question types (50/50):**
@@ -1027,6 +1029,7 @@ Probabilities MUST sum to 100%.
 - KEEP every existing flashcard's `question` EXACTLY as it is written, character for character: never reword, shorten, merge, split or delete an existing question. A changed question resets every player's progress on that card. You may correct an existing card's `answer`.
 - ADD new flashcards only to bring the deck to 8-12 in all.
 - Each NEW question: one clear question, 70 characters or fewer where the meaning holds, never over the schema's 100.
+- Each NEW question names the position or move it is about first, then a colon ("Kimura from Side Control: when do you tap?"), never "this position" or "this technique": the same words on two decks are one card to the app, so two answers under one question credit each other (SHARE1; scripts/check_shared_questions.py fails it).
 **Focus: FINISHING (mechanics that cause the tap)**
 
 **Mix of question types (50/50):**

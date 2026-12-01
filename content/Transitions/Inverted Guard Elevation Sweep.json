@@ -248,7 +248,7 @@
         }
       },
       {
-        "question": "What grip configuration provides the best control during the sweep?",
+        "question": "Inverted Guard Elevation Sweep: which grips control it best?",
         "answer": "Grips on the opponent's ankles, heels, or pants near the ankle area provide the best control. These grips serve a dual purpose: preventing the opponent from stepping back to recover base, and providing additional pulling leverage during the hip elevation phase that supplements your leg hook control.",
         "answer_line": "Grips on ankles, heels, pants",
         "distractors": {
@@ -259,7 +259,8 @@
           "trap": [
             "Grip opponent's wrists tight"
           ]
-        }
+        },
+        "id": "71e34bcc"
       },
       {
         "question": "Your opponent widens their base and sits back against inverted guard. How do you adjust?",

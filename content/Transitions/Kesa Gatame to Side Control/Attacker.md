@@ -92,7 +92,7 @@ description: "Master the attacker's approach to transitioning from Kesa Gatame t
     },
     {
       "@type": "Question",
-      "name": "What is the optimal timing window for initiating this transition?",
+      "name": "Kesa Gatame to Side Control: when should you try it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The best window is when the bottom player has just finished an unsuccessful escape attempt and is resettling, or when they are passively defending without actively threatening bridges or turns. Avoid initiating during active escape sequences, immediately after they establish new frames, or when their hips are loaded for a bridge. The bottom player should be in a relatively static defensive posture for the transition to succeed at highest probability."

@@ -247,7 +247,7 @@
         "answer_line": "No, elevate them first"
       },
       {
-        "question": "What is the most critical hip movement during the sweep execution?",
+        "question": "Ringworm Sweep to Back Control: what do your hips do?",
         "answer": "The explosive hip drive upward and toward the wrapped leg side is the primary force generator. This hip movement must be coordinated simultaneously with the downward pull on the secondary grip to create rotational torque. The hip drive should follow the angle established during the setup phase hip escape, directing force along the diagonal line that maximizes the mechanical disadvantage of the opponent's trapped leg.",
         "answer_line": "Hip drive toward wrapped leg",
         "distractors": {
@@ -258,7 +258,8 @@
           "trap": [
             "Pull with arms, hips stay still"
           ]
-        }
+        },
+        "id": "4a7ffb59"
       },
       {
         "question": "Your opponent posts their free hand wide to prevent the sweep - how do you adjust?",

@@ -296,7 +296,7 @@
         }
       },
       {
-        "question": "When is the optimal timing window to initiate this transition?",
+        "question": "50-50 Guard to Single Leg X-Guard: when should you try it?",
         "answer": "The optimal window occurs when opponent commits to attacking your heel, meaning their focus shifts from position maintenance to submission offense, or when they release hip pressure to adjust their grips or reposition. Both moments create brief windows where their defensive reactions to your positional change are delayed because their attention and physical commitment are directed elsewhere.",
         "answer_line": "Their heel attack or hip release",
         "distractors": {
@@ -307,7 +307,8 @@
           "trap": [
             "Wait for opponent to pass guard"
           ]
-        }
+        },
+        "id": "4a5c2bac"
       },
       {
         "question": "What is the correct sequence for establishing hooks during the transition?",
