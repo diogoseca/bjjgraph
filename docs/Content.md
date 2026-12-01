@@ -415,6 +415,40 @@ python3 scripts/rewrite_questions.py --check
 python3 scripts/rewrite_questions.py --apply
 ```
 
+**The card style** (the owner's U238 a, 1 Dec 2026). A good card asks for one fact the player can recall in a few
+seconds, says where they are before it asks, and reads in one glance. Its `answer_line` is the graded answer, so the
+question asks for exactly what that line says.
+
+1. **One fact.** One question mark. When a card asks two things, keep the part the answer line gives; the rest stays in
+   the full answer. A "why" may become the "what" its answer line gives.
+2. **Recall.** What, which, when, where, how. Never yes or no, never "which of the following".
+3. **Where you are, first.** The position or the move in its everyday name, then a colon: "Kimura: when should you tap?".
+   A role word only when the rest does not make it clear. Never "this position", never brackets.
+4. **No story.** A situation keeps only its trigger: "Turtle, they get the seatbelt: what do you do first?".
+5. **Words a white belt knows.** BJJ's own words stay (underhook, frame, figure-four); textbook words go
+   ("configuration", "tactile cues", "perpendicular"). "You" and "they", never "the attacker" or "the practitioner".
+6. **Said positively,** unless the negative is the fact ("their free hand can't reach to tap").
+7. **The answer does not move.** The answer line stays right and every distractor stays wrong. Keep timing, role, safety,
+   gi or no-gi, direction, and "best" or "main" where a distractor is partly right.
+8. **70 characters or fewer** when the meaning allows (a tall phone's two-line fold shows it whole), never over 100.
+
+Rewording an existing question keeps its key (`id`, CARD1-S2), and rewords every card that holds the same text alike.
+The batch tool does both, most-met first, and verifies the result against git (WORD1, v1.316.0). Model calls and token
+use land in the batch folder, never in the repo:
+
+```bash
+B=logs/question_sweep/batches/b1
+python3 scripts/rewrite_questions.py --select $B --target 70 --from 1 --to 250   # needs an emitted payload
+python3 scripts/rewrite_questions.py --propose $B --model <writer>
+python3 scripts/rewrite_questions.py --judge $B --model <a second model>
+# read $B/sheet.md card by card; $B/overrides.json holds {unit: "question" | "skip"}
+python3 scripts/rewrite_questions.py --apply-batch $B
+python3 scripts/rewrite_questions.py --verify-batch $B --base origin/dev
+```
+
+A text held by cards with different answer lines is refused and listed in the batch: those are two facts under one key,
+split by hand, never reworded together.
+
 There is no universal 5–20-card bound. DUAL/SINGLE position role decks use 6–8 cards, technique roles
 have the minima listed above, and Principles use 6–20; Systems have no minimum. FAMILY position role decks are not
 required in the same way as DUAL role decks. Follow the selected schema and author useful questions,
