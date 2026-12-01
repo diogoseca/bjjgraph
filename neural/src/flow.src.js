@@ -45,8 +45,8 @@ export const NG_FLOW_PHI = 0.95;
 // (`defendKeyFor`), clamped to [0.08, 0.92]. So here the opponent's finish lands at its authored rate LESS your mastery of that
 // deck, never below 0.08 and never above the authored rate: at mastery 0 every number is the one before v1.340.0. The Python
 // twin is scripts/solve_flow.py (DEF_LO); `validate:flow` checks this derivative against finite differences. WHO READS IT: the
-// plan's value (practice-queue.src.js). The weak spots (`ngFlowScore`) do not: they stay the list they were (BLEND1's reader,
-// F1), and whether escapes belong there is the owner's call. The derivative is taken in `ngFlowAdjoint` from V[ply-1]
+// plan's value (practice-queue.src.js), and since U248 the weak spots (`ngFlowScore`) too, the defending half of a submission
+// being a node of the graph (the owner's note, 1 Dec). The derivative is taken in `ngFlowAdjoint` from V[ply-1]
 // (`ngFlowBackward` keeps it), so the backward pass is the one it was, the finish's rate aside.
 export const NG_FLOW_DEF_LO = 0.08;
 const KW = 1, KL = 2, KS = 3;       // cell kind: actor wins / actor loses / continue
@@ -779,7 +779,10 @@ export function ngFlowScore(app, opts) {
   if (!K || !K.n) return null;
   const lam = o.lam != null ? o.lam : 2;
   const H = o.H || NG_FLOW_H;
-  const shortlist = o.shortlist || 40;
+  // HOW MANY ROWS ARE RE-SOLVED EXACTLY: the caller's number, 0 included. It was `o.shortlist || 40`, so the app's `shortlist: 0`
+  // (rank by the adjoint alone) re-solved 40 decks on every rebuild: 350-520 ms in node after an answer against 80-150 (U248,
+  // 1 Dec), on the grade itself for a player with the training-day email on. The default, with no number given, stays 40
+  const shortlist = o.shortlist != null ? o.shortlist : 40;
 
   // the ledger, if there is one. Never a silent fallback: `personal` is null and says so.
   let personal = null;
@@ -797,19 +800,16 @@ export function ngFlowScore(app, opts) {
     for (let i = 0; i < K.deckKeys.length; i++) m[i] = Math.max(0, Math.min(NG_FLOW_MCAP, mastery(K.deckKeys[i]) || 0));
   }
 
-  // WEAK SPOTS PRICE NO DEFENCE (v1.340.0, BLEND1's reader, F1, the orchestrator's ruling): the kernel carries a Defender deck
-  // for every finish your defence can move (the plan's value prices it, practice-queue.src.js), but this list, its tier cuts,
-  // "My weak spots" and the digest's line stay what they were before: the opponent's finishes at their authored rates (your
-  // defence mastery read as 0) and no Defender deck ranked or counted in R0. Whether escapes belong here is the owner's call.
-  // Pinned by tests/plan_blend.test.mjs ("weak spots are the list they were before defence was priced…")
-  const def = [];
-  for (const h of K.hands) for (const a of h) if (a.ddeck >= 0) { def.push(a.ddeck); m[a.ddeck] = 0; }
+  // WEAK SPOTS HOLD EVERY NODE THE ENGINE PRICES (U248, the owner's note, 1 Dec: "it should show all nodes (positions,
+  // transitions, submissions), if those escapes … are nodes in the graph then yes"): your defence of a finish is read here as the
+  // plan reads it, so a submission's defending half (a role node) is ranked with the rest. From v1.340.0 until then it was read as 0
+  // and kept out (BLEND1's reader, F1). A transition's defending half is a node too, but no odds read it (U246), so it prices 0 and
+  // stays out by itself. Pinned by tests/plan_blend.test.mjs ("weak spots hold every node the engine prices…")
 
   // the start law (`ngFlowStart`): null is the uniform "Anywhere" start
   const st = o.start || ngFlowStart(K, null);
   const d0 = st.d0 || null;
   const run = ngFlowAdjoint(K, m, lam, H, pi, d0);
-  for (const k of def) run.grad[k] = 0;
   const order = [];
   for (let i = 0; i < K.deckKeys.length; i++) order.push(i);
   order.sort((a, b) => ngFlowLin(run.grad, m, b) - ngFlowLin(run.grad, m, a));

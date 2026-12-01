@@ -31,15 +31,19 @@
 //   V12 the row's count reads the value (count mode as the open path)          → "lazy: …" ("the count reads no value")
 // MUTANTS (v1.340.0, BLEND1's reader, F1 and F2), the same way; and the PR's head before the fixes (3f0ec6dd6: flow.src.js and
 // practice-queue.src.js as they were) turned both new tests red:
-//   V13 weak spots rank and count the Defender decks (ngFlowScore's defence block gone) → "weak spots are the list they were…"
-//   V14 the weak-spots solve reads your defence mastery (only the Defender gradient dropped) → the same (the chink has drilled them)
-//   V15 the Defender decks ranked (defence mastery read as 0, their gradient kept)       → the same
+//   V13–V15 (the weak spots priced no defence, F1) are retired by U248: the weak spots now price it (below)
 //   V16 the memo keeps the table of ids it priced, not the pricer (both paths)           → "a deck whose cards land after the value
 //                                                                                          was priced…" (its plan is not the plan
 //                                                                                          priced afresh)
 //   V17 the policy keyed by its object, not its content (a new key every build)         → the same ("…its solves are kept")
 //   V18 the policy not in the memo's key                                                → the same ("a policy not priced yet…")
 //
+// MUTANTS (U248, weak spots for every node), the same way:
+//   U1  the defence read as 0 again in the weak spots (F1's block back)      → "weak spots hold every node the engine prices…"
+//   U2  one row per family again (`Mount|Top` hides `Mount|Bottom`)          → the same
+//   U3  My weak spots' old rule (the leaking tier, widened only below 3)     → "My weak spots opens on the first 8 places…"
+//   U4  the places stop at the first untiered row                            → the same (tiers relabelled)
+//   U5  a move's chance reads the weak spots                                 → "no odds number moves…"
 // NOT COVERED here: the page in a browser (the Master-the-game journeys read the plan's words: e2e/journeys/srs-due.spec.ts,
 // practice-page.spec.ts, gameplan-learning-loop.spec.ts); how long one solve takes on a phone (16 ms in node on the build box).
 //
@@ -311,46 +315,112 @@ const CompBefore = new Function("DCLogic", "React", "ngFlowBuild", "ngFlowScore"
   `${gameplanAppSource}\nreturn Component;`)(class DCLogic {}, { createRef: () => ({ current: null }) },
   (x, o) => noDefence(ngFlowBuild(x, o)), ngFlowScore, ngFlowPersonal, ngFlowStart, ngWireDecks, ngWireScoreWeights);
 
-// WEAK SPOTS STAY WHAT THEY WERE (BLEND1's reader, F1; the orchestrator's ruling): the plan prices your defence, the weak-spots
-// list does not. Its rows and tier words, the places "My weak spots" opens on, and the line the training-day digest stores
-// (`dayLog[day].w`, synced, read by the weekly email) are those of FLOW with no defence, for PLAN2's six players, a white belt
-// with 5 cards in each white-belt deck, and the chink (the one who has drilled Defender decks), from Anywhere (the default and
-// "My weak spots"' own start) in both rulesets, and from Standing for the chink. Mutants: V13–V15 in the header.
-test("weak spots are the list they were before defence was priced: rows, tiers, My weak spots' places and the digest's line", () => {
-  const view = (a) => {
-    const w = a.weakSpots(), rsOk = (i) => a.rsAllowsIdx(i);
-    // the pool `startRoll` hands `_weakStart`: every playable position of this ruleset
-    const pool = a.nodes.filter((n) => n.ty === "positions" && n.rep && rsOk(n.idx) && a.adj[n.idx].some((k) => a.nodes[k].ty !== "positions" && rsOk(k))).map((n) => n.idx);
-    return { rows: w.ranked.map((r) => [r.deck, r.tier, r.gain]), tiers: w.tiers, places: a._weakStates(pool).map((r) => [r.idx, r.role, r.deck, r.w]),
-      line: [w.n, w.word].concat(w.top || []) };
-  };
-  let looked = 0, drilled = 0;
-  for (const frame of ["gi", "nogi"]) {
-    const P = players(app(frame)), day = app(frame)._epochDay(), white5 = { prep: {}, stage: {}, srs: {} };
-    for (const dk of Object.keys(P.white.prep)) {
-      const n = Math.min(5, P.white.prep[dk]); white5.prep[dk] = n; white5.srs[dk] = {}; white5.stage[dk] = {};
-      for (let i = 0; i < n; i++) { const q = fnv(dk + "#" + i); white5.srs[dk][q] = [day + 25, 30, day - 5]; white5.stage[dk][q] = 3; }
-    }
-    const cases = [...Object.entries(P).map(([name, rec]) => [name, rec, undefined]), ["white5", white5, undefined], ["chink", P.chink, "standing"]];
-    for (const [name, rec, startFrom] of cases) {
-      const now = app(frame, rec), before = Object.assign(Object.create(CompBefore.prototype), now);
-      if (startFrom) { now.set("startFrom", startFrom); }
-      before.get = now.get; before.set = now.set; before._flowKernel = null; before._flowScoreCache = null;
-      const K = now.flowScore().kernel, wired = K.hands.flatMap((h) => h.filter((x) => x.ddeck >= 0));
-      assert.ok(wired.length > 200, `${frame}: the kernel prices your defence of ${wired.length} finishes`);
-      if (wired.some((x) => now._flashMastery(K.deckKeys[x.ddeck]) > 0)) drilled++;
-      const a = view(now), b = view(before);
-      assert.ok(b.rows.length > 0 && b.places.length > 0, `${frame} ${name}: a list to compare`);
-      assert.equal(a.rows.filter(([dk]) => /\|Defender$/.test(dk) && K.deckIdx.has(dk) && wired.some((x) => x.ddeck === K.deckIdx.get(dk))).length, 0, `${frame} ${name}: no priced Defender deck is a weak spot`);
-      assert.deepEqual(a.rows, b.rows, `${frame} ${name} from ${startFrom || "anywhere"}: the rows, their tiers and gains`);
-      assert.deepEqual(a.tiers, b.tiers, `${frame} ${name}: the tier words`);
-      assert.deepEqual(a.places, b.places, `${frame} ${name}: My weak spots' places`);
-      assert.deepEqual(a.line, b.line, `${frame} ${name}: the digest's stored line`);
-      looked++;
-    }
+// WEAK SPOTS HOLD EVERY NODE THE ENGINE PRICES (U248, the owner's note, 1 Dec: "it should show all nodes (positions, transitions,
+// submissions), if those escapes … are nodes in the graph then yes"). From v1.340.0 until then the list priced no defence (BLEND1's
+// reader, F1). The cases: PLAN2's six players, a white belt with 5 cards in each white-belt deck, and the chink (who has drilled
+// Defender decks), from Anywhere (the default and "My weak spots"' own start) in both rulesets, and from Standing for the chink.
+// Mutants U1–U5 in the header.
+const weakCases = (frame) => {
+  const P = players(app(frame)), day = app(frame)._epochDay(), white5 = { prep: {}, stage: {}, srs: {} };
+  for (const dk of Object.keys(P.white.prep)) {
+    const n = Math.min(5, P.white.prep[dk]); white5.prep[dk] = n; white5.srs[dk] = {}; white5.stage[dk] = {};
+    for (let i = 0; i < n; i++) { const q = fnv(dk + "#" + i); white5.srs[dk][q] = [day + 25, 30, day - 5]; white5.stage[dk][q] = 3; }
+  }
+  return [...Object.entries(P).map(([name, rec]) => [name, rec, undefined]), ["white5", white5, undefined], ["chink", P.chink, "standing"]];
+};
+// the pool `startRoll` hands `_weakStart`: every playable position of this ruleset
+const weakPool = (a) => a.nodes.filter((n) => n.ty === "positions" && n.rep && a.rsAllowsIdx(n.idx) &&
+  a.adj[n.idx].some((k) => a.nodes[k].ty !== "positions" && a.rsAllowsIdx(k))).map((n) => n.idx);
+test("weak spots hold every node the engine prices: a submission's defending half ranks with the rest, one row per node", () => {
+  let looked = 0, defRows = 0, bothSeats = 0;
+  for (const frame of ["gi", "nogi"]) for (const [name, rec, startFrom] of weakCases(frame)) {
+    const a = app(frame, rec); if (startFrom) a.set("startFrom", startFrom);
+    const F = a.flowScore(), w = a.weakSpots(), decks = a.flashcards.decks, at = `${frame} ${name}`;
+    const node = (dk) => { const i = a.nodeForKey(dk); return i >= 0 ? a.nodes[i] : null; };
+    // the list IS the engine's ranking, every row a deck the player can open in this ruleset: one row per node, none dropped
+    const want = F.ranked.filter((r) => decks[r.deck] && (a.nodeForKey(r.deck) < 0 || a.rsAllowsIdx(a.nodeForKey(r.deck)))).map((r) => r.deck);
+    assert.deepEqual(w.ranked.map((r) => r.deck), want, `${at}: the list is the ranking, one row per node`);
+    assert.equal(new Set(want).size, want.length, `${at}: no node twice`);
+    // the defending halves the engine prices join; each is a submission's (a transition's prices 0 until its odds read it, U246)
+    const defs = w.ranked.filter((r) => /\|Defender$/.test(r.deck));
+    for (const r of defs) { const n = node(r.deck); assert.ok(n && n.ty === "submissions", `${at}: ${r.deck} is a submission's defending half`); }
+    defRows += defs.length;
+    // a place's two seats are two nodes: both may be listed
+    const fams = new Map(); for (const r of w.ranked) if (/\|(Top|Bottom)$/.test(r.deck)) { const f = r.deck.split("|")[0]; fams.set(f, (fams.get(f) || 0) + 1); }
+    if ([...fams.values()].some((c) => c > 1)) bothSeats++;
+    // the line the training-day email reads (`dayLog[day].w`, [count, word, first, second]): its shape is kept
+    const head = w.tiers[0];
+    assert.ok(head && w.n === head.keys.length && w.word === head.word && w.top.length <= 2, `${at}: the stored line's shape`);
+    assert.deepEqual(w.top, head.keys.slice(0, 2), `${at}: the line names the top tier's first two`);
+    looked++;
   }
   assert.equal(looked, 18, "nine players looked at in each ruleset");
-  assert.ok(drilled >= 2, `a player who has drilled a priced Defender deck was among them (${drilled})`);
+  assert.ok(defRows >= 50, `defending halves are listed (${defRows} rows over the 18 lists)`);
+  assert.ok(bothSeats >= 10, `both seats of a place are listed in ${bothSeats} of 18 lists`);
+});
+test("My weak spots opens on the first 8 places of the list, and the count cannot shrink when the total grows", () => {
+  let looked = 0, grew = 0;
+  for (const frame of ["gi", "nogi"]) for (const [name, rec] of weakCases(frame)) {
+    if (name === "chink") continue;      // the start is My weak spots' own, Anywhere
+    const now = app(frame, rec), at = `${frame} ${name}`;
+    // the SAME player with a smaller total: FLOW with no defence wired (BLEND1's kernel before your defence was priced)
+    const before = Object.assign(Object.create(CompBefore.prototype), now);
+    before.get = now.get; before.set = now.set; before._flowKernel = null; before._flowScoreCache = null;
+    const big = now.flowScore().r0, small = before.flowScore().r0;
+    assert.ok(big > small, `${at}: the total grows when the defending halves join (${small} → ${big})`);
+    if (big > small * 1.1) grew++;
+    const placesNow = now._weakStates(weakPool(now)), placesBefore = before._weakStates(weakPool(before));
+    assert.ok(placesBefore.length >= 7, `${at}: ${placesBefore.length} places before`);
+    assert.ok(placesNow.length >= placesBefore.length, `${at}: never fewer places after the total grew (${placesBefore.length} → ${placesNow.length})`);
+    assert.equal(placesNow.length, 8, `${at}: 8 places`);
+    // the places are the list's, in its order, never two in one state
+    const rank = new Map(now.weakSpots().ranked.map((r, i) => [r.deck, i]));
+    const idx = placesNow.map((p) => rank.get(p.deck));
+    assert.ok(idx.every((x, i) => x != null && (i === 0 || x > idx[i - 1])), `${at}: the places come in the list's order`);
+    assert.equal(new Set(placesNow.map((p) => p.idx + "/" + p.role)).size, 8, `${at}: one row a place`);
+    // and the tiers decide none of it: the same list with every tier word changed opens on the same places
+    const w = now.weakSpots();
+    for (const relabel of [() => "leaking", (r, i) => (i < 3 ? "leaking" : "loose"), () => "polish"]) {
+      const stub = Object.assign(Object.create(Object.getPrototypeOf(now)), now);
+      stub.weakSpots = () => ({ ...w, ranked: w.ranked.map((r, i) => ({ ...r, tier: relabel(r, i) })) });
+      assert.deepEqual(stub._weakStates(weakPool(now)).map((p) => [p.idx, p.role, p.deck]), placesNow.map((p) => [p.idx, p.role, p.deck]), `${at}: tiers relabelled`);
+    }
+    looked++;
+  }
+  assert.equal(looked, 14, "seven players looked at in each ruleset (the chink's start is Standing or its own drills)");
+  assert.ok(grew >= 12, `the total grew more than 10% for ${grew} of them`);
+});
+test("no odds number moves: Win %'s knowledge, a move's chance and an escape's chance read nothing of the weak spots", () => {
+  let looked = 0;
+  for (const frame of ["gi", "nogi"]) for (const [name, rec] of weakCases(frame)) {
+    if (!["fresh", "white", "chink"].includes(name)) continue;
+    const a = app(frame, rec), at = `${frame} ${name}`, calls = [];
+    for (const f of ["flowScore", "weakSpots", "_weakStates"]) { const orig = a[f]; a[f] = function (...x) { calls.push(f); return orig.apply(this, x); }; }
+    a.aiSkill = 0; a._combo = 0;
+    const subs = a.nodes.filter((n) => n.ty === "submissions" && n.cal && a.rsAllowsIdx(n.idx)).slice(0, 40);
+    const posns = a.nodes.filter((n) => n.ty === "positions" && n.rep && a.rsAllowsIdx(n.idx)).slice(0, 12);
+    const odds = () => {
+      const out = { profile: JSON.stringify(a.knowledgeProfile()), moves: [], escapes: [] };
+      for (const p of posns) {
+        a.currentPos = p.idx; a._posKey = a.deckKeyFor(p).key;
+        for (const k of a.adj[p.idx]) { const n = a.nodes[k]; if (n.ty !== "positions") out.moves.push(a.moveChance(n)); }
+      }
+      for (const s of subs) { a._defendSub = s.idx; for (const p of posns.slice(0, 3)) out.escapes.push(a.escapeChance({ node: s, res: p.idx })); }
+      a._defendSub = null;
+      return out;
+    };
+    const first = odds();
+    assert.deepEqual(calls, [], `${at}: no odds number asked the weak spots`);
+    assert.ok(first.moves.length > 50 && first.escapes.length > 50 && first.moves.some((x) => x !== first.moves[0]), `${at}: odds to compare`);
+    a.weakSpots(); a._weakStates(weakPool(a));        // the weak spots built, and the start's places
+    assert.deepEqual(odds(), first, `${at}: every odds number the same once the weak spots are built`);
+    // and with the weak spots as they were before U248 (FLOW with no defence), the same again
+    const before = Object.assign(Object.create(CompBefore.prototype), a);
+    before._flowKernel = null; before._flowScoreCache = null; before.weakSpots(); before._weakStates(weakPool(before));
+    assert.deepEqual(odds(), first, `${at}: the same with the weak spots as they were`);
+    looked++;
+  }
+  assert.equal(looked, 8, "fresh, white and the chink (from Anywhere and from Standing), in each ruleset");
 });
 
 // THE MEMO PRICES WHAT IS THERE WHEN IT IS READ (BLEND1's reader, F2): a deck's cards land (its "dk#i" placeholders become
