@@ -1759,6 +1759,9 @@ class Component extends DCLogic {
     // needed. Synchronous (not deferred through after()) so the lit graph and the list are
     // the first thing the recipient sees, on the first frame.
     try { this._openSharedListFromUrl(); } catch (e) { console.warn("[neural] share link failed:", e); }
+    // METER1 (neural/src/meter.src.js): `?meter=on` turns the monthly allowance on for this visit, held on the window (Quartz
+    // remounts the app on Back/Forward, the page stays) and never stored, so a reload without it is off again.
+    if (/[?&]meter=on\b/.test(location.search)) window.__NG_METER_VISIT__ = 1;
     // arriving on a node's own page rolls there; Back/Forward walk the nodes you chose.
     try { this._urlSeeded = this._seedFromUrl(); } catch (e) { console.warn("[neural] url seed failed:", e); }
     try {
@@ -21652,6 +21655,14 @@ class Component extends DCLogic {
     this.clearExecution();
     const canonical = this.canonicalState(this.currentPos, this.playerRole);
     if (canonical !== this.currentPos) this.currentPos = canonical;
+    // METER1 (the orchestrator's rulings on the review of PR #479, N2 and P11): A ROLL START THE PLAYER CHOSE IS A CHOSEN PAGE.
+    // Every start comes through here with `first`: `rollFromPosition` (the player's: a map tap, a row's Play from, Last rolls,
+    // the history's Roll from, a capstone, a share link's row, a URL, Back/Forward, a reading arrival) calls `enterLand(true)`,
+    // and marks the place its page will name, the staged move's or the seat's (`focusIdx` below); `startRoll` (the APP's: the
+    // front door's first roll, Restart, the restarts after a roll ends or with no move left, its place set by "Where the roll
+    // starts") calls `enterLand(true, true)` and marks nothing, so its page is free like a landing a played move reached (`first`
+    // false). The reader asks the mark (`meter`, reader.src.js). In memory only: nothing here is stored.
+    this._meterPick = first && !arriving ? (this._stagedTech ? this._stagedTech.idx : this.currentPos) : null;
     const pos = this.nodes[this.currentPos];
     if (pos.ty === "submissions") {
       const sub = this.submissionNode(pos);
