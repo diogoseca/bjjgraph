@@ -2,7 +2,8 @@
 
 The projection catalog records deliberate state aliases and continuations. Authored defensive
 responses carry attacker-relative outcome targets; flip them exactly once for the defender.
-Names remain durable identities. Short labels are presentation metadata, never graph IDs.
+Names remain durable identities. Short labels are presentation metadata, never graph IDs. A label IS, though, the default
+key a player's answers on that escape card are filed under (`escape_k`, EKEY1): reword one only with its `id`.
 """
 import json
 import re
@@ -21,8 +22,60 @@ def short_response(action):
     return text[:1].upper() + text[1:]
 
 
+ESCAPE_ID = re.compile(r"^[0-9a-f]{8}\Z")   # `\Z`, never `$`: "<id>\n" must not pass, as the app's regex refuses it (EKEY1-R1, M1)
+
+
+def escape_k(row, label, name):
+    """AN ESCAPE CARD'S KEY (EKEY1, v1.334.0; the owner's U220 a, "cards that last for years"). A player's answers on an
+    escape card are filed under `"e" + its key` in the `moves` record (neural/src/app.src.jsx `_moveKey`): the grade, the
+    schedule and the late mark are ONE row there. The key is the row's authored `id` (8 lowercase hex) when it carries one,
+    else fnv1a32 of the printed label, which is every escape's key until something rewords one. Whatever rewords an action
+    so its LABEL changes writes `id: <the key of the label it replaces>` once (scripts/check_card_keys.py fails a reworded
+    label without it), and the id never changes after: the card keeps its rows.
+    Returns the wire's `k`: the id, only when it differs from the label's hash (so with no ids every choice, every
+    submission-details file and every MDP part is byte-identical to before), else None. NEVER `id` on a CHOICE: the MDP
+    producer reads a choice's `id` as its defense id (scripts/_mdp_mechanics.py `response_identity`) while the app's host
+    hashes the choice (neural/src/mdp-identity.src.js `ngMdpDefenseId`), so the two would stop agreeing. (The authored
+    option row itself rides in that file's `details`, its `id` with it; both MDP sides hash a detail whole and nothing
+    reads `detail.id`: the PR #483 read, M6.)
+    The hash is the emitter's own (`_neural_content.fnv1a32`), imported only when an id is present: with none this module
+    imports what it always did."""
+    eid = row.get("id") if isinstance(row, dict) else None
+    if eid is None:
+        return None
+    if not (isinstance(eid, str) and ESCAPE_ID.match(eid)):
+        raise ValueError(f"Escape id {eid!r} is not 8 lowercase hex digits: {name}: {label}")
+    from _neural_content import fnv1a32
+    return None if eid == fnv1a32(label) else eid
+
+
+def _escape_keys_unique(defenses, name):
+    """Two cards of one submission under one key would share one row of every player's record: refused. Only a choice with
+    a `k` can collide (distinct labels never share a hash in this corpus: 0 of 1,049, measured), so with no ids nothing is
+    hashed here."""
+    if not any("k" in d for d in defenses):
+        return
+    from _neural_content import fnv1a32
+    seen = {}
+    for d in defenses:
+        key = d.get("k") or fnv1a32(d["label"])
+        if key in seen:
+            raise ValueError(f"Two escapes of {name} under one key {key}: {seen[key]!r} and {d['label']!r}")
+        seen[key] = d["label"]
+
+
 def compile_defenses(source, positions, catalog):
     defenses = catalog["defense_overrides"].get(source["name"])
+    if defenses is not None and any(isinstance(d, dict) and "id" in d for d in defenses):
+        # an override row IS a wire choice: its `id` goes to the wire as `k` (only when it differs), never as `id`
+        out = []
+        for d in defenses:
+            k = escape_k(d, d["label"], source["name"])
+            d = {kk: v for kk, v in d.items() if kk != "id"}
+            if k:
+                d["k"] = k
+            out.append(d)
+        defenses = out
     if defenses is None:
         defenses = []
         seen = set()
@@ -34,12 +87,22 @@ def compile_defenses(source, positions, catalog):
             if (positions is not None and slugify(position) not in positions) or role.lower() not in ("top", "bottom"):
                 raise ValueError(f"Invalid defense destination {target}: {source['name']}")
             label = short_response(response["action"])
+            k = escape_k(response, label, source["name"])
             if label in seen:
+                # two actions printing one label are one card (0 in this corpus). A row that carries an id has a card's
+                # rows to keep, so it may not vanish into another's label: refused
+                if "id" in response:
+                    raise ValueError(f"An escape with an id prints the same label as another, so its card would vanish: "
+                                     f"{source['name']}: {label}")
                 continue
             seen.add(label)
-            defenses.append({"label": label, "to": slugify(position) + "/" + ("bottom" if role.lower() == "top" else "top"), "detail": index})
+            choice = {"label": label, "to": slugify(position) + "/" + ("bottom" if role.lower() == "top" else "top"), "detail": index}
+            if k:
+                choice["k"] = k
+            defenses.append(choice)
     if not defenses:
         raise ValueError(f"No authored defenses for {source['name']}")
+    _escape_keys_unique(defenses, source["name"])
     return defenses
 
 

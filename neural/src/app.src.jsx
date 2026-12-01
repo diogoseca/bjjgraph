@@ -17727,11 +17727,17 @@ class Component extends DCLogic {
   //   state = "<site ordinal>/<role>": the state the hand was dealt at, by its permanent share
   //           ordinal (node_ordinals.json), never an index or a name; a threat is the OPPONENT's
   //           move from here, so it files under the opponent's role — the same fact.
-  //   move  = the technique's site ordinal; an escape is "e" + qhash(label), because two escapes
-  //           of one submission can share a destination and differ only by name. THE SAME CLASS AS A
-  //           CARD'S KEY (CARD1-S2, `cardKey`), LEFT FOR ITS OWN SLICE: the label is clipped from the
-  //           authored `defensive_options[].action` (scripts/submission_choices.py `short_response`), so
-  //           an edit to that prose, or to the clip, re-keys the row; its content home has no id yet.
+  //   move  = the technique's site ordinal; an escape is "e" + ITS KEY, because two escapes of one
+  //           submission can share a destination and differ only by name. ITS KEY (EKEY1, v1.334.0; the
+  //           owner's U220 a) is a card's, by `cardKey`'s own rule: the wire choice's `k` when it carries
+  //           one, else the FNV-1a of its printed label, which is every escape's key until one is reworded.
+  //           The label is clipped from the authored `defensive_options[].action` (scripts/submission_choices.py
+  //           `short_response`), so whatever rewords that action's opening words writes the option's `id`
+  //           (the hash of the label it replaces) and the emitter ships it as `k` (`escape_k`): the row, which
+  //           holds the answer, the schedule and the late mark at once, stays this card's. An older build
+  //           keys by the label it is shown, so it reads a reworded card as new and files its answer under the
+  //           new label's hash; no build deletes a moves cell, so the keyed row waits for this one
+  //           (tests/escape_key.test.mjs; tests/artifacts/_old_escape_key.mjs ran it on production's v1.306.2).
   // A SEPARATE FIELD, NEVER `stage` OR `srs`: deckMastery's unhydrated branch sums every graded
   // hash in stage[deck] over the manifest's count (a synthetic hash inflates mastery), and
   // practiceToday / duePool count every srs cell while the planner binds rows to manifest cards
@@ -17739,7 +17745,7 @@ class Component extends DCLogic {
   _moveKey(opt) {
     const at = this.nodes[this._hmAt != null ? this._hmAt : this.currentPos], node = this.nodes[opt.idx];
     const ord = n => n && this._ordById ? this._ordById.get(this.siteIdOf(n.id)) : undefined;
-    const so = ord(at), mo = opt.action === "escape" ? "e" + this.qhash(opt.label) : ord(node);
+    const so = ord(at), mo = opt.action === "escape" ? "e" + this.cardKey({ k: opt.defense?.k, q: opt.label }) : ord(node);
     if (so == null || mo == null) {
       // a dealt move with no share ordinal cannot be filed: say so once, never file it by name
       if (!this._moveKeyBeat) { this._moveKeyBeat = 1; this.fx("moves_key_missing", { state: at && at.id, move: node && node.id }); }
