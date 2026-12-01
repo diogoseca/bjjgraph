@@ -23703,7 +23703,7 @@ Re-judged: all 866 final texts "same".
 - One journey named a reworded card by its text (`mc-oneline.spec.ts`, the Upa Escape golden card): it now finds the card
   by its key `b533a03c`, with no assertion changed. No other spec, unit or app source quotes an old text.
 
-**Payload** (against the capture of B1, dev's content):
+**Payload** (against FIND1's capture, dev's content):
 - 239 on-demand deck chunks: −7,746 B raw, +3,255 B gzip (the random 8-hex ids do not compress);
 - the deck manifest: −21 B (gzip −10 B), its `shared` index one group fewer (the split);
 - one live-question file +4 B, and `curriculum.json`'s `ratingLive` with it;
