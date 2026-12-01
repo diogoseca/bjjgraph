@@ -666,6 +666,11 @@
               "targets_outcome"
             ],
             "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{8}$",
+                "description": "The escape card's key (EKEY1): 8 lowercase hex digits. Leave it out on an option whose printed card label (the opening words of its action, scripts/submission_choices.py short_response) was never reworded: its key is the hash of that label. Whatever rewords an action so its label changes writes here, once, the hash of the label it replaces (scripts/check_card_keys.py fails a reworded label without it), so every player keeps the escape's answer and schedule; it never changes after."
+              },
               "action": {
                 "type": "string"
               },

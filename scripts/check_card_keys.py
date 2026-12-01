@@ -58,13 +58,16 @@ its report's F2, F4, F5 and F6). Content carries no id today, so these gaps cost
 from __future__ import annotations
 
 import argparse
+import io
 import json
 import subprocess
 import sys
+import tarfile
+import tempfile
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from _card_key import array_faults, card_key, flashcard_arrays, is_card, pair_changes  # noqa: E402
+from _card_key import CARD_ID, array_faults, card_key, flashcard_arrays, is_card, pair_changes  # noqa: E402
 
 
 def _git(root: Path, *args: str) -> subprocess.CompletedProcess:
@@ -80,6 +83,184 @@ def _at(o, path):
         else:
             return None
     return o
+
+
+# ── ESCAPE CARDS (EKEY1, v1.310.0) ────────────────────────────────────────────────────────────────────────────────────────
+# A player's answers on an escape card (the defender's way out of a submission) are filed under "e" + the escape's KEY in
+# the `moves` record: the choice's `k` when the wire carries one, else fnv1a32 of its printed label (neural/src/app.src.jsx
+# `_moveKey`). The label is not authored: `short_response` (scripts/submission_choices.py) clips it from the defensive
+# option's `action`, so an edit to that action's opening words, or to `short_response` itself, re-keys the card for every
+# player. So each side is compiled by ITS OWN code: the working tree's scripts/, and the base's scripts/ as committed there.
+# The driver runs in a subprocess, so the two sides' modules never meet in one interpreter.
+ESCAPE_CODE = "scripts/submission_choices.py"
+_ESCAPE_DRIVER = r'''
+import json, sys
+from pathlib import Path
+root = Path(sys.argv[1]); sys.path.insert(0, str(root / "scripts"))
+from submission_choices import compile_defenses
+cat = json.loads((root / "neural/submission-states.json").read_text())
+out = {}
+for p in sorted((root / "content/Submissions").rglob("*.json")):
+    rel = str(p.relative_to(root))
+    try:
+        d = json.loads(p.read_text())
+    except Exception as e:
+        out["!" + rel] = {"file": rel, "error": "unreadable: %s" % e, "clips": []}
+        continue
+    if not isinstance(d, dict) or d.get("is_family") or not d.get("outcomes"):
+        continue
+    dfn = d.get("defender") if isinstance(d.get("defender"), dict) else {}
+    rows = dfn.get("escape_clips") if isinstance(dfn.get("escape_clips"), list) else []
+    clips = [r.get("escape") for r in rows if isinstance(r, dict)]
+    try:
+        out[d["name"]] = {"file": rel, "choices": compile_defenses(d, None, cat), "clips": clips}
+    except Exception as e:
+        out[d["name"]] = {"file": rel, "error": str(e), "clips": clips}
+print(json.dumps(out))
+'''
+
+
+def _escape_key(c: dict) -> str:
+    """An escape's key, as the app files it (`_moveKey`: `cardKey({k, q: label})`): its `k` when it is one, else the label's
+    hash. The hash is the emitter's own."""
+    from _neural_content import fnv1a32
+    k = c.get("k")
+    return k if isinstance(k, str) and CARD_ID.match(k) else fnv1a32(c["label"])
+
+
+def _compile_escapes(tree: Path) -> dict | str:
+    """{submission name: {file, choices | error, clips}} for one tree, by that tree's own code; a string when it could not
+    run at all."""
+    r = subprocess.run([sys.executable, "-I", "-B", "-c", _ESCAPE_DRIVER, str(tree)], capture_output=True, text=True)
+    if r.returncode != 0:
+        return (r.stderr.strip().splitlines() or ["no output"])[-1][:300]
+    try:
+        return json.loads(r.stdout)
+    except json.JSONDecodeError:
+        return "its output was not JSON"
+
+
+def pair_escapes(old: list, new: list) -> dict:
+    """Pair one submission's escape cards before and after an edit (the same shape as `pair_changes` for cards).
+    A card is the same card when its KEY is unchanged (a reworded label that carries its id keeps it). Of the cards left:
+      0. the same label, another key: its id was dropped or changed (`faults`);
+      1. the same authored row (`detail`, the option's index; an override's place in its list) and the same destination,
+         the new card carrying no id: its label was reworded without its id (`faults`);
+      2. the same destination, one card on each side left with it, the new one carrying no id: the same (`faults`).
+    A new card carrying an id of its own (a `k`) declares itself another card and is never paired by 1 or 2. What is left
+    is a card deleted or added: both allowed, and counted. Returns {compared, kept, reworded, deleted, added, faults,
+    renamed: [(old, new)] (kept by its key, its label changed)}."""
+    used = [False] * len(new)
+    nkeys: dict[str, list[int]] = {}
+    for j, c in enumerate(new):
+        nkeys.setdefault(_escape_key(c), []).append(j)
+    left, renamed = [], []
+    for i, oc in enumerate(old):
+        j = next((j for j in nkeys.get(_escape_key(oc), []) if not used[j]), None)
+        if j is None:
+            left.append(i)
+            continue
+        used[j] = True
+        if new[j]["label"] != oc["label"]:
+            renamed.append((oc, new[j]))
+    place = lambda c, i: (c.get("detail", i), c.get("to"))
+    faults = []
+    steps = ((lambda i, j: new[j]["label"] == old[i]["label"], lambda j: True, "its id was dropped or changed"),
+             (lambda i, j: place(new[j], j) == place(old[i], i), lambda j: "k" not in new[j],
+              "its label was reworded without its id"),
+             (lambda i, j: new[j].get("to") == old[i].get("to")
+              and sum(1 for ii in left if old[ii].get("to") == old[i].get("to")) == 1
+              and sum(1 for jj in range(len(new)) if not used[jj] and "k" not in new[jj] and new[jj].get("to") == old[i].get("to")) == 1,
+              lambda j: "k" not in new[j], "its label was reworded without its id"))
+    for rule, may, why in steps:
+        rest = []
+        for i in left:
+            j = next((j for j in range(len(new)) if not used[j] and may(j) and rule(i, j)), None)
+            if j is None:
+                rest.append(i)
+                continue
+            used[j] = True
+            faults.append((old[i], new[j], why))
+        left = rest
+    return {"compared": len(old), "kept": len(old) - len(left) - len(faults), "reworded": len(renamed),
+            "deleted": len(left), "added": sum(1 for u in used if not u), "faults": faults, "renamed": renamed}
+
+
+def check_escapes(root: Path, base: str | None, faults: list) -> bool:
+    """The escapes half. Appends its faults to `faults`; returns False only when it could not look (a skip PRINTS, and
+    in the repository, which always holds the code, it never skips)."""
+    if not (root / ESCAPE_CODE).exists():
+        if (root / "content/Submissions").is_dir() and any((root / "content/Submissions").rglob("*.json")):
+            print(f"escape keys: FAILED — content/Submissions holds records but {ESCAPE_CODE} is missing: the escape "
+                  "cards cannot be compiled, and a check that looked at nothing must not read as a pass")
+            return False
+        print(f"escape keys: skipped — this tree has no {ESCAPE_CODE} and no submission records (no escape card exists here)")
+        return True
+    head = _compile_escapes(root)
+    if isinstance(head, str):
+        print(f"escape keys: FAILED — the working tree's escapes could not be compiled: {head}")
+        return False
+    n = keyed = errs = 0
+    for name, s in sorted(head.items()):
+        if "error" in s:
+            faults.append(f"{s['file']} escapes: {s['error']}")
+            errs += 1
+            continue
+        n += len(s["choices"]); keyed += sum(1 for c in s["choices"] if "k" in c)
+    print(f"escape keys: {n:,} escape cards in {len(head):,} submissions ({keyed:,} carry a key of their own)")
+    if not n and not errs:
+        print("escape keys: FAILED — no escape card was compiled: a check that looked at nothing must not read as a pass")
+        return False
+    if base is None:
+        return True
+    listed = _git(root, "ls-tree", "--name-only", base, "--", ESCAPE_CODE)
+    if listed.returncode != 0 or not listed.stdout.strip():
+        print(f"escape keys: FAILED — the base {base} holds no {ESCAPE_CODE}, so its escape cards cannot be compiled")
+        return False
+    with tempfile.TemporaryDirectory(prefix="escape-keys-") as tmp:
+        arc = subprocess.run(["git", "archive", "--format=tar", base, "content/Submissions", "neural/submission-states.json",
+                              "scripts"], cwd=root, capture_output=True)
+        if arc.returncode != 0:
+            print(f"escape keys: FAILED — the base's tree could not be read: {arc.stderr.decode(errors='replace').strip()[:200]}")
+            return False
+        with tarfile.open(fileobj=io.BytesIO(arc.stdout)) as t:
+            t.extractall(tmp, filter="data") if sys.version_info >= (3, 12) else t.extractall(tmp)
+        then = _compile_escapes(Path(tmp))
+    if isinstance(then, str):
+        print(f"escape keys: FAILED — the base's escapes could not be compiled by the base's own code: {then}")
+        return False
+    compared = kept = reworded = removed = added = subs = 0
+    gone = 0
+    for name, was in sorted(then.items()):
+        now = head.get(name)
+        if "error" in was:
+            print(f"escape keys: note — {was['file']} did not compile at the base ({was['error'][:120]}); its cards are counted as added")
+            continue
+        if now is None or "error" in now:
+            gone += 1
+            removed += len(was["choices"])
+            continue
+        subs += 1
+        r = pair_escapes(was["choices"], now["choices"])
+        compared += r["compared"]; kept += r["kept"]; reworded += r["reworded"]; removed += r["deleted"]; added += r["added"]
+        for oc, nc, why in r["faults"]:
+            faults.append(f"{now['file']} escapes: {why}: {oc['label']!r} -> {nc['label']!r}; write \"id\": "
+                          f"\"{_escape_key(oc)}\" on that defensive option (or, if it is a new escape that replaced a "
+                          "deleted one, an id of its own)")
+        for oc, nc in r["renamed"]:
+            if oc["label"] in was["clips"] and nc["label"] not in now["clips"]:
+                faults.append(f"{now['file']} escapes: {oc['label']!r} was reworded to {nc['label']!r} with its id, but "
+                              f"its escape_clips row did not follow: rename that row's \"escape\" to {nc['label']!r}")
+    for name, now in head.items():
+        if name not in then and "error" not in now:
+            added += len(now["choices"])
+    print(f"escape keys vs {base}: {compared:,} escape cards compared in {subs:,} submissions ({kept:,} kept by their key, "
+          f"{reworded:,} of them reworded with their id; {removed:,} deleted, {added:,} added; {gone} submissions gone)")
+    if not compared:
+        print("escape keys: FAILED — no escape card was compared against the base: a gate that compared nothing must not "
+              "read as a pass")
+        return False
+    return True
 
 
 def check(root: Path, base: str | None) -> int:
@@ -184,6 +365,9 @@ def check(root: Path, base: str | None) -> int:
             print("card keys: FAILED — no card was compared against the base: a gate that compared nothing must not "
                   "read as a pass")
             return 1
+
+    if not check_escapes(root, base, faults):
+        return 1
 
     if faults:
         print(f"card keys: FAILED — {len(faults)} fault(s); a card keeps its players' progress only by its key:")

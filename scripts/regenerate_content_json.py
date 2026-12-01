@@ -1844,6 +1844,61 @@ def restore_questions(original: dict, fixed: dict, keep_rewords: bool | None = N
     return restored
 
 
+def restore_escape_labels(original: dict, fixed: dict) -> int:
+    """Curation-safety (EKEY1, v1.310.0): an EXISTING escape card's printed label is never changed by the bot. A player's
+    answers on an escape card (the defender's way out of a submission) are filed under the card's KEY: its option's `id`,
+    else the hash of its label, which `short_response` (scripts/submission_choices.py) clips from the opening words of
+    `defender.defensive_options[].action`. So an action reworded so its label changes moves that card's row away from every
+    player who answered it. Until EKEY1 nothing put such a reword back: only a CLIPPED card's was refused (953 of 1,049
+    cards could be re-keyed by any Saturday run; none was). Pure: it edits `fixed` in place and returns how many actions it
+    put back. The rest of an action, and every other field of an option, stays the model's to improve.
+    Each original option is matched to the model's, in this order: the same action text; the same place with the same
+    `targets_outcome`; the same `targets_outcome`, one option on each side. A matched option whose label the model changed
+    gets the original's action back. Every option leaves with its original's `id` (or none), and a NEW option with none: an
+    id is never the model's to write (the schema the model is shown leaves it out, `_CARD_ID_SHOWN`). An option the model
+    deleted is not put back here (a deletion is a separate question; scripts/check_card_keys.py counts it)."""
+    if not isinstance(fixed, dict):
+        return 0
+    from submission_choices import short_response
+    odef = original.get("defender") if isinstance(original, dict) and isinstance(original.get("defender"), dict) else {}
+    fdef = fixed.get("defender") if isinstance(fixed.get("defender"), dict) else None
+    orig = [o for o in (odef.get("defensive_options") or []) if isinstance(o, dict) and isinstance(o.get("action"), str)] \
+        if isinstance(odef.get("defensive_options"), list) else []
+    got = fdef.get("defensive_options") if fdef is not None else None
+    if not isinstance(got, list):
+        return 0
+    opts = [o for o in got if isinstance(o, dict) and isinstance(o.get("action"), str)]
+    used, restored = [False] * len(opts), 0
+    steps = (lambda i, j: opts[j]["action"] == orig[i]["action"],
+             lambda i, j: i == j and opts[j].get("targets_outcome") == orig[i].get("targets_outcome"),
+             lambda i, j: opts[j].get("targets_outcome") == orig[i].get("targets_outcome")
+             and sum(1 for o in orig if o.get("targets_outcome") == orig[i].get("targets_outcome")) == 1
+             and sum(1 for o in opts if o.get("targets_outcome") == orig[i].get("targets_outcome")) == 1)
+    match = [None] * len(orig)
+    for rule in steps:
+        for i in range(len(orig)):
+            if match[i] is not None:
+                continue
+            j = next((j for j in range(len(opts)) if not used[j] and rule(i, j)), None)
+            if j is not None:
+                match[i] = j; used[j] = True
+    for i, oc in enumerate(orig):
+        j = match[i]
+        if j is None:
+            continue
+        o = opts[j]
+        if short_response(o["action"]) != short_response(oc["action"]):
+            o["action"] = oc["action"]; restored += 1
+        if "id" in oc:
+            o["id"] = oc["id"]
+        else:
+            o.pop("id", None)
+    for j, o in enumerate(opts):                            # the model's NEW options: no id of the model's making
+        if not used[j]:
+            o.pop("id", None)
+    return restored
+
+
 def restore_mc(original: dict, fixed: dict) -> int:
     """Curation-safety: one-line `answer_line` + graded `distractors` are curated MC data
     excluded from the AI response contract. Re-merge the ORIGINAL by flashcard question text
@@ -2188,6 +2243,10 @@ def process_file(file_path: Path, refs: Dict[str, List[str]], dry_run: bool = Fa
             n_q = restore_questions(original_data, fixed_content)
             if n_q:
                 tprint(f"{tag}Restored {n_q} existing flashcard question(s) the model changed")
+            # EKEY1: an existing escape card's label back (its action's opening words), so no player's answer on it moves
+            n_e = restore_escape_labels(original_data, fixed_content)
+            if n_e:
+                tprint(f"{tag}Restored {n_e} defensive option action(s) whose escape card label the model changed")
             restore_mc(original_data, fixed_content)  # curated one-line MC re-merge
             if n_clips:
                 tprint(f"{tag}Restored {n_clips} curated clips array(s)")
