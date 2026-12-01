@@ -588,12 +588,21 @@
     ],
     "clips": [
       {
+        "id": "jWsd_dZsm-I",
+        "title": "Stop Getting Tapped by the Armbar: Principles, Defence and Escapes",
+        "channel": "fightTIPS",
+        "duration": 551,
+        "vertical": false,
+        "start": 423,
+        "front": true,
+        "verified": "2026-12-01"
+      },
+      {
         "id": "zwjI3DYP6Z0",
         "title": "Armbar & Triangle Escapes",
         "channel": "ATHLAS TRAINING TEAM",
         "duration": 212,
-        "vertical": false,
-        "front": true
+        "vertical": false
       }
     ]
   }

@@ -186,6 +186,16 @@ description: "Learn to finish the Americana from Kuzure Kesa Gatame with step-by
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "Americana from Kuzure Kesa Gatame",
+      "description": "Americana from Kuzure Kesa Gatame (Attacker) film study: Americana from Kuzure Kesa Gatame.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/TJPZ25zTtqk/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/TJPZ25zTtqk?start=37",
+      "url": "https://www.youtube.com/watch?v=TJPZ25zTtqk",
+      "duration": "PT143S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "This one handed Americana/keylock submission will surprise your opponents",
       "description": "Americana from Kuzure Kesa Gatame (Attacker) film study: This one handed Americana/keylock submission will surprise your opponents.",
       "thumbnailUrl": "https://i.ytimg.com/vi/iGVWSwxKCII/hqdefault.jpg",
@@ -195,7 +205,7 @@ description: "Learn to finish the Americana from Kuzure Kesa Gatame with step-by
     },
     {
       "@type": "VideoObject",
-      "position": 2,
+      "position": 3,
       "name": "Modified Americana Grip",
       "description": "Americana from Kuzure Kesa Gatame (Attacker) film study: Modified Americana Grip.",
       "thumbnailUrl": "https://i.ytimg.com/vi/SkFE9CBKvsA/hqdefault.jpg",
@@ -227,6 +237,14 @@ Attacking with the Americana from Kuzure Kesa Gatame leverages the position's in
 
 <p class="section-subtitle">Watch Americana from Kuzure Kesa Gatame (Attacker) in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=TJPZ25zTtqk&start=37)
+
+<p class="clip-credit"><strong>Americana from Kuzure Kesa Gatame</strong> · 2:23 · <a href="https://www.youtube.com/watch?v=TJPZ25zTtqk&t=37s" rel="noopener">Watch on YouTube from 0:37</a></p>
+
+</div>
 
 <div class="film-clip">
 

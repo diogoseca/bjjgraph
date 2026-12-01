@@ -152,6 +152,16 @@ description: "Learn to recognize and defend the Cross Collar Choke from Modified
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "Mounted Cross Lapel Choke Escape",
+      "description": "Cross Collar Choke from Modified Mount (Defender) film study: Mounted Cross Lapel Choke Escape.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/-g93q4Uvx0o/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/-g93q4Uvx0o?start=32",
+      "url": "https://www.youtube.com/watch?v=-g93q4Uvx0o",
+      "duration": "PT189S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "Cross Choke Defense from Guard - Two Quick Tips",
       "description": "Cross Collar Choke from Modified Mount (Defender) film study: Cross Choke Defense from Guard - Two Quick Tips.",
       "thumbnailUrl": "https://i.ytimg.com/vi/QIRF2B9riAA/hqdefault.jpg",
@@ -183,6 +193,14 @@ Defending the Cross Collar Choke from Modified Mount requires early recognition 
 
 <p class="section-subtitle">Watch Cross Collar Choke from Modified Mount (Defender) in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=-g93q4Uvx0o&start=32)
+
+<p class="clip-credit"><strong>Mounted Cross Lapel Choke Escape</strong> · 3:09 · <a href="https://www.youtube.com/watch?v=-g93q4Uvx0o&t=32s" rel="noopener">Watch on YouTube from 0:32</a></p>
+
+</div>
 
 <div class="film-clip">
 

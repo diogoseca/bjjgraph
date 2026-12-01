@@ -664,12 +664,14 @@
     ],
     "clips": [
       {
-        "id": "AfDEN3uK3W0",
-        "title": "Low effort armbar escape via foot capture",
-        "channel": "Patrick Donabedian BJJ",
-        "duration": 55,
+        "id": "KuhIFZMNIKs",
+        "title": "Fix your armbar defense",
+        "channel": "Michael Currier BJJ",
+        "duration": 104,
         "vertical": false,
-        "front": true
+        "start": 2,
+        "front": true,
+        "verified": "2026-12-01"
       },
       {
         "id": "kNdKfUdgO4I",

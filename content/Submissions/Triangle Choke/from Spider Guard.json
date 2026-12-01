@@ -701,12 +701,14 @@
     ],
     "clips": [
       {
-        "id": "dJOw0ZEyXXc",
-        "title": "Triangle choke from Guard \"Posture Up Escape",
-        "channel": "Cosens MMA LLC",
-        "duration": 72,
+        "id": "wvIXcxW-a1s",
+        "title": "How to Escape the Front Triangle",
+        "channel": "CrashAndFlowBJJ",
+        "duration": 208,
         "vertical": false,
-        "front": true
+        "start": 13,
+        "front": true,
+        "verified": "2026-12-01"
       },
       {
         "id": "sR2rS2dwpNY",

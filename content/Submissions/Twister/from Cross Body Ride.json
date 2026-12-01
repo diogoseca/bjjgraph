@@ -671,12 +671,14 @@
     ],
     "clips": [
       {
-        "id": "Va1YNgx2E6M",
-        "title": "Escape and counter the Twister!",
-        "channel": "Matrix Jiu Jitsu",
-        "duration": 165,
+        "id": "oNCcwLYDM_g",
+        "title": "Twister defense and escape breakdown",
+        "channel": "m mill",
+        "duration": 201,
         "vertical": false,
-        "front": true
+        "start": 72,
+        "front": true,
+        "verified": "2026-12-01"
       }
     ],
     "escape_clips": [

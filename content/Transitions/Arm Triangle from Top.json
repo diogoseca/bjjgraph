@@ -569,12 +569,14 @@
     ],
     "clips": [
       {
-        "id": "D2vkZGTD78I",
-        "title": "The Fastest Escape Out Of The Arm Triangle",
-        "channel": "Adam Bradley",
-        "duration": 31,
+        "id": "MhQE5oM5kQM",
+        "title": "Arm Triangle Escape to Armlock",
+        "channel": "Dirtball BJJ",
+        "duration": 48,
         "vertical": false,
-        "front": true
+        "start": 2,
+        "front": true,
+        "verified": "2026-12-01"
       }
     ]
   },
