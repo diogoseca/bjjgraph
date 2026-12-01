@@ -527,7 +527,8 @@ for (const touch of [true, false]) {
       await press(page, `${bar} [data-cz-done]`, "Done", touch, false)
       const B = await row()
       expect(Number(B.now), `premise: six "did not" moved the number by a whole point or more (${A.now} → ${B.now})`).toBeLessThan(Number(A.now))
-      expect(B.on, "(with a place open the row is not on screen)").toBe(false)
+      // PUX1: the belt line stays on top with a place open (the owner, 1 Dec), and prints the number as it is now
+      await expect.poll(async () => { const r = await row(); return [r.on, r.n] }, { timeout: 15_000, message: "with a place open the belt line is on screen and prints the number after Done" }).toEqual([true, B.now])
       await press(page, "[data-master-list]", "back to the list", touch, false)
       await expect.poll(async () => { const r = await row(); return [r.on, r.n] }, { timeout: 15_000, message: "the list's own row prints the number as it is after Done, not as it was when the page opened" }).toEqual([true, B.now])
       // another place: Done, then Undo: the number is back where it was before THAT confirm (B, not the page's first A)

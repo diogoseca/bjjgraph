@@ -347,6 +347,11 @@ export function ngMasterCard(app, s) {
   if (!page || !s.rows) return;
   if (!document.getElementById("ng-master-look")) { const st = document.createElement("style"); st.id = "ng-master-look"; st.textContent = ngMasterLookCSS(NG_PRACTICE_LOOK); document.head.appendChild(st); }
   page.toggleAttribute("data-master-card", !s.list);
+  // THE BELT LINE BESIDE AN OPEN CARD READS AFTER EACH ANSWER. It was hidden while a card was open, so the number was read on the
+  // drawer's open and on ≡ only (`_askBeltRow`, BELTROW); on screen now, it is read again when the knowledge moved (a card's
+  // answer, a cloze's Done or Undo: the revisions `rating()` keys its cache on, so a read with nothing moved costs nothing)
+  const rev = (app._knowledgeRevision || 0) + "/" + (app._movesRev || 0);
+  if (!s.list && s.beltRev !== rev) { s.beltRev = rev; app._askBeltRow(); }
   if (s.support) s.support.setAttribute("data-master-details", "1");
   ngMorePlace(s, page);
   // the end card lands after this paint (`_paintGameplanProgress`), so its slot is watched: "More new cards" goes under it then
