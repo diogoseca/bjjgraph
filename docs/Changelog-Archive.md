@@ -23219,3 +23219,43 @@ so they are listed too. One card already held 4 clips, the cap: there the wrong 
 **Not searched, so nobody takes it as covered:** see the report's `## CLIP3` end: fronts never checked, fronts with no
 captions, no speech or split calls, the gap cards past the lanes, and every front description outside the swept
 channels (read when it was approved, not tonight).
+
+## v1.309.0 — A monthly allowance of new pages per device, built OFF (METER1, 1 Dec 2026)
+
+The owner, 1 December: a number of new Positions, Transitions and Submissions pages a device opens each calendar month,
+then a wall; Concepts and Systems exempt, and every page whose questions the player has answered exempt too, "so playing
+the game is an incentive to never run out". 30 for now. Seat meter, report `bjj-orchestrator/reports/meter.md`. Built
+switched OFF: nothing changes for anyone until the switch is turned on.
+
+**What shipped.** `neural/src/meter.src.js` (the config, the month, the stored key) and the deferred reader's `meter`,
+`wallUp` and `unwall`: one decision per article, at the reader's one sink (`Reader.open`, between the fetch and the
+render), whatever the route in. Past the allowance a new page shows its name, its opening paragraph and one panel (the
+allowance used, when it renews, what stays open, this page's answered cards, one action: Keep playing). From the 21st new
+page the page says how many are left. In the eager app: the visit switch (`?meter=on`, held on the window) and the
+chosen-place mark (`rollFromPosition`'s `staged`), +48 B gzip.
+
+**The rules, and who set them.** The orchestrator's rulings in the brief and at GO: a page counts only when the player
+CHOSE it (a map tap, a row, a search hit, an article link, a URL, Back/Forward); a landing a move reaches inside a roll is
+free and whole (`countRollLandings: false`, one field, pinned both ways) because 30 pages are spent in 2 or 3 rolls
+otherwise; the unit is the site (the hub and both halves are one page); mastery is the app's one test, `_answered` (no
+second definition; it asks every card at stage 3, i.e. three right answers, the last by recall); the film stays on a
+walled page (game chrome). The key `bjj_meter` is a plain browser key, never in the progress blob, never a setting.
+
+**Places the rulings did not fit the app, found in Stage 1.** Every landing shows its place's complete article, so "pages
+seen" would have counted the game itself; the existing mastery test is stricter than "answered once"; the owner's word was
+"cards" and his next sentence "pages".
+
+**Edges.** Everything fails open: storage unreadable, full or damaged walls nothing; a different month, a clock set back
+included, starts a fresh count. A page on screen whole, opened again on purpose, never turns into a wall under the player.
+A walled page whose half is mastered while it is shown opens in place.
+
+**Proof.** `e2e/journeys/reading-meter.spec.ts` (12 journeys) and `tests/meter.test.mjs` (7 units; 6 drives the real
+app class and owner host against a fake cloud: two devices of one account, both sign-in orders, never carry the count).
+Mutants, each red on a named test: limit ignored (the 31st page walled, `the 30th new page counts...`); a re-open counted (`a re-open is free`); a mastered page walled (`a mastered page is free...`, on the hub page itself once the journey counted every wall ever built: the first run caught it only on the Defender page, because the in-place opening rescued the hub a moment later); Principles counted (`Principles, Learning and Systems...`); the switch off still writing (`off: today's article...`); the count written into a setting (`the count never joins the saved progress`) and the saved blob reading the key (`tests/meter.test.mjs` 6 and 7); a roll landing counted and the chosen-place mark dropped (both `only a chosen place counts`).
+
+**Payload.** Eager gzip +48 B (the two lines above). Deferred raw +5,575 B (reader.js and reading.css), the
+ceiling moved to measured use in its own commit: 565,009 -> 570,584 B, 29,416 B left of the owner's 600,000.
+
+**Not done here, on purpose.** What the wall offers besides Keep playing: frames only here (an account, a trial); the owner
+then chose a free account with a larger allowance (U233 b, 1 Dec), the next job, with the account's count kept on the server.
+A sentence on the privacy page for the day the switch goes on; anything about private windows (another seat).

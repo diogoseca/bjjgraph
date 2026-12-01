@@ -946,26 +946,6 @@ experience with no Function at all; `functions/l/[[path]].js` only adds the soci
 link unfurlers fetch server-side and never run JS. Headers for `/l/*` come from **one place at a
 time** — the Function when deployed, `_headers` on the rewrite rung — and the two must agree.
 
-## 9b. The monthly allowance of new pages (v1.309.0, built OFF)
-
-A device opens a number of NEW Positions, Transitions and Submissions pages each calendar month (`NG_METER.limit`, 30);
-past it, a new page shows its name, its opening paragraph and one panel: the month's allowance is used, when it renews,
-and that pages already opened this month, and pages whose questions are answered, stay open. The panel has one action
-slot (`NG_METER.action`; "Keep playing" is the only one built). **It is off**: `NG_METER.on` is false, and `?meter=on`
-turns it on for one visit only (held on the window, never stored). Code and the full rule: `neural/src/meter.src.js`;
-the wall is the deferred reader's (`meter`, `wallUp`, `unwall` in `neural/src/reader.src.js`).
-
-- **What counts** is a place the player CHOSE: a map tap, a row, a search hit, an article link, a URL, Back/Forward. The
-  app marks a staged seat (`rollFromPosition`, `_meterPick`); a reading open is chosen by definition. **A landing a move
-  reaches inside a roll is free and whole** (`countRollLandings: false`), and Practice never opens the reader.
-- **The unit is the site**: the hub and both halves are one page. A re-open this month is free and writes nothing.
-- **Free past the wall**: Principles, Learning, Systems, and any page whose half `_answered` (the map's inside gold).
-  A walled page counts that half's cards at stage 3 and opens in place when the last one gets there.
-- **The key** `bjj_meter` (`{m: "YYYY-MM", p: [site paths]}`) is a plain browser key, never in the progress blob, never
-  a setting: the allowance is per device and nothing syncs it (`tests/meter.test.mjs` 6). Everything fails open:
-  storage unreadable, full or damaged walls nothing; a different month, a clock set back included, starts afresh.
-- The static HTML still carries the whole article for crawlers and no-JS readers.
-
 ---
 
 ## 10. Sound
