@@ -105,7 +105,7 @@ export async function buildGameBundles({ root, build }) {
   // A real worker IPC check caught an omitted Bonus export; fail at build time
   // if a future adapter adds a dependency without updating this boundary.
   const adapterSource = readFileSync(resolve(src, "mdp-adapter.src.js"), "utf8");
-  for (const match of adapterSource.matchAll(/\bK\.(ngKnowledge[A-Za-z0-9_$]+)/g)) {
+  for (const match of adapterSource.matchAll(/\b(?:K|knowledge)\.(ngKnowledge[A-Za-z0-9_$]+)/g)) {
     if (!knowledgeNames.includes(match[1])) throw new Error("game-bundles: missing worker knowledge export " + match[1]);
   }
   const namespace = names => "{" + names.join(",") + "}";
