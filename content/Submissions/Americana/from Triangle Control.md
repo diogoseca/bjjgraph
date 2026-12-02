@@ -46,6 +46,16 @@ description: "Learn Americana from Triangle Control: retain the triangle entangl
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "Triangle to Americana",
+      "description": "Americana from Triangle Control film study: Triangle to Americana.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/10UZQfOCzLE/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/10UZQfOCzLE",
+      "url": "https://www.youtube.com/watch?v=10UZQfOCzLE",
+      "duration": "PT54S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "How to do an Americana from closed guard/side guard/ also how to Americana from\u2026",
       "description": "Americana from Triangle Control film study: How to do an Americana from closed guard/side guard/ also how to Americana from\u2026.",
       "thumbnailUrl": "https://i.ytimg.com/vi/gcLBBQcHOc8/hqdefault.jpg",
@@ -104,6 +114,14 @@ Americana from Triangle Control is a distinct submission state: the bottom playe
 
 <p class="section-subtitle">Watch Americana from Triangle Control in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=10UZQfOCzLE)
+
+<p class="clip-credit"><strong>Triangle to Americana</strong> · 0:54 · <a href="https://www.youtube.com/watch?v=10UZQfOCzLE" rel="noopener">Watch on YouTube</a></p>
+
+</div>
 
 <div class="film-clip">
 

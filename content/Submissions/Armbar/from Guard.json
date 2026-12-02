@@ -735,13 +735,14 @@
         "escape": "Hitchhiker escape",
         "clips": [
           {
-            "id": "B2bUgWXoRvQ",
-            "title": "MUST Know Hitchhiker Armbar ESCAPE!",
-            "channel": "TeachMeGrappling Coach Brian",
-            "duration": 569,
+            "id": "y2JsGZDAu9o",
+            "title": "Hitchhiker Armbar Escape from Closed Guard",
+            "channel": "SFS JiuJitsu",
+            "duration": 361,
             "vertical": false,
+            "start": 50,
             "front": true,
-            "verified": "2026-11-09"
+            "verified": "2026-12-02"
           }
         ]
       }
