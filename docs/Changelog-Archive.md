@@ -24024,3 +24024,60 @@ a resting mouse had flown the camera off the page's own position (Mount under th
 pan or one wheel notch ending a card's look (`releaseCamera`) is pinned (R2-2). The K7a mystery: an `!important` rule
 holds the list's padding-top, so the mutant's inline padding never applied; the inert mutant, not a blind check. The
 control inside "has not moved" now shifts the list with `important`, and so does K7e, red at both sizes.
+
+## v1.354.0 — Your defence of his positional move: the opponent's sweep, pass or takedown succeeds at its rate less your defence of it (DEF1; the owner's U246 b, 1 Dec 2026)
+
+**His words (U246 b):** "Yes, by up to 15 points, the same as an escape."
+
+**The rule** (`ngKnowledgeOpponentWeights` / `ngKnowledgeOpponentSuccess` / `ngKnowledgeOpponentDefenseKey`, knowledge-profile.src.js):
+his positional move succeeds at its rate less your defence, `ngKnowledgeBonus(profile, "<move>|Defender").total` (3 points a card
+up to 15, plus the sharpness after an answer). It never goes below min(rate, `NG_KNOWLEDGE_OPP_FLOOR` 0.08), and the other rows
+share the rest in their own proportions. At no defence it returns the table it was given. A finish is not read: its defence is
+the escape.
+
+**Readers.**
+- The game's draw: `opponentDefend` → `drawOutcome(act, null, _opponentDefense)`, one `rng("outcome")` as before.
+- The threat card: `choiceChance`, the rule on the authored rate.
+- The solver: mdp-adapter `opponentPositionalRows` → `opponentRows`. At no defence it is the cached `rows` path; otherwise the
+  defence is in its own cache key.
+- FLOW and solve_flow.py: the same formula on mastery. Every opponent move with a success and a miss registers its Defender
+  deck, but only where he moves (`theirTurn` / `their_turn`: a state some move of yours, with a real attempt weight, leaves you
+  on without the initiative). Registered everywhere, 9 decks carried no gradient (e.g. Pass Piranha Guard's).
+- All three bundles that hand the solver its K namespace now carry the two new functions (game-bundles, study-bundles,
+  worker-core). The first build stopped on game-bundles' check; the other two lists have none.
+
+**Measured** (the game's own solver, gi, 11 moves, opponent skill 0.13; dev's law files against the branch's, no patch):
+- New and white players: all 6 positions, 111 cards and 101 threat cards are byte-identical.
+- White + partial defence (1–4 cards in each of 68 defending decks): positions +0.1 to +0.7 points. Threat cards up to +6.8
+  (Switch to Triangle 69.3% → 76.1%). None of the 212 falls.
+- Experienced: positions +0 to +0.6.
+- The three kimura-trap entries fall about 2 points as threats, because they succeed into the Kimura Trap, which the authored
+  game makes better for you: Kimura from Crab Ride 79.6% → 77.6%, Kimura from Back 68.6% → 66.0%, Shoulder of Justice Kimura
+  Setup 76.7% → 74.5%.
+- FLOW: 97 positional defences (gi) and 88 (no-gi) are worth a hair below zero, the largest −0.35% of the best deck's worth.
+  The census moved: negDecks 19 → 107, negDecksGi 16 → 113.
+- The frozen first-20 of the 14 sample players is unchanged.
+- The new player's stored weak-spots line is now [3, leaking, Side Control|Top, Half Guard|Bottom].
+
+**Tests and mutants.**
+- tests/def1_opponent_defence.test.mjs (4 tests): D1–D7 are each red on a named test.
+- flow.test:
+  - the census;
+  - Knee Shield Retention's defence named as a proven rounding gap (Python with whole-percent shares gives the JS −2.193e-4
+    exactly);
+  - the zero band capped per game at its measurement + 2 (0/0 from Anywhere, 36/59 from Standing).
+- plan_blend: the defending halves of moves are priced; the line above; the chink fixture marks small decks' real cards.
+- validate:flow: OK, coverage 2681/2681, ratchet unchanged.
+- The exposure pins (adapter, knowledge) re-pinned once, after the last law edit.
+
+**A hand's solve at 390×631, the processor slowed 4×** (K-Guard top, rigged; 15 solves a player):
+- new: dev 1,769 ms → 1,812 ms;
+- white + defence: 1,722 → 1,724 ms.
+No measurable cost.
+
+**Bytes.** Eager +374 B gzip against dev v1.353.0 (398,159 → 398,533), against an estimate of 150–250 B. Deferred +1,426 B raw:
+the ceiling to 589,259 B in its own commit (ruling A).
+
+**Not in this PR.** "Compare practice choices" labels only your own moves' reads, so a positional move's defending deck is
+still withheld there as "zero-baseline-exposure": a follow-up PR, queued behind this merge. Any content change to the
+kimura-trap or hair-width moves is the owner's call.
