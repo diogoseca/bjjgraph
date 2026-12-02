@@ -594,12 +594,20 @@
     ],
     "clips": [
       {
+        "id": "9ZhiHdHJBgs",
+        "title": "Triangle: Breaking Defensive Posture and Finishing Mechanics",
+        "channel": "TheWrestleJitsuGuide",
+        "duration": 178,
+        "vertical": false,
+        "front": true,
+        "verified": "2026-12-02"
+      },
+      {
         "id": "M3_VDLm6PoE",
         "title": "How To Finish a Triangle When Someone Has Good Posture",
         "channel": "Inverted Gear",
         "duration": 142,
-        "vertical": false,
-        "front": true
+        "vertical": false
       },
       {
         "id": "0BQpXYOU4FI",

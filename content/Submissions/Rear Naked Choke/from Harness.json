@@ -457,12 +457,21 @@
     ],
     "clips": [
       {
+        "id": "AumcM8Sq4kQ",
+        "title": "Rear Naked Choke to Short Choke",
+        "channel": "Daniel Gracie Delco",
+        "duration": 279,
+        "vertical": false,
+        "start": 27,
+        "front": true,
+        "verified": "2026-12-02"
+      },
+      {
         "id": "3H5ZyHEHfpI",
         "title": "RNC Details From Seatbelt",
         "channel": "TeachMeGrappling Coach Brian",
         "duration": 133,
-        "vertical": false,
-        "front": true
+        "vertical": false
       },
       {
         "id": "8tdVE2zgjXw",

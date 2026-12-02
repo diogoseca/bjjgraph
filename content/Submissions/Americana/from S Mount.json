@@ -396,12 +396,20 @@
     ],
     "clips": [
       {
+        "id": "qTDn85u0KNY",
+        "title": "Americana and Wristlock from S-Mount",
+        "channel": "Crush Crew Jiu-jitsu",
+        "duration": 55,
+        "vertical": false,
+        "front": true,
+        "verified": "2026-12-02"
+      },
+      {
         "id": "Z44VF9pmJBg",
         "title": "BJJ technique: Americana from mount",
         "channel": "Alain Pozo",
         "duration": 52,
-        "vertical": false,
-        "front": true
+        "vertical": false
       },
       {
         "id": "9XZSamucGkg",

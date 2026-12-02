@@ -667,12 +667,21 @@
     ],
     "clips": [
       {
+        "id": "tEVblVHqoec",
+        "title": "Cross Ashi Escape Basics: Turn Out to Spin",
+        "channel": "FTCC Las Vegas",
+        "duration": 85,
+        "vertical": false,
+        "start": 5,
+        "front": true,
+        "verified": "2026-12-02"
+      },
+      {
         "id": "6SlL8AqBvC8",
         "title": "Defend & Escape Inside Heel Hook from 411",
         "channel": "Conceptual Jiu Jitsu",
         "duration": 205,
         "vertical": false,
-        "front": true,
         "verified": "2026-11-04"
       }
     ]
