@@ -40,9 +40,12 @@ import { journey } from "../dsl"
  *   K4  `openMasterAt` leaves the queued card-first live (`s.auto = 1`)                         → R1-4
  *   K5  `_lookAt` frames an orb the ruleset does not draw (no `rsAllowsIdx`)                    → R1-5
  *   K6  no snap under reduced motion (`_lookAt`)                                                → R1-6
+ * ROUND 2 (PUX1-R2):
+ *   R2a a hover's look with the drawer shut too (`NG_HOVER.drawerOnly` false)                    → R2-1
+ *   K2r a pan or the wheel no longer ends a `by` look (`releaseCamera`'s clear taken away)      → R2-2 (both)
  * NON-KILLS, recorded: K2 leaves R1-2a green (Esc also shuts the drawer, which ends a card's look by itself) and R1-2e green
  * (a played move releases the camera, `releaseCamera`, which ends a `by` look too: two lifters on that route, so only K2rp,
- * both taken away, turns it red; K2r, `releaseCamera`'s alone, turns nothing red); the queued card-first's run-time re-checks other than `s.auto === 1` (a shelf or
+ * both taken away, turns it red; K2r alone leaves those two green, and R2-2 is its kill); the queued card-first's run-time re-checks other than `s.auto === 1` (a shelf or
  * the details fold opened, the drawer shut between the paint and the run: `!s.beltsOpen`, `!folds()`, `_sessionInline()`)
  * have no journey that presses between the paint and the microtask; a card's look asked for during the intro's first ~3 s
  * (updateCamera's handover) is not pressed by any journey here (they wait for the intro's deal).
@@ -452,6 +455,78 @@ test.describe("the reader's findings, 1440x900, mouse", () => {
     // nothing is the map's look: not the hidden orb, and not the card before's either (that would name what is not asked)
     const n = await page.evaluate(() => { const a = (window as W).__neural, n = a._shownNode(); return n ? { id: n.id, drawn: a.rsAllowsIdx(n.idx) } : null })
     expect(n, "the map names no orb for a card whose orb it does not draw").toBeNull()
+  })
+
+  // ROUND 2 (PUX1-R2, the reader's R2-1 and the orchestrator's call, until the owner settles hover in the lab): a HOVER's look
+  // only while the drawer is open (`NG_HOVER.drawerOnly`). On a page arrival the board is held with the article and its
+  // question up; with gameplan.js in (the drawer opened once loads it), a mouse resting on another node flew the camera off
+  // the page's own position and dimmed the map. The drawer open, the hover works as before.
+  test("R2-1: on a page arrival, the drawer shut, a resting mouse moves nothing; the drawer open, the hover's look comes", async ({ page }) => {
+    const { j } = await setup(page, { path: "/Positions/Mount" })
+    await page.evaluate(() => (window as W).__neural._ensureGameplanRuntime())   // what the drawer's first open loads
+    await expect.poll(() => page.evaluate(() => !!(window as W).__neural._gameplanRuntime), { timeout: 30_000, message: "premise: gameplan.js is in" }).toBe(true)
+    const staged = () => page.evaluate(() => { const a = (window as W).__neural, n = a.nodes[a._staged], p = a.pairMid(n), sc = a.W / a.cam.vw; return { at: a._staged, x: a.W / 2 + (p.x - a.cam.cx) * sc, y: a.H / 2 + (p.y - a.cam.cy) * sc, deck: !!a.deckShown, paused: !!a.paused } })
+    const s0 = await staged()
+    expect([s0.at != null, s0.deck, s0.paused], "premise: a staged board, held, the drawer shut").toEqual([true, false, true])
+    await flights(page)
+    const orb = () => page.evaluate(() => {
+      const a = (window as W).__neural, R = a._viewRect(), sc = a.W / a.cam.vw, c = a.canvas.getBoundingClientRect(), st = a.nodes[a._staged]
+      const mine = new Set([a._staged, st.pi, a.focusIdx])
+      for (const n of a.nodes) {
+        if (n.rep === false || mine.has(n.idx) || mine.has(n.pi) || !a.rsAllowsIdx(n.idx)) continue
+        const p = a.pairMid(n), x = c.left + a.W / 2 + (p.x - a.cam.cx) * sc, y = c.top + a.H / 2 + (p.y - a.cam.cy) * sc
+        if (x < c.left + R.left + 60 || x > c.left + R.left + R.width - 60 || y < c.top + R.top + 60 || y > c.top + R.top + R.height - 60) continue
+        if (document.elementFromPoint(x, y) !== a.canvas) continue
+        a._updateHover({ clientX: x, clientY: y }); const h = a._hover && a._hover.idx; a._hover = null
+        if (h != null && h >= 0 && !mine.has(h)) return { x, y, id: n.id }
+      }
+      return null
+    })
+    const t = await orb()
+    expect(t, "premise: another node on the visible map, the map itself under it").not.toBeNull()
+    await page.mouse.move(t!.x - 20, t!.y - 20); await page.mouse.move(t!.x, t!.y)
+    await j.advance(200)
+    expect(await page.evaluate(() => { const h = (window as W).__neural._hover; return !!h && h.idx >= 0 }), `premise: the pointer is over a node (${t!.id})`).toBe(true)
+    await j.advance(1200)
+    const s1 = await staged()
+    expect(await page.evaluate(() => (window as W).__flights), "the drawer shut: no hover's look").toBe(0)
+    expect(await page.evaluate(() => { const s = (window as W).__neural._shown; return s ? s.by ?? 0 : null }), "nothing is the map's look").toBeNull()
+    expect(Math.hypot(s1.x - s0.x, s1.y - s0.y), "and the page's own position has not moved on the map").toBeLessThan(4)
+    // the drawer open: the same resting pointer, on a node beside the drawer, is the map's look
+    await press(page, ".ng-logo", "open the drawer", false)
+    await j.advance(1500)
+    const t2 = await orb()
+    expect(t2, "premise: a node on the visible map beside the drawer").not.toBeNull()
+    await page.mouse.move(t2!.x - 20, t2!.y - 20); await page.mouse.move(t2!.x, t2!.y)
+    await j.advance(900)
+    expect(await page.evaluate(() => (window as W).__flights), "the drawer open: the hover's look").toBeGreaterThanOrEqual(1)
+    expect(await page.evaluate(() => { const s = (window as W).__neural._shown; return s && s.by }), "a hover's look is the map's look").toBe(2)
+  })
+
+  // ROUND 2 (the reader's K2r): a pan ends a card's look, as it ends every hold (`releaseCamera`), the drawer open: a drag on
+  // the map, or one notch of the wheel; the pointer then goes back to the drawer, so the hover's own leave rule is not it
+  for (const how of ["drag", "wheel"] as const) test(`R2-2: a ${how} on the map ends the card's look (the drawer open)`, async ({ page }) => {
+    const { j } = await setup(page)
+    await openMaster(page, false)
+    await expect(page.locator("[data-master-dock]")).toBeVisible({ timeout: 30_000 })
+    await settle(j)
+    expect(await page.evaluate(() => { const a = (window as W).__neural; return [a._shown && a._shown.by, !!a._shownNode()] }), "premise: a card's look, named").toEqual([1, true])
+    const p = await page.evaluate(() => {
+      const a = (window as W).__neural, c = a.canvas.getBoundingClientRect()
+      for (let y = 300; y < innerHeight - 200; y += 17) for (let x = a.sbOffset() + 200; x < innerWidth - 80; x += 23) {
+        if (document.elementFromPoint(x, y) !== a.canvas) continue
+        a._updateHover({ clientX: x, clientY: y }); const h = a._hover && a._hover.idx >= 0; a._hover = null
+        if (!h) return { x, y }
+      }
+      return null
+    })
+    expect(p, "premise: a free point of the map beside the drawer").not.toBeNull()
+    await page.mouse.move(p!.x, p!.y)
+    if (how === "drag") { await page.mouse.down(); await page.mouse.move(p!.x + 60, p!.y + 20, { steps: 6 }); await page.mouse.up() }
+    else await page.mouse.wheel(0, 240)
+    await page.mouse.move(150, 500)
+    await j.advance(300)
+    expect(await page.evaluate(() => { const a = (window as W).__neural; return { shown: !!a._shownNode(), by: a._shown ? a._shown.by : null } }), `the ${how} ended the card's look`).toEqual({ shown: false, by: null })
   })
 
   // FINDING 6: reduced motion: a look is put there at once, as the app's other camera moves are (`_pullBack`, `_chainFrame`)

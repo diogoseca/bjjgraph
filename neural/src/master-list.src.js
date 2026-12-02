@@ -406,7 +406,12 @@ export function ngMasterCard(app, s) {
 //   - never while a cloze is open: the cloze holds the map on its place (PUX1-R1, the reader of PR #494);
 //   - under reduced motion the look is put there at once, as the app's other camera moves are (`_lookAt`).
 // Beat `hover_look` at each flight, so each is counted (§6.6).
-export const NG_HOVER = { settle: 0.4, deaf: 24, leave: 0.7 };
+//   - ONLY WHILE THE DRAWER IS OPEN (`drawerOnly`; PUX1-R2, the orchestrator's call on the reader's R2-1, until the owner settles
+//     hover in the lab: the open question is in scratch/practice-ux/lab-settled.md). On a page arrival the board is held with
+//     the article and its question up, and a mouse resting 0.4 s on another node flew the camera off the page's own position
+//     (Mount under the article's index) and dimmed the map until the pointer left. `false` widens it to any held game (the
+//     owner's "hovering = navigating"). The drawer shut also ends a hover's look already up.
+export const NG_HOVER = { settle: 0.4, deaf: 24, leave: 0.7, drawerOnly: true };
 // the pointer, as this module reads it: where, whether a mouse, and what it is over. ADDED ONCE, AS THIS BUNDLE LOADS, as the
 // cloze's own pointer reads are (master-cloze.src.js): never per app and never later than the load, so an app's remount
 // finds the same listeners in the same places (LEAK1, page-listeners.spec.ts: the first cut added them lazily, on the first
@@ -419,6 +424,7 @@ if (typeof window !== "undefined" && window.addEventListener) {
 }
 export function ngHoverLook(app) {
   const h = app._hover, sh = app._shown, now = app.now || 0;
+  if (NG_HOVER.drawerOnly && !app.deckShown) { if (sh && sh.by === 2) app._shown = null; return; }
   if (ngPtr.map) app._hoverOff = null; else if (app._hoverOff == null) app._hoverOff = now;
   if (sh && sh.by === 2 && app._hoverOff != null && now - app._hoverOff >= NG_HOVER.leave) {
     app._shown = null;

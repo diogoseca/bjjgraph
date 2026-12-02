@@ -552,8 +552,9 @@ for (const touch of [true, false]) {
       // position claims went with the fold, and this is the "nothing moves" they made, kept on the card the player reads).
       // Mutant PUX1-R1 K7c (the re-take's scroll put back 40 px off, `_practiceGuard`) → red at 390x631 touch; at 1440x900 the
       // list does not scroll, so the mouse run cannot see it. NON-KILLS: the restore taken away (K7d: on this fixture the
-      // re-take leaves the list's scroll where it was), and 16 px of padding put on the list at a paint after `guardSettled`
-      // (K7a: green at both sizes; why that paint moved nothing was not established)
+      // re-take leaves the list's scroll where it was). K7a (16 px of inline padding on the list at a paint after `guardSettled`)
+      // was INERT: an `!important` rule holds the list's padding-top, so nothing moved (see the control below); K7e, the same
+      // with `important`, is its working form: red at both sizes, at "has not moved"
       const cardTop = () => page.evaluate((o) => { const d = document.querySelector(o + " [data-mini-deck]") as HTMLElement | null; return d ? Math.round(d.getBoundingClientRect().top * 10) / 10 : null }, open)
       const topBefore = await cardTop()
       // the touch: an answer picked (on a multiple-choice card a pick is the touch; Reveal was, under Recall)
@@ -586,6 +587,15 @@ for (const touch of [true, false]) {
         expect(cardIn, "laid out again in place, not faded in").not.toContain("ngCardIn")
         expect(topBefore, "premise: the open card stood on screen").not.toBeNull()
         expect(await cardTop(), "and it has not moved: its top where it was before the plan was taken again").toBe(topBefore)
+        // …and that check can see a move (the reader's control for K7a, PUX1-R2): the list's top padding 16 px more, the card
+        // goes with it. (`!important`: a rule of the list's own holds its padding-top at 10 px, so an inline padding is never
+        // applied; that is why K7a's mutant, an inline 16 px, moved nothing: the mutant was inert, not this check blind)
+        const pad = (px: number) => page.evaluate((v) => { const L = (window as W).__neural.drillListRef.current as HTMLElement
+          if (v) L.style.setProperty("padding-top", parseFloat(getComputedStyle(L).paddingTop) + v + "px", "important"); else L.style.removeProperty("padding-top") }, px)
+        await pad(16)
+        const shifted = await cardTop()
+        await pad(0)
+        expect(Math.abs((shifted ?? 0) - (topBefore ?? 0)), "control: the list's top 16 px lower moves the card's top 16 px").toBeCloseTo(16, 0)
       } else {
         await expect.poll(async () => (await read()).events.length, { message: "one event" }).toBe(1)
         const after = await read()
