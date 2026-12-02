@@ -23960,4 +23960,4 @@ tests/flow.test.mjs: one row per node; a shortlist of 0. Mutants U1–U6 each re
   and requires one line loaded or not. Mutant U11 is killed.
 - The worth builder's "More new cards" dedupe survived every unit; a test now kills it (U10).
 
-**Bytes.** Eager −105 B gzip on dev v1.350.0 (397,767 → 397,662; the same −105 on v1.346.0). Deferred +48 B raw (gameplan.js); the ceiling to 581,621 B in its own commit (U207 a).
+**Bytes.** Eager +17 B gzip on dev v1.350.0 (397,767 → 397,784); −105 B before the reader's fixes, +66 B after round 1. Deferred +48 B raw (gameplan.js); the ceiling to 581,621 B in its own commit (U207 a).
