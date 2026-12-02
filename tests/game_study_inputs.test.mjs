@@ -98,13 +98,11 @@ test('weak missing authority is named; current cached cold fallback uses ordinar
   cacheRanking(f,null);const r=ready(f);assert.equal(r.startDistribution.length,6);assert.equal(r.provenance.sourceLaw.fallback,'weak-no-ranking');
 });
 test('the weak start reads the ranking under the key the app itself wrote, and refuses a stale one',()=>{
-  for(const mode of ['gi']){   // the fixture builds the gi variant only
-    const f=fixture({setting:'weak'});f.app._giMode=mode;
-    cacheRanking(f,{ranked:[{deck:'Mount|Top',tier:'leaking',gain:1},{deck:'Standing Position|Bottom',tier:'loose',gain:2}]});
-    const r=f.inputs.produceStarts(f.args());assert.equal(r.status,'ready',mode+': '+r.reason);assert.equal(r.provenance.sourceLaw.fallback??null,null,mode+': no fallback');
-    f.app._stageVer++;   // an answer: the app's key moves, and the stale ranking is refused, by name
-    assert.equal(f.inputs.produceStarts(f.args()).reason,'weak-start-ranking-not-captured',mode+': a stale cache is not read');
-  }
+  const f=fixture({setting:'weak'});   // gi: the fixture builds the gi variant only
+  cacheRanking(f,{ranked:[{deck:'Mount|Top',tier:'leaking',gain:1},{deck:'Standing Position|Bottom',tier:'loose',gain:2}]});
+  const r=f.inputs.produceStarts(f.args());assert.equal(r.status,'ready',r.reason);assert.equal(r.provenance.sourceLaw.fallback??null,null,'no fallback');
+  f.app._stageVer++;   // an answer: the app's key moves, and the stale ranking is refused, by name
+  assert.equal(f.inputs.produceStarts(f.args()).reason,'weak-start-ranking-not-captured','a stale cache is not read');
 });
 test('current-position is one exact defense/challenge state and ignores future start RNG',()=>{
   const f=fixture({mode:'current-position'}),sub={id:'submission',idx:f.app.nodes.length,t:'Triangle',ty:'submissions',role:'attacker',fromRole:'top'};
