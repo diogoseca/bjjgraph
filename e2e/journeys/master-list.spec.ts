@@ -2,7 +2,7 @@ import { expect, test, type Page } from "@playwright/test"
 import { resolve } from "node:path"
 import { journey } from "../dsl"
 
-/** (PUX1, v1.351.0: the page now opens on its first card, and this list is behind ≡ in the navigation: `openMaster` reaches it
+/** (PUX1, v1.353.0: the page now opens on its first card, and this list is behind ≡ in the navigation: `openMaster` reaches it
  * the way a player does, and a list target pressed while a card is open goes through ≡ first, `press`. The card-first page
  * itself is e2e/journeys/practice-card-first.spec.ts.)
  * MASTER THE GAME IS A LIST WITH ONE BUTTON (L1, v1.290.0; the owner's U197 b, 17 Nov 2026: "I want a call to action here.

@@ -38,6 +38,8 @@
 //   M10 gi cards read `e0` from the gi table (no EDGE rows)          KILLED — 6a
 //   M11 ingest never builds `_evGi`                                  KILLED — 9 red
 //   M12 flowScore reuses a kernel across a ruleset flip              KILLED — 6d (survived until 6d)
+//   U2  weakSpots one row per family again (U248)                    KILLED — "one entry per node…"
+//   U6  ngFlowScore's shortlist back to `o.shortlist || 40` (U248)    KILLED — "a shortlist of 0 re-solves nothing exactly…"
 //   Non-kill, recorded so nobody reads this file as covering it: a stale served payload beside a
 //   newer bundle is covered only through the stripped-wire fixture in 6c, never a real browser.
 //
@@ -469,12 +471,35 @@ test("weakSpots is the FLOW ranking, and it keeps the digest's wire shape", () =
   }
 });
 
-test("one entry per family, and every row is a deck the user can actually open", () => {
+// ONE ROW PER NODE (U248, the owner's note, 1 Dec: weak spots "should show all nodes"): a position's two seats are two nodes, so
+// both can be listed; until U248 it was one per family. tests/plan_blend.test.mjs pins the rest (the defending halves, the places)
+test("one entry per node, and every row is a deck the user can actually open", () => {
   const a = fullApp();
   const w = a.weakSpots();
-  const fams = w.ranked.map((r) => r.deck.split("|")[0]);
-  assert.equal(new Set(fams).size, fams.length, "no family appears twice");
+  const decks = w.ranked.map((r) => r.deck);
+  assert.equal(new Set(decks).size, decks.length, "no node appears twice");
+  assert.ok(decks.includes("Side Control|Top") && decks.includes("Side Control|Bottom"), "a new player's list holds both seats of side control");
   for (const r of w.ranked) assert.ok(a.flashcards.decks[r.deck], `${r.deck} is in the manifest`);
+});
+
+// THE SHORTLIST IS THE CALLER'S NUMBER, 0 INCLUDED (U248): the app asks for 0 (rank by the adjoint alone) and `o.shortlist || 40`
+// had made it 40 exact re-solves on every rebuild, 350-520 ms in node after an answer. With no number given it stays 40
+test("a shortlist of 0 re-solves nothing exactly, and still lists 40 rows; none given re-solves the first 40", () => {
+  const a = fullApp(), K = ngFlowBuild(a, {});
+  const none = ngFlowScore(a, { kernel: K, shortlist: 0 }), dflt = ngFlowScore(a, { kernel: K });
+  assert.ok(none.ranked.length > 20, `ranked ${none.ranked.length}`);
+  assert.equal(none.ranked.filter((r) => r.exact).length, 0, "shortlist 0: no exact re-solve");
+  // ...and the LISTING is apart from it (#498's reader, F1): at least the first 40 positive rows, past the last cut too; a depth of
+  // 0 ends the list at the cut
+  assert.ok(none.ranked.length >= Math.min(40, dflt.ranked.length), "shortlist 0: still the first 40 rows listed");
+  // a player near the top of the game (every deck at the cap but every 17th): the cut comes early, so the depth is what lists
+  const near = fullApp({ prep: Object.fromEntries(Object.keys(a.flashcards.decks).filter((k, i) => i % 17).map((k) => [k, 5])) });
+  const Kn = ngFlowBuild(near, {}), m = (k) => near._flashMastery(k);
+  const deep = ngFlowScore(near, { kernel: Kn, shortlist: 0, mastery: m }), cut = ngFlowScore(near, { kernel: Kn, shortlist: 0, depth: 0, mastery: m });
+  assert.ok(cut.ranked.every((r) => r.tier != null), "depth 0: the rows end at the last cut");
+  assert.ok(deep.ranked.length >= 20 && cut.ranked.length < deep.ranked.length, `near the top: ${cut.ranked.length} rows at the cut, ${deep.ranked.length} listed`);
+  assert.equal(dflt.ranked.slice(0, 40).filter((r) => r.exact).length, Math.min(40, dflt.ranked.length), "no shortlist given: the first 40 exact");
+  assert.ok(a.flowScore().ranked.every((r) => !r.exact), "the app's own score re-solves nothing");
 });
 
 // Dose/grade/debt invariants now live in gameplan*.test.mjs, against the shared planner.

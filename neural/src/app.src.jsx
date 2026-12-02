@@ -5843,7 +5843,8 @@ class Component extends DCLogic {
    * (`gameScore` uses it for the same reason), and `_flowVer` covers the roll ledger. Both are
    * needed: a grade moves `m`, an exchange moves `pi`.
    *
-   * `shortlist: 0` here — the ranking is the adjoint alone (~50ms for all 1500 decks). The exact
+   * `shortlist: 0` here — the ranking is the adjoint alone (~50ms for all 1500 decks; honoured since U248: `|| 40` had made it
+   * 40 exact re-solves on every rebuild, 350-520 ms in node after an answer). The exact
    * re-solves are ~5x that and only the ROWS ACTUALLY SHOWN need one, so the session surface
    * asks for those separately. Nothing outside the shortlist is ever shown a sign.
    */
@@ -5918,9 +5919,10 @@ class Component extends DCLogic {
       if (!this._flowColdBeat) { this._flowColdBeat = 1; this.fx("flow_cold", { reason: this._ev ? "kernel" : "payload" }); }
       return this._weakSpotsLegacy();
     }
-    // ONE entry per family, weakest first, and only decks the manifest actually has: a row the
-    // user cannot open is not a weak spot.
-    const seen = new Set();
+    // ONE entry per NODE (U248, the owner's note, 1 Dec: weak spots "should show all nodes"), weakest first, and only decks the
+    // manifest actually has: a row the user cannot open is not a weak spot. A position's two seats, and a technique's two halves,
+    // are each a node of the graph, so each has its own row; until U248 it was one per family (`Mount|Top` hid `Mount|Bottom`).
+    // `ranked` holds each deck once, so no dedupe is needed
     const rows = [];
     for (const r of F.ranked) {
       if (!decks[r.deck]) continue;
@@ -5928,9 +5930,6 @@ class Component extends DCLogic {
       // spot — same argument as the manifest test above. A deck with NO node keeps its row (`i < 0`
       // is "no verdict", not "excluded"); only a node the corpus rules out is dropped.
       { const i = this.nodeForKey(r.deck); if (i >= 0 && !this.rsAllowsIdx(i)) continue; }
-      const fam = r.deck.split("|")[0];
-      if (seen.has(fam)) continue;
-      seen.add(fam);
       rows.push(r);
     }
     const tiers = [];
@@ -5939,8 +5938,19 @@ class Component extends DCLogic {
       if (keys.length) tiers.push({ word: w === "leaking" ? "leaking" : w === "loose" ? "loose" : "worth polishing", keys: keys });
     }
     const head = tiers[0] || { word: "leaking", keys: [] };
+    // THE EMAIL'S TWO NAMES ARE TWO SETS OF CARDS (#498's reader, F3): one row per node lists both seats of a place, and 13 of 133
+    // places hold the same cards on both (Side Control, Half Guard, Mount…), so "And one for the road" could name the cards just
+    // named. The second name is the first later row of the same tier that brings a card the first does not. A deck's cards are its
+    // SHARED ids (every card two decks hold is in `_sharedQ`) and its own, counted by the manifest's `n`: it brings a new card
+    // when it has an own card, or a shared one the first lacks. Read only from the manifest, so the same progress stores the same
+    // line whether or not a deck has loaded (#498's reader, R2-1: loaded ids, and a stale grade counted as a card, made two devices
+    // differ). The stored line keeps its shape `[n, word, key, key]`; when no row qualifies it names one, as a tier of one row does
+    const shared = (k) => { const ids = new Set(); for (const [q, ks] of this._sharedQ || []) if (ks.includes(k)) ids.add(q); return ids; };
+    const top = head.keys.slice(0, 1), first = top.length ? shared(top[0]) : null;
+    const second = first && head.keys.slice(1).find((k) => { const ids = shared(k); return ((decks[k] && decks[k].n) || 0) > ids.size || [...ids].some((q) => !first.has(q)); });
+    if (second) top.push(second);
     return {
-      n: head.keys.length, word: head.word, top: head.keys.slice(0, 2),
+      n: head.keys.length, word: head.word, top,
       total: rows.length,
       tiers: tiers,
       // the ranked pool, richest first — what `bucketTechniques` and the session read
@@ -7094,7 +7104,7 @@ class Component extends DCLogic {
   /**
    * D1 (owner, 2026-09-30): "when no study comparison exists, fall back to the weak-spots ranking so
    * every player, a new one included, always has a plan". This is that ranking in the planner's
-   * shape: `weakSpots()` rows in order (one per family, ruleset-filtered there), each with ONE plain
+   * shape: `weakSpots()` rows in order (one per node since U248, ruleset-filtered there), each with ONE plain
    * sentence (item 9) from its own tier. The cold path (FLOW kernel not built yet) is the loud
    * `_weakSpotsLegacy` order, and its assumption line says so rather than passing it off as FLOW.
    */
@@ -21434,19 +21444,17 @@ class Component extends DCLogic {
   //   position deck  → its own posId; the seat is the key's own suffix (`|Bottom` → bottom).
   //   technique deck → `fromPositionId` + `fromRole`; a `|Defender` deck FLIPS the seat, because
   //                    the defender stands in the same position on the other side.
-  // Rows kept: the whole `leaking` tier, widened to the top 8 mapped rows when that tier maps
-  // fewer than 3. Deduped on posId + "/" + role so two cracks in one state do not double its
-  // weight (§6.6, the `_ev` doubling trap). The result is published as `this._lastWeakWindow`
+  // Places kept: the FIRST 8 of the list, in its order, whatever their tier (U248). It was the `leaking` tier's, widened to 8
+  // only while that tier mapped fewer than 3, so a total that grew (the defending halves joining: +11 to 16%) pushed a third
+  // place into the tier and took the start from 8 places to 3 (BLEND1's reader, F1). Now the count cannot shrink when the total
+  // grows; the biggest leaks still open most often, each drawn by its gain. Deduped on posId + "/" + role so two cracks in one
+  // state do not double its weight (§6.6, the `_ev` doubling trap). The result is published as `this._lastWeakWindow`
   // (§6.3: specs read what the app published, they never re-rank). `[]` when nothing maps.
   _weakStates(pool) {
     const out = [];
     const seen = new Set();
-    let widen = null; // decided ONCE, at the end of the leaking run: widen only if it mapped < 3
     for (const r of (this.weakSpots().ranked || [])) {
-      if (r.tier !== "leaking") {
-        if (widen == null) widen = out.length < 3;
-        if (!widen || out.length >= 8) break;
-      }
+      if (out.length >= 8) break;
       const i = this.nodeForKey(r.deck); if (i < 0) continue;
       const n = this.nodes[i];
       let posId, role;

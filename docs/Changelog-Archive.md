@@ -23941,7 +23941,59 @@ among them a re-ask that reports served whatever it saw -> "a REAL missing page 
 the re-ask at all; without it nothing is discounted (fails closed). Live: the recorder on real answers, and the whole gate
 against the preview (exit 0).
 
-## v1.351.0 — Master the game opens on its first card; one look for the node in focus, reached by a card and a settled hover (PUX1, 1 Dec 2026)
+## v1.352.0 — Weak spots for every node: the defending halves join, one row per node, "My weak spots" on the first 8 places (feat-weak-spots-all-nodes; the owner's U248 note, 1 Dec 2026)
+
+**His words (U248, 1 Dec):** he ticked "keep weak spots as they are for now", and his note overrides it: "it should show all
+nodes (positions, transitions, submissions), if those escapes (transitions i imagine) are nodes in the graph then yes".
+
+**Which Defender decks are nodes.** All 1,298 in the manifest open a graph role-node: 1,011 transition defending halves and 287
+submission ones (graph.json: 1,011 transitions and 287 real submissions each carry an attacker and a defender role-node; the 62
+family hubs carry none). The escapes listed inside a submission are not nodes. FLOW prices 270 submission halves in gi and 254 in
+no-gi (`ddeck`, the finishes above NG_FLOW_DEF_LO); a transition's defending half prices 0 until U246.
+
+**What changed.**
+- `ngFlowScore` reads your defence of a finish (F1's block, v1.340.0, gone): the defending halves are ranked and count in R0.
+- `weakSpots()` keeps one row per node (deck), not per family.
+- `_weakStates` opens on the first 8 places of the list, whatever their tier. The old rule (the leaking tier, widened to 8 only
+  while it mapped fewer than 3) is what the reader's F1 measured: R0 +11–16% put a third place into "leaking" and took a white
+  belt from 8 places to 3.
+- `ngFlowScore`'s shortlist is the caller's number, 0 included. `o.shortlist || 40` turned the app's `shortlist: 0` into 40 exact
+  re-solves on every rebuild (after every answer; inside the grade for a digest subscriber). At 390×631, 4×: the rebuild after an answer 820–1,317 ms → 212–304 ms. In node: 350–520 → 80–146 ms.
+
+- "More new cards" (gameplan.src.js, both builders) lists a deck only for cards no earlier row brought. 13 of 133 places hold
+  the same cards on both seats (the other 120 share 2 of about 10, with cards loaded; the reader's F2 corrected "all 133"), so
+  with one row per node it offered both seats of those and the second added nothing: 10 offered, 6 came
+  (practice-order.spec.ts:154 red before the fix). tests/gameplan_runtime.test.mjs P1-C now pins the copy offered once, and still
+  the session's own guard.
+
+**Measured** (seven players, Anywhere, gi and no-gi; the table is in the PR body): every player opens on 8 places, 6–8 of them
+today's. The leaking tier names both seats of a place (a new player: Side Control top and bottom). The digest's line keeps its
+shape; its values move. The defending halves are 3–15 rows a player; the first in gi is the 11th–17th row, in no-gi the 7th–14th.
+The table the owner saw first used the 40 exact rows; without them a new player's leaking tier holds 2 rows, not 3.
+
+**Tests and mutants.** tests/plan_blend.test.mjs: three tests replace F1's (every priced node listed, one per node, the line's
+shape; the first 8 places, never fewer when the total grows, tiers relabelled; no odds number reads the weak spots).
+tests/flow.test.mjs: one row per node; a shortlist of 0. Mutants U1–U6 each red on a named test.
+
+**The independent reader's fixes (FIX FIRST on #498).**
+- F1: with the shortlist honoured, the list ended at the 40% cut. It was EMPTY when one deck held over 40% of what was left to
+  gain (dev 1 row / 1 place / 1 plan row → 0 / 0 / 0), and a near-master fell from 8 places to 2. Fix: a listing `depth`
+  (default 40) apart from the exact re-solves. Every edge player holds at least dev's counts; F1 leaves the seven players' tiers,
+  places and lines as they were (the guard player's list grows 28 → 39 rows). F3 below then changes five of their lines. Test: the
+  edge players, floors derived from the corpus (dev's first 40 rows), both rulesets. Mutant U8 is killed.
+- F2: "all 133 places share every card" was measured before cards load. Loaded: 13 of 133; the rest share 2 of about 10.
+  Corrected here and in the comment; the code was right.
+- F3: the email line's second name is the first later row of the top tier that brings a card the first does not. The shape
+  `[n, word, key, key]` is kept. It changes the second name for five of the seven players (new, one card, white, returning, white
+  belt): a new player's line names Side Control top alone, a white player's Half Guard bottom and Closed Guard top. Mutant U9 is killed.
+- Round 2, R2-1: before a deck loaded, a grade of a card it no longer holds counted as one of its cards, so the same progress
+  stored two lines on two devices. A deck's cards are now read only from the manifest (shared ids and `n`). The test loads cards
+  and requires one line loaded or not. Mutant U11 is killed.
+- The worth builder's "More new cards" dedupe survived every unit; a test now kills it (U10).
+
+**Bytes.** Eager +17 B gzip on dev v1.350.0 (397,767 → 397,784); −105 B before the reader's fixes, +66 B after round 1. Deferred +48 B raw (gameplan.js); the ceiling to 581,621 B in its own commit (U207 a).
+
+## v1.353.0 — Master the game opens on its first card; one look for the node in focus, reached by a card and a settled hover (PUX1, 1 Dec 2026)
 
 The owner, 1 Dec: "should instead show the first card open ready to be solved, with card navigation buttons on the bottom
 there should only be space for the current and the next to peek after right? and it shows on the graph"; on the map:
@@ -23965,3 +24017,10 @@ auto-open): ≡ (`_masterList`) now spends it, and the queued open re-asks when 
 takes no lease and owns the camera as an open cloze does, only while the game is held; no hover's look over a cloze.
 3. A corridor door with a card open shows the list. 4. `openMasterAt` spends the queued card-first. 5. No look on an orb
 the ruleset hides. 6. Reduced motion snaps. 7. practice-order's card top, PD2's framing pinned.
+
+**Round 2 (MERGE, three small things).** R2-1, the orchestrator's call until the owner settles hover in the lab: a hover's
+look only while the drawer is open (`NG_HOVER.drawerOnly`; the question is in the lab's lab-settled.md): on a page arrival
+a resting mouse had flown the camera off the page's own position (Mount under the article's index) and dimmed the map. A
+pan or one wheel notch ending a card's look (`releaseCamera`) is pinned (R2-2). The K7a mystery: an `!important` rule
+holds the list's padding-top, so the mutant's inline padding never applied; the inert mutant, not a blind check. The
+control inside "has not moved" now shifts the list with `important`, and so does K7e, red at both sizes.

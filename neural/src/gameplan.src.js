@@ -202,7 +202,7 @@ export function ngGameplanBuild({ day, ruleset, revision, stamp, target = 20, de
       fresh.push(row); spent += count;
       questions.forEach((q) => used.add(q));
       if (spent >= room) full = true;
-    } else { full = true; more.push({ ...row, kind: "optional" }); }
+    } else { full = true; more.push({ ...row, kind: "optional" }); questions.forEach((q) => used.add(q)); }   // U248: below
   }
   for (const r of debt.rows.concat(fresh)) {
     r.related = ranking.rows.filter((other) => other.key !== r.key &&
@@ -284,7 +284,11 @@ function ngGameplanWorth({ day, ruleset, revision, stamp, budget, decks, debt, r
     const d = decks[r.key];
     if (keys.has(r.key) || !d) continue;
     const questions = [...new Set(d.questions || [])].filter((q) => !used.has(q)), pending = d.exact ? 0 : Math.max(0, d.count - (d.questions || []).length);
-    if (questions.length + pending) more.push({ ...r, rank: index + 1, questions, pending, count: questions.length + pending, kind: "optional" });
+    // A ROW OF "MORE NEW CARDS" BRINGS CARDS NO EARLIER ROW BROUGHT (U248): its questions are taken as it is listed. The weak
+    // spots list one row per node since U248: a place's two seats are two nodes, and 13 of 133 places hold the same cards on both
+    // (Side Control, Half Guard, Mount…; the other 120 share 2 of about 10, measured with cards loaded: before they load, both lists
+    // hold only the shared ids). Without this the button offered both seats of those and the second added nothing (practice-order.spec.ts)
+    if (questions.length + pending) { more.push({ ...r, rank: index + 1, questions, pending, count: questions.length + pending, kind: "optional" }); questions.forEach((q) => used.add(q)); }
   }
   for (const r of rows) {
     r.related = ranking.rows.filter((other) => other.key !== r.key && (decks[other.key].questions || []).some((q) => r.questions.includes(q)))

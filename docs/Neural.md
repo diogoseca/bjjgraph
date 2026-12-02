@@ -525,7 +525,7 @@ from, where a spot is a **position + seat pair, never a position alone** (owner,
 `_weakStates` maps each `weakSpots().ranked` deck — the SAME list the pane's "N weak spots"
 prints, never a second ranking — to `(posId, role)`: a position deck by its key's own suffix, a
 technique deck by `fromPositionId` + `fromRole` with a `|Defender` deck flipping the seat. It
-keeps the `leaking` tier (widened to the top 8 mapped rows when that tier maps fewer than 3),
+keeps the first 8 places of the list, whatever their tier (U248),
 dedupes on `posId + "/" + role` so two cracks in one state do not double its weight, and
 publishes the window as `_lastWeakWindow` for the specs. `_weakStart` then takes ONE
 `rng("start-pos")` draw, inverse-CDF weighted by FLOW gain — the biggest leak opens most often,
@@ -555,9 +555,9 @@ argmax policy. Kernel: `neural/src/flow.src.js`; reference: `scripts/solve_flow.
 
 The kernel uses the ruleset's hands (`cal.ev` / `cal.evGi`), rates and outcomes, renormalised
 per state. Start: uniform for Anywhere/My weak spots, both Standing seats otherwise.
-An adjoint sweep estimates derivatives; the displayed shortlist is re-solved exactly.
+An adjoint sweep ranks (the app re-solves none exactly).
 Negative gain is a backfiring class. Tiers share current recoverable value; mastered decks
-score zero. Personalisation shrinks to the prior (`pseudo_count = 8`); `resolve()` records
+score zero. One row per node (U248). Personalisation shrinks to the prior (`pseudo_count = 8`); `resolve()` records
 per-browser G-Counters. Game Knowledge weights attackers, defenders and positions.
 
 History: [archive](Changelog-Archive.md), v1.138.0, v1.145.13, v1.209.0.
