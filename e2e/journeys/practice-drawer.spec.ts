@@ -136,7 +136,11 @@ test("PD2: 1440×900 each card's technique is flown to the free map beside the d
     const x = Math.round(a.W / 2 + (n.x - a.cam.cx) * k), y = Math.round(a.H / 2 + (ly - a.cam.cy) * k);
     const d = document.querySelector(".ng-drill")!.getBoundingClientRect();
     const top = x >= 0 && y >= 0 && x < innerWidth && y < innerHeight ? document.elementFromPoint(x, y) : null;
-    return { key: s.keys[s.idx], idx: s.idx, x, y, W: innerWidth, H: innerHeight, right: Math.round(d.right),
+    // select's framing, by the app's own framing function (`rollCamTarget`, what a press on the orb flies to), on the side the
+    // card asks about (`_seatMember`): where it puts the orb, against where the frame's camera has put it
+    const key = s.keys[s.idx], m = a._seatMember(i, key.endsWith("|Bottom") ? "bottom" : "top"), p = a.pairMid(a.nodes[m]), t = a.rollCamTarget(p, false, m), kt = a.W / t.vw;
+    const off = Math.round(Math.hypot((p.x - t.cx) * kt - (p.x - a.cam.cx) * k, (p.y - t.cy) * kt - (p.y - a.cam.cy) * k));
+    return { key, idx: s.idx, x, y, W: innerWidth, H: innerHeight, right: Math.round(d.right), off,
       map: !!top && top === a.canvasRef.current, ringed: (a._sessionNodes || []).includes(i), node: i };
   });
   const seen: number[] = [];
@@ -155,8 +159,13 @@ test("PD2: 1440×900 each card's technique is flown to the free map beside the d
     expect(at.y >= 0 && at.y <= at.H, `PD2: on screen vertically ${where}`).toBe(true);
     expect(at.x, `PD2: right of the drawer ${where}`).toBeGreaterThan(at.right);
     expect(at.x, `PD2: on screen ${where}`).toBeLessThan(at.W);
-    const mid = (at.right + at.W) / 2, free = at.W - at.right;
-    expect(Math.abs(at.x - mid), `PD2: in the middle of the free map (${Math.round(mid)}) ${where}`).toBeLessThanOrEqual(free * 0.1);
+    // PUX1 (v1.353.0): a card's technique is framed as a press on its orb frames it (`_lookAt` → `rollCamTarget`; the owner,
+    // 1 Dec 2026: "exactly as selecting the current node does"), which sets the orb left of the middle to leave its name room
+    // on the right: 178 px left of the free map's middle at 1440x900 (until PUX1, `locateNode` centred it, and this read
+    // "within a tenth of the free width"). Pinned EXACTLY (PUX1-R1, the reader of PR #494, finding 7; the first cut loosened
+    // it to the free map's middle half): the orb where select's framing puts it, within 24 px of the flight's rest. Mutant
+    // PUX1-R1 K7b (the look centred across, as `locateNode` did) → red here
+    expect(at.off, `PD2: the orb where select's framing puts it ${where}`).toBeLessThanOrEqual(24);
     expect(at.map, `PD2: the topmost thing at the orb is the map itself ${where}`).toBe(true);
     expect(at.ringed, "PD2: the technique carries the session's ring").toBe(true);
   }
@@ -252,9 +261,12 @@ for (const vp of [{ width: 390, height: 631 }, { width: 390, height: 844 }, { wi
       const a = (window as any).__neural, s = a._session, d = a._gameplanDecks();
       a._practiceAppend(s, s.plan, keys.map((key) => ({ key, questions: d[key].questions, pending: 0, reason: "The longest cards." })));
     }, due.map((d) => d.key));
+    // PUX1: the session's queue is on the list, behind ≡ while a card is open: reached that way before each jump
+    await j.masterList();
     await page.locator("[data-practice-details] > summary").scrollIntoViewIfNeeded();
     await j.clickByMouse("[data-practice-details] > summary", "Practice details & session queue");
     for (const [i, card] of due.entries()) {
+      if (i) await j.masterList();
       await page.evaluate((k: string) => { const b = [...document.querySelectorAll("[data-practice-queue] button")].find((x) => x.textContent === k.replace("|", " \u00b7 ")); if (b) b.setAttribute("data-pd4-jump", k); }, card.key);
       await page.locator(`[data-pd4-jump="${card.key}"]`).scrollIntoViewIfNeeded();
       await j.clickByMouse(`[data-pd4-jump="${card.key}"]`, "the queue's button for " + card.key);

@@ -23993,7 +23993,39 @@ tests/flow.test.mjs: one row per node; a shortlist of 0. Mutants U1–U6 each re
 
 **Bytes.** Eager +17 B gzip on dev v1.350.0 (397,767 → 397,784); −105 B before the reader's fixes, +66 B after round 1. Deferred +48 B raw (gameplan.js); the ceiling to 581,621 B in its own commit (U207 a).
 
-## v1.352.1 — One key for flowScore's cache, read by the study inputs too: "Compare practice choices → Next roll" under My weak spots finds its ranking (fix-study-weak-key; #498's reader, 2 Dec 2026)
+## v1.353.0 — Master the game opens on its first card; one look for the node in focus, reached by a card and a settled hover (PUX1, 1 Dec 2026)
+
+The owner, 1 Dec: "should instead show the first card open ready to be solved, with card navigation buttons on the bottom
+there should only be space for the current and the next to peek after right? and it shows on the graph"; on the map:
+"whatever technique is open, just not with the article, which is equivalent to navigating the graph and hovering it". The
+logic only; every visual value sits in `NG_PRACTICE_LOOK` (master-list.src.js) for the lab's settled design. Inventory of
+the old page's capabilities: `bjj-orchestrator/reports/practiceux.md`.
+
+**Shipped.** The page opens on the card its button would open (`ngMasterPaint`), once per session (`s.auto`), never after a
+corridor door, Belt lessons, the details fold, ≡, the goal met or nothing to ask. A card open (`data-master-card`): the belt
+line on top, the count, the card, ONE peek naming what › opens, the navigation; the list behind ≡; a lesson from the shelf
+keeps its ladder (`"shelf"`). **One look (`_lookAt`):** a card (on its side, `_seatMember`) and a settled hover
+(`ngHoverLook`: 0.4 s, a mouse, paused only, 24 px deaf after its flight, 0.7 s off the map gives the look back) get
+select's framing (`rollCamTarget`), the flare and `_shown` (named, lit). "Show on the map" keeps `locateNode` (the phone's
+T7/L3 tap rules are built on it); the cloze keeps `ngClozeMap`. Found on the way: `flare()` before the first frame left the
+bloom's age NaN and every draw threw (`|| 0`).
+
+**The reader of PR #494 (PUX1-R1, FIX FIRST).** Each finding reproduced as a journey on its head first, then fixed and
+pinned by a mutant (spec headers). 1. ≡ bounced back to a card the player had opened (`s.auto` was set only by the
+auto-open): ≡ (`_masterList`) now spends it, and the queued open re-asks when it runs. 2. The look's 7 s lease outlived it
+(the roll under a held camera after Esc, a hovered node lit, a staged board's follow-cam): §6.5's single slot, so the look
+takes no lease and owns the camera as an open cloze does, only while the game is held; no hover's look over a cloze.
+3. A corridor door with a card open shows the list. 4. `openMasterAt` spends the queued card-first. 5. No look on an orb
+the ruleset hides. 6. Reduced motion snaps. 7. practice-order's card top, PD2's framing pinned.
+
+**Round 2 (MERGE, three small things).** R2-1, the orchestrator's call until the owner settles hover in the lab: a hover's
+look only while the drawer is open (`NG_HOVER.drawerOnly`; the question is in the lab's lab-settled.md): on a page arrival
+a resting mouse had flown the camera off the page's own position (Mount under the article's index) and dimmed the map. A
+pan or one wheel notch ending a card's look (`releaseCamera`) is pinned (R2-2). The K7a mystery: an `!important` rule
+holds the list's padding-top, so the mutant's inline padding never applied; the inert mutant, not a blind check. The
+control inside "has not moved" now shifts the list with `important`, and so does K7e, red at both sizes.
+
+## v1.353.1 — One key for flowScore's cache, read by the study inputs too: "Compare practice choices → Next roll" under My weak spots finds its ranking (fix-study-weak-key; #498's reader, 2 Dec 2026)
 
 **The fault.** `game-study-inputs.src.js` built the FLOW cache key itself, with 5 segments (`stage/flow/λ/day/giMode`).
 `flowScore()` has written 6 since v1.208.0 (`…/gi|nogi/start`). So with the next-roll start set to My weak spots, a study

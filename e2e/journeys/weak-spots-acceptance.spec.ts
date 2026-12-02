@@ -228,6 +228,8 @@ const refreshPlan = (j: any, page: Page) => acrossBelts(j, page, true);
  */
 async function refreshBeltPlan(j: any, page: Page) {
   if (!await page.locator("[data-practice-page]").count()) await openBeltPlan(j, page);
+  // PUX1: with a card open the plan's fold is on the list, behind ≡ (the page opens on its first card)
+  if (await page.locator("[data-master-dock]").isVisible()) await j.masterList();
   const details = page.locator("[data-practice-details]");
   if (await details.getAttribute("open") === null) {
     await details.locator("summary").first().scrollIntoViewIfNeeded();
