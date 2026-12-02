@@ -24098,6 +24098,19 @@ No measurable cost.
 **Bytes.** Eager +374 B gzip against dev v1.353.1's own deploy figure (398,177 → 398,551), against an estimate of 150–250 B;
 the same +374 on v1.353.0. Deferred +1,426 B raw (587,752 → 589,178): the ceiling to that measure in its own commit (ruling A).
 
+**The independent reader (FIX FIRST, tests only; the code right).** Draw against solver equal on 4,142 cells to 3e-16; zero
+defence byte-identical to dev on 8,512 comparisons; the owner's three numbers reproduced. Its fixes, each first reproduced
+surviving the relevant files:
+- M1, the draw dropping your combo's skew under defence (draw against Win % on 1,906 of 2,182 gi cells, up to 5.6 points):
+  test 3 now runs at combo 0 and 3.
+- M2, the skew dropped from the solver's opponent cache key: test 2 solves two combos in one adapter, both orders.
+- M3, FLOW's JS floor at 0: test 3 holds every registered defence at full mastery, the floor reached on every move under 23%.
+- The worker core's and the study bundles' K lists are scanned like the game bundles'. A mutant list missing a law stops the
+  build by name, and a control build passes.
+- Its finding 1 is older than DEF1: in gi, his threat card and FLOW read the community gi rate, his draw the one table's
+  share. It went to the owner as U250.
+- "Nothing moves at no defending card" holds for draws and Win %, not for the weak-spots list (the new player's line 2 → 3).
+
 **Not in this PR.** "Compare practice choices" labels only your own moves' reads, so a positional move's defending deck is
 still withheld there as "zero-baseline-exposure": a follow-up PR, queued behind this merge. Any content change to the
 kimura-trap or hair-width moves is the owner's call.
