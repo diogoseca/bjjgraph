@@ -23910,6 +23910,37 @@ sections of `scripts/regenerate_content_json.py`. The weekly bot's agent prompt 
 
 **Next:** B4's content PR runs `--accept --reason "B4: …"` in the same commit as its rewording.
 
+## v1.350.1 — The deployed console gate re-asks the platform's not-ready 404 before judging it (GATE1, PR #499, 1 Dec 2026)
+
+**Why:** "Deployed console is clean" failed on 3 of 100 preview deploys (13 Nov to 1 Dec: runs 44510591591, 46684246854,
+46765698243), each on ONE position page that answered 200 seconds later; all three re-runs were green. Production had 7
+green deploys since 9 Oct, 2 of them opening on the same not-ready 404, so the weekly promotion carried the same risk.
+- The 404 was not a second document: the app moves the address bar with `pushState`, and its reader `fetch()`es the
+  article right after landing (`neural/src/reader.src.js` `page`: the role page, then its hub).
+- Readiness is not monotonic. The gate's own lines show the SAME URL `/` flipping: 404, 200, 404, 200, 404, 404, 200, 200,
+  200 over 41 s (46669612873); 200, 404, 200 (46734517285); 200, 200, 404, 200 (the re-run of 46765698243). One failed run
+  was READY three times from its first answer. Proving more paths up front would only sample more.
+- Cloudflare documents no readiness window for a new deployment URL (Serving Pages, Known issues, Preview deployments).
+- Measured, read-only: a deployment the edge does not know answers 404 with NO CSP and the "Deployment Not Found" page (no
+  `/postscript.js`); our 404 carries our CSP (`_headers` and the middleware) and loads `/postscript.js`, as a document and
+  via `fetch()`. The three failures recorded only a status.
+
+**The change** (`scripts/check_deployed_console.mjs`, no workflow edit):
+- a same-origin 404 with that signature is re-asked after the pass by `waitForReady` itself (our page 3 times in a row,
+  60 s, at most 3 URLs), and only then discounted with the browser's exact "Failed to load resource ... 404" line for it,
+  counted and printed; "the not-ready exception matched nothing" otherwise;
+- still offenders: our own 404 even if served a moment later, our document with its header lost, our CSP over a foreign
+  body, any other status, an unread body, a URL never served, a 4th URL, any other console line;
+- every same-origin error answer prints its traits (CSP, document, title, cf-ray);
+- each body read is bounded at 5 s: on the live preview one real 404 body never settled until the browser closed, which
+  would have hung the deploy job.
+
+**Proof:** `tests/deployed_console.test.mjs`, 43 tests (31 unchanged). 15 one-line mutants, each red at a named case,
+among them a re-ask that reports served whatever it saw -> "a REAL missing page fails by name". Two survived the first pass
+(the console line at any URL; any text at the URL) until the case was ordered to expose them. Unpinned: `main()` calling
+the re-ask at all; without it nothing is discounted (fails closed). Live: the recorder on real answers, and the whole gate
+against the preview (exit 0).
+
 ## v1.352.0 — Weak spots for every node: the defending halves join, one row per node, "My weak spots" on the first 8 places (feat-weak-spots-all-nodes; the owner's U248 note, 1 Dec 2026)
 
 **His words (U248, 1 Dec):** he ticked "keep weak spots as they are for now", and his note overrides it: "it should show all
