@@ -23943,27 +23943,15 @@ journeys): a fifth answer left as it is, said here.
 **A latent fault found on the way.** `flare()` before the frame clock's first frame wrote `lit = undefined`; the bloom's age
 stayed NaN and every draw threw at `createRadialGradient`. `|| 0`.
 
-**The reader of PR #494 (PUX1-R1, 1 Dec 2026; FIX FIRST).** Pressed on the PR's own CI site in real time; each finding
-reproduced first as a journey on that head (practice-card-first's R1- tests, map-cloze-place's resting-pointer test), red
-at its own claim, then fixed, each fix with a mutant red on its named test.
-1. ≡ re-opened a card at its first press whenever the player had opened the card themselves (a corridor door → the shelf
-   folded → Start; Start before the plan landed): `s.auto` was set only by the auto-open. Now ≡ (`_masterList`, the only
-   writer of `s.list = true`) spends it, and the queued open asks again when it runs (`s.auto === 1`, the list still shown,
-   no shelf or fold opened, `_sessionInline()`). The DSL's `masterList()` retries its press, which pressed past the bounce;
-   the new tests press ≡ once.
-2. The look outlived its moment: the 7 s lease outlived the drawer (Esc: the roll ran under a held camera 4.3 s off its
-   focus), a hovered node stayed named and lit after Esc, and on a page arrival the staged board's follow-cam took the camera
-   back while the card's node stayed lit off screen. A single slot with many writers (§6.5): the look no longer writes it.
-   It owns the camera as an open cloze does, through updateCamera's one no-retarget line, only while the game is held;
-   `_shownRow` reads `paused` every frame (through `_lightOf`), so the game resuming ends it by construction. A hover over an
-   open cloze no longer flies the map off the cloze's place. A look asked for during the intro is handed the camera at its
-   end, as a held flight was.
-3. A corridor door ("View Collection" on a reward card) with a card open unfolded a shelf behind the card: the in-place
-   branch shows the list first.
-4. `openMasterAt` ("Practise here") set `s.auto` after `openPlanSession` had queued today's first card: the queued open ran
-   first and counted a `master_card_first` beat for an open nobody saw. Now 2 = spent, read when the queued open runs.
-5. No-gi: a card on a deck whose orb the ruleset does not draw named and framed the hidden orb. `_lookAt` asks
-   `rsAllowsIdx` and lets a look still on screen go with its card.
-6. Reduced motion: the look snaps, as `_pullBack` and `_chainFrame` do.
-7. practice-order's "nothing moves" kept on the open card's own top; PD2 pinned to select's framing within 24 px.
-Duplicated lifters were taken out so each claim has one line a mutant can remove.
+**The reader of PR #494 (PUX1-R1, 1 Dec 2026; FIX FIRST).** Each finding reproduced first as a journey on that head (the
+R1- tests; map-cloze-place's resting pointer), red at its own claim, then fixed, each fix with a mutant (spec headers).
+1. ≡ re-opened a card at its first press when the player had opened the card (a door → shelf folded → Start; Start before
+   the plan): `s.auto` was set only by the auto-open. ≡ (`_masterList`, the only `s.list = true`) now spends it, and the
+   queued open re-asks when it runs. The DSL's `masterList()` retries its press, past a bounce: the new tests press once.
+2. The look outlived its moment: the 7 s lease ran on after Esc (the roll under a held camera), a hovered node stayed
+   named and lit, a staged board's follow-cam took the camera while the card's node stayed lit. §6.5's single slot: the
+   look no longer writes it; it owns the camera as an open cloze does, only while the game is held (`_shownRow` reads
+   `paused` every frame). No hover's look over an open cloze; a look asked for in the intro gets the camera at its end.
+3. A corridor door with a card open now shows the list first. 4. `openMasterAt` spends the queued card-first (it ran
+   first and counted a beat). 5. No look on an orb the ruleset does not draw (`rsAllowsIdx`). 6. Reduced motion: the look
+   snaps. 7. practice-order's card top and PD2's framing (24 px) pinned. Duplicated lifters removed: one line per mutant.
