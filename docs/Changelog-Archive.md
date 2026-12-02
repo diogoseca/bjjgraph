@@ -24095,8 +24095,8 @@ the escape.
 - white + defence: 1,722 → 1,724 ms.
 No measurable cost.
 
-**Bytes.** Eager +374 B gzip against dev v1.353.0 (398,159 → 398,533), against an estimate of 150–250 B. Deferred +1,426 B raw:
-the ceiling to 589,259 B in its own commit (ruling A).
+**Bytes.** Eager +374 B gzip against dev v1.353.1's own deploy figure (398,177 → 398,551), against an estimate of 150–250 B;
+the same +374 on v1.353.0. Deferred +1,426 B raw (587,752 → 589,178): the ceiling to that measure in its own commit (ruling A).
 
 **Not in this PR.** "Compare practice choices" labels only your own moves' reads, so a positional move's defending deck is
 still withheld there as "zero-baseline-exposure": a follow-up PR, queued behind this merge. Any content change to the
