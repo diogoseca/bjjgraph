@@ -46,6 +46,16 @@ description: "Master the Rolling Omoplata in BJJ. Dynamic shoulder lock from fai
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "Omoplata Roll",
+      "description": "Rolling Omoplata from Omoplata Control film study: Omoplata Roll.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/OnKvESUeB5g/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/OnKvESUeB5g?start=25",
+      "url": "https://www.youtube.com/watch?v=OnKvESUeB5g",
+      "duration": "PT98S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "Lasso Guard: Rolling Omoplata Entry",
       "description": "Rolling Omoplata from Omoplata Control film study: Lasso Guard: Rolling Omoplata Entry.",
       "thumbnailUrl": "https://i.ytimg.com/vi/3-sSkw3fdsQ/hqdefault.jpg",
@@ -106,6 +116,14 @@ The technique requires excellent timing, spatial awareness, and flexibility, as 
 
 <p class="section-subtitle">Watch Rolling Omoplata from Omoplata Control in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=OnKvESUeB5g&start=25)
+
+<p class="clip-credit"><strong>Omoplata Roll</strong> · 1:38 · <a href="https://www.youtube.com/watch?v=OnKvESUeB5g&t=25s" rel="noopener">Watch on YouTube from 0:25</a></p>
+
+</div>
 
 <div class="film-clip">
 

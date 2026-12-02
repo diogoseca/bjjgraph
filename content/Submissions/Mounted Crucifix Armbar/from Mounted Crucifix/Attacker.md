@@ -186,6 +186,16 @@ description: "Learn to execute the Mounted Crucifix Armbar as the attacker. Step
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "Americana and Straight Armbar from the Mounted Crucifix",
+      "description": "Mounted Crucifix Armbar from Mounted Crucifix (Attacker) film study: Americana and Straight Armbar from the Mounted Crucifix.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/JYidW7LkYiI/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/JYidW7LkYiI?start=185",
+      "url": "https://www.youtube.com/watch?v=JYidW7LkYiI",
+      "duration": "PT223S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "MMA Demo | Straight Armbar From Inverted Crucifix",
       "description": "Mounted Crucifix Armbar from Mounted Crucifix (Attacker) film study: MMA Demo | Straight Armbar From Inverted Crucifix.",
       "thumbnailUrl": "https://i.ytimg.com/vi/hISwyzfmQr0/hqdefault.jpg",
@@ -195,7 +205,7 @@ description: "Learn to execute the Mounted Crucifix Armbar as the attacker. Step
     },
     {
       "@type": "VideoObject",
-      "position": 2,
+      "position": 3,
       "name": "Black Belt Crucifix Attacks: Armbar \u0026 Rolling Reverse Omoplata",
       "description": "Mounted Crucifix Armbar from Mounted Crucifix (Attacker) film study: Black Belt Crucifix Attacks: Armbar \u0026 Rolling Reverse Omoplata.",
       "thumbnailUrl": "https://i.ytimg.com/vi/VL8WcZaILow/hqdefault.jpg",
@@ -227,6 +237,14 @@ Executing the Mounted Crucifix Armbar requires understanding how the crucifix's 
 
 <p class="section-subtitle">Watch Mounted Crucifix Armbar from Mounted Crucifix (Attacker) in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=JYidW7LkYiI&start=185)
+
+<p class="clip-credit"><strong>Americana and Straight Armbar from the Mounted Crucifix</strong> · 3:43 · <a href="https://www.youtube.com/watch?v=JYidW7LkYiI&t=185s" rel="noopener">Watch on YouTube from 3:05</a></p>
+
+</div>
 
 <div class="film-clip">
 

@@ -47,6 +47,16 @@ description: "Master Uchi Mata in BJJ. Complete standing throw from Clinch to Si
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "Uchi Mata: Basic Principles",
+      "description": "Uchi Mata film study: Uchi Mata: Basic Principles.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/N9lpgFLKqvE/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/N9lpgFLKqvE?start=3",
+      "url": "https://www.youtube.com/watch?v=N9lpgFLKqvE",
+      "duration": "PT154S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "How to do a deep step uchimata Right vs Left",
       "description": "Uchi Mata film study: How to do a deep step uchimata Right vs Left.",
       "thumbnailUrl": "https://i.ytimg.com/vi/mJnp6GdW8Ew/hqdefault.jpg",
@@ -102,6 +112,14 @@ The Uchi Mata (inner thigh throw) is one of judo's most powerful and versatile t
 
 <p class="section-subtitle">Watch Uchi Mata in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=N9lpgFLKqvE&start=3)
+
+<p class="clip-credit"><strong>Uchi Mata: Basic Principles</strong> · 2:34 · <a href="https://www.youtube.com/watch?v=N9lpgFLKqvE&t=3s" rel="noopener">Watch on YouTube from 0:03</a></p>
+
+</div>
 
 <div class="film-clip">
 

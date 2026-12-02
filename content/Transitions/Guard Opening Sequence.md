@@ -46,6 +46,16 @@ description: "Master guard opening in BJJ. Systematic approaches to opening clos
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "Three Ways to Open the Closed Guard",
+      "description": "Guard Opening Sequence film study: Three Ways to Open the Closed Guard.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/eWIs46-R9vU/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/eWIs46-R9vU?start=31",
+      "url": "https://www.youtube.com/watch?v=eWIs46-R9vU",
+      "duration": "PT228S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "If You Struggle Breaking Closed Guard as White Belt, Then Watch This Video",
       "description": "Guard Opening Sequence film study: If You Struggle Breaking Closed Guard as White Belt, Then Watch This Video.",
       "thumbnailUrl": "https://i.ytimg.com/vi/XrTTVy4-s0k/hqdefault.jpg",
@@ -102,6 +112,14 @@ At the competitive level, guard opening efficiency separates effective passers f
 
 <p class="section-subtitle">Watch Guard Opening Sequence in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=eWIs46-R9vU&start=31)
+
+<p class="clip-credit"><strong>Three Ways to Open the Closed Guard</strong> · 3:48 · <a href="https://www.youtube.com/watch?v=eWIs46-R9vU&t=31s" rel="noopener">Watch on YouTube from 0:31</a></p>
+
+</div>
 
 <div class="film-clip">
 

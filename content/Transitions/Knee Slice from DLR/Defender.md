@@ -160,6 +160,16 @@ description: "Defend against the Knee Slice from De La Riva Guard. Recognition c
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "Reverse De La Riva Entry Drill to Stop the Knee Cut",
+      "description": "Knee Slice from DLR (Defender) film study: Reverse De La Riva Entry Drill to Stop the Knee Cut.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/yyVlOavhQZA/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/yyVlOavhQZA",
+      "url": "https://www.youtube.com/watch?v=yyVlOavhQZA",
+      "duration": "PT102S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "STOP THE KNEE CUT FROM DE LA RIVA. One SIMPLE trick...the DE LA STAMP",
       "description": "Knee Slice from DLR (Defender) film study: STOP THE KNEE CUT FROM DE LA RIVA. One SIMPLE trick...the DE LA STAMP.",
       "thumbnailUrl": "https://i.ytimg.com/vi/81iTpFlUwPo/hqdefault.jpg",
@@ -190,6 +200,14 @@ Defending the Knee Slice from DLR requires proactive disruption of the passer's 
 
 <p class="section-subtitle">Watch Knee Slice from DLR (Defender) in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=yyVlOavhQZA)
+
+<p class="clip-credit"><strong>Reverse De La Riva Entry Drill to Stop the Knee Cut</strong> · 1:42 · <a href="https://www.youtube.com/watch?v=yyVlOavhQZA" rel="noopener">Watch on YouTube</a></p>
+
+</div>
 
 <div class="film-clip">
 

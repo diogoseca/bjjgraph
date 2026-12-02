@@ -180,6 +180,16 @@ description: "Learn to execute the Twister from Twister Control with step-by-ste
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "Twister from Twister Side Control",
+      "description": "Twister from Twister Control (Attacker) film study: Twister from Twister Side Control.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/bZzMfZsAUAc/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/bZzMfZsAUAc?start=20",
+      "url": "https://www.youtube.com/watch?v=bZzMfZsAUAc",
+      "duration": "PT94S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "Twister",
       "description": "Twister from Twister Control (Attacker) film study: Twister.",
       "thumbnailUrl": "https://i.ytimg.com/vi/FjWN_aBp2eE/hqdefault.jpg",
@@ -211,6 +221,14 @@ Attacking with the Twister from Twister Control requires mastery of the sequenti
 
 <p class="section-subtitle">Watch Twister from Twister Control (Attacker) in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=bZzMfZsAUAc&start=20)
+
+<p class="clip-credit"><strong>Twister from Twister Side Control</strong> · 1:34 · <a href="https://www.youtube.com/watch?v=bZzMfZsAUAc&t=20s" rel="noopener">Watch on YouTube from 0:20</a></p>
+
+</div>
 
 <div class="film-clip">
 

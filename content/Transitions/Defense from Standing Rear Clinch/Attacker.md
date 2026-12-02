@@ -186,6 +186,16 @@ description: "Master escaping the standing rear clinch in BJJ. Step-by-step grip
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "Wrestling Rear Clinch Escape",
+      "description": "Defense from Standing Rear Clinch (Attacker) film study: Wrestling Rear Clinch Escape.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/kT4OFOp-j2M/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/kT4OFOp-j2M",
+      "url": "https://www.youtube.com/watch?v=kT4OFOp-j2M",
+      "duration": "PT119S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "Bear Hug Defense to Rear Clinch Takedown",
       "description": "Defense from Standing Rear Clinch (Attacker) film study: Bear Hug Defense to Rear Clinch Takedown.",
       "thumbnailUrl": "https://i.ytimg.com/vi/fnkewg_4NJ4/hqdefault.jpg",
@@ -195,7 +205,7 @@ description: "Master escaping the standing rear clinch in BJJ. Step-by-step grip
     },
     {
       "@type": "VideoObject",
-      "position": 2,
+      "position": 3,
       "name": "Leg Switch Cutback From Rear Bodylock",
       "description": "Defense from Standing Rear Clinch (Attacker) film study: Leg Switch Cutback From Rear Bodylock.",
       "thumbnailUrl": "https://i.ytimg.com/vi/2VCyaassiRI/hqdefault.jpg",
@@ -226,6 +236,14 @@ As the person trapped in the standing rear clinch, your immediate priorities are
 
 <p class="section-subtitle">Watch Defense from Standing Rear Clinch (Attacker) in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=kT4OFOp-j2M)
+
+<p class="clip-credit"><strong>Wrestling Rear Clinch Escape</strong> · 1:59 · <a href="https://www.youtube.com/watch?v=kT4OFOp-j2M" rel="noopener">Watch on YouTube</a></p>
+
+</div>
 
 <div class="film-clip">
 

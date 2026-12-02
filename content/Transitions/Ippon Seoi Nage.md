@@ -47,6 +47,16 @@ description: "Master Ippon Seoi Nage in BJJ. Complete judo-to-BJJ adaptation cov
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "Ippon Seoi Nage for BJJ",
+      "description": "Ippon Seoi Nage film study: Ippon Seoi Nage for BJJ.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/agDa_93SWtE/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/agDa_93SWtE",
+      "url": "https://www.youtube.com/watch?v=agDa_93SWtE",
+      "duration": "PT109S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "Timing for ippon-seoi-nage",
       "description": "Ippon Seoi Nage film study: Timing for ippon-seoi-nage.",
       "thumbnailUrl": "https://i.ytimg.com/vi/u-AiRGPSnEg/hqdefault.jpg",
@@ -56,7 +66,7 @@ description: "Master Ippon Seoi Nage in BJJ. Complete judo-to-BJJ adaptation cov
     },
     {
       "@type": "VideoObject",
-      "position": 2,
+      "position": 3,
       "name": "Mechanic of Ippon-seoi-nage",
       "description": "Ippon Seoi Nage film study: Mechanic of Ippon-seoi-nage.",
       "thumbnailUrl": "https://i.ytimg.com/vi/pkiShFuNC14/hqdefault.jpg",
@@ -116,6 +126,14 @@ The modern application of Ippon Seoi Nage in BJJ emphasizes grip control, timing
 
 <p class="section-subtitle">Watch Ippon Seoi Nage in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=agDa_93SWtE)
+
+<p class="clip-credit"><strong>Ippon Seoi Nage for BJJ</strong> · 1:49 · <a href="https://www.youtube.com/watch?v=agDa_93SWtE" rel="noopener">Watch on YouTube</a></p>
+
+</div>
 
 <div class="film-clip">
 

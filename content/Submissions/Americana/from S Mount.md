@@ -46,6 +46,16 @@ description: "Master the Americana shoulder lock from S Mount. Step-by-step guid
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "Americana and Wristlock from S-Mount",
+      "description": "Americana from S Mount film study: Americana and Wristlock from S-Mount.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/qTDn85u0KNY/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/qTDn85u0KNY",
+      "url": "https://www.youtube.com/watch?v=qTDn85u0KNY",
+      "duration": "PT55S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "BJJ technique: Americana from mount",
       "description": "Americana from S Mount film study: BJJ technique: Americana from mount.",
       "thumbnailUrl": "https://i.ytimg.com/vi/Z44VF9pmJBg/hqdefault.jpg",
@@ -55,7 +65,7 @@ description: "Master the Americana shoulder lock from S Mount. Step-by-step guid
     },
     {
       "@type": "VideoObject",
-      "position": 2,
+      "position": 3,
       "name": "how to finish the Americana",
       "description": "Americana from S Mount film study: how to finish the Americana.",
       "thumbnailUrl": "https://i.ytimg.com/vi/9XZSamucGkg/hqdefault.jpg",
@@ -118,6 +128,14 @@ Strategically, the Americana from S Mount serves as a powerful secondary attack 
 
 <p class="section-subtitle">Watch Americana from S Mount in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=qTDn85u0KNY)
+
+<p class="clip-credit"><strong>Americana and Wristlock from S-Mount</strong> · 0:55 · <a href="https://www.youtube.com/watch?v=qTDn85u0KNY" rel="noopener">Watch on YouTube</a></p>
+
+</div>
 
 <div class="film-clip">
 

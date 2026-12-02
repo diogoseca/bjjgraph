@@ -160,6 +160,16 @@ description: "Prevent posture recovery against your triangle choke in BJJ. Maint
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "Triangle: Breaking Defensive Posture and Finishing Mechanics",
+      "description": "Posture in Triangle Escape (Defender) film study: Triangle: Breaking Defensive Posture and Finishing Mechanics.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/9ZhiHdHJBgs/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/9ZhiHdHJBgs",
+      "url": "https://www.youtube.com/watch?v=9ZhiHdHJBgs",
+      "duration": "PT178S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "How To Finish a Triangle When Someone Has Good Posture",
       "description": "Posture in Triangle Escape (Defender) film study: How To Finish a Triangle When Someone Has Good Posture.",
       "thumbnailUrl": "https://i.ytimg.com/vi/M3_VDLm6PoE/hqdefault.jpg",
@@ -169,7 +179,7 @@ description: "Prevent posture recovery against your triangle choke in BJJ. Maint
     },
     {
       "@type": "VideoObject",
-      "position": 2,
+      "position": 3,
       "name": "5 Counters to Your Opponent Standing in Your Triangle Choke",
       "description": "Posture in Triangle Escape (Defender) film study: 5 Counters to Your Opponent Standing in Your Triangle Choke.",
       "thumbnailUrl": "https://i.ytimg.com/vi/0BQpXYOU4FI/hqdefault.jpg",
@@ -200,6 +210,14 @@ As the triangle holder, your primary defensive objective against the posture rec
 
 <p class="section-subtitle">Watch Posture in Triangle Escape (Defender) in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=9ZhiHdHJBgs)
+
+<p class="clip-credit"><strong>Triangle: Breaking Defensive Posture and Finishing Mechanics</strong> · 2:58 · <a href="https://www.youtube.com/watch?v=9ZhiHdHJBgs" rel="noopener">Watch on YouTube</a></p>
+
+</div>
 
 <div class="film-clip">
 

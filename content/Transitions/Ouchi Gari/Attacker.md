@@ -187,6 +187,16 @@ description: "How to execute Ouchi Gari in BJJ. Attacking perspective with setup
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "Ouchi Gari: Basic Principles",
+      "description": "Ouchi Gari (Attacker) film study: Ouchi Gari: Basic Principles.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/I3BWf1ZoIuc/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/I3BWf1ZoIuc?start=3",
+      "url": "https://www.youtube.com/watch?v=I3BWf1ZoIuc",
+      "duration": "PT130S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "Misdirection Ouchi-Gari",
       "description": "Ouchi Gari (Attacker) film study: Misdirection Ouchi-Gari.",
       "thumbnailUrl": "https://i.ytimg.com/vi/XdOuXj1H0ok/hqdefault.jpg",
@@ -220,6 +230,14 @@ Ouchi Gari (major inner reaping throw) is a fundamental judo technique that has 
 
 <p class="section-subtitle">Watch Ouchi Gari (Attacker) in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=I3BWf1ZoIuc&start=3)
+
+<p class="clip-credit"><strong>Ouchi Gari: Basic Principles</strong> · 2:10 · <a href="https://www.youtube.com/watch?v=I3BWf1ZoIuc&t=3s" rel="noopener">Watch on YouTube from 0:03</a></p>
+
+</div>
 
 <div class="film-clip">
 
