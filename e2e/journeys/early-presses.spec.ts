@@ -293,8 +293,8 @@ for (const touch of [false, true]) {
         const choice = "[data-practice-mc-opt]", reveal = "[data-mini-reveal]", got = "[data-mini-got]"
         // (a choices card shows that same button disabled, "Loading answers…" then "Choose an answer", until its choices are in)
         // Since v1.290.0 Master the game opens as a list: its one button opens the first place's first ask
-        await expect(page.locator("[data-master-start]"), "premise: Master the game opens as its list, with its one button").toBeVisible({ timeout: 15_000 })
-        await press(page, "[data-master-start]", "the list's one button", touch)
+        // PUX1: it opens on that ask by itself once the plan is in; before that, its button opens it
+        await journey(page).startMaster(touch)
         const shownNow = (sel: string) => page.evaluate((q) => [...document.querySelectorAll(q)].some((e) => (e as HTMLElement).getClientRects().length > 0 && !(e as HTMLButtonElement).disabled), sel)
         // L2 (v1.292.0): once the plan is in, a place asks its MOVES first, as a cloze (Show, then Done confirms each asked
         // move: each is one of the day's answers and is stored as a card's is). Whichever the first ask is, it is answered

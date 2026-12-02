@@ -66,6 +66,9 @@ const SEAT = "Mount|Bottom"
 const PLACES = ["Mount|Bottom", "Side Control|Bottom", "Closed Guard|Bottom"]
 
 async function press(page: Page, selector: string, what: string, touch: boolean, scroll = true) {
+  // PUX1: while an ask is open the list (the places' rows, its button, Belt lessons, More new cards, the details) waits behind ≡
+  // in the navigation; a target of the list not on screen then is reached the way a player reaches it, ≡ first
+  if (selector !== "[data-master-list]" && await page.locator("[data-master-dock]").isVisible() && !(await page.locator(selector).first().isVisible())) await press(page, "[data-master-list]", "≡, the list", touch, false)
   if (scroll) await page.locator(selector).first().scrollIntoViewIfNeeded()
   const at = await page.evaluate((sel) => {
     const el = document.querySelector(sel) as HTMLElement | null
@@ -128,6 +131,7 @@ async function openCloze(page: Page, touch: boolean) {
   await press(page, ".ng-logo", "open the drawer", touch, false)
   await press(page, '[data-explore-stats] [data-b="due"]', "the Master the game row", touch)
   await expect.poll(() => page.evaluate(() => (window as W).__neural._session?.plan?.order || null), { timeout: 30_000, message: "the worth plan lands" }).toBe("worth")
+  await journey(page).masterList()   // PUX1: the page opens on its first ask; the places' rows wait behind ≡
   await expect(page.locator(`[data-master-row="${SEAT}"]`).first(), "the place's row is painted").toBeVisible({ timeout: 30_000 })
   await press(page, `[data-master-row="${SEAT}"]`, "the place's row", touch)
   await expect(page.locator(`[data-cloze="${SEAT}"]`), "its cloze is open").toBeVisible()
@@ -188,7 +192,19 @@ const lineInk = (page: Page) => page.evaluate(() => {
   a.draw()
   const R = a._viewRect(), cr = a.canvas.getBoundingClientRect()
   const max = (c: W, x: number, y: number) => { let m = 0; const d = c.getImageData(Math.floor((x - 2) * dpr), Math.floor((y - 2) * dpr), Math.ceil(4 * dpr), Math.ceil(4 * dpr)).data; for (let i = 0; i < d.length; i += 4) m = Math.max(m, d[i], d[i + 1], d[i + 2]); return m }
-  return seg.map((q: number[]) => { const x = (q[0] + q[2]) / 2, y = (q[1] + q[3]) / 2, inMap = x > R.left + 4 && x < R.left + R.width - 4 && y > R.top + 4 && y < R.top + R.height - 4 && document.elementFromPoint(cr.left + x, cr.top + y) === a.canvas; return { x: Math.round(x), y: Math.round(y), inMap, lit: max(litC, x, y), ctl: max(ctl, x, y) } })
+  // THREE POINTS A SEGMENT, THE CLEAREST KEPT (PUX1): a segment read at its midpoint alone met a name drawn under it once the
+  // page's first card framed its place at select's zoom (the map's one look), and the control frame was as bright there as the
+  // line (159 against 154 at "Heel Drag Escape"). The claim is the same, the line drawn above the layer on each segment: at a
+  // quarter, a half or three quarters of it, where nothing else is drawn
+  return seg.map((q: number[]) => {
+    let best: W = null
+    for (const t of [0.5, 0.25, 0.75]) {
+      const x = q[0] + (q[2] - q[0]) * t, y = q[1] + (q[3] - q[1]) * t, inMap = x > R.left + 4 && x < R.left + R.width - 4 && y > R.top + 4 && y < R.top + R.height - 4 && document.elementFromPoint(cr.left + x, cr.top + y) === a.canvas
+      const r = { x: Math.round(x), y: Math.round(y), inMap, lit: max(litC, x, y), ctl: max(ctl, x, y) }
+      if (!best || (r.inMap && (!best.inMap || r.lit - r.ctl > best.lit - best.ctl))) best = r
+    }
+    return best
+  })
 })
 /** each frame the light draws from now on (its strength), the light's own draw wrapped once a page */
 const watch = (page: Page) => page.evaluate(() => { const a = (window as W).__neural; a.__lk = []; if (a.__lkw) return; a.__lkw = 1; const f = a._drawLight.bind(a); a._drawLight = (c: W, F: W) => { f(c, F); a.__lk.push(a._lastLight ? +a._lastLight.k.toFixed(3) : 0) } })
