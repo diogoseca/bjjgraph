@@ -99,7 +99,8 @@ export async function buildGameBundles({ root, build }) {
     "ngMdpDefenseId", "ngMdpEnvelope"];
   const knowledgeNames = ["ngKnowledgeBonus", "ngKnowledgeSharpAfter", "ngKnowledgeAdvance", "ngKnowledgeOutcomeWeights",
     "ngKnowledgeSkew", "ngKnowledgeExplainMove", "ngKnowledgeExplainEscape",
-    "ngKnowledgeCalAt"];   // a listing's own table (v1.214.0): the adapter's actAt
+    "ngKnowledgeCalAt",   // a listing's own table (v1.214.0): the adapter's actAt
+    "ngKnowledgeOpponentDefenseKey", "ngKnowledgeOpponentWeights"];   // your defence of his move (DEF1): the adapter's opponentRows
   // The adapter's injected K namespace must carry every statically named law.
   // A real worker IPC check caught an omitted Bonus export; fail at build time
   // if a future adapter adds a dependency without updating this boundary.

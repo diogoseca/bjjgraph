@@ -12,7 +12,8 @@ const math = ['NG_MDP_OUTCOMES','ngMdpSolve','ngMdpSolveAsync','ngMdpCompile','n
 const knowledge = ['NG_KNOWLEDGE_VERSION','NG_KNOWLEDGE_STUDY_POLICY','ngKnowledgeMastery','ngKnowledgeBonus',
   'ngKnowledgeSharpAfter','ngKnowledgeAdvance','ngKnowledgeOutcomeWeights','ngKnowledgeSkew','ngKnowledgeExplainMove',
   'ngKnowledgeExplainEscape','ngKnowledgeFingerprint','ngKnowledgeOverride',
-  'ngKnowledgeCalAt'];   // a listing's own table (v1.214.0): the adapter's actAt
+  'ngKnowledgeCalAt',   // a listing's own table (v1.214.0): the adapter's actAt
+  'ngKnowledgeOpponentDefenseKey','ngKnowledgeOpponentWeights'];   // your defence of his move (DEF1): the adapter's opponentRows
 const runtime = ['ngMdpCreateGameAdapter','ngMdpExpandAsync','ngMdpInstallWorker',
   'ngGameValueRegistrationKey','ngGameValueCreateWorkerHost'];
 const names = [...identity,...math,...knowledge,...runtime];
