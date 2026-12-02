@@ -14,13 +14,17 @@
 //   4. the opponent's turn (`opponentDefend`, the real one) hands the draw your defence, and the threat card shows the rate it
 //      leaves him (`choiceChance`), a finish and an escape as before.
 // MUTANTS (each applied alone to the source, run 2 Dec 2026, each red on the named tests; reports/planner.md, "DEF1 build"):
-//   D1 the rule's floor at 0 instead of min(rate, 8%)                -> 1 (never below min(rate, 8%))
+//   D1 the rule's floor at 0 instead of min(rate, 8%)                -> 1 (never below min(rate, 8%)), 3 (FLOW's floor)
 //   D2 the solver's defence without sharpness (mastery only)         -> 2 (the sharp deck), 3 (the game reads sharpness)
 //   D3 the solver's rows cached without the defence in the key       -> 2 (two arrival ages, both orders)
 //   D4 the other rows not renormalised (the success row cut alone)   -> 1 (the mass kept), 2
 //   D5 FLOW back to finishes only                                    -> 3 (positional moves registered)
 //   D6 the threat card left at the authored rate                     -> 4 (the threat card)
 //   D7 the opponent's turn draws without your defence                -> 4 (the opponent's turn)
+// The independent reader's three on #503, each surviving every unit test before these checks (run 2 Dec 2026):
+//   M1 the draw drops your combo's skew under defence (Win % kept it)  -> 3 (the three-way equality at combo 3)
+//   M2 the solver's opponent cache keyed without the skew               -> 2 (two combos in one adapter), 3
+//   M3 FLOW's JS floor at 0 (validate:flow runs only the Python twin)   -> 3 (a full defence on a move under 23%)
 import { test, after } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync, mkdtempSync, rmSync } from "node:fs";
@@ -68,8 +72,8 @@ function drilled(graph) {
 function solver(graph, input) {
   const profile = K.ngKnowledgeBuildProfile(input), adapter = M.ngMdpCreateGameAdapter(graph, profile, K, { deckReady: {} });
   const nodes = new Map(graph.nodes.map((n) => [n.id, n]));
-  const request = (nodeId, role, arrivalAge = 0) => {
-    const snapshot = { nodeId, role, phase: "user", moveCount: 0, arrivalAge, qMod: 0, combo: 0, positionKey: nodes.get(nodeId).deckKey, panicKey: null };
+  const request = (nodeId, role, arrivalAge = 0, combo = 0) => {
+    const snapshot = { nodeId, role, phase: "user", moveCount: 0, arrivalAge, qMod: 0, combo, positionKey: nodes.get(nodeId).deckKey, panicKey: null };
     const r = { apiVersion: 2, requestId: "def1", revision: 1, modelHash: "def1", mechanicsHash: "def1-law", graphHash: digest(read("neural/src/mdp-adapter.src.js")),
       profileHash: profile.fingerprint, opponentPolicyHash: "def1-opponent", ruleset: graph.ruleset, state: { id: "", snapshot, aiSkill: 0.13 },
       horizon: { kind: "actual-roll", episodeCap: 5, moveCount: 0 }, objective: "max-win/min-loss/min-nontermination",
@@ -78,8 +82,8 @@ function solver(graph, input) {
     return r;
   };
   // the opponent's rows for one move from (nodeId, role): `threats()` is `opponentPositionalRows` at weight 1
-  const rowsOf = (nodeId, role, id, arrivalAge = 0) => {
-    const req = request(nodeId, role, arrivalAge), [p] = adapter.threats(req.state.snapshot, req, [id]);
+  const rowsOf = (nodeId, role, id, arrivalAge = 0, combo = 0) => {
+    const req = request(nodeId, role, arrivalAge, combo), [p] = adapter.threats(req.state.snapshot, req, [id]);
     assert.equal(p.status, "ready", `${nodeId}/${role} ${id}: ${p.reason}`);
     return p.branches.map((b) => num(b.probability));
   };
@@ -173,12 +177,33 @@ test("2. the solver's rows are the rule's table at the defence an escape reads; 
         assert.ok(Math.abs(p - at(age)) <= 1e-12, `${t} at arrival age ${age} (order ${order}): ${p} vs ${at(age)}`);
       }
     }
+    // YOUR COMBO thins his counters (momentum skew) on top of your defence, and the solver reads it at the state's own combo:
+    // two combos in one adapter, both orders (a cache keyed without the skew hands the second combo the first one's rows; the
+    // reader's M2 on #503)
+    const cm = SEATS.flatMap(([nodeId, role]) => optionsAt(graph, nodeId, role).map((a) => [nodeId, role, a.techniqueId])).find(([, , id]) => {
+      const n = S.nodes.get(id), w = K.ngKnowledgeOutcomeWeights(n, null, 0);
+      return !(n.cal || {}).at && w.drawRequired && w.weights.every((x) => x > 0) && w.outcomes.some((o) => o.result === "counter")
+        && K.ngKnowledgeBonus(S.profile, n.t + "|Defender", 0).total > 0;
+    });
+    assert.ok(cm, "a defended move with a counter is dealt at a seat here");
+    const cAct = S.nodes.get(cm[2]), cD = K.ngKnowledgeBonus(S.profile, cAct.t + "|Defender", 0).total;
+    const atCombo = (combo) => { const t = K.ngKnowledgeOpponentWeights(cAct, K.ngKnowledgeSkew(combo), cD); return t.weights.map((w) => w / t.total); };
+    assert.notDeepEqual(atCombo(0), atCombo(3), `${cAct.t}: a combo of 3 moves his table`);
+    for (const order of [[0, 3], [3, 0]]) {
+      const fresh = solver(graph, P);
+      for (const combo of order) {
+        const rows = fresh.rowsOf(cm[0], cm[1], cm[2], 0, combo), want = atCombo(combo);
+        assert.equal(rows.length, want.length);
+        rows.forEach((x, i) => assert.ok(Math.abs(x - want[i]) <= 1e-12, `${cAct.t} at combo ${combo} (order ${order}), row ${i}: ${x} vs ${want[i]}`));
+      }
+    }
   }
   assert.ok(compared > 60 && moved > 20, `positive coverage: ${compared} moves compared, ${moved} of them lowered`);
 });
 
-test("3. the game's draw lands on the solver's success share, and FLOW's is the same rule on mastery", () => {
-  let agreed = 0, flowChecked = 0, transitions = 0;
+test("3. the game's draw lands on the solver's success share, at combo 0 and 3, and FLOW's is the same rule on mastery", () => {
+  let flowChecked = 0, transitions = 0, floored = 0;
+  const agreed = { 0: 0, 3: 0 };
   for (const frame of ["gi", "nogi"]) {
     const graph = GRAPH[frame], P = drilled(graph), S = solver(graph, P), a = game(frame, P.prep, P.sharp);
     const byId = new Map(a.nodes.filter((n) => n.id).map((n) => [n.id, n]));
@@ -191,10 +216,16 @@ test("3. the game's draw lands on the solver's success share, and FLOW's is the 
       if (sT.weights.some((w) => !(w > 0))) continue;
       const d = a._opponentDefense(gAct);
       assert.equal(d, K.ngKnowledgeBonus(S.profile, gAct.t + "|Defender", 0).total, `${gAct.t}: the game reads your defence as the solver does`);
-      const rows = S.rowsOf(nodeId, role, o.techniqueId), pS = rows.reduce((s, x, i) => s + (sT.outcomes[i].result === "success" ? x : 0), 0);
-      const pG = drawShare(a, gAct, d);
-      assert.ok(Math.abs(pG - pS) <= 1 / N, `${frame} ${gAct.t}: the game's draw ${pG} vs the solver's ${pS}`);
-      agreed++;
+      // at combo 3 your momentum thins his counters on top of your defence, in the draw and in the solver alike (a draw that
+      // dropped the skew under defence disagreed with Win % on 1,906 of 2,182 gi cells: the reader's M1 on #503)
+      for (const combo of [0, 3]) {
+        a._combo = combo;
+        const rows = S.rowsOf(nodeId, role, o.techniqueId, 0, combo), pS = rows.reduce((s, x, i) => s + (sT.outcomes[i].result === "success" ? x : 0), 0);
+        const pG = drawShare(a, gAct, d);
+        assert.ok(Math.abs(pG - pS) <= 1 / N, `${frame} ${gAct.t} at combo ${combo}: the game's draw ${pG} vs the solver's ${pS}`);
+        agreed[combo]++;
+      }
+      a._combo = 0;
     }
     // FLOW: every registered defence is the rule on mastery; where the authored rate is the table's share, it is the game's too
     const F = ngFlowBuild(a), m = new Float64Array(F.deckKeys.length);
@@ -206,8 +237,18 @@ test("3. the game's draw lands on the solver's success share, and FLOW's is the 
       if (n && n.ty === "transitions") transitions++;
       flowChecked++;
     }
+    // and its FLOOR: a full defending deck (0.15) holds a move under 23% at min(rate, 8%), never below (the reader's M3 on #503:
+    // a JS floor of 0 passed every test, and validate:flow runs only the Python twin)
+    const full = new Float64Array(F.deckKeys.length).fill(0.15);
+    for (let f = 0; f < F.hands.length; f++) for (const h of F.hands[f]) {
+      if (!(h.ddeck >= 0)) continue;
+      const p = ngFlowOppP(full, h);
+      assert.equal(p, K.ngKnowledgeOpponentSuccess(h.p0, 0.15), `${h.name}: FLOW's success at full defence is the rule's`);
+      if (h.p0 > NG_FLOW_DEF_LO && h.p0 < 0.23) { assert.equal(p, NG_FLOW_DEF_LO, `${h.name} (${h.p0}): floored at 8%`); floored++; }
+    }
   }
-  assert.ok(agreed > 30, `positive coverage: ${agreed} moves where the game and the solver were compared`);
+  assert.ok(agreed[0] > 30 && agreed[3] === agreed[0], `positive coverage: ${agreed[0]} moves where the game and the solver were compared, at combo 0 and 3`);
+  assert.ok(floored > 20, `the floor is reached (${floored} registrations of a move under 23%)`);
   assert.ok(flowChecked > 2000 && transitions > 1000, `FLOW prices your defence of ${transitions} positional moves (${flowChecked} registrations)`);
 });
 

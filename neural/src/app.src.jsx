@@ -16716,7 +16716,8 @@ class Component extends DCLogic {
     if (!opt.threat) return opt.action === "escape" ? this.escapeChance(opt) : this.moveChance(opt.node);
     // Opponent previews show the authored base, not our practice bonuses. An escape has
     // no independently calibrated rate: its base is the complement of the current finish.
-    // DEF1: his positional move shows the rate your defence of it leaves him, the rule his draw uses.
+    // DEF1: his positional move shows the rate your defence of it leaves him: his draw's rule, on the authored rate. In gi that
+    // rate is the community gi rate while his draw's base is the one table's share (the no-gi one): the owner's U250 (GI1), older.
     const base = this.calSuccess(this.submissionNode(opt.node) || opt.node);
     if (base == null) return null;
     return opt.action === "escape" ? 1 - base : ngKnowledgeOpponentSuccess(base, this._opponentDefense(opt.node));
