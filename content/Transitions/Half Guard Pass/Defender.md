@@ -172,16 +172,6 @@ description: "How to defend against Half Guard Pass in BJJ. Recognition cues, de
       "embedUrl": "https://www.youtube.com/embed/D2SbyUSllM4?start=10",
       "url": "https://www.youtube.com/watch?v=D2SbyUSllM4",
       "duration": "PT165S"
-    },
-    {
-      "@type": "VideoObject",
-      "position": 2,
-      "name": "Recovering The Underhook From Bottom Half-Guard",
-      "description": "Half Guard Pass (Defender) film study: Recovering The Underhook From Bottom Half-Guard.",
-      "thumbnailUrl": "https://i.ytimg.com/vi/ZP6eavAmATU/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/ZP6eavAmATU",
-      "url": "https://www.youtube.com/watch?v=ZP6eavAmATU",
-      "duration": "PT230S"
     }
   ]
 }
@@ -216,14 +206,6 @@ At the advanced level, half guard defense becomes a series of interconnected off
 ![](https://www.youtube.com/watch?v=D2SbyUSllM4&start=10)
 
 <p class="clip-credit"><strong>Recovering the Underhook from Bottom Half Guard</strong> · 2:45 · <a href="https://www.youtube.com/watch?v=D2SbyUSllM4&t=10s" rel="noopener">Watch on YouTube from 0:10</a></p>
-
-</div>
-
-<div class="film-clip">
-
-![](https://www.youtube.com/watch?v=ZP6eavAmATU)
-
-<p class="clip-credit"><strong>Recovering The Underhook From Bottom Half-Guard</strong> · 3:50 · <a href="https://www.youtube.com/watch?v=ZP6eavAmATU" rel="noopener">Watch on YouTube</a></p>
 
 </div>
 

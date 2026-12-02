@@ -166,16 +166,6 @@ description: "Defend against the Knee Slice from De La Riva Guard. Recognition c
       "embedUrl": "https://www.youtube.com/embed/yyVlOavhQZA",
       "url": "https://www.youtube.com/watch?v=yyVlOavhQZA",
       "duration": "PT102S"
-    },
-    {
-      "@type": "VideoObject",
-      "position": 2,
-      "name": "STOP THE KNEE CUT FROM DE LA RIVA. One SIMPLE trick...the DE LA STAMP",
-      "description": "Knee Slice from DLR (Defender) film study: STOP THE KNEE CUT FROM DE LA RIVA. One SIMPLE trick...the DE LA STAMP.",
-      "thumbnailUrl": "https://i.ytimg.com/vi/81iTpFlUwPo/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/81iTpFlUwPo",
-      "url": "https://www.youtube.com/watch?v=81iTpFlUwPo",
-      "duration": "PT365S"
     }
   ]
 }
@@ -206,14 +196,6 @@ Defending the Knee Slice from DLR requires proactive disruption of the passer's 
 ![](https://www.youtube.com/watch?v=yyVlOavhQZA)
 
 <p class="clip-credit"><strong>Reverse De La Riva Entry Drill to Stop the Knee Cut</strong> · 1:42 · <a href="https://www.youtube.com/watch?v=yyVlOavhQZA" rel="noopener">Watch on YouTube</a></p>
-
-</div>
-
-<div class="film-clip">
-
-![](https://www.youtube.com/watch?v=81iTpFlUwPo)
-
-<p class="clip-credit"><strong>STOP THE KNEE CUT FROM DE LA RIVA. One SIMPLE trick...the DE LA STAMP</strong> · 6:05 · <a href="https://www.youtube.com/watch?v=81iTpFlUwPo" rel="noopener">Watch on YouTube</a></p>
 
 </div>
 

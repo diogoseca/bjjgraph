@@ -190,16 +190,6 @@ description: "Learn to execute the Americana shoulder lock from S Mount. Detaile
     {
       "@type": "VideoObject",
       "position": 2,
-      "name": "BJJ technique: Americana from mount",
-      "description": "Americana from S Mount (Attacker) film study: BJJ technique: Americana from mount.",
-      "thumbnailUrl": "https://i.ytimg.com/vi/Z44VF9pmJBg/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/Z44VF9pmJBg",
-      "url": "https://www.youtube.com/watch?v=Z44VF9pmJBg",
-      "duration": "PT52S"
-    },
-    {
-      "@type": "VideoObject",
-      "position": 3,
       "name": "how to finish the Americana",
       "description": "Americana from S Mount (Attacker) film study: how to finish the Americana.",
       "thumbnailUrl": "https://i.ytimg.com/vi/9XZSamucGkg/hqdefault.jpg",
@@ -237,14 +227,6 @@ Executing the Americana from S Mount requires precise figure-four grip mechanics
 ![](https://www.youtube.com/watch?v=qTDn85u0KNY)
 
 <p class="clip-credit"><strong>Americana and Wristlock from S-Mount</strong> · 0:55 · <a href="https://www.youtube.com/watch?v=qTDn85u0KNY" rel="noopener">Watch on YouTube</a></p>
-
-</div>
-
-<div class="film-clip">
-
-![](https://www.youtube.com/watch?v=Z44VF9pmJBg)
-
-<p class="clip-credit"><strong>BJJ technique: Americana from mount</strong> · 0:52 · <a href="https://www.youtube.com/watch?v=Z44VF9pmJBg" rel="noopener">Watch on YouTube</a></p>
 
 </div>
 

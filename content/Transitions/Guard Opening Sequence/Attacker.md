@@ -192,16 +192,6 @@ description: "How to execute guard opening in BJJ. Step-by-step posture, grip fi
       "embedUrl": "https://www.youtube.com/embed/eWIs46-R9vU?start=31",
       "url": "https://www.youtube.com/watch?v=eWIs46-R9vU",
       "duration": "PT228S"
-    },
-    {
-      "@type": "VideoObject",
-      "position": 2,
-      "name": "If You Struggle Breaking Closed Guard as White Belt, Then Watch This Video",
-      "description": "Guard Opening Sequence (Attacker) film study: If You Struggle Breaking Closed Guard as White Belt, Then Watch This Video.",
-      "thumbnailUrl": "https://i.ytimg.com/vi/XrTTVy4-s0k/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/XrTTVy4-s0k",
-      "url": "https://www.youtube.com/watch?v=XrTTVy4-s0k",
-      "duration": "PT324S"
     }
   ]
 }
@@ -232,14 +222,6 @@ As the attacker executing the Guard Opening Sequence, your objective is to syste
 ![](https://www.youtube.com/watch?v=eWIs46-R9vU&start=31)
 
 <p class="clip-credit"><strong>Three Ways to Open the Closed Guard</strong> · 3:48 · <a href="https://www.youtube.com/watch?v=eWIs46-R9vU&t=31s" rel="noopener">Watch on YouTube from 0:31</a></p>
-
-</div>
-
-<div class="film-clip">
-
-![](https://www.youtube.com/watch?v=XrTTVy4-s0k)
-
-<p class="clip-credit"><strong>If You Struggle Breaking Closed Guard as White Belt, Then Watch This Video</strong> · 5:24 · <a href="https://www.youtube.com/watch?v=XrTTVy4-s0k" rel="noopener">Watch on YouTube</a></p>
 
 </div>
 

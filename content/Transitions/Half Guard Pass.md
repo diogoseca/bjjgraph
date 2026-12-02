@@ -56,16 +56,6 @@ description: "Master the Half Guard Pass in BJJ. Systematic approach to passing 
     {
       "@type": "VideoObject",
       "position": 2,
-      "name": "EASY Way to Free Your Foot While Passing Half Guard",
-      "description": "Half Guard Pass film study: EASY Way to Free Your Foot While Passing Half Guard.",
-      "thumbnailUrl": "https://i.ytimg.com/vi/kTSMGYlVJKY/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/kTSMGYlVJKY",
-      "url": "https://www.youtube.com/watch?v=kTSMGYlVJKY",
-      "duration": "PT54S"
-    },
-    {
-      "@type": "VideoObject",
-      "position": 3,
       "name": "Belly Up Half Guard Pass",
       "description": "Half Guard Pass film study: Belly Up Half Guard Pass.",
       "thumbnailUrl": "https://i.ytimg.com/vi/ftsB4fpRROk/hqdefault.jpg",
@@ -75,7 +65,7 @@ description: "Master the Half Guard Pass in BJJ. Systematic approach to passing 
     },
     {
       "@type": "VideoObject",
-      "position": 4,
+      "position": 3,
       "name": "This is how to pass the flat half!",
       "description": "Half Guard Pass film study: This is how to pass the flat half!.",
       "thumbnailUrl": "https://i.ytimg.com/vi/8WbQvytyCX0/hqdefault.jpg",
@@ -138,14 +128,6 @@ Successful half guard passing requires a combination of technical precision, pre
 ![](https://www.youtube.com/watch?v=IMZ5fz0nmJo&start=29)
 
 <p class="clip-credit"><strong>Half Guard Pass: Reverse Knee Cut</strong> · 2:48 · <a href="https://www.youtube.com/watch?v=IMZ5fz0nmJo&t=29s" rel="noopener">Watch on YouTube from 0:29</a></p>
-
-</div>
-
-<div class="film-clip">
-
-![](https://www.youtube.com/watch?v=kTSMGYlVJKY)
-
-<p class="clip-credit"><strong>EASY Way to Free Your Foot While Passing Half Guard</strong> · 0:54 · <a href="https://www.youtube.com/watch?v=kTSMGYlVJKY" rel="noopener">Watch on YouTube</a></p>
 
 </div>
 

@@ -196,16 +196,6 @@ description: "Step-by-step guide to finishing the arm triangle from high mount. 
     {
       "@type": "VideoObject",
       "position": 2,
-      "name": "The Mounted Arm Triangle",
-      "description": "Arm Triangle from High Mount (Attacker) film study: The Mounted Arm Triangle.",
-      "thumbnailUrl": "https://i.ytimg.com/vi/tc-XXMg7v48/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/tc-XXMg7v48",
-      "url": "https://www.youtube.com/watch?v=tc-XXMg7v48",
-      "duration": "PT145S"
-    },
-    {
-      "@type": "VideoObject",
-      "position": 3,
       "name": "Head and Arm Choke from Mount Finishing Details",
       "description": "Arm Triangle from High Mount (Attacker) film study: Head and Arm Choke from Mount Finishing Details.",
       "thumbnailUrl": "https://i.ytimg.com/vi/wrZCRBlAB3Y/hqdefault.jpg",
@@ -215,7 +205,7 @@ description: "Step-by-step guide to finishing the arm triangle from high mount. 
     },
     {
       "@type": "VideoObject",
-      "position": 4,
+      "position": 3,
       "name": "Finishing Head-And-Arm Chokes, The RIGHT Way",
       "description": "Arm Triangle from High Mount (Attacker) film study: Finishing Head-And-Arm Chokes, The RIGHT Way.",
       "thumbnailUrl": "https://i.ytimg.com/vi/YHCZ7SHep5k/hqdefault.jpg",
@@ -253,14 +243,6 @@ The arm triangle from high mount leverages your dominant elevated position to is
 ![](https://www.youtube.com/watch?v=A1yTocyGrxw&start=6)
 
 <p class="clip-credit"><strong>Mounted Arm Triangle: The Highest Percentage Finish</strong> · 8:37 · <a href="https://www.youtube.com/watch?v=A1yTocyGrxw&t=6s" rel="noopener">Watch on YouTube from 0:06</a></p>
-
-</div>
-
-<div class="film-clip">
-
-![](https://www.youtube.com/watch?v=tc-XXMg7v48)
-
-<p class="clip-credit"><strong>The Mounted Arm Triangle</strong> · 2:25 · <a href="https://www.youtube.com/watch?v=tc-XXMg7v48" rel="noopener">Watch on YouTube</a></p>
 
 </div>
 

@@ -53,16 +53,6 @@ description: "Master Ouchi Gari inner reap takedown in BJJ. Step-by-step executi
       "embedUrl": "https://www.youtube.com/embed/I3BWf1ZoIuc?start=3",
       "url": "https://www.youtube.com/watch?v=I3BWf1ZoIuc",
       "duration": "PT130S"
-    },
-    {
-      "@type": "VideoObject",
-      "position": 2,
-      "name": "Misdirection Ouchi-Gari",
-      "description": "Ouchi Gari film study: Misdirection Ouchi-Gari.",
-      "thumbnailUrl": "https://i.ytimg.com/vi/XdOuXj1H0ok/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/XdOuXj1H0ok",
-      "url": "https://www.youtube.com/watch?v=XdOuXj1H0ok",
-      "duration": "PT99S"
     }
   ]
 }
@@ -118,14 +108,6 @@ Ouchi Gari (major inner reaping throw) is a fundamental judo technique that has 
 ![](https://www.youtube.com/watch?v=I3BWf1ZoIuc&start=3)
 
 <p class="clip-credit"><strong>Ouchi Gari: Basic Principles</strong> · 2:10 · <a href="https://www.youtube.com/watch?v=I3BWf1ZoIuc&t=3s" rel="noopener">Watch on YouTube from 0:03</a></p>
-
-</div>
-
-<div class="film-clip">
-
-![](https://www.youtube.com/watch?v=XdOuXj1H0ok)
-
-<p class="clip-credit"><strong>Misdirection Ouchi-Gari</strong> · 1:39 · <a href="https://www.youtube.com/watch?v=XdOuXj1H0ok" rel="noopener">Watch on YouTube</a></p>
 
 </div>
 

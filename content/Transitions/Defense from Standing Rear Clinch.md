@@ -56,16 +56,6 @@ description: "Master Defense from Standing Rear Clinch in BJJ. Essential escape 
     {
       "@type": "VideoObject",
       "position": 2,
-      "name": "Bear Hug Defense to Rear Clinch Takedown",
-      "description": "Defense from Standing Rear Clinch film study: Bear Hug Defense to Rear Clinch Takedown.",
-      "thumbnailUrl": "https://i.ytimg.com/vi/fnkewg_4NJ4/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/fnkewg_4NJ4",
-      "url": "https://www.youtube.com/watch?v=fnkewg_4NJ4",
-      "duration": "PT48S"
-    },
-    {
-      "@type": "VideoObject",
-      "position": 3,
       "name": "Leg Switch Cutback From Rear Bodylock",
       "description": "Defense from Standing Rear Clinch film study: Leg Switch Cutback From Rear Bodylock.",
       "thumbnailUrl": "https://i.ytimg.com/vi/2VCyaassiRI/hqdefault.jpg",
@@ -128,14 +118,6 @@ From a competitive perspective, standing rear clinch defense bridges wrestling a
 ![](https://www.youtube.com/watch?v=kT4OFOp-j2M)
 
 <p class="clip-credit"><strong>Wrestling Rear Clinch Escape</strong> · 1:59 · <a href="https://www.youtube.com/watch?v=kT4OFOp-j2M" rel="noopener">Watch on YouTube</a></p>
-
-</div>
-
-<div class="film-clip">
-
-![](https://www.youtube.com/watch?v=fnkewg_4NJ4)
-
-<p class="clip-credit"><strong>Bear Hug Defense to Rear Clinch Takedown</strong> · 0:48 · <a href="https://www.youtube.com/watch?v=fnkewg_4NJ4" rel="noopener">Watch on YouTube</a></p>
 
 </div>
 

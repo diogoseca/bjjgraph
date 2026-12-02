@@ -166,16 +166,6 @@ description: "Defend the heel hook from Cross Ashi-Garami with recognition cues,
       "embedUrl": "https://www.youtube.com/embed/tEVblVHqoec?start=5",
       "url": "https://www.youtube.com/watch?v=tEVblVHqoec",
       "duration": "PT85S"
-    },
-    {
-      "@type": "VideoObject",
-      "position": 2,
-      "name": "Defend \u0026 Escape Inside Heel Hook from 411",
-      "description": "Heel Hook from Cross Ashi-Garami (Defender) film study: Defend \u0026 Escape Inside Heel Hook from 411.",
-      "thumbnailUrl": "https://i.ytimg.com/vi/6SlL8AqBvC8/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/6SlL8AqBvC8",
-      "url": "https://www.youtube.com/watch?v=6SlL8AqBvC8",
-      "duration": "PT205S"
     }
   ]
 }
@@ -207,14 +197,6 @@ Defending the heel hook from Cross Ashi-Garami demands immediate recognition of 
 ![](https://www.youtube.com/watch?v=tEVblVHqoec&start=5)
 
 <p class="clip-credit"><strong>Cross Ashi Escape Basics: Turn Out to Spin</strong> · 1:25 · <a href="https://www.youtube.com/watch?v=tEVblVHqoec&t=5s" rel="noopener">Watch on YouTube from 0:05</a></p>
-
-</div>
-
-<div class="film-clip">
-
-![](https://www.youtube.com/watch?v=6SlL8AqBvC8)
-
-<p class="clip-credit"><strong>Defend &amp; Escape Inside Heel Hook from 411</strong> · 3:25 · <a href="https://www.youtube.com/watch?v=6SlL8AqBvC8" rel="noopener">Watch on YouTube</a></p>
 
 </div>
 
