@@ -49,11 +49,7 @@ test("a card answered late in Practice comes back after his late rule's interval
   await j.clickByMouse(".ng-logo", "open the drawer");
   await j.clickByMouse('[data-explore-stats] [data-b="due"]', "open Practice");
   await expect(page.locator("[data-practice-page]")).toHaveCount(1);
-  const start = page.locator("[data-master-start]");
-  if (await start.count()) {
-    await expect.poll(() => start.isEnabled(), { timeout: 10_000 }).toBe(true);
-    await j.clickByMouse("[data-master-start]", "Master the game's button");
-  }
+  await j.startMaster();   // PUX1: the page opens on its first card by itself once the plan is in; before it, its button
   await expect(page.locator("[data-mini-q]:visible"), "the due card is asked").toHaveCount(1);
   await expect(page.locator("[data-mini-q]:visible")).toContainText(plant.q.slice(0, 20));
   await j.clickByMouse("[data-master-bar] [data-mini-reveal]", "reveal the answer");

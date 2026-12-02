@@ -25,6 +25,10 @@ test.beforeAll(async ({ request }) => {
 });
 
 async function hit(page: Page, target: Locator, touch: boolean) {
+  // PUX1: while a card is open the list (the session's details with it) waits behind ≡ in the navigation; a target of the
+  // list not on screen then is reached the way a player reaches it, ≡ first
+  const dock = page.locator("[data-master-dock]");
+  if (await dock.isVisible() && !(await target.isVisible())) await hit(page, page.locator("[data-master-list]"), touch);
   await expect(target).toBeVisible(); await expect(target).toBeEnabled();
   await target.scrollIntoViewIfNeeded();
   const point = await target.evaluate((element: HTMLElement) => {

@@ -372,6 +372,7 @@ test("the maintenance surfaces: every due figure is the CARD count, and the sess
   // card once, one row per deck) and that every figure it prints is that CARD count.
   release();
   await expect.poll(() => page.evaluate(() => (window as any).__neural._session?.plan?.order || null), { message: "the worth plan lands", timeout: 30_000 }).toBe("worth");
+  await j.masterList();   // PUX1: the page opens on its first card once the plan lands; the fold is on the list, behind ≡
   await page.locator("[data-practice-details] > summary").click();
   await expect(page.locator('[data-session-section="Practice"]')).toBeVisible();
   const plan = await page.evaluate(() => {

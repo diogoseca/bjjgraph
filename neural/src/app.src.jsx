@@ -1018,9 +1018,47 @@ class Component extends DCLogic {
       this.setDeckOpen(false);
       if (held) { this._lookAutoPaused = true; this.fx("look_held", {}); }
     }
+    // "Show on the map" keeps its own, wider framing (`locateNode`), not the look's (PUX1): on a phone a pair's two halves
+    // are drawn on one pixel at this zoom, and the press after a look is decided by the name (T7, L3-R1/R2, pinned by
+    // last-rolls-places.spec.ts); it shares the look's state, `_shown`, as before
     this.locateNode(i); this.holdCamera();
     this._shown = { i, t: this._camHoldTarget, rid, phone: this.isMobile() };   // `rid`: the Last rolls row it was shown from (S1-R1, `_shownNode`); `phone`: begun on a phone (S2-R1)
   }
+  /**
+   * ONE NODE IN FOCUS, WITHOUT ITS ARTICLE (PUX1; the owner, 1 Dec 2026: "whatever technique is open, just not with the article,
+   * which is equivalent to navigating the graph and hovering it"). The question "show this node on the map" had FOUR answers
+   * (CLAUDE.md §6.5): select (`rollFromPosition`: the roll framing, named, its hand ringed), hover (a name for 0.5 s and
+   * nothing else), a Practice card (`locateNode`: a wider framing, a flare, no name) and "Show on the map" (`locateNode`, the
+   * 7 s hold, the name, the light). Now a Practice card and a settled hover come HERE, and select frames through the same
+   * call: the camera at select's own framing (`rollCamTarget`, the zoom you get by pressing the orb), the
+   * flare, and `_shown`, which names it on the map and lights its pair and every move it deals while the game is held
+   * (`_lightOf`). "Show on the map" shares `_shown` and keeps its wider framing (`_showPlace`, why there).
+   * It never stages, never opens the article, never touches the roll, the hand or the session.
+   * `by`: 1 a Practice card being asked (lives while the
+   * session's page is shown), 2 a settled hover (master-list.src.js, `ngHoverLook`, which owns its rules).
+   * IT TAKES NO HOLD (PUX1-R1, the reader of PR #494, finding 2): it owns the camera the way an open cloze does, only WHILE THE
+   * GAME IS HELD (updateCamera's one "no automatic retarget" line; `_shownRow` reads `paused`), so the roll resuming is its end
+   * by construction, and nothing is left to release (§6.5, a single slot with many writers: the first cut took the 7 s lease, the
+   * roll resumed under it with the camera still held 4.3 s off its focus, a hovered node stayed named and lit after Esc, and
+   * on a page arrival the staged board's follow-cam took the camera back after 7 s while the card's node stayed lit off screen).
+   * It ends at a pan, a pinch, the wheel or any other flight (`releaseCamera`), and, read every frame (`_shownRow`, through
+   * `_lightOf`), the game resuming or its card or hover ending. NOT an orb the ruleset does not draw (finding 5, `rsAllowsIdx`, as `_czAt` and
+   * `_sessionNodes` ask): a no-gi card on such a deck frames nothing and names nothing, and a look still on screen goes with
+   * the card it belonged to. Under reduced motion it is put there at once, as `_pullBack` and `_chainFrame` do (finding 6).
+   * `rid`: the Last rolls row it was shown from (S1-R1, `_shownNode`); `phone`: begun on a phone (S2-R1).
+   */
+  _lookAt(i, by, rid) {
+    const n = this.nodes[i];
+    if (!n || !this.rsAllowsIdx(i)) { if (this._shown?.by) this._shown = null; return; }
+    this.releaseCamera(); this._retireCamOpen(); this._camOpenManual = false;
+    this.camTarget = this.rollCamTarget(this.pairMid(n), false, i); this.lastInteract = this.now; this.flare(i);
+    this._reducedMotion() && Object.assign(this.cam, this.camTarget, { lvw: Math.log(this.camTarget.vw) });
+    this._shown = { i, rid, phone: this.isMobile(), by };
+  }
+  // A Practice card's look, on the SIDE it asks about: a deck key names both halves of a position to one hub (`nodeForKey`),
+  // and "Open Guard|Bottom" lit and named the top half (the first frames, 1 Dec); `_seatMember`, as the cloze's look does.
+  // One answer for the card's opener and the hover's way back to the card (`ngHoverLook`)
+  _cardLook(k) { const i = this.nodeForKey(k); if (i >= 0) this._lookAt(this._seatMember(i, k.endsWith("|Bottom") ? "bottom" : "top"), 1); }
   // THE PLACE "SHOW ON THE MAP" SHOWED, NAMED ON THE MAP the way a node under the pointer is (`draw()`'s hover label reads this
   // when nothing is under the pointer). No lifters of its own to forget (§6.5): it lasts exactly as long as what it rides,
   // the look's hold on a phone (`_lookAutoPaused`: however long the player looks) and the camera's lease ON THIS FLIGHT
@@ -1040,11 +1078,15 @@ class Component extends DCLogic {
   // beside the map, so shutting it is leaving Last rolls; a phone's look IS the drawer shut, and it keeps its look.
   _shownNode() {
     const s = this._shown;
-    return s && (this._lookAutoPaused || (this.camHeld() && this._camHoldTarget === s.t)) && this._shownRow(s) ? this.nodes[s.i] || null : (this._shown = null);
+    return s && (this._lookAutoPaused || s.by || (this.camHeld() && this._camHoldTarget === s.t)) && this._shownRow(s) ? this.nodes[s.i] || null : (this._shown = null);
   }
   // (A LOOK BEGUN ON A PHONE keeps its place whatever the width, S2-R1, ruling 3: turned to 844x390 a phone stopped counting
   // as one, its look's drawer is shut, and the show was dropped for good; dev kept it lit at all three sizes)
-  _shownRow(s) { return s.rid == null || ((s.phone || this.deckShown) && this._viewMode === "history" && !this._paneStudyActive() && this._openRow === s.rid); }
+  // (PUX1: a Practice card's look lives while its card is the open ask: its page shown, not the list, no cloze over it, which
+  // the map shows its own way, `_czAt` (the first cut kept it through ≡ and a cloze, and the map went on naming the card's
+  // node over the cloze's place); a hover's by its own rules, `ngHoverLook`; both only while the game is held and no cloze
+  // holds the map (PUX1-R1, finding 2: `_lookAt` takes no hold, so this is what ends them when the roll resumes)
+  _shownRow(s) { return s.by ? this.paused && !this._czAt() && (s.by > 1 || (this._sessionInline() && !this._session.list && this._session.czOpen == null)) : s.rid == null || ((s.phone || this.deckShown) && this._viewMode === "history" && !this._paneStudyActive() && this._openRow === s.rid); }
   /**
    * THE LIGHT (L2b S1, v1.295.0): what "Show on the map" shows, lit. Until now the map NAMED the shown place and lit
    * nothing, so the name was tied to its orb by nothing at a glance (L3 ruling, v1.293.0: "names, does not yet LIGHT").
@@ -2530,7 +2572,10 @@ class Component extends DCLogic {
   /** `amp` scales the bloom this node gets; the places the roll STOPS pass ARRIVE_BLOOM. */
   // `trail` (v1.275.0): one of MANY lit together (a path, a cascade, a wide replay beat, the ripple): its name is best effort.
   // Without it the node is the one the player was sent to or shown, and the map names it as acted on (`draw()`, LIT NODES).
-  flare(idx, amp, trail) { const n = this.nodes[idx]; if (n) { n.lit = this.now; n.litK = amp || 1; n.litT = !!trail; } }
+  // (`|| 0`, PUX1: a flare before the frame clock's first frame wrote `undefined`, and the arrival bloom's age, `now - lit`, then
+  // stayed NaN, never past 1.9 s, so every draw threw at `createRadialGradient` from then on: met by a Practice card opened on
+  // arrival in test mode, where frames run only when pumped; in production a flare before the first rAF frame does the same)
+  flare(idx, amp, trail) { const n = this.nodes[idx]; if (n) { n.lit = this.now || 0; n.litK = amp || 1; n.litT = !!trail; } }
   /**
    * WHERE THE PULSE IS, IN THE COORDINATES IT IS DRAWN IN (v1.129.7).
    *
@@ -7321,7 +7366,8 @@ class Component extends DCLogic {
     return (this.now || 0) < this._camHoldUntil;
   }
   /** The user took the camera (pan/pinch/wheel) or asked to go elsewhere: drop the lease. */
-  releaseCamera() { this._camHoldUntil = null; this._camHoldTarget = null; this._calmCatchUntil = null; if (this._execution) { this._execution.camera = false; this._execution.calmHeld = false; } }
+  // (PUX1: and ends a look that outlives the hold, `_lookAt`: the camera released is the look let go)
+  releaseCamera() { this._camHoldUntil = null; this._camHoldTarget = null; this._calmCatchUntil = null; if (this._shown?.by) this._shown = null; if (this._execution) { this._execution.camera = false; this._execution.calmHeld = false; } }
   // A CALM READING CATCH'S LEASE WINDOW (D-318 + DEVMV31-CAM, CI 48be3a910): the map's catch lease
   // timing without a captured target. Writer: the calm-arrival defense branch. Lifters: its own
   // expiry (camHoldSec of the frame clock), releaseCamera() (every deliberate camera or navigation
@@ -7387,7 +7433,9 @@ class Component extends DCLogic {
   // (`renderRewardsShelf`). A deck or a checkpoint over it, or another study surface: that is left first, as the Path's
   // door did (`openPane` → `_exitStudyTo`).
   openCorridor() {
-    if (this.deckShown && this._practiceInDrawer()) { if (this._session.belts) this._masterBelts(this._session, true); this._practiceCorridor(); return; }
+    // in place: the list first when a card is open (PUX1-R1, finding 3: its shelf waits behind ≡, and a door, "View Collection"
+    // on a reward card, unfolded a shelf nobody could see)
+    if (this.deckShown && this._practiceInDrawer()) { const s = this._session; if (!s.list) this._masterList(s); if (s.belts) this._masterBelts(s, true); this._practiceCorridor(); return; }
     if (this._paneStudyActive()) this._exitStudyTo("explore");
     // ITS OWN SURFACE (PATH-R1, ruling 2, the reader of #430 finding 2): `neural_practice_opened` with surface "practice"
     // stays what it was, a deliberate opening by Master the game's own row or badge. A corridor door (View Collection, an
@@ -7870,6 +7918,9 @@ class Component extends DCLogic {
     // opens a position in place on its first ask; only then the button becomes the slim line (the open card's heading and
     // the day's count, today's two lines) and the navigation shows in the drawer's pinned foot, in thumb reach on a phone.
     // The rows, their words and the button's are master-list.src.js's (deferred); `_masterPaint` paints them.
+    // PUX1 (owner, 1 Dec 2026): THE PAGE OPENS ON THAT FIRST CARD BY ITSELF once the plan is in (`ngMasterPaint`, deferred: the
+    // press without the press), the belt on top, ONLY THE NEXT ASK peeking under the card, and the list above behind ≡ in the
+    // foot (`ngMasterCard` hides it, `data-master-card`); every capability of the list is still on it (the report's inventory).
     list.innerHTML = '<div data-master-top="1"><div class="ng-dr-rank" data-belt-row="1"></div></div><div data-master-cta="1" class="ng-mcta"></div>' +
       '<div data-master-slim="1" class="ng-mslim"><div data-practice-section="1"></div><div data-plan-goal="1" style="display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 10px;font-size:11.5px;font-weight:600"><span data-plan-goal-progress="1" aria-live="polite" style="color:#9ab0e0;white-space:nowrap"></span><span data-practice-goal="1"></span></div></div>' +
       '<div data-master-ask="1"><section data-session="1" class="ng-practice-cards"></section><div data-practice-keys="1"></div><div data-practice-end="1"><div></div></div></div>' +
@@ -7984,10 +8035,11 @@ class Component extends DCLogic {
   _masterBelts(s, open) {
     s.beltsOpen = open; s.corridor.hidden = !open; s.belts.setAttribute("aria-expanded", String(open));
   }
-  // as it opens (`s.list`) the belt and the button; after the press the slim line, the open card and the navigation
+  // the list (`s.list`: ≡, or no card to open) the belt and the button; with a card open the belt (PUX1), the slim line, the open
+  // card and the navigation
   _masterMode(s) {
     const L = !!s.list;
-    s.top.hidden = s.cta.hidden = !L; s.slim.hidden = s.ask.hidden = L;
+    s.cta.hidden = !L; s.slim.hidden = s.ask.hidden = L;   // the belt (`s.top`) stays at the top with a card open too (PUX1)
     if (L) for (const r of s.rowEls ? s.rowEls.values() : []) r.removeAttribute("data-on");   // as it opens nothing is open
     const foot = this.drillFootRef.current; if (!foot) return;
     if (L) foot.style.display = "none";
@@ -8143,7 +8195,7 @@ class Component extends DCLogic {
     // reader's finding 4; Esc and the drawer's own exits already clear it)
     if (this._mc && this._mc.surface === "practice") { this._mc.spent = true; this._mc = null; }
     this._openRow = this._focusRow = null;
-    s.list = true; this._masterMode(s); this._masterPaint(s);
+    s.list = true; s.auto = 2; this._masterMode(s); this._masterPaint(s);   // ≡ is the list, never a card again (PUX1-R1, finding 1)
     const l = this.drillListRef.current; if (l) l.scrollTop = 0;
     this._askBeltRow();
   }
@@ -8157,6 +8209,7 @@ class Component extends DCLogic {
    * technique" and "Next technique" are no longer buttons of their own. Pinned by master-list.spec.ts ("one Reveal on the page").
    */
   _masterDock(s) {
+    this._gameplanRuntime?.ngMasterCard?.(this, s);   // the page's card state and the next ask's peek (PUX1, master-list.src.js)
     if (!s.dock || s.list || !this._practiceInDrawer() || s.czOpen != null) return;   // never a card of another surface (Last rolls' own); an open cloze draws its own bar (L2)
     const bar = s.dock.lastChild, w = this._openMini && this._openMini.el && this._openMini.el.querySelector("[data-mini-deck]");
     const mr = w && w.querySelector(".mr");
@@ -8205,6 +8258,9 @@ class Component extends DCLogic {
     if (!this._practiceInDrawer() || !this._session) this.openPlanSession("due", undefined, surface || "place");
     if (owed && this._session && owed.origin) this._session.origin = owed.origin;
     const s = this._session;
+    // a door that names its place opens that place, never today's first one first (PUX1, `ngMasterPaint`): 2 = spent, which the
+    // card-first's own run reads (PUX1-R1, finding 4: `openPlanSession` paints at once and had already queued it)
+    if (s) s.auto = 2;
     this._ensureGameplanRuntime().then(() => this._afterPress(() => {
       // given up only for a reason, and said (§6.6): another call or the player's own move came first
       if (this._session !== s || !this._sessionInline()) { this.fx("master_at_dropped", { deckKey, why: this._session !== s ? "replaced" : "shut" }); return; }
@@ -8413,7 +8469,8 @@ class Component extends DCLogic {
         this._masterPlace(s);
         detail.tabIndex = -1; detail.focus({ preventScroll: true }); this._paintPractice(s);
       }
-      const ni = this.nodeForKey(key); if (ni >= 0) this.locateNode(ni);   // the graph follows the queue
+      // the graph follows the queue; Master the game's card is the one look (PUX1, `_cardLook`)
+      if (s.practice) this._cardLook(key); else { const ni = this.nodeForKey(key); if (ni >= 0) this.locateNode(ni); }
     };
     // Practice shows one row, so collapsing it would take its own title away: there it only ever opens.
     r.addEventListener("click", () => { if (detail.style.display === "none") { s.moved = true; open(); this._scrollFocusedDeck(); } else if (!s.practice) closeSelf(); });
@@ -24043,6 +24100,9 @@ class Component extends DCLogic {
           this.camTarget = { ...h };
           this._camHoldUntil = this.now + this.camHoldSec;
           tgt = null;
+        } else if (this._shown?.by && this._shownNode()) {
+          // …and a card's look asked for during it (PUX1-R1: the look takes no lease, so the intro's frames overwrote its flight)
+          const n = this.nodes[this._shown.i]; this.camTarget = this.rollCamTarget(this.pairMid(n), false, n.idx); tgt = null;
         }
         // A URL ARRIVAL SETS THE BOARD AND HOLDS THE CLOCK — it never starts a roll (v1.114.2).
         // Deliberately NOT `stageRollAt`: that fires `roll_staged`, which is the White objective
@@ -24119,7 +24179,9 @@ class Component extends DCLogic {
     // flight the user asked for never happens. See holdCamera().
     // …and an open cloze's place (S2, `_czAt`), ONLY WHILE THE GAME IS HELD (S2-R1, the reader's finding 1: on a computer a
     // move can be played from the hand beside the open drawer, and the hold kept the follow-cam off the running roll)
-    if (this.introDone && (this.camHeld() || this._conceptId || (this.paused && this._czAt()))) tgt = null;
+    // …and a card's or a settled hover's look (`_lookAt`, PUX1-R1), likewise only while the game is held: a staged board's
+    // follow-cam took the camera back from a card's node while it stayed lit (the reader of PR #494, finding 2c)
+    if (this.introDone && (this.camHeld() || this._conceptId || (this.paused && (this._czAt() || this._shown?.by && this._shownNode())))) tgt = null;
     // a held cloze's place framed again when the view changes size (S2-R1, finding 6; `ngClozeFrame`): read a frame at a time
     if (this.paused && this._czAt()) {
       const R = this._viewRect(), k = [this.W, this.H, R.left, R.top, R.width, R.height].map((v) => Math.round(v)).join();
@@ -24459,6 +24521,7 @@ class Component extends DCLogic {
         this.updateRipples();
         this.updateUiShift(dt);
         this._czLookSync();   // a cloze's look that ended by no lifter hands the clock back (S3-R1)
+        if (this.paused) this._gameplanRuntime?.ngHoverLook?.(this);   // a hover that settles is the look (PUX1, master-list.src.js)
         // camera runs on the REAL clock — pausing the sim must not freeze the tween
         // (the prezi flight into a dossier happens while the roll is auto-paused)
         this.updateCamera(dt);
