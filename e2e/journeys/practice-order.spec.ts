@@ -555,7 +555,17 @@ for (const touch of [true, false]) {
       // re-take leaves the list's scroll where it was). K7a (16 px of inline padding on the list at a paint after `guardSettled`)
       // was INERT: an `!important` rule holds the list's padding-top, so nothing moved (see the control below); K7e, the same
       // with `important`, is its working form: red at both sizes, at "has not moved"
-      const cardTop = () => page.evaluate((o) => { const d = document.querySelector(o + " [data-mini-deck]") as HTMLElement | null; return d ? Math.round(d.getBoundingClientRect().top * 10) / 10 : null }, open)
+      // READ AT REST (PO515, dev's e2e-full run 46797592107: "Expected 210.8, Received 210.7"). The card arrives with its own
+      // entrance, `ngCardIn` (app.src.jsx: translateY 8 px → 0 over 0.26 s of the page's real clock, eased), and this first read
+      // came as soon as its answers were on screen. Measured, unrounded, 50 runs at 1x: the read AFTER the re-take was the rest
+      // position (210.671875) in 50 of 50; the read BEFORE it was the rest position in 31, still in the slide's tail in 16
+      // (0.002 to 0.08 px off) and mid-slide in 3 (4.4 to 6.1 px); only the card's own top differed (no height above it, the
+      // list's top, scroll or height). Under CPU 4x 50 of 50 and on touch 30 of 30 read the rest position both times. So the
+      // re-take moved nothing: the first read caught the card arriving. It waits for the card's own animations to finish.
+      const cardTop = () => page.evaluate((o) => { const d = document.querySelector(o + " [data-mini-deck]") as HTMLElement | null; return d ? d.getBoundingClientRect().top : null }, open)
+      const settled = await page.evaluate((o) => { const d = document.querySelector(o + " [data-mini-deck]") as HTMLElement | null
+        return d ? Promise.all(d.getAnimations().map((x) => x.finished)).then(() => d.getAnimations().every((x) => x.playState === "finished")) : false }, open)
+      expect(settled, "premise: the open card has finished arriving (its own entrance animation)").toBe(true)
       const topBefore = await cardTop()
       // the touch: an answer picked (on a multiple-choice card a pick is the touch; Reveal was, under Recall)
       if (touched) await press(page, open + ' [data-practice-mc-opt="0"]', "answer A", touch)
@@ -586,7 +596,9 @@ for (const touch of [true, false]) {
         expect(cardIn, "the open card is on the page").not.toBeNull()
         expect(cardIn, "laid out again in place, not faded in").not.toContain("ngCardIn")
         expect(topBefore, "premise: the open card stood on screen").not.toBeNull()
-        expect(await cardTop(), "and it has not moved: its top where it was before the plan was taken again").toBe(topBefore)
+        // unrounded, within half a pixel: the claim is a move a player can see (a row's height; the control below is 16 px), and
+        // a tenth-rounded value turned a 0.08 px easing tail into a "move" (PO515)
+        expect(Math.abs((await cardTop())! - topBefore!), "and it has not moved: its top where it was before the plan was taken again").toBeLessThan(0.5)
         // …and that check can see a move (the reader's control for K7a, PUX1-R2): the list's top padding 16 px more, the card
         // goes with it. (`!important`: a rule of the list's own holds its padding-top at 10 px, so an inline padding is never
         // applied; that is why K7a's mutant, an inline 16 px, moved nothing: the mutant was inert, not this check blind)
