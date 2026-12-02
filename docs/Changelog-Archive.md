@@ -24024,3 +24024,23 @@ a resting mouse had flown the camera off the page's own position (Mount under th
 pan or one wheel notch ending a card's look (`releaseCamera`) is pinned (R2-2). The K7a mystery: an `!important` rule
 holds the list's padding-top, so the mutant's inline padding never applied; the inert mutant, not a blind check. The
 control inside "has not moved" now shifts the list with `important`, and so does K7e, red at both sizes.
+
+## v1.353.1 — One key for flowScore's cache, read by the study inputs too: "Compare practice choices → Next roll" under My weak spots finds its ranking (fix-study-weak-key; #498's reader, 2 Dec 2026)
+
+**The fault.** `game-study-inputs.src.js` built the FLOW cache key itself, with 5 segments (`stage/flow/λ/day/giMode`).
+`flowScore()` has written 6 since v1.208.0 (`…/gi|nogi/start`). So with the next-roll start set to My weak spots, a study
+request for "Next roll, same length and opponent strength" never found the ranking the controls had just computed. It stopped
+with `weak-start-ranking-not-captured`, so no comparison came back. The unit fixture hand-wrote
+the same 5-segment key, so the specs stayed green. Found by #498's independent reader.
+
+**The change.**
+- `_flowScoreKey()` on the app is the one builder of the key; `flowScore()` uses it.
+- The study inputs read `view._flowScoreKey()`. The view is `Object.create(app)` and overrides none of the key's inputs.
+
+**Tests and mutants.** `tests/game_study_inputs.test.mjs` fills the cache through the app's own `flowScore()` (`cacheRanking`),
+never a hand-written key. A new test: the weak start reads the ranking under the key the app wrote, and refuses it, by name,
+once an answer moves the key. It runs in gi only, because the fixture builds the gi variant only. Mutant K1 (the 5-segment key
+back) turns 3 tests red. No journey drives the next-roll comparison at all (gameplan-study-live compares the current position only, and its header
+makes no next-roll claim), so the unit on the real app component is the pin.
+
+**Bytes.** Eager +20 B gzip against dev v1.352.0 (397,784 → 397,804). Deferred −81 B raw (game-study.js); its ceiling stays at 581,621 B.

@@ -41,6 +41,10 @@ function fixture({mode='next-roll-current-conditions',setting='random',fresh=fal
   const args=()=>({app,build,installation,profile:app.knowledgeProfile(),runtime:{residencyRevision:1,deckReady:Object.fromEntries(Object.keys(decks).map(k=>[k,true]))},requestId:'declared-study',revision:2});
   return{app,declaration,inputs,args,index};
 }
+// THE CACHE AS THE APP FILLS IT: the app's own flowScore() writes its key (the fixture has no FLOW kernel, so `out` is null), then
+// the ranking a kernel would have given is handed in. Until #498's reader the specs hand-wrote the study's 5-segment key, which
+// the app never writes (6 segments since v1.208.0), so the drift that broke "Compare practice choices → Next roll" stayed green
+function cacheRanking(f,out){f.app.flowScore();assert.ok(f.app._flowScoreCache&&f.app._flowScoreCache.k===f.app._flowScoreKey(),'the app cached under its own key');f.app._flowScoreCache.out=out;}
 function ready(f){const r=f.inputs.produceStarts(f.args());assert.equal(r.status,'ready',r.reason);return r;}
 function stateBefore(app){return JSON.stringify({keys:Object.keys(app),first:app._firstRollDone,returning:app._returning,owed:app._owedFirst,
   keyNode:app._keyNode?[...app._keyNode]:null,rs:app._rsOk?[...app._rsOk]:null,scoreW:app._scoreW,traffic:app._posTraffic,weak:app._lastWeakWindow,rig:app._rig,sharp:app._sharp,prep:app.prep});}
@@ -83,15 +87,22 @@ test('Standing keeps both actual seats and never spends first-impression flags',
   assert.ok(r.startSnapshots.every(x=>x.snapshot.nodeId.startsWith('standing-position')));assertLawDifferential(f,r);assert.equal(f.app._firstRollDone,false);
 });
 test('weak source window deduplicates seats, flips Defender and uses source cumulative FLOW gains',()=>{
-  const f=fixture({setting:'weak'});f.app._flowScoreCache={k:'1/2/0/5/gi',out:{ranked:[{deck:'Pass from Guard|Defender',tier:'leaking',gain:3},
-    {deck:'Mount|Top',tier:'leaking',gain:1},{deck:'Standing Position|Bottom',tier:'loose',gain:2}]}};
+  const f=fixture({setting:'weak'});cacheRanking(f,{ranked:[{deck:'Pass from Guard|Defender',tier:'leaking',gain:3},
+    {deck:'Mount|Top',tier:'leaking',gain:1},{deck:'Standing Position|Bottom',tier:'loose',gain:2}]});
   const a=f.args(),before=stateBefore(f.app),r=f.inputs.produceStarts(a);assert.equal(r.status,'ready',r.reason);assert.equal(r.startDistribution.length,3);
   assertLawDifferential(f,r);assert.ok(r.startSnapshots.some(x=>x.snapshot.nodeId==='guard/Bottom'&&x.snapshot.role==='bottom'));
   assert.equal(stateBefore(f.app),before);
 });
 test('weak missing authority is named; current cached cold fallback uses ordinary source draw',()=>{
   const f=fixture({setting:'weak'});assert.equal(f.inputs.produceStarts(f.args()).reason,'weak-start-ranking-not-captured');
-  f.app._flowScoreCache={k:'1/2/0/5/gi',out:null};const r=ready(f);assert.equal(r.startDistribution.length,6);assert.equal(r.provenance.sourceLaw.fallback,'weak-no-ranking');
+  cacheRanking(f,null);const r=ready(f);assert.equal(r.startDistribution.length,6);assert.equal(r.provenance.sourceLaw.fallback,'weak-no-ranking');
+});
+test('the weak start reads the ranking under the key the app itself wrote, and refuses a stale one',()=>{
+  const f=fixture({setting:'weak'});   // gi: the fixture builds the gi variant only
+  cacheRanking(f,{ranked:[{deck:'Mount|Top',tier:'leaking',gain:1},{deck:'Standing Position|Bottom',tier:'loose',gain:2}]});
+  const r=f.inputs.produceStarts(f.args());assert.equal(r.status,'ready',r.reason);assert.equal(r.provenance.sourceLaw.fallback??null,null,'no fallback');
+  f.app._stageVer++;   // an answer: the app's key moves, and the stale ranking is refused, by name
+  assert.equal(f.inputs.produceStarts(f.args()).reason,'weak-start-ranking-not-captured','a stale cache is not read');
 });
 test('current-position is one exact defense/challenge state and ignores future start RNG',()=>{
   const f=fixture({mode:'current-position'}),sub={id:'submission',idx:f.app.nodes.length,t:'Triangle',ty:'submissions',role:'attacker',fromRole:'top'};
