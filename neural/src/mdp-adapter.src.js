@@ -225,6 +225,22 @@ function ngMdpCreateGameAdapter(graph, profile, knowledge, runtime) {
     const result=table.outcomes.map((out, i) => ({ out, p: ngMdpDiv(weights[i], total) })).filter(r => r.p[0]);
     outcomeCache.set(cacheKey,result);return result;
   }
+  // THE OPPONENT'S MOVE AGAINST YOUR DEFENCE OF IT (DEF1): the game's draw (`opponentDefend`) through the one rule,
+  // knowledge-profile's ngKnowledgeOpponentWeights, with your defence read as an escape reads it (`bonusTotal`, at this
+  // state's arrival age). No defence is the cached `rows` path itself, so a player without the defending card gets the same
+  // rationals as before. Its own cache key carries the defence: two states of one solve differ by their arrival age.
+  function opponentRows(act, s) {
+    const key = K.ngKnowledgeOpponentDefenseKey(act), d = key ? bonusTotal(key, s.arrivalAge) : 0;
+    if (!(d > 0)) return rows(act, null, s);
+    const skew = K.ngKnowledgeSkew(s.combo), cacheKey = ngMdpStable([act.id, act.here == null ? null : act.here, 'opponent', skew, d]);
+    if (outcomeCache.has(cacheKey)) return outcomeCache.get(cacheKey);
+    const table = K.ngKnowledgeOpponentWeights(act, skew, d);
+    if (!table || !table.outcomes || !table.outcomes.length) return [{ p: ratOf(1), out: null }];
+    if (!(table.total > 0)) return [{ p: ratOf(1), out: table.outcomes[0] }];
+    const weights = table.weights.map(ngMdpRat), total = weights.reduce(ngMdpAdd, ratOf(0));
+    const result = table.outcomes.map((out, i) => ({ out, p: ngMdpDiv(weights[i], total) })).filter(r => r.p[0]);
+    outcomeCache.set(cacheKey, result); return result;
+  }
   function weightedRows(act,success,s,chance){
     const key=ngMdpStable([act.id,act.here==null?null:act.here,success,K.ngKnowledgeSkew(s.combo),chance]);
     if(!massCache.has(key)){
@@ -283,7 +299,7 @@ function ngMdpCreateGameAdapter(graph, profile, knowledge, runtime) {
   // probe weights it 1. One implementation for both, so a threat card and the game cannot disagree.
   function opponentPositionalRows(s, a, weight, request) {
     const out = [], act = actAt(a.techniqueId, canonical(s.nodeId, flip(s.role)));
-    for (const row of rows(act, null, s)) {
+    for (const row of opponentRows(act, s)) {
       const r = destination(row.out), dest = r.terminal ? s.nodeId : r.nodeId || a.destinationId || s.nodeId;
       const target = node(dest), caught = sub(target);
       const role = caught ? flip(caught.fromRole) : r.role ? flip(r.role) : act.fallbackRole ? flip(act.fallbackRole) : s.role;

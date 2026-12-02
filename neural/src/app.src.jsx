@@ -16652,8 +16652,10 @@ class Component extends DCLogic {
     if (!opt.threat) return opt.action === "escape" ? this.escapeChance(opt) : this.moveChance(opt.node);
     // Opponent previews show the authored base, not our practice bonuses. An escape has
     // no independently calibrated rate: its base is the complement of the current finish.
+    // DEF1: his positional move shows the rate your defence of it leaves him, the rule his draw uses.
     const base = this.calSuccess(this.submissionNode(opt.node) || opt.node);
-    return base == null ? null : opt.action === "escape" ? 1 - base : base;
+    if (base == null) return null;
+    return opt.action === "escape" ? 1 - base : ngKnowledgeOpponentSuccess(base, this._opponentDefense(opt.node));
   }
   choiceOddsColor(pct, threat) {
     return pct >= 60 ? (threat ? "#e8956b" : "#7ee0a8") : pct >= 38 ? "#cbd24e" : (threat ? "#7ee0a8" : "#e8956b");
@@ -22743,9 +22745,11 @@ class Component extends DCLogic {
   // restricts the table to that branch's rows and renormalises INSIDE it, which is exactly the
   // conditional the authored weights state. Omitted (`opponentDefend`'s destination draw) = the
   // whole table, byte-identical to before. Exactly ONE `rng("outcome")` draw either way.
-  drawOutcome(act, branch) {
+  // `defense` (DEF1): the opponent's move against your defence of it, `_opponentDefense`. Through the one rule the solver
+  // reads (knowledge-profile's ngKnowledgeOpponentWeights); 0, or a branch given, is the table above, unchanged.
+  drawOutcome(act, branch, defense) {
     const sk = this.momentumSkew();
-    const table = ngKnowledgeOutcomeWeights(act, branch, sk);
+    const table = branch == null && defense > 0 ? ngKnowledgeOpponentWeights(act, sk, defense) : ngKnowledgeOutcomeWeights(act, branch, sk);
     const chosen = ngKnowledgePickOutcome(table, table.drawRequired ? this.rng("outcome") : 0);
     if (table.drawRequired && sk > 0 && chosen.result !== "success") this.fx("outcome_skewed", { skew: sk, result: chosen.result });
     return chosen;
@@ -23071,6 +23075,9 @@ class Component extends DCLogic {
   }
 
   defendKeyFor(subNode) { return subNode.t + "|Defender"; } // full name, matches the emitted Defender deck key
+  // YOUR DEFENCE OF THE OPPONENT'S POSITIONAL MOVE (DEF1, the owner's U246 b): its Defender deck read as an escape reads one
+  // (`stateBonus`: mastery plus sharpness), 0 for a finish (its defence is the escape) and for a move with no such deck.
+  _opponentDefense(act) { const key = ngKnowledgeOpponentDefenseKey(act); return key ? this.stateBonus(key) : 0; }
   _catchProvenance() {
     return { journey: this._journeyId, from: this.currentPos, active: !!this._rollActed };
   }
@@ -23341,7 +23348,7 @@ class Component extends DCLogic {
     this.fx("opponent_move", { technique: defNode.t, idx: def });
     // calibrated destination: draw from the move's own cal.outcomes (encodes the miss distribution),
     // fall back to the legacy resultPos heuristic when the node is uncalibrated.
-    const draw = this.drawOutcome(defNode);
+    const draw = this.drawOutcome(defNode, null, this._opponentDefense(defNode));   // DEF1: your defence of his move
     let intendDest, opponentDestinationRole = null;
     if (draw) { const rr = this.resolveOutcomeTo(draw.to); opponentDestinationRole = rr.role; intendDest = rr.terminal ? this.currentPos : (rr.idx >= 0 ? rr.idx : this.resultPos(def, this.currentPos)); }
     else { intendDest = this.resultPos(def, this.currentPos); }

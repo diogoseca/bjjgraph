@@ -271,6 +271,17 @@ for (const key of Object.keys(GAMES)) {
     assert.ok(jsOrder.slice(0, 10).every((d) => d.endsWith("|Top") || d.endsWith("|Bottom") || inBand(d)),
       "the ten highest-value decks are positions (a technique only from inside the near-tie band at the cut)");
     // magnitudes, deck by deck and in aggregate
+    // ONE NAMED ROUNDING GAP ABOVE THE WORST BOUND (DEF1), named rather than the bound raised for every deck. Your defence of
+    // his Knee Shield Retention is a HAIR-WIDTH deck: its gradient is the difference of his success and his miss, nearly equal
+    // for you, so the wire's whole-percent attempt shares (the move this header names, 1.408% of half-guard/bottom shipped as
+    // 1%) move it 70%: py -1.287e-4, js -2.193e-4, and the Python kernel with ONLY its shares rounded to whole percents gives
+    // -2.193e-4 (and Belly Down Armbar's 1.282e-3, Open Guard to Deep Half's -1.724e-4, the next two, exactly). It still counts
+    // in the band and the L1 gap below, and it must still BE a gap of the same sign, or this fails and the row goes.
+    const ROUNDED = { nogi: ["Knee Shield Retention|Defender"] }[key] || [];
+    for (const d of ROUNDED) {
+      const p = ref.py.get(d), j = run.grad[k.deckIdx.get(d)];
+      assert.ok(p < 0 === j < 0 && Math.abs(j - p) / Math.abs(p) >= g.worst, `${d}: named as a rounding gap, but py ${p} and js ${j} are not one`);
+    }
     let n = 0, ok = 0, worst = 0, worstDeck = "", l1 = 0, l1d = 0;
     for (const d of k.deckKeys) {
       const p = ref.py.get(d), j = run.grad[k.deckIdx.get(d)];
@@ -279,7 +290,7 @@ for (const key of Object.keys(GAMES)) {
       n++;
       const r = Math.abs(j - p) / Math.abs(p);
       if (r <= 0.05) ok++;
-      if (r > worst) { worst = r; worstDeck = d; }
+      if (r > worst && !ROUNDED.includes(d)) { worst = r; worstDeck = d; }
     }
     assert.ok(n > 900, `positive coverage: ${n} decks compared`);
     assert.ok(ok / n >= g.band, `${((ok / n) * 100).toFixed(1)}% within 5% (floor ${g.band * 100}%)`);
@@ -310,7 +321,11 @@ for (const key of Object.keys(GAMES)) {
     const pyNeg = ref.decks.filter((d) => ref.py.get(d) < -1e-12 && !nil(d)).sort();
     // Measured at v1.212.0: 0 decks in the band in three games, 10 of 1,560 in gi/standing (2 of them
     // negative on one side: Vaporizer|Bottom and the deck above). The cap is the measurement plus 2.
-    assert.ok(k.deckKeys.filter(nil).length <= 12, `${k.deckKeys.filter(nil).length} decks in the zero band`);
+    // DEF1 (your defence of every move of his): from Standing, the defending decks of moves far from where the roll starts
+    // join the band. Measured: 0 and 0 from Anywhere, 36 in no-gi/standing (27 Defender), 59 in gi/standing (47 Defender).
+    // So the cap is per game now, each its measurement plus 2, tighter than 12 from Anywhere.
+    const BAND = { nogi: 2, gi: 2, "nogi/standing": 38, "gi/standing": 61 }[key];
+    assert.ok(k.deckKeys.filter(nil).length <= BAND, `${k.deckKeys.filter(nil).length} decks in the zero band (cap ${BAND})`);
     assert.deepEqual(jsNeg, pyNeg, "the decks whose drilling LOWERS the score are the reference's");
   });
 }
@@ -344,16 +359,20 @@ test("drilling can LOWER your score, and the negative set matches the reference 
   // more than the seat belt it is entered from and entering it stopped costing value.
   // v1.235.1 (owner N5 a): 18 -> 17 in both frames. `Kimura Switch|Attacker` LEFT with the withdrawn
   // move (it succeeded into Kimura Trap/Top, which has no finish); none joined.
+  // DEF1 (your defence of every move of his; the owner's U246 b): 19 -> 107 in no-gi, 16 -> 113 in gi. Every joiner is a
+  // |Defender deck of an opponent's move whose success leaves you better off than his miss, so defending it costs a hair;
+  // the three kimura-trap entries (Kimura from Crab Ride, Kimura from Back, Shoulder of Justice Kimura Setup) are the named
+  // ones, the rest by a hair. The owner sees the list (the PR's "For the owner"); no content changed.
   const jsNeg = K.deckKeys.filter((d, i) => RUN.grad[i] < -1e-12).sort();
   const pyNeg = NOGI.decks.filter((d) => PY.get(d) < -1e-12).sort();
-  assert.equal(jsNeg.length, 19, "21 decks backfire at lam 2 on a blank no-gi profile"); // census:negDecks
-  assert.deepEqual(jsNeg, pyNeg, "and they are the same 21");
+  assert.equal(jsNeg.length, 107, "107 decks backfire at lam 2 on a blank no-gi profile"); // census:negDecks
+  assert.deepEqual(jsNeg, pyNeg, "and they are the same 107");
   const gi = SOLVED.gi;
   const giNeg = gi.k.deckKeys.filter((d, i) => gi.run.grad[i] < -1e-12);
   // 22 since v1.210.0 (origin coherence): `De La Riva to Inverted Guard|Attacker` joined once 50-50 Entry
   // was listed at inverted-guard/bottom, its own origin, and inverted guard stopped being worth more than
   // the DLR it is entered from. Nothing left the set, and no-gi stayed at 24.
-  assert.equal(giNeg.length, 16, "21 decks backfire at lam 2 on a blank gi profile"); // census:negDecksGi
+  assert.equal(giNeg.length, 113, "113 decks backfire at lam 2 on a blank gi profile"); // census:negDecksGi
   // N4's approved Invisible Collar correction gives Bottom its attacks (restructure-numbers-n4.md
   // 335–345, 788–820, 854–860). D-431 follow-up preserves the sign claim on that new premise:
   // these two entries now help. D-366's exact N4 New York|Bottom gradient is +0.00282975265428865064,
@@ -650,9 +669,13 @@ test("6b: the two rulesets rank differently where they must", () => {
   // the gi-only decks: dealt only in gi (lapel and sleeve guards, collar chokes). Before v1.209.0
   // none of them existed in a gi player's kernel, so none could ever be recommended.
   const giOnly = KG.deckKeys.filter((d) => !inNogi.has(d));
-  const scored = giOnly.filter((d) => gi.run.grad[KG.deckIdx.get(d)] > 0);
+  const scored = giOnly.filter((d) => gi.run.grad[KG.deckIdx.get(d)] !== 0);
   assert.ok(giOnly.length >= 100, `gi-only decks: ${giOnly.length}`);
   assert.equal(scored.length, giOnly.length, "every gi-only deck carries value in the gi game");
+  // DEF1: your defence of a move of his whose success leaves you better off than his miss is worth a hair LESS than nothing
+  // (the owner's list in the PR), so a few gi-only decks are negative now. Only Defender decks may be, and only those.
+  const below = giOnly.filter((d) => gi.run.grad[KG.deckIdx.get(d)] < 0);
+  assert.ok(below.every((d) => d.endsWith("|Defender")), `a gi-only deck other than a defence lowers the score: ${below.filter((d) => !d.endsWith("|Defender"))}`);
   const giTop40 = [...KG.deckKeys].sort((a, b) => gi.run.grad[KG.deckIdx.get(b)] - gi.run.grad[KG.deckIdx.get(a)]).slice(0, 40);
   const giOnlyTop = giTop40.filter((d) => !inNogi.has(d));
   assert.ok(giOnlyTop.includes("Cross Collar Choke from Mount|Attacker"),

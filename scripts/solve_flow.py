@@ -73,6 +73,9 @@ P_LO, P_HI = 0.05, 0.95
 # authored rate LESS your mastery of that deck, never below 0.08 (the game's 0.92 escape ceiling) and never above the authored
 # rate: at mastery 0 every number is the one before v1.340.0. The JS kernel (neural/src/flow.src.js, NG_FLOW_DEF_LO) is the
 # same rule; tests/flow.test.mjs compares the two deck by deck.
+# AND OF HIS POSITIONAL MOVE (DEF1; the owner's U246 b): the game draws his sweep, pass or takedown at its rate less your
+# defence of it too (knowledge-profile.src.js ngKnowledgeOpponentWeights, the same floor), so every opponent move with both a
+# success and a miss registers its Defender deck. Same formula, mastery alone; its miss cells share the rest, as in the game.
 DEF_LO = 0.08
 
 
@@ -176,16 +179,27 @@ class Flow:
                 row.append(self._deck(k) if k else -1)
             self.tech_deck.append(row)
 
-        # YOUR DEFENCE (v1.340.0): the Defender deck of every finish the OPPONENT can go for at a priced state, registered where
-        # its drilling can move the finish (an authored rate above the floor): a deck that cannot move would be a registered
-        # deck with no gradient, which the coverage floor below rightly refuses
+        # YOUR DEFENCE (v1.340.0; every move since DEF1): the Defender deck of every move the OPPONENT can make at a priced state
+        # (a finish, or a move with both a success and a miss), registered where its drilling can move it (an authored rate
+        # above the floor): a deck that cannot move would be a registered deck with no gradient, which the coverage floor
+        # below rightly refuses. DEF1: and only where he moves -- at a state a move of yours leaves you at without the
+        # initiative (a cell that does not keep it), as flow.src.js's `theirTurn`; a roll starts on your turn
+        their_turn = set()
+        for i in range(self.n):
+            for t, br in enumerate(self.mine[i]):
+                if not self.model.hands[i][t].weight > 0:
+                    continue
+                for cells in br:
+                    for _cw, kind, j, keeps in cells:
+                        if kind is S and j >= 0 and not keeps:
+                            their_turn.add(j)
         self.def_deck: list[list[int]] = []
         for i, s in enumerate(self.states):
             row = []
             for a in self.model.opp_hands[i]:
                 k = -1
-                if s in priced and a.cat == "submissions" and a.p > DEF_LO:
-                    node = graph["submissions"].get(a.target + "/attacker")
+                if s in priced and i in their_turn and (a.cat == "submissions" or (a.succ and a.miss)) and a.p > DEF_LO:
+                    node = graph[a.cat].get(a.target + "/attacker")
                     if node:
                         k = self._deck(node["name"] + "|Defender")
                 row.append(k)
@@ -249,9 +263,9 @@ class Flow:
 
     def p_opp(self, m, i: int, t: int):
         """
-        The opponent's move t at state i, as the game deals it against YOUR defence: a finish lands with its authored rate less
-        your mastery of its Defender deck (see DEF_LO). Returns (p, dp) with dp = dp/dm of that deck: -1, or 0 at the floor and
-        for every other move (its rate is not something you drill).
+        The opponent's move t at state i, as the game deals it against YOUR defence: it lands with its authored rate less your
+        mastery of its Defender deck (see DEF_LO; a finish since v1.340.0, every move since DEF1). Returns (p, dp) with
+        dp = dp/dm of that deck: -1, or 0 at the floor and for a move with no Defender deck registered.
         """
         p0 = self.model.opp_hands[i][t].p
         k = self.def_deck[i][t]
