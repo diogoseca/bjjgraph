@@ -23910,48 +23910,58 @@ sections of `scripts/regenerate_content_json.py`. The weekly bot's agent prompt 
 
 **Next:** B4's content PR runs `--accept --reason "B4: …"` in the same commit as its rewording.
 
+## v1.350.1 — The deployed console gate re-asks the platform's not-ready 404 before judging it (GATE1, PR #499, 1 Dec 2026)
+
+**Why:** "Deployed console is clean" failed on 3 of 100 preview deploys (13 Nov to 1 Dec: runs 44510591591, 46684246854,
+46765698243), each on ONE position page that answered 200 seconds later; all three re-runs were green. Production had 7
+green deploys since 9 Oct, 2 of them opening on the same not-ready 404, so the weekly promotion carried the same risk.
+- The 404 was not a second document: the app moves the address bar with `pushState`, and its reader `fetch()`es the
+  article right after landing (`neural/src/reader.src.js` `page`: the role page, then its hub).
+- Readiness is not monotonic. The gate's own lines show the SAME URL `/` flipping: 404, 200, 404, 200, 404, 404, 200, 200,
+  200 over 41 s (46669612873); 200, 404, 200 (46734517285); 200, 200, 404, 200 (the re-run of 46765698243). One failed run
+  was READY three times from its first answer. Proving more paths up front would only sample more.
+- Cloudflare documents no readiness window for a new deployment URL (Serving Pages, Known issues, Preview deployments).
+- Measured, read-only: a deployment the edge does not know answers 404 with NO CSP and the "Deployment Not Found" page (no
+  `/postscript.js`); our 404 carries our CSP (`_headers` and the middleware) and loads `/postscript.js`, as a document and
+  via `fetch()`. The three failures recorded only a status.
+
+**The change** (`scripts/check_deployed_console.mjs`, no workflow edit):
+- a same-origin 404 with that signature is re-asked after the pass by `waitForReady` itself (our page 3 times in a row,
+  60 s, at most 3 URLs), and only then discounted with the browser's exact "Failed to load resource ... 404" line for it,
+  counted and printed; "the not-ready exception matched nothing" otherwise;
+- still offenders: our own 404 even if served a moment later, our document with its header lost, our CSP over a foreign
+  body, any other status, an unread body, a URL never served, a 4th URL, any other console line;
+- every same-origin error answer prints its traits (CSP, document, title, cf-ray);
+- each body read is bounded at 5 s: on the live preview one real 404 body never settled until the browser closed, which
+  would have hung the deploy job.
+
+**Proof:** `tests/deployed_console.test.mjs`, 43 tests (31 unchanged). 15 one-line mutants, each red at a named case,
+among them a re-ask that reports served whatever it saw -> "a REAL missing page fails by name". Two survived the first pass
+(the console line at any URL; any text at the URL) until the case was ordered to expose them. Unpinned: `main()` calling
+the re-ask at all; without it nothing is discounted (fails closed). Live: the recorder on real answers, and the whole gate
+against the preview (exit 0).
+
 ## v1.351.0 — Master the game opens on its first card; one look for the node in focus, reached by a card and a settled hover (PUX1, 1 Dec 2026)
 
-The owner, 1 December, on the page under the belt line: "should instead show the first card open ready to be solved, with
-card navigation buttons on the bottom there should only be space for the current and the next to peek after right? and it
-shows on the graph"; on the belt line: "aligned to the top and be more discrete… less contrasting text or more transparent,
-and left and right margins or padding smaller than the next or previous elements which fits strange"; on the map:
-"whatever technique is open, just not with the article, which is equivalent to navigating the graph and hovering it -
-currently it's not sadly". The look is being designed in the lab (seat uxlab); this change is the logic, with every visual
-value in one block (`NG_PRACTICE_LOOK`, master-list.src.js) for the lab's settled design. Seat practiceux, report
-`bjj-orchestrator/reports/practiceux.md` (its inventory: every capability of the old page and where it is now).
+The owner, 1 Dec: "should instead show the first card open ready to be solved, with card navigation buttons on the bottom
+there should only be space for the current and the next to peek after right? and it shows on the graph"; on the map:
+"whatever technique is open, just not with the article, which is equivalent to navigating the graph and hovering it". The
+logic only; every visual value sits in `NG_PRACTICE_LOOK` (master-list.src.js) for the lab's settled design. Inventory of
+the old page's capabilities: `bjj-orchestrator/reports/practiceux.md`.
 
-**What shipped.** The page opens on the card its button would open (`ngMasterPaint`, deferred), once per session, after any
-press in flight; not after a corridor door, "Belt lessons" or the details fold opened before the plan landed, ≡, the day's
-goal met, or nothing to ask. With a card open the page wears `data-master-card`: the belt line on top (no longer hidden),
-the count, the card, ONE peek naming what › opens (a press is ›), the foot's navigation; the list waits behind ≡ with
-everything it held. "More new cards" lives on the list while cards are asked and under the end card once the session is done.
-The planner seat's plan row has an empty slot under the belt line (`data-master-plan`). A lesson opened from the Belt lessons shelf keeps its ladder: its card shows with the shelf still under it
-(`data-master-card="shelf"`; dev's own rule, challenge-curriculum.spec.ts), today's own asks show the card alone (`"ask"`).
+**Shipped.** The page opens on the card its button would open (`ngMasterPaint`), once per session (`s.auto`), never after a
+corridor door, Belt lessons, the details fold, ≡, the goal met or nothing to ask. A card open (`data-master-card`): the belt
+line on top, the count, the card, ONE peek naming what › opens, the navigation; the list behind ≡; a lesson from the shelf
+keeps its ladder (`"shelf"`). **One look (`_lookAt`):** a card (on its side, `_seatMember`) and a settled hover
+(`ngHoverLook`: 0.4 s, a mouse, paused only, 24 px deaf after its flight, 0.7 s off the map gives the look back) get
+select's framing (`rollCamTarget`), the flare and `_shown` (named, lit). "Show on the map" keeps `locateNode` (the phone's
+T7/L3 tap rules are built on it); the cloze keeps `ngClozeMap`. Found on the way: `flare()` before the first frame left the
+bloom's age NaN and every draw threw (`|| 0`).
 
-**One look (`_lookAt`).** "Show this node on the map" had four answers: select (`rollFromPosition`: the roll framing,
-named, its hand ringed), hover (a name for 0.5 s), a Practice card (`locateNode`: a wider framing and a flare), "Show on
-the map" (`locateNode` + the hold + the name + the light). Now a card and a settled hover come through `_lookAt`: select's
-framing (`rollCamTarget`), the hold, the flare, `_shown` (named, and lit with its moves while the game is held). "Show on
-the map" shares `_shown` and keeps `locateNode`'s wider framing: moved to select's zoom it broke the phone's tap rules
-built on it (T7, L3-R1/R2: a pair's halves on one pixel, the press after a look decided by the name), so it stays, said. A look with a `by` outlives the 7 s hold and ends when the camera is released. A card's look is on the SIDE it
-asks about (`_seatMember`: the first frames named "Open Guard, top" for a bottom card). The hover's rules are
-`ngHoverLook`'s (settle 0.4 s, a mouse only, never over a running roll, deaf for 24 px after its own flight, 0.7 s off the
-map gives the look back). The cloze keeps its own framing (`ngClozeMap` fits the place AND its moves, pinned by its own
-journeys): a fifth answer left as it is, said here.
-
-**A latent fault found on the way.** `flare()` before the frame clock's first frame wrote `lit = undefined`; the bloom's age
-stayed NaN and every draw threw at `createRadialGradient`. `|| 0`.
-
-**The reader of PR #494 (PUX1-R1, 1 Dec 2026; FIX FIRST).** Each finding reproduced first as a journey on that head (the
-R1- tests; map-cloze-place's resting pointer), red at its own claim, then fixed, each fix with a mutant (spec headers).
-1. ≡ re-opened a card at its first press when the player had opened the card (a door → shelf folded → Start; Start before
-   the plan): `s.auto` was set only by the auto-open. ≡ (`_masterList`, the only `s.list = true`) now spends it, and the
-   queued open re-asks when it runs. The DSL's `masterList()` retries its press, past a bounce: the new tests press once.
-2. The look outlived its moment: the 7 s lease ran on after Esc (the roll under a held camera), a hovered node stayed
-   named and lit, a staged board's follow-cam took the camera while the card's node stayed lit. §6.5's single slot: the
-   look no longer writes it; it owns the camera as an open cloze does, only while the game is held (`_shownRow` reads
-   `paused` every frame). No hover's look over an open cloze; a look asked for in the intro gets the camera at its end.
-3. A corridor door with a card open now shows the list first. 4. `openMasterAt` spends the queued card-first (it ran
-   first and counted a beat). 5. No look on an orb the ruleset does not draw (`rsAllowsIdx`). 6. Reduced motion: the look
-   snaps. 7. practice-order's card top and PD2's framing (24 px) pinned. Duplicated lifters removed: one line per mutant.
+**The reader of PR #494 (PUX1-R1, FIX FIRST).** Each finding reproduced as a journey on its head first, then fixed and
+pinned by a mutant (spec headers). 1. ≡ bounced back to a card the player had opened (`s.auto` was set only by the
+auto-open): ≡ (`_masterList`) now spends it, and the queued open re-asks when it runs. 2. The look's 7 s lease outlived it
+(the roll under a held camera after Esc, a hovered node lit, a staged board's follow-cam): §6.5's single slot, so the look
+takes no lease and owns the camera as an open cloze does, only while the game is held; no hover's look over a cloze.
+3. A corridor door with a card open shows the list. 4. `openMasterAt` spends the queued card-first. 5. No look on an orb
+the ruleset hides. 6. Reduced motion snaps. 7. practice-order's card top, PD2's framing pinned.
