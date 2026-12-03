@@ -455,8 +455,7 @@ and by `clearOptions`.
 `resolve()` decides success or miss on `moveChance`, then `drawOutcome(act, branch)` restricts the
 authored table to that branch and renormalises **inside** it — exactly the conditional the authored
 weights state. Exactly one `rng("outcome")` draw per resolution. Omitting `branch` (the opponent's
-draw) uses the whole table at this ruleset's rate (GI1: in gi a move's own gi rate, the rate its threat card
-shows, the other rows in their proportions; no-gi as written), its success less your defence (DEF1).
+draw) uses the whole table at this ruleset's rate (GI1), its success less your defence (DEF1).
 
 `momentumSkew()` scales counter rows down inside the miss branch, so "too fast to capitalise" reads
 as written.
