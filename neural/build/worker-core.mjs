@@ -12,7 +12,8 @@ const math = ['NG_MDP_OUTCOMES','ngMdpSolve','ngMdpSolveAsync','ngMdpCompile','n
 const knowledge = ['NG_KNOWLEDGE_VERSION','NG_KNOWLEDGE_STUDY_POLICY','ngKnowledgeMastery','ngKnowledgeBonus',
   'ngKnowledgeSharpAfter','ngKnowledgeAdvance','ngKnowledgeOutcomeWeights','ngKnowledgeSkew','ngKnowledgeExplainMove',
   'ngKnowledgeExplainEscape','ngKnowledgeFingerprint','ngKnowledgeOverride',
-  'ngKnowledgeCalAt'];   // a listing's own table (v1.214.0): the adapter's actAt
+  'ngKnowledgeCalAt',   // a listing's own table (v1.214.0): the adapter's actAt
+  'ngKnowledgeOpponentDefenseKey','ngKnowledgeOpponentWeights'];   // your defence of his move (DEF1): the adapter's opponentRows
 const runtime = ['ngMdpCreateGameAdapter','ngMdpExpandAsync','ngMdpInstallWorker',
   'ngGameValueRegistrationKey','ngGameValueCreateWorkerHost'];
 const names = [...identity,...math,...knowledge,...runtime];
@@ -20,6 +21,10 @@ const files = ['mdp-identity.src.js','mdp-model.src.js','mdp-certified.src.js','
   'mdp-adapter.src.js','mdp-worker.src.js','game-value-provider.src.js','game-value-loader.src.js'];
 
 export async function buildGameWorkerCore({root,build,joinSources,common,expected}) {
+  // Every law a source of this core names on its injected K namespace must be in `knowledge`, or the worker fails at RUNTIME
+  // (game-bundles.mjs has had this scan; the reader of #503 found this list and study-bundles.mjs's kept by hand).
+  for (const file of files) for (const match of readFileSync(resolve(root,'neural/src',file),'utf8').matchAll(/\b(?:K|knowledge)\.(ngKnowledge[A-Za-z0-9_$]+)/g))
+    if (!knowledge.includes(match[1])) throw new Error('worker-core: missing worker knowledge export ' + match[1]);
   const sourceHashes = Object.fromEntries(files.map(file => [file,sha(readFileSync(resolve(root,'neural/src',file)))]));
   const sourceKey = sha(JSON.stringify({abi:1,sourceHashes,lawHashes:expected.lawHashes,names}));
   const contents = joinSources(root,files) + `\nif(Object.prototype.hasOwnProperty.call(globalThis,${JSON.stringify(key)}))throw new Error('duplicate-game-worker-core');\n`

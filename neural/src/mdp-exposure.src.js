@@ -234,9 +234,18 @@ function ngMdpCreateExposureAdapter({metadata,profile,knowledge,adapter,identity
   //     The KNOWLEDGE pin again (from 8248a0…), LATEFIX2 (the reader's R2): the srs pull keeps a later build's cells after the
   //     mark, and its heal the winner's. Label-neutral: the pull merge is the app's alone. Measured: every MDP shard part
   //     byte-identical to LATE2's.
+  //   - DEF1 (the owner's U246 b, 2 Dec 2026), the ADAPTER pin (from 7fc826…) and the KNOWLEDGE pin (from 037856…), once,
+  //     after the last edit to either: the opponent's positional move lands at its rate less your defence of it
+  //     (knowledge-profile `ngKnowledgeOpponentWeights`, read by the adapter's `opponentRows` at the state's arrival age).
+  //     Label-neutral: no label is added or changed. The player's actions keep their execution and escape reads, and the
+  //     opponent's turn stays unlabelled, as before. NOT labelled, and recorded so nobody reads it as covered: the new read
+  //     itself (your `<move>|Defender` deck on his turn). A study comparison therefore still sees such a deck with no
+  //     exposure and withholds it ("zero-baseline-exposure"), exactly as before DEF1, though it now moves Win %. Labelling it
+  //     is a new exposure convention, a follow-up. At no defending card the rows are the cached `rows` path, bit for bit
+  //     (tests/def1_opponent_defence.test.mjs).
   // Evidence: the live-routing corpus replay (mdp_corpus), the metadata differential
   // (mdp_data_corpus), tests/mdp_adapter.test.mjs and tests/mdp_threats.test.mjs.
-  const expected={adapter:'7fc8263e15a907b08fd0c70342fb50d943ea3f8add29e48f7053c9b200c33b04',knowledge:'0378563b35acf47bcac665e5d4aa380cd79d920bcd5804d3909e27b66a1b5071',identity:'a47bc900c7643dfe135b6e2f364471884c08274d10e2cedf5f03299390fe4969'};
+  const expected={adapter:'b0b38e0e17b74afbf1a4cae644c4287a9914b4ba27f8e886afb0243b74c0bb95',knowledge:'dc85f137fba8054f6e0d4313343c0edf7c2cc9992711e34307fa774d662f424e',identity:'a47bc900c7643dfe135b6e2f364471884c08274d10e2cedf5f03299390fe4969'};
   if(Object.entries(expected).some(([key,hash])=>lawHashes?.[key]!==hash))ngMdpExposureFail('unsupported-exposure-label-law');
   if(metadata?.coverage?.status!=='COMPLETE'||metadata.ruleset!==request.ruleset||profile?.status!=='ready'||profile.fingerprint!==request.profileHash||typeof knowledge.ngKnowledgeOverride!=='function')ngMdpExposureFail('incomplete-exposure-adapter-context');
   const contractHash=M.ngMdpContractHash(request),metadataHash=M.ngMdpDigest(metadata);

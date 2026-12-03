@@ -153,6 +153,34 @@ export function ngKnowledgeOutcomeWeights(act, branch, skew = 0) {
   for (const w of weights) total += w;
   return { outcomes, weights, total, drawRequired: !(total <= 0), fallback: total <= 0 ? "zero-weight" : fallback };
 }
+// YOUR DEFENCE OF HIS MOVE (DEF1; the owner's U246 b: "Yes, by up to 15 points, the same as an escape"). The opponent's
+// positional move succeeds at its rate less your defence of it: the bonus an escape reads, `ngKnowledgeBonus(profile,
+// "<move>|Defender")` (3 points a card up to 15, plus the sharpness after an answer). It never goes below min(rate,
+// NG_KNOWLEDGE_OPP_FLOOR), and its other outcomes share the rest in their own proportions. With no defence it is the table
+// itself, so a player who knows no defending card plays the game of before, draw for draw. ONE rule, three readers: the game's
+// draw (app.src.jsx `opponentDefend`), the threat card's odds (`choiceChance`, on the authored rate) and the solver's rows
+// (mdp-adapter.src.js `opponentPositionalRows`). FLOW's ngFlowOppP is the same formula on mastery alone (flow.src.js, whose
+// NG_FLOW_DEF_LO equals this floor), as for the defence of a finish. A finish is not read here: its defence is the escape.
+// Pinned by tests/def1_opponent_defence.test.mjs.
+export const NG_KNOWLEDGE_OPP_FLOOR = 0.08;
+export function ngKnowledgeOpponentDefenseKey(act) { return act && act.ty !== "submissions" && act.t ? act.t + "|Defender" : null; }
+export function ngKnowledgeOpponentSuccess(p, defense) {
+  return defense > 0 && p > 0 ? Math.max(Math.min(p, NG_KNOWLEDGE_OPP_FLOOR), p - defense) : p;
+}
+export function ngKnowledgeOpponentWeights(act, skew = 0, defense = 0) {
+  const table = ngKnowledgeOutcomeWeights(act, null, skew);
+  if (!(defense > 0) || !table.drawRequired || !ngKnowledgeOpponentDefenseKey(act)) return table;
+  let s = 0;
+  for (let i = 0; i < table.outcomes.length; i++) if (table.outcomes[i].result === "success") s += table.weights[i];
+  // a table with no success row, or no other row to take the rest, is left as authored
+  const p0 = s / table.total, p = ngKnowledgeOpponentSuccess(p0, defense);
+  if (!(p0 > 0) || !(p0 < 1) || p === p0) return table;
+  const ks = p / p0, kf = (1 - p) / (1 - p0);
+  const weights = table.weights.map((w, i) => w * (table.outcomes[i].result === "success" ? ks : kf));
+  let total = 0;
+  for (const w of weights) total += w;
+  return { ...table, weights, total };
+}
 export function ngKnowledgePickOutcome(table, unitDraw) {
   if (!table.outcomes.length) return null;
   if (!table.drawRequired) return table.outcomes[0];

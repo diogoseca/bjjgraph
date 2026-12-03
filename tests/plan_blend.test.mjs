@@ -292,13 +292,18 @@ test("the value order raises the chance of winning from standing more than traff
   assert.ok(byValue > byTraffic, `win chance from standing after 20: by value ${byValue.toFixed(4)}, by traffic ${byTraffic.toFixed(4)}`);
 });
 
-test("your defence of a finish is priced in FLOW: a Defender deck carries value, and the adjoint is its derivative", () => {
+test("your defence is priced in FLOW: a finish's and a positional move's Defender deck carry value, and the adjoint is its derivative", () => {
   const a = app("gi"), K = a.flowScore().kernel, d0 = ngFlowStart(K, { posId: NG_PQ_START }).d0;
   const defs = K.deckKeys.map((k, i) => [k, i]).filter(([k]) => k.endsWith("|Defender"));
   assert.ok(defs.length > 200, `${defs.length} Defender decks in the kernel`);
-  for (const [k] of defs) assert.equal(a.nodes[a.nodeForKey(k)].ty, "submissions", k + ": only a FINISH is defended in the game");
+  // a FINISH since v1.340.0; his positional move since DEF1 (the owner's U246 b), as the game now deals it (opponentDefend)
+  const kind = (k) => a.nodes[a.nodeForKey(k)].ty;
+  for (const [k] of defs) assert.ok(["submissions", "transitions"].includes(kind(k)), k + ": a finish or a move of his is defended in the game");
   const m = new Float64Array(K.deckKeys.length), lam = NG_PQ_LOSS, run = ngFlowAdjoint(K, m, lam, NG_FLOW_H, null, d0);
-  const top = defs.sort((x, y) => Math.abs(run.grad[y[1]]) - Math.abs(run.grad[x[1]])).slice(0, 3);
+  const byGain = defs.slice().sort((x, y) => Math.abs(run.grad[y[1]]) - Math.abs(run.grad[x[1]]));
+  const firstMove = byGain.find(([k]) => kind(k) === "transitions");
+  assert.ok(firstMove && run.grad[firstMove[1]] > 0, "a positional move's Defender deck carries value (DEF1)");
+  const top = byGain.slice(0, 3).concat(byGain.slice(0, 3).includes(firstMove) ? [] : [firstMove]);
   for (const [key, k] of top) {
     assert.ok(run.grad[k] > 0, `${key}: defending it raises the result (${run.grad[k]})`);
     const eps = 1e-4, mp = Float64Array.from(m), mm = Float64Array.from(m); mp[k] = eps; mm[k] = -eps;
@@ -335,7 +340,7 @@ const weakCases = (frame) => {
 // the pool `startRoll` hands `_weakStart`: every playable position of this ruleset
 const weakPool = (a) => a.nodes.filter((n) => n.ty === "positions" && n.rep && a.rsAllowsIdx(n.idx) &&
   a.adj[n.idx].some((k) => a.nodes[k].ty !== "positions" && a.rsAllowsIdx(k))).map((n) => n.idx);
-test("weak spots hold every node the engine prices: a submission's defending half ranks with the rest, one row per node", () => {
+test("weak spots hold every node the engine prices: a defending half ranks with the rest, one row per node", () => {
   let looked = 0, defRows = 0, bothSeats = 0;
   for (const frame of ["gi", "nogi"]) for (const [name, rec, startFrom] of weakCases(frame)) {
     const a = app(frame, rec); if (startFrom) a.set("startFrom", startFrom);
@@ -345,9 +350,10 @@ test("weak spots hold every node the engine prices: a submission's defending hal
     const want = F.ranked.filter((r) => decks[r.deck] && (a.nodeForKey(r.deck) < 0 || a.rsAllowsIdx(a.nodeForKey(r.deck)))).map((r) => r.deck);
     assert.deepEqual(w.ranked.map((r) => r.deck), want, `${at}: the list is the ranking, one row per node`);
     assert.equal(new Set(want).size, want.length, `${at}: no node twice`);
-    // the defending halves the engine prices join; each is a submission's (a transition's prices 0 until its odds read it, U246)
+    // the defending halves the engine prices join: a submission's (U248) and, since DEF1 read your defence of his move in the
+    // game's odds (the owner's U246 b), a transition's
     const defs = w.ranked.filter((r) => /\|Defender$/.test(r.deck));
-    for (const r of defs) { const n = node(r.deck); assert.ok(n && n.ty === "submissions", `${at}: ${r.deck} is a submission's defending half`); }
+    for (const r of defs) { const n = node(r.deck); assert.ok(n && ["submissions", "transitions"].includes(n.ty), `${at}: ${r.deck} is a defending half of a finish or a move`); }
     defRows += defs.length;
     // a place's two seats are two nodes: both may be listed
     const fams = new Map(); for (const r of w.ranked) if (/\|(Top|Bottom)$/.test(r.deck)) { const f = r.deck.split("|")[0]; fams.set(f, (fams.get(f) || 0) + 1); }
@@ -484,13 +490,14 @@ test("the stored line's second name brings a card the first does not, and loadin
       two++;
     } else one++;
   }
-  // the new player's top tier is Side Control's two seats, one set of cards: the line names one
-  assert.deepEqual(lineOf(app("gi")), [2, "leaking", "Side Control|Top"], "the new player's line");
+  // the new player's top tier is Side Control's two seats (one set of cards) and, since DEF1 grew the total, Half Guard's
+  // bottom: the line names Side Control once, then Half Guard (U11, a deck's grades counted as its cards, names its bottom seat)
+  assert.deepEqual(lineOf(app("gi")), [3, "leaking", "Side Control|Top", "Half Guard|Bottom"], "the new player's line");
   // a stale grade (a card the deck no longer holds, kept on purpose) on Side Control's bottom seat changes nothing, loaded or not
   for (const frame of ["gi", "nogi"]) {
     const mk = () => { const a = app(frame), day = a._epochDay(); a.srs = { "Side Control|Bottom": { deadbeef: [day + 2, 3, day - 1] } }; return a; };
     const lines = [mk(), mk(), mk()]; loadDeck(lines[1], "Side Control|Top"); loadDeck(lines[2], "Side Control|Top"); loadDeck(lines[2], "Side Control|Bottom");
-    for (const a of lines) assert.deepEqual(lineOf(a), [2, "leaking", "Side Control|Top"], `${frame}: a stale grade, decks loaded or not`);
+    for (const a of lines) assert.deepEqual(lineOf(a), [3, "leaking", "Side Control|Top", "Half Guard|Bottom"], `${frame}: a stale grade, decks loaded or not`);
   }
   assert.ok(two > 0 && one > 0, `both kinds seen (${two} with two names, ${one} with one)`);
 });
@@ -565,10 +572,14 @@ function chink(a, frame) {
   const weak = (dk) => CH.has(dk) || (dk.endsWith("|Attacker") && (node(dk) || {}).fromRole === "bottom" && CH.has(famOf(node(dk)) + "|Bottom"))
     || (dk.endsWith("|Defender") && (node(dk) || {}).ty === "submissions" && (node(dk) || {}).fromRole === "top" && CH.has(famOf(node(dk)) + "|Bottom"));
   const rec = { prep: {}, stage: {}, srs: {}, moves: {} }, later = [day + 25, 30, day - 5];
+  // a deck of fewer than 5 cards is known to its LAST card, so its real cards are the ones marked: a made-up id would leave them
+  // new while the count says known (400 Defender decks hold 3 or 4, and since DEF1 a positional move's defence is worth something)
+  const realIds = (dk) => { const f = resolve(DIR, "flashcards", a.qhash(dk) + ".json"); if (!existsSync(f)) return [];
+    const j = JSON.parse(readFileSync(f, "utf8")); return ((j[dk] || j).cards || []).filter((c) => c.q).map((c) => a.cardKey(c)); };
   for (const dk of Object.keys(decks)) {
     if (weak(dk)) continue;
-    const n = Math.min(5, decks[dk].n || 0); rec.prep[dk] = n; rec.srs[dk] = {}; rec.stage[dk] = {};
-    for (let i = 0; i < n; i++) { const q = fnv(dk + "#" + i); rec.srs[dk][q] = later; rec.stage[dk][q] = 3; }
+    const n = Math.min(5, decks[dk].n || 0), real = n < 5 ? realIds(dk) : []; rec.prep[dk] = n; rec.srs[dk] = {}; rec.stage[dk] = {};
+    for (let i = 0; i < n; i++) { const q = real[i] || fnv(dk + "#" + i); rec.srs[dk][q] = later; rec.stage[dk][q] = 3; }
   }
   for (const [st, hand] of game.seats) {
     if (CH.has(mseats[st])) continue;
