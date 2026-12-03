@@ -24152,8 +24152,14 @@ kimura-trap or hair-width moves is the owner's call.
 **His words (U250 b):** "The game plays the gi rate, measured first". A DRAFT PR that waits for the owner on its measurement.
 
 **The fault (DEF1's reader, its finding 1, older than DEF1).** The wire ships ONE outcome table per move, written for its scalar
-rate `cal.successRate`, the no-gi one. A move may also carry `successRateByRuleset.gi`, the community gi vote. In gi his threat
+rate `cal.successRate`, the no-gi one. A move may also carry `successRateByRuleset.gi`, its published gi rate. In gi his threat
 card (`choiceChance`) and FLOW read that gi rate, while his draw in the game and in the solver played the one table's share.
+That gi rate is NOT a count of votes (PR #505's reader). For 11 of the 12 largest shifts shown to the owner it is the calibration
+prior in templates/votes.json (`extrapolated: true`, calibrate+review run 2026-07-07): the community entry there is only the seed
+(vote_count 30, no real vote). Berimbolo Entry has one real vote. Four of them are also set in calibration/overrides.json
+(Inside Sankaku Heel Hook, Lasso Sweep, Berimbolo Entry, Omoplata from Lasso). The authored `success_rate` in content (50–58, the
+same in both rulesets) is neither the number before nor the one after. The choice is between two calibration priors: the no-gi one
+(10–12% for lapel moves, which cannot exist in no-gi) and the gi one.
 Measured on the wire: 1,440 tables (142 of them listing tables), 1,193 without a ruleset rate; in gi 223 tables move, and the 24
 gi-only listings (scalar rate null) are already at their gi rate; in no-gi none moves, because no table carries a no-gi rate.
 
@@ -24174,8 +24180,8 @@ Order: the ruleset's rate first, then your combo's skew, then your defence (DEF1
 
 **Measured** (the game's own solver, gi, 11 moves, opponent skill 0.13; before = dev v1.356.0's law files, after = the branch's;
 every start a roll can open on, startRoll's own seat on both sides, 242 starts; probe in the planner's scratch):
-- What he plays: 81 of 130 positions change (106 of 250 seats); 194 moves, 98 up and 96 down; median shift 5 points, 16 by 10
-  or more, 9 by 20 or more. Largest: Inside Sankaku Heel Hook 60% → 10%; Worm Guard Entry and Lapel to Lasso Guard 10% → 50%;
+- What he plays: 81 of 130 positions change (106 of 250 seats); 194 moves, 98 up and 96 down; median shift 5 points, 18 by 10
+  or more (two of them, Ashi Garami Escape and Matrix Back Take, by exactly 10), 9 by 20 or more. Largest: Inside Sankaku Heel Hook 60% → 10%; Worm Guard Entry and Lapel to Lasso Guard 10% → 50%;
   Squid Guard Entry 10% → 47%; Lasso Sweep 12% → 38%; Berimbolo Entry 19% → 40%; Toreando Pass 38% → 23%.
 - Your Win %, new player: median +0.1 point, worst −0.6 (Lasso Guard, you on top: 79.7% → 79.1%), best +1.3 (Inside Sankaku,
   you underneath: 55.7% → 57.0%); 220 starts rise, 22 fall. White belt: median +0.1, worst −0.6 (84.0% → 83.3%), best +1.5
