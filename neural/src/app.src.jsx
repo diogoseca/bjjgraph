@@ -22812,14 +22812,17 @@ class Component extends DCLogic {
   // whole table, byte-identical to before. Exactly ONE `rng("outcome")` draw either way.
   // `defense` (DEF1): the opponent's move against your defence of it, `_opponentDefense`. Through the one rule the solver
   // reads (knowledge-profile's ngKnowledgeOpponentWeights); 0 is the table above, unchanged. The whole table is his move at this
-  // ruleset's rate (GI1, ngKnowledgeRulesetTable: in gi the gi rate his threat card shows; the node itself in no-gi). A branch
-  // given is your own move, drawn inside that branch as before.
+  // ruleset's rate (GI1, ngKnowledgeRulesetTable: in gi the gi rate his threat card shows; the node itself in no-gi). That
+  // table is a copy carrying the rate's weights, row for row in the authored order, so the cell drawn is handed back as the
+  // AUTHORED one by its position: the draw still returns one of `act.cal.outcomes`, never a copy (outcome-kernel.spec.ts and
+  // veteran-authored-outcomes-never-mutated.spec.ts hold it by identity). A branch given is your own move, drawn inside that
+  // branch as before.
   drawOutcome(act, branch, defense) {
-    const sk = this.momentumSkew();
-    const table = branch == null ? ngKnowledgeOpponentWeights(ngKnowledgeRulesetTable(act, this._giMode), sk, defense) : ngKnowledgeOutcomeWeights(act, branch, sk);
+    const sk = this.momentumSkew(), at = branch == null ? ngKnowledgeRulesetTable(act, this._giMode) : act;
+    const table = branch == null ? ngKnowledgeOpponentWeights(at, sk, defense) : ngKnowledgeOutcomeWeights(act, branch, sk);
     const chosen = ngKnowledgePickOutcome(table, table.drawRequired ? this.rng("outcome") : 0);
     if (table.drawRequired && sk > 0 && chosen.result !== "success") this.fx("outcome_skewed", { skew: sk, result: chosen.result });
-    return chosen;
+    return at === act ? chosen : act.cal.outcomes[at.cal.outcomes.indexOf(chosen)];
   }
   // ── P3 impact contrast: commit → 0.38s hold → 0.7s needle sweep vs a band sized to
   // moveChance → detonation (in band) or 90ms hit-stop + recoil (out). The resolve draw

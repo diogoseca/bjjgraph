@@ -69,11 +69,12 @@ test("all wire technique role/frame helpers and loaded escape destinations equal
           a.rng = tag => { seenA.push(tag); return draw; }; b.rng = tag => { seenB.push(tag); return draw; };
           a.fx = (...v) => fxA.push(v); b.fx = (...v) => fxB.push(v);
           // GI1 (the owner's U250 b): the whole table (no branch: his draw) plays this ruleset's rate, so where a move's gi rate
-          // is not its table's own, the oracle is the prior's own draw on the table at that rate (ngKnowledgeRulesetTable), row
-          // for row; everywhere else (all of no-gi, and your own branch draws) the very row the prior drew.
+          // is not its table's own, the oracle is the prior's own draw on the table at that rate (ngKnowledgeRulesetTable),
+          // handed back as the AUTHORED row at that position (the draw returns one of `act.cal.outcomes`, never the rate's
+          // copy); everywhere else (all of no-gi, and your own branch draws) the very row the prior drew.
           const at = branch === undefined ? K.ngKnowledgeRulesetTable(act, frame) : act;
           if (at === act) assert.equal(a.drawOutcome(act, branch), b.drawOutcome(act, branch));
-          else { assert.deepEqual(a.drawOutcome(act, branch), b.drawOutcome(at, branch)); counts.giRateDraws++; if (frame === "nogi") nogiRateDraws++; }
+          else { assert.equal(a.drawOutcome(act, branch), act.cal.outcomes[at.cal.outcomes.indexOf(b.drawOutcome(at, branch))]); counts.giRateDraws++; if (frame === "nogi") nogiRateDraws++; }
           assert.deepEqual(seenA, seenB); assert.deepEqual(fxA, fxB); counts.outcomeDraws++;
         }
       }
