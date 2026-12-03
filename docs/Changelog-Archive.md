@@ -24146,3 +24146,63 @@ surviving the relevant files:
 **Not in this PR.** "Compare practice choices" labels only your own moves' reads, so a positional move's defending deck is
 still withheld there as "zero-baseline-exposure": a follow-up PR, queued behind this merge. Any content change to the
 kimura-trap or hair-width moves is the owner's call.
+
+## v1.357.0 — In gi, his move plays its gi rate: the opponent's whole-table draw at the rate his card shows (GI1; the owner's U250 b, 3 Dec 2026)
+
+**His words (U250 b):** "The game plays the gi rate, measured first". A DRAFT PR that waits for the owner on its measurement.
+
+**The fault (DEF1's reader, its finding 1, older than DEF1).** The wire ships ONE outcome table per move, written for its scalar
+rate `cal.successRate`, the no-gi one. A move may also carry `successRateByRuleset.gi`, the community gi vote. In gi his threat
+card (`choiceChance`) and FLOW read that gi rate, while his draw in the game and in the solver played the one table's share.
+Measured on the wire: 1,440 tables (142 of them listing tables), 1,193 without a ruleset rate; in gi 223 tables move, and the 24
+gi-only listings (scalar rate null) are already at their gi rate; in no-gi none moves, because no table carries a no-gi rate.
+
+**The rule** (`ngKnowledgeRulesetTable(act, ruleset)`, knowledge-profile.src.js): where this ruleset's rate differs from the
+table's own, the success rows are rescaled to it and the other rows share the rest in their own proportions (DEF1's
+renormalisation), the mass kept. Elsewhere it returns the node itself, so every no-gi draw is the draw of before, bit for bit.
+Order: the ruleset's rate first, then your combo's skew, then your defence (DEF1).
+
+**Readers.**
+- The game: `drawOutcome` with no branch (`opponentDefend`'s destination draw), one `rng("outcome")` as before. The table is a
+  copy carrying the rate's weights in the authored order, so the cell drawn is handed back as the AUTHORED one by its position.
+  The first build returned the copy, and outcome-kernel.spec.ts went red on it ("drawOutcome with no branch is unchanged"),
+  because its probe node (Knee Slice Pass, 53.6% written, 56.8% in gi) is one of the 223. The code was changed, not the spec.
+- The solver: mdp-adapter `opponentRows`, through a `rulesetTable` memo (one per move as played). No defence and the table's
+  own rate is the cached `rows` path itself.
+- Your own moves draw inside their branch, which a rescale of the whole table does not change. The threat card and FLOW
+  already read the gi rate. All three K lists (game-bundles, study-bundles, worker-core) carry the new function.
+
+**Measured** (the game's own solver, gi, 11 moves, opponent skill 0.13; before = dev v1.356.0's law files, after = the branch's;
+every start a roll can open on, startRoll's own seat on both sides, 242 starts; probe in the planner's scratch):
+- What he plays: 81 of 130 positions change (106 of 250 seats); 194 moves, 98 up and 96 down; median shift 5 points, 16 by 10
+  or more, 9 by 20 or more. Largest: Inside Sankaku Heel Hook 60% → 10%; Worm Guard Entry and Lapel to Lasso Guard 10% → 50%;
+  Squid Guard Entry 10% → 47%; Lasso Sweep 12% → 38%; Berimbolo Entry 19% → 40%; Toreando Pass 38% → 23%.
+- Your Win %, new player: median +0.1 point, worst −0.6 (Lasso Guard, you on top: 79.7% → 79.1%), best +1.3 (Inside Sankaku,
+  you underneath: 55.7% → 57.0%); 220 starts rise, 22 fall. White belt: median +0.1, worst −0.6 (84.0% → 83.3%), best +1.5
+  (62.4% → 63.9%); 222 rise, 20 fall. The six hub starts move by at most 0.2 points.
+- No-gi: before against after as exact rationals at 532 seats (a new player and one who drilled every defence, combo 0 and
+  3: 29,760 rows) and 134 whole solves from 67 starts: 0 differ.
+
+**Tests and mutants.**
+- tests/gi1_ruleset_rate.test.mjs (4 tests): G1–G8 are each red on a named test. G4 (the rule rescaling where the rate is the
+  table's own) first survived, because no table on the wire carries a no-gi rate; test 1 now builds that case from a real
+  table. G8 (a table already at its rate rescaled by a factor of 1) is red on the 24 gi-only listings' identity.
+- G9 (the draw returns the rate's copy): red on knowledge_profile_corpus (the captured-prior guard now expects the authored
+  row) and, on a mutant build, on outcome-kernel.spec.ts. veteran-authored-outcomes-never-mutated.spec.ts stays green under
+  G9: its Mount Top move carries no gi rate, so it does not guard GI1.
+- DEF1's test 2 and the captured-prior guard in knowledge_profile_corpus read his table at this ruleset's rate; the guard
+  counts its gi-rate draws and asserts none in no-gi.
+- The exposure pins (adapter, knowledge) re-pinned once after the last law edit; label-neutral, the rule reads no deck.
+
+**Runs.** Units 2,141 pass, 0 fail, 20 skipped (before the authored-cell fix; the three touched files 10/10 after it). A clean build,
+then 210 journeys (209 + the outcome-kernel red above), gameplan-study-live 8, and 4 gen specs. After the fix: the six journeys
+that draw his table (86 tests), all 15 gen specs that call drawOutcome (16 tests), and the outcome-kernel spec unchanged.
+
+**Bytes.** Eager +142 B gzip on DEF1's build (398,551 → 398,693): about 121 B for the rule, which the app imports, and 21 B for
+the authored-cell hand-back. That is over the 100 B line, so the orchestrator was asked before the push. Deferred +707 B raw
+(589,178 → 589,885): the rule in the worker core and the study bundles, plus the adapter's memo. The ceiling is set to that
+measure in its own commit (ruling A). The study's solver reads the same rows, so Compare practice choices and the plan's
+win-chance gains move in gi as the Win % above.
+
+**Stored data.** None changes: no key is added, renamed or rewritten, and the rule reads no deck and writes nothing. In gi his
+dice are weighted differently, and so is every value the solver gives (Win %, the study's comparisons and the plan).
