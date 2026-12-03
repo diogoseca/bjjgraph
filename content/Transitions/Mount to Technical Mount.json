@@ -598,12 +598,21 @@
     ],
     "clips": [
       {
+        "id": "lhZV216v92M",
+        "title": "Trap and roll preventing technical mount",
+        "channel": "BFC Bjj",
+        "duration": 143,
+        "vertical": false,
+        "start": 26,
+        "front": true,
+        "verified": "2026-12-02"
+      },
+      {
         "id": "NHrpJdU8wCQ",
         "title": "Technical mount escape #1 Out the back",
         "channel": "smallmanbjj",
         "duration": 57,
-        "vertical": false,
-        "front": true
+        "vertical": false
       }
     ]
   }

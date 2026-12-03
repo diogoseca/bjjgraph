@@ -24045,7 +24045,39 @@ makes no next-roll claim), so the unit on the real app component is the pin.
 
 **Bytes.** Eager +20 B gzip against dev v1.352.0 (397,784 → 397,804). Deferred −81 B raw (game-study.js); its ceiling stays at 581,621 B.
 
-## v1.354.0 — Your defence of his positional move: the opponent's sweep, pass or takedown succeeds at its rate less your defence of it (DEF1; the owner's U246 b, 1 Dec 2026)
+## v1.355.0 — 30 cards of the owner's two video lists get the scout's video as their front; 39 of his scout's 69 links refused, each with its reason (VID2, the owner's video scout, 2 Dec 2026)
+
+**What came in.** The owner's video scout answered the two lists FIND1 left (U227, 157 cards whose video shows something
+else; U228, 95 cards whose video sells in its description): 69 links with a start time, 183 "none found" with the
+searches tried. Every line was checked against its list row first (number, name, seat, the video shown now): all 252
+match.
+
+**The rule, unchanged.** A scout's line is a claim. In order: the ban list (FIND1's, plus its later refusals: 963 videos
+refused everywhere, 4,559 card bans); oEmbed 200 and the watch page playable and embeddable; landscape (portrait-thumbnail
+probe and the page's thumbnail shape); the description read from YouTube's own watch page against the sales pattern
+(also NFKC); English captions; no pitch in the speech; then two Sonnet judges on the stretch from the start second
+(RUBRIC_J, the second call in the other order); then the seat's own read of every accept. One polite queue: 255
+requests, one at a time, no refusal and no bot check.
+
+**What passed.** 30: list A 14 (12 of the cards PR #486 left with no video, 2 that still showed the wrong one, which stays
+behind without `front`), list B 16 (the selling video leaves the card, U228 c, in its own commit). Two starts are the
+seat's, not the scout's (B 48 and B 60: the scout's 0:00 is a greeting or an introduction), judged again at the new
+start; three second-judge answers that left the start check empty were asked once more. Rows carry id, a title with no person's, gym's or channel's name, channel,
+duration, shape, start, `front`, `verified`.
+
+**What did not, by source.** Ban list 4 (the gogoplata video on B 82 and B 84 links the channel's DVD shop); script 1 (a
+description advertising paid live instruction); judges 28; the seat's read 6, three of them two-judge accepts overturned:
+A 101 (a different sweep from the leg weave than the card's sleeve-and-trouser counter), B 14 (circles from the turtle
+to the leg, never stands up), B 67 (the arm-only short choke; the card's "short choke" is authored as a gi lapel choke,
+which the owner may want to look at). Judgement calls left visible: A 131's description holds crypto donation addresses
+(counted clean: nothing sold); B 101's holds the gym's address and phone (no class pitch).
+
+**Checks.** Every changed record equals dev with clips masked (29, then 15); card by card, the 30 shipped arrays are the new
+row plus the old rows less `front`, the 16 drops lose exactly the selling row, every other clips array is byte-identical
+(planted changes refused); `validate:json` valid. The payload: 29 on-demand dossier chunks, +573 B gzip (+1,746 B raw),
+each equal to the base capture's once this PR's videos are taken out; nothing eager or deferred, no data file.
+
+## v1.356.0 — Your defence of his positional move: the opponent's sweep, pass or takedown succeeds at its rate less your defence of it (DEF1; the owner's U246 b, 1 Dec 2026)
 
 **His words (U246 b):** "Yes, by up to 15 points, the same as an escape."
 

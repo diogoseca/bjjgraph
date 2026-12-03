@@ -46,6 +46,16 @@ description: "Master the Twister submission from Twister Control. Complete guide
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "Twister from Twister Side Control",
+      "description": "Twister from Twister Control film study: Twister from Twister Side Control.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/bZzMfZsAUAc/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/bZzMfZsAUAc?start=20",
+      "url": "https://www.youtube.com/watch?v=bZzMfZsAUAc",
+      "duration": "PT94S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "Twister",
       "description": "Twister from Twister Control film study: Twister.",
       "thumbnailUrl": "https://i.ytimg.com/vi/FjWN_aBp2eE/hqdefault.jpg",
@@ -108,6 +118,14 @@ Strategically, the Twister requires patience and precise sequencing rather than 
 
 <p class="section-subtitle">Watch Twister from Twister Control in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=bZzMfZsAUAc&start=20)
+
+<p class="clip-credit"><strong>Twister from Twister Side Control</strong> · 1:34 · <a href="https://www.youtube.com/watch?v=bZzMfZsAUAc&t=20s" rel="noopener">Watch on YouTube from 0:20</a></p>
+
+</div>
 
 <div class="film-clip">
 

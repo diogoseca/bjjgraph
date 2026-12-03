@@ -168,12 +168,12 @@ description: "How to defend against the Armbar Finish in BJJ. Recognition cues, 
     {
       "@type": "VideoObject",
       "position": 1,
-      "name": "BJJ | How To Hitchhiker Armbar Escape",
-      "description": "Armbar from Armbar Control (Defender) film study: BJJ | How To Hitchhiker Armbar Escape.",
-      "thumbnailUrl": "https://i.ytimg.com/vi/gWfgCEvGZTo/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/gWfgCEvGZTo",
-      "url": "https://www.youtube.com/watch?v=gWfgCEvGZTo",
-      "duration": "PT58S"
+      "name": "Basic Armbar Escape: Hitchhiker Breakdown",
+      "description": "Armbar from Armbar Control (Defender) film study: Basic Armbar Escape: Hitchhiker Breakdown.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/nli8iLuPFKA/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/nli8iLuPFKA?start=54",
+      "url": "https://www.youtube.com/watch?v=nli8iLuPFKA",
+      "duration": "PT194S"
     },
     {
       "@type": "VideoObject",
@@ -216,9 +216,9 @@ Strategically, the defender must recognize the difference between early-phase de
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=gWfgCEvGZTo)
+![](https://www.youtube.com/watch?v=nli8iLuPFKA&start=54)
 
-<p class="clip-credit"><strong>BJJ | How To Hitchhiker Armbar Escape</strong> · 0:58 · <a href="https://www.youtube.com/watch?v=gWfgCEvGZTo" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Basic Armbar Escape: Hitchhiker Breakdown</strong> · 3:14 · <a href="https://www.youtube.com/watch?v=nli8iLuPFKA&t=54s" rel="noopener">Watch on YouTube from 0:54</a></p>
 
 </div>
 

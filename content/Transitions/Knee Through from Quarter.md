@@ -46,6 +46,16 @@ description: "Master Knee Through from Quarter Guard in BJJ. Complete guide to d
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "Knee Cut to Quarter Guard Pass",
+      "description": "Knee Through from Quarter film study: Knee Cut to Quarter Guard Pass.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/bWYpnOWXuzk/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/bWYpnOWXuzk?start=65",
+      "url": "https://www.youtube.com/watch?v=bWYpnOWXuzk",
+      "duration": "PT186S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "Knee slide to mount",
       "description": "Knee Through from Quarter film study: Knee slide to mount.",
       "thumbnailUrl": "https://i.ytimg.com/vi/MHkLdz5_qsw/hqdefault.jpg",
@@ -102,6 +112,14 @@ The technique's strategic value extends beyond immediate mount achievement. By t
 
 <p class="section-subtitle">Watch Knee Through from Quarter in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=bWYpnOWXuzk&start=65)
+
+<p class="clip-credit"><strong>Knee Cut to Quarter Guard Pass</strong> · 3:06 · <a href="https://www.youtube.com/watch?v=bWYpnOWXuzk&t=65s" rel="noopener">Watch on YouTube from 1:05</a></p>
+
+</div>
 
 <div class="film-clip">
 

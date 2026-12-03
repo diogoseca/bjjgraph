@@ -46,6 +46,16 @@ description: "Learn the Arm Triangle from Twister Side Control in BJJ. Complete 
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "Reverse Arm Triangle from Twister Side Control",
+      "description": "Arm Triangle from Twister Side Control film study: Reverse Arm Triangle from Twister Side Control.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/yO920SUlJBI/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/yO920SUlJBI?start=141",
+      "url": "https://www.youtube.com/watch?v=yO920SUlJBI",
+      "duration": "PT334S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "Advanced Arm Triangle",
       "description": "Arm Triangle from Twister Side Control film study: Advanced Arm Triangle.",
       "thumbnailUrl": "https://i.ytimg.com/vi/CuhFzPhwvQA/hqdefault.jpg",
@@ -108,6 +118,14 @@ The position integrates naturally into the Twister Side Control attack chain alo
 
 <p class="section-subtitle">Watch Arm Triangle from Twister Side Control in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=yO920SUlJBI&start=141)
+
+<p class="clip-credit"><strong>Reverse Arm Triangle from Twister Side Control</strong> · 5:34 · <a href="https://www.youtube.com/watch?v=yO920SUlJBI&t=141s" rel="noopener">Watch on YouTube from 2:21</a></p>
+
+</div>
 
 <div class="film-clip">
 

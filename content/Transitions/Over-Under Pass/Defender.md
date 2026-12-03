@@ -160,6 +160,16 @@ description: "How to defend against the Over-Under Pass in BJJ. Recognition cues
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "Knee Shield Half Guard: Wrist Control and Roll vs the Over-Under",
+      "description": "Over-Under Pass (Defender) film study: Knee Shield Half Guard: Wrist Control and Roll vs the Over-Under.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/oWFZS5L73do/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/oWFZS5L73do?start=12",
+      "url": "https://www.youtube.com/watch?v=oWFZS5L73do",
+      "duration": "PT234S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "101 Retention - Early Double Under and Over Under Defense",
       "description": "Over-Under Pass (Defender) film study: 101 Retention - Early Double Under and Over Under Defense.",
       "thumbnailUrl": "https://i.ytimg.com/vi/RonrS17I1mA/hqdefault.jpg",
@@ -190,6 +200,14 @@ Defending the Over-Under Pass requires early recognition of the passer's grip co
 
 <p class="section-subtitle">Watch Over-Under Pass (Defender) in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=oWFZS5L73do&start=12)
+
+<p class="clip-credit"><strong>Knee Shield Half Guard: Wrist Control and Roll vs the Over-Under</strong> · 3:54 · <a href="https://www.youtube.com/watch?v=oWFZS5L73do&t=12s" rel="noopener">Watch on YouTube from 0:12</a></p>
+
+</div>
 
 <div class="film-clip">
 

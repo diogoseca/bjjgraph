@@ -46,12 +46,12 @@ description: "Master Electric Chair Transition from Lockdown. Step-by-step eleva
     {
       "@type": "VideoObject",
       "position": 1,
-      "name": "Electric Chair - Lockdown Half Guard",
-      "description": "Electric Chair Transition film study: Electric Chair - Lockdown Half Guard.",
-      "thumbnailUrl": "https://i.ytimg.com/vi/sMbaY4vG2mM/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/sMbaY4vG2mM",
-      "url": "https://www.youtube.com/watch?v=sMbaY4vG2mM",
-      "duration": "PT42S"
+      "name": "Technique: How to do the Electric Chair submission",
+      "description": "Electric Chair Transition film study: Technique: How to do the Electric Chair submission.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/Mpy_9vGEbeE/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/Mpy_9vGEbeE",
+      "url": "https://www.youtube.com/watch?v=Mpy_9vGEbeE",
+      "duration": "PT117S"
     },
     {
       "@type": "VideoObject",
@@ -125,9 +125,9 @@ Strategically, the Electric Chair Transition creates an immediate dilemma for th
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=sMbaY4vG2mM)
+![](https://www.youtube.com/watch?v=Mpy_9vGEbeE)
 
-<p class="clip-credit"><strong>Electric Chair - Lockdown Half Guard</strong> · 0:42 · <a href="https://www.youtube.com/watch?v=sMbaY4vG2mM" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Technique: How to do the Electric Chair submission</strong> · 1:57 · <a href="https://www.youtube.com/watch?v=Mpy_9vGEbeE" rel="noopener">Watch on YouTube</a></p>
 
 </div>
 

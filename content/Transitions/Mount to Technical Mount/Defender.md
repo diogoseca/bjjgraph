@@ -160,6 +160,16 @@ description: "Defend against the Mount to Technical Mount transition in BJJ. Lea
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "Trap and roll preventing technical mount",
+      "description": "Mount to Technical Mount (Defender) film study: Trap and roll preventing technical mount.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/lhZV216v92M/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/lhZV216v92M?start=26",
+      "url": "https://www.youtube.com/watch?v=lhZV216v92M",
+      "duration": "PT143S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "Technical mount escape #1 Out the back",
       "description": "Mount to Technical Mount (Defender) film study: Technical mount escape #1 Out the back.",
       "thumbnailUrl": "https://i.ytimg.com/vi/NHrpJdU8wCQ/hqdefault.jpg",
@@ -190,6 +200,14 @@ Defending the Mount to Technical Mount transition requires recognizing the attac
 
 <p class="section-subtitle">Watch Mount to Technical Mount (Defender) in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=lhZV216v92M&start=26)
+
+<p class="clip-credit"><strong>Trap and roll preventing technical mount</strong> · 2:23 · <a href="https://www.youtube.com/watch?v=lhZV216v92M&t=26s" rel="noopener">Watch on YouTube from 0:26</a></p>
+
+</div>
 
 <div class="film-clip">
 
