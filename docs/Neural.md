@@ -689,8 +689,7 @@ order: Search, **Explore** (an expandable list: Positions, Transitions, Submissi
 Principles, Learning — the category folds below), **Master the game** (U60 b: no Train header; the Path row left in
 v1.287.0), **Your lists**, **Last rolls**, and the **badge** at the foot, which shows today ("Today: 12
 of 20 cards · 2 rolls"; the day's rolls persist as `rollDays`) before it is opened and opens a short menu (Settings,
-Feedback, sign in/out; Terms · Privacy · GitHub small). Master the game opens on its first card, the next one peeking
-(PUX1); ≡ is its list (L1). A card or a settled hover is the map's one look (`_lookAt`). Last rolls: the roll history.
+Feedback, sign in/out; Terms · Privacy · GitHub small). Master the game opens its first card at once. A card or a settled hover is the map's one look (`_lookAt`). Last rolls: the roll history.
 The view ids are `explore` · `history`; a request for `challenges` (or `collection`) opens Master the game
 (`openCorridor`), and a stored `challenges` lands on the list, not written back. A lit page fades the rest of the
 map to 20%, easing on the wall clock. The icon stays reachable during a catch (U16 b, U66 a);
@@ -855,12 +854,12 @@ the 3 due longest come every session (an untouched one planned before the live s
 `_practiceGuard`). New cards come only when nothing due in this ruleset is left, by win-chance gain from standing (a hidden card
 waits in “Everything owed, oldest first”). A place's moves come first, as a cloze (L2; not on
 “Multiple choice”). The default goal is 20 (`dailyGoal`); it counts distinct graded questions and
-asked moves, mistakes included, once a day. Reveal earns nothing. With no game or answer yet, today's order serves, reviews
+asked moves, mistakes included, once a day. Show earns nothing. With no game or answer yet, today's order serves, reviews
 first, and says so. “Keep practising” deals the next round into
 the session, past the goal too; “More new cards” and a Path lesson add new ones at the player's press. A shared
 question is one obligation.
 
-Practice keeps the drawer's width. Under its Back: belt, stripes, format, progress.
+Practice is a card over the dimmed sidebar (v1.360.0): Show, then › grades; Space after Show hides (not had); ← → page.
 “Session details & queue” keeps reviewed counts, blocked debt, day notices, reasons, comparison controls
 and loading/retry states. Planner arrival appends even after a reveal or grade; it never replaces
 an engaged card or an in-flight press. Opening asks for the planner. Comparison

@@ -450,6 +450,10 @@ tried.**
 - **`?dual` prototype payloads** (v1.113–v1.125) — **retired v1.126.0**, accepted-and-ignored.
 - **`cardOrder` / Option ordering** (Settings) — **retired v1.122.0**; the key is dormant, not
   pruned, because a settings key can never be deleted.
+- **Master the game as a view of its own** (U135 a, v1.261.0; "‹ Master the game", U169 c) —
+  **reversed v1.360.0** (the owner's lab #38, #65, #71): a card over the dimmed sidebar, the
+  head keeps its logo. PUX1's ≡ and its peek (#43, #55), L2's bars, "Had it?", Done and Undo
+  (#50, #52, #76) and L2 item 12's ↑ ↓ (#61) went with it.
 
 ### Alternatives that were built or measured, and rejected — do not re-propose
 
@@ -24212,3 +24216,68 @@ win-chance gains move in gi as the Win % above.
 
 **Stored data.** None changes: no key is added, renamed or rewritten, and the rule reads no deck and writes nothing. In gi his
 dice are weighted differently, and so is every value the solver gives (Win %, the study's comparisons and the plan).
+
+## v1.360.0 — Master the game is a card laid over the sidebar: Show, then ›; the page follows the card (the owner's design lab, 3–4 Dec 2026, patches #38–#82)
+
+**His words.** "translate these changes into actual worktree implementation to PR into dev", then "make these effects actually
+work, not just mock data". The lab's patches (an old build, v1.303.0, with injected CSS/HTML/JS) are the visual spec; this
+entry is the practice card's area (build agent C). The goal slab and the account row are another agent's (B).
+
+**What a player sees.**
+- Opening Master the game no longer takes the sidebar over (#38, #71). The sidebar keeps the view it had (the list or a page,
+  its scroll, its search), dimmed to opacity .14 and saturate .3 (#66), and the card lies over its lower part. The head keeps
+  the BJJGraph logo (#65; "‹ Master the game" since v1.276.0). A press on the dimmed part, or on the head, folds the card.
+- The first card is open at once. No places list, no ≡ (#43, which takes PUX1's list button away; the list still shows where
+  a door asks for it, through `_masterList`), no belt block (#45), no peek of the next place (#55), no divider, no tallies (#76),
+  no "Shares cards with N other decks" (#74). A dark sheet, #0b0d18 (#58), with even 26 px sides (#79). "New" is quiet gold (#47).
+- Each card says what it is: "Multiple choice", "Flashcard" or "Guess the moves" (#53, #60).
+- Guess the moves (#50, #52, #72, #77, #78): the real answers are drawn from the start, blurred 5 px, out of the accessibility
+  tree and not selectable; the prompt is "Can you guess these N moves / from <place> <side>?". One action at a time: Show, then
+  ›. Space after Show is "Try again": the answers blur again and the card owes another look. › (or →) grades every asked move
+  had, through the app's one writer (`ngClozeDone` → `_gradeMoves`), unless Try again was pressed, then none had. A card never
+  shown is left ungraded. Show changes only the blur and the highlight. A card met again (←) is hidden again, with Show / Hide
+  on Space, a view that writes nothing. Retired with it: the bars, the "Had it?" toggles, Done, Next, the Undo line, the
+  "back on Tuesday" times (L2, U198–U204; `ngClozeBack`, `ngClozeSay` and their units).
+- Multiple choice (#54, #73, #75): no white frame, no dots; the question fits 2–3 lines and each answer one line, by measured
+  fitting (`ngFitCard`: the question 17 → 13 px, the answers one shared size 14 → 11 px, read from the laid-out boxes). Once
+  answered, the middle button goes and › leads (#59, #60: no "Next card").
+- The action is an outline pill (#69); the one solid action leads, the rest are quiet (#59).
+- Only ← → change the card (#61). ↑ ↓ no longer page practice (L2 item 12's ↑ ↓, newer word wins); a deck study keeps them.
+- The page follows the card (#48): the address and the title become the card's place (history replaced, not pushed), the
+  camera glides there (PUX1's `_cardLook`, already on dev), and the article and the landing are put away
+  (`_putReaderAway("practice")`, a new value of the free-roam latch; its backstop keeps it). On a computer a pill reads
+  "Show article ⌄" / "Hide article ⌃" (#49). After the fold the article stays away until you go somewhere else; the address
+  and title go back to where you were.
+- In article view the page behind dims too, all but the position in play (#82).
+- Adapted beyond the lab, where it never went: the card is alone from its first paint, before the planner's chunk lands
+  (`_masterMode` hides the belt block and the slim line in the drawer: P1-A at 390×631 found the answers under the bar);
+  the open place's row drops its gold tally with its count (#76); the session's end card stays, with "More new cards"
+  under it, compact (no 🎉, tighter pads) so both stand whole in the 390×631 card (P1-C); the hand is put away with the
+  landing, so the journeys of a move played beside an open card or cloze are retired (#48); a row in sight is a Tab stop,
+  so the keyboard still lights its way (L2b S4; its Had it? toggle went with #52).
+- Found and fixed on the way: the rules that reach outside the drawer (#48, #49, #82) first hung on an `html:has()`, which
+  re-styled the whole page on every map frame (a camera flight ran twenty times slower: early-presses.spec.ts); they hang
+  on one flag now, `<html data-practice-card>` (`ngCardFlag`, from `ngMasterCard` and `_layoutPane`). A tap on the map
+  that brings the drawer back no longer folds the card with its own click (only a press that began on the drawer folds).
+  A session kept across a page's own landing keeps the page's address for its fold (the card owns the address bar). The
+  article stays away after the card, its game does not: a page's reader holds the running roll's hand, so once no card is
+  open (Esc, the fold, the list) that hand is in sight and playable (`data-reader-practice`; the lab's latch hid it too).
+
+**The seam with the goal slab (agent B).** The card is anchored in ONE place: the drawer becomes a grid while practice is
+open (challenge-ui.css, `.ng-drill[data-practice-page]`), and the card's sheet and its navigation sit in the rows just above
+`.ng-acctwrap` (row 5). On dev that is the account row; on B's branch the slab lives inside it and marks itself
+`data-practice-slab`, and the card's foot then meets it square. A press on the slab folds the card through `drawerHome`: the
+drawer's own click, in its capture phase, takes it before the slab's own press (the lab's `.mxr7-go` fold, scoped to the
+drawer and to the named attribute). The slab's owner sets the attribute; on dev nothing carries it yet.
+
+**Owner decisions reversed (each cited at the code and in the pinning spec):** U135 a / U169 c (the brand names Practice) by
+#65; PUX1's ≡ and peek by #43 and #55; PUX1's belt line on top of a card (the owner, 1 Dec) by #45; L2's bars, Had it? and
+Done (U198, U201 b) by #50 and #52; L2 item 12's ↑ ↓ by #61; v1.276.0's "‹ Master the game" by #65.
+
+**Runs and bytes.** `npm run test:units`: 2,160 passed, 0 failed. `@curated` (local config, 2 workers): 63 of 64; the one red
+is bundle-version's stamp, because the copied site's postscript.js was built at v1.357.0 (a site build of this branch stamps
+v1.360.0). The practice journeys were run file by file; their reds were adapted to the card, then rerun green. One exception:
+practice-order's "warms up in slices" (50 ms bound at 4× CPU) is red at 64 to 99 ms, and as red on dev's own bundle at the
+same hour (77 ms, load average 9 to 10). `npm run ci:validate`: 27 of 29 steps; the two reds are actionlint, which is not
+installed on this seat. Eager gzip 399,267 B (dev 398,693, +574); deferred raw 590,936 B (+1,051, all gameplan.js; the
+ceiling raised in its own commit).
