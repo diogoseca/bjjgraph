@@ -24395,3 +24395,34 @@ the ceiling is set to that measure in its own commit (ruling A).
 - **Round 2 bytes.** Eager 398,779 B gzip, +86 B on dev v1.358.0's 398,693 B: 1,221 B under the action line, 1,037 B with ESC2's
   184 B. Deferred 591,594 B raw (+1,133 B on 590,461 B, settings-ui.js the most of it), the ceiling set to that measure in its own
   commit with the note's history restored; 8,406 B remain of the owner's 600,000.
+
+**Round 3 (the reader's round 2: MERGE, two one-line LOWs taken while it waits for the owner).**
+- **R2-1:** round 2's guard kept the held sentence only when BOTH plans were priced. A plan still pending at the new weight could
+  land first: after a press and a few answers, a model result appends `planSummary()` to a held session. It took the pending
+  plan's sentence, which has no value clause. The priced plan landing after it then kept that sentence, so "Why these decks?" had
+  no weight in it for the rest of the visit. The guard now asks only the HELD plan to be priced; a pending plan carries its lam
+  too. Without a press, `ov.lam` is `iv.lam`, so the default path cannot reach it. Test 7 lands a pending plan at 5 before the
+  priced one; with the old guard (L14) it is red on "a pending plan at 5 lands: the sentence stays 3's".
+- **R2-2:** the press asked for the price on the tap. At a new weight the plain law is 19 to 31 ms in node (the reader's
+  measure), about 80 to 120 ms on the 4x-slowed phone. It now asks after the frame, `setTimeout(..., 0)` as `_refreshGameplanUI`
+  does (and not after the app is destroyed). The open is a separate tap seconds later, so nothing is lost. The settings test
+  waits one turn for each check; on the tap (L15) it is red on "not on the tap: the price waits for the frame". Loss1 test 6
+  waits the same turn between the write and the call. The journey still presses, closes Settings and opens Master the game with
+  nothing polled first.
+- Left as the reader advised (R2-3): "More new cards" after a mid-session press adds rows ranked at the new weight under the held
+  sentence. Taking `more` from the held plan instead would ignore the player's latest choice.
+- **What R2-2 exposed: the price races the open.** After R2-2 the journey's press test went red at 1440x900, 4 of 4 runs ("worth
+  pending"); 390x631 stayed green. A probe of the same steps (in the browser, sampling the warm-up's pending flag every 2 ms
+  without asking for a plan) measured: the press at about 40 ms; the price starting 60-80 ms after it; on a phone it lands 70-90
+  ms later, around 170-210 ms. At 1440x900 the drawer row is already up, so the test reached the open about 100 ms after the
+  press, before the price had begun. Round 2's call on the tap had won that race by about 30 ms, hence its green CI. No person
+  closes Settings and taps a row in 100 ms, and the only fix for an open that fast is the open waiting for a price in flight:
+  the follow-up class (first open after a boot, a Gi / No-gi flip). So the journey waits one second, a person's pace, and still
+  never asks for the plan. Without the press's call (L8, a mutant build) the press tests stay red with that pause, 4 of 4 ("worth pending"); with it, on the clean build, 9 of 9 on four workers.
+- **Round 3 runs.** The nine touched and neighbouring unit files, 202 of 202. Mutants L8, L12, L14 and L15, each alone, every
+  file restored byte for byte, each red on a named test (L14 on "a pending plan at 5 lands: the sentence stays 3's", L15 on "not
+  on the tap: the price waits for the frame"). A clean build, then the same 18 journeys, payload-first-hand and the new journey:
+  234 of 235, the one red being the mouse press test above, before the pause.
+- **Round 3 bytes.** Eager 398,776 B gzip, +83 B on dev v1.358.0's 398,693 B: 1,224 B under the action line, 1,040 B with ESC2's
+  184 B. Deferred 591,635 B raw (+41 B on round 2), the ceiling set to that measure in its own commit; 8,365 B remain of the
+  owner's 600,000.
