@@ -4,10 +4,14 @@
 // they do against the real store. Statements still run one at a time, as D1 runs them.
 import { DatabaseSync } from "node:sqlite";
 
+// The store's own time is not the test's to freeze: tests/allowance_edge.test.mjs freezes `setTimeout` (FLAKE1, its hook), so
+// the latency keeps the real timer, taken before any test runs.
+const realSetTimeout = setTimeout;
+
 export function fakeD1({ latency = 0 } = {}) {
   const db = new DatabaseSync(":memory:");
   const calls = [];
-  const wait = () => (latency ? new Promise((r) => setTimeout(r, latency)) : Promise.resolve());
+  const wait = () => (latency ? new Promise((r) => realSetTimeout(r, latency)) : Promise.resolve());
   const stmt = (sql, args = []) => ({
     bind: (...a) => stmt(sql, a),
     first: async () => { calls.push(sql); await wait(); return db.prepare(sql).get(...args) ?? null; },

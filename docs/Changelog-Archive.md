@@ -24491,3 +24491,35 @@ burned an attempt or won the belt. **Now** `rollFromPosition` cancels it unless 
 (`_beltStarting`), after its ruleset refusal (a refused seat keeps the board, a live capstone included); `_bareMap` cancels
 it; a refused capstone start stops, its centre card hidden. A clean cancel: no attempt, no belt, no beat; nothing saved is
 touched. Pinned by content-capstone.spec.ts (7 CAP1 tests; C0-C5 and the one non-kill in its footer).
+
+## v1.363.0 — The allowance edge's tests read the store's answer on their own clock (FLAKE1); a refused or broken capstone start (the reader of PR #509)
+
+**FLAKE1, what it was** (dev's push run 47416957348, ci-validate, green on re-run): "ON, signed out: 90 new pages…" read
+`state=unknown` where it expects `open`, at the loop's first count, the test 318 ms long where it takes ~100. **Classified:
+TEST TIMING.** Every store count races a real 300 ms `setTimeout` (`within`, `STORE_MS`); its HMACs wait on the thread pool
+(WebCrypto). A process given no CPU for 300 ms before a count's last HMAC wakes to find the timer due first and fails open,
+although the store answers at once. The first count of a store is the most exposed (its salt reads come before the HMACs).
+- **Reproduced.** A 350 ms stall in hit 1's first store read gives the exact failure (`reason=store-timeout`, the count
+  still landing: a bound, not an abort); the same stall at hit 45 (after the HMACs) gives none. Under a 3% or 2% CPU quota
+  the real file failed 4 runs of 4 at that test (the concurrency test 4 of 4, the crawler and prefetch tests once each);
+  in one such run with every reason printed, 22 were `store-timeout` (one the slow-store test's own), the other unknowns
+  each a test's own subject. Plain 2-core oversubscription (103 file runs beside the unit suite,
+  156,600 probe hits) never stalled 300 ms. In CI: once in ~300 ci-validate runs since 16 Nov.
+- **What a visitor would see.** The documented fail-open: the page whole, no wall, `x-bjj-allowance: state=unknown;
+  reason=store-timeout`, the reason noted in `meter_daily` (under `waitUntil`). The count itself goes on unawaited and is
+  not under `waitUntil`, so the edge may drop it: that page goes uncounted. All of it runs only where the Pages variable
+  `METER_HOLD` is "on" (off by default).
+- **Fix, tests only.** allowance_edge.test.mjs freezes `setTimeout` file-wide (`t.mock.timers` in a `beforeEach`); the fake
+  store's latency keeps the real timer (_fake_d1.mjs captures it at load); the three tests whose subject is a bound take the
+  real clock back. The store's 300 ms is now pinned on both sides (no sooner than 250 ms, within 1 s), so freezing cannot
+  hide a bound cut to nothing. redirect_fallback_bundle.test.mjs's metered test, which counts through the same fake, freezes
+  after its build. Mutants: STORE_MS 0 and 30,000 red at the store-bound test only; `<= ?3` red at 19 tests; "counted" for
+  "open" red at 21; the hook removed under the stall red at 21; the fake's latency on the frozen clock red at 18 (a hang
+  fails fast). The stall itself: 0 red. Under the same quotas: 34 of 34, 4 runs of 4.
+
+**The capstone's start** (app.src.jsx `startBeltTest`). Low 1: a start the ruleset refuses gives back the capstone it
+replaced (`was`), as `rollFromPosition`'s comment says a refused seat keeps the board's roll; CAP1 had set it to null, so a
+live capstone's roll went on as an ordinary one on 14 moves (unreachable today: all five starts are allowed in both
+rulesets). Info 4 (older than CAP1): a throw in the capstone's own `rollFromPosition` cancels it, so the half-started
+ordinary roll cannot end as the capstone and write. content-capstone.spec.ts: two CAP1 tests; L1 (CAP1's null) red at the
+first only, I4 (no catch) red at the second only, its write shown (attempts.white 2 -> 3).

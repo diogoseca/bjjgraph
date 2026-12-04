@@ -635,6 +635,57 @@ test.describe("CAP1: a capstone lives only in the roll it starts", () => {
     expect(disk?.won?.[WHITE.id]?.byPoints, "the belt won, by a tap").toBe(false);
     expect(Object.keys(disk.won || {}), "no other belt won").toEqual([WHITE.id]);
   });
+
+  test("a capstone start the ruleset refuses while another capstone is live gives that one back: it plays on, and its end writes", async ({ page }) => {
+    // the reader of PR #509's Low 1: `startBeltTest` had already replaced the live capstone when the refusal came, and set it
+    // to null, so the board's roll went on as an ordinary one on the capstone's 14 moves. A refused seat keeps the roll the
+    // board has, a live capstone included (`rollFromPosition`)
+    const j = journey(page);
+    const { b0 } = await startWhite(page, j, (p) => p.evaluate(() => (window as any).__neural.setGiMode("nogi")));
+    const before = await capstoneOf(page);
+    await page.evaluate(() => {
+      const a = (window as any).__neural;
+      (window as any).__capstoneA = a._beltTest;
+      const t = a.curriculum.belts[0].test;   // the authored fixture of the refused-start test: a no-gi-barred start
+      t.startNodeId = "Positions/Spider-Guard"; t.startDeckKey = "Spider Guard|Bottom";
+    });
+    await openTrack(page);
+    await page.locator(`[data-capstone="${WHITE.id}"] button`).click();
+    await j.advance(300);
+    expect(await page.evaluate(() => (window as any).__neural.evTextRef.current?.textContent || ""), "premise: the refusal is said").toMatch(/gi-only/);
+    expect.soft(await capstoneOf(page), "the board's roll as it was: the capstone live, its 14 moves").toEqual(before);
+    expect.soft(await page.evaluate(() => (window as any).__neural._beltTest === (window as any).__capstoneA), "the very capstone that was live").toBe(true);
+    await page.evaluate(() => (window as any).__neural.endRound("lose", "Armbar"));
+    await j.advance(500);
+    expect((await beatsFrom(page, b0)).filter((b: string) => b.startsWith("belt_test")), "the refused start's own beat (Low 2, known), then the live one's verdict")
+      .toEqual(["belt_test_start", "belt_test_lost"]);
+    expect((await beltsOf(page)).disk?.attempts, "its end writes its attempt").toEqual({ white: SAVED_ATTEMPTS.white + 1 });
+  });
+
+  test("a throw in the capstone's own start cancels it: the half-started roll is an ordinary one and its end writes nothing", async ({ page }) => {
+    // the reader of PR #509's Info 4 (older than CAP1): `_beltStarting` was reset by its `finally`, but `_beltTest` stayed on a
+    // roll begun on the ordinary budget, and that roll's end wrote. The throw is made AFTER the roll is staged, in the
+    // capstone's own `rollFromPosition` (the latest point a throw can come from it)
+    const j = journey(page);
+    await j.boot("/", { initialState: savedBlob() });
+    await j.land("Mount Top");
+    await page.waitForFunction(() => !!(window as any).__neural?.curriculum, null, { timeout: 30_000 });
+    const b0 = await page.evaluate(() => (window as any).__neural.beats.length);
+    const saved = await beltsOf(page);
+    const threw = await page.evaluate(() => {
+      const a = (window as any).__neural, orig = a.rollFromPosition;
+      a.rollFromPosition = function (...x: any[]) { const r = orig.apply(this, x); if (this._beltStarting) throw new Error("FLAKE1 test throw"); return r; };
+      try { a.startBeltTest("white"); return null; } catch (e: any) { return String(e && e.message); } finally { a.rollFromPosition = orig; }
+    });
+    expect(threw, "premise: the start threw, from its own roll").toBe("FLAKE1 test throw");
+    const c = await page.evaluate(() => { const a = (window as any).__neural; return { live: !!a._beltTest, starting: !!a._beltStarting, max: a.maxMoves }; });
+    expect.soft(c, "no capstone, the flag down, the ordinary budget").toEqual({ live: false, starting: false, max: c.max });
+    expect.soft(c.max, "the ordinary budget").not.toBe(WHITE.test.maxMoves);
+    await page.evaluate(() => (window as any).__neural.endRound("lose", "Armbar"));
+    await j.advance(500);
+    expect.soft((await beatsFrom(page, b0)).filter((b: string) => b.startsWith("belt_test")), "the start's beat, and no verdict").toEqual(["belt_test_start"]);
+    expect(await beltsOf(page), "the saved belts as they were").toEqual(saved);
+  });
 });
 
 // CAP1 RED-PROOF (v1.361.0; each mutant rebuilt into the served bundle, the 7 CAP1 tests run; test N = the Nth CAP1 test):
@@ -649,5 +700,8 @@ test.describe("CAP1: a capstone lives only in the roll it starts", () => {
 //   C4  `startBeltTest` goes on after a refused start: red at 6 only (live, the budget 11 -> 14).
 //   C4b the refused start's centre card left up: red at 6 only ("White Foundations capstone", opacity 1).
 //   C5  `_beltStarting` never set: red at the six that start a capstone (no capstone hand is ever dealt); green at 6.
+//   (v1.363.0, the reader of PR #509) L1 a refused start drops the capstone it replaced (CAP1's line): red at the Low 1 test
+//       only (the capstone gone, not the same object, no verdict at its end). I4 the throw's `catch` removed (dev's): red at
+//       the Info 4 test only (the capstone live after the throw; its end gave a verdict and wrote an attempt, white 2 -> 3).
 // The drawer's search does not pin `rollFromPosition`'s clear: its seat press opens the page, and `_leaveRollForReference`
 // already cleared the capstone on dev (C0 and C1 green there, measured), so test 4 presses a place on the map beside the drawer.
