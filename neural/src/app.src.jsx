@@ -1476,10 +1476,11 @@ class Component extends DCLogic {
         // ...AND LAST, THE PAGE (ESC1; the owner, 1 Dec 2026: "pressing Esc should close current article (also change url
         // without reloading the whole page and zoom out slowly to reveal all nodes as visible in the viewport"). Only when
         // nothing above is up, one press per layer. The bare map's own close (`_closePage`: the page whole, free roam, the
-        // address pushed, a roll under way filed in Last rolls as the press files it), then the whole map (`_pullBack`).
-        // Never from a text field (its Esc is the drawer's, above). It stops where the press stops: free roam, and a
-        // Principle, a Learning entry or a System (reference law). Pinned by e2e/journeys/esc-closes-article.spec.ts.
-        else if (!typing && this._closePage()) this._pullBack();
+        // address pushed, a roll under way filed in Last rolls as the press files it, the roll's start and every mark of it
+        // gone (ESC2, `_bareMap`), then the whole map (`_pullBack`). Never from a text field (its Esc is the drawer's, above).
+        // It stops where the press stops: free roam, and a Principle, a Learning entry or a System (reference law). Pinned by
+        // e2e/journeys/esc-closes-article.spec.ts and e2e/journeys/esc-leaves-roll.spec.ts.
+        else if (!typing) this._closePage();
       } else if (!typing && this.deckShown && this._viewMode === "history" && this._drillView === "home" && !this._paneStudyActive() && (e.key === "ArrowLeft" || e.key === "ArrowRight" || e.key === "ArrowUp" || e.key === "ArrowDown")) {
         // LAST ROLLS' KEYS (L3, ruling 2): ↑ ↓ walk the places; ← → do nothing here (they paged the deck a row held until
         // v1.293.0), and are still taken, so they never reach the branches below. ⏎ and Space are further down (`_placeOpen`).
@@ -14368,16 +14369,17 @@ class Component extends DCLogic {
     // stays: the landing card comes back with the tap, unless the tray's own suppression holds it.
     if (!this._traySup) this._suppressLand(false);
     this.closeDeckIfStudying();        // mobile-only by design (the drawer owns the screen there)
-    this._closePage();
+    this._closePage();                 // ...which is Esc's close, whole, the camera included (ESC2)
   }
   /**
-   * THE PAGE OF A PLACE, CLOSED: the map alone, and the address the site's root (BGCLOSE). Two callers: a press on the
-   * bare map (`_tapBackground`), and Esc when nothing is above the page (`_onKey`, ESC1, which then pulls back to the whole
-   * map, `_pullBack`).
+   * THE PAGE OF A PLACE, CLOSED: the map alone, and the address the site's root (BGCLOSE). Two callers, the same close
+   * (ESC2): a press on the bare map (`_tapBackground`), and Esc when nothing is above the page (`_onKey`, ESC1). Both end on
+   * the bare map (`_bareMap`) and pull back to the whole map (`_pullBack`).
    *  · NOT WHEN NOTHING OF A PLACE IS UP (`_roam`): free roam already, or a Principle, a Learning entry or a System,
    *    which is a page opened on purpose and stays (reference law, U123: `_leaveRollForReference` sets the same flag).
    *  · A ROLL UNDER WAY is closed with it and filed in Last rolls exactly as free roam always filed it (`_closeRoll`,
-   *    inside `_enterRoam`); nothing new is stored.
+   *    inside `_enterRoam`); nothing new is stored. A roll still STARTING (no landing yet: "Starting the roll") has nothing
+   *    to file (`rollLog` is empty until its first landing), and is cancelled whole (`_bareMap`).
    *  · THE ADDRESS is PUSHED, so the browser's Back brings the page back and Forward closes it again. Quartz's router
    *    answers both by remounting the app on the entry it lands on: Back is a fresh arrival on the page, and Forward
    *    boots on this entry, which carries `ngMap` so that the boot stands the map alone instead of dealing the root's
@@ -14412,8 +14414,51 @@ class Component extends DCLogic {
     // +8.5 s). It stays open in the drawer as it is (pane law: a press on the map does not touch the drawer), unlit.
     { const z = this._czAt(); if (z) z.c.free = true; }
     this._enterRoam();
+    this._bareMap();
     this._pushUrl("/", { ngMap: true });
+    this._pullBack();
     return true;
+  }
+  /**
+   * LEAVING A ROLL LEAVES NO TRACE (ESC2; the owner, 4 Dec 2026): "Pressing Escape should, even when it says 'Starting the
+   * roll' and it hasn't shown us the roll yet and hasn't started zooming towards a node, already cancel it. It should stop
+   * showing 'Starting the roll' and stop showing or highlighting any node it has highlighted in the process yet." / "At any
+   * point that we're playing the game, if I click Escape or if I click the graph, it exits it with no trace of it: no
+   * article, no selected node, no previous highlights, nothing." / "no toasts". The screen after `_closePage` is the bare map:
+   * the page, the hand and the card went in `_enterRoam`; this takes what it left (measured on v1.357.0 by the survey in the
+   * archive's ESC2 entry), each a writer of a single slot that the close did not end (CLAUDE.md 6.5):
+   *  · THE START. A close during the boot's intro left `introDone` false, so the intro handed over and dealt a roll anyway
+   *    (`updateCamera`); now it hands over to nothing, as a map-alone boot does. The staged arrival (`_endArrival`: the
+   *    camera's wide beat and glide, the name in flight, `_arriveLabelT`, the opening's token) ended only with its own
+   *    timers, which `clearTimers` had just dropped: "Starting the roll" stayed up for good, and `draw()` went on marking
+   *    and naming the start node (`drawFocus` reads `_arriveLabelT`). Its board's styles go back with the token.
+   *  · THE CENTRE AND THE ANNOUNCER (`.ng-evtoast`, the app's toast): the kicker, a verdict, the opponent's sentence, "New
+   *    roll in Ns…". Hidden, and no countdown stamp left for a later write to honour.
+   *  · THE ROLL'S MARKS ON THE MAP: each node's light (`flare`: the landing's ripple to the dealt moves, the trail, the
+   *    victory cascade; drawn and named for 3.2 s), the ripple, the comet trail, the pulse, the landing's settle.
+   *  · A NOTICE (`showNextChallengeReward`, the reward card): one up goes back to the front of its queue, and the queue is
+   *    HELD (`_rewardBare`), so neither the card nor a release the close queued (`clearTimers`' `_rewardAfter`, `_chainEnd`)
+   *    shows one on the bare map. Its LIFTERS: a roll beginning (`startRoll`, `rollFromPosition`: `_noticesBack`) and a
+   *    reward earned after the close (`queueChallengeReward`). Nothing is lost: the card shows then, whole.
+   * What it does NOT touch: anything stored (the roll was filed by `_closeRoll` exactly as before), the drawer (pane law),
+   * the camera (the caller's pull-back), and a place the drawer lights on purpose (`_shown`, a cloze: their own lifters).
+   */
+  _bareMap() {
+    this.introDone = true;
+    this._endArrival();
+    this.hideCenter(); this.endZoom = false;
+    this._evCountdown = null;
+    if (this.evRef.current) this.evRef.current.style.opacity = "0";
+    for (const n of this.nodes || []) n.lit = -99;   // as ingest leaves a node no light has touched
+    this.ripples = []; this.trail = []; this.pulse = null; this.activeMove = null; this._settleT = null;
+    this._rewardBare = true;
+    this.holdChallengeReward?.();
+  }
+  /** `_rewardBare`'s lifter on a roll beginning (`startRoll`, `rollFromPosition`): the held notice shows, its full time. */
+  _noticesBack() {
+    if (!this._rewardBare) return;
+    this._rewardBare = false;
+    if (this.showNextChallengeReward) queueMicrotask(() => this._challengeRewardActive || this.showNextChallengeReward());
   }
   _enterRoam() {
     if (this._roam) return;
@@ -14433,15 +14478,10 @@ class Component extends DCLogic {
     this._putReaderAway(true);
     this.setPaused(true);
     this.focusIdx = -1; this.pulse = null; this.activeMove = null;
-    // centred on where you stood, in the visible graph rect, pulled back a little
-    const t = this.nodes && this.nodes[this.currentPos]
-      && this._fitView([this.currentPos], { minW: Math.min(this.graphW * 1.1, (this.cam.vw || this.graphW * 0.2) * 1.5) });
-    if (t) {
-      this.camTarget = t;
-      this.holdCamera();
-    }
+    // (the camera is the close's: `_pullBack`, after it. Until ESC2 the map press framed the node it closed, a little wider,
+    // which during a roll's start went on flying towards that node: "centred on where you stood, pulled back a little")
     // ...AND FREE ROAM ENDS A STAGED BOARD'S FRAMING (ESC1). `_staged` outlives the close, and `stagedIdle` (updateCamera)
-    // re-aimed the camera at the closed page's node the moment the lease above ran out: measured on v1.308.0, the map press
+    // re-aimed the camera at the closed page's node the moment the pull-back's lease ran out: measured on v1.308.0, the map press
     // went back from vw 220 to the reading zoom (147) at 8 s, and Esc's whole map from 2241 to 147. A real pan ends it the
     // same way (attachInput); staging again (`stageRollAt`) turns it back on. Pinned by esc-closes-article.spec.ts.
     this._stagedCamFree = false;
@@ -20876,6 +20916,7 @@ class Component extends DCLogic {
     // restaging ends the roll you were in: archive it, clear it, repaint Last rolls — one seam
     this._closeRoll();
     this._roam = false; // any fresh roll leaves free roam
+    this._noticesBack();   // ...and its held notice shows (ESC2, `_bareMap`)
     this._lastActor = null; this._currentDeckKey = null;
     if (!(pageArrival && this._sessionShown())) { this._sessionNodes = null; this._session = null; this._inSession = false; }   // REFSEARCH-2
     this.moveCount = 0; this.maxMoves = 9 + ((this.rng("max-moves") * 4) | 0);
@@ -21603,6 +21644,7 @@ class Component extends DCLogic {
     // the roll that just ended becomes a PAST roll here — archive, clear, repaint (_closeRoll)
     this._closeRoll();
     this._roam = false; // any fresh roll leaves free roam
+    this._noticesBack();   // ...and its held notice shows (ESC2, `_bareMap`)
     this._lastActor = null;
     this._startSpot = null; // the crack a weak-spots opening is about, for the toast below
     if (!(keepShownSession && this._sessionShown())) { this._sessionNodes = null; this._session = null; this._inSession = false; }   // EARLY1
@@ -24696,7 +24738,8 @@ class Component extends DCLogic {
       // this same event). On the bare map each of them used to take the ladder's first step as well (the film stopped
       // AND the question was declined: measured on v1.293.3); with one press closing the page they would have closed the
       // menu, or the film, and the whole page with its roll. On the bare map that press now does its one thing; on a
-      // node it does what it always did (the film ends and the node is staged).
+      // node it does what it always did (the film ends and the node is staged), except during a roll, where a press on a
+      // node is a press on the map (ESC2) and does its one thing too.
       if (ptrs.size === 0) spent = this._pressAway === e.timeStamp || (!!this._replay && !closing);
       if (this._replay && !closing) this.stopReplay("input");
       // ...and it ends a look: the roll it was holding resumes (`_showPlace`). THAT PRESS DOES THAT AND NOTHING ELSE
@@ -24813,10 +24856,22 @@ class Component extends DCLogic {
             // (14 to 28 px at 1440) the two orbs can be told apart, and the half pressed is the half meant, as everywhere.
             const sh = this._shownNode(), op = sh && sh.pi >= 0 && this._hover.idx === sh.pi ? this.nodes[sh.pi] : null, ly = this._LY || ((q) => q.y);
             if (op && Math.hypot(sh.x - op.x, ly(sh) - ly(op)) * this.W / this.cam.vw < 8) this._hover.idx = sh.idx;
-            const hitNode = this.nodes[this._hover.idx];
-            if (e.type === "pointerup") this._trackExplore(this._hover.idx, "graph");
-            if (this._hover.idx === this.currentPos) this.openDossier(this._hover.idx);
-            else this.stageRollAt(this._hover.idx);
+            // DURING A ROLL A PRESS ON A NODE LEAVES IT, AS ONE ON THE BARE MAP DOES (ESC2; the owner, 4 Dec 2026: "if I click the
+            // graph, it exits it with no trace"; the orchestrator's ruling a on the survey). The map is not an answering surface (a
+            // move is played from the hand or the card, never from its orb), and at the roll's zoom the orbs fill the screen (the
+            // one you stand on ~150 px across on a computer), so a press meant to leave mostly landed on one and started a new
+            // roll. THREE ONE-PRESS PATHS WENT WITH IT, by that ruling: a new roll at another place (now two presses: this one
+            // leaves, the next, on the bare map, stages it as a press in free roam always did); a press on the node you stand on
+            // rebuilding the roll there; and the end screen's press on a place staging it (restart-notice.spec.ts, claim 2).
+            // NOT a roll, so routed as before: free roam and a reference page (`_roam`); the drawer open beside the map (pane law:
+            // the drawer holds the game); a place the drawer showed (`_shownNode`, pressed as named, L3); a press that has
+            // already closed something of its own (`spent`: a film ended, a menu shut), as on the bare map.
+            if (!this._roam && !this.deckShown && !sh) { if (!spent) this._tapBackground(); }
+            else {
+              if (e.type === "pointerup") this._trackExplore(this._hover.idx, "graph");
+              if (this._hover.idx === this.currentPos) this.openDossier(this._hover.idx);
+              else this.stageRollAt(this._hover.idx);
+            }
           } else if (!spent) { this._tapBackground(); }
         }
         dragging = false; closing = false; spent = false; el.style.cursor = "grab";
