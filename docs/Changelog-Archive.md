@@ -24357,3 +24357,41 @@ before pressing the row: 6 of 6 on four workers (each test twice). `ci:validate 
 **Bytes.** Eager +45 B gzip on dev v1.358.0's own figure (398,693 → 398,738): the read, its one caller and the worth's `lam` in
 neural.js. Deferred +849 B raw (590,461 → 591,310): the row and its focus hand-back in settings-ui.js, the singular in gameplan.js;
 the ceiling is set to that measure in its own commit (ruling A).
+
+**Round 2 (PR #507's independent reader: FIX FIRST, the table reproduced with 0 differences).**
+- **MEDIUM 1, the first visit after a press was unpriced.** The press ran `set` and the redraw and nothing else. The weight
+  keys the one-slot value memo, so the press invalidated the price, and nothing started a new one until the next open of
+  Master the game. That open found the value pending and dealt the whole visit by how often things come up (a held session keeps
+  its rows), with no weight in the sentence: the first thing a player would try. My journey had met it and was made to poll the
+  plan first, which hid it. Now the press makes the drawer's lazy call, `planSummary(1)` (the plain law, then the value's solves
+  in slices after the frame). The journey presses, closes Settings and opens Master the game with nothing polled first; on a
+  build without the call (L8) its press tests are red. Not closed, named for a follow-up: the same hole after a Gi / No-gi flip
+  (the two Settings buttons are `setGiMode`'s only callers; the same lazy call in `setGiMode` very likely closes it, not
+  measured) and the first open after a boot (the open would have to wait for the price).
+- **LOW 2:** 18b's tabs share one storage, so a cloud merge that skipped the key passed it. mods_sync 18c-18e (the reader's
+  probe, kept) use two devices with their own storage: a new device takes the weight, two open devices take each other's newer
+  press, a newer daily goal from a device that never touched the weight leaves it. L9 (the merge skips the key) is red on all
+  three.
+- **LOW 3:** the one-reader scan counted `"lossWeight"` in double quotes only. It now counts every `lossWeight` token on a code
+  line, any quotes, in every `*.src.js(x)` build input: three in app.src.jsx, three in settings-ui.src.js, none elsewhere (L10, a
+  read in single quotes, and L11, the key as a constant in another module, are red). A read built from pieces still passes.
+- **LOW 4:** my first ceiling commit replaced the deferred note's history (20,699 characters) with one entry; it is restored, the
+  new entry in front, as every PR before did.
+- **LOW 5:** a held session took a new plan's sentence while keeping its cards and their `value`, so a weight changed
+  mid-session made "Why these decks?" say "5 wins" over cards picked at 3. `_practiceAppend` now keeps the held sentence when
+  both plans are priced and their weights differ (L12 red on loss1 test 7). A visit dealt while the value was pending still
+  takes the priced sentence when the price lands, as before this PR: part of the class above.
+- **LOW 6:** the PR's table now says the "60 new" view is one plan with a goal of 60, a proxy, not three days with reviews coming
+  due; and that the gi white belt's gain by its own measure holds from standing only (−1.90 to +0.23 at 1, −2.94 to +2.21 at 2
+  over the six starts).
+- **LOW 7, ruled:** the row reads as a sentence on screen, "A loss counts as [1] [2] [3] [4] [5] wins" ("win" at 1; the word is
+  for the eye, each button's label says it), the line saying where it applies under it (L13 red). No analytics event.
+- **Round 2 runs.** The touched and neighbouring unit files (adding gameplan_runtime, which drives `_practiceAppend`) 202 of 202.
+  Mutants L8-L13, each alone, every file restored byte for byte, each red on a named test. A clean build, then the same 18
+  journeys, payload-first-hand and the new journey: 234 of 235. The red was practice-order's "the value warms up in slices" on the
+  phone slowed 4x: its longest warm-up task took 65 ms against 50, with three other workers running. That test alone, three times
+  in each viewport on one worker: 6 of 6, so contention; nothing in this PR touches the warm-up. On a build without the press's
+  call (L8) the journey's two press tests are red ("worth pending"). `ci:validate --keep-going`: 27 of the 29 steps it replays pass; step 25 is the database package (`@electric-sql/pglite`) this machine's shared install lacks, and step 26 (units) is then 2,157 of 2,158, the one being allowance_sql on that same package.
+- **Round 2 bytes.** Eager 398,779 B gzip, +86 B on dev v1.358.0's 398,693 B: 1,221 B under the action line, 1,037 B with ESC2's
+  184 B. Deferred 591,594 B raw (+1,133 B on 590,461 B, settings-ui.js the most of it), the ceiling set to that measure in its own
+  commit with the note's history restored; 8,406 B remain of the owner's 600,000.
