@@ -316,7 +316,7 @@ test("6. practice done signed out later joins at the next sign-in", async () => 
 
 test("7. the guest copy stays byte for byte, and the account's settings and email consent stay its own", async () => {
   const h = harness(); await h.boot();
-  // LOSS1 (v1.360.0): the loss weight is the account's too, as its daily goal (the guest's newer choice never moves it)
+  // LOSS1 (v1.362.0): the loss weight is the account's too, as its daily goal (the guest's newer choice never moves it)
   const g = h.get(); g.settings = { emailMarketing: true, dailyGoal: 50, lossWeight: 5 }; g._settingsAt = { emailMarketing: 9e12, dailyGoal: 9e12, lossWeight: 9e12 }; h.practise({ prep: { "Mount|Top": 4 } });
   h.mem.setItem(M.ngProgressLocalKey(A), JSON.stringify({ format: "bjj-progress-owner-v1", owner: A, blob: { v: 2, settings: { emailMarketing: false, dailyGoal: 20, lossWeight: 2 }, settingsAt: { emailMarketing: 5, dailyGoal: 5, lossWeight: 5 } }, savedAt: 1 }));
   // the sign-in re-saves the outgoing guest copy (savedAt moves); the JOIN must not touch it after that

@@ -24492,7 +24492,7 @@ burned an attempt or won the belt. **Now** `rollFromPosition` cancels it unless 
 it; a refused capstone start stops, its centre card hidden. A clean cancel: no attempt, no belt, no beat; nothing saved is
 touched. Pinned by content-capstone.spec.ts (7 CAP1 tests; C0-C5 and the one non-kill in its footer).
 
-## v1.360.0 — A loss counts as N wins: a setting, 1 to 5, default 3, for the new cards Master the game picks (LOSS1; the owner's U229 c)
+## v1.362.0 — A loss counts as N wins: a setting, 1 to 5, default 3, for the new cards Master the game picks (LOSS1; the owner's U229 c)
 
 **His answer (U229 c):** the weight is the player's, whole steps 1 to 5, default 3. A DRAFT PR that waits for the owner on its
 measurement; the row's words are proposed and his to change.
