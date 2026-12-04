@@ -7526,9 +7526,11 @@ class Component extends DCLogic {
     // changes only what the NEXT steps read: "More new cards" (`more`) and the plan's own summary; the rows stay.
     if (old && old.order === "worth" && !round && !(chosen && chosen.length)) {
       const held = new Set(s.keys);
-      // ...and its sentence stays the one its cards were dealt by when the new plan was priced at another loss weight (LOSS1;
-      // PR #507's reader, LOW 5): "a loss counting as 5 wins" over cards picked at 3 would be untrue (the held `value` stays 3's)
-      const ov = old.value, iv = incoming.value, repriced = !!(ov && iv && ov.status === "ok" && iv.status === "ok" && ov.lam !== iv.lam);
+      // ...and its sentence stays the one its cards were dealt by when the new plan is at another loss weight (LOSS1; PR #507's
+      // reader, LOW 5): "a loss counting as 5 wins" over cards picked at 3 would be untrue (the held `value` stays 3's). PRICED OR
+      // NOT (round 2, R2-1): a plan still pending at 5 carries its lam too, and taking its sentence (no value clause) left it for
+      // the rest of the visit, since the priced one landing after it then kept that. Without a press `ov.lam` is `iv.lam`
+      const ov = old.value, iv = incoming.value, repriced = !!(ov && iv && ov.status === "ok" && ov.lam !== iv.lam);
       s.plan = { ...old, more: incoming.more.filter(r => !held.has(r.key)), status: incoming.status, comparison: incoming.comparison,
         assumptions: incoming.assumptions, missing: incoming.missing, why: (!repriced && incoming.guarded === old.guarded && incoming.why) || old.why };
       this._paintGameplanProgress(s);

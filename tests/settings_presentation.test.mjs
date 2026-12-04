@@ -354,9 +354,12 @@ test("the Practice tab's loss weight: 1 to 5 after Answer mode, 3 pressed for no
   assert.deepEqual(said(), [true, "wins", true, true], "it reads: A loss counts as, the buttons, wins, then the line");
   assert.equal(row.querySelector("[data-weight-unit]").getAttribute("aria-hidden"), "true", "the word is for the eye; each button says it");
   assert.equal("lossWeight" in app.settings, false, "rendering wrote nothing"); const saved = calls.saved;
-  assert.deepEqual(priced, [], "drawing the row prices nothing");
+  // the price is asked for AFTER THE FRAME (PR #507's reader, R2-2: the tap does not wait for the plain law), so every "prices
+  // nothing" here waits the same one turn a press's price would take
+  const turn = () => new Promise((r) => setTimeout(r, 0));
+  await turn(); assert.deepEqual(priced, [], "drawing the row prices nothing");
   card.querySelector('[data-weight-pick="3"]').click(); assert.equal("lossWeight" in app.settings, false, "a press on the pressed one writes nothing");
-  assert.equal(calls.saved, saved); assert.deepEqual(priced, [], "and prices nothing");
+  await turn(); assert.equal(calls.saved, saved); assert.deepEqual(priced, [], "and prices nothing");
   // the press focuses the button, as a real one does; the redraw hands focus to the pressed one (a keyboard press on 5 stays on 5)
   const five = card.querySelector('[data-weight-pick="5"]'); five.focus(); five.click(); assert.equal(app.get("lossWeight"), 5, "a press writes the whole number");
   const drawn = card.querySelector('[data-weight-pick="5"]');
@@ -364,10 +367,11 @@ test("the Practice tab's loss weight: 1 to 5 after Answer mode, 3 pressed for no
   assert.equal(document.activeElement, drawn, "focus is on the redrawn 5, the pressed one");
   assert.ok(app._settingsAt.lossWeight > 0, "with its own stamp (the per-key merge)"); assert.equal(calls.saved, saved + 1);
   assert.deepEqual(pressed().filter(([, p]) => p === "true"), [["5", "true"]], "and it is drawn pressed");
-  assert.deepEqual(priced, [[1, 5]], "the press prices the new weight once, the drawer's lazy call, after the write");
+  assert.deepEqual(priced, [], "not on the tap: the price waits for the frame");
+  await turn(); assert.deepEqual(priced, [[1, 5]], "a turn later the new weight is priced once, the drawer's lazy call, after the write");
   card.querySelector('[data-weight-pick="1"]').click();
   assert.deepEqual(said()[1], "win", "1 pressed: the word is singular");
-  assert.deepEqual(priced, [[1, 5], [1, 1]]);
+  await turn(); assert.deepEqual(priced, [[1, 5], [1, 1]]);
   for (const odd of [9, 0, 2.5, "4", -1]) {
     app.settings.lossWeight = odd; await app.openSettings("flashcards");
     assert.deepEqual(pressed().filter(([, p]) => p === "true"), [["3", "true"]], `a stored ${JSON.stringify(odd)} shows 3, what the plan plays`);

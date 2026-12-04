@@ -33,6 +33,9 @@
 //   L10 a second read in single quotes (X9, LOW 3)                  -> 5 here
 //   L11 the key as a constant in another module (X10, LOW 3)        -> 5 here
 //   L12 a held session takes the sentence of a plan priced at another weight (LOW 5) -> 7 here
+// Round 3 (the reader's round 2):
+//   L14 the guard asks the incoming plan to be priced too (R2-1, round 2's own code)   -> 7 here (the pending landing)
+//   L15 the price on the tap, not after the frame (R2-2)                              -> settings_presentation "loss weight"
 //   L13 the on-screen word always "wins" (LOW 7)                    -> settings_presentation "loss weight"
 import { test } from "node:test";
 import assert from "node:assert/strict";
@@ -161,7 +164,8 @@ test("6. a press prices the new weight before the next open: the open finds it r
   for (const frame of ["gi", "nogi"]) {
     const a = app(frame, one(app(frame)));
     assert.equal((await settled(a)).value.lam, 3, `${frame}: premise, priced at 3`);
-    a.set("lossWeight", 5); a.planSummary(1);
+    // the press: the write, then the drawer's lazy call one turn later (after the frame, R2-2), then the warm-up's slices
+    a.set("lossWeight", 5); await new Promise((r) => setTimeout(r, 0)); a.planSummary(1);
     await slices();
     const open = a.planSummary();
     assert.deepEqual([open.value.status, open.value.lam, said(open)], ["ok", 5, "5 wins"], `${frame}: the open after the press is priced at 5`);
@@ -175,15 +179,21 @@ test("6. a press prices the new weight before the next open: the open finds it r
 
 // A HELD SESSION KEEPS THE SENTENCE ITS CARDS WERE DEALT BY (PR #507's reader, LOW 5; app.src.jsx `_practiceAppend`). A held
 // worth session keeps its rows and its `value` when a new plan lands (STAGE3-R1); it took the new plan's sentence too, so a
-// weight changed mid-session made "Why these decks?" say "5 wins" over cards picked at 3. Now a plan priced at another weight
-// leaves the sentence; one at the same weight still brings its own (the control).
-test("7. a session held at 3 keeps saying 3 when a plan priced at 5 lands on it; the same weight still brings its sentence", async () => {
+// weight changed mid-session made "Why these decks?" say "5 wins" over cards picked at 3. Now a plan at another weight leaves
+// the sentence, PRICED OR NOT (round 2, R2-1: a plan still pending at 5 landing first, as a model result can bring it after a
+// press and a few answers, left its no-value sentence for the rest of the visit, the priced one then keeping that); one at the
+// same weight still brings its own (the control).
+test("7. a session held at 3 keeps saying 3 when a plan at 5 lands on it, pending and then priced; the same weight still brings its sentence", async () => {
   const a = app("gi", one(app("gi")));
   a._paintGameplanProgress = () => {};
   const p3 = await settled(a);
   const s = { practice: true, keys: p3.queue.slice(), idx: 0, plan: p3 };
   a._session = s;
   a.set("lossWeight", 5);
+  const pending = a.planSummary();
+  assert.deepEqual([pending.value.status, pending.value.lam, said(pending)], ["pending", 5, undefined], "premise: at once the plan at 5 is pending, its sentence without the weight");
+  a._practiceAppend(s, pending);
+  assert.deepEqual([s.plan.value.lam, said(s.plan)], [3, "3 wins"], "a pending plan at 5 lands: the sentence stays 3's");
   const p5 = await settled(a);
   assert.deepEqual([p5.value.lam, said(p5)], [5, "5 wins"], "premise: the new plan is priced at 5 and says so");
   a._practiceAppend(s, p5);

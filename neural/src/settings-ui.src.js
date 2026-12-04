@@ -381,8 +381,10 @@ renderSettings() {
             // THE NEW WEIGHT IS PRICED NOW (PR #507's reader, MEDIUM 1): the drawer's lazy call (the plain law, then the value's
             // solves in slices after the frame). Without it nothing priced the new weight until the next open of Master the game,
             // which found the value pending and dealt that whole visit by how often things come up (a held session keeps its
-            // rows). A Gi / No-gi flip has the same hole and is NOT closed here (its own handler; named for a follow-up)
-            if (this._gameplanRuntime) this.planSummary(1);
+            // rows). AFTER THE FRAME (round 2, R2-2), as `_refreshGameplanUI` asks: the plain law at a new weight is 19-31 ms
+            // here, about 80-120 ms on a 4x-slowed phone, and the tap must not wait for it. A Gi / No-gi flip has the same hole
+            // and is NOT closed here (its own handler; named for a follow-up)
+            setTimeout(() => { if (!this.__ngDestroyed && this._gameplanRuntime) this.planSummary(1); }, 0);
           });
           b.type = "button"; b.setAttribute("data-weight-pick", String(v)); b.setAttribute("aria-pressed", v === cur ? "true" : "false");
           b.setAttribute("aria-label", v === 1 ? "1 win" : v + " wins");
