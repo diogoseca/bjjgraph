@@ -329,15 +329,16 @@ test("the Flashcards tab: Daily goal, Answer mode (Auto chosen for nothing store
   card.querySelector('[data-mode-pick="classic"]').click(); assert.equal(app.get("mcMode"), "classic", "Recall is the stored classic (SETH3: the value never changes)");
 });
 
-// LOSS1 (v1.360.0; the owner's U229 c): "A loss counts as 1 2 3 4 5 wins", under Daily goal. 3 is pressed for a player who
+// LOSS1 (v1.360.0; the owner's U229 c): "A loss counts as 1 2 3 4 5 wins", the tab's last row (after Answer mode, so one Tab still
+// goes from Daily goal into Answer mode: e2e/journeys/settings-choices.spec.ts). 3 is pressed for a player who
 // pressed nothing, with nothing written (the default is the app's read, `lossWeight`); a stored oddity shows 3 pressed, the
 // weight the plan plays; a press writes the whole number and redraws with it pressed; a press on the pressed one writes nothing.
 // The plan reading it: tests/loss1_loss_weight.test.mjs.
-test("the Practice tab's loss weight: 1 to 5 under Daily goal, 3 pressed for nothing stored with no write, a press writes it", async () => {
+test("the Practice tab's loss weight: 1 to 5 after Answer mode, 3 pressed for nothing stored with no write, a press writes it", async () => {
   const {app,card,calls}=fixture();
   assert.equal(await app.openSettings("flashcards"),true);
   const text = card.textContent, at = (s) => { const i = text.indexOf(s); assert.ok(i >= 0, "drawn: " + s); return i; };
-  assert.ok(at("Daily goal") < at("A loss counts as") && at("A loss counts as") < at("Answer mode"), "under Daily goal, above Answer mode");
+  assert.ok(at("Daily goal") < at("Answer mode") && at("Answer mode") < at("A loss counts as"), "Daily goal, Answer mode, then the loss weight, last");
   const row = card.querySelector("[data-settings-loss-weight]"), pressed = () => card.querySelector("[data-settings-loss-weight]").querySelectorAll("[data-weight-pick]")
     .map((b) => [b.getAttribute("data-weight-pick"), b.getAttribute("aria-pressed")]);
   assert.ok(row, "the row is marked");
@@ -347,7 +348,11 @@ test("the Practice tab's loss weight: 1 to 5 under Daily goal, 3 pressed for not
   assert.equal("lossWeight" in app.settings, false, "rendering wrote nothing"); const saved = calls.saved;
   card.querySelector('[data-weight-pick="3"]').click(); assert.equal("lossWeight" in app.settings, false, "a press on the pressed one writes nothing");
   assert.equal(calls.saved, saved);
-  card.querySelector('[data-weight-pick="5"]').click(); assert.equal(app.get("lossWeight"), 5, "a press writes the whole number");
+  // the press focuses the button, as a real one does; the redraw hands focus to the pressed one (a keyboard press on 5 stays on 5)
+  const five = card.querySelector('[data-weight-pick="5"]'); five.focus(); five.click(); assert.equal(app.get("lossWeight"), 5, "a press writes the whole number");
+  const drawn = card.querySelector('[data-weight-pick="5"]');
+  assert.notEqual(drawn, five, "the redraw drew the row again (premise)");
+  assert.equal(document.activeElement, drawn, "focus is on the redrawn 5, the pressed one");
   assert.ok(app._settingsAt.lossWeight > 0, "with its own stamp (the per-key merge)"); assert.equal(calls.saved, saved + 1);
   assert.deepEqual(pressed().filter(([, p]) => p === "true"), [["5", "true"]], "and it is drawn pressed");
   for (const odd of [9, 0, 2.5, "4", -1]) {

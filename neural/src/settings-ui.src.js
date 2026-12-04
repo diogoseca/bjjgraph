@@ -308,6 +308,9 @@ renderSettings() {
     // A CHOICE CARD THAT HAS FOCUS (SETH4) gets it back on the redraw: the chosen card of the same group (an arrow key's choice, or
     // the card a click just chose), as the group list's tab does above.
     const radio = ae && card.contains(ae) && ae.getAttribute("role") === "radio" && ae.closest("[data-choices]") ? ae.closest("[data-choices]").getAttribute("data-choices") : null;
+    // LOSS1: the loss weight's five buttons are no radios, so the rule above misses them: one that had focus hands it to the pressed
+    // one (a keyboard press on 5 stays on 5, not on <body>)
+    const weight = !!(ae && card.contains(ae) && ae.getAttribute("data-weight-pick"));
     card.innerHTML = "";
     const head = el("div", "ng-set-head");
     head.innerHTML = '<div class="ng-set-top"><h2>Settings</h2><button type="button" class="x ng-set-x" aria-label="Close settings">&times;</button></div>';
@@ -343,8 +346,22 @@ renderSettings() {
       inp.type = "number"; inp.value = this.practiceGoal(); inp.min = "5"; inp.max = "200"; inp.setAttribute("aria-label", "Daily goal");
       inp.addEventListener("change", () => { this.set("dailyGoal", this.practiceGoal(parseInt(inp.value))); inp.value = this.practiceGoal(); });
       g.appendChild(inp); sec.appendChild(g);
-      // THE LOSS WEIGHT (LOSS1, v1.360.0; the owner's U229 c): five buttons under the words (beside them, five 44 px buttons
-      // and the words do not fit a 390 px phone), the chosen one pressed. It reads the app's `lossWeight` (its one source, which
+      // ANSWER MODE (v1.282.0, owner 15 Nov; rulings R2, SET1-GO): ONE SWITCH, ONE MEANING, everywhere a card is asked (the
+      // app's `_answerMode`, beside `mcActive`). Auto first and the default for a player who pressed nothing: the reader's
+      // default, never a write (nothing here or in the app writes `mcMode` unless the player presses a choice). The stored
+      // values never change (auto / mc / classic); the names and lines are NG_ANSWER_MODES' (SETH3, above). The words say
+      // where it applies, in his order of things: no "HERE", no "study surface".
+      {
+        // SETH4: the three as choice cards, every line shown; Auto is tagged "Recommended" (the owner's default since v1.282.0).
+        const mode = words(el("div", "ng-set-row"), "Answer mode", "How a card asks you, in Practice and in a roll.");
+        mode.appendChild(choiceCards("mode", "Answer mode", NG_ANSWER_MODES, this.get("mcMode", this._answerMode()), "data-mode-pick",
+          (v) => { this.set("mcMode", v); this.renderSettings(); }, ["auto", "Recommended"]));
+        mode.setAttribute("data-answer-mode", "1");
+        sec.appendChild(mode);
+      }
+      // THE LOSS WEIGHT (LOSS1, v1.360.0; the owner's U229 c): the tab's LAST row, after Answer mode, so Daily goal and Answer
+      // mode stay next to each other (e2e/journeys/settings-choices.spec.ts walks one Tab from Daily goal into Answer mode). Five
+      // buttons under the words (beside them, five 44 px buttons and the words do not fit a 390 px phone), the chosen one pressed. It reads the app's `lossWeight` (its one source, which
       // turns a stored oddity into 3), so a button is pressed for whatever the plan plays; only a press writes the key. The words
       // are proposed, the owner's to change. Its markers are new: `data-settings-loss` and `data-loss-pick` were the retired
       // loss-aversion row's, and tests and e2e/journeys/loss-aversion.spec.ts assert those stay absent. Pinned by
@@ -361,19 +378,6 @@ renderSettings() {
           seg.appendChild(b);
         }
         lw.appendChild(seg); sec.appendChild(lw);
-      }
-      // ANSWER MODE (v1.282.0, owner 15 Nov; rulings R2, SET1-GO): ONE SWITCH, ONE MEANING, everywhere a card is asked (the
-      // app's `_answerMode`, beside `mcActive`). Auto first and the default for a player who pressed nothing: the reader's
-      // default, never a write (nothing here or in the app writes `mcMode` unless the player presses a choice). The stored
-      // values never change (auto / mc / classic); the names and lines are NG_ANSWER_MODES' (SETH3, above). The words say
-      // where it applies, in his order of things: no "HERE", no "study surface".
-      {
-        // SETH4: the three as choice cards, every line shown; Auto is tagged "Recommended" (the owner's default since v1.282.0).
-        const mode = words(el("div", "ng-set-row"), "Answer mode", "How a card asks you, in Practice and in a roll.");
-        mode.appendChild(choiceCards("mode", "Answer mode", NG_ANSWER_MODES, this.get("mcMode", this._answerMode()), "data-mode-pick",
-          (v) => { this.set("mcMode", v); this.renderSettings(); }, ["auto", "Recommended"]));
-        mode.setAttribute("data-answer-mode", "1");
-        sec.appendChild(mode);
       }
       // (the training-day email row moved to the Notifications tab in v1.150.0)
       // "RECALL MODE (IN PLAY)" LEFT SETTINGS in v1.282.0 (R2): its job is Auto's (a card right twice asks front and back
@@ -651,6 +655,7 @@ renderSettings() {
     }
     this._settingsTabRow(nav, tab, refocus, tabs, body);
     if (radio) { const r = body.querySelector('[data-choices="' + radio + '"] [aria-checked="true"]'); if (r) r.focus({ preventScroll: true }); }
+    if (weight) { const w = body.querySelector('[data-weight-pick][aria-pressed="true"]'); if (w) w.focus({ preventScroll: true }); }
     // A new opening starts at its group (the first group is the top); a redraw keeps the panel where it was.
     if (fresh) { if (tab !== tabs[0][0]) this._settingsJump(tab, false); } else body.scrollTop = panelY;
     // HIDESEC2: a closed part's message (reader.src.js notice) opens Settings here, at that part's own switch: scrolled to the middle,

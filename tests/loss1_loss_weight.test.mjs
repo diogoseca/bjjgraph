@@ -23,6 +23,7 @@
 //                                                                     its tests (rendering Settings wrote the key)
 //   L5 a stored oddity read as itself (no clamp: `v || 3`)         -> 1, 2 here; settings_presentation "loss weight"
 //   L6 the sentence says "1 wins"                                  -> 2 here
+//   L7 the redraw drops focus from a pressed weight button         -> settings_presentation "loss weight" ("focus is on the redrawn 5")
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
