@@ -640,6 +640,7 @@ class Reader {
     // is named separately in attachInput: pointerdown must not capture the wrap.
     contents.style.pointerEvents = "auto";
     listen(contents, "click", event => this.link(event));
+    listen(contents, "scroll", () => this.indexFade(), { passive: true });
     for (const type of ["wheel", "touchstart", "focusin"]) listen(contents, type, event => {
       this.readingInteraction(); event.stopPropagation();
     }, { passive: true });
@@ -647,13 +648,17 @@ class Reader {
     const hit = this.app._nodeAndRoleForPath(path), node = this.app.nodes[hit.idx];
     const indexTitle = element("h2", {}, title);
     if (node) {
-      const role = node.ty === "positions" ? /\/Bottom$/.test(path) ? "Bottom" : "Top"
-        : /\/Defender$/.test(path) ? node.ty === "submissions" ? "Escaping" : "Defending" : "Attacking";
-      // D-338 (owner, reversing D-331 N1): one phrase, role first, the qualifier in line:
-      // "Escaping Loop Choke from Half Guard", never "Loop Choke · Escaping / from Half Guard".
-      const qual = this.app.nodeQual(node);
-      indexTitle.textContent = role + " " + this.app.graphName(node);
-      if (qual) indexTitle.append(" ", element("small", {}, qual));
+      // UXLAB #92, #94, #95 (owner, 2026-12-04, reversing D-338's "role first, the qualifier in line"): the NAME leads and the role
+      // follows it in a quieter italic, in the graph's own word for that seat ("the first toc item should be like Side Control
+      // _Bottom_ (no aka Side Mount)"; "Attacking ... should match the specific Finishing instead of Attacking ... same thing for
+      // other roles"). `seatWord` is the canvas sub-line's vocabulary: Top/Bottom, Finishing/Escaping, Attempting/Defending. A hub's
+      // path names no seat and reads as the primary one, as before. The origin ("from Twister Side Control") is the second line, a
+      // real subtitle in small letters ("the front position is also important to be shown at the bottom of Twister attacking");
+      // an alias, a family alias or a kind in brackets (`nodeQual`'s other answers) is not shown here.
+      const word = this.app.seatWord(node.ty, !/\/(Bottom|Defender)$/.test(path)), from = this.app.splitName(node.t).from;
+      indexTitle.replaceChildren(this.app.graphName(node) + " ", element("em", { class: "ng-reader-role" }, word[0] + word.slice(1).toLowerCase()));
+      // (the space reads as one: a block's leading space is not painted, and a screen reader and textContent say the line apart)
+      if (from) indexTitle.append(" ", element("small", { class: "ng-reader-from" }, from));
     }
     contents.append(indexTitle);
     // D-338: the index navigates and shows what is closed; it no longer opens or closes a
@@ -1243,6 +1248,14 @@ class Reader {
     }
     if (best && best !== this.indexBest) { this.indexBest = best; c.scrollTop = best.offsetTop - c.clientHeight / 2 + best.clientHeight / 2; }
   }
+  // UXLAB #88: the index scrolls with no scrollbar, so an edge fades only while there is more of it that way: "t" above, "b" below
+  // (reading.css). Read on the index's own scroll and after each layout of its band; it writes one attribute and nothing else.
+  indexFade() {
+    const c = this.contents;
+    if (!c || c.hidden) return;
+    const fade = (c.scrollTop > 1 ? "t" : "") + (c.scrollTop + c.clientHeight < c.scrollHeight - 1 ? "b" : "");
+    if ((c.getAttribute("data-toc-fade") || "") != fade) fade ? c.setAttribute("data-toc-fade", fade) : c.removeAttribute("data-toc-fade");
+  }
   layout() {
     if (this.layoutFrame || this.app.__ngDestroyed) return;
     this.layoutFrame = requestAnimationFrame(() => { this.layoutFrame = 0; this.layoutNow(); });
@@ -1479,7 +1492,20 @@ class Reader {
       if (toc) {
         toc.hidden = root.dataset.readerReady !== "true" || !fits;
         root.toggleAttribute("data-indexed", !toc.hidden);
-        for (const [key, value] of Object.entries({ left: lead, right: "auto", top, "max-height": Math.max(44, end - top) })) style(toc, key, value);
+        // UXLAB #88 (owner, 2026-12-04: "TOC fits between search and play"): the index is a band of the map's left column, 12px under
+        // the lowest control at its top (the sidebar button and search, `.ng-logo`/`.ng-search`) and 12px over the highest at its foot
+        // (`[data-map-foot]`: the map's own controls in that corner join by carrying the attribute, and call `_reader.layout()` when
+        // they show or hide). Only a control that is painted and stands over the index's x-range counts; with none, the band runs
+        // from the reader's own top to the article's end, as before. The rows scroll inside the band (reading.css: no scrollbar,
+        // a fade at an edge only while there is more that way, `indexFade`). THE ONE WRITER of the index's inline geometry is this
+        // block: the lab's mock-up fought it from outside every 600ms and the index jumped each second.
+        const column = (selector, edge) => [...a.wrapRef.current.querySelectorAll(selector)].flatMap(el => {
+          const r = rect(el);
+          return r?.height && r.right > lead && r.left < lead + tocWidth && getComputedStyle(el).visibility != "hidden" ? [r[edge]] : [];
+        });
+        const bandTop = Math.max(top, ...column(".ng-logo,.ng-search", "bottom").map(y => y + 12)), bandEnd = Math.min(end, ...column("[data-map-foot]", "top").map(y => y - 12));
+        for (const [key, value] of Object.entries({ left: lead, right: "auto", top: bandTop, "max-height": Math.max(44, bandEnd - bandTop) })) style(toc, key, value);
+        this.indexFade();
       }
       root.toggleAttribute("data-reference", reference);
       for (const s of [...this.gameSections, this.sections.find(s => s.type === "videos")]) if (s) this.paintPart(s);

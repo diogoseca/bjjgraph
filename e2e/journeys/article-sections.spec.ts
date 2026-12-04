@@ -482,7 +482,9 @@ test('current node stays centred while the native article crosses it at every wi
 for (const viewport of [{ width: 1440, height: 900 }, { width: 1152, height: 900 }, { width: 1024, height: 768 }, { width: 768, height: 1024 }, { width: 390, height: 844 }]) {
   // STALE CONTRACT (D-338, owner): no header names Questions or Moves and the index has no eyes.
   // Each closes with its own ✕ and leaves a legible label that names the surface it reopens.
-  // The index heading reads role first, one phrase (reversing D-331 N1).
+  // CLAIM CHANGED: UXLAB #92, #94, #95 (owner, 2026-12-04), reversing D-338's "role first, one phrase": the index heading reads the
+  // NAME first, then its seat in the graph's own word (`seatWord`: Finishing/Escaping on a submission) as a quieter italic, and the
+  // origin as a small subtitle line under both; an alias is not shown there.
   // STALE CONTRACT (D-355, U9 b and U11): the index sits LEFT of the column; where it shows, a closed part
   // leaves no label in the content and its index row (closed, with its eye) reopens it. Without the index
   // the compact label keeps its 44px target, its contrast and the surface it names.
@@ -492,8 +494,19 @@ for (const viewport of [{ width: 1440, height: 900 }, { width: 1152, height: 900
     await expect(page.locator(READY)).toBeVisible()
     await j.readerLayoutSettled()
     await expect(page.locator('[aria-label="Reading perspectives"]')).toHaveCount(0)
-    await expect(page.locator('.ng-reader-toc h2')).toHaveText('Escaping Loop Choke from Half Guard')
-    expect(await page.locator('.ng-reader-toc h2 small').evaluate(e => getComputedStyle(e).display), 'the qualifier stays in the phrase').toBe('inline')
+    await expect(page.locator('.ng-reader-toc h2')).toHaveText('Loop Choke Escaping from Half Guard')
+    const head = await page.locator('.ng-reader-toc h2').evaluate(h => {
+      const em = h.querySelector('em.ng-reader-role')!, small = h.querySelector('small.ng-reader-from')!, cs = (e: Element) => getComputedStyle(e)
+      const box = (e: Element) => e.getBoundingClientRect()
+      return { name: h.firstChild!.textContent, role: em.textContent, from: small.textContent,
+        roleFace: [cs(em).fontStyle, cs(em).fontWeight, cs(em).fontSize, cs(em).fontFamily.split(',')[0], cs(em).color],
+        fromFace: [cs(small).display, cs(small).fontWeight, cs(small).fontSize, cs(small).color], nameFace: [cs(h).fontSize, cs(h).fontFamily.split(',')[0]],
+        under: box(small).height ? box(small).top >= box(em).bottom - 1 : null }
+    })
+    expect(head, 'the name leads; the seat is a quieter italic in the graph\'s word; the origin is its own small line').toMatchObject({
+      name: 'Loop Choke ', role: 'Escaping', from: 'from Half Guard', nameFace: ['16px', '"Space Grotesk"'],
+      roleFace: ['italic', '500', '12.5px', '"Plus Jakarta Sans"', 'rgb(163, 172, 198)'], fromFace: ['block', '500', '10.5px', 'rgb(143, 152, 181)'] })
+    if (viewport.width >= 1350) expect(head.under, 'the origin is a line under the name and its seat').toBe(true)
     // U104, U108 a (owner, 2026-11-09, as built): the index reads as the screen does, Moves, the question, the video, the article.
     // v1.253.0 (owner, 2026-11-09): "it's just Video on the index right?"
     expect((await page.locator('.ng-reader-toc-row a').allTextContents()).slice(0, 4)).toEqual(['Moves', 'Questions', 'Video', 'How it works'])
@@ -587,7 +600,7 @@ for (const viewport of [{ width: 1440, height: 900 }, { width: 1152, height: 900
     await page.mouse.click(other.x, other.y)
     await j.advance(6000)
     await expect(page.locator(READY)).toHaveAttribute('data-reader-path', LOOP.replace('/Defender', '/Attacker'))
-    await expect(page.locator('.ng-reader-toc h2')).toHaveText('Attacking Loop Choke from Half Guard')
+    await expect(page.locator('.ng-reader-toc h2')).toHaveText('Loop Choke Finishing from Half Guard')   // UXLAB #92: the graph's word
     expect(await state(page)).toMatchObject({ played: false, misses: 0 })
     expect(await page.evaluate(() => {
       const a = (window as any).__neural;
