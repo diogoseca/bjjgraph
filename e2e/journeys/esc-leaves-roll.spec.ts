@@ -435,5 +435,29 @@ for (const v of VIEWS) test.describe(v.name, () => {
   })
 })
 
-// RED-PROOF (v1.359.0; each one replacement in neural/src, rebuilt into the served bundle under the build lock, this file run,
-// the source restored and rebuilt after): filled in by the mutant run.
+// RED-PROOF (v1.359.0; each one replacement in neural/src, rebuilt into the served bundle under the build lock, the named
+// tests run at both sizes, the source restored and rebuilt after; every red at the claim it names, none at a premise):
+//  K1  `_bareMap` without `introDone = true`: red at all four "at the intro, before the start is picked" (+1 s: the boot's
+//      intro hands over anyway, the centre back: a late arrival)
+//  K2b `_bareMap` without `_endArrival`: red at all six "at Starting the roll, the camera flying in" (+0.1 s: the start node
+//      still named, "position:Mount Top")
+//  K6  `_closePage` without `_pullBack`: red at the same six (the start node's drawn radius grows after the press: 8.5 to
+//      73.7 px at 1440, 2.3 to 20.0 at 390: the camera still flying in)
+//  K2  no node's light cleared: red at "Esc at your turn" and "…the end screen's verdict", both sizes (+0.1 s: lit nodes still
+//      named, "lit:Cross Collar Choke from Mount", "lit:S-Mount Transition": a highlight left)
+//  K8  the opponent's ended chain kept: red at all four "Esc / a press on the bare map at his turn" ("chain:Mount Top")
+//  K3  the announcer not hidden: red at both "Esc at his turn" ("Your Gift Wrap failed / Opponent goes for …")
+//  K9  `_bareMap` without its centre line: red at 22, every start and restart moment, both sizes (+0.1 s: "Starting the
+//      roll / Mount", "Restarting the roll / …" still up)
+//  K3b the notice queue not held (`_rewardBare` unread): red at both "a notice held by his turn…" (a toast up at +0.1 s)
+//  K3c the hold never lifted (`_noticesBack` empty): red at both "a notice up on your turn…" (the next roll never shows it)
+//  K4  `_enterRoam` without `_putReaderAway(true)`: red at both "Esc at your turn" (the page left open: 11 article
+//      sections and the index)
+//  K5  the node branch never leaves (`if (false)`): red at all six node presses at your turn (another place, a move of your
+//      hand, the node you stand on: the address the node's)
+//  K5b `_tapBackground` without `_closePage`: red at both "a press on the bare map at your turn" (the click path not wired:
+//      the address the place's)
+//  K7  the held board not exempt: red at both "a place's board held before its first move…" (one press left instead of
+//      staging)
+// NON-KILL here: none of the 13. The one that moved is restart-notice.spec.ts's M2 (`clearTimers`' end-screen lines), named
+// there.

@@ -24289,3 +24289,88 @@ convention strings; the ceiling set to that measure in its own commit (ruling A)
 
 **Stored data.** None changes: no key is added, renamed or rewritten, no probability, draw or Win % moves (the same policy and
 the same Win % before and after, at all 48 measured starts). Only which decks a comparison may show changes.
+
+## v1.359.0 — Leaving a roll leaves no trace: Esc, a press on the map, even while the roll is starting (ESC2; the owner, 4 Dec 2026)
+
+The owner, 4 December: "Pressing Escape should, even when it says 'Starting the roll' and it hasn't shown us the roll yet and
+hasn't started zooming towards a node, already cancel it. It should stop showing 'Starting the roll' and stop showing or
+highlighting any node it has highlighted in the process yet." And: "At any point that we're playing the game, if I click
+Escape or if I click the graph, it exits it with no trace of it: no article, no selected node, no previous highlights,
+nothing." "no toasts". Seat esc, report `bjj-orchestrator/reports/esc.md`.
+
+**What it was** (a survey of v1.357.0, 88 cases: eight moments of a roll, Esc and a press on empty map, 1440x900 with a mouse
+and 390x631 with touch, read 0.6 s and 5 s after the press). ESC1's close (`_closePage`) put the page away but not the roll
+around it:
+- before the start was picked, the boot's intro handed over anyway and a roll started 2 s after the close;
+- during "Starting the roll" and "Restarting the roll" the text stayed up for good with the start node named and starred:
+  `_arriveLabelT` was ended only by the timers the close had just dropped;
+- on his turn "Your … failed / Opponent goes for …" stayed up for good (the announcer is hidden by `clearExecution`, which
+  free roam never reaches);
+- the hand's light (up to 18 ripples, 14 nodes lit and named), the trail and the victory light stayed on the map ~3 s;
+- the map press framed the node it closed, a little wider, and during a start went on flying towards it;
+- a reward notice queued behind the roll could show on the bare map (`clearTimers` and the chain's end release the queue);
+- (found by the new journey's first run) on his turn the opponent's chain (OPP1) stayed named and lit for its 0.6 s fade.
+
+**What shipped.** `_bareMap`, called by `_closePage` after `_enterRoam`, so Esc and every press that closes take the same
+path: the start cancelled whole (`introDone`, `_endArrival`), the centre and the announcer hidden, every node's light, the
+ripples, trail and pulse and the opponent's ended chain cleared, and the notice queue held (`_rewardBare`) until the next
+roll begins (`_noticesBack`, at both roll starts; `queueChallengeReward` also lifts it, a new notice being the player's own).
+The map press now pulls back to the whole map as Esc does (`_pullBack`), so `_enterRoam` no longer frames anything.
+
+**The ruling on node presses (a).** The map is not an answering surface (only the hand and the card answer), so during a roll
+a press on ANY node leaves it too: "if I click the graph, it exits it". A drag, a swipe or a pinch only moves the camera.
+"During a roll" is `!_roam && !deckShown && !_shownNode() && !(paused && !_played)`; a place's board held before its first
+move (a URL arrival, a list or search pick) is reading, not a roll, and keeps its one press: another place stages there, and
+the pair's other half switches the seat (D-318 U6a, `readingOtherHalf`, ten specs). Three one-press paths are LOST, by the
+ruling:
+1. a new roll at another place mid-roll now takes two presses: the first leaves, the second (on the bare map) stages it, as a
+   press in free roam always did;
+2. a press on the node you stand on no longer rebuilds the roll there;
+3. at the end screen (the verdict, then the countdown) a press on a place leaves instead of staging it
+   (restart-notice.spec.ts claim 2, rewritten to assert the exit and the second press).
+The visible way to start a roll after leaving: a press on any place on the bare map (`stageRollAt`), and in the drawer Last
+rolls and Practise here.
+
+**Stored data: none changes.** `_closeRoll` files exactly as before: nothing before the first landing, `roll_discarded` after
+a landing with no move, `roll_archived` into Last rolls after a move. Measured identical before and after, 24 of 24. The only
+key written before a start shows is the first-visit marker (`bjj-neural-firstroll`), as before.
+
+**The specs that pressed the old way.** A survey bundle reported each press that reached a new ESC2 path (a node press
+leaving a roll, a held board's one press kept) by a beacon placed in the running test by time: 677 tests in 70 files (every
+file that presses Esc or the map), 34 beacons, none unplaced. Seven reds. Six pressed a node mid-roll and expected the old
+staging; each now asserts the leave and keeps its claim, said at its site: restart-notice.spec.ts claim 2 (four tests: the
+exit, then a second press on a place stages it framed close; its "the reader is back where it was" went with the page that
+press now closes), announcer-coherence.spec.ts (renamed "…does not survive a press on another node"; every assertion on the
+line, the window and the stamp kept), defending-arrivals.spec.ts (the caught orb's press leaves with no trace; a second
+restages a calm journey, judged by the same `calm`), last-rolls-places.spec.ts (with nothing named, the half-pick asserted on
+the bare map after the leave) and reading-meter.spec.ts (three: a mid-roll press is two presses, `leaveByPress` then the
+place). The seventh, map-light.spec.ts "a still board, Show then Esc", touched no ESC2 path (no beacon); green 4 of 4 on this
+build, a notice-timing race. 19 passing tests in 6 files used the held board's one press (map-press-closes-page 11,
+article-sections, free-roam-article and hidden-sections 2 each, land-layers and roll-card 1 each), and pass as they are.
+
+**The journey and its mutants.** `e2e/journeys/esc-leaves-roll.spec.ts`, 70 tests at 1440x900 (mouse) and 390x631 (touch),
+asserting by what is drawn and present (the centre, the announcer, the card, the film, the hand, every article section and
+the index, the names and the light the frame drew, the address), at +0.1 s and through the 3 s after: Esc and a press on the
+bare map at 12 moments (the intro, the pick, the camera flying in, the board mounting, the hand dealt, the hand-over, your
+turn, between turns, his turn, the verdict, the countdown, Restarting the roll), a node press at 4, a drag and a pinch that
+keep the roll, the held board's one press, the notice held and given back, the way back after the end screen, and the stored
+records as today at each. Each mutant one replacement, rebuilt, its named tests run at both sizes, restored: K1 the intro's
+hand-over left (a roll arrives late, 4 red); K2b the start's arrival left (its node named, 6); K6 no pull-back (the camera
+goes on flying in, 6); K2 the light left (a highlight, 4); K8 the chain left (4); K3 the announcer left (2); K9 the centre
+left (22); K3b the notice not held (a toast at the close, 2); K3c the hold never lifted (2); K4 the reader left (the page
+open, 2); K5 the node branch not wired (6); K5b the map press not wired (2); K7 the held board not exempt (2).
+restart-notice's M2 (`clearTimers`' end-screen lines, all three) went green through that file, the close now covering them;
+it is red again at a new 1440 test, the drawer open at the end screen and a place pressed beside it (the staging path still
+through `clearTimers`; the framing, 2.9 px against 5.3). M2b and M2c alone are named non-kills there.
+
+**Real time, slow profile** (CPU x4, 400 ms latency, 200 kB/s, a cold cache, no pumped clock, 8 s of frames after each
+press): Esc on the phone before the pick and at 0, 400, 700, 1000 and 1500 ms into "Starting the roll", and on the desktop
+before the pick and at 150, 700 and 1500 ms; a tap on the phone at seven moments, twice (14 taps, each one's landing read
+from its pointerdown: 11 on bare map, 3 on a node). Every one: the bare map at once, 0 late frames, the start node's drawn
+radius never growing after the press, the camera back at the whole map. Two faults of the measurement, found and fixed: the
+first finder's 700 ms tap landed on a hand card that rose between finding and tapping (the finder now keeps above the hand),
+and where the start's close framing left no bare point it made no tap (it now presses a node).
+
+**Bytes.** Eager gzip 398,884 B against dev v1.358.0's 398,693 (its deploy log): +191 B (raw +500), 1,116 B under the action
+line; deferred unchanged (590,461 B). A first reading showed deferred 72,119 B over: a stale worker core from an earlier
+build of this branch, left in `neural/dist/` (which `dev:neural:app` copies whole); removed, the figure is dev's.
