@@ -24523,3 +24523,154 @@ live capstone's roll went on as an ordinary one on 14 moves (unreachable today: 
 rulesets). Info 4 (older than CAP1): a throw in the capstone's own `rollFromPosition` cancels it, so the half-started
 ordinary roll cannot end as the capstone and write. content-capstone.spec.ts: two CAP1 tests; L1 (CAP1's null) red at the
 first only, I4 (no catch) red at the second only, its write shown (attempts.white 2 -> 3).
+
+## v1.364.0 — A loss counts as N wins: a setting, 1 to 5, default 3, for the new cards Master the game picks (LOSS1; the owner's U229 c)
+
+**His answer (U229 c):** the weight is the player's, whole steps 1 to 5, default 3. A DRAFT PR that waits for the owner on its
+measurement; the row's words are proposed and his to change.
+
+**What it is.** Master the game picks NEW cards, once nothing is due, by the gain a right answer brings to `win − λ·loss` over a
+roll from standing (BLEND1). λ was NG_PQ_LOSS, 3, for everyone. It is now the settings key `lossWeight`, read in ONE place,
+app.src.jsx `lossWeight` (whole steps 1 to 5; anything else, a missing key included, reads 3; the read never writes), and handed
+to the plan as `planSummary`'s worth `lam`. The order memo (gameplan.src.js) and the value memo (practice-queue.src.js) already key
+on `lam`, so a new weight is priced afresh and going back to 3 gives the first plan again. The plan's sentence reads the weight it
+played: "a loss counting as 3 wins", and "1 win" in the singular. The key is not `lossAversion`, the retired EV frames' key; the two
+never meet, and a source scan holds every other module (practice-queue, gameplan, flow, knowledge-profile, mdp-adapter,
+progress-owner) free of it.
+
+**What it does not touch.** Win %, the opponent, a hand's order, the weak spots (EDGE's own λ), the rating. Due reviews come first
+at every weight. A player who never answered a card is planned by their weak spots, so the weight changes nothing for them until
+their first answer. A session already held keeps its cards (STAGE3-R1, `_practiceAppend`): "More new cards" and the sentence follow
+the new plan, and the next session is planned at the new weight.
+
+**Settings → Practice.** The tab's LAST row, after Answer mode (settings-choices.spec.ts walks one Tab from Daily goal into Answer
+mode; the first draft put it between them and would have broken that walk): "A loss counts as" / "How many wins one loss is worth
+when Master the game picks your new cards.", five buttons 1 to 5 under the words, the chosen one `aria-pressed`, labelled "1 win" …
+"5 wins". New markers `data-settings-loss-weight` and `data-weight-pick`: the retired row's `data-settings-loss` / `data-loss-pick`
+are asserted absent by settings_presentation and loss-aversion.spec.ts, and the first draft reused them (a unit went red). The
+redraw a press makes hands focus to the pressed button, as it does for the choice cards (the Gi / No-gi buttons still lose it).
+
+**Stored data.** One new settings key, `lossWeight`, stamped in `settingsAt`, synced and merged like `dailyGoal` (last writer wins;
+mods_sync 18b: two tabs, one value, both play it). The guest join keeps the account's (guest_join_safety 7). Written only by a
+press. Not practice: `ngProgressPracticeKey` ignores settings, so a guest who only chose a weight has nothing to save. Never deleted
+(CLAUDE.md §6.6).
+
+**Measured** (the plan's own code, the real wire, a goal of 20 new; dev v1.358.0's code with λ injected against the branch's
+setting: 60 plans of 60 identical; the FLOW evaluator carries no personal policy for these players, so it is the plan's own model;
+probe and tables in the planner's scratch, loss1/):
+- At 3, and for anyone who never presses: today's plan, bit for bit (tests/artifacts/plan_value_first20.json, frozen by BLEND1).
+- 4 and 5 mostly pick what 3 picks: in gi the same 20 for the white belt, 19 or 20 of 20 for the new player with no change in
+  chance; in no-gi the new player gets the same 20 in another order; the no-gi white belt shares 16 of 20, loss chance 0.2 to 0.8
+  points lower, win chance −0.4 to +0.3.
+- 1 and 2 move more in gi (15 or 16 of 20 shared): win chance after the day up to 1.5 points LOWER and loss chance up to 1.3
+  points HIGHER than 3's list at some starts. In no-gi only the new player at 1 moves (15 of 20; win −1.3 to +0.3, loss 0 to +1.0). Scored by their own goal from standing, the plan's own aim, they do worse than 3's
+  list for the new player (gi −0.19 and −0.44, no-gi −0.17 points of `win − N·loss`) and a little better for the gi white belt
+  (+0.15, +0.36). The plan ranks each card by the gain of one right answer alone and deals by position; the day's 20 together are
+  not that sum.
+- Over three days (60 new), 50 to 60 of 60 shared; differences at most 0.7 points except the no-gi new player at 4 and 5, whose loss
+  chance from Mount falls 1.7 points.
+- For scale, learning a day's 20 at 3 moves the win chance +1.4 to +4.9 points and the loss chance −0.6 to −3.8 across the six
+  starts.
+
+**Tests and mutants.** tests/loss1_loss_weight.test.mjs (5 tests, on the real wire), settings_presentation ("the Practice tab's
+loss weight"), mods_sync 18b, guest_join_safety 7, and the journey e2e/journeys/loss-weight.spec.ts (a real press on 5 at 390x631
+and 1440x900, every button a whole target, the plan plays 5 and its "Why these decks?" says so, a reload keeps 5; nothing pressed
+plays 3 and writes nothing). Mutants, each alone, every file restored byte for byte, each red on a named test: L1 the read takes
+`lossAversion`; L2 the clamp accepts 9; L3 `lam` dropped from the worth; L4 the default written at the read; L5 no clamp
+(`v || 3`); L6 "1 wins"; L7 the redraw drops focus.
+
+**Runs.** The touched and neighbouring unit files (loss1, settings_presentation, mods_sync, guest_join_safety, plan_blend,
+practice_queue, gameplan, practice_page) 182 pass, 0 fail. A clean build, then the 18 journeys that open the Practice tab, read the
+daily goal or the plan (answer-mode, everything-opens, gameplan-learning-loop, loss-aversion, master-cloze, master-list,
+mastery-gold, practice-card-first, practice-drawer, practice-mix, practice-order, practice-page, recall-badge, save-lines,
+settings-choices, settings-tabs, srs-late, weak-spots-acceptance) and payload-first-hand: 232 pass. The holder boot-blob fixpoint
+(gen) 3 pass. The new journey went red in that run, all three tests: it opened Master the game before the value was priced, and a
+held session keeps its rows (STAGE3-R1), so its plan stayed "pending" for that visit at every weight. It now waits for the price
+before pressing the row: 6 of 6 on four workers (each test twice). `ci:validate --keep-going`: 27 of the 29 steps it replays pass. Step 25 is the database package (`@electric-sql/pglite`) this machine's shared install lacks; step 26 (units) is then 2,152 of 2,153, the one being allowance_sql on that same package.
+
+**Bytes.** Eager +45 B gzip on dev v1.358.0's own figure (398,693 → 398,738): the read, its one caller and the worth's `lam` in
+neural.js. Deferred +849 B raw (590,461 → 591,310): the row and its focus hand-back in settings-ui.js, the singular in gameplan.js;
+the ceiling is set to that measure in its own commit (ruling A).
+
+**Round 2 (PR #507's independent reader: FIX FIRST, the table reproduced with 0 differences).**
+- **MEDIUM 1, the first visit after a press was unpriced.** The press ran `set` and the redraw and nothing else. The weight
+  keys the one-slot value memo, so the press invalidated the price, and nothing started a new one until the next open of
+  Master the game. That open found the value pending and dealt the whole visit by how often things come up (a held session keeps
+  its rows), with no weight in the sentence: the first thing a player would try. My journey had met it and was made to poll the
+  plan first, which hid it. Now the press makes the drawer's lazy call, `planSummary(1)` (the plain law, then the value's solves
+  in slices after the frame). The journey presses, closes Settings and opens Master the game with nothing polled first; on a
+  build without the call (L8) its press tests are red. Not closed, named for a follow-up: the same hole after a Gi / No-gi flip
+  (the two Settings buttons are `setGiMode`'s only callers; the same lazy call in `setGiMode` very likely closes it, not
+  measured) and the first open after a boot (the open would have to wait for the price).
+- **LOW 2:** 18b's tabs share one storage, so a cloud merge that skipped the key passed it. mods_sync 18c-18e (the reader's
+  probe, kept) use two devices with their own storage: a new device takes the weight, two open devices take each other's newer
+  press, a newer daily goal from a device that never touched the weight leaves it. L9 (the merge skips the key) is red on all
+  three.
+- **LOW 3:** the one-reader scan counted `"lossWeight"` in double quotes only. It now counts every `lossWeight` token on a code
+  line, any quotes, in every `*.src.js(x)` build input: three in app.src.jsx, three in settings-ui.src.js, none elsewhere (L10, a
+  read in single quotes, and L11, the key as a constant in another module, are red). A read built from pieces still passes.
+- **LOW 4:** my first ceiling commit replaced the deferred note's history (20,699 characters) with one entry; it is restored, the
+  new entry in front, as every PR before did.
+- **LOW 5:** a held session took a new plan's sentence while keeping its cards and their `value`, so a weight changed
+  mid-session made "Why these decks?" say "5 wins" over cards picked at 3. `_practiceAppend` now keeps the held sentence when
+  both plans are priced and their weights differ (L12 red on loss1 test 7). A visit dealt while the value was pending still
+  takes the priced sentence when the price lands, as before this PR: part of the class above.
+- **LOW 6:** the PR's table now says the "60 new" view is one plan with a goal of 60, a proxy, not three days with reviews coming
+  due; and that the gi white belt's gain by its own measure holds from standing only (−1.90 to +0.23 at 1, −2.94 to +2.21 at 2
+  over the six starts).
+- **LOW 7, ruled:** the row reads as a sentence on screen, "A loss counts as [1] [2] [3] [4] [5] wins" ("win" at 1; the word is
+  for the eye, each button's label says it), the line saying where it applies under it (L13 red). No analytics event.
+- **Round 2 runs.** The touched and neighbouring unit files (adding gameplan_runtime, which drives `_practiceAppend`) 202 of 202.
+  Mutants L8-L13, each alone, every file restored byte for byte, each red on a named test. A clean build, then the same 18
+  journeys, payload-first-hand and the new journey: 234 of 235. The red was practice-order's "the value warms up in slices" on the
+  phone slowed 4x: its longest warm-up task took 65 ms against 50, with three other workers running. That test alone, three times
+  in each viewport on one worker: 6 of 6, so contention; nothing in this PR touches the warm-up. On a build without the press's
+  call (L8) the journey's two press tests are red ("worth pending"). `ci:validate --keep-going`: 27 of the 29 steps it replays pass; step 25 is the database package (`@electric-sql/pglite`) this machine's shared install lacks, and step 26 (units) is then 2,157 of 2,158, the one being allowance_sql on that same package.
+- **Round 2 bytes.** Eager 398,779 B gzip, +86 B on dev v1.358.0's 398,693 B: 1,221 B under the action line, 1,037 B with ESC2's
+  184 B. Deferred 591,594 B raw (+1,133 B on 590,461 B, settings-ui.js the most of it), the ceiling set to that measure in its own
+  commit with the note's history restored; 8,406 B remain of the owner's 600,000.
+
+**Round 3 (the reader's round 2: MERGE, two one-line LOWs taken while it waits for the owner).**
+- **R2-1:** round 2's guard kept the held sentence only when BOTH plans were priced. A plan still pending at the new weight could
+  land first: after a press and a few answers, a model result appends `planSummary()` to a held session. It took the pending
+  plan's sentence, which has no value clause. The priced plan landing after it then kept that sentence, so "Why these decks?" had
+  no weight in it for the rest of the visit. The guard now asks only the HELD plan to be priced; a pending plan carries its lam
+  too. Without a press, `ov.lam` is `iv.lam`, so the default path cannot reach it. Test 7 lands a pending plan at 5 before the
+  priced one; with the old guard (L14) it is red on "a pending plan at 5 lands: the sentence stays 3's".
+- **R2-2:** the press asked for the price on the tap. At a new weight the plain law is 19 to 31 ms in node (the reader's
+  measure), about 80 to 120 ms on the 4x-slowed phone. It now asks after the frame, `setTimeout(..., 0)` as `_refreshGameplanUI`
+  does (and not after the app is destroyed). The open is a separate tap seconds later, so nothing is lost. The settings test
+  waits one turn for each check; on the tap (L15) it is red on "not on the tap: the price waits for the frame". Loss1 test 6
+  waits the same turn between the write and the call. The journey still presses, closes Settings and opens Master the game with
+  nothing polled first.
+- Left as the reader advised (R2-3): "More new cards" after a mid-session press adds rows ranked at the new weight under the held
+  sentence. Taking `more` from the held plan instead would ignore the player's latest choice.
+- **What R2-2 exposed: the price races the open.** After R2-2 the journey's press test went red at 1440x900, 4 of 4 runs ("worth
+  pending"); 390x631 stayed green. A probe of the same steps (in the browser, sampling the warm-up's pending flag every 2 ms
+  without asking for a plan) measured: the press at about 40 ms; the price starting 60-80 ms after it; on a phone it lands 70-90
+  ms later, around 170-210 ms. At 1440x900 the drawer row is already up, so the test reached the open about 100 ms after the
+  press, before the price had begun. Round 2's call on the tap had won that race by about 30 ms, hence its green CI. No person
+  closes Settings and taps a row in 100 ms, and the only fix for an open that fast is the open waiting for a price in flight:
+  the follow-up class (first open after a boot, a Gi / No-gi flip). So the journey waits one second, a person's pace, and still
+  never asks for the plan. Without the press's call (L8, a mutant build) the press tests stay red with that pause, 4 of 4 ("worth pending"); with it, on the clean build, 9 of 9 on four workers.
+- **Round 3 runs.** The nine touched and neighbouring unit files, 202 of 202. Mutants L8, L12, L14 and L15, each alone, every
+  file restored byte for byte, each red on a named test (L14 on "a pending plan at 5 lands: the sentence stays 3's", L15 on "not
+  on the tap: the price waits for the frame"). A clean build, then the same 18 journeys, payload-first-hand and the new journey:
+  234 of 235, the one red being the mouse press test above, before the pause.
+- **Round 3 bytes.** Eager 398,776 B gzip, +83 B on dev v1.358.0's 398,693 B: 1,224 B under the action line, 1,040 B with ESC2's
+  184 B. Deferred 591,635 B raw (+41 B on round 2), the ceiling set to that measure in its own commit; 8,365 B remain of the
+  owner's 600,000.
+- **Synced with dev v1.359.0 (71b49048c, ESC2), by merge.** Eager 399,206 B gzip on a clean build of the merged tree, 794 B under
+  the action line (ESC2's bytes are in it now); deferred 591,635 B, unchanged, so the ceiling stays. The nine LOSS1 unit files and
+  analytics_exploration 216 of 216; loss-weight, esc-leaves-roll, the 18 practice journeys and payload-first-hand 330 passed, 3
+  skipped (esc-leaves-roll's own touch-viewport skips), 0 failed.
+- **The archive's ceiling, once.** ESC2's entry and this one together put this file 13,773 characters over 2,263,038; the ceiling
+  rose by 50,000 to 2,313,038 in a commit of its own (D-316), and only once: CAP1 (dev v1.361.0) did not raise it again.
+- **Synced with dev v1.361.0 (3914bd147, CAP1), by merge; this PR became v1.362.0 (v1.364.0 at the next sync, below).** Eager 399,270 B gzip on a clean build of
+  the merged tree, 730 B under the action line; deferred 591,635 B, unchanged. The ten unit files 216 of 216; loss-weight,
+  content-capstone, the 18 practice journeys and payload-first-hand 249 of 249.
+- **Synced with dev v1.363.0 (8f50bd749, FLAKE1), by merge; this PR is now v1.364.0.** FLAKE1 raised the archive's ceiling to
+  the same 2,313,038 this PR had, so budget_docs.json is dev's own: one raise in total, none added here (this file then 31,440
+  under it). Eager 399,285 B gzip on a clean build of the merged tree, 715 B under the action line; deferred 591,635 B, unchanged.
+  The ten unit files plus allowance_edge and redirect_fallback_bundle (FLAKE1's) 253 of 253; loss-weight, content-capstone, the
+  18 practice journeys and payload-first-hand 251 of 251.

@@ -308,6 +308,9 @@ renderSettings() {
     // A CHOICE CARD THAT HAS FOCUS (SETH4) gets it back on the redraw: the chosen card of the same group (an arrow key's choice, or
     // the card a click just chose), as the group list's tab does above.
     const radio = ae && card.contains(ae) && ae.getAttribute("role") === "radio" && ae.closest("[data-choices]") ? ae.closest("[data-choices]").getAttribute("data-choices") : null;
+    // LOSS1: the loss weight's five buttons are no radios, so the rule above misses them: one that had focus hands it to the pressed
+    // one (a keyboard press on 5 stays on 5, not on <body>)
+    const weight = !!(ae && card.contains(ae) && ae.getAttribute("data-weight-pick"));
     card.innerHTML = "";
     const head = el("div", "ng-set-head");
     head.innerHTML = '<div class="ng-set-top"><h2>Settings</h2><button type="button" class="x ng-set-x" aria-label="Close settings">&times;</button></div>';
@@ -355,6 +358,45 @@ renderSettings() {
           (v) => { this.set("mcMode", v); this.renderSettings(); }, ["auto", "Recommended"]));
         mode.setAttribute("data-answer-mode", "1");
         sec.appendChild(mode);
+      }
+      // THE LOSS WEIGHT (LOSS1, v1.364.0; the owner's U229 c): the tab's LAST row, after Answer mode, so Daily goal and Answer
+      // mode stay next to each other (e2e/journeys/settings-choices.spec.ts walks one Tab from Daily goal into Answer mode). It
+      // reads as a sentence (the orchestrator's ruling on PR #507's LOW 7): "A loss counts as", then the five buttons and the
+      // word "wins" ("win" while 1 is pressed), then the line saying where it applies. It reads the app's `lossWeight` (its one
+      // source, which turns a stored oddity into 3), so a button is pressed for whatever the plan plays; only a press writes the
+      // key. The words are proposed, the owner's to change. Its markers are new: `data-settings-loss` and `data-loss-pick` were
+      // the retired loss-aversion row's, and tests and e2e/journeys/loss-aversion.spec.ts assert those stay absent. Pinned by
+      // tests/settings_presentation.test.mjs ("the Practice tab's loss weight"), tests/loss1_loss_weight.test.mjs and
+      // e2e/journeys/loss-weight.spec.ts.
+      {
+        const lw = el("div", "ng-set-row"), cur = this.lossWeight();
+        lw.setAttribute("data-settings-loss-weight", "1");
+        lw.append(el("div", "ng-set-t", "A loss counts as"));
+        const seg = el("div", "ng-set-seg");
+        seg.setAttribute("role", "group"); seg.setAttribute("aria-label", "A loss counts as");
+        for (const v of [1, 2, 3, 4, 5]) {
+          const b = this.segBtn(String(v), v === cur, false, () => {
+            if (v === this.lossWeight()) return;
+            this.set("lossWeight", v); this.renderSettings();
+            // THE NEW WEIGHT IS PRICED NOW (PR #507's reader, MEDIUM 1): the drawer's lazy call (the plain law, then the value's
+            // solves in slices after the frame). Without it nothing priced the new weight until the next open of Master the game,
+            // which found the value pending and dealt that whole visit by how often things come up (a held session keeps its
+            // rows). AFTER THE FRAME (round 2, R2-2), as `_refreshGameplanUI` asks: the plain law at a new weight is 19-31 ms
+            // here, about 80-120 ms on a 4x-slowed phone, and the tap must not wait for it. A Gi / No-gi flip has the same hole
+            // and is NOT closed here (its own handler; named for a follow-up)
+            setTimeout(() => { if (!this.__ngDestroyed && this._gameplanRuntime) this.planSummary(1); }, 0);
+          });
+          b.type = "button"; b.setAttribute("data-weight-pick", String(v)); b.setAttribute("aria-pressed", v === cur ? "true" : "false");
+          b.setAttribute("aria-label", v === 1 ? "1 win" : v + " wins");
+          seg.appendChild(b);
+        }
+        // the sentence's last word, for the eye only (each button's own label says "N wins")
+        const unit = el("span", "", cur === 1 ? "win" : "wins");
+        unit.setAttribute("data-weight-unit", "1"); unit.setAttribute("aria-hidden", "true"); unit.style.cssText = "align-self:center";
+        seg.appendChild(unit);
+        const why = el("div", "ng-set-h", "How many wins one loss is worth when Master the game picks your new cards.");
+        why.style.marginTop = "8px";
+        lw.append(seg, why); sec.appendChild(lw);
       }
       // (the training-day email row moved to the Notifications tab in v1.150.0)
       // "RECALL MODE (IN PLAY)" LEFT SETTINGS in v1.282.0 (R2): its job is Auto's (a card right twice asks front and back
@@ -632,6 +674,7 @@ renderSettings() {
     }
     this._settingsTabRow(nav, tab, refocus, tabs, body);
     if (radio) { const r = body.querySelector('[data-choices="' + radio + '"] [aria-checked="true"]'); if (r) r.focus({ preventScroll: true }); }
+    if (weight) { const w = body.querySelector('[data-weight-pick][aria-pressed="true"]'); if (w) w.focus({ preventScroll: true }); }
     // A new opening starts at its group (the first group is the top); a redraw keeps the panel where it was.
     if (fresh) { if (tab !== tabs[0][0]) this._settingsJump(tab, false); } else body.scrollTop = panelY;
     // HIDESEC2: a closed part's message (reader.src.js notice) opens Settings here, at that part's own switch: scrolled to the middle,

@@ -7062,7 +7062,8 @@ class Component extends DCLogic {
       // weak spots (its kernel, and the player's own policy once they have rolled), and the game's mastery, moves included.
       // LAZY: no plan ever solves inside the call that asked (a tap, the row's count); a value not yet priced for this mastery
       // is the traffic order now, said, and its solves run after the frame; `ready` repaints when they are in
-      worth: { game, seats: this._practiceSeats(game), stage: this.stage, live: this._ratingLiveNow(), flow: this.flowScore(), mastery: (k) => this.mastery(k),
+      // `lam`: the player's loss weight (LOSS1, `lossWeight`); the order and value memos key on it, so a new weight is priced afresh
+      worth: { game, seats: this._practiceSeats(game), stage: this.stage, live: this._ratingLiveNow(), flow: this.flowScore(), mastery: (k) => this.mastery(k), lam: this.lossWeight(),
         // `ready`: the solves are in. Nothing on screen reads them but a practice session still empty (an open session keeps the
         // plan it opened with; the row's count never reads the value), so only that is repainted. It used to build the whole plan
         // here: one task of 1.1 to 1.3 s on a 4x-slowed phone (FLOW's weak spots scored again, a deck having landed), and a tap
@@ -7533,8 +7534,13 @@ class Component extends DCLogic {
     // changes only what the NEXT steps read: "More new cards" (`more`) and the plan's own summary; the rows stay.
     if (old && old.order === "worth" && !round && !(chosen && chosen.length)) {
       const held = new Set(s.keys);
+      // ...and its sentence stays the one its cards were dealt by when the new plan is at another loss weight (LOSS1; PR #507's
+      // reader, LOW 5): "a loss counting as 5 wins" over cards picked at 3 would be untrue (the held `value` stays 3's). PRICED OR
+      // NOT (round 2, R2-1): a plan still pending at 5 carries its lam too, and taking its sentence (no value clause) left it for
+      // the rest of the visit, since the priced one landing after it then kept that. Without a press `ov.lam` is `iv.lam`
+      const ov = old.value, iv = incoming.value, repriced = !!(ov && iv && ov.status === "ok" && ov.lam !== iv.lam);
       s.plan = { ...old, more: incoming.more.filter(r => !held.has(r.key)), status: incoming.status, comparison: incoming.comparison,
-        assumptions: incoming.assumptions, missing: incoming.missing, why: (incoming.guarded === old.guarded && incoming.why) || old.why };
+        assumptions: incoming.assumptions, missing: incoming.missing, why: (!repriced && incoming.guarded === old.guarded && incoming.why) || old.why };
       this._paintGameplanProgress(s);
       return;
     }
@@ -7780,6 +7786,14 @@ class Component extends DCLogic {
   // bar, the planner and the Settings field (a separate chunk, which cannot see the constant), clamped to
   // the field's own 5-200 so a stored oddity can never print what the planner does not play.
   practiceGoal(v = this.get("dailyGoal", NG_PRACTICE_GOAL)) { v = Math.floor(Number(v)); return Number.isFinite(v) ? Math.max(5, Math.min(200, v)) : NG_PRACTICE_GOAL; }
+  // THE LOSS WEIGHT (LOSS1, v1.364.0; the owner's U229 c): "a loss counts as N wins" when Master the game picks NEW material, read
+  // here, its one source, by the plan (`planSummary`'s worth `lam`, practice-queue.src.js's `win − λ·loss` from standing) and the
+  // Settings row (settings-ui.src.js). Whole steps 1 to 5; anything else, a missing key included, reads 3, NG_PQ_LOSS (deferred,
+  // so spelled here), the weight the plan used before the setting existed: at 3 the plan is today's, bit for bit. The default is
+  // a READ, never a write (nothing writes `lossWeight` but the player's own choice), and the key is new, never `lossAversion`
+  // (the EV frames' word), and is never deleted (CLAUDE.md §6.6). It moves nothing else: what is due and its order, Win %, a
+  // hand's order, the weak spots (EDGE's own λ, `_evLamIdx`), the rating. Pinned by tests/loss1_loss_weight.test.mjs.
+  lossWeight(v = this.get("lossWeight", 3)) { return Number.isInteger(v) && v >= 1 && v <= 5 ? v : 3; }
   practiceToday() { return { done: ngGameplanReviewed(this.srs, this._epochDay()).length + (this._asksMoves() ? this._movesToday() : 0), goal: this.practiceGoal() }; }
   _practiceGoalText(t) { t = t || this.practiceToday(); return t.done + " of " + t.goal + " today" + (t.done >= t.goal ? " \u2713" : ""); }
   // the order of today's new decks, for Practice's count line: the plan's own `newFrom` (gameplan.src.js), the same

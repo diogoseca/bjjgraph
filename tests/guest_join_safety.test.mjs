@@ -316,15 +316,16 @@ test("6. practice done signed out later joins at the next sign-in", async () => 
 
 test("7. the guest copy stays byte for byte, and the account's settings and email consent stay its own", async () => {
   const h = harness(); await h.boot();
-  const g = h.get(); g.settings = { emailMarketing: true, dailyGoal: 50 }; g._settingsAt = { emailMarketing: 9e12, dailyGoal: 9e12 }; h.practise({ prep: { "Mount|Top": 4 } });
-  h.mem.setItem(M.ngProgressLocalKey(A), JSON.stringify({ format: "bjj-progress-owner-v1", owner: A, blob: { v: 2, settings: { emailMarketing: false, dailyGoal: 20 }, settingsAt: { emailMarketing: 5, dailyGoal: 5 } }, savedAt: 1 }));
+  // LOSS1 (v1.364.0): the loss weight is the account's too, as its daily goal (the guest's newer choice never moves it)
+  const g = h.get(); g.settings = { emailMarketing: true, dailyGoal: 50, lossWeight: 5 }; g._settingsAt = { emailMarketing: 9e12, dailyGoal: 9e12, lossWeight: 9e12 }; h.practise({ prep: { "Mount|Top": 4 } });
+  h.mem.setItem(M.ngProgressLocalKey(A), JSON.stringify({ format: "bjj-progress-owner-v1", owner: A, blob: { v: 2, settings: { emailMarketing: false, dailyGoal: 20, lossWeight: 2 }, settingsAt: { emailMarketing: 5, dailyGoal: 5, lossWeight: 5 } }, savedAt: 1 }));
   // the sign-in re-saves the outgoing guest copy (savedAt moves); the JOIN must not touch it after that
   let raw = null; const host = h.host, join = host.joinGuest;
   host.joinGuest = (inst) => { raw = h.mem.rows.get(guestKey); return join(inst); };
   await h.signIn("A");
   assert.ok(raw, "the join ran"); assert.equal(h.mem.rows.get(guestKey), raw, "the guest copy is byte for byte what it was");
   assert.equal(accountBlob(h, A).prep["Mount|Top"], 4);
-  assert.deepEqual(accountBlob(h, A).settings, { emailMarketing: false, dailyGoal: 20 }, "consent and goal stay the account's");
+  assert.deepEqual(accountBlob(h, A).settings, { emailMarketing: false, dailyGoal: 20, lossWeight: 2 }, "consent, goal and loss weight stay the account's");
   assert.equal(h.signOut().prep["Mount|Top"], 4, "signing out still plays the guest copy");
 });
 
