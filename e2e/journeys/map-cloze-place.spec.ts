@@ -333,14 +333,17 @@ test.describe("1440x900, mouse", () => {
     await page.mouse.move(2, 2)
     await j.advance(600)
     const st = await page.evaluate((seat) => { const a = (window as W).__neural, s = a._session; return { url: location.pathname, roam: !!a._roam, open: s && s.czOpen, drawer: !!a.deckShown } }, SEAT)
-    expect(st, "premise: the page closed (v1.294.0), the drawer and its cloze as they were (pane law)").toEqual({ url: "/", roam: true, open: SEAT, drawer: true })
+    // CLAIM CHANGED (UXLAB #25, owner 2026-12-04: "Sidebar closes on a press outside it"): the drawer stayed open here (the pane
+    // law's "a graph click never closes the pane"); the click now closes it too, and its session keeps the cloze open in it
+    expect(st, "premise: the page closed (v1.294.0), the drawer with it (UXLAB #25), its cloze still open").toEqual({ url: "/", roam: true, open: SEAT, drawer: false })
     const v = await view(page)
     expect([v.czAt, v.light, v.clozeNames], "the cloze is open and unlit: it holds the map no more and lights nothing (KF1)").toEqual([false, null, []])
     await j.advance(8000)
     expect((await view(page)).light, "nor later (the reader: still lit at +8.5 s)").toBeNull()
-    // Hide, then Show again: the map is taken back
-    await press(page, "[data-master-bar] [data-cz-hide]", "Hide", false, false)
-    await j.advance(300)
+    // CLAIM CHANGED (UXLAB #25): Hide and Show were pressed in the drawer that stayed open. The drawer, opened again by its button,
+    // opens on its home as after its ✕ (the session over: measured, `_session` null, Explore); the place's cloze, opened again
+    // from Master the game, and Show: the map is taken back
+    await openCloze(page, false)
     await press(page, "[data-master-bar] [data-cz-show]", "Show", false, false)
     await settle(j, page)
     const back = await view(page)

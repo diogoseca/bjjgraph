@@ -400,7 +400,8 @@ for (const touch of [false, true]) {
 // REFSEARCH-R1, to settle (b): a press on a node of the map with a session open. What the app means to do, from the code
 // (`attachInput`'s tap rule): a press that lands on a node other than the board's own stages a roll there (`stageRollAt` →
 // `rollFromPosition`, the player's caller, which ends any session at its start); a press that lands on no node is the
-// background's, and on a desktop that leaves the panel alone. So the reader's "not taken" presses were presses on no node.
+// background's, and on a desktop that leaves the panel alone (since UXLAB #25 any click outside the panel closes it: both).
+// So the reader's "not taken" presses were presses on no node.
 // Here the node is one the MAP says is under the pointer (`_hover`, after a real mouse move to its drawn place, the point
 // hit-tested as the canvas), and the press is a real click: kept and late end the same. Like for like: the camera is
 // brought to rest first in both flows (after a kept landing it flies in under the open panel, as after any landing: on a
@@ -446,7 +447,9 @@ test.describe("the map, 1440x900", () => {
     const p2 = await context.newPage()
     const late = await sessionOn(p2, "/Positions/Mount/Top", false, false)
     const b = await pressNode(p2)
-    expect(b, "premise: a press on a node ends a late session and stages a roll there, the panel left open").toEqual({ sessionEnded: true, practice: false, panelShown: true, view: b.view, staged: 1, paused: true, pressedIsSelected: true })
+    // CLAIM CHANGED (UXLAB #25, owner 2026-12-04: "Sidebar closes on a press outside it"): the panel was left open (the pane law's
+    // "a graph click never closes the pane" on a desktop); the click on the node now closes it as well, and the press still goes on
+    expect(b, "premise: a press on a node ends a late session and stages a roll there, and closes the panel").toEqual({ sessionEnded: true, practice: false, panelShown: false, view: b.view, staged: 1, paused: true, pressedIsSelected: true })
     expect(a, "a press on a node of the map ends a kept session exactly as it ends a late one").toEqual(b)
     expect(late.errors, "no page error").toEqual([])
   })
