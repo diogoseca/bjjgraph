@@ -423,6 +423,33 @@ for (const v of VIEWS) test.describe(v.name + ", the clock held during the round
     expect(f.r, `${hit.t} is framed close: its drawn radius ${f.r.toFixed(1)} px against ${hit.r.toFixed(1)} px at the press`).toBeGreaterThan(hit.r * 2)
   })
 
+  // ESC2-R2 (the reader of PR #508, F5): staging from the DRAWER while "New roll in N…" is up, a path that never meets the
+  // close (`_closePage`), so `clearTimers`' own end-screen lines are what end the round's end there. The press above stages at
+  // the verdict, before the countdown line exists, which is why M2c alone survived it; this one is made with the line up.
+  test("with the drawer's search open while the countdown is up, a place picked there stages it: the countdown line and the verdict gone, no new roll", async ({ page }) => {
+    const j = journey(page)
+    await landed(page, j)
+    const t0 = await endRound(page)
+    await at(j, page, t0, 5000)
+    expect((await state(page)).countdown, "premise: the countdown line is up").toBe(true)
+    await press(page, j, ".ng-search", "the search icon")
+    await expect(page.locator(".ng-explorer-search input"), "premise: the drawer's search, focused").toBeFocused()
+    await page.keyboard.type("side control")
+    await expect(page.locator(".ng-learning-list"), "premise: its results").toContainText(/\d+ results?/)
+    const s0 = await state(page)
+    expect({ countdown: s0.countdown, paused: s0.paused }, "premise: the line still up, the clock held by the drawer").toEqual({ countdown: true, paused: true })
+    const rolls0 = s0.rolls
+    await press(page, j, 'div:has(> [data-search-row="Positions/Side-Control"]) [data-seat-press="top"]', "Side Control's Top in the search")
+    await j.advance(3000); await page.evaluate(() => document.body.getBoundingClientRect().top)
+    const s = await state(page), here = await page.evaluate(() => { const a = (window as W).__neural; return { t: a.nodes[a.currentPos]?.t || "", endZoom: !!a.endZoom } })
+    expect(here.t, "the pick staged Side Control").toMatch(/Side Control/)
+    expect(s.countdown, "no countdown line").toBe(false)
+    expect(s.verdict, "the verdict is gone").toBe(false)
+    expect(here.endZoom, "the round's end framing is over").toBe(false)
+    await j.advance(8000)
+    expect((await state(page)).rolls, "no new roll comes: the restart went with the round's end").toBe(rolls0)
+  })
+
   test("a round ended with the clock held (the seam, on a board staged by a URL): the article stays, the verdict above it in the map's band", async ({ page }) => {
     const j = journey(page)
     // A URL arrival: the board staged with the clock held, the article under the hand. The round is ended there through its seam:

@@ -5217,9 +5217,14 @@ class Component extends DCLogic {
    *  (updateCamera); under reduced motion the camera is put on the final framing at once (the snap `_chainFrame` uses: a
    *  flight of zero length handed the tracking spring a huge velocity, vw 147 → 31 million → 2241 over 3 s). `_pull`'s LIFTERS: its own deadline, and any
    *  press or key (`_pullStop`, from the window's two capture listeners), which leaves the camera where it is, at rest. A
-   *  wheel or a pinch writes the camera and its target whole, and takes over by itself. */
+   *  wheel or a pinch writes the camera and its target whole, and takes over by itself.
+   *  THE VISIBLE MAP, BESIDE AN OPEN DRAWER (ESC2-R2, the reader's F7): on a computer a press on the bare map leaves the drawer
+   *  open (pane law), and the whole map framed at the canvas's width put its left part under the drawer. The box starts at
+   *  the drawer's edge (`_paneLayout`, the camera's own measure; 0 with it shut and on a phone, where it is the screen), and
+   *  `_fitView` records that centre, so `_paneCameraTarget` adds nothing twice. */
   _pullBack() {
-    this.frameNodes(this.nodes.filter((n) => n.rep !== false && this.rsAllowsIdx(n.idx)).map((n) => n.idx), { left: 0, top: 64, width: this.W, height: this.H - 64, padding: 1.3 });
+    const L = this._paneLayout(true).left;
+    this.frameNodes(this.nodes.filter((n) => n.rep !== false && this.rsAllowsIdx(n.idx)).map((n) => n.idx), { left: L, top: 64, width: Math.max(1, this.W - L), height: this.H - 64, padding: 1.3 });
     this._cm = null; this._pull = this.now + NG_ESC_PULL;
     this._reducedMotion() && Object.assign(this.cam, this.camTarget, { lvw: Math.log(this.camTarget.vw) });
   }
@@ -14387,9 +14392,14 @@ class Component extends DCLogic {
    *    title is written. A reload there does what the root does. On a share preview (/l/) the address stays, as for
    *    every push.
    *    Analytics hears nothing new: the address writer sends no event, here or anywhere.
+   *  · NOT BEFORE THE MAP EXISTS (ESC2-R2, the reader of PR #508, F1). `attachInput` and `_onKey` are wired in `boot()` before
+   *    ingest, and the loader takes no press, so the canvas under it does: a press there reached `_pullBack` with no nodes and
+   *    threw, and the throw left `attachInput`'s drag half ended (the next plain mouse move panned, the cursor "grabbing").
+   *    Esc there threw too, on dev already. Nothing of a place is up yet, so there is nothing to close (pinned by
+   *    esc-leaves-roll.spec.ts, "before the map exists").
    */
   _closePage() {
-    if (this._roam) return false;
+    if (this._roam || !Array.isArray(this.nodes)) return false;
     if (this._landEl) {
       const n = this._landIdx != null && this.nodes ? this.nodes[this._landIdx] : null;
       this._declineLandQ("bg");
@@ -14442,6 +14452,21 @@ class Component extends DCLogic {
    *    HELD (`_rewardBare`), so neither the card nor a release the close queued (`clearTimers`' `_rewardAfter`, `_chainEnd`)
    *    shows one on the bare map. Its LIFTERS: a roll beginning (`startRoll`, `rollFromPosition`: `_noticesBack`) and a
    *    reward earned after the close (`queueChallengeReward`). Nothing is lost: the card shows then, whole.
+   *  · THE WIN BAR, MOMENTUM, THE DIM AND THE FLASH (ESC2-R2, the reader of PR #508: F2, F10 and its low notes). The bar kept
+   *    the left roll's marker and "Win NN%" (`adv.shown` had one lifter, `endRound`): now as free roam has it, the marker
+   *    gone and the label "Win". The momentum chip ("×2 momentum · +N%") and its pop stayed top right: `_combo` goes to 0 as
+   *    the reference page leaves it (`_leaveRollForReference`). NO ODDS MOVE: `momentumMod` reads `_combo` only in a roll,
+   *    and both roll starts zero it already (`startRoll`, `rollFromPosition`: momentum is per roll). The slow-motion dim
+   *    (`_slowmo`, ≤1.1 s) and the outcome flash (`flashFx`, ≤1.1 s) stop at the press; the shake and the hit-stop went
+   *    already (`clearEngagement`). NOT STOPPED, named: a sound already playing (≤2.5 s). The sound module has no stop for
+   *    one cue; its only stop (`NGSound.stop`) closes the audio context, and its unlock is once, so the app would go silent.
+   *  · THE RINGS OF A SESSION THE DRAWER DOES NOT SHOW (F9). `_sessionNodes` rings and names a drawer session's places (a
+   *    "Suggested for you" bucket, Practice, a lesson, a list's drill). Esc shuts the drawer first and keeps `_session`,
+   *    which every way back in retires (`_exitStudyTo`, `openMasterAt`), so with the drawer shut its rings are a mark of
+   *    nothing open: they go. With the drawer showing it (a computer: a press on the bare map leaves the drawer open, pane
+   *    law) the session is open and keeps them. NOT the roll's, and kept: `_focusIdxSet`, the light of a page or a list the
+   *    drawer opened. The drawer's close clears it on a computer; on a phone a lit list stays lit on purpose (`keepList`,
+   *    `applyDeckVisibility`: closing the drawer there is how you look at the graph). Nothing in a roll writes it.
    * What it does NOT touch: anything stored (the roll was filed by `_closeRoll` exactly as before), the drawer (pane law),
    * the camera (the caller's pull-back), and a place the drawer lights on purpose (`_shown`, a cloze: their own lifters).
    */
@@ -14456,6 +14481,10 @@ class Component extends DCLogic {
     this._chain = null;   // already ended by `clearTimers` (`_chainEnd`); only its fade is left, and none is
     this._rewardBare = true;
     this.holdChallengeReward?.();
+    this._paintWinThermometer(null); if (this.adv) this.adv.shown = false; this._winNow = null;
+    this._combo = 0; this._landPending = false; this._updateComboChip(); this._comboPopEl?.remove(); this._comboPopEl = null;
+    this._slowmo = 0; this.flash = null; if (this.fxRef.current) this.fxRef.current.style.opacity = "0";
+    if (!this._sessionShown()) this._sessionNodes = null;
   }
   /** `_rewardBare`'s lifter on a roll beginning (`startRoll`, `rollFromPosition`): the held notice shows, its full time. */
   _noticesBack() {
@@ -21743,9 +21772,14 @@ class Component extends DCLogic {
     // staged cut and rides beat 1 alone. Otherwise the session's FIRST roll is not a restart —
     // "Restarting" on a first visit was the owner's original complaint, and no earlier roll
     // exists for the word to be true of.
+    // A START LEFT BEFORE IT WAS PLAYED IS NOT AN EARLIER ROLL (ESC2-R2, the reader of PR #508): the word read
+    // `_rollsBegun > 1`, which counts starts, so Esc during "Starting the roll" made the next one say "Restarting the roll"
+    // with nothing started. It reads whether a roll was PLAYED past its start (`_everPlayed`, `_tick`), which also counts a
+    // roll staged on a place and played (a URL arrival, a press on the bare map): those never counted as starts, and the
+    // start after them said "Starting" with a roll just played. `_rollsBegun` still counts starts (its readers: two journeys).
     this.showCenter(
       this._startSpot ? "Your weak spot: " + this._startSpot.split("|")[0]
-        : this._rollsBegun > 1 ? "Restarting the roll" : "Starting the roll",
+        : this._everPlayed ? "Restarting the roll" : "Starting the roll",
       // a directed arrival names the state at the pick, over the graph it is about to dive into
       opening && !opening.cancelled ? this.posFamily(this.nodes[this.currentPos].t) : "",
       opening && !opening.cancelled ? this.roleLabel() : "", "muted", true);
@@ -24573,7 +24607,11 @@ class Component extends DCLogic {
         // THE DEFERRED CATCH (v1.212.3, enterLand): a staged transition seated as a submission's
         // defender held its own landing; pressing play runs the rush now.
         if (gdt > 0) this._runDeferredCatch();
-        if (gdt > 0 && this.optionIdxs && this.optionIdxs.length) this._played = true;
+        // `_everPlayed`: a roll has been PLAYED in this app, past its start (its clock ran with a hand and no start in flight:
+        // every end of one clears `_arriveGlideUntil`, the hand-over, a move, a stage, the close), the one fact the next
+        // start's word reads ("Restarting the roll", `startRoll`). The boot deals its hand under "Starting the roll" with the
+        // clock going, so `_played` alone would count a start left there. Never reset.
+        if (gdt > 0 && this.optionIdxs && this.optionIdxs.length) { this._played = true; if (this._arriveGlideUntil == null) this._everPlayed = true; }
         if (this._hitStop) { if (this.now - this._hitStop < 0.09) gdt = 0; else this._hitStop = null; } // 90ms hit-stop
         // A REPLAY RUNS WITH THE GAME CLOCK HELD, and its sweeps are the whole point of it. Travel
         // is a DISPLAY primitive (like the camera two lines below, which has always run on the real
@@ -24699,7 +24737,7 @@ class Component extends DCLogic {
       for (const ev of ["pointerdown", "click"]) this._on(document, ev, late, { capture: true });
     }
     const el = this.wrapRef.current;
-    let dragging = false, lx = 0, ly = 0, dsx = 0, dsy = 0, moved = 0, closing = false, spent = false, czTap = false;   // czTap: a press that may be a cloze look's way back (S3)
+    let dragging = false, lx = 0, ly = 0, dsx = 0, dsy = 0, moved = 0, closing = false, spent = false, czTap = false, aside = false;   // czTap: a press that may be a cloze look's way back (S3); aside: below
     const ptrs = new Map();
     let pinch = null;
     this._cancelGraphInput = () => {
@@ -24744,6 +24782,10 @@ class Component extends DCLogic {
       // node it does what it always did (the film ends and the node is staged), except during a roll, where a press on a
       // node is a press on the map (ESC2) and does its one thing too.
       if (ptrs.size === 0) spent = this._pressAway === e.timeStamp || (!!this._replay && !closing);
+      // A RIGHT OR MIDDLE CLICK IS NOT A PRESS (ESC2-R2, the reader of PR #508): the router took any button, so the context
+      // menu's click left a roll, closed a page or staged a place. It still pans and ends a film or a look (a hand on the map);
+      // it is never a tap (`end`). Touch and a pen's tip report the primary button.
+      if (ptrs.size === 0) aside = !!e.button;
       if (this._replay && !closing) this.stopReplay("input");
       // ...and it ends a look: the roll it was holding resumes (`_showPlace`). THAT PRESS DOES THAT AND NOTHING ELSE
       // (L3-R1, the reader of PR #440, finding 1: 8 of 9 taps in the visible map during a hold ended the live roll). It
@@ -24818,7 +24860,7 @@ class Component extends DCLogic {
         // never a press on a place nor the press on the bare map that closes the page). A drag or a pinch is not a tap.
         if (czTap) {
           czTap = false;
-          if (dragging && moved < 5 && e && e.type === "pointerup" && this._czLookBack("map")) { dragging = false; closing = false; spent = false; el.style.cursor = "grab"; return; }
+          if (dragging && moved < 5 && e && e.type === "pointerup" && !aside && this._czLookBack("map")) { dragging = false; closing = false; spent = false; el.style.cursor = "grab"; return; }
         }
         // ── A TAP IS ROUTED BY WHAT YOU TAPPED (v1.129.1) ──────────────────────────────────
         // Owner: "Can't seem to be able to click any submissions or transitions in the graph. When
@@ -24842,7 +24884,7 @@ class Component extends DCLogic {
         // had not moved was routed as a tap: on the bare map it closed the page and a roll under way (on v1.293.4 it took the
         // ladder's first step, the question: a fault older than BGCLOSE), on a node it opened that node. It ends the gesture
         // and presses nothing: the capture is released, the pointer forgotten, a pinch or a pan ended, as above and below.
-        if (dragging && moved < 5 && e && e.type !== "pointercancel" && !closing) {
+        if (dragging && moved < 5 && e && e.type !== "pointercancel" && !closing && !aside) {
           this._updateHover(e);
           if (this._hover && this._hover.idx >= 0) {
             // ── TAPPING A NODE IS COMING BACK (v1.129.5) ─────────────────────────────────────
@@ -24873,10 +24915,11 @@ class Component extends DCLogic {
             //    search or a list row): that is reading a place, and a press there is how the map is browsed (another place,
             //    one press) and the ONLY way to read the other seat of the place you read (D-318 U6a: the pair's other half,
             //    `readingOtherHalf` in e2e/dsl.ts). Neither was among the paths the ruling took; Esc and the bare map close it;
-            //  · the drawer open beside the map (pane law: the drawer holds the game); a place the drawer showed (`_shownNode`,
-            //    pressed as named, L3); a press that has already closed something of its own (`spent`: a film ended, a menu
-            //    shut), as on the bare map.
-            if (!this._roam && !this.deckShown && !sh && !(this.paused && !this._played)) { if (!spent) this._tapBackground(); }
+            //  · the drawer open beside the map (pane law: the drawer holds the game); the place the drawer showed (`_shownNode`,
+            //    pressed as named, L3: that place, either half, and no other: during its camera lease a press on ANOTHER place
+            //    leaves as anywhere in a roll, ESC2-R2, the reader's F3); a press that has already closed something of its own
+            //    (`spent`: a film ended, a menu shut), as on the bare map.
+            if (!this._roam && !this.deckShown && !(sh && (this._hover.idx === sh.idx || this._hover.idx === sh.pi)) && !(this.paused && !this._played)) { if (!spent) this._tapBackground(); }
             else {
               if (e.type === "pointerup") this._trackExplore(this._hover.idx, "graph");
               if (this._hover.idx === this.currentPos) this.openDossier(this._hover.idx);
@@ -24884,7 +24927,7 @@ class Component extends DCLogic {
             }
           } else if (!spent) { this._tapBackground(); }
         }
-        dragging = false; closing = false; spent = false; el.style.cursor = "grab";
+        dragging = false; closing = false; spent = false; aside = false; el.style.cursor = "grab";
       }
       this.lastInteract = this.now;
     };

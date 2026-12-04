@@ -269,6 +269,51 @@ test("a Decide countdown does not survive a press on another node", async ({ pag
 });
 
 /**
+ * ...AND STAGED FROM THE DRAWER (ESC2-R2, the reader of PR #508, F5). The press above now leaves the roll, and the leave hides
+ * the announcer whole (`_bareMap`), so it no longer reaches the stamp's own release in `clearOptions` (`_dropCountdownEvent`):
+ * that mutant went green through it. A place picked in the drawer's search stages a new board with no close on the way
+ * (`rollFromPosition` -> `clearOptions`), exactly the road the owner's original complaint took, so this is the test that
+ * keeps the release red.
+ */
+test("a Decide countdown does not survive a place staged from the drawer's search", async ({ page }) => {
+  const j = journey(page);
+  await j.boot("/");
+  await j.rig("role", [0]);
+  await page.evaluate(() => {
+    const a: any = (window as any).__neural;
+    const idx = a.nodes.findIndex((n: any) => n.id === "Positions/Front-Headlock");
+    if (idx < 0) throw new Error("position not found: Positions/Front-Headlock");
+    a.rigStart(idx);
+  });
+  await j.advance(6000);
+  await j.engage();
+  await j.openQuestion();
+  for (let i = 0; i < 40; i++) {
+    await j.advance(500);
+    if ((await announced(page)).label === "Answer") break;
+  }
+  expect((await announced(page)).label, "the countdown really is on screen").toBe("Answer");
+  await j.clickByMouse(".ng-search", "the search icon");
+  await expect(page.locator(".ng-explorer-search input"), "the drawer's search, focused").toBeFocused();
+  await page.keyboard.type("side control");
+  await expect(page.locator(".ng-learning-list"), "its results").toContainText(/\d+ results?/);
+  const premise = await page.evaluate(() => {
+    const a: any = (window as any).__neural;
+    return { hot: a._evCountdown != null && a._evCountdown === a._decision, kicker: a.evKickerRef.current?.textContent, opacity: a.evRef.current?.style.opacity };
+  });
+  expect(premise, "the countdown line is still up, stamped, as the place is picked").toEqual({ hot: true, kicker: "Answer", opacity: "1" });
+  await j.clickByMouse('div:has(> [data-search-row="Positions/Side-Control"]) [data-seat-press="top"]', "Side Control's Top in the search");
+  await j.advance(1500);
+  const after = await page.evaluate(() => {
+    const a: any = (window as any).__neural;
+    return { t: a.nodes[a.currentPos]?.t || "", opacity: a.evRef.current.style.opacity, kicker: a.evKickerRef.current?.textContent, stamp: a._evCountdown == null };
+  });
+  expect(after.t, "the pick staged Side Control").toMatch(/Side Control/);
+  expect(after.opacity !== "0" && after.kicker === "Answer", `the countdown is gone (opacity ${after.opacity}, kicker "${after.kicker}")`).toBe(false);
+  expect(after.stamp, "the ownership stamp was released with it").toBe(true);
+});
+
+/**
  * ...AND THE NEXT REAL SENTENCE IS NOT COLLATERAL.
  *
  * `clearOptions` runs on the way into EVERY landing, so a naive "clear the announcer when the hand

@@ -97,6 +97,14 @@ const frame = (page: Page) => page.evaluate(() => {
     names: (a._lastNameBoxes || []).filter((b: W) => !own(b)).map((b: W) => b.w + ":" + (a.nodes[b.i]?.t || "?")),
     pair: pl ? pl.main : null, rich: a._lastRichLabel ? a._lastRichLabel.name : null,
     glows: log.glows, lines: log.lines,
+    // ESC2-R2: the win bar's marker and label (`_paintWinThermometer` writes both), the momentum chip and its pop, the outcome
+    // flash (`flashFx`'s layer) and the slow-motion dim (`draw()` dims the whole map from `_slowmo`, read at its source)
+    win: (() => {
+      const m = a.legendMarkRef.current as HTMLElement, l = m?.closest(".ng-winbar")?.querySelector("[data-legend-win]") as HTMLElement | null
+      return { marker: shown(m), label: (l?.textContent || "").trim(), chance: l?.getAttribute("data-win-chance") ?? null }
+    })(),
+    momentum: [...document.querySelectorAll(".ng-momentum, .ng-combo-pop")].filter(shown).map((e) => (e.textContent || "").trim().replace(/\s+/g, " ")),
+    flash: a.fxRef.current.style.opacity, dim: !!a._slowmo,
   }
 })
 /** The same frame without waiting for CSS: what a late arrival would put up (a hand, a name, a light, a centre or an
@@ -129,6 +137,9 @@ async function bareMap(page: Page, what: string) {
   expect([s.pair, s.rich], `${what}: no selected node's label`).toEqual([null, null])
   expect(s.glows, `${what}: no light drawn on the map (a lit node, the focus, a ripple, the pulse)`).toBe(0)
   expect(s.lines, `${what}: no trail, ripple or sweep line drawn`).toBe(0)
+  expect(s.win, `${what}: the win bar as free roam has it: no marker, the label "Win" with no number`).toEqual({ marker: false, label: "Win", chance: null })
+  expect(s.momentum, `${what}: no momentum chip or pop`).toEqual([])
+  expect({ flash: s.flash, dim: s.dim }, `${what}: no outcome flash, no slow-motion dim`).toEqual({ flash: "0", dim: false })
 }
 
 const ROLL_BEATS = ["land", "options_dealt", "stakes", "roll_staged", "mc_shown"]
@@ -140,7 +151,7 @@ const curR = (page: Page) => page.evaluate(() => { const a = (window as W).__neu
 
 /** Points the app's own picker and the hit test agree on: a bare point (no orb within 14 px), another place, a move of the
  *  hand, the node you stand on. */
-const points = (page: Page) => page.evaluate(() => {
+const points = (page: Page, skip: number[] = []) => page.evaluate((skip) => {
   const a = (window as W).__neural, rect = a.canvas.getBoundingClientRect(), s = a.W / a.cam.vw, LY = a._LY || ((n: W) => n.y), was = a._hover
   const P = (n: W) => ({ x: rect.left + a.W / 2 + (n.x - a.cam.cx) * s, y: rect.top + a.H / 2 + (LY(n) - a.cam.cy) * s })
   const inView = (p: W) => p.x > 24 && p.y > 70 && p.x < innerWidth - 24 && p.y < innerHeight - 24
@@ -153,7 +164,7 @@ const points = (page: Page) => page.evaluate(() => {
     if (cur) { const p = P(cur); if (inView(p) && owns(p) && seat.has(picks(p))) out.here = { ...p, t: cur.t } }
     for (const k of hand) { const n = a.nodes[k as number], p = P(n); if (inView(p) && owns(p) && picks(p) === k) { out.move = { ...p, t: n.t }; break } }
     const c = cur ? P(cur) : { x: innerWidth / 2, y: innerHeight / 2 }
-    const pool = a.nodes.filter((n: W) => n.ty === "positions" && n.rep !== false && !seat.has(n.idx) && !hand.has(n.idx) && a.rsAllows(n))
+    const pool = a.nodes.filter((n: W) => n.ty === "positions" && n.rep !== false && !seat.has(n.idx) && !hand.has(n.idx) && !skip.includes(n.idx) && a.rsAllows(n))
       .map((n: W) => ({ n, p: P(n) })).filter((q: W) => inView(q.p) && owns(q.p))
       .sort((u: W, v: W) => Math.hypot(u.p.x - c.x, u.p.y - c.y) - Math.hypot(v.p.x - c.x, v.p.y - c.y))
     for (const q of pool) if (picks(q.p) === q.n.idx) { out.place = { ...q.p, t: q.n.t, idx: q.n.idx }; break }
@@ -163,7 +174,7 @@ const points = (page: Page) => page.evaluate(() => {
     }
   } finally { a._hover = was }
   return out
-})
+}, skip)
 
 /** `points()` with another place in it: when the roll's zoom shows none (Mount's neighbours are off screen or under the
  *  page), a real wheel on a bare point pulls the camera back a step (a wheel only moves the camera, the roll goes on). */
@@ -222,6 +233,22 @@ async function myMove(page: Page, j: J) {
   await j.rig("resolve", [0.999]); await j.rig("outcome", [0.55, 0.5]); await j.rig("opp-finish", [0.99]); await j.rig("opp-pick", [0.0])
   await j.pick("Gift Wrap")
 }
+/** The landing's question answered right by its key, as momentum.spec.ts does (the question mounts once its deck is in). */
+async function answerRight(page: Page, j: J) {
+  await expect.poll(async () => { await j.advance(100); return page.evaluate(() => (window as W).__neural._mc?.surface === "land") },
+    { message: "premise: a live landing question", timeout: 20_000 }).toBe(true)
+  const mc = await page.evaluate(() => { const m = (window as W).__neural._mc; return { correct: m.correct as number } })
+  await j.openQuestion()
+  await page.keyboard.press("abcd"[mc.correct])
+}
+/** One move played to a new place (a transition, its success rigged), the next hand dealt: momentum.spec.ts's step. */
+async function nextPlace(page: Page, j: J) {
+  const t = await page.evaluate(() => { const a = (window as W).__neural; for (const i of a.optionIdxs || []) if (a.nodes[i].ty === "transitions") return a.nodes[i].t; return "" })
+  expect(t, "premise: a transition to play").toBeTruthy()
+  await j.rig("resolve", [0.01]); await j.rig("outcome", [0.01]); await j.rig("opp-finish", [0.99])
+  await j.pick(t)
+  await j.nextHand()
+}
 const center = (page: Page) => page.evaluate(() => { const a = (window as W).__neural; return a.evCenterRef.current.style.opacity === "0" ? "" : (a.evcKickerRef.current.textContent || "") + " / " + (a.evcTextRef.current.textContent || "") })
 const ann = (page: Page) => page.evaluate(() => { const a = (window as W).__neural; return a.evRef.current.style.opacity === "0" ? "" : (a.evKickerRef.current.textContent || "") + " / " + (a.evTextRef.current.textContent || "") })
 
@@ -275,6 +302,20 @@ const ROLL: Moment[] = [
     for (let i = 0; i < 120 && !(await page.evaluate((r0) => (window as W).__neural._rollsBegun > r0, r0)); i++) await j.advance(100)
     await j.advance(300)
     expect(await center(page), "premise").toMatch(/Restarting the roll/)
+  } },
+  // ESC2-R2 (the reader of PR #508, F2): the win bar kept the left roll's marker and its "Win NN%" on the bare map
+  { name: "your turn, its Win % on the win bar", files: "dropped", go: async (page, j) => {
+    await yours(page, j)
+    await expect.poll(async () => { await j.advance(200); return page.evaluate(() => (window as W).__neural.legendMarkRef.current?.closest(".ng-winbar")?.querySelector("[data-legend-win]")?.getAttribute("data-win-chance") ?? null) },
+      { message: "premise: the win bar prints the roll's Win %", timeout: 30_000 }).not.toBeNull()
+  } },
+  // ESC2-R2 (F10): the momentum chip ("×2 momentum · +N%") stayed top right on the bare map
+  { name: "momentum ×2 (two landing questions answered right)", files: "Last rolls", go: async (page, j) => {
+    await yours(page, j)
+    await answerRight(page, j); await nextPlace(page, j); await answerRight(page, j); await j.advance(300)
+    expect(await page.evaluate(() => (window as W).__neural._combo), "premise: momentum ×2").toBe(2)
+    await realWait(page)
+    expect((await frame(page)).momentum.join(" "), "premise: the chip is up").toMatch(/momentum/)
   } },
 ]
 
@@ -444,6 +485,132 @@ for (const v of VIEWS) test.describe(v.name, () => {
     expect(await beatsSince(page, b0), "a roll is staged there").toContain("roll_staged")
     expect(s.url, `the address is ${p2.place.t}'s`).not.toBe("/")
     expect(s.hand, "the hand is dealt").toBeGreaterThan(0)
+  })
+
+  // ── ESC2-R2 (the reader of PR #508) ───────────────────────────────────────────────────────────────────────────────────
+  // F1: before ingest the canvas takes a press (the loader takes none), and the close threw in `_pullBack` with no nodes,
+  // which left `attachInput`'s drag half ended and the boot's intro handing over to nothing
+  test("before the map exists, a press on it and Esc do nothing: no error, no drag left behind, and the boot deals its roll", async ({ page }) => {
+    const errors: string[] = []
+    page.on("pageerror", (e) => errors.push(e.message))
+    const j = journey(page)
+    await j.boot("/", { unready: true, payloads: { "graph-data.json": { never: true } } })
+    await expect(page.locator(".ng-logo"), "premise: the app is on screen").toBeVisible({ timeout: 20_000 })
+    expect(await page.evaluate(() => Array.isArray((window as W).__neural?.nodes)), "premise: the map's data has not landed").toBe(false)
+    const vp = page.viewportSize()!, at = { x: Math.round(vp.width * 0.6), y: Math.round(vp.height * 0.55) }
+    expect(await page.evaluate((p) => document.elementFromPoint(p.x, p.y)?.tagName, at), "premise: the map's canvas takes the press").toBe("CANVAS")
+    if (v.touch) await page.touchscreen.tap(at.x, at.y); else await page.mouse.click(at.x, at.y)
+    await page.keyboard.press("Escape")
+    await j.releasePayload("graph-data.json")
+    await expect.poll(() => page.evaluate(() => Array.isArray((window as W).__neural?.nodes) && (window as W).__neural.nodes.length > 0),
+      { message: "the map's data lands", timeout: 30_000 }).toBe(true)
+    expect(errors, "no error thrown by the press or the Esc").toEqual([])
+    if (!v.touch) {   // a drag left half ended pans on a plain move: none here
+      await j.advance(100)
+      const cam0 = await page.evaluate(() => { const a = (window as W).__neural; return { cx: a.cam.cx, cy: a.cam.cy } })
+      for (let k = 1; k <= 6; k++) await page.mouse.move(at.x + k * 25, at.y - k * 15)
+      const cam1 = await page.evaluate(() => { const a = (window as W).__neural; return { cx: a.cam.cx, cy: a.cam.cy } })
+      expect(cam1, "a mouse moved with no button held moves no camera").toEqual(cam0)
+    }
+    await expect.poll(async () => { await j.advance(500); return page.evaluate(() => { const a = (window as W).__neural; return !a._roam && (a.optionIdxs || []).length > 0 }) },
+      { message: "the boot deals the root's roll, as with no press", timeout: 30_000 }).toBe(true)
+    expect(errors, "and none after").toEqual([])
+  })
+
+  // the kicker: "Restarting the roll" only after a roll PLAYED past its start (`_everPlayed`); a start left before it, even
+  // with its hand dealt under the kicker and the clock going, is not an earlier roll
+  test("a start left before it was played does not make the next one a restart; one played does", async ({ page }) => {
+    const j = journey(page)
+    await START[4].go(page, j)
+    await page.keyboard.press("Escape"); await j.advance(200)
+    expect(await page.evaluate(() => (window as W).__neural._roam), "premise: left at the hand dealt under the kicker").toBe(true)
+    await rigStart(page, "Mount Top")   // a rigged start, never a weak spot (its kicker names the spot)
+    await page.evaluate(() => (window as W).__neural.resetRoll()); await j.advance(300)
+    expect(await center(page), "the next start: nothing was started before it").toMatch(/^Starting the roll/)
+    await expect.poll(async () => { await j.advance(300); return page.evaluate(() => { const a = (window as W).__neural; return (a.optionIdxs || []).length > 0 && a._arriveGlideUntil == null }) },
+      { message: "premise: that roll is past its start, its hand dealt", timeout: 20_000 }).toBe(true)
+    await j.advance(500)
+    await page.keyboard.press("Escape"); await j.advance(200)
+    await rigStart(page, "Mount Top")
+    await page.evaluate(() => (window as W).__neural.resetRoll()); await j.advance(300)
+    expect(await center(page), "after a roll played, the next start is a restart").toMatch(/^Restarting the roll/)
+  })
+
+  test("a right or a middle click on the map, bare or on a place, is not a press: the roll goes on", async ({ page }) => {
+    test.skip(v.touch, "a mouse's buttons")
+    const j = journey(page)
+    await yours(page, j); await realWait(page)
+    const pts = await withPlace(page, j)
+    expect([pts.bare, pts.place].every(Boolean), "a bare point and a place on screen").toBe(true)
+    for (const button of ["right", "middle"] as const) for (const [what, p] of [["the bare map", pts.bare!], [`a place (${pts.place!.t})`, pts.place!]] as const) {
+      await page.mouse.click(p.x, p.y, { button }); await j.advance(100)
+      const s = await frame(page)
+      expect({ roam: await page.evaluate(() => !!(window as W).__neural._roam), url: /^\/Positions\/Mount\//.test(s.url), hand: s.hand > 0 },
+        `a ${button} click on ${what}: the roll goes on, where it was`).toEqual({ roam: false, url: true, hand: true })
+    }
+  })
+
+  // F3: the shown-place exemption (`_shownNode`, pressed as named) is for that place alone; during its camera lease a press on
+  // ANOTHER place leaves as anywhere in a roll
+  test("while a place is shown on the map (its camera lease), a press on another place leaves the roll", async ({ page }) => {
+    const j = journey(page)
+    await yours(page, j); await realWait(page)
+    const a0 = await withPlace(page, j)
+    expect(a0.place, "premise: a place to show").not.toBeNull()
+    const shownIdx = a0.place!.idx
+    await page.evaluate((i) => (window as W).__neural._showPlace(i), shownIdx)   // a Last rolls row's "Show on the map"
+    await j.advance(1200); await realWait(page)
+    const sh = await page.evaluate(() => { const a = (window as W).__neural, n = a._shownNode(); return n ? { idx: n.idx, pi: n.pi } : null })
+    expect(sh?.idx, "premise: the place is shown, its lease live").toBe(shownIdx)
+    const pts = await points(page, [sh!.idx, sh!.pi])
+    expect(pts.place, "another place on screen").not.toBeNull()
+    await leaves(page, j, ROLL[0], () => press(page, v.touch, pts.place), `a press on another place (${pts.place.t}) while ${a0.place!.t} is shown`)
+  })
+
+  // F9 (drawer shut): a session's rings (`_sessionNodes`) under a shut drawer mark nothing open (every way back in retires it)
+  test("a session's rings left on the map by a shut drawer go with the close", async ({ page }) => {
+    const j = journey(page)
+    await yours(page, j)
+    await page.evaluate(() => (window as W).__neural.openSession("explored", "Explored"))
+    await j.advance(300); await realWait(page)
+    expect(await page.evaluate(() => { const a = (window as W).__neural; return !!a.deckShown && (a._sessionNodes || []).length > 0 }), "premise: a session open, its places ringed").toBe(true)
+    await page.keyboard.press("Escape"); await j.advance(300); await realWait(page)
+    expect(await page.evaluate(() => { const a = (window as W).__neural; return { drawer: !!a.deckShown, rings: (a._sessionNodes || []).length > 0, roll: !a._roam } }),
+      "premise: Esc shut the drawer; the rings stay on the roll's map").toEqual({ drawer: false, rings: true, roll: true })
+    await page.keyboard.press("Escape"); await j.advance(100)
+    await bareMap(page, "Esc with a shut session's rings")
+    expect(await page.evaluate(() => (window as W).__neural._sessionNodes), "no session rings: `draw()` rings `_sessionNodes`").toBeNull()
+  })
+
+  // F9 (drawer open) and F7: on a computer a press on the bare map leaves the drawer open (pane law); a session it shows is
+  // open and keeps its rings, and the whole map is framed in the part of the screen beside the drawer
+  test("with the drawer open on a session, a press on the bare map leaves the roll: the rings stay, and the whole map is framed beside the drawer", async ({ page }) => {
+    test.skip(v.touch, "at 390 the drawer is the screen: a press beside it shuts it and does nothing else (SIDE-R2 P1)")
+    const j = journey(page)
+    await yours(page, j)
+    await page.evaluate(() => (window as W).__neural.openSession("explored", "Explored"))
+    await j.advance(300); await realWait(page)
+    const rings0 = await page.evaluate(() => ((window as W).__neural._sessionNodes || []).length)
+    expect(rings0, "premise: a session open, its places ringed").toBeGreaterThan(0)
+    const edge = await page.evaluate(() => Math.round((window as W).__neural.drillRef.current.getBoundingClientRect().right))
+    expect(edge, "premise: the drawer docked on the left").toBeGreaterThan(200)
+    const pts = await points(page)
+    expect(pts.bare, "a bare point beside the drawer").not.toBeNull()
+    await press(page, false, pts.bare!)
+    await j.advance(3000)   // NG_ESC_PULL is 2.5 s; nothing pressed meanwhile (a press stops the pull, `_pullStop`)
+    const s = await page.evaluate(() => {
+      const a = (window as W).__neural, rect = a.canvas.getBoundingClientRect(), k = a.W / a.cam.vw, LY = a._LY || ((n: W) => n.y)
+      const xs = a.nodes.filter((n: W) => n.rep !== false && a.rsAllowsIdx(n.idx)).map((n: W) => rect.left + a.W / 2 + (n.x - a.cam.cx) * k)
+      const ys = a.nodes.filter((n: W) => n.rep !== false && a.rsAllowsIdx(n.idx)).map((n: W) => rect.top + a.H / 2 + (LY(n) - a.cam.cy) * k)
+      return { roam: !!a._roam, url: location.pathname, drawer: !!a.deckShown, shown: a._sessionShown(), rings: (a._sessionNodes || []).length,
+        minX: Math.round(Math.min(...xs)), maxX: Math.round(Math.max(...xs)), minY: Math.round(Math.min(...ys)), maxY: Math.round(Math.max(...ys)) }
+    })
+    expect({ roam: s.roam, url: s.url, drawer: s.drawer }, "the roll left, the drawer open beside the map").toEqual({ roam: true, url: "/", drawer: true })
+    expect({ shown: s.shown, rings: s.rings }, "the session the drawer shows is open: its rings stay").toEqual({ shown: true, rings: rings0 })
+    const vp = page.viewportSize()!
+    expect(s.minX, `every place of the map beside the drawer (its edge at ${edge} px; the map spans ${s.minX}..${s.maxX})`).toBeGreaterThanOrEqual(edge - 2)
+    expect(s.maxX, "and inside the screen").toBeLessThanOrEqual(vp.width + 2)
+    expect([s.minY >= 62, s.maxY <= vp.height + 2], `under the top row and inside the screen (${s.minY}..${s.maxY})`).toEqual([true, true])
   })
 })
 
