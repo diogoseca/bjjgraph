@@ -225,7 +225,7 @@ test("a Decide countdown does not survive a press on another node", async ({ pag
   // staging ({ current, focus, staged } = the node). The owner's complaint is the same, and so is every assertion after this
   // one: the sentence must not outlive its hand, whichever way the hand ends. The leave reaches `clearOptions` (in
   // `_enterRoam`), which releases the stamped line as staging did; `_bareMap` then hides the announcer outright, so a mutant of
-  // `clearOptions`' stamp alone no longer turns this test red (the bare map covers it). Staging another node one press away,
+  // `clearOptions`' stamp alone (R10) no longer turns this test red (the bare map covers it; the search test below names it). Staging another node one press away,
   // from the bare map, is restart-notice.spec.ts claim 2 and esc-leaves-roll.spec.ts.
   const left = await page.evaluate(() => {
     const a: any = (window as any).__neural;
@@ -270,10 +270,12 @@ test("a Decide countdown does not survive a press on another node", async ({ pag
 
 /**
  * ...AND STAGED FROM THE DRAWER (ESC2-R2, the reader of PR #508, F5). The press above now leaves the roll, and the leave hides
- * the announcer whole (`_bareMap`), so it no longer reaches the stamp's own release in `clearOptions` (`_dropCountdownEvent`):
- * that mutant went green through it. A place picked in the drawer's search stages a new board with no close on the way
- * (`rollFromPosition` -> `clearOptions`), exactly the road the owner's original complaint took, so this is the test that
- * keeps the release red.
+ * the announcer whole (`_bareMap`). A place picked in the drawer's search is the other road off a live countdown, and it has
+ * TWO releases (a probe traced the calls): the reference teardown runs first (`_leaveRollForReference`, whose own
+ * `setEvent("", "", "muted")` releases the stamp and blanks the line), then the staging (`rollFromPosition` -> `clearOptions`
+ * -> `_dropCountdownEvent`). So `clearOptions`' release alone (R10) is a NON-KILL here as above, named: on every road the suite
+ * reaches today another writer releases the stamp too. With both dropped (R10x) this test is red ("the countdown is gone":
+ * opacity 1, kicker "Answer"): what it pins is the road's outcome, whichever of its writers does it.
  */
 test("a Decide countdown does not survive a place staged from the drawer's search", async ({ page }) => {
   const j = journey(page);

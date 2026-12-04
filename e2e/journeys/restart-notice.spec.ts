@@ -423,9 +423,11 @@ for (const v of VIEWS) test.describe(v.name + ", the clock held during the round
     expect(f.r, `${hit.t} is framed close: its drawn radius ${f.r.toFixed(1)} px against ${hit.r.toFixed(1)} px at the press`).toBeGreaterThan(hit.r * 2)
   })
 
-  // ESC2-R2 (the reader of PR #508, F5): staging from the DRAWER while "New roll in N…" is up, a path that never meets the
-  // close (`_closePage`), so `clearTimers`' own end-screen lines are what end the round's end there. The press above stages at
-  // the verdict, before the countdown line exists, which is why M2c alone survived it; this one is made with the line up.
+  // ESC2-R2 (the reader of PR #508, F5): staging from the DRAWER's search while "New roll in N…" is up, a road that never
+  // meets the close (`_closePage`). It has its own writers (a probe traced the calls): the reference teardown runs first
+  // (`_leaveRollForReference`: `hideCenter`, `endZoom = false`, `setEvent("", "", "muted")`), then `clearTimers`' end-screen
+  // lines, then the staging. So M2 and M2a-c are green here (named at the foot), and M2cx (the countdown line dropped from
+  // both) is red: what this pins is the road's outcome, whichever of its writers does it.
   test("with the drawer's search open while the countdown is up, a place picked there stages it: the countdown line and the verdict gone, no new roll", async ({ page }) => {
     const j = journey(page)
     await landed(page, j)
@@ -582,3 +584,8 @@ for (const vp of [{ width: 390, height: 631 }, { width: 390, height: 844 }, { wi
 //  NON-KILL, named: M2b and M2c alone. On the close path `_bareMap` repeats them (esc-leaves-roll.spec.ts: K9 and K3 kill
 //  those); on the drawer's staging path the verdict and the line were gone under M2 too (the staged roll hides the verdict
 //  itself, `rollFromPosition`).
+// ESC2-R2 (F5), the drawer's search with the countdown up ("with the drawer's search open while the countdown is up…"):
+//  M2, M2a, M2b, M2c: green at both sizes. NON-KILL, named, each: that road runs the reference teardown before the staging
+//  (`_leaveRollForReference`: `hideCenter`, `endZoom = false`, `setEvent("", "", "muted")`), so `clearTimers`' end-screen
+//  lines are a second writer there
+//  M2cx `clearTimers`' countdown line AND the teardown's `setEvent` dropped: red at both ("no countdown line")

@@ -24376,6 +24376,86 @@ radius never growing after the press, the camera back at the whole map. Two faul
 first finder's 700 ms tap landed on a hand card that rose between finding and tapping (the finder now keeps above the hand),
 and where the start's close framing left no bare point it made no tap (it now presses a node).
 
-**Bytes.** Eager gzip 398,884 B against dev v1.358.0's 398,693 (its deploy log): +191 B (raw +500), 1,116 B under the action
-line; deferred unchanged (590,461 B). A first reading showed deferred 72,119 B over: a stale worker core from an earlier
+**Bytes.** Round 1: eager gzip 398,884 B against dev v1.358.0's 398,693 (its deploy log), +191 B (raw +500). Round 2:
+399,109 B, +416 B on dev's base and 891 B under the action line (LOSS1's ~90 B in parallel would leave ~801); deferred
+unchanged (590,461 B). A first reading showed deferred 72,119 B over: a stale worker core from an earlier
 build of this branch, left in `neural/dist/` (which `dev:neural:app` copies whole); removed, the figure is dev's.
+
+**Round 2: the reader of PR #508** (`bjj-orchestrator/reports/review-pr508.md`, verdict FIX FIRST). The owner's rule is "no
+trace ... nothing", so a trace that existed before this PR is in scope where `_bareMap` takes it in a few lines.
+- F1 (new): a press on the map before ingest reached `_pullBack`, which threw on `this.nodes` (undefined), and the throw
+  skipped attachInput's reset line, leaving the drag half ended. Esc threw the same way, on dev too. `_closePage` now does
+  nothing until the map exists (`!Array.isArray(this.nodes)`): no error, no drag left behind, and the boot deals its roll.
+- F2: the win bar kept the closed roll's marker and its "Win NN%". `_bareMap` puts it back as free roam has it: no marker,
+  the label "Win", no `data-win-chance`.
+- F10: the momentum chip ("momentum ×2") and its pop stayed. `_bareMap` sets momentum to 0 and takes both, as the reference
+  page leaves them. No odds move: `startRoll` and `rollFromPosition` each zero `_combo` already, and `momentumMod` reads it
+  only during a roll, so the next roll's odds are the ones it had before.
+- The slow-motion dim (`_slowmo`) and the outcome flash (`flashFx`'s tint) stop at the close; the shake and the hit-stop
+  went already (`_enterRoam` → `clearEngagement`). Sounds already playing are NOT stopped: the sound module's only stop
+  (`NGSound.stop()`) closes the AudioContext, and its unlock runs once, so after it the app would be silent. A cue
+  has at most 2.5 s left.
+- F9: `_sessionNodes` (the rings of a Practice or Master the game session) belongs to the session, not the roll. Esc shuts the
+  drawer first and keeps `_session`, so its rings stayed on the bare map with nothing showing why; `_bareMap` now takes them
+  when the drawer does not show the session (`_sessionShown()`). With the drawer open on a computer (a bare-map press leaves it
+  open, pane law), the session is on the screen and keeps its rings. `_focusIdxSet` is a page's or a list's light (Show on the
+  map, a Principle, a list), not the roll's, and stays.
+- F3: the camera-lease exemption (a place shown on the map) covers that place alone; a press on another place leaves the roll.
+- F7: `_pullBack` frames the visible map beside an open drawer (from `_paneLayout`'s left edge), not the canvas under it. Not
+  `_viewRect()`, which still answers the hidden reader's band in free roam (74..386 px of 900 at 1440x900).
+- A right or a middle click is never a press on the map (`aside`, read at the first pointer's `button`); it used to act as
+  one everywhere, so a right click mid-roll left it.
+- The kicker: a start left before it was played counted in `_rollsBegun`, so the next start said "Restarting the roll". It now
+  reads `_everPlayed`, set once a roll's clock runs with a hand dealt after its arrival (`_arriveGlideUntil` null), so a start
+  left under "Starting the roll" is not an earlier roll, and a roll played and left is.
+- F5: restart-notice and announcer-coherence each gain a test that stages a place from the drawer's search while the end
+  screen's countdown, or a Decide countdown, is up: a path that never reaches `_closePage`.
+
+**Rulings (no code).**
+- F4: with the drawer open on a computer, a press on a node still stages it in one press (pane law: the drawer holds the game,
+  `!this.deckShown` in the node rule). It stands, as ruling (a)'s option: "during a roll" requires the drawer shut.
+- F6, a LOSS, accepted: a reward card held by the close (`_rewardBare`) lives in memory. It is lost if the app remounts (the
+  close, then Back: Quartz remounts) or if no roll follows. The reward itself is stored (challenges, badges and coins in the
+  blob); only the card announcing it is lost.
+- Analytics, a STEP CHANGE for any dashboard reader: (1) a node press during a roll now leaves it and sends no explore event
+  (`neural_node_opened`, `neural_connection_followed` or `neural_side_crossed` with surface "graph"; `_trackExplore` is on the
+  staging branch only); (2) a close with a landing question on the card sends `land_q_declined` with reason "bg", which the
+  funnel reads as question_ignored. Both from v1.359.0.
+
+**F8, reported, not changed** (the orchestrator decides or takes it to the owner): a capstone outlives the roll it started in.
+`_beltTest` is cleared only by `startRoll`, `endRound`'s verdict and `_leaveRollForReference`; the close keeps it, so the next
+roll staged anywhere (after Master the game too) runs as the capstone, with the ordinary roll's budget (9 to 12 moves, not its
+14), and writes `belts.attempts[belt]` or `belts.won[belt]` at its end. Measured (a scratch probe, the White capstone): lost at
+Side Control, +1 attempt; a finish there, won; at its own place on points with 0 moves, won. A `startRoll` (Restart, the end
+screen's own new roll) cancels it cleanly. On dev a press on another place does the same in one press, no Esc needed; this PR
+changes none of it. Proposal: a capstone lives only in the roll `startBeltTest` starts, and a close is a clean cancel, as
+`startRoll`'s is.
+
+**Round 2's proof.** The journey is now 96 tests (two skip at 390). New: two moments (your turn with its Win % up;
+momentum ×2) under Esc and the bare press, a node press between turns, and a test per fix (the press and Esc before the map
+exists, the kicker, right and middle clicks, the lease press, a shut and an open session's rings with the framing beside the
+drawer, and Esc with the momentum pop up and with the outcome flash up). Each mutant is one replacement, rebuilt, with its
+named tests run at both sizes:
+- R1, the map check: 2 red (the throw);
+- R2, the win bar: 4; R2b, its label alone: 3 of 4 (on the fourth a value refresh repainted it, a second writer); R2c, its
+  marker: 4;
+- R3, momentum: 4; R3b, the pop: 2, at the pop test only (the moment presses after the pop's 1.15 s fade);
+- R4, the dim and the flash: 6; R4b, the flash alone: 2, at the flash test only;
+- R5, a shut session's rings kept: 2; R5b, an open session's taken: 1;
+- R6, the kicker by `_rollsBegun`: 2; R6b, without the arrival check: 2;
+- R7, no button check: 1; R8, every shown place exempt: 2; R9, the pull-back from 0: 1.
+
+F5's road: a place picked in the drawer's search runs the reference teardown (`_leaveRollForReference`: `hideCenter`,
+`endZoom = false`, `setEvent("", …)`) before staging. So on that road `clearOptions`' countdown release (R10) and `clearTimers`'
+end-screen lines (M2, M2a-c) are second writers, named non-kills. With both writers dropped the new tests are red (R10x: the
+Decide line stays; M2cx: "New roll in" stays).
+
+The regression covered every spec that reads what round 2 touches (the win bar, momentum, sessions, Show on the map, the
+pull-back, the kicker, the held board, the capstone): 7 groups plus 22 generated momentum specs, 663 passed, 0 red.
+
+The survey's 88 cases ran on the final build, read after 600 ms of real time: all 48 Esc and bare-map reads were on the bare
+map with no trace. Read with no real wait, 12 showed the announcer: the 0.45 s CSS fade, caught mid-way by the pumped clock
+(the journey always waits). The survey's one node press between turns at 390 left the roll on: its pointerdown landed on
+the card just played ("Gift Wrap … Executing…", in the hand, fully opaque), which had moved over the point after the survey
+chose it on the canvas. A press on a card is not a press on the map. The journey's own press there, checked to land on the
+canvas, leaves at both sizes.

@@ -46,6 +46,14 @@ import { journey } from "../dsl"
  *  6. STORED AS TODAY (each moment): a roll left before its first landing files nothing; after a landing with no move played it
  *     is dropped (`roll_discarded`); after a move it joins Last rolls (`roll_archived`, one more row). The survey found these
  *     identical on v1.357.0 and with the change, 24 of 24.
+ *  7. ROUND 2 (the reader of PR #508). Claim 2's bare map also reads the win bar (no marker, the label "Win", no
+ *     `data-win-chance`), momentum (no chip, no pop), the outcome flash and the slow-motion dim, at two more moments: your turn
+ *     with its Win % up, and momentum ×2 (two landing questions answered right). Before the map exists a press and Esc do
+ *     nothing (no error, no drag left behind, and the boot deals its roll). A start left before it was played does not make the
+ *     next start say "Restarting the roll"; one played does. A right or a middle click is not a press. During a place's camera
+ *     lease (Show on the map) a press on ANOTHER place leaves. A shut drawer's session rings go with the close; with the drawer
+ *     open on a session (1440) they stay, and the whole map is framed beside the drawer. Esc while the momentum pop or the
+ *     outcome flash is up takes it at once.
  * HARNESS: frames and timers move only with `j.advance`; CSS transitions run on the wall clock, so the painted reads wait
  * 600 ms of real time first. Points are the app's own picker's (`_updateHover`) and `elementFromPoint`'s (the canvas).
  * Red-proof at the foot.
@@ -376,7 +384,7 @@ for (const v of VIEWS) test.describe(v.name, () => {
   }
 
   // claim 3: a node, during a roll
-  const NODE_AT = [START[2], ROLL[0], ROLL[2], ROLL[3]]
+  const NODE_AT = [START[2], ROLL[0], ROLL[1], ROLL[2], ROLL[3]]
   for (const m of NODE_AT) for (const which of ["place", "move", "here"] as const) {
     if (which !== "place" && m !== ROLL[0]) continue
     const label = { place: "another place", move: "a move of your hand", here: "the node you stand on" }[which]
@@ -612,6 +620,45 @@ for (const v of VIEWS) test.describe(v.name, () => {
     expect(s.maxX, "and inside the screen").toBeLessThanOrEqual(vp.width + 2)
     expect([s.minY >= 62, s.maxY <= vp.height + 2], `under the top row and inside the screen (${s.minY}..${s.maxY})`).toEqual([true, true])
   })
+
+  // THE MOMENTUM POP (`_comboPop`): its fade is a 1.15 s CSS animation on the wall clock, its removal a game-clock timer that
+  // the close drops (`clearTimers`). The momentum moment above presses after the surfaces' rest, when the fade has run out,
+  // so this one presses while the pop is up: the close takes it at once, and it does not finish its fade on the bare map
+  test("Esc while the momentum pop is up takes it at once", async ({ page }) => {
+    const j = journey(page)
+    await yours(page, j)
+    await answerRight(page, j); await nextPlace(page, j); await answerRight(page, j)
+    await expect.poll(async () => (await frame(page)).momentum.some((t: string) => /^MOMENTUM ×2/.test(t)),
+      { message: "premise: the pop up (MOMENTUM ×2, its name)", timeout: 2_000 }).toBe(true)
+    await page.keyboard.press("Escape")
+    await j.advance(100)
+    expect(await page.evaluate(() => !!(window as W).__neural._roam), "the roll left").toBe(true)
+    expect((await frame(page)).momentum, "+0.1 s: no momentum chip or pop").toEqual([])
+  })
+
+  // THE OUTCOME FLASH (`flashFx`: a tint over the whole map, faded by `updateFlash` over 1.1 s of the game clock, which runs in
+  // free roam too, so a close that left it would let it finish on the bare map). No moment above has one up when it presses
+  // (the moments come to rest first), so this one presses while it is: a move landed that moved the value 0.02 or more
+  test("Esc while the outcome flash is up takes it at once", async ({ page }) => {
+    const j = journey(page)
+    await yours(page, j)
+    let up = false
+    for (let k = 0; k < 4 && !up; k++) {
+      const t = await page.evaluate(() => { const a = (window as W).__neural; for (const i of a.optionIdxs || []) if (a.nodes[i].ty === "transitions") return a.nodes[i].t; return "" })
+      expect(t, "premise: a transition to play").toBeTruthy()
+      await j.rig("resolve", [0.01]); await j.rig("outcome", [0.01]); await j.rig("opp-finish", [0.99])
+      await j.pick(t)
+      for (let i = 0; i < 80 && !up; i++) { await j.advance(50); up = await page.evaluate(() => !!(window as W).__neural.flash) }
+      if (!up) await j.nextHand()
+    }
+    expect(up, "premise: an outcome flash up").toBe(true)
+    expect((await frame(page)).flash, "premise: its tint drawn").not.toBe("0")
+    await page.keyboard.press("Escape")
+    await j.advance(100)
+    expect(await page.evaluate(() => !!(window as W).__neural._roam), "the roll left").toBe(true)
+    const s = await frame(page)
+    expect({ flash: s.flash, dim: s.dim }, "+0.1 s: no outcome flash, no slow-motion dim").toEqual({ flash: "0", dim: false })
+  })
 })
 
 // RED-PROOF (v1.359.0; each one replacement in neural/src, rebuilt into the served bundle under the build lock, the named
@@ -640,3 +687,29 @@ for (const v of VIEWS) test.describe(v.name, () => {
 //      staging)
 // NON-KILL here: none of the 13. The one that moved is restart-notice.spec.ts's M2 (`clearTimers`' end-screen lines), named
 // there.
+// ROUND 2 (the reader of PR #508), each as above:
+//  R1  `_closePage` without its map check: red at both "before the map exists…" (the press and the Esc throw "Cannot read
+//      properties of undefined (reading 'filter')" in `_pullBack`)
+//  R2  `_bareMap` without the win bar's line: red at all four "…its Win % on the win bar" (+0.1 s: "Win 90%", the marker up)
+//  R2b the label left, the marker hidden: red at three of those four. The 390 bare press stayed green: a value refresh landing
+//      after the close repainted the label through the value painter (`_paintWinThermometer(complete ? snapshot : null)`,
+//      no cards left), a second writer on its own timing
+//  R2c the marker left (`adv.shown` kept): red at all four ("marker": true)
+//  R3  `_bareMap` without momentum's line: red at all four "…momentum ×2…" ("×2momentum · +3%")
+//  R3b the pop left (its removal timer goes with `clearTimers`): red at both "Esc while the momentum pop is up…" ("MOMENTUM
+//      ×2DOUBLE COMBO!…"); green at the momentum moment, whose press comes after the pop's 1.15 s fade (wall clock) has run
+//  R4  `_bareMap` without the dim and the flash: red at the four "…the end screen's verdict" (the dim, `_slowmo`) and at both
+//      "Esc while the outcome flash is up…"
+//  R4b the flash alone left: red at both "Esc while the outcome flash is up…" (+0.1 s: its tint at 0.069); green at every
+//      moment, none having a flash up when it presses
+//  R5  a shut drawer's session rings kept: red at both "a session's rings left…"
+//  R5b every session's rings taken: red at "with the drawer open on a session…" (1440: the rings 0)
+//  R6  the kicker reading `_rollsBegun > 1` again: red at both "a start left before it was played…" ("Restarting the roll /
+//      Mount" after a start left unplayed)
+//  R6b `_everPlayed` set with any hand dealt (no arrival check): red at the same two
+//  R7  no button check: red at "a right or a middle click…" (1440: the right click left the roll)
+//  R8  every place exempt while one is shown: red at both "while a place is shown…" (another place, "Chill Dog Top", staged)
+//  R9  the pull-back's box from 0: red at "with the drawer open on a session…" (the map spans 346..1454 px, the drawer's edge
+//      at 360)
+// NON-KILL here: none. R10 (`clearOptions`' countdown release) is named in announcer-coherence.spec.ts, M2a-c in
+// restart-notice.spec.ts.
