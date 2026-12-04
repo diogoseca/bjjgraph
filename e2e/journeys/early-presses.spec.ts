@@ -291,22 +291,23 @@ for (const touch of [false, true]) {
         // the card asks by choices or by recall (Reveal, then a grade); the pumped clock carries the grade in test mode
         const tick = () => page.evaluate(() => (window as W).__neural.advance(100))
         const choice = "[data-practice-mc-opt]", reveal = "[data-mini-reveal]", got = "[data-mini-got]"
-        // (a choices card shows that same button disabled, "Loading answers…" then "Choose an answer", until its choices are in)
+        // (a choices card shows that same button disabled, "Loading answers…" then "Pick an answer", until its choices are in)
         // Since v1.290.0 Master the game opens as a list: its one button opens the first place's first ask
         // PUX1: it opens on that ask by itself once the plan is in; before that, its button opens it
         await journey(page).startMaster(touch)
         const shownNow = (sel: string) => page.evaluate((q) => [...document.querySelectorAll(q)].some((e) => (e as HTMLElement).getClientRects().length > 0 && !(e as HTMLButtonElement).disabled), sel)
-        // L2 (v1.292.0): once the plan is in, a place asks its MOVES first, as a cloze (Show, then Done confirms each asked
-        // move: each is one of the day's answers and is stored as a card's is). Whichever the first ask is, it is answered
-        const show = "[data-master-bar] [data-cz-show]", done = "[data-master-bar] [data-cz-done]"
+        // L2 (v1.292.0): once the plan is in, a place asks its MOVES first, as a cloze (Show, then › grades each asked move,
+        // v1.360.0, the owner's lab #52: Done is gone; each is one of the day's answers and is stored as a card's is).
+        // Whichever the first ask is, it is answered
+        const show = "[data-master-bar] [data-cz-show]", done = "[data-master-bar] [data-cz-step]"
         await expect.poll(async () => { await tick(); return (await shownNow(choice)) || (await shownNow(reveal)) || (await shownNow(show)) }, { message: "premise: the session's first ask has an answer to press", timeout: 15_000 }).toBe(true)
         let asked = 1
         if (await shownNow(show)) {
           asked = await page.locator('[data-cz-row="ask"]').count()
           expect(asked, "premise: the cloze asks at least one move").toBeGreaterThan(0)
           await press(page, show, "Show", touch)
-          await expect.poll(async () => { await tick(); return shownNow(done) }, { message: "premise: the shown moves offer Done" }).toBe(true)
-          await press(page, done, "Done", touch)
+          await expect.poll(async () => { await tick(); return shownNow(done) }, { message: "premise: the shown moves offer ›" }).toBe(true)
+          await press(page, done, "›: graded", touch)
         } else if (await shownNow(choice)) await press(page, choice, "the card's first answer", touch)
         else {
           await press(page, reveal, "Reveal", touch)

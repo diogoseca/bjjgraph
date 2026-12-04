@@ -2,6 +2,7 @@ import { expect, test, type Page, type Locator } from '@playwright/test';
 import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import { verifySharedCoreArtifact, isSharedCoreRequest, type SharedCoreArtifact } from '../fixtures/game-worker-core';
+import { journey, masterListSeam } from '../dsl';
 
 let sharedCore: SharedCoreArtifact;
 
@@ -28,7 +29,7 @@ async function hit(page: Page, target: Locator, touch: boolean) {
   // PUX1: while a card is open the list (the session's details with it) waits behind ≡ in the navigation; a target of the
   // list not on screen then is reached the way a player reaches it, ≡ first
   const dock = page.locator("[data-master-dock]");
-  if (await dock.isVisible() && !(await target.isVisible())) await hit(page, page.locator("[data-master-list]"), touch);
+  if (await dock.isVisible() && !(await target.isVisible())) await masterListSeam(page);
   await expect(target).toBeVisible(); await expect(target).toBeEnabled();
   await target.scrollIntoViewIfNeeded();
   const point = await target.evaluate((element: HTMLElement) => {
@@ -83,6 +84,8 @@ async function boot(page: Page) {
  *  "N new" door used to; the planner is loaded first, so the press lands on the plan view every time. */
 async function openStudy(page: Page, touch: boolean) {
   await hit(page, page.locator('[data-explore-stats] [data-b="due"]').first(), touch);
+  // v1.360.0 (the owner's lab #43): Practice shows no list before its first card, so the details are reached once it is open
+  await journey(page).startMaster(touch);
   await hit(page, page.locator("[data-practice-details] > summary"), touch);
   // the plan view repaints as its decks land: a button replaced before the press is located afresh
   for (let i = 0; ; i++) {

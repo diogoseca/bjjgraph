@@ -25,7 +25,7 @@
 //   L2-11 Undo leaving the answers in the journal                     → "Undo takes the confirm back exactly…"
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { ngClozeLeads, ngClozeBack, ngClozeSay, ngClozeLeadsOf, ngClozeWay } from "../neural/src/master-cloze.src.js";
+import { ngClozeLeads, ngClozeAsk, ngClozeLeadsOf, ngClozeWay } from "../neural/src/master-cloze.src.js";
 import { resolve, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { ngKnowledgeScheduleRow } from "../neural/src/knowledge-profile.src.js";
@@ -89,26 +89,12 @@ test("the seam: where a row leads is a place and its side, or a finish with no s
   assert.deepEqual(leads([o({ idx: 0, role: "top" }, 40, "failure")]), [], "no success outcome: nothing is said");
 });
 
-test("the day's words", () => {
-  const DAY = 20774;   // a Tuesday (17 Nov 2026)
-  assert.equal(ngClozeBack([DAY + 7, 7, DAY, 1], DAY, true), "back in 7 days");
-  assert.equal(ngClozeBack([DAY + 30, 30, DAY, 1], DAY, true), "back in 30 days");
-  assert.equal(ngClozeBack([DAY + 1, 1, DAY, 0], DAY, false), "again on Wednesday", "a miss comes back tomorrow, named by its day");
-  assert.equal(ngClozeBack([DAY + 2, 1, DAY, 0], DAY, false), "again on Thursday");
-  assert.equal(ngClozeBack([DAY + 3, 3, DAY, 1], DAY, true), "back on Friday", "inside a week: the day's name");
-  assert.equal(ngClozeBack([DAY + 6, 6, DAY, 1], DAY, true), "back on Monday");
-  assert.equal(ngClozeBack([DAY, 1, DAY, 0], DAY, false), "again on Wednesday", "never today: the day after at the soonest");
-});
-
-test("the words over the rows", () => {
-  assert.deepEqual(ngClozeSay({ hide: 6, goal: 20 }), ["Six moves start here. Say each one to yourself, then Show.", "Each blank is one move; each counts one toward today's 20."]);
-  assert.deepEqual(ngClozeSay({ hide: 1, goal: 30 }), ["One move starts here. Say it to yourself, then Show.", "Each blank is one move; each counts one toward today's 30."]);
-  assert.deepEqual(ngClozeSay({ hide: 2, solid: 4 }), ["Two moves to say. The four you have stay in sight.", ""]);
-  assert.deepEqual(ngClozeSay({ hide: 1, solid: 1 }), ["One move to say. The one you have stays in sight.", ""]);
-  assert.deepEqual(ngClozeSay({ hide: 6, shown: true }), ["Tap the ones you had.", "Nothing tapped = not yet. Hide puts the blanks back."]);
-  assert.deepEqual(ngClozeSay({ hide: 6, shown: true, had: 4 }), ["Tap the ones you had. 4 so far.", "Nothing tapped = not yet. Hide puts the blanks back."]);
-  assert.equal(ngClozeSay({ hide: 6, shown: true })[1], ngClozeSay({ hide: 6, shown: true, had: 1 })[1], "ONE small line for both states: nothing moves at the first tap (L2-R1)");
-  assert.deepEqual(ngClozeSay({ hide: 2, solid: 9 })[0], "Two moves to say. The 9 you have stay in sight.", "past six, the figure");
+// the question over the rows (v1.360.0, the owner's lab #50 and #78; the day's words after Done and the words over the rows,
+// `ngClozeBack` and `ngClozeSay`, left with Done, the "Had it?" taps and "back in 7 days", #52 and #77)
+test("the question", () => {
+  assert.equal(ngClozeAsk(4), "Can you guess these 4 moves");
+  assert.equal(ngClozeAsk(6), "Can you guess these 6 moves", "each hidden move one of the day's goal (U200): its number, never a word");
+  assert.equal(ngClozeAsk(1), "Can you guess this move");
 });
 
 // ── the writer, on the app class (the census way: tests/_rating_fixture.mjs) ──

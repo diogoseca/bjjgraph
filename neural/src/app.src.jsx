@@ -1349,6 +1349,17 @@ class Component extends DCLogic {
     [this.optionsRef.current, this.drillRef.current, this.shareCueRef.current].forEach((el) => {
       if (el) { el.addEventListener("pointerdown", (e) => e.stopPropagation()); el.addEventListener("wheel", (e) => e.stopPropagation(), { passive: false }); }
     });
+    // A PRESS ON THE DIMMED SIDEBAR OR ON THE GOAL SLAB FOLDS THE PRACTICE CARD (v1.360.0, the owner's lab #38 and #43): the view
+    // under the card takes no pointer (challenge-ui.css), so that press lands on the drawer itself; the slab, at the foot, is
+    // whatever marks itself `data-practice-slab` (THE ONE SEAM with the slab's owner), taken here before its own press. The
+    // head keeps its own press (the brand folds too). Only a press that BEGAN there: a tap on the map that brings the drawer
+    // back (S3's look) has its click land on the drawer it just showed (map-cloze-look.spec.ts); a key's click (detail 0) on the slab folds
+    const dr = this.drillRef.current, fold = (t) => t === dr || !!t.closest?.("[data-practice-slab]");
+    dr?.addEventListener("pointerdown", (e) => { this._foldDown = fold(e.target); }, true);
+    dr?.addEventListener("click", (e) => {
+      if (this._practiceInDrawer() && fold(e.target) && (e.detail === 0 || this._foldDown)) { e.stopPropagation(); this.drawerHome(); }
+      this._foldDown = false;
+    }, true);
     // ── A WHEEL OVER THE HAND SCROLLS THE HAND (v1.123.0) ─────────────────────────────────────
     // The loop above only stops the wheel reaching the canvas zoom; it does not scroll anything.
     // A VERTICAL wheel over a horizontally-overflowing element scrolls it in no browser, so with
@@ -1487,12 +1498,15 @@ class Component extends DCLogic {
         const f = (this._rollFocus == null ? (this.rollLog ? this.rollLog.length - 1 : 0) : this._rollFocus);
         if (e.key === "ArrowUp") this.focusRollItem(f - 1);
         else if (e.key === "ArrowDown") this.focusRollItem(f + 1);
-      } else if (!typing && this._sessionInline() && (e.key === "ArrowLeft" || e.key === "ArrowRight" || e.key === "ArrowUp" || e.key === "ArrowDown")) {
+      } else if (!typing && this._sessionInline() && (e.key === "ArrowLeft" || e.key === "ArrowRight" || !this._session.practice && (e.key === "ArrowUp" || e.key === "ArrowDown"))) {
         // THE INLINE SESSION'S TWO AXES (v1.137.0, owner: "I can go back and forth between
         // techniques and between flashcards"). Same shape as the History-home branch above and
         // the same `_focusedMini` handle — ←/→ page the open deck's cards, ↑/↓ walk the queue.
+        // IN MASTER THE GAME ONLY ← → CHANGE THE CARD (v1.360.0, the owner's lab #61, newer than L2 item 12's ↑ ↓): they are
+        // ‹ › in the foot (`_masterStep`, across decks and places), and ↑ ↓ keep their usual jobs (the card's own scroll)
         e.preventDefault();
         if (e.key === "ArrowUp" || e.key === "ArrowDown") this.sessionNav(e.key === "ArrowDown" ? 1 : -1, true);
+        else if (this._session.practice) this._masterStep(this._session, e.key === "ArrowLeft" ? -1 : 1);
         else { const c = this._focusedMini(); if (c) (e.key === "ArrowLeft" ? c.prev() : c.next()); }
       } else if (!typing && this.isDrillOpen() && (e.key === "ArrowLeft" || e.key === "ArrowRight" || e.key === "ArrowUp" || e.key === "ArrowDown")) {
         e.preventDefault();
@@ -4224,7 +4238,7 @@ class Component extends DCLogic {
       if (this._kbNav) setTimeout(() => { try { if (restore && restore.focus) restore.focus(); } catch (e) {} }, 0);
     }
     const panel = this.drillRef.current;
-    if (panel) { panel.style.display = open ? "flex" : "none"; panel.style.pointerEvents = open ? "auto" : "none"; }
+    if (panel) { panel.style.display = !open ? "none" : this._practiceInDrawer() ? "grid" : "flex"; panel.style.pointerEvents = open ? "auto" : "none"; }   // a grid under the practice card (`_layoutPane`)
     // a phone's drawer takes the screen: its star goes with the names (`covered` in draw()); a desktop's keeps it (`_syncSeatStars`)
     if (open && this.isMobile()) this._syncSeatStars([]);
     // the drill pill is DELETED (v1.99.0) — the share cue is a standalone conditional
@@ -4297,7 +4311,8 @@ class Component extends DCLogic {
   _askSearch() { if (!this._searchAsked) { this._searchAsked = true; this._syncExploreTools(); } }
   _syncExploreTools(study) {
     const tools = this.explorerToolsRef.current; if (!tools) return;
-    const show = this._viewMode === "explore" && !(study == null ? this._paneStudyActive() : study) && (this._searchAsked || !this._exploreDetailOwnsList());
+    // (the practice card lies over the sidebar, which keeps its search as it was: v1.360.0, `_layoutPane`)
+    const show = this._viewMode === "explore" && !((study == null ? this._paneStudyActive() : study) && !this._practiceInDrawer()) && (this._searchAsked || !this._exploreDetailOwnsList());
     tools.style.display = show ? "flex" : "none";
     // a row that hides takes its caret with it, at once: the browser moves the focus off a hidden field only at its next
     // rendering step, and until then the page still read as "the caret is in the search" (an early logo press on a
@@ -4309,18 +4324,24 @@ class Component extends DCLogic {
     const study = this._paneStudyActive();
     if (study && !this._paneWasStudy) this._paneReturnTab = this._viewMode; // remember where ‹ Back goes
     this._paneWasStudy = study;
-    panel.toggleAttribute("data-practice-page", this._practiceInDrawer());   // the marker every Practice spec waits on
+    // PRACTICE IS A CARD LAID OVER THE SIDEBAR (v1.360.0; the owner's lab, #38 and #71, newer than U135 a): the sidebar keeps
+    // the view it had (the list or a page, its scroll, its search), dimmed behind the card, and the drawer is a grid for it
+    // (challenge-ui.css). `card` is that state; every other study surface still takes the drawer over.
+    const card = this._practiceInDrawer();
+    panel.toggleAttribute("data-practice-page", card);   // the marker every Practice spec waits on
+    if (panel.style.display !== "none") panel.style.display = card ? "grid" : "flex";
+    this._gameplanRuntime?.ngCardFlag?.(this);   // <html data-practice-card>: the card's look outside the drawer (master-list.src.js)
     if (study) panel.setAttribute("data-pane-study", "1"); else panel.removeAttribute("data-pane-study");
     this._paintDrawerHead();
     this._syncExploreTools(study);
-    const showEx = !study && this._viewMode !== "history";
-    if (!showEx) this._stopConceptFilm();
+    const showEx = (!study || card) && this._viewMode !== "history";
+    if (!showEx || card) this._stopConceptFilm();
     const exList = this.explorerListRef.current; if (exList) exList.style.display = showEx ? "block" : "none";
     if (!showEx) { const dos = this.dossierRef.current; if (dos) dos.style.display = "none"; }
     const showDrill = study || this._viewMode === "history";
     // the drill head is a STUDY surface now (setDrillHeader's ‹ Back + title) — History home
     // renders no head since the stat row + save nudge moved to the bottom anchor (v1.93.0)
-    const dh = this.drillHeadRef.current; if (dh) dh.style.display = study ? "block" : "none";
+    const dh = this.drillHeadRef.current; if (dh) dh.style.display = study && !card ? "block" : "none";
     const dl = this.drillListRef.current; if (dl) dl.style.display = showDrill ? "flex" : "none";
     const df = this.drillFootRef.current; if (df && !showDrill) df.style.display = "none";
   }
@@ -4412,6 +4433,7 @@ class Component extends DCLogic {
     else this._renderPaneBody();
     if (origin) {
       this.focusIdx = origin.node;
+      this._putReaderAway("practice");   // the card's fold: its article stays away until you go somewhere else (v1.360.0, #48)
       this._writeUrl(origin.path, {}, true, origin.title);
       this.explorerListRef.current.scrollTop = origin.scroll;
       const focus = origin.focus?.isConnected ? origin.focus : this.explorerListRef.current?.querySelector('[data-b="due"], [data-track]');
@@ -6281,6 +6303,8 @@ class Component extends DCLogic {
         '<div style="border:1px solid rgba(120,150,255,.2);border-radius:11px;background:linear-gradient(160deg,rgba(32,40,68,.55),rgba(13,16,30,.6));padding:14px 15px 13px;box-shadow:0 6px 18px rgba(0,0,0,.2);">' +
           // scope chip: only on higher-tier (general) cards blended in — names the position/family
           // the card is about, so it reads as a concept rather than a state:role-specific detail.
+          // THE CARD SAYS WHAT KIND IT IS (v1.360.0, the owner's lab #53 and #60): "Multiple choice" (a revisit too) or "Flashcard"
+          '<div class="mx-kind">' + (this.mcActive(key, card) ? "Multiple choice" : "Flashcard") + '</div>' +
           (card.tag ? '<div style="display:inline-block;font-size:8.5px;letter-spacing:.1em;text-transform:uppercase;font-weight:800;color:#9ab0e0;background:rgba(90,140,255,.13);border:1px solid rgba(120,150,255,.26);border-radius:999px;padding:2px 8px;margin-bottom:9px;">' + card.tag + '</div>' : '') +
           '<div data-mini-q="1" style="font-size:13px;line-height:1.5;color:#e3e9f4;font-weight:500;">' + (card.q || card.front || "") + '</div>' +
         '</div>' +
@@ -6292,7 +6316,7 @@ class Component extends DCLogic {
           : (st.revealed ? '<div data-mini-graded="1" style="margin-top:8px;font-size:10.5px;color:#7e8aa3;text-align:center;">Graded \u2014 next card \u2192</div>' : '')) +
         '<div style="display:flex;gap:7px;margin-top:9px;">' +
           navBtn("mp", "M15 18l-6-6 6-6") +
-          '<button class="mr" data-mini-reveal="1" style="flex:1;cursor:pointer;border:1px solid rgba(120,150,255,.4);border-radius:9px;background:rgba(74,108,255,.16);color:#dbe6ff;font-family:inherit;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;gap:7px;transition:background .12s;">' + (st.revealed ? "Hide answer" : "Reveal") + '<kbd style="font-family:inherit;font-size:9px;font-weight:700;opacity:.55;border:1px solid currentColor;border-radius:4px;padding:1px 6px;letter-spacing:.04em;">space</kbd></button>' +
+          '<button class="mr" data-mini-reveal="1" aria-pressed="' + !!st.revealed + '" style="flex:1;cursor:pointer;border:1px solid rgba(120,150,255,.4);border-radius:9px;background:rgba(74,108,255,.16);color:#dbe6ff;font-family:inherit;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;gap:7px;transition:background .12s;">' + (st.revealed ? "Hide" : "Show") + '<kbd style="font-family:inherit;font-size:9px;font-weight:700;opacity:.55;border:1px solid currentColor;border-radius:4px;padding:1px 6px;letter-spacing:.04em;">space</kbd></button>' +
           navBtn("mn", "M9 18l6-6-6-6") +
         '</div>';
       const mp = wrap.querySelector(".mp"), mn = wrap.querySelector(".mn"), mr = wrap.querySelector(".mr");
@@ -6310,7 +6334,7 @@ class Component extends DCLogic {
       // The same MC options/grade writer as the full study deck. Its callback owns
       // this inline row only; late pool/planner arrival cannot replace a chosen answer.
       if (recognition()) {
-        mr.disabled = true; mr.textContent = "Choose an answer";
+        mr.disabled = true; mr.textContent = "Pick an answer";
         if (!this.mcPoolWarm(key, card)) {
           mr.textContent = "Loading answers…";
           this._warmMcPool(card, key, surf).then(() => this._afterPress(() => {
@@ -6319,7 +6343,8 @@ class Component extends DCLogic {
         } else {
           const choices = this._mcBlock(card, key, () => {
             st.revealed = true;
-            mr.disabled = false; mr.textContent = "Next card"; mr.onclick = doNext;
+            // ANSWERED, › LEADS ON (v1.360.0, the owner's lab #59 and #60, which take "Next card" away): one action at a time
+            mr.hidden = true;
             if (onGrade) onGrade();
             this._refreshGameplanUI();
           }, surf);
@@ -7942,7 +7967,7 @@ class Component extends DCLogic {
     // the door to everything owed, one level down (STAGE3-R1); painted with its count in `_paintPractice`
     const owed = s.owedDoor = this.drillBtn("Everything owed, oldest first"); owed.setAttribute("data-practice-owed", "1");
     owed.onclick = () => this._openOwedPractice(); details.insertBefore(owed, s.queue);
-    keys.innerHTML = this._keyLegend();
+    keys.innerHTML = this._keyLegend(true);
     s.explanation.appendChild(this._gameplanIntro(s));
     // "More new cards" (and a Path lesson, `_practiceLesson`) add new cards while cards are due, at the PLAYER's own press:
     // the owner's Anki rule is about what Practice deals by itself, and a daily goal is a goal, never a limit (ANKI1-R1,
@@ -8025,12 +8050,11 @@ class Component extends DCLogic {
     const [start, , keep] = s.cta.children;
     start.onclick = () => this._masterStart(s);
     keep.onclick = () => this._practiceNextRound(s);
-    // the navigation, shown only after the press, in the drawer's pinned foot (`_masterMode`): ≡ back to the list, then the
-    // OPEN CARD'S OWN buttons, moved in (`_masterDock`; L1-R0, the orchestrator's ruling: one bar for the open ask, in the foot)
+    // the navigation, shown only after the press, in the drawer's pinned foot (`_masterMode`): the OPEN CARD'S OWN buttons, moved
+    // in (`_masterDock`; L1-R0, the orchestrator's ruling: one bar for the open ask, in the foot). NO LIST BUTTON (v1.360.0, the
+    // owner's lab #43, which takes PUX1's ≡ away): the list still shows where a door asks for it (`_masterList`)
     const dock = s.dock = document.createElement("div"); dock.className = "ng-mdock"; dock.setAttribute("data-master-dock", "1");
-    dock.innerHTML = '<button type="button" data-master-list="1" aria-label="Back to the list"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 7h14M5 12h14M5 17h14"/></svg></button>' +
-      '<span class="ng-mbar" data-master-bar="1"></span>';
-    dock.firstChild.onclick = () => this._masterList(s);
+    dock.innerHTML = '<span class="ng-mbar" data-master-bar="1"></span>';
     // one handler for every row, so a row repainted in place never loses its press (FGD13's class)
     s.rowsEl.onclick = (e) => { const b = e.target.closest && e.target.closest("[data-master-row]"); if (b) this._masterGo(s, b.getAttribute("data-master-row"), true); };
     s.belts.innerHTML = '<span class="ng-mtrophy"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4h8v4a4 4 0 01-8 0zM5 5h3v3a3 3 0 01-3-3zM19 5h-3v3a3 3 0 003-3zM12 12v4m-4 4h8"/></svg></span><span class="ng-mbody"><span class="ng-mname">Belt lessons</span><small>' + ngBeltDisplayName(this.wornBelt().id) + ' · units, checkpoints, belt tests, rewards</small></span><span class="ng-mchev">›</span>';
@@ -8045,8 +8069,10 @@ class Component extends DCLogic {
   // the list (`s.list`: ≡, or no card to open) the belt and the button; with a card open the belt (PUX1), the slim line, the open
   // card and the navigation
   _masterMode(s) {
-    const L = !!s.list;
-    s.cta.hidden = !L; s.slim.hidden = s.ask.hidden = L;   // the belt (`s.top`) stays at the top with a card open too (PUX1)
+    // the drawer's card is alone (v1.360.0, the owner's lab #45 and #79; PUX1 kept the belt, `s.top`, over a card): no belt
+    // block and no slim line, from its first paint, before the planner's chunk brings the card's look (P1-A at 390×631)
+    const L = !!s.list, card = !L && this._practiceInDrawer();
+    s.cta.hidden = !L; s.ask.hidden = L; s.slim.hidden = L || card; s.top.hidden = card;
     if (L) for (const r of s.rowEls ? s.rowEls.values() : []) r.removeAttribute("data-on");   // as it opens nothing is open
     const foot = this.drillFootRef.current; if (!foot) return;
     if (L) foot.style.display = "none";
@@ -8209,9 +8235,10 @@ class Component extends DCLogic {
   /**
    * ONE BAR FOR THE OPEN ASK, IN THE FOOT (L1-R0, the orchestrator's ruling on the pictures of PR #434: "TWO Reveal buttons",
    * the card's own row and the foot's). The open card draws its row as every inline card does (`_miniDeck`); here its SAME
-   * buttons (their data attributes, their handlers) are moved into the foot after ≡: ‹, Reveal (or what a multiple-choice
-   * card's row shows: "Choose an answer", then "Next card"), ›; once revealed and not graded, Review again and Got it in
-   * Reveal's place. The card's emptied rows go. The keys are the card's own (← → Space ⏎, ↑ ↓ the techniques). ‹ and › walk
+   * buttons (their data attributes, their handlers) are moved into the foot: ‹, Show (or what a multiple-choice card's row
+   * shows: "Pick an answer", then nothing, › leading: v1.360.0, the owner's lab #59/#60; ≡ went with #43), ›; once revealed
+   * and not graded, Review again and Got it in Show's place. The card's emptied rows go. The keys are the card's own (← → Space
+   * ⏎; ↑ ↓ page no more, #61). ‹ and › walk
    * the asks in the plan's order and cross from a deck's last card to the next deck's first (`_masterStep`), so "Previous
    * technique" and "Next technique" are no longer buttons of their own. Pinned by master-list.spec.ts ("one Reveal on the page").
    */
@@ -8542,11 +8569,12 @@ class Component extends DCLogic {
       '</div>' + this._keyLegend();
     return el;
   }
-  /** The keys that drive a queue: the pinned foot's last line, and on Practice's page a line under the card. */
-  _keyLegend() {
+  /** The keys that drive a queue: the pinned foot's last line, and on Practice's page a line under the card (`practice`: no
+   *  ↑ ↓ there, v1.360.0, the owner's lab #61: only ← → change the card, across techniques too). */
+  _keyLegend(practice) {
     const kb = '<span style="display:inline-block;min-width:13px;text-align:center;padding:1px 3px;border-radius:3px;background:rgba(255,255,255,.06);color:#9aa6bd;">', dot = '<span style="color:#3d4761;">·</span>';
     return '<div style="display:flex;align-items:center;justify-content:center;gap:10px;font-size:9.5px;font-weight:600;letter-spacing:.02em;color:#6b7691;">' +
-      kb + '←→</span> card' + dot + kb + '↑↓</span> technique' + dot + kb + 'space</span> flip</div>';
+      kb + '←→</span> card' + (practice ? "" : dot + kb + '↑↓</span> technique') + dot + kb + 'space</span> ' + (practice ? "show" : "flip") + '</div>';
   }
   /**
    * THE END OF A SESSION, BUILT IN ONE PLACE (v1.137.0). The inline queue and `renderDrill`'s
@@ -9695,13 +9723,14 @@ class Component extends DCLogic {
   }
   _paintDrawerHead() {
     const b = this.viewToggleRef?.current; if (!b) return;
-    const sub = this._practiceInDrawer() ? NG_PRACTICE_NAME : !this._paneStudyActive() && this._viewMode === "history" && "Last rolls";
+    // PRACTICE KEEPS THE LOGO (v1.360.0, the owner's lab #65; "‹ Master the game" from v1.276.0): the card lies over the
+    // sidebar, so the head has no view to name; a press on it still folds the card (`drawerHome`), so it keeps the study
+    // Back's marker while Practice is open: one `[data-pane-back]` on screen either way (a deck's own ‹ Back is in the drill head)
+    const card = this._practiceInDrawer(), sub = !this._paneStudyActive() && this._viewMode === "history" && "Last rolls";
     const html = sub ? "\u2039 " + sub : NG_DRAWER_LOGO + "BJJGraph";
     if (b._ngHead !== html) { b._ngHead = html; b.innerHTML = html; }
-    b.setAttribute("aria-label", sub ? "Back to the sidebar" : "BJJGraph: the top of the sidebar");
-    // Practice's only Back is this brand, so it carries the study Back's marker while Practice is open: one
-    // `[data-pane-back]` on screen either way (a deck's or a checkpoint's own ‹ Back sits in the drill head).
-    if (sub === NG_PRACTICE_NAME) b.setAttribute("data-pane-back", "1"); else b.removeAttribute("data-pane-back");
+    b.setAttribute("aria-label", card ? "Fold the practice card" : sub ? "Back to the sidebar" : "BJJGraph: the top of the sidebar");
+    if (card) b.setAttribute("data-pane-back", "1"); else b.removeAttribute("data-pane-back");
   }
   _drawerRow(icon, label, tail, onClick) {
     const b = document.createElement("button"); b.type = "button"; b.className = "ng-dr-row";
@@ -19329,12 +19358,15 @@ class Component extends DCLogic {
   /** FREE ROAM PUTS THE ARTICLE AWAY (owner, U123, 2026-11-10: "in free roam there wouldn't be any article to show, nor ToC";
    *  2026-11-11: "take care of it"). Until then free roam left the node's article and its index on screen: U114 a had retired
    *  the one control that put them away. `_readerAway` is a latch, so all of its writers are named here (§6.5):
-   *   SET      by `_enterRoam` (a press on the bare map, which closes the page whole since BGCLOSE: the only way in).
+   *   SET      by `_enterRoam` (a press on the bare map, which closes the page whole since BGCLOSE: the only way in); and, as
+   *            "practice", by each practice card that opens and by its fold (v1.360.0, the owner's lab #48: the page follows the
+   *            card, and after the fold "the article stays away until you go somewhere else"; master-list.src.js `ngMasterCard`,
+   *            `_exitStudyTo`), and by the card's "Hide article" (#49).
    *   LIFTED   by `_readArticle`, as each request reaches the reader: the next landing's own (`_queueReader`), or one asked for
    *            on purpose (a row, a search hit, a link, a URL, Back/Forward). (Until BGCLOSE-R2 an automatic request reaching the
    *            reader in free roam, the ended landing's, late, kept it away; the close now ends or forgets every such request
    *            first, F7 and F9, so that keep-away is retired.)
-   *   BACKSTOP `_readerHold`, on every reader layout: a landing that publishes is never hidden, even one that asked for no article
+   *   BACKSTOP `_readerHold`, on every reader layout, but not over "practice": a landing that publishes is never hidden, even one that asked for no article
    *            (that one shows what the reader holds, as before); while away it repaints, because a render builds a new index.
    *  Visibility only on the reader: no box moves, so its place, the closed sections and every measurement hold, and the next
    *  landing on the same node shows its article where it was left (the reader's same-path open keeps it). The index, outside the
@@ -19345,6 +19377,7 @@ class Component extends DCLogic {
     this._readerAway = away;
     const r = this._reader; if (!r) return;
     r.root.style.visibility = away ? "hidden" : "";
+    r.root.toggleAttribute("data-reader-practice", away === "practice");   // its game stays playable once no card is open (master-list.src.js)
     if (this._readerTocEl) this._readerTocEl.style.display = away ? "none" : "";
   }
   _readerHold(r, W, H) {
@@ -19385,7 +19418,7 @@ class Component extends DCLogic {
     // hidden, so an activation that came while the hold kept it pending went idle with nothing to retry it:
     // the Win chance never started. Publication starts it (idempotent once loading, loaded or failed).
     if (held && hold <= 0) this._ensureGameValues();
-    if (this._readerAway) this._putReaderAway(hold > 0 || this._landIdx == null);   // the free-roam latch's backstop and repaint
+    if (this._readerAway) this._putReaderAway(this._readerAway === "practice" ? "practice" : hold > 0 || this._landIdx == null);   // the free-roam latch's backstop and repaint
     return hold;
   }
   /** D-351: a graded card (answered or expired) settles a pinned landing. A correct defense answer
@@ -20950,8 +20983,11 @@ class Component extends DCLogic {
     // restores where it was opened from (`origin`, `_exitStudyTo`); one opened before the page's own landing remembered
     // "no node selected", and its Back put that over the landing: the map's selection gone, 6 of 6, where a late
     // session's Back leaves the page's node selected.
-    if (pageArrival && this._sessionShown() && this._session.origin)
-      Object.assign(this._session.origin, { node: this.focusIdx, path: location.href, title: document.title });
+    // Since v1.360.0 an open card owns the address and the title (the owner's lab #48, `ngCardPage`): then the page's own are
+    // the ones the session was opened on, and only the node is the landing's; the card's own article (its pill, #49) is
+    // no page of the player's, so it changes nothing of where the fold goes back to.
+    if (pageArrival && this._sessionShown() && this._session.origin && !this._session.artOn)
+      Object.assign(this._session.origin, this._session.pageAt != null ? { node: this.focusIdx } : { node: this.focusIdx, path: location.href, title: document.title });
   }
   // ── ROAM & STAGE ── clicking any node takes you there and STAGES a roll: the camera flies,
   // the state lands, the options deal — and the clock stays stopped. Click somewhere else and

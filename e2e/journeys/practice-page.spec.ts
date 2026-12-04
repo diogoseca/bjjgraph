@@ -1,5 +1,5 @@
 import { expect, test } from "@playwright/test";
-import { journey } from "../dsl";
+import { journey, masterListSeam, stepTechnique } from "../dsl";
 // v1.282.0 (rulings R2, SET1-GO): written when nothing stored meant Classic recall in the sidebar; since then nothing
 // stored is Auto (a new card asks multiple choice), so every journey here states the mode it was written under,
 // Recall, through the DSL (`journey(page, CLASSIC)`), and keeps every assertion.
@@ -89,7 +89,7 @@ async function door(page: any, j: any, keyboard = false, touch = false, belts = 
   // the shelf only for the journeys that use it: a press on "Belt lessons" scrolls the page to its foot and keeps the focus
   // on that row (where Space and ⏎ are its own), and the card journeys pin an unscrolled page and the keys on the card
   if (belts) {
-    if (await page.locator("[data-master-dock]").isVisible()) await pressed("[data-master-list]", "≡, the list (PUX1: the shelf is on it)");
+    if (await page.locator("[data-master-dock]").isVisible()) await masterListSeam(page);
     await pressed("[data-master-belts]", "Belt lessons");
     await expect(page.locator("[data-master-belts]")).toHaveAttribute("aria-expanded", "true");
   }
@@ -363,7 +363,8 @@ test("P1-F: Practice retains comparison, rewards and one deliberate visit event"
     await a._ensureGameplanRuntime();
   });
   await door(page, j, false, false, true);
-  await expect(page.locator("[data-practice-keys]"), "P1-F: the key legend stays").toHaveText("←→ card·↑↓ technique·space flip");
+  // v1.360.0 (the owner's lab #61 and #52): only ← → change the card, Space shows (before: "←→ card·↑↓ technique·space flip")
+  await expect(page.locator("[data-practice-keys]"), "P1-F: the key legend stays").toHaveText("←→ card·space show");
   await expect(page.locator('[data-rewards-shelf]'), "P1-F: earned rewards have a destination").toContainText("Clean Checkpoint");
   await expect(page.locator('[data-rewards-shelf]')).toContainText("Houdini");
   await page.locator('[data-practice-details] > summary').scrollIntoViewIfNeeded();
@@ -457,7 +458,7 @@ test("P1-E: an unpoolable recognition card falls back to keyboard recall", async
   // Until v1.278.0 the one owed card opened the queue (most overdue first); the day's queue is now what is worth most
   // (U171 a), so the card is opened the way a player reaches a later row (`openCard`)
   await openCard(page, j, "Mount|Top", await page.evaluate(() => (window as any).__unpoolable));
-  await expect(page.locator('[data-mini-reveal]:visible')).toContainText("Reveal");
+  await expect(page.locator('[data-mini-reveal]:visible')).toContainText("Show");   // v1.360.0 (lab #52): Reveal is Show
   await expect(page.locator('[data-mini-reveal]:visible')).toBeEnabled();
   await expect(page.locator('[data-practice-mc-opt]:visible')).toHaveCount(0);
   await page.keyboard.press("Space");
@@ -504,7 +505,8 @@ test("P1-A: long authored answers and enlarged text scroll to an operable grade"
   });
   // Authored short answers top out at 160 characters in this corpus.
   expect(length, "P1-A: a long authored answer was selected").toBeGreaterThanOrEqual(150);
-  await page.addStyleTag({ content: '[data-practice-page] [data-mini-q], [data-practice-page] [data-mini-a] { font-size: 30px !important; }' });
+  // (the enlarged text outranks the card's own type, v1.360.0's look: `.ng-drill[data-practice-page] [data-mini-a]`, master-list.src.js)
+  await page.addStyleTag({ content: 'html body .ng-drill[data-practice-page] [data-mini-q], html body .ng-drill[data-practice-page] [data-mini-a] { font-size: 30px !important; }' });
   await door(page, j);
   // until v1.278.0 the one owed card opened the queue; it is now opened as a player reaches a later row (U171 a)
   const long = await page.evaluate(() => (window as any).__longCard);
@@ -612,9 +614,10 @@ for (const viewport of [{ width: 390, height: 631 }, { width: 1440, height: 900 
     const list = (document.querySelector("[data-session]") as HTMLElement).closest(".ng-pane-drillhead + div") as HTMLElement, box = list.getBoundingClientRect();
     const rect = (sel: string) => document.querySelector(sel)!.getBoundingClientRect();
     const inside = (sel: string) => rect(sel).top >= box.top && rect(sel).bottom <= box.bottom + 1;
+    // v1.360.0 (the owner's lab #54): the key hints are gone from the card, so the end is measured from the card's own block
     return { end: inside("[data-session-complete]"), more: inside("[data-plan-more]"), kept: (window as any).__endCard.isConnected,
       // until v1.290.0 the two technique buttons sat between the card and its end; they moved to the drawer's foot (L1)
-      gap: rect("[data-session-complete]").top - rect("[data-practice-keys]").bottom };
+      gap: rect("[data-session-complete]").top - rect("[data-session]").bottom };
   });
   expect(view.kept, "P1-C: finishing never rebuilds the card").toBe(true);
   expect(view.gap, "P1-C: the end stands directly under the card").toBeLessThan(80);
@@ -657,7 +660,9 @@ test("P1-F: one owed card, one stripe and an unplanned visit read as plain count
   } finally { release(); }
 });
 
-test("P1-E: an answered recognition card offers Next card to the mouse", async ({ page }) => {
+// P1-E SINCE v1.360.0 (the owner's lab #59/#60: one action at a time, and no "Next card"): an answered card's one action is
+// ›, the navigation's own next, pressed by mouse; the middle button goes (before: it read "Next card")
+test("P1-E: an answered recognition card hands the mouse ›, the one way on", async ({ page }) => {
   const j = journey(page, CLASSIC); await j.boot("/");
   await page.waitForFunction(() => !!(window as any).__neural.curriculum);
   await page.evaluate(() => (window as any).__neural._ensureGameplanRuntime());
@@ -677,11 +682,11 @@ test("P1-E: an answered recognition card offers Next card to the mouse", async (
   await expect(page.locator('[data-practice-mc-opt]:visible')).toHaveCount(3);
   await expect(page.locator('[data-mini-reveal]:visible'), "P1-E: an unanswered card waits for a choice").toBeDisabled();
   await j.clickByMouse("[data-practice-mc-opt]", "answer the card");
-  const next = page.locator('[data-mini-reveal]:visible');
-  await expect(next, "P1-E: the answered card offers the next one").toHaveText("Next card");
-  await expect(next).toBeEnabled();
-  await j.clickByMouse('[data-master-bar] [data-mini-reveal]', "Next card");
-  await expect(page.locator('[data-mini-q]:visible'), "P1-E: Next card moves on").not.toHaveText(question!);
+  await expect(page.locator('[data-mini-reveal]:visible'), "P1-E: answered, the middle button goes").toHaveCount(0);
+  const next = page.locator('[data-master-bar] .mn');
+  await expect(next, "P1-E: the answered card offers the next one").toBeEnabled();
+  await j.clickByMouse('[data-master-bar] .mn', "›");
+  await expect(page.locator('[data-mini-q]:visible'), "P1-E: › moves on").not.toHaveText(question!);
 });
 
 test("P1-F: with no planner a corridor lesson still opens, and the fallback says so", async ({ page }) => {
@@ -717,9 +722,9 @@ test("P1-F: the graph follows the queue beside the page, and rings it", async ({
   };
   await j.advance(3500);
   const first = await glass(); beside(first, "on arrival");
-  await page.keyboard.press("ArrowDown");
+  await stepTechnique(page, 1);   // v1.360.0, the owner's lab #61: ↓ ↑ no longer page Master the game; → walks to the next technique
   await j.advance(3500);
   const second = await glass();
-  expect(second.key, "P1-F: ↓ moved the queue").not.toBe(first.key);
+  expect(second.key, "P1-F: → moved the queue").not.toBe(first.key);
   beside(second, "after ↓");
 });

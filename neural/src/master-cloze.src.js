@@ -27,14 +27,14 @@
 // second line reads it now; the map will, in L2b).
 // NOT HERE: a player on "Multiple choice" gets no cloze (the app hands the plan no moves, `_asksMoves`) until L4.
 //
-// Pure where it can be (`ngClozeLeads`, `ngClozeBack`, `ngClozeSay`: tests/master_cloze.test.mjs); the rest paints through
+// v1.360.0 (the owner's lab, #50 #52 #72 #77 #78): the answers are drawn from the start, blurred, not as bars; Show, then
+// "Try again" or ›, which grades (no "Had it?", no Done, no Undo); a graded card met again is blurred again, Show / Hide.
+// Pure where it can be (`ngClozeLeads`, `ngClozeAsk`: tests/master_cloze.test.mjs); the rest paints through
 // the app's own readers, as master-list.src.js does. Pinned by e2e/journeys/master-cloze.spec.ts.
 
 import { ngLightFrame, NG_LIGHT } from "./map-light.src.js";
 
 const NG_CLOZE_CAP = 6;   // a visit's moves at most (the law's own cap, NG_PQ_CAP)
-const NG_CLOZE_NUM = ["No", "One", "Two", "Three", "Four", "Five", "Six"];
-const NG_CLOZE_DAY = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
 
 /**
  * WHERE A MOVE TAKES YOU (spec.md, "What it says"). `outcomes`: the move's own table, [{to, probability, result}].
@@ -48,20 +48,10 @@ export function ngClozeLeads(outcomes) {
   ok.sort((a, b) => b.o.probability - a.o.probability || a.i - b.i);
   return ok.length ? [ok[0].o].concat(ok[1] && ok[1].o.probability >= 25 ? [ok[1].o] : []) : [];
 }
-// the day's words after Done, from the row the answer wrote: "back in 7 days", "again on Thursday" (a weekday inside a week)
-export function ngClozeBack(row, day, had) {
-  const n = Math.max(1, Math.round(row[0] - day));
-  return (had ? "back " : "again ") + (n < 7 ? "on " + NG_CLOZE_DAY[(((Math.round(day) + n + 4) % 7) + 7) % 7] : "in " + n + " days");
-}
-// the words over the rows. `hide`: the hidden moves; `solid`: the remembered ones in sight; `had`: tapped so far
-export function ngClozeSay({ hide, solid = 0, shown = false, had = 0, goal = 20 }) {
-  const num = (n) => NG_CLOZE_NUM[n] || String(n);
-  // ONE small line for both states (L2-R1, the reader's finding 3): it was two lines only while nothing was tapped, so
-  // every row moved 15 px under the finger at the first "Had it?"
-  if (shown) return [had ? "Tap the ones you had. " + had + " so far." : "Tap the ones you had.", "Nothing tapped = not yet. Hide puts the blanks back."];
-  const one = hide === 1;
-  if (solid) return [num(hide) + (one ? " move" : " moves") + " to say. The " + (solid === 1 ? "one you have stays" : num(solid).toLowerCase() + " you have stay") + " in sight.", ""];
-  return [num(hide) + (one ? " move starts here. Say it" : " moves start here. Say each one") + " to yourself, then Show.", "Each blank is one move; each counts one toward today's " + goal + "."];
+// THE QUESTION (the owner's lab #50 and #78: the place moves into it, "Can you guess these 4 moves / from Side Control
+// Bottom?"; the place's line is drawn by `ngClozeHTML`). Each hidden move still counts one toward the day's goal (U200).
+export function ngClozeAsk(hide) {
+  return hide === 1 ? "Can you guess this move" : "Can you guess these " + hide + " moves";
 }
 
 // the open cloze, or none
@@ -245,17 +235,14 @@ function ngClozeTo(app, s, stop, dir) {
   (app._deckState = app._deckState || {})[k] = { idx: dir > 0 ? 0 : -1, revealed: false };
   s.moved = true; app._sessionOpeners[stop.i]?.(); app._masterShow(s);
 }
-// what › would open next at the deck and cloze level, for the peek under the open ask (PUX1, master-list.src.js `ngMasterCard`):
-// a stop ({cz: seat} or {i: a deck's index}), {own: seat} for a place's own owed cards, or null when › has nowhere to go
-export function ngClozeNextStop(app, s) {
-  const n = ngClozeNext(app, s);
-  return n.at >= 0 ? n.stop : n.own ? { own: n.own } : null;
-}
 // ‹ › : true when the step was onto or off a cloze (the cards' own step does the rest)
 export function ngClozeStep(app, s, dir) {
   if (!app._asksMoves()) return false;
   const c = ngCzNow(s);
-  if (c && c.shown && !c.done) return true;   // revealed and not confirmed: Hide or Done first, for the keys as for the foot's ‹ ›
+  // › GRADES THE CARD IT LEAVES (the owner's lab #52, newer than L2-o's "Hide or Done first"): a card shown at least once and
+  // not graded has every asked move written once as it is left forward (› → ⏎), had unless the player hid the answers again
+  // to try again (`c.again`); ‹, and › on a card never shown, write nothing
+  if (c && dir > 0 && c.showN && !c.done) ngClozeGrade(app, s, c);
   const n = ngClozeNext(app, s), to = dir > 0 ? n.stop : n.prev;
   if (s.czOpen == null && (!to || to.cz == null)) return false;
   if (to) ngClozeTo(app, s, to, dir);
@@ -295,7 +282,6 @@ export function ngClozeClose(app, s) {
   if (s.czOpen == null) return;
   ngClozeLeave(app, s);
   s.czOpen = null; s.czReg = null;
-  ngClozeMapPress(app, s, false);   // the look's press goes with its cloze (S3)
   if (s.czHost) s.czHost.hidden = true;
   s.ask.removeAttribute("data-cz");
   if (s.dock) { s.dock.lastChild.replaceChildren(); s.dock.lastChild._from = null; }
@@ -310,29 +296,24 @@ const ngCzLead = (l) => (l.sub ? NG_CZ_TRI + '<span class="pl sb">' + ngCzEsc(l.
 // the second line (spec.md): the arrow, the place, its role; " · or " and a second place
 const ngCzD2 = (r) => (r.leads.length ? '<span class="d2">' + NG_CZ_ARROW + ngCzLead(r.leads[0]) + (r.leads[1] ? '<span class="or">&nbsp;· or&nbsp;' + ngCzLead(r.leads[1]) + "</span>" : "") + "</span>" : "");
 const ngCzLeadsTo = (r) => (!r.leads.length ? "" : ", leads to " + (r.leads[0].sub ? "the " + r.leads[0].name + " finish" : r.leads[0].name + (r.leads[0].role ? ", " + r.leads[0].role : "")));
-const ngCzBarW = (name) => Math.min(210, Math.round(30 + name.length * 6.2));
 
+// THE ANSWERS FROM THE START, BLURRED (the owner's lab #50 and #72, newer than U201 b's Bars): every row is drawn as it will
+// be shown, its name and where it leads, the asked ones blurred 5 px, not selectable and out of the accessibility tree
+// (named "Hidden move 2 of 4") until Show; Show changes nothing but the blur and the bar's highlight, so no row moves. A
+// move remembered and not due ("solid") is in sight, in gold. Graded, and met again: blurred until its own Show (#77, `peek`).
+// A row in sight is a Tab stop, so the keyboard still lights its way (L2b S4: the focused row; its Had it? toggle went, #52).
+// "Map" (S3, a phone, before the grade): the look at the place, on the kind's line (the slim line it stood on is gone, #40).
 function ngClozeHTML(app, c) {
-  const asked = c.rows.filter((r) => r.ask), solid = c.rows.length - asked.length, t = app.practiceToday();
-  let head;
-  if (c.done) {
-    const gold = c.rows.filter((r) => !r.ask || c.had.has(r.id)).length;
-    head = '<div class="gl"><span class="gn">' + gold + '</span><span class="gt">' + (gold === 1 ? "move you remember from here" : "moves you remember from here") +
-      '<small><span data-cz-plus="1">+' + asked.length + " toward today’s " + t.goal + "</span>" + (c.done.u ? ' <button type="button" class="un">Undo</button>' : c.done.late ? " This can no longer be undone." : "") + "</small></span></div>";
-  } else {
-    const say = ngClozeSay({ hide: asked.length, solid, shown: c.shown, had: c.had.size, goal: t.goal });
-    head = '<div class="in">' + ngCzEsc(say[0]) + (say[1] ? "<small>" + ngCzEsc(say[1]) + "</small>" : "") + "</div>";
-  }
-  const open = c.shown || !!c.done;
-  return head + c.rows.map((r, i) => {
-    const had = !r.ask || c.had.has(r.id), bar = r.ask && !open;
-    const cls = "cz" + (bar ? "" : open ? " two" : "") + (c.done ? " dn" : "") + (c.done && r.ask && !had ? " ms" : "");
-    const right = bar ? "" : !r.ask ? '<span class="tl">solid</span>' : c.done ? '<span class="tl">' + ngCzEsc(ngClozeBack(c.done.rows.get(r.id), app._epochDay(), had)) + "</span>"
-      : '<button type="button" class="tg" data-cz-had="' + ngCzEsc(r.id) + '" aria-pressed="' + had + '"><span>' + (had ? "Had it" : "Had it?") + "</span></button>";
-    return '<div class="' + cls + '" data-cz-row="' + (r.ask ? "ask" : "solid") + '"' + (had && !bar ? ' data-had="1"' : "") + ' role="group" aria-label="' +
-      ngCzEsc(bar ? "Hidden move " + (asked.indexOf(r) + 1) + " of " + asked.length : r.name + (open ? ngCzLeadsTo(r) : "")) + '">' + ngCzShape(r, had && !bar, c.side) +
-      (bar ? '<span class="br" style="width:' + ngCzBarW(r.name) + 'px"></span>' : '<span class="tw"><span class="nm">' + ngCzEsc(r.name) + "</span>" + (open ? ngCzD2(r) : "") + "</span>") + right + "</div>";
-  }).join("");
+  const asked = c.rows.filter((r) => r.ask), [place, side] = c.seat.split("|"), open = c.done ? !!c.peek : c.shown;
+  // (`isMobile` reads the window's width: a cloze is also drawn where there is no window, by the progress units)
+  const map = typeof window !== "undefined" && app.isMobile() && !c.done ? '<button type="button" class="ng-czmap" data-cz-map="1" aria-label="Show this place on the map"><svg width="12" height="12" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2zM9 4v14M15 6v14"/></svg>Map</button>' : "";
+  return '<div class="mx-kind">Guess the moves' + map + '</div><p class="mx-czq">' + ngCzEsc(ngClozeAsk(asked.length)) + '<span class="mx-where">from <b>' + ngCzEsc(place) + "</b> " + ngCzEsc(side || "") + "?</span></p>" +
+    c.rows.map((r) => {
+      const had = !r.ask || (!!c.done && c.had.has(r.id)), hid = r.ask && !open;
+      return '<div class="cz"' + (hid ? " data-hid" : ' tabindex="0"') + ' data-cz-row="' + (r.ask ? "ask" : "solid") + '"' + (had ? ' data-had="1"' : "") + ' role="group" aria-label="' +
+        ngCzEsc(hid ? "Hidden move " + (asked.indexOf(r) + 1) + " of " + asked.length : r.name + ngCzLeadsTo(r)) + '">' + ngCzShape(r, had, c.side) +
+        '<span class="tw"' + (hid ? ' aria-hidden="true"' : "") + '><span class="nm">' + ngCzEsc(r.name) + "</span>" + ngCzD2(r) + "</span></div>";
+    }).join("");
 }
 // WHAT GIVES WAY (spec.md), measured after layout: the second place's role, then the second place; only then may the first
 // place's name end in an ellipsis. The arrow and the first role never go.
@@ -340,8 +321,7 @@ function ngClozeFit(c) {
   const host = c.host;
   if (!host || !host.isConnected) return;
   for (const [i, el] of [...host.querySelectorAll("[data-cz-row]")].entries()) {
-    const r = c.rows[i], line = el.querySelector(".d2"), when = c.done && el.querySelector(".tl"), nm = el.querySelector(".nm");
-    if (when && nm) nm.style.paddingRight = Math.max(92, Math.ceil(when.getBoundingClientRect().width) + 10) + "px";
+    const r = c.rows[i], line = el.querySelector(".d2");
     if (!line || !r) continue;
     line.outerHTML = ngCzD2(r);
     const l = el.querySelector(".d2"), over = () => l.scrollWidth > l.clientWidth + 0.5;
@@ -350,111 +330,91 @@ function ngClozeFit(c) {
     if (over()) l.querySelector(".pl").classList.add("cut");
   }
 }
+// the rows as one block on the dark sheet (#55, #58, #72: 56 px rows, hairlines between), the question (#50, #60), the blur
 const NG_CLOZE_CSS = "[data-master-ask][data-cz]>:not([data-cloze]){display:none !important}" +
-  ".ngz{padding:0 0 6px 20px;outline:none}" +
-  ".ngz .in{margin:6px 0 8px;font-size:12px;line-height:1.45;color:#c2cce0}.ngz .in small{display:block;color:#7e8aa3;font-size:10.5px;margin-top:2px}" +
-  ".ngz .gl{display:flex;align-items:center;gap:9px;margin:4px 0 8px}.ngz .gn{font-size:22px;line-height:1;font-weight:800;color:#f0c05a}" +
-  ".ngz .gt{font-size:12.5px;line-height:1.35;color:#dbe2f0;font-weight:600}.ngz .gt small{display:block;font-size:10.5px;color:#7ee0a8;font-weight:700;margin-top:1px}" +
-  ".ngz .un{z-index:1;min-height:0;border:0;background:none;padding:0 2px;margin-left:8px;font:inherit;font-weight:600;color:#8b97b0;text-decoration:underline;text-underline-offset:2px;cursor:pointer;position:relative}.ngz .un::after{content:'';position:absolute;inset:-16px -12px}" +
-  ".ngz .cz{position:relative;display:flex;align-items:center;gap:10px;min-height:36px;padding:0 8px;margin:0 -8px;border-radius:8px}.ngz .cz.two{height:44px;min-height:0}" +
+  ".ngz{padding:0 10px 6px;outline:none}.ngz .mx-kind{display:flex;align-items:center;justify-content:space-between}" +
+  ".ngz .mx-czq{margin:0 0 12px;font-size:18px;font-weight:600;line-height:1.35;letter-spacing:-.01em;color:#f3f5fa}.ngz .mx-where{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:500;color:#8f98b5}.ngz .mx-where b{font-weight:700;color:#f3f5fa}" +
+  ".ngz .cz{position:relative;display:flex;align-items:center;gap:10px;min-height:56px;padding:8px 12px;background:rgba(255,255,255,.045)}.ngz .cz+.cz{box-shadow:inset 0 1px 0 rgba(150,170,210,.08)}" +
+  ".ngz .cz:not(.cz+.cz){border-radius:12px 12px 0 0}.ngz .cz:not(:has(+.cz)){border-radius:0 0 12px 12px}.ngz .cz:not(.cz+.cz):not(:has(+.cz)){border-radius:12px}" +
+  ".ngz .cz:focus-visible{outline:2px solid rgba(158,163,255,.7)!important;outline-offset:-2px}.ngz .cz[data-hid] .tw{filter:blur(5px);-webkit-user-select:none;user-select:none;cursor:pointer}.ngz .tw{transition:filter .2s}@media (prefers-reduced-motion:reduce){.ngz .tw{transition:none}}" +
   ".ngz .sh{flex:none}.ngz .sh path{fill:none;stroke:rgba(150,170,210,.45);stroke-width:1.2;stroke-linejoin:round}.ngz .sh[data-gold] path{stroke:#f0c05a;stroke-width:1.5;fill:rgba(91,140,255,.55)}.ngz .sh[data-gold=bottom] path{fill:rgba(216,96,122,.55)}" +
-  ".ngz .br{flex:none;max-width:100%;height:10px;border-radius:5px;background:linear-gradient(90deg,rgba(150,170,210,.2),rgba(150,170,210,.13));box-shadow:inset 0 0 0 1px rgba(150,170,210,.12)}" +
   ".ngz .tw{flex:1;min-width:0;display:flex;flex-direction:column;justify-content:center;gap:2px}" +
-  ".ngz .nm{font-size:12.5px;font-weight:600;line-height:16px;color:#dbe2f0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.ngz .cz[data-had] .nm{color:#f6e2b4}.ngz .cz.ms .nm{color:#8b97b0;font-weight:500}" +
-  ".ngz .d2{display:flex;align-items:center;min-width:0;height:14px;line-height:14px;font-size:10.5px;font-weight:500;letter-spacing:.01em;color:#7e8aa3;white-space:nowrap;overflow:hidden}.ngz .cz.ms .d2{opacity:.75}" +
-  ".ngz[data-fade] .d2{animation:ngCzIn .18s ease-out .12s both}@keyframes ngCzIn{from{opacity:0}to{opacity:1}}@media (prefers-reduced-motion:reduce){.ngz[data-fade] .d2{animation:none}}" +
+  ".ngz .nm{font-size:14px;font-weight:600;line-height:18px;color:#e6e9f2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.ngz .cz[data-had] .nm{color:#e9cf98}" +
+  ".ngz .d2{display:flex;align-items:center;min-width:0;height:16px;line-height:16px;font-size:12px;font-weight:500;letter-spacing:.01em;color:#7e8aa3;white-space:nowrap;overflow:hidden}" +
   ".ngz .ar{flex:none;display:block;margin-right:4px;position:relative;top:-1px;fill:none;stroke:#6b7691;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}" +
   ".ngz .tri{flex:none;display:block;margin:0 5px 0 1px;position:relative;top:-.5px}.ngz .tri path{fill:rgba(216,96,122,.35);stroke:#c2cce0;stroke-width:1.1;stroke-linejoin:round}" +
   ".ngz .pl{flex:none}.ngz .pl.sb{color:#aab4c8}.ngz .pl.cut{flex:0 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis}" +
   ".ngz .or{flex:none;display:flex;align-items:center;white-space:nowrap;color:#5d6883}" +
   ".ngz .rt{flex:none;font-size:8.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin-left:5px;position:relative;top:.5px;color:#8fb0ff}.ngz .rt[data-role=bottom]{color:#d8889e}" +
-  ".ngz .tl{flex:none;font-size:10.5px;font-weight:600;color:#7e8aa3}.ngz .cz.dn .tl{position:absolute;right:8px;top:6px;line-height:16px}.ngz .cz.dn .nm{padding-right:92px}" +
-  ".ngz .tg{flex:none;align-self:stretch;display:flex;align-items:center;margin:0 -8px 0 0;padding:0 8px 0 6px;border:0;background:none;font:inherit;cursor:pointer}" +
-  ".ngz .tg span{display:flex;align-items:center;height:26px;padding:0 10px;border-radius:8px;border:1px solid rgba(150,170,210,.25);background:rgba(255,255,255,.03);font-size:10.5px;font-weight:700;color:#8b97b0}" +
-  ".ngz .tg[aria-pressed=true] span{border-color:rgba(240,192,90,.75);background:rgba(240,192,90,.1);color:#f6e2b4}" +
-  ".ng-mbar>button.cz-b{border-radius:11px;border:1px solid rgba(120,150,255,.5);background:rgba(74,108,255,.2);color:#e3eaff;font:inherit;font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center;gap:4px;padding:0 2px;cursor:pointer;white-space:nowrap;overflow:hidden}" +
-  ".ng-mbar>button.cz-b small{font-size:10.5px;font-weight:600;opacity:.75;overflow:hidden;text-overflow:ellipsis}.ng-mbar>button.cz-b kbd{font:inherit;font-size:9px;opacity:.55;border:1px solid;border-radius:4px;padding:1px 6px;margin-left:5px}" +
-  ".ng-mbar>button.cz-g,.ng-mbar>button.cz-n{border-color:rgba(150,170,210,.22);background:rgba(255,255,255,.035);color:#aab4c8}.ng-mbar>button.cz-n{font-size:15px}" +
-  ".ng-mbar>button.cz-g:not(.mp):not(.mn){flex:none !important;width:54px !important}" +
-  ".ng-czmap{position:absolute;right:0;top:3px;display:flex;align-items:center;gap:4px;height:20px;padding:0 9px;border-radius:11px;border:1px solid rgba(150,170,210,.3);background:rgba(255,255,255,.04);color:#c2cce0;font:inherit;font-size:11px;font-weight:700;cursor:pointer}" +
-  ".ng-mslim .ng-czmap{min-height:0}.ng-czmap::after{content:'';position:absolute;inset:-12px -8px}.ng-czmap svg{fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round}.ng-czmap[hidden],.ng-czpill[hidden]{display:none}" +
+  ".ng-mbar>button.cz-b{border:1px solid rgba(120,150,255,.5);background:rgba(74,108,255,.2);color:#e3eaff;font:inherit;font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center;gap:4px;padding:0 2px;cursor:pointer;white-space:nowrap;overflow:hidden}" +
+  ".ng-mbar>button.cz-b kbd{font:inherit;font-size:9px;opacity:.55;border:1px solid;border-radius:4px;padding:1px 6px;margin-left:5px}" +
+  ".ngz .ng-czmap{position:relative;display:flex;align-items:center;gap:4px;height:20px;min-height:0;padding:0 9px;border-radius:11px;border:1px solid rgba(150,170,210,.3);background:rgba(255,255,255,.04);color:#c2cce0;font:inherit;font-size:11px;font-weight:700;cursor:pointer}" +
+  ".ng-czmap::after{content:'';position:absolute;inset:-12px -8px}.ng-czmap svg{fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round}.ng-czpill[hidden]{display:none}" +
   ".ng-czpill{position:fixed;transform:translateX(-50%);z-index:8;min-height:44px;padding:0 18px;border-radius:22px;border:1px solid rgba(150,170,210,.32);background:rgba(17,20,34,.94);color:#dbe2f0;font:inherit;font-size:13px;font-weight:700;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.45);white-space:nowrap}";
 
+// ONE CLEAR ACTION AT A TIME (the owner's lab #52, #72, #77, newer than L2's Hide, Done and its Undo): ‹, Show [space], ›.
+// Once shown, "Try again [space]" in Show's box hides the answers again and marks the card for another showing, and › leads
+// on (it grades, `ngClozeStep`). A graded card met again: Show / Hide [space], and › leads on once it is shown.
 function ngClozeBar(app, s, c) {
   const bar = s.dock && s.dock.lastChild;
   if (!bar) return;
-  const N = ngClozeNext(app, s), at = N.at, next = N.stop, b = (cls, html, attr, on, off) => {
+  const N = ngClozeNext(app, s), next = N.stop, b = (cls, html, attr, on, off) => {
     const e = document.createElement("button"); e.type = "button"; e.className = cls; e.innerHTML = html; e.setAttribute(attr, "1"); e.onclick = on; e.disabled = !!off; return e;
   };
-  const sig = [c.seat, c.shown, !!c.done, c.had.size, at, next ? (next.cz != null ? next.cz : next.i) : N.own, !!N.prev].join("|");
+  const owes = !!c.showN && !c.done, sig = [c.seat, c.shown, !!c.done, !!c.peek, owes, N.at, next ? (next.cz != null ? next.cz : next.i) : N.own, !!N.prev].join("|");
   if (bar._cz === sig && bar.firstChild && bar.firstChild.hasAttribute("data-cz-prev")) return;
   bar._cz = sig; bar._from = null;
-  const hold = c.shown && !c.done;   // revealed and not confirmed: Hide or Done first (as drawn)
-  const nextName = !next ? (N.own ? "its cards" : "") : next.cz != null ? next.cz.split("|")[0] : app._masterSeatOf(s, s.keys[next.i]) === c.seat ? "its cards" : (app._masterSeatOf(s, s.keys[next.i]) || s.keys[next.i]).split("|")[0];
-  const mid = c.done ? [b("cz-b", "Next" + (nextName ? " <small>" + ngCzEsc(nextName) + "</small>" : " <small>the list</small>"), "data-cz-next", () => (next || N.own ? app._masterStep(s, 1) : app._masterList(s)))]
-    : c.shown ? [b("cz-b cz-g", "Hide", "data-cz-hide", () => ngClozeFlip(app, s, false)), b("cz-b", "Done <small>" + c.had.size + " had</small>", "data-cz-done", () => ngClozeDone(app, s))]
-      : [b("cz-b", "Show <kbd>space</kbd>", "data-cz-show", () => ngClozeFlip(app, s, true))];
-  bar.replaceChildren(b("mp cz-b cz-n", "‹", "data-cz-prev", () => app._masterStep(s, -1), hold || !N.prev), ...mid, b("mn cz-b cz-n", "›", "data-cz-step", () => app._masterStep(s, 1), hold || !(next || N.own)));
-  bar.firstChild.setAttribute("aria-label", "Previous"); bar.lastChild.setAttribute("aria-label", "Next");
+  const mid = c.done ? b("cz-b", (c.peek ? "Hide" : "Show") + " <kbd>space</kbd>", "data-cz-peek", () => ngClozePeek(app, s))
+    : c.shown ? b("cz-b", "Try again <kbd>space</kbd>", "data-cz-hide", () => ngClozeFlip(app, s, false))
+      : b("cz-b", "Show <kbd>space</kbd>", "data-cz-show", () => ngClozeFlip(app, s, true));
+  if (c.done) mid.setAttribute("aria-pressed", String(!!c.peek));
+  bar.replaceChildren(b("mp cz-b cz-n", "‹", "data-cz-prev", () => app._masterStep(s, -1), !N.prev), mid, b("mn cz-b cz-n", "›", "data-cz-step", () => app._masterStep(s, 1), !(next || N.own || owes)));
+  bar.lastChild.toggleAttribute("data-lead", c.done ? !!c.peek : c.shown);
+  bar.firstChild.setAttribute("aria-label", "Previous"); bar.lastChild.setAttribute("aria-label", owes ? "Next, and grade this card" : "Next");
 }
-const ngCzSig = (c) => [c.shown, !!c.done, c.done && !!c.done.u, ...c.had].join("|");
-function ngClozeDraw(app, s, c, fade) {
+const ngCzSig = (c) => [c.shown, !!c.done, !!c.peek, ...c.had].join("|");
+function ngClozeDraw(app, s, c) {
   const host = c.host = s.czHost;
-  host.toggleAttribute("data-fade", !!fade);
   host.setAttribute("data-cloze", c.seat);
   host.innerHTML = ngClozeHTML(app, c);
   c.sig = ngCzSig(c);
-  if (c.shown || c.done) ngClozeFit(c);
+  ngClozeFit(c);
   ngClozeBar(app, s, c);
   ngClozeHead(app, s, c);
 }
-// the open place's heading: its name and where it stands in today's plan (the slim line is the open ask's)
-// THE LOOK'S PRESS, "Map" (S3), on a phone and before Done: at the right of this heading line, the ruling's second seat, since
-// the foot has no room for it (measured at 390x631, 19 Nov: the bar is 242 px; beside Show and its key Show is cut to 76 px,
-// beside Hide and Done, Done to 14 px with no word left). Its visible part is 20 px tall; its press is 44 px, on invisible
-// margins (the Undo's way). The practice page gives every button a 44 px floor (`[data-practice-page] button`,
-// challenge-ui.css), which one class does not outrank: `.ng-mslim .ng-czmap` does (two classes, as the Undo's `.ngz .un`).
-// Without it the press is drawn 44 px tall, over the day's goal line under the heading (measured, 23 Nov).
+// the open place's heading: its name and where it stands in today's plan (the count line's heading, `s.heading`)
 function ngClozeHead(app, s, c) {
   const vi = s.plan && s.plan.order === "worth" ? s.plan.visits.findIndex((v) => v.seat === c.seat) : -1;
   const h = c.seat.replace("|", " · ") + (vi >= 0 ? " · position " + (vi + 1) + " of " + s.plan.visits.length : "");
   if (s.heading && s.heading.textContent !== h) s.heading.textContent = h;
-  // (`isMobile` reads the window's width before the map's first layout: a cloze is also drawn where there is no window, by
-  // the progress units, tests/progress_owner.integration.test.mjs, and a phone's look means nothing there)
-  ngClozeMapPress(app, s, typeof window !== "undefined" && app.isMobile() && !c.done && s.czOpen === c.seat);
-}
-function ngClozeMapPress(app, s, on) {
-  const slim = s.slim;
-  if (!slim) return;
-  let m = slim.querySelector("[data-cz-map]");
-  if (on && !m) {
-    m = document.createElement("button"); m.type = "button"; m.className = "ng-czmap"; m.setAttribute("data-cz-map", "1");
-    m.innerHTML = '<svg width="12" height="12" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2zM9 4v14M15 6v14"/></svg>Map';
-    m.setAttribute("aria-label", "Show this place on the map");
-    m.onclick = () => ngClozeLook(app, s);
-    slim.appendChild(m);
-  }
-  if (m) m.hidden = !on;
-  if (s.heading) s.heading.style.paddingRight = on ? "64px" : "";
 }
 function ngClozeFlip(app, s, on) {
   const c = ngCzNow(s);
   if (!c || c.done || c.shown === on) return;
-  c.shown = on;   // a view, never a grade: nothing is written, and the taps are kept across Hide
-  if (on) c.showN = (c.showN || 0) + 1;   // (each Show is its own: a tablet's lit row from an earlier one is not this one's, S4)
-  ngClozeDraw(app, s, c, on);
+  c.shown = on;   // a view, never a grade: nothing is written
+  // each Show is its own (a tablet's lit row from an earlier one is not this one's, S4); "Try again" marks the card for another
+  // showing, and its grade (at ›) is then not had (#52)
+  if (on) c.showN = (c.showN || 0) + 1; else c.again = true;
+  ngClozeDraw(app, s, c);
   app._czSync();
   if (on) ngClozeMap(app, c);   // at Show, one glide holds the place and its shown moves (none when they are in view)
 }
-function ngClozeTap(app, s, id) {
+// a graded card met again: Show / Hide, a view (#77)
+function ngClozePeek(app, s) {
   const c = ngCzNow(s);
-  if (!c || !c.shown || c.done || !c.rows.some((r) => r.ask && r.id === id)) return;
-  if (c.had.has(id)) c.had.delete(id); else c.had.add(id);
-  const kept = s.czHost.contains(document.activeElement);
-  ngClozeDraw(app, s, c, false);
-  if (kept) { const b = [...s.czHost.querySelectorAll("[data-cz-had]")].find((e) => e.getAttribute("data-cz-had") === id); if (b) b.focus({ preventScroll: true }); }
+  if (!c || !c.done) return;
+  c.peek = !c.peek;
+  ngClozeDraw(app, s, c);
 }
-// DONE: every hidden move written once, through the app's one writer; each is one of the day's 20
+// THE GRADE AT › (#52): every asked move, had unless the card was hidden again to try again, through the one confirm below
+// (the app's one writer, `_gradeMoves`); no Undo is offered any more, so the push it would hold goes at once
+function ngClozeGrade(app, s, c) {
+  c.had = new Set(c.again ? [] : c.rows.filter((r) => r.ask).map((r) => r.id));
+  c.shown = true;
+  ngClozeDone(app, s);
+  app._undoRelease();
+}
+// THE CONFIRM: every hidden move written once, through the app's one writer; each is one of the day's 20 (U200)
 // (exported for tests/progress_owner.integration.test.mjs, which confirms through THIS function against a cloud that holds
 // a record: L2-R2. Not re-exported by gameplan.src.js, so the bundle is the same size and the same code: its hash moved,
 // because the minifier swapped two local names, 121 bytes of the same length: the reader of PR #438, on CI's build.)
@@ -466,23 +426,20 @@ export function ngClozeDone(app, s) {
   const u = app._gradeMoves(asked.map((r) => [r.st, r.mv, c.had.has(r.id)]));
   c.done = { u, rows: new Map(asked.map((r, i) => [r.id, u.wrote[i][2]])) };
   app.track("neural_cloze_done", { position: c.seat, asked: asked.length, had: c.had.size });
-  ngClozeDraw(app, s, c, false);
-  app._paintPractice(s);
-}
-// UNDO: the last confirm taken back exactly (the rows, the journal), the taps kept, the cloze shown again
-function ngClozeUndo(app, s) {
-  const c = ngCzNow(s);
-  if (!c || !c.done || !c.done.u) return;
-  if (app._ungradeMoves(c.done.u)) { c.done = null; c.shown = true; }
-  else { c.done.u = null; c.done.late = true; app._undoRelease(); }   // a merge rebuilt a row: it is no longer this copy's to take back
-  ngClozeDraw(app, s, c, false);
+  ngClozeDraw(app, s, c);
   app._paintPractice(s);
 }
 function ngClozeShow(app, s, seat, mine) {
   const c = ngClozeFor(app, s, seat);
   if (!c) return;
   const fresh = s.czOpen !== seat;   // a place opened, not the open one drawn again (a plan that landed, `ngClozeResume`)
-  if (fresh) c.mv0 = ngCzMoves;   // its rows wait for the pointer's first move (S4-R0, `ngClozeWay`)
+  if (fresh) {
+    c.mv0 = ngCzMoves;   // its rows wait for the pointer's first move (S4-R0, `ngClozeWay`)
+    // A CARD MET AGAIN IS HIDDEN AGAIN (#77): a graded one until its own Show; one left ungraded starts over (a Show and a
+    // "Try again" given before it was left are not its grade)
+    c.peek = false;
+    if (!c.done) { c.shown = false; c.showN = 0; c.again = false; }
+  }
   if (!document.getElementById("ng-cloze-css")) { const st = document.createElement("style"); st.id = "ng-cloze-css"; st.textContent = NG_CLOZE_CSS; document.head.appendChild(st); }
   if (s.czOpen != null && s.czOpen !== seat) ngClozeLeave(app, s);
   clearTimeout(app._sessionAdvance);   // a walk to the next deck still pending from a card's last answer must not open a card over the cloze (L1-R2's fault, its third lifter)
@@ -491,19 +448,23 @@ function ngClozeShow(app, s, seat, mine) {
   app._openRow = app._focusRow = null;
   if (!s.czHost || !s.czHost.isConnected) {
     const host = s.czHost = document.createElement("div"); host.className = "ngz"; host.tabIndex = -1;
+    // a press on a blurred answer is Show (#50); "Map" is the look (S3)
     host.onclick = (e) => {
-      const t = e.target.closest && e.target.closest("[data-cz-had],.un");
-      if (t && t.className === "un") ngClozeUndo(app, s); else if (t) ngClozeTap(app, s, t.getAttribute("data-cz-had"));
+      const t = e.target.closest && e.target.closest("[data-cz-map],.cz[data-hid]"), o = ngCzNow(s);
+      if (!t || !o) return;
+      if (t.hasAttribute("data-cz-map")) ngClozeLook(app, s); else if (o.done) ngClozePeek(app, s); else ngClozeFlip(app, s, true);
     };
     s.ask.prepend(host);
     if (!app._czTap) { app._czTap = (e) => { const x = app._session; if (x && x.czHost && x.czOpen != null) ngClozeTapName(x, e); }; app._on(document, "pointerup", app._czTap, true); }   // (with the app's life: LEAK1)
-    if (!app._czFit) { app._czFit = () => { const x = app._session, o = x && ngCzNow(x); if (o && (o.shown || o.done)) ngClozeFit(o); }; app._on(window, "resize", app._czFit); if (document.fonts && document.fonts.ready) document.fonts.ready.then(app._czFit); }
+    if (!app._czFit) { app._czFit = () => { const x = app._session, o = x && ngCzNow(x); if (o) ngClozeFit(o); }; app._on(window, "resize", app._czFit); if (document.fonts && document.fonts.ready) document.fonts.ready.then(app._czFit); }
   }
   s.czOpen = seat; s.czHost.hidden = false; s.ask.setAttribute("data-cz", "");
-  s.czReg = { reveal: () => ngClozeFlip(app, s, !ngCzNow(s).shown), enter: () => { const o = ngCzNow(s); if (o.done) app._masterStep(s, 1); else if (o.shown) ngClozeDone(app, s); else ngClozeFlip(app, s, true); },
+  // Space: Show, then "Try again" (#52); on a graded card Show / Hide (#77). ⏎: Show, then › (which grades)
+  s.czReg = { reveal: () => { const o = ngCzNow(s); if (o.done) ngClozePeek(app, s); else ngClozeFlip(app, s, !o.shown); },
+    enter: () => { const o = ngCzNow(s); if (o.shown || o.done) app._masterStep(s, 1); else ngClozeFlip(app, s, true); },
     prev: () => app._masterStep(s, -1), next: () => app._masterStep(s, 1), at: () => [0, 1] };
   if (s.list) { s.list = false; app._masterMode(s); }
-  ngClozeDraw(app, s, c, false);
+  ngClozeDraw(app, s, c);
   app._masterPlace(s);
   if (mine) { app._masterShow(s); s.czHost.focus({ preventScroll: true }); }
   app._czSync();
@@ -514,7 +475,7 @@ function ngClozeShow(app, s, seat, mine) {
 export function ngClozePaint(app, s) {
   const c = ngCzNow(s);
   if (!c || !s.czHost || !s.czHost.isConnected) return;
-  if (c.sig !== ngCzSig(c)) ngClozeDraw(app, s, c, false); else { ngClozeBar(app, s, c); ngClozeHead(app, s, c); }
+  if (c.sig !== ngCzSig(c)) ngClozeDraw(app, s, c); else { ngClozeBar(app, s, c); ngClozeHead(app, s, c); }
 }
 // what the list's row counts at a place: the moves its cloze still has to ask
 export function ngClozeLeft(app, s, seat) { return app._asksMoves() ? ngClozeAsks(app, s, seat) : []; }

@@ -1,7 +1,7 @@
 import { expect, test, type Page } from "@playwright/test"
 import { readFileSync } from "node:fs"
 import { resolve } from "node:path"
-import { journey } from "../dsl"
+import { foldPractice, journey, masterListSeam } from "../dsl"
 
 /**
  * THE CORRIDOR'S REACH IN MASTER THE GAME (v1.287.0, SET1 slice B; PATH-R1, the independent read of #430, 17 Nov).
@@ -64,26 +64,29 @@ const PURPLE_U1 = "purple/" + BELT.purple.units[0].id
 async function press(page: Page, selector: string, what: string, touch: boolean) {
   // PUX1: while an ask is open the list (the corridor's shelf with it) waits behind ≡ in the navigation; a target of the list
   // not on screen then is reached the way a player reaches it, ≡ first
-  if (selector !== "[data-master-list]" && await page.locator("[data-master-dock]").isVisible() && !(await page.locator(selector).first().isVisible())) await press(page, "[data-master-list]", "≡, the list", touch)
+  if (selector !== "[data-master-list]" && await page.locator("[data-master-dock]").isVisible() && !(await page.locator(selector).first().isVisible())) await masterListSeam(page)
   for (let i = 0; ; i++) {
     try { await page.locator(selector).first().scrollIntoViewIfNeeded({ timeout: 3_000 }); break }
     catch (e) { if (i >= 4) throw e; await page.waitForTimeout(250) }
   }
-  // cards and sheets fade in (the reward card, Settings): wait until the control is fully shown, then measure the press
+  // cards and sheets fade in (the reward card, Settings): wait until the control is fully shown, then measure the press.
+  // The drawer's ✕ over a practice card is dimmed with the head (v1.360.0, the owner's lab #66: .14), and still its own
+  // press: #38's fold takes the dimmed list and tools, not the head
+  const floor = selector === ".ng-explorer-close" && await page.locator(".ng-drill[data-practice-page]").count() > 0 ? 0.1 : 0.99
   await expect.poll(() => page.evaluate((sel) => {
     let a = 1; for (let n = document.querySelector(sel) as HTMLElement | null; n; n = n.parentElement) a *= Number(getComputedStyle(n).opacity)
     return a
-  }, selector), { message: `${what} is fully shown`, timeout: 5_000 }).toBeGreaterThan(0.99)
-  const at = await page.evaluate((sel) => {
-    const el = document.querySelector(sel) as HTMLElement | null
+  }, selector), { message: `${what} is fully shown`, timeout: 5_000 }).toBeGreaterThan(floor)
+  const at = await page.evaluate(([sel, floor]) => {
+    const el = document.querySelector(sel as string) as HTMLElement | null
     if (!el) return { ok: false, why: "no element matches", x: 0, y: 0 }
     const r = el.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2
     const top = document.elementFromPoint(x, y)
     let alpha = 1
     for (let n: HTMLElement | null = el; n; n = n.parentElement) alpha *= Number(getComputedStyle(n).opacity)
-    if (alpha < 0.5) return { ok: false, why: "effective opacity " + alpha.toFixed(2), x, y }
+    if (alpha < Math.min(0.5, floor)) return { ok: false, why: "effective opacity " + alpha.toFixed(2), x, y }
     return { ok: !!top && (top === el || el.contains(top)), why: top ? "<" + top.tagName.toLowerCase() + " " + (top as HTMLElement).className + ">" : "nothing", x, y }
-  }, selector)
+  }, [selector, floor] as const)
   expect(at.ok, `${what}: the point under the press is the control (${at.why})`).toBe(true)
   if (touch) await page.touchscreen.tap(at.x, at.y)
   else await page.mouse.click(at.x, at.y)
@@ -141,7 +144,7 @@ for (const touch of [false, true]) {
         await press(page, ".ng-explorer-close", "close the drawer from Master the game (the plan is warm now)", touch)
         if (!door.startsWith("the map")) {
           await press(page, ".ng-logo", "open the drawer", touch)
-          if (await practice(page)) await press(page, ".ng-drawer-brand", "back to the drawer's list", touch)
+          if (await practice(page)) await foldPractice(page, touch)   // the dimmed head folds the card (v1.360.0, the owner's lab #65)
           await expect(page.locator("[data-drawer-explore]"), "premise: the drawer's list").toBeVisible()
           if (door.startsWith("Last rolls")) {
             await press(page, '[data-view="history"]', "Last rolls", touch)
@@ -212,7 +215,7 @@ for (const touch of [false, true]) {
         await expect.poll(() => page.evaluate(() => !!(window as W).__neural._checkpoint), { message: "premise: the checkpoint is on" }).toBe(true)
         await press(page, ".ngBack[data-pane-back]", "‹ Back", touch)
         await expect.poll(() => practice(page), { message: "back in Master the game" }).toBe(true)
-        await expect(page.locator(".ng-drawer-brand")).toHaveText("\u2039 Master the game")
+        await expect(page.locator(".ng-drill[data-practice-page]"), "Master the game is open (before: the brand read ‹ Master the game; v1.360.0, the owner's lab #65: the head keeps the BJJGraph logo over the practice card)").toHaveCount(1)
         await expect.poll(() => inView(page, cp), { message: "the checkpoint's row is in view" }).toBe(true)
         expect(await page.evaluate(() => (window as W).__neural._checkpoint), "the quiz was left").toBeNull()
         expect(await inView(page, "[data-practice-page] [data-session-row]"), "premise: the day's cards are out of view, up the page").toBe(false)
@@ -221,9 +224,10 @@ for (const touch of [false, true]) {
           expect(await page.evaluate(() => (window as W).__neural.drillListRef.current.contains(document.activeElement)), "premise: the focus is inside the page after Back").toBe(true)
           // in the list: on what the player came from, the checkpoint's row (L1-R1b)
           if (!card) expect(await page.evaluate((sel) => document.activeElement === document.querySelector(sel), cp), "the focus is on the checkpoint's row").toBe(true)
-          // toward a card that exists: ↓, or ↑ from the session's last card (a key moves the queue by itself)
+          // toward a card that exists: →, or ← from the session's last card (a key moves the queue by itself; ↓ ↑ until
+          // v1.360.0, the owner's lab #61: only ← → change cards)
           const atEnd = await page.evaluate(() => { const s = (window as W).__neural._session; return (s.idx || 0) + 1 >= s.keys.length })
-          await page.keyboard.press(atEnd ? "ArrowUp" : "ArrowDown")
+          await page.keyboard.press(atEnd ? "ArrowLeft" : "ArrowRight")
         } else {
           if (move === "a wheel") { await page.mouse.move(list.x + list.w / 2, list.y + list.h / 2); await page.mouse.wheel(0, -120) }
           else if (move === "a mouse press") await page.mouse.click(list.x + 6, list.y + list.h / 2)   // the page's own padding

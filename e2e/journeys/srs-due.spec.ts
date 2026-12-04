@@ -334,7 +334,7 @@ test("the maintenance surfaces: every due figure is the CARD count, and the sess
     review: { count: 2, rows: [[r.other, 2]] },
   });
   // the RENDERED header repeats the cell's number in the cell's unit, and the foot counts progress
-  expect(header).toBe("‹ Master the game");   // before: "‹ Practice" (v1.276.0, owner U169 c)
+  expect(header).toBe("BJJGraph");   // v1.360.0, the owner's lab #65: the head keeps the BJJGraph logo over the practice card; the card names the view   // before: "‹ Practice" (v1.276.0, owner U169 c)
   // L1-R1 (the reader of PR #434, its finding 2): the slim line holds no text until the press, so the press comes first, as a player's does
   await j.startMaster();
   await expect(page.locator("[data-practice-section]"), "P1-F: first review section repeats the drawer debt").toHaveText("Due reviews · 2 cards");

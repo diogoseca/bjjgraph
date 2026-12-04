@@ -1,6 +1,6 @@
 import { expect, test, type Page } from "@playwright/test"
 import { resolve } from "node:path"
-import { journey } from "../dsl"
+import { journey, masterListSeam } from "../dsl"
 
 /** MASTER THE GAME OPENS ON ITS FIRST CARD, AND THE MAP SHOWS THE NODE IN FOCUS ONE WAY (PUX1). The owner, 1 Dec 2026, about
  * the page under the belt line: "should instead show the first card open ready to be solved, with card navigation buttons on
@@ -27,6 +27,11 @@ import { journey } from "../dsl"
  * NON-KILL, recorded so nobody reads this file as covering it: hover's deafness after its own flight (`NG_HOVER.deaf`). The
  * jiggle step below is green without it on this fixture, because no orb lands under the still pointer after the flight; a
  * player meets it only where the flight slides another orb under the pointer, which no fixture here arranges.
+ * SINCE v1.360.0 (the owner's design lab, 3 to 4 Dec 2026): the card lies over the dimmed sidebar, and three of the opening
+ * claims above are reversed: NO belt line or count on the card (#45, #59), NO peek of the next place (#55), NO ≡ (#43). The
+ * list still shows where a door asks for it, through `_masterList`; "≡" in the tests below is that seam (`masterListSeam`),
+ * and K1's claim (the list asked for spends the page's card-first) holds through it. The open place's row is the card's
+ * header. The new opening is pinned in practice-card-over.spec.ts too.
  * NOT COVERED: the cloze as the first ask (these journeys answer cards: `knowsPlanMoves`; master-cloze.spec.ts opens it).
  * THE READER OF PR #494 (PUX1-R1, reports/review-pr494.md): its findings 1-6 are the R1- tests below, each red on the head it
  * was found on (3a82e83de) before its fix, each with its mutant (each red on the named test; the cloze's is in
@@ -139,7 +144,7 @@ for (const touch of [true, false]) {
   test.describe(touch ? "390x631, touch" : "1440x900, mouse", () => {
     test.use(touch ? { viewport: { width: 390, height: 631 }, hasTouch: true, isMobile: true } : { viewport: { width: 1440, height: 900 } })
 
-    test(`as it opens: the first card, the belt line on top, the count, one peek, the list behind ≡ (${touch ? "touch" : "mouse"})`, async ({ page }) => {
+    test(`as it opens: the first card, alone on the card: no belt line, no count, no peek, no ≡; the list behind the seam (${touch ? "touch" : "mouse"})`, async ({ page }) => {
       const { j } = await setup(page)
       await openMaster(page, touch)
       await expect(page.locator("[data-master-dock]"), "a card is open with no further press").toBeVisible({ timeout: 30_000 })
@@ -148,29 +153,22 @@ for (const touch of [true, false]) {
       expect(p.list, "the page is not the list").toBe(false)
       expect(p.card, "the card is on screen").not.toBeNull()
       expect(p.reveal, "the card is answerable at once: its Reveal is live in the foot").toBe(1)
-      expect(p.rows, "no place's row is on screen while a card is open").toBe(0)
-      // THE BELT LINE (the owner: "aligned to the top… left and right margins… smaller than the next or previous elements
-      // which fits strange"): on top, its edges on the count line's (dev v1.338.0: 57 to 314 against 16 to 326 at 390x631)
-      expect(p.belt && p.count && p.belt.b <= p.count.t, "the belt line sits above the count").toBe(true)
-      expect(p.belt && p.card && p.belt.b <= p.card.t, "and above the card").toBe(true)
-      expect([Math.round(p.belt!.l), Math.round(p.belt!.r)], "its left and right edges are the count line's").toEqual([Math.round(p.count!.l), Math.round(p.count!.r)])
-      expect(p.countText, "the count is on screen: numbers up front").toMatch(/\d+ of \d+ today/)
-      // ONLY THE NEXT ONE PEEKS, under the card, and names what › opens
-      expect(p.peeks, "exactly one peek").toBe(1)
-      expect(p.peek && p.card && p.peek.t >= p.card.b, "the peek is under the card").toBe(true)
+      // v1.360.0: the open place's own row is the card's header (#47, #55); no other place's row is on screen
+      expect(p.rows, "only the open place's row, the card's header").toBe(1)
+      expect(p.belt, "no belt line on the card (#45)").toBeNull()
+      expect(p.count, "no count line on the card (#59, #76)").toBeNull()
+      expect(p.peeks, "no peek of what › opens (#55)").toBe(0)
+      expect(await page.locator("[data-master-list]").count(), "no ≡ (#43)").toBe(0)
       expect(p.at, "premise: the open deck has a next card").not.toBeNull()
-      const want = p.at![0] < p.at![1] - 1 ? "card " + (p.at![0] + 2) + " of " + p.at![1] : null
-      expect(want, "premise: the first deck holds more than one card here (3 owed)").not.toBeNull()
-      expect(p.peekText, "the peek names what › opens").toContain(want!)
-      await press(page, "[data-master-peek]", "the peek", touch)
+      await press(page, "[data-master-dock] .mn", "›", touch)
       await j.advance(800)
       const q = await page$(page)
-      expect([q.key, q.at && q.at[0]], "the peek's press is ›: the same deck's next card").toEqual([p.key, p.at![0] + 1])
-      // ≡: the list, with what it held
-      await press(page, "[data-master-list]", "≡ in the navigation", touch)
+      expect([q.key, q.at && q.at[0]], "› is the same deck's next card").toEqual([p.key, p.at![0] + 1])
+      // the list, through the seam the doors use (no ≡ since v1.360.0), with what it held
+      await masterListSeam(page)
       await j.advance(800)
       const l = await page$(page)
-      expect(l.list, "≡ shows the list").toBe(true)
+      expect(l.list, "the seam shows the list").toBe(true)
       expect(l.rows, "the places' rows are there").toBeGreaterThan(4)
       for (const [sel, what] of [["[data-master-belts]", "Belt lessons"], ["[data-plan-more]", "More new cards"], ["[data-practice-details]", "Session details & queue"], ["[data-master-start]", "the button back to today's card"]] as const)
         await expect(page.locator(sel), `${what} is on the list`).toBeVisible()
@@ -199,7 +197,7 @@ for (const touch of [true, false]) {
       const k2 = await page.evaluate(() => { const a = (window as W).__neural; return a._session.keys[a._session.idx] })
       expect((await look(page)).id, "the next place's card: the look moved to it").toBe(await seatOf(page, k2))
       // ≡: no card is asked, and the map lets the card's node go (the first cut kept it named over the list and a cloze)
-      await press(page, "[data-master-list]", "≡ in the navigation", touch)
+      await masterListSeam(page)
       await j.advance(300)
       expect((await look(page)).id, "the list shown: the map holds no card's node").toBeNull()
     })
@@ -290,7 +288,7 @@ for (const touch of [true, false]) {
       await press(page, "[data-master-start]", "Start today's session", touch)
       await expect(page.locator("[data-master-dock]"), "premise: the button opened a card").toBeVisible()
       await j.advance(600)
-      await press(page, "[data-master-list]", "≡, once", touch)
+      await masterListSeam(page)
       await j.advance(800)
       expect(await listShown(page), "one press of ≡ shows the list, and nothing opens a card again").toEqual({ list: true, belts: true, dock: false })
       expect(await page.evaluate(() => (window as W).__firsts), "no card-first open after the player's own card").toBe(0)
@@ -303,6 +301,8 @@ for (const touch of [true, false]) {
       await expect(page.locator("[data-master-dock]"), "premise: a card is open").toBeVisible({ timeout: 30_000 })
       await j.advance(600)
       await page.evaluate(() => (window as W).__neural.queueChallengeReward("coin", "frame-job"))
+      // the card enters (ngCardIn, 0.24 s, from opacity 0): pressed once it is there, as a player sees it
+      await page.locator(".ng-challenge-reward").evaluate((el) => Promise.all(el.getAnimations().map((x) => x.finished)))
       await press(page, "[data-reward-collection]", "View Collection", touch)
       await j.advance(800)
       const shelf = "[data-practice-page] [data-rewards-shelf]"
@@ -327,7 +327,7 @@ test.describe("the reader's findings, 1440x900, mouse", () => {
     j.releasePayload("app/gameplan.js")
     await expect.poll(() => page.evaluate(() => { const s = (window as W).__neural._session; return !!(s && s.plan && s.view) }), { timeout: 30_000, message: "the plan lands" }).toBe(true)
     await j.advance(800)
-    await press(page, "[data-master-list]", "≡, once", false)
+    await masterListSeam(page)
     await j.advance(800)
     expect(await listShown(page), "one press of ≡ shows the list").toEqual({ list: true, belts: true, dock: false })
     expect(await page.evaluate(() => (window as W).__firsts), "no card-first open after the player's own card").toBe(0)
@@ -371,35 +371,10 @@ test.describe("the reader's findings, 1440x900, mouse", () => {
   // FINDING 2 (a'): the other way the game resumes under a card: a move played from the hand beside the open drawer (a computer;
   // S2-R1's case for the cloze, map-cloze-place.spec.ts). Esc above also shuts the drawer, which ends a card's look by itself;
   // here the card stays open, and only the game running can end its look
-  test("R1-2e: a move played beside an open card: the game runs, and the card's look names, lights and holds nothing", async ({ page }) => {
-    const { j } = await setup(page)
-    // a board staged at a place, its hand dealt (as a press on the place stages it; map-cloze-place.spec.ts's setup)
-    await page.evaluate(() => { const a = (window as W).__neural; a.stageRollAt(a.nodeForKey("Half Guard|Top"), "top") })
-    for (let i = 0; i < 16; i++) { await j.advance(1000); if (await page.evaluate(() => ((window as W).__neural.optionIdxs || []).length > 0)) break }
-    await j.advance(2500)
-    await openMaster(page, false)
-    await expect(page.locator("[data-master-dock]")).toBeVisible({ timeout: 30_000 })
-    await settle(j)
-    expect((await look(page)).by, "premise: a card's look").toBe(1)
-    const t = await page.evaluate(() => {
-      const a = (window as W).__neural
-      for (const i of a.optionIdxs || []) {
-        const e = document.querySelector(`[data-tech="${a.nodes[i].t}"] .ng-choice-title-button`) as HTMLElement | null, r = e && e.getBoundingClientRect()
-        const top = r && document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2)
-        if (r && r.left >= 0 && r.right <= innerWidth && r.top >= 0 && r.bottom <= innerHeight && top && e!.contains(top)) return a.nodes[i].t as string
-      }
-      return ""
-    })
-    expect(t, "premise: a card of the hand dealt beside the drawer, where the mouse reaches it").not.toBe("")
-    await j.rig("resolve", [0.01]); await j.rig("outcome", [0.01])
-    await j.pick(t)
-    await j.advance(200)
-    const after = await page.evaluate(() => { const a = (window as W).__neural; return { paused: a.paused, card: !!document.querySelector("[data-master-dock]")?.getClientRects().length, shown: !!a._shownNode(), lit: !!(a._lastLight && a._lastLight.k > 0 && (a._lastLight.holes || []).some((h: W) => h.place)) } })
-    // (no read of `camHeld()` here: a played move may take the roll's own lease; the look takes none, R1-2a)
-    expect(after, "the game runs beside the open card; the card's look names nothing and lights nothing").toEqual({ paused: false, card: true, shown: false, lit: false })
-  })
+  // (R1-2e, "a move played beside an open card: the game runs, and the card's look names, lights and holds nothing", RETIRED
+  // v1.360.0: the owner's lab #48 puts the landing away, the hand's option row included, the whole time a card is open, so no
+  // move can be played beside one; its mutant K2rp stays killed by R1-2b)
 
-  // FINDING 2 (c): a page arrival (a staged board), a card open past the hold: the card's node stays framed and lit
   test("R1-2c: on a page arrival, a card's look keeps its node framed past the hold: the staged board's camera does not take it back", async ({ page }) => {
     const { j } = await setup(page, { path: "/Positions/Mount/Top" })
     await openMaster(page, false)

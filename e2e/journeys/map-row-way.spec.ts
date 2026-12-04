@@ -1,5 +1,5 @@
 import { expect, test, type Page } from "@playwright/test"
-import { journey } from "../dsl"
+import { journey, masterListSeam } from "../dsl"
 
 /**
  * A ROW LIGHTS ITS WAY (L2b S4, v1.298.0). The orchestrator's ruling (d), 19 Nov 2026: "A lit row moves no camera, ever. It
@@ -68,7 +68,7 @@ const PLACES = ["Mount|Bottom", "Side Control|Bottom", "Closed Guard|Bottom"]
 async function press(page: Page, selector: string, what: string, touch: boolean, scroll = true) {
   // PUX1: while an ask is open the list (the places' rows, its button, Belt lessons, More new cards, the details) waits behind ≡
   // in the navigation; a target of the list not on screen then is reached the way a player reaches it, ≡ first
-  if (selector !== "[data-master-list]" && await page.locator("[data-master-dock]").isVisible() && !(await page.locator(selector).first().isVisible())) await press(page, "[data-master-list]", "≡, the list", touch, false)
+  if (selector !== "[data-master-list]" && await page.locator("[data-master-dock]").isVisible() && !(await page.locator(selector).first().isVisible())) await masterListSeam(page)
   if (scroll) await page.locator(selector).first().scrollIntoViewIfNeeded()
   const at = await page.evaluate((sel) => {
     const el = document.querySelector(sel) as HTMLElement | null
@@ -426,34 +426,38 @@ test.describe("820x1180, touch (a tablet)", () => {
     expect(await way(), "the same name again: off (W12)").toBeNull()
     await tap(r0)
     expect(await way(), "lit again").toBe(r0.idx)
-    // the next tap, anywhere: here the "Had it?" of another row
-    const tg = await page.evaluate((i) => { const el = document.querySelectorAll("[data-cz-row]")[i].querySelector("[data-cz-had]") as HTMLElement, b = el.getBoundingClientRect(), x = b.left + b.width / 2, y = b.top + b.height / 2; return { x, y, on: el.contains(document.elementFromPoint(x, y)) } }, r1.i)
-    expect(tg.on, "premise: the point is row 1's Had it?").toBe(true)
+    // the next tap, anywhere: here the card's question (before v1.360.0 a row's "Had it?", which the owner's lab #52 took away)
+    const tg = await page.evaluate((i) => { const el = document.querySelector("[data-cloze] .mx-czq") as HTMLElement, b = el.getBoundingClientRect(), x = b.left + Math.min(40, b.width / 2), y = b.top + b.height / 4; return { x, y, on: el.contains(document.elementFromPoint(x, y)) } }, r1.i)
+    expect(tg.on, "premise: the point is the card's question").toBe(true)
     await page.touchscreen.tap(tg.x, tg.y)
-    expect(await way(), "the next tap, anywhere: a row's Had it? ends it (W14)").toBeNull()
-    // the cloze left and opened again, by a mouse (a tablet's trackpad): it opens as it was, shown, and nothing is lit
+    expect(await way(), "the next tap, anywhere: the question ends it (W14)").toBeNull()
+    // the cloze left and opened again, by a mouse (a tablet's trackpad): it opens hidden again (v1.360.0, #77), and nothing is lit
     await tap(r0)
     expect(await way(), "lit again").toBe(r0.idx)
-    await press(page, "[data-master-list]", "back to the list", false, false)
+    await masterListSeam(page)
     await press(page, `[data-master-row="${SEAT}"]`, "the place's row again", false)
     await expect(page.locator(`[data-cloze="${SEAT}"]`), "its cloze is open again").toBeVisible()
     await page.mouse.move(2, 2)
-    expect(await page.evaluate((seat) => (window as W).__neural._session.cz.get(seat).shown, SEAT), "premise: it opens as it was, shown").toBe(true)
+    // v1.360.0 (the owner's lab #77): a card met again is hidden again
+    expect(await page.evaluate((seat) => (window as W).__neural._session.cz.get(seat).shown, SEAT), "met again: hidden").toBe(false)
     expect(await way(), "the cloze left and opened again: not lit (W16)").toBeNull()
-    // Hide and Show again, by the mouse
+    await press(page, "[data-master-bar] [data-cz-show]", "Show", false, false)
+    await page.mouse.move(2, 2)
+    expect(await way(), "and at its Show: not lit").toBeNull()
+    // Try again and Show again, by the mouse
     const again = await rowsOf(page)
     await tap(again[0])
     expect(await way(), "lit again").toBe(again[0].idx)
-    await press(page, "[data-master-bar] [data-cz-hide]", "Hide", false, false)
-    expect(await way(), "Hide puts it out").toBeNull()
+    await press(page, "[data-master-bar] [data-cz-hide]", "Try again", false, false)
+    expect(await way(), "Try again puts it out").toBeNull()
     await press(page, "[data-master-bar] [data-cz-show]", "Show", false, false)
     await page.mouse.move(2, 2)
-    expect(await way(), "Hide, and Show again: not lit (W11)").toBeNull()
-    // Done, by the mouse
+    expect(await way(), "Try again, and Show again: not lit (W11)").toBeNull()
+    // ›, by the mouse (v1.360.0, #52: it grades and moves on)
     await tap(again[0])
     expect(await way(), "lit again").toBe(again[0].idx)
-    await press(page, "[data-master-bar] [data-cz-done]", "Done", false, false)
+    await press(page, "[data-master-bar] [data-cz-step]", "›", false, false)
     await page.mouse.move(2, 2)
-    expect(await way(), "Done puts it out").toBeNull()
+    expect(await way(), "› puts it out").toBeNull()
   })
 })

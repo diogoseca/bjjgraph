@@ -1,5 +1,5 @@
 import { expect, test, type Page } from "@playwright/test";
-import { journey } from "../dsl";
+import { journey, stepTechnique } from "../dsl";
 // v1.282.0 (rulings R2, SET1-GO): written when nothing stored meant Classic recall in the sidebar; since then nothing
 // stored is Auto (a new card asks multiple choice), so every journey here states the mode it was written under,
 // Recall, through the DSL (`journey(page, CLASSIC)`), and keeps every assertion.
@@ -107,9 +107,9 @@ for (const vp of [{ width: 390, height: 844 }, { width: 768, height: 1024 }, { w
     await j.clickByMouse(".ng-logo", "open the drawer");
     const home = await drawer(page);
     await openCards(page, j);   // L1: the button first; ↓ on the list as it opens is the button, not the next technique
-    await expect(page.locator(".ng-drawer-brand"), "the brand names the view, as it names Last rolls").toHaveText("‹ Master the game");   // before: "‹ Practice" (v1.276.0, owner U169 c)
+    await expect(page.locator(".ng-drill[data-practice-page]"), "Master the game open (before: the brand named it; v1.360.0, the owner's lab #65: the head keeps the BJJGraph logo over the practice card; the card names the view)").toHaveCount(1);   // before: "‹ Practice" (v1.276.0, owner U169 c)
     const practice = await drawer(page);
-    await page.keyboard.press("ArrowDown"); // the next technique: the drawer does not move as the session pages
+    await stepTechnique(page, 1); // the next technique (v1.360.0, the owner's lab #61: ↓ ↑ no longer page Master the game; → walks to the next technique): the drawer does not move as the session pages
     await expect.poll(() => page.evaluate(() => (window as any).__neural._session.idx)).toBe(1);
     const paged = await drawer(page);
     expect(practice, "PD1: Practice opens in the drawer at its width").toEqual(home);
@@ -146,7 +146,7 @@ test("PD2: 1440×900 each card's technique is flown to the free map beside the d
   const seen: number[] = [];
   for (const step of [0, 1]) {
     if (step) {
-      await page.keyboard.press("ArrowDown");   // L1-R0: "Next technique" is a key now (↓); the foot's › walks cards and crosses decks
+      await stepTechnique(page, 1);   // v1.360.0, the owner's lab #61: ↓ ↑ no longer page Master the game; → walks to the next technique, across the deck's cards
     }
     await j.advance(3500);
     const at = await glass(), where = JSON.stringify(at);
@@ -169,7 +169,7 @@ test("PD2: 1440×900 each card's technique is flown to the free map beside the d
     expect(at.map, `PD2: the topmost thing at the orb is the map itself ${where}`).toBe(true);
     expect(at.ringed, "PD2: the technique carries the session's ring").toBe(true);
   }
-  await page.keyboard.press("ArrowUp");   // L1-R0: "Previous technique" is a key now (↑)
+  await stepTechnique(page, -1);   // ← back across (v1.360.0, #61: ↑ no longer pages)
   await expect.poll(() => page.evaluate(() => (window as any).__neural._session.idx), { message: "Previous technique pages back" }).toBe(0);
 });
 
@@ -182,11 +182,11 @@ test("PD3: ‹ Practice is Practice's one Back; a deck study keeps its own", asy
   await openPractice(page, j);
   const backs = () => page.evaluate(() => [...document.querySelectorAll("[data-pane-back]")].map((e) => ({
     brand: e.classList.contains("ng-drawer-brand"), text: (e.textContent || "").trim(), shown: e.getClientRects().length > 0 })));
-  expect(await backs(), "PD3: one Back on screen, and it is the brand").toEqual([{ brand: true, text: "‹ Master the game", shown: true }]);   // before: "‹ Practice"
+  expect(await backs(), "PD3: one Back on screen, and it is the brand").toEqual([{ brand: true, text: "BJJGraph", shown: true }]);   // v1.360.0, the owner's lab #65: the head keeps the BJJGraph logo over the practice card; the card names the view; its press folds the card   // before: "‹ Practice"
   await j.clickByMouse("[data-pane-back]", "‹ Practice");
   await expect(page.locator("[data-drawer-explore]"), "PD3: Back returns to the list it was opened from").toBeVisible();
   await expect(page.locator(PRACTICE), "PD3: the opener has the focus back").toBeFocused();
-  await expect(page.locator(".ng-drawer-brand")).not.toHaveText("‹ Master the game");   // before: "‹ Practice"
+  await expect(page.locator(".ng-drill[data-practice-page]"), "folded").toHaveCount(0);   // before: "‹ Practice"
   expect(await backs(), "PD3: the brand gives the marker back").toEqual([]);
   await page.evaluate((key) => (window as any).__neural.openStudy(key), deck.key);
   await expect(page.locator("[data-drawer-explore]"), "a deck study owns the body").toBeHidden();
@@ -305,22 +305,27 @@ for (const vp of [{ width: 390, height: 631 }, { width: 390, height: 844 }, { wi
   });
 }
 
-test("PD5: Practice keeps its own solid background, and the badge stays hidden while practising", async ({ page }) => {
+// PD5 SINCE v1.360.0 (the owner's lab #38, #58 and #71; before: the drawer turned opaque, #111522, and the badge hid while
+// practising): the sidebar keeps its own background behind the card, the card is a solid dark sheet, and the foot's row stays,
+// the seam the day's goal slab stands on
+test("PD5: the card is a solid dark sheet over the sidebar, which keeps its background; the foot's row stays", async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
   const j = journey(page, CLASSIC); await j.boot("/");
   await page.waitForFunction(() => !!(window as any).__neural.curriculum);
   await seed(page, 1);
   await j.clickByMouse(".ng-logo", "open the drawer");
-  const look = () => page.evaluate(() => ({
-    bg: getComputedStyle(document.querySelector(".ng-drill")!).backgroundColor,
-    badge: getComputedStyle(document.querySelector(".ng-acctwrap")!).display !== "none",
-  }));
+  const look = () => page.evaluate(() => {
+    const card = document.querySelector(".ng-drill[data-practice-page] > .ng-pane-drillhead + div") as HTMLElement | null;
+    return { bg: getComputedStyle(document.querySelector(".ng-drill")!).backgroundColor, card: card ? getComputedStyle(card).backgroundColor : null,
+      badge: getComputedStyle(document.querySelector(".ng-acctwrap")!).display !== "none" };
+  });
   const home = await look();
   expect(home.badge, "the badge shows at the foot of the list (control)").toBe(true);
   await openPractice(page, j);
   const practising = await look();
-  expect(practising.bg, "PD5: Practice is opaque, so the paused game cannot show through").toBe("rgb(17, 21, 34)");
-  expect(practising.badge, "PD5: the badge is hidden while practising").toBe(false);
-  await j.clickByMouse("[data-pane-back]", "‹ Practice");
-  expect((await look()).badge, "the badge is back with the list").toBe(true);
+  expect(practising.bg, "PD5: the sidebar's own background, unchanged behind the card").toBe(home.bg);
+  expect(practising.card, "PD5: the card is a solid dark sheet (#58)").toBe("rgb(11, 13, 24)");
+  expect(practising.badge, "PD5: the foot's row stays under the card").toBe(true);
+  await j.clickByMouse("[data-pane-back]", "the dimmed head: fold");
+  expect((await look()).badge, "the badge is there with the list").toBe(true);
 });

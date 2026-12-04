@@ -1,5 +1,5 @@
 import { expect, test, type Page } from "@playwright/test";
-import { journey } from "../dsl";
+import { journey, stepTechnique } from "../dsl";
 
 /**
  * THE OPEN INLINE DECK STAYS IN VIEW (v1.172.0). Owner: "when I click one that is below the fold
@@ -151,7 +151,7 @@ test("a session row opened below the fold, then walked with ↓ and ↑, keeps i
   }
 });
 
-test("a Practice queue jump made far below the card, then walked with ↓ and ↑, keeps its deck fully visible", async ({
+test("a Practice queue jump made far below the card, then walked with → and ←, keeps its deck fully visible", async ({
   page,
 }) => {
   const j = journey(page);
@@ -206,18 +206,19 @@ test("a Practice queue jump made far below the card, then walked with ↓ and �
   expect(clicked.key, "the queue button opens its own deck").toBe(setup.keys[idx]);
   expectInView(clicked, "after the jump");
 
+  // (v1.360.0, the owner's lab #61: ↓ ↑ no longer page Master the game; → walks to the next technique, and ← back)
   for (let step = 1; step <= 3; step++) {
-    await page.keyboard.press("ArrowDown");
+    await stepTechnique(page, 1);
     await page.waitForTimeout(400);
     const f = await fit(page);
-    expect(f.key, "↓ ×" + step + " opens the next deck").toBe(setup.keys[idx + step]);
-    expectInView(f, "after ↓ ×" + step);
+    expect(f.key, "→ to deck " + step + " opens the next deck").toBe(setup.keys[idx + step]);
+    expectInView(f, "after → to deck " + step);
   }
   for (let step = 1; step <= 3; step++) {
-    await page.keyboard.press("ArrowUp");
+    await stepTechnique(page, -1);
     await page.waitForTimeout(400);
     const f = await fit(page);
-    expect(f.key, "↑ ×" + step + " reopens the deck before").toBe(setup.keys[idx + 3 - step]);
-    expectInView(f, "after ↑ ×" + step);
+    expect(f.key, "← to deck " + step + " reopens the deck before").toBe(setup.keys[idx + 3 - step]);
+    expectInView(f, "after ← to deck " + step);
   }
 });

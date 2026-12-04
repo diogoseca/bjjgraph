@@ -68,31 +68,27 @@
   padding: 4px 24px 16px !important;
 }
 
-/* Practice is a view INSIDE the drawer, at the drawer's width, as Path is (owner U135 a, v1.261.0); from v1.248.0 to
-   v1.260.0 it was a 760px page centred over the map, which hid the map that follows each card (app.src.jsx,
-   `_practiceInDrawer`). All answer content is in one scroller. No pinned account/goal/footer can cover a long
-   question or an enlarged response control.
-   Opaque: the drawer's own 98.4% gradient lets the paused game's bright text show through on a phone (measured in
-   PRACT1; Path shows it too, under its rows), and Practice is a reading surface. */
-.ng-drill[data-practice-page] {
-  background: #111522 !important;
-}
-/* The brand reads "‹ Practice" and is the way back, so the drill head is the belt line alone. */
-.ng-drill[data-practice-page] .ng-pane-drillhead {
-  padding: 0 22px 6px !important;
-}
-[data-practice-page] .ng-pane-drillhead small {
-  display: block;
-  color: #a6b3ca;
-  font-size: 11px;
-}
-[data-practice-page] .ng-pane-drillhead + div {
-  padding: 10px 16px 24px !important;
-  min-height: 0;
-}
-[data-practice-page] .ng-acctwrap {
-  display: none !important;
-}
+/* PRACTICE IS A CARD OVER THE SIDEBAR (v1.360.0; the owner's lab, patches #38, #71 and #66, newer than U135 a's view of its
+   own, v1.261.0). The drawer is a grid while it practises (`_layoutPane` writes `display:grid`): its head, the search, then
+   the view it had, spanning down to the account's row, left exactly as it was (view, scroll, search) and dimmed; the card
+   (the drill list, then its foot with the bar) lies over that view's lower part, docked on the drawer's bottom block,
+   `.ng-acctwrap`: THE ONE SEAM, where the day's goal slab stands (a slab marked `data-practice-slab` closes the card from
+   below, so the bar gives up its bottom corners). A press on the dimmed part or on that slab folds the card (`drawerHome`,
+   from the drawer's own click, app.src.jsx). The drill
+   head is not shown (#45: no belt block). The card's own look rides the deferred bundle (master-list.src.js). */
+.ng-drill[data-practice-page] { grid-template: auto auto minmax(0,1fr) auto auto / minmax(0,1fr); }
+.ng-drill[data-practice-page] > * { grid-column: 1 / -1; min-width: 0; }
+.ng-drill[data-practice-page] > .ng-drawer-head { grid-row: 1; }
+.ng-drill[data-practice-page] > .ng-explorer-tools { grid-row: 2; }
+.ng-drill[data-practice-page] > :is(.ng-learning-list, .ng-learning-list + div) { grid-row: 3 / 5; min-height: 0; overflow: hidden !important; }
+.ng-drill[data-practice-page] > :is(.ng-drawer-head, .ng-explorer-tools, .ng-learning-list, .ng-learning-list + div) { opacity: .14; filter: saturate(.3); transition: opacity .2s, filter .2s; }
+.ng-drill[data-practice-page] > :is(.ng-explorer-tools, .ng-learning-list, .ng-learning-list + div) { pointer-events: none; }
+.ng-drill[data-practice-page] > .ng-pane-drillhead { display: none !important; }
+.ng-drill[data-practice-page] > .ng-pane-drillhead + div { grid-row: 3; align-self: end; max-height: 100%; z-index: 2; margin: 8px 12px 0; padding: 12px 16px 14px !important; border: 1px solid rgba(150,170,210,.16); border-bottom: 0; border-radius: 14px 14px 0 0; background: #0b0d18; box-shadow: 0 -14px 30px rgba(0,0,0,.4); min-height: 0; }
+.ng-drill[data-practice-page] > .ng-pane-drillhead + div + div { grid-row: 4; z-index: 2; margin: 0 12px 8px; padding: 10px 12px !important; border: 1px solid rgba(150,170,210,.16); border-top-color: rgba(150,170,210,.1); border-radius: 0 0 14px 14px; background: #0b0d18 !important; }
+.ng-drill[data-practice-page]:has([data-practice-slab]) > .ng-pane-drillhead + div + div { margin-bottom: 0; border-bottom: 0; border-radius: 0; }
+.ng-drill[data-practice-page] [data-practice-slab] { background: #0b0d18; }
+.ng-drill[data-practice-page] > .ng-acctwrap { grid-row: 5; z-index: 2; }
 .ng-practice-cards {
   border-left: 3px solid var(--practice-belt, #d8dde8);
   padding-left: 9px;

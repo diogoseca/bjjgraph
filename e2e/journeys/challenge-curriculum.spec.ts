@@ -38,7 +38,7 @@ test.describe("Challenge curriculum", () => {
     await expect(page.locator(".ng-drawer-brand")).toHaveText("BJJGraph");
     await j.openCorridor({ allBelts: false });
     await expect(page.locator(".ng-track-card").first()).toBeVisible();
-    await expect(page.locator(".ng-drawer-brand")).toHaveText("\u2039 Master the game");
+    await expect(page.locator(".ng-drill[data-practice-page]"), "Master the game is open (before: the brand read ‹ Master the game; v1.360.0, the owner's lab #65: the head keeps the BJJGraph logo over the practice card)").toHaveCount(1);
 
     await j.boot("/", { preserveStorage: true });
     await page.evaluate(() => (window as any).__neural.toggleExplorer());
@@ -151,7 +151,7 @@ test.describe("Challenge curriculum", () => {
       expect(selected.id).toBe(pick.id);
       await expect(page.locator(".ng-challenge-ladder [data-list-add]")).toHaveCount(0);
       await expect(page.locator(`[data-mini-deck="${pick.key}"]`)).toBeVisible();
-      await expect(page.locator(".ng-drawer-brand"), "the pick stays on Master the game").toHaveText("\u2039 Master the game");
+      await expect(page.locator(".ng-drill[data-practice-page]"), "the pick stays on Master the game (before: the brand read ‹ Master the game; v1.360.0, the owner's lab #65: the head keeps the BJJGraph logo over the practice card)").toHaveCount(1);
 
       // Choosing the same row again keeps its cards open without duplicating history.
       await row.click();

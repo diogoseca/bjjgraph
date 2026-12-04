@@ -17,7 +17,7 @@
 
 import { ngGameplanReviewed } from "./gameplan-debt.src.js";
 import { ngPracticeItems } from "./practice-queue.src.js";
-import { ngClozeLeft, ngClozePaint, ngClozeNextStop } from "./master-cloze.src.js";
+import { ngClozeLeft, ngClozePaint } from "./master-cloze.src.js";
 
 const NG_MASTER_MARKS = 8;   // marks drawn at most; the number says the rest (U199 a: the number, never a total)
 
@@ -214,7 +214,7 @@ function ngMasterViewIn(app, s) {
 function ngMasterRowHTML(app, r, prog) {
   const e = (x) => app.escHTML(x);
   return '<i class="ng-mdot" data-side="' + e((r.side || "").toLowerCase()) + '"></i><span class="ng-mbody"><span class="ng-mname">' + e(r.name) + (r.side ? " <em>" + e(r.side) + "</em>" : "") +
-    "</span><small>" + e(r.sub) + "</small></span>" + (prog ? '<span class="ng-mprog" data-master-prog="1">' + e(prog) + "</span>" : "") + (r.isNew ? '<span class="ng-mnew">new</span>' : app._goldMark(r.marks, r.n)) + '<span class="ng-mchev">›</span>';
+    "</span><small>" + e(r.sub) + "</small></span>" + (prog ? '<span class="ng-mprog" data-master-prog="1">' + e(prog) + "</span>" : "") + (r.isNew ? '<span class="ng-mnew">New</span>' : app._goldMark(r.marks, r.n)) + '<span class="ng-mchev">›</span>';
 }
 // the rows: rebuilt when the set of places changes (the open card taken out first and put back under its row), else each
 // repainted in place only when its words changed (a rewrite under a pointer swallows the press, FGD13's class)
@@ -294,69 +294,133 @@ export function ngMasterPaint(app, s) {
   return { w, open: !!first || !!w.keep || (!v && s.keys.length > 0) };
 }
 
-// ── THE LOOK, IN ONE PLACE (PUX1): every visual value the card-first page sets, so the design the lab settles drops in here
-// (the lab writes what is settled to the orchestrator's scratch/practice-ux/lab-settled.md). Written once as CSS
-// (`ngMasterLookCSS`), deferred with the rest of this bundle. The belt line's figures answer the owner's 1 Dec words about it
-// ("more discrete… less contrasting text or more transparent, and left and right margins or padding smaller than the next or
-// previous elements which fits strange"): measured on dev v1.338.0 at 390x631 its box ran 57 to 314 px while the count line
-// and the card under it run 16 to 326 (at 1440x900: 57 to 331 against 16 to 343), the drawer row's own inset (helmet.html
-// `.ng-dr-rank`, 41 px left for that row's icon, 12 right) carried into a page that has no icon.
+// ── THE CARD'S LOOK, IN ONE PLACE (v1.360.0; the owner's lab, patches #39 to #82, settled 3 to 4 Dec 2026; PUX1's belt line,
+// next-place peek and ≡ are gone: #45, #55, #43). The card is one dark sheet laid over the sidebar (its frame is eager,
+// challenge-ui.css, so it stands before this bundle is in): the open place's row as its header ("Side Control · Bottom",
+// "New" in quiet gold, no count and no gold tally, #76; hidden on a "Guess the moves" card, whose question names the place,
+// #78), the kind of card in quiet
+// text, the question, the answers; then the bar, ONE clear action at a time, an outline pill (#69): Show, then ›. Every
+// value is the lab's: the sheet #0b0d18 (#58), 26 px sides (#79: the page's 16 and the section's 10), the type (#60), the
+// multiple choice (#54, no dots #73, fitted #75), no reason, keys or "Shares cards with N other decks" (#54, #74; "More new
+// cards" left the card on dev already, PUX1: it stands on the list while cards are asked). The session's end card stays,
+// with "More new cards" under it (the lab never reached that end), compact enough to stand in the 390×631 card: no 🎉, a
+// tighter pad (P1-C).
+// While a card is open in the shown drawer (`html[data-practice-card]`, `ngCardFlag`) the landing's card and the article page
+// behind are put away or dimmed too
+// (#48, #82), and on a computer a pill under the map shows the card's own article (#49, `ngArticlePill`).
+const P = ".ng-drill[data-practice-page] ", C = P + "[data-master-card]", B = P + ".ng-mbar", ON = "html[data-practice-card] ";
 export const NG_PRACTICE_LOOK = {
-  // the drill head, "White belt · 0 stripes · Gi": its padding (the content's 16 px sides), size and colour
-  head: { pad: "10px 16px 2px", size: 11, color: "rgba(154,162,189,.7)" },
-  // the belt row: its side inset from the content edges (both: today 41 left, 12 right), the room under it, the bar and
-  // number's opacity, the number, the line(s) and their bold figures
-  belt: { x: 0, below: 12, barAlpha: 0.75, numSize: 12, numColor: "#aab2c8", lineSize: 11.5, lineColor: "rgba(154,162,189,.8)", bold: "#c0c7da", boldWeight: 650 },
-  // the next ask under the open one: how much of it shows (its top edge, a thumb's height), the room above it, its opacity
-  peek: { h: 44, gap: 10, alpha: 0.7 },
-  // with a card open: `placeRow` the open place's own row drawn above its card; `slim` the count line ("Reviewed 2/20 ·
-  // Daily goal: 2 of 20 today") kept. The lab's patch #40 has the row and drops the line, because its foot slab carries
-  // the count; that slab is not built, so the count stays here (numbers up front) until it is
-  open: { placeRow: false, slim: true },
+  pill: "background:transparent!important;border:1.5px solid rgba(241,243,249,.7)!important;color:#f4f6fb!important;font-size:15px!important;font-weight:700!important;opacity:1!important",
+  quiet: "background:transparent!important;border:1px solid rgba(203,212,230,.28)!important;color:#c7cde0!important;font-size:14px!important;font-weight:600!important;opacity:1!important",
+  dim: "opacity:.14!important;filter:saturate(.3)!important",
 };
-// (the values above are the lab's patch #39 for the belt line, "LIVE, awaiting his look" on 1 Dec 11:16, lab-settled.md)
-export const ngMasterLookCSS = (L) => {
-  const H = L.head, B = L.belt, P = L.peek, O = L.open, T = "[data-master-top] ";
-  return ".ng-drill[data-practice-page]>.ng-pane-drillhead{padding:" + H.pad + "!important}.ng-drill[data-practice-page]>.ng-pane-drillhead small{font-size:" + H.size + "px;color:" + H.color + "}" +
-    T + ".ng-dr-rank{margin:0 " + B.x + "px " + B.below + "px}" + T + ".ng-dr-rank-top{opacity:" + B.barAlpha + "}" + T + ".ng-belt-num{font-size:" + B.numSize + "px;color:" + B.numColor + "}" +
-    T + ".ng-dr-rank-line{font-size:" + B.lineSize + "px;color:" + B.lineColor + "}" + T + ".ng-dr-rank-line b{color:" + B.bold + ";font-weight:" + B.boldWeight + "}" +
-    // a card open: the belt line, the count, the card and its peek, the navigation; the list waits behind ≡
-    "[data-master-card]>[data-master-rows]>:not([data-master-ask])" + (O.placeRow ? ":not([data-on])" : "") + ",[data-master-card]>[data-master-note],[data-master-card]>[data-plan-more],[data-master-card=ask]>[data-master-belts],[data-master-card=ask]>[data-master-shelf],[data-master-card]>[data-master-details]" + (O.slim ? "" : ",[data-master-card]>[data-master-slim]") + "{display:none!important}" +
-    ".ng-mpeek{display:block;width:100%;height:" + P.h + "px;margin:" + P.gap + "px 0 0;padding:9px 14px 0;overflow:hidden;border:1px solid rgba(150,170,210,.2);border-bottom:0;border-radius:12px 12px 0 0;" +
-    "background:linear-gradient(180deg,rgba(40,48,78,.6),rgba(17,21,34,0));color:#c2cce0;font:inherit;font-size:12.5px;font-weight:600;text-align:left;opacity:" + P.alpha + ";cursor:pointer;white-space:nowrap;text-overflow:ellipsis}" +
-    ".ng-mpeek i{font-style:normal;font-size:9.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#7e8aa3;margin-right:6px}.ng-mpeek em{font-style:normal;font-size:9px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#8fb0ff;margin-left:3px}.ng-mpeek small{font-size:10.5px;color:#7e8aa3;margin-left:6px}" +
-    // (an open cloze hides every other child of the ask, master-cloze.src.js `NG_CLOZE_CSS`: its peek is the exception)
-    "[data-master-ask][data-cz]>[data-master-peek]:not([hidden]){display:block!important}[data-master-card] .ng-mslim{border-bottom:0}";
-};
+export const ngMasterLookCSS = (L) =>
+  // one ask on the card: the open place's row (its header), the ask; never the belt, the slim line, the other rows, the rule
+  C + ">:is([data-master-top],[data-master-slim],[data-master-note],[data-plan-more],[data-master-details])," + P + "[data-master-card=ask]>:is([data-master-belts],[data-master-shelf])," + C + ">[data-master-rows]>:not([data-master-ask]):not([data-on]),[data-master-ask] :is(p[data-gameplan-reason],p[data-gameplan-reason]~details,[data-practice-keys],[data-mini-graded]),[data-mini-deck]>div:has(>span.mt),[data-mini-deck]>div>div:not([data-mini-q]):not(.mx-kind),.ng-mbar>[hidden]," + P + ".ng-mrow[data-on]:has(+[data-cz]){display:none!important}" +
+  C + " .ng-mrow[data-on]{width:100%;margin:0 0 2px;padding:2px 10px;background:none;pointer-events:none}" + C + " .ng-mrow[data-on] :is(.ng-mchev,.ng-mprog,.ng-mgold,.ng-mbody small){display:none}" +
+  C + " .ng-mrow[data-on] .ng-mname{font-size:15px;font-weight:600;line-height:1.3;color:#e9ecf4}" + C + " .ng-mname em{font-size:13px;font-weight:500;letter-spacing:0;text-transform:none;color:#8f98b5!important}" + C + " .ng-mname em::before{content:'· ';color:#5d6580}" +
+  C + " .ng-mnew{font-size:11.5px;font-weight:600;color:#e9cf98}" +
+  C + " [data-session-complete]{padding:12px 14px!important}" + C + " [data-session-complete]>div:first-child{display:none}" + C + " [data-session-done-title]{margin-bottom:4px!important}" +
+  C + " [data-session-done-title]+div{margin-bottom:8px!important}" + C + " [data-session-complete]>div:has(+button){padding:10px 12px 8px!important;margin-bottom:10px!important}" +
+  P + "section.ng-practice-cards[data-session]{border:0;padding:0 10px}" + P + "section.ng-practice-cards div:focus{outline:none}" + P + "[data-mini-deck]{padding:0!important}" + P + "[data-mini-deck]>div:has(>[data-mini-q]){border:0!important;background:none!important;padding:0 0 4px!important;box-shadow:none!important}" +
+  P + ".mx-kind{font-size:12px;font-weight:500;line-height:1.3;color:#8f98b5;margin:2px 0 6px}" + P + "[data-mini-q]{font-size:17px!important;font-weight:600!important;line-height:1.3!important;color:#f1f3f9!important;letter-spacing:-.005em}" +
+  P + "[data-mini-a]{margin-top:12px!important;border:1px solid rgba(150,170,210,.14)!important;border-radius:12px!important;background:rgba(255,255,255,.045)!important;padding:12px 14px!important;font-size:14px!important;line-height:1.45!important;color:#dfe4f0!important}" +
+  // multiple choice (#54): no frame, the answers one line each at one shared size (`ngFitCard`), a letter in a ring
+  P + "[aria-label='Answer options']{gap:8px!important;margin-top:12px}" +
+  P + "[data-practice-mc-opt]{display:block!important;min-height:48px;padding:11px 14px!important;border-radius:12px!important;border:1px solid rgba(150,170,210,.18)!important;background:rgba(255,255,255,.045)!important;font-size:14px!important;font-weight:500;line-height:1.35!important;color:#dfe4f0!important;white-space:nowrap!important;overflow:hidden;text-overflow:ellipsis}" +
+  P + "[data-practice-mc-opt]>b{display:inline-grid;place-items:center;vertical-align:middle;width:24px;height:24px;margin:-3px 12px 0 0!important;border-radius:50%;border:1px solid rgba(150,170,210,.3);font-size:11px;font-weight:700!important;color:#9aa6c2!important}" +
+  "@media (hover:hover){" + P + "[data-practice-mc-opt]:not([aria-disabled=true]):hover{border-color:rgba(158,163,255,.5)!important;background:rgba(110,140,255,.07)!important}}" + P + "[data-practice-mc-opt][aria-disabled=true]:not([data-mc-result]){opacity:.5}" +
+  P + "[data-mc-result=correct]{border-color:rgba(126,224,168,.7)!important;background:rgba(126,224,168,.1)!important;color:#eafff2!important}" + P + "[data-mc-result=correct]>b{background:#7ee0a8;border-color:#7ee0a8;color:#0f1a14!important}" +
+  P + ":is([data-mc-result=plausible],[data-mc-result=trap]){border-color:rgba(255,150,110,.65)!important;background:rgba(255,130,90,.08)!important}" + P + ":is([data-mc-result=plausible],[data-mc-result=trap])>b{background:rgba(255,150,110,.9);border-color:transparent;color:#1f120c!important}" +
+  P + "[data-mc-result=wrong]{border-color:rgba(255,110,110,.6)!important;background:rgba(255,90,90,.08)!important}" + P + "[data-mc-result=wrong]>b{background:rgba(255,110,110,.9);border-color:transparent;color:#1f0c0c!important}" +
+  // the bar (#60, #69, #72, #77): ‹ 44 px, the action, › 56 px, all 46 px tall; the action an outline pill, the way back to
+  // the answers ("Try again", "Hide", "Review again") quiet; › a plain arrow until it is what leads on
+  B + "{gap:6px;justify-content:space-between}" + B + ">button{height:46px!important;min-height:0;border-radius:999px!important;box-shadow:none!important}" +
+  B + ">:is(.mp,.mn){width:44px!important;border:1px solid transparent!important;background:transparent!important;color:#8f98b5!important;font-size:18px!important}" + B + ">.mn{width:56px!important}" + B + ">:is(.mp,.mn):disabled{opacity:.35}" +
+  "@media (hover:hover){" + B + ">button:not(:disabled):hover{background:rgba(255,255,255,.06)!important}}" +
+  B + ">:is(.mr[aria-pressed=false]:not(:disabled),[data-cz-show],[data-cz-peek][aria-pressed=false],[data-mini-got])," + B + ">.mn[data-lead]:not(:disabled)," + B + ":is(:has(>.mr[hidden]),:has(>.mr[aria-pressed=true]))>.mn:not(:disabled){" + L.pill + "}" +
+  B + ">:is(.mr[aria-pressed=true],[data-cz-hide],[data-cz-peek][aria-pressed=true],[data-mini-again]){" + L.quiet + "}" + B + ">:is([data-mini-again],[data-mini-got]){font-size:13px!important;white-space:nowrap}" + B + " kbd{font-size:10px!important;opacity:.55!important;border-radius:999px!important}" +
+  B + ">.mr:disabled{border:0!important;background:none!important;color:#6f7894!important;font-size:13px!important;font-weight:500!important;opacity:1!important}" +
+  // the page behind the open card: the landing's card put away (#48), the article page dimmed but its title (#82)
+  ON + ":is(.ng-landcard,.ng-landstack,.ng-landnav,.ng-optionrow,.ng-landfilm,.ng-landcard *,.ng-optionrow *,.ng-landfilm *){visibility:hidden!important;pointer-events:none!important}" +
+  ON + ":is(#quartz-body .center>:not(.page-header),#quartz-body .center>.page-header>:not(.popover-hint),#quartz-body .center>.page-header>.popover-hint>:not(.article-title),#quartz-body>:not(.center),#sidebar-overlay,body>.search){" + L.dim + ";transition:opacity .35s,filter .35s}" +
+  ".ng-artpill{display:none;position:fixed;bottom:22px;left:calc(180px + 50vw);transform:translateX(-50%);z-index:60;align-items:center;height:36px;padding:0 16px;border-radius:999px;border:1px solid rgba(150,170,210,.24);background:rgba(18,21,38,.86);backdrop-filter:blur(10px);color:#cbd4e6;font:inherit;font-size:13px;font-weight:600;cursor:pointer;pointer-events:auto}" +
+  "@media (min-width:1024px){" + ON + ".ng-artpill:not([hidden]){display:flex}}" +
+  // the article stays away after the card (#48), its game does not: once no card is open (Esc, the fold, the list) a running
+  // roll's hand, which a page's reader holds, is in sight and playable again (last-rolls-places.spec.ts, "Practise here, Esc, a move")
+  "html:not([data-practice-card]) .ng-reader[data-reader-practice] .ng-reader-game{visibility:visible}";
 
-// what › opens next, named for the peek: the open deck's next card, else the next stop (a place's cloze or a deck, the cloze's
-// own order when moves are asked, else the session's next deck), else nothing (no peek)
-function ngNextAsk(app, s) {
-  const m = s.czOpen == null && app._focusedMini && app._focusedMini(), at = m && m.at && m.at(), k0 = s.keys[s.idx || 0];
-  if (at && at[0] < at[1] - 1) return { key: k0, sub: "card " + (at[0] + 2) + " of " + at[1] };
-  const st = app._asksMoves && app._asksMoves() ? ngClozeNextStop(app, s) : (s.idx || 0) + 1 < s.keys.length ? { i: (s.idx || 0) + 1 } : null;
-  if (!st) return null;
-  if (st.cz != null || st.own != null) return { seat: st.cz != null ? st.cz : st.own, sub: st.cz != null ? "its moves" : "due" };
-  const k = s.keys[st.i], r = k && s.plan && s.plan.due.concat(s.plan.fresh).find((x) => x.key === k);
-  return k ? { key: k, sub: r ? (r.owed && r.owed.length) || r.kind === "due" ? "due" : "new" : "" } : null;
+// THE QUESTION IN 2 OR 3 LINES, EACH ANSWER IN ONE (the owner's lab #75), measured on the open card after each draw: the
+// question at 17 px down to 15 on two lines, else three lines from 17 down to 13; the answers at one shared size, 14 px
+// down to 11, until every one fits its line (past that, an ellipsis). Inline and `important`: the look above sets the base.
+function ngFitCard(app) {
+  const m = app._openMini, w = m && m.el && m.el.querySelector("[data-mini-deck]"), q = w && w.querySelector("[data-mini-q]");
+  if (!q || !q.offsetWidth) return;
+  const set = (e, px) => e.style.setProperty("font-size", px + "px", "important"), fits = (px, n) => { set(q, px); return q.offsetHeight <= Math.ceil(px * 1.3 * n) + 1; };
+  let px = 17;
+  while (px > 15 && !fits(px, 2)) px -= 0.5;
+  if (!fits(px, 2)) { px = 17; while (px > 13 && !fits(px, 3)) px -= 0.5; }
+  const o = [...w.querySelectorAll("[data-practice-mc-opt]")];
+  for (let a = 14; o.length && a >= 11; a -= 0.5) { o.forEach((e) => set(e, a)); if (o.every((e) => e.scrollWidth <= e.clientWidth)) break; }
+}
+// THE PAGE FOLLOWS THE OPEN CARD (the owner's lab #48): its place becomes the address and the title (a replace, so Back
+// is not filled with cards) and the article reader is put away (`_putReaderAway`'s "practice" latch, which the fold keeps:
+// the article stays away until you go somewhere else); the map already glides to it and lights it (`_cardLook`, the
+// cloze's `ngClozeMap`). The place: the open cloze's seat, else the open deck's, on the side the card is about.
+function ngCardPage(app, s) {
+  const k = s.list ? null : s.czOpen != null ? s.czOpen : s.keys[s.idx || 0], i = k ? app.nodeForKey(k) : -1;
+  const at = i >= 0 ? app._seatMember(i, k.endsWith("|Bottom") ? "bottom" : "top") : -1;
+  if (at >= 0 && s.pageAt !== at) {
+    s.pageAt = at; s.artOn = false;
+    app._putReaderAway("practice");
+    app._pushUrl(app._nodeUrlPath(at), { ngNode: app.nodes[at].id }, true);
+  }
+  ngArticlePill(app, s, at);
+}
+// "SHOW ARTICLE ⌄" / "HIDE ARTICLE ⌃" (the owner's lab #49): on a computer (1024 px and up, the CSS above), centred under the
+// map, the open card's own article, read beside the card (no intent: the drawer stays, no history entry), and put away
+// again; a new card or the fold puts it away (`ngCardPage`, `_exitStudyTo`). On the root plane, as the cloze's pill is.
+function ngArticlePill(app, s, at) {
+  let p = app._artPillEl;
+  if (!p || !p.isConnected) {
+    p = app._artPillEl = document.createElement("button"); p.type = "button"; p.className = "ng-artpill"; p.setAttribute("data-card-article", "1");
+    p.onmousedown = (e) => e.preventDefault();   // a mouse press leaves the keys with the card (Space, ⏎), not on the pill
+    (app.__ngRoot || document.body).appendChild(p);
+  }
+  p.onclick = () => {
+    const x = app._session;
+    if (!x || x !== s || s.pageAt == null) return;
+    s.artOn = !s.artOn;
+    if (s.artOn) app._readArticle(app._nodeUrlPath(s.pageAt), false, false); else app._putReaderAway("practice");
+    ngArticlePill(app, s, s.pageAt);
+  };
+  const h = s.artOn ? "Hide article ⌃" : "Show article ⌄";
+  if (p.textContent !== h) p.textContent = h;
+  p.hidden = at < 0;
 }
 // "MORE NEW CARDS" (the player's own press for new cards past the plan, ANKI1-R1) lives on the list while cards are asked, so
-// under the open card only the next one peeks; with the session done it stands under the end card again, where P1-C put it
+// under the open card nothing else shows; with the session done it stands under the end card again, where P1-C put it
 // ("finishing … puts the end card and Keep practising on screen", practice-page.spec.ts), and on the list whenever the list
-// is shown (≡ after the end: the end card is hidden with the card view, and the press must not go with it)
+// is shown (a door after the end: the end card is hidden with the card view, and the press must not go with it)
 function ngMorePlace(s, page) {
   if (!s.more || !page || !s.end) return;
-  // (brought into view as it lands: at 390x631 the belt line on top, PUX1, left it just under the fold, under the end card)
   if (!s.list && s.completion && s.completion.querySelector("[data-session-complete]")) { if (s.more.parentNode !== s.end) { s.end.appendChild(s.more); s.more.scrollIntoView({ block: "nearest" }); } }
   else if (s.more.parentNode !== page) s.note.after(s.more);
 }
 /**
- * THE CARD STATE AND THE PEEK (PUX1), from `_masterDock`, which runs after every draw of the open ask and every mode change:
- * the page wears `data-master-card` while a card is open (the CSS above hides the list behind ≡), "More new cards" lives with
- * the list while cards are asked (`ngMorePlace`), the planner seat's plan row has its place under the belt line (`data-master-plan`, empty until that row lands),
- * and under the open ask ONLY THE NEXT one peeks: where it is and that it is next, a press is ›. Written only when changed
- * (a rewrite under a pointer swallows the press, FGD13's class).
+ * THE CARD STATE, from `_masterDock`, which runs after every draw of the open ask and every mode change: the page wears
+ * `data-master-card` while a card is open (the CSS above shows the one ask), "More new cards" lives with the list while
+ * cards are asked (`ngMorePlace`), the planner seat's plan row has its place in the belt block (`data-master-plan`, empty until
+ * that row lands), the page follows the card (`ngCardPage`) and its question and answers are fitted (`ngFitCard`). Written only
+ * when changed (a rewrite under a pointer swallows the press, FGD13's class).
  */
+// THE ONE FLAG ON <html> FOR AN OPEN CARD IN THE SHOWN DRAWER (`data-practice-card`), read by the rules above that reach
+// outside the drawer. Not an `html:has()`: that re-styled the whole page on every map frame, twenty times the frame's cost
+// (early-presses.spec.ts's flight under a kept session). From `ngMasterCard` and the drawer's layout (`_layoutPane`).
+export function ngCardFlag(app) {
+  const d = app.drillRef.current;
+  document.documentElement.toggleAttribute("data-practice-card", !!d && d.style.display !== "none" && d.hasAttribute("data-practice-page") && !!d.querySelector("[data-master-card]"));
+}
 export function ngMasterCard(app, s) {
   const page = s.top && s.top.parentNode;
   if (!page || !s.rows) return;
@@ -367,9 +431,10 @@ export function ngMasterCard(app, s) {
   const k = s.keys[s.idx || 0], r = k != null && s.plan ? s.plan.due.concat(s.plan.fresh).find((x) => x.key === k) : null;
   const shelf = !s.list && s.czOpen == null && (r ? r.source === "lesson" : !!(app._lessonIndex && app._lessonIndex[k]));
   if (s.list) page.removeAttribute("data-master-card"); else if (page.getAttribute("data-master-card") !== (shelf ? "shelf" : "ask")) page.setAttribute("data-master-card", shelf ? "shelf" : "ask");
-  // THE BELT LINE BESIDE AN OPEN CARD READS AFTER EACH ANSWER. It was hidden while a card was open, so the number was read on the
-  // drawer's open and on ≡ only (`_askBeltRow`, BELTROW); on screen now, it is read again when the knowledge moved (a card's
-  // answer, a cloze's Done or Undo: the revisions `rating()` keys its cache on, so a read with nothing moved costs nothing)
+  ngCardFlag(app);
+  // THE BELT READS AFTER EACH ANSWER (BELTROW, PUX1): the number is read again when the knowledge moved (a card's answer, a
+  // cloze's grade: the revisions `rating()` keys its cache on, so a read with nothing moved costs nothing), for the list's
+  // own belt row and the drawer's
   const rev = (app._knowledgeRevision || 0) + "/" + (app._movesRev || 0);
   if (!s.list && s.beltRev !== rev) { s.beltRev = rev; app._askBeltRow(); }
   if (s.support) s.support.setAttribute("data-master-details", "1");
@@ -377,17 +442,9 @@ export function ngMasterCard(app, s) {
   // the end card lands after this paint (`_paintGameplanProgress`), so its slot is watched: "More new cards" goes under it then
   if (s.completion && s.completion._ngMore !== s) { s.completion._ngMore = s; new MutationObserver(() => ngMorePlace(s, s.top && s.top.parentNode)).observe(s.completion, { childList: true }); }
   if (!s.top.querySelector("[data-master-plan]")) { const d = document.createElement("div"); d.setAttribute("data-master-plan", "1"); s.top.appendChild(d); }
-  let p = s.peek;
-  if (!p) {
-    p = s.peek = document.createElement("button"); p.type = "button"; p.className = "ng-mpeek"; p.setAttribute("data-master-peek", "1");
-    p.onclick = () => app._session === s && !s.list && app._masterStep(s, 1);
-  }
-  const nx = !s.list && ngNextAsk(app, s), seat = nx && (nx.seat != null ? nx.seat : app._masterSeatOf(s, nx.key));
-  const at = nx && (seat ? ngMasterResolveIn(app, seat) : null), name = at ? at.name : nx ? (nx.key || "").split("|")[0] || "Other cards" : "";
-  p.hidden = !nx;
-  if (nx && p.previousSibling !== s.rows) s.rows.after(p);
-  const e = (x) => app.escHTML(x), h = nx ? "<i>Next</i>" + e(name) + (at && at.side ? "<em>" + e(at.side) + "</em>" : "") + (nx.sub ? "<small>" + e(nx.sub) + "</small>" : "") : "";
-  if (p._ngHtml !== h) { p._ngHtml = h; p.innerHTML = h; p.setAttribute("aria-label", nx ? "Next: " + name + (at && at.side ? ", " + at.side.toLowerCase() : "") : ""); }
+  if (!app.deckShown) return;
+  ngCardPage(app, s);
+  if (s.czOpen == null && !s.list) requestAnimationFrame(() => app._session === s && ngFitCard(app));
 }
 
 // ── THE SETTLED HOVER (PUX1; the owner, 1 Dec 2026: hovering a node is the same as navigating to it, "just not with the
