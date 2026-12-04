@@ -1,0 +1,439 @@
+import { expect, test, type Page } from "@playwright/test"
+import { journey } from "../dsl"
+
+/**
+ * LEAVING A ROLL LEAVES NO TRACE (ESC2, v1.359.0). The owner, 4 Dec 2026:
+ *   "Pressing Escape should, even when it says 'Starting the roll' and it hasn't shown us the roll yet and hasn't started
+ *    zooming towards a node, already cancel it. It should stop showing 'Starting the roll' and stop showing or highlighting
+ *    any node it has highlighted in the process yet."
+ *   "At any point that we're playing the game, if I click Escape or if I click the graph, it exits it with no trace of it: no
+ *    article, no selected node, no previous highlights, nothing." / "no toasts".
+ * The orchestrator's ruling a on the survey: any press on the map during a roll, a node or empty, leaves it; a drag, a swipe or
+ * a pinch only moves the camera. Three one-press paths went with it, named: a new roll at another place mid-roll (now two
+ * presses: this one leaves, the next stages it on the bare map, as a press in free roam always did); a press on the node you
+ * stand on rebuilding the roll; the end screen's press on a place staging it (restart-notice.spec.ts claim 2, rewritten).
+ *
+ * WHAT WAS WRONG, measured on v1.357.0 (the survey in the archive's v1.359.0 entry, 88 cases): Esc or a press on the bare map
+ * before the start was picked closed the board, and the boot's intro handed over and dealt a roll anyway; during "Starting the
+ * roll" or "Restarting the roll" the text stayed up for good with the start node named and starred (`_arriveLabelT` was ended
+ * only by the timers the close had just dropped); on his turn "Your … failed / Opponent goes for …" stayed up for good; the
+ * hand's light and its ripples stayed on the map ~3 s; and the press framed the node it closed, flying towards it mid-start.
+ * This journey's first run on the fix found one more: on his turn the opponent's chain (OPP1) stayed named and lit for its
+ * 0.6 s fade after the close (`_chainEnd` ends it; `_bareMap` now drops it).
+ *
+ * THE CLAIMS, at 1440x900 (mouse, and Esc) and 390x631 (touch, and Esc), each pressed once by a player's input:
+ *  1. THE START, CANCELLED WHOLE. Esc and a press on the bare map at six moments of a boot's start (the intro before the pick;
+ *     the pick; "Starting the roll" with the camera flying in; the board mounting; the hand dealt under the kicker; the hand-over
+ *     to the canvas label): the text goes, no node is named or lit, the start node's drawn radius never grows after the press
+ *     (no camera move towards it starts or goes on), and NOTHING ARRIVES LATE: every 500 ms for 6 s no centre text, no
+ *     announcer line, no hand, no name, no light, the address the map's, and no beat of a roll (`land`, `options_dealt`,
+ *     `stakes`, `roll_staged`, `mc_shown`).
+ *  2. ANY MOMENT, THE BARE MAP. The same two inputs on your turn, between turns (your move travelling), on his turn, at the
+ *     end screen (the verdict, then the countdown) and at "Restarting the roll": at +0.1 s and at +6 s, no page (card, film,
+ *     article section, index, hand), the address "/", no centre text, no announcer line, no notice, no drawer, no node named or
+ *     marked by the frame (`_lastNameBoxes`, `_lastPairLabel`, `_lastRichLabel`; the pointer's own label set aside: a node under
+ *     the mouse is named on the bare map as anywhere, its name, seat star and pair label), and NO LIGHT DRAWN: the frame
+ *     creates no radial gradient on the map's canvas (in `draw()` every one is a roll's light: a lit node's bloom, the focus
+ *     presence, a ripple's head, the pulse's head) and strokes nothing in "lighter" (a trail, a ripple, the sweep).
+ *  3. A PRESS ON A NODE DURING A ROLL does the same (ruling a): another place, a move of your hand, the node you stand on, at
+ *     the start, your turn, his turn and the end screen. A drag (1440) or a pinch (390) only moves the camera: the roll goes on.
+ *     NOT A ROLL, kept as it was: a place's board held before its first move (a URL arrival): one press on another place
+ *     stages it (and the pair's other half switches the seat, `readingOtherHalf`, pinned by its ten callers).
+ *  4. NO TOAST: a notice up on your turn goes with the Esc, a notice held by his turn is not shown by the close's own releases
+ *     (`clearTimers`, the chain's end), and neither is lost: the next roll shows it, whole.
+ *  5. THE WAY BACK: after leaving at the end screen, one press on a place on the bare map starts a roll there (the hand dealt,
+ *     the address the place's): the visible control that restarts a roll now that the end screen's press leaves.
+ *  6. STORED AS TODAY (each moment): a roll left before its first landing files nothing; after a landing with no move played it
+ *     is dropped (`roll_discarded`); after a move it joins Last rolls (`roll_archived`, one more row). The survey found these
+ *     identical on v1.357.0 and with the change, 24 of 24.
+ * HARNESS: frames and timers move only with `j.advance`; CSS transitions run on the wall clock, so the painted reads wait
+ * 600 ms of real time first. Points are the app's own picker's (`_updateHover`) and `elementFromPoint`'s (the canvas).
+ * Red-proof at the foot.
+ */
+
+type W = any
+type J = ReturnType<typeof journey>
+
+const VIEWS = [
+  { name: "1440x900", viewport: { width: 1440, height: 900 }, touch: false },
+  { name: "390x631", viewport: { width: 390, height: 631 }, touch: true },
+] as const
+
+/** One frame drawn (1/60 s of game clock) with the map canvas's light calls counted, and what the screen paints. */
+const frame = (page: Page) => page.evaluate(() => {
+  const a = (window as W).__neural, w = window as W
+  if (!w.__esc2Draw) {
+    const P = CanvasRenderingContext2D.prototype as W, log = (w.__esc2Draw = { on: false, glows: 0, lines: 0 })
+    const rg = P.createRadialGradient, st = P.stroke
+    P.createRadialGradient = function (this: W) { if (log.on && this.canvas === a.canvas) log.glows++; return rg.apply(this, arguments as W) }
+    P.stroke = function (this: W) { if (log.on && this.canvas === a.canvas && this.globalCompositeOperation === "lighter") log.lines++; return st.apply(this, arguments as W) }
+  }
+  const log = w.__esc2Draw
+  log.glows = 0; log.lines = 0; log.on = true
+  try { a.advance(1000 / 60) } finally { log.on = false }
+  const eff = (el: W) => { let o = 1; for (let q = el; q && q.nodeType === 1; q = q.parentElement) o *= parseFloat(getComputedStyle(q).opacity); return o }
+  const shown = (el: W) => {
+    if (!el || !el.isConnected) return false
+    const r = el.getBoundingClientRect(), cs = getComputedStyle(el)
+    return r.width > 1 && r.height > 1 && cs.visibility !== "hidden" && cs.display !== "none" && eff(el) > 0.05
+  }
+  const txt = (els: W[]) => els.map((e) => (e?.textContent || "").trim().replace(/\s+/g, " ")).filter(Boolean).join(" / ")
+  // THE POINTER'S OWN LABEL IS NOT THE ROLL'S: a node under the mouse is named on the bare map as anywhere (its name, its
+  // seat star, its pair's label). Set aside by `_hover` (the node and its pair's other half), and reported as `pointer`.
+  const hv = a._hover && a._hover.idx >= 0 ? a._hover.idx : -1, hvs = new Set(hv >= 0 ? [hv, a.nodes[hv]?.pi] : [])
+  const own = (b: W) => b.w === "hover" || (b.w === "star" && hvs.has(b.i))
+  const pl = a._lastPairLabel && !(hvs.has(a._lastPairLabel.idx) && !a._lastPairLabel.focused) ? a._lastPairLabel : null
+  return {
+    pointer: hv >= 0 ? a.nodes[hv].t : null,
+    url: location.pathname,
+    center: shown(a.evCenterRef.current) ? txt([a.evcKickerRef.current, a.evcTextRef.current]) : "",
+    ann: shown(a.evRef.current) ? txt([a.evKickerRef.current, a.evTextRef.current]) : "",
+    notice: [...document.querySelectorAll(".ng-challenge-reward")].some(shown),
+    card: shown(a._landEl), film: shown(a._landFilmEl),
+    sections: [...document.querySelectorAll("[data-reader-body] > [data-section-type]")].filter(shown).length,
+    index: shown(document.querySelector(".ng-reader-toc")),
+    hand: [...(a.optionsRef.current as HTMLElement).querySelectorAll("[data-tech]")].filter(shown).length,
+    drawer: !!a.deckShown,
+    names: (a._lastNameBoxes || []).filter((b: W) => !own(b)).map((b: W) => b.w + ":" + (a.nodes[b.i]?.t || "?")),
+    pair: pl ? pl.main : null, rich: a._lastRichLabel ? a._lastRichLabel.name : null,
+    glows: log.glows, lines: log.lines,
+  }
+})
+/** The same frame without waiting for CSS: what a late arrival would put up (a hand, a name, a light, a centre or an
+ *  announcer line whose inline target is shown), read every 500 ms of the game clock. */
+const lateFrame = (page: Page) => page.evaluate(() => {
+  const a = (window as W).__neural, w = window as W, log = w.__esc2Draw
+  log.glows = 0; log.lines = 0; log.on = true
+  try { a.advance(1000 / 60) } finally { log.on = false }
+  const up = (el: W) => !!el && el.style.opacity !== "0" && !!(el.textContent || "").trim()
+  const hv = a._hover && a._hover.idx >= 0 ? a._hover.idx : -1, hvs = new Set(hv >= 0 ? [hv, a.nodes[hv]?.pi] : [])   // as frame()
+  return {
+    url: location.pathname, center: up(a.evCenterRef.current), ann: up(a.evRef.current),
+    hand: [...(a.optionsRef.current as HTMLElement).querySelectorAll("[data-tech]")].filter((e: W) => e.isConnected && getComputedStyle(e).display !== "none" && getComputedStyle(e).visibility !== "hidden").length,
+    names: (a._lastNameBoxes || []).filter((b: W) => b.w !== "hover" && !(b.w === "star" && hvs.has(b.i))).length, glows: log.glows, lines: log.lines,
+  }
+})
+const realWait = (page: Page) => page.waitForTimeout(600)   // the CSS transitions (the announcer's .45 s) end on the wall clock
+
+async function bareMap(page: Page, what: string) {
+  await realWait(page)
+  const s = await frame(page)
+  expect(s.url, `${what}: the address is the map's`).toBe("/")
+  expect({ card: s.card, film: s.film, sections: s.sections, index: s.index, hand: s.hand }, `${what}: no page: no card, film, article section, index or hand`)
+    .toEqual({ card: false, film: false, sections: 0, index: false, hand: 0 })
+  expect(s.center, `${what}: no centre text`).toBe("")
+  expect(s.ann, `${what}: no announcer line`).toBe("")
+  expect(s.notice, `${what}: no notice`).toBe(false)
+  expect(s.drawer, `${what}: no drawer opened`).toBe(false)
+  expect(s.names, `${what}: no node named or marked by the frame`).toEqual([])
+  expect([s.pair, s.rich], `${what}: no selected node's label`).toEqual([null, null])
+  expect(s.glows, `${what}: no light drawn on the map (a lit node, the focus, a ripple, the pulse)`).toBe(0)
+  expect(s.lines, `${what}: no trail, ripple or sweep line drawn`).toBe(0)
+}
+
+const ROLL_BEATS = ["land", "options_dealt", "stakes", "roll_staged", "mc_shown"]
+const beatN = (page: Page) => page.evaluate(() => ((window as W).__neural.beats || []).length)
+const beatsSince = (page: Page, from: number) => page.evaluate((from) => ((window as W).__neural.beats || []).slice(from).map((b: W) => b.beat), from)
+const lastRolls = (page: Page) => page.evaluate(() => ((window as W).__neural._pastRolls || []).length)
+/** The drawn radius of the node you stand on (the camera `draw()` uses, `cam`; never `camTarget`, CLAUDE.md 6.2). */
+const curR = (page: Page) => page.evaluate(() => { const a = (window as W).__neural, n = a.currentPos != null && a.currentPos >= 0 ? a.nodes[a.currentPos] : null; return n ? n.r * a.W / a.cam.vw : null })
+
+/** Points the app's own picker and the hit test agree on: a bare point (no orb within 14 px), another place, a move of the
+ *  hand, the node you stand on. */
+const points = (page: Page) => page.evaluate(() => {
+  const a = (window as W).__neural, rect = a.canvas.getBoundingClientRect(), s = a.W / a.cam.vw, LY = a._LY || ((n: W) => n.y), was = a._hover
+  const P = (n: W) => ({ x: rect.left + a.W / 2 + (n.x - a.cam.cx) * s, y: rect.top + a.H / 2 + (LY(n) - a.cam.cy) * s })
+  const inView = (p: W) => p.x > 24 && p.y > 70 && p.x < innerWidth - 24 && p.y < innerHeight - 24
+  const picks = (p: W) => { a._hover = null; a._updateHover({ type: "pointerup", clientX: p.x, clientY: p.y }); return a._hover && a._hover.idx >= 0 ? a._hover.idx : -1 }
+  const owns = (p: W) => document.elementFromPoint(p.x, p.y) === a.canvas
+  const out: W = { bare: null, place: null, move: null, here: null }
+  try {
+    const cur = a.currentPos != null && a.currentPos >= 0 ? a.nodes[a.currentPos] : null
+    const seat = new Set(cur ? [cur.idx, cur.pi] : []), hand = new Set(a.optionIdxs || [])
+    if (cur) { const p = P(cur); if (inView(p) && owns(p) && seat.has(picks(p))) out.here = { ...p, t: cur.t } }
+    for (const k of hand) { const n = a.nodes[k as number], p = P(n); if (inView(p) && owns(p) && picks(p) === k) { out.move = { ...p, t: n.t }; break } }
+    const c = cur ? P(cur) : { x: innerWidth / 2, y: innerHeight / 2 }
+    const pool = a.nodes.filter((n: W) => n.ty === "positions" && n.rep !== false && !seat.has(n.idx) && !hand.has(n.idx) && a.rsAllows(n))
+      .map((n: W) => ({ n, p: P(n) })).filter((q: W) => inView(q.p) && owns(q.p))
+      .sort((u: W, v: W) => Math.hypot(u.p.x - c.x, u.p.y - c.y) - Math.hypot(v.p.x - c.x, v.p.y - c.y))
+    for (const q of pool) if (picks(q.p) === q.n.idx) { out.place = { ...q.p, t: q.n.t, idx: q.n.idx }; break }
+    outer: for (let fy = 0.3; fy <= 0.8; fy += 0.04) for (let fx = 0.12; fx <= 0.88; fx += 0.04) {
+      const x = innerWidth * fx, y = innerHeight * fy, ring = [[0, 0], [14, 0], [-14, 0], [0, 14], [0, -14]]
+      if (ring.every(([dx, dy]) => owns({ x: x + dx, y: y + dy }) && picks({ x: x + dx, y: y + dy }) < 0)) { out.bare = { x, y }; break outer }
+    }
+  } finally { a._hover = was }
+  return out
+})
+
+/** `points()` with another place in it: when the roll's zoom shows none (Mount's neighbours are off screen or under the
+ *  page), a real wheel on a bare point pulls the camera back a step (a wheel only moves the camera, the roll goes on). */
+async function withPlace(page: Page, j: J) {
+  let pts = await points(page)
+  for (let i = 0; i < 6 && !pts.place; i++) {
+    const at = pts.bare || { x: (await page.evaluate(() => innerWidth)) / 2, y: 120 }
+    await page.mouse.move(at.x, at.y); await page.mouse.wheel(0, 300); await j.advance(150)
+    pts = await points(page)
+  }
+  return pts
+}
+
+/** `points()` with the node you stand on pressable: at 390 the roll's framing can leave its orb under the page, so a real
+ *  drag on a bare point (a drag only moves the camera, the roll goes on) brings it to the middle of the visible map. */
+async function withHere(page: Page, j: J) {
+  let pts = await points(page)
+  for (let i = 0; i < 3 && !pts.here && pts.bare; i++) {
+    const d = await page.evaluate(() => {
+      const a = (window as W).__neural, n = a.nodes[a.currentPos], rect = a.canvas.getBoundingClientRect(), s = a.W / a.cam.vw, R = a._viewRect()
+      const x = rect.left + a.W / 2 + (n.x - a.cam.cx) * s, y = rect.top + a.H / 2 + ((a._LY ? a._LY(n) : n.y) - a.cam.cy) * s
+      return { dx: R.left + R.width / 2 - x, dy: R.top + R.height / 2 - y }
+    })
+    const vp = page.viewportSize()!, b = pts.bare!   // the drag's end kept inside the viewport
+    const k = Math.min(1, 0.9 * Math.min((d.dx > 0 ? vp.width - b.x : b.x) / Math.max(1, Math.abs(d.dx)), (d.dy > 0 ? vp.height - b.y : b.y) / Math.max(1, Math.abs(d.dy))))
+    await page.mouse.move(b.x, b.y); await page.mouse.down()
+    for (let t = 1; t <= 6; t++) await page.mouse.move(b.x + d.dx * k * t / 6, b.y + d.dy * k * t / 6)
+    await page.mouse.up(); await j.advance(50)
+    pts = await points(page)
+  }
+  return pts
+}
+
+// ── THE MOMENTS ───────────────────────────────────────────────────────────────────────────────────────────────────────────
+const rigStart = (page: Page, title: string) => page.evaluate((title) => {
+  const a = (window as W).__neural, m = a.nodes.filter((n: W) => n.ty === "positions" && n.rep && n.t === title)
+  if (m.length !== 1) throw new Error("expected one " + title + ", got " + m.length)
+  a.rigStart(m[0].idx)
+}, title)
+/** the boot's own clock: 0 until its first sized frame starts it (`startTime`) */
+const elapsed = (page: Page) => page.evaluate(() => { const a = (window as W).__neural; return a.startTime == null ? 0 : a.now - a.startTime })
+async function cold(page: Page, j: J) {
+  await j.boot("/")
+  await j.rig("ai-skill", [0.5]); await j.rig("role", [0]); await j.rig("max-moves", [0.5])
+  await rigStart(page, "Mount Top")
+}
+async function afterPick(page: Page, j: J, ms: number) {
+  await cold(page, j)
+  for (let i = 0; i < 40 && !(await page.evaluate(() => (window as W).__neural._camOpen?.pick != null)); i++) await j.advance(50)
+  expect(await page.evaluate(() => (window as W).__neural._camOpen?.pick != null), "premise: the start was picked").toBe(true)
+  if (ms) await j.advance(ms)
+}
+async function yours(page: Page, j: J) { await j.boot("/"); await j.land("Mount Top"); await j.readerLayoutSettled(); await j.advance(100) }
+async function myMove(page: Page, j: J) {
+  await yours(page, j)
+  await j.rig("resolve", [0.999]); await j.rig("outcome", [0.55, 0.5]); await j.rig("opp-finish", [0.99]); await j.rig("opp-pick", [0.0])
+  await j.pick("Gift Wrap")
+}
+const center = (page: Page) => page.evaluate(() => { const a = (window as W).__neural; return a.evCenterRef.current.style.opacity === "0" ? "" : (a.evcKickerRef.current.textContent || "") + " / " + (a.evcTextRef.current.textContent || "") })
+const ann = (page: Page) => page.evaluate(() => { const a = (window as W).__neural; return a.evRef.current.style.opacity === "0" ? "" : (a.evKickerRef.current.textContent || "") + " / " + (a.evTextRef.current.textContent || "") })
+
+type Moment = { name: string; start?: true; files: "nothing" | "dropped" | "Last rolls"; go: (page: Page, j: J) => Promise<void> }
+const START: Moment[] = [
+  { name: "the intro, before the start is picked", start: true, files: "nothing", go: async (page, j) => {
+    await cold(page, j)
+    for (let i = 0; i < 20 && (await elapsed(page)) < 0.6; i++) await j.advance(Math.max(16, Math.round((0.6 - (await elapsed(page))) * 1000)))
+    expect(await elapsed(page), "premise: 0.6 s into the boot's intro").toBeGreaterThanOrEqual(0.6)
+    expect(await page.evaluate(() => (window as W).__neural._camOpen?.pick == null), "premise: nothing picked yet").toBe(true)
+  } },
+  { name: "the pick (Starting the roll, the place just named)", start: true, files: "nothing", go: async (page, j) => {
+    await afterPick(page, j, 50); expect(await center(page), "premise").toMatch(/Starting the roll/)
+  } },
+  { name: "Starting the roll, the camera flying in", start: true, files: "nothing", go: async (page, j) => {
+    await afterPick(page, j, 400); expect(await center(page), "premise").toMatch(/Starting the roll/)
+  } },
+  { name: "the board mounting", start: true, files: "dropped", go: async (page, j) => {
+    await afterPick(page, j, 900); expect(await center(page), "premise").toMatch(/Starting the roll/)
+  } },
+  { name: "the hand dealt under the kicker", start: true, files: "dropped", go: async (page, j) => {
+    await afterPick(page, j, 1300); expect(await center(page), "premise").toMatch(/Starting the roll/)
+    expect((await frame(page)).hand, "premise: the hand is dealt").toBeGreaterThan(0)
+  } },
+  { name: "the hand-over to the canvas label", start: true, files: "dropped", go: async (page, j) => { await afterPick(page, j, 1750) } },
+]
+const ROLL: Moment[] = [
+  { name: "your turn", files: "dropped", go: async (page, j) => {
+    await yours(page, j); expect((await frame(page)).hand, "premise: your hand").toBeGreaterThan(0)
+  } },
+  { name: "between turns (your move travelling)", files: "Last rolls", go: async (page, j) => {
+    await myMove(page, j); await j.advance(250)
+    expect(await page.evaluate(() => { const a = (window as W).__neural; return a.activeMove?.verb === "Attacking" && !!a.pulse && !a.pulse.done }), "premise: your move in flight").toBe(true)
+  } },
+  { name: "his turn", files: "Last rolls", go: async (page, j) => {
+    await myMove(page, j)
+    for (let i = 0; i < 80; i++) { await j.advance(100); if (/Opponent goes for/.test(await ann(page))) break }
+    expect(await ann(page), "premise: his move announced").toMatch(/Opponent goes for/)
+  } },
+  { name: "the end screen's verdict", files: "Last rolls", go: async (page, j) => {
+    await yours(page, j); await page.evaluate(() => (window as W).__neural.endRound("win", "Armbar")); await j.advance(700)
+    expect(await center(page), "premise: the verdict").toMatch(/You finished it/)
+  } },
+  { name: "the end screen's countdown", files: "Last rolls", go: async (page, j) => {
+    await yours(page, j); await page.evaluate(() => (window as W).__neural.endRound("win", "Armbar")); await j.advance(4300)
+    expect(await ann(page), "premise: the countdown").toMatch(/New roll in/)
+  } },
+  { name: "Restarting the roll", files: "nothing", go: async (page, j) => {
+    await yours(page, j); await page.evaluate(() => (window as W).__neural.endRound("reset"))
+    const r0 = await page.evaluate(() => (window as W).__neural._rollsBegun)
+    for (let i = 0; i < 120 && !(await page.evaluate((r0) => (window as W).__neural._rollsBegun > r0, r0)); i++) await j.advance(100)
+    await j.advance(300)
+    expect(await center(page), "premise").toMatch(/Restarting the roll/)
+  } },
+]
+
+async function press(page: Page, touch: boolean, p: { x: number; y: number }) {
+  if (touch) await page.touchscreen.tap(p.x, p.y); else await page.mouse.click(p.x, p.y)
+}
+
+/** Pressed once, the bare map at once and for 6 s: nothing arrives late, no roll begins, the start node never grows. */
+async function leaves(page: Page, j: J, m: Moment, input: () => Promise<void>, what: string) {
+  const b0 = await beatN(page), rows0 = await lastRolls(page), r0 = await curR(page)
+  await input()
+  await j.advance(100)
+  const r1 = await curR(page)
+  await bareMap(page, `${what}, +0.1 s`)
+  const late: string[] = [], radii: number[] = r1 == null ? [] : [r1]
+  for (let t = 500; t <= 6000; t += 500) {
+    await j.advance(500)
+    const s = await lateFrame(page)
+    if (s.url !== "/" || s.center || s.ann || s.hand || s.names || s.glows || s.lines) late.push(`+${t / 1000} s: ${JSON.stringify(s)}`)
+    if (t <= 2000) { const r = await curR(page); if (r != null) radii.push(r) }
+  }
+  expect(late, `${what}: nothing arrives late`).toEqual([])
+  await bareMap(page, `${what}, +6 s`)
+  const beats = await beatsSince(page, b0)
+  expect(beats.filter((b) => ROLL_BEATS.includes(b)), `${what}: no roll begins after the press`).toEqual([])
+  if (m.start && r0 != null) expect(Math.max(...radii), `${what}: the start node's drawn radius never grows after the press (${r0.toFixed(1)} px at it)`).toBeLessThanOrEqual(r0 * 1.02)
+  // stored as today (claim 6)
+  const filed = beats.filter((b) => b === "roll_archived" || b === "roll_discarded")
+  if (m.files === "nothing") expect(filed, `${what}: a roll never landed files nothing`).toEqual([])
+  if (m.files === "dropped") expect(filed, `${what}: a roll landed and never played is dropped, as today`).toEqual(["roll_discarded"])
+  if (m.files === "Last rolls") expect(filed, `${what}: a roll played joins Last rolls, as today`).toEqual(["roll_archived"])
+  expect(await lastRolls(page), `${what}: Last rolls' rows`).toBe(rows0 + (m.files === "Last rolls" ? 1 : 0))
+}
+
+for (const v of VIEWS) test.describe(v.name, () => {
+  test.use(v.touch ? { viewport: v.viewport, hasTouch: true, isMobile: true } : { viewport: v.viewport })
+
+  // claims 1, 2 and 6: Esc and the bare map, every moment
+  for (const m of [...START, ...ROLL]) for (const input of ["Esc", "a press on the bare map"] as const) {
+    test(`${input} at ${m.name} leaves the bare map, and nothing arrives late`, async ({ page }) => {
+      const j = journey(page)
+      await m.go(page, j)
+      const pts = await points(page)
+      if (input === "a press on the bare map") expect(pts.bare, "a bare point of the map").not.toBeNull()
+      await leaves(page, j, m, () => input === "Esc" ? page.keyboard.press("Escape") : press(page, v.touch, pts.bare!), `${input} at ${m.name}`)
+    })
+  }
+
+  // claim 3: a node, during a roll
+  const NODE_AT = [START[2], ROLL[0], ROLL[2], ROLL[3]]
+  for (const m of NODE_AT) for (const which of ["place", "move", "here"] as const) {
+    if (which !== "place" && m !== ROLL[0]) continue
+    const label = { place: "another place", move: "a move of your hand", here: "the node you stand on" }[which]
+    test(`a press on ${label} at ${m.name} leaves the bare map`, async ({ page }) => {
+      const j = journey(page)
+      await m.go(page, j)
+      const pts = which === "place" ? await withPlace(page, j) : which === "here" ? await withHere(page, j) : await points(page)
+      expect(pts[which], `${label} on screen, pressable`).not.toBeNull()
+      await leaves(page, j, m, () => press(page, v.touch, pts[which]), `a press on ${label} (${pts[which].t}) at ${m.name}`)
+    })
+  }
+
+  test(`${v.touch ? "a pinch" : "a drag"} on your turn only moves the camera: the roll goes on`, async ({ page }) => {
+    const j = journey(page)
+    await yours(page, j)
+    const pts = await points(page)
+    expect(pts.bare, "a bare point to start from").not.toBeNull()
+    const cam0 = await page.evaluate(() => { const a = (window as W).__neural; return { cx: a.cam.cx, vw: a.cam.vw } })
+    const { x, y } = pts.bare!
+    if (v.touch) {
+      const cdp = await page.context().newCDPSession(page)
+      await cdp.send("Input.dispatchTouchEvent", { type: "touchStart", touchPoints: [{ x: x - 30, y, id: 1 }, { x: x + 30, y, id: 2 }] })
+      for (let k = 1; k <= 6; k++) await cdp.send("Input.dispatchTouchEvent", { type: "touchMove", touchPoints: [{ x: x - 30 - k * 12, y, id: 1 }, { x: x + 30 + k * 12, y, id: 2 }] })
+      await cdp.send("Input.dispatchTouchEvent", { type: "touchEnd", touchPoints: [] })
+      await cdp.detach()
+    } else { await page.mouse.move(x, y); await page.mouse.down(); for (let k = 1; k <= 8; k++) await page.mouse.move(x + k * 10, y - k * 6); await page.mouse.up() }
+    await j.advance(100); await realWait(page)
+    const s = await frame(page), cam1 = await page.evaluate(() => { const a = (window as W).__neural; return { cx: a.cam.cx, vw: a.cam.vw } })
+    expect(v.touch ? Math.abs(cam1.vw - cam0.vw) : Math.abs(cam1.cx - cam0.cx), "the camera moved").toBeGreaterThan(1)
+    expect(s.url, "the roll's address stays").toMatch(/^\/Positions\/Mount\//)
+    expect(s.hand, "the hand stays").toBeGreaterThan(0)
+  })
+
+  test("a place's board held before its first move is not a roll: one press on another place stages it", async ({ page }) => {
+    const j = journey(page)
+    await j.boot("/Positions/Mount/Top")
+    await expect.poll(async () => { await j.advance(200); return page.evaluate(() => (window as W).__neural._reader?.root?.dataset.readerReady) },
+      { message: "premise: the URL's page is read", timeout: 20_000 }).toBe("true")
+    await j.readerLayoutSettled()
+    expect(await page.evaluate(() => { const a = (window as W).__neural; return a.paused && !a._played && !a._roam }), "premise: the URL's board, held, not played").toBe(true)
+    const pts = await withPlace(page, j)
+    expect(pts.place, "another place on screen").not.toBeNull()
+    await press(page, v.touch, pts.place)
+    await j.advance(3000)
+    expect(await page.evaluate(() => { const a = (window as W).__neural; return a.nodes[a.currentPos].pairId === a.nodes[a._staged].pairId && a._staged != null }), `${pts.place.t} is staged`).toBe(true)
+    expect((await frame(page)).url, "the address is the pressed place's").not.toBe("/")
+  })
+
+  // claim 4: no toast, none lost
+  test("a notice up on your turn goes with the Esc, and the next roll shows it", async ({ page }) => {
+    const j = journey(page)
+    await yours(page, j)
+    await page.evaluate(() => (window as W).__neural.queueChallengeReward("patch", "white-foundations"))
+    await j.advance(300)
+    await expect(page.locator(".ng-challenge-reward"), "premise: the notice is up").toBeVisible({ timeout: 3000 })
+    await page.keyboard.press("Escape")
+    await j.advance(100)
+    await bareMap(page, "Esc with a notice up, +0.1 s")
+    await j.advance(6000)
+    await bareMap(page, "Esc with a notice up, +6 s")
+    const pts = await points(page)
+    expect(pts.place, "a place on the bare map").not.toBeNull()
+    await press(page, v.touch, pts.place)
+    await j.advance(1500)
+    await expect(page.locator(".ng-challenge-reward"), "the next roll shows the notice, nothing lost").toBeVisible({ timeout: 3000 })
+  })
+  test("a notice held by his turn is not shown by the close, and the next roll shows it", async ({ page }) => {
+    const j = journey(page)
+    await myMove(page, j)
+    let raised = false
+    for (let i = 0; i < 80 && !raised; i++) {
+      await j.advance(100)
+      if (await page.evaluate(() => (window as W).__neural.activeMove?.verb === "Defending")) { raised = true; await page.evaluate(() => (window as W).__neural.queueChallengeReward("patch", "white-foundations")) }
+    }
+    expect(raised, "premise: a notice raised during his turn").toBe(true)
+    await j.advance(100)
+    expect((await frame(page)).notice, "premise: held by his turn").toBe(false)
+    const pts = await points(page)
+    expect(pts.bare, "a bare point").not.toBeNull()
+    await press(page, v.touch, pts.bare!)
+    for (const t of [100, 1000, 6000]) { await j.advance(t === 100 ? 100 : t === 1000 ? 900 : 5000); await bareMap(page, `the close on his turn with a notice held, +${t / 1000} s`) }
+    const p2 = await points(page)
+    expect(p2.place, "a place on the bare map").not.toBeNull()
+    await press(page, v.touch, p2.place)
+    await j.advance(1500)
+    await expect(page.locator(".ng-challenge-reward"), "the next roll shows the notice, nothing lost").toBeVisible({ timeout: 3000 })
+  })
+
+  // claim 5: the way back
+  test("after leaving at the end screen, one press on a place on the bare map starts a roll there", async ({ page }) => {
+    const j = journey(page)
+    await ROLL[3].go(page, j)
+    const pts = await points(page)
+    expect(pts.place, "a place").not.toBeNull()
+    await press(page, v.touch, pts.place)
+    await j.advance(100)
+    await bareMap(page, "the end screen's press")
+    await j.advance(2000)
+    const p2 = await points(page)
+    expect(p2.place, "a place on the bare map").not.toBeNull()
+    const b0 = await beatN(page)
+    await press(page, v.touch, p2.place)
+    await j.advance(3000); await realWait(page)
+    const s = await frame(page)
+    expect(await beatsSince(page, b0), "a roll is staged there").toContain("roll_staged")
+    expect(s.url, `the address is ${p2.place.t}'s`).not.toBe("/")
+    expect(s.hand, "the hand is dealt").toBeGreaterThan(0)
+  })
+})
+
+// RED-PROOF (v1.359.0; each one replacement in neural/src, rebuilt into the served bundle under the build lock, this file run,
+// the source restored and rebuilt after): filled in by the mutant run.

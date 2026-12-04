@@ -148,55 +148,75 @@ test('a saved list item starts a fresh journey before its defender link', async 
 
 // STALE SPEC (PR 305, owner D-307): clicking the caught defender orb manually restages a calm journey.
 // Repin the curated one-clip defender reel; retain every navigation/pressure assertion.
-test('clicking the caught defender orb manually restages a calm journey', async ({ page }) => {
+// ESC2 (v1.359.0, ruling a on the owner's "if I click the graph, it exits it with no trace"): a press on a node DURING A ROLL
+// leaves it for the bare map, the node you stand on included (one of the three one-press paths the ruling names as lost). So
+// the click on the caught orb now LEAVES the catch with no trace (free roam, nothing selected, the address the map's, no
+// pressure, no vignette), and the restage is a SECOND click on the same orb from the bare map, which `calm` judges exactly as
+// it judged the one click before. Renamed from 'clicking the caught defender orb manually restages a calm journey'.
+test('clicking the caught defender orb leaves the catch, and a second click on it restages a calm journey', async ({ page }) => {
   const { j, previous } = await caught(page)
   await j.advance(4000)
-  const locate = () => page.evaluate(() => {
-    const a = (window as any).__neural, n = a.nodes[a.currentPos], r = a.canvas.getBoundingClientRect(), s = a.W / a.cam.vw
+  const idx = await page.evaluate(() => (window as any).__neural.currentPos)
+  const locate = () => page.evaluate((idx) => {
+    const a = (window as any).__neural, n = a.nodes[idx], r = a.canvas.getBoundingClientRect(), s = a.W / a.cam.vw
     const x = r.left + a.W / 2 + (n.x - a.cam.cx) * s, y = r.top + a.H / 2 + (a._LY(n) - a.cam.cy) * s
     return { x, y, idx: n.idx, split: a._lodK, exposed: document.elementFromPoint(x, y) === a.canvas, cover: document.elementFromPoint(x, y)?.className }
-  })
-  let hit = await locate()
-  // The catch frames all escape destinations; pan the actual map if its node
-  // lies behind the reading column. This is a gesture, never a camera assignment.
-  for (let i = 0; (!hit.exposed || hit.split < .95) && i < 16; i++) {
-    if (hit.exposed) {
-      // At catch overview zoom the pair is one site. Zoom into the actual orb
-      // until the defender is separately drawn and therefore separately pickable.
-      await page.mouse.move(hit.x, hit.y)
-      await page.mouse.wheel(0, -400)
-      await page.waitForTimeout(70)
-    } else {
-      // The right gutter is now occupied by the fixed TOC. Find an exposed
-      // point in the actual left gutter and a native drag whose endpoints are
-      // both canvas, instead of panning toward the former right-side target.
-      const drag = await page.evaluate(hit => {
-        const a = (window as any).__neural, canvas = a.canvas;
-        const edges = [a._reader.articleEl, a._reader.contents, a._landEl, a._landFilmEl]
-          .filter(el => el && el.offsetHeight && getComputedStyle(el).visibility !== 'hidden')
-          .map(el => el.getBoundingClientRect()).filter(r => r.left > 0 && r.top < 330 && r.bottom > 330);
-        const edge = Math.min(a.W / 2, ...edges.map(r => r.left));
-        const goal = [edge / 2, edge / 3, edge * .75].find(x => document.elementFromPoint(x, 330) === canvas);
-        if (goal == null) return null;
-        const dx = Math.max(-180, Math.min(180, goal - hit.x)), dy = Math.max(-100, Math.min(100, 330 - hit.y));
-        for (const x of [edge - 20, 20, edge / 2]) for (const y of [120, 220, 400]) {
-          if (document.elementFromPoint(x, y) === canvas && document.elementFromPoint(x + dx, y + dy) === canvas) return { x, y, dx, dy };
-        }
-        return null;
-      }, hit)
-      expect(drag, 'a native pan has exposed canvas at both ends').toBeTruthy()
-      await page.mouse.move(drag!.x, drag!.y)
-      await page.mouse.down()
-      await page.mouse.move(drag!.x + drag!.dx, drag!.y + drag!.dy, { steps: 8 })
-      await page.mouse.up()
+  }, idx)
+  // the orb, drawn apart from its pair and exposed: a real wheel and a real pan, never a camera assignment
+  const reach = async (tries: number) => {
+    let hit = await locate()
+    // The catch frames all escape destinations; pan the actual map if its node
+    // lies behind the reading column. This is a gesture, never a camera assignment.
+    for (let i = 0; (!hit.exposed || hit.split < .95) && i < tries; i++) {
+      if (hit.exposed) {
+        // At catch overview zoom the pair is one site. Zoom into the actual orb
+        // until the defender is separately drawn and therefore separately pickable.
+        await page.mouse.move(hit.x, hit.y)
+        await page.mouse.wheel(0, -400)
+        await page.waitForTimeout(70)
+      } else {
+        // The right gutter is now occupied by the fixed TOC. Find an exposed
+        // point in the actual left gutter and a native drag whose endpoints are
+        // both canvas, instead of panning toward the former right-side target.
+        const drag = await page.evaluate(hit => {
+          const a = (window as any).__neural, canvas = a.canvas;
+          const edges = [a._reader.articleEl, a._reader.contents, a._landEl, a._landFilmEl]
+            .filter(el => el && el.offsetHeight && getComputedStyle(el).visibility !== 'hidden')
+            .map(el => el.getBoundingClientRect()).filter(r => r.left > 0 && r.top < 330 && r.bottom > 330);
+          const edge = Math.min(a.W / 2, ...edges.map(r => r.left));
+          const goal = [edge / 2, edge / 3, edge * .75].find(x => document.elementFromPoint(x, 330) === canvas);
+          if (goal == null) return null;
+          const dx = Math.max(-180, Math.min(180, goal - hit.x)), dy = Math.max(-100, Math.min(100, 330 - hit.y));
+          for (const x of [edge - 20, 20, edge / 2]) for (const y of [120, 220, 400]) {
+            if (document.elementFromPoint(x, y) === canvas && document.elementFromPoint(x + dx, y + dy) === canvas) return { x, y, dx, dy };
+          }
+          return null;
+        }, hit)
+        expect(drag, 'a native pan has exposed canvas at both ends').toBeTruthy()
+        await page.mouse.move(drag!.x, drag!.y)
+        await page.mouse.down()
+        await page.mouse.move(drag!.x + drag!.dx, drag!.y + drag!.dy, { steps: 8 })
+        await page.mouse.up()
+      }
+      await j.advance(100)
+      hit = await locate()
     }
-    await j.advance(100)
-    hit = await locate()
+    expect(hit.exposed, JSON.stringify(hit)).toBe(true)
+    expect(hit.split).toBeGreaterThanOrEqual(.95)
+    await page.mouse.move(hit.x, hit.y)
+    expect(await page.evaluate(() => (window as any).__neural._hover?.idx), 'the app hit-tests the drawn defender').toBe(hit.idx)
+    return hit
   }
-  expect(hit.exposed, JSON.stringify(hit)).toBe(true)
-  expect(hit.split).toBeGreaterThanOrEqual(.95)
-  await page.mouse.move(hit.x, hit.y)
-  expect(await page.evaluate(() => (window as any).__neural._hover?.idx), 'the app hit-tests the drawn defender').toBe(hit.idx)
+  let hit = await reach(16)
+  await page.mouse.click(hit.x, hit.y)
+  await j.advance(3000)
+  expect(await page.evaluate(() => {
+    const a = (window as any).__neural
+    return { roam: !!a._roam, focus: a.focusIdx, url: location.pathname, pressure: !!a._defensePressure, vignette: !!a._vignetteEl }
+  }), 'the click on the caught orb left the catch for the bare map, with no trace of it')
+    .toEqual({ roam: true, focus: -1, url: '/', pressure: false, vignette: false })
+  // the way back: the camera pulled back to the whole map, so the orb is reached again the same way (more wheel steps)
+  hit = await reach(40)
   await page.mouse.click(hit.x, hit.y)
   await calm(page, previous)
 })

@@ -414,8 +414,25 @@ const pressablePlace = (page: Page) => page.evaluate(() => {
   } finally { a._hover = was }
 })
 const tap = (page: Page, touch: boolean, x: number, y: number) => touch ? page.touchscreen.tap(x, y) : page.mouse.click(x, y)
-/** Press a place on the map the way a player does, and wait for its page. */
-async function pressPlace(page: Page, j: ReturnType<typeof journey>, touch = false) {
+/** ESC2 (v1.359.0, the orchestrator's ruling a on the owner's "if I click the graph, it exits it with no trace"): DURING A
+ *  ROLL a press on the map, on a node too, leaves the roll for the bare map, so a place pressed mid-roll takes two presses
+ *  (the first lost one-press path the ruling names): this press, asserted to leave (free roam, the address the map's, the
+ *  page put away), then the camera's pull-back to the whole map. A board held before its first move, or a page opened on
+ *  purpose, is not a roll: there one press still stages. Until v1.359.0 the callers below pressed once mid-roll. */
+async function leaveByPress(page: Page, j: ReturnType<typeof journey>, touch: boolean, x: number, y: number, what: string) {
+  await tap(page, touch, x, y)
+  await j.advance(300)
+  expect(await page.evaluate(() => { const a = (window as W).__neural; return { roam: !!a._roam, url: location.pathname, shown: a._shownNode() } }),
+    `${what} during the roll leaves it for the bare map`).toEqual({ roam: true, url: "/", shown: null })
+  await j.advance(3000)   // the pull-back to the whole map
+}
+/** Press a place on the map the way a player does, and wait for its page; mid-roll, the first press leaves (above). */
+async function pressPlace(page: Page, j: ReturnType<typeof journey>, touch = false, midRoll = false) {
+  if (midRoll) {
+    const first = await pressablePlace(page)
+    expect(first, "premise: a place of another site is pressable on the map").not.toBeNull()
+    await leaveByPress(page, j, touch, first!.x, first!.y, "a press on a place")
+  }
   const at = await pressablePlace(page)
   expect(at, "premise: a place of another site is pressable on the map").not.toBeNull()
   await tap(page, touch, at!.x, at!.y)
@@ -527,10 +544,17 @@ test("a page a roll landed on is free for the rest of the month: its other side,
   await seed(page, fakes(30))
   const landed = await rollToNewPosition(page, j), site = siteOf(landed)
   expect((await month(page))!.f, "premise: the landing's site is in the month's free list").toEqual([site])
-  // ITS OTHER SIDE, pressed on the map (at 1440 the pair's two orbs are told apart)
+  // ITS OTHER SIDE, pressed on the map (at 1440 the pair's two orbs are told apart). Mid-roll that press leaves the roll
+  // (ESC2, `leaveByPress`); the other side is then pressed on the bare map, its pair brought apart again by a real wheel
   const other = await page.evaluate(() => { const a = (window as W).__neural; return a.nodes[a.currentPos].pi as number })
-  const at = await nodePoint(page, other)
-  expect(at.ok, `premise: the other side's orb is pressable ${JSON.stringify(at)}`).toBe(true)
+  const at0 = await nodePoint(page, other)
+  expect(at0.ok, `premise: the other side's orb is pressable ${JSON.stringify(at0)}`).toBe(true)
+  await leaveByPress(page, j, false, at0.x, at0.y, "a press on the other side")
+  // (the whole map draws a pair as one site, where a press takes its first half: wheeled in until the two are drawn apart)
+  const apart = () => page.evaluate(() => (window as W).__neural._lodK >= 0.95)
+  let at = await nodePoint(page, other)
+  for (let i = 0; i < 30 && !(at.ok && await apart()); i++) { await page.mouse.move(at.x, at.y); await page.mouse.wheel(0, -200); await j.advance(100); at = await nodePoint(page, other) }
+  expect(at.ok && await apart(), `premise, on the bare map: the other side's orb is drawn apart and pressable ${JSON.stringify(at)}`).toBe(true)
   await page.mouse.click(at.x, at.y)
   await expect.poll(async () => { await j.advance(100); const s = await shown(page); return s.ready === "true" && s.path !== landed ? siteOf(s.path) : null },
     { timeout: 30_000, message: "the press opens the other side of the landed place" }).toBe(site)
@@ -568,7 +592,7 @@ async function keepPlayingKeepsTheQuestion(page: Page, touch: boolean) {
   await j.boot("/?meter=on")
   await landMountTop(page, j)
   await seed(page, fakes(30))
-  await pressPlace(page, j, touch)
+  await pressPlace(page, j, touch, true)   // mid-roll: the first press leaves, the second stages (ESC2)
   expect((await shown(page)).wall, "premise: the map tap's page is walled").toBe(true)
   await expect.poll(async () => { await j.advance(100); return (await question(page)).asked }, { message: "premise: the landing asks its question" }).toBe(true)
   const before = await question(page)

@@ -124,8 +124,13 @@ test("BOTH opponent branches use the same verb — a submission attempt is not y
  * `_tickDecision` stamps `_evCountdown = d` when it writes the line, any other `setEvent` clears
  * the stamp (so "Time's up" is untouched — it reaches `setEvent` too), and `clearOptions` drops
  * the line if the stamp is still standing when the hand is torn down.
+ *
+ * ESC2 (v1.359.0): the owner's press on another node amid the countdown now LEAVES the roll for the
+ * bare map instead of staging that node (ruling a: "if I click the graph, it exits it with no
+ * trace"), so this test was renamed from "...does not survive staging another node" and its
+ * staging premise became the leave's. Every assertion on the line, the window and the stamp stands.
  */
-test("a Decide countdown does not survive staging another node", async ({ page }) => {
+test("a Decide countdown does not survive a press on another node", async ({ page }) => {
   const j = journey(page);
   await j.boot("/");
   // THE START IS RIGGED (v1.198.2, §6.3). Left to `rng("start-pos")` this journey opened somewhere
@@ -215,12 +220,19 @@ test("a Decide countdown does not survive staging another node", async ({ page }
     .toEqual({ hit:target!.idx, from:target!.from, exposed:true,
       hot:true, kicker:"Answer", opacity:"1" });
   await page.mouse.click(target!.sx, target!.sy);
-  const staged = await page.evaluate(() => {
+  // ESC2 (v1.359.0, the orchestrator's ruling a on the owner's "if I click the graph, it exits it with no trace"): a press on
+  // a node DURING A ROLL leaves the roll for the bare map; until then it staged the node pressed, and this test asserted that
+  // staging ({ current, focus, staged } = the node). The owner's complaint is the same, and so is every assertion after this
+  // one: the sentence must not outlive its hand, whichever way the hand ends. The leave reaches `clearOptions` (in
+  // `_enterRoam`), which releases the stamped line as staging did; `_bareMap` then hides the announcer outright, so a mutant of
+  // `clearOptions`' stamp alone no longer turns this test red (the bare map covers it). Staging another node one press away,
+  // from the bare map, is restart-notice.spec.ts claim 2 and esc-leaves-roll.spec.ts.
+  const left = await page.evaluate(() => {
     const a: any = (window as any).__neural;
-    return { current:a.currentPos, focus:a.focusIdx, staged:a._staged, paused:!!a.paused };
+    return { roam:!!a._roam, focus:a.focusIdx, paused:!!a.paused };
   });
-  expect(staged, "the real click admitted staging at the selected position")
-    .toEqual({ current:target!.idx, focus:target!.idx, staged:target!.idx, paused:true });
+  expect(left, "the real click amid the countdown left the round: free roam, nothing selected, the game stopped")
+    .toEqual({ roam:true, focus:-1, paused:true });
   await j.advance(1500);
 
   const after = await page.evaluate(() => {
@@ -246,7 +258,7 @@ test("a Decide countdown does not survive staging another node", async ({ page }
     orphaned,
     `the stuck countdown is gone (opacity ${after.opacity}, kicker "${after.kicker}")`,
   ).toBe(false);
-  expect(after.paused, "the game is paused, as the owner observed").toBe(true);
+  expect(after.paused, "the game is stopped, as the owner observed (free roam now, a staged board until v1.359.0)").toBe(true);
   // v1.133.0: the window belongs to the QUESTION — after staging it is either a fresh window or
   // not yet armed; a drained orphan is the bug. v1.134.0 sharpened "fresh": the clock never
   // pauses ("that's our test to the user", owner), so the staged question's window is already

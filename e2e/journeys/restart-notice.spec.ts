@@ -28,9 +28,13 @@ import { journey } from "../dsl"
  *     article's computed visibility is hidden and no sampled point of its box is the article's. A wheel (1440) or a swipe (390)
  *     where the article was does not pause the clock: the new roll starts on time. The reader comes back with the new roll, at the
  *     scroll position it had when the round ended.
- *  2. A node pressed while the verdict is up, and while the countdown is up: the press stages it and it is framed CLOSE (its drawn
- *     radius at least doubles, its centre on the screen, still so 4 s later); the verdict and the countdown line are gone; the
- *     reader is back where it was.
+ *  2. A node pressed while the verdict is up, and while the countdown is up, LEAVES the round for the bare map (ESC2, v1.359.0:
+ *     the owner's "if I click the graph, it exits it with no trace", the orchestrator's ruling a): nothing is selected, the
+ *     verdict and the countdown line are gone, the article is put away, and no roll starts (free roam holds, 4 s later). The
+ *     way back is a SECOND press, on a place on the bare map: it stages it framed CLOSE (its drawn radius at least doubles, its
+ *     centre on the screen, still so 4 s later) with its article, and no roll restarts behind it. Until v1.359.0 the first press
+ *     staged the node (the end screen's one-press path, retired by the ruling and named in its PR); its "the reader is back
+ *     where it was" went with it, since the page it measured is now closed by that press.
  *  3. A background tap while the verdict is up (free roam): the verdict and the countdown line are gone with the round.
  *  4. Reduced motion (no breath out to hand the board to): the board comes back when the new roll starts, and its "Restarting the
  *     roll" is over it, never under (the notice's z 7 in the wrap).
@@ -276,10 +280,9 @@ for (const v of VIEWS) test.describe(v.name, () => {
   })
 
   for (const [ms, phase] of [[700, "the verdict"], [4300, "the countdown"]] as const) {
-    test(`a node pressed while ${phase} is up is framed close, and the round's end is over`, async ({ page }) => {
+    test(`a node pressed while ${phase} is up leaves the round for the bare map, and a second press on a place stages it framed close`, async ({ page }) => {
       const j = journey(page)
       await landed(page, j)
-      const before = await articleOf(page)
       const t0 = await endRound(page)
       await at(j, page, t0, ms)
       const s0 = await state(page)
@@ -289,16 +292,26 @@ for (const v of VIEWS) test.describe(v.name, () => {
       if (v.touch) await page.touchscreen.tap(hit.x, hit.y); else await page.mouse.click(hit.x, hit.y)
       await j.advance(3000); await page.evaluate(() => document.body.getBoundingClientRect().top)
       const f1 = await framed(page, hit.idx), s1 = await state(page)
-      expect(f1.focus, `the press staged ${hit.t}`).toBe(hit.idx)
-      expect(f1.r, `${hit.t} is framed close: its drawn radius ${f1.r.toFixed(1)} px against ${hit.r.toFixed(1)} px at the press`).toBeGreaterThan(hit.r * 2)
-      expect(f1.x > 0 && f1.x < f1.W && f1.y > 0 && f1.y < f1.H, `${hit.t}'s centre is on the screen (${f1.x.toFixed(0)}, ${f1.y.toFixed(0)})`).toBe(true)
+      expect(await page.evaluate(() => !!(window as W).__neural._roam), `the press on ${hit.t} left the round (free roam)`).toBe(true)
+      expect(f1.focus, "nothing is selected").toBe(-1)
       expect(s1.verdict, "the verdict is gone").toBe(false)
       expect(s1.countdown, "no countdown line: no roll is coming").toBe(false)
-      await expect.poll(async () => { await j.advance(50); return (await articleOf(page)).vis }, { message: "the reader is given back" }).toBe("visible")
-      expect((await articleOf(page)).scroll, "the reader is where it was").toBe(before.scroll)
+      expect((await articleOf(page)).owned, "the article is put away: no point of its box is its own").toBe(0)
       await j.advance(4000)
-      const f2 = await framed(page, hit.idx)
-      expect(f2.r, `${hit.t} stays framed close (${f2.r.toFixed(1)} px)`).toBeGreaterThan(f1.r * 0.8)
+      expect((await state(page)).rolls, "free roam holds: no roll restarts").toBe(s0.rolls)
+      // the way back: a second press, on a place on the bare map
+      const hit2 = await nearOrb(page)
+      expect(hit2.idx, `a pressable position orb on the bare map (${hit2.offered} on screen)`).toBeGreaterThanOrEqual(0)
+      if (v.touch) await page.touchscreen.tap(hit2.x, hit2.y); else await page.mouse.click(hit2.x, hit2.y)
+      await j.advance(3000); await page.evaluate(() => document.body.getBoundingClientRect().top)
+      const f2 = await framed(page, hit2.idx)
+      expect(f2.focus, `the second press staged ${hit2.t}`).toBe(hit2.idx)
+      expect(f2.r, `${hit2.t} is framed close: its drawn radius ${f2.r.toFixed(1)} px against ${hit2.r.toFixed(1)} px at the press`).toBeGreaterThan(hit2.r * 2)
+      expect(f2.x > 0 && f2.x < f2.W && f2.y > 0 && f2.y < f2.H, `${hit2.t}'s centre is on the screen (${f2.x.toFixed(0)}, ${f2.y.toFixed(0)})`).toBe(true)
+      await expect.poll(async () => { await j.advance(50); return (await articleOf(page)).vis }, { message: "its article is shown" }).toBe("visible")
+      await j.advance(4000)
+      const f3 = await framed(page, hit2.idx)
+      expect(f3.r, `${hit2.t} stays framed close (${f3.r.toFixed(1)} px)`).toBeGreaterThan(f2.r * 0.8)
       expect((await state(page)).rolls, "no roll restarted behind the staged board").toBe(s0.rolls)
     })
   }

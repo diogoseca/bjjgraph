@@ -14435,7 +14435,9 @@ class Component extends DCLogic {
    *  · THE CENTRE AND THE ANNOUNCER (`.ng-evtoast`, the app's toast): the kicker, a verdict, the opponent's sentence, "New
    *    roll in Ns…". Hidden, and no countdown stamp left for a later write to honour.
    *  · THE ROLL'S MARKS ON THE MAP: each node's light (`flare`: the landing's ripple to the dealt moves, the trail, the
-   *    victory cascade; drawn and named for 3.2 s), the ripple, the comet trail, the pulse, the landing's settle.
+   *    victory cascade; drawn and named for 3.2 s), the ripple, the comet trail, the pulse, the landing's settle, and the
+   *    opponent's chain (OPP1, `_chain`): `clearTimers` ends it (`_chainEnd`: the lease, the article, the notice), but an
+   *    ended chain fades over NG_CHAIN.out, so on his turn the close left his places named and lit 0.6 s more (the journey).
    *  · A NOTICE (`showNextChallengeReward`, the reward card): one up goes back to the front of its queue, and the queue is
    *    HELD (`_rewardBare`), so neither the card nor a release the close queued (`clearTimers`' `_rewardAfter`, `_chainEnd`)
    *    shows one on the bare map. Its LIFTERS: a roll beginning (`startRoll`, `rollFromPosition`: `_noticesBack`) and a
@@ -14451,6 +14453,7 @@ class Component extends DCLogic {
     if (this.evRef.current) this.evRef.current.style.opacity = "0";
     for (const n of this.nodes || []) n.lit = -99;   // as ingest leaves a node no light has touched
     this.ripples = []; this.trail = []; this.pulse = null; this.activeMove = null; this._settleT = null;
+    this._chain = null;   // already ended by `clearTimers` (`_chainEnd`); only its fade is left, and none is
     this._rewardBare = true;
     this.holdChallengeReward?.();
   }
