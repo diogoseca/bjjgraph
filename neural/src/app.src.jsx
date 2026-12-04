@@ -10325,7 +10325,8 @@ class Component extends DCLogic {
     const frame = this._giMode === "nogi" ? "nogi" : "gi";
     // set BEFORE rollFromPosition: clearEngagement runs inside it and deliberately leaves
     // _beltTest alone (see the note there). startRoll (manual reset) cancels it cleanly —
-    // no attempt is burned by bailing out.
+    // no attempt is burned by bailing out. `was`: a capstone already live, given back if this start is refused (below).
+    const was = this._beltTest;
     this._beltTest = {
       beltId: beltId,
       names: ((belt.pool && belt.pool[frame]) || []).slice(), // computed pool, never authored
@@ -10354,11 +10355,16 @@ class Component extends DCLogic {
     // (the ruleset guard: `rollFromPosition` returns false and keeps the roll the board has), the capstone stops here: until
     // CAP1 this went on to give the live roll the capstone's budget, so that roll ran as the capstone and its end wrote
     // `belts.attempts` or `belts.won`. Nothing is written by a refused start; its `belt_test_start` beat has already gone.
+    // A REFUSED START GIVES BACK THE CAPSTONE IT REPLACED (the reader of PR #509, Low 1): a refused seat keeps the roll the
+    // board has (`rollFromPosition`), so a capstone live on that board stays live, on its own budget; with none, there is none.
+    // A THROW IN THE CAPSTONE'S OWN START CANCELS IT (Info 4): the roll is half started, on the ordinary budget, and must not
+    // run as the capstone (its end would write). Older than CAP1; dev kept `_beltTest` there.
     let staged;
     this._beltStarting = true;
     try { staged = this.rollFromPosition(seat ? this._seatMember(start, seat) : start, undefined, seat); }
+    catch (e) { this._beltTest = null; throw e; }
     finally { this._beltStarting = false; }
-    if (staged === false) { this._beltTest = null; this.hideCenter(); return; }
+    if (staged === false) { this._beltTest = was || null; this.hideCenter(); return; }
     // the authored budget overrides the roll seeder's randomized default
     this.maxMoves = this._beltTest.maxMoves;
     this._gameValueChanged("capstone-context");
