@@ -24502,7 +24502,8 @@ although the store answers at once. The first count of a store is the most expos
 - **Reproduced.** A 350 ms stall in hit 1's first store read gives the exact failure (`reason=store-timeout`, the count
   still landing: a bound, not an abort); the same stall at hit 45 (after the HMACs) gives none. Under a 3% or 2% CPU quota
   the real file failed 4 runs of 4 at that test (the concurrency test 4 of 4, the crawler and prefetch tests once each);
-  all 22 network unknowns there were `store-timeout`. Plain 2-core oversubscription (103 file runs beside the unit suite,
+  in one such run with every reason printed, 22 were `store-timeout` (one the slow-store test's own), the other unknowns
+  each a test's own subject. Plain 2-core oversubscription (103 file runs beside the unit suite,
   156,600 probe hits) never stalled 300 ms. In CI: once in ~300 ci-validate runs since 16 Nov.
 - **What a visitor would see.** The documented fail-open: the page whole, no wall, `x-bjj-allowance: state=unknown;
   reason=store-timeout`, the reason noted in `meter_daily` (under `waitUntil`). The count itself goes on unawaited and is
