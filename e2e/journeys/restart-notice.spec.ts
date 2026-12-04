@@ -423,6 +423,33 @@ for (const v of VIEWS) test.describe(v.name + ", the clock held during the round
     expect(f.r, `${hit.t} is framed close: its drawn radius ${f.r.toFixed(1)} px against ${hit.r.toFixed(1)} px at the press`).toBeGreaterThan(hit.r * 2)
   })
 
+  // ESC2-R3 (the reader of PR #508's R2-2): the test above presses at the verdict, before the countdown line exists, so M2c
+  // (`clearTimers`' line for it) stayed green there. This one presses beside the open drawer with "New roll in N…" up. On this
+  // road (`stageRollAt` -> `rollFromPosition`) no reference teardown runs, so `clearTimers`' end-screen lines are the only
+  // writers that end the round's end: M2c is red here.
+  test("with the drawer open while the countdown is up, a press on a place beside it stages it: the countdown line and the verdict gone", async ({ page }) => {
+    test.skip(v.touch, "at 390 the drawer owns the screen: a press on the strip beside it closes the drawer and does nothing else (SIDE-R2 P1)")
+    const j = journey(page)
+    await landed(page, j)
+    const t0 = await endRound(page)
+    await at(j, page, t0, 5000)
+    expect((await state(page)).countdown, "premise: the countdown line is up").toBe(true)
+    await press(page, j, ".ng-logo", "open the drawer")
+    await j.advance(300); await page.evaluate(() => document.body.getBoundingClientRect().top)
+    const s0 = await state(page)
+    expect({ countdown: s0.countdown, verdict: s0.verdict, paused: s0.paused }, "premise: the line and the verdict up, the clock held by the drawer")
+      .toEqual({ countdown: true, verdict: true, paused: true })
+    const hit = await nearOrb(page)
+    expect(hit.idx, `a pressable position orb beside the drawer (${hit.offered} on screen)`).toBeGreaterThanOrEqual(0)
+    await page.mouse.click(hit.x, hit.y)
+    await j.advance(3000); await page.evaluate(() => document.body.getBoundingClientRect().top)
+    const f = await framed(page, hit.idx), s = await state(page), endZoom = await page.evaluate(() => !!(window as W).__neural.endZoom)
+    expect(f.focus, `the press staged ${hit.t}`).toBe(hit.idx)
+    expect(s.countdown, "no countdown line").toBe(false)
+    expect(s.verdict, "the verdict is gone").toBe(false)
+    expect(endZoom, "the round's end framing is over").toBe(false)
+  })
+
   // ESC2-R2 (the reader of PR #508, F5): staging from the DRAWER's search while "New roll in N…" is up, a road that never
   // meets the close (`_closePage`). It has its own writers (a probe traced the calls): the reference teardown runs first
   // (`_leaveRollForReference`: `hideCenter`, `endZoom = false`, `setEvent("", "", "muted")`), then `clearTimers`' end-screen

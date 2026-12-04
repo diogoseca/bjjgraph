@@ -8,8 +8,20 @@ import { journey } from "../dsl"
 // Killed: position-top-url-is-hub (remove the Top suffix in _nodeUrlPath), by
 // the Half Guard map-click and keyboard URL assertions. Fresh reader arrivals
 // alone do NOT kill it: the reader already had a local role-suffix workaround.
+//
+// ESC2 (v1.359.0; the owner, 4 Dec 2026: "if I click the graph, it exits it with no trace", the orchestrator's ruling a):
+// DURING A LIVE ROLL a press on the map leaves the roll, a node included, and the other half of the place you stand on is
+// a node: at the roll's zoom the two halves sit under the pointer, as the node you stand on does. So the map-play test is
+// now the two-press road: the first press on the other half leaves for the bare map (the address "/"), the second, on that
+// half there, reads its seat; the held board it stages then switches back in one press. A board HELD before its first move
+// (an arrival: the second test) is reading, not a roll, and keeps the one-press switch (D-318 U6a). Until ESC2 the first
+// press switched seats (`stageRollAt`, turned into `_readArticle` of the other role by the reader's U6a wrapper); the PR
+// body and the archive name that loss: during a live roll, switching the read seat takes two presses.
+// Killed by the map-play test: the ESC2 node rule removed (dev's routing: the first press switches), at "the first press
+// left the roll for the bare map".
 const positions = ["Half-Guard", "Side-Control", "Mount", "Closed-Guard"]
 const ready = '[data-reader-ready="true"]'
+type J = ReturnType<typeof journey>
 
 async function role(page: Page, slug: string, side: string) {
   await expect.poll(() => new URL(page.url()).pathname).toBe(`/Positions/${slug}/${side}`)
@@ -19,18 +31,51 @@ async function role(page: Page, slug: string, side: string) {
   })).toEqual({ id: `Positions/${slug}${side === "Bottom" ? "/Bottom" : ""}`, role: side.toLowerCase(), seat: side.toLowerCase() })
 }
 
+/** A press on node `idx` where the app's own picker gives it at its drawn point and the canvas owns that point. The bare
+ *  map is framed whole (the pull-back), where a pair's two halves can sit within a few pixels of each other, so until the
+ *  picker gives this half the wheel zooms the camera in at it (on the bare map a wheel only moves the camera). */
+async function pressNode(page: Page, j: J, idx: number) {
+  for (let i = 0; i < 10; i++) {
+    const p = await page.evaluate((k) => {
+      const a = (window as any).__neural, rect = a.canvas.getBoundingClientRect(), s = a.W / a.cam.vw, n = a.nodes[k], was = a._hover
+      const x = rect.left + a.W / 2 + (n.x - a.cam.cx) * s, y = rect.top + a.H / 2 + (a._LY(n) - a.cam.cy) * s
+      try {
+        a._hover = null; a._updateHover({ type: "pointerup", clientX: x, clientY: y })
+        return { x, y, ok: a._hover?.idx === k && document.elementFromPoint(x, y) === a.canvas }
+      } finally { a._hover = was }
+    }, idx)
+    if (p.ok) { await page.mouse.click(p.x, p.y); return }
+    await page.mouse.move(p.x, p.y); await page.mouse.wheel(0, -400); await j.advance(300)
+  }
+  throw new Error(`node ${idx} never became pressable where it is drawn`)
+}
+
 for (const slug of positions) {
-  test(`VIDEO1 ${slug}: native pair clicks during map play keep both role URLs`, async ({ page }) => {
+  test(`VIDEO1 ${slug}: during map play a pair click leaves first, then the bare map reads both role URLs`, async ({ page }) => {
     const j = journey(page)
     await j.boot("/")
     await j.land(slug.replaceAll("-", " ") + " Top")
     await expect(page.locator(ready)).toBeVisible()
-    for (const side of ["Bottom", "Top"]) {
-      await j.readingOtherHalf()
-      await role(page, slug, side)
-      await expect(page.locator(ready)).toBeVisible()
-    }
-    console.log(`VIDEO1 ${slug}: 2 native map role clicks asserted`)
+    const live = await page.evaluate(() => {
+      const a = (window as any).__neural, n = a.nodes[a.currentPos]
+      return { roam: !!a._roam, held: !!(a.paused && !a._played), hand: (a.optionIdxs || []).length > 0, seat: n?.id, other: n?.pi }
+    })
+    expect({ roam: live.roam, held: live.held, hand: live.hand, seat: live.seat }, "premise: a live roll, standing on the place's Top")
+      .toEqual({ roam: false, held: false, hand: true, seat: `Positions/${slug}` })
+    // the first press, on the other half (Bottom), during the roll: it leaves, as any press on the map does
+    await j.readingOtherHalf()
+    await expect.poll(() => new URL(page.url()).pathname, { message: "the first press left the roll for the bare map" }).toBe("/")
+    expect(await page.evaluate(() => { const a = (window as any).__neural; return { roam: !!a._roam, focus: a.focusIdx } }), "the bare map")
+      .toEqual({ roam: true, focus: -1 })
+    // the second, on the same half on the bare map: it reads that seat, with its role URL
+    await pressNode(page, j, live.other)
+    await role(page, slug, "Bottom")
+    await expect(page.locator(ready)).toBeVisible()
+    // that board is held before its first move, so the other half switches back in one press
+    await j.readingOtherHalf()
+    await role(page, slug, "Top")
+    await expect(page.locator(ready)).toBeVisible()
+    console.log(`VIDEO1 ${slug}: a map-play leave, then 2 native map role clicks asserted`)
   })
 
   test(`VIDEO1 ${slug}: native pair clicks keep the role URL in both directions`, async ({ page }) => {

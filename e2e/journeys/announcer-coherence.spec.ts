@@ -316,6 +316,65 @@ test("a Decide countdown does not survive a place staged from the drawer's searc
 });
 
 /**
+ * ...AND STAGED FROM THE MAP BESIDE THE OPEN DRAWER (ESC2-R3, the reader of PR #508's R2-2). With the drawer open on a
+ * computer a press on a place still stages it in one press (pane law; the reader's F4, ruled to stand), through
+ * `stageRollAt` -> `rollFromPosition` -> `clearOptions`. On this road nothing else writes the announcer (no reference teardown,
+ * and `rollFromPosition` writes it only when it refuses), so `clearOptions`' release (`_dropCountdownEvent`) is the ONLY writer
+ * that takes the line: R10 is red here.
+ */
+test("a Decide countdown does not survive a place pressed beside the open drawer", async ({ page }) => {
+  const j = journey(page);
+  await j.boot("/");
+  await j.rig("role", [0]);
+  await page.evaluate(() => {
+    const a: any = (window as any).__neural;
+    const idx = a.nodes.findIndex((n: any) => n.id === "Positions/Front-Headlock");
+    if (idx < 0) throw new Error("position not found: Positions/Front-Headlock");
+    a.rigStart(idx);
+  });
+  await j.advance(6000);
+  await j.engage();
+  await j.openQuestion();
+  for (let i = 0; i < 40; i++) {
+    await j.advance(500);
+    if ((await announced(page)).label === "Answer") break;
+  }
+  expect((await announced(page)).label, "the countdown really is on screen").toBe("Answer");
+  await j.clickByMouse(".ng-logo", "open the drawer");
+  await j.advance(300);
+  // a position orb beside the drawer: the canvas owns its drawn point and the app's own picker gives it there
+  const target = await page.evaluate(() => {
+    const a: any = (window as any).__neural, rect = a.canvas.getBoundingClientRect(), scale = a.W / a.cam.vw, was = a._hover;
+    const seat = a.nodes[a.currentPos], visible = a._rulesetMask();
+    try {
+      for (const n of a.nodes) {
+        if (n.ty !== "positions" || n.pairId === seat.pairId || !visible[n.idx] || !a.rsAllowsIdx(n.idx)) continue;
+        const sx = rect.left + (n.x - a.cam.cx) * scale + a.W / 2, sy = rect.top + (a._LY(n) - a.cam.cy) * scale + a.H / 2;
+        if (!(sx > 24 && sx < innerWidth - 24 && sy > 68 && sy < innerHeight - 24) || document.elementFromPoint(sx, sy) !== a.canvas) continue;
+        a._hover = null; a._updateHover({ type: "pointerup", clientX: sx, clientY: sy });
+        if (a._hover?.idx === n.idx) return { idx: n.idx, t: n.t, sx, sy };
+      }
+    } finally { a._hover = was; }
+    return null;
+  });
+  expect(target, "a pressable position orb beside the drawer").not.toBeNull();
+  const premise = await page.evaluate(() => {
+    const a: any = (window as any).__neural;
+    return { drawer: !!a.deckShown, hot: a._evCountdown != null && a._evCountdown === a._decision, kicker: a.evKickerRef.current?.textContent, opacity: a.evRef.current?.style.opacity };
+  });
+  expect(premise, "the drawer open, the countdown line still up and stamped, as the place is pressed").toEqual({ drawer: true, hot: true, kicker: "Answer", opacity: "1" });
+  await page.mouse.click(target!.sx, target!.sy);
+  await j.advance(1500);
+  const after = await page.evaluate(() => {
+    const a: any = (window as any).__neural;
+    return { here: a.currentPos, opacity: a.evRef.current.style.opacity, kicker: a.evKickerRef.current?.textContent, stamp: a._evCountdown == null };
+  });
+  expect(after.here, `the press staged ${target!.t}`).toBe(target!.idx);
+  expect(after.opacity !== "0" && after.kicker === "Answer", `the countdown is gone (opacity ${after.opacity}, kicker "${after.kicker}")`).toBe(false);
+  expect(after.stamp, "the ownership stamp was released with it").toBe(true);
+});
+
+/**
  * ...AND THE NEXT REAL SENTENCE IS NOT COLLATERAL.
  *
  * `clearOptions` runs on the way into EVERY landing, so a naive "clear the announcer when the hand

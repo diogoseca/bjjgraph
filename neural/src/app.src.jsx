@@ -24784,8 +24784,10 @@ class Component extends DCLogic {
       if (ptrs.size === 0) spent = this._pressAway === e.timeStamp || (!!this._replay && !closing);
       // A RIGHT OR MIDDLE CLICK IS NOT A PRESS (ESC2-R2, the reader of PR #508): the router took any button, so the context
       // menu's click left a roll, closed a page or staged a place. It still pans and ends a film or a look (a hand on the map);
-      // it is never a tap (`end`). Touch and a pen's tip report the primary button.
-      if (ptrs.size === 0) aside = !!e.button;
+      // it is never a tap (`end`). Touch and a pen's tip report the primary button. A press by a pointer the map still holds
+      // is that pointer's next press (ESC2-R3, the reader's R2-3): where the context menu opens on mousedown the page may never
+      // see the right button's pointerup, its entry stays in `ptrs`, and the next left click would keep the right one's flag.
+      if (ptrs.size === 0 || ptrs.has(e.pointerId)) aside = !!e.button;
       if (this._replay && !closing) this.stopReplay("input");
       // ...and it ends a look: the roll it was holding resumes (`_showPlace`). THAT PRESS DOES THAT AND NOTHING ELSE
       // (L3-R1, the reader of PR #440, finding 1: 8 of 9 taps in the visible map during a hold ended the live roll). It

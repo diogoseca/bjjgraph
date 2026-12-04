@@ -558,6 +558,29 @@ for (const v of VIEWS) test.describe(v.name, () => {
     }
   })
 
+  // R2-3 (ESC2-R3, the reader of PR #508): where the context menu opens on mousedown the page may never see the right button's
+  // pointerup, so the map keeps that pointer in hand (`ptrs`). Headless Chromium always sends it, so the lost one is made the
+  // one way a page can: a right-button pointerdown dispatched on the canvas, with no pointerup after it. The next REAL left
+  // click comes from the same pointer (the mouse's id, read from its own pointerdown), and it is a press: it leaves.
+  test("a right press whose pointerup never came does not make the next left click a right one: it leaves", async ({ page }) => {
+    test.skip(v.touch, "a mouse's buttons")
+    const j = journey(page)
+    await yours(page, j); await realWait(page)
+    const pts = await points(page)
+    expect(pts.bare, "a bare point on screen").not.toBeNull()
+    await page.mouse.move(pts.bare!.x, pts.bare!.y)
+    await page.evaluate(({ x, y }) => {
+      const w = window as W
+      addEventListener("pointerdown", (e) => { if (e.isTrusted && w.__realId == null) w.__realId = e.pointerId }, { capture: true })
+      w.__neural.canvas.dispatchEvent(new PointerEvent("pointerdown", { bubbles: true, cancelable: true, composed: true, pointerId: 1,
+        pointerType: "mouse", isPrimary: true, button: 2, buttons: 2, clientX: x, clientY: y }))
+    }, pts.bare!)
+    await j.advance(100)
+    expect(await page.evaluate(() => !!(window as W).__neural._roam), "premise: the right press alone did not leave").toBe(false)
+    await leaves(page, j, ROLL[0], () => page.mouse.click(pts.bare!.x, pts.bare!.y), "a left click after a right press with no pointerup")
+    expect(await page.evaluate(() => (window as W).__realId), "premise: the left click came from the pointer the map still held").toBe(1)
+  })
+
   // F3: the shown-place exemption (`_shownNode`, pressed as named) is for that place alone; during its camera lease a press on
   // ANOTHER place leaves as anywhere in a roll
   test("while a place is shown on the map (its camera lease), a press on another place leaves the roll", async ({ page }) => {
