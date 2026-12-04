@@ -3,11 +3,11 @@
   "app_provenance": {
    "command": "npm run regenerate:neural",
    "esbuild": "0.27.0",
-   "git_head": "f01c772429a8f98ca076c3e611a2a60ea2bec390",
+   "git_head": "0a49ff0ddfb6aad8d76cbb978175c34360b82c6a",
    "inputs": {
-    "tree": "b774b64a87d37f7051b600aead6c685b98ced933"
+    "tree": "619f57774691ac8daf65d79cf81c374cd63762e8"
    },
-   "package_version": "1.357.0",
+   "package_version": "1.358.0",
    "rows_from": "neural/dist",
    "schema": "app-assets-rebuild-v2"
   },
@@ -66,26 +66,26 @@
    },
    "static/neural/app/game-model.worker.js": {
     "bytes": 2869,
-    "sha256": "27cc527fb5b5b37b11d8363bb55c184d832bb8c7ac8f78ed96571635fb4d070a"
+    "sha256": "9ff88cffd0cd8e8f3facd3261905acdb317a3d41b3b277bf86a67b84fe3cf4be"
    },
    "static/neural/app/game-study.js": {
-    "bytes": 78859,
-    "sha256": "11bd5fd88dd4ed3aef880c23d06d7ff64c3534ae1cd04d0e2c7dddfc3fba1f9c",
+    "bytes": 78867,
+    "sha256": "7a504cce9e1ce5780489f56214aec4d173ae4c845b8148f6256907595a24b1dc",
     "version_token": "normalised"
    },
    "static/neural/app/game-study.worker.js": {
-    "bytes": 111894,
-    "sha256": "06b81db6edee36eb6cf60faf0420ea8d8c684e9bc0f7589f7d3678a1535bc6c9",
+    "bytes": 112379,
+    "sha256": "9b7900d25ac5f23fe42d0da697b1638a2df9ded95dca74039f2d9876aa885d08",
     "version_token": "normalised"
    },
    "static/neural/app/game-values.js": {
     "bytes": 28182,
-    "sha256": "db19210f3eb5c168b0fef4a47f28c6de6d5eadeeee9e68b5d7e7aef3c3711836",
+    "sha256": "6671177af42887d0d421baaed1d8a917d75a0ecd88c3ddd9b81cb1cbe94e35c4",
     "version_token": "normalised"
    },
-   "static/neural/app/game-worker-core-2393f23eeac4ac256810c076b61b7e526fd4a2034cbb6f66a14341dbca9e591f.js": {
-    "bytes": 72119,
-    "sha256": "2393f23eeac4ac256810c076b61b7e526fd4a2034cbb6f66a14341dbca9e591f"
+   "static/neural/app/game-worker-core-8fb4c67157d70782121019ffbc7f87e314d074d425c0f16df7c9ac919deb3f75.js": {
+    "bytes": 72202,
+    "sha256": "8fb4c67157d70782121019ffbc7f87e314d074d425c0f16df7c9ac919deb3f75"
    },
    "static/neural/app/gameplan.js": {
     "bytes": 73287,
