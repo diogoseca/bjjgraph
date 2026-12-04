@@ -320,7 +320,8 @@ function ngGameplanWorth({ day, ruleset, revision, stamp, budget, decks, debt, r
       "your rolls and what you are closest to forgetting. It asks about six at a position at a time, and a position comes round again " +
       "while its cards are due. " + (guarded ? "The three cards due longest come every day, " + (order.moves ? "moves among them, " : "") + "so none waits forever. " : "") + "New cards come only when nothing " +
       "due in this game is left" + (byValue ? ", the ones that most raise your chance of winning a roll from standing first, the way you " +
-      "play, a loss counting as " + order.value.lam + " wins" : "") + "; a card due in a deck this ruleset leaves out waits in \u201cEverything owed, oldest first\u201d. " +
+      // the player's own weight since LOSS1 (`lossWeight`, 1 to 5): one is "1 win", never "1 wins"
+      "play, a loss counting as " + order.value.lam + (order.value.lam === 1 ? " win" : " wins") : "") + "; a card due in a deck this ruleset leaves out waits in \u201cEverything owed, oldest first\u201d. " +
       "Correct answers make your moves more likely to work in the game; that is not a measure of real grappling. A question two decks " +
       "share counts once. \u201cKeep practising\u201d deals the next round; \u201cMore new cards\u201d adds whole new techniques: " +
       ranking.assumptions.join(" "),

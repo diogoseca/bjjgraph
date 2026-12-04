@@ -370,6 +370,17 @@ test('18. two tabs, A→B→A, an ORDINARY setting: one value in both tabs (dev 
   assert.equal(read(T2.get()), 30);
   assert.equal(stored(mem).settings.dailyGoal, 30); assert.equal(cloud.get(ACCOUNT).settings.dailyGoal, 30);
 }));
+// LOSS1 (v1.360.0): the loss weight is an ordinary setting the same way, and both tabs PLAY the one value (the app's own read)
+test('18b. two tabs, A→B→A, the loss weight: one value in both tabs, and both play it', () => run(async ({ flush, tick }) => {
+  const val = { first: 1, second: 5, third: 2 };
+  const write = (app, which) => app.set('lossWeight', val[which]);
+  const read = (app) => app.lossWeight();
+  const { T1, T2, cloud, mem, atSave } = await aba(flush, tick, write, read);
+  assert.equal(atSave, 5, 'T1 holds the latest value from the save itself');
+  assert.equal(read(T1.get()), 5, 'T1 plays the latest value');
+  assert.equal(read(T2.get()), 5);
+  assert.equal(stored(mem).settings.lossWeight, 5); assert.equal(cloud.get(ACCOUNT).settings.lossWeight, 5);
+}));
 // THE TIE: device C runs an hour ahead and presses; A and B, on time, pull it, then each press four minutes apart. Each
 // stamps one past the stamp it holds: the same stamp. `first` says which of A and B meets the other's value first.
 async function tie(flush, tick, now, at, pressA, pressB, first) {

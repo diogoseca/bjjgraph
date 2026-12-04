@@ -343,6 +343,25 @@ renderSettings() {
       inp.type = "number"; inp.value = this.practiceGoal(); inp.min = "5"; inp.max = "200"; inp.setAttribute("aria-label", "Daily goal");
       inp.addEventListener("change", () => { this.set("dailyGoal", this.practiceGoal(parseInt(inp.value))); inp.value = this.practiceGoal(); });
       g.appendChild(inp); sec.appendChild(g);
+      // THE LOSS WEIGHT (LOSS1, v1.360.0; the owner's U229 c): five buttons under the words (beside them, five 44 px buttons
+      // and the words do not fit a 390 px phone), the chosen one pressed. It reads the app's `lossWeight` (its one source, which
+      // turns a stored oddity into 3), so a button is pressed for whatever the plan plays; only a press writes the key. The words
+      // are proposed, the owner's to change. Its markers are new: `data-settings-loss` and `data-loss-pick` were the retired
+      // loss-aversion row's, and tests and e2e/journeys/loss-aversion.spec.ts assert those stay absent. Pinned by
+      // tests/settings_presentation.test.mjs ("the Practice tab's loss weight") and tests/loss1_loss_weight.test.mjs.
+      {
+        const lw = words(el("div", "ng-set-row"), "A loss counts as", "How many wins one loss is worth when Master the game picks your new cards.");
+        lw.setAttribute("data-settings-loss-weight", "1");
+        const seg = el("div", "ng-set-seg"), cur = this.lossWeight();
+        seg.setAttribute("role", "group"); seg.setAttribute("aria-label", "A loss counts as");
+        for (const v of [1, 2, 3, 4, 5]) {
+          const b = this.segBtn(String(v), v === cur, false, () => { if (v !== this.lossWeight()) { this.set("lossWeight", v); this.renderSettings(); } });
+          b.type = "button"; b.setAttribute("data-weight-pick", String(v)); b.setAttribute("aria-pressed", v === cur ? "true" : "false");
+          b.setAttribute("aria-label", v === 1 ? "1 win" : v + " wins");
+          seg.appendChild(b);
+        }
+        lw.appendChild(seg); sec.appendChild(lw);
+      }
       // ANSWER MODE (v1.282.0, owner 15 Nov; rulings R2, SET1-GO): ONE SWITCH, ONE MEANING, everywhere a card is asked (the
       // app's `_answerMode`, beside `mcActive`). Auto first and the default for a player who pressed nothing: the reader's
       // default, never a write (nothing here or in the app writes `mcMode` unless the player presses a choice). The stored

@@ -329,6 +329,33 @@ test("the Flashcards tab: Daily goal, Answer mode (Auto chosen for nothing store
   card.querySelector('[data-mode-pick="classic"]').click(); assert.equal(app.get("mcMode"), "classic", "Recall is the stored classic (SETH3: the value never changes)");
 });
 
+// LOSS1 (v1.360.0; the owner's U229 c): "A loss counts as 1 2 3 4 5 wins", under Daily goal. 3 is pressed for a player who
+// pressed nothing, with nothing written (the default is the app's read, `lossWeight`); a stored oddity shows 3 pressed, the
+// weight the plan plays; a press writes the whole number and redraws with it pressed; a press on the pressed one writes nothing.
+// The plan reading it: tests/loss1_loss_weight.test.mjs.
+test("the Practice tab's loss weight: 1 to 5 under Daily goal, 3 pressed for nothing stored with no write, a press writes it", async () => {
+  const {app,card,calls}=fixture();
+  assert.equal(await app.openSettings("flashcards"),true);
+  const text = card.textContent, at = (s) => { const i = text.indexOf(s); assert.ok(i >= 0, "drawn: " + s); return i; };
+  assert.ok(at("Daily goal") < at("A loss counts as") && at("A loss counts as") < at("Answer mode"), "under Daily goal, above Answer mode");
+  const row = card.querySelector("[data-settings-loss-weight]"), pressed = () => card.querySelector("[data-settings-loss-weight]").querySelectorAll("[data-weight-pick]")
+    .map((b) => [b.getAttribute("data-weight-pick"), b.getAttribute("aria-pressed")]);
+  assert.ok(row, "the row is marked");
+  assert.deepEqual(row.querySelectorAll("[data-weight-pick]").map((b) => b.textContent), ["1", "2", "3", "4", "5"]);
+  assert.deepEqual(row.querySelectorAll("[data-weight-pick]").map((b) => b.getAttribute("aria-label")), ["1 win", "2 wins", "3 wins", "4 wins", "5 wins"]);
+  assert.deepEqual(pressed().filter(([, p]) => p === "true"), [["3", "true"]], "3 for a player who pressed nothing");
+  assert.equal("lossWeight" in app.settings, false, "rendering wrote nothing"); const saved = calls.saved;
+  card.querySelector('[data-weight-pick="3"]').click(); assert.equal("lossWeight" in app.settings, false, "a press on the pressed one writes nothing");
+  assert.equal(calls.saved, saved);
+  card.querySelector('[data-weight-pick="5"]').click(); assert.equal(app.get("lossWeight"), 5, "a press writes the whole number");
+  assert.ok(app._settingsAt.lossWeight > 0, "with its own stamp (the per-key merge)"); assert.equal(calls.saved, saved + 1);
+  assert.deepEqual(pressed().filter(([, p]) => p === "true"), [["5", "true"]], "and it is drawn pressed");
+  for (const odd of [9, 0, 2.5, "4", -1]) {
+    app.settings.lossWeight = odd; await app.openSettings("flashcards");
+    assert.deepEqual(pressed().filter(([, p]) => p === "true"), [["3", "true"]], `a stored ${JSON.stringify(odd)} shows 3, what the plan plays`);
+  }
+});
+
 // SET1 (v1.295.3; the owner, 23 Nov 2026: "why is article settings inside rolling? one can just have landed in an article and not be
 // rolling"; ruled SET1-GO): SETTINGS IS ONE PAGE OF GROUPS, filed by what a setting is about. Whatever group an opening names, every
 // group is drawn into the one panel, in NG_SETTINGS_TABS' order, the opening's group is the lit one, and the article's sections sit
