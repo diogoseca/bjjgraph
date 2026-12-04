@@ -24346,7 +24346,10 @@ restages a calm journey, judged by the same `calm`), last-rolls-places.spec.ts (
 the bare map after the leave) and reading-meter.spec.ts (three: a mid-roll press is two presses, `leaveByPress` then the
 place). The seventh, map-light.spec.ts "a still board, Show then Esc", touched no ESC2 path (no beacon); green 4 of 4 on this
 build, a notice-timing race. 19 passing tests in 6 files used the held board's one press (map-press-closes-page 11,
-article-sections, free-roam-article and hidden-sections 2 each, land-layers and roll-card 1 each), and pass as they are.
+article-sections, free-roam-article and hidden-sections 2 each, land-layers and roll-card 1 each), and pass as they are. The
+unit suite's tests/analytics_exploration.test.mjs went red twice under `ci:validate`: its fixture set no clock state, so it
+read as mid-roll. It is now the held board its URL makes it, its synthetic events carry a `timeStamp` (without one, `spent`
+read every press as spent), and a roll case asserts the leave (red under K5; its two held-board tests red under K7).
 
 **The journey and its mutants.** `e2e/journeys/esc-leaves-roll.spec.ts`, 70 tests at 1440x900 (mouse) and 390x631 (touch),
 asserting by what is drawn and present (the centre, the announcer, the card, the film, the hand, every article section and
