@@ -379,7 +379,8 @@ test.describe("Content capstones", () => {
 // (`belts.won`). Now a capstone is cancelled cleanly by the close (`_bareMap`) and by any roll `startBeltTest` did not start
 // (`rollFromPosition`), AFTER the ruleset refusal (a refused seat keeps the board, a live capstone included); a refused
 // capstone start stops. STORED PROGRESS ONLY ADDS: every test seeds saved progress (two earlier White attempts) and reads the
-// SAVED blob's `belts` at the end against what it held when the capstone started; the change only stops wrong writes.
+// SAVED blob's `belts.attempts` and `belts.won` at the end against what they held when the capstone started; the change only
+// stops wrong writes. The checks before the stored one are soft, so a mutant that keeps the capstone shows its write too.
 // RED-PROOF at the foot.
 const SAVED_ATTEMPTS = { white: 2 };
 function savedBlob() {
@@ -448,6 +449,36 @@ async function pressNode(page: any, j: any, idx: number) {
   }
   throw new Error(`node ${idx} never became pressable where it is drawn`);
 }
+/** A place other than the one stood on (either half), pressable where it is drawn: the app's own picker gives it at its
+ *  drawn point and the canvas owns that point (beside an open drawer, not under it or the board). At a roll's close zoom
+ *  the few places in view can all be covered, so the wheel zooms the map out, over a point the canvas owns, until one is not. */
+async function pressablePlace(page: any, j: any) {
+  for (let i = 0; i < 8; i++) {
+    const r = await page.evaluate(() => {
+      const a = (window as any).__neural, rect = a.canvas.getBoundingClientRect(), s = a.W / a.cam.vw, was = a._hover;
+      const here = a.nodes[a.currentPos], skip = new Set([a.currentPos, here?.pi]);
+      const owns = (x: number, y: number) => document.elementFromPoint(x, y) === a.canvas;
+      try {
+        for (const n of a.nodes) {
+          if (n.ty !== "positions" || skip.has(n.idx) || !a.rsAllows(n)) continue;
+          const x = rect.left + a.W / 2 + (n.x - a.cam.cx) * s, y = rect.top + a.H / 2 + (a._LY(n) - a.cam.cy) * s;
+          if (x < rect.left + 20 || x > rect.right - 20 || y < rect.top + 20 || y > rect.bottom - 20) continue;
+          a._hover = null; a._updateHover({ type: "pointerup", clientX: x, clientY: y });
+          if (a._hover?.idx === n.idx && owns(x, y)) return { idx: n.idx as number };
+        }
+      } finally { a._hover = was; }
+      for (let gy = 0.15; gy < 0.9; gy += 0.1) for (let gx = 0.95; gx > 0.05; gx -= 0.05) {
+        const x = rect.left + rect.width * gx, y = rect.top + rect.height * gy;
+        if (owns(x, y)) return { idx: -1, x, y };
+      }
+      return { idx: -1 };
+    });
+    if (r.idx >= 0) return r.idx;
+    if (r.x == null) break;
+    await page.mouse.move(r.x, r.y); await page.mouse.wheel(0, 600); await j.advance(300);
+  }
+  return -1;
+}
 /** `j.advanceUntil` asks whether a beat was EVER emitted: after an earlier roll's end, "roll_end" is true at once. This waits
  *  for one emitted after the beat count `from`. */
 async function advanceUntilAfter(page: any, j: any, beat: string, from: number, capMs = 30000) {
@@ -507,20 +538,23 @@ test.describe("CAP1: a capstone lives only in the roll it starts", () => {
     await ordinaryRollWritesNothing(page, j, b0, saved, ["win", "Armbar"], "a roll at Side Control, won");
   });
 
-  test("a place staged from the drawer's search during the capstone starts an ordinary roll: the capstone cancelled, nothing written", async ({ page }) => {
-    // the drawer's search stages through `rollFromPosition` and never through the close (`_bareMap`), like a list row's
-    // Roll from here and a Back/Forward pop: the road that pins `rollFromPosition`'s own clear (C1 at the foot)
+  test("a place pressed beside the open drawer during the capstone starts an ordinary roll: the capstone cancelled, nothing written", async ({ page }) => {
+    // beside an open drawer a press on a place stages it in one press (the pane law; ESC2's F4 ruling), through `stageRollAt`
+    // and `rollFromPosition`, never the close (`_bareMap`): the road that pins `rollFromPosition`'s own clear (C1 at the
+    // foot). (The drawer's search does not pin it: its press opens the page, and `_leaveRollForReference` always cleared.)
     const j = journey(page);
     const { b0, saved } = await startWhite(page, j);
-    await j.clickByMouse(".ng-search", "the search icon");
-    await expect(page.locator(".ng-explorer-search input"), "premise: the drawer's search, focused").toBeFocused();
-    await page.keyboard.type("side control");
-    await expect(page.locator(".ng-learning-list"), "premise: its results").toContainText(/\d+ results?/);
-    expect((await capstoneOf(page)).live, "premise: the capstone still live with the drawer open").toBe(true);
-    await j.clickByMouse('div:has(> [data-search-row="Positions/Side-Control"]) [data-seat-press="top"]', "Side Control's Top in the search");
+    await j.clickByMouse(".ng-logo", "open the drawer");
     await j.advance(300);
-    expect(await page.evaluate(() => { const a = (window as any).__neural; return a.nodes[a.currentPos]?.t || ""; }), "premise: the pick staged Side Control").toMatch(/Side Control/);
-    await ordinaryRollWritesNothing(page, j, b0, saved, ["lose", "Armbar"], "a roll staged from the search, lost");
+    expect(await page.evaluate(() => !!(window as any).__neural.deckShown), "premise: the drawer open beside the map").toBe(true);
+    const place = await pressablePlace(page, j);
+    expect(place, "premise: a place drawn beside the drawer").toBeGreaterThanOrEqual(0);
+    expect((await capstoneOf(page)).live, "premise: the capstone still live").toBe(true);
+    await pressNode(page, j, place);
+    await j.advance(300);
+    expect(await page.evaluate((k: number) => { const a = (window as any).__neural; return a.currentPos === k || a.currentPos === a.nodes[k].pi; }, place),
+      "premise: the press staged that place (either half)").toBe(true);
+    await ordinaryRollWritesNothing(page, j, b0, saved, ["lose", "Armbar"], "a roll staged beside the drawer, lost");
   });
 
   test("a stage the ruleset refuses during the capstone keeps the capstone: its own end still writes", async ({ page }) => {
@@ -602,3 +636,18 @@ test.describe("CAP1: a capstone lives only in the roll it starts", () => {
     expect(Object.keys(disk.won || {}), "no other belt won").toEqual([WHITE.id]);
   });
 });
+
+// CAP1 RED-PROOF (v1.361.0; each mutant rebuilt into the served bundle, the 7 CAP1 tests run; test N = the Nth CAP1 test):
+//   C0  dev's capstone (the three clears and the refused start's stop removed): red at 1-4, 6, 7. The writes shown: after
+//       Esc a lost roll at Side Control and a move-limit end at Mount Bottom each wrote attempts.white 2 -> 3, a won roll
+//       after Master the game wrote belts.won.white, a press beside the drawer 2 -> 3; the refused start left the capstone
+//       live on 14 moves. Green at 5 (dev keeps a capstone on a refused stage too).
+//   C1  `rollFromPosition`'s clear removed: red at 4 only (attempts 2 -> 3). The close still clears, so 1-3 and 7 stay green.
+//   C2  `_bareMap`'s clear removed: red at 1, 2, 3 and 7, at the +0.1 s check only. NOT KILLED: a stored write; the next
+//       roll's clear (`rollFromPosition`) cancels it first, so the close's clear is what keeps the left board truthful.
+//   C3  `rollFromPosition`'s clear moved before its ruleset refusal: red at 5 only.
+//   C4  `startBeltTest` goes on after a refused start: red at 6 only (live, the budget 11 -> 14).
+//   C4b the refused start's centre card left up: red at 6 only ("White Foundations capstone", opacity 1).
+//   C5  `_beltStarting` never set: red at the six that start a capstone (no capstone hand is ever dealt); green at 6.
+// The drawer's search does not pin `rollFromPosition`'s clear: its seat press opens the page, and `_leaveRollForReference`
+// already cleared the capstone on dev (C0 and C1 green there, measured), so test 4 presses a place on the map beside the drawer.

@@ -24482,3 +24482,12 @@ canvas, leaves at both sizes.
   (mouse-only, or the drawer beside the map, at 390).
 - **For the capstone PR (F8):** clear after `rollFromPosition`'s ruleset refusal return, and `startBeltTest` must stop when
   `rollFromPosition` returns false (the reader's two extra paths).
+
+## v1.361.0 — A capstone lives only in the roll it starts (CAP1; F8, from the reader of PR #508)
+
+**What it was** (on dev v1.359.0): Esc, or a press on the map, left a capstone's roll but kept `_beltTest`, and the next roll
+(a place pressed, beside the drawer too; Master the game, then a place) ran as the capstone on the ordinary budget: its end
+burned an attempt or won the belt. **Now** `rollFromPosition` cancels it unless `startBeltTest` is the caller
+(`_beltStarting`), after its ruleset refusal (a refused seat keeps the board, a live capstone included); `_bareMap` cancels
+it; a refused capstone start stops, its centre card hidden. A clean cancel: no attempt, no belt, no beat; nothing saved is
+touched. Pinned by content-capstone.spec.ts (7 CAP1 tests; C0-C5 and the one non-kill in its footer).
