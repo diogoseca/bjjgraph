@@ -24669,3 +24669,8 @@ the ceiling is set to that measure in its own commit (ruling A).
 - **Synced with dev v1.361.0 (3914bd147, CAP1), by merge; this PR became v1.362.0 (v1.364.0 at the next sync, below).** Eager 399,270 B gzip on a clean build of
   the merged tree, 730 B under the action line; deferred 591,635 B, unchanged. The ten unit files 216 of 216; loss-weight,
   content-capstone, the 18 practice journeys and payload-first-hand 249 of 249.
+- **Synced with dev v1.363.0 (8f50bd749, FLAKE1), by merge; this PR is now v1.364.0.** FLAKE1 raised the archive's ceiling to
+  the same 2,313,038 this PR had, so budget_docs.json is dev's own: one raise in total, none added here (this file then 31,440
+  under it). Eager 399,285 B gzip on a clean build of the merged tree, 715 B under the action line; deferred 591,635 B, unchanged.
+  The ten unit files plus allowance_edge and redirect_fallback_bundle (FLAKE1's) 253 of 253; loss-weight, content-capstone, the
+  18 practice journeys and payload-first-hand 251 of 251.
