@@ -1280,7 +1280,9 @@ class Component extends DCLogic {
     this._waitingSubmission = null; this._cwArm = null;
     this._syncDangerAnimation();
     // NOTE: _beltTest is deliberately ABSENT from this list — a belt test SURVIVES the
-    // rollFromPosition that starts it. Cancellation is explicit (startRoll / endRound).
+    // rollFromPosition that starts it (`_beltStarting`). Every other end is explicit: endRound's verdict (writes the result),
+    // and a clean cancel (no attempt, no belt) in startRoll and `_leaveRollForReference`, and since CAP1 in rollFromPosition
+    // (any other caller) and `_bareMap` (the close).
     this._decision = null; this._optPick = null; this._optList = null;
     this._defendSub = null; this._panicKey = null; this._stagedDefense = null;
     this._sweep = null; this._hitStop = null; this._shake = null;
@@ -10346,7 +10348,17 @@ class Component extends DCLogic {
     const role = ((belt.test.startDeckKey || "").split("|")[1] || "").toLowerCase();
     const seat = role ? (role === "bottom" ? "bottom" : "top") : undefined;
     const start = posIdx != null ? posIdx : this.currentPos;
-    this.rollFromPosition(seat ? this._seatMember(start, seat) : start, undefined, seat);
+    // A CAPSTONE LIVES ONLY IN THE ROLL THIS CALL STARTS (CAP1; the reader of PR #508's F8 and its two paths). `_beltStarting`
+    // tells `rollFromPosition` that this is that roll; every other caller there (a press on a place, a list or Last rolls row,
+    // a Back/Forward pop, a page arrival) starts an ordinary roll and cancels a capstone cleanly. And when the seat is REFUSED
+    // (the ruleset guard: `rollFromPosition` returns false and keeps the roll the board has), the capstone stops here: until
+    // CAP1 this went on to give the live roll the capstone's budget, so that roll ran as the capstone and its end wrote
+    // `belts.attempts` or `belts.won`. Nothing is written by a refused start; its `belt_test_start` beat has already gone.
+    let staged;
+    this._beltStarting = true;
+    try { staged = this.rollFromPosition(seat ? this._seatMember(start, seat) : start, undefined, seat); }
+    finally { this._beltStarting = false; }
+    if (staged === false) { this._beltTest = null; this.hideCenter(); return; }
     // the authored budget overrides the roll seeder's randomized default
     this.maxMoves = this._beltTest.maxMoves;
     this._gameValueChanged("capstone-context");
@@ -14499,6 +14511,7 @@ class Component extends DCLogic {
     this._combo = 0; this._landPending = false; this._updateComboChip(); this._comboPopEl?.remove(); this._comboPopEl = null;
     this._slowmo = 0; this.flash = null; if (this.fxRef.current) this.fxRef.current.style.opacity = "0";
     if (!this._sessionShown()) this._sessionNodes = null;
+    this._beltTest = null;   // a capstone left by the close is cancelled cleanly, no attempt and no belt (CAP1, `rollFromPosition`)
   }
   /** `_rewardBare`'s lifter on a roll beginning (`startRoll`, `rollFromPosition`): the held notice shows, its full time. */
   _noticesBack() {
@@ -20937,6 +20950,12 @@ class Component extends DCLogic {
       return false;   // the board keeps the roll it has; a URL arrival never reaches here (NONE
                       // above) and every other caller is acting on an already-live board.
     }
+    // A NEW ROLL ANYWHERE ENDS A CAPSTONE, WITH NOTHING WRITTEN (CAP1), unless it is the roll `startBeltTest` starts
+    // (`_beltStarting`). Until CAP1 a capstone outlived every roll but its own end: Esc, then any place pressed (or a row's
+    // Roll from here) ran that roll as the capstone, with the ordinary budget, and its end burned an attempt or won the belt.
+    // AFTER the refusal above on purpose: a refused seat keeps the roll the board has, a live capstone included. A clean
+    // cancel, as `startRoll`'s: no attempt, no belt, no beat; stored progress is not touched.
+    if (!this._beltStarting) this._beltTest = null;
     // A user takeover mid-arrival ends the staged arrival — wide camera, glide and label ramp
     // all yield. AFTER the ruleset guard on purpose: a REFUSED seat keeps the roll the board
     // has, and if that roll is mid-arrival its choreography must keep playing undisturbed.
