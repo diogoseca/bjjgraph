@@ -359,7 +359,7 @@ renderSettings() {
         mode.setAttribute("data-answer-mode", "1");
         sec.appendChild(mode);
       }
-      // THE LOSS WEIGHT (LOSS1, v1.362.0; the owner's U229 c): the tab's LAST row, after Answer mode, so Daily goal and Answer
+      // THE LOSS WEIGHT (LOSS1, v1.364.0; the owner's U229 c): the tab's LAST row, after Answer mode, so Daily goal and Answer
       // mode stay next to each other (e2e/journeys/settings-choices.spec.ts walks one Tab from Daily goal into Answer mode). It
       // reads as a sentence (the orchestrator's ruling on PR #507's LOW 7): "A loss counts as", then the five buttons and the
       // word "wins" ("win" while 1 is pressed), then the line saying where it applies. It reads the app's `lossWeight` (its one

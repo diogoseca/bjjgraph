@@ -329,7 +329,7 @@ test("the Flashcards tab: Daily goal, Answer mode (Auto chosen for nothing store
   card.querySelector('[data-mode-pick="classic"]').click(); assert.equal(app.get("mcMode"), "classic", "Recall is the stored classic (SETH3: the value never changes)");
 });
 
-// LOSS1 (v1.362.0; the owner's U229 c): "A loss counts as 1 2 3 4 5 wins", the tab's last row (after Answer mode, so one Tab still
+// LOSS1 (v1.364.0; the owner's U229 c): "A loss counts as 1 2 3 4 5 wins", the tab's last row (after Answer mode, so one Tab still
 // goes from Daily goal into Answer mode: e2e/journeys/settings-choices.spec.ts). 3 is pressed for a player who
 // pressed nothing, with nothing written (the default is the app's read, `lossWeight`); a stored oddity shows 3 pressed, the
 // weight the plan plays; a press writes the whole number and redraws with it pressed; a press on the pressed one writes nothing.

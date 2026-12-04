@@ -7786,7 +7786,7 @@ class Component extends DCLogic {
   // bar, the planner and the Settings field (a separate chunk, which cannot see the constant), clamped to
   // the field's own 5-200 so a stored oddity can never print what the planner does not play.
   practiceGoal(v = this.get("dailyGoal", NG_PRACTICE_GOAL)) { v = Math.floor(Number(v)); return Number.isFinite(v) ? Math.max(5, Math.min(200, v)) : NG_PRACTICE_GOAL; }
-  // THE LOSS WEIGHT (LOSS1, v1.362.0; the owner's U229 c): "a loss counts as N wins" when Master the game picks NEW material, read
+  // THE LOSS WEIGHT (LOSS1, v1.364.0; the owner's U229 c): "a loss counts as N wins" when Master the game picks NEW material, read
   // here, its one source, by the plan (`planSummary`'s worth `lam`, practice-queue.src.js's `win − λ·loss` from standing) and the
   // Settings row (settings-ui.src.js). Whole steps 1 to 5; anything else, a missing key included, reads 3, NG_PQ_LOSS (deferred,
   // so spelled here), the weight the plan used before the setting existed: at 3 the plan is today's, bit for bit. The default is

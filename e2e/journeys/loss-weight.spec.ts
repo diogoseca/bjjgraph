@@ -1,7 +1,7 @@
 import { expect, test, type Page } from "@playwright/test"
 import { journey } from "../dsl"
 /**
- * LOSS1 (v1.362.0; the owner's U229 c): "A LOSS COUNTS AS N WINS", A SETTING, IN A REAL BROWSER. Master the game picks new
+ * LOSS1 (v1.364.0; the owner's U229 c): "A LOSS COUNTS AS N WINS", A SETTING, IN A REAL BROWSER. Master the game picks new
  * cards by the gain a right answer brings to `win − N·loss` over a roll from standing; N was 3 for everyone and is now the
  * player's `lossWeight` (Settings → Practice, the tab's last row, five buttons 1 to 5). The plan's arithmetic is pinned in
  * tests/loss1_loss_weight.test.mjs; the row's drawing in tests/settings_presentation.test.mjs. This is the chain a player walks:

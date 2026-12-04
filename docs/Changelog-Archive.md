@@ -24524,7 +24524,7 @@ rulesets). Info 4 (older than CAP1): a throw in the capstone's own `rollFromPosi
 ordinary roll cannot end as the capstone and write. content-capstone.spec.ts: two CAP1 tests; L1 (CAP1's null) red at the
 first only, I4 (no catch) red at the second only, its write shown (attempts.white 2 -> 3).
 
-## v1.362.0 — A loss counts as N wins: a setting, 1 to 5, default 3, for the new cards Master the game picks (LOSS1; the owner's U229 c)
+## v1.364.0 — A loss counts as N wins: a setting, 1 to 5, default 3, for the new cards Master the game picks (LOSS1; the owner's U229 c)
 
 **His answer (U229 c):** the weight is the player's, whole steps 1 to 5, default 3. A DRAFT PR that waits for the owner on its
 measurement; the row's words are proposed and his to change.
@@ -24666,6 +24666,6 @@ the ceiling is set to that measure in its own commit (ruling A).
   skipped (esc-leaves-roll's own touch-viewport skips), 0 failed.
 - **The archive's ceiling, once.** ESC2's entry and this one together put this file 13,773 characters over 2,263,038; the ceiling
   rose by 50,000 to 2,313,038 in a commit of its own (D-316), and only once: CAP1 (dev v1.361.0) did not raise it again.
-- **Synced with dev v1.361.0 (3914bd147, CAP1), by merge; this PR became v1.362.0.** Eager 399,270 B gzip on a clean build of
+- **Synced with dev v1.361.0 (3914bd147, CAP1), by merge; this PR became v1.362.0 (v1.364.0 at the next sync, below).** Eager 399,270 B gzip on a clean build of
   the merged tree, 730 B under the action line; deferred 591,635 B, unchanged. The ten unit files 216 of 216; loss-weight,
   content-capstone, the 18 practice journeys and payload-first-hand 249 of 249.

@@ -1,4 +1,4 @@
-// LOSS1 (v1.362.0; the owner's U229 c): "A LOSS COUNTS AS N WINS", A SETTING. Master the game picks NEW material by the gain a
+// LOSS1 (v1.364.0; the owner's U229 c): "A LOSS COUNTS AS N WINS", A SETTING. Master the game picks NEW material by the gain a
 // right answer brings to `win − λ·loss` over a roll from standing (practice-queue.src.js, BLEND1). λ was NG_PQ_LOSS, 3, for
 // everyone; it is now the player's `lossWeight` (app.src.jsx `lossWeight`, whole steps 1 to 5, default 3, read through a clamp),
 // handed to the plan as its worth's `lam` (`planSummary`). Pinned here, on the real wire:

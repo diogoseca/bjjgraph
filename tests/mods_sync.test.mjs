@@ -370,7 +370,7 @@ test('18. two tabs, A→B→A, an ORDINARY setting: one value in both tabs (dev 
   assert.equal(read(T2.get()), 30);
   assert.equal(stored(mem).settings.dailyGoal, 30); assert.equal(cloud.get(ACCOUNT).settings.dailyGoal, 30);
 }));
-// LOSS1 (v1.362.0): the loss weight is an ordinary setting the same way, and both tabs PLAY the one value (the app's own read)
+// LOSS1 (v1.364.0): the loss weight is an ordinary setting the same way, and both tabs PLAY the one value (the app's own read)
 test('18b. two tabs, A→B→A, the loss weight: one value in both tabs, and both play it', () => run(async ({ flush, tick }) => {
   const val = { first: 1, second: 5, third: 2 };
   const write = (app, which) => app.set('lossWeight', val[which]);
