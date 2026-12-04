@@ -1277,7 +1277,7 @@ class Reader {
     };
     for (const el of [a._execution.card, a.evRef.current, this.articleEl, this.body, this.contents, this.head, this.tools,
       ...this.gameSections.map(s => s.card), a._landEl, a._landFilmEl, a._handCloseEl,
-      a.accountRef.current, a.shareCueRef.current, a._challengeRewardEl, ...a.wrapRef.current.querySelectorAll(".ng-logo,.ng-search,.ng-winbar")]) {
+      a.accountRef.current, a.shareCueRef.current, a._challengeRewardEl, ...a.wrapRef.current.querySelectorAll(".ng-logo,.ng-search,.ng-winbar,[data-map-you] button")]) {
       const r = visible(el); if (r && r.bottom > r.top) occupied.push(r);
     }
     const card = visible(a._execution.card), toast = visible(a.evRef.current);
@@ -1479,7 +1479,10 @@ class Reader {
       if (toc) {
         toc.hidden = root.dataset.readerReady !== "true" || !fits;
         root.toggleAttribute("data-indexed", !toc.hidden);
-        for (const [key, value] of Object.entries({ left: lead, right: "auto", top, "max-height": Math.max(44, end - top) })) style(toc, key, value);
+        // v1.359.0 (the owner's lab "medal" #30): the map's search icon sits under the drawer button, in this column, so the
+        // index starts 12px under it (the drawer's own gap) where the two meet; the index's whole fit is the reading index's bake
+        const ic = rect(a.wrapRef.current.querySelector(".ng-search")), tt = ic && ic.right > lead && ic.left < lead + tocWidth ? Math.max(top, ic.bottom + 12) : top;
+        for (const [key, value] of Object.entries({ left: lead, right: "auto", top: tt, "max-height": Math.max(44, end - tt) })) style(toc, key, value);
       }
       root.toggleAttribute("data-reference", reference);
       for (const s of [...this.gameSections, this.sections.find(s => s.type === "videos")]) if (s) this.paintPart(s);

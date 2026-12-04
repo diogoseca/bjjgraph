@@ -18,7 +18,8 @@ const CLASSIC = { answerMode: "classic" } as const
  *  PD4  every answer button is at least 44 px tall, inside the drawer and on screen with the corpus's longest answer
  *       (160 characters, the ceiling `mcClip` allows a choice) and its longest explanation, at 390x631 too; and the
  *       choices of a recognition card
- *  PD5  Practice keeps its own solid background, and the badge stays hidden while practising
+ *  PD5  Practice keeps its own solid background, and the drawer's foot stays while practising, its goal slab marked so
+ *       (v1.359.0, the owner's lab "medal" #44 / #46; from v1.248.0 the foot, badge and all, was hidden while practising)
  *
  * Presses are a player's: `j.clickByMouse` (measured centre, `elementFromPoint` names the target, no scrolling); a
  * control below the fold is first scrolled to as a player scrolls the drawer. The harness serves the real
@@ -305,7 +306,7 @@ for (const vp of [{ width: 390, height: 631 }, { width: 390, height: 844 }, { wi
   });
 }
 
-test("PD5: Practice keeps its own solid background, and the badge stays hidden while practising", async ({ page }) => {
+test("PD5: Practice keeps its own solid background, and the drawer's foot stays while practising, its goal slab marked so", async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
   const j = journey(page, CLASSIC); await j.boot("/");
   await page.waitForFunction(() => !!(window as any).__neural.curriculum);
@@ -314,13 +315,16 @@ test("PD5: Practice keeps its own solid background, and the badge stays hidden w
   const look = () => page.evaluate(() => ({
     bg: getComputedStyle(document.querySelector(".ng-drill")!).backgroundColor,
     badge: getComputedStyle(document.querySelector(".ng-acctwrap")!).display !== "none",
+    practising: document.querySelector("[data-goal-slab]")!.hasAttribute("data-practicing"),
   }));
   const home = await look();
   expect(home.badge, "the badge shows at the foot of the list (control)").toBe(true);
   await openPractice(page, j);
   const practising = await look();
   expect(practising.bg, "PD5: Practice is opaque, so the paused game cannot show through").toBe("rgb(17, 21, 34)");
-  expect(practising.badge, "PD5: the badge is hidden while practising").toBe(false);
+  // v1.359.0 (#44 / #46): the foot stays, its slab saying the day's goal and the days to the next step (until then hidden here)
+  expect([practising.badge, practising.practising], "PD5: the foot stays while practising, its goal slab marked practising").toEqual([true, true]);
   await j.clickByMouse("[data-pane-back]", "‹ Practice");
-  expect((await look()).badge, "the badge is back with the list").toBe(true);
+  const back = await look();
+  expect([back.badge, back.practising], "the foot is there with the list, its slab no longer practising").toEqual([true, false]);
 });

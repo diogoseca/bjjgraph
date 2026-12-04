@@ -101,7 +101,8 @@ async function firstAnswer(page: any, j: any) {
     const r = el.getBoundingClientRect(), q = document.querySelector('[data-session-row][aria-expanded="true"] + div [data-mini-q]')!.getBoundingClientRect();
     const x = r.x + r.width / 2, y = r.y + r.height / 2, hit = document.elementFromPoint(x, y);
     return { top: q.top, bottom: r.bottom, screen: innerHeight, left: r.left, right: r.right, width: innerWidth,
-      hit: hit === el || !!hit && el.contains(hit), scroll: (window as any).__neural.drillListRef.current.scrollTop };
+      hit: hit === el || !!hit && el.contains(hit), scroll: (window as any).__neural.drillListRef.current.scrollTop,
+      foot: document.querySelector(".ng-acctwrap")!.getBoundingClientRect().height };
   });
   expect(await page.locator('[data-mini-q]:visible').evaluate(el => !!(el.compareDocumentPosition(document.querySelector("[data-gameplan-summary]")!) & Node.DOCUMENT_POSITION_FOLLOWING)),
     "P1-A: planning prose follows the question").toBe(true);
@@ -110,7 +111,11 @@ async function firstAnswer(page: any, j: any) {
   expect(geometry.left).toBeGreaterThanOrEqual(0);
   expect(geometry.right).toBeLessThanOrEqual(geometry.width);
   expect(geometry.hit, "P1-A: primary response is hit-testable").toBe(true);
-  expect(geometry.scroll, "P1-A: entry did not scroll to manufacture visibility").toBe(0);
+  // v1.359.0 (the owner's lab "medal" #44 / #46): the drawer's foot stays in practice, so on a short phone (390x631) the
+  // opened row is brought under the slim line by the list's own scroll (`_masterShow`), by no more than the foot takes
+  // (45 px of its 118 measured); until then the list had that room and opened unscrolled there too
+  if (geometry.screen < 700) expect(geometry.scroll, "P1-A: entry scrolled no further than the foot's room").toBeLessThanOrEqual(geometry.foot);
+  else expect(geometry.scroll, "P1-A: entry did not scroll to manufacture visibility").toBe(0);
   await j.clickByMouse('[data-master-bar] [data-mini-reveal]', "reveal the first question");
   await expect(page.locator('[data-mini-a]:visible')).toHaveCount(1);
 }
@@ -612,7 +617,11 @@ for (const viewport of [{ width: 390, height: 631 }, { width: 1440, height: 900 
     const list = (document.querySelector("[data-session]") as HTMLElement).closest(".ng-pane-drillhead + div") as HTMLElement, box = list.getBoundingClientRect();
     const rect = (sel: string) => document.querySelector(sel)!.getBoundingClientRect();
     const inside = (sel: string) => rect(sel).top >= box.top && rect(sel).bottom <= box.bottom + 1;
-    return { end: inside("[data-session-complete]"), more: inside("[data-plan-more]"), kept: (window as any).__endCard.isConnected,
+    // v1.359.0 (the owner's lab "medal" #44 / #46): the drawer's foot stays in practice, so at 390x631 the list (356 px) is
+    // shorter than the end card (372 px); the card is then on screen as far as the list holds it: its foot inside, and the
+    // list showing nothing but the card and Keep practising (until then the whole card fitted)
+    const r = rect("[data-session-complete]"), m = rect("[data-plan-more]"), shown = Math.min(r.bottom, box.bottom) - Math.max(r.top, box.top)
+    return { end: inside("[data-session-complete]") || (r.bottom <= box.bottom + 1 && shown >= box.height - m.height - 1), more: inside("[data-plan-more]"), kept: (window as any).__endCard.isConnected,
       // until v1.290.0 the two technique buttons sat between the card and its end; they moved to the drawer's foot (L1)
       gap: rect("[data-session-complete]").top - rect("[data-practice-keys]").bottom };
   });

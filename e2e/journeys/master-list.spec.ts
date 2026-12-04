@@ -310,13 +310,18 @@ for (const touch of [true, false]) {
       expect(await page.locator("[data-master-row][data-on]").evaluate((el) => el.nextElementSibling?.matches("[data-master-ask]")), "the card opens in place, under its row").toBe(true)
       await expect(page.locator("[data-practice-section]"), "the slim line names the place").toHaveText(`${dot(seats[0])} · position 1 of ${(await page.evaluate(() => (window as W).__neural._session.plan.visits.length))}`)
       await expect(page.locator("[data-master-start]"), "the button has become the slim line").toBeHidden()
-      // the navigation, in thumb reach: the foot of the screen, every control at least 44 px
+      // the navigation, in thumb reach: the foot of the screen, every control at least 44 px. v1.359.0 (the owner's lab "medal"
+      // #44 / #46): the drawer's own foot stays in practice, its goal slab under the navigation as one bottom block, so the
+      // navigation stands on that foot, which ends at the screen's bottom (until then the foot was hidden and the navigation's
+      // top was within 110 px of the screen's bottom: at 390x631 it is now about 120 px higher)
       const dock = await page.locator("[data-master-dock]").evaluate((el) => {
-        const r = el.getBoundingClientRect()
-        return { top: r.top, bottom: r.bottom, h: innerHeight, sizes: [...el.querySelectorAll("button")].map((c) => Math.round(c.getBoundingClientRect().height)) }
+        const r = el.getBoundingClientRect(), f = document.querySelector(".ng-acctwrap")!.getBoundingClientRect()
+        return { top: r.top, bottom: r.bottom, h: innerHeight, foot: { top: f.top, bottom: f.bottom }, sizes: [...el.querySelectorAll("button")].map((c) => Math.round(c.getBoundingClientRect().height)) }
       })
       expect(dock.bottom, "inside the screen").toBeLessThanOrEqual(dock.h)
-      expect(dock.top, "at the foot, in thumb reach").toBeGreaterThan(dock.h - 110)
+      const gap = Math.round(dock.foot.top - dock.bottom)
+      expect(gap >= 0 && gap <= 16, `at the foot: on the drawer's own foot, nothing between but the pinned foot's 16 px ${JSON.stringify(dock)}`).toBe(true)
+      expect([Math.round(dock.foot.bottom), dock.foot.top > dock.h - 130], `which ends at the screen's bottom, the slab and the you row ${JSON.stringify(dock)}`).toEqual([dock.h, true])
       for (const h of dock.sizes) expect(h).toBeGreaterThanOrEqual(44)
       // L1-R0: ONE bar for the open ask, in the foot: ≡, then the card's own ‹ Reveal ›; the card keeps no button row
       const bar = "[data-master-dock] [data-master-bar]"
@@ -466,11 +471,14 @@ for (const touch of [true, false]) {
       await expect(page.locator(`${row} [data-master-prog]`), "open: the figure beside the count agrees with it").toHaveText(`0/${cut!.due}`)
       let left = cut!.due
       // a point measured now and pressed later, back to back with another: the session walks to the next unfinished deck 520 ms
-      // after a deck's last answer, and the two presses below must both land inside that time, by real input
+      // after a deck's last answer, and the two presses below must both land inside that time, by real input. v1.359.0: the
+      // drawer's foot stays in practice (the owner's lab "medal" #44 / #46), so at 390x631 the list shows fewer rows and the place's
+      // own row may sit below the fold: it is scrolled to in the same breath (a scroll is not a press, and moves no session)
       const point = async (sel: string, what: string) => {
         const at = await page.evaluate((q) => {
           const el = document.querySelector(q) as HTMLElement | null
           if (!el) return { ok: false, x: 0, y: 0 }
+          el.scrollIntoView({ block: "nearest" })
           const r = el.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2, top = document.elementFromPoint(x, y)
           return { ok: !!top && (top === el || el.contains(top)) && x >= 0 && y >= 0 && x <= innerWidth && y <= innerHeight, x, y }
         }, sel)
@@ -682,7 +690,7 @@ for (const touch of [true, false]) {
       // the two belt rows of the panel, and the number as the app holds it
       const rows = () => page.evaluate(() => {
         const a = (window as W).__neural, of = (sel: string) => { const el = document.querySelector(sel) as HTMLElement | null; return el ? { n: el.getAttribute("data-belt-number"), on: !!el.offsetParent && el.getClientRects().length > 0 } : null }
-        return { now: String(Math.floor(a.rating().points)), master: of("[data-master-top] [data-belt-number]"), drawer: of("[data-explore-stats] [data-belt-number]") }
+        return { now: String(Math.floor(a.rating().points)), master: of("[data-master-top] [data-belt-number]"), drawer: of(".ngAcctChip .ng-you-av[data-belt-number]") }
       })
       await openMaster(page, touch)
       await expect.poll(async () => (await rows()).master?.n, { timeout: 15_000, message: "premise: the list's own row prints a number" }).toMatch(/^\d{4}$/)
@@ -699,15 +707,18 @@ for (const touch of [true, false]) {
       const after = await rows()
       expect(Number(after.now), `premise: the number moved by a whole point or more (${open.now} → ${after.now})`).toBeLessThan(Number(open.now))
       // PUX1: the page's own belt line stays on top with a place open (the owner, 1 Dec) and prints the number after the
-      // answer; the drawer's own row stays out of sight
-      expect(after.drawer ? after.drawer.on : false, "(the drawer's own row is not on screen)").toBe(false)
+      // answer; the drawer's own row stays out of sight. v1.359.0 (the owner's lab "medal" #10, #89): the drawer's list has no
+      // belt row; the badge's avatar holds the number it wears (`data-belt-number`, before: `[data-explore-stats] [data-belt-number]`)
+      // (until v1.359.0 "the drawer's own row is not on screen"; the foot now stays in practice, #44, and its avatar wears the
+      // same reading, so it holds the number after the answer as the page's line does)
+      await expect.poll(async () => { const r = await rows(); return r.drawer ? [r.drawer.on, r.drawer.n] : null }, { timeout: 15_000, message: "the badge's avatar, on screen in practice, holds the number after the answer" }).toEqual([true, after.now])
       await expect.poll(async () => { const r = await rows(); return [r.master!.on, r.master!.n] }, { timeout: 15_000, message: "with a place open the belt line is on screen and prints the number after the answer" }).toEqual([true, after.now])
       // back to the list: the row on screen reads the number as it is now
       await press(page, "[data-master-list]", "back to the list", touch, false)
       await expect.poll(async () => { const r = await rows(); return [r.master!.on, r.master!.n] }, { timeout: 15_000, message: "the list's own row prints the number as it is now, not as it was when the page opened" }).toEqual([true, after.now])
       // and the drawer's own row, when the drawer's list is back
       await press(page, "[data-drawer-back], .ng-drawer-back, [aria-label=\"Back to the sidebar\"]", "‹ Master the game (Back)", touch, false)
-      await expect.poll(async () => { const r = await rows(); return r.drawer ? [r.drawer.on, r.drawer.n] : null }, { timeout: 15_000, message: "the drawer's own row prints it too" }).toEqual([true, after.now])
+      await expect.poll(async () => { const r = await rows(); return r.drawer ? [r.drawer.on, r.drawer.n] : null }, { timeout: 15_000, message: "the badge's avatar holds it too" }).toEqual([true, after.now])
       await clean(page, "the belt row")
     })
 

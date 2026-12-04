@@ -876,15 +876,20 @@ test.describe("a drag (1440x900)", () => {
     const cam0 = await camOf(page)
     await pullBack(page, 2, cam0)
     await watchCands(page)
-    // pressed on the open map above the row, then 120 moves of 6 px left and 2 px down and 120 straight back, one drawn
-    // frame each (R1 finding 7; R2 D2: a drag that REVERSES brings back orbs that left the canvas, with their names)
-    const at = { x: 1300, y: 330 }
+    // pressed on the open map above the row, then 120 moves of 6 px right and 2 px down and 120 straight back, one drawn
+    // frame each (R1 finding 7; R2 D2: a drag that REVERSES brings back orbs that left the canvas, with their names).
+    // v1.359.0: the mirror of the drag until then (from x 1300, 6 px LEFT). The reading index now starts under the map's search
+    // icon, which moved into the drawer button's column (the owner's lab "medal" #30), so it ends 44 px lower, over the strip
+    // between it and the legend where the names that left with their orbs had stood (2 such names with the index at its old
+    // top, 0 at its new one, this build, measured): the rule below had no subject. Rightwards the names that go with their orbs
+    // under the reading column stand at its right edge (3 such names, 1 back while moving, measured three times alike)
+    const at = { x: 300, y: 330 }
     expect(await page.evaluate((p) => document.elementFromPoint(p.x, p.y) === (window as W).__neural.canvas, at), "the drag starts on the map").toBe(true)
     await page.mouse.move(at.x, at.y); await page.mouse.down()
     const rec: W[] = [], off: string[] = []
     for (let k = 1; k <= 240; k++) {
       const d = k <= 120 ? k : 240 - k
-      await page.mouse.move(at.x - 6 * d, at.y + 2 * d)
+      await page.mouse.move(at.x + 6 * d, at.y + 2 * d)
       const f = await recFrame(page)
       rec.push(f)
       if (k % 20 === 0) { const r = await audit(page); off.push(...r.offOrb.concat(r.hidOrb).map((x: string) => `step ${k}: ${x}`)) }

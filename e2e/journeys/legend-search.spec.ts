@@ -19,7 +19,9 @@ import { journey } from "../dsl"
  *  - the bar steps aside when its box meets the index's or comes within 12px of it (at 1440x806 the gap is 6px), and comes
  *    back when there is room (1440x900); the film's seat row keeps the figure; every index row stays reachable (1440x560 by
  *    wheel, 1366x768 by touch) and answers its press.
- *  - the search icon is a 44px target 6px right of the drawer button, at its top, covering neither the index nor the stage;
+ *  - the search icon is a 44px target under the drawer button, in its column (v1.359.0, the owner's lab "medal" #30: at the
+ *    drawer's search box row, top 62; until then 6px right of the drawer button, at its top, owner note 3 above), covering
+ *    neither the index nor the stage;
  *    every sampled point of it at 390x631 hits it; a press opens the drawer with its search box focused; it is hidden while the
  *    drawer is open; "/" takes the same seam.
  * HARNESS: frames move only with `j.advance` (test mode arms no rAF loop), so each read pumps one first. The DSL serves `{}`
@@ -173,6 +175,9 @@ test.describe("1366x768, by touch", () => {
     const b = await bar(page)
     expect(b.toc && b.left < b.toc.right && b.top < b.toc.bottom + 12, `premise: the bar meets the index or its clearance ${JSON.stringify(b)}`).toBe(true)
     await expect(page.locator(".ng-winbar"), "the bar is away").toBeHidden()
+    // v1.359.0: the index starts under the search icon now (the owner's lab "medal" #30), 44px lower, so at 768 its last row is
+    // a short scroll of the index away, scrolled as a player swipes it (the index's whole fit is the reading index's bake)
+    await page.evaluate(() => { const rows = document.querySelectorAll(".ng-reader-toc-row a"); rows[rows.length - 1].scrollIntoView({ block: "nearest" }) })
     const row = await page.evaluate(() => {
       const rows = [...document.querySelectorAll(".ng-reader-toc-row a")] as HTMLElement[], last = rows[rows.length - 1], r = last.getBoundingClientRect()
       const e = document.elementFromPoint(r.left + 24, r.top + r.height / 2)
@@ -194,9 +199,11 @@ const icon = (page: Page) => page.evaluate(() => {
     ["top-left", r.left + k, r.top + k], ["top-right", r.right - k, r.top + k], ["bottom-left", r.left + k, r.bottom - k], ["bottom-right", r.right - k, r.bottom - k]]
   const missed = pts.filter(([, x, y]) => { const e = document.elementFromPoint(x, y); return !e || !s.contains(e) }).map(([n]) => n)
   const below = (el: HTMLElement | null) => { if (!el?.isConnected || el.hidden) return null; const b = el.getBoundingClientRect(); return b.width && b.height && b.left < r.right && b.right > r.left ? Math.round(b.top) : null }
-  const band = a._reader?.nodeBand?.top ?? null
+  const band = a._reader?.nodeBand?.top ?? null, at = a.currentPos, sc = a.W / a.cam.vw
+  const pt = at >= 0 ? (({ x, y }) => ({ x: a.W / 2 + (x - a.cam.cx) * sc, y: a.H / 2 + (y - a.cam.cy) * sc }))(a.pairMid(a.nodes[at])) : null
   return { box: [r.left, r.top, r.width, r.height], logo: [lr.left, lr.top, lr.width, lr.height], label: s.getAttribute("aria-label"), missed, bottom: r.bottom,
-    tocTop: below(a._readerTocEl), bandTop: band, cardTop: below(a._landEl), filmTop: below(a._landFilmEl), handTop: below(a.optionsRef.current), articleTop: below(a._reader?.articleEl) }
+    tocTop: below(a._readerTocEl), bandTop: band, cardTop: below(a._landEl), filmTop: below(a._landFilmEl), handTop: below(a.optionsRef.current), articleTop: below(a._reader?.articleEl),
+    place: pt && { x: Math.round(pt.x), y: Math.round(pt.y), under: pt.x > r.left - 24 && pt.x < r.right + 24 && pt.y > r.top - 24 && pt.y < r.bottom + 24 } }
 })
 const opened = (page: Page) => page.evaluate(() => {
   const a = (window as W).__neural, s = document.querySelector(".ng-search") as HTMLElement
@@ -206,7 +213,7 @@ const opened = (page: Page) => page.evaluate(() => {
 for (const [width, height, touch] of [[390, 631, true], [1440, 900, false]] as [number, number, boolean][]) {
   test.describe(`search ${width}x${height}`, () => {
     test.use({ viewport: { width, height }, hasTouch: touch, isMobile: touch })
-    test(`v1.254.0: the search icon beside the drawer button opens search (${width}x${height}, by ${touch ? "touch" : "mouse"})`, async ({ page }) => {
+    test(`v1.254.0: the search icon under the drawer button opens search (${width}x${height}, by ${touch ? "touch" : "mouse"})`, async ({ page }) => {
       const j = journey(page)
       await j.boot("/Positions/Mount/Top")
       await expect(page.locator('[data-reader][data-reader-ready="true"]')).toBeVisible()
@@ -214,13 +221,23 @@ for (const [width, height, touch] of [[390, 631, true], [1440, 900, false]] as [
       const g = await icon(page)
       expect(g.label, "it is named Search").toBe("Search")
       expect([g.box[2], g.box[3]], "a 44px target").toEqual([44, 44])
-      expect([g.box[0] - (g.logo[0] + g.logo[2]), g.box[1] - g.logo[1]], "6px right of the drawer button, at its top").toEqual([6, 0])
+      // v1.359.0 (#30): under the drawer button, in its column, at the row of the drawer's own search box (read once it
+      // opens, below); until then `[6, 0]`, "6px right of the drawer button, at its top"
+      expect(g.box[0], "in the drawer button's column").toBe(g.logo[0])
+      expect(g.box[1], "under the drawer button").toBeGreaterThanOrEqual(g.logo[1] + g.logo[3])
       expect(g.missed, `every sampled point of the icon hits it (elementFromPoint), ${JSON.stringify(g)}`).toEqual([])
-      for (const [what, top] of [["the index", g.tocTop], ["the node band", g.bandTop], ["the card", g.cardTop], ["the film", g.filmTop], ["the hand", g.handTop], ["the article", g.articleTop]] as [string, number | null][])
+      for (const [what, top] of [["the index", g.tocTop], ["the card", g.cardTop], ["the film", g.filmTop], ["the hand", g.handTop], ["the article", g.articleTop]] as [string, number | null][])
         if (top != null) expect(top, `${what} starts below the icon ${JSON.stringify(g)}`).toBeGreaterThanOrEqual(g.bottom)
+      // the stage: the node band spans the width, so in the drawer button's column the icon now sits over its left edge (#30);
+      // it starts below the drawer button's row, as it is measured from, and the landed place is framed clear of the icon
+      // (until v1.359.0 the icon sat in that row and "the node band starts below the icon" held)
+      expect(g.bandTop, `the node band starts below the drawer button ${JSON.stringify(g)}`).toBeGreaterThanOrEqual(g.logo[1] + g.logo[3])
+      expect(g.place, `premise: the page's place is the one landed on ${JSON.stringify(g)}`).not.toBeNull()
+      expect(g.place!.under, `the landed place is framed clear of the icon, by 24px ${JSON.stringify(g)}`).toBe(false)
       if (touch) await page.touchscreen.tap(g.box[0] + 22, g.box[1] + 22)
       else await j.clickByMouse(".ng-search", "the search icon")
       await expect.poll(() => opened(page), { message: "a press opens the drawer with its search box focused" }).toEqual({ drawer: true, focused: true, icon: "hidden", via: ["icon"] })
+      expect(await page.evaluate(() => document.querySelector(".ng-explorer-search")!.getBoundingClientRect().top), "the icon sat at the row it opens into (#30)").toBe(g.box[1])
       await page.keyboard.type("armbar")
       await expect(page.locator(".ng-learning-list"), "the drawer's search answers").toContainText(/armbar/i)
       const shut = await page.evaluate(() => { const r = document.querySelector(".ng-explorer-close")!.getBoundingClientRect(); return [r.left + r.width / 2, r.top + r.height / 2] as [number, number] })
@@ -247,7 +264,8 @@ for (const [width, height, touch] of [[390, 631, true], [1440, 900, false]] as [
 //     search-icon-capture (the icon's pointerdown stop removed, §6.1) ...... a press opens the drawer
 //     search-icon-over-drawer / search-no-focus (390 by touch) ............. a press opens the drawer
 //     slash-own-path ("/" off the seam) .................................... "/" takes the same seam
-//     search-phone-seat-lost (neural.css) .................................. 6px right of the drawer button
+//     search-phone-seat-lost (neural.css) .................................. 6px right of the drawer button (v1.359.0: "under the
+//                                                                            drawer button, in its column")
 //     winbar-away-on-map-alone (WINBAR2: the bar away under a column not on screen, 768) .. the map alone keeps the win bar
 //   tests/artifacts/article_sections_mutants.mjs
 //     ghost-press-reopens-card (the button guard removed, 768 by touch) .... the tap that closed the card does not reopen it

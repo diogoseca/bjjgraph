@@ -6,10 +6,14 @@ import { journey } from "../dsl"
 /** THE BELT IN THE DRAWER ROW (v1.276.0, STAGE2; owner U159 a, U162 a, U169 c; the orchestrator's rulings STAGE2-GO).
  *
  * What a player SEES and what a press does, in a real browser on the served build, at 1440x900 by mouse and 390x631 by
- * touch: the drawer's "Master the game" row wears the belt (the held level, never below the Path's), the number only once
- * its live check has landed (a quiet placeholder of the number's width until then, so nothing jumps), rounded down, the
- * line of distances under it, the dip's second line when the number sits below what is worn, and a tap on the row still
- * opening today's session. Reading the row writes nothing but the one added value (`belts.lvl`), compared key by key.
+ * touch: the belt worn (the held level, never below the Path's), the number only once its live check has landed, rounded
+ * down, the line of distances, the dip's second line when the number sits below what is worn, and a tap on today's door
+ * opening today's session. Reading the belt writes nothing but the one added value (`belts.lvl`), compared key by key.
+ * v1.359.0 (the owner's lab "medal" #10, #89): THE DRAWER'S ROW LEFT. The drawer's Master the game row became the goal slab at
+ * its foot, and the belt is worn by the badge's avatar beside it (`.ngAcctChip .ng-you-av`: `data-belt`, `data-stripes`,
+ * `data-belt-state`, `data-belt-number`); the number and its lines are Master the game's own belt row's
+ * (`[data-master-top] [data-belt-row]`, one press away). So the drawer opening is read off the avatar, and the row off Master
+ * the game; the placeholder's width claim went with the drawer's row (the avatar holds no number but black's tag).
  *
  * The law (the levels, the merge, the guest, the promotion, a reopen) is pinned headless in tests/belt_row.test.mjs with
  * its mutants; the words are pinned there from the rendered markup. This file pins the browser's half: the order of the
@@ -54,14 +58,20 @@ const stored = (page: Page) => page.evaluate((k) => {
   return { keys: out, blob: raw ? JSON.parse(raw).blob : null }
 }, KEY)
 
-/** what the row shows, measured */
+/** what the badge's avatar wears, and the badge's box (v1.359.0) */
+const youState = (page: Page) => page.evaluate(() => {
+  const el = document.querySelector(".ngAcctChip .ng-you-av") as HTMLElement, r = (document.querySelector(".ngAcctChip") as HTMLElement).getBoundingClientRect()
+  return { state: el.getAttribute("data-belt-state"), belt: el.getAttribute("data-belt"), stripes: el.getAttribute("data-stripes"), number: el.getAttribute("data-belt-number"),
+    box: [r.left, r.top, r.width, r.height] }
+})
+/** what Master the game's belt row shows, measured */
 const rowState = (page: Page) => page.evaluate(() => {
-  const el = document.querySelector("[data-belt-row]") as HTMLElement | null
+  const el = document.querySelector("[data-master-top] [data-belt-row]") as HTMLElement | null
   if (!el) return null
   const belt = el.querySelector(".ng-belt") as HTMLElement, num = el.querySelector(".ng-belt-num") as HTMLElement
   const lines = [...el.querySelectorAll("[data-belt-line] > div")].map((d) => (d as HTMLElement).innerText.replace(/ /g, " ").trim()).filter(Boolean)
   const clipped = [...el.querySelectorAll("[data-belt-line] > div, .ng-belt-num")].some((d) => (d as HTMLElement).scrollWidth > (d as HTMLElement).clientWidth + 1)
-  const drawer = (el.closest("[data-explore-stats]") as HTMLElement | null)?.getBoundingClientRect()   // the list box it sits in
+  const drawer = (el.closest(".ng-drill") as HTMLElement | null)?.getBoundingClientRect()   // the drawer it sits in
   const r = el.getBoundingClientRect(), b = belt.getBoundingClientRect(), n = num.getBoundingClientRect()
   return { state: el.getAttribute("data-belt-state"), belt: belt.getAttribute("data-belt"), stripes: belt.getAttribute("data-stripes"),
     number: num.getAttribute("data-belt-number"), hidden: getComputedStyle(num).visibility === "hidden", beltW: Math.round(b.width), numW: Math.round(n.width), lines, clipped,
@@ -101,25 +111,22 @@ async function story(page: Page, touch: boolean) {
     await r.fulfill({ status: 200, contentType: "application/json", body: readFileSync(resolve(SERVED, "flashcards", name), "utf8") })
   })
 
-  // 1. the drawer opens: the row wears the belt held, a quiet placeholder, no number, no line
+  // 1. the drawer opens: the avatar wears the belt held, no number
   await press(page, ".ng-logo", "the drawer icon", touch)
   await expect(page.locator(".ng-drawer-head")).toBeVisible()
-  await expect(page.locator("[data-belt-row]")).toHaveAttribute("data-belt-state", "wait")
-  const waiting = (await rowState(page))!
-  expect([waiting.belt, waiting.stripes, waiting.number, waiting.lines], "waiting: the belt held, no number, no line").toEqual(["white", "0", "", []])
-  expect([waiting.hidden, waiting.numW > 20], "a quiet placeholder: invisible, the width of a number").toEqual([true, true])
+  const you = page.locator(".ngAcctChip .ng-you-av")
+  await expect(you).toHaveAttribute("data-belt-state", "wait")
+  const waiting = await youState(page)
+  expect([waiting.belt, waiting.stripes, waiting.number], "waiting: the belt held, no number").toEqual(["white", "0", ""])
 
-  // 2. the check lands: the number, rounded down, and the line; nothing jumped
+  // 2. the check lands: the number, rounded down; nothing jumped
   release()
-  await expect(page.locator("[data-belt-row]")).toHaveAttribute("data-belt-state", "ok", { timeout: 30_000 })
-  const landed = (await rowState(page))!
+  await expect(you).toHaveAttribute("data-belt-state", "ok", { timeout: 30_000 })
+  const landed = await youState(page)
   expect(landed.number, "the number: the unit's for the same record, rounded down").toBe(shown)
-  expect([landed.beltW, landed.numW], "nothing jumps when it lands: the belt and the number's box keep their widths").toEqual([waiting.beltW, waiting.numW])
-  expect(landed.lines.length, "one line of distances, no dip").toBe(1)
-  expect(landed.lines[0]).toMatch(/^\d+ to (your (1st|2nd|3rd|4th) stripe( · \d+ to (blue|purple|brown|black))?|blue|purple|brown|black)$/)
-  expect([landed.clipped, landed.inside], "no text clips, and the row stays inside the drawer").toEqual([false, true])
+  expect(landed.box, "nothing jumps when it lands: the badge keeps its box").toEqual(waiting.box)
 
-  // 3. reading the row wrote nothing but the added value (the boot's seed was flushed above, so only a rise can show)
+  // 3. reading the belt wrote nothing but the added value (the boot's seed was flushed above, so only a rise can show)
   await page.waitForTimeout(2_500)
   const after = await stored(page)
   for (const k of new Set([...Object.keys(before.keys), ...Object.keys(after.keys)])) {
@@ -133,17 +140,23 @@ async function story(page: Page, touch: boolean) {
     expect(b1[k], "the blob's " + k + " is unchanged").toEqual(b0[k])
   }
 
-  // 4. the row's hit target and its tap are unchanged: a press on the row opens today's session
+  // 4. today's door (the goal slab, v1.359.0) says what a tap does and opens today's session; Master the game's own row carries
+  // the number and the line of distances
   const hit = await page.evaluate(() => {
-    const row = document.querySelector('[data-explore-stats] [data-b="due"]') as HTMLElement, belt = document.querySelector("[data-belt-row] .ng-belt") as HTMLElement
-    const b = belt.getBoundingClientRect(), top = document.elementFromPoint(b.left + b.width / 2, b.top + b.height / 2)
-    return { h: Math.round(row.getBoundingClientRect().height), title: row.title, beltInRow: row.contains(top) }
+    const row = document.querySelector('[data-explore-stats] [data-b="due"]') as HTMLElement
+    return { h: Math.round(row.getBoundingClientRect().height), title: row.title }
   })
-  expect(hit.h, "the row is the 40px row it was").toBe(40)
-  expect(hit.beltInRow, "the belt sits under the row, not inside its button").toBe(false)
+  expect(hit.h, "the slab is its 44px door").toBe(44)
   expect(hit.title, "its tooltip says what a tap does").toMatch(/^Start today's session · /)
-  await press(page, '[data-explore-stats] [data-b="due"]', "the Master the game row", touch)
+  await press(page, '[data-explore-stats] [data-b="due"]', "the goal slab", touch)
   await expect(page.locator(".ng-drawer-brand"), "a tap opens today's session, named").toHaveText("‹ Master the game")
+  await journey(page).masterList()
+  await expect(page.locator("[data-master-top] [data-belt-row]")).toHaveAttribute("data-belt-state", "ok", { timeout: 30_000 })
+  const row = (await rowState(page))!
+  expect([row.belt, row.stripes, row.number], "Master the game's row: the same belt and number").toEqual(["white", "0", shown])
+  expect(row.lines.length, "one line of distances, no dip").toBe(1)
+  expect(row.lines[0]).toMatch(/^\d+ to (your (1st|2nd|3rd|4th) stripe( · \d+ to (blue|purple|brown|black))?|blue|purple|brown|black)$/)
+  expect([row.clipped, row.inside], "no text clips, and the row stays inside the drawer").toEqual([false, true])
 }
 
 async function dip(page: Page, touch: boolean) {
@@ -153,7 +166,12 @@ async function dip(page: Page, touch: boolean) {
   const blob = { ...fx.blob, belts: { won: {}, lvl: { n: 7, t: 1 } } }
   await bootSeeded(page, { day: fx.day, blob })
   await press(page, ".ng-logo", "the drawer icon", touch)
-  await expect(page.locator("[data-belt-row]")).toHaveAttribute("data-belt-state", "ok", { timeout: 30_000 })
+  await expect(page.locator(".ngAcctChip .ng-you-av")).toHaveAttribute("data-belt-state", "ok", { timeout: 30_000 })
+  const you = await youState(page)
+  expect([you.belt, you.stripes], "the avatar: the stripes stay, blue, two").toEqual(["blue", "2"])
+  await press(page, '[data-explore-stats] [data-b="due"]', "the goal slab", touch)
+  await journey(page).masterList()
+  await expect(page.locator("[data-master-top] [data-belt-row]")).toHaveAttribute("data-belt-state", "ok", { timeout: 30_000 })
   const r = (await rowState(page))!
   expect([r.belt, r.stripes], "the stripes stay: blue, two").toEqual(["blue", "2"])
   expect(r.lines.length, "the dip's second line").toBe(2)
@@ -193,8 +211,8 @@ async function flip(page: Page, touch: boolean) {
   await bootSeeded(page, { day: fx.day, blob: { ...fx.blob, srs } })
   expect(await page.evaluate(() => (window as W).__neural._giMode), "the page boots in gi").toBe("gi")
   await press(page, ".ng-logo", "the drawer icon", touch)
-  await expect(page.locator("[data-belt-row]")).toHaveAttribute("data-belt-state", "ok", { timeout: 30_000 })
-  expect((await rowState(page))!.number, "gi: the unit's gi number").toBe(gi)
+  await expect(page.locator(".ngAcctChip .ng-you-av")).toHaveAttribute("data-belt-state", "ok", { timeout: 30_000 })
+  expect((await youState(page)).number, "gi: the unit's gi number").toBe(gi)
   // Settings over the open drawer: the badge, Settings, Rolling, No-gi, each pressed as a player does
   await press(page, ".ngAcctChip", "the badge", touch)
   await expect(page.locator("[data-menu-settings]")).toBeVisible()
@@ -207,12 +225,12 @@ async function flip(page: Page, touch: boolean) {
   await page.evaluate(() => document.querySelector("[data-pw-nogi]")!.scrollIntoView({ block: "center" }))
   await press(page, "[data-pw-nogi]", "No-gi", touch)
   expect(await page.evaluate(() => (window as W).__neural._giMode), "the flip landed").toBe("nogi")
-  const after = (await rowState(page))!
+  const after = await youState(page)
   expect(after.number, "never the gi number after the flip").not.toBe(gi)
   expect(after.number, "the no-gi number, read at the flip (the live check landed: nothing fetched)").toBe(nogi)
 }
 
-test("the belt row at 1440 by mouse: the belt held, then the number once checked; nothing jumps; only the level is written; the tap opens today's session", async ({ page }) => {
+test("the belt at 1440 by mouse: the belt held, then the number once checked; nothing jumps; only the level is written; the tap opens today's session", async ({ page }) => {
   await story(page, false)
 })
 test("the dip at 1440: the stripes stay and the second line says so", async ({ page }) => {
@@ -223,7 +241,13 @@ test("a brand-new visitor at 1440: white, no number, one quiet line", async ({ p
   await j.boot("/")
   await expect.poll(() => page.evaluate(() => !!((window as W).__neural.belts && (window as W).__neural.belts.lvl))).toBe(true)
   await press(page, ".ng-logo", "the drawer icon", false)
-  await expect(page.locator("[data-belt-row]")).toHaveAttribute("data-belt-state", "none", { timeout: 30_000 })
+  await expect(page.locator(".ngAcctChip .ng-you-av")).toHaveAttribute("data-belt-state", "none", { timeout: 30_000 })
+  const you = await youState(page)
+  expect([you.belt, you.stripes, you.number], "the avatar: white, no number").toEqual(["white", "0", ""])
+  // its quiet line is Master the game's row's now (v1.359.0)
+  await press(page, '[data-explore-stats] [data-b="due"]', "the goal slab", false)
+  await journey(page).masterList()
+  await expect(page.locator("[data-master-top] [data-belt-row]")).toHaveAttribute("data-belt-state", "none", { timeout: 30_000 })
   const r = (await rowState(page))!
   expect([r.belt, r.stripes, r.number, r.lines]).toEqual(["white", "0", "", ["Answer a few cards to get your number"]])
 })
@@ -234,7 +258,7 @@ test("a gi/no-gi flip in Settings at 1440, the drawer open: the no-gi number, ne
 
 test.describe("phone 390x631, by touch", () => {
   test.use({ viewport: { width: 390, height: 631 }, hasTouch: true, isMobile: true })
-  test("the belt row at 390 by touch: the belt held, then the number once checked; nothing jumps; only the level is written; the tap opens today's session", async ({ page }) => {
+  test("the belt at 390 by touch: the belt held, then the number once checked; nothing jumps; only the level is written; the tap opens today's session", async ({ page }) => {
     await story(page, true)
   })
   test("the dip at 390: the stripes stay and the second line fits", async ({ page }) => {

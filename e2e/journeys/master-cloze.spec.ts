@@ -203,6 +203,8 @@ const tabAway = (page: Page) => page.evaluate(() => {
 })
 /** the tops of the cloze's rows, to a tenth of a pixel */
 const rowTops = (page: Page) => page.locator("[data-cz-row]").evaluateAll((els) => els.map((e) => Math.round(e.getBoundingClientRect().top * 10) / 10))
+/** the same tops, from the cloze's own top: what a scroll of the drawer leaves as it was */
+const rowOffsets = (page: Page) => page.locator("[data-cz-row]").evaluateAll((els) => els.map((e) => Math.round((e.getBoundingClientRect().top - e.closest("[data-cloze]")!.getBoundingClientRect().top) * 10) / 10))
 
 /** a transition's authored success outcomes, from the content source (NOT the wire): [to, probability] best first, ties in authored order.
  *  `title`: the move's full title (the row shows its own name, without the "from <position>" tail). null: not a transition */
@@ -256,12 +258,15 @@ for (const touch of [true, false]) {
       const names = rows.map((r) => r.name!)
       // NOTHING MOVES UNDER THE FINGER AT THE FIRST "Had it?" (L2-R1, finding 3: the line over the rows was two lines only
       // while nothing was tapped, and every row jumped 15 px): each row's top before the first tap, after it, after all four
-      const tops = await rowTops(page), small = await page.locator("[data-cloze] .in small").innerText()
+      // v1.359.0 (the owner's lab "medal" #44, #46): the drawer's foot stays in practice, so at 390x631 the last rows sit below
+      // the fold and are scrolled to, as a player scrolls; the first tap is made with no scroll, and the rows are compared on
+      // the cloze's own top after the rest (until then every row was on screen and all were read on the window's)
+      const tops = await rowTops(page), offs = await rowOffsets(page), small = await page.locator("[data-cloze] .in small").innerText()
       for (const i of [0, 1, 2, 4]) {
-        await press(page, `[data-cz-row]:nth-of-type(${i + 2}) [data-cz-had]`, `Had it? on ${names[i]}`, touch, false)
+        await press(page, `[data-cz-row]:nth-of-type(${i + 2}) [data-cz-had]`, `Had it? on ${names[i]}`, touch, i > 0)
         if (i === 0) expect(await rowTops(page), "no row moves at the first Had it?").toEqual(tops)
       }
-      expect(await rowTops(page), "nor at the taps after it").toEqual(tops)
+      expect(await rowOffsets(page), "nor at the taps after it").toEqual(offs)
       expect([small, await page.locator("[data-cloze] .in small").innerText()], "one small line for both states").toEqual(["Nothing tapped = not yet. Hide puts the blanks back.", "Nothing tapped = not yet. Hide puts the blanks back."])
       const tapped = (await rowsOf(page)).filter((r) => r.had).map((r) => r.name)
       expect(tapped, "the four tapped rows are gold").toEqual([names[0], names[1], names[2], names[4]])
@@ -301,7 +306,8 @@ for (const touch of [true, false]) {
       expect(rows.map((r) => r.when), "each row says when it comes back").toEqual(rows.map((r, i) => (r.had ? `back in ${held[i].row![0] - DAY} days` : "again on Wednesday")))
       expect(rows.filter((r) => r.had).every((r, i) => held[rows.indexOf(r)].row![0] - DAY >= 7), "a Yes on a move a week old comes back in a week or more").toBe(true)
       await expect(page.locator("[data-plan-goal]"), "the day's count reads the six").toContainText("6 of 20 today")
-      await expect(page.locator("[data-badge-today]"), "and the badge's today counts the six moves").toContainText("Today: 6 of 20")
+      // v1.359.0: the goal slab's line (until then the badge's "Today: 6 of 20 cards", `[data-badge-today]`; the lab's #10, #34)
+      await expect(page.locator("[data-goal-slab] [data-goal-line]"), "and the goal slab counts the six moves").toContainText("6 of 20")
       // UNDO'S REACH is at least 44 px each way, measured at its edges (L2-R1, finding 4: the first row covered its lower 8 px)
       const reach = await page.locator("[data-cloze] .un").evaluate((el) => {
         const r = el.getBoundingClientRect(), cx = r.left + r.width / 2, cy = r.top + r.height / 2

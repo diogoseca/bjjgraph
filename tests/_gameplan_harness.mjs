@@ -13,9 +13,10 @@ const knowledge = strip(read("wire-keys.src.js")) + "\n" + (existsSync(path("kno
 // progress-owner.src.js since v1.262.11: the app's roll ledger reads its window, cap and trim from there (`ngFlowTrim`)
 // rating.src.js since v1.278.0: `planSummary` prices the order with the rating's game (`_ratingGame`), and the deferred
 // planner imports practice-queue.src.js (which reads `ngRatingRecall`), both concatenated here as the bundles do; since
-// v1.276.0 the merge's `belts.lvl` line and the drawer's belt row call it too. ONCE: a second copy is a duplicate `const`
+// v1.276.0 the merge's `belts.lvl` line and the drawer's belt row call it too. ONCE: a second copy is a duplicate `const`.
+// belt-avatar.src.js (v1.359.0) beside it: the belt sync and the belt row paint the avatars with it (`_paintYou`)
 const order = strip(read("rating.src.js")) + "\n" + strip(read("practice-queue.src.js"));
-export const gameplanAppSource = knowledge + "\n" + strip(read("belt.src.js")) + "\n" + strip(read("gameplan-debt.src.js")) + "\n" + strip(read("progress-owner.src.js")) + "\n" + order + "\n" + masterList + "\n" + strip(read("gameplan.src.js")) + "\n" + read("app.src.jsx");
+export const gameplanAppSource = knowledge + "\n" + strip(read("belt.src.js")) + "\n" + strip(read("gameplan-debt.src.js")) + "\n" + strip(read("progress-owner.src.js")) + "\n" + order + "\n" + strip(read("belt-avatar.src.js")) + "\n" + masterList + "\n" + strip(read("gameplan.src.js")) + "\n" + read("app.src.jsx");
 // flow.src.js since v1.340.0 (BLEND1): the deferred planner's value order (practice-queue.src.js `ngPracticeValue`) imports FLOW's
 // adjoint, and its bundle carries it, so the stitched runtime does too. Only here: the app source above takes FLOW from its
 // callers (tests/flow.test.mjs hands it in), and a second copy there would be a duplicate declaration

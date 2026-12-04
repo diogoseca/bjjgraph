@@ -611,6 +611,9 @@ test("the wall's one action is reachable where it sits at 390x631", async ({ pag
   expect((await arrive(page, j, "/Submissions/Americana")).wall, "premise: walled").toBe(true)
   await page.evaluate(() => document.querySelector("[data-meter-action]")!.scrollIntoView({ block: "center" }))
   await j.readerLayoutSettled()
+  // one frame of the app's own (v1.359.0): the map's player gives the bottom-left corner to the article that reaches it, read
+  // every frame (`_paintMapYou`); a page runs its frames, the harness only when advanced
+  await j.advance(16)
   const grid = await page.evaluate(() => {
     const b = document.querySelector("[data-meter-action]") as HTMLElement, r = b.getBoundingClientRect(), miss: string[] = []
     for (let i = 0; i < 5; i++) for (let k = 0; k < 3; k++) {

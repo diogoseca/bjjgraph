@@ -9,6 +9,8 @@ import { beforeNeuralAuthNavigate, signInNeuralAuthSDK, waitNeuralAuthOwner } fr
  *
  * What a player SEES and what a press does, on the served build, by mouse at 1440x900 and by touch at 390x631:
  *   belt   the first time his number shows (his first day), under the belt row: "Your belt lives in this browser only."
+ *          (v1.359.0, the owner's lab "medal" #10: the drawer's list has no belt row, its belt is worn by the badge's avatar, so
+ *          there the line stands over the badge's row, under the goal slab; under Master the game's own belt row, as before)
  *   list   his first list, once it holds a technique, on its own row: "Kept in this browser only."
  *   done   a Master the game session's Done card: "Today's N answers are kept in this browser only."
  *   badge  a later day, over the badge: "In this browser only: N cards, N lists and your … belt." (its Save is the badge's)
@@ -99,7 +101,7 @@ async function signInOpened(page: Page) {
   await page.evaluate(() => (window as W).__neural.closeModal())
 }
 
-for (const v of VIEWS) test(`belt (${v.name}): his first number brings the line under the belt row, once a day; Save opens the sign-in`, async ({ page }) => {
+for (const v of VIEWS) test(`belt (${v.name}): his first number brings the line over the badge, once a day; Save opens the sign-in`, async ({ page }) => {
   await page.setViewportSize({ width: v.w, height: v.h })
   const fx = await record(true)
   await bootGuest(page, fx)
@@ -112,13 +114,14 @@ for (const v of VIEWS) test(`belt (${v.name}): his first number brings the line 
     await r.fulfill({ status: 200, contentType: "application/json", body: readFileSync(resolve(SERVED, "flashcards", name), "utf8") })
   })
   await openDrawer(page, v.touch)
-  await expect(page.locator("[data-belt-row]").first()).toHaveAttribute("data-belt-state", "wait")
+  await expect(page.locator(".ngAcctChip .ng-you-av")).toHaveAttribute("data-belt-state", "wait")
   expect(await lines(page), "no number yet: no line").toEqual([])
   release()
-  await expect(page.locator("[data-belt-row]").first()).toHaveAttribute("data-belt-state", "ok", { timeout: 30_000 })
+  await expect(page.locator(".ngAcctChip .ng-you-av")).toHaveAttribute("data-belt-state", "ok", { timeout: 30_000 })
   await expect(page.locator('[data-save-line="belt"]')).toBeVisible()
   expect(await lines(page), "the one line, his belt's").toEqual([{ kind: "belt", text: "Your belt lives in this browser only.", shown: true }])
-  expect(await page.locator('[data-save-line="belt"]').evaluate((el) => !!el.previousElementSibling?.matches("[data-belt-row]")), "it stands under the belt row").toBe(true)
+  // v1.359.0: over the badge's row, under the goal slab (until then "it stands under the belt row", the drawer list's)
+  expect(await page.locator('[data-save-line="belt"]').evaluate((el) => !!el.nextElementSibling?.matches("[data-you-row]") && !!el.previousElementSibling?.matches("[data-goal-slab]")), "it stands over the badge, under the slab").toBe(true)
   const inside = await page.locator('[data-save-line="belt"]').evaluate((el) => { const r = el.getBoundingClientRect(), d = (el.closest(".ng-drill") as HTMLElement).getBoundingClientRect(); return r.left >= d.left && r.right <= d.right + 0.5 })
   expect(inside, "inside the drawer").toBe(true)
   for (const c of ['[data-save-line="belt"] [data-save-line-save]', '[data-save-line="belt"] [data-save-line-x]']) expect(await reach(page, c), c + ": a 44 px target").toEqual([true, true, true, true])
@@ -130,21 +133,21 @@ for (const v of VIEWS) test(`belt (${v.name}): his first number brings the line 
   await closeDrawer(page, v.touch)
   expect(JSON.parse((await marks(page))!), "the day it showed is kept").toEqual({ belt: [fx.day, 0] })
   await openDrawer(page, v.touch)
-  await expect(page.locator("[data-belt-row]").first()).toHaveAttribute("data-belt-state", "ok", { timeout: 30_000 })
+  await expect(page.locator(".ngAcctChip .ng-you-av")).toHaveAttribute("data-belt-state", "ok", { timeout: 30_000 })
   await page.waitForTimeout(400)
   expect(await lines(page), "the same day, reopened: none").toEqual([])
   await page.unroute(/\/flashcards\/live-\d+\.json(\?.*)?$/)
   await journey(page).boot("/", { preserveStorage: true })
   await expect.poll(() => page.evaluate(() => !!(window as W).__neural?._progressLoaded)).toBe(true)
   await openDrawer(page, v.touch)
-  await expect(page.locator("[data-belt-row]").first()).toHaveAttribute("data-belt-state", "ok", { timeout: 30_000 })
+  await expect(page.locator(".ngAcctChip .ng-you-av")).toHaveAttribute("data-belt-state", "ok", { timeout: 30_000 })
   await page.waitForTimeout(400)
   expect(await lines(page), "the same day, after a reload: none").toEqual([])
-  // THE NEXT DAY is a later day: the badge says what is kept here, and the belt row carries nothing
+  // THE NEXT DAY is a later day: the badge says what is kept here, and the belt's line is not shown
   await closeDrawer(page, v.touch)
   await setDay(page, fx.day + 1)
   await openDrawer(page, v.touch)
-  await expect(page.locator("[data-belt-row]").first()).toHaveAttribute("data-belt-state", "ok", { timeout: 30_000 })
+  await expect(page.locator(".ngAcctChip .ng-you-av")).toHaveAttribute("data-belt-state", "ok", { timeout: 30_000 })
   await page.waitForTimeout(400)
   expect((await lines(page)).map((l) => l.kind), "a later day: the badge's line, not the belt's").toEqual(["badge"])
 })
@@ -154,7 +157,7 @@ for (const v of VIEWS) test(`list (${v.name}): his first list says where it is k
   const fx = await record(true)
   await bootGuest(page, fx)
   await openDrawer(page, v.touch)
-  await expect(page.locator("[data-belt-row]").first()).toHaveAttribute("data-belt-state", "ok", { timeout: 30_000 })
+  await expect(page.locator(".ngAcctChip .ng-you-av")).toHaveAttribute("data-belt-state", "ok", { timeout: 30_000 })
   await expect.poll(() => lines(page).then((l) => l.map((x) => x.kind)), { message: "premise: his first day's belt line is on screen" }).toEqual(["belt"])
   await press(page, "[data-lists-new]", "New list", v.touch)
   await expect(page.locator("[data-list-rename]")).toBeFocused()
@@ -214,9 +217,10 @@ test("done (1440 mouse): a Master the game session's Done card says what he just
   await expect(page.locator('[data-session-complete] [data-save-line="done"]')).toBeVisible()
   const done = await lines(page)
   expect(done.map((l) => [l.kind, l.shown]), "one line, in the Done card").toEqual([["done", true]])
-  const today = Number((await page.locator("[data-badge-today]").innerText()).match(/^Today: (\d+) of/)![1])
+  // v1.359.0: the goal slab counts them (until then the badge's "Today: N of 20 cards", `[data-badge-today]`)
+  const today = Number((await page.locator("[data-goal-slab] [data-goal-line]").innerText()).match(/^(\d+) of/)![1])
   expect(today, "premise: the day's answers").toBeGreaterThanOrEqual(20)
-  expect(done[0].text, "it names today's answers as the badge counts them").toBe(`Today's ${today} answers are kept in this browser only.`)
+  expect(done[0].text, "it names today's answers as the goal slab counts them").toBe(`Today's ${today} answers are kept in this browser only.`)
   await page.locator("[data-session-complete]").evaluate((el) => Promise.all(el.getAnimations().map((a) => a.finished)))
   await page.locator('[data-save-line="done"]').scrollIntoViewIfNeeded()
   await j.clickByMouse('[data-save-line="done"] [data-save-line-save]', "the Done line's Save")
@@ -236,7 +240,8 @@ for (const v of VIEWS) test(`badge (${v.name}): a later day names what is kept h
   const cards = await page.evaluate(() => (window as W).__neural._saveHeld().cards)
   expect(cards, "premise: he holds answered cards").toBeGreaterThan(0)
   expect(await lines(page), "the one line, the badge's").toEqual([{ kind: "badge", text: `In this browser only: ${cards} cards and 1 list.`, shown: true }])
-  expect(await page.locator('[data-save-line="badge"]').evaluate((el) => el.nextElementSibling === document.querySelector(".ngAcctChip")), "it stands over the badge").toBe(true)
+  // v1.359.0: over the badge's row (the avatar, the name, the guest's link and the cog; until then the chip itself)
+  expect(await page.locator('[data-save-line="badge"]').evaluate((el) => el.nextElementSibling === document.querySelector("[data-you-row]")), "it stands over the badge").toBe(true)
   await expect(page.locator('[data-save-line="badge"] [data-save-line-save]'), "no Save of its own").toHaveCount(0)
   expect(await reach(page, "[data-badge-save]"), "the badge's Save is a 44 px target").toEqual([true, true, true, true])
   expect(await reach(page, '[data-save-line="badge"] [data-save-line-x]'), "its ✕ is a 44 px target").toEqual([true, true, true, true])

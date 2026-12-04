@@ -104,6 +104,9 @@ const beltRule = stripExports("belt.src.js");
 // rating.src.js (v1.269.0): the ONE definition of the rating — the share of the game recalled now, its points and
 // the belt lines (table a). Pure and shared like the belt rule: the unit suite imports the identical source.
 const ratingRule = stripExports("rating.src.js");
+// belt-avatar.src.js (v1.359.0): the player's belted avatar, drawn once for the sidebar's foot and the map's corner, the
+// knot as one swappable constant, and the slab's next step and pace. Pure like the two above; the unit suite imports it.
+const beltAvatar = stripExports("belt-avatar.src.js");
 {
   // EVERY top-level binding form, not just function/const: two `let NGL_FOO` in one scope is
   // the same SyntaxError, and it would delete the same whole app. (The guard used to scan
@@ -114,7 +117,7 @@ const ratingRule = stripExports("rating.src.js");
         (m) => m[1],
       ),
     );
-  const groups = [["lists-codec.src.js", listsCodec], ["lists.src.js", listsStore], ["flow.src.js", flowKernel], ["wire-keys.src.js", wireKeys], ["knowledge-profile.src.js", knowledgeProfile], ["gameplan-debt.src.js", gameplanDebt], ["progress-owner.src.js", progressOwner], ["systems-demand.src.js", systemsDemand], ["belt.src.js", beltRule], ["rating.src.js", ratingRule]];
+  const groups = [["lists-codec.src.js", listsCodec], ["lists.src.js", listsStore], ["flow.src.js", flowKernel], ["wire-keys.src.js", wireKeys], ["knowledge-profile.src.js", knowledgeProfile], ["gameplan-debt.src.js", gameplanDebt], ["progress-owner.src.js", progressOwner], ["systems-demand.src.js", systemsDemand], ["belt.src.js", beltRule], ["rating.src.js", ratingRule], ["belt-avatar.src.js", beltAvatar]];
   const clash = [];
   for (let a = 0; a < groups.length; a++) {
     for (let b = a + 1; b < groups.length; b++) {
@@ -282,6 +285,10 @@ ${beltRule}
 /* ---- begin rating.src.js (the rating: share of the game recalled now, points, belt lines) ---- */
 ${ratingRule}
 /* ---- end rating.src.js ---- */
+
+/* ---- begin belt-avatar.src.js (the belted avatar: its drawing, the knot, the slab's next step and pace) ---- */
+${beltAvatar}
+/* ---- end belt-avatar.src.js ---- */
 
 /* ---- begin challenge definitions + pure engine ---- */
 ${challengeDefinitions}

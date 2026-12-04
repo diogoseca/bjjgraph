@@ -94,7 +94,7 @@ test("rendered search, singleton and family rows wire real clicks; repainting se
     appendChild(el) { this.children.push(el); }, addEventListener(name, fn) { this.handlers[name] = fn; } });
   globalThis.document = { createElement: element };
   const list = element(); a.explorerListRef = { current: list }; a._viewMode = "explore";
-  for (const name of ["_stopConceptFilm", "_stopSystemPreview", "renderTabSubtitles", "_syncExploreTools", "clearFocus", "_ensureSystems", "_renderSystemsStatus", "_ensureConcepts", "renderLists", "_renderTrain", "_renderRollsHome"]) a[name] = noop;
+  for (const name of ["_stopConceptFilm", "_stopSystemPreview", "renderTabSubtitles", "_syncExploreTools", "clearFocus", "_ensureSystems", "_renderSystemsStatus", "_ensureConcepts", "renderLists", "_renderRollsHome"]) a[name] = noop;
   a.buildExplorer = () => ({ groups: { positions: { Guard: [a.nodes[4]] }, transitions: { Moves: [a.nodes[2], a.nodes[5]] } }, order: [["Positions", "positions"], ["Transitions", "transitions"]] });
   a._exploreSectionOpen = () => true; a._exp = { f: new Set(["transitions|Moves"]) };
   a.nodeMatches = n => n.idx === 2; a.nodeQual = () => ""; a.hex = () => "#fff";

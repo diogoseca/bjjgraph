@@ -97,25 +97,96 @@
   .ng-dr-rank-line b{font-weight:700;color:#eef1f6;font-variant-numeric:tabular-nums;}
   .ng-dr-dot{flex:none;width:8px;height:8px;margin:0 5.5px;border-radius:50%;}
   .ng-dr-none{padding:4px 10px 8px 40px;font-size:12.5px;color:#7e8aa3;}
-  /* THE BADGE: your name and today's numbers at the drawer's foot; the guest's save offer beside it */
-  .ng-acctwrap{flex:none;display:flex;align-items:center;gap:8px;padding:8px 10px 12px;border-top:1px solid rgba(150,170,210,.1);background:rgba(15,17,30,.35);}
-  .ngAcctChip{flex:1;min-width:0;min-height:54px;display:flex;align-items:center;gap:12px;padding:0 8px;border:0;border-radius:12px;background:transparent;color:inherit;font-family:"Plus Jakarta Sans",sans-serif;text-align:left;cursor:pointer;}
-  .ngAcctChip:hover{background:rgba(255,255,255,.05);}
-  .ng-badge-av{flex:none;width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#4a6cff,#9a5cff);color:#fff;font-size:14px;font-weight:700;}
-  .ng-badge-who{flex:1;min-width:0;display:flex;flex-direction:column;gap:3px;}
-  .ng-badge-who>*{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
-  .ng-badge-who b{font-size:14px;font-weight:600;color:#f0f2fa;}
-  .ng-badge-who small{font-size:11.5px;color:#9aa2bd;}
+  /* YOU AND YOUR BELT (v1.359.0, the owner's lab "medal": #10 #12 #13 #26 #29 #30 #34 #37 #44 #46 #89). The drawer's foot is two
+     tiers, the goal slab over you (the drawer's last row); the map's player and play sit on the same spot with the drawer shut.
+     ONE SET OF TOKENS places both, so opening the drawer leaves you where you were: the foot's side and bottom padding, its row,
+     the gap between the tiers and the slab's height. The map's play is centred on the slab's play (89 px up), the player's disc
+     on the badge's (its top 60 px up). */
+  :root{--ng-you-x:12px;--ng-you-pb:12px;--ng-you-row:48px;--ng-you-gap:6px;--ng-slab:44px;}
+  .ng-acctwrap{flex:none;display:flex;flex-direction:column;align-items:stretch;gap:var(--ng-you-gap);padding:8px var(--ng-you-x) var(--ng-you-pb);border-top:1px solid rgba(150,170,210,.1);background:rgba(15,17,30,.35);}
+  .ng-acctwrap button{margin:0;font-family:"Plus Jakarta Sans",sans-serif;-webkit-tap-highlight-color:transparent;box-sizing:border-box;}
+  /* the goal slab (#10, #34): the line, a stitched thread in the belt's colour (green once the goal is met), the play (#29) */
+  .ng-goal-go{position:relative;display:flex;align-items:flex-end;gap:10px;width:100%;height:var(--ng-slab);padding:0 5px 5px 12px;border:1px solid rgba(150,170,210,.14);border-radius:12px;background:rgba(255,255,255,.035);color:inherit;text-align:left;cursor:pointer;transition:border-color .15s,background-color .15s;}
+  .ng-goal-go:hover{border-color:rgba(158,163,255,.4);background:rgba(255,255,255,.05);}
+  .ng-goal-txt{flex:1;min-width:0;align-self:center;display:flex;flex-direction:column;gap:6px;}
+  .ng-goal-line{display:block;font:500 13px/16px "Plus Jakarta Sans",sans-serif;font-variant-numeric:tabular-nums;color:#9aa2bd;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .ng-goal-line b{font-weight:700;color:#f4f6fb;}
+  .ng-goal-thr{position:relative;display:block;height:3px;border-radius:2px;background:rgba(255,255,255,.07);overflow:hidden;}
+  .ng-goal-thr>i{position:absolute;left:0;top:0;bottom:0;width:var(--goal,0%);border-radius:2px;background:repeating-linear-gradient(90deg,rgba(0,0,0,.38) 0 1.5px,transparent 1.5px 3.5px) 0 1px/100% 1px repeat-x,var(--belt,#e6e2d6);transition:width .4s ease;}
+  .ng-goal[data-belt="black"] .ng-goal-thr>i{background:repeating-linear-gradient(90deg,rgba(255,255,255,.45) 0 1.5px,transparent 1.5px 3.5px) 0 1px/100% 1px repeat-x,var(--belt);box-shadow:inset 0 0 0 .5px rgba(255,255,255,.25);}
+  .ng-goal[data-met] .ng-goal-thr>i{background:repeating-linear-gradient(90deg,rgba(0,0,0,.3) 0 1.5px,transparent 1.5px 3.5px) 0 1px/100% 1px repeat-x,#7ee0a8;box-shadow:none;}
+  .ng-goal-play{flex:none;width:34px;height:34px;display:grid;place-items:center;color:#cbd4e6;transition:color .15s;}
+  .ng-goal-go:hover .ng-goal-play{color:#fff;}
+  .ng-goal-play svg,.ng-mapyou-play svg{display:block;margin-left:1px;}
+  .ng-goal-play svg{width:20px;height:20px;}
+  :is(.ng-goal-play,.ng-mapyou-play) path{fill:none;stroke:currentColor;stroke-width:1.7;stroke-linejoin:round;}
+  /* while Master the game is open (#44, #46): the drill foot's own background, and a line that steps down instead of cutting */
+  .ng-goal[data-practicing] .ng-goal-go{background:linear-gradient(rgba(15,17,30,.55),rgba(15,17,30,.55)),#191d31;}
+  /* you, the drawer's last row: the badge (the belted avatar and the name; it opens the menu), the guest's link, the cog */
+  .ng-you{position:relative;display:flex;align-items:center;gap:10px;height:var(--ng-you-row);min-width:0;}
+  .ngAcctChip{flex:1;min-width:0;height:var(--ng-you-row);display:flex;align-items:center;gap:10px;padding:0;border:0;border-radius:12px;background:transparent;color:inherit;text-align:left;cursor:pointer;}
+  .ngAcctChip:hover .ng-badge-av,.ng-mapyou-me:hover .ng-badge-av{filter:brightness(1.1);}
+  .ng-badge-who{flex:1;min-width:0;display:flex;flex-direction:column;justify-content:center;}
+  .ng-you[data-cta] .ng-badge-who{padding-bottom:17px;}
+  .ng-badge-who b{display:block;max-width:100%;font:700 14px/18px "Plus Jakarta Sans",sans-serif;color:#f0f2fa;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
   .ngAcctChip .ph-no-capture{pointer-events:none;}
-  /* the guest's calmer save offer (round 4, after G7 e): quiet outline, not a shouting gradient */
-  .ngSignupCta{flex:none;min-height:34px;padding:0 14px;cursor:pointer;font:700 12px/1 "Plus Jakarta Sans",sans-serif;color:#dce4ff;background:rgba(110,140,255,.12);border:1px solid rgba(140,165,255,.36);border-radius:999px;}
-  .ngSignupCta:hover{background:rgba(110,140,255,.22);}
-  /* SAVE1: the badge's Save is the badge line's Save too, so it reaches 44 px tall without looking any taller */
-  .ngSignupCta{position:relative;}
-  .ngSignupCta::after{content:"";position:absolute;left:-1px;right:-1px;top:-6px;bottom:-6px;}   /* from the padding box: 32 + 12 = 44 */
+  /* the guest's link under his name (#10): "Log in", or the gold "Save" once he has something here; a 44 px target */
+  .ngSignupCta{position:absolute;left:calc(var(--ng-you-row) + 10px);top:25.5px;height:16px;padding:0;border:0;border-radius:4px;background:none;font:650 12px/16px "Plus Jakarta Sans",sans-serif;color:#a9b6ff;cursor:pointer;text-underline-offset:2px;}
+  .ngSignupCta:hover{text-decoration:underline;}
+  .ngSignupCta[data-cta="save"]{color:#e9cf98;}
+  .ngSignupCta::after{content:"";position:absolute;left:50%;top:50%;width:max(calc(100% + 8px),44px);height:44px;transform:translate(-50%,-50%);}
+  .ng-you-cog{position:relative;flex:none;width:34px;height:34px;display:grid;place-items:center;padding:0;border:0;border-radius:10px;background:none;color:#c7cde0;cursor:pointer;transition:background-color .15s,color .15s;}
+  .ng-you-cog::after{content:"";position:absolute;inset:-5px;}
+  .ng-you-cog:hover{background:rgba(255,255,255,.06);color:#f0f2fa;}
+  .ng-you-cog svg{width:18px;height:18px;display:block;}
+  :is(.ng-goal-go,.ngAcctChip,.ngSignupCta,.ng-you-cog,.ng-mapyou-play,.ng-mapyou-me):focus-visible{outline:2px solid #9ea3ff;outline-offset:2px;}
+  /* THE BELTED AVATAR (#89, belt-avatar.src.js): a 38 px disc lifted 6 px, the belt round its bottom only, drawn in SVG over it
+     (`.ng-belt-art`, the knot one constant there), and a black belt's number on a red tag inside the 48 px box (#37). Both class
+     vocabularies are styled, #89's and the knot generator's, so swapping the knot needs no CSS. The stripes are one attribute
+     (`data-stripes`): the slots up to it are white tape, the rest a ghost; black has no slots. */
+  .ng-you-av{position:relative;flex:none;display:block;width:var(--ng-you-row);height:var(--ng-you-row);}
+  .ng-you-av .ng-badge-av{position:absolute;z-index:2;left:5px;top:0;width:38px;height:38px;box-sizing:border-box;padding-bottom:6px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#4a6cff,#9a5cff);color:#fff;font:700 15px/1 "Plus Jakarta Sans",sans-serif;box-shadow:0 0 0 1px rgba(0,0,0,.32),0 0 3px 1px rgba(0,0,0,.3);transition:filter .15s;}
+  .ng-belt-art{position:absolute;z-index:3;left:0;top:0;width:48px;height:56px;overflow:visible;pointer-events:none;filter:drop-shadow(0 1.1px 1.1px rgba(0,0,0,.6)) drop-shadow(0 0 .4px rgba(0,0,0,.45));}
+  .ng-belt-art .cl{fill:var(--belt,#e6e2d6);}
+  .ng-belt-art .st{fill:none;stroke:rgba(0,0,0,.17);stroke-width:.32;stroke-dasharray:.85 .55;}
+  .ng-you-av:not([data-belt="white"]) .ng-belt-art .st{stroke:rgba(255,255,255,.15);}
+  .ng-belt-art .bk{fill:rgba(0,0,0,.2);}
+  .ng-belt-art :is(.hl,.khl){fill:none;stroke:rgba(255,255,255,.55);stroke-width:.45;stroke-linecap:round;}
+  .ng-belt-art .cr{fill:none;stroke:rgba(0,0,0,.3);stroke-width:.5;stroke-linecap:round;}
+  .ng-belt-art .ksh{fill:#000;opacity:.42;}
+  .ng-belt-art .kl{fill:#fff;opacity:.26;}
+  .ng-you-av:not([data-belt="white"]) .ng-belt-art .kl{opacity:.16;}
+  .ng-belt-art .kd{fill:#000;opacity:.2;}
+  .ng-belt-art .kin{fill:#000;}
+  .ng-belt-art .ke{fill:none;stroke:rgba(0,0,0,.42);stroke-width:.32;stroke-linejoin:round;}
+  .ng-belt-art .slv{fill:#141418;}
+  .ng-you-av[data-belt="black"] .ng-belt-art .slv{fill:#b3262d;}
+  .ng-belt-art .sp{fill:rgba(241,237,226,.1);}
+  .ng-you-av[data-stripes="1"] .sp1,.ng-you-av[data-stripes="2"] :is(.sp1,.sp2),.ng-you-av[data-stripes="3"] :is(.sp1,.sp2,.sp3),.ng-you-av[data-stripes="4"] .sp{fill:#f1ede2;}
+  .ng-you-av[data-belt="black"] .ng-belt-art .sp{display:none;}
+  .ng-belt-tag{display:none;position:absolute;z-index:5;left:24px;top:38px;height:12px;padding:0 2px;border-radius:2.5px;background:#b8282f;color:#fff;font:700 8.5px/11px "Plus Jakarta Sans",sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap;box-shadow:0 1px 2px rgba(0,0,0,.55),inset 0 0 0 .5px rgba(255,255,255,.2);pointer-events:none;}
+  .ng-you-av[data-tag] .ng-belt-tag{display:block;}
+  /* THE MAP'S PLAYER AND PLAY (#11, #13, #26, #29, #30): the corner's seat (`[data-map-you]`, its box kept whether it shows or not),
+     under the drawer (z 7 < 8), the play in the map icons' style. `data-crowd`: something else holds the corner (`_paintMapYou`). */
+  .ng-mapyou{position:absolute;z-index:7;left:var(--ng-you-x);bottom:calc(var(--ng-you-pb) - 8px);width:var(--ng-you-row);height:calc(8px + var(--ng-you-row) + var(--ng-you-gap) + 1px + 44px);pointer-events:none;transition:opacity .25s;}
+  .ng-mapyou[data-crowd]{opacity:0;visibility:hidden;transition:opacity .2s,visibility 0s .2s;}
+  /* ...and out of reach at once: while it fades a press is the control's that took the corner, never the player's */
+  .ng-mapyou[data-crowd] button{pointer-events:none!important;}
+  .ng-mapyou button{position:absolute;padding:0;border:0;background:transparent;cursor:pointer;-webkit-tap-highlight-color:transparent;}
+  .ng-mapyou-me{left:0;bottom:0;width:var(--ng-you-row);height:calc(var(--ng-you-row) + 8px);border-radius:12px;}
+  .ng-mapyou-me:active{transform:scale(.97);}
+  .ng-mapyou-me .ng-you-av{position:absolute;left:0;top:0;}
+  .ng-mapyou-play{left:calc((var(--ng-you-row) - 44px) / 2);bottom:calc(8px + var(--ng-you-row) + var(--ng-you-gap) + 1px);width:44px;height:44px;border-radius:12px;display:flex;align-items:center;justify-content:center;color:#cbd4e6;filter:drop-shadow(0 1px 3px rgba(0,0,0,.7));transition:background .14s,color .14s;}
+  .ng-mapyou-play svg{width:22px;height:22px;}
+  .ng-mapyou-play:hover{background:rgba(255,255,255,.07);color:#fff;}
+  /* while the player holds the corner the legend steps right of it (`_paintMapYou`; the legend's own patches, #9 / #35,
+     move it bottom right: not built here) */
+  .ng-mapyou:not([data-crowd]) ~ .ng-legend{left:calc(var(--ng-you-x) + var(--ng-you-row) + 16px)!important;}
+  /* beside him the win bar ends where the reading index's column does (24 + 200 px), so it keeps clear of the reading column
+     as it did at its own seat (WINBAR1's measured test, `barUnder`): 165 px from x 76 would end 5 px inside it at 1440 */
+  @media (min-width:641px){.ng-mapyou:not([data-crowd]) ~ .ng-legend .ng-winbar{width:calc(224px - var(--ng-you-x) - var(--ng-you-row) - 16px)!important;}}
   /* SAVE1 (v1.301.3): THE SAVE LINES (`_saveLineFor`). One quiet line, a faint weave for texture, its Save and its ✕ each a
      44 px target. The badge's line (no Save of its own) wraps the badge onto a second row above the name. */
-  .ng-acctwrap{flex-wrap:wrap;}
   .ng-saveln{display:flex;align-items:center;gap:0;min-height:44px;padding:0 0 0 12px;box-sizing:border-box;border-radius:11px;border:1px solid rgba(140,165,255,.17);background:repeating-linear-gradient(135deg,rgba(160,180,255,.05) 0 1px,transparent 1px 6px),linear-gradient(180deg,rgba(64,82,160,.16),rgba(40,52,110,.12));font:500 12px/1.4 "Plus Jakarta Sans",sans-serif;color:#b6bfd8;text-align:left;}
   .ng-saveln-t{flex:1;min-width:0;padding:7px 4px 7px 0;text-wrap:pretty;}
   .ng-saveln button{flex:none;min-width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center;padding:0;border:0;background:transparent;cursor:pointer;font-family:inherit;color:inherit;}
@@ -126,7 +197,7 @@
   [data-save-line="belt"]{margin:0 12px 10px 41px;}
   [data-save-line="list"]{margin:2px 12px 8px 22px;}
   [data-save-line="done"]{margin:0 0 14px;}
-  [data-save-line="badge"]{flex-basis:100%;margin:0 0 4px;}
+  .ng-acctwrap>[data-save-line]{margin:0;}
   /* the badge's menu, portaled to the root above the badge; the small line carries the secondary links */
   .ng-account-menu{position:absolute;right:0;bottom:calc(100% + 10px);width:236px;flex-direction:column;background:linear-gradient(180deg,rgba(26,30,52,.99),rgba(18,21,38,.99));border:1px solid rgba(130,150,190,.22);border-radius:14px;box-shadow:0 14px 44px rgba(0,0,0,.55);padding:5px;animation:ngCardIn .18s ease both;}
   /* LEGAL3 (v1.264.0): the legal boxes (openLegal). Head, text, footer: the text scrolls between them, so "Extended version" and the
@@ -289,9 +360,9 @@
   @media (max-width:640px){
     .ng-sharecue{bottom:84px!important;right:14px!important;}
     .ng-logo{top:16px!important;left:10px!important;}
-    .ng-search{top:16px!important;left:60px!important;}
+    .ng-search{top:62px!important;left:10px!important;}   /* under the drawer button, in its column (v1.359.0, #30) */
     .ng-drill{width:88vw!important;}
-    .ng-evtoast{width:86vw!important;}
+    .ng-evtoast{width:min(86vw,calc(100vw - 128px))!important;}   /* clear of the drawer button's column (x 10-54), which holds search too since v1.359.0 */
     .ng-optionrow{padding-top:10px!important;padding-bottom:6px!important;gap:9px!important;}
     .ng-optionrow:not([data-flush]){padding-left:12px!important;padding-right:12px!important;}
     .ng-legendkey{display:none!important;}
