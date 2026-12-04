@@ -24632,3 +24632,8 @@ the ceiling is set to that measure in its own commit (ruling A).
   the action line (ESC2's bytes are in it now); deferred 591,635 B, unchanged, so the ceiling stays. The nine LOSS1 unit files and
   analytics_exploration 216 of 216; loss-weight, esc-leaves-roll, the 18 practice journeys and payload-first-hand 330 passed, 3
   skipped (esc-leaves-roll's own touch-viewport skips), 0 failed.
+- **The archive's ceiling, once.** ESC2's entry and this one together put this file 13,773 characters over 2,263,038; the ceiling
+  rose by 50,000 to 2,313,038 in a commit of its own (D-316), and only once: CAP1 (dev v1.361.0) did not raise it again.
+- **Synced with dev v1.361.0 (3914bd147, CAP1), by merge; this PR became v1.362.0.** Eager 399,270 B gzip on a clean build of
+  the merged tree, 730 B under the action line; deferred 591,635 B, unchanged. The ten unit files 216 of 216; loss-weight,
+  content-capstone, the 18 practice journeys and payload-first-hand 249 of 249.
