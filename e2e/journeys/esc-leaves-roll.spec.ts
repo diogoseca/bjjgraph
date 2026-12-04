@@ -736,3 +736,6 @@ for (const v of VIEWS) test.describe(v.name, () => {
 //      at 360)
 // NON-KILL here: none. R10 (`clearOptions`' countdown release) is named in announcer-coherence.spec.ts, M2a-c in
 // restart-notice.spec.ts.
+// ROUND 3 (the reader's round 2, R2-3):
+//  R11 `aside` set only with no pointer in hand (round 2's line): red at "a right press whose pointerup never came…" (the
+//      left click stayed in the roll: the address "/Positions/Mount/Top" at +0.1 s)

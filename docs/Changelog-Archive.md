@@ -24323,13 +24323,16 @@ it would leave the light on a node hidden since it was lit (`validate:surfaces`)
 a press on ANY node leaves it too: "if I click the graph, it exits it". A drag, a swipe or a pinch only moves the camera.
 "During a roll" is `!_roam && !deckShown && !_shownNode() && !(paused && !_played)`; a place's board held before its first
 move (a URL arrival, a list or search pick) is reading, not a roll, and keeps its one press: another place stages there, and
-the pair's other half switches the seat (D-318 U6a, `readingOtherHalf`, ten specs). Three one-press paths are LOST, by the
-ruling:
+the pair's other half switches the seat (D-318 U6a, `readingOtherHalf`, ten specs). Four one-press paths are LOST, by the
+ruling (the fourth named in round 3, when the PR's CI found its spec):
 1. a new roll at another place mid-roll now takes two presses: the first leaves, the second (on the bare map) stages it, as a
    press in free roam always did;
 2. a press on the node you stand on no longer rebuilds the roll there;
 3. at the end screen (the verdict, then the countdown) a press on a place leaves instead of staging it
-   (restart-notice.spec.ts claim 2, rewritten to assert the exit and the second press).
+   (restart-notice.spec.ts claim 2, rewritten to assert the exit and the second press);
+4. during a live roll, switching the read seat by pressing the other half of the place you stand on takes two presses: the
+   first leaves, the second, on that half on the bare map, reads its seat (dual-node-role-url.spec.ts's map-play test,
+   rewritten in round 3). On a held board it is still one press.
 The visible way to start a roll after leaving: a press on any place on the bare map (`stageRollAt`), and in the drawer Last
 rolls and Practise here.
 
@@ -24376,10 +24379,11 @@ radius never growing after the press, the camera back at the whole map. Two faul
 first finder's 700 ms tap landed on a hand card that rose between finding and tapping (the finder now keeps above the hand),
 and where the start's close framing left no bare point it made no tap (it now presses a node).
 
-**Bytes.** Round 1: eager gzip 398,884 B against dev v1.358.0's 398,693 (its deploy log), +191 B (raw +500). Round 2:
-399,109 B, +416 B on dev's base and 891 B under the action line (LOSS1's ~90 B in parallel would leave ~801); deferred
-unchanged (590,461 B). A first reading showed deferred 72,119 B over: a stale worker core from an earlier
-build of this branch, left in `neural/dist/` (which `dev:neural:app` copies whole); removed, the figure is dev's.
+**Bytes.** Round 1: eager gzip 398,884 B against dev v1.358.0's 398,693 (its deploy log), +191 B (raw +500). Round 2: 399,109 B,
++416 B on dev's base and 891 B under the action line (LOSS1's ~90 B in parallel would leave ~801). Round 3: 399,120 B, +427 B on
+dev's base and 880 B under the line (~790 with LOSS1's ~90 B). Deferred unchanged (590,461 B). A first reading showed deferred
+72,119 B over: a stale worker core from an earlier build of this branch, left in `neural/dist/` (which `dev:neural:app` copies
+whole); removed, the figure is dev's.
 
 **Round 2: the reader of PR #508** (`bjj-orchestrator/reports/review-pr508.md`, verdict FIX FIRST). The owner's rule is "no
 trace ... nothing", so a trace that existed before this PR is in scope where `_bareMap` takes it in a few lines.
@@ -24459,3 +24463,22 @@ map with no trace. Read with no real wait, 12 showed the announcer: the 0.45 s C
 the card just played ("Gift Wrap … Executing…", in the hand, fully opaque), which had moved over the point after the survey
 chose it on the canvas. A press on a card is not a press on the map. The journey's own press there, checked to land on the
 canvas, leaves at both sizes.
+
+**Round 3: the reader's round 2** (`bjj-orchestrator/reports/review-pr508.md`, "Round 2", FIX FIRST).
+- **R2-1.** CI shard 1/4 was red on both heads (runs 47373417847 and 47394528118): dual-node-role-url.spec.ts's "native pair
+  clicks during map play keep both role URLs", four places, "Received /". No local run had included that file, and round 2's
+  READY came before its CI finished. A STALE SPEC under ruling a: the test lands in a live roll and presses the other half of
+  the place it stands on, and the node rule sends that press to the close. With the rule removed (mutant NR, dev's routing)
+  the first press switches seats, to "/Positions/<slug>/Bottom". The orchestrator's ruling to keep that switch mid-roll was
+  withdrawn (the owner: any click on the graph during play exits; at the roll's zoom the halves sit under the pointer). The
+  test now asserts the two-press road (header: the steps), both role URLs kept; the loss is the fourth lost path above.
+- **R2-2.** Round 2's F5 tests took the search road, where the reference teardown is a second writer. One 1440 test each now
+  presses a place beside the open drawer (the F4 road) with a countdown up: R10, M2, M2a and M2c are red there; M2b stays
+  green, named (`rollFromPosition` hides the centre itself).
+- **R2-3.** `aside` is recomputed on a press by a pointer the map still holds (a right button's lost pointerup). A journey test
+  dispatches the lost press; with round 2's line (R11) the next left click stays in the roll.
+- **Every spec.** 186 of 336 spec files name a surface this PR touches; the 70 never in a run of mine (57 journeys, 13
+  generated) ran on the final build: 577 passed, 0 red, 0 skipped. The four changed specs in full: 142 passed, 5 skipped
+  (mouse-only, or the drawer beside the map, at 390).
+- **For the capstone PR (F8):** clear after `rollFromPosition`'s ruleset refusal return, and `startBeltTest` must stop when
+  `rollFromPosition` returns false (the reader's two extra paths).

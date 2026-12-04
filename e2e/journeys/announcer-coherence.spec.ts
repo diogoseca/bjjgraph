@@ -273,9 +273,9 @@ test("a Decide countdown does not survive a press on another node", async ({ pag
  * the announcer whole (`_bareMap`). A place picked in the drawer's search is the other road off a live countdown, and it has
  * TWO releases (a probe traced the calls): the reference teardown runs first (`_leaveRollForReference`, whose own
  * `setEvent("", "", "muted")` releases the stamp and blanks the line), then the staging (`rollFromPosition` -> `clearOptions`
- * -> `_dropCountdownEvent`). So `clearOptions`' release alone (R10) is a NON-KILL here as above, named: on every road the suite
- * reaches today another writer releases the stamp too. With both dropped (R10x) this test is red ("the countdown is gone":
- * opacity 1, kicker "Answer"): what it pins is the road's outcome, whichever of its writers does it.
+ * -> `_dropCountdownEvent`). So `clearOptions`' release alone (R10) is a NON-KILL here as above, named: the teardown releases
+ * the stamp too. With both dropped (R10x) this test is red ("the countdown is gone": opacity 1, kicker "Answer"): what it pins
+ * is the road's outcome, whichever of its writers does it. R10 ALONE is red at the next test, the drawer-open map press.
  */
 test("a Decide countdown does not survive a place staged from the drawer's search", async ({ page }) => {
   const j = journey(page);
@@ -320,7 +320,7 @@ test("a Decide countdown does not survive a place staged from the drawer's searc
  * computer a press on a place still stages it in one press (pane law; the reader's F4, ruled to stand), through
  * `stageRollAt` -> `rollFromPosition` -> `clearOptions`. On this road nothing else writes the announcer (no reference teardown,
  * and `rollFromPosition` writes it only when it refuses), so `clearOptions`' release (`_dropCountdownEvent`) is the ONLY writer
- * that takes the line: R10 is red here.
+ * that takes the line: R10 is red here ("the countdown is gone": opacity 1, kicker "Answer").
  */
 test("a Decide countdown does not survive a place pressed beside the open drawer", async ({ page }) => {
   const j = journey(page);

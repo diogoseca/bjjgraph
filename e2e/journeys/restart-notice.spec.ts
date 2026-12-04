@@ -616,3 +616,11 @@ for (const vp of [{ width: 390, height: 631 }, { width: 390, height: 844 }, { wi
 //  (`_leaveRollForReference`: `hideCenter`, `endZoom = false`, `setEvent("", "", "muted")`), so `clearTimers`' end-screen
 //  lines are a second writer there
 //  M2cx `clearTimers`' countdown line AND the teardown's `setEvent` dropped: red at both ("no countdown line")
+// ESC2-R3 (the reader's R2-2), the drawer open with "New roll in N…" up and a place pressed beside it ("with the drawer open
+// while the countdown is up…", 1440): on this road no reference teardown runs, so `clearTimers`' end-screen lines are the
+// writers the test meets first:
+//  M2   red ("no countdown line")
+//  M2a  red ("the round's end framing is over": endZoom stays)
+//  M2c  red ("no countdown line"): the kill the verdict-time test above could not make
+//  M2b  green, NON-KILL, named: `rollFromPosition` hides the centre itself (`hideCenter()` before it holds the clock), a
+//       second writer of the verdict on every staging road

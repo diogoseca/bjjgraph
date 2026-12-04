@@ -17,8 +17,10 @@ import { journey } from "../dsl"
 // (an arrival: the second test) is reading, not a roll, and keeps the one-press switch (D-318 U6a). Until ESC2 the first
 // press switched seats (`stageRollAt`, turned into `_readArticle` of the other role by the reader's U6a wrapper); the PR
 // body and the archive name that loss: during a live roll, switching the read seat takes two presses.
-// Killed by the map-play test: the ESC2 node rule removed (dev's routing: the first press switches), at "the first press
-// left the roll for the bare map".
+// Killed by the map-play test: the ESC2 node rule removed (dev's routing), red at all four "the first press left the roll for
+// the bare map", receiving "/Positions/<slug>/Bottom": dev's one-press switch. position-top-url-is-hub, re-run against the
+// rewrite: red at Half Guard's map-play test (its last read, "/Positions/Half-Guard" for ".../Top") and its keyboard test,
+// green at "in both directions", as above.
 const positions = ["Half-Guard", "Side-Control", "Mount", "Closed-Guard"]
 const ready = '[data-reader-ready="true"]'
 type J = ReturnType<typeof journey>
