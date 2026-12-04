@@ -24619,3 +24619,7 @@ the ceiling is set to that measure in its own commit (ruling A).
 - **Round 3 bytes.** Eager 398,776 B gzip, +83 B on dev v1.358.0's 398,693 B: 1,224 B under the action line, 1,040 B with ESC2's
   184 B. Deferred 591,635 B raw (+41 B on round 2), the ceiling set to that measure in its own commit; 8,365 B remain of the
   owner's 600,000.
+- **Synced with dev v1.359.0 (71b49048c, ESC2), by merge.** Eager 399,206 B gzip on a clean build of the merged tree, 794 B under
+  the action line (ESC2's bytes are in it now); deferred 591,635 B, unchanged, so the ceiling stays. The nine LOSS1 unit files and
+  analytics_exploration 216 of 216; loss-weight, esc-leaves-roll, the 18 practice journeys and payload-first-hand 330 passed, 3
+  skipped (esc-leaves-roll's own touch-viewport skips), 0 failed.
