@@ -278,8 +278,15 @@ const ROLL: Moment[] = [
   } },
 ]
 
+/** Pressed, and the press checked to have landed on the map: a surface still rising on the wall clock (the hand at 390, the
+ *  reader) can take a point between `points()` and the press, and a press it takes is not a press on the map. */
 async function press(page: Page, touch: boolean, p: { x: number; y: number }) {
+  await page.evaluate(() => {
+    const w = window as W; w.__escDown = null
+    addEventListener("pointerdown", (e) => { const t = e.target as W; w.__escDown = t === w.__neural.canvas ? "canvas" : `${t?.tagName}.${String(t?.className || "").slice(0, 40)}` }, { capture: true, once: true })
+  })
   if (touch) await page.touchscreen.tap(p.x, p.y); else await page.mouse.click(p.x, p.y)
+  expect(await page.evaluate(() => (window as W).__escDown), `premise: the press at (${Math.round(p.x)}, ${Math.round(p.y)}) landed on the map`).toBe("canvas")
 }
 
 /** Pressed once, the bare map at once and for 6 s: nothing arrives late, no roll begins, the start node never grows. */
@@ -317,6 +324,10 @@ for (const v of VIEWS) test.describe(v.name, () => {
     test(`${input} at ${m.name} leaves the bare map, and nothing arrives late`, async ({ page }) => {
       const j = journey(page)
       await m.go(page, j)
+      // the page's surfaces at rest before the point is chosen: they rise on the wall clock while the game clock (the moment)
+      // stands still, and at 390 the hand rising under "the hand dealt" took 2 of 6 points chosen mid-rise (the premise in
+      // `press`: "STRONG.ngodds", the card's odds, not the map)
+      await realWait(page)
       const pts = await points(page)
       if (input === "a press on the bare map") expect(pts.bare, "a bare point of the map").not.toBeNull()
       await leaves(page, j, m, () => input === "Esc" ? page.keyboard.press("Escape") : press(page, v.touch, pts.bare!), `${input} at ${m.name}`)
@@ -331,6 +342,7 @@ for (const v of VIEWS) test.describe(v.name, () => {
     test(`a press on ${label} at ${m.name} leaves the bare map`, async ({ page }) => {
       const j = journey(page)
       await m.go(page, j)
+      await realWait(page)   // the surfaces at rest before the point is chosen (above)
       const pts = which === "place" ? await withPlace(page, j) : which === "here" ? await withHere(page, j) : await points(page)
       expect(pts[which], `${label} on screen, pressable`).not.toBeNull()
       await leaves(page, j, m, () => press(page, v.touch, pts[which]), `a press on ${label} (${pts[which].t}) at ${m.name}`)

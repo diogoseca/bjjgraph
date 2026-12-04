@@ -24315,7 +24315,9 @@ around it:
 path: the start cancelled whole (`introDone`, `_endArrival`), the centre and the announcer hidden, every node's light, the
 ripples, trail and pulse and the opponent's ended chain cleared, and the notice queue held (`_rewardBare`) until the next
 roll begins (`_noticesBack`, at both roll starts; `queueChallengeReward` also lifts it, a new notice being the player's own).
-The map press now pulls back to the whole map as Esc does (`_pullBack`), so `_enterRoam` no longer frames anything.
+The map press now pulls back to the whole map as Esc does (`_pullBack`), so `_enterRoam` no longer frames anything. Its loop
+over every node is a reset, not a surface, and is named so in `tests/artifacts/ruleset_surfaces.json`: filtered by the mask,
+it would leave the light on a node hidden since it was lit (`validate:surfaces`).
 
 **The ruling on node presses (a).** The map is not an answering surface (only the hand and the card answer), so during a roll
 a press on ANY node leaves it too: "if I click the graph, it exits it". A drag, a swipe or a pinch only moves the camera.
