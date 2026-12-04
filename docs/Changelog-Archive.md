@@ -24289,3 +24289,71 @@ convention strings; the ceiling set to that measure in its own commit (ruling A)
 
 **Stored data.** None changes: no key is added, renamed or rewritten, no probability, draw or Win % moves (the same policy and
 the same Win % before and after, at all 48 measured starts). Only which decks a comparison may show changes.
+
+## v1.360.0 — A loss counts as N wins: a setting, 1 to 5, default 3, for the new cards Master the game picks (LOSS1; the owner's U229 c)
+
+**His answer (U229 c):** the weight is the player's, whole steps 1 to 5, default 3. A DRAFT PR that waits for the owner on its
+measurement; the row's words are proposed and his to change.
+
+**What it is.** Master the game picks NEW cards, once nothing is due, by the gain a right answer brings to `win − λ·loss` over a
+roll from standing (BLEND1). λ was NG_PQ_LOSS, 3, for everyone. It is now the settings key `lossWeight`, read in ONE place,
+app.src.jsx `lossWeight` (whole steps 1 to 5; anything else, a missing key included, reads 3; the read never writes), and handed
+to the plan as `planSummary`'s worth `lam`. The order memo (gameplan.src.js) and the value memo (practice-queue.src.js) already key
+on `lam`, so a new weight is priced afresh and going back to 3 gives the first plan again. The plan's sentence reads the weight it
+played: "a loss counting as 3 wins", and "1 win" in the singular. The key is not `lossAversion`, the retired EV frames' key; the two
+never meet, and a source scan holds every other module (practice-queue, gameplan, flow, knowledge-profile, mdp-adapter,
+progress-owner) free of it.
+
+**What it does not touch.** Win %, the opponent, a hand's order, the weak spots (EDGE's own λ), the rating. Due reviews come first
+at every weight. A player who never answered a card is planned by their weak spots, so the weight changes nothing for them until
+their first answer. A session already held keeps its cards (STAGE3-R1, `_practiceAppend`): "More new cards" and the sentence follow
+the new plan, and the next session is planned at the new weight.
+
+**Settings → Practice.** The tab's LAST row, after Answer mode (settings-choices.spec.ts walks one Tab from Daily goal into Answer
+mode; the first draft put it between them and would have broken that walk): "A loss counts as" / "How many wins one loss is worth
+when Master the game picks your new cards.", five buttons 1 to 5 under the words, the chosen one `aria-pressed`, labelled "1 win" …
+"5 wins". New markers `data-settings-loss-weight` and `data-weight-pick`: the retired row's `data-settings-loss` / `data-loss-pick`
+are asserted absent by settings_presentation and loss-aversion.spec.ts, and the first draft reused them (a unit went red). The
+redraw a press makes hands focus to the pressed button, as it does for the choice cards (the Gi / No-gi buttons still lose it).
+
+**Stored data.** One new settings key, `lossWeight`, stamped in `settingsAt`, synced and merged like `dailyGoal` (last writer wins;
+mods_sync 18b: two tabs, one value, both play it). The guest join keeps the account's (guest_join_safety 7). Written only by a
+press. Not practice: `ngProgressPracticeKey` ignores settings, so a guest who only chose a weight has nothing to save. Never deleted
+(CLAUDE.md §6.6).
+
+**Measured** (the plan's own code, the real wire, a goal of 20 new; dev v1.358.0's code with λ injected against the branch's
+setting: 60 plans of 60 identical; the FLOW evaluator carries no personal policy for these players, so it is the plan's own model;
+probe and tables in the planner's scratch, loss1/):
+- At 3, and for anyone who never presses: today's plan, bit for bit (tests/artifacts/plan_value_first20.json, frozen by BLEND1).
+- 4 and 5 mostly pick what 3 picks: in gi the same 20 for the white belt, 19 or 20 of 20 for the new player with no change in
+  chance; in no-gi the new player gets the same 20 in another order; the no-gi white belt shares 16 of 20, loss chance 0.2 to 0.8
+  points lower, win chance −0.4 to +0.3.
+- 1 and 2 move more in gi (15 or 16 of 20 shared): win chance after the day up to 1.5 points LOWER and loss chance up to 1.3
+  points HIGHER than 3's list at some starts. In no-gi only the new player at 1 moves (15 of 20; win −1.3 to +0.3, loss 0 to +1.0). Scored by their own goal from standing, the plan's own aim, they do worse than 3's
+  list for the new player (gi −0.19 and −0.44, no-gi −0.17 points of `win − N·loss`) and a little better for the gi white belt
+  (+0.15, +0.36). The plan ranks each card by the gain of one right answer alone and deals by position; the day's 20 together are
+  not that sum.
+- Over three days (60 new), 50 to 60 of 60 shared; differences at most 0.7 points except the no-gi new player at 4 and 5, whose loss
+  chance from Mount falls 1.7 points.
+- For scale, learning a day's 20 at 3 moves the win chance +1.4 to +4.9 points and the loss chance −0.6 to −3.8 across the six
+  starts.
+
+**Tests and mutants.** tests/loss1_loss_weight.test.mjs (5 tests, on the real wire), settings_presentation ("the Practice tab's
+loss weight"), mods_sync 18b, guest_join_safety 7, and the journey e2e/journeys/loss-weight.spec.ts (a real press on 5 at 390x631
+and 1440x900, every button a whole target, the plan plays 5 and its "Why these decks?" says so, a reload keeps 5; nothing pressed
+plays 3 and writes nothing). Mutants, each alone, every file restored byte for byte, each red on a named test: L1 the read takes
+`lossAversion`; L2 the clamp accepts 9; L3 `lam` dropped from the worth; L4 the default written at the read; L5 no clamp
+(`v || 3`); L6 "1 wins"; L7 the redraw drops focus.
+
+**Runs.** The touched and neighbouring unit files (loss1, settings_presentation, mods_sync, guest_join_safety, plan_blend,
+practice_queue, gameplan, practice_page) 182 pass, 0 fail. A clean build, then the 18 journeys that open the Practice tab, read the
+daily goal or the plan (answer-mode, everything-opens, gameplan-learning-loop, loss-aversion, master-cloze, master-list,
+mastery-gold, practice-card-first, practice-drawer, practice-mix, practice-order, practice-page, recall-badge, save-lines,
+settings-choices, settings-tabs, srs-late, weak-spots-acceptance) and payload-first-hand: 232 pass. The holder boot-blob fixpoint
+(gen) 3 pass. The new journey went red in that run, all three tests: it opened Master the game before the value was priced, and a
+held session keeps its rows (STAGE3-R1), so its plan stayed "pending" for that visit at every weight. It now waits for the price
+before pressing the row: 6 of 6 on four workers (each test twice). `ci:validate --keep-going`: 27 of the 29 steps it replays pass. Step 25 is the database package (`@electric-sql/pglite`) this machine's shared install lacks; step 26 (units) is then 2,152 of 2,153, the one being allowance_sql on that same package.
+
+**Bytes.** Eager +45 B gzip on dev v1.358.0's own figure (398,693 → 398,738): the read, its one caller and the worth's `lam` in
+neural.js. Deferred +849 B raw (590,461 → 591,310): the row and its focus hand-back in settings-ui.js, the singular in gameplan.js;
+the ceiling is set to that measure in its own commit (ruling A).
