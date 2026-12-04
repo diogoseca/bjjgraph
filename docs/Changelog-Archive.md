@@ -24212,3 +24212,116 @@ win-chance gains move in gi as the Win % above.
 
 **Stored data.** None changes: no key is added, renamed or rewritten, and the rule reads no deck and writes nothing. In gi his
 dice are weighted differently, and so is every value the solver gives (Win %, the study's comparisons and the plan).
+
+## v1.358.0 — The reader's index as a band of the map's column, its heading name first; the legend once, bottom right; a click off the drawer closes it; the moves' wheel is the page's; the current place's label grows (READER & CHROME; the owner's design lab, UXLAB #9 #25 #35 #81 #87 #88 #90 #91 #92 #94 #95, 4 Dec 2026)
+
+**His words (the lab's patch titles).** "TOC fits between search and play", "TOC: more room between items", the index heading's
+name first with the seat as a quieter word and the origin under it, "Scrolling over the moves scrolls the page down, not the moves
+sideways", "Graph: the current place's name and role stand out", "Legend: 3 s, then fades away", "Legend: bottom right, shown
+once", "Sidebar closes on a press outside it", and no "In this browser only: N cards." line over the badge. The lab's mock-ups
+(DOM injection, timers, a wrapped canvas context) were not ported; each change is built where the app does that thing.
+
+**The index (#88, #91; reader.src.js `layoutNow`, `indexFade`; reading.css).** Its top is 12px under the lowest painted control
+standing over its x-range at the top of the column (`.ng-logo`, `.ng-search`). That is where dev already put it (`ownTop`, the
+drawer button's bottom + 12: 74px at 1366, 1440 and 1920 wide; the search shares the button's row), so today the rule changes
+nothing there; it holds once a control in that column sits lower. Its foot is 12px over the highest `[data-map-foot]` control in
+that corner (the seam the bottom-left play controls join, calling `_reader.layout()` when they show or hide; none on dev, so the
+foot is the reader's bottom reserve). `layoutNow` stays the one writer of its inline geometry (the lab's patch re-wrote it every
+600ms from outside). Rows are 34px apart (v1.228.0's 44px minimum before; the lab's #88 took them to 28px and its #91 to 34px),
+the whole pitch the row's link (no overlap; 24px is the pane's control figure, so no 44px negative-margin area was added), 8px
+under the heading. No scrollbar (`scrollbar-width:none` and the webkit
+pseudo); a mask fades an edge only while there is more to scroll that way (`data-toc-fade` t, b, tb, or none, set on the index's
+scroll and after every layout).
+
+**The heading (#92, #94, #95; reverses D-338's "role first, one phrase").** The name (`graphName`), then the seat in the graph's
+own word (`seatWord(kind, primary)`, title-cased: Finishing/Escaping on a submission, Top/Bottom on a position) as an `<em>`, italic
+500 12.5px Plus Jakarta Sans #a3acc6 with 2px before it, and the origin ("from Half Guard") as its own line, `display:block`, 500
+10.5px/1.3 #8f98b5, 3px above. Aliases, family and duplicate qualifiers are not shown there. The meter's wall clones the heading's
+nodes; its h2 styles the two classes at 14px and 12px (rendered and checked on a walled page).
+
+**The moves' wheel (#90; app.src.jsx, the `.ng-optionrow` wheel listener).** Where a box above the row scrolls vertically (the
+reader) a vertical wheel is left to the page (no preventDefault, no glide) and only an across wheel glides the row; where nothing
+above scrolls, deltaY still glides it (v1.123.0). `_trayGlideBy` stays the one writer of the row's scrollLeft. On dev the hand
+always lands inside the reader, so option-overflow.spec.ts and choice-row-ends.spec.ts now reach the far end with an across wheel.
+
+**The current place's label (#87; `draw`: `richLabel`, the pair group, `drawTravel`'s rest lines; `_labelWidthPx`).** The wide name
+step is 30px (24 x1.25, `NG_NAME_K`); the narrow one stays 18px, the measured bound at 320px (tests/neural_type_scale.test.mjs,
+dual-pair.spec.ts: the lab's 22.5px is past it). The single label keeps its role where it was and drops a grown name's baseline by
+0.72 of the growth (its ascent), as the patch says; the pair group already clears its role by `nameClr`, which scales with the
+name. The focus's role line is 800 at x1.3 (14.3px single, 15.6px pair) with 0.6px letter-spacing, and every width that lays it
+out is measured at that font and spacing: the star's x, `wBlock`, the group width, the claims, the rest lines in flight, and now
+`_labelWidthPx` (a long seat word over a short name can be the widest row). The frame publishes the role's font and spacing
+(`_lastRichLabel.roleFont/roleLs`, `_lastPairLabel.subFont/subLs`), and article-sections.spec.ts measures the drawn rows with them.
+
+**The legend (#9, #35; `updateUiShift`, the legend's one writer; xdc-template.html; helmet.html).** It stands at the bottom right
+(right 38px, bottom 30px; 14px on a phone), right-aligned. It shows for its first 3 s of the map's frames (`this.now`, the frame
+clock, so pumped time in test mode; an `after()` timer would have been dropped by `startRoll`'s `clearTimers` at the intro's end),
+fades over 0.6 s, and is then `visibility:hidden` for the rest of the visit (`_legendGone`, a once-per-visit flag, never a replayed
+animation). Inside its 3 s the key keeps v1.254.0's rule (the map alone) and the bar WINBAR1's (away under the grid, now read
+against the grid's two edges, since the bar stands on the right; the lane for the share cue's reserve is unchanged). It also gives
+way to the share cue in that corner. The v1.254.0 step-aside for the index went with the bar's place in the index's column.
+
+**The drawer (#25; reverses the pane law's "on desktop a graph click NEVER closes the pane").** While the drawer shows, a primary
+press that goes down outside it and lifts within 6px of where it went down closes it as its ✕ does; a drag (a pan) never does, and
+nothing is swallowed (the map's press goes on: on the bare map it closes the page, BGCLOSE). Not outside: the drawer, its own
+toggle, the reader and its index, a menu or a dialog and what opens one (`aria-haspopup`: the seat's star, whose list menu
+works beside an open drawer, STAR1; seat-star.spec.ts went red on the first build, the star's press closing the drawer), the z
+ladder's 90-99 screens, a notice's own controls (`role=status`/`alert`: the reward card, the account banner, the replay
+bar; map-cloze-look.spec.ts went red on a phone, the reward card's ✕, over the drawer's top and 8px past its edge, closing the
+drawer with it), a press that lands on the drawer's own box whatever lies over it there, and any press while the account menu
+is up (that press closes the menu, and only the menu). With Master the game open, a click on the bare map now closes the
+drawer as well, and the drawer opened again lands on its home, the session over, as after its ✕ (map-cloze-place.spec.ts and
+early-presses.spec.ts restated; the owner's rule has no exception for practice: an open question). Document capture listeners, passive, reading only the pointerdown's target,
+since the wrap's pointer capture (§6.1) retargets the pointerup. A phone's strip tap still closes it, consumed (SIDE-R2 P1).
+
+**The badge's save line (#81).** The fourth quiet line ("In this browser only: N cards, N lists and your … belt.") is gone; the
+belt's first-day line and Done's stay, and the badge keeps its own Save. A `badge` mark stored in `bjj_save_lines` (a browser key,
+not a setting) is dropped at its next write.
+
+**Specs.** New: reader-index-band.spec.ts (band top, pitch, heading air, no scrollbar, fades none/b/tb/t, the foot's seam with
+a fixture control carrying `data-map-foot`, the last row's press),
+reader-wheel.spec.ts (vertical wheel scrolls the reader and leaves the row; across wheel glides it and leaves the reader).
+Rewritten to the new contracts: legend-search.spec.ts (legend: place, alignment, 3 s, gone for the visit on the map alone and after
+a resize; the key's rule inside the 3 s; the film's seat row keeps the figure), pane-law.spec.ts (a real-mouse click on the map
+closes the drawer and the page; a drag, the drawer, the article and the account menu do not), save-lines.spec.ts (the ✕ test; no
+line over the badge on a later day), article-sections.spec.ts (the heading's text, faces and subtitle line; the drawn role rows),
+winbar-fold.spec.ts, free-roam-article.spec.ts, sidebar.spec.ts, option-overflow.spec.ts, choice-row-ends.spec.ts. A premise
+restated: map-names.spec.ts's drag pulls back 1.4x, not 2x. With the seat's label grown (#87), every name whose orb left the
+canvas in the 2x recording was refused beside the larger label on its way back, so "follows its orb back" had no subject (0 of 0;
+dev's build 2 of 2, measured; 1.4x: 2 of 3). The file's drag mutants (M21, M24, M26, M28) were not re-run at 1.4x.
+
+**Tests and mutants.** Each mutant alone on the served bundle (built, its source put back before the specs ran), each red at
+the named claim against a green run of the same specs:
+- reader-index-band.spec.ts: the rows back to 44px ("row 1 is 34px under row 0"); the scrollbar back ("no scrollbar"); the
+  fade always on ("no fade with nothing to scroll"); the scroll listener removed ("both edges fade in the middle"); the foot's
+  seam ignored ("12px over a control at its foot"). Not red: the band's top back at the reader's own top (the same 74px today).
+- reader-wheel.spec.ts: the ancestor test removed ("a vertical wheel over the moves scrolls the page"); only deltaY read ("an
+  across wheel glides the row (the app's glide ...)": the first version of that claim stayed green, the browser scrolling the
+  unhandled row itself, so the spec now counts `_trayGlideBy`'s calls).
+- legend-search.spec.ts: the flag never set ("past 3 s the legend is hidden", three tests); the flag cleared in free roam ("the
+  map alone does not bring the legend back"); `left:38px` back ("the legend stands 38px from the right"); the key's
+  align-items dropped ("right-aligned", once its rows' words were measured: the rows themselves stretch to the edge).
+- pane-law.spec.ts: the close removed ("a click on the map closes the drawer"); the 6px rule dropped ("a drag pans the map and
+  leaves the drawer open"); the reader not inside ("a press on the article leaves the drawer open"); the pointerup stopped ("the
+  map keeps its press"); the drawer's box not read ("a press on a box laid over the drawer leaves it open").
+- save-lines.spec.ts: a ✕ for 1 day ("six days on: none"); #81's five hunks reverted, the badge line back ("a later day: no
+  line", the belt and ✕ tests).
+
+**Runs** (this tree, port 8491, `--workers=2`, load average 14 to 17 throughout; each batch on the bundle built from the tree
+it names). Targeted batches: 131 tests, 126 pass (5 red: game-value-live run from `e2e/`, a path error; two of the new specs'
+premises, fixed; sidebar's fog ease, green alone; the legend in sidebar's swipe test, fixed); the label specs and the new
+ones, 179: 170 pass, 1 skipped, 8 red (game-value-live twice; map-names' drag, restated above; pane-law's premise, fixed;
+seat-star four times, the star's press closing the drawer, fixed by `aria-haspopup`); 28 again: 25 pass (map-names' drag,
+pane-law's "resumes the game": free roam's own stopped clock, restated as the drawer's latch let go, and game-value-live);
+257 (map-names whole, pane-law, the label specs, map-press-closes-page, option-reach): 252 pass (early-presses, map-cloze-look
+twice on a phone, map-cloze-place: restated or fixed above; game-value-live); 64 again: 59 pass (the reward card's ✕ past the
+drawer's edge, now a notice's control; a fixture behind the root plane, moved); 21 again: 21 pass; 222 (master-*,
+practice-*, account-menu, explore-sections, lists-section-fold, share-lists, history-replay): 220 pass (practice-order's
+50 ms slice under a 4x CPU throttle twice, gameplan.js untouched). `@curated`: 64, 63 pass; red: bundle-version, the served
+postscript.js is the coordinator's 1.357.0 site build and this tree's version is 1.358.0 (no full build here, by the brief).
+game-value-live (the real MDP worker's re-solve inside 45 s) is red on origin/dev's own sources built in this tree too
+(1440 red, 390 green; here 1440 and 390 each red in some runs and green in others). After the mutant rounds, the three new
+or rewritten specs on the real bundle: 8 of 8. \`npm run ci:validate\` (scripts/ci-local.sh \`--keep-going\`): 29 steps
+replayed, 27 pass; the two actionlint steps fail for want of the binary on this machine (no workflow file is touched). Its
+unit suites: 2,161 tests, 2,161 pass (an earlier \`npm run test:units\` on this branch: 2,160 of 2,161, verify_clips' deadline
+test red under load and green alone).
