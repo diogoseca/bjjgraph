@@ -49,6 +49,9 @@
      The key's !importants outrank its inline opacity (the hand's fade) and its inline .6s transition. */
   .ng-legendkey[data-away]{opacity:0!important;visibility:hidden;transition:opacity .3s ease,visibility 0s .3s!important;}
   .ng-winbar{transition:opacity .3s ease;}
+  /* UXLAB #9, #35: the whole legend, its first seconds on the page over, fades for .6s and is then hidden for the visit */
+  .ng-legend{transition:opacity .6s ease-in;}
+  .ng-legend[data-away]{opacity:0;visibility:hidden;transition:opacity .6s ease-in,visibility 0s .6s;}
   .ng-winbar[data-away]{opacity:0;visibility:hidden;transition:opacity .3s ease,visibility 0s .3s;}
   @keyframes ngSpin{to{transform:rotate(360deg);}}
   @keyframes ngCount{from{transform:scaleX(1);}to{transform:scaleX(0);}}
@@ -296,13 +299,14 @@
     .ng-optionrow:not([data-flush]){padding-left:12px!important;padding-right:12px!important;}
     .ng-legendkey{display:none!important;}
     .ng-winbar{width:104px!important;}
-    .ng-legend{left:14px!important;bottom:27px!important;gap:0!important;}
+    .ng-legend{right:14px!important;bottom:27px!important;gap:0!important;}
     .ng-landcard{bottom:206px!important;max-height:34vh!important;}
     .ng-landcard{width:calc(100vw - 20px)!important;padding:11px 12px 10px!important;}
     /* the replay bar shares the card's dock, at every width — see its rule above */
     .ng-replaybar{bottom:206px!important;width:calc(100vw - 20px)!important;max-width:none!important;padding:8px 10px!important;}
     /* ── THE BOTTOM THUMB BAND HAS THREE TENANTS ──────────────────────────────────────────
        legend (left:14), transport (centred), drill pill (right:14) — all anchored at 28px.
+       (UXLAB #35: the legend now stands at right:14, below the cue's bottom:84 seat, and only for its first seconds.)
        The share cue's two buttons widen the pill LEFTWARD until, at 390px, it sat on top of
        the transport: the pill's z-index is 6 and the transport's is 4, so the play/pause and
        restart buttons were simply gone (measured: elementFromPoint over play returned the

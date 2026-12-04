@@ -1448,8 +1448,10 @@ class Reader {
       // and left the map's key 8px off the edge after an article): the legend keeps its stylesheet's place. Measured on this build,
       // pane shut: under at 390, 574, 768, 1024, 1152, 1280 and 1300; clear at 1320 and 1340 (the grid's edge computes to 1,308) and
       // beside the index (from 1,350px free); and clear with the pane open at 1440 (the column moves right, the drawer covers the bar).
+      // UXLAB #35 (owner, 2026-12-04): the legend moved to the bottom RIGHT, so "under the grid" is read against the grid's own two
+      // edges. The lane below still runs to the screen's right edge for the share cue's reserve (the cue stands in that corner).
       const bar = rect(a.wrapRef.current.querySelector(".ng-winbar")), lane = { left: free.center - grid / 2, right: W };
-      this.barUnder = !!bar && bar.left < lane.right && bar.right > lane.left;
+      this.barUnder = !!bar && bar.left < free.center + grid / 2 && bar.right > lane.left;
       // With the shelf retired (U114 a) nothing else reserves the bottom: the article runs to the fold (owner, 2026-11-09).
       const end = H - (chrome?.bottomReserve ?? a._readerReserve(lane));
       for (const [key, value] of Object.entries({ left: 0, top, width: W, height: Math.max(80, end - top) })) style(root, key, value);

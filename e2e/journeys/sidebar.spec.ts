@@ -166,16 +166,20 @@ test("the drawer lists Search, Explore, Practice, your lists and Last rolls, in 
   await expect(cats).toHaveCount(6)
 })
 
-test("the drawer draws over the map and the legend, and the legend never moves", async ({ page }) => {
+// CLAIM CHANGED (UXLAB #35, owner 2026-12-04): the legend stands at the bottom right now, out of the drawer's side, and shows
+// only its first 3 s (legend-search.spec.ts); "the drawer is on top of the legend" has nothing left to cover. What stays: the
+// legend never moves for the drawer, read while it shows (from its box: a hidden box has no Playwright bounding box).
+test("the drawer draws over the map, and the legend never moves", async ({ page }) => {
   const j = journey(page)
   await j.boot("/")
-  await j.land("Mount Top")
-  const before = await page.locator(".ng-legend").boundingBox()
+  const box = () => page.evaluate(() => { const e = document.querySelector(".ng-legend")!, r = e.getBoundingClientRect(); return { x: r.x, y: r.y, w: r.width, h: r.height, shown: getComputedStyle(e).visibility } })
+  const before = await box()
+  expect(before.shown, "premise: the legend shows, inside its first 3 s").toBe("visible")
   await openDrawer(j, page)
-  const after = await page.locator(".ng-legend").boundingBox()
-  expect(after, "the legend did not move").toEqual(before)
-  const covered = await page.evaluate(({ x, y }) => !!document.elementFromPoint(x, y)?.closest(".ng-drill"), { x: before!.x + 8, y: before!.y + 8 })
-  expect(covered, "the drawer is on top of the legend").toBe(true)
+  const after = await box()
+  expect({ ...after, shown: 0 }, "the legend did not move").toEqual({ ...before, shown: 0 })
+  const drawer = await page.locator(".ng-explorer").evaluate(e => e.getBoundingClientRect().right)
+  expect(drawer, "the drawer opens on the other side of the screen").toBeLessThan(before.x)
 })
 
 test("the badge shows today's cards and rolls before it is opened, a real grade moves it, and the rolls survive a reload", async ({ page }) => {
@@ -410,9 +414,11 @@ test("on a phone, a left swipe closes the drawer", async ({ page }) => {
   await openDrawer(j, page)
   await page.mouse.click(386, 420)
   await expect.poll(() => drawer(page), { message: "a tap on the exposed strip closes the drawer" }).toBe(false)
-  // the legend's key is hidden on a phone (row 144); the Win/Lose bar stays
+  // the legend's key is hidden on a phone (row 144); the Win/Lose bar stayed until UXLAB #9/#35 (owner 2026-12-04): the whole
+  // legend shows its first 3 s of the visit's frames (legend-search.spec.ts), so past them it is gone too
   await expect(page.locator(".ng-legendkey")).toBeHidden()
-  await expect(page.locator(".ng-winbar")).toBeVisible()
+  await j.advance(3200)
+  await expect(page.locator(".ng-legend")).toBeHidden()
 })
 
 /** A touch drag dispatched on `sel`, bubbling to the drawer (the retired pager spec's idiom). Two

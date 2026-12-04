@@ -16,6 +16,10 @@ import { journey } from "../dsl"
  *   - the control at 1440x900, beside the index, where the bar is clear of the grid: the bar shows and the column is not cut;
  *   - a bar that is away keeps today's number: shown at 1440, put away at 390, a move made there, and back at 1440 it prints the new
  *     decision's number (the suggested card's), not the one it had when it went away.
+ * CLAIMS CHANGED (UXLAB #9/#35, owner 2026-12-04): the legend (the key and this bar) stands at the bottom right and shows only its
+ * first 3 s of the visit (legend-search.spec.ts). So the 1440 control is read inside those 3 s, and "a resize brings it back" is
+ * gone: the bar never comes back. What stays of the third claim is its point: the bar, away, keeps printing the current decision's
+ * number (the film's seat row reads the same figure), never the one it had when it went.
  * The safe area: Chromium reports env(safe-area-inset-bottom) as 0 and the page declares no viewport-fit=cover, so "the viewport's
  * bottom (or the safe area)" is the viewport's bottom here; the article's end padding carries the term (reading.css).
  * Red-proof is at the foot of this file.
@@ -74,6 +78,7 @@ test.describe("1440x900, by mouse (the control)", () => {
     const j = journey(page)
     await boot(page, j)
     const m = await fold(page)
+    expect(await page.evaluate(() => (window as any).__neural.now), "premise: inside the legend's first 3 s (UXLAB #9)").toBeLessThan(2.5)
     expect(m.under, `premise: the bar's box is clear of the grid ${JSON.stringify(m)}`).toBe(false)
     // A bar being put away stays visible through its 0.3s transition, so `toBeVisible()` alone passes on a build that hides it (the
     // winbar-away-everywhere mutant survived that way once): read the decision, then the visibility once the transition is over.
@@ -97,18 +102,16 @@ const figures = (page: Page) => page.evaluate(() => {
     at: a.nodes[a.currentPos]?.t }
 })
 
-test("WINBAR1: a win bar that is away keeps today's number, and a resize that brings it back shows it", async ({ page }) => {
+test("WINBAR1: a win bar that is away keeps today's number", async ({ page }) => {
   await page.setViewportSize({ width: 1440, height: 900 })
   const j = journey(page)
   await j.boot("/")
   await j.land("Mount Top")
   await expect(page.locator(READY)).toBeVisible()
   await settle(j)
-  await expect.poll(async () => { const f = await figures(page); return !!f.best && /\d/.test(f.best) && f.bar?.replace(/%/g, "") === f.best }, { message: "premise: the bar shows the first decision's number", timeout: 60_000 }).toBe(true)
-  await expect(page.locator(".ng-winbar"), "premise: shown at 1440").toBeVisible()
+  await expect.poll(async () => { const f = await figures(page); return !!f.best && /\d/.test(f.best) && f.bar?.replace(/%/g, "") === f.best }, { message: "premise: the bar holds the first decision's number", timeout: 60_000 }).toBe(true)
+  await expect(page.locator(".ng-winbar"), "premise: the legend's 3 s are past, the bar is away").toBeHidden()
   const first = await figures(page)
-  await page.setViewportSize({ width: 390, height: 844 }); await settle(j)
-  await expect(page.locator(".ng-winbar"), "premise: away at 390").toBeHidden()
   // A move that leaves Mount for another position; every draw that could end the exchange early is rigged (CLAUDE.md 6.3).
   await j.rig("resolve", [0]); await j.rig("outcome", Array(32).fill(0)); await j.rig("opp-finish", [0.99])
   const move = await page.evaluate(() => {
@@ -123,10 +126,10 @@ test("WINBAR1: a win bar that is away keeps today's number, and a resize that br
     { message: "premise: every card of the new decision has its number while the bar is away", timeout: 60_000 }).toBe(true)
   const second = await figures(page)
   expect(second.best, `premise: the two decisions print different numbers ${JSON.stringify({ first, second })}`).not.toBe(first.best)
-  await page.setViewportSize({ width: 1440, height: 900 }); await settle(j)
-  await expect(page.locator(".ng-winbar"), "back at 1440 the bar shows").toBeVisible()
+  await settle(j)
+  await expect(page.locator(".ng-winbar"), "premise: still away").toBeHidden()
   const back = await figures(page)
-  expect(back.bar?.replace(/%/g, ""), "and prints the current decision's number, not the one it went away with").toBe(back.best)
+  expect(back.bar?.replace(/%/g, ""), "the bar prints the current decision's number, not the one it went away with").toBe(back.best)
   await expect(page.locator(".ng-winbar [data-legend-win]")).toHaveText("Win " + back.bar)
 })
 

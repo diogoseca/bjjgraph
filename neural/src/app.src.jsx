@@ -64,6 +64,9 @@ const NG_LAND_ANSWER_STEPS = Object.freeze([
 // The option tray's own horizontal inset, both ends (`updateUiShift` writes it; the pane's reserve is
 // added on the left only). The template's inline 24px is the same value for the first paint.
 const NG_TRAY_INSET = 24;
+// UXLAB #9, #35 (owner, 2026-12-04: "Legend: 3 s, then fades away"; "bottom right, shown once"): how long the map's legend (the key and
+// the win bar) shows from the map's first frame, once a visit (`updateUiShift`, its one writer). It then fades (.6s, helmet.html).
+const NG_LEGEND_SEC = 3;
 // The drawer search draws its first 40 rows on a keystroke and the rest as the list scrolls (`_renderSearch`, v1.257.0).
 // Pinned by e2e/journeys/search-rank.spec.ts, which also holds the per-keystroke budget this was sized for.
 const NG_SEARCH_PAGE = 40;
@@ -16352,23 +16355,31 @@ class Component extends DCLogic {
     if (this.uiShift !== previous) this._reader?.layoutNow();
     // THE LEGEND'S ONE WRITER, every frame, from what is on screen. v1.254.0 (owner, 2026-11-10): the key (Position, Transition,
     // Submission) is "only revealed at the beginning ... a node or an article has not yet been selected and revealed", so it shows on
-    // the map alone (`_mapAlone`) and nowhere else; the win bar stays. And "the table of contents/index is way more important": where
-    // the bar meets the index's box or comes within its 12px clearance, the bar steps aside until there is room. Hidden, not removed:
+    // the map alone (`_mapAlone`) and nowhere else; the win bar stays. (And "the table of contents/index is way more important": the
+    // bar stepped aside where it met the index's box, until UXLAB #35 moved the legend out of the index's column, below.) Hidden, not removed:
     // `_paintWinThermometer` stays its one writer, `_readerReserve` already skips a hidden bar, and the film's seat row keeps the
     // figure (`currentWinView`). Nothing here moves either box (the key keeps its place above the bar; the index's height is the
     // reader's), so the answer cannot feed back into itself.
     // WINBAR1 (owner, 2026-11-11): and where the bar falls under the reader's column (`barUnder`, measured by the reader's own layout)
     // it is away too, so the column runs to the bottom edge. Only while that column is on screen: the map alone keeps the bar. Away is
     // hidden, never unpainted: `_paintWinThermometer` writes it on every decision, so a resize that brings it back shows today's number.
-    const leg = this.legendRef.current, bar = this.legendMarkRef.current?.closest(".ng-winbar"), alone = this._mapAlone();
+    // UXLAB #9, #35 (owner, 2026-12-04): the legend, key and bar together, stands in the map's bottom-RIGHT corner (xdc-template.html;
+    // the bottom-left is the player's), shows for its first NG_LEGEND_SEC seconds on the page, fades, and is then away for the rest
+    // of the visit: a flag on the app, set once, from the frame clock (`this.now`: the page's real time in the rAF loop, paused or
+    // not; the pumped clock in test mode), and written here on every frame, so a legend drawn again later is away from its first
+    // frame and no animation can replay. Not an `after()` timer: `startRoll` clears those at the intro's end, before 3s. Away is
+    // `visibility:hidden` after the fade (helmet.html): out of hit-testing and the accessibility tree (§6.1). Before then it gives
+    // way to the share cue where the two boxes meet (the cue's corner on a desktop, MEASURED). The bar's old step aside for the
+    // index went with the move: the index is in the left column, the bar no longer is.
+    const leg = this.legendRef.current, bar = this.legendMarkRef.current?.closest(".ng-winbar"), alone = this._mapAlone(), box = leg?.parentElement, now = this.now;
+    if (box && !this._legendGone && now >= 0) { if (this._legendAt == null) this._legendAt = now; else if (now - this._legendAt >= NG_LEGEND_SEC) this._legendGone = true; }
+    const cue = !this._legendGone && box && this.shareCueRef.current, cr = cue && cue.getClientRects().length && cue.getBoundingClientRect(), lr = cr && box.getBoundingClientRect();
+    if (box) box.toggleAttribute("data-away", !!this._legendGone || !!lr && lr.left < cr.right && lr.right > cr.left && lr.top < cr.bottom && lr.bottom > cr.top);
     if (leg) leg.toggleAttribute("data-away", !alone);
-    if (bar) {
-      const toc = this._readerTocEl?.isConnected && this._readerTocEl.getBoundingClientRect(), b = bar.getBoundingClientRect();
-      bar.toggleAttribute("data-away", !!this._studyRoll || !!toc && toc.height > 0 && b.left < toc.right && b.right > toc.left && b.top < toc.bottom + 12
-        || !alone && !!this._reader?.barUnder);   // OFF1: a study has no Win %, so the bar is away for the whole study
-    }
+    // OFF1: a study has no Win %, so the bar is away for the whole study
+    if (bar) bar.toggleAttribute("data-away", !!this._studyRoll || !alone && !!this._reader?.barUnder);
     // fade the key out only while option cards actually overlap it; fade back in otherwise
-    if (leg && op) {
+    if (leg && op && !this._legendGone) {
       let overlap = false;
       if (op.children.length && this._handShown()) {   // a put-away hand (v1.171.0) covers nothing
         const lr = leg.getBoundingClientRect();

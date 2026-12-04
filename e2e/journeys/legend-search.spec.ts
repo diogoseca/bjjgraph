@@ -8,21 +8,24 @@ import { journey } from "../dsl"
  *  2. "The table of contents/index is way more important than the legend": where the win bar meets the index or comes close to
  *     its last rows, the bar goes; it comes back when there is room.
  *  3. "A search icon on the right of the dashboard, next to the open drawer icon."
+ * CLAIMS CHANGED (UXLAB #9 and #35, owner 2026-12-04: "Legend: 3 s, then fades away", "Legend: bottom right, shown once"): the
+ * legend (the key and the win bar) moved from the bottom left, where the player's controls stand now, to the bottom right,
+ * right-aligned; it shows for its first 3 s of the map's frames, fades over 0.6 s, and is then hidden (visibility, so out of the
+ * accessibility tree; it never took a press) for the rest of the visit, the map alone included. A once-per-visit flag
+ * (`_legendGone`, `updateUiShift`), never a replayed animation. So note 2's step-aside is gone with the bar's place in the index's
+ * column, and note 1 holds only inside those 3 s (the key still shows on the map alone and stays away on a revealed node).
  *
  * THE CLAIMS, by mouse and by touch:
- *  - the key shows on the map alone, and is hidden (visibility, out of the accessibility tree) while a node's card, film or article
- *    is on screen (`_mapAlone`, read from the screen). Since U123 (owner, 2026-11-11) free roam closes the card and the film and
- *    puts the article and its index away, so the screen is the map alone again and the key comes back there; a page (a Principle
- *    by its URL) keeps its article, and the key stays away. Until U123 that half took the reader off the screen in the DOM, as a
- *    stand-in for a screen with no article; free roam is that screen now, so the stand-in is gone (free-roam-article.spec.ts pins
- *    the article's side).
- *  - the bar steps aside when its box meets the index's or comes within 12px of it (at 1440x806 the gap is 6px), and comes
- *    back when there is room (1440x900); the film's seat row keeps the figure; every index row stays reachable (1440x560 by
- *    wheel, 1366x768 by touch) and answers its press.
+ *  - the legend stands at the bottom right, right-aligned (the key and the bar end at its right edge), and shows on arrival;
+ *  - in its first 3 s the key shows on the map alone and is hidden on a page whose article is on screen (`_mapAlone`), while the
+ *    bar shows; past 3 s of frames the whole legend is hidden, and it stays hidden: on the map alone again, and after a resize;
+ *  - the film's seat row keeps the win figure once the bar is gone; the legend never meets the index; every index row stays
+ *    reachable (1366x768 by touch) and answers its press.
  *  - the search icon is a 44px target 6px right of the drawer button, at its top, covering neither the index nor the stage;
  *    every sampled point of it at 390x631 hits it; a press opens the drawer with its search box focused; it is hidden while the
  *    drawer is open; "/" takes the same seam.
- * HARNESS: frames move only with `j.advance` (test mode arms no rAF loop), so each read pumps one first. The DSL serves `{}`
+ * HARNESS: frames move only with `j.advance` (test mode arms no rAF loop), so each read pumps one first, and the legend's 3 s are
+ * pumped frame time; its 0.6 s fade is a CSS transition in wall time, so the hidden state is polled. The DSL serves `{}`
  * dossiers; the seat-row case routes real ones so the film has its seat row. Red-proof is at the foot of this file.
  */
 
@@ -30,10 +33,15 @@ type W = any
 const frame = async (j: ReturnType<typeof journey>) => { await j.advance(50) }
 /** After a viewport change: the app sizes itself on its next frame, the reader lays out, then one more frame for the legend. */
 const settle = async (j: ReturnType<typeof journey>) => { await frame(j); await j.readerLayoutSettled(); await frame(j) }
-const key = (page: Page) => page.evaluate(() => {
-  const a = (window as W).__neural, k = a.legendRef.current as HTMLElement, cs = getComputedStyle(k)
+const legend = (page: Page) => page.evaluate(() => {
+  const a = (window as W).__neural, k = a.legendRef.current as HTMLElement, box = k.parentElement as HTMLElement, bar = box.querySelector(".ng-winbar") as HTMLElement
   const on = (el: HTMLElement | null) => { if (!el?.isConnected) return false; const r = el.getBoundingClientRect(); return r.width > 0 && r.height > 0 && r.bottom > 0 && r.top < innerHeight && getComputedStyle(el).visibility !== "hidden" }
-  return { visibility: cs.visibility, opacity: cs.opacity, card: on(a._landEl), film: on(a._landFilmEl), article: on(a._reader?.articleEl), roam: !!a._roam }
+  const r = box.getBoundingClientRect(), kr = k.getBoundingClientRect(), br = bar.getBoundingClientRect()
+  // each row's WORD (its last child): a row stretched to the key's width ends at its edge whatever its contents do
+  const key = [...k.children].map(c => ((c as HTMLElement).lastElementChild as HTMLElement).getBoundingClientRect().right)
+  return { box: getComputedStyle(box).visibility, key: getComputedStyle(k).visibility + " " + getComputedStyle(k).opacity, bar: getComputedStyle(bar).visibility,
+    right: innerWidth - r.right, bottom: innerHeight - r.bottom, keyRight: r.right - kr.right, barRight: r.right - br.right, rows: key.map(x => r.right - x),
+    now: a.now as number, article: on(a._reader?.articleEl), card: on(a._landEl), film: on(a._landFilmEl), roam: !!a._roam }
 })
 /** A point of bare map: the canvas owns it AND the app's own picker (`_updateHover`, the tap's hit test) finds no node there. */
 const emptyMap = (page: Page) => page.evaluate(() => {
@@ -51,79 +59,64 @@ const emptyMap = (page: Page) => page.evaluate(() => {
 for (const [width, height, touch] of [[1440, 900, false], [768, 1024, true]] as [number, number, boolean][]) {
   test.describe(`${width}x${height}, by ${touch ? "touch" : "mouse"}`, () => {
     test.use({ viewport: { width, height }, hasTouch: touch })
-    test(`v1.254.0: the legend's key shows on the map alone and nowhere a node is revealed (${width}, by ${touch ? "touch" : "mouse"})`, async ({ page }) => {
+    test(`UXLAB #9/#35: the legend shows at the bottom right for its first 3 s, the key on the map alone, then is gone for the visit (${width}, by ${touch ? "touch" : "mouse"})`, async ({ page }) => {
       const j = journey(page)
       await j.boot("/")
       await frame(j)
-      const start = await key(page)
+      const start = await legend(page)
       expect({ card: start.card, film: start.film, article: start.article }, "premise: the start, before the first landing, is the map alone").toEqual({ card: false, film: false, article: false })
-      await expect.poll(async () => { await frame(j); const k = await key(page); return k.visibility + " " + k.opacity }, { message: "the key shows on the map alone" }).toBe("visible 1")
+      expect(start.now, "premise: the map's frames have run less than 3 s").toBeLessThan(2.5)
+      expect([Math.round(start.right), Math.round(start.bottom)], "the legend stands 38px from the right, 30px from the bottom").toEqual([38, 30])
+      expect([Math.round(start.keyRight), Math.round(start.barRight), ...start.rows.map(Math.round)], "right-aligned: the key, each row's word and the bar end at its right edge").toEqual([0, 0, ...start.rows.map(() => 0)])
+      await expect.poll(async () => { await frame(j); const l = await legend(page); return [l.box, l.key, l.bar].join(" ") }, { message: "it shows on arrival, the key on the map alone" }).toBe("visible visible 1 visible")
+      // ...for its first 3 s of frames, then fades and is hidden
+      const left = 2.9 - (await legend(page)).now
+      if (left > 0) await j.advance(left * 1000)
+      expect((await legend(page)).box, "still shown just under 3 s").toBe("visible")
+      await j.advance(300)
+      await expect.poll(async () => (await legend(page)).box, { message: "past 3 s the legend is hidden" }).toBe("hidden")
+      await expect(page.locator(".ng-legend"), "and out of the accessibility tree").toBeHidden()
+      // it stays gone: a landing, then the map alone again (free roam, U123), where the key used to come back
       await j.land("Mount Top")
       await expect(page.locator('[data-reader][data-reader-ready="true"]')).toBeVisible()
       await j.readerLayoutSettled(); await frame(j)
-      const landed = await key(page)
-      expect(landed.card || landed.article, `premise: the node's card or article is on screen ${JSON.stringify(landed)}`).toBe(true)
-      await expect(page.locator(".ng-legendkey"), "the key is hidden once a node is revealed").toBeHidden()
-      // WINBAR1 (owner, 2026-11-11): the bar stays where it is clear of the reader's grid (1440, beside the index) and is away where
-      // it falls under it (768), measured from the boxes. Was "the win bar stays" at both widths; winbar-fold.spec.ts pins the 768 half.
-      const under = await page.evaluate(() => { const b = document.querySelector(".ng-winbar")!.getBoundingClientRect(), g = document.querySelector("[data-reader-body]")!.getBoundingClientRect(); return b.left < g.right && b.right > g.left })
-      expect(under, "premise: the bar falls under the grid at 768 and not at 1440").toBe(width < 1000)
-      if (under) await expect(page.locator(".ng-winbar"), "under the column the win bar is away").toBeHidden()
-      else await expect(page.locator(".ng-winbar"), "the win bar stays").toBeVisible()
-      // A patch earned at this landing shows its notice at the top; put it away first, so no tap below lands on it.
       const reward = await page.evaluate(() => { const b = document.querySelector("[data-reward-close]"), r = b?.getBoundingClientRect(); return r && r.width ? [r.left + r.width / 2, r.top + r.height / 2] as [number, number] : null })
       if (reward) { if (touch) await page.touchscreen.tap(...reward); else await page.mouse.click(...reward); await j.advance(600); await j.readerLayoutSettled() }
-      // Free roam: one press on the bare map closes the page, and the article goes with it (U123; BGCLOSE, v1.294.0). It was a
-      // ladder of two taps here, and the first carried v1.254.0's ghost press: the "Questions" label took the card's place at
-      // once and a touch tap's own click, hit-tested after that, landed on it ("premise: the tap's own click landed on the
-      // Questions label"). That label showed only for a card the tap had taken away and is never on screen now, so the premise
-      // is gone with it; what is kept is the claim: the press that closed the card does not bring it back.
       await j.advance(600)
       const tap = await emptyMap(page); expect(tap, "premise: an empty point on the map").not.toBeNull()
       if (touch) await page.touchscreen.tap(...tap!); else await page.mouse.click(...tap!)
       await j.readerLayoutSettled(); await frame(j)
-      expect((await key(page)).card, "the tap that closed the card does not reopen it").toBe(false)
-      // U123 (owner, 2026-11-11): free roam puts the article and its index away too, so it is the map alone, and the key is back.
-      const roam = await key(page)
-      expect({ card: roam.card, film: roam.film, roam: roam.roam, article: roam.article }, "premise: free roam, the card, the film and the article off the screen").toEqual({ card: false, film: false, roam: true, article: false })
-      await expect.poll(async () => { await frame(j); const k = await key(page); return k.visibility + " " + k.opacity }, { message: "the key comes back when the map is alone again" }).toBe("visible 1")
-      // WINBAR1's other half (owner's pick U137 a): the bar is away only while the article's column is on screen, so the map alone
-      // has it back, at 768 too (where it was away under the column above).
-      await expect.poll(async () => { await frame(j); return page.evaluate(() => getComputedStyle(document.querySelector(".ng-winbar")!).visibility) }, { message: "the map alone keeps the win bar" }).toBe("visible")
-      // The article alone on screen, with no card or film: a page (a Principle with no videos, by its URL), which free roam never
-      // puts away. Not Base: its own film is on screen too, and a film alone already keeps the key away.
-      await j.boot("/Principles/Microing")
-      await expect(page.locator('[data-reader][data-reader-ready="true"]')).toHaveAttribute("data-reader-path", "/Principles/Microing")
-      await j.readerLayoutSettled(); await frame(j)
-      const read = await key(page)
-      expect({ card: read.card, film: read.film, article: read.article }, "premise: a page, its article alone on screen").toEqual({ card: false, film: false, article: true })
-      await expect(page.locator(".ng-legendkey"), "an article on screen is a node revealed: the key stays away on a page").toBeHidden()
+      const roam = await legend(page)
+      expect({ card: roam.card, film: roam.film, roam: roam.roam, article: roam.article }, "premise: free roam, the map alone again").toEqual({ card: false, film: false, roam: true, article: false })
+      for (let i = 0; i < 4; i++) { await frame(j); expect((await legend(page)).box, "the map alone does not bring the legend back").toBe("hidden") }
+      await page.setViewportSize({ width: width - 40, height }); await settle(j)
+      expect((await legend(page)).box, "nor does a resize").toBe("hidden")
     })
   })
 }
 
-const bar = (page: Page) => page.evaluate(() => {
-  const a = (window as W).__neural, b = document.querySelector(".ng-winbar") as HTMLElement, toc = a._readerTocEl as HTMLElement | null
-  const r = b.getBoundingClientRect(), t = toc && !toc.hidden ? toc.getBoundingClientRect() : null
-  return { visibility: getComputedStyle(b).visibility, top: r.top, left: r.left, toc: t && { top: t.top, bottom: t.bottom, left: t.left, right: t.right } }
-})
-async function toc(page: Page, j: ReturnType<typeof journey>, path = "/Positions/Mount/Top") {
-  await j.boot(path, { beforeNavigate: async () => { await page.route("**/static/neural/content/*.json", route => route.continue()) } })
-  await expect(page.locator('[data-reader][data-reader-ready="true"]')).toBeVisible()
-  await expect(page.locator(".ng-reader-toc"), "premise: the index stands beside the grid").toBeVisible()
-  await j.readerLayoutSettled(); await frame(j)
-}
-/** The last index row, brought into the index's own view by wheel over it; then pressed by mouse. */
-async function lastRowByWheel(page: Page, j: ReturnType<typeof journey>) {
-  const t = (await bar(page)).toc!
-  await page.mouse.move(t.left + 60, t.top + 80)
-  for (let i = 0; i < 10; i++) { await page.mouse.wheel(0, 200); await page.waitForTimeout(60) }
-  return page.evaluate(() => {
-    const rows = [...document.querySelectorAll(".ng-reader-toc-row a")] as HTMLElement[], last = rows[rows.length - 1], r = last.getBoundingClientRect()
-    const e = document.elementFromPoint(r.left + 24, r.top + r.height / 2)
-    return { x: r.left + 24, y: r.top + r.height / 2, inView: r.top >= 0 && r.bottom <= innerHeight, hit: !!e && last.contains(e), type: last.closest(".ng-reader-toc-row")!.getAttribute("data-toc-type") }
+test.describe("a page on arrival, 1440 by mouse", () => {
+  test.use({ viewport: { width: 1440, height: 900 } })
+  test("UXLAB #9/#35: on a page the key is away from the start, the bar shows its 3 s, and the film's seat row keeps the figure after", async ({ page }) => {
+    const j = journey(page)
+    await j.boot("/Positions/Mount/Top", { beforeNavigate: async () => { await page.route("**/static/neural/content/*.json", route => route.continue()) } })
+    await expect(page.locator('[data-reader][data-reader-ready="true"]')).toBeVisible()
+    await frame(j)
+    const first = await legend(page)
+    expect(first.now, "premise: inside the legend's 3 s").toBeLessThan(2.5)
+    expect(first.article, "premise: the article is on screen").toBe(true)
+    await expect(page.locator(".ng-legendkey"), "a node revealed: the key is away").toBeHidden()
+    expect([first.box, first.bar], "the bar shows").toEqual(["visible", "visible"])
+    const toc = await page.evaluate(() => { const t = (window as W).__neural._readerTocEl, r = t && !t.hidden ? t.getBoundingClientRect() : null, b = document.querySelector(".ng-legend")!.getBoundingClientRect(); return r && { meets: b.left < r.right && b.right > r.left && b.top < r.bottom && b.bottom > r.top } })
+    expect(toc, "the legend never meets the index").toEqual({ meets: false })
+    await j.advance(3200)
+    await expect.poll(async () => (await legend(page)).box, { message: "past 3 s the legend is hidden" }).toBe("hidden")
+    await expect.poll(() => page.locator(".ng-winbar [data-legend-win]").getAttribute("data-win-chance"), { message: "premise: the bar's number is worked out", timeout: 60_000 }).toMatch(/\d/)
+    const fig = await page.evaluate(() => ({ bar: document.querySelector(".ng-winbar [data-legend-win]")!.getAttribute("data-win-chance")!, seat: document.querySelector("[data-current-film-win]")?.textContent ?? null }))
+    expect(fig.seat, "the film's seat row keeps the figure once the bar is gone").toBe(fig.bar.replace(/%/g, ""))
   })
-}
+})
+
 const sectionAt = (page: Page, type: string) => page.evaluate(t => {
   const r = (window as W).__neural._reader, el = document.querySelector(`[data-reader-body] [data-section-type="${t}"], [data-reader-body] > [data-section-type="${t}"]`) as HTMLElement | null
   if (!el) return null
@@ -131,51 +124,18 @@ const sectionAt = (page: Page, type: string) => page.evaluate(t => {
   return { top: Math.round(b.top - root.top), visible: b.bottom > 0 && b.top < innerHeight }
 }, type)
 
-test.describe("1440, by mouse", () => {
-  test.use({ viewport: { width: 1440, height: 900 } })
-  test("v1.254.0: the win bar steps aside for the index, comes back when there is room, and every index row stays reachable (1440, by mouse)", async ({ page }) => {
-    const j = journey(page)
-    await toc(page, j)
-    const tall = await bar(page)
-    expect(tall.toc && tall.left < tall.toc.right, `premise: the bar sits in the index's column ${JSON.stringify(tall)}`).toBe(true)
-    expect(tall.top - tall.toc!.bottom, `premise: at 1440x900 the bar clears the index by more than 12px ${JSON.stringify(tall)}`).toBeGreaterThan(12)
-    expect(tall.visibility, "with room, the bar shows").toBe("visible")
-    // "comes close to its last rows": 6px of gap, inside the index's 12px clearance
-    const close = Math.round(tall.toc!.bottom + 6 + (900 - tall.top))
-    await page.setViewportSize({ width: 1440, height: close }); await settle(j)
-    const near = await bar(page)
-    expect(Math.round(near.top - near.toc!.bottom), `premise: 6px between the index and the bar at 1440x${close}`).toBe(6)
-    await expect(page.locator(".ng-winbar"), "within 12px of the index's last row, the bar steps aside").toBeHidden()
-    // the wide-but-short screen: the bar's box inside the index's
-    await page.setViewportSize({ width: 1440, height: 560 }); await settle(j)
-    const short = await bar(page)
-    expect(short.top < short.toc!.bottom, `premise: at 1440x560 the bar's box is inside the index's ${JSON.stringify(short)}`).toBe(true)
-    await expect(page.locator(".ng-winbar"), "over the index, the bar is away").toBeHidden()
-    await expect.poll(() => page.locator(".ng-winbar [data-legend-win]").getAttribute("data-win-chance"), { message: "premise: the bar's number is worked out", timeout: 60_000 }).toMatch(/\d/)
-    const fig = await page.evaluate(() => ({ bar: document.querySelector(".ng-winbar [data-legend-win]")!.getAttribute("data-win-chance")!, seat: document.querySelector("[data-current-film-win]")?.textContent ?? null }))
-    expect(fig.seat, "the film's seat row keeps the figure while the bar is away").toBe(fig.bar.replace(/%/g, ""))
-    const last = await lastRowByWheel(page, j)
-    expect(last, "the index's last row is reachable by wheel and owns its point").toMatchObject({ inView: true, hit: true })
-    expect((await sectionAt(page, last.type!))?.visible, "premise: its section is not on screen yet").toBe(false)
-    await page.mouse.click(last.x, last.y)
-    await j.readerLayoutSettled()
-    expect((await sectionAt(page, last.type!))?.visible, "the last row's press goes to its section").toBe(true)
-    await page.setViewportSize({ width: 1440, height: 900 }); await settle(j)
-    await expect(page.locator(".ng-winbar"), "with room again, the bar comes back").toBeVisible()
-  })
-})
-
 test.describe("1366x768, by touch", () => {
   test.use({ viewport: { width: 1366, height: 768 }, hasTouch: true })
-  test("v1.254.0: on a short laptop screen the bar gives way to the index, and its last row answers a tap (1366x768, by touch)", async ({ page }) => {
+  test("v1.254.0: on a short laptop screen the index's last row answers a tap (1366x768, by touch)", async ({ page }) => {
     const j = journey(page)
-    await toc(page, j)
-    const b = await bar(page)
-    expect(b.toc && b.left < b.toc.right && b.top < b.toc.bottom + 12, `premise: the bar meets the index or its clearance ${JSON.stringify(b)}`).toBe(true)
-    await expect(page.locator(".ng-winbar"), "the bar is away").toBeHidden()
+    await j.boot("/Positions/Mount/Top", { beforeNavigate: async () => { await page.route("**/static/neural/content/*.json", route => route.continue()) } })
+    await expect(page.locator('[data-reader][data-reader-ready="true"]')).toBeVisible()
+    await expect(page.locator(".ng-reader-toc"), "premise: the index stands beside the grid").toBeVisible()
+    await j.readerLayoutSettled(); await frame(j)
     const row = await page.evaluate(() => {
-      const rows = [...document.querySelectorAll(".ng-reader-toc-row a")] as HTMLElement[], last = rows[rows.length - 1], r = last.getBoundingClientRect()
-      const e = document.elementFromPoint(r.left + 24, r.top + r.height / 2)
+      const t = document.querySelector(".ng-reader-toc") as HTMLElement, rows = [...t.querySelectorAll(".ng-reader-toc-row a")] as HTMLElement[], last = rows[rows.length - 1]
+      t.scrollTop = t.scrollHeight   // a finger's swipe down the index: the rows scroll inside its band (UXLAB #88)
+      const r = last.getBoundingClientRect(), e = document.elementFromPoint(r.left + 24, r.top + r.height / 2)
       return { x: r.left + 24, y: r.top + r.height / 2, inView: r.bottom <= innerHeight, hit: !!e && last.contains(e), type: last.closest(".ng-reader-toc-row")!.getAttribute("data-toc-type") }
     })
     expect(row, "the last row is on screen and owns its point").toMatchObject({ inView: true, hit: true })
@@ -237,18 +197,14 @@ for (const [width, height, touch] of [[390, 631, true], [1440, 900, false]] as [
 
 // Red-proof (v1.254.0, on the served bundle against green baselines; each killed at the named claim):
 //   tests/artifacts/neural_app_mutants.mjs
-//     key-shows-over-article ... `_mapAlone` without the article ......... an article on screen is a node revealed (U123: on a page)
-//     key-never-away / key-never-shown / key-away-sticks ................. hidden once a node is revealed / shows on the map alone /
-//                                                                            comes back when the map is alone again
-//     key-away-css-lost (neural.css, 768 by touch) ........................ the key is hidden once a node is revealed
-//     bar-never-away / bar-clearance-lost (+12 -> +0) / bar-away-sticks ... the bar steps aside / within 12px of the index /
-//                                                                            with room again, the bar comes back
-//     bar-never-away-touch (1366x768) / bar-away-css-lost .................. the bar is away / the bar steps aside
+//     key-shows-over-article ... `_mapAlone` without the article ......... a node revealed: the key is away
+//     key-never-shown .................................................... it shows on arrival, the key on the map alone
 //     search-icon-capture (the icon's pointerdown stop removed, §6.1) ...... a press opens the drawer
 //     search-icon-over-drawer / search-no-focus (390 by touch) ............. a press opens the drawer
 //     slash-own-path ("/" off the seam) .................................... "/" takes the same seam
 //     search-phone-seat-lost (neural.css) .................................. 6px right of the drawer button
-//     winbar-away-on-map-alone (WINBAR2: the bar away under a column not on screen, 768) .. the map alone keeps the win bar
-//   tests/artifacts/article_sections_mutants.mjs
-//     ghost-press-reopens-card (the button guard removed, 768 by touch) .... the tap that closed the card does not reopen it
+//   UXLAB #9/#35 (1.358.0), each alone on the served bundle (agent A's rounds, 4 Dec): the flag never set (`_legendGone` stays
+//   false) ... past 3 s the legend is hidden; the flag cleared in free roam ... the map alone does not bring the legend back;
+//   `left:38px` back in the template ... 38px from the right; the key's align-items dropped ... right-aligned (each row's word).
+//   (v1.254.0's bar-never-away / bar-clearance-lost / bar-away-sticks mutants retired with the bar's step-aside, UXLAB #35.)
 // UNGUARDED: reader.src.js's execution-label occupied list naming `.ng-search` (no journey frames a travelling name there).

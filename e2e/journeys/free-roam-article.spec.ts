@@ -18,6 +18,8 @@ import { journey } from "../dsl"
  *     index has no box (at 390 it never has one), no sampled point of their last boxes is theirs (elementFromPoint), and a real
  *     press on bare map inside the article's last box reaches nothing of the reader. Never opacity: hidden, not faded.
  *  2. The map's key follows its rule (`_mapAlone`): with nothing of a node on screen, free roam is the map alone, so it shows.
+ *     CLAIM CHANGED (UXLAB #9/#35, owner 2026-12-04): the whole legend shows only its first 3 s of the visit, then is gone for
+ *     good (legend-search.spec.ts), so free roam, seconds into the visit, has it hidden: the map alone no longer brings it back.
  *  3. Landing again brings them back. On the node free roam left: the same article, not rendered again, and not sent back to its
  *     top; at 1440 the index too. Entering free roam itself moves nothing: the reader's scroll is the same before and after.
  *  4. An article opened on purpose from free roam shows: a Principle's row in the drawer.
@@ -135,7 +137,8 @@ async function roamed(page: Page, j: ReturnType<typeof journey>, touch: boolean,
   const after = await screenOf(page)
   expect({ clicks: await page.evaluate(() => (window as W).__readerClicks), roam: after.roam, visibility: after.articleVisibility },
     `free roam: a press where the article was reaches nothing of it (${how})`).toEqual({ clicks: 0, roam: true, visibility: "hidden" })
-  await expect.poll(async () => { await frame(j); return (await screenOf(page)).key }, { message: `free roam is the map alone: the key shows (${how})` }).toBe("visible 1")
+  // UXLAB #9/#35: the legend's 3 s are long past, so the map alone keeps it away (it was "the key shows")
+  for (let i = 0; i < 3; i++) { await frame(j); expect(await page.evaluate(() => getComputedStyle((window as W).__neural.legendRef.current.parentElement).visibility), `free roam is the map alone, and the legend stays gone (${how})`).toBe("hidden") }
 }
 
 for (const [width, height, touch] of [[390, 844, false], [390, 844, true], [1440, 900, false], [1440, 900, true]] as [number, number, boolean][]) {
