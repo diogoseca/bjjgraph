@@ -258,6 +258,20 @@ test("value-only compression and absent or mismatched native label replay are ne
   ]) { const changed = clone(input); alter(changed.receipts[0].exposure); requireUnavailable(changed); }
 });
 
+// EXPO1 (PR #506's reader, LOW-1): an exposure labelled under convention v1 counted no read of your defence on his turn, so
+// every defending deck of his positional moves reads exactly 0 there and would be withheld; only v2 is evidence. Both copies of
+// the convention change (the reply's and the native receipt's), so it can fail on the convention check alone. The mutant
+// "the presenter accepts v1 or v2" turns it red; nothing else in the suite did (X7 pins the other drift, v1 only).
+test("an exposure labelled under convention v1 (no reads of your defence on his turn) is never exposure evidence", async () => {
+  const { input } = await fixture(), v1 = "chosen-execution-escape-input-reads-v1";
+  assert.equal(present(clone(input)).status, "ready");
+  const changed = clone(input), e = changed.receipts[0].exposure;
+  e.provenance.exposureConvention = v1; e.bridgeReceipt.nativeExposureProvenance.exposureConvention = v1;
+  const p = requireUnavailable(changed);
+  assert.deepEqual(p.study.groups.map(g => g.reason || null), p.study.groups.map((g, i) => i === 0 ? "unvalidated-literal-label-exposure" : null),
+    "the scenario whose exposure is v1 is refused on the convention check, and only it");
+});
+
 test("role-matched exposure rejects missing, ambiguous, wrong-role, infinite and positive-underflow selected measures", async () => {
   const { input } = await fixture();
   for (const alter of [

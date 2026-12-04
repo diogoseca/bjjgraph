@@ -10,19 +10,31 @@
 //      one move's rows are exactly that move's own rows (`threats()`, which is `opponentPositionalRows` at weight 1) scaled by
 //      his chance of trying it; nothing else of the turn changes;
 //   2. the labels: each such row reads exactly the deck the game reads for that move (app.src.jsx `_opponentDefense`), a
-//      finish, an escape and a reset read nothing of yours, and a turn without the adapter's names fails closed;
+//      finish, an escape and a reset read nothing of yours (a finish even when it is named), and a turn without the
+//      adapter's names fails closed;
 //   3. the exposure the comparison reads: from his turn, one move before the roll's end, your defending deck of each move
 //      he may try is read with at least his chance of trying it, exactly it where his turn cannot come round again (an escape
 //      of yours can bring it back); under v1 it was 0, so the deck was withheld.
-// MUTANTS (each applied alone to the source, run 4 Dec 2026, each red on the named tests; reports/planner.md, "EXPO1"):
+// MUTANTS (each applied alone to the source, run 4 Dec 2026, each red on the named tests; reports/planner.md, "EXPO1").
+// THE ADAPTER PIN: tests 2 and 3 hash mdp-adapter.src.js and mdp-exposure.src.js compares that with its pin, so ANY edit to the
+// adapter (a comment too) turns 2 and 3 red on `unsupported-exposure-label-law`. The adapter mutants X2 and X3 are therefore
+// run with the pin MOVED to the mutant's hash (round 2), and their row lists what is red on its merits. The other mutants
+// touch no pinned file.
 //   X1 the wrapper reads nothing on his turn (v1's labels)                      -> 2, 3
-//   X2 the adapter names every positional row after his first move             -> 1, 2, 3
-//   X3 the adapter names no move (every entry null)                             -> 1, 2, 3
+//   X2 the adapter names every positional row after his first move (re-pinned)  -> 1, 3 (2 compares with the adapter's own
+//      name, so it cannot see a wrong one; round 1, the pin not moved, read 1, 2, 3: 2 and 3 there were the law pin)
+//   X3 the adapter names no move, every entry null (re-pinned)                   -> 1, 2, 3
 //   X4 the wrapper reads his move's Attacker deck instead of your Defender one  -> 2, 3
 //   X5 one read per turn (on the action) instead of one per row of the move     -> 2, 3
 //   X6 a turn without the adapter's names reads nothing instead of failing      -> 2
+//   A2 the wrapper drops `ty` from its node map (a named finish then reads its escape deck) -> 2 (the named-finish case)
 //   X7 the presenter left on convention v1                                      -> gameplan_study_presenter, gameplan_study_host
 //      (21 tests); the bridge left on v1 -> study_native_bridge, game_study_engine (8 tests)
+//   A5 the presenter accepts v1 or v2 -> gameplan_study_presenter "an exposure labelled under convention v1 …" (that one test)
+//   A6 the bridge accepts v1 or v2    -> study_native_bridge "exposure labelled under convention v1 …" (that one test)
+// (A2, A5 and A6 are PR #506's reader's mutants, which survived round 1; the tests that kill them were added in round 2.)
+// RUNTIME: among the slowest unit files, mostly test 3: 45 s on a lightly loaded box and 98 s under load (PR #506's reader),
+// 65 s at load average 5 (round 2).
 import { test, after } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync, mkdtempSync, rmSync } from "node:fs";
@@ -142,12 +154,19 @@ test("2. the labels: each row of his positional move reads the defending deck th
   });
   const r = S.request(nodeId, role), base = S.adapter.enumerate(r.state.snapshot, r);
   const stub = (edit) => ({ ...S.adapter, enumerate: (s, q) => { const out = S.adapter.enumerate(s, q); return { ...out, actions: out.actions.map(edit) }; } });
-  const refuse = (edit, reason) => assert.throws(() => E.ngMdpCreateExposureAdapter({ metadata: GRAPH.gi, profile: S.profile, knowledge: K,
-    adapter: stub(edit), identity: M, request: r, lawHashes: LAWS }).enumerate(r.state.snapshot), new RegExp(reason));
+  const wrapStub = (edit) => E.ngMdpCreateExposureAdapter({ metadata: GRAPH.gi, profile: S.profile, knowledge: K,
+    adapter: stub(edit), identity: M, request: r, lawHashes: LAWS });
+  const refuse = (edit, reason) => assert.throws(() => wrapStub(edit).enumerate(r.state.snapshot), new RegExp(reason));
   refuse(({ branchMoves, ...a }) => a, "missing-exposure-opponent-moves");
   refuse((a) => ({ ...a, branchMoves: a.branchMoves.slice(1) }), "missing-exposure-opponent-moves");
   refuse((a) => ({ ...a, branchMoves: a.branchMoves.map((m) => m && "Transitions/No-Such-Move") }), "missing-exposure-technique");
   assert.ok(base.actions[0].branchMoves.some(Boolean));
+  // a finish named on his turn reads nothing of yours: the wrapper hands the rule the node's type, and the rule gives a
+  // submission no defending deck (its defence is your escape, read on your turn). Pins the wrapper's `ty` on its own (PR #506's
+  // reader, LOW-3: dropping it was an equivalent mutant while the adapter names no finish; it is red here).
+  const sub = GRAPH.gi.nodes.find((n) => n.ty === "submissions" && n.t);
+  const [named] = wrapStub((a) => ({ ...a, branchMoves: a.branchMoves.map(() => sub.id) })).enumerate(r.state.snapshot).actions;
+  assert.ok(named.branches.length > 0 && named.branches.every((b) => b.studyReads === undefined), `${sub.id}: a finish named on his turn reads nothing of yours`);
 });
 
 test("3. the exposure the comparison reads: one move before the roll's end, each defending deck is read with at least his chance of trying that move, exactly it where his turn cannot come round again", () => {
