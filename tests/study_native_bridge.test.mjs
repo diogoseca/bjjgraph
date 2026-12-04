@@ -9,6 +9,8 @@ const files=['mdp-identity.src.js','mdp-model.src.js','mdp-adapter.src.js','know
 const text=f=>readFileSync(root+f,'utf8'),copy=x=>JSON.parse(JSON.stringify(x));
 const M=new Function('module','require',text(files[0])+'\n'+text(files[1])+'\nconst core=module.exports;\n'+text(files[2])+'\nreturn {...core,...module.exports};')({exports:{}},createRequire(root+files[1]));
 const K=await import('data:text/javascript;base64,'+Buffer.from(text(files[3])).toString('base64'));
+// the convention the study worker stamps (mdp-exposure.src.js), never a copy: the bridge must accept exactly it (EXPO1)
+const {NG_MDP_EXPOSURE_CONVENTION}=createRequire(root+'mdp-exposure.src.js')(root+'mdp-exposure.src.js');
 const S=id=>({nodeId:id,role:'top',phase:'user',moveCount:0,arrivalAge:0,qMod:0,combo:0,positionKey:id+'|Top',panicKey:null});
 function setup(overrides={}) {
  const profile=K.ngKnowledgeBuildProfile({prep:{},sharp:{}}),registration={modelHash:'model',mechanicsHash:'mechanics',graphHash:'graph',opponentPolicyHash:'opponent',ruleset:'gi'};
@@ -25,7 +27,7 @@ function setup(overrides={}) {
  expandAsync:async(...args)=>{expands++;return M.ngMdpExpand(...args);},
  solve:async(model,req,limits)=>{solveCalls++;lastModel=model;lastRequest=req;return M.ngMdpSolve(model,req,limits);},
  evaluateFixed:async(...args)=>{fixedCalls++;return M.ngMdpEvaluatePolicy(...args);},
- exposure:async({binding,startDistributionHash,labels,admission})=>({status:'ready',stamp:M.ngMdpEnvelope(binding.request),policyId:binding.evaluation.root.policyId,startDistributionHash,records:labels.map(l=>({...l,status:'ready',kind:'hitting-probability',value:1,exact:'1/1',exactZero:false,roundedToZero:false})),provenance:{kind:'evaluated-policy',policyId:binding.evaluation.root.policyId,contractHash:M.ngMdpContractHash(binding.request),startDistributionHash,behaviorCompression:false,exposureConvention:'chosen-execution-escape-input-reads-v1',labelAdmission:{kind:'admitted-native-label-replay',...admission,queryHash:M.ngMdpDigest(labels),sourceSupportHash:binding.evaluation.quality.supportHash},supportHash:binding.evaluation.quality.supportHash,kernelHash:'injected-labelled-kernel',policyHash:'injected-labelled-policy'}}),...overrides};
+ exposure:async({binding,startDistributionHash,labels,admission})=>({status:'ready',stamp:M.ngMdpEnvelope(binding.request),policyId:binding.evaluation.root.policyId,startDistributionHash,records:labels.map(l=>({...l,status:'ready',kind:'hitting-probability',value:1,exact:'1/1',exactZero:false,roundedToZero:false})),provenance:{kind:'evaluated-policy',policyId:binding.evaluation.root.policyId,contractHash:M.ngMdpContractHash(binding.request),startDistributionHash,behaviorCompression:false,exposureConvention:NG_MDP_EXPOSURE_CONVENTION,labelAdmission:{kind:'admitted-native-label-replay',...admission,queryHash:M.ngMdpDigest(labels),sourceSupportHash:binding.evaluation.quality.supportHash},supportHash:binding.evaluation.quality.supportHash,kernelHash:'injected-labelled-kernel',policyHash:'injected-labelled-policy'}}),...overrides};
  const args={request,profile,startDistribution:distribution,startDistributionHash:M.ngMdpDigest(distribution),policySemantics:'reoptimized'};
  return {M,K,config,deps,args,bridge:ngStudyCreateBridge(config,deps),stats:()=>({solveCalls,fixedCalls,expands,lastModel,lastRequest})};
 }

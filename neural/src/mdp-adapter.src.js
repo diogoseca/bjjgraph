@@ -360,14 +360,19 @@ function ngMdpCreateGameAdapter(graph, profile, knowledge, runtime) {
     const out = { id: stateId, snapshot: s, actions: [] };
     const endpoint = (...args) => endpointOf(request, ...args), finishMove = (...args) => finishMoveOf(request, ...args);
     if (s.phase === 'opponent') {
-      const branches = [], actionId = ngMdpActionId(stateId, n.id, 'forced', null, 'actual-opponent');
-      out.actions.push({ id: actionId, branches });
+      // THE MOVE EACH BRANCH RESOLVES (EXPO1, v1.358.0): `branchMoves[i]` is the technique of his positional move that branch
+      // `i` is a row of (`opponentPositionalRows`, drawn against your `<move>|Defender` deck since DEF1), else null: a finish
+      // he goes for, his escape, a reset. Provenance only: no branch, probability or event changes, and no solve reads it.
+      // The study's exposure labels read it (mdp-exposure.src.js), so that deck's read on his turn is counted.
+      const branches = [], branchMoves = [], add = (b, move) => { branches.push(b); branchMoves.push(move || null); };
+      const actionId = ngMdpActionId(stateId, n.id, 'forced', null, 'actual-opponent');
+      out.actions.push({ id: actionId, branches, branchMoves });
       if (submission) {
-        if (s.role !== submission.fromRole) branches.push(endpoint(ratOf(1), defend(s, submission), ['enter-defense']));
+        if (s.role !== submission.fromRole) add(endpoint(ratOf(1), defend(s, submission), ['enter-defense']));
         else {
           const responses = hand(s, flip(s.role), request);
-          if (!responses.length) branches.push(endpoint(ratOf(1), arrive(s), ['arrival']));
-          for (const response of responses) branches.push(opponentEscapeRow(s, response, ratOf('1/' + responses.length), request));
+          if (!responses.length) add(endpoint(ratOf(1), arrive(s), ['arrival']));
+          for (const response of responses) add(opponentEscapeRow(s, response, ratOf('1/' + responses.length), request));
         }
         return out;
       }
@@ -377,15 +382,15 @@ function ngMdpCreateGameAdapter(graph, profile, knowledge, runtime) {
       let trans = options.filter(a => node(a.techniqueId).ty !== 'submissions');
       if (challenge) { const eligible = trans.filter(poolAllows); if (eligible.length) trans = eligible; }
       if (!subs.length && !trans.length) {
-        branches.push(endpoint(ratOf(1), null, ['terminal'], classify(s, 'reset', 'no-action-reset', request))); return out;
+        add(endpoint(ratOf(1), null, ['terminal'], classify(s, 'reset', 'no-action-reset', request))); return out;
       }
       // O1 (v1.300.2; the owner's ruling U209 a): with finishes only, a finish every time (1, it was .9), as the game's
       // `_oppFinishChance` (app.src.jsx); so no positional row is drawn from a finish there (it was the other 10%)
       const pf = ratOf(subs.length ? trans.length ? Math.max(.18, Math.min(.85, .34 + value(n, s.role, true) * .55)) : 1 : 0);
-      for (const a of subs) branches.push(endpoint(ngMdpDiv(pf, ratOf(subs.length)), defend(s, node(a.techniqueId)), ['opponent-submission', 'enter-defense']));
+      for (const a of subs) add(endpoint(ngMdpDiv(pf, ratOf(subs.length)), defend(s, node(a.techniqueId)), ['opponent-submission', 'enter-defense']));
       trans.sort((a,b) => value(node(b.destinationId || b.techniqueId), s.role, true) - value(node(a.destinationId || a.techniqueId), s.role, true));
       const fallback = trans.slice(0, 3);
-      for (const a of fallback) branches.push(...opponentPositionalRows(s, a, ngMdpDiv(ngMdpSub(ratOf(1), pf), ratOf(fallback.length)), request));
+      for (const a of fallback) for (const b of opponentPositionalRows(s, a, ngMdpDiv(ngMdpSub(ratOf(1), pf), ratOf(fallback.length)), request)) add(b, a.techniqueId);
       return out;
     }
     const actions = hand(s, s.role, request);

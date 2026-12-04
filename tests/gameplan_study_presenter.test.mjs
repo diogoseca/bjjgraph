@@ -6,10 +6,13 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
+import { createRequire } from "node:module";
 import { ngGameplanStudyProvider } from "../neural/src/gameplan-study-provider.src.js";
 import { ngGameplanStudyPresent as present, NG_GAMEPLAN_STUDY_PRESENTER_VERSION } from "../neural/src/gameplan-study-presenter.src.js";
 import { ngGameplanRecommendations, ngGameplanBuild, ngGameplanBind, ngGameplanProgress } from "../neural/src/gameplan.src.js";
 
+// the convention the study worker stamps (mdp-exposure.src.js), never a copy: the presenter must accept exactly it (EXPO1)
+const { NG_MDP_EXPOSURE_CONVENTION } = createRequire(import.meta.url)("../neural/src/mdp-exposure.src.js");
 const clone = v => JSON.parse(JSON.stringify(v));
 const canonical = v => Array.isArray(v) ? v.map(canonical) : v && typeof v === "object"
   ? Object.fromEntries(Object.keys(v).sort().map(k => [k, canonical(v[k])])) : v;
@@ -92,7 +95,7 @@ async function fixture(options = {}) {
       const base = evaluations.get("baseline"), b = base.bridgeReceipt, s = base.stamp;
       const native = { kind: "evaluated-policy", policyId: base.policyId, contractHash: b.nativeStamp.contractHash,
         startDistributionHash: b.nativeStartDistributionHash, behaviorCompression: false,
-        exposureConvention: "chosen-execution-escape-input-reads-v1", supportHash: b.supportHash,
+        exposureConvention: NG_MDP_EXPOSURE_CONVENTION, supportHash: b.supportHash,
         kernelHash: "toy-labelled-kernel", policyHash: "toy-labelled-policy", labelAdmission: { kind: "admitted-native-label-replay",
           sourceSupportHash: b.supportHash, queryHash: hash(args.deckKeys.map(({ deckKey, role }) => ({ deckKey, role }))), ...b.admission } };
       return { status: "ready", stamp: s, policyId: base.policyId, startDistributionHash: args.startDistributionHash,
