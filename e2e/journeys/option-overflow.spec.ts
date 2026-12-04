@@ -162,13 +162,16 @@ test.describe("reaching the folded cards", () => {
     // a wheel over the tray scrolls it. A VERTICAL wheel does not scroll a horizontally
     // overflowing element in any browser, so without the v1.123.0 handler a mouse user could not
     // reach card 34 by scrolling at all.
+    // CLAIM CHANGED (UXLAB #90, owner 2026-12-04: "scrolling over the moves scrolls the page down, not the moves sideways"):
+    // the hand lands inside the reader, which scrolls, so its vertical wheel is the page's now (reader-wheel.spec.ts). What
+    // glides the row there is the across wheel (a trackpad's swipe, Shift+wheel), still the handler's, still preventDefaulted.
     const box = await page.evaluate(() => {
       const r = (window as any).__neural.optionsRef.current.getBoundingClientRect()
       return { x: r.left + r.width / 2, y: r.top + r.height / 2 }
     })
     await page.evaluate(TRAY_TRACE) // the page's frame count, from before the first wheel
     await page.mouse.move(box.x, box.y)
-    await page.mouse.wheel(0, 600)
+    await page.mouse.wheel(600, 0)
     await expect.poll(() => page.evaluate(() => (window as any).__trayTrace.samples.some((s: any) => s.l > 100)),
       { message: "a wheel over the hand scrolls the hand", timeout: 15_000 }).toBe(true)
     const first = await page.evaluate(() => {
@@ -179,7 +182,7 @@ test.describe("reaching the folded cards", () => {
     expect(first.past - first.at, "…and the tray passed 100 px within 15 frames of it (250 ms at 60 fps)").toBeLessThanOrEqual(15)
 
     // the far end is reachable: keep wheeling and the tray bottoms out at its full extent
-    for (let i = 0; i < 12; i++) { await page.mouse.wheel(0, 900); await page.waitForTimeout(60) }
+    for (let i = 0; i < 12; i++) { await page.mouse.wheel(900, 0); await page.waitForTimeout(60) }
     // poll the glide to its end: no frame left running and no target pending, however slow the frames
     await expect.poll(() => page.evaluate(() => { const a = (window as any).__neural; return !a._trayRaf && a._trayTo == null }),
       { message: "the glide finishes", timeout: 15_000 }).toBe(true)

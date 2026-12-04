@@ -1356,9 +1356,21 @@ class Component extends DCLogic {
     // could reach card 34 only by dragging or by clicking "see more" repeatedly. Take the larger
     // of the two deltas so a trackpad's real horizontal gesture still works unchanged.
     const orow = this.optionsRef.current;
+    // UXLAB #90 (owner, 2026-12-04: "scrolling over the moves scrolls the page down, not the moves sideways"): where something above the
+    // row scrolls vertically (the reader, which adopts the row into its column), a VERTICAL wheel is that page's: it is left alone (no
+    // preventDefault) and the browser scrolls the page, and only a horizontal gesture glides the row. Where nothing above can scroll
+    // (the map's own tray), a vertical wheel still glides the row, as above. `_trayGlideBy` stays the row's one scrollLeft writer (§6.5).
+    const pageAbove = () => {
+      for (let el = orow.parentElement; el && el !== document.body; el = el.parentElement) {
+        if (el.scrollHeight - el.clientHeight > 1 && /^(auto|scroll)$/.test(getComputedStyle(el).overflowY)) return true;
+      }
+      return false;
+    };
     if (orow) orow.addEventListener("wheel", (e) => {
       if (orow.scrollWidth - orow.clientWidth < 1) return;   // nothing folded — leave the page alone
-      const d = Math.abs(e.deltaX) > Math.abs(e.deltaY) ? e.deltaX : e.deltaY;
+      const across = Math.abs(e.deltaX) > Math.abs(e.deltaY);
+      if (!across && pageAbove()) return;
+      const d = across ? e.deltaX : e.deltaY;
       if (!d) return;
       e.preventDefault();
       this._trayGlideBy(orow, d);
