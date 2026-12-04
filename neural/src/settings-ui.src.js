@@ -360,24 +360,41 @@ renderSettings() {
         sec.appendChild(mode);
       }
       // THE LOSS WEIGHT (LOSS1, v1.360.0; the owner's U229 c): the tab's LAST row, after Answer mode, so Daily goal and Answer
-      // mode stay next to each other (e2e/journeys/settings-choices.spec.ts walks one Tab from Daily goal into Answer mode). Five
-      // buttons under the words (beside them, five 44 px buttons and the words do not fit a 390 px phone), the chosen one pressed. It reads the app's `lossWeight` (its one source, which
-      // turns a stored oddity into 3), so a button is pressed for whatever the plan plays; only a press writes the key. The words
-      // are proposed, the owner's to change. Its markers are new: `data-settings-loss` and `data-loss-pick` were the retired
-      // loss-aversion row's, and tests and e2e/journeys/loss-aversion.spec.ts assert those stay absent. Pinned by
-      // tests/settings_presentation.test.mjs ("the Practice tab's loss weight") and tests/loss1_loss_weight.test.mjs.
+      // mode stay next to each other (e2e/journeys/settings-choices.spec.ts walks one Tab from Daily goal into Answer mode). It
+      // reads as a sentence (the orchestrator's ruling on PR #507's LOW 7): "A loss counts as", then the five buttons and the
+      // word "wins" ("win" while 1 is pressed), then the line saying where it applies. It reads the app's `lossWeight` (its one
+      // source, which turns a stored oddity into 3), so a button is pressed for whatever the plan plays; only a press writes the
+      // key. The words are proposed, the owner's to change. Its markers are new: `data-settings-loss` and `data-loss-pick` were
+      // the retired loss-aversion row's, and tests and e2e/journeys/loss-aversion.spec.ts assert those stay absent. Pinned by
+      // tests/settings_presentation.test.mjs ("the Practice tab's loss weight"), tests/loss1_loss_weight.test.mjs and
+      // e2e/journeys/loss-weight.spec.ts.
       {
-        const lw = words(el("div", "ng-set-row"), "A loss counts as", "How many wins one loss is worth when Master the game picks your new cards.");
+        const lw = el("div", "ng-set-row"), cur = this.lossWeight();
         lw.setAttribute("data-settings-loss-weight", "1");
-        const seg = el("div", "ng-set-seg"), cur = this.lossWeight();
+        lw.append(el("div", "ng-set-t", "A loss counts as"));
+        const seg = el("div", "ng-set-seg");
         seg.setAttribute("role", "group"); seg.setAttribute("aria-label", "A loss counts as");
         for (const v of [1, 2, 3, 4, 5]) {
-          const b = this.segBtn(String(v), v === cur, false, () => { if (v !== this.lossWeight()) { this.set("lossWeight", v); this.renderSettings(); } });
+          const b = this.segBtn(String(v), v === cur, false, () => {
+            if (v === this.lossWeight()) return;
+            this.set("lossWeight", v); this.renderSettings();
+            // THE NEW WEIGHT IS PRICED NOW (PR #507's reader, MEDIUM 1): the drawer's lazy call (the plain law, then the value's
+            // solves in slices after the frame). Without it nothing priced the new weight until the next open of Master the game,
+            // which found the value pending and dealt that whole visit by how often things come up (a held session keeps its
+            // rows). A Gi / No-gi flip has the same hole and is NOT closed here (its own handler; named for a follow-up)
+            if (this._gameplanRuntime) this.planSummary(1);
+          });
           b.type = "button"; b.setAttribute("data-weight-pick", String(v)); b.setAttribute("aria-pressed", v === cur ? "true" : "false");
           b.setAttribute("aria-label", v === 1 ? "1 win" : v + " wins");
           seg.appendChild(b);
         }
-        lw.appendChild(seg); sec.appendChild(lw);
+        // the sentence's last word, for the eye only (each button's own label says "N wins")
+        const unit = el("span", "", cur === 1 ? "win" : "wins");
+        unit.setAttribute("data-weight-unit", "1"); unit.setAttribute("aria-hidden", "true"); unit.style.cssText = "align-self:center";
+        seg.appendChild(unit);
+        const why = el("div", "ng-set-h", "How many wins one loss is worth when Master the game picks your new cards.");
+        why.style.marginTop = "8px";
+        lw.append(seg, why); sec.appendChild(lw);
       }
       // (the training-day email row moved to the Notifications tab in v1.150.0)
       // "RECALL MODE (IN PLAY)" LEFT SETTINGS in v1.282.0 (R2): its job is Auto's (a card right twice asks front and back

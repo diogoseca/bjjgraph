@@ -12,6 +12,8 @@
 //      signed in is saved") is the same with or without it;
 //   5. the plan is its one reader: nothing else in the app reads the key or the weight (Win %, a hand's order, the weak spots
 //      and the rating keep their own λ or none).
+//   6. a press prices the new weight before the next open (PR #507's MEDIUM 1);
+//   7. a held session keeps the sentence its cards were dealt by (LOW 5).
 // Elsewhere: the Settings row (tests/settings_presentation.test.mjs, "the Practice tab's loss weight"), two tabs one value
 // (tests/mods_sync.test.mjs 18b), the guest join keeping the account's weight (tests/guest_join_safety.test.mjs 7).
 // MUTANTS (each applied alone to the source, 4 Dec 2026; every touched file restored byte for byte; reports/planner.md, "LOSS1"),
@@ -24,9 +26,17 @@
 //   L5 a stored oddity read as itself (no clamp: `v || 3`)         -> 1, 2 here; settings_presentation "loss weight"
 //   L6 the sentence says "1 wins"                                  -> 2 here
 //   L7 the redraw drops focus from a pressed weight button         -> settings_presentation "loss weight" ("focus is on the redrawn 5")
+// Round 2 (PR #507's reader), the same way:
+//   L8 the press does not price the new weight (MEDIUM 1)          -> settings_presentation "loss weight"; on a mutant build,
+//                                                                     e2e/journeys/loss-weight.spec.ts's press test (the visit is pending)
+//   L9 the cloud merge skips the key (the reader's X3, LOW 2)       -> mods_sync 18c, 18d, 18e (and 5 here: the mutant names the key)
+//   L10 a second read in single quotes (X9, LOW 3)                  -> 5 here
+//   L11 the key as a constant in another module (X10, LOW 3)        -> 5 here
+//   L12 a held session takes the sentence of a plan priced at another weight (LOW 5) -> 7 here
+//   L13 the on-screen word always "wins" (LOW 7)                    -> settings_presentation "loss weight"
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { readFileSync } from "node:fs";
+import { readFileSync, readdirSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, resolve } from "node:path";
 import { gameplanAppSource, gameplanRuntime } from "./_gameplan_harness.mjs";
@@ -119,14 +129,69 @@ test("4. the weight is a setting, never practice: the practice key does not move
 });
 
 test("5. the plan is the weight's one reader: nothing else in the app reads the key or the weight", () => {
-  const src = readFileSync(R("neural/src/app.src.jsx"), "utf8"), count = (re) => (src.match(re) || []).length;
-  assert.equal(count(/"lossWeight"/g), 1, "the key is read in one place (the read itself)");
-  assert.equal(count(/this\.lossWeight\(\)/g), 1, "and the weight read by one caller");
-  assert.match(src, /worth: \{[^\n]*lam: this\.lossWeight\(\)/, "the plan's worth");
-  const ui = readFileSync(R("neural/src/settings-ui.src.js"), "utf8");
-  assert.equal((ui.match(/"lossWeight"/g) || []).length, 1, "Settings writes it in one place, on a press");
-  // no other module reads the key or calls the read, as code: a quoted key or `.lossWeight` (a comment may name it in backticks).
-  // The EV frames' word is `lossAversion`, never this key
-  for (const f of ["practice-queue.src.js", "gameplan.src.js", "flow.src.js", "knowledge-profile.src.js", "mdp-adapter.src.js", "progress-owner.src.js"])
-    assert.ok(!/["']lossWeight["']|\.lossWeight\b/.test(readFileSync(R("neural/src/" + f), "utf8")), f + " never reads it");
+  // QUOTE-AGNOSTIC, AND BY TOKEN (PR #507's reader, LOW 3: a second read in single quotes, or through a constant, passed the
+  // first scan). Every `lossWeight` TOKEN on a code line counts (full-line comments are dropped; a comment may name the key):
+  // app.src.jsx has exactly three (the read's name, its `get` of the key, and the worth's `lam: this.lossWeight()`) and
+  // settings-ui.src.js three (the row's `cur`, the press's check and its `set`). Any other build input under neural/src has none.
+  // A read built from pieces ("loss" + "Weight") would still pass: PARTIALLY PINNED.
+  const code = (f) => readFileSync(R("neural/src/" + f), "utf8").split("\n").filter((l) => !/^\s*(\/\/|\*|\/\*)/.test(l)).join("\n");
+  const tokens = (src) => (src.match(/\blossWeight\b/g) || []).length, quoted = (src) => (src.match(/["'`]lossWeight["'`]/g) || []).length;
+  const app = code("app.src.jsx"), ui = code("settings-ui.src.js");
+  assert.equal(quoted(app), 1, "the key is read in one place, in any quotes (the read itself)");
+  assert.equal(tokens(app), 3, "app.src.jsx: the read's name, its key and its one caller, nothing more");
+  assert.equal((app.match(/this\.lossWeight\(\)/g) || []).length, 1, "the weight read by one caller");
+  assert.match(app, /worth: \{[^\n]*lam: this\.lossWeight\(\)/, "the plan's worth");
+  assert.equal(quoted(ui), 1, "Settings writes it in one place, on a press");
+  assert.equal(tokens(ui), 3, "settings-ui.src.js: the row's value, the press's check and its write");
+  // the EV frames' word is `lossAversion`, never this key
+  const inputs = readdirSync(R("neural/src")).filter((f) => /\.src\.jsx?$/.test(f) && f !== "app.src.jsx" && f !== "settings-ui.src.js");
+  assert.ok(inputs.length >= 30, "premise: the scan sees the build inputs (" + inputs.length + ")");
+  const readers = inputs.filter((f) => tokens(code(f)) > 0);
+  assert.deepEqual(readers, [], "no other module names the key or the read in code");
+});
+
+// THE PRESS PRICES THE NEW WEIGHT (PR #507's reader, MEDIUM 1). The Settings press runs `set`, then the drawer's lazy call
+// (`planSummary(1)`: the plain law, then the value's solves in slices after the frame). Here, the same two calls and then only
+// the slices, nothing asking for the plan: the next `planSummary()` (the open of Master the game) is priced at the new weight. The
+// control is the press as it was: `set` alone leaves the next open pending, so that visit was dealt by how often things come up.
+// The press handler itself making the call: tests/settings_presentation.test.mjs; the whole chain in a browser:
+// e2e/journeys/loss-weight.spec.ts.
+const slices = async () => { for (let i = 0; i < 4000 && gameplanRuntime.ngPracticeCounts().pending; i++) await new Promise((r) => setTimeout(r, 0)); };
+test("6. a press prices the new weight before the next open: the open finds it ready (and without the call, pending)", async () => {
+  for (const frame of ["gi", "nogi"]) {
+    const a = app(frame, one(app(frame)));
+    assert.equal((await settled(a)).value.lam, 3, `${frame}: premise, priced at 3`);
+    a.set("lossWeight", 5); a.planSummary(1);
+    await slices();
+    const open = a.planSummary();
+    assert.deepEqual([open.value.status, open.value.lam, said(open)], ["ok", 5, "5 wins"], `${frame}: the open after the press is priced at 5`);
+    const b = app(frame, one(app(frame)));
+    await settled(b);
+    b.set("lossWeight", 5);
+    await slices();
+    assert.equal(b.planSummary().value.status, "pending", `${frame}: control, the press without the call leaves the open unpriced`);
+  }
+});
+
+// A HELD SESSION KEEPS THE SENTENCE ITS CARDS WERE DEALT BY (PR #507's reader, LOW 5; app.src.jsx `_practiceAppend`). A held
+// worth session keeps its rows and its `value` when a new plan lands (STAGE3-R1); it took the new plan's sentence too, so a
+// weight changed mid-session made "Why these decks?" say "5 wins" over cards picked at 3. Now a plan priced at another weight
+// leaves the sentence; one at the same weight still brings its own (the control).
+test("7. a session held at 3 keeps saying 3 when a plan priced at 5 lands on it; the same weight still brings its sentence", async () => {
+  const a = app("gi", one(app("gi")));
+  a._paintGameplanProgress = () => {};
+  const p3 = await settled(a);
+  const s = { practice: true, keys: p3.queue.slice(), idx: 0, plan: p3 };
+  a._session = s;
+  a.set("lossWeight", 5);
+  const p5 = await settled(a);
+  assert.deepEqual([p5.value.lam, said(p5)], [5, "5 wins"], "premise: the new plan is priced at 5 and says so");
+  a._practiceAppend(s, p5);
+  assert.deepEqual([s.plan.value.lam, said(s.plan)], [3, "3 wins"], "the held cards were picked at 3, and the sentence says 3");
+  assert.deepEqual(s.keys, p3.queue, "the rows are the held ones");
+  const held = new Set(p3.queue);
+  assert.deepEqual(s.plan.more.map((r) => r.key), p5.more.filter((r) => !held.has(r.key)).map((r) => r.key), "More new cards follows the new plan");
+  // control: a plan priced at the held weight brings its own sentence, as before LOSS1
+  a._practiceAppend(s, { ...p3, why: p3.why + " (a new sentence)" });
+  assert.equal(s.plan.why, p3.why + " (a new sentence)", "the same weight: the new plan's sentence");
 });

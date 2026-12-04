@@ -6,13 +6,14 @@ import { journey } from "../dsl"
  * player's `lossWeight` (Settings → Practice, the tab's last row, five buttons 1 to 5). The plan's arithmetic is pinned in
  * tests/loss1_loss_weight.test.mjs; the row's drawing in tests/settings_presentation.test.mjs. This is the chain a player walks:
  *   1. nothing pressed: 3 is shown pressed, nothing is written, and Master the game's plan plays 3 and says "3 wins";
- *   2. a real press on 5 (the point under it is the button, every one of the five a whole target at 390x631 and 1440x900)
- *      writes 5 (by mouse, focus stays on the pressed 5 through the redraw), the next plan plays 5 and its "Why these decks?" says "a loss counting as 5 wins"; a reload keeps 5.
+ *   2. a real press on 5 (the point under it is the button, every one of the five a whole target at 390x631 and 1440x900, the
+ *      word "wins" on their line) writes 5 (by mouse, focus stays on the pressed 5 through the redraw), and with Settings closed
+ *      and Master the game opened at once, NOTHING POLLED BEFORE IT (PR #507's MEDIUM 1: the press prices the new weight), the next plan plays 5 and its "Why these decks?" says "a loss counting as 5 wins"; a reload keeps 5.
  * The player is one who has answered one card (Mount Bottom, not due for two days): a player who never answered anything is
  * planned by their weak spots, which no weight moves (measured: reports/planner.md, LOSS1).
- * NOT CHECKED HERE (read from the code, app.src.jsx `_practiceAppend`, STAGE3-R1): a weight changed while a Master the game
- * session is held keeps that session's cards; "More new cards" and the sentence follow the new plan, the next session is
- * planned at the new weight.
+ * NOT CHECKED HERE (pinned in tests/loss1_loss_weight.test.mjs test 7): a weight changed while a Master the game session is
+ * held keeps that session's cards and its sentence; "More new cards" follows the new plan, the next session is planned at the
+ * new weight.
  */
 type W = any
 const PLAYER_SEAT = "Mount|Bottom"
@@ -54,20 +55,21 @@ async function onePlayer(page: Page) {
 const stored = (page: Page) => page.evaluate(() => Object.keys(localStorage).map((k) => localStorage.getItem(k) || "").join("\n"))
 
 /** opens Master the game by the drawer's row and returns the weight its plan plays and the sentence it shows */
-async function masterPlays(page: Page, touch: boolean) {
+async function masterPlays(page: Page, touch: boolean, pricedFirst: boolean) {
   const j = journey(page)
-  // PRICED FIRST: a session opened while the value is still being priced keeps its rows when it lands (STAGE3-R1,
-  // app.src.jsx `_practiceAppend`), so its plan stays "pending" for that visit; under four workers that took over 60 s. The
-  // claim here is what a priced plan plays, so the value is asked for (`planSummary`, lazy, as the unit harness's `settled`)
-  // until it is in, and only then is the row pressed
-  await expect.poll(() => page.evaluate(() => { const p = (window as W).__neural.planSummary(); return p && p.value ? p.value.status : null }),
+  // A session opened while the value is still being priced keeps its rows when it lands (STAGE3-R1, app.src.jsx
+  // `_practiceAppend`), so its plan stays "pending" for that whole visit. AFTER A PRESS nothing is polled first: the press itself
+  // starts the price (PR #507's MEDIUM 1), and that is the claim; without it this visit is pending (mutant L8, red here on a
+  // mutant build). The FIRST OPEN AFTER A BOOT has the same hole on dev (and so does a Gi / No-gi flip), a class named for a
+  // follow-up, so the test with nothing pressed asks for the price (`planSummary`, lazy) until it is in, and then opens
+  if (pricedFirst) await expect.poll(() => page.evaluate(() => { const p = (window as W).__neural.planSummary(); return p && p.value ? p.value.status : null }),
     { timeout: 180_000, intervals: [500], message: "the plan is priced before Master the game opens" }).toBe("ok")
   if (!(await page.locator('[data-explore-stats] [data-b="due"]').isVisible())) await press(page, ".ng-logo", "open the drawer", touch)
   await press(page, '[data-explore-stats] [data-b="due"]', "the Master the game row", touch)
   await expect.poll(() => page.evaluate(() => {
     const p = (window as W).__neural._session?.plan
     return p ? p.order + " " + (p.value && p.value.status) : null
-  }), { timeout: 30_000, message: "the session holds the priced plan" }).toBe("worth ok")
+  }), { timeout: 60_000, message: "the visit is dealt by a priced plan (pending = dealt by how often things come up)" }).toBe("worth ok")
   await j.masterList()
   const reasons = page.locator('[data-gameplan-summary] details', { has: page.locator("summary", { hasText: /^Why these decks\?$/ }) })
   await expect(reasons, "one reasons fold").toHaveCount(1)
@@ -94,6 +96,15 @@ async function wholeTargets(page: Page) {
       }
       if (r.left < 0 || r.right > innerWidth) out.push(`${b.textContent} off screen: ${r.left.toFixed(0)}..${r.right.toFixed(0)} of ${innerWidth}`)
     }
+    // the word "wins" sits on the buttons' line, on screen, and is its own (not under a button)
+    const u = document.querySelector("[data-settings-loss-weight] [data-weight-unit]") as HTMLElement | null, last = bs[4].getBoundingClientRect()
+    if (!u) out.push("no word after the buttons")
+    else {
+      const r = u.getBoundingClientRect(), t = document.elementFromPoint((r.left + r.right) / 2, (r.top + r.bottom) / 2)
+      if (Math.abs((r.top + r.bottom) / 2 - (last.top + last.bottom) / 2) > last.height / 2) out.push(`the word is off the buttons' line: ${r.top.toFixed(0)} vs ${last.top.toFixed(0)}`)
+      if (r.left < last.right || r.right > innerWidth) out.push(`the word is not after the buttons on screen: ${r.left.toFixed(0)}..${r.right.toFixed(0)}`)
+      if (!t || !(t === u || u.contains(t))) out.push(`the word's centre is ${t ? t.tagName + "." + (t as HTMLElement).className : "nothing"}`)
+    }
     return out
   })
 }
@@ -113,6 +124,7 @@ for (const touch of [true, false]) {
       const row = page.locator("[data-settings-loss-weight]")
       await expect(row, "the row is drawn once").toHaveCount(1)
       await expect(row).toContainText("A loss counts as")
+      await expect(row.locator("[data-weight-unit]"), "the sentence ends on the screen: 3 wins").toHaveText("wins")
       await expect(row.locator("[data-weight-pick]")).toHaveText(["1", "2", "3", "4", "5"])
       await expect(pressed(page), "nothing pressed: 3 is shown pressed").toHaveAttribute("data-weight-pick", "3")
       expect(await stored(page), "and nothing is written for it").not.toContain("lossWeight")
@@ -124,7 +136,7 @@ for (const touch of [true, false]) {
       await expect.poll(() => stored(page), { message: "the press is saved" }).toMatch(/"lossWeight":5\b/)
       await page.keyboard.press("Escape")
       await expect(page.locator("[data-settings-loss-weight]"), "Settings closed (the modal hides; its card stays in the page)").toBeHidden()
-      expect(await masterPlays(page, touch), "the plan plays 5 and says so").toEqual({ lam: 5, said: "5 wins" })
+      expect(await masterPlays(page, touch, false), "the next visit plays 5 and says so, nothing polled before it").toEqual({ lam: 5, said: "5 wins" })
       // a reload keeps what was saved (the DSL clears storage on a load unless `__ng_keep` is set)
       await page.evaluate(() => sessionStorage.setItem("__ng_keep", "1"))
       await page.reload()
@@ -140,6 +152,6 @@ test("nothing pressed: the plan plays 3 and says so, and nothing is ever written
   const j = journey(page)
   await j.boot("/")
   await onePlayer(page)
-  expect(await masterPlays(page, false), "today's plan").toEqual({ lam: 3, said: "3 wins" })
+  expect(await masterPlays(page, false, true), "today's plan").toEqual({ lam: 3, said: "3 wins" })
   expect(await stored(page), "no write for the weight").not.toContain("lossWeight")
 })

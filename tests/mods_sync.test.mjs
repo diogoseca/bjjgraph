@@ -381,6 +381,39 @@ test('18b. two tabs, A→B→A, the loss weight: one value in both tabs, and bot
   assert.equal(read(T2.get()), 5);
   assert.equal(stored(mem).settings.lossWeight, 5); assert.equal(cloud.get(ACCOUNT).settings.lossWeight, 5);
 }));
+// LOSS1, TWO DEVICES (PR #507's reader, LOW 2: 18b's tabs share one storage, so the cloud merge's take-the-cloud branch never
+// decides it, and a merge that skipped the key passed 18b and guest_join_safety 7). Here each device has its own storage and the
+// cloud is the only path between them (the reader's R507a-c, kept): a new device takes the weight, two open devices take each
+// other's newer press, and a device that never touched the weight cannot clobber it with a newer save of something else.
+test('18c. two devices: a second device signing in plays the weight the first one pressed', () => run(async ({ flush, tick }) => {
+  const cloud = new Map();
+  const A = await signedIn(cloud, flush, memory());
+  tick(); A.get().set('lossWeight', 5); await flush();
+  assert.equal(cloud.get(ACCOUNT).settings.lossWeight, 5, 'premise: the cloud holds 5');
+  const B = await signedIn(cloud, flush, memory());
+  assert.equal(B.get().lossWeight(), 5, 'B plays 5');
+}));
+test('18d. two devices open: each takes the other\'s newer press at its next pull, and the cloud ends on the last', () => run(async ({ flush, tick }) => {
+  const cloud = new Map();
+  const A = await signedIn(cloud, flush, memory()), B = await signedIn(cloud, flush, memory());
+  tick(); A.get().set('lossWeight', 5); await flush();
+  tick(); await sync(B, flush);
+  assert.equal(B.get().lossWeight(), 5, 'B took A\'s 5');
+  tick(); B.get().set('lossWeight', 1); await flush();
+  tick(); await sync(A, flush);
+  assert.equal(A.get().lossWeight(), 1, 'A took B\'s 1');
+  assert.equal(cloud.get(ACCOUNT).settings.lossWeight, 1, 'the cloud ends on the last press');
+}));
+test('18e. two devices: one that never touched the weight saves a newer daily goal, and the weight survives', () => run(async ({ flush, tick }) => {
+  const cloud = new Map();
+  const A = await signedIn(cloud, flush, memory()), B = await signedIn(cloud, flush, memory());
+  tick(); A.get().set('lossWeight', 4); await flush();
+  tick(30000); B.get().set('dailyGoal', 45); await flush();
+  for (let r = 0; r < 2; r++) { tick(30000); await sync(A, flush); await sync(B, flush); }
+  assert.equal(cloud.get(ACCOUNT).settings.lossWeight, 4, 'the weight survives B\'s newer save');
+  assert.equal(cloud.get(ACCOUNT).settings.dailyGoal, 45);
+  assert.equal(B.get().lossWeight(), 4, 'B plays 4'); assert.equal(A.get().practiceGoal(), 45, 'A takes the goal');
+}));
 // THE TIE: device C runs an hour ahead and presses; A and B, on time, pull it, then each press four minutes apart. Each
 // stamps one past the stamp it holds: the same stamp. `first` says which of A and B meets the other's value first.
 async function tie(flush, tick, now, at, pressA, pressB, first) {
