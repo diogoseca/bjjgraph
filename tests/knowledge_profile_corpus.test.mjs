@@ -23,7 +23,8 @@ function boot() {
 test("all wire technique role/frame helpers and loaded escape destinations equal captured prior", async () => {
   const a = boot(), b = Object.create(C.prototype);
   Object.assign(b, a, prior);
-  const counts = { attacks: 0, escapes: 0, outcomeDraws: 0, gi: 0, nogi: 0, top: 0, bottom: 0, attacker: 0, defender: 0 };
+  const counts = { attacks: 0, escapes: 0, outcomeDraws: 0, giRateDraws: 0, gi: 0, nogi: 0, top: 0, bottom: 0, attacker: 0, defender: 0 };
+  let nogiRateDraws = 0;
   const techs = a.nodes.filter(n => ["submissions", "transitions"].includes(n.ty));
   assert.ok(techs.length > 2000, `nontrivial role-technique coverage: ${techs.length}`);
   const scenarios = [
@@ -67,7 +68,13 @@ test("all wire technique role/frame helpers and loaded escape destinations equal
           const seenA = [], seenB = [], fxA = [], fxB = [];
           a.rng = tag => { seenA.push(tag); return draw; }; b.rng = tag => { seenB.push(tag); return draw; };
           a.fx = (...v) => fxA.push(v); b.fx = (...v) => fxB.push(v);
-          assert.equal(a.drawOutcome(act, branch), b.drawOutcome(act, branch));
+          // GI1 (the owner's U250 b): the whole table (no branch: his draw) plays this ruleset's rate, so where a move's gi rate
+          // is not its table's own, the oracle is the prior's own draw on the table at that rate (ngKnowledgeRulesetTable),
+          // handed back as the AUTHORED row at that position (the draw returns one of `act.cal.outcomes`, never the rate's
+          // copy); everywhere else (all of no-gi, and your own branch draws) the very row the prior drew.
+          const at = branch === undefined ? K.ngKnowledgeRulesetTable(act, frame) : act;
+          if (at === act) assert.equal(a.drawOutcome(act, branch), b.drawOutcome(act, branch));
+          else { assert.equal(a.drawOutcome(act, branch), act.cal.outcomes[at.cal.outcomes.indexOf(b.drawOutcome(at, branch))]); counts.giRateDraws++; if (frame === "nogi") nogiRateDraws++; }
           assert.deepEqual(seenA, seenB); assert.deepEqual(fxA, fxB); counts.outcomeDraws++;
         }
       }
@@ -101,6 +108,7 @@ test("all wire technique role/frame helpers and loaded escape destinations equal
     }
   }
   for (const [key, n] of Object.entries(counts)) assert.ok(n > 0, `coverage ${key}`);
+  assert.equal(nogiRateDraws, 0, "no-gi: every draw is the prior's own row");
   console.log(JSON.stringify({ sourceCommit: baseline.commit, sourceSha256: baseline.sha256,
     wireSha256: createHash("sha256").update(wireText).digest("hex"), roleTechniques: techs.length, counts,
     maxRssKiB: process.resourceUsage().maxRSS }));

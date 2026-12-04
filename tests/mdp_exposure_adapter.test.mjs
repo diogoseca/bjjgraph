@@ -8,7 +8,7 @@ const source=readFileSync(new URL('../neural/src/app.src.jsx',import.meta.url),'
 // knowledge module. Missing integrated dependencies fail, never skip a test.
 const knowledgeSource=/\bngKnowledge[A-Z]/.test(source)?readFileSync(new URL('../neural/src/knowledge-profile.src.js',import.meta.url),'utf8').replace(/^export /gm,''):'';
 const Component=new Function('DCLogic','React',knowledgeSource+'\n'+source+'\nreturn Component;')(class {},{createRef:()=>({current:null})});
-const laws={adapter:'b0b38e0e17b74afbf1a4cae644c4287a9914b4ba27f8e886afb0243b74c0bb95',knowledge:'dc85f137fba8054f6e0d4313343c0edf7c2cc9992711e34307fa774d662f424e',identity:'a47bc900c7643dfe135b6e2f364471884c08274d10e2cedf5f03299390fe4969'};
+const laws={adapter:'e370454b6401d2c484d553a24576ad37163de82d57d99470f68e6a37f664840e',knowledge:'a34d376961ed48be8adb27a7ec31a808e953eee1aca1bf2746f038779bf3263d',identity:'a47bc900c7643dfe135b6e2f364471884c08274d10e2cedf5f03299390fe4969'};
 const deepFreeze=v=>{if(v&&typeof v==='object'){for(const x of Object.values(v))deepFreeze(x);Object.freeze(v);}return v;};
 function fixture({kind='transition',positionKey='Mount|Top',panicKey=null,override=false,bonus=0,phase='user',lawHashes=laws}={}){
   const snapshot={nodeId:'seat',role:'top',phase,moveCount:9,arrivalAge:0,qMod:0,combo:0,positionKey,panicKey},id=M.ngMdpStateId(snapshot),actionId=M.ngMdpActionId(id,'act',kind,'dest',null);

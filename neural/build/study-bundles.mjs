@@ -41,7 +41,8 @@ export async function buildStudyBundles({ root, build, common, expected, runtime
   const K=['ngKnowledgeBonus','ngKnowledgeSharpAfter','ngKnowledgeAdvance','ngKnowledgeOutcomeWeights',
     'ngKnowledgeSkew','ngKnowledgeExplainMove','ngKnowledgeExplainEscape','ngKnowledgeFingerprint','ngKnowledgeOverride',
     'ngKnowledgeCalAt',   // a listing's own table (v1.214.0): the adapter's actAt
-    'ngKnowledgeOpponentDefenseKey','ngKnowledgeOpponentWeights'];   // your defence of his move (DEF1): the adapter's opponentRows
+    'ngKnowledgeOpponentDefenseKey','ngKnowledgeOpponentWeights',   // your defence of his move (DEF1): the adapter's opponentRows
+    'ngKnowledgeRulesetTable'];   // his move at this ruleset's rate (GI1): the adapter's opponentRows
   const E=['ngMdpCreateExposureAdapter','ngMdpEvaluateFixedPolicyAsync','ngMdpEvaluateExposureAsync','ngMdpExposureProviderRecord'];
   // Every law the study worker's K consumers name must be in K, or the study worker fails at RUNTIME (game-bundles.mjs has had
   // this scan; the reader of #503 found this list kept by hand): the adapter, the engine and the entry that hands K on.

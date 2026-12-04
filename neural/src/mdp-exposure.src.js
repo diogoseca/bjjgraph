@@ -243,9 +243,14 @@ function ngMdpCreateExposureAdapter({metadata,profile,knowledge,adapter,identity
   //     exposure and withholds it ("zero-baseline-exposure"), exactly as before DEF1, though it now moves Win %. Labelling it
   //     is a new exposure convention, a follow-up. At no defending card the rows are the cached `rows` path, bit for bit
   //     (tests/def1_opponent_defence.test.mjs).
+  //   - GI1 (the owner's U250 b, 3 Dec 2026), the ADAPTER pin (from b0b38e…) and the KNOWLEDGE pin (from dc85f1…), once,
+  //     after the last edit to either: his whole-table draw plays this ruleset's rate (knowledge-profile
+  //     `ngKnowledgeRulesetTable`, read by the adapter's `opponentRows`: in gi a move's own gi rate, its other rows in their
+  //     proportions). Label-neutral: it reads no deck, so no exposure is added, removed or relabelled. In no-gi, and in gi for a
+  //     move without a gi rate of its own, the rows are the cached `rows` path, bit for bit (tests/gi1_ruleset_rate.test.mjs).
   // Evidence: the live-routing corpus replay (mdp_corpus), the metadata differential
   // (mdp_data_corpus), tests/mdp_adapter.test.mjs and tests/mdp_threats.test.mjs.
-  const expected={adapter:'b0b38e0e17b74afbf1a4cae644c4287a9914b4ba27f8e886afb0243b74c0bb95',knowledge:'dc85f137fba8054f6e0d4313343c0edf7c2cc9992711e34307fa774d662f424e',identity:'a47bc900c7643dfe135b6e2f364471884c08274d10e2cedf5f03299390fe4969'};
+  const expected={adapter:'e370454b6401d2c484d553a24576ad37163de82d57d99470f68e6a37f664840e',knowledge:'a34d376961ed48be8adb27a7ec31a808e953eee1aca1bf2746f038779bf3263d',identity:'a47bc900c7643dfe135b6e2f364471884c08274d10e2cedf5f03299390fe4969'};
   if(Object.entries(expected).some(([key,hash])=>lawHashes?.[key]!==hash))ngMdpExposureFail('unsupported-exposure-label-law');
   if(metadata?.coverage?.status!=='COMPLETE'||metadata.ruleset!==request.ruleset||profile?.status!=='ready'||profile.fingerprint!==request.profileHash||typeof knowledge.ngKnowledgeOverride!=='function')ngMdpExposureFail('incomplete-exposure-adapter-context');
   const contractHash=M.ngMdpContractHash(request),metadataHash=M.ngMdpDigest(metadata);

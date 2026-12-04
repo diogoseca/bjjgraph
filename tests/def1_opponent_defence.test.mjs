@@ -147,12 +147,13 @@ test("2. the solver's rows are the rule's table at the defence an escape reads; 
     for (const [nodeId, role] of SEATS) for (const a of optionsAt(graph, nodeId, role)) {
       const act = S.nodes.get(a.techniqueId);
       if (act.cal && act.cal.at) continue;                       // a listing's own table: the overlay, not this node's (the adapter's actAt)
-      const base = K.ngKnowledgeOutcomeWeights(act, null, 0);
+      // his table at this ruleset's rate (GI1, U250 b: in gi a move's own gi rate; the node itself in no-gi)
+      const base = K.ngKnowledgeOutcomeWeights(K.ngKnowledgeRulesetTable(act, frame), null, 0);
       if (!base.drawRequired || base.weights.some((w) => !(w > 0))) continue;   // one branch per outcome, in order
       const d = K.ngKnowledgeBonus(S.profile, act.t + "|Defender", 0).total;
       const now = S.rowsOf(nodeId, role, a.techniqueId), before = S0.rowsOf(nodeId, role, a.techniqueId);
       assert.equal(now.length, base.outcomes.length, `${act.t}: one row per outcome`);
-      for (let i = 0; i < before.length; i++) assert.ok(Math.abs(before[i] - base.weights[i] / base.total) <= 1e-12, `${act.t}: no defence, the authored row`);
+      for (let i = 0; i < before.length; i++) assert.ok(Math.abs(before[i] - base.weights[i] / base.total) <= 1e-12, `${act.t}: no defence, his table's row`);
       const pNow = now.reduce((s, x, i) => s + (base.outcomes[i].result === "success" ? x : 0), 0);
       const want = K.ngKnowledgeOpponentSuccess(share(base), d);
       assert.ok(Math.abs(pNow - want) <= 1e-12, `${frame} ${nodeId}/${role} ${act.t}: the solver's ${pNow} is the rule's ${want} (defence ${d})`);
@@ -166,7 +167,7 @@ test("2. the solver's rows are the rule's table at the defence an escape reads; 
     const where = SEATS.flatMap(([nodeId, role]) => optionsAt(graph, nodeId, role).map((a) => [nodeId, role, a.techniqueId]))
       .find(([, , id]) => S.nodes.get(id).t === t && !(S.nodes.get(id).cal || {}).at);
     assert.ok(where, `the sharp deck's move is dealt at a seat here: ${t}`);
-    const act = S.nodes.get(where[2]), base = K.ngKnowledgeOutcomeWeights(act, null, 0);
+    const act = S.nodes.get(where[2]), base = K.ngKnowledgeOutcomeWeights(K.ngKnowledgeRulesetTable(act, frame), null, 0);
     const at = (age) => K.ngKnowledgeOpponentSuccess(share(base), K.ngKnowledgeBonus(S.profile, key, age).total);
     assert.ok(at(0) < at(1), `${t}: the sharpness after an answer lowers his success, and fades (${at(0)} vs ${at(1)})`);
     for (const order of [[0, 1], [1, 0]]) {
@@ -187,7 +188,7 @@ test("2. the solver's rows are the rule's table at the defence an escape reads; 
     });
     assert.ok(cm, "a defended move with a counter is dealt at a seat here");
     const cAct = S.nodes.get(cm[2]), cD = K.ngKnowledgeBonus(S.profile, cAct.t + "|Defender", 0).total;
-    const atCombo = (combo) => { const t = K.ngKnowledgeOpponentWeights(cAct, K.ngKnowledgeSkew(combo), cD); return t.weights.map((w) => w / t.total); };
+    const atCombo = (combo) => { const t = K.ngKnowledgeOpponentWeights(K.ngKnowledgeRulesetTable(cAct, frame), K.ngKnowledgeSkew(combo), cD); return t.weights.map((w) => w / t.total); };
     assert.notDeepEqual(atCombo(0), atCombo(3), `${cAct.t}: a combo of 3 moves his table`);
     for (const order of [[0, 3], [3, 0]]) {
       const fresh = solver(graph, P);

@@ -181,6 +181,27 @@ export function ngKnowledgeOpponentWeights(act, skew = 0, defense = 0) {
   for (const w of weights) total += w;
   return { ...table, weights, total };
 }
+// HIS MOVE PLAYS THIS RULESET'S RATE (GI1; the owner's U250 b, 3 Dec 2026: "The game plays the gi rate, measured first").
+// The wire ships ONE outcome table per move, written for its scalar rate `cal.successRate` (the no-gi one), while a move may
+// carry its own gi rate (`successRateByRuleset.gi`, the community gi vote): the rate its threat card and FLOW already read.
+// His whole-table draw (the game's `opponentDefend`, the solver's `opponentRows`) plays this ruleset's rate: where it differs
+// from the scalar rate, the table's success rows are rescaled to it and its other rows share the rest in their own
+// proportions (DEF1's renormalisation), the table's mass kept. Where it does not, the node itself is returned: every no-gi
+// table (its rate IS the scalar one on the wire), every gi table without a gi rate of its own, and a table already at its
+// rate (the 24 gi-only listings, whose scalar rate is null), so those draws are the draws of before, bit for bit. Your
+// defence (DEF1) and your combo's skew then act on this table, as on any. A table with no success row, or nothing but,
+// stays as written. Your own moves never read it: a roll decides your branch on `moveChance`,
+// already this ruleset's rate, and draws inside that branch. Pinned by tests/gi1_ruleset_rate.test.mjs.
+export function ngKnowledgeRulesetTable(act, ruleset) {
+  const c = act && act.cal, r = c && c.successRateByRuleset && c.successRateByRuleset[ruleset];
+  if (typeof r !== "number" || r === c.successRate) return act;
+  const t = ngKnowledgeOutcomeWeights(act, null, 0), p = r / 100;
+  let s = 0;
+  for (let i = 0; i < t.outcomes.length; i++) if (t.outcomes[i].result === "success") s += t.weights[i];
+  const p0 = s / t.total;
+  return p0 > 0 && p0 < 1 && p !== p0 ? { ...act, cal: { ...c, outcomes: t.outcomes.map((o, i) =>
+    ({ ...o, probability: t.weights[i] * (o.result === "success" ? p / p0 : (1 - p) / (1 - p0)) })) } } : act;
+}
 export function ngKnowledgePickOutcome(table, unitDraw) {
   if (!table.outcomes.length) return null;
   if (!table.drawRequired) return table.outcomes[0];

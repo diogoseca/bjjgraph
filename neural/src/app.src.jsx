@@ -16716,8 +16716,8 @@ class Component extends DCLogic {
     if (!opt.threat) return opt.action === "escape" ? this.escapeChance(opt) : this.moveChance(opt.node);
     // Opponent previews show the authored base, not our practice bonuses. An escape has
     // no independently calibrated rate: its base is the complement of the current finish.
-    // DEF1: his positional move shows the rate your defence of it leaves him: his draw's rule, on the authored rate. In gi that
-    // rate is the community gi rate while his draw's base is the one table's share (the no-gi one): the owner's U250 (GI1), older.
+    // DEF1: his positional move shows the rate your defence of it leaves him: his draw's rule, on the authored rate, which is
+    // this ruleset's rate. His draw plays that rate too (GI1, U250 b: in gi the gi rate, ngKnowledgeRulesetTable).
     const base = this.calSuccess(this.submissionNode(opt.node) || opt.node);
     if (base == null) return null;
     return opt.action === "escape" ? 1 - base : ngKnowledgeOpponentSuccess(base, this._opponentDefense(opt.node));
@@ -22811,13 +22811,18 @@ class Component extends DCLogic {
   // conditional the authored weights state. Omitted (`opponentDefend`'s destination draw) = the
   // whole table, byte-identical to before. Exactly ONE `rng("outcome")` draw either way.
   // `defense` (DEF1): the opponent's move against your defence of it, `_opponentDefense`. Through the one rule the solver
-  // reads (knowledge-profile's ngKnowledgeOpponentWeights); 0, or a branch given, is the table above, unchanged.
+  // reads (knowledge-profile's ngKnowledgeOpponentWeights); 0 is the table above, unchanged. The whole table is his move at this
+  // ruleset's rate (GI1, ngKnowledgeRulesetTable: in gi the gi rate his threat card shows; the node itself in no-gi). That
+  // table is a copy carrying the rate's weights, row for row in the authored order, so the cell drawn is handed back as the
+  // AUTHORED one by its position: the draw still returns one of `act.cal.outcomes`, never a copy (outcome-kernel.spec.ts and
+  // veteran-authored-outcomes-never-mutated.spec.ts hold it by identity). A branch given is your own move, drawn inside that
+  // branch as before.
   drawOutcome(act, branch, defense) {
-    const sk = this.momentumSkew();
-    const table = branch == null && defense > 0 ? ngKnowledgeOpponentWeights(act, sk, defense) : ngKnowledgeOutcomeWeights(act, branch, sk);
+    const sk = this.momentumSkew(), at = branch == null ? ngKnowledgeRulesetTable(act, this._giMode) : act;
+    const table = branch == null ? ngKnowledgeOpponentWeights(at, sk, defense) : ngKnowledgeOutcomeWeights(act, branch, sk);
     const chosen = ngKnowledgePickOutcome(table, table.drawRequired ? this.rng("outcome") : 0);
     if (table.drawRequired && sk > 0 && chosen.result !== "success") this.fx("outcome_skewed", { skew: sk, result: chosen.result });
-    return chosen;
+    return at === act ? chosen : act.cal.outcomes[at.cal.outcomes.indexOf(chosen)];
   }
   // ── P3 impact contrast: commit → 0.38s hold → 0.7s needle sweep vs a band sized to
   // moveChance → detonation (in band) or 90ms hit-stop + recoil (out). The resolve draw
