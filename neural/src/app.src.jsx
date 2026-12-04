@@ -937,13 +937,21 @@ class Component extends DCLogic {
   //                  Control" ends at 316.6 of 320 there), and 3px of margin on a deploy gate is
   //                  not worth 1px of type. On a phone the rank is restored by the announcer
   //                  alone, which drops further there — see `_applyTypeScale`.
-  NG_NAME_PX = 24;
+  // UXLAB #87 (owner, 2026-12-04: "the current place's name and role stand out"): the wide step went from 24px to 30px (x1.25,
+  // `NG_NAME_K`). The narrow one stays at 18: it is the measured bound above (320px admits at most 19px before dual-pair.spec.ts's
+  // `labelRight < W` goes red; tests/neural_type_scale.test.mjs pins `<= 19`), and the lab's 22.5px is past it. An open question.
+  NG_NAME_K = 1.25;
+  NG_NAME_PX = 30;
   NG_NAME_PX_NARROW = 18;
+  // ...and the current place's ROLE line (the canvas sub-line, "BOTTOM", "FINISHING"): x1.3 at weight 800, letter-spaced. Every
+  // width that lays it out (the star's x, the block's width, the claims) is measured at that size, with that spacing (`draw`).
+  NG_ROLE_K = 1.3;
+  NG_ROLE_LS = "0.6px";
   /** The size the graph draws the CURRENT STATE's name at. The draw, `richLabel` and
    *  `_labelWidthPx` all read this; never re-type the number. */
   nameFontPx() { return this.isMobile() ? this.NG_NAME_PX_NARROW : this.NG_NAME_PX; }
   /** The announcer is a STATUS LINE and must read below the name of the state it describes.
-   *  Kept a full step down at both widths (24/18 and 18/15 = 1.33x and 1.2x, plus a weight step,
+   *  Kept a full step down at both widths (30/18 and 18/15 = 1.67x and 1.2x since UXLAB #87, plus a weight step,
    *  700 against 600). Pinned by tests/neural_type_scale.test.mjs. */
   announcerPx() { return this.isMobile() ? 15 : 18; }
   after(sec, fn, ignorePause) {
@@ -23760,7 +23768,7 @@ class Component extends DCLogic {
     // inline `displayName` after the draw stopped using it shifted qualified phone labels left by
     // space the visible rows did not occupy.
     const px = this.nameFontPx();
-    const key = n.idx + "|" + px;
+    const key = n.idx + "|" + px + "|" + this.playerRole;   // the single label's role word is the player's seat (`roleLabel`)
     this._labelWCache = this._labelWCache || new Map();
     const hit = this._labelWCache.get(key);
     if (hit != null) return hit;
@@ -23777,6 +23785,12 @@ class Component extends DCLogic {
           c.font = "600 11.5px " + fam + ", sans-serif";
           w = Math.max(w, c.measureText(sp.from).width || 0);
         }
+        // UXLAB #87: the focus's role line is drawn x1.3 at 800, letter-spaced, and a long seat word ("ATTEMPTING") can now be the
+        // widest row over a short name: measured at the draw's own font and spacing (`focusRoleF`, `NG_ROLE_LS`), then put back
+        c.font = "800 " + +((n.pi >= 0 ? 12 : 11) * this.NG_ROLE_K).toFixed(2) + "px " + fam + ", sans-serif";
+        c.letterSpacing = this.NG_ROLE_LS;
+        w = Math.max(w, c.measureText(n.pi >= 0 ? this.seatWord(n.ty, n.z > 0) : String(this.roleLabel()).toUpperCase()).width || 0);
+        c.letterSpacing = "0px";
       }
     } catch (e) { w = 0; }   // no canvas: fall back to the orb-centred framing, never to a crash
     this._labelWCache.set(key, w);
@@ -25725,6 +25739,11 @@ class Component extends DCLogic {
       const star = (s) => { seatStars.push(s); claims.push({ l: s.x - starPx / 2, r: s.x + starPx / 2, t: s.y - starPx / 2, b: s.y + starPx / 2, g: gid, w: "star", i: s.idx }); };
       // the pointer's label: written from x0 (right of its orb) unless that box is not clear and the mirror ending at x1 is
       const NB = this._nameBlocks(), wid = (f, s) => s ? (ctx.font = f, ctx.measureText(s).width) : 0;
+      // UXLAB #87: the current place's role line (11px in the single label, 12px in the pair's group, before): its font, and its
+      // spacing switched on for exactly the lines that are measured or written at that font (`ctx.letterSpacing` is state)
+      const roleFam = this._displayFam || "'Space Grotesk'", focusRoleF = (px) => "800 " + +(px * this.NG_ROLE_K).toFixed(2) + "px " + roleFam + ", sans-serif";
+      const spaced = (on) => { ctx.letterSpacing = on ? this.NG_ROLE_LS : "0px"; };
+      const widRole = (f, s, on) => { spaced(on); const w = wid(f, s); spaced(false); return w; };
       // `own` (v1.281.1, STAR3, the reader of #422's D1, ruled): only the group whose OWN star opened the list menu does not count
       // the menu (STAR2's `pick`); every other pointer label keeps clear of it, as move names do
       const clear = (l, r, t, b, own) => l >= NB.l + 4 && r <= W - 4 && t >= 4 && b <= H - 4 && !claims.concat(NB.blocks).some((q) => !(q.pick && own) && l < q.r + 3 && r > q.l - 3 && t < q.b + 3 && b > q.t - 3);
@@ -25783,7 +25802,7 @@ class Component extends DCLogic {
           // heading's stands, unmoved, as the label it will be (its role word and size), until the label has a place to go to
           const n = this.nodes[drawFocus]; if (!n) return;
           still = true;
-          rest = [restLine(this.seatWord(n.ty, trav.above), "700", n.pi >= 0 ? 12 : 11, NaN, NaN, this.myColor(n), 1, true),
+          rest = [restLine(this.seatWord(n.ty, trav.above), "800", (n.pi >= 0 ? 12 : 11) * this.NG_ROLE_K, NaN, NaN, this.myColor(n), 1, true),
             restLine(this.graphName(n), "700", this.nameFontPx(), NaN, NaN, { r: 240, g: 243, b: 248 }, 1)];
         } else trav.lastRest = rest;
         const dfam = this._displayFam || "'Space Grotesk'", font = (l, px) => l.weight + " " + px + "px " + dfam + ", sans-serif";
@@ -25802,10 +25821,10 @@ class Component extends DCLogic {
           const px0 = l.px * k0, px = lerp(px0, l.px);
           const y0 = l.role ? base(st.sub, l, px0) : l === nm ? nameY0 : nameY0 + (l.y - nm.y) * k0;
           const c0 = l.role ? st.subCol : l.col, col = { r: lerp(c0.r, l.col.r), g: lerp(c0.g, l.col.g), b: lerp(c0.b, l.col.b) };
-          ctx.font = font(l, px);
+          ctx.font = font(l, px); spaced(l.role);   // the role line in flight is the current place's (UXLAB #87)
           const w = ctx.measureText(l.text).width, x = lerp(l.role ? st.sub.cx : st.name.cx, l.x) - 0.5 * (1 - e) * w, y = lerp(y0, l.y);
           ctx.fillStyle = this.rgba(col, A * arriveA * l.a);
-          ctx.fillText(l.text, x, y);
+          ctx.fillText(l.text, x, y); spaced(false);
           out[l === nm ? "name" : l.role ? "role" : "qual"] = { text: l.text, x, y, px, w, rest: { x: l.x, y: l.y, px: l.px } };
         }
         ctx.shadowBlur = 0;
@@ -25824,10 +25843,22 @@ class Component extends DCLogic {
         const main = this.graphName(n);
         const qual = n.ty === "positions" ? "" : sp.from || "";
         const dfam0 = this._displayFam || "'Space Grotesk'", rNamePx0 = big ? this.nameFontPx() : 13;
+        // Shift the existing role/name pair together by half a row when a qualifier appears, so
+        // adding the third line does not move the visual centre of the whole merged label.
+        const lift = qual ? this.NG_LABEL_LEAD / 2 : 0;
+        // UXLAB #87 (owner: "the name's top edge kept where it was, its baseline moves down by the growth, so it never meets the
+        // role"): these offsets were set for the size before x1.25 (`NG_NAME_PX / NG_NAME_K`), so a grown name drops its baseline by
+        // its ascent's share of the growth (0.72 of a px of size) and the role stays. 0 on a phone, whose 18px did not grow. (The
+        // pair group's role clears its name by `nameClr`, which already scales with the name.)
+        const drop = big ? 0.72 * Math.max(0, rNamePx0 - this.NG_NAME_PX / this.NG_NAME_K) : 0;
+        const roleY = sy - (big ? 7 : 5) - lift;
+        const nameY = sy + (big ? 11 : 9) - lift + drop;
+        const qualY = nameY + this.NG_LABEL_LEAD;
+        const roleF = big ? focusRoleF(11) : "700 10px " + dfam0 + ", sans-serif";
         let ox = sx + halfW(n) + 11;
         if (big) {   // the position's own: placed (POSNAME); its width as it will be drawn, trimmed to the room its side has
-          const lift0 = qual ? this.NG_LABEL_LEAD / 2 : 0, t0 = sy - 7 - lift0 - 11, b0 = sy + 11 - lift0 + (qual ? this.NG_LABEL_LEAD : 0) + 4;
-          const wBlock = (room) => Math.max(wid("700 11px " + dfam0 + ", sans-serif", role.toUpperCase()) + 15 + starPx / 2, Math.min(room, wid("700 " + rNamePx0 + "px " + dfam0 + ", sans-serif", main)), Math.min(room, wid("600 11.5px " + dfam0 + ", sans-serif", qual)));
+          const t0 = roleY - 11 * this.NG_ROLE_K, b0 = (qual ? qualY : nameY) + 4;
+          const wBlock = (room) => Math.max(widRole(roleF, role.toUpperCase(), true) + 15 + starPx / 2, Math.min(room, wid("700 " + rNamePx0 + "px " + dfam0 + ", sans-serif", main)), Math.min(room, wid("600 11.5px " + dfam0 + ", sans-serif", qual)));
           const x1 = sx - halfW(n) - 11, wR = wBlock(Math.max(60, W - ox - 12)), wL = wBlock(Math.max(60, x1 - 12));
           const pu = clearP(ox, ox + wR, t0, b0), pm = !pu && clearP(x1 - wL, x1, t0, b0);
           this._lastPosCand = { idx, usual: { l: ox, r: ox + wR, t: t0, b: b0 }, mirror: { l: x1 - wL, r: x1, t: t0, b: b0 }, pad: 3, claims: claims.length, at: pu ? "usual" : pm ? "mirror" : null };
@@ -25835,21 +25866,16 @@ class Component extends DCLogic {
           if (ox == null) return;
         }
         const maxW = Math.max(60, ox > sx ? W - ox - 12 : sx - halfW(n) - 11 - ox);
-        // Shift the existing role/name pair together by half a row when a qualifier appears, so
-        // adding the third line does not move the visual centre of the whole merged label.
-        const lift = qual ? this.NG_LABEL_LEAD / 2 : 0;
-        const roleY = sy - (big ? 7 : 5) - lift;
-        const nameY = sy + (big ? 11 : 9) - lift;
-        const qualY = nameY + this.NG_LABEL_LEAD;
         ctx.shadowColor = "rgba(0,0,0,0.92)"; ctx.shadowBlur = 8;
         ctx.textBaseline = "alphabetic";
         const dfam = this._displayFam || "'Space Grotesk'";
         // in flight (OPEN1): laid out and claimed here, as always; drawn by `drawTravel`, on its way here
         const tr = big && trav, put = (t, x, y) => { if (!tr) ctx.fillText(t, x, y); };
-        ctx.font = "700 " + (big ? 11 : 10) + "px " + dfam + ", sans-serif";
+        ctx.font = roleF; spaced(big);
         ctx.fillStyle = this.rgba(roleCol, lA);
         put(role.toUpperCase(), ox, roleY); ink(role.toUpperCase(), ox, roleY);
         if (big) star({ idx, roleX: ox, x: ox + ctx.measureText(role.toUpperCase()).width + 15, y: roleY - 4, alpha: lA * starA });
+        spaced(false);
         const rNamePx = big ? this.nameFontPx() : 13;
         ctx.font = (big ? "700 " : "600 ") + rNamePx + "px " + dfam + ", sans-serif";
         ctx.fillStyle = this.rgba({ r: 240, g: 243, b: 248 }, lA);
@@ -25862,11 +25888,11 @@ class Component extends DCLogic {
           ctx.fillStyle = this.rgba({ r: 240, g: 243, b: 248 }, lA * 0.62);
           put(drawnQual, ox, qualY); ink(drawnQual, ox, qualY);
         }
-        if (tr) trav.rest = [restLine(role.toUpperCase(), "700", 11, ox, roleY, roleCol, 1, true), restLine(drawnMain, "700", rNamePx, ox, nameY, { r: 240, g: 243, b: 248 }, 1),
+        if (tr) trav.rest = [restLine(role.toUpperCase(), "800", 11 * this.NG_ROLE_K, ox, roleY, roleCol, 1, true), restLine(drawnMain, "700", rNamePx, ox, nameY, { r: 240, g: 243, b: 248 }, 1),
           drawnQual && restLine(drawnQual, "600", 11.5, ox, qualY, { r: 240, g: 243, b: 248 }, 0.62)].filter(Boolean);
         ctx.shadowBlur = 0;
         // Published draw output: canvas has no DOM, and `ox`/baselines are draw-local geometry.
-        this._lastRichLabel = { idx: idx, kicker: role, name: drawnMain, qual: drawnQual, big: !!big, ox: ox, roleY: roleY, nameY: nameY, qualY: qual ? qualY : null, namePx: rNamePx };
+        this._lastRichLabel = { idx: idx, kicker: role, name: drawnMain, qual: drawnQual, big: !!big, ox: ox, roleY: roleY, nameY: nameY, qualY: qual ? qualY : null, namePx: rNamePx, roleFont: roleF, roleLs: big ? this.NG_ROLE_LS : "0px" };
       };
       // active move during travel: "ATTACKING / Triangle Choke" etc.
       if (this.pulse && this.activeMove) {
@@ -25985,8 +26011,8 @@ class Component extends DCLogic {
             : Math.max(nameY + nameClr, syAct + 4);
         // THE POINTER'S GROUP TAKES THE OTHER SIDE OF ITS PAIR when its own is off the map, under a control or on the position's
         // name (v1.275.0, `side`); the position's own group never moves ("the name never moves").
-        const fN = "700 " + namePx + "px " + dfam + ", sans-serif", fQ = "600 " + (focused ? "11.5px " : "10.5px ") + dfam + ", sans-serif", fS = "700 " + (focused ? 12 : 11) + "px " + dfam + ", sans-serif";
-        const gw = Math.max(wid(fN, nm), wid(fQ, qual), wid(fS, sub) + 15 + starPx / 2), gt = Math.min(nameY, subY) - namePx, gb = Math.max(qualY, subY) + 4;
+        const fN = "700 " + namePx + "px " + dfam + ", sans-serif", fQ = "600 " + (focused ? "11.5px " : "10.5px ") + dfam + ", sans-serif", fS = focused ? focusRoleF(12) : "700 11px " + dfam + ", sans-serif";
+        const gw = Math.max(wid(fN, nm), wid(fQ, qual), widRole(fS, sub, focused) + 15 + starPx / 2), gt = Math.min(nameY, subY) - namePx, gb = Math.max(qualY, subY) + 4;
         // the position's own group is placed (POSNAME): its usual side, the mirror, or not this frame (`true`: named, nothing
         // else stands in for it); the pointer's group mirrors once as before (`side`)
         const ox = focused ? place(sx + hw2 + 11, Math.min(gw, Math.max(60, W - sx - hw2 - 23)), gt, gb, sx - hw2 - 11) : side(sx + hw2 + 11, gw, gt, gb, sx - hw2 - 11, this._pickAnchor?.getAttribute("data-seat-star") === String(act.idx));
@@ -26015,12 +26041,13 @@ class Component extends DCLogic {
         // and there is no DOM to read it back from, so a spec asserting the type hierarchy would
         // otherwise have to re-type the number and agree with a broken build by construction
         // (CLAUDE.md 6.3). Read by e2e/journeys/announcer-coherence.spec.ts.
-        this._lastPairLabel = { idx: n.idx, ox: ox, sy: sy, main: drawnMain, qual: drawnQual, sub: sub, above: above, focused: focused, midY: sy, nameY: nameY, qualY: qual ? qualY : null, subY: subY, namePx: namePx, travel: tr ? trav.p : null };
-        ctx.font = fS;
+        this._lastPairLabel = { idx: n.idx, ox: ox, sy: sy, main: drawnMain, qual: drawnQual, sub: sub, above: above, focused: focused, midY: sy, nameY: nameY, qualY: qual ? qualY : null, subY: subY, namePx: namePx, subFont: fS, subLs: focused ? this.NG_ROLE_LS : "0px", travel: tr ? trav.p : null };
+        ctx.font = fS; spaced(focused);
         ctx.fillStyle = this.rgba(subCol, aF);
         put(sub, ox, subY); ink(sub, ox, subY);
         star({ idx: act.idx, roleX: ox, x: ox + ctx.measureText(sub).width + 15, y: subY - 4, alpha: focused ? aF * starA : aF });
-        if (tr) trav.rest = [restLine(sub, "700", 12, ox, subY, subCol, 1, true), restLine(drawnMain, "700", namePx, ox, nameY, { r: 240, g: 243, b: 248 }, 1),
+        spaced(false);
+        if (tr) trav.rest = [restLine(sub, "800", 12 * this.NG_ROLE_K, ox, subY, subCol, 1, true), restLine(drawnMain, "700", namePx, ox, nameY, { r: 240, g: 243, b: 248 }, 1),
           drawnQual && restLine(drawnQual, "600", 11.5, ox, qualY, { r: 240, g: 243, b: 248 }, 0.62)].filter(Boolean);
         ctx.shadowBlur = 0;
         return true;

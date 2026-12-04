@@ -383,10 +383,12 @@ const tocCanvasGeometry = (page: Page, needLabel = true) => page.evaluate((needL
   const label = group || (rich && rich.big && rich.idx === n.idx ? rich : null)
   if (!label && needLabel) throw Error('The current node must have a drawn label')
   const ctx = document.createElement('canvas').getContext('2d')!, fam = a._displayFam || "'Space Grotesk'"
-  const rows = !label ? [] : group ? [[group.main, group.nameY, group.namePx, 700], [group.qual, group.qualY, 11.5, 600], [group.sub, group.subY, 12, 700]]
-    : [[rich.name, rich.nameY, rich.namePx, 700], [rich.qual, rich.qualY, 11.5, 600], [rich.kicker.toUpperCase(), rich.roleY, 11, 700]]
-  const labels = !label ? [] : rows.filter(([text]) => text).map(([text, y, size, weight]) => {
-    ctx.font = `${weight} ${size}px ${fam}, sans-serif`
+  // UXLAB #87: the role line is measured at the font and spacing the frame published (x1.3, 800, letter-spaced on the focus)
+  const f = (weight: number, size: number) => `${weight} ${size}px ${fam}, sans-serif`
+  const rows = !label ? [] : group ? [[group.main, group.nameY, f(700, group.namePx)], [group.qual, group.qualY, f(600, 11.5)], [group.sub, group.subY, group.subFont, group.subLs]]
+    : [[rich.name, rich.nameY, f(700, rich.namePx)], [rich.qual, rich.qualY, f(600, 11.5)], [rich.kicker.toUpperCase(), rich.roleY, rich.roleFont, rich.roleLs]]
+  const labels = !label ? [] : rows.filter(([text]) => text).map(([text, y, font, ls]) => {
+    ctx.font = font as string; (ctx as any).letterSpacing = ls || '0px'
     const m = ctx.measureText(text as string)
     return { left: label.ox - m.actualBoundingBoxLeft, right: label.ox + m.actualBoundingBoxRight,
       top: y - m.actualBoundingBoxAscent, bottom: y + m.actualBoundingBoxDescent, text }
