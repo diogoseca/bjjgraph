@@ -24863,10 +24863,17 @@ class Component extends DCLogic {
             // roll. THREE ONE-PRESS PATHS WENT WITH IT, by that ruling: a new roll at another place (now two presses: this one
             // leaves, the next, on the bare map, stages it as a press in free roam always did); a press on the node you stand on
             // rebuilding the roll there; and the end screen's press on a place staging it (restart-notice.spec.ts, claim 2).
-            // NOT a roll, so routed as before: free roam and a reference page (`_roam`); the drawer open beside the map (pane law:
-            // the drawer holds the game); a place the drawer showed (`_shownNode`, pressed as named, L3); a press that has
-            // already closed something of its own (`spent`: a film ended, a menu shut), as on the bare map.
-            if (!this._roam && !this.deckShown && !sh) { if (!spent) this._tapBackground(); }
+            // A ROLL here is one STARTING OR IN PLAY: the boot's intro, "Starting the roll", a turn, between turns, the end screen,
+            // "Restarting the roll" (all run with the clock going; the survey, 4 Dec). NOT a roll, so routed as before:
+            //  · free roam and a reference page (`_roam`);
+            //  · a place's board HELD BEFORE ITS FIRST MOVE (`paused`, never `_played`: a URL arrival, a press in free roam, a
+            //    search or a list row): that is reading a place, and a press there is how the map is browsed (another place,
+            //    one press) and the ONLY way to read the other seat of the place you read (D-318 U6a: the pair's other half,
+            //    `readingOtherHalf` in e2e/dsl.ts). Neither was among the paths the ruling took; Esc and the bare map close it;
+            //  · the drawer open beside the map (pane law: the drawer holds the game); a place the drawer showed (`_shownNode`,
+            //    pressed as named, L3); a press that has already closed something of its own (`spent`: a film ended, a menu
+            //    shut), as on the bare map.
+            if (!this._roam && !this.deckShown && !sh && !(this.paused && !this._played)) { if (!spent) this._tapBackground(); }
             else {
               if (e.type === "pointerup") this._trackExplore(this._hover.idx, "graph");
               if (this._hover.idx === this.currentPos) this.openDossier(this._hover.idx);
