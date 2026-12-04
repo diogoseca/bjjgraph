@@ -24212,3 +24212,65 @@ win-chance gains move in gi as the Win % above.
 
 **Stored data.** None changes: no key is added, renamed or rewritten, and the rule reads no deck and writes nothing. In gi his
 dice are weighted differently, and so is every value the solver gives (Win %, the study's comparisons and the plan).
+
+## v1.358.0 — "Compare practice choices" counts your defending decks too: the read DEF1 added on his turn is labelled (EXPO1; DEF1's recorded gap, queued 2 Dec 2026)
+
+**The gap (recorded by DEF1, v1.356.0, in mdp-exposure.src.js and its PR body).** Since DEF1 his positional move succeeds at
+its rate less your defence of it: on his turn the solver reads your `<move>|Defender` deck (mdp-adapter `opponentRows`). The
+study's exposure labels (convention `chosen-execution-escape-input-reads-v1`) counted only YOUR reads: your executions (the
+position deck and the move's deck) and your escapes (the panic deck). So a defending deck of his positional move had exposure
+exactly 0 in every comparison, and the presenter withheld it ("zero-baseline-exposure"), though practising it now moves Win %.
+The plan built from a comparison drops it the same way (gameplan.src.js keeps a row only at exposure > 0).
+
+**The fix.** Convention v2, `chosen-execution-escape-defense-input-reads-v2`:
+- The adapter's opponent turn names the move each branch resolves: `branchMoves` on his forced action, the technique of his
+  positional move a row belongs to, else null (a finish he goes for, his escape, a reset). Provenance only: no branch,
+  probability or event changes, no solve reads it, and the expansion keeps it beside its branches.
+- The exposure wrapper gives each row of his positional move one `defense` read of that move's defending deck, the key DEF1's
+  rule reads (`ngKnowledgeOpponentDefenseKey`, now required of the knowledge namespace the wrapper is handed). One read per
+  row: the rows of one move sum to his chance of trying it. A finish he goes for reads nothing of yours on his turn (its
+  defence is your escape, labelled on your turn, as before). A turn the adapter does not name fails closed
+  (`missing-exposure-opponent-moves`), never as "no read".
+- Your own reads are untouched. The study-native bridge and the presenter accept only v2; their tests (and the host's) stamp
+  the worker's own constant, `NG_MDP_EXPOSURE_CONVENTION`, so the three cannot part silently (mutant X7 below).
+- The adapter pin re-pinned once (e37045… → 129456…), with its line in mdp-exposure's header; the knowledge pin does not move.
+
+**Measured** (the game's own solver, cap 11, opponent skill 0.13; a new player and a white belt, the six hub starts on both
+seats, gi and no-gi: 48 runs; before = dev v1.357.0's adapter and exposure files, after = the branch's; every defending deck
+his positional moves read anywhere in the literal model queried at once; probe in the planner's scratch, expo1/probe.mjs):
+- Win % and the plan: the same policy and the same Win % at all 48 starts (the kernel is untouched).
+- Before: of the 449–491 defending decks his moves read somewhere in each model, 0 had any exposure: all were withheld.
+- After: 193–232 per start have exposure above 0 (medians: gi 215 new, 210 white; no-gi 216.5 new, 213 white). The others
+  are reachable only off the baseline plan, so they stay at 0 and are still withheld, correctly.
+- The most-read are his moves at the start itself, each tried in 7–15% of games: from Open Guard with you underneath, Knee
+  Slice Pass, Leg Drag Pass and Body Lock Pass (15% each); from Mount with you underneath, S-Mount Transition, Mounted
+  Triangle and Mount to 3/4 Mount (7% each).
+- The live Win % path (behaviour compression on, as the game's worker runs it): the median of 5 alternated runs at three hub
+  starts in gi is 0.95–1.08 times its time before, within the noise, the Win % identical (expo1/bench.mjs).
+
+**Tests and mutants.** tests/expo1_defence_exposure.test.mjs (3 tests, the real emitted corpus, both rulesets, ~30 s):
+1. his turn names its moves (1,064 turns, 2,612 moves, 8,536 rows, 1,232 other branches): one move's named rows are exactly
+   its own rows (`threats()`, `opponentPositionalRows` at weight 1) times one factor, his chance of trying it;
+2. the labels: each named row reads exactly the deck the game reads for that move (app.src.jsx `_opponentDefense`), the other
+   1,232 branches read nothing of yours, and a turn without names, with a name short, or naming a move the graph lacks fails;
+3. the exposure the comparison reads (the worker's own provider record): from his turn one move before the roll's end, at
+   every 8th seat (122 starts, 346 defending decks), each deck is read with at least his chance of trying the move, and exactly
+   it at the 287 where his turn cannot come round again (an escape of yours can bring it back, which reads it again).
+Mutants, each applied alone, each red on a named test: X1 v1's labels (2, 3); X2 every row named after his first move
+(1, 2, 3); X3 no names (1, 2, 3); X4 his Attacker deck instead of your Defender one (2, 3); X5 one read per turn, not per row
+(2, 3); X6 a missing name read as "no read" (2); X7 the presenter left on v1 (21 tests in gameplan_study_presenter and
+gameplan_study_host), the bridge left on v1 (8 in study_native_bridge and game_study_engine). The fixture of
+mdp_exposure_adapter's opponent-phase test carries the adapter's new `branchMoves` (none named).
+
+**Runs.** Units 2,143 pass, 1 fail, 20 skipped: the fail is verify_clips' timing case under the probe's load, 1/1 alone. A clean
+build (served app dirs and stale worker cores removed first), then 19 journey files that run the solver's worker, the study
+or his turn (game-value-cancel-ack, game-value-live, choice-value, auth-owner, article-sections, gameplan-study-live,
+guest-join, lists-move, lists-two-browsers, opponent-off, payload-first-hand, practice-page, opponent-turn-chain,
+defending-arrivals, defending-landing, opponent-landing-seat, submission-card-odds, winbar-fold, state-win): 216/216.
+
+**Bytes.** Eager unchanged (398,693 B gzip, GI1's figure): every changed file is deferred. Deferred +576 B raw (589,885 →
+590,461): the adapter's branch names in the worker core and the study worker, the study worker's defence labels, and the two
+convention strings; the ceiling set to that measure in its own commit (ruling A).
+
+**Stored data.** None changes: no key is added, renamed or rewritten, no probability, draw or Win % moves (the same policy and
+the same Win % before and after, at all 48 measured starts). Only which decks a comparison may show changes.
