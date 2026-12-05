@@ -24523,3 +24523,75 @@ live capstone's roll went on as an ordinary one on 14 moves (unreachable today: 
 rulesets). Info 4 (older than CAP1): a throw in the capstone's own `rollFromPosition` cancels it, so the half-started
 ordinary roll cannot end as the capstone and write. content-capstone.spec.ts: two CAP1 tests; L1 (CAP1's null) red at the
 first only, I4 (no catch) red at the second only, its write shown (attempts.white 2 -> 3).
+
+## v1.365.0 — Hovering a node lights it as the selected node is lit: its bloom and its edges (HOVER2)
+
+**The ask** (the owner, 5 Dec 2026, on the hover shipped in v1.353.0): "Hovering a node on the map does what selecting it
+does, without opening its article -> show me the before/after pls cos i dont see anything, maybe what you did was a miss, i
+was referring to the highlight of the current node, like the bloom around it and edges that light up". He was right to see
+nothing: the only light a hover made needed the drawer open (`NG_HOVER.drawerOnly`, PUX1-R2), and even there it was a
+camera flight and the "Show on the map" layer, never the selected node's bloom and edges.
+
+**The inventory** (from source, dev v1.363.0). The selected node draws: its edges lit (every `adj` edge in the
+destination's colour, width and alpha by the edge's likelihood against the node's strongest), its resting glow (2.6x the
+orb, 44 px floor, `REST_GLOW`, breathing), its mark (the silhouette 1.28x at 0.98 alpha in your side's colour, a rim
+lightened toward white), its name with the role kicker, the dealt moves' names and rings, and the camera at roll framing
+(the arrival bloom, `flare`, burns 1.9 s on arrival only). A hover drew, in every state: its plain name for 0.5 s after the
+pointer's last move; with the drawer open, after a 0.4 s rest, the drawer's look (camera, flare, the light layer).
+
+**What a resting mouse now does** (`_hoverLit`, `_pressSelects`, `draw()`; eager core). It lights the node with the SAME
+edges pass and the SAME resting glow as the focus, and keeps its name while lit. Lit only while a mouse (`_hover.m`, from
+`pointerType`) rests within the pick's 28 px of the orb as the frame draws it (`_hover.x/y`), never the node in focus, and
+only where a press would select it, both when the mouse came to rest (`_hover.s`) and now: `_pressSelects`, the tap
+router's own ESC2 rule moved into one method the router and the light both ask (free roam and reference pages, the drawer
+open, the place the drawer named, a board held before its first move). So a press or an Esc that leaves a roll shows the
+bare map unlit (ESC2), and the mouse's next move lights it. Drawn, never stored: nothing to lift. And where a press selects,
+an orb in reach on the map now wins over a label's seat-star box in `_updateHover`: the box starts 25 px left of the label,
+so it reached back over its own orb and, zoomed in, over its neighbours', where a press picks the orb (the hover named one
+node while a press took another, and a resting mouse lit nothing; found shooting the owner's frames, beside an article and
+zoomed in). The star's own button keeps its label's hover; so does the box where no orb is in reach, and over a roll, as
+before: there the first version let a dealt move's hover name meet the seat's own label and star, which never give way
+(map-names.spec.ts, "an orb under the mouse is named…", red on it; scoped, green). The orchestrator's rulings, as built: no article, no selection, no roll
+started or discarded, no address, no event; no camera outside the drawer (`NG_HOVER.drawerOnly` stays true; with the drawer
+open the light shows at once, before the look's settle); gone when the mouse leaves the orb or the map or the camera carries
+the orb away; nothing over a roll; with an article open it lights and the page's position stays; a phone: no hover. Told
+apart from the selected node at a glance by the MARK: the selected one is a solid, rimmed orb (the silhouette 1.28x in your
+side's colour, the rim lightened toward white); the hovered one is light alone, bloom and edges around its ordinary orb (its
+name drawn as the hover's label already drew it, with its side and star for a pair).
+
+**Payload**: eager gzip 399,379 B (dev's own 399,196 B), 621 B under the action line (about 535 B with #507's 86 B);
++562 B raw, +183 B gzip in neural.js; no ceiling moved.
+
+**Pinned by e2e/journeys/hover-lights.spec.ts** (the real frame drawn twice off screen, lit and with no pointer, read as
+pixels on the glow's ring and along each edge; the mark read from the frame's own `shapePath` calls). Mutants, each built
+into the bundle and run against the whole file:
+| mutant | what it breaks | red on |
+|---|---|---|
+| H1 | no glow for the hovered node | the bare map (ring 9 against ≥ 20), an article open, the drawer open |
+| H2 | no edges for the hovered node | the bare map, an article open (edges 0, 0, 0) |
+| H3 | `NG_HOVER.drawerOnly` false: the drawer's look on the bare map too | "never selects…" (the map's look taken) |
+| H4 | no 28 px test: the light stays on an orb the camera carried away | the bare map, the camera step |
+| H5 | the empty map keeps the last hover | the bare map, the leave step |
+| H6 | `_hoverLit` without `_pressSelects`: the light outlives the drawer over a roll | the drawer shut again |
+| H7 | the hovered node wears the selected node's mark | an article open (1.255 against < 1.1) |
+| H8 | `_hoverLit` without `m`: a touch pointer lights | a phone |
+| H9 | `_pressSelects` without `deckShown` | the drawer open, during a roll |
+| H10 | the name goes 0.5 s after the pointer stops, the light staying | the bare map, the name step |
+| H11 | `_hoverLit` without `s`: a rest that came over a roll lights once it is left | Esc out of a roll (and esc-leaves-roll.spec.ts) |
+| H12 | a label's seat-star box wins over the orb under the mouse where a press selects | zoomed in |
+
+Not covered: a pen's hover (not a mouse, so nothing lit, as touch); docs/Neural.md is not touched (11 characters of room
+under its ceiling): the behaviour lives at the code. Pre-existing, seen, not changed: the edges pass starts each line at the
+node's STORED y, not its drawn `LY(n)`; the hovered node's edges use the same pass, so they match the selected node's.
+
+H10 also fails "zoomed in…" at its premise: on the bare map the only seat star is the hovered pair's own, on the label kept
+while lit, and its box is the one that took the mouse from the neighbouring orb.
+
+**Runs** (local, under the shared lock, this branch's bundle). The 55 spec files that touch the hover, the press router or
+the map's pixels: 854 passed, 12 failed, all in esc-leaves-roll.spec.ts ("+0.1 s: no light drawn on the map"): the still
+mouse lit the bare map the moment a press or an Esc left the roll, which is what `_hover.s` now stops. The 35 files that
+touch the hover, the seat star or the leave, with both fixes: 616 passed, 1 failed (map-names.spec.ts, the seat's label
+met by a dealt move's hover name over a roll, which the star rule's scope now stops); that file, hover-lights and both
+seat-star files again: 45 passed. The owner's sheets (local only): the preview v1.363.0 against this build at 1440x900, a
+guest, dark, the pointer drawn in, on the bare map, beside an article and during a roll, and a six-frame strip of the mouse
+crossing the bare map; shooting them is what found both fixes above.
