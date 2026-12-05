@@ -24716,10 +24716,11 @@ class Component extends DCLogic {
     if (!this._graphInputOn() || e.type === "pointermove" && e.target !== this.canvas && !e.target.closest?.("[data-seat-star]")) { this._hover = null; return; }
     if (!this.cam || !this.nodes) return;
     const rect = this.canvas.getBoundingClientRect();
+    let star = null;
     if (e.type === "pointermove") {
       const x = e.clientX - rect.left, y = e.clientY - rect.top;
-      const a = (this._seatStarAnchors || []).find((a) => x >= a.roleX - 36 && x <= a.x + 22 && Math.abs(y - a.y) <= 22);
-      if (a) { this._hover = { idx: a.idx, t: this.now }; return; }
+      star = (this._seatStarAnchors || []).find((a) => x >= a.roleX - 36 && x <= a.x + 22 && Math.abs(y - a.y) <= 22) || null;
+      if (star && e.target !== this.canvas) { this._hover = { idx: star.idx, t: this.now }; return; }   // on the star's own button
     }
     const scale = this.W / this.cam.vw;
     const wx = this.cam.cx + (e.clientX - rect.left - this.W / 2) / scale;
@@ -24740,7 +24741,35 @@ class Component extends DCLogic {
       const dx = n.x - wx, dy = ly(n) - wy, d2 = dx * dx + dy * dy;
       if (d2 < bd) { bd = d2; best = n.idx; }
     }
-    this._hover = best >= 0 ? { idx: best, t: this.now } : null;
+    // ...and WHERE A PRESS SELECTS, AN ORB IN REACH ON THE MAP WINS OVER A LABEL'S STAR BOX (HOVER2): the box starts 25 px left
+    // of the label, so it reaches back over its own orb and, zoomed in, over its neighbours', where a press picks the orb; a
+    // mouse resting on an orb there named another node and lit nothing. The box keeps its label's hover where no orb is in
+    // reach (the way to the star), and over a roll as before (no light there; a hovered move's name would meet the seat's own
+    // label and star, which never give way: map-names.spec.ts, "an orb under the mouse is named…").
+    if (star && (best < 0 || !this._pressSelects(best))) { this._hover = { idx: star.idx, t: this.now }; return; }
+    // (`m`, `x`, `y`: a MOUSE's rest, and where on the map it rests; `s`: a press there selected it when it came to rest. All
+    // read by the hover's light, `_hoverLit`)
+    this._hover = best >= 0 ? { idx: best, t: this.now, m: e.pointerType == "mouse", x: e.clientX - rect.left, y: e.clientY - rect.top, s: this._pressSelects(best) } : null;
+  }
+  // A PRESS ON NODE `i` SELECTS IT, OR IT LEAVES THE ROLL (ESC2): the tap router's rule, asked by the hover's light too, so the
+  // two cannot disagree (§6.5). It selects in free roam and on a reference page (`_roam`), with the drawer open (pane law), on
+  // the place the drawer named (`_shownNode`, either half: L3), and on a board held before its first move. Anything else is a
+  // roll, where a press leaves it.
+  _pressSelects(i) { const sh = this._shownNode(); return this._roam || this.deckShown || !!sh && (i === sh.idx || i === sh.pi) || this.paused && !this._played; }
+  // THE HOVER'S LIGHT (HOVER2; the owner, 5 Dec 2026: "i was referring to the highlight of the current node, like the bloom
+  // around it and edges that light up"). A MOUSE resting on a node lights it as the selected node is lit: its edges (the same
+  // pass, the same weights) and its bloom (the same resting glow), and nothing else. NOT the selected node's mark and rim:
+  // they are how the two tell apart when both are up (the selected one a solid, rimmed orb; the hovered one light alone).
+  // It is drawn, never stored: read each frame from `_hover`, and only while the orb is still under the pointer where it
+  // rested (the pick's 28 px, against the frame's own camera and lift), so it goes when the pointer leaves the orb, the map
+  // (`_updateHover`, `pointerleave`) or the camera carries the orb away; no lifter to forget (§6.5). Only where a press on it
+  // selects it (`_pressSelects`): never over a roll (ESC2: a press there leaves it, and the roll's own lights stay readable);
+  // never by touch (a tap's pointerup writes `_hover` too); never the node in focus, already lit; and only a rest that came
+  // where a press selects (`s`): a press or an Esc that leaves a roll shows the bare map unlit (ESC2), and the mouse's next
+  // move lights it. It never selects, stages, opens the article, moves the camera or the address, and sends nothing.
+  _hoverLit(f, LY, sc) {
+    const h = this._hover, n = h && h.m && h.s && this.nodes[h.idx];
+    return n && h.idx !== f && Math.hypot((n.x - this.cam.cx) * sc + this.W / 2 - h.x, (LY(n) - this.cam.cy) * sc + this.H / 2 - h.y) < 28 && this._pressSelects(h.idx) ? h.idx : -1;
   }
   sbOffset() { const w = this.W || (this.wrapRef.current ? this.wrapRef.current.clientWidth : 1200); return w <= 640 ? 0 : 360; }
   attachInput() {
@@ -24946,7 +24975,7 @@ class Component extends DCLogic {
             //    pressed as named, L3: that place, either half, and no other: during its camera lease a press on ANOTHER place
             //    leaves as anywhere in a roll, ESC2-R2, the reader's F3); a press that has already closed something of its own
             //    (`spent`: a film ended, a menu shut), as on the bare map.
-            if (!this._roam && !this.deckShown && !(sh && (this._hover.idx === sh.idx || this._hover.idx === sh.pi)) && !(this.paused && !this._played)) { if (!spent) this._tapBackground(); }
+            if (!this._pressSelects(this._hover.idx)) { if (!spent) this._tapBackground(); }   // (the hover's light asks the same, HOVER2)
             else {
               if (e.type === "pointerup") this._trackExplore(this._hover.idx, "graph");
               if (this._hover.idx === this.currentPos) this.openDossier(this._hover.idx);
@@ -25280,6 +25309,7 @@ class Component extends DCLogic {
     const lift = nodeK * kLOD;
     const LY = (n) => (n.z ? n.y + n.z * n.h * (1 - lift) : n.y);
     this._LY = LY;   // ONE definition — `pairMid` reads the same lift the frame just drew with
+    const hv = this._lastHoverLit = this._hoverLit(drawFocus, LY, scale);   // the node a resting mouse lights (HOVER2), published
     // ONE ruleset mask for the whole frame, hoisted out of six enumerations below. Reading it per
     // pass rather than per node is the difference between a filter and a stutter at ~1500 nodes.
     const rsOk = this._rulesetMask();
@@ -25429,7 +25459,7 @@ class Component extends DCLogic {
     if (this.adj && this.alpha > 0.05) {
       const NN = this.nodes.length;
       const lit = [];
-      if (drawFocus >= 0) lit.push(drawFocus);
+      for (const fi of [drawFocus, hv]) if (fi >= 0) lit.push(fi);   // ...and a resting mouse's node, the same pass (HOVER2)
       for (const li of lit) {
         const cn = this.nodes[li]; if (!cn || !this.adj[li]) continue;
         const mw = (this._maxW && this._maxW[li]) || 0;
@@ -25760,12 +25790,13 @@ class Component extends DCLogic {
     // arrival bloom, which means the bloom no longer decays to zero at 1.9s — it decays INTO
     // this, so there is no cliff and no stale state. And it DRAINS into the pulse on departure
     // exactly as the halo did, which is what covers the marker's own cut at `!this.pulse`.
-    if (drawFocus >= 0 && this.nodes[drawFocus]) {
-      const cur = this.nodes[drawFocus];
+    // ...AND A RESTING MOUSE'S NODE WEARS THE SAME GLOW (HOVER2, `_hoverLit`), without the focus's mark and rim above
+    for (const fi of [drawFocus, hv]) if (fi >= 0 && this.nodes[fi]) {
+      const cur = this.nodes[fi];
       const pu = this.pulse;
       let dep = 1;
       if (pu && !pu.done) {
-        dep = pu.path && pu.path[0] === drawFocus
+        dep = pu.path && pu.path[0] === fi
           ? Math.max(0, 1 - (pu.seg + (pu.t || 0)) * 1.4)   // leg 1: stream it into the light
           : 0;                                              // later legs: the light has left
       }
@@ -26158,7 +26189,7 @@ class Component extends DCLogic {
       const heldStar = this._seatStarButtons && [...this._seatStarButtons.values()].find((b) =>
         b === this._pickAnchor || b.matches(":hover, :focus-visible"));
       const _hovNode = heldStar ? this.nodes[Number(heldStar.getAttribute("data-seat-star"))]
-        : (this._hover && this._hover.idx >= 0 && this.now - (this._hover.t || 0) < 0.5)
+        : (this._hover && this._hover.idx >= 0 && (this.now - (this._hover.t || 0) < 0.5 || this._hover.idx === hv))   // (named for as long as it is lit, HOVER2)
           ? this.nodes[this._hover.idx] : this._shownNode() || (cz && cz.n);   // ...else the place "Show on the map" showed (L3, `_showPlace`), else an open cloze's (L2b S2, `_czAt`)
       if (drawFocus >= 0 && !this.pulse) {
         const n = this.nodes[drawFocus];
