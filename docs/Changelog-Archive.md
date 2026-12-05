@@ -24559,8 +24559,8 @@ apart from the selected node at a glance by the MARK: the selected one is a soli
 side's colour, the rim lightened toward white); the hovered one is light alone, bloom and edges around its ordinary orb (its
 name drawn as the hover's label already drew it, with its side and star for a pair).
 
-**Payload**: eager gzip 399,374 B (dev's own 399,196 B), 626 B under the action line; +536 B raw, +178 B gzip in neural.js;
-no ceiling moved.
+**Payload**: eager gzip 399,379 B (dev's own 399,196 B), 621 B under the action line (about 535 B with #507's 86 B);
++562 B raw, +183 B gzip in neural.js; no ceiling moved.
 
 **Pinned by e2e/journeys/hover-lights.spec.ts** (the real frame drawn twice off screen, lit and with no pointer, read as
 pixels on the glow's ring and along each edge; the mark read from the frame's own `shapePath` calls). Mutants, each built
