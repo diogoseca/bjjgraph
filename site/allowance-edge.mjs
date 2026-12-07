@@ -49,11 +49,19 @@
 // check_headers_cache.py reads `functions/` only, so it does not see these values; they differ
 // from `_headers`'s page tier on purpose (a per-reader answer must be private), and only while on.
 //
-// FAIL OPEN, every case: a store that cannot be read or written in 300 ms (a bound, not an abort:
-// the store call may still finish), a database that fails or takes 800 ms, ranges that cannot be
-// fetched, a request dated before the store's newest month, a page whose article or table of
-// contents cannot be read: the page is served whole, the header says `state=unknown` with its
-// `reason`, and the reason is counted per UTC day in the store's `meter_daily` (no identifiers).
+// FAIL OPEN, every case: a store that cannot be read or written in 300 ms (a bound, not an abort),
+// a database that fails or takes 800 ms, ranges that cannot be fetched, a request dated before the
+// store's newest month, a page whose article or table of contents cannot be read: the page is
+// served whole, the header says `state=unknown` with its `reason`, and the reason is counted per
+// UTC day in the store's `meter_daily` (no identifiers).
+//
+// A SLOW STORE STILL COUNTS THE PAGE (v1.377.0). The verdict waits for the store at most 300 ms;
+// past that the page is served whole at once, and the count already on its way is handed to the
+// platform (`context.waitUntil`), so it still lands after the response has gone. Without that the
+// runtime may cancel it once the response is sent. It is the SAME single conditional insert, never
+// a second one, so a page is counted once whichever way the store answers, and never past the
+// limit. A late count that fails is logged (its reason only: no address, no page) and noted as
+// `late-count-failed`; the reader has the page already and never sees it.
 //
 // THE NUMBERS are named Pages variables with defaults: a visitor's 30 new pages a month
 // (METER_VISITOR_LIMIT) and a factor of 3 for a connection (METER_NET_FACTOR), so a connection of
@@ -270,6 +278,12 @@ async function note(env, now, reason) {
     ])), "note-timeout");
   } catch { /* a note is never worth an error */ }
 }
+// A late count that did not land (A SLOW STORE): logged with its reason only, never an address or a
+// page, and noted. It resolves, never throws: the reader has the page already.
+function lateCountFailed(env, now, e) {
+  console.warn("[allowance] a late count did not land: " + (e?.reason || String(e?.message || e).slice(0, 160)));
+  return note(env, now, "late-count-failed");
+}
 
 // ── the account count (Supabase) ────────────────────────────────────────────────────────────
 // -> a verdict, or { signedOut }, or { notCounted }, or throws { reason } (fail open, noted)
@@ -437,10 +451,13 @@ export function makeAllowance(deps = {}) {
     const network = networkOf(ip);
     if (!network) return send({ state: "unknown", scope: "network", reason: "no-address" });
     if (!env.METER_DB) return send({ state: "unknown", scope: "network", reason: "store-missing" });
+    // ONE count, raced against the bound. Late, the same count is kept alive past the response (A SLOW STORE).
+    const counting = countNetwork(env.METER_DB, now, network, site, numbers.networkLimit);
     try {
-      const v = await within(STORE_MS, countNetwork(env.METER_DB, now, network, site, numbers.networkLimit), "store-timeout");
+      const v = await within(STORE_MS, counting, "store-timeout");
       return send({ ...v, scope: "network", limit: numbers.networkLimit });
     } catch (e) {
+      if (e.reason === "store-timeout") later(counting.catch((f) => lateCountFailed(env, now, f)));
       return send({ state: "unknown", scope: "network", reason: e.reason || "store-error" });
     }
   };

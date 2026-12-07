@@ -47,12 +47,13 @@ const json = (v, status = 200) => () => new Response(JSON.stringify(v), { status
 const ON = (over = {}) => ({ METER_HOLD: "on", METER_DB: fakeD1(), ...over });
 const verdictOf = (res) => Object.fromEntries((res.headers.get("x-bjj-allowance") || "").split(";").filter(Boolean).map((kv) => kv.trim().split("=")));
 
-async function hit(mw, p, { env, headers = {}, page, status = 200, type = "text/html; charset=utf-8", method = "GET", link } = {}) {
+// `kept`, when given, stands for the platform's `context.waitUntil`: every promise the middleware hands it lands there.
+async function hit(mw, p, { env, headers = {}, page, status = 200, type = "text/html; charset=utf-8", method = "GET", link, kept } = {}) {
   const request = new Request("https://site.test" + p, { method, headers: { "CF-Connecting-IP": "203.0.113.7", ...headers } });
   const extra = link ? { link } : {};
   const served = new Response(method === "HEAD" ? null : (page ?? PAGE(p.split("/").filter(Boolean).pop())), { status, headers: { "content-type": type, "cache-control": "public, max-age=300, stale-while-revalidate=3600", "x-content-type-options": "nosniff", etag: '"abc"', ...extra } });
   let nexts = 0;
-  const res = await mw({ request, env, next: async () => { nexts++; return served; } });
+  const res = await mw({ request, env, next: async () => { nexts++; return served; }, ...(kept ? { waitUntil: (p) => { kept.push(p); } } : {}) });
   return { res, served, nexts, verdict: verdictOf(res), body: res === served ? null : await res.text() };
 }
 const page = (i) => `/Transitions/Technique-${i}`;
@@ -361,6 +362,125 @@ test("the store failing, missing or slow: the page is served whole (fail open), 
   const took = Date.now() - t0;
   assert.ok(took >= 250, `the store is given its 300 ms before the page goes whole (${took} ms)`);
   assert.ok(took < 1000, `the store's budget, and the note's, are short (${took} ms)`);
+});
+
+// A SLOW STORE STILL COUNTS THE PAGE (v1.377.0). The platform is played in full: `kept` is its `waitUntil`, and `finish`
+// is the request ending once the response is out and all it kept has settled. From then on the fake store refuses every
+// statement, as the runtime may cancel work nobody kept alive, so a late write that was not kept never lands here either.
+// Each test fills its store on the frozen clock (FLAKE1, the hook above) and only then takes the real clock back.
+const READS = () => "reads_" + new Date().toISOString().slice(0, 7).replace("-", "");
+const rowsOf = (db) => db.db.prepare(`SELECT COUNT(*) AS n FROM ${READS()}`).get().n;
+const insertsOf = (db) => db.calls.filter((c) => /^INSERT OR IGNORE INTO reads_/.test(c)).length;
+async function finish(db, kept) {
+  const settled = await Promise.allSettled(kept);
+  db.end();
+  return settled;
+}
+const nextRequest = (db) => { db.ended = false; db.latency = 0; db.failing = null; };
+
+test("a slow store still counts the page: served whole at once, and the count lands afterwards, kept alive by waitUntil", { timeout: 10000 }, async (t) => {
+  const db = fakeD1(), env = ON({ METER_DB: db }), mw = makeAllowance({ fetch: stubFetch() });
+  for (let i = 1; i <= 5; i++) assert.equal((await hit(mw, page(i), { env })).verdict.state, "open");
+  assert.equal(rowsOf(db), 5, "the store holds this connection's 5 pages");
+  t.mock.timers.reset();   // the store's bound is this test's subject: the real clock from here
+  db.latency = 1000;       // every statement now takes a second: the count's insert alone outlasts the 300 ms bound
+  const before = insertsOf(db), kept = [];
+  const t0 = Date.now(), r = await hit(mw, page(6), { env, kept });
+  const took = Date.now() - t0;
+  assert.deepEqual([r.verdict.state, r.verdict.reason], ["unknown", "store-timeout"]);
+  assert.ok(r.body.includes("HELD-BODY"), "served whole");
+  assert.ok(took >= 250 && took < 900, `served at the store's bound, not after the store (${took} ms)`);
+  assert.equal(rowsOf(db), 5, "not counted yet when the page went out");
+  const settled = await finish(db, kept);
+  assert.ok(settled.every((s) => s.status === "fulfilled"), "nothing the request kept rejects");
+  assert.equal(rowsOf(db), 6, "the count landed after the response");
+  assert.equal(insertsOf(db) - before, 1, "one insert: the late count is the same count, not a second one");
+  nextRequest(db);
+  const again = await hit(mw, page(6), { env });
+  assert.deepEqual([again.verdict.state, again.verdict.used], ["counted", "6"], "the page is this connection's from now on");
+});
+
+test("one count per page whichever way the store answers: on time nothing is written after the verdict; late, never past the limit", { timeout: 10000 }, async (t) => {
+  const db = fakeD1(), env = ON({ METER_DB: db }), mw = makeAllowance({ fetch: stubFetch() });
+  // on time, on the frozen clock: the verdict is the store's, and nothing more is written once it is out
+  let kept = [], before = insertsOf(db);
+  const fast = await hit(mw, page(1), { env, kept });
+  assert.deepEqual([fast.verdict.state, fast.verdict.used], ["open", "1"]);
+  await finish(db, kept);
+  assert.deepEqual([insertsOf(db) - before, rowsOf(db), db.refused], [1, 1, 0], "one insert, one row, nothing left pending");
+  nextRequest(db);
+  for (let i = 2; i <= 90; i++) await hit(mw, page(i), { env });
+  assert.equal(rowsOf(db), 90, "the connection's 90");
+  // the store is full and slow: the page is served whole (fail open, as before), and the late count admits nothing
+  t.mock.timers.reset();   // the real clock from here
+  db.latency = 1000;
+  kept = []; before = insertsOf(db);
+  const late = await hit(mw, page(91), { env, kept });
+  assert.deepEqual([late.verdict.state, late.verdict.reason], ["unknown", "store-timeout"]);
+  await finish(db, kept);
+  assert.deepEqual([insertsOf(db) - before, rowsOf(db)], [1, 90], "the late count is the same conditional insert: never past the limit");
+  nextRequest(db);
+  assert.equal((await hit(mw, page(91), { env })).verdict.state, "over", "and it is not this connection's page afterwards");
+});
+
+test("a late count that fails is logged with its reason only and noted; the reader already has the page and nothing throws", { timeout: 10000 }, async (t) => {
+  const db = fakeD1(), env = ON({ METER_DB: db }), mw = makeAllowance({ fetch: stubFetch() });
+  for (let i = 1; i <= 3; i++) await hit(mw, page(i), { env });
+  t.mock.timers.reset();   // the real clock from here
+  db.latency = (sql) => (/^INSERT OR IGNORE INTO reads_/.test(sql) ? 600 : 0);   // only the count's write is slow, and it fails
+  db.failing = /^INSERT OR IGNORE INTO reads_/;
+  const logs = [], orig = { log: console.log, warn: console.warn, error: console.error };
+  for (const k of Object.keys(orig)) console[k] = (...a) => logs.push(a.join(" "));
+  let r, settled;
+  const kept = [];
+  try {
+    r = await hit(mw, page(4), { env, kept, headers: { "CF-Connecting-IP": "198.51.100.44" } });
+    settled = await finish(db, kept);
+  } finally { Object.assign(console, orig); }
+  assert.deepEqual([r.verdict.state, r.verdict.reason], ["unknown", "store-timeout"]);
+  assert.ok(r.body.includes("HELD-BODY"), "served whole");
+  assert.ok(settled.every((s) => s.status === "fulfilled"), "the failure is never thrown, not even to the platform");
+  assert.deepEqual(logs, ["[allowance] a late count did not land: D1_ERROR: the store failed"]);
+  for (const needle of ["198.51.100", "Technique-4"]) assert.ok(!logs.join("\n").includes(needle), `${needle} is not in the log line`);
+  assert.equal(notes(db)["late-count-failed"], 1);
+  assert.equal(rowsOf(db), 3, "nothing was counted");
+});
+
+test("nothing that is not counted today gains a count: none of these reaches the store's count, on time or late", async () => {
+  const google = { "https://developers.google.com/": json({ prefixes: [{ ipv4Prefix: "66.249.64.0/27" }] }) };
+  const account = (answer) => ({ [RPC]: answer });
+  const signedIn = { SUPABASE_URL: "https://db.test", SUPABASE_ANON_KEY: "k" };
+  const cases = [
+    ["switched off", { env: { METER_HOLD: "off" } }],
+    ["HEAD", { method: "HEAD" }],
+    ["not an article", { path: "/Principles/Alignment" }],
+    ["no such page", { status: 404 }],
+    ["not HTML", { type: "text/markdown; charset=utf-8" }],
+    ["a prefetch", { headers: { "sec-purpose": "prefetch" } }],
+    ["a verified crawler", { routes: google, headers: { "user-agent": "Googlebot/2.1", "CF-Connecting-IP": "66.249.64.5" } }],
+    ["a crawler whose ranges cannot be read", { routes: { "https://www.bing.com/": json({}, 503) }, headers: { "user-agent": "bingbot/2.0" } }],
+    ...["answered", "landing", "opened"].map((c) => [`the app's '${c}'`, { headers: { "x-bjj-free": c } }]),
+    ["signed in: the account's count", { env: signedIn, routes: account(json({ state: "open", used: 1, limit: 100 })), headers: { authorization: "Bearer tok" } }],
+    ["signed in: not a counted page", { env: signedIn, routes: account(pgError("22023", "open_page: not a counted page", 400)), headers: { authorization: "Bearer tok" } }],
+    ["signed in: the account fails", { env: signedIn, routes: account(json({ message: "upstream" }, 500)), headers: { authorization: "Bearer tok" } }],
+    ["the device's own count is spent", { headers: { "x-bjj-device": "used=30" } }],
+    ["no address", { headers: { "CF-Connecting-IP": "" } }],
+  ];
+  for (const [label, c] of cases) {
+    const db = fakeD1(), kept = [];
+    const env = { ...ON({ METER_DB: db }), ...c.env };
+    const r = await hit(makeAllowance({ fetch: stubFetch(c.routes) }), c.path || page(1), { env, kept, headers: c.headers, method: c.method, status: c.status, type: c.type });
+    const settled = await finish(db, kept);
+    assert.ok(settled.every((s) => s.status === "fulfilled"), label);
+    assert.equal(insertsOf(db), 0, `${label}: no count, on time or late`);
+    assert.ok(!db.calls.some((s) => /reads_/.test(s)), `${label}: the count's table is never touched`);
+    assert.ok(r.verdict.scope !== "network" || !["open", "counted"].includes(r.verdict.state), `${label}: not counted on the network`);
+  }
+  // the control: the same request with none of the above is counted, once
+  const db = fakeD1(), kept = [];
+  const r = await hit(makeAllowance({ fetch: stubFetch() }), page(1), { env: ON({ METER_DB: db }), kept });
+  await finish(db, kept);
+  assert.deepEqual([r.verdict.state, insertsOf(db), rowsOf(db)], ["open", 1, 1]);
 });
 
 test("the address is never stored and never logged; the network is the IPv4 address or the IPv6 /64", async () => {
