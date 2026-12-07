@@ -9,8 +9,9 @@
 //      question answered anywhere is never new here: it has a schedule row, and that row says when it is due.
 // A card answered here is answered everywhere: the session's cards grade through the app's one writer (`gradeRecall`), which
 // writes the row under the card's usual key and every deck sharing it. Nothing new is stored and nothing is re-keyed.
-// A learned card that is not due is not asked: that is the method. The empty state offers every card anyway (the drill a
-// received class had before, kept as a capability).
+// A learned card that is not due is not asked: that is the method. EVERY state of the session also offers every card ("Go
+// through every card", the drill a received class had before), on an own list and on a received class alike: the
+// orchestrator's ruling of 7 Dec 2026 on the reader of PR #516 (M1), so "Drill these" can still ask every card whatever is due.
 //
 // Pure: no DOM, no app. The app hands in the list's deck keys (ruleset-filtered, in list order), `srs`, the day and the decks
 // as `_gameplanDecks()` describes them (`exact` once a deck's cards are in, `questions` then its card keys). It rides the
@@ -21,12 +22,25 @@ import { ngGameplanDebt, ngGameplanReviewed } from "./gameplan-debt.src.js";
 
 const ngListN = (n, one, many) => n + " " + (n === 1 ? one : many);
 
-/** What the list holds for review today: { due, fresh, missing, next } (rows as Practice's, `kind` "due" or "new"). */
-export function ngListDeck({ keys = [], srs = {}, day, decks = {} }) {
+// THE LIST'S DUE ROWS, ONE COMPUTATION (the reader of PR #516, L2): the session's due cards and the list row's "N due" both
+// come from here. The row used to read the app's `duePool`, a second answer to the same question, and the two disagreed on a
+// shared question filed under a deck that no longer holds it ("1 due" on the row, "Nothing in this list is due" inside).
+// Oldest due first, as `ngGameplanDebt` orders it: never re-sorted here (tests/list_deck.test.mjs pins it against a sort by name).
+function ngListDebt({ keys = [], srs = {}, day, decks = {} }) {
   const scope = [...new Set(keys)].filter((k) => Object.hasOwn(decks, k));
   const mine = {}, own = {};
   for (const k of scope) { own[k] = decks[k]; if (srs[k]) mine[k] = srs[k]; }
-  const due = ngGameplanDebt({ srs: mine, day, decks: own }).rows;
+  return { scope, due: ngGameplanDebt({ srs: mine, day, decks: own }).rows };
+}
+
+/** How many of the list's cards are due today: the figure its row shows (the session's own due rows, counted). */
+export function ngListDeckDue(args) {
+  return ngListDebt(args).due.reduce((a, r) => a + r.questions.length, 0);
+}
+
+/** What the list holds for review today: { due, fresh, missing, next } (rows as Practice's, `kind` "due" or "new"). */
+export function ngListDeck({ keys = [], srs = {}, day, decks = {} }) {
+  const { scope, due } = ngListDebt({ keys, srs, day, decks });
   // every question with a row anywhere has been answered: it is due or it is learned, never new
   const seen = new Set();
   for (const cards of Object.values(srs || {})) for (const qh of Object.keys(cards || {})) seen.add(qh);

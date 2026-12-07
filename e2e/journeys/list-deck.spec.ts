@@ -8,9 +8,14 @@ import { journey } from "../dsl"
  *   · "Practice this list" leads a saved list's ⋮ menu ([data-list-menu-item="practice"]), shown and not choosable when the
  *     list has nothing to ask; an open list carries a clear button ([data-list-practice]); the row says how many of its cards
  *     are due ([data-list-due]).
- *   · The session asks Practice's way over the list only: what is due first, then, once nothing in it is due, its new cards
- *     in the list's order (it goes on by itself); a learned card that is not due is not asked, and with nothing to ask the
- *     empty state says when the next is due and offers every card anyway ([data-list-deck-all], the old drill).
+ *   · The session asks Practice's way over the list only: what is due first, OLDEST first, then, once nothing in it is due,
+ *     its new cards in the list's order (it goes on by itself); a learned card that is not due is not asked, and with nothing
+ *     to ask the empty state says when the next is due. EVERY state offers every card anyway ([data-list-deck-all], the old
+ *     drill; the orchestrator's ruling on the reader of PR #516, M1), and that drill asks every card even of a list whose
+ *     lesson credit is full, as a real player's is (H1).
+ *   · The row's due figure is the session's own due count (L2); a no-gi player's list never deals a gi-only technique (L7b);
+ *     a press before the deck manifest lands opens and deals once it is in (L1); past midnight the session keeps counting
+ *     (L4); an own list's practice has its own analytics event, the share funnel's stays a received class's (M2).
  *   · A card answered in a list is answered everywhere: the grade lands under the card's usual key, the day's due count
  *     falls by what was answered, and the row's due figure goes.
  * Every press is a player's: the mouse at 1440 (`clickByMouse`), a touch tap at a measured centre at 390x631. The list and
@@ -24,6 +29,15 @@ import { journey } from "../dsl"
  *   LDJ-2 new cards dealt before the due ones (ngListDeckReview, new first)  → "the session asks what is due first"
  *   LDJ-3 no step from the due cards to the new ones (renderSession's hop)   → "…then the list's new cards, in its order"
  *   LDJ-4 (in lists-menu.spec.ts) the five-row menu left by its anchor over the hand at 390x631 → "the menu covers no card"
+ * Added for the reader of PR #516, run the same way:
+ *   LDJ-5 `rsAllowsIdx` dropped from `_listKeys`                             → "a no-gi player's list never deals a gi-only technique"
+ *   LDJ-6 the every-card drill's done rule back to lesson credit (`lessonDone`) → "…every card anyway, though its lesson credit is full"
+ *   LDJ-7 `_listKeys` strict before the manifest (no deck table, no keys)    → "a press before the deck manifest lands"
+ *   LDJ-8 the day checks dropped (renderSession's and _gameplanProgress's)   → "past midnight the session keeps counting"
+ *   LDJ-9 "Go through every card" only in the empty state                    → "every card anyway, in every state"
+ *   LDJ-10 an own list's practice tracked as the share funnel's event        → "its own event, never the share funnel's"
+ *   LDJ-11 (in play-from-row.spec.ts) the open list's button on the row's own line → "never on the row's own line"
+ *   The H1 proof itself: the touch test with lesson credit seeded, run on the PR's head before the fix (d3fbbc54b), red.
  */
 
 type W = any
@@ -68,6 +82,13 @@ async function press(page: Page, selector: string, what: string, touch: boolean)
   return at
 }
 
+/** Every `track` call from here on, as [event, props] (the app's own analytics seam, wrapped; it still sends). */
+const trackFrom = (page: Page) => page.evaluate(() => {
+  const a = (window as W).__neural, t = a.track.bind(a); (window as W).__tracked = []
+  a.track = (e: string, p: unknown) => { (window as W).__tracked.push([e, p]); return t(e, p) }
+})
+const tracked = (page: Page) => page.evaluate(() => (window as W).__tracked as [string, W][])
+
 const session = (page: Page) => page.evaluate(() => {
   const a = (window as W).__neural, s = a._session
   const open = document.querySelector('[data-session-row][aria-expanded="true"]')
@@ -101,13 +122,14 @@ async function answer(page: Page, touch: boolean) {
 
 test.describe("1440 by mouse", () => {
   test.use({ viewport: { width: 1440, height: 900 } })
-  test("a saved list studied as a deck: its menu leads with Practice this list; the session asks what is due first, then the list's new cards, in its order; each answer counts everywhere", async ({ page }) => {
+  test("a saved list studied as a deck: its menu leads with Practice this list; the session asks what is due first, oldest first, then the list's new cards, in its order; every card anyway, in every state; each answer counts everywhere", async ({ page }) => {
     const j = journey(page)
     await j.boot("/")
     await j.land("Mount Top")
     await page.evaluate(() => (window as W).__neural.set("mcMode", "classic"))
-    // two Armbar cards and one Upa Escape card came due yesterday; two Americana cards are learned, due in 12 days
-    const L = await seed(page, "Tuesday class: mount", NAMES, { "Armbar from Mount": [2, -1, 8], "Upa Escape": [1, -1, 4], "Americana from Mount": [2, 12, 18] })
+    // two Armbar cards came due yesterday and one Upa Escape card three days ago; two Americana cards are learned, due in 12
+    // days. Oldest first is Upa Escape, last in the list, with the smaller debt: neither the list's order nor size puts it first
+    const L = await seed(page, "Tuesday class: mount", NAMES, { "Armbar from Mount": [2, -1, 8], "Upa Escape": [1, -3, 6], "Americana from Mount": [2, 12, 18] })
     expect(L.missing, "premise: the four techniques are on the wire").toEqual([])
     const [americana, armbar, choke, upa] = L.keys
     const before = await page.evaluate(() => (window as W).__neural.dueCount())
@@ -122,18 +144,22 @@ test.describe("1440 by mouse", () => {
     const menu = `[data-list-menu-open="${L.id}"]`
     await expect(page.locator(menu)).toBeVisible()
     expect(await page.locator(`${menu} [data-list-menu-item]`).allTextContents(), "its menu leads with Practice this list").toEqual(["Practice this list", "Rename", "Duplicate", "Share link", "Delete"])
+    await trackFrom(page)
     await j.clickByMouse(`${menu} [data-list-menu-item="practice"]`, "Practice this list")
     await expect(page.locator(menu), "a choice closes the menu").toHaveCount(0)
+    const events = (await tracked(page)).filter(([e]) => /list_drill|list_practice/.test(e))
+    expect(events, "its own event, never the share funnel's").toEqual([["neural_list_practice_opened", { techniques: 4 }]])
 
-    // the session asks what is due first: Armbar's two cards (the bigger debt of the same day), then Upa Escape's
+    // the session asks what is due first, oldest first: Upa Escape's card (three days overdue), then Armbar's two
     await expect.poll(() => session(page).then((s) => s && s.phase), { timeout: 20_000 }).toBe("due")
     let s = await session(page)
-    expect(s, "the session asks what is due first").toMatchObject({ list: L.id, keys: [armbar, upa], open: armbar, kind: "due" })
+    expect(s, "the session asks what is due first, oldest first").toMatchObject({ list: L.id, keys: [upa, armbar], open: upa, kind: "due" })
     expect(s!.sub, "it says what follows").toMatch(/^3 cards due · then \d+ new cards$/)
+    await expect(page.locator("[data-list-deck-all]"), "every card anyway, in every state: while cards are due").toHaveCount(1)
 
     const answered: { key: string; qh: string }[] = []
     for (let i = 0; i < 3; i++) answered.push(await answer(page, false))
-    expect(answered.map((a) => a.key), "the due cards, in the session's order").toEqual([armbar, armbar, upa])
+    expect(answered.map((a) => a.key), "the due cards, in the session's order").toEqual([upa, armbar, armbar])
     expect(answered.map((a) => a.qh).sort(), "exactly the cards that were due").toEqual([...L.qs[armbar], ...L.qs[upa]].sort())
 
     // …then the list's new cards, in its order (it goes on by itself)
@@ -147,6 +173,7 @@ test.describe("1440 by mouse", () => {
     }, { americana, learned: L.qs[americana] })
     expect(fresh.learnedAsked, "a learned card that is not due is not asked").toBe(0)
     expect(fresh.n).toBeGreaterThan(0)
+    await expect(page.locator("[data-list-deck-all]"), "every card anyway, in every state: on the new cards").toHaveCount(1)
 
     // each answer counts everywhere: under the card's usual key, answered today, the day's due count down by three
     const after = await page.evaluate((answered) => {
@@ -155,15 +182,86 @@ test.describe("1440 by mouse", () => {
     }, answered)
     expect(after.rows, "each grade is written under the card's own key, answered today, due later").toEqual([true, true, true])
     expect(after.due, "Master the game's due count fell by the three answered").toBe(before - 3)
+
+    // every card anyway, whatever is due: the whole list, Americana's learned cards included
+    await page.locator("[data-list-deck-all]").scrollIntoViewIfNeeded()
+    await j.clickByMouse("[data-list-deck-all]", "Go through every card")
+    await expect.poll(() => session(page).then((x) => x && x.keys.join()), { timeout: 10_000 }).toBe(L.keys.join())
+    expect(await page.evaluate(() => { const s = (window as W).__neural._session; return [s.review, s.drillAll] }), "every card, no obligation").toEqual([null, true])
     await page.evaluate(() => (window as W).__neural.openPane("explore"))
     await page.locator(row).scrollIntoViewIfNeeded()
     await expect(page.locator(`${row} [data-list-due]`), "and the row's due figure is gone").toHaveCount(0)
+  })
+
+  test("a press before the deck manifest lands opens at once and deals the list once the cards are in", async ({ page }) => {
+    // the window a share link's recipient presses in (the reader of PR #516, L1): the manifest is held back, the list made
+    const j = journey(page)
+    await j.boot("/", { payloads: { "flashcards/_index.json": { never: true } } })
+    await j.land("Mount Top")
+    const L = await page.evaluate((names) => {
+      const a = (window as W).__neural, id = a.newList("Before the cards"), keys: string[] = []
+      for (const t of names) { const n = a.nodes.find((x: W) => x.t === t); a.addToList(n.id, id); keys.push(a.deckKeyFor(n).key) }
+      a._listExpand().clear()
+      return { id, keys, manifest: !!(a.flashcards && a.flashcards.decks) }
+    }, ["Armbar from Mount", "Upa Escape"])
+    expect(L.manifest, "premise: the deck manifest has not landed").toBe(false)
+    await openPane(page, false)
+    await page.locator(`[data-list-row="${L.id}"]`).scrollIntoViewIfNeeded()
+    await j.clickByMouse(`[data-list-menu="${L.id}"]`, "⋮")
+    const item = `[data-list-menu-open="${L.id}"] [data-list-menu-item="practice"]`
+    await expect(page.locator(item), "a press before the deck manifest lands: Practice this list can be chosen").toBeEnabled()
+    await j.clickByMouse(item, "Practice this list")
+    await expect(page.locator("[data-session-empty]"), "it opens at once, loading").toHaveText("Loading cards…")
+    j.releasePayload("flashcards/_index.json")
+    await expect.poll(() => session(page).then((s) => s && s.phase), { message: "…and deals the list once the cards are in", timeout: 20_000 }).toBe("new")
+    expect((await session(page))!.keys, "every technique's new cards, in the list's order").toEqual(L.keys)
+    await answer(page, false)
+  })
+
+  test("a no-gi player's list never deals a gi-only technique; past midnight the session keeps counting", async ({ page }) => {
+    const j = journey(page)
+    await j.boot("/")
+    await j.land("Mount Top")
+    await page.evaluate(() => (window as W).__neural.set("mcMode", "classic"))
+    // Cross Collar Choke from Mount is gi-only (a collar choke): due yesterday. Upa Escape's card came due two days ago
+    const L = await seed(page, "No-gi Tuesday", ["Cross Collar Choke from Mount", "Upa Escape"], { "Cross Collar Choke from Mount": [1, -1, 5], "Upa Escape": [1, -2, 6] })
+    const G = await seed(page, "Gi only", ["Cross Collar Choke from Mount"], {})
+    expect([L.missing, G.missing], "premise: both techniques are on the wire").toEqual([[], []])
+    const [choke, upa] = L.keys
+    await page.evaluate(() => (window as W).__neural.setGiMode("nogi"))
+    expect(await page.evaluate(({ choke, upa }) => {
+      const a = (window as W).__neural, idx = (t: string) => a.nodes.findIndex((n: W) => n.t === t)
+      return [a.rsAllowsIdx(idx("Cross Collar Choke from Mount")), a.rsAllowsIdx(idx("Upa Escape")), !!a.flashcards.decks[choke], !!a.flashcards.decks[upa]]
+    }, { choke, upa }), "premise: in no-gi the choke is masked and Upa Escape is not; both have decks").toEqual([false, true, true, true])
+    await openPane(page, false)
+
+    await page.locator(`[data-list-row="${L.id}"]`).scrollIntoViewIfNeeded()
+    await expect(page.locator(`[data-list-row="${L.id}"] [data-list-due]`), "a no-gi player's list never deals a gi-only technique: the figure counts Upa Escape only").toHaveText("1 due")
+    await expect(page.locator(`[data-list-row="${G.id}"] [data-list-due]`), "a list of gi-only techniques owes nothing in no-gi").toHaveCount(0)
+    await page.locator(`[data-list-row="${G.id}"]`).scrollIntoViewIfNeeded()
+    await j.clickByMouse(`[data-list-menu="${G.id}"]`, "⋮ of the gi-only list")
+    await expect(page.locator(`[data-list-menu-open="${G.id}"] [data-list-menu-item="practice"]`), "a no-gi player's list never deals a gi-only technique: nothing to practise").toBeDisabled()
+    await page.keyboard.press("Escape")
+
+    await page.locator(`[data-list-row="${L.id}"]`).scrollIntoViewIfNeeded()
+    await j.clickByMouse(`[data-list-menu="${L.id}"]`, "⋮")
+    await j.clickByMouse(`[data-list-menu-open="${L.id}"] [data-list-menu-item="practice"]`, "Practice this list")
+    await expect.poll(() => session(page).then((s) => s && s.phase), { timeout: 20_000 }).toBe("due")
+    const s = await page.evaluate(() => { const s = (window as W).__neural._session; return { keys: s.keys, all: s.all, day: s.review.day } })
+    expect([s.keys, s.all], "a no-gi player's list never deals a gi-only technique").toEqual([[upa], [upa]])
+
+    // past midnight the session keeps counting: the day turns while it is open, the card is answered on the new day, and the
+    // session takes the list's obligation again for that day (the card answered is not asked again)
+    await page.evaluate((d) => { (window as W).__neural._epochDay = () => d }, s.day + 1)
+    const card = await answer(page, false)
+    await expect.poll(() => page.evaluate(() => (window as W).__neural._session.review.day), { message: "past midnight the session keeps counting", timeout: 10_000 }).toBe(s.day + 1)
+    expect(await page.evaluate((qh) => { const r = (window as W).__neural._session.review; return r.questions.includes(qh) }, card.qh), "the card answered on the new day is not asked again").toBe(false)
   })
 })
 
 test.describe("touch 390x631", () => {
   test.use({ hasTouch: true, isMobile: true, viewport: { width: 390, height: 631 } })
-  test("the open list's button, a list with nothing due and nothing new, every card anyway, and an empty list (touch)", async ({ page }) => {
+  test("the open list's button, a list with nothing due and nothing new, every card anyway, though its lesson credit is full, and an empty list (touch)", async ({ page }) => {
     const j = journey(page)
     await j.boot("/")
     await j.land("Mount Top")
@@ -174,6 +272,11 @@ test.describe("touch 390x631", () => {
       await a.hydrateDeck(k); return a._cardsOf(a.flashcards.decks[k]).filter((c: W) => c.q).length
     })
     const L = await seed(page, "Escapes, all learned", ["Upa Escape"], { "Upa Escape": [all, 9, 5] })
+    // …and, as a real player who learned them has, the deck's lesson credit (`prep`, one per right answer) full. Without it the
+    // every-card drill passed while it opened on "Session complete" for every real player (the reader of PR #516, H1)
+    expect(await page.evaluate((k) => {
+      const a = (window as W).__neural; a.prep = a.prep || {}; a.prep[k] = Math.max(a.prep[k] || 0, a._deckGoal(k)); return a.lessonDone(k)
+    }, L.keys[0]), "premise: the deck's lesson credit is full").toBe(true)
     const E = await page.evaluate(() => { const a = (window as W).__neural, id = a.newList("Empty for now"); a._listExpand().clear(); return id })
     await openPane(page, true)
 
@@ -190,6 +293,7 @@ test.describe("touch 390x631", () => {
     await press(page, "[data-list-deck-all]", "Go through every card", true)
     await expect.poll(() => session(page).then((s) => s && s.keys.length)).toBe(1)
     expect((await session(page))!.phase, "the whole list, as the old drill dealt it").toBeNull()
+    await expect(page.locator("[data-session-complete]"), "every card anyway, though its lesson credit is full: never Session complete").toHaveCount(0)
     const before = await page.evaluate((k) => JSON.stringify((window as W).__neural.srs[k]), L.keys[0])
     await answer(page, true)
     expect(await page.evaluate((k) => JSON.stringify((window as W).__neural.srs[k]), L.keys[0]), "a card answered anyway is a grade").not.toBe(before)

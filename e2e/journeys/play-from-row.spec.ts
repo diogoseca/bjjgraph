@@ -70,7 +70,14 @@ test("▶ rides every technique row — and never the list itself", async ({ pag
   // OPEN list (list-deck.spec.ts), never on the row's line, which stays light-it / read-it / ⋮. `openListSession` also runs a
   // RECEIVED class's "Drill these".
   await expect(page.locator("[data-list-drill]")).toHaveCount(0);
-  await expect(page.locator("[data-list-row] > [data-list-practice]")).toHaveCount(0);
+  // The open list's one Practice button sits under its techniques (`[data-list-items]`), never on the row's own line. Until the
+  // reader of PR #516 (L7d) this read `[data-list-row] > [data-list-practice]`, which could never match: the button is always
+  // a grandchild. Now every button is located and its home checked, and there must be one (this list is open, its techniques
+  // have cards), so "none found" cannot pass. Mutant LDJ-11 (the button on the row's line) turns it red.
+  expect(
+    await page.evaluate(() => [...document.querySelectorAll("[data-list-practice]")].map((b) => !!b.closest("[data-list-items]"))),
+    "the open list's Practice button: under its techniques, never on the row's own line",
+  ).toEqual([true]);
   // its actions are behind its ⋮ since LISTS-MENU (Rename · Duplicate · Share link · Delete), never a ▶
   await expect(page.locator("[data-list-menu]")).toHaveCount(1);
   await expect(page.locator("[data-list-share], [data-list-delete]")).toHaveCount(0);

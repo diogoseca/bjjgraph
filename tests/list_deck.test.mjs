@@ -9,9 +9,13 @@
 //   LD-3 a question answered in another deck counted as new       → "a question answered anywhere is never new"
 //   LD-4 new rows in deck-name order, not the list's              → "new cards come in the list's own order"
 //   LD-5 yesterday's session read as complete (day check dropped) → "a card due outside the list never holds the session open"
+// Added for the reader of PR #516 (L7a, L2), run the same way:
+//   LD-6 the due rows re-sorted by deck name                      → "oldest due first: never by name, size or the list's order"
+//   LD-7 the due rows reversed                                    → "oldest due first: never by name, size or the list's order"
+//   LD-8 the row's figure counted from the list's raw srs rows    → "the row's figure is the session's due count, one computation"
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { ngListDeck, ngListDeckReview, ngListDeckProgress } from "../neural/src/list-deck.src.js";
+import { ngListDeck, ngListDeckDue, ngListDeckReview, ngListDeckProgress } from "../neural/src/list-deck.src.js";
 
 const DAY = 200;
 const deck = (questions) => ({ count: questions.length, exact: true, questions });
@@ -88,4 +92,27 @@ test("a card due outside the list never holds the session open", () => {
   assert.deepEqual([p.completed, p.total, p.complete, p.rows[0].done], [1, 1, true, true]);
   // the next day the session is stale, never complete
   assert.equal(ngListDeckProgress(snap, { srs: after, day: DAY + 1 }).complete, false);
+});
+
+test("oldest due first: never by name, size or the list's order", () => {
+  // Zeta came due on day 190 with one card, Alpha on day 198 with two; the list holds Alpha first. Oldest first is Zeta:
+  // a sort by name, by size, by the list's order or a reversal each puts Alpha first (the reader of PR #516, L7a)
+  const d4 = { "Alpha|Top": deck(["p1", "p2"]), "Zeta|Top": deck(["z1"]) };
+  const srs = { "Alpha|Top": { p1: due(198), p2: due(198) }, "Zeta|Top": { z1: due(190) } };
+  const d = ngListDeck({ keys: ["Alpha|Top", "Zeta|Top"], srs, day: DAY, decks: d4 });
+  assert.deepEqual(d.due.map((r) => [r.key, r.dueDay]), [["Zeta|Top", 190], ["Alpha|Top", 198]]);
+  assert.deepEqual(ngListDeckReview(d, DAY).rows.map((r) => r.key), ["Zeta|Top", "Alpha|Top"], "the session asks in that order");
+});
+
+test("the row's figure is the session's due count, one computation", () => {
+  // s1 is shared by two of the list's decks and due in both: one card. x9 sits under Armbar, whose cards no longer hold it: it
+  // is never asked, so it is never counted (the reader of PR #516, L2: the row read `duePool` and said "1 due" for such a row)
+  const srs = { "Armbar|Attacker": { a1: due(), s1: due(), x9: due() }, "Kimura|Attacker": { s1: due() }, "Outside|Top": { o1: due() } };
+  const args = { keys: ["Armbar|Attacker", "Kimura|Attacker"], srs, day: DAY, decks };
+  const review = ngListDeckReview(ngListDeck(args), DAY);
+  assert.equal(review.phase, "due");
+  assert.deepEqual(review.questions, ["a1", "s1"]);
+  assert.equal(ngListDeckDue(args), review.count, "the row says what the session asks");
+  assert.equal(ngListDeckDue(args), 2);
+  assert.equal(ngListDeckDue({ ...args, srs: {} }), 0, "nothing due, no figure");
 });

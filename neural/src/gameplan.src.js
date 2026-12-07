@@ -12,7 +12,7 @@ export { ngClozeGo, ngClozeStep, ngClozeClose, ngClozeResume, ngClozeFrame, ngCl
 // the light (L2b S1, v1.295.0): what the map shows where; `draw()` calls it through the runtime (`_drawLight`)
 export { ngLightDraw } from "./map-light.src.js";
 // a list studied as a deck (LISTDECK1, v1.383.0): due first, then its new cards; `openListSession` calls these through the runtime
-export { ngListDeck, ngListDeckReview, ngListDeckProgress } from "./list-deck.src.js";
+export { ngListDeck, ngListDeckDue, ngListDeckReview, ngListDeckProgress } from "./list-deck.src.js";
 export const NG_GAMEPLAN_VERSION = 1;
 
 function ngGameplanFreeze(value) {
