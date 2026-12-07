@@ -153,7 +153,7 @@ Submission-choice waits preserve it and reject stale callbacks, even after same-
 Deferred alias defense cannot create a catch. Live MC mechanics and timing remain unchanged:
 `_panicKey` freezes the existing residency-based odds bonus independently of the displayed deck.
 
-The sticky ✕ persists `landCard`; a bare-map press or Esc closes the page. Counts open nothing;
+The sticky ✕ persists `landCard`. Counts open nothing;
 Master the game is the study route. The generic defending card uses `_landCardChrome`, reads the
 Defender article, and hydrates its own deck. Hiding the question leaves catch and escapes live.
 
@@ -357,10 +357,11 @@ A move needs an explicit commit. There is no transport or Space-to-pause control
 rows have no pause button. `setPaused` controls internal motion: staging pauses, committing
 unpauses, and an open pane freezes travel.
 
-One press on empty sky closes the page whole: the card is declined freely, a played roll is
-archived, the tray cleared, the article and Contents hidden (not a page; U123), and you roam
-centred where you stood (`_enterRoam`, `roam_entered`); the address becomes the root's, pushed, so Back
-restores the page. A node click stages fresh; the layer ✕ handles persist through `setLayer`.
+Esc or a press on empty sky closes the page whole: the card declined freely, a played roll
+archived, the tray cleared, article and Contents hidden (U123); you roam (`_enterRoam`), the
+address the root's (pushed: Back restores it), the whole map in view. In a roll a node press
+does the same; nothing stays (`_bareMap`). A held unplayed board or the bare map stages it.
+Layer ✕ handles persist through `setLayer`.
 
 A staged technique's own option gets the action accent and commit verb ("Finish it" for a
 submission, "Execute" otherwise), with its deal position preserved (`_highlightStagedCard`).

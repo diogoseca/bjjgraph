@@ -10,7 +10,7 @@
 // That the allowance is WIRED into functions/_middleware.js is pinned by tests/redirect_fallback_bundle.test.mjs, which
 // bundles the real entry. Not covered here: the Workers runtime itself and the platform's own request headers (checked on
 // the preview before the switch).
-import { test } from "node:test";
+import { test, beforeEach } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync, existsSync } from "node:fs";
 import { gunzipSync } from "node:zlib";
@@ -61,6 +61,18 @@ const page = (i) => `/Transitions/Technique-${i}`;
 // Bounded: if the abort never comes (a broken build), the loop is let go after 4 s and the test fails instead of hanging.
 const awake = async (fn) => { const keep = setInterval(() => {}, 50); const stop = setTimeout(() => clearInterval(keep), 4000); try { return await fn(); } finally { clearInterval(keep); clearTimeout(stop); } };
 const notes = (db) => Object.fromEntries(db.db.prepare("SELECT what, n FROM meter_daily").all().map((r) => [r.what, r.n]));
+// THE STORE'S 300 MS BOUND RUNS ON THE TEST'S CLOCK, NOT THE RUNNER'S (FLAKE1, v1.363.0). Every store count is raced against
+// a real `setTimeout` (`within`, STORE_MS), and its HMACs wait on the thread pool (WebCrypto). A process that gets no CPU for
+// 300 ms before a count's last HMAC loses the race when it wakes, although the store then answers in microseconds: the page
+// is served whole with `state=unknown`, `reason=store-timeout` (and the count still lands: a bound, not an abort). On a
+// loaded runner that happened once, in dev's push run 47416957348 ("90 new pages": 'unknown' !== 'open' at the loop's first
+// assertion, the test 318 ms long where it takes ~100 here), and a 350 ms stall in a count's first store read reproduces it
+// at will (20 of this file's tests red). So every test here freezes `setTimeout` (`t.mock.timers`): the race's timer never
+// fires, and what each test asserts is the store's own answer. The fake store's latency is its own time and keeps the real
+// timer (tests/_fake_d1.mjs). The three tests whose SUBJECT is a bound give themselves the real clock back
+// (`t.mock.timers.reset()`): the account's 800 ms, the DNS lookups' 800 ms, and the store's 300 ms, which is pinned on
+// both sides there (no sooner than 250 ms, so a bound cut to nothing cannot pass for one; within 1 s).
+beforeEach((t) => t.mock.timers.enable({ apis: ["setTimeout"] }));
 
 test("the numbers are named variables with defaults: a visitor's 30, a connection's 90 (factor 3); anything but digits is the default", () => {
   assert.deepEqual(METER_DEFAULTS, { visitorLimit: 30, netFactor: 3 });
@@ -267,7 +279,8 @@ test("signed in: the database decides; 401/403 are a visitor; 'not a counted pag
   assert.equal(notes(env.METER_DB)["account-config"], 1);
 });
 
-test("signed in: a database that does not answer is abandoned at 800 ms (the call is aborted), served whole and noted", { timeout: 5000 }, async () => {
+test("signed in: a database that does not answer is abandoned at 800 ms (the call is aborted), served whole and noted", { timeout: 5000 }, async (t) => {
+  t.mock.timers.reset();   // a bound is this test's subject: the real clock (FLAKE1, the hook above)
   // this stub answers only by honouring the abort: without the signal the request never ends
   const hang = stubFetch({ [RPC]: (url, init) => new Promise((_, no) => init.signal?.addEventListener("abort", () => no(init.signal.reason))) });
   const env = ON({ SUPABASE_URL: "https://db.test", SUPABASE_ANON_KEY: "k" });
@@ -303,7 +316,8 @@ test("a crawler is verified by its engine's published ranges, never by its user-
   assert.equal(notes(env.METER_DB)["ranges-unreachable"], 1);
 });
 
-test("other engines are verified by reverse and forward DNS; a DNS check that fails, times out or floods is a PERSON", { timeout: 8000 }, async () => {
+test("other engines are verified by reverse and forward DNS; a DNS check that fails, times out or floods is a PERSON", { timeout: 8000 }, async (t) => {
+  t.mock.timers.reset();   // a bound is this test's subject: the real clock (FLAKE1, the hook above)
   const dns = (routes) => stubFetch(Object.fromEntries(Object.entries(routes).map(([k, v]) => ["https://cloudflare-dns.com/dns-query?name=" + k, v])));
   const ok = dns({ "7.113.0.203.in-addr.arpa&type=PTR": json({ Answer: [{ data: "crawl-203-0-113-7.applebot.apple.com." }] }),
     "crawl-203-0-113-7.applebot.apple.com&type=A": json({ Answer: [{ data: "203.0.113.7" }] }),
@@ -332,7 +346,8 @@ test("other engines are verified by reverse and forward DNS; a DNS check that fa
   assert.ok(!r.body.includes("HELD-BODY"));
 });
 
-test("the store failing, missing or slow: the page is served whole (fail open), the reason noted", async () => {
+test("the store failing, missing or slow: the page is served whole (fail open), the reason noted", async (t) => {
+  t.mock.timers.reset();   // the store's bound is this test's subject: the real clock (FLAKE1, the hook above)
   const broken = { prepare: () => { throw new Error("D1 down"); }, batch: async () => { throw new Error("D1 down"); } };
   const mw = makeAllowance({ fetch: stubFetch() });
   for (const [env, reason] of [[ON({ METER_DB: broken }), "store-error"], [ON({ METER_DB: undefined }), "store-missing"]]) {
@@ -343,7 +358,9 @@ test("the store failing, missing or slow: the page is served whole (fail open), 
   const slow = { prepare: () => ({ bind() { return this; }, first: () => new Promise(() => {}), run: () => new Promise(() => {}), all: () => new Promise(() => {}) }), batch: () => new Promise(() => {}) };
   const t0 = Date.now(), r = await hit(mw, page(1), { env: ON({ METER_DB: slow }) });
   assert.deepEqual([r.verdict.state, r.verdict.reason], ["unknown", "store-timeout"]);
-  assert.ok(Date.now() - t0 < 1000, "the store's budget, and the note's, are short");
+  const took = Date.now() - t0;
+  assert.ok(took >= 250, `the store is given its 300 ms before the page goes whole (${took} ms)`);
+  assert.ok(took < 1000, `the store's budget, and the note's, are short (${took} ms)`);
 });
 
 test("the address is never stored and never logged; the network is the IPv4 address or the IPv6 /64", async () => {
