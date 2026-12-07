@@ -863,7 +863,8 @@ question is one obligation.
 
 Master the game is a card over the dimmed sidebar, open at once, one size on a screen (v1.360.0, v1.368.0): an empty
 `aria-busy` frame until its first ask (3 s at most); Show, then › grades; Space after Show hides (not had); ← → page.
-The dimmed part, the ✕ and the goal slab (`[data-goal-slab]`) fold it.
+The dimmed part, the ✕ and the goal slab (`[data-goal-slab]`) fold it. Its list (a door, the goal met, the planner cold)
+keeps PUX1's quiet belt line at the list's own edges (`ngMasterLookCSS`).
 “Session details & queue” keeps reviewed counts, blocked debt, day notices, reasons, comparison controls
 and loading/retry states. Planner arrival appends even after a reveal or grade; it never replaces
 an engaged card or an in-flight press. Opening asks for the planner. Comparison

@@ -24588,7 +24588,8 @@ drawer's own click, in its capture phase, takes it before the slab's own press (
 drawer and to the named attribute). The slab's owner sets the attribute; on dev nothing carries it yet.
 
 **Owner decisions reversed (each cited at the code and in the pinning spec):** U135 a / U169 c (the brand names Practice) by
-#65; PUX1's ≡ and peek by #43 and #55; PUX1's belt line on top of a card (the owner, 1 Dec) by #45; L2's bars, Had it? and
+#65; PUX1's ≡ and peek by #43 and #55; PUX1's belt line on top of a card (the owner, 1 Dec) by #45, on the card only (the
+list keeps it, v1.368.0's PRACTICE-R1 below); L2's bars, Had it? and
 Done (U198, U201 b) by #50 and #52; L2 item 12's ↑ ↓ by #61; v1.276.0's "‹ Master the game" by #65.
 
 **Runs and bytes.** `npm run test:units`: 2,160 passed, 0 failed. `@curated` (local config, 2 workers): 63 of 64; the one red
@@ -24663,3 +24664,19 @@ fold's own draw remembered is spent; not this branch's). practice-card-frame.spe
 actionlint, not installed on this seat. Eager gzip 399,197 B (dev v1.363.0 399,196, +1; this branch's share +100); deferred raw
 591,788 B (+1,327, all gameplan.js; the ceiling set to the measure in its own commit); the first hand 451,771 B gzip, its core
 418,722 B (the branch as merged, before these answers: 451,789 and 418,740).
+
+**PRACTICE-R1 (7 Dec 2026; the branch's independent reader, one finding fixed here).** THE LIST'S BELT LINE KEEPS PUX1'S
+LOOK. v1.360.0's rewrite of the card's look (`ngMasterLookCSS`, master-list.src.js) dropped every `[data-master-top]` rule
+with the belt line on top of a card (#45). The list still draws that line (a corridor door such as View Collection or Belt
+lessons, the day's goal met, the planner cold), so it fell back to the drawer row's inset (helmet.html `.ng-dr-rank`, 41 px
+left for an icon this page has not, 12 right): its box ran from 70 px against the button's 29 at 1440×900 and 390×844, the
+misfit the owner named on 1 Dec ("left and right margins or padding smaller than the next or previous elements which fits
+strange"). The rules are back, deferred with the rest of the look, at dev's PUX1 values: no side margin, 12 px under, the bar
+at .75, the number 12 px, the line 11.5 px and muted. Pinned by practice-card-first.spec.ts "as it opens…": on the list the
+belt line's left and right edges are the button block's (`[data-master-cta]`; the list shows no count line, so dev's
+reference, the count line, could not serve). Red at both sizes on ad23006b0 ([70, 301] against [29, 313] at 390×631;
+[70, 318] against [29, 330] at 1440×900), green after. NOT COVERED: the line's quieter type is not asserted.
+Runs: practice-card-first 21 of 21; master-list, master-cloze, practice-page, practice-card-over, practice-card-frame,
+belt-row, belt-meter, belt-worn, save-lines 114 of 114; units 2,160 of 2,160. Bytes: eager gzip 399,197 B (unchanged);
+deferred raw 592,086 B (+298 B, gameplan.js 74,614 → 74,912 B; +1,625 B on dev v1.363.0, the ceiling set to the measure in
+its own commit); the first hand 451,771 B gzip, its core 418,722 B (unchanged: gameplan.js is not in it).
