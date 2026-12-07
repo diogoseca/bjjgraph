@@ -267,14 +267,15 @@ export async function installReader(app) {
   // (`.ng-logo` closes it itself), the reader and its index, a menu or a dialog and what opens one (`aria-haspopup`: the seat star,
   // whose list menu works beside an open drawer, STAR1), a notice's own controls (`role=status`/`alert`: the reward card's ✕, the
   // account banner, the replay bar), the z ladder's deliberate screens (90-99: the modal, the account menu, the play sheet), and a
-  // press that closed a menu (`_pressAway`, as on the map: that press is the menu's). NOT DURING MASTER THE GAME (U258 a, owner
-  // 2026-12-07): its drawer stays, whatever is pressed outside it (`_practiceInDrawer`, dev's own predicate).
+  // press that closed a menu (`_pressAway`, as on the map: that press is the menu's). NOT WHILE THE DRAWER KEEPS (`_keepDrawer`,
+  // the one predicate of every closer): Master the game (U258 a, owner 2026-12-07), a checkpoint and a session's deck (M1, PR
+  // #513's independent reader, 7 Dec 2026): its drawer stays, whatever is pressed outside it.
   let down = null;
   const inside = (t) => {
     for (; t; t = t.parentElement) if (t.matches(".ng-logo,.ng-reader,.ng-reader-toc,[role=menu],[role=dialog],[aria-haspopup],[role=status],[role=alert]") || getComputedStyle(t).zIndex >= 90) return true;
   };
   on(document, "pointerdown", (e) => {
-    down = app.deckShown && !app._practiceInDrawer() && e.isPrimary && !e.button && e.clientX > rect(app.drillRef.current).right && e.target != app.canvasRef.current && !inside(e.target) ? e : null;
+    down = app.deckShown && !app._keepDrawer() && e.isPrimary && !e.button && e.clientX > rect(app.drillRef.current).right && e.target != app.canvasRef.current && !inside(e.target) ? e : null;
   }, true);
   on(document, "pointerup", (e) => {
     const d = down; down = null;

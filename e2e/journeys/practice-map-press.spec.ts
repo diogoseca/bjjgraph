@@ -1,4 +1,6 @@
 import { expect, test, type Page } from "@playwright/test"
+import { readFileSync } from "node:fs"
+import { resolve } from "node:path"
 import { journey } from "../dsl"
 
 /**
@@ -41,7 +43,7 @@ const barePoint = (page: Page) => page.evaluate(() => {
 /** A place beside the drawer, not the board's own (either half): the canvas owns the point and the app's own picker finds it there. */
 const placePoint = (page: Page) => page.evaluate(() => {
   const a = (window as W).__neural, was = a._hover, ex = document.querySelector(".ng-explorer")!.getBoundingClientRect()
-  const own = new Set([a.currentPos, a.focusIdx].flatMap((i: number) => (i >= 0 ? [i, a.nodes[i].pi] : [])))
+  const own = new Set([a.currentPos, a.focusIdx].flatMap((i: number) => (a.nodes[i] ? [i, a.nodes[i].pi] : [])))
   try {
     for (let y = 120; y < innerHeight - 120; y += 13) for (let x = innerWidth - 8; x > ex.right + 4; x -= 7) {
       if (document.elementFromPoint(x, y) !== a.canvasRef.current) continue
@@ -107,6 +109,92 @@ for (const touch of [false, true]) {
         .toEqual({ shown: true, practice: true, same: true })
       await pressAt(at!); await j.advance(300)
       expect(await state(page), "and a second press too").toEqual({ shown: true, practice: true, same: true })
+      expect(errors, "no page error").toEqual([])
+    })
+  })
+}
+
+/**
+ * A CHECKPOINT KEEPS ITS DRAWER (PR #513's independent reader, M1; the orchestrator's ruling, 7 Dec 2026: "a checkpoint quiz, or
+ * a deck opened from a session, counts as 'keep the drawer': a click outside does not abandon it (dev never closed the drawer on
+ * a map click on a computer)"). U258 a read dev's `_practiceInDrawer`, which is false during a checkpoint and over a session's
+ * deck, so the first click outside such a drawer closed it, and the close cancelled the quiz (`setDeckOpen`: `_cancelCheckpoint`,
+ * `checkpoint_abandoned`) and lost its progress. Every closer now asks one predicate, `_keepDrawer` (Master the game's session, a
+ * checkpoint, a deck opened while a session is open): the map's tap router (its close and its place branch, `attachInput`
+ * `end`), the reader's press-outside pair (reader.src.js), and a phone's strip tap (`closeDeckIfStudying`).
+ * THE CLAIMS: a checkpoint started from Master the game, one answer in (its progress: the question it is on and its first-try
+ * count), and the drawer, the quiz and its progress stay through: by mouse at 1440x900, a click on the bare map, on a place
+ * and on a box beside the drawer (the pair's); by touch at 390x844, a tap on the strip. The quiz then goes on (the next answer
+ * counts), and the drawer's own ✕ still cancels it (`checkpoint_abandoned`).
+ * MUTANTS (each red here by name after a clean control): the router's predicate back to `_practiceInDrawer` ("by mouse: a click
+ * on the bare map"); the pair's ("by mouse: a click on a box beside the drawer"); `closeDeckIfStudying`'s ("by touch: a tap on
+ * the strip").
+ */
+const UNIT1 = (JSON.parse(readFileSync(resolve(__dirname, "../../source/public/static/neural/curriculum.json"), "utf8")) as W).belts[0].units[0]
+const quiz = (page: Page) => page.evaluate(() => {
+  const a = (window as W).__neural, cp = a._checkpoint
+  return { drawer: !!a.deckShown, quiz: !!cp && cp === (window as W).__cp, at: cp ? cp.i as number : -1, firstTry: cp ? cp.firstTry as number : -1,
+    abandoned: (a.beats || []).filter((b: W) => b.beat === "checkpoint_abandoned").length as number }
+})
+async function answer(page: Page, j: ReturnType<typeof journey>) {
+  await page.waitForFunction(() => { const a = (window as W).__neural; return !!a._mc && !!a._checkpoint }, null, { timeout: 20_000 })
+  const right = await page.evaluate(() => (window as W).__neural._mc.correct as number)
+  await j.clickByMouse(`[data-mc-opt="${right}"]`, "the checkpoint's right answer")
+  await j.advance(700)
+}
+for (const touch of [false, true]) {
+  test.describe(touch ? "a checkpoint, by touch, 390x844" : "a checkpoint, by mouse, 1440x900", () => {
+    test.use(touch ? { hasTouch: true, isMobile: true, viewport: { width: 390, height: 844 } } : { viewport: { width: 1440, height: 900 } })
+    test(`a checkpoint started from Master the game keeps its drawer and its progress through a press outside it; the ✕ still cancels it (M1): ${touch ? "touch" : "mouse"}`, async ({ page }) => {
+      const errors: string[] = []
+      page.on("pageerror", (e) => errors.push(e.message))
+      const j = journey(page)
+      const prep: Record<string, number> = {}
+      for (const l of UNIT1.lessons) prep[l.deckKey] = 3
+      await j.boot("/", { initialState: { v: 2, prep, rec: { ...prep }, stage: {}, units: {}, belts: { won: {} }, days: {}, settings: {} } })
+      await j.land("Mount Top")
+      await j.rig("checkpoint-pick", [0.1, 0.3, 0.5, 0.7, 0.9, 0.2])
+      await j.openCorridor()
+      const cp = `[data-checkpoint="white/${UNIT1.id}"]`
+      await page.locator(cp).first().scrollIntoViewIfNeeded()
+      await j.clickByMouse(cp, "Start checkpoint, in Master the game")
+      await j.decksSettled()
+      await answer(page, j)
+      await page.waitForFunction(() => { const a = (window as W).__neural; return !!a._mc && !!a._checkpoint }, null, { timeout: 20_000 })
+      expect(await page.evaluate(() => { const a = (window as W).__neural, cp = a._checkpoint; (window as W).__cp = cp; return { from: !!cp?.fromPractice, at: cp?.i, firstTry: cp?.firstTry } }),
+        "premise: a checkpoint started from Master the game, one right answer in").toEqual({ from: true, at: 1, firstTry: 1 })
+      const kept = { drawer: true, quiz: true, at: 1, firstTry: 1, abandoned: 0 }
+      expect(await quiz(page), "premise: the drawer shows the quiz").toEqual(kept)
+      const bare = await barePoint(page)
+      expect(bare, "premise: a point of bare map outside the drawer").not.toBeNull()
+      if (touch) await page.touchscreen.tap(...bare!); else await page.mouse.click(...bare!)
+      await j.advance(300)
+      expect(await quiz(page), touch ? "by touch: a tap on the strip leaves the drawer, the quiz and its progress" : "by mouse: a click on the bare map leaves the drawer, the quiz and its progress").toEqual(kept)
+      if (!touch) {
+        const place = await placePoint(page)
+        expect(place, "premise: a place drawn beside the drawer").not.toBeNull()
+        await page.mouse.move(place!.at[0] - 20, place!.at[1] - 20); await page.mouse.move(...place!.at)
+        await page.mouse.click(...place!.at); await j.advance(300)
+        expect(await quiz(page), "by mouse: a click on a place leaves the drawer, the quiz and its progress").toEqual(kept)
+        // a box beside the drawer, neither the map nor the reader (a fixture of the app's root plane): the reader's press-outside pair's
+        const beside = await page.evaluate(() => {
+          const a = (window as W).__neural, ex = document.querySelector(".ng-explorer")!.getBoundingClientRect()
+          const d = document.createElement("div"); d.id = "cp-beside"
+          Object.assign(d.style, { position: "fixed", left: ex.right + 160 + "px", top: "300px", width: "160px", height: "60px", zIndex: "89" })
+          ;(a.__ngRoot || document.body).appendChild(d)
+          const r = d.getBoundingClientRect()
+          return { at: [r.left + 40, r.top + 30] as [number, number], top: document.elementFromPoint(r.left + 40, r.top + 30) === d }
+        })
+        expect(beside.top, "premise: the box beside the drawer is what the press meets").toBe(true)
+        await page.mouse.click(...beside.at); await j.advance(300)
+        await page.evaluate(() => document.getElementById("cp-beside")!.remove())
+        expect(await quiz(page), "by mouse: a click on a box beside the drawer leaves the drawer, the quiz and its progress").toEqual(kept)
+      }
+      await answer(page, j)
+      expect(await quiz(page), "the quiz goes on: the next answer counts").toEqual({ ...kept, at: 2, firstTry: 2 })
+      await j.clickByMouse(".ng-explorer-close", "the drawer's ✕")
+      await j.advance(300)
+      expect(await quiz(page), "the drawer's ✕ still cancels the quiz").toEqual({ drawer: false, quiz: false, at: -1, firstTry: -1, abandoned: 1 })
       expect(errors, "no page error").toEqual([])
     })
   })

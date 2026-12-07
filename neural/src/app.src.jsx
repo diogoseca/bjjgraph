@@ -4316,6 +4316,19 @@ class Component extends DCLogic {
   // The card's text is 283 px wide in the 360 px drawer (266 px on a phone), about what a phone always showed.
   // Pinned by e2e/journeys/practice-drawer.spec.ts (the width, the technique beside it, the Back, the 44 px answers).
   _practiceInDrawer() { return !!this._session?.practice && !this._checkpoint && !this.deck; }
+  // A DRAWER A PRESS OUTSIDE IT DOES NOT CLOSE (UXLAB #25's exception; U258 a for Master the game, and PR #513's independent
+  // reader, M1, with the orchestrator's ruling, 7 Dec 2026: "a checkpoint quiz, or a deck opened from a session, counts as
+  // 'keep the drawer': a click outside does not abandon it"). Master the game's session (whatever it shows: its corridor, a
+  // checkpoint started from it, a deck opened from it), any checkpoint, and a deck opened while a session is open
+  // (`studyFromSession`). U258 a read `_practiceInDrawer`, which is false during a checkpoint and over a deck, so a click beside
+  // such a drawer closed it, and the close cancelled the quiz (`setDeckOpen`: `_cancelCheckpoint`) or ended the session's deck
+  // (dev, whose map press never closed the drawer on a computer, kept both). THE ONE PREDICATE of every closer that a press
+  // outside the drawer reaches: the map's tap router (its close and its place branch, `attachInput` `end`), the reader's
+  // press-outside pair (reader.src.js), and a phone's strip tap (`closeDeckIfStudying`), so ON A PHONE a tap on the strip beside
+  // a checkpoint or a session's deck is consumed and leaves them, as it leaves Master the game (U258 a); dev closed the drawer
+  // there and abandoned the quiz. Their ways out are the drawer's own: its ✕, ‹ Back and Esc.
+  // Pinned by e2e/journeys/practice-map-press.spec.ts (a checkpoint, by mouse and by touch).
+  _keepDrawer() { const s = this._session; return !!(this._checkpoint || s && (s.practice || this.deck)); }
   // Does a System or Concept detail view own the Explore body right now? The SAME predicate
   // renderExplorer branches on (a live query outranks either), kept here so the chrome above
   // the list and the list itself cannot disagree about what is showing.
@@ -10749,7 +10762,8 @@ class Component extends DCLogic {
     // UXLAB #25 (owner, 2026-12-04) reversed the desktop half: a click outside the drawer now closes it at any width (`attachInput`:
     // the map's tap router and the press-outside pair). This seam stays the phone's, whose tap is consumed.
     // U258 a (owner, 2026-12-07): never during Master the game: its drawer stays and its session goes on (the tap is consumed).
-    if (this.deckOpen && this.sbOffset() === 0 && !this._practiceInDrawer()) { this.setDeckOpen(false); this._session = null; this._sessionNodes = null; this._inSession = false; }
+    // M1 (7 Dec 2026): nor during a checkpoint or a session's deck (`_keepDrawer`, the one predicate of every closer).
+    if (this.deckOpen && this.sbOffset() === 0 && !this._keepDrawer()) { this.setDeckOpen(false); this._session = null; this._sessionNodes = null; this._inSession = false; }
   }
   renderExplorer() {
     // HELD WHILE A LIST ITEM IS IN THE HAND (LISTS-R Slice 3, the lease: `_listDragStart`): it runs once when the drag ends
@@ -24976,9 +24990,11 @@ class Component extends DCLogic {
           // A press OFF the map outside the drawer is the reader's press-outside pair's (reader.src.js, `installReader`), deferred with
           // it: before the reader's install nothing lies outside the drawer to press but the map (the page, its card, hand and film
           // come with it).
-          const pane = () => !spent && this.deckShown && !this._practiceInDrawer(), bare = pane();
+          // M1 (PR #513's independent reader; the orchestrator's ruling, 7 Dec 2026): and not while the drawer keeps (`_keepDrawer`:
+          // Master the game, a checkpoint, a session's deck), where a press on a place is a press on the map, as U258-R1 has it.
+          const pane = () => !spent && this.deckShown && !this._keepDrawer(), bare = pane();
           this._updateHover(e);
-          if (this._hover?.idx >= 0 && !this._practiceInDrawer()) {
+          if (this._hover?.idx >= 0 && !this._keepDrawer()) {
             // ── TAPPING A NODE IS COMING BACK (v1.129.5) ─────────────────────────────────────
             // Owner: "sometimes when i click techniques like Float Passing … nothing happens, no
             // navigation, no url change, no new dialog … nothing but the node lighting up", and
