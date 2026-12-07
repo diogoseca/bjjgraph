@@ -1,6 +1,8 @@
 // site/allowance-edge.mjs (v1.335.0): the monthly allowance of new pages, held at the edge.
 //
-// The middleware is driven exactly as Pages drives it: a Request, an env, and `next()` standing for the rest of the chain.
+// The middleware is driven exactly as Pages drives it: a Request, an env, `next()` standing for the rest of the chain, and
+// `waitUntil` (v1.377.0), whose promises every request settles and checks (see hit()). That the production entry hands the
+// platform's own `waitUntil` through is pinned once, through withAllowance with a context built as Pages builds one.
 // The network store is a D1 stand-in over node:sqlite (tests/_fake_d1.mjs), recording every call; subrequests (the account
 // database, crawler ranges, DNS) go through a recorded stub, never the network. So "off" can be proved to make ZERO store
 // calls and ZERO subrequests, and every verdict is read from what the middleware RETURNED.
@@ -9,7 +11,10 @@
 // from the site's build), and against source/public itself whenever a build is present.
 // That the allowance is WIRED into functions/_middleware.js is pinned by tests/redirect_fallback_bundle.test.mjs, which
 // bundles the real entry. Not covered here: the Workers runtime itself and the platform's own request headers (checked on
-// the preview before the switch).
+// the preview before the switch). The runtime's cancelling of work nobody kept is MODELLED (the fakes' `end()`), not run.
+// Not a gap but a limit, by design: a note (`meter_daily`) is best effort, bounded at 300 ms, so on a slow store a note can
+// be lost after the response, `late-count-failed` included; nothing here reads `meter_daily` as a complete count, and the
+// late failure's log line is asserted instead.
 import { test, beforeEach } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync, existsSync } from "node:fs";
@@ -47,14 +52,34 @@ const json = (v, status = 200) => () => new Response(JSON.stringify(v), { status
 const ON = (over = {}) => ({ METER_HOLD: "on", METER_DB: fakeD1(), ...over });
 const verdictOf = (res) => Object.fromEntries((res.headers.get("x-bjj-allowance") || "").split(";").filter(Boolean).map((kv) => kv.trim().split("=")));
 
-// `kept`, when given, stands for the platform's `context.waitUntil`: every promise the middleware hands it lands there.
+// Every request runs as Pages runs it, with a `waitUntil`. A test that passes `kept` collects what the middleware hands the
+// platform and settles it itself (to see the response go out before a late count lands); otherwise `hit` settles it before
+// returning, and then checks ONE PROPERTY on every request this file makes: a response the store's count did not decide
+// (anything but an open, counted or over network verdict, or a network count that timed out and went on late) leaves the
+// store's count tables exactly as it found them, on time and late, and nothing the request kept rejects. `swept` counts the
+// requests checked; the file's last test fails if it is too few.
+const swept = { requests: 0, verdicts: new Set() };
+const SWEPT_FLOOR = { requests: 55, verdicts: 15 };   // measured 60 and 17 (v1.377.0): a floor, not a count
+const countedRows = (db) => db.db.prepare("SELECT name FROM sqlite_master WHERE type = 'table' AND name GLOB 'reads_*'").all()
+  .reduce((n, { name }) => n + db.db.prepare(`SELECT COUNT(*) AS n FROM ${name}`).get().n, 0);
+const decidedByTheCount = (v) => v.scope === "network" && (["open", "counted", "over"].includes(v.state) || v.reason === "store-timeout");
 async function hit(mw, p, { env, headers = {}, page, status = 200, type = "text/html; charset=utf-8", method = "GET", link, kept } = {}) {
   const request = new Request("https://site.test" + p, { method, headers: { "CF-Connecting-IP": "203.0.113.7", ...headers } });
   const extra = link ? { link } : {};
   const served = new Response(method === "HEAD" ? null : (page ?? PAGE(p.split("/").filter(Boolean).pop())), { status, headers: { "content-type": type, "cache-control": "public, max-age=300, stale-while-revalidate=3600", "x-content-type-options": "nosniff", etag: '"abc"', ...extra } });
   let nexts = 0;
-  const res = await mw({ request, env, next: async () => { nexts++; return served; }, ...(kept ? { waitUntil: (p) => { kept.push(p); } } : {}) });
-  return { res, served, nexts, verdict: verdictOf(res), body: res === served ? null : await res.text() };
+  const store = env?.METER_DB?.db ? env.METER_DB : null, before = store && countedRows(store), mine = kept || [];
+  const res = await mw({ request, env, next: async () => { nexts++; return served; }, waitUntil: (p) => { mine.push(p); } });
+  const verdict = verdictOf(res);
+  if (!kept) {
+    const settled = await Promise.allSettled(mine);
+    assert.ok(settled.every((x) => x.status === "fulfilled"), `${p}: nothing the request kept rejects`);
+    if (store && !decidedByTheCount(verdict)) {
+      assert.equal(countedRows(store), before, `${p} (${JSON.stringify(verdict)}): not counted, on time or late`);
+      swept.requests++; swept.verdicts.add(JSON.stringify([verdict.scope, verdict.state, verdict.reason]));
+    }
+  }
+  return { res, served, nexts, verdict, body: res === served ? null : await res.text() };
 }
 const page = (i) => `/Transitions/Technique-${i}`;
 // Node's AbortSignal.timeout runs on an UNREFERENCED timer: with nothing else pending, the process would end before an
@@ -280,15 +305,19 @@ test("signed in: the database decides; 401/403 are a visitor; 'not a counted pag
   assert.equal(notes(env.METER_DB)["account-config"], 1);
 });
 
-test("signed in: a database that does not answer is abandoned at 800 ms (the call is aborted), served whole and noted", { timeout: 5000 }, async (t) => {
+test("signed in: a database that does not answer in 800 ms: the page is served whole at the bound and noted; the call goes on, kept", { timeout: 5000 }, async (t) => {
   t.mock.timers.reset();   // a bound is this test's subject: the real clock (FLAKE1, the hook above)
   // this stub answers only by honouring the abort: without the signal the request never ends
   const hang = stubFetch({ [RPC]: (url, init) => new Promise((_, no) => init.signal?.addEventListener("abort", () => no(init.signal.reason))) });
   const env = ON({ SUPABASE_URL: "https://db.test", SUPABASE_ANON_KEY: "k" });
-  const t0 = Date.now();
-  const r = await awake(() => hit(makeAllowance({ fetch: hang }), page(1), { env, headers: { authorization: "Bearer tok" } }));
+  const t0 = Date.now(), kept = [];
+  const r = await awake(() => hit(makeAllowance({ fetch: hang }), page(1), { env, kept, headers: { authorization: "Bearer tok" } }));
   const took = Date.now() - t0;
-  assert.ok(took >= 700 && took < 2000, `abandoned after ${took} ms`);
+  assert.ok(took >= 700 && took < 2000, `served whole after ${took} ms`);
+  const call = hang.calls.at(-1).init.signal;
+  assert.ok(call && !call.aborted, "the call is not aborted at the bound: its late count is kept (its own abort comes at 25 s)");
+  assert.equal(kept.length, 2, "the late call and the note, handed to the platform");
+  await kept[1];   // the note; the late call itself never settles here
   assert.deepEqual([r.verdict.state, r.verdict.reason], ["unknown", "account-timeout"]);
   assert.ok(r.body.includes("HELD-BODY"));
   assert.equal(notes(env.METER_DB)["account-timeout"], 1);
@@ -356,27 +385,70 @@ test("the store failing, missing or slow: the page is served whole (fail open), 
     assert.deepEqual([r.verdict.state, r.verdict.reason], ["unknown", reason]);
     assert.ok(r.body.includes("HELD-BODY"));
   }
+  // only a timeout defers a count: a store that fails at once ends it, with no late attempt (no late note, no log line)
+  const failing = fakeD1();
+  failing.failing = /^INSERT OR IGNORE INTO reads_/;
+  const logs = [], orig = console.warn;
+  console.warn = (...a) => logs.push(a.join(" "));
+  try {
+    const r = await hit(mw, page(2), { env: ON({ METER_DB: failing }) });
+    assert.deepEqual([r.verdict.state, r.verdict.reason], ["unknown", "store-error"]);
+  } finally { console.warn = orig; }
+  assert.deepEqual(notes(failing), { "store-error": 1 });
+  assert.deepEqual(logs, []);
+  // a store that never answers: its late count is kept (`kept`), never settled here
   const slow = { prepare: () => ({ bind() { return this; }, first: () => new Promise(() => {}), run: () => new Promise(() => {}), all: () => new Promise(() => {}) }), batch: () => new Promise(() => {}) };
-  const t0 = Date.now(), r = await hit(mw, page(1), { env: ON({ METER_DB: slow }) });
+  const t0 = Date.now(), r = await hit(mw, page(1), { env: ON({ METER_DB: slow }), kept: [] });
   assert.deepEqual([r.verdict.state, r.verdict.reason], ["unknown", "store-timeout"]);
   const took = Date.now() - t0;
   assert.ok(took >= 250, `the store is given its 300 ms before the page goes whole (${took} ms)`);
   assert.ok(took < 1000, `the store's budget, and the note's, are short (${took} ms)`);
 });
 
-// A SLOW STORE STILL COUNTS THE PAGE (v1.377.0). The platform is played in full: `kept` is its `waitUntil`, and `finish`
-// is the request ending once the response is out and all it kept has settled. From then on the fake store refuses every
-// statement, as the runtime may cancel work nobody kept alive, so a late write that was not kept never lands here either.
-// Each test fills its store on the frozen clock (FLAKE1, the hook above) and only then takes the real clock back.
+// A SLOW STORE OR DATABASE STILL COUNTS THE PAGE (v1.377.0). The platform is played in full: `kept` is its `waitUntil`, and
+// `finish` is the request ending once the response is out and all it kept has settled. From then on the fake store (and
+// the fake account database) refuse every statement or call, as the runtime may cancel work nobody kept alive, so a late
+// write that was not kept never lands here either. Each test fills its store on the frozen clock (FLAKE1, the hook above)
+// and only then takes the real clock back.
 const READS = () => "reads_" + new Date().toISOString().slice(0, 7).replace("-", "");
 const rowsOf = (db) => db.db.prepare(`SELECT COUNT(*) AS n FROM ${READS()}`).get().n;
 const insertsOf = (db) => db.calls.filter((c) => /^INSERT OR IGNORE INTO reads_/.test(c)).length;
-async function finish(db, kept) {
+const verdictReadsOf = (db) => db.calls.filter((c) => /^SELECT COUNT\(\*\) AS n, COALESCE/.test(c)).length;
+async function finish(kept, ...stores) {
   const settled = await Promise.allSettled(kept);
-  db.end();
+  for (const s of stores) s.end();
   return settled;
 }
 const nextRequest = (db) => { db.ended = false; db.latency = 0; db.failing = null; };
+const tablesOf = (db) => db.db.prepare("SELECT name FROM sqlite_master WHERE type = 'table' AND name GLOB 'reads_*' ORDER BY name").all().map((t) => t.name);
+const realSetTimeout = setTimeout, realClearTimeout = clearTimeout;   // taken at load, before the hook freezes the clock
+// The account's database for the late tests: it holds pages per reader, answers after `latency` ms on the real clock,
+// honours the call's abort, and after `end()` refuses to count (the platform cancelled the call). One call, one count, as
+// open_page counts.
+function fakeAccounts() {
+  const me = { latency: 0, ended: false, calls: 0, failWith: 0, pages: new Map() };
+  me.fetch = stubFetch({ [RPC]: async (url, init) => {
+    me.calls++;
+    if (me.latency) {
+      await new Promise((ok, no) => {
+        const t = realSetTimeout(ok, me.latency);
+        init.signal?.addEventListener("abort", () => { realClearTimeout(t); no(init.signal.reason); });
+      });
+    }
+    if (me.ended) throw new Error("the request has ended");
+    if (me.failWith) return json({ message: "upstream" }, me.failWith)();
+    const who = init.headers.authorization, site = siteOf(JSON.parse(init.body).page);
+    const mine = me.pages.get(who) ?? new Set();
+    me.pages.set(who, mine);
+    const fresh = !mine.has(site);
+    mine.add(site);
+    return json({ state: fresh ? "open" : "counted", used: mine.size, limit: 100 })();
+  } });
+  me.end = () => { me.ended = true; };
+  me.count = (who = "Bearer tok") => me.pages.get(who)?.size ?? 0;
+  return me;
+}
+const captureWarn = () => { const logs = [], orig = console.warn; console.warn = (...a) => logs.push(a.join(" ")); return { logs, restore: () => { console.warn = orig; } }; };
 
 test("a slow store still counts the page: served whole at once, and the count lands afterwards, kept alive by waitUntil", { timeout: 10000 }, async (t) => {
   const db = fakeD1(), env = ON({ METER_DB: db }), mw = makeAllowance({ fetch: stubFetch() });
@@ -384,20 +456,40 @@ test("a slow store still counts the page: served whole at once, and the count la
   assert.equal(rowsOf(db), 5, "the store holds this connection's 5 pages");
   t.mock.timers.reset();   // the store's bound is this test's subject: the real clock from here
   db.latency = 1000;       // every statement now takes a second: the count's insert alone outlasts the 300 ms bound
-  const before = insertsOf(db), kept = [];
+  const before = insertsOf(db), reads = verdictReadsOf(db), kept = [];
   const t0 = Date.now(), r = await hit(mw, page(6), { env, kept });
   const took = Date.now() - t0;
   assert.deepEqual([r.verdict.state, r.verdict.reason], ["unknown", "store-timeout"]);
   assert.ok(r.body.includes("HELD-BODY"), "served whole");
   assert.ok(took >= 250 && took < 900, `served at the store's bound, not after the store (${took} ms)`);
   assert.equal(rowsOf(db), 5, "not counted yet when the page went out");
-  const settled = await finish(db, kept);
+  const settled = await finish(kept, db);
   assert.ok(settled.every((s) => s.status === "fulfilled"), "nothing the request kept rejects");
   assert.equal(rowsOf(db), 6, "the count landed after the response");
   assert.equal(insertsOf(db) - before, 1, "one insert: the late count is the same count, not a second one");
+  assert.equal(verdictReadsOf(db) - reads, 0, "a late count skips the verdict's read: nobody would use it");
   nextRequest(db);
   const again = await hit(mw, page(6), { env });
   assert.deepEqual([again.verdict.state, again.verdict.used], ["counted", "6"], "the page is this connection's from now on");
+});
+
+test("the production entry hands the platform's waitUntil through: a slow store's late count is kept and lands", { timeout: 10000 }, async (t) => {
+  const db = fakeD1(), env = ON({ METER_DB: db });
+  const site = async () => new Response(PAGE("Technique"), { headers: { "content-type": "text/html; charset=utf-8" } });
+  const onRequest = withAllowance(site, { fetch: stubFetch() });
+  // a context built as the Pages runtime builds one: a plain object, its waitUntil bound to the worker's own context
+  const kept = [], worker = { kept, waitUntil(p) { this.kept.push(p); } };
+  const pagesContext = (p) => ({ request: new Request("https://site.test" + p, { headers: { "CF-Connecting-IP": "203.0.113.7" } }), env,
+    params: {}, data: {}, functionPath: p, next: site, waitUntil: worker.waitUntil.bind(worker), passThroughOnException: () => {} });
+  assert.equal(verdictOf(await onRequest(pagesContext(page(1)))).state, "open", "on time, on the frozen clock");
+  await Promise.all(kept);
+  t.mock.timers.reset();   // the real clock from here
+  db.latency = 1000;
+  const res = await onRequest(pagesContext(page(2)));
+  assert.deepEqual([verdictOf(res).state, verdictOf(res).reason], ["unknown", "store-timeout"]);
+  assert.equal(rowsOf(db), 1, "not counted yet when the page went out");
+  await finish(kept, db);
+  assert.equal(rowsOf(db), 2, "the count reached the platform through the entry, and landed");
 });
 
 test("one count per page whichever way the store answers: on time nothing is written after the verdict; late, never past the limit", { timeout: 10000 }, async (t) => {
@@ -406,7 +498,7 @@ test("one count per page whichever way the store answers: on time nothing is wri
   let kept = [], before = insertsOf(db);
   const fast = await hit(mw, page(1), { env, kept });
   assert.deepEqual([fast.verdict.state, fast.verdict.used], ["open", "1"]);
-  await finish(db, kept);
+  await finish(kept, db);
   assert.deepEqual([insertsOf(db) - before, rowsOf(db), db.refused], [1, 1, 0], "one insert, one row, nothing left pending");
   nextRequest(db);
   for (let i = 2; i <= 90; i++) await hit(mw, page(i), { env });
@@ -417,7 +509,7 @@ test("one count per page whichever way the store answers: on time nothing is wri
   kept = []; before = insertsOf(db);
   const late = await hit(mw, page(91), { env, kept });
   assert.deepEqual([late.verdict.state, late.verdict.reason], ["unknown", "store-timeout"]);
-  await finish(db, kept);
+  await finish(kept, db);
   assert.deepEqual([insertsOf(db) - before, rowsOf(db)], [1, 90], "the late count is the same conditional insert: never past the limit");
   nextRequest(db);
   assert.equal((await hit(mw, page(91), { env })).verdict.state, "over", "and it is not this connection's page afterwards");
@@ -429,60 +521,93 @@ test("a late count that fails is logged with its reason only and noted; the read
   t.mock.timers.reset();   // the real clock from here
   db.latency = (sql) => (/^INSERT OR IGNORE INTO reads_/.test(sql) ? 600 : 0);   // only the count's write is slow, and it fails
   db.failing = /^INSERT OR IGNORE INTO reads_/;
-  const logs = [], orig = { log: console.log, warn: console.warn, error: console.error };
-  for (const k of Object.keys(orig)) console[k] = (...a) => logs.push(a.join(" "));
+  const warn = captureWarn(), kept = [];
   let r, settled;
-  const kept = [];
   try {
     r = await hit(mw, page(4), { env, kept, headers: { "CF-Connecting-IP": "198.51.100.44" } });
-    settled = await finish(db, kept);
-  } finally { Object.assign(console, orig); }
+    settled = await finish(kept, db);
+  } finally { warn.restore(); }
   assert.deepEqual([r.verdict.state, r.verdict.reason], ["unknown", "store-timeout"]);
   assert.ok(r.body.includes("HELD-BODY"), "served whole");
   assert.ok(settled.every((s) => s.status === "fulfilled"), "the failure is never thrown, not even to the platform");
-  assert.deepEqual(logs, ["[allowance] a late count did not land: D1_ERROR: the store failed"]);
-  for (const needle of ["198.51.100", "Technique-4"]) assert.ok(!logs.join("\n").includes(needle), `${needle} is not in the log line`);
+  assert.deepEqual(warn.logs, ["[allowance] a late count did not land: D1_ERROR: the store failed"]);
+  for (const needle of ["198.51.100", "Technique-4"]) assert.ok(!warn.logs.join("\n").includes(needle), `${needle} is not in the log line`);
   assert.equal(notes(db)["late-count-failed"], 1);
   assert.equal(rowsOf(db), 3, "nothing was counted");
 });
 
-test("nothing that is not counted today gains a count: none of these reaches the store's count, on time or late", async () => {
-  const google = { "https://developers.google.com/": json({ prefixes: [{ ipv4Prefix: "66.249.64.0/27" }] }) };
-  const account = (answer) => ({ [RPC]: answer });
-  const signedIn = { SUPABASE_URL: "https://db.test", SUPABASE_ANON_KEY: "k" };
-  const cases = [
-    ["switched off", { env: { METER_HOLD: "off" } }],
-    ["HEAD", { method: "HEAD" }],
-    ["not an article", { path: "/Principles/Alignment" }],
-    ["an address that does not decode", { path: "/Transitions/%E0%A4%A" }],
-    ["no such page", { status: 404 }],
-    ["not HTML", { type: "text/markdown; charset=utf-8" }],
-    ["a prefetch", { headers: { "sec-purpose": "prefetch" } }],
-    ["a verified crawler", { routes: google, headers: { "user-agent": "Googlebot/2.1", "CF-Connecting-IP": "66.249.64.5" } }],
-    ["a crawler whose ranges cannot be read", { routes: { "https://www.bing.com/": json({}, 503) }, headers: { "user-agent": "bingbot/2.0" } }],
-    ...["answered", "landing", "opened"].map((c) => [`the app's '${c}'`, { headers: { "x-bjj-free": c } }]),
-    ["signed in: the account's count", { env: signedIn, routes: account(json({ state: "open", used: 1, limit: 100 })), headers: { authorization: "Bearer tok" } }],
-    ["signed in: not a counted page", { env: signedIn, routes: account(pgError("22023", "open_page: not a counted page", 400)), headers: { authorization: "Bearer tok" } }],
-    ["signed in: the account fails", { env: signedIn, routes: account(json({ message: "upstream" }, 500)), headers: { authorization: "Bearer tok" } }],
-    ["the device's own count is spent", { headers: { "x-bjj-device": "used=30" } }],
-    ["no address", { headers: { "CF-Connecting-IP": "" } }],
-    ["no store", { env: { METER_DB: undefined } }],
-  ];
-  for (const [label, c] of cases) {
-    const db = fakeD1(), kept = [];
-    const env = { ...ON({ METER_DB: db }), ...c.env };
-    const r = await hit(makeAllowance({ fetch: stubFetch(c.routes) }), c.path || page(1), { env, kept, headers: c.headers, method: c.method, status: c.status, type: c.type });
-    const settled = await finish(db, kept);
-    assert.ok(settled.every((s) => s.status === "fulfilled"), label);
-    assert.equal(insertsOf(db), 0, `${label}: no count, on time or late`);
-    assert.ok(!db.calls.some((s) => /reads_/.test(s)), `${label}: the count's table is never touched`);
-    assert.ok(r.verdict.scope !== "network" || !["open", "counted"].includes(r.verdict.state), `${label}: not counted on the network`);
-  }
-  // the control: the same request with none of the above is counted, once
-  const db = fakeD1(), kept = [];
-  const r = await hit(makeAllowance({ fetch: stubFetch() }), page(1), { env: ON({ METER_DB: db }), kept });
-  await finish(db, kept);
-  assert.deepEqual([r.verdict.state, insertsOf(db), rowsOf(db)], ["open", 1, 1]);
+test("a count kept past the month's end mints nothing and creates nothing once the next month's first request has rolled over", { timeout: 10000 }, async (t) => {
+  const iso1 = await import("../site/allowance-edge.mjs?isolate=late-dec"), iso2 = await import("../site/allowance-edge.mjs?isolate=late-jan");
+  const db = fakeD1(), env = ON({ METER_DB: db });
+  const dec = new Date(Date.UTC(2026, 11, 31, 23, 59, 59, 900)), jan = new Date(Date.UTC(2027, 0, 1, 0, 0, 0, 100));
+  t.mock.timers.reset();   // the real clock: the December count must outlast its bound
+  // a cold isolate's December request: its third statement, the first after its newest-month check, waits 800 ms
+  let n = 0;
+  db.latency = () => (++n === 3 ? 800 : 0);
+  const warn = captureWarn(), kept = [];
+  let december, january;
+  try {
+    december = await hit(iso1.makeAllowance({ fetch: stubFetch(), now: () => dec }), page(1), { env, kept });
+    // meanwhile January's first request, on another isolate, rolls the store over
+    january = await hit(iso2.makeAllowance({ fetch: stubFetch(), now: () => jan }), page(2), { env });
+    await finish(kept, db);
+  } finally { warn.restore(); }
+  assert.deepEqual([december.verdict.state, december.verdict.reason], ["unknown", "store-timeout"], "December's page went out whole");
+  assert.deepEqual([january.verdict.state, january.verdict.used], ["open", "1"]);
+  assert.deepEqual(tablesOf(db), ["reads_202701"], "no December table is created again");
+  assert.deepEqual(db.db.prepare("SELECT month FROM salts").all().map((r) => r.month), ["2027-01"], "no December salt is minted again");
+  assert.deepEqual(warn.logs, ["[allowance] a late count did not land: store-late-month"]);
+  assert.equal(notes(db)["late-count-failed"], 1);
+});
+
+test("a slow database still counts the signed-in reader's page: served whole at its bound, the count lands afterwards, one call", { timeout: 10000 }, async (t) => {
+  const acc = fakeAccounts(), env = ON({ SUPABASE_URL: "https://db.test", SUPABASE_ANON_KEY: "k" }), mw = makeAllowance({ fetch: acc.fetch });
+  const signedIn = { authorization: "Bearer tok" };
+  for (let i = 1; i <= 5; i++) assert.equal((await hit(mw, page(i), { env, headers: signedIn })).verdict.state, "open");
+  assert.equal(acc.count(), 5, "the database holds this reader's 5 pages");
+  t.mock.timers.reset();   // the database's bound is this test's subject: the real clock from here
+  acc.latency = 1500;
+  const calls = acc.calls, kept = [];
+  const t0 = Date.now(), r = await hit(mw, page(6), { env, kept, headers: signedIn });
+  const took = Date.now() - t0;
+  assert.deepEqual([r.verdict.state, r.verdict.scope, r.verdict.reason], ["unknown", "account", "account-timeout"]);
+  assert.ok(r.body.includes("HELD-BODY"), "served whole");
+  assert.ok(took >= 700 && took < 1400, `served at the database's bound, not after it (${took} ms)`);
+  assert.equal(acc.count(), 5, "not counted yet when the page went out");
+  const settled = await finish(kept, acc, env.METER_DB);
+  assert.ok(settled.every((s) => s.status === "fulfilled"), "nothing the request kept rejects");
+  assert.equal(acc.count(), 6, "the database counted the page after the response");
+  assert.equal(acc.calls - calls, 1, "one call: the late count is the same call, not a second one");
+  assert.equal(env.METER_DB.db.prepare("SELECT COUNT(*) AS n FROM sqlite_master WHERE name GLOB 'reads_*'").get().n, 0, "never counted on the network too");
+  acc.ended = false; acc.latency = 0;
+  const again = await hit(mw, page(6), { env, headers: signedIn });
+  assert.deepEqual([again.verdict.state, again.verdict.used], ["counted", "6"], "the page is this reader's from now on");
+});
+
+test("signed in, one call whichever way the database answers: on time nothing more is asked; a late failure is logged and noted, never thrown", { timeout: 10000 }, async (t) => {
+  const acc = fakeAccounts(), env = ON({ SUPABASE_URL: "https://db.test", SUPABASE_ANON_KEY: "k" }), mw = makeAllowance({ fetch: acc.fetch });
+  const signedIn = { authorization: "Bearer tok", "CF-Connecting-IP": "198.51.100.45" };
+  let kept = [];
+  const fast = await hit(mw, page(1), { env, kept, headers: signedIn });
+  assert.deepEqual([fast.verdict.state, fast.verdict.scope], ["open", "account"]);
+  await finish(kept);
+  assert.deepEqual([acc.calls, acc.count()], [1, 1], "on time: one call, nothing asked after the verdict");
+  t.mock.timers.reset();   // the real clock from here
+  acc.latency = 1200; acc.failWith = 500;
+  const warn = captureWarn();
+  kept = [];
+  let r, settled;
+  try {
+    r = await hit(mw, page(2), { env, kept, headers: signedIn });
+    settled = await finish(kept, acc);
+  } finally { warn.restore(); }
+  assert.deepEqual([r.verdict.state, r.verdict.reason], ["unknown", "account-timeout"]);
+  assert.ok(r.body.includes("HELD-BODY"), "served whole");
+  assert.ok(settled.every((s) => s.status === "fulfilled"), "the failure is never thrown, not even to the platform");
+  assert.deepEqual(warn.logs, ["[allowance] a late count did not land: account-500"]);
+  for (const needle of ["198.51.100", "Technique-2", "tok"]) assert.ok(!warn.logs.join("\n").includes(needle), `${needle} is not in the log line`);
+  assert.equal(notes(env.METER_DB)["late-count-failed"], 1);
+  assert.deepEqual([acc.calls, acc.count()], [2, 1], "one call, and nothing counted");
 });
 
 test("the address is never stored and never logged; the network is the IPv4 address or the IPv6 /64", async () => {
@@ -532,6 +657,7 @@ test("a new month drops only EARLIER months: a late request dated the old month 
   // a cold isolate finishes a request whose clock was read in December
   const lateOne = await hit(via(iso2, dec), page(60), { env });
   assert.deepEqual([lateOne.verdict.state, lateOne.verdict.reason], ["unknown", "store-late-month"]);
+  assert.equal(notes(env.METER_DB)["late-count-failed"], undefined, "a refusal at once is not deferred");
   const tables = env.METER_DB.db.prepare("SELECT name FROM sqlite_master WHERE type='table' AND name GLOB 'reads_*' ORDER BY name").all().map((t) => t.name);
   assert.deepEqual(tables, ["reads_202701"], "December's table went at the rollover, January's stays");
   assert.deepEqual(env.METER_DB.db.prepare("SELECT month FROM salts").all().map((r) => r.month), ["2027-01"]);
@@ -631,3 +757,9 @@ for (const [name, p, load, quotes] of realPages) {
     assert.deepEqual(f.headings.filter((t) => !all.includes(t)), [], "a whole page keeps its headings");
   });
 }
+
+test("the no-count property ran on this file's requests: every one the store's count did not decide was checked, on time and late", () => {
+  // hit() checks it on each request; a file that stopped sending them, or a property that stopped running, fails here
+  assert.ok(swept.requests >= SWEPT_FLOOR.requests && swept.verdicts.size >= SWEPT_FLOOR.verdicts,
+    `${swept.requests} requests of ${swept.verdicts.size} kinds checked`);
+});
