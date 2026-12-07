@@ -24641,9 +24641,9 @@ test red under load and green alone).
 origin/dev v1.363.0 (a merge, no rebase); renumbered from v1.358.0, whose number dev's EXPO1 took.
 - **U258 a (Master the game keeps its drawer).** During Master the game a press on the bare map leaves the drawer and its
   session, by dev's own predicate (`_practiceInDrawer`). The map's tap router closes the drawer only when that predicate is
-  false AFTER the press, so a press on a place, which ends the session (`stageRollAt`), still closes it (early-presses.spec.ts
-  unchanged); on a phone the strip's tap stays the drawer's, consumed, and `closeDeckIfStudying` no longer closes it during
-  Master the game. This answers the open question the first round left (its pane-law restatement, "no exception for practice",
+  false (read after the press); a press on a place is a press on the map too, since U258-R1 below (this round's first cut let
+  it go on to the place, whose roll ended the session, and so shut the drawer); on a phone the strip's tap stays the drawer's,
+  consumed, and `closeDeckIfStudying` no longer closes it during Master the game. This answers the open question the first round left (its pane-law restatement, "no exception for practice",
   is withdrawn: the drawer opened again after such a press is Master the game, not its home).
 - **U259 a (the bare map's first click closes only the drawer).** With the drawer and a page open on a computer, the first click
   on the bare map closes the drawer and does nothing else; a second closes the page (BGCLOSE). With the drawer shut the first
@@ -24654,9 +24654,10 @@ origin/dev v1.363.0 (a merge, no rebase); renumbered from v1.358.0, whose number
   rows answer 5px past the list's ends (the index's 5px foot keeps the last one inside it, so no overflow and no fade).
 - **U261 a (a phone's name: 22.5px where it fits).** `nameFontPx(n)` is the node's on a phone: 22.5px (`NG_NAME_FIT`) where
   `_labelWidthPx` at 22.5 fits the room the phone's framing leaves it (the screen less `NG_LABEL_LEFT_MIN`, the pair's wider orb
-  drawn twice at the roll's zoom as `rollCamTarget` draws it, the 11px gap and the 12px edge), else 18. Every draw site and
-  `_labelWidthPx` pass their node. Measured on this build, every place's name: 2,578 at 22.5 and 284 at 18 at 390px; 2,094 and
-  768 at 320px. A computer's stays 30px.
+  at the roll's zoom: its focus mark to its middle as `rollCamTarget` holds it and, since U261-R1 below, its widest ring past it;
+  the 11px gap and the 12px edge), else 18. Every draw site and `_labelWidthPx` pass their node. Measured on this build, every
+  place's name: 2,578 at 22.5 and 284 at 18 at 390px; 2,094 and 768 at 320px (after U261-R1: 2,548 and 314; 2,044 and 818). A
+  computer's stays 30px.
 - **The trim (the share: eager at most +150 B gzip, deferred at most +2,000 B raw, over dev v1.363.0).** On the merge the branch
   stood at +679 B eager and +1,393 B deferred. Each move measured: the press-outside pair left the app for reader.js (installed
   with the first page; before it nothing outside the drawer can be pressed but the map, probed at 1440x900 on arrival: no
@@ -24700,3 +24701,53 @@ origin/dev v1.363.0 (a merge, no rebase); renumbered from v1.358.0, whose number
   response (a throwaway copy of the test routing it; on its own build the claim's premise had failed first: a computer's arrival
   opens the drawer, and the test now shuts it by its ✕) ("1440x900: the legend is away while the cue is in its corner"). The
   unit: the fit's orb term without the partner ("a name 1px past its room").
+
+**The reader's two findings (v1.366.0, 7 Dec 2026; U258-R1 and U261-R1).** An independent reader of this round found two of the
+answers built short; both are fixed here, each with the test that would have caught it.
+- **U258-R1 (a press on a place during Master the game).** The first cut built U258 a for the bare map only: on a computer one
+  click on a PLACE beside Master the game's drawer went on to that place (`stageRollAt`), whose roll ended the session
+  (`rollFromPosition`, as on dev) and so, read after the press, shut the drawer too: the card, its session and the drawer went in
+  one click and the place's page opened (the reader, at 1440x900: Backstep from Reverse Half). His words have no exception for a
+  place ("a click on the map leaves the sidebar and its card alone; the card folds only from the dimmed sidebar, its head or the
+  slab"), so during Master the game the router reads a press on a place as a press on the map (`attachInput`'s `end`: the node
+  branch asks `_practiceInDrawer`), which does what the bare map does beside the session (`_tapBackground`: the page closing, the
+  session kept), as during a roll a press on a node leaves it the way the bare map does (ESC2). Nothing is staged, the place is
+  not selected and its page does not open; it opens once the card is folded. A phone's press there is the strip's, consumed at
+  pointerdown, as before. REVERSED, with its reason in the spec: early-presses.spec.ts's map test (REFSEARCH-R1's settling (b): a
+  press on a node ended a kept or late session and staged a roll there; UXLAB #25 had added the panel's close) now reads that the
+  press leaves a kept session exactly as it leaves a late one: nothing staged, the session, its view and the drawer kept.
+- **U261-R1 (a name near the bound).** `nameFontPx(n)` counted the orb's focus mark (x1.28, `rollCamTarget`'s `rDrawn`) on both
+  sides of the orb, but the label starts past whatever ring the orb wears (`halfW`, `_nodeHalfW`: x2.4 for a dealt move, x2.7 for a
+  page's or a list's light, x3 for a session's ring). On a technique's page a phone deals the hand, which rings the technique
+  x2.4, so its label started 3.9px past the room the rule gave it (measured at 390: label at x 73.7 against the rule's 69.8), and
+  names the rule passed by under 4px were drawn at 22.5 and cut: "High Guard to Rubber Gu…" (0.7px to spare by the rule) and
+  "Russian Lasso to De La R…", where 18 holds each whole. The reader's other case (Straight Ankle Lock, its label 33px right of
+  the rule's assumption) is a framing that CENTRES the orb and its label, which fits by construction. Now the room counts the focus
+  mark to the orb's middle and the WIDEST ring past it (x3; 1.28 + 3 = 4.28 radii, 1.712 at the roll's node scale of 0.4), so a
+  name is 22.5 only where it fits whatever its orb wears. NOT decided from each frame's room, as the reader suggested: that room
+  moves with the camera through every flight and arrival, and with every ring dealt or lifted, so a name near the bound would
+  change size in mid-flight or as its hand is dealt; the rule's room is the framing's at rest, which the probe matched to the
+  draw's to the tenth of a pixel (orb at 50 + rDrawn, label at the orb plus its x2.4 ring plus 11). Every place's name after it:
+  2,548 at 22.5px and 314 at 18 at 390 (30 moved to 18); 2,044 and 818 at 320 (50 moved). A computer's stays 30px.
+- **Specs.** practice-map-press.spec.ts: a new test by mouse at 1440x900, a press on a place beside Master the game's drawer (the
+  map names the place under the pointer first): the drawer, its view and its session stay, no roll staged, the place not selected,
+  its page not opened. phone-name-fit.spec.ts: a new test at 390, the two names the reader found cut, drawn whole at 18px, and the
+  four technique names the rule draws at 22.5 with the widest names (read from the app's own rule and width over the whole
+  corpus), each on its page with its hand dealt, drawn at 22.5, whole, ending on the screen (clean: "50-50 Guard to Outside
+  Ashi" and "X-Guard Technical Stand Up", both seats, ending at 369.7 to 375.1 of 378). tests/neural_type_scale.test.mjs: the
+  rule's room with the widest ring. early-presses.spec.ts: the map test restated (above).
+- **Mutants (each alone, on the served bundle built with it, the source put back and rebuilt after; red against the clean green
+  runs).** The router's place branch without `_practiceInDrawer` → practice-map-press.spec.ts red at "a press on a place: the
+  drawer stays, on Master the game, the session is the one that was open, nothing staged, the place not opened". The rule's first
+  cut (1.024 for 1.712) → phone-name-fit.spec.ts red at "390px: High Guard to Rubber Guard is drawn at 18px"; with the two named
+  cases taken out of a throwaway copy, the widest names alone → red at "390px: Russian Lasso to De La R… is drawn whole", so the
+  sweep would have caught it without knowing the cases. The unit: the first cut's constant → red at "a name 1px past its room".
+- **The figures (check_payload_budget.py on a clean dev:neural:app build, stale worker cores removed first; payload-first-hand.spec.ts
+  at one worker).** Eager 399,336 B gzip (dev v1.363.0: 399,196 B; +140 B of the 150: the place branch's predicate and the rule's
+  new constant cost +14 B on 399,334 B, and folding `nodeK`'s floor into the constant gave back 12); deferred 592,460 B raw, as
+  before (+1,999 B of the 2,000; neither fix touches reader.js or reading.css, so the ceiling stays); first hand 451,904 B gzip,
+  core 418,855 B (dev: 451,789 and 418,740; +115 each, under the step cap).
+- **Stored keys.** None read, written or changed by these fixes (the branch's one, `bjj_save_lines`, is as above).
+- **Runs.** 27 specs that read the map's press, the drawer or the label (the round's 25, practice-card-first and master-cloze):
+  346 passed, 1 skipped, 0 failed; `npm run test:units` 2,167 of 2,167; `@curated` 63 of 64, the one red the copied site build's
+  stale 1.357.0 stamp in /postscript.js (bundle-version.spec.ts, as before: `npm run build` is not run here).

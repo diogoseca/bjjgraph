@@ -712,7 +712,8 @@ the free width; game-control overlap paints beneath the pane. Phones retain the 
 retains its two columns. Closing restores the layout without resetting the card or reading position.
 
 **Pane law: the pane is manual-only.** Nothing in the roll loop opens or closes it; a click off it does (#25; on the bare map only that, U259;
-not in Master the game, U258). **Open = the game stops. Close = it resumes, only if the pane stopped it**: one latch
+not in Master the game, U258, where a press on a place is a press on the map: it opens nothing, and the card, its session and the
+drawer stay). **Open = the game stops. Close = it resumes, only if the pane stopped it**: one latch
 (`_paneAutoPaused`) in `applyDeckVisibility`, not `setDeckOpen`: study entry points set `deckOpen`. A hand-paused roll stays paused.
 Closing Settings through its backdrop keeps the pause while the drawer is open, including during a catch.
 The catch-time drawer icon also owns its wheel input, so scrolling over it cannot zoom the map.
@@ -722,7 +723,7 @@ still-open pane or replay. Reading holds play until a move or landing-card answe
 
 On a phone the pane is an 88vw drawer and **is** the screen, so closing it is how you see the
 graph: a list focus survives it, and during a replay it hands the clock to the film. The name in
-focus: 22.5px if it fits, else 18 (U261).
+focus: 22.5px if it fits, else 18 (U261): the room is the phone's framing at the roll's zoom, the orb's widest ring counted.
 
 **A left swipe closes the drawer** (v1.242.0). The tab pager (v1.147.0, v1.151.1) went with the
 tabs; a horizontal-dominant touch drag toward the left edge closes the drawer instead, a vertical drag
