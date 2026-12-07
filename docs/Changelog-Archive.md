@@ -24611,9 +24611,10 @@ folders removed first:
 | first hand, gzip (`payload-first-hand`) | 452,873 | 444,960 | −7,913 |
 | first hand, core (the delta basis) | 418,740 | 411,890 | −6,850 |
 
-(dev's first-hand figures are from its own deploy run, 47847440534; this branch's from the journey run here, whose
-shell files and postscript.js come from an older local Quartz build: the gzip total's extra −1,063 B is that
-postscript, outside the core. The core's −6,850 B is this branch's: dev's neural.js, rebuilt byte for byte from its
+(dev's first-hand figures are from its own deploy run, 47847440534; this branch's from the journey run here and,
+byte for byte the same, from the PR's own CI run 47905574113. The gzip total's extra −1,063 B is postscript.js,
+outside the core: a deploy build carries the analytics key and its loader (79,594 B raw on dev's deploy), a PR or
+local build does not (77,140 B). The core's −6,850 B is this branch's: dev's neural.js, rebuilt byte for byte from its
 own entry, and dev's graph-data.json, rebuilt byte for byte by writing the runs back as pairs, gzip at the journey's
 own level to −2,266 B and −4,452 B against this branch's, and neural.css's −130 B makes −6,848 B.)
 
