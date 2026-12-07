@@ -690,7 +690,8 @@ order: Search, **Explore** (an expandable list: Positions, Transitions, Submissi
 Principles, Learning — the category folds below), **Master the game** (U60 b: no Train header; the Path row left in
 v1.287.0), **Your lists**, **Last rolls**, and the **badge** at the foot, which shows today ("Today: 12
 of 20 cards · 2 rolls"; the day's rolls persist as `rollDays`) before it is opened and opens a short menu (Settings,
-Feedback, sign in/out; Terms · Privacy · GitHub small). Master the game opens its first card at once. A card or a settled hover is the map's one look (`_lookAt`). Last rolls: the roll history.
+Feedback, sign in/out; Terms · Privacy · GitHub small). A card or a settled hover is the map's one look (`_lookAt`).
+Last rolls: the roll history.
 The view ids are `explore` · `history`; a request for `challenges` (or `collection`) opens Master the game
 (`openCorridor`), and a stored `challenges` lands on the list, not written back. A lit page fades the rest of the
 map to 20%, easing on the wall clock. The icon stays reachable during a catch (U16 b, U66 a);
@@ -860,7 +861,9 @@ first, and says so. “Keep practising” deals the next round into
 the session, past the goal too; “More new cards” and a Path lesson add new ones at the player's press. A shared
 question is one obligation.
 
-Practice is a card over the dimmed sidebar (v1.360.0): Show, then › grades; Space after Show hides (not had); ← → page.
+Master the game is a card over the dimmed sidebar, open at once, one size on a screen (v1.360.0, v1.368.0): an empty
+`aria-busy` frame until its first ask (3 s at most); Show, then › grades; Space after Show hides (not had); ← → page.
+The dimmed part, the ✕ and the goal slab (`[data-goal-slab]`) fold it.
 “Session details & queue” keeps reviewed counts, blocked debt, day notices, reasons, comparison controls
 and loading/retry states. Planner arrival appends even after a reveal or grade; it never replaces
 an engaged card or an in-flight press. Opening asks for the planner. Comparison

@@ -454,6 +454,8 @@ tried.**
   **reversed v1.360.0** (the owner's lab #38, #65, #71): a card over the dimmed sidebar, the
   head keeps its logo. PUX1's ≡ and its peek (#43, #55), L2's bars, "Had it?", Done and Undo
   (#50, #52, #76) and L2 item 12's ↑ ↓ (#61) went with it.
+- **The cloze confirm's Undo and the push's hold for it** (L2, L2-R1, v1.292.0) — **deleted v1.368.0** (the trim, U264 a):
+  the card had offered no Undo since v1.360.0, so `_ungradeMoves`, `unjournal`, `journalMark` and `_undoHold` had no caller.
 
 ### Alternatives that were built or measured, and rejected — do not re-propose
 
@@ -24528,7 +24530,11 @@ rulesets). Info 4 (older than CAP1): a throw in the capstone's own `rollFromPosi
 ordinary roll cannot end as the capstone and write. content-capstone.spec.ts: two CAP1 tests; L1 (CAP1's null) red at the
 first only, I4 (no catch) red at the second only, its write shown (attempts.white 2 -> 3).
 
-## v1.360.0 — Master the game is a card laid over the sidebar: Show, then ›; the page follows the card (the owner's design lab, 3–4 Dec 2026, patches #38–#82)
+## v1.368.0 — Master the game is a card laid over the sidebar: Show, then ›; the page follows the card (the owner's design lab, 3–4 Dec 2026, patches #38–#82); an empty frame before its first card, the ✕ folds it, and the trim
+
+**Its version.** Built as v1.360.0 and merged as v1.368.0 (after the reader, v1.366.0, and the belt branch, v1.367.0, on dev
+v1.363.0, merged in, never rebased). Every "v1.360.0" in the code, the specs and the paragraphs below is this entry's first
+part; the section "v1.368.0" at its end is the second.
 
 **His words.** "translate these changes into actual worktree implementation to PR into dev", then "make these effects actually
 work, not just mock data". The lab's patches (an old build, v1.303.0, with injected CSS/HTML/JS) are the visual spec; this
@@ -24592,3 +24598,68 @@ practice-order's "warms up in slices" (50 ms bound at 4× CPU) is red at 64 to 9
 same hour (77 ms, load average 9 to 10). `npm run ci:validate`: 27 of 29 steps; the two reds are actionlint, which is not
 installed on this seat. Eager gzip 399,267 B (dev 398,693, +574); deferred raw 590,936 B (+1,051, all gameplan.js; the
 ceiling raised in its own commit).
+
+**v1.368.0, on dev v1.363.0 (7 Dec 2026).** dev v1.363.0 merged in (a merge commit, no rebase, no squash). Then the answers
+U266 a, U262 a and U264 a (the trim):
+- **The empty card frame (U266 a).** In the half second before the first card (the planner's chunk, then a new deck's cards)
+  the drawer showed the owed cards' list, then "Loading 8 cards…", then the card: three sizes in a row (346, 185, then 315 px
+  at 1440×900, read frame by frame). Now, at once, the card's own sheet and bar stand where the card will be, empty,
+  `aria-busy="true"` (app.src.jsx `_paintFrame`, `s.frame`); the first ask drawn whole fills them and nothing moves. To make
+  that possible THE CARD HAS ONE SIZE ON A SCREEN: the sheet is 452 px tall (the lab's six-move "Guess the moves" at
+  1440×900), or the whole room on a short phone; a longer card scrolls in it, a shorter one leaves its lower part empty (a
+  change of look the owner may want to see: one line of challenge-ui.css takes it back). The frame's lifters, the complete set:
+  the first ask drawn whole (`ngMasterCard`, which then gives the ask the focus its open gave, a cloze's host or a card's
+  row: it cannot land on a hidden frame, so Space worked only after a click, found by practice-card-over.spec.ts and
+  practice-page.spec.ts's P1-E), no card to open by itself (`ngMasterPaint`), the list asked for (`_masterList`), the planner
+  failing to load, and 3 s (`openPlanSession`; `_unframe`: then the page as it was, the list and its button). Pinned by
+  practice-card-frame.spec.ts: 1440×900 by mouse (a returning player, a cloze) and 390×844 by touch (a new player, a deck's
+  card), each box read at every change of the drawer from the press to the first ask, within 1 px, and no text before it,
+  then Space; and the 3 s lifter. Five mutants, each red where its header says. The journeys that hold the planner and pressed
+  the list at once (master-list.spec.ts DRAW2, practice-card-first.spec.ts R1-1, practice-page.spec.ts's door for P1-A cold,
+  P1-D and P1-F) now wait for the frame to give way first, 3 s, as a player does.
+- **The ✕ folds the card (U262 a).** While a card is up the drawer's ✕ is the dimmed part's fold, the same path
+  (`drawerHome` from the drawer's own click capture, `_foldDown` and the keyboard's detail 0 included): the card folds, the
+  session ends as the dimmed press ends it, and the drawer stays open on what it showed. Named "Fold the practice card" then,
+  "Close panel" otherwise. practice-card-over.spec.ts, test 6 (its mutant red). Six journeys closed the drawer with one ✕
+  over a card and now press it twice (practice-page.spec.ts P1-E, practice-order.spec.ts's goal dot, challenges-ui.spec.ts's
+  keyboard close, corridor-reach.spec.ts's View Collection, path-visit-telemetry.spec.ts's corridor visits; master-list.spec.ts
+  L1-R1b, whose ✕ no longer keeps the session behind a shut drawer: only Esc does, the finding's own path).
+- **The fold keeps the closed map's mark** (BGCLOSE-R1, F2). Since v1.360.0 the card makes its place the address (`ngCardPage`,
+  a replace on a new path), which drops the entry's `ngMap`, so the fold's way back (`_exitStudyTo`, a replace of the origin)
+  put "/" back without it: map-press-closes-page.spec.ts's "Master the game and its Back on the closed map keep it closed" was
+  red at both sizes on this branch. The session's origin now keeps the mark and the way back writes it again.
+- **The seam is `[data-goal-slab]`** (it was `[data-practice-slab]`): the belt branch's slab (v1.367.0) carries that
+  attribute, so a press on it folds the card, and the bar gives up its bottom corners over it. On this branch, with no slab,
+  practice-card-over.spec.ts test 7 lays a stand-in carrying the attribute in `.ng-acctwrap` (its mutant red).
+- **The trim (U264 a): eager back within this branch's share (+100 B gzip on dev v1.363.0's 399,196).** The frame put the
+  branch at +771 B eager (scratch builds of `neural/src`, gzip -9 of neural.js + neural.css, against dev v1.363.0's). Each
+  move measured alone, in order: (1) the confirm's Undo, which v1.360.0 took off the card (#52) and so left with no caller:
+  `_ungradeMoves`, the journal's `unjournal` and `journalMark` (progress-owner.src.js), and the cloud push's hold while an
+  Undo was offered (`_undoHold`, `_undoEnd`, `_undoRelease`, `_undoHeld`, read by `_pushCloud`, the drawer's close and a
+  hidden tab), with `_gradeMoves`'s bookkeeping for it: −627 B eager, −96 B deferred; a confirm's save now pushes as every
+  save does (tests/progress_owner.integration.test.mjs, a new test and its mutant; the Undo's own tests left, listed in that
+  file and in tests/master_cloze.test.mjs); (2) three lines the card had hidden since v1.360.0: the key legend under the card
+  (#54, #74), the drill head's belt line (`[data-practice-belt]`), and `.ng-mdock > button` (the ≡'s, #43): −151 B eager,
+  −21 B deferred (practice-page.spec.ts read the legend and the belt line hidden, and now pins that neither is drawn);
+  (3) eager rules the card's look overrides (`.ng-practice-cards`' rule and its `--practice-belt`, the practice page's
+  `[data-mini-deck]` and `[data-mini-q]`): −52 B of CSS, and +71 B of neural.js from the minifier's renaming, so +19 B in all;
+  kept, since what it takes away is dead. Not moved to the deferred bundle: that costs about three times the gzip it saves in raw bytes,
+  against 673 B of deferred room in this branch's share.
+- **Stored keys.** None new, none changed. The cloze's confirm writes the progress record's `moves` rows through the one
+  writer (`_gradeMoves`, as on dev), the journal of undelivered answers through `journal` (as on dev); what left is the Undo's
+  own rewrite and removal of that journal key (`unjournal`), which nothing called. Not storage: the card's place is the
+  address with a replace carrying `ngNode` (v1.360.0, `ngCardPage`), and the fold writes the closed map's `ngMap` back.
+
+**Runs and bytes (v1.368.0).** On the committed tree, built with `npm run dev:neural:app` (stale worker cores removed), every
+browser run under the build lock with the local config and two workers. Units (`npm run test:units`): 2,160 of 2,160.
+Playwright: the fourteen practice journeys (master-list, practice-card-first, practice-page, practice-card-frame,
+practice-card-over, practice-drawer, practice-mix, master-cloze, practice-order, srs-due, sidebar, gameplan-learning-loop,
+map-cloze-look, last-rolls-places, 238 tests) and the 32 other specs that open Master the game (340): every red above fixed
+and run again green, except last-rolls-places "back from Practise here to a past roll's state", red on dev v1.363.0's own build as
+often (2 of 6 there, 1 of 6 here, the same assertion: a deck's hydration redraws Last rolls after the fold, and the row the
+fold's own draw remembered is spent; not this branch's). practice-card-frame.spec.ts's F4 built and run: red at 1 and 2.
+`@curated`: 63 of 64; the red is bundle-version.spec.ts, whose stamp is the served postscript.js of the last full site build
+(1.357.0; a seat does not run `npm run build`). `npm run ci:validate -- --keep-going`: 27 of 29 steps; the two reds are
+actionlint, not installed on this seat. Eager gzip 399,197 B (dev v1.363.0 399,196, +1; this branch's share +100); deferred raw
+591,788 B (+1,327, all gameplan.js; the ceiling set to the measure in its own commit); the first hand 451,771 B gzip, its core
+418,722 B (the branch as merged, before these answers: 451,789 and 418,740).
