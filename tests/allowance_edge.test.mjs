@@ -466,6 +466,7 @@ test("nothing that is not counted today gains a count: none of these reaches the
     ["signed in: the account fails", { env: signedIn, routes: account(json({ message: "upstream" }, 500)), headers: { authorization: "Bearer tok" } }],
     ["the device's own count is spent", { headers: { "x-bjj-device": "used=30" } }],
     ["no address", { headers: { "CF-Connecting-IP": "" } }],
+    ["no store", { env: { METER_DB: undefined } }],
   ];
   for (const [label, c] of cases) {
     const db = fakeD1(), kept = [];
