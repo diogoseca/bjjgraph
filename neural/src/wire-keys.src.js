@@ -248,3 +248,19 @@ export function ngWireAliases(data) {
   return Object.keys(out).length ? out : null;
 }
 
+/**
+ * graph-data.json's `linkRuns` (ROOM1, v1.373.0): the base web's [source, target] index pairs, written as runs that share
+ * a source, `[a, b1, b2, …]` for the consecutive pairs [a, b1], [a, b2], … 5,124 pairs come in 194 runs: 4,225 B gzip
+ * off the largest boot file. Decodes to exactly the pairs `links` carried, in the same order (the pair split keeps
+ * the FIRST of a duplicate, so order is behaviour). A NEW key, never a reshaped `links`, so a reader that was not
+ * moved finds nothing instead of misreading something. A wire that still carries `links` (an older graph-data.json on
+ * a CDN edge, cached 4 h under a fixed URL while neural.js is versioned per deploy; a spec's fixture) is returned as
+ * it is. A run that is not an array is skipped, as ingest skips a malformed pair. The Python twin is
+ * scripts/_wire_links.py, which the emitter round-trips its own output through before it writes the file.
+ */
+export function ngWireLinks(data) {
+  if (!data || !Array.isArray(data.linkRuns)) return data ? data.links : undefined;
+  const out = [];
+  for (const run of data.linkRuns) if (Array.isArray(run)) for (let i = 1; i < run.length; i++) out.push([run[0], run[i]]);
+  return out;
+}

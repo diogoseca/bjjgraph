@@ -2173,6 +2173,9 @@ class Component extends DCLogic {
       }
     }
     this._atMemo = null;   // overlays of the previous wire's nodes must never survive a re-ingest
+    // `linkRuns` (ROOM1, v1.373.0) ships the base web as runs sharing a source; expanded HERE to the exact `links` pairs,
+    // in order, before the pair split below reads them. A wire that still has `links` passes through (ngWireLinks).
+    if (!Array.isArray(data.links) && Array.isArray(data.linkRuns)) { data.links = ngWireLinks(data); delete data.linkRuns; }
     // ── THE PAIR (v1.125.0) ────────────────────────────────────────────────────────────────────
     // Between the outcome expansion (which this READS, to learn which side each technique lands
     // you on) and the EDGE table below (whose `idxs` and map keys are NODE INDEXES, so the split

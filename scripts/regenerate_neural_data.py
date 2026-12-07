@@ -3259,7 +3259,12 @@ def main() -> None:
     gd = build_graph_data(layout, graph, ordinals)
     from submission_choices import write_details
     write_details(ROOT, OUT_DIR)
-    (OUT_DIR / "graph-data.json").write_text(json.dumps(gd, ensure_ascii=False, separators=(",", ":")))
+    # The base web ships as `linkRuns` (ROOM1, v1.373.0; scripts/_wire_links.py): `gd` keeps its `links` pairs in
+    # memory for everything below, and only the written file carries the runs.
+    from _wire_links import with_link_runs
+    gd_wire = with_link_runs(gd)
+    print(f"  graph-data.json linkRuns: {len(gd['links'])} links in {len(gd_wire['linkRuns'])} runs, round trip exact")
+    (OUT_DIR / "graph-data.json").write_text(json.dumps(gd_wire, ensure_ascii=False, separators=(",", ":")))
     aliases = build_alias_index(gd["nodes"])
     (OUT_DIR / "aliases.json").write_text(
         json.dumps(encode_alias_index(aliases), ensure_ascii=False, separators=(",", ":")), encoding="utf-8")

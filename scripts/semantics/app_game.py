@@ -161,6 +161,7 @@ sys.path.insert(0, SCRIPTS)
 
 from _kernel import ID, IL, IW, _expand, _priced, load_kernel  # noqa: E402
 from solve_edge_values import L, W, flip, listing_view, load_graph  # noqa: E402
+from _wire_links import link_pairs  # noqa: E402
 
 WIRE = os.path.join(REPO, "source", "quartz", "static", "neural", "graph-data.json")
 DETAILS = os.path.join(REPO, "source", "quartz", "static", "neural", "submission-details")
@@ -234,6 +235,11 @@ class AppPort:
         self.frame = frame                         # `this._giMode`
         self.counters = Counter()                  # every fallback the port takes, by name
         data = json.loads(wire_text)
+        # The base web ships as `linkRuns` since ROOM1 (v1.373.0); the app's ingest expands them to `links` before its
+        # pair split, and so does this port (scripts/_wire_links.py, the twin of ngWireLinks).
+        if "links" not in data and "linkRuns" in data:
+            data["links"] = link_pairs(data)
+            del data["linkRuns"]
         self.evLam = list(data["evLam"]) if isinstance(data.get("evLam"), list) else []   # L1385
         self.evFrame = data.get("evFrame") or None                                         # L1386
 

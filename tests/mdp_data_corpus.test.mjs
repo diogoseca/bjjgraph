@@ -10,6 +10,7 @@ import { resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
+import { knowledgeSource } from './_knowledge_profile_harness.mjs';
 
 const ROOT = fileURLToPath(new URL('..', import.meta.url));
 const SOURCE = process.env.MDP_SOURCE_ROOT || ROOT;
@@ -43,7 +44,8 @@ test('full emitted corpus metadata equals real gameplay mechanics for both rules
     const wire = JSON.parse(wireBytes);
     assert.ok(wire.nodes.length > 1000, 'actual emitted corpus denominator');
     const appText = readFileSync(resolve(SOURCE, 'neural/src/app.src.jsx'), 'utf8');
-    const knowledgeText = readFileSync(resolve(SOURCE, 'neural/src/knowledge-profile.src.js'), 'utf8').replace(/^export /gm, '');
+    // The bundle's prelude, from the shared harness: wire-keys.src.js decodes the emitted wire's `linkRuns` (ROOM1).
+    const knowledgeText = knowledgeSource;
     const Component = new Function('DCLogic', 'React', `${knowledgeText}\n${appText}\nreturn Component;`)(class {}, { createRef: () => ({ current: null }) });
     assert.equal(typeof Component.prototype.submissionOptions, 'function', 'candidate full-game source required');
     const details = {};
@@ -54,7 +56,7 @@ test('full emitted corpus metadata equals real gameplay mechanics for both rules
       }
     }
     assert.ok(Object.keys(details).length > 250, 'all emitted submission details');
-    const script = `import sys,json,copy,hashlib\nfrom pathlib import Path\nsys.path.insert(0,sys.argv[1])\nfrom _mdp_mechanics import produce_metadata,stable\nroot,out=map(Path,sys.argv[2:4])\nw=json.loads((root/'graph-data.json').read_text())\nd={}\nfor p in sorted((root/'submission-details').glob('*.json')): d.update(json.loads(p.read_text()))\nfor f in ['gi','nogi']:\n for lam in w['evLam']:\n  m=produce_metadata(w,d,f,lam)\n  (out/(f+'-'+str(lam)+'.json')).write_text(stable(m))\np=copy.deepcopy(w)\norder=list(reversed(range(len(p['nodes']))))\ninv={old:new for new,old in enumerate(order)}\np['nodes']=[p['nodes'][i] for i in order]\np['links']=[[inv[l[0]],inv[l[1]],*l[2:]] for l in p['links']]\nfor n in p['nodes']:\n for block in (n.get('cal') or {}).get('ev',{}).values(): block[0]=[inv[i] for i in block[0]]\na=stable(produce_metadata(w,d,'gi',2))\nb=stable(produce_metadata(p,d,'gi',2))\nassert a==b,'storage permutation changed mechanics'\nprint(json.dumps({'nodePermutation':len(order),'projectionHash':hashlib.sha256(a.encode()).hexdigest()}))`;
+    const script = `import sys,json,copy,hashlib\nfrom pathlib import Path\nsys.path.insert(0,sys.argv[1])\nfrom _mdp_mechanics import produce_metadata,stable\nfrom _wire_links import link_pairs\nroot,out=map(Path,sys.argv[2:4])\nw=json.loads((root/'graph-data.json').read_text())\nd={}\nfor p in sorted((root/'submission-details').glob('*.json')): d.update(json.loads(p.read_text()))\nfor f in ['gi','nogi']:\n for lam in w['evLam']:\n  m=produce_metadata(w,d,f,lam)\n  (out/(f+'-'+str(lam)+'.json')).write_text(stable(m))\np=copy.deepcopy(w)\norder=list(reversed(range(len(p['nodes']))))\ninv={old:new for new,old in enumerate(order)}\np['nodes']=[p['nodes'][i] for i in order]\np['links']=[[inv[l[0]],inv[l[1]],*l[2:]] for l in link_pairs(p)]\np.pop('linkRuns',None)\nfor n in p['nodes']:\n for block in (n.get('cal') or {}).get('ev',{}).values(): block[0]=[inv[i] for i in block[0]]\na=stable(produce_metadata(w,d,'gi',2))\nb=stable(produce_metadata(p,d,'gi',2))\nassert a==b,'storage permutation changed mechanics'\nprint(json.dumps({'nodePermutation':len(order),'projectionHash':hashlib.sha256(a.encode()).hexdigest()}))`;
     const python = execFileSync('python3', ['-B', '-c', script, resolve(ROOT, 'scripts'), DATA, work], { encoding: 'utf8', timeout: 60000 });
     const counts = { variants: 0, nodes: 0, hands: 0, actions: 0, canonical: 0, destinations: 0, evRows: 0, defenses: 0, rates: 0, zeroAttemptActions: 0, distinctSameDestinationDefenses: 0, maxHand: 0 };
     const captureHashes = [];
