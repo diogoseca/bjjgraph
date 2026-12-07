@@ -261,7 +261,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the optimal timing window for initiating the K-Guard hook switch from half guard bottom?",
+        "question": "Half Guard to K-Guard: when do you start the hook switch?",
         "answer": "Initiate the K-Guard hook switch when the top player commits their weight forward onto your trapped leg. This typically occurs during a passing attempt like a knee slice or when they drive forward pressure to flatten you. Their forward weight commitment serves two purposes: it loads the trapped leg making it difficult to extract during the hook switch, and it provides the forward momentum that your new K-Guard hooks can redirect laterally. Attempting the entry when the opponent is sitting back makes extraction too easy and the transition too risky.",
         "distractors": {
           "plausible": [
@@ -272,10 +272,11 @@
             "When they sit back on heels"
           ]
         },
-        "answer_line": "Opponent commits weight forward"
+        "answer_line": "Opponent commits weight forward",
+        "id": "ee782544"
       },
       {
-        "question": "What are the entry requirements that must exist before attempting the Transition to K-Guard?",
+        "question": "Half Guard to K-Guard: what three things do you need before you enter?",
         "answer": "Four conditions must be present: first, you must have half guard with your inside leg controlling the opponent's leg. Second, you must have at least one active frame creating distance to protect the hook switch. Third, your hips must be angled on your side with sufficient clearance to rotate the inside hook. Fourth, the opponent's weight must be committed forward onto their trapped leg so they cannot extract it during the reconfiguration. If any condition is missing, work to establish it before attempting the entry.",
         "answer_line": "Frame, hip angle, weight forward",
         "distractors": {
@@ -286,10 +287,11 @@
           "trap": [
             "Opponent sitting back light"
           ]
-        }
+        },
+        "id": "0c8dac40"
       },
       {
-        "question": "What is the most critical mechanical detail during the inside hook inversion?",
+        "question": "K-Guard inside hook inversion: what is the most critical detail?",
         "answer": "The most critical detail is the hip angle that provides clearance for the rotation. Your hips must be angled at least 30-45 degrees from the mat, achieved through a preliminary shrimp, to give your inside knee the space to sweep an arc from outside the opponent's leg to across the front of their thigh into the inverted position. Without this hip angle, the rotation gets blocked by the opponent's trapped leg and you end up with a shallow, ineffective hook that lacks the lateral pulling force that defines K-Guard.",
         "answer_line": "Shrimp for 30-45 degree hip angle",
         "distractors": {
@@ -300,10 +302,11 @@
           "trap": [
             "Flatten hips to the mat first"
           ]
-        }
+        },
+        "id": "8823c36b"
       },
       {
-        "question": "They extract the trapped leg the instant you release your inside hook for K-Guard—response?",
+        "question": "K-Guard entry, they extract the trapped leg as you release: what next?",
         "answer": "Do not chase the retreating leg with the K-Guard hook configuration. Instead, immediately follow their retreating leg with your hips by scooting forward, and engage your outside leg as a butterfly hook on whatever part of their leg remains in range. From there, pursue single leg X-Guard or standard butterfly guard depending on the distance created. The key is recognizing within the first half-second that the K-Guard entry window has closed and transitioning to the best available alternative guard rather than forcing a failed reconfiguration.",
         "answer_line": "Scoot hips, hook butterfly guard",
         "distractors": {
@@ -314,10 +317,11 @@
           "trap": [
             "Chase the retreating leg"
           ]
-        }
+        },
+        "id": "c430c651"
       },
       {
-        "question": "What grip or frame requirements must be maintained throughout the entire hook transition?",
+        "question": "Half Guard to K-Guard: what grip or frame do you keep throughout?",
         "answer": "Your inside arm must maintain an active frame against the opponent's shoulder, bicep, or neck throughout the entire transition. This frame serves as the defensive shield during the vulnerable moment when your hooks are being reconfigured. The frame prevents the opponent from collapsing chest-to-chest contact and pinning you flat during the switch. Your outside arm should be free to assist with the transition or control the opponent's posting hand. Never sacrifice the inside arm frame to assist with the hook rotation.",
         "answer_line": "Keep inside arm frame active",
         "distractors": {
@@ -328,10 +332,11 @@
           "trap": [
             "Release frame to aid hook switch"
           ]
-        }
+        },
+        "id": "57389597"
       },
       {
-        "question": "What direction of force should each hook generate once K-Guard is established?",
+        "question": "K-Guard: what direction of force does each hook generate?",
         "answer": "The inverted inside hook generates lateral pulling force, dragging the opponent's trapped leg across your centerline toward the butterfly hook side. This disrupts their base by pulling their support out from under them laterally. The outside butterfly hook generates vertical upward force, threatening to elevate the opponent and remove their ability to settle weight. These opposing force vectors create a push-pull dynamic that makes the opponent's base unstable in two dimensions simultaneously, which is the fundamental mechanical advantage of K-Guard over standard half guard.",
         "answer_line": "Inside pulls, outside elevates",
         "distractors": {
@@ -342,10 +347,11 @@
           "trap": [
             "Both hooks drive straight down"
           ]
-        }
+        },
+        "id": "f9a169e1"
       },
       {
-        "question": "They crossface hard mid hook-switch: should you continue the K-guard entry from half guard?",
+        "question": "Half Guard to K-Guard, crossfaced mid hook switch: still go for it?",
         "answer": "No — a strong crossface during the hook switch means the entry window has closed, so abort the K-Guard attempt. The crossface will flatten your spine, eliminate the hip angle needed for the hook inversion, and allow the opponent to drive through to a pass. Immediately abort the entry by recovering your standard half guard inside hook and use your frame to fight off the crossface. Once you have reestablished distance and hip angle, you can reattempt the entry on their next forward pressure commitment. Alternatively, use the crossface pressure to redirect into a deep half entry by diving underneath their weight.",
         "distractors": {
           "plausible": [
@@ -356,10 +362,11 @@
             "Turn away and turtle up"
           ]
         },
-        "answer_line": "No, abort and recover hook"
+        "answer_line": "No, abort and recover hook",
+        "id": "9cc44dc9"
       },
       {
-        "question": "Your K-guard is in but they smash your hooks — which chain attack do you take?",
+        "question": "K-Guard, they smash your hooks: which chain attack do you take?",
         "answer": "When the opponent drives heavy forward pressure into your established K-Guard, use their forward commitment against them. The primary chain is to load the butterfly hook with their weight and transition to a deep half entry by diving underneath, or redirect into an X-Guard or single leg X-Guard entry by extending your hooks and creating elevation. Their smash pressure actually provides the forward momentum needed for these transitions. The key principle is that heavy forward commitment in K-Guard opens underneath transitions, while sitting back opens elevation-based sweeps.",
         "answer_line": "Dive to deep half or X-Guard",
         "distractors": {
@@ -370,7 +377,8 @@
           "trap": [
             "Release hooks and reguard"
           ]
-        }
+        },
+        "id": "1a0ed178"
       }
     ],
     "safety_considerations": "The Transition to K-Guard is generally low-risk when practiced with proper progression and control. The primary safety consideration is protecting the inside knee during the hook inversion, as forcing the rotation against resistance or with poor angle can strain the medial collateral ligament. Beginners should drill the hook rotation slowly with a cooperative partner before adding resistance, focusing on smooth mechanics rather than speed. Partners providing top pressure during drilling should apply gradual, steady force rather than explosive weight drops that could catch the bottom player mid-transition. Practitioners with existing knee injuries, particularly to the MCL or meniscus, should consult their instructor before practicing the inverted hook rotation, as the crossing motion places lateral stress on the inside knee. During live training, if you find yourself stuck mid-transition with hooks partially reconfigured, do not force the completion. Instead, recover to standard half guard and reset rather than fighting from a compromised position.",
@@ -459,7 +467,7 @@
     ],
     "flashcards": [
       {
-        "question": "From half guard top, what is the earliest cue they are entering K-guard?",
+        "question": "Half Guard top: what is the earliest cue they are entering K-guard?",
         "answer": "The earliest cue is the deliberate shrimp creating hip angle combined with increased inside arm frame pressure against your shoulder. These precursor movements happen before any hook change and are the bottom player creating the prerequisites for the hook rotation. The shrimp provides the hip clearance needed for the inversion while the frame increase creates distance protection. Recognizing these movements gives you the maximum defensive window before the hook switch begins.",
         "answer_line": "Shrimp and rising frame pressure",
         "distractors": {
@@ -470,10 +478,11 @@
           "trap": [
             "Leg suddenly going limp"
           ]
-        }
+        },
+        "id": "5cdb0a6b"
       },
       {
-        "question": "Why is the moment of inside hook release the critical defensive window for the top player?",
+        "question": "K-guard entry, top: why is their inside hook release your window?",
         "answer": "When the bottom player releases their standard inside hook to begin the inversion, there is a brief window of reduced entanglement where your trapped leg is momentarily free from active hook control. This is your best opportunity to extract the leg through a sprawl or backstep because the bottom player's guard structure is at its weakest point during the transition between configurations. Once the inverted hook crosses over and engages, the entanglement is re-established and extraction becomes significantly harder.",
         "answer_line": "Trapped leg is momentarily free",
         "distractors": {
@@ -484,10 +493,11 @@
           "trap": [
             "Wait for the hook to fully invert"
           ]
-        }
+        },
+        "id": "ef6aefad"
       },
       {
-        "question": "They have K-guard with both hooks active: what is your systematic way to neutralize it?",
+        "question": "K-guard, both hooks active, you're on top: what do you control first?",
         "answer": "Do not attempt to strip individual hooks, as this creates the off-balancing dynamics the K-Guard system exploits. Instead, work systematically: first, establish crossface or underhook control on their upper body. Second, drive your hips forward and low to compress both hooks simultaneously rather than fighting them individually. Third, control their far hip to prevent the angle changes that power their sweeps. Fourth, work to flatten their spine by driving your shoulder into their chest. Only attempt to pass once their hook tension is degraded and their angle generation is limited.",
         "answer_line": "Crossface, compress, control hip",
         "distractors": {
@@ -498,10 +508,11 @@
           "trap": [
             "Fight each hook individually"
           ]
-        }
+        },
+        "id": "02ba3b33"
       },
       {
-        "question": "How do you adjust half guard top against an opponent who often enters K-guard?",
+        "question": "Half Guard top vs a K-guard player: what do you win early?",
         "answer": "Against a known K-Guard player, prioritize crossface control and spine flattening from the start of half guard top. Keep constant chest-to-chest pressure to deny the frame distance they need for the hook switch. Maintain your trapped leg heavy with forward weight commitment to make the inversion mechanically difficult. Consider a backstep passing approach that removes your leg from entanglement range rather than forward pressure passes that load your weight onto their hooks. Grip fight aggressively to control their inside arm and deny the frame that protects their transition.",
         "answer_line": "Crossface early, deny frame",
         "distractors": {
@@ -512,10 +523,11 @@
           "trap": [
             "Sit back to create distance"
           ]
-        }
+        },
+        "id": "79be4307"
       },
       {
-        "question": "Half guard top: their inside hook starts to disengage — what is your correct response?",
+        "question": "Half Guard top, their inside hook disengages: what do you do?",
         "answer": "The instant you feel the inside hook disengage, you have two primary options based on your current control. If you have crossface and upper body control established, immediately increase forward pressure to flatten them before the hook rotation completes, simultaneously driving your trapped knee down to reinstate the half guard entanglement. If you do not have upper body control, immediately sprawl your trapped leg backward to extract it from the loosened entanglement while widening your base. Speed of reaction matters more than technique selection in this window.",
         "answer_line": "Flatten and drive knee, or sprawl",
         "distractors": {
@@ -526,7 +538,8 @@
           "trap": [
             "Chase the hook with your hand"
           ]
-        }
+        },
+        "id": "e7617d39"
       }
     ],
     "training_progressions": [

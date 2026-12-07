@@ -56,7 +56,7 @@ description: "Defend and escape the Armbar from S Mount in BJJ. Recognition cues
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What single defensive action matters most when you feel the S mount armbar being set up?",
+      "name": "S Mount, you feel the armbar being set up: what do you do first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately grip your own collar or lapel with the trapped hand, keeping the elbow bent at 90 degrees or greater. This bent-arm position is structurally resistant to extension and buys time for secondary defensive actions. The grip must be established before the attacker secures full wrist control—once they have two-on-one on your wrist with the arm extended, the submission is effectively complete."
@@ -64,7 +64,7 @@ description: "Defend and escape the Armbar from S Mount in BJJ. Recognition cues
     },
     {
       "@type": "Question",
-      "name": "When should you tap to an armbar from S Mount rather than continue defending?",
+      "name": "S Mount armbar, defending: when do you tap?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Tap immediately when your arm reaches full extension with the attacker's hips engaged against your elbow and their knees squeezed together. At this point, the mechanical advantage is overwhelming and continued resistance will result in elbow ligament damage within 2-3 seconds. Other tap indicators include any popping sensation in the elbow, sudden sharp pain in the joint, or the feeling that the attacker's hip elevation is driving your elbow past its natural range. Training tomorrow is more important than defending a finished submission."
@@ -72,7 +72,7 @@ description: "Defend and escape the Armbar from S Mount in BJJ. Recognition cues
     },
     {
       "@type": "Question",
-      "name": "How do you create escape chances when the attacker holds tight S mount without attacking?",
+      "name": "S Mount, they hold tight without attacking: how do you make escapes?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When the attacker holds position without transitioning, use micro-movements to test their base—small hip bumps and shoulder adjustments that force weight shifts. You can bait the armbar attempt by slightly extending the arm, then capitalize on their weight shift as they commit to the lean-back by bridging toward them and collapsing their perpendicular angle. The key principle is forcing them to move so you can time your escape during their transition rather than against their settled control."
@@ -80,7 +80,7 @@ description: "Defend and escape the Armbar from S Mount in BJJ. Recognition cues
     },
     {
       "@type": "Question",
-      "name": "What is the correct defensive hand positioning when trapped in S Mount with armbar threat?",
+      "name": "S Mount, armbar threat: where do your trapped hand and free hand go?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Your trapped hand grips your own collar with a tight fist, keeping the elbow bent and pressed against your ribs. Your free hand controls the attacker's near leg at the knee or shin, physically blocking their ability to step fully over your head. Never switch both hands to the same task—the collar grip is non-negotiable for arm protection, and the leg control prevents the finish. Both must be maintained simultaneously as a coordinated defensive structure."
@@ -88,7 +88,7 @@ description: "Defend and escape the Armbar from S Mount in BJJ. Recognition cues
     },
     {
       "@type": "Question",
-      "name": "How does the bridge escape work against the armbar from S Mount, and when is it most effective?",
+      "name": "S Mount armbar, defending: how do you bridge, and when is it best?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The bridge escape involves explosive hip elevation directed toward the attacker while simultaneously turning toward the trapped arm. This disrupts their perpendicular base and can collapse S Mount back to standard mount. The escape is most effective during the attacker's lean-back phase, when their weight shifts backward and their base becomes momentarily compromised. The bridge must be timed precisely—bridging against a settled attacker wastes energy, while bridging during their transition exploits the weight shift for maximum effectiveness."
@@ -96,7 +96,7 @@ description: "Defend and escape the Armbar from S Mount in BJJ. Recognition cues
     },
     {
       "@type": "Question",
-      "name": "They extended your arm from S mount but haven't engaged their hips — what is your priority?",
+      "name": "S Mount, arm extended, hips not engaged yet: what do you do first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately turn your body toward the extended arm and try to curl it back by pulling your elbow toward your hip. Simultaneously bridge toward the attacker to reduce the angle they need for the finish. If you can get your elbow past the centerline of their hips, you can begin extracting the arm. If the arm is fully extended but hips are not yet engaged, you have a 1-2 second window—this is your last opportunity before the submission becomes mechanically complete and you must tap."

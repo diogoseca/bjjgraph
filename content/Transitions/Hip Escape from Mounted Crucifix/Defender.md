@@ -56,7 +56,7 @@ description: "Prevent the hip escape from mounted crucifix in BJJ. Guide to main
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest cue that they will attempt the hip escape from mounted crucifix?",
+      "name": "Mounted Crucifix: what is the earliest cue they will hip escape?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is the opponent firmly planting both feet on the mat and loading their hips by pressing their lower back into the ground. This preparatory position is necessary to generate bridging force and typically occurs one to two seconds before the explosive movement. Secondary cues include changes in breathing pattern, subtle hip rocking, and core tensing. Recognizing these preparatory movements allows you to preemptively tighten control before the escape begins."
@@ -64,7 +64,7 @@ description: "Prevent the hip escape from mounted crucifix in BJJ. Guide to main
     },
     {
       "@type": "Question",
-      "name": "How should you adjust your weight distribution when you feel the opponent begin to bridge?",
+      "name": "Mounted Crucifix, they start to bridge: how do you adjust your weight?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately drive your weight forward and down, lowering your center of gravity toward their chest while squeezing knees tight. Avoid posting hands on the mat if possible, as this lifts weight off the opponent. Instead, use your chest pressure and hip heaviness to absorb the bridge. If the bridge has a directional component, shift your weight slightly toward the opposite side to counter the lateral force while maintaining leg entanglement on the trapped arms."
@@ -72,7 +72,7 @@ description: "Prevent the hip escape from mounted crucifix in BJJ. Guide to main
     },
     {
       "@type": "Question",
-      "name": "When should you abandon maintaining mounted crucifix and transition to back control instead?",
+      "name": "Mounted Crucifix: when do you let it go and take the back?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Transition to back control when the opponent's hip escape has created more than approximately thirty degrees of angular displacement and their arm is beginning to slide free from your leg entanglement. At this point, maintaining crucifix requires fighting against their momentum, while following the direction of their escape naturally positions you for back hooks. The opponent's own escape movement provides the momentum for your transition. Recognizing this tipping point and committing to back control preserves dominant position rather than losing control entirely."
@@ -80,7 +80,7 @@ description: "Prevent the hip escape from mounted crucifix in BJJ. Guide to main
     },
     {
       "@type": "Question",
-      "name": "They time their crucifix escapes to your submission setups; how do you break that pattern?",
+      "name": "Crucifix top, they time escapes to your setups: how do you break it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Vary your attack rhythm by feinting submissions without fully committing, forcing the opponent to react defensively without receiving the weight shift they rely on for escape timing. Alternate between genuine submission threats and pressure maintenance phases so the opponent cannot predict when the weight shift will occur. You can also bait the escape by simulating a weight shift and then immediately tightening control when they initiate the bridge, catching them in a compromised position with depleted energy."

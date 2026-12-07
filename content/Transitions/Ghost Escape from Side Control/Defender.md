@@ -56,7 +56,7 @@ description: "Defend the Ghost Escape to guard from side control top. Recognitio
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "As top player, what earliest cue shows a ghost escape to guard rather than a hip escape?",
+      "name": "Side Control top: which frame is the earliest cue of a Ghost Escape?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is the opponent establishing a forearm frame against your hip rather than against your shoulder or neck. Traditional hip escapes use shoulder frames to create space to shrimp toward you, while the ghost escape to guard uses the hip frame to prevent you from following the turn away from you. The frame placement tells you which direction the escape will go."
@@ -72,7 +72,7 @@ description: "Defend the Ghost Escape to guard from side control top. Recognitio
     },
     {
       "@type": "Question",
-      "name": "The opponent has already begun turning and you cannot stop the rotation. What is your best response?",
+      "name": "Side Control top, their Ghost Escape turn can't be stopped: what now?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Follow the turn aggressively by driving your chest onto their back and closing the gap between your bodies so their knee cannot thread through. Your goal shifts from preventing the escape to preventing the guard recovery. If you close the gap successfully, they arrive in turtle rather than guard, giving you back attack opportunities from turtle top, which is a much better outcome than allowing direct guard recovery."
@@ -80,7 +80,7 @@ description: "Defend the Ghost Escape to guard from side control top. Recognitio
     },
     {
       "@type": "Question",
-      "name": "How should you adjust your side control maintenance against an opponent known to use this escape?",
+      "name": "Side Control top vs Ghost Escape: what do you press and strip?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Prioritize maximum hip-to-hip contact with your weight distributed more toward their hips than their upper body. Proactively strip any near-side hip frames the moment they appear. Reduce reliance on heavy crossface pressure since it can fuel the turn. Stay alert for the bridge-to-rotation combination and be prepared to either drive hips low or immediately follow the turn within the first half-second of rotation."
@@ -88,7 +88,7 @@ description: "Defend the Ghost Escape to guard from side control top. Recognitio
     },
     {
       "@type": "Question",
-      "name": "What makes defending this variant different from defending the standard ghost escape to turtle?",
+      "name": "Knee-thread Ghost Escape, top: how does defending it differ?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The standard ghost escape simply requires stopping the rotation to prevent turtle. This variant adds the knee threading phase, meaning you have a secondary line of defense: even if you cannot stop the turn, you can still prevent the guard recovery by following closely enough to deny the knee insertion. This means following the turn to turtle top is a viable and favorable defensive outcome, whereas against the standard ghost escape, following to turtle is the expected result."
@@ -96,7 +96,7 @@ description: "Defend the Ghost Escape to guard from side control top. Recognitio
     },
     {
       "@type": "Question",
-      "name": "What is the earliest physical cue that indicates a Ghost Escape attempt is beginning?",
+      "name": "Side Control top: what do you feel first when a Ghost Escape starts?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is feeling the bottom player's hips begin to rotate away from you in a circular motion toward their stomach, as opposed to the linear lateral shrimping movement of a standard hip escape. This rotational hip movement, often preceded by a short bridge, is the signature initiation of the Ghost Escape and your response window is extremely short once it begins."

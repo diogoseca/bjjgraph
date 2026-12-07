@@ -74,7 +74,7 @@ description: "How to execute Turtle Flatten to Side Control in BJJ. Attacking pe
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the optimal angle of force application when flattening an opponent from turtle?",
+      "name": "Turtle flatten, top: what is the best angle to drive at?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The optimal angle is approximately 45 degrees lateral, driving diagonally toward the mat through the opponent's near hip. This 45-degree lateral angle attacks the weakest structural axis of the four-point turtle base, causing it to collapse sideways, rather than driving straight down onto their back. Straight downward pressure is absorbed by the base structure and rarely collapses the turtle effectively."
@@ -82,7 +82,7 @@ description: "How to execute Turtle Flatten to Side Control in BJJ. Attacking pe
     },
     {
       "@type": "Question",
-      "name": "They hold a tight turtle with elbows to knees. How do you create the opening to flatten them?",
+      "name": "Turtle Flatten, tight turtle: how do you open them up to flatten?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Use upper body pressure to force a reaction. Drive your chest weight onto their shoulders at an angle, forcing them to post a hand or shift weight to one side to maintain balance. The moment they post or shift, they create a structural asymmetry that makes lateral flattening effective. Alternatively, threaten a back take or choke to force them to defend with their arms, which opens the hip line for the flatten grip. The key is making them react rather than trying to force the flatten against a perfectly set defensive structure."
@@ -98,7 +98,7 @@ description: "How to execute Turtle Flatten to Side Control in BJJ. Attacking pe
     },
     {
       "@type": "Question",
-      "name": "Your opponent initiates a granby roll as you begin the flatten — how do you adjust?",
+      "name": "Turtle flatten, they start a granby roll: how do you adjust?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately abandon the flatten and follow the roll by maintaining your upper body grip (seatbelt or harness). As they invert, their back becomes exposed and you can follow their rotation to establish back control with hooks. The granby actually works in your favor if you maintain connection — their defensive roll exposes them to the exact back take they were trying to prevent. The critical mistake is continuing the flatten attempt while they roll, which causes you to lose all control and end up in their guard."
@@ -106,7 +106,7 @@ description: "How to execute Turtle Flatten to Side Control in BJJ. Attacking pe
     },
     {
       "@type": "Question",
-      "name": "Why must there be no pause between flattening the turtle and sliding to side control?",
+      "name": "Turtle flatten to side control: why must you not pause before sliding?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Any pause gives the opponent a recovery window. A flattened opponent can immediately re-turtle by posting their elbows and knees, hip escape into half guard, or create frames to push you away. The flat-on-belly position is not inherently controllable — it only becomes dominant when you consolidate side control with crossface and underhook. The transition from flatten to side control must be one continuous motion because the opponent's escape options multiply with every second they have to reorganize their defensive structure."
@@ -114,7 +114,7 @@ description: "How to execute Turtle Flatten to Side Control in BJJ. Attacking pe
     },
     {
       "@type": "Question",
-      "name": "Your opponent posts their far arm as you drive the flatten — what opportunities does this create?",
+      "name": "Turtle Flatten, they post the far arm: which attack do you take?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "A posted far arm opens several high-percentage attacks. First, the kimura becomes available on the posting arm since their shoulder is exposed and their hand is on the mat — secure wrist control and begin the figure-four grip. Second, you can collapse through their posted arm with increased crossface pressure, using their post as a lever to flatten them faster. Third, a posted arm can be trapped between your legs for a crucifix entry if you can thread your near leg over their arm. The post is a defensive error that creates more problems than it solves."

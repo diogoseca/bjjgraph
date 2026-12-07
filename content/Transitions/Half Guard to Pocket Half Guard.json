@@ -467,7 +467,7 @@
     ],
     "flashcards": [
       {
-        "question": "Half guard bottom: earliest cue that the top player is entering Pocket Half Guard?",
+        "question": "Half Guard bottom: what is the earliest cue of a Pocket Half entry?",
         "answer": "The earliest cue is feeling the top player's arm begin to swim under your far armpit combined with an increase in forward chest pressure. These two simultaneous actions indicate they are threading the underhook while using pressure to prevent you from creating distance. Responding at this stage requires significantly less energy than escaping once the position is established. Secondary cues include their head driving to the crossface side and their free leg posting wider.",
         "answer_line": "Arm swims under far armpit",
         "distractors": {
@@ -478,10 +478,11 @@
           "trap": [
             "Wait until underhook is deep"
           ]
-        }
+        },
+        "id": "afad6593"
       },
       {
-        "question": "Why is the knee shield the most reliable defense against the Pocket Half Guard entry?",
+        "question": "Pocket Half Guard defense: why is the knee shield the most reliable?",
         "answer": "The knee shield creates a structural barrier that physically prevents the chest-to-chest contact required for the Pocket Half Guard transition to succeed. Unlike grip fighting which can be overcome through pressure, the knee shield uses skeletal structure to maintain distance. It works even against significantly stronger opponents because it leverages the shin bone against the chest. However, it must be inserted before the top player closes the distance, making timing critical.",
         "answer_line": "Bone barrier blocks chest contact",
         "distractors": {
@@ -492,10 +493,11 @@
           "trap": [
             "Muscle through, then insert shield"
           ]
-        }
+        },
+        "id": "0d936463"
       },
       {
-        "question": "They have the underhook but no crossface yet — what should you do from half guard bottom?",
+        "question": "Half Guard bottom, they have underhook, no crossface yet: what now?",
         "answer": "This is a critical window where the transition is only partially complete. Without the crossface, you can still turn into the underhook side and create angle. Use this window to either establish your own underhook on the opposite side to create a double underhook scramble, hip escape underneath for deep half guard entry while their head is still on the wrong side, or drive into them to create the Dogfight position where you have equal standing. The key is acting immediately before they complete the crossface.",
         "answer_line": "Turn in, create angle now",
         "distractors": {
@@ -506,10 +508,11 @@
           "trap": [
             "Stay flat and defend crossface"
           ]
-        }
+        },
+        "id": "9693b9b5"
       },
       {
-        "question": "How do you manage energy against repeated Pocket Half Guard entry attempts?",
+        "question": "Pocket Half Guard entries, defending: how do you spend your energy?",
         "answer": "Prioritize skeletal alignment and frame positioning over muscular resistance. Your knee shield should be maintained through bone-on-body contact, not sustained muscular pushing. Keep your underhook attempts focused and efficient rather than constantly wrestling for position. If the top player abandons one attempt and resets, use that window to improve your position through hip escape or guard transition rather than simply resting in place. Defensive efficiency means spending energy only on high-value actions.",
         "answer_line": "Use frames, not muscle",
         "distractors": {
@@ -520,7 +523,8 @@
           "trap": [
             "Match their strength each time"
           ]
-        }
+        },
+        "id": "c28da0fe"
       }
     ],
     "training_progressions": [

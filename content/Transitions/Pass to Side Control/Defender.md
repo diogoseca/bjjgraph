@@ -56,7 +56,7 @@ description: "How to defend against Pass to Side Control in BJJ. Recognition cue
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Defending the pass from bottom 50-50, which single grip matters most to maintain?",
+      "name": "Bottom 50-50, defending the pass: which single grip matters most?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Two-handed control on opponent's ankle or foot is the most critical grip. This grip directly prevents leg extraction, which is the fundamental mechanism of the pass. Without ankle control, you cannot re-hook their leg or prevent extraction. Maintaining this grip forces opponent to spend time and energy grip fighting before they can begin any extraction sequence."
@@ -64,7 +64,7 @@ description: "How to defend against Pass to Side Control in BJJ. Recognition cue
     },
     {
       "@type": "Question",
-      "name": "Bottom 50-50: they broke your ankle grip and are extracting a leg. What is your top priority?",
+      "name": "Bottom 50-50, ankle grip broken, leg extracting: what comes first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately re-hook their extracting leg with your own legs before it fully clears, while simultaneously framing against their shoulder with your near arm to prevent chest pressure from pinning you flat. If the re-hook fails, hip escape laterally and insert your knee to block their forward drive. The critical principle is acting during extraction, not after both legs clear."
@@ -72,7 +72,7 @@ description: "How to defend against Pass to Side Control in BJJ. Recognition cue
     },
     {
       "@type": "Question",
-      "name": "When does the counter heel hook opportunity present itself during opponent's pass attempt?",
+      "name": "Counter heel hook: when does the chance appear as they pass?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The counter heel hook window opens when opponent commits their upper body forward for chest pressure during leg extraction. Their forward weight shift and focus on passing means they are not actively defending their own heel. Sit up explosively during this moment and attack their exposed heel with both hands. This threat forces them to abort the pass or risk the submission finish."
@@ -80,7 +80,7 @@ description: "How to defend against Pass to Side Control in BJJ. Recognition cue
     },
     {
       "@type": "Question",
-      "name": "Your opponent is driving heavy crossface after clearing both legs - what defensive options remain?",
+      "name": "Pass to Side Control, defending, heavy crossface: what options remain?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "At this stage your options are limited but not zero. Frame against their crossface arm with both hands to create space, then hip escape hard away from them to insert your knee for half guard recovery. Alternatively, use the ghost escape by turning away and coming to turtle position. The key is accepting that full guard recovery is unlikely and focusing on preventing complete side control consolidation."
@@ -88,7 +88,7 @@ description: "How to defend against Pass to Side Control in BJJ. Recognition cue
     },
     {
       "@type": "Question",
-      "name": "Defending the 50-50 pass, why defend during the grip fight rather than during leg extraction?",
+      "name": "Bottom 50-50 defense: what do you still have during the grip fight?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "During grip fighting, opponent has not yet established chest pressure or begun extracting legs, meaning you have maximum mobility and grip access. Once extraction begins, their chest weight pins you and their leg is already partially free, reducing your defensive options dramatically. Early defense when you have full range of motion and grip access has roughly double the success rate of late-stage defense."

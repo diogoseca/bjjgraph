@@ -74,7 +74,7 @@ description: "Learn to execute the Deep Half to X-Guard transition with precise 
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "They pull the trapped leg back while crossfacing — how do you start the X-guard transition?",
+      "name": "Deep Half to X-Guard, they pull the leg back: how do you start?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Use the crossface pressure to your advantage by timing the transition with their pull. As they pull backward, their crossface becomes less effective because their weight shifts away from you. Thread your inside hook behind their knee as the leg moves backward, using their extraction momentum to help seat the hook deeply. Transfer your near hand to their ankle simultaneously to prevent full extraction. The pull-back actually makes the inside hook easier to thread because their leg is moving toward your hook entry angle."
@@ -82,7 +82,7 @@ description: "Learn to execute the Deep Half to X-Guard transition with precise 
     },
     {
       "@type": "Question",
-      "name": "What is the most critical hook placement when transitioning from deep half to X-Guard?",
+      "name": "Deep Half to X-Guard: which hook placement matters most?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The inside hook behind the opponent's near knee is the most critical placement. This hook must pass completely behind the knee joint with your foot visible on the far side. A shallow hook that only reaches the back of the thigh provides insufficient control and allows easy extraction. Thread the hook using hip thrust rather than leg extension alone, and ensure the hook locks at the crook of the knee where it creates maximum leverage for elevation sweeps and prevents the opponent from simply kicking free."
@@ -90,7 +90,7 @@ description: "Learn to execute the Deep Half to X-Guard transition with precise 
     },
     {
       "@type": "Question",
-      "name": "Your inside hook is in but they sprawl before your outside leg lands — what adjustment?",
+      "name": "X-Guard, inside hook in, they sprawl early: what do you adjust?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "If only the inside hook is set and the opponent sprawls, evaluate the distance. If they are still within reach, immediately elevate with just the inside hook to off-balance them while racing to place your outside foot on their far hip. If they have created too much distance for the outside leg, convert to Single Leg X-Guard by bringing your outside leg to the same-side hip and hooking with both legs on one side. The inside hook gives you enough control to prevent full disengagement while you reconfigure."
@@ -98,7 +98,7 @@ description: "Learn to execute the Deep Half to X-Guard transition with precise 
     },
     {
       "@type": "Question",
-      "name": "What grip must you establish on the opponent's ankle before completing the X-Guard configuration?",
+      "name": "Deep Half to X-Guard: which grip do you need on their ankle first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Your near-side hand should secure a grip on the opponent's trapped ankle or heel, controlling the lower leg to prevent backward extraction. In gi, grab the pants at the ankle cuff. In no-gi, cup the heel or hook behind the Achilles tendon. This grip is the third point in a three-point control system alongside the inside hook and outside leg frame. Without ankle control, the opponent can simply step backward out of X-Guard, as leg hooks alone cannot prevent linear retreat when the opponent commits to extraction."
@@ -106,7 +106,7 @@ description: "Learn to execute the Deep Half to X-Guard transition with precise 
     },
     {
       "@type": "Question",
-      "name": "The top player drives their knee in to block your inside hook — what attack opens up?",
+      "name": "Deep Half to X-Guard, knee drive blocks your hook: what opens up?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When the opponent drives their knee forward to block the inside hook, they shift their weight toward you, which is the exact trigger for deep half sweeps. Abandon the X-Guard attempt and immediately attack with the waiter sweep, using their forward weight commitment against them. Alternatively, if their knee drive creates space on the far side, enter the old school sweep. The opponent faces a dilemma: resist the X-Guard transition by driving forward and expose themselves to deep half sweeps, or pull back and allow the X-Guard entry."
@@ -114,7 +114,7 @@ description: "Learn to execute the Deep Half to X-Guard transition with precise 
     },
     {
       "@type": "Question",
-      "name": "What hip angle to the opponent gives optimal sweeping leverage in completed X-guard?",
+      "name": "Completed X-Guard: what hip angle gives the best sweeping leverage?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Your body should be perpendicular to the opponent's trapped leg, forming a T-shape where your shoulders point approximately 90 degrees away from the direction their leg faces. This perpendicular angle maximizes sweeping leverage because your legs create forces that act at right angles to the opponent's base, which is the most mechanically efficient direction for off-balancing. A parallel angle reduces sweep power significantly because your forces align with their base direction rather than cutting across it."

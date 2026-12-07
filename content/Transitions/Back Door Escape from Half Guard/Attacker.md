@@ -74,7 +74,7 @@ description: "Master the Back Door Escape from Half Guard as the bottom player. 
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What position tells you the back door escape beats conventional half guard bottom options?",
+      "name": "Half Guard bottom: what tells you to use the Back Door Escape?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The back door escape becomes optimal when you are flattened in half guard with opponent's crossface controlling your head and their underhook preventing you from coming up to your side. If you cannot win the underhook battle after two or three attempts and opponent's weight is driving you flat, continuing to fight toward the opponent wastes energy and invites further deterioration. The key indicator is that your ability to hip escape toward the opponent has been neutralized by their crossface and forward pressure."
@@ -82,7 +82,7 @@ description: "Master the Back Door Escape from Half Guard as the bottom player. 
     },
     {
       "@type": "Question",
-      "name": "What is the critical timing window for initiating the back door escape?",
+      "name": "Back Door Escape: when is the best moment to start the turn?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The optimal timing window occurs when the top player shifts their weight, typically when they adjust their crossface, reach for a new grip, attempt to extract their trapped leg, or transition their hips for a passing attempt. During these weight shifts, their pressure momentarily decreases, creating the space needed to initiate the hip escape that starts the turning motion. Attempting the escape against fully committed static pressure requires significantly more energy and has substantially lower success rate."
@@ -90,7 +90,7 @@ description: "Master the Back Door Escape from Half Guard as the bottom player. 
     },
     {
       "@type": "Question",
-      "name": "What happens if you release the half guard leg trap before creating turning space?",
+      "name": "Back Door Escape: what do you lose by releasing the leg trap early?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Releasing the leg trap prematurely removes your only positional anchor without having the alternative structure in place. The opponent's trapped leg was the mechanism preventing them from passing to side control or mount. Without it, and without having started the turn, you lose both half guard retention and the escape opportunity simultaneously. The leg release must be integrated into the turning motion itself, not performed as a separate preparatory step."
@@ -98,7 +98,7 @@ description: "Master the Back Door Escape from Half Guard as the bottom player. 
     },
     {
       "@type": "Question",
-      "name": "Your opponent reacts to the back door escape by driving forward aggressively - how do you adjust?",
+      "name": "Back Door Escape, they drive forward hard: how do you adjust?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "If the opponent drives forward as you initiate the back door escape, their forward momentum actually assists the escape by reducing the pressure on your far hip. Use their forward drive to accelerate your turn, ensuring your elbows stay tight to prevent their arms from threading under your body. Their forward commitment makes it harder for them to follow laterally, so completing the turn quickly should create a clean turtle position. If they significantly overcommit, you may chain directly into a sit-through from turtle."
@@ -106,7 +106,7 @@ description: "Master the Back Door Escape from Half Guard as the bottom player. 
     },
     {
       "@type": "Question",
-      "name": "What grip and arm position must you maintain during the entire turning phase?",
+      "name": "Back Door Escape: where must your elbows stay during the whole turn?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "During the turn, elbows must remain pinched tight against your ribs with forearms pulled close to your body. Your near-side arm frames briefly against the opponent's hip to create initial space, then tucks in as the turn progresses. The far-side arm stays tight to your body and only posts on the mat at the very end when establishing turtle base. Any gap between your elbows and body creates an opening for the opponent to thread their arm for back control, front headlock, or darce choke."
@@ -114,7 +114,7 @@ description: "Master the Back Door Escape from Half Guard as the bottom player. 
     },
     {
       "@type": "Question",
-      "name": "They start getting grips on your back mid back door escape—how do you handle the transition?",
+      "name": "Back Door Escape, they start gripping your back: what do you do first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "If the opponent gets grips during the transition, prioritize completing the turtle base first before addressing the grips. A solid four-point turtle structure gives you the foundation to fight grips effectively, whereas fighting grips without a base leaves you vulnerable to being flattened or rolled. Once in turtle, immediately begin hand fighting the most threatening grip first, typically the choking hand in any seatbelt configuration, while maintaining tight elbows-to-knees defensive structure throughout."

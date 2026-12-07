@@ -68,7 +68,7 @@ description: "How to execute Open Guard to Deep Half in BJJ. Attacking perspecti
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the most critical safety consideration when entering deep half guard from open guard?",
+      "name": "Deep Half entry from open guard: where must your head go for safety?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The most critical safety consideration is ensuring your head passes to the outside of your opponent's near leg, never between their legs. Diving with your head between the legs creates extreme vulnerability to guillotine chokes and front headlock positions that can result in immediate submission. Your head must always be positioned outside the leg with chin tucked to maintain defensive integrity throughout the transition."
@@ -76,7 +76,7 @@ description: "How to execute Open Guard to Deep Half in BJJ. Attacking perspecti
     },
     {
       "@type": "Question",
-      "name": "Why is the hip escape step essential before diving underneath your opponent?",
+      "name": "Open Guard to Deep Half: what angle does the hip escape give you?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The hip escape creates the necessary 45-degree angle to safely and efficiently dive underneath your opponent's base. Without this angle, the entry becomes linear and predictable, making it easy for the opponent to stuff with a sprawl or crossface. The angular approach also protects your back from exposure during the transition, as your shoulders rotate toward the mat rather than remaining flat and vulnerable."
@@ -84,7 +84,7 @@ description: "How to execute Open Guard to Deep Half in BJJ. Attacking perspecti
     },
     {
       "@type": "Question",
-      "name": "Your opponent begins stepping their near leg backward as you initiate the dive — how do you adjust?",
+      "name": "Deep Half dive, they step their near leg back: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Follow their retreating leg with your dive, using your established grips to prevent full disengagement. If they create too much distance for the deep half entry, redirect immediately to single leg X-guard by hooking their retreating leg with both feet, or sit up to pursue a single leg takedown. The key is having a secondary plan rather than chasing a dead entry angle — their retreat has created different opportunities."
@@ -92,7 +92,7 @@ description: "How to execute Open Guard to Deep Half in BJJ. Attacking perspecti
     },
     {
       "@type": "Question",
-      "name": "What should you do immediately upon completing the deep half structure?",
+      "name": "Deep Half, structure just completed: what do you do right away?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Begin your sweeping sequence without any pause. The transition and sweep must be treated as one continuous motion because pausing gives your opponent time to establish crossface control, widen their base, and neutralize your leverage advantage. Flow directly into old school sweep, waiter sweep, or rolling back take depending on their weight distribution and defensive posture upon your arrival."
@@ -100,7 +100,7 @@ description: "How to execute Open Guard to Deep Half in BJJ. Attacking perspecti
     },
     {
       "@type": "Question",
-      "name": "How should your body be aligned relative to your opponent in proper deep half guard?",
+      "name": "Deep Half Guard: how is your body aligned relative to your opponent?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Your body should be perpendicular to your opponent's, forming a T-shape when viewed from above. This perpendicular alignment maximizes leverage for sweeps by allowing you to use your entire body structure against a portion of their base. If your body stays parallel, you lose the mechanical advantage that makes deep half effective and all sweeps become exponentially harder to execute."
@@ -108,7 +108,7 @@ description: "How to execute Open Guard to Deep Half in BJJ. Attacking perspecti
     },
     {
       "@type": "Question",
-      "name": "What are the three most important connection points during the entry, and in what order?",
+      "name": "Deep Half entry: what are the three connection points, in order?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "First, grips on opponent's pants or belt before initiating the dive — these provide pulling power to thread your body underneath. Second, near arm wrap around the back of opponent's far leg immediately upon clearing their knee — this secures structural integrity. Third, bottom leg underhook across opponent's far hip to complete the deep half structure and establish sweeping mechanics. Each builds on the previous one and skipping any step compromises the position."

@@ -249,7 +249,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the optimal timing window for initiating the ghost escape to open guard from side control?",
+        "question": "Ghost Escape to open guard: when is the best moment to start the turn?",
         "answer": "The optimal timing is when the opponent shifts weight to their upper body for crossface pressure, adjusts grips, or initiates a submission setup that moves their hip pressure away from your midsection. Any moment when their hips lighten against yours creates the window because the knee thread requires hip freedom to rotate and insert. Attempting against fully settled hip pressure will fail regardless of technique quality.",
         "answer_line": "Turn when their hips lighten",
         "distractors": {
@@ -260,10 +260,11 @@
           "trap": [
             "Force it under heavy hip pressure"
           ]
-        }
+        },
+        "id": "cc1008ff"
       },
       {
-        "question": "What distinguishes this technique from the standard ghost escape that targets turtle?",
+        "question": "Ghost Escape variant: what sets it apart from the turtle version?",
         "answer": "The critical distinction is the timing of the knee insertion. In the standard ghost escape, the practitioner completes the full rotation to hands and knees in turtle. In this variant, the near knee threads between the bodies during the turn itself, landing directly in open guard and bypassing turtle entirely. This eliminates back exposure but requires more precise timing and hip mechanics during the rotation phase.",
         "answer_line": "Knee threads mid-turn to guard",
         "distractors": {
@@ -274,10 +275,11 @@
           "trap": [
             "Insert knee before rotating"
           ]
-        }
+        },
+        "id": "939fc482"
       },
       {
-        "question": "What is the most critical mechanical detail during the knee threading phase?",
+        "question": "Ghost Escape, knee threading: what is the most important detail?",
         "answer": "The knee must be driven through the gap between your midsection and the opponent's chest while the turn is actively creating that gap, not after the turn is complete. The gap is temporary and closes as the opponent adjusts position, so the knee insertion and hip rotation must occur simultaneously as one integrated movement. Attempting to insert the knee as a separate step after turning results in the gap closing before the knee can clear.",
         "answer_line": "Thread knee during the turn",
         "distractors": {
@@ -288,10 +290,11 @@
           "trap": [
             "Pause mid-turn to insert knee"
           ]
-        }
+        },
+        "id": "95825705"
       },
       {
-        "question": "What two errors make the ghost escape end in turtle instead of direct guard recovery?",
+        "question": "Ghost Escape to guard: which two errors leave you in turtle instead?",
         "answer": "The first is threading the knee too late, after the turn has completed and the gap has closed, which forces the standard ghost escape turtle outcome. The second is insufficient frame pressure against the opponent's hip during the turn, which allows them to follow your rotation closely enough that there is no gap for the knee to enter. Both failures convert the technique into the standard ghost escape rather than achieving direct guard recovery.",
         "answer_line": "Late knee, weak hip frame",
         "distractors": {
@@ -302,10 +305,11 @@
           "trap": [
             "Skip the frame, turn faster"
           ]
-        }
+        },
+        "id": "98798752"
       },
       {
-        "question": "What frame must be established before initiating the turn, and what purpose does it serve?",
+        "question": "Ghost Escape to guard: which frame do you set before turning?",
         "answer": "A near-side forearm frame positioned against the opponent's hip bone or across their waist is essential before turning. This frame serves dual purposes: it creates initial separation between your midsection and the opponent's chest so the turn can begin, and it acts as a barrier that prevents the opponent from following your rotation. Without this frame, the opponent's chest stays connected to your torso throughout the turn, eliminating the gap needed for knee insertion.",
         "answer_line": "Forearm frame on their hip",
         "distractors": {
@@ -316,10 +320,11 @@
           "trap": [
             "No frame, turn explosively"
           ]
-        }
+        },
+        "id": "dbe581a2"
       },
       {
-        "question": "They crossface heavily as you set up the ghost escape; how does that change your approach?",
+        "question": "Ghost Escape, they crossface heavily: how do you change your approach?",
         "answer": "Heavy crossface pressure actually assists the ghost escape because you turn in the direction the crossface pushes you rather than fighting against it. The crossface energy converts into turning momentum. However, heavy crossface often comes with reduced hip pressure, which is exactly the condition this technique requires. Use the crossface direction to fuel your turn while exploiting the lighter hip contact to execute the knee thread.",
         "answer_line": "Turn with the crossface push",
         "distractors": {
@@ -330,10 +335,11 @@
           "trap": [
             "Push back into the crossface"
           ]
-        }
+        },
+        "id": "7c44ec44"
       },
       {
-        "question": "They follow your ghost escape turn and block the knee insertion; what is your adjustment?",
+        "question": "Ghost Escape, they follow your turn and block the knee: what now?",
         "answer": "Accept the turtle position rather than forcing a failed knee thread. Complete the standard ghost escape rotation to hands and knees, then immediately work guard recovery from turtle via sit-through, granby roll, or technical stand-up. The turn itself still creates a valuable escape from side control even when the knee insertion fails. Forcing the knee against a closely following opponent wastes energy and may stall you in a vulnerable mid-rotation position.",
         "answer_line": "Accept turtle, then recover guard",
         "distractors": {
@@ -344,10 +350,11 @@
           "trap": [
             "Stall mid-turn to reset"
           ]
-        }
+        },
+        "id": "0ab04547"
       },
       {
-        "question": "After threading the knee and facing them, how do you establish open guard controls?",
+        "question": "Ghost Escape, knee through, facing them: how do you set open guard?",
         "answer": "The instant your knee clears and you face the opponent, your primary hand must secure a grip on their nearest sleeve or wrist to prevent them from immediately driving forward to re-pass. Your secondary hand controls their collar, far sleeve, or frames against their shoulder. Your feet should be immediately active on their hips or shins to manage distance. Guard without active grips and foot engagement is not sustainable and will be re-passed within seconds.",
         "answer_line": "Grip sleeve, frame, feet active",
         "distractors": {
@@ -358,10 +365,11 @@
           "trap": [
             "Sit back with no grips or feet"
           ]
-        }
+        },
+        "id": "ddcddfd7"
       },
       {
-        "question": "What mechanical principle makes the ghost escape work better than a standard shrimp escape?",
+        "question": "Ghost Escape: what principle makes it beat a standard shrimp?",
         "answer": "The Ghost Escape uses circular rotational motion rather than linear shrimping movement. This creates angles that disrupt the top player's perpendicular weight distribution in ways they cannot easily follow, because their base is designed to resist lateral movement, not rotational movement. The circular path also generates momentum that compounds through the escape.",
         "answer_line": "Circular motion beats their base",
         "distractors": {
@@ -372,7 +380,8 @@
           "trap": [
             "Push straight into their base"
           ]
-        }
+        },
+        "id": "3c1d9d1f"
       },
       {
         "question": "When is the optimal timing window to initiate the Ghost Escape?",
@@ -389,7 +398,7 @@
         }
       },
       {
-        "question": "With a heavy crossface and their hand blocking your hip, how do you create the ghost escape?",
+        "question": "Heavy crossface, hand on hip: how do you create the Ghost Escape?",
         "answer": "First establish a frame against their shoulder with your far arm to create minimal separation. Then use a short explosive bridge into the opponent to momentarily lift their chest weight, which also forces a reaction in their hip-blocking hand. The moment their weight shifts upward from the bridge, explosively rotate your hips away to begin the ghost motion before they can resettle.",
         "answer_line": "Bridge to lift, then rotate",
         "distractors": {
@@ -400,10 +409,11 @@
           "trap": [
             "Bridge without a shoulder frame"
           ]
-        }
+        },
+        "id": "9c34704b"
       },
       {
-        "question": "Why is it critical to keep your chin tucked throughout the entire Ghost Escape rotation?",
+        "question": "Ghost Escape: what does a tucked chin do during the rotation?",
         "answer": "Keeping the chin tucked protects the neck from guillotine and front headlock attacks during the vulnerable rotational phase, makes the body more compact which improves rotational efficiency, and prevents the opponent from controlling your head position. A lifted chin also disrupts the forward rolling mechanics needed to complete the escape smoothly.",
         "answer_line": "Protects neck, aids rotation",
         "distractors": {
@@ -414,10 +424,11 @@
           "trap": [
             "Lift chin to see the exit"
           ]
-        }
+        },
+        "id": "597b4004"
       },
       {
-        "question": "Which ghost escape step is most commonly missed, and why does it stall the escape?",
+        "question": "Ghost Escape: which step is most often missed, stalling the escape?",
         "answer": "The bottom arm extraction is the most commonly failed step. As the body rotates, the arm closest to the mat must be actively pulled across the torso with the elbow tight to the ribs. Without this extraction, the arm gets trapped underneath the body, physically preventing the rotation from completing. Practitioners must drill this extraction in isolation until it becomes automatic.",
         "answer_line": "Extract bottom arm early",
         "distractors": {
@@ -428,10 +439,11 @@
           "trap": [
             "Leave bottom arm trapped under"
           ]
-        }
+        },
+        "id": "48f3d796"
       },
       {
-        "question": "They step over toward mount as you start the ghost escape rotation; what are your two options?",
+        "question": "Ghost Escape, they step over toward mount: what are your two options?",
         "answer": "Option one: keep your bottom knee tight to your chest to physically block the leg from crossing over, which buys time to either complete the rotation or abandon and re-frame. Option two: accelerate the rotation dramatically, completing the escape to turtle before the mount is fully established. The choice depends on how far the mount transition has progressed when you recognize it.",
         "answer_line": "Block with knee or speed up",
         "distractors": {
@@ -442,10 +454,11 @@
           "trap": [
             "Freeze and wait it out"
           ]
-        }
+        },
+        "id": "66979dea"
       },
       {
-        "question": "After completing the Ghost Escape to turtle, what should your immediate priorities be?",
+        "question": "Ghost Escape, you reach turtle: what are your immediate priorities?",
         "answer": "Immediately establish a tight defensive turtle with elbows pressed to inner knees, chin tucked, and hips elevated. Begin hand fighting to prevent the opponent from establishing seatbelt or harness control. Do not remain static in turtle. Within 2-3 seconds, initiate either a technical stand-up if space allows, a guard recovery via sit-through or granby roll, or a single leg attack if the opponent's base is compromised.",
         "answer_line": "Tight turtle, then exit fast",
         "distractors": {
@@ -456,10 +469,11 @@
           "trap": [
             "Stay static in turtle position"
           ]
-        }
+        },
+        "id": "1aadb2a0"
       },
       {
-        "question": "How does the Ghost Escape execution differ between gi and no-gi grappling?",
+        "question": "Ghost Escape: how does it differ between gi and no-gi?",
         "answer": "In no-gi, the escape is generally faster because there is less friction to resist rotation, but you may need to secure an underhook before initiating since you lack gi collar grips for leverage. In gi, you can use collar grips to aid the rotation, but the opponent can also use gi grips to slow or stop your movement. The no-gi version requires more explosive commitment while the gi version allows slightly more setup time.",
         "answer_line": "No-gi faster, needs underhook",
         "distractors": {
@@ -470,10 +484,11 @@
           "trap": [
             "Rely on collar grip in no-gi"
           ]
-        }
+        },
+        "id": "4e83c2c1"
       },
       {
-        "question": "What conditions indicate you should abandon a Ghost Escape attempt and switch to a different escape?",
+        "question": "Ghost Escape: what signs tell you to switch to a different escape?",
         "answer": "Abandon the Ghost Escape if the opponent successfully sprawls and resettles heavy weight on your hips during the initial rotation, if you feel them stepping over for mount and your knee block fails, or if they secure a tight front headlock before you can complete the roll. In each case, return to defensive frames and switch to an elbow escape, bridge-and-roll, or wait for the next timing window rather than forcing a stalled rotation.",
         "answer_line": "Sprawl, mount step, or headlock",
         "distractors": {
@@ -484,7 +499,8 @@
           "trap": [
             "Keep forcing the same rotation"
           ]
-        }
+        },
+        "id": "367a9187"
       },
       {
         "question": "Why must the rotation be continuous rather than executed in stages?",
@@ -602,7 +618,7 @@
     ],
     "flashcards": [
       {
-        "question": "As top player, what earliest cue shows a ghost escape to guard rather than a hip escape?",
+        "question": "Side Control top: which frame is the earliest cue of a Ghost Escape?",
         "answer": "The earliest cue is the opponent establishing a forearm frame against your hip rather than against your shoulder or neck. Traditional hip escapes use shoulder frames to create space to shrimp toward you, while the ghost escape to guard uses the hip frame to prevent you from following the turn away from you. The frame placement tells you which direction the escape will go.",
         "answer_line": "Frame against your hip, not neck",
         "distractors": {
@@ -613,7 +629,8 @@
           "trap": [
             "Ignore frames, watch their feet"
           ]
-        }
+        },
+        "id": "03d253bd"
       },
       {
         "question": "Ghost Escape, they ride your crossface to turn: what stops the turn?",
@@ -631,7 +648,7 @@
         "id": "19c4b6e7"
       },
       {
-        "question": "The opponent has already begun turning and you cannot stop the rotation. What is your best response?",
+        "question": "Side Control top, their Ghost Escape turn can't be stopped: what now?",
         "answer": "Follow the turn aggressively by driving your chest onto their back and closing the gap between your bodies so their knee cannot thread through. Your goal shifts from preventing the escape to preventing the guard recovery. If you close the gap successfully, they arrive in turtle rather than guard, giving you back attack opportunities from turtle top, which is a much better outcome than allowing direct guard recovery.",
         "answer_line": "Chase their back, close the gap",
         "distractors": {
@@ -642,10 +659,11 @@
           "trap": [
             "Back off to reset position"
           ]
-        }
+        },
+        "id": "3b0e7b30"
       },
       {
-        "question": "How should you adjust your side control maintenance against an opponent known to use this escape?",
+        "question": "Side Control top vs Ghost Escape: what do you press and strip?",
         "answer": "Prioritize maximum hip-to-hip contact with your weight distributed more toward their hips than their upper body. Proactively strip any near-side hip frames the moment they appear. Reduce reliance on heavy crossface pressure since it can fuel the turn. Stay alert for the bridge-to-rotation combination and be prepared to either drive hips low or immediately follow the turn within the first half-second of rotation.",
         "answer_line": "Heavy hip pressure, strip frames",
         "distractors": {
@@ -656,10 +674,11 @@
           "trap": [
             "Rely mainly on crossface control"
           ]
-        }
+        },
+        "id": "1133ce14"
       },
       {
-        "question": "What makes defending this variant different from defending the standard ghost escape to turtle?",
+        "question": "Knee-thread Ghost Escape, top: how does defending it differ?",
         "answer": "The standard ghost escape simply requires stopping the rotation to prevent turtle. This variant adds the knee threading phase, meaning you have a secondary line of defense: even if you cannot stop the turn, you can still prevent the guard recovery by following closely enough to deny the knee insertion. This means following the turn to turtle top is a viable and favorable defensive outcome, whereas against the standard ghost escape, following to turtle is the expected result.",
         "answer_line": "Can still deny knee, get turtle",
         "distractors": {
@@ -670,10 +689,11 @@
           "trap": [
             "Give up once the turn starts"
           ]
-        }
+        },
+        "id": "27435240"
       },
       {
-        "question": "What is the earliest physical cue that indicates a Ghost Escape attempt is beginning?",
+        "question": "Side Control top: what do you feel first when a Ghost Escape starts?",
         "answer": "The earliest cue is feeling the bottom player's hips begin to rotate away from you in a circular motion toward their stomach, as opposed to the linear lateral shrimping movement of a standard hip escape. This rotational hip movement, often preceded by a short bridge, is the signature initiation of the Ghost Escape and your response window is extremely short once it begins.",
         "answer_line": "Hips rotate circular, not lateral",
         "distractors": {
@@ -684,7 +704,8 @@
           "trap": [
             "Wait for full turtle to react"
           ]
-        }
+        },
+        "id": "79764916"
       },
       {
         "question": "Ghost Escape, on top: what stops its start better than a crossface?",
@@ -702,7 +723,7 @@
         "id": "60bbdec0"
       },
       {
-        "question": "Their hips have rotated 90 degrees into the ghost escape; what is your best counter now?",
+        "question": "Ghost Escape, their hips turned 90 degrees: what is your best counter?",
         "answer": "At this stage the rotation is too advanced to flatten them back to side control. Your best option is to step over to mount by swinging your far leg across their turning body, or to follow the rotation and immediately secure seatbelt control for a back take as they complete to turtle. Trying to push them flat at this point will likely fail and waste your positional opportunity.",
         "answer_line": "Step to mount or take the back",
         "distractors": {
@@ -713,10 +734,11 @@
           "trap": [
             "Push down to flatten them out"
           ]
-        }
+        },
+        "id": "56cd945a"
       },
       {
-        "question": "How do you maintain side control against an opponent known for the Ghost Escape?",
+        "question": "Side control, top, vs Ghost Escape: how do you keep control?",
         "answer": "Against a known Ghost Escape practitioner, prioritize maximum hip-to-hip contact with your hips slightly behind theirs to block rotation. Actively strip any frames they attempt to establish. Stay alert for the bridge-to-rotation combination, and be prepared to immediately sprawl or step to mount at the first sign of circular hip movement. Keep your weight more distributed toward their hips than their upper body.",
         "answer_line": "Hips behind theirs, strip frames",
         "distractors": {
@@ -727,10 +749,11 @@
           "trap": [
             "Chase upper body control only"
           ]
-        }
+        },
+        "id": "493e69bf"
       },
       {
-        "question": "They complete the Ghost Escape to turtle: what are your immediate priorities on top?",
+        "question": "Turtle top after a Ghost Escape: what are your immediate priorities?",
         "answer": "Immediately pursue seatbelt or harness control by driving your chest onto their back and securing the over-under grip. Do not allow space between your chest and their back. Prevent them from standing by keeping your hips close to theirs and begin working to insert hooks for full back control. The first 2-3 seconds after they reach turtle are your best window before they can initiate guard recovery or a technical stand-up.",
         "answer_line": "Seatbelt now, deny the stand-up",
         "distractors": {
@@ -741,7 +764,8 @@
           "trap": [
             "Back off to avoid a scramble"
           ]
-        }
+        },
+        "id": "1a9b2d17"
       }
     ],
     "training_progressions": [

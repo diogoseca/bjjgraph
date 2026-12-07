@@ -950,7 +950,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the optimal foot placement for maintaining feet on hips guard and why?",
+        "question": "Feet on Hips Guard: where do you place your feet on their body?",
         "answer": "Place the ball of each foot directly on the opponent's hip bones (anterior superior iliac spine landmarks), not on the thighs or stomach. This bony contact point provides maximum structural stability and pushing efficiency because bone-on-bone contact transmits force more effectively than pressing against soft tissue. The ball of the foot creates a broad, stable pushing surface while maintaining sensitivity to the opponent's weight shifts and movement.",
         "answer_line": "Ball of foot on hip bones",
         "distractors": {
@@ -961,10 +961,11 @@
           "trap": [
             "Toes dug into the ribs"
           ]
-        }
+        },
+        "id": "73acba73"
       },
       {
-        "question": "Your opponent grabs both of your ankles - what immediate adjustment do you make?",
+        "question": "Feet on Hips Guard, they grab both your ankles: what do you do first?",
         "answer": "React instantly by retracting both legs toward your chest while simultaneously pulling your hips back and creating an angle to one side. As you retract, fight to strip at least one ankle grip by circling your foot and pulling sharply. Immediately transition to an alternative guard position such as butterfly guard by placing hooks inside their thighs, or create enough distance to reset your feet back on their hips. Never allow them to control both ankles while your hips remain flat and stationary.",
         "answer_line": "Retract legs, angle, strip grip",
         "distractors": {
@@ -975,10 +976,11 @@
           "trap": [
             "Keep hips flat and wait"
           ]
-        }
+        },
+        "id": "defeb971"
       },
       {
-        "question": "What are the essential grips for maintaining an effective feet on hips guard?",
+        "question": "Feet on Hips Guard: which grips do you fight for first?",
         "answer": "Prioritize sleeve grips at the wrists or elbows, which allow you to control the opponent's ability to grab your legs and provide pulling power to coordinate with your leg frames. Secondary options include collar grips for posture control and to threaten chokes, or pants grips at the knees to prevent them from stepping around your frames. Always fight to establish grips before the opponent can secure their own passing grips on your ankles or pants.",
         "answer_line": "Sleeve grips are priority",
         "distractors": {
@@ -989,10 +991,11 @@
           "trap": [
             "Grip their far pant leg"
           ]
-        }
+        },
+        "id": "cf5c7376"
       },
       {
-        "question": "How do you maintain hip elevation and why is this critical for guard retention?",
+        "question": "Feet on Hips Guard: how do you keep your hips up for guard retention?",
         "answer": "Maintain hip elevation by engaging your core muscles and keeping a curved lower back, creating space between your lower back and the mat. This elevated position preserves your ability to rotate, angle, and move your hips freely. When hips flatten to the mat, you lose mobility and the opponent can settle their weight, pin your legs, and systematically advance their pass. The curved spine position also generates stronger pushing power through your leg frames.",
         "answer_line": "Curve back, lift hips off mat",
         "distractors": {
@@ -1003,10 +1006,11 @@
           "trap": [
             "Relax hips flat to save energy"
           ]
-        }
+        },
+        "id": "5a7c4f55"
       },
       {
-        "question": "The opponent begins circling laterally to your left side - how do you track their movement?",
+        "question": "Feet on Hips Guard, they circle to your left: how do you track them?",
         "answer": "Walk your hips in the same direction they're moving by using your shoulders and feet to scoot your body, keeping your feet centered on their hips and your chest facing them squarely. Adjust your foot pressure by pushing slightly harder with your right foot to track their leftward movement. If you have sleeve grips, use them to pull their upper body back toward your centerline while your legs redirect their hips. Never allow them to achieve a perpendicular angle to your body.",
         "answer_line": "Walk hips to match their circle",
         "distractors": {
@@ -1017,10 +1021,11 @@
           "trap": [
             "Turn your back to reset angle"
           ]
-        }
+        },
+        "id": "7fb8c5e8"
       },
       {
-        "question": "In feet on hips guard, how do you respond when they drive forward hard into your frames?",
+        "question": "Feet on Hips Guard, they drive hard into your frames: what do you do?",
         "answer": "Use their forward momentum against them by pulling them even further forward with your grips while extending your legs to load their weight onto your feet. This creates the setup for sweeps like the scissor sweep or pendulum sweep. If the sweep opportunity passes, redirect their forward pressure to one side by angling your hips and extending one leg more than the other, creating space to recover to closed guard or transition to De La Riva guard on the side they're now committed toward.",
         "answer_line": "Pull them forward, load sweep",
         "distractors": {
@@ -1031,10 +1036,11 @@
           "trap": [
             "Release grips and turtle up"
           ]
-        }
+        },
+        "id": "bed0d513"
       },
       {
-        "question": "How do you recover position after the opponent partially passes one foot off your hip?",
+        "question": "Feet on Hips Guard, one foot passed off your hip: how do you recover?",
         "answer": "Immediately hip escape away from the side where you've lost foot placement, creating space and preventing them from achieving chest-to-chest contact. Use your remaining foot on their hip to push and create distance while your free leg either resets to their hip or transitions to a hook position such as butterfly or De La Riva. Simultaneously use your grips to prevent them from advancing further and create pulling tension that helps you recover your guard structure. Speed and immediate reaction are critical - never accept a partial pass without fighting to recover.",
         "answer_line": "Hip escape away, reset frame",
         "distractors": {
@@ -1045,10 +1051,11 @@
           "trap": [
             "Turn to the mat and stall"
           ]
-        }
+        },
+        "id": "12930df1"
       },
       {
-        "question": "Your legs are fatiguing in feet on hips guard. How do you manage energy and keep the guard working?",
+        "question": "Feet on Hips Guard, your legs tire: how do you manage your energy?",
         "answer": "Alternate between full leg extension pushing and brief recovery periods where you bend your knees slightly while maintaining ball-of-foot contact on the hips. Use your grips to share the workload with your upper body rather than relying solely on leg frames for distance management. Create momentary rest windows by threatening sweep attempts that force the opponent to reset their grips and posture. If fatigue becomes critical, proactively transition to a lower-energy guard like closed guard or butterfly guard before your frames weaken to the point where the opponent can break through. The key is recognizing the threshold where diminishing frame strength makes the position untenable and transitioning early rather than holding on until your frames collapse entirely.",
         "answer_line": "Alternate push, rest, threaten sweep",
         "distractors": {
@@ -1059,7 +1066,8 @@
           "trap": [
             "Fully relax legs to recover"
           ]
-        }
+        },
+        "id": "5ff9e0e1"
       }
     ],
     "clips": [

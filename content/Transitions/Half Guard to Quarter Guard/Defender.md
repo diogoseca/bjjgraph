@@ -56,7 +56,7 @@ description: "Complete defensive guide against the Transition to Quarter Guard. 
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Half guard bottom: earliest cues that the top player is transitioning to quarter guard?",
+      "name": "Half Guard bottom: what is the earliest cue of a Quarter Guard move?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cues are heavy crossface establishment with their shoulder driving into your far cheek, active stripping of your underhook through whizzer or shoulder pressure, and incremental forward hip pressure that compresses your half guard space. These preparatory actions occur before any actual leg extraction begins and represent the optimal defensive window—responding to these early cues allows you to disrupt the transition before it gains momentum."
@@ -64,7 +64,7 @@ description: "Complete defensive guide against the Transition to Quarter Guard. 
     },
     {
       "@type": "Question",
-      "name": "Your underhook has been stripped and the top player is advancing—what is your immediate priority?",
+      "name": "Half Guard, underhook stripped and they advance: what do you do first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Your immediate priority is establishing an alternative defensive structure within two seconds. The best options in order are: attempt to recover the underhook with an explosive hip escape and arm insertion, establish a strong knee shield frame by inserting your shin across their body, or commit to a deep half guard entry if their weight is forward. The worst option is remaining flat without any control structure, as this guarantees pass completion within seconds. Choose one option and commit fully rather than half-attempting multiple defenses."
@@ -72,7 +72,7 @@ description: "Complete defensive guide against the Transition to Quarter Guard. 
     },
     {
       "@type": "Question",
-      "name": "When is the optimal timing window to attempt a sweep during the Transition to Quarter Guard defense?",
+      "name": "Defending Quarter Guard transition: when do you time your sweep?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The optimal sweep timing is when the top player shifts their weight forward to advance their hips, particularly when they post a hand on the mat for balance during the advancement. This forward weight commitment temporarily reduces their base and creates the mechanical conditions for successful sweep execution. Attempting sweeps before they commit forward means fighting against a stable base, while waiting until quarter guard is established means sweeping from a structurally compromised position with reduced leverage."
@@ -80,7 +80,7 @@ description: "Complete defensive guide against the Transition to Quarter Guard. 
     },
     {
       "@type": "Question",
-      "name": "How do you determine whether to fight for guard retention or transition to deep half guard?",
+      "name": "Half Guard bottom: when do you fight to retain guard, not go deep?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The decision depends on your underhook status and the degree of hip advancement. If your underhook is intact and their knee has not yet passed your hip centerline, fight for guard retention through underhook activity and hip escaping. If your underhook has been stripped and their weight is committed forward past your hip line, transition to deep half guard by diving underneath their body. The key decision point is whether you can realistically recover the underhook—if yes, retain guard; if no, transition immediately rather than fighting a losing battle."

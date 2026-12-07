@@ -99,7 +99,7 @@
     ],
     "flashcards": [
       {
-        "question": "They pump their hips backward to make space in Inside Sankaku — how do you keep control?",
+        "question": "Inside Sankaku, they pump their hips back: how do you keep control?",
         "answer": "Follow their hip movement by driving your own hips forward while maintaining the figure-four leg configuration. Use your core to close the distance they create. Your outside leg should actively pull their knee toward you as you advance your hips, preventing them from extracting the trapped leg. The key is anticipating the movement and matching their hip escape with your own forward pressure.",
         "answer_line": "Drive hips forward, follow escape",
         "distractors": {
@@ -110,10 +110,11 @@
           "trap": [
             "Release legs to re-angle entry"
           ]
-        }
+        },
+        "id": "f216706d"
       },
       {
-        "question": "Which three control points must be set before you attack the inside heel hook?",
+        "question": "Inside Sankaku: which three control points come before the heel hook?",
         "answer": "The three essential control points are: (1) Hip-to-hip connection - your hips must be tight against opponent's hips to prevent escape distance, (2) Knee line control - your legs must block their ability to rotate their knee past the barrier created by your leg configuration, and (3) Proper heel exposure - the heel must be facing toward your centerline with your grip positioning established. Only when all three are secured should you commit to the submission.",
         "answer_line": "Hip connection, knee line, heel",
         "distractors": {
@@ -124,10 +125,11 @@
           "trap": [
             "Heel grip before hip control"
           ]
-        }
+        },
+        "id": "4d5812d1"
       },
       {
-        "question": "They rotate away to clear the knee line from Inside Sankaku — how do you shut that down?",
+        "question": "Inside Sankaku, top, they rotate off your knee line: what do you do?",
         "answer": "When they rotate away attempting to clear the knee line, immediately adjust your outside leg to follow their movement and maintain the barrier. Drive your hips forward and angle slightly to cut off their rotation path. If they continue the rotation, be ready to transition to Outside Ashi-Garami where you can attack the outside heel hook instead. The rotation that clears one heel hook often exposes the other.",
         "answer_line": "Follow rotation, drive hips forward",
         "distractors": {
@@ -138,10 +140,11 @@
           "trap": [
             "Let rotation clear, chase submission"
           ]
-        }
+        },
+        "id": "d5b26590"
       },
       {
-        "question": "What grip configuration provides the strongest control for the inside heel hook finish?",
+        "question": "Inside Sankaku, top: what grip gives the strongest heel hook finish?",
         "answer": "The optimal grip uses a two-on-one configuration where both hands control the ankle and heel. Your blade hand (the hand closer to the heel) wraps around the Achilles tendon with the blade of your wrist positioned against the heel. Your secondary hand grabs your own wrist or forearm to reinforce the position. Keep elbows tight to your body and the foot tucked into your armpit for maximum breaking power.",
         "answer_line": "Two-on-one grip, blade on heel",
         "distractors": {
@@ -152,10 +155,11 @@
           "trap": [
             "Uncross legs to crank harder"
           ]
-        }
+        },
+        "id": "afe94315"
       },
       {
-        "question": "They hide the heel against their own hip — what pressure forces exposure in Inside Sankaku?",
+        "question": "Inside Sankaku, they hide the heel on their hip: what forces it out?",
         "answer": "Apply consistent hip pressure forward while using your inside leg to elevate their knee slightly. This creates tension on their hip flexor and makes maintaining the hidden heel position exhausting. Alternatively, transition to toe hold attack which targets the foot regardless of heel hiding. The pressure forces them to choose between exhaustion defending heel exposure or accepting a different submission threat.",
         "answer_line": "Hip pressure, elevate knee, toe hold",
         "distractors": {
@@ -166,10 +170,11 @@
           "trap": [
             "Abandon position, chase kneebar"
           ]
-        }
+        },
+        "id": "5f28d802"
       },
       {
-        "question": "What signals a rolling escape from Inside Sankaku, and how do you counter it?",
+        "question": "Inside Sankaku, they roll to escape: how do you counter it?",
         "answer": "The tell-tale signs are: shoulder dipping toward the mat, head turning toward their trapped leg, and hip loading to initiate the roll. Counter by immediately driving your weight down into the entanglement, pulling their trapped knee tighter to your body, and using your outside hand to post or grab their far hip to prevent the rotation. If they commit fully, follow the roll and transition to Saddle for even tighter control.",
         "answer_line": "Weight down, follow roll to Saddle",
         "distractors": {
@@ -180,10 +185,11 @@
           "trap": [
             "Let them roll free, reset guard"
           ]
-        }
+        },
+        "id": "03e331b4"
       },
       {
-        "question": "How do you manage energy holding Inside Sankaku against an actively defending opponent?",
+        "question": "Inside Sankaku, top: how do you save energy against their escapes?",
         "answer": "Distribute weight through your hips rather than using arm strength for control. Maintain steady, consistent pressure rather than explosive movements that drain energy quickly. Let the position do the work - the mechanical advantage of the entanglement means small adjustments maintain control against larger escape efforts. Be patient and wait for them to tire from defensive efforts before committing to submission attempts.",
         "answer_line": "Hip pressure, patient, not arms",
         "distractors": {
@@ -194,10 +200,11 @@
           "trap": [
             "Rush finish before they tire"
           ]
-        }
+        },
+        "id": "bd91cf96"
       },
       {
-        "question": "They partly extracted their leg but have not escaped — how do you recover full Inside Sankaku?",
+        "question": "Inside Sankaku, top, their leg is partly out: how do you recover?",
         "answer": "Immediately re-engage your inside leg hook under their thigh while driving your hips forward to close the gap. Use your outside leg to recapture knee line control by pressing down on their leg above the knee. Grab their ankle with your hands to prevent further extraction while your legs reestablish the full figure-four configuration. The key is quick reaction - once they fully extract, recovery becomes exponentially harder.",
         "answer_line": "Re-hook leg, recapture knee line",
         "distractors": {
@@ -208,7 +215,8 @@
           "trap": [
             "Chase heel grip, ignore leg recovery"
           ]
-        }
+        },
+        "id": "c24dbb00"
       }
     ],
     "decision_tree": [
@@ -627,7 +635,7 @@
     ],
     "flashcards": [
       {
-        "question": "They have Inside Sankaku and are reaching for your heel — what is your immediate priority?",
+        "question": "Inside Sankaku bottom, they reach for your heel: what do you do first?",
         "answer": "Immediately hide your heel by pressing it tightly against your own hip, turning your toes inward and your knee outward to create maximum protection. Your hand closest to the trapped leg should reach down to grab your own foot or ankle to assist in keeping the heel hidden. This buys time to address the positional aspects of the escape and prevents the submission from being locked before you can create space.",
         "answer_line": "Hide heel against your own hip",
         "distractors": {
@@ -638,10 +646,11 @@
           "trap": [
             "Expose heel to kick free"
           ]
-        }
+        },
+        "id": "c8c37c1a"
       },
       {
-        "question": "What positioning error under Inside Sankaku most often hands your opponent the Saddle?",
+        "question": "Inside Sankaku, bottom: what error most often gives them the Saddle?",
         "answer": "The most common mistake is turning into the opponent attempting to pass the knee line. When you rotate toward them, you actually assist their entry into the Saddle by bringing your second leg into the entanglement. The correct escape direction is always away from the opponent - create distance by moving your hips backward and away, not through them. This fundamental directional error accounts for most Saddle transitions from Inside Sankaku.",
         "answer_line": "Turning in feeds the Saddle entry",
         "distractors": {
@@ -652,10 +661,11 @@
           "trap": [
             "Swing free leg across their body"
           ]
-        }
+        },
+        "id": "4c9a01f6"
       },
       {
-        "question": "How do you know when to tap versus when escape is still possible in Inside Sankaku?",
+        "question": "Inside Sankaku bottom: what tells you to tap instead of keep escaping?",
         "answer": "Tap immediately when: (1) opponent has secured a firm two-on-one grip on your heel with their wrist blade positioned against the Achilles, (2) you feel rotational pressure beginning on your heel, or (3) you cannot freely move your foot within their grip. If your heel is still hidden, they don't have grip control, or you can still rotate your foot, escape is possible. The inside heel hook can cause career-ending injury in milliseconds once locked - there is no time to assess mid-submission.",
         "answer_line": "Tap: blade grip + rotation begins",
         "distractors": {
@@ -666,10 +676,11 @@
           "trap": [
             "Keep fighting once rotation starts"
           ]
-        }
+        },
+        "id": "fd7914e8"
       },
       {
-        "question": "They lose hip connection while adjusting grips in Inside Sankaku — what escape opens up?",
+        "question": "Inside Sankaku bottom, they lose hip connection: what escape opens up?",
         "answer": "The loss of hip connection is your primary escape window. Immediately pump your hips backward to extend the distance, using your free leg to push off their hip or the mat. As you create space, begin extracting your trapped leg by pulling your knee toward your chest while your hips move away. Your goal is to create enough distance that their leg configuration can no longer maintain the figure-four around your leg. Speed is critical - this window closes quickly.",
         "answer_line": "Pump hips back, extract knee",
         "distractors": {
@@ -680,10 +691,11 @@
           "trap": [
             "Turn into them to create space"
           ]
-        }
+        },
+        "id": "616df17b"
       },
       {
-        "question": "What grips and frames do you need to hip escape from the bottom of Inside Sankaku?",
+        "question": "Inside Sankaku, bottom: which grips and frames do you use to escape?",
         "answer": "Establish frames using: (1) your near-side hand controlling their knee or leg to prevent them from following your hip movement, (2) your far-side hand either posting on the mat for hip mobility or reaching down to assist heel protection, and (3) your free leg positioned to push off their hip, the mat, or to hook their leg for counter-leverage. The frames create the structural support needed to generate hip escape power while maintaining heel protection.",
         "answer_line": "Near hand knee, far hand post/heel",
         "distractors": {
@@ -694,10 +706,11 @@
           "trap": [
             "Grip their far leg, abandon frames"
           ]
-        }
+        },
+        "id": "e552501e"
       },
       {
-        "question": "A failed Granby roll escape from Inside Sankaku most likely leaves you in what position?",
+        "question": "Inside Sankaku, bottom: where does a failed Granby roll leave you?",
         "answer": "A failed Granby roll from Inside Sankaku typically transitions you to Turtle position with your opponent in a seated or kneeling position behind you, still potentially controlling your trapped leg. From here, you've escaped the immediate heel hook danger but face back exposure threats. The opponent may pursue back control or attempt to re-enter leg entanglements. Protect your neck and establish defensive grips to prevent seatbelt control while you work to recompose to guard.",
         "answer_line": "Turtle, back exposed",
         "distractors": {
@@ -708,10 +721,11 @@
           "trap": [
             "Roll flat onto your back"
           ]
-        }
+        },
+        "id": "74a99c4b"
       },
       {
-        "question": "When is attempting a counter leg attack a viable strategy from Inside Sankaku bottom?",
+        "question": "Inside Sankaku bottom: when can you try a counter leg attack?",
         "answer": "Counter leg attacks are viable when: (1) the opponent is focused on submission grips rather than positional control, creating upper body openings, (2) you can reach their free leg or expose their heel without worsening your heel exposure, or (3) you can transition to 50-50 guard where the entanglement becomes symmetrical. This is generally a last-resort strategy for experienced practitioners - prioritize escape over counter-attack unless escape has failed repeatedly and you have clear access to their leg.",
         "answer_line": "They chase grips, leg in reach",
         "distractors": {
@@ -722,10 +736,11 @@
           "trap": [
             "Attack instead of defending heel"
           ]
-        }
+        },
+        "id": "3d83185c"
       },
       {
-        "question": "How do you manage energy when trapped in Inside Sankaku against a patient opponent?",
+        "question": "Inside Sankaku bottom, they are patient: how do you save energy?",
         "answer": "Avoid constant explosive escape attempts that drain energy quickly. Instead, protect your heel using positional defense (hiding heel against hip) which requires minimal energy. Wait for the opponent to create escape windows through their own movements rather than forcing opportunities. When they adjust grips or position, use that moment for controlled technical escapes. Frantic struggling accelerates exhaustion and increases injury risk - systematic defense with patient timing is more sustainable.",
         "answer_line": "Hide heel, wait for their openings",
         "distractors": {
@@ -736,7 +751,8 @@
           "trap": [
             "Frantic struggle to force escape"
           ]
-        }
+        },
+        "id": "4094190c"
       }
     ],
     "decision_tree": [
@@ -979,7 +995,7 @@
   },
   "flashcards_position": [
     {
-      "question": "What leg configuration defines Inside Sankaku and separates it from other ashi-garami?",
+      "question": "Inside Sankaku: what leg setup sets it apart from other ashi-garami?",
       "answer": "Inside Sankaku is a figure-four of the entangling legs wrapping the opponent's trapped leg, with the outside leg crossed over the inside leg to lock the triangle at the knee joint. The trapped leg is isolated at the knee while the inside leg hooks under the thigh to hold the structure. The defining feature is that the entanglement rotates the opponent's leg so the heel points inward toward the centerline, which is what makes it an inside heel hook position rather than an outside one. That inward heel orientation is the single most important structural difference from Outside Ashi-Garami, which exposes the outside of the heel instead.",
       "answer_line": "Figure-four, heel points inward",
       "distractors": {
@@ -990,10 +1006,11 @@
         "trap": [
           "Lock below their knee, no pinch"
         ]
-      }
+      },
+      "id": "a772099b"
     },
     {
-      "question": "Why is the knee line the pivotal battleground for both players in Inside Sankaku?",
+      "question": "Inside Sankaku: what does the knee line decide for both players?",
       "answer": "The knee line is the boundary that determines whether the entangling player retains rotational control or the trapped player can spin free. As long as the crossed legs stay above and across the opponent's knee, the trapped leg cannot rotate to clear the inside heel exposure. If the trapped leg's knee gets past that barrier, the heel hook angle is neutralized and escape or counter paths open. Both players therefore orient their entire effort around this line: one fights to hold it, the other fights to cross it, which makes it the true fulcrum of the position rather than the heel itself.",
       "answer_line": "Gate between rotation and escape",
       "distractors": {
@@ -1004,7 +1021,8 @@
         "trap": [
           "Let their knee cross your lock"
         ]
-      }
+      },
+      "id": "7020f08a"
     },
     {
       "question": "How does hip-to-hip connection work as the main control mechanism in Inside Sankaku?",

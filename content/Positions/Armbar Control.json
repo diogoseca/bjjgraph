@@ -740,7 +740,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the first defensive action you must take when caught in an armbar?",
+        "question": "Armbar Control, bottom: what is your first defensive move?",
         "answer": "Immediately bend your trapped elbow and rotate your forearm so your thumb points toward the ceiling. This creates the strongest anatomical position for your elbow joint and prevents the opponent from achieving the extension angle needed to finish. Simultaneously, use your free hand to grip your trapped wrist and pull it toward your chest to reinforce the bent position.",
         "answer_line": "Bend elbow, thumb up, grip wrist",
         "distractors": {
@@ -751,10 +751,11 @@
           "trap": [
             "Straighten arm to power through"
           ]
-        }
+        },
+        "id": "a9dd3278"
       },
       {
-        "question": "Your opponent begins elevating their hips to finish - what immediate response should you execute?",
+        "question": "Armbar Control, they lift their hips to finish: what do you do?",
         "answer": "As their hips rise, explosively bridge your own hips upward and forward toward their body, creating a stacking effect that compromises their finishing angle. Simultaneously turn your body toward the trapped arm side while maintaining your defensive arm position. This combination disrupts their leverage and creates space to potentially extract your arm or transition to a more defensible position.",
         "answer_line": "Bridge up, turn toward trapped arm",
         "distractors": {
@@ -765,10 +766,11 @@
           "trap": [
             "Stay flat and push their hips"
           ]
-        }
+        },
+        "id": "94fe5d1d"
       },
       {
-        "question": "Why is controlling the opponent's leg across your face essential for armbar defense?",
+        "question": "Armbar Control: what does holding the leg across your face stop?",
         "answer": "The leg across your face is the primary mechanism preventing you from sitting up or turning into the position. By gripping this leg with your free hand and pushing it toward their body, you remove their ability to drop back flat for maximum finishing leverage. This control also creates the space needed to turn your body and begin escape sequences.",
         "answer_line": "Blocks sit-up, stops flat drop",
         "distractors": {
@@ -779,7 +781,8 @@
           "trap": [
             "Ignore the leg, focus on grip"
           ]
-        }
+        },
+        "id": "20615e6e"
       },
       {
         "question": "What is the hitchhiker escape and when should you attempt it?",
@@ -810,7 +813,7 @@
         }
       },
       {
-        "question": "What escape should you prioritize when the opponent has very tight leg control?",
+        "question": "Armbar, they have tight leg control: which escape do you prioritize?",
         "answer": "When leg control is tight, the stack defense becomes your best option. Drive your hips forward and upward while walking your feet toward their head. This creates immense pressure on their lower back, forcing them to either release leg control or accept a compromised finishing position. As their legs loosen, immediately transition to hip escape or standing pass.",
         "answer_line": "Stack: drive hips, walk feet up",
         "distractors": {
@@ -821,10 +824,11 @@
           "trap": [
             "Sit up straight into the armbar"
           ]
-        }
+        },
+        "id": "d1e10549"
       },
       {
-        "question": "How do you recognize when it is too late to continue defending and you should tap?",
+        "question": "Armbar defense: what tells you it's time to tap?",
         "answer": "Tap when your arm reaches full extension against your resistance and you feel pressure on the elbow joint itself. If your arm is straightening despite your defensive efforts and their hips are tight to your shoulder, the mechanical advantage has shifted irreversibly. Tap before you feel a pop or sharp pain - the goal is to train another day. There is no shame in tapping to a well-executed submission.",
         "answer_line": "Tap at elbow pressure, arm straight",
         "distractors": {
@@ -835,7 +839,8 @@
           "trap": [
             "Keep fighting, try to power out"
           ]
-        }
+        },
+        "id": "3ecebfb1"
       },
       {
         "question": "What body position should you avoid when defending the armbar?",

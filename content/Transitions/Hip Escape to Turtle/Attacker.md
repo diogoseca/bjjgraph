@@ -90,7 +90,7 @@ description: "How to execute Hip Escape to Turtle from body triangle in BJJ. Ste
     },
     {
       "@type": "Question",
-      "name": "What is the structural weakness in the body triangle that you target during this escape?",
+      "name": "Body Triangle escape: which weak point in their lock do you target?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The figure-four lock's weakness is the foot tucked behind the opponent's own knee. Unlike the interlocked legs which have bone-on-bone contact, this foot position relies on muscular tension and positioning. By creating space through hip escape and then pushing the ankle out of its tucked position, you break the entire locking mechanism."
@@ -98,7 +98,7 @@ description: "How to execute Hip Escape to Turtle from body triangle in BJJ. Ste
     },
     {
       "@type": "Question",
-      "name": "Escaping a body triangle, they squeeze harder as you turn: what adjustment?",
+      "name": "Body Triangle, escaping, they squeeze as you turn: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Pause the escape attempt temporarily and focus on breathing management. The increased squeeze is metabolically costly for them and cannot be maintained indefinitely. Wait for them to adjust their grip or need to relax slightly, then resume your escape. Forcing the escape against maximum squeeze wastes your energy under breathing restriction."
@@ -106,7 +106,7 @@ description: "How to execute Hip Escape to Turtle from body triangle in BJJ. Ste
     },
     {
       "@type": "Question",
-      "name": "Why is it critical to insert your elbow or forearm immediately after breaking the lock?",
+      "name": "Body Triangle: what does your elbow frame do after you break the lock?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The elbow frame prevents the opponent from immediately re-establishing the body triangle. Without this frame, the space you created will be quickly reclaimed as they squeeze their legs back together. The frame must be inserted as a continuous part of the escape movement, not as a separate action after pausing."

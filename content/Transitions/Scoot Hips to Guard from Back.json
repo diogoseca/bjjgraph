@@ -254,7 +254,7 @@
     ],
     "flashcards": [
       {
-        "question": "What must be secured before initiating any hip scooting movement from back control?",
+        "question": "Scoot Hips from Back: what must you secure before any hip scooting?",
         "answer": "Neck defense through chin tuck and two-on-one hand fighting on the opponent's choking arm must be completely established before any hip movement begins. Attempting to scoot without neck defense leaves you vulnerable to immediate rear naked choke submission during the escape attempt.",
         "answer_line": "Chin tuck + two-on-one on arm",
         "distractors": {
@@ -265,10 +265,11 @@
           "trap": [
             "Bump hips out right away"
           ]
-        }
+        },
+        "id": "fd60d804"
       },
       {
-        "question": "Why is incremental shoulder walking preferred over one explosive hip escape movement?",
+        "question": "Back escape: why scoot in small steps instead of one big hip escape?",
         "answer": "Incremental shoulder walking creates a ratcheting effect that is difficult for the opponent to track and counter, as each small movement is below the threshold that triggers a strong defensive reaction. One large explosive movement is easily followed by the opponent who adjusts their hooks and body position to maintain control, wasting energy without positional improvement.",
         "answer_line": "Stays below reaction threshold",
         "distractors": {
@@ -279,10 +280,11 @@
           "trap": [
             "Explode out in one big burst"
           ]
-        }
+        },
+        "id": "4122115e"
       },
       {
-        "question": "Which hook should you target first when clearing hooks during the hip scoot escape?",
+        "question": "Scoot Hips from Back: which hook do you clear first?",
         "answer": "Target the bottom hook first because it provides the foundational control for the opponent's lower body position. Clearing the bottom hook destabilizes their entire hook structure and creates the space necessary for the turning motion into guard. The top hook becomes much less effective once the bottom hook is removed.",
         "answer_line": "Bottom hook first",
         "distractors": {
@@ -293,10 +295,11 @@
           "trap": [
             "Ignore hooks, attack the neck first"
           ]
-        }
+        },
+        "id": "b80c0338"
       },
       {
-        "question": "They tighten their hooks as you begin scooting down to escape the back: what do you adjust?",
+        "question": "Back escape, they tighten hooks as you scoot down: what do you adjust?",
         "answer": "Switch to alternating the scooting direction with small lateral hip movements to create angles the opponent cannot track with simple hook tightening. Combine the scoot with hand fighting on their seatbelt to create multiple problems simultaneously, forcing them to choose between maintaining hooks and defending grip strips.",
         "answer_line": "Alternate scoot, angle off hips",
         "distractors": {
@@ -307,10 +310,11 @@
           "trap": [
             "Reach back to peel the top hook"
           ]
-        }
+        },
+        "id": "0e56941e"
       },
       {
-        "question": "What is the critical direction you must turn when completing the escape to recover guard?",
+        "question": "Scoot Hips from Back: which way do you turn to recover guard?",
         "answer": "You must turn into your opponent by rotating your inside shoulder toward their chest, never away from them. Turning into them maintains physical connection and allows immediate guard establishment with knee insertion. Turning away creates space for them to follow your rotation, re-take back control, or transition to mount.",
         "answer_line": "Turn into them, shoulder to chest",
         "distractors": {
@@ -321,10 +325,11 @@
           "trap": [
             "Roll away toward their far side"
           ]
-        }
+        },
+        "id": "1e8b7544"
       },
       {
-        "question": "How does the presence of a body triangle change your approach to this escape?",
+        "question": "Back escape, they have a body triangle: what comes before the scoot?",
         "answer": "A body triangle fundamentally changes the mechanics because the locked legs cannot be cleared through simple hook removal or downward scooting. You must first address the body triangle by turning toward the triangle lock side to reduce the squeeze and create space, then work to unlock the triangle before attempting the hip scoot. The standard scooting motion is significantly less effective against body triangle control.",
         "answer_line": "Unlock triangle before scooting",
         "distractors": {
@@ -335,10 +340,11 @@
           "trap": [
             "Turn away from the triangle side"
           ]
-        }
+        },
+        "id": "9d920b56"
       },
       {
-        "question": "After turning in from back control, what must you do at once to avoid being passed?",
+        "question": "Scoot Hips from Back, you've turned in: what must you do at once?",
         "answer": "Insert your inside knee between the opponent's legs to establish half guard within the first one to two seconds of completing the turn. Simultaneously establish a forearm frame on their shoulder and position your body on your side rather than flat on your back. Failure to immediately establish defensive structure allows the opponent to pass directly to side control or mount.",
         "answer_line": "Wedge inside knee to half guard",
         "distractors": {
@@ -349,10 +355,11 @@
           "trap": [
             "Roll belly-down into turtle"
           ]
-        }
+        },
+        "id": "177c4ad8"
       },
       {
-        "question": "When is the optimal timing window to initiate the hip scoot during back control defense?",
+        "question": "Scoot Hips from Back: when is the best time to start the scoot?",
         "answer": "The optimal window is immediately after successfully defending a submission attempt when the opponent's grip loosens slightly, or after establishing solid two-on-one hand fighting control that prevents the opponent from attacking the neck. The opponent's momentary focus on re-establishing their choking grip creates the window for hip movement that is hardest to counter.",
         "answer_line": "Right after defending a submission",
         "distractors": {
@@ -363,7 +370,8 @@
           "trap": [
             "Mid-choke while hands are trapped"
           ]
-        }
+        },
+        "id": "9707ac2c"
       }
     ],
     "safety_considerations": "This escape involves significant spinal movement and neck pressure throughout its execution. Ensure your chin remains tucked at all times to protect cervical vertebrae from choke pressure during the transition. Never force the scooting motion if you feel sharp pain in your neck or spine. During training, communicate with your partner about the intensity of their hooks and choke attempts. Tap immediately if a choke is secured during practice rather than continuing the escape attempt. Build the scooting motion gradually through repetition before applying it under full resistance to prevent injury.",
@@ -461,7 +469,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the earliest recognition cue that your opponent is initiating a hip scoot escape?",
+        "question": "Back Control: what earliest cue shows their hip scoot starting?",
         "answer": "The earliest cue is feeling small alternating shoulder movements against your chest as they begin walking their shoulders toward your feet. This shoulder walking motion precedes any visible hip movement and represents the initial phase of the escape before hooks are directly threatened. Responding at this stage with body adjustment is far easier than waiting for noticeable hip displacement.",
         "answer_line": "Small alternating shoulder walking",
         "distractors": {
@@ -472,10 +480,11 @@
           "trap": [
             "Visible hip displacement backward"
           ]
-        }
+        },
+        "id": "a782217e"
       },
       {
-        "question": "Your opponent clears your bottom hook during the scoot - what is your best immediate response?",
+        "question": "Back Control, they clear your bottom hook: what is your best move?",
         "answer": "Immediately transition to mount by driving your hips forward over their hip and establishing mount position before they can insert their knee for half guard. The moment between hook clearance and guard establishment is a brief window where mount is highly achievable. If mount is not available, re-insert the hook immediately or lock a body triangle with the remaining hook.",
         "answer_line": "Drive hips forward, take mount",
         "distractors": {
@@ -486,7 +495,8 @@
           "trap": [
             "Chase the far arm for a choke"
           ]
-        }
+        },
+        "id": "b0924555"
       },
       {
         "question": "How does transitioning to body triangle prevent the hip scoot escape?",
@@ -503,7 +513,7 @@
         }
       },
       {
-        "question": "When should you attack the neck instead of holding your hooks during their scoot escape?",
+        "question": "Back Control, they scoot: when do you attack the neck over hooks?",
         "answer": "Attack the neck when your hooks are still secure and the opponent shifts their hands away from neck defense to initiate the scooting motion. This forces them to choose between continuing the escape with an undefended neck or aborting to re-establish neck defense. Never sacrifice hook position to chase the neck, as losing hooks during a choke attempt typically results in complete position loss.",
         "answer_line": "Attack neck when hooks stay secure",
         "distractors": {
@@ -514,7 +524,8 @@
           "trap": [
             "Sacrifice hooks to chase the choke"
           ]
-        }
+        },
+        "id": "480da7bf"
       }
     ],
     "training_progressions": [

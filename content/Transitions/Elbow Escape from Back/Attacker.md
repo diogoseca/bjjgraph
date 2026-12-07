@@ -80,7 +80,7 @@ description: "Complete guide to executing the elbow escape from back control. Le
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the absolute first priority before initiating any hip movement in the elbow escape?",
+      "name": "Elbow escape from back: what do you do first, before any hip movement?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Neck defense must be fully established through a deep chin tuck and two-on-one grip control on the opponent's choking arm before any other movement begins. Attempting to escape without securing the neck first exposes you to rear naked choke during the vulnerable hip escape and turning phases when your defensive structure is in transition."
@@ -88,7 +88,7 @@ description: "Complete guide to executing the elbow escape from back control. Le
     },
     {
       "@type": "Question",
-      "name": "Where exactly should your elbow frame sit for leverage against their top hook on the back?",
+      "name": "Elbow escape from back: where does your elbow frame sit on their hook?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The elbow should be placed directly against the back of the opponent's knee or shin where the hook crosses your hip line. This positioning creates the shortest lever arm and maximum mechanical advantage for pushing the hook away during the hip escape. Placing the frame higher on the thigh reduces leverage and allows the opponent to easily readjust hook depth."
@@ -96,7 +96,7 @@ description: "Complete guide to executing the elbow escape from back control. Le
     },
     {
       "@type": "Question",
-      "name": "Which direction should you turn during the escape and why is the opposite direction dangerous?",
+      "name": "Elbow Escape from Back: which direction do you turn?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "You must turn toward the opponent to face them directly. Turning away from the opponent is dangerous because it allows them to follow your rotation and re-establish both hooks from behind, often with tighter control than before. Turning into them blocks their ability to follow because your body creates a barrier, and the rotation naturally positions you for half guard with the trapped leg."
@@ -104,7 +104,7 @@ description: "Complete guide to executing the elbow escape from back control. Le
     },
     {
       "@type": "Question",
-      "name": "They lock a body triangle instead of hooks: how does your back escape change?",
+      "name": "Back escape, they lock a body triangle: how does your escape change?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "With a body triangle, the standard hook-clearing elbow escape cannot proceed until the triangle lock is broken. You must first turn toward the side of the locking ankle, then work to push the top foot past the bottom knee to separate the triangle configuration. Only after breaking the body triangle can you proceed with the standard elbow escape sequence against the now-free legs."
@@ -112,7 +112,7 @@ description: "Complete guide to executing the elbow escape from back control. Le
     },
     {
       "@type": "Question",
-      "name": "Which grip do you keep on their choking arm through the hip escape from back control?",
+      "name": "Elbow Escape from Back: which grip do you keep on their choking arm?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Maintain a two-on-one grip with one hand controlling the opponent's wrist and the other controlling their forearm or elbow crease. This configuration prevents them from advancing the choking arm past your chin while allowing you to redirect their arm downward and away from your neck. The grip should remain intact until your body rotation eliminates the mechanical possibility of the choke."
@@ -120,7 +120,7 @@ description: "Complete guide to executing the elbow escape from back control. Le
     },
     {
       "@type": "Question",
-      "name": "What critical action must you complete immediately as you finish turning to face the opponent?",
+      "name": "Elbow escape from back: what must you do as you finish turning?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "You must immediately trap the opponent's remaining leg between your legs by pinching your knees together to establish half guard. This is the most time-sensitive moment in the escape because any delay allows the opponent to withdraw their leg and either re-take back control or advance to side control. The leg trap must happen before establishing frames or grips."

@@ -64,7 +64,7 @@ description: "Defend against the reguard from butterfly half guard. Learn to pre
     },
     {
       "@type": "Question",
-      "name": "Why counter-pass during their hip escape instead of just resisting the reguard?",
+      "name": "Reguard from Butterfly Half Guard: when do you counter-pass?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "During the hip escape, the bottom player's attention and physical effort are committed to creating lateral space and pummeling the trapped knee. Their frame is serving as a space-creation tool rather than a pass-blocking structure, and their butterfly hook is functioning as an anchor rather than as an active sweeping tool. This divided focus creates an optimal window for passing because their defensive reactions are delayed by the ongoing extraction effort. A knee slice through the created space meets less resistance than it would during a neutral position."

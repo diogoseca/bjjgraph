@@ -74,7 +74,7 @@ description: "How to execute Mount Escape to Half Guard Back Take in BJJ. Comple
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why must the underhook be established during the half guard recovery rather than after?",
+      "name": "Mount Escape to Half Guard Back Take: when do you swim the underhook?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The half guard recovery from mount creates a brief window where the opponent's weight is disrupted and their arms are occupied maintaining balance. This is the optimal moment to swim the underhook because their crossface defense is weakest. After they settle into half guard top, they will prioritize crossface and heavy pressure that makes establishing the underhook much more difficult. The underhook must be part of the escape motion, not a separate action."
@@ -82,7 +82,7 @@ description: "How to execute Mount Escape to Half Guard Back Take in BJJ. Comple
     },
     {
       "@type": "Question",
-      "name": "What is the opponent's dilemma when you maintain loose half guard with an underhook?",
+      "name": "Loose half guard with an underhook: what is their dilemma?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The opponent faces a lose-lose choice: if they extract their leg, the weight shift and backward momentum give you the opening to come up and take the back. If they leave their leg trapped, they are stuck in half guard bottom (from their perspective as passer) with you holding an underhook—a strong sweeping and back-taking position. The more aggressively they try to extract, the more momentum you have for the back take. This dilemma is what makes the technique effective."
@@ -90,7 +90,7 @@ description: "How to execute Mount Escape to Half Guard Back Take in BJJ. Comple
     },
     {
       "@type": "Question",
-      "name": "When should you abandon the back take and default to standard half guard play?",
+      "name": "Half Guard Back Take: when do you drop it for regular half guard?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Abandon the back take when: the opponent establishes a strong crossface before you can come up (the crossface prevents the rise needed for back take), the opponent settles their weight into half guard top without attempting extraction (no momentum to exploit), or you miss the timing window during extraction and the opponent has already recovered base. In all these cases, you still have a viable half guard bottom position with underhook, which is a strong position for sweeps."
@@ -98,7 +98,7 @@ description: "How to execute Mount Escape to Half Guard Back Take in BJJ. Comple
     },
     {
       "@type": "Question",
-      "name": "How does seat belt establishment here differ from a standard back take from standing?",
+      "name": "Half Guard Back Take: how is the seatbelt set, unlike from standing?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "In this chain, the underhook arm naturally becomes the over-shoulder arm of the seat belt as you circle behind. The transition is organic—you do not need to release the underhook and re-grip. Your underhook slides across their chest to their far shoulder while your other arm threads under their armpit. This is smoother than a standing back take where you must establish the seat belt from scratch. The key is maintaining the underhook throughout the circle rather than releasing it at any point."
@@ -106,7 +106,7 @@ description: "How to execute Mount Escape to Half Guard Back Take in BJJ. Comple
     },
     {
       "@type": "Question",
-      "name": "What makes this technique particularly effective against aggressive mount players?",
+      "name": "Half Guard Back Take: why does it work on aggressive mount players?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Aggressive mount players tend to pursue immediate leg extraction from half guard because they want to re-establish mount or advance to side control quickly. This urgency creates exactly the momentum and weight shift needed for the back take. Conservative players who settle into half guard top are actually harder targets for this chain because they deny the extraction opportunity. Against aggressive opponents, the technique rewards patience—let them commit to the extraction and use their energy for your back take."
@@ -114,7 +114,7 @@ description: "How to execute Mount Escape to Half Guard Back Take in BJJ. Comple
     },
     {
       "@type": "Question",
-      "name": "What specific grip configuration must be maintained throughout the come-up and circling phase?",
+      "name": "Half Guard come-up and circle: which grips must you keep throughout?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The underhook arm must maintain deep penetration under the opponent's armpit with your hand gripping their far lat or shoulder blade area. Your other hand controls their hip or belt line on the near side to prevent them from turning into you. During the circle, the underhook hand slides naturally toward their far shoulder while the hip-controlling hand threads under their armpit to form the seat belt. Releasing either grip prematurely during the circle creates a window for the opponent to spin and face you, collapsing the back take."

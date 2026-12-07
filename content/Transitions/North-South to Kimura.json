@@ -241,7 +241,7 @@
     ],
     "flashcards": [
       {
-        "question": "Why keep chest-to-chest pressure during the north-south to kimura transition?",
+        "question": "North-South to Kimura: why keep chest-to-chest pressure?",
         "answer": "Chest-to-chest pressure serves multiple critical functions: it prevents the opponent from creating space to escape, limits their ability to bridge or turn effectively, keeps their shoulders pinned flat to the mat making arm isolation easier, and maintains your dominant position throughout the transition. Without constant pressure, the opponent can use bridging or turning movements to escape before you secure the Kimura grip. The pressure also restricts their breathing, creating urgency that forces defensive arm movements you can exploit.",
         "answer_line": "Block bridging, pin shoulders flat",
         "distractors": {
@@ -252,10 +252,11 @@
           "trap": [
             "Ease pressure to bait a reaction"
           ]
-        }
+        },
+        "id": "3627ade3"
       },
       {
-        "question": "What is the optimal timing window to initiate arm isolation for the Kimura transition?",
+        "question": "North-South to Kimura: when do you start isolating the arm?",
         "answer": "The optimal timing occurs when your opponent moves their arm to either push against you or attempt an escape. When they extend their arm to frame or bridge, it becomes temporarily separated from their body core, creating an isolation opportunity. Similarly, when they attempt to turn toward you, their near-side arm naturally comes across their body into the ideal feeding position. The worst time to attempt isolation is when they are completely static with elbows tight to their ribs. Create reactions through pressure shifts, feigned choke setups, or weight transfers to generate the arm movement you need.",
         "answer_line": "When arm extends to frame or bridge",
         "distractors": {
@@ -266,10 +267,11 @@
           "trap": [
             "When elbows are tight to ribs"
           ]
-        }
+        },
+        "id": "a0642057"
       },
       {
-        "question": "Isolating the arm from north-south, they frame on your chest with both forearms — how do you adjust?",
+        "question": "North-South Kimura, they frame your chest: how do you adjust?",
         "answer": "Drive your chest pressure forward and angle your shoulders to slip past their forearms rather than fighting the frames directly. Alternatively, use the frame creation as a cue to attack the arm they have extended for framing, since their extended forearm is now separated from their body and vulnerable to isolation. You can also threaten a North-South choke to force them to change their arm positioning. The key is never stalling against an established frame - either collapse it immediately with superior pressure and angles, or redirect to a different attack that exploits the arm position they have chosen.",
         "answer_line": "Slip pressure past frames, angle in",
         "distractors": {
@@ -280,10 +282,11 @@
           "trap": [
             "Back off and reset guard"
           ]
-        }
+        },
+        "id": "d3e44d05"
       },
       {
-        "question": "What mechanical advantage makes the kimura from north-south stronger than from side control?",
+        "question": "North-South Kimura: what makes it stronger than from side control?",
         "answer": "The North-South position provides several unique advantages for Kimura attacks: your entire body weight is distributed across the opponent's chest and shoulders in perpendicular alignment, severely limiting their ability to hip escape or bridge; their shoulders are pinned flat against the mat, making it easier to manipulate their arm; the perpendicular angle gives you superior leverage because your hips can create the finishing angle without needing to reposition your entire body; and the opponent cannot use their legs or hips to create frames or generate momentum, unlike from side control where hip escapes are more accessible.",
         "answer_line": "Perpendicular pin, kills hip escape",
         "distractors": {
@@ -294,10 +297,11 @@
           "trap": [
             "Frees their legs to frame"
           ]
-        }
+        },
+        "id": "e5c4ee4d"
       },
       {
-        "question": "Describe the figure-four kimura hand positions from north-south and why grip depth matters?",
+        "question": "North-South Kimura: how do you set the figure-four grip?",
         "answer": "Your near-side hand grips the opponent's wrist with your thumb pointing toward their head, positioned above the wrist joint for maximum control. Your far-side hand reaches over their arm and grabs your own near-side wrist, creating a closed figure-four loop. Grip depth is critical because securing the grip close to the opponent's elbow provides substantially more leverage and control than gripping near the wrist. A deep grip near the elbow prevents them from straightening their arm to escape, gives you better rotational control of the shoulder joint, and makes the grip structure nearly impossible to break even under significant resistance.",
         "answer_line": "Deep grip near elbow, thumb to head",
         "distractors": {
@@ -308,10 +312,11 @@
           "trap": [
             "Grip loose to save energy"
           ]
-        }
+        },
+        "id": "d7673354"
       },
       {
-        "question": "They grab their own belt or shorts to block your kimura from north-south — how do you adjust?",
+        "question": "North-South Kimura, they grab their belt or shorts: how do you adjust?",
         "answer": "When the opponent grabs their belt or shorts, direct attacks on the Kimura become inefficient because you would need to break their defensive grip first. The best response is to switch your attack to their far-side arm or neck with a choke or armbar threat. This forces them to release their defensive grip to address the new threat. Once they release their belt grip, immediately return to the Kimura attack before they can re-establish the defensive grip. This exemplifies the principle of creating cascading dilemmas from a single control position.",
         "answer_line": "Attack far arm/neck, force release",
         "distractors": {
@@ -322,10 +327,11 @@
           "trap": [
             "Abandon position, reset to guard"
           ]
-        }
+        },
+        "id": "fe6b0c2b"
       },
       {
-        "question": "They straighten the arm as you build the figure-four from north-south — what are your options?",
+        "question": "North-South Kimura, they straighten the arm: what are your options?",
         "answer": "A straightened arm presents both a challenge and an opportunity. First, you can use chest and shoulder pressure combined with your gripping hand to bend their elbow by driving it toward the mat. Second, you can immediately switch to an armbar attack since their extended arm is perfectly positioned for that submission. Third, you can threaten the armbar to force them to bend their elbow defensively, then quickly transition back to the Kimura grip before they can tuck their elbow tight again. The straight arm defense often backfires because it exposes them to higher-percentage alternative attacks.",
         "answer_line": "Bend elbow with pressure or armbar",
         "distractors": {
@@ -336,10 +342,11 @@
           "trap": [
             "Release grip and back out"
           ]
-        }
+        },
+        "id": "589aad0b"
       },
       {
-        "question": "How does your weight shift from initial north-south control to the established Kimura Trap?",
+        "question": "North-South to Kimura trap, top: how does your weight shift?",
         "answer": "In initial North-South, your weight is distributed forward with chest pressure across the opponent's upper body, head near their far hip, and knees wide for base. As you isolate the arm and secure the Kimura grip, you gradually shift weight more laterally by walking your knees toward their head, moving perpendicular to their body while maintaining chest contact. Once the grip is fully secure and you have confirmed its integrity, you can sit back slightly to create the finishing angle. This transition must be gradual and smooth - sitting back too quickly before the grip is locked creates escape opportunities. The key is maintaining continuous pressure with no gaps during the weight shift.",
         "answer_line": "Walk knees to head, then sit back",
         "distractors": {
@@ -350,10 +357,11 @@
           "trap": [
             "Release chest pressure to shift"
           ]
-        }
+        },
+        "id": "3fc1f98c"
       },
       {
-        "question": "What tells you the kimura grip is secure enough to start shifting your body for the finish?",
+        "question": "Kimura grip: what tells you it's secure before you shift to finish?",
         "answer": "The grip is secure when four conditions are met simultaneously: your near-side hand has a firm wrist grip above their wrist joint with thumb toward their head; your far-side hand has a solid wrist-to-wrist connection creating a complete closed loop; your elbows are pinched tight to your body preventing the opponent from inserting their hand to pry the grip; and when you test by pulling their arm slightly away from their body, resistance comes from their shoulder joint rather than your grip slipping. Only when all these conditions are confirmed should you begin shifting your body position for the Kimura Trap angle.",
         "answer_line": "Locked loop, elbows pinned, no slip",
         "distractors": {
@@ -364,10 +372,11 @@
           "trap": [
             "Sit back before testing grip"
           ]
-        }
+        },
+        "id": "e172b423"
       },
       {
-        "question": "Your kimura from north-south fails — how do you chain back to control without losing position?",
+        "question": "North-South, your Kimura fails: what do you do to keep control?",
         "answer": "If the Kimura fails, immediately return your chest pressure to standard North-South control before the opponent can capitalize on any space created. Keep whatever grip elements you can maintain while resetting your base wide. From there, you have several options: re-isolate the same arm with better timing after a pressure shift, transition to side control for fresh attack angles, threaten the far-side arm with a North-South choke or americana, or attempt an armbar on the arm that just defended. The critical principle is never abandoning pressure - even if the submission fails, you should remain in dominant position ready to attack again immediately.",
         "answer_line": "Reset to North-South, keep pressure",
         "distractors": {
@@ -378,10 +387,11 @@
           "trap": [
             "Release pressure, stand up"
           ]
-        }
+        },
+        "id": "d7021157"
       },
       {
-        "question": "Mid-transition with wrist control but no figure-four, they turn away from you — what do you do?",
+        "question": "Kimura from North-South, wrist only, they turn away: what now?",
         "answer": "Maintain your wrist control and follow their rotation rather than fighting it. As they turn away, their arm naturally extends behind them into an even more vulnerable position for the Kimura. Use your chest to drive into their back as they turn, preventing them from completing the rotation to turtle. If they continue turning, you can establish the figure-four grip on their exposed arm from behind and transition directly to a back take with the Kimura grip intact. Their turning attempt actually accelerates your attack if you follow rather than resist.",
         "answer_line": "Follow rotation, drive chest in",
         "distractors": {
@@ -392,10 +402,11 @@
           "trap": [
             "Pull them back to face-up"
           ]
-        }
+        },
+        "id": "5352e6fa"
       },
       {
-        "question": "In no-gi, how does the lack of fabric grips change their defense to the North-South Kimura?",
+        "question": "No-gi North-South Kimura: which of their defences disappears?",
         "answer": "Without a gi, the opponent cannot grab their own belt or lapel to anchor their arm, which eliminates their highest-effectiveness defensive option. However, they can still grab their own shorts or clasp their hands together. The lack of friction also means your grip on their wrist must be more precise and deeper above the wrist joint, as sweat makes shallow grips unreliable. To compensate, prioritize speed in the grip transition phase and use more body weight compression to control the arm before locking the figure-four. The overall success rate tends to be slightly higher in no-gi because the opponent's primary grip defense is removed.",
         "answer_line": "Removes belt/lapel anchor defense",
         "distractors": {
@@ -406,7 +417,8 @@
           "trap": [
             "Grip anywhere since no fabric"
           ]
-        }
+        },
+        "id": "b1b6da13"
       }
     ],
     "safety_considerations": "When training the North-South to Kimura transition, practitioners must exercise caution to prevent shoulder injuries. The Kimura places significant torque on the shoulder joint, and applying pressure too quickly or forcefully can result in serious injury including shoulder dislocation, rotator cuff tears, or labrum damage. Always apply the technique slowly and progressively during drilling, giving your training partner ample time to recognize the danger and tap. Partners should establish clear tap signals before beginning: verbal tap, physical tap with free hand, or foot tap if hands are trapped. The person applying the technique must release immediately upon feeling any tap signal or hearing verbal submission. When defending in training, do not wait too long to tap - protecting your training longevity is more important than resisting a locked submission. Instructors should closely supervise beginners learning this technique and emphasize that the shoulder lock requires gradual application, not explosive cranking.",

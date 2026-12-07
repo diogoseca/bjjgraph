@@ -418,7 +418,7 @@
     ],
     "flashcards": [
       {
-        "question": "What two dependencies should the defender attack to shut down the De La Riva inversion?",
+        "question": "De La Riva inversion: which two things do you attack to stop it?",
         "answer": "The De La Riva hook and the controlling upper-body grip. The inversion depends on the bottom player keeping the hook engaged to steer and tether the spin, and on an upper-body grip — collar, sleeve, or pant cuff — to pull themselves underneath you. Stripping the grip removes the pulling power and freeing the hook removes the connection, so attacking either one stalls the transition; attacking both denies it entirely.",
         "answer_line": "Hook and upper-body grip",
         "distractors": {
@@ -429,10 +429,11 @@
           "trap": [
             "Try to out-muscle the spin"
           ]
-        }
+        },
+        "id": "36bc0ee9"
       },
       {
-        "question": "Which direction should you step when freeing the leg to defend the inversion, and why?",
+        "question": "De La Riva inversion: which way do you step when freeing the leg?",
         "answer": "Circle away from the direction the bottom player is spinning. The whole point of the inversion is to set up a back-take angle, so if you step out in the same direction as their rotation you walk straight into the berimbolo and give up your back. Taking your hip and base in the opposite direction makes their spin chase empty space and preserves your passing position.",
         "answer_line": "Circle away from their spin",
         "distractors": {
@@ -443,10 +444,11 @@
           "trap": [
             "Step in their spin direction"
           ]
-        }
+        },
+        "id": "7ba1a12b"
       },
       {
-        "question": "When stacking the inverted player, why must you control their legs before committing your weight?",
+        "question": "Stacking an inverted player: what do you control first?",
         "answer": "Because uncontrolled forward weight is exactly the rotation energy the berimbolo feeds on. If you lean in before pinning the legs, the bottom player redirects your momentum into their spin and takes your back. By controlling the legs first and then driving a deliberate stack, you flatten them onto their shoulders and pass to side control without handing them the back take.",
         "answer_line": "Control legs before stacking",
         "distractors": {
@@ -457,7 +459,8 @@
           "trap": [
             "Lean in before controlling legs"
           ]
-        }
+        },
+        "id": "04832fce"
       }
     ],
     "training_progressions": [

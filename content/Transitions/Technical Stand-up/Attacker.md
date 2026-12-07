@@ -68,7 +68,7 @@ description: "How to execute Technical Stand-up in BJJ. Attacking perspective wi
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What are the three points of contact that form the tripod base during the technical stand-up?",
+      "name": "Technical Stand-up: which three contact points form your tripod base?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The three points are: (1) the posting hand placed behind the hip, (2) the lead leg foot planted flat on the mat with knee up, and (3) the trail leg foot. These three points create a stable triangular base that supports your weight during hip elevation and allows for the controlled leg swing to complete the stand-up. The triangular geometry distributes force evenly and prevents collapse from any single direction of pressure."
@@ -76,7 +76,7 @@ description: "How to execute Technical Stand-up in BJJ. Attacking perspective wi
     },
     {
       "@type": "Question",
-      "name": "Why is it critical to maintain visual contact with your opponent throughout the technical stand-up?",
+      "name": "Technical stand-up: what does keeping your eyes on them let you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Visual contact is critical because it allows you to track opponent movement and time their attacks, prevents them from closing distance unnoticed, enables you to see and react to grip attempts or pressure changes, and maintains situational awareness during a vulnerable transition. Looking away creates opportunities for opponent to time their attack perfectly when you're mid-transition and unable to defend effectively. Your head position also governs your body alignment — looking down collapses your posture."
@@ -84,7 +84,7 @@ description: "How to execute Technical Stand-up in BJJ. Attacking perspective wi
     },
     {
       "@type": "Question",
-      "name": "What is the optimal timing window for initiating the technical stand-up from seated guard?",
+      "name": "Seated guard: when is the best moment to start a technical stand-up?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The optimal timing window occurs when the opponent is either resetting their grips, transitioning their weight between feet, or momentarily out of effective attacking range. Specifically, initiate when opponent steps back to reset their passing approach, when they look away or shift attention to grip fighting, or immediately after you've successfully broken their controlling grips. Attempting the stand-up while opponent has strong forward pressure or established grips dramatically reduces success rate. The window typically lasts 1-2 seconds."
@@ -92,7 +92,7 @@ description: "How to execute Technical Stand-up in BJJ. Attacking perspective wi
     },
     {
       "@type": "Question",
-      "name": "They post on your lead knee as you elevate your hips in the technical stand-up. How do you adjust?",
+      "name": "Technical Stand-up, they post on your lead knee: how do you adjust?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "If opponent posts on your lead knee, they are attempting to pin it and collapse your barrier. Immediately redirect the lead leg by angling your foot outward and pushing their hand off with a circular knee motion. Alternatively, switch to extending the lead leg fully into their hip to create a longer barrier they cannot easily control. If the knee control is strong, abandon the current attempt and switch sides — post with the opposite hand and use the other leg as the new lead barrier. The worst response is to try to power through their post, which collapses your structure."
@@ -100,7 +100,7 @@ description: "How to execute Technical Stand-up in BJJ. Attacking perspective wi
     },
     {
       "@type": "Question",
-      "name": "Which hip detail decides whether the trail leg swing succeeds in the technical stand-up?",
+      "name": "Technical Stand-up: which hip detail makes the trail leg swing work?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The critical detail is achieving full hip extension before initiating the leg swing. The hips must rise high enough that there is a clear gap between your glutes and the mat — typically 12-18 inches of clearance. This height creates the space needed for the trail leg to swing through without catching on the mat or being blocked by opponent. If hips are only partially elevated, the leg swing arc is too shallow and the foot drags or gets trapped. The hip drive should be vertical, not forward, pushing toward the ceiling while maintaining the tripod base."
@@ -108,7 +108,7 @@ description: "How to execute Technical Stand-up in BJJ. Attacking perspective wi
     },
     {
       "@type": "Question",
-      "name": "How should you respond if your opponent grabs your posting arm during the technical stand-up?",
+      "name": "Technical stand-up, they grab your posting arm: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "If the posting arm is compromised, immediately abandon that posting position and pull the arm free while rotating toward the opponent to establish guard position. You can post with the other hand while circling away, transition to Turtle position for defensive posture, or convert to a guard position like Closed Guard or Butterfly Guard depending on opponent's position. Never try to complete the stand-up with a collapsed or controlled posting arm as this will result in being driven to your back with no base to recover."

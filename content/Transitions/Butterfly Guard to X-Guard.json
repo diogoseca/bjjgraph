@@ -250,7 +250,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the primary mechanical principle that enables the butterfly guard to X-Guard transition?",
+        "question": "Butterfly to X-Guard: what principle makes the transition work?",
         "answer": "The primary mechanical principle is using butterfly hooks to create elevation and off-balance, forcing the opponent to post their leg forward. This forward post creates the space and angle necessary to slide your hips underneath their base and establish X-Guard hooks. The transition succeeds because the opponent's defensive reaction to butterfly elevation naturally positions them for X-Guard entry - their defense against one attack creates the opening for the next.",
         "answer_line": "Elevation forces forward post",
         "distractors": {
@@ -261,10 +261,11 @@
           "trap": [
             "Release hooks to re-grip deep"
           ]
-        }
+        },
+        "id": "7764686a"
       },
       {
-        "question": "Why is maintaining grip control critical throughout the butterfly to X-Guard transition?",
+        "question": "Butterfly to X-Guard: what do your grips stop them doing?",
         "answer": "Grip control serves multiple essential functions: it controls the opponent's posture preventing them from stepping backward, creates the forward pressure that forces them to post their leg, maintains connection during the hip slide so they cannot clear their leg, and sets up immediate sweep opportunities once X-Guard is established. Without grips, the opponent can simply pull their leg out and disengage before the transition completes, making the entire sequence fail.",
         "answer_line": "Stops them pulling leg free",
         "distractors": {
@@ -275,10 +276,11 @@
           "trap": [
             "Let go to slide faster"
           ]
-        }
+        },
+        "id": "816f601e"
       },
       {
-        "question": "They post their right leg after your butterfly elevation: what hip slide direction and body angle?",
+        "question": "Butterfly to X-Guard, right leg posted: how do you slide your hips?",
         "answer": "You should slide your hips toward the right side, positioning your body perpendicular to their right leg in a T-shape. Your left shoulder (inside shoulder) should point toward their posted right foot as you slide underneath. This perpendicular angle allows your legs to properly create the X configuration with maximum leverage. Sliding straight backward or at the wrong angle results in hooks that lack the proper leverage to control and sweep effectively.",
         "answer_line": "Slide right, T-shape perpendicular",
         "distractors": {
@@ -289,10 +291,11 @@
           "trap": [
             "Slide right, stay chest-to-chest"
           ]
-        }
+        },
+        "id": "691d6b2a"
       },
       {
-        "question": "Why should you maintain at least one butterfly hook until the first X-Guard hook is secured?",
+        "question": "Butterfly to X-Guard: what does keeping one butterfly hook give you?",
         "answer": "Maintaining a butterfly hook provides continuous control and prevents the opponent from stepping back or disengaging during the transition. This creates a bridge between positions where you are never without control of their leg. Releasing both butterfly hooks prematurely leaves a gap where the opponent can easily clear their leg and pass. The butterfly hook should transform into the X-Guard inside hook in a continuous motion rather than two separate distinct movements.",
         "answer_line": "Continuous control, no gap",
         "distractors": {
@@ -303,10 +306,11 @@
           "trap": [
             "Let both legs go and sit up"
           ]
-        }
+        },
+        "id": "dcc597de"
       },
       {
-        "question": "Once X-Guard is set, what two opposing forces do your legs create, and why do they matter?",
+        "question": "X-Guard set: what do your outside and inside legs each do?",
         "answer": "The outside leg across the hip pushes away from you while the inside leg behind the knee pulls toward you. These opposing forces create powerful off-balancing that destabilizes the opponent by splitting their base in two directions simultaneously. The push-pull dynamic is what makes X-Guard such an effective sweeping position because the opponent cannot counter both forces at once. Proper hook placement with active tension in both directions is critical for maintaining this mechanical advantage.",
         "answer_line": "Push hip, pull knee off-balance",
         "distractors": {
@@ -317,10 +321,11 @@
           "trap": [
             "Push knee, pull the hip in"
           ]
-        }
+        },
+        "id": "98f20024"
       },
       {
-        "question": "They step the targeted leg back before your X-Guard hooks lock: what is your immediate response?",
+        "question": "Butterfly to X-Guard, they step the leg back early: what do you do?",
         "answer": "Scoot your hips forward aggressively following their retreating leg while maintaining contact with your remaining butterfly hook and upper body grips. If they fully clear the leg, immediately switch to the opposite leg as your new target since their weight has shifted in that direction. If you cannot capture either leg, recover to seated guard or shin-to-shin position using your grips to prevent them from establishing a passing position. Never stay flat on your back chasing a failed entry.",
         "answer_line": "Follow the leg or switch sides",
         "distractors": {
@@ -331,10 +336,11 @@
           "trap": [
             "Lie flat and keep forcing X"
           ]
-        }
+        },
+        "id": "296ff696"
       },
       {
-        "question": "What conditions must exist before you should attempt the butterfly to X-Guard transition?",
+        "question": "Butterfly to X-Guard: what must their weight and leg be doing first?",
         "answer": "The opponent must have their weight committed forward with at least one leg posted in front of them, typically as a reaction to your butterfly elevation or sweep attempt. You need active butterfly hooks providing control, strong upper body grips preventing disengagement, and sufficient space underneath their base for your hip slide. Attempting the transition when the opponent's weight is backward or evenly distributed wastes energy and exposes you to passing. If conditions are not right, use butterfly sweeps to provoke the forward commitment first.",
         "answer_line": "Weight forward, leg posted",
         "distractors": {
@@ -345,10 +351,11 @@
           "trap": [
             "Force entry against low base"
           ]
-        }
+        },
+        "id": "b68eee1a"
       },
       {
-        "question": "How does butterfly to X-Guard differ in no-gi, and what grip adjustment replaces gi grips?",
+        "question": "Butterfly to X-Guard in no-gi: which grip replaces the gi grips?",
         "answer": "In no-gi, you cannot rely on sleeve and collar grips for posture control and forward pressure. Instead, establish a strong underhook on one side while maintaining the butterfly hook on the same side. The underhook replaces the pulling function of gi grips, controlling the opponent's posture and preventing backward retreat during the hip slide. Wrist control on the opposite arm provides secondary connection. The mechanics of elevation and hip sliding remain identical, but the entry window is often shorter because no-gi grips are less secure, requiring more explosive timing.",
         "answer_line": "Same-side underhook does the work",
         "distractors": {
@@ -359,10 +366,11 @@
           "trap": [
             "No connection, just move fast"
           ]
-        }
+        },
+        "id": "2c28b8d0"
       },
       {
-        "question": "Your butterfly sweep fails and they keep a wide low base without posting: what do you do instead?",
+        "question": "Butterfly, sweep fails and they keep a wide low base: what do you do?",
         "answer": "When the opponent maintains a wide low base without posting forward, the conditions for X-Guard entry do not exist. Instead, chain to alternative attacks from butterfly that specifically target wide bases: arm drags to back control exploit the space created by their wide stance, or collar drags that pull them off their centerline. You can also attempt asymmetric elevation targeting one side to force a directional post, or transition to half butterfly to create new angles. Forcing X-Guard against a settled, balanced opponent results in a failed entry and energy waste.",
         "answer_line": "Arm drag to the back instead",
         "distractors": {
@@ -373,10 +381,11 @@
           "trap": [
             "Muscle the same entry harder"
           ]
-        }
+        },
+        "id": "d1bb06f5"
       },
       {
-        "question": "What is the most critical timing window for initiating the hip slide during this transition?",
+        "question": "Butterfly to X-Guard: when do you start the hip slide?",
         "answer": "The optimal timing window is the exact moment the opponent plants their posted foot in response to your butterfly elevation. At this instant, their weight is committed forward onto that leg and they cannot retract it without losing balance. This window lasts approximately one to two seconds before they stabilize their base and regain the ability to retreat. Initiating the hip slide too early means the leg is not yet loaded and can be easily withdrawn. Too late means the opponent has stabilized and can defend the entry or begin their own passing sequence.",
         "answer_line": "The instant their foot plants",
         "distractors": {
@@ -387,7 +396,8 @@
           "trap": [
             "Dive under as they knee cut"
           ]
-        }
+        },
+        "id": "58834ee9"
       }
     ],
     "safety_considerations": "The butterfly guard to X-Guard transition is generally a safe technique when practiced with proper progression and partner communication. Primary safety concerns include preventing accidental knee torque when establishing hooks - always control the motion of your hooks and avoid sudden jerking movements that could stress your partner's knee joint. When drilling, the bottom person should communicate if hooks are placed uncomfortably on the knee. The top person should avoid suddenly driving weight down onto the guard player's legs during the transition phase, as this can cause lower back strain. Both practitioners should maintain awareness of available mat space, as the dynamic nature of the transition can cause rolling or movement. When practicing with resistance, the defending partner should not explosively rip their leg out of X-Guard hooks, as this can cause knee or ankle strain for both parties. Instead, use controlled escape techniques. Beginners should master the basic mechanics with cooperative drilling before adding significant resistance to prevent injury from mistimed or poorly executed transitions.",
@@ -490,7 +500,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the most critical timing window for defending the butterfly to X-Guard transition?",
+        "question": "Butterfly Guard to X-Guard: when is your best window to defend?",
         "answer": "The most critical defensive window is during the opponent's hip slide phase, after they have created butterfly elevation but before they thread their inside leg deep behind your knee. Once the inside hook is secured past the knee joint, the X-Guard structure becomes extremely difficult to dismantle. Early intervention during the hip slide gives you maximum defensive options including leg retraction, knee drive, or hip framing, all of which become ineffective once full hooks are established.",
         "answer_line": "During the hip slide, pre-hook",
         "distractors": {
@@ -501,10 +511,11 @@
           "trap": [
             "Let them sweep, then scramble"
           ]
-        }
+        },
+        "id": "85817904"
       },
       {
-        "question": "Why should you avoid explosively ripping your leg out of partially established X-Guard hooks?",
+        "question": "X-Guard, hooks partly in: why not rip your leg out explosively?",
         "answer": "Explosive leg extraction against established hooks risks knee and ankle injury for both practitioners because the X-Guard configuration wraps around the knee joint. The opponent's two-leg structure is also mechanically stronger than your single-leg pulling force from that angle, so brute force often fails anyway. Instead, use technical extraction by pushing the inside hook toward the mat with your hands while controlled stepping the leg backward, systematically dismantling the position rather than fighting through it.",
         "answer_line": "Knee/ankle injury risk; force fails",
         "distractors": {
@@ -515,10 +526,11 @@
           "trap": [
             "Yank hard; hooks always break"
           ]
-        }
+        },
+        "id": "a06d8d86"
       },
       {
-        "question": "How does your weight distribution affect your vulnerability to the butterfly to X-Guard transition?",
+        "question": "Butterfly Guard: how does your weight set up their X-Guard entry?",
         "answer": "If your weight is committed heavily forward with one leg posted deeply, you create the exact condition the opponent needs for X-Guard entry. Your weight-bearing posted leg cannot be quickly retracted without losing balance, making it an easy capture target. Maintaining balanced distribution with hips back and center of gravity between both legs means you can retract either leg instantly when you detect the hip slide. The opponent needs your forward commitment to make this transition work, so denying that commitment is the most fundamental defense.",
         "answer_line": "Forward-committed weight is risky",
         "distractors": {
@@ -529,10 +541,11 @@
           "trap": [
             "Drive a deep post for pressure"
           ]
-        }
+        },
+        "id": "e16c913b"
       },
       {
-        "question": "They slide hips toward your right leg but lack the deep knee hook: what is your best defense?",
+        "question": "Butterfly Guard, they hip slide, no deep hook yet: how do you defend?",
         "answer": "At this mid-transition moment you have three primary options ranked by effectiveness: first, retract your right leg immediately by stepping it back before the inside hook threads behind the knee. Second, drive your right knee firmly to the mat to smash through the hook placement attempt and flatten their guard. Third, post both hands on their hips to frame and prevent the hip slide from progressing further underneath you. The choice depends on your balance and grip situation, but leg retraction is highest percentage if you have sufficient base to execute it without falling forward.",
         "answer_line": "Retract leg before hook threads",
         "distractors": {
@@ -543,10 +556,11 @@
           "trap": [
             "Push forward into the slide"
           ]
-        }
+        },
+        "id": "3d8e7a31"
       },
       {
-        "question": "What cue tells you an X-Guard entry is coming rather than a standard butterfly sweep?",
+        "question": "Butterfly Guard: what cue shows an X-Guard entry, not a sweep?",
         "answer": "The key distinguishing cue is the opponent's body angle rotation. In a standard butterfly sweep, the opponent elevates you directly overhead or to one side while maintaining a facing angle toward you. In an X-Guard entry, the opponent rotates their shoulders perpendicular to your posted leg, sliding their hips underneath rather than elevating overhead. You will also notice one butterfly hook release while the other maintains deep contact, and their upper body pulls laterally rather than upward. Recognizing this perpendicular rotation is the earliest reliable indicator of X-Guard entry versus sweep.",
         "answer_line": "Shoulders rotate perpendicular",
         "distractors": {
@@ -557,7 +571,8 @@
           "trap": [
             "Ignore hook release as normal"
           ]
-        }
+        },
+        "id": "492ea2cc"
       }
     ],
     "training_progressions": [

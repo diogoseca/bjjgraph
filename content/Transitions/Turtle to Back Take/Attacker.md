@@ -68,7 +68,7 @@ description: "How to execute Turtle to Back Take in BJJ. Attacking perspective c
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why must the bottom hook be inserted before the top hook when taking the back from turtle?",
+      "name": "Turtle top: why does the bottom hook go in before the top hook?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The bottom hook serves as your anchor point and base. It prevents opponent from rolling you over and provides the stability needed to safely work for the top hook. Inserting the top hook first compromises your base and makes you vulnerable to being swept or reversed. The bottom hook also blocks opponent's ability to sit back to guard, which is their most common escape from this position."
@@ -76,7 +76,7 @@ description: "How to execute Turtle to Back Take in BJJ. Attacking perspective c
     },
     {
       "@type": "Question",
-      "name": "What is the optimal timing window for initiating the back take from turtle?",
+      "name": "Turtle top: when is the best timing window to start the back take?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The optimal window is immediately after the opponent turtles, before they can establish a tight defensive structure with elbows to knees and begin active escape attempts. The first two to three seconds after they assume turtle offer the highest success rates because their grips are not yet set, their weight distribution is still adjusting, and they have not yet committed to an escape direction. Delayed attacks against a fully set turtle defense require significantly more technique and energy."
@@ -84,7 +84,7 @@ description: "How to execute Turtle to Back Take in BJJ. Attacking perspective c
     },
     {
       "@type": "Question",
-      "name": "What grip configuration must be established before attempting hook insertion and why?",
+      "name": "Turtle top: what grip must you have before inserting hooks?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The seatbelt grip must be established first, with the choking-side arm under the near armpit across the chest and the other arm over the far shoulder with hands clasped. This grip is required because it prevents the opponent from rotating to face you, controls their upper body posture making it difficult to stand or roll, creates immediate submission threats that divide their defensive attention, and provides the leverage needed to lift their torso when inserting hooks."
@@ -92,7 +92,7 @@ description: "How to execute Turtle to Back Take in BJJ. Attacking perspective c
     },
     {
       "@type": "Question",
-      "name": "Your opponent posts their far hand on the mat as you attempt the second hook - how do you adjust?",
+      "name": "Turtle top, they post the far hand on your second hook: what next?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "A posted far hand means they have sacrificed one defensive frame to stabilize their base. Immediately threaten the crucifix by trapping their near arm with your leg while your seatbelt controls their upper body. The posted hand cannot defend both the crucifix and the hook insertion simultaneously. As they pull the near arm back to defend the crucifix, the space opens for your top hook. Alternatively, use the seatbelt to pull their upper body toward the posted hand side, collapsing their base and creating the angle for hook entry."
@@ -100,7 +100,7 @@ description: "How to execute Turtle to Back Take in BJJ. Attacking perspective c
     },
     {
       "@type": "Question",
-      "name": "What is the key detail for keeping control when they try to stand up from turtle?",
+      "name": "Turtle top, they try to stand: what is the key detail to keep control?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The critical detail is maintaining your seatbelt grip while shifting your weight to hang below their center of gravity rather than staying on top. As they rise, transition from chest pressure on their back to hanging your bodyweight from the seatbelt below their shoulders. Your hooks or leg positioning should drag on their hips to prevent full extension. This hanging weight position makes it mechanically difficult for them to complete the standup and allows you to drag them back to the mat while maintaining all control points."
@@ -108,7 +108,7 @@ description: "How to execute Turtle to Back Take in BJJ. Attacking perspective c
     },
     {
       "@type": "Question",
-      "name": "How should you respond if your opponent begins a granby roll while you have seatbelt but no hooks?",
+      "name": "Turtle top, seatbelt but no hooks, they granby roll: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Follow the roll while maintaining seatbelt grip and chest-to-back connection throughout the rotation. Do not fight the roll or try to stop it, as this often results in losing the grip. Instead, rotate with them, keeping your chest glued to their back. As they complete the granby and land, you often end up in an even better position to insert hooks because their defensive turtle structure has been disrupted by the rolling motion. The key is commitment to following rather than resisting their movement."

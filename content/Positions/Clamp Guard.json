@@ -281,7 +281,7 @@
     },
     "flashcards": [
       {
-        "question": "Your arm is trapped in the clamp — what is your priority before attempting anything offensive?",
+        "question": "Clamp Guard, top, arm trapped: what do you fix before attacking?",
         "answer": "Establish and protect your posture before doing anything else. Keep your spine straight and your head up, because a broken posture is exactly what gives the bottom player the angle and head control to spin into armbars, triangles, and omoplatas. Post your free hand on the mat or on their near hip to build a tall, wide base, and drive your trapped-side shoulder forward into them so they cannot create the off-angle they need to finish. Only once your posture and base are stable should you begin working the extraction or the stack pass. Stalling with broken posture is the single fastest way to get submitted from this position.",
         "answer_line": "Fix posture and base first",
         "distractors": {
@@ -292,10 +292,11 @@
           "trap": [
             "Lean back away from them"
           ]
-        }
+        },
+        "id": "fe754354"
       },
       {
-        "question": "Why is pulling your trapped arm straight out of the clamp wrong, and what do you do instead?",
+        "question": "Clamp Guard, top: how do you get your trapped arm out?",
         "answer": "Pulling straight back fights the clamp at its strongest point — the bilateral leg pressure is built to resist exactly that line of force — and it feeds the bottom player the arm extension they need to lock an armbar. Instead, circle your elbow toward the path of least resistance, usually toward your own centerline or along the bottom player's thigh, and strip the shin off your bicep at an angle. Pin the clamping knee to the mat first so they cannot elevate their hips and follow your arm, then slide the elbow free. Extracting is about redirection and angle, never a straight-line tug-of-war against the clamp.",
         "answer_line": "Circle elbow, pin knee, angle out",
         "distractors": {
@@ -306,10 +307,11 @@
           "trap": [
             "Pull the arm straight back"
           ]
-        }
+        },
+        "id": "3c707682"
       },
       {
-        "question": "How do you win the grip-fight on your own trapped wrist, and why does it matter before extracting?",
+        "question": "Clamp Guard, top: how do you win the grip fight on your trapped wrist?",
         "answer": "If the bottom player controls your trapped wrist, they steer your arm into whichever submission they want, so clearing that grip comes first. Pummel your free hand in to connect to your own trapped hand, forming a single strong unit, or pin your trapped hand flat to your chest so the arm cannot be straightened or rotated. Pry against their thumb — the weakest point of any grip — rather than against their whole hand. Once your wrist is yours again, the bottom player loses the steering wheel on the trapped arm, and your extraction or stack pass becomes far higher percentage because they can no longer load the finishing angle.",
         "answer_line": "Pin trapped hand to your chest",
         "distractors": {
@@ -320,10 +322,11 @@
           "trap": [
             "Extend the arm to test grip"
           ]
-        }
+        },
+        "id": "b6ffdefd"
       },
       {
-        "question": "When the clamp is too tight to strip the arm directly, how does the stack pass solve the problem?",
+        "question": "Clamp Guard, top, clamp too tight to strip: what do you do?",
         "answer": "The stack pass attacks the position structurally instead of fighting the clamp at its strongest point. Drive your weight forward and stack the bottom player onto their shoulders, folding their hips toward their own face. This collapses the leverage of the clamp — the legs can no longer generate squeezing force or elevate to finish once the hips are folded and weighted. Keep your knees wide and your base heavy as you stack, then walk the trapped arm free along their leg and pass to side control. The key is forward, downward pressure: the more you fold their spine, the less the clamp can do, and the easier the trapped arm comes out.",
         "answer_line": "Stack their hips onto shoulders",
         "distractors": {
@@ -334,10 +337,11 @@
           "trap": [
             "Stand straight up to escape"
           ]
-        }
+        },
+        "id": "e2e272f6"
       },
       {
-        "question": "In clamp guard, they elevate hips and angle off for an armbar — how do you survive and pass?",
+        "question": "Clamp Guard, top, they lift hips for an armbar: how do you survive?",
         "answer": "Recognize the hip elevation as the armbar trigger and immediately drive your weight forward and down rather than pulling back. Posture cannot save you alone here, so transition to the stack pass: stack them onto their shoulders so their elevated hips have nowhere to go and the leverage for the armbar disappears. Keep your trapped-side shoulder pressed forward into them and your elbow tight to your body to deny the full extension the armbar needs. From the stack, follow your weight around to side control while walking the trapped arm free. Trading the extraction for a stack pass is the correct read once they have already created the finishing angle.",
         "answer_line": "Drive forward into stack pass",
         "distractors": {
@@ -348,10 +352,11 @@
           "trap": [
             "Stand up to escape the arm"
           ]
-        }
+        },
+        "id": "31d6a77d"
       },
       {
-        "question": "Why does time work against you in the clamp, and what does that mean for your decision-making?",
+        "question": "Clamp Guard, top: time is against you, so when do you commit?",
         "answer": "The clamp only deepens the longer you stay in it — every second lets the bottom player improve their grips, sharpen their angle, and chain control upgrades toward a finish, while your trapped arm fatigues and your base wears down. There is no stable holding pattern for the top player here, so stalling and hoping they tire is a losing strategy. This means you must commit early: if the clamp is shallow and your posture is intact, go for the arm extraction; if it is tight or they have already broken you down, go straight to the stack pass. Decisiveness beats caution in this position because the position itself is decaying against you.",
         "answer_line": "Commit early, don't stall",
         "distractors": {
@@ -362,10 +367,11 @@
           "trap": [
             "Stall until they tire out"
           ]
-        }
+        },
+        "id": "aeb53f0a"
       },
       {
-        "question": "How do you manage your base so you are not swept while escaping the clamp?",
+        "question": "Clamp Guard, top: how do you manage your base to avoid being swept?",
         "answer": "Keep your knees wide and your weight centered forward over the bottom player's hips rather than rocked back onto your heels, which is the posture most vulnerable to elevation and sweeps. Post your free hand actively — on the mat, their hip, or their far knee — to create a stable tripod and to feel for sweep attempts before they develop. As you stack to pass, drive your weight down and forward so their hip elevation has nothing to lift. Avoid standing straight up into full arm extension while the clamp is intact, because rising tall both loads the armbar and momentarily narrows your base, which is the exact moment a sweep lands.",
         "answer_line": "Knees wide, weight forward",
         "distractors": {
@@ -376,10 +382,11 @@
           "trap": [
             "Stand up to full extension"
           ]
-        }
+        },
+        "id": "f134c717"
       },
       {
-        "question": "How do you stand up out of clamp guard without surrendering the trapped arm?",
+        "question": "Clamp Guard, top: how do you stand up without losing the trapped arm?",
         "answer": "Never stand straight up while the clamp is locked and your arm is straight, because that loads the armbar instantly and narrows your base for a sweep. First pin the bottom player's clamping knee to the mat with your free hand to kill their hip elevation, and keep your trapped elbow bent and tight to your ribs so the arm cannot be extended. Step up to your trapped-side foot first, driving your shoulder forward into them so they cannot follow your hips, then use the standing base to slide the bent elbow free along their thigh. Standing is a tool to break the clamp's angle, but only after the knee is controlled and the arm is protected from extension.",
         "answer_line": "Pin knee, keep elbow bent",
         "distractors": {
@@ -390,7 +397,8 @@
           "trap": [
             "Stand up with arm extended"
           ]
-        }
+        },
+        "id": "d539fa0d"
       }
     ],
     "clips": [
@@ -668,7 +676,7 @@
     },
     "flashcards": [
       {
-        "question": "How do you angle your hips and weight to keep the clamp tight as they fight to extract?",
+        "question": "Clamp Guard: how do you angle hips and weight to keep clamp tight?",
         "answer": "Angle your hips approximately 30-45 degrees toward the trapped arm side, keeping your weight shifted slightly onto the shoulder blade on that side rather than flat on your back. This creates a wedge effect where the shin-on-bicep pressure increases as the opponent pulls rather than decreases. Your bottom hip should be off the mat, generating structural tension through your core that maintains the clamp without relying on muscular leg squeeze. The hip angle also pre-loads your body for submission entries, meaning maintaining the position and attacking share the same biomechanical alignment.",
         "answer_line": "Hips angled toward trapped arm",
         "distractors": {
@@ -679,10 +687,11 @@
           "trap": [
             "Flatten hips to relax legs"
           ]
-        }
+        },
+        "id": "f109b557"
       },
       {
-        "question": "Which free-hand grips do you establish in clamp guard, and in what order?",
+        "question": "Clamp Guard, bottom: which free-hand grip do you take first?",
         "answer": "First priority is wrist or sleeve control on the trapped arm to prevent the opponent from rotating their hand and creating the angle needed for extraction. Second priority is head or collar control on the opposite side to keep the opponent's posture broken and prevent them from generating upward leverage. Third priority is far shoulder or tricep control to limit their ability to circle their body around the clamp. In no-gi, the wrist grip uses a C-clamp on the trapped hand while the other hand cups behind the neck. Never sacrifice both hand controls simultaneously — always maintain at least one grip anchor while transitioning the other.",
         "answer_line": "Wrist control on trapped arm first",
         "distractors": {
@@ -693,10 +702,11 @@
           "trap": [
             "Release both grips to underhook"
           ]
-        }
+        },
+        "id": "dcf09fda"
       },
       {
-        "question": "They circle the trapped arm to slip past your shin pressure — how do you keep the clamp?",
+        "question": "Clamp Guard, they circle the trapped arm: how do you keep the clamp?",
         "answer": "Follow their rotation by adjusting your hip angle in the same direction, keeping the bony edge of your shin pressed firmly across the thickest part of their bicep. As they circle outward, your hips rotate slightly further away from them, which maintains or increases shin-on-bicep contact. Simultaneously, tighten your wrist grip and pull their hand toward your hip to counter the rotational force. If their arm is already past the bicep and reaching the forearm, immediately re-hip-escape to deepen the clamp back onto the bicep before they complete the extraction. The circular escape is also the trigger for triangle entry — if re-clamping fails, shoot your leg over their shoulder.",
         "answer_line": "Rotate hips, keep shin on bicep",
         "distractors": {
@@ -707,10 +717,11 @@
           "trap": [
             "Release wrist grip to adjust"
           ]
-        }
+        },
+        "id": "97d6f0f9"
       },
       {
-        "question": "How does shin-on-bicep differ from shin-on-forearm, and why does it matter for retention?",
+        "question": "Clamp Guard: why does shin on bicep hold better than on forearm?",
         "answer": "The bicep is the thickest part of the upper arm with the largest cross-sectional diameter, making it physically difficult to slide through a tight leg clamp. Shin-on-bicep also pins the arm at its strongest structural point, meaning the opponent must overcome maximum mechanical disadvantage to extract. The forearm is progressively thinner toward the wrist, creating a natural taper that allows the arm to slip free with minimal effort. Additionally, shin-on-bicep controls the elbow joint angle, preventing the opponent from bending their arm to create extraction leverage. When the clamp slides to the forearm, it loses approximately 60% of its retention capacity and most submission setups become impossible.",
         "answer_line": "Bicep is thickest, hardest to slip",
         "distractors": {
@@ -721,10 +732,11 @@
           "trap": [
             "Slide shin down to forearm"
           ]
-        }
+        },
+        "id": "ffc89bff"
       },
       {
-        "question": "They drive forward hard against your clamp guard — what does that signal and how do you adjust?",
+        "question": "Clamp Guard, they drive forward hard: how do you adjust?",
         "answer": "The forward drive signals either a stacking attempt to nullify your guard or an effort to close distance and strip the clamp through compression. Immediately elevate your hips by bridging slightly and pulling your knees toward your chest to absorb the forward pressure. Use one hand to push on their shoulder or hip to redirect the drive laterally rather than letting them stack you. The forward commitment removes their free arm from base — this is the optimal moment for a hip bump sweep or scissor sweep because they have only one arm available and their weight is moving forward past their center of gravity. If the drive is too powerful to redirect, transition to closed guard by wrapping your legs around their torso before they can flatten you.",
         "answer_line": "Absorb, then hip bump sweep",
         "distractors": {
@@ -735,10 +747,11 @@
           "trap": [
             "Let them stack you flat"
           ]
-        }
+        },
+        "id": "ecde71f4"
       },
       {
-        "question": "How do you conserve energy holding clamp guard against continuous extraction attempts?",
+        "question": "Clamp Guard: how do you save energy as they keep trying to extract?",
         "answer": "Use skeletal structure rather than muscular effort as the primary retention mechanism. Position the bony edge of your tibia across the bicep and use hip angle to wedge the arm in place, which requires minimal sustained muscular effort. Reserve active muscular clamping for brief moments when the opponent makes explosive extraction attempts, then immediately return to structural holding. Keep your legs heavy and relaxed between extraction attempts rather than maintaining constant squeeze tension. Alternate between threatening submissions and maintaining the clamp — each submission attempt forces the opponent to pause their extraction to defend, giving your legs recovery time while keeping them under threat.",
         "answer_line": "Use structure, not muscle",
         "distractors": {
@@ -749,10 +762,11 @@
           "trap": [
             "Grip and squeeze nonstop"
           ]
-        }
+        },
+        "id": "a520397d"
       },
       {
-        "question": "Your shin has slid from bicep to forearm in clamp guard — how do you recover the full clamp?",
+        "question": "Clamp Guard, shin slid to forearm: how do you recover the clamp?",
         "answer": "Execute an immediate hip escape away from the opponent to create the space needed to re-seat your shin back onto the bicep. As you hip escape, pull their wrist toward your hip with your hand grip to prevent further extraction during the adjustment. Simultaneously lift your clamping leg higher by driving your knee toward the ceiling, which slides your shin back up the arm from forearm to bicep. If the arm has slipped too far for re-clamping, transition immediately to the submission that the partial escape creates: a near-forearm position often opens triangle entry because the arm is partially extended, or use the space to switch to a different guard configuration like spider guard where your foot repositions on their bicep from the front.",
         "answer_line": "Hip escape, reseat shin higher",
         "distractors": {
@@ -763,10 +777,11 @@
           "trap": [
             "Let the arm slide out fully"
           ]
-        }
+        },
+        "id": "cba4d22f"
       },
       {
-        "question": "How do you prevent your opponent from simply standing up to disengage from clamp guard?",
+        "question": "Clamp Guard, bottom: how do you stop them standing up out of it?",
         "answer": "Maintain constant downward pressure on the opponent's posture through a combination of wrist grip pulling their trapped arm toward your hip and head or collar control pulling their upper body forward. This posture-breaking force prevents them from straightening their spine, which is a prerequisite for standing. Additionally, use your free leg (the non-clamping leg) as a hook behind their far knee or inside their thigh to disrupt their base and prevent the leg drive needed to stand. If they begin to posture despite your controls, immediately threaten an armbar by extending your hips — the armbar threat forces them to drop back down rather than risk the submission by standing into full arm extension.",
         "answer_line": "Break posture, hook their leg",
         "distractors": {
@@ -777,7 +792,8 @@
           "trap": [
             "Let go so they can't stand"
           ]
-        }
+        },
+        "id": "61312fd1"
       }
     ],
     "clips": [
@@ -793,7 +809,7 @@
   },
   "flashcards_position": [
     {
-      "question": "What structural configuration makes a position clamp guard rather than another open guard?",
+      "question": "Clamp Guard: what setup sets it apart from other open guards?",
       "answer": "Clamp Guard is defined by one of the opponent's arms being trapped between the guard player's two legs, with one shin pressed across the bicep and the second leg clamping from the opposite side to create bilateral pressure. This bone-on-bone wedge isolates the limb so that simply withdrawing it straight back is mechanically resisted from both sides. The configuration is symmetric in its consequences even though the roles differ: one player owns the clamp with both hands free, the other has a trapped arm and only one free hand. What separates it from other guards is that the control lives in the legs pinning a specific joint region rather than in grips on cloth or on the torso. Recognizing the shin-across-bicep-plus-opposite-leg-clamp signature is what tells you the game is limb isolation, not distance management.",
       "answer_line": "Arm trapped between both legs",
       "distractors": {
@@ -804,10 +820,11 @@
         "trap": [
           "Foot pushes bicep at range"
         ]
-      }
+      },
+      "id": "401a5a49"
     },
     {
-      "question": "Why does the clamp target the bicep, and what happens mechanically as it slides down the arm?",
+      "question": "Clamp Guard: why does the clamp sit on the bicep, not the forearm?",
       "answer": "The bicep is the thickest, largest-diameter segment of the arm, so a leg clamp seated there is physically difficult to slide free because there is no taper for the limb to escape through. Seating the shin across the bicep also brackets the elbow joint, restricting whether the arm can bend or straighten, which is what governs both submission and extraction leverage. The arm narrows progressively toward the wrist, so if the clamp drifts down to the forearm the same squeeze now spans a smaller cross-section and the limb can slip out with far less effort. Practically, a forearm clamp loses the majority of its retention capacity and forfeits most control over the elbow angle. This is why clamp depth on the bicep is the single most load-bearing detail of the position for both players.",
       "answer_line": "Bicep thickest, elbow bracketed",
       "distractors": {
@@ -818,7 +835,8 @@
         "trap": [
           "Target the wrist instead"
         ]
-      }
+      },
+      "id": "1258092c"
     },
     {
       "question": "How does hip angle relative to the trapped arm govern the mechanics of Clamp Guard for both players?",

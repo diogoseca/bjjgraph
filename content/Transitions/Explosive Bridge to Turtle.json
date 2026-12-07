@@ -253,7 +253,7 @@
         }
       },
       {
-        "question": "Why must the bridge be directed laterally toward the trapped arm side rather than straight up?",
+        "question": "Explosive Bridge to Turtle: why bridge toward the trapped arm, not up?",
         "answer": "A lateral bridge toward the trapped arm creates both the space needed for arm extraction AND the rotational momentum required to complete the turn to turtle. Bridging straight up only lifts opponent temporarily without creating extraction angle or turning momentum. The diagonal direction makes the opponent's leg control mechanically weaker and sets up the natural rotation into turtle position.",
         "answer_line": "Creates space and turning momentum",
         "distractors": {
@@ -264,10 +264,11 @@
           "trap": [
             "Bridge toward their strongest leg"
           ]
-        }
+        },
+        "id": "f102d6db"
       },
       {
-        "question": "In mounted crucifix bottom, they flatten your hips when you bridge: how do you adjust?",
+        "question": "Mounted Crucifix bottom, they flatten your hips on a bridge: what now?",
         "answer": "Wait for their attack setup, as any submission attempt requires them to shift weight forward or adjust position, compromising their base. Alternatively, fake the bridge one direction to draw their weight, then explosively commit the opposite direction. You can also chain small movements to bait reactions before committing to the explosive attempt when their counter-positioning creates vulnerability.",
         "answer_line": "Wait for their attack, then explode",
         "distractors": {
@@ -278,10 +279,11 @@
           "trap": [
             "Force bridge through their base"
           ]
-        }
+        },
+        "id": "10ec8ad5"
       },
       {
-        "question": "Escaping mounted crucifix bottom, what if they already have a choke grip set?",
+        "question": "Mounted Crucifix bottom, choke grip already set: what do you do first?",
         "answer": "Address the immediate choke threat before attempting the bridge escape. The explosive bridge can actually accelerate a blood choke by driving your neck against their grip. First work to strip their choking grip or create defensive space at your neck through posture adjustments and whatever arm mobility you have. Only commit to the positional escape once the immediate submission threat is neutralized.",
         "answer_line": "Strip the choke grip first",
         "distractors": {
@@ -292,10 +294,11 @@
           "trap": [
             "Bridge hard to break the grip"
           ]
-        }
+        },
+        "id": "95145b7e"
       },
       {
-        "question": "Why is arm extraction simultaneous with the bridge rather than a separate sequential step?",
+        "question": "Explosive Bridge to Turtle: why pull the arm out during the bridge?",
         "answer": "The bridge creates a brief window where opponent's leg control loosens due to balance disruption. This window closes rapidly as they recover. Treating arm extraction as a separate step means the window may close before extraction completes. The arm slides free through space created by hip movement - it's the same motion generating both effects. Timing extraction with bridge peak maximizes the space available and momentum assistance.",
         "answer_line": "One motion creates the escape",
         "distractors": {
@@ -306,10 +309,11 @@
           "trap": [
             "Wait for window to fully open"
           ]
-        }
+        },
+        "id": "71d879e2"
       },
       {
-        "question": "What are the most critical body positioning details for maximum bridge power?",
+        "question": "Explosive Bridge: what body positioning gives the most power?",
         "answer": "Heels must be driven as close to buttocks as possible with toes dug into the mat for maximum leg drive leverage. Knees should be bent at sharp angles to generate explosive hip extension. The drive initiates from legs through hips, creating a whipping motion that generates both vertical lift and lateral direction. Core engagement connects lower body power to upper body rotation.",
         "answer_line": "Heels to butt, toes dug in",
         "distractors": {
@@ -320,7 +324,8 @@
           "trap": [
             "Push off with hands on mat"
           ]
-        }
+        },
+        "id": "c72201e1"
       },
       {
         "question": "How should you continue after successfully reaching turtle position?",
@@ -351,7 +356,7 @@
         }
       },
       {
-        "question": "Why is accepting back control sometimes a successful outcome when attempting this escape?",
+        "question": "Explosive Bridge to Turtle: why is back control sometimes a win?",
         "answer": "Back control with free arms is significantly better than mounted crucifix with trapped arms. In mounted crucifix, you cannot defend submissions effectively due to arm entanglement. In back control, even though opponent has dominant position, you have full use of defensive tools - hand fighting, frames, and the ability to execute systematic back escapes. The escape traded a nearly inescapable position for a difficult but escapable one.",
         "answer_line": "Free arms beat trapped arms",
         "distractors": {
@@ -362,7 +367,8 @@
           "trap": [
             "Fight to regain full mount"
           ]
-        }
+        },
+        "id": "b9e17b01"
       }
     ],
     "safety_considerations": "This technique involves explosive full-body movement that can cause injury if executed improperly. Always warm up thoroughly before drilling, focusing on hip flexors, lower back, and neck mobility. Start with cooperative partners and gradually increase resistance. The violent bridging motion places significant stress on the lumbar spine - practitioners with back issues should modify or avoid this technique. During training, partner should not maintain death-grip control that could injure shoulder or elbow joints when arm extraction is attempted against resistance. Communication about tap signals is critical since the bottom player's arms may be compromised. Avoid this escape if opponent has a deep choke already locked - the bridge can accelerate unconsciousness. Practice falling safely into turtle position to avoid face-planting during the turn.",

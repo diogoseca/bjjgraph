@@ -76,7 +76,7 @@ description: "The top player escapes Dead Orchard by protecting both captured ar
     },
     {
       "@type": "Question",
-      "name": "Escape Dead Orchard Control: what does protect the elbows require?",
+      "name": "Escape Dead Orchard Control: how do you keep your elbows protected?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Keep your elbows compact. Do not straighten a captured arm to force your head or shoulders upward."
@@ -84,7 +84,7 @@ description: "The top player escapes Dead Orchard by protecting both captured ar
     },
     {
       "@type": "Question",
-      "name": "Escape Dead Orchard Control: what does open the enclosure require?",
+      "name": "Escape Dead Orchard Control: where do you first make space to open it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Create space at the hip and leg connection before withdrawing the shoulders; stop if an elbow is already loaded."
@@ -100,7 +100,7 @@ description: "The top player escapes Dead Orchard by protecting both captured ar
     },
     {
       "@type": "Question",
-      "name": "Escape Dead Orchard Control: what does recover posture require?",
+      "name": "Escape Dead Orchard Control, top: when does your head rise?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Only rebuild posture after the high triangle has opened and the captured arms are free."
@@ -108,7 +108,7 @@ description: "The top player escapes Dead Orchard by protecting both captured ar
     },
     {
       "@type": "Question",
-      "name": "Escape Dead Orchard Control: what does recognize the landing require?",
+      "name": "Escape Dead Orchard Control, top: where do you land to finish?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Remain the top player in the opponent's closed or open guard. Clearing the high legs does not itself pass the guard."

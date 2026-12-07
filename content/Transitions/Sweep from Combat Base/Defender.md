@@ -56,7 +56,7 @@ description: "Master defending sweeps from Combat Base in BJJ. Learn to recogniz
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest point at which you should begin defending the sweep from combat base?",
+      "name": "Combat Base, top: when do you start defending their sweep?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Defense begins at the grip fighting stage, before the guard player establishes the collar and sleeve control needed to load your weight onto their hook. By fighting grips aggressively and preventing the guard player from consolidating upper body control, you deny them the ability to initiate the sweep sequence at all. Waiting until you feel the hook elevation starting means the sweep is already past the most effective defensive intervention point."
@@ -64,7 +64,7 @@ description: "Master defending sweeps from Combat Base in BJJ. Learn to recogniz
     },
     {
       "@type": "Question",
-      "name": "Why is sitting back on your heels an incomplete defense against combat base sweeps?",
+      "name": "Combat Base, top: why does sitting back on your heels fall short?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "While sitting back removes the forward weight that the hook sweep requires, it creates three new problems: it gives the guard player space to establish their preferred open guard, it eliminates your forward passing pressure that keeps them defensive, and it exposes your planted foot to ankle pick attacks that work specifically when weight is loaded backward. Complete defense requires dynamic weight management that adjusts to the specific sweep variant being attempted, not a static weight-back posture."
@@ -72,7 +72,7 @@ description: "Master defending sweeps from Combat Base in BJJ. Learn to recogniz
     },
     {
       "@type": "Question",
-      "name": "How can you convert a defended sweep attempt into a guard passing opportunity?",
+      "name": "Combat Base, top, they fail a sweep: which side do you attack to pass?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When the guard player commits to a sweep attempt, their grips and hips are oriented toward the sweep direction, leaving the opposite side exposed. After successfully posting or disengaging the hook, immediately attack the exposed side with a knee slice, toreando, or smash pass before the guard player can reorient their guard structure. Their committed hip angle from the sweep attempt actually creates a favorable passing lane if you act quickly enough during the transition between their failed sweep and guard re-establishment."
@@ -80,7 +80,7 @@ description: "Master defending sweeps from Combat Base in BJJ. Learn to recogniz
     },
     {
       "@type": "Question",
-      "name": "They have a deep hook under your posted knee and pull your collar: what is your priority order?",
+      "name": "Combat Base, top, deep hook and collar pull: what order do you defend?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "First, post your far hand wide to prevent the immediate sweep from succeeding. Second, strip the collar grip with your near hand using a circular wrist motion to remove the pulling force loading your weight. Third, address the hook by stepping your posted knee back or driving it forward to dislodge the instep from your thigh. Finally, re-establish combat base with proper distance and hand positioning before resuming your passing game. The order matters because posting stops the immediate threat, grip stripping removes the sustained loading force, and hook removal prevents the guard player from immediately re-attempting."

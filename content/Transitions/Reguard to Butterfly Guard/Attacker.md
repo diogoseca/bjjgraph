@@ -80,7 +80,7 @@ description: "Master the Reguard to Butterfly Guard from the attacker perspectiv
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the optimal timing window for attempting the reguard to butterfly guard?",
+      "name": "Butterfly reguard: when is the best time to start it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The best timing is immediately upon recognizing your hooks becoming shallow or your posture breaking—before the opponent can capitalize on the degraded position. Waiting allows the top player to establish passing grips and consolidate control. The moment you feel your hooks losing depth or your back approaching the mat is the trigger to initiate the reguard sequence rather than trying to sweep from a compromised structure that will likely fail."
@@ -88,7 +88,7 @@ description: "Master the Reguard to Butterfly Guard from the attacker perspectiv
     },
     {
       "@type": "Question",
-      "name": "What conditions must exist before you can successfully attempt the reguard?",
+      "name": "Butterfly reguard: what two things must you have before you try it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "At minimum, you need at least one hook still engaged inside the opponent's thigh and enough space between your hips and the opponent to perform a hip escape. If both hooks are completely cleared and the opponent has established chest-to-chest pressure, the reguard to butterfly is no longer viable—you should transition to half guard or closed guard recovery instead. The presence of even a shallow hook provides the connection point needed to rebuild the full guard structure."

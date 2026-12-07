@@ -82,7 +82,7 @@ description: "How to execute Stack Defense in BJJ. Attacking perspective with se
     },
     {
       "@type": "Question",
-      "name": "Why is hip escape angle more important than hip escape distance in stack defense?",
+      "name": "Stack Defense, bottom: what matters most in your hip escape?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Hip escape angle is more important than distance because moving perpendicular (45-90 degrees) to the opponent's forward pressure creates a mechanical disadvantage for them that linear backward movement cannot achieve. When you escape straight back, the opponent can simply follow your movement maintaining their stacking pressure. However, when you create a lateral angle, they must change their entire body orientation to follow, which breaks their pressure structure and gives you time to recover guard position. A small angled escape is more effective than a large linear one."
@@ -90,7 +90,7 @@ description: "How to execute Stack Defense in BJJ. Attacking perspective with se
     },
     {
       "@type": "Question",
-      "name": "They stack you hard with double underhooks and your hips are up—what is your sequence?",
+      "name": "Stack Defense, bottom, double underhooks, hips up: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "First, cup both hands over their shoulders and push to prevent them from driving deeper into the stack. Second, use your core to turn your hips 45 degrees to one side while pushing against their shoulder on that same side. Third, as the angle opens, insert your bottom knee as a shield between your bodies. Fourth, continue shrimping to recover full guard position or transition to half guard with the knee shield already in place. The double underhook stack requires addressing the shoulder pressure first before hip escaping because their underhooks prevent simple frame-on-hip defense."
@@ -98,7 +98,7 @@ description: "How to execute Stack Defense in BJJ. Attacking perspective with se
     },
     {
       "@type": "Question",
-      "name": "What are the three primary frame positions against a stack pass and when would you use each?",
+      "name": "Stack Defense, bottom: which three frame spots do you use, by stage?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The three primary frame positions are: (1) Hands on opponent's hips, used when the stack is just initiating to create maximum distance and prevent them from getting close to your upper body; (2) Hands cupped over opponent's shoulders, used when they have closed distance but have not yet driven you fully into the stack, providing strong structural frames that are hard to collapse; (3) Hands posted on their biceps, used when they are driving very hard and you need to redirect their pressure to the side rather than absorb it directly. The choice depends on how far the stack has progressed and where their weight is distributed."
@@ -106,7 +106,7 @@ description: "How to execute Stack Defense in BJJ. Attacking perspective with se
     },
     {
       "@type": "Question",
-      "name": "How should you coordinate upper body frames with lower body hip escape mechanics?",
+      "name": "Stack Defense, bottom: how do frames and hip escape work together?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Effective coordination requires establishing frames first to create initial space, then executing hip escape movements while actively maintaining those frames to keep the space open. The frames push the opponent's upper body away, creating a gap between torsos, while simultaneously your hips shrimp to the side, moving your lower body into that newly created space. Think of it as a push-pull mechanic: frames push their torso away while hip escape pulls your body laterally into the space. If you lose frame pressure during the hip escape, the opponent's weight crashes back down and negates your movement."
@@ -114,7 +114,7 @@ description: "How to execute Stack Defense in BJJ. Attacking perspective with se
     },
     {
       "@type": "Question",
-      "name": "They grip both your ankles during a stack pass, blocking hip escape—what escape do you use?",
+      "name": "Stack Defense, bottom, they grip both ankles: which escape do you use?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When both ankles are controlled, transition to a granby roll (shoulder roll) by tucking your chin, rolling over one shoulder, and inverting to create a completely different plane of movement. The rotational momentum breaks their grip structure because hands cannot maintain strong grips on an object rotating away from them. Even if they maintain partial grips, the radical angle change eliminates all their passing momentum and forces a complete reset. After the inversion, immediately re-face your opponent and establish guard from the new angle."

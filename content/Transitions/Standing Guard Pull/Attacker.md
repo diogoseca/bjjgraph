@@ -74,7 +74,7 @@ description: "Learn to execute the Standing Guard Pull as the attacker. Step-by-
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Relative to your opponent's posture, when should you initiate the guard pull?",
+      "name": "Guard Pull: when do you pull, relative to their posture?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The optimal timing is immediately after you have broken the opponent's posture forward, when their weight has shifted onto their toes and their hips are above their feet. This is the window where they cannot effectively sprawl or retreat because their center of gravity is already compromised forward. Pulling before the posture break invites a sprawl counter; pulling too late after they recover posture gives them time to brace and strip grips. The ideal pull happens within one second of a successful posture break."
@@ -82,7 +82,7 @@ description: "Learn to execute the Standing Guard Pull as the attacker. Step-by-
     },
     {
       "@type": "Question",
-      "name": "Which grip configuration provides the strongest pulling mechanics for the descent phase?",
+      "name": "Guard Pull descent: which grip setup pulls strongest?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "A cross collar grip with the power hand and a same-side sleeve grip with the secondary hand provides the strongest pulling axis. The collar grip pulls the opponent's head and shoulders forward along the centerline, while the sleeve grip controls their posting hand and creates rotational control. This configuration generates pulling force along two perpendicular lines, making it extremely difficult for the opponent to resist in both directions simultaneously. The collar grip should be deep behind the neck for maximum leverage rather than shallow on the lapel."
@@ -90,7 +90,7 @@ description: "Learn to execute the Standing Guard Pull as the attacker. Step-by-
     },
     {
       "@type": "Question",
-      "name": "Why is sitting to the hip rather than falling straight backward critical during the guard pull?",
+      "name": "Guard Pull: how do you land when you sit down to guard?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Sitting to the hip preserves hip mobility and creates the angular body position needed for effective guard play. Falling straight backward pins both shoulder blades to the mat, eliminates your ability to angle your hips, and places you directly under the opponent's passing pressure with no lateral movement options. The angular landing on the hip keeps one shoulder elevated, maintains the ability to shrimp and adjust angles, and pre-loads the rotation needed to face your opponent's lead side. This hip-first landing is the mechanical foundation for every subsequent guard action."
@@ -98,7 +98,7 @@ description: "Learn to execute the Standing Guard Pull as the attacker. Step-by-
     },
     {
       "@type": "Question",
-      "name": "Your opponent sprawls and drives their hips down as you begin sitting—how do you adjust mid-pull?",
+      "name": "Standing guard pull, they sprawl as you sit: what do you do mid-pull?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Maintain grip tension and use their forward drive to your advantage. As they sprawl and commit their weight forward, load a butterfly hook under their thigh and use their momentum to initiate an elevator sweep or redirect them laterally with a collar drag motion. If the sprawl is too heavy to sweep, use frames to create space and transition to a seated guard position where you can re-engage grip fighting. Never abandon your grips during the sprawl—the connection is your lifeline for converting their counter-pressure into your offensive opportunity."
@@ -106,7 +106,7 @@ description: "Learn to execute the Standing Guard Pull as the attacker. Step-by-
     },
     {
       "@type": "Question",
-      "name": "What conditions must exist before you commit to the guard pull from standing?",
+      "name": "Standing guard pull: what four things must be ready before you commit?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Four conditions must be met: First, at least one dominant grip must be established with enough strength to maintain connection through the entire descent. Second, the opponent must be within effective pulling range where your arm has a slight bend, not fully extended. Third, your lead foot must be positioned between or inside the opponent's stance with a clear path to transition to a hook. Fourth, you must have made a mental commitment to a specific guard variation so your hook insertion is pre-planned rather than improvised. Missing any of these conditions dramatically reduces success rate."
@@ -114,7 +114,7 @@ description: "Learn to execute the Standing Guard Pull as the attacker. Step-by-
     },
     {
       "@type": "Question",
-      "name": "In which direction should you pull during the descent of a standing guard pull?",
+      "name": "Guard Pull descent: in which direction do you pull them?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Your pulling force should be directed diagonally downward and toward you, not straight down. The collar grip pulls the opponent's head and shoulders forward and slightly to the side of your collar grip, creating a rotational off-balancing that prevents them from driving straight forward over you. The sleeve grip pulls laterally to prevent their posting hand from reaching the mat. This combined diagonal force vector tilts the opponent over the axis of your developing guard structure, loading their weight onto your hooks rather than allowing them to remain balanced over their own feet."

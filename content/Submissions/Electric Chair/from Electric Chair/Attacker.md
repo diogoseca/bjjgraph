@@ -96,7 +96,7 @@ description: "Execute the Electric Chair from lockdown half guard. Step-by-step 
     },
     {
       "@type": "Question",
-      "name": "What three control points must be established before initiating the Electric Chair?",
+      "name": "Electric Chair: which three control points do you set up first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The three essential control points are: first, a tight lockdown figure-four on the opponent's trapped leg with ankles crossed and heel pulling down on their thigh; second, a deep underhook reaching across the opponent's back to their far lat or belt area for extension leverage; third, capture of the opponent's near ankle or foot with the free hand to direct the splitting force. All three must be simultaneously maintained throughout the finishing sequence."

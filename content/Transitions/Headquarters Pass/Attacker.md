@@ -68,7 +68,7 @@ description: "How to execute Headquarters Pass in BJJ. Attacking perspective wit
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which control point must be maintained throughout the whole headquarters passing sequence?",
+      "name": "Headquarters Pass: which control point do you keep the whole way?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The crossface or shoulder pressure across the opponent's face/chest is the primary control point. This prevents the opponent from sitting up, creating frames, or establishing defensive posture. Without constant upper body control, the opponent can recover guard or create sweeping opportunities regardless of leg positioning."
@@ -76,7 +76,7 @@ description: "How to execute Headquarters Pass in BJJ. Attacking perspective wit
     },
     {
       "@type": "Question",
-      "name": "Why must the far leg be cleared before attempting to extract the trapped leg?",
+      "name": "Headquarters Pass: what do you do before extracting your trapped leg?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Clearing the far leg first prevents the opponent from re-establishing a knee shield or recovering full guard during your extraction. If you attempt to extract your trapped leg while the opponent's far leg is still active, they can use that leg to create frames, block your movement, or immediately recover half guard position. Proper sequencing ensures minimal risk of re-guard."
@@ -92,7 +92,7 @@ description: "How to execute Headquarters Pass in BJJ. Attacking perspective wit
     },
     {
       "@type": "Question",
-      "name": "What is the key difference between headquarters position and standard half guard top position?",
+      "name": "Headquarters vs standard Half Guard top: what sets them apart?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Headquarters position is a specific controlling position within half guard top where the passer has established crossface control, near leg control, and has positioned their free leg in a headquarters stance (knee up, shin potentially blocking). Standard half guard top can be any position where you are on top in half guard, but headquarters is a specific, more controlled platform that neutralizes most half guard attacks and sets up high-percentage passing sequences."
@@ -100,7 +100,7 @@ description: "How to execute Headquarters Pass in BJJ. Attacking perspective wit
     },
     {
       "@type": "Question",
-      "name": "What are the most common mistakes that cause headquarters passes to fail?",
+      "name": "Headquarters Pass: what is the most common reason it fails?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The most common mistakes include: losing crossface pressure which allows opponent to create frames or sit up; standing too upright which reduces control and allows guard recovery; attempting to extract the trapped leg before clearing the far leg; leaving space at the hips during transition which enables re-guard; and rushing the position without establishing proper controls. Each of these errors gives the opponent opportunities to defend, retain guard, or even sweep."
@@ -108,7 +108,7 @@ description: "How to execute Headquarters Pass in BJJ. Attacking perspective wit
     },
     {
       "@type": "Question",
-      "name": "How should your weight distribution change through the headquarters pass, and why?",
+      "name": "Headquarters Pass: where should your weight stay throughout?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Weight distribution should remain primarily forward throughout the sequence, with your chest pressure on the opponent's torso. During leg extraction, there may be a momentary shift, but you must immediately return pressure forward as you transition to side control. This constant forward pressure prevents the opponent from sitting up, creating space, or establishing defensive frames. If you shift your weight backward or upward during any phase, you give the opponent the space they need to recover guard or initiate defensive tactics."

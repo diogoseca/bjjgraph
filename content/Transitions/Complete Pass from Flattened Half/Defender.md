@@ -56,7 +56,7 @@ description: "Defend the guard pass from flattened half guard. Recognition cues,
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why is simply holding the hook a losing defensive strategy against a skilled passer?",
+      "name": "Flattened Half: what does clamping the hook alone give you?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "A skilled top player will methodically create angles through hip shifting, knee slicing, and backstep mechanics that eventually overcome any hook no matter how tightly you clamp. The hook is a time-buying mechanism, not a permanent solution. The time it provides must be used for active frame recovery - inserting elbows, recovering underhooks, or creating space for knee shield insertion. Without this progressive recovery work, the hook only delays the inevitable pass."
@@ -64,7 +64,7 @@ description: "Defend the guard pass from flattened half guard. Recognition cues,
     },
     {
       "@type": "Question",
-      "name": "What is the primary recognition cue that your opponent is about to attempt the extraction?",
+      "name": "Flattened Half: what do you feel first when they set up extraction?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The most reliable cue is feeling your opponent shift their hips to one side while maintaining chest pressure. This hip shift creates the diagonal angle necessary for knee slice extraction and is the preparatory movement that precedes the actual extraction drive. A secondary cue is their free hand moving to control your far hip, which indicates they are preparing to prevent your shrimp during the extraction. Recognizing these cues early gives you the time needed to begin your defensive response."
@@ -72,7 +72,7 @@ description: "Defend the guard pass from flattened half guard. Recognition cues,
     },
     {
       "@type": "Question",
-      "name": "How should you time your hip escape relative to the opponent's extraction attempt?",
+      "name": "Flattened Half, they extract their knee: when do you shrimp?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Execute your hip escape at the moment the opponent begins their knee drive, not before. If you shrimp too early, they can adjust their angle and follow your movement. If you shrimp during the knee drive, their attention and energy are committed to the extraction, and they cannot simultaneously maintain full pressure and follow your hip escape. This timing exploits the fundamental conflict between extraction mechanics and pressure maintenance that the top player faces."
@@ -80,7 +80,7 @@ description: "Defend the guard pass from flattened half guard. Recognition cues,
     },
     {
       "@type": "Question",
-      "name": "They have crossface and far hip control and start extracting: your best defense?",
+      "name": "Flattened Half, crossface and far hip: what is your best defense?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "With both controls established, your best option is to attempt a deep half guard entry if their hips rise during the extraction, or to clamp the hook as tightly as possible while working your inside elbow toward their hip line to create a frame. The far hip control limits your shrimp, so you must look for the micro-opportunities when their hand shifts or their pressure adjusts. Focus on getting your inside elbow to their hip as the immediate priority, as this single frame can create enough space for a follow-up shrimp."

@@ -56,7 +56,7 @@ description: "How to defend against Back Control to Crucifix in BJJ. Recognition
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What earliest cue tells you your opponent is going from back control to crucifix?",
+      "name": "Back Control: what is the earliest cue they are going to crucifix?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is the removal of the top-side hook. When the attacker extracts one hook while keeping the other inserted, they are creating the asymmetric leg configuration needed to thread the knee over your arm. This hook removal is the most reliable early warning because it must occur before the knee can cross. Feeling this change should trigger immediate elbow clamping and arm retraction to deny the entry window."
@@ -64,7 +64,7 @@ description: "How to defend against Back Control to Crucifix in BJJ. Recognition
     },
     {
       "@type": "Question",
-      "name": "Why avoid extending both arms to defend the RNC when they may be setting up the crucifix?",
+      "name": "Back control, crucifix threat: why not extend both arms vs the RNC?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Extending both arms away from your body creates the exact spacing the attacker needs for crucifix entry. The gap between your elbow and ribcage becomes the insertion point for their knee. Instead, defend the choke primarily with chin position, shoulder raise, and one hand on the choking arm while keeping the near-side elbow clamped tight to your ribcage. This denies the space needed for the knee to cross over the arm while still addressing the choke threat."
@@ -72,7 +72,7 @@ description: "How to defend against Back Control to Crucifix in BJJ. Recognition
     },
     {
       "@type": "Question",
-      "name": "Their shin is across your near arm but your far arm is still free—what is the best escape?",
+      "name": "Crucifix, shin on your near arm, far arm free: how do you escape?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "This is the last high-percentage escape window. Use your free hand to push against the attacker's trapping knee while simultaneously shrimping your hips to change the angle of the shin trap. The combination of pushing the knee and changing your hip angle creates slack in the trap that allows arm extraction. Act quickly because the attacker is about to reach for your far arm. Once both arms are controlled, escape difficulty increases dramatically. If pushing the knee fails, immediately return the free hand to neck defense."
@@ -80,7 +80,7 @@ description: "How to defend against Back Control to Crucifix in BJJ. Recognition
     },
     {
       "@type": "Question",
-      "name": "Why does shrimping free a trapped arm from the crucifix shin trap better than pulling it?",
+      "name": "Crucifix shin trap: why shrimp instead of pulling your arm out?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Direct pulling works against the mechanical advantage of the shin bone perpendicular to your arm. Hip movement changes the angle of the entire trap by shifting your body relative to the attacker's leg configuration. Shrimping creates slack in the trap that direct pulling cannot achieve because it addresses the root cause of the pin: the angle between your arm and the shin. Small hip adjustments can make the difference between an arm that is mechanically locked and one that can slide free."
@@ -88,7 +88,7 @@ description: "How to defend against Back Control to Crucifix in BJJ. Recognition
     },
     {
       "@type": "Question",
-      "name": "When defending from back control, how do you balance choke defense with crucifix prevention?",
+      "name": "Back control defense: how do you stop both choke and crucifix?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Use a split defensive strategy: one hand stays on the choking arm for neck defense while the other arm stays tight to the body with the elbow clamped to the ribcage. Chin tuck and shoulder raise handle the primary choke defense load, reducing how much hand fighting you need. This configuration addresses both threats simultaneously. If you feel the hook being removed, immediately prioritize elbow clamping on the near side while maintaining single-hand choke defense. The choke requires the arm under the chin, which takes time to set; the crucifix entry window is much shorter."

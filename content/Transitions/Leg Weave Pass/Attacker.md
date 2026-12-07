@@ -84,7 +84,7 @@ description: "Leg Weave Pass (attacker): Thread the arm through the available le
     },
     {
       "@type": "Question",
-      "name": "Leg Weave Pass (top): What makes the weaving arm vulnerable to a kimura?",
+      "name": "Leg Weave Pass, top: what leaves the weaving arm open to a kimura?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Avoid leaving the weaving arm extended where the bottom player can sit up into a kimura."
@@ -92,7 +92,7 @@ description: "Leg Weave Pass (attacker): Thread the arm through the available le
     },
     {
       "@type": "Question",
-      "name": "Leg Weave Pass (top): How do you retain balance while circling the leg frame?",
+      "name": "Leg Weave Pass, top: how do you keep balance while circling the leg?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Move the hips and feet without collapsing all weight over the woven arm."
@@ -100,7 +100,7 @@ description: "Leg Weave Pass (attacker): Thread the arm through the available le
     },
     {
       "@type": "Question",
-      "name": "Leg Weave Pass (top): Which remaining leg connection blocks completion?",
+      "name": "Leg Weave Pass, top: which leg connection still blocks the finish?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Remove the remaining foot or half-guard hook before establishing side control."
@@ -108,7 +108,7 @@ description: "Leg Weave Pass (attacker): Thread the arm through the available le
     },
     {
       "@type": "Question",
-      "name": "Leg Weave Pass (top): The bottom player turns and inserts a frame. What is useful?",
+      "name": "Leg Weave Pass, top, they turn and insert a frame: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "If the bottom player turns or inserts a frame, keep control of distance and reset the pass rather than forcing a fixed angle."

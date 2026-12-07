@@ -56,7 +56,7 @@ description: "Learn to defend against sweeps from headquarters as the top player
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What are the earliest recognition cues that a sweep from headquarters is being initiated?",
+      "name": "Headquarters, defending: what earliest cues show a sweep is starting?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cues are the bottom player fighting for an underhook on the near side and their free leg becoming active with hook insertion attempts. Hip escape movement creating an angle is another early indicator. These setup actions must be addressed immediately, as the sweep becomes exponentially harder to defend once the underhook and hook are both established and the sweep angle is loaded."
@@ -64,7 +64,7 @@ description: "Learn to defend against sweeps from headquarters as the top player
     },
     {
       "@type": "Question",
-      "name": "How should you adjust your base when you feel the bottom player inserting a butterfly hook?",
+      "name": "Headquarters, they insert a butterfly hook: how do you adjust base?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately widen your posting leg and drop your hips lower to increase base stability against the hook's elevation force. Use your free hand to block or push down the hooking leg before it gets fully inserted under your thigh. If the hook is already in, backstep away from the hook's direction to remove your leg from the elevation angle rather than trying to muscle through the sweep with weight alone."
@@ -72,7 +72,7 @@ description: "Learn to defend against sweeps from headquarters as the top player
     },
     {
       "@type": "Question",
-      "name": "What is the most dangerous moment for the top player during a sweep attempt from headquarters?",
+      "name": "Headquarters top: when are you most open to their sweep?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The most dangerous moment is during your own passing transitions when weight shifts directionally to initiate a knee cut, toreando, or leg drag. At these moments your base is momentarily compromised and directionally committed, creating the exact vulnerability the sweep exploits. Maintaining awareness of sweep threats during transitions and keeping at least one stable base point throughout the movement is essential for safe headquarters passing."
@@ -80,7 +80,7 @@ description: "Learn to defend against sweeps from headquarters as the top player
     },
     {
       "@type": "Question",
-      "name": "How can you turn a failed sweep attempt by the bottom player into a passing opportunity?",
+      "name": "Headquarters top, their sweep fails: what do you do right away?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When the bottom player commits to a sweep and fails, their hips are typically angled and their grips are extended for offense rather than guard retention, creating openings in their guard structure. Drive forward immediately through the failed sweep angle to exploit this gap. Their commitment to the sweep means their free leg and arms are positioned for offense rather than defense, making passes such as knee cuts or toreando significantly easier to complete before they can reorganize."

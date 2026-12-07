@@ -74,7 +74,7 @@ description: "How to execute Outside Ashi Entry in BJJ. Attacking perspective wi
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the most critical head position during the outside ashi entry and why?",
+      "name": "Outside Ashi entry: where must your head be?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The head must be positioned on the outside of the opponent's trapped leg throughout the entry. This positioning prevents guillotine attacks, facilitates proper rotation mechanics by allowing your body to turn perpendicular to the opponent, and maintains structural safety during the level change. Inside head position makes you vulnerable to submissions and mechanically compromises the rotation needed for successful entry."
@@ -82,7 +82,7 @@ description: "How to execute Outside Ashi Entry in BJJ. Attacking perspective wi
     },
     {
       "@type": "Question",
-      "name": "What is the primary mechanical difference between outside ashi entry and inside ashi entry?",
+      "name": "Outside Ashi vs inside Ashi: what is the main difference in the entry?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Outside ashi entry positions you on the exterior side of the opponent's leg, while inside ashi entry places you between their legs. In outside ashi your inside leg crosses their hip/back, and the position is generally safer from counters while offering different submission angles, primarily favoring straight ankle locks and outside heel hooks. The entry pathway involves rotation to the outside rather than penetration between the legs, making it less vulnerable to sprawls and guillotines but requiring more precise rotation mechanics."
@@ -90,7 +90,7 @@ description: "How to execute Outside Ashi Entry in BJJ. Attacking perspective wi
     },
     {
       "@type": "Question",
-      "name": "They sprawl heavily as you level change for an outside ashi entry: what do you do?",
+      "name": "Outside Ashi entry, they sprawl heavily: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Maintain your grip on their leg and follow their backward movement rather than fighting against it. Use their sprawling momentum to facilitate your rotation by moving with them. If they sprawl with significant elevation, consider transitioning to a single leg finish instead of forcing the ashi entry. The key is to never release the leg while they're sprawling - their backward movement can actually assist your rotation if you move with it rather than against it."
@@ -98,7 +98,7 @@ description: "How to execute Outside Ashi Entry in BJJ. Attacking perspective wi
     },
     {
       "@type": "Question",
-      "name": "Why is timing the entry to coincide with the opponent's forward step or weight shift important?",
+      "name": "Outside ashi entry: when do you time it against their movement?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Entering as the opponent steps or shifts weight catches them mid-motion with a compromised base, sharply reducing their ability to defend. It also uses their forward momentum to assist your entry rather than fighting static resistance, and it disguises the entry within the natural flow of movement so it is harder to anticipate. Attempting the entry against a static, balanced opponent results in maximum resistance and low success rates, whereas timing it with their movement can increase success rates by 30-40%."
@@ -106,7 +106,7 @@ description: "How to execute Outside Ashi Entry in BJJ. Attacking perspective wi
     },
     {
       "@type": "Question",
-      "name": "They step over with their free leg during your outside ashi entry: what is your priority?",
+      "name": "Outside Ashi entry, they step over with their free leg: what now?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately abandon the outside ashi entry as the technique is no longer viable once they successfully step over. Your options include switching to inside ashi entry (if the positioning allows), transitioning to guard pull or guard recovery, or attempting single leg X-guard entry if they've created vertical distance. Forcing the outside entry after they've stepped over typically results in giving up top position or being passed. Recognition and abandonment of failed entries is a crucial skill in leg lock systems."
@@ -114,7 +114,7 @@ description: "How to execute Outside Ashi Entry in BJJ. Attacking perspective wi
     },
     {
       "@type": "Question",
-      "name": "In finished outside ashi, where does each of your legs go and what does each do?",
+      "name": "Outside Ashi, finished: what does each of your legs do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Your inside leg crosses over their hip or lower back to anchor it, while your outside leg hooks over their trapped leg at the knee to control and elevate it. The inside leg's knee and shin create a barrier that prevents them from rotating away or creating distance, essentially anchoring their hip. The outside leg hooks at the knee or upper shin with the foot actively pulling their knee toward you, creating tension in the entanglement and facilitating submission entries. Together, these legs form a figure-four configuration that immobilizes their leg while positioning your hips for submission attacks."

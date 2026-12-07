@@ -56,7 +56,7 @@ description: "Defend against leg extraction from Inside Ashi-Garami. Techniques 
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the most important retention mechanism when your opponent begins attempting leg extraction?",
+      "name": "Inside Ashi, they start extracting: what do you do first to keep it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Heel control is the most important retention mechanism. As long as you maintain a strong grip on their heel, they cannot safely generate extraction force without risking knee damage. Tighten your heel grip immediately when you feel extraction beginning, and layer it with clamping your legs together with inward pressure. The heel grip is both your retention tool and your submission threat—losing it means losing both control and offensive capability simultaneously."
@@ -64,7 +64,7 @@ description: "Defend against leg extraction from Inside Ashi-Garami. Techniques 
     },
     {
       "@type": "Question",
-      "name": "They clear your inside leg off their hip — how do you respond instead of re-establishing it?",
+      "name": "Inside Ashi, they clear your leg off their hip: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Use the space created by their hip clearance as an opportunity to thread your legs into a more advanced entanglement. Advance to saddle by threading your now-cleared inside leg deeper into the entanglement behind their knee, or transition to honey hole by crossing your feet around their trapped leg in a tighter configuration. Their escape movement creates the exact space needed for positional advancement. Fighting to re-establish the same inside leg position is less effective than flowing forward to a stronger position."
@@ -80,7 +80,7 @@ description: "Defend against leg extraction from Inside Ashi-Garami. Techniques 
     },
     {
       "@type": "Question",
-      "name": "They stand with their leg still in your inside ashi — what stops the standing extraction?",
+      "name": "Inside Ashi, they stand up: how do you stop their leg extraction?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Follow them up by pulling your body closer using their trapped leg as an anchor, preventing them from creating the distance needed for standing extraction. Drive your inside leg deeper across their hip and hook their standing leg with your free leg to destabilize their base. If they commit to standing fully, use the elevation to transition to single leg X-guard position from your ashi configuration, converting their standing attempt into a sweep opportunity."

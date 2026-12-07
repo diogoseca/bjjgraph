@@ -56,7 +56,7 @@ description: "How to defend the Loop Choke from Closed Guard in BJJ. Recognition
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the single most effective moment to defend the loop choke from closed guard?",
+      "name": "Loop Choke from Closed Guard: when is the best moment to defend it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The most effective moment is before the deep collar grip is established, while the opponent is reaching across toward your collar. At this stage, maintaining upright posture and using your hand to block the collar opening can prevent the entire attack from developing. Once the deep grip is past the trachea, every subsequent defensive action becomes progressively more difficult because the attacker can use the established grip as an anchor while completing the setup. Prevention during the grip insertion phase requires far less energy and carries far less risk than escape attempts after the loop is formed."
@@ -72,7 +72,7 @@ description: "How to defend the Loop Choke from Closed Guard in BJJ. Recognition
     },
     {
       "@type": "Question",
-      "name": "Why does pulling backward away from the attacker tighten the loop choke instead of freeing you?",
+      "name": "Loop Choke defense: why does pulling back tighten the choke?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The loop choke uses a self-tightening mechanism where the collar wraps around the neck in a loop configuration. Pulling backward increases the distance between your neck and the opponent's grip anchor point, which pulls the collar tighter around your neck like tightening a drawstring. The collar acts as a noose where any increase in distance between the two ends of the loop translates to decreased circumference around the neck. The correct defensive movement is to drive forward toward the opponent to create slack in the loop, which is counterintuitive but mechanically sound."
@@ -80,7 +80,7 @@ description: "How to defend the Loop Choke from Closed Guard in BJJ. Recognition
     },
     {
       "@type": "Question",
-      "name": "How does maintaining upright posture in closed guard prevent the loop choke setup?",
+      "name": "Closed Guard, loop choke: how does upright posture stop it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Upright posture creates several defensive advantages against the loop choke. First, it positions your collar far from the opponent's reaching hand, requiring them to overextend to reach the collar. Second, an upright spine means your neck is elevated and the collar sits tight against it, leaving no space for four fingers to slide inside for the deep grip. Third, upright posture gives your arms optimal positioning to intercept and strip any grip attempts. Fourth, with good posture the opponent cannot control your head, which is essential for directing the turning motion. The loop choke fundamentally requires broken posture to begin the setup sequence."
@@ -88,7 +88,7 @@ description: "How to defend the Loop Choke from Closed Guard in BJJ. Recognition
     },
     {
       "@type": "Question",
-      "name": "What defensive body movement best prevents the turning motion that creates the choking loop?",
+      "name": "Closed Guard, defending the loop choke: how do you stop the turn?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Driving your weight forward and sprawling your hips back to flatten the opponent against the mat is the most effective way to prevent the turn. The turning motion requires the attacker to hip escape to the side and rotate underneath you, which needs space between their hips and the mat. Forward pressure removes this space by pinning their hips and shoulders flat, making the rotational movement mechanically impossible. Simultaneously, walking your knees forward toward their hips increases the stacking pressure and further limits their ability to create the angle needed for the turn. This defensive position also gives you leverage to work on stripping the collar grip."

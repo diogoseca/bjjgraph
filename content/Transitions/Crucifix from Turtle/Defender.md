@@ -56,7 +56,7 @@ description: "How to defend against Crucifix from Turtle in BJJ. Recognition cue
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What earliest cue warns of a crucifix from turtle, and what is your immediate response?",
+      "name": "Crucifix from turtle: what first warns you, and what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is feeling your near-side wrist or triceps being grabbed while the opponent maintains chest-to-back pressure. Your immediate response should be to tighten your elbow-to-knee connection on both sides and begin creating movement through hip shifts or directional changes. If possible, retract the controlled arm and reset to a tighter turtle. Acting at this first phase has the highest success rate because the opponent has not yet established any hooks or bilateral arm control."
@@ -64,7 +64,7 @@ description: "How to defend against Crucifix from Turtle in BJJ. Recognition cue
     },
     {
       "@type": "Question",
-      "name": "Why is it better to accept back control than to allow full crucifix consolidation?",
+      "name": "Crucifix from turtle: why accept back control over full crucifix?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Back control with hooks, while disadvantageous, still allows defensive use of both arms for hand fighting, frame creation, and choke defense. The escape rate from back control is significantly higher than from crucifix because both arms remain functional. Crucifix eliminates arm defense entirely, making submissions nearly inevitable against a skilled opponent. The positional sacrifice of accepting back control preserves your ability to defend and eventually escape, while allowing crucifix often leads directly to submission."
@@ -72,7 +72,7 @@ description: "How to defend against Crucifix from Turtle in BJJ. Recognition cue
     },
     {
       "@type": "Question",
-      "name": "Their legs trap your near arm and their hand holds your far wrist. Which arm do you free first?",
+      "name": "Crucifix, legs trap near arm, hand holds far wrist: which arm first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Prioritize freeing the hand-controlled far arm first because it has more extraction potential than the leg-trapped arm. The hand grip is weaker than the mechanical lock of the leg triangle, so incremental movements and grip fighting have a higher chance of success. Once the far arm is free, it can immediately be used for neck defense and to create frames that facilitate extracting the leg-trapped arm. Attempting to free the leg-trapped arm first usually requires hip movement that the opponent can feel and counter."
@@ -80,7 +80,7 @@ description: "How to defend against Crucifix from Turtle in BJJ. Recognition cue
     },
     {
       "@type": "Question",
-      "name": "How should you adjust your turtle structure specifically to prevent crucifix entries?",
+      "name": "Turtle: how do you set your structure to stop crucifix entries?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The key adjustment is eliminating space between your elbows and knees on both sides - this gap is the crucifix entry point. Keep your elbows pressed against the inside of your knees, creating a sealed shell that prevents the opponent from swimming their arm underneath. Additionally, maintain constant micro-movement in your hips to prevent the opponent from timing their arm swim. Keep your weight slightly back toward your heels rather than forward on your hands, which reduces the chance of arm exposure during weight shifts."
@@ -88,7 +88,7 @@ description: "How to defend against Crucifix from Turtle in BJJ. Recognition cue
     },
     {
       "@type": "Question",
-      "name": "Their leg is threading over your far shoulder. What is your last-chance defensive action?",
+      "name": "Turtle, their leg threads your far shoulder: what is your last chance?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately turn your body toward the opponent (into the leg) while explosively shrimping your hips away. This combination collapses the angle they need for the crucifix and may cause their leg to slip off your shoulder. Simultaneously, pull your far arm tight to your chest and try to duck your shoulder under their leg. If the leg clears your shoulder despite your defense, immediately accept the position has been lost and transition your focus entirely to neck defense and freeing the hand-controlled arm."

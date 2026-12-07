@@ -68,7 +68,7 @@ description: "How to set the Buggy Choke from under side control. Attacking pers
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the trigger that opens the buggy choke entry from bottom side control?",
+      "name": "Buggy Choke from bottom side control: what trigger opens the entry?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The trigger is the top player committing their head and chest forward, usually with a heavy crossface or by burying their head to flatten you. This forward commitment brings their neck and near shoulder into range so you can thread your near arm across their neck. If they stay postured up and based wide, the framing window does not exist and you should not initiate."
@@ -76,7 +76,7 @@ description: "How to set the Buggy Choke from under side control. Attacking pers
     },
     {
       "@type": "Question",
-      "name": "Why does the buggy choke work from bottom side control despite the losing position?",
+      "name": "Buggy Choke from bottom side control: what makes it work?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "It weaponizes the top player's own pressure. When they drive forward to flatten you, they feed their neck into your near-arm frame. Your trapped near arm becomes the choking limb once you clamp a leg over their shoulder and lock the figure. The harder they pressure forward, the more they feed the strangle, turning the dominant pin into the setup for their own submission."
@@ -84,7 +84,7 @@ description: "How to set the Buggy Choke from under side control. Attacking pers
     },
     {
       "@type": "Question",
-      "name": "What is the critical timing window for locking the figure during this entry?",
+      "name": "Buggy Choke: how soon after the leg-over must you lock the figure?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The figure must be sealed within a second or two of throwing your leg over the shoulder. Until your second leg connects in a figure-four or shin grip, the top player can strip your arm or slide their head free through the gap. That window is their primary escape opportunity, so you must drill a fast leg connection so the lock follows the leg-over immediately."
@@ -92,7 +92,7 @@ description: "How to set the Buggy Choke from under side control. Attacking pers
     },
     {
       "@type": "Question",
-      "name": "Your leg is over their shoulder but they extend the far arm to base and won't turn: what option?",
+      "name": "Buggy Choke, they base the far arm: what option do you take?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Use the extended far arm to branch to a crucifix by trapping that arm with your legs while keeping the upper-body control, or keep the buggy figure and turn your hips harder to re-thread the strangle line into their carotid. The extended far arm is a defensive base, but it also presents a limb you can attack instead of forcing a stalled finish."
@@ -100,7 +100,7 @@ description: "How to set the Buggy Choke from under side control. Attacking pers
     },
     {
       "@type": "Question",
-      "name": "What body movement finishes the buggy choke once the figure is locked from this entry?",
+      "name": "Buggy Choke, figure locked: what body movement finishes it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Turn your hips and torso toward the top player and extend progressively, driving their head and your own trapped bicep and shoulder into their carotid. The finish comes from the hip turn and the leg-driven compression of the locked figure, not from pulling with the framing arm. Yanking with the arm is weak and telegraphed; the legs and hips do the work."

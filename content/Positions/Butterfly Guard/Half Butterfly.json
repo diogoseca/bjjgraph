@@ -368,7 +368,7 @@
     ],
     "flashcards": [
       {
-        "question": "In half butterfly top, what weight distribution neutralizes the butterfly hook's lifting power?",
+        "question": "Half Butterfly top: how do you place your weight to stop the lift?",
         "answer": "Drive your chest forward and down onto the bottom player's upper body while keeping your hips low and heavy. This shifts the load away from the hook's optimal leverage point near the thigh and distributes your weight where the bottom player's structural support is weakest. Avoid sitting upright, which allows the hook to engage fully and generate maximum elevation.",
         "answer_line": "Chest down, hips low and heavy",
         "distractors": {
@@ -379,10 +379,11 @@
           "trap": [
             "Sit tall and post on hands"
           ]
-        }
+        },
+        "id": "bcd6aba3"
       },
       {
-        "question": "They start elevating you with the butterfly hook in half butterfly — what stops the sweep?",
+        "question": "Half Butterfly top, they elevate you with the hook: what stops it?",
         "answer": "Immediately widen your base by spreading your knees outward while driving your hips forward toward the mat. Simultaneously apply heavier chest pressure and drive your shoulder across their face with a crossface. This combination removes space for the hook to generate lift and pins their upper body, killing the sweep before momentum builds.",
         "answer_line": "Widen base, crossface, hips down",
         "distractors": {
@@ -393,10 +394,11 @@
           "trap": [
             "Sit back to re-base"
           ]
-        }
+        },
+        "id": "8ca4db48"
       },
       {
-        "question": "What are the essential grips and control points for maintaining half butterfly top position?",
+        "question": "Half Butterfly top: which controls do you keep to hold the position?",
         "answer": "The primary controls are crossface pressure controlling their head position, underhook or overhook on the near-side arm to prevent framing, and control of the far hip or leg to prevent guard recovery. The crossface is paramount as it limits their ability to turn into you and generate sweeping angles. Secondary control includes using your chest as a connection point to feel their movements.",
         "answer_line": "Crossface plus near-arm control",
         "distractors": {
@@ -407,10 +409,11 @@
           "trap": [
             "Control a leg, ignore the head"
           ]
-        }
+        },
+        "id": "da93962b"
       },
       {
-        "question": "How do you shut down the bottom player's primary escape route to deep half guard?",
+        "question": "Half Butterfly top: how do you stop them getting to deep half?",
         "answer": "Keep your hips heavy and your inside knee positioned to block their head from diving underneath you. When you feel them attempting to turn away and shoot their outside arm under your hips, immediately sprawl your hips back and drive weight forward to flatten them. Maintaining constant chest pressure prevents them from creating the angle needed to enter deep half.",
         "answer_line": "Block head, sprawl hips forward",
         "distractors": {
@@ -421,10 +424,11 @@
           "trap": [
             "Let them turn, chase the back"
           ]
-        }
+        },
+        "id": "6f562ac6"
       },
       {
-        "question": "What base errors most commonly lead to being swept from half butterfly top?",
+        "question": "Half Butterfly top: which base errors most often get you swept?",
         "answer": "The three most common base errors are: keeping knees too close together which creates a narrow platform easily tipped by hook elevation, allowing hips to rise above shoulder level which shifts your center of gravity above the hook's fulcrum point, and posting weight on your hands instead of distributing through your chest and hips. Each error gives the hook maximum mechanical advantage for sweeps.",
         "answer_line": "Knees close, hips high, hands posted",
         "distractors": {
@@ -435,10 +439,11 @@
           "trap": [
             "Post hands, drive hips high"
           ]
-        }
+        },
+        "id": "7fd34fe9"
       },
       {
-        "question": "The bottom player gets an underhook and starts coming up - what technique chain prevents the sweep?",
+        "question": "Half Butterfly top, they underhook and rise: what sequence stops it?",
         "answer": "When they establish the underhook and begin to elevate, immediately circle toward their back while maintaining head position. If they continue rising, transition to the Underhook Pass by driving your overhook deep, sprawling your hips away, and using your head to drive them back down. If they collapse back, immediately return to heavy pressure and restart your passing sequence.",
         "answer_line": "Circle back, sprawl, drive head",
         "distractors": {
@@ -449,10 +454,11 @@
           "trap": [
             "Base on hands and lean back"
           ]
-        }
+        },
+        "id": "09deaa36"
       },
       {
-        "question": "How do you manage energy expenditure while maintaining pressure in this position?",
+        "question": "Half Butterfly top: how do you keep pressure without wasting energy?",
         "answer": "Use skeletal structure rather than muscular effort to maintain pressure - let your bodyweight work through proper alignment rather than actively pushing. Keep your hips low so you're driving weight downward naturally. Avoid constant movement; instead, settle into pressure and wait for their reactions to guide your passing. Move in response to their attempts rather than initiating constantly.",
         "answer_line": "Skeletal structure, react not push",
         "distractors": {
@@ -463,10 +469,11 @@
           "trap": [
             "Muscle through with strength"
           ]
-        }
+        },
+        "id": "fea0101b"
       },
       {
-        "question": "They insert a second hook to recover butterfly from half butterfly — how do you recover control?",
+        "question": "Half Butterfly top, they add a second hook: what do you do first?",
         "answer": "Immediately address the new hook by driving your hips toward the mat on that side and using your knee or shin to block the hook's elevation. Reestablish crossface pressure and work to clear one hook at a time by swimming your leg over or backstopping around it. Do not try to pass through double hooks - retreat slightly if needed to reset with only one hook engaged.",
         "answer_line": "Kill one hook, reset crossface",
         "distractors": {
@@ -477,7 +484,8 @@
           "trap": [
             "Force a pass through both hooks"
           ]
-        }
+        },
+        "id": "944f6836"
       }
     ],
     "clips": [
@@ -789,7 +797,7 @@
     ],
     "flashcards": [
       {
-        "question": "What weight distribution keeps your butterfly hook effective from half butterfly bottom?",
+        "question": "Half Butterfly bottom: what weight setup keeps your hook effective?",
         "answer": "Position yourself on your side rather than flat on your back, with your hips angled toward your opponent. The butterfly hook foot should be planted on the mat with your heel pulled toward your own hip, creating a loaded spring position. Your weight should be distributed through your shoulder and hip on the mat side, keeping your hips mobile and ready to elevate. This positioning maximizes the hook's lifting power.",
         "answer_line": "On side, heel loaded toward hip",
         "distractors": {
@@ -800,10 +808,11 @@
           "trap": [
             "Lie flat, hook straight and stiff"
           ]
-        }
+        },
+        "id": "a73f151f"
       },
       {
-        "question": "In half butterfly bottom, they apply heavy crossface — what keeps you from being flattened?",
+        "question": "Half Butterfly bottom, heavy crossface: how do you avoid flattening?",
         "answer": "Frame with your inside arm against their bicep or shoulder to create space, while simultaneously shrimping your hips away from the crossface side. Use your butterfly hook to lift and disrupt their weight distribution. If the crossface is too strong, transition to deep half by shooting your outside arm under their hips and inverting your angle. Never stay flat and absorb crossface pressure passively.",
         "answer_line": "Frame, shrimp, lift with hook",
         "distractors": {
@@ -814,10 +823,11 @@
           "trap": [
             "Stay flat, absorb the pressure"
           ]
-        }
+        },
+        "id": "765c86d3"
       },
       {
-        "question": "What are the essential grip priorities when establishing half butterfly bottom?",
+        "question": "Half Butterfly, bottom: which grip do you get first?",
         "answer": "First priority is the underhook on the butterfly hook side - this maximizes sweep effectiveness and prevents the opponent from flattening you. Second priority is controlling their far arm or collar to prevent them from posting during sweeps. Third is maintaining active frames to manage distance. The underhook is critical because it creates the diagonal angle needed for high-percentage sweeps.",
         "answer_line": "Underhook on the hook side first",
         "distractors": {
@@ -828,10 +838,11 @@
           "trap": [
             "Grab both legs, skip underhook"
           ]
-        }
+        },
+        "id": "8a9521d7"
       },
       {
-        "question": "How do you shut down the opponent's primary passing attempt (knee slice) from this position?",
+        "question": "Half Butterfly, bottom: how do you stop their knee slice?",
         "answer": "When you feel them beginning a knee slice, immediately create angle by turning toward the passing direction while driving your butterfly hook upward to disrupt their base. Use your half guard legs to prevent their knee from cutting through by squeezing and elevating slightly. If they commit to the slice, transition to deep half by diving under. Never let them flatten you first - mobility is your primary defense.",
         "answer_line": "Angle out, elevate hook early",
         "distractors": {
@@ -842,10 +853,11 @@
           "trap": [
             "Let them flatten you first"
           ]
-        }
+        },
+        "id": "898fea59"
       },
       {
-        "question": "How should you coordinate the butterfly hook and half guard legs to maximize sweeping power?",
+        "question": "Half Butterfly: how do you time the hook lift and the squeeze?",
         "answer": "The legs work as a unified system - as you elevate with the butterfly hook, simultaneously tighten your half guard squeeze on the trapped leg. This creates a dual-vector off-balancing force that's extremely difficult to counter. The half guard prevents them from posting their trapped leg while the hook removes their base on the free side. Time the squeeze and lift together rather than sequentially.",
         "answer_line": "Squeeze and lift together",
         "distractors": {
@@ -856,10 +868,11 @@
           "trap": [
             "Use the hook only, drop the trap"
           ]
-        }
+        },
+        "id": "b33b519d"
       },
       {
-        "question": "Your opponent posts their hand to stop your butterfly sweep - what technique chain addresses this?",
+        "question": "Half Butterfly, they post to stop your sweep: what do you do next?",
         "answer": "When they post, immediately attack the posted arm with a kimura grip while maintaining your hook elevation. If they defend the kimura, their weight shifts and opens the sweep again. Alternatively, use the post as an opportunity to transition to X-guard by extending your hook leg under their posted side while controlling their far leg. The post creates vulnerability that you can exploit with the right follow-up.",
         "answer_line": "Attack kimura off the post",
         "distractors": {
@@ -870,10 +883,11 @@
           "trap": [
             "Grab the post and pull them down"
           ]
-        }
+        },
+        "id": "3985988b"
       },
       {
-        "question": "How do you manage energy expenditure while maintaining an active half butterfly guard?",
+        "question": "Half Butterfly, bottom: how do you save energy while staying active?",
         "answer": "Use your skeletal structure rather than constant muscular tension - let your hook rest with heel on the mat between sweep attempts rather than holding it elevated. Create activity through hip movement and angle changes that require minimal energy. Time your explosive sweep attempts for when the opponent creates openings rather than forcing constantly. Rest between exchanges by maintaining frames rather than grip fighting continuously.",
         "answer_line": "Rest hook, move hips, time bursts",
         "distractors": {
@@ -884,10 +898,11 @@
           "trap": [
             "Muscle the hook up constantly"
           ]
-        }
+        },
+        "id": "96a6d4c4"
       },
       {
-        "question": "Your opponent successfully extracts their trapped leg - how do you recover guard retention?",
+        "question": "Half Butterfly, they free their trapped leg: what do you do first?",
         "answer": "Immediately recover full butterfly guard by inserting your free leg as a second hook before they can establish passing grips. If they're too fast, transition to seated guard and use your frames to manage distance while working to re-establish hooks. Never allow them to consolidate a passing position - even a scrappy guard recovery is better than accepting side control. Stay active and use hip movement to create space for hook insertion.",
         "answer_line": "Insert second hook immediately",
         "distractors": {
@@ -898,7 +913,8 @@
           "trap": [
             "Accept side control, fix it later"
           ]
-        }
+        },
+        "id": "3dcb74a1"
       }
     ],
     "clips": [
@@ -913,7 +929,7 @@
   },
   "flashcards_position": [
     {
-      "question": "What leg configuration structurally defines the Half Butterfly position?",
+      "question": "Half Butterfly: what do the bottom player's two legs each do?",
       "answer": "Half Butterfly is an asymmetric hybrid in which the bottom player's two legs perform different jobs at once. One leg traps and controls a single leg of the opponent between the knees in a half-guard clamp, while the other leg inserts a butterfly hook with the instep under the opponent's free-side inner thigh. This fuses half guard's leg-retention and passing-resistance on the trapped side with butterfly guard's lifting and elevation mechanics on the hooking side. The defining feature is that the trapped leg anchors the connection while the hook supplies the dynamic off-balancing vector.",
       "answer_line": "One leg traps, one hooks thigh",
       "distractors": {
@@ -924,7 +940,8 @@
         "trap": [
           "Hook leg traps, other stays free"
         ]
-      }
+      },
+      "id": "079c3e82"
     },
     {
       "question": "Why does half butterfly's asymmetry create leverage that pure half guard or butterfly lacks?",

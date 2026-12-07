@@ -262,7 +262,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the optimal angle for driving the knee across the opponent's thigh during the knee slide?",
+        "question": "Knee Slide: at what angle does your knee drive across their thigh?",
         "answer": "The knee should drive diagonally at approximately 45 degrees across the opponent's thigh, cutting from the inside hip toward the mat on the far side. A straight-down angle stalls against the thigh and allows the opponent to insert a knee shield. The diagonal path uses your hip weight to separate their legs while your crossface prevents them from following the direction of your cut.",
         "answer_line": "Diagonal ~45° across thigh",
         "distractors": {
@@ -273,10 +273,11 @@
           "trap": [
             "Drive knee straight down"
           ]
-        }
+        },
+        "id": "9a82756b"
       },
       {
-        "question": "What entry conditions must exist before you commit to the knee slide from combat base?",
+        "question": "Knee Slide from Combat Base: what must be in place before you commit?",
         "answer": "You need a stable combat base with one knee posted and the opposite foot planted flat, the opponent's near-side hip accessible without a strong knee shield or frame blocking the cutting path, and at least one controlling grip on their upper or lower body. Critically, you must have a forward angle that lets the lead knee drive diagonally across the thigh rather than straight down—attempting the cut without these prerequisites lets the opponent insert a frame and recover guard.",
         "answer_line": "Stable base, grip, open angle",
         "distractors": {
@@ -287,10 +288,11 @@
           "trap": [
             "Cut through a set knee shield"
           ]
-        }
+        },
+        "id": "0a575b2c"
       },
       {
-        "question": "They insert a knee shield as you start the knee slide from combat base—how do you adjust?",
+        "question": "Knee Slide, they insert a knee shield: how do you adjust?",
         "answer": "When the opponent inserts a knee shield, do not force the knee slide through the frame. Use your crossface shoulder pressure to flatten their shield knee toward the mat while shifting your hips to the opposite side. If the shield holds, transition to a smash pass by driving your shoulder into their knee shield and walking your hips around, or switch to a long step pass by stepping your lead leg over their shield to the far side.",
         "answer_line": "Flatten shield, switch to smash pass",
         "distractors": {
@@ -301,10 +303,11 @@
           "trap": [
             "Force the knee through the shield"
           ]
-        }
+        },
+        "id": "15f9b566"
       },
       {
-        "question": "Why is the crossface critical during the knee slide, and what happens if you skip it?",
+        "question": "Knee Slide: what does the crossface do for your pass?",
         "answer": "The crossface controls the opponent's head position and prevents them from turning their body toward you, which would block the cutting knee's path and enable guard recovery. Without the crossface, the opponent can freely create defensive angles, insert frames against your chest, and hip escape away from the cutting knee. The crossface also creates a mechanical lever that pins the opponent's upper body to the mat, channeling all resistance against your hip pressure through a single point of contact.",
         "answer_line": "Stops turn-in and guard recovery",
         "distractors": {
@@ -315,10 +318,11 @@
           "trap": [
             "Free the crossface to grab the leg"
           ]
-        }
+        },
+        "id": "b74893ff"
       },
       {
-        "question": "What grip configuration provides the strongest control for completing the knee slide in the gi?",
+        "question": "Knee Slide in the gi: which grip setup gives the strongest control?",
         "answer": "The strongest gi configuration combines a cross-collar grip with the lead hand driving the crossface and a pants grip at the knee or belt grip with the trailing hand. The cross-collar grip controls head position and prevents the opponent from turning into you, while the pants grip pins their far hip and prevents guard recovery. This dual control creates a vise that channels all pressure through the cutting knee.",
         "answer_line": "Cross-collar plus pants/belt grip",
         "distractors": {
@@ -329,10 +333,11 @@
           "trap": [
             "Both hands grip the belt only"
           ]
-        }
+        },
+        "id": "d0cbda95"
       },
       {
-        "question": "What is the most common timing window for initiating the knee slide from combat base?",
+        "question": "Knee Slide from Combat Base: when is the best moment to start it?",
         "answer": "The optimal timing window occurs when the opponent is reacting to another threat—such as defending a grip break, recovering from a toreando feint, or adjusting their guard after a weight shift. The moment their attention and frames are occupied with one threat is when the knee slide cuts through most efficiently. Initiating the knee slide against a fully set, prepared guard with established frames significantly reduces the success rate.",
         "answer_line": "Strike while they react to a threat",
         "distractors": {
@@ -343,10 +348,11 @@
           "trap": [
             "Rush in before establishing grips"
           ]
-        }
+        },
+        "id": "bcc710c6"
       },
       {
-        "question": "Where does the knee slide from combat base most often fail, and how do you spot it developing?",
+        "question": "Knee Slide from Combat Base: where does it most often fail first?",
         "answer": "The pass most often fails at three points: before the cut when you initiate without crossface control and the opponent turns in; during the cut when you drive the knee straight down instead of diagonally and stall against the thigh; and after the cut when you lift your hips during trailing-leg extraction and create space for recovery. Recognize these by feeling the opponent win the underhook, your knee meeting resistance rather than sliding, or sudden space opening between your hips and theirs.",
         "answer_line": "No crossface: they turn in early",
         "distractors": {
@@ -357,10 +363,11 @@
           "trap": [
             "Lift hips high to free the leg"
           ]
-        }
+        },
+        "id": "35db501a"
       },
       {
-        "question": "How should you distribute your weight during each phase of the knee slide?",
+        "question": "Knee Slide: where does your weight go as you start the cut and pass?",
         "answer": "During setup in combat base, weight is distributed 60-40 between posted knee and planted foot. As you initiate the cut, shift weight forward through your hips onto the opponent's torso via the crossface shoulder. At mid-pass, your weight should be almost entirely on the opponent through hip and chest pressure, with the cutting knee serving as a blade rather than a weight-bearing point. Upon completion, transfer to standard side control weight distribution across the opponent's chest and hips.",
         "answer_line": "Weight shifts forward onto opponent",
         "distractors": {
@@ -371,10 +378,11 @@
           "trap": [
             "Load weight onto the cutting knee"
           ]
-        }
+        },
+        "id": "dc71a357"
       },
       {
-        "question": "They frame hard on your crossface shoulder during the knee slide—what is your response?",
+        "question": "Knee Slide, they frame on your crossface shoulder: what do you do?",
         "answer": "Use a swim move to get your crossface arm inside their frame, collapsing the distance between your shoulder and their neck. If the frame is too strong to swim through, grip their wrist and pin it to the mat while driving your shoulder past the frame. Alternatively, use the frame as an opportunity to switch grips and transition to an arm drag that pulls their framing arm across their body, opening the far side for the knee to cut through without resistance.",
         "answer_line": "Swim inside the frame or arm drag",
         "distractors": {
@@ -385,7 +393,8 @@
           "trap": [
             "Pull back and reset your grip"
           ]
-        }
+        },
+        "id": "11c3a89f"
       }
     ],
     "safety_considerations": "The knee slide is generally a low-risk technique, but practitioners should apply crossface pressure with control to avoid excessive neck strain on training partners. Avoid driving the knee directly into the opponent's thigh with excessive downward force, which can cause contusions or bruising. When training, communicate with your partner about pressure levels during the crossface and hip pressure phases. Be aware that the cutting knee can compress the opponent's ribs if body weight is applied incorrectly—adjust the cutting angle to pass over the thigh rather than driving into the torso. During drilling, use progressive resistance to allow the bottom player to develop defensive timing without injury.",

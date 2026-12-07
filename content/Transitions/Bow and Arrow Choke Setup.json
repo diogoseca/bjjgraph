@@ -482,7 +482,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the primary defensive window during the Bow and Arrow Choke Setup from Gift Wrap?",
+        "question": "Bow and Arrow setup from Gift Wrap: when is your defensive window?",
         "answer": "The primary defensive window occurs during the grip transfer phase when the attacker shifts control emphasis from the Gift Wrap arm trap to the collar grip. During this transition, the attacker must temporarily compromise Gift Wrap pressure to reach for the collar, creating a brief vulnerability where the defender can either recover the trapped arm, strip the collar grip before it sets, or initiate rotational escape. Once the collar grip achieves full depth and hip rotation begins, defensive options diminish dramatically.",
         "answer_line": "During the grip transfer phase",
         "distractors": {
@@ -493,10 +493,11 @@
           "trap": [
             "Wait for the choke to sink in"
           ]
-        }
+        },
+        "id": "fe753569"
       },
       {
-        "question": "They reach for your collar from gift wrap: strip the grip or protect your neck?",
+        "question": "Gift Wrap, they reach for your collar: what do you defend?",
         "answer": "You must address both threats simultaneously rather than choosing one exclusively. Use your free hand to contest the collar grip by pushing their reaching hand away or peeling fingers from the collar material. At the same time, maintain passive neck defense through chin tuck and shoulder elevation on the choking side. Committing entirely to collar defense leaves the neck exposed to rear naked choke if the attacker switches attacks. Committing entirely to neck defense allows uncontested collar grip establishment.",
         "answer_line": "Contest both grip and neck",
         "distractors": {
@@ -507,10 +508,11 @@
           "trap": [
             "Do nothing, wait for opening"
           ]
-        }
+        },
+        "id": "71111e6f"
       },
       {
-        "question": "Why is turning toward the attacker more effective than turning away during the hip rotation phase?",
+        "question": "Bow and Arrow, hip rotation: what does turning toward them disrupt?",
         "answer": "Turning toward the attacker disrupts the perpendicular hip angle they need for the bow and arrow configuration. The attacker requires approximately 90 degrees between their spine and yours to generate the finishing mechanics. When you turn toward them, you reduce this angle and may reach a position where you can establish defensive frames or begin guard recovery. Turning away actually helps the attacker by providing the rotational momentum they need to achieve the perpendicular angle faster.",
         "answer_line": "Disrupts the perpendicular angle",
         "distractors": {
@@ -521,10 +523,11 @@
           "trap": [
             "Turn away to build momentum"
           ]
-        }
+        },
+        "id": "0c009a3c"
       },
       {
-        "question": "The gift wrap pressure eases as they hunt the collar grip: what do you do?",
+        "question": "Gift Wrap, pressure eases as they hunt the collar: what do you do?",
         "answer": "Immediately attempt to recover the trapped arm using shoulder rotation and hip shrimping mechanics. The decreased Gift Wrap pressure indicates the attacker is shifting control emphasis to the collar grip, creating a recovery window for the trapped arm. If you can free the arm before the collar grip is fully established, you restore two-handed defensive capability that dramatically reduces the success probability of any subsequent collar grip or choke attempt. Time this recovery explosively, as the window is brief.",
         "answer_line": "Explosively recover trapped arm",
         "distractors": {
@@ -535,10 +538,11 @@
           "trap": [
             "Relax and accept the position"
           ]
-        }
+        },
+        "id": "a44e27cf"
       },
       {
-        "question": "They have a deep collar grip and start rotating their hips: what defenses remain?",
+        "question": "Bow and Arrow, deep collar grip and hip rotation: what do you do?",
         "answer": "At this late stage, your best option is to address the hip rotation rather than attempting to strip the secured collar grip. Turn aggressively toward the attacker to prevent the perpendicular angle from completing. Simultaneously, use your free hand to control their far-side knee or hip to prevent them from securing the leg control that completes the bow and arrow framework. If you cannot prevent the angle, execute an emergency hip escape toward turtle position to break the back control configuration before the finish can be applied.",
         "answer_line": "Turn in, control their hip",
         "distractors": {
@@ -549,7 +553,8 @@
           "trap": [
             "Turtle immediately, ignore angle"
           ]
-        }
+        },
+        "id": "ff7301d6"
       }
     ],
     "training_progressions": [

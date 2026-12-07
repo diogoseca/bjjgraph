@@ -243,7 +243,7 @@
         "answer_line": "Gift Wrap + ankle behind knee"
       },
       {
-        "question": "They turn into you as you release your hook to thread the body triangle: how do you respond?",
+        "question": "Body Triangle, they turn in as you release a hook: what do you do?",
         "answer": "Use your Gift Wrap arm control to pull their trapped shoulder back toward you, preventing the turn. If they successfully turn despite this, abandon the body triangle attempt and follow them to technical mount while maintaining the Gift Wrap. Do not force the triangle against a turning opponent as you will lose position.",
         "answer_line": "Pull shoulder back with Gift Wrap",
         "distractors": {
@@ -254,10 +254,11 @@
           "trap": [
             "Force the triangle through"
           ]
-        }
+        },
+        "id": "79c52d53"
       },
       {
-        "question": "What is the optimal timing window to initiate the body triangle thread?",
+        "question": "Body Triangle: when is the best moment to start the leg thread?",
         "answer": "The optimal window is when the opponent is settled and not actively escaping, such as after an exhale or a failed escape attempt. Other good moments are when they pause to recover or are focused on defending their neck rather than moving their hips. Initiating during explosive movement often results in lost position.",
         "distractors": {
           "plausible": [
@@ -268,10 +269,11 @@
             "During explosive scrambling"
           ]
         },
-        "answer_line": "When opponent settles, not escaping"
+        "answer_line": "When opponent settles, not escaping",
+        "id": "0cadb46c"
       },
       {
-        "question": "Where on their torso should the body triangle sit for best effect and safety?",
+        "question": "Body Triangle: where on their torso should it sit?",
         "answer": "Position the body triangle across the lower ribcage and upper abdomen area, below the floating ribs. This provides maximum hip control while avoiding injury risk to the floating ribs. Squeezing across the floating ribs can cause fractures and should be avoided in training.",
         "answer_line": "Below the floating ribs",
         "distractors": {
@@ -282,10 +284,11 @@
           "trap": [
             "Across the floating ribs"
           ]
-        }
+        },
+        "id": "55fffdbc"
       },
       {
-        "question": "They commit their free hand to blocking your leg thread: what opportunity does that create?",
+        "question": "Body Triangle, their free hand blocks your thread: what opens up?",
         "answer": "When opponent uses their only free arm to defend the leg thread, they remove protection from their neck. This creates an immediate opportunity to attack the rear naked choke or other neck submissions. The Gift Wrap already traps one arm, so committing the remaining arm to leg defense leaves them completely vulnerable to chokes.",
         "answer_line": "Attack the choke, neck exposed",
         "distractors": {
@@ -296,10 +299,11 @@
           "trap": [
             "Release Gift Wrap for the leg"
           ]
-        }
+        },
+        "id": "b14b3f70"
       },
       {
-        "question": "What is the critical difference between locking the ankle in front of versus behind the knee?",
+        "question": "Body Triangle: where does your locking ankle go?",
         "answer": "Locking behind the knee creates a mechanical advantage that requires minimal energy to maintain - the structure itself holds the position. Locking in front of the knee creates a weak lock that requires constant muscular effort and can be broken when opponent extends their body. Always position the locking ankle behind the attacking leg.",
         "answer_line": "Behind the knee, low effort",
         "distractors": {
@@ -310,10 +314,11 @@
           "trap": [
             "In front of the knee"
           ]
-        }
+        },
+        "id": "e21032e3"
       },
       {
-        "question": "How do you maintain chest-to-back connection while threading your legs for the body triangle?",
+        "question": "Body Triangle, top: how do you keep chest to back while threading?",
         "answer": "Keep your upper body completely static while moving only your hips and legs. Think of your chest as glued to their back while your lower body moves independently underneath. Any space created in the upper body connection during leg threading allows opponent to begin escape sequences.",
         "answer_line": "Upper body static, legs move",
         "distractors": {
@@ -324,10 +329,11 @@
           "trap": [
             "Lift chest to thread leg"
           ]
-        }
+        },
+        "id": "6c855cbf"
       },
       {
-        "question": "What common error leads to rib injuries when applying body triangle, and how do you avoid it?",
+        "question": "Body Triangle: how do you avoid hurting their ribs?",
         "answer": "Positioning the body triangle too high across the floating ribs and then squeezing creates fracture risk. Avoid this by threading low across the midsection, targeting the area below the ribcage at the waistline level. Focus on using hip extension for pressure rather than squeezing with your legs.",
         "answer_line": "Thread low, use hip extension",
         "distractors": {
@@ -338,7 +344,8 @@
           "trap": [
             "Squeeze hard across the ribs"
           ]
-        }
+        },
+        "id": "00c54872"
       }
     ],
     "safety_considerations": "The body triangle position can generate significant compression pressure on the torso, creating potential for rib injuries if positioned incorrectly. Always thread the body triangle across the lower midsection below the floating ribs rather than across the ribcage. In training, communicate with partners about pressure levels and release immediately if they tap or signal discomfort. Avoid explosive squeezing or cranking motions - control should come from sustained positional pressure. Practitioners with rib injuries should avoid this position until fully healed. When drilling, start with light pressure and progressively increase as partners adapt.",

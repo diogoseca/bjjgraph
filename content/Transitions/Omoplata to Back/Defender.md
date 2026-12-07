@@ -56,7 +56,7 @@ description: "How to defend the Omoplata to Back transition in BJJ. Recognition 
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the single most important defensive action immediately after completing the forward roll?",
+      "name": "Omoplata defense: what is your most important move after the roll?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately turning to face the attacker. The moment the roll completes, you must explosively drive your inside shoulder down and rotate your hips to face them. Every fraction of a second spent flat on your stomach with your back exposed gives the attacker time to insert hooks and establish the seatbelt. The turn must be explosive and committed. Even with partial hooks in, facing the attacker dramatically reduces their control and submission options."
@@ -64,7 +64,7 @@ description: "How to defend the Omoplata to Back transition in BJJ. Recognition 
     },
     {
       "@type": "Question",
-      "name": "Why is rolling diagonally better than straight forward when defending omoplata to back?",
+      "name": "Omoplata defense: why roll diagonally rather than straight forward?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Rolling straight forward follows the exact trajectory the attacker has drilled to follow. Their outside leg rides your shoulder perfectly when you roll in the direction they expect. Rolling at a diagonal angle forces the attacker's hip to disconnect from your shoulder because the angle change pulls their leg off your shoulder line. This creates the separation needed to turn and face before they can re-establish connection and insert hooks."
@@ -72,7 +72,7 @@ description: "How to defend the Omoplata to Back transition in BJJ. Recognition 
     },
     {
       "@type": "Question",
-      "name": "They have one hook and the seatbelt after your roll: what is your defensive priority sequence?",
+      "name": "Omoplata roll, they have hook and seatbelt: what order do you defend?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "First, protect your neck immediately using chin tuck and two-on-one grip control on the choking arm. Second, strip the seatbelt by fighting the choking arm away from your neck. Third, turn toward the hook side to begin facing the attacker, which naturally disrupts their hook. Do not skip straight to fighting hooks because the seatbelt is what prevents your rotation, and an undefended neck means submission before escape. Address threats from most to least immediate."
@@ -80,7 +80,7 @@ description: "How to defend the Omoplata to Back transition in BJJ. Recognition 
     },
     {
       "@type": "Question",
-      "name": "Which cue shows the attacker plans to follow your roll rather than finish the omoplata?",
+      "name": "Omoplata defense: which cue shows they will follow your roll?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The attacker's hip staying glued to your shoulder rather than shifting away to finish the shoulder lock. When they plan to follow, their outside leg remains heavy on your shoulder and their weight shifts forward onto you. When they plan to finish the omoplata, they sit back, create distance from your shoulder, and apply rotational pressure. Recognizing this distinction before committing to the roll allows you to choose between explosive angled rolling or posturing up to escape the omoplata directly."
@@ -88,7 +88,7 @@ description: "How to defend the Omoplata to Back transition in BJJ. Recognition 
     },
     {
       "@type": "Question",
-      "name": "How can you prevent the need for the forward roll entirely and eliminate the back take threat?",
+      "name": "Omoplata defense: how do you avoid the forward roll and the back take?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Posture up aggressively before you are forced to roll. Use your free arm to post on the mat, drive your hips forward, and work to stand or create enough posture to extract your trapped arm. If you can escape the omoplata without rolling, the back take opportunity never arises. This requires early recognition that you are in the omoplata and immediate postural recovery before the attacker's leg pressure breaks your base completely. The later you recognize the omoplata, the less viable this option becomes."

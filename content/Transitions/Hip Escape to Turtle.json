@@ -255,7 +255,7 @@
         }
       },
       {
-        "question": "What is the structural weakness in the body triangle that you target during this escape?",
+        "question": "Body Triangle escape: which weak point in their lock do you target?",
         "answer": "The figure-four lock's weakness is the foot tucked behind the opponent's own knee. Unlike the interlocked legs which have bone-on-bone contact, this foot position relies on muscular tension and positioning. By creating space through hip escape and then pushing the ankle out of its tucked position, you break the entire locking mechanism.",
         "answer_line": "Foot tucked behind knee",
         "distractors": {
@@ -266,10 +266,11 @@
           "trap": [
             "The interlocked bony legs"
           ]
-        }
+        },
+        "id": "49bd3e38"
       },
       {
-        "question": "Escaping a body triangle, they squeeze harder as you turn: what adjustment?",
+        "question": "Body Triangle, escaping, they squeeze as you turn: what do you do?",
         "answer": "Pause the escape attempt temporarily and focus on breathing management. The increased squeeze is metabolically costly for them and cannot be maintained indefinitely. Wait for them to adjust their grip or need to relax slightly, then resume your escape. Forcing the escape against maximum squeeze wastes your energy under breathing restriction.",
         "answer_line": "Pause and manage breathing",
         "distractors": {
@@ -280,10 +281,11 @@
           "trap": [
             "Match squeeze with a bridge"
           ]
-        }
+        },
+        "id": "d8d884b8"
       },
       {
-        "question": "Why is it critical to insert your elbow or forearm immediately after breaking the lock?",
+        "question": "Body Triangle: what does your elbow frame do after you break the lock?",
         "answer": "The elbow frame prevents the opponent from immediately re-establishing the body triangle. Without this frame, the space you created will be quickly reclaimed as they squeeze their legs back together. The frame must be inserted as a continuous part of the escape movement, not as a separate action after pausing.",
         "answer_line": "Blocks lock from resetting",
         "distractors": {
@@ -294,7 +296,8 @@
           "trap": [
             "Pause first, then insert it"
           ]
-        }
+        },
+        "id": "29120ec8"
       },
       {
         "question": "How should you manage your breathing while trapped in body triangle?",
@@ -311,7 +314,7 @@
         }
       },
       {
-        "question": "When your opponent attacks your neck as you work on the triangle, what is the correct response?",
+        "question": "Body Triangle escape, they attack your neck: what do you do first?",
         "answer": "Immediately prioritize neck defense by tucking chin deeply and bringing hands to protect your throat. The triangle escape becomes secondary - you must survive the choke attempt first. Once the immediate choke threat is defended, resume systematic escape work. Accept that body triangle escapes require iterative alternation between neck defense and lock clearing.",
         "answer_line": "Defend neck first",
         "distractors": {
@@ -322,10 +325,11 @@
           "trap": [
             "Keep both hands on the lock"
           ]
-        }
+        },
+        "id": "d0daff27"
       },
       {
-        "question": "What follow-up options do you have after successfully reaching turtle position?",
+        "question": "Turtle, escaped from Body Triangle: where do you go next?",
         "answer": "From turtle you can work toward: guard recovery by sitting through to half guard or closed guard, technical standup to reach standing position, granby roll to invert and recover guard, or standard back escape sequences if opponent maintains hooks. Turtle is an intermediate position that requires continued escape work but offers significantly more options than body triangle.",
         "answer_line": "Guard recovery or standup",
         "distractors": {
@@ -336,10 +340,11 @@
           "trap": [
             "Stay flat and turtle up"
           ]
-        }
+        },
+        "id": "a8fbef9e"
       },
       {
-        "question": "Why is turtle considered a successful outcome even though it is not a dominant position?",
+        "question": "Body Triangle escape: what danger do you leave behind in turtle?",
         "answer": "Turtle removes the breathing restriction and concentrated neck attack danger of body triangle. While turtle still has defensive requirements, it offers multiple escape pathways, more mobility, and does not have the physiological stress of rib compression. The escape strategy prioritizes getting out of the most dangerous situation first, then continuing to improve position from turtle.",
         "answer_line": "Removes breathing danger",
         "distractors": {
@@ -350,10 +355,11 @@
           "trap": [
             "It ends their back attacks"
           ]
-        }
+        },
+        "id": "6d45ebb4"
       },
       {
-        "question": "Escaping a body triangle, they switch to hooks: keep going to turtle, and why?",
+        "question": "Body Triangle escape, they switch to hooks: keep going to turtle?",
         "answer": "Yes, accept the transition to hooks as a partial victory. Hooks are significantly easier to clear than body triangle using standard back escape sequences such as elbow escape, shoulder walk, and hand fighting. Continue to turtle and immediately begin working standard back escapes, which have higher success rates than body triangle escapes.",
         "answer_line": "Yes, hooks are easier to clear",
         "distractors": {
@@ -364,10 +370,11 @@
           "trap": [
             "Try to re-lock the triangle"
           ]
-        }
+        },
+        "id": "95e47ca1"
       },
       {
-        "question": "What grip configuration must you establish before attempting to attack the triangle lock?",
+        "question": "Body Triangle escape: what do your hands do while you attack the lock?",
         "answer": "You need at least one hand dedicated to neck defense at all times, typically controlling the opponent's choking wrist with a two-on-one grip or maintaining chin tuck with hand blocking the collar. The free hand works on the triangle lock only after neck defense is secured. Never commit both hands to the triangle simultaneously as this leaves your neck completely exposed to finishing attacks.",
         "answer_line": "One hand always on defense",
         "distractors": {
@@ -378,10 +385,11 @@
           "trap": [
             "Both hands on the lock"
           ]
-        }
+        },
+        "id": "60dad18e"
       },
       {
-        "question": "What is the optimal direction of force when pushing the opponent's foot out of the figure-four lock?",
+        "question": "Body Triangle escape: which way do you push their foot out?",
         "answer": "Push the foot perpendicular to the line of their shin, directing force outward away from behind their knee. The foot is wedged in a pocket created by the knee bend, so pushing along the shin accomplishes nothing. The perpendicular push leverages the weakest axis of the lock. Combine this push with your hip escape movement for maximum effect, as the space created by the shrimp reduces the clamping force holding the foot in position.",
         "answer_line": "Push perpendicular to shin",
         "distractors": {
@@ -392,7 +400,8 @@
           "trap": [
             "Yank the ankle straight up"
           ]
-        }
+        },
+        "id": "1ebce146"
       }
     ],
     "safety_considerations": "Practice body triangle escapes with clear communication about pressure levels, especially regarding breathing restriction. Partners should use moderate squeeze pressure during drilling rather than competition-level compression to allow technical learning. If the bottom person taps or signals distress, immediately release all pressure. Build up intensity gradually over training sessions as the defender develops comfort with restricted breathing. Avoid drilling this escape when fatigued as judgment and timing suffer under oxygen restriction. The neck attack component requires careful training - partners should not apply full choke pressure during escape drilling. Those with rib injuries or breathing conditions should modify training intensity and communicate limitations before starting.",

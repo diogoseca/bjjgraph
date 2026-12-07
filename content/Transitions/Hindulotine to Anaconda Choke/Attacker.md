@@ -68,7 +68,7 @@ description: "This exploratory Hindu Control continuation retains New York while
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Hindulotine to Anaconda Choke: what does recognize the evidence limit require?",
+      "name": "Hindulotine to Anaconda Choke: what evidence backs this continuation?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Exploratory anaconda-style continuation reported by one practitioner against an unskilled partner, with retained New York and deeper foot/armpit alignment; no instructor endorsement or competitive validation. Anaconda Control/Top labels the controller seat and does not establish a physical sweep or require releasing the legs."
@@ -76,7 +76,7 @@ description: "This exploratory Hindu Control continuation retains New York while
     },
     {
       "@type": "Question",
-      "name": "Hindulotine to Anaconda Choke: what does identify the starting actor require?",
+      "name": "Hindulotine to Anaconda Choke: who starts with the leg-in control?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The performer begins as the bottom Hindu Control holder, with the leg-in enclosure already established."
@@ -84,7 +84,7 @@ description: "This exploratory Hindu Control continuation retains New York while
     },
     {
       "@type": "Question",
-      "name": "Hindulotine to Anaconda Choke: what does retain the reported connection require?",
+      "name": "Hindulotine to Anaconda Choke: what connection must you keep?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The report describes retaining New York during the exploration; releasing the legs is not an established prerequisite."
@@ -92,7 +92,7 @@ description: "This exploratory Hindu Control continuation retains New York while
     },
     {
       "@type": "Question",
-      "name": "Hindulotine to Anaconda Choke: what does protect the high leg require?",
+      "name": "Hindulotine to Anaconda Choke: how do you protect your high leg?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Keep the raised knee supported and the neck unloaded while assessing any change of alignment."
@@ -100,7 +100,7 @@ description: "This exploratory Hindu Control continuation retains New York while
     },
     {
       "@type": "Question",
-      "name": "Hindulotine to Anaconda Choke: what does recognize the reported alignment require?",
+      "name": "Hindulotine to Anaconda Choke: what adjustment is reported?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The reported adjustment involves deeper foot-and-armpit alignment. It has not been validated by an instructor or in competition."
@@ -108,7 +108,7 @@ description: "This exploratory Hindu Control continuation retains New York while
     },
     {
       "@type": "Question",
-      "name": "Hindulotine to Anaconda Choke: what does interpret the destination require?",
+      "name": "Hindulotine to Anaconda Choke: what does Anaconda Control mean here?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Anaconda Control/Top is the model's controller-seat label for the candidate configuration. This label does not claim a physical reversal or a submission finish."

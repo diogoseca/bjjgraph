@@ -451,7 +451,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the earliest recognition cue that your opponent is attempting Leg Recovery to De La Riva?",
+        "question": "Leg Recovery to De La Riva: what do you feel first from them?",
         "answer": "The earliest cue is feeling them hip escape away from you while simultaneously establishing a frame on your shoulder or bicep. This hip escape is the prerequisite for their leg extraction—without it, the leg cannot travel in the circular arc needed to clear your control. Feeling this movement should trigger immediate forward pressure or advancement.",
         "answer_line": "Feel hip escape and arm frame",
         "distractors": {
@@ -462,10 +462,11 @@
           "trap": [
             "Feel their leg already free"
           ]
-        }
+        },
+        "id": "11bb61f8"
       },
       {
-        "question": "Holding leg drag control, why does hip-level weight stop leg extraction better than chest pressure?",
+        "question": "Leg Drag control: why does hip-level weight beat chest pressure?",
         "answer": "Hip-level weight pins their pelvis to the mat, which directly prevents the hip escape that creates the angle needed for extraction. Chest-level pressure may feel heavy but leaves their hips mobile—they can shrimp away and create the arc path for their trapped leg. The extraction requires hip movement first, so controlling their hips addresses the root cause rather than a symptom.",
         "answer_line": "Hip weight blocks their escape",
         "distractors": {
@@ -476,10 +477,11 @@
           "trap": [
             "Chest pressure controls it all"
           ]
-        }
+        },
+        "id": "c3c99077"
       },
       {
-        "question": "They partly freed the leg from your leg drag but no DLR hook yet — best response?",
+        "question": "Leg Drag, their leg partly free, no DLR hook yet: what do you do?",
         "answer": "Immediately re-drag their leg by gripping the ankle or knee and pulling it back across their body before the hook lands behind your knee. This window between extraction and hook insertion is typically under one second, so you must react instantly. If you are too slow for the re-drag, accelerate to side control consolidation rather than fighting a half-established DLR guard.",
         "answer_line": "Re-drag leg before hook lands",
         "distractors": {
@@ -490,10 +492,11 @@
           "trap": [
             "Wait to see if hook lands"
           ]
-        }
+        },
+        "id": "f8a0c686"
       },
       {
-        "question": "When should you abandon maintaining leg drag and accelerate to side control instead?",
+        "question": "Leg Drag, top: when do you stop holding it and go to side control?",
         "answer": "Abandon the leg drag when you feel the opponent has created significant angle through hip escape and their free leg is actively pushing your hip away. At this point, fighting to maintain the drag is a losing battle. Instead, use their movement as an opportunity to drive your crossface through and slide past their recovering legs into side control. A consolidated side control is far better than a contested leg drag.",
         "answer_line": "When angle forms, drive crossface",
         "distractors": {
@@ -504,10 +507,11 @@
           "trap": [
             "Keep fighting to hold the drag"
           ]
-        }
+        },
+        "id": "a4c1574f"
       },
       {
-        "question": "How do you shut down the opponent's free leg from creating space during their recovery attempt?",
+        "question": "Leg Drag, top: how do you stop their free leg making space?",
         "answer": "Use your free hand to control or redirect their pushing leg—either grip their knee and pin it to the mat, or use your forearm to deflect the push laterally rather than letting it connect with your hip. Alternatively, drive your hip forward into their push to neutralize the space creation through pressure rather than grip. The free leg is their primary tool for space creation, so addressing it early shuts down the entire extraction sequence.",
         "answer_line": "Pin their knee or deflect push",
         "distractors": {
@@ -518,7 +522,8 @@
           "trap": [
             "Ignore the leg, control arms"
           ]
-        }
+        },
+        "id": "d98e9444"
       }
     ],
     "training_progressions": [

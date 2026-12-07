@@ -68,7 +68,7 @@ description: "The Carni holder releases wrist and shoulder pressure, opens the l
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Carni Release to Guard: what does recognize the holding side require?",
+      "name": "Carni Release to Guard, bottom: what do you own before you release?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Begin as the player applying Carni, with the opponent's upper arm and shoulder captured by your leg connection."
@@ -76,7 +76,7 @@ description: "The Carni holder releases wrist and shoulder pressure, opens the l
     },
     {
       "@type": "Question",
-      "name": "Carni Release to Guard: what does remove wrist leverage require?",
+      "name": "Carni Release to Guard: what must be released before the arm moves?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Stop the submission loading before letting the opponent's arm move through the enclosure."
@@ -84,7 +84,7 @@ description: "The Carni holder releases wrist and shoulder pressure, opens the l
     },
     {
       "@type": "Question",
-      "name": "Carni Release to Guard: what does open the leg clamp require?",
+      "name": "Carni Release to Guard: how do you open the leg clamp?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Support the knee and move through the hip to open the clamp; do not wrench the foot to free the arm."
@@ -92,7 +92,7 @@ description: "The Carni holder releases wrist and shoulder pressure, opens the l
     },
     {
       "@type": "Question",
-      "name": "Carni Release to Guard: what does keep an inside frame require?",
+      "name": "Carni Release to Guard: what keeps an inside frame as you release?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Retain a forearm barrier as the shoulder is released so you can remain facing the opponent."
@@ -100,7 +100,7 @@ description: "The Carni holder releases wrist and shoulder pressure, opens the l
     },
     {
       "@type": "Question",
-      "name": "Carni Release to Guard: what does restore the knees require?",
+      "name": "Carni Release to Guard: where do your knees return to restore guard?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Bring the knees into a comfortable guard shape as the high-leg connection opens."
@@ -108,7 +108,7 @@ description: "The Carni holder releases wrist and shoulder pressure, opens the l
     },
     {
       "@type": "Question",
-      "name": "Carni Release to Guard: what does confirm the guard reset require?",
+      "name": "Carni Release to Guard: what guard do you confirm underneath?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Close ordinary guard when the distance permits. If it does not, maintain facing open guard rather than forcing the ankles together."

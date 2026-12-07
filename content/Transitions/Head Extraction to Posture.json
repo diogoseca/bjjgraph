@@ -322,7 +322,7 @@
         }
       },
       {
-        "question": "How do you assess whether you have time for systematic escape versus needing emergency action?",
+        "question": "Gogoplata Control: what tells you if you have time to escape?",
         "answer": "Evaluate hip elevation and foot depth. Fully locked gogoplata with deep foot position and elevated hips requires immediate action. Shallow foot position or hips on mat provides time for systematic escape. Breathing restriction level is your primary indicator.",
         "answer_line": "Check hip height and foot depth",
         "distractors": {
@@ -333,7 +333,8 @@
           "trap": [
             "Assume you always have time"
           ]
-        }
+        },
+        "id": "2d1df814"
       },
       {
         "question": "What should you do immediately after successfully extracting your head?",

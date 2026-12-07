@@ -56,7 +56,7 @@ description: "How to defend against Guard Pull in BJJ. Recognition cues, defensi
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the single most important action when you see them about to pull guard?",
+      "name": "Standing, they go to pull guard: what is your key action?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Breaking their primary grip connection before they commit to sitting is the highest-priority defensive action. Without grips, the guard pull becomes a simple sit-down that leaves the puller in a disadvantaged seated position with no guard structure or posture control. Target the collar grip first as it provides the most pulling power, using a two-on-one strip or circular break. If you can deny the grip connection, every other aspect of the guard pull fails regardless of the puller's timing or technique."
@@ -64,7 +64,7 @@ description: "How to defend against Guard Pull in BJJ. Recognition cues, defensi
     },
     {
       "@type": "Question",
-      "name": "They've sat and are closing guard around your waist — how do you stop the ankle lock?",
+      "name": "Closed Guard pull, you standing: how do you stop the ankle lock?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately widen your base by stepping one knee outward and driving your hip forward on the same side. This creates a wider circumference that makes it difficult for them to close their ankles behind your back. Simultaneously post one hand on their hip to create distance between your torso and their legs. If their ankles are nearly locked, use your hand to push down on one of their thighs while hip-switching to the same side. The key is reacting before the lock is complete, as once ankles are crossed the closed guard is established and you must begin a full guard opening sequence."
@@ -72,7 +72,7 @@ description: "How to defend against Guard Pull in BJJ. Recognition cues, defensi
     },
     {
       "@type": "Question",
-      "name": "How should your response differ when an opponent pulls to De La Riva versus pulling to closed guard?",
+      "name": "Guard pull to De La Riva or closed guard: how do you respond to each?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Against a De La Riva pull, you must immediately address the DLR hook behind your knee by pushing their hooking foot off with your hand while circling your trapped leg backward to extract it. Step your lead leg back and establish a passing posture with your weight over their legs. Against a closed guard pull, your priority is preventing the ankle lock by widening your base and controlling their hips. The DLR defense requires leg management while the closed guard defense requires hip and distance management. Recognizing which guard they are pulling to based on their grip configuration allows you to select the correct defensive response before they land."
@@ -80,7 +80,7 @@ description: "How to defend against Guard Pull in BJJ. Recognition cues, defensi
     },
     {
       "@type": "Question",
-      "name": "They pulled guard and you're standing in their open guard — what is your tactical priority?",
+      "name": "Open guard, you standing after a pull: what is your main priority?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Your immediate tactical priority is establishing grips on their legs or pants while maintaining upright posture, then beginning a systematic passing approach before they can establish their preferred guard hooks and grips. Control their knee line by gripping both pants at the knees and pushing them to one side. Do not rush forward into their guard structure, which feeds their game. Instead, use methodical footwork and grip fighting to deny their guard hooks while working toward a passing angle. In IBJJF rules, you also have the advantage of potential advantages for guard pass attempts, so a controlled passing approach generates scoring pressure."

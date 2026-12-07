@@ -256,7 +256,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the primary mechanical principle that makes the ankle pick sweep effective?",
+        "question": "Ankle Pick Sweep: what makes it work?",
         "answer": "The ankle pick sweep works by creating opposing forces - pulling the upper body in one direction while sweeping the ankle in the opposite direction. This creates a diagonal, rotational force that removes the opponent's base and makes it mechanically impossible to resist the sweep without posting hands or moving their feet, both of which create openings for follow-up attacks.",
         "answer_line": "Opposing forces create rotation",
         "distractors": {
@@ -267,7 +267,8 @@
           "trap": [
             "Release grip, grab ankle only"
           ]
-        }
+        },
+        "id": "7d88753a"
       },
       {
         "question": "Why must you establish upper body control before attacking the ankle?",
@@ -298,7 +299,7 @@
         }
       },
       {
-        "question": "How do you counter an opponent who posts their hand during the ankle pick sweep?",
+        "question": "Ankle Pick Sweep, they post their hand: what do you attack?",
         "answer": "When the opponent posts their hand, you have multiple options: transition to attacking the posted arm with a kimura grip, use an arm drag to take the back, convert to a single leg takedown by maintaining the ankle and coming up on your knees, or switch to attacking the opposite ankle if their weight shifts. The key is to recognize the post early and fluidly transition to the counter-attack without releasing your existing controls.",
         "answer_line": "Attack posted arm, kimura/drag",
         "distractors": {
@@ -309,7 +310,8 @@
           "trap": [
             "Let go and stand back up"
           ]
-        }
+        },
+        "id": "0e056b52"
       },
       {
         "question": "What is the optimal timing for executing the ankle pick sweep?",
@@ -326,7 +328,7 @@
         }
       },
       {
-        "question": "How should you integrate the ankle pick sweep into a comprehensive seated guard system?",
+        "question": "Ankle Pick Sweep: what do you chain it with from seated guard?",
         "answer": "The ankle pick sweep should be part of a system that includes single leg X entries, butterfly guard transitions, and arm drags. Use the ankle pick as your primary sweep when opponent is standing with exposed ankles, but be ready to chain it with single leg attacks when they defend by stepping back, or transition to butterfly hooks when they drop their level. The threat of the ankle pick also makes opponents more defensive, which opens up opportunities for arm drags and back takes. In competition, alternating between these attacks prevents opponents from developing a consistent defense.",
         "answer_line": "Chain with single leg X, drags",
         "distractors": {
@@ -337,7 +339,8 @@
           "trap": [
             "Abandon guard, chase the leg"
           ]
-        }
+        },
+        "id": "7b353c35"
       },
       {
         "question": "What body mechanics generate the most power in the ankle pick sweep?",
@@ -354,7 +357,7 @@
         }
       },
       {
-        "question": "They sprawl backward as you reach for the ankle pick: what's your immediate response?",
+        "question": "Ankle Pick Sweep, they sprawl backward: where do you go?",
         "answer": "When the opponent sprawls backward, follow their momentum rather than fighting it. Use their backward motion to transition into Single Leg X-Guard by sliding your near leg under and hooking their retreating leg, or come up to your knees immediately and pursue with a wrestling-style single leg attack. Alternatively, if you maintain the ankle grip, continue pulling while coming up to standing to convert to a single leg takedown finish. The worst response is to stay seated and try to pull them back toward you.",
         "answer_line": "Follow into single leg X",
         "distractors": {
@@ -365,10 +368,11 @@
           "trap": [
             "Stay seated, keep pulling"
           ]
-        }
+        },
+        "id": "d393928b"
       },
       {
-        "question": "What specific grip adjustments are required when executing the ankle pick in no-gi compared to gi?",
+        "question": "Ankle Pick Sweep, no-gi: which grips change from gi?",
         "answer": "In no-gi, replace the collar grip with wrist control, tricep control, or a collar tie behind the head. The wrist grip must be secured with more active hand positioning since there's no fabric to grip. For the ankle, use the same cupping grip on the Achilles but expect more slippage from sweat, so position your grip lower near the heel where the ankle narrows. The sweep timing becomes more critical in no-gi because grips can slip, so execute with more explosive commitment rather than controlled pulling.",
         "answer_line": "Wrist/tricep grip, lower ankle hold",
         "distractors": {
@@ -379,10 +383,11 @@
           "trap": [
             "Grip higher on the calf"
           ]
-        }
+        },
+        "id": "bbf10a13"
       },
       {
-        "question": "What visual cues indicate an opponent is vulnerable to the ankle pick sweep?",
+        "question": "Ankle Pick Sweep: what do you see in them that opens the sweep?",
         "answer": "Key visual cues include: the opponent's weight visibly loaded onto one leg (hip drops toward that side), stepping forward with a narrow base, looking away or distracted by grip fighting, attempting to establish their own grips which compromises their base, rising up onto the balls of their feet suggesting forward weight commitment, or any lateral weight shift while adjusting stance. The ideal moment is when they commit weight to step and haven't yet completed the weight transfer to their other leg.",
         "answer_line": "Weight loaded on one leg",
         "distractors": {
@@ -393,10 +398,11 @@
           "trap": [
             "Feet planted wide and low"
           ]
-        }
+        },
+        "id": "e8630e11"
       },
       {
-        "question": "How does the direction of your pulling force affect sweep success rate?",
+        "question": "Ankle Pick Sweep: which direction do you pull to sweep them?",
         "answer": "The pulling direction must be diagonal - across your body and slightly downward - rather than straight back. Pulling straight back allows the opponent to simply step backward with minimal resistance. The diagonal pull creates a rotational vector that spins their upper body toward the mat on the opposite side from the trapped ankle, loading all their weight onto that single point of contact. This diagonal force also makes it difficult for them to post effectively because their hands are being pulled away from the posting line.",
         "answer_line": "Diagonal, across and down",
         "distractors": {
@@ -407,10 +413,11 @@
           "trap": [
             "Push instead of pull"
           ]
-        }
+        },
+        "id": "e1b91d9f"
       },
       {
-        "question": "Right after hitting the ankle pick sweep, what are your positional priorities?",
+        "question": "Ankle Pick Sweep, right after the sweep: what do you do first?",
         "answer": "Immediately after the sweep, your priorities are: first, maintain upper body control throughout the transition to prevent guard recovery; second, come up on your knees explosively rather than staying seated; third, establish headquarters position or side control by getting your hips perpendicular to your opponent; fourth, secure head control with a crossface or underhook to prevent them from turning toward you; and fifth, begin advancing toward mount or working to pass any remaining leg frames. The first three seconds after a sweep are critical for consolidating position.",
         "answer_line": "Keep control, knees up, pass",
         "distractors": {
@@ -421,7 +428,8 @@
           "trap": [
             "Release grips to celebrate"
           ]
-        }
+        },
+        "id": "feaf0d21"
       }
     ],
     "safety_considerations": "The ankle pick sweep is generally a low-risk technique with minimal injury potential when executed properly. The primary safety concern is ensuring controlled execution during training to avoid torquing the opponent's ankle excessively. When drilling, gradually increase intensity rather than immediately going at full speed, and communicate with your training partner about appropriate resistance levels. For the person being swept, practice safe falling techniques and avoid posting with a stiff arm, which can lead to wrist or shoulder injuries. Instead, use proper breakfall mechanics when landing. When applying the sweep in competition or higher-intensity training, be aware of the mat boundaries to avoid sweeping your opponent off the mat or into obstacles. Beginners should focus on technical precision rather than speed or power until the movement pattern is well established.",
@@ -524,7 +532,7 @@
     ],
     "flashcards": [
       {
-        "question": "Which grip should you strip first when defending the ankle pick sweep setup?",
+        "question": "Ankle Pick Sweep setup, defending: which grip do you strip first?",
         "answer": "Strip the upper body grip (collar, wrist, or sleeve control) first, as it provides the pulling force that creates the rotational off-balancing necessary for the sweep to work. Without this grip, the opponent can grab your ankle all they want but cannot generate the diagonal pulling force needed to topple you. The upper body grip is the engine of the sweep - remove it and the technique stalls completely.",
         "answer_line": "Strip the upper body grip",
         "distractors": {
@@ -535,10 +543,11 @@
           "trap": [
             "Post both hands and lean back"
           ]
-        }
+        },
+        "id": "0b4f6cfb"
       },
       {
-        "question": "Why does a narrow, square stance make you especially vulnerable to the ankle pick sweep?",
+        "question": "Ankle Pick Sweep, defending: what makes a narrow, square stance weak?",
         "answer": "A narrow stance places both ankles within easy reaching distance of the seated player and provides minimal lateral stability against the diagonal pulling force. When your feet are close together, even a small off-balancing pull creates a large angular displacement, making it easy for the opponent to remove your base. A wide, staggered stance forces the opponent to reach further for the ankle, gives you greater base width to resist rotational forces, and allows you to quickly shift weight to your back leg when the lead ankle is attacked.",
         "answer_line": "Feet close, easy to reach both",
         "distractors": {
@@ -549,10 +558,11 @@
           "trap": [
             "Bend knees deeper for stability"
           ]
-        }
+        },
+        "id": "85926af4"
       },
       {
-        "question": "They have your ankle and the sweep is starting: what's your best immediate response?",
+        "question": "Ankle Pick Sweep, they grab your ankle: what do you do right away?",
         "answer": "Your best immediate response depends on the sweep's progression. If the pull hasn't committed your weight yet, sprawl backward sharply to extract your ankle while driving your hips low. If you're already being pulled off balance, post your free hand to the mat with a bent elbow and immediately circle your feet toward the sweep direction to recover base. As a last resort, if the sweep is succeeding, hook one of their legs between yours as you fall to retain half guard rather than conceding full top position. The worst response is to freeze or try to stand still and resist the rotational force purely through leg strength.",
         "answer_line": "Sprawl back, extract the ankle",
         "distractors": {
@@ -563,10 +573,11 @@
           "trap": [
             "Freeze and resist with legs"
           ]
-        }
+        },
+        "id": "c58186fb"
       },
       {
-        "question": "How does forward-leaning posture increase your vulnerability to the ankle pick sweep?",
+        "question": "Ankle Pick Sweep defense: why does leaning forward hurt you?",
         "answer": "Leaning forward shifts your center of gravity over your lead foot, loading most of your weight onto the very ankle the opponent is targeting. This concentrated weight makes the lead leg extremely difficult to retract when grabbed and provides the opponent with a heavy, committed target that amplifies their sweeping force. Additionally, forward lean reduces your ability to sprawl backward since your weight must first shift rearward before you can move your hips back. Keeping weight centered or slightly posterior allows rapid backward adjustment when the ankle is threatened.",
         "answer_line": "Loads weight onto lead ankle",
         "distractors": {
@@ -577,10 +588,11 @@
           "trap": [
             "Lean forward to add pressure"
           ]
-        }
+        },
+        "id": "24e1ce76"
       },
       {
-        "question": "What movement pattern should you adopt to make the ankle pick sweep harder to execute against you?",
+        "question": "Ankle Pick Sweep, defending: what movement makes you harder to sweep?",
         "answer": "Constant footwork with small lateral movements, stance switches, and level changes makes you a moving target that is extremely difficult to time attacks against. Specifically, avoid standing in one spot for more than 2-3 seconds. Use small circling steps that change the angle between you and the seated player, making their hip adjustments constantly outdated. Combine this with active grip fighting to prevent them from establishing the upper body control needed to initiate the sweep, and you create a compounding defensive challenge where they must solve multiple problems simultaneously.",
         "answer_line": "Constant footwork, change angles",
         "distractors": {
@@ -591,7 +603,8 @@
           "trap": [
             "Stay still to avoid mistakes"
           ]
-        }
+        },
+        "id": "e5d9e807"
       }
     ],
     "training_progressions": [

@@ -464,7 +464,7 @@
     ],
     "flashcards": [
       {
-        "question": "Earliest cue that they are moving from headquarters control into a leg drag?",
+        "question": "Leg Drag from Headquarters, defending: what is the earliest cue?",
         "answer": "The earliest cue is the passer's grip hand shifting from your knee area down toward your ankle or heel. This grip transition is necessary before the drag can be initiated and represents a brief window where their control is loosest. Secondary cues include their posting foot angling outward and their hips beginning to turn sideways, indicating they are loading for the lateral drive. Recognizing the grip transition provides the maximum defensive window before the drag motion generates momentum.",
         "answer_line": "Grip sliding from knee to ankle",
         "distractors": {
@@ -475,10 +475,11 @@
           "trap": [
             "Their chest already crossfacing you"
           ]
-        }
+        },
+        "id": "27c6537e"
       },
       {
-        "question": "They gripped your ankle and started the lateral drag. Most effective immediate counter?",
+        "question": "Leg Drag, they grip your ankle and drag: what is your first counter?",
         "answer": "Frame hard at the passer's near shoulder with your arm while simultaneously hip escaping in the opposite direction of the drag. This two-point response addresses both the upper body control threat and creates lateral separation that can free your leg. If the frame holds, retract your leg by pulling your knee to your chest using explosive hip flexion. The combination of frame, hip escape, and leg retraction must happen as a coordinated burst rather than sequential actions to be effective against a committed drag motion.",
         "answer_line": "Frame shoulder, hip escape away",
         "distractors": {
@@ -489,10 +490,11 @@
           "trap": [
             "Roll belly-down to turtle"
           ]
-        }
+        },
+        "id": "5c044fc2"
       },
       {
-        "question": "When should you concede the leg drag and recover half guard instead of fighting the drag?",
+        "question": "Leg Drag: when do you concede it and recover half guard?",
         "answer": "Concede the drag when the passer has already pinned your leg with their hip and is establishing upper body control. At this point, fighting the pinned leg wastes energy without result. Instead, focus on preventing back exposure by staying face-up, establishing an underhook on the passing side, and working to hook the passer's trailing leg with your free foot to recover half guard. The half guard recovery preserves your energy for a defensible position rather than spending it on an escape attempt with low probability of success.",
         "answer_line": "Hip pins leg + upper body control",
         "distractors": {
@@ -503,10 +505,11 @@
           "trap": [
             "Turn belly-down and scramble out"
           ]
-        }
+        },
+        "id": "e5bcd3cd"
       },
       {
-        "question": "How should you position your hips to prevent the leg drag from being completed successfully?",
+        "question": "Leg Drag defense: how do you angle your hips to stop it?",
         "answer": "Keep your hips angled slightly toward the passer rather than flat on the mat, with your controlled-side hip elevated and your free-side hip grounded. This angled position creates resistance against the lateral drag direction because the passer must first flatten your hips before the leg can travel across your centerline. Combine this hip angle with active hip escape movement away from the drag direction to create space that prevents the passer from pinning the leg. A flat hip position offers minimal resistance to the lateral drag force.",
         "answer_line": "Angle hips toward passer, not flat",
         "distractors": {
@@ -517,10 +520,11 @@
           "trap": [
             "Post both feet flat and stay square"
           ]
-        }
+        },
+        "id": "60b23409"
       },
       {
-        "question": "They dragged your leg but have no upper body control yet. Immediate priority?",
+        "question": "Leg Drag, no upper body control yet: what is your first priority?",
         "answer": "Your immediate priority is preventing the crossface or shoulder control from landing. Use your near arm to frame at their shoulder or bicep, creating a barrier that prevents them from dropping their chest onto your hip. Simultaneously, use your free leg to post on the mat and begin hip escaping to create angle. Without upper body control, the leg drag alone is not consolidated and you can still recover guard by extracting your leg through frames and hip movement. The window is approximately one to two seconds before a competent passer secures the crossface.",
         "answer_line": "Frame to block the crossface",
         "distractors": {
@@ -531,7 +535,8 @@
           "trap": [
             "Turn belly-down to escape"
           ]
-        }
+        },
+        "id": "137f0b19"
       }
     ],
     "training_progressions": [

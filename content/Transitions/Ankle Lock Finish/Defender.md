@@ -56,7 +56,7 @@ description: "How to defend against Ankle Lock Finish in BJJ. Recognition cues, 
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What's your first action when they shift from control to an ankle lock finish attempt?",
+      "name": "Ankle Lock Finish, defending: what do you do first as they finish?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately use both hands to control the attacker's wrist that is moving toward your Achilles tendon, preventing them from establishing the forearm-to-Achilles contact that enables the finish. Stopping grip establishment is far more energy-efficient and effective than trying to strip a secured grip or resist breaking pressure once it has been applied."
@@ -64,7 +64,7 @@ description: "How to defend against Ankle Lock Finish in BJJ. Recognition cues, 
     },
     {
       "@type": "Question",
-      "name": "Your attacker has secured the grip and is beginning to arch - what is your best immediate response?",
+      "name": "Ankle Lock Finish, they grip and arch: what is your best response?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Rotate your hip toward the attacker while bending your trapped knee and pulling it toward your chest. This collapses the space needed for their breaking mechanics by removing the perpendicular angle they need for leverage. Simultaneously maintain dorsiflexion to protect the ankle and use your hands to fight the grip, targeting the thumb side of their cupping hand for maximum stripping leverage."
@@ -72,7 +72,7 @@ description: "How to defend against Ankle Lock Finish in BJJ. Recognition cues, 
     },
     {
       "@type": "Question",
-      "name": "When should you abandon your defensive grip fighting and commit to completing the turtle rotation?",
+      "name": "Ankle Lock defense: when do you commit to turtle over grip fighting?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Commit to turtle when the attacker's grip is too deep to strip within 2-3 seconds, when their breaking pressure is beginning to generate pain or discomfort, or when their figure-four leg control loosens during their grip adjustment giving you an extraction window. The key indicator is when continuing to fight the grip in place has become higher risk than accepting brief back exposure in turtle."
@@ -80,7 +80,7 @@ description: "How to defend against Ankle Lock Finish in BJJ. Recognition cues, 
     },
     {
       "@type": "Question",
-      "name": "Why is extending your trapped leg a critical error during ankle lock defense?",
+      "name": "Ankle Lock defense: what does extending your trapped leg cost you?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Full leg extension eliminates your ability to use hip rotation as a defensive tool because the straight leg creates a rigid lever that the attacker can control entirely through their grip and leg wrap. It also maximizes the mechanical advantage of the attacker's breaking pressure by creating a direct line of force through the ankle joint. Keeping the knee bent preserves rotational options and structural integrity."
@@ -88,7 +88,7 @@ description: "How to defend against Ankle Lock Finish in BJJ. Recognition cues, 
     },
     {
       "@type": "Question",
-      "name": "What foot position must you maintain throughout the entire defensive sequence and why?",
+      "name": "Ankle Lock defense: what foot position do you hold throughout?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Maintain dorsiflexion - foot flexed toward the shin with toes actively pulled up - throughout the entire defense. This position retracts the heel closer to the lower leg making it harder for the attacker to establish the cupping grip, reduces the available range of motion for the finish, and engages the calf muscles to resist extension pressure. Relaxing into pointed toes even momentarily creates the pocket needed for the finishing grip."
