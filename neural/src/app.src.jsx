@@ -4588,10 +4588,18 @@ class Component extends DCLogic {
     const held = this._saveHeld();
     if (held.later) this._placeBadgeLine(held); else this._placeBeltLine();
   }
+  /**
+   * CAN A LINE IN THE FOOT BE SEEN: the foot on screen, and not on Master the game's page, where challenge-ui.css hides the
+   * foot's line (`[data-practice-page] .ng-acctwrap [data-save-line]`, so a phone's card keeps that room). Since v1.359.0 the
+   * foot itself stays there, so "on screen" alone let a drawer opened straight into Master the game (the map's play) spend
+   * the day's line unseen: its day marked and `neural_save_line_shown` sent for a line nobody saw (the independent reader of
+   * v1.367.0, finding 3). Both lines that stand in the foot ask this: the badge's, and the belt's over the badge.
+   */
+  _footLineSeen() { return !!this.accountRef.current?.getClientRects().length && !this._practiceInDrawer(); }
   _placeBadgeLine(held) {
     // over YOU, the badge's row (v1.359.0: the badge is the drawer's last row, under the goal slab)
     const wrap = this.accountRef.current, chip = this.acctChipRef.current?.closest("[data-you-row]");
-    if (!wrap || !chip || !wrap.getClientRects().length || !this._saveLineFree("badge")) return;
+    if (!wrap || !chip || !this._footLineSeen() || !this._saveLineFree("badge")) return;
     const n = (k, one, many) => k.toLocaleString("en") + " " + (k === 1 ? one : many), parts = [];
     if (held.cards) parts.push(n(held.cards, "card", "cards"));
     if (held.lists) parts.push(n(held.lists, "list", "lists"));
@@ -4608,7 +4616,7 @@ class Component extends DCLogic {
     // the stored mark and the day first: a line spent today reads no layout at all (this runs at every repaint of the row)
     if (!(this._saveLine && this._saveLine.kind === "belt") && (!this._saveLineFree("belt") || this._saveHeld().later)) return;
     const row = [...(this.drillRef?.current?.querySelectorAll("[data-belt-row]") || [])].find((r) => r.getClientRects().length);
-    const you = !row && this.accountRef.current?.getClientRects().length ? this.acctChipRef.current?.closest("[data-you-row]") : null;
+    const you = !row && this._footLineSeen() ? this.acctChipRef.current?.closest("[data-you-row]") : null;
     if (!row && !you) return;
     const el = this._saveLineFor("belt", "Your belt lives in this browser only.", false);
     if (el && row && el.previousElementSibling !== row) row.after(el);
@@ -9871,13 +9879,19 @@ class Component extends DCLogic {
    * already written and `_paintGoal` adds the days, so it comes late, never wrong. Nothing is asked before the app is drawn
    * (no wrapper, nothing to draw into). A failed import is dropped, so the next trigger asks again (a named warning, never a
    * silent fallback).
+   * A RETRY ASKS UNDER ITS OWN URL (`&retry=N`, as `_readArticle` asks for reader.js again): the browser keeps a module whose
+   * fetch failed in its module map, so the same URL imported again rejects at once with no request at all, and one dropped
+   * request left the belt undrawn, and the slab without its days, for the rest of the visit (the independent reader of
+   * v1.367.0, finding 2). At most 3 retries a visit (`_beltArtTries`): Master the game's paints are triggers too, so a browser
+   * that stays offline asks 4 times in all, never once a paint.
    */
   _ensureBeltArt() {
-    if (this._beltArtLoad || this.__ngDestroyed || typeof window === "undefined" || !this.wrapRef?.current) return;
-    this._beltArtLoad = import(this._appAsset("belt-art.js")).then((m) => {
+    const n = this._beltArtTries || 0;
+    if (this._beltArtLoad || n > 3 || this.__ngDestroyed || typeof window === "undefined" || !this.wrapRef?.current) return;
+    this._beltArtLoad = import(this._appAsset("belt-art.js") + (n ? "&retry=" + n : "")).then((m) => {
       if (this.__ngDestroyed) return;
       this._beltArt = m; this._paintYou(); this._paintGoal();
-    }).catch((error) => { this._beltArtLoad = null; console.warn("[belt] the drawing could not load", error); });
+    }).catch((error) => { this._beltArtLoad = null; this._beltArtTries = n + 1; console.warn("[belt] the drawing could not load", error); });
   }
   /**
    * THE CORNER IS ITS OWN UNLESS SOMETHING ELSE TAKES IT (#11): every frame (`updateUiShift`), with the drawer shut, the seat is

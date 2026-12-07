@@ -21,6 +21,9 @@ import { journey } from "../dsl"
  *      draw blue with tape on exactly two slots. The harness deals no hand on its own, so the press is the trigger here; the
  *      first-hand path (the value modules' start, one frame and a task after a playable hand) is what a real boot takes, and
  *      payload-first-hand.spec.ts keeps the file off the boot path.
+ *   6. A FAILED LOAD IS ASKED AGAIN (the independent reader of v1.367.0, finding 2): the drawing's first request dropped, the
+ *      discs stay alone, and the next intent (the drawer opened) sends a new request under its own URL (`&retry=1`) and draws
+ *      the belt; the same URL again would be answered from the browser's module map, failed, with no request at all.
  * The pure half (the knot's contract, what an avatar wears, the next step, the pace) is tests/belt_avatar.test.mjs.
  *
  * Red-proof (each applied to the source, rebuilt, this file run, restored; all five RED at the test named, 4 Dec 2026, on a
@@ -37,6 +40,10 @@ import { journey } from "../dsl"
  *   E8 no first-press trigger (`_ensureBeltArt` on pointerdown/keydown)    → "drawn a moment later" ("the first key asks for the drawing")
  *   E9 the seam's attribute dropped (`data-map-foot`)                      → "the player opens the sidebar" ("the corner's seat is the
  *                                                                         index's seam")
+ * The reader's fix (v1.367.0), applied, rebuilt, run, restored:
+ *   E10 the retry asks the same URL again (`&retry=N` dropped from `_ensureBeltArt`)
+ *                                                                      → "a failed load … is asked again" ("the drawer's opening asks
+ *                                                                         again, and the request goes out")
  */
 
 type W = any
@@ -187,6 +194,29 @@ test("the belt is drawn a moment later, never wrong: blue with two stripes, from
   expect([foot.belt, foot.stripes, foot.cl], "blue, two stripes, in the belt row's colour").toEqual(["blue", "2", "rgb(44, 82, 153)"])
   expect(foot.slots, "white tape on the earned slots, a ghost on the rest").toEqual([TAPE, TAPE, GHOST, GHOST])
   expect([foot.bar, foot.tag], "a black rank bar, no tag").toEqual(["rgb(20, 20, 24)", null])
+})
+
+test("a failed load of the drawing is asked again, under its own URL, at the next intent: the disc stays until then", async ({ page }) => {
+  const { j } = await bootRecord(page, 7)
+  // THE FIRST REQUEST FAILS (a dropped connection), every later one is served. Routed after the boot, which asks for nothing
+  // ("drawn a moment later" pins that), so this handler sees every request the app makes for the file.
+  const urls: string[] = []
+  await page.route(/\/app\/belt-art\.js/, (r) => { urls.push(r.request().url()); return urls.length === 1 ? r.abort() : r.fallback() })
+  const warned = new Promise<void>((ok) => page.on("console", (m) => { if (m.type() === "warning" && m.text().includes("[belt] the drawing could not load")) ok() }))
+  await page.keyboard.press("Shift")
+  await warned
+  expect(urls.length, "the first key asked once, and that load failed").toBe(1)
+  expect(await page.locator(".ng-you-av .ng-belt-art").count(), "after the failure: the discs alone, nothing half drawn").toBe(0)
+  // THE NEXT INTENT (the drawer opened) asks again, and the request goes out: the same URL would be answered by the browser's
+  // module map with the same failure and no request at all (the reader's finding 2), so the retry carries its own
+  await j.clickByMouse(".ng-logo", "the drawer icon")
+  await expect.poll(() => urls.length, { message: "the drawer's opening asks again, and the request goes out" }).toBe(2)
+  expect(new URL(urls[1]).searchParams.get("retry"), "under its own URL").toBe("1")
+  expect(new URL(urls[1]).searchParams.get("v"), "the same version").toBe(new URL(urls[0]).searchParams.get("v"))
+  await drawn(page)
+  const [foot, map] = await avatars(page)
+  expect(foot, "both avatars wear it").toEqual(map)
+  expect([foot.belt, foot.stripes, foot.slots], "the belt they already wore, drawn").toEqual(["blue", "2", [TAPE, TAPE, GHOST, GHOST]])
 })
 
 test("the belt follows real state: black wears no stripes, and its number on the red tag inside the avatar", async ({ page }) => {

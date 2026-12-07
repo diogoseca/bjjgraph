@@ -24613,6 +24613,31 @@ the map player's markup, styles and painters (neural.js +2,427 B gzip: the foot'
 +1,328 B: the foot's rules about 765, the avatar's 444, the player's 250), which a first frame shows and so cannot wait for a
 deferred file; moving the avatar's drawing CSS too (363 B gzip, 1,615 B raw) would cost the deferred share.
 
+**The independent reader's findings (v1.367.0) and their fixes.**
+- 1 (the eager share): confirmed to the byte, and NOT MET after the fixes either. On the final tree (stale worker cores removed,
+  check_payload_budget.py, payload-first-hand): eager 402,934 B gzip (+3,738 on dev's 399,196; the share is +250, so 3,488 B
+  over; +5,251 on the v1.344.0 baseline, so validate:payload is red on both its step cap and the 400,000 B action line);
+  deferred 594,934 B raw (+4,473, unchanged; the share's ceiling holds); first hand 455,572 B, core 422,523 B (+3,783 on
+  dev's 418,740; 686 B under the together cap of 423,209). The two fixes below cost 58 B gzip. Nothing of this branch's own
+  is left that a first frame does not show (the drawing and the pace are already deferred) and no deferred room is left to
+  move more: the foot's own rules (3,720 B raw, 683 B gzip) or the drawing's (1,615 B raw, 363 B gzip) would each break the
+  deferred share. Measured, not applied: the cog (the foot's third control; it opens the menu the badge opens) is 299 B
+  gzip; the generator-only knot rules (`.ksh .kl .kd .kin .ke`, kept so a U265 swap needs no CSS) 40 B. The rest is the
+  owner's or the orchestrator's call (the report names dev's own candidates).
+- 2 (the drawing's retry): a failed load of `app/belt-art.js` was asked again under the SAME URL, which the browser answers
+  from its module map, failed, with no request at all, so one dropped request left the belt undrawn (and the slab without
+  its days) for the visit. `_ensureBeltArt` now asks a retry under its own URL (`&retry=N`, as `_readArticle` asks for
+  reader.js again), at most 3 retries a visit (`_beltArtTries`: Master the game's paints are triggers too, so a browser that
+  stays offline asks 4 times in all). Pinned by belt-avatar.spec.ts ("a failed load of the drawing is asked again"); its
+  mutant E10 (the retry without its own URL) is red there.
+- 3 (a save line spent unseen): the foot stays on Master the game's page since v1.359.0, but its save line is hidden there
+  (challenge-ui.css), so a drawer opened straight onto that page (the map's play) placed the guest's badge line hidden,
+  marked its day in `bjj_save_lines` and sent `neural_save_line_shown`; the list showed none that day. One predicate now,
+  `_footLineSeen` (the foot on screen, and not Master the game's page), asked by both lines that stand in the foot (the
+  badge's, and the belt's over the badge). Pinned by save-lines.spec.ts ("a drawer opened straight into Master the game
+  spends no line it cannot show", 1440 by mouse and 390x631 by touch: no line, nothing counted, no day written, and the
+  list's next open shows it); its mutant M5 (the predicate without the page) is red there at both sizes.
+
 **Patches.** Built: #10, #11, #12, #13, #26, #29, #30, #34, #37, #44, #46, #89. Adapted: #2 (only what #10 keeps of it: the
 guest's "Log in" or "Save" by stake; its pill, its map twin and the C3 foot are superseded); #42 (its rule, the real pace, is
 built and shown on the slab; Master the game's own belt line keeps its points, as the brief's composite reads it);
@@ -24645,7 +24670,7 @@ same avatar on the same spot, and two buttons of one name in the tab order would
 - tests/belt_avatar.test.mjs (12 tests, new): the knot's contract, what an avatar wears, the next step, the pace and its
   fallback, and (v1.367.0) the pace from the app's own state (`ngBeltPaceOf`: the 14 completed days before today). AV-M1 to
   AV-M9 are each red on a named test; two equivalent mutants are recorded in its header.
-- e2e/journeys/belt-avatar.spec.ts (5 journeys, 1440 by mouse, new): the player opens the drawer from the foot avatar's very
+- e2e/journeys/belt-avatar.spec.ts (6 journeys since the reader's fix, 1440 by mouse, new): the player opens the drawer from the foot avatar's very
   spot; the play opens Master the game; one card graded "again" in it moves the slab's "n of 20" with `practiceToday()`
   (`cardsToday` does not move, so a slab reading first credits is caught); with a number, the days to the next step against
   Master the game's own row at the documented pace; blue with two stripes and black with its tag, loaded as the app loads a
@@ -24692,6 +24717,9 @@ the 5,000 B step cap and over the owner's 400,000 B action line: the gate (e2e-f
 holds the decision. Deferred +133 B raw (589,885 → 590,018), all of it reader.js (the index's top); the ceiling is set to
 that measure in its own commit (ruling A).
 
-**Stored data.** None changes: no key is added, renamed or rewritten; the avatar and the slab read what is stored (the pace
-reads the progress blob's `days`, already loaded as `_days`; the save offer still reads `rollDays`). Checked again for
-v1.367.0 against dev v1.363.0: no new storage read or write in the branch's diff.
+**Stored data.** No key is added, renamed or reshaped; the avatar and the slab read what is stored (the pace reads the
+progress blob's `days`, already loaded as `_days`; the guest's link reads `srs`, `moves` and the lists in memory; the save
+offer still reads `rollDays`). One existing key is written at new moments: `bjj_save_lines` (SAVE1's browser mark), by the
+two lines that stand in the foot now (the belt's over the badge, the badge's over the badge's row) and by the guest's "Log in"
+(`_badgeCta` flushes the mark before the dialog, as a Save does). The reader of v1.367.0 found its MEANING changed (a day
+marked for a line nobody saw, finding 3 above); fixed, so a mark again means a line shown.

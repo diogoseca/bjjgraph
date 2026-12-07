@@ -24,6 +24,8 @@ import { beforeNeuralAuthNavigate, signInNeuralAuthSDK, waitNeuralAuthOwner } fr
  *   M2 list   the row draws the line on an EMPTY first list            → "list …" red ("an empty list is kept nowhere")
  *   M3 done   `_sessionDoneCard` no longer asks for the line           → "done …" red
  *   M4 badge  a ✕ hides the line for 1 day instead of 7               → "badge …" red (day 6 shows it)
+ *   M5 badge  `_footLineSeen` asks only whether the foot is on screen (v1.367.0's reader, finding 3)
+ *                                                                     → "badge … opened straight into Master the game" red
  * NOT PINNED: the line's look (the screens in the PR are the evidence); `pagehide`'s write of the mark (the drawer's close
  * writes the same mark, and that is what is asserted).
  * NOT SERVED HERE: the cloud (the auth fixture's account starts empty); dossiers (the harness's `{}`: no film strip).
@@ -265,6 +267,33 @@ for (const v of VIEWS) test(`badge (${v.name}): a later day names what is kept h
   await press(page, "[data-badge-save]", "the badge's Save", v.touch)
   await signInOpened(page)
   expect(await lines(page), "the line it answered is gone").toEqual([])
+})
+
+// THE FOOT STAYS ON MASTER THE GAME'S PAGE (v1.359.0), ITS LINE DOES NOT (challenge-ui.css): a drawer opened straight onto that
+// page, by the map's play, must not spend a line there that nobody sees (the independent reader of v1.367.0, finding 3: the
+// badge's line was placed hidden, its day marked and `neural_save_line_shown` sent, and the list showed none that day)
+for (const v of VIEWS) test(`badge (${v.name}): a drawer opened straight into Master the game spends no line it cannot show`, async ({ page }) => {
+  await page.setViewportSize({ width: v.w, height: v.h })
+  const fx = await record(false)
+  const d = fx.day + 1
+  await bootGuest(page, fx, d)
+  const shown: string[] = []
+  await page.exposeFunction("__lineShown", (line: string) => { shown.push(line) })
+  await page.evaluate(() => { const a = (window as W).__neural, track = a.track.bind(a); a.track = (n: string, p: W) => { if (n === "neural_save_line_shown") (window as W).__lineShown(p.line); return track(n, p) } })
+  expect(await page.evaluate(() => (window as W).__neural._saveHeld().later), "premise: a later day, the badge's").toBe(true)
+  await press(page, "[data-map-play]", "the map's play", v.touch)
+  await expect(page.locator("[data-practice-page]"), "the drawer opens on Master the game's page").toHaveCount(1)
+  await expect(page.locator(".ng-acctwrap"), "premise: the foot is on screen there (v1.359.0)").toBeVisible()
+  await page.waitForTimeout(600)
+  expect(await lines(page), "no line placed where it is hidden").toEqual([])
+  expect(shown, "none counted as shown").toEqual([])
+  await closeDrawer(page, v.touch)
+  expect(await marks(page), "no day spent").toBeNull()
+  // the same day, the drawer's list: the line he is owed is there
+  await openDrawer(page, v.touch)
+  await expect(page.locator('[data-save-line="badge"]')).toBeVisible()
+  expect((await lines(page)).map((l) => [l.kind, l.shown]), "the badge's line, on screen").toEqual([["badge", true]])
+  expect(shown, "counted once, when it showed").toEqual(["badge"])
 })
 
 test("never for a signed-in player, and gone for good once he signed in on this browser", async ({ page }) => {
