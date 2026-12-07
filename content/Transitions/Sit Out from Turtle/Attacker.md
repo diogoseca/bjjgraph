@@ -80,7 +80,7 @@ description: "Learn to execute the sit out from turtle position in BJJ. Step-by-
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which opponent weight distribution gives the best window for a sit out from turtle?",
+      "name": "Sit Out from Turtle: which of their weight gives the best window?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The sit out works best when opponent's weight is committed forward onto your shoulders or shifted predominantly to one side. Forward weight commitment means their hips are lighter on yours, creating the space needed for hip rotation. A side-heavy distribution means the opposite side has minimal pressure, allowing you to thread your leg through that opening. The worst time to attempt the sit out is when opponent has centered, heavy hip-to-hip pressure."
@@ -88,7 +88,7 @@ description: "Learn to execute the sit out from turtle position in BJJ. Step-by-
     },
     {
       "@type": "Question",
-      "name": "Heavy centered chest pressure and hip control in turtle: how do you set up the sit out?",
+      "name": "Turtle, they press heavy and centered: how do you set up the sit out?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "You need to displace their weight distribution before attempting the sit out. Use a feinted granby roll or hip switch to force them to shift their weight forward or to one side in reaction. When they adjust to counter your feint, the weight displacement creates the brief window needed for the sit out. Alternatively, use explosive hand fighting to strip one of their hip controls, then immediately initiate the sit out before they can re-establish the grip."
@@ -96,7 +96,7 @@ description: "Learn to execute the sit out from turtle position in BJJ. Step-by-
     },
     {
       "@type": "Question",
-      "name": "What is the most critical mechanical detail about the posting hand position during the sit out?",
+      "name": "Turtle sit out: where do you place the posting hand and elbow?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The posting hand must be planted approximately shoulder-width from the body with a slightly bent elbow and fingers spread wide, pointed away from the opponent. This position creates a stable tripod with the near-side knee that can support full bodyweight during rotation. Posting too wide creates a weak lever arm that collapses under load. Posting too close prevents the leg from threading through. The slight elbow bend absorbs the weight transfer dynamically rather than locking out and risking collapse."
@@ -104,7 +104,7 @@ description: "Learn to execute the sit out from turtle position in BJJ. Step-by-
     },
     {
       "@type": "Question",
-      "name": "They follow your sit out rotation and stay glued to your back: what do you do?",
+      "name": "Sit Out, they follow your rotation: what do you do next?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Do not continue the sit out into a seated position with the opponent still behind you. If you feel them following, immediately chain into a secondary escape: either complete a full granby roll using the momentum you have already generated, or reverse direction and hit an explosive technical standup since their weight has committed to following your original rotation direction. The key principle is never settling into a position where the opponent is behind you with connection maintained."
@@ -112,7 +112,7 @@ description: "Learn to execute the sit out from turtle position in BJJ. Step-by-
     },
     {
       "@type": "Question",
-      "name": "Why establish leg frames immediately after the sit out rotation instead of grips first?",
+      "name": "Turtle sit out, just rotated: what do you set up first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Guard frames using your legs create structural barriers between you and the opponent that cannot be easily bypassed. If you try to secure grips first while your legs are not yet in position, the opponent can drive forward with chest pressure and achieve a pass to side control before your hands can create meaningful resistance. Legs between you and the opponent provide the strongest frames in grappling. Once leg frames are established, you have time to then secure complementary upper body grips."
@@ -120,7 +120,7 @@ description: "Learn to execute the sit out from turtle position in BJJ. Step-by-
     },
     {
       "@type": "Question",
-      "name": "Which opponent grip must you strip before a sit out from turtle, and why is it first?",
+      "name": "Turtle sit out: which of their grips do you strip first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The seatbelt or harness grip with over-under control around your torso must be addressed first because it allows the opponent to follow every hip movement and maintain chest-to-back connection throughout the rotation. With seatbelt intact, the opponent simply rotates with you and ends up behind you in the same or worse position. Strip the choking hand first, then the underhook hand, before committing to the sit out movement."

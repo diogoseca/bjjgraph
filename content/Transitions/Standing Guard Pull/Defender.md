@@ -72,7 +72,7 @@ description: "Defend against the Standing Guard Pull in BJJ. Recognition cues, c
     },
     {
       "@type": "Question",
-      "name": "What is the biggest mistake defenders make immediately after their opponent pulls guard?",
+      "name": "They just pulled guard: what is the biggest mistake you make standing?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The biggest mistake is standing passively in a neutral posture without immediately initiating a passing sequence. Defenders often pause to assess the situation, re-establish their own grips, or wait for the guard player to move first. This passivity gives the guard player the critical seconds needed to insert hooks, adjust angles, establish grip configurations, and set up offensive threats. The correct response is to begin passing within two seconds of the opponent's landing—the window before hooks are consolidated is the highest-percentage passing opportunity you will have in the entire guard exchange."
@@ -80,7 +80,7 @@ description: "Defend against the Standing Guard Pull in BJJ. Recognition cues, c
     },
     {
       "@type": "Question",
-      "name": "They pulled guard with sleeve grips but no hooks yet: what is your immediate priority?",
+      "name": "Standing, they pull guard with sleeve grips only: what comes first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Your immediate priority is advancing your hips past the opponent's leg line before they insert hooks. Drive your lead knee forward between their thighs and drop your weight to pin their hips while stripping or pummeling past their sleeve grips. The hooks are more dangerous than the grips—sleeve grips without hooks create pulling force but no structural guard, while hooks without grips still create a functional guard framework. Address the legs first by advancing past them, then deal with the grip fighting from a dominant half guard or headquarters position."
@@ -88,7 +88,7 @@ description: "Defend against the Standing Guard Pull in BJJ. Recognition cues, c
     },
     {
       "@type": "Question",
-      "name": "How do you prevent your opponent from establishing De La Riva guard after a standing guard pull?",
+      "name": "Standing Guard Pull: how do you stop them getting De La Riva guard?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The moment you recognize DLR hook insertion on your lead leg, retract that leg backward and push their hooking knee across their centerline with your hand. Simultaneously step your lead leg to the outside of their hip, denying the angle needed for the DLR hook to function. If the hook is already established, circle toward their back and apply downward pressure on their hooking knee while stripping their far-side sleeve grip. The DLR guard requires both the hook and a controlling grip to function—eliminating either one collapses the guard structure."

@@ -56,7 +56,7 @@ description: "Defend the Old School Position Sweep from half guard top. Recognit
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What are the three control points you must neutralize to prevent the Old School Position Sweep?",
+      "name": "Old School Sweep: which three control points do you neutralize?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The three control points are the lockdown figure-four on your trapped leg, the deep underhook under your far armpit, and the head control wrapping around your head pulling posture down. All three must be active for the sweep to work, so disrupting any single point significantly reduces sweep effectiveness. Priority should be the underhook, as it provides the primary rotational leverage."
@@ -64,7 +64,7 @@ description: "Defend the Old School Position Sweep from half guard top. Recognit
     },
     {
       "@type": "Question",
-      "name": "They start pumping the lockdown hard beneath you: what does it signal and how do you respond?",
+      "name": "Old School Sweep, they pump the lockdown hard: how do you respond?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Aggressive lockdown pumping signals imminent sweep initiation, as the opponent is breaking your base before committing to the rotation. Immediately respond by posting your free leg wider at 45 degrees, driving your whizzer deeper, and increasing crossface pressure. You can also pre-empt by sprawling your hips slightly back while maintaining chest pressure, which removes the leverage the lockdown pump is trying to create."
@@ -72,7 +72,7 @@ description: "Defend the Old School Position Sweep from half guard top. Recognit
     },
     {
       "@type": "Question",
-      "name": "How do you exploit the opponent's commitment to the sweep for a counter-attack to side control?",
+      "name": "Old School Sweep, they overcommit: how do you pass to side control?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When the opponent fully commits to the sweep by driving their hips forward and pulling with underhook and head control, their defensive guard structure is abandoned. If you successfully defend the sweep through whizzer and base, the opponent is often stuck in an overextended position with limited guard retention ability. Drive your whizzer deep, circle toward their back or push their underhook to the mat, and immediately advance to side control while they lack the frames to prevent the pass."
@@ -80,7 +80,7 @@ description: "Defend the Old School Position Sweep from half guard top. Recognit
     },
     {
       "@type": "Question",
-      "name": "What is the most dangerous timing window for you as the defender during this sweep?",
+      "name": "Old School Sweep, defending: when are you most at risk?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The most dangerous moment is during the lockdown pump when your trapped leg is being forcefully extended backward while the opponent simultaneously pulls your weight forward with their underhook and head control. At this instant, your base is compromised on both the trapped side and the forward direction simultaneously. Recognizing this timing and pre-adjusting your base before the pump reaches full extension is critical to maintaining defensive position."

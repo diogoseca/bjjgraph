@@ -56,7 +56,7 @@ description: "Posture Recovery from Zombie (defender): Maintain posture control 
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Posture Recovery from Zombie (bottom): What must your high leg do while the free hand pummels?",
+      "name": "Zombie, bottom, free hand pummeling: what does your high leg do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The high Mission Control connection supports the pummel; letting posture escape removes the base for arm isolation."
@@ -64,7 +64,7 @@ description: "Posture Recovery from Zombie (defender): Maintain posture control 
     },
     {
       "@type": "Question",
-      "name": "Posture Recovery from Zombie (bottom): In the hand-first pummel, where is the opening?",
+      "name": "Zombie, bottom: in the hand-first pummel, where is the opening?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The demonstrated option attacks beneath the hand rather than forcing the strongly clamped elbow open."
@@ -72,7 +72,7 @@ description: "Posture Recovery from Zombie (defender): Maintain posture control 
     },
     {
       "@type": "Question",
-      "name": "Posture Recovery from Zombie (bottom): What should you move to clear the inside frame?",
+      "name": "Zombie, bottom: what should you move to clear the inside frame?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Guide the whole wrist-and-forearm line toward the mat instead of pulling individual fingers or forcing a fixed elbow."
@@ -80,7 +80,7 @@ description: "Posture Recovery from Zombie (defender): Maintain posture control 
     },
     {
       "@type": "Question",
-      "name": "Posture Recovery from Zombie (bottom): What closes the gap after their hand reaches the mat?",
+      "name": "Zombie, bottom: what closes the gap after their hand reaches the mat?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Follow the hand clearance by wrapping the isolated arm and hugging the supported knee so the hand cannot simply return inside."
@@ -88,7 +88,7 @@ description: "Posture Recovery from Zombie (defender): Maintain posture control 
     },
     {
       "@type": "Question",
-      "name": "Posture Recovery from Zombie (bottom): If their posture escapes completely, what should you recover?",
+      "name": "Zombie, bottom, their posture fully escapes: what do you recover?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When the upper-body connection is lost, release the failing high leg and recover ordinary guard behind the frame."

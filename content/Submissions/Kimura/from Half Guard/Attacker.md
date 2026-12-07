@@ -68,7 +68,7 @@ description: "How to execute Kimura from Half Guard in BJJ. Attacking perspectiv
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How long should Kimura shoulder rotation take in training, and why does that matter?",
+      "name": "Kimura: how long should shoulder rotation take in training?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The minimum application time is 3-5 seconds of progressive, smooth rotation. This is critical because the shoulder joint is extremely vulnerable to sudden torque, and rapid application can cause rotator cuff tears, shoulder dislocation, or labral damage before the partner has time to recognize the danger and tap. Slow application in training protects your partner's long-term health while still teaching proper finishing mechanics. Competition speed is faster but should never involve jerking motions."
@@ -76,7 +76,7 @@ description: "How to execute Kimura from Half Guard in BJJ. Attacking perspectiv
     },
     {
       "@type": "Question",
-      "name": "What three threats does the half guard Kimura create, and how does their defense pick your path?",
+      "name": "Half Guard Kimura, bottom: what three threats does it create?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The three primary threats are: (1) the Kimura submission itself through shoulder rotation, (2) the sweep to top position when opponent posts their free hand, and (3) the back take when opponent turns into the grip to relieve pressure. The opponent's defensive choice determines your path: if they stay stationary and defend the rotation, continue to submission; if they post out, execute the sweep; if they turn toward you, take the back. This trilemma structure makes the position so powerful."
@@ -84,7 +84,7 @@ description: "How to execute Kimura from Half Guard in BJJ. Attacking perspectiv
     },
     {
       "@type": "Question",
-      "name": "Why is maintaining hip-to-hip connection critical during Kimura execution from bottom half guard?",
+      "name": "Half Guard Kimura, bottom: why keep hip-to-hip connection?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Hip-to-hip connection prevents the opponent from performing a granby roll (forward roll over their shoulder) to escape the submission. Without this connection, there's space for them to roll forward, which both escapes the Kimura and potentially reverses the position. The connection must be maintained from figure-four completion through the initial rotation phase. Only release it intentionally when transitioning to the sweep or back take based on their defensive reactions."
@@ -92,7 +92,7 @@ description: "How to execute Kimura from Half Guard in BJJ. Attacking perspectiv
     },
     {
       "@type": "Question",
-      "name": "What immediate actions must you take after your partner taps to a Kimura from half guard?",
+      "name": "Kimura, partner taps: what do you do right away?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately: (1) stop all rotational pressure on the shoulder, (2) release the figure-four grip configuration, (3) slowly return their arm to a neutral position avoiding sudden movements, (4) release all positional control including half guard, and (5) check with your partner about their shoulder condition before continuing training. Never release explosively or drop their arm suddenly, as this can cause additional injury even after the tap."
@@ -100,7 +100,7 @@ description: "How to execute Kimura from Half Guard in BJJ. Attacking perspectiv
     },
     {
       "@type": "Question",
-      "name": "Why keep their elbow tight to their body and off the mat during the half guard Kimura?",
+      "name": "Half Guard Kimura: why keep their elbow tight and off the mat?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Keeping the elbow isolated close to the ribs and off the mat maintains the structural vulnerability of the shoulder joint. If their elbow touches the mat, they gain a posting base that allows them to generate counter-pressure and escape the rotational mechanics of the submission. The isolated elbow position maximizes leverage for shoulder rotation while minimizing their defensive options. This positional detail is the difference between a tight, high-percentage submission and a defended escape opportunity."
@@ -108,7 +108,7 @@ description: "How to execute Kimura from Half Guard in BJJ. Attacking perspectiv
     },
     {
       "@type": "Question",
-      "name": "What is the correct Kimura figure-four grip, and which grip error weakens it?",
+      "name": "Kimura figure-four: which grip error weakens it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The proper figure-four uses a palm-to-palm or wrist-to-wrist grip where you control the opponent's wrist with one hand and grip your own wrist with the other hand, creating a closed loop. The common mistake is gripping your own fingers instead of wrist, which creates a weaker connection that can be broken under pressure. Another error is crossing your arms incorrectly so that rotation moves the wrong direction. The figure-four should be tight and secure before any rotational pressure is applied."

@@ -68,7 +68,7 @@ description: "Complete guide to executing the Transition to Quarter Guard from H
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What must be established before initiating hip advancement in the Transition to Quarter Guard?",
+      "name": "Half Guard to Quarter Guard: what must you get before advancing hips?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Crossface control must be established first with your shoulder driving into the bottom player's far cheek, and their underhook must be neutralized through whizzer or shoulder pressure. Without these two prerequisites, hip advancement exposes you to sweeps, back takes, and guard recovery that make the transition fail. Upper body dominance is the foundation that makes leg extraction possible."
@@ -76,7 +76,7 @@ description: "Complete guide to executing the Transition to Quarter Guard from H
     },
     {
       "@type": "Question",
-      "name": "Your opponent recovers their underhook while you are mid-transition—what is the correct response?",
+      "name": "Half Guard top, they regain the underhook mid-pass: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately stop hip advancement and address the underhook before continuing. Apply heavy shoulder pressure or whizzer to strip it. If the underhook is deeply established, you may need to retreat slightly to reset upper body control. Continuing to advance with an active opponent underhook exposes you to old school sweeps, back takes, and dogfight entries that convert your passing attempt into a defensive scramble."
@@ -84,7 +84,7 @@ description: "Complete guide to executing the Transition to Quarter Guard from H
     },
     {
       "@type": "Question",
-      "name": "What mechanical detail decides whether the knee wedge into quarter guard works?",
+      "name": "Knee wedge to Quarter Guard: which way does your knee drive?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The knee must drive forward and slightly outward against the inside of the opponent's thigh to create progressive separation in their leg entanglement. Driving straight forward without the outward angle allows their legs to maintain grip strength. The outward wedge creates a prying action that mechanically weakens their leg control regardless of squeeze strength. The angle of the wedge should be approximately thirty degrees outward from the forward direction."
@@ -92,7 +92,7 @@ description: "Complete guide to executing the Transition to Quarter Guard from H
     },
     {
       "@type": "Question",
-      "name": "How should you distribute weight during the transition to quarter guard?",
+      "name": "Half Guard Top, moving to quarter guard: how do you split your weight?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Approximately seventy percent of weight should drive forward through your chest and shoulder into the opponent's upper body, creating the pressure that degrades their defensive structure. The remaining thirty percent stays on your base leg and posting hand to resist sweep attempts during the transitional movement. This ratio provides enough pressure to prevent defensive recovery while maintaining sufficient base to avoid being swept during the advancement."
@@ -100,7 +100,7 @@ description: "Complete guide to executing the Transition to Quarter Guard from H
     },
     {
       "@type": "Question",
-      "name": "Your opponent begins hip escaping to create angle during your advancement—how do you adjust?",
+      "name": "Quarter Guard transition, they hip escape for angle: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Follow their hip escape by adjusting your angle to match their movement, maintaining chest-to-chest contact throughout the adjustment. Use your free hand to control their far hip and pin it to prevent further rotation. If they create significant angle, you may need to temporarily increase crossface pressure to flatten them before resuming hip advancement. The key is that you move with them rather than letting them escape to a new angle while you stay static."
@@ -108,7 +108,7 @@ description: "Complete guide to executing the Transition to Quarter Guard from H
     },
     {
       "@type": "Question",
-      "name": "Why must you pass immediately once quarter guard is established instead of consolidating?",
+      "name": "Quarter Guard, top: why pass right away instead of consolidating?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Quarter guard is inherently unstable—the bottom player retains enough leg contact to recover knee shield, fight for underhook, or enter deep half within five to ten seconds. Pausing allows them to rebuild defensive structures that you just spent energy destroying. The momentum and pressure advantage from the transition should carry directly into pass completion while their defense is still compromised and disorganized."

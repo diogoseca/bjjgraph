@@ -82,7 +82,7 @@ description: "Execute the Homer Simpson Sweep from deep half guard. Step-by-step
     },
     {
       "@type": "Question",
-      "name": "What grip configuration must be established before initiating the come-up motion?",
+      "name": "Homer Simpson Sweep: which two grips do you need before the come-up?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Two grips must be secured: the deep underhook on the far leg with your arm wrapped fully around the thigh pulling it tight to your chest, and the over-the-back grip with your free hand on the opponent's belt, waistband, far hip, or far lapel. Both grips together create a closed kinetic chain around the opponent's body that prevents them from disengaging. Attempting the come-up without the over-the-back grip leaves the opponent free to base and resist the forward drive."
@@ -90,7 +90,7 @@ description: "Execute the Homer Simpson Sweep from deep half guard. Step-by-step
     },
     {
       "@type": "Question",
-      "name": "What role does your head position play during the driving phase of the sweep?",
+      "name": "Homer Simpson Sweep, driving: where does your head go and stay?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Your head serves as both a structural post and directional guide during the driving phase. It drives into the opponent's far hip, creating the primary contact point that transmits your forward momentum into their body. The head must stay up and pressing into the opponent throughout the rise. If the head drops below the opponent's hip line, the structural support for the drive collapses, the opponent can apply crossface freely, and the sweep loses all mechanical advantage."
@@ -98,7 +98,7 @@ description: "Execute the Homer Simpson Sweep from deep half guard. Step-by-step
     },
     {
       "@type": "Question",
-      "name": "What happens if you release your deep underhook while coming up during the sweep?",
+      "name": "Homer Simpson Sweep: what do you do with your underhook coming up?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Releasing the underhook mid-sweep is the single most catastrophic error because it removes all control of the opponent's far leg and base. Without the underhook, the opponent can immediately sprawl their hips back, step their far leg out for a wide base, or circle away entirely. The bottom player ends up in an exposed position halfway between deep half and mount with no control, making them vulnerable to crossface pressure, back takes, and guard passes."
@@ -106,7 +106,7 @@ description: "Execute the Homer Simpson Sweep from deep half guard. Step-by-step
     },
     {
       "@type": "Question",
-      "name": "How does the over-the-back grip differ between gi and no-gi applications?",
+      "name": "Homer Simpson Sweep: what over-the-back grip do you use, gi and no-gi?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "In gi, the belt provides the most secure grip because it wraps around the opponent's waist and cannot be easily stripped during the dynamic sweep motion. The far lapel is an alternative that provides similar security. In no-gi, the grip shifts to cupping the far hip crease, reaching over to control the far lat or shoulder, or securing an overhook on the far side of the body. No-gi grips are less secure, requiring more explosive timing and commitment to compensate for the reduced grip friction."
@@ -114,7 +114,7 @@ description: "Execute the Homer Simpson Sweep from deep half guard. Step-by-step
     },
     {
       "@type": "Question",
-      "name": "In what direction should you drive your body during the sweep completion?",
+      "name": "Homer Simpson Sweep: which direction do you drive to finish?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The driving force should be directed forward and slightly upward through the opponent's centerline, not straight upward. Think of driving your head and shoulder through the space the opponent's far hip occupies. The horizontal component is the primary sweeping force that topples the opponent backward, while the slight upward component is necessary to clear your own body from underneath. Driving straight up wastes energy on a lifting motion that does not create the off-balancing force needed to complete the sweep."

@@ -56,7 +56,7 @@ description: "Learn to counter hand fighting escapes when you have back control.
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Earliest cue that the back-bottom player is hand fighting to escape, not just defending the choke?",
+      "name": "Back Control: what first shows they are escaping, not just defending?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is when your opponent establishes a deliberate two-on-one grip on your choking arm with controlled pulling mechanics rather than panicked single-hand neck defense. Passive choke defense typically involves tucking the chin and using both hands to block your arm from getting under the chin. Active escape initiation shows as systematic grip breaking where the opponent grabs your wrist with both hands and begins peeling it away from their neck with purpose and control."
@@ -64,7 +64,7 @@ description: "Learn to counter hand fighting escapes when you have back control.
     },
     {
       "@type": "Question",
-      "name": "When should you choose to follow your opponent to mount versus fighting to retain back control?",
+      "name": "Back Control: when do you follow them to mount, not keep the back?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Follow to mount when two conditions are met: first, your harness grip has been fully stripped and re-gripping has failed on multiple attempts, and second, the opponent has cleared at least one hook and begun rotating their hips. At this point, the energy cost of fighting for back retention exceeds the likely success, while mount remains achievable by following their rotation. The decision point is when you feel their shoulders turning away from you with momentum."
@@ -72,7 +72,7 @@ description: "Learn to counter hand fighting escapes when you have back control.
     },
     {
       "@type": "Question",
-      "name": "They keep stripping your seat belt with two-on-one — how do you modify your grip strategy?",
+      "name": "Back Control, they strip your seatbelt two-on-one: what grip next?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Switch grip configurations to change the problem. If your standard seatbelt is being stripped, transition to a chinstrap grip where your choking hand controls under the chin rather than around the neck. Alternatively, switch to a short choke grip that is harder to strip with two-on-one mechanics. You can also transition to gift wrap control by threading your arm through theirs when they reach for your wrist, converting their stripping attempt into an arm trap that improves your control."

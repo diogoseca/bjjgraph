@@ -56,7 +56,7 @@ description: "Complete guide to defending the Inversion from Headquarters as the
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What are the earliest visual cues that the bottom player is preparing to invert from headquarters?",
+      "name": "Headquarters, they prepare to invert: what are the earliest signs?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The bottom player will begin creating active frames against your chest or shoulder, their free leg becomes more active by pushing on your hip or hooking your arm, and they start angling their body toward the free side rather than lying flat. You may feel a reduction in resistance against your trapped leg control as they redirect energy toward the rolling movement. Their shoulders coming off the mat and chin tucking are the final preparatory cues before the actual inversion begins."
@@ -64,7 +64,7 @@ description: "Complete guide to defending the Inversion from Headquarters as the
     },
     {
       "@type": "Question",
-      "name": "How should you adjust your weight distribution when you sense an inversion attempt developing?",
+      "name": "Headquarters, they start to invert: what grip or pressure stops it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Increase downward pressure on the trapped leg by driving your hips forward and lowering your center of gravity. Shift from an upright headquarters posture to a more forward-driving position that pins the bottom player's hips to the mat. Establish a crossface by driving your shoulder or forearm across their jaw line toward the mat on the side they want to invert toward, which physically blocks the shoulder roll path and makes the inversion mechanically impossible."
@@ -72,7 +72,7 @@ description: "Complete guide to defending the Inversion from Headquarters as the
     },
     {
       "@type": "Question",
-      "name": "The bottom player starts inverting under your headquarters position: what's your best response?",
+      "name": "Headquarters, they start inverting: what is your best response?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Follow the inversion by circling toward their back rather than trying to hold your static position. As they roll, their back becomes temporarily exposed. Step over or around their inverting body and establish control on the far side, converting the situation into a leg drag or backstep passing position. The worst response is to freeze or pull away, as this gives them time and space to complete the inversion and establish their target guard with full grips."
@@ -80,7 +80,7 @@ description: "Complete guide to defending the Inversion from Headquarters as the
     },
     {
       "@type": "Question",
-      "name": "What grips stop the bottom player from getting the DLR hook after a partial inversion?",
+      "name": "Headquarters, partial inversion: what grips stop their DLR hook?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Control their hooking leg by gripping the ankle or pant at knee level and pushing it across their centerline as they emerge from the inversion. This prevents the leg from wrapping behind your knee to create the DLR hook. Simultaneously, step your lead leg back and away from their hooking range. If you maintain control of their hooking leg throughout the inversion attempt, they cannot establish DLR regardless of how clean their rolling mechanics are."
@@ -88,7 +88,7 @@ description: "Complete guide to defending the Inversion from Headquarters as the
     },
     {
       "@type": "Question",
-      "name": "How do you capitalize on a failed inversion to advance from headquarters to side control?",
+      "name": "Headquarters, their inversion fails: how do you pass to side control?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When the inversion stalls or the bottom player abandons it, they are momentarily in a compromised position with shoulders off the mat and body angled. Drive forward immediately with a knee cut through the gap their angled body created, using your trapped leg control to pin their bottom leg while driving your knee through to the mat. The failed inversion often leaves their guard structure completely dismantled because they committed their frames and leg positioning to the rolling attempt rather than guard retention."

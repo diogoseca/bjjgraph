@@ -48,18 +48,18 @@
   "Aoki Control Release to Ashi|Defender": {
    "cards": 3,
    "clippable": 3,
-   "viable": 2,
+   "viable": 3,
    "micro": 1,
    "clip_rate": 1.0,
-   "pool_rate": 0.6666666666666666
+   "pool_rate": 1.0
   },
   "Aoki Grip and Hip Release|Defender": {
    "cards": 3,
    "clippable": 3,
-   "viable": 2,
+   "viable": 3,
    "micro": 1,
    "clip_rate": 1.0,
-   "pool_rate": 0.6666666666666666
+   "pool_rate": 1.0
   },
   "Armbar from Dead Orchard Control|Defender": {
    "cards": 3,
@@ -80,10 +80,10 @@
   "Backstep from Leg Weave|Defender": {
    "cards": 3,
    "clippable": 3,
-   "viable": 2,
+   "viable": 3,
    "micro": 1,
    "clip_rate": 1.0,
-   "pool_rate": 0.6666666666666666
+   "pool_rate": 1.0
   },
   "Baratoplata from Crackhead Control|Defender": {
    "cards": 3,
@@ -104,26 +104,26 @@
   "Buggy Choke to Triangle Control|Defender": {
    "cards": 3,
    "clippable": 3,
-   "viable": 2,
+   "viable": 3,
    "micro": 1,
    "clip_rate": 1.0,
-   "pool_rate": 0.6666666666666666
+   "pool_rate": 1.0
   },
   "Buggy Release to Guard|Defender": {
    "cards": 3,
    "clippable": 3,
-   "viable": 2,
+   "viable": 3,
    "micro": 1,
    "clip_rate": 1.0,
-   "pool_rate": 0.6666666666666666
+   "pool_rate": 1.0
   },
   "Carni Release to Guard|Defender": {
    "cards": 3,
    "clippable": 3,
-   "viable": 2,
+   "viable": 3,
    "micro": 1,
    "clip_rate": 1.0,
-   "pool_rate": 0.6666666666666666
+   "pool_rate": 1.0
   },
   "Carni Shoulder Lock|Defender": {
    "cards": 3,
@@ -136,66 +136,66 @@
   "Chill Dog to Gogoplata Control|Defender": {
    "cards": 3,
    "clippable": 3,
-   "viable": 2,
+   "viable": 3,
    "micro": 1,
    "clip_rate": 1.0,
-   "pool_rate": 0.6666666666666666
+   "pool_rate": 1.0
   },
   "Chill Dog to Invisible Collar|Defender": {
    "cards": 3,
    "clippable": 3,
-   "viable": 2,
+   "viable": 3,
    "micro": 1,
    "clip_rate": 1.0,
-   "pool_rate": 0.6666666666666666
+   "pool_rate": 1.0
   },
   "Closed Guard to Hindulotine|Defender": {
    "cards": 3,
    "clippable": 3,
-   "viable": 2,
+   "viable": 3,
    "micro": 1,
    "clip_rate": 1.0,
-   "pool_rate": 0.6666666666666666
+   "pool_rate": 1.0
   },
   "Crackhead Control to Dead Orchard|Defender": {
    "cards": 3,
    "clippable": 3,
-   "viable": 2,
+   "viable": 3,
    "micro": 1,
    "clip_rate": 1.0,
-   "pool_rate": 0.6666666666666666
+   "pool_rate": 1.0
   },
   "Dogfight Position|Defender": {
    "cards": 3,
    "clippable": 3,
-   "viable": 2,
+   "viable": 3,
    "micro": 1,
    "clip_rate": 1.0,
-   "pool_rate": 0.6666666666666666
+   "pool_rate": 1.0
   },
   "Escape Dead Orchard Control|Defender": {
    "cards": 3,
    "clippable": 3,
-   "viable": 2,
+   "viable": 3,
    "micro": 1,
    "clip_rate": 1.0,
-   "pool_rate": 0.6666666666666666
+   "pool_rate": 1.0
   },
   "Frame and Posture Escape from Buggy Choke|Defender": {
    "cards": 3,
    "clippable": 3,
-   "viable": 2,
+   "viable": 3,
    "micro": 1,
    "clip_rate": 1.0,
-   "pool_rate": 0.6666666666666666
+   "pool_rate": 1.0
   },
   "Granby Roll to Guard|Defender": {
    "cards": 3,
    "clippable": 3,
-   "viable": 2,
+   "viable": 3,
    "micro": 1,
    "clip_rate": 1.0,
-   "pool_rate": 0.6666666666666666
+   "pool_rate": 1.0
   },
   "Half Guard to Kimura Trap|Defender": {
    "cards": 4,
@@ -208,26 +208,26 @@
   "Hindu Control Head and Leg Release|Defender": {
    "cards": 3,
    "clippable": 3,
-   "viable": 2,
+   "viable": 3,
    "micro": 1,
    "clip_rate": 1.0,
-   "pool_rate": 0.6666666666666666
+   "pool_rate": 1.0
   },
   "Hindu Control to Triangle|Defender": {
    "cards": 3,
    "clippable": 3,
-   "viable": 2,
+   "viable": 3,
    "micro": 1,
    "clip_rate": 1.0,
-   "pool_rate": 0.6666666666666666
+   "pool_rate": 1.0
   },
   "Hindulotine to Anaconda Choke|Defender": {
    "cards": 3,
    "clippable": 3,
-   "viable": 2,
+   "viable": 3,
    "micro": 1,
    "clip_rate": 1.0,
-   "pool_rate": 0.6666666666666666
+   "pool_rate": 1.0
   },
   "Invisible Collar Choke|Defender": {
    "cards": 3,
@@ -240,26 +240,26 @@
   "Invisible Collar Guard Reset|Defender": {
    "cards": 3,
    "clippable": 3,
-   "viable": 2,
+   "viable": 3,
    "micro": 1,
    "clip_rate": 1.0,
-   "pool_rate": 0.6666666666666666
+   "pool_rate": 1.0
   },
   "Invisible Collar Posture Recovery|Defender": {
    "cards": 3,
    "clippable": 3,
-   "viable": 2,
+   "viable": 3,
    "micro": 1,
    "clip_rate": 1.0,
-   "pool_rate": 0.6666666666666666
+   "pool_rate": 1.0
   },
   "Invisible Collar to Chill Dog|Defender": {
    "cards": 3,
    "clippable": 3,
-   "viable": 2,
+   "viable": 3,
    "micro": 1,
    "clip_rate": 1.0,
-   "pool_rate": 0.6666666666666666
+   "pool_rate": 1.0
   },
   "Kimura from Triangle Control|Attacker": {
    "cards": 5,
@@ -272,10 +272,10 @@
   "Leg Weave Escape to Half Guard|Defender": {
    "cards": 3,
    "clippable": 3,
-   "viable": 2,
+   "viable": 3,
    "micro": 1,
    "clip_rate": 1.0,
-   "pool_rate": 0.6666666666666666
+   "pool_rate": 1.0
   },
   "Omoplata from Crackhead Control|Defender": {
    "cards": 3,
@@ -288,10 +288,10 @@
   "Sweep from Leg Weave|Defender": {
    "cards": 3,
    "clippable": 3,
-   "viable": 2,
+   "viable": 3,
    "micro": 1,
    "clip_rate": 1.0,
-   "pool_rate": 0.6666666666666666
+   "pool_rate": 1.0
   },
   "Triangle Choke from Crackhead Control|Defender": {
    "cards": 3,
@@ -304,18 +304,18 @@
   "Z Guard to Carni|Defender": {
    "cards": 3,
    "clippable": 3,
-   "viable": 2,
+   "viable": 3,
    "micro": 1,
    "clip_rate": 1.0,
-   "pool_rate": 0.6666666666666666
+   "pool_rate": 1.0
   },
   "Zombie to New York|Defender": {
    "cards": 3,
    "clippable": 3,
-   "viable": 2,
+   "viable": 3,
    "micro": 1,
    "clip_rate": 1.0,
-   "pool_rate": 0.6666666666666666
+   "pool_rate": 1.0
   }
  }
 }

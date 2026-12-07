@@ -280,7 +280,7 @@
     ],
     "flashcards": [
       {
-        "question": "What does the north-south choke target from side control, and how does bilateral compression work?",
+        "question": "North-south choke from side control: what does it compress, and how?",
         "answer": "The choke targets both carotid arteries simultaneously. The choking arm's bicep compresses the near-side carotid artery while the shoulder and pectoral muscles compress the far-side carotid. This bilateral occlusion cuts blood flow to the brain and produces unconsciousness within 5-10 seconds when applied correctly. The trachea may also experience secondary compression but the primary mechanism is blood choke, not air choke.",
         "safety_critical": true,
         "answer_line": "Bicep+shoulder choke both carotids",
@@ -292,10 +292,11 @@
           "trap": [
             "It's mainly a trachea air choke"
           ]
-        }
+        },
+        "id": "b9c6bae7"
       },
       {
-        "question": "Their near arm frames your hip as you start the north-south choke from side control—what do you do?",
+        "question": "North-south choke, their near arm frames your hip: what do you do?",
         "answer": "You must clear the near-side arm before threading the choking arm. Swim your underhook deeper and use your shoulder pressure to collapse their frame. Alternatively, use your crossface hand to push their wrist above their head or toward their opposite hip. If you thread the choking arm with their arm still in the way, it will block the carotid compression and the choke will not work, turning it into an uncomfortable but ineffective squeeze.",
         "safety_critical": false,
         "answer_line": "Clear the frame before threading",
@@ -307,10 +308,11 @@
           "trap": [
             "Crank down without clearing arm"
           ]
-        }
+        },
+        "id": "15a8dc90"
       },
       {
-        "question": "In this position, how does a clean blood choke differ from a neck crank, and why does it matter?",
+        "question": "North-south choke: what sets a clean choke apart from a neck crank?",
         "answer": "A clean blood choke compresses both carotid arteries with the bicep and shoulder, producing unconsciousness safely with minimal pain. A neck crank occurs when the arm is too shallow (elbow at the chin rather than past it) and twists the cervical spine instead of compressing arteries. Cranks cause significant pain, risk cervical injury, and are unreliable as finishes. In training, always ensure your elbow depth passes beyond the chin to the far side of the neck before applying pressure.",
         "safety_critical": true,
         "answer_line": "Elbow past chin = clean choke",
@@ -322,10 +324,11 @@
           "trap": [
             "Twist harder to force the tap"
           ]
-        }
+        },
+        "id": "b753289c"
       },
       {
-        "question": "Your north-south choke still feels loose after several seconds—what adjustments do you try?",
+        "question": "North-south choke, still loose after seconds: what do you adjust?",
         "answer": "First, walk your hips slightly further toward full north-south to change the shoulder angle. Second, turn your choking-side wrist so your palm faces the ceiling, rotating the radius bone into the carotid more effectively. Third, ensure your sprawl is complete with hips flat on the mat — elevated hips reduce shoulder pressure. If none of these adjustments produce a tighter choke, release and re-establish side control rather than holding a poor position that drains your energy.",
         "safety_critical": false,
         "answer_line": "Turn wrist palm-up, flatten hips",
@@ -337,10 +340,11 @@
           "trap": [
             "Hold position and wait it out"
           ]
-        }
+        },
+        "id": "2a89e633"
       },
       {
-        "question": "Why must you keep chest contact through the whole walk from side control to the choking position?",
+        "question": "North-South Choke: why must your chest stay down while you walk over?",
         "answer": "Chest contact serves two purposes: it prevents the opponent from creating space to insert frames, turn in, or recover guard, and it maintains the pressure that keeps the choking arm threaded deep. If you lift your chest even briefly during the transition, the opponent can bridge to create space, get their near-side arm inside the choke, or shrimp their hips away to recover half guard. The transition and the pressure are inseparable — every step of the walk toward north-south should increase compression, not relieve it.",
         "safety_critical": false,
         "answer_line": "Never lift chest during the walk",
@@ -352,10 +356,11 @@
           "trap": [
             "Rise up to see position clearly"
           ]
-        }
+        },
+        "id": "66e40e7a"
       },
       {
-        "question": "What are the immediate steps you must take when your training partner taps to this choke?",
+        "question": "North-South Choke, your partner taps: what do you do right away?",
         "answer": "Immediately release all arm pressure and remove your shoulder from their neck. Roll off their head and neck area completely to eliminate any residual compression. Allow your partner to recover in a side-lying position with a clear airway. Monitor them for signs of normal consciousness and breathing. Do not move their neck manually — let them move naturally. If they lost consciousness before tapping, alert coaching staff immediately and place them in the recovery position.",
         "safety_critical": true,
         "answer_line": "Release instantly, check breathing",
@@ -367,10 +372,11 @@
           "trap": [
             "Hold a beat to confirm the tap"
           ]
-        }
+        },
+        "id": "813f55aa"
       },
       {
-        "question": "They bridge explosively as you walk toward north-south—how do you keep the choke setup?",
+        "question": "North-south walk, they bridge hard: how do you keep the setup?",
         "answer": "Drop your hips immediately and sprawl hard to absorb the upward force of the bridge. Keep your chest weight heavy on their face and upper chest rather than floating above them. If you maintain direct chest-to-chest contact, the bridge cannot generate enough space to be effective. If they create a momentary gap, backstep your far-side leg quickly to prevent guard recovery and re-settle your weight before continuing the walk. Bridges are most dangerous when they catch you mid-step with your weight shifting.",
         "safety_critical": false,
         "answer_line": "Sprawl heavy, stay chest-to-chest",
@@ -382,10 +388,11 @@
           "trap": [
             "Post up high to avoid the force"
           ]
-        }
+        },
+        "id": "08aa3044"
       },
       {
-        "question": "In competition, what strategic advantage does the slow transition to this choke provide?",
+        "question": "North-south choke, match: what edge does the slow entry give?",
         "answer": "The gradual transition from side control to north-south disguises the submission setup as a positional adjustment. Referees and opponents often do not recognize the choke threat until the arm is already deep and the position is locked. This means the opponent's defensive reactions come late, after the choke is already partially applied. Additionally, the slow grind of the transition is demoralizing and forces the opponent to expend energy defending what feels like pressure passing rather than a submission attack, creating a psychological advantage in longer matches.",
         "safety_critical": false,
         "answer_line": "Hides the setup as position change",
@@ -397,7 +404,8 @@
           "trap": [
             "Announce the choke to intimidate"
           ]
-        }
+        },
+        "id": "0b274561"
       },
       {
         "question": "What grip does your free hand take during the finish and why?",
@@ -415,7 +423,7 @@
         }
       },
       {
-        "question": "How do you recognize the point of no escape for the defender in this choke?",
+        "question": "North-South Choke, top: what shows the point of no escape?",
         "answer": "The point of no escape occurs when your choking arm is threaded past the opponent's chin to the far side of their neck, your shoulder is seated directly on the near-side carotid, and your hips are sprawled flat with legs wide. At this stage, the opponent has no avenue to insert their arm inside the choke, cannot bridge effectively against your sprawled base, and cannot shrimp because your chest weight pins their upper body. Any squeezing from this position produces immediate carotid compression. If all three conditions are met, the finish is a matter of progressive pressure application.",
         "safety_critical": false,
         "answer_line": "Arm past chin, hips sprawled flat",
@@ -427,7 +435,8 @@
           "trap": [
             "Chest lifted, squeezing hard"
           ]
-        }
+        },
+        "id": "83bdf3c4"
       }
     ],
     "clips": [

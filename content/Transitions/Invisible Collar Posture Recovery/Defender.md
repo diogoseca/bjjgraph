@@ -72,7 +72,7 @@ description: "Recognize Invisible Collar Posture Recovery and interrupt its requ
     },
     {
       "@type": "Question",
-      "name": "Against Invisible Collar Posture Recovery, does interrupting one grip guarantee a new position?",
+      "name": "Invisible Collar Posture Recovery: one grip broken, what do you check?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed."

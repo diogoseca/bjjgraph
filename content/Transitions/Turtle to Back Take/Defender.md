@@ -56,7 +56,7 @@ description: "How to defend against Turtle to Back Take in BJJ. Recognition cues
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the correct priority sequence for defending the back take from turtle?",
+      "name": "Turtle: in what order do you defend against their back take?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The priority sequence is: first, prevent seatbelt grip establishment by keeping elbows tight and fighting any arm that threads under your armpit; second, deny hook insertion by maintaining tight hip-to-elbow connection and actively kicking back against hook attempts; third, execute an explosive escape toward guard recovery or standing before the attacker can build additional control layers. This sequence addresses threats in order of severity, as the seatbelt enables everything else the attacker wants to do."
@@ -64,7 +64,7 @@ description: "How to defend against Turtle to Back Take in BJJ. Recognition cues
     },
     {
       "@type": "Question",
-      "name": "They have chest pressure on your turtle but no grips yet. When should you escape?",
+      "name": "Turtle, they have chest pressure but no grips yet: when do you escape?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "This is the highest-percentage escape window because the attacker has only one control layer established. You should explode immediately into either a sit-through, standup, or granby roll before they can secure seatbelt grip. Once the seatbelt is locked, your escape probability drops by approximately half. The transition from chest pressure to seatbelt grip takes only one to two seconds, so this window is extremely brief and must be exploited with immediate decisive action rather than waiting to see what the attacker does next."
@@ -72,7 +72,7 @@ description: "How to defend against Turtle to Back Take in BJJ. Recognition cues
     },
     {
       "@type": "Question",
-      "name": "How should you determine whether to attempt a sit-through versus a standup escape from turtle?",
+      "name": "Turtle: what weight cue tells you to sit through instead of stand up?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The decision depends on the attacker's weight distribution and control depth. Choose sit-through when the attacker's weight is forward on your shoulders and they have seatbelt or partial control, because their forward commitment makes it difficult to follow lateral rotation. Choose standup when the attacker's weight is light or high with minimal grip control, because you can drive through the standup before they can establish hooks. If the attacker has deep hooks and seatbelt already established, neither is ideal and you should focus on hand fighting the seatbelt first before committing to an escape direction."
@@ -80,7 +80,7 @@ description: "How to defend against Turtle to Back Take in BJJ. Recognition cues
     },
     {
       "@type": "Question",
-      "name": "Why is it critical to escape toward the attacker's choking arm side rather than away from it?",
+      "name": "Turtle, they threaten a choke: which side do you escape toward?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Escaping toward the choking arm side accomplishes two things simultaneously: it neutralizes the most dangerous submission threat by moving your neck away from the choking arm's reach, and it forces the attacker's underhook arm to bear the load of maintaining control at an awkward angle. Moving away from the choking arm exposes your neck further and allows the attacker to deepen their seatbelt as you rotate into the choke. The directional choice is the difference between escaping into a neutral guard position and escaping into a worse submission predicament."
@@ -88,7 +88,7 @@ description: "How to defend against Turtle to Back Take in BJJ. Recognition cues
     },
     {
       "@type": "Question",
-      "name": "They have one hook in and are working for the second. What is your best defensive action?",
+      "name": "Turtle, they have one hook in and want the second: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "With one hook already set, your window for easy escape has narrowed significantly. Focus on preventing the second hook by pressing your elbow tight against your hip on the threatened side, trapping the attacker's leg between your elbow and hip. Simultaneously, begin working to clear the established hook by extending your trapped leg and using your same-side hand to push their heel out. If you can clear the first hook before the second is set, immediately explode into a sit-through toward the cleared side. The critical principle is that one hook is recoverable but two hooks plus seatbelt is extremely difficult to escape."

@@ -50,7 +50,7 @@ description: "Learn to counter the Straighten Leg Defense when attacking from El
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest recognition cue that the top player is attempting the Straighten Leg Defense?",
+      "name": "Electric Chair, they start to straighten leg: what do you feel first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is feeling the top player's glutes and hip extensors engage on the trapped leg side, creating a stiffening resistance through your lockdown hooks that was not present before. This occurs before visible leg straightening and is primarily a tactile sensation through your ankle hooks and lockdown grip. The top player's forward weight shift and widened base of their free leg confirm the defense is being initiated."
@@ -58,7 +58,7 @@ description: "Learn to counter the Straighten Leg Defense when attacking from El
     },
     {
       "@type": "Question",
-      "name": "Your lockdown is failing against their straighten defense: what are your best transitions?",
+      "name": "Electric Chair, lockdown failing: what are your best transitions?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When the lockdown is failing, your primary options are: convert to Old School sweep using the top player's forward pressure as directional momentum, release one hook and insert a crab ride hook for Truck entry, or use the underhook to dive underneath for Deep Half Guard entry. The worst option is continuing to fight a failing lockdown, as this wastes energy and gives the top player time to consolidate. Choose based on the top player's weight distribution—heavy forward pressure favors the sweep, neutral positioning favors the Truck transition."
@@ -66,7 +66,7 @@ description: "Learn to counter the Straighten Leg Defense when attacking from El
     },
     {
       "@type": "Question",
-      "name": "How does their crossface affect keeping the Electric Chair against the straighten defense?",
+      "name": "Electric Chair bottom, they crossface: how does it affect your angle?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Strong crossface pressure prevents you from achieving the perpendicular angle needed for maximum Electric Chair splitting effectiveness. It limits your ability to extend your hips fully and create the splitting action because your upper body is being driven flat to the mat, reducing your mechanical advantage. To counter the crossface, use your underhook to pull yourself toward their far hip, creating the attack angle despite their pressure. If the crossface is too strong to overcome, transition to Deep Half by diving underneath rather than fighting for the angle."

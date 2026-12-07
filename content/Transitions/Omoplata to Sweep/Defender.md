@@ -56,7 +56,7 @@ description: "How to defend against Omoplata to Sweep in BJJ. Recognition cues, 
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Caught in omoplata, what is your most important action as you feel the sweep starting?",
+      "name": "Omoplata defense, sweep starting: what is your most important action?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The most important action is posting your free hand wide and far from your centerline on the opposite side of the trapped arm. This creates a wide base that geometrically resists the rotational force of the sweep. Without this post, even a technically imperfect sweep will succeed because you have no structural resistance to the rotational momentum. The post must be established before the attacker controls your free arm."
@@ -64,7 +64,7 @@ description: "How to defend against Omoplata to Sweep in BJJ. Recognition cues, 
     },
     {
       "@type": "Question",
-      "name": "Why does rolling forward to escape the omoplata make you more vulnerable to the sweep?",
+      "name": "Omoplata defense: why does rolling forward help their sweep?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Rolling forward provides exactly the rotational momentum the attacker needs to complete the sweep. The forward roll shifts your weight past the tipping point where your base can resist the sweep, and the attacker simply follows your momentum to end up in mount. This is the most common beginner error because the forward roll feels like an escape from the shoulder pressure, but it trades a submission threat for a complete positional reversal. Instead, drive weight backward toward the attacker's hips."
@@ -80,7 +80,7 @@ description: "How to defend against Omoplata to Sweep in BJJ. Recognition cues, 
     },
     {
       "@type": "Question",
-      "name": "They grip your free wrist and elevate their hips from omoplata: what is your immediate response?",
+      "name": "Omoplata, they grip your free wrist and lift their hips: what first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately strip the wrist grip by rotating your hand toward your thumb, which is the weakest point of any grip. Simultaneously drive your weight backward and lower your hips to deny their hip elevation. If you cannot strip the grip within one to two seconds, abandon wrist recovery and post your elbow wide as a secondary base structure while working to sit back toward the attacker's hips. Speed of grip-stripping response is critical because once the attacker has your free arm controlled and their hips elevated, the sweep becomes extremely difficult to stop."
@@ -88,7 +88,7 @@ description: "How to defend against Omoplata to Sweep in BJJ. Recognition cues, 
     },
     {
       "@type": "Question",
-      "name": "What defensive position should you adopt if the sweep is already past the point of no return?",
+      "name": "Omoplata, the sweep can't be stopped: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "If the sweep is fully committed and cannot be stopped, immediately focus on damage mitigation rather than sweep prevention. As you are being rolled, work to extract your trapped arm during the transition when leg control momentarily loosens. If possible, step your far leg over the attacker's head mid-roll to reverse the position. If neither option works, prepare for mount defense by getting your elbows tight to your body, establishing frames at the hip line, and beginning hip escape mechanics immediately upon landing to prevent the attacker from settling into a consolidated mount."

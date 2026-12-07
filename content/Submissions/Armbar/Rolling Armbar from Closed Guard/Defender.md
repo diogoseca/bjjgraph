@@ -56,7 +56,7 @@ description: "How to defend against Rolling Armbar in BJJ. Recognition, escape p
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest cue that a rolling armbar is being set up, and how do you respond?",
+      "name": "Rolling Armbar defense: what cue shows it coming, and what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is feeling a two-on-one grip being established on your arm, with the attacker controlling both your wrist and above your elbow simultaneously. Your immediate response must be to retract your elbow tight to your hip and circle your arm out of their control before they can pull it across their centerline. Every second of delay after this grip is established makes the defense exponentially harder, as the attacker only needs the arm isolated and an angle to initiate the roll."
@@ -64,7 +64,7 @@ description: "How to defend against Rolling Armbar in BJJ. Recognition, escape p
     },
     {
       "@type": "Question",
-      "name": "Why is a hitchhiker escape dangerous once the rolling armbar has your arm near full extension?",
+      "name": "Rolling Armbar, arm nearly straight: what replaces the hitchhiker?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When the arm is near full extension, rotating your thumb away and turning belly-down can cause the elbow joint to hyperextend further during the rotation, potentially tearing the UCL or LCL ligaments or causing dislocation. The hitchhiker escape relies on creating slack in the arm by rotating before significant extension pressure is applied. If pressure is already substantial, the safest option is to tap immediately rather than risk a catastrophic joint injury from a late escape attempt. The ego cost of tapping is always less than the physical cost of a torn ligament."
@@ -72,7 +72,7 @@ description: "How to defend against Rolling Armbar in BJJ. Recognition, escape p
     },
     {
       "@type": "Question",
-      "name": "They finished the roll and are setting the finish — what mechanics stop the rolling armbar?",
+      "name": "Rolling Armbar, roll done: what do you do with your arm?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Keep your elbow bent at maximum flexion and pull your hand toward your own chest or shoulder, creating a defensive frame that resists extension. Simultaneously, turn your body toward the attacker and attempt to get your trapped elbow to the mat on the attacker's hip side, which removes the angle needed for hyperextension. Pinch your knees together toward the attacker and attempt to stack forward to compress their finishing structure. The combination of bent arm, body rotation toward attacker, and forward pressure can neutralize the finishing mechanics long enough to work an escape."
@@ -80,7 +80,7 @@ description: "How to defend against Rolling Armbar in BJJ. Recognition, escape p
     },
     {
       "@type": "Question",
-      "name": "How should you adjust your guard passing against an opponent who hunts rolling armbars?",
+      "name": "Passing against rolling armbars, top: how should you adjust your arms?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Maintain disciplined elbow position throughout all passing sequences, never allowing a single arm to extend away from your body or across the attacker's centerline. Favor passing strategies that keep both hands connected to your opponent's body rather than posting on the mat. When in closed guard, keep your elbows pinched tight to your ribs and address any two-on-one grip attempts instantly. Stand to break guard rather than staying on your knees where the rolling angle is easier to create. When you feel your posture being broken, prioritize posture recovery over continuing your pass attempt."
@@ -88,7 +88,7 @@ description: "How to defend against Rolling Armbar in BJJ. Recognition, escape p
     },
     {
       "@type": "Question",
-      "name": "How does defending a rolling armbar during the roll differ from defending after the roll?",
+      "name": "Rolling Armbar, defending: what do you do during the roll itself?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "During the rolling phase, your primary defense is following the rotation by turning your body with the roll while keeping your arm bent and tight, which can land you in top position as the roll completes. After the roll is completed and the attacker has established the finishing position with legs crossed and hips against your shoulder, the defensive options narrow significantly to hitchhiker escape, stacking, or clasping your hands together to prevent extension. The rolling phase offers higher-percentage defensive options with better positional outcomes, while post-roll defenses are last-resort measures with higher injury risk if timed incorrectly."

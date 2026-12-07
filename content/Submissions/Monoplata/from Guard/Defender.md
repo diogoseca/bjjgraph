@@ -56,7 +56,7 @@ description: "How to defend against Monoplata from Guard in BJJ. Recognition, es
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest and highest-percentage moment to defend the monoplata from guard?",
+      "name": "Monoplata, defending: what is the earliest defense that works best?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest and highest-percentage defense occurs during the arm isolation phase, before the attacker begins threading their legs into the figure-four configuration. The moment you feel your arm being pulled past the attacker's hip line through an overhook or wrist control, you must immediately retract your elbow to your ribs and recover posture. At this stage, the defense requires only arm retraction and posture recovery. Every subsequent phase reduces your escape options and increases injury risk."
@@ -64,7 +64,7 @@ description: "How to defend against Monoplata from Guard in BJJ. Recognition, es
     },
     {
       "@type": "Question",
-      "name": "Why is explosive escape from a fully locked monoplata extremely dangerous for your shoulder?",
+      "name": "Fully locked Monoplata: why does exploding out hurt your shoulder?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When the figure-four is fully locked and the attacker has achieved perpendicular angle, your shoulder is in a mechanically compromised position where the joint capsule, rotator cuff, and labrum are all under rotational stress. An explosive escape attempt generates sudden force against this locked position, which can cause immediate shoulder dislocation, rotator cuff tears, or labrum damage. These injuries often require surgical repair and 6-12 months of recovery. The correct response to a fully locked monoplata is to tap immediately."
@@ -72,7 +72,7 @@ description: "How to defend against Monoplata from Guard in BJJ. Recognition, es
     },
     {
       "@type": "Question",
-      "name": "How do you distinguish a monoplata setup from a standard omoplata during live rolling?",
+      "name": "Monoplata vs omoplata: which way does the leg thread past your arm?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The key distinguishing feature is the direction of leg threading. In a standard omoplata, the attacker swings their leg over your shoulder and back, using both legs to control your arm from the outside. In a monoplata, one leg threads underneath your trapped arm while the other locks on top in a figure-four configuration, trapping the arm between both legs. You will feel the leg going under your arm rather than over your back, and the attacker's hips will angle perpendicular rather than rotating to face your back. Recognizing this difference is critical because the defensive responses differ significantly."
@@ -80,7 +80,7 @@ description: "How to defend against Monoplata from Guard in BJJ. Recognition, es
     },
     {
       "@type": "Question",
-      "name": "As the attacker threads their leg for the monoplata, what should you do with your body position?",
+      "name": "Monoplata, they thread their leg: what do you do with your body?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Drive your weight forward into the attacker by stacking your chest onto their guard while simultaneously pulling your trapped elbow tight to your ribs. This forward pressure collapses the space they need to complete the leg threading and prevents them from achieving the perpendicular body angle that powers the submission. Additionally, use your free hand to push on their hip or thigh on the side they are angling toward, disrupting their ability to create the rotation needed for the figure-four. The combination of stacking pressure and arm retraction addresses both the limb isolation and the positional angle simultaneously."
@@ -88,7 +88,7 @@ description: "How to defend against Monoplata from Guard in BJJ. Recognition, es
     },
     {
       "@type": "Question",
-      "name": "Why is the forward roll escape riskier from a monoplata than from a standard omoplata?",
+      "name": "Monoplata, defending: why is a forward roll riskier than in omoplata?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "In a standard omoplata, the forward roll relieves shoulder pressure because the attacker's legs are positioned on the outside of your arm and the rolling motion rotates your shoulder back toward neutral. In the monoplata, the figure-four configuration traps your arm between the attacker's legs, so a forward roll can actually increase rotational torque on the shoulder if the attacker maintains the figure-four through the roll. The attacker can follow the roll while keeping the leg lock intact, arriving in a top position with the submission still applied. This makes the forward roll a last-resort option that should only be attempted when the attacker's free leg has not yet blocked your far hip."

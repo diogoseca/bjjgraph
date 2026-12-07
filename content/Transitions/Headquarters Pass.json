@@ -224,7 +224,7 @@
     ],
     "flashcards": [
       {
-        "question": "Which control point must be maintained throughout the whole headquarters passing sequence?",
+        "question": "Headquarters Pass: which control point do you keep the whole way?",
         "answer": "The crossface or shoulder pressure across the opponent's face/chest is the primary control point. This prevents the opponent from sitting up, creating frames, or establishing defensive posture. Without constant upper body control, the opponent can recover guard or create sweeping opportunities regardless of leg positioning.",
         "answer_line": "Crossface pressure on face/chest",
         "distractors": {
@@ -235,10 +235,11 @@
           "trap": [
             "Stand upright for space"
           ]
-        }
+        },
+        "id": "5a6deb0a"
       },
       {
-        "question": "Why must the far leg be cleared before attempting to extract the trapped leg?",
+        "question": "Headquarters Pass: what do you do before extracting your trapped leg?",
         "answer": "Clearing the far leg first prevents the opponent from re-establishing a knee shield or recovering full guard during your extraction. If you attempt to extract your trapped leg while the opponent's far leg is still active, they can use that leg to create frames, block your movement, or immediately recover half guard position. Proper sequencing ensures minimal risk of re-guard.",
         "answer_line": "Clear far leg first",
         "distractors": {
@@ -249,7 +250,8 @@
           "trap": [
             "Ignore far leg entirely"
           ]
-        }
+        },
+        "id": "64a277f3"
       },
       {
         "question": "From headquarters, they get a strong underhook. How do you respond?",
@@ -266,7 +268,7 @@
         }
       },
       {
-        "question": "What is the key difference between headquarters position and standard half guard top position?",
+        "question": "Headquarters vs standard Half Guard top: what sets them apart?",
         "answer": "Headquarters position is a specific controlling position within half guard top where the passer has established crossface control, near leg control, and has positioned their free leg in a headquarters stance (knee up, shin potentially blocking). Standard half guard top can be any position where you are on top in half guard, but headquarters is a specific, more controlled platform that neutralizes most half guard attacks and sets up high-percentage passing sequences.",
         "answer_line": "Crossface, leg control, posted knee",
         "distractors": {
@@ -277,10 +279,11 @@
           "trap": [
             "Loose grip, both legs free"
           ]
-        }
+        },
+        "id": "94b15e97"
       },
       {
-        "question": "What are the most common mistakes that cause headquarters passes to fail?",
+        "question": "Headquarters Pass: what is the most common reason it fails?",
         "answer": "The most common mistakes include: losing crossface pressure which allows opponent to create frames or sit up; standing too upright which reduces control and allows guard recovery; attempting to extract the trapped leg before clearing the far leg; leaving space at the hips during transition which enables re-guard; and rushing the position without establishing proper controls. Each of these errors gives the opponent opportunities to defend, retain guard, or even sweep.",
         "answer_line": "Losing crossface pressure",
         "distractors": {
@@ -291,10 +294,11 @@
           "trap": [
             "Rushing to finish quickly"
           ]
-        }
+        },
+        "id": "6967c4e1"
       },
       {
-        "question": "How should your weight distribution change through the headquarters pass, and why?",
+        "question": "Headquarters Pass: where should your weight stay throughout?",
         "answer": "Weight distribution should remain primarily forward throughout the sequence, with your chest pressure on the opponent's torso. During leg extraction, there may be a momentary shift, but you must immediately return pressure forward as you transition to side control. This constant forward pressure prevents the opponent from sitting up, creating space, or establishing defensive frames. If you shift your weight backward or upward during any phase, you give the opponent the space they need to recover guard or initiate defensive tactics.",
         "answer_line": "Stay forward, chest pressure",
         "distractors": {
@@ -305,10 +309,11 @@
           "trap": [
             "Sit back to load hips"
           ]
-        }
+        },
+        "id": "fddea159"
       },
       {
-        "question": "What is the optimal timing window for initiating the leg extraction phase of the headquarters pass?",
+        "question": "Headquarters Pass: when do you start the leg extraction?",
         "answer": "The optimal timing window is immediately after you have cleared and controlled the opponent's far leg and while their hips are still pinned flat from your crossface and shoulder pressure. If they have just exhausted an escape attempt such as a failed underhook or hip escape, their defensive structure will be momentarily weakened. Extract during this recovery window rather than when they are actively framing or creating movement, as their defensive capacity is at its lowest point.",
         "answer_line": "Right after far leg is cleared",
         "distractors": {
@@ -319,10 +324,11 @@
           "trap": [
             "While they actively frame"
           ]
-        }
+        },
+        "id": "b0a30d7d"
       },
       {
-        "question": "From headquarters, they pant-grip your trapped ankle and block extraction. What do you do?",
+        "question": "Headquarters, they pant-grip your trapped ankle: what do you do?",
         "answer": "Strip the grip by using your free hand to peel their fingers from the fabric while maintaining crossface with your shoulder and head pressure alone. If the grip is too strong to strip directly, switch to the knee slice variation by driving your trapped knee across their thighs rather than pulling it backward. The knee slice angle changes the vector of extraction and makes their ankle grip ineffective because you are moving laterally through their guard rather than pulling away from their grip direction.",
         "answer_line": "Strip grip or knee-slice through",
         "distractors": {
@@ -333,10 +339,11 @@
           "trap": [
             "Yank leg free forcefully"
           ]
-        }
+        },
+        "id": "9b96ac05"
       },
       {
-        "question": "What grips does the standard headquarters pass need versus the underhook variation?",
+        "question": "Headquarters Pass: what grips does the standard version need?",
         "answer": "The standard headquarters pass requires a crossface grip where your far arm reaches across the opponent's face or neck and controls their far shoulder, while your near hand controls their bottom knee or thigh. The underhook variation replaces the crossface with a deep underhook on the opponent's far side, scooping under their armpit and gripping the shoulder or lat. The near hand still controls the bottom leg. The underhook variation sacrifices some head control for the ability to lift and turn the opponent, which facilitates leg extraction.",
         "answer_line": "Crossface arm, near hand on knee",
         "distractors": {
@@ -347,10 +354,11 @@
           "trap": [
             "Drop head control entirely"
           ]
-        }
+        },
+        "id": "184e5a21"
       },
       {
-        "question": "What is the primary direction of force application during the leg extraction phase?",
+        "question": "Headquarters Pass: in what direction do you pull to extract the leg?",
         "answer": "The primary force direction during extraction is a diagonal pull combining backward hip movement with a slight lateral angle away from the opponent's guard retention side. Your knee should thread through the gap created by the cleared far leg, moving in a direction roughly 45 degrees between straight back and laterally away from the opponent. Pulling straight back alone allows them to follow your hips and re-close the guard. The lateral component creates an angle their legs cannot track, making the extraction decisive and preventing immediate re-guard.",
         "answer_line": "Diagonal pull, 45-degree angle",
         "distractors": {
@@ -361,10 +369,11 @@
           "trap": [
             "Push knee straight forward"
           ]
-        }
+        },
+        "id": "cc6ae238"
       },
       {
-        "question": "From headquarters, they turn away toward turtle. How do you capitalize?",
+        "question": "Headquarters top, they turn toward turtle: what do you do?",
         "answer": "When the opponent turns away, maintain your crossface pressure and follow their rotation by transitioning your chest pressure to their back rather than fighting to keep them flat. As they expose their back, slide your near knee across their hip line to establish a back control hook. Use your crossface arm to secure a seatbelt grip around their torso. Their attempt to turtle has actually given you a more dominant position than side control. Do not try to flatten them back out, as this wastes the positional gift they have given you by turning.",
         "answer_line": "Follow turn, take the back",
         "distractors": {
@@ -375,10 +384,11 @@
           "trap": [
             "Force them flat again"
           ]
-        }
+        },
+        "id": "9a66279b"
       },
       {
-        "question": "Your headquarters pass stalls and they recover knee shield. What chain sequence do you use?",
+        "question": "Headquarters, they recover knee shield: what do you do next?",
         "answer": "When the opponent recovers knee shield, do not force the same pass again. Instead, use the knee shield as a fulcrum by gripping below their knee and collapsing their shield inward with a smash pass motion, or switch to a long step variation by stepping your free leg completely over their far leg to attack from the opposite angle. You can also threaten a kimura grip on their bottom arm to force them to address the submission threat, which often breaks their knee shield structure as they redirect their defensive attention. The key principle is never repeating a failed passing angle - always chain to a different vector.",
         "answer_line": "Switch angle, don't repeat pass",
         "distractors": {
@@ -389,7 +399,8 @@
           "trap": [
             "Repeat identical pass attempt"
           ]
-        }
+        },
+        "id": "db0f0b6e"
       }
     ],
     "safety_considerations": "The headquarters pass is generally a safe technique for both practitioners when executed with proper control. The passer should be mindful of maintaining shoulder pressure without driving their shoulder point directly into the opponent's face or throat, which can cause discomfort or injury. When extracting the trapped leg, avoid explosive or jerking motions that could strain your own knee or the opponent's leg if they are holding tight grips. During training, both partners should communicate if grips or pressure become uncomfortable. The bottom player should tap if they feel their neck is being cranked or if they experience any joint discomfort from leg entanglement. Practice this technique progressively with cooperative partners before attempting it at full intensity to develop proper mechanics and avoid injury during the learning phase.",

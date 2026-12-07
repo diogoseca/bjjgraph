@@ -477,7 +477,7 @@
     ],
     "flashcards": [
       {
-        "question": "What body position change in your opponent most reliably signals an incoming takedown attempt?",
+        "question": "Takedown defense: what body change in them best signals a shot?",
         "answer": "The most reliable signal is a sudden bend in the knees combined with a forward torso lean where the opponent's head drops below their normal posture line. This level change is biomechanically necessary before any penetration step and provides a brief warning window. Secondary signals include grip releases, sudden weight shifts to the balls of the feet, and the opponent's eyes tracking your hips or legs rather than maintaining their normal chest-level focus during the grip exchange.",
         "answer_line": "Knees bend, head drops low",
         "distractors": {
@@ -488,10 +488,11 @@
           "trap": [
             "Opponent stands taller, relaxed"
           ]
-        }
+        },
+        "id": "89582983"
       },
       {
-        "question": "What mechanically separates an effective sprawl from simply dropping your weight?",
+        "question": "Sprawl: what sets it apart from simply dropping your weight?",
         "answer": "An effective sprawl involves driving the hips backward and downward while keeping the chest heavy and forward on the attacker's upper back. Simply dropping weight straight down lands your hips on top of the attacker's head or shoulders, which does not stop their forward drive and may actually assist their penetration by loading them but not removing your legs. The backward hip drive removes your legs from the attacker's reach while the forward chest pressure pins them flat to the mat. The sprawl is a directional movement, not a collapse.",
         "answer_line": "Hips back, chest heavy forward",
         "distractors": {
@@ -502,10 +503,11 @@
           "trap": [
             "Drop weight straight down on them"
           ]
-        }
+        },
+        "id": "766a5167"
       },
       {
-        "question": "They have a single leg on your lead leg. What immediate action stops the finish?",
+        "question": "Single Leg on your lead leg: what immediate action stops the finish?",
         "answer": "Immediately whizzer the near arm by driving your overhook deep over their arm and lock your hand to your hip. Simultaneously drive your crossface forearm across their jaw to turn their head away from the trapped leg. Hop your free foot backward while pushing your trapped leg's hip forward and down to create downward pressure that makes elevation extremely difficult. If they persist, execute a limp leg by bending the trapped knee sharply and pulling your foot through their grip opening.",
         "answer_line": "Whizzer, crossface, hop back",
         "distractors": {
@@ -516,10 +518,11 @@
           "trap": [
             "Push forward into their grip"
           ]
-        }
+        },
+        "id": "6f7ae18d"
       },
       {
-        "question": "How should you adjust your standing defensive stance against a strong takedown artist?",
+        "question": "Standing defense against a shooter: how do you adjust your stance?",
         "answer": "Lower your center of gravity by increasing knee bend to approximately 25-30 degrees from your normal stance. Widen your stance slightly and stagger your feet with the weaker leg forward as a sacrificial target. Keep your hips back with weight distributed toward your heels to enable instant sprawl reaction. Maintain active collar tie or bicep control to create a frame barrier between your opponent's head and your legs. Consider proactive strategies like pulling guard early to eliminate the takedown threat entirely if your guard game is significantly stronger than your wrestling.",
         "answer_line": "Lower stance, weight on heels",
         "distractors": {
@@ -530,10 +533,11 @@
           "trap": [
             "Weight forward on your toes"
           ]
-        }
+        },
+        "id": "0207e434"
       },
       {
-        "question": "When is pulling guard a better defensive option than sprawling against a takedown?",
+        "question": "Takedown defense: when is pulling guard better than sprawling?",
         "answer": "Pulling guard is preferable when you have missed the initial sprawl timing and the attacker has already established deep penetration with inside control around your legs. At this point, a late sprawl is unlikely to succeed and will result in being taken down directly to side control. By sitting to guard before the attacker completes the finish, you establish closed guard control and deny them the passing position they would achieve with the completed takedown. Guard pulling is also strategic when your opponent's top game is demonstrably weaker than their takedown ability.",
         "answer_line": "After missing sprawl, deep control",
         "distractors": {
@@ -544,7 +548,8 @@
           "trap": [
             "Never pull guard, always sprawl"
           ]
-        }
+        },
+        "id": "af0aee80"
       }
     ],
     "training_progressions": [

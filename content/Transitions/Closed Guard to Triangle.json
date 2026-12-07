@@ -244,7 +244,7 @@
     ],
     "flashcards": [
       {
-        "question": "Why is creating an angle with your hips essential for a successful triangle from closed guard?",
+        "question": "Closed Guard Triangle: what does angling your hips do to your leg?",
         "answer": "Creating an angle positions your thigh and calf bone perpendicular to the opponent's neck, allowing them to compress the carotid arteries effectively. Without this angle, the choke relies only on forward pressure which is easily defended by posturing. The angle also prevents the opponent from simply pulling straight back to escape, as your body position blocks their escape path and creates a tighter mechanical lock.",
         "answer_line": "Angle aligns leg on carotids",
         "distractors": {
@@ -255,10 +255,11 @@
           "trap": [
             "Square up and squeeze harder"
           ]
-        }
+        },
+        "id": "5579f14b"
       },
       {
-        "question": "When is the optimal moment to throw your leg over the shoulder for the triangle?",
+        "question": "Closed Guard Triangle: when do you throw your leg over the shoulder?",
         "answer": "The optimal timing window is immediately after you have confirmed arm isolation across the centerline and completed your hip escape to create the angle. The leg throw must happen while your collar or head grip is still actively pulling the opponent's posture down—if you wait too long, they may recover posture, and if you throw too early before the angle is established, the triangle will be loose. The moment the opponent's shoulder dips forward under your grip pressure is the highest-percentage window.",
         "answer_line": "Right after arm isolation + angle",
         "distractors": {
@@ -269,10 +270,11 @@
           "trap": [
             "Throw leg before securing angle"
           ]
-        }
+        },
+        "id": "d424f6c4"
       },
       {
-        "question": "They post a free hand as you open guard for the triangle: how do you adjust your entry?",
+        "question": "Triangle, they post a free hand as you open guard: how do you adjust?",
         "answer": "When the opponent posts a hand on the mat, they create an additional base point that makes the arm isolation harder but also exposes that posting arm. Use your foot on their hip to bump them laterally toward the posting arm, collapsing their base. Alternatively, switch your target to the posting arm—push it across their centerline with your grip hand while using the foot on hip to create the angle. The posting hand is committed to the mat, making it easier to redirect across their body for the triangle entry.",
         "answer_line": "Bump hips toward posting arm",
         "distractors": {
@@ -283,10 +285,11 @@
           "trap": [
             "Release guard to chase the hand"
           ]
-        }
+        },
+        "id": "2e29428e"
       },
       {
-        "question": "What grip configurations from closed guard best facilitate the transition to triangle?",
+        "question": "Closed Guard to Triangle: which grips set up the entry best?",
         "answer": "The most effective grip combinations include: collar and sleeve grip (controlling posture while isolating the arm), double sleeve grips (allowing manipulation of arm positioning across centerline), and overhook with wrist control (creating immediate arm isolation). The collar and sleeve combination is most versatile as it provides posture control while setting up the arm isolation necessary for triangle entry. In no-gi, a collar tie with wrist control provides similar mechanics.",
         "answer_line": "Collar and sleeve grip",
         "distractors": {
@@ -297,10 +300,11 @@
           "trap": [
             "Both wrists, no collar control"
           ]
-        }
+        },
+        "id": "9adaae93"
       },
       {
-        "question": "What must be in place before you open your closed guard for the triangle?",
+        "question": "Closed Guard Triangle: what must be set before you open your guard?",
         "answer": "Before opening the guard, you must have confirmed: broken posture with the opponent's head and shoulders pulled forward, secure grip on at least one sleeve or wrist with that arm controllable across centerline, your hips are already beginning to shift for the angle rather than remaining square, and the opponent's free arm is not positioned to create an immediate base or counter. Opening the guard without these conditions typically results in the opponent recovering posture and either defending or passing.",
         "answer_line": "Posture broken, arm controlled",
         "distractors": {
@@ -311,10 +315,11 @@
           "trap": [
             "Open guard the moment you grip"
           ]
-        }
+        },
+        "id": "2b2df33a"
       },
       {
-        "question": "How should you adjust your triangle if the opponent successfully stands up and begins to stack you?",
+        "question": "Triangle, they stand and start to stack you: what do you do?",
         "answer": "When the opponent stands and stacks, maintain your triangle lock and use your hands to control their hips or belt to prevent them from driving forward. Shoulder walk backward to create more space and prevent compression on your neck. If their hips come forward, transition to omoplata by releasing the locking leg and swinging it over their back. If they keep their hips back while standing, extend the trapped arm for an armbar. The critical principle is to never release the triangle lock during their stand-up—their elevation actually assists your hip elevation for a tighter finish if you maintain the configuration.",
         "answer_line": "Hold lock, walk shoulders back",
         "distractors": {
@@ -325,10 +330,11 @@
           "trap": [
             "Let go and re-guard immediately"
           ]
-        }
+        },
+        "id": "c1d1ab5d"
       },
       {
-        "question": "What is the most critical hip movement failure point that prevents successful triangle completion?",
+        "question": "Triangle: which hip mistake most often stops you finishing the choke?",
         "answer": "The most critical failure point is attempting to lock the triangle while your hips remain square to the opponent rather than angled approximately 45 degrees. When hips stay square, the triangle geometry creates only frontal pressure on the trachea rather than lateral compression on the carotid arteries. The hip escape must generate enough angle that your choking leg's knee points toward the opponent's trapped shoulder. Without this angle, even a perfectly locked triangle produces minimal arterial compression and the opponent can defend indefinitely.",
         "answer_line": "Hips square instead of 45°",
         "distractors": {
@@ -339,10 +345,11 @@
           "trap": [
             "Squeeze harder with square hips"
           ]
-        }
+        },
+        "id": "f2377df1"
       },
       {
-        "question": "They defend the triangle with both elbows clamped tight: what attacks open up?",
+        "question": "Triangle, both their elbows clamped tight: which attacks open up?",
         "answer": "When the opponent clamps both elbows tight, direct arm isolation becomes difficult, but several chain attacks open. First, climb to high guard by walking your legs up their back, then use both hands on their head to break posture deeply—from high guard, the leg throw over the shoulder bypasses elbow defense entirely. Second, threaten the hip bump sweep, which forces them to post a hand and breaks the tight elbow defense. Third, secure an overhook on one side, which bypasses the elbow clamp and allows you to enter the triangle from the overhook position. The tight elbow defense solves one problem but creates vulnerabilities to all three alternatives.",
         "answer_line": "High guard, overhook, hip bump",
         "distractors": {
@@ -353,10 +360,11 @@
           "trap": [
             "Force the choke through elbows"
           ]
-        }
+        },
+        "id": "629607ca"
       },
       {
-        "question": "What force direction should your legs make in the triangle, and why isn't it just squeezing?",
+        "question": "Triangle: what force direction do your legs make to finish?",
         "answer": "The legs should generate force in two simultaneous vectors: the choking leg pulls downward across the back of the neck while the locking leg pushes upward into the choking leg's hamstring, creating a scissoring action. This differs from simple squeezing because a pure bilateral squeeze compresses the trachea without efficiently targeting the carotid arteries. The scissoring vector, combined with the 45-degree hip angle, directs compression specifically against the lateral neck where the carotid arteries are most superficial. Pulling your shin downward with your hands amplifies this directional force.",
         "answer_line": "Scissor: leg down, leg up",
         "distractors": {
@@ -367,10 +375,11 @@
           "trap": [
             "Pull head down, ignore legs"
           ]
-        }
+        },
+        "id": "d7ddf053"
       },
       {
-        "question": "Why lock the triangle ankle behind the knee instead of other leg configurations?",
+        "question": "Triangle: why lock your ankle behind the knee?",
         "answer": "The ankle-behind-knee figure-four lock creates a self-tightening mechanism where pulling on the shin increases pressure exponentially through the entire kinetic chain. This configuration distributes force across a wider area of the opponent's neck, making it harder for them to create space. The locked position prevents the opponent from simply pushing your legs apart, as the structural integrity of the lock becomes stronger under pressure. Alternative configurations such as ankle-on-ankle or crossing at the shins lack this mechanical advantage and can be broken more easily through posturing or hand fighting.",
         "answer_line": "Figure-four self-tightens",
         "distractors": {
@@ -381,7 +390,8 @@
           "trap": [
             "Cross feet loosely for mobility"
           ]
-        }
+        },
+        "id": "dcea3ef9"
       }
     ],
     "safety_considerations": "When training triangle setups from closed guard, practitioners must be mindful of neck and spine safety for both participants. The person applying the triangle should never crank or jerk the opponent's head violently, as this can cause cervical spine injuries. Apply pressure gradually and release immediately upon tap signal. For the defender, avoid explosive stacking movements that could injure your training partner's neck or spine—controlled movement is essential. When practicing entries, beginners should focus on position rather than finishing pressure until proper mechanics are established. Partners should communicate clearly about pressure levels and tap early when learning the position. Instructors should emphasize that the triangle choke targets the carotid arteries, not the trachea, and should be applied with control rather than force. Never practice triangles on training partners with known neck injuries without explicit clearance from medical professionals.",

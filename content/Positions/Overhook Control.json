@@ -102,7 +102,7 @@
     ],
     "flashcards": [
       {
-        "question": "You have a top overhook and they rip the trapped arm backward - what adjustment do you make?",
+        "question": "Overhook, they rip the trapped arm back: what do you switch to?",
         "answer": "When opponent pulls back, immediately transition to a Kimura grip by releasing your hand grip and securing the figure-four on their wrist. Their backward pulling motion actually assists your Kimura entry by bending their arm into the proper position. Do not fight their pull with strength - use it to enter the submission. If they manage to create distance, follow by transitioning to an arm drag to take their back.",
         "answer_line": "Transition to Kimura grip",
         "distractors": {
@@ -113,10 +113,11 @@
           "trap": [
             "Let go and reset guard"
           ]
-        }
+        },
+        "id": "c326e97a"
       },
       {
-        "question": "Which three connection points maintain effective overhook control from top?",
+        "question": "Top overhook: which three connection points keep control?",
         "answer": "The three essential connection points are: first, the armpit seal over opponent's shoulder with zero gap, which creates the primary control mechanism; second, hip-to-hip proximity that prevents opponent from circling away or creating escape angles; and third, head positioning either tight to theirs or controlling their head with your free hand. These three points working together create inescapable control - losing any one significantly weakens the position.",
         "answer_line": "Armpit seal, hips, head control",
         "distractors": {
@@ -127,10 +128,11 @@
           "trap": [
             "Hand grip strength alone"
           ]
-        }
+        },
+        "id": "a2b89719"
       },
       {
-        "question": "Your armpit seal loosens as they rotate their shoulder - how do you recover overhook control?",
+        "question": "Top overhook, your armpit seal loosens: how do you recover control?",
         "answer": "Immediately drive your hips forward while simultaneously pulling your elbow tight to your ribs, re-sealing the armpit connection. Drop your shoulder weight downward onto their shoulder to flatten them and reestablish the seal. If the gap has opened too much, transition immediately to an alternative control - either secure a front headlock or transition to a back take attempt rather than fighting to recover a compromised overhook.",
         "answer_line": "Drive hips in, elbow tight to ribs",
         "distractors": {
@@ -141,10 +143,11 @@
           "trap": [
             "Keep pulling to force the seal back"
           ]
-        }
+        },
+        "id": "1efecd6c"
       },
       {
-        "question": "What is the primary weight distribution error that allows opponents to escape overhook control?",
+        "question": "Top overhook: what weight error lets them escape most often?",
         "answer": "Overcommitting weight forward without maintaining base is the primary error. When you lean too far forward, opponent can use your momentum to roll you over or escape underneath. The correct distribution maintains forward pressure through the overhook while keeping your feet positioned to support dynamic movement. You should be able to pressure forward but instantly adjust if opponent creates an escape opportunity - balance constant pressure with reactive mobility.",
         "answer_line": "Overcommitting weight forward",
         "distractors": {
@@ -155,10 +158,11 @@
           "trap": [
             "Driving all weight onto the arm"
           ]
-        }
+        },
+        "id": "4acdb3ae"
       },
       {
-        "question": "They drive forward into your top overhook - which submission entry does that create?",
+        "question": "Top overhook, they drive forward: which submission entry opens up?",
         "answer": "Forward driving creates optimal entry for Darce or Anaconda chokes. As they drive in, their head drops forward and their arm is already controlled by your overhook. Thread your choking arm around their neck (Darce goes arm-side first, Anaconda goes head-side first), secure the figure-four grip, and finish by sprawling your hips away while pulling their head down. Their forward momentum assists your choke entry rather than hindering it.",
         "answer_line": "Darce or Anaconda choke",
         "distractors": {
@@ -169,10 +173,11 @@
           "trap": [
             "Release arm and go for guillotine"
           ]
-        }
+        },
+        "id": "3767212e"
       },
       {
-        "question": "How do you manage energy expenditure when maintaining overhook control against a defensive opponent?",
+        "question": "Top overhook, they defend: how do you spend less energy holding it?",
         "answer": "Energy management requires understanding that overhook is transitional, not positional. Maximum control time is 3-5 seconds before attacking or advancing. Use skeletal alignment rather than muscular tension - your armpit seal should rest on their shoulder, not grip it with arm strength. Transfer pressure through body positioning rather than squeezing. If opponent is successfully defending, don't fight to maintain - transition to alternative attacks or reset to another control position.",
         "answer_line": "Rest structure, don't grip-squeeze",
         "distractors": {
@@ -183,10 +188,11 @@
           "trap": [
             "Muscle the grip harder over time"
           ]
-        }
+        },
+        "id": "00d69ccb"
       },
       {
-        "question": "They circle their arm out and your top overhook is slipping - what recovery options do you have?",
+        "question": "Top overhook, their arm circles out: what are your recovery options?",
         "answer": "Three recovery options depending on how far the escape has progressed: if arm is still elevated, quickly re-establish armpit seal by driving your shoulder down and forward; if they've brought their arm to centerline, immediately transition to an arm drag and pursue back control; if their arm is nearly free, release the overhook entirely and secure a front headlock or snap them down before they can recompose. Never chase a failing grip - transition proactively.",
         "answer_line": "Re-seal, arm drag, or headlock",
         "distractors": {
@@ -197,10 +203,11 @@
           "trap": [
             "Cling to the overhook, give the back"
           ]
-        }
+        },
+        "id": "43e5e2ee"
       },
       {
-        "question": "What specific grip height provides maximum leverage from top overhook position?",
+        "question": "Top overhook: what grip height gives the most leverage?",
         "answer": "The grip should be high on opponent's shoulder blade or behind their neck, never low on their back near the waist. High grip positioning provides maximum control over their posture and structure - you can drive their shoulder down and restrict their head movement. Low grips allow opponent to use their body movement to escape because the lever arm is too short. As they move, constantly adjust your grip upward to maintain the high position.",
         "answer_line": "High on shoulder blade or neck",
         "distractors": {
@@ -211,7 +218,8 @@
           "trap": [
             "Low grip near the waist"
           ]
-        }
+        },
+        "id": "e32669f5"
       }
     ],
     "decision_tree": [
@@ -917,7 +925,7 @@
   },
   "flashcards_position": [
     {
-      "question": "What physical configuration defines Overhook Control and distinguishes it from a simple arm grip?",
+      "question": "Overhook Control: what setup sets it apart from a simple arm grip?",
       "answer": "Overhook Control, or the whizzer, is defined by one player wrapping an arm over the top of the opponent's extended arm from above and sealing the armpit down over the opponent's shoulder. The wrapping arm passes on the outside of the opponent's upper arm rather than threading underneath it, which is what separates the whizzer from an underhook. The controlling hand then clasps behind the opponent's shoulder, neck, or back to close the loop. The result is a vice around the opponent's shoulder joint that traps the arm from above rather than lifting it from below.",
       "answer_line": "Arm wraps over, armpit sealed",
       "distractors": {
@@ -928,10 +936,11 @@
         "trap": [
           "Hand grips wrist, arm unengaged"
         ]
-      }
+      },
+      "id": "55c43227"
     },
     {
-      "question": "Why is the armpit seal, rather than the hand grip, the primary source of control in the overhook?",
+      "question": "Overhook Control: why is the armpit seal your main source of control?",
       "answer": "The armpit seal presses the controlling player's shoulder and lat directly onto the opponent's shoulder, clamping the joint against the body with skeletal structure instead of grip strength. This zero-gap connection is what pins the trapped arm and prevents the opponent from rotating the shoulder free, whereas the hand grip behind the back merely closes the loop and can be broken. When a gap opens between armpit and shoulder, the opponent gains room to circle the arm out or limp-arm escape regardless of how tight the hand grip is. This is why both players fight over the seal first and the grip second.",
       "answer_line": "Skeletal seal pins the joint",
       "distractors": {
@@ -942,7 +951,8 @@
         "trap": [
           "Squeezing biceps stops the escape"
         ]
-      }
+      },
+      "id": "db170b1d"
     },
     {
       "question": "How does elevating the trapped arm above shoulder height change the mechanics of the exchange?",

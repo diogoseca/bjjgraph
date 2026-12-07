@@ -348,7 +348,7 @@
         "id": "6edc6a2e"
       },
       {
-        "question": "They start standing up from your closed guard: should you go straight into the pendulum sweep?",
+        "question": "Closed Guard, they start to stand: go straight to the pendulum?",
         "answer": "Standing up creates a specific but narrow timing window for the Pendulum Sweep. As the opponent begins to rise, their weight shifts upward off their knees and onto their feet, temporarily narrowing their lateral stability. This transitional phase is the optimal window to grip the sleeve, create your hip angle, and execute the pendulum motion before they achieve a wide stable standing base. However, if they have already fully stood with a wide stance and good balance, the pendulum mechanics become significantly less effective because their elevated center of gravity and wider base resist the rotational force. In that case, transition to open guard attacks like ankle picks, Single Leg X-Guard entries, or a technical stand-up rather than forcing an underpowered pendulum attempt.",
         "answer_line": "Yes, hit it during the rise",
         "distractors": {
@@ -359,7 +359,8 @@
           "trap": [
             "Grab their leg and pull down"
           ]
-        }
+        },
+        "id": "2ed01e1a"
       },
       {
         "question": "Pendulum Sweep: what must be in place before you fully commit?",

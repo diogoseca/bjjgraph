@@ -715,7 +715,7 @@
     ],
     "flashcards": [
       {
-        "question": "What are the three essential grips required for maintaining effective Russian Leg Lasso control?",
+        "question": "Russian Leg Lasso: which three grips keep your control?",
         "answer": "The three essential grips are: the lasso itself (leg threaded through opponent's arm with foot positioned high near shoulder), the collar grip with the hand opposite to the lasso leg for posture control, and the sleeve grip on the lasso-side arm to prevent extraction and amplify rotational force. Losing any of these three significantly compromises position effectiveness.",
         "answer_line": "Lasso, collar, and sleeve grip",
         "distractors": {
@@ -726,10 +726,11 @@
           "trap": [
             "Underhook and cross collar tie"
           ]
-        }
+        },
+        "id": "a5f8516c"
       },
       {
-        "question": "How should your lasso leg be positioned for maximum control and sweep power?",
+        "question": "Russian Leg Lasso: how do you position your lasso leg?",
         "answer": "The lasso leg should be threaded deep with your shin crossing the opponent's tricep and your foot positioned near or past their shoulder. The leg should be high and tight, not low near the elbow. Maintaining hip elevation keeps the foot high and creates the binding effect that makes the lasso difficult to extract. This positioning maximizes rotational force generation for sweeps.",
         "answer_line": "Deep, shin on tricep, foot high",
         "distractors": {
@@ -740,7 +741,8 @@
           "trap": [
             "Drop hips to loosen the leg"
           ]
-        }
+        },
+        "id": "54440ec5"
       },
       {
         "question": "Your opponent starts breaking your collar grip - what should you do?",
@@ -771,7 +773,7 @@
         }
       },
       {
-        "question": "The opponent is closing distance and establishing chest-to-chest pressure - how do you respond?",
+        "question": "Russian Leg Lasso, they close in chest-to-chest: what do you do?",
         "answer": "Use your non-lasso leg immediately to create frames and push into their hip to maintain distance. If they've already closed distance, transition to omoplata or triangle attacks that capitalize on their forward commitment. Do not try to hold the lasso position when flattened, as chest-to-chest pressure negates all mechanical advantages of the guard.",
         "answer_line": "Frame with non-lasso leg or attack",
         "distractors": {
@@ -782,7 +784,8 @@
           "trap": [
             "Maintain lasso while flattened"
           ]
-        }
+        },
+        "id": "e3deaee2"
       },
       {
         "question": "How do you manage energy expenditure while playing Russian Leg Lasso?",
@@ -799,7 +802,7 @@
         }
       },
       {
-        "question": "Your opponent begins to extract their arm from the lasso - what are your immediate options?",
+        "question": "Russian Leg Lasso, they extract their arm: what are your options?",
         "answer": "As they extract the arm, immediately transition to triangle setup since the arm extraction creates space for your leg to switch configuration. Alternatively, use the movement to enter omoplata if they posture during extraction, or switch to De La Riva Guard using your non-lasso leg if they create distance. Never simply allow extraction without immediately threatening another attack.",
         "answer_line": "Switch to triangle, omoplata, or DLR",
         "distractors": {
@@ -810,10 +813,11 @@
           "trap": [
             "Let them fully extract and reset"
           ]
-        }
+        },
+        "id": "77d9df44"
       },
       {
-        "question": "What hip position and distance should you maintain relative to your opponent?",
+        "question": "Russian Leg Lasso: what hip position and distance should you keep?",
         "answer": "Maintain distance where your grips remain effective but the opponent cannot establish smash passing pressure. Your hips should be angled slightly toward the lasso side to optimize rotational sweep mechanics. Constant hip adjustment is essential as the opponent moves - too close allows pressure passing, too far loses grip effectiveness. The ideal distance keeps tension on the lasso while preserving hip mobility for attacks.",
         "answer_line": "Mid-range, hips angled to lasso side",
         "distractors": {
@@ -824,14 +828,15 @@
           "trap": [
             "Pull them chest-to-chest for control"
           ]
-        }
+        },
+        "id": "91617130"
       }
     ],
     "clips": []
   },
   "flashcards_position": [
     {
-      "question": "What configuration defines the Russian Leg Lasso versus standard lasso guard?",
+      "question": "Russian Leg Lasso: what sets it apart from standard lasso guard?",
       "answer": "The defining feature is a deep lasso where the bottom player threads their shin across the opponent's tricep with the foot positioned high near or past the shoulder, then reinforces it with a same-side sleeve grip and an opposite-side collar grip. Standard lasso guard typically uses a shallower wrap and a single sleeve control, whereas the Russian variation layers collar plus sleeve onto the deep lasso to create multiple simultaneous control points. This added grip web trades some energy and mobility for greater rotational leverage and posture control. The result is a more binding, less easily extracted configuration built specifically to defeat sophisticated passing.",
       "answer_line": "Deep lasso plus collar and sleeve",
       "distractors": {
@@ -842,7 +847,8 @@
         "trap": [
           "Overhook trapping both arms"
         ]
-      }
+      },
+      "id": "29fa5976"
     },
     {
       "question": "Why is the lasso called a pulley, and how does that mechanic govern play for both players?",

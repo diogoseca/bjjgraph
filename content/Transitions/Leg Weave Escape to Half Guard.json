@@ -180,7 +180,7 @@
     ],
     "flashcards": [
       {
-        "question": "Leg Weave Escape to Half Guard: what does identify the weave require?",
+        "question": "Leg Weave Escape: where is their arm when the weave is on?",
         "answer": "The passer has threaded an arm between your knee-shield legs and is compressing them together.",
         "answer_line": "Passer's arm between the knees",
         "distractors": {
@@ -191,10 +191,11 @@
           "trap": [
             "A rear seatbelt with two hooks"
           ]
-        }
+        },
+        "id": "5a3f26d3"
       },
       {
-        "question": "Leg Weave Escape to Half Guard: what does keep an upper-body frame require?",
+        "question": "Leg Weave Escape to Half Guard: what keeps your upper-body frame?",
         "answer": "Maintain a useful upper-body frame so the passer cannot settle chest pressure while you move the hips.",
         "answer_line": "Forearm space at the shoulder",
         "distractors": {
@@ -205,10 +206,11 @@
           "trap": [
             "Knee rotation against a pinned foot"
           ]
-        }
+        },
+        "id": "ab064be6"
       },
       {
-        "question": "Leg Weave Escape to Half Guard: what does create room at the hips require?",
+        "question": "Leg Weave Escape to Half Guard: how do you create room at the hips?",
         "answer": "Move the hips through the space protected by your frame; do not turn a knee against the pinned lower leg.",
         "answer_line": "A small hip escape behind the frame",
         "distractors": {
@@ -219,10 +221,11 @@
           "trap": [
             "Your leg threaded across their hip"
           ]
-        }
+        },
+        "id": "915239e9"
       },
       {
-        "question": "Leg Weave Escape to Half Guard: what does separate the knees require?",
+        "question": "Leg Weave Escape: what do you free from their woven arm?",
         "answer": "Recover enough separation to bring your inside knee between the bodies rather than forcing a leg through pressure.",
         "answer_line": "Knee angle freed from the woven arm",
         "distractors": {
@@ -233,10 +236,11 @@
           "trap": [
             "A completed reversal to top"
           ]
-        }
+        },
+        "id": "f9e3c3ce"
       },
       {
-        "question": "Leg Weave Escape to Half Guard: what does restore the shield require?",
+        "question": "Leg Weave Escape: what goes between the torsos to restore the shield?",
         "answer": "Reinsert the knee shield and keep a lower-leg connection around one of the passer's legs.",
         "answer_line": "Shin and knee between the torsos",
         "distractors": {
@@ -247,10 +251,11 @@
           "trap": [
             "A rear seatbelt with two hooks"
           ]
-        }
+        },
+        "id": "c9a8c9aa"
       },
       {
-        "question": "Leg Weave Escape to Half Guard: what does confirm bottom half guard require?",
+        "question": "Leg Weave Escape to Half Guard: what confirms you are in bottom half?",
         "answer": "The completed recovery is Half Guard/Bottom. If the weave remains, the recovery has not yet succeeded.",
         "answer_line": "Facing half guard underneath",
         "distractors": {
@@ -261,7 +266,8 @@
           "trap": [
             "Knee rotation against a pinned foot"
           ]
-        }
+        },
+        "id": "7490172b"
       }
     ],
     "safety_considerations": "Practice cooperatively with controlled movement. Stop at any tap, verbal signal, or distress; release all joint or neck pressure before changing direction. Do not force a trapped knee, shoulder, or neck to preserve the route.",
@@ -360,8 +366,10 @@
         "answer": "Stop at a tap, verbal signal, distress, or a loaded joint or neck. Release before changing direction."
       },
       {
-        "question": "Against Leg Weave Escape to Half Guard, does interrupting one grip guarantee a new position?",
-        "answer": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed."
+        "question": "Leg Weave Escape to Half Guard: one grip broken, what do you check?",
+        "answer": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed.",
+        "answer_line": "The remaining body and leg controls",
+        "id": "4b0837e7"
       }
     ],
     "training_progressions": [

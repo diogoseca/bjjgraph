@@ -74,7 +74,7 @@ description: "Learn to execute the Heel Drag Escape from mount with precise heel
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the optimal timing window for initiating the heel drag during a mount escape sequence?",
+      "name": "Heel Drag Escape: when do you start the drag, relative to your bump?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The optimal timing is immediately after a subtle hip bump or bridge that creates 2-3 inches of space between the opponent's foot and the mat. This momentary lift gives your heel access to hook over their ankle or instep. Attempting the drag without this space creation results in your heel sliding off the top of their foot without catching. The bump and hook should be nearly simultaneous actions."
@@ -82,7 +82,7 @@ description: "Learn to execute the Heel Drag Escape from mount with precise heel
     },
     {
       "@type": "Question",
-      "name": "What conditions must exist before you can attempt the heel drag escape?",
+      "name": "Heel drag from mount: what must be true before you try it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The opponent must have at least one foot planted flat on the mat within range of your hooking leg, typically near your hip line. Your legs must have freedom of movement, meaning the opponent cannot have full grapevine hooks locked. You also need enough hip mobility to generate a small bridge or bump to create space, and your arms should be framing on the opponent's hips rather than extended where they can be attacked."
@@ -90,7 +90,7 @@ description: "Learn to execute the Heel Drag Escape from mount with precise heel
     },
     {
       "@type": "Question",
-      "name": "What is the most critical mechanical detail that determines whether the heel drag succeeds or fails?",
+      "name": "Heel Drag Escape: what detail of the hook decides if it works?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The heel must hook over and around the outside of the opponent's foot, catching the ankle or instep with the heel bone before pulling inward. Using the toes or the top of the foot instead of the heel provides insufficient grip and leverage, causing the drag to slip. The hooking motion must engage the entire leg's pulling power from the hip rather than relying on ankle flexion alone, which lacks the force needed against a resisting opponent."
@@ -98,7 +98,7 @@ description: "Learn to execute the Heel Drag Escape from mount with precise heel
     },
     {
       "@type": "Question",
-      "name": "What are the most common failure points when executing the heel drag escape?",
+      "name": "Heel Drag Escape: what are the most common ways it fails?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The three primary failure points are: insufficient space creation before the hook attempt, causing the heel to slide off the opponent's foot without catching; failure to commit to a decisive inward pull once the heel catches, allowing the opponent time to retract their foot; and not immediately closing the legs after completing the drag, which permits the opponent to extract their leg before half guard is established. Each failure point represents a timing error rather than a strength deficiency."
@@ -106,7 +106,7 @@ description: "Learn to execute the Heel Drag Escape from mount with precise heel
     },
     {
       "@type": "Question",
-      "name": "During the heel drag escape from mount, what frames stop them advancing?",
+      "name": "Heel Drag Escape from mount: what frames stop them advancing?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Both hands should frame on the opponent's hips or lower ribcage using forearm frames rather than extended arms. This prevents advancement to high mount during the escape attempt while avoiding the arm exposure that creates Americana or armbar opportunities. The frames also provide the structural support needed for the directional bridging motion that creates the hooking space. Keep elbows pinned tight to your body throughout the entire sequence."
@@ -114,7 +114,7 @@ description: "Learn to execute the Heel Drag Escape from mount with precise heel
     },
     {
       "@type": "Question",
-      "name": "In which direction should force be applied during the heel drag motion?",
+      "name": "Heel Drag Escape: in what direction do you pull their foot?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Force should be applied inward across your centerline, pulling the opponent's foot from outside your hip to between your legs. The direction is medial and slightly downward, using the natural curling motion of your entire leg from the hip. Pulling upward or outward dissipates the hooking force and allows the foot to escape the hook. Think of it as sweeping their foot toward your opposite knee in a curved arc rather than pulling it straight inward."

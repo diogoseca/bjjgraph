@@ -68,7 +68,7 @@ description: "The caught player releases the Aoki foot grip early, frees the hip
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Aoki Grip and Hip Release: what does identify the capture require?",
+      "name": "Aoki Grip and Hip Release: what do they have that captures you?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Begin as the caught player in Aoki Lock Control/Top; the opposing player controls your foot from underneath."
@@ -76,7 +76,7 @@ description: "The caught player releases the Aoki foot grip early, frees the hip
     },
     {
       "@type": "Question",
-      "name": "Aoki Grip and Hip Release: what does respond before pressure require?",
+      "name": "Aoki Grip and Hip Release: what must stay unloaded to keep working?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Work only while the foot and knee remain unloaded. Tap instead of turning against established joint pressure."
@@ -84,7 +84,7 @@ description: "The caught player releases the Aoki foot grip early, frees the hip
     },
     {
       "@type": "Question",
-      "name": "Aoki Grip and Hip Release: what does open the foot grip require?",
+      "name": "Aoki Grip and Hip Release: what opens first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Address the foot grip before trying to rotate the hips through the retained leg connection."
@@ -92,7 +92,7 @@ description: "The caught player releases the Aoki foot grip early, frees the hip
     },
     {
       "@type": "Question",
-      "name": "Aoki Grip and Hip Release: what does free the hip connection require?",
+      "name": "Aoki Grip and Hip Release: when do you move the hip to get free?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Move the hip only after the foot is free to follow without twisting against the grip."
@@ -100,7 +100,7 @@ description: "The caught player releases the Aoki foot grip early, frees the hip
     },
     {
       "@type": "Question",
-      "name": "Aoki Grip and Hip Release: what does check retained legs require?",
+      "name": "Aoki Grip and Hip Release: what shows you still have legs tangled?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "If the leg entanglement remains, recognize Ashi Garami/Top rather than claiming complete disengagement."
@@ -108,7 +108,7 @@ description: "The caught player releases the Aoki foot grip early, frees the hip
     },
     {
       "@type": "Question",
-      "name": "Aoki Grip and Hip Release: what does confirm disengagement require?",
+      "name": "Aoki Grip and Hip Release: what position confirms you are disengaged?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "If the entanglement also clears, remain facing the opponent in Open Guard/Top. A failed release remains Aoki Lock Control."

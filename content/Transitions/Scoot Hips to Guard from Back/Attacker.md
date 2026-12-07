@@ -80,7 +80,7 @@ description: "Complete guide to executing the hip scoot escape from back control
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What must be secured before initiating any hip scooting movement from back control?",
+      "name": "Scoot Hips from Back: what must you secure before any hip scooting?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Neck defense through chin tuck and two-on-one hand fighting on the opponent's choking arm must be completely established before any hip movement begins. Attempting to scoot without neck defense leaves you vulnerable to immediate rear naked choke submission during the escape attempt."
@@ -88,7 +88,7 @@ description: "Complete guide to executing the hip scoot escape from back control
     },
     {
       "@type": "Question",
-      "name": "Why is incremental shoulder walking preferred over one explosive hip escape movement?",
+      "name": "Back escape: why scoot in small steps instead of one big hip escape?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Incremental shoulder walking creates a ratcheting effect that is difficult for the opponent to track and counter, as each small movement is below the threshold that triggers a strong defensive reaction. One large explosive movement is easily followed by the opponent who adjusts their hooks and body position to maintain control, wasting energy without positional improvement."
@@ -96,7 +96,7 @@ description: "Complete guide to executing the hip scoot escape from back control
     },
     {
       "@type": "Question",
-      "name": "Which hook should you target first when clearing hooks during the hip scoot escape?",
+      "name": "Scoot Hips from Back: which hook do you clear first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Target the bottom hook first because it provides the foundational control for the opponent's lower body position. Clearing the bottom hook destabilizes their entire hook structure and creates the space necessary for the turning motion into guard. The top hook becomes much less effective once the bottom hook is removed."
@@ -104,7 +104,7 @@ description: "Complete guide to executing the hip scoot escape from back control
     },
     {
       "@type": "Question",
-      "name": "They tighten their hooks as you begin scooting down to escape the back: what do you adjust?",
+      "name": "Back escape, they tighten hooks as you scoot down: what do you adjust?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Switch to alternating the scooting direction with small lateral hip movements to create angles the opponent cannot track with simple hook tightening. Combine the scoot with hand fighting on their seatbelt to create multiple problems simultaneously, forcing them to choose between maintaining hooks and defending grip strips."
@@ -112,7 +112,7 @@ description: "Complete guide to executing the hip scoot escape from back control
     },
     {
       "@type": "Question",
-      "name": "What is the critical direction you must turn when completing the escape to recover guard?",
+      "name": "Scoot Hips from Back: which way do you turn to recover guard?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "You must turn into your opponent by rotating your inside shoulder toward their chest, never away from them. Turning into them maintains physical connection and allows immediate guard establishment with knee insertion. Turning away creates space for them to follow your rotation, re-take back control, or transition to mount."
@@ -120,7 +120,7 @@ description: "Complete guide to executing the hip scoot escape from back control
     },
     {
       "@type": "Question",
-      "name": "How does the presence of a body triangle change your approach to this escape?",
+      "name": "Back escape, they have a body triangle: what comes before the scoot?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "A body triangle fundamentally changes the mechanics because the locked legs cannot be cleared through simple hook removal or downward scooting. You must first address the body triangle by turning toward the triangle lock side to reduce the squeeze and create space, then work to unlock the triangle before attempting the hip scoot. The standard scooting motion is significantly less effective against body triangle control."

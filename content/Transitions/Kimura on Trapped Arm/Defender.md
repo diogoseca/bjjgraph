@@ -50,7 +50,7 @@ description: "How to defend against Kimura on Trapped Arm in BJJ. Recognition cu
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the highest-percentage defensive window against the Kimura on Trapped Arm?",
+      "name": "Kimura on Trapped Arm: when is your best defensive window?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The highest-percentage window is during the grip transition from Gift Wrap to Kimura figure-four. When the attacker releases their free arm from seatbelt or neck control to reach over your trapped arm, their overall control momentarily weakens. This one-to-two-second window allows you to straighten the trapped arm, explosively bridge to rotate, or begin grip defense before the closed loop is fully established."
@@ -58,7 +58,7 @@ description: "How to defend against Kimura on Trapped Arm in BJJ. Recognition cu
     },
     {
       "@type": "Question",
-      "name": "Your attacker has the Kimura grip locked and begins shifting hips - what is your immediate priority?",
+      "name": "Kimura on Trapped Arm, they lock the grip and shift hips: what first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately anchor your trapped hand by gripping your own belt, pants, or opposite lapel. This prevents wrist isolation and stalls the rotational finish. Simultaneously begin explosive hip escape toward the attacker's hip-shift side to exploit their off-center weight distribution. Do not waste energy trying to muscle out of the figure-four grip directly, as this is futile against properly applied two-arm control."
@@ -66,7 +66,7 @@ description: "How to defend against Kimura on Trapped Arm in BJJ. Recognition cu
     },
     {
       "@type": "Question",
-      "name": "Why is bridging away from the attacker a defensive mistake during the Kimura attack?",
+      "name": "Kimura on Trapped Arm: which way do you bridge to defend?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Bridging away creates separation space that the attacker fills with deeper hip penetration, improving their finishing angle for the shoulder rotation. It also does nothing to address the Gift Wrap arm trap or the Kimura grip. The correct bridge direction is toward the attacker, rotating your body to face them, which disrupts back control alignment and can break the arm trap through the rotation."
@@ -74,7 +74,7 @@ description: "How to defend against Kimura on Trapped Arm in BJJ. Recognition cu
     },
     {
       "@type": "Question",
-      "name": "How should you balance defending the Kimura against the risk of choke attacks?",
+      "name": "Kimura on your trapped arm: how do you also defend the choke?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Keep your chin tucked throughout the Kimura defense as a passive choke deterrent. If you anchor your trapped hand to your belt for Kimura defense, your free arm must remain ready to redirect to neck defense instantly. Monitor whether the attacker abandons Kimura grip - the moment they release the figure-four, expect an immediate choke transition and get your free hand back to the neck. Never commit both arms fully to Kimura defense."
@@ -82,7 +82,7 @@ description: "How to defend against Kimura on Trapped Arm in BJJ. Recognition cu
     },
     {
       "@type": "Question",
-      "name": "What body mechanics should you use to straighten the trapped arm during the grip transition window?",
+      "name": "Kimura defense: how do you straighten your arm as they change grips?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Drive your trapped arm's hand toward your own opposite hip using a combination of shoulder extension and elbow straightening. The key is to initiate the movement from your shoulder rather than fighting the elbow bend directly. Simultaneously shrimp your hips away from the trapped arm side to create space for the arm to extend. The movement must be explosive and committed - a slow or partial attempt will be absorbed by the attacker without breaking the arm position."

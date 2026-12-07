@@ -74,7 +74,7 @@ description: "Complete attacker guide for the Gift Wrap from Back transition. Le
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the optimal timing window for initiating the Gift Wrap entry from back control?",
+      "name": "Gift Wrap from back: when is the best moment to start the entry?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The optimal timing window occurs when the opponent commits one arm to a specific defensive task, such as defending the rear naked choke with their choking-side hand or reaching down to fight your hooks. This commitment extends the arm away from their body and prevents immediate retraction when you capture the wrist. Creating this commitment through choke feints or grip switches is often more reliable than waiting passively for the opening to appear."
@@ -82,7 +82,7 @@ description: "Complete attacker guide for the Gift Wrap from Back transition. Le
     },
     {
       "@type": "Question",
-      "name": "What entry requirements must be established before attempting the Gift Wrap from Back?",
+      "name": "Gift Wrap from back: what must you have set before you attempt it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "You need established back control with at least one deep hook or body triangle for hip control, seatbelt or harness grip for upper body control, chest-to-back connection for stability, and clear access to one of the opponent's wrists or forearms. Attempting the gift wrap without these prerequisites creates excessive risk of losing the back position during the grip transition."
@@ -90,7 +90,7 @@ description: "Complete attacker guide for the Gift Wrap from Back transition. Le
     },
     {
       "@type": "Question",
-      "name": "What is the most critical mechanical detail during the arm threading phase?",
+      "name": "Gift Wrap from back: what is the key detail when threading the arm?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The threading arm must pass completely under the opponent's armpit and reach the far side of their body before pulling the arm across the chest. Incomplete threading—where the arm only partially passes under the armpit—creates a weak control point that the opponent can defeat through shoulder rotation. The full threading path creates a mechanical lock where the trapped arm is held against both your arm and the opponent's own torso."
@@ -98,7 +98,7 @@ description: "Complete attacker guide for the Gift Wrap from Back transition. Le
     },
     {
       "@type": "Question",
-      "name": "What is the most common failure point when attempting the Gift Wrap from Back?",
+      "name": "Gift Wrap from back: what most often fails during the transition?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The most common failure point is losing back control fundamentals during the grip transition. When practitioners focus entirely on the arm capture and threading, they unconsciously relax their hooks, separate their chest from the opponent's back, or shift their hips out of alignment. This creates enough space for the opponent to begin escaping before the gift wrap is established. Maintaining back control structure during the transition is more important than speed of execution."
@@ -106,7 +106,7 @@ description: "Complete attacker guide for the Gift Wrap from Back transition. Le
     },
     {
       "@type": "Question",
-      "name": "What grip configuration provides the most reliable wrist capture for initiating the Gift Wrap?",
+      "name": "Gift Wrap from back: which grip captures their wrist most reliably?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "A C-grip on the opponent's wrist or lower forearm provides the most reliable capture because it wraps around the narrowest part of the arm and resists rotational grip breaks. In no-gi, a pistol grip on the wrist is equally effective. The grip should be secured before any seatbelt release occurs, ensuring you maintain control of the target arm throughout the transition. Gripping too high on the forearm reduces leverage and makes the capture easier to strip."
@@ -114,7 +114,7 @@ description: "Complete attacker guide for the Gift Wrap from Back transition. Le
     },
     {
       "@type": "Question",
-      "name": "From back control, in what direction do you pull their arm into the Gift Wrap?",
+      "name": "Gift Wrap from back control: in what direction do you pull their arm?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The primary force direction is diagonal—pulling the opponent's arm from their trapped-arm shoulder across their sternum toward the opposite shoulder. This diagonal path creates the longest control line across the opponent's chest and maximizes the mechanical advantage of the wrap. Pulling straight across horizontally or downward toward the waist creates a shorter, weaker control line that the opponent can defeat through shoulder rotation or arm extraction."

@@ -50,7 +50,7 @@ description: "How to defend against Leg Drag Counter to Half Guard in BJJ. Recog
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Earliest cue that the bottom player is starting the leg drag counter to half guard?",
+      "name": "Leg Drag, top: what is the earliest cue of their half guard counter?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is when the bottom player establishes a frame against your shoulder or bicep with their near-side elbow. This frame is the prerequisite for their hip escape—without it, they cannot generate the space needed for leg extraction. Collapsing this frame immediately shuts down the escape before it begins."
@@ -58,7 +58,7 @@ description: "How to defend against Leg Drag Counter to Half Guard in BJJ. Recog
     },
     {
       "@type": "Question",
-      "name": "Why is active advancement from leg drag more effective than static retention against this counter?",
+      "name": "Leg Drag, top: why advance rather than hold against their counter?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Static leg drag control inevitably creates the grip adjustments and weight shifts the bottom player exploits to time their escape. Every moment you stall, you generate micro-opportunities for their counter. Active advancement toward side control, mount, or back take eliminates these windows by forcing the bottom player to defend new threats rather than executing their escape sequence."
@@ -66,7 +66,7 @@ description: "How to defend against Leg Drag Counter to Half Guard in BJJ. Recog
     },
     {
       "@type": "Question",
-      "name": "Your leg drag grip is slipping as they extract their knee. What is your best response?",
+      "name": "Leg Drag, top, grip slipping as they extract the knee: what now?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately abandon the leg drag and drive laterally into side control consolidation. Trying to re-secure a failing grip wastes time and energy while the bottom player completes their escape. By releasing the leg and establishing crossface and hip control for side control, you trade the leg drag for a consolidated dominant position before they can lock half guard."
@@ -74,7 +74,7 @@ description: "How to defend against Leg Drag Counter to Half Guard in BJJ. Recog
     },
     {
       "@type": "Question",
-      "name": "How should you respond when you feel the bottom player's outside leg reaching for your near leg?",
+      "name": "Leg Drag, top, their outside leg reaches for yours: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "This is a late-stage recognition cue meaning the escape is well advanced. Immediately sprawl your near leg back to deny the hook, or transition to side control by driving your chest over their torso and establishing crossface. If you can pull your leg free before they triangle, do so and consolidate. If they lock the triangle, accept half guard top and begin your passing sequence immediately."
@@ -82,7 +82,7 @@ description: "How to defend against Leg Drag Counter to Half Guard in BJJ. Recog
     },
     {
       "@type": "Question",
-      "name": "How does your shoulder control affect their ability to hit the half guard counter from leg drag?",
+      "name": "Leg Drag, top: what does your shoulder control deny them?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Your shoulder or head control prevents the bottom player from generating frames, which are the essential first step of their escape sequence. Without frames, they cannot create the hip separation needed for leg extraction. Maintaining constant shoulder pressure or crossface makes the counter nearly impossible to initiate. If you lose shoulder control, the escape becomes available regardless of how tight your leg grip is."

@@ -56,7 +56,7 @@ description: "Defend against the Leg Extraction Escape from your leg entanglemen
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Holding the entanglement, when is the best moment to advance as they attempt extraction?",
+      "name": "Entanglement, they try to extract: when is the best moment to advance?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The optimal advancement window is when the opponent commits both hands to stripping your foot or ankle grip. At this moment, their legs and hips are undefended because their hands are occupied with grip fighting rather than managing your hooks or blocking your hip advancement. Step your outside leg over their hip or re-pummel your inside hook deeper while their attention is focused on their hands. This creates the paradox where their grip-stripping success on one connection point results in deeper entanglement on another, effectively punishing the escape attempt."
@@ -64,7 +64,7 @@ description: "Defend against the Leg Extraction Escape from your leg entanglemen
     },
     {
       "@type": "Question",
-      "name": "How do you prevent the opponent's lateral hip shift from creating the extraction angle?",
+      "name": "Entanglement, they shift hips sideways: how do you stop the gap?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Follow their hip movement immediately by advancing your own hips in the same direction, maintaining zero distance between your hips and the trapped leg. Use your inside hook to pull their leg toward you as they shift, counteracting the gap creation. If they shift right, follow right while pulling with the hook. The key is anticipating the lateral movement by watching their hip positioning and free leg placement, which telegraph the shift direction before it occurs. Proactive following is far more effective than reactive catching after the gap has already been created."
@@ -72,7 +72,7 @@ description: "Defend against the Leg Extraction Escape from your leg entanglemen
     },
     {
       "@type": "Question",
-      "name": "They strip your foot grip but your inside hook stays — what is your priority?",
+      "name": "Entanglement, foot grip stripped, hook stays: what's your priority?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately re-establish the foot grip or advance to a deeper entanglement that does not rely on the foot grip for primary control. The inside hook alone provides temporary retention but will eventually be cleared if the opponent has free hands. Your options are: re-grip the foot from a different angle before they clear the hook, advance to saddle by stepping over with your outside leg while the hook holds them in place, or transition to a kneebar position that uses the inside hook as the primary control structure. The worst response is doing nothing because the inside hook has a limited retention window without the complementary foot grip."
@@ -80,7 +80,7 @@ description: "Defend against the Leg Extraction Escape from your leg entanglemen
     },
     {
       "@type": "Question",
-      "name": "How do you tell a genuine leg extraction attempt from a feint meant to start a scramble?",
+      "name": "Leg Extraction Escape: what sets a real extraction apart from a feint?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "A genuine extraction attempt involves systematic connection point clearing with both hands committed to the entangled area, combined with base recovery and directional hip movement away from you. A feint typically involves only partial hand commitment with the opponent keeping one hand free for a collar drag, arm drag, or guard pull if you overreact. The telltale sign of a genuine attempt is the opponent recovering base before addressing the entanglement, because they need leverage for real extraction. A feint usually skips the base recovery step. Read the base position to differentiate: if they recover base first, it is likely genuine and you should counter accordingly."

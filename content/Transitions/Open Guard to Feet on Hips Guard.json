@@ -241,7 +241,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the optimal timing window for initiating the transition to feet on hips guard?",
+        "question": "Feet on Hips Guard: when is the best time to start the transition?",
         "answer": "The ideal window is when the opponent is standing or rising to combat base with their hips accessible and before they have established dominant grips on your ankles or pants. This window typically lasts 1-2 seconds during their posture change. If you attempt the transition after they secure ankle control, they can redirect or stack your legs. If you wait too long after they stand, they begin circling and creating passing angles that make bilateral hip placement difficult.",
         "answer_line": "Before they secure ankle grips",
         "distractors": {
@@ -252,7 +252,8 @@
           "trap": [
             "After they grip your pants"
           ]
-        }
+        },
+        "id": "b8436a21"
       },
       {
         "question": "What specific anatomical landmark should your feet target and why?",
@@ -269,7 +270,7 @@
         }
       },
       {
-        "question": "They grab your right ankle as you place that foot on their hip: how do you adjust?",
+        "question": "Feet on hips, they grab your ankle as you place it: how do you adjust?",
         "answer": "Immediately place your free left foot on their left hip to create a single-side frame that arrests their forward movement. Use the pushing power of the established left foot to create enough distance and time to circle your right ankle free from their grip by rotating your foot outward and pulling sharply. Once freed, place your right foot on their right hip to complete the bilateral frame. If the ankle grip persists, use your left foot frame to transition to a single-leg X or De La Riva configuration on the left side instead.",
         "answer_line": "Frame other foot, free ankle",
         "distractors": {
@@ -280,7 +281,8 @@
           "trap": [
             "Force foot onto hip anyway"
           ]
-        }
+        },
+        "id": "07f5bffc"
       },
       {
         "question": "Why must hip elevation precede foot placement in this transition?",
@@ -297,7 +299,7 @@
         }
       },
       {
-        "question": "Which grip pair gives the strongest immediate attack once feet on hips is set?",
+        "question": "Feet on hips, set: which grip pair gives your strongest attack?",
         "answer": "A cross-collar grip (right hand to opponent's left collar or vice versa) combined with a same-side sleeve grip provides the strongest immediate threat. The collar grip threatens chokes and controls posture, while the sleeve grip prevents one hand from grabbing your ankle and creates pulling tension for sweeps. This combination enables immediate scissor sweep and pendulum sweep threats because you can pull the opponent's upper body forward and down while pushing with your feet, creating the rotational off-balancing required for these high-percentage sweeps.",
         "answer_line": "Cross collar plus sleeve grip",
         "distractors": {
@@ -308,10 +310,11 @@
           "trap": [
             "Reach for a single ankle grip"
           ]
-        }
+        },
+        "id": "f95f0f96"
       },
       {
-        "question": "They drive forward to collapse your new feet-on-hips frames: what is your response?",
+        "question": "Feet-on-hips guard, they drive to collapse your frames: what now?",
         "answer": "Use their forward momentum against them by simultaneously extending your legs fully while pulling their upper body forward and down with your grips. This loads their weight entirely onto your feet and creates the setup for scissor sweep or pendulum sweep. If the pressure is too strong for your frames to hold, absorb their forward drive by bending your knees slightly, then redirect their momentum to one side by extending one leg more than the other, creating an angle for De La Riva entry or closed guard recovery. Never try to match their pressure with pure leg strength—redirect the force instead.",
         "answer_line": "Extend legs, pull them down",
         "distractors": {
@@ -322,10 +325,11 @@
           "trap": [
             "Brace with stiff locked knees"
           ]
-        }
+        },
+        "id": "3bc039bf"
       },
       {
-        "question": "What separates an effective feet-on-hips frame from one that gets defeated?",
+        "question": "Feet on hips: what makes your frame hold instead of get defeated?",
         "answer": "Active pushing tension through the legs with maintained hip elevation is the critical differentiator. An effective frame has constant moderate extension force driving through the feet into the opponent's hips, not just passive foot placement. This tension means the opponent cannot simply walk forward—they must overcome continuous resistance. Combined with hip elevation, this creates a structural arch from your shoulders through your hips to your feet that channels your entire body's skeletal strength into the frame, rather than relying on muscular leg extension alone.",
         "answer_line": "Active leg tension, hips up",
         "distractors": {
@@ -336,10 +340,11 @@
           "trap": [
             "Lock knees straight and rigid"
           ]
-        }
+        },
+        "id": "de81757a"
       },
       {
-        "question": "They strip both feet and start a knee cut: what recovery chain do you work through?",
+        "question": "Feet stripped, they start a knee cut: what recovery chain do you use?",
         "answer": "First priority is to establish a knee shield by inserting your inside knee across their hip line to prevent the knee cut from completing. If the knee cut is already past your knee line, hip escape away from the passing direction and work to recover half guard by capturing their passing leg between yours. From half guard, re-establish frames on their shoulder and hip to create space for knee shield recovery. If recovery to half guard fails, frame on their crossface and hip to prevent side control consolidation and begin the side control escape sequence. The key is recognizing that each fallback position has its own recovery path—do not panic, but systematically work through the defensive hierarchy.",
         "answer_line": "Knee shield, then half guard",
         "distractors": {
@@ -350,7 +355,8 @@
           "trap": [
             "Turn belly down to scramble"
           ]
-        }
+        },
+        "id": "270483bc"
       }
     ],
     "safety_considerations": "The transition to feet on hips guard is generally low-risk from a joint safety perspective, as it involves no joint locks or cervical loading. The primary injury risk comes from the opponent driving forward aggressively while your feet are on their hips, which can hyperextend the knees if your legs are fully locked out under sudden heavy pressure. Always maintain a slight bend in the knees to absorb impact forces. Additionally, avoid pushing with straight, rigid legs against a much heavier opponent driving forward—redirect their pressure laterally rather than absorbing it linearly. During training, communicate with partners when drilling pressure scenarios to prevent accidental knee hyperextension from uncontrolled forward drives.",

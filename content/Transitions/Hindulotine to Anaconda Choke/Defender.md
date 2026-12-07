@@ -72,7 +72,7 @@ description: "Recognize Hindulotine to Anaconda Choke and interrupt its required
     },
     {
       "@type": "Question",
-      "name": "Against Hindulotine to Anaconda Choke, does interrupting one grip guarantee a new position?",
+      "name": "Hindulotine to Anaconda Choke: one grip broken, what do you check?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed."

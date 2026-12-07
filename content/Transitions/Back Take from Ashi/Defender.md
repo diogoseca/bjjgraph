@@ -56,7 +56,7 @@ description: "How to defend against Back Take from Ashi in BJJ. Recognition cues
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What body position should you maintain while defending leg attacks to prevent the back take trigger?",
+      "name": "Inside Ashi-Garami, defending: what posture denies the back take?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Maintain a low, compact posture without sitting up or reaching forward toward the attacker. Address heel hook and ankle lock defense through hip rotation, controlled knee positioning, and grip breaks executed from your existing low position. Your spine should remain rounded with your weight centered over your hips rather than shifted forward. This denies the forward weight commitment the attacker needs as the trigger for initiating the back take transition."
@@ -64,7 +64,7 @@ description: "How to defend against Back Take from Ashi in BJJ. Recognition cues
     },
     {
       "@type": "Question",
-      "name": "You feel the attacker's inside leg release from your hip - what is your immediate priority?",
+      "name": "Back Take from Ashi, inside leg releases: what do you do first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Your immediate priority is turning toward the attacker to prevent them from completing the circular arc to your back. Do not continue focusing on heel defense - the threat has shifted from leg attack to back take. Turn your shoulders and hips toward the attacker simultaneously while using your near arm to frame against their upper body. If you can face them before the seatbelt is established, you can recover to guard. Speed of recognition is everything here because the window between inside leg release and seatbelt establishment is typically only two to three seconds."
@@ -72,7 +72,7 @@ description: "How to defend against Back Take from Ashi in BJJ. Recognition cues
     },
     {
       "@type": "Question",
-      "name": "When is turtling the correct defensive choice rather than attempting to turn into guard?",
+      "name": "Back Take from Ashi, defending: when do you turtle, not turn in?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Turtle when the attacker has already progressed past the midpoint of the transition - they have released your leg, established some upper body control, and are actively circling toward your back. At this point, turning into guard risks giving up your back even faster because the attacker can use your turning momentum. Dropping to tight turtle with elbows to knees resets the attacker's positional advantage by forcing them to work from turtle top, where they need to re-establish hooks and harness from scratch rather than flowing directly into back control."
@@ -80,7 +80,7 @@ description: "How to defend against Back Take from Ashi in BJJ. Recognition cues
     },
     {
       "@type": "Question",
-      "name": "How can you create a counter-dilemma for the attacker attempting the back take?",
+      "name": "Ashi back take: how do you create a counter-dilemma for them?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Threaten to stand, turn into guard, or re-engage leg entanglement simultaneously so the attacker cannot commit fully to the back take without risk. If they release leg control to circle, immediately threaten to stand or turn in. If they maintain leg control to prevent your stand, they cannot circle to your back. This forces them to choose one path, which gives you information to react. The counter-dilemma mirrors their offensive dilemma - just as they create leg attack versus back take choices for you, you create escape versus re-engagement choices for them."
@@ -88,7 +88,7 @@ description: "How to defend against Back Take from Ashi in BJJ. Recognition cues
     },
     {
       "@type": "Question",
-      "name": "What is the most dangerous defensive mistake when the back take is already in progress?",
+      "name": "Back Take from Ashi, defending: what must you deny first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The most dangerous mistake is allowing the seatbelt to be established uncontested while focusing on preventing hooks. Hooks without harness are relatively escapable through hip movement and leg extraction. But once the seatbelt is locked with one arm over your shoulder and one under your armpit with hands clasped, the attacker controls your upper body rotation and can follow any escape attempt you make. Denying seatbelt establishment through active hand fighting on their arms is far more important than fighting the hook insertion during the transition."

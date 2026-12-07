@@ -308,7 +308,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the minimum application time for an armbar in training and why is this critical?",
+        "question": "Armbar in training: what is the least time you take to apply it?",
         "answer": "The minimum application time in training should be 3-5 seconds of progressive, smooth pressure. This is critical because the elbow joint can be seriously injured with sudden force, potentially causing ligament tears or dislocation that require months of recovery or surgery. Training at slower speeds allows partners to recognize the danger and tap safely while still learning proper mechanics. Competition speed should only be used in actual competition where both participants accept the injury risk.",
         "safety_critical": true,
         "answer_line": "3-5 sec progressive pressure",
@@ -320,7 +320,8 @@
           "trap": [
             "Full competition speed"
           ]
-        }
+        },
+        "id": "299984b6"
       },
       {
         "question": "Why must opponent's thumb be pointing upward during the armbar finish?",
@@ -338,7 +339,7 @@
         }
       },
       {
-        "question": "What are the three most important control points during the armbar transition from mount?",
+        "question": "Mount armbar: what are the three key control points in the transition?",
         "answer": "The three key control points are two-handed wrist control, pinning their tricep to your chest, and squeezing your knees on their head. Two hands on the wrist prevent the arm from escaping during the transition; keeping the tricep glued to your chest eliminates the hitchhiker escape; and clamping your knees together stops them from turning into you. Losing any one of these three points significantly reduces success probability and may cost you the position entirely.",
         "safety_critical": false,
         "distractors": {
@@ -350,10 +351,11 @@
             "Let go of wrist to switch base"
           ]
         },
-        "answer_line": "Wrist, tricep pinned, knees clamped"
+        "answer_line": "Wrist, tricep pinned, knees clamped",
+        "id": "f663f2c9"
       },
       {
-        "question": "How should you respond if opponent begins to successfully stack you during the armbar transition?",
+        "question": "Armbar from Mount, they start stacking you: how do you respond?",
         "answer": "If opponent achieves a successful stack during the transition, you should NOT try to force the armbar against their forward pressure. Instead, maintain wrist control and use their momentum to your advantage by pivoting underneath them, often resulting in a sweep to mounted armbar from the bottom. Alternatively, release your bottom leg and use an underhook to transition to back control as they drive forward. Fighting against a successful stack typically results in losing the position and potentially giving up top position.",
         "safety_critical": false,
         "answer_line": "Ride the stack into a sweep",
@@ -365,7 +367,8 @@
           "trap": [
             "Force the arm against the stack"
           ]
-        }
+        },
+        "id": "782ad884"
       },
       {
         "question": "What is the correct hip position during the armbar finish and why?",
@@ -398,7 +401,7 @@
         "answer_line": "Release instantly, lower hips"
       },
       {
-        "question": "What anatomical structure does the armbar attack and what is the breaking mechanism?",
+        "question": "Armbar: what does it attack, and how does it break it?",
         "answer": "The armbar attacks the elbow joint by hyperextending it beyond its natural range of motion. The elbow is a hinge joint that normally bends from approximately 0 degrees (straight) to about 150 degrees of flexion. By positioning the elbow directly over your hips with the thumb pointing up and extending your hips while pulling the wrist toward your chest, you force the joint past 0 degrees into hyperextension. This stretches and damages the ulnar collateral ligament (UCL), medial collateral ligament (MCL), and can ultimately dislocate the joint if pressure continues.",
         "safety_critical": false,
         "answer_line": "Hyperextends elbow past straight",
@@ -410,10 +413,11 @@
           "trap": [
             "Safe to crank, muscle only"
           ]
-        }
+        },
+        "id": "ab373713"
       },
       {
-        "question": "What signs show a mounted armbar has reached the breaking point and needs release or a tap?",
+        "question": "Mount armbar: what signs tell you to release or expect a tap?",
         "answer": "The breaking point is signaled by full arm extension with no bend left, a tight joint with no give, distress sounds, or small pops in the elbow. Other indicators: the elbow sits directly centered over your hip crease with no space remaining, and the opponent begins to scream or show visible distress. In training, both partners should recognize these signs — the attacker to stop before damage, the defender to tap before injury. Any one of these indicators means the submission is complete or imminent.",
         "safety_critical": true,
         "distractors": {
@@ -425,10 +429,11 @@
             "Wait for a verbal tap only"
           ]
         },
-        "answer_line": "Full extension, no give, pops"
+        "answer_line": "Full extension, no give, pops",
+        "id": "fb2b9d6d"
       },
       {
-        "question": "They posture and turn into you during the mount armbar finish — what adjustment keeps control?",
+        "question": "Mount armbar, they posture and turn into you: what keeps control?",
         "answer": "When opponent attempts to posture and turn, immediately squeeze your knees tighter together to control their head and prevent rotation. Simultaneously, pull their wrist tighter to your chest while scooting your hips closer to their shoulder to eliminate space. If they continue turning, switch your grip so your bottom hand controls their wrist while your top hand reaches around to grip their far shoulder or control their turning direction. This grip adjustment maintains the arm angle while preventing the escape. You can also hook their near leg with your bottom foot to prevent them from completing the rotation.",
         "safety_critical": false,
         "answer_line": "Squeeze knees, wrist to chest",
@@ -440,7 +445,8 @@
           "trap": [
             "Cross your ankles and hang on"
           ]
-        }
+        },
+        "id": "ed201d2e"
       },
       {
         "question": "What determines the point of no escape in an armbar finish?",
@@ -458,7 +464,7 @@
         "answer_line": "Hips, extension, knee clamp all set"
       },
       {
-        "question": "What common finishing error results in the hitchhiker escape and how do you prevent it?",
+        "question": "Mount armbar: what finishing detail stops the hitchhiker escape?",
         "answer": "The hitchhiker escape comes from leaving space between their arm and your chest, so glue their tricep directly to your sternum. That gap lets them rotate their elbow across your body while turning in the same direction. To prevent it, keep the arm pressed to your chest with no gap, squeeze your knees together to control their head rotation, and keep your hips tight to their shoulder to eliminate the turning space. The combination of chest pressure, knee squeeze, and hip proximity makes the hitchhiker mechanically impossible.",
         "safety_critical": false,
         "distractors": {
@@ -470,10 +476,11 @@
             "Let the arm drift for angle"
           ]
         },
-        "answer_line": "Glue tricep to your chest"
+        "answer_line": "Glue tricep to your chest",
+        "id": "e7273b5a"
       },
       {
-        "question": "In competition, how do you finish the mount armbar with high success while staying safe?",
+        "question": "Mount armbar in competition: what must you do before extending?",
         "answer": "In competition, secure every control point before extending and use smooth progressive pressure — perfect position beats explosive force. Establish all controls before committing, since rushed attempts allow escapes; walk your hips closer to the shoulder before extending to eliminate escape space; keep the arm tight to your chest throughout; and be ready to transition to a triangle or back take if they defend. Release immediately on the tap regardless of competition intensity — intentionally injuring an opponent with a spike or jerk is unsportsmanlike and potentially illegal.",
         "safety_critical": true,
         "distractors": {
@@ -485,7 +492,8 @@
             "Crank explosively before control"
           ]
         },
-        "answer_line": "Secure control before extending"
+        "answer_line": "Secure control before extending",
+        "id": "e375894e"
       }
     ],
     "clips": [

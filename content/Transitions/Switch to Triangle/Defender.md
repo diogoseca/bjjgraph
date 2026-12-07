@@ -56,7 +56,7 @@ description: "How to defend against Switch to Triangle in BJJ. Recognition cues,
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why is the moment you defend the armbar the most dangerous one for the triangle switch?",
+      "name": "Triangle switch: why is the moment you defend the armbar riskiest?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Successfully defending the initial attack is most dangerous because your defensive movement creates the exact conditions the triangle requires. Pulling your arm back from the armbar isolates it on one side of your body (one-arm-in). Your focus shifts to relief that the first attack failed, creating a cognitive gap. Your posture often collapses forward from the effort of arm extraction. The opponent has already established their angle from the initial attack setup. All these factors combine to make the transition between defending one attack and recognizing the next the highest-vulnerability window for the triangle switch."
@@ -64,7 +64,7 @@ description: "How to defend against Switch to Triangle in BJJ. Recognition cues,
     },
     {
       "@type": "Question",
-      "name": "Defending the switch to triangle: how should you position both arms to deny the triangle?",
+      "name": "Triangle Switch, defending: how do you position both arms?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The key is maintaining arm symmetry - never allowing one arm inside the triangle frame while the other stays outside. During initial attack defense, keep both elbows tight to your ribcage and recover your arm toward your own centerline rather than pulling it to the outside. If one arm is inside the opponent's legs, immediately push the other arm inside as well or extract the trapped arm before the opponent can capitalize. The triangle specifically requires one arm in and one arm out, so denying this asymmetric configuration eliminates the submission threat regardless of the opponent's hip angle or leg position."
@@ -72,7 +72,7 @@ description: "How to defend against Switch to Triangle in BJJ. Recognition cues,
     },
     {
       "@type": "Question",
-      "name": "How should you modify your armbar defense to prevent the triangle switch from being available?",
+      "name": "Armbar defense against the Triangle Switch: how do you modify it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Instead of simply pulling your arm back from the armbar, which isolates it and collapses your posture, defend by first driving your posture upward and stacking the opponent. Then extract your arm by pushing your elbow toward their hip (not pulling it toward your body), keeping the arm on their centerline rather than isolating it to one side. Simultaneously step your knee up on the side of the trapped arm to create a wedge that prevents hip angle changes. This modified defense addresses the armbar through posture and positioning rather than arm strength, denying the broken posture and arm isolation that the triangle switch requires."
@@ -80,7 +80,7 @@ description: "How to defend against Switch to Triangle in BJJ. Recognition cues,
     },
     {
       "@type": "Question",
-      "name": "At which stage of the triangle switch is defense most effective, and why do later stages fail?",
+      "name": "Triangle Switch, defending: at which stage is defense most effective?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Defense is most effective at the earliest stage - preventing the hip angle change during the initial attack defense. At this point, you have full posture, both arms available, and the opponent has not yet achieved the geometric prerequisites. Once the angle is established, defense becomes harder because the opponent's leverage improves with perpendicular positioning. After the leg crosses the neck, you lose access to posture-based defenses and must rely on grip fighting and stacking. Once the figure-four locks, you are fighting against the full mechanical advantage of their leg muscles compressing your carotid arteries with decreasing time before unconsciousness. Each stage reduces your options and increases urgency."

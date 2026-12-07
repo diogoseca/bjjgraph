@@ -56,7 +56,7 @@ description: "Complete guide to defending the Knee Cut from Headquarters in BJJ.
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest visual cue that a knee cut is being initiated from headquarters?",
+      "name": "Headquarters, defending: what first shows a knee cut is starting?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is the passer's knee beginning to angle diagonally toward your far-side mat, shifting from vertical headquarters pressure to lateral cutting pressure. This is often accompanied by the passer repositioning their far hand from knee control to a crossface or collar grip, signaling they are transitioning from headquarters maintenance to active passing. Recognizing this weight shift before the knee crosses the thigh line is critical for effective defense."
@@ -64,7 +64,7 @@ description: "Complete guide to defending the Knee Cut from Headquarters in BJJ.
     },
     {
       "@type": "Question",
-      "name": "They start the knee cut and you have no knee shield—what is your best defensive action?",
+      "name": "Knee Cut starting, no knee shield: what is your best defense?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Frame on the passer's hip on the cutting side with your near hand to physically block the knee's advance while simultaneously hip escaping away from the cutting direction to create distance. If there is enough space, insert your knee between your bodies to establish a late knee shield. If the knee is already too close, secure the underhook on the cutting side and sit up to threaten a sweep that exploits the passer's forward commitment."
@@ -72,7 +72,7 @@ description: "Complete guide to defending the Knee Cut from Headquarters in BJJ.
     },
     {
       "@type": "Question",
-      "name": "What are the consequences of pushing the opponent's head during a knee cut defense?",
+      "name": "Knee Cut defense: what happens when you push their head?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Pushing the opponent's head with an extended arm exposes that arm to kimura, americana, and armbar submissions while providing no structural resistance against the knee cutting through the thigh line below. The head push also places your defensive effort above the actual threat, leaving the passing lane undefended. Effective defense requires framing against the hip and shoulder where the forces directly oppose the cutting motion."
@@ -80,7 +80,7 @@ description: "Complete guide to defending the Knee Cut from Headquarters in BJJ.
     },
     {
       "@type": "Question",
-      "name": "When is the optimal timing window to attempt an underhook sweep against a knee cut?",
+      "name": "Knee Cut defense: when is the best moment for an underhook sweep?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The optimal window is the moment the passer commits their weight forward and laterally into the cutting direction but before the knee has fully crossed the thigh line and the hip has dropped. During this transition moment, the passer's base is compromised because their weight is in motion between headquarters stability and the cutting position. The underhook exploits this brief window of instability to redirect their momentum into a sweep."
@@ -88,7 +88,7 @@ description: "Complete guide to defending the Knee Cut from Headquarters in BJJ.
     },
     {
       "@type": "Question",
-      "name": "How do you prevent the crossface from being established during the knee cut setup?",
+      "name": "Knee Cut defense: how do you keep them from getting the crossface?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Use your far-side hand to frame against the passer's bicep or shoulder on the crossface side, creating a barrier that prevents their forearm from crossing your jaw line. Alternatively, fight for the underhook on the cutting side early, which positions your shoulder underneath the passer's arm and makes the crossface geometrically impossible to establish. Maintaining an angle on your side rather than lying flat also reduces the surface area available for crossface pressure."

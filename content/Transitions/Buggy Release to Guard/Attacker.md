@@ -68,7 +68,7 @@ description: "The Buggy loop holder releases the choke, restores inside frames, 
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Buggy Release to Guard: what does recognize the holder require?",
+      "name": "Buggy Release to Guard: which player controls the loop?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Begin underneath the opponent with your arm-and-leg Buggy enclosure still present."
@@ -76,7 +76,7 @@ description: "The Buggy loop holder releases the choke, restores inside frames, 
     },
     {
       "@type": "Question",
-      "name": "Buggy Release to Guard: what does unload the choke require?",
+      "name": "Buggy Release to Guard: what do you release before opening the loop?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Remove the choke pressure before opening the enclosure or asking the partner to change direction."
@@ -84,7 +84,7 @@ description: "The Buggy loop holder releases the choke, restores inside frames, 
     },
     {
       "@type": "Question",
-      "name": "Buggy Release to Guard: what does open the loop require?",
+      "name": "Buggy Release to Guard: which connection opens to free the loop?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Release the loop through a comfortable hip angle without pulling the raised knee against resistance."
@@ -92,7 +92,7 @@ description: "The Buggy loop holder releases the choke, restores inside frames, 
     },
     {
       "@type": "Question",
-      "name": "Buggy Release to Guard: what does restore inside frames require?",
+      "name": "Buggy Release to Guard: what do your inside frames protect?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Place inside frames as the enclosure opens to preserve space between the bodies."
@@ -100,7 +100,7 @@ description: "The Buggy loop holder releases the choke, restores inside frames, 
     },
     {
       "@type": "Question",
-      "name": "Buggy Release to Guard: what does insert the knee require?",
+      "name": "Buggy Release to Guard: what enters first as you recover guard?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Use the framed space to bring a knee inside and establish the required half-guard leg connection."
@@ -108,7 +108,7 @@ description: "The Buggy loop holder releases the choke, restores inside frames, 
     },
     {
       "@type": "Question",
-      "name": "Buggy Release to Guard: what does confirm half guard require?",
+      "name": "Buggy Release to Guard: what must you keep to confirm half guard?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The recovery is Half Guard/Bottom only once the leg connection exists; losing the loop without it leaves Side Control/Bottom."

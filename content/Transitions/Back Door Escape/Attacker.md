@@ -108,7 +108,7 @@ description: "How to execute Back Door Escape in BJJ. Attacking perspective with
     },
     {
       "@type": "Question",
-      "name": "Your opponent tightens their Darce as you begin the escape—should you continue?",
+      "name": "Back Door Escape, they tighten the Darce: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "If the choke tightens significantly during your escape attempt, immediately reassess. A partially executed back door that stalls puts you in worse position than the starting point. If you cannot complete the rotation and head extraction within 2-3 seconds, abandon the attempt and either return to arm extraction defense or tap if the choke is dangerously tight."

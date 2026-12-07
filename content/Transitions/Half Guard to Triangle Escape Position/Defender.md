@@ -56,7 +56,7 @@ description: "How to prevent the triangle escape position transition in BJJ. Rec
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the most critical window for preventing the triangle escape position from being established?",
+      "name": "Triangle Escape Position: when is the key window to stop it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The first two to three seconds after the opponent recognizes the triangle threat. During this window, the opponent is transitioning from offensive passing mindset to defensive survival and has not yet established arm protection, posting base, or posture recovery. Aggressive head pulling and angle optimization during this window can prevent the escape position from ever being established, making the finish dramatically more likely."
@@ -64,7 +64,7 @@ description: "How to prevent the triangle escape position transition in BJJ. Rec
     },
     {
       "@type": "Question",
-      "name": "How does threatening an armbar transition disrupt the opponent's escape sequence?",
+      "name": "Triangle Escape, armbar threat: what choice does it force on them?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The armbar threat forces the opponent to prioritize keeping their trapped arm's elbow pinned to their ribs, which reduces the range of motion and force they can generate during posture recovery. It also creates a decision dilemma: if they focus on posture recovery they expose the arm, if they focus on arm protection they cannot generate full escape power. This divided attention slows their transition and gives you more time to finish the triangle."
@@ -72,7 +72,7 @@ description: "How to prevent the triangle escape position transition in BJJ. Rec
     },
     {
       "@type": "Question",
-      "name": "They recover posture and start stacking you — how do you keep the triangle finish alive?",
+      "name": "Triangle, they posture and stack you: how do you keep the finish?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Angle your hips further laterally to maintain the perpendicular choking alignment despite the changed pressure angle. Use your hands on the back of their head to re-pull them down while simultaneously walking your shoulders away to create more distance for hip elevation. If the stack is deep, consider transitioning to an armbar or omoplata rather than fighting a losing battle against the stacking pressure."
@@ -80,7 +80,7 @@ description: "How to prevent the triangle escape position transition in BJJ. Rec
     },
     {
       "@type": "Question",
-      "name": "Why is controlling the opponent's free posting arm so important during the early transition phase?",
+      "name": "Triangle Escape Position: why control their free posting arm early?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The free posting arm is the structural foundation for the opponent's entire escape sequence. Without it, they cannot establish the base needed for posture recovery, cannot create the structural frame for stacking pressure, and cannot control your hips to prevent angle optimization. Removing this single element cascades through their entire escape plan, making every subsequent step significantly harder to execute."

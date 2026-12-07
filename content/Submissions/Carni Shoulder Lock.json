@@ -174,7 +174,7 @@
     ],
     "flashcards": [
       {
-        "question": "Carni Shoulder Lock: what does identify the shoulder capture require?",
+        "question": "Carni Shoulder Lock: what holds their upper arm?",
         "answer": "Begin in Carni/Bottom with the opposing shoulder and upper arm controlled; this is an upper-body lock.",
         "answer_line": "Upper arm held by the leg clamp",
         "distractors": {
@@ -185,10 +185,11 @@
           "trap": [
             "A calf slicer behind the knee"
           ]
-        }
+        },
+        "id": "0000b9c5"
       },
       {
-        "question": "Carni Shoulder Lock: what does retain the triceps require?",
+        "question": "Carni Shoulder Lock: where do you keep their upper arm?",
         "answer": "Keep control of the triceps so the opponent cannot freely withdraw the upper arm.",
         "answer_line": "Upper arm close to controlling leg",
         "distractors": {
@@ -199,10 +200,11 @@
           "trap": [
             "Rotating loaded shoulder explosively"
           ]
-        }
+        },
+        "id": "bdc6d8ca"
       },
       {
-        "question": "Carni Shoulder Lock: what does control the wrist require?",
+        "question": "Carni Shoulder Lock: how do you control the wrist?",
         "answer": "Secure the wrist while keeping the shoulder and elbow within a comfortable, controlled range.",
         "answer_line": "Wrist held with the elbow aligned",
         "distractors": {
@@ -213,10 +215,11 @@
           "trap": [
             "A kneebar against the lower leg"
           ]
-        }
+        },
+        "id": "33a59537"
       },
       {
-        "question": "Carni Shoulder Lock: what does support the knee require?",
+        "question": "Carni Shoulder Lock: what supports your raised knee?",
         "answer": "Turn through the hip to support the raised knee; never pull the foot against a fixed knee.",
         "answer_line": "Hip angle supports the leg enclosure",
         "distractors": {
@@ -227,10 +230,11 @@
           "trap": [
             "A heel-hook grip on the ankle"
           ]
-        }
+        },
+        "id": "b2076e59"
       },
       {
-        "question": "Carni Shoulder Lock: what does take up the shoulder slack require?",
+        "question": "Carni Shoulder Lock: how do you take up the shoulder slack?",
         "answer": "Use a small controlled adjustment through the leg-assisted arm clamp. Stop before pain or forced joint movement.",
         "answer_line": "Gradual shoulder loading",
         "distractors": {
@@ -241,10 +245,11 @@
           "trap": [
             "A calf slicer behind the knee"
           ]
-        }
+        },
+        "id": "772710ef"
       },
       {
-        "question": "Carni Shoulder Lock: what does release completely require?",
+        "question": "Carni Shoulder Lock: what do you unload first when you release?",
         "answer": "Release at any tap or verbal signal. Remove wrist leverage and shoulder pressure before unwinding the leg connection.",
         "answer_line": "Unload wrist & shoulder before legs",
         "distractors": {
@@ -255,7 +260,8 @@
           "trap": [
             "Rotating loaded shoulder explosively"
           ]
-        }
+        },
+        "id": "a7fccee1"
       }
     ]
   },
@@ -342,8 +348,9 @@
         "answer": "Stop at a tap, verbal signal, distress, or a loaded joint or neck. Release before changing direction."
       },
       {
-        "question": "Against Carni Shoulder Lock, does interrupting one grip guarantee a new position?",
-        "answer": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed."
+        "question": "Carni Shoulder Lock: does one broken grip free you?",
+        "answer": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed.",
+        "id": "e3e33eb1"
       }
     ],
     "training_progressions": [

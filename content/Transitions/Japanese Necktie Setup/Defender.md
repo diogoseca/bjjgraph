@@ -88,7 +88,7 @@ description: "How to defend against Japanese Necktie Setup in BJJ. Recognition c
     },
     {
       "@type": "Question",
-      "name": "Why should you turn toward the attacker rather than away when defending the Japanese Necktie?",
+      "name": "Japanese Necktie, defending: which way do you turn?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Turning toward the attacker reduces the perpendicular angle they need for the rolling finish and compresses the space available for their choking arm to work. Turning away extends your neck and aligns your body with their desired rolling direction, essentially helping complete the technique. Moving into the attacker also puts your far shoulder closer to their chest, making it harder for them to thread the arm deeper, and may expose opportunities to recover guard by getting your chest facing theirs."

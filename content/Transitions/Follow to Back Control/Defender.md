@@ -56,7 +56,7 @@ description: "How to defend against Follow to Back Control in BJJ. Recognition c
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest cue that they are switching from leg attack to taking your back?",
+      "name": "Leg attack to back take: what's the earliest cue you feel?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is feeling the figure-four leg configuration release combined with a forward push off your trapped leg. The attacker actively pushes away from your leg to generate momentum toward your upper body. This release of leg pressure is the signal to immediately accelerate your rotation or prepare defensive frames."
@@ -64,7 +64,7 @@ description: "How to defend against Follow to Back Control in BJJ. Recognition c
     },
     {
       "@type": "Question",
-      "name": "They released their legs and are following your rotation — re-engage legs or keep turtling?",
+      "name": "Inversion, they release their legs and follow: what do you do next?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "In most cases, continue to turtle. Once the attacker has released and committed their hips to following, attempting to re-engage legs requires reversing your momentum entirely, which is slower than their forward drive. Complete your rotation to consolidated turtle where you have established defensive options. Only reverse direction if you detect the release very early and the attacker hesitates before committing to the follow."
@@ -72,7 +72,7 @@ description: "How to defend against Follow to Back Control in BJJ. Recognition c
     },
     {
       "@type": "Question",
-      "name": "The attacker has established seat belt but no hooks—what is your immediate defensive priority?",
+      "name": "Seatbelt, no hooks yet: what is your first defensive priority?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Your immediate priority is preventing hook insertion, specifically the bottom hook. Use your bottom leg to kick back and strip any hooking attempts while pinching your knees together. Simultaneously, fight the underhook arm of the seat belt by stripping it with two-on-one control. Without hooks, the attacker cannot consolidate back control even with seat belt, giving you time to create escape angles."
@@ -80,7 +80,7 @@ description: "How to defend against Follow to Back Control in BJJ. Recognition c
     },
     {
       "@type": "Question",
-      "name": "What body position should you maintain during the inversion rotation to minimize back exposure?",
+      "name": "Inversion rotation: what body position minimizes back exposure?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Maintain chin tucked tightly to chest, elbows driven into your knees creating a tight shell, and a rounded upper back. Your rotation should be compact and fast rather than extended and slow. Keep your arms connected to your torso throughout—never extend them behind you. This compact defensive ball minimizes the surface area the attacker can grip during the transition."
@@ -88,7 +88,7 @@ description: "How to defend against Follow to Back Control in BJJ. Recognition c
     },
     {
       "@type": "Question",
-      "name": "How does the timing of your initial inversion affect your vulnerability to the back take?",
+      "name": "Ushiro Ashi inversion: what speed keeps them off your back?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Slow, telegraphed inversions give the attacker time to read the rotation and prepare their release and follow. Fast, explosive inversions create separation between you and the attacker, making it harder for them to track your rotation and arrive at your back in time. The ideal inversion is committed, explosive, and completed in a single motion rather than a gradual rotation that the attacker can pace themselves against."
@@ -96,7 +96,7 @@ description: "How to defend against Follow to Back Control in BJJ. Recognition c
     },
     {
       "@type": "Question",
-      "name": "Your opponent has one hook in and seat belt—what escape direction should you pursue?",
+      "name": "Back control, seatbelt and one hook: which way do you turn?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Escape toward the side of the inserted hook. By turning into the hook, you can use your hip movement to strip it by extending your leg and using knee pressure against their foot. Escaping away from the hook tightens it and makes removal harder. Simultaneously, fight the seat belt underhook with two-on-one grips to create upper body separation as you turn."

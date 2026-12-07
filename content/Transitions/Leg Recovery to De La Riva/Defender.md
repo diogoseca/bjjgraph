@@ -56,7 +56,7 @@ description: "How to defend against Leg Recovery to De La Riva in BJJ. Maintain 
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest recognition cue that your opponent is attempting Leg Recovery to De La Riva?",
+      "name": "Leg Recovery to De La Riva: what do you feel first from them?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is feeling them hip escape away from you while simultaneously establishing a frame on your shoulder or bicep. This hip escape is the prerequisite for their leg extraction—without it, the leg cannot travel in the circular arc needed to clear your control. Feeling this movement should trigger immediate forward pressure or advancement."
@@ -64,7 +64,7 @@ description: "How to defend against Leg Recovery to De La Riva in BJJ. Maintain 
     },
     {
       "@type": "Question",
-      "name": "Holding leg drag control, why does hip-level weight stop leg extraction better than chest pressure?",
+      "name": "Leg Drag control: why does hip-level weight beat chest pressure?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Hip-level weight pins their pelvis to the mat, which directly prevents the hip escape that creates the angle needed for extraction. Chest-level pressure may feel heavy but leaves their hips mobile—they can shrimp away and create the arc path for their trapped leg. The extraction requires hip movement first, so controlling their hips addresses the root cause rather than a symptom."
@@ -72,7 +72,7 @@ description: "How to defend against Leg Recovery to De La Riva in BJJ. Maintain 
     },
     {
       "@type": "Question",
-      "name": "They partly freed the leg from your leg drag but no DLR hook yet — best response?",
+      "name": "Leg Drag, their leg partly free, no DLR hook yet: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately re-drag their leg by gripping the ankle or knee and pulling it back across their body before the hook lands behind your knee. This window between extraction and hook insertion is typically under one second, so you must react instantly. If you are too slow for the re-drag, accelerate to side control consolidation rather than fighting a half-established DLR guard."
@@ -80,7 +80,7 @@ description: "How to defend against Leg Recovery to De La Riva in BJJ. Maintain 
     },
     {
       "@type": "Question",
-      "name": "When should you abandon maintaining leg drag and accelerate to side control instead?",
+      "name": "Leg Drag, top: when do you stop holding it and go to side control?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Abandon the leg drag when you feel the opponent has created significant angle through hip escape and their free leg is actively pushing your hip away. At this point, fighting to maintain the drag is a losing battle. Instead, use their movement as an opportunity to drive your crossface through and slide past their recovering legs into side control. A consolidated side control is far better than a contested leg drag."
@@ -88,7 +88,7 @@ description: "How to defend against Leg Recovery to De La Riva in BJJ. Maintain 
     },
     {
       "@type": "Question",
-      "name": "How do you shut down the opponent's free leg from creating space during their recovery attempt?",
+      "name": "Leg Drag, top: how do you stop their free leg making space?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Use your free hand to control or redirect their pushing leg—either grip their knee and pin it to the mat, or use your forearm to deflect the push laterally rather than letting it connect with your hip. Alternatively, drive your hip forward into their push to neutralize the space creation through pressure rather than grip. The free leg is their primary tool for space creation, so addressing it early shuts down the entire extraction sequence."

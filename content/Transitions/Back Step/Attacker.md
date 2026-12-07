@@ -74,7 +74,7 @@ description: "How to execute Back Step in BJJ. Attacking perspective with setup,
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the most critical element of pressure to establish before attempting the back step?",
+      "name": "Back Step top: what pressure do you establish first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Forward chest pressure driving down toward the opponent's upper body is the most critical element. This pressure prevents them from sitting up and maintaining strong leg entanglement structure, and it creates the conditions necessary for successfully clearing your trapped leg and passing to side control. Without sufficient chest pressure, opponents can easily sit up, strengthen their leg control, and prevent the pass entirely."
@@ -82,7 +82,7 @@ description: "How to execute Back Step in BJJ. Attacking perspective with setup,
     },
     {
       "@type": "Question",
-      "name": "Why is controlling the opponent's near arm essential before executing the back step?",
+      "name": "Back Step top: why control their near arm before you step?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Controlling the near arm prevents the opponent from creating frames that push your chest away and maintain distance. Frames allow them to keep strong leg control and better attacking positions. By securing their near arm (wrist, sleeve, or tricep grip), you remove their ability to post and create space, making your forward pressure and back step movement much more effective and difficult to counter."
@@ -90,7 +90,7 @@ description: "How to execute Back Step in BJJ. Attacking perspective with setup,
     },
     {
       "@type": "Question",
-      "name": "How does the size and commitment of your back step movement affect the success of the pass?",
+      "name": "Back Step top: how big and committed should your step be?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "A large, committed back step that brings your entire leg over the opponent's body in one motion is essential for success. Small, hesitant steps leave your leg trapped halfway and allow the opponent to maintain partial control or recover full guard. The back step should be deliberate and explosive, with your knee ending near their far shoulder area, completely clearing their body and changing your angle of attack. Half-committed steps are one of the most common reasons for technical failure."
@@ -98,7 +98,7 @@ description: "How to execute Back Step in BJJ. Attacking perspective with setup,
     },
     {
       "@type": "Question",
-      "name": "From outside ashi, when should you back step and when must you abort it?",
+      "name": "Back Step, outside ashi: when do you go, and when do you abort?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The back step is most effective when initiated early in the leg entanglement sequence, particularly when the opponent is entering or establishing outside ashi-garami but has not yet locked in tight heel hook controls. If the opponent successfully locks in a tight heel hook configuration with both legs locked and good grip position on your heel, you should abandon the back step attempt entirely and focus on immediate heel hook defense (hiding heel, turning knee inward, stripping grips). Attempting to back step from a locked heel hook position puts your knee and ankle at severe injury risk."
@@ -106,7 +106,7 @@ description: "How to execute Back Step in BJJ. Attacking perspective with setup,
     },
     {
       "@type": "Question",
-      "name": "How do you adjust your back step if they switch from outside ashi to inside ashi?",
+      "name": "Back Step, they switch to inside ashi: what do you adjust?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When the opponent transitions to inside ashi during your pass attempt, you must adjust by placing extra emphasis on heel protection as you execute the back step. Your heel is now closer to their body and more vulnerable to heel hook attacks. Focus on hiding your heel by keeping your knee turned inward, and consider using your free hand to strip any grips they establish on your heel before completing the step. The basic mechanics remain the same, but your defensive awareness must increase. If they achieve strong inside ashi controls with good heel exposure, consider alternative escapes rather than forcing the back step."
@@ -114,7 +114,7 @@ description: "How to execute Back Step in BJJ. Attacking perspective with setup,
     },
     {
       "@type": "Question",
-      "name": "What are the key differences in execution between gi and no-gi back step passing?",
+      "name": "Back Step passing: what sets gi apart from no-gi?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "In gi back step passing, you have more grip options for controlling the near arm (sleeve grips, belt grips) and establishing your crossface (collar and lapel grips). These grips provide more secure control but can slow down your movement. In no-gi, you rely more on direct body contact, underhooks, overhooks, and wrist control. The no-gi version requires more explosive movement and tighter pressure since grips are less secure. No-gi also sees faster transitions and counters, so your back step commitment must be even more decisive. The fundamental mechanics remain identical, but grip strategies and pressure maintenance differ significantly."

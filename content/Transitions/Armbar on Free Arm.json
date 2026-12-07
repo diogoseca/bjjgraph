@@ -231,7 +231,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the optimal timing window to initiate the armbar attack from Gift Wrap?",
+        "question": "Gift Wrap, armbar on free arm: when is the best time to start?",
         "answer": "The optimal timing is when the opponent extends their free arm to defend choke attempts, create framing distance, or break grips. These defensive actions necessarily extend and expose the arm, creating the vulnerability needed for armbar attack. Attacking before they extend makes arm isolation difficult, so you should threaten the choke first to bait the arm extension.",
         "answer_line": "When they extend arm to defend",
         "distractors": {
@@ -242,10 +242,11 @@
           "trap": [
             "Release Gift Wrap to bait arm"
           ]
-        }
+        },
+        "id": "d688d213"
       },
       {
-        "question": "What entry requirements must be present before you attempt this transition?",
+        "question": "Gift Wrap armbar on the free arm: what must you have before starting?",
         "answer": "You need established Gift Wrap control with one arm trapped across the opponent's body, maintained hooks or body triangle as your back control foundation, and the opponent's free arm must be extended or reaching away from their centerline. Your chest-to-back connection must be intact, and you need clear control of the free arm's wrist before initiating rotation.",
         "answer_line": "Gift Wrap + hooks + arm extended",
         "distractors": {
@@ -256,10 +257,11 @@
           "trap": [
             "Release hooks to grab the wrist"
           ]
-        }
+        },
+        "id": "ed6e759f"
       },
       {
-        "question": "What is the most critical hip movement during the transition from Gift Wrap to armbar?",
+        "question": "Gift Wrap to armbar: what is the most important hip movement?",
         "answer": "The hip pivot from behind the opponent to a perpendicular angle is the most critical movement. Your bottom hip must drive toward their shoulder as you rotate, creating the proper armbar angle where your hips sit tight against their shoulder joint. This perpendicular alignment is what generates effective hyperextension leverage when you bridge.",
         "answer_line": "Pivot hips perpendicular to shoulder",
         "distractors": {
@@ -270,10 +272,11 @@
           "trap": [
             "Stay squared up behind them"
           ]
-        }
+        },
+        "id": "7da9ead2"
       },
       {
-        "question": "Gift wrap: they post their free hand on the mat as a frame — how do you adjust the armbar?",
+        "question": "Gift Wrap, they post their free hand: how do you adjust the armbar?",
         "answer": "A posted hand is an ideal opportunity because the arm is extended and bearing weight, making it difficult to retract quickly. Secure wrist control on the posted hand with your non-Gift-Wrap arm, then immediately begin threading your leg over their head. The weight they have committed to the post actually works against them by preventing arm retraction during your transition.",
         "answer_line": "Control wrist, thread leg over head",
         "distractors": {
@@ -284,10 +287,11 @@
           "trap": [
             "Release Gift Wrap to chase post"
           ]
-        }
+        },
+        "id": "ee56bf90"
       },
       {
-        "question": "What grip configuration should you use on the free arm during the attack?",
+        "question": "Armbar on free arm from Gift Wrap: how do you grip the free arm?",
         "answer": "Control the free arm at the wrist or lower forearm with your non-Gift-Wrap hand, pulling it toward your chest centerline. Your Gift Wrap arm maintains the trap on the opposite arm. During the finish, both hands coordinate on the free arm's wrist while your body positioning and the Gift Wrap's mechanical lock maintain the trapped arm. The wrist grip should orient their thumb toward the ceiling.",
         "answer_line": "Wrist grip, thumb toward ceiling",
         "distractors": {
@@ -298,10 +302,11 @@
           "trap": [
             "Release Gift Wrap for double grip"
           ]
-        }
+        },
+        "id": "f3c55787"
       },
       {
-        "question": "In which direction should the breaking force be applied during the armbar finish?",
+        "question": "Armbar on free arm finish: what forces break the arm?",
         "answer": "The primary breaking force comes from three simultaneous vectors: hip bridge driving upward into the elbow joint from below, wrist pull bringing their hand toward your chest along your centerline, and knee squeeze pinching the upper arm in place between your thighs. The hip bridge is the dominant force vector, driving the fulcrum up into the back of the elbow while the arm is held straight by the wrist control.",
         "answer_line": "Bridge up, wrist pull, knee squeeze",
         "distractors": {
@@ -312,10 +317,11 @@
           "trap": [
             "Release knees, bridge harder"
           ]
-        }
+        },
+        "id": "275f58f5"
       },
       {
-        "question": "Armbar on the free arm: they hitchhiker-rotate toward the trapped arm — your response?",
+        "question": "Gift Wrap armbar, they hitchhike toward the trapped arm: what now?",
         "answer": "Follow their rotation by transitioning to a belly-down armbar position, maintaining strong knee pinch throughout. Do not fight against their rotation direction. Instead, use their momentum to spin into a prone position where you maintain the arm. If they rotate far enough, you can also use the movement to retake back control or transition to mounted armbar.",
         "answer_line": "Follow rotation, go belly-down",
         "distractors": {
@@ -326,10 +332,11 @@
           "trap": [
             "Let go and re-shoot armbar"
           ]
-        }
+        },
+        "id": "d0c370e2"
       },
       {
-        "question": "Gift wrap: they retract the free arm before you finish the armbar — what chain attacks remain?",
+        "question": "Gift Wrap, free arm pulls back early: which attack do you return to?",
         "answer": "Immediately return to rear naked choke threats since retracting the arm typically requires removing it from neck defense. If they protect the neck instead, reattempt the armbar when the arm extends again. You can also transition to crucifix if their arm positioning allows trapping both arms, or advance to technical mount while maintaining the Gift Wrap to create new attacking angles.",
         "answer_line": "Return to rear naked choke",
         "distractors": {
@@ -340,10 +347,11 @@
           "trap": [
             "Release back control to re-grab"
           ]
-        }
+        },
+        "id": "c69eaacf"
       },
       {
-        "question": "Why is releasing the Gift Wrap control the single most common reason this technique fails?",
+        "question": "Gift Wrap armbar: why does releasing the Gift Wrap make it fail?",
         "answer": "The Gift Wrap trap is the foundation of the entire attack because it removes half the opponent's defensive tools. When released, the opponent immediately recovers two-handed defense, allowing them to grip fight, frame, bridge effectively, and coordinate escape movements. The armbar attempt becomes dramatically harder because the opponent can use both arms to stack, extract the attacked arm, or create defensive connections that a single arm cannot achieve.",
         "answer_line": "Opponent regains two-hand defense",
         "distractors": {
@@ -354,10 +362,11 @@
           "trap": [
             "Release it to free your hands"
           ]
-        }
+        },
+        "id": "15f591c6"
       },
       {
-        "question": "How does proper leg placement across the opponent's face contribute to finishing success?",
+        "question": "Armbar on free arm: what does your leg across their face do?",
         "answer": "The leg across the face serves three critical functions: it prevents the opponent from posturing up or stacking forward to relieve elbow pressure, it blocks them from turning their head and shoulders into you which would allow escape, and the calf hooking past their far shoulder acts as a lever that keeps their upper body pinned flat. Without deep leg placement, the opponent retains the ability to change body angle and defeat the armbar mechanics.",
         "answer_line": "Blocks posture, stack, and turn",
         "distractors": {
@@ -368,7 +377,8 @@
           "trap": [
             "Keep leg light, allow posture"
           ]
-        }
+        },
+        "id": "f4909c36"
       }
     ],
     "safety_considerations": "The armbar hyperextends the elbow joint and can cause serious ligament damage, dislocation, or fracture if applied too quickly or powerfully. Always apply pressure gradually in training, giving your partner adequate time to tap. Release immediately when you feel or hear a tap, and never hold through a tap during drilling. Partners should tap early before feeling significant pain, as joint damage can occur very quickly once the elbow begins extending past its natural range. Avoid explosive bridging during practice - save full-speed application for competition only. If your partner has elbow injuries or hyper-mobility issues, use extra caution or avoid this technique entirely. Never apply armbars on partners who are unfamiliar with proper tap protocols.",

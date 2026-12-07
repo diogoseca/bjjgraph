@@ -24524,7 +24524,76 @@ rulesets). Info 4 (older than CAP1): a throw in the capstone's own `rollFromPosi
 ordinary roll cannot end as the capstone and write. content-capstone.spec.ts: two CAP1 tests; L1 (CAP1's null) red at the
 first only, I4 (no catch) red at the second only, its write shown (attempts.white 2 -> 3).
 
-## v1.365.0 — Hovering a node lights it as the selected node is lit: its bloom and its edges (HOVER2)
+## v1.369.0 — 4,171 more questions, shorter and clearer, every card's progress kept; 24 yes/no cards ask for recall (WORD1 B4; the owner's U238 a, 1 to 7 Dec 2026)
+
+**What a player sees:** the next 4,171 most-met long questions (ranks 2,001 to 6,000 by the rating's weight, plus the named
+follow-ups below; 4,176 cards in 487 files, 22.3% of gi card traffic), reworded under the owner's card style
+(`docs/Content.md`). Each card carries `id` = the hash of the question it replaced, so no grade, schedule or shared group moves
+(CARD1-S2). Average 86.2 → 63.7 characters, longest 70, 947 at 60 or under; 158 are safety-critical cards. **24 yes/no cards**
+on transition decks ("…does interrupting one grip guarantee a new position?", answer "No. …") now ask for recall, and each
+gains an answer line written from its own answer ("The remaining body and leg controls"), which the app shows as the short
+answer; the full answer is unchanged. **10 more such cards sit on submission decks**, whose answer lines graph.json does not
+carry outside the 30 reviewed decks (`REVIEWED_SUBMISSION_MC_DECKS`, D-321), so the app would show "No." under a recall
+question: 7 keep a short yes/no question instead ("Carni Shoulder Lock: does one broken grip free you?"), and 3 keep dev's
+text, already 70 or under ("Does entering Kimura from Triangle Control complete the submission?"). Found by the capture
+package's own rule (every planned answer line must reach its wire slot), before any capture. With a real answer instead of "No.", those cards now build multiple choice:
+the MC audit counts 72 of 72 cards viable in the 24 decks that hold them (48 before), so `tests/artifacts/mc_worklist.json`,
+which `validate:mc` rewrites on every run and nothing reads, is re-emitted in the same change (its deck list unchanged).
+The question-length ratchet's baseline moves 17,745 → 13,671 in the same change (`check_question_length.py --accept
+--reason`).
+
+**Proved on production first (PRODPROBE, 7 Dec, v1.363.0):** a guest in a fresh headless browser on bjjgraph.org (every
+request off the origin and every non-GET aborted), seeded with progress under the OLD wording's keys for seven cards of B1 to B3
+(a position, a technique, a submission, an escape, a yes/no, B2's split shared question and one shared by 22 decks): each
+reads its grade and due date on its new wording, the due count is the four owed, Practice lists their decks as Review and
+offers none as new; an unseeded reworded control shows as new; the split's other copy, which took its own id in B2, starts
+new there, as planned. `reports/wording.md`, PRODPROBE.
+
+**The batch** (`scripts/rewrite_questions.py`, one batch of 4,174 texts in traffic order, plus the follow-ups by name):
+- **The follow-ups:** 2 decks that asked one question twice (Combat Base, Electric Chair: worded apart, one fact each, the
+  B2 ruling (a)); 12 cards whose question held its answer (each now asks for it); 172 cards of one broken template (all
+  rewritten); the 34 yes/no cards (answer lines first, then reworded). 7 other cards keep a short yes/no question, because
+  their own answer line is "Yes" or "No".
+- **Hard 70:** the first pass (a soft 70) returned 2,096 rewrites over 70: B4's texts often lack the position's name, and
+  naming it first made them longer. Those were rerun with the batch's limit at 70.
+- **Written** by Sonnet 5.5, **judged** by Opus 5.5, **read card by card** by the wording seat: 407 overrides, most of them
+  fragments the hard limit made ("…: best response?"), the rest a wrong role, an answer given away, a lost condition or an
+  invented trigger. Re-judged: 4,167 "same"; 3 "unsure" (cards whose answer line is empty or odd in the card itself); 4
+  "changed" kept on purpose (the two Combat Base twins worded apart, and two whose new text fits the answer line better).
+- **One card by hand:** `content/Positions/Demi Guard.json` is not in the house JSON format, and the tool refuses to reformat
+  a whole file, so its one card was reworded in place with its key and skipped in the batch.
+- **A tool fault found** (not fixed here): when one chunk of `--propose` or `--judge` fails, the main loop stops saving, but the
+  pool still runs, and pays for, every queued chunk. Nothing was lost: the saved call envelopes were taken through the tool's
+  own check.
+
+**Checked:**
+- `--verify-batch --base 1a2714c95` (the answer-line commit): 21,719 cards compared; the only faults are the 10 submission
+  cards above, changed by hand after the batch, and the hand-edited Demi Guard card.
+- `check_card_keys.py --baseline-ref origin/dev`: 22,328 kept by their key, 4,176 reworded with their id.
+- `check_shared_questions.py`: 84 groups, all 54 with different answers reviewed; `validate_json --all` valid; the ratchet OK
+  at 13,671.
+- No replaced text in the payload, graph.json or the 475 changed pages (dev's copies hold them all). The pages move in 2,160 FAQ
+  question names only. graph.json moves in card objects' question and id (the 24 also in their answer line), plus two
+  submission hub lists that grow in graph.json only (belly-down-armbar 18 → 19, loop-choke 7 → 9: B3's near-duplicate effect;
+  no wire deck changes its card count, and graph-data.json is byte-identical with either graph.json).
+- After the merge of dev v1.363.0, and again after the 10 cards: md, hubs, graph-base and graph-strength reproduce the tree
+  (only graph.json's `generated` stamp differs).
+- **Two spec premises the batch moved, each fixed in the spec:** `sidebar.spec.ts` seeded its owed review under
+  `qhash(card.q)`, but a card's progress is keyed by `cardKey(card)` (CARD1-S2), its `k` once reworded; B4 reworded the card it
+  picks (3-4 Mount Top's first), so nothing was owed and "the closed drawer's icon wears an amber dot" went red on the PR's
+  shard 4 (dueCount 0 under the hash, 1 under `cardKey`). Its three seeds now use `cardKey`. `answer-mode.spec.ts` named a
+  deck with a card whose options need another deck; B4's answer line moved that deck off the list, and it now names Carni
+  Shoulder Lock Defender. A spec that keys progress by a question's hash, or names a deck for its current answers, breaks
+  whenever a batch rewords that card.
+
+**Payload** (against the capture of v1.355.0, dev's census tree; dev's content since is the same):
+- 678 on-demand deck chunks: −32,474 B raw, +9,300 B gzip (the random 8-hex ids do not compress);
+- the deck manifest, the live files, `curriculum.json`, graph-data.json and every dossier chunk are byte-identical, so no study
+  bundle moves.
+
+**Tokens (B4):** the writer $8.78 + $6.49 (the hard-70 rerun), the judge $20.19 + $9.79; total $45.25.
+
+## v1.374.0 — Hovering a node lights it as the selected node is lit: its bloom and its edges (HOVER2), and a pulse (HOVER3)
 
 **The ask** (the owner, 5 Dec 2026, on the hover shipped in v1.353.0): "Hovering a node on the map does what selecting it
 does, without opening its article -> show me the before/after pls cos i dont see anything, maybe what you did was a miss, i

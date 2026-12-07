@@ -259,7 +259,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the most critical grip to maintain throughout the S Mount Armbar Setup transition?",
+        "question": "S-Mount Armbar: which grip do you keep through the fall-back?",
         "answer": "Two-on-one wrist control on the trapped arm is the non-negotiable grip maintained from S Mount through armbar control. Losing wrist control at any point during the transition allows the opponent to retract their arm and escape. Both hands should grip the wrist or forearm with thumbs on the inside, maintaining constant inward tension throughout the fall-back.",
         "answer_line": "Two-on-one wrist control",
         "distractors": {
@@ -270,10 +270,11 @@
           "trap": [
             "One hand grip, free hand frames"
           ]
-        }
+        },
+        "id": "163660a6"
       },
       {
-        "question": "S-mount armbar: they grab their own collar as you fall back—how do you respond?",
+        "question": "S-Mount Armbar, they grab their collar: what do you do?",
         "answer": "Address the collar grip before continuing the transition. Use both hands to pry their fingers off the collar one at a time, or wedge your forearm under their wrist to lever the grip open. If the grip is too strong to break, switch to a mounted triangle by threading your leg under their chin, as the bent arm creates the necessary opening for the triangle configuration.",
         "answer_line": "Pry grip off or switch triangle",
         "distractors": {
@@ -284,10 +285,11 @@
           "trap": [
             "Rip the arm to break the grip"
           ]
-        }
+        },
+        "id": "abc9096b"
       },
       {
-        "question": "Why must you pinch your knees together before leaning back into armbar control?",
+        "question": "S Mount Armbar: why pinch your knees before leaning back?",
         "answer": "Pinching knees creates a secondary control mechanism trapping the arm between your thighs independently of hand grips. During the fall-back, your body changes angle and hands may need to readjust. Without the knee pinch, the arm can slip out laterally through this adjustment window. The compression also makes arm retraction mechanically more difficult for the defender.",
         "answer_line": "Secondary control, arm can't slip",
         "distractors": {
@@ -298,10 +300,11 @@
           "trap": [
             "Squeeze legs, let go of wrist"
           ]
-        }
+        },
+        "id": "cc8ed2ad"
       },
       {
-        "question": "What should you do if the opponent bridges and creates significant space during your transition?",
+        "question": "S Mount armbar, they bridge and create space: what do you do?",
         "answer": "Immediately assess whether you can complete the armbar from the adjusted position. If wrist control is intact and the arm remains between your legs, follow their movement and finish from the new angle. If space is too great and control is compromised, abandon the armbar attempt and recover mount position before the opponent can fully escape. Remaining in a compromised half-committed position is the worst option.",
         "answer_line": "Follow if secure else reset mount",
         "distractors": {
@@ -312,10 +315,11 @@
           "trap": [
             "Stay in half-committed spot"
           ]
-        }
+        },
+        "id": "1c4bd72c"
       },
       {
-        "question": "How do you prevent the opponent's free arm from interfering with the armbar setup?",
+        "question": "S Mount Armbar Setup: how do you stop their free arm interfering?",
         "answer": "Before committing to the fall-back, use your near knee to pin the opponent's free arm against their body or the mat. Apply downward pressure through your shin across their chest to limit arm mobility. If their free hand reaches despite knee pressure, use your near hand momentarily to deflect it before re-gripping the wrist. Neutralizing the free arm eliminates the opponent's primary defensive tool.",
         "answer_line": "Pin free arm with near knee",
         "distractors": {
@@ -326,10 +330,11 @@
           "trap": [
             "Release wrist to block free arm"
           ]
-        }
+        },
+        "id": "b2924046"
       },
       {
-        "question": "What is the optimal body positioning during the fall-back transition from S Mount to armbar control?",
+        "question": "S-Mount fall-back to armbar: how do you use your hips?",
         "answer": "Your hips should maintain constant contact with the opponent's shoulder throughout, serving as a pivot point. Lead the lean-back with your hips rather than shoulders, allowing weight to transfer gradually. Your legs tighten during descent: the leg over the head drops snug against the face while the leg across the torso maintains chest control. The transition should feel like a controlled descent with the arm locked between your legs.",
         "answer_line": "Hips stay glued, lead with hips",
         "distractors": {
@@ -340,10 +345,11 @@
           "trap": [
             "Separate hips to gain angle"
           ]
-        }
+        },
+        "id": "9a6444db"
       },
       {
-        "question": "When is the optimal timing window to initiate the S Mount Armbar Setup?",
+        "question": "S Mount Armbar Setup: when do you start it?",
         "answer": "The optimal window is when the opponent's defensive resources are depleted: after a failed escape attempt, during a pause to rest, or when they commit their free hand to pushing your base rather than defending the arm. Initiate when all control points are confirmed: wrist control secure, hip sealed against shoulder, knees pinched, and free arm neutralized. Never initiate during an active bridge or explosive escape attempt.",
         "answer_line": "After failed escape, controls set",
         "distractors": {
@@ -354,10 +360,11 @@
           "trap": [
             "During an active bridge attempt"
           ]
-        }
+        },
+        "id": "410fa3c4"
       },
       {
-        "question": "What distinguishes a successful S Mount Armbar Setup from one that fails?",
+        "question": "S-Mount Armbar: what sets a working setup apart from a failing one?",
         "answer": "Successful setups maintain continuous pressure throughout the transition with no gaps in control. The arm stays trapped at every phase, hips never separate from the shoulder, and wrist control is never released. Failed setups typically have a moment where one control element is abandoned before the next is established, creating a window for arm retraction or escape. The setup should feel like tightening a system, not jumping between positions.",
         "answer_line": "No gaps, controls stack not swap",
         "distractors": {
@@ -368,10 +375,11 @@
           "trap": [
             "Release one grip before next"
           ]
-        }
+        },
+        "id": "93cf2896"
       },
       {
-        "question": "How do you adjust the setup when your opponent is significantly larger or stronger than you?",
+        "question": "S Mount Armbar vs a bigger opponent: how do you adjust the setup?",
         "answer": "Focus on leverage and timing rather than matching their strength. Ensure the hip-to-shoulder seal is airtight before committing, as larger opponents can power through gaps. Use the controlled squeeze transition variant, confirming each control point before advancing. Time the fall-back to coincide with their exhaustion after a failed escape rather than fighting their fresh defensive strength. The S Mount's mechanical advantage is strength-independent when properly applied.",
         "answer_line": "Leverage & timing, seal airtight",
         "distractors": {
@@ -382,10 +390,11 @@
           "trap": [
             "Muscle through with power"
           ]
-        }
+        },
+        "id": "3dae4a13"
       },
       {
-        "question": "What signals indicate you should abandon the armbar setup and return to S Mount or standard mount?",
+        "question": "S-Mount Armbar: what tells you to abandon it and return to mount?",
         "answer": "Abandon when you lose wrist control and cannot immediately re-grip, when the opponent creates significant lateral space through hip escape that breaks your knee pinch, or when their bridge disrupts your base to the point where you risk being reversed. The key indicator is whether you still have redundant control: if only one control element remains such as just wrist control or just knee pinch but not both, the setup is compromised. Returning to mount preserves positional dominance rather than gambling on a deteriorating submission attempt.",
         "answer_line": "Only one control point remains",
         "distractors": {
@@ -396,7 +405,8 @@
           "trap": [
             "Push through to finish anyway"
           ]
-        }
+        },
+        "id": "f0b751c3"
       }
     ],
     "safety_considerations": "The S Mount Armbar Setup transitions directly into armbar control where hyperextension of the elbow joint is the submission mechanism. Apply pressure gradually and progressively during drilling, never jerking or cranking the arm. Partners should establish clear tap signals before drilling. When the arm reaches full extension against resistance, the submission is complete - release immediately upon tap. During live training, be cautious during the fall-back phase where momentum can accelerate arm extension beyond the partner's ability to tap in time. Always prioritize training partner safety over submission completion.",
@@ -502,7 +512,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the earliest recognition cue that your opponent is initiating the S Mount Armbar Setup?",
+        "question": "S Mount, defending: what is the earliest sign of the armbar setup?",
         "answer": "The earliest cue is when the attacker shifts from single-hand or positional control to a deliberate two-on-one grip on your wrist. This grip change signals commitment to the arm attack rather than general S Mount maintenance. The moment you feel both hands securing your wrist, immediately reinforce your collar grip and prepare your free hand for defensive framing.",
         "answer_line": "Two-on-one grip on your wrist",
         "distractors": {
@@ -513,10 +523,11 @@
           "trap": [
             "Wait until armbar locks in"
           ]
-        }
+        },
+        "id": "4146b22c"
       },
       {
-        "question": "Why defend during the S-mount to armbar transition rather than after the lock is set?",
+        "question": "S Mount to armbar, defending: why act during the transition?",
         "answer": "During the transition from S Mount to armbar control, the attacker must shift weight backward and change body position. This creates a brief moment of reduced stability where pressure on your shoulder decreases and their leg positions are adjusting. Once all five armbar control points are locked in, escape becomes exponentially more difficult because every defensive avenue is simultaneously blocked.",
         "answer_line": "Attacker's base is briefly weak",
         "distractors": {
@@ -527,10 +538,11 @@
           "trap": [
             "Defend after the lock is set"
           ]
-        }
+        },
+        "id": "e3f87939"
       },
       {
-        "question": "They have two-on-one on your arm and lean back from S-mount—what escape sequence?",
+        "question": "S Mount, they have two-on-one and lean back: what is your escape?",
         "answer": "First, reinforce your collar grip to prevent arm extension. Second, bridge explosively toward the attacker's legs to disrupt their base during the fall-back. Third, hip escape in the same direction to create lateral space. Fourth, use your free hand to push their leg off your head. Fifth, extract your arm and immediately recover to half guard. This sequence must execute as one fluid motion during the transition window.",
         "answer_line": "Bridge legs, hip escape, extract",
         "distractors": {
@@ -541,10 +553,11 @@
           "trap": [
             "Push attacker's hips, then relax"
           ]
-        }
+        },
+        "id": "1ada40e6"
       },
       {
-        "question": "How should you manage energy when trapped in S Mount with the armbar setup imminent?",
+        "question": "S Mount, armbar coming, defending: how do you manage your energy?",
         "answer": "Use structural defense rather than muscular resistance. Maintain your collar grip through hand and forearm positioning rather than bicep strength. Breathe steadily to prevent panic-induced energy depletion. Conserve explosive effort for one well-timed escape attempt during the transition window rather than multiple desperate movements that exhaust you without creating meaningful positional change.",
         "answer_line": "Structural defense, save one burst",
         "distractors": {
@@ -555,10 +568,11 @@
           "trap": [
             "Muscle the collar grip with bicep"
           ]
-        }
+        },
+        "id": "213ddece"
       },
       {
-        "question": "When should you tap rather than continue defending the S Mount Armbar Setup?",
+        "question": "S Mount Armbar, defending: when do you tap instead of keep defending?",
         "answer": "Tap immediately if your arm reaches full extension with the attacker's hips tight against your shoulder and their legs controlling your upper body. At that point, the armbar is mechanically complete and further resistance risks serious elbow ligament damage. Also tap if you feel any sharp pain or popping sensation in the elbow joint. Training safety always takes absolute priority over positional survival.",
         "answer_line": "Full extension or sharp pain",
         "distractors": {
@@ -569,10 +583,11 @@
           "trap": [
             "Wait to see if it truly breaks"
           ]
-        }
+        },
+        "id": "02504370"
       },
       {
-        "question": "How should you prioritize your free arm's defensive functions during the setup?",
+        "question": "S Mount, defending: what jobs does your free arm do, in order?",
         "answer": "The free arm serves three defensive functions in priority order: first, reinforce the collar grip on the trapped arm if it is weakening under the attacker's grip-breaking attempts; second, frame against the attacker's hip to resist the fall-back transition and maintain defensive distance; third, control the attacker's leg over your head to prevent full step-over completion. Avoid using the free arm to push randomly or reach across your body, which can expose it to a second arm attack or mounted triangle entry.",
         "answer_line": "Collar grip, frame hip, leg control",
         "distractors": {
@@ -583,7 +598,8 @@
           "trap": [
             "Push randomly across body"
           ]
-        }
+        },
+        "id": "e6d5194f"
       }
     ],
     "training_progressions": [

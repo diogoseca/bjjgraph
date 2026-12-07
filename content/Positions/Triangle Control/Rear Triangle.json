@@ -329,7 +329,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the optimal hip angle for maintaining rear triangle control and why does this matter?",
+        "question": "Rear Triangle: what hip angle do you keep, and toward which side?",
         "answer": "Angle your hips toward the trapped arm side at approximately 45 degrees to maximize carotid pressure. This hip orientation creates the cutting angle across the neck that compresses the carotid artery on the trapped arm side. Without this angle, the choke becomes a less effective air choke rather than a blood choke, giving opponent more time to escape.",
         "answer_line": "45° angle toward trapped arm",
         "distractors": {
@@ -340,10 +340,11 @@
           "trap": [
             "Sit back, relax the squeeze"
           ]
-        }
+        },
+        "id": "55907113"
       },
       {
-        "question": "Your opponent starts to turn into you to relieve choking pressure - what adjustment do you make?",
+        "question": "Rear Triangle, they turn into you to ease the choke: what do you do?",
         "answer": "Extend your hips away from opponent while simultaneously tightening the triangle lock by squeezing knees together. Use your chest pressure and free hand to prevent their rotation. If they continue turning, use the rotation to transition to crucifix position by controlling their far arm during the turn. Never let them face you completely.",
         "answer_line": "Extend hips, tighten triangle",
         "distractors": {
@@ -354,10 +355,11 @@
           "trap": [
             "Let go of trapped arm"
           ]
-        }
+        },
+        "id": "b28ffa7b"
       },
       {
-        "question": "What are the essential grip priorities when your hands are free in rear triangle position?",
+        "question": "Rear Triangle with your hands free: which grip do you prioritize?",
         "answer": "Primary priority is controlling the opponent's free arm to prevent defensive gripping and frame establishment. Secondary priority is wrist control or collar grip on the trapped arm side to set up rear naked choke or bow and arrow attempts. Your hands should never be idle - they cycle between controlling the free arm and attacking submissions.",
         "answer_line": "Control the opponent's free arm",
         "distractors": {
@@ -368,10 +370,11 @@
           "trap": [
             "Ignore free arm, attack choke"
           ]
-        }
+        },
+        "id": "9373c8c6"
       },
       {
-        "question": "How do you prevent opponent from extracting their trapped arm from the triangle structure?",
+        "question": "Rear Triangle: how do you stop them pulling their trapped arm out?",
         "answer": "Squeeze your knees together tightly to compress the space around the trapped arm. Angle your hips toward the trapped arm side to create pressure that pins the arm against their own body. Use your hands to actively fight any grip breaks on the trapped arm. If they create space, immediately tighten the triangle lock before continuing attacks.",
         "answer_line": "Squeeze knees, angle hips in",
         "distractors": {
@@ -382,10 +385,11 @@
           "trap": [
             "Loosen the lock to reposition"
           ]
-        }
+        },
+        "id": "51ec51b2"
       },
       {
-        "question": "What is the proper leg threading depth for the rear triangle and why is this critical?",
+        "question": "Rear Triangle: how deep must your leg thread go?",
         "answer": "Thread the choking leg deep under the armpit until your calf crosses behind the opponent's neck, not in front. The leg should emerge on the opposite side of their neck from where it entered. This creates the proper posterior choking angle that attacks the carotid from behind, making chin tucking an ineffective defense compared to front triangle positioning.",
         "answer_line": "Calf must cross behind neck",
         "distractors": {
@@ -396,10 +400,11 @@
           "trap": [
             "Cross leg over their chin"
           ]
-        }
+        },
+        "id": "21e5a56e"
       },
       {
-        "question": "Your opponent bridges hard and creates space between your chest and their back - how do you recover?",
+        "question": "Rear Triangle, they bridge and open space: how do you recover?",
         "answer": "Immediately follow them with your hips, closing the gap before they can rotate or stand. Use your free hand to push off the mat and drive your chest back into contact. Tighten the triangle lock to restrict their hip movement. If significant space is created, consider transitioning back to traditional back control with seat belt grip before re-establishing the triangle.",
         "answer_line": "Follow hips, close the gap",
         "distractors": {
@@ -410,10 +415,11 @@
           "trap": [
             "Release hooks to re-grip"
           ]
-        }
+        },
+        "id": "59682744"
       },
       {
-        "question": "How do you distribute your weight to maintain rear triangle without fatiguing your legs prematurely?",
+        "question": "Rear Triangle: how do you hold it without tiring your legs early?",
         "answer": "Let your skeletal structure do the work rather than muscular squeezing. Lock the ankle deep into the knee crook so the figure-four holds itself structurally. Use your body weight draped over the opponent's back as the primary control force rather than constant leg tension. Reserve active squeezing for moments when you need to tighten during escape attempts or submission finishes. Between attacks, maintain a firm but relaxed triangle lock.",
         "answer_line": "Lock ankle, relax between attacks",
         "distractors": {
@@ -424,10 +430,11 @@
           "trap": [
             "Release the lock to rest"
           ]
-        }
+        },
+        "id": "449a6c0e"
       },
       {
-        "question": "Rear triangle: they defend the choke — how do you reset without losing position?",
+        "question": "Rear Triangle, they defend the choke: how do you keep position?",
         "answer": "Maintain the triangle lock structure even when the choke is defended. Immediately transition to attacking the trapped arm for armbar or the free arm for kimura control. If opponent creates too much space defending the choke, tighten the triangle and re-establish chest pressure before cycling to the next attack. Never abandon the position just because one submission fails.",
         "answer_line": "Keep lock, cycle to arm attacks",
         "distractors": {
@@ -438,7 +445,8 @@
           "trap": [
             "Release triangle to reset"
           ]
-        }
+        },
+        "id": "58a8b167"
       }
     ],
     "clips": [
@@ -772,7 +780,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the first priority when caught in a fully locked rear triangle and why?",
+        "question": "Rear Triangle, fully locked: what do you do first?",
         "answer": "The first priority is to protect your chin by tucking it tightly to your chest and turning your face toward the non-choking leg side. This creates a defensive structure that reduces the effectiveness of the blood choke by protecting the carotid arteries from full compression. Chin protection buys you critical time to work your escape sequence before loss of consciousness.",
         "answer_line": "Tuck chin, turn away from choke",
         "distractors": {
@@ -783,10 +791,11 @@
           "trap": [
             "Push against their hips"
           ]
-        }
+        },
+        "id": "8d402264"
       },
       {
-        "question": "Caught in a rear triangle, they angle their hips to finish — what adjustment do you make?",
+        "question": "Rear Triangle, bottom, they angle hips to finish: what do you do?",
         "answer": "Grip the opponent's choking leg at the ankle or behind the knee with your free hand to prevent further hip adjustment. Simultaneously attempt to create rotation by turning your body toward the non-choking leg side. Use your trapped arm to push against the opponent's leg rather than trying to pull it out. These combined actions disrupt their finishing angle.",
         "answer_line": "Grip choking leg, rotate away",
         "distractors": {
@@ -797,10 +806,11 @@
           "trap": [
             "Grab their hands behind head"
           ]
-        }
+        },
+        "id": "a7e28708"
       },
       {
-        "question": "Why should you extract the trapped arm before attempting to remove your head from the triangle?",
+        "question": "Rear Triangle escape: what do you free first?",
         "answer": "The trapped arm is what makes the triangle effective as a choke - it fills the space that would otherwise exist between your neck and the opponent's legs. Attempting to remove your head first actually tightens the choke because it drives your shoulder more deeply into your neck. By extracting the arm first, you eliminate the mechanical wedge and create space for your head to escape.",
         "answer_line": "Extract arm before your head",
         "distractors": {
@@ -811,10 +821,11 @@
           "trap": [
             "Pull head out first"
           ]
-        }
+        },
+        "id": "6303eed5"
       },
       {
-        "question": "What grip priorities should you establish with your free hand when escaping rear triangle?",
+        "question": "Rear Triangle escape: which grips does your free hand take, in order?",
         "answer": "Primary grip is on the opponent's choking leg ankle or behind the knee to prevent tightening and create escape leverage. Secondary grip is on your trapped arm's wrist to assist with arm extraction. Never waste the free hand reaching for your opponent's hands behind your head - this is ineffective and exposes you to wrist control.",
         "answer_line": "Grip choking leg, then wrist",
         "distractors": {
@@ -825,10 +836,11 @@
           "trap": [
             "Reach for hands behind your head"
           ]
-        }
+        },
+        "id": "1d0c5221"
       },
       {
-        "question": "How do you recognize a rear triangle becoming an armbar, and what is your response?",
+        "question": "Rear Triangle, bottom, they turn to armbar: how do you respond?",
         "answer": "The armbar transition shows when opponent begins extending their hips away while pulling down on your trapped arm and shifting their body perpendicular to yours. Immediate response is to keep your trapped arm bent and tight to your body, clasp your hands together if possible, and turn your body toward the trapped arm side to prevent elbow extension.",
         "answer_line": "Bend arm, clasp hands, turn in",
         "distractors": {
@@ -839,10 +851,11 @@
           "trap": [
             "Extend arm to create space"
           ]
-        }
+        },
+        "id": "446602ce"
       },
       {
-        "question": "Your opponent loosens the triangle to adjust position - how do you capitalize on this window?",
+        "question": "Rear Triangle, they loosen it to adjust: what do you do first?",
         "answer": "This is your escape opportunity. Immediately work arm extraction by pulling elbow tight to ribs and threading forearm across your centerline. Simultaneously shrimp your hips away and work to insert your knee between bodies. If the triangle is loose enough, you can roll toward the non-choking leg side to escape to guard. Speed is critical during this adjustment window.",
         "answer_line": "Extract arm, shrimp, knee in",
         "distractors": {
@@ -853,10 +866,11 @@
           "trap": [
             "Reach for their hands to pry"
           ]
-        }
+        },
+        "id": "13a5354d"
       },
       {
-        "question": "How do you manage breathing and energy when trapped in rear triangle under sustained pressure?",
+        "question": "Rear Triangle, bottom: how do you manage breathing and energy?",
         "answer": "Breathe through your nose in controlled patterns rather than gasping through your mouth. Focus on diaphragmatic breathing rather than chest breathing. Conserve energy by using technical movements rather than explosive escape attempts. Accept that escape will take multiple small movements rather than one big effort. Mental composure directly affects your breathing efficiency and escape timing.",
         "answer_line": "Nose breathe, small movements",
         "distractors": {
@@ -867,10 +881,11 @@
           "trap": [
             "Hold breath, muscle out fast"
           ]
-        }
+        },
+        "id": "9f027d5a"
       },
       {
-        "question": "You free your trapped arm from the rear triangle — what is the immediate follow-up?",
+        "question": "Rear Triangle, your arm is free: what is the immediate follow-up?",
         "answer": "Once the arm is extracted, immediately use it to frame against opponent's hip or leg while shrimping your hips away. Work to insert your bottom knee between your bodies to create a barrier. Continue turning toward the non-choking leg side while maintaining the frame. Target turtle position first as an interim goal, then work to recover guard or stand. Never stop moving once the arm is free.",
         "answer_line": "Frame, shrimp, knee, turtle",
         "distractors": {
@@ -881,14 +896,15 @@
           "trap": [
             "Stop moving to rest"
           ]
-        }
+        },
+        "id": "ab552d02"
       }
     ],
     "clips": []
   },
   "flashcards_position": [
     {
-      "question": "What configuration defines the Rear Triangle and separates it from standard back control?",
+      "question": "Rear Triangle: what setup sets it apart from standard back control?",
       "answer": "The Rear Triangle is a back-control variation in which one leg is threaded under the opponent's near armpit and across the back of their neck, then locked into a figure-four by tucking that ankle into the crook of the opposite knee. This encloses the opponent's head together with one trapped arm inside a single closed loop, rather than merely hooking both legs around the torso as in standard back mount. The trapped arm is the defining feature: it occupies the space beside the neck that would otherwise allow blood flow and let the defender frame. Because the legs both control and choke, the top player's hands are freed for secondary attacks, which is the trade-off that separates this hybrid from a pure positional back ride.",
       "answer_line": "Leg + arm locked in figure-four",
       "distractors": {
@@ -899,7 +915,8 @@
         "trap": [
           "Same as standard back mount"
         ]
-      }
+      },
+      "id": "2e4ca6b2"
     },
     {
       "question": "Why must the choking leg cross behind the neck rather than in front for the position to function?",

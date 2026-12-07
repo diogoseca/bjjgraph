@@ -56,7 +56,7 @@ description: "How to defend against Gogoplata in BJJ. Recognition, escape paths,
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why strip the head control grips before pushing the gogoplata shin off your throat?",
+      "name": "Gogoplata defense: what do you clear before pushing the shin off?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The attacker's two-hand head control generates the primary force that drives your throat into the shin bone. If you attempt to push the shin away while the head is still being pulled forward, you are fighting against the combined force of both their arms pulling your head plus the stationary shin. This is a losing battle. By stripping the head control first, you remove the pulling force that creates the choking pressure, which simultaneously makes posture recovery possible and allows the shin to be dislodged through distance creation rather than direct force against the leg."
@@ -64,7 +64,7 @@ description: "How to defend against Gogoplata in BJJ. Recognition, escape paths,
     },
     {
       "@type": "Question",
-      "name": "For the defender, what makes the gogoplata uniquely dangerous among chokes?",
+      "name": "Gogoplata defense: what makes it uniquely dangerous among chokes?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The gogoplata attacks the trachea directly with the hard shin bone, creating an air choke that can cause structural damage to the windpipe. Unlike blood chokes (rear naked choke, triangle) that compress the carotid arteries and cause reversible unconsciousness, tracheal compression from the gogoplata can crush or collapse the windpipe, resulting in permanent airway damage requiring surgical repair. This means the defender must tap earlier and more decisively than with blood chokes, as the window between 'uncomfortable' and 'seriously injured' is much narrower. Defenders should never attempt to tough out a locked gogoplata."
@@ -72,7 +72,7 @@ description: "How to defend against Gogoplata in BJJ. Recognition, escape paths,
     },
     {
       "@type": "Question",
-      "name": "When should a gogoplata defender escalate to maximum urgency, and what should they do?",
+      "name": "Gogoplata defense: when must you act with full urgency, and how?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Maximum defensive urgency should engage the instant you feel a hard bony surface (the shin) making contact with the front of your throat while your posture is broken. At this point, you have seconds before the attacker secures full head control and the choke becomes extremely dangerous. Your immediate response should be to tuck your chin, turn your head toward the attacker's knee, and explosively drive your hips backward while simultaneously fighting their grip on your head with both hands. If these actions do not create immediate space within 2-3 seconds, you should tap rather than continuing to fight a locked tracheal choke."
@@ -80,7 +80,7 @@ description: "How to defend against Gogoplata in BJJ. Recognition, escape paths,
     },
     {
       "@type": "Question",
-      "name": "Their rubber guard leg starts threading across your face — what defensive sequence follows?",
+      "name": "Gogoplata Control, their leg threads over your face: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The correct sequence is: First, immediately drive your posture upward and backward using your core and hips, not just your neck. Second, simultaneously use your near-side hand to frame against their hip or leg to create space, preventing the leg from completing its arc across your throat. Third, fight any head control grips with your far-side hand to prevent them from pulling your face into the incoming shin. Fourth, if the leg continues advancing despite your posture recovery attempt, turn your chin strongly toward the direction the leg is coming from to prevent the shin from settling across the front of your trachea. The critical element is speed - every half-second of delay reduces your escape probability significantly."
@@ -88,7 +88,7 @@ description: "How to defend against Gogoplata in BJJ. Recognition, escape paths,
     },
     {
       "@type": "Question",
-      "name": "How does the stacking defense work against the gogoplata, and what are its limitations?",
+      "name": "Gogoplata defense: how does the stacking defense work?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The stacking defense involves driving your weight forward and upward into the attacker, collapsing their hip elevation and compressing their guard structure. This works because the gogoplata requires the attacker to maintain elevated hips and extended legs - if you can fold them onto their shoulders, the mechanical leverage for the choke disappears. To execute, keep your chin tucked tightly, drive off your toes, and walk your hips forward while maintaining shoulder pressure. The limitation is that stacking against a skilled rubber guard player can feed into omoplata entries if they redirect your forward momentum into a shoulder rotation. Also, if the shin is already deeply across your throat, stacking can temporarily increase tracheal pressure before the structure collapses."

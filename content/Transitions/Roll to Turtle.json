@@ -248,7 +248,7 @@
         }
       },
       {
-        "question": "They drive a heavy crossface in side control — how does that affect your roll to turtle timing?",
+        "question": "Roll to Turtle, under a heavy crossface: which way do you turn?",
         "answer": "Heavy crossface pressure actually creates favorable timing for the roll because the opponent's weight is committed forward and high. Use their forward pressure against them by turning into it rather than fighting against it. The momentum of their crossface can be redirected to assist your rotation while their committed base makes following your movement more difficult.",
         "answer_line": "Turn into their forward pressure",
         "distractors": {
@@ -259,7 +259,8 @@
           "trap": [
             "Brace and resist the crossface"
           ]
-        }
+        },
+        "id": "19880f26"
       },
       {
         "question": "What immediate action must you take upon reaching turtle position?",
@@ -276,7 +277,7 @@
         }
       },
       {
-        "question": "How do you counter an opponent who consistently follows your roll and establishes seatbelt control?",
+        "question": "Roll to Turtle, they follow and get the seatbelt: how do you counter?",
         "answer": "If the opponent consistently follows your roll, chain your movement into a granby roll in the opposite direction using their forward momentum against them. Alternatively, execute the roll more explosively with better frame establishment, or feint the roll and change direction when they commit to following. The key principle is continuous motion rather than settling into static turtle.",
         "answer_line": "Chain into an opposite granby",
         "distractors": {
@@ -287,10 +288,11 @@
           "trap": [
             "Stop moving, hold turtle still"
           ]
-        }
+        },
+        "id": "fe2e8b30"
       },
       {
-        "question": "What determines whether you should attempt roll to turtle versus hip escape from side control?",
+        "question": "Side Control bottom: what makes you roll to turtle, not hip escape?",
         "answer": "Choose roll to turtle when opponent has heavy crossface pressure and tight hip control that blocks traditional hip escapes, or when their weight is committed forward. Choose hip escape when there is space to shrimp and create angles, when opponent's weight is relatively light, or when you can insert a knee for half guard recovery. Roll to turtle works best when fighting the crossface has already failed.",
         "answer_line": "Heavy crossface blocks hip escape",
         "distractors": {
@@ -301,10 +303,11 @@
           "trap": [
             "Force a hip escape under crossface"
           ]
-        }
+        },
+        "id": "91a8ad3a"
       },
       {
-        "question": "They insert one hook before you finish your roll to turtle — what's the correct response?",
+        "question": "Roll to Turtle, they get one hook in before you finish: what now?",
         "answer": "Immediately strip the hook with an explosive leg kick extending away from their hooking foot before they can secure it. Do not allow the hook to settle. Simultaneously, continue your movement into a granby roll toward the hook side, using your rotation to dislodge their leg. A single hook is recoverable; allowing the second hook dramatically reduces escape probability.",
         "answer_line": "Kick strip the hook immediately",
         "distractors": {
@@ -315,10 +318,11 @@
           "trap": [
             "Let the hook stay, keep moving"
           ]
-        }
+        },
+        "id": "e80fec14"
       },
       {
-        "question": "Why is it critical to keep your chin tucked throughout the entire rolling motion?",
+        "question": "Roll to Turtle: why keep your chin tucked through the whole roll?",
         "answer": "Keeping your chin tucked protects your neck from front headlock attacks including guillotine, anaconda, and darce chokes that become available when your head is exposed during the rotation. The opponent may attempt to capitalize on your turn by threading an arm under your neck. A tucked chin and rounded back eliminate the space needed for these chokes and maintain defensive integrity throughout the escape.",
         "answer_line": "Protects neck from chokes",
         "distractors": {
@@ -329,10 +333,11 @@
           "trap": [
             "Look up to track the opponent"
           ]
-        }
+        },
+        "id": "ebe58ac9"
       },
       {
-        "question": "What follow-up technique should you prioritize after reaching turtle against an aggressive opponent?",
+        "question": "Turtle, aggressive opponent: which follow-up do you prioritize?",
         "answer": "Against an aggressive opponent who immediately attacks for back control, prioritize the granby roll as your follow-up because it uses their forward pressure against them and can lead directly to guard recovery. If they commit weight high, the technical standup becomes viable. The key is recognizing their pressure direction and using it to fuel your next movement rather than fighting against it.",
         "answer_line": "Granby roll off their pressure",
         "distractors": {
@@ -343,10 +348,11 @@
           "trap": [
             "Sit still and wait them out"
           ]
-        }
+        },
+        "id": "7a5cf742"
       },
       {
-        "question": "How should you modify the roll to turtle when the opponent has an underhook on your far side?",
+        "question": "Roll to Turtle, they have a far-side underhook: what do you do first?",
         "answer": "When the opponent has a far-side underhook, you must first fight to strip or neutralize the underhook before attempting the roll, or they will use it to follow you and flatten your turtle immediately. Create a frame with your near arm while using your far arm to strip their underhook grip. Alternatively, switch to ghost escape variation which threads your body through the space rather than turning into their control.",
         "answer_line": "Strip the underhook first",
         "distractors": {
@@ -357,7 +363,8 @@
           "trap": [
             "Roll away, ignore the underhook"
           ]
-        }
+        },
+        "id": "86582f01"
       }
     ],
     "safety_considerations": "Roll to Turtle is a relatively safe escape technique when executed with proper form. The primary safety concern is protecting your neck throughout the movement by maintaining a tucked chin and rounded back posture. Exposing the neck during rotation can lead to front headlock chokes. Additionally, be aware that failed attempts may result in the opponent establishing back control, which carries submission risk from rear naked chokes and back attacks. Train the technique progressively with increasing resistance levels, ensuring you develop the defensive structure habits before facing aggressive training partners. Communicate with training partners about their intended follow-up attacks so you can practice defensive reactions safely.",

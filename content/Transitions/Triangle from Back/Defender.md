@@ -56,7 +56,7 @@ description: "How to defend against Triangle from Back in BJJ. Recognition cues,
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest recognition cue that the Triangle from Back is being attempted?",
+      "name": "Triangle from back: what is the earliest cue you feel?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is feeling the attacker withdraw one hook from your thigh while maintaining the harness grip. This hook removal is the first physical action required before the leg can be threaded over your shoulder. You may also feel their hips shift laterally as they create clearance for the leg arc. Recognizing this moment gives you the maximum defensive window to respond before the leg begins its arc over the shoulder."
@@ -64,7 +64,7 @@ description: "How to defend against Triangle from Back in BJJ. Recognition cues,
     },
     {
       "@type": "Question",
-      "name": "Why does a two-on-one grip on the choking arm expose you to the triangle from the back?",
+      "name": "Back Triangle, two hands on their choking arm: what opens up for them?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When both hands grip the choking arm low near your chest, your shoulders naturally open and your far-side arm is occupied and unable to block anything above shoulder level. This creates the exact gap above the shoulder that the attacker needs to thread the triangle leg through. Additionally, with both hands committed low, you have no available hand to intercept or push away the incoming leg. The attacker reads this two-handed commitment as the trigger for the triangle entry specifically because it guarantees an unobstructed path for the leg."
@@ -72,7 +72,7 @@ description: "How to defend against Triangle from Back in BJJ. Recognition cues,
     },
     {
       "@type": "Question",
-      "name": "Their leg cleared your shoulder but the figure-four isn't locked: what do you do now?",
+      "name": "Harness, leg cleared your shoulder, no figure-four yet: what now?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately grab the attacker's ankle or shin on the leg that just cleared your shoulder and push it back over before they can bring their other leg up to lock the figure-four. You have approximately 2-3 seconds in this window. Use your hand closest to the leg and drive it forcefully back over the shoulder while simultaneously shrugging that shoulder upward to create additional clearance. If you cannot push the leg off, immediately begin working to extract your arm from inside the developing triangle before the lock tightens."
@@ -80,7 +80,7 @@ description: "How to defend against Triangle from Back in BJJ. Recognition cues,
     },
     {
       "@type": "Question",
-      "name": "How do you split your defensive attention between the rear naked choke and triangle entry?",
+      "name": "Harness, defending the choke and triangle: how do you use your hands?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Rather than committing both hands entirely to choke defense, maintain a split-attention defensive posture. Keep one hand actively controlling the choking arm wrist with a strong C-grip while positioning the other hand near your shoulder line where it can monitor and block leg threading attempts. Alternate which hand fights the choke every few seconds to prevent the attacker from reading a static pattern. This split approach is more demanding than static two-on-one defense but eliminates the binary vulnerability the attacker is trying to exploit."
@@ -88,7 +88,7 @@ description: "How to defend against Triangle from Back in BJJ. Recognition cues,
     },
     {
       "@type": "Question",
-      "name": "Caught in a triangle from the back with an arm trapped: what is your escape priority sequence?",
+      "name": "Back triangle, one arm trapped: what is your escape sequence?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "First, protect your chin by tucking it tight to your chest and turning your face toward the non-choking leg side to buy time against the blood choke. Second, grip the attacker's choking leg at the ankle or behind the knee with your free hand to prevent them from tightening further. Third, work to extract your trapped arm by gripping your own wrist and pulling the elbow across your centerline while rotating your shoulder. Fourth, once the arm is free, immediately hip escape and turn toward the side where the triangle pressure is reduced. The sequence is: protect chin, control leg, extract arm, escape position. Skipping steps or reversing the order dramatically reduces escape probability."

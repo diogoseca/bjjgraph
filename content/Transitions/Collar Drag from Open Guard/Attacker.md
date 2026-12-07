@@ -74,7 +74,7 @@ description: "Execute the collar drag from open guard to achieve front headlock 
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the optimal timing window for initiating the collar drag from open guard?",
+      "name": "Collar Drag: when is the best moment to start it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The optimal timing window is the moment when the opponent's weight shifts forward past their base, typically when they step in to initiate a pass, reach down to establish grips, or lean forward to apply pressure. The drag should be initiated at the peak of their forward commitment, not before they commit and not after they have re-established base. You can feel this moment through your collar grip as increased tension and through your feet as increased pressure against your frames."
@@ -82,7 +82,7 @@ description: "Execute the collar drag from open guard to achieve front headlock 
     },
     {
       "@type": "Question",
-      "name": "What entry requirements must exist before you can successfully attempt the collar drag?",
+      "name": "Collar Drag: what must be in place before you attempt it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Four conditions must be present: a deep collar grip with knuckles at the nape of the neck, forward weight commitment from the opponent, your hips must be mobile and unweighted so you can sit up, and you need at least one free foot to post and drive your body forward during the circular motion. Without the deep grip, the drag slides off. Without forward commitment, you are fighting a stable structure. Without hip mobility, you cannot generate the sit-up force."
@@ -90,7 +90,7 @@ description: "Execute the collar drag from open guard to achieve front headlock 
     },
     {
       "@type": "Question",
-      "name": "What pulling detail separates an effective collar drag from an ineffective one?",
+      "name": "Collar Drag: in what direction do you pull the collar grip?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The diagonal pulling angle is the critical mechanical differentiator. The grip must be pulled toward the mat beside your opposite hip, not straight toward your chest. This diagonal vector combines downward force with lateral redirection, preventing the opponent from posting effectively because they would need to resist in two directions simultaneously. The torso rotation amplifies this diagonal force by recruiting your entire core rather than relying on isolated arm strength."
@@ -98,7 +98,7 @@ description: "Execute the collar drag from open guard to achieve front headlock 
     },
     {
       "@type": "Question",
-      "name": "What are the most common failure points that cause the collar drag to fail mid-execution?",
+      "name": "Collar Drag: what are the most common reasons it fails mid-move?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The three most common failure points are: grip depth insufficient to maintain control under load, causing the hand to slide off the collar during the pull; failure to sit up before pulling, resulting in the drag being powered only by arm strength from a supine position; and failure to circle after the drag connects, allowing the opponent to recover posture because you remain directly in front of them rather than moving to a dominant angle."
@@ -106,7 +106,7 @@ description: "Execute the collar drag from open guard to achieve front headlock 
     },
     {
       "@type": "Question",
-      "name": "What specific grip configuration provides maximum leverage for the collar drag?",
+      "name": "Collar Drag: which grip gives you the most leverage?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The optimal grip is a deep cross-collar grip where the fingers thread inside the collar on the opposite side of the opponent's neck. Your four fingers should be inside the collar with your knuckles pressing against the nape of their neck, while your thumb remains outside the collar fabric for additional purchase. The cross-collar configuration creates a longer lever arm than a same-side grip, generating more rotational force during the diagonal pull."
@@ -114,7 +114,7 @@ description: "Execute the collar drag from open guard to achieve front headlock 
     },
     {
       "@type": "Question",
-      "name": "What is the primary direction of force application during the collar drag execution?",
+      "name": "Collar Drag: in which direction do you pull the collar?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The primary force direction is diagonal: downward and laterally across your body toward the mat beside your opposite hip. This is not a horizontal pull toward you or a vertical pull downward, but a combined vector at approximately forty-five degrees. The downward component uses gravity as an ally, while the lateral component prevents the opponent from posting directly against the force. Your torso rotation determines the lateral component while your sit-up determines the downward component."

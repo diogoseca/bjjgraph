@@ -330,7 +330,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the optimal weight distribution for maintaining crucifix top position?",
+        "question": "Crucifix top: where should your weight go to stay in control?",
         "answer": "Weight should be distributed primarily through the hips onto the opponent's torso and shoulder, keeping heavy pressure on the upper body while maintaining a mobile upper body for attacks. The hips serve as the anchor point, preventing bridging and rolling escapes. Avoid placing excessive weight forward on the hands, as this reduces control over the leg trap and allows the opponent to create space. The chest stays tight to the opponent's back and shoulders to eliminate escape angles.",
         "answer_line": "Heavy hips, not hands",
         "distractors": {
@@ -341,10 +341,11 @@
           "trap": [
             "Drive weight into your hands"
           ]
-        }
+        },
+        "id": "1b599506"
       },
       {
-        "question": "In crucifix, your opponent shrimps their hips away from you—what adjustment do you make?",
+        "question": "Crucifix, they shrimp their hips away: how do you adjust?",
         "answer": "Immediately follow with your hips, maintaining perpendicular alignment to their body. Increase the squeeze on the leg triangle trapping their arm and use your free hand to control their hip or pull them back toward you. If they continue creating space, transition your weight forward and consider securing a submission while they're focused on escaping, or transition to back control or mount position if the crucifix becomes untenable.",
         "answer_line": "Follow hips, stay perpendicular",
         "distractors": {
@@ -355,10 +356,11 @@
           "trap": [
             "Release the arm to re-grip"
           ]
-        }
+        },
+        "id": "682cc694"
       },
       {
-        "question": "What are the essential control points for maintaining crucifix position?",
+        "question": "Crucifix top: what are the two essential control points?",
         "answer": "The two essential control points are: (1) the leg triangle trapping the near arm—this must maintain constant inward squeeze with one leg over the shoulder and one under the armpit; and (2) hand control of the far arm through wrist grip, overhook, or kimura configuration. Both arms must remain controlled at all times. Secondary controls include chest-to-back connection, hip positioning perpendicular to opponent, and head control to prevent them from finding escape angles.",
         "answer_line": "Leg triangle + far-arm grip",
         "distractors": {
@@ -369,10 +371,11 @@
           "trap": [
             "Both hands on the near arm"
           ]
-        }
+        },
+        "id": "03f16801"
       },
       {
-        "question": "How do you shut down the primary escape attempt from crucifix—the arm extraction?",
+        "question": "Crucifix top: how do you stop their arm extraction?",
         "answer": "The arm extraction is prevented by maintaining constant inward pressure with the leg triangle, keeping the legs tight over the shoulder and under the armpit without any slack. When you feel the opponent pulling on the trapped arm, increase the squeeze rather than trying to outmuscle them. Adjust your body angle to take away their leverage—if they're pulling, angle your hips to make the extraction angle worse for them. Simultaneously threaten the neck to give them a more urgent problem to address.",
         "answer_line": "Squeeze tighter, angle hips",
         "distractors": {
@@ -383,10 +386,11 @@
           "trap": [
             "Let go and re-triangle"
           ]
-        }
+        },
+        "id": "91467a80"
       },
       {
-        "question": "What grip should you prioritize when controlling the far arm in crucifix?",
+        "question": "Crucifix top: which grip on the far arm do you take first?",
         "answer": "The wrist grip is the highest priority initial control, allowing you to manipulate the arm position and prevent defensive frames. Once established, transition to an overhook or kimura grip configuration for more secure control that opens submission pathways. The kimura grip is particularly effective as it simultaneously controls the arm and threatens a submission. Never release control of the far arm completely—always maintain at least one hand in a controlling position while the other attacks.",
         "answer_line": "Wrist grip first, then kimura",
         "distractors": {
@@ -397,10 +401,11 @@
           "trap": [
             "Release far arm to attack neck"
           ]
-        }
+        },
+        "id": "1a26ad24"
       },
       {
-        "question": "How do you apply pressure from crucifix top without exhausting yourself?",
+        "question": "Crucifix top: what makes your pressure last without exhausting you?",
         "answer": "Pressure in crucifix comes from proper positioning rather than muscular effort. Keep your hips heavy on the opponent's torso using gravity, not active pressing. The leg triangle maintains control through the mechanical advantage of the figure-four configuration, not constant squeezing. Use your body weight by staying tight rather than pushing. Breathe normally and maintain relaxed muscles in non-essential areas. The position should feel sustainable—if you're working hard to maintain it, your positioning is wrong.",
         "answer_line": "Gravity and structure, not muscle",
         "distractors": {
@@ -411,10 +416,11 @@
           "trap": [
             "Muscle through with strength"
           ]
-        }
+        },
+        "id": "b376d0dc"
       },
       {
-        "question": "Your opponent explosively bridges while you have crucifix—how do you anticipate and respond?",
+        "question": "Crucifix top, they bridge explosively: how do you respond?",
         "answer": "Anticipate bridging by feeling for tension building in their hips and core. When the bridge comes, stay tight to their back rather than posting—posting creates space. Roll with the bridge if necessary, maintaining your leg triangle and arm control throughout. As they return from the bridge (the moment of greatest vulnerability), immediately threaten a submission or advance your position. The bridge actually exposes the neck momentarily, creating an opportunity for the rear naked choke if you're ready for it.",
         "answer_line": "Stay tight, roll with the bridge",
         "distractors": {
@@ -425,10 +431,11 @@
           "trap": [
             "Post hands to block the bridge"
           ]
-        }
+        },
+        "id": "71cfc2af"
       },
       {
-        "question": "How do you recover if your opponent partially frees their trapped arm from the leg triangle?",
+        "question": "Crucifix top, they partly free the trapped arm: what do you do?",
         "answer": "If the arm begins to slip, immediately adjust your leg position—typically the bottom leg has slipped too far from under the armpit. Pull the leg back into position using hip movement, not just leg strength. If the arm is significantly free, transition to back control rather than fighting to re-establish crucifix from a compromised position. Alternatively, if they've freed the arm but remain controlled, immediately switch your attack to the neck since they've committed their free hand to the escape rather than defense.",
         "answer_line": "Reset the leg, or take the back",
         "distractors": {
@@ -439,7 +446,8 @@
           "trap": [
             "Abandon position, chase choke"
           ]
-        }
+        },
+        "id": "5d57daa3"
       }
     ],
     "clips": [
@@ -745,7 +753,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the single most important priority when you recognize you're being put into crucifix?",
+        "question": "Crucifix, you're being caught: what is your first priority?",
         "answer": "Protecting the neck is the absolute priority. Before any escape attempt, establish chin tuck, shoulder raise, and use any available hand to create barriers against choke attacks. The hierarchy of threats in crucifix puts neck attacks at the top—you can survive position and attempt escapes, but a locked choke ends the match. Only after securing neck defense should you begin working on arm extraction and position recovery.",
         "answer_line": "Protect the neck first",
         "distractors": {
@@ -756,10 +764,11 @@
           "trap": [
             "Pull the arm free first"
           ]
-        }
+        },
+        "id": "12d637a7"
       },
       {
-        "question": "Your opponent has your near arm trapped in their leg triangle—what is the correct method to free it?",
+        "question": "Crucifix, your arm is trapped in their legs: how do you free it?",
         "answer": "Do not pull explosively against the leg trap, as this wastes energy and typically tightens the position. Instead, use subtle hip movement and angle changes to create space around the trapped arm. Shrimp your hips to change the angle of the leg trap, making extraction easier. Work incrementally—small movements that don't telegraph your intention are more effective than large explosive attempts that alert the opponent to counter.",
         "answer_line": "Shrimp hips, small angle shifts",
         "distractors": {
@@ -770,10 +779,11 @@
           "trap": [
             "Rip the arm out with force"
           ]
-        }
+        },
+        "id": "3f8d5f02"
       },
       {
-        "question": "How do you maintain effective defensive positioning of your free arm in crucifix?",
+        "question": "Crucifix: what do you do with your free arm?",
         "answer": "The free arm must remain active and defensive at all times. Primary uses: defend the neck by keeping the hand at the collar or chin level, create frames against opponent's head or shoulder to prevent them from advancing, and work to push against opponent's leg triangle to create space for the trapped arm. Never allow the free arm to be captured—if both arms are controlled, the position becomes virtually inescapable and submission is inevitable.",
         "answer_line": "Defend neck, frame, push legs",
         "distractors": {
@@ -784,10 +794,11 @@
           "trap": [
             "Reach back to grab a leg"
           ]
-        }
+        },
+        "id": "4e7d9ab4"
       },
       {
-        "question": "Why is energy management critical from crucifix bottom, and how do you conserve energy?",
+        "question": "Crucifix bottom: how do you conserve energy?",
         "answer": "Crucifix bottom has a short time sustainability—you cannot outlast the opponent by simply defending. However, explosive movements often tighten the position and exhaust you faster. Conserve energy by breathing calmly (avoiding panic hyperventilation), using micro-adjustments rather than large movements, and working incrementally. Accept that escape takes time and systematic effort. Explosive energy expenditure should be reserved for the final moment of escape execution, not wasted on preliminary movements.",
         "answer_line": "Micro-adjust, save burst for exit",
         "distractors": {
@@ -798,10 +809,11 @@
           "trap": [
             "Bridge explosively right away"
           ]
-        }
+        },
+        "id": "cdf68108"
       },
       {
-        "question": "What escape pathway should you prioritize: freeing the trapped arm or recovering guard position?",
+        "question": "Crucifix: in what order do you handle choke, trapped arm and guard?",
         "answer": "Address the hierarchy of threats in order: (1) defend immediate submission threats, especially chokes, (2) free the trapped arm, (3) recover position. Freeing the trapped arm is prerequisite to meaningful guard recovery because you cannot create effective frames or escape structures with only one arm. However, if a choke is being applied, defending the choke takes priority over arm extraction. The free arm's primary job shifts between neck defense and working to free the trapped arm based on opponent's attacks.",
         "answer_line": "Defend choke, free arm, recover",
         "distractors": {
@@ -812,10 +824,11 @@
           "trap": [
             "Ignore choke, chase the sweep"
           ]
-        }
+        },
+        "id": "f81c48f8"
       },
       {
-        "question": "Trapped in crucifix as they apply a rear naked choke—what is your immediate response?",
+        "question": "Crucifix, they start a rear naked choke: what do you do first?",
         "answer": "Immediately use your free hand to establish two-on-one defense against the choking arm, pulling it away from your neck. Simultaneously tuck your chin hard and raise your shoulder on the choking side to create barriers. If the choke is shallow, you may be able to strip the grip. If deep, fight the hands while beginning to turn toward the choking arm—this takes pressure off the neck and may create escape angles. Do not abandon choke defense to work escapes—survive first.",
         "answer_line": "Two-on-one grip, tuck chin",
         "distractors": {
@@ -826,7 +839,8 @@
           "trap": [
             "Pull away from the choking arm"
           ]
-        }
+        },
+        "id": "4d9826e7"
       },
       {
         "question": "When is the optimal window to attempt escape from crucifix bottom?",
@@ -843,7 +857,7 @@
         }
       },
       {
-        "question": "In crucifix, they recapture your partially freed arm—what should you change next attempt?",
+        "question": "Crucifix, they recapture your half-freed arm: what changes next time?",
         "answer": "If the arm was partially freed but recaptured, the opponent likely closed the gap you created. On the next attempt, combine arm extraction with immediate position recovery—don't just free the arm and wait. As the arm begins to clear, immediately shrimp your hips and work to insert your knee or turn to turtle. The arm extraction and position change must happen together, or the opponent will simply re-establish the trap. Also consider that their leg position may have weakened—look for better extraction angles.",
         "answer_line": "Free arm and move together",
         "distractors": {
@@ -854,7 +868,8 @@
           "trap": [
             "Wait, then try again slowly"
           ]
-        }
+        },
+        "id": "6e5f0c06"
       }
     ],
     "clips": [
