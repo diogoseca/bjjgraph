@@ -35,7 +35,7 @@ It is the **only** front-end. `?variant=legacy` is accepted and ignored.
 | `systems-index.json` | first read | the Systems list, then a system's record (`content/system-records/<sha>.json`); `systems.json` is build-internal |
 | `concepts.json` | first read | the Principles + Learning index. Same posture as the Systems list |
 | `app/reference.css` | first reference read | shared Systems and concept reference-page styles; excluded from the game boot |
-| `aliases.json` | Explore/search intent | exact site IDs, own aliases and attributed family aliases (format 2: each family's aliases once, decoded by `ngWireAliases`); versioned URL, shared request and bounded retries |
+| `aliases.json` | Explore/search intent | exact site IDs, own aliases and attributed family aliases; versioned URL, shared request and bounded retries |
 
 Chunks are addressed by `fnv1a32(key)` — the app's own `qhash`, ported byte-identically into
 `scripts/_neural_content.py`. A chunk holds a `{key: value}` map, so a hash collision shares a file
@@ -957,9 +957,7 @@ The catalog documents beats that **actually fire**. Adding a mapped `fx()` beat 
 retiring one means deleting it. Test mode records `{beat, patch, volume}` without creating an
 `AudioContext`, and every noise and pitch draw goes through `app.rng("sfx")`.
 
-`/dev/sounds/` is built from `forward/sounds/` by `scripts/build_forward_components.mjs`. Each cue's words (label,
-group, duration, context, character) live in `neural/src/sound-notes.src.js`, which only that build appends: the app's
-catalog carries what the engine plays (beat, voice, priority, sceneMs), never the lab's words (v1.373.0).
+`/dev/sounds/` is built from `forward/sounds/` by `scripts/build_forward_components.mjs`.
 
 ---
 
