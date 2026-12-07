@@ -24665,3 +24665,69 @@ The "schedule writer the worker bundles carry" (LATE2's follow-up) measured 0 B:
 
 **Ceilings:** `neural.deferred_raw_bytes` tightened 590,461 -> 571,359 B (28,641 B of the owner's 600,000 remain).
 The payload policy's two accepted baselines were not moved: that checkpoint is the orchestrator's.
+
+## v1.377.0 — A slow store or database still counts the page (METER2; the owner's U253 a, 7 Dec 2026)
+
+**What it was** (found in FLAKE1, v1.363.0). At the edge (`site/allowance-edge.mjs`), a signed-out reader's new page is
+counted by one conditional insert in the store, raced against a 300 ms bound (`within`, `STORE_MS`). Past the bound the
+page is served whole, the documented fail-open (`state=unknown; reason=store-timeout`), and the count went on unawaited
+and outside `waitUntil`, so the platform could cancel it once the response was sent: that page went uncounted. A
+signed-in reader's count (the account's database, `open_page`) was aborted at 800 ms, so a slow database never counted
+either. Asked whether to count it anyway, the owner said yes; the orchestrator ruled that this covers both.
+
+**Now.** When the bound passes (300 ms for the store, 800 ms for the database), the count already on its way is handed to
+`context.waitUntil`: the response is not held, and the count lands afterwards. It is that same promise, never a second
+statement or call, so a page is counted once whichever way the answer comes, and the store's conditional insert still
+admits nothing past the connection's limit. The database's call is no longer aborted at its bound; its own abort moves to
+25 s, inside the platform's limit for kept work. A late network count skips the verdict's read nobody would use. Only a
+timeout defers a count; an error ends it. A late count that fails is logged with its reason only (no address, no page),
+noted per UTC day as `late-count-failed` in `meter_daily`, and resolved, never thrown. Notes stay best effort (bounded at
+300 ms), so on a slow store `meter_daily` can undercount; the log line is the complete record. Off (the default), nothing
+runs.
+
+**The month's end** (the reader's L1). Kept alive for up to the platform's limit, a December count on a cold isolate could
+resume after January's first request had rolled the store over, then re-create December's table and mint a new December
+salt. Now the mint asks, in the same statement, that no later month exists (`INSERT … SELECT … WHERE NOT EXISTS (… month >
+?1)`), a refused mint is `store-late-month`, and the month's table is created only once its salt is confirmed. Left, and
+written at the code: a salt read just before a rollover can still let one row land, under a salt the store no longer holds
+(linked to nothing), in a table the next month's first request drops.
+
+**Tests** (`tests/allowance_edge.test.mjs`; the fake store `tests/_fake_d1.mjs`). The fakes play the end of a request:
+`end()` refuses every later statement or call, as the runtime may cancel work nobody kept alive, so a late write that was
+not handed to `waitUntil` cannot land in the test either (node alone would let it finish). The store's latency can change
+mid-test or depend on the statement, and a statement can be made to fail. Every request in the file now runs with a
+`waitUntil`, settles what it kept, and is checked for one property: a response the store's count did not decide leaves
+the count tables as it found them, on time and late, and nothing kept rejects; a closing test fails below 55 requests of
+15 kinds (measured 60 and 17). That property replaces a first-round test that gathered the uncounted cases in one place.
+New tests:
+- a store holding 5 pages turns slow (a second per statement): the 6th page is served whole at the bound (250 to 900 ms),
+  the store holds 5 when the page goes out and 6 once the request's kept work has settled, with one insert and no
+  verdict read;
+- the production entry (`withAllowance`, a context built as Pages builds one, its `waitUntil` bound to the worker's
+  context) hands the platform's `waitUntil` through, and the late count lands;
+- on time nothing is written after the verdict; a full connection on a slow store gains nothing late (90 stays 90);
+- a late count that fails: one log line without the address or the page, the note written, nothing kept rejects;
+- the month's end: December's count kept past January's rollover leaves only January's table and salt, logged as
+  `store-late-month`;
+- a slow database holding 5 of a reader's pages counts the 6th after the response, with one call; on time one call; a late
+  database failure is logged (`account-500`) and noted, never thrown;
+- a store failing at once and a late month refused at once defer nothing.
+
+**Mutants: 22 of 22 red** in the review round (11 of 11 in the first), each one edit to one committed file, both edge test
+files run, the file restored from git:
+| mutant | red at |
+|---|---|
+| the network's late count dropped, or left running but not kept | the slow-store, entry, failure and month's-end tests |
+| a second count when late / after an on-time verdict | the slow-store and one-count tests |
+| a late write for every request | 9 tests, through the no-count property |
+| the failure thrown / not logged / the address logged / not noted | the failure test (and the month's-end and database ones) |
+| kept on every error but the timeout / every store error deferred | the store-failing and late-month tests among others |
+| the response waits for the store / for the database | 21 / 24 tests |
+| the entry stops passing `waitUntil` | the entry test (1 !== 2) |
+| the mint without the later-month check / the tables before the salt | the month's-end test |
+| the late verdict read not skipped | the slow-store test |
+| the database's late count dropped / a second call / aborted at the bound | the database tests |
+| every database error deferred | the signed-in test (its notes, exactly) |
+| the property never runs | the closing floor test (0 of 0) |
+
+**Runs.** The edge file 35 of 35, three times at once; with the bundle test 38 of 38.
