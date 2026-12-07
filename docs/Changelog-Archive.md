@@ -24683,8 +24683,9 @@ roll that runs out decided on points (the belt test's rule, or "whoever is ahead
 all ten sample players. The Win % card was already lexicographic (win first, losses only as a tie-break), so the plan and the
 card now agree.
 
-**Measured** (scratch/planner/loss3/loss3.mjs, dev's source frozen at c3c358d44 against this branch, the wire of v1.369.0; each
-plan's first 20 new things, win chance from standing over the plan's 11 plies after each):
+**Measured** (scratch/planner/loss3/loss3.mjs, dev's source frozen against this branch, each on its wire: c3c358d44 on v1.369.0's,
+and again after merging ROOM1, 14224fc78 on v1.373.0's, with every number identical; each plan's first 20 new things, win
+chance from standing over the plan's 11 plies after each):
 - the plan the app builds equals dev's order at λ 0 for all 14 sample players (7 players × gi / no-gi), and My weak spots are
   byte-identical before and after;
 - positions moved in the first 20: one 16 / 12 (gi / no-gi), white 11 / 16, top 12 / 16, guard 14 / 16, chink 2 / 0; the new
@@ -24692,7 +24693,7 @@ plan's first 20 new things, win chance from standing over the plan's 11 plies af
 - win chance after 20, dev → this: one +0.21 / +0.27, white +0.72 / −0.25, top 0.00 / +0.01, guard +0.35 / +0.18, chink 0 / 0.
   The one fall (no-gi white) is the law's visits: new things come position by position, so the order is not the greedy one;
 - `tests/artifacts/plan_value_first20.json` re-pinned (PLAN_VALUE_UPDATE=1): the same counts, by the test's own walk. dev's own
-  plan_blend.test.mjs passed 19 / 19 on dev's source and the same wire first, so the re-pin is the constant's alone.
+  plan_blend.test.mjs passed 19 / 19 on dev's source and the same wire first (both wires), so the re-pin is the constant's alone.
 
 **Mutants** (each alone on the branch, against tests/plan_blend.test.mjs; recorded in its header):
 - W1, the weight back at 3: tests 5, 7 and 8 red;
@@ -24706,5 +24707,6 @@ plan's first 20 new things, win chance from standing over the plan's 11 plies af
 - the new player's first plan, built from weak spots: gi 8 of 16 change (Mount top replaces Half Guard bottom as the second
   deck), win after 16 55.54 → 56.13 %; no-gi unchanged.
 
-**Payload:** eager 399,197 B gzip, dev's own figure: the change is in the deferred planner only (gameplan.js), so the first
-download neither grows nor shrinks. Deferred 590,420 B raw (the ceiling 590,461 B is not moved): the clause's 41 B leave gameplan.js.
+**Payload** (after merging ROOM1): eager 392,627 B gzip against dev's 392,626. The one byte is the version's digits: the same
+neural.js with its baked "1.376.0" written "1.373.0" gzips exactly one byte smaller, and nothing of this change is in the eager
+bundle. Deferred 571,318 B raw against dev's ceiling of 571,359 (not moved): the clause's 41 B leave gameplan.js (73,287 -> 73,246).
