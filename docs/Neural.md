@@ -105,8 +105,8 @@ Reference pages keep their Videos tile and player.
 One close icon (D-338): the card's and hand's ghost ✕, on every section's corner. **U131 b2:** a closed part leaves
 only its message, 5 s (bold name, Settings link, Undo; press rule in `reader.src.js`); Settings → Articles
 (`readerSection.*`, per key) or its Contents row restores it; a one-landing tap keeps its label. Contents floats left, hidden at height ≤500px or under 1,350px free
-width (U97 b); its rows navigate and dim what is closed; heading: name, seat, origin under (#92); 12px below search,
-34px rows, edge fades (#88); the Moves tray ends short of it. Arrival centres the node above sections; scrolled prose covers it.
+width (U97 b); rows navigate, dim what is closed; heading: name, seat, origin under (#92); 12px below search,
+34px rows (44px to press, U260), edge fades (#88); the Moves tray ends short of it. Arrival centres the node above sections; scrolled prose covers it.
 
 No control turns the article, Map or Feedback off (U114 a: `readerBook`, `landMap`, `landFeedback`
 unread). Legend: bottom right, 3 s a visit (#35); key: the map alone (`_mapAlone`). `landFilm/Card/Hand` store
@@ -445,7 +445,7 @@ expired — the buttons still TALK: a clicked wrong answer takes the red mark (t
 exploratory red lets go), the green never moves, and none of it emits a beat or touches a
 ledger (`explore` in `_mcBlock`). A landing that asks nothing has no clock at all. The option cards' bottom bars are static — nothing on the hand drains. Deck warm-up takes the hand's first `NG_PREFETCH_CAP` cards
 
-The tray scrolls by wheel (`deltaX`; `deltaY` if no page above scrolls, #90) and by mouse drag (touch is the platform's). A drag
+The tray scrolls by wheel (`deltaX`; `deltaY` too unless the reader scrolls, #90) and mouse drag (touch: the platform). A drag
 past a few pixels suppresses the click, else a drag ending on a card commits that move. One rAF owns `scrollLeft`: `_trayStop()` is called by a new grab, by `tweenScroll`
 and by `clearOptions`.
 
@@ -711,19 +711,18 @@ The card, videos, article and camera shift beside the pane with the choices. The
 the free width; game-control overlap paints beneath the pane. Phones retain the overlay drawer, and short landscape
 retains its two columns. Closing restores the layout without resetting the card or reading position.
 
-**Pane law: the pane is manual-only.** Nothing in the roll loop opens or closes it; a click off it does (#25). **Open = the
-game stops. Close = the game resumes, but only if the pane is what stopped it** — one latch
-(`_paneAutoPaused`) for the whole pane, taken in `applyDeckVisibility` rather than `setDeckOpen`,
-because several study entry points assign `deckOpen` directly. A hand-paused roll stays paused.
+**Pane law: the pane is manual-only.** Nothing in the roll loop opens or closes it; a click off it does (#25; on the bare map only that, U259;
+not in Master the game, U258). **Open = the game stops. Close = it resumes, only if the pane stopped it**: one latch
+(`_paneAutoPaused`) in `applyDeckVisibility`, not `setDeckOpen`: study entry points set `deckOpen`. A hand-paused roll stays paused.
 Closing Settings through its backdrop keeps the pause while the drawer is open, including during a catch.
 The catch-time drawer icon also owns its wheel input, so scrolling over it cannot zoom the map.
 
 Every pauser owns its own latch — `_paneAutoPaused`, `_replayAutoPaused` — so releasing gives back only the pause you took, transferring it to any
 still-open pane or replay. Reading holds play until a move or landing-card answer.
 
-On a phone the pane is an 88vw drawer and **is** the screen, so closing it is how you look at the
-graph: a list focus survives a mobile close, and closing it during a replay hands the clock to the
-film rather than resuming.
+On a phone the pane is an 88vw drawer and **is** the screen, so closing it is how you see the
+graph: a list focus survives it, and during a replay it hands the clock to the film. The name in
+focus: 22.5px if it fits, else 18 (U261).
 
 **A left swipe closes the drawer** (v1.242.0). The tab pager (v1.147.0, v1.151.1) went with the
 tabs; a horizontal-dominant touch drag toward the left edge closes the drawer instead, a vertical drag

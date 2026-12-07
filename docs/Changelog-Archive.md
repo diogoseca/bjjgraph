@@ -24524,7 +24524,7 @@ rulesets). Info 4 (older than CAP1): a throw in the capstone's own `rollFromPosi
 ordinary roll cannot end as the capstone and write. content-capstone.spec.ts: two CAP1 tests; L1 (CAP1's null) red at the
 first only, I4 (no catch) red at the second only, its write shown (attempts.white 2 -> 3).
 
-## v1.358.0 — The reader's index as a band of the map's column, its heading name first; the legend once, bottom right; a click off the drawer closes it; the moves' wheel is the page's; the current place's label grows (READER & CHROME; the owner's design lab, UXLAB #9 #25 #35 #81 #87 #88 #90 #91 #92 #94 #95, 4 Dec 2026)
+## v1.366.0 — The reader's index as a band of the map's column, its heading name first; the legend once, bottom right; a click off the drawer closes it, the bare map's first click only that and never in Master the game; the moves' wheel is the page's; the current place's label grows, a phone's where it fits (READER & CHROME; the owner's design lab, UXLAB #9 #25 #35 #81 #87 #88 #90 #91 #92 #94 #95, 4 Dec 2026; his answers U258 to U261, 7 Dec 2026)
 
 **His words (the lab's patch titles).** "TOC fits between search and play", "TOC: more room between items", the index heading's
 name first with the seat as a quieter word and the origin under it, "Scrolling over the moves scrolls the page down, not the moves
@@ -24539,8 +24539,8 @@ nothing there; it holds once a control in that column sits lower. Its foot is 12
 that corner (the seam the bottom-left play controls join, calling `_reader.layout()` when they show or hide; none on dev, so the
 foot is the reader's bottom reserve). `layoutNow` stays the one writer of its inline geometry (the lab's patch re-wrote it every
 600ms from outside). Rows are 34px apart (v1.228.0's 44px minimum before; the lab's #88 took them to 28px and its #91 to 34px),
-the whole pitch the row's link (no overlap; 24px is the pane's control figure, so no 44px negative-margin area was added), 8px
-under the heading. No scrollbar (`scrollbar-width:none` and the webkit
+the whole pitch the row's link (no overlap; 24px is the pane's control figure, so no 44px negative-margin area was added; U260 a
+below gave each a 44px press zone), 8px under the heading. No scrollbar (`scrollbar-width:none` and the webkit
 pseudo); a mask fades an edge only while there is more to scroll that way (`data-toc-fade` t, b, tb, or none, set on the index's
 scroll and after every layout).
 
@@ -24550,14 +24550,14 @@ own word (`seatWord(kind, primary)`, title-cased: Finishing/Escaping on a submis
 10.5px/1.3 #8f98b5, 3px above. Aliases, family and duplicate qualifiers are not shown there. The meter's wall clones the heading's
 nodes; its h2 styles the two classes at 14px and 12px (rendered and checked on a walled page).
 
-**The moves' wheel (#90; app.src.jsx, the `.ng-optionrow` wheel listener).** Where a box above the row scrolls vertically (the
+**The moves' wheel (#90; app.src.jsx, the `.ng-optionrow` wheel listener; since v1.366.0 the reader's, below).** Where a box above the row scrolls vertically (the
 reader) a vertical wheel is left to the page (no preventDefault, no glide) and only an across wheel glides the row; where nothing
 above scrolls, deltaY still glides it (v1.123.0). `_trayGlideBy` stays the one writer of the row's scrollLeft. On dev the hand
 always lands inside the reader, so option-overflow.spec.ts and choice-row-ends.spec.ts now reach the far end with an across wheel.
 
 **The current place's label (#87; `draw`: `richLabel`, the pair group, `drawTravel`'s rest lines; `_labelWidthPx`).** The wide name
 step is 30px (24 x1.25, `NG_NAME_K`); the narrow one stays 18px, the measured bound at 320px (tests/neural_type_scale.test.mjs,
-dual-pair.spec.ts: the lab's 22.5px is past it). The single label keeps its role where it was and drops a grown name's baseline by
+dual-pair.spec.ts: the lab's 22.5px is past it; U261 a below: 22.5px where the name fits). The single label keeps its role where it was and drops a grown name's baseline by
 0.72 of the growth (its ascent), as the patch says; the pair group already clears its role by `nameClr`, which scales with the
 name. The focus's role line is 800 at x1.3 (14.3px single, 15.6px pair) with 0.6px letter-spacing, and every width that lays it
 out is measured at that font and spacing: the star's x, `wBlock`, the group width, the claims, the rest lines in flight, and now
@@ -24568,7 +24568,7 @@ out is measured at that font and spacing: the star's x, `wBlock`, the group widt
 (right 38px, bottom 30px; 14px on a phone), right-aligned. It shows for its first 3 s of the map's frames (`this.now`, the frame
 clock, so pumped time in test mode; an `after()` timer would have been dropped by `startRoll`'s `clearTimers` at the intro's end),
 fades over 0.6 s, and is then `visibility:hidden` for the rest of the visit (`_legendGone`, a once-per-visit flag, never a replayed
-animation). Inside its 3 s the key keeps v1.254.0's rule (the map alone) and the bar WINBAR1's (away under the grid, now read
+animation; since v1.366.0 its first frame's time, `_legendAt`). Inside its 3 s the key keeps v1.254.0's rule (the map alone) and the bar WINBAR1's (away under the grid, now read
 against the grid's two edges, since the bar stands on the right; the lane for the share cue's reserve is unchanged). It also gives
 way to the share cue in that corner. The v1.254.0 step-aside for the index went with the bar's place in the index's column.
 
@@ -24582,7 +24582,7 @@ bar; map-cloze-look.spec.ts went red on a phone, the reward card's ✕, over the
 drawer with it), a press that lands on the drawer's own box whatever lies over it there, and any press while the account menu
 is up (that press closes the menu, and only the menu). With Master the game open, a click on the bare map now closes the
 drawer as well, and the drawer opened again lands on its home, the session over, as after its ✕ (map-cloze-place.spec.ts and
-early-presses.spec.ts restated; the owner's rule has no exception for practice: an open question). Document capture listeners, passive, reading only the pointerdown's target,
+early-presses.spec.ts restated; the owner's rule has no exception for practice: an open question, answered by U258 a below). Document capture listeners, passive, reading only the pointerdown's target,
 since the wrap's pointer capture (§6.1) retargets the pointerup. A phone's strip tap still closes it, consumed (SIDE-R2 P1).
 
 **The badge's save line (#81).** The fourth quiet line ("In this browser only: N cards, N lists and your … belt.") is gone; the
@@ -24636,3 +24636,64 @@ or rewritten specs on the real bundle: 8 of 8. \`npm run ci:validate\` (scripts/
 replayed, 27 pass; the two actionlint steps fail for want of the binary on this machine (no workflow file is touched). Its
 unit suites: 2,161 tests, 2,161 pass (an earlier \`npm run test:units\` on this branch: 2,160 of 2,161, verify_clips' deadline
 test red under load and green alone).
+
+**This round (v1.366.0, 7 Dec 2026): the owner's answers U258 to U261, and the trim to the lab's payload share.** Merged with
+origin/dev v1.363.0 (a merge, no rebase); renumbered from v1.358.0, whose number dev's EXPO1 took.
+- **U258 a (Master the game keeps its drawer).** During Master the game a press on the bare map leaves the drawer and its
+  session, by dev's own predicate (`_practiceInDrawer`). The map's tap router closes the drawer only when that predicate is
+  false AFTER the press, so a press on a place, which ends the session (`stageRollAt`), still closes it (early-presses.spec.ts
+  unchanged); on a phone the strip's tap stays the drawer's, consumed, and `closeDeckIfStudying` no longer closes it during
+  Master the game. This answers the open question the first round left (its pane-law restatement, "no exception for practice",
+  is withdrawn: the drawer opened again after such a press is Master the game, not its home).
+- **U259 a (the bare map's first click closes only the drawer).** With the drawer and a page open on a computer, the first click
+  on the bare map closes the drawer and does nothing else; a second closes the page (BGCLOSE). With the drawer shut the first
+  click closes the page, as on dev. The close is the router's (`attachInput`'s `end`); the first round's document pair no longer
+  sees a press on the map (the canvas).
+- **U260 a (rows that look 34px apart, 44px to press).** Each index link's hit area runs 5px past its box above and below (a
+  `::before`), so neighbours share 10px at their seam, where the lower row, painted later, takes the press; the first and last
+  rows answer 5px past the list's ends (the index's 5px foot keeps the last one inside it, so no overflow and no fade).
+- **U261 a (a phone's name: 22.5px where it fits).** `nameFontPx(n)` is the node's on a phone: 22.5px (`NG_NAME_FIT`) where
+  `_labelWidthPx` at 22.5 fits the room the phone's framing leaves it (the screen less `NG_LABEL_LEFT_MIN`, the pair's wider orb
+  drawn twice at the roll's zoom as `rollCamTarget` draws it, the 11px gap and the 12px edge), else 18. Every draw site and
+  `_labelWidthPx` pass their node. Measured on this build, every place's name: 2,578 at 22.5 and 284 at 18 at 390px; 2,094 and
+  768 at 320px. A computer's stays 30px.
+- **The trim (the share: eager at most +150 B gzip, deferred at most +2,000 B raw, over dev v1.363.0).** On the merge the branch
+  stood at +679 B eager and +1,393 B deferred. Each move measured: the press-outside pair left the app for reader.js (installed
+  with the first page; before it nothing outside the drawer can be pressed but the map, probed at 1440x900 on arrival: no
+  pressable element outside the drawer; a press on the map is the router's, read by the canvas as target); the moves' wheel rule
+  moved into the reader (a capture listener on its own root stops a vertical wheel on its way to the row; dev's app handler is
+  restored); the legend's flag became its first frame's time and its give-way to the cue one comparison (both stand at the
+  bottom right, so the legend's top above the cue's foot is a meeting); `_saveHeld` became `_saveLater`, one boolean (the badge
+  line, its other reader, went in the first round); #87's constants became module constants; the index's three fade masks became
+  one, its ends set by the attribute's letters; `[aria-modal=true]` (always beside `role=dialog` here) left the reader's inside
+  list; the band's two `map`s folded into its column reader.
+- **The figures (check_payload_budget.py on a clean dev:neural:app build, stale worker cores removed first).** Eager 399,334 B
+  gzip (dev v1.363.0: 399,196 B; +138 B of the 150), deferred 592,460 B raw (dev: 590,461 B; +1,999 B of the 2,000: reader.js
+  +1,369 B, reading.css +630 B; the ceiling set to it in its own commit). The budget's eager figure on the way: 399,875 B on the
+  merge (+679), 399,672 B (+476) after the first compactions, 399,352 B (+156) with the pair deferred and the router's close
+  folded, 399,334 B (+138) with the cue's one comparison and the role spacing published as false when unspaced; each move
+  between was measured by a probe of neural.js and neural.css gzip (dev: 272,903 B).
+- **Stored keys.** One, and no new one: `bjj_save_lines` (a browser key, never a setting, never synced; NG_SAVE_LINE_KINDS,
+  app.src.jsx:24; read in `_saveMarksRead`, written in `_saveMarksFlush`) keeps three kinds since the first round (#81 took
+  `badge`): a badge pair stored on dev is read by nothing and dropped at its next write. This round changes no stored key.
+- **Specs.** New: practice-map-press.spec.ts (U258 a, by mouse at 1440x900 and by touch at 390x844: the press with the drawer on
+  its list closes it, the premise; with Master the game open the drawer, the view and the session stay, twice);
+  phone-name-fit.spec.ts (U261 a: at 390 "Mount" and "Reverse De La Riva Guard" drawn at 22.5px, "Long Step Around Ringworm" at
+  18, each ending on the screen; at 320 "Mount" 22.5, "Reverse De La Riva Guard" 18); reader-index-band.spec.ts's second test
+  (U260 a: each row alone answers 4.5px past its box and not 6px; live, 4px above a row is that row; 4px under the last is the
+  last; no dead point down the list); legend-search.spec.ts's shared-link pair (the give-way: away at 1440 where the cue meets
+  it, shown at 390 where it does not); tests/neural_type_scale.test.mjs's U261 rule (22.5 1px inside the room, 18 1px past it,
+  the pair's wider orb counted). Rewritten: pane-law.spec.ts (U259 a: the first bare-map click closes only the drawer, the page
+  stays, a second closes it; a box beside the drawer, the reader's pair's: a 7px drag leaves the drawer, a click closes it).
+  Back to dev's claims: map-cloze-place.spec.ts (U258 a: Master the game's drawer stays on a bare-map click, the page closing).
+- **Mutants (each alone at its claim, on the served bundle built with it, sources put back before the specs ran; red against
+  this round's green runs).** practice-map-press.spec.ts: the router's close without `_practiceInDrawer` ("by mouse: the drawer
+  stays"); `closeDeckIfStudying` without it ("by touch: the drawer stays"). pane-law.spec.ts: the bare map's `_tapBackground`
+  run with the close ("and only the drawer: the page stays (U259 a)"); the pair's pointerup not installed ("a click on a box
+  beside the drawer closes it"); the pair's 6px rule dropped ("a drag on a box beside the drawer leaves it open").
+  reader-index-band.spec.ts: the link's zone at -3px ("alone, row 0 answers 44px"). phone-name-fit.spec.ts: 22.5px whatever the
+  length ("390px: Long Step Around Ringw… is drawn at 18px"). reader-wheel.spec.ts: the reader's wheel listener not installed
+  ("a vertical wheel over the moves scrolls the page"). legend-search.spec.ts: the give-way dropped, in the served bundle's
+  response (a throwaway copy of the test routing it; on its own build the claim's premise had failed first: a computer's arrival
+  opens the drawer, and the test now shuts it by its ✕) ("1440x900: the legend is away while the cue is in its corner"). The
+  unit: the fit's orb term without the partner ("a name 1px past its room").

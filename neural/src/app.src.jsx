@@ -4465,7 +4465,8 @@ class Component extends DCLogic {
   // line no longer was (the sidebar keeps nothing), and five nudges were one too many.
   // THE ONE SLOT (`_saveLine`, §6.5) AND ITS LIFTERS, the complete set: the drawer closing (`applyDeckVisibility`), a ✕, a
   // Save (the badge's included), a sign-in (`updateAccountUI`), and a later MOMENT (a list made, a session done) taking it
-  // from a line that was only come upon (belt, badge). A line come upon never takes it from another on screen.
+  // from a line that was only come upon (the belt's; the badge's went with UXLAB #81). A line come upon never takes it from
+  // another on screen.
   // THE MARK (approved by the orchestrator, 24 Nov): NG_SAVE_LINES_KEY, a plain browser key beside `bjj_view_mode` and
   // `bjj_gi_mode`. Never in the progress blob, never a setting, never synced, never read for an account. Its whole shape:
   // `{in: 1 once a sign-in happened here, <kind>: [day shown, day hidden]}` in local epoch days (0 = never), three fixed
