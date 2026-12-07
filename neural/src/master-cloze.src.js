@@ -271,12 +271,9 @@ export function ngClozeResume(app, s, seat) {
   if (s.czOpen != null && s.cz && s.cz.has(s.czOpen)) { ngClozeShow(app, s, s.czOpen, false); return true; }
   return seat != null && ngClozeGo(app, s, seat, false);
 }
-// the Undo is over, and the push it held goes (app.src.jsx, `_undoHold`'s lifters)
 function ngClozeLeave(app, s) {
   const c = ngCzNow(s);
   if (c) c.tap = null;   // a tablet's lit row goes with its cloze (S4; the one lifter that is not derived, `ngClozeWay`)
-  if (c && c.done) c.done.u = null;
-  app._undoRelease();
 }
 export function ngClozeClose(app, s) {
   if (s.czOpen == null) return;
@@ -407,12 +404,11 @@ function ngClozePeek(app, s) {
   ngClozeDraw(app, s, c);
 }
 // THE GRADE AT › (#52): every asked move, had unless the card was hidden again to try again, through the one confirm below
-// (the app's one writer, `_gradeMoves`); no Undo is offered any more, so the push it would hold goes at once
+// (the app's one writer, `_gradeMoves`); no Undo is offered (and since v1.368.0 none is held: app.src.jsx `_gradeMoves`)
 function ngClozeGrade(app, s, c) {
   c.had = new Set(c.again ? [] : c.rows.filter((r) => r.ask).map((r) => r.id));
   c.shown = true;
   ngClozeDone(app, s);
-  app._undoRelease();
 }
 // THE CONFIRM: every hidden move written once, through the app's one writer; each is one of the day's 20 (U200)
 // (exported for tests/progress_owner.integration.test.mjs, which confirms through THIS function against a cloud that holds
@@ -421,10 +417,8 @@ function ngClozeGrade(app, s, c) {
 export function ngClozeDone(app, s) {
   const c = ngCzNow(s), asked = c ? c.rows.filter((r) => r.ask) : [];
   if (!c || !c.shown || c.done) return;
-  app._undoRelease();   // the confirm before this one can no longer be undone: its push goes
-  app._undoHold = s;    // BEFORE the write: the save it asks for must already find the push waiting
   const u = app._gradeMoves(asked.map((r) => [r.st, r.mv, c.had.has(r.id)]));
-  c.done = { u, rows: new Map(asked.map((r, i) => [r.id, u.wrote[i][2]])) };
+  c.done = { rows: new Map(asked.map((r, i) => [r.id, u.wrote[i][2]])) };
   app.track("neural_cloze_done", { position: c.seat, asked: asked.length, had: c.had.size });
   ngClozeDraw(app, s, c);
   app._paintPractice(s);

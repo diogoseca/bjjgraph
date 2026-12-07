@@ -380,7 +380,8 @@ for (const touch of [true, false]) {
 
     // (RETIRED v1.360.0, the owner's lab #76: the Undo line went with the tallies after a graded cloze, so L2-R1's two Undo
     // journeys, "new moves at a place the record holds nothing for: Done, then Undo…" and "the tab hidden while an Undo is
-    // offered…", have no subject left. A grade is final as a card's is; `_undoRelease` ends its hold at once.)
+    // offered…", have no subject left. A grade is final as a card's is; since v1.368.0 nothing holds its push either: the trim took the
+    // hold with `_ungradeMoves`, app.src.jsx `_gradeMoves`.)
 
     test(`a move the hand deals and this ruleset's game does not price is never a bar and never in sight (${tag})`, async ({ page }) => {
       await setup(page, { goal: 60 })

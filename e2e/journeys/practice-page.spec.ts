@@ -371,8 +371,10 @@ test("P1-F: Practice retains comparison, rewards and one deliberate visit event"
     await a._ensureGameplanRuntime();
   });
   await door(page, j, false, false, true);
-  // v1.360.0 (the owner's lab #61 and #52): only ← → change the card, Space shows (before: "←→ card·↑↓ technique·space flip")
-  await expect(page.locator("[data-practice-keys]"), "P1-F: the key legend stays").toHaveText("←→ card·space show");
+  // v1.368.0: no key legend on the page. Until then "P1-F: the key legend stays", "←→ card·space show" (v1.360.0; before it,
+  // "←→ card·↑↓ technique·space flip"), read off a line the card's look had hidden since v1.360.0 (the owner's lab #54 and #74:
+  // no keys on the card); the trim took the line, and the drawer's own legend (`_keyLegend`) is the other surfaces'
+  await expect(page.locator("[data-practice-keys]"), "no key legend drawn, hidden or not").toHaveCount(0);
   await expect(page.locator('[data-rewards-shelf]'), "P1-F: earned rewards have a destination").toContainText("Clean Checkpoint");
   await expect(page.locator('[data-rewards-shelf]')).toContainText("Houdini");
   await page.locator('[data-practice-details] > summary').scrollIntoViewIfNeeded();
@@ -653,7 +655,9 @@ test("P1-F: one owed card, one stripe and an unplanned visit read as plain count
     await door(page, j, false, false, false, true);
     const count = page.locator('[data-session-section="Practice"]');
     await expect(page.locator("[data-practice-section]")).toHaveText("Due reviews \u00b7 1 card");
-    await expect(page.locator("[data-practice-belt]")).toHaveText("White belt \u00b7 1 stripe \u00b7 Gi");
+    // (until v1.368.0 also `[data-practice-belt]` "White belt · 1 stripe · Gi", the drill head's belt line, which the card
+    // hides with the head since v1.360.0; the trim took it: the list's belt row, `[data-belt-row]`, is the belt on the page)
+    await expect(page.locator("[data-practice-belt]"), "no belt line drawn in the hidden head").toHaveCount(0);
     await expect(count, "P1-F: no plan means no claim about new work").toHaveText("1 card to review across 1 technique");
     release();
     // until v1.278.0 the landed plan read "1 card to review across 1 technique · N new across K techniques, weakest first";

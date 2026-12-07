@@ -4054,7 +4054,8 @@ class Component extends DCLogic {
   setDrillHeader(title, sub, countText, role, roleColor) {
     const head = this.drillHeadRef.current; if (!head) return;
     // Practice's way back is the brand, "‹ Practice" (`_paintDrawerHead`), as Path's is, so its head is the belt line alone
-    if (this._practiceInDrawer()) { head.innerHTML = '<small data-practice-belt="1"></small>'; return; }
+    // (until v1.368.0 the belt line, `[data-practice-belt]`: this head is not shown under the card, `_layoutPane`, so the trim took it)
+    if (this._practiceInDrawer()) { head.replaceChildren(); return; }
     head.innerHTML =
       '<div style="display:flex;align-items:center;height:40px;margin-bottom:12px;">' +
         // a real button (SIDE-R2 P2): Tab reaches it and Enter or Space takes it, as every drawer row does
@@ -4159,7 +4160,7 @@ class Component extends DCLogic {
     }
     this.deckOpen = !!open;       // sticky: once opened it stays open across lands until closed
     this.applyDeckVisibility();
-    if (!open && this._session && this._session.cz) { this._czSync(); this._undoRelease(); }   // L2: the map as it is today; a held push goes
+    if (!open && this._session && this._session.cz) this._czSync();   // L2: the map as it is today
     this.lastInteract = this.now;
   }
   applyDeckVisibility() {
@@ -5767,7 +5768,6 @@ class Component extends DCLogic {
     const flush = () => { try { if (this._progressLoaded) this._flushSave(); } catch (e) { /* durability is best-effort */ } this._saveMarksFlush(); };
     this._onPageHide = () => { flush(); this._stopSystemPreview(); this._csAbandon("pagehide"); };
     this._onVisHide = () => {
-      // (L2-R1: an Undo offered when the tab is hidden is withdrawn BEFORE the flush that pushes: `_undoEnd`)
       // A TAB SWITCH NEVER STOPS, RESTARTS OR REWINDS A VIDEO (VIDTAB1, the owner on 27 Nov: "the youtube video stops when
       // i go to another tab"). Only the player's own pause, closing it, or leaving the page (`pagehide`, back, the pane
       // closing) ends one. WAS, v1.190.0 to v1.304.0: `hidden` called `_stopSystemPreview()` here, which DESTROYED a System's
@@ -5776,7 +5776,7 @@ class Component extends DCLogic {
       // What the BROWSER does to a hidden tab is its own (measured, docs/Changelog-Archive.md VIDTAB1): Chrome pauses a
       // MUTED video while its tab is hidden and resumes it where it was on return, and plays one with sound throughout.
       // Pinned by systems-surface.spec.ts ("survives a tab switch").
-      if (document.visibilityState === "hidden") { this._undoRelease(); flush(); this._csAbandon("hidden"); }
+      if (document.visibilityState === "hidden") { flush(); this._csAbandon("hidden"); }
       else {
         // A TAB LEFT OPEN OVERNIGHT (v1.266.0): a known move dealt face up yesterday may be due today, and its answer
         // must not sit face up when the player comes back. Nothing else may re-read the day before the next deal, so
@@ -7997,10 +7997,10 @@ class Component extends DCLogic {
     // foot (`ngMasterCard` hides it, `data-master-card`); every capability of the list is still on it (the report's inventory).
     list.innerHTML = '<div data-master-top="1"><div class="ng-dr-rank" data-belt-row="1"></div></div><div data-master-cta="1" class="ng-mcta"></div>' +
       '<div data-master-slim="1" class="ng-mslim"><div data-practice-section="1"></div><div data-plan-goal="1" style="display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 10px;font-size:11.5px;font-weight:600"><span data-plan-goal-progress="1" aria-live="polite" style="color:#9ab0e0;white-space:nowrap"></span><span data-practice-goal="1"></span></div></div>' +
-      '<div data-master-ask="1"><section data-session="1" class="ng-practice-cards"></section><div data-practice-keys="1"></div><div data-practice-end="1"><div></div></div></div>' +
+      '<div data-master-ask="1"><section data-session="1" class="ng-practice-cards"></section><div data-practice-end="1"><div></div></div></div>' +
       '<div data-master-rows="1"></div><p data-master-note="1" class="ng-mnote"></p><button type="button" class="ng-mrow" data-master-belts="1"></button><div data-master-shelf="1"></div>' +
       '<div><details data-practice-details="1"><summary>Session details &amp; queue</summary><div data-practice-queue="1"></div><p data-session-section="Practice"></p><div></div></details></div>';
-    const [top, cta, slim, ask, rows, note, belts, corridor, support] = list.children, details = support.firstChild, [wrap, keys, end] = ask.children;
+    const [top, cta, slim, ask, rows, note, belts, corridor, support] = list.children, details = support.firstChild, [wrap, end] = ask.children;
     if (kept) details.open = true;
     s.goal = slim.lastChild; s.rows = wrap; s.heading = slim.firstChild; s.corridor = corridor; s.support = support; s.end = end;
     Object.assign(s, { top, cta, slim, ask, rowsEl: rows, note, belts, rowEls: null, rowSig: null });
@@ -8009,7 +8009,6 @@ class Component extends DCLogic {
     // the door to everything owed, one level down (STAGE3-R1); painted with its count in `_paintPractice`
     const owed = s.owedDoor = this.drillBtn("Everything owed, oldest first"); owed.setAttribute("data-practice-owed", "1");
     owed.onclick = () => this._openOwedPractice(); details.insertBefore(owed, s.queue);
-    keys.innerHTML = this._keyLegend(true);
     s.explanation.appendChild(this._gameplanIntro(s));
     // "More new cards" (and a Path lesson, `_practiceLesson`) add new cards while cards are due, at the PLAYER's own press:
     // the owner's Anki rule is about what Practice deals by itself, and a daily goal is a goal, never a limit (ANKI1-R1,
@@ -8364,7 +8363,6 @@ class Component extends DCLogic {
     // the slim line is hidden while the list shows (L1): nothing is written into it then, so no text a player cannot see is
     // there to be read (L1-R1, the reader's finding 2: four journeys passed on it); the press writes it (`open` paints)
     if (s.list) goal.textContent = progress.textContent = s.heading.textContent = "";
-    s.rows.style.setProperty("--practice-belt", NG_CHALLENGE_TRACK_COLORS[worn.id]);
     // Each half only when it has something to say (SIDE-R2 M6): no plan makes no claim about new work.
     s.count.textContent = lines ? lines.count : [p.dueCards ? cards(p.dueCards) + " to review across " + techs(due.length) : "", s.plan?.fresh.length ? s.plan.newCards + " new across " + techs(s.plan.fresh.length) + ", " +
       this._newOrderText(s.plan) : ""].filter(Boolean).join(" \u00b7 ");
@@ -8383,11 +8381,6 @@ class Component extends DCLogic {
     if (s.owedDoor.textContent !== door) s.owedDoor.textContent = door;
     if (s.plan && !s.explanation.querySelector("[data-gameplan-refresh]")) s.explanation.replaceChildren(this._gameplanIntro(s));
     if (s.plan) s.explanation.firstChild.firstChild.textContent = this._gameplanRuntime.ngGameplanSummary(s.plan);
-    const title = this.drillHeadRef.current.querySelector("[data-practice-belt]");
-    // the belt you wear, as the drawer row wears it (v1.276.0: `beltWorn()`, the one function); the lesson heading and its
-    // colour above stay the Path's own (`wornBelt()`): they name the course the lesson belongs to
-    const bw = this.beltWorn();
-    if (title) title.textContent = ngBeltDisplayName(bw.id) + (bw.id === "black" ? "" : " · " + count(bw.stripes, "stripe")) + " · " + (this._giMode === "nogi" ? "No-gi" : "Gi");
     this._masterPaint(s);
   }
 
@@ -8612,12 +8605,12 @@ class Component extends DCLogic {
       '</div>' + this._keyLegend();
     return el;
   }
-  /** The keys that drive a queue: the pinned foot's last line, and on Practice's page a line under the card (`practice`: no
-   *  ↑ ↓ there, v1.360.0, the owner's lab #61: only ← → change the card, across techniques too). */
-  _keyLegend(practice) {
+  /** The keys that drive a queue: the pinned foot's last line. (Practice's page drew it under the card too, until v1.368.0:
+   *  the card shows no keys, the owner's lab #54 and #74, so the card's look hid it from v1.360.0 on, and the trim took it.) */
+  _keyLegend() {
     const kb = '<span style="display:inline-block;min-width:13px;text-align:center;padding:1px 3px;border-radius:3px;background:rgba(255,255,255,.06);color:#9aa6bd;">', dot = '<span style="color:#3d4761;">·</span>';
     return '<div style="display:flex;align-items:center;justify-content:center;gap:10px;font-size:9.5px;font-weight:600;letter-spacing:.02em;color:#6b7691;">' +
-      kb + '←→</span> card' + (practice ? "" : dot + kb + '↑↓</span> technique') + dot + kb + 'space</span> ' + (practice ? "show" : "flip") + '</div>';
+      kb + '←→</span> card' + dot + kb + '↑↓</span> technique' + dot + kb + 'space</span> flip</div>';
   }
   /**
    * THE END OF A SESSION, BUILT IN ONE PLACE (v1.137.0). The inline queue and `renderDrill`'s
@@ -9329,7 +9322,6 @@ class Component extends DCLogic {
     // progress. Belt-and-braces with the verified-user gate (`userId` is null while local-only).
     if (!A || A.neuralSyncVersion !== 2 || !A.pushNeural || !userId || this._authDisposed || !this._progressCurrent() || this._progressLocalOnly) return;
     try { if (!A.isAuthenticated()) return; } catch (e) { return; }
-    if (this._undoHeld()) return;   // an Undo of a cloze's confirm is on screen: the push waits for it (`_undoRelease`)
     if (!this._pulled || this._pulledUserId !== userId) { this._pullAndMerge(); return; }
     const epoch = this._authEpoch || 0;
     const current = () => this._progressCurrent() && !this._authDisposed && this._auth() === A && this._authUserId === userId
@@ -9337,7 +9329,7 @@ class Component extends DCLogic {
     clearTimeout(this._pushT);
     this._pushT = setTimeout(async () => {
       this._pushT = null;
-      if (!current() || this._undoHeld()) return;   // a push already on its way when a confirm was made waits too (the blob is read here)
+      if (!current()) return;
       try {
         if (!A.isAuthenticated()) return;
         // v1.255.2: NO ECHO. auth-js answers every tab return with SIGNED_IN, every SIGNED_IN pulls, and every pull saved and pushed
@@ -18150,87 +18142,32 @@ class Component extends DCLogic {
   /**
    * THE ONE BODY OF EVERY ANSWER TO A MOVE (L2, v1.292.0): a roll's hidden card hands it one answer (`_gradeMove`, the seat
    * read off where the roll stands), the cloze hands it a position's answers at once, the seat and the side given
-   * (master-list.src.js, at Done: one write per move per day). `list`: [[state "<site ordinal>/<role>", move, ok], …].
+   * (master-cloze.src.js, at ›: one write per move per day). `list`: [[state "<site ordinal>/<role>", move, ok], …].
    * The row, the journal line, the revision and the republish are here and nowhere else, ONCE for the whole list.
-   * Returns what an Undo needs (`_ungradeMoves`): each cell as it was (and whether it and its state existed), the rows
-   * written, and the journal's entry ids.
+   * Returns the rows written (`wrote`: [state, move, row]).
+   * THE CONFIRM'S UNDO IS GONE (v1.368.0, the trim, U264 a): v1.360.0 took the cloze's Undo off the card (the owner's lab #52:
+   * Show, then › grades), which left `_ungradeMoves`, the journal's `unjournal` and `journalMark` (progress-owner.src.js),
+   * and the cloud push's hold while an Undo was offered (`_undoHold`, `_undoEnd`, `_undoRelease`, `_undoHeld`, read by
+   * `_pushCloud`, the drawer's close and a hidden tab) with no caller: the confirm set the hold and let it go at once. All
+   * of it left with the trim; a confirm's save pushes as every save does. Its tests left with it (tests/master_cloze.test.mjs,
+   * tests/progress_owner.integration.test.mjs, L2-R1 and L2-R2: docs/Changelog-Archive.md v1.368.0 lists them).
    */
   _gradeMoves(list) {
-    const m = (this.moves = this.moves || {}), day = this._epochDay(), lines = [], prior = [], own = (o, k) => Object.prototype.hasOwnProperty.call(o, k);
-    // WHETHER A SEAT EXISTED IS DECIDED ONCE, BEFORE THE LOOP (L2-R1, the reader of PR #438, finding 1, 2 of 2). Read per
-    // answer, the second answer of a confirm at a new seat found the seat the first had made, so its Undo left that seat
-    // behind, empty: two new moves at a new place is the ordinary first cloze of any place. And the journal as it is
-    // stored now, for the Undo to put back whole (`unjournal`).
-    const had = new Set(Object.keys(m)), h = this._progressHost;
-    const mark = h && typeof h.journalMark === "function" ? h.journalMark(this) : undefined;
+    const m = (this.moves = this.moves || {}), day = this._epochDay(), lines = [];
     for (const [st, mv, ok] of list) {
-      const state = had.has(st), row = own(m, st) ? m[st] : (m[st] = {}), cell = own(row, mv), was = row[mv];
+      const row = Object.prototype.hasOwnProperty.call(m, st) ? m[st] : (m[st] = {});
       // the writer builds the whole row: the answer at [3], the schedule's pair at [4] (v1.281.0), and the cells a later
       // build added after the pair riding along (review R5)
-      row[mv] = ngKnowledgeScheduleRow(was, ok, day, 4);
-      lines.push([1, st, mv, ok ? 1 : 0, day, row[mv]]); prior.push([st, mv, state, cell, was]);
+      row[mv] = ngKnowledgeScheduleRow(row[mv], ok, day, 4);
+      lines.push([1, st, mv, ok ? 1 : 0, day, row[mv]]);
     }
-    const ids = this._journal(lines);   // v1.280.2: the owner's undelivered answers
+    this._journal(lines);   // v1.280.2: the owner's undelivered answers
     // the record changed in place: a new revision for the moves index (its identity did not move), then republish:
     // the odds, the worker's profile, the map's gold and the account line all read it (a Yes adds, a No takes back)
     this._movesRev = (this._movesRev || 0) + 1;
     this._publishKnowledge("moves");
     this._saveProgress();
-    return { prior, ids, mark, wrote: lines.map((l) => [l[1], l[2], l[5]]) };
-  }
-  /**
-   * UNDO OF THE LAST CONFIRM (L2, the orchestrator's ruling 4: "A mis-tap at Done must not send a year-old move back to
-   * one day with no way back: his rule that no account loses progress"). Every cell `_gradeMoves` wrote goes back to what
-   * it was, exactly: a cell or a state that did not exist is gone again, and the answers leave the journal (or the next
-   * merge would give them again), which goes back whole: no key where the confirm made the first. ONLY while each row is
-   * still the row that confirm wrote: a pull or another tab's merge that rebuilt one has taken it out of this copy's
-   * hands, and then nothing is undone (false). The cloud never saw the confirm: the push waits while the Undo is offered
-   * (`_undoHold`). WHAT "EXACTLY" LEAVES OUT, and nothing else: the two times of the save an Undo makes (the record's
-   * `updatedAt`, the stored envelope's `savedAt`). tests/master_cloze.test.mjs and master-cloze.spec.ts compare the rest whole.
-   */
-  _ungradeMoves(u) {
-    const m = this.moves || {}, same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
-    if (!u || !u.wrote.every(([st, mv, row]) => m[st] && same(m[st][mv], row))) return false;
-    for (const [st, mv, state, cell, was] of u.prior) {
-      if (cell) m[st][mv] = was; else delete m[st][mv];
-      if (!state && m[st] && !Object.keys(m[st]).length) delete m[st];
-    }
-    const h = this._progressHost;
-    if (h && typeof h.unjournal === "function" && u.ids && u.ids.length) h.unjournal(this, u.ids, u.mark);
-    this._movesRev = (this._movesRev || 0) + 1;
-    this._publishKnowledge("moves");
-    this._undoing = true;   // the cloze draws itself after its own Undo (`_undoEnd` repaints only a hold that lapsed)
-    try { this._undoRelease(); } finally { this._undoing = false; }
-    this._saveProgress();
-    return true;
-  }
-  // THE CLOUD PUSH WAITS WHILE AN UNDO IS OFFERED (L2): the push is a whole-blob upsert about one second after a save, and a
-  // row the cloud holds beats the older row an Undo restores at the next pull (the merge keeps the later answer), so an
-  // undone confirm would come back. LIFTERS, all of them (§6.5): the Undo itself; the cloze's own moves on (the next
-  // confirm, the place left, the list: master-list.src.js); the drawer shut or another session (`_pushCloud` reads it);
-  // the page hidden (`_onVisHide`, before its flush). The local save is not held: a tab that dies keeps the confirm.
-  // WHEN THE HOLD ENDS, FOR ANY REASON, THE UNDO IS WITHDRAWN FIRST (L2-R1, the orchestrator's ruling on the reader's
-  // finding 2): the hold lapsed in a hidden tab while the Undo stayed on the line, so a confirm could reach the cloud and
-  // then be undone here. One way out for every lifter, `_undoEnd`: each confirm of that session loses its Undo (the line
-  // is drawn again without it, and the confirm is final), and only then may a push go.
-  // NOT COVERED: another tab or device that took the confirm in before the Undo gives it back at the next merge.
-  _undoEnd() {
-    const s = this._undoHold;
-    if (!s) return false;
-    this._undoHold = null;
-    let n = 0;
-    if (s.cz) for (const c of s.cz.values()) if (c.done && c.done.u) { c.done.u = null; n++; }
-    if (n && !this._undoing && this._session === s && this._sessionInline()) this._paintPractice(s);
-    return true;
-  }
-  _undoRelease() { if (this._undoEnd() && this._pushCloud) this._pushCloud(); }
-  // held only while that session's drawer is on screen: a hold whose session, drawer or page is gone ends here (its Undo
-  // with it), so nothing can hold a push for good
-  _undoHeld() {
-    if (!this._undoHold) return false;
-    if (this._undoHold === this._session && this.deckShown && !document.hidden) return true;
-    this._undoEnd();
-    return false;
+    return { wrote: lines.map((l) => [l[1], l[2], l[5]]) };
   }
   // repaint ONE dealt card's EDGE channel in place — corner number, glyph and clock bar, all three
   // from the same `edgeMark`, so they cannot drift apart between a deal and a refresh.
