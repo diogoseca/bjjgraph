@@ -44,7 +44,10 @@ import { journey } from "../dsl"
  * first 0.35 s after it, then every 2.6 s, 1.1 s along (the specs set the rest time to put a frame at a phase: `along`).
  * WHAT IS READ: points every 3 px along the way where the edges pass and the pulse draw it (each node's STORED y), clear of
  * the orbs and the names, in frames drawn off screen at one instant with only the rest time moved (which only the pulse reads
- * while a node is lit), against the frame of the instant of rest (no pulse yet). A dash is a point 24 or more brighter.
+ * while a node is lit), against the frame of the instant of rest (no pulse yet). A dash is a point 24 or more brighter. The
+ * leave is read at 14 set instants of the clock, against the same instants read before the mouse came (the selected node's
+ * own edges change with the clock, so two different instants are no control), for a dash (24): those two reads, seconds
+ * apart, differ by a unit of anti-aliasing at most.
  * MUTANTS (built into the bundle, each run against the four pulse tests under the lock; scratch/practice-ux/hover3/):
  *   P1  the way computed and published, never stroked                                         → "the pulse: a resting mouse…"
  *   P2  no edge check: a straight line from the main node to any lit node                     → "the pulse: none to a node…"
@@ -256,13 +259,14 @@ const wayTarget = async (page: Page, kind: "edge" | "none", from: number, only: 
   return r.t!
 }
 
-type Fr = { k?: number; gap?: boolean; rest?: boolean; dt?: number }
+type Fr = { k?: number; gap?: boolean; rest?: boolean; at?: number }
 /** THE PULSE AS THE FRAME DRAWS IT (HOVER3), read along the way `path` (node indices) where the edges pass and the pulse draw it
  *  (each node's STORED y): a point every 3 px of its stretches, clear of each orb on it (its drawn radius + 8 px) and of every
  *  name (12 px out), and per frame asked the brightest RGB sum of a 3x3 at each point, drawn off screen at THIS instant
  *  (`draw()` into a scratch canvas). The frames move only the mouse's rest time, which only the pulse reads while a node is
  *  lit (the name's 0.5 s rule yields to the light): `k`, the pulse k of its travel (0.1 to 0.9); `gap`, between two pulses;
- *  `rest`, the instant the mouse came to rest (before the first). `dt`: the clock moved instead, for a map with no rest. */
+ *  `rest`, the instant the mouse came to rest (before the first). `at`: the frame drawn at that instant of the clock instead,
+ *  for a map with no rest (the selected node's own edges change with the clock: compare two reads at the same instants). */
 const along = (page: Page, path: number[], frames: Fr[]) => page.evaluate(([path, frames]) => {
   const a = (window as W).__neural, live = a.ctx, dpr = a.dpr || 1, h = a._hover, t0 = h ? h.t : 0, now0 = a.now
   const W = a.W, H = a.H, sc = W / a.cam.vw, S = (q: W, y: number) => ({ x: W / 2 + (q.x - a.cam.cx) * sc, y: H / 2 + (y - a.cam.cy) * sc })
@@ -270,7 +274,7 @@ const along = (page: Page, path: number[], frames: Fr[]) => page.evaluate(([path
     const c = document.createElement("canvas"); c.width = live.canvas.width; c.height = live.canvas.height
     const ctx = c.getContext("2d", { willReadFrequently: true })!
     if (h) h.t = fr.k != null ? now0 - 0.35 - 2.6 - fr.k * 1.1 : fr.gap ? now0 - 0.35 - 2.6 - 1.8 : fr.rest ? now0 + 0.2 : t0
-    a.now = now0 + (fr.dt || 0)
+    a.now = fr.at != null ? fr.at : now0
     a.ctx = ctx; ctx.save()
     try { a.draw() } finally { a.ctx = live; ctx.restore(); a.now = now0; if (h) h.t = t0 }
     return { ctx, names: (a._lastNameBoxes || []).map((b: W) => ({ l: b.l, r: b.r, t: b.t, b: b.b })) }
@@ -510,9 +514,12 @@ test.describe("1440x900", () => {
     await mountArticle(page, j)
     const f = await page.evaluate(() => (window as W).__neural.focusIdx)
     const t = await wayTarget(page, "edge", f)
+    const way = [f, t.idx]
+    // the way before the mouse comes, at 14 instants 0.2 s apart (2.6 s, a pulse's whole cycle), 20 s ahead of the clock
+    const T = await page.evaluate(() => (window as W).__neural.now + 20), ats = Array.from({ length: 14 }, (_, i) => ({ at: T + i * 0.2 }))
+    const before = await along(page, way, ats)
     await restOn(page, j, t)
     expect(await page.evaluate(() => (window as W).__neural._lastHoverLit), `premise: ${t.id} lit`).toBe(t.idx)
-    const way = [f, t.idx]
     // frames: 0 the rest, 1 between two pulses, then the pulse 0.2, 0.5 and 0.8 of its travel
     const r = await along(page, way, [{ rest: true }, { gap: true }, { k: 0.2 }, { k: 0.5 }, { k: 0.8 }])
     const [early, mid, late] = [2, 3, 4].map((x) => lit(r, x, 0))
@@ -525,15 +532,17 @@ test.describe("1440x900", () => {
     expect(late.at!, `late in it, near the hovered node (${late.at})`).toBeGreaterThan(0.65)
     expect(early.at! < mid.at! && mid.at! < late.at!, `it travels from the main node to the hovered one (${[early.at, mid.at, late.at]})`).toBe(true)
     expect(moved(r, 1, 0), "between two pulses the way is as it was the instant the mouse came to rest: nothing drawn").toBe(0)
-    // the mouse to the empty map: the light goes, and with it the pulse, at every instant of the next 2.6 s
+    // the mouse to the empty map: the light goes, and with it the pulse: at the same 14 instants the way is as it was before
+    // the mouse came
     const p = await emptyPoint(page)
     expect(p, "premise: a point of empty map").not.toBeNull()
     await page.mouse.move(p!.x, p!.y); await j.advance(100)
-    const dts = Array.from({ length: 14 }, (_, i) => ({ dt: i * 0.2 }))
-    const g = await along(page, way, dts)
-    const worst = Math.max(...dts.map((_, i) => moved(g, i, 0)))
-    test.info().annotations.push({ type: "measured", description: JSON.stringify({ leftWorst: worst, pub: g.pub }) })
-    expect([g.pub, worst], "the mouse gone: no pulse published, and nothing along the way changes over 2.6 s").toEqual([null, 0])
+    const after = await along(page, way, ats)
+    expect(after.f, "premise: the same points read").toEqual(before.f)
+    const worst = Math.max(...ats.map((_, i) => Math.max(0, ...after.v[i].map((q, k) => Math.abs(q - before.v[i][k])))))
+    test.info().annotations.push({ type: "measured", description: JSON.stringify({ leftWorst: worst, pub: after.pub }) })
+    // (24, a dash: two reads seconds apart differ by a unit of anti-aliasing at most, measured 0 and 1; a pulse left running, 407)
+    expect([after.pub, worst < 24], `the mouse gone: no pulse published, and over a whole cycle no dash where there was none before the mouse came (${worst})`).toEqual([null, true])
   })
 
   test("the pulse: none to a node with no way from the main node, though it is lit", async ({ page }) => {
@@ -589,7 +598,7 @@ test.describe("1440x900", () => {
     expect(still.pub, "the frame published the way, still (no phase)").toEqual({ path: [f, t.idx], k: null })
     expect(worst, "nothing travels: the way is the same at every moment of what would be a pulse").toBe(0)
     expect(line.n / line.of, `the way is drawn, still and dashed, from the instant of rest (${JSON.stringify(line)})`).toBeGreaterThanOrEqual(0.3)
-    expect(line.n / line.of, `dashed, not solid (${JSON.stringify(line)})`).toBeLessThan(0.95)
+    expect(line.n / line.of, `dashed, not solid (${JSON.stringify(line)})`).toBeLessThan(0.9)
   })
 })
 

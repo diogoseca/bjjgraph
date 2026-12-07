@@ -25509,7 +25509,7 @@ class Component extends DCLogic {
         const a = at(s0), b = at(s1);
         ctx.save();
         ctx.setLineDash([7 / scale, 5 / scale]); ctx.lineDashOffset = still ? 0 : -this.now * 36 / scale;
-        ctx.lineWidth = 2.2 / scale; ctx.lineCap = "round";
+        ctx.lineWidth = 2.2 / scale;
         ctx.strokeStyle = this.rgba(this._mapColor(P[P.length - 1]), (still ? 0.6 : 0.95 * Math.min(1, 4 * k, 4 * (1 - k))) * A);
         ctx.beginPath(); ctx.moveTo(a.x, a.y); for (let i = a.i + 1; i <= b.i; i++) ctx.lineTo(P[i].x, P[i].y); ctx.lineTo(b.x, b.y); ctx.stroke();
         ctx.restore();
