@@ -24592,3 +24592,76 @@ new there, as planned. `reports/wording.md`, PRODPROBE.
   bundle moves.
 
 **Tokens (B4):** the writer $8.78 + $6.49 (the hard-70 rerun), the judge $20.19 + $9.79; total $45.25.
+
+## v1.373.0 — Room in the first download, and nothing a player can see changes (ROOM1; the orchestrator's brief make-room, 7 Dec 2026)
+
+**Why:** dev's first download (`neural.eager_gzip_bytes`, `check_payload_budget.py`) stood at 399,197 B against the
+owner's 400,000 B action line, and the deferred set at 590,461 B raw against his 600,000 B (U207 a). The owner's lab
+design did not fit: the belt branch needs about +3,800 B eager and +4,500 B deferred, the reader and practice +141 B
+and +3,624 B, the hover light +183 B. The brief: at least 6,000 B eager and 8,000 B deferred, no change a player can
+see, no line moved.
+
+**Measured, dev v1.369.0 (c3c358d44) against this branch,** each from a clean emit and bundle with the served neural
+folders removed first:
+
+| | dev | ROOM1 | moved |
+|---|---:|---:|---:|
+| eager gzip (`check_payload_budget.py`) | 399,197 | 392,626 | −6,571 |
+| deferred raw | 590,461 | 571,359 | −19,102 |
+| first hand, gzip (`payload-first-hand`) | 452,873 | 444,960 | −7,913 |
+| first hand, core (the delta basis) | 418,740 | 411,890 | −6,850 |
+
+(dev's first-hand figures are from its own deploy run, 47847440534; this branch's from the journey run here, whose
+shell files and postscript.js come from an older local Quartz build: the gzip total's extra −1,063 B is that
+postscript, outside the core. The core's −6,850 B is this branch's: dev's neural.js, rebuilt byte for byte from its
+own entry, and dev's graph-data.json, rebuilt byte for byte by writing the runs back as pairs, gzip at the journey's
+own level to −2,266 B and −4,452 B against this branch's, and neural.css's −130 B makes −6,848 B.)
+
+**What moved, one commit each:**
+
+- **S1, neural.css −130 B gzip:** six `@keyframes` no rule, no bundle and no spec named (`ngFadeUp`, `ngHintFade`,
+  `ngTabPulse`, `ngCount`, `ngNudge`, `ngPulseChip`).
+- **S2, neural.js −2,461 B gzip:** the sound catalog's words (label, group, durationMs, context, character, 7,662 B
+  raw over 44 cues) left the app; the engine never read them. They live in `neural/src/sound-notes.src.js`, which only
+  `scripts/build_forward_components.mjs` appends for the /dev sound lab. `sound.spec.ts` had asserted "at least 7
+  groups" on the app's catalog, which my first survey missed (it read only `cue.beat` in the spec's header): that
+  claim moved to the lab's build, and the spec now pins the trim itself.
+- **S3, concepts.json −6,348 B raw:** no `url` and no `key`; `ngWireConcepts` rebuilds both (`"/" + id`,
+  `name + "|" + cat`, 89 of 89).
+- **S4, aliases.json −12,754 B raw:** format 2 writes each submission family's aliases once (155 members of 16
+  families repeated them); `ngWireAliases` decodes to the old per-site record.
+- **S5, graph-data.json −4,221 B gzip:** `linkRuns` (5,124 pairs in 194 runs) under a new key; `ngWireLinks` and
+  `scripts/_wire_links.py` decode to the same pairs in the same order. A `links` wire still passes through, because
+  graph-data.json is cached 4 h under a fixed URL while neural.js is versioned per deploy. The three decoders cost
+  neural.js +241 B gzip, so S2 and S5 net −2,220 B there.
+
+**Readers moved, and what the survey missed first.** Every wire change was surveyed with `| wc -l` and moved reader by
+reader; three classes of reader escaped the first pass and were caught by the unit suite: (1) tests that call the
+emitter IN PROCESS (`build_concepts`) and read the row's key (`principle_applicability`, a second class in
+`learning_content.py`); (2) app-eval tests with their own prelude, which never loaded wire-keys.src.js
+(`mdp_data_corpus`, `mdp_corpus`, `opp_finish_chance`, `study_uncounted`; `scripts/semantics/wire_semantics.mjs` too,
+offline, given the prelude and not run here: its recorded hash in `tests/artifacts/semantics/scalars_consequences.json`
+moves at its next recompute); (3) a test that extracts `_deriveDualPairs` alone and feeds it the raw wire
+(`knowledge_scenario_manifest_corpus`). A fourth escaped the unit suite and was caught by the journeys: `alias-search.spec.ts` names the file as a
+regex, `/\/aliases\.json(?:\?|$)/`, so a literal grep for `aliases.json` cannot see it; its fixture now builds
+format 2. The lesson for the next wire trim: grep for the EMITTER FUNCTION, for `app.src.jsx` evaluations and for
+the file name with its dot escaped, as well as for the file name.
+
+**Proof.** `tests/room1_wire_trims.test.mjs` compares the decoded links with the committed layout's own links mapped
+through the emitted nodes (5,124 pairs, order included) and every rebuilt concept key with that concept's own body;
+the dossier test compares every decoded alias site with the authored content. Mutants: L1 (a run read from its third
+slot) and C1 (key as cat|name) red in room1_wire_trims, A1 (a family's aka dropped) red in neural_dossier_content;
+the emitter refuses a links encoder that drops a pair (P1) and an alias decoder that drops an aka (P2). The MDP data
+built from the new file equals the mechanics from decoded, permuted pairs (`mdp_data_corpus`). Units: 2,169 tests,
+2,149 pass, 0 fail. The 21 journeys that read the touched files (sound, the /dev lab, concepts, learning, video, every search and alias
+surface, the reading hydration, the pair split's four, cold start, first hand): 240 passed, 1 skipped (dual-pair's
+standing `test.fixme`), after the alias spec's fixture moved; the lab's build and `validate:forward` green.
+
+**Listed, not built (each needs its own job):** `cal.avail` omitted when both rulesets hold (−1,148 B gzip, ~12 disk
+readers including the availability validator, §6.6); a technique's origin as one `toTab` index (−2,446 B, ~25 readers
+including the MDP transport); node `id` derived from type and title (T3, −9,756 B, the primary key of 126 files);
+curriculum lessons by ordinal (−1,743 B, ~40 readers, many gen specs); systems-index `detailHash` (a URL, excluded).
+The "schedule writer the worker bundles carry" (LATE2's follow-up) measured 0 B: esbuild already drops it.
+
+**Ceilings:** `neural.deferred_raw_bytes` tightened 590,461 -> 571,359 B (28,641 B of the owner's 600,000 remain).
+The payload policy's two accepted baselines were not moved: that checkpoint is the orchestrator's.
