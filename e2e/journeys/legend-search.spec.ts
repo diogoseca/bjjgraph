@@ -198,7 +198,7 @@ for (const [width, height, touch] of [[390, 631, true], [1440, 900, false]] as [
 }
 
 /**
- * IN ITS 3 S THE LEGEND GIVES WAY TO THE SHARE CUE WHERE THE TWO MEET (UXLAB #35; v1.366.0 reads the meeting as one comparison:
+ * IN ITS 3 S THE LEGEND GIVES WAY TO THE SHARE CUE WHERE THE TWO MEET (UXLAB #35; v1.370.0 reads the meeting as one comparison:
  * both stand at the bottom right and the cue is never below the legend's foot, so the legend's top above the cue's foot is a
  * meeting). Arrived on a shared link (a computer's drawer, opened on the shared list, shut by its ✕), with the cue up inside
  * the legend's first 3 s of frames: on a computer the cue's corner is the legend's (bottom 24 and 30), so the legend is away; on a
@@ -249,7 +249,7 @@ for (const [width, height, touch] of [[1440, 900, false], [390, 844, true]] as [
 //     search-icon-over-drawer / search-no-focus (390 by touch) ............. a press opens the drawer
 //     slash-own-path ("/" off the seam) .................................... "/" takes the same seam
 //     search-phone-seat-lost (neural.css) .................................. 6px right of the drawer button
-//   UXLAB #9/#35 (1.358.0), each alone on the served bundle (agent A's rounds, 4 Dec): the flag never set (since 1.366.0 the time
+//   UXLAB #9/#35 (1.370.0), each alone on the served bundle (agent A's rounds, 4 Dec): the flag never set (since 1.370.0 the time
 //   never read: `_legendAt` taken every frame) ... past 3 s the legend is hidden; the flag cleared in free roam ... the map alone does not bring the legend back;
 //   `left:38px` back in the template ... 38px from the right; the key's align-items dropped ... right-aligned (each row's word).
 //   (v1.254.0's bar-never-away / bar-clearance-lost / bar-away-sticks mutants retired with the bar's step-aside, UXLAB #35.)

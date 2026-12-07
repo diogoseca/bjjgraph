@@ -12,7 +12,7 @@ import { journey } from "../dsl"
  * on the way down: no preventDefault, no glide, so the reader scrolls), while an across wheel (a trackpad's swipe, Shift+wheel)
  * goes on to the row and glides it; where nothing above scrolls (no reader, or a page too short to scroll), deltaY still glides
  * it (v1.123.0, the app's own handler, dev's). One writer of the row's scrollLeft either way: `_trayGlideBy` (§6.5). The rule is
- * the reader's, deferred with it (reader.src.js; v1.366.0 moved it out of the app's first payload).
+ * the reader's, deferred with it (reader.src.js; v1.370.0 moved it out of the app's first payload).
  *
  * THE CLAIMS, by a real mouse wheel at 1440x900 on a page whose hand overflows (Closed Guard bottom):
  *  - a vertical wheel over the row scrolls the reader down and leaves the row where it was, with no glide under way;
