@@ -4930,10 +4930,9 @@ class Component extends DCLogic {
         try {
           const r = await fetch(this._dataBase() + "aliases.json?v=" + (typeof NG_APP_VERSION === "undefined" ? "dev" : NG_APP_VERSION));
           if (!r.ok) throw new Error("aliases HTTP " + r.status);
-          const data = await r.json(), rows = Object.entries(data || {});
-          const strings = (xs) => Array.isArray(xs) && xs.every((s) => typeof s === "string" && s.trim());
-          if (Array.isArray(data) || !rows.length || !rows.every(([, m]) => m && strings(m.aka) &&
-            (!m.family || (typeof m.family.name === "string" && m.family.name.trim() && strings(m.family.aka))))) throw new Error("aliases shape");
+          // Format 2 names each family's aka once (ROOM1); ngWireAliases rebuilds the per-site record held below.
+          const rows = Object.entries(ngWireAliases(await r.json()) || {});
+          if (!rows.length) throw new Error("aliases shape");
           for (const [id, meta] of rows) {
             const idx = this._idIndex.get(id), n = this.nodes[idx];
             if (!n) continue; // a cached graph may predate a newly authored site

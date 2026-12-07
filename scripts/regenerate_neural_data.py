@@ -44,7 +44,8 @@ generated+committed static asset):
     aliases, graph membership, neutral verified products and compact opening-preview metadata.
     Rich guide evidence and non-graph references live only in deferred System dossiers. Referral activation
     is an emitted-artifact postbuild step, never source content.
-  - aliases.json : deferred exact site-id -> {aka:[], family?:{name,aka:[]}} index.
+  - aliases.json : deferred exact site-id alias index, format 2 {sites, families} (ROOM1); decoded by
+                   ngWireAliases to site-id -> {aka:[], family?:{name,aka:[]}}.
     Own aliases and inherited family aliases retain provenance; no graph wire changes.
 
 Deterministic (stable ordering) so re-runs diff cleanly; safe to wire into `regenerate`.
@@ -3195,6 +3196,48 @@ def build_alias_index(nodes: list[dict]) -> dict:
     return dict(sorted(index.items()))
 
 
+def decode_alias_index(wire: dict) -> dict:
+    """The Python twin of ngWireAliases (neural/src/wire-keys.src.js): format 2 back to site -> record."""
+    out = {site: {"aka": aka} for site, aka in wire["sites"].items()}
+    for fam in wire["families"]:
+        for site, aka in fam["sites"].items():
+            if site in out:
+                raise SystemExit(f"[neural] aliases.json names {site!r} twice")
+            out[site] = {"aka": aka, "family": {"name": fam["name"], "aka": list(fam["aka"])}}
+    return out
+
+
+def encode_alias_index(index: dict) -> dict:
+    """aliases.json format 2 (ROOM1, v1.373.0): each submission family's aka list once, its member sites under it.
+
+    Format 1 repeated `{name, aka}` on every member: 155 sites of 16 families, 12,754 B of a 25,060 B deferred file.
+    The app decodes with ngWireAliases (neural/src/wire-keys.src.js) to exactly the per-site record format 1
+    shipped. Two members of one family naming different aka lists would make the shared list a lie, so that is a
+    build error; and the file is written only if it decodes back to the index, every site and every field.
+    """
+    sites, families = {}, {}
+    for site, rec in index.items():
+        fam = rec.get("family")
+        if not fam:
+            sites[site] = rec["aka"]
+            continue
+        slot = families.setdefault(fam["name"], {"name": fam["name"], "aka": fam["aka"], "sites": {}})
+        if slot["aka"] != fam["aka"]:
+            raise SystemExit(f"[neural] alias family {fam['name']!r}: {site} names aka {fam['aka']!r}, another "
+                             f"member {slot['aka']!r}; format 2 holds one list per family")
+        slot["sites"][site] = rec["aka"]
+    wire = {"sites": sites, "families": list(families.values())}
+    if decode_alias_index(wire) != index:
+        raise SystemExit("[neural] aliases.json format 2 does not decode to the alias index; refusing to emit")
+    members = sum(len(f["sites"]) for f in families.values())
+    print(f"  aliases.json format 2: {len(sites)} plain sites + {members} members of {len(families)} families, "
+          f"round trip exact")
+    if not sites or not members:
+        raise SystemExit("[neural] aliases.json format 2: zero plain sites or zero family members; the encoder "
+                         "matched nothing, which reads exactly like a pass")
+    return wire
+
+
 def main() -> None:
     if not LAYOUT.exists() or not GRAPH.exists():
         print(f"ERROR: need {LAYOUT} and {GRAPH} (run regenerate:graph first)", file=sys.stderr)
@@ -3219,7 +3262,7 @@ def main() -> None:
     (OUT_DIR / "graph-data.json").write_text(json.dumps(gd, ensure_ascii=False, separators=(",", ":")))
     aliases = build_alias_index(gd["nodes"])
     (OUT_DIR / "aliases.json").write_text(
-        json.dumps(aliases, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+        json.dumps(encode_alias_index(aliases), ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 
     # Retired payloads: delete them if an older tree still has them. These are the two files the
     # whole first-run defect was made of (16.4MB + 21.2MB), the output dir is gitignored, and a

@@ -217,3 +217,34 @@ export function ngWireConcepts(rows) {
   return n;
 }
 
+/**
+ * aliases.json, format 2 (ROOM1, v1.373.0): each submission family's aka list is written ONCE, with its member sites
+ * under it, instead of once per member (155 members of 16 families repeated `{name, aka}`: 12,754 B of a 25,060 B
+ * deferred file).
+ *
+ *   {sites: {"<site>": [aka…]}, families: [{name, aka: [aka…], sites: {"<site>": [own aka…]}}]}
+ *
+ * Decodes to the shape format 1 shipped and the app has always held, site -> {aka} or {aka, family: {name, aka}}, a
+ * fresh object per site. Returns null for ANY malformed part (the same strings rule the app's validator applied to
+ * format 1) and for a site named twice, so the caller treats it as a malformed body. The fetch is versioned
+ * (`aliases.json?v=<version>`), so a bundle never meets another release's format. The emitter round-trips its own
+ * output through the Python twin of this rule and refuses to write a file that does not decode to its index.
+ */
+export function ngWireAliases(data) {
+  const strings = (xs) => Array.isArray(xs) && xs.every((s) => typeof s === "string" && s.trim());
+  if (!data || typeof data !== "object" || !data.sites || typeof data.sites !== "object" || Array.isArray(data.sites) || !Array.isArray(data.families)) return null;
+  const out = {};
+  for (const [site, aka] of Object.entries(data.sites)) {
+    if (!strings(aka)) return null;
+    out[site] = { aka };
+  }
+  for (const f of data.families) {
+    if (!f || typeof f.name !== "string" || !f.name.trim() || !strings(f.aka) || !f.sites || typeof f.sites !== "object") return null;
+    for (const [site, aka] of Object.entries(f.sites)) {
+      if (!strings(aka) || out[site]) return null;
+      out[site] = { aka, family: { name: f.name, aka: f.aka.slice() } };
+    }
+  }
+  return Object.keys(out).length ? out : null;
+}
+
