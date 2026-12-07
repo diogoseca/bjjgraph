@@ -72,10 +72,15 @@
    own, v1.261.0). The drawer is a grid while it practises (`_layoutPane` writes `display:grid`): its head, the search, then
    the view it had, spanning down to the account's row, left exactly as it was (view, scroll, search) and dimmed; the card
    (the drill list, then its foot with the bar) lies over that view's lower part, docked on the drawer's bottom block,
-   `.ng-acctwrap`: THE ONE SEAM, where the day's goal slab stands (a slab marked `data-practice-slab` closes the card from
-   below, so the bar gives up its bottom corners). A press on the dimmed part or on that slab folds the card (`drawerHome`,
-   from the drawer's own click, app.src.jsx). The drill
-   head is not shown (#45: no belt block). The card's own look rides the deferred bundle (master-list.src.js). */
+   `.ng-acctwrap`: THE ONE SEAM, where the day's goal slab stands (the belt branch's `[data-goal-slab]` closes the card from
+   below, so the bar gives up its bottom corners). A press on the dimmed part, on that slab or on the ✕ folds the card
+   (`drawerHome`, from the drawer's own click, app.src.jsx; the ✕ is U262 a). The drill head is not shown (#45: no belt
+   block; `_layoutPane`). The card's own look rides the deferred bundle (master-list.src.js).
+   THE CARD HAS ONE SIZE ON A SCREEN (v1.368.0, for U266 a's empty frame, answered 7 Dec 2026: "the first
+   card fills the frame and nothing jumps"): the sheet is 452 px tall, the room a "Guess the moves" card takes at its cap of
+   six moves at 1440x900 in the lab (#38-#82), or the whole room where there is less (a short phone); a longer card scrolls
+   in it, a shorter one leaves the sheet's lower part empty. The bar keeps its 46 px buttons' height when it is empty. While
+   the frame waits (`aria-busy`, app.src.jsx `_paintFrame`) what is drawn under it is hidden and cannot scroll. */
 .ng-drill[data-practice-page] { grid-template: auto auto minmax(0,1fr) auto auto / minmax(0,1fr); }
 .ng-drill[data-practice-page] > * { grid-column: 1 / -1; min-width: 0; }
 .ng-drill[data-practice-page] > .ng-drawer-head { grid-row: 1; }
@@ -83,12 +88,13 @@
 .ng-drill[data-practice-page] > :is(.ng-learning-list, .ng-learning-list + div) { grid-row: 3 / 5; min-height: 0; overflow: hidden !important; }
 .ng-drill[data-practice-page] > :is(.ng-drawer-head, .ng-explorer-tools, .ng-learning-list, .ng-learning-list + div) { opacity: .14; filter: saturate(.3); transition: opacity .2s, filter .2s; }
 .ng-drill[data-practice-page] > :is(.ng-explorer-tools, .ng-learning-list, .ng-learning-list + div) { pointer-events: none; }
-.ng-drill[data-practice-page] > .ng-pane-drillhead { display: none !important; }
-.ng-drill[data-practice-page] > .ng-pane-drillhead + div { grid-row: 3; align-self: end; max-height: 100%; z-index: 2; margin: 8px 12px 0; padding: 12px 16px 14px !important; border: 1px solid rgba(150,170,210,.16); border-bottom: 0; border-radius: 14px 14px 0 0; background: #0b0d18; box-shadow: 0 -14px 30px rgba(0,0,0,.4); min-height: 0; }
+.ng-drill[data-practice-page] > .ng-pane-drillhead + div { grid-row: 3; align-self: end; height: min(100%, 452px); z-index: 2; margin: 8px 12px 0; padding: 12px 16px 14px !important; border: 1px solid rgba(150,170,210,.16); border-bottom: 0; border-radius: 14px 14px 0 0; background: #0b0d18; box-shadow: 0 -14px 30px rgba(0,0,0,.4); min-height: 0; }
 .ng-drill[data-practice-page] > .ng-pane-drillhead + div + div { grid-row: 4; z-index: 2; margin: 0 12px 8px; padding: 10px 12px !important; border: 1px solid rgba(150,170,210,.16); border-top-color: rgba(150,170,210,.1); border-radius: 0 0 14px 14px; background: #0b0d18 !important; }
-.ng-drill[data-practice-page]:has([data-practice-slab]) > .ng-pane-drillhead + div + div { margin-bottom: 0; border-bottom: 0; border-radius: 0; }
-.ng-drill[data-practice-page] [data-practice-slab] { background: #0b0d18; }
+.ng-drill[data-practice-page]:has([data-goal-slab]) > .ng-pane-drillhead + div + div { margin-bottom: 0; border-bottom: 0; border-radius: 0; }
 .ng-drill[data-practice-page] > .ng-acctwrap { grid-row: 5; z-index: 2; }
+.ng-drill[data-practice-page] .ng-mdock { min-height: 46px; }
+.ng-drill[data-practice-page] > [aria-busy] { overflow: hidden !important; }
+.ng-drill[data-practice-page] > [aria-busy] > * { visibility: hidden; }
 .ng-practice-cards {
   border-left: 3px solid var(--practice-belt, #d8dde8);
   padding-left: 9px;

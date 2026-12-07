@@ -320,6 +320,8 @@ test.describe("the reader's findings, 1440x900, mouse", () => {
     const { j } = await setup(page, { payloads: { "app/gameplan.js": { never: true } } })
     await press(page, ".ng-logo", "open the drawer", false)
     await press(page, '[data-explore-stats] [data-b="due"]', "the Master the game row", false)
+    // v1.368.0 (U266 a): the card's empty frame first, 3 s at most with the planner held (`_unframe`), then the list
+    await expect(page.locator("[data-practice-page] > [aria-busy]"), "the frame lifts at 3 s, the planner still held").toHaveCount(0, { timeout: 6_000 })
     await expect(page.locator("[data-master-start]"), "premise: the planner is held, the list shows its button").toBeEnabled({ timeout: 30_000 })
     await press(page, "[data-master-start]", "Start today's session, the planner not in", false)
     await expect(page.locator("[data-master-dock]"), "premise: the button opened a card").toBeVisible()

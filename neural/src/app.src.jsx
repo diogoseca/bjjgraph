@@ -1353,10 +1353,13 @@ class Component extends DCLogic {
     });
     // A PRESS ON THE DIMMED SIDEBAR OR ON THE GOAL SLAB FOLDS THE PRACTICE CARD (v1.360.0, the owner's lab #38 and #43): the view
     // under the card takes no pointer (challenge-ui.css), so that press lands on the drawer itself; the slab, at the foot, is
-    // whatever marks itself `data-practice-slab` (THE ONE SEAM with the slab's owner), taken here before its own press. The
-    // head keeps its own press (the brand folds too). Only a press that BEGAN there: a tap on the map that brings the drawer
-    // back (S3's look) has its click land on the drawer it just showed (map-cloze-look.spec.ts); a key's click (detail 0) on the slab folds
-    const dr = this.drillRef.current, fold = (t) => t === dr || !!t.closest?.("[data-practice-slab]");
+    // the goal slab's box, `[data-goal-slab]` (THE ONE SEAM with the slab's owner, the belt branch, v1.367.0: harmless where
+    // no slab is drawn), taken here before its own press. AND THE DRAWER'S ✕ (`.ng-explorer-close`) FOLDS IT THE SAME WAY (U262 a,
+    // 7 Dec 2026): the drawer stays open on what it showed, as after the dimmed part's press; it closes the
+    // drawer again once no practice card is up. The head keeps its own press (the brand folds too). Only a press that BEGAN
+    // there: a tap on the map that brings the drawer back (S3's look) has its click land on the drawer it just showed
+    // (map-cloze-look.spec.ts); a key's click (detail 0) on the slab or the ✕ folds
+    const dr = this.drillRef.current, fold = (t) => t === dr || !!t.closest?.("[data-goal-slab],.ng-explorer-close");
     dr?.addEventListener("pointerdown", (e) => { this._foldDown = fold(e.target); }, true);
     dr?.addEventListener("click", (e) => {
       if (this._practiceInDrawer() && fold(e.target) && (e.detail === 0 || this._foldDown)) { e.stopPropagation(); this.drawerHome(); }
@@ -4347,6 +4350,31 @@ class Component extends DCLogic {
     const dh = this.drillHeadRef.current; if (dh) dh.style.display = study && !card ? "block" : "none";
     const dl = this.drillListRef.current; if (dl) dl.style.display = showDrill ? "flex" : "none";
     const df = this.drillFootRef.current; if (df && !showDrill) df.style.display = "none";
+    this._paintFrame();
+  }
+  /**
+   * THE EMPTY CARD FRAME (U266 a, answered 7 Dec 2026, to the question of what shows in the half
+   * second before the first practice card, while the planner works). At once, where the card will be, the card's own sheet
+   * and bar (their outline, background and size, challenge-ui.css: the card has ONE size on a screen), with nothing in them
+   * and `aria-busy="true"` on both; the first card fills it, and nothing moves (practice-card-frame.spec.ts reads both boxes).
+   * `s.frame` is the session's: SET as a session that will open on a card by itself opens (`openPlanSession`; not from a
+   * corridor door, which asks for the list); LIFTED, the complete set (§6.5), by the first ask drawn whole (a cloze, or a
+   * card whose deck is in: `ngMasterCard`), by the plan landing with no card to open by itself (the day's goal met, nothing
+   * to ask, or a door that asked for the list: `ngMasterPaint`, and its queued open given up), by the list asked for
+   * (`_masterList`), by the planner failing to load, and after 3 s whatever is in (`openPlanSession`). What the page draws
+   * under it meanwhile is drawn as before, hidden.
+   */
+  _paintFrame() {
+    const on = !!this._session?.frame && this._practiceInDrawer();
+    for (const el of [this.drillListRef.current, this.drillFootRef.current]) if (el) { if (on) el.setAttribute("aria-busy", "true"); else el.removeAttribute("aria-busy"); }
+  }
+  // the frame lifted onto the page as it is (the list, its foot shut): only the session's own, still up; a session whose page
+  // was never drawn (`_renderPractice` draws it as it opens; tests/gameplan_study_host_app.test.mjs's stand-in app does not)
+  // has no frame on screen and no list to show
+  _unframe(s) {
+    if (!s.frame || this._session !== s) return;
+    s.frame = false;
+    if (s.cta) this._masterMode(s);
   }
   // render whichever body the active tab owns (no-op while a study surface holds the pane)
   _renderPaneBody() {
@@ -7517,10 +7545,13 @@ class Component extends DCLogic {
       }
       const list = this.explorerListRef.current;
       // it opens as the list (L1, `s.list`); a corridor door opens it with the belt shelf unfolded (`openCorridor`)
-      s = this._session = { practice: true, list: true, beltsOpen: surface === "corridor", keys, review, idx: 0, anchor, bucket: "plan",
+      s = this._session = { practice: true, list: true, beltsOpen: surface === "corridor", frame: surface !== "corridor", keys, review, idx: 0, anchor, bucket: "plan",
         origin: { view: this._viewMode, scroll: list?.scrollTop || 0, node: this.focusIdx, path: location.href, title: document.title, focus: document.activeElement } };
       this._stopSystemPreview(); this._stopConceptFilm();
       this.closeModal();
+      // THE FRAME WAITS 3 S AT MOST (`_paintFrame`'s last lifter): the planner's usual half second, and a slow network's chunk;
+      // past that the page shows what it has without it (the owed cards' list, as before U266), never an empty frame for long
+      if (s.frame) setTimeout(() => this._unframe(s), 3000);
       // ITS LIST IS DRAWN ONCE (DRAW2, v1.300.1; found in LEAK1-R3). The press drew the list here, and the press's own deferred
       // step (`adopt` below, through `_afterPress`) drew it all again 40 to 490 ms later (`renderSession`, every row and the
       // Belt lessons row replaced): a press on a row in that window met a row about to be replaced (the DSL learned to retry,
@@ -7543,7 +7574,10 @@ class Component extends DCLogic {
       this.hydrateDecks(session.keys);
     };
     if (this._gameplanRuntime) this._afterPress(adopt);
-    else this._ensureGameplanRuntime().then(ready => { if (ready) this._afterPress(adopt); });
+    else this._ensureGameplanRuntime().then(ready => {
+      if (ready) this._afterPress(adopt);
+      else this._unframe(session);   // the frame's lifter: no planner, the list as before
+    });
   }
 
   // Extend the obligation, never replace it. Distinct question IDs are reserved
@@ -8083,8 +8117,9 @@ class Component extends DCLogic {
     s.cta.hidden = !L; s.ask.hidden = L; s.slim.hidden = L || card; s.top.hidden = card;
     if (L) for (const r of s.rowEls ? s.rowEls.values() : []) r.removeAttribute("data-on");   // as it opens nothing is open
     const foot = this.drillFootRef.current; if (!foot) return;
-    if (L) foot.style.display = "none";
+    if (L && !s.frame) foot.style.display = "none";   // (the frame is the card's sheet AND its bar, `_paintFrame`)
     else { if (s.dock.parentNode !== foot) foot.replaceChildren(s.dock); foot.style.display = "flex"; }
+    this._paintFrame();
   }
   // the list's row for a deck in this session: a position the plan visits, the place a free review opened, or none (a row
   // "More new cards" added or a belt lesson). "" is the plan's cards that no position holds ("Other cards").
@@ -8236,7 +8271,7 @@ class Component extends DCLogic {
     // reader's finding 4; Esc and the drawer's own exits already clear it)
     if (this._mc && this._mc.surface === "practice") { this._mc.spent = true; this._mc = null; }
     this._openRow = this._focusRow = null;
-    s.list = true; s.auto = 2; this._masterMode(s); this._masterPaint(s);   // ≡ is the list, never a card again (PUX1-R1, finding 1)
+    s.list = true; s.auto = 2; s.frame = false; this._masterMode(s); this._masterPaint(s);   // ≡ is the list, never a card again (PUX1-R1, finding 1)
     const l = this.drillListRef.current; if (l) l.scrollTop = 0;
     this._askBeltRow();
   }
@@ -9737,8 +9772,11 @@ class Component extends DCLogic {
     const card = this._practiceInDrawer(), sub = !this._paneStudyActive() && this._viewMode === "history" && "Last rolls";
     const html = sub ? "\u2039 " + sub : NG_DRAWER_LOGO + "BJJGraph";
     if (b._ngHead !== html) { b._ngHead = html; b.innerHTML = html; }
-    b.setAttribute("aria-label", card ? "Fold the practice card" : sub ? "Back to the sidebar" : "BJJGraph: the top of the sidebar");
+    const fold = "Fold the practice card", x = b.nextElementSibling;
+    b.setAttribute("aria-label", card ? fold : sub ? "Back to the sidebar" : "BJJGraph: the top of the sidebar");
     if (card) b.setAttribute("data-pane-back", "1"); else b.removeAttribute("data-pane-back");
+    // the ✕ folds a practice card (U262 a, the drill's click capture), so it is named for what it does then
+    if (x) x.setAttribute("aria-label", x.title = card ? fold : "Close panel");
   }
   _drawerRow(icon, label, tail, onClick) {
     const b = document.createElement("button"); b.type = "button"; b.className = "ng-dr-row";

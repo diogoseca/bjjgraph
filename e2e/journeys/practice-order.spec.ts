@@ -484,6 +484,9 @@ for (const touch of [true, false]) {
       expect((await state()).owed, "premise: cards still owed at the end").toBeGreaterThan(0)
       await expect(page.locator("[data-session-complete]"), "the end card names what was done today").toContainText(/You reviewed \d+ of \d+ cards today\./)
       await expect(page.locator("[data-session-complete]"), "the end card names no owed count").not.toContainText(/due/)
+      // v1.368.0 (U262 a): over the card the ✕ folds it, as the dimmed part's press does; a second ✕ closes the drawer
+      await press(page, ".ng-explorer-close", "fold the card", touch)
+      await expect(page.locator("[data-practice-page]"), "the ✕ folds the card").toHaveCount(0)
       await press(page, ".ng-explorer-close", "close the drawer", touch)
       await expect(page.locator(".ng-logo"), "the drawer is closed").toBeVisible()
       await expect(dot, "and the closed drawer's icon wears no dot past the goal").toBeHidden()

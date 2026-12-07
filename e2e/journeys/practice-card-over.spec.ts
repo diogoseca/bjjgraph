@@ -15,8 +15,15 @@ import { journey } from "../dsl"
  *   2. Show then › grades every asked move as had;
  *   3. Space after Show hides the answers again, and › then grades them not had;
  *   4. ↑ ↓ never change the card (→ does, and before Show writes nothing);
- *   5. a card met again (←) is hidden again: Show / Hide on Space, nothing written.
- * MUTANTS: NOT RUN for this file yet (listed for the reader of the PR to take): the card taking the sidebar over again
+ *   5. a card met again (←) is hidden again: Show / Hide on Space, nothing written;
+ *   6. the drawer's ✕ folds the card exactly as the dimmed part does, and the drawer stays open on what it showed; with no card
+ *      up, the ✕ closes the drawer (U262 a, 7 Dec 2026; v1.368.0);
+ *   7. a press on the goal slab folds the card: `[data-goal-slab]`, the seam with the belt branch (v1.367.0), whose slab is
+ *      not on this branch, so the journey lays a stand-in carrying the attribute where that slab stands (`.ng-acctwrap`).
+ * MUTANTS (v1.368.0, built into the bundle, run against this file under the lock, red where named): the ✕ out of the fold
+ *   (app.src.jsx, the drill's `fold` without `.ng-explorer-close`) → 6 at "the ✕ folds the card"; the slab's selector back
+ *   to `[data-practice-slab]` → 7 at "the slab's press folds the card".
+ * MUTANTS NOT RUN for tests 1-5 (listed for the reader of the PR to take): the card taking the sidebar over again
  *   (`_layoutPane` hiding the list) → 1 at "the list behind is still there"; `ngClozeGrade` ignoring `c.again` → 3 at
  *   "graded not had"; ↑ ↓ paging again (`_onKey`) → 4 at "↓ leaves the card where it was"; the revisit keeping its peek
  *   (`ngClozeShow`'s fresh reset) → 5 at "met again: hidden".
@@ -198,4 +205,40 @@ test("a card met again is hidden again: Show / Hide on Space, a view that writes
   await page.keyboard.press("Space")
   await expect(hidden(page), "Space: hidden again").toHaveCount(n)
   expect(await record(page, asked), "Show / Hide writes nothing").toEqual(r1)
+})
+
+test("the drawer's ✕ folds the card as the dimmed part does, and the drawer stays open on what it showed (U262 a)", async ({ page }) => {
+  const j = await setup(page)
+  const before = await page.evaluate(() => ({ path: location.pathname, title: document.title }))
+  await openPractice(page, j, true)
+  const had = await page.evaluate(() => document.querySelector(".ng-learning-list")!.scrollTop)
+  const x = page.locator(".ng-explorer-close")
+  await expect(x, "named for what it does while a card is up").toHaveAttribute("aria-label", "Fold the practice card")
+  await j.clickByMouse(".ng-explorer-close", "the drawer's ✕")
+  await expect(page.locator("[data-practice-page]"), "the ✕ folds the card").toHaveCount(0)
+  await expect.poll(() => page.evaluate(() => getComputedStyle(document.querySelector(".ng-learning-list")!).opacity), { message: "undimmed" }).toBe("1")
+  const after = await page.evaluate(() => {
+    const a = (window as W).__neural
+    return { open: !!a.deckShown, shown: getComputedStyle(a.drillRef.current).display !== "none", session: !!a._session, path: location.pathname, title: document.title,
+      scroll: (document.querySelector(".ng-learning-list") as HTMLElement).scrollTop, positions: document.querySelector('[data-explore-section="Positions"]')!.getAttribute("aria-expanded") }
+  })
+  expect(after, "the drawer stays open on what it showed (its scroll, Positions unfolded), the address and title as they were, as the dimmed part's fold leaves them")
+    .toEqual({ open: true, shown: true, session: false, path: before.path, title: before.title, scroll: had, positions: "true" })
+  await expect(x, "no card up: the ✕ is the drawer's close again").toHaveAttribute("aria-label", "Close panel")
+  await j.clickByMouse(".ng-explorer-close", "the drawer's ✕, again")
+  await expect.poll(() => page.evaluate(() => !!(window as W).__neural.deckShown), { message: "with no card up, the ✕ closes the drawer" }).toBe(false)
+})
+
+test("a press on the goal slab folds the card: `[data-goal-slab]`, the seam with the belt branch's slab", async ({ page }) => {
+  const j = await setup(page)
+  await openPractice(page, j)
+  // the belt branch draws the slab in the drawer's foot (`.ng-acctwrap`); here, a stand-in with its attribute, where it stands
+  await page.evaluate(() => {
+    const slab = document.createElement("button"); slab.type = "button"; slab.setAttribute("data-goal-slab", "1"); slab.textContent = "goal slab (stand-in)"
+    slab.style.cssText = "display:block;width:100%;height:48px"
+    document.querySelector(".ng-acctwrap")!.prepend(slab)
+  })
+  await j.clickByMouse("[data-goal-slab]", "the goal slab")
+  await expect(page.locator("[data-practice-page]"), "the slab's press folds the card").toHaveCount(0)
+  expect(await page.evaluate(() => !!(window as W).__neural.deckShown), "and the drawer stays open").toBe(true)
 })

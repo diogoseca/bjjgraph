@@ -56,6 +56,10 @@ async function door(page: any, j: any, keyboard = false, touch = false, belts = 
     await page.touchscreen.tap(b!.x + b!.width / 2, b!.y + b!.height / 2);
   } else await j.clickByMouse(selector, "open Practice");
   await expect(page.locator("[data-practice-page]")).toHaveCount(1);
+  // v1.368.0 (U266 a): the page opens on the card's empty frame (its sheet and bar `aria-busy`, nothing in sight), which waits
+  // for the first card, 3 s at most when the planner is held (then the list and its button, `_unframe`); what the page shows
+  // is read once the frame is down (the hidden dock below has an offsetParent, so `shows` would take it for a card)
+  await expect(page.locator("[data-practice-page] > [aria-busy]"), "the frame gives way").toHaveCount(0, { timeout: 10_000 });
   // L1-R0 (v1.290.0): the open card's buttons (Reveal, Review again, Got it, ‹ ›) are moved into the drawer's foot, one bar for
   // the open ask (`_masterDock`), so this file presses them there, `[data-master-bar]`, the same buttons with the same handlers.
   // L1 (v1.290.0): Master the game opens as a list with one button, the shelf folded under "Belt lessons". These journeys were
@@ -260,6 +264,10 @@ for (const paused of [false, true]) test(`P1-E: card arrows, Space, swipe and cl
   await expect(page.locator('[data-practice-page]'), "P1-E: a card swipe cannot dismiss Practice").toBeVisible();
   await expect(q, "P1-E: horizontal swipe pages the card").not.toHaveText(first!);
   await page.waitForTimeout(710); // the shared swipe guard suppresses synthetic clicks for 700 ms
+  // v1.368.0 (U262 a): the ✕ folds the card first, as the dimmed part's press does, the drawer staying open; a second ✕
+  // closes the drawer, and the pause is read then
+  await j.clickByMouse(".ng-explorer-close", "fold the card");
+  await expect(page.locator("[data-practice-page]"), "P1-E: the ✕ folds the card").toHaveCount(0);
   await j.clickByMouse(".ng-explorer-close", "close Practice");
   await expect(page.locator(".ng-drill"), "P1-E: Close actually dismissed the page").toBeHidden();
   expect(await page.evaluate(() => (window as any).__neural.paused), "P1-E: close restores only its own pause").toBe(paused);

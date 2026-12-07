@@ -286,11 +286,13 @@ export function ngMasterPaint(app, s) {
   // asks again when it runs, since a press or a door can come between (PUX1-R1, the reader of PR #494, findings 1 and 4: it
   // was asked once, at the paint, and a door's own place, or a list the player had come back to, got today's first card).
   const folds = () => s.support && s.support.firstChild && s.support.firstChild.open;
+  // THE EMPTY CARD FRAME (U266 a, app.src.jsx `_paintFrame`, `_unframe`) is lifted here when no card will open by itself:
+  // the plan is in and this paint did not queue the open, or the queued open was given up (the list is the page then)
   if (s.list && !s.auto && !s.beltsOpen && !folds() && v && s.plan && first && !w.met) {
     s.auto = 1;
-    const go = () => { if (s.auto === 1 && app._session === s && s.list && !s.beltsOpen && !folds() && app._sessionInline()) { app._masterStart(s); app.fx("master_card_first", { seat: first.seat || "" }); } };
+    const go = () => { if (s.auto === 1 && app._session === s && s.list && !s.beltsOpen && !folds() && app._sessionInline()) { app._masterStart(s); app.fx("master_card_first", { seat: first.seat || "" }); } else if (s.list) app._unframe(s); };
     Promise.resolve().then(() => { if (app._panePress) (app._paneOwed || (app._paneOwed = [])).push(go); else go(); });
-  }
+  } else if (s.list && !s.auto && v && s.plan) app._unframe(s);
   return { w, open: !!first || !!w.keep || (!v && s.keys.length > 0) };
 }
 
@@ -432,6 +434,14 @@ export function ngMasterCard(app, s) {
   const shelf = !s.list && s.czOpen == null && (r ? r.source === "lesson" : !!(app._lessonIndex && app._lessonIndex[k]));
   if (s.list) page.removeAttribute("data-master-card"); else if (page.getAttribute("data-master-card") !== (shelf ? "shelf" : "ask")) page.setAttribute("data-master-card", shelf ? "shelf" : "ask");
   ngCardFlag(app);
+  // the first ask drawn whole fills the empty frame (U266 a): a cloze, or a card whose deck is in (not "Loading N cards…").
+  // The ask's focus (a cloze's `ngClozeShow`, a card's opener in app.src.jsx: Space and the arrows follow it) cannot land on
+  // a hidden frame, so it is given here, unless the player put it somewhere outside the drawer meanwhile
+  if (s.frame && !s.list && !s.ask.querySelector("[data-mini-deck-state=pending],[data-mini-deck-state=loading]")) {
+    s.frame = false; app._paintFrame();
+    const f = document.activeElement, d = app.drillRef.current, el = s.czOpen != null ? s.czHost : app._openMini && app._openMini.el;
+    if (el && d.contains(el) && (!f || f === document.body || d.contains(f))) el.focus({ preventScroll: true });
+  }
   // THE BELT READS AFTER EACH ANSWER (BELTROW, PUX1): the number is read again when the knowledge moved (a card's answer, a
   // cloze's grade: the revisions `rating()` keys its cache on, so a read with nothing moved costs nothing), for the list's
   // own belt row and the drawer's

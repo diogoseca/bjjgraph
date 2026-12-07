@@ -247,9 +247,11 @@ for (const touch of [true, false]) {
     })
 
     // DRAW2: the planner still loading when Master the game opens (held here, then let in): the list is drawn as it opens
-    // ("Loading your positions…", Belt lessons), and the plan fills it in place: Belt lessons pressed 80 ms after the press
+    // ("Loading your positions…", Belt lessons), and the plan fills it in place. SINCE v1.368.0 (U266 a) the page opens on
+    // the card's empty frame, which waits for its first card 3 s at most (`_unframe`), then gives way to that list: Belt
+    // lessons is pressed as the list shows (until then 80 ms after the press, the list standing at once), and
     // stays the same row and stays unfolded when the plan lands, and the plan's rows then open as pressed
-    test(`Master the game's list is drawn once: the planner still loading, Belt lessons pressed 80 ms after the press stays (${touch ? "touch" : "mouse"})`, async ({ page }) => {
+    test(`Master the game's list is drawn once: the planner still loading, Belt lessons pressed as the list shows stays (${touch ? "touch" : "mouse"})`, async ({ page }) => {
       const PLANNER = "app/gameplan.js"
       const { j } = await setup(page, { moves: true, payloads: { [PLANNER]: { never: true } } })
       expect(await page.evaluate(() => !!(window as W).__neural._gameplanRuntime), "premise: the planner is not in").toBe(false)
@@ -257,7 +259,8 @@ for (const touch of [true, false]) {
       await press(page, ".ng-logo", "open the drawer", touch, false)
       await press(page, '[data-explore-stats] [data-b="due"]', "the Master the game row", touch)
       await page.waitForTimeout(80)
-      await press(page, "[data-master-belts]", "Belt lessons, 80 ms after the press", touch)
+      await expect(page.locator("[data-practice-page] > [aria-busy]"), "the frame lifts at 3 s, the planner still held").toHaveCount(0, { timeout: 6_000 })
+      await press(page, "[data-master-belts]", "Belt lessons, as the list shows", touch)
       await expect(page.locator('[data-master-belts][aria-expanded="true"]'), "Belt lessons unfolds").toHaveCount(1)
       j.releasePayload(PLANNER)
       await expect.poll(() => page.evaluate(() => (window as W).__neural._session?.plan?.order || null), { timeout: 30_000, message: "the worth plan lands" }).toBe("worth")
@@ -877,16 +880,23 @@ test.describe("1440x900, mouse: the reader's findings 4 to 6 (L1-R1)", () => {
   })
 
   // L1-R1b, the reader's finding 2 (measured 5 of 5): Esc and ✕ shut the drawer and KEPT the session, so openMasterAt returned
-  // with the drawer shut, no card and no beat. L3 calls it from Last rolls. At once, and with the game settled 10 s
+  // with the drawer shut, no card and no beat. L3 calls it from Last rolls. At once, and with the game settled 10 s.
+  // SINCE v1.368.0 (U262 a) the ✕ folds a card that is up, as the dimmed part's press does (the session ends, the drawer
+  // stays open), and only a second ✕ shuts the drawer: no session is kept behind the ✕ any more, and openMasterAt starts one
+  // from the shut drawer. Esc still shuts the drawer and keeps the session (the finding's own path)
   for (const shut of ["Esc", "the drawer's ✕"]) for (const wait of [0, 10_000]) {
     test(`openMasterAt after Master the game was shut by ${shut}, ${wait ? "10 s later" : "at once"}: the place opens, in view`, async ({ page }) => {
       const { j } = await setup(page)
       await openMaster(page, false)
       const seat = (await planSeats(page))[1]
       if (shut === "Esc") await page.keyboard.press("Escape")
-      else await press(page, ".ng-explorer-close", "the drawer's ✕", false)
+      else {
+        await press(page, ".ng-explorer-close", "the drawer's ✕: it folds the card", false)
+        await expect(page.locator("[data-practice-page]"), "premise: the card folded, the drawer open").toHaveCount(0)
+        await press(page, ".ng-explorer-close", "the drawer's ✕ again: it shuts the drawer", false)
+      }
       await expect.poll(() => page.evaluate(() => (window as W).__neural.deckShown), { message: "premise: the drawer is shut" }).toBe(false)
-      expect(await page.evaluate(() => !!(window as W).__neural._session), "premise: the session is kept, as the reader measured").toBe(true)
+      expect(await page.evaluate(() => !!(window as W).__neural._session), shut === "Esc" ? "premise: the session is kept, as the reader measured" : "premise: the ✕'s fold ended it").toBe(shut === "Esc")
       if (wait) await j.advance(wait)
       await page.evaluate((k) => (window as W).__neural.openMasterAt(k), seat)
       await expect.poll(() => page.evaluate(() => (window as W).__neural.deckShown), { timeout: 30_000, message: "the drawer opens" }).toBe(true)
