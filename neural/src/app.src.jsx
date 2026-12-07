@@ -2173,6 +2173,9 @@ class Component extends DCLogic {
       }
     }
     this._atMemo = null;   // overlays of the previous wire's nodes must never survive a re-ingest
+    // `linkRuns` (ROOM1, v1.373.0) ships the base web as runs sharing a source; expanded HERE to the exact `links` pairs,
+    // in order, before the pair split below reads them. A wire that still has `links` passes through (ngWireLinks).
+    if (!Array.isArray(data.links) && Array.isArray(data.linkRuns)) { data.links = ngWireLinks(data); delete data.linkRuns; }
     // ── THE PAIR (v1.125.0) ────────────────────────────────────────────────────────────────────
     // Between the outcome expansion (which this READS, to learn which side each technique lands
     // you on) and the EDGE table below (whose `idxs` and map keys are NODE INDEXES, so the split
@@ -4930,10 +4933,9 @@ class Component extends DCLogic {
         try {
           const r = await fetch(this._dataBase() + "aliases.json?v=" + (typeof NG_APP_VERSION === "undefined" ? "dev" : NG_APP_VERSION));
           if (!r.ok) throw new Error("aliases HTTP " + r.status);
-          const data = await r.json(), rows = Object.entries(data || {});
-          const strings = (xs) => Array.isArray(xs) && xs.every((s) => typeof s === "string" && s.trim());
-          if (Array.isArray(data) || !rows.length || !rows.every(([, m]) => m && strings(m.aka) &&
-            (!m.family || (typeof m.family.name === "string" && m.family.name.trim() && strings(m.family.aka))))) throw new Error("aliases shape");
+          // Format 2 names each family's aka once (ROOM1); ngWireAliases rebuilds the per-site record held below.
+          const rows = Object.entries(ngWireAliases(await r.json()) || {});
+          if (!rows.length) throw new Error("aliases shape");
           for (const [id, meta] of rows) {
             const idx = this._idIndex.get(id), n = this.nodes[idx];
             if (!n) continue; // a cached graph may predate a newly authored site
@@ -5049,7 +5051,7 @@ class Component extends DCLogic {
       .then((cr) => (cr.ok ? cr.json() : null))
       .catch(() => null)
       .then((c) => {
-        if (c && Array.isArray(c.concepts) && c.concepts.length) { this.concepts = c.concepts; this._onConcepts(); }
+        if (c && Array.isArray(c.concepts) && c.concepts.length) { ngWireConcepts(c.concepts); this.concepts = c.concepts; this._onConcepts(); }   // url + key are rebuilt, not shipped (ROOM1)
         else { this._conceptsMissing = true; this._afterPress(() => { if (this.deckShown && this._viewMode === "explore" && !this._systemId) this._renderPaneBody(); }); }   // no index: the placeholders go
         return this.concepts || [];
       });
