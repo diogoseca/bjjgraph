@@ -64,7 +64,7 @@ description: "Counter the Frame and Shrimp escape from S Mount top. Maintain dom
     },
     {
       "@type": "Question",
-      "name": "Holding S mount, how do you adjust your weight when they start shrimping laterally?",
+      "name": "S Mount, top, they shrimp sideways: how do you adjust your weight?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Shift your weight forward and down through your hip into their shoulder while simultaneously scooting your hips in the same lateral direction they are escaping. Your weight should drive through the point where your hip contacts their shoulder, acting like a tracking point. Avoid sitting up or lifting your hips, as this creates the space they need to establish the frame and accelerate their escape."
@@ -72,7 +72,7 @@ description: "Counter the Frame and Shrimp escape from S Mount top. Maintain dom
     },
     {
       "@type": "Question",
-      "name": "When should you give up S mount for another position during their escape?",
+      "name": "S Mount, they start escaping: when do you change positions?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Transition to standard mount if the opponent creates enough space that your perpendicular angle is significantly compromised but you still maintain top position. It is better to secure mount and re-attempt S Mount later than to fight from a deteriorating S Mount where hip-to-shoulder connection is lost. Never stay in a compromised S Mount because the opponent may complete their escape to half guard while you struggle to maintain an untenable position."
@@ -80,7 +80,7 @@ description: "Counter the Frame and Shrimp escape from S Mount top. Maintain dom
     },
     {
       "@type": "Question",
-      "name": "What specific opening does the Frame and Shrimp escape create for your armbar attack?",
+      "name": "S Mount, Frame and Shrimp: what opening lets you attack the armbar?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When the bottom person moves their free hand to frame against your hip, they reduce their arm defense by splitting their attention and physical resources between escape mechanics and arm protection. If their collar grip loosens even slightly during this commitment, you have a brief window to attack the armbar while their defensive structure is compromised. The key is recognizing whether their collar grip genuinely weakened or if they are baiting you into an armbar attempt to create escape distance."

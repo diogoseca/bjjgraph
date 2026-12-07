@@ -56,7 +56,7 @@ description: "Defend the Cross Collar Choke from High Mount in BJJ. Recognition 
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the single most important moment to defend the Cross Collar Choke from High Mount?",
+      "name": "Cross Collar Choke from High Mount: when is the best moment to defend?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The most important defensive moment is when the attacker inserts their first hand into the collar. At this point, you have maximum defensive advantage because only one of their hands is committed, leaving them with reduced base and only one grip to fight. Using two-on-one wrist control to strip this first grip is far more effective than trying to fight two established grips. Every second of delay after the first grip insertion allows the attacker to secure depth, pin your arm, and begin inserting the second grip."
@@ -64,7 +64,7 @@ description: "Defend the Cross Collar Choke from High Mount in BJJ. Recognition 
     },
     {
       "@type": "Question",
-      "name": "How do you create an escape window while they work collar grips from high mount?",
+      "name": "High Mount, defending the collar grips: when do you bridge to escape?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The escape window opens when the attacker commits their second hand to the collar, removing it from posting position. This creates a momentary base weakness on the side where they were posting. Time your bridge toward that side—their inability to post makes the bridge more effective. Additionally, any grip transition where the attacker adjusts hand position creates a brief window where their weight shifts. Read these weight shifts and use them to initiate hip escapes or bridges."
@@ -72,7 +72,7 @@ description: "Defend the Cross Collar Choke from High Mount in BJJ. Recognition 
     },
     {
       "@type": "Question",
-      "name": "At what point should you tap rather than continue defending the Cross Collar Choke?",
+      "name": "Cross Collar Choke, defending from High Mount: when do you tap?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Tap immediately when both grips are deep, the attacker's elbows are pulling down, and you feel pressure on both sides of your neck simultaneously with no hands available to create a barrier. Once the choke is properly set with bilateral carotid compression, unconsciousness occurs within 5-8 seconds. Continuing to fight a fully locked choke risks going unconscious, which is dangerous because the attacker may not recognize the unconsciousness immediately. There is no shame in tapping to a well-executed choke—the time to defend was before the grips reached full depth."
@@ -80,7 +80,7 @@ description: "Defend the Cross Collar Choke from High Mount in BJJ. Recognition 
     },
     {
       "@type": "Question",
-      "name": "What defensive adjustment do you make if the attacker switches from choke to armbar mid-sequence?",
+      "name": "Cross Collar Choke, they switch to an armbar: how do you defend?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When the attacker abandons the choke and transitions to armbar, immediately pull your elbows tight to your body and grip your own collar or lapel to keep the targeted arm bent. The transition from choke to armbar requires the attacker to release collar grips and reposition—this weight shift is your escape window. Use the transition moment to bridge and hip escape rather than simply defending the armbar statically. Getting swept during the transition is preferable to having your arm isolated in S-Mount."
@@ -88,7 +88,7 @@ description: "Defend the Cross Collar Choke from High Mount in BJJ. Recognition 
     },
     {
       "@type": "Question",
-      "name": "How should you position your chin and neck when defending against collar grip insertion?",
+      "name": "High Mount, defending collar grips: where do you point your chin?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Tuck your chin toward your chest and slightly toward the side where the grip is being inserted. This positions your jaw as a barrier that blocks deep grip penetration past the midline. Do not turn your head away from the gripping hand—this exposes the lateral carotid artery and actually assists the choke. Keep your neck muscles engaged but not rigid, maintaining enough mobility to adjust your chin position as the attacker changes their angle of grip insertion."

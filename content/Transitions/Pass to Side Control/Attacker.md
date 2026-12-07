@@ -82,7 +82,7 @@ description: "How to execute Pass to Side Control in BJJ. Attacking perspective 
     },
     {
       "@type": "Question",
-      "name": "What must you accomplish before attempting to extract your legs from 50-50?",
+      "name": "Passing 50-50: what must you do before extracting your legs?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "You must break opponent's grip control on your ankle or foot using two-on-one grip fighting. Attempting extraction while they control your leg allows immediate re-capture. After breaking grips, immediately drive chest pressure forward to prevent re-gripping."
@@ -90,7 +90,7 @@ description: "How to execute Pass to Side Control in BJJ. Attacking perspective 
     },
     {
       "@type": "Question",
-      "name": "Passing 50-50, they hip escape as you extract your inside leg. What adjustment stops guard recovery?",
+      "name": "50-50 Top, they hip escape as you extract: what stops the recovery?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Drive forward pressure more aggressively with your chest and immediately plant your freed knee on their hip or in their hip crease. This blocks their knee insertion path. If their hip escape is faster than your knee plant, accelerate the entire sequence rather than slowing down - speed beats their recovery timing."
@@ -98,7 +98,7 @@ description: "How to execute Pass to Side Control in BJJ. Attacking perspective 
     },
     {
       "@type": "Question",
-      "name": "Passing 50-50, why extract the inside leg first rather than pulling both legs out at once?",
+      "name": "Passing 50-50: what do you keep by extracting one leg at a time?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Extracting both legs simultaneously removes all control points from opponent's hip line, creating space for them to bump, roll, or recover guard. Sequential extraction maintains constant pressure - inside leg extracts and knee immediately plants on hip, then outside leg clears while that knee blocks. Always maintain at least one control point."
@@ -106,7 +106,7 @@ description: "How to execute Pass to Side Control in BJJ. Attacking perspective 
     },
     {
       "@type": "Question",
-      "name": "What signals indicate that passing to side control is a better option than continuing leg attacks?",
+      "name": "50-50 top: what signs say pass to side control, not leg attacks?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Key signals include: opponent consistently hiding heel successfully making heel hook low percentage, opponent matching your inside position control creating stalemate, time running low in competition and needing points, opponent's leg lock defense superior to yours, or opponent becoming predictable in heel defense creating passing windows. Recognize when leg lock hunting yields diminishing returns."
@@ -114,7 +114,7 @@ description: "How to execute Pass to Side Control in BJJ. Attacking perspective 
     },
     {
       "@type": "Question",
-      "name": "Your opponent inverts and granby rolls as you begin extracting legs - how do you capitalize?",
+      "name": "50-50 Top, they invert and granby roll: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Their inversion exposes their back. Instead of completing the side control pass, follow their rotation with your pressure and circle toward their back as they roll. Their defensive movement becomes your entry to back control, which is superior to side control. Stay heavy on their upper body throughout their rotation."

@@ -56,7 +56,7 @@ description: "Defensive guide against the Dogfight Sweep. Recognition cues, whiz
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest tactile cue that a Dogfight Sweep attempt is being initiated?",
+      "name": "Dogfight, top: what do you feel first when they start the sweep?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is feeling the opponent's free hand release from its posting position on your body or the mat and begin reaching across toward your far leg. This is typically accompanied by a slight increase in forward pressure through the underhook as the sweeper loads their drive. You may also feel their outside knee reposition to generate more pushing power. The hand leaving its post is the most reliable and earliest indicator, as the sweep cannot be completed without the far leg grip."
@@ -64,7 +64,7 @@ description: "Defensive guide against the Dogfight Sweep. Recognition cues, whiz
     },
     {
       "@type": "Question",
-      "name": "They've gripped your far knee and are driving: what is your last-resort dogfight sweep defense?",
+      "name": "Dogfight top, they grab your far knee: what is your last defense?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When the sweep is mid-execution, your best last-resort option is to post your far hand on the mat behind you while simultaneously driving your hips back into the sweeper with maximum sprawl pressure. The hand post creates a temporary third base point that can stall the topple long enough for you to strip their far leg grip with your whizzer-side hand or circle your hips away. If the sweep is too far advanced for this, consider turning into the sweep direction and accepting turtle position rather than being swept cleanly to your back."
@@ -72,7 +72,7 @@ description: "Defensive guide against the Dogfight Sweep. Recognition cues, whiz
     },
     {
       "@type": "Question",
-      "name": "How do you balance defending the Dogfight Sweep without over-committing and exposing your back?",
+      "name": "Dogfight Sweep, defending: how do you avoid exposing your back?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The key is maintaining your hips facing the opponent rather than turning them away during defense. Apply whizzer and crossface pressure while keeping your chest oriented toward the sweeper. When retracting your far leg, circle it backward and toward the sweeper's hip rather than pulling it completely behind you, which would turn your back. If you feel the sweeper beginning to transition from sweep to back take (indicated by their underhook deepening toward your far hip rather than driving forward), immediately re-engage your whizzer and drive your hips forward to deny the back exposure."
@@ -80,7 +80,7 @@ description: "Defensive guide against the Dogfight Sweep. Recognition cues, whiz
     },
     {
       "@type": "Question",
-      "name": "You stuff the dogfight sweep and stay in dogfight on top: how do you capitalize?",
+      "name": "Dogfight top, you stuff their sweep: what do you do next?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately transition from defense to offense after a successful sweep defense. The sweeper has committed energy to a failed attempt and is momentarily off-balance or restructuring. Drive forward with crossface pressure to flatten them back to half guard bottom before they can set up another attack. Strip their underhook by swimming your arm inside during the moment of transition. If you can flatten them and establish crossface control, you have effectively turned their offensive Dogfight into your passing opportunity."

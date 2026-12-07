@@ -72,7 +72,7 @@ description: "Recognize Z Guard to Carni and interrupt its required connections 
     },
     {
       "@type": "Question",
-      "name": "Against Z Guard to Carni, does interrupting one grip guarantee a new position?",
+      "name": "Z Guard to Carni: one grip broken, what do you check?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed."

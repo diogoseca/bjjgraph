@@ -68,7 +68,7 @@ description: "How to execute Kimura from Guard in BJJ. Attacking perspective wit
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the minimum safe Kimura application time in training, and why does it matter?",
+      "name": "Kimura in training: what is the minimum safe application time?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The minimum safe application time is 3-5 seconds of progressive, smooth pressure. This is critical because shoulder joints have multiple structures (rotator cuff, labrum, capsule, ligaments) that can be catastrophically damaged by sudden force. Gradual pressure allows your training partner to recognize the danger and tap before injury occurs, whereas explosive application can cause permanent damage before they can signal submission. In training, safety always supersedes finishing the submission quickly."
@@ -76,7 +76,7 @@ description: "How to execute Kimura from Guard in BJJ. Attacking perspective wit
     },
     {
       "@type": "Question",
-      "name": "Why create a 90-degree angle before applying rotational pressure in the Kimura from guard?",
+      "name": "Kimura from guard: why make a 90-degree angle before you crank?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The perpendicular angle is essential because it prevents opponent from simply rolling forward through the submission to escape. When you remain square to them, they can follow the direction of pressure and spin out safely. The 90-degree angle creates a mechanical disadvantage for their escape while maximizing your leverage for applying rotational pressure to the shoulder joint. Additionally, this angle allows you to use your entire body and leg positioning to prevent their movement while keeping their elbow fixed to your centerline."
@@ -84,7 +84,7 @@ description: "How to execute Kimura from Guard in BJJ. Attacking perspective wit
     },
     {
       "@type": "Question",
-      "name": "What are three immediate actions you must take when your training partner taps to a Kimura?",
+      "name": "Kimura: what three things do you do when your training partner taps?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "First, immediately stop all rotational pressure on the shoulder - cease the finishing motion completely. Second, release the figure-four grip while maintaining gentle support of their arm to prevent sudden uncontrolled movement. Third, allow your partner to control their own arm's return to neutral position rather than quickly releasing it, as sudden release can cause secondary injury to the stressed joint structures. Finally, verbally check with your partner before resuming any training activity to ensure they are okay."
@@ -92,7 +92,7 @@ description: "How to execute Kimura from Guard in BJJ. Attacking perspective wit
     },
     {
       "@type": "Question",
-      "name": "Why must the elbow stay pinned to your centerline in the Kimura, and what if it drifts?",
+      "name": "Kimura: what job does the elbow pinned to your centerline do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The elbow pinned to your centerline serves as the fixed fulcrum point for creating rotational leverage on the shoulder joint. When the elbow is stable against your chest, rotating their wrist creates pure shoulder rotation pressure with maximum mechanical advantage. If the elbow drifts away from your body, opponent can straighten their arm, distributing pressure along the entire arm length rather than concentrating it at the shoulder. This eliminates your leverage and allows easy escape. The stationary elbow is what transforms wrist rotation into effective shoulder lock pressure."
@@ -100,7 +100,7 @@ description: "How to execute Kimura from Guard in BJJ. Attacking perspective wit
     },
     {
       "@type": "Question",
-      "name": "They grip their own gi or belt to block the figure-four — what are three tactical responses?",
+      "name": "Kimura, they grip their own gi to block: what are your three options?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When opponents grip their own gi to defend the Kimura, attack with sweeps, switch to other submissions, or create angles that break the grip. First, recognize that their defensive grip significantly weakens their base and posture, making sweeps highly effective — execute hip bump sweep, scissor sweep, or other guard sweeps. Second, transition to alternative submissions that capitalize on their compromised structure, such as triangle choke or omoplata, while maintaining wrist control. Third, use your body weight and positioning to methodically break their defensive grip by creating angles that make holding their own gi mechanically disadvantageous. The key principle is that forcing the finish against strong defense is lower percentage than transitioning to attacks that their defense actually facilitates."
@@ -108,7 +108,7 @@ description: "How to execute Kimura from Guard in BJJ. Attacking perspective wit
     },
     {
       "@type": "Question",
-      "name": "Which structures does the Kimura endanger, and what are typical recovery times if damaged?",
+      "name": "Kimura: which structures does it endanger, and how long to recover?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The Kimura mainly risks the rotator cuff, shoulder capsule and labrum, and posterior dislocation, with recoveries of 3 to 12+ months. Rotator cuff tears (supraspinatus, infraspinatus, teres minor) require 3-6 months recovery and potentially surgery; capsule and labrum damage requires 4-8 months including possible surgical repair; posterior shoulder dislocation is catastrophic, requiring 6-12 months with surgery; and in extreme cases a spiral fracture of the humerus requires 6-12+ months with surgical fixation. These extended recovery times emphasize why controlled, progressive application is absolutely mandatory in training environments. Competition intensity is never appropriate during drilling or regular sparring."

@@ -56,7 +56,7 @@ description: "Defend and counter the Sweep from Electric Chair in BJJ. Recogniti
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is your first priority when you recognize the Electric Chair sweep setup developing?",
+      "name": "Electric Chair, defending: what is your first priority at the start?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Your first priority is preventing the underhook from reaching full depth across your back. If the underhook is already established, immediately fight to establish crossface pressure to limit sweeping leverage. Simultaneously drive weight forward to prevent the hip extension that powers both the sweep and the submission. Addressing the most immediate threat first, then working toward lockdown breaking is the correct sequence."
@@ -64,7 +64,7 @@ description: "Defend and counter the Sweep from Electric Chair in BJJ. Recogniti
     },
     {
       "@type": "Question",
-      "name": "On top of electric chair, how do you tell a sweep setup from the submission?",
+      "name": "Electric Chair, defending: how do you tell sweep from submission?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The sweep is characterized by the opponent beginning a rolling motion toward their underhook side with coordinated hip extension. The submission involves the opponent staying more stationary while increasing outward splitting pressure through sustained hip drive. However, both threats share the same setup controls, which is why early intervention before the position is fully established is the most effective defense against both threats simultaneously."
@@ -72,7 +72,7 @@ description: "Defend and counter the Sweep from Electric Chair in BJJ. Recogniti
     },
     {
       "@type": "Question",
-      "name": "What adjustments do you make when the sweep is already in motion and cannot be prevented?",
+      "name": "Electric Chair, defending, sweep already going: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "If the sweep is past the point of no return, do not fight the roll or you risk knee injury from the lockdown. Flow with the momentum and immediately fight for underhook or head control as you arrive on bottom. Your goal shifts from preventing the sweep to preventing consolidated mount. Frame immediately as you land, work to insert a knee shield before they settle their hips, and look for half guard recovery."
@@ -80,7 +80,7 @@ description: "Defend and counter the Sweep from Electric Chair in BJJ. Recogniti
     },
     {
       "@type": "Question",
-      "name": "When is it safe to attempt breaking the lockdown versus when should you prioritize base?",
+      "name": "Electric Chair, defending: when do you try to break the lockdown?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Prioritize base and sweep prevention when the opponent is actively extending hips and generating splitting pressure. Only attempt lockdown breaks during pauses between attacks, when the opponent adjusts grips, or when they momentarily reduce lockdown tension to reach for the ankle. Breaking the lockdown while under active sweep pressure divides your attention and typically results in being swept mid-attempt."
@@ -88,7 +88,7 @@ description: "Defend and counter the Sweep from Electric Chair in BJJ. Recogniti
     },
     {
       "@type": "Question",
-      "name": "What body positioning minimizes both sweep and submission risk simultaneously?",
+      "name": "Electric Chair, defending: what position limits sweep and sub?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Keep your weight forward with chest pressure on opponent's upper body while your hips stay as low as possible. Post your free leg wide at approximately 45 degrees for maximum base stability. Use your nearside arm for crossface pressure and your farside arm to fight the underhook depth. Apply the limp leg concept to your trapped leg to reduce the lockdown's mechanical effectiveness. This posture limits hip extension while providing broad base against the roll."

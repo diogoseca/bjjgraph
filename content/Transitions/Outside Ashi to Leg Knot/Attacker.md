@@ -76,7 +76,7 @@ description: "How to weave from outside ashi-garami into the Leg Knot in BJJ. Se
     },
     {
       "@type": "Question",
-      "name": "Why should you wait for a passive beat before weaving rather than entering whenever you want?",
+      "name": "Outside Ashi to Leg Knot: when do you start the weave?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The weave laces your legs across a moving structure. If the opponent's free leg is actively kicking when you step over, the kick spins you off the entanglement or pushes you into a scramble, and they reach single leg X or recover guard. A passive beat - when they are reaching for a grip, resetting their base, or pausing between escapes - lets the legs lock around a relatively fixed point, dramatically raising the success rate."

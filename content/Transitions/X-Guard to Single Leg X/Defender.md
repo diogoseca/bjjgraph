@@ -56,7 +56,7 @@ description: "Comprehensive guide to defending and countering the X-Guard to Sin
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the most critical timing window for countering the X-Guard to SLX transition?",
+      "name": "X-Guard to SLX, defending: when is the best moment to counter?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The most critical window occurs during the approximately one-second gap when the opponent releases their X-Guard inside knee hook to begin threading the ankle wrap. At this moment, their leg entanglement is at its weakest because neither the X-Guard hooks nor the SLX wrap are fully engaged. Driving forward pressure or extracting your leg during this gap has the highest success rate because you are exploiting a structural vulnerability in their guard rather than fighting against an established control system."
@@ -64,7 +64,7 @@ description: "Comprehensive guide to defending and countering the X-Guard to Sin
     },
     {
       "@type": "Question",
-      "name": "Why is pulling your trapped leg straight backward a counterproductive defensive response?",
+      "name": "X-Guard to SLX: what happens if you pull your leg straight back?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Pulling straight backward feeds your leg into the opponent's SLX wrap because their inside foot is threading around the back of your ankle. Your backward pull actually provides the momentum and angle they need to complete the wrap. Instead, you should angle your knee laterally outward and step to the side, which defeats the threading path of their wrap by changing the extraction angle to one that their foot cannot follow."
@@ -72,7 +72,7 @@ description: "Comprehensive guide to defending and countering the X-Guard to Sin
     },
     {
       "@type": "Question",
-      "name": "What should your base position look like when you recognize the transition is being initiated?",
+      "name": "X-Guard to SLX, defending: how should your base look as they start?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Your base should immediately widen with your free leg stepping diagonally away from the opponent to create stability against sweep threats. Lower your hips by bending both knees to bring your center of gravity closer to the ground. Keep your trapped knee angled forward and outward rather than allowing it to be pulled backward. Your upper body should maintain forward lean with hands ready to post for balance or strip grips. This low, wide base makes it extremely difficult for the opponent to sweep you during the transition."
@@ -80,7 +80,7 @@ description: "Comprehensive guide to defending and countering the X-Guard to Sin
     },
     {
       "@type": "Question",
-      "name": "If you fail to prevent the SLX establishment, what is your immediate defensive priority?",
+      "name": "Single Leg X, they have it: what is your first defensive priority?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Once SLX is established, your immediate priority shifts to preventing the opponent from elevating your trapped leg and creating off-balancing pressure. Drive your trapped knee downward and toward the opponent to reduce their elevation leverage. Establish upper body grips to prevent them from creating sweep angles. Begin the systematic hook clearing process: address the bottom hook (ankle wrap) first through knee extraction, then clear the hip hook. Do not attempt to rip your leg free explosively, as this wastes energy and often makes the position worse."

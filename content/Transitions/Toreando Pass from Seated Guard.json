@@ -497,7 +497,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the most effective moment to defend the toreando pass, and why?",
+        "question": "Toreando Pass, defending: when is your defense most effective?",
         "answer": "The most effective defense happens before the passer establishes double leg control, during the grip fighting phase. Once both legs are controlled, defensive options diminish significantly because the passer can redirect your legs at their chosen timing. During grip fighting, you can establish sleeve or collar grips that prevent the passer from reaching your legs, or use foot-on-hip frames to maintain distance. This proactive defense is far more energy-efficient than reactive defense after legs are controlled.",
         "answer_line": "Defend during grip fighting",
         "distractors": {
@@ -508,10 +508,11 @@
           "trap": [
             "Wait until side control lands"
           ]
-        }
+        },
+        "id": "b2c43207"
       },
       {
-        "question": "They push both your legs to your left from seated guard: what is your immediate response?",
+        "question": "Toreando Pass, they push your legs to your left: what do you do?",
         "answer": "Immediately hip escape to your left (the same direction your legs were pushed) while sitting up on your right elbow or hand. This matches the direction of the pass, keeping your hips facing the passer rather than giving them your back. As you hip escape, pull your knees to your chest to shorten the lever the passer is controlling. If the passer commits to passing to your right side, your leftward hip escape puts you in position to reinsert your legs between you and the passer. Never hip escape in the opposite direction as this turns your back.",
         "answer_line": "Hip escape same direction, sit up",
         "distractors": {
@@ -522,10 +523,11 @@
           "trap": [
             "Turn away and give up your back"
           ]
-        }
+        },
+        "id": "0eb59d12"
       },
       {
-        "question": "How do you exploit the passer's grip transition from legs to upper body control?",
+        "question": "Toreando Pass, defending: what do you do during their grip transition?",
         "answer": "The grip transition is the toreando's most vulnerable moment because the passer must release leg control to establish crossface and hip control. During this brief window of typically less than one second, insert a knee shield, butterfly hook, or even close your guard if possible. The key is recognizing the transition is happening by feeling the reduction in leg pressure—the moment you feel your legs becoming free, immediately fill the space between your hips and the passer's body with a defensive structure rather than waiting for them to establish side control.",
         "answer_line": "Insert knee shield during transition",
         "distractors": {
@@ -536,10 +538,11 @@
           "trap": [
             "Turn away to create space"
           ]
-        }
+        },
+        "id": "ffc27e34"
       },
       {
-        "question": "Why does sitting up to close guard counter the toreando, and when should you not try it?",
+        "question": "Toreando Pass, defending: when must you close guard by sitting up?",
         "answer": "Sitting up and closing guard works because the toreando requires the passer to grip your legs, which means their hands are occupied and cannot prevent you from wrapping your legs around their waist. The counter is most effective when the passer is close enough to reach your legs but has not yet redirected them. Do not attempt it when the passer has already redirected your legs to one side and is mid-lateral-step, as your legs are pinned and you cannot close guard. Also avoid it if the passer has strong collar grips that prevent you from sitting up.",
         "answer_line": "Close guard before legs redirected",
         "distractors": {
@@ -550,10 +553,11 @@
           "trap": [
             "Sit up once mid-lateral-step"
           ]
-        }
+        },
+        "id": "f8846327"
       },
       {
-        "question": "What is the defensive hierarchy when facing a toreando pass from seated guard?",
+        "question": "Toreando Pass from Seated Guard, defending: what do you do first?",
         "answer": "The defensive hierarchy proceeds from most proactive to most reactive: First, win the grip fight to prevent double leg control entirely by establishing your own grips on sleeves or collar. Second, if legs are gripped, use foot-on-hip frames and active leg cycling to prevent redirection. Third, if legs are redirected, hip escape to follow the pass direction and recover facing the passer. Fourth, if partially passed, insert knee shield or butterfly hook during the grip transition window. Fifth, if side control is nearly established, immediately begin standard side control escape sequences before the passer consolidates.",
         "answer_line": "Win grip fight first",
         "distractors": {
@@ -564,7 +568,8 @@
           "trap": [
             "Skip straight to guard recovery"
           ]
-        }
+        },
+        "id": "3846c810"
       }
     ],
     "training_progressions": [

@@ -56,7 +56,7 @@ description: "How to defend against Armbar from Back in BJJ. Recognition, escape
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the most critical defensive window during the armbar from back transition?",
+      "name": "Armbar from Back, defending: when is the most critical window?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The most critical window is during the leg transition when the attacker removes one hook and swings their leg over your head. At this moment, the attacker temporarily sacrifices back control stability by removing a hook and shifting their weight. This 1-2 second window is when turning into the attacker and driving forward has the highest success rate, because their base is compromised and their legs are not yet locked in the finishing position. Missing this window means defending from a much more disadvantaged finishing position."
@@ -64,7 +64,7 @@ description: "How to defend against Armbar from Back in BJJ. Recognition, escape
     },
     {
       "@type": "Question",
-      "name": "Why should you never fully straighten your arm when defending the armbar from back?",
+      "name": "Armbar from Back, defending: why must your arm never fully straighten?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "A fully straight arm in the armbar position gives the attacker immediate finishing leverage through hip extension. The elbow joint can only resist hyperextension when bent, because the bicep and brachialis muscles provide resistance in the bent position. Once straight, there is no muscular defense remaining and the joint is fully exposed to the attacker's hip bridge. Even a small degree of bend provides significant resistance, while a straight arm can be finished with minimal additional force. This is a safety-critical concept because a straight arm under hip extension results in immediate injury."
@@ -72,7 +72,7 @@ description: "How to defend against Armbar from Back in BJJ. Recognition, escape
     },
     {
       "@type": "Question",
-      "name": "Armbar from back: arm isolated and their leg is over your head — what is your escape protocol?",
+      "name": "Armbar from back, arm isolated, leg over your head: how do you escape?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "First, maximize your elbow bend by pulling your fist toward your own chest with everything you have. Second, immediately turn your shoulders toward the trapped arm side and drive forward to stack the attacker's hips. Third, if you can create enough angle, thread your elbow toward the attacker's hip to begin extracting the arm between their legs. Fourth, if stacking fails, bridge explosively toward the trapped arm side to attempt an inversion. Throughout all of this, never let the arm straighten. If you feel the arm approaching full extension, tap immediately rather than risk injury."
@@ -80,7 +80,7 @@ description: "How to defend against Armbar from Back in BJJ. Recognition, escape
     },
     {
       "@type": "Question",
-      "name": "How do you prevent the initial arm isolation that sets up the armbar from back?",
+      "name": "Armbar from Back, defending: how do you stop the first arm isolation?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Maintain disciplined hand position with both hands near your chin, elbows pinned tight to your ribs, and hands clasped or gripping each other. This creates a compact defensive shell that denies the attacker access to isolate either arm. When the attacker attempts to peel your grip apart, use your free hand to strip their wrist control immediately and reconnect your defensive position. Never extend your arms away from your body to push or reach, as this is exactly what creates the isolation opportunity."
@@ -88,7 +88,7 @@ description: "How to defend against Armbar from Back in BJJ. Recognition, escape
     },
     {
       "@type": "Question",
-      "name": "Defending the armbar from back, when should you tap instead of fighting the submission?",
+      "name": "Armbar from Back, defending: when do you tap instead of fighting?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "You should tap immediately when you feel your arm approaching full extension and you cannot maintain the bend despite maximum effort, when the attacker's hips begin to rise and you feel increasing pressure on your elbow joint, or when you are in a compromised position where continued resistance would require your arm to straighten. In training, tap early and tap often. The elbow joint has no gradual failure point - it goes from resistance to catastrophic injury very quickly. There is no shame in tapping to a well-executed armbar, but there is significant consequence in refusing to tap and suffering a preventable injury."

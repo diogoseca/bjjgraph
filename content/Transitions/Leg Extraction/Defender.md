@@ -56,7 +56,7 @@ description: "How to prevent Leg Extraction from Estima Lock in BJJ. Maintain su
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Holding the Estima lock, what are the stages of their leg extraction in order?",
+      "name": "Estima Lock escape: in what order do they free their leg?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The stages are: (1) counter-rotation of the ankle to reduce submission pressure, (2) frame establishment on your hips with both hands, (3) free leg activation for push-off leverage, (4) hip escape to create angular separation, (5) knee retraction toward their chest, and (6) foot extraction and guard recovery. Disrupting any early stage resets the entire sequence."
@@ -64,7 +64,7 @@ description: "How to prevent Leg Extraction from Estima Lock in BJJ. Maintain su
     },
     {
       "@type": "Question",
-      "name": "Your opponent establishes frames on your hips and begins pushing—what is your optimal response?",
+      "name": "Estima Lock, they frame on your hips and push: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Drive your hips forward aggressively to collapse the frames before they generate meaningful space. Simultaneously increase rotational pressure on their trapped ankle to re-establish submission threat. If their frames are structurally strong, address their free leg to remove their secondary lever while maintaining grip consolidation on the trapped foot."
@@ -72,7 +72,7 @@ description: "How to prevent Leg Extraction from Estima Lock in BJJ. Maintain su
     },
     {
       "@type": "Question",
-      "name": "Why is transitioning to toe hold or saddle preferable to holding a compromised Estima Lock?",
+      "name": "Estima Lock slipping: what does switching to toe hold or saddle do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "A compromised Estima Lock where extraction is well advanced provides diminishing submission threat while consuming significant energy to maintain. Transitioning to toe hold or saddle converts the opponent's escape momentum into a new positional advantage, maintains offensive initiative, and exploits the grip transition moment when they expect to be escaping rather than defending a new attack."
@@ -80,7 +80,7 @@ description: "How to prevent Leg Extraction from Estima Lock in BJJ. Maintain su
     },
     {
       "@type": "Question",
-      "name": "How do you effectively follow an opponent's hip escape without losing your submission angle?",
+      "name": "Estima Lock: how do you follow their hip escape and keep your angle?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Shift your entire body in the same direction as their hip escape rather than simply reaching with your arms. Keep your chest positioned over their trapped leg and adjust your hip pressure angle to match their new body position. The goal is maintaining the same relative relationship between your forearm fulcrum and their ankle despite their movement."
@@ -88,7 +88,7 @@ description: "How to prevent Leg Extraction from Estima Lock in BJJ. Maintain su
     },
     {
       "@type": "Question",
-      "name": "Your opponent's free leg hooks behind your knee during their escape attempt—how do you address this?",
+      "name": "Estima Lock, their free leg hooks behind your knee: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The knee hook is one of the most effective extraction tools because it breaks your forward driving ability. Address it by posting your hooked leg wider to reduce the hook's leverage, driving your knee forward to strip the hook, or transitioning your body weight to your other leg while maintaining grip. Do not ignore this hook as it will progressively destabilize your entire control structure."

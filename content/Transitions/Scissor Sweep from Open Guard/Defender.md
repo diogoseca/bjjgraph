@@ -56,7 +56,7 @@ description: "Learn to defend and counter the Scissor Sweep from Open Guard in B
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest physical cue that indicates a scissor sweep is being set up from open guard?",
+      "name": "Scissor Sweep, defending: what is the earliest cue it is being set up?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest indicator is the opponent establishing a deep cross-collar grip combined with same-side sleeve or wrist control. These two grips together form the prerequisite configuration for the sweep. The next cue is their top knee rising to place the shin horizontally across your midsection. Recognizing the grip combination before the leg positioning begins provides the maximum defensive response window and allows you to strip grips before the sweep can be loaded."
@@ -64,7 +64,7 @@ description: "Learn to defend and counter the Scissor Sweep from Open Guard in B
     },
     {
       "@type": "Question",
-      "name": "Why is maintaining upright posture the single most critical defense against the scissor sweep?",
+      "name": "Scissor Sweep, defending: where does upright posture keep your weight?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Upright posture keeps your center of gravity behind your knees, which means the lateral scissoring force must overcome both your natural weight distribution and your active base width simultaneously. When posture is broken and weight shifts forward, the opponent only needs to redirect your already-forward momentum laterally, requiring far less force to complete the sweep. Every other defensive option becomes easier when posture is maintained, making it the foundation upon which all other defenses depend."
@@ -72,7 +72,7 @@ description: "Learn to defend and counter the Scissor Sweep from Open Guard in B
     },
     {
       "@type": "Question",
-      "name": "They have grips and a shin across your stomach in open guard: what is your first priority?",
+      "name": "Scissor Sweep, grips set and a shin across you: what comes first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Your immediate priority is posting your far hand wide on the mat to create a tripod base, but only if your sleeve grip is free. If your sleeve is controlled, first strip that grip using your free hand with a two-on-one break before anything else. Simultaneously widen your knee base by stepping your far knee outward. The combination of a free posting hand and widened base makes the scissor sweep mechanically impossible to complete even with perfect timing from the attacker."
@@ -80,7 +80,7 @@ description: "Learn to defend and counter the Scissor Sweep from Open Guard in B
     },
     {
       "@type": "Question",
-      "name": "How do you defend when they chain scissor sweeps with collar drags and triangles?",
+      "name": "Scissor Sweep, collar drag, triangle chain: how do you defend?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When the opponent mixes scissor sweeps with collar drags and triangle entries, you cannot simply sit back to avoid the sweep because the collar drag exploits backward weight distribution and the triangle exploits arm isolation. Maintain a neutral center of gravity with hips directly above your base, addressing each threat as it appears rather than committing your weight in either direction. Focus on breaking the collar grip entirely rather than just resisting it, as removing the grip eliminates the foundation for all three attacks simultaneously."

@@ -308,7 +308,7 @@
         }
       },
       {
-        "question": "Why is hip escape angle more important than hip escape distance in stack defense?",
+        "question": "Stack Defense, bottom: what matters most in your hip escape?",
         "answer": "Hip escape angle is more important than distance because moving perpendicular (45-90 degrees) to the opponent's forward pressure creates a mechanical disadvantage for them that linear backward movement cannot achieve. When you escape straight back, the opponent can simply follow your movement maintaining their stacking pressure. However, when you create a lateral angle, they must change their entire body orientation to follow, which breaks their pressure structure and gives you time to recover guard position. A small angled escape is more effective than a large linear one.",
         "answer_line": "Angle 45-90°, not straight back",
         "distractors": {
@@ -319,10 +319,11 @@
           "trap": [
             "Push straight into pressure"
           ]
-        }
+        },
+        "id": "1dacff13"
       },
       {
-        "question": "They stack you hard with double underhooks and your hips are up—what is your sequence?",
+        "question": "Stack Defense, bottom, double underhooks, hips up: what do you do?",
         "answer": "First, cup both hands over their shoulders and push to prevent them from driving deeper into the stack. Second, use your core to turn your hips 45 degrees to one side while pushing against their shoulder on that same side. Third, as the angle opens, insert your bottom knee as a shield between your bodies. Fourth, continue shrimping to recover full guard position or transition to half guard with the knee shield already in place. The double underhook stack requires addressing the shoulder pressure first before hip escaping because their underhooks prevent simple frame-on-hip defense.",
         "answer_line": "Cup both shoulders, stop the drive",
         "distractors": {
@@ -333,10 +334,11 @@
           "trap": [
             "Turn belly-down to escape stack"
           ]
-        }
+        },
+        "id": "d7577f6a"
       },
       {
-        "question": "What are the three primary frame positions against a stack pass and when would you use each?",
+        "question": "Stack Defense, bottom: which three frame spots do you use, by stage?",
         "answer": "The three primary frame positions are: (1) Hands on opponent's hips, used when the stack is just initiating to create maximum distance and prevent them from getting close to your upper body; (2) Hands cupped over opponent's shoulders, used when they have closed distance but have not yet driven you fully into the stack, providing strong structural frames that are hard to collapse; (3) Hands posted on their biceps, used when they are driving very hard and you need to redirect their pressure to the side rather than absorb it directly. The choice depends on how far the stack has progressed and where their weight is distributed.",
         "answer_line": "Hips, shoulders, or biceps by stage",
         "distractors": {
@@ -347,10 +349,11 @@
           "trap": [
             "Push straight into their chest"
           ]
-        }
+        },
+        "id": "68b0f8b6"
       },
       {
-        "question": "How should you coordinate upper body frames with lower body hip escape mechanics?",
+        "question": "Stack Defense, bottom: how do frames and hip escape work together?",
         "answer": "Effective coordination requires establishing frames first to create initial space, then executing hip escape movements while actively maintaining those frames to keep the space open. The frames push the opponent's upper body away, creating a gap between torsos, while simultaneously your hips shrimp to the side, moving your lower body into that newly created space. Think of it as a push-pull mechanic: frames push their torso away while hip escape pulls your body laterally into the space. If you lose frame pressure during the hip escape, the opponent's weight crashes back down and negates your movement.",
         "answer_line": "Frame pushes, hips pull into space",
         "distractors": {
@@ -361,10 +364,11 @@
           "trap": [
             "Relax frames during the escape"
           ]
-        }
+        },
+        "id": "28114f62"
       },
       {
-        "question": "They grip both your ankles during a stack pass, blocking hip escape—what escape do you use?",
+        "question": "Stack Defense, bottom, they grip both ankles: which escape do you use?",
         "answer": "When both ankles are controlled, transition to a granby roll (shoulder roll) by tucking your chin, rolling over one shoulder, and inverting to create a completely different plane of movement. The rotational momentum breaks their grip structure because hands cannot maintain strong grips on an object rotating away from them. Even if they maintain partial grips, the radical angle change eliminates all their passing momentum and forces a complete reset. After the inversion, immediately re-face your opponent and establish guard from the new angle.",
         "answer_line": "Granby roll to invert and reset",
         "distractors": {
@@ -375,10 +379,11 @@
           "trap": [
             "Try to stand up straight"
           ]
-        }
+        },
+        "id": "77e3d2f4"
       },
       {
-        "question": "Why is it essential to transition immediately to offense after successfully defending a stack pass?",
+        "question": "Stack Defense: what do you do right after defending the pass?",
         "answer": "Transitioning immediately to offense is essential because remaining passive after a successful defense allows the opponent to simply re-initiate the same passing sequence or switch to an alternative pass, keeping you in a perpetual defensive cycle that drains energy. By attacking immediately with sweeps or submissions, you punish their failed pass attempt, force them to defend, and create the psychological pressure that makes them more hesitant on subsequent attempts. The moment after a defended pass is when the opponent is most vulnerable, as they are often off-balance and have not yet reset their defensive posture.",
         "answer_line": "Attack immediately after defending",
         "distractors": {
@@ -389,10 +394,11 @@
           "trap": [
             "Stay defensive, wait for next pass"
           ]
-        }
+        },
+        "id": "636e7f5d"
       },
       {
-        "question": "They switch from a stack to a leg drag as you hip escape right—how do you adjust?",
+        "question": "Stack Defense, bottom, they switch to a leg drag: what do you do?",
         "answer": "As soon as you feel the directional change from stacking pressure to lateral leg drag control, immediately establish a reverse De La Riva hook with your right foot on their far hip to prevent them from consolidating the drag. Simultaneously, use your left hand to frame on their near-side knee or hip to create distance. If they have already secured the drag, turn into them by posting your left hand and coming up to your knees to face them, preventing the back exposure that makes leg drags dangerous. The key is recognizing the transition point between stack and drag, which occurs when their pressure shifts from forward to lateral.",
         "answer_line": "Hook reverse DLR, frame the knee",
         "distractors": {
@@ -403,10 +409,11 @@
           "trap": [
             "Turn away and expose your back"
           ]
-        }
+        },
+        "id": "260bdd8d"
       },
       {
-        "question": "What is the optimal knee shield insertion point during stack defense recovery?",
+        "question": "Stack Defense: where does your knee shield go across their body?",
         "answer": "The optimal insertion point for the knee shield is across the opponent's hip line, with your shin angled diagonally from their far hip to their near shoulder. Insert the knee as your hip escape creates the first meaningful gap between your bodies, using the momentum of your shrimp to drive the knee into position. The knee shield should be placed before attempting to fully re-establish guard, as it creates a structural barrier that prevents the opponent from re-collapsing the distance even if your frames momentarily weaken. A knee shield placed too high (across chest) gets easily smashed, while one too low (across thighs) does not prevent upper body pressure.",
         "answer_line": "Shin across hip line, far to near",
         "distractors": {
@@ -417,10 +424,11 @@
           "trap": [
             "Skip shield, rebuild guard first"
           ]
-        }
+        },
+        "id": "96a01ebc"
       },
       {
-        "question": "How does stack defense differ between gi and no-gi, and what adjustments are necessary?",
+        "question": "Stack Defense, bottom: how does your gi versus no-gi approach change?",
         "answer": "In gi, the opponent can use collar and pant grips to maintain the stack, making grip breaking an additional prerequisite before hip escape. However, you can use their lapel or sleeve for lasso guard recovery, creating mechanical barriers. In no-gi, the opponent cannot grip fabric, making their stack less stable but harder to control with frames because skin is slippery. Focus more on overhook and underhook control rather than collar frames. Hip escapes become more effective in no-gi because without gi grips the opponent has fewer anchoring options, but you must be faster because they can also transition between passes more fluidly without grip entanglements.",
         "answer_line": "Break grips in gi, move faster no-gi",
         "distractors": {
@@ -431,7 +439,8 @@
           "trap": [
             "Push into gi grips harder"
           ]
-        }
+        },
+        "id": "49dc15c2"
       }
     ],
     "safety_considerations": "Stack defense requires careful attention to spinal safety, particularly protecting the cervical spine from excessive compression. Never allow your neck to bear the full weight of the opponent's stack. If you feel intense pressure on your neck vertebrae, immediately tap or use explosive bridging to create emergency space. When drilling stack defense, partners must apply progressive resistance rather than full power, as the stacked position can cause serious neck injury if weight is applied suddenly or without control. Practitioners with pre-existing neck, upper back, or shoulder injuries should consult with medical professionals before training this defensive sequence and should consider using the granby roll variation which reduces spinal compression. Always communicate clearly with training partners about pressure levels, and establish a verbal signal such as 'ease up' to indicate when pressure is approaching unsafe levels before a formal tap becomes necessary.",

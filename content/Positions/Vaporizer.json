@@ -93,7 +93,7 @@
     ],
     "flashcards": [
       {
-        "question": "On top in the Vaporizer, they whip up and your weight shifts sideways - what is your response?",
+        "question": "Vaporizer top, they whip up and you tip sideways: what do you do?",
         "answer": "Immediately widen your base by sprawling your free leg out to the side and lowering your hips toward the mat. Drive heavy shoulder pressure into opponent's chest while keeping your trapped leg as heavy as possible. Avoid the instinct to post your hand close to their hip, as this creates a leverage point for the Old School sweep. Your goal is to become too heavy and wide to roll.",
         "answer_line": "Sprawl wide, lower hips, heavy",
         "distractors": {
@@ -104,10 +104,11 @@
           "trap": [
             "Post hand near their hip"
           ]
-        }
+        },
+        "id": "833d650a"
       },
       {
-        "question": "What are the essential control points you must break to escape the Vaporizer position from top?",
+        "question": "Vaporizer, top: which control points must you break to escape?",
         "answer": "You must systematically break two primary control points: the lockdown leg entanglement and the upper body control (underhook or overhook). The lockdown controls your leg mobility and creates the mechanical foundation for all their attacks. The underhook provides the leverage for the whip-up motion and sweep attempts. Address both simultaneously - clearing only the lockdown while they maintain the underhook still leaves you vulnerable.",
         "answer_line": "Break lockdown and underhook",
         "distractors": {
@@ -118,10 +119,11 @@
           "trap": [
             "Posture up, ignore underhook"
           ]
-        }
+        },
+        "id": "89cf1b13"
       },
       {
-        "question": "How should you distribute your weight when defending against the Electric Chair submission threat?",
+        "question": "Vaporizer top, Electric Chair threat: how do you place your weight?",
         "answer": "Keep your weight back and toward your hips rather than committing forward. If you drive your weight forward aggressively, you play directly into the Electric Chair setup because your hips become elevated and easier to manipulate. Instead, maintain heavy shoulder pressure while keeping your hips mobile and ready to adjust. The Electric Chair requires them to elevate and split your legs - staying heavy with distributed weight prevents this.",
         "answer_line": "Weight back, keep hips mobile",
         "distractors": {
@@ -132,10 +134,11 @@
           "trap": [
             "Drive weight hard forward"
           ]
-        }
+        },
+        "id": "25e0be5a"
       },
       {
-        "question": "Stuck in a tight lockdown, how do you systematically free your trapped leg?",
+        "question": "Vaporizer, top, your leg is trapped in lockdown: how do you free it?",
         "answer": "Use controlled leg circulation movements rather than explosive yanking. Point your trapped knee toward the mat to make your leg narrow and harder to control. Shift your weight side to side while maintaining pressure on their upper body. Create small amounts of space through hip adjustments and gradually work your heel toward your buttocks. Patience is essential - explosive extraction attempts tighten their lockdown reflexively and waste your energy.",
         "answer_line": "Small circles, knee down, patient",
         "distractors": {
@@ -146,10 +149,11 @@
           "trap": [
             "Yank leg explosively to escape"
           ]
-        }
+        },
+        "id": "ff7ebf98"
       },
       {
-        "question": "When is the optimal time to transition to a passing sequence after partially clearing the lockdown?",
+        "question": "Vaporizer top, lockdown partly cleared: when do you start passing?",
         "answer": "Transition when you have addressed BOTH the lockdown loosening AND neutralized their underhook control. If you attempt to pass with only the lockdown cleared but their underhook intact, they can immediately re-establish the lockdown or transition to other attacks like back takes. Wait until you have established a whizzer or crossface control that prevents their upper body manipulation, then flow into your knee slice or pressure passing sequence.",
         "answer_line": "After lockdown AND underhook clear",
         "distractors": {
@@ -160,10 +164,11 @@
           "trap": [
             "Pass immediately, ignore underhook"
           ]
-        }
+        },
+        "id": "28cc011b"
       },
       {
-        "question": "On top of the Vaporizer, they post a hand for the Old School sweep - how do you counter?",
+        "question": "Vaporizer top, they post for the Old School sweep: what do you do?",
         "answer": "The Old School sweep requires them to post their outside foot and drive off it while using their underhook. When you feel them shift to post their foot and their underhook pressure increases, immediately widen your base in the opposite direction of their intended sweep. Drive your crossface pressure harder to limit their bridging power. Consider transitioning to a passing angle that takes away their leverage - moving toward their head rather than fighting against the sweep direction.",
         "answer_line": "Widen base away, crossface hard",
         "distractors": {
@@ -174,10 +179,11 @@
           "trap": [
             "Brace straight back against pull"
           ]
-        }
+        },
+        "id": "b82df466"
       },
       {
-        "question": "How do you manage energy expenditure when trapped in the Vaporizer position for extended periods?",
+        "question": "Vaporizer top, trapped for a long time: how do you manage your energy?",
         "answer": "Avoid explosive movements that create space and waste energy while accomplishing nothing. Use steady, constant pressure rather than burst-and-rest patterns. Maintain your defensive positioning through small adjustments rather than dramatic repositioning. Keep controlled breathing to prevent cardiovascular fatigue. The bottom player wants you to explosively resist - this creates the space they need. Patient, grinding defense is more sustainable and eventually creates opportunities as they fatigue from maintaining the whip-up pressure.",
         "answer_line": "Steady pressure, no explosions",
         "distractors": {
@@ -188,10 +194,11 @@
           "trap": [
             "Explode hard to create space"
           ]
-        }
+        },
+        "id": "cff9eb6d"
       },
       {
-        "question": "Escaping the Vaporizer, your space lets them enter the Truck - how do you recover?",
+        "question": "Vaporizer top, space lets them enter the Truck: how do you recover?",
         "answer": "Immediately abandon the escape attempt and address the Truck entry. Turn your hips toward them rather than away to prevent them from securing the far leg hook needed for Truck control. Establish a whizzer on their underhook arm and drive your shoulder pressure into their head. If they begin to secure the leg triangle, you must either complete the escape immediately or accept the positional setback and defend from Truck rather than getting stuck in transition.",
         "answer_line": "Turn hips in, get whizzer",
         "distractors": {
@@ -202,7 +209,8 @@
           "trap": [
             "Turn your hips away from them"
           ]
-        }
+        },
+        "id": "915aa3c1"
       }
     ],
     "decision_tree": [
@@ -892,7 +900,7 @@
   },
   "flashcards_position": [
     {
-      "question": "Which elements make a position the Vaporizer rather than ordinary lockdown half guard?",
+      "question": "Vaporizer: which elements set it apart from plain lockdown half guard?",
       "answer": "The Vaporizer requires three interdependent elements working together: a deep lockdown figure-four trapping one of the top player's legs, an upper-body connection through an underhook or overhook, and an active whip-up motion driving the bottom player's hips forward and upward. The lockdown alone is just a stalling half guard; the addition of committed upper-body control plus dynamic hip drive is what converts it into the Vaporizer. Remove any one of these and the position degrades back toward a neutral lockdown exchange. It is fundamentally a dynamic, off-balancing state rather than a static hold.",
       "answer_line": "Lockdown, underhook, whip-up motion",
       "distractors": {
@@ -903,10 +911,11 @@
         "trap": [
           "Lockdown alone is the Vaporizer"
         ]
-      }
+      },
+      "id": "7620ee03"
     },
     {
-      "question": "How does the lockdown figure-four control the top player's trapped leg?",
+      "question": "Lockdown, bottom: how do your legs control their trapped leg?",
       "answer": "The bottom player triangles their legs around the top player's trapped leg, hooking the top foot behind their own bottom leg to form a figure-four. Extending both legs stretches the trapped leg away from the top player's centerline, preventing them from retracting the knee to rebuild base. This leg extension is the mechanical anchor of the whole position, since it robs the top player of the ability to square their hips or drive forward pressure. For the top player, the same figure-four is what pins their leg and forces every escape to first address the lock before anything else becomes possible.",
       "answer_line": "Triangle legs, stretch trapped leg",
       "distractors": {
@@ -917,7 +926,8 @@
         "trap": [
           "Release leg to reset lockdown"
         ]
-      }
+      },
+      "id": "3b3d8ac2"
     },
     {
       "question": "What is the whip-up motion and why is it the defining dynamic of the Vaporizer?",

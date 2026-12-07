@@ -56,7 +56,7 @@ description: "Defend against Gift Wrap Maintenance in BJJ. Learn to recognize co
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "When is the optimal moment to attempt arm recovery against Gift Wrap Maintenance?",
+      "name": "Gift Wrap, defending: when do you try to recover your arm?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The optimal moment is during the attacker's transition between control phases—specifically when they adjust their wrist grip, shift hooks, or initiate a submission threat. Each of these actions requires the attacker to momentarily reduce pressure on at least one control point, creating a window of reduced resistance. The worst time is when the attacker has just re-established full control after their own adjustment."
@@ -64,7 +64,7 @@ description: "Defend against Gift Wrap Maintenance in BJJ. Learn to recognize co
     },
     {
       "@type": "Question",
-      "name": "What should your free arm prioritize during Gift Wrap Maintenance defense?",
+      "name": "Gift Wrap bottom: what should your free arm do first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The free arm must prioritize neck defense above all other tasks. The rear naked choke is the most immediate finishing threat from Gift Wrap, and the trapped arm cannot help defend it. Keep the free hand positioned near your chin and jaw line, ready to grip-fight any choking arm that approaches your neck. Only repurpose the free arm for escape mechanics when you are certain no choke threat is imminent."
@@ -72,7 +72,7 @@ description: "Defend against Gift Wrap Maintenance in BJJ. Learn to recognize co
     },
     {
       "@type": "Question",
-      "name": "Why is hip positioning more important than arm strength for escaping Gift Wrap control?",
+      "name": "Gift Wrap escape: what do your hips give you that arm strength can't?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Hip positioning generates the torso angles and rotational mechanics needed for arm recovery, while arm strength alone cannot overcome the mechanical lock of a properly threaded arm trap. Shrimping creates the shoulder rotation angle that allows the trapped arm to withdraw along its entry path. Without hip movement, the arm must fight directly against the threading angle, which requires far more force than the defensive position allows."
@@ -80,7 +80,7 @@ description: "Defend against Gift Wrap Maintenance in BJJ. Learn to recognize co
     },
     {
       "@type": "Question",
-      "name": "They threaten a rear naked choke between Gift Wrap cycles: how does your escape plan change?",
+      "name": "Gift Wrap, rear naked choke threat: how does your escape plan change?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The choke threat actually creates an escape opportunity if managed correctly. When the attacker commits their free arm to the choke attempt, their overall positional control temporarily decreases because they are redirecting attention toward the finish. Defend the choke with your free arm first, then immediately exploit the reduced positional control to attempt arm recovery or hip escape before they re-establish full maintenance."
@@ -88,7 +88,7 @@ description: "Defend against Gift Wrap Maintenance in BJJ. Learn to recognize co
     },
     {
       "@type": "Question",
-      "name": "How do you prevent energy depletion while defending Gift Wrap Maintenance over extended periods?",
+      "name": "Gift Wrap bottom, held for a long time: how do you save energy?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Keep your trapped arm completely relaxed between escape attempts—constant pulling accomplishes nothing against a locked position and drains energy rapidly. Breathe steadily through your nose to prevent respiratory fatigue. Focus movement energy into short, precise escape attempts during identified windows rather than continuous struggling. Accept that Gift Wrap defense is a patience game where one well-timed attempt succeeds more often than twenty poorly-timed ones."

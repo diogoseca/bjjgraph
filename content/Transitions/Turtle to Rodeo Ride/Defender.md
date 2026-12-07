@@ -56,7 +56,7 @@ description: "How to defend and prevent the Transition to Rodeo Ride from turtle
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest recognition cue that signals a Rodeo Ride entry attempt?",
+      "name": "Turtle, defending: what is the earliest cue of a Rodeo Ride entry?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is feeling the opponent's pressure shift from bilateral (even across your back from directly behind) to unilateral (concentrated on one side). This shift happens before they secure any grips and indicates they are beginning the angle change. The second earliest cue is feeling a hand threading between your elbow and knee toward your near arm. Recognizing these early signals gives you the maximum defensive window to prevent the entry."
@@ -64,7 +64,7 @@ description: "How to defend and prevent the Transition to Rodeo Ride from turtle
     },
     {
       "@type": "Question",
-      "name": "Why is the mid-transition moment the best timing for defensive escape attempts?",
+      "name": "Turtle to Rodeo Ride, defending: why escape mid-transition?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "During mid-transition, the opponent has partially committed their weight to the angle change but has not yet established the full control configuration (loaded hip, near-arm control, posted leg). Their weight is shifting between positions, their grips may be in transition, and their base is less stable than either standard turtle top or completed Rodeo Ride. Escaping during this window catches them in their most vulnerable state. Before the transition, they have stable turtle top control; after, they have stable Rodeo Ride control. The middle is where instability lives."
@@ -72,7 +72,7 @@ description: "How to defend and prevent the Transition to Rodeo Ride from turtle
     },
     {
       "@type": "Question",
-      "name": "If Rodeo Ride is fully established, what should your primary defensive focus be?",
+      "name": "Rodeo Ride, defending: once it's fully set, what is your main focus?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Once Rodeo Ride is fully established, your primary focus must shift from preventing the position to preventing back exposure and hook insertion. The opponent will use Rodeo Ride as a launching pad for back takes, so defend the hooks above all else. Fight grips targeting your hips and legs, maintain your elbow-to-knee shell to prevent arm-based back take setups, and look for moments during the opponent's attack attempts to execute escape sequences. Accept that you are in a bad position and focus on incremental improvement rather than gambling on low-percentage explosive escapes."
@@ -80,7 +80,7 @@ description: "How to defend and prevent the Transition to Rodeo Ride from turtle
     },
     {
       "@type": "Question",
-      "name": "Why is rolling toward the opponent's posted leg more effective than rolling away from it?",
+      "name": "Rodeo Ride, defending: why roll toward their posted leg, not away?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The opponent's posted leg is their primary base point—it is what keeps them stable during Rodeo Ride. Rolling toward it forces them to either lift the posted leg to follow you (destroying their own base) or let you roll past it (creating separation and escape opportunity). Rolling away from the posted leg takes you into the direction where the opponent's loaded hip and upper body pressure are strongest, essentially helping them maintain control. The posted leg side is the structural weakness in their position."

@@ -56,7 +56,7 @@ description: "Learn to prevent knee shield recovery from flattened half guard as
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Earliest tactile cue that they are about to recover knee shield from flattened half?",
+      "name": "Flattened Half, top: what first shows they will recover knee shield?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The first cue is typically the opponent fighting to establish or strengthen their underhook on your far side. You will feel increased hand activity and arm movement under your armpit as they try to swim their arm through. This underhook attempt precedes the hip escape sequence and is the clearest early warning that a systematic recovery is beginning rather than a random panic movement."
@@ -64,7 +64,7 @@ description: "Learn to prevent knee shield recovery from flattened half guard as
     },
     {
       "@type": "Question",
-      "name": "You feel the bottom player start to hip escape: how do you adjust your pressure?",
+      "name": "Flattened Half, top, they start to hip escape: how do you adjust?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately follow their hip movement with your own hips, driving forward to close any space they create. Shift your weight diagonally toward their trapped leg side, the direction they are escaping toward. Simultaneously increase crossface pressure to limit their head and shoulder mobility. The critical principle is being proactive rather than reactive: follow their hips in real-time rather than waiting for them to create space and then trying to reclaim it."
@@ -72,7 +72,7 @@ description: "Learn to prevent knee shield recovery from flattened half guard as
     },
     {
       "@type": "Question",
-      "name": "When is the optimal moment to attempt a knee slice during your opponent's knee shield recovery?",
+      "name": "Knee Slice vs knee shield recovery: when is the best moment to go?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The best moment is when the opponent has created partial space for their knee shield but has not yet established the frame across your body. At this point, they have committed to the lateral hip escape movement and their leg hook is often slightly loosened in preparation for driving the knee across. Drive your knee slice through the newly created gap while they are in mid-transition between hip escape and shield insertion, when they cannot simultaneously complete the shield and defend the slice."
@@ -80,7 +80,7 @@ description: "Learn to prevent knee shield recovery from flattened half guard as
     },
     {
       "@type": "Question",
-      "name": "They keep recovering knee shield despite your pressure: what systematic fix breaks the cycle?",
+      "name": "Knee shield keeps coming back: what fix stops their recovery?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Address the root cause rather than fighting each individual recovery. If they keep recovering, you are likely allowing too much underhook control or creating space during your own grip adjustments. Establish a whizzer or arm control on their underhook side to eliminate the structural foundation of their recovery. Without the underhook, their hip escapes lack the support needed to generate meaningful space. Combine this with hip-to-hip pressure driving directly into their recovering knee to collapse the shield before it establishes."
@@ -88,7 +88,7 @@ description: "Learn to prevent knee shield recovery from flattened half guard as
     },
     {
       "@type": "Question",
-      "name": "What is the risk of maintaining purely static pressure when your opponent is attempting recovery?",
+      "name": "Flattened Half, top: what is the risk of static pressure alone?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Static pressure, while initially effective, becomes predictable and allows the opponent to time their micro-escapes with your breathing cycle and natural weight shifts. They systematically chip away at your control through incremental gains that compound over time. Dynamic pressure that includes small weight shifts, crossface angle changes, and proactive passing threats keeps the opponent guessing about the timing and direction of your pressure, disrupting their systematic recovery pattern and forcing reactive rather than planned movements."

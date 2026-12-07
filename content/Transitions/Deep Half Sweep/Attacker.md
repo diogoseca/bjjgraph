@@ -74,7 +74,7 @@ description: "Execute the Deep Half Sweep from deep half guard bottom. Step-by-s
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "They crossface heavily as you set deep half — how do you use that pressure for the sweep?",
+      "name": "Deep Half, they crossface hard: how do you use that pressure?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Heavy crossface pressure means the opponent is committing their weight forward, which is exactly what loads the Deep Half Sweep. Rather than fighting the crossface, maintain your underhook and use their forward pressure as fuel for your hip elevation. Their weight commitment forward means they have less ability to sprawl back when you drive your hips up. Time your elevation for the moment their pressure peaks."
@@ -82,7 +82,7 @@ description: "Execute the Deep Half Sweep from deep half guard bottom. Step-by-s
     },
     {
       "@type": "Question",
-      "name": "What foot adjustment must happen before the hip elevation of the deep half sweep?",
+      "name": "Deep Half Sweep: what foot adjustment comes before the hip elevation?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "You must walk your feet in small steps toward the opponent's head to create an acute angle between your body and theirs. This angle redirects your hip elevation force from straight upward to forward-and-over, making the sweep dramatically more effective. Without this angle adjustment, the opponent can simply post their hands or sprawl to resist a straight upward elevation. Three to four small steps typically create sufficient angle."
@@ -90,7 +90,7 @@ description: "Execute the Deep Half Sweep from deep half guard bottom. Step-by-s
     },
     {
       "@type": "Question",
-      "name": "What grip modifications are required for executing this sweep in no-gi versus gi?",
+      "name": "Deep Half Sweep: what grip changes do you make for no-gi versus gi?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "In no-gi, the underhook must be deeper with the arm wrapped further around the thigh, often using a gable grip or butterfly grip behind the knee for maximum security since there is no friction from the gi. The free hand uses wrist control or a frame against the hip instead of lapel or belt grips. In gi, you can supplement with a belt grip on the free hand for additional pulling power and pant grip on the near leg for better control."
@@ -98,7 +98,7 @@ description: "Execute the Deep Half Sweep from deep half guard bottom. Step-by-s
     },
     {
       "@type": "Question",
-      "name": "They sprawl their hips back against your deep half elevation — what is your chain attack?",
+      "name": "Deep Half Sweep, they sprawl their hips back: what do you chain to?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When the opponent sprawls back, immediately transition to either the rolling variation by continuing underneath them toward the far side to take the back, or switch to X-Guard or Single Leg X-Guard by hooking their retreating legs with your feet. The sprawl removes their weight from your shoulders but creates space underneath that you can exploit by following their retreating legs with leg hooks rather than trying to force the original sweep path."
@@ -106,7 +106,7 @@ description: "Execute the Deep Half Sweep from deep half guard bottom. Step-by-s
     },
     {
       "@type": "Question",
-      "name": "What determines whether the Deep Half Sweep will finish in side control versus mount?",
+      "name": "Deep Half Sweep: what sets apart a side control finish from mount?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The angle you create before elevation and the direction of your drive determine the finish position. A more perpendicular angle with a drive across the opponent's body typically finishes in side control. Driving more directly over the opponent's centerline while maintaining the underhook can finish in mount. Side control is the higher-percentage finish because it requires less precision during the scramble phase of the sweep completion."
@@ -114,7 +114,7 @@ description: "Execute the Deep Half Sweep from deep half guard bottom. Step-by-s
     },
     {
       "@type": "Question",
-      "name": "How does the force direction of the deep half sweep differ from the waiter sweep?",
+      "name": "Deep Half Sweep versus Waiter Sweep: how does the force differ?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The Deep Half Sweep generates force through hip elevation directed forward and over the opponent, using the shoulder wedge as a fulcrum. The force vector is primarily upward then forward. The Waiter Sweep generates force by elevating the opponent's far leg with the free hand while using hip movement to off-balance them laterally. The Waiter Sweep force is more rotational while the Deep Half Sweep is more linear and direct."

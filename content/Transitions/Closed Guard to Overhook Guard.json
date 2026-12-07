@@ -244,7 +244,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the optimal timing window for threading the overhook during a closed guard exchange?",
+        "question": "Closed Guard to overhook: when do you thread the overhook?",
         "answer": "The optimal window occurs immediately after breaking the opponent's posture when their arm commits forward to post or establish a grip. This is typically a 1-2 second window where their arm is extended and weight-bearing, making it structurally difficult to retract quickly. Threading the overhook while they are already committed forward ensures you capture the arm deep before they can pull back to their hips.",
         "answer_line": "The instant arm posts forward",
         "distractors": {
@@ -255,10 +255,11 @@
           "trap": [
             "Only once their arm is tucked"
           ]
-        }
+        },
+        "id": "f4c320c6"
       },
       {
-        "question": "How deep must the overhook be from closed guard, and how do you check it?",
+        "question": "Overhook Guard: how do you check the overhook is deep enough?",
         "answer": "Your hand must reach behind the opponent's shoulder blade to grip their lat muscle or the far side of their back. The overhook should sit in the crook of your elbow, not on your forearm. To verify depth, test by pulling your elbow toward your hip - if you can rotate their shoulder forward and down, the grip is deep enough. If they can straighten their arm and slide it free, the grip is too shallow and must be re-established before attempting attacks.",
         "answer_line": "Grips lat, rotates their shoulder",
         "distractors": {
@@ -269,10 +270,11 @@
           "trap": [
             "Attack now, fix grip later"
           ]
-        }
+        },
+        "id": "23fec9a3"
       },
       {
-        "question": "They keep elbows pinned tight, denying the overhook from closed guard: how do you open it?",
+        "question": "Closed Guard, they pin elbows tight: how do you open the overhook?",
         "answer": "Use a strong collar pull with both hands to snap their posture down aggressively. As they fall forward, at least one arm must extend to prevent face-planting into your chest. Alternatively, attack the opposite arm with a wrist drag or kimura grip to force a reaction on the overhook side. You can also push their elbow outward with your palm from inside the guard, or threaten a hip bump sweep that forces them to post a hand, exposing the arm for the overhook.",
         "answer_line": "Snap posture with collar pull",
         "distractors": {
@@ -283,10 +285,11 @@
           "trap": [
             "Release guard to reset grips"
           ]
-        }
+        },
+        "id": "cf31fd33"
       },
       {
-        "question": "Why control their free arm in overhook guard, and what happens if you skip it?",
+        "question": "Overhook Guard: what can their free arm do if you skip controlling it?",
         "answer": "Without secondary control, the opponent's free arm can post on the mat to defend sweeps, frame against your chest to create distance and recover posture, or establish a crossface that flattens your angle and neutralizes the overhook's leverage advantage. The free arm is essentially their remaining defensive tool - controlling it with collar, sleeve, or wrist grip completes the control system and makes your sweeps and submissions significantly higher percentage.",
         "answer_line": "Else free arm frames or posts",
         "distractors": {
@@ -297,10 +300,11 @@
           "trap": [
             "Skip it, rush the sweep now"
           ]
-        }
+        },
+        "id": "a92d1234"
       },
       {
-        "question": "After getting the overhook, which way do your hips move and why does that angle matter?",
+        "question": "Overhook Guard, you have the overhook: what angle do your hips take?",
         "answer": "Hip escape toward the overhook side to create a 30-45 degree angle. This angle is critical because it places the opponent's trapped shoulder further from their center of gravity, amplifying the rotational leverage of every sweep attempt. From a flat, square position the overhook provides only pulling control. With the angle, it creates rotational force that can roll them over the trapped shoulder. The angle also improves triangle and omoplata entries by pre-positioning your hips for leg attacks.",
         "answer_line": "Angle 30-45° toward the overhook",
         "distractors": {
@@ -311,10 +315,11 @@
           "trap": [
             "Full 90° angle for max torque"
           ]
-        }
+        },
+        "id": "e4f88144"
       },
       {
-        "question": "You have the overhook and they drive forward to stack you: how do you use that pressure?",
+        "question": "Overhook Guard, they drive forward to stack you: what do you do?",
         "answer": "Their forward drive is energy you redirect rather than resist. Pivot your hips further toward the overhook side and shoot your outside leg over their shoulder for a triangle, or swing it across their back for an omoplata. Their stacking momentum actually assists your hip rotation into these submissions. Alternatively, if you maintain the overhook and frame their opposite shoulder, their stacking pressure loads your hips for an overhook sweep by creating the weight commitment you need to roll them.",
         "answer_line": "Redirect into triangle or omoplata",
         "distractors": {
@@ -325,10 +330,11 @@
           "trap": [
             "Push back to match their pressure"
           ]
-        }
+        },
+        "id": "3e9b807e"
       },
       {
-        "question": "They spiral their arm free of your overhook: what is your immediate recovery plan?",
+        "question": "Overhook Guard, they spiral their arm free: what do you do right away?",
         "answer": "Do not chase the lost overhook from a flat position. Instead, immediately secure alternative grips - collar and sleeve, wrist control, or head control. If they stripped the overhook by posturing up, use their elevated posture to attack with a hip bump sweep. If they stripped it by standing, transition to feet-on-hips open guard and establish De La Riva or collar-sleeve guard. The key principle is converting to your next-best offensive position rather than attempting to re-establish the same grip from a now-disadvantaged position.",
         "answer_line": "Grab new grips, don't chase it",
         "distractors": {
@@ -339,10 +345,11 @@
           "trap": [
             "Chase the arm from flat position"
           ]
-        }
+        },
+        "id": "09d7d42e"
       },
       {
-        "question": "How does establishing the overhook guard create a chain of dilemmas for the top player?",
+        "question": "Overhook Guard: what happens to each defense the top player tries?",
         "answer": "Once the overhook is established with secondary control, every defensive response opens a different attack. If they pull their arm back to escape the overhook, the space created opens triangle and omoplata entries. If they post their free hand to stabilize their base, they become vulnerable to the overhook sweep. If they drive forward to stack, their momentum feeds your hip rotation for submissions. If they stay passive, you methodically improve angle and attack. This interlocking threat matrix means there is no single correct defense that solves all problems simultaneously.",
         "answer_line": "Every defense opens new attack",
         "distractors": {
@@ -353,7 +360,8 @@
           "trap": [
             "Wait passively, they'll mess up"
           ]
-        }
+        },
+        "id": "65bb57f6"
       }
     ],
     "safety_considerations": "This transition involves capturing and controlling the opponent's arm through an overhook grip. While generally low-risk compared to joint locks, be aware that aggressive overhook control combined with hip rotation can create shoulder pressure on the trapped arm. Release overhook pressure immediately if your partner indicates discomfort or taps. During drilling, establish the overhook smoothly without jerking the arm into position. Avoid excessive rotational force on the shoulder when combining overhook control with sweep attempts at full speed.",

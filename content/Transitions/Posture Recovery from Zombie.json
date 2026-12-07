@@ -202,7 +202,7 @@
     ],
     "flashcards": [
       {
-        "question": "Posture Recovery from Zombie (top): What should block their hand-clearing path early?",
+        "question": "Zombie top: what should block their hand-clearing path early?",
         "answer": "Keep a useful forearm between the bodies so the free hand cannot easily lift yours outside into New York.",
         "answer_line": "Inside forearm before knee hug shuts",
         "distractors": {
@@ -213,10 +213,11 @@
           "trap": [
             "Elbow compact, wrist reaches past it"
           ]
-        }
+        },
+        "id": "fef0ce1a"
       },
       {
-        "question": "Posture Recovery from Zombie (top): How should the hand return to the inside?",
+        "question": "Zombie, top, posture recovery: how does the hand return to the inside?",
         "answer": "Recover hand and elbow together through available space, rather than leaving the wrist exposed outside a fixed elbow.",
         "answer_line": "Hand and elbow move inward together",
         "distractors": {
@@ -227,10 +228,11 @@
           "trap": [
             "Chest up first; leg guides arm"
           ]
-        }
+        },
+        "id": "68780162"
       },
       {
-        "question": "Posture Recovery from Zombie (top): What should you do if the shoulder is already locked?",
+        "question": "Zombie, top, shoulder already locked: what do you do?",
         "answer": "Early pummel defense requires free movement; when a shoulder lock is loaded, signal and obtain release before trying to posture.",
         "answer_line": "Tap; obtain release of the arm trap",
         "distractors": {
@@ -241,10 +243,11 @@
           "trap": [
             "Tap while still pulling the held arm"
           ]
-        }
+        },
+        "id": "71d6f442"
       },
       {
-        "question": "Posture Recovery from Zombie (top): Where should the high-leg connection loosen?",
+        "question": "Zombie top: where should the high-leg connection loosen?",
         "answer": "Open space at the high-leg connection while keeping head and arm aligned, then recover posture through the slack.",
         "answer_line": "At hip and thigh before chest rises",
         "distractors": {
@@ -255,10 +258,11 @@
           "trap": [
             "Only free ankle; high thigh holds"
           ]
-        }
+        },
+        "id": "498f10cf"
       },
       {
-        "question": "Posture Recovery from Zombie (top): When should you withdraw a captured shoulder?",
+        "question": "Zombie top: when should you withdraw a captured shoulder?",
         "answer": "Use the slack to retrieve shoulder and elbow before lifting upright, rather than dragging an arm through the enclosure.",
         "answer_line": "High leg opens; arm can move freely",
         "distractors": {
@@ -269,10 +273,11 @@
           "trap": [
             "Hand clear; shoulder in knee hug"
           ]
-        }
+        },
+        "id": "90e5fdc0"
       },
       {
-        "question": "Zombie posture recovery (top): Chest up, their knees still inside: what have you regained?",
+        "question": "Zombie top, chest up, their knees inside: what have you regained?",
         "answer": "With the upper-body enclosure cleared, you can face the guard from a stable posture; the remaining legs still need assessment.",
         "answer_line": "Stable posture facing their guard",
         "distractors": {
@@ -283,10 +288,11 @@
           "trap": [
             "Pass complete; only chest grip left"
           ]
-        }
+        },
+        "id": "c8eba5ff"
       },
       {
-        "question": "Posture Recovery from Zombie (top): Which opponent action is this posture recovery countering?",
+        "question": "Zombie, top, posture recovery: which of their actions does it counter?",
         "answer": "Zombie attempts to clear the hand outside and isolate the arm under the knee hug; it is not a calf lockdown.",
         "answer_line": "Hand pummel from Mission Control",
         "distractors": {
@@ -297,10 +303,11 @@
           "trap": [
             "Shin enters chin after neck clears"
           ]
-        }
+        },
+        "id": "52eff1ee"
       },
       {
-        "question": "Posture Recovery from Zombie (top): What decides whether half guard remains afterward?",
+        "question": "Zombie top, posture recovered: what decides if half guard remains?",
         "answer": "The arm pummel does not determine the lower-body destination. Check the legs after recovering posture.",
         "answer_line": "One of your legs is actually trapped",
         "distractors": {
@@ -311,7 +318,8 @@
           "trap": [
             "High ankle drops below shoulder"
           ]
-        }
+        },
+        "id": "bb92ad60"
       }
     ],
     "safety_considerations": "Move through available space with a stable base. Stop and release any trapped neck, shoulder or knee before changing direction; do not force a roll or stack to preserve the route.",
@@ -421,7 +429,7 @@
     ],
     "flashcards": [
       {
-        "question": "Posture Recovery from Zombie (bottom): What must your high leg do while the free hand pummels?",
+        "question": "Zombie, bottom, free hand pummeling: what does your high leg do?",
         "answer": "The high Mission Control connection supports the pummel; letting posture escape removes the base for arm isolation.",
         "answer_line": "Hold posture low with knee supported",
         "distractors": {
@@ -432,10 +440,11 @@
           "trap": [
             "Free leg grip so both hands pummel"
           ]
-        }
+        },
+        "id": "bd2772d4"
       },
       {
-        "question": "Posture Recovery from Zombie (bottom): In the hand-first pummel, where is the opening?",
+        "question": "Zombie, bottom: in the hand-first pummel, where is the opening?",
         "answer": "The demonstrated option attacks beneath the hand rather than forcing the strongly clamped elbow open.",
         "answer_line": "Beneath hand, away from elbow clamp",
         "distractors": {
@@ -446,10 +455,11 @@
           "trap": [
             "Hook wrist from its outer side"
           ]
-        }
+        },
+        "id": "24d6b6bd"
       },
       {
-        "question": "Posture Recovery from Zombie (bottom): What should you move to clear the inside frame?",
+        "question": "Zombie, bottom: what should you move to clear the inside frame?",
         "answer": "Guide the whole wrist-and-forearm line toward the mat instead of pulling individual fingers or forcing a fixed elbow.",
         "answer_line": "Guide wrist and forearm through gap",
         "distractors": {
@@ -460,10 +470,11 @@
           "trap": [
             "Wrist inward to your chest center"
           ]
-        }
+        },
+        "id": "1a17adc0"
       },
       {
-        "question": "Posture Recovery from Zombie (bottom): What closes the gap after their hand reaches the mat?",
+        "question": "Zombie, bottom: what closes the gap after their hand reaches the mat?",
         "answer": "Follow the hand clearance by wrapping the isolated arm and hugging the supported knee so the hand cannot simply return inside.",
         "answer_line": "Covering the arm with the knee hug",
         "distractors": {
@@ -474,10 +485,11 @@
           "trap": [
             "Wrist held out; elbow left uncovered"
           ]
-        }
+        },
+        "id": "3c6db97e"
       },
       {
-        "question": "Posture Recovery from Zombie (bottom): If their posture escapes completely, what should you recover?",
+        "question": "Zombie, bottom, their posture fully escapes: what do you recover?",
         "answer": "When the upper-body connection is lost, release the failing high leg and recover ordinary guard behind the frame.",
         "answer_line": "Inside shoulder frame and knee room",
         "distractors": {
@@ -488,7 +500,8 @@
           "trap": [
             "Regrip high leg before near knee in"
           ]
-        }
+        },
+        "id": "8f19bb3e"
       }
     ],
     "training_progressions": [

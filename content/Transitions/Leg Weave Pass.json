@@ -218,7 +218,7 @@
         }
       },
       {
-        "question": "Leg Weave Pass (top): What makes the weaving arm vulnerable to a kimura?",
+        "question": "Leg Weave Pass, top: what leaves the weaving arm open to a kimura?",
         "answer": "Avoid leaving the weaving arm extended where the bottom player can sit up into a kimura.",
         "answer_line": "Long reach exposing wrist and elbow",
         "distractors": {
@@ -229,10 +229,11 @@
           "trap": [
             "Elbow bent at ribs, wrist protected"
           ]
-        }
+        },
+        "id": "eb60537d"
       },
       {
-        "question": "Leg Weave Pass (top): How do you retain balance while circling the leg frame?",
+        "question": "Leg Weave Pass, top: how do you keep balance while circling the leg?",
         "answer": "Move the hips and feet without collapsing all weight over the woven arm.",
         "answer_line": "Move hips/feet on an outside base",
         "distractors": {
@@ -243,10 +244,11 @@
           "trap": [
             "Knees stay back, shoulders circle"
           ]
-        }
+        },
+        "id": "e8de60d8"
       },
       {
-        "question": "Leg Weave Pass (top): Which remaining leg connection blocks completion?",
+        "question": "Leg Weave Pass, top: which leg connection still blocks the finish?",
         "answer": "Remove the remaining foot or half-guard hook before establishing side control.",
         "answer_line": "Foot or half-guard hook holds leg",
         "distractors": {
@@ -257,10 +259,11 @@
           "trap": [
             "Knees folded away, lower leg free"
           ]
-        }
+        },
+        "id": "a13b148a"
       },
       {
-        "question": "Leg Weave Pass (top): The bottom player turns and inserts a frame. What is useful?",
+        "question": "Leg Weave Pass, top, they turn and insert a frame: what do you do?",
         "answer": "If the bottom player turns or inserts a frame, keep control of distance and reset the pass rather than forcing a fixed angle.",
         "answer_line": "Track hips; reset angle and distance",
         "distractors": {
@@ -271,10 +274,11 @@
           "trap": [
             "Reach neck, release all hip control"
           ]
-        }
+        },
+        "id": "503e23e3"
       },
       {
-        "question": "Leg Weave Pass (top): Which starting guard presents the relevant leg frame?",
+        "question": "Leg Weave Pass, top: which starting guard shows the leg frame?",
         "answer": "The top passer begins in Half Guard, facing a knee shield or linked leg frame.",
         "answer_line": "Top half guard facing a knee shield",
         "distractors": {
@@ -285,7 +289,8 @@
           "trap": [
             "Bottom half guard, knee framing them"
           ]
-        }
+        },
+        "id": "d568585a"
       },
       {
         "question": "Leg Weave Pass (top): Why is a crossface alone not this pass?",
@@ -302,7 +307,7 @@
         }
       },
       {
-        "question": "Leg Weave Pass (top): Your foot is fixed in the last hook. What precedes circling harder?",
+        "question": "Leg Weave Pass, your foot caught in the last hook: what comes first?",
         "answer": "Move through available space with a stable base. Stop and release any trapped neck, shoulder or knee before changing direction; do not force a roll or stack to preserve the route.",
         "answer_line": "Free restraint before turning leg",
         "distractors": {
@@ -313,10 +318,11 @@
           "trap": [
             "Drop weave, turn caught leg outward"
           ]
-        }
+        },
+        "id": "cf261de7"
       },
       {
-        "question": "Leg Weave Pass (top): What should an entry drill verify before circling?",
+        "question": "Leg Weave Pass, top: what do you check in the entry before circling?",
         "answer": "Pause with the arm correctly threaded and the feet supporting balance before beginning the pass movement.",
         "answer_line": "Arm joins knees with supported base",
         "distractors": {
@@ -327,10 +333,11 @@
           "trap": [
             "Chest pressure, weaving arm outside"
           ]
-        }
+        },
+        "id": "ff31d2bf"
       },
       {
-        "question": "Leg Weave Pass (top): After clearing the legs, what replaces the folded-knee control?",
+        "question": "Leg Weave Pass: after clearing the legs, what replaces knee control?",
         "answer": "Once the knee line and last hook clear, transfer to supported shoulder and hip control for side control.",
         "answer_line": "Head-and-hip control in the side pin",
         "distractors": {
@@ -341,7 +348,8 @@
           "trap": [
             "Hip block, chest off shoulder line"
           ]
-        }
+        },
+        "id": "b3f900e5"
       }
     ],
     "safety_considerations": "Move through available space with a stable base. Stop and release any trapped neck, shoulder or knee before changing direction; do not force a roll or stack to preserve the route.",

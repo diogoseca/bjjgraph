@@ -56,7 +56,7 @@ description: "Defend against the Re-pull Half Guard from Dogfight. Learn to capi
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Earliest cue that the bottom player is about to re-pull half guard from dogfight?",
+      "name": "Dogfight, they re-pull half guard: what is the earliest cue you see?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is the decrease in forward driving pressure through their underhook combined with their outside hand posting behind their hip on the mat. This posting hand is the setup for a controlled descent and appears before the knee shield insertion or any downward movement. Recognizing this cue gives you the maximum time to react with forward pressure before the re-pull mechanics are initiated. Secondary cues include their head dropping below your head level and their body weight shifting rearward."
@@ -64,7 +64,7 @@ description: "Defend against the Re-pull Half Guard from Dogfight. Learn to capi
     },
     {
       "@type": "Question",
-      "name": "Why is the transitional moment during the re-pull your best opportunity to advance position?",
+      "name": "Dogfight re-pull: why is the transition your best moment to advance?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "During the descent from kneeling to supine, the bottom player is between two organized positions. They have abandoned the structural integrity of the dogfight kneeling posture but have not yet established the frames and distance management of organized half guard. Their leg entanglement naturally loosens as their body configuration changes, their hands are occupied with posting and frame insertion rather than defending grips, and their attention is divided between controlling the descent and establishing the new position. This two to three second window represents the most vulnerable phase where immediate pressure can prevent frame establishment."
@@ -72,7 +72,7 @@ description: "Defend against the Re-pull Half Guard from Dogfight. Learn to capi
     },
     {
       "@type": "Question",
-      "name": "They re-pull half guard and insert the knee shield before you close the gap: what now?",
+      "name": "Dogfight, they re-pull half guard with a knee shield in: what now?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately apply shoulder pressure into the knee shield while maintaining crossface control to prevent them from angling to their side. From this position, begin working to strip the knee shield by swimming your arm inside their shin frame and pushing their knee toward the mat. Alternatively, use a knee slice angle to bypass the shield by stepping your trapped leg over and cutting your knee through the gap between their knee shield and their bottom leg. Do not back away from the shield—maintain constant forward pressure while systematically dismantling it."

@@ -830,7 +830,7 @@
     ],
     "flashcards": [
       {
-        "question": "As the standing bottom player, what stance and weight split stay stable yet mobile?",
+        "question": "Standing Guard, bottom: what weight split keeps you stable and mobile?",
         "answer": "Maintain weight on the balls of your feet with knees bent in an athletic stance, hips slightly back, and approximately 60% of weight on your rear foot for stability while keeping the front foot light for quick movement. Your stance width should be roughly shoulder-width, allowing lateral movement in either direction. This distribution enables quick level changes for guard pulls, lateral circling to avoid pressure, and immediate sprawling if opponent shoots for takedowns.",
         "answer_line": "60% rear foot, front foot light",
         "distractors": {
@@ -841,10 +841,11 @@
           "trap": [
             "Lock knees straight for stability"
           ]
-        }
+        },
+        "id": "68886ff6"
       },
       {
-        "question": "Standing, they grip your collar and drive forward - how do you hold position without retreating?",
+        "question": "Standing, they grip your collar and drive: how do you hold position?",
         "answer": "Address the grip immediately using two-on-one grip breaking while creating an angle through lateral footwork rather than backing straight up. Frame against their shoulder with your free hand to create space while working the grip break. If the grip solidifies, use their forward pressure against them by timing a guard pull or collar drag that capitalizes on their committed weight. Never fight grip strength with grip strength alone - use angles, timing, and technique to neutralize their control.",
         "answer_line": "Break grip, angle off laterally",
         "distractors": {
@@ -855,7 +856,8 @@
           "trap": [
             "Stiff-arm and brace straight back"
           ]
-        }
+        },
+        "id": "80f298a0"
       },
       {
         "question": "Which grips should you establish before pulling guard from standing?",
@@ -872,7 +874,7 @@
         }
       },
       {
-        "question": "How do you defend against a snap-down attempt while maintaining your offensive threat potential?",
+        "question": "Standing Guard, bottom: how do you defend a snap-down?",
         "answer": "Keep your chin tucked with a strong neck posture and elbows tight to your body, creating a defensive frame that makes the snap-down difficult. When you feel the pull downward, immediately circle laterally rather than fighting straight back up, which breaks their pulling angle. Counter-attack opportunities include collar drags when they overextend, arm drags to expose their back, or timing a guard pull as they commit to the snap-down. The key is maintaining your posture while making them pay for failed offensive attempts.",
         "answer_line": "Chin tucked, circle off the pull",
         "distractors": {
@@ -883,10 +885,11 @@
           "trap": [
             "Drop head down to resist pull"
           ]
-        }
+        },
+        "id": "0f47f07e"
       },
       {
-        "question": "Your standing opponent stays defensive and refuses to engage - what should you do?",
+        "question": "Standing, they stay defensive and won't engage: what do you do?",
         "answer": "Use the space to establish your preferred grips without opposition, then initiate engagement on your terms. Options include controlled sitting to seated guard to force them to engage with your guard game, closing distance with confident forward pressure while threatening collar drags or snap-downs, or using ankle pick or single leg entries when they remain stationary. The passive opponent gives you time to set up your ideal grip configuration and choose your moment to transition - don't waste this advantage by also being passive.",
         "answer_line": "Use space, set grips, engage first",
         "distractors": {
@@ -897,10 +900,11 @@
           "trap": [
             "Dive on a leg from way outside"
           ]
-        }
+        },
+        "id": "1ea6439b"
       },
       {
-        "question": "How do you recover when you get off-balanced during a standing exchange?",
+        "question": "Standing Guard, bottom, you get off-balanced: how do you recover?",
         "answer": "If pushed or pulled off-balance, immediately lower your level by bending your knees deeper rather than stiffening up, which makes recovery easier. Use circular footwork to reestablish base while maintaining at least one grip connection to prevent complete disengagement. If recovery to standing is not possible, transition immediately to a guard pull rather than fighting to regain standing from a compromised position. The worst response is stiffening and trying to muscle back to upright posture, which exposes you to further attacks.",
         "answer_line": "Bend knees deeper, circle footwork",
         "distractors": {
@@ -911,10 +915,11 @@
           "trap": [
             "Lock legs straight to brace"
           ]
-        }
+        },
+        "id": "79ee440c"
       },
       {
-        "question": "How do you manage energy in a long standing exchange while keeping defensive pressure?",
+        "question": "Standing Guard, bottom, long exchange: how do you manage your energy?",
         "answer": "Use efficient technique rather than strength for grip fighting - circular grip breaks require less energy than pulling matches. Maintain a relaxed but ready athletic stance rather than tensing constantly. Make opponent work by forcing them to pursue you with lateral movement rather than absorbing their pressure statically. When engaging offensively, use committed explosive attempts with full technique rather than half-efforts that waste energy. If the standing engagement extends, prioritize pulling guard to your strongest position rather than depleting energy in an unfavorable exchange.",
         "answer_line": "Efficient technique over strength",
         "distractors": {
@@ -925,10 +930,11 @@
           "trap": [
             "Grind grip strength the whole match"
           ]
-        }
+        },
+        "id": "4dbbe53c"
       },
       {
-        "question": "Your guard pull fails and you land seated with them already passing - how do you recover?",
+        "question": "Failed guard pull, seated while they pass: how do you recover?",
         "answer": "Immediately establish frames with both hands on their shoulders or collar to create distance while getting your feet between you and your opponent. Hip escape to create angle and prevent them from establishing a passing lane. If they're already past your initial frames, transition to retention tactics like shrimping, inverting, or establishing knee shield. The critical error is fighting to complete the original guard pull from a compromised position - accept the situation and transition to guard recovery rather than insisting on your planned guard type.",
         "answer_line": "Frame up, hip escape, retention",
         "distractors": {
@@ -939,7 +945,8 @@
           "trap": [
             "Turtle up and expose your back"
           ]
-        }
+        },
+        "id": "9fb3247d"
       }
     ],
     "clips": [
@@ -956,7 +963,7 @@
   },
   "flashcards_position": [
     {
-      "question": "What configuration defines Standing Guard and distinguishes it from the initial Standing Position?",
+      "question": "Standing Guard: what sets it apart from the initial Standing Position?",
       "answer": "Standing Guard is the upright engagement in which both grapplers are on their feet with at least intermittent grip or frame contact, actively contesting hand position and managing the distance between them. Unlike the neutral Standing Position that precedes it, Standing Guard is defined by live grip fighting and a mutual decision point: whether to pull guard, shoot a takedown, or continue the standup exchange. Neither player has committed to a takedown entry or gone to the mat, so the configuration is symmetrical in structure even though each player's intentions differ. The defining feature is the tension between distance and connection, where both players simultaneously threaten to initiate while defending the other's initiation.",
       "answer_line": "Live grip fighting, mutual threat",
       "distractors": {
@@ -967,10 +974,11 @@
         "trap": [
           "Neither player defending anything"
         ]
-      }
+      },
+      "id": "0d55ad26"
     },
     {
-      "question": "Why is the engagement range the central control mechanic shared by both players in Standing Guard?",
+      "question": "Standing Guard: why is range the central control both players share?",
       "answer": "Range dictates which options are available to each grappler, so whoever controls distance controls the menu of techniques. At long range, grips are contested at the arms and neither player can shoot or snap effectively; at close range, body locks, snap-downs, and takedown entries become live for both sides. Both players therefore constantly negotiate the same distance dimension, one seeking the range that favors their game while denying the other theirs. Because the range is a shared variable rather than one player's possession, small footwork and grip adjustments by either grappler immediately shift the tactical balance for both.",
       "answer_line": "Range decides both players' options",
       "distractors": {
@@ -981,7 +989,8 @@
         "trap": [
           "Ignore distance, dive for grips"
         ]
-      }
+      },
+      "id": "1e8bf0c5"
     },
     {
       "question": "How does grip fighting function as the shared currency of Standing Guard for both players?",

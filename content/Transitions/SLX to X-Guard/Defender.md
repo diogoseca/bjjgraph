@@ -56,7 +56,7 @@ description: "Learn to defend and prevent the SLX to X-Guard transition from top
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest recognition cue that your opponent is attempting the SLX to X-Guard transition?",
+      "name": "SLX defending: what is the earliest cue they're going to X-Guard?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is when the bottom player's outside foot lifts off your hip and begins traveling downward rather than maintaining the hip frame. This foot removal is the critical first step in the threading sequence and simultaneously removes their primary distance management tool. When you feel this pressure release from your hip, immediately step your free leg backward and consider driving forward before they can complete the thread."
@@ -64,7 +64,7 @@ description: "Learn to defend and prevent the SLX to X-Guard transition from top
     },
     {
       "@type": "Question",
-      "name": "Why contain the bottom player in SLX rather than scramble while they transition to X-Guard?",
+      "name": "SLX to X-Guard: why contain them in SLX instead of scrambling?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Containing in SLX is strategically safer because SLX has fewer sweep angles and less overall sweeping power than full X-Guard. Your escape options from SLX remain consistent regardless of whether the bottom player is attempting a transition or not. Scrambling during the transition creates unpredictable movement where the bottom player can capitalize on your momentum shifts. Methodical containment followed by systematic SLX escape is the higher-percentage approach."
@@ -72,7 +72,7 @@ description: "Learn to defend and prevent the SLX to X-Guard transition from top
     },
     {
       "@type": "Question",
-      "name": "How should your weight distribution change when you detect the threading attempt beginning?",
+      "name": "SLX top, they start threading: how does your weight shift?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Shift more weight onto your free leg by stepping it backward and widening your base, while simultaneously driving your hips downward toward the trapped side to reduce the bottom player's elevation clearance. This weight shift makes your free leg harder to capture because it is both further away and more heavily loaded, while the downward hip pressure collapses the space the bottom player needs underneath your stance to complete the threading motion."
@@ -80,7 +80,7 @@ description: "Learn to defend and prevent the SLX to X-Guard transition from top
     },
     {
       "@type": "Question",
-      "name": "What passing opportunity opens when you successfully prevent the X-Guard transition?",
+      "name": "SLX defending, you stop the X-Guard thread: what pass opens up?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When the bottom player's threading attempt fails and their outside foot is displaced from either your hip or their intended hook position behind your free knee, a momentary window opens for headquarters passing or knee slice entries. Their guard structure is temporarily compromised because their outside leg is between positions without providing defensive function. Attack immediately with forward pressure and passing grips before they recover their SLX configuration and re-establish the hip frame."

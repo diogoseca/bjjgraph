@@ -193,7 +193,7 @@
     ],
     "flashcards": [
       {
-        "question": "Zombie defense: what should you preserve before the opponent finds the hand-clearing path?",
+        "question": "Zombie, top: what do you keep before they find the hand-clearing path?",
         "answer": "Keep a useful forearm between the bodies before the bottom player gains the hand-clearing path.",
         "answer_line": "An inside forearm frame",
         "distractors": {
@@ -204,10 +204,11 @@
           "trap": [
             "Straight arm reaching over the face"
           ]
-        }
+        },
+        "id": "3f295056"
       },
       {
-        "question": "Zombie defense: how should you move an arm when the opponent starts guiding its wrist?",
+        "question": "Zombie, they guide your wrist: how do you move your arm?",
         "answer": "Move the whole arm rather than leaving the wrist exposed while the elbow remains fixed.",
         "answer_line": "Move hand and elbow together",
         "distractors": {
@@ -218,10 +219,11 @@
           "trap": [
             "Post farther with shoulder trapped"
           ]
-        }
+        },
+        "id": "694098a5"
       },
       {
-        "question": "Zombie defense: what movement is the cue to recover your inside frame early?",
+        "question": "Zombie: what movement is your cue to recover your inside frame early?",
         "answer": "The free hand working under yours is the cue to recover inside position before the knee hug closes.",
         "answer_line": "Free hand pummeling underneath yours",
         "distractors": {
@@ -232,10 +234,11 @@
           "trap": [
             "High knee moving away, elbow inside"
           ]
-        }
+        },
+        "id": "8b57da5f"
       },
       {
-        "question": "Zombie defense: how should you recover the elbow when a gap is still available?",
+        "question": "Zombie, top: how do you recover your elbow while a gap is still open?",
         "answer": "Retract the elbow toward your ribs through available space, stopping if the shoulder is caught.",
         "answer_line": "Draw it to ribs with shoulder slack",
         "distractors": {
@@ -246,10 +249,11 @@
           "trap": [
             "Post farther past their hip"
           ]
-        }
+        },
+        "id": "ef8e978c"
       },
       {
-        "question": "Zombie defense: what must change before you raise the chest to rebuild posture?",
+        "question": "Zombie: what must happen before you raise your chest for posture?",
         "answer": "Raise the chest after freeing the arm and reducing the high-leg control.",
         "answer_line": "Free arm; loosen the high-leg hold",
         "distractors": {
@@ -260,10 +264,11 @@
           "trap": [
             "Pull head through a closed knee hug"
           ]
-        }
+        },
+        "id": "79197e25"
       },
       {
-        "question": "Zombie defense: why should you address the hand pummel before turning away to pass?",
+        "question": "Zombie: why address the hand pummel before turning away to pass?",
         "answer": "This exchange clears an upper-body frame. Recover available inside arm space rather than turning the torso against a wrist and shoulder that remain caught.",
         "answer_line": "Wrist moves; shoulder stays fixed",
         "distractors": {
@@ -274,10 +279,11 @@
           "trap": [
             "A straight arm replaces inside space"
           ]
-        }
+        },
+        "id": "62778f96"
       },
       {
-        "question": "Zombie defense: what is already limiting your posture as the pummel begins?",
+        "question": "Zombie, they start the pummel: what is already limiting your posture?",
         "answer": "The bottom player has broken posture and supports a high Mission Control leg.",
         "answer_line": "A hand-supported high guard leg",
         "distractors": {
@@ -288,10 +294,11 @@
           "trap": [
             "Knee shield with head beyond reach"
           ]
-        }
+        },
+        "id": "6e9b45e7"
       },
       {
-        "question": "Zombie defense: if your hand reaches the mat and their knee hug closes, what have they gained?",
+        "question": "Zombie, your hand hits the mat, knee hug closes: what do they gain?",
         "answer": "Zombie describes an action and its arm-clearing checkpoint. The high leg controls posture while the free arm works; a half-guard lockdown on an opposing leg is a different mechanism.",
         "answer_line": "New York arm isolation",
         "distractors": {
@@ -302,7 +309,8 @@
           "trap": [
             "An open Mission Control arm frame"
           ]
-        }
+        },
+        "id": "2f494ee4"
       }
     ],
     "clips": [
@@ -495,7 +503,7 @@
     ],
     "flashcards": [
       {
-        "question": "Zombie entry: what must your first leg-and-hand connection continue doing during the pummel?",
+        "question": "Zombie pummel: what must your first leg-and-hand link keep doing?",
         "answer": "Maintain posture control while freeing the other arm for the pummel.",
         "answer_line": "Keep head and shoulders close",
         "distractors": {
@@ -506,10 +514,11 @@
           "trap": [
             "Pull head with both hands, leg drops"
           ]
-        }
+        },
+        "id": "6845311e"
       },
       {
-        "question": "Zombie entry: where should your free arm seek its route when the elbow is tightly clamped?",
+        "question": "Zombie, elbow clamped tight: where does your free arm find its route?",
         "answer": "Work through the opening near the hand rather than forcing a tightly clamped elbow straight outward.",
         "answer_line": "Through the gap beside their hand",
         "distractors": {
@@ -520,10 +529,11 @@
           "trap": [
             "Behind upper arm, skipping hand gap"
           ]
-        }
+        },
+        "id": "10369559"
       },
       {
-        "question": "Zombie entry: what do you guide toward the mat after finding the opening?",
+        "question": "Zombie: what do you guide toward the mat after finding the opening?",
         "answer": "Guide the wrist and forearm through the available space without bending individual fingers.",
         "answer_line": "Wrist and forearm moving together",
         "distractors": {
@@ -534,10 +544,11 @@
           "trap": [
             "Head only, leaving the frame intact"
           ]
-        }
+        },
+        "id": "024c1ad4"
       },
       {
-        "question": "Zombie entry: how do you stop the cleared hand immediately returning inside?",
+        "question": "Zombie: how do you stop their cleared hand returning inside at once?",
         "answer": "Cover the cleared arm and close the knee hug as the hand reaches the mat.",
         "answer_line": "Cover the arm and close the knee hug",
         "distractors": {
@@ -548,10 +559,11 @@
           "trap": [
             "Let elbow return between your chests"
           ]
-        }
+        },
+        "id": "2e787678"
       },
       {
-        "question": "Zombie entry: what should you maintain once the hand is cleared and the knee is hugged?",
+        "question": "Zombie: what do you maintain once the hand is cleared and knee hugged?",
         "answer": "Once the arm is isolated, maintain that new control instead of repeatedly treating Zombie as a separate leg entanglement.",
         "answer_line": "The newly closed New York arm trap",
         "distractors": {
@@ -562,10 +574,11 @@
           "trap": [
             "High shin with cleared hand back in"
           ]
-        }
+        },
+        "id": "764b2a59"
       },
       {
-        "question": "Zombie entry: the opponent keeps an effective inside frame; what is the useful response?",
+        "question": "Zombie, they keep an inside frame: what is your best response?",
         "answer": "Keep a safe guard and look for another opening when the opponent maintains inside frames.",
         "answer_line": "Keep guard; find another hand gap",
         "distractors": {
@@ -576,10 +589,11 @@
           "trap": [
             "Pull wrist out with elbow inside"
           ]
-        }
+        },
+        "id": "7be995ba"
       },
       {
-        "question": "Zombie entry: what makes the pummel possible before the hand has been cleared?",
+        "question": "Zombie: what makes the pummel possible before the hand is cleared?",
         "answer": "The bottom player has broken posture and supports a high Mission Control leg.",
         "answer_line": "Broken posture, supported high leg",
         "distractors": {
@@ -590,7 +604,8 @@
           "trap": [
             "Unsupported high leg, hands posted"
           ]
-        }
+        },
+        "id": "c623cc86"
       },
       {
         "question": "Zombie entry: which part controls posture while your free arm works?",

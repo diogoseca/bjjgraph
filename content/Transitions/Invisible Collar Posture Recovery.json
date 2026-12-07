@@ -350,8 +350,10 @@
         "answer": "Stop at a tap, verbal signal, distress, or a loaded joint or neck. Release before changing direction."
       },
       {
-        "question": "Against Invisible Collar Posture Recovery, does interrupting one grip guarantee a new position?",
-        "answer": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed."
+        "question": "Invisible Collar Posture Recovery: one grip broken, what do you check?",
+        "answer": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed.",
+        "answer_line": "The remaining body and leg controls",
+        "id": "2b20fa36"
       }
     ],
     "training_progressions": [

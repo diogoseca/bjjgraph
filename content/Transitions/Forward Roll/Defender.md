@@ -56,7 +56,7 @@ description: "How to counter the Forward Roll escape from turtle in BJJ. Recogni
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Earliest cues your opponent in turtle is about to attempt a forward roll?",
+      "name": "Turtle, they're about to forward roll: what are the earliest cues?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cues are a sudden tightening of chin tuck beyond normal turtle posture, weight shifting forward onto the hands as they begin to post for the roll, and legs coiling under the hips with feet going flat on the mat to load for explosive drive. You may also feel their upper back round more dramatically and detect hand fighting or grip stripping activity as they free their arms to post. Recognizing these cues before the roll initiates gives you the maximum window to prevent or counter the escape."
@@ -64,7 +64,7 @@ description: "How to counter the Forward Roll escape from turtle in BJJ. Recogni
     },
     {
       "@type": "Question",
-      "name": "They forward roll while you have a seatbelt and no hooks: follow the roll or go to side control?",
+      "name": "Turtle, seatbelt, no hooks, they forward roll: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "With seatbelt control and no hooks, following the roll is generally the higher percentage option because the seatbelt provides sufficient connection to ride through the rotation. As opponent rolls, maintain your grip and keep your chest connected to their back. You will arrive with them on their back and your seatbelt intact, often in a better position for hook insertion than the original turtle. However, if you feel your seatbelt grip weakening during the roll, immediately release and circle to side control rather than arriving in a scramble with no control."
@@ -72,7 +72,7 @@ description: "How to counter the Forward Roll escape from turtle in BJJ. Recogni
     },
     {
       "@type": "Question",
-      "name": "What is the most effective way to prevent a forward roll before it initiates?",
+      "name": "Turtle top: how do you stop their forward roll before it starts?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The most effective prevention is maintaining heavy hip-to-hip connection with your weight driving forward and downward onto opponent's lower back and hips. This denies the space and elevation they need to load their legs for the forward drive. When you detect the early weight shift, immediately sprawl your hips back and down to flatten their turtle, collapsing their four-point base. Additionally, maintaining at least one grip on their waist or belt allows you to physically anchor their hips to the mat, making the explosive leg extension needed for the roll impossible."
@@ -80,7 +80,7 @@ description: "How to counter the Forward Roll escape from turtle in BJJ. Recogni
     },
     {
       "@type": "Question",
-      "name": "Your opponent rolls and you lose your grips mid-rotation. What is the correct immediate response?",
+      "name": "Forward Roll, they roll and your grips slip: what do you do first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately transition to a lateral pursuit rather than trying to catch up from behind. As their roll completes, they will be on their back facing upward briefly before sitting up to seated guard. This is your window to drive your shoulder into their chest and establish crossface for side control. Sprint your feet around to perpendicular position and drop your weight before they can sit up, post their hands, and establish feet on your hips. The worst response is chasing directly behind their roll, as this puts you in their guard."
@@ -88,7 +88,7 @@ description: "How to counter the Forward Roll escape from turtle in BJJ. Recogni
     },
     {
       "@type": "Question",
-      "name": "Why does chest-to-back connection beat grip strength for countering forward rolls?",
+      "name": "Turtle top: why does chest-to-back beat grips against forward rolls?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Chest-to-back connection provides continuous tactile feedback about your opponent's weight distribution, breathing patterns, and micro-movements that telegraph the roll attempt before it initiates. Grip strength alone cannot prevent a roll if there is space between your bodies for the opponent to duck under and roll through. The chest connection eliminates that space and means any forward movement by the opponent directly moves you as well, making it physically harder for them to generate the separation needed to roll. Grips can break under explosive movement, but body-to-body pressure is harder to escape because it covers a larger surface area."

@@ -268,7 +268,7 @@
         }
       },
       {
-        "question": "Your opponent establishes a deep whizzer as you attempt the underhook - how do you adjust?",
+        "question": "Old School, they get a deep whizzer: what do you switch to?",
         "answer": "Maintain the lockdown and assess the depth of their whizzer. If the whizzer is shallow, continue pumping and re-attempt the underhook during the next forward weight shift by driving your shoulder deeper under their armpit. If the whizzer is deep and well-established, abandon the underhook attempt and transition to Deep Half Guard entry by diving under their hips using the lockdown extension as your entry mechanism. Fighting a losing underhook battle against a deep whizzer wastes energy and flattens you.",
         "answer_line": "Deep whizzer: switch to deep half",
         "distractors": {
@@ -279,7 +279,8 @@
           "trap": [
             "Fight through the deep whizzer"
           ]
-        }
+        },
+        "id": "01cd98af"
       },
       {
         "question": "Half Guard to Old School: where must your hips be?",
@@ -297,7 +298,7 @@
         "id": "26cbb454"
       },
       {
-        "question": "Which three controls define complete Old School, and in what order do you establish them?",
+        "question": "Old School: in what order do you set the three controls?",
         "answer": "The three controls are: 1) Lockdown figure-four on the trapped leg for base disruption and anchoring, 2) Deep underhook on the near side with elbow tight to ribs and hand gripping high on opponent's back for sweep leverage, 3) Head control with far arm wrapping behind opponent's neck and pulling their posture down. The order is critical because lockdown enables underhook entry, and underhook must be secure before reaching for head control to avoid exposing the arm to attacks.",
         "answer_line": "Lockdown → underhook → head control",
         "distractors": {
@@ -308,10 +309,11 @@
           "trap": [
             "Turn belly-down and bridge over"
           ]
-        }
+        },
+        "id": "fe5e165d"
       },
       {
-        "question": "How do you use lockdown pumps to create the window for the underhook entry?",
+        "question": "Old School, lockdown pumps: when do you thread the underhook?",
         "answer": "Lockdown pumps are rhythmic extensions of your legs that pull the top player's hips forward, disrupting their weight distribution and forcing them to post their hands for balance. During the forward weight shift, the top player's near-side arm lifts off your body to catch their balance, creating a brief window to thread your arm underneath their armpit. Vary the pump rhythm between short sharp jolts and longer extensions to prevent the top player from timing their defensive adjustments to your pumping pattern.",
         "answer_line": "Thread underhook as they post",
         "distractors": {
@@ -322,10 +324,11 @@
           "trap": [
             "Pump in one predictable rhythm"
           ]
-        }
+        },
+        "id": "0c4a2c9c"
       },
       {
-        "question": "They crossface to flatten you before you secure the Old School underhook — your response?",
+        "question": "Old School, they crossface before your underhook: what do you do?",
         "answer": "First, frame against the crossface shoulder with your far arm to prevent being completely flattened. Simultaneously, increase lockdown extension to maintain hip angle and create space to stay on your side. If the crossface is overwhelming, accept the temporary setback by recovering to Knee Shield Half Guard for distance management, then re-establish lockdown when the pressure lightens. Never fight for the underhook while flat on your back, as this guarantees failure and accelerates the top player's pass.",
         "answer_line": "Frame crossface, keep hip angle",
         "distractors": {
@@ -336,10 +339,11 @@
           "trap": [
             "Fight for underhook while flattened"
           ]
-        }
+        },
+        "id": "54e3b119"
       },
       {
-        "question": "When is the best timing window to enter Old School during a scramble or guard recovery?",
+        "question": "Old School: when do you enter during a scramble or guard recovery?",
         "answer": "The best timing window is immediately after recovering half guard when the top player is still settling their weight and establishing control. During this transitional moment, they have not yet secured crossface or whizzer, making lockdown and underhook establishment significantly easier. The second-best window is when the top player shifts their weight to attempt a pass, momentarily lifting pressure off your upper body. Attempting the transition against a fully settled, pressure-heavy top player has the lowest success rate.",
         "answer_line": "Right after recovering half guard",
         "distractors": {
@@ -350,10 +354,11 @@
           "trap": [
             "Wait until they fully settle in"
           ]
-        }
+        },
+        "id": "ecf0c0f9"
       },
       {
-        "question": "How does the depth of your underhook affect the subsequent Old School Sweep?",
+        "question": "Old School Sweep: how deep should your underhook reach?",
         "answer": "A deep underhook where your hand reaches the opponent's far shoulder or high back creates maximum rotational leverage for the sweep. Your shoulder acts as a fulcrum directly under their center of gravity, and the deeper the hook, the more mechanical advantage you have to rotate them over. A shallow underhook with the hand barely past their armpit provides insufficient leverage, and the top player can easily strip it with a whizzer or limp arm escape. The depth of the underhook directly determines sweep success probability.",
         "answer_line": "Deep hook to their far shoulder",
         "distractors": {
@@ -364,10 +369,11 @@
           "trap": [
             "Settle for a shallow underhook"
           ]
-        }
+        },
+        "id": "fed6150a"
       },
       {
-        "question": "What body mechanics generate the most effective lockdown pump for disrupting top player's base?",
+        "question": "Lockdown pump: how do you move to disrupt their base best?",
         "answer": "The pump power comes from extending your hips and legs simultaneously in a coordinated motion. Your bottom foot hooks their ankle and pulls it toward you while your knees drive away, creating a stretching force on their trapped leg that pulls their hips forward. The motion should originate from your core and hips, not just your calves or feet. Synchronize the pump with a slight hip escape in the opposite direction to maximize the disruption and create the underhook opening angle.",
         "answer_line": "Extend hips and legs together",
         "distractors": {
@@ -378,7 +384,8 @@
           "trap": [
             "Yank the ankle with your hands"
           ]
-        }
+        },
+        "id": "d869d905"
       }
     ],
     "safety_considerations": "The Transition to Old School is generally low-risk as it involves positional control establishment rather than joint manipulation or choking mechanics. However, the lockdown figure-four can create uncomfortable pressure on training partners' knees and ankles if applied with excessive force. Always establish the lockdown with controlled extension rather than explosive jerking motions. During drilling, communicate with your partner about lockdown tightness and pump intensity. Practitioners with knee injuries should be cautious about having the lockdown applied to their trapped leg. Tap if you feel sharp knee or ankle pain when caught in a lockdown during training.",
@@ -478,7 +485,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the earliest recognition cue that the Transition to Old School is being initiated?",
+        "question": "Half Guard top: what is the earliest cue they're going Old School?",
         "answer": "The earliest cue is feeling the bottom player's foot hook behind your trapped ankle and their legs beginning to triangle into the figure-four lockdown configuration. This is the foundational control of the entire Old School system, and recognizing it immediately gives you the maximum defensive window. Before they can pump, thread an underhook, or establish head control, you should already be deploying your whizzer, crossface, and wide base posting.",
         "answer_line": "Foot hooks your trapped ankle",
         "distractors": {
@@ -489,10 +496,11 @@
           "trap": [
             "Wait until whizzer is deep"
           ]
-        }
+        },
+        "id": "7372b11d"
       },
       {
-        "question": "Why is it counterproductive to explosively pull your trapped leg out of the lockdown?",
+        "question": "Half Guard top, lockdown: why does ripping your leg out backfire?",
         "answer": "The lockdown is mechanically designed to exploit exactly this reaction. When you explosively extend or pull your leg, you create the hip extension and forward weight shift that the bottom player needs to execute the Old School Sweep or Electric Chair transition. The explosive motion also momentarily compromises your base and upper body control, creating windows for the underhook. Instead, free the leg through gradual ankle manipulation and hip pressure changes while maintaining upper body defensive structure.",
         "answer_line": "It feeds the sweep's setup",
         "distractors": {
@@ -503,10 +511,11 @@
           "trap": [
             "Explosively rip the leg free"
           ]
-        }
+        },
+        "id": "f894bcf8"
       },
       {
-        "question": "What defensive structure should you establish immediately upon recognizing the lockdown?",
+        "question": "Half Guard top, they get the lockdown: what defense do you set first?",
         "answer": "Deploy three simultaneous defensive measures: 1) Thread a deep whizzer under the bottom player's near-side arm to prevent underhook establishment, 2) Drive heavy crossface pressure with your opposite shoulder into their jaw to turn their head and prevent them from turning to their side, 3) Post your free leg wide with knee angled out for maximum base stability against pump-induced weight shifts. This three-point defense must be established within 2-3 seconds of lockdown recognition.",
         "answer_line": "Whizzer, crossface, wide base",
         "distractors": {
@@ -517,10 +526,11 @@
           "trap": [
             "Pull your trapped leg out fast"
           ]
-        }
+        },
+        "id": "a956c374"
       },
       {
-        "question": "How should you counter the bottom player's lockdown pumps without feeding into their sweep timing?",
+        "question": "Half Guard top, they pump the lockdown: how do you respond?",
         "answer": "Absorb the pump energy through your wide-posted free leg rather than resisting with your trapped leg. Keep your hips low and heavy, letting the pump pass through your base without disrupting your upper body positioning. Do not react with explosive counter-movements as these create the rhythm the bottom player is trying to establish. Maintain steady, consistent downward pressure through your chest and crossface, and use the moments between pumps to incrementally work on ankle extraction.",
         "answer_line": "Absorb pumps, stay heavy and still",
         "distractors": {
@@ -531,10 +541,11 @@
           "trap": [
             "Explosively counter each pump"
           ]
-        }
+        },
+        "id": "93682ea7"
       },
       {
-        "question": "They have lockdown and underhook but no head control yet — your best defensive option from top?",
+        "question": "Half Guard top, lockdown and underhook, no head control: what now?",
         "answer": "This is your last high-percentage window. Drive your crossface pressure dramatically harder to turn their head away and prevent them from reaching for head control with their far arm. Simultaneously deepen your whizzer to limit the underhook's range of motion and prevent them from positioning their shoulder under your center of gravity. If you can flatten them back to the mat before head control is secured, the Old School position is incomplete and their sweep leverage is significantly reduced. Consider transitioning to Kimura attack on their underhooking arm if they overcommit to the position.",
         "answer_line": "Crossface hard, deepen whizzer",
         "distractors": {
@@ -545,7 +556,8 @@
           "trap": [
             "Reach to block head control directly"
           ]
-        }
+        },
+        "id": "ef437280"
       }
     ],
     "training_progressions": [

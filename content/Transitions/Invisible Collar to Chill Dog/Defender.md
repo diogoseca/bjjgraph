@@ -56,7 +56,7 @@ description: "Recognize Invisible Collar to Chill Dog and interrupt its required
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Against Invisible Collar to Chill Dog, what connection do you address first?",
+      "name": "Invisible Collar to Chill Dog, defending: what do you address first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Wait for finishing pressure to release before changing posture."
@@ -72,7 +72,7 @@ description: "Recognize Invisible Collar to Chill Dog and interrupt its required
     },
     {
       "@type": "Question",
-      "name": "Against Invisible Collar to Chill Dog, does interrupting one grip guarantee a new position?",
+      "name": "Invisible Collar to Chill Dog: one grip broken, what do you check?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed."

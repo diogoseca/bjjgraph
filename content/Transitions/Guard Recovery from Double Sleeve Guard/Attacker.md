@@ -106,7 +106,7 @@ description: "Learn to recover closed guard from double sleeve guard as the bott
     },
     {
       "@type": "Question",
-      "name": "Why keep at least one leg touching your opponent throughout guard recovery?",
+      "name": "Double Sleeve Guard recovery: what leg contact do you keep?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Continuous leg contact prevents the opponent from freely disengaging and resetting at a distance where they can choose their passing angle without resistance. If both legs lose contact simultaneously during the transition from extended to retracted position, the passer can step laterally, redirect around the legs, or drive directly through the gap. Maintaining at least one shin, foot, or knee touching the opponent ensures you retain some ability to track their movement and redirect your recovery to match their passing direction."

@@ -72,7 +72,7 @@ description: "Recognize Invisible Collar Guard Reset and interrupt its required 
     },
     {
       "@type": "Question",
-      "name": "Against Invisible Collar Guard Reset, does interrupting one grip guarantee a new position?",
+      "name": "Invisible Collar Guard Reset: one grip broken, what do you check?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed."

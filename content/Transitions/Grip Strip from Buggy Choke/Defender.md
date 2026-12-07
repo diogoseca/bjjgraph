@@ -56,7 +56,7 @@ description: "Grip Strip from Buggy Choke (defender): Use safe shoulder and hip 
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Grip Strip from Buggy Choke (bottom): What body angle makes your hand-leg connection easier?",
+      "name": "Buggy Choke, bottom: what body angle eases your hand-leg link?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Use safe shoulder and hip frames to turn partly onto the side before reaching for the leg."
@@ -64,7 +64,7 @@ description: "Grip Strip from Buggy Choke (defender): Use safe shoulder and hip 
     },
     {
       "@type": "Question",
-      "name": "Grip Strip from Buggy Choke (bottom): What must remain enclosed for the Buggy threat to exist?",
+      "name": "Buggy Choke, bottom: what must stay inside the loop for the threat?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The loop must contain the top player's head and one arm, not merely connect your hand to your leg."
@@ -72,7 +72,7 @@ description: "Grip Strip from Buggy Choke (defender): Use safe shoulder and hip 
     },
     {
       "@type": "Question",
-      "name": "Grip Strip from Buggy Choke (bottom): How should you preserve a compact elbow-knee connection?",
+      "name": "Buggy Choke, bottom: how do you keep the elbow-knee link compact?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Shorten the connection through body position, not by pulling the foot hard toward the face."
@@ -80,7 +80,7 @@ description: "Grip Strip from Buggy Choke (defender): Use safe shoulder and hip 
     },
     {
       "@type": "Question",
-      "name": "Grip Strip from Buggy Choke (bottom): What action closes space as you hold the loop?",
+      "name": "Buggy Choke grip strip: what closes space as you hold the loop?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Shoulder-to-hip shortening supplies closure while the arm and leg enclose the opponent."
@@ -88,7 +88,7 @@ description: "Grip Strip from Buggy Choke (defender): Use safe shoulder and hip 
     },
     {
       "@type": "Question",
-      "name": "Grip Strip from Buggy Choke (bottom): Your grip is stripped. What should replace the lost loop?",
+      "name": "Buggy Choke, bottom, grip stripped: what replaces the lost loop?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Use a disengaging opponent's movement to insert frames and knees if the choke is lost."

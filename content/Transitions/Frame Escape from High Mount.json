@@ -480,7 +480,7 @@
     ],
     "flashcards": [
       {
-        "question": "Earliest cue your opponent is attempting a frame escape from high mount?",
+        "question": "High Mount top: what is the earliest cue of their frame escape?",
         "answer": "The earliest cue is feeling deliberate forearm bone pressure against your hip creases or inner thigh area, distinguishing it from general defensive arm flailing. The opponent's elbows shift from a passive tucked position to an active angled position directed outward at your pelvis. This forearm-to-hip contact precedes any hip movement and is your first opportunity to neutralize the escape before it gains momentum through combined frame-and-bump technique.",
         "answer_line": "Forearm bone pressure at hips",
         "distractors": {
@@ -491,10 +491,11 @@
           "trap": [
             "Wait until they shrimp away"
           ]
-        }
+        },
+        "id": "aea917c5"
       },
       {
-        "question": "They set strong forearm frames and start hip bumping under your high mount: best counter?",
+        "question": "High Mount top, they frame and hip bump: what is your best counter?",
         "answer": "Rather than fighting the frames directly with opposing force, transition to S Mount by stepping one leg over their arm that is most exposed by the frame commitment. Their dedicated framing position isolates at least one arm in an extended configuration, which is the ideal setup for S Mount entry and subsequent armbar attack. Alternatively, drive weight aggressively forward while walking knees higher to compress the available frame space, but only if the frames have not yet established full structural integrity.",
         "answer_line": "Step to S-Mount over exposed arm",
         "distractors": {
@@ -505,10 +506,11 @@
           "trap": [
             "Let go and stand up to reset"
           ]
-        }
+        },
+        "id": "02e64daf"
       },
       {
-        "question": "How do you prevent the opponent from timing their frame insertion during your submission attempts?",
+        "question": "High Mount top: how do you stop them timing frames during submissions?",
         "answer": "Minimize weight shifts during submission setups by establishing grips incrementally rather than reaching with your full body weight commitment. Use collar grips that keep your weight forward rather than wrist grips that require leaning laterally. When you must shift weight for a submission entry, do so quickly and decisively, committing fully rather than creating prolonged windows of reduced pressure. Pin the near-side arm before reaching for the submission grip to eliminate at least one potential frame.",
         "answer_line": "Pin near arm, use collar grips",
         "distractors": {
@@ -519,10 +521,11 @@
           "trap": [
             "Reach far and commit slowly"
           ]
-        }
+        },
+        "id": "47b7a2da"
       },
       {
-        "question": "They walk your hips back to their waist from high mount: what position do you go to?",
+        "question": "High Mount, they walk your hips back to their waist: what do you do?",
         "answer": "If you lose high mount and return to standard mount, immediately re-establish heavy hip pressure and begin walking your knees back up toward the armpits. If the opponent is actively chaining into mount escapes, consider transitioning to Technical Mount if they begin to turn to their side, or re-establishing high mount through grip-assisted knee advancement before they can execute a full escape. Standard mount is still extremely dominant, so maintaining composure and systematic re-advancement is more effective than panicking about the positional loss.",
         "answer_line": "Re-pressure and walk knees up",
         "distractors": {
@@ -533,7 +536,8 @@
           "trap": [
             "Chase a submission before resettling"
           ]
-        }
+        },
+        "id": "d544af2f"
       }
     ],
     "training_progressions": [

@@ -80,7 +80,7 @@ description: "Master executing guard pulls from ground position in BJJ. Step-by-
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "They sprawl and drive their hips back as you pull guard from the ground. How do you adjust?",
+      "name": "Guard pull, they sprawl and drive their hips back: how do you adjust?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Maintain collar grip tension and abandon the closed guard attempt. Instead, insert butterfly hooks or establish shin-to-shin contact as intermediate control. Use their sprawling momentum to set up a collar drag that pulls them past you, or transition to seated guard with feet on hips. The key adjustment is recognizing the sprawl early and redirecting to a guard variation that works with their retreating hips rather than forcing closed guard against backward pressure."
@@ -88,7 +88,7 @@ description: "Master executing guard pulls from ground position in BJJ. Step-by-
     },
     {
       "@type": "Question",
-      "name": "What is the most critical grip configuration for a successful guard pull from ground position?",
+      "name": "Pulling Guard from Ground: which grip setup works best?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "A deep cross-collar grip serves as the primary pulling mechanism, with fingers inserted behind the collar at the base of the neck. This grip provides the strongest forward-pulling leverage for breaking posture and closing distance. The secondary grip should be a same-side sleeve or wrist control that prevents the opponent from posting to resist the pull. Together, these grips create a two-point control system that generates diagonal pulling force, making it mechanically difficult for the opponent to maintain their base and resist the pull simultaneously."
@@ -96,7 +96,7 @@ description: "Master executing guard pulls from ground position in BJJ. Step-by-
     },
     {
       "@type": "Question",
-      "name": "You have collar and sleeve, but they post a hand on your hip for distance. Response?",
+      "name": "Guard Pull, collar and sleeve, they post on your hip: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Attack the posting arm with a two-on-one grip break, pulling their wrist across your body to eliminate the frame while maintaining your collar grip connection. Alternatively, angle your body 45 degrees toward the side opposite their post, bypassing the frame laterally. If neither works immediately, use your feet on their hips to create a momentary push that disrupts their posting structure, then immediately shoot your legs around their waist during the brief moment their frame is compromised."
@@ -104,7 +104,7 @@ description: "Master executing guard pulls from ground position in BJJ. Step-by-
     },
     {
       "@type": "Question",
-      "name": "What hip movement generates the necessary elevation to close guard from a seated position?",
+      "name": "Closing Guard from Seated: what hip movement gives you the elevation?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "An explosive posterior pelvic bridge where you drive your hips forward and upward toward your opponent's midsection while simultaneously pulling them downward with your grips. The bridge starts from your sit bones, driving through your feet planted on the mat slightly behind your hips for leverage. The motion should launch your hips upward to the level of your opponent's belt line, creating the height needed for your legs to wrap around their waist above their hip bones. Think of projecting your hips toward their sternum rather than simply lifting upward."
@@ -112,7 +112,7 @@ description: "Master executing guard pulls from ground position in BJJ. Step-by-
     },
     {
       "@type": "Question",
-      "name": "What is the primary timing window for executing a guard pull from ground position?",
+      "name": "Pulling Guard from Ground: when is the best time to pull?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The optimal window is during your opponent's forward weight transfer, specifically when they step toward you or shift their center of gravity forward over their lead foot. This forward commitment makes it mechanically difficult for them to sprawl back and creates momentum that assists your pulling motion. Secondary windows include moments when opponent is adjusting grips with one hand released, transitioning between stances, or looking away to assess position. The pull should be explosive and committed once you recognize the timing window rather than gradual."
@@ -120,7 +120,7 @@ description: "Master executing guard pulls from ground position in BJJ. Step-by-
     },
     {
       "@type": "Question",
-      "name": "Your guard pull leaves both legs on one side of their hip. How do you recover closed guard?",
+      "name": "Guard Pull, both legs on one side: how do you recover closed guard?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately hip escape toward the side where your legs are positioned to create the angle needed to swing your far leg across their body. Maintain collar grip tension to prevent them from posturing away during the adjustment. Use your near leg as a hook on their hip to maintain connection while your far leg swings around to complete the wrap. If they begin to pass toward the open side, abandon closed guard recovery and transition to half guard or De La Riva hook on the near leg to retain guard engagement."

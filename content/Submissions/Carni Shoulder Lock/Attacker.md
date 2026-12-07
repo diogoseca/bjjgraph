@@ -68,7 +68,7 @@ description: "Carni is a leg-assisted shoulder lock in which the bottom player r
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Carni Shoulder Lock: what does identify the shoulder capture require?",
+      "name": "Carni Shoulder Lock: what holds their upper arm?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Begin in Carni/Bottom with the opposing shoulder and upper arm controlled; this is an upper-body lock."
@@ -76,7 +76,7 @@ description: "Carni is a leg-assisted shoulder lock in which the bottom player r
     },
     {
       "@type": "Question",
-      "name": "Carni Shoulder Lock: what does retain the triceps require?",
+      "name": "Carni Shoulder Lock: where do you keep their upper arm?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Keep control of the triceps so the opponent cannot freely withdraw the upper arm."
@@ -84,7 +84,7 @@ description: "Carni is a leg-assisted shoulder lock in which the bottom player r
     },
     {
       "@type": "Question",
-      "name": "Carni Shoulder Lock: what does control the wrist require?",
+      "name": "Carni Shoulder Lock: how do you control the wrist?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Secure the wrist while keeping the shoulder and elbow within a comfortable, controlled range."
@@ -92,7 +92,7 @@ description: "Carni is a leg-assisted shoulder lock in which the bottom player r
     },
     {
       "@type": "Question",
-      "name": "Carni Shoulder Lock: what does support the knee require?",
+      "name": "Carni Shoulder Lock: what supports your raised knee?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Turn through the hip to support the raised knee; never pull the foot against a fixed knee."
@@ -100,7 +100,7 @@ description: "Carni is a leg-assisted shoulder lock in which the bottom player r
     },
     {
       "@type": "Question",
-      "name": "Carni Shoulder Lock: what does take up the shoulder slack require?",
+      "name": "Carni Shoulder Lock: how do you take up the shoulder slack?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Use a small controlled adjustment through the leg-assisted arm clamp. Stop before pain or forced joint movement."
@@ -108,7 +108,7 @@ description: "Carni is a leg-assisted shoulder lock in which the bottom player r
     },
     {
       "@type": "Question",
-      "name": "Carni Shoulder Lock: what does release completely require?",
+      "name": "Carni Shoulder Lock: what do you unload first when you release?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Release at any tap or verbal signal. Remove wrist leverage and shoulder pressure before unwinding the leg connection."

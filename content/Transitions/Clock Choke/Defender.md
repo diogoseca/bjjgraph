@@ -56,7 +56,7 @@ description: "How to defend the Clock Choke in BJJ. Recognition cues, grip defen
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the most critical defensive window for preventing the Clock Choke?",
+      "name": "Clock Choke, defending: what is your most important early defense?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The most critical window is during initial collar grip establishment, before the attacker's thumb sinks deep inside the collar. At this stage, a two-on-one grip strip can completely nullify the attack. Once the grip is deep and the attacker begins walking perpendicular, escape probability drops significantly because the choking mechanism is already in place and only needs body weight to finish."
@@ -64,7 +64,7 @@ description: "How to defend the Clock Choke in BJJ. Recognition cues, grip defen
     },
     {
       "@type": "Question",
-      "name": "You feel the attacker's thumb entering your collar—what is your immediate response?",
+      "name": "Clock Choke, their thumb enters your collar: what do you do first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately commit both hands to stripping the grip using a two-on-one configuration—grab their wrist and sleeve and peel their thumb out of the collar before it deepens. Simultaneously tuck your chin harder to your chest and clamp your shoulder to your ear on the threatened side to deny further neck access. Speed is essential because every second of delay allows the grip to set deeper and become exponentially harder to strip."
@@ -72,7 +72,7 @@ description: "How to defend the Clock Choke in BJJ. Recognition cues, grip defen
     },
     {
       "@type": "Question",
-      "name": "Why must you roll toward the choking side rather than away from it when escaping?",
+      "name": "Clock Choke, escaping: which way do you roll, relative to the choke?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Rolling toward the choking side creates slack in the collar grip by moving your neck in the direction that loosens the gi material wrapped around it. Rolling away from the choking side pulls the collar tighter across your neck, effectively helping the attacker finish the choke. This is counterintuitive but mechanically essential—always turn into the attacker's body to relieve rotational pressure on the collar."
@@ -80,7 +80,7 @@ description: "How to defend the Clock Choke in BJJ. Recognition cues, grip defen
     },
     {
       "@type": "Question",
-      "name": "They have a deep collar grip and are walking perpendicular: your remaining defenses?",
+      "name": "Clock Choke, deep collar grip and walk: what can you still do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "With a deep grip and perpendicular walk underway, your primary options are: sit back explosively to collapse their rotational angle before they sprawl, or commit to a roll toward the choking side to relieve pressure and recover guard. Grip stripping becomes much harder at this stage. If the attacker has already sprawled their hips to the mat, your escape probability is very low and you should prioritize tapping safely rather than fighting a fully locked blood choke."
@@ -88,7 +88,7 @@ description: "How to defend the Clock Choke in BJJ. Recognition cues, grip defen
     },
     {
       "@type": "Question",
-      "name": "How does monitoring the attacker's hip-control hand inform your defensive decisions?",
+      "name": "Clock Choke, defending: what does their hip-control hand tell you?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The hip-control hand is the anchor that prevents your rolling escape. If the attacker loses or loosens their hip grip during the rotation, a roll toward the choking side becomes high-percentage because nothing is preventing you from turning. If the hip grip is strong, rolling is risky because they will follow your rotation and potentially end up in mount. Monitoring this grip tells you whether rolling or sitting back is the better defensive choice at any given moment."

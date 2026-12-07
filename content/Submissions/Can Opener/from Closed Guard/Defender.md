@@ -56,7 +56,7 @@ description: "How to defend against Can Opener in BJJ. Recognition, escape paths
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest cue a Can Opener is being set up inside your closed guard?",
+      "name": "Closed Guard bottom: what is the earliest cue of a Can Opener setup?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is when your opponent abandons normal grip fighting patterns (collar, sleeve, pant grips) and instead begins swimming one or both hands toward the back of your head while inside your closed guard. This hand trajectory is distinctly different from standard guard passing mechanics where the hands target your hips, knees, or lapels. The moment you feel fingers reaching behind your skull rather than engaging in standard grip fighting, you should immediately pull their posture down with collar grips and re-establish dominant grip control to deny the hand positioning entirely."
@@ -64,7 +64,7 @@ description: "How to defend against Can Opener in BJJ. Recognition, escape paths
     },
     {
       "@type": "Question",
-      "name": "Why is opening your guard the correct defensive response even though it gives up position?",
+      "name": "Can Opener: what does opening your guard let you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Opening your guard is correct because the Can Opener's mechanical trap relies on your own closed guard to prevent you from creating distance. Your locked ankles behind the attacker's back keep you in close range where the compression is maximized. By opening your guard, you remove this trap and allow yourself to push away with hip frames, immediately reducing or eliminating the cervical compression. The positional sacrifice of losing closed guard is negligible compared to the risk of cervical spine injury, disc herniation, or permanent nerve damage. You can recover to open guard, butterfly guard, or half guard from the escape position."
@@ -72,7 +72,7 @@ description: "How to defend against Can Opener in BJJ. Recognition, escape paths
     },
     {
       "@type": "Question",
-      "name": "What defensive grip strategy prevents the Can Opener from ever being initiated?",
+      "name": "Closed Guard bottom: which grips stop the Can Opener before it starts?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The preventive grip strategy centers on maintaining at least one strong collar grip and one sleeve or wrist grip at all times from closed guard bottom. The collar grip controls the opponent's posture and keeps their head and shoulders pulled forward, eliminating the upright space needed for compression leverage. The sleeve or wrist grip controls the opponent's arm and prevents them from swimming a hand behind your head. If they strip one grip, immediately re-establish it before they can exploit the opening. This dual-grip discipline simultaneously enables your own offensive closed guard game while denying the attacker access to the dangerous hand position."
@@ -80,7 +80,7 @@ description: "How to defend against Can Opener in BJJ. Recognition, escape paths
     },
     {
       "@type": "Question",
-      "name": "Which symptoms after a Can Opener mean you should stop training and get medical evaluation?",
+      "name": "Can Opener: which symptom means stop training and get medical help?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Stop training immediately and seek medical evaluation if you experience any of the following after a Can Opener attempt: persistent neck pain lasting more than five minutes after the pressure is released, any numbness or tingling radiating into the arms, shoulders, or fingers (indicating potential nerve compression), restricted range of motion when turning or tilting the head, headache originating from the base of the skull, dizziness or visual disturbance, or any grinding or clicking sensation in the neck during movement. These symptoms can indicate disc herniation, ligament damage, or nerve impingement that requires professional diagnosis. Do not attempt to train through cervical spine symptoms."
@@ -88,7 +88,7 @@ description: "How to defend against Can Opener in BJJ. Recognition, escape paths
     },
     {
       "@type": "Question",
-      "name": "How does hip angle adjustment reduce the effectiveness of an in-progress Can Opener?",
+      "name": "Can Opener underway: what does angling your hips do to the pressure?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The Can Opener generates maximum compression when the attacker can pull your head straight forward and down along the centerline of your spine. By hip escaping to create an angle, you shift the compression vector off your cervical midline, distributing the force across a wider area and reducing the concentrated flexion pressure on the vertebrae. The angled position also creates asymmetric resistance that makes it harder for the attacker to maintain their bilateral hand structure. Additionally, the hip escape creates space on one side that you can exploit to insert a frame or begin opening your guard to escape. This angle change buys time and reduces danger while you execute your primary escape."

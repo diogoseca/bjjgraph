@@ -68,7 +68,7 @@ description: "This gi-only leg-weave counter uses sleeve and far-trouser grips t
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Sweep from Leg Weave: what does identify the starting control require?",
+      "name": "Sweep from Leg Weave: what is your starting position?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Begin underneath the passer's arm weave; retain enough space to establish the cloth grips used by this counter."
@@ -76,7 +76,7 @@ description: "This gi-only leg-weave counter uses sleeve and far-trouser grips t
     },
     {
       "@type": "Question",
-      "name": "Sweep from Leg Weave: what does control the posting arm require?",
+      "name": "Sweep from Leg Weave: how do you control their posting arm?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Secure the sleeve so the passer cannot freely post that hand in the direction of the reversal."
@@ -84,7 +84,7 @@ description: "This gi-only leg-weave counter uses sleeve and far-trouser grips t
     },
     {
       "@type": "Question",
-      "name": "Sweep from Leg Weave: what does control the far leg require?",
+      "name": "Sweep from Leg Weave: how do you control their far leg?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Establish the far-trouser connection. This cloth-dependent version has no modeled no-gi counterpart."
@@ -92,7 +92,7 @@ description: "This gi-only leg-weave counter uses sleeve and far-trouser grips t
     },
     {
       "@type": "Question",
-      "name": "Sweep from Leg Weave: what does displace the base require?",
+      "name": "Sweep from Leg Weave: what do you use together to move their base?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Coordinate the upper- and lower-body controls to move the passer's base while maintaining safe knee alignment."
@@ -100,7 +100,7 @@ description: "This gi-only leg-weave counter uses sleeve and far-trouser grips t
     },
     {
       "@type": "Question",
-      "name": "Sweep from Leg Weave: what does follow the reversal require?",
+      "name": "Sweep from Leg Weave: how do you follow the reversal?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Follow the turnover with a stable base rather than releasing the controls before your weight comes above the opponent."
@@ -108,7 +108,7 @@ description: "This gi-only leg-weave counter uses sleeve and far-trouser grips t
     },
     {
       "@type": "Question",
-      "name": "Sweep from Leg Weave: what does stabilize the endpoint require?",
+      "name": "Sweep from Leg Weave: where do you end up?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The approved completed destination is Half Guard/Top. Establishing side control would require a separate pass."

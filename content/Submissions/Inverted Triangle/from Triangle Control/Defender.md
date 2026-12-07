@@ -56,7 +56,7 @@ description: "Learn to defend and escape the Inverted Triangle from Triangle Con
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do you recognize a transition from standard triangle control to the inverted triangle?",
+      "name": "Triangle Control: how do you recognize they are going inverted?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The primary recognition cues are the attacker uncrossing their ankles from the standard figure-four configuration while maintaining their head control grip, followed by lateral hip movement toward the opposite side from the standard triangle angle. You will feel the leg pressure direction shifting and the attacker's grip tightening on your head or trapped arm just before the rotation begins. Early recognition during the ankle uncrossing phase provides the maximum defensive window."
@@ -64,7 +64,7 @@ description: "Learn to defend and escape the Inverted Triangle from Triangle Con
     },
     {
       "@type": "Question",
-      "name": "What is the safest way to tap when caught in an inverted triangle from triangle control?",
+      "name": "Inverted Triangle, caught: what is the safest way to tap?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Tap immediately and clearly using any available method—physical hand tap on the opponent's body or the mat, verbal tap by saying 'tap' loudly, or foot tap on the mat. The inverted triangle is a blood choke that can produce unconsciousness within 8-12 seconds of full bilateral compression, and the inverted angle may catch you by surprise, meaning you have less time to recognize the danger than with a standard triangle. Do not wait to see if you can escape once full compression is established. Tap early and tap clearly—there is no benefit to risking consciousness loss in training."
@@ -72,7 +72,7 @@ description: "Learn to defend and escape the Inverted Triangle from Triangle Con
     },
     {
       "@type": "Question",
-      "name": "Why is the transition window the most important defensive opportunity against the inverted triangle?",
+      "name": "Inverted Triangle transition: why is it your best defensive window?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The transition window—the brief period when the attacker releases the standard figure-four and reconfigures for the inverted lock—is the only phase where the leg configuration is not fully secured around your neck. During this window, the attacker's legs are loose enough for posture recovery or arm extraction, and their hip rotation creates momentary instability in their control. Once the inverted figure-four is locked with the arm pulled across the throat, the bilateral carotid compression is established and escape becomes extremely difficult without significant strength or size advantage."
@@ -80,7 +80,7 @@ description: "Learn to defend and escape the Inverted Triangle from Triangle Con
     },
     {
       "@type": "Question",
-      "name": "What defensive options are available against the inverted triangle during the transition phase?",
+      "name": "Triangle Control, they go inverted: what are your defensive options?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Three primary defensive options exist during the transition: posture explosion to extend the spine and extract the head before the inverted lock is secured, arm extraction to pull the trapped arm free while the figure-four is momentarily disengaged, and forward drive to pin the attacker's hips flat and disrupt their lateral hip rotation. The choice depends on timing and which element is most vulnerable—if the legs are loosest, posture recovery is optimal; if the arm grip is weakest, extraction is best; if the attacker is mid-rotation, the forward drive is most effective."
@@ -88,7 +88,7 @@ description: "Learn to defend and escape the Inverted Triangle from Triangle Con
     },
     {
       "@type": "Question",
-      "name": "What should you do if the inverted triangle is fully locked and you cannot escape?",
+      "name": "Inverted Triangle, fully locked and no escape: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "If the inverted figure-four is fully locked with the arm secured across your throat and the attacker has proper angle, you should tap immediately. Attempting to fight through a fully locked inverted triangle risks unconsciousness, which occurs within 8-12 seconds of bilateral carotid compression. In training, there is never a valid reason to risk consciousness loss. In competition, the same applies unless you are executing a specific, pre-drilled escape technique with immediate results—but even then, the margin for error is extremely small with blood chokes."

@@ -74,7 +74,7 @@ description: "How to execute Far Side Armbar in BJJ. Attacking perspective with 
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How slowly should you apply finishing pressure to the far side armbar in training?",
+      "name": "Far Side Armbar: what minimum time do you take to finish in training?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "You should apply finishing pressure progressively over a minimum of 3-5 seconds in training. This slow, controlled application allows your training partner adequate time to recognize the danger and tap safely, preventing sudden hyperextension injuries to the elbow joint. Competition timing may be faster, but training should always prioritize partner safety."
@@ -82,7 +82,7 @@ description: "How to execute Far Side Armbar in BJJ. Attacking perspective with 
     },
     {
       "@type": "Question",
-      "name": "Which way should their thumb point when the far side armbar is properly positioned?",
+      "name": "Far Side Armbar: which way should their thumb point?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The opponent's thumb should point toward their feet (away from their head). This thumb position prevents the hitchhiker escape where they could rotate their arm and relieve pressure on the elbow. If the thumb points toward their head, they can more easily rotate and escape the submission."
@@ -90,7 +90,7 @@ description: "How to execute Far Side Armbar in BJJ. Attacking perspective with 
     },
     {
       "@type": "Question",
-      "name": "What generates the breaking pressure in the far side armbar, and why does that matter?",
+      "name": "Far Side Armbar: what generates the breaking pressure?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The primary source of breaking pressure should be hip extension and upward drive, not pulling with the arms. This is biomechanically important because your hips and core generate much more force than your arms, creating a more effective submission. Additionally, hip-driven pressure is easier to control and apply progressively, making it safer for training while being more difficult for opponents to resist."
@@ -98,7 +98,7 @@ description: "How to execute Far Side Armbar in BJJ. Attacking perspective with 
     },
     {
       "@type": "Question",
-      "name": "How do you respond when they clasp their hands in prayer defense against the far side armbar?",
+      "name": "Far Side Armbar, they clasp hands in prayer: how do you break it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When opponent clasps hands in prayer defense, you have several options: systematically peel their fingers apart by isolating and breaking individual grips; use your legs and body torque to stress their grip until it breaks; transition to attacking their near arm with kimura or americana; or transition to mount/other positions. Never use sudden explosive force to break the grip as this can cause finger or wrist injuries."
@@ -106,7 +106,7 @@ description: "How to execute Far Side Armbar in BJJ. Attacking perspective with 
     },
     {
       "@type": "Question",
-      "name": "What critical safety protocol must you ensure before finishing the far side armbar in training?",
+      "name": "Far Side Armbar, training: what must stay free before you finish?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Before finishing the far side armbar in training, you must ensure that your training partner has at least one hand free and accessible to deliver a tap signal. If both their hands are trapped or controlled in a way that prevents tapping, you must adjust your position or release enough pressure to allow tap access. Additionally, you should apply pressure slowly and progressively, watching for any tap signal including verbal taps or distress sounds."
@@ -114,7 +114,7 @@ description: "How to execute Far Side Armbar in BJJ. Attacking perspective with 
     },
     {
       "@type": "Question",
-      "name": "Why is perpendicular hip positioning important for the effectiveness of the far side armbar?",
+      "name": "Far Side Armbar: what do hips at 90 degrees to them give you?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Perpendicular hip positioning (creating a 'T' shape with your body relative to opponent's) is crucial because it maximizes leverage on the elbow joint by creating the proper angle of attack. When your hips are positioned near their head at a 90-degree angle, your hip drive creates direct hyperextension force on the elbow. Poor angle reduces leverage, making the submission weaker and easier to defend against, while proper positioning allows even smaller practitioners to finish larger opponents."

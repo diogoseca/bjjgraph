@@ -80,7 +80,7 @@ description: "How to execute Rear Naked Choke Setup in BJJ. Attacking perspectiv
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the optimal palm orientation when inserting your choking arm beneath the opponent's chin?",
+      "name": "Rear Naked Choke entry: how do you set your palm and elbow?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The palm should face down toward the opponent's chest, not up toward the ceiling. Palm-down insertion keeps your elbow tight against your own ribs, making it extremely difficult for the opponent to trap your arm with their hands or by tucking their chin. Palm-up insertion creates space between your elbow and body that opponents exploit to secure two-on-one control of your attacking arm."
@@ -88,7 +88,7 @@ description: "How to execute Rear Naked Choke Setup in BJJ. Attacking perspectiv
     },
     {
       "@type": "Question",
-      "name": "They tuck the chin so you cannot get under it: what adjustment opens the neck for the RNC?",
+      "name": "RNC setup, they tuck the chin: what adjustment opens the neck?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Attack the jaw line by sliding your forearm across their face rather than trying to go under the chin. The discomfort of your forearm bone pressing against their jaw typically forces them to turn their head or lift their chin to escape the pressure. Alternatively, use your free hand to cup their forehead and physically lift their chin, or create an angle change by shifting your hips to the choking side while pulling their far shoulder toward you with the harness grip."
@@ -96,7 +96,7 @@ description: "How to execute Rear Naked Choke Setup in BJJ. Attacking perspectiv
     },
     {
       "@type": "Question",
-      "name": "Where should your choking hand be placed when establishing the figure-four grip, and why?",
+      "name": "RNC setup: where does your choking hand grip?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Your choking hand should grip your own opposite bicep, not be placed behind the opponent's head. The bicep grip creates the mechanical structure that makes the choke effective—your forearm and bicep form a V-shape that closes around both carotid arteries when you squeeze. Placing your hand behind their head before gripping your bicep leaves you with a much weaker configuration that relies on arm strength rather than proper leverage."
@@ -104,7 +104,7 @@ description: "How to execute Rear Naked Choke Setup in BJJ. Attacking perspectiv
     },
     {
       "@type": "Question",
-      "name": "They two-on-one your choking arm before you insert it under the chin: how do you recover?",
+      "name": "RNC setup, they two-on-one your choking arm: what do you strip first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Use your free hand to strip their top grip first, targeting their wrist and peeling it away from your arm. Once you clear the top hand, their bottom grip becomes much weaker and easier to strip. Alternatively, abandon the choke temporarily and attack their now-exposed arm—the same arm they're using to defend is vulnerable to armbar from back or can be trapped in crucifix position. Their defensive commitment creates offensive openings elsewhere."
@@ -120,7 +120,7 @@ description: "How to execute Rear Naked Choke Setup in BJJ. Attacking perspectiv
     },
     {
       "@type": "Question",
-      "name": "Your RNC arm is under the chin but shallow: how do you deepen it without losing position?",
+      "name": "RNC, arm under the chin but shallow: how do you deepen it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Walk your arm deeper by rotating your choking shoulder forward while pulling your elbow tight across your own body. This motion slides your forearm further across their neck without creating the space that would allow them to escape or trap your arm. Simultaneously pull their head into the choke with your non-choking hand. Never accept a shallow position—a properly deep choke finishes in 3-5 seconds while a shallow choke may not finish at all."

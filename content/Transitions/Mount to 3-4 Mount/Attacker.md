@@ -74,7 +74,7 @@ description: "Complete guide to executing the Transition to 3-4 Mount from stand
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why must you shift weight to the mounted side before extracting the posting leg?",
+      "name": "Mount to 3-4 Mount: what do you do before extracting the posting leg?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The weight shift ensures the opponent feels increased pressure during the transition rather than a momentary reduction in control. Without loading weight onto the mounted side first, extracting a leg creates a pressure vacuum that gives the opponent a window for hip escape or frame insertion. The weight transfer also pre-loads the mounted knee for the consolidation drive that follows extraction, making the entire sequence feel like one continuous pressure application rather than a disjointed position change."
@@ -82,7 +82,7 @@ description: "Complete guide to executing the Transition to 3-4 Mount from stand
     },
     {
       "@type": "Question",
-      "name": "Your mounted opponent tucks both elbows against collar chokes: how does that open 3-4 Mount?",
+      "name": "Mount, they tuck both elbows against chokes: why does 3-4 Mount work?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When both elbows are tucked tight, the opponent's arms are committed to neck defense and cannot establish frames or grips to exploit your base change. Their tight arm positioning also means they cannot insert knee shields during the extraction window. This defensive posture creates an ideal transition opportunity because the primary counters to the 3-4 Mount entry—framing, gripping your leg, and knee insertion—are all neutralized by their elbow-tight position. Transition to 3-4 Mount, then attack the Americana or armbar that their elbow position exposes."
@@ -90,7 +90,7 @@ description: "Complete guide to executing the Transition to 3-4 Mount from stand
     },
     {
       "@type": "Question",
-      "name": "For the 3-4 Mount knee extraction, what is the difference between a high and low arc, and why?",
+      "name": "3-4 Mount knee extraction: which arc keeps you tight to their hip?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "A high-arc extraction lifts the knee upward and over the opponent's hip, creating visible space between your body and theirs that telegraphs the movement and allows frame insertion. A low-arc extraction slides the knee outward along the mat surface, maintaining proximity to the opponent's body throughout the movement. The low arc matters because it preserves the seal between your hip and their torso, preventing the gap that experienced opponents exploit for knee shield insertion or hip escape initiation. The difference in outcome is significant—high-arc extraction fails against competent defenders approximately twice as often as low-arc technique."
@@ -98,7 +98,7 @@ description: "Complete guide to executing the Transition to 3-4 Mount from stand
     },
     {
       "@type": "Question",
-      "name": "They hip escape right as you extract your right leg for 3-4 Mount: what is your response?",
+      "name": "3-4 Mount, they hip escape as you extract your leg: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately abort the extraction and drive both knees back inside to standard mount. Drop your hips and flatten your weight onto their torso to kill the hip escape momentum. Re-establish settled mount pressure, then wait for the opponent to settle before reattempting. Continuing the extraction into an active hip escape compounds their movement with your base change, creating a high probability of losing mount entirely. The correct response is always to prioritize position retention over completing a transition that has been countered."
@@ -106,7 +106,7 @@ description: "Complete guide to executing the Transition to 3-4 Mount from stand
     },
     {
       "@type": "Question",
-      "name": "Which controlling grip provides the most security during the transition, and why?",
+      "name": "Mount to 3-4 Mount: which control gives the most security?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The crossface (underhook with shoulder pressure into their jaw) provides the most security because it controls head position, prevents turning, restricts hip escape on the crossface side, and does not require hand positioning that interferes with the leg extraction. Collar grips are effective but can be stripped during the transition. Wrist pins work but limit your own posting ability. The crossface establishes a structural control point that maintains pressure independent of your lower body configuration, making it the ideal anchor for the base change."
@@ -114,7 +114,7 @@ description: "Complete guide to executing the Transition to 3-4 Mount from stand
     },
     {
       "@type": "Question",
-      "name": "How do you decide which leg to extract for the 3-4 Mount configuration?",
+      "name": "3-4 Mount, top: which leg do you extract?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Extract the leg on the side where the opponent is directing their defensive energy and frames. If they are framing strongly on your left side, extract your right leg and post it, keeping your left knee mounted on their weaker defensive side. This principle ensures your mounted knee faces minimal resistance while the posted leg is on the side where the opponent has already committed their defensive structure. Additionally, consider your intended follow-up attack—if you want to set up an armbar on their right arm, mount with your left knee and post your right leg to create the correct angle."

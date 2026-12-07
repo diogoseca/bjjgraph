@@ -68,7 +68,7 @@ description: "How to execute Armbar from Guard in BJJ. Attacking perspective wit
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why apply armbar pressure slowly and progressively in training rather than at competition speed?",
+      "name": "Armbar from Guard: why finish slowly and progressively in training?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Slow, progressive application allows your training partner adequate time to recognize the danger and tap before injury occurs. Elbow joints can be damaged in fractions of a second with explosive pressure, potentially requiring surgery and months of recovery. The elbow joint has less sensory feedback than other joints, so partners may not feel pain until structural damage is already occurring. Training is about learning and improvement, not injury, so controlled application is essential for long-term training partner relationships and safety culture."
@@ -92,7 +92,7 @@ description: "How to execute Armbar from Guard in BJJ. Attacking perspective wit
     },
     {
       "@type": "Question",
-      "name": "What must you do the instant your partner taps or shows distress during an armbar?",
+      "name": "Armbar: what do you do the instant your partner taps?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Release all pressure immediately by stopping hip extension and releasing leg control. Do not wait or gradually reduce pressure—the release must be instant and complete. Open your legs, allow the arm to return to safe position, and check with your partner about their elbow condition before continuing training. Even slight delays in releasing after a tap can cause serious injury and destroy training partner trust."
@@ -100,7 +100,7 @@ description: "How to execute Armbar from Guard in BJJ. Attacking perspective wit
     },
     {
       "@type": "Question",
-      "name": "Why is breaking opponent's posture considered the most critical first step for armbar from guard?",
+      "name": "Armbar from Guard: why must you break their posture first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Posture is defensive base in guard positions. When opponent maintains upright posture with straight arms, they can prevent arm isolation, generate escape pressure, and often pass your guard if you attempt armbar. Breaking posture eliminates their structural base, makes arm isolation possible, prevents them from generating defensive pressure, and compromises their ability to stack or pass. Without posture break, the armbar attempt will fail and often result in guard pass."
@@ -108,7 +108,7 @@ description: "How to execute Armbar from Guard in BJJ. Attacking perspective wit
     },
     {
       "@type": "Question",
-      "name": "How does the leg over the head control the armbar from guard, and what if you neglect it?",
+      "name": "Armbar from closed guard: what does your leg over their head control?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The leg over the head stops the opponent posturing up or turning into you, while giving you a base point for rotation and the perpendicular angle. It acts as both control and base simultaneously, making it essential for a successful finish. If it is never established or is lost, the opponent can sit up, regain posture, turn toward you, and either escape the armbar entirely or pass to side control."

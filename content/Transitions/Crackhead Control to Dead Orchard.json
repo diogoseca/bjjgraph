@@ -174,7 +174,7 @@
     ],
     "flashcards": [
       {
-        "question": "Crackhead Control to Dead Orchard: what does keep the first connection require?",
+        "question": "Crackhead Control to Dead Orchard: what first connection do you keep?",
         "answer": "Begin as the bottom player with Crackhead's second leg reinforcing the first high-leg clinch.",
         "answer_line": "First high leg and supporting hand",
         "distractors": {
@@ -185,10 +185,11 @@
           "trap": [
             "A shoulder lock already finished"
           ]
-        }
+        },
+        "id": "ad3482af"
       },
       {
-        "question": "Crackhead Control to Dead Orchard: what does support the high legs require?",
+        "question": "Crackhead Control to Dead Orchard: how do you support the high legs?",
         "answer": "Keep the knees supported by the hip angle; do not pull a foot against a fixed knee to make the transition.",
         "answer_line": "Hip angle supports each raised knee",
         "distractors": {
@@ -199,10 +200,11 @@
           "trap": [
             "An ankle grip below the hips"
           ]
-        }
+        },
+        "id": "1a97074c"
       },
       {
-        "question": "Crackhead Control to Dead Orchard: what does work the double bagger require?",
+        "question": "Crackhead Control to Dead Orchard: what does the double bagger hold?",
         "answer": "Use the double-bagger sequence to organize both high-leg connections while keeping the opponent close.",
         "answer_line": "Two high-leg connections controlled",
         "distractors": {
@@ -213,10 +215,11 @@
           "trap": [
             "A head-and-one-arm choke loop"
           ]
-        }
+        },
+        "id": "ab5c8aa2"
       },
       {
-        "question": "Crackhead Control to Dead Orchard: what does collect both arms require?",
+        "question": "Crackhead Control to Dead Orchard: what do you collect in the legs?",
         "answer": "Bring both opposing arms into the high enclosure before closing the triangle.",
         "answer_line": "Both opposing arms inside the legs",
         "distractors": {
@@ -227,10 +230,11 @@
           "trap": [
             "Rear hooks behind the opponent"
           ]
-        }
+        },
+        "id": "4189fbcb"
       },
       {
-        "question": "Crackhead Control to Dead Orchard: what does close the high triangle require?",
+        "question": "Crackhead Control to Dead Orchard: what closes the high triangle?",
         "answer": "Form the high leg triangle around the shoulder line with both arms contained and no finishing pressure applied.",
         "answer_line": "A figure-four around both shoulders",
         "distractors": {
@@ -241,10 +245,11 @@
           "trap": [
             "A shoulder lock already finished"
           ]
-        }
+        },
+        "id": "9ac8e4a6"
       },
       {
-        "question": "Crackhead Control to Dead Orchard: what does confirm dead orchard require?",
+        "question": "Crackhead Control to Dead Orchard: what confirms Dead Orchard?",
         "answer": "The success is Dead Orchard Control/Bottom. An armbar requires its own wrist and elbow control after this checkpoint.",
         "answer_line": "Both-arm enclosure before an armbar",
         "distractors": {
@@ -255,7 +260,8 @@
           "trap": [
             "An ankle grip below the hips"
           ]
-        }
+        },
+        "id": "34c7d38e"
       }
     ],
     "safety_considerations": "Practice cooperatively with controlled movement. Stop at any tap, verbal signal, or distress; release all joint or neck pressure before changing direction. Do not force a trapped knee, shoulder, or neck to preserve the route."
@@ -335,16 +341,19 @@
     ],
     "flashcards": [
       {
-        "question": "Against Crackhead Control to Dead Orchard, what connection do you address first?",
-        "answer": "Keep your elbows compact before both arms enter the high legs."
+        "question": "Crackhead to Dead Orchard, defending: what connection comes first?",
+        "answer": "Keep your elbows compact before both arms enter the high legs.",
+        "id": "ee2632ca"
       },
       {
         "question": "Against Crackhead Control to Dead Orchard, when must you stop moving?",
         "answer": "Stop at a tap, verbal signal, distress, or a loaded joint or neck. Release before changing direction."
       },
       {
-        "question": "Against Crackhead Control to Dead Orchard, does interrupting one grip guarantee a new position?",
-        "answer": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed."
+        "question": "Crackhead Control to Dead Orchard: one grip broken, what do you check?",
+        "answer": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed.",
+        "answer_line": "The remaining body and leg controls",
+        "id": "68ece58a"
       }
     ],
     "training_progressions": [

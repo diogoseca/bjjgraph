@@ -74,7 +74,7 @@ description: "Execute the Butterfly Guard Pull in BJJ. Master grip sequences, ti
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What grips must you establish before initiating the butterfly guard pull and why?",
+      "name": "Butterfly Guard Pull in gi: which grips do you take before you sit?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "You must establish at least one dominant controlling grip before initiating the sit. In gi, a cross collar grip combined with a same-side sleeve grip controls both the opponent's posture and one arm. In no-gi, a collar tie with wrist control provides equivalent connection. The grip serves as the physical tether that maintains connection throughout the descent — without it, the sitting motion creates separation that allows the opponent to disengage, sprawl, or begin passing before your guard structure forms. The grip also enables you to pull the opponent's weight forward during the sit, preventing them from maintaining a strong upright base."
@@ -82,7 +82,7 @@ description: "Execute the Butterfly Guard Pull in BJJ. Master grip sequences, ti
     },
     {
       "@type": "Question",
-      "name": "Your opponent begins stepping backward as you start to sit — how do you adjust?",
+      "name": "Butterfly Guard Pull, they step back as you sit: how do you adjust?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "If the opponent retreats as you initiate the sit, your response depends on timing. If you have not committed your hips past the point of no return, abort the pull and return to standing to re-engage from a better distance. If you are already committed to sitting, accelerate the pull by driving your feet forward between their legs to chase the hooks while using maximum grip tension to prevent full disengagement. You can also convert to a seated guard with feet on their hips to maintain distance control, then work to re-establish butterfly hooks from the seated position once you recover the connection."
@@ -90,7 +90,7 @@ description: "Execute the Butterfly Guard Pull in BJJ. Master grip sequences, ti
     },
     {
       "@type": "Question",
-      "name": "What is the most critical body position during the landing phase of the butterfly guard pull?",
+      "name": "Butterfly Guard Pull landing: which body position matters most?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The most critical position is maintaining an upright seated posture with your chest driven forward toward the opponent immediately upon landing. Your spine should be vertical or slightly inclined forward, with your core fully engaged and your head up. This upright posture is essential because it preserves the biomechanical leverage needed for butterfly sweeps — the hooks can only generate effective elevation when your torso provides a counterbalancing pull through your grips. Landing flat on your back eliminates this leverage entirely and converts an offensive guard pull into a defensive scramble against an opponent with postural advantage."
@@ -98,7 +98,7 @@ description: "Execute the Butterfly Guard Pull in BJJ. Master grip sequences, ti
     },
     {
       "@type": "Question",
-      "name": "When is the optimal timing window for executing the butterfly guard pull?",
+      "name": "Butterfly Guard Pull: when is the best moment to pull?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The optimal window is when your opponent is advancing forward with their weight committed, such as stepping in to engage grips, driving forward with collar pressure, or responding to your forward feint. This forward momentum compounds with your pulling motion, making it extremely difficult for them to sprawl or disengage in time. The worst timing is when the opponent is retreating, circling laterally, or has their weight settled back on their heels with a wide base. Reading weight distribution and forward commitment through your grip connection is the primary skill for identifying the pull window."
@@ -114,7 +114,7 @@ description: "Execute the Butterfly Guard Pull in BJJ. Master grip sequences, ti
     },
     {
       "@type": "Question",
-      "name": "Your opponent immediately applies heavy top pressure after you pull — what is your response?",
+      "name": "Butterfly Guard Pull, they drive in heavy: what do you do first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "If they drive forward with heavy pressure immediately after the pull, this forward momentum actually feeds your butterfly sweeps. Time an elevator sweep by driving one hook upward while pulling their upper body in the same direction with your grips to create rotational force. If the pressure is too heavy and too fast for an immediate sweep, absorb it by framing with your forearms against their shoulders while maintaining hook contact under their thighs. If hooks are compromised under extreme pressure, transition to deep half guard by swimming under their chest toward their far hip while keeping at least one leg entanglement to prevent a clean pass."

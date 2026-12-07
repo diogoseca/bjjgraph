@@ -90,7 +90,7 @@ description: "How to execute Gift Wrap Transition in BJJ. Attacking perspective 
     },
     {
       "@type": "Question",
-      "name": "Your opponent keeps their arms tight to their body - how do you create the Gift Wrap entry?",
+      "name": "Gift Wrap from High Mount, arms tight: how do you enter?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Use submission feints to force defensive arm extension. Attack an Ezekiel choke, collar choke, or americana - any threat that forces them to use their arms defensively. As they push on your attacking arm or extend to create frames, immediately abandon the submission attempt and attack the exposed arm for the Gift Wrap. Their defensive reaction creates the arm isolation you need."
@@ -98,7 +98,7 @@ description: "How to execute Gift Wrap Transition in BJJ. Attacking perspective 
     },
     {
       "@type": "Question",
-      "name": "What is the critical relationship between mount control and the Gift Wrap Transition?",
+      "name": "Gift Wrap from High Mount: what must you keep first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Mount control must be maintained throughout the transition - the Gift Wrap is an enhancement to mount, not a replacement for it. Your knees must stay tight near their armpits, your weight must stay forward, and your hips must stay heavy. If you neglect mount fundamentals while focusing on the arm trap, you risk losing the entire position. Establish solid mount first, then add the arm trap while maintaining all mount control principles."
@@ -106,7 +106,7 @@ description: "How to execute Gift Wrap Transition in BJJ. Attacking perspective 
     },
     {
       "@type": "Question",
-      "name": "They grip-fight your wrist control as you thread from high mount: what adjustment do you make?",
+      "name": "High Mount Gift Wrap, they grip-fight your wrist: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Their grip fighting on your wrist control hand is occupying their free arm. Threaten their exposed neck with your threading arm side - this forces a defensive priority shift. They must choose between continuing to fight your wrist grip or defending their neck. Either choice opens an opportunity: if they release your wrist to defend neck, complete the wrap immediately. If they continue grip fighting, attack the neck."
@@ -114,7 +114,7 @@ description: "How to execute Gift Wrap Transition in BJJ. Attacking perspective 
     },
     {
       "@type": "Question",
-      "name": "How do you respond when the opponent bridges explosively during the Gift Wrap entry?",
+      "name": "Gift Wrap entry, they bridge explosively: how do you respond?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Post your free hand wide toward their head to create a stable tripod base while driving your hips down into their chest. The key is anticipating the bridge and loading your weight forward before they complete the explosive movement. If you're already committed to the threading, continue the wrap - your forward pressure should absorb their bridge. Use their settling movement after the bridge fails to complete the arm trap."

@@ -93,7 +93,7 @@
     ],
     "flashcards": [
       {
-        "question": "Your opponent bridges explosively under your Z-Lock Half Guard top — how do you keep control?",
+        "question": "Z-Lock Half Guard top, they bridge hard: how do you keep control?",
         "answer": "When opponent bridges, drive your weight forward and low rather than posting on hands. Increase shoulder pressure into their chest while keeping hips heavy on their trapped leg. Use your posted leg to widen base in direction of the bridge. The key is staying connected and heavy rather than lifting up to regain balance, which creates the space they need to escape.",
         "answer_line": "Stay heavy, drive shoulder forward",
         "distractors": {
@@ -104,7 +104,8 @@
           "trap": [
             "Lift hips to ride the bridge"
           ]
-        }
+        },
+        "id": "23d5de34"
       },
       {
         "question": "What three contact points must you maintain in Z-Lock Half Guard top?",
@@ -121,7 +122,7 @@
         }
       },
       {
-        "question": "How do you shut down the underhook recovery from Z-Lock Half Guard top?",
+        "question": "Z-Lock Half Guard top: how do you shut down their underhook recovery?",
         "answer": "Prevent underhook recovery by controlling opponent's inside arm with your nearside hand, keeping their elbow pinned to their ribs or controlled at the wrist. If they begin threading their arm, immediately swim your arm over theirs to establish your own underhook, or drive crossface pressure that flattens their shoulder to the mat. The underhook battle is won through anticipation - address it before they fully establish rather than fighting an established underhook.",
         "answer_line": "Pin inside arm before it threads",
         "distractors": {
@@ -132,10 +133,11 @@
           "trap": [
             "Release the arm to re-angle"
           ]
-        }
+        },
+        "id": "c388a572"
       },
       {
-        "question": "Which grips take priority when maintaining Z-Lock Half Guard Top in no-gi versus gi scenarios?",
+        "question": "Z-Lock Half Guard top, gi or no-gi: which grip takes priority?",
         "answer": "In no-gi, prioritize wrist control on their inside arm and head-arm control through crossface or underhook position. In gi, add collar grip options - a deep cross-collar grip provides excellent posture control while sleeve grips limit their framing ability. Regardless of attire, controlling the inside arm remains highest priority as this prevents both underhook recovery and effective frames.",
         "answer_line": "Inside-arm control always priority",
         "distractors": {
@@ -146,10 +148,11 @@
           "trap": [
             "Grip legs, ignore the inside arm"
           ]
-        }
+        },
+        "id": "0e25e78d"
       },
       {
-        "question": "How do you apply your weight in Z-Lock Half Guard top without gassing out?",
+        "question": "Z-Lock Half Guard top: how do you apply weight without gassing out?",
         "answer": "Effective pressure application comes from skeletal alignment rather than muscular tension. Drive weight through your shoulder bone into their chest and let your hips sink heavy onto their trapped leg. Keep hands light for grip adjustments rather than supporting weight. Your head should be low and heavy, letting gravity do the work. This structural pressure is sustainable for extended periods while constant muscular squeezing leads to rapid fatigue.",
         "answer_line": "Skeletal weight, not muscle squeeze",
         "distractors": {
@@ -160,10 +163,11 @@
           "trap": [
             "Grip fiercely, tense whole body"
           ]
-        }
+        },
+        "id": "79b75ac5"
       },
       {
-        "question": "They get a knee shield in despite your Z-Lock top — how do you recover dominant pressure?",
+        "question": "Z-Lock top, they get a knee shield in: how do you recover pressure?",
         "answer": "When opponent establishes knee shield, first control their shield knee by gripping behind it with your free hand. Drive the knee to the mat while maintaining shoulder pressure on their upper body. As the knee clears, immediately re-establish your Z-lock positioning with your knee across their hip before they can recreate the frame. The key is addressing the knee shield while never losing upper body pressure that prevents them from turning into you.",
         "answer_line": "Control knee, drive down, re-lock",
         "distractors": {
@@ -174,10 +178,11 @@
           "trap": [
             "Release upper pressure to reset"
           ]
-        }
+        },
+        "id": "f6d346cf"
       },
       {
-        "question": "In Z-Lock top, how do you save energy against constant hand-fighting and frames from bottom?",
+        "question": "Z-Lock top, they hand-fight and frame: how do you save energy?",
         "answer": "Rather than constantly fighting their hands, use positional pressure to make their frames ineffective. Heavy shoulder pressure limits how much their frames can create space. Strip grips methodically using short, efficient movements rather than extended arm wrestling. When they exhaust energy creating frames that don't move you, they'll slow down. Stay patient with steady pressure rather than bursts of explosive effort that drain your cardio equally.",
         "answer_line": "Use pressure, not hand-fighting",
         "distractors": {
@@ -188,10 +193,11 @@
           "trap": [
             "Arm-wrestle their frames nonstop"
           ]
-        }
+        },
+        "id": "2d7a811c"
       },
       {
-        "question": "They turn away from your Z-Lock top — how do you recover the position rather than transition?",
+        "question": "Z-Lock top, they turn away: how do you recover the position?",
         "answer": "If committed to recovering Z-Lock rather than taking the back, immediately drive your shoulder back into their chest while pulling with your underhook or overhook to turn them flat. Re-establish your knee across their hip by circling it back into position as you flatten them. The window for recovery is brief - if they complete the turn to turtle, you're better served transitioning to turtle attacks rather than forcing them flat again. Prevention through heavy pressure is easier than recovery.",
         "answer_line": "Drive shoulder back, flatten fast",
         "distractors": {
@@ -202,7 +208,8 @@
           "trap": [
             "Force flat once they've turtled"
           ]
-        }
+        },
+        "id": "10f3a0bf"
       }
     ],
     "decision_tree": [
@@ -826,7 +833,7 @@
   },
   "flashcards_position": [
     {
-      "question": "What leg configuration defines the Z-Lock Half Guard and gives it its name?",
+      "question": "Z-Lock Half Guard: what do your two legs do to the trapped leg?",
       "answer": "The bottom player's two legs form a 'Z' shape around the top player's trapped leg: one leg establishes a lockdown by hooking behind the opponent's ankle and stretching the trapped leg away, while the other leg acts as a butterfly hook positioned under the opponent's opposite thigh. Viewed from above, the stretched lockdown leg and the elevated butterfly leg create the angular Z geometry. This dual-leg system is the structural signature of the position and separates it from a single-function leg entanglement. Both legs work in opposition to each other, one pulling and stretching while the other lifts and elevates.",
       "answer_line": "Lockdown stretch + butterfly hook",
       "distractors": {
@@ -837,7 +844,8 @@
         "trap": [
           "Both legs squeeze the same knee"
         ]
-      }
+      },
+      "id": "a268e8ea"
     },
     {
       "question": "Why does the Z-Lock create a genuine dilemma that a standard lockdown does not?",

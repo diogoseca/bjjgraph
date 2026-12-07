@@ -715,7 +715,7 @@
     ],
     "flashcards": [
       {
-        "question": "What are the essential grips required to maintain effective Squid Guard control?",
+        "question": "Squid Guard: which grips do you need at minimum?",
         "answer": "The primary grip is on the opponent's lapel, wrapped around their leg or body to create constant tension and restrict their mobility. Secondary grips include sleeve control on their far arm to prevent grip stripping, and collar grip to break their posture. The lapel grip is non-negotiable - without it, Squid Guard degenerates into standard De La Riva and loses its unique advantages. At minimum, maintain the lapel wrap plus one upper body grip.",
         "answer_line": "Lapel wrap plus one upper grip",
         "distractors": {
@@ -726,10 +726,11 @@
           "trap": [
             "Drop lapel for double unders"
           ]
-        }
+        },
+        "id": "5bd331a2"
       },
       {
-        "question": "How should you distribute your weight and position your hips to maximize guard retention?",
+        "question": "Squid Guard, bottom: how should your hips sit to retain guard?",
         "answer": "Keep your hips angled at approximately 45 degrees to your opponent rather than flat on your back. This angle creates better leverage for sweeps and makes it harder for them to stack or pressure pass. Your weight should be slightly on the hip of your non-threading leg, which allows rapid hip adjustment and creates rotational power. Avoid being flat - it eliminates your mobility and sweep potential.",
         "answer_line": "Angle hips 45°, not flat",
         "distractors": {
@@ -740,10 +741,11 @@
           "trap": [
             "Lie flat on your back"
           ]
-        }
+        },
+        "id": "966a2c9d"
       },
       {
-        "question": "Your opponent starts standing upright with good posture - what immediate threat should you create?",
+        "question": "Squid Guard, they stand tall: what threat do you create right away?",
         "answer": "When they stand tall with neutral weight distribution, attack with sweeping movements that exploit their height and narrow base. Pull the lapel to break their posture while simultaneously extending your threading leg to elevate their far leg. This combination of pulling and lifting creates immediate off-balancing that threatens sweeps. The taller they stand, the more vulnerable they are to elevation-based attacks.",
         "answer_line": "Pull lapel, lift leg to sweep",
         "distractors": {
@@ -754,10 +756,11 @@
           "trap": [
             "Release lapel, try to stand"
           ]
-        }
+        },
+        "id": "d49fdf27"
       },
       {
-        "question": "Your opponent drives forward heavy to stack you from Squid Guard - how do you respond?",
+        "question": "Squid Guard, they drive forward to stack you: what do you do?",
         "answer": "Use their forward momentum against them by initiating back take sequences. When they drive forward, they're essentially loading your guard and creating the energy you need for inversions. Time your berimbolo or Kiss of the Dragon entry to their forward pressure, using their momentum to accelerate your rotation underneath them. The key is recognizing their commitment early and initiating your inversion before they flatten you.",
         "answer_line": "Use pressure to berimbolo",
         "distractors": {
@@ -768,10 +771,11 @@
           "trap": [
             "Flatten out and turtle up"
           ]
-        }
+        },
+        "id": "a2c866e2"
       },
       {
-        "question": "What is the primary danger to your threading leg and how do you protect it?",
+        "question": "Squid Guard: how do you protect your threading leg from leg locks?",
         "answer": "The threading leg is exposed to leg lock attacks, particularly heel hooks and kneebars, when opponents recognize the vulnerability. Protect it by maintaining constant movement and tension - a stationary threading leg is an easy target. If you sense them reaching for your heel or shifting to attack the leg, immediately withdraw the thread and transition to Spider Guard or Lasso Guard. Never allow them to isolate the threading leg with both hands.",
         "answer_line": "Stay active, pull leg if isolated",
         "distractors": {
@@ -782,7 +786,8 @@
           "trap": [
             "Let them isolate it, muscle out"
           ]
-        }
+        },
+        "id": "d649d6af"
       },
       {
         "question": "How do you recover when your opponent strips your lapel grip?",
@@ -799,7 +804,7 @@
         }
       },
       {
-        "question": "Your opponent turns away from your threading leg pressure - what attack sequence should you follow?",
+        "question": "Squid Guard, they turn away from your threading leg: what do you do?",
         "answer": "When they turn away, they're exposing their back to escape your leg pressure. Immediately pursue with back take sequences - use your threading leg to follow their hip rotation while pulling on your lapel and upper body grips to accelerate their turn. Your non-threading leg should hook their hip to prevent them from completing a full escape. The goal is to convert their defensive turn into your offensive back take before they can stabilize in a new position.",
         "answer_line": "Chase the turn, hook to back",
         "distractors": {
@@ -810,10 +815,11 @@
           "trap": [
             "Stay still and reset guard"
           ]
-        }
+        },
+        "id": "6fd13cdb"
       },
       {
-        "question": "How do you manage energy expenditure while maintaining active Squid Guard?",
+        "question": "Squid Guard: how do you save energy while keeping it active?",
         "answer": "Squid Guard is energy-intensive due to the constant tension required. Manage energy by using frame-based distance control with your non-threading leg rather than pure muscular effort. Let the lapel wrap do most of the work - properly wrapped, it creates mechanical restriction that doesn't require constant pulling. Recognize when to transition out of Squid Guard if opponent is successfully defending without advancing, rather than depleting yourself trying to force attacks from a stalemated position.",
         "answer_line": "Frame with legs, let lapel work",
         "distractors": {
@@ -824,7 +830,8 @@
           "trap": [
             "Grip and pull as hard as possible"
           ]
-        }
+        },
+        "id": "06253315"
       }
     ],
     "clips": [
@@ -839,7 +846,7 @@
   },
   "flashcards_position": [
     {
-      "question": "What structural configuration defines Squid Guard and distinguishes it from a standard open guard?",
+      "question": "Squid Guard: what setup sets it apart from a standard open guard?",
       "answer": "Squid Guard is an asymmetrical lapel guard in which the bottom player threads one leg behind the top player's knee as a deep hook while simultaneously wrapping the top player's own lapel around that same leg or the body. The defining feature is the combination of a hook and a fabric tether working on the same limb, which no bilateral open guard offers. This pairing creates a mechanical anchor that resists both extraction of the hook and disengagement by the top player. Without the lapel wrap the configuration collapses into ordinary De La Riva, so the lapel-plus-hook coupling is what makes the position what it is.",
       "answer_line": "Deep hook plus lapel wrap combo",
       "distractors": {
@@ -850,10 +857,11 @@
         "trap": [
           "Just a standard De La Riva hook"
         ]
-      }
+      },
+      "id": "b656897e"
     },
     {
-      "question": "Why is the lapel wrap the anchoring control point of Squid Guard for both players?",
+      "question": "Squid Guard: why is the lapel wrap the anchor for both players?",
       "answer": "The lapel wrap converts the top player's own gi into a semi-rigid tether that mechanically restricts their leg and posture without requiring the bottom player to spend continuous muscular effort. Because the fabric is looped around a limb, tension is maintained even during transitions, giving the bottom player a persistent anchor and forcing the top player to actively clear it before any normal passing mechanics work. For the top player, the lapel is the primary thing that must be stripped or unwrapped; for the bottom player, it is the element that must be preserved above all others. This shared centrality is why both roles orient their entire strategy around the fabric connection rather than the hook alone.",
       "answer_line": "Fabric tether, no muscle needed",
       "distractors": {
@@ -864,7 +872,8 @@
         "trap": [
           "Trade lapel for a sleeve grip"
         ]
-      }
+      },
+      "id": "17f18c6e"
     },
     {
       "question": "How does the deep hook behind the knee shape the base and posture battle in Squid Guard?",

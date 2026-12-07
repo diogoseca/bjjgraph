@@ -336,7 +336,7 @@
     ],
     "flashcards": [
       {
-        "question": "How do you keep top kneebar control when your opponent tries to create distance?",
+        "question": "Top Kneebar Control, they try to create distance: how do you keep it?",
         "answer": "The primary mechanism is maintaining constant hip connection to the opponent's knee joint while using your body weight to drive pressure downward. Keep your hips tight against their knee, use your arms to pull the leg close to your torso, and distribute weight to prevent them from creating space. If they push, follow their movement while maintaining the grip connection.",
         "answer_line": "Hip pressure, pull leg tight",
         "distractors": {
@@ -347,10 +347,11 @@
           "trap": [
             "Let go to reset grip"
           ]
-        }
+        },
+        "id": "72a55c7e"
       },
       {
-        "question": "How do you adjust your base when they bridge explosively during a top kneebar?",
+        "question": "Top Kneebar, they bridge explosively: how do you adjust your base?",
         "answer": "When opponent bridges, immediately widen your base by posting with your free hand and spreading your knees apart for stability. Do not fight the bridge directly - instead, ride it out while maintaining grip on the leg. Absorb the movement by lowering your center of gravity and keeping weight distributed forward. Once the bridge subsides, immediately re-consolidate position before continuing the finish.",
         "answer_line": "Widen base, ride out bridge",
         "distractors": {
@@ -361,10 +362,11 @@
           "trap": [
             "Release leg to stop the bridge"
           ]
-        }
+        },
+        "id": "2816357d"
       },
       {
-        "question": "What are the essential grips for maintaining top kneebar control position?",
+        "question": "Top Kneebar Control: what grip holds their leg?",
         "answer": "The essential grips involve a figure-four or gable grip configuration around the opponent's lower leg, with arms wrapped near the ankle and lower calf. One arm typically cups under the Achilles area while the other reinforces from above. The grip should be tight enough to prevent leg extraction but positioned to allow quick adjustment for finishing. Hands should be interlocked with elbows squeezed together.",
         "answer_line": "Figure-four grip near ankle",
         "distractors": {
@@ -375,10 +377,11 @@
           "trap": [
             "Grab the foot with one hand only"
           ]
-        }
+        },
+        "id": "7be7bc09"
       },
       {
-        "question": "They defend your kneebar with a bent knee and frames—what adjustment do you make?",
+        "question": "Top Kneebar, they defend with a bent knee and frames: what do you do?",
         "answer": "When opponent defends with bent knee and frames, first address the frames by using shoulder pressure or switching to a crossface to eliminate them. Then work to break their posture by pulling the leg tight while driving your hips forward. If the finish remains defended after 5-10 seconds, abandon the kneebar and transition to positional advancement such as knee cut pass or mount rather than wasting energy on a defended submission.",
         "answer_line": "Clear frames, then straighten knee",
         "distractors": {
@@ -389,10 +392,11 @@
           "trap": [
             "Keep grinding past 10 seconds"
           ]
-        }
+        },
+        "id": "434e6e80"
       },
       {
-        "question": "How do you apply pressure effectively from top kneebar control without losing positional hierarchy?",
+        "question": "Top Kneebar Control: how do you apply pressure and keep your position?",
         "answer": "Apply pressure through a combination of hip drive against the knee, chest weight on the opponent's body, and continuous pulling with the arms. Keep your center of gravity low and forward rather than sitting upright. The key is distributing weight across multiple contact points so no single point bears all the pressure. Never fully commit to the finish at the expense of base - maintain ability to recover dominant top position if the submission fails.",
         "answer_line": "Hip drive, low base, stay ready",
         "distractors": {
@@ -403,10 +407,11 @@
           "trap": [
             "Abandon base to finish faster"
           ]
-        }
+        },
+        "id": "2b61d2f4"
       },
       {
-        "question": "Passing to a top kneebar, what movements should you anticipate from your opponent?",
+        "question": "Top Kneebar Control, passing in: what moves do you expect from them?",
         "answer": "Anticipate three primary reactions: first, hip escape attempts to recover guard; second, turning away to turtle position; third, explosive bridges to create space. Read their hip movement early - if hips turn toward you, prepare for guard recovery; if away, follow to turtle attacks. During transition, maintain continuous pressure and secure the leg before committing fully. Keep weight forward to minimize their ability to generate explosive movement.",
         "answer_line": "Read hips: escape, turtle, bridge",
         "distractors": {
@@ -417,10 +422,11 @@
           "trap": [
             "Release pressure to check position"
           ]
-        }
+        },
+        "id": "965dfc98"
       },
       {
-        "question": "What is the most efficient energy management strategy when hunting for kneebars from top position?",
+        "question": "Top Kneebar hunting: how do you manage your energy most efficiently?",
         "answer": "Efficient energy management means using positional pressure rather than muscular effort to maintain control. Rely on body weight and skeletal alignment rather than gripping strength. Set time limits for finish attempts - if no significant progress in 15-20 seconds, transition to positional advancement. Rest by consolidating dominant position before attacking again. Never continuously chase a defended submission as this depletes energy while opponent conserves theirs.",
         "answer_line": "Use weight, set finish time limits",
         "distractors": {
@@ -431,10 +437,11 @@
           "trap": [
             "Keep attacking past 20 seconds"
           ]
-        }
+        },
+        "id": "dcb7a8c6"
       },
       {
-        "question": "Your opponent partially escapes and inserts a knee shield—how do you handle the kneebar?",
+        "question": "Top Kneebar Control, they insert a knee shield: what do you do next?",
         "answer": "When opponent inserts knee shield, immediately shift priority from kneebar finish to preventing full guard recovery. Use your free arm to pin their shield leg while maintaining grip on the original target leg. Either: 1) switch to passing the knee shield using knee cut mechanics while maintaining leg grip for potential re-entry, or 2) abandon the kneebar entirely and prioritize securing side control. Do not force the kneebar against an established shield as this creates a stalemate favoring the defender.",
         "answer_line": "Pin shield leg, pass or abandon",
         "distractors": {
@@ -445,7 +452,8 @@
           "trap": [
             "Keep pulling against the shield"
           ]
-        }
+        },
+        "id": "fb226ad1"
       }
     ],
     "clips": []
@@ -725,7 +733,7 @@
     ],
     "flashcards": [
       {
-        "question": "How do you keep bottom kneebar control as your opponent pulls their leg free?",
+        "question": "Bottom kneebar control, they pull their leg free: how do you keep it?",
         "answer": "The primary mechanism combines three elements: maintaining a tight leg entanglement with your inside or outside leg hooked behind their knee, keeping constant pulling pressure with your arms around their lower leg, and staying hip-connected to their knee joint. When they pull, follow with your hips rather than just your arms - use your entire body to stay connected. The leg hook prevents extraction while arms control the angle.",
         "answer_line": "Hook leg, follow with hips",
         "distractors": {
@@ -736,10 +744,11 @@
           "trap": [
             "Release hook to reposition"
           ]
-        }
+        },
+        "id": "9b61153b"
       },
       {
-        "question": "How should you adjust when your opponent starts rotating their hips to defend the kneebar?",
+        "question": "Bottom kneebar control, they rotate their hips: how do you adjust?",
         "answer": "When opponent rotates their hips, read the direction of rotation. If they rotate away from you, follow their hips and transition to saddle or inside ashi position which is exposed by their movement. If they rotate toward you, maintain the entanglement while adjusting your angle to follow. Never fight their rotation directly - instead, use it to flow to positions that become available. Their rotation often exposes heel hook opportunities.",
         "answer_line": "Follow rotation into saddle",
         "distractors": {
@@ -750,7 +759,8 @@
           "trap": [
             "Force the kneebar through rotation"
           ]
-        }
+        },
+        "id": "17e186d6"
       },
       {
         "question": "What are the essential grips for maintaining bottom kneebar control?",
@@ -767,7 +777,7 @@
         }
       },
       {
-        "question": "Your opponent is attempting to step over your entangled leg - what immediate action should you take?",
+        "question": "Kneebar Control, they step over your leg: what do you do first?",
         "answer": "When opponent attempts to step over, this creates a critical decision point. Either: 1) immediately transition to single leg X-guard by elevating their stepping leg and inserting your free leg as a hook, turning their escape attempt into a sweep opportunity; or 2) follow their stepping motion to enter saddle position by threading your legs to the backside. Never allow a free step-over without reaction - their movement should trigger your transition.",
         "answer_line": "Elevate leg into single leg X",
         "distractors": {
@@ -778,10 +788,11 @@
           "trap": [
             "Release leg to avoid the pass"
           ]
-        }
+        },
+        "id": "62f480a0"
       },
       {
-        "question": "How do you apply finishing pressure effectively from bottom kneebar control?",
+        "question": "Bottom kneebar control: how do you apply the finishing pressure?",
         "answer": "Effective finishing pressure comes from hip drive and back arch rather than arm strength. Pull the leg tight to your chest with arms, then bridge your hips forward while arching your back to create hyperextension against their knee. Your hips should be positioned slightly below their knee joint to create optimal leverage. The finish is a full-body movement - arms hold, hips and back drive. Pinch your knees together during the finish for additional control.",
         "answer_line": "Arch back, drive hips forward",
         "distractors": {
@@ -792,10 +803,11 @@
           "trap": [
             "Let hips drift above the knee"
           ]
-        }
+        },
+        "id": "03a7f0d0"
       },
       {
-        "question": "What movement patterns should you anticipate from an opponent defending bottom kneebar control?",
+        "question": "Kneebar Control, bottom: which defensive moves should you watch for?",
         "answer": "Anticipate four primary defensive patterns: leg extraction (pulling the leg out forcefully), hip rotation (turning toward or away from pressure), stepping over the entanglement, and driving forward to smash pass. Each defense opens specific transitions - extraction exposes ankle for straight ankle lock, rotation exposes saddle entry, step-over creates sweep opportunity, and forward pressure can be redirected into submissions. Read their weight shift and hip movement to predict which defense they'll attempt.",
         "answer_line": "Watch extraction, rotate, step-over",
         "distractors": {
@@ -806,10 +818,11 @@
           "trap": [
             "Ignore their weight shifts"
           ]
-        }
+        },
+        "id": "69dc9606"
       },
       {
-        "question": "What is the most efficient energy management approach when attacking from bottom kneebar control?",
+        "question": "Bottom Kneebar Control: how do you manage energy while attacking?",
         "answer": "Efficient energy management means setting clear finish windows (10-15 seconds of committed attack) and immediately transitioning when defense is established. Use leg entanglement for control rather than gripping strength. Alternate between submission threat and positional consolidation to recover grip endurance. If opponent is completely defending the knee, flow to ankle or heel attacks rather than forcing. Accept that bottom leg attacks require more energy than top position - transition to sweeps if becoming fatigued.",
         "answer_line": "Set finish windows, then rest",
         "distractors": {
@@ -820,10 +833,11 @@
           "trap": [
             "Never let go of the entanglement"
           ]
-        }
+        },
+        "id": "5cab04d4"
       },
       {
-        "question": "Your opponent has their leg halfway out and is making distance—how do you recover?",
+        "question": "Kneebar Control, their leg is halfway out: how do you recover?",
         "answer": "When opponent creates distance mid-extraction, you have a narrow window to act. Options: 1) chase with your hips while maintaining whatever grip remains, potentially transitioning to 50-50 as they disengage; 2) use their backward momentum to technical stand up and follow into standing leg attack position; 3) accept the escape and immediately re-guard to establish open guard before they can consolidate passing position. Do not continue pulling against a fully committed extraction - redirect energy to the next position.",
         "answer_line": "Chase hips or transition to 50-50",
         "distractors": {
@@ -834,7 +848,8 @@
           "trap": [
             "Chase the leg with arms only"
           ]
-        }
+        },
+        "id": "2559609b"
       }
     ],
     "clips": []

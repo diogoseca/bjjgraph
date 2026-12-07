@@ -68,7 +68,7 @@ description: "The bottom Buggy holder exchanges the arm-and-leg loop for a leg t
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Buggy Choke to Triangle Control: what does identify the holder require?",
+      "name": "Buggy Choke to Triangle Control: which player holds the start?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Begin as the bottom player holding the same-side arm-and-leg Buggy loop beneath side control."
@@ -76,7 +76,7 @@ description: "The bottom Buggy holder exchanges the arm-and-leg loop for a leg t
     },
     {
       "@type": "Question",
-      "name": "Buggy Choke to Triangle Control: what does remove finishing pressure require?",
+      "name": "Buggy Choke to Triangle Control: what happens to neck pressure first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Unload the choke before changing the leg and arm connections."
@@ -84,7 +84,7 @@ description: "The bottom Buggy holder exchanges the arm-and-leg loop for a leg t
     },
     {
       "@type": "Question",
-      "name": "Buggy Choke to Triangle Control: what does recover the legs in front require?",
+      "name": "Buggy Choke to Triangle Control: what do you recover in front?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Recover the legs in front through the available space while keeping the knee movement comfortable."
@@ -92,7 +92,7 @@ description: "The bottom Buggy holder exchanges the arm-and-leg loop for a leg t
     },
     {
       "@type": "Question",
-      "name": "Buggy Choke to Triangle Control: what does exchange the enclosure require?",
+      "name": "Buggy Choke to Triangle Control: what enters your legs in the swap?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Exchange the Buggy loop for a leg triangle containing the opponent's neck and one arm."
@@ -100,7 +100,7 @@ description: "The bottom Buggy holder exchanges the arm-and-leg loop for a leg t
     },
     {
       "@type": "Question",
-      "name": "Buggy Choke to Triangle Control: what does confirm bottom triangle control require?",
+      "name": "Buggy Choke to Triangle Control, bottom: what confirms the transition?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Count the transition only once Triangle Control/Bottom is secured; the actor remains the bottom holder."
@@ -108,7 +108,7 @@ description: "The bottom Buggy holder exchanges the arm-and-leg loop for a leg t
     },
     {
       "@type": "Question",
-      "name": "Buggy Choke to Triangle Control: what does recognize an interrupted route require?",
+      "name": "Buggy Choke to Triangle Control: what can interrupt the entry?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "If ordinary guard settles before the triangle exists, use a separate valid guard entry. Losing the loop can also leave Side Control/Bottom."

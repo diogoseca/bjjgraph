@@ -475,7 +475,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the earliest cue your opponent is switching from heel hook to kneebar entry?",
+        "question": "Heel hook to kneebar: what is the earliest cue they are switching?",
         "answer": "The earliest cue is the grip change - when the attacker shifts from cupping your heel to controlling your ankle and lower shin, they are repositioning for the foot trap. Simultaneously, you will feel them shrimping their hips away to create a perpendicular angle. React to the grip change immediately by bending your knee.",
         "answer_line": "Grip shifts from heel to ankle",
         "distractors": {
@@ -486,10 +486,11 @@
           "trap": [
             "Straighten your leg immediately"
           ]
-        }
+        },
+        "id": "b0329a37"
       },
       {
-        "question": "They trapped your foot in their armpit but have not triangled their legs; best defense?",
+        "question": "Kneebar, foot in armpit, no leg triangle yet: what's your defense?",
         "answer": "Turn your hips aggressively toward the attacker while using your free hand to post on their hip and push. This combines hip rotation to collapse their angle with hand pressure to create space for foot extraction. The key is acting before the leg triangle closes above your knee, as once both controls are set, escape probability drops significantly.",
         "answer_line": "Turn in, post hand, pull foot free",
         "distractors": {
@@ -500,10 +501,11 @@
           "trap": [
             "Pull your leg backward hard"
           ]
-        }
+        },
+        "id": "64c56aff"
       },
       {
-        "question": "Why is pulling your leg backward a dangerous defensive response to kneebar entry?",
+        "question": "Kneebar entry: what does pulling your leg backward add?",
         "answer": "Pulling backward extends your knee joint toward the attacker's hips, which is exactly the direction of force they need for hyperextension. The attacker is positioned to use your rearward pull as additional force for the finish. Instead, drive forward toward the attacker to collapse the angle and reduce hyperextension leverage.",
         "answer_line": "It adds hyperextension force",
         "distractors": {
@@ -514,10 +516,11 @@
           "trap": [
             "It's the safest defensive option"
           ]
-        }
+        },
+        "id": "f9f7ab0d"
       },
       {
-        "question": "The kneebar is locked with foot trap and leg triangle; what emergency defense remains?",
+        "question": "Kneebar, foot trapped and leg triangle on: what is your last defense?",
         "answer": "Clasp both hands around your own knee to resist the extension, then drive your hips forward toward the attacker to reduce the hyperextension angle. Simultaneously try to peel their top leg off your thigh by pushing at the knee. This is a survival position only - if you cannot create meaningful improvement within a few seconds, tap immediately to protect your knee ligaments.",
         "answer_line": "Clasp knee, drive hips forward",
         "distractors": {
@@ -528,10 +531,11 @@
           "trap": [
             "Straighten the leg to slip out"
           ]
-        }
+        },
+        "id": "2265088a"
       },
       {
-        "question": "How does defending the kneebar entry affect your vulnerability to heel hook attacks?",
+        "question": "50-50, defending the kneebar: how does it change your heel hook risk?",
         "answer": "Bending your knee to defend the kneebar often exposes your heel, which the attacker can exploit by switching back to heel hook. This creates the core dilemma of 50-50 defense: protecting the knee exposes the heel and vice versa. Manage this by maintaining a moderate knee bend rather than full flexion, and keep active grip fighting to prevent the attacker from capitalizing on either exposure.",
         "answer_line": "Bent knee exposes your heel",
         "distractors": {
@@ -542,7 +546,8 @@
           "trap": [
             "Fully flex the knee for safety"
           ]
-        }
+        },
+        "id": "c6f650a1"
       }
     ],
     "training_progressions": [

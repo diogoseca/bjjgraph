@@ -56,7 +56,7 @@ description: "How to defend against Gift Wrap to Technical Mount in BJJ. Recogni
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest cue that the Gift Wrap to technical mount transition is starting?",
+      "name": "Gift Wrap to technical mount: what is the earliest cue it is starting?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is the far side hook disengaging while the near side hook pressure increases or shifts to actively direct your hip rotation. This hook removal is necessary for the attacker to clear their knee across your body and is the most reliable early warning signal. Defensive action should begin the instant this is felt."
@@ -64,7 +64,7 @@ description: "How to defend against Gift Wrap to Technical Mount in BJJ. Recogni
     },
     {
       "@type": "Question",
-      "name": "Why is preventing hip flattening the most important defensive priority during the rotation?",
+      "name": "Gift Wrap, defending: why keep your hips from flattening out?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When your hips are flat on the mat, you lose all ability to shrimp, bridge, or create angles with your lower body. The attacker's knee can slide across your flat hips without resistance, making mount establishment trivially easy. Maintaining at least one hip off the mat preserves hip mobility for shrimping away, inserting knee shields, and creating the angles needed to block knee clearance."
@@ -72,7 +72,7 @@ description: "How to defend against Gift Wrap to Technical Mount in BJJ. Recogni
     },
     {
       "@type": "Question",
-      "name": "Their far hook is out and rotation begins: what two-step defense do you use?",
+      "name": "Gift Wrap, their far hook comes out: what two-step defense do you use?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "First, post your free foot on the mat and bridge your hips to prevent flattening while simultaneously shrimping your hips away from the attacker. Second, use your free arm to create a structural frame against the attacker's transitioning knee with your elbow bent, blocking it from crossing your hip line. These two actions work together - the hip movement creates distance while the frame blocks advancement."
@@ -80,7 +80,7 @@ description: "How to defend against Gift Wrap to Technical Mount in BJJ. Recogni
     },
     {
       "@type": "Question",
-      "name": "When is recovering half guard a better defensive goal than preventing the mount entirely?",
+      "name": "Gift Wrap, defending: when is half guard the better goal?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Half guard recovery becomes the better goal when the transition is already in progress and the attacker's knee is approaching your hip line. At this point, completely preventing mount requires more defensive resources than may be available with one arm trapped. Inserting your knee as a shield to catch their leg in half guard is a realistic objective that still provides sweep and escape options, whereas attempting full prevention may fail and result in undefended mount."
@@ -88,7 +88,7 @@ description: "How to defend against Gift Wrap to Technical Mount in BJJ. Recogni
     },
     {
       "@type": "Question",
-      "name": "Why should you avoid trying to recover your trapped arm during this specific transition?",
+      "name": "Gift Wrap, they start the mount transition: what do you work on first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The transition creates a narrow defensive window of approximately two to three seconds between hook removal and mount consolidation. Splitting your focus between arm recovery and mount prevention means neither gets sufficient defensive energy. The arm recovery requires shoulder rotation and hip movement that conflicts with the hip positioning needed to block the knee. Prioritize mount prevention - the arm can be addressed from whatever position results, but technical mount with Gift Wrap is the worst possible outcome."

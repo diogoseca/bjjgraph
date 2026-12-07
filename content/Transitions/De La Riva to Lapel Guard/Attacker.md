@@ -68,7 +68,7 @@ description: "How to enter lapel guard from De La Riva in BJJ. Attacking perspec
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why must you keep your De La Riva hook loaded until the lapel is wrapped behind the knee?",
+      "name": "Lapel Guard feed: why keep your De La Riva hook until the wrap sets?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The De La Riva hook holds the opponent's lead leg fixed in place while you free and thread the lapel. If you release the hook before the fabric has taken over its function behind the knee, the leg comes free and the opponent can backstep or pass, leaving you with a loose lapel grip and no leg control during a vulnerable transition. The hook and the wrap should overlap so leg control is continuous."
@@ -76,7 +76,7 @@ description: "How to enter lapel guard from De La Riva in BJJ. Attacking perspec
     },
     {
       "@type": "Question",
-      "name": "Which direction should you route the lapel relative to your own leg, and why does it matter?",
+      "name": "Lapel Guard feed: how do you route the lapel around your own shin?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "You route the lapel from inside to outside underneath your own De La Riva shin so the fabric threads behind the opponent's knee. This matters because routing the cloth over your leg produces only a cross-collar grip that does not trap the limb, whereas routing it under creates a true wrap that entangles the leg with the opponent's own gi, giving the persistent worm-guard control point."
@@ -84,7 +84,7 @@ description: "How to enter lapel guard from De La Riva in BJJ. Attacking perspec
     },
     {
       "@type": "Question",
-      "name": "What is the ideal timing window to extract the lapel during this entry?",
+      "name": "Lapel Guard feed from De La Riva: when do you extract the lapel?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The ideal window is when the opponent commits their lead-leg weight forward, typically as they posture up or stand to pass, because this fixes the lead leg in place over your hook. With the leg committed, it cannot easily retract while you reach for and thread the lapel. Attempting the extraction with their weight back lets them simply pull the leg free and lose you the hook and the guard."
@@ -92,7 +92,7 @@ description: "How to enter lapel guard from De La Riva in BJJ. Attacking perspec
     },
     {
       "@type": "Question",
-      "name": "How should you grip the lapel during the feed to avoid losing the wrap?",
+      "name": "Lapel Guard feed from De La Riva: how do you grip the lapel?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Use a relaxed, structural grip rather than a tense forearm death-grip. Hook your fingers through the fabric and let your body and hip positioning maintain tension, which preserves forearm endurance and dexterity for the precise threading and the final far-side re-grip that locks the wrap. A death-grip fatigues quickly and produces a rushed, sloppy feed that often fails to complete."
@@ -100,7 +100,7 @@ description: "How to enter lapel guard from De La Riva in BJJ. Attacking perspec
     },
     {
       "@type": "Question",
-      "name": "Why is secondary sleeve or ankle control important while you feed the lapel?",
+      "name": "Lapel Guard feed: what do you control first while feeding the lapel?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Feeding the lapel occupies your hands, so without a second point of control the opponent is free to backstep, circle, or post and pass during that window. A retained sleeve, ankle, or collar grip pins them in place and limits their escape routes, allowing you to commit both hands to the threading. You only fully commit to the feed once those escape routes are restricted."

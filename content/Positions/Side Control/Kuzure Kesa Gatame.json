@@ -83,7 +83,7 @@
     ],
     "flashcards": [
       {
-        "question": "In kuzure kesa gatame, they bridge hard toward your posting leg: how do you adjust?",
+        "question": "Kuzure Kesa Gatame, they bridge to your posting leg: what do you do?",
         "answer": "Immediately widen your base leg further from their body while simultaneously dropping your head past their far shoulder. This redirects the bridge force harmlessly across your body rather than over your base. Keep your hip pressure constant and let their bridge exhaust their energy while you remain structurally sound. If the bridge is particularly powerful, momentarily shift more weight onto your posting knee to anchor against the rolling direction.",
         "answer_line": "Widen base, drop head past shoulder",
         "distractors": {
@@ -94,10 +94,11 @@
           "trap": [
             "Bring base leg in closer"
           ]
-        }
+        },
+        "id": "182579a1"
       },
       {
-        "question": "What are the two critical control points for the trapped arm and why are both necessary?",
+        "question": "Kuzure Kesa Gatame, top: what two control points hold the trapped arm?",
         "answer": "You must control both the shoulder (through armpit pressure clamping down on their upper arm) and the wrist (through grip or arm positioning). Controlling only the wrist allows them to rotate their shoulder and thread the arm free during hip escapes. Controlling only the shoulder permits them to extend the arm and create pushing frames. Both points together create a closed kinetic chain that prevents arm recovery.",
         "answer_line": "Clamp armpit AND control wrist",
         "distractors": {
@@ -108,10 +109,11 @@
           "trap": [
             "Let go of arm, control legs"
           ]
-        }
+        },
+        "id": "f635cf95"
       },
       {
-        "question": "They push your chest to make space from kuzure kesa gatame: how do you shut it down?",
+        "question": "Kuzure Kesa Gatame, they push your chest: how do you shut it down?",
         "answer": "Stay low with your chest parallel to the mat rather than sitting upright. Their push has no leverage point when your weight is already distributed low across their torso. If needed, use your head position on their far side to redirect any pushing force. The key is preventing them from getting their elbow underneath their push - keep your chest heavy and deny the space needed for effective framing.",
         "answer_line": "Stay low, chest flat on them",
         "distractors": {
@@ -122,10 +124,11 @@
           "trap": [
             "Raise hips to create space"
           ]
-        }
+        },
+        "id": "1f44decb"
       },
       {
-        "question": "How should you distribute weight in kuzure kesa gatame for control with least energy?",
+        "question": "Kuzure Kesa Gatame: how do you split weight to save energy?",
         "answer": "Channel approximately 70% of your weight through your hip into their ribs and 30% through your chest onto their upper body. Your posting leg should be weight-bearing only for balance, not for pressure generation. Relax your upper body muscles and let skeletal alignment maintain the chest position - tension in your arms and shoulders wastes energy and actually reduces control effectiveness.",
         "answer_line": "70% hip, 30% chest, stay relaxed",
         "distractors": {
@@ -136,10 +139,11 @@
           "trap": [
             "Weight mostly through chest"
           ]
-        }
+        },
+        "id": "23475a58"
       },
       {
-        "question": "How do you use hip pressure directionally rather than just applying downward weight?",
+        "question": "Kuzure Kesa Gatame: what angle and direction do you drive your hip?",
         "answer": "Direct your hip pressure at a 45-degree angle toward their far hip, not straight down into the mat. This angular pressure prevents them from turning into you or away from you - it pins their torso in place. Think of driving your hip through their body toward their far hip bone. This directional pressure is far more controlling than simply being heavy.",
         "answer_line": "45° hip pressure toward far hip",
         "distractors": {
@@ -150,10 +154,11 @@
           "trap": [
             "Drive pressure toward their head"
           ]
-        }
+        },
+        "id": "63cc6601"
       },
       {
-        "question": "They turn into you to recover guard from kuzure kesa gatame: what do you do?",
+        "question": "Kuzure Kesa Gatame, they turn in to recover guard: what do you do?",
         "answer": "Their turn into you opens the mount transition. As they turn, slide your near knee across their belly while maintaining arm control. Their own turning motion helps you advance. If they stop turning to prevent mount, they return to the original position under your control. This creates a lose-lose dilemma where their escape attempt enables your advancement.",
         "answer_line": "Slide knee across belly to mount",
         "distractors": {
@@ -164,10 +169,11 @@
           "trap": [
             "Release arm control to reposition"
           ]
-        }
+        },
+        "id": "9d99ec88"
       },
       {
-        "question": "What are the essential grips for maintaining this position against a strong opponent?",
+        "question": "Kuzure Kesa Gatame: what grips hold it against a strong opponent?",
         "answer": "The primary grip is your armpit clamp on their trapped upper arm, reinforced by your same-side hand controlling their wrist or forearm. Your free hand posts on the mat near their far hip for base, or controls their far-side lapel in gi to prevent turning. In no-gi, your free hand can crossface or underhook their far-side neck. The grip hierarchy prioritizes armpit clamp first, wrist control second, and far-side control third.",
         "answer_line": "Armpit clamp, wrist, far-side grip",
         "distractors": {
@@ -178,10 +184,11 @@
           "trap": [
             "Underhook their near-side leg"
           ]
-        }
+        },
+        "id": "1c40e7ad"
       },
       {
-        "question": "They insert a knee shield against your kuzure kesa gatame: how do you recover position?",
+        "question": "Kuzure Kesa Gatame, they insert a knee shield: how do you recover?",
         "answer": "Do not fight the knee shield directly by trying to smash through it. Instead, maintain your arm control and use your hip to backstep around the knee shield, re-angling your body to re-establish chest-to-chest contact from a new angle. Alternatively, transition to North-South to bypass the knee entirely while keeping arm control. The knee shield only works if you engage it head-on - lateral movement defeats it while preserving your dominant grip on the trapped arm.",
         "answer_line": "Backstep around the knee shield",
         "distractors": {
@@ -192,7 +199,8 @@
           "trap": [
             "Push straight into the shield"
           ]
-        }
+        },
+        "id": "083894ce"
       }
     ],
     "decision_tree": [
@@ -519,7 +527,7 @@
     ],
     "flashcards": [
       {
-        "question": "They shift forward for an americana from kuzure kesa gatame: what escape does this open?",
+        "question": "Kuzure Kesa Gatame, they lean in for americana: which escape opens?",
         "answer": "Their forward weight shift removes pressure from your hips and creates space behind them. This is the ideal moment for a bridge and roll toward their posting leg, or to begin hip escaping away while their attention is on the submission. Their commitment to the attack opens defensive opportunities - time your explosive movement to coincide with their deepest commitment to the submission grip.",
         "answer_line": "Bridge/roll toward their base leg",
         "distractors": {
@@ -530,10 +538,11 @@
           "trap": [
             "Try to out-muscle the americana"
           ]
-        }
+        },
+        "id": "3136be91"
       },
       {
-        "question": "How should you hold your trapped arm under kuzure kesa gatame to stay safe and able to escape?",
+        "question": "Kuzure Kesa Gatame, trapped arm: how do you hold it to stay safe?",
         "answer": "Keep the trapped arm bent at approximately 90 degrees with your elbow tight to your ribs. Never let the arm fully extend (armbar threat) or collapse completely against your body (americana threat). Maintain slight internal rotation at the shoulder to prevent the americana finish angle. This defensive arm position buys time and keeps recovery options open.",
         "answer_line": "Elbow tight, arm bent at 90°",
         "distractors": {
@@ -544,10 +553,11 @@
           "trap": [
             "Straighten arm to frame off hip"
           ]
-        }
+        },
+        "id": "08b989f3"
       },
       {
-        "question": "Escaping Kuzure Kesa Gatame, how should you use your free arm instead of pushing?",
+        "question": "Kuzure Kesa Gatame bottom: how do you use your free arm?",
         "answer": "Your free arm creates structural frames that maintain minimal space during hip movement - it's not for generating pushing force. Frame against their hip or shoulder to create a wedge that prevents them from closing distance as you shrimp. Pushing wastes energy because they can simply wait for your arm to fatigue. Framing maintains space efficiently using skeletal structure.",
         "answer_line": "Frame with free arm, don't push",
         "distractors": {
@@ -558,10 +568,11 @@
           "trap": [
             "Post palm flat and shove chest"
           ]
-        }
+        },
+        "id": "72befbf6"
       },
       {
-        "question": "Under Kuzure Kesa Gatame, why not bridge straight up, and where should you bridge instead?",
+        "question": "Kuzure Kesa Gatame, bottom: which way do you bridge to escape?",
         "answer": "Bridging straight up allows your opponent to simply wait and settle their weight back down when you land - you've wasted explosive energy without creating meaningful change. Instead, bridge at a perpendicular angle targeting their posting leg. This attacks their base structure and can actually create a weight shift or roll opportunity. The angular bridge disrupts their balance rather than just lifting them temporarily.",
         "answer_line": "Bridge angled at their base leg",
         "distractors": {
@@ -572,10 +583,11 @@
           "trap": [
             "Bridge into their chest weight"
           ]
-        }
+        },
+        "id": "85c11f23"
       },
       {
-        "question": "What are the signs that your opponent is about to transition to mount, and how do you prevent it?",
+        "question": "Kuzure Kesa Gatame, bottom: how do you stop them moving to mount?",
         "answer": "Watch for them lifting their near hip or beginning to slide their knee across your belly. Their head may also begin moving toward your far side. To prevent the mount, immediately turn toward them (paradoxically), getting your back more toward the mat. This denies the space they need to slide their knee across. You may also insert your knee as a shield between your bodies during their transition attempt.",
         "answer_line": "Turn toward them, insert knee",
         "distractors": {
@@ -586,10 +598,11 @@
           "trap": [
             "Turn away to open scramble room"
           ]
-        }
+        },
+        "id": "b720c3a1"
       },
       {
-        "question": "How do you manage breathing under the constant rib pressure of this position?",
+        "question": "Kuzure Kesa Gatame, bottom: how do you breathe under the rib pressure?",
         "answer": "Force controlled diaphragmatic breathing despite the pressure - your belly should expand, not your chest. Breathe in during moments of slightly reduced pressure (when opponent adjusts or attacks) and exhale slowly during peak pressure. Panic breathing with rapid shallow breaths accelerates fatigue and clouds tactical thinking. Accept the discomfort and maintain slow, controlled breathing patterns.",
         "answer_line": "Diaphragm breathe, inhale when eased",
         "distractors": {
@@ -600,10 +613,11 @@
           "trap": [
             "Breathe into your chest, not belly"
           ]
-        }
+        },
+        "id": "df4fa2b0"
       },
       {
-        "question": "In Kuzure Kesa Gatame, when should you fight to free the trapped arm rather than escape first?",
+        "question": "Kuzure Kesa Gatame bottom: when do you fight to free the trapped arm?",
         "answer": "Prioritize arm recovery when your opponent shifts weight forward for submissions or makes adjustments - these moments reduce armpit pressure on your shoulder. If they maintain constant heavy pressure on your arm, attempting recovery wastes energy and may create submission openings. In high-pressure scenarios, work escapes like the Granby Roll that don't require arm recovery first, then recover the arm once you've changed the positional dynamic.",
         "answer_line": "Recover arm when their weight shifts",
         "distractors": {
@@ -614,10 +628,11 @@
           "trap": [
             "Yank arm free under heavy pressure"
           ]
-        }
+        },
+        "id": "a60ffcfc"
       },
       {
-        "question": "Your Kuzure Kesa Gatame escape fails and they recapture heavy control - what do you do next?",
+        "question": "Kuzure Kesa Gatame, escape fails and they recapture: what next?",
         "answer": "Return immediately to defensive breathing and structural arm positioning. Do not chain another explosive attempt right away - this burns energy against peak pressure. Reset your frames, recover mentally, and wait for the next timing window (their adjustment, submission attempt, or fatigue-induced pressure reduction). Failed escapes are expected; the key is not compounding the energy loss with additional poorly-timed attempts.",
         "answer_line": "Reset frames and breathe, wait",
         "distractors": {
@@ -628,7 +643,8 @@
           "trap": [
             "Immediately attempt escape again"
           ]
-        }
+        },
+        "id": "1308e357"
       }
     ],
     "decision_tree": [

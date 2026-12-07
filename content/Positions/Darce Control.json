@@ -275,7 +275,7 @@
     ],
     "flashcards": [
       {
-        "question": "With Darce control, they turn their shoulders toward you—what adjustment do you make?",
+        "question": "Darce, they turn their shoulders toward you: what do you do?",
         "answer": "When the opponent begins turning their shoulders toward you, immediately sprawl your hips back and increase shoulder pressure into the side of their head to prevent the turn from completing. If they continue turning, transition to mount by stepping your leg over their body or take the back if they fully commit to the turn. Never allow them to establish inside position by getting their chest to face yours, as this compromises the arm-in choke structure.",
         "answer_line": "Sprawl hips, drive shoulder pressure",
         "distractors": {
@@ -286,10 +286,11 @@
           "trap": [
             "Release grip to re-adjust angle"
           ]
-        }
+        },
+        "id": "631c1907"
       },
       {
-        "question": "What are the essential grip configurations for maintaining Darce control position?",
+        "question": "Darce control top: which grip and elbow position hold it?",
         "answer": "The primary grip is a figure-four lock where your choking arm threads under opponent's armpit, around their neck, and your hand grabs your own bicep while your free hand controls opponent's shoulder or head. Alternative grips include gable grip (palm-to-palm) for maximum squeezing power and S-grip for faster transitions. The key is keeping elbows pinched tight to eliminate any gaps that would allow arm extraction.",
         "answer_line": "Figure-four, elbows pinched tight",
         "distractors": {
@@ -300,10 +301,11 @@
           "trap": [
             "Loose grip to conserve energy"
           ]
-        }
+        },
+        "id": "ba32aca3"
       },
       {
-        "question": "With Darce control, they tuck the chin and pin their elbows tight—what is your best response?",
+        "question": "Darce, they tuck chin and pin elbows: what is your best response?",
         "answer": "When the opponent establishes a strong defensive shell with chin tucked and elbows tight, you have two high-percentage options: transition to mount by driving your hips around and stepping over, using their defensive posture against them since they cannot frame effectively; or advance to north-south to establish new attacking angles. Trying to force the choke against a committed chin tuck wastes energy and time - positional advancement creates new opportunities.",
         "answer_line": "Advance position, don't force it",
         "distractors": {
@@ -314,10 +316,11 @@
           "trap": [
             "Extend arm to reset the choke"
           ]
-        }
+        },
+        "id": "44ebd152"
       },
       {
-        "question": "How should your weight be distributed to maintain Darce control position effectively?",
+        "question": "Darce control top: how should you split your weight to hold it?",
         "answer": "Weight should be distributed primarily through your shoulder and chest driving into the side of opponent's head and trapped shoulder, creating a wedge effect. Your hips stay mobile and positioned perpendicular to opponent's spine rather than directly on top of them. Approximately 70% of your weight should be on the choking side through shoulder pressure, with 30% distributed through your base leg and posting arm for mobility and adjustment capability.",
         "answer_line": "70% shoulder pressure, hips mobile",
         "distractors": {
@@ -328,7 +331,8 @@
           "trap": [
             "Sit back, weight on hips"
           ]
-        }
+        },
+        "id": "e3f98ac9"
       },
       {
         "question": "Darce Control: how do you shut down their main escape?",
@@ -360,7 +364,7 @@
         }
       },
       {
-        "question": "Your opponent explosively bridges to create space - what adjustment should you make?",
+        "question": "Darce control, they bridge explosively: what adjustment do you make?",
         "answer": "When opponent bridges, maintain your chest connection and seatbelt-style grip configuration while riding the bridge by keeping your hips mobile and base wide. Do not post your hands out as this releases pressure. As they return from the bridge, immediately re-apply heavy shoulder pressure and advance your grip deeper if any space was created. Use their landing moment to tighten your position since they momentarily lose defensive tension.",
         "answer_line": "Ride bridge, keep chest connected",
         "distractors": {
@@ -371,10 +375,11 @@
           "trap": [
             "Post hands out to stop it"
           ]
-        }
+        },
+        "id": "6e213a69"
       },
       {
-        "question": "How do you manage energy expenditure while maintaining Darce control for extended periods?",
+        "question": "Darce control, top: how do you save energy holding it long?",
         "answer": "Energy management requires using body weight and positioning rather than muscular squeezing. Establish your shoulder and chest pressure through structural alignment, keeping your core engaged but arms relatively relaxed in the grip. Breathe steadily through your nose. Make micro-adjustments rather than constant movement. When opponent stops escaping, reduce active squeezing while maintaining positional pressure - only increase grip tension when they attempt movement or when finishing the submission.",
         "answer_line": "Body weight, not muscle, breathe",
         "distractors": {
@@ -385,7 +390,8 @@
           "trap": [
             "Relax fully when they stop moving"
           ]
-        }
+        },
+        "id": "5b32f252"
       }
     ],
     "clips": [
@@ -667,7 +673,7 @@
     ],
     "flashcards": [
       {
-        "question": "Caught in Darce control, they drive their shoulder deeper into your neck—what do you do?",
+        "question": "Darce control, they drive shoulder into your neck: what do you do?",
         "answer": "When opponent increases shoulder pressure, immediately turn your body toward them rather than away. Tuck your chin tighter to your chest to block deeper penetration of the choke. Use your free hand to frame on their hip or shoulder to prevent them from fully flattening you. The counter-intuitive movement toward the choke reduces the angle needed for carotid compression and creates space for arm extraction.",
         "answer_line": "Turn toward pressure, tuck chin",
         "distractors": {
@@ -678,10 +684,11 @@
           "trap": [
             "Turn away to create distance"
           ]
-        }
+        },
+        "id": "1868b59d"
       },
       {
-        "question": "What are the essential defensive frames for surviving Darce control bottom?",
+        "question": "Darce, bottom: what three defensive frames keep you safe?",
         "answer": "The primary frame is your free hand (the arm not trapped in the choke) placed against opponent's hip, shoulder, or head to prevent them from advancing or flattening you. Secondary frames include keeping your chin tucked tight as a structural defense against the choke, and maintaining some base on your knees or hip rather than being completely flat. These frames create the time and space needed to execute escape sequences.",
         "answer_line": "Frame hand, tuck chin, keep base",
         "distractors": {
@@ -692,10 +699,11 @@
           "trap": [
             "Go flat to conserve energy"
           ]
-        }
+        },
+        "id": "ad06fdb7"
       },
       {
-        "question": "Your opponent begins walking their hips around to finish the choke - how do you respond?",
+        "question": "Darce, bottom, they walk their hips around: what do you do?",
         "answer": "When opponent starts walking their hips around to improve their finishing angle, you must move with them to maintain the defensive angle. Turn your body in the same direction they're moving, keeping your chin tucked and trying to get your chest facing theirs. As they walk around, look for opportunities to extract your trapped arm through the space created by their movement. If they fully commit to the hip walk, consider a granby roll in the direction of their movement to create an escape scramble.",
         "answer_line": "Turn with hips, seek extraction",
         "distractors": {
@@ -706,10 +714,11 @@
           "trap": [
             "Turn away from the hip walk"
           ]
-        }
+        },
+        "id": "d7192945"
       },
       {
-        "question": "How should you manage your breathing when caught in Darce control bottom?",
+        "question": "Darce control, bottom: how should you breathe?",
         "answer": "Breathe slowly and deliberately through your nose to conserve oxygen and maintain composure. Avoid mouth breathing which accelerates panic response. Take controlled breaths during moments when pressure lessens slightly. Never hold your breath as this depletes oxygen faster and increases panic. The calm breathing pattern helps you think clearly and execute systematic escape sequences rather than explosive, energy-wasting movements that often make the choke tighter.",
         "answer_line": "Breathe slow through nose, stay calm",
         "distractors": {
@@ -720,10 +729,11 @@
           "trap": [
             "Hold breath to brace for escape"
           ]
-        }
+        },
+        "id": "1dbce944"
       },
       {
-        "question": "What is the primary escape you should attempt and what makes it effective?",
+        "question": "Darce, bottom: what is your main escape?",
         "answer": "Arm extraction is the primary escape because it eliminates the arm-in choke structure that makes the Darce effective. Use your free hand to grip your trapped arm's wrist or forearm and pull it toward your body while simultaneously turning into your opponent. The extraction works because the Darce requires your arm trapped against your neck to create the compression - once the arm is free, the choke mechanics fail and you can recover to turtle or guard positions.",
         "answer_line": "Extract trapped arm, turn in",
         "distractors": {
@@ -734,10 +744,11 @@
           "trap": [
             "Pull trapped arm outward, away"
           ]
-        }
+        },
+        "id": "22498ca1"
       },
       {
-        "question": "How do you apply outward pressure correctly as the defender to prevent the choke from tightening?",
+        "question": "Darce Control, defending: how do you apply outward pressure?",
         "answer": "Apply outward pressure with your trapped shoulder by rotating it away from your neck, creating space between your neck and opponent's choking arm. Push into opponent's body with your free hand frame to prevent them from settling their weight and closing the space. Drive your hips away from opponent while keeping your shoulders turned into them. This combination of outward shoulder rotation and frame pressure prevents the compression needed to finish the choke.",
         "answer_line": "Rotate shoulder out, frame in",
         "distractors": {
@@ -748,10 +759,11 @@
           "trap": [
             "Drive hips into opponent"
           ]
-        }
+        },
+        "id": "8a10e907"
       },
       {
-        "question": "Your opponent attempts to flatten you completely - what adjustment should you make?",
+        "question": "Darce, bottom, they try to flatten you: what do you do?",
         "answer": "When opponent tries to flatten you, immediately post your free hand on the mat or against their hip to create a base that prevents going fully flat. Hip escape away while maintaining your chin tuck, working to get on your side rather than your back. If partially flattened, immediately work to get your knees under you or create a butterfly hook with your bottom leg. Being flat eliminates your ability to create frames and makes the choke finish much easier for your opponent.",
         "answer_line": "Post hand, hip escape to side",
         "distractors": {
@@ -762,10 +774,11 @@
           "trap": [
             "Stay flat and cover your neck"
           ]
-        }
+        },
+        "id": "b57e24fc"
       },
       {
-        "question": "How do you spot an incoming Darce early, and what preventive action do you take?",
+        "question": "Darce setup forming: what do you do to stop it before the grip locks?",
         "answer": "Early recognition signs include opponent threading their arm under your armpit while controlling your head, reaching across the back of your neck toward your far shoulder, and walking their hips to your side from front headlock or turtle positions. Preventive action requires immediately tucking your chin, bringing your elbows tight to your body to prevent the arm from threading through, and either standing up explosively or sitting back to guard before the grip is locked. Once the figure-four grip is secured, escape becomes significantly harder.",
         "answer_line": "Tuck chin, tight elbows, stand up",
         "distractors": {
@@ -776,7 +789,8 @@
           "trap": [
             "Post hands wide for base"
           ]
-        }
+        },
+        "id": "73c25a99"
       }
     ],
     "clips": [

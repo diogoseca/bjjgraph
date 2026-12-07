@@ -68,7 +68,7 @@ description: "The caught top player uses inside frames to open the Buggy loop, c
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Frame and Posture Escape from Buggy Choke: what does identify the caught side require?",
+      "name": "Frame and Posture Escape from Buggy Choke: where do you start?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Begin as the physically overlying player caught in the bottom player's same-side arm-and-leg loop."
@@ -76,7 +76,7 @@ description: "The caught top player uses inside frames to open the Buggy loop, c
     },
     {
       "@type": "Question",
-      "name": "Frame and Posture Escape from Buggy Choke: what does establish framing space require?",
+      "name": "Frame and Posture Escape from Buggy Choke: which frames make space?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Use the available inside frames to make space around the enclosure while protecting the neck."
@@ -84,7 +84,7 @@ description: "The caught top player uses inside frames to open the Buggy loop, c
     },
     {
       "@type": "Question",
-      "name": "Frame and Posture Escape from Buggy Choke: what does recover alignment require?",
+      "name": "Buggy Choke escape, top: what do you recover once there is space?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Recover head and torso alignment without treating improved posture inside a closed loop as a completed escape."
@@ -92,7 +92,7 @@ description: "The caught top player uses inside frames to open the Buggy loop, c
     },
     {
       "@type": "Question",
-      "name": "Frame and Posture Escape from Buggy Choke: what does clear the enclosure require?",
+      "name": "Frame and Posture Escape from Buggy Choke: what must leave the loop?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Open the enclosure and clear the head and trapped arm before attempting to disengage."
@@ -100,7 +100,7 @@ description: "The caught top player uses inside frames to open the Buggy loop, c
     },
     {
       "@type": "Question",
-      "name": "Frame and Posture Escape from Buggy Choke: what does withdraw while facing require?",
+      "name": "Buggy Choke escape, top: how do you withdraw as their legs separate?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Withdraw continuously and square up toward the opponent's legs, conceding the side pin."
@@ -108,7 +108,7 @@ description: "The caught top player uses inside frames to open the Buggy loop, c
     },
     {
       "@type": "Question",
-      "name": "Frame and Posture Escape from Buggy Choke: what does confirm facing open guard require?",
+      "name": "Buggy Choke escape, top: what do you face once the loop is fully free?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Recognize Open Guard/Top only after the loop is free. A caught triangle remains Triangle Control/Top, with the same physical actor."

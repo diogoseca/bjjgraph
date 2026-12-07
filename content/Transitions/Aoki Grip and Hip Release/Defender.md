@@ -72,7 +72,7 @@ description: "Recognize Aoki Grip and Hip Release and interrupt its required con
     },
     {
       "@type": "Question",
-      "name": "Against Aoki Grip and Hip Release, does interrupting one grip guarantee a new position?",
+      "name": "Aoki Grip and Hip Release: one grip broken, what do you check?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed."

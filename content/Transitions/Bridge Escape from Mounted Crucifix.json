@@ -259,7 +259,7 @@
     ],
     "flashcards": [
       {
-        "question": "Why must you bridge toward the trapped arm side rather than the free arm side?",
+        "question": "Mounted Crucifix, bridge escape: which direction do you bridge?",
         "answer": "Bridging toward the trapped arm side creates maximum disruption to the leg entanglement because it drives the opponent's weight and hips away from the anchor point of their leg control. This direction exploits the structural weakness in the crucifix configuration where the trapping leg must maintain pressure against your arm. Bridging the opposite direction compresses the entanglement tighter, making extraction more difficult and wasting the explosive effort entirely.",
         "answer_line": "Toward the trapped arm",
         "distractors": {
@@ -270,7 +270,8 @@
           "trap": [
             "Opposite side, compresses tighter"
           ]
-        }
+        },
+        "id": "e3dbc43f"
       },
       {
         "question": "What is the approximate time window for arm extraction after a successful bridge?",

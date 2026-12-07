@@ -195,7 +195,7 @@
         "id": "c190dd79"
       },
       {
-        "question": "Escape Dead Orchard Control: what does protect the elbows require?",
+        "question": "Escape Dead Orchard Control: how do you keep your elbows protected?",
         "answer": "Keep your elbows compact. Do not straighten a captured arm to force your head or shoulders upward.",
         "answer_line": "Bent elbows close to the torso",
         "distractors": {
@@ -206,10 +206,11 @@
           "trap": [
             "Side control without clearing legs"
           ]
-        }
+        },
+        "id": "5299dbcf"
       },
       {
-        "question": "Escape Dead Orchard Control: what does open the enclosure require?",
+        "question": "Escape Dead Orchard Control: where do you first make space to open it?",
         "answer": "Create space at the hip and leg connection before withdrawing the shoulders; stop if an elbow is already loaded.",
         "answer_line": "Space at the hip and high leg",
         "distractors": {
@@ -220,7 +221,8 @@
           "trap": [
             "A neck-and-one-arm choke loop"
           ]
-        }
+        },
+        "id": "50d6e65a"
       },
       {
         "question": "Escape Dead Orchard Control: how do you clear the shoulder line?",
@@ -238,7 +240,7 @@
         "id": "54551c41"
       },
       {
-        "question": "Escape Dead Orchard Control: what does recover posture require?",
+        "question": "Escape Dead Orchard Control, top: when does your head rise?",
         "answer": "Only rebuild posture after the high triangle has opened and the captured arms are free.",
         "answer_line": "Head rises after shoulders clear",
         "distractors": {
@@ -249,10 +251,11 @@
           "trap": [
             "Straight arms lifting the head"
           ]
-        }
+        },
+        "id": "78bb74e5"
       },
       {
-        "question": "Escape Dead Orchard Control: what does recognize the landing require?",
+        "question": "Escape Dead Orchard Control, top: where do you land to finish?",
         "answer": "Remain the top player in the opponent's closed or open guard. Clearing the high legs does not itself pass the guard.",
         "answer_line": "Top inside closed or open guard",
         "distractors": {
@@ -263,7 +266,8 @@
           "trap": [
             "Side control without clearing legs"
           ]
-        }
+        },
+        "id": "ec4ff619"
       }
     ],
     "safety_considerations": "Practice cooperatively with controlled movement. Stop at any tap, verbal signal, or distress; release all joint or neck pressure before changing direction. Do not force a trapped knee, shoulder, or neck to preserve the route."
@@ -352,8 +356,10 @@
         "answer": "Stop at a tap, verbal signal, distress, or a loaded joint or neck. Release before changing direction."
       },
       {
-        "question": "Against Escape Dead Orchard Control, does interrupting one grip guarantee a new position?",
-        "answer": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed."
+        "question": "Escape Dead Orchard Control: one grip broken, what do you check?",
+        "answer": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed.",
+        "answer_line": "The remaining body and leg controls",
+        "id": "d3126694"
       }
     ],
     "training_progressions": [

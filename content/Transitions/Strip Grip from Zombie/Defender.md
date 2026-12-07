@@ -56,7 +56,7 @@ description: "Strip Grip from Zombie (defender): Maintain posture control while 
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Strip Grip from Zombie (bottom): What supports your pummel while they recover their hand?",
+      "name": "Zombie, bottom, strip grip: what supports your pummel as they recover?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Maintain the Mission Control posture connection while the free hand works; a loose high foot is insufficient."
@@ -64,7 +64,7 @@ description: "Strip Grip from Zombie (defender): Maintain posture control while 
     },
     {
       "@type": "Question",
-      "name": "Strip Grip from Zombie (bottom): Where can the hand-first pummel seek another opening?",
+      "name": "Zombie, bottom: where does your hand-first pummel find another gap?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The demonstrated version works near the hand because the opponent can clamp more strongly directly at the elbow."
@@ -72,7 +72,7 @@ description: "Strip Grip from Zombie (defender): Maintain posture control while 
     },
     {
       "@type": "Question",
-      "name": "Strip Grip from Zombie (bottom): What should you guide instead of grabbing fingers?",
+      "name": "Zombie, bottom, strip grip: what do you guide instead of fingers?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Move the wrist-and-forearm line through available space to clear the inside frame without manipulating individual fingers."
@@ -80,7 +80,7 @@ description: "Strip Grip from Zombie (defender): Maintain posture control while 
     },
     {
       "@type": "Question",
-      "name": "Strip Grip from Zombie (bottom): Their hand reaches the mat; what prevents its return?",
+      "name": "Zombie, bottom, their hand hits the mat: what stops it returning?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Follow the clearance by securing the arm wrap and supported knee so the opponent cannot easily bring the frame back inside."
