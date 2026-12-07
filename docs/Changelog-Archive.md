@@ -24686,6 +24686,9 @@ origin/dev v1.363.0 (a merge, no rebase); renumbered from v1.358.0, whose number
   the pair's wider orb counted). Rewritten: pane-law.spec.ts (U259 a: the first bare-map click closes only the drawer, the page
   stays, a second closes it; a box beside the drawer, the reader's pair's: a 7px drag leaves the drawer, a click closes it).
   Back to dev's claims: map-cloze-place.spec.ts (U258 a: Master the game's drawer stays on a bare-map click, the page closing).
+  Steadied: free-roam-article.spec.ts's legend check (the first round's) waits out the fade's .6s of real time before it holds
+  the legend hidden for 3 frames: in this round's batch one run, at 390 by mouse, read the box still visible with the flag set,
+  7.8 s of pumped time in (40 of 40 since).
 - **Mutants (each alone at its claim, on the served bundle built with it, sources put back before the specs ran; red against
   this round's green runs).** practice-map-press.spec.ts: the router's close without `_practiceInDrawer` ("by mouse: the drawer
   stays"); `closeDeckIfStudying` without it ("by touch: the drawer stays"). pane-law.spec.ts: the bare map's `_tapBackground`

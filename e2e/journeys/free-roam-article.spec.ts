@@ -137,8 +137,14 @@ async function roamed(page: Page, j: ReturnType<typeof journey>, touch: boolean,
   const after = await screenOf(page)
   expect({ clicks: await page.evaluate(() => (window as W).__readerClicks), roam: after.roam, visibility: after.articleVisibility },
     `free roam: a press where the article was reaches nothing of it (${how})`).toEqual({ clicks: 0, roam: true, visibility: "hidden" })
-  // UXLAB #9/#35: the legend's 3 s are long past, so the map alone keeps it away (it was "the key shows")
-  for (let i = 0; i < 3; i++) { await frame(j); expect(await page.evaluate(() => getComputedStyle((window as W).__neural.legendRef.current.parentElement).visibility), `free roam is the map alone, and the legend stays gone (${how})`).toBe("hidden") }
+  // UXLAB #9/#35: the legend's 3 s are long past, so the map alone keeps it away (it was "the key shows"). The flag is pumped
+  // time's; the fade is CSS, on the browser's own clock (helmet.html: hidden .6s after the flag), and a run read the box still
+  // visible with the flag set, 7.8 s of pumped time in: inside the fade's .6s of real time. So the flag first, then the fade's
+  // end awaited in real time, then hidden through 3 more frames (a flag dropped and set again would restart the fade and show it)
+  const legend = () => page.evaluate(() => { const b = (window as W).__neural.legendRef.current.parentElement; return [b.hasAttribute("data-away"), getComputedStyle(b).visibility] })
+  expect((await legend())[0], `free roam is the map alone, and the legend is away (${how})`).toBe(true)
+  await expect.poll(async () => (await legend())[1], { message: `the legend's fade ends hidden (${how})`, timeout: 3000 }).toBe("hidden")
+  for (let i = 0; i < 3; i++) { await frame(j); expect(await legend(), `free roam is the map alone, and the legend stays gone (${how})`).toEqual([true, "hidden"]) }
 }
 
 for (const [width, height, touch] of [[390, 844, false], [390, 844, true], [1440, 900, false], [1440, 900, true]] as [number, number, boolean][]) {
