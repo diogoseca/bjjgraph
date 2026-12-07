@@ -24578,6 +24578,13 @@ new there, as planned. `reports/wording.md`, PRODPROBE.
   no wire deck changes its card count, and graph-data.json is byte-identical with either graph.json).
 - After the merge of dev v1.363.0, and again after the 10 cards: md, hubs, graph-base and graph-strength reproduce the tree
   (only graph.json's `generated` stamp differs).
+- **Two spec premises the batch moved, each fixed in the spec:** `sidebar.spec.ts` seeded its owed review under
+  `qhash(card.q)`, but a card's progress is keyed by `cardKey(card)` (CARD1-S2), its `k` once reworded; B4 reworded the card it
+  picks (3-4 Mount Top's first), so nothing was owed and "the closed drawer's icon wears an amber dot" went red on the PR's
+  shard 4 (dueCount 0 under the hash, 1 under `cardKey`). Its three seeds now use `cardKey`. `answer-mode.spec.ts` named a
+  deck with a card whose options need another deck; B4's answer line moved that deck off the list, and it now names Carni
+  Shoulder Lock Defender. A spec that keys progress by a question's hash, or names a deck for its current answers, breaks
+  whenever a batch rewords that card.
 
 **Payload** (against the capture of v1.355.0, dev's census tree; dev's content since is the same):
 - 678 on-demand deck chunks: −32,474 B raw, +9,300 B gzip (the random 8-hex ids do not compress);
