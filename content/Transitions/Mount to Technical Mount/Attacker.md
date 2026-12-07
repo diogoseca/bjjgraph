@@ -82,7 +82,7 @@ description: "Master the offensive mechanics of transitioning from mount to tech
     },
     {
       "@type": "Question",
-      "name": "They stay flat in mount and refuse to turn — how do you create the technical mount opening?",
+      "name": "Mount, they stay flat: how do you open the way to Technical Mount?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Apply heavy cross-face pressure with your shoulder driving into their jaw to force the head turn, which naturally causes the body to follow. Alternatively, threaten a high-percentage submission like the Americana or cross collar choke that requires them to use their hands defensively—any arm movement creates the reaction you need. You can also walk your knees up toward their armpits to force a defensive hip escape. The key is creating a dilemma where their defensive movement generates the angle you need."
@@ -90,7 +90,7 @@ description: "Master the offensive mechanics of transitioning from mount to tech
     },
     {
       "@type": "Question",
-      "name": "What detail makes the posted leg in technical mount safe rather than escapable?",
+      "name": "Technical Mount: what key detail makes your posted leg safe?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The posted leg must be positioned close to the opponent's body with the shin perpendicular to their torso and foot flat on the mat, creating a tight tripod base. A leg posted too far away creates a gap that allows knee shield insertion, half guard recovery, or full escape underneath. The posted foot should be within touching distance of the opponent's hip, and the shin should act as a wall preventing rotation back. Simultaneously, the near-side hook must be inserted to complete the cage around the opponent."
@@ -98,7 +98,7 @@ description: "Master the offensive mechanics of transitioning from mount to tech
     },
     {
       "@type": "Question",
-      "name": "During the transition, your opponent bridges explosively—what is the correct response and why?",
+      "name": "Mount to Technical Mount, they bridge hard: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Ride the bridge rather than fighting it. Keep your base wide through the posted leg and maintain upper body connection through cross-face or collar grip. The bridge actually accelerates your transition by lifting the opponent's hips and creating more space for hook insertion. As they return to the mat after the bridge, your technical mount should already be consolidated. Fighting the bridge by stiffening wastes energy and risks being rolled off, while flowing with it converts their escape energy into your positional advancement."
@@ -106,7 +106,7 @@ description: "Master the offensive mechanics of transitioning from mount to tech
     },
     {
       "@type": "Question",
-      "name": "What grip must be established before committing to the leg posting movement?",
+      "name": "Mount to Technical Mount: what must you get before posting your leg?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Upper body control through cross-face, underhook, or collar grip must be secured before the legs move. This grip serves as your anchor during the weight shift—without it, the momentary instability of moving from bilateral mount to asymmetric technical mount creates a window where the opponent can frame out and escape. The upper body grip maintains continuous pressure and prevents the opponent from creating the distance needed for guard recovery. Moving the legs before securing the grip is the most common cause of failed transitions."
@@ -114,7 +114,7 @@ description: "Master the offensive mechanics of transitioning from mount to tech
     },
     {
       "@type": "Question",
-      "name": "How must the hook and leg post be timed, and what happens if you post first then hook?",
+      "name": "Mount to Technical Mount: how do you time the leg post and the hook?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The hook insertion and leg post should occur as one coordinated movement, not two separate actions. As the far leg swings out to post, the near leg simultaneously threads underneath the opponent's body. If performed sequentially—posting first, then inserting the hook—there is a gap where no hook prevents the opponent from spinning their hips back to guard. This timing window is enough for a competent bottom player to recover half guard or create a scramble. Simultaneous execution creates the technical mount cage in one motion, eliminating the escape window."

@@ -108,7 +108,7 @@ description: "How to execute Kneebar from Guard in BJJ. Attacking perspective wi
     },
     {
       "@type": "Question",
-      "name": "What are the primary tap signals you must recognize immediately when applying a kneebar?",
+      "name": "Kneebar: what signals must make you release at once?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "You must immediately recognize verbal taps (preferred for leg locks due to injury danger), multiple rapid hand taps on you or the mat, multiple foot taps, any vocalization of distress or pain, and frantic or panicked movement. Leg locks like the kneebar can cause injury extremely quickly, so any indication of submission must result in immediate release. Unlike some chokes where there may be a brief delay in tap response, knee joint submissions require instant recognition and release because the injury threshold is reached much faster than unconsciousness in a choke."
@@ -183,7 +183,7 @@ description: "How to execute Kneebar from Guard in BJJ. Attacking perspective wi
       "name": "Knee bar from closed guard",
       "description": "Kneebar from Guard (Attacker) film study: Knee bar from closed guard.",
       "thumbnailUrl": "https://i.ytimg.com/vi/AdsspiCkSMg/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/AdsspiCkSMg",
+      "embedUrl": "https://www.youtube.com/embed/AdsspiCkSMg?start=13",
       "url": "https://www.youtube.com/watch?v=AdsspiCkSMg",
       "duration": "PT84S"
     },
@@ -234,9 +234,9 @@ The Kneebar from Guard represents a powerful attacking option from bottom positi
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=AdsspiCkSMg)
+![](https://www.youtube.com/watch?v=AdsspiCkSMg&start=13)
 
-<p class="clip-credit"><strong>Knee bar from closed guard</strong> · 1:24 · <a href="https://www.youtube.com/watch?v=AdsspiCkSMg" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Knee bar from closed guard</strong> · 1:24 · <a href="https://www.youtube.com/watch?v=AdsspiCkSMg&t=13s" rel="noopener">Watch on YouTube from 0:13</a></p>
 
 </div>
 

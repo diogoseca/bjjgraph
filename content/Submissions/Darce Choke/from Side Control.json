@@ -300,14 +300,14 @@
     ],
     "clips": [
       {
-        "id": "ukb_hx28qsM",
-        "title": "Side Control D'Arce Choke (No Gi)",
-        "by": "ZombieProofBJJ",
+        "id": "teH_4kdSrFU",
+        "title": "Darce choke from side control",
+        "channel": "Arte Suave - BJJ Brisbane",
+        "duration": 57,
         "vertical": false,
-        "channel": "ZombieProofBJJ",
-        "duration": 74,
-        "verified": "2026-07-14",
-        "front": true
+        "start": 11,
+        "front": true,
+        "verified": "2026-11-30"
       },
       {
         "id": "hCiHjCbhGyE",
@@ -478,7 +478,7 @@
         "channel": "Chewjitsu",
         "duration": 195,
         "vertical": false,
-        "start": 42,
+        "start": 112,
         "front": true,
         "verified": "2026-11-04"
       },
@@ -496,14 +496,14 @@
         "escape": "Block the threading arm",
         "clips": [
           {
-            "id": "gl-SJlfjSDU",
-            "title": "Counter a Darce Choke from Half Guard with a Sweep",
-            "channel": "Chewjitsu",
-            "duration": 247,
+            "id": "d1YBV8UTKds",
+            "title": "Darce Choke defense",
+            "channel": "Animal",
+            "duration": 52,
             "vertical": false,
-            "start": 63,
+            "start": 8,
             "front": true,
-            "verified": "2026-11-04"
+            "verified": "2026-12-01"
           }
         ]
       }

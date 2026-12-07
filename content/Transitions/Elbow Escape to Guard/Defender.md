@@ -56,7 +56,7 @@ description: "How to prevent and counter the Elbow Escape to Guard in BJJ. Recog
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest recognition cue that the bottom player is initiating the Elbow Escape to Guard?",
+      "name": "Elbow Escape to Guard: what is the earliest cue they are starting it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is the bottom player's aggressive chin tuck combined with their near-side elbow beginning to move inward toward their own neck. This elbow movement is the tell—standard turtle posture keeps elbows wide for base, so any inward elbow migration signals the wedge attempt. Responding at this initial phase before the wedge establishes gives you the highest probability of maintaining the buggy choke."
@@ -64,7 +64,7 @@ description: "How to prevent and counter the Elbow Escape to Guard in BJJ. Recog
     },
     {
       "@type": "Question",
-      "name": "Their elbow wedge is easing your choke but they have not hip escaped — best response?",
+      "name": "Elbow Escape, wedge easing your choke, no hip escape: best response?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Attempt to strip the wedge by driving your choking forearm deeper and rotating your wrist to slide past the elbow point. Simultaneously increase perpendicular chest pressure to pin them before they can begin the hip escape. If stripping fails within 2-3 seconds, immediately transition your strategy—either follow their anticipated hip escape direction or begin converting to back control before they create significant space."
@@ -72,7 +72,7 @@ description: "How to prevent and counter the Elbow Escape to Guard in BJJ. Recog
     },
     {
       "@type": "Question",
-      "name": "When should you abandon the choke and transition to back control instead?",
+      "name": "Elbow Escape: when do you leave your choke for back control?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Transition when the elbow wedge is fully established with collar reinforcement and the bottom player has begun creating space through hip escape. At this point, choke completion probability drops significantly and continued grip fighting wastes energy against a structural barrier. The hip escape movement actually facilitates back take because the bottom player is creating the separation you need to insert hooks. Follow their hip movement and hook the near leg immediately."
@@ -80,7 +80,7 @@ description: "How to prevent and counter the Elbow Escape to Guard in BJJ. Recog
     },
     {
       "@type": "Question",
-      "name": "How do you stop the bottom player chaining hip escapes to build space under your choke?",
+      "name": "Elbow Escape: how do you stop chained hip escapes under your choke?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Follow each hip escape by walking your hips and chest with them, maintaining chest-to-back connection throughout. Keep your head glued to their far shoulder as an anchor point—if your head stays connected, your body follows. Use short lateral steps rather than jumping to follow, which could create momentary airspace. The goal is to deny any cumulative space creation by matching their movement step for step."
@@ -88,7 +88,7 @@ description: "How to prevent and counter the Elbow Escape to Guard in BJJ. Recog
     },
     {
       "@type": "Question",
-      "name": "How do you stop the gi elbow wedge where they grip their own collar to reinforce it?",
+      "name": "Elbow Escape in the gi: how do you stop their collar-grip elbow wedge?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "You must prevent the collar grip by controlling their wedging hand before it reaches the collar. If you feel the elbow wedge insert, immediately grab their wrist or hand with your free hand and pull it away from their collar before they can establish the reinforcing grip. Once the collar grip locks in, the wedge becomes extremely difficult to strip because it's no longer dependent on arm strength alone—the gi material provides structural reinforcement."

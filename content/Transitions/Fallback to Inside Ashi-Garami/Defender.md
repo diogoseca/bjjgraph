@@ -74,7 +74,7 @@ description: "Learn to recognize and exploit the transition window when your opp
     },
     {
       "@type": "Question",
-      "name": "How should you time your hip escape relative to the attacker's leg reconfiguration?",
+      "name": "Saddle, they fall back to Inside Ashi: when do you hip escape?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Initiate your hip escape the moment you feel the deeper saddle leg configuration release—not before and not significantly after. Moving too early means you are fighting against intact saddle controls which wastes energy and risks joint stress. Moving too late means the inside ashi is already established. The optimal timing is during the brief gap between configurations when the attacker's legs are in transition and cannot generate full clamping force around your trapped leg."
@@ -82,7 +82,7 @@ description: "Learn to recognize and exploit the transition window when your opp
     },
     {
       "@type": "Question",
-      "name": "What role does your free leg play in defending against this transition?",
+      "name": "Fallback to Inside Ashi-Garami: what does your free leg do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Your free leg serves two critical functions: framing on the attacker's hip to create distance during the escape attempt, and pummeling to prevent their inside leg from crossing your hip to establish the ashi structure. The frame creates the space needed for your trapped leg to extract, while the pummel disrupts the foundation of their new position. Prioritize the frame first (distance creation is more important than position denial), then pummel if the frame alone does not create sufficient escape opportunity."

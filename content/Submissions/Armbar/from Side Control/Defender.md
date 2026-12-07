@@ -56,7 +56,7 @@ description: "How to defend and escape the Armbar from Side Control in BJJ. Reco
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest cue of an armbar from side control, and what is your immediate response?",
+      "name": "Armbar, they leave the crossface to grab your wrist: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is when the attacker releases their crossface to begin controlling your near wrist or forearm, often accompanied by a weight shift toward your head. Your immediate response should be to pull your elbow tight to your ribs, denying the arm isolation. If you can prevent the arm from being separated from your body, the armbar sequence cannot proceed. This is your highest-percentage defensive window."
@@ -64,7 +64,7 @@ description: "How to defend and escape the Armbar from Side Control in BJJ. Reco
     },
     {
       "@type": "Question",
-      "name": "Why is turning into the attacker during the step-over the most effective defensive action?",
+      "name": "Armbar, they step over your head: what is your best defense?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Turning into the attacker prevents them from establishing the perpendicular position needed to finish the armbar. When you turn toward them, your body rotates to face them, which denies the angle their hips need to create the extension fulcrum. Additionally, turning in can transition you toward half guard recovery or even create back-take opportunities if the attacker overcommits to the step-over. The attacker needs you flat on your back to complete the submission."
@@ -72,7 +72,7 @@ description: "How to defend and escape the Armbar from Side Control in BJJ. Reco
     },
     {
       "@type": "Question",
-      "name": "Caught in a finished armbar, what immediate action prevents the finish and what must follow it?",
+      "name": "Armbar, you're caught: what two moves, in order, stop the finish?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately clasp your hands together (gable grip, S-grip, or grabbing your own wrist) to prevent the arm from extending. This is an emergency defense that buys 3-10 seconds at most. You must immediately follow with an active escape: stack forward by driving your weight over the attacker to close the hip extension angle, or begin rotating your elbow toward the mat to extract the arm. Stalling in the clasped-hand position without working an escape will result in the grip being broken and the submission finished."
@@ -80,7 +80,7 @@ description: "How to defend and escape the Armbar from Side Control in BJJ. Reco
     },
     {
       "@type": "Question",
-      "name": "What is the key safety consideration when defending an armbar already pressuring your elbow?",
+      "name": "Armbar, you already feel pressure on your elbow: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "If the attacker has already begun extending your elbow and you feel pressure on the joint, you must tap immediately rather than attempting a last-second escape. The elbow joint can be permanently damaged in less than a second once extension pressure is applied past the joint's natural limit. No positional recovery is worth risking a torn ligament or dislocated elbow. Tap early, tap often, and learn to defend the position earlier in the sequence during drilling."
@@ -88,7 +88,7 @@ description: "How to defend and escape the Armbar from Side Control in BJJ. Reco
     },
     {
       "@type": "Question",
-      "name": "Your arm is isolated but they haven't stepped over your head — what stops the armbar progressing?",
+      "name": "Armbar, arm isolated, leg not yet over your head: how do you stop it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "With the arm isolated but the leg not yet over your head, you have multiple options: grip fight aggressively to recover your arm to your body by bending the elbow and pulling it across your chest; bridge toward the attacker to disrupt their base before they can lift their leg; begin turning your hips toward the attacker to deny the perpendicular angle; or grab the attacker's leg as it begins to lift to physically prevent the step-over. This is the golden window for defense—exploit it aggressively."
@@ -160,6 +160,16 @@ description: "How to defend and escape the Armbar from Side Control in BJJ. Reco
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "Armbar Defense Escape Brazilian Jiu Jitsu",
+      "description": "Armbar from Side Control (Defender) film study: Armbar Defense Escape Brazilian Jiu Jitsu.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/yWmSp1_dOfI/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/yWmSp1_dOfI?start=5",
+      "url": "https://www.youtube.com/watch?v=yWmSp1_dOfI",
+      "duration": "PT171S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "Armbar Escape To Side Control.",
       "description": "Armbar from Side Control (Defender) film study: Armbar Escape To Side Control..",
       "thumbnailUrl": "https://i.ytimg.com/vi/fRhm4gy-kxo/hqdefault.jpg",
@@ -169,7 +179,7 @@ description: "How to defend and escape the Armbar from Side Control in BJJ. Reco
     },
     {
       "@type": "VideoObject",
-      "position": 2,
+      "position": 3,
       "name": "THIS is my favorite armbar escape! #jiujitsu #jiujitsutips",
       "description": "Armbar from Side Control (Defender) film study: THIS is my favorite armbar escape! #jiujitsu #jiujitsutips.",
       "thumbnailUrl": "https://i.ytimg.com/vi/kNdKfUdgO4I/hqdefault.jpg",
@@ -179,7 +189,7 @@ description: "How to defend and escape the Armbar from Side Control in BJJ. Reco
     },
     {
       "@type": "VideoObject",
-      "position": 3,
+      "position": 4,
       "name": "Armbar Escape: RNC",
       "description": "Armbar from Side Control (Defender) film study: Armbar Escape: RNC.",
       "thumbnailUrl": "https://i.ytimg.com/vi/sDdqvh_1kbA/hqdefault.jpg",
@@ -214,13 +224,21 @@ Defending the Armbar from Side Control requires understanding the attack's seque
 
 <div class="film-clip">
 
+![](https://www.youtube.com/watch?v=yWmSp1_dOfI&start=5)
+
+<p class="clip-credit"><strong>Armbar Defense Escape Brazilian Jiu Jitsu</strong> · 2:51 · <a href="https://www.youtube.com/watch?v=yWmSp1_dOfI&t=5s" rel="noopener">Watch on YouTube from 0:05</a></p>
+
+</div>
+
+<div class="film-clip">
+
 ![](https://www.youtube.com/watch?v=fRhm4gy-kxo)
 
 <p class="clip-credit"><strong>Armbar Escape To Side Control.</strong> · 1:00 · <a href="https://www.youtube.com/watch?v=fRhm4gy-kxo" rel="noopener">Watch on YouTube</a></p>
 
 </div>
 
-<div class="film-clip">
+<div class="film-clip film-clip--vertical">
 
 ![](https://www.youtube.com/watch?v=kNdKfUdgO4I)
 

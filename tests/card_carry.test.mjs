@@ -43,7 +43,9 @@ import { readFileSync, readdirSync, existsSync } from "node:fs";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { spawnSync } from "node:child_process";
-import { ngKnowledgeQuestionHash as H, ngKnowledgeMergeRow } from "../neural/src/knowledge-profile.src.js";
+import { ngKnowledgeQuestionHash as H, ngKnowledgeCardKey as K, ngKnowledgeMergeRow } from "../neural/src/knowledge-profile.src.js";
+// A WIRE CARD IS MATCHED BY ITS KEY (`K`: its `k`, else its question's hash), as the app and the carry file key it (SHARE1,
+// v1.336.0: the first content ids put a `k` on the wire, so a card matched by its text hash stopped matching its own key).
 import { ngCarryDecks, ngCarryFiles, ngCarryRead, ngCarryApply, ngCarryDone, ngCarryCount, ngCarryStateRead, NG_CARRY_BEFORE, NG_CARRY_TRIES,
   ngProgressPracticeKey, ngProgressGuestMerge } from "../neural/src/progress-owner.src.js";
 import { knowledgeSource } from "./_knowledge_profile_harness.mjs";
@@ -149,11 +151,11 @@ const probeShared = () => SHARED_Q || (SHARED_Q = boot({}, { load: false })._sha
 
 // a deck the carry covers, with three pairs whose targets are cards of that deck on the wire
 const pairsOf = (deck) => { const s = SOURCE.decks[deck] || ""; const out = []; for (let i = 0; i < s.length; i += 16) out.push([s.slice(i, i + 8), s.slice(i + 8, i + 16)]); return out; };
-const DECK = Object.keys(SOURCE.decks).sort().find((d) => CARDS[d] && pairsOf(d).length >= 3 && pairsOf(d).every(([, n]) => CARDS[d].cards.some((c) => H(c.q) === n)));
+const DECK = Object.keys(SOURCE.decks).sort().find((d) => CARDS[d] && pairsOf(d).length >= 3 && pairsOf(d).every(([, n]) => CARDS[d].cards.some((c) => K(c) === n)));
 const P = pairsOf(DECK);
 // a pair of ANOTHER deck, for a row only one device ever held (the reader's traces)
-const XD = Object.keys(SOURCE.decks).sort().find((d) => d !== DECK && CARDS[d] && pairsOf(d).some(([, n]) => CARDS[d].cards.some((c) => H(c.q) === n)));
-const [XO, XN] = pairsOf(XD).find(([, n]) => CARDS[XD].cards.some((c) => H(c.q) === n));
+const XD = Object.keys(SOURCE.decks).sort().find((d) => d !== DECK && CARDS[d] && pairsOf(d).some(([, n]) => CARDS[d].cards.some((c) => K(c) === n)));
+const [XO, XN] = pairsOf(XD).find(([, n]) => CARDS[XD].cards.some((c) => K(c) === n));
 /** a player who answered three of that deck's cards on 3 Sept, before the rewrite: rows under the OLD keys */
 const september = () => ({
   stage: { [DECK]: { [P[0][0]]: 2, [P[1][0]]: 1, [P[2][0]]: 3 } },
@@ -162,7 +164,7 @@ const september = () => ({
 const readings = (a) => {
   const glyph = JSON.stringify(a.seenGlyph(DECK));
   return { mastery: a.deckMastery(DECK), glyph, recall: a.recallCount ? a.recallCount() : 0, score: a.gameScore().score, due: a.dueCount(),
-    stage: P.map(([, n]) => a.cardStage(DECK, CARDS[DECK].cards.find((c) => H(c.q) === n))) };   // by the card, as every reader asks
+    stage: P.map(([, n]) => a.cardStage(DECK, CARDS[DECK].cards.find((c) => K(c) === n))) };   // by the card, as every reader asks
 };
 
 test("1. the dates test: a schedule row answered before 15 Oct 2026, or a grade with no schedule row", () => {
@@ -256,8 +258,8 @@ test("5. an untouched guest: nothing fetched, nothing written, no try counted", 
 });
 
 test("5b. a record from before the rewrite with no reworded card: one fetch, nothing carried, nothing written, never again", async () => {
-  const card = CARDS[DECK].cards.find((c) => !P.some(([, n]) => H(c.q) === n));
-  const rec = { stage: { [DECK]: { [H(card.q)]: 2 } }, srs: { [DECK]: { [H(card.q)]: [SEPT + 3, 3, SEPT] } } };
+  const card = CARDS[DECK].cards.find((c) => !P.some(([, n]) => K(c) === n));
+  const rec = { stage: { [DECK]: { [K(card)]: 2 } }, srs: { [DECK]: { [K(card)]: [SEPT + 3, 3, SEPT] } } };
   const a = boot(rec);
   const r = await a._carryP;
   assert.deepEqual([r.status, r.rows], ["applied", 0]);
@@ -370,7 +372,7 @@ test("8. a successful carry is not repeated; a browser runs again only on MORE S
 test("9. a target card reworded later WITH its id reads the carried grade", async () => {
   const a = boot(september());
   await a._carryP;
-  const card = CARDS[DECK].cards.find((c) => H(c.q) === P[0][1]);
+  const card = CARDS[DECK].cards.find((c) => K(c) === P[0][1]);
   const reworded = { ...card, q: "Reworded after the carry, keeping its key?", k: P[0][1] };
   assert.equal(a.cardKey(reworded), P[0][1]);
   assert.equal(a.cardStage(DECK, reworded), 2, "the carried grade, under the card's key");
@@ -494,10 +496,10 @@ test("17. the due badge before the live set (F3): 298 for 298, never the carried
   const sh = probeShared(), seen = new Set(), olds = [], rows = { stage: {}, srs: {} };
   for (const d of Object.keys(SOURCE.decks).sort()) {
     if (!CARDS[d] || olds.length >= 150) continue;
-    for (const [o, n] of pairsOf(d)) if (olds.length < 150 && !sh.has(o) && !sh.has(n) && !seen.has(o) && !seen.has(n) && CARDS[d].cards.some((c) => H(c.q) === n)) { olds.push([d, o, n]); seen.add(o); seen.add(n); }
+    for (const [o, n] of pairsOf(d)) if (olds.length < 150 && !sh.has(o) && !sh.has(n) && !seen.has(o) && !seen.has(n) && CARDS[d].cards.some((c) => K(c) === n)) { olds.push([d, o, n]); seen.add(o); seen.add(n); }
   }
   const keep = [];
-  for (const d of Object.keys(CARDS).sort()) for (const c of CARDS[d].cards) { const q = H(c.q); if (keep.length < 148 && !sh.has(q) && !seen.has(q)) { keep.push([d, q]); seen.add(q); } }
+  for (const d of Object.keys(CARDS).sort()) for (const c of CARDS[d].cards) { const q = K(c); if (keep.length < 148 && !sh.has(q) && !seen.has(q)) { keep.push([d, q]); seen.add(q); } }
   assert.deepEqual([olds.length, keep.length], [150, 148], "premise: the fixture");
   for (const [d, q] of [...olds.map(([d, o]) => [d, o]), ...keep]) { (rows.stage[d] = rows.stage[d] || {})[q] = 2; (rows.srs[d] = rows.srs[d] || {})[q] = [SEPT + 3, 3, SEPT]; }
   const a = boot(rows);

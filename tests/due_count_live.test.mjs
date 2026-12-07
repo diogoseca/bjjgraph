@@ -21,7 +21,7 @@ import { readFileSync, readdirSync } from "node:fs";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { ngPracticeItems } from "../neural/src/practice-queue.src.js";
-import { ngKnowledgeQuestionHash } from "../neural/src/knowledge-profile.src.js";
+import { ngKnowledgeQuestionHash, ngKnowledgeCardKey } from "../neural/src/knowledge-profile.src.js";
 import { ratingApp, RATING_DAY } from "./_rating_fixture.mjs";
 
 const DIR = resolve(dirname(fileURLToPath(import.meta.url)), "../source/quartz/static/neural");
@@ -44,14 +44,14 @@ function app({ live = true, loaded = false } = {}) {
 const record = (() => {
   const a = app(), U = a._ratingGame("gi"), seats = a._practiceSeats(U), shared = a._sharedQ || new Map();
   const priced = Object.keys(a.flashcards.decks).filter((k) => typeof U.deckUnit.get(k) === "number" && seats[k] && CARDS[k] && CARDS[k].cards.length)
-    .sort().filter((k) => CARDS[k].cards.some((c) => !shared.has(ngKnowledgeQuestionHash(c.q))));
+    .sort().filter((k) => CARDS[k].cards.some((c) => !shared.has(ngKnowledgeCardKey(c))));
   const owedRow = [day - 2, 1, day - 3];
   const srs = {}, put = (dk, qh, row) => { (srs[dk] = srs[dk] || {})[qh] = row; };
-  const live = priced.slice(0, 6).map((dk) => [dk, ngKnowledgeQuestionHash(CARDS[dk].cards.find((c) => !shared.has(ngKnowledgeQuestionHash(c.q))).q)]);
+  const live = priced.slice(0, 6).map((dk) => [dk, ngKnowledgeCardKey(CARDS[dk].cards.find((c) => !shared.has(ngKnowledgeCardKey(c))))]);
   for (const [dk, qh] of live) put(dk, qh, owedRow);
   const retired = [];
   for (const [dk] of live.slice(0, 4)) {
-    const held = new Set(CARDS[dk].cards.map((c) => low16(ngKnowledgeQuestionHash(c.q))));
+    const held = new Set(CARDS[dk].cards.map((c) => low16(ngKnowledgeCardKey(c))));
     for (let i = 0; ; i++) { const qh = ngKnowledgeQuestionHash("a card this deck no longer holds " + dk + " " + i); if (!held.has(low16(qh)) && !shared.has(qh)) { retired.push([dk, qh]); break; } }
   }
   for (const [dk, qh] of retired) put(dk, qh, owedRow);
@@ -59,9 +59,9 @@ const record = (() => {
   const [sq, list] = [...shared].find(([, l]) => l.every((k) => !live.some(([dk]) => dk === k)));
   const elsewhere = live.find(([dk]) => !list.includes(dk))[0];
   put(elsewhere, sq, owedRow);
-  const later = priced[6], laterQh = ngKnowledgeQuestionHash(CARDS[later].cards[0].q);
+  const later = priced[6], laterQh = ngKnowledgeCardKey(CARDS[later].cards[0]);
   put(later, laterQh, [day + 5, 7, day - 2]);                                            // not due yet
-  put(priced[7], ngKnowledgeQuestionHash(CARDS[priced[7]].cards[0].q), [day - 1, 1, day]);   // answered today
+  put(priced[7], ngKnowledgeCardKey(CARDS[priced[7]].cards[0]), [day - 1, 1, day]);   // answered today
   return { srs, live, retired, shared: [elsewhere, sq] };
 })();
 

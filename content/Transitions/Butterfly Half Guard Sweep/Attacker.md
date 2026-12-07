@@ -114,7 +114,7 @@ description: "Complete guide to executing the Butterfly Half Guard Sweep. Setup 
     },
     {
       "@type": "Question",
-      "name": "What grip configuration provides the strongest platform for this sweep?",
+      "name": "Half Butterfly Sweep: what grip gives you the most power?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "A deep underhook on the butterfly hook side is the primary grip, with your arm threaded under their armpit and your hand controlling their lat muscle or reaching their belt line. This provides maximum pulling power along the sweep trajectory. In the gi, supplementing with a far-side collar grip adds rotational control. In no-gi, an overhook or collar tie on the non-butterfly side provides additional pulling leverage for the toppling motion."

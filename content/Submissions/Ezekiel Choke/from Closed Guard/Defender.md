@@ -50,7 +50,7 @@ description: "Defend the Ezekiel Choke from closed guard bottom. Recognize sleev
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do you recognize that an Ezekiel Choke is being set up from closed guard top?",
+      "name": "Closed Guard bottom: what is the first sign of an Ezekiel Choke?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest recognition cue is the top player threading one hand inside their own opposite gi sleeve while inside your guard. Additional cues include a deliberate lowering of chest weight without guard-opening intent, the free hand moving toward your neck rather than your hips, and an unusual widening of their knee base. The sleeve grip entry is the definitive warning sign and the point at which your defensive response should begin immediately."
@@ -58,7 +58,7 @@ description: "Defend the Ezekiel Choke from closed guard bottom. Recognize sleev
     },
     {
       "@type": "Question",
-      "name": "When should you tap to an Ezekiel Choke rather than continue attempting to defend?",
+      "name": "Ezekiel Choke, defending: when should you stop fighting and tap?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Tap immediately if the blade forearm has crossed your throat, both of the attacker's arms are locked in the closed choking structure, and your attempts to push the forearm away with both hands are failing to create space. Blood chokes can cause unconsciousness in as little as four to six seconds once fully applied. In training, there is no benefit to fighting a fully locked Ezekiel. Tap early, analyze how you missed the setup cues, and focus on earlier prevention next time."
@@ -66,7 +66,7 @@ description: "Defend the Ezekiel Choke from closed guard bottom. Recognize sleev
     },
     {
       "@type": "Question",
-      "name": "What defensive options are available against the Ezekiel Choke from closed guard bottom?",
+      "name": "Closed Guard bottom, facing an Ezekiel: what are your defenses?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The primary options are: chin tuck with two-on-one forearm strip to prevent the choke from locking, hip bump sweep exploiting the attacker's compromised forward posture, and opening guard to attack with a triangle since the attacker's sleeve-grip arm is functionally trapped inside their own cuff. The most effective defense addresses the sleeve grip at the earliest possible moment before the blade forearm reaches the throat. Counter-attacking with sweeps is often more effective than purely defensive stripping."
@@ -74,7 +74,7 @@ description: "Defend the Ezekiel Choke from closed guard bottom. Recognize sleev
     },
     {
       "@type": "Question",
-      "name": "Why is keeping your guard closed important when defending the Ezekiel from bottom?",
+      "name": "Closed Guard, defending the Ezekiel: what does staying closed do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Keeping guard closed maintains your hip control over the attacker, prevents them from advancing to mount or side control if you successfully defend, and preserves your offensive platform for counter-sweeps. Opening guard in panic removes your primary positional advantage and invites guard passing. The closed guard leg lock keeps the attacker at close range which paradoxically benefits both the choke and your counter-attacks, so maintaining guard while addressing the choke is the strategically sound approach."
@@ -82,7 +82,7 @@ description: "Defend the Ezekiel Choke from closed guard bottom. Recognize sleev
     },
     {
       "@type": "Question",
-      "name": "Which sweep best counters an opponent committing to an Ezekiel inside your closed guard?",
+      "name": "Closed Guard, they commit to an Ezekiel: which sweep counters best?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The hip bump sweep is the highest percentage counter because the attacker must lower their posture and commit weight forward, creating ideal conditions for the bump. The pendulum sweep is also effective because the attacker's arms are occupied with the choke, eliminating their ability to post and defend the sweep. Additionally, if you open guard deliberately, the triangle attack is viable since one of the attacker's arms is deep inside their own sleeve, creating the arm-in arm-out configuration that triangles require."

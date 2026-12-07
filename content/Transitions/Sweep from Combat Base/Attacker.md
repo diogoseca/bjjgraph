@@ -189,7 +189,7 @@ description: "Master offensive sweeps against Combat Base in BJJ. Step-by-step g
       "name": "Sweep the Combat Base",
       "description": "Sweep from Combat Base (Attacker) film study: Sweep the Combat Base.",
       "thumbnailUrl": "https://i.ytimg.com/vi/Ge4PxqkgVN4/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/Ge4PxqkgVN4",
+      "embedUrl": "https://www.youtube.com/embed/Ge4PxqkgVN4?start=28",
       "url": "https://www.youtube.com/watch?v=Ge4PxqkgVN4",
       "duration": "PT205S"
     }
@@ -219,9 +219,9 @@ As the attacker executing the sweep from combat base, your primary task is conve
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=Ge4PxqkgVN4)
+![](https://www.youtube.com/watch?v=Ge4PxqkgVN4&start=28)
 
-<p class="clip-credit"><strong>Sweep the Combat Base</strong> · 3:25 · <a href="https://www.youtube.com/watch?v=Ge4PxqkgVN4" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Sweep the Combat Base</strong> · 3:25 · <a href="https://www.youtube.com/watch?v=Ge4PxqkgVN4&t=28s" rel="noopener">Watch on YouTube from 0:28</a></p>
 
 </div>
 

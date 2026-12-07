@@ -62,6 +62,9 @@ const SEAT = "Mount|Bottom"
 const PLACES = ["Mount|Bottom", "Side Control|Bottom", "Closed Guard|Bottom"]
 
 async function press(page: Page, selector: string, what: string, touch: boolean, scroll = true) {
+  // PUX1: while an ask is open the list (the places' rows, its button, Belt lessons, More new cards, the details) waits behind ≡
+  // in the navigation; a target of the list not on screen then is reached the way a player reaches it, ≡ first
+  if (selector !== "[data-master-list]" && await page.locator("[data-master-dock]").isVisible() && !(await page.locator(selector).first().isVisible())) await press(page, "[data-master-list]", "≡, the list", touch, false)
   if (scroll) await page.locator(selector).first().scrollIntoViewIfNeeded()
   const at = await page.evaluate((sel) => {
     const el = document.querySelector(sel) as HTMLElement | null
@@ -111,7 +114,7 @@ async function setup(page: Page, opts: { at?: string; live?: string; cards?: boo
       const a = (window as W).__neural, day = a._epochDay()
       await a.hydrateDeck(seat)
       a.srs[seat] = a.srs[seat] || {}
-      for (const c of (a._cardsOf(a.flashcards.decks[seat]) || []).slice(0, 2)) a.srs[seat][a.qhash(c.q)] = [day - 3, 7, day - 10]
+      for (const c of (a._cardsOf(a.flashcards.decks[seat]) || []).slice(0, 2)) a.srs[seat][a.cardKey(c)] = [day - 3, 7, day - 10]
       a._bumpStageVer && a._bumpStageVer()
       return Object.keys(a.srs[seat]).length
     }, SEAT)
@@ -131,6 +134,7 @@ async function openCloze(page: Page, touch: boolean) {
   await press(page, ".ng-logo", "open the drawer", touch, false)
   await press(page, '[data-explore-stats] [data-b="due"]', "the Master the game row", touch)
   await expect.poll(() => page.evaluate(() => (window as W).__neural._session?.plan?.order || null), { timeout: 30_000, message: "the worth plan lands" }).toBe("worth")
+  await journey(page).masterList()   // PUX1: the page opens on its first ask; the places' rows wait behind ≡
   await expect(page.locator(`[data-master-row="${SEAT}"]`).first(), "the place's row is painted").toBeVisible({ timeout: 30_000 })
   await press(page, `[data-master-row="${SEAT}"]`, "the place's row", touch)
   await expect(page.locator(`[data-cloze="${SEAT}"]`), "its cloze is open").toBeVisible()

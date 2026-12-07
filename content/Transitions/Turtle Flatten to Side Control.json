@@ -371,7 +371,18 @@
       }
     ],
     "safety_considerations": "When drilling the turtle flatten, control the speed and force of the lateral drive to avoid slamming your partner's hip or ribs into the mat. The sudden lateral collapse can strain the opponent's shoulders if their arm is trapped underneath during the flatten — always allow your partner to clear their arms. In live training, be aware that the crossface can apply significant pressure to the jaw and neck; use measured force and release immediately if your partner signals discomfort. Avoid using the flatten on partners with pre-existing shoulder, rib, or neck injuries, as the lateral compression forces can aggravate these conditions. During the drive phase, keep your own base stable to prevent your knee from sliding into your partner's spine or kidney area.",
-    "clips": []
+    "clips": [
+      {
+        "id": "aE0FsRZGKdU",
+        "title": "Flattening Out a Turtle",
+        "channel": "6 Levels Orlando",
+        "duration": 148,
+        "vertical": false,
+        "start": 30,
+        "front": true,
+        "verified": "2026-11-29"
+      }
+    ]
   },
   "defender": {
     "name": "Turtle Flatten to Side Control Defender",
@@ -460,7 +471,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the earliest cue that they are setting up a turtle flatten rather than a back take?",
+        "question": "Turtle Flatten: what first tells you it's coming, not a back take?",
         "answer": "The earliest cue is the attacker's near hand dropping from upper body control (seatbelt or collar grip) to grip your far hip, belt, or waistband. Back take setups prioritize maintaining upper body harness control and inserting hooks, while the flatten requires a hip anchor grip to direct the lateral drive. Additionally, the attacker walks their near knee tight against your near hip as a wedge, which is unnecessary for back take entries. Recognizing this grip change gives you the maximum window to respond before the drive begins.",
         "answer_line": "Hand drops to grip the hip",
         "distractors": {
@@ -471,10 +482,11 @@
           "trap": [
             "Ignore it, hooks are the threat"
           ]
-        }
+        },
+        "id": "7c71de82"
       },
       {
-        "question": "Their weight shifts laterally and their knee drives your near hip in turtle. Best response?",
+        "question": "Turtle, their knee drives your near hip sideways: best response?",
         "answer": "The highest-percentage response depends on timing. If you catch the shift early before full commitment, the granby roll away from the flatten direction is most effective because it uses the attacker's lateral momentum against them and can lead directly to guard recovery. If the drive has already begun and you feel your base collapsing, the sit-through to the opposite side is higher percentage because it requires less hip elevation than the granby and exploits the gap the attacker creates behind them by committing weight forward. If you are already being driven flat, immediately default to knee insertion for half guard recovery.",
         "answer_line": "Granby early, sit-through late",
         "distractors": {
@@ -485,10 +497,11 @@
           "trap": [
             "Post hard and fight the drive"
           ]
-        }
+        },
+        "id": "58850f56"
       },
       {
-        "question": "Why is fighting their hip grip more important than their upper body control against the flatten?",
+        "question": "Turtle Flatten: why is their hip grip a bigger threat than upper body?",
         "answer": "The hip grip is the directional anchor for the entire flatten mechanic. Without the hip grip, the attacker cannot control which direction the lateral drive collapses your base and cannot prevent you from rolling away from the pressure. Upper body control alone is insufficient for the flatten because it does not provide the rotational force needed to collapse the four-point base laterally. By stripping or preventing the hip grip, you remove the attacker's ability to execute the flatten regardless of their upper body positioning, forcing them to either re-establish the grip or abandon the flatten for a different attack.",
         "answer_line": "Hip grip drives the direction",
         "distractors": {
@@ -499,10 +512,11 @@
           "trap": [
             "Ignore the hip, fight the crossface"
           ]
-        }
+        },
+        "id": "4ff5edb0"
       },
       {
-        "question": "Your granby fails and they follow your rotation. Where are you, and how do you recover?",
+        "question": "Failed Granby, they follow your roll: how do you recover?",
         "answer": "A failed granby where the attacker follows typically results in them establishing a harness or seatbelt grip on your back during your rotation, potentially with partial hook insertion. You are now in a worse position than the original turtle because the attacker has progressed toward back control. Recovery requires immediate hand fighting to strip the choking hand grip, preventing the opponent from locking a rear naked choke. Simultaneously, work to remove any hooks that were inserted during the follow by kicking your legs free. Turn into the opponent toward the underhook side to begin working toward guard recovery rather than continuing to roll, which only exposes your back further.",
         "answer_line": "Strip the hand, kick hooks free",
         "distractors": {
@@ -513,10 +527,11 @@
           "trap": [
             "Turn away from their chest"
           ]
-        }
+        },
+        "id": "5c073b35"
       },
       {
-        "question": "What structural adjustment makes your turtle base most resistant to the lateral flatten?",
+        "question": "Turtle Flatten: what base shape resists their sideways drive best?",
         "answer": "Dropping your hips low and widening your knees while maintaining elbows tight to the inside of your knees creates maximum lateral resistance. A low, wide base distributes the attacker's lateral force across a broader surface area, requiring significantly more force to collapse. Additionally, keeping your weight centered rather than shifted to either side prevents the attacker from finding a weaker structural axis. However, this wide-and-low position sacrifices some mobility for stability, so it should be used as a momentary defensive structure while you plan your escape, not as a permanent posture that allows the attacker to reset and try alternative attacks.",
         "answer_line": "Hips low, knees wide",
         "distractors": {
@@ -527,7 +542,8 @@
           "trap": [
             "Post a hand and lift your hips"
           ]
-        }
+        },
+        "id": "541c6352"
       }
     ],
     "training_progressions": [

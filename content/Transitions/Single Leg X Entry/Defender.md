@@ -64,7 +64,7 @@ description: "How to defend against Single Leg X Entry in BJJ. Recognition cues,
     },
     {
       "@type": "Question",
-      "name": "They have your ankle and are threading the inside leg: when is your window to defend?",
+      "name": "Single Leg X, ankle gripped, inside leg threading in: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The critical window is between ankle grip and inside hook completion. Once both are established, defensive difficulty increases dramatically. In this window, you should simultaneously strip the ankle grip with your hand while backstopping or circling the targeted leg away from their threading direction. This two-action defense attacks both their primary control point and their hook insertion at the same time, maximizing your chance of derailing the entry before it locks in."
@@ -72,7 +72,7 @@ description: "How to defend against Single Leg X Entry in BJJ. Recognition cues,
     },
     {
       "@type": "Question",
-      "name": "Why is circling away from the inside hook more effective than pulling straight backward?",
+      "name": "Single Leg X, inside hook on your leg: how do you move to escape?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Circling creates a lateral angle that the inside hook cannot follow efficiently, because the hook is designed to prevent linear backward escape. When you circle, the hook's clamping force is directed into empty space rather than against your retreating leg. Additionally, circling changes the angle between your knee and their shin, making the hook less mechanically effective. Pulling straight back, conversely, loads directly into the hook's strongest gripping direction, often tightening their control rather than loosening it."
@@ -80,7 +80,7 @@ description: "How to defend against Single Leg X Entry in BJJ. Recognition cues,
     },
     {
       "@type": "Question",
-      "name": "They have Single Leg X locked with deep hooks and ankle grip: what is your best option?",
+      "name": "Single Leg X, deep hooks and ankle grip set: what is your best move?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Once the position is fully established, your best option is to immediately address the bottom hook (behind your knee) by pressing your trapped knee toward the mat and angling it inward to create space for extraction. Simultaneously establish upper body control through collar tie or cross-face to prevent them from elevating their hips and completing sweeps. If you can neutralize the bottom hook, the remaining control becomes manageable. Avoid simply standing tall and hoping to step free, as this gives them maximum sweeping leverage. Lowering your base and working systematically is essential."
@@ -88,7 +88,7 @@ description: "How to defend against Single Leg X Entry in BJJ. Recognition cues,
     },
     {
       "@type": "Question",
-      "name": "How should your standing stance change against a seated guard threatening leg entries?",
+      "name": "Standing vs Seated Guard leg entries: how do you set your stance?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Widen your stance beyond shoulder width with knees bent and weight distributed evenly between both feet. Keep your hips low rather than standing fully upright, reducing the leverage available if they do obtain grips. Position your feet at angles rather than parallel, making it harder for them to line up a clean ankle grip on either side. Actively manage distance so their feet cannot reach your hips, and keep your hands low to intercept any reaching grips toward your ankles before they connect."

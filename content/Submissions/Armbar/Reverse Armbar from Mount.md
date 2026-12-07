@@ -49,7 +49,7 @@ description: "Master the Reverse Armbar in BJJ. Complete guide with safety proto
       "name": "Reverse armbar from mount",
       "description": "Reverse Armbar from Mount film study: Reverse armbar from mount.",
       "thumbnailUrl": "https://i.ytimg.com/vi/I2pZaO8QRCE/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/I2pZaO8QRCE",
+      "embedUrl": "https://www.youtube.com/embed/I2pZaO8QRCE?start=54",
       "url": "https://www.youtube.com/watch?v=I2pZaO8QRCE",
       "duration": "PT105S"
     }
@@ -107,9 +107,9 @@ The Reverse Armbar is an advanced elbow hyperextension technique distinguished b
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=I2pZaO8QRCE)
+![](https://www.youtube.com/watch?v=I2pZaO8QRCE&start=54)
 
-<p class="clip-credit"><strong>Reverse armbar from mount</strong> · 1:45 · <a href="https://www.youtube.com/watch?v=I2pZaO8QRCE" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Reverse armbar from mount</strong> · 1:45 · <a href="https://www.youtube.com/watch?v=I2pZaO8QRCE&t=54s" rel="noopener">Watch on YouTube from 0:54</a></p>
 
 </div>
 

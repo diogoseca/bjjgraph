@@ -172,12 +172,12 @@ description: "Thread and finish the D'Arce from Side Control, with a controlled 
     {
       "@type": "VideoObject",
       "position": 1,
-      "name": "Side Control D\u0027Arce Choke (No Gi)",
-      "description": "Darce Choke from Side Control (Attacker) film study: Side Control D\u0027Arce Choke (No Gi).",
-      "thumbnailUrl": "https://i.ytimg.com/vi/ukb_hx28qsM/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/ukb_hx28qsM",
-      "url": "https://www.youtube.com/watch?v=ukb_hx28qsM",
-      "duration": "PT74S"
+      "name": "Darce choke from side control",
+      "description": "Darce Choke from Side Control (Attacker) film study: Darce choke from side control.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/teH_4kdSrFU/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/teH_4kdSrFU?start=11",
+      "url": "https://www.youtube.com/watch?v=teH_4kdSrFU",
+      "duration": "PT57S"
     },
     {
       "@type": "VideoObject",
@@ -236,9 +236,9 @@ Contain the opponent's head and arm before committing to the finish. The choking
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=ukb_hx28qsM)
+![](https://www.youtube.com/watch?v=teH_4kdSrFU&start=11)
 
-<p class="clip-credit"><strong>Side Control D&#39;Arce Choke (No Gi)</strong> · 1:14 · <a href="https://www.youtube.com/watch?v=ukb_hx28qsM" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Darce choke from side control</strong> · 0:57 · <a href="https://www.youtube.com/watch?v=teH_4kdSrFU&t=11s" rel="noopener">Watch on YouTube from 0:11</a></p>
 
 </div>
 

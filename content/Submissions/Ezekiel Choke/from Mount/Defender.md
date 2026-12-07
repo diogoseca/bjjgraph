@@ -58,7 +58,7 @@ description: "Defend the Ezekiel Choke from mount bottom. Recognize sleeve grip 
     },
     {
       "@type": "Question",
-      "name": "When should you tap to an Ezekiel Choke from mount rather than continue attempting to defend?",
+      "name": "Ezekiel from Mount: when do you stop defending and tap?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Tap immediately if the blade forearm has fully crossed your throat, both of the attacker's arms are locked in the closed choking loop, and your attempts to push the forearm away with both hands are failing to create space against the attacker's body weight. Blood chokes from mount are especially dangerous because gravity amplifies the compression. Once the structure is locked with body weight committed, unconsciousness can occur within four to six seconds. In training, tap early, analyze how you missed the setup cues, and focus on earlier recognition next time."
@@ -66,7 +66,7 @@ description: "Defend the Ezekiel Choke from mount bottom. Recognize sleeve grip 
     },
     {
       "@type": "Question",
-      "name": "What defensive options are available against the Ezekiel Choke from mount bottom?",
+      "name": "Ezekiel Choke under mount: what is your main defense?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The primary options are chin tuck with two-on-one forearm block to prevent the choking loop from closing, upa bridge exploiting both of the attacker's arms being committed to the choke and unable to post for balance, and elbow-knee escape while the attacker's hands are occupied with the sleeve grip rather than blocking hip movement. The most effective defense addresses the sleeve grip at the earliest possible moment before the blade forearm reaches the throat. Counter-attacking with sweeps is often more effective than purely defensive grip stripping."
@@ -74,7 +74,7 @@ description: "Defend the Ezekiel Choke from mount bottom. Recognize sleeve grip 
     },
     {
       "@type": "Question",
-      "name": "Why does the attacker's arm commitment to the Ezekiel create sweep opportunities from mount bottom?",
+      "name": "Ezekiel from Mount, you're bottom: what makes them easier to sweep?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The Ezekiel requires both of the attacker's arms to be committed to the choking structure: one hand threaded into the sleeve and the other forming the blade across the throat. This removes their ability to post a hand on the mat to defend against bridges and sweeps. During normal mount control, the attacker can post immediately when they feel a bridge developing. During the Ezekiel attempt, their arms are trapped in the choking position and cannot transition to posting fast enough to prevent a well-timed upa bridge, making the sweep significantly higher percentage than during standard mount control."
@@ -82,7 +82,7 @@ description: "Defend the Ezekiel Choke from mount bottom. Recognize sleeve grip 
     },
     {
       "@type": "Question",
-      "name": "What is the most dangerous mistake when defending the Ezekiel Choke from mount bottom?",
+      "name": "Ezekiel Choke under mount: what is the most dangerous mistake?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The most dangerous mistake is failing to recognize the sleeve grip entry and allowing the complete choking structure to develop unopposed. Once the blade forearm crosses the throat and the loop closes with the attacker's body weight driving the pressure, defensive options diminish to near zero. The defense window exists between the sleeve grip establishment and the blade forearm crossing the throat. Missing this window forces you into a situation where tapping is likely the only safe option, because fighting a fully locked Ezekiel from mount bottom risks unconsciousness before escape."
@@ -157,7 +157,7 @@ description: "Defend the Ezekiel Choke from mount bottom. Recognize sleeve grip 
       "name": "Defense to the Ezekiel Choke",
       "description": "Ezekiel Choke from Mount (Defender) film study: Defense to the Ezekiel Choke.",
       "thumbnailUrl": "https://i.ytimg.com/vi/AaZPuF7ppY8/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/AaZPuF7ppY8",
+      "embedUrl": "https://www.youtube.com/embed/AaZPuF7ppY8?start=58",
       "url": "https://www.youtube.com/watch?v=AaZPuF7ppY8",
       "duration": "PT176S"
     },
@@ -198,9 +198,9 @@ Defending the Ezekiel Choke from mount bottom compounds the challenge of an alre
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=AaZPuF7ppY8)
+![](https://www.youtube.com/watch?v=AaZPuF7ppY8&start=58)
 
-<p class="clip-credit"><strong>Defense to the Ezekiel Choke</strong> · 2:56 · <a href="https://www.youtube.com/watch?v=AaZPuF7ppY8" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Defense to the Ezekiel Choke</strong> · 2:56 · <a href="https://www.youtube.com/watch?v=AaZPuF7ppY8&t=58s" rel="noopener">Watch on YouTube from 0:58</a></p>
 
 </div>
 

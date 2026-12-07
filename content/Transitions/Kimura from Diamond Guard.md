@@ -46,6 +46,16 @@ description: "Master the Kimura from Diamond Guard in BJJ. Convert overhook cont
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "Six Submissions from the Diamond Guard (No-Gi)",
+      "description": "Kimura from Diamond Guard film study: Six Submissions from the Diamond Guard (No-Gi).",
+      "thumbnailUrl": "https://i.ytimg.com/vi/rYqsDLsoqYo/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/rYqsDLsoqYo?start=171",
+      "url": "https://www.youtube.com/watch?v=rYqsDLsoqYo",
+      "duration": "PT360S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "MMA Guard Cross Overhook Sweep To The Kimura",
       "description": "Kimura from Diamond Guard film study: MMA Guard Cross Overhook Sweep To The Kimura.",
       "thumbnailUrl": "https://i.ytimg.com/vi/aMW3uuln4P4/hqdefault.jpg",
@@ -102,6 +112,14 @@ The Kimura from Diamond Guard occupies a critical junction in the diamond guard 
 
 <p class="section-subtitle">Watch Kimura from Diamond Guard in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=rYqsDLsoqYo&start=171)
+
+<p class="clip-credit"><strong>Six Submissions from the Diamond Guard (No-Gi)</strong> · 6:00 · <a href="https://www.youtube.com/watch?v=rYqsDLsoqYo&t=171s" rel="noopener">Watch on YouTube from 2:51</a></p>
+
+</div>
 
 <div class="film-clip">
 

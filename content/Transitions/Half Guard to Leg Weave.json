@@ -381,7 +381,7 @@
         }
       },
       {
-        "question": "Half Guard to Leg Weave (bottom): How can you support the shield before it folds?",
+        "question": "Leg Weave from bottom: how do you support your shield before it folds?",
         "answer": "Maintain a useful knee angle and upper-body frame before the passer folds the legs together.",
         "answer_line": "Knee angle with an upper-body frame",
         "distractors": {
@@ -392,10 +392,11 @@
           "trap": [
             "Shoulder frame, upper knee folds"
           ]
-        }
+        },
+        "id": "41a0bc7d"
       },
       {
-        "question": "Half Guard to Leg Weave (bottom): While the weave is loose, how do you regain inside space?",
+        "question": "Leg Weave defense, still loose: how do you regain inside space?",
         "answer": "Move the hips and pummel the knee back between the bodies while the weave is still loose.",
         "answer_line": "Move hips and bring knee between you",
         "distractors": {
@@ -406,10 +407,11 @@
           "trap": [
             "Lift knee alone from trapped hip"
           ]
-        }
+        },
+        "id": "fa041c83"
       },
       {
-        "question": "Half Guard to Leg Weave (bottom): What does a shoulder-line frame help prevent?",
+        "question": "Leg Weave from bottom: what does a shoulder-line frame help prevent?",
         "answer": "Prevent the passer from flattening your shoulders while controlling the legs.",
         "answer_line": "Flat shoulders with folded knees",
         "distractors": {
@@ -420,7 +422,8 @@
           "trap": [
             "Shoulders turning to face passer"
           ]
-        }
+        },
+        "id": "e88c1ce6"
       }
     ],
     "training_progressions": [
@@ -442,12 +445,21 @@
     ],
     "clips": [
       {
+        "id": "aG5dA6ckfkY",
+        "title": "Half Guard: Weave Pass Counters - The Guard Replace Series",
+        "channel": "Dark Horse Brazilian Jiu Jitsu",
+        "duration": 147,
+        "vertical": false,
+        "start": 19,
+        "front": true,
+        "verified": "2026-12-01"
+      },
+      {
         "id": "tO5rPtjfsGE",
         "title": "Prevent the leg weave with Lasso",
         "channel": "Grand Union Jiu Jitsu",
         "duration": 54,
-        "vertical": false,
-        "front": true
+        "vertical": false
       },
       {
         "id": "9i-U4ivd108",

@@ -616,7 +616,7 @@
         }
       },
       {
-        "question": "Why is hip-to-hip pressure more important than crossface for preventing this specific escape?",
+        "question": "Ghost Escape, they ride your crossface to turn: what stops the turn?",
         "answer": "This escape actually uses the crossface pressure to generate turning momentum by rotating in the direction the crossface pushes. More crossface pressure can inadvertently fuel the escape. Hip-to-hip pressure, however, directly prevents the hip rotation that initiates the turn and eliminates the space needed for knee insertion. Without hip freedom, the escape cannot begin regardless of how strong the bottom player's frames are.",
         "answer_line": "Hip pressure blocks the rotation",
         "distractors": {
@@ -627,7 +627,8 @@
           "trap": [
             "Add more crossface pressure"
           ]
-        }
+        },
+        "id": "19c4b6e7"
       },
       {
         "question": "The opponent has already begun turning and you cannot stop the rotation. What is your best response?",
@@ -686,7 +687,7 @@
         }
       },
       {
-        "question": "Why is hip-to-hip pressure more important than crossface control for preventing the Ghost Escape?",
+        "question": "Ghost Escape, on top: what stops its start better than a crossface?",
         "answer": "While crossface controls the head and limits shoulder rotation, hip-to-hip pressure directly prevents the initial hip rotation that starts the Ghost Escape. The escape cannot begin without the bottom player turning their hips, and heavy hip pressure physically blocks this movement. Crossface alone does not stop hip rotation if there is space between your hips and theirs.",
         "answer_line": "Hip pressure stops hip rotation",
         "distractors": {
@@ -697,7 +698,8 @@
           "trap": [
             "Focus only on crossface control"
           ]
-        }
+        },
+        "id": "60bbdec0"
       },
       {
         "question": "Their hips have rotated 90 degrees into the ghost escape; what is your best counter now?",
@@ -770,6 +772,7 @@
         "title": "Stop The Ghost Escape For Good | BJJ Side Control",
         "channel": "RVV BJJ",
         "duration": 285,
+        "start": 39,
         "vertical": false,
         "front": true,
         "verified": "2026-11-09"

@@ -49,7 +49,7 @@ description: "Master the Reguard from Half Butterfly in BJJ. Learn to recover fu
       "name": "Half Butterfly Guard - Retaining Butterfly and Butterfly Sweep",
       "description": "Reguard from Half Butterfly film study: Half Butterfly Guard - Retaining Butterfly and Butterfly Sweep.",
       "thumbnailUrl": "https://i.ytimg.com/vi/MBBwCFkk3aQ/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/MBBwCFkk3aQ",
+      "embedUrl": "https://www.youtube.com/embed/MBBwCFkk3aQ?start=206",
       "url": "https://www.youtube.com/watch?v=MBBwCFkk3aQ",
       "duration": "PT495S"
     }
@@ -105,9 +105,9 @@ The mechanical challenge lies in creating sufficient space for leg extraction wi
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=MBBwCFkk3aQ)
+![](https://www.youtube.com/watch?v=MBBwCFkk3aQ&start=206)
 
-<p class="clip-credit"><strong>Half Butterfly Guard - Retaining Butterfly and Butterfly Sweep</strong> · 8:15 · <a href="https://www.youtube.com/watch?v=MBBwCFkk3aQ" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Half Butterfly Guard - Retaining Butterfly and Butterfly Sweep</strong> · 8:15 · <a href="https://www.youtube.com/watch?v=MBBwCFkk3aQ&t=206s" rel="noopener">Watch on YouTube from 3:26</a></p>
 
 </div>
 

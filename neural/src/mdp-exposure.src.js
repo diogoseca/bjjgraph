@@ -4,7 +4,9 @@
  * Exposure is a calculation-read event, never a root Q or passive deck visit.
  */
 var NG_MDP_EXPOSURE_VERSION = 1;
-var NG_MDP_EXPOSURE_CONVENTION = 'chosen-execution-escape-input-reads-v1';
+// v2 (EXPO1, v1.358.0): his positional move's read of your defence of it, on his turn, is a read too ('defense'); v1 counted
+// only your own executions and escapes, so a `<move>|Defender` deck DEF1 made count had no exposure and was withheld.
+var NG_MDP_EXPOSURE_CONVENTION = 'chosen-execution-escape-defense-input-reads-v2';
 var NG_MDP_EXPOSURE_OUTCOMES = ['win','loss','explicitNoResult','nontermination'];
 var ngMdpExposureAdapters = new WeakMap();
 function ngMdpExposureFail(reason) { throw new Error(reason); }
@@ -65,7 +67,7 @@ function ngMdpExposureArithmetic(math,limits) {
 }
 function ngMdpExposureReadCounts(reads,A) {
   if(!Array.isArray(reads))ngMdpExposureFail('missing-exposure-read-annotation');const counts=new Map();
-  for(const event of reads){A.check();if(!event||!['execution','escape'].includes(event.kind)||!Array.isArray(event.labels))ngMdpExposureFail('invalid-exposure-read-event');
+  for(const event of reads){A.check();if(!event||!['execution','escape','defense'].includes(event.kind)||!Array.isArray(event.labels))ngMdpExposureFail('invalid-exposure-read-event');
     for(const key of new Set(event.labels.map(ngMdpExposureLabel)))counts.set(key,(counts.get(key)||0)+1);
   }return counts;
 }
@@ -234,13 +236,35 @@ function ngMdpCreateExposureAdapter({metadata,profile,knowledge,adapter,identity
   //     The KNOWLEDGE pin again (from 8248a0…), LATEFIX2 (the reader's R2): the srs pull keeps a later build's cells after the
   //     mark, and its heal the winner's. Label-neutral: the pull merge is the app's alone. Measured: every MDP shard part
   //     byte-identical to LATE2's.
+  //   - DEF1 (the owner's U246 b, 2 Dec 2026), the ADAPTER pin (from 7fc826…) and the KNOWLEDGE pin (from 037856…), once,
+  //     after the last edit to either: the opponent's positional move lands at its rate less your defence of it
+  //     (knowledge-profile `ngKnowledgeOpponentWeights`, read by the adapter's `opponentRows` at the state's arrival age).
+  //     Label-neutral: no label is added or changed. The player's actions keep their execution and escape reads, and the
+  //     opponent's turn stays unlabelled, as before. NOT labelled, and recorded so nobody reads it as covered: the new read
+  //     itself (your `<move>|Defender` deck on his turn). A study comparison therefore still sees such a deck with no
+  //     exposure and withholds it ("zero-baseline-exposure"), exactly as before DEF1, though it now moves Win %. Labelling it
+  //     is a new exposure convention, a follow-up (since closed: EXPO1, below). At no defending card the rows are the cached `rows` path, bit for bit
+  //     (tests/def1_opponent_defence.test.mjs).
+  //   - GI1 (the owner's U250 b, 3 Dec 2026), the ADAPTER pin (from b0b38e…) and the KNOWLEDGE pin (from dc85f1…), once,
+  //     after the last edit to either: his whole-table draw plays this ruleset's rate (knowledge-profile
+  //     `ngKnowledgeRulesetTable`, read by the adapter's `opponentRows`: in gi a move's own gi rate, its other rows in their
+  //     proportions). Label-neutral: it reads no deck, so no exposure is added, removed or relabelled. In no-gi, and in gi for a
+  //     move without a gi rate of its own, the rows are the cached `rows` path, bit for bit (tests/gi1_ruleset_rate.test.mjs).
+  //   - EXPO1 (v1.358.0; the gap DEF1 recorded above, queued by the orchestrator 2 Dec 2026), the ADAPTER pin (from e37045…):
+  //     his turn names the move each of its branches resolves (`branchMoves` on his forced action: provenance only, no branch,
+  //     probability or event changes, and no solve reads it). NOT label-neutral, by design: this wrapper now labels each row
+  //     of his positional move with one 'defense' read of your `<move>|Defender` deck (convention v2, above), the deck DEF1's
+  //     rule reads there. Your executions and escapes keep their reads exactly; a finish he goes for reads nothing of yours on
+  //     his turn (its defence is your escape). So a study comparison sees the read DEF1 added, and no longer withholds such a
+  //     deck as "zero-baseline-exposure". The KNOWLEDGE pin does not move: no knowledge law changed
+  //     (tests/expo1_defence_exposure.test.mjs; docs/Changelog-Archive.md, v1.358.0).
   // Evidence: the live-routing corpus replay (mdp_corpus), the metadata differential
   // (mdp_data_corpus), tests/mdp_adapter.test.mjs and tests/mdp_threats.test.mjs.
-  const expected={adapter:'7fc8263e15a907b08fd0c70342fb50d943ea3f8add29e48f7053c9b200c33b04',knowledge:'0378563b35acf47bcac665e5d4aa380cd79d920bcd5804d3909e27b66a1b5071',identity:'a47bc900c7643dfe135b6e2f364471884c08274d10e2cedf5f03299390fe4969'};
+  const expected={adapter:'12945637f80ab224e431dcaf780d21c872856a56570f831762246b69a7ae660d',knowledge:'a34d376961ed48be8adb27a7ec31a808e953eee1aca1bf2746f038779bf3263d',identity:'a47bc900c7643dfe135b6e2f364471884c08274d10e2cedf5f03299390fe4969'};
   if(Object.entries(expected).some(([key,hash])=>lawHashes?.[key]!==hash))ngMdpExposureFail('unsupported-exposure-label-law');
-  if(metadata?.coverage?.status!=='COMPLETE'||metadata.ruleset!==request.ruleset||profile?.status!=='ready'||profile.fingerprint!==request.profileHash||typeof knowledge.ngKnowledgeOverride!=='function')ngMdpExposureFail('incomplete-exposure-adapter-context');
+  if(metadata?.coverage?.status!=='COMPLETE'||metadata.ruleset!==request.ruleset||profile?.status!=='ready'||profile.fingerprint!==request.profileHash||typeof knowledge.ngKnowledgeOverride!=='function'||typeof knowledge.ngKnowledgeOpponentDefenseKey!=='function')ngMdpExposureFail('incomplete-exposure-adapter-context');
   const contractHash=M.ngMdpContractHash(request),metadataHash=M.ngMdpDigest(metadata);
-  const nodes=new Map(metadata.nodes.map(n=>[n.id,{id:n.id,t:n.t,deckKey:n.deckKey,submissionId:n.submissionId}]));
+  const nodes=new Map(metadata.nodes.map(n=>[n.id,{id:n.id,t:n.t,ty:n.ty,deckKey:n.deckKey,submissionId:n.submissionId}]));
   const hands=new Map(Object.entries(metadata.hands).map(([key,rows])=>[key,rows.map(a=>({...a}))])),overrideMods=(profile.userMods||[]).map(m=>({...m}));
   const labels=keys=>[...new Set(keys.filter(k=>k!=null))].map(deckKey=>{const value={deckKey,role:deckKey.slice(deckKey.lastIndexOf('|')+1)};ngMdpExposureLabel(value);return value;});
   const wrapper=Object.freeze({
@@ -253,7 +277,22 @@ function ngMdpCreateExposureAdapter({metadata,profile,knowledge,adapter,identity
       const hand=hands.get(M.ngMdpStable([s.nodeId,s.role]))||[];
       const actions=out.actions.map(action=>{
         let studyReads=[];
-        if(s.phase!=='opponent'&&action.kind!=='entry'){
+        if(s.phase==='opponent'){
+          // HIS MOVE READS YOUR DEFENCE OF IT (EXPO1; DEF1's rule): each row of his positional move (the adapter's
+          // `branchMoves`) reads your `<move>|Defender` deck, the key the adapter's `opponentRows` reads, from the same law
+          // (`ngKnowledgeOpponentDefenseKey`; null for a finish, whose defence is your escape, labelled on your turn). One read
+          // per branch: the branches of one move sum to his chance of trying it. The game reads it the same way, once per
+          // move he makes (app.src.jsx `_opponentDefense`). Every other branch of his turn reads nothing of yours.
+          const moves=action.branchMoves;
+          if(!Array.isArray(moves)||moves.length!==action.branches.length)ngMdpExposureFail('missing-exposure-opponent-moves');
+          if(!moves.some(Boolean))return {...action,studyReads};
+          const branches=action.branches.map((b,i)=>{
+            if(!moves[i])return b;const act=nodes.get(moves[i]);if(!act)ngMdpExposureFail('missing-exposure-technique');
+            const key=knowledge.ngKnowledgeOpponentDefenseKey(act);return key?{...b,studyReads:[{kind:'defense',labels:labels([key])}]}:b;
+          });
+          return {...action,studyReads,branches};
+        }
+        if(action.kind!=='entry'){
           if(!action.kind){if(JSON.parse(action.id)[2]!=='forced')ngMdpExposureFail('missing-exposure-calculation-kind');}
           else {
             const matches=hand.filter(a=>M.ngMdpActionId(out.id,a.techniqueId,a.kind,a.destinationId,a.defenseId||a.defense||null)===action.id);

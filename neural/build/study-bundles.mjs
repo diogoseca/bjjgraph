@@ -40,8 +40,15 @@ export async function buildStudyBundles({ root, build, common, expected, runtime
   // of retaining a second concatenated copy and the unrelated grading API.
   const K=['ngKnowledgeBonus','ngKnowledgeSharpAfter','ngKnowledgeAdvance','ngKnowledgeOutcomeWeights',
     'ngKnowledgeSkew','ngKnowledgeExplainMove','ngKnowledgeExplainEscape','ngKnowledgeFingerprint','ngKnowledgeOverride',
-    'ngKnowledgeCalAt'];   // a listing's own table (v1.214.0): the adapter's actAt
+    'ngKnowledgeCalAt',   // a listing's own table (v1.214.0): the adapter's actAt
+    'ngKnowledgeOpponentDefenseKey','ngKnowledgeOpponentWeights',   // your defence of his move (DEF1): the adapter's opponentRows
+    'ngKnowledgeRulesetTable'];   // his move at this ruleset's rate (GI1): the adapter's opponentRows
   const E=['ngMdpCreateExposureAdapter','ngMdpEvaluateFixedPolicyAsync','ngMdpEvaluateExposureAsync','ngMdpExposureProviderRecord'];
+  // Every law the study worker's K consumers name must be in K, or the study worker fails at RUNTIME (game-bundles.mjs has had
+  // this scan; the reader of #503 found this list kept by hand): the adapter, the engine and the entry that hands K on.
+  for(const file of ['mdp-adapter.src.js','mdp-exposure.src.js','game-study-engine.src.js','game-study-entry.src.js'])
+    for(const match of readFileSync(resolve(src,file),'utf8').matchAll(/\b(?:K|knowledge)\.(ngKnowledge[A-Za-z0-9_$]+)/g))
+      if(!K.includes(match[1]))throw new Error('study-bundles: missing worker knowledge export '+match[1]);
   const names=list=>'{'+list.join(',')+'}';
   // All frozen native arithmetic stays in one worker-local scope. ESM wrappers
   // are linked by esbuild, so their private helpers cannot collide with native laws.

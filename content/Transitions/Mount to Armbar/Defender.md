@@ -56,7 +56,7 @@ description: "How to defend against Mount to Armbar in BJJ. Recognition cues, de
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest recognition cue that a Mount to Armbar is being initiated?",
+      "name": "Mount to Armbar, defending: what is the earliest sign it is starting?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is feeling the attacker shift their weight to one side while simultaneously hugging or gripping one of your arms against their chest. This weight shift and arm isolation combination signals the setup phase before any pivot begins. You may also feel them post their free hand near your opposite shoulder. Recognizing this moment gives you the maximum defensive window to retract your elbow and deny the isolation."
@@ -64,7 +64,7 @@ description: "How to defend against Mount to Armbar in BJJ. Recognition cues, de
     },
     {
       "@type": "Question",
-      "name": "Why is controlling the attacker's leg across your face more important than pulling your arm free?",
+      "name": "Armbar: why control the leg over your face rather than pull your arm?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The leg across your face is the primary mechanism that prevents you from sitting up, turning, or creating escape angles. Without that leg in place, the attacker cannot maintain armbar control regardless of their grip on your arm. By pushing this leg away or preventing it from crossing, you deny the structural foundation of the entire position. Pulling your arm against their full-body grip is a losing strength battle, while removing leg control changes the position fundamentally."
@@ -72,7 +72,7 @@ description: "How to defend against Mount to Armbar in BJJ. Recognition cues, de
     },
     {
       "@type": "Question",
-      "name": "When should you attempt the hitchhiker escape versus bridging to stack?",
+      "name": "Armbar escape: when do you hitchhike, and when do you bridge to stack?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The hitchhiker escape is best attempted when the attacker's legs are not yet fully locked tight and you still have some rotational freedom in your trapped arm. It requires the ability to rotate your forearm and begin turning your body. Bridging to stack is better when the attacker is still in the sit-back phase with their hips elevated and base uncommitted. If their hips are already on the mat with knees pinched tight, neither option is ideal and you should focus on clasping hands to survive while creating incremental escape opportunities."
@@ -80,7 +80,7 @@ description: "How to defend against Mount to Armbar in BJJ. Recognition cues, de
     },
     {
       "@type": "Question",
-      "name": "How do you prevent the attacker from isolating your arm in the first place?",
+      "name": "Mount bottom: how do you stop them isolating your arm for an armbar?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Keep your elbows tight against your ribs when framing from bottom mount. Use forearm frames against the attacker's hips rather than straight-arm pushes against their chest, which expose the elbow. When you feel them gripping one arm, immediately retract that elbow toward your hip and turn your body slightly toward that side, making it structurally difficult for them to pin the arm across their body. Grip-fighting the isolation is far more energy-efficient than escaping a completed armbar."
@@ -88,7 +88,7 @@ description: "How to defend against Mount to Armbar in BJJ. Recognition cues, de
     },
     {
       "@type": "Question",
-      "name": "Your arm is isolated and the attacker is mid-pivot for the armbar: what sequence do you use?",
+      "name": "Armbar, they pivot with your arm isolated: what sequence do you use?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "First, bend your trapped elbow aggressively and rotate your forearm so your thumb points toward the ceiling, creating the strongest anatomical position against extension. Second, use your free hand to grip the attacker's leg that is about to cross your face and push it toward their body. Third, bridge your hips upward and toward the attacker's head while simultaneously turning your body toward the trapped arm side. This three-action combination addresses the arm extension, leg control, and positional angle simultaneously."
@@ -160,6 +160,16 @@ description: "How to defend against Mount to Armbar in BJJ. Recognition cues, de
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "BJJ Beginners Tutorial - Armbar Defence",
+      "description": "Mount to Armbar (Defender) film study: BJJ Beginners Tutorial - Armbar Defence.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/ODecb0D7Ux4/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/ODecb0D7Ux4?start=6",
+      "url": "https://www.youtube.com/watch?v=ODecb0D7Ux4",
+      "duration": "PT401S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "Preventing the Armbar from mount - Jiu Jitsu",
       "description": "Mount to Armbar (Defender) film study: Preventing the Armbar from mount - Jiu Jitsu.",
       "thumbnailUrl": "https://i.ytimg.com/vi/DLvoR1NORh4/hqdefault.jpg",
@@ -192,6 +202,14 @@ The defender's strategy centers on three priorities in sequence: first, prevent 
 
 <p class="section-subtitle">Watch Mount to Armbar (Defender) in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=ODecb0D7Ux4&start=6)
+
+<p class="clip-credit"><strong>BJJ Beginners Tutorial - Armbar Defence</strong> · 6:41 · <a href="https://www.youtube.com/watch?v=ODecb0D7Ux4&t=6s" rel="noopener">Watch on YouTube from 0:06</a></p>
+
+</div>
 
 <div class="film-clip">
 

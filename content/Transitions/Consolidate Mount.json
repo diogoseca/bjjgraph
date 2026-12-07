@@ -224,7 +224,7 @@
         }
       },
       {
-        "question": "What is the primary purpose of grapevine hooks during mount consolidation?",
+        "question": "Mount: what is the main job of grapevine hooks?",
         "answer": "Grapevine hooks neutralize your opponent's lower body by preventing hip escapes and reducing bridging power. By hooking your feet inside their thighs, you control their leg movement and make it nearly impossible for them to generate the hip motion needed for standard mount escapes.",
         "answer_line": "Prevent hip escapes and bridges",
         "distractors": {
@@ -235,10 +235,11 @@
           "trap": [
             "Free your legs to advance"
           ]
-        }
+        },
+        "id": "2887ed15"
       },
       {
-        "question": "Your opponent creates a strong frame on your hips with both hands. How do you eliminate this?",
+        "question": "Mount, they frame on your hips with both hands: how do you clear it?",
         "answer": "Swim your arms inside their frames using elbow-to-elbow connection, then drive your elbows to the mat to pin their arms. You can also use cross-face pressure to force one arm across their body, or trap their wrist to the mat with your hand while maintaining chest pressure.",
         "answer_line": "Swim inside, pin elbows to mat",
         "distractors": {
@@ -249,10 +250,11 @@
           "trap": [
             "Posture up and lean back"
           ]
-        }
+        },
+        "id": "b6adb41b"
       },
       {
-        "question": "Why is it a mistake to attempt submissions immediately after achieving mount?",
+        "question": "Mount: what is the risk of going for a submission right away?",
         "answer": "Attacking too early creates openings for escape. When you posture up or shift weight for a submission, you relieve the pressure that keeps your opponent pinned. Failed attempts create scrambles where opponents often recover guard. Consolidating first ensures your attacking platform is stable and your opponent's defensive resources are depleted.",
         "answer_line": "Early attacks relieve pressure",
         "distractors": {
@@ -263,10 +265,11 @@
           "trap": [
             "Attack fast before they adjust"
           ]
-        }
+        },
+        "id": "b2e923aa"
       },
       {
-        "question": "What is the correct timing and method for walking your knees to high mount?",
+        "question": "High Mount: when can you start walking your knees up?",
         "answer": "Walk knees up incrementally only after frames are eliminated, maintaining heavy hip pressure throughout. Each knee advance should meet minimal resistance. If opponent creates space during your climb, stop and re-establish pressure before continuing. The climb should take 5-10 seconds of controlled advancement.",
         "answer_line": "Walk knees only after frames die",
         "distractors": {
@@ -277,10 +280,11 @@
           "trap": [
             "Posture up to walk knees fast"
           ]
-        }
+        },
+        "id": "341bf4e2"
       },
       {
-        "question": "Your opponent attempts an elbow-knee escape while you're consolidating. What is your response?",
+        "question": "Mount, they try an elbow-knee escape: what do you do?",
         "answer": "Block their hip with your knee on the escape side and increase chest pressure to prevent them from turning. If they begin creating space, immediately re-close the gap before they can insert a knee shield. Anticipate the escape direction and position your blocking knee before they commit to the movement.",
         "answer_line": "Block hip with knee, add pressure",
         "distractors": {
@@ -291,10 +295,11 @@
           "trap": [
             "Posture up to see the escape"
           ]
-        }
+        },
+        "id": "ca6654dd"
       },
       {
-        "question": "When should you choose technical mount transition over high mount consolidation?",
+        "question": "Mount: when do you choose technical mount over high mount?",
         "answer": "Choose technical mount when your opponent defends high mount by keeping their elbows extremely tight to their body, making it impossible to walk your knees into their armpits. Technical mount provides a different attacking angle while maintaining dominant control and opens up back take opportunities.",
         "answer_line": "When elbows stay tight to body",
         "distractors": {
@@ -305,10 +310,11 @@
           "trap": [
             "When they grapevine your legs"
           ]
-        }
+        },
+        "id": "0bc5d7ef"
       },
       {
-        "question": "What are the key indicators that mount consolidation is complete and you can begin attacking?",
+        "question": "Mount: what signs show you are settled enough to attack?",
         "answer": "Mount is consolidated when: you've achieved high mount with knees in armpits, opponent's frames are eliminated, their arms are controlled or isolated, they've stopped making explosive escape attempts and are conserving energy, and you feel stable enough to shift weight for attacks without risk of being swept.",
         "answer_line": "Knees in armpits, frames gone",
         "distractors": {
@@ -319,10 +325,11 @@
           "trap": [
             "You feel tired, time to attack"
           ]
-        }
+        },
+        "id": "d357480e"
       },
       {
-        "question": "Your opponent traps your foot during the grapevine — how do you free it without losing mount?",
+        "question": "Mount, grapevine foot trapped: how do you free it and keep mount?",
         "answer": "Maintain heavy chest pressure and avoid pulling your leg straight back, which creates space. Instead, use a circular motion to extract the foot by rotating your hip outward. If necessary, switch to a low hook on the opposite side while keeping weight forward, then re-establish the grapevine once you have freed the leg.",
         "answer_line": "Rotate hip, extract circularly",
         "distractors": {
@@ -333,10 +340,11 @@
           "trap": [
             "Pull leg back hard and fast"
           ]
-        }
+        },
+        "id": "d9c0d33e"
       },
       {
-        "question": "What grip should you prioritize during the arm isolation phase of consolidation?",
+        "question": "Mount, isolating an arm: which grip do you prioritize?",
         "answer": "Prioritize the cross-face grip, driving your forearm under their chin and controlling the far-side shoulder. This grip flattens your opponent, prevents them from turning into you, and exposes the near-side arm for isolation. The cross-face also creates psychological pressure that forces defensive reactions you can exploit for advancement.",
         "answer_line": "Cross-face, control far shoulder",
         "distractors": {
@@ -347,7 +355,8 @@
           "trap": [
             "Posture up for a collar grip"
           ]
-        }
+        },
+        "id": "279f1449"
       }
     ],
     "safety_considerations": "Mount consolidation is generally low-risk when performed correctly. Avoid crushing pressure on the sternum for extended periods during training, as this can cause discomfort or breathing difficulty for your partner. When using grapevines, be careful not to hyperextend your partner's knees by driving your hooks too aggressively. During drilling, establish clear tapping protocols so partners can indicate when pressure becomes excessive. Ensure your training partner can breathe adequately throughout the consolidation process.",
@@ -447,7 +456,7 @@
     ],
     "flashcards": [
       {
-        "question": "Why is it critical to begin your escape attempt within the first 3-5 seconds of being mounted?",
+        "question": "Mount, just mounted: why escape within the first 3-5 seconds?",
         "answer": "The first seconds after mount is achieved represent the highest escape probability because the attacker has not yet settled their weight, inserted grapevines, or eliminated your frames. Once the consolidation sequence progresses past the weight-settling and grapevine phase, escape probabilities drop dramatically because your bridging power, hip mobility, and framing ability are all compromised.",
         "answer_line": "Before weight settles and hooks in",
         "distractors": {
@@ -458,10 +467,11 @@
           "trap": [
             "Wait for opponent to relax"
           ]
-        }
+        },
+        "id": "fc1c78b7"
       },
       {
-        "question": "Your opponent is starting to insert grapevine hooks from mount — what is your first priority?",
+        "question": "Mount, they start inserting grapevines: what is your first priority?",
         "answer": "Your immediate priority is preventing the grapevines from being fully established. Straighten your legs and use heel pressure to push the attacker's feet outward before they can hook inside your thighs. If one grapevine is already in, focus on preventing the second while simultaneously framing on the hips and attempting a hip escape to the side of the free leg.",
         "answer_line": "Heel-push feet before hooks lock",
         "distractors": {
@@ -472,10 +482,11 @@
           "trap": [
             "Let one hook in, relax"
           ]
-        }
+        },
+        "id": "cfbd1ec7"
       },
       {
-        "question": "How do you recognize the mounted opponent moving from low mount toward high mount?",
+        "question": "Low Mount, defending: what tells you they're moving to high mount?",
         "answer": "The key recognition cues are: the attacker releases grapevines and begins shifting weight forward, you feel knee pressure advancing along your ribs toward your armpits, and the attacker's frames shift from controlling your arms at hip level to controlling your arms at shoulder level. This transition creates a brief window where the attacker's base is compromised as they move one knee at a time.",
         "answer_line": "Knee pressure creeps to armpits",
         "distractors": {
@@ -486,10 +497,11 @@
           "trap": [
             "They release all pressure fully"
           ]
-        }
+        },
+        "id": "0ea236b7"
       },
       {
-        "question": "What makes the upa escape a viable option during mount consolidation, and when should you avoid it?",
+        "question": "Mount consolidation: what makes the upa escape viable?",
         "answer": "The upa is viable when you can trap the attacker's arm and same-side foot simultaneously, typically during a weight shift as they reach for grips or begin walking knees up. Avoid the upa when the attacker has wide base with grapevines fully inserted, as the trapped legs prevent the rolling motion. Also avoid it when neither arm nor foot can be properly trapped, as an incomplete upa wastes energy and exposes your back.",
         "answer_line": "Trap same-side arm and foot",
         "distractors": {
@@ -500,10 +512,11 @@
           "trap": [
             "Attempt upa with no trap set"
           ]
-        }
+        },
+        "id": "397fdbd1"
       },
       {
-        "question": "Your frames are gone and they're walking knees to high mount — what is your last option?",
+        "question": "High Mount coming, your frames are gone: what is your last option?",
         "answer": "At this late stage, your best option is to time an explosive hip escape to the moment the attacker lifts one knee to advance. As they shift weight to walk that knee up, their base becomes asymmetric for a split second. Use that instant to shrimp hard toward the side of the advancing knee, creating enough space to insert your elbow and then knee between bodies for half guard recovery.",
         "answer_line": "Shrimp as they lift a knee",
         "distractors": {
@@ -514,7 +527,8 @@
           "trap": [
             "Wait for full mount lock"
           ]
-        }
+        },
+        "id": "bd305802"
       }
     ],
     "training_progressions": [

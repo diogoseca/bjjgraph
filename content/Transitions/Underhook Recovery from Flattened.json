@@ -411,12 +411,21 @@
     "safety_considerations": "The underhook recovery from flattened half guard is a relatively low-risk technique from an injury perspective, but awareness of several factors is important. Shoulder strain can occur if the underhook arm is forced into an awkward angle while threading under heavy pressure. If you feel sharp pain in the shoulder during insertion, reset rather than forcing the movement. The top player should be aware that their crossface pressure affects the bottom player's breathing, and both partners should respect tap signals during training even from chest pressure alone. Neck strain can develop from prolonged crossface pressure turning the head, so training partners should moderate pressure during drilling phases. In competition, the bottom player should monitor their breathing rate and avoid panic-driven movements that increase injury risk.",
     "clips": [
       {
+        "id": "zrfHKezxtas",
+        "title": "Half Guard: Regaining the Underhook",
+        "channel": "Nishime Martial Arts",
+        "duration": 261,
+        "vertical": false,
+        "start": 53,
+        "front": true,
+        "verified": "2026-12-02"
+      },
+      {
         "id": "Hq7lPJmjXvU",
         "title": "Recovering Underhook in Half Guard",
         "channel": "Nate Kleinfeld",
         "duration": 131,
         "vertical": false,
-        "front": true,
         "verified": "2026-11-09"
       }
     ]
@@ -504,7 +513,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the earliest cue that they are attempting underhook recovery from flattened half guard?",
+        "question": "Flattened Half Guard top: what first signals their underhook recovery?",
         "answer": "The earliest cue is small, incremental hip escape movements rather than explosive bridges. These controlled hip movements indicate the bottom player is executing a systematic recovery sequence rather than panicking. The second cue is their near-side arm beginning to create a frame on your hip or shoulder, which is the precursor to the underhook threading attempt. Recognizing these early indicators allows you to increase pressure before significant space is created.",
         "answer_line": "Small hip shifts + frame hand",
         "distractors": {
@@ -515,10 +524,11 @@
           "trap": [
             "Wait for underhook to lock"
           ]
-        }
+        },
+        "id": "eaa57200"
       },
       {
-        "question": "You feel them framing on your hip from top flattened half: how do you adjust your crossface?",
+        "question": "Flattened Half Guard, they frame your hip: how do you crossface now?",
         "answer": "Drive your crossface deeper and increase the angle of pressure to turn their head further away from the action. Simultaneously shift your chest pressure to follow their hip escape direction, closing the space they are creating. The crossface adjustment should be proactive and aggressive rather than simply maintaining the existing level of control. Your goal is to make their frame ineffective by driving through it with your shoulder weight.",
         "answer_line": "Drive crossface deeper, follow",
         "distractors": {
@@ -529,10 +539,11 @@
           "trap": [
             "Release crossface, re-angle"
           ]
-        }
+        },
+        "id": "b8de770a"
       },
       {
-        "question": "When is the best moment to finish the pass during their underhook recovery attempt?",
+        "question": "Flattened Half Guard, they try the underhook: when do you pass?",
         "answer": "The optimal moment is when the bottom player commits their far arm to the underhook path and simultaneously executes a hip escape. This combination often loosens their leg hook because their attention and physical effort are directed toward the underhook rather than maintaining the hook. The hip escape itself creates the angle you need for a knee slice. Time your leg extraction to coincide with this commitment window.",
         "answer_line": "When their far arm commits",
         "distractors": {
@@ -543,10 +554,11 @@
           "trap": [
             "Wait until they stand up"
           ]
-        }
+        },
+        "id": "0f6fcf09"
       },
       {
-        "question": "What does a successful early whizzer defense look like against the underhook insertion?",
+        "question": "Flattened Half Guard, they start an underhook: what stops it early?",
         "answer": "A successful early whizzer catches the underhook arm before it passes your armpit depth. As you feel the arm beginning to thread, immediately overhook it with your near-side arm while driving your shoulder weight down onto their shoulder. The whizzer should pin their arm against your body at a shallow depth where it has no leverage. From this position, you can use the whizzer to re-flatten their shoulder to the mat by driving pressure diagonally downward.",
         "answer_line": "Overhook before armpit depth",
         "distractors": {
@@ -557,10 +569,11 @@
           "trap": [
             "Wait until underhook is deep"
           ]
-        }
+        },
+        "id": "83b87f58"
       },
       {
-        "question": "How do you deny the space that enables underhook recovery without exhausting yourself?",
+        "question": "Flattened Half Guard: how do you deny underhook space without tiring?",
         "answer": "Use your skeletal structure and body weight positioning rather than muscular effort to prevent space creation. Drive your chest pressure through your sternum onto their chest, using gravity and body angle to maintain compression. Keep your hips heavy and low, distributing weight through your chest and hips rather than your arms. This creates sustainable pressure that does not fatigue your muscles. When they attempt hip escapes, follow with your entire body rather than resisting with your arms.",
         "answer_line": "Use structure/weight, not muscle",
         "distractors": {
@@ -571,7 +584,8 @@
           "trap": [
             "Muscle through with your arms"
           ]
-        }
+        },
+        "id": "5942b221"
       }
     ],
     "training_progressions": [
@@ -598,12 +612,21 @@
     ],
     "clips": [
       {
+        "id": "PxmQekq5Zow",
+        "title": "Defending Against the Under Hook - Half Guard Top",
+        "channel": "Great Grappling",
+        "duration": 598,
+        "vertical": false,
+        "start": 38,
+        "front": true,
+        "verified": "2026-11-29"
+      },
+      {
         "id": "dOdO6xJ-TcU",
         "title": "Stop the half guard underhook with this simple Jiu Jitsu tip!",
         "channel": "Malachy Friedman",
         "duration": 97,
-        "vertical": false,
-        "front": true
+        "vertical": true
       }
     ]
   }

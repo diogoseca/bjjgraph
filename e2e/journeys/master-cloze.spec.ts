@@ -89,6 +89,9 @@ const DAY = 20774
 const dot = (seat: string) => seat.replace("|", " · ")
 
 async function press(page: Page, selector: string, what: string, touch: boolean, scroll = true) {
+  // PUX1: while an ask is open the list (the places' rows, its button, Belt lessons, More new cards, the details) waits behind ≡
+  // in the navigation; a target of the list not on screen then is reached the way a player reaches it, ≡ first
+  if (selector !== "[data-master-list]" && await page.locator("[data-master-dock]").isVisible() && !(await page.locator(selector).first().isVisible())) await press(page, "[data-master-list]", "≡, the list", touch, false)
   if (scroll) await page.locator(selector).first().scrollIntoViewIfNeeded()
   const at = await page.evaluate((sel) => {
     const el = document.querySelector(sel) as HTMLElement | null
@@ -141,7 +144,7 @@ async function setup(page: Page, opts: { at?: string; reduced?: boolean; cards?:
       for (const seat of seats) {
         await a.hydrateDeck(seat)
         a.srs[seat] = a.srs[seat] || {}
-        for (const c of (a._cardsOf(a.flashcards.decks[seat]) || []).slice(0, 2)) a.srs[seat][a.qhash(c.q)] = [day - 3, 7, day - 10]
+        for (const c of (a._cardsOf(a.flashcards.decks[seat]) || []).slice(0, 2)) a.srs[seat][a.cardKey(c)] = [day - 3, 7, day - 10]
         out.push(Object.keys(a.srs[seat]).length)
       }
       a._bumpStageVer && a._bumpStageVer()
@@ -156,6 +159,7 @@ async function openMaster(page: Page, touch: boolean) {
   await press(page, '[data-explore-stats] [data-b="due"]', "the Master the game row", touch)
   await expect(page.locator("[data-practice-page]")).toHaveCount(1)
   await expect.poll(() => page.evaluate(() => (window as W).__neural._session?.plan?.order || null), { timeout: 30_000, message: "the worth plan lands" }).toBe("worth")
+  await journey(page).masterList()   // PUX1: the page opens on its first ask (a cloze here); the places' rows wait behind ≡
   await expect(page.locator('[data-master-row][data-master-group="plan"]').first(), "the rows are painted").toBeVisible({ timeout: 30_000 })
 }
 async function openCloze(page: Page, seat: string, touch: boolean) {
@@ -523,7 +527,8 @@ for (const touch of [true, false]) {
       await press(page, `${bar} [data-cz-done]`, "Done", touch, false)
       const B = await row()
       expect(Number(B.now), `premise: six "did not" moved the number by a whole point or more (${A.now} → ${B.now})`).toBeLessThan(Number(A.now))
-      expect(B.on, "(with a place open the row is not on screen)").toBe(false)
+      // PUX1: the belt line stays on top with a place open (the owner, 1 Dec), and prints the number as it is now
+      await expect.poll(async () => { const r = await row(); return [r.on, r.n] }, { timeout: 15_000, message: "with a place open the belt line is on screen and prints the number after Done" }).toEqual([true, B.now])
       await press(page, "[data-master-list]", "back to the list", touch, false)
       await expect.poll(async () => { const r = await row(); return [r.on, r.n] }, { timeout: 15_000, message: "the list's own row prints the number as it is after Done, not as it was when the page opened" }).toEqual([true, B.now])
       // another place: Done, then Undo: the number is back where it was before THAT confirm (B, not the page's first A)

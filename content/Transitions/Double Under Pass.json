@@ -423,6 +423,7 @@
         "title": "No-Gi Double Under Guard Pass | Brazilian Jiu-Jitsu",
         "channel": "Garden State Brazilian Jiu-Jitsu Academy",
         "duration": 62,
+        "start": 22,
         "vertical": false,
         "front": true
       }
@@ -516,7 +517,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the key defensive window against the double under pass, and why is timing critical?",
+        "question": "Double Under Pass: when is your key window to defend?",
         "answer": "The most important defensive window is during the transition between the passer's first underhook and their consolidation of the second underhook with clasped hands. At this moment, they have committed their body forward but have not yet established the bilateral control that makes escape extremely difficult. Once both underhooks are deep with hands locked and chest pressure settled, defensive success rates drop dramatically because the passer has neutralized your hip movement and leg frames simultaneously.",
         "answer_line": "Before second underhook locks in",
         "distractors": {
@@ -527,10 +528,11 @@
           "trap": [
             "Wait until both underhooks are set"
           ]
-        }
+        },
+        "id": "4c09b27b"
       },
       {
-        "question": "They have both underhooks and start stepping laterally: your best defensive response?",
+        "question": "Double unders in, they step sideways: what is your best defense?",
         "answer": "Insert your near-side knee across their hip line as they step, hip escaping simultaneously to create the angle needed for the knee to penetrate. This recovers half guard or knee shield position, which creates a barrier they cannot simply walk through. The timing is critical—as they lift their hips slightly to take lateral steps, a small window opens where your knee can slide between your bodies. Combine this with pushing their head to the far side to weaken their pressure on your escaping hip.",
         "answer_line": "Knee across hip, hip escape now",
         "distractors": {
@@ -541,10 +543,11 @@
           "trap": [
             "Turn belly down to defend"
           ]
-        }
+        },
+        "id": "11c1043b"
       },
       {
-        "question": "Why push the passer's head sideways rather than away or down against double unders?",
+        "question": "Double Under Pass: what does pushing their head sideways do?",
         "answer": "Pushing the head laterally breaks the passer's alignment and weight distribution asymmetry, making it impossible for them to apply even chest pressure across your torso. When their head is displaced to one side, their weight shifts to that side, creating space on the opposite side where you can hip escape and insert defensive barriers. Pushing down or away does not break their alignment and they can power through it because their chest pressure drives along the same vector as your push.",
         "answer_line": "Breaks their weight alignment",
         "distractors": {
@@ -555,10 +558,11 @@
           "trap": [
             "Pull head down onto your chest"
           ]
-        }
+        },
+        "id": "64e41eeb"
       },
       {
-        "question": "Which framing structure defends double under pressure without exposing your arms to submissions?",
+        "question": "Double Under Pass: which frame keeps your arms safe from submissions?",
         "answer": "Position your forearms across the passer's biceps with elbows tight to your ribs, creating a structural frame that uses your skeletal alignment rather than muscular effort. Your hands should grip their gi at the biceps or control their wrists. This bent-arm configuration is collapse-resistant because the force transfers through your bones to the mat rather than requiring you to push against their body weight. Extended arms expose you to americana and kimura attacks, while this compact frame protects your joints while still creating space.",
         "answer_line": "Forearms on biceps, elbows tight",
         "distractors": {
@@ -569,10 +573,11 @@
           "trap": [
             "Extend arms fully to create space"
           ]
-        }
+        },
+        "id": "182960a2"
       },
       {
-        "question": "How do you choose between closed guard and hip escaping to half as they set double unders?",
+        "question": "Double Under Pass: what decides closing guard or escaping to half?",
         "answer": "The deciding factor is the depth of their underhooks and whether their hands are clasped. If you can still wrap your legs high on their back with ankles crossing before they lock their grip, closing guard is the better option because it completely neutralizes the pass and returns you to an offensive position. If their underhooks are already deep with hands clasped, attempting closed guard will result in a loose, ineffective guard they can stack through. In that case, hip escape to half guard is higher percentage because it requires less space and works even against deep underhook control.",
         "answer_line": "Depends on underhook depth",
         "distractors": {
@@ -583,7 +588,8 @@
           "trap": [
             "Close guard despite deep underhooks"
           ]
-        }
+        },
+        "id": "57ddd066"
       }
     ],
     "training_progressions": [

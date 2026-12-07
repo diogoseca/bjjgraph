@@ -138,12 +138,12 @@ description: "Recognize Omoplata from Crackhead Control and interrupt its requir
     {
       "@type": "VideoObject",
       "position": 1,
-      "name": "Omoplata escape, jump over",
-      "description": "Omoplata from Crackhead Control (Defender) film study: Omoplata escape, jump over.",
-      "thumbnailUrl": "https://i.ytimg.com/vi/_2dhd21ffbc/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/_2dhd21ffbc",
-      "url": "https://www.youtube.com/watch?v=_2dhd21ffbc",
-      "duration": "PT7S"
+      "name": "Omoplata Defense: Stacking and Takroll",
+      "description": "Omoplata from Crackhead Control (Defender) film study: Omoplata Defense: Stacking and Takroll.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/Sv1KP-8IQvI/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/Sv1KP-8IQvI",
+      "url": "https://www.youtube.com/watch?v=Sv1KP-8IQvI",
+      "duration": "PT157S"
     },
     {
       "@type": "VideoObject",
@@ -184,9 +184,9 @@ Practice cooperatively with controlled movement. Stop at any tap, verbal signal,
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=_2dhd21ffbc)
+![](https://www.youtube.com/watch?v=Sv1KP-8IQvI)
 
-<p class="clip-credit"><strong>Omoplata escape, jump over</strong> · 0:07 · <a href="https://www.youtube.com/watch?v=_2dhd21ffbc" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Omoplata Defense: Stacking and Takroll</strong> · 2:37 · <a href="https://www.youtube.com/watch?v=Sv1KP-8IQvI" rel="noopener">Watch on YouTube</a></p>
 
 </div>
 

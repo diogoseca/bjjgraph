@@ -50,7 +50,7 @@ description: "Defend the Breadcutter Choke from Side Control. Recognition cues, 
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest and most effective point to defend the Breadcutter Choke?",
+      "name": "Breadcutter Choke: what is your earliest and best defense?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The most effective defensive window is when the attacker first attempts to feed the lapel behind your neck. At this stage, a simple two-handed grip strip on their wrist completely resets the attack. Waiting until both collar grips are established makes defense significantly harder because you must overcome both the grip strength and the attacker's body weight simultaneously."
@@ -58,7 +58,7 @@ description: "Defend the Breadcutter Choke from Side Control. Recognition cues, 
     },
     {
       "@type": "Question",
-      "name": "Why should you turn toward the attacker rather than away when defending this choke?",
+      "name": "Breadcutter Choke from Side Control: how do you move to defend?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Turning toward the attacker compresses the space behind your neck, making it harder for them to feed the lapel deeper. Turning away stretches the collar across your neck, actually tightening the existing grip and exposing more of your far collar. Additionally, turning away can expose your back, creating a worse position than the original side control bottom."
@@ -66,7 +66,7 @@ description: "Defend the Breadcutter Choke from Side Control. Recognition cues, 
     },
     {
       "@type": "Question",
-      "name": "When should you tap to the Breadcutter Choke to prevent injury?",
+      "name": "Breadcutter Choke from Side Control: when should you tap?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Tap immediately when you feel bilateral pressure on both sides of your neck and cannot effectively strip either collar grip. Blood chokes can cause unconsciousness in as few as four to six seconds once fully locked. Do not wait to see if you can tough it out. Use verbal tap, hand tap on opponent or mat, or foot tap on mat. Tap early and tap often in training."
@@ -74,7 +74,7 @@ description: "Defend the Breadcutter Choke from Side Control. Recognition cues, 
     },
     {
       "@type": "Question",
-      "name": "How does the attacker releasing hip control for collar grips create a defensive opportunity?",
+      "name": "Breadcutter Choke, they free your hips to grip the collar: what now?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When the attacker moves their hip-controlling hand to establish collar grips behind your neck, your hips are momentarily free from direct control. This creates a window to hip escape, insert your near knee between bodies, and recover half guard or closed guard. Recognizing this timing window is critical because the attacker cannot simultaneously control your hips and establish collar grips."
@@ -82,7 +82,7 @@ description: "Defend the Breadcutter Choke from Side Control. Recognition cues, 
     },
     {
       "@type": "Question",
-      "name": "What defensive structure should you maintain against your neck while under Breadcutter Choke threat?",
+      "name": "Breadcutter Choke threat: how do you protect your neck?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Keep your near-side hand at collar level with fingers inside your own collar to block the attacker's hand from gripping the fabric behind your neck. Your far-side hand should be ready to strip any grip that gets past your initial defense. Elbows stay tight to your ribs to deny the hand path to the collar and maintain framing capability against the forearm if the cross grip is established."

@@ -163,7 +163,7 @@ description: "How to defend against Worm Guard Entry in BJJ. Recognition cues, d
       "name": "DESTROY The Worm Guard - Early Counters \u0026 Late Escapes To One Of The Trickiest\u2026",
       "description": "Worm Guard Entry (Defender) film study: DESTROY The Worm Guard - Early Counters \u0026 Late Escapes To One Of The Trickiest\u2026.",
       "thumbnailUrl": "https://i.ytimg.com/vi/h-BN0Hpx13o/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/h-BN0Hpx13o",
+      "embedUrl": "https://www.youtube.com/embed/h-BN0Hpx13o?start=128",
       "url": "https://www.youtube.com/watch?v=h-BN0Hpx13o",
       "duration": "PT717S"
     }
@@ -195,9 +195,9 @@ When prevention fails and the bottom player begins threading, your options narro
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=h-BN0Hpx13o)
+![](https://www.youtube.com/watch?v=h-BN0Hpx13o&start=128)
 
-<p class="clip-credit"><strong>DESTROY The Worm Guard - Early Counters &amp; Late Escapes To One Of The Trickiest…</strong> · 11:57 · <a href="https://www.youtube.com/watch?v=h-BN0Hpx13o" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>DESTROY The Worm Guard - Early Counters &amp; Late Escapes To One Of The Trickiest…</strong> · 11:57 · <a href="https://www.youtube.com/watch?v=h-BN0Hpx13o&t=128s" rel="noopener">Watch on YouTube from 2:08</a></p>
 
 </div>
 

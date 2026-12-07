@@ -183,7 +183,7 @@ description: "Complete Leg Weave Pass (attacker): Thread the arm through the ava
       "name": "Basic Leg Weave guard pass",
       "description": "Complete Leg Weave Pass (Attacker) film study: Basic Leg Weave guard pass.",
       "thumbnailUrl": "https://i.ytimg.com/vi/fufsU0Cmsn8/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/fufsU0Cmsn8",
+      "embedUrl": "https://www.youtube.com/embed/fufsU0Cmsn8?start=67",
       "url": "https://www.youtube.com/watch?v=fufsU0Cmsn8",
       "duration": "PT242S"
     },
@@ -251,9 +251,9 @@ Keep hip control as the last foot or half-guard hook clears, then settle the sid
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=fufsU0Cmsn8)
+![](https://www.youtube.com/watch?v=fufsU0Cmsn8&start=67)
 
-<p class="clip-credit"><strong>Basic Leg Weave guard pass</strong> · 4:02 · <a href="https://www.youtube.com/watch?v=fufsU0Cmsn8" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Basic Leg Weave guard pass</strong> · 4:02 · <a href="https://www.youtube.com/watch?v=fufsU0Cmsn8&t=67s" rel="noopener">Watch on YouTube from 1:07</a></p>
 
 </div>
 

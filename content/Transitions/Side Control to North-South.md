@@ -49,7 +49,7 @@ description: "Master the Side Control to North-South transition in BJJ. Maintain
       "name": "Top Side Control Drill - Side Control to North/South to Side Control",
       "description": "Side Control to North-South film study: Top Side Control Drill - Side Control to North/South to Side Control.",
       "thumbnailUrl": "https://i.ytimg.com/vi/-O7SfSANtWU/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/-O7SfSANtWU",
+      "embedUrl": "https://www.youtube.com/embed/-O7SfSANtWU?start=26",
       "url": "https://www.youtube.com/watch?v=-O7SfSANtWU",
       "duration": "PT280S"
     }
@@ -105,9 +105,9 @@ Understanding when to transition versus when to maintain Side Control is critica
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=-O7SfSANtWU)
+![](https://www.youtube.com/watch?v=-O7SfSANtWU&start=26)
 
-<p class="clip-credit"><strong>Top Side Control Drill - Side Control to North/South to Side Control</strong> · 4:40 · <a href="https://www.youtube.com/watch?v=-O7SfSANtWU" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Top Side Control Drill - Side Control to North/South to Side Control</strong> · 4:40 · <a href="https://www.youtube.com/watch?v=-O7SfSANtWU&t=26s" rel="noopener">Watch on YouTube from 0:26</a></p>
 
 </div>
 

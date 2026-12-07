@@ -26,7 +26,7 @@ async function seed(page: any, due = 1, answered = 0, belt = "white") {
     await a.hydrateDecks(picked);
     for (const key of picked) {
       const c = a._cardsOf(a.flashcards.decks[key])[0];
-      a.srs[key] = { [a.qhash(c.q)]: [day - 1, 3, day - 4] };
+      a.srs[key] = { [a.cardKey(c)]: [day - 1, 3, day - 4] };
     }
     if (answered) a.srs["Previous practice|Top"] = Object.fromEntries(Array.from({ length: answered }, (_, i) => ["prior" + i, [day + 1, 1, day]]));
     a.setViewMode("explore");
@@ -76,14 +76,20 @@ async function door(page: any, j: any, keyboard = false, touch = false, belts = 
       await page.touchscreen.tap(b!.x + b!.width / 2, b!.y + b!.height / 2);
     } else { await page.locator(sel).scrollIntoViewIfNeeded(); await j.clickByMouse(sel, what); }
   };
-  const ready = await expect.poll(() => page.locator("[data-master-start]").isEnabled(), { timeout: 10_000 }).toBe(true).then(() => true, () => false);
-  if (ready) {
+  // PUX1: the page opens on its first card by itself once the plan is in; before that the button opens it, pressed as above
+  const shows = () => page.evaluate(() => {
+    const vis = (q: string) => { const el = document.querySelector(q) as HTMLButtonElement | null; return !!el && el.offsetParent !== null && !el.disabled; };
+    return vis("[data-master-dock]") ? "card" : vis("[data-master-start]") ? "button" : "";
+  });
+  const ready = await expect.poll(shows, { timeout: 10_000 }).not.toBe("").then(() => true, () => false);
+  if (ready && (await shows()) === "button") {
     await pressed("[data-master-start]", "Master the game's button");
     await expect(page.locator("[data-master-dock]"), "the press opens a card").toBeVisible();
   }
   // the shelf only for the journeys that use it: a press on "Belt lessons" scrolls the page to its foot and keeps the focus
   // on that row (where Space and ⏎ are its own), and the card journeys pin an unscrolled page and the keys on the card
   if (belts) {
+    if (await page.locator("[data-master-dock]").isVisible()) await pressed("[data-master-list]", "≡, the list (PUX1: the shelf is on it)");
     await pressed("[data-master-belts]", "Belt lessons");
     await expect(page.locator("[data-master-belts]")).toHaveAttribute("aria-expanded", "true");
   }
@@ -182,6 +188,7 @@ test("P1-C: explicit new practice reaches 21 before the due queue is cleared", a
     a.track = (name: string, data: any) => { if (name === "neural_find_more_weaknesses") (window as any).__p1More++; track(name, data); };
   });
   await expect(page.locator("[data-plan-more]")).toBeEnabled();
+  await j.masterList();   // PUX1: while cards are asked, "More new cards" is on the list, behind ≡
   await page.locator("[data-plan-more]").scrollIntoViewIfNeeded();
   await j.clickByMouse("[data-plan-more]", "continue while reviews remain");
   expect(await page.evaluate(() => (window as any).__p1More), "P1-F: one continuation event per deliberate press").toBe(1);
@@ -314,7 +321,7 @@ for (const viewport of [{ width: 390, height: 631 }, { width: 390, height: 844 }
     await a.hydrateDeck("Mount|Top");
     const cards = a._cardsOf(a.flashcards.decks["Mount|Top"]).filter((c: any) => a.mcClip(c.a)).slice(0, 2), c = cards[0];
     if (cards.length !== 2) throw Error("Need two authored recognition cards");
-    a.srs = { "Mount|Top": Object.fromEntries(cards.map((c: any) => [a.qhash(c.q), [a._epochDay() - 1, 3, a._epochDay() - 3]])) };
+    a.srs = { "Mount|Top": Object.fromEntries(cards.map((c: any) => [a.cardKey(c), [a._epochDay() - 1, 3, a._epochDay() - 3]])) };
     await a._warmMcPool(c, "Mount|Top", "practice");
   });
   let held = 0, release!: () => void;
@@ -407,6 +414,7 @@ async function openCard(page: any, j: any, deck: string, qh: string) {
     a._practiceAppend(s, s.plan, [{ key: deck, questions: [qh], pending: 0, reason: "The card under test." }]);
     return deck;
   }, { deck, qh });
+  await j.masterList();   // PUX1: the session's queue is on the list, behind ≡ while a card is open
   await page.locator("[data-practice-details] > summary").scrollIntoViewIfNeeded();
   await j.clickByMouse("[data-practice-details] > summary", "Practice details & session queue");
   await page.evaluate((k: string) => { document.querySelector("[data-open-card-jump]")?.removeAttribute("data-open-card-jump");
@@ -415,7 +423,7 @@ async function openCard(page: any, j: any, deck: string, qh: string) {
   await j.clickByMouse("[data-open-card-jump]", "the queue's button for the card's row");
   await expect(page.locator('[data-session-row][aria-expanded="true"]')).toHaveAttribute("data-session-row", row);
   const on = () => page.evaluate(({ row, qh }: any) => { const a = (window as any).__neural, q = document.querySelector('[data-session-row][aria-expanded="true"] + div [data-mini-q]');
-    const c = (a._cardsOf(a.flashcards.decks[row]) || []).find((x: any) => a.qhash(x.q) === qh); return !!q && !!c && q.textContent!.includes(c.q.slice(0, 40)); }, { row, qh });
+    const c = (a._cardsOf(a.flashcards.decks[row]) || []).find((x: any) => a.cardKey(x) === qh); return !!q && !!c && q.textContent!.includes(c.q.slice(0, 40)); }, { row, qh });
   for (let i = 0; i < 8 && !(await on()); i++) { await page.keyboard.press("ArrowRight"); await page.waitForTimeout(150); }
   expect(await on(), "the card under test is the open one").toBe(true);
   await page.evaluate(() => { (window as any).__neural.drillListRef.current.scrollTop = 0; });
@@ -430,7 +438,7 @@ test("P1-E: an unpoolable recognition card falls back to keyboard recall", async
     const a = (window as any).__neural;
     a.settings.mcMode = "mc";
     await a.hydrateDeck("Mount|Top");
-    const c = a._cardsOf(a.flashcards.decks["Mount|Top"])[0], qh = a.qhash(c.q);
+    const c = a._cardsOf(a.flashcards.decks["Mount|Top"])[0], qh = a.cardKey(c);
     // ANKI1: this question is shared (Mount|Bottom carries it too), and under the owner's Anki rule the plan asks this one
     // owed card first, filed under its home deck, the first of its decks: Mount|Bottom. Until then the order never asked it,
     // so `openCard` appended Mount|Top's row, and only Mount|Top's copy wore the controlled answer. Now EVERY copy does and
@@ -438,12 +446,12 @@ test("P1-E: an unpoolable recognition card falls back to keyboard recall", async
     const keys = (a._sharedQ && a._sharedQ.get(qh)) || ["Mount|Top"];
     for (const k of keys) {
       await a.hydrateDeck(k);
-      for (const x of a._cardsOf(a.flashcards.decks[k]) || []) if (a.qhash(x.q) === qh) x.a = "Yes."; // controlled micro-answer: the real length-ratio guard rejects distractors
+      for (const x of a._cardsOf(a.flashcards.decks[k]) || []) if (a.cardKey(x) === qh) x.a = "Yes."; // controlled micro-answer: the real length-ratio guard rejects distractors
     }
     a.srs = { "Mount|Top": { [qh]: [a._epochDay() - 1, 3, a._epochDay() - 4] } };
-    for (const k of keys) { const x = (a._cardsOf(a.flashcards.decks[k]) || []).find((y: any) => a.qhash(y.q) === qh); if (x) await a._warmMcPool(x, k, "practice"); }
+    for (const k of keys) { const x = (a._cardsOf(a.flashcards.decks[k]) || []).find((y: any) => a.cardKey(y) === qh); if (x) await a._warmMcPool(x, k, "practice"); }
     await a._ensureGameplanRuntime();
-    (window as any).__unpoolable = a.qhash(c.q);
+    (window as any).__unpoolable = a.cardKey(c);
   });
   await door(page, j);
   // Until v1.278.0 the one owed card opened the queue (most overdue first); the day's queue is now what is worth most
@@ -489,9 +497,9 @@ test("P1-A: long authored answers and enlarged text scroll to an operable grade"
     await a.hydrateDecks(keys);
     const chosen = keys.flatMap((key: string) => (a._cardsOf(a.flashcards.decks[key]) || []).map((c: any) => ({ key, ...c })))
       .sort((x: any, y: any) => y.a.length - x.a.length)[0];
-    a.srs = { [chosen.key]: { [a.qhash(chosen.q)]: [a._epochDay() - 1, 3, a._epochDay() - 4] } };
+    a.srs = { [chosen.key]: { [a.cardKey(chosen)]: [a._epochDay() - 1, 3, a._epochDay() - 4] } };
     await a._ensureGameplanRuntime();
-    (window as any).__longCard = { key: chosen.key, qh: a.qhash(chosen.q) };
+    (window as any).__longCard = { key: chosen.key, qh: a.cardKey(chosen) };
     return chosen.a.length;
   });
   // Authored short answers top out at 160 characters in this corpus.
@@ -571,19 +579,10 @@ test("P1-F: a lesson finished in Practice opens its checkpoint without leaving t
   await expect(button).toHaveText("Start checkpoint");
 });
 
-test("P1-E: the open card's title row never blanks the card", async ({ page }) => {
-  const j = journey(page, CLASSIC); await j.boot("/");
-  await page.waitForFunction(() => !!(window as any).__neural.curriculum);
-  await page.evaluate(() => (window as any).__neural._ensureGameplanRuntime());
-  await seed(page, 2); await door(page, j);
-  // L1-R0 (v1.290.0): the card's title row is its place's row in Master the game's list (the deck row that only repeats the
-  // place is not drawn); a press on it keeps the card, as a press on the deck row did
-  await j.clickByMouse('[data-master-row][data-on]', "the card's own title row, its place's");
-  await expect(page.locator('[data-mini-q]:visible'), "P1-E: the title row keeps the card").toHaveCount(1);
-  await expect(page.locator('[data-master-row][data-on]'), "P1-E: and its title").toHaveCount(1);
-  await j.clickByMouse('[data-master-bar] [data-mini-reveal]', "reveal under the same title");
-  await expect(page.locator('[data-mini-a]:visible'), "P1-E: the card still answers").toHaveCount(1);
-});
+// P1-E ("the open card's title row never blanks the card") RETIRED IN PUX1: its subject was a press on the open card's title
+// row, which since L1-R0 was its place's row in the list; since PUX1 the page opens on the card with the list behind ≡ and no
+// place's row is drawn while a card is open (practice-card-first.spec.ts, "no place's row is on screen while a card is
+// open"), so there is no title row to press. The card's place is named by the slim line's heading.
 
 for (const viewport of [{ width: 390, height: 631 }, { width: 1440, height: 900 }]) test(`P1-C: finishing at ${viewport.width}×${viewport.height} puts the end card and Keep practising on screen`, async ({ page }) => {
   await page.setViewportSize(viewport);
@@ -649,11 +648,12 @@ test("P1-F: one owed card, one stripe and an unplanned visit read as plain count
     // until v1.278.0 the landed plan read "1 card to review across 1 technique · N new across K techniques, weakest first";
     // the untouched queue now becomes the worth plan whole (U171 a), and its count line prints the plan's own figures
     await expect.poll(() => page.evaluate(() => (window as any).__neural._session?.plan?.order || null)).toBe("worth");
-    const p = await page.evaluate(() => { const p = (window as any).__neural._session.plan; return { n: p.visits.length, due: p.dueCards, fresh: p.newCards }; });
+    const p = await page.evaluate(() => { const p = (window as any).__neural._session.plan; return { n: p.visits.length, due: p.dueCards, fresh: p.newCards, byValue: !!(p.value && p.value.status === "ok") }; });
     // ANKI1: new cards only when nothing is due (until then "N new, by how often they come up in your rolls and how close you are
     // to forgetting them")
     await expect(count).toHaveText(p.n + (p.n === 1 ? " position: " : " positions: ") + (p.due ? p.due + (p.due === 1 ? " card" : " cards") + " to review \u00b7 " : "") +
-      (p.fresh ? p.fresh + " new, by how often they come up in your rolls" : "new cards come when nothing is due"));
+      // BLEND1 (v1.313.0): new cards that came by value say so; a plan priced without FLOW (cold) keeps the traffic words
+      (p.fresh ? p.fresh + (p.byValue ? " new, by how much they raise your win chance" : " new, by how often they come up in your rolls") : "new cards come when nothing is due"));
   } finally { release(); }
 });
 
@@ -669,7 +669,7 @@ test("P1-E: an answered recognition card offers Next card to the mouse", async (
     await a.hydrateDeck("Mount|Top");
     const cards = a._cardsOf(a.flashcards.decks["Mount|Top"]).filter((c: any) => a.mcClip(c.a)).slice(0, 2);
     if (cards.length !== 2) throw Error("Need two authored recognition cards");
-    a.srs = { "Mount|Top": Object.fromEntries(cards.map((c: any) => [a.qhash(c.q), [a._epochDay() - 1, 3, a._epochDay() - 3]])) };
+    a.srs = { "Mount|Top": Object.fromEntries(cards.map((c: any) => [a.cardKey(c), [a._epochDay() - 1, 3, a._epochDay() - 3]])) };
     for (const c of cards) await a._warmMcPool(c, "Mount|Top", "practice");
   });
   await door(page, j);

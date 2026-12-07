@@ -82,7 +82,7 @@ description: "How to execute Sit to Half Guard in BJJ. Attacking perspective wit
     },
     {
       "@type": "Question",
-      "name": "When is the optimal timing window to execute this escape?",
+      "name": "Sit to Half Guard: when should you try it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Execute after opponent establishes grip access but before they apply full perpendicular body pressure with the choke locked. This window typically occurs during their weight transition while deepening grips. Too early exposes your back unnecessarily; too late and the sitting motion tightens an already-locked choke."

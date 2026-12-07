@@ -448,7 +448,7 @@
         }
       },
       {
-        "question": "What are the primary tap signals you must recognize immediately when applying a kneebar?",
+        "question": "Kneebar: what signals must make you release at once?",
         "answer": "You must immediately recognize verbal taps (preferred for leg locks due to the speed of injury onset), multiple rapid hand taps on you or the mat, multiple foot taps, any vocalization of distress or pain, and frantic or panicked movement. Leg locks like the kneebar can cause injury extremely quickly, so any indication of submission must result in immediate release. Unlike some chokes where there is a gradual progression to unconsciousness, knee joint submissions cross the injury threshold much faster than the partner can react, making instant recognition and release of all tap signals absolutely critical.",
         "safety_critical": true,
         "answer_line": "Any tap, sound, or panic",
@@ -460,7 +460,8 @@
           "trap": [
             "Continue until clear tap out"
           ]
-        }
+        },
+        "id": "301a480a"
       },
       {
         "question": "What grip adjustment do you make if the bottom player rotates their heel during the kneebar finish?",
@@ -675,7 +676,7 @@
         }
       },
       {
-        "question": "Why is an explosive rotational escape the most dangerous error under kneebar finishing pressure?",
+        "question": "Kneebar under pressure: why is an explosive spinning escape so risky?",
         "answer": "Explosive rotation while the knee is under hyperextension pressure adds torque to the joint in a plane it is not designed to resist. The knee primarily moves in flexion and extension; adding rotational force under hyperextension load attacks the anterior cruciate ligament (ACL) in addition to the posterior cruciate ligament (PCL) already under stress. This compound loading mechanism can cause simultaneous multi-ligament injury, which is catastrophically worse than a single-ligament tear. Multi-ligament knee injuries often require multiple surgeries, 12 or more months of rehabilitation, and may result in permanent joint instability. A controlled tap preserves all ligaments intact.",
         "safety_critical": true,
         "answer_line": "Adds torque, risks the ACL too",
@@ -687,7 +688,8 @@
           "trap": [
             "Spin hard to rip the leg free"
           ]
-        }
+        },
+        "id": "496206f6"
       }
     ],
     "training_progressions": [

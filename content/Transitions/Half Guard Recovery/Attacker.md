@@ -76,7 +76,7 @@ description: "How to execute Half Guard Recovery in BJJ. Attacking perspective w
     },
     {
       "@type": "Question",
-      "name": "Why must you hip escape toward your opponent rather than away during the recovery?",
+      "name": "Half Guard Recovery: which way do you hip escape?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Hip escaping toward the opponent closes the distance and creates the proper angle for knee shield insertion. Moving away opens space in the wrong direction, often exposing your back or allowing the opponent to follow and complete the pass. The shrimp toward them shortens the distance your knee must travel and puts you in position to establish the underhook immediately."
@@ -84,7 +84,7 @@ description: "How to execute Half Guard Recovery in BJJ. Attacking perspective w
     },
     {
       "@type": "Question",
-      "name": "Your opponent maintains heavy static pressure in leg drag - what is your strategy?",
+      "name": "Leg Drag, they stay heavy and still: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Against heavy static pressure, do not waste energy attempting the recovery directly. Maintain your frames efficiently to manage the pressure while waiting for them to initiate their passing transition. When they begin to knee slice or pressure pass, their movement creates the space you need. Time your explosive recovery to coincide with their transition, not against their static weight."
@@ -92,7 +92,7 @@ description: "How to execute Half Guard Recovery in BJJ. Attacking perspective w
     },
     {
       "@type": "Question",
-      "name": "What are the essential grips and frames needed before attempting the recovery?",
+      "name": "Leg Drag, before recovering half guard: what frames do you need?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Before any hip movement, establish: 1) Free leg shin frame across opponent's hip to prevent forward drive, 2) Far-side arm frame on their shoulder or collar to create upper body distance and control their posture, 3) Near-side elbow tight to your body preventing crossface. These frames create the space necessary for the hip escape and protect you if the recovery fails."
@@ -100,7 +100,7 @@ description: "How to execute Half Guard Recovery in BJJ. Attacking perspective w
     },
     {
       "@type": "Question",
-      "name": "Your opponent begins a backstep as you initiate the recovery - how do you respond?",
+      "name": "Half Guard Recovery, they start a backstep: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The backstep indicates they're taking your back rather than completing the pass. Immediately abort the half guard recovery and transition to back defense. Bring your elbows tight to your sides, tuck your chin, and either turn into them to recover guard or accept turtle position with proper defensive posture. Do not continue the half guard recovery as it will give them an easy back take."
@@ -108,7 +108,7 @@ description: "How to execute Half Guard Recovery in BJJ. Attacking perspective w
     },
     {
       "@type": "Question",
-      "name": "What distinguishes a successful knee shield from one that gets easily cleared?",
+      "name": "Knee Shield: what keeps it from being easily cleared?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "A successful knee shield has proper angle (diagonal across torso, not horizontal), sufficient height (knee at or above hip line), and is immediately supported by an underhook battle. Weak knee shields are horizontal allowing easy push-down, too low giving opponent space above, or unsupported by underhook allowing crossface establishment. The knee shield alone is insufficient - it requires the underhook to maintain structural integrity."

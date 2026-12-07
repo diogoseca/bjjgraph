@@ -56,7 +56,7 @@ description: "How to defend against Turn In and Face in BJJ. Recognition cues, d
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest recognition cue that the bottom player is initiating Turn In and Face?",
+      "name": "Turn In and Face: what is the first sign they are starting it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The near-side knee beginning to swing underneath the body toward the far side is the earliest reliable cue. This knee drive generates the rotational momentum that powers the entire escape. You may also feel their near hand reaching for your threading wrist and their far hand posting on the mat. Recognizing the knee drive within the first half-second gives you maximum time to respond with flattening pressure or transition to a back take."
@@ -64,7 +64,7 @@ description: "How to defend against Turn In and Face in BJJ. Recognition cues, d
     },
     {
       "@type": "Question",
-      "name": "Why is static resistance to the rotation an ineffective defensive strategy?",
+      "name": "Turn In and Face: why does holding still against their turn fail?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The Turn In and Face exploits a geometric vulnerability in the buggy choke — once the bottom player squares their hips to face you, the perpendicular choking angle collapses regardless of how tightly you grip. Static resistance with arm strength alone cannot overcome this geometric reality. Additionally, fighting the rotation statically wastes the brief transition window where you could convert to a back take or alternative submission."
@@ -72,7 +72,7 @@ description: "How to defend against Turn In and Face in BJJ. Recognition cues, d
     },
     {
       "@type": "Question",
-      "name": "They're halfway through the turn in and face—what is your highest-percentage response?",
+      "name": "Turn In and Face, they're halfway round: what is your best response?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "At the halfway point, preventing the rotation through pressure alone is unlikely to succeed because momentum has built. Your highest-percentage response is to release the buggy choke grips and immediately follow the rotation by inserting your near hook and establishing seat belt control for a back take. The bottom player's own turning momentum carries you into back control if you follow their hips rather than fighting the rotation. This converts their escape attempt into a worse position for them."
@@ -80,7 +80,7 @@ description: "How to defend against Turn In and Face in BJJ. Recognition cues, d
     },
     {
       "@type": "Question",
-      "name": "What body pressure distribution prevents the Turn In and Face from being initiated?",
+      "name": "Turn In and Face: how do you place your weight to stop it starting?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Drive your chest perpendicular onto the bottom player's back and near shoulder while keeping your hips heavy on their near hip. This creates a flattening force that pins their hips to the mat, eliminating the mobility required to swing the near knee underneath and generate rotational momentum. Your head should stay tight to their far shoulder as an additional control point blocking the rotational pathway. Weight must be distributed through your chest and hips, not through your arms."
@@ -88,7 +88,7 @@ description: "How to defend against Turn In and Face in BJJ. Recognition cues, d
     },
     {
       "@type": "Question",
-      "name": "How do you convert a Turn In and Face attempt into a guillotine or front headlock attack?",
+      "name": "Turn In and Face: how do you catch a guillotine or front headlock?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "As the bottom player's head comes around during the mid-rotation phase, shift your threading arm from the collar grip to a chin strap or around-the-neck position before they complete the turn. Your opposite hand secures the lock by connecting to your choking hand. This works best when you recognize the rotation early enough to adjust grips but the turn has progressed too far for flattening pressure to stop it. The key timing is during the head exposure window of mid-rotation."

@@ -103,7 +103,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the optimal weight distribution for maintaining High Mount Top?",
+        "question": "High Mount top: where should your weight go?",
         "answer": "Weight should be distributed forward with your chest positioned over the opponent's chest, driving pressure through your hips onto their upper sternum and chest area. Avoid sitting upright as this shifts your center of gravity backward, allowing bridge escapes. The forward lean should feel like you're trying to pin their shoulders to the mat with your torso weight while your knees act as wedges near the armpits.",
         "answer_line": "Chest forward, pressure on chest",
         "distractors": {
@@ -114,10 +114,11 @@
           "trap": [
             "Sit upright for a stable base"
           ]
-        }
+        },
+        "id": "4b1b23ad"
       },
       {
-        "question": "Your opponent starts to bridge explosively - what adjustment do you make?",
+        "question": "High Mount, they bridge explosively: how do you adjust?",
         "answer": "When they bridge, immediately post your hands wide toward their head to create a tripod base, spread your knees slightly for stability, and drive your hips down into their chest. If the bridge is strong enough to create space, flow with their movement by transitioning to S-Mount (if they push on your hips) or Technical Mount (if they turn to the side). Never fight the bridge rigidly - use their movement to advance position.",
         "answer_line": "Post hands wide, drive hips down",
         "distractors": {
@@ -128,7 +129,8 @@
           "trap": [
             "Stay rigid and fight the bridge"
           ]
-        }
+        },
+        "id": "3c19b115"
       },
       {
         "question": "What are the essential grips for maintaining High Mount position?",
@@ -159,7 +161,7 @@
         }
       },
       {
-        "question": "What grip priorities should you establish before attempting submissions from High Mount?",
+        "question": "High Mount: what do you secure before your finishing grip?",
         "answer": "Before attacking, establish control of at least one arm to prevent defensive frames. Ideal grip progression: first, control their ability to frame on your chest or hips (wrist pin or underhook their arm); second, isolate the target arm for your submission; third, secure your finishing grip only after the arm is properly isolated. Rushing to submission grips before controlling the defensive arm is the most common cause of failed mount submissions.",
         "answer_line": "Control arm before submission grip",
         "distractors": {
@@ -170,10 +172,11 @@
           "trap": [
             "Rush straight to the finish grip"
           ]
-        }
+        },
+        "id": "272ef8e9"
       },
       {
-        "question": "How do you apply pressure effectively in High Mount without exhausting yourself?",
+        "question": "High Mount: how do you apply pressure without tiring yourself out?",
         "answer": "Effective pressure comes from structure, not muscular effort. Position your weight forward so gravity does the work - your torso should compress their upper chest while your knees wedge against their armpits. Stay relaxed in your core and legs, only tensing when countering specific escape attempts. The pressure should feel heavy and constant to them but sustainable for you. If you're getting tired maintaining mount, you're likely sitting too upright and using muscle instead of body positioning.",
         "answer_line": "Use structure, not muscle",
         "distractors": {
@@ -184,10 +187,11 @@
           "trap": [
             "Tense your whole body constantly"
           ]
-        }
+        },
+        "id": "5b67ac52"
       },
       {
-        "question": "Your opponent creates frames on your hips and starts pushing - how do you capitalize on this?",
+        "question": "High Mount, they frame and push on your hips: what do you attack?",
         "answer": "Frames on your hips are submission opportunities. Their arms are now extended and exposed. Options include: swim your hand under their elbow to break the frame and immediately attack armbar, step over to S-Mount making their frames useless while threatening the armbar, or secure a two-on-one grip on one of their framing arms and isolate it for americana or armbar. The key is recognizing that their frames, while creating momentary space, also commit their arms in predictable positions.",
         "answer_line": "Attack the framing arm",
         "distractors": {
@@ -198,10 +202,11 @@
           "trap": [
             "Push into the frame and stall"
           ]
-        }
+        },
+        "id": "a4106e5b"
       },
       {
-        "question": "How do you recover position after your opponent partially escapes to half guard?",
+        "question": "High Mount, they partly escape to half guard: how do you recover?",
         "answer": "If they manage to insert a knee and recover half guard, immediately establish crossface control and drive your shoulder into their jaw to flatten them. Underhook their far arm to prevent them from getting to their side. Work to free your trapped leg by applying a knee slice or backstep while maintaining heavy upper body pressure. The key is not to rush - maintain top pressure and systematically work to re-pass rather than frantically trying to re-establish mount, which often creates more scramble opportunities for them.",
         "answer_line": "Crossface, flatten, free your leg",
         "distractors": {
@@ -212,7 +217,8 @@
           "trap": [
             "Abandon crossface, chase the leg"
           ]
-        }
+        },
+        "id": "21399d54"
       }
     ],
     "decision_tree": [
@@ -587,7 +593,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the optimal defensive arm position when trapped in High Mount Bottom?",
+        "question": "High Mount bottom: where do your arms go to defend?",
         "answer": "Keep elbows tight to your ribs with hands positioned near your chin and neck, creating a protective shell. Arms should never be fully extended as this creates immediate armbar opportunities. Maintain bent arms with elbows connected to your torso - this protects against arm isolation while keeping hands available to defend chokes. When forced to frame, use short, bent-arm frames rather than extended pushing.",
         "answer_line": "Elbows tight, hands near chin",
         "distractors": {
@@ -598,10 +604,11 @@
           "trap": [
             "Fully extend arms to frame them off"
           ]
-        }
+        },
+        "id": "6f117d76"
       },
       {
-        "question": "Your opponent reaches for a collar grip to set up a choke - what adjustment do you make?",
+        "question": "High Mount bottom, they reach for your collar: what do you do?",
         "answer": "The moment they reach for the collar, their weight shifts forward onto their posting hand. This is your escape window. Trap their posting arm by pulling it across your chest, trap their foot on the same side with your heel, and execute an explosive bridge toward that side. If the bridge isn't available, use their forward weight shift to create frames and begin shrimping to recover guard. Their offensive action creates the opening for your defensive action.",
         "answer_line": "Trap their posting arm, bridge",
         "distractors": {
@@ -612,10 +619,11 @@
           "trap": [
             "Grab their choking hand and pull"
           ]
-        }
+        },
+        "id": "55624a19"
       },
       {
-        "question": "What is the timing window for attempting an elbow escape from High Mount Bottom?",
+        "question": "High Mount bottom: when does the elbow escape window open?",
         "answer": "The elbow escape window opens when the opponent's knee slides away from your armpit - typically when they transition, reach for grips, or adjust their position. You cannot elbow escape when their knee is wedged tight against your armpit. Wait for them to create the gap, then immediately turn to your side and insert your knee before they can reestablish the wedge. The window is brief (1-2 seconds), so you must be prepared to move instantly.",
         "answer_line": "When their knee leaves your armpit",
         "distractors": {
@@ -626,7 +634,8 @@
           "trap": [
             "While their knee is wedged in tight"
           ]
-        }
+        },
+        "id": "16b71484"
       },
       {
         "question": "How do you defend the armbar setup from High Mount Bottom?",
@@ -657,7 +666,7 @@
         }
       },
       {
-        "question": "Under high mount, how do you create escape chances if they hold pressure without attacking?",
+        "question": "High Mount bottom, they hold but don't attack: how do you get chances?",
         "answer": "When the opponent holds position without attacking, you must create opportunities rather than wait for them. Use micro-movements to test their base - small hip bumps and shoulder adjustments that force reactions. Threaten to turn to one side, which often causes them to shift weight, then escape to the opposite direction. You can also bait attacks by slightly extending an arm or exposing your neck, then capitalize on their weight shift as they commit to the submission attempt. The key is forcing them to move so you can time your escape.",
         "answer_line": "Bait movement, then escape",
         "distractors": {
@@ -668,10 +677,11 @@
           "trap": [
             "Extend an arm and hold it there"
           ]
-        }
+        },
+        "id": "21f28210"
       },
       {
-        "question": "Your opponent transitions to S-Mount while you attempt an escape - what is your immediate response?",
+        "question": "High Mount escape, they switch to S-Mount: what do you do first?",
         "answer": "S-Mount is worse than High Mount because it isolates one arm for armbar while maintaining control. Immediately defend the trapped arm by gripping your own lapel, clasping hands, or grabbing your opposite shoulder. Turn your body toward the trapped arm to prevent extension. If possible, use your free arm to push on their knee and create enough space to extract your trapped arm. Don't panic - focus on arm defense first, then work to collapse their S-Mount back to regular mount where you have more escape options.",
         "answer_line": "Defend trapped arm, turn into it",
         "distractors": {
@@ -682,10 +692,11 @@
           "trap": [
             "Extend the trapped arm to free it"
           ]
-        }
+        },
+        "id": "52195b01"
       },
       {
-        "question": "How should you breathe and manage energy when trapped in High Mount Bottom for extended periods?",
+        "question": "High Mount bottom, stuck a long time: how do you breathe and pace?",
         "answer": "Controlled breathing is essential for survival and escape timing. Breathe steadily through your nose when possible, taking shallow breaths if chest compression is severe. Avoid holding your breath during escape attempts as this accelerates fatigue. Stay mentally calm and physically relaxed between escape attempts - tension wastes energy. Conserve your explosive power for precisely timed escapes rather than constant struggling. Accept that you may be trapped for 30-60 seconds and pace yourself accordingly, waiting for high-percentage escape windows.",
         "answer_line": "Breathe steady, conserve energy",
         "distractors": {
@@ -696,7 +707,8 @@
           "trap": [
             "Explode nonstop until you're free"
           ]
-        }
+        },
+        "id": "71fb209e"
       }
     ],
     "decision_tree": [
@@ -1040,7 +1052,7 @@
   },
   "flashcards_position": [
     {
-      "question": "What positional configuration defines High Mount and distinguishes it from standard mount?",
+      "question": "High Mount: what sets it apart from standard mount?",
       "answer": "In High Mount, the top player's knees have walked up from the hips to sit high near the bottom player's armpits or shoulders, placing the top player's weight and hips over the upper chest and sternum rather than the belt line. Standard mount centers control on the hips, whereas High Mount shifts the entire base upward so the top player is effectively riding the ribcage. This upward migration is the single defining trait, trading a lower center of gravity and broad base for compression of the upper torso and proximity to the neck and arms. The configuration exists on a continuum, and the higher the knees climb, the more the position's characteristic dynamics intensify.",
       "answer_line": "Knees high near the armpits",
       "distractors": {
@@ -1051,7 +1063,8 @@
         "trap": [
           "Both knees off the ground, floating"
         ]
-      }
+      },
+      "id": "59f61434"
     },
     {
       "question": "Why does the elevated hip position of High Mount neutralize the bottom player's bridge?",

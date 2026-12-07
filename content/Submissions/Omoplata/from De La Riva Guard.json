@@ -660,12 +660,21 @@
     ],
     "clips": [
       {
+        "id": "yXAmZh6fG2k",
+        "title": "Escape the omoplata with good posture",
+        "channel": "Ramsey Dewey",
+        "duration": 83,
+        "vertical": false,
+        "start": 12,
+        "front": true,
+        "verified": "2026-11-30"
+      },
+      {
         "id": "_2dhd21ffbc",
         "title": "Omoplata escape, jump over",
         "channel": "Ritchie Yip",
         "duration": 7,
         "vertical": false,
-        "front": true,
         "verified": "2026-11-04"
       },
       {

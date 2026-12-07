@@ -186,6 +186,16 @@ description: "How to execute Single Leg X Sweep in BJJ. Attacking perspective wi
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "Single Leg X Guard: Obtaining, Retaining, Sweeping, Countering",
+      "description": "Single Leg X Sweep (Attacker) film study: Single Leg X Guard: Obtaining, Retaining, Sweeping, Countering.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/ME_mRqxWbbk/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/ME_mRqxWbbk",
+      "url": "https://www.youtube.com/watch?v=ME_mRqxWbbk",
+      "duration": "PT350S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "Modified Single Leg X Guard Sweep",
       "description": "Single Leg X Sweep (Attacker) film study: Modified Single Leg X Guard Sweep.",
       "thumbnailUrl": "https://i.ytimg.com/vi/ElAdD4QuxXk/hqdefault.jpg",
@@ -220,6 +230,14 @@ The Single Leg X Sweep is a cornerstone technique in modern leg entanglement sys
 
 <p class="section-subtitle">Watch Single Leg X Sweep (Attacker) in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=ME_mRqxWbbk)
+
+<p class="clip-credit"><strong>Single Leg X Guard: Obtaining, Retaining, Sweeping, Countering</strong> · 5:50 · <a href="https://www.youtube.com/watch?v=ME_mRqxWbbk" rel="noopener">Watch on YouTube</a></p>
+
+</div>
 
 <div class="film-clip">
 

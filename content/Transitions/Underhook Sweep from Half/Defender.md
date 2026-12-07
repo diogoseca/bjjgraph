@@ -56,7 +56,7 @@ description: "How to defend against Underhook Sweep from Half in BJJ. Recognitio
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "They get a deep underhook from half guard bottom: what is your single most important response?",
+      "name": "Half Guard top, they get a deep underhook: what is your key response?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The most important defensive action is immediately establishing a deep whizzer by threading your arm over their bicep and driving your shoulder weight down to flatten them. The whizzer must be deep enough that your hand grips your own thigh or their hip, creating structural control over their underhook arm. A shallow whizzer that only reaches the elbow provides insufficient control and can be powered through. The whizzer combined with crossface pressure neutralizes the underhook as a sweeping lever and begins flattening the opponent's angle."
@@ -64,7 +64,7 @@ description: "How to defend against Underhook Sweep from Half in BJJ. Recognitio
     },
     {
       "@type": "Question",
-      "name": "Why is maintaining low hip pressure critical for preventing the underhook sweep?",
+      "name": "Underhook Sweep: what does low hip pressure stop them from doing?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Low hip pressure directly prevents the two mechanical prerequisites the bottom player needs for the sweep: angle creation and hip loading. When your hips are heavy and pinned against their hips, the opponent cannot shift their body to the 45-degree angle that creates sweeping leverage, and they cannot elevate their hips to generate the bridging power that drives the sweep. High hips create a gap that allows the bottom player to move freely underneath you, establishing the exact body position the sweep requires."
@@ -72,7 +72,7 @@ description: "How to defend against Underhook Sweep from Half in BJJ. Recognitio
     },
     {
       "@type": "Question",
-      "name": "They have the underhook and are getting the angle in half guard: what is your defensive sequence?",
+      "name": "Half Guard Top, they underhook and get an angle: what's your sequence?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Your immediate sequence should be: first, post your far leg out wide at 45 degrees to create a triangular base that prevents being tipped over; second, drive your whizzer deep over their underhook arm to control and weaken the lever; third, use crossface pressure to drive their head and shoulders back toward flat on the mat. This three-point defense addresses the sweep at multiple levels simultaneously - the leg post provides structural base, the whizzer weakens the sweeping lever, and the crossface removes the angle. Execute all three as quickly as possible rather than relying on any single defensive element."
@@ -80,7 +80,7 @@ description: "How to defend against Underhook Sweep from Half in BJJ. Recognitio
     },
     {
       "@type": "Question",
-      "name": "What are the earliest cues that they are setting up the underhook sweep from half guard?",
+      "name": "Underhook Sweep: what is the earliest sign they are setting it up?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cues appear in sequence: first, their arm begins threading deep under your armpit with their shoulder driving toward your ribs rather than just their hand reaching under; second, their hips begin shifting laterally away from you as they move from flat to their side; third, their free hand reaches toward your far hip, belt, or pants to establish the base-prevention grip. Recognizing and responding to the first cue - the deep underhook attempt - gives you maximum time to implement defensive measures before the sweep develops momentum. Waiting until you feel the hip shift or far grip means you are already behind in the defensive timeline."
@@ -88,7 +88,7 @@ description: "How to defend against Underhook Sweep from Half in BJJ. Recognitio
     },
     {
       "@type": "Question",
-      "name": "How should you adjust your passing strategy after successfully defending an underhook sweep attempt?",
+      "name": "Underhook Sweep, you just stopped it: how do you adjust your passing?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "After defending the sweep, capitalize on the opponent's momentary vulnerability by immediately transitioning to an active pass rather than simply resettling in half guard top. The opponent has just expended energy on a failed sweep attempt and may have compromised their defensive frames during the recovery. Use your whizzer control to flatten them and initiate a knee slice or crossface pass while they are still reorganizing. If they maintained their underhook despite the failed sweep, switch to a backstep pass or kimura attack that uses their underhook commitment against them. The key principle is to punish failed sweep attempts with aggressive passing so opponents learn that attacking carries risk."
@@ -160,6 +160,16 @@ description: "How to defend against Underhook Sweep from Half in BJJ. Recognitio
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "Defending Against the Under Hook - Half Guard Top",
+      "description": "Underhook Sweep from Half (Defender) film study: Defending Against the Under Hook - Half Guard Top.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/PxmQekq5Zow/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/PxmQekq5Zow?start=27",
+      "url": "https://www.youtube.com/watch?v=PxmQekq5Zow",
+      "duration": "PT598S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "Stop the half guard underhook with this simple Jiu Jitsu tip!",
       "description": "Underhook Sweep from Half (Defender) film study: Stop the half guard underhook with this simple Jiu Jitsu tip!.",
       "thumbnailUrl": "https://i.ytimg.com/vi/dOdO6xJ-TcU/hqdefault.jpg",
@@ -169,7 +179,7 @@ description: "How to defend against Underhook Sweep from Half in BJJ. Recognitio
     },
     {
       "@type": "VideoObject",
-      "position": 2,
+      "position": 3,
       "name": "How to Beat the Underhook in Half Guard | NO GI Jiu Jitsu",
       "description": "Underhook Sweep from Half (Defender) film study: How to Beat the Underhook in Half Guard | NO GI Jiu Jitsu.",
       "thumbnailUrl": "https://i.ytimg.com/vi/BoPodHPmDYY/hqdefault.jpg",
@@ -202,6 +212,14 @@ Defending the Underhook Sweep from Half Guard requires the top player to recogni
 
 
 <div class="film-clip">
+
+![](https://www.youtube.com/watch?v=PxmQekq5Zow&start=27)
+
+<p class="clip-credit"><strong>Defending Against the Under Hook - Half Guard Top</strong> · 9:58 · <a href="https://www.youtube.com/watch?v=PxmQekq5Zow&t=27s" rel="noopener">Watch on YouTube from 0:27</a></p>
+
+</div>
+
+<div class="film-clip film-clip--vertical">
 
 ![](https://www.youtube.com/watch?v=dOdO6xJ-TcU)
 

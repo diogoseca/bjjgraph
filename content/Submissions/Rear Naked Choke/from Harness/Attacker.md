@@ -90,7 +90,7 @@ description: "Learn to execute the Rear Naked Choke from Harness. Step-by-step g
     },
     {
       "@type": "Question",
-      "name": "What is the correct forearm placement to ensure a blood choke rather than an air choke?",
+      "name": "Rear Naked Choke: how do you place the forearm for a blood choke?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The blade of the wrist (the bony edge of the radius) should contact one carotid artery while the bicep contacts the other. The crook of the elbow must be centered directly under the chin, creating a V-shaped pocket around the trachea that avoids windpipe compression. If you feel your forearm bone pressing against the front of the throat, you are on the trachea and must adjust laterally. The forearm should angle slightly so the radius targets the side of the neck, not the front."
@@ -186,12 +186,12 @@ description: "Learn to execute the Rear Naked Choke from Harness. Step-by-step g
     {
       "@type": "VideoObject",
       "position": 1,
-      "name": "RNC Details From Seatbelt",
-      "description": "Rear Naked Choke from Harness (Attacker) film study: RNC Details From Seatbelt.",
-      "thumbnailUrl": "https://i.ytimg.com/vi/3H5ZyHEHfpI/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/3H5ZyHEHfpI",
-      "url": "https://www.youtube.com/watch?v=3H5ZyHEHfpI",
-      "duration": "PT133S"
+      "name": "Rear Naked Choke to Short Choke",
+      "description": "Rear Naked Choke from Harness (Attacker) film study: Rear Naked Choke to Short Choke.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/AumcM8Sq4kQ/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/AumcM8Sq4kQ?start=27",
+      "url": "https://www.youtube.com/watch?v=AumcM8Sq4kQ",
+      "duration": "PT279S"
     },
     {
       "@type": "VideoObject",
@@ -230,9 +230,9 @@ Executing the Rear Naked Choke from Harness requires patience and systematic gri
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=3H5ZyHEHfpI)
+![](https://www.youtube.com/watch?v=AumcM8Sq4kQ&start=27)
 
-<p class="clip-credit"><strong>RNC Details From Seatbelt</strong> · 2:13 · <a href="https://www.youtube.com/watch?v=3H5ZyHEHfpI" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Rear Naked Choke to Short Choke</strong> · 4:39 · <a href="https://www.youtube.com/watch?v=AumcM8Sq4kQ&t=27s" rel="noopener">Watch on YouTube from 0:27</a></p>
 
 </div>
 

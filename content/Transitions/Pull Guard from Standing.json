@@ -512,7 +512,7 @@
     ],
     "flashcards": [
       {
-        "question": "What are the earliest recognition cues that your opponent is about to pull guard from standing?",
+        "question": "Standing Guard Pull: what are the earliest signs it is coming?",
         "answer": "The earliest cues are a sudden change in grip configuration — the opponent shifts from active reciprocal hand fighting to committed collar and sleeve grips established simultaneously — combined with their hips beginning to drop backward while their upper body maintains forward connection through pulling tension in the grips. You may also notice their lead foot stepping outside your stance to create the angular descent path. Recognizing these cues within the first half-second provides sufficient time to sprawl, strip grips, or drive forward to counter the pull before it develops.",
         "answer_line": "Sudden collar+sleeve grip commit",
         "distractors": {
@@ -523,10 +523,11 @@
           "trap": [
             "Wait for hips to hit the mat"
           ]
-        }
+        },
+        "id": "61b1f258"
       },
       {
-        "question": "They have collar and sleeve grips and sit back to pull guard — best immediate response?",
+        "question": "Guard Pull, they sit back with collar and sleeve: what do you do?",
         "answer": "Drive forward immediately with low hips, pushing your chest into their shoulder while simultaneously driving your near knee toward the centerline between their closing legs. This forward pressure combined with the knee insertion prevents clean guard closure and converts the pull into a half guard or open guard scramble where you hold passing initiative. Do not reach down with your arms or bend at the waist, as this feeds directly into their guard with broken posture. The forward drive must be committed and explosive to arrive before their legs can lock.",
         "answer_line": "Drive forward, knee to centerline",
         "distractors": {
@@ -537,10 +538,11 @@
           "trap": [
             "Bend at waist and reach down"
           ]
-        }
+        },
+        "id": "38e7795e"
       },
       {
-        "question": "How do you prevent the guard puller from establishing closed guard during the transition phase?",
+        "question": "Guard Pull, ankles still unlocked: what best stops closed guard?",
         "answer": "The primary prevention is driving a knee or shin through the centerline between their legs during the transition window — the narrow 1-2 second gap between their hips touching the mat and their ankles locking. This physical barrier between their closing legs prevents guard closure entirely. Secondary prevention is maintaining distance by pushing their hips away with your hands while keeping your own hips back, creating enough space that their legs cannot reach around your waist. The worst approach is driving forward with your upper body while leaving your hips close, as this creates the exact range their legs need for closure.",
         "answer_line": "Drive knee through the gap",
         "distractors": {
@@ -551,10 +553,11 @@
           "trap": [
             "Drive upper body, hips stay close"
           ]
-        }
+        },
+        "id": "4d5a7442"
       },
       {
-        "question": "What posture should you take on top after an opponent pulls guard on you?",
+        "question": "Closed Guard top, just after their pull: what posture do you take?",
         "answer": "Immediately after guard closure, establish combat base with one foot posted flat on the mat and one knee down, spine straight, head up, and hands positioned on their hips or biceps rather than the mat. This posture prevents them from breaking you down for submissions while maintaining your mobility for standing guard break sequences. Avoid settling onto both knees between their legs, as this surrenders the standing guard break option which is the highest-percentage escape from closed guard. Fight their grips immediately to prevent them from establishing the collar and sleeve control needed for their offensive sequences.",
         "answer_line": "Combat base, hands on hips/biceps",
         "distractors": {
@@ -565,10 +568,11 @@
           "trap": [
             "Settle both knees between legs"
           ]
-        }
+        },
+        "id": "86cd61d2"
       },
       {
-        "question": "They pull guard and break your posture with collar and heels — what do you do first?",
+        "question": "Guard Pull, collar and heels break your posture: what do you do first?",
         "answer": "Your immediate priority is posture recovery before their offense develops. Push your hips back while driving your chest forward and up to create structural resistance against their pulling forces. Place both hands firmly on their hips to create a frame that prevents them from closing distance, and focus on straightening your spine rather than fighting their grips initially. Once posture is recovered, systematically strip their most dangerous grip — usually the deep collar grip — using a two-on-one break. Only after establishing stable posture should you begin working toward guard opening, as attempting to open the guard from broken posture exposes you to immediate triangles and armbars.",
         "answer_line": "Hips back, hands frame their hips",
         "distractors": {
@@ -579,7 +583,8 @@
           "trap": [
             "Curl forward to escape pressure"
           ]
-        }
+        },
+        "id": "ee548173"
       }
     ],
     "training_progressions": [
@@ -606,12 +611,13 @@
     ],
     "clips": [
       {
-        "id": "Cnht4EL_Ato",
-        "title": "The guard pull counter the editor wish he'd watched before his competition...…",
-        "channel": "JeanJacquesMachado",
-        "duration": 162,
+        "id": "gstQuj57i_Y",
+        "title": "Guard Pull Counter",
+        "channel": "Gracie Barra HQ - California",
+        "duration": 180,
         "vertical": false,
-        "front": true
+        "front": true,
+        "verified": "2026-12-01"
       }
     ]
   }

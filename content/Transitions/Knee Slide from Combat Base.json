@@ -488,7 +488,7 @@
     ],
     "flashcards": [
       {
-        "question": "What are the earliest recognition cues that a knee slide is being initiated from combat base?",
+        "question": "Knee Slide from Combat Base: what is the earliest sign it's coming?",
         "answer": "The earliest cues include the opponent shifting weight forward onto their posted knee, their lead hand reaching for crossface or collar grip, and a subtle hip angle change as they prepare to drive the knee diagonally. The most reliable cue is the opponent's trailing hand moving to control your far hip or pants, signaling they are establishing the anchor needed to complete the cut. Recognizing these setup movements gives you a one-to-two second window to deploy preventive defenses before the knee begins cutting.",
         "answer_line": "Trailing hand grips your far hip",
         "distractors": {
@@ -499,10 +499,11 @@
           "trap": [
             "Knee already sliced across belly"
           ]
-        }
+        },
+        "id": "189b7a78"
       },
       {
-        "question": "What is the latest moment you can defend a knee slide, and what defense works then?",
+        "question": "Knee Slide, knee crossing your thigh but not down: how do you defend?",
         "answer": "The latest effective defense point is when the opponent's knee has begun crossing your thigh but has not yet reached the mat on the far side. At this stage, clamp your legs tightly around their cutting leg to establish half guard retention, immediately insert a knee shield with your inside leg, and frame against their crossface shoulder to prevent being flattened. Once the knee completes its cut to the mat, defensive options drop dramatically and you must transition to side control bottom escape strategies instead.",
         "answer_line": "Clamp leg, insert shield, frame",
         "distractors": {
@@ -513,7 +514,8 @@
           "trap": [
             "Let the knee finish crossing"
           ]
-        }
+        },
+        "id": "120b8dea"
       },
       {
         "question": "How does defending the knee slide differ in gi versus no-gi?",
@@ -530,7 +532,7 @@
         }
       },
       {
-        "question": "Your crossface defense failed and the passer is heavy on you—what is your emergency recovery?",
+        "question": "Knee Slide, crossface defense fails: what is your emergency recovery?",
         "answer": "When crossface defense fails, immediately protect your neck by tucking your chin and turning your face toward the passer. Get your near-side elbow to the mat as a wedge to prevent being completely flattened. Pummel your inside arm for an underhook while using your legs to clamp the cutting knee for half guard. From this compromised position, work to reinsert a knee shield by hip escaping and framing against the passer's hip. The priority shifts from preventing the pass to retaining half guard, which is significantly better than conceding full side control.",
         "answer_line": "Tuck chin, clamp knee to half guard",
         "distractors": {
@@ -541,7 +543,8 @@
           "trap": [
             "Roll away and turn to your knees"
           ]
-        }
+        },
+        "id": "fb0a900d"
       }
     ],
     "training_progressions": [
@@ -572,8 +575,7 @@
         "title": "101 Retention - Knee Elbow Connection, Facing Your Opponent, Knee Cut Response",
         "channel": "Cal McDonald",
         "duration": 57,
-        "vertical": false,
-        "front": true
+        "vertical": false
       },
       {
         "id": "yiIHeo7NgsE",

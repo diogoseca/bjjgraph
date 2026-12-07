@@ -74,7 +74,7 @@ description: "Learn to execute the hip escape from side control consolidation. S
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the best timing window to start a hip escape against consolidated side control?",
+      "name": "Side Control hip escape: when is the best window to start?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The optimal timing window occurs when the opponent adjusts their position - reaching for new grips, shifting from crossface to underhook control, preparing to advance to mount or knee on belly, or during their exhalation when chest pressure naturally lightens. These transitional moments reduce their effective weight distribution and create brief windows where the bridge-and-shrimp sequence has the highest probability of creating sufficient space for knee insertion. Attempting the escape against fully settled, static pressure has the lowest success rate."
@@ -90,7 +90,7 @@ description: "Learn to execute the hip escape from side control consolidation. S
     },
     {
       "@type": "Question",
-      "name": "They spike the crossface the moment you build a frame in side control; how do you proceed?",
+      "name": "Side Control, they spike the crossface as you frame: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Do not abandon the frame. Maintain the structural forearm wedge and ride out the increased pressure using controlled breathing. Their pressure increase is reactive and will stabilize within seconds. During this time, focus on turning slightly more onto your side and positioning your feet for the bridge. Once their pressure normalizes, execute the bridge-and-shrimp in rapid succession before they can react with another pressure increase. The key insight is that their counter-pressure is unsustainable at maximum intensity, and the escape window opens as they settle back to baseline."
@@ -98,7 +98,7 @@ description: "Learn to execute the hip escape from side control consolidation. S
     },
     {
       "@type": "Question",
-      "name": "What are the critical grip and frame requirements before initiating the hip escape?",
+      "name": "Side Control hip escape: what frames and base do you need first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The minimum requirement is one active forearm frame against the opponent's hip or lower ribcage, positioned with the elbow bent at approximately 90 degrees for structural integrity. The near-side arm should create a secondary barrier at the neck or jaw area to prevent the crossface from deepening during the escape. Both feet must be flat on the mat with knees bent to generate bridging power. Optionally, gripping the opponent's far hip with your framing hand provides an anchor point that improves shrimping power by giving you something to push against."
@@ -106,7 +106,7 @@ description: "Learn to execute the hip escape from side control consolidation. S
     },
     {
       "@type": "Question",
-      "name": "Your shrimp makes space but they follow your hips before your knee enters; what do you do?",
+      "name": "Hip Escape, they follow before your knee gets in: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately chain a second shrimp without pausing. The first shrimp moved you several inches away, and even though the opponent followed, they cannot settle their full weight while in motion. The second shrimp catches them mid-adjustment and creates additional displacement. Insert the knee during or immediately after the second shrimp. If two shrimps are still insufficient, execute a third while maintaining your frame. The key is continuous movement - stopping between shrimps allows the opponent to re-settle their pressure completely."
@@ -114,7 +114,7 @@ description: "Learn to execute the hip escape from side control consolidation. S
     },
     {
       "@type": "Question",
-      "name": "How does bridge direction affect the success of the hip escape from consolidated side control?",
+      "name": "Side Control hip escape: which direction do you bridge and shrimp?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The bridge should be directed slightly toward and into the opponent rather than straight up or away. Bridging into the opponent momentarily lifts their weight off your hips by redirecting their center of gravity forward, creating a gap between your hips and the mat. As your hips descend from the bridge, you execute the shrimp in the opposite direction, using the opponent's displaced weight to maximize lateral distance. Bridging straight up creates less space because the opponent's weight settles back into the same position, and bridging away from the opponent is ineffective because it drives you into the mat."
@@ -186,6 +186,16 @@ description: "Learn to execute the hip escape from side control consolidation. S
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "Elbow Escape- Shrimping to Replace Guard from Side Control",
+      "description": "Hip Escape from Side Control (Attacker) film study: Elbow Escape- Shrimping to Replace Guard from Side Control.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/myIsFYohrNA/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/myIsFYohrNA",
+      "url": "https://www.youtube.com/watch?v=myIsFYohrNA",
+      "duration": "PT32S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "Side Control Escapes Series - Reverse Hip Escape",
       "description": "Hip Escape from Side Control (Attacker) film study: Side Control Escapes Series - Reverse Hip Escape.",
       "thumbnailUrl": "https://i.ytimg.com/vi/4L25UQntnPg/hqdefault.jpg",
@@ -195,7 +205,7 @@ description: "Learn to execute the hip escape from side control consolidation. S
     },
     {
       "@type": "VideoObject",
-      "position": 2,
+      "position": 3,
       "name": "Side Control recovery to guard",
       "description": "Hip Escape from Side Control (Attacker) film study: Side Control recovery to guard.",
       "thumbnailUrl": "https://i.ytimg.com/vi/br0-osUjx7c/hqdefault.jpg",
@@ -205,7 +215,7 @@ description: "Learn to execute the hip escape from side control consolidation. S
     },
     {
       "@type": "VideoObject",
-      "position": 3,
+      "position": 4,
       "name": "Side Control (Bottom): Guard Recovery (Cross Face)",
       "description": "Hip Escape from Side Control (Attacker) film study: Side Control (Bottom): Guard Recovery (Cross Face).",
       "thumbnailUrl": "https://i.ytimg.com/vi/QH9-1I5XqO4/hqdefault.jpg",
@@ -236,6 +246,14 @@ As the bottom player executing the hip escape from consolidated side control, yo
 
 <p class="section-subtitle">Watch Hip Escape from Side Control (Attacker) in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=myIsFYohrNA)
+
+<p class="clip-credit"><strong>Elbow Escape- Shrimping to Replace Guard from Side Control</strong> · 0:32 · <a href="https://www.youtube.com/watch?v=myIsFYohrNA" rel="noopener">Watch on YouTube</a></p>
+
+</div>
 
 <div class="film-clip">
 

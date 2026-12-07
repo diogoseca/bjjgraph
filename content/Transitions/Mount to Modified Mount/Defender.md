@@ -58,7 +58,7 @@ description: "Defend against the Mount to Modified Mount transition in BJJ. Lear
     },
     {
       "@type": "Question",
-      "name": "Why is a straight bridge-and-roll a poor escape choice once the top player has posted the leg?",
+      "name": "Modified Mount: why is a straight bridge-and-roll a poor escape?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The posted leg is a kickstand built specifically to absorb the bridge-and-roll—planting the foot wide on the side you would roll toward turns your explosion into wasted energy against a braced base, and can even feed the top player extra space to deepen toward an armbar. Instead of bridging, you should use technical hip escapes and insert a knee shield toward the posted-leg side, where the base is lighter and the gap between their hip and your body is largest. Save explosive bridges for standard mount, where there is no posted leg to absorb them."
@@ -66,7 +66,7 @@ description: "Defend against the Mount to Modified Mount transition in BJJ. Lear
     },
     {
       "@type": "Question",
-      "name": "Once you feel the hips rotate toward your shoulder, what is your immediate priority and why?",
+      "name": "Modified Mount, their hips turn to your shoulder: what comes first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Protect the near-side arm by keeping the elbow bent and glued to your ribs, gripping your own collar or opposite wrist to reinforce it. The hip rotation toward your shoulder is the pre-load for the swing-over armbar, and that finish requires your arm to extend—so denying extension denies the submission. If you also keep framing on the across-body knee you prevent the top player from settling, often forcing them to withdraw the post and return to standard mount, which is the safer of the two positions for you."
@@ -138,6 +138,16 @@ description: "Defend against the Mount to Modified Mount transition in BJJ. Lear
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "Trap and roll preventing technical mount",
+      "description": "Mount to Modified Mount (Defender) film study: Trap and roll preventing technical mount.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/lhZV216v92M/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/lhZV216v92M?start=35",
+      "url": "https://www.youtube.com/watch?v=lhZV216v92M",
+      "duration": "PT143S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "Modified Mount Escape",
       "description": "Mount to Modified Mount (Defender) film study: Modified Mount Escape.",
       "thumbnailUrl": "https://i.ytimg.com/vi/KU9xJzpdGU8/hqdefault.jpg",
@@ -168,6 +178,14 @@ Defending Mount to Modified Mount means disrupting the transition during the bri
 
 <p class="section-subtitle">Watch Mount to Modified Mount (Defender) in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=lhZV216v92M&start=35)
+
+<p class="clip-credit"><strong>Trap and roll preventing technical mount</strong> · 2:23 · <a href="https://www.youtube.com/watch?v=lhZV216v92M&t=35s" rel="noopener">Watch on YouTube from 0:35</a></p>
+
+</div>
 
 <div class="film-clip">
 

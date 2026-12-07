@@ -940,7 +940,7 @@
   },
   "flashcards_position": [
     {
-      "question": "What grip configuration defines the seat belt versus a parallel over-under harness?",
+      "question": "Seatbelt on the back: what grip setup defines it?",
       "answer": "The seat belt is a diagonal over-under grip: one arm crosses over the shoulder while the other threads under the opposite armpit, with the hands joined across the chest or lat. This diagonal arrangement is what defines it, as opposed to two parallel arms. The crossing of the two arms on opposite planes is precisely what locks the torso, whereas parallel grips leave a rotational axis open. Break the diagonal and the configuration ceases to be a seat belt regardless of whether the hands stay connected.",
       "answer_line": "Diagonal over-under grip",
       "distractors": {
@@ -951,7 +951,8 @@
         "trap": [
           "Double collar tie grip"
         ]
-      }
+      },
+      "id": "5a064308"
     },
     {
       "question": "Why is the diagonal seat belt biomechanically harder to escape than a parallel two-arm hug?",

@@ -100,7 +100,7 @@ description: "How to execute Loop Choke from Mount in BJJ. Attacking perspective
     },
     {
       "@type": "Question",
-      "name": "What immediate actions must you take when your training partner taps to the loop choke?",
+      "name": "Loop Choke, they tap: what do you do right away?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Upon feeling or hearing a tap, you must immediately release both collar grips completely and remove all chest pressure by sitting back to neutral mount position. After release, check your partner's alertness and awareness before continuing training. Allow a minimum of 60 seconds recovery time before resuming. Never hesitate or delay the release, and never question whether the tap was 'real' - all tap signals must be honored instantly without exception. This immediate response is a fundamental safety requirement that prevents injury and maintains trust in the training environment."
@@ -180,6 +180,16 @@ description: "How to execute Loop Choke from Mount in BJJ. Attacking perspective
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "Loop choking from mount is amazing!",
+      "description": "Loop Choke from Mount (Attacker) film study: Loop choking from mount is amazing!.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/Cmt1Fh2TzqY/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/Cmt1Fh2TzqY?start=68",
+      "url": "https://www.youtube.com/watch?v=Cmt1Fh2TzqY",
+      "duration": "PT135S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "Awesome \"Standing\" attack : Loop Choke",
       "description": "Loop Choke from Mount (Attacker) film study: Awesome \"Standing\" attack : Loop Choke.",
       "thumbnailUrl": "https://i.ytimg.com/vi/Ku6XZn4SMEY/hqdefault.jpg",
@@ -211,6 +221,14 @@ The Loop Choke from Mount is a devastating gi-based blood choke that leverages t
 
 <p class="section-subtitle">Watch Loop Choke from Mount (Attacker) in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=Cmt1Fh2TzqY&start=68)
+
+<p class="clip-credit"><strong>Loop choking from mount is amazing!</strong> · 2:15 · <a href="https://www.youtube.com/watch?v=Cmt1Fh2TzqY&t=68s" rel="noopener">Watch on YouTube from 1:08</a></p>
+
+</div>
 
 <div class="film-clip">
 

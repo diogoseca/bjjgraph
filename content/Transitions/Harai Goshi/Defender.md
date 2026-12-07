@@ -169,7 +169,7 @@ description: "How to defend against Harai Goshi in BJJ. Recognition cues, defens
       "name": "Simple No-Gi Counter to Forward Throw (Harai Goshi)",
       "description": "Harai Goshi (Defender) film study: Simple No-Gi Counter to Forward Throw (Harai Goshi).",
       "thumbnailUrl": "https://i.ytimg.com/vi/Lpx5dn3D9uI/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/Lpx5dn3D9uI",
+      "embedUrl": "https://www.youtube.com/embed/Lpx5dn3D9uI?start=50",
       "url": "https://www.youtube.com/watch?v=Lpx5dn3D9uI",
       "duration": "PT248S"
     }
@@ -199,9 +199,9 @@ Defending Harai Goshi requires understanding the throw's sequential mechanics so
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=Lpx5dn3D9uI)
+![](https://www.youtube.com/watch?v=Lpx5dn3D9uI&start=50)
 
-<p class="clip-credit"><strong>Simple No-Gi Counter to Forward Throw (Harai Goshi)</strong> · 4:08 · <a href="https://www.youtube.com/watch?v=Lpx5dn3D9uI" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Simple No-Gi Counter to Forward Throw (Harai Goshi)</strong> · 4:08 · <a href="https://www.youtube.com/watch?v=Lpx5dn3D9uI&t=50s" rel="noopener">Watch on YouTube from 0:50</a></p>
 
 </div>
 

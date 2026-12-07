@@ -60,7 +60,7 @@ test("a reordered due subset uses question identity, then permits its next-day r
   a.day++;
   mini(a, [cards[0]]); a._miniReg.s0.enter(); a._miniReg.s0.enter();
   assert.equal(a.prep["Move|Defender"], 3);
-  assert.equal(a.srs["Move|Defender"][a.qhash(cards[0].q)][2], 101);
+  assert.equal(a.srs["Move|Defender"][a.cardKey(cards[0])][2], 101);
 });
 
 test("a still-mounted question can be reviewed after midnight; failure resolves today's due obligation", () => {
@@ -216,11 +216,14 @@ test("P1-C: continuation appends distinct questions at goal without clearing due
   a.flashcards.decks["Copy|Bottom"] = { cards: [{ q: "new shared", a: "answer" }] };
   a.weakSpots = () => ({ cold: true, keys: ["New|Top", "Copy|Bottom"], weak: [] });
   const plan = a.planSummary();
-  assert.equal(plan.fresh.length, 0); assert.equal(plan.more.length, 2);
+  // U248: "More new cards" lists a deck only for cards no earlier row brought, so the copy is not offered (13 of 133 places hold
+  // the same cards on both seats, and the weak spots list both since U248); it was offered, and the append below skipped it
+  assert.equal(plan.fresh.length, 0); assert.deepEqual(plan.more.map((r) => r.key), ["New|Top"], "the shared copy is offered once");
   const s = a._session = { practice: true, plan, keys: ["Move|Defender"], idx: 0, started: 20 };
   a._practiceRows = () => {}; a._paintGameplanProgress = () => {};
   a.hydrateDecks = async () => {}; a._sessionInline = () => false;
-  a._practiceAppend(s, plan, plan.more);
+  // ...and the session's own guard still holds when a copy reaches it (a plan built before U248, still mounted)
+  a._practiceAppend(s, plan, plan.more.concat([{ ...plan.more[0], key: "Copy|Bottom" }]));
   assert.equal(a._session, s, "P1-C one session at goal");
   assert.deepEqual(s.keys, ["Move|Defender", "New|Top"], "P1-C duplicate shared copy is not appended");
   assert.deepEqual(s.plan.fresh.flatMap(r => r.questions), [shared]);

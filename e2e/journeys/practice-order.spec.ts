@@ -73,6 +73,9 @@ type W = any
 const SERVED = resolve(__dirname, "../../source/public/static/neural")
 
 async function press(page: Page, selector: string, what: string, touch: boolean) {
+  // PUX1: while an ask is open the list (the places' rows, its button, Belt lessons, More new cards, the details) waits behind ≡
+  // in the navigation; a target of the list not on screen then is reached the way a player reaches it, ≡ first
+  if (selector !== "[data-master-list]" && await page.locator("[data-master-dock]").isVisible() && !(await page.locator(selector).first().isVisible())) await press(page, "[data-master-list]", "≡, the list", touch)
   await page.locator(selector).first().scrollIntoViewIfNeeded()
   const at = await page.evaluate((sel) => {
     const el = document.querySelector(sel) as HTMLElement | null
@@ -141,10 +144,10 @@ async function answerOne(page: Page, touch: boolean) {
 // L1 (v1.290.0): Master the game opens as a list with one button, and its first card opens on the press. The button opens
 // the plan's first place and is no touch on the session (`s.moved` stays false), as the page opened it by itself before; the
 // journeys here whose claim is about the open card press it, the way a player does, once the plan has landed
+// PUX1: the page opens on that card by itself once the plan has landed (`s.moved` stays false there too); before it, the button
 async function start(page: Page, touch: boolean) {
-  await expect(page.locator("[data-master-start]"), "Master the game's button is ready").toBeEnabled({ timeout: 30_000 })
-  await press(page, "[data-master-start]", "Master the game's button", touch)
-  await expect(page.locator("[data-master-dock]"), "the press opens a card, and the navigation").toBeVisible()
+  await journey(page).startMaster(touch)
+  await expect(page.locator("[data-master-dock]"), "a card is open, and the navigation").toBeVisible()
 }
 
 for (const touch of [true, false]) {
@@ -200,6 +203,9 @@ for (const touch of [true, false]) {
       await press(page, "[data-practice-details] > summary", "Practice details & session queue", touch)
       await clean(page, "opening the session queue")
       await expect(page.locator("[data-practice-queue] [data-practice-visit]"), "a label per position").toHaveText(s.visits.map((v: W, i: number) => `${i + 1} · ${v.seat ? dot(v.seat) : "Other cards"}`))
+      // PUX1: the queue is on the list, behind ≡; back to the card the way a player goes back, the list's button
+      await press(page, "[data-master-start]", "back to today's card", touch)
+      await expect(page.locator("[data-master-dock]"), "the card is back").toBeVisible()
       // paging the queue moves the heading with the open card, and stores nothing
       for (let i = 1; i < Math.min(4, s.keys.length); i++) {
         await page.keyboard.press("ArrowDown")   // L1-R0: "Next technique" is a key now (↓); the foot's › walks cards and crosses decks
@@ -213,6 +219,7 @@ for (const touch of [true, false]) {
       const more = await page.evaluate(() => Math.min(10, (window as W).__neural._session.plan.more.length))
       expect(more, "there is more to add").toBeGreaterThan(0)
       await expect(page.locator("[data-plan-more]"), "its label says what it adds").toHaveText(/^More new cards · (weakest first|ranked by your study comparison.*)$/)
+      await journey(page).masterList()   // PUX1: it is on the list, behind ≡
       await press(page, "[data-plan-more]", "More new cards", touch)
       await expect.poll(() => page.evaluate(() => (window as W).__neural._session.keys.length)).toBe(s.keys.length + more)
       await expect(page.locator('[data-practice-queue] [data-practice-visit="more"]'), "the added rows under their own name").toHaveText("More new cards")
@@ -229,6 +236,63 @@ for (const touch of [true, false]) {
     // ANKI1-R1 (the reader's finding 4): eight cards due at one position. The law asks them in two visits (6, then 2: a
     // position comes round again while its cards are due), and the page folds the second into the first: one position showing
     // all eight, its heading "position 1 of N". The rule is per visit; the page's position holds every card the law asked there.
+    // THE VALUE IS LAZY (v1.340.0; the orchestrator's ruling on the phone cost, 0.5 to 0.8 s a plan at 4x CPU): the value order
+    // (practice-queue.src.js, FLOW's solves) is needed only when NEW material is reached. This player owes 24 cards, so the 20
+    // are due and nothing new is reached: opening Master the game builds plans (the counter looked, positive) and prices
+    // nothing (`solves` stays 0), and no warm-up waits. MUTANT V11 (the value priced up front, before the plan knows whether the
+    // day reaches new material: one solve in practice-queue.src.js's value branch, built into the bundle) turns this red, touch
+    // and mouse, at "not one value was priced". Two weaker mutants SURVIVED and are recorded so nobody reads them as covered:
+    // the `law.fresh > 0` check dropped (the warm-up then replays a law that never asks for a value), and the value asked
+    // before the due phase (a lazy plan with no memo runs the plain law, which is handed no value at all)
+    test(`opening with due cards never prices the value: plans are built, no solve is made (${touch ? "touch" : "mouse"})`, async ({ page }) => {
+      const { orderFixture } = await import("../../tests/_practice_order_fixture.mjs")
+      const fx = orderFixture(SERVED)
+      await boot(page, fx.day, fx.blob, {}, DEFAULT)
+      await press(page, ".ng-logo", "open the drawer", touch)
+      await press(page, '[data-explore-stats] [data-b="due"]', "the Practice row", touch)
+      await expect.poll(() => page.evaluate(() => (window as W).__neural._session?.plan?.order || null), { timeout: 30_000, message: "the worth plan lands" }).toBe("worth")
+      await start(page, touch)
+      const got = await page.evaluate(() => {
+        const a = (window as W).__neural, rt = a._gameplanRuntime
+        return { counts: rt && rt.ngPracticeCounts ? rt.ngPracticeCounts() : null, value: a._session.plan.value || null, due: a._session.plan.dueCards, fresh: a._session.plan.newCards }
+      })
+      expect(got.counts, "the planner's counters are there").not.toBeNull()
+      expect(got.counts.plans, "plans were built: the counter looked").toBeGreaterThan(0)
+      expect([got.due, got.fresh], "the 20 are due cards, none new").toEqual([20, 0])
+      expect(got.value && got.value.status, "the plan says no value was needed").toBe("unused")
+      expect(got.counts.solves, "not one value was priced").toBe(0)
+      expect(got.counts.pending, "nor is one waiting to be").toBe(false)
+    })
+
+    // THE WARM-UP IN SLICES (fix-plan-warmup; the orchestrator's ruling, 1 Dec 2026): on a phone slowed 4x the value's warm-up
+    // ran as tasks of 0.24 to 1.2 s (its solves whole, then `ready` building the whole plan, FLOW's weak spots scored again
+    // inside it), and a tap that landed in one waited for it. It now walks the law and FLOW's plies NG_PQ_SLICE ms a task
+    // (practice-queue.src.js `ngPqWarm`), `ready` repaints only an empty session, and the warm-up times every one of its tasks
+    // whole, `ready` included (`ngPracticeCounts().sliceMax`). This player answered one card and owes nothing, so the plan
+    // reaches new material and the value is priced; the CPU is slowed 4x through CDP, as the phone measurements were. The bound:
+    // no task of the warm-up over 50 ms. Positive: values were priced and the work came in more than one slice (a warm-up that
+    // never ran, or ran whole, cannot pass). MUTANTS: NG_PQ_SLICE = Infinity (the walk whole, a task) and `ready` building the
+    // plan again turn it red at "no task of the warm-up ran over 50 ms".
+    test(`the value warms up in slices: no task of it runs over 50 ms on a phone slowed 4x (${touch ? "touch" : "mouse"})`, async ({ page }) => {
+      const { newMaterialFixture } = await import("../../tests/_practice_order_fixture.mjs")
+      const fx = newMaterialFixture(SERVED)
+      await boot(page, fx.day, fx.blob, {}, DEFAULT, "asked")
+      const cdp = await page.context().newCDPSession(page)
+      await cdp.send("Emulation.setCPUThrottlingRate", { rate: 4 })
+      try {
+        await press(page, ".ng-logo", "open the drawer", touch)
+        await press(page, '[data-explore-stats] [data-b="due"]', "the Practice row", touch)
+        await expect.poll(() => page.evaluate(() => { const rt = (window as W).__neural._gameplanRuntime; return !!(rt && rt.ngPracticeCounts().warmed > 0 && !rt.ngPracticeCounts().pending) }),
+          { timeout: 90_000, message: "the value warmed up" }).toBe(true)
+        const c = await page.evaluate(() => (window as W).__neural._gameplanRuntime.ngPracticeCounts())
+        expect(c.solves, "values were priced: the warm-up ran").toBeGreaterThan(0)
+        expect(c.slices, "in more than one task: the counter looked").toBeGreaterThan(1)
+        expect(c.sliceMax, `no task of the warm-up ran over 50 ms (the longest: ${Math.round(c.sliceMax)} ms, of ${c.slices})`).toBeLessThanOrEqual(50)
+      } finally {
+        await cdp.send("Emulation.setCPUThrottlingRate", { rate: 1 })
+      }
+    })
+
     test(`a position the law visits twice is one position on the page, with all its cards (${touch ? "touch" : "mouse"})`, async ({ page }) => {
       const { secondVisitFixture } = await import("../../tests/_practice_order_fixture.mjs")
       const fx = secondVisitFixture(SERVED)
@@ -481,10 +545,28 @@ for (const touch of [true, false]) {
       const open = '[data-session-row][aria-expanded="true"] + div'
       // nothing stored: Auto, and this player's open card asks multiple choice (the reader of #423 saw it so at both sizes)
       await expect(page.locator(open + " [data-practice-mc-opt]"), "the open card is up, asking multiple choice").toHaveCount(3, { timeout: 10_000 })
-      // where the player is reading (untouched: the queue's fold opened and scrolled to, which is not a touch of the plan)
-      const foldTop = () => page.evaluate(() => Math.round(document.querySelector("[data-practice-details]")!.getBoundingClientRect().top))
-      if (!touched) await press(page, "[data-practice-details] > summary", "Practice details & session queue", touch)
-      const reading = await read(), readingAt = await foldTop(), readingCard = reading.card
+      // where the player is reading: the open card (PUX1: the queue's fold is on the list, behind ≡, so it is no longer read
+      // beside the card; until PUX1 the untouched player opened it here, which was not a touch of the plan)
+      const reading = await read(), readingCard = reading.card
+      // …and where it stands: the open card's own top, on screen (PUX1-R1, the reader of PR #494, finding 7: the fold's two
+      // position claims went with the fold, and this is the "nothing moves" they made, kept on the card the player reads).
+      // Mutant PUX1-R1 K7c (the re-take's scroll put back 40 px off, `_practiceGuard`) → red at 390x631 touch; at 1440x900 the
+      // list does not scroll, so the mouse run cannot see it. NON-KILLS: the restore taken away (K7d: on this fixture the
+      // re-take leaves the list's scroll where it was). K7a (16 px of inline padding on the list at a paint after `guardSettled`)
+      // was INERT: an `!important` rule holds the list's padding-top, so nothing moved (see the control below); K7e, the same
+      // with `important`, is its working form: red at both sizes, at "has not moved"
+      // READ AT REST (PO515, dev's e2e-full run 46797592107: "Expected 210.8, Received 210.7"). The card arrives with its own
+      // entrance, `ngCardIn` (app.src.jsx: translateY 8 px → 0 over 0.26 s of the page's real clock, eased), and this first read
+      // came as soon as its answers were on screen. Measured, unrounded, 50 runs at 1x: the read AFTER the re-take was the rest
+      // position (210.671875) in 50 of 50; the read BEFORE it was the rest position in 31, still in the slide's tail in 16
+      // (0.002 to 0.08 px off) and mid-slide in 3 (4.4 to 6.1 px); only the card's own top differed (no height above it, the
+      // list's top, scroll or height). Under CPU 4x 50 of 50 and on touch 30 of 30 read the rest position both times. So the
+      // re-take moved nothing: the first read caught the card arriving. It waits for the card's own animations to finish.
+      const cardTop = () => page.evaluate((o) => { const d = document.querySelector(o + " [data-mini-deck]") as HTMLElement | null; return d ? d.getBoundingClientRect().top : null }, open)
+      const settled = await page.evaluate((o) => { const d = document.querySelector(o + " [data-mini-deck]") as HTMLElement | null
+        return d ? Promise.all(d.getAnimations().map((x) => x.finished)).then(() => d.getAnimations().every((x) => x.playState === "finished")) : false }, open)
+      expect(settled, "premise: the open card has finished arriving (its own entrance animation)").toBe(true)
+      const topBefore = await cardTop()
       // the touch: an answer picked (on a multiple-choice card a pick is the touch; Reveal was, under Recall)
       if (touched) await press(page, open + ' [data-practice-mc-opt="0"]', "answer A", touch)
       expect(held().every((e) => e.releasedAtMs == null), "still held at the tap and after it").toBe(true)
@@ -506,13 +588,26 @@ for (const touch of [true, false]) {
         await expect(page.locator("[data-practice-section]"), "under the same heading").toHaveText(heading || "")
         expect(after.why, "and now the explanation says so").toContain("The three cards due longest come every day")
         expect(after.events, "taken again: no event").toEqual([])
-        // NOTHING MOVES BUT WHAT THE PLAN CHANGES: the fold the player reads stays where it was (it moved 30 px before the
-        // scroll was kept), and the open card, the same card, is not faded in a second time
-        expect(await foldTop(), "the fold the player reads has not moved").toBe(readingAt)
-        expect(await page.locator("[data-practice-details]").evaluate((d: W) => d.open), "and is still open").toBe(true)
+        // NOTHING MOVES BUT WHAT THE PLAN CHANGES: the open card, the same card, is not faded in a second time, and stands where
+        // it stood. (Until PUX1 also "the fold the player reads has not moved" and "is still open": RETIRED, the fold is no
+        // longer beside the card; a fold opened on the list before the plan lands keeps the list, no card opens over it,
+        // practice-card-first's rule. Its "has not moved" is kept on the card itself, PUX1-R1.)
         const cardIn = await page.evaluate((o) => (document.querySelector(o + " [data-mini-deck]") as HTMLElement | null)?.style.cssText ?? null, open)
         expect(cardIn, "the open card is on the page").not.toBeNull()
         expect(cardIn, "laid out again in place, not faded in").not.toContain("ngCardIn")
+        expect(topBefore, "premise: the open card stood on screen").not.toBeNull()
+        // unrounded, within half a pixel: the claim is a move a player can see (a row's height; the control below is 16 px), and
+        // a tenth-rounded value turned a 0.08 px easing tail into a "move" (PO515)
+        expect(Math.abs((await cardTop())! - topBefore!), "and it has not moved: its top where it was before the plan was taken again").toBeLessThan(0.5)
+        // …and that check can see a move (the reader's control for K7a, PUX1-R2): the list's top padding 16 px more, the card
+        // goes with it. (`!important`: a rule of the list's own holds its padding-top at 10 px, so an inline padding is never
+        // applied; that is why K7a's mutant, an inline 16 px, moved nothing: the mutant was inert, not this check blind)
+        const pad = (px: number) => page.evaluate((v) => { const L = (window as W).__neural.drillListRef.current as HTMLElement
+          if (v) L.style.setProperty("padding-top", parseFloat(getComputedStyle(L).paddingTop) + v + "px", "important"); else L.style.removeProperty("padding-top") }, px)
+        await pad(16)
+        const shifted = await cardTop()
+        await pad(0)
+        expect(Math.abs((shifted ?? 0) - (topBefore ?? 0)), "control: the list's top 16 px lower moves the card's top 16 px").toBeCloseTo(16, 0)
       } else {
         await expect.poll(async () => (await read()).events.length, { message: "one event" }).toBe(1)
         const after = await read()

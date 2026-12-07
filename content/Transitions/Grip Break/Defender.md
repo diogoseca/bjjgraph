@@ -56,7 +56,7 @@ description: "How to defend against Grip Break in BJJ. Recognition cues, defensi
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why are multiple connection points your best defense against grip breaks?",
+      "name": "Grip Break: what is your best defense against having grips broken?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Multiple connection points create redundancy in your control structure so that losing any single grip does not eliminate your tactical advantage. If you have both a collar grip and a pant grip, your opponent must successfully break both to gain free movement. This forces them to commit more time and energy to grip fighting while you maintain at least partial control throughout the exchange. It also gives you options for which grip to sacrifice and which to defend."
@@ -64,7 +64,7 @@ description: "How to defend against Grip Break in BJJ. Recognition cues, defensi
     },
     {
       "@type": "Question",
-      "name": "Your opponent gets a strong two-on-one on your gripping hand. Best response?",
+      "name": "Grip Break, strong two-on-one on your hand: what is your best move?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Rather than fighting a losing battle against their two-on-one mechanical advantage, switch to an alternative grip before the break completes. Release the contested grip voluntarily while your other hand establishes a new connection point - a different collar depth, a cross-grip, or a pant grip. This preserves your energy, maintains control continuity, and often catches the opponent off-guard since they prepared for the break but not for your immediate re-engagement at a different control point."
@@ -72,7 +72,7 @@ description: "How to defend against Grip Break in BJJ. Recognition cues, defensi
     },
     {
       "@type": "Question",
-      "name": "How can you use your opponent's grip break attempt as a passing or advancement opportunity?",
+      "name": "Grip Break: how do you use their break attempt against them?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When your opponent commits both hands to breaking your grip, they temporarily cannot frame, post, or maintain their guard structure. This creates a 2-3 second window where their defensive frames are absent. Drive forward with shoulder pressure, initiate a knee cut or leg drag, or establish head control during this window. The key is recognizing the moment both their hands engage your gripping wrist as the signal to advance rather than retreat. Their focus on grip fighting becomes your positional opportunity."
@@ -80,7 +80,7 @@ description: "How to defend against Grip Break in BJJ. Recognition cues, defensi
     },
     {
       "@type": "Question",
-      "name": "What wrist rotation technique helps resist directional grip breaks toward your thumb?",
+      "name": "Grip Break, they push toward your thumb: what does your wrist do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When you feel force being applied toward your thumb, rotate your wrist so your thumb points in a different direction, forcing the opponent to readjust their breaking angle. For example, if they push toward your thumb on a collar grip, pronate your wrist so the force now travels across the back of your hand rather than toward the weakest point. This buys time and forces them to re-establish their two-on-one angle, during which you can reinforce the grip, switch grips, or advance position."
@@ -88,7 +88,7 @@ description: "How to defend against Grip Break in BJJ. Recognition cues, defensi
     },
     {
       "@type": "Question",
-      "name": "Your opponent just broke your collar grip in open guard. What is your recovery sequence?",
+      "name": "Open Guard, they just broke your collar grip: how do you recover?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Within the first second after the break, your freed hand should already be reaching for a new control point rather than pausing. Immediately seek either a re-grip at a different collar depth, a cross-collar grip, or a same-side sleeve grip to maintain some connection. Simultaneously, your other hand should tighten whatever secondary grip it already holds to prevent total loss of control. If no secondary grip exists, use the freed hand to frame against their shoulder or bicep while you re-establish grips, preventing them from capitalizing on the momentary freedom with positional advancement."

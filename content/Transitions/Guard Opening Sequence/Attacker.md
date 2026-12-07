@@ -74,7 +74,7 @@ description: "How to execute guard opening in BJJ. Step-by-step posture, grip fi
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why must you establish strong posture before attempting to open closed guard?",
+      "name": "Closed Guard top: what comes first, before you try to open the guard?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Strong posture with a straight spine and elevated head is essential because it prevents the opponent from breaking you down to sweep or submit you. Without proper posture, you cannot generate the leverage needed to open the guard, and you become vulnerable to triangles, omoplatas, and sweeps. Posture creates the structural foundation that allows your hips and legs to generate opening pressure safely rather than fighting from a compromised position."
@@ -82,7 +82,7 @@ description: "How to execute guard opening in BJJ. Step-by-step posture, grip fi
     },
     {
       "@type": "Question",
-      "name": "They hold a deep cross-collar grip and pull your head down. What before opening the guard?",
+      "name": "Closed Guard, deep cross-collar grip: what do you do before opening?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Address the collar grip immediately before any opening attempt. Use a two-on-one grip break by grabbing their gripping wrist with both hands and pushing toward their thumb while rotating your shoulders away from the grip. Once freed, immediately control their sleeve to prevent re-gripping. Then re-establish your posture by driving your chest forward and hips back before resuming the opening sequence. Never attempt to open the guard while an opponent has a deep collar grip."
@@ -90,7 +90,7 @@ description: "How to execute guard opening in BJJ. Step-by-step posture, grip fi
     },
     {
       "@type": "Question",
-      "name": "What are the three main grip strategies for opening closed guard and when should each be used?",
+      "name": "Closed Guard opening: what is the most common grip?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The three main grips are both hands on the pants near the knees, one hand on belt with one on knee, and cross-collar with knee control. Double pants grips at the knees are the most common, providing the best control for standing breaks and direct leg manipulation. The belt-and-knee grip suits the combat base opening, offering superior hip control and wedge pressure. The cross-collar with knee control is gi-specific and works well against grip-dependent opponents, since the collar controls their posture as you stand. Choose based on your preferred opening method and the opponent's guard style."
@@ -98,7 +98,7 @@ description: "How to execute guard opening in BJJ. Step-by-step posture, grip fi
     },
     {
       "@type": "Question",
-      "name": "You feel their ankles unlock during your standing break. What is the critical next action?",
+      "name": "Standing Guard Break, you feel their ankles unlock: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The instant the ankles separate, immediately redirect one of their legs across their body with your grip while stepping your hips back. Maintain the other leg's position and do not pause to celebrate or reassess. Your grips should already be positioned on their pants at the knees so this redirection is instantaneous — push their top knee across their centerline as your hips move back. Any hesitation allows re-closing. Flow directly into your passing grip configuration and begin your chosen pass in one continuous motion."
@@ -106,7 +106,7 @@ description: "How to execute guard opening in BJJ. Step-by-step posture, grip fi
     },
     {
       "@type": "Question",
-      "name": "How do you defend against an elevator sweep attempt during standing guard break?",
+      "name": "Standing Guard Break, they hook your leg to elevate: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "If opponent hooks your leg during standing guard break, immediately shift your weight toward the hooked leg side and base out with your hands if needed. Do not try to stand on the hooked leg or fight the hook with the hooked leg. Step your free leg out wide for better base, use your grip to strip their hooking leg by pushing their ankle off, then continue the opening sequence from a wider stance. The key is recognizing the sweep early through the sensation of their foot hooking your inner thigh and adjusting your base before they can generate lifting force."
@@ -114,7 +114,7 @@ description: "How to execute guard opening in BJJ. Step-by-step posture, grip fi
     },
     {
       "@type": "Question",
-      "name": "You can't muscle open a stronger opponent's closed guard. What mechanical change adds leverage?",
+      "name": "Closed Guard, they're stronger: what change adds opening leverage?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Switch from arm-based pulling to hip-based opening mechanics. In the standing break, ensure your hips drive forward as the primary force while your arms merely hold position on their knees - your hip extensors generate far more force than your arm flexors. In combat base, use your posted knee as a wedge driven by your entire body weight sitting back, not arm pulling. Additionally, consider the log splitter variation where you isolate one knee with a two-on-one grip and turn your hips to apply rotational force. Leverage always defeats strength when mechanics are correct."
@@ -186,12 +186,12 @@ description: "How to execute guard opening in BJJ. Step-by-step posture, grip fi
     {
       "@type": "VideoObject",
       "position": 1,
-      "name": "If You Struggle Breaking Closed Guard as White Belt, Then Watch This Video",
-      "description": "Guard Opening Sequence (Attacker) film study: If You Struggle Breaking Closed Guard as White Belt, Then Watch This Video.",
-      "thumbnailUrl": "https://i.ytimg.com/vi/XrTTVy4-s0k/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/XrTTVy4-s0k",
-      "url": "https://www.youtube.com/watch?v=XrTTVy4-s0k",
-      "duration": "PT324S"
+      "name": "Three Ways to Open the Closed Guard",
+      "description": "Guard Opening Sequence (Attacker) film study: Three Ways to Open the Closed Guard.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/eWIs46-R9vU/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/eWIs46-R9vU?start=31",
+      "url": "https://www.youtube.com/watch?v=eWIs46-R9vU",
+      "duration": "PT228S"
     }
   ]
 }
@@ -219,9 +219,9 @@ As the attacker executing the Guard Opening Sequence, your objective is to syste
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=XrTTVy4-s0k)
+![](https://www.youtube.com/watch?v=eWIs46-R9vU&start=31)
 
-<p class="clip-credit"><strong>If You Struggle Breaking Closed Guard as White Belt, Then Watch This Video</strong> · 5:24 · <a href="https://www.youtube.com/watch?v=XrTTVy4-s0k" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Three Ways to Open the Closed Guard</strong> · 3:48 · <a href="https://www.youtube.com/watch?v=eWIs46-R9vU&t=31s" rel="noopener">Watch on YouTube from 0:31</a></p>
 
 </div>
 

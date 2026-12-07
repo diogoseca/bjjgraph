@@ -227,7 +227,7 @@
         }
       },
       {
-        "question": "Why does pulling straight backward fail as an escape from gogoplata?",
+        "question": "Gogoplata: why does pulling straight back fail as an escape?",
         "answer": "Pulling straight backward fails because the foot-behind-head configuration creates a closed loop system. Backward movement actually tightens the choke by pulling the shin harder against the trachea. The structural anchor must be addressed through lateral movement and foot removal first.",
         "answer_line": "Backward pull tightens the choke",
         "distractors": {
@@ -238,7 +238,8 @@
           "trap": [
             "Pull straight back harder"
           ]
-        }
+        },
+        "id": "3ac4e78f"
       },
       {
         "question": "Caught in gogoplata, their hips drop to the mat — what opportunity does that create?",

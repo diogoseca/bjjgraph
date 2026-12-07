@@ -174,7 +174,7 @@
     ],
     "flashcards": [
       {
-        "question": "Invisible Collar Posture Recovery: what does identify the defending side require?",
+        "question": "Invisible Collar Posture Recovery: where do you start?",
         "answer": "Begin as the top player caught by the bottom holder's high Invisible Collar leg enclosure.",
         "answer_line": "Top inside a facing high clinch",
         "distractors": {
@@ -185,10 +185,11 @@
           "trap": [
             "A pass before clearing both legs"
           ]
-        }
+        },
+        "id": "59c98785"
       },
       {
-        "question": "Invisible Collar Posture Recovery: what does protect alignment require?",
+        "question": "Invisible Collar Posture Recovery: what protects your posture?",
         "answer": "Keep the head and shoulders aligned instead of forcing posture through a closed enclosure.",
         "answer_line": "Head and shoulders remain aligned",
         "distractors": {
@@ -199,10 +200,11 @@
           "trap": [
             "An automatic physical reversal"
           ]
-        }
+        },
+        "id": "23326ca9"
       },
       {
-        "question": "Invisible Collar Posture Recovery: what does open the high connection require?",
+        "question": "Invisible Collar Posture Recovery: what must the high connection do?",
         "answer": "Release the high enclosure while respecting the position of the head, arm and raised knees.",
         "answer_line": "Leg enclosure opens before rising",
         "distractors": {
@@ -213,10 +215,11 @@
           "trap": [
             "A jacket-grip escape from the back"
           ]
-        }
+        },
+        "id": "1ffa11bc"
       },
       {
-        "question": "Invisible Collar Posture Recovery: what does free the shoulders require?",
+        "question": "Invisible Collar Posture Recovery: what frees your shoulders?",
         "answer": "Clear the shoulder line before trying to rebuild upright posture.",
         "answer_line": "Shoulder line clears the high legs",
         "distractors": {
@@ -227,10 +230,11 @@
           "trap": [
             "Rising while the head stays enclosed"
           ]
-        }
+        },
+        "id": "8ecfca05"
       },
       {
-        "question": "Invisible Collar Posture Recovery: what does recover closed-guard posture require?",
+        "question": "Invisible Collar Posture Recovery: where are you if legs close lower?",
         "answer": "When ordinary guard closes, recognize Closed Guard/Top with the high enclosure removed.",
         "answer_line": "Top inside ordinary closed guard",
         "distractors": {
@@ -241,10 +245,11 @@
           "trap": [
             "A pass before clearing both legs"
           ]
-        }
+        },
+        "id": "988822b1"
       },
       {
-        "question": "Invisible Collar Posture Recovery: what does recover facing open guard require?",
+        "question": "Invisible Collar Posture Recovery: where are you if legs cannot close?",
         "answer": "When the legs cannot close, recognize facing Open Guard/Top; an intact high enclosure remains a failed recovery.",
         "answer_line": "Open guard after the legs release",
         "distractors": {
@@ -255,7 +260,8 @@
           "trap": [
             "An automatic physical reversal"
           ]
-        }
+        },
+        "id": "35288946"
       }
     ],
     "safety_considerations": "Practice cooperatively with controlled movement. Stop at any tap, verbal signal, or distress; release all joint or neck pressure before changing direction. Do not force a trapped knee, shoulder, or neck to preserve the route."
@@ -335,8 +341,9 @@
     ],
     "flashcards": [
       {
-        "question": "Against Invisible Collar Posture Recovery, what connection do you address first?",
-        "answer": "Retain the high enclosure without forcing neck pressure."
+        "question": "Invisible Collar Posture Recovery: what connection comes first?",
+        "answer": "Retain the high enclosure without forcing neck pressure.",
+        "id": "0869a5c6"
       },
       {
         "question": "Against Invisible Collar Posture Recovery, when must you stop moving?",

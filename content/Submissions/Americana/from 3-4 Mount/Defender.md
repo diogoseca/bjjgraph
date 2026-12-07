@@ -163,7 +163,7 @@ description: "Defend the Americana from 3-4 Mount in BJJ. Recognition cues, grip
       "name": "Defense against the Americana (Key Lock) from Mount",
       "description": "Americana from 3-4 Mount (Defender) film study: Defense against the Americana (Key Lock) from Mount.",
       "thumbnailUrl": "https://i.ytimg.com/vi/DmPhEpL8Znk/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/DmPhEpL8Znk",
+      "embedUrl": "https://www.youtube.com/embed/DmPhEpL8Znk?start=25",
       "url": "https://www.youtube.com/watch?v=DmPhEpL8Znk",
       "duration": "PT165S"
     },
@@ -216,9 +216,9 @@ Keep your elbows tight to your ribs at all times, never allowing your near arm t
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=DmPhEpL8Znk)
+![](https://www.youtube.com/watch?v=DmPhEpL8Znk&start=25)
 
-<p class="clip-credit"><strong>Defense against the Americana (Key Lock) from Mount</strong> · 2:45 · <a href="https://www.youtube.com/watch?v=DmPhEpL8Znk" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Defense against the Americana (Key Lock) from Mount</strong> · 2:45 · <a href="https://www.youtube.com/watch?v=DmPhEpL8Znk&t=25s" rel="noopener">Watch on YouTube from 0:25</a></p>
 
 </div>
 

@@ -56,7 +56,7 @@ description: "How to defend against the Armbar Finish in BJJ. Recognition cues, 
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Caught in armbar control: what is your first defensive action as they begin the finish?",
+      "name": "Armbar defense, they start the finish: what do you do first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately bend your trapped elbow to 90 degrees or tighter and rotate your forearm so the thumb points toward the ceiling. Simultaneously, use your free hand to grip your trapped wrist, your own lapel, or clasp your hands together to reinforce the bent-arm position. These two actions—bending and connecting—address the attacker's primary finishing requirement (arm extension) and buy critical seconds for positional escape work."
@@ -64,7 +64,7 @@ description: "How to defend against the Armbar Finish in BJJ. Recognition cues, 
     },
     {
       "@type": "Question",
-      "name": "Armbar defense: arm still bent but their hips are tight and knees pinched — which escape first?",
+      "name": "Armbar, arm still bent, hips and knees tight: which escape is best?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "With tight hip-to-shoulder proximity and strong knee pinch, the hitchhiker escape is your highest-percentage option. Rotate your thumb toward your own head (hitchhiker position), slide your elbow across the attacker's body using the rotational motion, and turn your entire body toward the trapped arm side to reach turtle. The thumb rotation makes it mechanically difficult for the attacker to maintain wrist control, and the turning motion creates the angle needed to extract the arm. The stack defense is less effective here because their hips are already locked tight against your shoulder."
@@ -72,7 +72,7 @@ description: "How to defend against the Armbar Finish in BJJ. Recognition cues, 
     },
     {
       "@type": "Question",
-      "name": "How do you determine whether to continue defending or tap during an armbar finish attempt?",
+      "name": "Armbar defense: when do you stop defending and tap?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Tap when your arm reaches full extension against your active resistance and you feel direct pressure on the elbow joint itself. If your defensive grip has broken, your arm is straightening despite your efforts, and the attacker's hips are bridging with full commitment, the mechanical advantage has shifted irreversibly. The threshold for injury is remarkably small—less than one inch of additional extension can cause ligament damage. Tap before you feel a pop or sharp pain. In training, err toward tapping early; in competition, the margin is slightly longer but still demands honest self-assessment."
@@ -80,7 +80,7 @@ description: "How to defend against the Armbar Finish in BJJ. Recognition cues, 
     },
     {
       "@type": "Question",
-      "name": "Armbar bridge pressure is building and your grip is failing — what is your emergency response?",
+      "name": "Armbar, grip failing as they bridge: what is your emergency escape?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When grip defense is failing, you must immediately commit to a positional escape rather than trying to re-strengthen the grip. Your two emergency options are: (1) explosive stack—plant your feet and drive your hips forward into the attacker to fold their body and neutralize the bridge angle, or (2) bridge and roll toward the trapped arm side to invert the position. Both require full commitment and explosive movement. Half-measures at this stage lead to arm extension and submission. If neither escape is available because your mobility is fully compromised, tap immediately."
@@ -88,7 +88,7 @@ description: "How to defend against the Armbar Finish in BJJ. Recognition cues, 
     },
     {
       "@type": "Question",
-      "name": "Why is controlling the attacker's face-side leg critical for successful armbar defense?",
+      "name": "Armbar defense: what does controlling their face-side leg achieve?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The leg crossing your face is the primary structural element preventing you from sitting up, turning into the position, or generating stacking pressure. It pins your head and upper body to the mat, maintaining the attacker's perpendicular alignment and finishing leverage. By pushing this leg toward the attacker's body or over your head with your free hand, you remove the head control that makes the armbar finishing position stable. Once this leg is cleared, hitchhiker escapes become dramatically easier because you can rotate freely, and stacking becomes possible because you can drive forward without the leg blocking your head movement."
@@ -96,7 +96,7 @@ description: "How to defend against the Armbar Finish in BJJ. Recognition cues, 
     },
     {
       "@type": "Question",
-      "name": "What defensive body position should you avoid at all costs when caught in an armbar finish attempt?",
+      "name": "Armbar defense: what body position must you avoid at all costs?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Avoid staying flat on your back with your spine parallel to the mat and your shoulders square to the ceiling. This position provides the attacker with a stable platform, maximum bridge leverage, and unimpeded access to all five control checkpoints. Instead, immediately bridge onto one shoulder and turn toward the trapped arm side. This creates an angle that disrupts the attacker's perpendicular body alignment, generates space under the face-side leg, and positions your body for either the hitchhiker escape or stacking defense. A flat defender is a defeated defender."
@@ -168,12 +168,12 @@ description: "How to defend against the Armbar Finish in BJJ. Recognition cues, 
     {
       "@type": "VideoObject",
       "position": 1,
-      "name": "BJJ | How To Hitchhiker Armbar Escape",
-      "description": "Armbar from Armbar Control (Defender) film study: BJJ | How To Hitchhiker Armbar Escape.",
-      "thumbnailUrl": "https://i.ytimg.com/vi/gWfgCEvGZTo/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/gWfgCEvGZTo",
-      "url": "https://www.youtube.com/watch?v=gWfgCEvGZTo",
-      "duration": "PT58S"
+      "name": "Basic Armbar Escape: Hitchhiker Breakdown",
+      "description": "Armbar from Armbar Control (Defender) film study: Basic Armbar Escape: Hitchhiker Breakdown.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/nli8iLuPFKA/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/nli8iLuPFKA?start=54",
+      "url": "https://www.youtube.com/watch?v=nli8iLuPFKA",
+      "duration": "PT194S"
     },
     {
       "@type": "VideoObject",
@@ -216,13 +216,13 @@ Strategically, the defender must recognize the difference between early-phase de
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=gWfgCEvGZTo)
+![](https://www.youtube.com/watch?v=nli8iLuPFKA&start=54)
 
-<p class="clip-credit"><strong>BJJ | How To Hitchhiker Armbar Escape</strong> · 0:58 · <a href="https://www.youtube.com/watch?v=gWfgCEvGZTo" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Basic Armbar Escape: Hitchhiker Breakdown</strong> · 3:14 · <a href="https://www.youtube.com/watch?v=nli8iLuPFKA&t=54s" rel="noopener">Watch on YouTube from 0:54</a></p>
 
 </div>
 
-<div class="film-clip">
+<div class="film-clip film-clip--vertical">
 
 ![](https://www.youtube.com/watch?v=kNdKfUdgO4I)
 

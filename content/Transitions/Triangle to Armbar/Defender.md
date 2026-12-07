@@ -56,7 +56,7 @@ description: "How to defend against Triangle to Armbar in BJJ. Recognition cues,
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest recognition cue that your opponent is transitioning from triangle to armbar?",
+      "name": "Triangle to Armbar: what is the earliest cue that they're switching?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is feeling the opponent secure an overhook on your trapped arm, pulling it across their chest and away from your body. This overhook is the prerequisite for the entire transition. If you can prevent or strip the overhook before the hip pivot begins, the transition cannot proceed. The secondary cue is feeling the opponent's hip pressure shift laterally as they begin rotating their body away from center."
@@ -64,7 +64,7 @@ description: "How to defend against Triangle to Armbar in BJJ. Recognition cues,
     },
     {
       "@type": "Question",
-      "name": "Why is stacking forward effective as a defense against this transition?",
+      "name": "Triangle to Armbar: how does stacking forward stop their armbar?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Stacking forward compresses the opponent's hips and spine against the mat, eliminating the space they need to create a perpendicular angle and generate hip extension for the armbar finish. It also shifts your weight over their center of gravity, making it difficult for them to pivot or fall back. However, stacking must be done with awareness that it opens the omoplata counter if the opponent redirects the forward momentum by swinging their far leg over your back."
@@ -72,7 +72,7 @@ description: "How to defend against Triangle to Armbar in BJJ. Recognition cues,
     },
     {
       "@type": "Question",
-      "name": "They complete the pivot with both hands on your wrist for the armbar: what is your priority?",
+      "name": "Armbar, their pivot is done, both hands on your wrist: what first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "At this late stage, your immediate priority is preventing full arm extension by bending the elbow aggressively, rotating your thumb toward the ceiling, and clasping your hands together if possible. Simultaneously, use your hips and legs to drive forward into a stacking position to compress their finishing space. This buys time to work a hitchhiker escape by rotating the elbow across your body while turning to turtle, or to strip one of their hands from your wrist to begin systematic arm extraction."
@@ -80,7 +80,7 @@ description: "How to defend against Triangle to Armbar in BJJ. Recognition cues,
     },
     {
       "@type": "Question",
-      "name": "How does defending the triangle choke create vulnerability to the armbar transition?",
+      "name": "Triangle to Armbar: how can defending the choke open the armbar?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When defending the triangle, you naturally use your trapped arm to push against the opponent's thigh or hip to create space and relieve choking pressure. This pushing action extends your arm away from your body and exposes it for the opponent's overhook. The very movement that defends the choke isolates the arm for the armbar. Understanding this dilemma allows you to defend the triangle through posture and hip positioning rather than relying on arm-based defenses that open the secondary threat."
@@ -88,7 +88,7 @@ description: "How to defend against Triangle to Armbar in BJJ. Recognition cues,
     },
     {
       "@type": "Question",
-      "name": "What body position makes the triangle-to-armbar transition hardest for your opponent?",
+      "name": "Triangle to Armbar: what body position best shuts down their switch?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Keep your weight driving forward with your head pressing into the opponent's chest or solar plexus. Your trapped arm's elbow should be pinned tightly to your ribs with your hand gripping your own collar or lapel. Your free hand should control the opponent's far hip or bicep to prevent their pivot. Your hips should stay heavy and square to the opponent rather than allowing them to angle off. This compressed forward position eliminates the space needed for the pivot and prevents the opponent from falling back into armbar position."

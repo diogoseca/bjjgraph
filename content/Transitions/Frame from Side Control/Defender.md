@@ -56,7 +56,7 @@ description: "Master defending against the bottom player's framing attempts from
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the most effective timing to collapse a bottom player's frame attempt?",
+      "name": "Side Control top: when is the best time to collapse their frame?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The most effective moment is immediately upon insertion, within 1-2 seconds, before the bottom player reinforces the frame with a hip angle change. At the point of insertion, the frame relies primarily on muscular effort to hold position. Once the bottom player executes even a small hip escape that aligns the frame with their skeletal structure, the frame becomes load-bearing through bone rather than muscle and becomes dramatically harder to collapse. Early recognition through feeling the forearm bone contact against your body is the key skill."
@@ -64,7 +64,7 @@ description: "Master defending against the bottom player's framing attempts from
     },
     {
       "@type": "Question",
-      "name": "Their hip frame is solid and won't collapse under your pressure — best alternative response?",
+      "name": "Side Control top, their hip frame won't collapse: what's best instead?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Rather than fighting a structurally sound frame directly, swim your underhook arm past the frame and re-establish chest contact from a new angle that the frame does not address. Alternatively, use the space the frame creates to advance to mount by stepping your near leg over their hip line. A structurally locked frame with proper skeletal alignment will outlast muscular collapse attempts, so changing the engagement angle or advancing position is more energy-efficient than direct confrontation."
@@ -72,7 +72,7 @@ description: "Master defending against the bottom player's framing attempts from
     },
     {
       "@type": "Question",
-      "name": "How do you preemptively prevent the bottom player from constructing frames during consolidation?",
+      "name": "Side Control top, settling in: how do you prevent their frames?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Control both key framing tools before they can be deployed. Establish your underhook deep enough to pin or redirect their far arm, preventing it from reaching your hip for frame placement. Drive crossface pressure deep enough that their near-side arm is occupied defending their face rather than constructing elbow wedges. Maintain heavy chest-to-chest contact that eliminates the space needed for forearm insertion between bodies. The best frame defense is making frame construction physically impossible through proactive arm control and pressure maintenance."

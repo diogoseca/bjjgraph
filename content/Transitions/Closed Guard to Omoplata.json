@@ -249,7 +249,7 @@
     ],
     "flashcards": [
       {
-        "question": "What hip angle do you need before threading your leg over for the omoplata?",
+        "question": "Omoplata: what hip angle do you need before threading your leg over?",
         "answer": "Approximately 45 degrees perpendicular to opponent's torso. Your hips should be angled so that your body forms an 'L' shape with the opponent's body. This angle allows proper leg threading while maintaining arm control and base breaking capability. Without this angle, the leg cannot be effectively positioned over the shoulder.",
         "answer_line": "45° angle, form an L-shape",
         "distractors": {
@@ -260,10 +260,11 @@
           "trap": [
             "Angle hips away from arm"
           ]
-        }
+        },
+        "id": "fbfd1d79"
       },
       {
-        "question": "Why is maintaining continuous arm control critical throughout the omoplata transition?",
+        "question": "Omoplata transition: why must you keep arm control throughout?",
         "answer": "Continuous arm control prevents the opponent from withdrawing their arm before the leg position is secured, which would completely defeat the technique. The arm control also helps break their posture and prevents them from posting to maintain base. Once arm control is lost, the opponent can easily defend, escape, or even counter with guard passes. The grip serves as your anchor point for the entire transition sequence.",
         "answer_line": "Anchor grip stops arm pull",
         "distractors": {
@@ -274,7 +275,8 @@
           "trap": [
             "Release grip to switch base"
           ]
-        }
+        },
+        "id": "157bc592"
       },
       {
         "question": "They roll forward to escape your omoplata: how do you respond?",
@@ -291,7 +293,7 @@
         }
       },
       {
-        "question": "What is the primary biomechanical purpose of the figure-four leg configuration in omoplata control?",
+        "question": "Omoplata, figure-four legs: what is their main job?",
         "answer": "The figure-four leg lock traps the opponent's arm between your legs creating a wedge that prevents arm withdrawal, while simultaneously controlling their head and posture with the top leg. The bottom leg acts as a barrier against arm escape while the top leg creates downward pressure on their neck and shoulder. This configuration allows you to control both their arm and their entire upper body posture using just your leg positioning, freeing your hands for grip fighting and position adjustments.",
         "answer_line": "Traps arm, controls head/neck",
         "distractors": {
@@ -302,7 +304,8 @@
           "trap": [
             "Squeeze knees for a choke"
           ]
-        }
+        },
+        "id": "d4199d92"
       },
       {
         "question": "How do omoplata and triangle attacks combine to create a dilemma?",
@@ -319,7 +322,7 @@
         }
       },
       {
-        "question": "What are the three primary finishing options available from established omoplata control position?",
+        "question": "Omoplata control: what are your three main finishing options?",
         "answer": "The three primary options are: 1) Finishing the shoulder lock submission by sitting up and creating rotational pressure on the shoulder joint, 2) Transitioning to back control when opponent rolls forward to escape the shoulder pressure, or 3) Completing a sweep to mount or side control by controlling their hips and using their compromised base. Advanced practitioners seamlessly flow between these options based on opponent's defensive reactions, making omoplata position extremely high percentage even without the submission finish.",
         "answer_line": "Submit, back take, or sweep",
         "distractors": {
@@ -330,7 +333,8 @@
           "trap": [
             "Stand up and stack pass"
           ]
-        }
+        },
+        "id": "c895aa6c"
       },
       {
         "question": "Why is the omoplata entry especially strong from spider guard?",
@@ -361,7 +365,7 @@
         }
       },
       {
-        "question": "What grip control is most critical when initiating the omoplata transition from closed guard?",
+        "question": "Closed Guard Omoplata: what grip matters most as you start it?",
         "answer": "The overhook or sleeve grip on the attacking side arm is most critical because it prevents arm withdrawal during the leg threading phase. Without this grip, opponents simply pull their arm back as you attempt to swing your leg over. The grip should be deep with your arm wrapped over their tricep pulling their elbow toward your hip. Secondary grips on the collar or far sleeve help control posture but are less essential than the primary arm control that anchors the entire transition.",
         "answer_line": "Deep overhook on attack arm",
         "distractors": {
@@ -372,10 +376,11 @@
           "trap": [
             "Underhook their far leg"
           ]
-        }
+        },
+        "id": "53ce6289"
       },
       {
-        "question": "How do you recognize the optimal timing window for initiating the omoplata transition?",
+        "question": "Closed Guard Omoplata: when is the best time to start it?",
         "answer": "The optimal window occurs when opponent's arm is positioned across your centerline with their elbow pointing outward, combined with their posture being broken forward. Look for moments when they reach across your body to grip your collar or lapel, when they attempt to establish hand position on your hip, or when they defend a triangle attempt by hiding their arm. Their weight should be forward rather than sitting back. Initiating when they are posted back with strong posture significantly reduces success rate.",
         "answer_line": "Arm crosses center, posture broke",
         "distractors": {
@@ -386,10 +391,11 @@
           "trap": [
             "Wait until they sit up tall"
           ]
-        }
+        },
+        "id": "9faf7d1f"
       },
       {
-        "question": "What is the correct direction of hip rotation during the omoplata transition and why does it matter?",
+        "question": "Closed Guard Omoplata: which way do you rotate your hips?",
         "answer": "Your hips should rotate toward the opponent's head, not away from them. This rotation direction accomplishes three things: it increases the angle on their shoulder joint creating submission pressure, it helps break their base by pulling them off-center, and it positions your body to follow them if they attempt the forward roll escape. Rotating away from their head reduces shoulder pressure and allows them to recover posture. The rotation should continue until your chest is perpendicular to their spine with your weight pressing down on their upper back.",
         "answer_line": "Rotate hips toward their head",
         "distractors": {
@@ -400,10 +406,11 @@
           "trap": [
             "Rotate hips toward their feet"
           ]
-        }
+        },
+        "id": "0cb64866"
       },
       {
-        "question": "You can't break their posture for the omoplata: what attacks do you chain to?",
+        "question": "Omoplata, you can't break their posture: what attacks do you chain to?",
         "answer": "Against strong posture, switch to attacks that exploit their upright position. Hip bump sweep becomes highly effective because their weight is centered and slightly back. Kimura grip can be established on the same arm you were targeting for omoplata, using their posture against them. If they keep their arms tight, overhook sweep or elevator sweep attacks their base from a different angle. The key principle is recognizing when the omoplata setup conditions don't exist and flowing to attacks where their current posture is a vulnerability rather than strength.",
         "answer_line": "Hip bump sweep or kimura grip",
         "distractors": {
@@ -414,7 +421,8 @@
           "trap": [
             "Pull guard tighter, re-set"
           ]
-        }
+        },
+        "id": "3e43897d"
       }
     ],
     "safety_considerations": "The omoplata primarily attacks the shoulder joint through rotational pressure, which can cause serious injury if applied suddenly or without control. When training, apply pressure gradually and communicate clearly with your partner. Tap early when caught in omoplata as shoulder injuries can have long recovery times and may require surgery in severe cases. Practitioners should develop hip mobility gradually to avoid forcing the technique with inadequate flexibility, which leads to poor technique and potential injury to both partners. Never spike or drive the opponent's head into the mat during the transition, as this can cause neck injuries. Focus on controlled rotation and proper positioning rather than explosive force. Beginners should practice the movement patterns extensively before attempting submissions during live training.",
@@ -524,7 +532,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the earliest cue an omoplata is coming from closed guard, and your response?",
+        "question": "Omoplata from Closed Guard: what early cue and response stop it?",
         "answer": "The earliest cue is feeling the opponent establish an overhook or deep sleeve grip on one arm while simultaneously hip escaping to create angle. Your immediate response should be to withdraw the targeted arm by pulling your elbow sharply back to your hip while driving your chest upright to re-establish posture. Addressing this at the grip and angle phase prevents the entire omoplata sequence from developing. If you wait until you feel the leg swinging, you have already missed the optimal defensive window.",
         "answer_line": "Feel grip+angle, pull elbow back",
         "distractors": {
@@ -535,10 +543,11 @@
           "trap": [
             "Push opponent's head down"
           ]
-        }
+        },
+        "id": "cca4c14c"
       },
       {
-        "question": "Why is driving forward to stack more effective than pulling backward when caught in an omoplata?",
+        "question": "Omoplata, you're caught: why stack forward instead of pulling back?",
         "answer": "Pulling backward increases the rotational angle on your shoulder, which is exactly the direction the omoplata applies pressure - you are essentially helping the attacker finish the submission. Driving forward compresses the opponent flat against the mat, which prevents them from sitting up perpendicular to your spine (required for the finish), reduces the shoulder rotation angle, and pins their hips so they cannot adjust. The stack also creates a platform from which you can methodically extract your arm while maintaining heavy top pressure.",
         "answer_line": "Forward flattens, kills angle",
         "distractors": {
@@ -549,10 +558,11 @@
           "trap": [
             "Pull back to create space"
           ]
-        }
+        },
+        "id": "ead4ebf3"
       },
       {
-        "question": "Their leg is over your shoulder and they start sitting up: stack or roll forward?",
+        "question": "Omoplata, they start to sit up: how do you pick stack or forward roll?",
         "answer": "At this stage, the decision depends on how far they have rotated. If they are just beginning to sit up and their chest is not yet perpendicular to your spine, the stack is still viable - drive hard forward, pin their shoulders flat, and work to extract your arm. If they have already achieved the perpendicular chest position with their weight over your back, the stack window has closed and the forward roll becomes the better option. Roll over your trapped shoulder explosively and prepare to turn immediately to prevent them from taking your back.",
         "answer_line": "Stack if early, roll if late",
         "distractors": {
@@ -563,10 +573,11 @@
           "trap": [
             "Sit up to match their angle"
           ]
-        }
+        },
+        "id": "7179341e"
       },
       {
-        "question": "Rolling forward out of the omoplata, how do you stop them taking your back?",
+        "question": "Omoplata, rolling forward: how do you stop them taking your back?",
         "answer": "The key is rolling speed and immediate directional change upon landing. Roll explosively over the trapped shoulder toward the opponent's feet rather than straight forward. As soon as you land, immediately post your far hand on the mat and rotate your hips to face the opponent. Your first priority after the roll is getting your back off the mat and establishing a guard position facing them. If you pause on your belly or roll slowly, the attacker will follow with hooks and seatbelt grip to secure back control. The transition from roll to facing position must be one continuous motion.",
         "answer_line": "Roll fast, face them on landing",
         "distractors": {
@@ -577,10 +588,11 @@
           "trap": [
             "Roll straight forward and flat"
           ]
-        }
+        },
+        "id": "8903bbef"
       },
       {
-        "question": "What emergency grip do you use when caught in omoplata, and why is it only temporary?",
+        "question": "Caught in an Omoplata: what emergency grip do you use?",
         "answer": "Clasp your hands together in a gable grip or grab your own belt or gi pants to prevent the attacker from extending your arm behind your back. This prevents the finish by denying them the arm extension needed for shoulder rotation. However, it is only temporary because the attacker can shift to sweeping you from this position, use their hands to systematically break your grip, or transition to alternative attacks like wrist locks on your clasped hands. While gripping, you must immediately begin working a real escape - either the stack or forward roll - rather than simply holding and hoping.",
         "answer_line": "Gable grip; still must escape",
         "distractors": {
@@ -591,7 +603,8 @@
           "trap": [
             "Let go to try grip breaks"
           ]
-        }
+        },
+        "id": "f6dec0c3"
       }
     ],
     "training_progressions": [

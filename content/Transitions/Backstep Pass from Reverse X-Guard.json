@@ -560,6 +560,7 @@
         "title": "Imanari Roll to Counter Backstep from Reverse X",
         "channel": "LegLock Assassins",
         "duration": 115,
+        "start": 60,
         "vertical": false,
         "front": true
       },

@@ -155,7 +155,7 @@ description: "Defend the body lock takedown from clinch with systematic grip den
       "name": "Bump \u0026 Dig \u2013 Body Lock Takedown Defense",
       "description": "Body Lock Takedown from Clinch (Defender) film study: Bump \u0026 Dig \u2013 Body Lock Takedown Defense.",
       "thumbnailUrl": "https://i.ytimg.com/vi/zMtDSUENjIA/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/zMtDSUENjIA",
+      "embedUrl": "https://www.youtube.com/embed/zMtDSUENjIA?start=86",
       "url": "https://www.youtube.com/watch?v=zMtDSUENjIA",
       "duration": "PT304S"
     }
@@ -185,9 +185,9 @@ Defending the body lock takedown requires a layered defensive approach that addr
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=zMtDSUENjIA)
+![](https://www.youtube.com/watch?v=zMtDSUENjIA&start=86)
 
-<p class="clip-credit"><strong>Bump &amp; Dig – Body Lock Takedown Defense</strong> · 5:04 · <a href="https://www.youtube.com/watch?v=zMtDSUENjIA" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Bump &amp; Dig – Body Lock Takedown Defense</strong> · 5:04 · <a href="https://www.youtube.com/watch?v=zMtDSUENjIA&t=86s" rel="noopener">Watch on YouTube from 1:26</a></p>
 
 </div>
 

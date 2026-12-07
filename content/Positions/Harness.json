@@ -942,7 +942,7 @@
   },
   "flashcards_position": [
     {
-      "question": "What specifically defines the harness and distinguishes it from other back-control configurations?",
+      "question": "Harness: what grip setup sets it apart from other back control?",
       "answer": "The harness is defined by its grip structure rather than by hook placement: one arm passes over the shoulder toward the neck while the other threads under the opposite armpit, and the hands clasp together at the chest or sternum. This over-under connection at the centerline is the fixed feature, which is why the position is also called the seat belt. Because it depends on the arm frame and not on gi material or a specific leg configuration, the same control translates seamlessly across gi, no-gi, MMA, and standing. Hooks, body triangle, or a fully flat back-mount are variations layered on top of this grip, not part of its definition.",
       "answer_line": "Over/under arms clasped at chest",
       "distractors": {
@@ -953,10 +953,11 @@
         "trap": [
           "Chest pressure alone, no grip"
         ]
-      }
+      },
+      "id": "1e4801ec"
     },
     {
-      "question": "Why is the seat belt grip considered more valuable than both hooks combined in this position?",
+      "question": "Harness, forced to choose: how do you rank the seatbelt and hooks?",
       "answer": "The seat belt is the primary upper-body connection that keeps chest and back joined and controls the defender's posture and centerline, whereas hooks only manage the lower body and hip movement. A player with the grip but no hooks still owns the back and the choke threat, but a player with both hooks and no grip has lost the mechanism that traps the shoulders and neck. This is why the control hierarchy places grip first: when forced to choose, both players understand that one hook is sacrificed before the seat belt is released. The grip is the anchor around which every attack and every escape is organized.",
       "answer_line": "Grip anchors control, sacrifice hook",
       "distractors": {
@@ -967,7 +968,8 @@
         "trap": [
           "Release grip to save both hooks"
         ]
-      }
+      },
+      "id": "f7d9b8d3"
     },
     {
       "question": "How does chest-to-back connection and weight distribution sustain the harness for both players?",

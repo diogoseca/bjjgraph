@@ -170,6 +170,27 @@ description: "How to execute Open Guard to Deep Half in BJJ. Attacking perspecti
 
 
 
+<!-- Schema Markup - VideoObject (curated film-study clips) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "Open Guard to Deep Half (Attacker) \u2014 Film Study",
+  "itemListElement": [
+    {
+      "@type": "VideoObject",
+      "position": 1,
+      "name": "Deep Half-Guard Sweep From Open Guard Knee Cut Attempt",
+      "description": "Open Guard to Deep Half (Attacker) film study: Deep Half-Guard Sweep From Open Guard Knee Cut Attempt.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/fwDc07B1UTQ/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/fwDc07B1UTQ?start=57",
+      "url": "https://www.youtube.com/watch?v=fwDc07B1UTQ",
+      "duration": "PT142S"
+    }
+  ]
+}
+</script>
+
 
 
 <main class="content-wrapper" style="display: flex; flex-direction: column;">
@@ -184,6 +205,24 @@ This transition emphasizes proper hip movement, head positioning, and timing to 
 
 </section>
 
+
+<section id="film-study" class="content-section">
+
+## Film Study
+
+<p class="section-subtitle">Watch Open Guard to Deep Half (Attacker) in action — curated instructionals</p>
+
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=fwDc07B1UTQ&start=57)
+
+<p class="clip-credit"><strong>Deep Half-Guard Sweep From Open Guard Knee Cut Attempt</strong> · 2:22 · <a href="https://www.youtube.com/watch?v=fwDc07B1UTQ&t=57s" rel="noopener">Watch on YouTube from 0:57</a></p>
+
+</div>
+
+
+</section>
 
 
 <section id="key-principles" class="content-section">

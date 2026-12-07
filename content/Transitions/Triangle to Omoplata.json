@@ -418,6 +418,7 @@
         "title": "Finishing the triangle or transitioning to the omplata",
         "channel": "Inverted Gear",
         "duration": 155,
+        "start": 70,
         "vertical": false,
         "front": true
       }

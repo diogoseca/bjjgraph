@@ -185,7 +185,7 @@
     ],
     "flashcards": [
       {
-        "question": "John Wayne Sweep (bottom): What must your half-guard leg connection leave available?",
+        "question": "John Wayne Sweep: what must your half guard legs leave available?",
         "answer": "Contain one opposing leg while keeping your own knee free to act as a lever.",
         "answer_line": "A knee free to lever their hip",
         "distractors": {
@@ -196,10 +196,11 @@
           "trap": [
             "Knee at your chest below their hip"
           ]
-        }
+        },
+        "id": "3a940b98"
       },
       {
-        "question": "John Wayne Sweep (bottom): Against a whizzer, where should the underhooking elbow stay?",
+        "question": "John Wayne Sweep, they whizzer: where does your underhook elbow stay?",
         "answer": "Williams keeps the underhooking elbow outside the hip to preserve leverage and reduce Darce exposure.",
         "answer_line": "Outside your hip line",
         "distractors": {
@@ -210,10 +211,11 @@
           "trap": [
             "Tucked inside your near hip"
           ]
-        }
+        },
+        "id": "1af918dc"
       },
       {
-        "question": "John Wayne Sweep (bottom): Where does the shallow lower-leg anchor sit?",
+        "question": "John Wayne Sweep: where does your shallow lower-leg anchor sit?",
         "answer": "Place a shallow foot connection over the ankle or shin rather than locking the knee into a deep hook.",
         "answer_line": "Foot just over their ankle or shin",
         "distractors": {
@@ -224,7 +226,8 @@
           "trap": [
             "Past toes without ankle/shin contact"
           ]
-        }
+        },
+        "id": "2f7212cb"
       },
       {
         "question": "John Wayne Sweep (bottom): Where does the levering knee act?",
@@ -255,7 +258,7 @@
         }
       },
       {
-        "question": "John Wayne Sweep (bottom): Where does Williams settle immediately after the sweep?",
+        "question": "John Wayne Sweep: where do you settle right after the sweep?",
         "answer": "Establish top half guard before attempting to free the remaining leg or advance to mount.",
         "answer_line": "On top in half guard",
         "distractors": {
@@ -266,10 +269,11 @@
           "trap": [
             "Still in bottom half guard"
           ]
-        }
+        },
+        "id": "f2bbb0ed"
       },
       {
-        "question": "John Wayne Sweep (bottom): What guard supplies the demonstrated starting position?",
+        "question": "John Wayne Sweep: what guard and controls do you start from?",
         "answer": "The bottom player has half guard around one leg, with a usable underhook/whizzer relationship and a lower-leg anchor.",
         "answer_line": "Half guard, underhook, shallow hook",
         "distractors": {
@@ -280,10 +284,11 @@
           "trap": [
             "Half guard, knee buried in deep hook"
           ]
-        }
+        },
+        "id": "db330779"
       },
       {
-        "question": "John Wayne Sweep (bottom): Why avoid a deep lower-leg hook in this version?",
+        "question": "John Wayne Sweep: why avoid a deep hook with your lower leg?",
         "answer": "A shallow ankle/shin connection leaves the knee free to rise into the opponent's hip.",
         "answer_line": "It traps knee and removes hip lever",
         "distractors": {
@@ -294,10 +299,11 @@
           "trap": [
             "Lower-leg hook replaces hip contact"
           ]
-        }
+        },
+        "id": "e6231647"
       },
       {
-        "question": "John Wayne Sweep (bottom): The knee becomes fixed during the turn. What should change?",
+        "question": "John Wayne Sweep, the knee gets stuck mid-turn: what should change?",
         "answer": "Move through available space with a stable base. Stop and release any trapped neck, shoulder or knee before changing direction; do not force a roll or stack to preserve the route.",
         "answer_line": "Stop turning and release leg clamp",
         "distractors": {
@@ -308,10 +314,11 @@
           "trap": [
             "Pull foot free with knee still fixed"
           ]
-        }
+        },
+        "id": "8e9c0509"
       },
       {
-        "question": "John Wayne Sweep (bottom): What follows stabilization in top half guard?",
+        "question": "John Wayne Sweep, stable in top half guard: what comes next?",
         "answer": "The near-side underhook and shoulder connection can support a later pass, but the reversal itself ends in half guard.",
         "answer_line": "Separately clear the remaining leg",
         "distractors": {
@@ -322,7 +329,8 @@
           "trap": [
             "Assume chest pressure removes hook"
           ]
-        }
+        },
+        "id": "3127c6e2"
       }
     ],
     "safety_considerations": "Move through available space with a stable base. Stop and release any trapped neck, shoulder or knee before changing direction; do not force a roll or stack to preserve the route.",
@@ -415,7 +423,7 @@
     ],
     "flashcards": [
       {
-        "question": "John Wayne Sweep (top): Which lower-body pairing signals the knee lever?",
+        "question": "John Wayne Sweep, top: what lower-body pairing signals the knee lever?",
         "answer": "A shallow lower-leg anchor with the opposing knee entering your hip signals the sweep.",
         "answer_line": "Shallow ankle hook, knee at your hip",
         "distractors": {
@@ -426,10 +434,11 @@
           "trap": [
             "Knee on hip, lower leg fully free"
           ]
-        }
+        },
+        "id": "6eb6538f"
       },
       {
-        "question": "John Wayne Sweep (top): What support matters before the sweep controls your posts?",
+        "question": "John Wayne Sweep, top: what support counts before your posts are tied?",
         "answer": "Keep a hand or foot able to support the tipping direction before the upper body is captured.",
         "answer_line": "Hand or foot supporting tipping side",
         "distractors": {
@@ -440,10 +449,11 @@
           "trap": [
             "Hand posted opposite the tip"
           ]
-        }
+        },
+        "id": "de657d0e"
       },
       {
-        "question": "John Wayne Sweep (top): What upper-body connection should you deny early?",
+        "question": "John Wayne Sweep, top: what upper-body link should you deny early?",
         "answer": "Avoid letting the bottom player connect their upper body directly under your base.",
         "answer_line": "Underhook joins torso under base",
         "distractors": {
@@ -454,10 +464,11 @@
           "trap": [
             "Wrist on ankle, shoulder outside hip"
           ]
-        }
+        },
+        "id": "6a80d1f9"
       },
       {
-        "question": "John Wayne Sweep (top): When is removing the ankle anchor most appropriate?",
+        "question": "John Wayne Sweep, top: when is it best to remove the ankle anchor?",
         "answer": "Address the shallow foot anchor while the knee and hip can still move safely.",
         "answer_line": "Before knee and hip are fixed",
         "distractors": {
@@ -468,10 +479,11 @@
           "trap": [
             "After opponent settles on top"
           ]
-        }
+        },
+        "id": "4354bb23"
       },
       {
-        "question": "John Wayne Sweep (top): Your base is already lost. How should you follow the reversal?",
+        "question": "John Wayne Sweep, top, base lost: how do you go with the reversal?",
         "answer": "Do not post a locked arm or twist a trapped knee to resist a completed reversal.",
         "answer_line": "Accept fall, rebuild landing frames",
         "distractors": {
@@ -482,7 +494,8 @@
           "trap": [
             "Turn trapped knee to stay chest-down"
           ]
-        }
+        },
+        "id": "a0130ad9"
       }
     ],
     "training_progressions": [

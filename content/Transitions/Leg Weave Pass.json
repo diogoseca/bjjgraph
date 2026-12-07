@@ -443,7 +443,7 @@
     ],
     "flashcards": [
       {
-        "question": "Leg Weave Pass (bottom): What is the control you must recognize between your legs?",
+        "question": "Leg Weave Pass bottom: what control must you spot between your legs?",
         "answer": "The passer's arm connecting your legs is the relevant control, not a leg threaded across your hip.",
         "answer_line": "Passer's woven arm links your knees",
         "distractors": {
@@ -454,7 +454,8 @@
           "trap": [
             "Arm outside knees, not between them"
           ]
-        }
+        },
+        "id": "89f4e77b"
       },
       {
         "question": "Leg Weave Pass (bottom): What helps the knee shield resist folding?",
@@ -471,7 +472,7 @@
         }
       },
       {
-        "question": "Leg Weave Pass (bottom): When the connection is still loose, how do you recover guard space?",
+        "question": "Leg Weave Pass bottom, still loose: how do you recover guard space?",
         "answer": "Move the hips and pummel the knee back between the bodies while the weave is still loose.",
         "answer_line": "Frame, shrimp and bring knee inside",
         "distractors": {
@@ -482,10 +483,11 @@
           "trap": [
             "Lift shield with hips still pinned"
           ]
-        }
+        },
+        "id": "bcf050cf"
       },
       {
-        "question": "Leg Weave Pass (bottom): What upper-body change makes the leg control harder to escape?",
+        "question": "Leg Weave Pass bottom: what upper-body change makes escape harder?",
         "answer": "Prevent the passer from flattening your shoulders while controlling the legs.",
         "answer_line": "Shoulders flattened under the passer",
         "distractors": {
@@ -496,10 +498,11 @@
           "trap": [
             "Hips shift as frame holds distance"
           ]
-        }
+        },
+        "id": "7df46c43"
       },
       {
-        "question": "Leg Weave Pass (bottom): If an underhook opens a sit-up, what must stay connected?",
+        "question": "Leg Weave Pass bottom, underhook sit-up: what must stay connected?",
         "answer": "Use the available underhook while the shoulder is free, keeping a stable facing base against an overhook response.",
         "answer_line": "Underhook arm and hip face passer",
         "distractors": {
@@ -510,7 +513,8 @@
           "trap": [
             "Elbow above shoulder, hips move away"
           ]
-        }
+        },
+        "id": "6d4ca8f1"
       }
     ],
     "training_progressions": [

@@ -74,7 +74,7 @@ description: "How to execute Kimura from Side Control in BJJ. Attacking perspect
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the minimum application time for finishing the Kimura from side control in training?",
+      "name": "Side Control Kimura in training: what is the minimum finishing time?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "3-5 seconds minimum from position establishment to submission pressure. The shoulder joint is extremely vulnerable to injury from sudden or explosive movements. Progressive, slow application allows the training partner adequate time to recognize the submission, process the danger, and tap before injury occurs. Competition speed should never be used during training applications."
@@ -82,7 +82,7 @@ description: "How to execute Kimura from Side Control in BJJ. Attacking perspect
     },
     {
       "@type": "Question",
-      "name": "In the side control Kimura, why must your knee control their near hip before you finish?",
+      "name": "Side Control Kimura: why control their near hip with your knee first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Controlling the near hip prevents the opponent from turning into you, which is their primary and most effective escape from the submission. If they can rotate their body toward you, they reduce the rotational pressure on their shoulder and can escape the lock entirely. The knee post blocks this movement and maintains your superior angle for finishing. Without hip control, the submission is easily defended and you may lose position."
@@ -90,7 +90,7 @@ description: "How to execute Kimura from Side Control in BJJ. Attacking perspect
     },
     {
       "@type": "Question",
-      "name": "Which two elements of shoulder pressure finish the Kimura, and why are both needed?",
+      "name": "Kimura finish: what two movements create the shoulder pressure?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The two components are elevation (lifting the elbow away from the mat) and rotation (turning their hand toward their back behind their body). Elevation alone or rotation alone will not create sufficient pressure to finish the submission against a resisting opponent. The combination creates simultaneous stress on multiple planes of shoulder movement, targeting both rotational and elevational limits of the joint. Together they create an inescapable mechanical disadvantage for the defender."
@@ -98,7 +98,7 @@ description: "How to execute Kimura from Side Control in BJJ. Attacking perspect
     },
     {
       "@type": "Question",
-      "name": "During a Kimura, your partner's free hand can't reach to tap. What do you do immediately?",
+      "name": "Kimura, partner's free hand can't reach to tap: what do you do now?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Stop the submission immediately and release all pressure. If their free hand is trapped or inaccessible, they cannot signal tap through normal means, which creates a dangerous situation. You must be aware of their ability to tap throughout the entire submission sequence. Always ensure your partner has at least one hand free to tap, and watch for alternative tap signals like verbal taps or foot taps if hand access is compromised."
@@ -106,7 +106,7 @@ description: "How to execute Kimura from Side Control in BJJ. Attacking perspect
     },
     {
       "@type": "Question",
-      "name": "Finishing a side control Kimura, they grip their own belt or pants. How do you respond?",
+      "name": "Side Control Kimura, they grip their belt or pants: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Use head and shoulder pressure to drive their elbow away from their body while using your near hand to pry or break their defensive grip. If the grip is very strong, maintain control and wait for grip fatigue while applying chest pressure to prevent hip escape. Alternatively, you can transition to alternative submissions like the Americana which works well when they're holding their own gi, or use the control time to advance position. Never force the grip break explosively as this can injure fingers or wrists."
@@ -114,7 +114,7 @@ description: "How to execute Kimura from Side Control in BJJ. Attacking perspect
     },
     {
       "@type": "Question",
-      "name": "What is the correct figure-four grip structure for maximum leverage in the Kimura?",
+      "name": "Kimura: how do you build the figure-four for the most leverage?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Your near hand grips the opponent's wrist with your palm on their wrist bones. Your far arm threads over their arm and grips your own near wrist with four fingers, creating a bracket structure. Your forearm should be perpendicular to their forearm. Both elbows must stay tight together and close to their body - this is critical for maintaining leverage and preventing them from straightening their arm. The grip should feel like a solid frame with no gaps in the structure."

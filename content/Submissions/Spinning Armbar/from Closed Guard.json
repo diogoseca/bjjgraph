@@ -702,12 +702,21 @@
     ],
     "clips": [
       {
+        "id": "NHAKwREKvjQ",
+        "title": "How to Defend the Spinning Armbar | BJJ Submission Defense",
+        "channel": "O2 BJJ",
+        "duration": 366,
+        "vertical": false,
+        "start": 15,
+        "front": true,
+        "verified": "2026-11-29"
+      },
+      {
         "id": "kNdKfUdgO4I",
         "title": "THIS is my favorite armbar escape! #jiujitsu #jiujitsutips",
         "channel": "Matt Arroyo Jiu Jitsu ",
         "duration": 92,
-        "vertical": false,
-        "front": true
+        "vertical": true
       },
       {
         "id": "_ntIcP_zf4s",

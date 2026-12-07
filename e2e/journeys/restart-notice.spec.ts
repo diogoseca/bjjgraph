@@ -28,9 +28,13 @@ import { journey } from "../dsl"
  *     article's computed visibility is hidden and no sampled point of its box is the article's. A wheel (1440) or a swipe (390)
  *     where the article was does not pause the clock: the new roll starts on time. The reader comes back with the new roll, at the
  *     scroll position it had when the round ended.
- *  2. A node pressed while the verdict is up, and while the countdown is up: the press stages it and it is framed CLOSE (its drawn
- *     radius at least doubles, its centre on the screen, still so 4 s later); the verdict and the countdown line are gone; the
- *     reader is back where it was.
+ *  2. A node pressed while the verdict is up, and while the countdown is up, LEAVES the round for the bare map (ESC2, v1.359.0:
+ *     the owner's "if I click the graph, it exits it with no trace", the orchestrator's ruling a): nothing is selected, the
+ *     verdict and the countdown line are gone, the article is put away, and no roll starts (free roam holds, 4 s later). The
+ *     way back is a SECOND press, on a place on the bare map: it stages it framed CLOSE (its drawn radius at least doubles, its
+ *     centre on the screen, still so 4 s later) with its article, and no roll restarts behind it. Until v1.359.0 the first press
+ *     staged the node (the end screen's one-press path, retired by the ruling and named in its PR); its "the reader is back
+ *     where it was" went with it, since the page it measured is now closed by that press.
  *  3. A background tap while the verdict is up (free roam): the verdict and the countdown line are gone with the round.
  *  4. Reduced motion (no breath out to hand the board to): the board comes back when the new roll starts, and its "Restarting the
  *     roll" is over it, never under (the notice's z 7 in the wrap).
@@ -276,10 +280,9 @@ for (const v of VIEWS) test.describe(v.name, () => {
   })
 
   for (const [ms, phase] of [[700, "the verdict"], [4300, "the countdown"]] as const) {
-    test(`a node pressed while ${phase} is up is framed close, and the round's end is over`, async ({ page }) => {
+    test(`a node pressed while ${phase} is up leaves the round for the bare map, and a second press on a place stages it framed close`, async ({ page }) => {
       const j = journey(page)
       await landed(page, j)
-      const before = await articleOf(page)
       const t0 = await endRound(page)
       await at(j, page, t0, ms)
       const s0 = await state(page)
@@ -289,16 +292,26 @@ for (const v of VIEWS) test.describe(v.name, () => {
       if (v.touch) await page.touchscreen.tap(hit.x, hit.y); else await page.mouse.click(hit.x, hit.y)
       await j.advance(3000); await page.evaluate(() => document.body.getBoundingClientRect().top)
       const f1 = await framed(page, hit.idx), s1 = await state(page)
-      expect(f1.focus, `the press staged ${hit.t}`).toBe(hit.idx)
-      expect(f1.r, `${hit.t} is framed close: its drawn radius ${f1.r.toFixed(1)} px against ${hit.r.toFixed(1)} px at the press`).toBeGreaterThan(hit.r * 2)
-      expect(f1.x > 0 && f1.x < f1.W && f1.y > 0 && f1.y < f1.H, `${hit.t}'s centre is on the screen (${f1.x.toFixed(0)}, ${f1.y.toFixed(0)})`).toBe(true)
+      expect(await page.evaluate(() => !!(window as W).__neural._roam), `the press on ${hit.t} left the round (free roam)`).toBe(true)
+      expect(f1.focus, "nothing is selected").toBe(-1)
       expect(s1.verdict, "the verdict is gone").toBe(false)
       expect(s1.countdown, "no countdown line: no roll is coming").toBe(false)
-      await expect.poll(async () => { await j.advance(50); return (await articleOf(page)).vis }, { message: "the reader is given back" }).toBe("visible")
-      expect((await articleOf(page)).scroll, "the reader is where it was").toBe(before.scroll)
+      expect((await articleOf(page)).owned, "the article is put away: no point of its box is its own").toBe(0)
       await j.advance(4000)
-      const f2 = await framed(page, hit.idx)
-      expect(f2.r, `${hit.t} stays framed close (${f2.r.toFixed(1)} px)`).toBeGreaterThan(f1.r * 0.8)
+      expect((await state(page)).rolls, "free roam holds: no roll restarts").toBe(s0.rolls)
+      // the way back: a second press, on a place on the bare map
+      const hit2 = await nearOrb(page)
+      expect(hit2.idx, `a pressable position orb on the bare map (${hit2.offered} on screen)`).toBeGreaterThanOrEqual(0)
+      if (v.touch) await page.touchscreen.tap(hit2.x, hit2.y); else await page.mouse.click(hit2.x, hit2.y)
+      await j.advance(3000); await page.evaluate(() => document.body.getBoundingClientRect().top)
+      const f2 = await framed(page, hit2.idx)
+      expect(f2.focus, `the second press staged ${hit2.t}`).toBe(hit2.idx)
+      expect(f2.r, `${hit2.t} is framed close: its drawn radius ${f2.r.toFixed(1)} px against ${hit2.r.toFixed(1)} px at the press`).toBeGreaterThan(hit2.r * 2)
+      expect(f2.x > 0 && f2.x < f2.W && f2.y > 0 && f2.y < f2.H, `${hit2.t}'s centre is on the screen (${f2.x.toFixed(0)}, ${f2.y.toFixed(0)})`).toBe(true)
+      await expect.poll(async () => { await j.advance(50); return (await articleOf(page)).vis }, { message: "its article is shown" }).toBe("visible")
+      await j.advance(4000)
+      const f3 = await framed(page, hit2.idx)
+      expect(f3.r, `${hit2.t} stays framed close (${f3.r.toFixed(1)} px)`).toBeGreaterThan(f2.r * 0.8)
       expect((await state(page)).rolls, "no roll restarted behind the staged board").toBe(s0.rolls)
     })
   }
@@ -383,6 +396,87 @@ for (const v of VIEWS) test.describe(v.name + ", the clock held during the round
     expect((await noticeOnTop(page)).under, "the verdict's points are its own").toEqual([])
     await expect.poll(async () => { await j.advance(500); const s = await state(page); return s.landed && s.rolls >= 2 }, { timeout: 30000, message: "the new roll lands" }).toBe(true)
     await expect.poll(async () => { await j.advance(200); return (await articleOf(page)).vis }, { message: "the article is back with the new roll" }).toBe("visible")
+  })
+
+  // ESC2: claim 2's staging in one press, where it stays. With the drawer open the roll is held under a page, so a press on the
+  // map beside it is not a press in a roll: it stages the place (`stageRollAt`), and `clearTimers` ends the round's end there
+  // (its framing, its verdict, its countdown line). The map's own presses now close instead (`_bareMap`), so this is the test
+  // that keeps M2 (all three of `clearTimers`' end-screen lines) red.
+  test("with the drawer open while the verdict is up, a press on a place beside it stages it framed close: the verdict and the countdown line gone", async ({ page }) => {
+    test.skip(v.touch, "at 390 the drawer owns the screen: a press on the strip beside it closes the drawer and does nothing else (SIDE-R2 P1)")
+    const j = journey(page)
+    await landed(page, j)
+    const t0 = await endRound(page)
+    await at(j, page, t0, 700)
+    await press(page, j, ".ng-logo", "open the drawer")
+    await j.advance(300); await page.evaluate(() => document.body.getBoundingClientRect().top)
+    const s0 = await state(page)
+    expect({ verdict: s0.verdict, paused: s0.paused }, "the verdict is up, the clock held by the drawer").toEqual({ verdict: true, paused: true })
+    const hit = await nearOrb(page)
+    expect(hit.idx, `a pressable position orb beside the drawer (${hit.offered} on screen)`).toBeGreaterThanOrEqual(0)
+    await page.mouse.click(hit.x, hit.y)
+    await j.advance(3000); await page.evaluate(() => document.body.getBoundingClientRect().top)
+    const f = await framed(page, hit.idx), s = await state(page)
+    expect(f.focus, `the press staged ${hit.t}`).toBe(hit.idx)
+    expect(s.verdict, "the verdict is gone").toBe(false)
+    expect(s.countdown, "no countdown line").toBe(false)
+    expect(f.r, `${hit.t} is framed close: its drawn radius ${f.r.toFixed(1)} px against ${hit.r.toFixed(1)} px at the press`).toBeGreaterThan(hit.r * 2)
+  })
+
+  // ESC2-R3 (the reader of PR #508's R2-2): the test above presses at the verdict, before the countdown line exists, so M2c
+  // (`clearTimers`' line for it) stayed green there. This one presses beside the open drawer with "New roll in N…" up. On this
+  // road (`stageRollAt` -> `rollFromPosition`) no reference teardown runs, so `clearTimers`' end-screen lines are the only
+  // writers that end the round's end: M2c is red here.
+  test("with the drawer open while the countdown is up, a press on a place beside it stages it: the countdown line and the verdict gone", async ({ page }) => {
+    test.skip(v.touch, "at 390 the drawer owns the screen: a press on the strip beside it closes the drawer and does nothing else (SIDE-R2 P1)")
+    const j = journey(page)
+    await landed(page, j)
+    const t0 = await endRound(page)
+    await at(j, page, t0, 5000)
+    expect((await state(page)).countdown, "premise: the countdown line is up").toBe(true)
+    await press(page, j, ".ng-logo", "open the drawer")
+    await j.advance(300); await page.evaluate(() => document.body.getBoundingClientRect().top)
+    const s0 = await state(page)
+    expect({ countdown: s0.countdown, verdict: s0.verdict, paused: s0.paused }, "premise: the line and the verdict up, the clock held by the drawer")
+      .toEqual({ countdown: true, verdict: true, paused: true })
+    const hit = await nearOrb(page)
+    expect(hit.idx, `a pressable position orb beside the drawer (${hit.offered} on screen)`).toBeGreaterThanOrEqual(0)
+    await page.mouse.click(hit.x, hit.y)
+    await j.advance(3000); await page.evaluate(() => document.body.getBoundingClientRect().top)
+    const f = await framed(page, hit.idx), s = await state(page), endZoom = await page.evaluate(() => !!(window as W).__neural.endZoom)
+    expect(f.focus, `the press staged ${hit.t}`).toBe(hit.idx)
+    expect(s.countdown, "no countdown line").toBe(false)
+    expect(s.verdict, "the verdict is gone").toBe(false)
+    expect(endZoom, "the round's end framing is over").toBe(false)
+  })
+
+  // ESC2-R2 (the reader of PR #508, F5): staging from the DRAWER's search while "New roll in N…" is up, a road that never
+  // meets the close (`_closePage`). It has its own writers (a probe traced the calls): the reference teardown runs first
+  // (`_leaveRollForReference`: `hideCenter`, `endZoom = false`, `setEvent("", "", "muted")`), then `clearTimers`' end-screen
+  // lines, then the staging. So M2 and M2a-c are green here (named at the foot), and M2cx (the countdown line dropped from
+  // both) is red: what this pins is the road's outcome, whichever of its writers does it.
+  test("with the drawer's search open while the countdown is up, a place picked there stages it: the countdown line and the verdict gone, no new roll", async ({ page }) => {
+    const j = journey(page)
+    await landed(page, j)
+    const t0 = await endRound(page)
+    await at(j, page, t0, 5000)
+    expect((await state(page)).countdown, "premise: the countdown line is up").toBe(true)
+    await press(page, j, ".ng-search", "the search icon")
+    await expect(page.locator(".ng-explorer-search input"), "premise: the drawer's search, focused").toBeFocused()
+    await page.keyboard.type("side control")
+    await expect(page.locator(".ng-learning-list"), "premise: its results").toContainText(/\d+ results?/)
+    const s0 = await state(page)
+    expect({ countdown: s0.countdown, paused: s0.paused }, "premise: the line still up, the clock held by the drawer").toEqual({ countdown: true, paused: true })
+    const rolls0 = s0.rolls
+    await press(page, j, 'div:has(> [data-search-row="Positions/Side-Control"]) [data-seat-press="top"]', "Side Control's Top in the search")
+    await j.advance(3000); await page.evaluate(() => document.body.getBoundingClientRect().top)
+    const s = await state(page), here = await page.evaluate(() => { const a = (window as W).__neural; return { t: a.nodes[a.currentPos]?.t || "", endZoom: !!a.endZoom } })
+    expect(here.t, "the pick staged Side Control").toMatch(/Side Control/)
+    expect(s.countdown, "no countdown line").toBe(false)
+    expect(s.verdict, "the verdict is gone").toBe(false)
+    expect(here.endZoom, "the round's end framing is over").toBe(false)
+    await j.advance(8000)
+    expect((await state(page)).rolls, "no new roll comes: the restart went with the round's end").toBe(rolls0)
   })
 
   test("a round ended with the clock held (the seam, on a board staged by a URL): the article stays, the verdict above it in the map's band", async ({ page }) => {
@@ -508,3 +602,25 @@ for (const vp of [{ width: 390, height: 631 }, { width: 390, height: 844 }, { wi
 //       the "an opening" tests (a heading line over the article's text) and at reduced motion
 //  NON-KILL, named: M3j, no dock at `_endBoard`: the per-frame dock in `updateCamera` docks the verdict on the next frame, so
 //  removing the one-off call changes nothing a frame can show (a redundant line, kept so the verdict is placed before a frame).
+// ESC2 (v1.359.0, the ruling: during a roll a press on any node leaves it, as on the bare map). Claim 2's presses now close
+// (`_closePage`, then `_bareMap`, which hides the centre and the announcer and ends the zoom itself), so M2a-c no longer kill
+// there: M2 (all three at once) ran green through this whole file. Re-proved, each rebuilt and run as above:
+//  M2   red at "with the drawer open while the verdict is up…" (1440), the staging path that still runs through `clearTimers`:
+//       the framing, 2.9 px against 5.3 at the press
+//  K9M2 `_bareMap`'s centre line dropped with M2: red at all six claim-2 tests ("the verdict is gone")
+//  NON-KILL, named: M2b and M2c alone. On the close path `_bareMap` repeats them (esc-leaves-roll.spec.ts: K9 and K3 kill
+//  those); on the drawer's staging path the verdict and the line were gone under M2 too (the staged roll hides the verdict
+//  itself, `rollFromPosition`).
+// ESC2-R2 (F5), the drawer's search with the countdown up ("with the drawer's search open while the countdown is up…"):
+//  M2, M2a, M2b, M2c: green at both sizes. NON-KILL, named, each: that road runs the reference teardown before the staging
+//  (`_leaveRollForReference`: `hideCenter`, `endZoom = false`, `setEvent("", "", "muted")`), so `clearTimers`' end-screen
+//  lines are a second writer there
+//  M2cx `clearTimers`' countdown line AND the teardown's `setEvent` dropped: red at both ("no countdown line")
+// ESC2-R3 (the reader's R2-2), the drawer open with "New roll in N…" up and a place pressed beside it ("with the drawer open
+// while the countdown is up…", 1440): on this road no reference teardown runs, so `clearTimers`' end-screen lines are the
+// writers the test meets first:
+//  M2   red ("no countdown line")
+//  M2a  red ("the round's end framing is over": endZoom stays)
+//  M2c  red ("no countdown line"): the kill the verdict-time test above could not make
+//  M2b  green, NON-KILL, named: `rollFromPosition` hides the centre itself (`hideCenter()` before it holds the clock), a
+//       second writer of the verdict on every staging road

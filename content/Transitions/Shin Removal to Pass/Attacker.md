@@ -76,7 +76,7 @@ description: "How to execute Shin Removal to Pass in BJJ. Attacking perspective 
     },
     {
       "@type": "Question",
-      "name": "Why does pulling straight backward fail as an escape from gogoplata?",
+      "name": "Gogoplata: why does pulling straight back fail as an escape?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The foot-behind-head configuration creates a closed loop system. Pulling backward actually tightens the choke because the shin is locked in place by the foot behind your head. You must address the foot position first or change angles laterally to break the mechanical structure."

@@ -445,12 +445,14 @@
     ],
     "clips": [
       {
-        "id": "tc-XXMg7v48",
-        "title": "The Mounted Arm Triangle",
-        "channel": "TeachMeGrappling Coach Brian",
-        "duration": 145,
+        "id": "A1yTocyGrxw",
+        "title": "Mounted Arm Triangle: The Highest Percentage Finish",
+        "channel": "O2 BJJ",
+        "duration": 517,
         "vertical": false,
-        "front": true
+        "start": 6,
+        "front": true,
+        "verified": "2026-12-02"
       },
       {
         "id": "wrZCRBlAB3Y",
@@ -660,7 +662,6 @@
         "channel": "Adam Urbanski MMA",
         "duration": 88,
         "vertical": false,
-        "front": true,
         "verified": "2026-11-04"
       },
       {

@@ -141,7 +141,7 @@ description: "Recognize the D'Arce thread and protect the head-and-arm connectio
       "name": "Darce Choke Defense : Counter Sweep From Half Guard And Bottom Of Side",
       "description": "Darce Choke from Side Control (Defender) film study: Darce Choke Defense : Counter Sweep From Half Guard And Bottom Of Side.",
       "thumbnailUrl": "https://i.ytimg.com/vi/MpBR8-9F28s/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/MpBR8-9F28s?start=42",
+      "embedUrl": "https://www.youtube.com/embed/MpBR8-9F28s?start=112",
       "url": "https://www.youtube.com/watch?v=MpBR8-9F28s",
       "duration": "PT195S"
     },
@@ -182,9 +182,9 @@ Respond as the arm threads under your armpit toward the neck. Keep room around t
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=MpBR8-9F28s&start=42)
+![](https://www.youtube.com/watch?v=MpBR8-9F28s&start=112)
 
-<p class="clip-credit"><strong>Darce Choke Defense : Counter Sweep From Half Guard And Bottom Of Side</strong> · 3:15 · <a href="https://www.youtube.com/watch?v=MpBR8-9F28s&t=42s" rel="noopener">Watch on YouTube from 0:42</a></p>
+<p class="clip-credit"><strong>Darce Choke Defense : Counter Sweep From Half Guard And Bottom Of Side</strong> · 3:15 · <a href="https://www.youtube.com/watch?v=MpBR8-9F28s&t=112s" rel="noopener">Watch on YouTube from 1:52</a></p>
 
 </div>
 

@@ -56,7 +56,7 @@ description: "Learn to prevent underhook recovery when maintaining flattened hal
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest cue that they are attempting underhook recovery from flattened half guard?",
+      "name": "Flattened Half Guard top: what first signals their underhook recovery?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is small, incremental hip escape movements rather than explosive bridges. These controlled hip movements indicate the bottom player is executing a systematic recovery sequence rather than panicking. The second cue is their near-side arm beginning to create a frame on your hip or shoulder, which is the precursor to the underhook threading attempt. Recognizing these early indicators allows you to increase pressure before significant space is created."
@@ -64,7 +64,7 @@ description: "Learn to prevent underhook recovery when maintaining flattened hal
     },
     {
       "@type": "Question",
-      "name": "You feel them framing on your hip from top flattened half: how do you adjust your crossface?",
+      "name": "Flattened Half Guard, they frame your hip: how do you crossface now?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Drive your crossface deeper and increase the angle of pressure to turn their head further away from the action. Simultaneously shift your chest pressure to follow their hip escape direction, closing the space they are creating. The crossface adjustment should be proactive and aggressive rather than simply maintaining the existing level of control. Your goal is to make their frame ineffective by driving through it with your shoulder weight."
@@ -72,7 +72,7 @@ description: "Learn to prevent underhook recovery when maintaining flattened hal
     },
     {
       "@type": "Question",
-      "name": "When is the best moment to finish the pass during their underhook recovery attempt?",
+      "name": "Flattened Half Guard, they try the underhook: when do you pass?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The optimal moment is when the bottom player commits their far arm to the underhook path and simultaneously executes a hip escape. This combination often loosens their leg hook because their attention and physical effort are directed toward the underhook rather than maintaining the hook. The hip escape itself creates the angle you need for a knee slice. Time your leg extraction to coincide with this commitment window."
@@ -80,7 +80,7 @@ description: "Learn to prevent underhook recovery when maintaining flattened hal
     },
     {
       "@type": "Question",
-      "name": "What does a successful early whizzer defense look like against the underhook insertion?",
+      "name": "Flattened Half Guard, they start an underhook: what stops it early?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "A successful early whizzer catches the underhook arm before it passes your armpit depth. As you feel the arm beginning to thread, immediately overhook it with your near-side arm while driving your shoulder weight down onto their shoulder. The whizzer should pin their arm against your body at a shallow depth where it has no leverage. From this position, you can use the whizzer to re-flatten their shoulder to the mat by driving pressure diagonally downward."
@@ -88,7 +88,7 @@ description: "Learn to prevent underhook recovery when maintaining flattened hal
     },
     {
       "@type": "Question",
-      "name": "How do you deny the space that enables underhook recovery without exhausting yourself?",
+      "name": "Flattened Half Guard: how do you deny underhook space without tiring?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Use your skeletal structure and body weight positioning rather than muscular effort to prevent space creation. Drive your chest pressure through your sternum onto their chest, using gravity and body angle to maintain compression. Keep your hips heavy and low, distributing weight through your chest and hips rather than your arms. This creates sustainable pressure that does not fatigue your muscles. When they attempt hip escapes, follow with your entire body rather than resisting with your arms."
@@ -160,6 +160,16 @@ description: "Learn to prevent underhook recovery when maintaining flattened hal
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "Defending Against the Under Hook - Half Guard Top",
+      "description": "Underhook Recovery from Flattened (Defender) film study: Defending Against the Under Hook - Half Guard Top.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/PxmQekq5Zow/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/PxmQekq5Zow?start=38",
+      "url": "https://www.youtube.com/watch?v=PxmQekq5Zow",
+      "duration": "PT598S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "Stop the half guard underhook with this simple Jiu Jitsu tip!",
       "description": "Underhook Recovery from Flattened (Defender) film study: Stop the half guard underhook with this simple Jiu Jitsu tip!.",
       "thumbnailUrl": "https://i.ytimg.com/vi/dOdO6xJ-TcU/hqdefault.jpg",
@@ -192,6 +202,14 @@ As the top player in flattened half guard, your opponent's underhook recovery at
 
 
 <div class="film-clip">
+
+![](https://www.youtube.com/watch?v=PxmQekq5Zow&start=38)
+
+<p class="clip-credit"><strong>Defending Against the Under Hook - Half Guard Top</strong> · 9:58 · <a href="https://www.youtube.com/watch?v=PxmQekq5Zow&t=38s" rel="noopener">Watch on YouTube from 0:38</a></p>
+
+</div>
+
+<div class="film-clip film-clip--vertical">
 
 ![](https://www.youtube.com/watch?v=dOdO6xJ-TcU)
 

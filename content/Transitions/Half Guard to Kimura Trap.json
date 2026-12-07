@@ -214,9 +214,10 @@
     ],
     "flashcards": [
       {
-        "question": "Why is Half Guard to Kimura Trap authored as a transition rather than a submission?",
+        "question": "Half Guard to Kimura Trap: why is it a transition, not a submission?",
         "answer": "Because its success outcome establishes a position — Kimura Trap/Bottom — rather than reaching the game-over sink. A move whose success edge reaches game-over is a submission and is authored as one; this one's success edge reaches a position, so it is a transition.",
-        "answer_line": "Success edge lands on a position"
+        "answer_line": "Success edge lands on a position",
+        "id": "8d565203"
       },
       {
         "question": "What must be true about your hips before you thread the arm?",
@@ -229,9 +230,10 @@
         "answer_line": "Post, crossface, or underhook"
       },
       {
-        "question": "Why does the half guard leg entanglement have to stay live during the entry?",
+        "question": "Half Guard to Kimura Trap: what do your live legs stop them doing?",
         "answer": "The grip only converts into control because the legs stop the opponent standing up or stepping away to pull the arm free. Release the entanglement and you hold a grip on someone who can simply disengage from it.",
-        "answer_line": "It denies them the disengage"
+        "answer_line": "It denies them the disengage",
+        "id": "f95cdec0"
       },
       {
         "question": "Where on the arm should the closed figure four sit, and why?",
@@ -247,12 +249,20 @@
     "safety_considerations": "This is a control entry, not a submission, and no joint should be loaded during it. Closing the figure four captures the shoulder but must not rotate it: the finish is a separate, deliberate decision made from the established trap. Threading fast into a partner's committed arm can hyperextend an elbow that is already straight, so build the grip progressively and never snap it closed.",
     "clips": [
       {
+        "id": "_sOOFebck4s",
+        "title": "Kimura Trap from Bottom Half Guard",
+        "channel": "BJJ Declassified",
+        "duration": 231,
+        "vertical": false,
+        "front": true,
+        "verified": "2026-11-29"
+      },
+      {
         "id": "5F3ZM01oPVo",
         "title": "BJJ | How To Kimura From Bottom Half Guard",
         "channel": "Evolve Mixed Martial Arts",
         "duration": 41,
-        "vertical": false,
-        "front": true
+        "vertical": false
       }
     ]
   },
@@ -341,9 +351,10 @@
         "answer_line": "A posted hand is the arm they want"
       },
       {
-        "question": "Once the figure-four grip is closed, what is the better answer — the shoulder or the leg?",
+        "question": "Kimura Trap, their figure-four is closed: what is your best way out?",
         "answer": "The leg. Fighting the closed grip pits arm strength against a lever built to beat it, while passing the entangled leg removes the anchor that makes the grip into control, and it takes you to side control.",
-        "answer_line": "Pass the leg, not the shoulder"
+        "answer_line": "Pass the leg, not the shoulder",
+        "id": "f1e95685"
       },
       {
         "question": "What is the danger of ripping the arm out late?",
@@ -370,12 +381,14 @@
     ],
     "clips": [
       {
-        "id": "7dU6lsfyowU",
-        "title": "Escaping & Preventing the Kimura from Half Guard | BJJ Submission Defence",
-        "channel": "KD Grappling | Kieran Davern",
-        "duration": 258,
+        "id": "K-jNAtORHf8",
+        "title": "The Unbreakable Shoulder!! How To Escape The Kimura Shoulder Lock",
+        "channel": "Uncle Kevvy",
+        "duration": 778,
         "vertical": false,
-        "front": true
+        "start": 617,
+        "front": true,
+        "verified": "2026-12-01"
       }
     ]
   }

@@ -56,7 +56,7 @@ description: "How to prevent Posture Recovery in BJJ. Recognition cues, grip ret
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What are the primary tactile cues that indicate your opponent is about to attempt posture recovery?",
+      "name": "Closed Guard: what do you feel just before they try to posture up?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is feeling the opponent's knees spread wider against your thighs as they establish a wider base for stability. Next, you will feel their hands shift from neutral positions to pushing frames on your hips, biceps, or chest. The most decisive cue is feeling their core brace and an explosive backward drive through their hips. Secondary cues include grip fighting on your collar with a two-on-one configuration and one foot posting flat on the mat for a standing recovery variant."
@@ -64,7 +64,7 @@ description: "How to prevent Posture Recovery in BJJ. Recognition cues, grip ret
     },
     {
       "@type": "Question",
-      "name": "From closed guard bottom, why attack during their posture recovery instead of just holding grips?",
+      "name": "Closed Guard, as they posture up: why attack, not just hold grips?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Purely defensive grip retention is a battle of attrition that the top player eventually wins through repeated attempts and superior leverage from top position. Attacking during recovery is more effective because the recovery movement creates predictable body mechanics and momentary vulnerabilities. Extended arms create armbar opportunities, weight shifting backward creates hip bump sweep openings, and asymmetric arm positions create triangle entries. Offensive counters end the positional exchange decisively rather than prolonging a defensive struggle that depletes your grip endurance."
@@ -72,7 +72,7 @@ description: "How to prevent Posture Recovery in BJJ. Recognition cues, grip ret
     },
     {
       "@type": "Question",
-      "name": "How should you adjust your guard when the opponent initiates a standing posture recovery?",
+      "name": "Closed Guard, they start to stand up: how do you adjust your guard?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When the opponent posts one foot to stand, immediately transition your feet from crossed ankles to active foot placement on their hips to control distance. Grab both sleeves or wrists to prevent them from establishing grip control during the stand-up. If they achieve full standing position, transition to open guard systems such as collar-sleeve, De La Riva, or lasso guard rather than desperately trying to maintain closed guard against a standing opponent. The standing recovery changes the guard dynamic fundamentally, requiring you to adapt rather than fight for a position that is no longer mechanically viable."
@@ -80,7 +80,7 @@ description: "How to prevent Posture Recovery in BJJ. Recognition cues, grip ret
     },
     {
       "@type": "Question",
-      "name": "What is the optimal hip angle to maintain when defending against posture recovery?",
+      "name": "Closed Guard, they posture up: what hip angle is best to stop it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "An angled hip position of approximately 30 to 45 degrees off center is optimal because it prevents the opponent from driving straight back with maximum mechanical advantage. The angle creates asymmetric pressure that is harder to overcome and simultaneously opens submission pathways. The direction of your angle should be toward the side where you have the stronger grip or where you detect the opponent's arm is more exposed. Maintaining this angle requires active hip work and cannot be achieved from a flat, square-on-back position."

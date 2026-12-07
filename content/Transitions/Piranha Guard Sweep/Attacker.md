@@ -82,7 +82,7 @@ description: "Learn to execute the Piranha Guard Sweep in BJJ. Step-by-step guid
     },
     {
       "@type": "Question",
-      "name": "What grip configuration must be established before attempting the sweep?",
+      "name": "Piranha Guard Sweep: which grips must you have first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Both hands must control the threaded lapel with thumb-inside grips at two strategic points: one grip near where the lapel exits your legs to maintain the threading integrity, and a second grip further along the material to generate pulling leverage. The spacing between grips determines your mechanical advantage, with too-close spacing reducing control range and too-wide spacing weakening individual grip strength."
@@ -90,7 +90,7 @@ description: "Learn to execute the Piranha Guard Sweep in BJJ. Step-by-step guid
     },
     {
       "@type": "Question",
-      "name": "What is the most critical hip movement during the sweep execution?",
+      "name": "Piranha Guard Sweep: what do your hips do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The diagonal hip bridge combined with rotation is the primary force generator. Rather than bridging straight upward, drive your hips diagonally toward the opposite shoulder while rotating your torso in the sweep direction. This creates a spiraling force that is significantly harder to defend than linear elevation because the opponent cannot simply drop their weight to counter the rotational component."

@@ -68,7 +68,7 @@ description: "How to execute De La Riva Sweep in BJJ. Attacking perspective with
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the primary mechanical lever that generates sweeping force in the De La Riva Sweep?",
+      "name": "De La Riva Sweep: what is the main lever that powers it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The De La Riva hook (leg wrapped behind opponent's knee from outside) acts as the primary lever. When extended forcefully while maintaining the hook position, it elevates the opponent's leg and disrupts their base, creating the sweeping motion when combined with strategic grip pulls."
@@ -76,7 +76,7 @@ description: "How to execute De La Riva Sweep in BJJ. Attacking perspective with
     },
     {
       "@type": "Question",
-      "name": "In the De La Riva sweep, why control the sleeve on the same side as your hook?",
+      "name": "De La Riva Sweep: why control the sleeve on your hook side?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Controlling the sleeve prevents the opponent from posting their hand on that side to block the sweep. Without sleeve control, the opponent can easily base out with their arm, stopping the sweeping motion and maintaining their position. The sleeve grip also provides directional control to pull opponent off-balance."
@@ -84,7 +84,7 @@ description: "How to execute De La Riva Sweep in BJJ. Attacking perspective with
     },
     {
       "@type": "Question",
-      "name": "They step the hooked leg back to defend your De La Riva sweep. How do you respond?",
+      "name": "De La Riva Sweep, they step the hooked leg back: how do you respond?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Follow their backward step by extending your body forward and switching to X-Guard, Single Leg X-Guard, or the Kiss of the Dragon back take. Forcing the original sweep against this counter is ineffective and wastes energy; the step back actually feeds their leg into these follow-up entries, so attacking pressure is maintained by flowing rather than resisting."
@@ -92,7 +92,7 @@ description: "How to execute De La Riva Sweep in BJJ. Attacking perspective with
     },
     {
       "@type": "Question",
-      "name": "What role does the opposite leg (non-hook leg) play in executing an effective De La Riva Sweep?",
+      "name": "De La Riva Sweep: what does your non-hooking leg do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The opposite leg creates crucial framing pressure on the opponent's far hip or knee, preventing them from posting wide with that leg to maintain base. It also controls their rotational movement and can push to enhance the off-balancing effect, working in coordination with the hook and grips to complete the sweep."
@@ -108,7 +108,7 @@ description: "How to execute De La Riva Sweep in BJJ. Attacking perspective with
     },
     {
       "@type": "Question",
-      "name": "What are three common transitions if the De La Riva Sweep attempt is countered or fails?",
+      "name": "De La Riva Sweep countered: what are three common follow-ups?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The three key follow-ups are the Kiss of the Dragon back take, the omoplata, and X-Guard or Single Leg X-Guard. Each answers a specific defense: Kiss of the Dragon when the opponent steps back, omoplata when they post an arm to defend, and X-Guard or Single Leg X when they create distance. Maintaining attacking pressure through these transitions prevents the opponent from consolidating a passing position."

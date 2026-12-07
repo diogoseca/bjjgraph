@@ -49,7 +49,7 @@ description: "Master passing Shin-to-Shin Guard in BJJ. Learn shin clearing mech
       "name": "1 easy way to Pass Shin to Shin Guard | Passing Shin on Shin Guard",
       "description": "Pass Shin-to-Shin Guard film study: 1 easy way to Pass Shin to Shin Guard | Passing Shin on Shin Guard.",
       "thumbnailUrl": "https://i.ytimg.com/vi/YV26zZARJdA/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/YV26zZARJdA",
+      "embedUrl": "https://www.youtube.com/embed/YV26zZARJdA?start=35",
       "url": "https://www.youtube.com/watch?v=YV26zZARJdA",
       "duration": "PT163S"
     },
@@ -115,9 +115,9 @@ At the competitive level, this pass becomes a chess match of grip fighting and a
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=YV26zZARJdA)
+![](https://www.youtube.com/watch?v=YV26zZARJdA&start=35)
 
-<p class="clip-credit"><strong>1 easy way to Pass Shin to Shin Guard | Passing Shin on Shin Guard</strong> · 2:43 · <a href="https://www.youtube.com/watch?v=YV26zZARJdA" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>1 easy way to Pass Shin to Shin Guard | Passing Shin on Shin Guard</strong> · 2:43 · <a href="https://www.youtube.com/watch?v=YV26zZARJdA&t=35s" rel="noopener">Watch on YouTube from 0:35</a></p>
 
 </div>
 

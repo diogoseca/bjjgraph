@@ -3,12 +3,13 @@ import assert from 'node:assert/strict';
 import {createRequire} from 'node:module';
 import {readFileSync} from 'node:fs';
 const require=createRequire(import.meta.url),M=require('../neural/src/mdp-model.src.js'),E=require('../neural/src/mdp-exposure.src.js');
+const K=await import('../neural/src/knowledge-profile.src.js');
 const source=readFileSync(new URL('../neural/src/app.src.jsx',import.meta.url),'utf8');
 // The baseline calls local methods; integrated app sources require their real
 // knowledge module. Missing integrated dependencies fail, never skip a test.
 const knowledgeSource=/\bngKnowledge[A-Z]/.test(source)?readFileSync(new URL('../neural/src/knowledge-profile.src.js',import.meta.url),'utf8').replace(/^export /gm,''):'';
 const Component=new Function('DCLogic','React',knowledgeSource+'\n'+source+'\nreturn Component;')(class {},{createRef:()=>({current:null})});
-const laws={adapter:'7fc8263e15a907b08fd0c70342fb50d943ea3f8add29e48f7053c9b200c33b04',knowledge:'0378563b35acf47bcac665e5d4aa380cd79d920bcd5804d3909e27b66a1b5071',identity:'a47bc900c7643dfe135b6e2f364471884c08274d10e2cedf5f03299390fe4969'};
+const laws={adapter:'12945637f80ab224e431dcaf780d21c872856a56570f831762246b69a7ae660d',knowledge:'a34d376961ed48be8adb27a7ec31a808e953eee1aca1bf2746f038779bf3263d',identity:'a47bc900c7643dfe135b6e2f364471884c08274d10e2cedf5f03299390fe4969'};
 const deepFreeze=v=>{if(v&&typeof v==='object'){for(const x of Object.values(v))deepFreeze(x);Object.freeze(v);}return v;};
 function fixture({kind='transition',positionKey='Mount|Top',panicKey=null,override=false,bonus=0,phase='user',lawHashes=laws}={}){
   const snapshot={nodeId:'seat',role:'top',phase,moveCount:9,arrivalAge:0,qMod:0,combo:0,positionKey,panicKey},id=M.ngMdpStateId(snapshot),actionId=M.ngMdpActionId(id,'act',kind,'dest',null);
@@ -19,9 +20,10 @@ function fixture({kind='transition',positionKey='Mount|Top',panicKey=null,overri
     {id:'dest',idx:3,t:'Guard Bottom',ty:'positions',role:'bottom',s:[-.3,.3]}];
   const metadata={coverage:{status:'COMPLETE'},ruleset:'gi',nodes,hands:{[M.ngMdpStable(['seat','top'])]:[{techniqueId:'act',kind,destinationId:'dest'}]}};
   const profile={status:'ready',fingerprint:'profile',userMods:override?[{on:true,name:'Armbar',pct:75}]:[]};
-  const original=deepFreeze({id,snapshot:{...snapshot},actions:[{id:actionId,kind,immediateExecutionChance:.5,branches:[{probability:1,terminal:'win'}]}]});
+  // his turn's action names the move each branch resolves (the adapter's `branchMoves`, EXPO1): none here, so nothing of yours is read
+  const original=deepFreeze({id,snapshot:{...snapshot},actions:[{id:actionId,kind,immediateExecutionChance:.5,branches:[{probability:1,terminal:'win'}],...(phase==='opponent'?{branchMoves:[null]}:{})}]});
   const native={normalize:s=>({...s}),stateId:M.ngMdpStateId,enumerate:()=>original,semantics:{exposureLabelsPreserved:false},behaviorKey:()=> 'value-only-class'};
-  const knowledge={ngKnowledgeOverride:(mods,act)=>Component.prototype.successOverride.call({userMods:mods},act)};
+  const knowledge={ngKnowledgeOverride:(mods,act)=>Component.prototype.successOverride.call({userMods:mods},act),ngKnowledgeOpponentDefenseKey:K.ngKnowledgeOpponentDefenseKey};
   const adapter=E.ngMdpCreateExposureAdapter({metadata,profile,knowledge,adapter:native,identity:M,request,lawHashes});
   const observed=[],app=Object.create(Component.prototype);
   Object.assign(app,{nodes,currentPos:0,playerRole:'top',_posKey:positionKey,_panicKey:panicKey,_defendSub:2,userMods:profile.userMods,prep:{},_sharp:{},aiSkill:.07,_giMode:'gi',_qMod:0,_combo:0});

@@ -56,7 +56,7 @@ description: "How to defend against Armbar from Mount in BJJ. Recognition, escap
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "At what stage of the armbar sequence is defense most effective and why?",
+      "name": "Mount Armbar, defending: when does your defense work best?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Defense is most effective during the arm isolation phase in mount, before the attacker commits to the leg swing. At this stage, you can simply retract your arm to your body, clasp your hands, or turn your elbow back toward your ribs with relatively low energy expenditure. Once the leg swings over your head, the attacker has committed their weight and your defensive options narrow dramatically. Each subsequent stage - leg over head, knees clamped, hips tight - reduces your escape probability by roughly half. This is why early recognition cues are the foundation of armbar defense."
@@ -64,7 +64,7 @@ description: "How to defend against Armbar from Mount in BJJ. Recognition, escap
     },
     {
       "@type": "Question",
-      "name": "Why should you turn toward the trapped arm rather than away from it when escaping the armbar?",
+      "name": "Mount Armbar escape: what does turning to the trapped arm mainly do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Turning toward the trapped arm creates two critical defensive advantages: first, it generates stacking pressure that collapses the attacker's hip extension leverage, reducing the hyperextension force on your elbow; second, it initiates the hitchhiker escape by rotating your elbow across the attacker's centerline, which is the primary extraction path. Turning away from the trapped arm exposes your back to the attacker, who can easily transition to back control with hooks - a position that is arguably worse than defending the armbar. The directional rule is absolute: always escape toward the thumb of the trapped hand."
@@ -72,7 +72,7 @@ description: "How to defend against Armbar from Mount in BJJ. Recognition, escap
     },
     {
       "@type": "Question",
-      "name": "When should you tap to an armbar from mount rather than continuing to defend?",
+      "name": "Mount Armbar: when should you tap instead of continuing to defend?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "You should tap immediately when you feel your arm reaching full extension with the attacker's hips tight to your shoulder and knees clamped around your head. Additional indicators requiring immediate tap include: any popping or cracking sensation in the elbow, sharp pain in the joint, inability to bend the arm despite effort, and the feeling of the joint being mechanically locked with no remaining defensive space. Attempting to resist a fully locked armbar risks ligament tears (UCL/MCL) requiring 3-6 months recovery, elbow dislocation requiring 6-12 weeks, or in extreme cases surgical repair. No training round is worth a permanent elbow injury."
@@ -80,7 +80,7 @@ description: "How to defend against Armbar from Mount in BJJ. Recognition, escap
     },
     {
       "@type": "Question",
-      "name": "Both their legs are over you in the mount armbar but your hands stay clasped — escape sequence?",
+      "name": "Mount Armbar, both legs over, hands still clasped: how do you escape?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "With hands clasped and both legs over, execute this sequence: (1) Keep your arms bent and hands locked together - this is your primary defense preventing extension; (2) Begin turning your entire body toward the trapped arm side, driving your shoulder toward the mat; (3) As you turn, start walking your feet toward the attacker's head to create stacking pressure; (4) Drive forward aggressively to collapse their hip extension by stacking your weight onto them; (5) As their hips flatten, extract your elbow by continuing the turn and pulling your arm to your chest; (6) Immediately recover to closed guard or establish top position. The entire sequence requires maintaining the hand clasp until your arm is free."
@@ -88,7 +88,7 @@ description: "How to defend against Armbar from Mount in BJJ. Recognition, escap
     },
     {
       "@type": "Question",
-      "name": "How do you prevent the initial arm isolation that starts the armbar from mount?",
+      "name": "Mount Armbar: how do you keep them from isolating your arm?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Prevention starts with your overall mount defense posture: keep elbows glued to your ribs with forearms creating a protective frame across your chest and neck. When the attacker begins to isolate one arm by gripping your wrist, immediately bring that elbow back to your rib cage using your other hand to reinforce the connection. If they establish a two-on-one grip on your wrist, grip your own opposite lapel or bicep with your free hand to create a structural connection they must break before extending. Never leave arms loose or floating in mount - every moment your elbows are away from your body creates armbar opportunities."
@@ -242,7 +242,7 @@ Defensive hierarchy follows a strict sequence: prevent arm isolation first, disr
 
 </div>
 
-<div class="film-clip">
+<div class="film-clip film-clip--vertical">
 
 ![](https://www.youtube.com/watch?v=kNdKfUdgO4I)
 

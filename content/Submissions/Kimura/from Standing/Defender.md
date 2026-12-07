@@ -163,7 +163,7 @@ description: "How to defend against Kimura from Standing in BJJ. Recognition, es
       "name": "Defending the Kimura Against the Cage",
       "description": "Kimura from Standing (Defender) film study: Defending the Kimura Against the Cage.",
       "thumbnailUrl": "https://i.ytimg.com/vi/7bN5ypMZyyM/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/7bN5ypMZyyM",
+      "embedUrl": "https://www.youtube.com/embed/7bN5ypMZyyM?start=58",
       "url": "https://www.youtube.com/watch?v=7bN5ypMZyyM",
       "duration": "PT149S"
     }
@@ -194,9 +194,9 @@ Defending the Kimura from Standing demands early recognition and immediate actio
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=7bN5ypMZyyM)
+![](https://www.youtube.com/watch?v=7bN5ypMZyyM&start=58)
 
-<p class="clip-credit"><strong>Defending the Kimura Against the Cage</strong> · 2:29 · <a href="https://www.youtube.com/watch?v=7bN5ypMZyyM" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Defending the Kimura Against the Cage</strong> · 2:29 · <a href="https://www.youtube.com/watch?v=7bN5ypMZyyM&t=58s" rel="noopener">Watch on YouTube from 0:58</a></p>
 
 </div>
 

@@ -168,7 +168,7 @@ description: "Learn to defend the heel hook from Inside Sankaku. Recognition cue
       "name": "Escaping inside sankaku and countering the heel hook.",
       "description": "Heel Hook from Inside Sankaku (Defender) film study: Escaping inside sankaku and countering the heel hook..",
       "thumbnailUrl": "https://i.ytimg.com/vi/1-17BEM8qgI/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/1-17BEM8qgI",
+      "embedUrl": "https://www.youtube.com/embed/1-17BEM8qgI?start=62",
       "url": "https://www.youtube.com/watch?v=1-17BEM8qgI",
       "duration": "PT282S"
     }
@@ -202,9 +202,9 @@ Defending the heel hook from Inside Sankaku is among the most urgent defensive s
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=1-17BEM8qgI)
+![](https://www.youtube.com/watch?v=1-17BEM8qgI&start=62)
 
-<p class="clip-credit"><strong>Escaping inside sankaku and countering the heel hook.</strong> · 4:42 · <a href="https://www.youtube.com/watch?v=1-17BEM8qgI" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Escaping inside sankaku and countering the heel hook.</strong> · 4:42 · <a href="https://www.youtube.com/watch?v=1-17BEM8qgI&t=62s" rel="noopener">Watch on YouTube from 1:02</a></p>
 
 </div>
 

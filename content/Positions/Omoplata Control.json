@@ -300,7 +300,7 @@
     ],
     "flashcards": [
       {
-        "question": "Your opponent starts to roll forward to escape the omoplata - what is the optimal response?",
+        "question": "Omoplata, they start to roll forward: what is your best response?",
         "answer": "When the opponent initiates a forward roll, immediately follow with them while maintaining your leg across their shoulder. Use your free leg to post and control the timing of the roll. As they complete the roll, transition to back control by inserting your hooks and establishing a seatbelt grip. The forward roll actually gives you the momentum to take their back rather than finishing the shoulder lock from a disadvantageous angle.",
         "answer_line": "Follow roll, take the back",
         "distractors": {
@@ -311,10 +311,11 @@
           "trap": [
             "Chase the arm, get stacked"
           ]
-        }
+        },
+        "id": "4ed26e49"
       },
       {
-        "question": "What are the essential grips for maintaining omoplata control from top position?",
+        "question": "Omoplata top: where should your main grips go to keep control?",
         "answer": "The primary grips should be on the opponent's belt, pants near the hip, or lower torso to control their hip positioning. Avoid gripping too high on their body as this allows them to manipulate their posture. In no-gi, use a figure-four grip around their waist or control their far hip. The secondary grip priority is controlling their free arm to prevent posting or framing that enables escape.",
         "answer_line": "Grip belt/hip, control base",
         "distractors": {
@@ -325,7 +326,8 @@
           "trap": [
             "Release grips to free hands"
           ]
-        }
+        },
+        "id": "e2e32d42"
       },
       {
         "question": "How do you shut down the opponent's primary forward roll escape?",
@@ -342,7 +344,7 @@
         }
       },
       {
-        "question": "What is the correct hip positioning relative to the opponent's shoulder for maximum control?",
+        "question": "Omoplata: where do your hips sit relative to their trapped shoulder?",
         "answer": "Your hips should be positioned as close as possible to the opponent's trapped shoulder, ideally with your hip bone nearly touching their shoulder blade. This proximity prevents them from creating space to extract their arm or sit up. The angle should be approximately perpendicular to their spine, allowing you to apply rotational pressure to the shoulder capsule while maintaining balance and base with your free leg.",
         "answer_line": "Hip bone glued to shoulder",
         "distractors": {
@@ -353,10 +355,11 @@
           "trap": [
             "Hips away for space to move"
           ]
-        }
+        },
+        "id": "249da82c"
       },
       {
-        "question": "How do you apply finishing pressure while maintaining positional control?",
+        "question": "Omoplata: how do you add finishing pressure while keeping control?",
         "answer": "Apply finishing pressure by simultaneously driving your hips forward toward their head while pulling their shoulder away from their body with your leg. Sit up tall and lean slightly away from them to increase the shoulder rotation. Maintain control of their belt or hip to prevent them from rolling out. The pressure should be gradual and controlled, increasing rotation of the shoulder joint while your base prevents any escape options.",
         "answer_line": "Hips forward, lean back, pull",
         "distractors": {
@@ -367,10 +370,11 @@
           "trap": [
             "Release belt grip to lean back"
           ]
-        }
+        },
+        "id": "1a5ccded"
       },
       {
-        "question": "Your opponent postures up and creates some space - how do you recover control?",
+        "question": "Omoplata, they posture up and make space: how do you recover control?",
         "answer": "When the opponent creates space by posturing, immediately increase downward pressure with your shin across their upper back while pulling them back down with your grip on their belt or hip. If they achieve partial posture, consider transitioning to the omoplata sweep by following their upward momentum and using it to flip them over. Alternatively, if they continue to posture and you lose leg control, transition immediately to triangle or armbar attacks before they fully escape.",
         "answer_line": "Pressure down, or sweep/switch",
         "distractors": {
@@ -381,10 +385,11 @@
           "trap": [
             "Release leg, let them stand"
           ]
-        }
+        },
+        "id": "7199b2d0"
       },
       {
-        "question": "How should you manage your energy expenditure while maintaining omoplata control top?",
+        "question": "Omoplata top: how do you hold it without burning energy?",
         "answer": "Omoplata control top should be maintained with minimal unnecessary movement. Use your skeletal structure and proper positioning rather than muscular tension to hold the position. Keep your weight properly distributed between your base leg and the pressure across their back. Avoid constant squeezing or gripping which leads to rapid fatigue. Let the position do the work - a properly established omoplata requires little energy to maintain while constantly draining your opponent who must work to escape.",
         "answer_line": "Use structure, not muscle",
         "distractors": {
@@ -395,10 +400,11 @@
           "trap": [
             "Relax fully, let leg go slack"
           ]
-        }
+        },
+        "id": "b0124056"
       },
       {
-        "question": "Your leg slips off the opponent's shoulder during a scramble - how do you recover?",
+        "question": "Omoplata, your leg slips off their shoulder: how do you recover?",
         "answer": "If your leg slips from the shoulder, immediately secure control of their wrist or sleeve to prevent full arm extraction. Use your free leg to re-establish guard by hooking their hip while working to re-thread your attacking leg back over their shoulder. If they've created too much distance, transition to closed guard with an overhook on the previously trapped arm, or shoot immediately for a triangle by throwing your legs around their head and arm. Never chase a lost omoplata - transition to a related attack instead.",
         "answer_line": "Grab wrist, transition attack",
         "distractors": {
@@ -409,7 +415,8 @@
           "trap": [
             "Chase to re-secure omoplata"
           ]
-        }
+        },
+        "id": "eaa87681"
       }
     ],
     "clips": [
@@ -794,7 +801,7 @@
       }
     },
     {
-      "question": "Why is hip connection to the trapped shoulder the primary control point in omoplata?",
+      "question": "Omoplata: what is the main job of hip contact on the trapped shoulder?",
       "answer": "The proximity of the hips to the opponent's shoulder determines whether the position controls posture or leaks space. When the controlling player's hip is glued to the shoulder blade, the opponent cannot sit up, extract the arm, or roll through, because there is no gap for their frame or momentum to exploit. Space between the hips and the shoulder immediately relieves the rotational pressure and lets the defender straighten posture to begin escaping. This is why every adjustment in the position is measured against maintaining that hip-to-shoulder seal rather than against grip strength.",
       "answer_line": "Closes space, blocks escape",
       "distractors": {
@@ -805,7 +812,8 @@
         "trap": [
           "Lets you free your hands"
         ]
-      }
+      },
+      "id": "3d21a631"
     },
     {
       "question": "How does adjusting the hip angle change the pressure on the shoulder capsule?",

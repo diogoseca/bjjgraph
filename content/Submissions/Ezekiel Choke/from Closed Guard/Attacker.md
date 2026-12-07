@@ -189,7 +189,7 @@ description: "Learn to attack with the Ezekiel Choke from closed guard top. Step
       "name": "Ezekiel Choke from Inside Closed Guard",
       "description": "Ezekiel Choke from Closed Guard (Attacker) film study: Ezekiel Choke from Inside Closed Guard.",
       "thumbnailUrl": "https://i.ytimg.com/vi/5vLZ1RB10fU/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/5vLZ1RB10fU",
+      "embedUrl": "https://www.youtube.com/embed/5vLZ1RB10fU?start=40",
       "url": "https://www.youtube.com/watch?v=5vLZ1RB10fU",
       "duration": "PT77S"
     },
@@ -240,9 +240,9 @@ Attacking with the Ezekiel Choke from inside closed guard requires precise timin
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=5vLZ1RB10fU)
+![](https://www.youtube.com/watch?v=5vLZ1RB10fU&start=40)
 
-<p class="clip-credit"><strong>Ezekiel Choke from Inside Closed Guard</strong> · 1:17 · <a href="https://www.youtube.com/watch?v=5vLZ1RB10fU" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Ezekiel Choke from Inside Closed Guard</strong> · 1:17 · <a href="https://www.youtube.com/watch?v=5vLZ1RB10fU&t=40s" rel="noopener">Watch on YouTube from 0:40</a></p>
 
 </div>
 

@@ -521,12 +521,21 @@
     ],
     "clips": [
       {
+        "id": "OnKvESUeB5g",
+        "title": "Omoplata Roll",
+        "channel": "Scranton Mma",
+        "duration": 98,
+        "vertical": false,
+        "start": 25,
+        "front": true,
+        "verified": "2026-12-02"
+      },
+      {
         "id": "3-sSkw3fdsQ",
         "title": "Lasso Guard: Rolling Omoplata Entry",
         "channel": "Revolution BJJ",
         "duration": 78,
         "vertical": false,
-        "front": true,
         "verified": "2026-11-04"
       }
     ]
@@ -749,6 +758,7 @@
             "title": "Omoplata Position Front Roll",
             "channel": "Great Grappling",
             "duration": 196,
+            "start": 43,
             "vertical": false,
             "front": true,
             "verified": "2026-11-09"

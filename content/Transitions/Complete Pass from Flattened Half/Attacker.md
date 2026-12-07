@@ -186,12 +186,12 @@ description: "Learn to complete the guard pass from flattened half guard. Expert
     {
       "@type": "VideoObject",
       "position": 1,
-      "name": "This is how to pass the flat half!",
-      "description": "Complete Pass from Flattened Half (Attacker) film study: This is how to pass the flat half!.",
-      "thumbnailUrl": "https://i.ytimg.com/vi/8WbQvytyCX0/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/8WbQvytyCX0",
-      "url": "https://www.youtube.com/watch?v=8WbQvytyCX0",
-      "duration": "PT62S"
+      "name": "BJJ Fundamentals - Passing Half Guard",
+      "description": "Complete Pass from Flattened Half (Attacker) film study: BJJ Fundamentals - Passing Half Guard.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/0JPidMAIG0M/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/0JPidMAIG0M?start=596",
+      "url": "https://www.youtube.com/watch?v=0JPidMAIG0M",
+      "duration": "PT1185S"
     }
   ]
 }
@@ -219,9 +219,9 @@ As the attacker executing the Complete Pass from Flattened Half Guard, you have 
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=8WbQvytyCX0)
+![](https://www.youtube.com/watch?v=0JPidMAIG0M&start=596)
 
-<p class="clip-credit"><strong>This is how to pass the flat half!</strong> · 1:02 · <a href="https://www.youtube.com/watch?v=8WbQvytyCX0" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>BJJ Fundamentals - Passing Half Guard</strong> · 19:45 · <a href="https://www.youtube.com/watch?v=0JPidMAIG0M&t=596s" rel="noopener">Watch on YouTube from 9:56</a></p>
 
 </div>
 

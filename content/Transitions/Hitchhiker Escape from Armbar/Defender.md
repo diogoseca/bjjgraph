@@ -50,7 +50,7 @@ description: "Prevent the Hitchhiker Escape from your armbar in BJJ. Learn to re
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest recognition cue that your opponent is attempting a hitchhiker escape?",
+      "name": "Armbar, they start a Hitchhiker Escape: what do you feel first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The first cue is feeling the trapped arm rotate so the thumb begins pointing toward the opponent's own head rather than toward the ceiling. This rotation precedes the body turn and is the earliest warning that the hitchhiker sequence has begun. Immediately respond by squeezing your knees together and re-gripping the wrist to prevent further rotation before momentum builds."
@@ -90,7 +90,7 @@ description: "Prevent the Hitchhiker Escape from your armbar in BJJ. Learn to re
     },
     {
       "@type": "Question",
-      "name": "What is the earliest recognition cue that your opponent is attempting a Hitchhiker Escape?",
+      "name": "Hitchhiker Escape: what moves first, before their body turns?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is the thumb rotating outward away from their body. Before any significant body rotation occurs, the opponent must initiate the hitchhiker thumb motion to change the joint angle. Recognizing this subtle forearm rotation before the full body turn develops gives you the maximum window to counter by securing shoulder control and extending hips decisively."

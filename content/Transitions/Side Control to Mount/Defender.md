@@ -56,7 +56,7 @@ description: "How to defend against Side Control to Mount in BJJ. Recognition cu
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest tactile cue that top side control is about to step over to mount?",
+      "name": "Mount step-over, defending: what is the earliest cue you can feel?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is feeling their hips shift 6-12 inches toward your head while maintaining chest pressure. This hip walk is the preparatory movement that creates the angle needed for the step-over. It precedes all other visible indicators like arm isolation or leg movement. Training yourself to recognize this subtle weight shift allows you to launch defensive frames and hip movement before the step-over begins, dramatically increasing your defensive success rate."
@@ -64,7 +64,7 @@ description: "How to defend against Side Control to Mount in BJJ. Recognition cu
     },
     {
       "@type": "Question",
-      "name": "Why is the knee shield the highest-percentage answer to the mount step-over, and when must it go in?",
+      "name": "Mount step-over: when must your knee shield go in?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The knee shield is the highest-percentage response because it physically blocks the step-over path while simultaneously recovering a guard position (half guard) that offers offensive options. The critical timing window is between the moment you recognize the hip shift and before their stepping leg clears your body. This window is approximately 1-2 seconds. If you insert the knee after their first leg clears, you can still catch half guard on the second leg, but this secondary window is much shorter and the position achieved is more compromised than early knee shield insertion."
@@ -72,7 +72,7 @@ description: "How to defend against Side Control to Mount in BJJ. Recognition cu
     },
     {
       "@type": "Question",
-      "name": "Why should you bridge toward the side your opponent is stepping from rather than directly upward?",
+      "name": "Mount step-over: why bridge toward the side they step from?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Bridging toward the side they're stepping from (their original side control position) disrupts the weight transfer that powers the step-over. Their body weight is moving in one direction (toward mount) and your bridge creates force in the opposite direction, maximizing disruption. An upward bridge actually assists the transition by lifting your hips and creating more clearance for their leg. The lateral bridge also threatens to dump them past their original base, forcing them to abandon the mount attempt and reset their base to prevent being rolled. This directional specificity is critical and often overlooked by less experienced practitioners."
@@ -80,7 +80,7 @@ description: "How to defend against Side Control to Mount in BJJ. Recognition cu
     },
     {
       "@type": "Question",
-      "name": "Their first leg is over and the second is coming across: what is your best remaining defense?",
+      "name": "Mount step-over, second leg still coming: what is your best defense?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Your best remaining option is to immediately insert your bottom knee between your bodies to catch their second leg and recover half guard. Squeeze your legs together tightly on their trapped leg before they can extract it. Simultaneously establish a knee shield with your top leg against their chest to create distance and prevent them from settling into mount. While this is not the ideal defensive scenario (early prevention is far superior), recovering half guard is dramatically better than allowing full mount. Once you have half guard, immediately work to establish an underhook and begin your offensive sweep sequences."
@@ -88,7 +88,7 @@ description: "How to defend against Side Control to Mount in BJJ. Recognition cu
     },
     {
       "@type": "Question",
-      "name": "What frame structure should you hold under side control to defend both mount and escapes?",
+      "name": "Side Control, bottom: what frame blocks mount and helps you escape?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The optimal defensive frame structure positions your near-side forearm horizontally against their hip crease, preventing both the hip walk toward your head and serving as a direct barrier to the step-over leg. Your far-side hand controls their shoulder, bicep, or crossface arm to manage upper body pressure and prevent them from settling full weight. Both elbows stay tight to your body to protect against arm isolations and submission entries. Your hips should be slightly angled rather than flat, with your near-side knee already partially cocked to quickly insert a knee shield. This structure serves triple duty: it prevents mount transitions, creates space for hip escape attempts, and protects against submissions from side control."
@@ -163,7 +163,7 @@ description: "How to defend against Side Control to Mount in BJJ. Recognition cu
       "name": "Preventing the Mount from Side Control.",
       "description": "Side Control to Mount (Defender) film study: Preventing the Mount from Side Control..",
       "thumbnailUrl": "https://i.ytimg.com/vi/zPaf6wCX1OE/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/zPaf6wCX1OE",
+      "embedUrl": "https://www.youtube.com/embed/zPaf6wCX1OE?start=30",
       "url": "https://www.youtube.com/watch?v=zPaf6wCX1OE",
       "duration": "PT230S"
     }
@@ -193,9 +193,9 @@ Defending the side control to mount transition is one of the most critical defen
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=zPaf6wCX1OE)
+![](https://www.youtube.com/watch?v=zPaf6wCX1OE&start=30)
 
-<p class="clip-credit"><strong>Preventing the Mount from Side Control.</strong> · 3:50 · <a href="https://www.youtube.com/watch?v=zPaf6wCX1OE" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Preventing the Mount from Side Control.</strong> · 3:50 · <a href="https://www.youtube.com/watch?v=zPaf6wCX1OE&t=30s" rel="noopener">Watch on YouTube from 0:30</a></p>
 
 </div>
 

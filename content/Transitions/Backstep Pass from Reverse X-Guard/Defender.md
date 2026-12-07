@@ -155,7 +155,7 @@ description: "Complete defensive guide for the Backstep Pass from Reverse X-Guar
       "name": "Imanari Roll to Counter Backstep from Reverse X",
       "description": "Backstep Pass from Reverse X-Guard (Defender) film study: Imanari Roll to Counter Backstep from Reverse X.",
       "thumbnailUrl": "https://i.ytimg.com/vi/UYSDyiPraRQ/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/UYSDyiPraRQ",
+      "embedUrl": "https://www.youtube.com/embed/UYSDyiPraRQ?start=60",
       "url": "https://www.youtube.com/watch?v=UYSDyiPraRQ",
       "duration": "PT115S"
     },
@@ -195,9 +195,9 @@ Defending the Backstep Pass from Reverse X-Guard requires early recognition of t
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=UYSDyiPraRQ)
+![](https://www.youtube.com/watch?v=UYSDyiPraRQ&start=60)
 
-<p class="clip-credit"><strong>Imanari Roll to Counter Backstep from Reverse X</strong> · 1:55 · <a href="https://www.youtube.com/watch?v=UYSDyiPraRQ" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Imanari Roll to Counter Backstep from Reverse X</strong> · 1:55 · <a href="https://www.youtube.com/watch?v=UYSDyiPraRQ&t=60s" rel="noopener">Watch on YouTube from 1:00</a></p>
 
 </div>
 

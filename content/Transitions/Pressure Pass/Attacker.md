@@ -74,7 +74,7 @@ description: "How to execute Pressure Pass in BJJ. Attacking perspective with se
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the primary objective of pressure passing compared to speed passing?",
+      "name": "Pressure Pass: what is its main objective?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Pressure passing uses controlled, heavy weight distribution to limit the opponent's mobility and progressively break down their guard structure. Unlike speed passing, it does not try to quickly bypass the legs; it emphasizes control and methodical advancement over speed."
@@ -90,7 +90,7 @@ description: "How to execute Pressure Pass in BJJ. Attacking perspective with se
     },
     {
       "@type": "Question",
-      "name": "Pressure passing: they frame on your hips and extend their legs. How do you adjust?",
+      "name": "Pressure Pass, they frame your hips and extend legs: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Lower your hips beneath their frames so the frames ride up over your shoulders rather than blocking your advancement. Drive your chest forward over the top of their frames to collapse the structure, and use your grips to pin their knees down. If they fully commit to pushing, switch to a knee slice pass to exploit the angle they've created by extending."
@@ -98,7 +98,7 @@ description: "How to execute Pressure Pass in BJJ. Attacking perspective with se
     },
     {
       "@type": "Question",
-      "name": "Why does crossface control matter in pressure passing, and which side should you pass to?",
+      "name": "Pressure Pass: which side should you pass toward?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Crossface control is important because it prevents the opponent from turning into you, establishing underhooks, or recovering half guard. You should pass toward the same side as your crossface (if crossfacing to their right, pass to your right) to use the crossface pressure to drive them flat and prevent defensive rotation."
@@ -106,7 +106,7 @@ description: "How to execute Pressure Pass in BJJ. Attacking perspective with se
     },
     {
       "@type": "Question",
-      "name": "Pressure passing: what is the timing window to stop their deep half underhook entry?",
+      "name": "Pressure Pass: what is the deadline to stop their deep half entry?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The critical timing window is before they complete the turn to their side and thread their head under your armpit. As soon as you feel the turn initiating, drive your crossface harder to flatten them back, sprawl your hips away from their underhook side, and establish a whizzer on their underhooking arm. Once they fully establish deep half with head underneath, stopping it becomes significantly more difficult."
@@ -114,7 +114,7 @@ description: "How to execute Pressure Pass in BJJ. Attacking perspective with se
     },
     {
       "@type": "Question",
-      "name": "What grip configuration do you need before initiating the pressure pass from combat base?",
+      "name": "Pressure Pass from Combat Base: what grip do you need before starting?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "You need at least one controlling grip on the opponent's lower body — pants at the knee or the belt/hip area — to anchor their hips against hip escape. The second hand should control the opposite knee or prepare for crossface/underhook establishment. In no-gi, wrist control on the near hand combined with an elbow-to-knee connection serves the same function of limiting hip mobility."

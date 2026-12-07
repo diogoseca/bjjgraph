@@ -56,7 +56,7 @@ description: "Defend against the Mount to Technical Mount transition in BJJ. Lea
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the optimal timing window for preventing the Mount to Technical Mount transition?",
+      "name": "Mount to Technical Mount: what is the best window to prevent it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The optimal window is during the attacker's weight shift before the hook insertion completes. When you feel one knee lifting and pressure shifting to one side, the attacker is between positions and their base is compromised. This is the moment to frame and hip escape. Once the far leg is posted AND the near-side hook is inserted, the technical mount is established and prevention has failed—you must switch to escape strategy rather than prevention."
@@ -64,7 +64,7 @@ description: "Defend against the Mount to Technical Mount transition in BJJ. Lea
     },
     {
       "@type": "Question",
-      "name": "Why bridge toward the posted-leg side rather than the hook side to disrupt technical mount?",
+      "name": "Technical Mount: why bridge to the posted leg, not the hook side?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The posted leg creates a wide but less rooted base compared to the hook side. The hook actively pulls your hips and provides the attacker with dynamic balance, making it difficult to disrupt from that direction. The posted leg relies on the foot being flat on the mat for stability—a forceful bridge toward this side creates angular pressure that the attacker must catch with their posted foot, which is harder to adjust during the transition. Bridging toward the posted leg attacks the weakest point in the attacker's base structure."
@@ -72,7 +72,7 @@ description: "Defend against the Mount to Technical Mount transition in BJJ. Lea
     },
     {
       "@type": "Question",
-      "name": "Technical mount is set and your arms are controlled — what is your immediate priority?",
+      "name": "Technical Mount set, arms controlled: what is your first priority?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Protect the near-side arm from extension at all costs. Keep the elbow bent and glued to your ribs, using your free hand to grip your own wrist or collar for reinforcement. The attacker's primary goal from technical mount is armbar, which requires extending your arm. Every defensive action should prioritize keeping that arm bent and tight. Secondary priority is preventing the attacker from establishing wrist control on the trapped arm. If both fail, prepare for armbar defense by immediately fighting to sit up and stack as the attacker begins the swing-over."
@@ -80,7 +80,7 @@ description: "Defend against the Mount to Technical Mount transition in BJJ. Lea
     },
     {
       "@type": "Question",
-      "name": "How do you recover half guard from the technical mount position once the transition is complete?",
+      "name": "Technical Mount fully set: how do you recover half guard?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Frame on the attacker's hip with your near-side forearm keeping elbow bent and shrimp your hips away toward the posted leg side. As space is created, insert your bottom knee between your bodies as a knee shield aiming to get your shin across their torso. Simultaneously, use your top leg to hook their posted leg at the knee to prevent them from re-adjusting position. The combination of knee insertion and leg hook converts the position from technical mount to a half guard configuration where you have frames and distance."
@@ -88,7 +88,7 @@ description: "Defend against the Mount to Technical Mount transition in BJJ. Lea
     },
     {
       "@type": "Question",
-      "name": "How does defending the technical mount entry differ from escaping it once established?",
+      "name": "Technical Mount: how does stopping the entry differ from escaping it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Defending the transition targets the brief window of instability during the attacker's weight shift and leg posting, when their base is compromised and they are between positions. This requires reading the setup cues and reacting within a 1-2 second window. Escaping established technical mount is significantly harder because the attacker has consolidated their base, inserted the hook, and likely begun isolating your arm for submission. Prevention during the transition has roughly double the success rate of escape after establishment, making recognition and early reaction the highest priority."
@@ -160,6 +160,16 @@ description: "Defend against the Mount to Technical Mount transition in BJJ. Lea
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "Trap and roll preventing technical mount",
+      "description": "Mount to Technical Mount (Defender) film study: Trap and roll preventing technical mount.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/lhZV216v92M/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/lhZV216v92M?start=26",
+      "url": "https://www.youtube.com/watch?v=lhZV216v92M",
+      "duration": "PT143S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "Technical mount escape #1 Out the back",
       "description": "Mount to Technical Mount (Defender) film study: Technical mount escape #1 Out the back.",
       "thumbnailUrl": "https://i.ytimg.com/vi/NHrpJdU8wCQ/hqdefault.jpg",
@@ -190,6 +200,14 @@ Defending the Mount to Technical Mount transition requires recognizing the attac
 
 <p class="section-subtitle">Watch Mount to Technical Mount (Defender) in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=lhZV216v92M&start=26)
+
+<p class="clip-credit"><strong>Trap and roll preventing technical mount</strong> · 2:23 · <a href="https://www.youtube.com/watch?v=lhZV216v92M&t=26s" rel="noopener">Watch on YouTube from 0:26</a></p>
+
+</div>
 
 <div class="film-clip">
 

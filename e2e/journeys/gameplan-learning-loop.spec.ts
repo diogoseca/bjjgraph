@@ -21,7 +21,7 @@ async function setup(page: any, recommendations = true, runtime = true, beforeOp
     const cards = a._cardsOf(a.flashcards.decks[due]);
     const day = a._epochDay();
     a.prep[due] = 5; // old lesson credit used to cause false completion
-    a.srs[due] = Object.fromEntries(cards.slice(0, 2).map((c: any) => [a.qhash(c.q), [day - 1, 3, day - 4]]));
+    a.srs[due] = Object.fromEntries(cards.slice(0, 2).map((c: any) => [a.cardKey(c), [day - 1, 3, day - 4]]));
     a.settings.dailyGoal = recommendations ? 7 : 2;
     a._gameplanProvider = recommendations ? { status: "ready", kind: "learning-opportunity", stamp: a._gameplanStamp(),
       assumptions: ["Fixture: one declared Top start; gi; reoptimized model study scenario."],
@@ -63,6 +63,9 @@ async function noNewMaterial(page: any) {
 // the folded "Session details & queue", and a text read of it while the fold is closed reads what no player sees. So it
 // is read with the fold OPEN, opened by its own summary, and the fold is put back as it was (later steps open it themselves).
 async function inDetails(page: any, read: () => Promise<void>) {
+  // PUX1: with a card open the fold is on the list, behind ≡: there and back, the list's button bringing the card again
+  const listed = (await page.locator("[data-master-dock]").isVisible()) && !(await page.locator("[data-practice-details]").isVisible());
+  if (listed) await journey(page).masterList();
   const d = page.locator("[data-practice-details]");
   const was = await d.evaluate((el: HTMLDetailsElement) => el.open);
   if (!was) { await d.locator("> summary").scrollIntoViewIfNeeded(); await d.locator("> summary").click(); }
@@ -70,6 +73,9 @@ async function inDetails(page: any, read: () => Promise<void>) {
   await expect(page.locator('[data-session-section="Practice"]'), "the count line is visible").toBeVisible();
   await read();
   if (!was) { await d.locator("> summary").click(); await expect(d).not.toHaveAttribute("open", ""); }
+  // (back to a card only when there is one to open: a finished session's list says "Today's N are done", its button disabled,
+  // and the list is where the player is then, with "More new cards" on it)
+  if (listed && await page.locator("[data-master-start]").isEnabled()) await journey(page).startMaster();
 }
 // P1 moves the live review count to the queue details; the title stays compact.
 async function dueHeader(page: any, text: string) {
@@ -89,7 +95,7 @@ async function noDueHeader(page: any) {
 async function worthPlan(page: any) {
   await expect.poll(() => page.evaluate(() => (window as any).__neural._session?.plan?.order || null), { message: "the worth plan lands" }).toBe("worth");
   return page.evaluate(() => { const p = (window as any).__neural._session.plan;
-    return { queue: p.queue.slice(), dueCards: p.dueCards, newCards: p.newCards, total: p.total, overrun: p.overrun, positions: p.visits.length,
+    return { queue: p.queue.slice(), dueCards: p.dueCards, newCards: p.newCards, byValue: !!(p.value && p.value.status === "ok"), total: p.total, overrun: p.overrun, positions: p.visits.length,
       due: p.due.map((r: any) => r.key), fresh: p.fresh.length, first: p.visits[0].seat } });
 }
 async function worthLine(page: any, plan: any) {
@@ -98,7 +104,8 @@ async function worthLine(page: any, plan: any) {
     plan.positions + (plan.positions === 1 ? " position: " : " positions: ") + (plan.dueCards ? cards(plan.dueCards) + " to review \u00b7 " : "") +
     // ANKI1: new cards only when nothing is due, and a day of reviews says so; until then "N new, by how often they come up in
     // your rolls and how close you are to forgetting them"
-    (plan.newCards ? plan.newCards + " new, by how often they come up in your rolls" : "new cards come when nothing is due")));
+    // BLEND1 (v1.313.0): new cards that came by value say so; a plan priced without FLOW (cold) keeps the traffic words
+    (plan.newCards ? plan.newCards + (plan.byValue ? " new, by how much they raise your win chance" : " new, by how often they come up in your rolls") : "new cards come when nothing is due")));
 }
 // answer every card the session holds, through its own controls: Reveal, then Got it (or Review again for the first, when
 // `again`), the deck's next card, and the queue's own walk to the next unfinished row (`_sessionGraded`, 520 ms). ONE action
@@ -127,6 +134,9 @@ async function answerAll(page: any, touch: boolean, again = false) {
 }
 
 async function hit(page: any, selector: string, touch: boolean) {
+  // PUX1: while an ask is open the list (the session's details with it) waits behind ≡ in the navigation; a target of the
+  // list not on screen then is reached the way a player reaches it, ≡ first (a target inside the closed details is opened below)
+  if (selector !== "[data-master-list]" && await page.locator("[data-master-dock]").isVisible() && !(await page.locator(selector).first().isVisible()) && !(await page.locator("[data-practice-details]").first().isVisible())) await hit(page, "[data-master-list]", touch);
   // Scroll is deliberate here because the reader chose a section. The actual
   // hit still checks the measured centre, opacity and intercepting ancestors.
   const target = page.locator(selector).first();
@@ -150,12 +160,11 @@ async function hit(page: any, selector: string, touch: boolean) {
   if (touch) await page.touchscreen.tap(point.x, point.y); else await page.mouse.click(point.x, point.y);
 }
 
-// L1 (v1.290.0): Master the game opens as a list with one button, and its first card opens only on the press. These journeys
-// were written when the page opened on its first card, so each opens it the way a player now does: the row, then the button.
+// PUX1: Master the game opens on its first card again, by itself once the plan is in (between L1, v1.290.0, and PUX1 it opened
+// as a list whose button opened it): the row, then the card, open by itself or by the button (`startMaster`).
 async function openPractice(page: any, touch: boolean) {
   await hit(page, '[data-explore-stats] [data-b="due"]', touch);
-  await expect(page.locator("[data-master-start]"), "Master the game's button is ready").toBeEnabled({ timeout: 20_000 });
-  await hit(page, "[data-master-start]", touch);
+  await journey(page).startMaster(touch);
 }
 
 test("dashboard and opened plan share counts, target overrun and keyboard-accessible reasons", async ({ page, isMobile }) => {
@@ -290,9 +299,9 @@ test("post-grade callback can complete a mounted plan through shared-question cr
     let other = 0;
     for (const r of rows) for (const qh of r.questions) {
       const list: string[] = (a._sharedQ && a._sharedQ.get(qh)) || [r.key];
-      const via = list.find((k) => k !== r.key && (a._cardsOf(a.flashcards.decks[k]) || []).some((c: any) => a.qhash(c.q) === qh)) || r.key;
+      const via = list.find((k) => k !== r.key && (a._cardsOf(a.flashcards.decks[k]) || []).some((c: any) => a.cardKey(c) === qh)) || r.key;
       if (via !== r.key) { await a.hydrateDecks([via]); other++; }
-      const card = (a._cardsOf(a.flashcards.decks[via]) || []).find((c: any) => a.qhash(c.q) === qh);
+      const card = (a._cardsOf(a.flashcards.decks[via]) || []).find((c: any) => a.cardKey(c) === qh);
       if (!card) throw Error("no card for " + qh + " in " + via);
       a.gradeRecall(via, card, true);
     }
@@ -300,7 +309,7 @@ test("post-grade callback can complete a mounted plan through shared-question cr
     a._paintGameplanProgress(a._session);
     for (const r of a._session.plan.due.concat(a._session.plan.fresh)) for (const qh of r.questions) {
       if (a.srs[r.key] && a.srs[r.key][qh] && a.srs[r.key][qh][2] === a._epochDay()) continue;
-      const card = (a._cardsOf(a.flashcards.decks[r.key]) || []).find((c: any) => a.qhash(c.q) === qh);
+      const card = (a._cardsOf(a.flashcards.decks[r.key]) || []).find((c: any) => a.cardKey(c) === qh);
       if (card) a.gradeRecall(r.key, card, true);
     }
     // The learning owner's post-transaction seam; no inline onGrade is called.
@@ -477,7 +486,7 @@ test("P1-C: completion celebrates the real ledger and continuation appends to th
     await a.hydrateDecks(s.keys); a._gameplanProgress(s);
     for (const row of s.plan.due.concat(s.plan.fresh)) {
       const want = new Set(row.questions);
-      for (const c of a._cardsOf(a.flashcards.decks[row.key]).filter((c: any) => want.has(a.qhash(c.q)))) a.gradeRecall(row.key, c, true);
+      for (const c of a._cardsOf(a.flashcards.decks[row.key]).filter((c: any) => want.has(a.cardKey(c)))) a.gradeRecall(row.key, c, true);
     }
     a._onGameplanKnowledgeChanged({ reason: "grade", revision: a._knowledgeRevision });
   });
@@ -485,7 +494,7 @@ test("P1-C: completion celebrates the real ledger and continuation appends to th
   await expect(page.locator('[data-session-complete]'), "P1-C: the end card states the real ledger").toContainText("You reviewed " + before.total + " of " + before.total + " cards today.");
   await expect(page.locator('[data-plan-goal-progress]')).toHaveText("Reviewed " + before.total + "/" + before.total);
   await noDueHeader(page);
-  await hit(page, '[data-plan-more]', isMobile);
+  await hit(page, '[data-plan-more]', isMobile);   // (PUX1: the session done, "More new cards" stands under the end card)
   expect(await page.evaluate(() => (window as any).__originalSession === (window as any).__neural._session), "P1-C: same session after continuation").toBe(true);
   await expect.poll(() => page.locator('[data-session-row]').count()).toBeGreaterThan(before.keys);
   await expect(page.locator('[data-mini-q]:visible')).toHaveCount(1);

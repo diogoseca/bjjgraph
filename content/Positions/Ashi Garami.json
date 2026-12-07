@@ -824,7 +824,7 @@
   },
   "flashcards_family": [
     {
-      "question": "Why does inside space control determine who dominates any Ashi Garami entanglement?",
+      "question": "Ashi Garami: what decides who dominates the entanglement?",
       "answer": "Whoever occupies the inside space between the two players' hips controls rotational access to the trapped leg's heel, and so dominates the exchange. Inside space is the pocket between your hip and the opponent's hip where the trapped leg's knee line sits. The player with inside position can rotate the trapped foot across their centerline to expose the heel while denying the opponent that same rotation on their own leg. This is why every variant, from Outside Ashi to Saddle, is fundamentally a fight to establish knee-inside pressure before submitting. Losing the inside space means your attack stalls and the opponent begins advancing their own hierarchy, so it is contested continuously rather than won once.",
       "distractors": {
         "plausible": [
@@ -835,10 +835,11 @@
           "Rush the finish before space is won"
         ]
       },
-      "answer_line": "Own inside space, control heel"
+      "answer_line": "Own inside space, control heel",
+      "id": "1cad0cf3"
     },
     {
-      "question": "What makes the positional hierarchy the organizing principle of all leg entanglements?",
+      "question": "Ashi Garami: how should you work toward a submission?",
       "answer": "Every Ashi Garami variant sits on a control ladder running Outside Ashi to Inside Ashi to Cross Ashi to Saddle, with submission percentage rising as you climb. Higher positions progressively remove the defender's ability to hide the heel, rotate out, or recover base, which is why the mechanically sound approach is to advance the position before attempting a finish rather than forcing submissions from below. The hierarchy also tells both players how urgent the moment is: the attacker knows how close they are to a high-percentage finish, and the defender knows how hard to fight. Treating leg locks as a progression rather than isolated grabs is the single biggest conceptual shift modern methodology introduced.",
       "distractors": {
         "plausible": [
@@ -849,10 +850,11 @@
           "Skip straight to the heel hook"
         ]
       },
-      "answer_line": "Advance the hierarchy, then finish"
+      "answer_line": "Advance the hierarchy, then finish",
+      "id": "975fd5f3"
     },
     {
-      "question": "Why is heel exposure the pivotal variable in every Ashi Garami exchange regardless of variant?",
+      "question": "Ashi Garami, any variant: what decides if the finish is really there?",
       "answer": "Heel exposure is pivotal because rotational finishes only become available once the heel crosses past the entangling limb instead of staying hidden or straight. The most dangerous leg lock finishes rotate the knee and ankle to attack ligaments, and that rotation is denied while the foot stays straight or the heel is buried. Across all variants the attacker's job is to peel or rotate the trapped foot so the heel crosses their centerline, while the defender's mirror job is to keep the foot straight or bury the heel against the attacker's body. Because the heel can be exposed or hidden from nearly any position on the hierarchy, both players are constantly managing which way the trapped foot points. Reading heel exposure, rather than the name of the position, is what tells you whether a finish is genuinely available or still a bluff.",
       "distractors": {
         "plausible": [
@@ -863,10 +865,11 @@
           "Force the lock while heel is hidden"
         ]
       },
-      "answer_line": "Heel exposure decides the finish"
+      "answer_line": "Heel exposure decides the finish",
+      "id": "6b2994ac"
     },
     {
-      "question": "How does the bilateral nature of leg entanglements shape strategy for both players?",
+      "question": "Ashi Garami, both can attack legs: how do you win the exchange?",
       "answer": "Because most Ashi Garami configurations give both players simultaneous access to leg attacks, offense and defense happen at the same instant for each player. Unlike a top-bottom pin where one player clearly dominates, this reciprocity means committing fully to attacking one leg can expose your own heel to a counter-entanglement, turning your attack into their finish. The player who wins is usually the one who secures superior position quality, such as inside space and heel isolation, before initiating, rather than the more aggressive one. This shared-threat dynamic is why patience and position-before-submission discipline matter more here than raw speed or explosiveness.",
       "distractors": {
         "plausible": [
@@ -877,7 +880,8 @@
           "Commit fully, ignore your own leg"
         ]
       },
-      "answer_line": "Win via position, not aggression"
+      "answer_line": "Win via position, not aggression",
+      "id": "b77fdb7b"
     },
     {
       "question": "Why do connection points matter more than grip strength for holding a leg entanglement?",
@@ -924,7 +928,7 @@
   ],
   "flashcards_position": [
     {
-      "question": "What configuration defines ashi garami and separates it from ordinary guard positions?",
+      "question": "Ashi Garami: what leg setup sets it apart from ordinary guards?",
       "answer": "Ashi Garami exists when your legs entangle and isolate one of the opponent's legs against your hip, controlling its knee line and hip together. Unlike top-bottom guard hierarchies, both players occupy a roughly horizontal plane where neither has a decisive gravitational advantage, and both can potentially attack the isolated leg. The entanglement pins the trapped leg's rotation and extension, which is what converts a mere leg grab into a controlling position. This shared reciprocal structure, rather than positional dominance from above, is what makes it a leg-entanglement family rather than a conventional guard.",
       "distractors": {
         "plausible": [
@@ -935,10 +939,11 @@
           "Dive for the heel with no control"
         ]
       },
-      "answer_line": "Legs entangle to trap one leg"
+      "answer_line": "Legs entangle to trap one leg",
+      "id": "978eace7"
     },
     {
-      "question": "Why is inside space between the hips the master variable in every ashi garami exchange?",
+      "question": "Ashi Garami: what makes inside space between the hips matter most?",
       "answer": "Inside space is the master variable because whoever fills it with a knee or hip controls the trapped leg's rotation and blocks the opponent's reversal. Inside space refers to the gap between the entangling player's hip and the trapped leg, and occupying it dictates the mechanics of the position. Controlling it prevents the trapped leg from rotating free and blocks the opponent from establishing their own inside position to reverse the entanglement. Because advancement up the hierarchy from Outside Ashi toward Saddle is essentially a series of inside-space gains, the player who owns that pocket determines who can advance and who must defend. This is why both players fight for the inside line before either commits to a submission or an extraction.",
       "distractors": {
         "plausible": [
@@ -949,10 +954,11 @@
           "Abandon space, chase the foot"
         ]
       },
-      "answer_line": "Inside space controls rotation"
+      "answer_line": "Inside space controls rotation",
+      "id": "681568c1"
     },
     {
-      "question": "How does heel exposure govern which submissions are live for either player at any given moment?",
+      "question": "Ashi Garami: how does heel exposure decide which submissions are live?",
       "answer": "Heel exposure describes whether the trapped leg's heel is rotated outward and accessible or hidden behind a straight, aligned leg. When the heel is exposed, rotational attacks like the heel hook become mechanically available; when it is hidden through straight-leg alignment, those attacks are shut off and only lower-percentage threats like straight ankle locks remain. The same alignment principle works in reverse for defense, since keeping the heel hidden neutralizes the most dangerous finishes. Every angle change and grip adjustment in the entanglement is really a negotiation over whether a heel becomes exposed, making heel management the pivot around which the whole exchange turns.",
       "answer_line": "Exposed heel opens rotational subs",
       "distractors": {
@@ -963,10 +969,11 @@
         "trap": [
           "Force a heel hook on aligned leg"
         ]
-      }
+      },
+      "id": "ab6830fc"
     },
     {
-      "question": "What is the ashi garami hierarchy, and what does climbing it change mechanically?",
+      "question": "Ashi Garami hierarchy: what changes as you climb it?",
       "answer": "The hierarchy runs Outside Ashi-Garami, Inside Ashi-Garami, Cross Ashi-Garami, then Saddle, with each step adding inside-space and knee-line control. Climbing the hierarchy progressively rotates the entangling player toward the inside of the leg, which both tightens control and increases the natural exposure of the opponent's heel. Higher positions raise finishing percentage precisely because they combine tighter isolation of the leg with easier access to the heel and knee. The hierarchy is therefore not arbitrary ranking but a map of increasing mechanical leverage over the same trapped limb.",
       "distractors": {
         "plausible": [
@@ -977,7 +984,8 @@
           "Skip straight to the finish"
         ]
       },
-      "answer_line": "Tighter knee line, more heel shown"
+      "answer_line": "Tighter knee line, more heel shown",
+      "id": "2b1f6a34"
     },
     {
       "question": "Why are many ashi garami variations reciprocal threats rather than one-way control?",

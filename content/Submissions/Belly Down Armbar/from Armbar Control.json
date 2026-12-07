@@ -287,7 +287,7 @@
     ],
     "flashcards": [
       {
-        "question": "What anatomical structure does the belly down armbar finish primarily attack?",
+        "question": "Belly Down Armbar: what does the finish mainly attack?",
         "answer": "The belly down armbar primarily attacks the elbow joint by forcing hyperextension against the ulnar collateral ligament and joint capsule. The prone position creates a lever where the hip crease acts as the fulcrum against the posterior elbow, and the downward body weight combined with wrist curl generates extension force that stresses the ligaments preventing the elbow from bending backward.",
         "safety_critical": false,
         "answer_line": "Elbow joint hyperextension",
@@ -299,7 +299,8 @@
           "trap": [
             "Neck crank for the tap"
           ]
-        }
+        },
+        "id": "f3dc1747"
       },
       {
         "question": "They clasp their hands as you rotate belly-down — how do you beat that defense?",
@@ -535,7 +536,7 @@
     ],
     "flashcards": [
       {
-        "question": "What are the earliest cues that they are switching to a belly-down armbar finish?",
+        "question": "Belly-Down Armbar: what early cues show they are switching to it?",
         "answer": "The earliest cues are the attacker posting their far foot on the mat, consolidating both hands specifically onto your wrist in a tight monkey grip, and their near leg beginning to swing over your face in an arc. You may also feel a rotational pulling force on your trapped arm combined with their body weight shifting from beside you to over your arm. Recognizing these cues immediately is critical because the defensive window closes within 1-2 seconds.",
         "safety_critical": false,
         "answer_line": "Foot posts, leg swings over",
@@ -547,10 +548,11 @@
           "trap": [
             "Wait for the knee pinch"
           ]
-        }
+        },
+        "id": "e1c1ab5a"
       },
       {
-        "question": "When should you tap to the belly down armbar finish rather than continuing to defend?",
+        "question": "Belly-Down Armbar fully set: when do you tap?",
         "answer": "Tap immediately when the attacker has established the prone position with knees pinched and hips tight, and your arm begins to straighten against your resistance. The belly-down position amplifies force dramatically beyond the standard armbar, meaning the elbow reaches its structural limit much faster than you expect. If you feel your arm extending despite maximum defensive effort, tap before you feel a pop or sharp pain. There is no technical defense once the arm begins to straighten under prone body weight.",
         "safety_critical": true,
         "answer_line": "When your arm starts to straighten",
@@ -562,10 +564,11 @@
           "trap": [
             "When you feel the elbow pop"
           ]
-        }
+        },
+        "id": "e1440155"
       },
       {
-        "question": "What defensive options are available during the attacker's rotational transition?",
+        "question": "Belly-Down Armbar, as they rotate: what are your defensive options?",
         "answer": "During the transition, you can turn into the attacker and sit up to prevent the rotation from completing, explosively retract your arm during the mid-rotation grip vulnerability when dynamic movement stresses their grip, or hip escape away to recover closed guard while the attacker is committed to the rotational movement. All three options must be executed during the 1-2 second transition window before prone position is established.",
         "safety_critical": false,
         "answer_line": "Sit up, retract arm, or hip escape",
@@ -577,10 +580,11 @@
           "trap": [
             "Straighten arm to ease pressure"
           ]
-        }
+        },
+        "id": "1a9566a9"
       },
       {
-        "question": "Why does the hitchhiker escape fail against the belly-down armbar position?",
+        "question": "Belly-Down Armbar: why does the hitchhiker escape fail?",
         "answer": "The hitchhiker escape works against the standard supine armbar by rotating the arm under the attacker's hips and sliding the elbow across to escape. In the belly-down position, the attacker's entire body weight pins the arm against the mat, eliminating the space required for the rotational escape. The downward pressure vector makes it mechanically impossible to slide the elbow underneath, rendering the hitchhiker completely ineffective against the prone finish.",
         "safety_critical": false,
         "answer_line": "Body weight pins arm, no space",
@@ -592,10 +596,11 @@
           "trap": [
             "Spin the arm anyway and hold"
           ]
-        }
+        },
+        "id": "a5a17549"
       },
       {
-        "question": "How should you bridge when defending against the established belly-down armbar?",
+        "question": "Belly-Down Armbar established: which way do you bridge?",
         "answer": "Bridge laterally toward the trapped arm side rather than directly upward. Bridging up feeds energy into the attacker's downward pressure system and can accelerate arm extension by lifting the elbow into their hip fulcrum. Bridging laterally creates rotation that may shift the attacker off your arm and disrupt their knee pinch. However, if the prone position is fully established with tight control, bridging alone is unlikely to create escape and you should prioritize tapping safely over continued resistance.",
         "safety_critical": true,
         "answer_line": "Bridge sideways toward the arm",
@@ -607,7 +612,8 @@
           "trap": [
             "Bridge straight up into their hips"
           ]
-        }
+        },
+        "id": "a4060839"
       }
     ],
     "training_progressions": [
@@ -645,6 +651,23 @@
         "title": "Belly Down Arm Bar Escape:Basic",
         "channel": "Submissions101",
         "duration": 84
+      }
+    ],
+    "escape_clips": [
+      {
+        "escape": "Turn into the attacker",
+        "clips": [
+          {
+            "id": "AApmPQUUmYI",
+            "title": "Belly down arm bar escape breakdown",
+            "channel": "Anchorlinefitness",
+            "duration": 61,
+            "vertical": false,
+            "start": 26,
+            "front": true,
+            "verified": "2026-11-29"
+          }
+        ]
       }
     ]
   }

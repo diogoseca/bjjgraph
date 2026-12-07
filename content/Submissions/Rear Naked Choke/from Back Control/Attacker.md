@@ -74,7 +74,7 @@ description: "Learn to finish the rear naked choke from back control. Step-by-st
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which structures does the rear naked choke compress, and how does that cause unconsciousness?",
+      "name": "Rear Naked Choke: what does it compress to make them pass out?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The rear naked choke targets both carotid arteries on the lateral sides of the neck, compressing them simultaneously to restrict blood flow to the brain. The forearm blade compresses one carotid while the bicep of the supporting arm compresses the other. This bilateral vascular compression creates rapid cerebral hypoxia, which can produce unconsciousness in as few as four to six seconds when the choke is fully locked with proper forearm placement and sealed figure-four configuration."
@@ -82,7 +82,7 @@ description: "Learn to finish the rear naked choke from back control. Step-by-st
     },
     {
       "@type": "Question",
-      "name": "They have two-on-one on your choking wrist from back control — how do you break it?",
+      "name": "Back Control, two-on-one on your choking wrist: how do you break it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Use your free hand to target the weakest link in their grip chain, typically the fingers of the top hand. Peel individual fingers to break the grip, then immediately pummel the freed choking arm toward the neck before they can re-establish the defense. Alternatively, use a wrist rotation combined with elbow drive to power through a weakened grip. If the two-on-one persists, switch to attacking their defending arms with a gift wrap or transition to armbar from back, forcing them to release the wrist defense to address the new threat."
@@ -90,7 +90,7 @@ description: "Learn to finish the rear naked choke from back control. Step-by-st
     },
     {
       "@type": "Question",
-      "name": "What is the correct forearm placement to ensure a blood choke rather than a trachea crush?",
+      "name": "Rear Naked Choke: where does your forearm sit for a blood choke?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The soft inner blade of the forearm must sit flat against the lateral side of the neck, with the radius bone rotated away from the throat. The forearm should settle into the groove between the chin and the collarbone, with the crook of the elbow centered directly under the chin. The trachea should sit in the open space of the elbow crook with no direct pressure on it. If you feel hard bone pressing against the front of the throat, your forearm is rotated incorrectly and needs adjustment before applying any squeeze pressure."
@@ -98,7 +98,7 @@ description: "Learn to finish the rear naked choke from back control. Step-by-st
     },
     {
       "@type": "Question",
-      "name": "They tuck their chin as you insert the choking arm — how do you make space underneath?",
+      "name": "Rear Naked Choke entry, they tuck their chin: how do you open space?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Push their forehead back with your supporting palm to tilt the head and open a gap between chin and chest. Alternatively, use a windshield-wiper pummeling motion with the choking arm to swim underneath the chin through the narrow gap, or shift your hips to one side so the angle change opens the far side of the neck. If the chin tuck is extremely tight, threaten an alternative attack like a collar grip or arm attack to force them to address the new threat, momentarily opening the neck."
@@ -106,7 +106,7 @@ description: "Learn to finish the rear naked choke from back control. Step-by-st
     },
     {
       "@type": "Question",
-      "name": "What are the critical safety considerations when applying the rear naked choke in training?",
+      "name": "Rear Naked Choke in training: how do you apply it safely?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Apply the choke slowly and progressively over at least three to five seconds, and release immediately at any tap, limpness, or distress signal. Never snap or jerk the choke into position, and ensure the forearm presses the carotid arteries rather than the trachea. Always verify your partner has at least one hand free to tap, or listen for verbal tap signals, and never hold a choke past the tap regardless of circumstances. Monitor your partner for thirty seconds after release to confirm full consciousness and normal breathing."
@@ -114,7 +114,7 @@ description: "Learn to finish the rear naked choke from back control. Step-by-st
     },
     {
       "@type": "Question",
-      "name": "After your partner taps to the rear naked choke, how do you release and monitor them?",
+      "name": "Rear Naked Choke, partner taps: how do you release and watch them?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Upon receiving any tap signal, immediately release the choking arm and remove all pressure from the neck. Release hooks or body triangle to free your partner's body. Gently guide them to a side-lying recovery position rather than letting them collapse face-down. Monitor their consciousness and breathing for at least thirty seconds. If they lost consciousness, keep them lying on their side, do not allow them to stand, and wait until they are fully alert and oriented before allowing any further activity. If consciousness does not return within fifteen seconds, seek immediate medical assistance."

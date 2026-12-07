@@ -260,12 +260,21 @@
     ],
     "clips": [
       {
+        "id": "XoiB1D2WJwE",
+        "title": "Dead Orchard Instructional (Part 1)",
+        "channel": "10th Planet Portland",
+        "duration": 111,
+        "vertical": false,
+        "start": 60,
+        "front": true,
+        "verified": "2026-12-01"
+      },
+      {
         "id": "jT4wPY2Dc_U",
         "title": "Dead Orchard Armbar from Rubber Guard",
         "channel": "James O'Brien",
         "duration": 88,
         "vertical": false,
-        "front": true,
         "verified": "2026-11-16"
       }
     ]
@@ -345,8 +354,9 @@
     ],
     "flashcards": [
       {
-        "question": "Against Armbar from Dead Orchard Control, what connection do you address first?",
-        "answer": "Keep both elbows compact before the holder isolates a wrist."
+        "question": "Armbar from Dead Orchard Control, defending: what do you do first?",
+        "answer": "Keep both elbows compact before the holder isolates a wrist.",
+        "id": "1efaf2be"
       },
       {
         "question": "Against Armbar from Dead Orchard Control, when must you stop moving?",

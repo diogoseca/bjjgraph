@@ -64,7 +64,7 @@ description: "Waiter Sweep (defender): A deep-half player supporting your elevat
     },
     {
       "@type": "Question",
-      "name": "Waiter Sweep (top): What must you preserve before the tipping direction is controlled?",
+      "name": "Waiter Sweep on top: what must you keep before they control your fall?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Preserve hand or foot support before the opponent controls the tipping direction."
@@ -88,7 +88,7 @@ description: "Waiter Sweep (defender): A deep-half player supporting your elevat
     },
     {
       "@type": "Question",
-      "name": "Waiter Sweep (top): Once the reversal removes your base, what is appropriate?",
+      "name": "Waiter Sweep on top, the reversal takes your base: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Accept a controlled reversal if balance is lost rather than risking a shoulder or knee."

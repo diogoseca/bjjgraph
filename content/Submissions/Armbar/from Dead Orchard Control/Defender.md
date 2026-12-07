@@ -56,7 +56,7 @@ description: "Recognize Armbar from Dead Orchard Control and interrupt its requi
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Against Armbar from Dead Orchard Control, what connection do you address first?",
+      "name": "Armbar from Dead Orchard Control, defending: what do you do first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Keep both elbows compact before the holder isolates a wrist."

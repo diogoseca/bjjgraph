@@ -369,12 +369,13 @@
     "safety_considerations": "The Electric Chair Transition involves significant pressure on the opponent's knee, hip, and groin area. Apply the splitting pressure progressively over several seconds rather than explosively to allow partners time to tap if necessary. Partners with limited hip flexibility or existing knee/groin injuries should communicate limitations before drilling. The transition itself is relatively safe, but the resulting Electric Chair position carries submission risk requiring careful pressure application. Tap early when caught in training - the compression nature of the Electric Chair can cause injury before pain fully registers.",
     "clips": [
       {
-        "id": "sMbaY4vG2mM",
-        "title": "Electric Chair - Lockdown Half Guard",
-        "channel": "Brandon Mccaghren",
-        "duration": 42,
+        "id": "Mpy_9vGEbeE",
+        "title": "Technique: How to do the Electric Chair submission",
+        "channel": "Trillo Jiujitsu Academy",
+        "duration": 117,
         "vertical": false,
-        "front": true
+        "front": true,
+        "verified": "2026-12-02"
       },
       {
         "id": "adarj-QUB4Y",
@@ -480,7 +481,7 @@
     ],
     "flashcards": [
       {
-        "question": "Earliest cue that an Electric Chair transition is starting from the lockdown?",
+        "question": "Electric Chair from Lockdown: what is the first sign they're starting?",
         "answer": "The earliest cue is the bottom player establishing a deep underhook reaching across your back to your far lat or belt area. This grip change signals their intent to transition from standard lockdown retention to the Electric Chair attack sequence. Recognizing and contesting this underhook immediately is your best defensive opportunity, as all subsequent Electric Chair mechanics depend on this upper body control being established.",
         "answer_line": "Deep underhook to far lat",
         "distractors": {
@@ -491,10 +492,11 @@
           "trap": [
             "Ignore grip, watch legs only"
           ]
-        }
+        },
+        "id": "2253a499"
       },
       {
-        "question": "Why is sitting back away from the pressure the worst response to the Electric Chair?",
+        "question": "Electric Chair: what makes sitting back the worst response?",
         "answer": "Leaning back creates space for the bottom player to achieve full hip extension and the perpendicular angle that maximizes splitting pressure. The Electric Chair mechanism requires the attacker to elevate your trapped leg and angle their body - both actions become easier when you create distance. Forward pressure compresses their space, limits hip extension, and prevents the angle creation that makes the position dangerous.",
         "answer_line": "Gives space for hip extension",
         "distractors": {
@@ -505,10 +507,11 @@
           "trap": [
             "Creates safe escape distance"
           ]
-        }
+        },
+        "id": "1be5d686"
       },
       {
-        "question": "They have the underhook and are reaching for your ankle — best defensive action right now?",
+        "question": "Electric Chair, they underhook and reach for your ankle: best move?",
         "answer": "This grip change is the attacker's most vulnerable moment because they've released upper body control to reach for the ankle. Immediately drive heavy crossface pressure forward to flatten them while pulling your near foot away from their reaching hand. If you can deny the ankle grip while maintaining forward pressure, the Electric Chair loses its splitting action and reverts to a standard lockdown battle you can work to escape.",
         "answer_line": "Crossface forward, pull foot",
         "distractors": {
@@ -519,10 +522,11 @@
           "trap": [
             "Let go and scoot backward"
           ]
-        }
+        },
+        "id": "822edd72"
       },
       {
-        "question": "When should you attempt the windshield wiper leg extraction and what risk does it carry?",
+        "question": "Electric Chair: when do you use the windshield wiper, at what risk?",
         "answer": "Attempt the windshield wiper when the transition is progressing past the point where grip stripping is viable - when both the underhook and ankle grip are established but before full elevation is achieved. The primary risk is that the rotation exposes the crab ride hook position. If the bottom player recognizes and follows your rotation rather than fighting to maintain the Electric Chair path, they can transition directly to the Truck, which presents an equally dangerous set of submission threats.",
         "answer_line": "Late-stage, risks Truck entry",
         "distractors": {
@@ -533,10 +537,11 @@
           "trap": [
             "Anytime, no real risk"
           ]
-        }
+        },
+        "id": "07dbbe7a"
       },
       {
-        "question": "How does the limp leg concept help defend against the Electric Chair Transition?",
+        "question": "Electric Chair: what should you do with your trapped leg?",
         "answer": "The limp leg concept involves deliberately relaxing your trapped leg rather than tensing against the lockdown. A stiff leg provides the attacker with a rigid lever that amplifies their lockdown extension force, making elevation easier and the submission pressure more effective. A relaxed leg absorbs force, reduces the mechanical advantage of the lockdown lever, and creates more mobility for circular extraction motions when escape opportunities arise.",
         "answer_line": "Relax leg to kill the lever",
         "distractors": {
@@ -547,10 +552,11 @@
           "trap": [
             "Stiffen leg, feed the lever"
           ]
-        }
+        },
+        "id": "1f4474f6"
       },
       {
-        "question": "They elevate your leg and the splitting pressure builds — what is your escape sequence in order?",
+        "question": "Electric Chair, they lift your leg: what is your escape order?",
         "answer": "First, drive your chest weight forward aggressively to deny further angle creation. Second, use your free hand to attack the ankle grip by prying their fingers or pulling your foot away. Third, drive your free leg's knee toward the mat on the lockdown side to counter the elevation force. Fourth, work to separate their lockdown feet by using knee pressure against their triangle. The key is addressing these in order rather than scrambling, as each step reduces the position's effectiveness incrementally.",
         "answer_line": "Chest, ankle, knee, then feet",
         "distractors": {
@@ -561,7 +567,8 @@
           "trap": [
             "Scramble everything at once"
           ]
-        }
+        },
+        "id": "1da4ea0f"
       }
     ],
     "training_progressions": [
@@ -592,6 +599,7 @@
         "title": "Lockdown and Electric Chair counters and escapes for Jiu-Jitsu, MMA and…",
         "channel": "Street Jitsu",
         "duration": 285,
+        "start": 183,
         "vertical": false,
         "front": true
       }

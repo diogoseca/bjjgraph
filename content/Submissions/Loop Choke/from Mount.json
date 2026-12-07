@@ -359,7 +359,7 @@
         }
       },
       {
-        "question": "What immediate actions must you take when your training partner taps to the loop choke?",
+        "question": "Loop Choke, they tap: what do you do right away?",
         "answer": "Upon feeling or hearing a tap, you must immediately release both collar grips completely and remove all chest pressure by sitting back to neutral mount position. After release, check your partner's alertness and awareness before continuing training. Allow a minimum of 60 seconds recovery time before resuming. Never hesitate or delay the release, and never question whether the tap was 'real' - all tap signals must be honored instantly without exception. This immediate response is a fundamental safety requirement that prevents injury and maintains trust in the training environment.",
         "safety_critical": true,
         "answer_line": "Release grips instantly, sit back",
@@ -371,7 +371,8 @@
           "trap": [
             "Hold a few seconds to be sure"
           ]
-        }
+        },
+        "id": "3578af5a"
       },
       {
         "question": "They posture up and frame while you hold the deep collar grip in mount: what stops the escape?",
@@ -481,12 +482,21 @@
     ],
     "clips": [
       {
+        "id": "Cmt1Fh2TzqY",
+        "title": "Loop choking from mount is amazing!",
+        "channel": "Sticks and Stones BJJ",
+        "duration": 135,
+        "vertical": false,
+        "start": 68,
+        "front": true,
+        "verified": "2026-11-29"
+      },
+      {
         "id": "Ku6XZn4SMEY",
         "title": "Awesome \"Standing\" attack : Loop Choke",
         "channel": "Johnny Jitsu",
         "duration": 98,
-        "vertical": false,
-        "front": true
+        "vertical": false
       }
     ]
   },
@@ -599,7 +609,7 @@
         }
       },
       {
-        "question": "When should you tap to the loop choke rather than continue attempting to escape?",
+        "question": "Loop Choke, defending: at what point must you tap?",
         "answer": "You should tap immediately when you feel bilateral compression on both carotid arteries with the attacker's weight committed to the finish and both grips fully established in the diagonal configuration. Once the loop is locked with proper vectors and the attacker's chest weight is driving the pressure, unconsciousness can occur within 8-12 seconds. There is no safe escape window once the choke is fully applied with correct mechanics. Continuing to resist a properly locked blood choke risks loss of consciousness, which is far more dangerous than tapping and resetting. In training, always err on the side of tapping early.",
         "safety_critical": true,
         "answer_line": "Tap at bilateral neck pressure",
@@ -611,7 +621,8 @@
           "trap": [
             "Fight through it, it'll pass"
           ]
-        }
+        },
+        "id": "f95f23ac"
       },
       {
         "question": "Why strip the lapel grip rather than the deep collar grip when defending the loop choke in mount?",
@@ -687,8 +698,7 @@
         "title": "Loop choke escape",
         "channel": "Ninja Pinto",
         "duration": 60,
-        "vertical": false,
-        "front": true
+        "vertical": false
       }
     ]
   },

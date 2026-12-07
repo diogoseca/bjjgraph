@@ -49,7 +49,7 @@ description: "Master the Kimura shoulder lock from front headlock in BJJ. Learn 
       "name": "Front Headlock to Turtle to Kimura",
       "description": "Kimura from Front Headlock film study: Front Headlock to Turtle to Kimura.",
       "thumbnailUrl": "https://i.ytimg.com/vi/H8falUKaNMQ/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/H8falUKaNMQ",
+      "embedUrl": "https://www.youtube.com/embed/H8falUKaNMQ?start=24",
       "url": "https://www.youtube.com/watch?v=H8falUKaNMQ",
       "duration": "PT125S"
     },
@@ -121,9 +121,9 @@ This submission integrates naturally into front headlock attack systems. When yo
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=H8falUKaNMQ)
+![](https://www.youtube.com/watch?v=H8falUKaNMQ&start=24)
 
-<p class="clip-credit"><strong>Front Headlock to Turtle to Kimura</strong> · 2:05 · <a href="https://www.youtube.com/watch?v=H8falUKaNMQ" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Front Headlock to Turtle to Kimura</strong> · 2:05 · <a href="https://www.youtube.com/watch?v=H8falUKaNMQ&t=24s" rel="noopener">Watch on YouTube from 0:24</a></p>
 
 </div>
 

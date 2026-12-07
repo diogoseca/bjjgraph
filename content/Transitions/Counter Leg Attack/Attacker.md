@@ -180,6 +180,16 @@ description: "How to execute Counter Leg Attack in BJJ. Attacking perspective wi
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "Countering a Heel Hook from Inside Sankaku with Your Own Heel Hook",
+      "description": "Counter Leg Attack (Attacker) film study: Countering a Heel Hook from Inside Sankaku with Your Own Heel Hook.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/2guA4f7IYhQ/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/2guA4f7IYhQ?start=27",
+      "url": "https://www.youtube.com/watch?v=2guA4f7IYhQ",
+      "duration": "PT263S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "Inside Sankaku Counter Series | 2 of 5 | Inside Ashi Dive",
       "description": "Counter Leg Attack (Attacker) film study: Inside Sankaku Counter Series | 2 of 5 | Inside Ashi Dive.",
       "thumbnailUrl": "https://i.ytimg.com/vi/7Uc1sEPs5hw/hqdefault.jpg",
@@ -214,6 +224,14 @@ Strategically, the Counter Leg Attack should be viewed as a last-resort option w
 
 <p class="section-subtitle">Watch Counter Leg Attack (Attacker) in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=2guA4f7IYhQ&start=27)
+
+<p class="clip-credit"><strong>Countering a Heel Hook from Inside Sankaku with Your Own Heel Hook</strong> · 4:23 · <a href="https://www.youtube.com/watch?v=2guA4f7IYhQ&t=27s" rel="noopener">Watch on YouTube from 0:27</a></p>
+
+</div>
 
 <div class="film-clip">
 

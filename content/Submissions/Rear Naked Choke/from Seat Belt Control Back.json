@@ -452,12 +452,21 @@
     ],
     "clips": [
       {
+        "id": "8tdVE2zgjXw",
+        "title": "Details on finishing the rear naked choke",
+        "channel": "Wrecking Crew BJJ",
+        "duration": 56,
+        "vertical": false,
+        "start": 33,
+        "front": true,
+        "verified": "2026-11-30"
+      },
+      {
         "id": "3H5ZyHEHfpI",
         "title": "RNC Details From Seatbelt",
         "channel": "TeachMeGrappling Coach Brian",
         "duration": 133,
-        "vertical": false,
-        "front": true
+        "vertical": false
       },
       {
         "id": "Sb-atqD_TqQ",

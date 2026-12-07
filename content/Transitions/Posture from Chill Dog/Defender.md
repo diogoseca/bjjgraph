@@ -56,7 +56,7 @@ description: "Posture from Chill Dog (defender): Keep the opposing hand on the m
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Posture from Chill Dog (bottom): What denies their elbow an easy return inside?",
+      "name": "Chill Dog bottom: what stops their elbow getting back inside easily?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The connected arm wrap and knee support retain New York isolation while the opponent attempts to recover posture."
@@ -64,7 +64,7 @@ description: "Posture from Chill Dog (defender): Keep the opposing hand on the m
     },
     {
       "@type": "Question",
-      "name": "Posture from Chill Dog (bottom): How can you support the high leg as they lift?",
+      "name": "Chill Dog bottom, they lift: how do you support your high leg?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Use hip angle and knee support to retain posture control while it remains comfortable; avoid pulling a distant foot."
@@ -72,7 +72,7 @@ description: "Posture from Chill Dog (defender): Keep the opposing hand on the m
     },
     {
       "@type": "Question",
-      "name": "Posture from Chill Dog (bottom): What should remain cleared during their posture attempt?",
+      "name": "Chill Dog bottom, they try to posture: what must stay cleared?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Retain the cleared head-side connection along with the arm trap; allowing the head back inside can undo the Chill Dog checkpoint."
@@ -80,7 +80,7 @@ description: "Posture from Chill Dog (defender): Keep the opposing hand on the m
     },
     {
       "@type": "Question",
-      "name": "Posture from Chill Dog (bottom): Where does your forearm resist their return to center?",
+      "name": "Chill Dog bottom: where does your forearm block them recentering?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The inside forearm acts as a supported barrier against the opponent returning their head and shoulder into the space."
@@ -88,7 +88,7 @@ description: "Posture from Chill Dog (defender): Keep the opposing hand on the m
     },
     {
       "@type": "Question",
-      "name": "Posture from Chill Dog (bottom): Their elbow is free and the high leg falls; what now?",
+      "name": "Chill Dog, their elbow is free and your high leg falls: what now?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Switch to guard retention as the old control opens, using the frame and hip movement to rebuild knee space."

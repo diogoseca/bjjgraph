@@ -254,7 +254,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the primary control point that must be established first during deep half entry?",
+        "question": "Deep Half Entry: what main control point must you get first?",
         "answer": "The deep underhook on the opponent's near leg is the primary control that must be established first. Your shoulder should be positioned against the inside of their thigh with your hand gripping behind their knee or reaching toward their far hip. This underhook serves as the anchor point for the entire rotation and provides the foundational control necessary to complete the entry safely.",
         "answer_line": "Deep underhook on near leg",
         "distractors": {
@@ -265,10 +265,11 @@
           "trap": [
             "Reach for a collar grip"
           ]
-        }
+        },
+        "id": "523c2641"
       },
       {
-        "question": "During deep half entry, where should your head be and why is that position critical?",
+        "question": "Deep Half Entry: where should your head be?",
         "answer": "Proper head position is critical because it prevents the opponent from applying shoulder pressure that could flatten you out and shut down the entry. Your head should be positioned below the line of the opponent's hips, with your face looking toward their far hip rather than up at their chest. This low head position removes the angle they need to apply downward pressure and allows you to complete the rotation underneath their center of gravity.",
         "answer_line": "Head below their hip line",
         "distractors": {
@@ -279,10 +280,11 @@
           "trap": [
             "Keep head up, chest to chest"
           ]
-        }
+        },
+        "id": "044e0566"
       },
       {
-        "question": "Your opponent posts and limp legs out of your deep half underhook — how do you adjust?",
+        "question": "Deep Half, they post and limp leg out of your underhook: what now?",
         "answer": "Immediately follow the retreating leg by scooting your hips forward to maintain connection. If you can re-secure the underhook, pull the leg tight and continue with the entry. If the leg is fully extracted, do not remain flat on your back. Transition to single leg X guard by hooking their remaining leg with your feet, or sit up aggressively to pursue a single leg takedown on the retreating leg. The key is recognizing the counter within the first second and transitioning rather than fighting to save a lost position.",
         "answer_line": "Chase leg, switch to single leg X",
         "distractors": {
@@ -293,10 +295,11 @@
           "trap": [
             "Hold position, don't move hips"
           ]
-        }
+        },
+        "id": "9017922c"
       },
       {
-        "question": "What is the most critical hip movement in the deep half entry sequence?",
+        "question": "Deep Half Entry: what is your first hip movement?",
         "answer": "The most critical hip movement is the initial shrimp/hip escape that creates the 2-3 inches of space needed to begin rotation. Without this space creation, the entire entry is impossible because your opponent's chest pressure pins you flat. The hip escape must be performed while maintaining frame contact with your top arm. The secondary critical hip movement is the rotation itself, where your hips swing away from your opponent as your upper body threads underneath them, creating the perpendicular T-shape body alignment.",
         "answer_line": "Shrimp to create space first",
         "distractors": {
@@ -307,10 +310,11 @@
           "trap": [
             "Push chest into opponent"
           ]
-        }
+        },
+        "id": "fc5c2a45"
       },
       {
-        "question": "What grip requirements must be met before you commit to the full rotation into deep half?",
+        "question": "Deep Half Entry: what grip do you need before the full rotation?",
         "answer": "You need a deep underhook on the opponent's near leg, shoulder wedged into their inner thigh and hand reaching at least behind their knee. Your top arm must be free and actively framing against their shoulder or hip to manage distance during rotation. No grips on the opponent's upper body are needed for the entry itself, but the underhook depth is absolutely non-negotiable. A shallow underhook that only reaches their knee will fail against any sprawl counter.",
         "distractors": {
           "plausible": [
@@ -321,7 +325,8 @@
             "Both hands gripping their belt"
           ]
         },
-        "answer_line": "Deep underhook past the knee"
+        "answer_line": "Deep underhook past the knee",
+        "id": "dd577223"
       },
       {
         "question": "What is the optimal timing window for initiating the deep half entry?",
@@ -352,7 +357,7 @@
         "answer_line": "No — break crossface first"
       },
       {
-        "question": "What direction of force should you apply with the underhook once deep half is established?",
+        "question": "Deep Half: which way do you move their leg with your underhook?",
         "answer": "Pull the opponent's near leg tight toward your own chest and slightly upward with a curling motion, eliminating all slack. Drawing their thigh into your body removes their ability to extract the leg and loads their weight onto your shoulder and upper back, creating the fulcrum for sweeps. Never push the leg away or outward. Combined with hip elevation, this pull generates the leverage that makes all deep half sweeps effective.",
         "distractors": {
           "plausible": [
@@ -363,10 +368,11 @@
             "Release grip and reset angle"
           ]
         },
-        "answer_line": "Pull the leg tight and curl up"
+        "answer_line": "Pull the leg tight and curl up",
+        "id": "e944aac7"
       },
       {
-        "question": "Your waiter sweep is blocked because they widened their base — what chain attack follows?",
+        "question": "Waiter Sweep, they widen their base to block it: what chain follows?",
         "answer": "When the opponent widens their base to block the waiter sweep, their weight shifts laterally and their far leg moves away from your hook. This opens the old school sweep in the opposite direction: maintain your underhook and use the far leg hook to load their weight, then drive your hips upward and roll them over the near side. If they post that hand, the rolling back take becomes available by continuing the momentum underneath them. The key principle is that every defensive reaction to one sweep opens a different sweep angle. A widened base defends the waiter but exposes the old school and back take.",
         "answer_line": "Old school sweep, then back take",
         "distractors": {
@@ -377,10 +383,11 @@
           "trap": [
             "Abandon underhook, reset guard"
           ]
-        }
+        },
+        "id": "ca023e8b"
       },
       {
-        "question": "What are the entry requirements that must exist before attempting deep half from half guard bottom?",
+        "question": "Deep Half Entry, half guard bottom: what must be there before you try?",
         "answer": "Four conditions must be present: first, you must have your inside leg controlling opponent's leg in half guard to maintain the fundamental entanglement. Second, your opponent must have their weight committed forward or at minimum distributed over their trapped leg, not sitting back in base. Third, you must have the ability to create at least minimal space through a frame or hip escape. Fourth, the near-side underhook must be available, meaning opponent has not established an overhook or whizzer that blocks your bottom arm from threading underneath their thigh. If any of these conditions is absent, work to create them before attempting the entry.",
         "answer_line": "Leg control, forward weight, space",
         "distractors": {
@@ -391,10 +398,11 @@
           "trap": [
             "Opponent's weight sitting back"
           ]
-        }
+        },
+        "id": "4928e42a"
       },
       {
-        "question": "With a strong crossface in half guard, how do you create the angle for deep half entry?",
+        "question": "Half Guard, strong crossface: how do you make the deep half angle?",
         "answer": "When facing strong crossface, use your inside hand to frame against their crossface arm at the bicep or wrist to create momentary separation. Simultaneously execute a sharp hip escape away from them to create the angle. As the crossface loosens from the angle change, swim your head underneath their arm by turning your face toward their hips. The hip escape is the primary tool because the crossface becomes less effective when your body angle changes significantly.",
         "answer_line": "Frame arm, hip escape, swim head",
         "distractors": {
@@ -405,10 +413,11 @@
           "trap": [
             "Push straight into the crossface"
           ]
-        }
+        },
+        "id": "2bf9b7dc"
       },
       {
-        "question": "What is the most critical hip movement during the Deep Half Entry?",
+        "question": "Deep Half Entry: which way does your hip escape go?",
         "answer": "The diagonal hip escape away from the opponent is the most critical movement. This creates the angular pathway needed to thread your head underneath the opponent's hips. Without this hip escape, your body remains square to the opponent and there is no space to slide underneath their center of gravity. The hip escape should move your hips toward the opponent's far leg side, opening the channel between their legs and your upper body.",
         "answer_line": "Diagonal hip escape away",
         "distractors": {
@@ -419,10 +428,11 @@
           "trap": [
             "Stay square, push forward"
           ]
-        }
+        },
+        "id": "62cc8ada"
       },
       {
-        "question": "What grip must be established before committing to the deep half entry dive?",
+        "question": "Deep Half Entry: what grip must you get before you dive?",
         "answer": "The underhook on the trapped leg side must be established before committing to the entry. This underhook serves as the primary control mechanism throughout the transition and eventually becomes the deep underhook on the far leg in the completed deep half guard. Without this underhook, you have no control over the opponent's position during the entry and risk being flattened or having your head trapped underneath with no way to create sweep leverage.",
         "answer_line": "Underhook the trapped leg side",
         "distractors": {
@@ -433,10 +443,11 @@
           "trap": [
             "Dive head first, grip later"
           ]
-        }
+        },
+        "id": "994f2289"
       },
       {
-        "question": "Your opponent posts their free leg wide as you begin the entry - how do you adjust?",
+        "question": "Deep Half Entry, they post their free leg wide: how do you adjust?",
         "answer": "When the opponent posts wide, they are creating a stable base that makes the entry more difficult. Use your free hand to push or pull their posted leg to destabilize their wide base. Alternatively, apply lockdown on their trapped leg to pull them forward, collapsing their base and recreating the forward weight commitment you need. You can also switch to attacking the posted leg directly with a single leg X entry rather than forcing the deep half against their strengthened base.",
         "answer_line": "Attack the wide posted leg",
         "distractors": {
@@ -447,10 +458,11 @@
           "trap": [
             "Abandon leg control, retreat"
           ]
-        }
+        },
+        "id": "e800caf3"
       },
       {
-        "question": "What conditions must exist before attempting the Deep Half Entry from Half Guard?",
+        "question": "Half Guard: what conditions must exist before a Deep Half Entry?",
         "answer": "You need secure half guard entanglement on their leg, at least one frame or underhook, their weight committed forward, and mobile hips. The frame or underhook prevents complete flattening, the forward pressure gives you weight to get underneath, and hip mobility lets you create the entry angle through hip escape. If any of these conditions is missing, the entry will likely fail and leave you in a compromised position.",
         "distractors": {
           "plausible": [
@@ -461,10 +473,11 @@
             "Loose leg control, hips squared"
           ]
         },
-        "answer_line": "Entanglement, frame, forward weight"
+        "answer_line": "Entanglement, frame, forward weight",
+        "id": "4176857a"
       },
       {
-        "question": "The opponent applies a whizzer as you attempt to establish the underhook - what is your response?",
+        "question": "Deep Half Entry, they whizzer as you go for the underhook: response?",
         "answer": "The whizzer can actually facilitate the entry. As the opponent overhooks your arm, duck your head deeper underneath their body and use the rotational pressure of the whizzer to assist sliding underneath. The whizzer pushes your shoulder down and inward, which aligns with the direction you want to travel for the entry. Alternatively, if the whizzer is too tight, switch to a different attack such as the old school sweep or back take that exploits the whizzer grip positioning.",
         "answer_line": "Duck head deeper, use the whizzer",
         "distractors": {
@@ -475,10 +488,11 @@
           "trap": [
             "Stop and abandon the entry"
           ]
-        }
+        },
+        "id": "a6739543"
       },
       {
-        "question": "What is the most common failure point during the Deep Half Entry and how do you prevent it?",
+        "question": "Deep Half Entry: what is the most common failure point?",
         "answer": "The most common failure point is getting your head trapped underneath the opponent without having the underhook secured on the far leg. This creates a stuck position where you have no control and the opponent can flatten you with crossface pressure. Prevent this by always establishing the underhook before committing to the dive, and by maintaining continuous leg control that prevents the opponent from extracting and passing during the transition.",
         "answer_line": "Head trapped, no underhook secured",
         "distractors": {
@@ -489,10 +503,11 @@
           "trap": [
             "Rushing the head under first"
           ]
-        }
+        },
+        "id": "d81c7076"
       },
       {
-        "question": "How does the direction of force change during the Deep Half Entry transition?",
+        "question": "Deep Half Entry: how does the direction of your force change?",
         "answer": "The direction of force changes from lateral to diagonal to rotational. Initially, you apply lateral force through the hip escape to create the entry angle. During the dive, force becomes diagonal as you thread underneath at an angle toward the opponent's far hip. Once established in deep half, force becomes rotational as your shoulder wedge and underhook create the circular leverage needed for sweeps. Understanding this force progression helps you apply the right type of pressure at each phase.",
         "answer_line": "Lateral to diagonal to rotational",
         "distractors": {
@@ -503,17 +518,21 @@
           "trap": [
             "Straight linear force throughout"
           ]
-        }
+        },
+        "id": "cd08468b"
       }
     ],
     "safety_considerations": "Deep half entry is generally a low-risk technique when practiced with proper progression and control. The primary safety considerations include protecting your neck during rotation by maintaining good posture and not allowing your head to be pushed into dangerous angles. Beginners should avoid forcing the entry against heavy resistance until they have developed proper mechanics, as this can result in neck strain. When drilling, partners should apply gradual resistance rather than explosive movements to allow the practitioner to develop timing safely. Pay particular attention to your bottom shoulder during the rotation: ensure you are rotating on your shoulder blade rather than the tip of the shoulder to avoid joint stress. During live training, if you find yourself stuck mid-rotation with opponent applying heavy pressure, do not continue forcing the movement. Instead, work back to half guard or accept the positional disadvantage and focus on guard recovery. Practitioners with shoulder injuries should consult with their instructor before drilling deep half entries extensively, as the rotation places significant load through the bottom shoulder.",
     "clips": [
       {
-        "id": "jRGAYd6UngU",
-        "title": "Deep Half Guard Entry",
-        "channel": "Tom DeBlass ",
-        "duration": 157,
-        "front": true
+        "id": "i_GRH8pQgU8",
+        "title": "Deep Half Guard Entry from Knee Cut Defence",
+        "channel": "Gracie Barra Shellharbour",
+        "duration": 354,
+        "vertical": false,
+        "start": 17,
+        "front": true,
+        "verified": "2026-12-01"
       }
     ]
   },
@@ -605,7 +624,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the earliest recognition cue that your opponent is attempting a deep half entry?",
+        "question": "Deep Half Entry: what is the earliest sign they are attempting it?",
         "answer": "The earliest cue is the opponent's hip escape creating space between their torso and your chest, combined with their bottom arm beginning to thread underneath your near thigh. These precursor movements happen before the rotation begins. Recognizing these cues gives you the largest defensive window. By the time their head drops below your hip line, you are already late in your defensive response.",
         "answer_line": "Hip escape plus arm threading under",
         "distractors": {
@@ -616,10 +635,11 @@
           "trap": [
             "Opponent posting hand on mat"
           ]
-        }
+        },
+        "id": "932a3730"
       },
       {
-        "question": "Why is driving your weight forward dangerous once they have the deep underhook on your leg?",
+        "question": "Deep Half, deep underhook on your leg: why is driving forward risky?",
         "answer": "Driving forward when the underhook is established loads your weight directly onto the fulcrum that the opponent has created with their shoulder against your inner thigh. This is exactly the weight distribution they need for the waiter sweep, where they sit up underneath you and dump you over their shoulder. Your forward pressure becomes the force that sweeps you. Instead, sit your hips back, establish crossface, and work to extract the trapped leg before committing any forward pressure.",
         "answer_line": "Loads their waiter sweep fulcrum",
         "distractors": {
@@ -630,10 +650,11 @@
           "trap": [
             "Speeds up your guard pass"
           ]
-        }
+        },
+        "id": "4a04b896"
       },
       {
-        "question": "What is the correct defensive sequence as you feel a deep underhook set on your near leg?",
+        "question": "Deep Half Entry, deep underhook on your near leg: what's the sequence?",
         "answer": "The correct sequence is: first, immediately apply crossface pressure with your shoulder to prevent the head from dropping below your hip line. Second, widen your base by posting your free leg far to the side. Third, attempt to limp leg your trapped leg backward in a circular motion while maintaining upper body pressure. Fourth, if the limp leg fails, apply a whizzer overhook on their underhooking arm to pin their shoulder and prevent rotation. Speed matters more than force in this sequence.",
         "answer_line": "Crossface, widen base, limp leg",
         "distractors": {
@@ -644,10 +665,11 @@
           "trap": [
             "Push forward into the underhook"
           ]
-        }
+        },
+        "id": "e3ab93f0"
       },
       {
-        "question": "They have deep half and are loading the waiter sweep — what is your emergency defense?",
+        "question": "Deep Half, they load the waiter sweep: what is your emergency defense?",
         "answer": "If you are already in deep half and feeling the waiter sweep loading, immediately shift your weight backward and downward, driving your hips toward the mat. Widen your base dramatically with your free leg. Apply crossface pressure to flatten their upper body and prevent them from sitting up. Grab their far hip or belt with your free hand to anchor your position. If the sweep is imminent, post your hand on the mat behind you as a last resort to prevent being rolled over, then work back to extracting your trapped leg.",
         "answer_line": "Weight back, widen base, crossface",
         "distractors": {
@@ -658,10 +680,11 @@
           "trap": [
             "Release crossface, sit up tall"
           ]
-        }
+        },
+        "id": "00a447c3"
       },
       {
-        "question": "How do you manage your base on top against an opponent who often enters deep half?",
+        "question": "Half Guard top vs a frequent deep half player: how do you stay safe?",
         "answer": "Against a known deep half player, maintain a wider base from the start in half guard top. Keep your free leg posted further from your body than normal, lowering your center of gravity. Apply constant crossface pressure to limit their ability to create space. Keep your hips heavy and avoid being drawn into forward-pressure passing that feeds their entry. Consider using a backstep passing approach that takes your near leg further from their reach rather than driving it forward into their underhook range.",
         "answer_line": "Wide base plus constant crossface",
         "distractors": {
@@ -672,10 +695,11 @@
           "trap": [
             "Feed leg deep into their guard"
           ]
-        }
+        },
+        "id": "b396abb4"
       },
       {
-        "question": "What is the earliest recognition cue that a Deep Half Entry is being attempted?",
+        "question": "Deep Half Entry: what is the earliest cue that it is being attempted?",
         "answer": "The earliest cue is the bottom player executing a sharp hip escape that creates a diagonal angle rather than remaining square underneath you. This hip escape creates the entry pathway and is the foundational movement of the entire entry sequence. Recognizing this angle creation before the head threading begins gives you maximum time to apply defensive measures and shut down the entry.",
         "answer_line": "Sharp diagonal hip escape angle",
         "distractors": {
@@ -686,10 +710,11 @@
           "trap": [
             "Opponent posting their free leg"
           ]
-        }
+        },
+        "id": "69f855fc"
       },
       {
-        "question": "Why is driving weight forward a poor response to a deep half entry attempt?",
+        "question": "Deep Half Entry: why is driving your weight forward a poor response?",
         "answer": "Forward weight commitment is exactly what the bottom player needs to complete the entry. The deep half entry exploits forward pressure by redirecting it underneath, using the top player's momentum to facilitate the slide into deep half position. The correct response is to sprawl hips backward and apply pressure through the shoulder and crossface rather than driving your center of gravity forward into their entry path.",
         "answer_line": "Feeds momentum into their entry",
         "distractors": {
@@ -700,10 +725,11 @@
           "trap": [
             "Increases your crossface pressure"
           ]
-        }
+        },
+        "id": "b7e8de54"
       },
       {
-        "question": "What defensive grip should be your highest priority when preventing the Deep Half Entry?",
+        "question": "Deep Half Entry defense: what is your highest priority grip?",
         "answer": "The crossface is your highest priority defensive control. By driving your shoulder or forearm across the bottom player's face and into the mat, you prevent them from turning their head to thread underneath your hips. The crossface also flattens their shoulders, eliminating the angle they need for the entry. Without the ability to turn their head and create angle, the entry becomes mechanically impossible.",
         "answer_line": "Crossface to flatten shoulders",
         "distractors": {
@@ -714,10 +740,11 @@
           "trap": [
             "Underhook their near leg"
           ]
-        }
+        },
+        "id": "61d25346"
       },
       {
-        "question": "Their head is already halfway under your hips for deep half — what is your best recovery?",
+        "question": "Deep Half, head halfway under your hips: what is your best recovery?",
         "answer": "If the head is already partially underneath, a hip switch combined with backstep is your best recovery. Shift your hips to the opposite side by rotating your body, which changes the angle and can dislodge their head from underneath. Simultaneously work to establish a whizzer on their underhook arm to prevent them from completing the far leg control. If the entry is too far progressed, accept the deep half position and immediately transition to deep half top defense.",
         "answer_line": "Hip switch, backstep, add whizzer",
         "distractors": {
@@ -728,7 +755,8 @@
           "trap": [
             "Stand up and step over"
           ]
-        }
+        },
+        "id": "f00f1979"
       }
     ],
     "training_progressions": [

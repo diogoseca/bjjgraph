@@ -281,7 +281,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the single most important control point to maintain when playing flattened half guard top?",
+        "question": "Flattened Half Guard top: what is the most important control to keep?",
         "answer": "The crossface is the highest priority control point. It turns your opponent's head away from the action, creates a pressure point that multiplies your body weight's effect, and prevents them from using their near-side arm for framing. Losing the crossface opens multiple defensive pathways and allows frame recovery.",
         "answer_line": "Crossface control",
         "distractors": {
@@ -292,10 +292,11 @@
           "trap": [
             "Squeeze with arm strength"
           ]
-        }
+        },
+        "id": "bd6ac713"
       },
       {
-        "question": "From flattened half guard top, your opponent hip escapes slightly — what do you do?",
+        "question": "Flattened Half Guard top, they hip escape slightly: what do you do?",
         "answer": "Immediately increase your forward pressure through your chest and hips to follow their movement, then use their hip escape motion as the trigger to initiate your knee slice pass. The hip escape creates the angle you need - drive your knee across as they shrimp rather than fighting their movement.",
         "answer_line": "Follow pressure, knee slice",
         "distractors": {
@@ -306,10 +307,11 @@
           "trap": [
             "Freeze and wait it out"
           ]
-        }
+        },
+        "id": "b5ef1744"
       },
       {
-        "question": "Why is static pressure ineffective from flattened half guard top, even if they look uncomfortable?",
+        "question": "Flattened Half Guard top: what do they do if you only hold pressure?",
         "answer": "Static pressure allows your opponent to systematically work through incremental frame recovery sequences. While uncomfortable, a skilled bottom player will eventually create space through micro-adjustments if you remain stationary. Effective pressure must be dynamic - flowing between control and advancement to prevent them from executing their recovery plan.",
         "answer_line": "They rebuild frames incrementally",
         "distractors": {
@@ -320,10 +322,11 @@
           "trap": [
             "Just outlast them passively"
           ]
-        }
+        },
+        "id": "f3f8398c"
       },
       {
-        "question": "How do you sustain pressure from flattened half guard top without burning energy?",
+        "question": "Flattened Half Guard top: how do you keep pressure without tiring?",
         "answer": "Use skeletal structure and gravity rather than muscular effort for pressure maintenance. Your chest and hips should create compression through body weight distribution and positioning, not by tensing or squeezing. Keep your crossface arm connected to your skeleton with minimal grip force - firm but relaxed control sustainable over minutes, not seconds. Save explosive energy for initiating passing sequences or capitalizing on opponent mistakes. Between passing attempts, settle your weight and breathe calmly while maintaining heavy but effortless pressure through proper body alignment.",
         "answer_line": "Skeletal structure, not muscle",
         "distractors": {
@@ -334,10 +337,11 @@
           "trap": [
             "Grip crossface with max strength"
           ]
-        }
+        },
+        "id": "6edfdca3"
       },
       {
-        "question": "Your opponent reaches their far arm to push against your crossface - how do you capitalize on this?",
+        "question": "Flattened Half Guard, far arm pushes your crossface: what do you do?",
         "answer": "When they extend their arm to push your crossface, immediately secure their wrist and lock a Kimura grip on the exposed arm. This creates a submission threat and a positional advancement opportunity. They must now defend the Kimura while you maintain passing pressure, creating a dilemma where defending one threat opens the other.",
         "answer_line": "Trap wrist, lock Kimura",
         "distractors": {
@@ -348,10 +352,11 @@
           "trap": [
             "Let go of crossface to grab"
           ]
-        }
+        },
+        "id": "0bb71202"
       },
       {
-        "question": "How should weight distribution differ between chest pressure and hip pressure in this position?",
+        "question": "Flattened Half Guard top: how should chest and hip pressure work?",
         "answer": "Chest and hip pressure must work together as a unified system. Using only chest pressure allows hip escape opportunities as your weight is too high. Drive pressure through both your chest and hips simultaneously, with your hips staying low and heavy. This creates a broad pressure base that limits their mobility in all directions.",
         "answer_line": "Chest and hips together, low",
         "distractors": {
@@ -362,10 +367,11 @@
           "trap": [
             "Drive all weight on the head"
           ]
-        }
+        },
+        "id": "fbe74890"
       },
       {
-        "question": "What is the correct response when your opponent turns away to prevent the crossface pass?",
+        "question": "Flattened Half Guard, they turn away from your crossface: what now?",
         "answer": "When your opponent turns away, immediately follow their rotation while maintaining your crossface control, transitioning to back control. Their turning motion is an attempt to escape but it exposes their back. Use your underhook and crossface to climb onto their back as they rotate, securing hooks and seatbelt control.",
         "answer_line": "Follow rotation, take the back",
         "distractors": {
@@ -376,10 +382,11 @@
           "trap": [
             "Let them turn, reset base"
           ]
-        }
+        },
+        "id": "bf060bc4"
       },
       {
-        "question": "From flattened half guard top, they wedge in an elbow and gain space — how do you recover control?",
+        "question": "Flattened Half Guard top, their elbow makes space: how do you recover?",
         "answer": "Immediately drive your hips forward and chest down to close the space before they can build on the gain. Redirect your crossface angle to drive their head further away, which flattens their shoulder and weakens the elbow wedge. Use your free hand to control their elbow and strip it past your hip line, collapsing their frame. Then re-establish chest-to-chest pressure by sliding forward over the space they created. The critical principle is addressing the frame immediately rather than allowing them to stack micro-gains that compound into full recovery.",
         "answer_line": "Drive in, strip the elbow",
         "distractors": {
@@ -390,7 +397,8 @@
           "trap": [
             "Back off to reassess space"
           ]
-        }
+        },
+        "id": "cd9176ba"
       }
     ],
     "clips": [
@@ -709,7 +717,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the correct breathing technique when pinned flat under heavy chest pressure?",
+        "question": "Flattened Half Guard, heavy chest pressure: how should you breathe?",
         "answer": "Practice tactical breathing by taking small, controlled breaths timed with your movements rather than attempting full deep breaths. The opponent's weight prevents full diaphragm expansion, so trying to breathe deeply creates oxygen debt and triggers panic. Small breaths coordinated with hip escapes allow you to maintain oxygenation while conserving energy.",
         "answer_line": "Small tactical breaths, timed",
         "distractors": {
@@ -720,10 +728,11 @@
           "trap": [
             "Hyperventilate for more air"
           ]
-        }
+        },
+        "id": "072b99e1"
       },
       {
-        "question": "Your opponent has crossface control - should you fight to remove it or focus elsewhere?",
+        "question": "Flattened Half Guard, they get the crossface: what do you do?",
         "answer": "Accept the crossface while fighting to maintain your own underhook on their far side. Attempting to remove crossface directly wastes energy and often fails. The underhook is the higher priority because it prevents them from settling full weight and provides the structural foundation for hip escapes. Fight for the underhook, accept the crossface.",
         "answer_line": "Accept it, fight underhook",
         "distractors": {
@@ -734,10 +743,11 @@
           "trap": [
             "Turn your head away from it"
           ]
-        }
+        },
+        "id": "56595b60"
       },
       {
-        "question": "Why are explosive bridge and roll escapes ineffective from flattened half guard?",
+        "question": "Flattened Half Guard: why do explosive bridge and roll escapes fail?",
         "answer": "Without frames established, explosive movements have no leverage to generate power against the opponent's weight. These movements burn massive energy while telegraphing your intentions, allowing skilled top players to simply ride your motion and resettle. Incremental micro-adjustments are more effective because each small gain stacks and cannot be countered as easily.",
         "answer_line": "No frames means no leverage",
         "distractors": {
@@ -748,10 +758,11 @@
           "trap": [
             "Save them for when they tire"
           ]
-        }
+        },
+        "id": "a0134497"
       },
       {
-        "question": "Your opponent shifts weight to initiate a knee slice pass - what is the optimal escape timing?",
+        "question": "Flattened Half Guard, they start a Knee Slice: when do you escape?",
         "answer": "The moment they shift weight to pass creates a brief reduction in chest pressure. Use this instant to execute your hip escape, diving under their hips toward deep half guard position. Their commitment to the passing motion means they cannot immediately recover pressure, and your counter-movement takes advantage of their weight transfer.",
         "answer_line": "Shift moment: dive to deep half",
         "distractors": {
@@ -762,10 +773,11 @@
           "trap": [
             "Bridge hard into their hips"
           ]
-        }
+        },
+        "id": "da0d039f"
       },
       {
-        "question": "What direction should you shrimp to avoid exposing your back during escape attempts?",
+        "question": "Flattened Half Guard: which way do you shrimp to keep your back safe?",
         "answer": "Shrimp toward your trapped leg side, creating space away from your opponent while keeping your chest facing them. Shrimping toward the free leg side or turning away exposes your back, which skilled opponents anticipate and exploit with back takes. The trapped leg side direction maintains defensive orientation while still creating recovery space.",
         "answer_line": "Shrimp toward trapped leg",
         "distractors": {
@@ -776,10 +788,11 @@
           "trap": [
             "Roll toward your back"
           ]
-        }
+        },
+        "id": "4cabd44f"
       },
       {
-        "question": "How do you fill the space created by a hip escape to prevent the opponent from following?",
+        "question": "Flattened Half Guard: what fills the space your hip escape makes?",
         "answer": "Immediately insert your elbow, knee, or a frame into the space created by each hip escape. The elbow slides into the gap between you and your opponent, the knee comes up to create knee shield, or your forearm posts on their hip. Never leave created space empty - fill it with structure before the opponent can collapse it again.",
         "answer_line": "Insert elbow or knee frame",
         "distractors": {
@@ -790,10 +803,11 @@
           "trap": [
             "Leave the gap, escape further"
           ]
-        }
+        },
+        "id": "3dc5fcf4"
       },
       {
-        "question": "Why is the trapped leg hook critical even when flattened with no frames?",
+        "question": "Flattened Half Guard, no frames: why is your leg hook still vital?",
         "answer": "The leg hook is your final barrier preventing the complete guard pass to side control. Even with compromised frames and limited mobility, the hook forces the top player to solve the leg extraction problem before advancing. Releasing it prematurely surrenders this last defensive barrier and allows immediate pass completion.",
         "answer_line": "Last barrier before full pass",
         "distractors": {
@@ -804,10 +818,11 @@
           "trap": [
             "Release it, move freer"
           ]
-        }
+        },
+        "id": "60db3053"
       },
       {
-        "question": "What mental approach prevents panic when breathing is restricted under pressure?",
+        "question": "Flattened Half Guard, hard to breathe: what mindset should you keep?",
         "answer": "Develop the ability to remain calm and methodical by accepting temporary discomfort as part of the position. Panic triggers frantic movements that waste energy and tighten opponent's control. Focus on technical execution - systematic micro-adjustments rather than desperate escapes. Mental discipline to maintain the process even when uncomfortable separates successful defenders from those who get passed.",
         "answer_line": "Stay calm, work methodically",
         "distractors": {
@@ -818,7 +833,8 @@
           "trap": [
             "Panic-escape immediately"
           ]
-        }
+        },
+        "id": "e0ec9419"
       }
     ],
     "clips": [
@@ -834,7 +850,7 @@
   },
   "flashcards_position": [
     {
-      "question": "What configuration defines Flattened Half Guard and distinguishes it from standard half guard?",
+      "question": "Flattened Half Guard: what sets it apart from standard half guard?",
       "answer": "Flattened Half Guard occurs when the bottom player's frames collapse and the top player settles chest-to-chest with the bottom player's back flat on the mat, while one of the top player's legs remains trapped in the half guard hook. Standard half guard retains the bottom player's active frames, hip mobility, and space to work sweeps and submissions. In the flattened variation that space is gone, so the position reduces to a compression pin held together by chest pressure over a still-hooked leg. It is defined by the simultaneous presence of a completed upper-body pin and an incomplete lower-body pass.",
       "answer_line": "Pinned flat, leg still hooked",
       "distractors": {
@@ -845,7 +861,8 @@
         "trap": [
           "Same as standard half guard"
         ]
-      }
+      },
+      "id": "ebc9755b"
     },
     {
       "question": "Why does the trapped leg hook function as the central technical tension of this position?",

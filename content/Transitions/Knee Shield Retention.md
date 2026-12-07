@@ -49,7 +49,7 @@ description: "Master Knee Shield Retention in BJJ. Essential half guard defensiv
       "name": "Knee Shield Half Guard Basics",
       "description": "Knee Shield Retention film study: Knee Shield Half Guard Basics.",
       "thumbnailUrl": "https://i.ytimg.com/vi/q_ND-09HiWg/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/q_ND-09HiWg",
+      "embedUrl": "https://www.youtube.com/embed/q_ND-09HiWg?start=10",
       "url": "https://www.youtube.com/watch?v=q_ND-09HiWg",
       "duration": "PT263S"
     }
@@ -105,9 +105,9 @@ This technique serves as the foundation for modern half guard systems, providing
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=q_ND-09HiWg)
+![](https://www.youtube.com/watch?v=q_ND-09HiWg&start=10)
 
-<p class="clip-credit"><strong>Knee Shield Half Guard Basics</strong> · 4:23 · <a href="https://www.youtube.com/watch?v=q_ND-09HiWg" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Knee Shield Half Guard Basics</strong> · 4:23 · <a href="https://www.youtube.com/watch?v=q_ND-09HiWg&t=10s" rel="noopener">Watch on YouTube from 0:10</a></p>
 
 </div>
 

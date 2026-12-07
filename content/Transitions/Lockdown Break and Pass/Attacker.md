@@ -84,7 +84,7 @@ description: "How to execute Lockdown Break and Pass in BJJ. Attacking perspecti
     },
     {
       "@type": "Question",
-      "name": "What is the limp leg concept and why is it critical for this technique?",
+      "name": "Lockdown: what should your trapped leg do to weaken their grip?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The limp leg concept involves completely relaxing your trapped leg, removing all muscular tension. This is critical because a tensed leg creates a rigid structure that the lockdown can grip effectively, while a relaxed leg is much harder to control and creates space within the figure-four. The lockdown's power depends on controlling a rigid object—remove the rigidity, reduce the control."
@@ -100,7 +100,7 @@ description: "How to execute Lockdown Break and Pass in BJJ. Attacking perspecti
     },
     {
       "@type": "Question",
-      "name": "During extraction, your opponent begins transitioning to Deep Half Guard—how do you respond?",
+      "name": "Freeing your Lockdown leg, they go to Deep Half: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately sprawl your hips back and away while establishing whizzer control on their underhooking arm. Do not allow them to fully secure the deep half position by preventing their hips from getting under yours. Use your free leg to backstep and block their hip movement while driving your weight forward to flatten them."

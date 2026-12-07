@@ -82,7 +82,7 @@ description: "Learn to execute the arm-in guillotine from front headlock with ex
     },
     {
       "@type": "Question",
-      "name": "How should you adjust your grip when the opponent's arm becomes trapped inside the guillotine?",
+      "name": "Arm-In Guillotine, their arm is trapped: how do you adjust your grip?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Do not try to remove the trapped arm; instead sink your grip deeper so the blade of your wrist or forearm sits directly against the near-side carotid artery. Clasp your hands in a palm-to-palm or gable grip behind the opponent's head near the crown of their skull. Pull your choking elbow tight against your ribs to eliminate any space between your arm and their neck. The trapped arm now serves as a compression wedge against the far-side carotid."
@@ -90,7 +90,7 @@ description: "Learn to execute the arm-in guillotine from front headlock with ex
     },
     {
       "@type": "Question",
-      "name": "What physical signs indicate your opponent is close to tapping to the arm-in guillotine?",
+      "name": "Arm-In Guillotine: what physical signs show they are close to tapping?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Key signs are facial reddening then purple discoloration, weakening hand fighting, gurgling or altered breathing, and desperate escape attempts. You may also feel involuntary body tension followed by sudden relaxation. The most critical sign is the opponent going limp, which indicates loss of consciousness rather than a tap. Release immediately if you observe any sudden change in muscle tone or responsiveness."
@@ -189,7 +189,7 @@ description: "Learn to execute the arm-in guillotine from front headlock with ex
       "name": "Front Headlock Setup to Arm In Guillotine Choke Finish",
       "description": "Arm in Guillotine from Front Headlock (Attacker) film study: Front Headlock Setup to Arm In Guillotine Choke Finish.",
       "thumbnailUrl": "https://i.ytimg.com/vi/6mk44HMm720/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/6mk44HMm720",
+      "embedUrl": "https://www.youtube.com/embed/6mk44HMm720?start=155",
       "url": "https://www.youtube.com/watch?v=6mk44HMm720",
       "duration": "PT233S"
     }
@@ -220,9 +220,9 @@ Executing the arm-in guillotine from front headlock requires recognizing the arm
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=6mk44HMm720)
+![](https://www.youtube.com/watch?v=6mk44HMm720&start=155)
 
-<p class="clip-credit"><strong>Front Headlock Setup to Arm In Guillotine Choke Finish</strong> · 3:53 · <a href="https://www.youtube.com/watch?v=6mk44HMm720" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Front Headlock Setup to Arm In Guillotine Choke Finish</strong> · 3:53 · <a href="https://www.youtube.com/watch?v=6mk44HMm720&t=155s" rel="noopener">Watch on YouTube from 2:35</a></p>
 
 </div>
 

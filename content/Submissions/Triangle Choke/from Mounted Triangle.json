@@ -446,12 +446,21 @@
     ],
     "clips": [
       {
+        "id": "kJl4h31H4Lk",
+        "title": "Triangle from Mount",
+        "channel": "Alpha BJJ",
+        "duration": 317,
+        "vertical": false,
+        "start": 215,
+        "front": true,
+        "verified": "2026-12-01"
+      },
+      {
         "id": "8f6rsOtI_HU",
         "title": "Escape the Mount and Punish Your Opponent with a Mounted Triangle - Brazilian…",
         "channel": "Way of BJJ",
         "duration": 96,
-        "vertical": false,
-        "front": true
+        "vertical": false
       },
       {
         "id": "XWR8C2xp1SU",
@@ -652,6 +661,7 @@
         "title": "Escaping Mounted And Front Triangle",
         "channel": "Nick Ortiz Jiu Jitsu",
         "duration": 427,
+        "start": 158,
         "front": true
       },
       {

@@ -56,7 +56,7 @@ description: "Defend against the Elbow Escape from Mount by maintaining pressure
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the first physical cue that signals your opponent is about to attempt an elbow escape?",
+      "name": "Elbow Escape from Mount: what is the first physical cue it's coming?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The primary cue is the opponent placing their forearm or elbow against your hip or inner thigh while simultaneously turning their body slightly to one side. This frame establishment is the prerequisite for the hip escape movement. Secondary cues include planting a foot flat on the mat with a bent knee and shifting hands from neck defense to hip-pushing position. Recognizing the frame placement gives you approximately one second to respond before the hip escape begins."
@@ -64,7 +64,7 @@ description: "Defend against the Elbow Escape from Mount by maintaining pressure
     },
     {
       "@type": "Question",
-      "name": "How should you adjust your weight distribution when you feel the opponent begin a hip escape?",
+      "name": "Mount, they start a hip escape: how do you adjust your weight?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Drive your hips forward and down while sliding your knees to follow their hip movement direction, closing the gap before they can insert their knee. Your weight should shift toward the direction they are escaping, maintaining chest connection and sprawling your legs back to prevent them from generating power off their planted foot. The sprawl motion flattens your hips against theirs, directly countering their lateral movement with downward pressure."
@@ -72,7 +72,7 @@ description: "Defend against the Elbow Escape from Mount by maintaining pressure
     },
     {
       "@type": "Question",
-      "name": "Your opponent successfully inserts their knee shield - what is your immediate tactical response?",
+      "name": "Mount, they slip in a knee shield: what do you do right away?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately drive your hip into their inserted knee using strong crossface pressure to flatten them and prevent underhook establishment. If you can push their knee back below your hip line before they triangle their legs, you can re-establish full mount. If the half guard is secured, transition to half guard top passing with crossface and underhook rather than forcing a remount, as attempting to jump back to mount typically creates more scramble opportunities for the bottom player."
@@ -80,7 +80,7 @@ description: "Defend against the Elbow Escape from Mount by maintaining pressure
     },
     {
       "@type": "Question",
-      "name": "When is it appropriate to allow a partial escape attempt to set up a submission counter?",
+      "name": "Mount, you allow a partial escape: how do you set up a submission?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When you recognize the escape attempt early and can control the framing arm, you can allow partial hip escape while isolating their extended arm for an Americana or transitioning toward an armbar. The key is maintaining absolute control of the arm throughout the sequence and never releasing the limb to re-mount. This bait-and-attack strategy is most effective after you have already threatened other submissions, when the opponent is focused entirely on escaping rather than protecting their arms."
@@ -88,7 +88,7 @@ description: "Defend against the Elbow Escape from Mount by maintaining pressure
     },
     {
       "@type": "Question",
-      "name": "How does grapevining the legs affect the opponent's ability to execute the elbow escape?",
+      "name": "Elbow Escape from Mount: how do grapevines hurt their escape?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Grapevines hook your insteps inside the opponent's inner thighs, preventing them from planting their feet flat on the mat. Without a planted foot providing a drive point, the bottom player cannot generate the lateral hip thrust needed for an effective hip escape. This dramatically reduces the power and range of their shrimping movement, making it much easier to follow and re-center. However, grapevines slightly reduce your own ability to post and adjust, so release them when transitioning to submissions that require hip mobility."
@@ -163,7 +163,7 @@ description: "Defend against the Elbow Escape from Mount by maintaining pressure
       "name": "maintaining mount - preventing the elbow escape",
       "description": "Elbow Escape from Mount (Defender) film study: maintaining mount - preventing the elbow escape.",
       "thumbnailUrl": "https://i.ytimg.com/vi/iS017eyM0eQ/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/iS017eyM0eQ",
+      "embedUrl": "https://www.youtube.com/embed/iS017eyM0eQ?start=54",
       "url": "https://www.youtube.com/watch?v=iS017eyM0eQ",
       "duration": "PT264S"
     }
@@ -193,9 +193,9 @@ Defending against the Elbow Escape from Mount means maintaining your dominant mo
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=iS017eyM0eQ)
+![](https://www.youtube.com/watch?v=iS017eyM0eQ&start=54)
 
-<p class="clip-credit"><strong>maintaining mount - preventing the elbow escape</strong> · 4:24 · <a href="https://www.youtube.com/watch?v=iS017eyM0eQ" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>maintaining mount - preventing the elbow escape</strong> · 4:24 · <a href="https://www.youtube.com/watch?v=iS017eyM0eQ&t=54s" rel="noopener">Watch on YouTube from 0:54</a></p>
 
 </div>
 

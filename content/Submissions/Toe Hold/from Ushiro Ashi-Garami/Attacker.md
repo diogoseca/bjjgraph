@@ -189,7 +189,7 @@ description: "Learn to attack the toe hold from ushiro ashi-garami with proper g
       "name": "The strongest leglock combo in BJJ?- Toehold/kneebar dillemma from reverse ashi",
       "description": "Toe Hold from Ushiro Ashi-Garami (Attacker) film study: The strongest leglock combo in BJJ?- Toehold/kneebar dillemma from reverse ashi.",
       "thumbnailUrl": "https://i.ytimg.com/vi/TkSFu08UXec/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/TkSFu08UXec",
+      "embedUrl": "https://www.youtube.com/embed/TkSFu08UXec?start=136",
       "url": "https://www.youtube.com/watch?v=TkSFu08UXec",
       "duration": "PT296S"
     },
@@ -230,9 +230,9 @@ Executing the toe hold from ushiro ashi-garami requires precise grip placement o
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=TkSFu08UXec)
+![](https://www.youtube.com/watch?v=TkSFu08UXec&start=136)
 
-<p class="clip-credit"><strong>The strongest leglock combo in BJJ?- Toehold/kneebar dillemma from reverse ashi</strong> · 4:56 · <a href="https://www.youtube.com/watch?v=TkSFu08UXec" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>The strongest leglock combo in BJJ?- Toehold/kneebar dillemma from reverse ashi</strong> · 4:56 · <a href="https://www.youtube.com/watch?v=TkSFu08UXec&t=136s" rel="noopener">Watch on YouTube from 2:16</a></p>
 
 </div>
 

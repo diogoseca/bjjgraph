@@ -183,7 +183,7 @@ description: "How to execute Triangle from Closed Guard in BJJ. Attacking perspe
       "name": "No Gi Triangle Choke From Closed Guard",
       "description": "Triangle Choke from Closed Guard (Attacker) film study: No Gi Triangle Choke From Closed Guard.",
       "thumbnailUrl": "https://i.ytimg.com/vi/9pjdpFCr4UI/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/9pjdpFCr4UI",
+      "embedUrl": "https://www.youtube.com/embed/9pjdpFCr4UI?start=16",
       "url": "https://www.youtube.com/watch?v=9pjdpFCr4UI",
       "duration": "PT294S"
     }
@@ -218,9 +218,9 @@ The technical execution of the triangle from closed guard requires precise angle
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=9pjdpFCr4UI)
+![](https://www.youtube.com/watch?v=9pjdpFCr4UI&start=16)
 
-<p class="clip-credit"><strong>No Gi Triangle Choke From Closed Guard</strong> · 4:54 · <a href="https://www.youtube.com/watch?v=9pjdpFCr4UI" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>No Gi Triangle Choke From Closed Guard</strong> · 4:54 · <a href="https://www.youtube.com/watch?v=9pjdpFCr4UI&t=16s" rel="noopener">Watch on YouTube from 0:16</a></p>
 
 </div>
 

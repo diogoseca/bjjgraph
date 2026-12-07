@@ -450,13 +450,14 @@
     ],
     "clips": [
       {
-        "id": "u0sMEQrZemE",
-        "title": "North South Choke 🧭🧭🧭",
-        "channel": "JeanJacquesMachado",
-        "duration": 75,
+        "id": "2YiwcA6bCPg",
+        "title": "North-South Choke from a Kimura Set-Up",
+        "channel": "Hellfish Mixed Martial Arts",
+        "duration": 257,
         "vertical": false,
+        "start": 33,
         "front": true,
-        "verified": "2026-11-04"
+        "verified": "2026-12-01"
       }
     ]
   },
@@ -579,7 +580,7 @@
         }
       },
       {
-        "question": "What defensive options are available at each stage of the North-South Choke setup?",
+        "question": "North-South Choke from North-South: how do you defend each stage?",
         "answer": "Before the opponent slides to the choking side: maintain frames and work standard North-South escapes. During the slide: frame against their chest and hip escape to disrupt alignment, or chin tuck and shoulder shrug to block the arm path. During arm threading: fight the arm with both hands before the grip locks while hip escaping away. After grip locks: tap immediately, as the hip drop will complete the choke within seconds and late escapes carry high risk of unconsciousness.",
         "safety_critical": false,
         "answer_line": "Frame early, tap once locked",
@@ -591,7 +592,8 @@
           "trap": [
             "Fight the grip until you fade"
           ]
-        }
+        },
+        "id": "8f4c20e0"
       },
       {
         "question": "Why is early recognition more important than escape technique when defending the North-South Choke?",

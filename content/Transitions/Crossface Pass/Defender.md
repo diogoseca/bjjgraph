@@ -56,7 +56,7 @@ description: "How to defend against the Crossface Pass in BJJ. Recognition cues,
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the most effective timing window for defending the crossface pass?",
+      "name": "Crossface Pass: when is the best time to defend it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The most effective timing window is before the crossface is established, during the passer's initial attempt to drive their forearm across your face. At this phase, you can still fight for the underhook, insert knee shield, or create frames that prevent the crossface from settling. Once the crossface is locked in with shoulder pressure and the far arm is controlled, defensive success rates drop dramatically. Early recognition and immediate action are critical."
@@ -64,7 +64,7 @@ description: "How to defend against the Crossface Pass in BJJ. Recognition cues,
     },
     {
       "@type": "Question",
-      "name": "Why is the underhook on the trapped leg side the single most important defensive grip?",
+      "name": "Half Guard bottom: what does the trapped-side underhook mainly do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The underhook on the trapped leg side prevents the passer from driving you flat because it allows you to maintain angle and turn into them. It provides the primary pathway to sweeps, back takes, and guard recovery by giving you control of the passer's posture and body angle. Without the underhook, the passer can freely apply crossface pressure and flatten you, which eliminates virtually all high-percentage defensive options from half guard bottom."
@@ -72,7 +72,7 @@ description: "How to defend against the Crossface Pass in BJJ. Recognition cues,
     },
     {
       "@type": "Question",
-      "name": "Flattened under an established crossface in half guard, what is your defensive priority order?",
+      "name": "Half Guard, flat under a set crossface: what is your defense order?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When fully flattened under crossface pressure, your priority sequence is: first protect your far arm from being controlled by keeping it tight to your body or actively framing against the passer's hip, second fight to get back on your side through small hip escapes rather than explosive movements, third attempt to insert knee shield or butterfly hook to create distance, and fourth if those fail transition to lockdown on the trapped leg to prevent extraction and create sweep threats. Do not waste energy on explosive bridge attempts against an established crossface."
@@ -80,7 +80,7 @@ description: "How to defend against the Crossface Pass in BJJ. Recognition cues,
     },
     {
       "@type": "Question",
-      "name": "How does transitioning to lockdown help defend against the crossface pass?",
+      "name": "Crossface Pass: how does going to lockdown help you defend?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The lockdown captures the passer's trapped leg in a figure-four grip that completely prevents the circular extraction motion required to complete the crossface pass. This forces the passer to abandon the pass attempt and address the lockdown, changing the positional dynamic. Additionally, the lockdown creates electric chair sweep threats that put the passer on defense. However, the lockdown commits you to a specific leg configuration and can limit your own hip mobility, so it works best as a secondary defense when underhook and knee shield options have been denied."
@@ -152,12 +152,12 @@ description: "How to defend against the Crossface Pass in BJJ. Recognition cues,
     {
       "@type": "VideoObject",
       "position": 1,
-      "name": "2 Half Guard Cross Face \u0026 Underhook Counters",
-      "description": "Crossface Pass (Defender) film study: 2 Half Guard Cross Face \u0026 Underhook Counters.",
-      "thumbnailUrl": "https://i.ytimg.com/vi/ur34e6zRGd4/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/ur34e6zRGd4",
-      "url": "https://www.youtube.com/watch?v=ur34e6zRGd4",
-      "duration": "PT460S"
+      "name": "Defeating The Cross Face And Eliminating The Under-hook From Half Guard",
+      "description": "Crossface Pass (Defender) film study: Defeating The Cross Face And Eliminating The Under-hook From Half Guard.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/az0WF2YhaNA/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/az0WF2YhaNA?start=12",
+      "url": "https://www.youtube.com/watch?v=az0WF2YhaNA",
+      "duration": "PT102S"
     }
   ]
 }
@@ -187,9 +187,9 @@ The defender's primary objective is to prevent the passer from achieving the fla
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=ur34e6zRGd4)
+![](https://www.youtube.com/watch?v=az0WF2YhaNA&start=12)
 
-<p class="clip-credit"><strong>2 Half Guard Cross Face &amp; Underhook Counters</strong> · 7:40 · <a href="https://www.youtube.com/watch?v=ur34e6zRGd4" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Defeating The Cross Face And Eliminating The Under-hook From Half Guard</strong> · 1:42 · <a href="https://www.youtube.com/watch?v=az0WF2YhaNA&t=12s" rel="noopener">Watch on YouTube from 0:12</a></p>
 
 </div>
 

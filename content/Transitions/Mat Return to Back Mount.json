@@ -410,6 +410,7 @@
         "title": "Mat Return: BJJ takedowns from standing Back Control.",
         "channel": "William Abreu",
         "duration": 194,
+        "start": 58,
         "vertical": false,
         "front": true
       }
@@ -503,7 +504,7 @@
     ],
     "flashcards": [
       {
-        "question": "What should you do first when you recognize a mat return from standing back control?",
+        "question": "Mat Return, you feel it starting: what do you do first?",
         "answer": "Immediately widen your base and sprawl your hips back while maintaining grip fighting on the harness. The wider stance makes your base significantly harder to break, and the hip sprawl removes the leverage the attacker needs to kick out your legs or trip you. You must address the base-breaking attempt before it gains momentum, as once your stance is compromised the takedown becomes very difficult to stop.",
         "answer_line": "Widen base, sprawl hips back",
         "distractors": {
@@ -514,10 +515,11 @@
           "trap": [
             "Lean back hard against them"
           ]
-        }
+        },
+        "id": "9f44beab"
       },
       {
-        "question": "Why is preemptively dropping to turtle sometimes the best defensive option against the mat return?",
+        "question": "Mat Return: why can dropping to turtle early be your best defense?",
         "answer": "Dropping to turtle on your own terms allows you to land in a defensively sound position with elbows tight to knees, chin tucked, and back rounded before the opponent can control the descent direction and landing angle. A controlled turtle gives you immediate access to granby rolls, sit-throughs, and guard recovery options, whereas being driven down by the mat return often results in flat back mount with hooks already established.",
         "answer_line": "Controlled landing beats forced",
         "distractors": {
@@ -528,10 +530,11 @@
           "trap": [
             "Turtle always hides the back"
           ]
-        }
+        },
+        "id": "6947c90b"
       },
       {
-        "question": "You are being driven to the mat by a mat return: what should your arms do on the way down?",
+        "question": "Mat Return, being driven down: what should your arms do?",
         "answer": "Keep your arms tucked tight to your body with elbows close to your ribs and hands protecting your neck. Do not post a straight arm into the mat, which risks shoulder or wrist injury and fails to stop the descent. Instead, use a breakfall technique with flat palm contact on the mat upon landing and immediately transition your hands to fight any hook insertion attempts by the attacker.",
         "answer_line": "Tuck arms, protect neck, breakfall",
         "distractors": {
@@ -542,10 +545,11 @@
           "trap": [
             "Post straight arm into mat"
           ]
-        }
+        },
+        "id": "ca8d22d9"
       },
       {
-        "question": "How does your base position determine which direction they will attack the mat return?",
+        "question": "Mat Return, defending: how do they pick which direction to attack?",
         "answer": "The attacker reads your weight distribution through their chest connection and attacks the direction where your base is weakest. If your weight is forward, they take you backward. If you lean to one side, they attack the opposite side. Understanding this allows you to deliberately shift your weight to bait the attacker into a direction where you have prepared a counter, or to keep your weight centered so no single direction presents an easy takedown.",
         "answer_line": "Attacker attacks your weak side",
         "distractors": {
@@ -556,10 +560,11 @@
           "trap": [
             "Lean forward to bait them back"
           ]
-        }
+        },
+        "id": "1ba58a34"
       },
       {
-        "question": "What is the critical window for preventing hook establishment after landing from a mat return?",
+        "question": "Mat Return landing: when is the key window to stop their hooks?",
         "answer": "The first one to two seconds after contacting the mat represent the critical window. During this brief period, the attacker is transitioning from takedown mechanics to ground control mechanics and their hooks are not yet fully set. You must immediately bring your knees together, begin kicking to prevent foot insertion inside your thighs, and begin turning toward turtle or initiating hip escape. Once hooks are established and the attacker settles their weight, you are in full grounded back control and escape difficulty increases dramatically.",
         "answer_line": "First one to two seconds landing",
         "distractors": {
@@ -570,7 +575,8 @@
           "trap": [
             "Wait until hooks are set to fight"
           ]
-        }
+        },
+        "id": "9ab4138d"
       }
     ],
     "training_progressions": [

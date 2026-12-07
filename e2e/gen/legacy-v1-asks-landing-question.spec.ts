@@ -67,7 +67,7 @@ test("migrated v1 rec looks proven at deck level, yet the landing still asks and
       recMountTop: (a.rec && a.rec["Mount|Top"]) ?? null,
       stageKeys: Object.keys(a.stage || {}).length,
       hasQ: !!q,
-      qStage: q ? a.cardStage(l0 as string, q.q) : null,
+      qStage: q ? a.cardStage(l0 as string, q) : null,
     }
   }, L0)
   expect(mig.v, "the blob writes back as v2 — migration ran").toBe(2)
@@ -87,7 +87,7 @@ test("migrated v1 rec looks proven at deck level, yet the landing still asks and
       key,
       rec: (a.rec && a.rec[key]) ?? null,
       hasQ: !!q,
-      qStage: q ? a.cardStage(key, q.q) : null,
+      qStage: q ? a.cardStage(key, q) : null,
       combo: a._combo || 0,
     }
   })

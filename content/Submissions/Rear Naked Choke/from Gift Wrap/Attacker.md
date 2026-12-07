@@ -183,7 +183,7 @@ description: "How to finish the Rear Naked Choke from Gift Wrap. Step-by-step gu
       "name": "Technique Tuesday - Gift Wrap Rear Naked Choke",
       "description": "Rear Naked Choke from Gift Wrap (Attacker) film study: Technique Tuesday - Gift Wrap Rear Naked Choke.",
       "thumbnailUrl": "https://i.ytimg.com/vi/f24j2L4nYSU/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/f24j2L4nYSU",
+      "embedUrl": "https://www.youtube.com/embed/f24j2L4nYSU?start=54",
       "url": "https://www.youtube.com/watch?v=f24j2L4nYSU",
       "duration": "PT107S"
     }
@@ -214,9 +214,9 @@ Attacking the Rear Naked Choke from Gift Wrap requires understanding a critical 
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=f24j2L4nYSU)
+![](https://www.youtube.com/watch?v=f24j2L4nYSU&start=54)
 
-<p class="clip-credit"><strong>Technique Tuesday - Gift Wrap Rear Naked Choke</strong> · 1:47 · <a href="https://www.youtube.com/watch?v=f24j2L4nYSU" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Technique Tuesday - Gift Wrap Rear Naked Choke</strong> · 1:47 · <a href="https://www.youtube.com/watch?v=f24j2L4nYSU&t=54s" rel="noopener">Watch on YouTube from 0:54</a></p>
 
 </div>
 

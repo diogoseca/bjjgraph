@@ -49,7 +49,7 @@ description: "Master the High Elbow Guillotine from Front Headlock with elevated
       "name": "High Elbow Guillotine from the Front Headlock",
       "description": "High Elbow Guillotine from Front Headlock film study: High Elbow Guillotine from the Front Headlock.",
       "thumbnailUrl": "https://i.ytimg.com/vi/l4FWC_kYKas/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/l4FWC_kYKas",
+      "embedUrl": "https://www.youtube.com/embed/l4FWC_kYKas?start=141",
       "url": "https://www.youtube.com/watch?v=l4FWC_kYKas",
       "duration": "PT248S"
     },
@@ -121,9 +121,9 @@ The submission's effectiveness at high levels stems from its two-phase attack st
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=l4FWC_kYKas)
+![](https://www.youtube.com/watch?v=l4FWC_kYKas&start=141)
 
-<p class="clip-credit"><strong>High Elbow Guillotine from the Front Headlock</strong> · 4:08 · <a href="https://www.youtube.com/watch?v=l4FWC_kYKas" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>High Elbow Guillotine from the Front Headlock</strong> · 4:08 · <a href="https://www.youtube.com/watch?v=l4FWC_kYKas&t=141s" rel="noopener">Watch on YouTube from 2:21</a></p>
 
 </div>
 

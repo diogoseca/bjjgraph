@@ -321,6 +321,7 @@
         "title": "Basic Leg Weave guard pass",
         "channel": "Hellfish Mixed Martial Arts",
         "duration": 242,
+        "start": 67,
         "vertical": false,
         "front": true,
         "verified": "2026-11-16"
@@ -430,7 +431,7 @@
     ],
     "flashcards": [
       {
-        "question": "Complete Leg Weave Pass (bottom): Which control is bringing your knees together?",
+        "question": "Leg Weave Pass: which control is bringing your knees together?",
         "answer": "The passer's arm connecting your legs is the relevant control, not a leg threaded across your hip.",
         "answer_line": "Their arm woven through your leg gap",
         "distractors": {
@@ -441,10 +442,11 @@
           "trap": [
             "Their forearm outside both knees"
           ]
-        }
+        },
+        "id": "ef7f1f83"
       },
       {
-        "question": "Complete Leg Weave Pass (bottom): Before the shield collapses, what keeps it useful?",
+        "question": "Leg Weave Pass, before your shield collapses: what keeps it useful?",
         "answer": "Maintain a useful knee angle and upper-body frame before the passer folds the legs together.",
         "answer_line": "Knee angle with a shoulder frame",
         "distractors": {
@@ -455,10 +457,11 @@
           "trap": [
             "Knee angle, hands below their hip"
           ]
-        }
+        },
+        "id": "660eedee"
       },
       {
-        "question": "Complete Leg Weave Pass (bottom): What creates room for the inside knee before the final clearance?",
+        "question": "Leg Weave Pass: what makes room for your inside knee before they pass?",
         "answer": "Move the hips and pummel the knee back between the bodies while the weave is still loose.",
         "answer_line": "Shoulder frame and lateral hip shift",
         "distractors": {
@@ -469,10 +472,11 @@
           "trap": [
             "Turn hips after knees/shoulders pin"
           ]
-        }
+        },
+        "id": "4090c503"
       },
       {
-        "question": "Complete Leg Weave Pass (bottom): Why resist being flattened while the legs are controlled?",
+        "question": "Leg Weave Pass, your legs are controlled: why fight being flattened?",
         "answer": "Preserve a shoulder frame and side angle so leg control does not become a settled upper-body pin.",
         "answer_line": "Flat shoulders block knee recovery",
         "distractors": {
@@ -483,10 +487,11 @@
           "trap": [
             "Weave stops them also pinning torso"
           ]
-        }
+        },
+        "id": "29852e1b"
       },
       {
-        "question": "Complete Leg Weave Pass (bottom): When can an underhook help recover half guard?",
+        "question": "Leg Weave Pass: when can an underhook help you recover half guard?",
         "answer": "An underhook can help you face the passer and rebuild half guard when the shoulder line is not already pinned.",
         "answer_line": "Shoulder free to turn and face",
         "distractors": {
@@ -497,7 +502,8 @@
           "trap": [
             "Knees free, shoulder still pinned"
           ]
-        }
+        },
+        "id": "721971d1"
       }
     ],
     "training_progressions": [

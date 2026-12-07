@@ -82,7 +82,7 @@ description: "How to execute Back Control Maintenance in BJJ. Attacking perspect
     },
     {
       "@type": "Question",
-      "name": "In back control they straighten their legs to strip your hooks—what is your response?",
+      "name": "Back Control, they straighten their legs to strip hooks: what now?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Drive your hooks deeper toward their hip crease rather than fighting their leg extension. Simultaneously increase chest-to-back pressure and consider transitioning to body triangle by bringing your top leg over their hip. Their leg straightening actually creates the opening for body triangle entry."
@@ -98,7 +98,7 @@ description: "How to execute Back Control Maintenance in BJJ. Attacking perspect
     },
     {
       "@type": "Question",
-      "name": "Your opponent commits both hands to fighting your choking arm—how do you exploit this opening?",
+      "name": "Back Control, both their hands fight your choking arm: what now?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Their two-on-one grip fighting exposes their other arm for attack. Immediately transition to armbar from back by controlling the arm they've committed to defending, then rotate to the armbar position. Alternatively, use your now-free underhook arm to trap their defending arm in gift wrap position, eliminating their primary defensive tool entirely."
@@ -114,7 +114,7 @@ description: "How to execute Back Control Maintenance in BJJ. Attacking perspect
     },
     {
       "@type": "Question",
-      "name": "What is threat cycling and how does it enhance back control maintenance?",
+      "name": "Back Control: what is threat cycling?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Threat cycling is the continuous rotation between different submission threats—rear naked choke, collar chokes, armbar from back, crucifix transitions—without fully committing to any single attack. This forces opponent into perpetual defensive reactions, each of which creates opportunities to tighten positional control or attack newly exposed targets. The cycle creates a feedback loop where defense leads to tighter control."

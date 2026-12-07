@@ -653,12 +653,13 @@
     ],
     "clips": [
       {
-        "id": "5F3ZM01oPVo",
-        "title": "BJJ | How To Kimura From Bottom Half Guard",
-        "channel": "Evolve Mixed Martial Arts",
-        "duration": 41,
+        "id": "_sOOFebck4s",
+        "title": "Kimura Trap from Bottom Half Guard",
+        "channel": "BJJ Declassified",
+        "duration": 231,
         "vertical": false,
-        "front": true
+        "front": true,
+        "verified": "2026-12-01"
       },
       {
         "id": "dgYwflmcxKk",
@@ -965,6 +966,7 @@
             "title": "Armlock Escapes - Kimura From Half Guard (Bottom) - Leg Grab Escape (week 5)",
             "channel": "Black Dragon BJJ  / Cobra Kai Karate Dungannon",
             "duration": 246,
+            "start": 76,
             "vertical": false,
             "front": true,
             "verified": "2026-11-09"

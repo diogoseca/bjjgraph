@@ -412,11 +412,20 @@
     "safety_considerations": "When training the North-South to Kimura transition, practitioners must exercise caution to prevent shoulder injuries. The Kimura places significant torque on the shoulder joint, and applying pressure too quickly or forcefully can result in serious injury including shoulder dislocation, rotator cuff tears, or labrum damage. Always apply the technique slowly and progressively during drilling, giving your training partner ample time to recognize the danger and tap. Partners should establish clear tap signals before beginning: verbal tap, physical tap with free hand, or foot tap if hands are trapped. The person applying the technique must release immediately upon feeling any tap signal or hearing verbal submission. When defending in training, do not wait too long to tap - protecting your training longevity is more important than resisting a locked submission. Instructors should closely supervise beginners learning this technique and emphasize that the shoulder lock requires gradual application, not explosive cranking.",
     "clips": [
       {
+        "id": "nPie9yUU4LM",
+        "title": "BJJ Beginners Tutorial - North South Kimura",
+        "channel": "Chess Club Jiu-Jitsu",
+        "duration": 472,
+        "vertical": false,
+        "start": 20,
+        "front": true,
+        "verified": "2026-11-30"
+      },
+      {
         "id": "VGJ88g6aqxA",
         "title": "How to do the Kimura from the North South Position in 116 Seconds",
         "channel": "Stephan Kesting",
-        "duration": 115,
-        "front": true
+        "duration": 115
       }
     ]
   },
@@ -507,7 +516,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the earliest and most effective stage to defend the North-South to Kimura transition?",
+        "question": "North-South Kimura: what is your earliest, most effective defense?",
         "answer": "The earliest and most effective defensive stage is preventing arm isolation before the attacker grips your wrist. Keep your elbows pinched tight to your ribs and fight for inside wrist control with your near-side hand. At this stage, the attacker cannot begin the Kimura sequence because they cannot separate your arm from your body. Once they grip your wrist, defense becomes harder. Once the figure-four is locked, escape rates drop dramatically. Every stage you allow to progress makes defense exponentially more difficult.",
         "answer_line": "Pin elbows, fight for wrist first",
         "distractors": {
@@ -518,10 +527,11 @@
           "trap": [
             "Push their head away for space"
           ]
-        }
+        },
+        "id": "aff5d3ed"
       },
       {
-        "question": "They slide a hand under your arm and grip your wrist for the North-South Kimura: immediate response?",
+        "question": "North-South Kimura, they grab your wrist: what do you do right away?",
         "answer": "Immediately clasp your hands together or grab your own belt, shorts, or gi lapel with the threatened hand to create an anchor that prevents the cross-body feed. Simultaneously, use your free arm to frame against the attacker's chest or shoulder to create distance. This two-part defense addresses both the immediate grip threat and the positional pressure. However, recognize this is a temporary defense - the attacker will switch attacks to force you to release. Be prepared to transition to a different defensive response when they change their approach.",
         "answer_line": "Anchor grip, frame with free arm",
         "distractors": {
@@ -532,10 +542,11 @@
           "trap": [
             "Push off with both hands"
           ]
-        }
+        },
+        "id": "70b9bac5"
       },
       {
-        "question": "Defending the North-South Kimura, when should you bridge and why is that timing critical?",
+        "question": "North-South Kimura: when is the best moment to bridge?",
         "answer": "The optimal bridging window occurs when the attacker shifts their weight laterally to establish the figure-four grip, which temporarily narrows their base and moves their center of gravity to one side. Timing is critical because bridging against a settled attacker with wide base and forward weight is nearly impossible - your bridge cannot generate enough force to displace their distributed weight. However, during their grip transition, their weight shifts create a brief vulnerability where a directional bridge toward their Kimura side can disrupt their balance and potentially allow arm recovery or positional escape.",
         "answer_line": "Bridge as they shift for figure-four",
         "distractors": {
@@ -546,10 +557,11 @@
           "trap": [
             "Bridge straight up, not to a side"
           ]
-        }
+        },
+        "id": "8f663443"
       },
       {
-        "question": "Why is turning into the attacker preferable to turning away when escaping the Kimura threat?",
+        "question": "North-South Kimura: what does turning in gain you over turning away?",
         "answer": "Turning into the attacker is preferable for three critical reasons: first, it allows you to insert your knee between your bodies to recover half guard, which removes the perpendicular angle needed for the Kimura; second, it reduces the Kimura submission angle by bringing your shoulder toward the attacker rather than extending it away; third, turning into them keeps your back protected from back takes. Turning away does the opposite - it exposes your back, extends the Kimura angle making the submission easier to finish, and allows the attacker to follow your rotation directly into back control with the grip already established.",
         "answer_line": "Recovers half guard, protects back",
         "distractors": {
@@ -560,10 +572,11 @@
           "trap": [
             "Turn away to escape the angle"
           ]
-        }
+        },
+        "id": "8b7e40e5"
       },
       {
-        "question": "They've locked the figure-four and are walking their knees toward your head: what options remain?",
+        "question": "North-South Kimura locked, they walk toward your head: what now?",
         "answer": "At this advanced stage, your options are limited but not zero. First, attempt an explosive bridge toward their Kimura side before they complete the angle adjustment, as this is your last window before the grip becomes fully operational. Second, turn hard into the attacker and fight to insert your knee for half guard, accepting the risk of potential back exposure. Third, straighten your arm forcefully to open the figure-four loop, understanding that this may expose you to an armbar switch. The key is immediate action - any delay at this stage allows the attacker to complete the Kimura Trap position where escape probability drops below 15%.",
         "answer_line": "Bridge fast, turn in for half guard",
         "distractors": {
@@ -574,7 +587,8 @@
           "trap": [
             "Straighten arm, then relax"
           ]
-        }
+        },
+        "id": "879c3438"
       }
     ],
     "training_progressions": [

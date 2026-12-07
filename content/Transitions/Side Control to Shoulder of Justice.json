@@ -262,7 +262,7 @@
     ],
     "flashcards": [
       {
-        "question": "What shoulder angle best applies Shoulder of Justice pressure from side control?",
+        "question": "Shoulder of Justice: what shoulder angle gives the best pressure?",
         "answer": "The optimal angle is approximately 45 degrees directed toward the opponent's far shoulder, using the shoulder blade as the primary contact point against the jaw and temporomandibular joint. This angle prevents the opponent from turning their head back toward you and creates a pressure vector through their cervical spine. Driving straight down is less effective because it allows head rotation and escape initiation.",
         "answer_line": "45° toward far shoulder",
         "distractors": {
@@ -273,10 +273,11 @@
           "trap": [
             "Drive forearm into throat"
           ]
-        }
+        },
+        "id": "6ac98dbe"
       },
       {
-        "question": "Why must hip connection never break during the chest walk-up to Shoulder of Justice?",
+        "question": "Shoulder of Justice chest walk-up: what is the rule for your hips?",
         "answer": "Any momentary disconnection of your hips from the opponent's near hip line during the walk-up creates a window for shrimping escape. The chest walk-up is the most vulnerable phase of the transition because your weight is shifting forward, and if your hips lift even briefly, a skilled opponent will exploit that space to insert a knee for half guard recovery or begin a shrimping sequence that defeats the transition entirely.",
         "answer_line": "Never let hips lift, even briefly",
         "distractors": {
@@ -287,10 +288,11 @@
           "trap": [
             "Lift hips to walk chest up"
           ]
-        }
+        },
+        "id": "6da7a02c"
       },
       {
-        "question": "They frame a forearm on your neck as you begin the chest walk-up: how do you respond?",
+        "question": "Shoulder of Justice walk-up, they frame your neck: what now?",
         "answer": "You have two primary options depending on frame strength. First, use your body weight to collapse the frame by walking your pressure into it incrementally rather than trying to push through it with arm strength. Second, if the frame is structurally sound with elbow-to-knee connection, attack the extended arm with a kimura grip, converting their defensive frame into an offensive opportunity. Never try to muscle through a well-structured frame.",
         "answer_line": "Collapse frame, or grip kimura",
         "distractors": {
@@ -301,7 +303,8 @@
           "trap": [
             "Push through frame with strength"
           ]
-        }
+        },
+        "id": "13146af7"
       },
       {
         "question": "What conditions must exist before you should attempt this transition?",
@@ -318,7 +321,7 @@
         }
       },
       {
-        "question": "Why should the chest walk-up use incremental movements rather than one large positional shift?",
+        "question": "Shoulder of Justice walk-up: how do you move without giving space?",
         "answer": "Incremental movements maintain constant chest-to-chest contact and pressure throughout the transition, preventing the creation of space that opponents can exploit. A single large movement creates a brief moment of instability and space where the opponent can frame, shrimp, or bridge effectively. Small steps ensure your weight stays on the opponent and your base remains stable at every point of the transition.",
         "answer_line": "Small steps keep chest contact",
         "distractors": {
@@ -329,10 +332,11 @@
           "trap": [
             "Explode into position fast"
           ]
-        }
+        },
+        "id": "b9e48307"
       },
       {
-        "question": "Your opponent shrimps away explosively during your transition attempt. What is the correct response?",
+        "question": "Shoulder of Justice entry, they shrimp away hard: what do you do?",
         "answer": "Immediately drop your hips back to their hip line and assess the space created. If the space is minimal, re-consolidate standard side control and attempt the transition again when their near arm retracts. If they created significant distance, capitalize by transitioning to knee on belly or mount rather than forcing the Shoulder of Justice from a compromised angle. Their successful shrimp means your hip connection was insufficient during that attempt.",
         "answer_line": "Drop hips back, reassess space",
         "distractors": {
@@ -343,10 +347,11 @@
           "trap": [
             "Release side control to chase"
           ]
-        }
+        },
+        "id": "48b747c8"
       },
       {
-        "question": "What distinguishes driving pressure through your center of mass versus using shoulder muscles alone?",
+        "question": "Shoulder of Justice: what should drive your pressure?",
         "answer": "Driving through your center of mass engages your core, hips, and legs to transfer your full body weight through the shoulder contact point, creating sustainable heavy pressure that can be maintained for minutes without fatigue. Using shoulder muscles alone generates only localized force that fatigues within 30 seconds, provides inadequate control, and allows the opponent to outlast your pressure by simply waiting for your muscles to tire.",
         "answer_line": "Core & hips drive weight, not arms",
         "distractors": {
@@ -357,10 +362,11 @@
           "trap": [
             "Muscle down with shoulder alone"
           ]
-        }
+        },
+        "id": "51b63990"
       },
       {
-        "question": "In Shoulder of Justice they push your shoulder with the near arm: what attack chain opens?",
+        "question": "Shoulder of Justice, their near arm pushes your shoulder: what attack?",
         "answer": "Their extended near arm creates an immediate kimura opportunity. Secure a kimura grip on the extended wrist and elbow, then transition to the Kimura Trap control position. This is the highest-percentage submission pathway from Shoulder of Justice because the shoulder pressure specifically provokes this arm extension reaction. The opponent faces a dilemma: endure the jaw pressure or extend the arm and risk the kimura.",
         "answer_line": "Extended arm = kimura setup",
         "distractors": {
@@ -371,7 +377,8 @@
           "trap": [
             "Chase the choke instead"
           ]
-        }
+        },
+        "id": "96fc0049"
       }
     ],
     "safety_considerations": "The Shoulder of Justice transition involves significant jaw and neck pressure that must be applied with awareness of training partner safety. During drilling, communicate with your partner about pressure intensity and allow them to tap to positional discomfort, not just submissions. Avoid driving shoulder pressure directly into the throat or trachea, as this can cause serious injury. The pressure should target the jaw line and mandible, not the airway. Partners with TMJ disorders or neck injuries should inform you before drilling. Reduce intensity when training with less experienced partners who may not know how to safely defend the position.",
@@ -469,7 +476,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the earliest cue that side control is shifting to Shoulder of Justice?",
+        "question": "Side Control: what is the first cue of a Shoulder of Justice?",
         "answer": "The earliest cue is feeling the opponent begin to walk their chest forward toward your head while maintaining side control. This forward movement precedes the shoulder angle change and is the moment when defensive action is most effective. You may also notice them adjusting their near-side hand to trap your arm, which is a setup action that precedes the chest walk-up.",
         "answer_line": "Chest walking forward toward head",
         "distractors": {
@@ -480,10 +487,11 @@
           "trap": [
             "Wait until shoulder is on jaw"
           ]
-        }
+        },
+        "id": "ab3c9447"
       },
       {
-        "question": "Why is the transitional window the best time to attempt a defensive shrimp?",
+        "question": "Shoulder of Justice: when is the best window to shrimp?",
         "answer": "During the chest walk-up, the attacker must shift their weight forward, which momentarily lightens their hip connection to your near hip line. This brief window of reduced hip pressure is the optimal time for a shrimp because the primary barrier to shrimping, their heavy hip weight, is temporarily reduced. Once the Shoulder of Justice is fully established with re-consolidated hip pressure, shrimping becomes significantly harder.",
         "answer_line": "Hip pressure lightens mid-walk-up",
         "distractors": {
@@ -494,7 +502,8 @@
           "trap": [
             "Bridge hard once it's set"
           ]
-        }
+        },
+        "id": "ffcb6bcc"
       },
       {
         "question": "Under a locked-in Shoulder of Justice, what must you NOT do, and why?",
@@ -511,7 +520,7 @@
         }
       },
       {
-        "question": "What gives you the best escape chance once Shoulder of Justice is already locked in?",
+        "question": "Shoulder of Justice, locked in: what is your best escape chance?",
         "answer": "Timing a shrimp escape when the attacker shifts weight for a submission attempt or positional advancement gives you the best chance. When they initiate a kimura, mount transition, or north-south spin, their base changes and hip connection lightens momentarily. Use that window for a deliberate hip escape to insert a knee for half guard. This requires patience and the discipline to wait for the right moment rather than forcing an escape under maximum pressure.",
         "answer_line": "Shrimp when they shift for attack",
         "distractors": {
@@ -522,7 +531,8 @@
           "trap": [
             "Fight pressure with strength"
           ]
-        }
+        },
+        "id": "48a5c0af"
       }
     ],
     "training_progressions": [
@@ -549,11 +559,20 @@
     ],
     "clips": [
       {
+        "id": "kYcMvSDftVo",
+        "title": "Side control escape (Shoulder trick)",
+        "channel": "TeachMeGrappling Coach Brian",
+        "duration": 187,
+        "vertical": false,
+        "start": 17,
+        "front": true,
+        "verified": "2026-11-29"
+      },
+      {
         "id": "nP9qNUwpRO0",
         "title": "How To Easily Escape From Side Control Even Under Crushing Shoulder Pressure",
         "channel": "Kenneth Brown",
-        "duration": 125,
-        "front": true
+        "duration": 125
       }
     ]
   }

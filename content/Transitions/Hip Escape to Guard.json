@@ -274,7 +274,7 @@
         }
       },
       {
-        "question": "Why must you maintain neck defense throughout the entire escape sequence?",
+        "question": "Gift Wrap escape: why must you defend your neck the whole way?",
         "answer": "The rear naked choke becomes the highest percentage attack from Gift Wrap because your trapped arm cannot assist with neck defense. Removing your free hand from neck protection even momentarily creates an immediate finishing opportunity. Survival takes absolute priority over positional escape at every stage.",
         "answer_line": "RNC is highest-percentage attack",
         "distractors": {
@@ -285,10 +285,11 @@
           "trap": [
             "Drop hand to escape faster"
           ]
-        }
+        },
+        "id": "4ac35bc9"
       },
       {
-        "question": "What creates the space for arm extraction - arm strength or hip movement?",
+        "question": "Gift Wrap: what creates the space to free your trapped arm?",
         "answer": "Hip movement creates the space for arm extraction. Attempting to muscle the arm free wastes energy and often tightens the trap through feedback. By shrimping your hips away and rotating your trapped shoulder forward, you create an angular path that allows the arm to withdraw along the path of least resistance.",
         "answer_line": "Hip movement, not arm strength",
         "distractors": {
@@ -299,10 +300,11 @@
           "trap": [
             "Yank the arm out fast"
           ]
-        }
+        },
+        "id": "e7460407"
       },
       {
-        "question": "They follow your first hip escape from gift wrap and keep chest connection; what adjustment?",
+        "question": "Gift Wrap, they follow your first hip escape, still tight: what next?",
         "answer": "Continue with sequential hip escapes in the same direction rather than switching or stopping. Each escape creates incremental space, and the cumulative distance eventually becomes impossible to follow while maintaining Gift Wrap control. Three to four consecutive hip escapes typically create enough space for frame insertion and arm extraction.",
         "answer_line": "Keep shrimping same direction",
         "distractors": {
@@ -313,7 +315,8 @@
           "trap": [
             "Reverse direction to confuse"
           ]
-        }
+        },
+        "id": "8df557e7"
       },
       {
         "question": "When is the optimal timing window to initiate the hip escape?",
@@ -330,7 +333,7 @@
         }
       },
       {
-        "question": "What frame must you insert immediately after the hip escape before attempting arm extraction?",
+        "question": "Gift Wrap hip escape: what frame comes next, before freeing your arm?",
         "answer": "Insert your bottom knee between yourself and opponent's torso with your shin across their hip line. This frame prevents them from immediately closing the space you created. Without this frame, they follow your movement and re-establish tight control, wasting your escape attempt entirely.",
         "answer_line": "Knee frame across hip line",
         "distractors": {
@@ -341,10 +344,11 @@
           "trap": [
             "Grab their choking arm only"
           ]
-        }
+        },
+        "id": "cd639040"
       },
       {
-        "question": "Your opponent transitions to mounted Gift Wrap during your escape attempt - how do you respond?",
+        "question": "Gift Wrap escape, they shift to mounted Gift Wrap: how do you respond?",
         "answer": "Accept the mount transition but use their weight shift to accelerate your hip escape. The mount attempt momentarily loosens the arm trap as they adjust position, creating an extraction window. Landing under mount is still a failed guard recovery, but recovering the trapped arm restores your full defensive capability for subsequent mount escapes.",
         "answer_line": "Accept mount, extract arm",
         "distractors": {
@@ -355,10 +359,11 @@
           "trap": [
             "Give up the trapped arm fight"
           ]
-        }
+        },
+        "id": "543b2a21"
       },
       {
-        "question": "Why should you keep your trapped arm relaxed rather than fighting against the control?",
+        "question": "Gift Wrap escape: why keep your trapped arm relaxed?",
         "answer": "Fighting the arm trap with strength exhausts your energy rapidly while providing your opponent feedback that helps them tighten their control. A relaxed arm creates less tension in the system, making it easier to withdraw when space is created through hip movement. Energy conservation is critical in this survival position.",
         "answer_line": "Conserves energy, less feedback",
         "distractors": {
@@ -369,7 +374,8 @@
           "trap": [
             "Fight hard to break the trap"
           ]
-        }
+        },
+        "id": "ea59f6a7"
       },
       {
         "question": "What indicates the escape is complete and you can stop the sequence?",
@@ -386,7 +392,7 @@
         }
       },
       {
-        "question": "Your opponent begins attacking the rear naked choke mid-escape - what is the correct priority?",
+        "question": "Gift Wrap escape, they attack the rear naked choke: what comes first?",
         "answer": "Immediately abandon the escape attempt and redirect all defensive resources to choke defense. Use your free hand to grip fight the choking arm while tucking your chin hard toward your chest. Positional escape is meaningless if you get choked unconscious. Only resume the hip escape sequence after the choke threat is fully neutralized.",
         "answer_line": "Stop, defend the choke first",
         "distractors": {
@@ -397,10 +403,11 @@
           "trap": [
             "Ignore choke, keep escaping"
           ]
-        }
+        },
+        "id": "ccbbd6a8"
       },
       {
-        "question": "In the gift wrap escape, how does hip escape direction relate to shoulder rotation to free the arm?",
+        "question": "Gift Wrap: how do your hips and trapped shoulder move to free the arm?",
         "answer": "Your hips shrimp away from the opponent while your trapped shoulder rotates forward toward the space you created. This opposing angular movement creates a widening gap between the arm trap and your torso. The combination of hip withdrawal and shoulder rotation follows the arm's natural extraction path rather than fighting directly against the control line.",
         "answer_line": "Hips away, shoulder forward",
         "distractors": {
@@ -411,7 +418,8 @@
           "trap": [
             "Twist neck toward the trap"
           ]
-        }
+        },
+        "id": "0633b927"
       }
     ],
     "safety_considerations": "The Hip Escape to Guard is a relatively low-risk defensive technique, but certain precautions apply. The primary danger comes from abandoning neck defense prematurely, which can result in being choked unconscious. Always maintain free hand on neck until guard is fully established. During drilling, partners should apply controlled pressure rather than cranking submissions when the defender makes defensive errors. Avoid explosive bridging movements that could cause neck strain if improperly executed. When training at higher resistance levels, establish clear tap protocols since the Gift Wrap position can transition to chokes quickly. Practitioners with shoulder injuries should be cautious as the trapped arm position places stress on the shoulder joint, particularly if resistance is applied incorrectly.",
@@ -506,7 +514,7 @@
     ],
     "flashcards": [
       {
-        "question": "Holding gift wrap, what connection matters most as they start hip escaping?",
+        "question": "Gift Wrap, they start hip escaping: what connection matters most?",
         "answer": "Chest-to-back connection is the most critical connection. When your chest stays glued to their back, their hip escapes generate minimal usable distance because your body follows their movement. Drive your hips forward to close any gap immediately, treating any separation as an emergency.",
         "answer_line": "Maintain chest-to-back connection",
         "distractors": {
@@ -517,10 +525,11 @@
           "trap": [
             "Release grips to re-angle"
           ]
-        }
+        },
+        "id": "828c7917"
       },
       {
-        "question": "From gift wrap, they drop their free hand to frame your hip: what do you do?",
+        "question": "Gift Wrap, their free hand drops to frame your hip: what do you do?",
         "answer": "Immediately attack the rear naked choke since their neck is now undefended. Their frame on your hip is less dangerous than the finishing opportunity their exposed neck presents. This forces them to abandon the escape and return to choke defense, resetting their escape progress entirely.",
         "answer_line": "Attack the choke immediately",
         "distractors": {
@@ -531,10 +540,11 @@
           "trap": [
             "Push away to create space"
           ]
-        }
+        },
+        "id": "09668a8d"
       },
       {
-        "question": "When should you transition from back control to mount during your opponent's hip escape sequence?",
+        "question": "Back Control, they hip escape: when should you move to mount?",
         "answer": "Transition to mount when your opponent has created enough lateral distance that maintaining back control requires significant effort and risks losing position entirely. The mount transition should happen proactively while you still have the arm trap secured, not reactively after control has already degraded. Mounted Gift Wrap preserves your advantage.",
         "answer_line": "Proactively, before control fades",
         "distractors": {
@@ -545,10 +555,11 @@
           "trap": [
             "Never transition, stay on back"
           ]
-        }
+        },
+        "id": "2d685cc7"
       },
       {
-        "question": "How does keeping the trapped arm high across the chest stop arm extraction in gift wrap?",
+        "question": "Gift Wrap: how does a high arm across the chest stop them freeing it?",
         "answer": "High arm positioning across the chest toward the opposite shoulder minimizes the gap between the arm trap and opponent's torso. When the arm is high, shoulder rotation alone cannot create enough space for extraction. If the arm drifts low toward the waist, the larger gap near the hip allows easier extraction through the natural rotation created by shrimping.",
         "answer_line": "High arm minimizes escape gap",
         "distractors": {
@@ -559,10 +570,11 @@
           "trap": [
             "Pull arm high to your chest"
           ]
-        }
+        },
+        "id": "b8474812"
       },
       {
-        "question": "From gift wrap, they chain three hip escapes and insert a knee frame: your counter?",
+        "question": "Gift Wrap, three hip escapes then their knee frame: best move?",
         "answer": "At this stage, closing the distance back to tight Gift Wrap is difficult. Your best option is to transition to mounted Gift Wrap by stepping over their bottom hip while maintaining the arm trap. Alternatively, attack the rear naked choke aggressively because the knee frame insertion often corresponds with weakened neck defense as they redirect their free hand to manage frames.",
         "answer_line": "Transition to mounted Gift Wrap",
         "distractors": {
@@ -573,7 +585,8 @@
           "trap": [
             "Let them stand up completely"
           ]
-        }
+        },
+        "id": "3b60c766"
       }
     ],
     "training_progressions": [

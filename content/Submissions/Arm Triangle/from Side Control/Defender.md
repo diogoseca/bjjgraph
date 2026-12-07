@@ -56,7 +56,7 @@ description: "Defend the Arm Triangle from Side Control. Recognize crossface set
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do you recognize that the attacker is setting up an arm triangle from side control?",
+      "name": "Side Control: what tells you they're setting up an arm triangle?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The key recognition cues are unusually heavy crossface pressure designed to provoke a near-arm frame, followed by the attacker's chest weight deliberately dropping onto your framing arm to pin it against your own neck. The critical transition moment is when the attacker releases the crossface grip and begins threading their arm over yours and behind the back of your neck. You may also feel their hips begin to disengage from standard side control positioning as they prepare to walk to the finishing angle."
@@ -64,7 +64,7 @@ description: "Defend the Arm Triangle from Side Control. Recognize crossface set
     },
     {
       "@type": "Question",
-      "name": "What is the safest way to tap when caught in a fully locked arm triangle from side control?",
+      "name": "Arm Triangle fully locked: what is the safest way to tap?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Tap immediately and clearly using any available signal the moment the choke is sealed and you cannot escape. Tap the mat or the attacker's body rapidly multiple times with your free hand, tap with your feet if your hands are trapped, or verbally say 'tap' loudly and clearly. Do not wait to see if you can fight out of a locked arm triangle—bilateral carotid compression causes unconsciousness in 6-8 seconds with very little warning before you lose consciousness. Tapping early preserves your health and allows you to continue training safely."
@@ -72,7 +72,7 @@ description: "Defend the Arm Triangle from Side Control. Recognize crossface set
     },
     {
       "@type": "Question",
-      "name": "What arm positioning prevents the attacker from establishing the arm triangle from side control?",
+      "name": "Side Control: where does your near arm go to block the arm triangle?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Keep your near arm either pinned tight against your own body with your elbow down and hand flat on your own chest, or extend it fully away from your neck toward the mat. The critical mistake is allowing your forearm to cross your own throat centerline, which creates the trapped-arm position the attacker requires. When defending heavy crossface pressure, use your head, hips, and far arm for defensive framing rather than your near arm. If you must frame, frame against the attacker's hip or shoulder, never across your own neck."
@@ -80,7 +80,7 @@ description: "Defend the Arm Triangle from Side Control. Recognize crossface set
     },
     {
       "@type": "Question",
-      "name": "From side control they locked head-and-arm but haven't walked to the angle—what escapes remain?",
+      "name": "Arm Triangle locked, before they walk to the angle: how do you escape?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "This is your last high-percentage escape window before the choke is sealed. Frame your free arm against the attacker's near hip and turn aggressively into them toward your trapped-arm side, fighting to get your knees under your body. If you can face into the attacker and prevent them from achieving the perpendicular angle, they cannot generate the chest compression needed to finish. Alternatively, bridge powerfully toward the trapped-arm side and shrimp your hips to pull them into closed guard, which disrupts the finishing angle entirely."
@@ -88,7 +88,7 @@ description: "Defend the Arm Triangle from Side Control. Recognize crossface set
     },
     {
       "@type": "Question",
-      "name": "Why is turning away from the attacker the wrong defensive response when caught in an arm triangle?",
+      "name": "Arm Triangle: what goes wrong if you turn away from them?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Turning away from the attacker is counterproductive because it gives the attacker exactly the perpendicular angle they need for the finish and drives your own trapped shoulder deeper into your carotid artery, actively accelerating the blood choke. The correct response is to turn into the attacker toward the trapped-arm side, which flattens the choke angle, reduces the shoulder-on-carotid pressure, and makes it harder for the attacker to generate chest compression. Turning in also gives you better options to frame against their hips and work toward guard recovery."
@@ -160,6 +160,16 @@ description: "Defend the Arm Triangle from Side Control. Recognize crossface set
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "How to Defend: Head-Arm Triangle Choke",
+      "description": "Arm Triangle from Side Control (Defender) film study: How to Defend: Head-Arm Triangle Choke.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/3nbeNMmvF-c/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/3nbeNMmvF-c?start=63",
+      "url": "https://www.youtube.com/watch?v=3nbeNMmvF-c",
+      "duration": "PT405S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "3 Arm Triangle Choke Defenses - From Prevention To Late Defense",
       "description": "Arm Triangle from Side Control (Defender) film study: 3 Arm Triangle Choke Defenses - From Prevention To Late Defense.",
       "thumbnailUrl": "https://i.ytimg.com/vi/Fx6qjR6a_xE/hqdefault.jpg",
@@ -169,7 +179,7 @@ description: "Defend the Arm Triangle from Side Control. Recognize crossface set
     },
     {
       "@type": "VideoObject",
-      "position": 2,
+      "position": 3,
       "name": "How to Escape the Head \u0026 Arm Triangle in Jiu Jitsu for all you Whiners",
       "description": "Arm Triangle from Side Control (Defender) film study: How to Escape the Head \u0026 Arm Triangle in Jiu Jitsu for all you Whiners.",
       "thumbnailUrl": "https://i.ytimg.com/vi/Jxd9UkmU5Co/hqdefault.jpg",
@@ -179,7 +189,7 @@ description: "Defend the Arm Triangle from Side Control. Recognize crossface set
     },
     {
       "@type": "VideoObject",
-      "position": 3,
+      "position": 4,
       "name": "The Fastest Escape Out Of The Arm Triangle",
       "description": "Arm Triangle from Side Control (Defender) film study: The Fastest Escape Out Of The Arm Triangle.",
       "thumbnailUrl": "https://i.ytimg.com/vi/D2vkZGTD78I/hqdefault.jpg",
@@ -211,6 +221,14 @@ Defending the arm triangle from side control requires awareness of your near arm
 
 <p class="section-subtitle">Watch Arm Triangle from Side Control (Defender) in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=3nbeNMmvF-c&start=63)
+
+<p class="clip-credit"><strong>How to Defend: Head-Arm Triangle Choke</strong> · 6:45 · <a href="https://www.youtube.com/watch?v=3nbeNMmvF-c&t=63s" rel="noopener">Watch on YouTube from 1:03</a></p>
+
+</div>
 
 <div class="film-clip">
 

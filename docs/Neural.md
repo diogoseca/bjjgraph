@@ -120,7 +120,7 @@ Content URLs and links prepare dormant controls (`NG_READING_DEFAULT_ON_CONTENT_
 A move or answer starts play, without a Practice gate, prior clock or miss.
 Principle, Learning, System and content-only pages have no seat. Automatic articles never pause
 a move; scrolling, selection or prose focus declines the live question and pauses without a
-miss. Reading keys, links, minimizing and Escape never start play or discard the
+miss. Reading keys, links and minimizing never start play or discard the
 article. See [Reading delivery](Architecture.md#reading-delivery) for source and media ownership.
 
 **A revealed answer can be put back.** `_recallBlock` builds Show / Hide / Review again / Got it
@@ -153,7 +153,7 @@ Submission-choice waits preserve it and reject stale callbacks, even after same-
 Deferred alias defense cannot create a catch. Live MC mechanics and timing remain unchanged:
 `_panicKey` freezes the existing residency-based odds bonus independently of the displayed deck.
 
-The sticky ✕ persists `landCard`; a press on the bare map closes the page. Counts open nothing;
+The sticky ✕ persists `landCard`. Counts open nothing;
 Master the game is the study route. The generic defending card uses `_landCardChrome`, reads the
 Defender article, and hydrates its own deck. Hiding the question leaves catch and escapes live.
 
@@ -357,10 +357,11 @@ A move needs an explicit commit. There is no transport or Space-to-pause control
 rows have no pause button. `setPaused` controls internal motion: staging pauses, committing
 unpauses, and an open pane freezes travel.
 
-One press on empty sky closes the page whole: the card is declined freely, a played roll is
-archived, the tray cleared, the article and Contents hidden (not a page; U123), and you roam
-centred where you stood (`_enterRoam`, `roam_entered`); the address becomes the root's, pushed, so Back
-restores the page. A node click stages fresh; the layer ✕ handles persist through `setLayer`.
+Esc or a press on empty sky closes the page whole: the card declined freely, a played roll
+archived, the tray cleared, article and Contents hidden (U123); you roam (`_enterRoam`), the
+address the root's (pushed: Back restores it), the whole map in view. In a roll a node press
+does the same; nothing stays (`_bareMap`). A held unplayed board or the bare map stages it.
+Layer ✕ handles persist through `setLayer`.
 
 A staged technique's own option gets the action accent and commit verb ("Finish it" for a
 submission, "Execute" otherwise), with its deal position preserved (`_highlightStagedCard`).
@@ -455,7 +456,7 @@ and by `clearOptions`.
 `resolve()` decides success or miss on `moveChance`, then `drawOutcome(act, branch)` restricts the
 authored table to that branch and renormalises **inside** it — exactly the conditional the authored
 weights state. Exactly one `rng("outcome")` draw per resolution. Omitting `branch` (the opponent's
-destination draw) uses the whole table.
+draw) uses the whole table at this ruleset's rate (GI1), its success less your defence (DEF1).
 
 `momentumSkew()` scales counter rows down inside the miss branch, so "too fast to capitalise" reads
 as written.
@@ -525,7 +526,7 @@ from, where a spot is a **position + seat pair, never a position alone** (owner,
 `_weakStates` maps each `weakSpots().ranked` deck — the SAME list the pane's "N weak spots"
 prints, never a second ranking — to `(posId, role)`: a position deck by its key's own suffix, a
 technique deck by `fromPositionId` + `fromRole` with a `|Defender` deck flipping the seat. It
-keeps the `leaking` tier (widened to the top 8 mapped rows when that tier maps fewer than 3),
+keeps the first 8 places of the list, whatever their tier (U248),
 dedupes on `posId + "/" + role` so two cracks in one state do not double its weight, and
 publishes the window as `_lastWeakWindow` for the specs. `_weakStart` then takes ONE
 `rng("start-pos")` draw, inverse-CDF weighted by FLOW gain — the biggest leak opens most often,
@@ -555,9 +556,9 @@ argmax policy. Kernel: `neural/src/flow.src.js`; reference: `scripts/solve_flow.
 
 The kernel uses the ruleset's hands (`cal.ev` / `cal.evGi`), rates and outcomes, renormalised
 per state. Start: uniform for Anywhere/My weak spots, both Standing seats otherwise.
-An adjoint sweep estimates derivatives; the displayed shortlist is re-solved exactly.
+An adjoint sweep ranks (the app re-solves none exactly).
 Negative gain is a backfiring class. Tiers share current recoverable value; mastered decks
-score zero. Personalisation shrinks to the prior (`pseudo_count = 8`); `resolve()` records
+score zero. One row per node (U248). Personalisation shrinks to the prior (`pseudo_count = 8`); `resolve()` records
 per-browser G-Counters. Game Knowledge weights attackers, defenders and positions.
 
 History: [archive](Changelog-Archive.md), v1.138.0, v1.145.13, v1.209.0.
@@ -689,9 +690,8 @@ order: Search, **Explore** (an expandable list: Positions, Transitions, Submissi
 Principles, Learning — the category folds below), **Master the game** (U60 b: no Train header; the Path row left in
 v1.287.0), **Your lists**, **Last rolls**, and the **badge** at the foot, which shows today ("Today: 12
 of 20 cards · 2 rolls"; the day's rolls persist as `rollDays`) before it is opened and opens a short menu (Settings,
-Feedback, sign in/out; Terms · Privacy · GitHub small). Master the game is a list (L1):
-a button, then the places you have been to, each opening the session (§8); "Belt lessons"
-holds the corridor. Last rolls: the roll history. The brand leads back.
+Feedback, sign in/out; Terms · Privacy · GitHub small). Master the game opens on its first card, the next one peeking
+(PUX1); ≡ is its list (L1). A card or a settled hover is the map's one look (`_lookAt`). Last rolls: the roll history.
 The view ids are `explore` · `history`; a request for `challenges` (or `collection`) opens Master the game
 (`openCorridor`), and a stored `challenges` lands on the list, not written back. A lit page fades the rest of the
 map to 20%, easing on the wall clock. The icon stays reachable during a catch (U16 b, U66 a);
@@ -853,8 +853,8 @@ reader's early-only search, adding about a day per on-time answer as a card ages
 **Practice is one session** (v1.278.0, U171 a).
 It asks what is due first, position by position, worth most first (`practice-queue.src.js`), at most 6 a visit;
 the 3 due longest come every session (an untouched one planned before the live set lands is replanned:
-`_practiceGuard`). A new card comes only when nothing due in this ruleset is left (a card it hides waits
-in “Everything owed, oldest first”). A place's moves come first, as a cloze (L2; not on
+`_practiceGuard`). New cards come only when nothing due in this ruleset is left, by win-chance gain from standing (a hidden card
+waits in “Everything owed, oldest first”). A place's moves come first, as a cloze (L2; not on
 “Multiple choice”). The default goal is 20 (`dailyGoal`); it counts distinct graded questions and
 asked moves, mistakes included, once a day. Reveal earns nothing. With no game or answer yet, today's order serves, reviews
 first, and says so. “Keep practising” deals the next round into
@@ -966,7 +966,7 @@ retiring one means deleting it. Test mode records `{beat, patch, volume}` withou
 **The z ladder** (in `neural/src/helmet.html`): 1–9 ambient state chrome · 10–49 ambient fx ·
 50–79 coaching · **90–99 deliberate temporary screens**. The app wrap is `position:fixed` and
 therefore its own stacking context, so anything that must sit above root-plane chrome **portals to
-the app root**. Esc walks the ladder top-down, pane last. New overlay → pick a band, never a loose
+the app root**. Esc walks the ladder top-down, page last. New overlay → pick a band, never a loose
 number.
 
 **Dock from measurements.** `_landDatum` measures the hand; fixed card/film writers yield to

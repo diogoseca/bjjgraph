@@ -378,7 +378,6 @@
         "channel": "Brandon Mccaghren",
         "duration": 106,
         "vertical": false,
-        "front": true,
         "verified": "2026-11-04"
       }
     ]
@@ -466,7 +465,7 @@
     ],
     "flashcards": [
       {
-        "question": "They strip your C-grip and hide their heel against their buttock — what is your response?",
+        "question": "Leg Entanglement, they strip your C-grip and hide the heel: what now?",
         "answer": "Immediately re-attack the heel by reaching around or under their leg to re-establish the grip. If the heel is fully hidden, switch your offensive priority to the knee line — drive your inside leg deeper across their hip to strengthen positional control while you work to re-expose the heel. You can also threaten a toe hold or kneebar on the exposed portion of the leg, which forces them to address the new submission threat and often re-exposes the heel in their defensive reaction.",
         "answer_line": "Re-attack heel or knee line",
         "distractors": {
@@ -477,10 +476,11 @@
           "trap": [
             "Lunge for the exposed shin"
           ]
-        }
+        },
+        "id": "ecace381"
       },
       {
-        "question": "From the leg entanglement, how do you stop them establishing a hip frame on you?",
+        "question": "Leg Entanglement: how do you stop them framing on your hip?",
         "answer": "Strip their framing foot from your hip by pushing it away with your hand or trapping it against your body with an overhook grip. If they successfully establish the frame, collapse the distance by driving your hips forward while controlling the framing leg — this neutralizes the pushing force. You can also change your angle relative to the frame by circling to the side, which makes their straight-line push ineffective. The goal is to deny them any point of leverage to create distance.",
         "answer_line": "Strip their framing foot",
         "distractors": {
@@ -491,10 +491,11 @@
           "trap": [
             "Back away from the frame"
           ]
-        }
+        },
+        "id": "d4e1eda9"
       },
       {
-        "question": "When should you advance from leg entanglement to inside ashi during their recovery?",
+        "question": "Leg Entanglement: when do you advance to inside ashi as they escape?",
         "answer": "Advance when the opponent commits both hands to stripping your hooks, leaving their heel momentarily undefended. Their extraction sequence creates predictable windows — specifically when they push your inside leg away, their attention shifts to that hook and their heel protection weakens. This is the optimal moment to re-secure heel control while simultaneously driving your inside leg deeper across their hip. Advancement during their escape is higher percentage than against a static, fully-defended opponent because their defensive resources are divided.",
         "answer_line": "When both hands strip a hook",
         "distractors": {
@@ -505,7 +506,8 @@
           "trap": [
             "When they're fully defended"
           ]
-        }
+        },
+        "id": "87c08df2"
       }
     ],
     "training_progressions": [

@@ -23136,3 +23136,1390 @@ reaching the bound (its rows refusing taps until placed); in all 34 runs no row 
 and never sped up a quarter. Payload: neural.js +510 B gzip (+525 B over every file that changed), eager 397,417 B against dev's
 app's 396,907 B (2,583 B of room to the action line, 450 B to the delta cap). First-hand gzip core 416,971 B against 416,458 B on dev's app (+513 B). The full core and gen suites are
 the PR's e2e-full (the house rule: no local full suite per branch); a local run's count is in the OPEN2 report.
+
+## v1.307.0 — Videos found on what the instructor says, and the clips already shown checked at their start second (CLIP2, 29 Nov 2026)
+
+The owner, 29 November: spare usage to "find and fill missing youtube videos, or correct poor ones". A time box
+(17:26 to 20:45), not a target. Seat clips, scratch `bjj-orchestrator/scratch/clips-1129/`, report
+`reports/clips-1129.md`. This version ships the gains only: 1/3 the source JSON of the new fronts, the replacement and
+the better starts; 2/3 their regenerated pages. A third commit that took `front` off 39 clips was reverted in the same
+PR (ruling CLIP2-R1): those removals are HELD for the owner on the branch `content-clips-1129-wrong`, not in this
+version.
+
+**Why captions.** On 16 Nov the title route was exhausted (1,462 cards searched, 36 clips; 922 "found none"): a title
+does not name a threat half or a micro-action escape, but the instructor says it. The mirror served captions all
+evening at about one video every 7 to 10 s; direct YouTube captions answered 429 twice (18:25, 19:01) and were left
+for the day. Transcripts were a private check: nothing of their text is committed.
+
+**The method, per gap card** (most-met first, today's meetings per 100 games from the browser's own game kernel):
+candidates from the 16 Nov cached searches for the card and its other half, the clips already on the same technique,
+its sibling submissions and its starting position; the ban list first (782 ids everywhere and 3,949 card bans,
+rebuilt from the surviving October and November ledgers and the 16 Nov rejects); Haiku screened titles; Haiku read
+the transcript and gave the start second where the card's thing is shown from the card's seat; Sonnet judged that
+stretch and the video's own description on two separate calls; the seat read every accept. **The front check**: the
+254 most-met cards that show a clip, each front judged the same way at its start second, a better start shipping
+only when both calls accept it, "wrong" only when two calls reject it on move, seat or origin and the seat agrees.
+
+**What shipped.** 9 cards got their first video (6 technique halves, 3 escape cards), 1 wrong front was replaced, 28
+fronts start where the move begins (two of those starts were proposed by the seat from the transcript and then judged
+twice). 39 fronts the seat's read calls wrong (29 of them threat halves; most often the video teaches the other seat,
+next it escapes the position the move ENDS in) are held for the owner and still show here. 444 gap cards were searched (244 halves, 200 escape cards). Only
+on-demand dossier chunks move: 38 files, +840 B gzip; no eager or deferred byte.
+
+**A fault found in the tooling, fixed the same evening.** The mirror's video record carries an EMPTY description (119
+of 121 videos), so the sales rule read "(none)" and could not fail: a check that never ran read as a pass. Every pick
+now reads YouTube's own page, a pick whose description was not read is refused, and every accept judged before the
+fix was judged again: 3 of the 7 were refused for selling (a promo code, a paid community, a 15% gear code), 1 did
+not hold its start on the second reading, 3 stayed. The sales
+pattern gained the community and mentoring offers it missed.
+
+**Not searched, so nobody takes it as covered:** technique halves past the 244 most-met gaps and escape cards past
+the 200 most-met; the 46 next most-met cards that show a clip (the front check stopped at 254 of the 300 the brief bounded);
+46 of the 254 fronts had no transcript, no speech or a mirror error and were not judged.
+
+## v1.308.0 — The night shift: the clips already shown checked to the end of the list, wrong ones replaced, and the wrong ones with nothing better listed for the owner (CLIP3, 29 to 30 Nov 2026)
+
+The owner, 29 November: the video work goes on through the night. A time box (21:46 to 03:15 by `date`), not a
+target. Seat clips, scratch `bjj-orchestrator/scratch/clips-1129/night/`, report `reports/clips-1129.md` (`## CLIP3`).
+Built on PR #477's head (v1.307.0), which merges after the 30 Nov promotion: 1/2 the source JSON, 2/2 the regenerated
+pages. Clips only: no title, node, URL or ordinal moves.
+
+**What changed from CLIP2.** Sonnet does every model stage (in CLIP2 the seat's hand-proposed starts found moves the
+smaller model had passed over). A wrong front is replaced only by a NEW search, 4 to 6 Sonnet-written queries a card.
+A front is judged on what the instructor says from its start second, twice, and "wrong" needs both calls and the
+seat's read.
+
+**What shipped.** 2 cards got their first video, 37 wrong fronts were replaced
+(19 your-move halves, 15 threat halves, 3 escape cards), and 106 fronts now start where
+their move begins. 1,225 fronts were checked on their transcript and 56 more on their own page (no English captions);
+298 gap and wrong cards were searched.
+
+**What did NOT ship.** 302 fronts the seat's read calls wrong, with nothing better found, are a list for the owner
+(U227), NOT in this version: 127 sell in their own description, 13 are videos October or
+November refused, 133 show another move, side or start, 29 show the escape from where the move
+ends. 30 of them are CLIP2's held fronts that tonight did not replace. **A replacement removes nothing** (gains only,
+ruling CLIP2-R1): the wrong old front stays as its card's second clip, and 26 of the 37 sell or are on the ban list,
+so they are listed too. One card already held 4 clips, the cap: there the wrong old front left, not a clean clip.
+
+**Holes found in what was already shown, fixed the same night.**
+- **Descriptions of fronts were never read** (29 Nov: the mirror's record is empty, and fronts got no page request). A
+  sample sweep (one video per channel with 3 or more fronts, 79 channels) found 9 selling templates; then the
+  front judges found sales on channels whose sample was clean, so **one sample does not speak for a channel**: every
+  front of those channels got its own page read (139 videos, 33 selling). Every shipped better start's
+  video had its own description read before the branch was built.
+- **84 fronts were on the ban list**, so "a refused clip never comes back" was not holding for fronts. A guard now
+  refuses any better start on a banned video; the fronts are on the list.
+- **The judges saw only the first 700 characters of a description** (the sales pattern always read all of it): now
+  2,000, and the pattern knows gym-lead offers. One accept was overturned for a pitch at the end of its description.
+- **A discount code written in styled Unicode letters** passed the sales pattern: the rule now also reads the
+  normalized (NFKC) text, and every shipped video's description was run through it again (no new sale).
+
+**Payload.** Only on-demand dossier chunks move: 136 files, +2,503 B gzip (+5,562 B raw), measured against PR #477's head; no eager or deferred byte.
+
+**Not searched, so nobody takes it as covered:** see the report's `## CLIP3` end: fronts never checked, fronts with no
+captions, no speech or split calls, the gap cards past the lanes, and every front description outside the swept
+channels (read when it was approved, not tonight).
+
+## v1.316.0 — The question batch tool: shorter questions, most-met first, every key kept (WORD1 S2-0; the owner's U238 a and U239 a, 1 Dec 2026)
+
+**Why.** WORD1 Stage 1 (the census, outside the repo): 19,892 of the 21,719 playable questions are over the 70-character
+soft target (none over the schema's 100), and the long ones carry 92.2% of what players are asked by the practice queue's
+own weight; the 250 most-met carry 26% of all card traffic, the top 1,000 44.5%, the top 4,000 71%. The owner approved the
+card style with 24 hand-written samples (U238 a, "Yes, this style"), so the wording ships in batches by traffic.
+`rewrite_questions.py` could only reword questions over 100, which is none.
+
+**What.** `scripts/rewrite_questions.py` gains six steps on a batch folder (outside the repo, or the ignored
+`logs/question_sweep/`): `--select` (the units over `--target`, most-met first, by the rating's weight read from an emitted
+payload through `_neural_decks.py`), `--propose` (the writer, under `STYLE`, the owner's rule verbatim), `--judge` (a second
+model: same fact or not), `--sheet` (the reader's sheet, with every dropped qualifier word, safety card and multi-copy
+unit flagged), `--apply-batch` and `--verify-batch`. The legacy `--check` and `--apply` are unchanged. `docs/Content.md`
+carries the style.
+- **One TEXT is one unit.** Every card holding a text is reworded alike, so the emitter's dedupe by text and the shared
+  index keep seeing one card (`check_card_keys.py`, "BEFORE THE FIRST ID": a text held by two tiers of one deck, reworded
+  in one, would stop the emit).
+- **Refused, listed, never reworded:** a text whose copies carry DIFFERENT answer lines. On dev 75 texts, 165 cards: two
+  facts under one key, so the shared index credits one for the other. U239 a: another seat splits them.
+- **Every key kept.** A copy writes `id` = its key at the time (its own id, or the hash of the replaced text), the rule
+  CARD1-S2 gave the old `--apply`. Nothing is written unless every unit passes: each final text is one plain question
+  within 100, unique in the batch, held by no other card, hashing to no other card's key; each copy still holds the unit's
+  text; each file is in the house JSON format (one hand-formatted file, `Demi Guard.json`, would otherwise be
+  reformatted whole).
+- **`--verify-batch` sees what the gate cannot.** Against a git base it fails a WRONG id (the card-key gate passes any
+  8 hex: its own "THE ID RULE IS MISSING"), a reword outside the batch, a changed field other than the question and id,
+  an added, removed or moved card, and zero compared.
+- **Tokens** of every call are summed per step in the batch's `usage.json` and printed.
+
+**Proof.** `tests/question_batch.py` (10 cases, run by `tests/question_batch.test.mjs` in the units), no model called: the
+fake `claude -p` validates each answer against the request's own JSON schema. Mutants, each red: no id written (2 cases),
+the differing-answer refusal removed (6), the verifier's id check removed (1). `tests/question_rewrite.test.mjs` (the
+legacy path) unchanged and green.
+
+## v1.319.0 — 146 cards stop showing a video of something else; three portrait videos say so (VID1, the owner's U227 b, 1 Dec 2026)
+
+The owner, 1 December, on U227 ("175 clips show something else than their card"): take off the 146 that show another
+move, and keep the 29 that show the escape from where the move ends. On U228 (127 fronts whose own description sells):
+keep each until a clean replacement is found. Seat videos, scratch `bjj-orchestrator/scratch/videos/`, report
+`reports/videos.md`. The list is CLIP3's (`scratch/clips-1129/night/u227.json`), recounted on dev `be6c881dd`: all 302
+fronts it names were still the fronts of their cards, so every one of the 146 still applied.
+
+**What changed.** 146 cards lose `front: true` and keep the clip where it is, so each says "Video unavailable" (the house
+rule since v1.230.0: a demo of that move or nothing): 133 that show another move, the other player's side or another
+starting position, and 13 that October or November had already refused for that card. By seat: 79 your-move halves, 58
+threat halves, 9 escape cards; 118 distinct videos. Nothing is promoted: 41 of these cards hold 47 other clips, and the
+judgement ledgers of 16, 29 and 30 November hold no verdict on any of them for its own card (the same join finds a
+verdict for all 146 listed fronts, so the zero is real); one of them is on the ban list for its card and two are on the
+U227 list for others. They stay behind, without front, as they were.
+
+**What stayed, byte-identical.** The clip arrays of the 29 "escape from where the move ends" cards and the 127 "sells"
+cards equal dev's (asserted per card), except 2/3's `vertical` on nine "sells" cards below.
+
+**The held branch `content-clips-1129-wrong`** (CLIP2's 39 removals and the portrait rows) was a reference, not merged:
+of its 39, 20 are among the 146, 9 were replaced on 30 Nov, and 10 now stay by the owner's ruling (5 escape-from-the-end,
+5 sells).
+
+**2/3, three portrait videos.** `Xft_S7G_yeo`, `dOdO6xJ-TcU`, `kNdKfUdgO4I` are portrait Shorts (verify_clips' own
+format probe, 29 Nov) recorded as landscape: 21 rows in 21 records now say `vertical: true`, and 23 generated pages give
+the embed its vertical class. Nine "sells" cards the owner keeps hold one of these videos (four as their front, five
+as a second clip); on each only that row's `vertical` moved (118 "sells" and all 29 "end" cards are byte-identical). On
+the Submission Defense principle the reel is emitted Shorts first, so that video moves from third to second there.
+
+**Pages.** 1/3 moves none: the templates never read `front`. 2/3 moves the 23.
+
+**Payload.** Only on-demand dossier chunks move: 156 files, -276 B gzip (-1,919 B raw), against dev's own emit; no eager or
+deferred byte. The emitter's count agrees: approved fronts 1,632 to 1,495 (the 137 halves); escape rows joined 96, 0
+orphaned (the 9 escape rows stay, without front).
+
+**Not done here:** the 37 wrong old fronts that 30 Nov's replacements left as second clips (26 sell or are banned) were
+not in this ruling and stay; the 127 selling fronts wait for the owner's expert's replacements.
+
+## v1.324.0 — The monthly allowance of new pages, counted per account on the server: the database half, shipped as a file the owner runs (ALLOWDB, 1 Dec 2026)
+
+**What ships.** `supabase/allowance_v1.sql` and its test; nothing is applied to any database and nothing in the app calls it yet. When the owner runs the file, a signed-in reader's count of new Positions, Transitions and Submissions pages for the month lives on the server, so it is the same in every window, browser and device the reader signs in on. The app half (reading the answer, the wall's copy) and the edge half come in later pull requests, each switched off until the owner's word.
+
+**Who writes the count.** Not the browser. `public.page_allowance` has row level security on and no policy, and every table privilege is taken back from the API roles, so a direct read or write is refused, not filtered. The only writer is `open_page(page)`, a `SECURITY DEFINER` function that takes the account from the signed-in request, the month from the server clock and only the three counted kinds of page; the reader can ask to open a page and nothing else. The progress table's own design (the row's owner may write it) was rejected for this on purpose: the test keeps it as a control and shows a reader emptying their own count under it.
+
+**The number.** `account_limit` in `public.allowance_settings`, default 100 (the owner's, U240 a), changed with one UPDATE, no deploy. Every account follows the same rule whenever it was created (U241 d: no founders rule now). A `premium` tier, writable only by the service role since v1.43.0, opens every page, so a grant to one account is one row and no schema change.
+
+**The unit.** A place's two sides and its hub are one page, the same unit as the app's device count (`ngMeterSite`).
+
+**How it was proved.** `tests/allowance_sql.test.mjs` loads `supabase/schema.sql` and the new file into PGlite (PostgreSQL in WebAssembly, a devDependency of `source/` pinned to an exact version, installed with `--ignore-scripts`, imported by nothing that ships; the test asserts both) with Supabase's roles, its default grants and `auth.uid()` from the request's claims. 13 tests. Twelve mutants of the file, each red on a named test, are listed in the pull request. Not covered: two requests racing at the limit (one connection), and PGlite's PostgreSQL major version against production's.
+
+**Two traps met while writing it.** A PostgreSQL regular expression's repetition bound stops at 255, so `{1,300}` failed every call with 2201B; the length is checked on its own. And PGlite leaves a failed script's transaction open, so the rollback test ends it with ROLLBACK, as the SQL Editor does.
+
+**After the independent reader (PR #481, MERGE AFTER FIXES), four fixes in the same pull request.** F1: an account with no limit stored every new address without bound (each call rewrites the whole array, so the write cost grew with the square of the calls); it now stops STORING at `stored_ceiling` (default 2000, `account_limit` may not exceed it) and still opens every page. F2: the header promised a one-row grant, but in the SQL Editor `enforce_subscription_tier` silently keeps the old tier (`auth.role()` is NULL there, so a bare UPDATE reports one row and changes nothing); the file now ships `set_allowance_tier(account, 'premium' | 'free')`, which only `postgres` may run, sets the tier as the service role for that one statement, puts the request's claims back, creates a missing progress row with an EMPTY progress column (the app reads it as no row) and raises if the tier did not take; the test runs the header's exact statement with no claims. F3: any string starting with a counted kind was a new page (a trailing slash, an encoded or Unicode character, whitespace, `..`): `allowance_page_key` now accepts exactly the decoded shape of the site's addresses, `/kind/slug` or `/kind/family/slug`, an optional role in ANY case, at most 200 characters, and folds the slug's case so case variants are one place. Two corrections came from measuring: the reader's draft regex allowed one slug only, while the site's family pages have two; and the site publishes eight role pages in lower case beside their capitalised twins (`/Positions/K-Guard/bottom` beside `/Bottom`), which a first version refused (the reader's re-check caught it). A test now builds every published address from `content/`'s file names with Quartz's own slug rule and requires exactly one key for each, and one key per place. F4: the file's assertion now checks every function's pinned `search_path` and SECURITY DEFINER flag, the FULL table privilege set (TRUNCATE, REFERENCES, TRIGGER and, on 17, MAINTAIN) and both tables' columns; the month is computed only by the immutable `allowance_month(at)`, in UTC, tested at fixed instants under four session time zones; the probe's anon check now tells a refused grant from the function's own refusal. Two-connection races cannot run in PGlite: `tests/artifacts/_allowance_race_probe.sh` proves them on a throwaway PostgreSQL 17 with a non-superuser owner (one "open" at 99 of 100 from 20 sessions; with a pause added, FOR UPDATE removed lets all 20 open), NOT pinned in CI; the unit test pins only that the line is there. Also new: `allowance_cleanup()` for a monthly schedule (old months were otherwise removed only when that account came back), and anonymous sign-ins (`is_anonymous`) refused like signed-out requests. The reader's five surviving mutants (search_path, the UTC month, the length cap, FOR UPDATE, the regex's start anchor) and the TRUNCATE gap now each turn a named test red; the start anchor needed a case of its own (a valid address behind junk), because the place check behind it refused the reader's example too.
+
+## v1.334.0 — An escape card keeps its answer, its schedule and its video when its label is reworded (EKEY1, 1 Dec 2026)
+
+The owner's U220 a ("cards that last for years") for the escape cards, the slice PR #469 left at `_moveKey`. A player's
+answers on an escape card (the defender's way out of a submission) are ONE cell of the `moves` record,
+`moves["<submission ordinal>/<role>"]["e" + key]`: the answer, the schedule with its pair, and the late mark together.
+Until now the key was the hash of the printed label, which `short_response` (scripts/submission_choices.py) clips from
+the opening words of `defender.defensive_options[].action`, so rewording those words moved the cell away from every
+player. Counted on this tree: 1,049 escape cards on 287 submissions, 96 clip rows on 80 of them, and **0 labels changed
+since v1.255.0** (when `moves` shipped), so no orphaned escape row exists and nothing needs carrying.
+
+**What shipped** (the card key's shape, PR #469):
+- an optional `id` (8 hex) on a defensive option (templates/Submissions/TEMPLATE-DUAL.json) and on an override row,
+  written once, by whatever rewords an action so its label changes: the hash of the label it replaces;
+- the emitter (`escape_k` in `compile_defenses`) ships it as `k` only when it differs from the label's hash, and never
+  as `id`: the MDP producer takes a choice's `id` as its defense id (`response_identity`) while the host hashes the
+  choice, so the two would disagree. It refuses a malformed id, two escapes of one submission under one key, and a keyed
+  option whose label collapses onto another's;
+- the app, one line: `_moveKey` keys an escape by `cardKey({ k, q: label })`, cardKey's own rule;
+- the clips stay joined by the current label; a rewording renames its `escape_clips` row in the same edit;
+- the card-key gate's escapes half (scripts/check_card_keys.py, already in ci-validate): each side compiled by ITS OWN
+  code (a `short_response` change re-keys every card and fails too), paired by key, then label, then the authored row
+  and destination, then the destination alone; a clipped card's row must follow its rename; counts printed, 0 fails;
+- the content bot's `restore_escape_labels`, beside `restore_questions`: a label the model changed gets its action
+  back, ids are carried or stripped, and the shown schema hides the new `id`. Until now any Saturday run could re-key
+  953 of the 1,049 cards (only the clipped ones were refused); none had been.
+
+**With no ids nothing moves.** The 1,049 compiled escapes are byte-identical under dev's code and this branch's; dev's
+emit and this one's write the same 5,051 wire files but for the MDP manifest and its two variant descriptors, whose
+provenance alone moved (the emitter's and the app's hashes, so the mechanics hashes): the details hash and all 63 MDP
+parts are unchanged. A differential of 100 seeded records (944 escape answers on each build: own and threat, Yes and
+No, Undo, pulls both ways, a guest join, reboots) read 9,776 readings on dev be6c881dd and on this build: 0 differ; a
+key one character off differs in 7,710.
+
+**An older build** keys an escape by the label it is shown. `tests/artifacts/_old_escape_key.mjs` ran the real class and
+host of production v1.306.2, of v1.298.0 (production until 30 Nov, possibly still open in a tab) and of dev v1.308.0 on a
+keyed row: each keeps it through load, save, a pull both ways, a guest join and a second tab beside this build, the
+pushes stop after round one, and it reads the reworded card as new, filing its answer under the new label's hash (hidden
+once that tab reloads). No build deletes a moves cell, so no step had to reach production first (ruling d). A control
+whose merge drops the keyed cell fails checks 2 to 7.
+
+**Mutants, each red on a named test** (13): `_moveKey` ignoring `k`, or keyed by the label alone (escape_key 2, 3); the
+emitter's `k` on every id, the field named `id` (escape_key 2), the collision refusal (escape_key 4); the gate's base
+compiled by the working tree's code (escape_keys_gate 5), its row step (2: a survivor until a case reworded two cards
+sharing a destination, since the destination step masks a single rewording), its label step (4), the clip-follow check
+(3), the zero floor (8); the bot's put-back, id strip and id carry (escape_restore).
+
+**Payload:** +22 B eager gzip (397,417 → 397,439 B, dev's app and this one built on one tree), +45 B raw; deferred
+and chunks unchanged.
+
+**R1, after the independent read of PR #483 (MERGE AFTER FIXES).** Both safety nets paired leftover escapes by the
+option's absolute index and by a destination held once on each side; 821 of the 1,049 escapes share a destination with a
+sibling (285 of 287 submissions), so an option inserted, deleted or moved before a rewording passed the gate and the bot's
+put-back alike (F1), and a CHANGED id passed the gate (F2: a second rewording writing the hash of the label it had just
+replaced, as the template's sentence could be read; a wrong first id). Fixed in the same PR:
+- the gate fails closed: a card gone, and a card at its destination with no id (any card there, when the gone one had an
+  id), is a rewording it cannot tell from a replacement, and the message names both ways out (the old key; or the new
+  escape's own label hash, which declares it new and moves no byte on the wire). Within a destination the cards pair by
+  the closest label, so a reordered list names each card's own id;
+- the id rule: an authored id is a key the submission's escapes held at the base, or the escape's own label hash; anything
+  else fails, the first time or later. The template sentence now reads "the escape's current key; an option that already
+  carries an id keeps it";
+- the bot matches by the same action, the same label, the same place, then a destination held once; when an original is
+  left over with a model option at its destination it refuses to guess and puts the original options back whole. It runs
+  only on submissions that make escape cards (not the 1,011 transitions that carry options);
+- an id ending in a newline: Python's `$` matched before it, the app's pattern does not; the three patterns (cards, the
+  card emitter, escapes) now end in `\Z`;
+- the hidden-moves journey asserts the escape's key rule, not its label's hash, so it stays true once that escape is keyed;
+- the gate prints the faults found before it stops; the sweep behind the 0-of-9,776 figure is committed
+  (`tests/artifacts/_escape_key_sweep.mjs`; re-run against dev 5b7d68045: 0 differ, its mutant 7,710);
+- PR #480's new question writer, `apply_batch`, is pinned to leave defensive options byte-identical.
+The reader's cases A to I through the new gate: every one that orphans a key fails; B' and H (the id kept) pass; D (a
+rewording that also changes its destination) still passes, read as a card deleted and another added. Mutants, each alone,
+each red on a named test: 21, the reader's three survivors among them (the gate's destination step, its compared-nothing
+floor, the bot's place step).
+
+**R2, after the reader's re-check (F1, F2 and the minor items FIXED; one new fault).** N1: R1's way out for a new
+escape, "its own label's hash" as its id, was byte for byte a rewording whose id is the hash of its NEW label, so that
+rewording passed (key orphaned), and the gate's own message printed that value. Now:
+- an authored id is a key the submission's escapes held at the base, and nothing else; a new escape needs no id, and the
+  message says so and prints no hash for it;
+- a replacement (a new escape at a gone one's destination) is EXPLICIT: the author records it, with its reason, in
+  `tests/artifacts/escape_replacements.json` (`python3 scripts/check_card_keys.py --accept-escape-replacement
+  "<submission>" <old key> --reason "…"`), where the reviewer reads it in the diff; the gate then reads that card as
+  deleted, and counts it;
+- the template's sentence: a new escape writes nothing, ever; a replacement is recorded.
+The reader's cases A to K through it: J (an id equal to its new label's hash) and K (a replacement declared that way)
+now fail; B' and H pass; D passes, as listed below. Not fixed (the re-check's N2, content only, no key lost): the bot's
+place step can pair a newly inserted option, so an original's action can land on it while the reworded original stays as
+an extra option; every label, and so every key, is put back.
+
+**Not covered:** an option the bot deletes with nothing new at its destination is not put back (counted by the gate as a
+deletion, as a deleted card is); a rewording that also changes its destination; a rewording its author records as a
+replacement (the record is the author's word, read by the reviewer);
+a renamed submission re-keys its state (the ordinals' rule, not this key's); no tool rewords an escape label yet
+(`rewrite_questions.py` touches flashcards only: both its writers, `apply_rewrites` and PR #480's `apply_batch`, are
+pinned to leave defensive options byte-identical; a mutant of the batch writer that touches one turns question_batch red).
+
+## v1.335.0 — The monthly allowance of new pages, held at the edge: a page past the allowance is sent without its article, switched off (ALLOWEDGE, 1 Dec 2026)
+
+**What ships, OFF.** `site/allowance-edge.mjs` wraps the site's own middleware (`functions/_middleware.js`: `withAllowance(withRedirects(table))`). Unless the Pages variable `METER_HOLD` is `on`, it returns that middleware's own response object, with no store read, no subrequest and no log line; under workerd, 70 request pairs against the chain without it were byte-identical (status, every header but Date, body), and the store was never created.
+
+**ON, one verdict per article response**, said in `X-Bjj-Allowance` for the app to follow: free when the app's own fetch says the page is free for this reader (its questions answered, reached by a move in a roll, or opened already this month on the device); whole for a search crawler whose address is in the ranges its engine publishes (or, for engines without ranges, passes a reverse and forward DNS check; a user-agent alone verifies nothing); for a signed-in reader, the database's answer (`open_page`, supabase/allowance_v1.sql); for a signed-out one, the device's own count when the app sends it, then the connection's: distinct new pages per network per UTC month, the owner's 30 × 3 = 90 by default (`METER_VISITOR_LIMIT`, `METER_NET_FACTOR`). A network is the IPv4 address or the IPv6 /64, kept only as an HMAC under a random salt minted per month; the month's table and salt are dropped on the next month's first request (one table per month, so a rollover is a DROP, not a delete of every row). Past the allowance the response keeps the head (minus every structured-data block but the organisation's and the breadcrumb), the title, the opening paragraph and a short panel, with the table of contents emptied, and is never cached; a whole one stays reusable by the browser for five minutes, and every article carries the paywalled-content markup while the hold is on.
+
+**Fail open everywhere** (each one noted per day): a store that fails or takes longer than 300 ms, a database that fails or takes longer than 800 ms, ranges that cannot be fetched, a request dated before the store's newest month, a page whose article is not found exactly once — the page is served whole.
+
+**Why one function and not a Pages middleware array.** `tests/redirect_fallback_bundle.test.mjs` bundles the entry from a listed set of files and calls `onRequest` as Pages does; it gained the new module in that list and nothing else. `check_headers_cache.py` and `validate:redirect-limits` pass unchanged (the header logic lives under `site/`, as `agent-response.mjs`'s does).
+
+**Two traps met while writing it.** A salt remembered per isolate must be keyed on the store, not only the month, or a second binding (or a test's fresh store) is never set up. And the article rewrite uses function replacements: an article's own text can hold `$&`, which a string replacement expands.
+
+**Proved by** `tests/allowance_edge.test.mjs` (a D1 stand-in over node:sqlite, `tests/_fake_d1.mjs`; recorded subrequests; 27 tests) and `tests/redirect_fallback_bundle.test.mjs` (the real entry bundled, with the hold on); 32 mutants, each red on a named test (listed in the pull request); and locally under workerd with real built pages and real browser windows. Not covered here: the platform's own request headers and production D1's acceptance of the schema query and DROP (both checked on the preview before the switch).
+
+**After the independent reader (PR #482, MERGE AFTER FIXES), in the same pull request.** F1: a held page still carried the article's outline, because Quartz's table of contents sits OUTSIDE `<article>`; it is now emptied, and with it go every structured-data block but the organisation's and the breadcrumb, the inline graph slice (which carried the page's flashcards, questions and answers), and the page's alternate-format link. The head's existing search description is kept as today, by design, because search results already show it. The test now holds REAL built pages, one of each kind (`tests/artifacts/allowance_pages`, and `source/public` whenever a build is present), and asserts that the body, its headings, the contents list and the structured data are withheld everywhere in the response, while the head's existing search description is kept as today (on some pages it quotes a sentence or two of the article; one such page is among the samples); a synthetic fixture had hidden the outline. F2: count-then-insert let 20 simultaneous new pages at 89 of 90 all through; one conditional insert now admits a page only while the network is under its limit, so the limit is exact under concurrency (the earlier "off by one at most" was wrong). F3: a late request dated the old month could drop the NEW month's table and salt; a rollover now drops only earlier months, a request dated before the store's newest month fails open and mints nothing, and a salt is cached per month. F4: a crawler DNS check that failed served the page; it now verifies nothing (a person), at most three names are looked up forward, and every crawler subrequest is aborted on a timeout (unreachable published ranges still fail open). F5: prefetches (`Sec-Purpose`, `Purpose`, `X-Purpose`, `X-Moz`) were counted; they now get 503 with no-store and count nothing. F6: every database 4xx but 401/403 failed open silently; "not a counted page" (400, SQLSTATE 22023) is served uncounted, anything else fails open and is noted in a daily `meter_daily` count with no identifiers, which every fail-open now writes. F7: unwiring the allowance from the entry left every test green; the bundle test now runs the real entry with the hold on. The role is folded in any case, as the database folds it (the site publishes eight role pages in lower case), and a test checks every published address built from `content/`.
+
+## v1.336.0 — One question, one answer: the shared questions split by what they answer, and a gate (SHARE1; the owner's U239 a, 1 Dec 2026)
+
+**What a player sees.** 20 questions that sat word for word on several decks with DIFFERENT answers now name their move or
+position first ("Sweep from Matrix: what do your hips do?"), 50 cards in 46 files, mean 71 → 54 characters. Per text, the
+card met most in gi (the app's default ruleset; no-gi breaks a tie) keeps the old key, so its players keep their grade and
+schedule: `id` = the old text's hash (21 cards). The other 29 cards are new cards (`id` = the hash of their own new text, so
+the wire carries no `k`): a credit earned on one move's answer was never earned on another's (U239 a).
+
+**The count.** 104 texts sat on 2+ cards (231). 75 gave different answer lines (165 cards). Each was read with every copy's
+full answer and wrong options: 20 are two facts and split; 55 are one fact said two ways (most are one submission from two
+starts, cards copied between variant files on 10 Apr) and stay one card, listed in `tests/artifacts/shared_questions.json`
+with a reason each. The rule for a close call (the orchestrator's SHARE1-GO c): split only where the two answers would mark
+each other wrong; five close calls are one card by it. 29 more texts carry one answer on every copy: honest shares, counted.
+
+**Why they existed.** The weekly bot's position, transition and submission prompts (since 27 Jan) gave every card set the
+same 8 "required topics", with examples that never named the move; 18 of the 20 split texts are those topics. The 10 Sept
+rewrite (v1.182.2) merged none: its 6 shared texts were one text before, reworded alike. The three prompts now say: name
+the position or move first (`tests/content_bot_prompts.test.mjs` pins it).
+
+**The gate, `scripts/check_shared_questions.py`** (ci-validate, after the card-key gate). Every card is grouped by question
+text AND by key; a group whose answers differ fails unless a reviewed row names exactly its copies (file, array, index);
+a stale row fails; zero cards read fails. Grouping by key is the point: a split copy given back the old key passes
+`check_card_keys.py` (at the base every copy held that key, so even its planned "id rule" cannot see it) and the emitter,
+and fails here. Measured on the real tree: the Darce Control copy put back on `3033fa2d`: card keys OK, this gate red.
+Mutants (`tests/shared_questions_gate.test.mjs`, 9 tests), each red: grouping by key removed; grouping by text removed;
+a row matched by any overlap; the stale-row check removed; the zero-card floor removed; the stored answer line or the
+reviewed key not compared; a list without rows read as empty.
+**The independent reader's fault, fixed before merge.** A reviewed row first matched by place alone (file, array, index),
+so a reviewed copy's answer rewritten into another fact passed: the reader rewrote Arm in Guillotine from Guillotine
+Control's line to "Release the grip and stand up", the gate printed OK, and its twin from Front Headlock kept the other
+answer under one key. Every matched row's copies must now still give the answer line the row stores and hold the key it
+reviewed, or the row fails until reviewed again. That scenario, replayed on a copy of the real content: the old gate exit
+0, the fixed one exit 1, naming the row.
+
+**Proof, on this branch's own emit against dev's.** The card-key gate: 22,328 compared, 22,299 kept (21 reworded with their
+id), 29 deleted and 29 added. Every wire card before and after: 21,219 unchanged, the 50 planned slots exactly (21 keep their
+key, 29 take a new one), the shared index 397 → 378 entries, only on the 20 split keys. No old text left in the payload
+(4,982 files) or in `graph.json`. The rating's own code (`rating.src.js`) on synthetic records, both wires: a player who
+recalls all 20 perfectly reads 0.365 points lower in gi and 0.353 in no-gi (an upper bound: moves left out of the
+denominator; a stripe is 32 to 40). A held belt never drops (`belts.lvl` only rises); the Path (`prep`) and Mastered (`rec`)
+are per deck and do not move. Deck mastery drops in 27 decks, which hold the 29 new cards (two decks take two), by 8 to
+20 percent; the map's inside gold leaves any of them a player had fully learned, until the new card is learned too.
+
+**Tests the first ids exposed.** These are the first content ids, so the first `k` on the real wire. Four unit tests read the
+wire and matched a card by its question's hash where they meant its key: `rating.test.mjs` ("everything known reads exactly
+2000" read 0.99949; the live files' count was 2 short), `card_carry.test.mjs` (the due badge read 297 for 298) and
+`submission_mc_export_test.py` (its pre-D-321 legacy shape had no `id`, which graph.json carries since CARD1-S2). Each now
+asks `ngKnowledgeCardKey`, as the app does; with no id that is the same hash, so on an id-free wire they read as before.
+No assertion was loosened. The journeys that key cards by text: `answer-mode` skips a key it cannot match, `belt-row`
+derives its expected number from the record it seeds, and no other names one of the 21 keyed decks.
+
+**Payload.** Eager: the manifest's shared index, `_index.json` 19,090 → 18,616 B (gzip -9 5,252 → 5,012). Deck chunks −538 B,
+live files +132 B. The study bundles bake the manifest's hash, so two app rows move with the census at the capture
+(`game-study.js`, `game-study.worker.js`; the two other game rows embed the MDP manifest, which this PR does not move).
+
+**Left for others.** The wording seat: the 55 reviewed texts (as one unit each), 4 decks that ask one question twice (2 with
+two different answers) and 60 cards whose question holds its own answer. The owner: 8 file pairs that share 6 to 11 texts
+and look like one move filed twice (Ten Finger Guillotine, Arm-in Guillotine and Twister from two starts each; Half, Open
+and Worm Guard to Demi Guard; Lapel Clear and Pass from Demi Guard; Lockdown Break and Pass and Lockdown Escape to Half
+Guard Pass), untouched.
+
+## v1.338.0 — A monthly allowance of new pages per device, built OFF (METER1, 1 Dec 2026)
+
+The owner, 1 December: a number of new Positions, Transitions and Submissions pages a device opens each calendar month, then
+a wall; Concepts, Systems and pages whose questions are answered exempt, "so playing the game is an incentive to never run
+out". 30 for now. Seat meter, report `bjj-orchestrator/reports/meter.md`. Switched OFF: `?meter=on` tries it for one visit.
+
+**What shipped.** `neural/src/meter.src.js` (the rule, in its header) and the deferred reader's `meter`, `wallUp` and
+`unwall`: one decision per article at `Reader.open`, between the fetch and the render. A chosen page counts: any open on
+purpose, and the place a roll the PLAYER started starts from (`enterLand(true)`, `rollFromPosition`'s). A landing a played
+move reached, and a start the APP chose (`startRoll`'s), are free all month (`f`). The unit is the site. One count rule,
+`ngMeterCounts` (a site counts unless either half is mastered now), decides both the wall and the count; the opened list
+(`p`) is never trimmed. Past the limit: the page's name, its opening paragraph, one panel, Keep playing (game input,
+not reading). Every throw falls open and is said once (`[meter] fell open`). The key `bjj_meter` never syncs; the count line
+and the panel carry the no-capture class.
+
+**Reviews.** An independent reader read it twice (MERGE AFTER FIXES both times). Round 1: Keep playing declined the landing's
+question; a counted page kept its credit once mastered; a roll landing walled on Back, its other side and a reload. Round 2:
+giving a credit back by deleting the site walled the page it named on re-open; a roll started by Play from, Last rolls or a
+restart freed its place with no move played. The orchestrator ruled each (an opened page stays open; the player's starts
+count, the app's are free; one count rule decides the wall).
+
+**Places the rulings did not fit the app (Stage 1).** Every landing shows its complete article, so "pages seen" would have
+counted the game itself; the mastery test asks three right answers a card, the last by recall.
+
+**Proof.** `e2e/journeys/reading-meter.spec.ts` (24 journeys, each failing if the meter did nothing) and
+`tests/meter.test.mjs` (8 units: a fake cloud never carries the count; which roll starts mark). 18 mutants: 17 red on their
+named tests, and one equivalent since the one count rule (a mastered opened page is freed before the list is read).
+
+**Payload.** Eager gzip 397,497 B with dev v1.336.0 (this branch's part about 50 B). Deferred raw 571,562 B (+6,553 on dev's
+565,009: reader.js, reading.css), the ceiling at measured use in its own commits; 28,438 B left of 600,000.
+
+**Not done here.** Other wall actions are frames only; the owner chose a free account with a larger allowance (U233 b), the
+next job. A privacy-page sentence for the day the switch goes on; private windows (another seat).
+
+## v1.339.0 — The 248 most-met long questions, shorter and clearer, every card's progress kept (WORD1 B1; the owner's U238 a, 1 Dec 2026)
+
+**The largest set of content ids so far** (SHARE1, v1.336.0, shipped the first 50; 300 cards carry one now). 248 question
+texts (250 cards; two texts sit in a position's top and bottom decks with one answer) were reworded under the owner's card style (`docs/Content.md`), each card carrying `id` = the hash of
+the question it replaced, so every player keeps its grade, schedule and shared group (CARD1-S2). Production first ran a
+build at or after v1.301.5 on 30 Nov (v1.306.2), so by the card-key gate's own rule these ids may reach production no
+earlier than the promotion after it: **7 December**.
+
+**How they were chosen and written** (`scripts/rewrite_questions.py`, v1.316.0):
+- **Selection:** the 250 most-met questions over 70 characters, by the rating's weight. They are 26.0% of all card traffic
+  in gi. The 75 texts whose copies carry different answer lines were refused (U239 a: another seat split them, v1.336.0:
+  20 split, 55 reviewed as one fact each; none of B1's 248 texts, old or new, is one of SHARE1's or on its list).
+- **Written** by Sonnet 5.5 (medium effort), which matched the 24 samples the owner approved on 24 of 24 for meaning
+  (Haiku 5.5: 21).
+- **Judged** by Opus 5.5: 248 "same", 1 "changed", 1 "unsure".
+- **Read card by card by the wording seat,** who replaced 22. Twenty were corrections:
+  - a negative kept;
+  - a heel or a "locked legs" hint giving the answer away;
+  - a vague "what matters most";
+  - a role left unclear;
+  - an added condition the answer depended on;
+  - two over 70.
+
+  Two (Granby Roll to Guard and Dogfight Position, "does interrupting one grip guarantee a new position?") were SKIPPED:
+  they carry no answer line, so the app shows the first words of the full answer ("No. Confirm…"), and a question that is
+  not yes/no would make that answer wrong.
+- **Re-judged** after the corrections: 248 of 248 "same". None over 70: the 248 went from 21,616 to 15,487 characters (average 87.2 → 62.4, longest now 70; 69 at 60 or under, which a tall phone's fold always shows whole).
+
+**Checked** (on dev v1.336.0, merged in):
+- `--verify-batch` against the base: 21,719 cards compared, 250 reworded, 250 expected, 0 faults. Every id is the old
+  text's hash, and no other field or card moved.
+- `check_card_keys.py --baseline-ref`: 22,328 kept by their key, 250 of them reworded with their id; 1,049 escape cards
+  kept. `check_shared_questions.py`: 85 groups, the 55 with different answers all reviewed.
+- `validate:json`.
+- No old text is left in the emitted payload, the generated pages or graph.json; the positive control finds all 248 in
+  the pre-batch emit.
+- All 248 new texts are on the wire; 417 wire cards carry `k` (B1's 396 and SHARE1's 21).
+- No spec or unit quotes an old text (1,212 tracked files grepped). `tests/artifacts/coldstart/cold-start-observation.json`
+  quotes one, but it is written evidence that no assertion reads.
+
+**Payload** (against the capture of v1.336.0's content):
+- the eager files (curriculum.json, graph-data.json, the deck manifest) and the live-question files are byte-identical, so
+  the study bundles, which embed the manifest's sha256, do not move;
+- 133 on-demand deck chunks moved: −4,050 B raw but **+1,820 B gzip**, because the 8-hex ids are random and do not
+  compress while the shorter text does;
+- the largest changed chunk is 10,564 B.
+
+**Tokens (B1):**
+- the writer: 10 calls, 101,549 written to cache + 18,000 read + 40,722 output, $0.82;
+- the judge: 12 calls, 123,181 + 87,567 + 23,220, $1.47;
+- the seat's own reading is not counted here.
+
+**The batch tool reads the reviewed list** (`scripts/rewrite_questions.py`): a text with differing answers is one unit
+when a row of `tests/artifacts/shared_questions.json` names exactly its copies, each still giving the stored answer line
+and holding the row's key (the gate's own match); anything less, or no list, refuses it as before. Its job carries every
+answer line (none left as another copy's wrong option); the writer's rule and the judge's ask that each still answers.
+On this tree it accepts all 55 (48 over 70) and refuses none. `tests/question_batch.py`: 11 cases; 8 mutants, each red.
+
+## v1.340.0 — Master the game's new material comes by how much it raises your chance of winning from standing; the plan prices your defence of a finish (BLEND1; the owner's U230 c, U243 and U244, 1 Dec 2026)
+
+**What a player sees.** When nothing is due, new moves and cards come in the order that most raises the chance of winning a
+roll from standing, the way the player plays (FLOW's exact adjoint; a loss counts as 3 wins until LOSS1). How often a place
+comes up is inside that gain; traffic only orders equal values, zero included. The plan prices again after every position's new
+things as if they were learned. Unchanged: what is due, the guard, a player with no answer yet, a cold FLOW (the traffic order,
+said in `value.status`), and the weak spots.
+
+**The plan prices your defence of a finish** as the game does (`ngKnowledgeEscapeChance`): the opponent's submission lands at
+its rate less your Defender mastery, floored at 0.08 (`ngFlowOppP`; Python twin `p_opp`). 261 Defender decks; the adjoint takes
+the derivative from V[ply-1], so the backward pass is the one before but for that rate, and matches finite differences to
+2.3e-9; at defence mastery 0, V0 equals the no-defence kernel's bit for bit; `flow_reference.json` regenerated.
+
+**The weak spots do not** (the independent reader's F1; the orchestrator's ruling). The PR as first opened ranked the new
+Defender decks there too. No number on screen moved, but the list did, for every player and at mastery 0: their gains grew the
+total that sets the tier cuts by 11 to 16%, and a white belt's "My weak spots" opened on 3 places instead of 8. The digest's
+stored line (`dayLog[day].w`) moved with it. `ngFlowScore` now reads defence mastery as 0 and ranks and counts no Defender deck.
+Its rows, tier words, "My weak spots" places and stored line are the earlier ones: 32 of 32 cases (8 players × gi/no-gi ×
+Anywhere/Standing) against dev's own flow.src.js; the PR's first head differed in all 32. Whether escapes belong in the weak
+spots is the owner's call.
+
+**Lazy** (the orchestrator's ruling on the phone cost, 0.5–0.8 s a plan at 4× CPU before): no plan solves in the call that
+asked; the solves are kept per mastery, priced after the frame one a task, reused until an answer changes mastery; the row's
+count never reads them. At 390×631, CPU 4×, after these fixes (four runs): count 79–127 ms, open after an answer 52–129, open
+with due cards 67–105, open with the value priced 141–225, no solve in any. Not in those figures: the first priced plan in a
+page, ~1 s, in the warm-up's last task after the frame (there before the fixes too). **The memo keeps pricers** (the reader's F2): each solve's per-deck gradient, a
+thing's value worked out when read. The first head kept a table of the ids it had met, so cards landing after a solve (every
+place a roll lands on) read as 0. The page still said "by value" while a place just rolled through was pushed down. The memo is
+also keyed by a rolled player's policy (by content), and a missing value is counted (`counts.unpriced`), never a silent 0.
+
+**Measured** (seven sample players × gi/no-gi; reports/planner.md): after 500 new things a fresh player's win chance from
+standing +32.4 points (traffic +25.7), at ~60% of traffic's share of the game; defending-submission cards 45 of the first 500
+(0 before); a strong player who cannot escape mount or side control is asked those escapes first, 8 a day (U171 a's cap).
+Not priced, for the owner: defending transitions (21.3% of the game) and mastery past the cap.
+
+**Bytes.** Eager +261 B gzip on dev v1.338.0 (397,257 → 397,518; ~270 accepted: putting the backward pass back paid for F1).
+Deferred +9,317 B raw, all gameplan.js; the ceiling moved to 580,879 B in its own commit (U207 a).
+
+**Proof.** `tests/plan_blend.test.mjs` (14; frozen `plan_value_first20.json`, unchanged by dev v1.336.0's 104 reworded
+questions, which moved no rate). Mutants V1–V10 and V12–V18 are red there. V11 is red in
+`e2e/journeys/practice-order.spec.ts`, where two weaker forms survived and are recorded. The first head's FLOW and planner turn
+both of the reader's tests red. `tests/flow.test.mjs` 26/26. The e2e DSL's `knowsPlanMoves` marks every seated move at once
+(the value order never ran out of places with a move left).
+
+## v1.341.0 — A right video for 50 cards of the owner's two lists, found and judged by script and small models (FIND1, the owner's U227 and U228, 1 Dec 2026)
+
+The owner, 1 December: "that way i dont have to copy paste it, you can do it for me. only if you fail should i take
+over and copy paste the remnants of what you couldnt". His two lists: 175 cards whose video shows something else (list
+A, U227; PR #486 took `front` off 146 of them and kept the 29 that show the escape from where the move ends) and 127
+whose video teaches the right move but whose description sells (list B, U228 c: "keep each until a clean replacement is
+found").
+
+**What shipped.** 50 cards get a right, clean video as their front: 18 of list A (13 of them cards #486 left with none;
+5 of the 29 kept ones, whose old video stays behind without `front`) and 32 of list B. Commit 3/3, droppable on its own,
+takes the 32 replaced selling videos off their list B cards (his "until a clean replacement is found").
+
+**How.** The caption route of CLIP2 and CLIP3 (`scratch/finder/tools/cap_route.py`, private scratch): Haiku wrote six new
+searches a list A card (aliases, the instructor's own words, the wider lesson that shows it at a later minute); list B
+started from the searches that had found its current video. Haiku screened 30 titles a card; transcripts came from a
+public Invidious mirror; Sonnet found the stretch and its start second; the pick's own YouTube page gave the
+description, oEmbed the embed check, the portrait thumbnail the shape; two Sonnet judges; then the seat read every
+accept (57 accepts, 50 kept). Yield, kept over searched: list A 18 of 132 (another move 12 of 96, refused before 1 of
+10, escape from the end 5 of 26), list B 32 of 127.
+
+**What the seat refused after two judges accepted** (7): a portrait video (the pipeline checked embedding, not shape:
+fixed before the next round); a description sending viewers to a gym's website and class schedule (November's R3);
+one video on two cards whose links lead to the channel's DVD shop (its own other video says "order our dvd at ..."); a
+link to "all our stuff" at the channel's online-academy site; a channel that re-posts short cuts of other instructors'
+paid material under one emoji title template (added to the farm list); captions too garbled to confirm what is shown.
+
+**Measured, not remembered (the owner's question about tools).** Every free route answered from this machine at 04:00:
+yt-dlp search, the watch page, the mirror's captions and search, direct captions (twice), oEmbed. Then, at 05:26,
+YouTube answered every watch-page read from this address with "Sign in to confirm you're not a bot" (yt-dlp's read, and
+a plain page GET, on three videos), while searches and the mirror still answered. The queue now pauses watch pages 30
+minutes at a time with one retry (refused at 06:00 and 06:30, answered at 07:00); picks needing a description waited and
+were judged at 07:21. Direct captions answered 429 at 04:41 and 05:43 and were off for the day. The free official key
+would give descriptions without the watch page but no transcripts of others' videos.
+
+**Checks.** Clips-only proof on every touched record (50 and 32); `validate_json --all`; the no-names gate on the
+source, the pages and this branch's emit; the emit against dev's, file by file: 50 on-demand dossier chunks, +768 B
+gzip, nothing eager, deferred or outside the chunk folders; a fresh oEmbed check: 50 of 50 up and embeddable, all
+landscape.
+
+**Not covered.** 43 list A cards were not reached (the four-hour box); the 157 list A and 95 list B cards left are back
+on the owner's lists, each with the three best wordings tried.
+
+## v1.343.0 — Esc closes the open page, the address becomes the map's, and the camera pulls back to the whole map (ESC1; the owner, 1 Dec 2026)
+
+The owner, 1 December: "pressing Esc should close current article (also change url without reloading the whole page and
+zoom out slowly to reveal all nodes as visible in the viewport basically". Seat esc, report `bjj-orchestrator/reports/esc.md`.
+
+**What it was.** With nothing open, Esc did nothing: the ladder in `_onKey` ended at the drawer (measured at 1440x900 and
+390x631). One ladder answers Esc, in this order: the video player (`_filmTheater`, which takes the key), "not that" before
+the data (`_earlyOpen`), the fresh-roll confirm, the modal, a list chooser, the account menu, a film (`stopReplay`), a
+cloze's look, the drawer. The list pickers and the list rename field stop Esc themselves.
+
+**What shipped.** The ladder's last rung is the page, reached only when nothing above it is up and the keys are not in a
+text field: the bare map's own close (`_closePage`, so there is one close; it pushes `/` with the `ngMap` mark, so Back
+brings the page back and Forward closes it again, and nothing is fetched or reloaded), then `_pullBack`. That is the
+Principle map's whole-map fit (`frameNodes`, padding 1.3, under the top row) over `NG_ESC_PULL` = 2.5 s on the frame clock,
+sine-eased from rest to rest. Its own box, because `_viewRect` still answers the hidden reader's band in free roam (74..386
+px of 900). Any key or press stops the pull-back where it is (`_pullStop`, from the window's two capture listeners); a wheel
+or pinch already writes the camera whole. Under reduced motion the camera is put on the final framing at once. A roll in
+play is filed in Last rolls exactly as the map press files it, never discarded. A Principle, Learning or System page stays,
+as for the map press.
+
+**Duration.** The stock pace for the same zoom is ~1.3 s; the opening lands 2.4 s after its pick. Shot at 1.5 s and 2.5 s
+at the same eight moments: 1.5 s reads as the usual cut (done by 1.5 s: vw 177 / 296 / 596 / 1184 / 1906 / 2241 at
+0.25-s steps), 2.5 s as a pull-back (157 / 192 / 262 / 387 / 596 / 913, then 1775 at 2.0 and 2241 at 2.5).
+
+**Two faults found on the way.** (1) On dev, for the map press too: after a page arrival `_staged` outlives the close, and
+when the 7 s lease ended the staged follow-camera flew back to the closed page's node at reading zoom (the press 220 → 147,
+Esc's whole map 2241 → 147, at 8 s). Free roam now ends that framing (`_enterRoam` clears `_stagedCamFree`, as a real pan
+does); staging again turns it back on. (2) Mine, in the draft: a zero-length flight under reduced motion handed the tracking
+spring a huge velocity (vw 147 → 31 million → 2241 over 3 s); the camera is snapped instead, as `_chainFrame` does.
+
+**The Escape-pressing specs.** 48 files (46 journeys, 2 generated) press Escape 79 times, in 142 tests. They ran on a
+survey bundle whose page rung reported each time it was reached (correlated to the running test by time, none unplaced).
+Exactly two presses reached it, both with nothing open, both removed with the reason at the site:
+`roll-execution.spec.ts` (an Esc after Shift+1, which opens nothing; it now closed the page and the hand the test commits
+from) and `pane-keyboard.spec.ts` (a second Esc asserting the article stays, the rule the owner reversed; the pane's own
+press stays the claim). 140 passed as they were.
+
+**Proof.** `e2e/journeys/esc-closes-article.spec.ts` (6 tests, 1440x900 and 390x631): one press per layer (player, drawer,
+page), the address, the same app, canvas and drawing context, nothing fetched, the camera's travel by quarters, every node
+inside the visible map at rest, the whole map still there after the lease, Back and Forward, a drag mid-flight, Esc in the
+search field, reduced motion, and the map press's camera after its lease. Mutants (each alone, after a clean control):
+
+| mutant | red at |
+|---|---|
+| E1 the player's Esc goes on down the ladder | "Esc closes only the video player: the page is whole" |
+| E2 the drawer and the page in one press (`else` dropped) | first SURVIVED: the logo hands a desktop's keys to the search field, so the `!typing` guard saved the page alone; with a Tab first, "Esc closes only the drawer: it is shut and the page is whole" |
+| E3 the address not written | "the address is the map's, written as a new entry with the close's mark" |
+| E4 a reload on close (`location.assign`) | the harness's navigation tripwire ("UNDECLARED page-initiated navigation"), 4 tests |
+| E5 the camera jumps (snapped at the press) | "the frame after the press: the camera has barely moved", both sizes |
+| E6 a press mid-flight ignored | "the zoom stays where the drag took it" |
+| E7 reduced motion ignored | "the final framing on the first frame" |
+| E8 no pull-back (the press's small framing) | "every node the map draws is inside the visible map", both sizes |
+| E9 free roam keeps the staged framing | "the whole map stays after the camera's lease has ended"; "the map press's camera stays after its lease (vw 220 → 147)" |
+
+Also run, all local: `npm run test:curated` (64 of 64, the deploy gate's count exact) and `npm run ci:validate`. Here the
+borrowed site build's `/postscript.js` carried another branch's stamp (1.310.0), so bundle-version.spec.ts was red until a copy
+stamped with this version was served. Not covered: the `!typing` guard on the rung alone (every field is in the drawer, whose rung takes Esc first, or stops Esc
+itself), a held Esc's repeats, and a phone (no Esc).
+
+**Bytes.** Eager gzip +174 B on dev v1.340.0 (397,518 → 397,692; raw +552), +4,825 of the 5,000 per-change cap since the
+baseline, 2,308 B under the action line. The orchestrator took all of it (option A, ~160 B estimated) over a 60 B brief:
+the whole-map fit alone is ~45 B, the 2.5 s branch ~21, the stop on any input ~43, the two fixes ~34.
+
+## v1.344.0 — 866 more questions, shorter and clearer, every card's progress kept; #484's follow-ups (WORD1 B2; the owner's U238 a, 1 Dec 2026)
+
+**What a player sees:** the next 866 most-met long questions (927 cards), reworded under the owner's card style
+(`docs/Content.md`). Each card carries `id` = the hash of the question it replaced, so no grade, schedule or shared group
+moves (CARD1-S2). Average 85.2 → 62.8 characters, longest 70, 240 at 60 or under.
+
+**What was in the batch** (`scripts/rewrite_questions.py`, one batch of 873 texts, 7 skipped):
+- **The original ranks 251 to 1,000** by the rating's weight: the same traffic window on this tree, 755 texts. They are
+  B1's two skipped cards, the 750 texts prepared before B1 landed, and three reviewed shared texts whose traffic places
+  them inside it.
+- **#484's follow-ups**, added by name with a reviewer's note (`--texts`, new in this version):
+  - **the 54 reviewed one-fact texts** (`tests/artifacts/shared_questions.json`): each now names what its copies share,
+    and every copy's answer line still answers it. The writer and the judge saw all the answer lines;
+  - **the 60 cards whose question held its own answer** ("Aoki Lock Control (position): What matters when you enclose the
+    foot?" answered "Enclose the foot"): each now asks for the action without its words ("Aoki Lock Control: what do you
+    do rather than rely on a calf squeeze?");
+  - **the 4 decks that asked one question twice** (8 cards). Deep Half Entry and New York Control to Invisible Collar had
+    two facts: each card now asks for its own ("Deep Half Entry: what is your first hip movement?" / "…: which way does
+    your hip escape go?"). Ghost Escape from Side Control and Hitchhiker Escape from Armbar state ONE fact twice (the same
+    answer in other words): reworded so the two questions differ, but a true fix changes one card's answer, which this
+    style rule forbids. Ruled (a): both pairs stay as reworded.
+- **e94b074f split:** "Why must you establish upper body control before attempting to clear a butterfly hook?" gave
+  two reasons on two moves. Each copy now names its move. Butterfly Guard to Butterfly Half Guard keeps the key;
+  Butterfly Guard to Half Butterfly takes an id of its own (171c55f9, its new text's hash), as #484's splits did. Its
+  reviewed row left the list (54 rows, 113 copies).
+- **Skipped (7):** the yes/no grip template ("does interrupting one grip guarantee a new position?": no answer line, the
+  shown answer starts "No.") and one card whose answer line is itself yes/no.
+
+**Written** by Sonnet 5.5, **judged** by Opus 5.5, **read card by card** by the wording seat: 19 corrections, 7 skips.
+Re-judged: all 866 final texts "same".
+
+**Checked:**
+- `--verify-batch` against dev: 21,719 cards compared, 927 reworded, 927 expected, 0 faults.
+- `check_card_keys.py --baseline-ref origin/dev`: 22,328 cards, 928 reworded with their id (the batch, and the split copy
+  that keeps e94b074f), 1 out and 1 in (the split); 1,229 cards carry an id; 1,049 escape cards kept.
+- `check_shared_questions.py`: 84 groups, the 54 with different answers all reviewed.
+  The list's rows keep the question text they were reviewed under: the gate matches a row by its copies' places, answer lines and key, never by the text, so a rewording in place leaves it matching.
+- No old text in the payload, the 157 pages or graph.json. The controls find 822 in dev's payload (45 texts sit on no wire
+  deck), 867 in dev's graph.json and 505 in the same pages on dev.
+- graph.json: 2,048 card objects moved, each in its question and id only. The pages: 541 FAQ question names, nothing else.
+- One journey named a reworded card by its text (`mc-oneline.spec.ts`, the Upa Escape golden card): it now finds the card
+  by its key `b533a03c`, with no assertion changed. No other spec, unit or app source quotes an old text.
+
+**Payload** (against FIND1's capture, dev's content):
+- 239 on-demand deck chunks: −7,746 B raw, +3,255 B gzip (the random 8-hex ids do not compress);
+- the deck manifest: −21 B (gzip −10 B), its `shared` index one group fewer (the split);
+- one live-question file +4 B, and `curriculum.json`'s `ratingLive` with it;
+- graph-data.json is byte-identical.
+- The two study bundles embed the manifest's sha256, so they move with it, as #484's did.
+
+**Tokens (B2):**
+- the writer: 36 calls, 354,442 written to cache + 63,127 read + 143,137 output, $2.86;
+- the judge: 39 calls, 371,551 + 171,449 + 64,746, $4.30;
+- the seat's own reading is not counted here.
+
+## v1.346.0 — The plan's value warms up in slices of a few milliseconds, so a tap never waits for it (fix-plan-warmup; the orchestrator's ruling, 1 Dec 2026)
+
+**What was wrong.** On a phone slowed 4× (CDP, 390×631) the value's warm-up (v1.340.0) ran as whole tasks. Each step took
+0.24–0.39 s: the law replayed from the start, then one whole adjoint. Its end took 1.1–1.2 s: `ready` built the whole plan, and
+inside it `_gameplanWeakFallback` → `weakSpots` → `flowScore` scored FLOW's weak spots again (0.81 s in a CPU profile), because
+a deck's cards had landed meanwhile (`_publishKnowledge("deck-hydrated")` clears that score). A tap that landed in one of them
+waited for it.
+
+**The fix.** FLOW's backward pass and adjoint are generators that yield after every ply (`ngFlowBackwardSteps`,
+`ngFlowAdjointSteps`). The sync names drive them through (`ngFlowRun`), so the weak spots run the same code. The adjoint
+generator is a `const`, since every export-strip reads `export function ` with a space. The law is a generator (`ngPqLaw`)
+that yields where it needs a value, and every 256 things or position. The warm-up is one walk of it, pricing a ply at a time,
+`NG_PQ_SLICE` = 10 ms a task: the first slice after the frame, every next one a task of its own. Every slice is timed whole,
+`ready` included (`ngPracticeCounts().slices`, `sliceMax`). `ready` now repaints only a practice session still empty; it builds
+nothing, and the next open builds the plan from the memo.
+
+**Measured** (390×631, touch, CPU 4×, 3 runs each; the taps inert, recorded and swallowed on `window` before any app listener):
+- **The warm-up's longest task:** 1,131–1,175 ms before; 19.6–30.6 ms after, every slice, 6 runs on 2 pages.
+- **A tap during it, on the map page:** median 412–504 → 347–554 ms, worst 1,065–1,734 → 862–1,294 ms. With no warm-up at all,
+  the same page gives a median of 293–510 ms and a worst of 565–930 ms.
+- **The floor:** the app's own draw loop (`startLoop` → `_tick` every animation frame, on a 2D canvas, also when idle) costs
+  0.1–0.4 s a frame at 4×. With no warm-up and no taps the page runs about 10 s of long tasks in a 10 s window.
+- **The warm-up's wall time:** 4.3–5.7 s → 16–19 s on the map page, and 8.5–11 s on the practice page (before, it ended before
+  that page opened). The browser runs about one slice between two of the page's slow frames: a frame per slice gave 11–17 s,
+  a timer per slice 16–19 s. In the journeys, where the app's loop does not run, the warm-up ends in a few seconds. While it
+  runs, a plan opened is the traffic order, and says so. The options (a bigger slice, a worker, the draw loop) are in
+  reports/planner.md.
+
+**Pinned.**
+- `e2e/journeys/practice-order.spec.ts` "the value warms up in slices: no task of it runs over 50 ms on a phone slowed 4x",
+  touch and mouse. Positive checks: values priced, more than one slice. Mutants W1 (`NG_PQ_SLICE = Infinity`) and W2 (`ready`
+  building the plan) turn it red; under W2 the longest slice was 170–215 ms.
+- `tests/plan_blend.test.mjs`: the warm-up runs in more than one task. Its "the plan from the memo is the plan priced afresh"
+  now runs through the sliced walk.
+
+**Bytes.** Eager gzip +83 B on dev v1.343.0 (397,692 → 397,775), and +83 B again after the checkpoint, on dev v1.345.0 (397,683 → 397,766). Deferred +694 B raw, all gameplan.js; the ceiling moved to
+581,573 B in its own commit (U207 a).
+
+## v1.348.0 — 996 more questions, shorter and clearer, every card's progress kept (WORD1 B3; the owner's U238 a, 1 Dec 2026)
+
+**What a player sees:** the next 996 most-met long questions (ranks 1,001 to 2,000 by the rating's weight; 996 cards,
+13.0% of card traffic), reworded under the owner's card style (`docs/Content.md`). Each card carries `id` = the hash of the
+question it replaced, so no grade, schedule or shared group moves (CARD1-S2). Average 87.0 → 63.3 characters, longest 70,
+242 at 60 or under; 42 are safety-critical cards.
+
+**The batch** (`scripts/rewrite_questions.py`, one batch of 1,007 texts in traffic order): B1 and B2 took the first 1,000,
+so the window is now the top of the list. **11 skipped:** B2's 7 (the yes/no grip template with no answer line, and one
+card whose answer line is itself yes/no), 3 more copies of that template, and one more yes/no answer line.
+
+**Written** by Sonnet 5.5, **judged** by Opus 5.5, **read card by card** by the wording seat: 40 corrections.
+- **On the read, 33:** 20 rewrites came back over 70 (71-75); the other 13 named a step instead of the move, asked a
+  negative, read as a choice ("top or bottom?"), narrowed the card's own condition, got the subject wrong, read awkwardly,
+  or borrowed words from the answer.
+- **After the judge, 3:** of 996, 992 "same", 3 "changed", 1 "unsure". Each "changed" was right: the rewrite had dropped the
+  context its answer line needs (a set crossface, a knee shield, a feet-on-hips entry). The "unsure" is a card with no
+  answer line to check against; its wording is kept close to the original.
+- **At apply, 4:** the tool refused two cards rewritten to one question with different answers (Knee Slice from Closed
+  Guard / from Half, now each named), and one rewrite equal to another card's question (Standing Position's top card, from
+  an earlier batch), now worded apart; one more over 70 that the read missed.
+- Re-judged: all 996 final texts "same" but the one "unsure".
+
+**Checked:**
+- `--verify-batch` against dev: 21,719 cards compared, 996 reworded, 996 expected, 0 faults.
+- `check_card_keys.py --baseline-ref origin/dev`: 22,328 cards kept by their key, 996 reworded with their id; 2,225 carry an id.
+- `check_shared_questions.py`: 84 groups, the 54 with different answers all reviewed; `validate_json --all` valid.
+- No old text in the payload, the 130 pages or graph.json. The controls find all 996 in dev's payload and graph.json, and
+  606 in the same pages on dev.
+- The pages: 606 FAQ question names, nothing else. graph.json: 2,250 card objects moved, each in its question and id only.
+- **Three family hubs list one more card in graph.json** (Arm Triangle, Armbar, Ezekiel Choke). `curate_hub_flashcards`
+  collapses near-duplicates by a loose key (the question minus a trailing "from <position>"), which had folded two
+  variants' near-identical questions into one; the rewording made them differ. No page and no wire deck moves by it: the
+  hub pages keep their 3 FAQ entries, graph-data.json is byte-identical, every deck keeps its card count.
+- One journey typed a reworded card: `covered-card.spec.ts` used Twister Control Top's 99-character card 1 as its real
+  long question (now 67). Its two long-question tests now pick, from the wire, the position Top deck whose first card is
+  the longest at 90-99 characters, so later batches cannot empty them; their assertions are unchanged.
+
+**Payload** (against B2's capture, dev's content):
+- 212 on-demand deck chunks: −9,469 B raw, +2,788 B gzip (the random 8-hex ids do not compress); largest 10,689 B;
+- the deck manifest, the live files, `curriculum.json` and graph-data.json are byte-identical, so no study bundle moves.
+
+**Tokens (B3):**
+- the writer: 41 calls, 387,739 written to cache + 87,949 read + 176,972 output, $3.33;
+- the judge: 43 calls (the first pass and three re-judges), 393,626 + 195,252 + 71,445, $4.62;
+- total $7.95; the seat's own reading is not counted here.
+
+## v1.350.0 — Playable questions over 70 characters may only fall: a ratchet in ci-validate, and the content bots ask for 70 or fewer (WORD1 RATCHET; the owner's U238 a, the orchestrator's ruling after B3, 1 Dec 2026)
+
+**Why:** the owner's card style holds a question to 70 characters (a tall phone's two-line question fold shows it whole).
+The schemas keep their hard 100, because 17,745 of the 21,719 playable cards were still over 70 after B1 to B3 had
+reworded the 2,110 most-met texts. Nothing stopped a new long card: the content bots' prompts asked for 70 "where the
+meaning holds", and the weekly bot's agent prompt had no flashcard rule at all. The ranked sweep stops after B4 (the
+owner's call, on the orchestrator's word), so the gain has to be kept by a gate, not by more batches.
+
+**The gate:** `scripts/check_question_length.py`, a hard ci-validate step (`npm run validate:question-length`), replayed
+by `npm run ci:validate`.
+- It counts every card of every flashcards array (the card-key gate's walk) in the three playable categories (the batch
+  tool's `CATEGORIES`, pinned equal), once per copy, by code points.
+- The count must equal `over_target` in `tests/artifacts/question_length_baseline.json`, seeded at 17,745 on dev v1.348.0
+  (`a2e214b4e`).
+  - A rise fails and names each new long card against `HEAD^1`.
+  - A fall fails until the same PR runs `--accept --reason`, because an unrecorded fall is room the next long card spends.
+  - `--accept` records the date, the counts and the reason in `moves`. It refuses a reason under 10 characters and an
+    unmoved count.
+- Absence is never a pass: it prints the cards, arrays and files read, and fails under a floor of 10,000 cards, on an
+  unreadable file, a missing baseline, or an unknown base.
+
+**The bots:** "70 characters or fewer where the meaning holds, never over the schema's 100" becomes "70 characters or
+fewer, always: ci-validate's question-length ratchet fails a new playable question over 70" in the four flashcards
+sections of `scripts/regenerate_content_json.py`. The weekly bot's agent prompt and the analytics bot ask for it too.
+`docs/Content.md` (rule 8) and CLAUDE.md §8 name the gate.
+
+**Proof:**
+- `tests/question_length_gate.test.mjs`: 9 tests on fixture git repositories.
+- `tests/content_bot_prompts.test.mjs`: tightened, plus the two workflows.
+- 11 mutants, each red on its named test, with clean controls green:
+
+| mutant | red test |
+|---|---|
+| `>` made `>=` | exactly 70 characters is not over |
+| the fall branch removed | a fall fails until it is accepted |
+| the floor removed | fewer cards than the floor |
+| the categories widened | Principles and Systems cards are not counted |
+| length in UTF-8 bytes | exactly 70 characters is not over (the em dash card) |
+| the naming removed | a rise fails and names the new card |
+| copies compared by set, not count | the same (its copied card) |
+| a reason not required | --accept refuses a short reason |
+| an unknown base skipped | a base that is not a commit |
+| the old escape back in one prompt section | the content bot's flashcards sections |
+| the workflow prompt line removed | the two workflow bots |
+
+**Next:** B4's content PR runs `--accept --reason "B4: …"` in the same commit as its rewording.
+
+## v1.350.1 — The deployed console gate re-asks the platform's not-ready 404 before judging it (GATE1, PR #499, 1 Dec 2026)
+
+**Why:** "Deployed console is clean" failed on 3 of 100 preview deploys (13 Nov to 1 Dec: runs 44510591591, 46684246854,
+46765698243), each on ONE position page that answered 200 seconds later; all three re-runs were green. Production had 7
+green deploys since 9 Oct, 2 of them opening on the same not-ready 404, so the weekly promotion carried the same risk.
+- The 404 was not a second document: the app moves the address bar with `pushState`, and its reader `fetch()`es the
+  article right after landing (`neural/src/reader.src.js` `page`: the role page, then its hub).
+- Readiness is not monotonic. The gate's own lines show the SAME URL `/` flipping: 404, 200, 404, 200, 404, 404, 200, 200,
+  200 over 41 s (46669612873); 200, 404, 200 (46734517285); 200, 200, 404, 200 (the re-run of 46765698243). One failed run
+  was READY three times from its first answer. Proving more paths up front would only sample more.
+- Cloudflare documents no readiness window for a new deployment URL (Serving Pages, Known issues, Preview deployments).
+- Measured, read-only: a deployment the edge does not know answers 404 with NO CSP and the "Deployment Not Found" page (no
+  `/postscript.js`); our 404 carries our CSP (`_headers` and the middleware) and loads `/postscript.js`, as a document and
+  via `fetch()`. The three failures recorded only a status.
+
+**The change** (`scripts/check_deployed_console.mjs`, no workflow edit):
+- a same-origin 404 with that signature is re-asked after the pass by `waitForReady` itself (our page 3 times in a row,
+  60 s, at most 3 URLs), and only then discounted with the browser's exact "Failed to load resource ... 404" line for it,
+  counted and printed; "the not-ready exception matched nothing" otherwise;
+- still offenders: our own 404 even if served a moment later, our document with its header lost, our CSP over a foreign
+  body, any other status, an unread body, a URL never served, a 4th URL, any other console line;
+- every same-origin error answer prints its traits (CSP, document, title, cf-ray);
+- each body read is bounded at 5 s: on the live preview one real 404 body never settled until the browser closed, which
+  would have hung the deploy job.
+
+**Proof:** `tests/deployed_console.test.mjs`, 43 tests (31 unchanged). 15 one-line mutants, each red at a named case,
+among them a re-ask that reports served whatever it saw -> "a REAL missing page fails by name". Two survived the first pass
+(the console line at any URL; any text at the URL) until the case was ordered to expose them. Unpinned: `main()` calling
+the re-ask at all; without it nothing is discounted (fails closed). Live: the recorder on real answers, and the whole gate
+against the preview (exit 0).
+
+## v1.352.0 — Weak spots for every node: the defending halves join, one row per node, "My weak spots" on the first 8 places (feat-weak-spots-all-nodes; the owner's U248 note, 1 Dec 2026)
+
+**His words (U248, 1 Dec):** he ticked "keep weak spots as they are for now", and his note overrides it: "it should show all
+nodes (positions, transitions, submissions), if those escapes (transitions i imagine) are nodes in the graph then yes".
+
+**Which Defender decks are nodes.** All 1,298 in the manifest open a graph role-node: 1,011 transition defending halves and 287
+submission ones (graph.json: 1,011 transitions and 287 real submissions each carry an attacker and a defender role-node; the 62
+family hubs carry none). The escapes listed inside a submission are not nodes. FLOW prices 270 submission halves in gi and 254 in
+no-gi (`ddeck`, the finishes above NG_FLOW_DEF_LO); a transition's defending half prices 0 until U246.
+
+**What changed.**
+- `ngFlowScore` reads your defence of a finish (F1's block, v1.340.0, gone): the defending halves are ranked and count in R0.
+- `weakSpots()` keeps one row per node (deck), not per family.
+- `_weakStates` opens on the first 8 places of the list, whatever their tier. The old rule (the leaking tier, widened to 8 only
+  while it mapped fewer than 3) is what the reader's F1 measured: R0 +11–16% put a third place into "leaking" and took a white
+  belt from 8 places to 3.
+- `ngFlowScore`'s shortlist is the caller's number, 0 included. `o.shortlist || 40` turned the app's `shortlist: 0` into 40 exact
+  re-solves on every rebuild (after every answer; inside the grade for a digest subscriber). At 390×631, 4×: the rebuild after an answer 820–1,317 ms → 212–304 ms. In node: 350–520 → 80–146 ms.
+
+- "More new cards" (gameplan.src.js, both builders) lists a deck only for cards no earlier row brought. 13 of 133 places hold
+  the same cards on both seats (the other 120 share 2 of about 10, with cards loaded; the reader's F2 corrected "all 133"), so
+  with one row per node it offered both seats of those and the second added nothing: 10 offered, 6 came
+  (practice-order.spec.ts:154 red before the fix). tests/gameplan_runtime.test.mjs P1-C now pins the copy offered once, and still
+  the session's own guard.
+
+**Measured** (seven players, Anywhere, gi and no-gi; the table is in the PR body): every player opens on 8 places, 6–8 of them
+today's. The leaking tier names both seats of a place (a new player: Side Control top and bottom). The digest's line keeps its
+shape; its values move. The defending halves are 3–15 rows a player; the first in gi is the 11th–17th row, in no-gi the 7th–14th.
+The table the owner saw first used the 40 exact rows; without them a new player's leaking tier holds 2 rows, not 3.
+
+**Tests and mutants.** tests/plan_blend.test.mjs: three tests replace F1's (every priced node listed, one per node, the line's
+shape; the first 8 places, never fewer when the total grows, tiers relabelled; no odds number reads the weak spots).
+tests/flow.test.mjs: one row per node; a shortlist of 0. Mutants U1–U6 each red on a named test.
+
+**The independent reader's fixes (FIX FIRST on #498).**
+- F1: with the shortlist honoured, the list ended at the 40% cut. It was EMPTY when one deck held over 40% of what was left to
+  gain (dev 1 row / 1 place / 1 plan row → 0 / 0 / 0), and a near-master fell from 8 places to 2. Fix: a listing `depth`
+  (default 40) apart from the exact re-solves. Every edge player holds at least dev's counts; F1 leaves the seven players' tiers,
+  places and lines as they were (the guard player's list grows 28 → 39 rows). F3 below then changes five of their lines. Test: the
+  edge players, floors derived from the corpus (dev's first 40 rows), both rulesets. Mutant U8 is killed.
+- F2: "all 133 places share every card" was measured before cards load. Loaded: 13 of 133; the rest share 2 of about 10.
+  Corrected here and in the comment; the code was right.
+- F3: the email line's second name is the first later row of the top tier that brings a card the first does not. The shape
+  `[n, word, key, key]` is kept. It changes the second name for five of the seven players (new, one card, white, returning, white
+  belt): a new player's line names Side Control top alone, a white player's Half Guard bottom and Closed Guard top. Mutant U9 is killed.
+- Round 2, R2-1: before a deck loaded, a grade of a card it no longer holds counted as one of its cards, so the same progress
+  stored two lines on two devices. A deck's cards are now read only from the manifest (shared ids and `n`). The test loads cards
+  and requires one line loaded or not. Mutant U11 is killed.
+- The worth builder's "More new cards" dedupe survived every unit; a test now kills it (U10).
+
+**Bytes.** Eager +17 B gzip on dev v1.350.0 (397,767 → 397,784); −105 B before the reader's fixes, +66 B after round 1. Deferred +48 B raw (gameplan.js); the ceiling to 581,621 B in its own commit (U207 a).
+
+## v1.353.0 — Master the game opens on its first card; one look for the node in focus, reached by a card and a settled hover (PUX1, 1 Dec 2026)
+
+The owner, 1 Dec: "should instead show the first card open ready to be solved, with card navigation buttons on the bottom
+there should only be space for the current and the next to peek after right? and it shows on the graph"; on the map:
+"whatever technique is open, just not with the article, which is equivalent to navigating the graph and hovering it". The
+logic only; every visual value sits in `NG_PRACTICE_LOOK` (master-list.src.js) for the lab's settled design. Inventory of
+the old page's capabilities: `bjj-orchestrator/reports/practiceux.md`.
+
+**Shipped.** The page opens on the card its button would open (`ngMasterPaint`), once per session (`s.auto`), never after a
+corridor door, Belt lessons, the details fold, ≡, the goal met or nothing to ask. A card open (`data-master-card`): the belt
+line on top, the count, the card, ONE peek naming what › opens, the navigation; the list behind ≡; a lesson from the shelf
+keeps its ladder (`"shelf"`). **One look (`_lookAt`):** a card (on its side, `_seatMember`) and a settled hover
+(`ngHoverLook`: 0.4 s, a mouse, paused only, 24 px deaf after its flight, 0.7 s off the map gives the look back) get
+select's framing (`rollCamTarget`), the flare and `_shown` (named, lit). "Show on the map" keeps `locateNode` (the phone's
+T7/L3 tap rules are built on it); the cloze keeps `ngClozeMap`. Found on the way: `flare()` before the first frame left the
+bloom's age NaN and every draw threw (`|| 0`).
+
+**The reader of PR #494 (PUX1-R1, FIX FIRST).** Each finding reproduced as a journey on its head first, then fixed and
+pinned by a mutant (spec headers). 1. ≡ bounced back to a card the player had opened (`s.auto` was set only by the
+auto-open): ≡ (`_masterList`) now spends it, and the queued open re-asks when it runs. 2. The look's 7 s lease outlived it
+(the roll under a held camera after Esc, a hovered node lit, a staged board's follow-cam): §6.5's single slot, so the look
+takes no lease and owns the camera as an open cloze does, only while the game is held; no hover's look over a cloze.
+3. A corridor door with a card open shows the list. 4. `openMasterAt` spends the queued card-first. 5. No look on an orb
+the ruleset hides. 6. Reduced motion snaps. 7. practice-order's card top, PD2's framing pinned.
+
+**Round 2 (MERGE, three small things).** R2-1, the orchestrator's call until the owner settles hover in the lab: a hover's
+look only while the drawer is open (`NG_HOVER.drawerOnly`; the question is in the lab's lab-settled.md): on a page arrival
+a resting mouse had flown the camera off the page's own position (Mount under the article's index) and dimmed the map. A
+pan or one wheel notch ending a card's look (`releaseCamera`) is pinned (R2-2). The K7a mystery: an `!important` rule
+holds the list's padding-top, so the mutant's inline padding never applied; the inert mutant, not a blind check. The
+control inside "has not moved" now shifts the list with `important`, and so does K7e, red at both sizes.
+
+## v1.353.1 — One key for flowScore's cache, read by the study inputs too: "Compare practice choices → Next roll" under My weak spots finds its ranking (fix-study-weak-key; #498's reader, 2 Dec 2026)
+
+**The fault.** `game-study-inputs.src.js` built the FLOW cache key itself, with 5 segments (`stage/flow/λ/day/giMode`).
+`flowScore()` has written 6 since v1.208.0 (`…/gi|nogi/start`). So with the next-roll start set to My weak spots, a study
+request for "Next roll, same length and opponent strength" never found the ranking the controls had just computed. It stopped
+with `weak-start-ranking-not-captured`, so no comparison came back. The unit fixture hand-wrote
+the same 5-segment key, so the specs stayed green. Found by #498's independent reader.
+
+**The change.**
+- `_flowScoreKey()` on the app is the one builder of the key; `flowScore()` uses it.
+- The study inputs read `view._flowScoreKey()`. The view is `Object.create(app)` and overrides none of the key's inputs.
+
+**Tests and mutants.** `tests/game_study_inputs.test.mjs` fills the cache through the app's own `flowScore()` (`cacheRanking`),
+never a hand-written key. A new test: the weak start reads the ranking under the key the app wrote, and refuses it, by name,
+once an answer moves the key. It runs in gi only, because the fixture builds the gi variant only. Mutant K1 (the 5-segment key
+back) turns 3 tests red. No journey drives the next-roll comparison at all (gameplan-study-live compares the current position only, and its header
+makes no next-roll claim), so the unit on the real app component is the pin.
+
+**Bytes.** Eager +20 B gzip against dev v1.352.0 (397,784 → 397,804). Deferred −81 B raw (game-study.js); its ceiling stays at 581,621 B.
+
+## v1.355.0 — 30 cards of the owner's two video lists get the scout's video as their front; 39 of his scout's 69 links refused, each with its reason (VID2, the owner's video scout, 2 Dec 2026)
+
+**What came in.** The owner's video scout answered the two lists FIND1 left (U227, 157 cards whose video shows something
+else; U228, 95 cards whose video sells in its description): 69 links with a start time, 183 "none found" with the
+searches tried. Every line was checked against its list row first (number, name, seat, the video shown now): all 252
+match.
+
+**The rule, unchanged.** A scout's line is a claim. In order: the ban list (FIND1's, plus its later refusals: 963 videos
+refused everywhere, 4,559 card bans); oEmbed 200 and the watch page playable and embeddable; landscape (portrait-thumbnail
+probe and the page's thumbnail shape); the description read from YouTube's own watch page against the sales pattern
+(also NFKC); English captions; no pitch in the speech; then two Sonnet judges on the stretch from the start second
+(RUBRIC_J, the second call in the other order); then the seat's own read of every accept. One polite queue: 255
+requests, one at a time, no refusal and no bot check.
+
+**What passed.** 30: list A 14 (12 of the cards PR #486 left with no video, 2 that still showed the wrong one, which stays
+behind without `front`), list B 16 (the selling video leaves the card, U228 c, in its own commit). Two starts are the
+seat's, not the scout's (B 48 and B 60: the scout's 0:00 is a greeting or an introduction), judged again at the new
+start; three second-judge answers that left the start check empty were asked once more. Rows carry id, a title with no person's, gym's or channel's name, channel,
+duration, shape, start, `front`, `verified`.
+
+**What did not, by source.** Ban list 4 (the gogoplata video on B 82 and B 84 links the channel's DVD shop); script 1 (a
+description advertising paid live instruction); judges 28; the seat's read 6, three of them two-judge accepts overturned:
+A 101 (a different sweep from the leg weave than the card's sleeve-and-trouser counter), B 14 (circles from the turtle
+to the leg, never stands up), B 67 (the arm-only short choke; the card's "short choke" is authored as a gi lapel choke,
+which the owner may want to look at). Judgement calls left visible: A 131's description holds crypto donation addresses
+(counted clean: nothing sold); B 101's holds the gym's address and phone (no class pitch).
+
+**Checks.** Every changed record equals dev with clips masked (29, then 15); card by card, the 30 shipped arrays are the new
+row plus the old rows less `front`, the 16 drops lose exactly the selling row, every other clips array is byte-identical
+(planted changes refused); `validate:json` valid. The payload: 29 on-demand dossier chunks, +573 B gzip (+1,746 B raw),
+each equal to the base capture's once this PR's videos are taken out; nothing eager or deferred, no data file.
+
+## v1.356.0 — Your defence of his positional move: the opponent's sweep, pass or takedown succeeds at its rate less your defence of it (DEF1; the owner's U246 b, 1 Dec 2026)
+
+**His words (U246 b):** "Yes, by up to 15 points, the same as an escape."
+
+**The rule** (`ngKnowledgeOpponentWeights` / `ngKnowledgeOpponentSuccess` / `ngKnowledgeOpponentDefenseKey`, knowledge-profile.src.js):
+his positional move succeeds at its rate less your defence, `ngKnowledgeBonus(profile, "<move>|Defender").total` (3 points a card
+up to 15, plus the sharpness after an answer). It never goes below min(rate, `NG_KNOWLEDGE_OPP_FLOOR` 0.08), and the other rows
+share the rest in their own proportions. At no defence it returns the table it was given. A finish is not read: its defence is
+the escape.
+
+**Readers.**
+- The game's draw: `opponentDefend` → `drawOutcome(act, null, _opponentDefense)`, one `rng("outcome")` as before.
+- The threat card: `choiceChance`, the rule on the authored rate.
+- The solver: mdp-adapter `opponentPositionalRows` → `opponentRows`. At no defence it is the cached `rows` path; otherwise the
+  defence is in its own cache key.
+- FLOW and solve_flow.py: the same formula on mastery. Every opponent move with a success and a miss registers its Defender
+  deck, but only where he moves (`theirTurn` / `their_turn`: a state some move of yours, with a real attempt weight, leaves you
+  on without the initiative). Registered everywhere, 9 decks carried no gradient (e.g. Pass Piranha Guard's).
+- All three bundles that hand the solver its K namespace now carry the two new functions (game-bundles, study-bundles,
+  worker-core). The first build stopped on game-bundles' check; the other two lists have none.
+
+**Measured** (the game's own solver, gi, 11 moves, opponent skill 0.13; dev's law files against the branch's, no patch):
+- New and white players: all 6 positions, 111 cards and 101 threat cards are byte-identical.
+- White + partial defence (1–4 cards in each of 68 defending decks): positions +0.1 to +0.7 points. Threat cards up to +6.8
+  (Switch to Triangle 69.3% → 76.1%). None of the 212 falls.
+- Experienced: positions +0 to +0.6.
+- The three kimura-trap entries fall about 2 points as threats, because they succeed into the Kimura Trap, which the authored
+  game makes better for you: Kimura from Crab Ride 79.6% → 77.6%, Kimura from Back 68.6% → 66.0%, Shoulder of Justice Kimura
+  Setup 76.7% → 74.5%.
+- FLOW: 97 positional defences (gi) and 88 (no-gi) are worth a hair below zero, the largest −0.35% of the best deck's worth.
+  The census moved: negDecks 19 → 107, negDecksGi 16 → 113.
+- The frozen first-20 of the 14 sample players is unchanged.
+- The new player's stored weak-spots line is now [3, leaking, Side Control|Top, Half Guard|Bottom].
+
+**Tests and mutants.**
+- tests/def1_opponent_defence.test.mjs (4 tests): D1–D7 are each red on a named test.
+- flow.test:
+  - the census;
+  - Knee Shield Retention's defence named as a proven rounding gap (Python with whole-percent shares gives the JS −2.193e-4
+    exactly);
+  - the zero band capped per game at its measurement + 2 (0/0 from Anywhere, 36/59 from Standing).
+- plan_blend: the defending halves of moves are priced; the line above; the chink fixture marks small decks' real cards.
+- validate:flow: OK, coverage 2681/2681, ratchet unchanged.
+- The exposure pins (adapter, knowledge) re-pinned once, after the last law edit.
+
+**A hand's solve at 390×631, the processor slowed 4×** (K-Guard top, rigged; 15 solves a player):
+- new: dev 1,769 ms → 1,812 ms;
+- white + defence: 1,722 → 1,724 ms.
+No measurable cost.
+
+**Bytes.** Eager +374 B gzip against dev v1.353.1's own deploy figure (398,177 → 398,551), against an estimate of 150–250 B;
+the same +374 on v1.353.0. Deferred +1,426 B raw (587,752 → 589,178): the ceiling to that measure in its own commit (ruling A).
+
+**The independent reader (FIX FIRST, tests only; the code right).** Draw against solver equal on 4,142 cells to 3e-16; zero
+defence byte-identical to dev on 8,512 comparisons; the owner's three numbers reproduced. Its fixes, each first reproduced
+surviving the relevant files:
+- M1, the draw dropping your combo's skew under defence (draw against Win % on 1,906 of 2,182 gi cells, up to 5.6 points):
+  test 3 now runs at combo 0 and 3.
+- M2, the skew dropped from the solver's opponent cache key: test 2 solves two combos in one adapter, both orders.
+- M3, FLOW's JS floor at 0: test 3 holds every registered defence at full mastery, the floor reached on every move under 23%.
+- The worker core's and the study bundles' K lists are scanned like the game bundles'. A mutant list missing a law stops the
+  build by name, and a control build passes.
+- Its finding 1 is older than DEF1: in gi, his threat card and FLOW read the community gi rate, his draw the one table's
+  share. It went to the owner as U250.
+- "Nothing moves at no defending card" holds for draws and Win %, not for the weak-spots list (the new player's line 2 → 3).
+
+**Not in this PR.** "Compare practice choices" labels only your own moves' reads, so a positional move's defending deck is
+still withheld there as "zero-baseline-exposure": a follow-up PR, queued behind this merge. Any content change to the
+kimura-trap or hair-width moves is the owner's call.
+
+## v1.357.0 — In gi, his move plays its gi rate: the opponent's whole-table draw at the rate his card shows (GI1; the owner's U250 b, 3 Dec 2026)
+
+**His words (U250 b):** "The game plays the gi rate, measured first". A DRAFT PR that waits for the owner on its measurement.
+
+**The fault (DEF1's reader, its finding 1, older than DEF1).** The wire ships ONE outcome table per move, written for its scalar
+rate `cal.successRate`, the no-gi one. A move may also carry `successRateByRuleset.gi`, its published gi rate. In gi his threat
+card (`choiceChance`) and FLOW read that gi rate, while his draw in the game and in the solver played the one table's share.
+That gi rate is NOT a count of votes (PR #505's reader). For 11 of the 12 largest shifts shown to the owner it is the calibration
+prior in templates/votes.json (`extrapolated: true`, calibrate+review run 2026-07-07): the community entry there is only the seed
+(vote_count 30, no real vote). Berimbolo Entry has one real vote. Four of them are also set in calibration/overrides.json
+(Inside Sankaku Heel Hook, Lasso Sweep, Berimbolo Entry, Omoplata from Lasso). The authored `success_rate` in content (50–58, the
+same in both rulesets) is neither the number before nor the one after. The choice is between two calibration priors: the no-gi one
+(10–12% for lapel moves, which cannot exist in no-gi) and the gi one.
+Measured on the wire: 1,440 tables (142 of them listing tables), 1,193 without a ruleset rate; in gi 223 tables move, and the 24
+gi-only listings (scalar rate null) are already at their gi rate; in no-gi none moves, because no table carries a no-gi rate.
+
+**The rule** (`ngKnowledgeRulesetTable(act, ruleset)`, knowledge-profile.src.js): where this ruleset's rate differs from the
+table's own, the success rows are rescaled to it and the other rows share the rest in their own proportions (DEF1's
+renormalisation), the mass kept. Elsewhere it returns the node itself, so every no-gi draw is the draw of before, bit for bit.
+Order: the ruleset's rate first, then your combo's skew, then your defence (DEF1).
+
+**Readers.**
+- The game: `drawOutcome` with no branch (`opponentDefend`'s destination draw), one `rng("outcome")` as before. The table is a
+  copy carrying the rate's weights in the authored order, so the cell drawn is handed back as the AUTHORED one by its position.
+  The first build returned the copy, and outcome-kernel.spec.ts went red on it ("drawOutcome with no branch is unchanged"),
+  because its probe node (Knee Slice Pass, 53.6% written, 56.8% in gi) is one of the 223. The code was changed, not the spec.
+- The solver: mdp-adapter `opponentRows`, through a `rulesetTable` memo (one per move as played). No defence and the table's
+  own rate is the cached `rows` path itself.
+- Your own moves draw inside their branch, which a rescale of the whole table does not change. The threat card and FLOW
+  already read the gi rate. All three K lists (game-bundles, study-bundles, worker-core) carry the new function.
+
+**Measured** (the game's own solver, gi, 11 moves, opponent skill 0.13; before = dev v1.356.0's law files, after = the branch's;
+every start a roll can open on, startRoll's own seat on both sides, 242 starts; probe in the planner's scratch):
+- What he plays: 81 of 130 positions change (106 of 250 seats); 194 moves, 98 up and 96 down; median shift 5 points, 18 by 10
+  or more (two of them, Ashi Garami Escape and Matrix Back Take, by exactly 10), 9 by 20 or more. Largest: Inside Sankaku Heel Hook 60% → 10%; Worm Guard Entry and Lapel to Lasso Guard 10% → 50%;
+  Squid Guard Entry 10% → 47%; Lasso Sweep 12% → 38%; Berimbolo Entry 19% → 40%; Toreando Pass 38% → 23%.
+- Your Win %, new player: median +0.1 point, worst −0.6 (Lasso Guard, you on top: 79.7% → 79.1%), best +1.3 (Inside Sankaku,
+  you underneath: 55.7% → 57.0%); 220 starts rise, 22 fall. White belt: median +0.1, worst −0.6 (84.0% → 83.3%), best +1.5
+  (62.4% → 63.9%); 222 rise, 20 fall. The six hub starts move by at most 0.2 points.
+- No-gi: before against after as exact rationals at 532 seats (a new player and one who drilled every defence, combo 0 and
+  3: 29,760 rows) and 134 whole solves from 67 starts: 0 differ.
+
+**Tests and mutants.**
+- tests/gi1_ruleset_rate.test.mjs (4 tests): G1–G8 are each red on a named test. G4 (the rule rescaling where the rate is the
+  table's own) first survived, because no table on the wire carries a no-gi rate; test 1 now builds that case from a real
+  table. G8 (a table already at its rate rescaled by a factor of 1) is red on the 24 gi-only listings' identity.
+- G9 (the draw returns the rate's copy): red on knowledge_profile_corpus (the captured-prior guard now expects the authored
+  row) and, on a mutant build, on outcome-kernel.spec.ts. veteran-authored-outcomes-never-mutated.spec.ts stays green under
+  G9: its Mount Top move carries no gi rate, so it does not guard GI1.
+- DEF1's test 2 and the captured-prior guard in knowledge_profile_corpus read his table at this ruleset's rate; the guard
+  counts its gi-rate draws and asserts none in no-gi.
+- The exposure pins (adapter, knowledge) re-pinned once after the last law edit; label-neutral, the rule reads no deck.
+
+**Runs.** Units 2,141 pass, 0 fail, 20 skipped (before the authored-cell fix; the three touched files 10/10 after it). A clean build,
+then 210 journeys (209 + the outcome-kernel red above), gameplan-study-live 8, and 4 gen specs. After the fix: the six journeys
+that draw his table (86 tests), all 15 gen specs that call drawOutcome (16 tests), and the outcome-kernel spec unchanged.
+
+**Bytes.** Eager +142 B gzip on DEF1's build (398,551 → 398,693): about 121 B for the rule, which the app imports, and 21 B for
+the authored-cell hand-back. That is over the 100 B line, so the orchestrator was asked before the push. Deferred +707 B raw
+(589,178 → 589,885): the rule in the worker core and the study bundles, plus the adapter's memo. The ceiling is set to that
+measure in its own commit (ruling A). The study's solver reads the same rows, so Compare practice choices and the plan's
+win-chance gains move in gi as the Win % above.
+
+**Stored data.** None changes: no key is added, renamed or rewritten, and the rule reads no deck and writes nothing. In gi his
+dice are weighted differently, and so is every value the solver gives (Win %, the study's comparisons and the plan).
+
+## v1.358.0 — "Compare practice choices" counts your defending decks too: the read DEF1 added on his turn is labelled (EXPO1; DEF1's recorded gap, queued 2 Dec 2026)
+
+**The gap (recorded by DEF1, v1.356.0, in mdp-exposure.src.js and its PR body).** Since DEF1 his positional move succeeds at
+its rate less your defence of it: on his turn the solver reads your `<move>|Defender` deck (mdp-adapter `opponentRows`). The
+study's exposure labels (convention `chosen-execution-escape-input-reads-v1`) counted only YOUR reads: your executions (the
+position deck and the move's deck) and your escapes (the panic deck). So a defending deck of his positional move had exposure
+exactly 0 in every comparison, and the presenter withheld it ("zero-baseline-exposure"), though practising it now moves Win %.
+The plan built from a comparison drops it the same way (gameplan.src.js keeps a row only at exposure > 0).
+
+**The fix.** Convention v2, `chosen-execution-escape-defense-input-reads-v2`:
+- The adapter's opponent turn names the move each branch resolves: `branchMoves` on his forced action, the technique of his
+  positional move a row belongs to, else null (a finish he goes for, his escape, a reset). Provenance only: no branch,
+  probability or event changes, no solve reads it, and the expansion keeps it beside its branches.
+- The exposure wrapper gives each row of his positional move one `defense` read of that move's defending deck, the key DEF1's
+  rule reads (`ngKnowledgeOpponentDefenseKey`, now required of the knowledge namespace the wrapper is handed). One read per
+  row: the rows of one move sum to his chance of trying it. A finish he goes for reads nothing of yours on his turn (its
+  defence is your escape, labelled on your turn, as before). A turn the adapter does not name fails closed
+  (`missing-exposure-opponent-moves`), never as "no read".
+- Your own reads are untouched. The study-native bridge and the presenter accept only v2; their tests (and the host's) stamp
+  the worker's own constant, `NG_MDP_EXPOSURE_CONVENTION`, so the three cannot part silently (mutant X7 below).
+- The adapter pin re-pinned once (e37045… → 129456…), with its line in mdp-exposure's header; the knowledge pin does not move.
+
+**Measured** (the game's own solver, cap 11, opponent skill 0.13; a new player and a white belt, the six hub starts on both
+seats, gi and no-gi: 48 runs; before = dev v1.357.0's adapter and exposure files, after = the branch's; every defending deck
+his positional moves read anywhere in the literal model queried at once; probe in the planner's scratch, expo1/probe.mjs):
+- Win % and the plan: the same policy and the same Win % at all 48 starts (the kernel is untouched).
+- Before: of the 449–491 defending decks his moves read somewhere in each model, 0 had any exposure: all were withheld.
+- After: 193–232 per start have exposure above 0 (medians: gi 215 new, 210 white; no-gi 216.5 new, 213 white). The others
+  are reachable only off the baseline plan, so they stay at 0 and are still withheld, correctly.
+- The most-read are his moves at the start itself, each tried in 7–15% of games: from Open Guard with you underneath, Knee
+  Slice Pass, Leg Drag Pass and Body Lock Pass (15% each); from Mount with you underneath, S-Mount Transition, Mounted
+  Triangle and Mount to 3/4 Mount (7% each).
+- The live Win % path (behaviour compression on, as the game's worker runs it): the median of 5 alternated runs at three hub
+  starts in gi is 0.95–1.08 times its time before, within the noise, the Win % identical (expo1/bench.mjs).
+
+**Tests and mutants.** tests/expo1_defence_exposure.test.mjs (3 tests, the real emitted corpus, both rulesets; 45 s on a
+lightly loaded box and 98 s under load as PR #506's reader measured, 65 s at load average 5, mostly test 3):
+1. his turn names its moves (1,064 turns, 2,612 moves, 8,536 rows, 1,232 other branches): one move's named rows are exactly
+   its own rows (`threats()`, `opponentPositionalRows` at weight 1) times one factor, his chance of trying it;
+2. the labels: each named row reads exactly the deck the game reads for that move (app.src.jsx `_opponentDefense`), the other
+   1,232 branches read nothing of yours, a finish reads nothing even when the adapter names it (round 2: this pins the
+   wrapper's `ty`), and a turn without names, with a name short, or naming a move the graph lacks fails;
+3. the exposure the comparison reads (the worker's own provider record): from his turn one move before the roll's end, at
+   every 8th seat (122 starts, 346 defending decks), each deck is read with at least his chance of trying the move, and exactly
+   it at the 287 where his turn cannot come round again (an escape of yours can bring it back, which reads it again).
+Mutants, each applied alone, each red on a named test: X1 v1's labels (2, 3); X2 every row named after his first move
+(1, 3); X3 no names (1, 2, 3); X4 his Attacker deck instead of your Defender one (2, 3); X5 one read per turn, not per row
+(2, 3); X6 a missing name read as "no read" (2); X7 the presenter left on v1 (21 tests in gameplan_study_presenter and
+gameplan_study_host), the bridge left on v1 (8 in study_native_bridge and game_study_engine). The adapter pin: tests 2 and 3
+hash the adapter file and the wrapper compares it with its pin, so any edit to the adapter turns them red on
+`unsupported-exposure-label-law`. Round 1 ran X2 and X3 with the pin NOT moved (1, 2, 3 each: 2 and 3 there were the pin); round
+2 moved the pin to each mutant's hash, and the lists above are what is red on its merits (test 2 compares a label with the
+adapter's own name, so it cannot see X2's wrong one). The other mutants touch no pinned file. The fixture of
+mdp_exposure_adapter's opponent-phase test carries the adapter's new `branchMoves` (none named).
+Round 2 (PR #506's reader, MERGE with four LOW findings): its mutants A5 (the presenter accepts v1 or v2), A6 (the bridge
+accepts v1 or v2) and A2 (the wrapper drops `ty`) survived round 1. Three tests were added and each is red under its mutant
+alone: the presenter refuses an exposure labelled v1 on the convention check (A5), the bridge refuses it as `unbound-exposure`
+(A6), and test 2's named finish (A2, red on that assertion). No source changed in round 2, so no app row or byte moved.
+
+**Runs.** Two unit runs, with different failures (as round 1 wrote this line, it named only the first):
+- `npm run test:units`, outside CI: 2,143 pass, 1 fail, 20 skipped. The fail is verify_clips' 0.1 s deadline case under the
+  probe's load, which passes alone. The 20 skipped are allowance_sql's: `@electric-sql/pglite` is absent from this worktree's
+  `source/node_modules`, a skip outside CI.
+- `npm run ci:validate`, where CI is set: that absence is a FAIL. With the unit step re-run alone, 2,143 of 2,144 pass, and the
+  one fail is allowance_sql. Its full run also had the verify_clips case red once.
+- A clean build (served app dirs and stale worker cores removed first), then 19 journey files that run the solver's worker, the study
+or his turn (game-value-cancel-ack, game-value-live, choice-value, auth-owner, article-sections, gameplan-study-live,
+guest-join, lists-move, lists-two-browsers, opponent-off, payload-first-hand, practice-page, opponent-turn-chain,
+defending-arrivals, defending-landing, opponent-landing-seat, submission-card-odds, winbar-fold, state-win): 216/216.
+
+**Bytes.** Eager unchanged (398,693 B gzip, GI1's figure): every changed file is deferred. Deferred +576 B raw (589,885 →
+590,461): the adapter's branch names in the worker core and the study worker, the study worker's defence labels, and the two
+convention strings; the ceiling set to that measure in its own commit (ruling A).
+
+**Stored data.** None changes: no key is added, renamed or rewritten, no probability, draw or Win % moves (the same policy and
+the same Win % before and after, at all 48 measured starts). Only which decks a comparison may show changes.
+
+## v1.359.0 — Leaving a roll leaves no trace: Esc, a press on the map, even while the roll is starting (ESC2; the owner, 4 Dec 2026)
+
+The owner, 4 December: "Pressing Escape should, even when it says 'Starting the roll' and it hasn't shown us the roll yet and
+hasn't started zooming towards a node, already cancel it. It should stop showing 'Starting the roll' and stop showing or
+highlighting any node it has highlighted in the process yet." And: "At any point that we're playing the game, if I click
+Escape or if I click the graph, it exits it with no trace of it: no article, no selected node, no previous highlights,
+nothing." "no toasts". Seat esc, report `bjj-orchestrator/reports/esc.md`.
+
+**What it was** (a survey of v1.357.0, 88 cases: eight moments of a roll, Esc and a press on empty map, 1440x900 with a mouse
+and 390x631 with touch, read 0.6 s and 5 s after the press). ESC1's close (`_closePage`) put the page away but not the roll
+around it:
+- before the start was picked, the boot's intro handed over anyway and a roll started 2 s after the close;
+- during "Starting the roll" and "Restarting the roll" the text stayed up for good with the start node named and starred:
+  `_arriveLabelT` was ended only by the timers the close had just dropped;
+- on his turn "Your … failed / Opponent goes for …" stayed up for good (the announcer is hidden by `clearExecution`, which
+  free roam never reaches);
+- the hand's light (up to 18 ripples, 14 nodes lit and named), the trail and the victory light stayed on the map ~3 s;
+- the map press framed the node it closed, a little wider, and during a start went on flying towards it;
+- a reward notice queued behind the roll could show on the bare map (`clearTimers` and the chain's end release the queue);
+- (found by the new journey's first run) on his turn the opponent's chain (OPP1) stayed named and lit for its 0.6 s fade.
+
+**What shipped.** `_bareMap`, called by `_closePage` after `_enterRoam`, so Esc and every press that closes take the same
+path: the start cancelled whole (`introDone`, `_endArrival`), the centre and the announcer hidden, every node's light, the
+ripples, trail and pulse and the opponent's ended chain cleared, and the notice queue held (`_rewardBare`) until the next
+roll begins (`_noticesBack`, at both roll starts; `queueChallengeReward` also lifts it, a new notice being the player's own).
+The map press now pulls back to the whole map as Esc does (`_pullBack`), so `_enterRoam` no longer frames anything. Its loop
+over every node is a reset, not a surface, and is named so in `tests/artifacts/ruleset_surfaces.json`: filtered by the mask,
+it would leave the light on a node hidden since it was lit (`validate:surfaces`).
+
+**The ruling on node presses (a).** The map is not an answering surface (only the hand and the card answer), so during a roll
+a press on ANY node leaves it too: "if I click the graph, it exits it". A drag, a swipe or a pinch only moves the camera.
+"During a roll" is `!_roam && !deckShown && !_shownNode() && !(paused && !_played)`; a place's board held before its first
+move (a URL arrival, a list or search pick) is reading, not a roll, and keeps its one press: another place stages there, and
+the pair's other half switches the seat (D-318 U6a, `readingOtherHalf`, ten specs). Four one-press paths are LOST, by the
+ruling (the fourth named in round 3, when the PR's CI found its spec):
+1. a new roll at another place mid-roll now takes two presses: the first leaves, the second (on the bare map) stages it, as a
+   press in free roam always did;
+2. a press on the node you stand on no longer rebuilds the roll there;
+3. at the end screen (the verdict, then the countdown) a press on a place leaves instead of staging it
+   (restart-notice.spec.ts claim 2, rewritten to assert the exit and the second press);
+4. during a live roll, switching the read seat by pressing the other half of the place you stand on takes two presses: the
+   first leaves, the second, on that half on the bare map, reads its seat (dual-node-role-url.spec.ts's map-play test,
+   rewritten in round 3). On a held board it is still one press.
+The visible way to start a roll after leaving: a press on any place on the bare map (`stageRollAt`), and in the drawer Last
+rolls and Practise here.
+
+**Stored data: none changes.** `_closeRoll` files exactly as before: nothing before the first landing, `roll_discarded` after
+a landing with no move, `roll_archived` into Last rolls after a move. Measured identical before and after, 24 of 24. The only
+key written before a start shows is the first-visit marker (`bjj-neural-firstroll`), as before.
+
+**The specs that pressed the old way.** A survey bundle reported each press that reached a new ESC2 path (a node press
+leaving a roll, a held board's one press kept) by a beacon placed in the running test by time: 677 tests in 70 files (every
+file that presses Esc or the map), 34 beacons, none unplaced. Seven reds. Six pressed a node mid-roll and expected the old
+staging; each now asserts the leave and keeps its claim, said at its site: restart-notice.spec.ts claim 2 (four tests: the
+exit, then a second press on a place stages it framed close; its "the reader is back where it was" went with the page that
+press now closes), announcer-coherence.spec.ts (renamed "…does not survive a press on another node"; every assertion on the
+line, the window and the stamp kept), defending-arrivals.spec.ts (the caught orb's press leaves with no trace; a second
+restages a calm journey, judged by the same `calm`), last-rolls-places.spec.ts (with nothing named, the half-pick asserted on
+the bare map after the leave) and reading-meter.spec.ts (three: a mid-roll press is two presses, `leaveByPress` then the
+place). The seventh, map-light.spec.ts "a still board, Show then Esc", touched no ESC2 path (no beacon); green 4 of 4 on this
+build, a notice-timing race. 19 passing tests in 6 files used the held board's one press (map-press-closes-page 11,
+article-sections, free-roam-article and hidden-sections 2 each, land-layers and roll-card 1 each), and pass as they are. The
+unit suite's tests/analytics_exploration.test.mjs went red twice under `ci:validate`: its fixture set no clock state, so it
+read as mid-roll. It is now the held board its URL makes it, its synthetic events carry a `timeStamp` (without one, `spent`
+read every press as spent), and a roll case asserts the leave (red under K5; its two held-board tests red under K7).
+
+**The journey and its mutants.** `e2e/journeys/esc-leaves-roll.spec.ts`, 70 tests at 1440x900 (mouse) and 390x631 (touch),
+asserting by what is drawn and present (the centre, the announcer, the card, the film, the hand, every article section and
+the index, the names and the light the frame drew, the address), at +0.1 s and through the 3 s after: Esc and a press on the
+bare map at 12 moments (the intro, the pick, the camera flying in, the board mounting, the hand dealt, the hand-over, your
+turn, between turns, his turn, the verdict, the countdown, Restarting the roll), a node press at 4, a drag and a pinch that
+keep the roll, the held board's one press, the notice held and given back, the way back after the end screen, and the stored
+records as today at each. Each mutant one replacement, rebuilt, its named tests run at both sizes, restored: K1 the intro's
+hand-over left (a roll arrives late, 4 red); K2b the start's arrival left (its node named, 6); K6 no pull-back (the camera
+goes on flying in, 6); K2 the light left (a highlight, 4); K8 the chain left (4); K3 the announcer left (2); K9 the centre
+left (22); K3b the notice not held (a toast at the close, 2); K3c the hold never lifted (2); K4 the reader left (the page
+open, 2); K5 the node branch not wired (6); K5b the map press not wired (2); K7 the held board not exempt (2).
+restart-notice's M2 (`clearTimers`' end-screen lines, all three) went green through that file, the close now covering them;
+it is red again at a new 1440 test, the drawer open at the end screen and a place pressed beside it (the staging path still
+through `clearTimers`; the framing, 2.9 px against 5.3). M2b and M2c alone are named non-kills there.
+
+**Real time, slow profile** (CPU x4, 400 ms latency, 200 kB/s, a cold cache, no pumped clock, 8 s of frames after each
+press): Esc on the phone before the pick and at 0, 400, 700, 1000 and 1500 ms into "Starting the roll", and on the desktop
+before the pick and at 150, 700 and 1500 ms; a tap on the phone at seven moments, twice (14 taps, each one's landing read
+from its pointerdown: 11 on bare map, 3 on a node). Every one: the bare map at once, 0 late frames, the start node's drawn
+radius never growing after the press, the camera back at the whole map. Two faults of the measurement, found and fixed: the
+first finder's 700 ms tap landed on a hand card that rose between finding and tapping (the finder now keeps above the hand),
+and where the start's close framing left no bare point it made no tap (it now presses a node).
+
+**Bytes.** Round 1: eager gzip 398,884 B against dev v1.358.0's 398,693 (its deploy log), +191 B (raw +500). Round 2: 399,109 B,
++416 B on dev's base and 891 B under the action line (LOSS1's ~90 B in parallel would leave ~801). Round 3: 399,120 B, +427 B on
+dev's base and 880 B under the line (~790 with LOSS1's ~90 B). Deferred unchanged (590,461 B). A first reading showed deferred
+72,119 B over: a stale worker core from an earlier build of this branch, left in `neural/dist/` (which `dev:neural:app` copies
+whole); removed, the figure is dev's.
+
+**Round 2: the reader of PR #508** (`bjj-orchestrator/reports/review-pr508.md`, verdict FIX FIRST). The owner's rule is "no
+trace ... nothing", so a trace that existed before this PR is in scope where `_bareMap` takes it in a few lines.
+- F1 (new): a press on the map before ingest reached `_pullBack`, which threw on `this.nodes` (undefined), and the throw
+  skipped attachInput's reset line, leaving the drag half ended. Esc threw the same way, on dev too. `_closePage` now does
+  nothing until the map exists (`!Array.isArray(this.nodes)`): no error, no drag left behind, and the boot deals its roll.
+- F2: the win bar kept the closed roll's marker and its "Win NN%". `_bareMap` puts it back as free roam has it: no marker,
+  the label "Win", no `data-win-chance`.
+- F10: the momentum chip ("momentum ×2") and its pop stayed. `_bareMap` sets momentum to 0 and takes both, as the reference
+  page leaves them. No odds move: `startRoll` and `rollFromPosition` each zero `_combo` already, and `momentumMod` reads it
+  only during a roll, so the next roll's odds are the ones it had before.
+- The slow-motion dim (`_slowmo`) and the outcome flash (`flashFx`'s tint) stop at the close; the shake and the hit-stop
+  went already (`_enterRoam` → `clearEngagement`). Sounds already playing are NOT stopped: the sound module's only stop
+  (`NGSound.stop()`) closes the AudioContext, and its unlock runs once, so after it the app would be silent. A cue
+  has at most 2.5 s left.
+- F9: `_sessionNodes` (the rings of a Practice or Master the game session) belongs to the session, not the roll. Esc shuts the
+  drawer first and keeps `_session`, so its rings stayed on the bare map with nothing showing why; `_bareMap` now takes them
+  when the drawer does not show the session (`_sessionShown()`). With the drawer open on a computer (a bare-map press leaves it
+  open, pane law), the session is on the screen and keeps its rings. `_focusIdxSet` is a page's or a list's light (Show on the
+  map, a Principle, a list), not the roll's, and stays.
+- F3: the camera-lease exemption (a place shown on the map) covers that place alone; a press on another place leaves the roll.
+- F7: `_pullBack` frames the visible map beside an open drawer (from `_paneLayout`'s left edge), not the canvas under it. Not
+  `_viewRect()`, which still answers the hidden reader's band in free roam (74..386 px of 900 at 1440x900).
+- A right or a middle click is never a press on the map (`aside`, read at the first pointer's `button`); it used to act as
+  one everywhere, so a right click mid-roll left it.
+- The kicker: a start left before it was played counted in `_rollsBegun`, so the next start said "Restarting the roll". It now
+  reads `_everPlayed`, set once a roll's clock runs with a hand dealt after its arrival (`_arriveGlideUntil` null), so a start
+  left under "Starting the roll" is not an earlier roll, and a roll played and left is.
+- F5: restart-notice and announcer-coherence each gain a test that stages a place from the drawer's search while the end
+  screen's countdown, or a Decide countdown, is up: a path that never reaches `_closePage`.
+
+**Rulings (no code).**
+- F4: with the drawer open on a computer, a press on a node still stages it in one press (pane law: the drawer holds the game,
+  `!this.deckShown` in the node rule). It stands, as ruling (a)'s option: "during a roll" requires the drawer shut.
+- F6, a LOSS, accepted: a reward card held by the close (`_rewardBare`) lives in memory. It is lost if the app remounts (the
+  close, then Back: Quartz remounts) or if no roll follows. The reward itself is stored (challenges, badges and coins in the
+  blob); only the card announcing it is lost.
+- Analytics, a STEP CHANGE for any dashboard reader: (1) a node press during a roll now leaves it and sends no explore event
+  (`neural_node_opened`, `neural_connection_followed` or `neural_side_crossed` with surface "graph"; `_trackExplore` is on the
+  staging branch only); (2) a close with a landing question on the card sends `land_q_declined` with reason "bg", which the
+  funnel reads as question_ignored. Both from v1.359.0.
+
+**F8, reported, not changed** (the orchestrator decides or takes it to the owner): a capstone outlives the roll it started in.
+`_beltTest` is cleared only by `startRoll`, `endRound`'s verdict and `_leaveRollForReference`; the close keeps it, so the next
+roll staged anywhere (after Master the game too) runs as the capstone, with the ordinary roll's budget (9 to 12 moves, not its
+14), and writes `belts.attempts[belt]` or `belts.won[belt]` at its end. Measured (a scratch probe, the White capstone): lost at
+Side Control, +1 attempt; a finish there, won; at its own place on points with 0 moves, won. A `startRoll` (Restart, the end
+screen's own new roll) cancels it cleanly. On dev a press on another place does the same in one press, no Esc needed; this PR
+changes none of it. Proposal: a capstone lives only in the roll `startBeltTest` starts, and a close is a clean cancel, as
+`startRoll`'s is.
+
+**Round 2's proof.** The journey is now 96 tests (two skip at 390). New: two moments (your turn with its Win % up;
+momentum ×2) under Esc and the bare press, a node press between turns, and a test per fix (the press and Esc before the map
+exists, the kicker, right and middle clicks, the lease press, a shut and an open session's rings with the framing beside the
+drawer, and Esc with the momentum pop up and with the outcome flash up). Each mutant is one replacement, rebuilt, with its
+named tests run at both sizes:
+- R1, the map check: 2 red (the throw);
+- R2, the win bar: 4; R2b, its label alone: 3 of 4 (on the fourth a value refresh repainted it, a second writer); R2c, its
+  marker: 4;
+- R3, momentum: 4; R3b, the pop: 2, at the pop test only (the moment presses after the pop's 1.15 s fade);
+- R4, the dim and the flash: 6; R4b, the flash alone: 2, at the flash test only;
+- R5, a shut session's rings kept: 2; R5b, an open session's taken: 1;
+- R6, the kicker by `_rollsBegun`: 2; R6b, without the arrival check: 2;
+- R7, no button check: 1; R8, every shown place exempt: 2; R9, the pull-back from 0: 1.
+
+F5's road: a place picked in the drawer's search runs the reference teardown (`_leaveRollForReference`: `hideCenter`,
+`endZoom = false`, `setEvent("", …)`) before staging. So on that road `clearOptions`' countdown release (R10) and `clearTimers`'
+end-screen lines (M2, M2a-c) are second writers, named non-kills. With both writers dropped the new tests are red (R10x: the
+Decide line stays; M2cx: "New roll in" stays).
+
+The regression covered every spec that reads what round 2 touches (the win bar, momentum, sessions, Show on the map, the
+pull-back, the kicker, the held board, the capstone): 7 groups plus 22 generated momentum specs, 663 passed, 0 red.
+
+The survey's 88 cases ran on the final build, read after 600 ms of real time: all 48 Esc and bare-map reads were on the bare
+map with no trace. Read with no real wait, 12 showed the announcer: the 0.45 s CSS fade, caught mid-way by the pumped clock
+(the journey always waits). The survey's one node press between turns at 390 left the roll on: its pointerdown landed on
+the card just played ("Gift Wrap … Executing…", in the hand, fully opaque), which had moved over the point after the survey
+chose it on the canvas. A press on a card is not a press on the map. The journey's own press there, checked to land on the
+canvas, leaves at both sizes.
+
+**Round 3: the reader's round 2** (`bjj-orchestrator/reports/review-pr508.md`, "Round 2", FIX FIRST).
+- **R2-1.** CI shard 1/4 was red on both heads (runs 47373417847 and 47394528118): dual-node-role-url.spec.ts's "native pair
+  clicks during map play keep both role URLs", four places, "Received /". No local run had included that file, and round 2's
+  READY came before its CI finished. A STALE SPEC under ruling a: the test lands in a live roll and presses the other half of
+  the place it stands on, and the node rule sends that press to the close. With the rule removed (mutant NR, dev's routing)
+  the first press switches seats, to "/Positions/<slug>/Bottom". The orchestrator's ruling to keep that switch mid-roll was
+  withdrawn (the owner: any click on the graph during play exits; at the roll's zoom the halves sit under the pointer). The
+  test now asserts the two-press road (header: the steps), both role URLs kept; the loss is the fourth lost path above.
+- **R2-2.** Round 2's F5 tests took the search road, where the reference teardown is a second writer. One 1440 test each now
+  presses a place beside the open drawer (the F4 road) with a countdown up: R10, M2, M2a and M2c are red there; M2b stays
+  green, named (`rollFromPosition` hides the centre itself).
+- **R2-3.** `aside` is recomputed on a press by a pointer the map still holds (a right button's lost pointerup). A journey test
+  dispatches the lost press; with round 2's line (R11) the next left click stays in the roll.
+- **Every spec.** 186 of 336 spec files name a surface this PR touches; the 70 never in a run of mine (57 journeys, 13
+  generated) ran on the final build: 577 passed, 0 red, 0 skipped. The four changed specs in full: 142 passed, 5 skipped
+  (mouse-only, or the drawer beside the map, at 390).
+- **For the capstone PR (F8):** clear after `rollFromPosition`'s ruleset refusal return, and `startBeltTest` must stop when
+  `rollFromPosition` returns false (the reader's two extra paths).
+
+## v1.361.0 — A capstone lives only in the roll it starts (CAP1; F8, from the reader of PR #508)
+
+**What it was** (on dev v1.359.0): Esc, or a press on the map, left a capstone's roll but kept `_beltTest`, and the next roll
+(a place pressed, beside the drawer too; Master the game, then a place) ran as the capstone on the ordinary budget: its end
+burned an attempt or won the belt. **Now** `rollFromPosition` cancels it unless `startBeltTest` is the caller
+(`_beltStarting`), after its ruleset refusal (a refused seat keeps the board, a live capstone included); `_bareMap` cancels
+it; a refused capstone start stops, its centre card hidden. A clean cancel: no attempt, no belt, no beat; nothing saved is
+touched. Pinned by content-capstone.spec.ts (7 CAP1 tests; C0-C5 and the one non-kill in its footer).
+
+## v1.363.0 — The allowance edge's tests read the store's answer on their own clock (FLAKE1); a refused or broken capstone start (the reader of PR #509)
+
+**FLAKE1, what it was** (dev's push run 47416957348, ci-validate, green on re-run): "ON, signed out: 90 new pages…" read
+`state=unknown` where it expects `open`, at the loop's first count, the test 318 ms long where it takes ~100. **Classified:
+TEST TIMING.** Every store count races a real 300 ms `setTimeout` (`within`, `STORE_MS`); its HMACs wait on the thread pool
+(WebCrypto). A process given no CPU for 300 ms before a count's last HMAC wakes to find the timer due first and fails open,
+although the store answers at once. The first count of a store is the most exposed (its salt reads come before the HMACs).
+- **Reproduced.** A 350 ms stall in hit 1's first store read gives the exact failure (`reason=store-timeout`, the count
+  still landing: a bound, not an abort); the same stall at hit 45 (after the HMACs) gives none. Under a 3% or 2% CPU quota
+  the real file failed 4 runs of 4 at that test (the concurrency test 4 of 4, the crawler and prefetch tests once each);
+  in one such run with every reason printed, 22 were `store-timeout` (one the slow-store test's own), the other unknowns
+  each a test's own subject. Plain 2-core oversubscription (103 file runs beside the unit suite,
+  156,600 probe hits) never stalled 300 ms. In CI: once in ~300 ci-validate runs since 16 Nov.
+- **What a visitor would see.** The documented fail-open: the page whole, no wall, `x-bjj-allowance: state=unknown;
+  reason=store-timeout`, the reason noted in `meter_daily` (under `waitUntil`). The count itself goes on unawaited and is
+  not under `waitUntil`, so the edge may drop it: that page goes uncounted. All of it runs only where the Pages variable
+  `METER_HOLD` is "on" (off by default).
+- **Fix, tests only.** allowance_edge.test.mjs freezes `setTimeout` file-wide (`t.mock.timers` in a `beforeEach`); the fake
+  store's latency keeps the real timer (_fake_d1.mjs captures it at load); the three tests whose subject is a bound take the
+  real clock back. The store's 300 ms is now pinned on both sides (no sooner than 250 ms, within 1 s), so freezing cannot
+  hide a bound cut to nothing. redirect_fallback_bundle.test.mjs's metered test, which counts through the same fake, freezes
+  after its build. Mutants: STORE_MS 0 and 30,000 red at the store-bound test only; `<= ?3` red at 19 tests; "counted" for
+  "open" red at 21; the hook removed under the stall red at 21; the fake's latency on the frozen clock red at 18 (a hang
+  fails fast). The stall itself: 0 red. Under the same quotas: 34 of 34, 4 runs of 4.
+
+**The capstone's start** (app.src.jsx `startBeltTest`). Low 1: a start the ruleset refuses gives back the capstone it
+replaced (`was`), as `rollFromPosition`'s comment says a refused seat keeps the board's roll; CAP1 had set it to null, so a
+live capstone's roll went on as an ordinary one on 14 moves (unreachable today: all five starts are allowed in both
+rulesets). Info 4 (older than CAP1): a throw in the capstone's own `rollFromPosition` cancels it, so the half-started
+ordinary roll cannot end as the capstone and write. content-capstone.spec.ts: two CAP1 tests; L1 (CAP1's null) red at the
+first only, I4 (no catch) red at the second only, its write shown (attempts.white 2 -> 3).

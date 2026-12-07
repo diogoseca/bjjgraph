@@ -738,7 +738,7 @@
       }
     },
     {
-      "question": "Why does the lasso create such a powerful lever against the opponent's shoulder?",
+      "question": "Lasso Guard: how do sleeve and shin act to lever their shoulder?",
       "answer": "The lasso builds a fulcrum by opposing two forces across the shoulder joint: the sleeve grip pulls the arm inward and down toward your chest while the threaded shin pushes the tricep outward and up. Because these forces act on opposite sides of the joint, they rotate the shoulder rather than simply resisting it, which is far harder to power through than a straight pull. This rotational loading is why a smaller player can stall a much stronger opponent from any lasso variant. The opponent cannot square their hips or drive forward pressure while their shoulder is being torqued out of alignment.",
       "answer_line": "Sleeve pulls in, shin pushes out",
       "distractors": {
@@ -749,10 +749,11 @@
         "trap": [
           "Release sleeve, grab collar instead"
         ]
-      }
+      },
+      "id": "6dd8b711"
     },
     {
-      "question": "How does distance management underpin the entire lasso family regardless of variant?",
+      "question": "Lasso Guard, any variant: how do you control distance?",
       "answer": "The lasso itself controls one arm, but it is the non-lasso leg that governs the gap between you and the opponent. Posting the free foot on the hip, bicep, or hooking the far leg prevents the opponent from closing distance and stacking their weight onto the trapped structure. Without this distance frame, the opponent can collapse the lasso by driving forward and smashing, no matter how tight the sleeve grip is. Every variant therefore pairs the arm-trapping lasso with an active second point that dictates range, making it a two-limb control system rather than a single grip.",
       "answer_line": "Free leg posts to hold distance",
       "distractors": {
@@ -763,10 +764,11 @@
         "trap": [
           "Drop the free leg, close guard"
         ]
-      }
+      },
+      "id": "07134462"
     },
     {
-      "question": "Why is perpendicular hip angle a shared requirement across all lasso variations?",
+      "question": "Lasso Guard, all variations: how should you angle your hips?",
       "answer": "Keeping the hips angled perpendicular to the opponent's centerline aligns your sweeping vectors with the direction the opponent is weakest, while denying them a flat surface to settle their weight onto. When the hips go flat and square, the opponent can stack downward and the lasso's leverage collapses into a compression the passer can smash through. The perpendicular angle keeps the shin's outward push and the sleeve's inward pull working on the shoulder rather than being flattened out. This is why constant hip mobility, alongside sustained grip tension, is what keeps the position alive across every variant.",
       "answer_line": "Angle hips perpendicular, not flat",
       "distractors": {
@@ -777,7 +779,8 @@
         "trap": [
           "Flatten hips to add pressure"
         ]
-      }
+      },
+      "id": "2bf39fe3"
     },
     {
       "question": "What universal dilemma does the lasso impose on a passer in any variant?",
@@ -824,7 +827,7 @@
   ],
   "flashcards_position": [
     {
-      "question": "What structural configuration defines Lasso Guard and separates it from an ordinary sleeve grip?",
+      "question": "Lasso Guard: what setup sets it apart from a plain sleeve grip?",
       "answer": "Lasso Guard is defined by the bottom player threading a shin around the outside of the opponent's arm, wrapping the limb between the elbow and shoulder, while gripping the same-side sleeve. An ordinary sleeve grip only tethers the hand and can be circled around or stripped, but the threaded shin physically encircles the arm so the limb cannot be pulled free without first clearing the leg. The sleeve pull toward the chest and the shin behind the tricep act as opposing forces, converting a flat grip into a shoulder-loading trap. The result is asymmetric dominance over one side of the opponent's body that dictates distance and posture for both players.",
       "answer_line": "Shin encircles arm plus sleeve",
       "distractors": {
@@ -835,10 +838,11 @@
         "trap": [
           "Grip wrist instead of sleeve"
         ]
-      }
+      },
+      "id": "37d1db71"
     },
     {
-      "question": "Where are the primary control points that hold Lasso Guard together for both players?",
+      "question": "Lasso Guard: what are the main control points that hold it together?",
       "answer": "There are two coupled control points: the sleeve grip on the trapped arm and the shin wrapped around the outside of that same arm above the elbow. The sleeve pulls the limb toward the bottom player's chest while the shin drives against the tricep in the opposite direction, forming a fulcrum across the opponent's shoulder joint. A common third point is a secondary grip on the collar, lapel, or pants that anchors the configuration and prevents the opponent from freeing space. If either the sleeve or the shin releases, the lasso opens and the fulcrum collapses, which is why both control points must stay under tension simultaneously.",
       "answer_line": "Sleeve grip and wrapped shin",
       "distractors": {
@@ -849,10 +853,11 @@
         "trap": [
           "Grip the belt, ignore the arm"
         ]
-      }
+      },
+      "id": "52aaecbf"
     },
     {
-      "question": "How does the fulcrum in Lasso Guard mechanically load the opponent's shoulder?",
+      "question": "Lasso Guard: how does your lever load their shoulder?",
       "answer": "The wrapped shin and the sleeve grip pull in opposite directions across the shoulder joint, so the arm becomes a lever the bottom player can rotate. Pulling the sleeve toward the chest while extending the shin against the tricep torques the shoulder and steals the opponent's ability to post that arm. Because the trapped arm can no longer bear weight or establish grips, the top player loses one of the two limbs they rely on for base and pressure. This one-sided joint loading is what forces the opponent into predictable, reactive posture rather than free movement.",
       "answer_line": "Opposing pulls torque the shoulder",
       "distractors": {
@@ -863,10 +868,11 @@
         "trap": [
           "Pull the arm straight to the mat"
         ]
-      }
+      },
+      "id": "ad702e76"
     },
     {
-      "question": "Why is hip angle and mobility so critical to the dynamics of Lasso Guard?",
+      "question": "Lasso Guard: what hip angle keeps your leverage?",
       "answer": "The lasso only generates sweep leverage when the bottom player's hips stay angled perpendicular to the opponent's centerline rather than square and flat. A perpendicular angle keeps the fulcrum across the shoulder alive and opens the off-balancing vectors that make sweeps available, while flat hips let the top player settle their weight straight down and neutralize the lever. For the top player the shared consequence is the opposite goal: squaring the hips up, stacking, or pinning the bottom player flat reduces the angle and defuses the position. Both players are therefore fighting over the same variable, the perpendicular hip angle, which makes hip mobility the central dynamic of the exchange.",
       "answer_line": "Perpendicular hips keep leverage",
       "distractors": {
@@ -877,7 +883,8 @@
         "trap": [
           "Flatten hips to stay heavy"
         ]
-      }
+      },
+      "id": "d348d55d"
     },
     {
       "question": "What role does the non-lasso leg play in the shared mechanics of Lasso Guard?",

@@ -56,7 +56,7 @@ description: "How to defend and prevent the side control to Kesa Gatame transiti
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What earliest cue tells you they're going to Kesa Gatame rather than mount or north-south?",
+      "name": "Kesa Gatame, not mount or north-south: what is the earliest cue?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue specific to Kesa Gatame is feeling their crossface arm threading deeper under your neck, converting from a forearm-across-jaw crossface to a full bicep-around-head wrap. This head wrap threading does not occur in mount or north-south transitions, making it the most reliable early indicator. The secondary cue is feeling their hips begin to rotate to face your head while maintaining seated contact near your shoulder, which differs from the hip elevation of a mount transition or the circling movement of a north-south transition."
@@ -64,7 +64,7 @@ description: "How to defend and prevent the side control to Kesa Gatame transiti
     },
     {
       "@type": "Question",
-      "name": "Why is turning in for the back the highest-reward escape from established Kesa Gatame?",
+      "name": "Kesa Gatame: what makes turning in the highest-reward escape?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The Kesa Gatame position inherently exposes the top player's back because they sit perpendicular with their back facing the bottom player's legs. This geometric vulnerability does not exist in standard side control. By turning into the opponent and getting chest-to-chest, the bottom player can reach around the top player's back and begin establishing back control hooks. The reward is going from a terrible defensive position directly to the most dominant offensive position in BJJ. However, the risk is also significant because a failed turn-in can result in the opponent transitioning to mount."
@@ -72,7 +72,7 @@ description: "How to defend and prevent the side control to Kesa Gatame transiti
     },
     {
       "@type": "Question",
-      "name": "Their Kesa Gatame has a shallow head wrap and narrow base — what escape sequence do you use?",
+      "name": "Kesa Gatame, shallow head wrap and narrow base: how do you escape?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "With a shallow head wrap and narrow base, you have two compounding vulnerabilities to exploit. First, use your far hand to fight the head wrap by pushing their arm out from under your neck while simultaneously shrugging your shoulder to close the space. Second, time an explosive bridge toward their narrow-based posted leg. The shallow head wrap means they cannot anchor your head during the bridge, and the narrow base means the bridge has high probability of rolling them over. Combine both attacks simultaneously: as you bridge toward their posted leg, push their wrapping arm away. Even if the sweep fails, the head wrap disruption alone returns you to a more defensible position."
@@ -80,7 +80,7 @@ description: "How to defend and prevent the side control to Kesa Gatame transiti
     },
     {
       "@type": "Question",
-      "name": "How should your defense differ against Kesa Gatame versus a mount attempt from side control?",
+      "name": "Kesa Gatame, unlike a mount attempt: what does your defense focus on?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Against mount, your primary defense is knee insertion between bodies and bridging toward the stepping side. Against Kesa Gatame, your primary defense targets the grip changes (preventing head wrap and arm trap) rather than leg positioning. The direction of your defensive hip movement also differs: against mount you shrimp your hips away to create space for knee insertion, while against Kesa Gatame you either frame against the rotating hips to disrupt the turn or turn into the opponent to exploit back exposure. The recognition speed is critical because choosing the wrong defensive template wastes the narrow window for effective intervention."
@@ -88,7 +88,7 @@ description: "How to defend and prevent the side control to Kesa Gatame transiti
     },
     {
       "@type": "Question",
-      "name": "Why is the near arm your most important asset to protect during the Kesa Gatame transition?",
+      "name": "Kesa Gatame entry: why is your near arm so important to protect?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The near arm serves triple duty in Kesa Gatame defense: it provides the frame against the opponent's hip that can disrupt the rotation, it is the arm that must stay free to prevent the armpit trap that anchors the position, and its loss immediately creates submission vulnerability to americana and armbar. Once the near arm is trapped under the opponent's armpit, the position becomes extremely difficult to escape because both your primary frame and your primary escape tool are eliminated simultaneously. All other defensive options (bridging, turning in, guard recovery) become dramatically less effective without the near arm free to assist."
@@ -160,6 +160,16 @@ description: "How to defend and prevent the side control to Kesa Gatame transiti
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "BJJ Blocking Scarf Hold Transition from Bottom Side Control Tutorial",
+      "description": "Side Control to Kesa Gatame (Defender) film study: BJJ Blocking Scarf Hold Transition from Bottom Side Control Tutorial.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/LyJhcKUYa4Y/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/LyJhcKUYa4Y?start=63",
+      "url": "https://www.youtube.com/watch?v=LyJhcKUYa4Y",
+      "duration": "PT165S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "Kesa Gatame escape",
       "description": "Side Control to Kesa Gatame (Defender) film study: Kesa Gatame escape.",
       "thumbnailUrl": "https://i.ytimg.com/vi/2M_6VytUaus/hqdefault.jpg",
@@ -169,7 +179,7 @@ description: "How to defend and prevent the side control to Kesa Gatame transiti
     },
     {
       "@type": "VideoObject",
-      "position": 2,
+      "position": 3,
       "name": "Kesa Gatame Pressure Defense Using Proper Framing",
       "description": "Side Control to Kesa Gatame (Defender) film study: Kesa Gatame Pressure Defense Using Proper Framing.",
       "thumbnailUrl": "https://i.ytimg.com/vi/fvp5_BVEtLg/hqdefault.jpg",
@@ -200,6 +210,14 @@ Defending the transition to Kesa Gatame requires recognizing the specific prepar
 
 <p class="section-subtitle">Watch Side Control to Kesa Gatame (Defender) in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=LyJhcKUYa4Y&start=63)
+
+<p class="clip-credit"><strong>BJJ Blocking Scarf Hold Transition from Bottom Side Control Tutorial</strong> · 2:45 · <a href="https://www.youtube.com/watch?v=LyJhcKUYa4Y&t=63s" rel="noopener">Watch on YouTube from 1:03</a></p>
+
+</div>
 
 <div class="film-clip">
 

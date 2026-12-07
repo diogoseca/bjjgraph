@@ -74,7 +74,7 @@ description: "How to finish the Ten Finger Guillotine from Front Headlock. Grip 
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What anatomical structures does the Ten Finger Guillotine primarily attack?",
+      "name": "Ten Finger Guillotine: what in the neck does it mainly attack?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The Ten Finger Guillotine primarily attacks the carotid arteries on both sides of the neck, restricting blood flow to the brain. The forearm blade also applies compression to the trachea. Proper technique emphasizes bilateral carotid compression (blood choke) over tracheal crushing (air choke) because blood chokes are faster acting, more reliable, and cause less injury to training partners."
@@ -82,7 +82,7 @@ description: "How to finish the Ten Finger Guillotine from Front Headlock. Grip 
     },
     {
       "@type": "Question",
-      "name": "Why must you establish choking arm depth before transitioning to the ten finger interlocking grip?",
+      "name": "Ten Finger Guillotine: why does the timing of your arm depth matter?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Once all ten fingers are interlaced, the rigid grip structure makes it extremely difficult to adjust arm depth or forearm angle. If you lock the grip while the forearm is positioned too shallow—across the chin or face rather than the throat—you create discomfort but no actual choke. Establishing depth first ensures the forearm blade crosses the centerline of the throat structures before the grip locks the position permanently."
@@ -90,7 +90,7 @@ description: "How to finish the Ten Finger Guillotine from Front Headlock. Grip 
     },
     {
       "@type": "Question",
-      "name": "Your opponent starts to posture up during your grip transition—what adjustment prevents escape?",
+      "name": "Ten Finger Guillotine, they posture up as you regrip: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately close your guard or drive your hips forward to collapse their posture before completing the grip change. The grip transition should never take more than one second, and you must maintain constant downward pressure with your choking arm throughout. If the opponent begins posturing before you can interlace, abandon the ten finger transition and maintain your existing front headlock control grip until you can re-break their posture."
@@ -98,7 +98,7 @@ description: "How to finish the Ten Finger Guillotine from Front Headlock. Grip 
     },
     {
       "@type": "Question",
-      "name": "What is the proper speed of application when finishing the Ten Finger Guillotine in training?",
+      "name": "Ten Finger Guillotine in training: how fast do you apply the finish?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The choke must be applied SLOWLY and progressively over a minimum of 3-5 seconds. Never jerk or spike the choke with explosive movements. Progressive squeeze is both safer for your training partner's trachea and cervical spine, and mechanically more effective because steady compression eliminates gaps. The choke should tighten like a vice closing—continuous increasing pressure that gives the opponent time to recognize the danger and tap before injury occurs."
@@ -106,7 +106,7 @@ description: "How to finish the Ten Finger Guillotine from Front Headlock. Grip 
     },
     {
       "@type": "Question",
-      "name": "How should you immediately respond when your partner taps to the Ten Finger Guillotine?",
+      "name": "Ten Finger Guillotine, your partner taps: what do you do right away?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately release the interlocked finger grip while maintaining gentle head control to prevent whiplash. Lower the opponent's head gently, create space by stepping back or opening guard to remove all pressure, and check your partner's awareness. If the partner lost consciousness at any point, elevate their legs and monitor breathing. Never hold the choke even briefly after a tap—release must be instantaneous."
@@ -114,7 +114,7 @@ description: "How to finish the Ten Finger Guillotine from Front Headlock. Grip 
     },
     {
       "@type": "Question",
-      "name": "What muscle groups should generate the primary choking force, and why?",
+      "name": "Ten Finger Guillotine: what should mainly power your squeeze?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The latissimus dorsi muscles and shoulder structure should generate primary choking force through a shrug-and-pull motion, not the biceps and forearms. The lats are much larger muscles with greater endurance capacity, allowing sustained compression over 30+ seconds without fatigue. Bicep-driven squeezing fatigues within 10-15 seconds, causing grip failure. The correct motion is shrugging shoulders toward ears while pulling elbows down and back toward your hips."

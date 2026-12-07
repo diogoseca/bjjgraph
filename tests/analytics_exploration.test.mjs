@@ -11,7 +11,10 @@ const assert = new Proxy(nodeAssert, { get: (target, key) => typeof target[key] 
   ? (...args) => { assertions++; return target[key](...args); } : target[key] });
 after(() => { console.log(`asserted analytics_exploration: ${assertions} assertions (no optional dependencies or skips)`); nodeAssert.ok(assertions > 0); });
 const source = readFileSync(new URL("../neural/src/app.src.jsx", import.meta.url), "utf8");
-const readerSource = readFileSync(new URL("../neural/src/reader.src.js", import.meta.url), "utf8");
+// METER1 (v1.338.0): reader.src.js imports the meter module, which imports the deck-name helper. `new Function` takes no import,
+// so the three are inlined here in import order, their import lines removed (the bundle does the same joining).
+const readerSource = ["../neural/src/wire-keys.src.js", "../neural/src/meter.src.js", "../neural/src/reader.src.js"]
+  .map((p) => readFileSync(new URL(p, import.meta.url), "utf8").replace(/^import .*$/gm, "")).join("\n");
 const Component = new Function("DCLogic", "React", knowledgeSource + "\n" + source + "\nreturn Component;")(class {}, { createRef: () => ({ current: null }) });
 const { Reader, ROLES } = new Function(readerSource.replace(/^export /gm, "") + "\nreturn { Reader, ROLES };")();
 const exploration = events => events.filter(([name]) => /^neural_(node_opened|connection_followed|side_crossed)$/.test(name));
@@ -62,8 +65,13 @@ function input(a) {
   a._rulesetMask = () => a.nodes.map(n => a.rsAllows(n));
   a.closeDeckIfStudying = a.releaseCamera = noop;
   a.stageRollAt = noop; a._tapBackground = noop;
+  // ESC2 (v1.359.0): the fixture's page is a URL arrival (`location` above), a board held before its first move, where the
+  // map's presses explore. During a roll a press on a node leaves it instead, as on the bare map (the "roll" case below).
+  a.paused = true; a._played = false;
   a.attachInput();
-  return (type, x, y, extra = {}) => handlers[type]({ type, clientX: x, clientY: y, pointerId: 1, target: el, preventDefault: noop, ...extra });
+  // `timeStamp` as every real event carries one: the handler's `spent` compares it with `_pressAway`, and with neither set a
+  // synthetic press read as spent (undefined === undefined), so a press that should leave did nothing
+  return (type, x, y, extra = {}) => handlers[type]({ type, clientX: x, clientY: y, pointerId: 1, timeStamp: 0, target: el, preventDefault: noop, ...extra });
 }
 
 function linkEvent(path, overrides = {}) {
@@ -194,8 +202,11 @@ test("map partner redirect through the production reader wrapper does not duplic
 });
 
 test("pan, wheel, cancellation, background and disabled graph are not exploration", () => {
-  for (const gesture of ["pan", "wheel", "cancel", "background", "disabled"]) {
+  for (const gesture of ["pan", "wheel", "cancel", "background", "disabled", "roll"]) {
     const { a, events } = fixture(); const dispatch = input(a);
+    // ESC2: during a roll (the clock going, a move played) a press on a node is a press on the map: it leaves, one call
+    let left = 0;
+    if (gesture === "roll") { a.paused = false; a._played = true; a._tapBackground = () => { left++; }; }
     // v1.253.0 (U114 a): the map can no longer be hidden, so the film's theater is the graph's one off-switch (_graphInputOn).
     if (gesture === "disabled") a._filmTheater = true;
     if (gesture === "wheel") dispatch("wheel", 500, 400, { deltaY: -20 });
@@ -206,6 +217,7 @@ test("pan, wheel, cancellation, background and disabled graph are not exploratio
       dispatch(gesture === "cancel" ? "pointercancel" : "pointerup", gesture === "pan" ? 650 : x, 470);
     }
     assert.equal(exploration(events).length, 0, gesture);
+    if (gesture === "roll") assert.equal(left, 1, "the press on the partner orb during a roll left (`_tapBackground`), once");
   }
 });
 

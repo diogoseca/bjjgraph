@@ -64,7 +64,7 @@ description: "How to defend against Loop Choke from Mount in BJJ. Recognition, e
     },
     {
       "@type": "Question",
-      "name": "When should you tap to the loop choke rather than continue attempting to escape?",
+      "name": "Loop Choke, defending: at what point must you tap?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "You should tap immediately when you feel bilateral compression on both carotid arteries with the attacker's weight committed to the finish and both grips fully established in the diagonal configuration. Once the loop is locked with proper vectors and the attacker's chest weight is driving the pressure, unconsciousness can occur within 8-12 seconds. There is no safe escape window once the choke is fully applied with correct mechanics. Continuing to resist a properly locked blood choke risks loss of consciousness, which is far more dangerous than tapping and resetting. In training, always err on the side of tapping early."

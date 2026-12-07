@@ -46,6 +46,16 @@ description: "Master the Forward Drive Sweep from Dogfight in BJJ. High-percenta
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "BJJ Beginners Tutorial - Half Guard Dogfight Sweep",
+      "description": "Forward Drive Sweep from Dogfight film study: BJJ Beginners Tutorial - Half Guard Dogfight Sweep.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/4G7QrGbNkVA/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/4G7QrGbNkVA?start=137",
+      "url": "https://www.youtube.com/watch?v=4G7QrGbNkVA",
+      "duration": "PT198S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "DOG FIGHT BASICS (Plan B \u0026 Oldschool Sweep)",
       "description": "Forward Drive Sweep from Dogfight film study: DOG FIGHT BASICS (Plan B \u0026 Oldschool Sweep).",
       "thumbnailUrl": "https://i.ytimg.com/vi/fjDBmFzfhgI/hqdefault.jpg",
@@ -55,7 +65,7 @@ description: "Master the Forward Drive Sweep from Dogfight in BJJ. High-percenta
     },
     {
       "@type": "VideoObject",
-      "position": 2,
+      "position": 3,
       "name": "THIS will make SWEEPS in BJJ so EASY (DOG FIGHT)",
       "description": "Forward Drive Sweep from Dogfight film study: THIS will make SWEEPS in BJJ so EASY (DOG FIGHT).",
       "thumbnailUrl": "https://i.ytimg.com/vi/hotSXTK9oGI/hqdefault.jpg",
@@ -112,6 +122,14 @@ This sweep integrates seamlessly into the broader Dogfight attack chain. If the 
 
 <p class="section-subtitle">Watch Forward Drive Sweep from Dogfight in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=4G7QrGbNkVA&start=137)
+
+<p class="clip-credit"><strong>BJJ Beginners Tutorial - Half Guard Dogfight Sweep</strong> · 3:18 · <a href="https://www.youtube.com/watch?v=4G7QrGbNkVA&t=137s" rel="noopener">Watch on YouTube from 2:17</a></p>
+
+</div>
 
 <div class="film-clip">
 

@@ -46,6 +46,16 @@ description: "Master recovering knee shield from flattened half guard in BJJ. Co
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "Knee Shield \u0026 Defensive Traps - Flattened Half Defence (3 Options) - Week 1",
+      "description": "Recover Knee Shield from Flattened Half film study: Knee Shield \u0026 Defensive Traps - Flattened Half Defence (3 Options) - Week 1.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/1RU8d6a7BxQ/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/1RU8d6a7BxQ?start=356",
+      "url": "https://www.youtube.com/watch?v=1RU8d6a7BxQ",
+      "duration": "PT476S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "Half-Guard Knee Shield, Guard Recovery 1/19/21",
       "description": "Recover Knee Shield from Flattened Half film study: Half-Guard Knee Shield, Guard Recovery 1/19/21.",
       "thumbnailUrl": "https://i.ytimg.com/vi/hXAs2HsP9Cg/hqdefault.jpg",
@@ -102,6 +112,14 @@ The strategic importance of this transition cannot be overstated. Without the ab
 
 <p class="section-subtitle">Watch Recover Knee Shield from Flattened Half in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=1RU8d6a7BxQ&start=356)
+
+<p class="clip-credit"><strong>Knee Shield &amp; Defensive Traps - Flattened Half Defence (3 Options) - Week 1</strong> · 7:56 · <a href="https://www.youtube.com/watch?v=1RU8d6a7BxQ&t=356s" rel="noopener">Watch on YouTube from 5:56</a></p>
+
+</div>
 
 <div class="film-clip">
 

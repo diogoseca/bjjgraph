@@ -88,7 +88,7 @@ description: "How to execute Stack Pass in BJJ. Complete attacking guide with se
     },
     {
       "@type": "Question",
-      "name": "How should you adjust your passing direction based on the opponent's defensive reactions?",
+      "name": "Stack Pass, they turn their knees: which way do you pass?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Always pass opposite to the direction the opponent turns their knees. If they turn their knees to their right (your left), you should pass to your right (their left). This uses their defensive momentum against them, as their turning action carries their legs away from your passing path rather than into it. Attempting to pass in the same direction they are turning forces you to fight against their momentum, making the pass significantly harder and lower percentage."
@@ -96,7 +96,7 @@ description: "How to execute Stack Pass in BJJ. Complete attacking guide with se
     },
     {
       "@type": "Question",
-      "name": "They pull your head down by the collar as you start the stack: how do you respond?",
+      "name": "Stack Pass start, they pull your head by the collar: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "First, do not continue driving forward with a compromised head position, as this feeds directly into a guillotine. Strip the collar grip immediately using a two-on-one grip break by grabbing their wrist with both hands and pushing toward their thumb while rotating away. Once freed, re-establish your passing grips and tuck your chin to the side before resuming forward pressure. If the grip is too deep, posture up fully to break their pulling angle before stripping, then re-initiate the stack with proper head placement on the passing side."
@@ -195,7 +195,7 @@ description: "How to execute Stack Pass in BJJ. Complete attacking guide with se
       "name": "24AUG Closed Guard Break to Stack Pass",
       "description": "Stack Pass (Attacker) film study: 24AUG Closed Guard Break to Stack Pass.",
       "thumbnailUrl": "https://i.ytimg.com/vi/ZhB5ipMXXPQ/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/ZhB5ipMXXPQ",
+      "embedUrl": "https://www.youtube.com/embed/ZhB5ipMXXPQ?start=57",
       "url": "https://www.youtube.com/watch?v=ZhB5ipMXXPQ",
       "duration": "PT363S"
     }
@@ -225,9 +225,9 @@ The Stack Pass is a fundamental pressure passing technique that uses vertical pr
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=ZhB5ipMXXPQ)
+![](https://www.youtube.com/watch?v=ZhB5ipMXXPQ&start=57)
 
-<p class="clip-credit"><strong>24AUG Closed Guard Break to Stack Pass</strong> · 6:03 · <a href="https://www.youtube.com/watch?v=ZhB5ipMXXPQ" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>24AUG Closed Guard Break to Stack Pass</strong> · 6:03 · <a href="https://www.youtube.com/watch?v=ZhB5ipMXXPQ&t=57s" rel="noopener">Watch on YouTube from 0:57</a></p>
 
 </div>
 

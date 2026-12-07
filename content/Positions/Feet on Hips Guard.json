@@ -1075,7 +1075,7 @@
   },
   "flashcards_position": [
     {
-      "question": "What configuration defines feet on hips guard and distinguishes it from other open guards?",
+      "question": "Feet on Hips Guard: what setup sets it apart from other open guards?",
       "answer": "Feet on hips guard is defined by the bottom player planting both feet on the opponent's hip bones (the anterior superior iliac spine landmarks) while the opponent stays elevated in combat base or standing. The extended legs act as bilateral pushing frames that hold the two players a fixed distance apart, preventing chest-to-chest contact and denying the passer a chance to settle weight. Unlike grip-dependent guards, its primary control comes from skeletal leg structure against bone rather than from hand grips. This makes it a distance-management guard rather than an entanglement or connection-based guard, keeping the engagement at leg-extension range for both players.",
       "answer_line": "Feet on hips, legs as frames",
       "distractors": {
@@ -1086,10 +1086,11 @@
         "trap": [
           "Feet planted on their chest"
         ]
-      }
+      },
+      "id": "2e719901"
     },
     {
-      "question": "Why are the hip bones the specific contact point rather than the thighs or stomach?",
+      "question": "Feet on Hips Guard: what makes hips better than thighs or stomach?",
       "answer": "The anterior superior iliac spine offers a bony landmark that transmits pushing force skeleton-to-skeleton, so the frame holds with minimal muscular effort from the bottom player. Feet on the thighs slide and give the passer freedom to step through, while feet on the stomach can be deflected and offer no structural stop against forward pressure. Contacting the hips also directly governs the passer's ability to advance their hips, which is the unit that must arrive to complete any pass. Because it is the exact joint the passer needs to move forward, controlling it makes the frame both efficient to hold and difficult to circumvent.",
       "answer_line": "Bone-on-bone blocks hip advance",
       "distractors": {
@@ -1100,7 +1101,8 @@
         "trap": [
           "Feet on chest stop passes best"
         ]
-      }
+      },
+      "id": "9a9de169"
     },
     {
       "question": "How is the distance between the two players established and governed in this position?",

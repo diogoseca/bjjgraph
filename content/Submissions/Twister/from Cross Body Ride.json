@@ -362,7 +362,7 @@
         }
       },
       {
-        "question": "How should you immediately respond when your partner taps to the Twister?",
+        "question": "Twister, your partner taps: in what order do you release?",
         "answer": "Immediately release all head and neck control first, then release upper body grips to allow the opponent to turn face-up naturally. Next, slowly unwind the leg entanglement without pulling or twisting. Apply zero force during the entire release sequence and let the opponent move at their own pace. Verbally check with your partner after release to confirm they are uninjured and okay to continue training.",
         "safety_critical": true,
         "answer_line": "Release head, then unwind legs",
@@ -374,10 +374,11 @@
           "trap": [
             "Pull through to full extension"
           ]
-        }
+        },
+        "id": "14629636"
       },
       {
-        "question": "Your opponent starts turning into you to reduce spinal rotation — how do you respond?",
+        "question": "Twister, they turn into you to ease the twist: how do you respond?",
         "answer": "Increase pressure through your leg entanglement to resist their hip rotation and maintain the spinal torque angle. If they successfully reduce some rotation, recognize that their neck becomes more exposed as they turn toward you, opening opportunities for guillotine variations or front headlock transitions. The key is to exploit what the defensive reaction gives you rather than fighting exclusively to maintain the original Twister angle.",
         "safety_critical": false,
         "answer_line": "Add leg pressure, attack neck",
@@ -389,7 +390,8 @@
           "trap": [
             "Release legs to reset angle"
           ]
-        }
+        },
+        "id": "0310a4f8"
       },
       {
         "question": "What grip configuration provides the strongest finishing mechanics for the Twister?",
@@ -422,7 +424,7 @@
         }
       },
       {
-        "question": "What are the key indicators that the Twister is fully locked and the opponent should tap?",
+        "question": "Twister: what signs show it is fully locked and they should tap?",
         "answer": "The submission is fully locked when the chin strap grip is connected behind the head with the forearm deeply seated under the chin, the leg entanglement prevents any hip rotation, and initial rotational pressure produces visible spinal torque with the opponent unable to reduce the angle. Additional indicators include the opponent's breathing becoming visibly labored, their defensive hand fighting becoming weaker, and their body being unable to create any positional adjustment. At this point, continued pressure will produce a tap or potential injury.",
         "safety_critical": true,
         "answer_line": "No hip rotation, labored breath",
@@ -434,7 +436,8 @@
           "trap": [
             "Wait for an audible pop"
           ]
-        }
+        },
+        "id": "a5e13d19"
       },
       {
         "question": "How does the cross body ride specifically help the twister entry versus other starting positions?",
@@ -617,7 +620,7 @@
         }
       },
       {
-        "question": "Why is addressing the leg entanglement more important than purely defending the chin strap?",
+        "question": "Twister on you: what matters more than defending the chin strap?",
         "answer": "The leg entanglement creates the rotational foundation that makes the Twister mechanically possible. Even if you successfully defend the chin strap temporarily, the opponent can reset and reattempt as many times as needed while maintaining leg control. Freeing the trapped leg eliminates the spinal rotation entirely, making the Twister mechanically impossible regardless of upper body positioning. Leg extraction provides a permanent solution while chin defense is only a temporary delay.",
         "safety_critical": false,
         "answer_line": "Freeing the leg stops it for good",
@@ -629,7 +632,8 @@
           "trap": [
             "Ignore legs, focus chin only"
           ]
-        }
+        },
+        "id": "0bdc6619"
       },
       {
         "question": "What makes explosive bridging dangerous when caught in deep Twister rotation from Cross Body Ride?",
@@ -671,12 +675,14 @@
     ],
     "clips": [
       {
-        "id": "Va1YNgx2E6M",
-        "title": "Escape and counter the Twister!",
-        "channel": "Matrix Jiu Jitsu",
-        "duration": 165,
+        "id": "oNCcwLYDM_g",
+        "title": "Twister defense and escape breakdown",
+        "channel": "m mill",
+        "duration": 201,
         "vertical": false,
-        "front": true
+        "start": 72,
+        "front": true,
+        "verified": "2026-12-01"
       }
     ],
     "escape_clips": [

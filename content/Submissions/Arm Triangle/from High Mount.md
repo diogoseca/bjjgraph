@@ -46,12 +46,12 @@ description: "Master the arm triangle choke from high mount in BJJ. Step-by-step
     {
       "@type": "VideoObject",
       "position": 1,
-      "name": "The Mounted Arm Triangle",
-      "description": "Arm Triangle from High Mount film study: The Mounted Arm Triangle.",
-      "thumbnailUrl": "https://i.ytimg.com/vi/tc-XXMg7v48/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/tc-XXMg7v48",
-      "url": "https://www.youtube.com/watch?v=tc-XXMg7v48",
-      "duration": "PT145S"
+      "name": "Mounted Arm Triangle: The Highest Percentage Finish",
+      "description": "Arm Triangle from High Mount film study: Mounted Arm Triangle: The Highest Percentage Finish.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/A1yTocyGrxw/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/A1yTocyGrxw?start=6",
+      "url": "https://www.youtube.com/watch?v=A1yTocyGrxw",
+      "duration": "PT517S"
     },
     {
       "@type": "VideoObject",
@@ -131,9 +131,9 @@ Strategically, the arm triangle from high mount integrates seamlessly into syste
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=tc-XXMg7v48)
+![](https://www.youtube.com/watch?v=A1yTocyGrxw&start=6)
 
-<p class="clip-credit"><strong>The Mounted Arm Triangle</strong> · 2:25 · <a href="https://www.youtube.com/watch?v=tc-XXMg7v48" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Mounted Arm Triangle: The Highest Percentage Finish</strong> · 8:37 · <a href="https://www.youtube.com/watch?v=A1yTocyGrxw&t=6s" rel="noopener">Watch on YouTube from 0:06</a></p>
 
 </div>
 

@@ -410,12 +410,21 @@
     "safety_considerations": "The arm drag escape from front headlock is generally low-risk compared to other front headlock escapes, but practitioners should be aware of several safety concerns. The primary risk is exposing your neck during the transition—if the arm drag fails halfway through, your head may be in a compromised position vulnerable to guillotine or anaconda attacks. Always maintain a tight chin tuck throughout the entire escape. During drilling, communicate with your partner about the speed of the drag to prevent wrist or shoulder strain from sudden jerking movements. Avoid forcing the technique against a fully locked guillotine grip, as this can tighten the choke dangerously. If you feel any choking pressure increase during the escape attempt, immediately abandon the arm drag and prioritize neck defense. Partners applying front headlock during drilling should avoid cranking the neck and should release immediately when tapped.",
     "clips": [
       {
+        "id": "VBeLYRHEhVM",
+        "title": "Arm Drag from the Front Headlock",
+        "channel": "Team Hammer",
+        "duration": 356,
+        "vertical": false,
+        "start": 75,
+        "front": true,
+        "verified": "2026-12-01"
+      },
+      {
         "id": "muHh8bDzdSw",
         "title": "FRONT HEADLOCK: ARM DRAG | TECHNIQUE",
         "channel": "FCA Wrestling",
         "duration": 76,
-        "vertical": false,
-        "front": true
+        "vertical": false
       }
     ]
   },
@@ -596,13 +605,22 @@
     ],
     "clips": [
       {
+        "id": "guHPx-OKi0M",
+        "title": "Preventing the sucker drag during the anaconda",
+        "channel": "Drew Darce",
+        "duration": 158,
+        "vertical": false,
+        "start": 22,
+        "front": true,
+        "verified": "2026-11-30"
+      },
+      {
         "id": "Qnxy36vyAms",
         "title": "ARM-DRAG FROM FRONT HEADLOCK and COUNTER",
         "channel": "LI MMA",
         "duration": 117,
         "vertical": false,
         "start": 80,
-        "front": true,
         "verified": "2026-11-04"
       }
     ]

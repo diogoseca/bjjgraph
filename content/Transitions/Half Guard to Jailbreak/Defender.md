@@ -50,7 +50,7 @@ description: "How to defend against the Jailbreak entry from top half guard. Rec
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why can your own forward pressure work against you when defending the Jailbreak entry?",
+      "name": "Jailbreak defense: how do you pressure without feeding their turn?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The Jailbreak entry converts your forward weight into the bottom player's rotational momentum. If you over-commit your weight forward over a narrow base, you hand them exactly the energy they need to corkscrew under you and load the inversion. The defensive correction is to pressure with a wide, heavy base and your hips down so your weight is hard to redirect rather than charging forward where it feeds their turn."
@@ -58,7 +58,7 @@ description: "How to defend against the Jailbreak entry from top half guard. Rec
     },
     {
       "@type": "Question",
-      "name": "What is the single most effective way to prevent the Jailbreak entry before it starts?",
+      "name": "Jailbreak defense: what best stops the entry before it starts?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Win the underhook battle early. The bottom player needs the same-side underhook with their elbow glued to their hip to turn in safely. If you strip it, limp-arm it, or pin the underhooking arm before they connect, their turn-in exposes their own back instead of escaping, and you can flatten and pass to side control. Neglecting the underhook fight until it is seated is what gives them the entry."
@@ -66,7 +66,7 @@ description: "How to defend against the Jailbreak entry from top half guard. Rec
     },
     {
       "@type": "Question",
-      "name": "They have already begun the inversion and you cannot strip the underhook - what do you do?",
+      "name": "Jailbreak, mid-inversion and you can't strip the underhook: what now?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Widen your base and switch your hips to absorb the rolling momentum rather than chasing the roll blindly. A wide base stalls the inversion and forces them back to a flat half guard. Only follow the turn if you are actively hunting their exposed back; an undisciplined chase while they keep the underhook can let them take your back instead."

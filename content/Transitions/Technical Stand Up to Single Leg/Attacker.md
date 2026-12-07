@@ -74,7 +74,7 @@ description: "How to execute Technical Stand Up to Single Leg in BJJ. Attacking 
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why must your head be positioned on the outside of the opponent's body during the single leg entry?",
+      "name": "Single Leg entry: why keep your head outside their body?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Outside head position prevents guillotine, darce, and front headlock submissions by keeping your neck away from their near arm. When your head is inside, your neck is immediately accessible and opponent can wrap your head to create choking threats. Outside position also allows you to drive through their hips more effectively using your shoulder as a wedge against their thigh, and it makes crossface pressure against you mechanically difficult."
@@ -82,7 +82,7 @@ description: "How to execute Technical Stand Up to Single Leg in BJJ. Attacking 
     },
     {
       "@type": "Question",
-      "name": "What is the optimal timing window for transitioning from technical standup to single leg entry?",
+      "name": "Technical Stand Up to Single Leg: when is the best time to enter?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The optimal window is the moment the opponent steps forward to re-engage after you have established a standing position. This forward step loads their weight onto the lead leg, reducing their ability to sprawl or circle away. If you attack too early while still rising, you lack the base and explosiveness for proper penetration. If you wait too long, the opponent establishes their own grips, stance, and defensive posture, making the entry significantly harder to execute."
@@ -90,7 +90,7 @@ description: "How to execute Technical Stand Up to Single Leg in BJJ. Attacking 
     },
     {
       "@type": "Question",
-      "name": "They sprawl hard and your single leg stalls. What are your immediate chain options?",
+      "name": "Single Leg, they sprawl hard and you stall: what do you do next?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Chain immediately rather than stalling in a sprawled position. Primary options: switch to ankle pick by releasing upper grip and securing the ankle while driving shoulder into their knee; thread your legs into Single Leg X-Guard by dropping hips underneath their sprawled leg; convert to double leg if second leg is accessible; or pull butterfly guard to reset with offensive initiative. The key is maintaining forward pressure and attacking initiative rather than allowing them to consolidate the sprawl into a front headlock."
@@ -98,7 +98,7 @@ description: "How to execute Technical Stand Up to Single Leg in BJJ. Attacking 
     },
     {
       "@type": "Question",
-      "name": "Which structural elements keep the technical standup safe against the top player's forward drive?",
+      "name": "Technical Stand Up: what keeps you safe from their forward drive?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "A locked-elbow posted hand, a vertical-shin lead leg, and an active frame redirect forward pressure into the ground through your skeleton. The posted hand's locked elbow creates a structural brace that absorbs the drive through skeletal alignment rather than muscular effort, while the extended lead leg with vertical shin provides a stable base for driving upward. The non-posted hand actively frames against the opponent's torso or head to create separation distance. Keeping the back straight and head up maintains spinal integrity, so the combined structure can absorb the opponent's pressure without collapsing."
@@ -106,7 +106,7 @@ description: "How to execute Technical Stand Up to Single Leg in BJJ. Attacking 
     },
     {
       "@type": "Question",
-      "name": "Why is gripping behind the knee more effective than gripping above the knee in the single leg?",
+      "name": "Single Leg: why grip behind the knee rather than above it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Gripping behind the knee controls the joint directly and shortens the lever arm, so the opponent cannot easily hop, post, or kick the leg free. The knee has restricted range of motion when compressed from behind, making extraction difficult, and the shorter lever makes it easier for you to lift and manipulate the leg. Pinching your elbows together with a behind-the-knee grip creates a tight cradle that is extremely difficult to break compared to a loose grip above the knee."
@@ -114,7 +114,7 @@ description: "How to execute Technical Stand Up to Single Leg in BJJ. Attacking 
     },
     {
       "@type": "Question",
-      "name": "When should you abandon the technical standup and use a position-specific escape instead?",
+      "name": "Technical Stand Up: when do you switch to a position-specific escape?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Abandon standing when the opponent has back hooks and harness control, crossface repeatedly breaks your post, or a locked choke demands immediate defense. Also abandon when your base has been compromised to the point where standing exposes you to a worse position. In these cases, focus on position-specific escapes first: hand fighting and hook removal from back control, elbow escape from mount, or shrimping from side control."

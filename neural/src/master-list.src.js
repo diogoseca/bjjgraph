@@ -17,7 +17,7 @@
 
 import { ngGameplanReviewed } from "./gameplan-debt.src.js";
 import { ngPracticeItems } from "./practice-queue.src.js";
-import { ngClozeLeft, ngClozePaint } from "./master-cloze.src.js";
+import { ngClozeLeft, ngClozePaint, ngClozeNextStop } from "./master-cloze.src.js";
 
 const NG_MASTER_MARKS = 8;   // marks drawn at most; the number says the rest (U199 a: the number, never a total)
 
@@ -273,5 +273,172 @@ export function ngMasterPaint(app, s) {
   ngClozePaint(app, s);
   const first = (s.first = (v && v.rows.find((r) => r.due || r.fresh)) || null), more = !!s.plan && s.plan.order === "worth";
   const w = ngMasterStart({ done: t.done, goal: t.goal, first, newPlayer: !!v && !v.been, ready: !!v && !!s.plan, more });
+  // CARD FIRST (PUX1; the owner, 1 Dec 2026: "should instead show the first card open ready to be solved"): the page opens on
+  // the card its button would open (`_masterStart`: the plan's first place with something left to ask, its cloze first), ONCE
+  // per session (`s.auto`), after the paint that found it and after any press in flight (`_paneOwed`, `_afterPress`'s first
+  // rule), so a press that landed first wins. Not `_afterPress` whole: its second rule waits for the pointer to leave the
+  // drawer's list, and the pointer that pressed "Master the game" is still on it, so the card would wait for a mouse move.
+  // Not when the player came for the list: a corridor door or a press on "Belt lessons" (the shelf unfolded, `s.beltsOpen`),
+  // "Session details & queue" opened before the plan landed (FOLD1's player, practice-order.spec.ts), ≡ (the session's open
+  // already spent), the day's goal met (its "Today's 20 are done" and "Keep practising" are the page then), nothing to ask
+  // (the empty states are the list's words). Beat `master_card_first`, so the open is never silent (§6.6).
+  // `s.auto`: 1 queued here, 2 SPENT by the list asked for again (≡, the one way back to it) or a door (`openMasterAt`). The queued open
+  // asks again when it runs, since a press or a door can come between (PUX1-R1, the reader of PR #494, findings 1 and 4: it
+  // was asked once, at the paint, and a door's own place, or a list the player had come back to, got today's first card).
+  const folds = () => s.support && s.support.firstChild && s.support.firstChild.open;
+  if (s.list && !s.auto && !s.beltsOpen && !folds() && v && s.plan && first && !w.met) {
+    s.auto = 1;
+    const go = () => { if (s.auto === 1 && app._session === s && s.list && !s.beltsOpen && !folds() && app._sessionInline()) { app._masterStart(s); app.fx("master_card_first", { seat: first.seat || "" }); } };
+    Promise.resolve().then(() => { if (app._panePress) (app._paneOwed || (app._paneOwed = [])).push(go); else go(); });
+  }
   return { w, open: !!first || !!w.keep || (!v && s.keys.length > 0) };
+}
+
+// ── THE LOOK, IN ONE PLACE (PUX1): every visual value the card-first page sets, so the design the lab settles drops in here
+// (the lab writes what is settled to the orchestrator's scratch/practice-ux/lab-settled.md). Written once as CSS
+// (`ngMasterLookCSS`), deferred with the rest of this bundle. The belt line's figures answer the owner's 1 Dec words about it
+// ("more discrete… less contrasting text or more transparent, and left and right margins or padding smaller than the next or
+// previous elements which fits strange"): measured on dev v1.338.0 at 390x631 its box ran 57 to 314 px while the count line
+// and the card under it run 16 to 326 (at 1440x900: 57 to 331 against 16 to 343), the drawer row's own inset (helmet.html
+// `.ng-dr-rank`, 41 px left for that row's icon, 12 right) carried into a page that has no icon.
+export const NG_PRACTICE_LOOK = {
+  // the drill head, "White belt · 0 stripes · Gi": its padding (the content's 16 px sides), size and colour
+  head: { pad: "10px 16px 2px", size: 11, color: "rgba(154,162,189,.7)" },
+  // the belt row: its side inset from the content edges (both: today 41 left, 12 right), the room under it, the bar and
+  // number's opacity, the number, the line(s) and their bold figures
+  belt: { x: 0, below: 12, barAlpha: 0.75, numSize: 12, numColor: "#aab2c8", lineSize: 11.5, lineColor: "rgba(154,162,189,.8)", bold: "#c0c7da", boldWeight: 650 },
+  // the next ask under the open one: how much of it shows (its top edge, a thumb's height), the room above it, its opacity
+  peek: { h: 44, gap: 10, alpha: 0.7 },
+  // with a card open: `placeRow` the open place's own row drawn above its card; `slim` the count line ("Reviewed 2/20 ·
+  // Daily goal: 2 of 20 today") kept. The lab's patch #40 has the row and drops the line, because its foot slab carries
+  // the count; that slab is not built, so the count stays here (numbers up front) until it is
+  open: { placeRow: false, slim: true },
+};
+// (the values above are the lab's patch #39 for the belt line, "LIVE, awaiting his look" on 1 Dec 11:16, lab-settled.md)
+export const ngMasterLookCSS = (L) => {
+  const H = L.head, B = L.belt, P = L.peek, O = L.open, T = "[data-master-top] ";
+  return ".ng-drill[data-practice-page]>.ng-pane-drillhead{padding:" + H.pad + "!important}.ng-drill[data-practice-page]>.ng-pane-drillhead small{font-size:" + H.size + "px;color:" + H.color + "}" +
+    T + ".ng-dr-rank{margin:0 " + B.x + "px " + B.below + "px}" + T + ".ng-dr-rank-top{opacity:" + B.barAlpha + "}" + T + ".ng-belt-num{font-size:" + B.numSize + "px;color:" + B.numColor + "}" +
+    T + ".ng-dr-rank-line{font-size:" + B.lineSize + "px;color:" + B.lineColor + "}" + T + ".ng-dr-rank-line b{color:" + B.bold + ";font-weight:" + B.boldWeight + "}" +
+    // a card open: the belt line, the count, the card and its peek, the navigation; the list waits behind ≡
+    "[data-master-card]>[data-master-rows]>:not([data-master-ask])" + (O.placeRow ? ":not([data-on])" : "") + ",[data-master-card]>[data-master-note],[data-master-card]>[data-plan-more],[data-master-card=ask]>[data-master-belts],[data-master-card=ask]>[data-master-shelf],[data-master-card]>[data-master-details]" + (O.slim ? "" : ",[data-master-card]>[data-master-slim]") + "{display:none!important}" +
+    ".ng-mpeek{display:block;width:100%;height:" + P.h + "px;margin:" + P.gap + "px 0 0;padding:9px 14px 0;overflow:hidden;border:1px solid rgba(150,170,210,.2);border-bottom:0;border-radius:12px 12px 0 0;" +
+    "background:linear-gradient(180deg,rgba(40,48,78,.6),rgba(17,21,34,0));color:#c2cce0;font:inherit;font-size:12.5px;font-weight:600;text-align:left;opacity:" + P.alpha + ";cursor:pointer;white-space:nowrap;text-overflow:ellipsis}" +
+    ".ng-mpeek i{font-style:normal;font-size:9.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#7e8aa3;margin-right:6px}.ng-mpeek em{font-style:normal;font-size:9px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#8fb0ff;margin-left:3px}.ng-mpeek small{font-size:10.5px;color:#7e8aa3;margin-left:6px}" +
+    // (an open cloze hides every other child of the ask, master-cloze.src.js `NG_CLOZE_CSS`: its peek is the exception)
+    "[data-master-ask][data-cz]>[data-master-peek]:not([hidden]){display:block!important}[data-master-card] .ng-mslim{border-bottom:0}";
+};
+
+// what › opens next, named for the peek: the open deck's next card, else the next stop (a place's cloze or a deck, the cloze's
+// own order when moves are asked, else the session's next deck), else nothing (no peek)
+function ngNextAsk(app, s) {
+  const m = s.czOpen == null && app._focusedMini && app._focusedMini(), at = m && m.at && m.at(), k0 = s.keys[s.idx || 0];
+  if (at && at[0] < at[1] - 1) return { key: k0, sub: "card " + (at[0] + 2) + " of " + at[1] };
+  const st = app._asksMoves && app._asksMoves() ? ngClozeNextStop(app, s) : (s.idx || 0) + 1 < s.keys.length ? { i: (s.idx || 0) + 1 } : null;
+  if (!st) return null;
+  if (st.cz != null || st.own != null) return { seat: st.cz != null ? st.cz : st.own, sub: st.cz != null ? "its moves" : "due" };
+  const k = s.keys[st.i], r = k && s.plan && s.plan.due.concat(s.plan.fresh).find((x) => x.key === k);
+  return k ? { key: k, sub: r ? (r.owed && r.owed.length) || r.kind === "due" ? "due" : "new" : "" } : null;
+}
+// "MORE NEW CARDS" (the player's own press for new cards past the plan, ANKI1-R1) lives on the list while cards are asked, so
+// under the open card only the next one peeks; with the session done it stands under the end card again, where P1-C put it
+// ("finishing … puts the end card and Keep practising on screen", practice-page.spec.ts), and on the list whenever the list
+// is shown (≡ after the end: the end card is hidden with the card view, and the press must not go with it)
+function ngMorePlace(s, page) {
+  if (!s.more || !page || !s.end) return;
+  // (brought into view as it lands: at 390x631 the belt line on top, PUX1, left it just under the fold, under the end card)
+  if (!s.list && s.completion && s.completion.querySelector("[data-session-complete]")) { if (s.more.parentNode !== s.end) { s.end.appendChild(s.more); s.more.scrollIntoView({ block: "nearest" }); } }
+  else if (s.more.parentNode !== page) s.note.after(s.more);
+}
+/**
+ * THE CARD STATE AND THE PEEK (PUX1), from `_masterDock`, which runs after every draw of the open ask and every mode change:
+ * the page wears `data-master-card` while a card is open (the CSS above hides the list behind ≡), "More new cards" lives with
+ * the list while cards are asked (`ngMorePlace`), the planner seat's plan row has its place under the belt line (`data-master-plan`, empty until that row lands),
+ * and under the open ask ONLY THE NEXT one peeks: where it is and that it is next, a press is ›. Written only when changed
+ * (a rewrite under a pointer swallows the press, FGD13's class).
+ */
+export function ngMasterCard(app, s) {
+  const page = s.top && s.top.parentNode;
+  if (!page || !s.rows) return;
+  if (!document.getElementById("ng-master-look")) { const st = document.createElement("style"); st.id = "ng-master-look"; st.textContent = ngMasterLookCSS(NG_PRACTICE_LOOK); document.head.appendChild(st); }
+  // A LESSON FROM THE SHELF KEEPS ITS LADDER (dev's own rule, challenge-curriculum.spec.ts: "its deck opens in the session, the
+  // ladder staying put"): a card the player opened from Belt lessons (its row's `source` "lesson", or a curriculum lesson
+  // the plan does not hold) shows with the shelf still under it ("shelf"); today's own asks show the card alone ("ask")
+  const k = s.keys[s.idx || 0], r = k != null && s.plan ? s.plan.due.concat(s.plan.fresh).find((x) => x.key === k) : null;
+  const shelf = !s.list && s.czOpen == null && (r ? r.source === "lesson" : !!(app._lessonIndex && app._lessonIndex[k]));
+  if (s.list) page.removeAttribute("data-master-card"); else if (page.getAttribute("data-master-card") !== (shelf ? "shelf" : "ask")) page.setAttribute("data-master-card", shelf ? "shelf" : "ask");
+  // THE BELT LINE BESIDE AN OPEN CARD READS AFTER EACH ANSWER. It was hidden while a card was open, so the number was read on the
+  // drawer's open and on ≡ only (`_askBeltRow`, BELTROW); on screen now, it is read again when the knowledge moved (a card's
+  // answer, a cloze's Done or Undo: the revisions `rating()` keys its cache on, so a read with nothing moved costs nothing)
+  const rev = (app._knowledgeRevision || 0) + "/" + (app._movesRev || 0);
+  if (!s.list && s.beltRev !== rev) { s.beltRev = rev; app._askBeltRow(); }
+  if (s.support) s.support.setAttribute("data-master-details", "1");
+  ngMorePlace(s, page);
+  // the end card lands after this paint (`_paintGameplanProgress`), so its slot is watched: "More new cards" goes under it then
+  if (s.completion && s.completion._ngMore !== s) { s.completion._ngMore = s; new MutationObserver(() => ngMorePlace(s, s.top && s.top.parentNode)).observe(s.completion, { childList: true }); }
+  if (!s.top.querySelector("[data-master-plan]")) { const d = document.createElement("div"); d.setAttribute("data-master-plan", "1"); s.top.appendChild(d); }
+  let p = s.peek;
+  if (!p) {
+    p = s.peek = document.createElement("button"); p.type = "button"; p.className = "ng-mpeek"; p.setAttribute("data-master-peek", "1");
+    p.onclick = () => app._session === s && !s.list && app._masterStep(s, 1);
+  }
+  const nx = !s.list && ngNextAsk(app, s), seat = nx && (nx.seat != null ? nx.seat : app._masterSeatOf(s, nx.key));
+  const at = nx && (seat ? ngMasterResolveIn(app, seat) : null), name = at ? at.name : nx ? (nx.key || "").split("|")[0] || "Other cards" : "";
+  p.hidden = !nx;
+  if (nx && p.previousSibling !== s.rows) s.rows.after(p);
+  const e = (x) => app.escHTML(x), h = nx ? "<i>Next</i>" + e(name) + (at && at.side ? "<em>" + e(at.side) + "</em>" : "") + (nx.sub ? "<small>" + e(nx.sub) + "</small>" : "") : "";
+  if (p._ngHtml !== h) { p._ngHtml = h; p.innerHTML = h; p.setAttribute("aria-label", nx ? "Next: " + name + (at && at.side ? ", " + at.side.toLowerCase() : "") : ""); }
+}
+
+// ── THE SETTLED HOVER (PUX1; the owner, 1 Dec 2026: hovering a node is the same as navigating to it, "just not with the
+// article"). Once a frame while the game is held (`_tick`), the eager core asks here; a hover that settles is the app's one
+// look (`_lookAt(i, 2)`: select's framing, the name, the light). Its rules, all here:
+//   - it SETTLES after the pointer has rested `settle` s on one orb (the pointer's last move, `_hover.t`), a MOUSE only (touch
+//     has no hover: a tap stays select), never over a running roll (the caller asks only while `paused`), never in a film;
+//   - the orb you stand on, or the one already in focus, is not flown to again;
+//   - after a hover's flight, hover is DEAF until the pointer has moved `deaf` px: the flight slides another orb under a still
+//     pointer, and flying to it would be the jump the owner named;
+//   - the pointer OFF THE MAP (on the drawer, off the window) for `leave` s lets the hover's look go and the camera STAYS where
+//     it is, except that while a Practice card is asked the look goes back to that card's node, so the map still shows what
+//     is being asked. Over the map's empty space it stays: `_hover` is null there too, which is why the map is asked of the
+//     pointer's own target (the first cut read `_hover` and flew back after every flight that left no orb under the pointer);
+//   - a pan, a pinch, the wheel or a press ends it as they end every hold (`releaseCamera`), and so does the game resuming;
+//   - never while a cloze is open: the cloze holds the map on its place (PUX1-R1, the reader of PR #494);
+//   - under reduced motion the look is put there at once, as the app's other camera moves are (`_lookAt`).
+// Beat `hover_look` at each flight, so each is counted (§6.6).
+//   - ONLY WHILE THE DRAWER IS OPEN (`drawerOnly`; PUX1-R2, the orchestrator's call on the reader's R2-1, until the owner settles
+//     hover in the lab: the open question is in scratch/practice-ux/lab-settled.md). On a page arrival the board is held with
+//     the article and its question up, and a mouse resting 0.4 s on another node flew the camera off the page's own position
+//     (Mount under the article's index) and dimmed the map until the pointer left. `false` widens it to any held game (the
+//     owner's "hovering = navigating"). The drawer shut also ends a hover's look already up.
+export const NG_HOVER = { settle: 0.4, deaf: 24, leave: 0.7, drawerOnly: true };
+// the pointer, as this module reads it: where, whether a mouse, and what it is over. ADDED ONCE, AS THIS BUNDLE LOADS, as the
+// cloze's own pointer reads are (master-cloze.src.js): never per app and never later than the load, so an app's remount
+// finds the same listeners in the same places (LEAK1, page-listeners.spec.ts: the first cut added them lazily, on the first
+// held frame, and the places at the end were not the places at the start). Nothing of an app is kept: "on the map" is a
+// boolean (the map is the page's one canvas), never the element, which would hold a dead app through its subtree.
+const ngPtr = { x: 0, y: 0, m: false, map: false };
+if (typeof window !== "undefined" && window.addEventListener) {
+  window.addEventListener("pointermove", (e) => { ngPtr.x = e.clientX; ngPtr.y = e.clientY; ngPtr.m = e.pointerType === "mouse"; ngPtr.map = !!e.target && e.target.nodeName === "CANVAS"; }, { capture: true, passive: true });
+  window.addEventListener("pointerout", (e) => { if (!e.relatedTarget) ngPtr.map = false; }, { capture: true, passive: true });   // off the window
+}
+export function ngHoverLook(app) {
+  const h = app._hover, sh = app._shown, now = app.now || 0;
+  if (NG_HOVER.drawerOnly && !app.deckShown) { if (sh && sh.by === 2) app._shown = null; return; }
+  if (ngPtr.map) app._hoverOff = null; else if (app._hoverOff == null) app._hoverOff = now;
+  if (sh && sh.by === 2 && app._hoverOff != null && now - app._hoverOff >= NG_HOVER.leave) {
+    app._shown = null;
+    const s = app._session;
+    if (s && s.practice && !s.list && s.czOpen == null && app._sessionInline()) app._cardLook(s.keys[s.idx || 0]);   // (a cloze shows its place its own way)
+    return;
+  }
+  if (app._czAt()) return;   // an open cloze holds the map (PUX1-R1, the reader of PR #494, finding 2)
+  const d = app._hoverDeaf;
+  if (d && Math.hypot(ngPtr.x - d.x, ngPtr.y - d.y) >= NG_HOVER.deaf) app._hoverDeaf = null;
+  if (!h || !(h.idx >= 0) || !ngPtr.m || app._replay || app._hoverDeaf || now - (h.t || 0) < NG_HOVER.settle) return;
+  const n = app.nodes && app.nodes[h.idx], f = app.focusIdx;
+  if (!n || (sh && (sh.i === h.idx || sh.i === n.pi)) || h.idx === f || (n.pi >= 0 && n.pi === f)) return;
+  app._lookAt(h.idx, 2);
+  app._hoverDeaf = { x: ngPtr.x, y: ngPtr.y };
+  app.fx("hover_look", { node: n.id });
 }

@@ -106,7 +106,7 @@ description: "Learn to execute the Reguard from Half Butterfly as the bottom pla
     },
     {
       "@type": "Question",
-      "name": "What are the entry requirements that must exist before you can attempt this reguard?",
+      "name": "Reguard from Half Butterfly: what must be in place first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Four conditions must be present: an active butterfly hook with upward pressure capability on the free leg, at least one upper body frame or grip controlling the opponent's posture on the trapped-leg side, sufficient hip mobility with shoulders not completely flattened to the mat, and the opponent's weight not fully committed to pinning the trapped leg. If any condition is missing, address it first—recover posture, establish a frame, or reactivate the hook before attempting extraction."
@@ -189,7 +189,7 @@ description: "Learn to execute the Reguard from Half Butterfly as the bottom pla
       "name": "Half Butterfly Guard - Retaining Butterfly and Butterfly Sweep",
       "description": "Reguard from Half Butterfly (Attacker) film study: Half Butterfly Guard - Retaining Butterfly and Butterfly Sweep.",
       "thumbnailUrl": "https://i.ytimg.com/vi/MBBwCFkk3aQ/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/MBBwCFkk3aQ",
+      "embedUrl": "https://www.youtube.com/embed/MBBwCFkk3aQ?start=206",
       "url": "https://www.youtube.com/watch?v=MBBwCFkk3aQ",
       "duration": "PT495S"
     }
@@ -219,9 +219,9 @@ Executing the reguard from half butterfly requires coordinating hip movement, fr
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=MBBwCFkk3aQ)
+![](https://www.youtube.com/watch?v=MBBwCFkk3aQ&start=206)
 
-<p class="clip-credit"><strong>Half Butterfly Guard - Retaining Butterfly and Butterfly Sweep</strong> · 8:15 · <a href="https://www.youtube.com/watch?v=MBBwCFkk3aQ" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Half Butterfly Guard - Retaining Butterfly and Butterfly Sweep</strong> · 8:15 · <a href="https://www.youtube.com/watch?v=MBBwCFkk3aQ&t=206s" rel="noopener">Watch on YouTube from 3:26</a></p>
 
 </div>
 

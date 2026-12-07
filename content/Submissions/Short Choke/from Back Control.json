@@ -435,12 +435,21 @@
     ],
     "clips": [
       {
+        "id": "EJaBa7Q3qVI",
+        "title": "Short Choke to Rear Naked Choke",
+        "channel": "Mako Brazilian Jiu-Jitsu",
+        "duration": 187,
+        "vertical": false,
+        "start": 21,
+        "front": true,
+        "verified": "2026-11-29"
+      },
+      {
         "id": "qkqvg7SEwzc",
         "title": "Lapel Choke from Back Control",
         "channel": "Rampage Jiu-Jitsu Academy",
         "duration": 102,
         "vertical": false,
-        "front": true,
         "verified": "2026-11-04"
       },
       {
@@ -634,7 +643,6 @@
         "duration": 144,
         "vertical": false,
         "start": 28,
-        "front": true,
         "verified": "2026-11-04"
       },
       {

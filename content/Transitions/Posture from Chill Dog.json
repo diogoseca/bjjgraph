@@ -426,7 +426,7 @@
     ],
     "flashcards": [
       {
-        "question": "Posture from Chill Dog (bottom): What denies their elbow an easy return inside?",
+        "question": "Chill Dog bottom: what stops their elbow getting back inside easily?",
         "answer": "The connected arm wrap and knee support retain New York isolation while the opponent attempts to recover posture.",
         "answer_line": "Overhook and knee hug over their arm",
         "distractors": {
@@ -437,10 +437,11 @@
           "trap": [
             "Knee high after the overhook loosens"
           ]
-        }
+        },
+        "id": "58f71214"
       },
       {
-        "question": "Posture from Chill Dog (bottom): How can you support the high leg as they lift?",
+        "question": "Chill Dog bottom, they lift: how do you support your high leg?",
         "answer": "Use hip angle and knee support to retain posture control while it remains comfortable; avoid pulling a distant foot.",
         "answer_line": "Adjust hip to bring knee forward",
         "distractors": {
@@ -451,10 +452,11 @@
           "trap": [
             "Raise ankle first; leave knee behind"
           ]
-        }
+        },
+        "id": "ff945b8a"
       },
       {
-        "question": "Posture from Chill Dog (bottom): What should remain cleared during their posture attempt?",
+        "question": "Chill Dog bottom, they try to posture: what must stay cleared?",
         "answer": "Retain the cleared head-side connection along with the arm trap; allowing the head back inside can undo the Chill Dog checkpoint.",
         "answer_line": "Head-side arm cleared round the head",
         "distractors": {
@@ -465,10 +467,11 @@
           "trap": [
             "Knee hugged; head grip back across"
           ]
-        }
+        },
+        "id": "0edc6b7d"
       },
       {
-        "question": "Posture from Chill Dog (bottom): Where does your forearm resist their return to center?",
+        "question": "Chill Dog bottom: where does your forearm block them recentering?",
         "answer": "The inside forearm acts as a supported barrier against the opponent returning their head and shoulder into the space.",
         "answer_line": "Inside at shoulder and collarbone",
         "distractors": {
@@ -479,10 +482,11 @@
           "trap": [
             "At collarbone with wrist folded in"
           ]
-        }
+        },
+        "id": "6e143d6d"
       },
       {
-        "question": "Posture from Chill Dog (bottom): Their elbow is free and the high leg falls; what now?",
+        "question": "Chill Dog, their elbow is free and your high leg falls: what now?",
         "answer": "Switch to guard retention as the old control opens, using the frame and hip movement to rebuild knee space.",
         "answer_line": "Return knee behind shoulder frame",
         "distractors": {
@@ -493,7 +497,8 @@
           "trap": [
             "Regrip fallen ankle before near knee"
           ]
-        }
+        },
+        "id": "d0b3c9fa"
       }
     ],
     "training_progressions": [

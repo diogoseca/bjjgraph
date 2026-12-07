@@ -204,7 +204,7 @@ If the attacker does initiate the jump, your response depends on timing. During 
 <p class="section-subtitle">Watch Flying Armbar from Closed Guard (Defender) in action — curated instructionals</p>
 
 
-<div class="film-clip">
+<div class="film-clip film-clip--vertical">
 
 ![](https://www.youtube.com/watch?v=kNdKfUdgO4I)
 

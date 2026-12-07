@@ -331,7 +331,7 @@
         }
       },
       {
-        "question": "What is the primary escape your opponent will attempt and how do you shut it down?",
+        "question": "Darce Control: how do you shut down their main escape?",
         "answer": "The primary escape is arm extraction where the opponent works to pull their trapped arm free from the choke configuration. Shut this down by maintaining constant inward pressure with your choking arm's bicep against their neck, keeping your elbow past their spine with your hand reaching toward their far hip. If they begin extracting, immediately drive your shoulder deeper and increase chest pressure to eliminate the space they need to complete the extraction.",
         "answer_line": "Inward elbow pressure past spine",
         "distractors": {
@@ -342,7 +342,8 @@
           "trap": [
             "Loosen grip to feel for movement"
           ]
-        }
+        },
+        "id": "966e4ece"
       },
       {
         "question": "How do you apply shoulder pressure correctly from Darce control top?",
@@ -812,7 +813,7 @@
       }
     },
     {
-      "question": "Why is the trapped near arm a load-bearing part of Darce control rather than incidental?",
+      "question": "Darce Control: what main job does their trapped near arm do?",
       "answer": "The trapped near arm supplies half of the constricting surface that closes the choke, acting as the wedge on one side of the neck while the choking forearm presses from the other. Without the arm threaded inside the loop, the figure-four has nothing to compress against and the strangle mechanism collapses into a loose headlock. This is why the position is called an arm-in choke: freeing that arm is simultaneously the whole defensive game and the event that defines loss of the position. Both players organize their effort around whether the near arm stays trapped or gets extracted.",
       "answer_line": "Arm forms half the choke's wedge",
       "distractors": {
@@ -823,7 +824,8 @@
         "trap": [
           "Arm is incidental, easy to ignore"
         ]
-      }
+      },
+      "id": "b279800f"
     },
     {
       "question": "What are the primary control points that hold the Darce Control configuration together?",

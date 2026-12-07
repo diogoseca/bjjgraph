@@ -270,7 +270,7 @@
         }
       },
       {
-        "question": "Your opponent switches their choking arm when you establish two-on-one - what is your response?",
+        "question": "Back bottom, they switch choking arms on your two-on-one: what now?",
         "answer": "Immediately redirect both hands to the new choking arm using the same two-on-one methodology. Keep chin tucked centrally and maintain awareness of both arms throughout. The switch itself creates a brief window where neither arm threatens, which can be used for escape initiation.",
         "answer_line": "Redirect both hands to new arm",
         "distractors": {
@@ -281,7 +281,8 @@
           "trap": [
             "Turn chin away to track switch"
           ]
-        }
+        },
+        "id": "c3d22bc7"
       },
       {
         "question": "When should you transition from hand fighting to escape movement?",
@@ -312,7 +313,7 @@
         }
       },
       {
-        "question": "What opportunity does opponent's grip fighting with their control arm create?",
+        "question": "Back bottom, their control arm fights your grips: what opens up?",
         "answer": "When opponent commits their control arm to stripping your defensive grips, they compromise their harness control and upper body connection. This creates a window for hip escape since their seatbelt position is weakened. Their grip fighting focus means less control over your movement.",
         "answer_line": "Harness weakens, hip escape opens",
         "distractors": {
@@ -323,7 +324,8 @@
           "trap": [
             "Stall and let them reset the choke"
           ]
-        }
+        },
+        "id": "934db1e2"
       },
       {
         "question": "What is the grip stripping direction and why?",
@@ -340,7 +342,7 @@
         }
       },
       {
-        "question": "What specific grip configuration should your hands take on the opponent's choking arm?",
+        "question": "Back bottom: where do your two hands grip their choking arm?",
         "answer": "Your bottom hand grips opponent's wrist with a C-grip or monkey grip, controlling the hand that threatens your neck. Your top hand controls their forearm near the elbow, creating a lever system. The distance between your two grip points provides maximum mechanical advantage for stripping their arm away from your throat.",
         "answer_line": "Bottom hand wrist, top hand elbow",
         "distractors": {
@@ -351,10 +353,11 @@
           "trap": [
             "One hand on their far shoulder"
           ]
-        }
+        },
+        "id": "c00b60d9"
       },
       {
-        "question": "Back bottom: their choking arm is deep past your chin but not locked. Your immediate response?",
+        "question": "Back bottom, their arm is deep past your chin, not locked: what now?",
         "answer": "Grip the choking wrist with both hands and pull it down toward your chest rather than trying to push it over your head. Tuck your chin tighter against their forearm to prevent the blade of their wrist from reaching your carotid arteries. Simultaneously shrug your shoulders upward to reduce neck space while working the elbow push defense to create separation.",
         "answer_line": "Pull wrist down, tuck, shrug up",
         "distractors": {
@@ -365,10 +368,11 @@
           "trap": [
             "Grab their far leg to escape"
           ]
-        }
+        },
+        "id": "fdfa3a41"
       },
       {
-        "question": "From back bottom, how do you combine hand fighting and hip escape into one action, not two phases?",
+        "question": "Back bottom: how do you time hand fighting with your hip escape?",
         "answer": "Begin hip escape movement simultaneously with the arm clearing motion rather than waiting for hands to fully clear the arm first. As you push their choking arm across your body with both hands, your hips escape in the opposite direction. This dual action forces the opponent to choose between re-establishing choking position or maintaining hip and hook control, creating a decision gap.",
         "answer_line": "Clear arm and hip escape together",
         "distractors": {
@@ -379,10 +383,11 @@
           "trap": [
             "Stay still to secure the grip first"
           ]
-        }
+        },
+        "id": "8b0142bc"
       },
       {
-        "question": "Back bottom: choke is neutralized but hooks and seatbelt stay tight. What do you chain to next?",
+        "question": "Back bottom, choke stopped but hooks and seatbelt tight: what next?",
         "answer": "With the choke neutralized, shift focus to hook removal by trapping their bottom hook with your legs while maintaining one hand on their choking wrist. Use your free hand to frame on their top knee and begin hip escaping toward turtle. Alternatively, if their seatbelt loosens during the grip exchange, immediately turn into them for half guard recovery by threading your near leg between theirs during the rotation.",
         "answer_line": "Trap hook, frame knee, turn in",
         "distractors": {
@@ -393,7 +398,8 @@
           "trap": [
             "Release the wrist to grab a hook"
           ]
-        }
+        },
+        "id": "024a1ab3"
       }
     ],
     "safety_considerations": "Hand fighting from back control is generally safe during training but requires awareness of neck positioning. Avoid explosive head movements while under choke threat as this can strain neck muscles. Partners should apply submission attempts gradually, allowing time for defensive response. When practicing, tap early if a choke locks in despite your hand fighting to prevent unconsciousness. If you experience tingling in extremities or vision changes, tap immediately. Practitioners with prior neck injuries should inform partners and may need modified training protocols. During intense drilling, monitor grip fatigue that can lead to forearm cramping.",
@@ -489,7 +495,7 @@
     ],
     "flashcards": [
       {
-        "question": "Attacking the back: why switch your choking arm instead of fighting their two-on-one directly?",
+        "question": "Back Control, their two-on-one: what does switching choke arms gain?",
         "answer": "The opponent's two-on-one grip provides inherent mechanical advantage with both hands controlling one arm. Fighting directly into this structure is a losing strength proposition. Switching arms forces them to release established grips and redirect both hands to a completely new threat, creating a transition window where your fresh arm can advance past their scrambling defense before new grips stabilize.",
         "answer_line": "Forces regrip, opens fresh window",
         "distractors": {
@@ -500,10 +506,11 @@
           "trap": [
             "Loosen your seatbelt to switch"
           ]
-        }
+        },
+        "id": "ca32bac2"
       },
       {
-        "question": "Holding the back: how do you adjust once they start systematic hand fighting?",
+        "question": "Back Control, they start steady hand fighting: how do you adjust?",
         "answer": "Tighten chest-to-back connection to eliminate escape space, squeeze hooks or body triangle to increase compression and drain grip endurance, and ensure your control arm maintains strong harness position. Adjust your angle so your choking arm side is higher, making it harder for them to strip your arm downward. Consider transitioning to gift wrap if their hand fighting is consistently defeating your direct choke attempts.",
         "answer_line": "Tighten and compress to drain grips",
         "distractors": {
@@ -514,10 +521,11 @@
           "trap": [
             "Release a hook to free your arm"
           ]
-        }
+        },
+        "id": "36d05cc4"
       },
       {
-        "question": "How does your opponent's hand fighting commitment create vulnerabilities you can exploit?",
+        "question": "Back Control, they commit to hand fighting: what leaves them open?",
         "answer": "When both of opponent's hands are committed to your choking arm, they cannot frame against your chest pressure, address your hooks, or initiate hip escape simultaneously. This creates opportunities for gift wrap entries with your control arm, tighter body compression through hooks, and positional adjustments that worsen their escape angle. Their narrow defensive focus trades overall positional defense for localized arm control.",
         "answer_line": "Two hands busy, can't defend rest",
         "distractors": {
@@ -528,10 +536,11 @@
           "trap": [
             "Loosen hooks to gift wrap fast"
           ]
-        }
+        },
+        "id": "c0306957"
       },
       {
-        "question": "Holding the back: your choking arm is stripped shallow but not cleared. What do you do?",
+        "question": "Back Control, choke arm pulled shallow, not cleared: what do you do?",
         "answer": "Drive your elbow tight against their ribcage and re-pummel underneath their gripping hands to regain deeper neck access. Use a swimming motion with your forearm to slide under their wrist control rather than pulling directly against their grip. Simultaneously tighten your control arm harness to limit their ability to adjust body position during the re-pummel sequence. This approach recovers attacking position without the risks of a full arm switch.",
         "answer_line": "Elbow tight, re-pummel under grips",
         "distractors": {
@@ -542,10 +551,11 @@
           "trap": [
             "Extend the arm to create space"
           ]
-        }
+        },
+        "id": "feb8fc9d"
       },
       {
-        "question": "Holding the back: when do you switch from choke hunting to positional maintenance?",
+        "question": "Back Control: when do you stop hunting chokes and just hold position?",
         "answer": "Transition to positional maintenance when repeated choke attempts are being consistently defeated and your arms are fatiguing. Focus on maintaining hooks, chest pressure, and basic harness control while using body compression to drain opponent's grip endurance over time. A patient approach preserves your energy advantage and allows you to re-attack when their defensive grips weaken from sustained isometric effort against your body weight and squeeze pressure.",
         "answer_line": "When attempts fail and arms fatigue",
         "distractors": {
@@ -556,7 +566,8 @@
           "trap": [
             "Keep forcing the same choke"
           ]
-        }
+        },
+        "id": "ea89f384"
       }
     ],
     "training_progressions": [
@@ -582,6 +593,7 @@
         "title": "Finish Every Rear Naked Choke, Even If They Hand Fight!",
         "channel": "Joe Solecki",
         "duration": 153,
+        "start": 35,
         "front": true
       }
     ]

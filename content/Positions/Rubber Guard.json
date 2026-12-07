@@ -696,7 +696,7 @@
       }
     },
     {
-      "question": "Why does trapping their near arm against their chest matter in every Rubber Guard variant?",
+      "question": "Rubber Guard: what does trapping their near arm achieve?",
       "answer": "Isolating the near arm removes the opponent's primary posting and framing tool, the same resource they would use to recover posture, stack, or pass. With that arm sealed inside the leg-and-arm loop, the opponent is reduced to fighting with a single free limb against a two-limb control structure. This arm isolation is the shared root threat of the whole system: every named position (Mission Control, New York, Invisible Collar, Zombie) is just a different way of keeping that same arm trapped while the free hand and shin migrate toward a submission. Break the arm trap and the variant collapses back toward conventional closed guard.",
       "answer_line": "Removes their main post/frame",
       "distractors": {
@@ -707,10 +707,11 @@
         "trap": [
           "Lets you release guard early"
         ]
-      }
+      },
+      "id": "161182b9"
     },
     {
-      "question": "How does posture destruction serve as the universal control mechanism in Rubber Guard?",
+      "question": "Rubber Guard: what keeps them controlled in every variation?",
       "answer": "Rubber Guard controls by keeping the opponent's head pulled down and their spine flexed forward, because an opponent with broken posture cannot generate the extension needed to stack, pass, or defend the neck. The high leg over the back acts as a lever that drives the shoulders down while the trapping arm prevents re-extension. Every variation preserves this bent-forward posture as a constant precondition, and the moment the opponent restores upright posture the position is effectively neutralized. This is why posture is both the bottom player's anchor and the top player's first escape target across the whole family.",
       "answer_line": "Broken posture blocks stack/pass",
       "distractors": {
@@ -721,10 +722,11 @@
         "trap": [
           "Let them sit up to breathe"
         ]
-      }
+      },
+      "id": "4220d6d8"
     },
     {
-      "question": "What shared logic links the triangle, omoplata, and gogoplata from Rubber Guard?",
+      "question": "Rubber Guard: what links the triangle, omoplata and gogoplata?",
       "answer": "All three finishes exploit the same trapped-arm-and-broken-posture geometry, differing only in which limb closes the angle. Because the near arm is already isolated across the centerline, the neck and the far side become the targets: the triangle closes when the legs encircle the neck and the already-isolated arm, the omoplata attacks the isolated shoulder when that arm is driven behind the opponent, and the gogoplata threads the shin across the throat once posture is broken deep enough. The bottom player does not pick one in advance; the opponent's reaction to the shared control dictates which angle opens. This is why the system is described as a decision tree rather than a fixed sequence.",
       "answer_line": "Same trap, different finish angle",
       "distractors": {
@@ -735,7 +737,8 @@
         "trap": [
           "Force the triangle regardless"
         ]
-      }
+      },
+      "id": "99c94db4"
     },
     {
       "question": "Why is control of the opponent's free hand the decisive variable in every Rubber Guard exchange?",
@@ -782,7 +785,7 @@
   ],
   "flashcards_position": [
     {
-      "question": "What structure defines Rubber Guard and distinguishes it from a standard closed guard?",
+      "question": "Rubber Guard: what sets it apart from a standard Closed Guard?",
       "answer": "Rubber Guard is a closed-guard variant in which the bottom player brings one leg high across the opponent's back, threading the shin or foot up near or above the shoulder line and securing it with the same-side hand. This traps the opponent's near-side arm against the bottom player's chest inside the leg, converting the leg from a hip-level clamp into an upper-body control tool. Unlike a conventional closed guard, where the legs merely clamp the waist and posture is contested at range, Rubber Guard collapses the space entirely and locks the arm and head into a single trapped unit. The defining feature is this leg-over-shoulder arm trap, which is what makes the whole triangle, omoplata, and gogoplata family accessible.",
       "answer_line": "Leg over shoulder traps the arm",
       "distractors": {
@@ -793,10 +796,11 @@
         "trap": [
           "Legs low, clamp the waist"
         ]
-      }
+      },
+      "id": "a086ef1c"
     },
     {
-      "question": "Why is extreme hip and hamstring flexibility a hard prerequisite for Rubber Guard?",
+      "question": "Rubber Guard: what fails without deep hip and hamstring flexibility?",
       "answer": "The position's control depends on elevating one leg high enough that the shin crosses above the opponent's shoulder line, which requires deep hip flexion combined with the ability to hold that flexed leg under load. Without sufficient hamstring length and hip mobility, the leg sits too low, the shin stays at back level rather than shoulder level, and the arm cannot be trapped against the chest. A leg that cannot reach the correct height leaves a functionally ordinary closed guard with a loose overhook, giving neither the posture-breaking nor the arm-isolation benefits. This is why flexibility is treated as non-negotiable: it is a mechanical gate on whether the configuration can exist at all, not merely on how comfortable it feels.",
       "answer_line": "No flex, no shin-to-shoulder height",
       "distractors": {
@@ -807,10 +811,11 @@
         "trap": [
           "Force the leg up despite pain"
         ]
-      }
+      },
+      "id": "39caa066"
     },
     {
-      "question": "What are the main control points that hold both players in Rubber Guard?",
+      "question": "Rubber Guard: what are the three main control points?",
       "answer": "The three anchoring control points are the high leg pinning the trapped arm against the bottom player's chest, the same-side hand securing the shin or foot to hold that leg in place, and the broken forward posture of the top player whose head is pulled down and forward. These points interlock: the leg cannot trap the arm unless posture is already broken, and posture stays broken because the trapped arm removes a primary posting base. The bottom player's spine also holds a rounded C-curve to protect the neck and maintain the angle. Remove any one of these anchors and the whole configuration begins to unravel back toward open or closed guard.",
       "answer_line": "Leg, hand grip, broken posture",
       "distractors": {
@@ -821,10 +826,11 @@
         "trap": [
           "Squeeze knees, ignore the grip"
         ]
-      }
+      },
+      "id": "4d1c93d7"
     },
     {
-      "question": "How does the trapped-arm mechanic compromise the top player's posture and basing simultaneously?",
+      "question": "Rubber Guard: how does the arm trap hurt their base and posture?",
       "answer": "When one arm is threaded inside the high leg and pinned to the bottom player's chest, the top player loses that arm as a posting base, so their weight shifts onto the free hand and knees alone. This narrows their base and pulls their spine into flexion because the trapped shoulder is drawn forward and down toward the bottom player's centerline. With posture broken forward and one post removed, the top player cannot easily sit back to open the guard or drive forward to stack without exposing the arm and neck to submission angles. The mechanic is efficient precisely because a single leg action attacks base and posture at the same time rather than requiring separate grips for each.",
       "answer_line": "One post gone, spine flexes forward",
       "distractors": {
@@ -835,7 +841,8 @@
         "trap": [
           "Let them stack, base is fine"
         ]
-      }
+      },
+      "id": "eaa289ad"
     },
     {
       "question": "What trade-off is each player accepting in the Rubber Guard exchange?",

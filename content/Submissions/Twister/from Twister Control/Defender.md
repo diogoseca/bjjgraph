@@ -80,7 +80,7 @@ description: "Defend against the Twister from Twister Control with recognition c
     },
     {
       "@type": "Question",
-      "name": "Why is addressing the leg entanglement more important than purely defending the chin strap?",
+      "name": "Twister on you: what matters more than defending the chin strap?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The leg entanglement creates the rotational foundation that makes the Twister mechanically possible. Even if you successfully defend the chin strap temporarily, the opponent can reset and reattempt as many times as needed while maintaining leg control. Freeing the trapped leg eliminates the spinal rotation entirely, making the Twister mechanically impossible regardless of upper body positioning. Leg extraction provides a permanent solution while chin defense is only a temporary delay."
@@ -160,12 +160,12 @@ description: "Defend against the Twister from Twister Control with recognition c
     {
       "@type": "VideoObject",
       "position": 1,
-      "name": "Escape and counter the Twister!",
-      "description": "Twister from Twister Control (Defender) film study: Escape and counter the Twister!.",
-      "thumbnailUrl": "https://i.ytimg.com/vi/Va1YNgx2E6M/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/Va1YNgx2E6M",
-      "url": "https://www.youtube.com/watch?v=Va1YNgx2E6M",
-      "duration": "PT165S"
+      "name": "Twister defense and escape breakdown",
+      "description": "Twister from Twister Control (Defender) film study: Twister defense and escape breakdown.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/oNCcwLYDM_g/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/oNCcwLYDM_g?start=72",
+      "url": "https://www.youtube.com/watch?v=oNCcwLYDM_g",
+      "duration": "PT201S"
     }
   ]
 }
@@ -194,9 +194,9 @@ Defending against the Twister from Twister Control demands early recognition and
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=Va1YNgx2E6M)
+![](https://www.youtube.com/watch?v=oNCcwLYDM_g&start=72)
 
-<p class="clip-credit"><strong>Escape and counter the Twister!</strong> · 2:45 · <a href="https://www.youtube.com/watch?v=Va1YNgx2E6M" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Twister defense and escape breakdown</strong> · 3:21 · <a href="https://www.youtube.com/watch?v=oNCcwLYDM_g&t=72s" rel="noopener">Watch on YouTube from 1:12</a></p>
 
 </div>
 

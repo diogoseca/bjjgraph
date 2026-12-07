@@ -50,7 +50,7 @@ description: "Defend the Cross Collar Choke from Mount with grip stripping, post
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the most critical window of opportunity for defending the Cross Collar Choke from Mount?",
+      "name": "Cross Collar Choke from Mount: what is your best chance to defend?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The most critical window is when the opponent inserts the first collar grip, before the second hand is established. At this stage, two-on-one grip stripping is highly effective because only one hand needs to be removed and the opponent's base is weakened from reaching. Once both grips form the X-formation, defense becomes exponentially harder as bilateral compression begins immediately."
@@ -58,7 +58,7 @@ description: "Defend the Cross Collar Choke from Mount with grip stripping, post
     },
     {
       "@type": "Question",
-      "name": "When should you tap to a Cross Collar Choke from Mount during training?",
+      "name": "Cross Collar Choke from Mount, in training: when do you tap?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Tap immediately when you feel bilateral pressure on both sides of your neck and cannot strip either grip. Blood chokes can cause unconsciousness in 4-8 seconds, leaving almost no margin for last-second escapes once the choke is fully locked. In training, tapping early preserves your safety and allows you to reset and practice the earlier defensive windows where prevention is most effective."
@@ -66,7 +66,7 @@ description: "Defend the Cross Collar Choke from Mount with grip stripping, post
     },
     {
       "@type": "Question",
-      "name": "Why is pushing them away with extended arms a dangerous cross collar choke defense?",
+      "name": "Cross Collar Choke: what is the main risk of straight-arm pushing?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Extended arms create immediate armbar and Americana opportunities from mount. The opponent can abandon the choke attempt and transition to a joint lock on the extended limb, which may be even harder to defend than the original choke. This compounds the danger by giving the attacker a second high-percentage submission option. Proper defense uses two-on-one grip control with elbows kept tight to the body."
@@ -74,7 +74,7 @@ description: "Defend the Cross Collar Choke from Mount with grip stripping, post
     },
     {
       "@type": "Question",
-      "name": "How do you use bridge timing to escape the Cross Collar Choke setup from Mount?",
+      "name": "Cross Collar Choke from Mount: when do you bridge to escape the setup?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Time your bridge to coincide with the opponent reaching for the second collar grip, when their base is temporarily weakened by the forward weight shift required to thread the hand. The reaching motion lifts their center of gravity and removes one posting hand, making your bridge significantly more effective. Combine the bridge with trapping their remaining posting arm on the same side to eliminate their base entirely."
@@ -82,7 +82,7 @@ description: "Defend the Cross Collar Choke from Mount with grip stripping, post
     },
     {
       "@type": "Question",
-      "name": "What visual and tactile cues show a cross collar choke is being set up from mount?",
+      "name": "Cross Collar Choke from Mount: what sign shows they are setting it up?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Visual cues include the opponent reaching cross-body toward your far collar, dropping chest weight forward, and threading a second hand under the first arm. Tactile cues include feeling fingers inserting inside your collar behind your neck, wrist bone pressure against the side of your neck, and increasing cross-face pressure from the forearm of the gripping arm. Recognizing these early allows defense at the grip stage rather than the finish."
@@ -154,6 +154,16 @@ description: "Defend the Cross Collar Choke from Mount with grip stripping, post
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "Cross Collar Choke Defense part 2: \u201cDown and Over\u201d from bottom Mount",
+      "description": "Cross Collar Choke from Mount (Defender) film study: Cross Collar Choke Defense part 2: \u201cDown and Over\u201d from bottom Mount.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/iTr1-K7N9S4/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/iTr1-K7N9S4",
+      "url": "https://www.youtube.com/watch?v=iTr1-K7N9S4",
+      "duration": "PT79S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "Cross Collar Choke Defense Part 1: \u201cDown and Over\u201d",
       "description": "Cross Collar Choke from Mount (Defender) film study: Cross Collar Choke Defense Part 1: \u201cDown and Over\u201d.",
       "thumbnailUrl": "https://i.ytimg.com/vi/6rMCDkWRlgg/hqdefault.jpg",
@@ -163,7 +173,7 @@ description: "Defend the Cross Collar Choke from Mount with grip stripping, post
     },
     {
       "@type": "VideoObject",
-      "position": 2,
+      "position": 3,
       "name": "Juji Jime Escape - Cross Collar Choke Defense - Advanced BJJ",
       "description": "Cross Collar Choke from Mount (Defender) film study: Juji Jime Escape - Cross Collar Choke Defense - Advanced BJJ.",
       "thumbnailUrl": "https://i.ytimg.com/vi/be-iHHhJGng/hqdefault.jpg",
@@ -195,6 +205,14 @@ Defending the Cross Collar Choke from Mount requires early recognition of grip e
 
 <p class="section-subtitle">Watch Cross Collar Choke from Mount (Defender) in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=iTr1-K7N9S4)
+
+<p class="clip-credit"><strong>Cross Collar Choke Defense part 2: “Down and Over” from bottom Mount</strong> · 1:19 · <a href="https://www.youtube.com/watch?v=iTr1-K7N9S4" rel="noopener">Watch on YouTube</a></p>
+
+</div>
 
 <div class="film-clip">
 

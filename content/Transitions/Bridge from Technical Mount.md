@@ -49,7 +49,7 @@ description: "Master the bridge escape from technical mount in BJJ. Complete gui
       "name": "Technical mount escape: Underhook and bridge",
       "description": "Bridge from Technical Mount film study: Technical mount escape: Underhook and bridge.",
       "thumbnailUrl": "https://i.ytimg.com/vi/flEsNMXs5qM/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/flEsNMXs5qM",
+      "embedUrl": "https://www.youtube.com/embed/flEsNMXs5qM?start=46",
       "url": "https://www.youtube.com/watch?v=flEsNMXs5qM",
       "duration": "PT166S"
     }
@@ -105,9 +105,9 @@ This escape serves as a foundational defensive tool that creates the space neces
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=flEsNMXs5qM)
+![](https://www.youtube.com/watch?v=flEsNMXs5qM&start=46)
 
-<p class="clip-credit"><strong>Technical mount escape: Underhook and bridge</strong> · 2:46 · <a href="https://www.youtube.com/watch?v=flEsNMXs5qM" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Technical mount escape: Underhook and bridge</strong> · 2:46 · <a href="https://www.youtube.com/watch?v=flEsNMXs5qM&t=46s" rel="noopener">Watch on YouTube from 0:46</a></p>
 
 </div>
 

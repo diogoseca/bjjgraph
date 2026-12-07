@@ -62,7 +62,7 @@ description: "How to defend against guard opening in BJJ. Recognition cues, guar
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "In closed guard, your opponent starts building upright posture. What is your first priority?",
+      "name": "Closed Guard, they start to posture up: what is your first priority?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Your primary priority is breaking their posture immediately before they can complete the postural setup. Establish a deep cross-collar grip and combine it with aggressive heel pressure pulling their lower back toward you. Simultaneously pull their head and shoulders forward with your grip. The goal is to curl them back down before they achieve the upright spine alignment that enables opening mechanics. Acting within the first two seconds of their posture attempt is critical because once established, strong posture becomes progressively harder to break."
@@ -70,7 +70,7 @@ description: "How to defend against guard opening in BJJ. Recognition cues, guar
     },
     {
       "@type": "Question",
-      "name": "Your opponent postures up and reaches for your pants. What sweep does this open?",
+      "name": "Closed Guard, they posture up and reach for your pants: which sweep?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When the opponent reaches both hands toward your legs, their upper body weight shifts backward and their posting ability is eliminated because their hands are committed low. This creates the perfect timing for a hip bump sweep. Sit up explosively toward their chest while controlling one of their wrists, driving your hip into their centerline. They cannot post because their hands are reaching for your legs. Even if the sweep does not complete, it forces them to abandon the grip attempt and reset their base, buying you time to re-break their posture."
@@ -78,7 +78,7 @@ description: "How to defend against guard opening in BJJ. Recognition cues, guar
     },
     {
       "@type": "Question",
-      "name": "How do you adjust your closed guard defense when they go from combat base to standing?",
+      "name": "Closed Guard, they go from combat base to standing: how do you adjust?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "As they stand, your defensive strategy must shift from posture breaking to sweep threats and grip control. Grab both of their sleeves or wrists immediately to control their arms. Uncross your ankles and place your feet on their hips to maintain connection while they are elevated. From here, threaten elevator sweeps by hooking one leg, lumberjack sweeps by pulling both sleeves and kicking their legs, or transition to collar-sleeve open guard. The standing position gives them more opening leverage but also makes them more vulnerable to sweeps because their base is elevated."
@@ -86,7 +86,7 @@ description: "How to defend against guard opening in BJJ. Recognition cues, guar
     },
     {
       "@type": "Question",
-      "name": "When is it correct to voluntarily open your guard rather than fighting to maintain closure?",
+      "name": "Closed Guard: when is it right to open your guard by choice?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Voluntarily open your guard when the opponent has established dominant opening grips, strong posture, and mechanical advantage that makes continued closure energy-wasteful and inevitable to fail. Also open voluntarily when you want to transition to a specific open guard system that offers better offensive opportunities against their passing style - for example, transitioning to de la riva against a standing opponent or spider guard against a kneeling opponent. The key is that the transition must be on your terms with grips already planned, not a desperate last moment scramble when your ankles are forced apart."
@@ -94,7 +94,7 @@ description: "How to defend against guard opening in BJJ. Recognition cues, guar
     },
     {
       "@type": "Question",
-      "name": "What grip combination gives you the best chance of preventing a standing guard break?",
+      "name": "Closed Guard: which grip pair best prevents a standing guard break?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "A deep cross-collar grip combined with a same-side sleeve grip on their far arm provides the strongest prevention against standing breaks. The collar grip controls their posture and prevents them from fully extending upright. The sleeve grip denies them the pant grip they need on that side for the standing break. This combination allows you to break their posture, threaten triangles if they isolate the gripped arm, and set up hip bump sweeps when they attempt to create distance. Without both grips, they can work around single-grip defense."
@@ -166,12 +166,12 @@ description: "How to defend against guard opening in BJJ. Recognition cues, guar
     {
       "@type": "VideoObject",
       "position": 1,
-      "name": "Keeping a standing opponent inside your closed guard",
-      "description": "Guard Opening Sequence (Defender) film study: Keeping a standing opponent inside your closed guard.",
-      "thumbnailUrl": "https://i.ytimg.com/vi/9PIbVkxs7I8/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/9PIbVkxs7I8",
-      "url": "https://www.youtube.com/watch?v=9PIbVkxs7I8",
-      "duration": "PT126S"
+      "name": "Closed Guard: When the Opponent Stands to Open Your Guard",
+      "description": "Guard Opening Sequence (Defender) film study: Closed Guard: When the Opponent Stands to Open Your Guard.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/bSiupGaXSeM/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/bSiupGaXSeM?start=12",
+      "url": "https://www.youtube.com/watch?v=bSiupGaXSeM",
+      "duration": "PT270S"
     }
   ]
 }
@@ -199,9 +199,9 @@ As the defender against the Guard Opening Sequence, you are the closed guard bot
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=9PIbVkxs7I8)
+![](https://www.youtube.com/watch?v=bSiupGaXSeM&start=12)
 
-<p class="clip-credit"><strong>Keeping a standing opponent inside your closed guard</strong> · 2:06 · <a href="https://www.youtube.com/watch?v=9PIbVkxs7I8" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Closed Guard: When the Opponent Stands to Open Your Guard</strong> · 4:30 · <a href="https://www.youtube.com/watch?v=bSiupGaXSeM&t=12s" rel="noopener">Watch on YouTube from 0:12</a></p>
 
 </div>
 

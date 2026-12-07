@@ -1,0 +1,1689 @@
+{
+ "_meta": {
+  "what": "Question texts held by two or more flashcards whose answer lines differ, reviewed as ONE fact: they stay one card, sharing one key and one credit (SHARE1, v1.336.0; the owner's U239 a and the orchestrator's SHARE1-GO a, c).",
+  "read_by": [
+   "scripts/check_shared_questions.py (ci-validate): a group of 2+ cards sharing a question or a key with different answers fails unless a row names exactly its copies (file, array, index) and every copy still gives the answer line the row stores and holds the row's key; a row matching nothing fails",
+   "scripts/rewrite_questions.py may read it to reword a listed text as one unit, every copy keeping its key"
+  ],
+  "how_to_change": "Add a row only after reading every copy's full answer and wrong options: one fact (no answer wrong on another copy's card) stays one card; two facts are split (each copy names its move; the card met most in gi keeps the key, every other takes an id of its own). Remove a row when its copies are split. When a listed copy's answer line changes, read the copies again: one fact, store the new line; two facts, split.",
+  "rows": 54,
+  "copies": 113
+ },
+ "rows": [
+  {
+   "key": "82593e88",
+   "question": "At what point during the arm-in guillotine execution is escape most difficult for the defender?",
+   "verdict": "one fact",
+   "reason": "SHARE1 review, 1 Dec 2026: one fact said two ways; no copy's answer is wrong on another copy's card. one submission (Arm in Guillotine) from 2 starts: the finish is the same.",
+   "copies": [
+    {
+     "file": "content/Submissions/Arm in Guillotine/from Front Headlock.json",
+     "array": "attacker/flashcards",
+     "index": 6,
+     "path": [
+      "attacker",
+      "flashcards",
+      6
+     ],
+     "answer_line": "Gaps closed, angle, hips forward"
+    },
+    {
+     "file": "content/Submissions/Arm in Guillotine/from Guillotine Control.json",
+     "array": "attacker/flashcards",
+     "index": 6,
+     "path": [
+      "attacker",
+      "flashcards",
+      6
+     ],
+     "answer_line": "Gaps closed, angle set, hips in"
+    }
+   ]
+  },
+  {
+   "key": "90e0502e",
+   "question": "At what point during the finishing sequence can the defender no longer safely escape?",
+   "verdict": "one fact",
+   "reason": "SHARE1 review, 1 Dec 2026: one fact said two ways; no copy's answer is wrong on another copy's card. one fact on 2 moves.",
+   "copies": [
+    {
+     "file": "content/Submissions/Heel Hook/from Inside Ashi-Garami.json",
+     "array": "attacker/flashcards",
+     "index": 13,
+     "path": [
+      "attacker",
+      "flashcards",
+      13
+     ],
+     "answer_line": "Figure-four locked, tension on"
+    },
+    {
+     "file": "content/Submissions/Inside Heel Hook/from Honey Hole.json",
+     "array": "attacker/flashcards",
+     "index": 3,
+     "path": [
+      "attacker",
+      "flashcards",
+      3
+     ],
+     "answer_line": "Figure-four set, rotation started"
+    }
+   ]
+  },
+  {
+   "key": "e046d5d3",
+   "question": "During extraction, your opponent begins transitioning to Deep Half Guard—how do you respond?",
+   "verdict": "one fact",
+   "reason": "SHARE1 review, 1 Dec 2026: one fact said two ways; no copy's answer is wrong on another copy's card. two files that may be one move (a graph question for the owner).",
+   "copies": [
+    {
+     "file": "content/Transitions/Lockdown Break and Pass.json",
+     "array": "attacker/flashcards",
+     "index": 4,
+     "path": [
+      "attacker",
+      "flashcards",
+      4
+     ],
+     "answer_line": "Sprawl back, whizzer the underhook"
+    },
+    {
+     "file": "content/Transitions/Lockdown Escape to Half Guard Pass.json",
+     "array": "attacker/flashcards",
+     "index": 4,
+     "path": [
+      "attacker",
+      "flashcards",
+      4
+     ],
+     "answer_line": "Sprawl hips back, whizzer, flatten"
+    }
+   ]
+  },
+  {
+   "key": "ad90e071",
+   "question": "How do you adjust your grip when their heel is sweaty and slipping during the finish?",
+   "verdict": "one fact",
+   "reason": "SHARE1 review, 1 Dec 2026: one fact said two ways; no copy's answer is wrong on another copy's card. one fact on 2 moves.",
+   "copies": [
+    {
+     "file": "content/Submissions/Heel Hook/from Inside Ashi-Garami.json",
+     "array": "attacker/flashcards",
+     "index": 15,
+     "path": [
+      "attacker",
+      "flashcards",
+      15
+     ],
+     "answer_line": "C-grip on Achilles tendon"
+    },
+    {
+     "file": "content/Submissions/Inside Heel Hook/from Honey Hole.json",
+     "array": "attacker/flashcards",
+     "index": 5,
+     "path": [
+      "attacker",
+      "flashcards",
+      5
+     ],
+     "answer_line": "C-grip Achilles, not heel bone"
+    }
+   ]
+  },
+  {
+   "key": "c77fa924",
+   "question": "How do you manage energy expenditure during extended anaconda control exchanges?",
+   "verdict": "one fact",
+   "reason": "SHARE1 review, 1 Dec 2026: one fact said two ways; no copy's answer is wrong on another copy's card. one fact on 2 moves.",
+   "copies": [
+    {
+     "file": "content/Positions/Anaconda Control.json",
+     "array": "top/flashcards",
+     "index": 6,
+     "path": [
+      "top",
+      "flashcards",
+      6
+     ],
+     "answer_line": "Structure over strength, relax grip"
+    },
+    {
+     "file": "content/Transitions/Anaconda Choke.json",
+     "array": "attacker/flashcards",
+     "index": 7,
+     "path": [
+      "attacker",
+      "flashcards",
+      7
+     ],
+     "answer_line": "Relaxed lock, weight not squeeze"
+    }
+   ]
+  },
+  {
+   "key": "8a3402b6",
+   "question": "How do you prevent the Old School sweep during your extraction attempt?",
+   "verdict": "one fact",
+   "reason": "SHARE1 review, 1 Dec 2026: one fact said two ways; no copy's answer is wrong on another copy's card. two files that may be one move (a graph question for the owner).",
+   "copies": [
+    {
+     "file": "content/Transitions/Lockdown Break and Pass.json",
+     "array": "attacker/flashcards",
+     "index": 8,
+     "path": [
+      "attacker",
+      "flashcards",
+      8
+     ],
+     "answer_line": "Deep whizzer, sprawl and flatten"
+    },
+    {
+     "file": "content/Transitions/Lockdown Escape to Half Guard Pass.json",
+     "array": "attacker/flashcards",
+     "index": 8,
+     "path": [
+      "attacker",
+      "flashcards",
+      8
+     ],
+     "answer_line": "Deep whizzer, sprawl, flatten them"
+    }
+   ]
+  },
+  {
+   "key": "4d5b7c93",
+   "question": "How do you set up the arm-in guillotine in competition when opponents are actively defending?",
+   "verdict": "one fact",
+   "reason": "SHARE1 review, 1 Dec 2026: one fact said two ways; no copy's answer is wrong on another copy's card. one submission (Arm in Guillotine) from 2 starts: the finish is the same.",
+   "copies": [
+    {
+     "file": "content/Submissions/Arm in Guillotine/from Front Headlock.json",
+     "array": "attacker/flashcards",
+     "index": 8,
+     "path": [
+      "attacker",
+      "flashcards",
+      8
+     ],
+     "answer_line": "Bait arm into guillotine grip"
+    },
+    {
+     "file": "content/Submissions/Arm in Guillotine/from Guillotine Control.json",
+     "array": "attacker/flashcards",
+     "index": 8,
+     "path": [
+      "attacker",
+      "flashcards",
+      8
+     ],
+     "answer_line": "Bait the arm in during sprawl"
+    }
+   ]
+  },
+  {
+   "key": "7560f10b",
+   "question": "How should you adjust your grip when the opponent's arm becomes trapped inside the guillotine?",
+   "verdict": "one fact",
+   "reason": "SHARE1 review, 1 Dec 2026: one fact said two ways; no copy's answer is wrong on another copy's card. one submission (Arm in Guillotine) from 2 starts: the finish is the same.",
+   "copies": [
+    {
+     "file": "content/Submissions/Arm in Guillotine/from Front Headlock.json",
+     "array": "attacker/flashcards",
+     "index": 1,
+     "path": [
+      "attacker",
+      "flashcards",
+      1
+     ],
+     "answer_line": "Sink grip deeper, gable clasp"
+    },
+    {
+     "file": "content/Submissions/Arm in Guillotine/from Guillotine Control.json",
+     "array": "attacker/flashcards",
+     "index": 1,
+     "path": [
+      "attacker",
+      "flashcards",
+      1
+     ],
+     "answer_line": "Wrist blade deep, gable grip"
+    }
+   ]
+  },
+  {
+   "key": "28d39280",
+   "question": "How should you immediately respond when your partner taps to the Ten Finger Guillotine?",
+   "verdict": "one fact",
+   "reason": "SHARE1 review, 1 Dec 2026: one fact said two ways; no copy's answer is wrong on another copy's card. one submission (Ten Finger Guillotine) from 2 starts: the finish is the same.",
+   "copies": [
+    {
+     "file": "content/Submissions/Ten Finger Guillotine/from Front Headlock.json",
+     "array": "attacker/flashcards",
+     "index": 4,
+     "path": [
+      "attacker",
+      "flashcards",
+      4
+     ],
+     "answer_line": "Release instantly, support head"
+    },
+    {
+     "file": "content/Submissions/Ten Finger Guillotine/from Guillotine Control.json",
+     "array": "attacker/flashcards",
+     "index": 4,
+     "path": [
+      "attacker",
+      "flashcards",
+      4
+     ],
+     "answer_line": "Release grip instantly, control head"
+    }
+   ]
+  },
+  {
+   "key": "14629636",
+   "question": "How should you immediately respond when your partner taps to the Twister?",
+   "verdict": "one fact",
+   "reason": "SHARE1 review, 1 Dec 2026: one fact said two ways; no copy's answer is wrong on another copy's card. one submission (Twister) from 2 starts: the finish is the same.",
+   "copies": [
+    {
+     "file": "content/Submissions/Twister/from Cross Body Ride.json",
+     "array": "attacker/flashcards",
+     "index": 4,
+     "path": [
+      "attacker",
+      "flashcards",
+      4
+     ],
+     "answer_line": "Release head, then unwind legs"
+    },
+    {
+     "file": "content/Submissions/Twister/from Twister Control.json",
+     "array": "attacker/flashcards",
+     "index": 4,
+     "path": [
+      "attacker",
+      "flashcards",
+      4
+     ],
+     "answer_line": "Release head/neck grips first"
+    }
+   ]
+  },
+  {
+   "key": "e337eb43",
+   "question": "How should you properly release the toe hold after your training partner taps?",
+   "verdict": "one fact",
+   "reason": "SHARE1 review, 1 Dec 2026: one fact said two ways; no copy's answer is wrong on another copy's card. one submission (Toe Hold) from 3 starts: the finish is the same.",
+   "copies": [
+    {
+     "file": "content/Submissions/Toe Hold/from Kneebar Control.json",
+     "array": "attacker/flashcards",
+     "index": 3,
+     "path": [
+      "attacker",
+      "flashcards",
+      3
+     ],
+     "answer_line": "Kill torque, toe grip out first"
+    },
+    {
+     "file": "content/Submissions/Toe Hold/from Leg Entanglement.json",
+     "array": "attacker/flashcards",
+     "index": 7,
+     "path": [
+      "attacker",
+      "flashcards",
+      7
+     ],
+     "answer_line": "Stop turning, then unwind slowly"
+    },
+    {
+     "file": "content/Submissions/Toe Hold/from Ushiro Ashi-Garami.json",
+     "array": "attacker/flashcards",
+     "index": 6,
+     "path": [
+      "attacker",
+      "flashcards",
+      6
+     ],
+     "answer_line": "Stop, then release grip slowly"
+    }
+   ]
+  },
+  {
+   "key": "2c88249c",
+   "question": "How should you release the Kimura after your training partner taps?",
+   "verdict": "one fact",
+   "reason": "SHARE1 review, 1 Dec 2026: one fact said two ways; no copy's answer is wrong on another copy's card. one submission (Kimura) from 2 starts: the finish is the same.",
+   "copies": [
+    {
+     "file": "content/Submissions/Kimura/from Knee Shield Half Guard.json",
+     "array": "attacker/flashcards",
+     "index": 4,
+     "path": [
+      "attacker",
+      "flashcards",
+      4
+     ],
+     "answer_line": "Slowly return the arm, then let go"
+    },
+    {
+     "file": "content/Submissions/Kimura/from Knee on Belly.json",
+     "array": "attacker/flashcards",
+     "index": 6,
+     "path": [
+      "attacker",
+      "flashcards",
+      6
+     ],
+     "answer_line": "Stop pressure, lower arm slowly"
+    }
+   ]
+  },
+  {
+   "key": "e4c05779",
+   "question": "How should you release the belly down armbar after receiving a tap signal?",
+   "verdict": "one fact",
+   "reason": "SHARE1 review, 1 Dec 2026: one fact said two ways; no copy's answer is wrong on another copy's card. one submission (Belly Down Armbar) from 2 starts: the finish is the same.",
+   "copies": [
+    {
+     "file": "content/Submissions/Belly Down Armbar/from Knee on Belly.json",
+     "array": "attacker/flashcards",
+     "index": 6,
+     "path": [
+      "attacker",
+      "flashcards",
+      6
+     ],
+     "answer_line": "Lower wrist, then open knees"
+    },
+    {
+     "file": "content/Submissions/Belly Down Armbar/from New York.json",
+     "array": "attacker/flashcards",
+     "index": 8,
+     "path": [
+      "attacker",
+      "flashcards",
+      8
+     ],
+     "answer_line": "Drop hips and wrist, then knees"
+    }
+   ]
+  },
+  {
+   "key": "ce3162ee",
+   "question": "How should you release the belly down armbar after your training partner taps?",
+   "verdict": "one fact",
+   "reason": "SHARE1 review, 1 Dec 2026: one fact said two ways; no copy's answer is wrong on another copy's card. one submission (Belly Down Armbar) from 2 starts: the finish is the same.",
+   "copies": [
+    {
+     "file": "content/Submissions/Belly Down Armbar/from Kesa Gatame.json",
+     "array": "attacker/flashcards",
+     "index": 4,
+     "path": [
+      "attacker",
+      "flashcards",
+      4
+     ],
+     "answer_line": "Wrist first, then knee, then let go"
+    },
+    {
+     "file": "content/Submissions/Belly Down Armbar/from Side Control.json",
+     "array": "attacker/flashcards",
+     "index": 5,
+     "path": [
+      "attacker",
+      "flashcards",
+      5
+     ],
+     "answer_line": "Extension pressure off first"
+    }
+   ]
+  },
+  {
+   "key": "fe59e81e",
+   "question": "How should you release the toe hold after your training partner taps?",
+   "verdict": "one fact",
+   "reason": "SHARE1 review, 1 Dec 2026: one fact said two ways; no copy's answer is wrong on another copy's card. one submission (Toe Hold) from 4 starts: the finish is the same.",
+   "copies": [
+    {
+     "file": "content/Submissions/Toe Hold/from Backside 50-50.json",
+     "array": "attacker/flashcards",
+     "index": 3,
+     "path": [
+      "attacker",
+      "flashcards",
+      3
+     ],
+     "answer_line": "Stop rotation the moment they tap"
+    },
+    {
+     "file": "content/Submissions/Toe Hold/from Honey Hole.json",
+     "array": "attacker/flashcards",
+     "index": 9,
+     "path": [
+      "attacker",
+      "flashcards",
+      9
+     ],
+     "answer_line": "Unwind grip gradually, then release"
+    },
+    {
+     "file": "content/Submissions/Toe Hold/from Inside Ashi-Garami.json",
+     "array": "attacker/flashcards",
+     "index": 9,
+     "path": [
+      "attacker",
+      "flashcards",
+      9
+     ],
+     "answer_line": "Stop, ease rotation, then release"
+    },
+    {
+     "file": "content/Submissions/Toe Hold/from Inside Sankaku.json",
+     "array": "attacker/flashcards",
+     "index": 4,
+     "path": [
+      "attacker",
+      "flashcards",
+      4
+     ],
+     "answer_line": "Stop, release slowly, check in"
+    }
+   ]
+  },
+  {
+   "key": "b2b1ed7a",
+   "question": "How should you time your hip escape relative to the attacker's leg reconfiguration?",
+   "verdict": "one fact",
+   "reason": "SHARE1 review, 1 Dec 2026: one fact said two ways; no copy's answer is wrong on another copy's card. two files that may be one move (a graph question for the owner).",
+   "copies": [
+    {
+     "file": "content/Transitions/Fallback to Inside Ashi-Garami.json",
+     "array": "defender/flashcards",
+     "index": 3,
+     "path": [
+      "defender",
+      "flashcards",
+      3
+     ],
+     "answer_line": "Escape as deeper grip releases"
+    },
+    {
+     "file": "content/Transitions/Saddle Fallback to Inside Ashi.json",
+     "array": "defender/flashcards",
+     "index": 3,
+     "path": [
+      "defender",
+      "flashcards",
+      3
+     ],
+     "answer_line": "Move the instant saddle releases"
+    }
+   ]
+  },
+  {
+   "key": "f352a1d3",
+   "question": "Standing: they grip sleeves, round shoulders, step a foot in — what is this and your response?",
+   "verdict": "one fact",
+   "reason": "SHARE1 review, 1 Dec 2026: one fact said two ways; no copy's answer is wrong on another copy's card. one position's card for both seats.",
+   "copies": [
+    {
+     "file": "content/Positions/Standing Position.json",
+     "array": "top/flashcards",
+     "index": 4,
+     "path": [
+      "top",
+      "flashcards",
+      4
+     ],
+     "answer_line": "Strip grips, pressure their chest"
+    },
+    {
+     "file": "content/Positions/Standing Position.json",
+     "array": "bottom/flashcards",
+     "index": 4,
+     "path": [
+      "bottom",
+      "flashcards",
+      4
+     ],
+     "answer_line": "Strip grips, drive them upright"
+    }
+   ]
+  },
+  {
+   "key": "f3dc1747",
+   "question": "What anatomical structure does the belly down armbar finish primarily attack?",
+   "verdict": "one fact",
+   "reason": "SHARE1 review, 1 Dec 2026: one fact said two ways; no copy's answer is wrong on another copy's card. one submission (Belly Down Armbar) from 4 starts: the finish is the same.",
+   "copies": [
+    {
+     "file": "content/Submissions/Belly Down Armbar/from Armbar Control.json",
+     "array": "attacker/flashcards",
+     "index": 0,
+     "path": [
+      "attacker",
+      "flashcards",
+      0
+     ],
+     "answer_line": "Elbow joint hyperextension"
+    },
+    {
+     "file": "content/Submissions/Belly Down Armbar/from Knee on Belly.json",
+     "array": "attacker/flashcards",
+     "index": 0,
+     "path": [
+      "attacker",
+      "flashcards",
+      0
+     ],
+     "answer_line": "Elbow joint hyperextension"
+    },
+    {
+     "file": "content/Submissions/Belly Down Armbar/from Open Guard.json",
+     "array": "attacker/flashcards",
+     "index": 0,
+     "path": [
+      "attacker",
+      "flashcards",
+      0
+     ],
+     "answer_line": "Elbow joint via hyperextension"
+    },
+    {
+     "file": "content/Submissions/Belly Down Armbar/from Spider Guard.json",
+     "array": "attacker/flashcards",
+     "index": 0,
+     "path": [
+      "attacker",
+      "flashcards",
+      0
+     ],
+     "answer_line": "Elbow joint hyperextension"
+    }
+   ]
+  },
+  {
+   "key": "2ec475f0",
+   "question": "What anatomical structures does the Ten Finger Guillotine primarily attack?",
+   "verdict": "one fact",
+   "reason": "SHARE1 review, 1 Dec 2026: one fact said two ways; no copy's answer is wrong on another copy's card. one submission (Ten Finger Guillotine) from 2 starts: the finish is the same.",
+   "copies": [
+    {
+     "file": "content/Submissions/Ten Finger Guillotine/from Front Headlock.json",
+     "array": "attacker/flashcards",
+     "index": 0,
+     "path": [
+      "attacker",
+      "flashcards",
+      0
+     ],
+     "answer_line": "Both carotids, a blood choke"
+    },
+    {
+     "file": "content/Submissions/Ten Finger Guillotine/from Guillotine Control.json",
+     "array": "attacker/flashcards",
+     "index": 0,
+     "path": [
+      "attacker",
+      "flashcards",
+      0
+     ],
+     "answer_line": "Bilateral carotid arteries"
+    }
+   ]
+  },
+  {
+   "key": "61b1f258",
+   "question": "What are the earliest recognition cues that your opponent is about to pull guard from standing?",
+   "verdict": "one fact",
+   "reason": "SHARE1 review, 1 Dec 2026: one fact said two ways; no copy's answer is wrong on another copy's card. two files that may be one move (a graph question for the owner).",
+   "copies": [
+    {
+     "file": "content/Transitions/Pull Guard from Standing.json",
+     "array": "defender/flashcards",
+     "index": 0,
+     "path": [
+      "defender",
+      "flashcards",
+      0
+     ],
+     "answer_line": "Sudden collar+sleeve grip commit"
+    },
+    {
+     "file": "content/Transitions/Standing Guard Pull.json",
+     "array": "defender/flashcards",
+     "index": 0,
+     "path": [
+      "defender",
+      "flashcards",
+      0
+     ],
+     "answer_line": "Grip anchor, foot step-in, drop"
+    }
+   ]
+  },
+  {
+   "key": "a5e13d19",
+   "question": "What are the key indicators that the Twister is fully locked and the opponent should tap?",
+   "verdict": "one fact",
+   "reason": "SHARE1 review, 1 Dec 2026: one fact said two ways; no copy's answer is wrong on another copy's card. one submission (Twister) from 2 starts: the finish is the same.",
+   "copies": [
+    {
+     "file": "content/Submissions/Twister/from Cross Body Ride.json",
+     "array": "attacker/flashcards",
+     "index": 8,
+     "path": [
+      "attacker",
+      "flashcards",
+      8
+     ],
+     "answer_line": "No hip rotation, labored breath"
+    },
+    {
+     "file": "content/Submissions/Twister/from Twister Control.json",
+     "array": "attacker/flashcards",
+     "index": 8,
+     "path": [
+      "attacker",
+      "flashcards",
+      8
+     ],
+     "answer_line": "No hip rotation, labored breathing"
+    }
+   ]
+  },
+  {
+   "key": "301a480a",
+   "question": "What are the primary tap signals you must recognize immediately when applying a kneebar?",
+   "verdict": "one fact",
+   "reason": "SHARE1 review, 1 Dec 2026: one fact said two ways; no copy's answer is wrong on another copy's card. one submission (Kneebar) from 2 starts: the finish is the same.",
+   "copies": [
+    {
+     "file": "content/Submissions/Kneebar/from Guard.json",
+     "array": "attacker/flashcards",
+     "index": 5,
+     "path": [
+      "attacker",
+      "flashcards",
+      5
+     ],
+     "answer_line": "Verbal tap or rapid taps"
+    },
+    {
+     "file": "content/Submissions/Kneebar/from Single Leg X-Guard.json",
+     "array": "attacker/flashcards",
+     "index": 8,
+     "path": [
+      "attacker",
+      "flashcards",
+      8
+     ],
+     "answer_line": "Any tap, sound, or panic"
+    }
+   ]
+  },
+  {
+   "key": "d5945eae",
+   "question": "What are the three most common standing base and posture errors, and why is each dangerous?",
+   "verdict": "one fact",
+   "reason": "SHARE1 review, 1 Dec 2026: one fact said two ways; no copy's answer is wrong on another copy's card. one position's card for both seats.",
+   "copies": [
+    {
+     "file": "content/Positions/Standing Position.json",
+     "array": "top/flashcards",
+     "index": 7,
+     "path": [
+      "top",
+      "flashcards",
+      7
+     ],
+     "answer_line": "Tall stance, flat feet, overreach"
+    },
+    {
+     "file": "content/Positions/Standing Position.json",
+     "array": "bottom/flashcards",
+     "index": 7,
+     "path": [
+      "bottom",
+      "flashcards",
+      7
+     ],
+     "answer_line": "Tall on heels, static, overwide"
+    }
+   ]
+  },
+  {
+   "key": "2da8611a",
+   "question": "What body position indicates the optimal moment to initiate this sweep?",
+   "verdict": "one fact",
+   "reason": "SHARE1 review, 1 Dec 2026: one fact said two ways; no copy's answer is wrong on another copy's card. two files that may be one move (a graph question for the owner).",
+   "copies": [
+    {
+     "file": "content/Transitions/Butterfly Half Guard Sweep.json",
+     "array": "attacker/flashcards",
+     "index": 7,
+     "path": [
+      "attacker",
+      "flashcards",
+      7
+     ],
+     "answer_line": "Opponent leans toward hook side"
+    },
+    {
+     "file": "content/Transitions/Half Butterfly Sweep.json",
+     "array": "attacker/flashcards",
+     "index": 7,
+     "path": [
+      "attacker",
+      "flashcards",
+      7
+     ],
+     "answer_line": "When their weight shifts forward"
+    }
+   ]
+  },
+  {
+   "key": "d5ea3f3b",
+   "question": "What determines whether to use hand separation versus knee pressure to break the foot triangle?",
+   "verdict": "one fact",
+   "reason": "SHARE1 review, 1 Dec 2026: one fact said two ways; no copy's answer is wrong on another copy's card. two files that may be one move (a graph question for the owner).",
+   "copies": [
+    {
+     "file": "content/Transitions/Lockdown Break and Pass.json",
+     "array": "attacker/flashcards",
+     "index": 9,
+     "path": [
+      "attacker",
+      "flashcards",
+      9
+     ],
+     "answer_line": "Hands when safe, knee when locked"
+    },
+    {
+     "file": "content/Transitions/Lockdown Escape to Half Guard Pass.json",
+     "array": "attacker/flashcards",
+     "index": 9,
+     "path": [
+      "attacker",
+      "flashcards",
+      9
+     ],
+     "answer_line": "Hands when safe, knee when deep"
+    }
+   ]
+  },
+  {
+   "key": "c0dd77aa",
+   "question": "What grip configuration must be maintained throughout the entire transition?",
+   "verdict": "one fact",
+   "reason": "SHARE1 review, 1 Dec 2026: one fact said two ways; no copy's answer is wrong on another copy's card. two files that may be one move (a graph question for the owner).",
+   "copies": [
+    {
+     "file": "content/Transitions/Cross Ashi Transition.json",
+     "array": "attacker/flashcards",
+     "index": 3,
+     "path": [
+      "attacker",
+      "flashcards",
+      3
+     ],
+     "answer_line": "One hand on heel at all times"
+    },
+    {
+     "file": "content/Transitions/Inside Ashi-Garami to Cross Ashi.json",
+     "array": "attacker/flashcards",
+     "index": 3,
+     "path": [
+      "attacker",
+      "flashcards",
+      3
+     ],
+     "answer_line": "One hand stays on the heel"
+    }
+   ]
+  },
+  {
+   "key": "709b2e76",
+   "question": "What grip configuration provides the strongest platform for this sweep?",
+   "verdict": "one fact",
+   "reason": "SHARE1 review, 1 Dec 2026: one fact said two ways; no copy's answer is wrong on another copy's card. two files that may be one move (a graph question for the owner).",
+   "copies": [
+    {
+     "file": "content/Transitions/Butterfly Half Guard Sweep.json",
+     "array": "attacker/flashcards",
+     "index": 5,
+     "path": [
+      "attacker",
+      "flashcards",
+      5
+     ],
+     "answer_line": "Deep underhook, hook side"
+    },
+    {
+     "file": "content/Transitions/Half Butterfly Sweep.json",
+     "array": "attacker/flashcards",
+     "index": 5,
+     "path": [
+      "attacker",
+      "flashcards",
+      5
+     ],
+     "answer_line": "Deep underhook to lat or belt line"
+    }
+   ]
+  },
+  {
+   "key": "986dfd9d",
+   "question": "What grip should you use on the trapped arm and why does grip placement matter?",
+   "verdict": "one fact",
+   "reason": "SHARE1 review, 1 Dec 2026: one fact said two ways; no copy's answer is wrong on another copy's card. one fact on 2 moves.",
+   "copies": [
+    {
+     "file": "content/Transitions/Gift Wrap Transition.json",
+     "array": "attacker/flashcards",
+     "index": 8,
+     "path": [
+      "attacker",
+      "flashcards",
+      8
+     ],
+     "answer_line": "Two-on-one: wrist and elbow"
+    },
+    {
+     "file": "content/Transitions/Trap and Roll from Mount.json",
+     "array": "attacker/flashcards",
+     "index": 8,
+     "path": [
+      "attacker",
+      "flashcards",
+      8
+     ],
+     "answer_line": "Two-on-one: wrist + elbow control"
+    }
+   ]
+  },
+  {
+   "key": "3578af5a",
+   "question": "What immediate actions must you take when your training partner taps to the loop choke?",
+   "verdict": "one fact",
+   "reason": "SHARE1 review, 1 Dec 2026: one fact said two ways; no copy's answer is wrong on another copy's card. one submission (Loop Choke) from 2 starts: the finish is the same.",
+   "copies": [
+    {
+     "file": "content/Submissions/Loop Choke/from Closed Guard.json",
+     "array": "attacker/flashcards",
+     "index": 7,
+     "path": [
+      "attacker",
+      "flashcards",
+      7
+     ],
+     "answer_line": "Release instantly, check on them"
+    },
+    {
+     "file": "content/Submissions/Loop Choke/from Mount.json",
+     "array": "attacker/flashcards",
+     "index": 4,
+     "path": [
+      "attacker",
+      "flashcards",
+      4
+     ],
+     "answer_line": "Release grips instantly, sit back"
+    }
+   ]
+  },
+  {
+   "key": "85935520",
+   "question": "What is the correct forearm placement to ensure a blood choke rather than an air choke?",
+   "verdict": "one fact",
+   "reason": "SHARE1 review, 1 Dec 2026: one fact said two ways; no copy's answer is wrong on another copy's card. one submission (Rear Naked Choke) from 2 starts: the finish is the same. Close call (ruled one card): one placement: the elbow's crook centred under the chin, over the throat.",
+   "copies": [
+    {
+     "file": "content/Submissions/Rear Naked Choke/from Crucifix.json",
+     "array": "attacker/flashcards",
+     "index": 3,
+     "path": [
+      "attacker",
+      "flashcards",
+      3
+     ],
+     "answer_line": "Elbow crook centers on throat"
+    },
+    {
+     "file": "content/Submissions/Rear Naked Choke/from Harness.json",
+     "array": "attacker/flashcards",
+     "index": 2,
+     "path": [
+      "attacker",
+      "flashcards",
+      2
+     ],
+     "answer_line": "Wrist blade + crook under chin"
+    }
+   ]
+  },
+  {
+   "key": "4d0b2330",
+   "question": "What is the key mechanical principle behind escaping the arm-in guillotine?",
+   "verdict": "one fact",
+   "reason": "SHARE1 review, 1 Dec 2026: one fact said two ways; no copy's answer is wrong on another copy's card. one submission (Arm in Guillotine) from 2 starts: the finish is the same.",
+   "copies": [
+    {
+     "file": "content/Submissions/Arm in Guillotine/from Front Headlock.json",
+     "array": "defender/flashcards",
+     "index": 4,
+     "path": [
+      "defender",
+      "flashcards",
+      4
+     ],
+     "answer_line": "Rotate body to break loop angle"
+    },
+    {
+     "file": "content/Submissions/Arm in Guillotine/from Guillotine Control.json",
+     "array": "defender/flashcards",
+     "index": 4,
+     "path": [
+      "defender",
+      "flashcards",
+      4
+     ],
+     "answer_line": "Turn body to unwind the loop"
+    }
+   ]
+  },
+  {
+   "key": "4af8a6eb",
+   "question": "What is the limp leg concept and why is it critical for this technique?",
+   "verdict": "one fact",
+   "reason": "SHARE1 review, 1 Dec 2026: one fact said two ways; no copy's answer is wrong on another copy's card. two files that may be one move (a graph question for the owner).",
+   "copies": [
+    {
+     "file": "content/Transitions/Lockdown Break and Pass.json",
+     "array": "attacker/flashcards",
+     "index": 2,
+     "path": [
+      "attacker",
+      "flashcards",
+      2
+     ],
+     "answer_line": "Relax leg, deny grip a rigid target"
+    },
+    {
+     "file": "content/Transitions/Lockdown Escape to Half Guard Pass.json",
+     "array": "attacker/flashcards",
+     "index": 2,
+     "path": [
+      "attacker",
+      "flashcards",
+      2
+     ],
+     "answer_line": "Relax leg fully, remove rigidity"
+    }
+   ]
+  },
+  {
+   "key": "5ad4116f",
+   "question": "What is the most critical mechanical detail during the leg extraction phase?",
+   "verdict": "one fact",
+   "reason": "SHARE1 review, 1 Dec 2026: one fact said two ways; no copy's answer is wrong on another copy's card. one fact on 2 moves. Close call (ruled one card): two moves, and 'keep pressure' and 'keep the hips low and heavy' do not contradict.",
+   "copies": [
+    {
+     "file": "content/Transitions/Complete Pass from Quarter.json",
+     "array": "attacker/flashcards",
+     "index": 2,
+     "path": [
+      "attacker",
+      "flashcards",
+      2
+     ],
+     "answer_line": "Keep pressure while extracting"
+    },
+    {
+     "file": "content/Transitions/Pass Pocket Half.json",
+     "array": "attacker/flashcards",
+     "index": 1,
+     "path": [
+      "attacker",
+      "flashcards",
+      1
+     ],
+     "answer_line": "Keep hips low and heavy"
+    }
+   ]
+  },
+  {
+   "key": "bceb482c",
+   "question": "What is the optimal height to maintain the trapped arm across the opponent's body?",
+   "verdict": "one fact",
+   "reason": "SHARE1 review, 1 Dec 2026: one fact said two ways; no copy's answer is wrong on another copy's card. two files that may be one move (a graph question for the owner).",
+   "copies": [
+    {
+     "file": "content/Transitions/Gift Wrap Transition.json",
+     "array": "attacker/flashcards",
+     "index": 1,
+     "path": [
+      "attacker",
+      "flashcards",
+      1
+     ],
+     "answer_line": "High toward opposite shoulder"
+    },
+    {
+     "file": "content/Transitions/Gift Wrap.json",
+     "array": "attacker/flashcards",
+     "index": 1,
+     "path": [
+      "attacker",
+      "flashcards",
+      1
+     ],
+     "answer_line": "Chest-high, toward far shoulder"
+    }
+   ]
+  },
+  {
+   "key": "5bea88ca",
+   "question": "What is the proper speed of application when finishing the Ten Finger Guillotine in training?",
+   "verdict": "one fact",
+   "reason": "SHARE1 review, 1 Dec 2026: one fact said two ways; no copy's answer is wrong on another copy's card. one submission (Ten Finger Guillotine) from 2 starts: the finish is the same.",
+   "copies": [
+    {
+     "file": "content/Submissions/Ten Finger Guillotine/from Front Headlock.json",
+     "array": "attacker/flashcards",
+     "index": 3,
+     "path": [
+      "attacker",
+      "flashcards",
+      3
+     ],
+     "answer_line": "Slow and progressive, 3-5 seconds"
+    },
+    {
+     "file": "content/Submissions/Ten Finger Guillotine/from Guillotine Control.json",
+     "array": "attacker/flashcards",
+     "index": 3,
+     "path": [
+      "attacker",
+      "flashcards",
+      3
+     ],
+     "answer_line": "Slow, progressive 3-5 seconds"
+    }
+   ]
+  },
+  {
+   "key": "2ec6b222",
+   "question": "What is the safest way to tap to the Ten Finger Guillotine to prevent injury?",
+   "verdict": "one fact",
+   "reason": "SHARE1 review, 1 Dec 2026: one fact said two ways; no copy's answer is wrong on another copy's card. one submission (Ten Finger Guillotine) from 2 starts: the finish is the same.",
+   "copies": [
+    {
+     "file": "content/Submissions/Ten Finger Guillotine/from Front Headlock.json",
+     "array": "defender/flashcards",
+     "index": 1,
+     "path": [
+      "defender",
+      "flashcards",
+      1
+     ],
+     "answer_line": "Tap early, multiple signals"
+    },
+    {
+     "file": "content/Submissions/Ten Finger Guillotine/from Guillotine Control.json",
+     "array": "defender/flashcards",
+     "index": 1,
+     "path": [
+      "defender",
+      "flashcards",
+      1
+     ],
+     "answer_line": "Tap verbally, hand, and foot"
+    }
+   ]
+  },
+  {
+   "key": "dca332cd",
+   "question": "What muscle groups should generate the primary choking force, and why?",
+   "verdict": "one fact",
+   "reason": "SHARE1 review, 1 Dec 2026: one fact said two ways; no copy's answer is wrong on another copy's card. one submission (Ten Finger Guillotine) from 2 starts: the finish is the same.",
+   "copies": [
+    {
+     "file": "content/Submissions/Ten Finger Guillotine/from Front Headlock.json",
+     "array": "attacker/flashcards",
+     "index": 5,
+     "path": [
+      "attacker",
+      "flashcards",
+      5
+     ],
+     "answer_line": "Lats, shrug and pull"
+    },
+    {
+     "file": "content/Submissions/Ten Finger Guillotine/from Guillotine Control.json",
+     "array": "attacker/flashcards",
+     "index": 5,
+     "path": [
+      "attacker",
+      "flashcards",
+      5
+     ],
+     "answer_line": "Lats and shoulders, shrug-pull"
+    }
+   ]
+  },
+  {
+   "key": "61ffb7de",
+   "question": "What physical signs indicate your opponent is close to tapping to the arm-in guillotine?",
+   "verdict": "one fact",
+   "reason": "SHARE1 review, 1 Dec 2026: one fact said two ways; no copy's answer is wrong on another copy's card. one submission (Arm in Guillotine) from 2 starts: the finish is the same.",
+   "copies": [
+    {
+     "file": "content/Submissions/Arm in Guillotine/from Front Headlock.json",
+     "array": "attacker/flashcards",
+     "index": 2,
+     "path": [
+      "attacker",
+      "flashcards",
+      2
+     ],
+     "answer_line": "Face reddens then turns purple"
+    },
+    {
+     "file": "content/Submissions/Arm in Guillotine/from Guillotine Control.json",
+     "array": "attacker/flashcards",
+     "index": 2,
+     "path": [
+      "attacker",
+      "flashcards",
+      2
+     ],
+     "answer_line": "Face reddening, frantic escapes"
+    }
+   ]
+  },
+  {
+   "key": "d5cac993",
+   "question": "What safety precautions are essential when training the arm-in guillotine in the gym?",
+   "verdict": "one fact",
+   "reason": "SHARE1 review, 1 Dec 2026: one fact said two ways; no copy's answer is wrong on another copy's card. one submission (Arm in Guillotine) from 2 starts: the finish is the same.",
+   "copies": [
+    {
+     "file": "content/Submissions/Arm in Guillotine/from Front Headlock.json",
+     "array": "attacker/flashcards",
+     "index": 7,
+     "path": [
+      "attacker",
+      "flashcards",
+      7
+     ],
+     "answer_line": "Slow pressure, release on tap"
+    },
+    {
+     "file": "content/Submissions/Arm in Guillotine/from Guillotine Control.json",
+     "array": "attacker/flashcards",
+     "index": 7,
+     "path": [
+      "attacker",
+      "flashcards",
+      7
+     ],
+     "answer_line": "Progressive pressure, watch for taps"
+    }
+   ]
+  },
+  {
+   "key": "95183168",
+   "question": "What upper body control must be established before attempting leg extraction?",
+   "verdict": "one fact",
+   "reason": "SHARE1 review, 1 Dec 2026: one fact said two ways; no copy's answer is wrong on another copy's card. one fact on 2 moves.",
+   "copies": [
+    {
+     "file": "content/Transitions/Leg Extraction to Combat Base.json",
+     "array": "attacker/flashcards",
+     "index": 2,
+     "path": [
+      "attacker",
+      "flashcards",
+      2
+     ],
+     "answer_line": "Crossface with shoulder pressure"
+    },
+    {
+     "file": "content/Transitions/Limp Leg Escape to Pass.json",
+     "array": "attacker/flashcards",
+     "index": 3,
+     "path": [
+      "attacker",
+      "flashcards",
+      3
+     ],
+     "answer_line": "Crossface, shoulder into jaw"
+    }
+   ]
+  },
+  {
+   "key": "fa30b3c0",
+   "question": "When is the optimal timing to attempt the lockdown extraction?",
+   "verdict": "one fact",
+   "reason": "SHARE1 review, 1 Dec 2026: one fact said two ways; no copy's answer is wrong on another copy's card. two files that may be one move (a graph question for the owner).",
+   "copies": [
+    {
+     "file": "content/Transitions/Lockdown Break and Pass.json",
+     "array": "attacker/flashcards",
+     "index": 7,
+     "path": [
+      "attacker",
+      "flashcards",
+      7
+     ],
+     "answer_line": "During their grip shifts or attacks"
+    },
+    {
+     "file": "content/Transitions/Lockdown Escape to Half Guard Pass.json",
+     "array": "attacker/flashcards",
+     "index": 7,
+     "path": [
+      "attacker",
+      "flashcards",
+      7
+     ],
+     "answer_line": "When they adjust grips or attack"
+    }
+   ]
+  },
+  {
+   "key": "4d3da014",
+   "question": "When should you tap to an Ezekiel Choke rather than continue attempting to defend?",
+   "verdict": "one fact",
+   "reason": "SHARE1 review, 1 Dec 2026: one fact said two ways; no copy's answer is wrong on another copy's card. one submission (Ezekiel Choke) from 2 starts: the finish is the same. Close call (ruled one card): both full answers give one tap rule: locked, and the forearm cannot be stripped.",
+   "copies": [
+    {
+     "file": "content/Submissions/Ezekiel Choke/from Closed Guard.json",
+     "array": "defender/flashcards",
+     "index": 1,
+     "path": [
+      "defender",
+      "flashcards",
+      1
+     ],
+     "answer_line": "Blade on throat, strip failing"
+    },
+    {
+     "file": "content/Submissions/Ezekiel Choke/from Side Control.json",
+     "array": "defender/flashcards",
+     "index": 1,
+     "path": [
+      "defender",
+      "flashcards",
+      1
+     ],
+     "answer_line": "Arms locked, forearm won't budge"
+    }
+   ]
+  },
+  {
+   "key": "4d6c9bb9",
+   "question": "When should you tap to the Short Choke rather than continue defending?",
+   "verdict": "one fact",
+   "reason": "SHARE1 review, 1 Dec 2026: one fact said two ways; no copy's answer is wrong on another copy's card. one submission (Short Choke) from 2 starts: the finish is the same. Close call (ruled one card): both: tap once the choke is locked.",
+   "copies": [
+    {
+     "file": "content/Submissions/Short Choke/from Cross Body.json",
+     "array": "defender/flashcards",
+     "index": 4,
+     "path": [
+      "defender",
+      "flashcards",
+      4
+     ],
+     "answer_line": "Immediately when grip locks in"
+    },
+    {
+     "file": "content/Submissions/Short Choke/from Gift Wrap.json",
+     "array": "defender/flashcards",
+     "index": 1,
+     "path": [
+      "defender",
+      "flashcards",
+      1
+     ],
+     "answer_line": "Forearm under chin, shoulder in"
+    }
+   ]
+  },
+  {
+   "key": "aae9ac37",
+   "question": "When should you tap to the arm-in guillotine to prevent injury?",
+   "verdict": "one fact",
+   "reason": "SHARE1 review, 1 Dec 2026: one fact said two ways; no copy's answer is wrong on another copy's card. one submission (Arm in Guillotine) from 2 starts: the finish is the same.",
+   "copies": [
+    {
+     "file": "content/Submissions/Arm in Guillotine/from Front Headlock.json",
+     "array": "defender/flashcards",
+     "index": 1,
+     "path": [
+      "defender",
+      "flashcards",
+      1
+     ],
+     "answer_line": "Tap at carotid squeeze, no escape"
+    },
+    {
+     "file": "content/Submissions/Arm in Guillotine/from Guillotine Control.json",
+     "array": "defender/flashcards",
+     "index": 1,
+     "path": [
+      "defender",
+      "flashcards",
+      1
+     ],
+     "answer_line": "Tap once locked with no escape"
+    }
+   ]
+  },
+  {
+   "key": "f95f23ac",
+   "question": "When should you tap to the loop choke rather than continue attempting to escape?",
+   "verdict": "one fact",
+   "reason": "SHARE1 review, 1 Dec 2026: one fact said two ways; no copy's answer is wrong on another copy's card. one submission (Loop Choke) from 2 starts: the finish is the same.",
+   "copies": [
+    {
+     "file": "content/Submissions/Loop Choke/from Closed Guard.json",
+     "array": "defender/flashcards",
+     "index": 1,
+     "path": [
+      "defender",
+      "flashcards",
+      1
+     ],
+     "answer_line": "Tap once both carotids compress"
+    },
+    {
+     "file": "content/Submissions/Loop Choke/from Mount.json",
+     "array": "defender/flashcards",
+     "index": 1,
+     "path": [
+      "defender",
+      "flashcards",
+      1
+     ],
+     "answer_line": "Tap at bilateral neck pressure"
+    }
+   ]
+  },
+  {
+   "key": "3ac4e78f",
+   "question": "Why does pulling straight backward fail as an escape from gogoplata?",
+   "verdict": "one fact",
+   "reason": "SHARE1 review, 1 Dec 2026: one fact said two ways; no copy's answer is wrong on another copy's card. one fact on 2 moves.",
+   "copies": [
+    {
+     "file": "content/Transitions/Leg Extraction Escape.json",
+     "array": "attacker/flashcards",
+     "index": 1,
+     "path": [
+      "attacker",
+      "flashcards",
+      1
+     ],
+     "answer_line": "Backward pull tightens the choke"
+    },
+    {
+     "file": "content/Transitions/Shin Removal to Pass.json",
+     "array": "attacker/flashcards",
+     "index": 1,
+     "path": [
+      "attacker",
+      "flashcards",
+      1
+     ],
+     "answer_line": "Foot anchor tightens the closed loop"
+    }
+   ]
+  },
+  {
+   "key": "0bdc6619",
+   "question": "Why is addressing the leg entanglement more important than purely defending the chin strap?",
+   "verdict": "one fact",
+   "reason": "SHARE1 review, 1 Dec 2026: one fact said two ways; no copy's answer is wrong on another copy's card. one submission (Twister) from 2 starts: the finish is the same.",
+   "copies": [
+    {
+     "file": "content/Submissions/Twister/from Cross Body Ride.json",
+     "array": "defender/flashcards",
+     "index": 3,
+     "path": [
+      "defender",
+      "flashcards",
+      3
+     ],
+     "answer_line": "Freeing the leg stops it for good"
+    },
+    {
+     "file": "content/Submissions/Twister/from Twister Control.json",
+     "array": "defender/flashcards",
+     "index": 3,
+     "path": [
+      "defender",
+      "flashcards",
+      3
+     ],
+     "answer_line": "Freeing leg ends the threat"
+    }
+   ]
+  },
+  {
+   "key": "496206f6",
+   "question": "Why is an explosive rotational escape the most dangerous error under kneebar finishing pressure?",
+   "verdict": "one fact",
+   "reason": "SHARE1 review, 1 Dec 2026: one fact said two ways; no copy's answer is wrong on another copy's card. one submission (Kneebar) from 2 starts: the finish is the same.",
+   "copies": [
+    {
+     "file": "content/Submissions/Kneebar/from Leg Entanglement.json",
+     "array": "defender/flashcards",
+     "index": 4,
+     "path": [
+      "defender",
+      "flashcards",
+      4
+     ],
+     "answer_line": "Rotation compounds ACL injury"
+    },
+    {
+     "file": "content/Submissions/Kneebar/from Single Leg X-Guard.json",
+     "array": "defender/flashcards",
+     "index": 4,
+     "path": [
+      "defender",
+      "flashcards",
+      4
+     ],
+     "answer_line": "Adds torque, risks the ACL too"
+    }
+   ]
+  },
+  {
+   "key": "7ac488b0",
+   "question": "Why is posture recovery more important than grip fighting when defending the Ten Finger Guillotine?",
+   "verdict": "one fact",
+   "reason": "SHARE1 review, 1 Dec 2026: one fact said two ways; no copy's answer is wrong on another copy's card. one submission (Ten Finger Guillotine) from 2 starts: the finish is the same.",
+   "copies": [
+    {
+     "file": "content/Submissions/Ten Finger Guillotine/from Front Headlock.json",
+     "array": "defender/flashcards",
+     "index": 2,
+     "path": [
+      "defender",
+      "flashcards",
+      2
+     ],
+     "answer_line": "Posture recovery removes leverage"
+    },
+    {
+     "file": "content/Submissions/Ten Finger Guillotine/from Guillotine Control.json",
+     "array": "defender/flashcards",
+     "index": 2,
+     "path": [
+      "defender",
+      "flashcards",
+      2
+     ],
+     "answer_line": "Removes compression, grip irrelevant"
+    }
+   ]
+  },
+  {
+   "key": "1d47c178",
+   "question": "Why must you establish choking arm depth before transitioning to the ten finger interlocking grip?",
+   "verdict": "one fact",
+   "reason": "SHARE1 review, 1 Dec 2026: one fact said two ways; no copy's answer is wrong on another copy's card. one submission (Ten Finger Guillotine) from 2 starts: the finish is the same.",
+   "copies": [
+    {
+     "file": "content/Submissions/Ten Finger Guillotine/from Front Headlock.json",
+     "array": "attacker/flashcards",
+     "index": 1,
+     "path": [
+      "attacker",
+      "flashcards",
+      1
+     ],
+     "answer_line": "Set depth before locking grip"
+    },
+    {
+     "file": "content/Submissions/Ten Finger Guillotine/from Guillotine Control.json",
+     "array": "attacker/flashcards",
+     "index": 1,
+     "path": [
+      "attacker",
+      "flashcards",
+      1
+     ],
+     "answer_line": "Grip locks, can't adjust after"
+    }
+   ]
+  },
+  {
+   "key": "462ecb9b",
+   "question": "Why should you not pause in half guard after successfully extracting your leg?",
+   "verdict": "one fact",
+   "reason": "SHARE1 review, 1 Dec 2026: one fact said two ways; no copy's answer is wrong on another copy's card. two files that may be one move (a graph question for the owner).",
+   "copies": [
+    {
+     "file": "content/Transitions/Lockdown Break and Pass.json",
+     "array": "attacker/flashcards",
+     "index": 6,
+     "path": [
+      "attacker",
+      "flashcards",
+      6
+     ],
+     "answer_line": "Keep momentum, flow straight to pass"
+    },
+    {
+     "file": "content/Transitions/Lockdown Escape to Half Guard Pass.json",
+     "array": "attacker/flashcards",
+     "index": 6,
+     "path": [
+      "attacker",
+      "flashcards",
+      6
+     ],
+     "answer_line": "Flow straight into the pass"
+    }
+   ]
+  },
+  {
+   "key": "34dbdd5b",
+   "question": "Your opponent starts to posture up during your grip transition—what adjustment prevents escape?",
+   "verdict": "one fact",
+   "reason": "SHARE1 review, 1 Dec 2026: one fact said two ways; no copy's answer is wrong on another copy's card. one submission (Ten Finger Guillotine) from 2 starts: the finish is the same.",
+   "copies": [
+    {
+     "file": "content/Submissions/Ten Finger Guillotine/from Front Headlock.json",
+     "array": "attacker/flashcards",
+     "index": 2,
+     "path": [
+      "attacker",
+      "flashcards",
+      2
+     ],
+     "answer_line": "Collapse posture, keep pressure"
+    },
+    {
+     "file": "content/Submissions/Ten Finger Guillotine/from Guillotine Control.json",
+     "array": "attacker/flashcards",
+     "index": 2,
+     "path": [
+      "attacker",
+      "flashcards",
+      2
+     ],
+     "answer_line": "Collapse posture, finish grip fast"
+    }
+   ]
+  },
+  {
+   "key": "0310a4f8",
+   "question": "Your opponent starts turning into you to reduce spinal rotation — how do you respond?",
+   "verdict": "one fact",
+   "reason": "SHARE1 review, 1 Dec 2026: one fact said two ways; no copy's answer is wrong on another copy's card. one submission (Twister) from 2 starts: the finish is the same.",
+   "copies": [
+    {
+     "file": "content/Submissions/Twister/from Cross Body Ride.json",
+     "array": "attacker/flashcards",
+     "index": 5,
+     "path": [
+      "attacker",
+      "flashcards",
+      5
+     ],
+     "answer_line": "Add leg pressure, attack neck"
+    },
+    {
+     "file": "content/Submissions/Twister/from Twister Control.json",
+     "array": "attacker/flashcards",
+     "index": 5,
+     "path": [
+      "attacker",
+      "flashcards",
+      5
+     ],
+     "answer_line": "Increase leg pressure, exploit neck"
+    }
+   ]
+  },
+  {
+   "key": "db0e4a54",
+   "question": "Your opponent successfully tucks their chin to defend the choke—what are your options?",
+   "verdict": "one fact",
+   "reason": "SHARE1 review, 1 Dec 2026: one fact said two ways; no copy's answer is wrong on another copy's card. one submission (Ten Finger Guillotine) from 2 starts: the finish is the same.",
+   "copies": [
+    {
+     "file": "content/Submissions/Ten Finger Guillotine/from Front Headlock.json",
+     "array": "attacker/flashcards",
+     "index": 6,
+     "path": [
+      "attacker",
+      "flashcards",
+      6
+     ],
+     "answer_line": "Drive wrist deeper behind jaw"
+    },
+    {
+     "file": "content/Submissions/Ten Finger Guillotine/from Guillotine Control.json",
+     "array": "attacker/flashcards",
+     "index": 6,
+     "path": [
+      "attacker",
+      "flashcards",
+      6
+     ],
+     "answer_line": "Angle wrist behind jaw line"
+    }
+   ]
+  }
+ ]
+}

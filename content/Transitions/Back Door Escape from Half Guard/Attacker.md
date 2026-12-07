@@ -186,6 +186,16 @@ description: "Master the Back Door Escape from Half Guard as the bottom player. 
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "Half Guard Reversal and Back Door Escape",
+      "description": "Back Door Escape from Half Guard (Attacker) film study: Half Guard Reversal and Back Door Escape.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/R-b7WzS7cMw/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/R-b7WzS7cMw?start=82",
+      "url": "https://www.youtube.com/watch?v=R-b7WzS7cMw",
+      "duration": "PT149S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "Half Guard Back Door Escape",
       "description": "Back Door Escape from Half Guard (Attacker) film study: Half Guard Back Door Escape.",
       "thumbnailUrl": "https://i.ytimg.com/vi/lUi03XC7lBY/hqdefault.jpg",
@@ -216,6 +226,14 @@ The Back Door Escape from Half Guard is executed by the bottom half guard player
 
 <p class="section-subtitle">Watch Back Door Escape from Half Guard (Attacker) in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=R-b7WzS7cMw&start=82)
+
+<p class="clip-credit"><strong>Half Guard Reversal and Back Door Escape</strong> · 2:29 · <a href="https://www.youtube.com/watch?v=R-b7WzS7cMw&t=82s" rel="noopener">Watch on YouTube from 1:22</a></p>
+
+</div>
 
 <div class="film-clip">
 

@@ -62,7 +62,7 @@ description: "Defend against being flattened from half guard bottom. Learn frame
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the first cue that the top player is starting the flattening sequence?",
+      "name": "Half Guard bottom: what is the first sign they're flattening you?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The primary early cue is the crossface establishment, where you feel their arm threading across your jaw and their shoulder pressure increasing on your face, turning your head away. This is the foundational control point for the entire flattening sequence. Other early signs include their hips beginning to walk forward and your knee shield starting to fold inward under increasing pressure."
@@ -70,7 +70,7 @@ description: "Defend against being flattened from half guard bottom. Learn frame
     },
     {
       "@type": "Question",
-      "name": "They secure a crossface but your knee shield is intact—what is your defensive priority?",
+      "name": "Knee Shield still intact, they crossface: what is your priority?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Fight for the underhook on the trapped leg side while maintaining the knee shield. Accept the crossface as the lower-priority battle and invest your energy in establishing the underhook, which provides the structural support to maintain your side angle. With both the underhook and knee shield, you can initiate offensive sequences even with the crossface in place. Without the underhook, even a strong knee shield will eventually fold under sustained pressure."
@@ -78,7 +78,7 @@ description: "Defend against being flattened from half guard bottom. Learn frame
     },
     {
       "@type": "Question",
-      "name": "Why is it more effective to maintain frames than to try to rebuild them once lost?",
+      "name": "Half Guard bottom: why is keeping frames better than rebuilding them?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Once frames collapse and your opponent achieves chest-to-chest contact, the energy required to re-create space is exponentially higher than the energy needed to maintain existing frames. The opponent's full body weight is compressing your structure, and every micro-movement against this weight is taxing. Maintaining frames means working against progressive pressure with structural support, while rebuilding means pushing the opponent's settled weight away with compromised positioning and reduced leverage."
@@ -86,7 +86,7 @@ description: "Defend against being flattened from half guard bottom. Learn frame
     },
     {
       "@type": "Question",
-      "name": "Your knee shield folds under their hip pressure—what is your layered defensive response?",
+      "name": "Knee Shield folds under their hips: what are your fallbacks, in order?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately execute a hip escape to re-establish distance and reinsert the knee shield from the new angle. If the knee shield cannot be recovered, transition to a forearm frame on their shoulder or bicep to maintain some distance. If all frames fail, dive underneath for deep half guard entry before chest-to-chest contact is fully established. This layered sequence provides multiple fallback options rather than relying on a single defensive technique."
@@ -94,7 +94,7 @@ description: "Defend against being flattened from half guard bottom. Learn frame
     },
     {
       "@type": "Question",
-      "name": "How do you use the opponent's forward pressure waves to create defensive movement?",
+      "name": "Half Guard, they drive forward in waves: how do you use it to defend?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Time your hip escapes to coincide with the opponent's forward pressure surges. When they drive forward, their weight commits in one direction, making it difficult for them to follow lateral movement. Use the moment of their heaviest forward drive to shrimp your hips away laterally, creating space that they cannot immediately close because their momentum is directed forward. This converts their offensive pressure into the energy source for your defensive escape."

@@ -56,7 +56,7 @@ description: "Recognize Aoki Grip and Hip Release and interrupt its required con
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Against Aoki Grip and Hip Release, what connection do you address first?",
+      "name": "Against Aoki Grip and Hip Release: which connection comes first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Retain the foot connection without forcing rotation."

@@ -56,7 +56,7 @@ description: "Posture Recovery to Closed Guard (defender): Establish the first h
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Posture Recovery to Closed Guard (bottom): What is retained before adding the high reinforcement?",
+      "name": "Posture Recovery to Closed Guard: what's kept before the backup leg?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The first high leg and its supporting hand form the foundation before the second leg reinforces it."
@@ -64,7 +64,7 @@ description: "Posture Recovery to Closed Guard (defender): Establish the first h
     },
     {
       "@type": "Question",
-      "name": "Posture Recovery to Closed Guard (bottom): How should a reinforcing leg follow the opponent?",
+      "name": "Posture Recovery to Closed Guard: how does the backup leg follow them?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Use a comfortable hip-supported angle; release the high clinch if posture cannot be followed safely."
@@ -72,7 +72,7 @@ description: "Posture Recovery to Closed Guard (defender): Establish the first h
     },
     {
       "@type": "Question",
-      "name": "Posture Recovery to Closed Guard (bottom): What separates high posture control from Dead Orchard?",
+      "name": "High posture control: what sets Dead Orchard apart from it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Check actual elbow positions and leg closure rather than equating a two-leg clinch with Dead Orchard."
@@ -80,7 +80,7 @@ description: "Posture Recovery to Closed Guard (defender): Establish the first h
     },
     {
       "@type": "Question",
-      "name": "Posture Recovery to Closed Guard (bottom): As the legs lower, how do you protect space for a knee?",
+      "name": "Posture Recovery to Closed Guard, legs lowering: what keeps knee room?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Frame inside against chest pressure and move the hips enough to return the knees around the torso."
@@ -88,7 +88,7 @@ description: "Posture Recovery to Closed Guard (defender): Establish the first h
     },
     {
       "@type": "Question",
-      "name": "Posture Recovery to Closed Guard (bottom): If the second high leg lowers, what remains possible?",
+      "name": "Posture Recovery to Closed Guard, second high leg lowers: what's left?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Lowering the reinforcement can leave Mission Control; closed guard requires a separate lower leg closure."

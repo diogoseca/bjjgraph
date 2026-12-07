@@ -183,7 +183,7 @@ description: "How to execute Berimbolo Entry in BJJ. Attacking perspective with 
       "name": "Como fazer Berimbolo da De La Riva - LEGENDADO",
       "description": "Berimbolo Entry (Attacker) film study: Como fazer Berimbolo da De La Riva - LEGENDADO.",
       "thumbnailUrl": "https://i.ytimg.com/vi/kk5yC5phq5s/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/kk5yC5phq5s",
+      "embedUrl": "https://www.youtube.com/embed/kk5yC5phq5s?start=21",
       "url": "https://www.youtube.com/watch?v=kk5yC5phq5s",
       "duration": "PT222S"
     }
@@ -215,9 +215,9 @@ The berimbolo represents a paradigm shift in guard play, prioritizing movement a
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=kk5yC5phq5s)
+![](https://www.youtube.com/watch?v=kk5yC5phq5s&start=21)
 
-<p class="clip-credit"><strong>Como fazer Berimbolo da De La Riva - LEGENDADO</strong> · 3:42 · <a href="https://www.youtube.com/watch?v=kk5yC5phq5s" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Como fazer Berimbolo da De La Riva - LEGENDADO</strong> · 3:42 · <a href="https://www.youtube.com/watch?v=kk5yC5phq5s&t=21s" rel="noopener">Watch on YouTube from 0:21</a></p>
 
 </div>
 

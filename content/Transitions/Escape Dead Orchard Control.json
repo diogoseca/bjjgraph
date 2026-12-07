@@ -180,7 +180,7 @@
     ],
     "flashcards": [
       {
-        "question": "Escape Dead Orchard Control: what does recognize both-arm capture require?",
+        "question": "Escape Dead Orchard Control: where are your arms when caught?",
         "answer": "You are the top player facing the guard holder. Both of your arms are enclosed by the high leg triangle.",
         "answer_line": "Both arms inside the high triangle",
         "distractors": {
@@ -191,7 +191,8 @@
           "trap": [
             "Straight arms lifting the head"
           ]
-        }
+        },
+        "id": "c190dd79"
       },
       {
         "question": "Escape Dead Orchard Control: what does protect the elbows require?",
@@ -222,7 +223,7 @@
         }
       },
       {
-        "question": "Escape Dead Orchard Control: what does clear the shoulder line require?",
+        "question": "Escape Dead Orchard Control: how do you clear the shoulder line?",
         "answer": "Withdraw the shoulder and elbow together through the opening without pulling against a trapped wrist.",
         "answer_line": "Shoulder and elbow leave together",
         "distractors": {
@@ -233,7 +234,8 @@
           "trap": [
             "A leg trapped across the ankle"
           ]
-        }
+        },
+        "id": "54551c41"
       },
       {
         "question": "Escape Dead Orchard Control: what does recover posture require?",
@@ -341,8 +343,9 @@
     ],
     "flashcards": [
       {
-        "question": "Against Escape Dead Orchard Control, what connection do you address first?",
-        "answer": "Keep the high triangle connected while the opposing shoulders remain safely inside."
+        "question": "Dead Orchard Control escape: what connection do you address first?",
+        "answer": "Keep the high triangle connected while the opposing shoulders remain safely inside.",
+        "id": "62eb3938"
       },
       {
         "question": "Against Escape Dead Orchard Control, when must you stop moving?",

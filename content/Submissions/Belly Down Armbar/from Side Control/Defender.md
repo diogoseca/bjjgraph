@@ -50,7 +50,7 @@ description: "Learn to defend the belly down armbar from side control. Recogniti
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest recognition cue that a belly down armbar is being set up from side control?",
+      "name": "Belly Down Armbar from Side Control: what is the earliest setup cue?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is the attacker shifting from standard crossface or underhook control to actively threading beneath one of your arms or transitioning to a two-on-one wrist grip. This arm isolation phase is the most defensible window and recognizing it early gives you the best chance of prevention through grip fighting and elbow control."
@@ -58,7 +58,7 @@ description: "Learn to defend the belly down armbar from side control. Recogniti
     },
     {
       "@type": "Question",
-      "name": "When should you tap to a belly down armbar rather than continue attempting to escape?",
+      "name": "Belly Down Armbar: when should you tap instead of trying to escape?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "You should tap immediately when the attacker has achieved the full belly down position with secure two-on-one wrist control and tight knee squeeze around your upper arm. At this point, the mechanical advantage is overwhelming and attempting to muscle out risks catastrophic elbow hyperextension. The belly down armbar applies force faster than most people realize, so tap early and decisively."
@@ -66,7 +66,7 @@ description: "Learn to defend the belly down armbar from side control. Recogniti
     },
     {
       "@type": "Question",
-      "name": "Why is turning away from the attacker during the step-over a critical defensive error?",
+      "name": "Belly Down Armbar step-over: what is the main harm in turning away?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Turning away from the attacker during the step-over phase actually assists their rotation to the belly down position by creating the exact perpendicular angle they need. It also exposes your back, potentially giving up an even worse position. The correct response is to turn into the attacker by bridging toward them and inserting a knee, which disrupts their rotation and creates a guard recovery opportunity."
@@ -74,7 +74,7 @@ description: "Learn to defend the belly down armbar from side control. Recogniti
     },
     {
       "@type": "Question",
-      "name": "What bottom side control posture prevents the arm isolation that starts this armbar?",
+      "name": "Belly Down Armbar, Side Control bottom: how do you hold your arms?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Keep both elbows pinched tight to your body with hands clasped together, gripping your own wrist, or holding your collar and belt. This connected defensive structure forces the attacker to break a grip connection before isolating an arm, giving you time to recognize the threat and defend. Extended or loose arms are the primary vulnerability that enables this submission."

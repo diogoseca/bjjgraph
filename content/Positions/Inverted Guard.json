@@ -1264,7 +1264,7 @@
   },
   "flashcards_position": [
     {
-      "question": "What spatial configuration defines Inverted Guard and distinguishes it from other open guards?",
+      "question": "Inverted Guard: what shape sets it apart from other open guards?",
       "answer": "Inverted Guard is defined by the bottom player rotating onto their shoulders and upper back with hips elevated and legs pointed up toward the top player, effectively turning upside-down beneath the passer. Unlike seated or supine open guards where the practitioner faces the opponent conventionally, here the body axis is rotated so the shoulders bear weight and the hips float overhead. This upside-down orientation is what generates the unconventional angles that make the position distinct, and it is typically entered dynamically as one player spins beneath the other rather than assumed statically.",
       "answer_line": "Upside-down, hips elevated overhead",
       "distractors": {
@@ -1275,10 +1275,11 @@
         "trap": [
           "Standing base with hips kept low"
         ]
-      }
+      },
+      "id": "81a5b519"
     },
     {
-      "question": "Where must weight be borne in inverted guard, and why is that the central safety constraint?",
+      "question": "Inverted Guard: where must your weight rest to stay safe?",
       "answer": "Weight must rest across the shoulder blades and upper back, never on the neck or cervical spine. Because the bottom player is inverted with hips overhead, any load that drifts onto the neck compresses the cervical vertebrae and risks serious injury. The head is tucked with chin toward chest and the shoulders press actively into the mat to keep the loading line off the neck. This constraint is shared by both players' awareness: the passer's stack pressure exploits it, and the bottom player's structure defends against it.",
       "answer_line": "Shoulders bear weight, not neck",
       "distractors": {
@@ -1289,7 +1290,8 @@
         "trap": [
           "Stack onto the cervical spine"
         ]
-      }
+      },
+      "id": "90d42ffd"
     },
     {
       "question": "What are the primary control and connection points between the two players in Inverted Guard?",

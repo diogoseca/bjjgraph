@@ -68,7 +68,7 @@ description: "How to execute Half Guard Pass in BJJ. Attacking perspective with 
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why establish upper body control before freeing your trapped leg in half guard?",
+      "name": "Half Guard Pass: what comes first, before you free your trapped leg?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Upper body control prevents the bottom player from creating frames, recovering full guard, or using hip mobility to execute sweeps. Without controlling their upper body first, any attempt to free your leg will likely fail because they can simply follow your movement with their hips and legs. The pass is won with chest pressure and head control, not by forcefully yanking your leg free. Proper upper body dominance limits their mobility and creates the foundation for successful leg extraction."
@@ -76,7 +76,7 @@ description: "How to execute Half Guard Pass in BJJ. Attacking perspective with 
     },
     {
       "@type": "Question",
-      "name": "What are the main dangers of letting them keep the underhook while you pass half guard?",
+      "name": "Half Guard Pass: what are the main dangers if they keep the underhook?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The underhook lets the bottom player come up to their side, which is the foundation for sweeps, back takes, and even submissions from half guard. With an underhook they can drive into you, come up behind you to take your back, or execute various half guard sweeps including the old school sweep and Homer Simpson sweep. It also prevents you from flattening them with shoulder pressure, letting them maintain better defensive structure. This is why experienced passers treat the opponent's underhook as a critical threat that must be addressed immediately."
@@ -84,7 +84,7 @@ description: "How to execute Half Guard Pass in BJJ. Attacking perspective with 
     },
     {
       "@type": "Question",
-      "name": "How does passing lockdown half guard differ from passing traditional half guard?",
+      "name": "Passing Lockdown: how do you free your leg, unlike normal half guard?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Lockdown requires breaking or bypassing the crossed-leg lock itself, while traditional half guard allows more direct pressure passing. Because the opponent's legs are crossed into a mechanical lock, simple leg extraction is blocked: focus on breaking the lockdown by controlling their top foot and prying it away from your trapped leg, or transition to positions that nullify its effectiveness, such as getting the underhook and driving them to their back. You may also whip your trapped leg sharply to break the hold, or step over to headquarters position to bypass the lockdown entirely."
@@ -92,7 +92,7 @@ description: "How to execute Half Guard Pass in BJJ. Attacking perspective with 
     },
     {
       "@type": "Question",
-      "name": "What mechanical principle frees the trapped leg while keeping forward pressure in half guard?",
+      "name": "Half Guard Pass: how do you free your leg and keep forward pressure?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The key mechanical principle is creating space through hip angle and pressure direction rather than pulling your leg backward. By driving your chest and shoulders forward and downward onto opponent's upper body while simultaneously keeping your hips low, you create compression that limits their ability to follow your leg movement. Your trapped leg then extracts by sliding the knee up and back (pulling heel to buttocks) while your hips continue pressing forward. This creates opposing forces - your upper body going forward, your trapped leg coming backward - that split their defensive structure. The forward pressure pins their upper body while the leg extraction happens below."
@@ -100,7 +100,7 @@ description: "How to execute Half Guard Pass in BJJ. Attacking perspective with 
     },
     {
       "@type": "Question",
-      "name": "Why is preventing deep half guard entry considered critical during the half guard passing sequence?",
+      "name": "Half Guard Pass: how do you stop them from entering deep half?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Deep half guard puts the bottom player underneath your center of gravity, controlling your legs from below with access to numerous high-percentage sweeps. Those include the Homer Simpson, waiter sweep, and various wrestling-style dump sweeps; once deep half is established, your passing attempt has essentially failed and you are now defending against being swept or submitted. Prevention requires keeping your hips low and forward, never allowing space underneath your torso. If the opponent begins entering deep half, immediate counters are necessary, such as hopping over to the other side (limp leg), establishing front headlock control, or sprawling backward."
@@ -108,7 +108,7 @@ description: "How to execute Half Guard Pass in BJJ. Attacking perspective with 
     },
     {
       "@type": "Question",
-      "name": "How should you sequence your passing attempts when your initial half guard pass is defended?",
+      "name": "Half Guard Pass is defended: how do you sequence your next attempts?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Chain multiple passing sequences together based on the opponent's reactions rather than staying static and forcing a single technique. If traditional pressure passing is defended with strong frames, transition to the knee slice or headquarters; if they defend the knee slice, flow to the leg drag or long step. The key is maintaining forward pressure and control while fluidly transitioning between passing angles. Each defensive response creates new opportunities: if they defend your crossface, they often weaken their leg defense, and if they focus entirely on leg retention, their upper body becomes vulnerable."
@@ -180,12 +180,12 @@ description: "How to execute Half Guard Pass in BJJ. Attacking perspective with 
     {
       "@type": "VideoObject",
       "position": 1,
-      "name": "EASY Way to Free Your Foot While Passing Half Guard",
-      "description": "Half Guard Pass (Attacker) film study: EASY Way to Free Your Foot While Passing Half Guard.",
-      "thumbnailUrl": "https://i.ytimg.com/vi/kTSMGYlVJKY/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/kTSMGYlVJKY",
-      "url": "https://www.youtube.com/watch?v=kTSMGYlVJKY",
-      "duration": "PT54S"
+      "name": "Half Guard Pass: Reverse Knee Cut",
+      "description": "Half Guard Pass (Attacker) film study: Half Guard Pass: Reverse Knee Cut.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/IMZ5fz0nmJo/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/IMZ5fz0nmJo?start=29",
+      "url": "https://www.youtube.com/watch?v=IMZ5fz0nmJo",
+      "duration": "PT168S"
     },
     {
       "@type": "VideoObject",
@@ -237,9 +237,9 @@ Successful half guard passing requires a combination of technical precision, pre
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=kTSMGYlVJKY)
+![](https://www.youtube.com/watch?v=IMZ5fz0nmJo&start=29)
 
-<p class="clip-credit"><strong>EASY Way to Free Your Foot While Passing Half Guard</strong> · 0:54 · <a href="https://www.youtube.com/watch?v=kTSMGYlVJKY" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Half Guard Pass: Reverse Knee Cut</strong> · 2:48 · <a href="https://www.youtube.com/watch?v=IMZ5fz0nmJo&t=29s" rel="noopener">Watch on YouTube from 0:29</a></p>
 
 </div>
 

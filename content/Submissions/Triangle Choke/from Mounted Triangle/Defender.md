@@ -163,7 +163,7 @@ description: "Defend and escape the triangle choke from mounted triangle. Recogn
       "name": "Escaping Mounted And Front Triangle",
       "description": "Triangle Choke from Mounted Triangle (Defender) film study: Escaping Mounted And Front Triangle.",
       "thumbnailUrl": "https://i.ytimg.com/vi/0Cife1Nv_9c/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/0Cife1Nv_9c",
+      "embedUrl": "https://www.youtube.com/embed/0Cife1Nv_9c?start=158",
       "url": "https://www.youtube.com/watch?v=0Cife1Nv_9c",
       "duration": "PT427S"
     },
@@ -214,9 +214,9 @@ Defending the triangle choke from mounted triangle is among the most challenging
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=0Cife1Nv_9c)
+![](https://www.youtube.com/watch?v=0Cife1Nv_9c&start=158)
 
-<p class="clip-credit"><strong>Escaping Mounted And Front Triangle</strong> · 7:07 · <a href="https://www.youtube.com/watch?v=0Cife1Nv_9c" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Escaping Mounted And Front Triangle</strong> · 7:07 · <a href="https://www.youtube.com/watch?v=0Cife1Nv_9c&t=158s" rel="noopener">Watch on YouTube from 2:38</a></p>
 
 </div>
 

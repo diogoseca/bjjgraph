@@ -263,7 +263,7 @@
     ],
     "flashcards": [
       {
-        "question": "Why must you break your opponent's posture before attempting the triangle setup?",
+        "question": "Triangle setup: what is the main effect of breaking their posture?",
         "answer": "Breaking posture commits the opponent's weight forward, prevents them from maintaining defensive base, and creates the necessary conditions for arm isolation and angle creation. Without broken posture, the opponent can easily defend by staying upright, making it impossible to throw your leg over their shoulder and allowing them to counter with guard passing.",
         "answer_line": "Commits weight forward, kills base",
         "distractors": {
@@ -274,10 +274,11 @@
           "trap": [
             "Attack before breaking posture"
           ]
-        }
+        },
+        "id": "4c687f83"
       },
       {
-        "question": "What angle to their body should you create before throwing your leg over their shoulder?",
+        "question": "Triangle setup: what angle do you make before throwing your leg over?",
         "answer": "Approximately 45 degrees, with your shoulders rotated off the mat toward the side of the trapped arm. This angle allows your hip to rotate naturally while maintaining control of their posture and trapped arm. Insufficient angle prevents proper leg positioning while excessive angle gives the opponent escape opportunities.",
         "answer_line": "About 45 degrees off centerline",
         "distractors": {
@@ -288,10 +289,11 @@
           "trap": [
             "Flatten your back and stay square"
           ]
-        }
+        },
+        "id": "2414f2c8"
       },
       {
-        "question": "How do you prevent your opponent from pulling their trapped arm back during the setup sequence?",
+        "question": "Triangle setup: how do you stop them pulling the trapped arm back?",
         "answer": "Maintain constant tension on the sleeve grip while pulling the arm completely across your centerline past the midpoint of your chest. Control should be maintained until your leg is fully over the shoulder and you have head control established. Additionally, pushing the opposite shoulder creates separation that makes it mechanically difficult for them to pull the arm back.",
         "answer_line": "Sleeve tension, pull past centerline",
         "distractors": {
@@ -302,10 +304,11 @@
           "trap": [
             "Release grip to reset angle"
           ]
-        }
+        },
+        "id": "182130c6"
       },
       {
-        "question": "What is the most common timing mistake when opening your closed guard during triangle setup?",
+        "question": "Triangle setup: what is the most common guard-opening timing mistake?",
         "answer": "Opening the closed guard too early before establishing proper arm control and angle creation. The guard should remain closed to maintain posture control until the exact moment of angle creation and leg throw. Opening prematurely allows the opponent to regain posture, establish base, or begin guard passing sequences.",
         "answer_line": "Opening before arm control is set",
         "distractors": {
@@ -316,10 +319,11 @@
           "trap": [
             "Open guard and push them away"
           ]
-        }
+        },
+        "id": "dd7de04b"
       },
       {
-        "question": "They circle away as you create your triangle angle: what three responses work?",
+        "question": "Triangle angle, they circle away: what three responses work?",
         "answer": "First, follow their circular movement by continuing to adjust your angle further in the same direction, using their momentum against them. Second, use their turning motion to transition to a back take as they expose their back. Third, switch to an opposite-side triangle setup or omoplata by redirecting to the side they're giving you. The key is recognizing their defensive movement early and adapting rather than forcing the original attack.",
         "answer_line": "Follow, back take, or switch sides",
         "distractors": {
@@ -330,10 +334,11 @@
           "trap": [
             "Turn your back to chase them"
           ]
-        }
+        },
+        "id": "fa3eb690"
       },
       {
-        "question": "How does the triangle setup position relate to other attacking options from closed guard?",
+        "question": "Triangle setup: how does it connect to other closed guard attacks?",
         "answer": "The triangle setup creates a hub position that connects to multiple attacking chains. The arm isolation used for triangle also sets up kimura attacks. The angle creation can transition to omoplata or overhead sweeps. If opponent defends by posturing, you can switch to hip bump sweeps. If they stack, you can transition to armbar or back take. This interconnection makes the triangle setup valuable even when the triangle itself doesn't finish, as it forces defensive reactions that open other opportunities.",
         "answer_line": "Hub linking kimura, omoplata, sweeps",
         "distractors": {
@@ -344,10 +349,11 @@
           "trap": [
             "Open guard and let them stand"
           ]
-        }
+        },
+        "id": "8044bdcf"
       },
       {
-        "question": "What is the relationship between hip elevation and triangle tightness during the setup phase?",
+        "question": "Triangle setup: how does hip height change the triangle?",
         "answer": "Hip elevation is critical for removing space between your legs and opponent's neck throughout the setup. As you close the triangle configuration, driving hips upward creates immediate pressure and prevents the opponent from pulling their trapped arm or head free. The higher the hips, the tighter the configuration and the less opportunity for escape. This elevation should begin during angle creation and increase throughout the locking sequence, with maximum elevation achieved as you secure the final triangle position.",
         "answer_line": "Higher hips = tighter triangle",
         "distractors": {
@@ -358,10 +364,11 @@
           "trap": [
             "Drop hips to conserve energy"
           ]
-        }
+        },
+        "id": "5ffc165b"
       },
       {
-        "question": "They post their free hand on the mat as you isolate the other arm: how do you exploit it?",
+        "question": "Triangle setup, they post their free hand: how do you exploit it?",
         "answer": "A posted hand on the mat means that arm is committed to base and cannot defend the arm isolation. Immediately accelerate the setup by pulling the non-posted arm across your centerline more aggressively, since they cannot use the posted hand to resist without losing balance. Their posting also shifts their weight to one side, which aids your angle creation by giving you a clear direction to hip escape. The post essentially removes one of their defensive tools from the equation, creating a window where they must choose between maintaining base or defending the triangle entry.",
         "answer_line": "Rush the non-posted arm across",
         "distractors": {
@@ -372,10 +379,11 @@
           "trap": [
             "Open guard to attack the post"
           ]
-        }
+        },
+        "id": "6ff6e7b2"
       },
       {
-        "question": "What specific grip adjustments are needed when transitioning from gi to no-gi triangle setup?",
+        "question": "No-gi triangle setup: what grips replace your gi grips?",
         "answer": "In no-gi, replace collar grip with a cupping grip behind the opponent's neck or head, pulling their forehead toward your sternum. Replace sleeve grip with a wrist grip using a C-clamp or two-on-one control on the arm to be trapped. The overhook becomes more important in no-gi for maintaining arm isolation without fabric to grip. Hip control through underhooking their leg can replace lapel-based posture breaking. The fundamental mechanics remain identical — posture break, arm isolation, angle creation, leg throw — but every grip point shifts from fabric to body control.",
         "answer_line": "Cup neck, C-clamp wrist, overhook",
         "distractors": {
@@ -386,10 +394,11 @@
           "trap": [
             "Push their head away for space"
           ]
-        }
+        },
+        "id": "a2756790"
       },
       {
-        "question": "What force direction should your legs make as you throw the leg over their shoulder?",
+        "question": "Triangle setup: what path does your leg take over their shoulder?",
         "answer": "The throwing leg should generate an arcing force that travels upward and across the opponent's shoulder line, with the shin cutting diagonally from their shoulder toward the opposite side of their neck. The force is not purely vertical — it follows a semicircular path that clears the shoulder and wraps behind the neck. Simultaneously, your hips drive upward and rotate toward the trapped arm side. The opposite leg assists by pushing off the mat to create hip elevation. The combined vector is upward-diagonal, lifting your hips while the throwing leg sweeps across the back of the neck.",
         "answer_line": "Upward-diagonal arc across neck",
         "distractors": {
@@ -400,10 +409,11 @@
           "trap": [
             "Flatten hips and kick straight down"
           ]
-        }
+        },
+        "id": "2122ac09"
       },
       {
-        "question": "They stack you as your leg crosses their shoulder, before you lock: what stops the pass?",
+        "question": "Triangle, they stack you before you lock: what stops the pass?",
         "answer": "Immediately grab behind your own knee or shin on the throwing leg to reinforce head control and prevent them from driving you onto your shoulders. Use your opposite hand to push on their hip or thigh to create separation and prevent full stacking pressure. Angle your hips further away from them by scooting on your shoulder blades, which reduces the effective stacking pressure. If the stack becomes severe, transition to omoplata by releasing the triangle configuration and using their forward momentum to rotate under their arm. The critical error is trying to force the triangle lock while being stacked — instead, adapt to the available transition.",
         "answer_line": "Lock knee, push hip, angle out",
         "distractors": {
@@ -414,10 +424,11 @@
           "trap": [
             "Let them stack you flat and wait"
           ]
-        }
+        },
+        "id": "6c449f3c"
       },
       {
-        "question": "When is the moment to start the triangle as they reach in to frame on your hips?",
+        "question": "Triangle, they reach in to frame your hips: when do you start?",
         "answer": "The optimal window opens the instant their hand enters inside your guard to establish a hip frame. At this moment, their arm is extended and separated from their body, making isolation straightforward. Their other arm is typically occupied with grip fighting or posting. Capture the reaching wrist immediately with your same-side hand, pull it across your centerline while their arm is still in motion, and use your opposite hand to control their head or collar. This window lasts approximately one to two seconds before they retract or establish the frame solidly. The key recognition cue is seeing or feeling the arm enter the space between your thighs — this is the trigger to execute.",
         "answer_line": "Instant their arm enters your guard",
         "distractors": {
@@ -428,7 +439,8 @@
           "trap": [
             "Let them frame and stand up"
           ]
-        }
+        },
+        "id": "c29b4429"
       }
     ],
     "safety_considerations": "Triangle setup is generally safe for both practitioners when executed with proper control. The primary safety concern is neck and spine stress on the training partner — always release pressure immediately if partner taps or shows distress. When drilling, avoid explosive leg throws that could impact the face or whip the neck unexpectedly. The person applying the triangle should focus on control rather than force during practice, building tightness gradually rather than slamming the position closed. Partners should communicate about neck sensitivity and prior injuries before training triangles. The training partner should maintain awareness of their neck position and avoid stacking themselves excessively which can create spinal compression. Both practitioners should understand proper tapping mechanics and tap early during learning phases. Avoid practicing on partners with significant size/weight disadvantages as this increases injury risk.",
@@ -537,7 +549,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the earliest cue letting you identify and disrupt a triangle setup from closed guard?",
+        "question": "Their Closed Guard: what is your earliest cue of a Triangle setup?",
         "answer": "The earliest recognition point is when the opponent establishes the dual grip combination of collar control and sleeve or wrist grip that signals the setup initiation. The collar grip enables posture breaking and the sleeve grip enables arm isolation — together they represent the necessary grip foundation. Stripping either grip before posture is broken prevents the entire downstream sequence. The defensive action is to immediately address the more dangerous grip first (usually the collar grip using a two-on-one break) before the opponent can use it to pull your head down.",
         "answer_line": "When collar and sleeve grips join",
         "distractors": {
@@ -548,10 +560,11 @@
           "trap": [
             "Wait until their leg is over you"
           ]
-        }
+        },
+        "id": "66c73474"
       },
       {
-        "question": "Why is turning toward the trapped arm side the correct defensive rotation rather than turning away?",
+        "question": "Triangle defense: what does turning toward your trapped arm do?",
         "answer": "Turning toward the trapped arm side squares your shoulders relative to the opponent's body, which directly counteracts the 45-degree angle they need for the triangle to function. This rotation also brings your trapped arm closer to your body's centerline, making extraction mechanically easier since you are reducing the distance the arm must travel. Turning away does the opposite — it deepens the angle, exposes more of the back of your neck to the attacking leg, and can give the opponent your back entirely if they abandon the triangle and follow your turning momentum.",
         "answer_line": "Squares shoulders, kills the angle",
         "distractors": {
@@ -562,10 +575,11 @@
           "trap": [
             "Turn away to face them directly"
           ]
-        }
+        },
+        "id": "b2467a10"
       },
       {
-        "question": "They pull your right arm across and their hips start shifting: what is your defensive order?",
+        "question": "Triangle setup, arm dragged, hips shift: what is your defense order?",
         "answer": "Immediately drive your right elbow back toward your own right hip using your lat and shoulder retraction while simultaneously posting your left hand on their left hip to pin it to the mat and prevent the angle-creating hip escape. Posture up by sitting your weight back onto your heels and straightening your spine. If the arm is already too far across to retract easily, circle your entire body toward the right to follow their hip movement and collapse the angle. The priority order is: retract arm, block hip movement, recover posture. Addressing all three simultaneously is ideal but arm retraction and hip control are most time-sensitive.",
         "answer_line": "Retract arm, block hip, posture up",
         "distractors": {
@@ -576,10 +590,11 @@
           "trap": [
             "Turn away from the trapped arm"
           ]
-        }
+        },
+        "id": "2be20944"
       },
       {
-        "question": "How does triangle defense interact with defending hip bump sweeps and omoplatas?",
+        "question": "Triangle defense: how does it affect Hip Bump and Omoplata defense?",
         "answer": "The triangle defense creates a connected defensive problem because the reactions that defend one attack can expose another. Posturing hard to prevent the triangle opens you to hip bump sweeps since your weight moves backward. Pulling your arm back aggressively can give the opponent an omoplata angle if they redirect to overhook control. Stacking forward to crush the triangle attempt exposes you to pendulum sweeps. The solution is balanced defensive posture — hands on hips, elbows tight, head up, base wide — that addresses the immediate triangle threat without overcorrecting into positions vulnerable to alternative attacks. Awareness of the interconnected attack tree is essential.",
         "answer_line": "Each fix opens another attack",
         "distractors": {
@@ -590,10 +605,11 @@
           "trap": [
             "Stack forward to smash triangle"
           ]
-        }
+        },
+        "id": "3d438936"
       },
       {
-        "question": "What sensations tell you closed guard control has turned into a triangle setup?",
+        "question": "Their Closed Guard: what do you feel as a Triangle setup starts?",
         "answer": "Monitor for three key sensory changes: first, increasing downward pull on your head and shoulders that signals posture-breaking intent through collar and guard tension. Second, lateral pulling force on one arm that feels different from normal grip fighting — the pull direction is across the opponent's body rather than toward them, indicating arm isolation rather than standard guard control. Third, a rotational shift in the pressure on your hips from below, where you feel one of the opponent's hips dropping away as they begin the hip escape for angle creation. This hip shift is often the most reliable cue because it represents the committed transition from guard control to triangle-specific mechanics.",
         "answer_line": "Head pulled down, arm dragged across",
         "distractors": {
@@ -604,10 +620,11 @@
           "trap": [
             "Reach across to break their grip"
           ]
-        }
+        },
+        "id": "f873e461"
       },
       {
-        "question": "Their leg is over your shoulder but unlocked: what decides stacking forward or posturing back?",
+        "question": "Triangle, leg over but unlocked: what decides stack or posture?",
         "answer": "The decision depends on where their hips are relative to yours and whether they have established head control. If their hips are still relatively flat on the mat and they are reaching for your head with their hands, posturing backward is more effective because it creates vertical distance before they can establish the downward pull needed to close the triangle. If they have already gripped behind your head or established shin pressure pulling you forward, stacking forward is the better option because fighting backward against their leg and arm control is a losing battle — instead, using their pulling force to drive your weight over them compresses their body and prevents them from locking the ankle behind their knee. The key diagnostic is: can you lift your head freely? If yes, posture back. If their control prevents head elevation, stack forward.",
         "answer_line": "No head control yet, so posture back",
         "distractors": {
@@ -618,7 +635,8 @@
           "trap": [
             "Grab their leg and yank it off"
           ]
-        }
+        },
+        "id": "b95a8dc0"
       }
     ],
     "training_progressions": [

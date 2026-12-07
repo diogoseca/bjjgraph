@@ -173,18 +173,36 @@ const storedBy = async (page: Page, before: Record<string, string>) => {
 }
 /** this visit's shelf as Last rolls holds it: each filed roll's states, newest first */
 const shelfNow = (page: Page) => page.evaluate(() => (((window as W).__neural && (window as W).__neural._pastRolls) || []).map((r: W) => (r.log || []).map((h: W) => h.key as string)))
-/** two moves played on the hand that is dealt now (rigged: each attempt lands), the roll's states returned */
+/** two moves played on the hand that is dealt now (rigged: each attempt lands), in ONE roll; the roll's states returned.
+ *  PRESS476 (1 Dec 2026: CI run 46755190030, "premise: a roll under way, two moves in", received [false, true]). This took the
+ *  hand's first card, then its second, and counted the roll's STATES. At Mount the second card was "Americana from Mount", which
+ *  leaves the roll on that submission's own state, so after Back the next call's first card was the finish itself, and a landed
+ *  finish ENDS THE ROUND: the next roll started wherever the unrigged `start-pos` and `role` draws sent it (27 starts in 30 runs).
+ *  At Mounted Triangle, top, its second card, "Mounted Triangle Squeeze", lands back on Mounted Triangle: a move played and no
+ *  state added (`rollLog` keeps one row per state; `_closeRoll` files on the commit, `_rollActed`, for that very reason). A lottery
+ *  of draws no step rigged (CLAUDE.md §6.3), lost 1 run in 30 here, 5 of 5 with that start rigged. Now:
+ *    · ONLY TRANSITIONS THAT LAND ON A POSITION, as the card names its landing (`_tableLanding`: the first success row, the one the
+ *      rigged `outcome` draw takes). A submission card, or a transition onto a submission's own state (taking transitions by name
+ *      alone reached "Arm Triangle from Side Control" so), leaves a hand of finishes, and a finish ends the round; a position never does;
+ *    · BY NAME, not by the hand's order, which moves with the game clock (at Mount the second transition was "Mount to Armbar" in
+ *      4 runs of 5 and "Mount Control", which stays on Mount, in the fifth): the same two moves every run;
+ *    · the premise counts MOVES, as it says: two commits and no round ended, wherever they left the roll.
+ *  The claims of the journeys that call it are unchanged. */
 async function twoMoves(page: Page, j: any) {
+  const from = await beatCount(page)
   for (let n = 0; n < 2; n++) {
     await j.rig("resolve", [0.01]); await j.rig("outcome", [0.01])
-    const titles = await j.optionTitles()
-    expect(titles.length, "premise: a hand was dealt").toBeGreaterThan(0)
+    const titles: string[] = await page.evaluate(() => { const a = (window as W).__neural
+      const lands = (o: W) => { try { return a.nodes[a._tableLanding(a._actOf(o), a.playerRole, o.idx, a.currentPos)] } catch { return null } }
+      return (a._optList || []).filter((o: W) => a.nodes[o.idx].ty === "transitions" && lands(o)?.ty === "positions").map((o: W) => a.nodes[o.idx].t as string).sort() })
+    expect(titles.length, "premise: a transition that lands on a position was dealt").toBeGreaterThan(0)
     await j.pick(titles[Math.min(n, titles.length - 1)])
     await j.nextHand()
   }
   await frames(page, 1500)
+  const beats = await beatsFrom(page, from)
   const r = await page.evaluate(() => { const a = (window as W).__neural; return { states: (a.rollLog || []).map((h: W) => h.key as string), played: !!a._played } })
-  expect([r.states.length >= 2, r.played], "premise: a roll under way, two moves in").toEqual([true, true])
+  expect([beats.filter((b) => b === "commit").length, beats.filter((b) => b === "roll_end").length, r.played], "premise: a roll under way, two moves in (two commits, no round ended)").toEqual([2, 0, true])
   return r.states
 }
 
@@ -291,17 +309,9 @@ for (const size of SIZES) {
 
     test(`a roll two moves in is closed by one press, filed with its states, and picked up from Last rolls; nothing else is stored (${size.width})`, async ({ page }) => {
       const { j } = await arrived(page)
-      for (let n = 0; n < 2; n++) {
-        await j.rig("resolve", [0.01]); await j.rig("outcome", [0.01])
-        const titles = await j.optionTitles()
-        expect(titles.length, "premise: a hand was dealt").toBeGreaterThan(0)
-        await j.pick(titles[Math.min(n, titles.length - 1)])
-        await j.nextHand()
-      }
-      await j.advance(1500)
+      await twoMoves(page, j)   // PRESS476: the helper's one rule (two transitions by name in one roll, counted as moves)
       await page.waitForTimeout(700) // the record's own debounce: what the moves stored is written before the press
       const roll = await page.evaluate(() => { const a = (window as W).__neural; return { states: (a.rollLog || []).map((h: W) => h.key as string), played: !!a._played, start: a.rollLog[0].idx as number, role: a.rollLog[0].role as string } })
-      expect([roll.states.length >= 2, roll.played], "premise: a roll under way, with moves played").toEqual([true, true])
       const before = await stored(page), past0 = await page.evaluate(() => ((window as W).__neural._pastRolls || []).length as number), from = await beatCount(page)
       const at = await bare(page)
       expect(at, "premise: a point of bare map").not.toBeNull()
@@ -339,16 +349,8 @@ for (const size of SIZES) {
     // reload (sessionStorage) → red at "a reload empties Last rolls, as before"; H3 another owner takes it → tests/shelf_handover.test.mjs.
     if (size.width !== 1440) test(`Back after a close keeps the roll the close filed: Last rolls holds it, Forward too, Roll from here picks it up, and a reload empties it as before (${size.width})`, async ({ page }) => {
       const { j } = await arrived(page)
-      for (let n = 0; n < 2; n++) {
-        await j.rig("resolve", [0.01]); await j.rig("outcome", [0.01])
-        const titles = await j.optionTitles()
-        expect(titles.length, "premise: a hand was dealt").toBeGreaterThan(0)
-        await j.pick(titles[Math.min(n, titles.length - 1)])
-        await j.nextHand()
-      }
-      await j.advance(1500)
+      await twoMoves(page, j)   // PRESS476: the helper's one rule (two transitions by name in one roll, counted as moves)
       const roll = await page.evaluate(() => { const a = (window as W).__neural; return { states: (a.rollLog || []).map((h: W) => h.key as string), start: a.rollLog[0].idx as number, role: a.rollLog[0].role as string, address: location.pathname } })
-      expect(roll.states.length, "premise: a roll under way, two moves in").toBeGreaterThanOrEqual(2)
       const at = await bare(page)
       expect(at, "premise: a point of bare map").not.toBeNull()
       await press(page, at!)

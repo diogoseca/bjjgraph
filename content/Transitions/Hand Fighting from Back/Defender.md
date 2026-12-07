@@ -56,7 +56,7 @@ description: "How to counter hand fighting defense from back control in BJJ. Mai
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Attacking the back: why switch your choking arm instead of fighting their two-on-one directly?",
+      "name": "Back Control, their two-on-one: what does switching choke arms gain?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The opponent's two-on-one grip provides inherent mechanical advantage with both hands controlling one arm. Fighting directly into this structure is a losing strength proposition. Switching arms forces them to release established grips and redirect both hands to a completely new threat, creating a transition window where your fresh arm can advance past their scrambling defense before new grips stabilize."
@@ -64,7 +64,7 @@ description: "How to counter hand fighting defense from back control in BJJ. Mai
     },
     {
       "@type": "Question",
-      "name": "Holding the back: how do you adjust once they start systematic hand fighting?",
+      "name": "Back Control, they start steady hand fighting: how do you adjust?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Tighten chest-to-back connection to eliminate escape space, squeeze hooks or body triangle to increase compression and drain grip endurance, and ensure your control arm maintains strong harness position. Adjust your angle so your choking arm side is higher, making it harder for them to strip your arm downward. Consider transitioning to gift wrap if their hand fighting is consistently defeating your direct choke attempts."
@@ -72,7 +72,7 @@ description: "How to counter hand fighting defense from back control in BJJ. Mai
     },
     {
       "@type": "Question",
-      "name": "How does your opponent's hand fighting commitment create vulnerabilities you can exploit?",
+      "name": "Back Control, they commit to hand fighting: what leaves them open?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When both of opponent's hands are committed to your choking arm, they cannot frame against your chest pressure, address your hooks, or initiate hip escape simultaneously. This creates opportunities for gift wrap entries with your control arm, tighter body compression through hooks, and positional adjustments that worsen their escape angle. Their narrow defensive focus trades overall positional defense for localized arm control."
@@ -80,7 +80,7 @@ description: "How to counter hand fighting defense from back control in BJJ. Mai
     },
     {
       "@type": "Question",
-      "name": "Holding the back: your choking arm is stripped shallow but not cleared. What do you do?",
+      "name": "Back Control, choke arm pulled shallow, not cleared: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Drive your elbow tight against their ribcage and re-pummel underneath their gripping hands to regain deeper neck access. Use a swimming motion with your forearm to slide under their wrist control rather than pulling directly against their grip. Simultaneously tighten your control arm harness to limit their ability to adjust body position during the re-pummel sequence. This approach recovers attacking position without the risks of a full arm switch."
@@ -88,7 +88,7 @@ description: "How to counter hand fighting defense from back control in BJJ. Mai
     },
     {
       "@type": "Question",
-      "name": "Holding the back: when do you switch from choke hunting to positional maintenance?",
+      "name": "Back Control: when do you stop hunting chokes and just hold position?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Transition to positional maintenance when repeated choke attempts are being consistently defeated and your arms are fatiguing. Focus on maintaining hooks, chest pressure, and basic harness control while using body compression to drain opponent's grip endurance over time. A patient approach preserves your energy advantage and allows you to re-attack when their defensive grips weaken from sustained isometric effort against your body weight and squeeze pressure."
@@ -163,7 +163,7 @@ description: "How to counter hand fighting defense from back control in BJJ. Mai
       "name": "Finish Every Rear Naked Choke, Even If They Hand Fight!",
       "description": "Hand Fighting from Back (Defender) film study: Finish Every Rear Naked Choke, Even If They Hand Fight!.",
       "thumbnailUrl": "https://i.ytimg.com/vi/51cmLSANvsw/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/51cmLSANvsw",
+      "embedUrl": "https://www.youtube.com/embed/51cmLSANvsw?start=35",
       "url": "https://www.youtube.com/watch?v=51cmLSANvsw",
       "duration": "PT153S"
     }
@@ -197,9 +197,9 @@ Advanced back controllers use hand fighting exchanges as opportunities rather th
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=51cmLSANvsw)
+![](https://www.youtube.com/watch?v=51cmLSANvsw&start=35)
 
-<p class="clip-credit"><strong>Finish Every Rear Naked Choke, Even If They Hand Fight!</strong> · 2:33 · <a href="https://www.youtube.com/watch?v=51cmLSANvsw" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Finish Every Rear Naked Choke, Even If They Hand Fight!</strong> · 2:33 · <a href="https://www.youtube.com/watch?v=51cmLSANvsw&t=35s" rel="noopener">Watch on YouTube from 0:35</a></p>
 
 </div>
 

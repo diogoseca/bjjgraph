@@ -457,6 +457,7 @@
         "title": "Super tight Armbar from high mount",
         "channel": "Carlson Gracie Jiu-Jitsu Team Melbourne FL",
         "duration": 109,
+        "start": 25,
         "front": true
       },
       {
@@ -690,7 +691,6 @@
             "duration": 119,
             "vertical": false,
             "start": 38,
-            "front": true,
             "verified": "2026-11-09"
           }
         ]

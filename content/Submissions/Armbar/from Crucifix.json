@@ -791,6 +791,7 @@
         "title": "opponent turtled – crucifix arm bar",
         "channel": "Prodigy MMA Australia",
         "duration": 129,
+        "start": 35,
         "vertical": false,
         "front": true
       },
@@ -1155,7 +1156,6 @@
             "duration": 119,
             "vertical": false,
             "start": 23,
-            "front": true,
             "verified": "2026-11-04"
           }
         ]

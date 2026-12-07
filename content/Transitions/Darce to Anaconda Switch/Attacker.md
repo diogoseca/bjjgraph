@@ -195,7 +195,7 @@ description: "Master the attacking mechanics of the Darce to Anaconda Switch. Le
       "name": "Darce Choke to Anaconda \u0026 Vice Versa",
       "description": "Darce to Anaconda Switch (Attacker) film study: Darce Choke to Anaconda \u0026 Vice Versa.",
       "thumbnailUrl": "https://i.ytimg.com/vi/G3MRCCrK6Z0/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/G3MRCCrK6Z0",
+      "embedUrl": "https://www.youtube.com/embed/G3MRCCrK6Z0?start=127",
       "url": "https://www.youtube.com/watch?v=G3MRCCrK6Z0",
       "duration": "PT211S"
     }
@@ -225,9 +225,9 @@ The Darce to Anaconda Switch from the attacker's perspective involves a calculat
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=G3MRCCrK6Z0)
+![](https://www.youtube.com/watch?v=G3MRCCrK6Z0&start=127)
 
-<p class="clip-credit"><strong>Darce Choke to Anaconda &amp; Vice Versa</strong> · 3:31 · <a href="https://www.youtube.com/watch?v=G3MRCCrK6Z0" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Darce Choke to Anaconda &amp; Vice Versa</strong> · 3:31 · <a href="https://www.youtube.com/watch?v=G3MRCCrK6Z0&t=127s" rel="noopener">Watch on YouTube from 2:07</a></p>
 
 </div>
 

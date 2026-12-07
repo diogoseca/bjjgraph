@@ -529,7 +529,7 @@
   },
   "flashcards_family": [
     {
-      "question": "What is the fundamental control mechanism that defines every variant of Twister Control?",
+      "question": "Twister Control: what control mechanism defines every variant?",
       "answer": "Every variant of Twister Control forces rotational torque through the spine so the shoulders face one direction while the hips face another. This misalignment prevents the core from firing in a coordinated way, which is what normally powers bridges, hip escapes, and explosive scrambles. Whether the entry is from the truck or a lateral side-control configuration, the shared engine is spinal rotation under load rather than simple pinning weight. Break the rotation and you no longer have Twister Control regardless of which variant you started in.",
       "distractors": {
         "plausible": [
@@ -540,10 +540,11 @@
           "Squaring hips to match shoulders"
         ]
       },
-      "answer_line": "Spinal rotation, shoulders vs hips"
+      "answer_line": "Spinal rotation, shoulders vs hips",
+      "id": "dfc85ffd"
     },
     {
-      "question": "Why is trapping a leg the non-negotiable foundation of every Twister Control variant?",
+      "question": "Twister Control: why does every variant need a trapped leg?",
       "answer": "Trapping a leg is what anchors the lower half of the body so the spine can be torqued against it. Without leg control the opponent simply turns their hips to follow their shoulders, realigns the spine, and turns into you to recover guard. The leg acts as the fixed point around which rotation is generated, so the moment it comes free the entire rotational constraint collapses. This is why leg retention takes priority over any upper-body attack in every variant of the position.",
       "answer_line": "Trapped leg anchors the spine twist",
       "distractors": {
@@ -554,10 +555,11 @@
         "trap": [
           "Free the legs to twist harder"
         ]
-      }
+      },
+      "id": "348bb9de"
     },
     {
-      "question": "How does spinal rotation simultaneously compromise multiple defensive systems for the bottom player?",
+      "question": "Twister Control: how does the twist hurt the bottom player's escapes?",
       "answer": "The twist creates systemic mechanical failure rather than defeating a single defense. The rotated core cannot generate the explosive bridge or the hip-escape movement in its normal direction, so the two primary escape engines are neutralized at once. The same rotation compresses the ribcage and restricts breathing, which accelerates fatigue and erodes composure over time. Because several systems fail together, the bottom player cannot solve the position by addressing any one problem in isolation.",
       "answer_line": "Kills bridge + hip-escape at once",
       "distractors": {
@@ -568,10 +570,11 @@
         "trap": [
           "Turn away to reset your hips"
         ]
-      }
+      },
+      "id": "eb5654b3"
     },
     {
-      "question": "Why is Twister Control a transitional hub rather than a position to hold indefinitely?",
+      "question": "Twister Control: what is it best used as, rather than a long hold?",
       "answer": "The spinal torque is moderately expensive to maintain and demands constant readjustment as the opponent works to realign, so holding it statically bleeds energy and eventually leaks control. Instead the position functions as a launch point for multiple attacks: the twister itself, guillotines and neck cranks, calf slicers and banana splits, and a clean back take. Elite play reads the opponent's defensive reaction and takes whatever attack that reaction opens rather than fixating on the namesake finish. The strategic rule is finish quickly or advance to more stable control before the position decays.",
       "answer_line": "Launch pad for multiple attacks",
       "distractors": {
@@ -582,7 +585,8 @@
         "trap": [
           "Crank the neck, give up the back"
         ]
-      }
+      },
+      "id": "46f39b78"
     },
     {
       "question": "In Twister Control, what signals the bottom player's escape is coming?",
@@ -629,7 +633,7 @@
   ],
   "flashcards_position": [
     {
-      "question": "What structural configuration defines Twister Control and separates it from ordinary back exposure?",
+      "question": "Twister Control: what setup sets it apart from plain back exposure?",
       "answer": "Twister Control combines a truck-style upper-body attachment with control of one of the opponent's legs, forcing the shoulders and hips to face in opposing directions. This shoulder-hip misalignment loads the spine into rotation, which is the defining feature rather than the neck-and-arm focus of standard back control. The trapped leg anchors the lower body so the rotation cannot be neutralized simply by squaring the hips. Without simultaneous leg capture and upper-body attachment the position collapses into ordinary back exposure with no torque.",
       "answer_line": "Truck + trapped leg torque spine",
       "distractors": {
@@ -640,10 +644,11 @@
         "trap": [
           "Crank the neck, forget the legs"
         ]
-      }
+      },
+      "id": "ec2bc57a"
     },
     {
-      "question": "Why is control of one leg considered the foundational anchor of the entire Twister Control position?",
+      "question": "Twister Control: what does trapping one leg stop them from doing?",
       "answer": "The captured leg immobilizes the lower half of the body so that the hips cannot rotate back into alignment with the shoulders. Because spinal torque depends on the shoulders and hips pointing different directions, freeing that leg lets the bottom player square up and instantly relieve the twist. The leg control also prevents the bottom player from turning in toward the top player, which is the primary route out of the rotation. This is why the source treats leg retention as the load-bearing foundation from which every attack in the position flows.",
       "answer_line": "Stops hips squaring to shoulders",
       "distractors": {
@@ -654,10 +659,11 @@
         "trap": [
           "Drop the leg to crank the neck"
         ]
-      }
+      },
+      "id": "10a121a7"
     },
     {
-      "question": "How does the spinal rotation in Twister Control compromise the trapped player's defenses?",
+      "question": "Twister Control: what escape power does the spine twist take away?",
       "answer": "Twisting the spine while it is under load places the core musculature in a lengthened, disadvantaged position, so it cannot generate the explosive bridging and hip-escape movements that normally power escapes. The same rotation combined with the top player's pressure restricts breathing, which accelerates fatigue over time. Because multiple defensive systems fail at once, the position produces systemic mechanical failure rather than a single isolated weakness. This coupling of immobilization, torque, and restricted breathing is what makes the configuration so difficult to survive independent of who holds it.",
       "answer_line": "Spine torque disables core bridging",
       "distractors": {
@@ -668,10 +674,11 @@
         "trap": [
           "Turn into it to relieve the crank"
         ]
-      }
+      },
+      "id": "75fcdfa0"
     },
     {
-      "question": "How does misaligning the shoulders and hips generate Twister Control's torque?",
+      "question": "Twister Control: what do their shoulders and hips do to create torque?",
       "answer": "The torque in Twister Control comes entirely from the shoulders and hips being driven to face different directions while both ends are controlled. The upper-body attachment pulls the shoulders one way while the trapped leg holds the hips the other way, so the spine becomes the axis absorbing the difference. The greater the angular separation between the two, the higher the rotational stress through the spinal column. Reducing that separation, by either player's action, is the single most direct way the position is weakened or strengthened.",
       "answer_line": "Opposing directions torque the spine",
       "distractors": {
@@ -682,7 +689,8 @@
         "trap": [
           "Turn shoulders away from your hips"
         ]
-      }
+      },
+      "id": "ddc5ab68"
     },
     {
       "question": "Why is Twister Control regarded as inherently transitional rather than a stable holding position?",

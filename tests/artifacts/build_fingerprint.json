@@ -3,24 +3,24 @@
   "app_provenance": {
    "command": "npm run regenerate:neural",
    "esbuild": "0.27.0",
-   "git_head": "6db8b2697d41404b654b9afa29367a9f3e9108c0",
+   "git_head": "b8119ae39c9fd63039e952a672cc1658c3b0a4e3",
    "inputs": {
-    "tree": "142850b11594323f724dfbafeb5fe7080f04d519"
+    "tree": "dd37e89d6c81cb4bf40c68fcfa8b068f17c9d24c"
    },
-   "package_version": "1.306.2",
+   "package_version": "1.363.0",
    "rows_from": "neural/dist",
    "schema": "app-assets-rebuild-v2"
   },
-  "capture_tree": "/home/user/tmp-pw/mapshows/capture-s3/capture/caps3-beb63d38f/pr-card-carry-beb63d38f",
+  "capture_tree": "/home/user/bjj-orchestrator/scratch/videos/capture/capv2-543bdad00/pr-vid2-543bdad00",
   "content_provenance": {
-   "capture_git_head": "beb63d38fee2a5a3ceb204efca292bd569310cfd",
-   "capture_id": "cd435700c773464cabf1c784e1d8adda",
+   "capture_git_head": "543bdad00c4f41780bf79b898472fff29a34b911",
+   "capture_id": "37375d20872f46139a08c2624936f7d8",
    "content_clean_at_end": true,
    "content_clean_at_start": true,
    "content_files": 6331,
    "content_md": 4549,
    "content_scope": "content-excluding-obsidian-v1",
-   "content_tree": "d1dff09980bef16e6a3f6519464ed5019fa242c1",
+   "content_tree": "afe3cccc77d53d3f26cf96861581ceb657f23c8b",
    "dirty_paths_end": [],
    "dirty_paths_start": [],
    "environment_assertions": {
@@ -45,11 +45,11 @@
    },
    "output_identity": {
     "files": 15836,
-    "sha256": "f7047cdd34958ec82618e9febad494e7dd039e5a22e55133ae43256b8d02f18a"
+    "sha256": "d5c8a40a9d2426766ea3e9f32a1b756118692a05291b80f40622cd7777b1519c"
    },
    "output_roots": [
     "/home/user/bjj-orchestrator/qz/capture-origin-coherence-p2b/source/public",
-    "/home/user/tmp-pw/mapshows/capture-s3/capture/caps3-beb63d38f/pr-card-carry-beb63d38f"
+    "/home/user/bjj-orchestrator/scratch/videos/capture/capv2-543bdad00/pr-vid2-543bdad00"
    ],
    "schema": "quartz-content-provenance-v1",
    "state": "complete"
@@ -65,31 +65,31 @@
     "sha256": "8352bf3a40a1d42443b5fbfaa7e3f7a41bbbd33c8dcecdc2d168c1406146e98d"
    },
    "static/neural/app/game-model.worker.js": {
-    "bytes": 2695,
-    "sha256": "169240e307573d910fc3ed8f070b436c9b676b9b0d0baaa89f593ddbbe50a32d"
+    "bytes": 2869,
+    "sha256": "ed2ce100b4bba1d512c07944c1322ab31c7b3695f9f86ef7155205b6cdbe9f12"
    },
    "static/neural/app/game-study.js": {
-    "bytes": 78940,
-    "sha256": "424326c97230219ebce53688f6582af66e032d49b62c77455fc3ea3535816705",
+    "bytes": 78867,
+    "sha256": "acbbbc79d5d0ad5f6e29b743eb88cf580154fb0fc3ee485469b65f82a029a5f9",
     "version_token": "normalised"
    },
    "static/neural/app/game-study.worker.js": {
-    "bytes": 111618,
-    "sha256": "c0f553627e6410301d96ddf743afe040605d7de1821c2c548a9b0fd24c2618d5",
+    "bytes": 112379,
+    "sha256": "8d331514420513855429893a773595d4adf3fbdf375685b3b10472c8d2b76e56",
     "version_token": "normalised"
    },
    "static/neural/app/game-values.js": {
     "bytes": 28182,
-    "sha256": "c485bf14126ddd1b3841d72464806d72b5ef5b92c51525a84c6407964884be9b",
+    "sha256": "b459588657df15ee3ba940b69149c27afb8d3b9ab3db9e8971ff45b2c6853601",
     "version_token": "normalised"
    },
-   "static/neural/app/game-worker-core-0b2828268d2460f0a183b185c6f742fb3c456decc40d4ffa1ceba1d574889a65.js": {
-    "bytes": 70436,
-    "sha256": "0b2828268d2460f0a183b185c6f742fb3c456decc40d4ffa1ceba1d574889a65"
+   "static/neural/app/game-worker-core-8fb4c67157d70782121019ffbc7f87e314d074d425c0f16df7c9ac919deb3f75.js": {
+    "bytes": 72202,
+    "sha256": "8fb4c67157d70782121019ffbc7f87e314d074d425c0f16df7c9ac919deb3f75"
    },
    "static/neural/app/gameplan.js": {
-    "bytes": 57016,
-    "sha256": "2f5924680eb8df2fbbd51aa849d7dfccb19db963ba46c54bbb7e7695176eb2e0"
+    "bytes": 73287,
+    "sha256": "5fc47fc2872b4866d48cedcdc315df34b9d992ff5674ca4985839f2a655c950f"
    },
    "static/neural/app/mastery-gold.js": {
     "bytes": 892,
@@ -100,17 +100,17 @@
     "sha256": "552d6a03737c7fcc250900481e8fcdcc9b82219c1e6615efd9669c7751ba2f21"
    },
    "static/neural/app/neural.js": {
-    "bytes": 814280,
-    "sha256": "f970b02d466987b92cb46280d090d6e356c19c99f1a84aaa90ff94c3a9a44919",
+    "bytes": 820183,
+    "sha256": "1fbbd086e22cfd67e608f2ce4a9a791538e098d24e59241d057426e3fe6ae6a4",
     "version_token": "normalised"
    },
    "static/neural/app/reader.js": {
-    "bytes": 44667,
-    "sha256": "8b41a26a704ec581ff0d4e87cf28c6843cb7a01aa9c7bde63b48767b245229c3"
+    "bytes": 50104,
+    "sha256": "25b9884bd5ba00070dc9b84502fc7ad5140ce289e03a939ada0c98a36d9dfeb1"
    },
    "static/neural/app/reading.css": {
-    "bytes": 10671,
-    "sha256": "a56e20be4a20107ceaafa39e633be0ffc94acd9fc6e04c4e6d4254e9251b9a25"
+    "bytes": 11787,
+    "sha256": "38e2c24d81eacba354a99483b32337a74d250360d8a610a5413e0400669187ea"
    },
    "static/neural/app/reference.css": {
     "bytes": 15146,
@@ -170,15 +170,15 @@
   "tags": 73
  },
  "census": {
-  "article_headings": 90037,
-  "article_links": 193946,
+  "article_headings": 90051,
+  "article_links": 194122,
   "files": 15836,
   "gzip_files": 1,
   "head_links": 49199,
   "html_pages": 6142,
-  "jsonld_blocks": 31097,
+  "jsonld_blocks": 31111,
   "meta_tags": 128627,
-  "outside_links": 144984,
+  "outside_links": 144998,
   "pages_with_article": 6131,
   "pages_with_canonical": 6134,
   "pages_with_description": 6137,
@@ -201,7 +201,7 @@
   "DefinedTerm": 3075,
   "FAQPage": 3085,
   "HowTo": 2935,
-  "ItemList": 3864,
+  "ItemList": 3878,
   "Organization": 6131,
   "WebApplication": 2,
   "WebPage": 5894,

@@ -74,7 +74,7 @@ description: "Complete attacking guide for the Half Guard to X-Guard transition.
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What body position adjustment is critical before inserting the butterfly hook from half guard?",
+      "name": "Half Guard to X-Guard: how must you move before the butterfly hook?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "You must hip escape to create an angle that positions your hips underneath the opponent before inserting the butterfly hook. Attempting hook insertion while flat on your back allows the top player to drive crossface pressure and flatten you, making the transition impossible. The hip escape creates the space and angle needed to thread your leg behind their knee joint."
@@ -82,7 +82,7 @@ description: "Complete attacking guide for the Half Guard to X-Guard transition.
     },
     {
       "@type": "Question",
-      "name": "They crossface heavily as you hip escape for X-guard — how do you adjust your entry?",
+      "name": "X-Guard entry, heavy crossface on your hip escape: how do you adjust?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When heavy crossface prevents standard hip escape, redirect into a deep half guard entry instead, using the opponent's forward pressure to assist getting underneath them. From deep half, you can then thread into X-Guard from an even deeper angle. Alternatively, frame against the crossface with your forearm to create enough space for a quick hip escape, then immediately insert the hook before they can re-establish flattening pressure."
@@ -90,7 +90,7 @@ description: "Complete attacking guide for the Half Guard to X-Guard transition.
     },
     {
       "@type": "Question",
-      "name": "What grip must you establish on the opponent's leg during the transition and why is it critical?",
+      "name": "Half Guard to X-Guard: what leg grip do you get once the hook is in?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "You must grip the opponent's trapped ankle with your near hand as soon as the butterfly hook is inserted. This ankle grip prevents the opponent from stepping back to extract their leg from the X-Guard configuration. Without this grip, even a deep butterfly hook can be defeated by the opponent simply backstopping and pulling their knee free of your hook through hip extension."
@@ -98,7 +98,7 @@ description: "Complete attacking guide for the Half Guard to X-Guard transition.
     },
     {
       "@type": "Question",
-      "name": "When should you release the half guard leg trap during the transition to X-Guard?",
+      "name": "Half Guard to X-Guard: when do you let go of their trapped leg?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Release the half guard leg trap only after both X-Guard hooks are securely established - the inside butterfly hook behind the knee and the outside leg crossing the hip line. Premature release of the leg trap before hooks are set gives the opponent a free leg to step out and pass. The half guard trap serves as insurance throughout the transition until the X-Guard control structure is complete."
@@ -106,7 +106,7 @@ description: "Complete attacking guide for the Half Guard to X-Guard transition.
     },
     {
       "@type": "Question",
-      "name": "They stand up as you insert the butterfly hook for X-guard — what opportunity is that?",
+      "name": "X-Guard entry, they stand as you hook in: how do you follow them?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "An opponent standing up actually improves your X-Guard entry by creating space underneath for you to slide into position. Follow their upward movement by deepening your hooks and elevating your hips. Their standing posture makes them more vulnerable to X-Guard sweeps because they have a higher center of gravity and reduced ability to use chest pressure to collapse your guard structure."
@@ -114,7 +114,7 @@ description: "Complete attacking guide for the Half Guard to X-Guard transition.
     },
     {
       "@type": "Question",
-      "name": "What is the correct upper body alignment once X-Guard hooks are fully established?",
+      "name": "X-Guard, hooks set: how should your upper body line up with their leg?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Your upper body should be positioned perpendicular to the opponent's trapped leg, forming a T-shape. This perpendicular alignment maximizes sweeping leverage and creates multiple directional threats. If your body remains parallel to their trapped leg, your sweeping angles are limited and the opponent can more easily predict and defend your single available sweep direction."
@@ -189,7 +189,7 @@ description: "Complete attacking guide for the Half Guard to X-Guard transition.
       "name": "X-Guard Entry from Half Guard",
       "description": "Half Guard to X-Guard (Attacker) film study: X-Guard Entry from Half Guard.",
       "thumbnailUrl": "https://i.ytimg.com/vi/MVpjF7Pd8IA/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/MVpjF7Pd8IA",
+      "embedUrl": "https://www.youtube.com/embed/MVpjF7Pd8IA?start=100",
       "url": "https://www.youtube.com/watch?v=MVpjF7Pd8IA",
       "duration": "PT341S"
     }
@@ -219,9 +219,9 @@ As the attacker executing the Half Guard to X-Guard transition, your objective i
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=MVpjF7Pd8IA)
+![](https://www.youtube.com/watch?v=MVpjF7Pd8IA&start=100)
 
-<p class="clip-credit"><strong>X-Guard Entry from Half Guard</strong> · 5:41 · <a href="https://www.youtube.com/watch?v=MVpjF7Pd8IA" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>X-Guard Entry from Half Guard</strong> · 5:41 · <a href="https://www.youtube.com/watch?v=MVpjF7Pd8IA&t=100s" rel="noopener">Watch on YouTube from 1:40</a></p>
 
 </div>
 

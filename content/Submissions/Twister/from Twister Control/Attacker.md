@@ -100,7 +100,7 @@ description: "Learn to execute the Twister from Twister Control with step-by-ste
     },
     {
       "@type": "Question",
-      "name": "How should you immediately respond when your partner taps to the Twister?",
+      "name": "Twister, your partner taps: in what order do you release?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately release all head and neck control first, then release upper body grips to allow the opponent to turn face-up naturally. Next, slowly unwind the leg entanglement without pulling or twisting. Apply zero force during the entire release sequence and let the opponent move at their own pace. Verbally check with your partner after release to confirm they are uninjured and okay to continue training."
@@ -108,7 +108,7 @@ description: "Learn to execute the Twister from Twister Control with step-by-ste
     },
     {
       "@type": "Question",
-      "name": "Your opponent starts turning into you to reduce spinal rotation — how do you respond?",
+      "name": "Twister, they turn into you to ease the twist: how do you respond?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Increase pressure through your leg entanglement to resist their hip rotation and maintain the spinal torque angle. If they successfully reduce some rotation, recognize that their neck becomes more exposed as they turn toward you, opening opportunities for guillotine variations or front headlock transitions. The key is to exploit what the defensive reaction gives you rather than fighting exclusively to maintain the original Twister angle."
@@ -180,6 +180,16 @@ description: "Learn to execute the Twister from Twister Control with step-by-ste
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "Twister from Twister Side Control",
+      "description": "Twister from Twister Control (Attacker) film study: Twister from Twister Side Control.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/bZzMfZsAUAc/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/bZzMfZsAUAc?start=20",
+      "url": "https://www.youtube.com/watch?v=bZzMfZsAUAc",
+      "duration": "PT94S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "Twister",
       "description": "Twister from Twister Control (Attacker) film study: Twister.",
       "thumbnailUrl": "https://i.ytimg.com/vi/FjWN_aBp2eE/hqdefault.jpg",
@@ -211,6 +221,14 @@ Attacking with the Twister from Twister Control requires mastery of the sequenti
 
 <p class="section-subtitle">Watch Twister from Twister Control (Attacker) in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=bZzMfZsAUAc&start=20)
+
+<p class="clip-credit"><strong>Twister from Twister Side Control</strong> · 1:34 · <a href="https://www.youtube.com/watch?v=bZzMfZsAUAc&t=20s" rel="noopener">Watch on YouTube from 0:20</a></p>
+
+</div>
 
 <div class="film-clip">
 

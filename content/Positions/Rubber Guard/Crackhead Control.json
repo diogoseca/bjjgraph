@@ -593,7 +593,7 @@
   },
   "flashcards_position": [
     {
-      "question": "Crackhead Control (position): What matters when you start with broken posture?",
+      "question": "Crackhead Control: what do you need before your first leg goes high?",
       "answer": "Establish the first high leg and its hand support before adding the second leg.",
       "answer_line": "Start with broken posture",
       "distractors": {
@@ -604,10 +604,11 @@
         "trap": [
           "Force a trapped joint to move"
         ]
-      }
+      },
+      "id": "08e7a8ed"
     },
     {
-      "question": "Crackhead Control (position): What matters when you bring the second leg high?",
+      "question": "Crackhead Control: how do you reinforce the clinch?",
       "answer": "Reinforce the clinch without forcing the knees beyond a comfortable hip angle.",
       "answer_line": "Bring the second leg high",
       "distractors": {
@@ -618,10 +619,11 @@
         "trap": [
           "Force a trapped joint to move"
         ]
-      }
+      },
+      "id": "1daa54bf"
     },
     {
-      "question": "Crackhead Control (position): What matters when you track both elbows?",
+      "question": "Crackhead Control: what do you watch to know if an arm is isolated?",
       "answer": "Do not assume that high legs alone have isolated an arm or completed Dead Orchard.",
       "answer_line": "Track both elbows",
       "distractors": {
@@ -632,10 +634,11 @@
         "trap": [
           "Force a trapped joint to move"
         ]
-      }
+      },
+      "id": "fff973f8"
     },
     {
-      "question": "Crackhead Control (position): What matters when you keep knees close?",
+      "question": "Crackhead Control: how do you stay tight without pulling your feet?",
       "answer": "Use hip position and connected leg pressure rather than pulling the feet against fixed knees.",
       "answer_line": "Keep knees close",
       "distractors": {
@@ -646,10 +649,11 @@
         "trap": [
           "Force a trapped joint to move"
         ]
-      }
+      },
+      "id": "8c90ace3"
     },
     {
-      "question": "Crackhead Control (position): What matters when you return to one-leg control?",
+      "question": "Crackhead Control, you need Mission Control again: what do you do?",
       "answer": "Lower the reinforcing leg while preserving the first shin connection if you need Mission Control again.",
       "answer_line": "Return to one-leg control",
       "distractors": {
@@ -660,10 +664,11 @@
         "trap": [
           "Force a trapped joint to move"
         ]
-      }
+      },
+      "id": "9388ce37"
     },
     {
-      "question": "Crackhead Control (position): What matters when you open against a stack?",
+      "question": "Crackhead Control, they crush your upper back: what do you do?",
       "answer": "Release and frame when the opponent compresses your upper back or you cannot comfortably maintain the clinch.",
       "answer_line": "Open against a stack",
       "distractors": {
@@ -674,7 +679,8 @@
         "trap": [
           "Force a trapped joint to move"
         ]
-      }
+      },
+      "id": "f997f998"
     },
     {
       "question": "Crackhead Control (position): What configuration must exist before this sequence?",

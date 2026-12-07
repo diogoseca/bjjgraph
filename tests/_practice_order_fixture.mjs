@@ -10,7 +10,7 @@
 // Oldest first asks the light decks first; worth asks the heavy positions first.
 import { readFileSync, readdirSync } from "node:fs";
 import { resolve } from "node:path";
-import { ngKnowledgeQuestionHash } from "../neural/src/knowledge-profile.src.js";
+import { ngKnowledgeQuestionHash, ngKnowledgeCardKey } from "../neural/src/knowledge-profile.src.js";
 import { ngWireScoreWeights } from "../neural/src/wire-keys.src.js";
 
 export const ORDER_DAY = 20770;
@@ -22,7 +22,7 @@ export function orderFixture(dir, day = ORDER_DAY) {
   const cards = {};
   for (const f of readdirSync(resolve(dir, "flashcards")).sort()) if (f !== "_index.json") Object.assign(cards, JSON.parse(readFileSync(resolve(dir, "flashcards", f), "utf8")));
   const shared = new Set(Object.keys(manifest.shared || {}));
-  const own = (dk) => (cards[dk] ? cards[dk].cards : []).map((c) => ngKnowledgeQuestionHash(c.q)).filter((q) => !shared.has(q));
+  const own = (dk) => (cards[dk] ? cards[dk].cards : []).map((c) => ngKnowledgeCardKey(c)).filter((q) => !shared.has(q));
   // by what ONE card weighs (the deck's weight over its cards: the rating's unit, what the order prices a card at)
   const unit = (k) => w[k] / cards[k].cards.length;
   const seats = Object.keys(w).filter((k) => /\|(Top|Bottom)$/.test(k) && w[k] > 0 && own(k).length >= 5)
@@ -51,7 +51,7 @@ export function secondVisitFixture(dir, day = ORDER_DAY) {
   const cards = {};
   for (const f of readdirSync(resolve(dir, "flashcards")).sort()) if (f !== "_index.json" && !f.startsWith("live-")) Object.assign(cards, JSON.parse(readFileSync(resolve(dir, "flashcards", f), "utf8")));
   const shared = new Set(Object.keys(manifest.shared || {}));
-  const own = (dk) => (cards[dk] ? cards[dk].cards : []).map((c) => ngKnowledgeQuestionHash(c.q)).filter((q) => !shared.has(q));
+  const own = (dk) => (cards[dk] ? cards[dk].cards : []).map((c) => ngKnowledgeCardKey(c)).filter((q) => !shared.has(q));
   const unit = (k) => w[k] / cards[k].cards.length;
   const deck = Object.keys(w).filter((k) => /\|(Top|Bottom)$/.test(k) && w[k] > 0 && cards[k] && own(k).length >= 8)
     .sort((a, b) => unit(b) - unit(a) || (a < b ? -1 : 1))[0];
@@ -92,7 +92,7 @@ export async function unpricedOwedFixture(dir, day = ORDER_DAY) {
   for (const f of readdirSync(resolve(dir, "flashcards")).sort()) if (f !== "_index.json") Object.assign(cards, JSON.parse(readFileSync(resolve(dir, "flashcards", f), "utf8")));
   const deck = Object.keys(a.flashcards.decks).filter((k) => !(k in W) && cards[k] && cards[k].cards.length && (() => { const i = a.nodeForKey(k); return i >= 0 && a.rsAllowsIdx(i); })()).sort()[0];
   if (!deck) throw new Error("no deck allowed in gi without a gi weight");
-  const qh = ngKnowledgeQuestionHash(cards[deck].cards[0].q);
+  const qh = ngKnowledgeCardKey(cards[deck].cards[0]);
   blob.srs[deck] = { [qh]: [day - 2, 3, day - 5] }; blob.stage[deck] = { [qh]: 1 };
   return { ...fx, blob, unpriced: deck };
 }
@@ -109,7 +109,7 @@ export function guardFixture(dir, day = ORDER_DAY) {
   const cards = {};
   for (const f of readdirSync(resolve(dir, "flashcards")).sort()) if (f !== "_index.json" && !f.startsWith("live-")) Object.assign(cards, JSON.parse(readFileSync(resolve(dir, "flashcards", f), "utf8")));
   const shared = new Set(Object.keys(manifest.shared || {}));
-  const own = (dk) => (cards[dk] ? cards[dk].cards : []).map((c) => ngKnowledgeQuestionHash(c.q)).filter((q) => !shared.has(q));
+  const own = (dk) => (cards[dk] ? cards[dk].cards : []).map((c) => ngKnowledgeCardKey(c)).filter((q) => !shared.has(q));
   const unit = (k) => w[k] / cards[k].cards.length;
   const seats = Object.keys(w).filter((k) => /\|(Top|Bottom)$/.test(k) && w[k] > 0 && cards[k] && own(k).length >= 1)
     .sort((a, b) => unit(b) - unit(a) || (a < b ? -1 : 1));
@@ -119,4 +119,11 @@ export function guardFixture(dir, day = ORDER_DAY) {
   const oldest = light.map((dk) => own(dk)[0]);
   light.forEach((dk, i) => { srs[dk] = { [oldest[i]]: [day - 200, 7, day - 207] }; stage[dk] = { [oldest[i]]: 1 }; });
   return { day, heavy, light, oldest, blob: { v: 2, srs, stage } };
+}
+
+/** fix-plan-warmup: a player with ONE card answered (yesterday, due in two days) and nothing due, so Master the game reaches
+ *  NEW material and the plan's value warms up after the frame. The card: the first of the heaviest position deck's own. */
+export function newMaterialFixture(dir, day = ORDER_DAY) {
+  const f = orderFixture(dir, day), deck = f.heavy[0], h = Object.keys(f.blob.srs[deck])[0];
+  return { day, deck, blob: { v: 2, srs: { [deck]: { [h]: [day + 2, 3, day - 1] } }, stage: { [deck]: { [h]: 1 } } } };
 }

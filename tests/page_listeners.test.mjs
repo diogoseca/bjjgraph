@@ -38,6 +38,8 @@ const FILES = readdirSync(DIR).filter((f) => /\.src\.jsx?$/.test(f));
 const ONCE_A_PAGE = [
   { file: "master-cloze.src.js", has: 'document.addEventListener("pointerdown", (e) => { ngCzTouch', why: "module level, once a page: the last pointer's kind and point, numbers only" },
   { file: "master-cloze.src.js", has: 'document.addEventListener("pointermove", (e) => {', why: "module level, once a page: the pointer's moves counted, numbers only" },
+  { file: "master-list.src.js", has: 'window.addEventListener("pointermove", (e) => { ngPtr.x', why: "module level, once a page (PUX1, the settled hover): the pointer's point, whether a mouse, whether over the map; numbers and booleans only, never an element" },
+  { file: "master-list.src.js", has: 'window.addEventListener("pointerout", (e) => { if (!e.relatedTarget) ngPtr.map = false', why: "module level, once a page (PUX1): the pointer leaving the window is off the map; a boolean only" },
   { file: "reader.src.js", has: 'document.addEventListener("pointerdown", down, true);', why: "one module-level function, so the browser keeps one however many buttons add it; its element (`downOn`) is cleared in `destroy()`" },
 ];
 const BY_NAME = [

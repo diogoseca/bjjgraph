@@ -106,7 +106,7 @@ description: "Learn to execute the Twister from Cross Body Ride with step-by-ste
     },
     {
       "@type": "Question",
-      "name": "How should you immediately respond when your partner taps to the Twister?",
+      "name": "Twister, your partner taps: in what order do you release?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately release all head and neck control first, then release upper body grips to allow the opponent to turn face-up naturally. Next, slowly unwind the leg entanglement without pulling or twisting. Apply zero force during the entire release sequence and let the opponent move at their own pace. Verbally check with your partner after release to confirm they are uninjured and okay to continue training."
@@ -114,7 +114,7 @@ description: "Learn to execute the Twister from Cross Body Ride with step-by-ste
     },
     {
       "@type": "Question",
-      "name": "Your opponent starts turning into you to reduce spinal rotation — how do you respond?",
+      "name": "Twister, they turn into you to ease the twist: how do you respond?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Increase pressure through your leg entanglement to resist their hip rotation and maintain the spinal torque angle. If they successfully reduce some rotation, recognize that their neck becomes more exposed as they turn toward you, opening opportunities for guillotine variations or front headlock transitions. The key is to exploit what the defensive reaction gives you rather than fighting exclusively to maintain the original Twister angle."

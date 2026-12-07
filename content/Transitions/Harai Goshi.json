@@ -411,12 +411,14 @@
     "safety_considerations": "When practicing Harai Goshi, controlled application is essential to prevent injury on impact, particularly to the opponent's head, neck, and shoulders during landing. Both practitioners must be competent in breakfall techniques (ukemi) before live practice, as improper landing can result in serious injury. The thrower must maintain grip connection throughout the throw to control the opponent's descent velocity and prevent them from being dropped or spiking into the mat. Adequate mat space is critical - ensure at least 10 feet of clear space in the throwing direction to account for the rotational nature of the technique. Begin practice with cooperative drilling on crash pads or soft surfaces before progressing to standard mats. Never attempt this throw at full speed or power against beginners who lack proper falling skills. The sweeping leg action should be controlled to avoid hyperextension of the opponent's knee - sweep through the leg rather than into it. When following to the ground, avoid driving your weight into the opponent's ribcage or chest on landing. Progress speed and intensity gradually over weeks of practice, and immediately stop if either partner feels unsafe or lacks control during execution.",
     "clips": [
       {
-        "id": "aWPnGn9dthM",
-        "title": "3 types of harai-goshi",
-        "channel": "Shintaro Higashi",
-        "duration": 174,
+        "id": "UZyDGyvxWCY",
+        "title": "Harai Goshi: Sweeping Hip Throw",
+        "channel": "Welcome Mat Judo Channel",
+        "duration": 103,
         "vertical": false,
-        "front": true
+        "start": 3,
+        "front": true,
+        "verified": "2026-12-01"
       },
       {
         "id": "hj1wTW5poro",
@@ -625,6 +627,7 @@
         "title": "Simple No-Gi Counter to Forward Throw (Harai Goshi)",
         "channel": "Revolution BJJ",
         "duration": 248,
+        "start": 50,
         "vertical": false,
         "front": true
       }

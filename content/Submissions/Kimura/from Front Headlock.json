@@ -451,6 +451,7 @@
         "title": "Front Headlock to Turtle to Kimura",
         "channel": "Josh Presley",
         "duration": 125,
+        "start": 24,
         "vertical": false,
         "front": true
       },
@@ -652,7 +653,6 @@
         "duration": 144,
         "vertical": false,
         "start": 28,
-        "front": true,
         "verified": "2026-11-04"
       }
     ]

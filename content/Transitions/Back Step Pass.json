@@ -262,7 +262,7 @@
         "answer_line": "Top of Inverted Guard"
       },
       {
-        "question": "Why should you step at a 45-degree angle rather than straight backward?",
+        "question": "Back Step Pass: why step at 45 degrees instead of straight back?",
         "answer": "Stepping at an angle creates lateral distance that prevents the opponent's legs from tracking your movement. A straight backward step allows their entanglement to follow and potentially tighten, while the angled step breaks their control angle and opens a passing lane.",
         "answer_line": "Breaks angle, opens passing lane",
         "distractors": {
@@ -273,10 +273,11 @@
           "trap": [
             "Straight retreat is safer"
           ]
-        }
+        },
+        "id": "2e6a7f4d"
       },
       {
-        "question": "What are the critical grips or controls needed during the Back Step Pass?",
+        "question": "Back Step Pass: what two controls do you need during the pass?",
         "answer": "During execution, hands are used to strip, redirect, or pin opponent's legs as they clear. After the step, crossface control with forearm or bicep pressure across the neck is essential for completing the pass. Near hand blocks far hip to prevent guard recovery.",
         "answer_line": "Crossface plus far-hip block",
         "distractors": {
@@ -287,10 +288,11 @@
           "trap": [
             "Grab collar, ignore hips"
           ]
-        }
+        },
+        "id": "53dad8fb"
       },
       {
-        "question": "Your opponent begins rolling to follow your back step - how do you respond?",
+        "question": "Back Step Pass, they roll to follow you: how do you respond?",
         "answer": "Accelerate your forward drive to beat their reinversion timing. Use their rolling momentum against them by driving your crossface as they rotate, flattening their inversion before they can reestablish the guard position. The key is not retreating further but committing forward.",
         "answer_line": "Drive crossface, flatten the roll",
         "distractors": {
@@ -301,7 +303,8 @@
           "trap": [
             "Turn your back to chase the leg"
           ]
-        }
+        },
+        "id": "1a85be4d"
       },
       {
         "question": "When is the optimal timing window to initiate the back step?",
@@ -332,7 +335,7 @@
         }
       },
       {
-        "question": "How do you prevent the opponent from recovering half guard as you complete the pass?",
+        "question": "Back Step Pass finish: how do you stop half guard recovery?",
         "answer": "Block their far hip with your near hand immediately as you drive forward, preventing them from inserting their knee between your bodies. The combination of hip blocking and crossface pressure eliminates the space needed for half guard recovery.",
         "answer_line": "Block far hip with near hand",
         "distractors": {
@@ -343,10 +346,11 @@
           "trap": [
             "Let knee in, then flatten"
           ]
-        }
+        },
+        "id": "bb2d4fc8"
       },
       {
-        "question": "They thread a leg behind your knee in combat base: what decides stripping the hook vs back stepping?",
+        "question": "Combat base, hook behind your knee: what decides strip or back step?",
         "answer": "Hook depth and secondary control decide it: strip a shallow, unsupported hook by hand, but back step once the hook is deep or reinforced. If the hook is shallow and the opponent has not yet secured a second control point such as an ankle grip or hip clamp, you can strip the hook directly with your hand. If the hook is deep and the opponent is beginning to rotate or secure additional control, the back step is necessary because direct stripping will be too slow and risks tightening the entanglement.",
         "distractors": {
           "plausible": [
@@ -357,10 +361,11 @@
             "Ignore hook, drive forward"
           ]
         },
-        "answer_line": "Strip shallow, step if deep"
+        "answer_line": "Strip shallow, step if deep",
+        "id": "34e44e38"
       },
       {
-        "question": "What is the direction of force during the forward drive phase of the Back Step Pass?",
+        "question": "Back Step Pass, forward drive: where do you direct your force?",
         "answer": "The force drives diagonally forward and downward toward the opponent's upper body, specifically targeting their chest and shoulder line. This direction collapses their inverted posture flat to the mat while simultaneously closing the distance needed to establish crossface and perpendicular alignment for side control.",
         "answer_line": "Diagonal, into chest and shoulder",
         "distractors": {
@@ -371,10 +376,11 @@
           "trap": [
             "Pull back to create space"
           ]
-        }
+        },
+        "id": "2cab2894"
       },
       {
-        "question": "Your back step clears the entanglement but they recover butterfly hooks: what chain attack follows?",
+        "question": "Back Step Pass, they recover butterfly hooks: what do you chain next?",
         "answer": "Chain immediately into a butterfly smash or over-under pass, driving your shoulder into their chest and pinning one butterfly hook flat with hip pressure. Alternatively, if they elevate with the hooks, back step again or switch to a leg drag by controlling the ankle of their near leg and dragging it across your body.",
         "distractors": {
           "plausible": [
@@ -385,10 +391,11 @@
             "Reach for a toe hold from there"
           ]
         },
-        "answer_line": "Smash pass or drag near ankle"
+        "answer_line": "Smash pass or drag near ankle",
+        "id": "516e7910"
       },
       {
-        "question": "What grip on the opponent's legs is most effective during the clearing phase of the back step?",
+        "question": "Back Step Pass: what is the best way to grip their legs as you clear?",
         "answer": "Control the opponent's near-side ankle or shin with your same-side hand while your far hand pushes their far knee toward the mat or across their centerline. This two-point control prevents them from following with either leg and creates the window to drive forward into the pass completion.",
         "answer_line": "Control ankle, push far knee down",
         "distractors": {
@@ -399,7 +406,8 @@
           "trap": [
             "Release legs, grab collar"
           ]
-        }
+        },
+        "id": "c2579ddb"
       }
     ],
     "safety_considerations": "The Back Step Pass is generally a low-risk technique when executed with proper timing. The primary safety concern is attempting the back step too late when the opponent has already established deep leg control, as explosive extraction against locked entanglements can strain knee ligaments. If your leg is deeply entangled, prioritize controlled disengagement over forcing the back step. During training, partners should allow the back step to complete rather than cranking on partially cleared leg positions. Communicate immediately if knee discomfort occurs during the extraction phase. The forward drive portion carries minimal injury risk but be mindful of your partner's neck position when establishing crossface.",
@@ -492,7 +500,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the earliest recognition cue that a Back Step Pass is about to be initiated?",
+        "question": "Back Step Pass: what is the earliest cue it's coming?",
         "answer": "The earliest cue is the passer shifting their weight noticeably onto one leg while the other becomes lighter in your hooks. This weight transfer is a mechanical prerequisite for the back step and precedes the actual stepping motion by a fraction of a second, giving you the maximum reaction window.",
         "answer_line": "Weight shifts onto one leg",
         "distractors": {
@@ -503,10 +511,11 @@
           "trap": [
             "Wait for the step to land"
           ]
-        }
+        },
+        "id": "790c844e"
       },
       {
-        "question": "Why should you target the passer's base leg rather than chasing the retreating leg?",
+        "question": "Back Step Pass: why target their base leg, not the retreating leg?",
         "answer": "The base leg bears the passer's full body weight during the back step and cannot move until the stepping leg touches down. This makes it a stationary target ideal for ashi garami entries. The retreating leg, by contrast, is actively moving away with mechanical advantage, making it extremely difficult to control or recapture.",
         "answer_line": "Base leg is stationary, weighted",
         "distractors": {
@@ -517,10 +526,11 @@
           "trap": [
             "Chase the retreating leg"
           ]
-        }
+        },
+        "id": "294403cb"
       },
       {
-        "question": "Your reinversion fails and the passer's leg clears your hooks - what is your immediate priority?",
+        "question": "Back Step Pass clears your hooks: what is your immediate priority?",
         "answer": "Your immediate priority is preventing the crossface from establishing before the forward drive consolidates side control. Frame with your forearms against the passer's shoulders, turn to your side to avoid being flattened, and insert a knee or butterfly hook between your bodies. Preventing the crossface preserves your ability to recover guard.",
         "answer_line": "Frame, turn in, block crossface",
         "distractors": {
@@ -531,10 +541,11 @@
           "trap": [
             "Let crossface land, then bridge"
           ]
-        }
+        },
+        "id": "f9c705b8"
       },
       {
-        "question": "Why is the back step especially dangerous against inverted guard compared to other passes?",
+        "question": "Back Step Pass: why is it extra dangerous to Inverted Guard?",
         "answer": "The back step specifically targets inverted guard's primary weakness: the reliance on maintaining continuous leg contact with the passer. By extracting backward at an angle rather than driving through the guard, the passer avoids feeding into your sweeping and entanglement mechanics while simultaneously opening a direct path to side control.",
         "answer_line": "Exploits reliance on leg contact",
         "distractors": {
@@ -545,10 +556,11 @@
           "trap": [
             "Barrel through their hooks head-on"
           ]
-        }
+        },
+        "id": "654d7b2f"
       },
       {
-        "question": "How do you adjust your inverted guard against an opponent who back steps often?",
+        "question": "Inverted Guard, they back step often: how do you adjust?",
         "answer": "Maintain deeper hooks with your legs wrapped further behind the passer's knees rather than shallow shin-on-shin contact. Keep your secondary leg ready to immediately redirect to the base leg if the primary hook is stripped. Accelerate your attack timeline from inverted—commit to sweeps or leg entries faster to force the passer to defend rather than initiate their back step.",
         "answer_line": "Deepen hooks, attack faster",
         "distractors": {
@@ -559,10 +571,11 @@
           "trap": [
             "Turn away, conceding your back"
           ]
-        }
+        },
+        "id": "7e3b29e3"
       },
       {
-        "question": "At what point during the Back Step Pass is the passer most vulnerable to a counter-attack?",
+        "question": "Back Step Pass: when are they most open to your counter?",
         "answer": "The passer is most vulnerable during the weight transfer phase immediately before the stepping leg begins its arc. At this moment, their weight is concentrated on a single leg, their balance is transitional, and they cannot defend the base leg without aborting the pass. This is the optimal window for shooting into ashi garami on the weighted leg.",
         "answer_line": "Weight transfer before the step",
         "distractors": {
@@ -573,7 +586,8 @@
           "trap": [
             "After they achieve side control"
           ]
-        }
+        },
+        "id": "fbb738de"
       }
     ],
     "training_progressions": [

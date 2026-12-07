@@ -59,8 +59,8 @@ test("Esc closes the pane and leaves the independent article reading", async ({ 
   await page.keyboard.press("Escape")
   await expect(page.locator(".ng-drill")).toBeHidden()
   await expect(page.locator('[data-reader-ready="true"]')).toBeVisible()
-  await page.keyboard.press("Escape")
-  await expect(page.locator('[data-reader-ready="true"]')).toBeVisible()
+  // WAS a second Esc here, with nothing above the article, asserting it stayed. NOW (ESC1, v1.343.0; the owner, 1 Dec 2026)
+  // that press closes the page, one press per layer: esc-closes-article.spec.ts pins it. Removed; the pane's press is the claim.
   expect(await page.evaluate(() => {
     const a = (window as any).__neural
     return { reading: a._reader.interacting, clock: a._decision?.remaining ?? null, paused: a.paused }
@@ -108,7 +108,7 @@ test("a recall page mounted under the pane receives Space when the pane closes",
     // front and back, which is this test's premise)
     const a = (window as any).__neural, key = a._landQ.key
     const card = a._landDeckCards(key)[1]
-    a.stage[key] ||= {}; a.stage[key][a.qhash(card.q)] = 2
+    a.stage[key] ||= {}; a.stage[key][a.cardKey(card)] = 2
   })
   await study(page, j)
   await j.openQuestion() // U47 d: the landing deck pages once its card is shown.

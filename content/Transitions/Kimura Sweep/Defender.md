@@ -56,7 +56,7 @@ description: "How to defend against Kimura Sweep in BJJ. Recognition cues, defen
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest recognition cue that your opponent is setting up the Kimura Sweep?",
+      "name": "Kimura Sweep: what is the earliest sign they are setting it up?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is feeling your opponent grab your wrist with their same-side hand. This is the entry point for the figure-four grip. Immediately pull your elbow back to your hip and circle your wrist free before they can thread their opposite arm under your tricep to complete the lock."
@@ -64,7 +64,7 @@ description: "How to defend against Kimura Sweep in BJJ. Recognition cues, defen
     },
     {
       "@type": "Question",
-      "name": "Your opponent has secured the Kimura grip and begins hip escaping. What is your immediate priority?",
+      "name": "Kimura Sweep, they get the grip and hip escape: what do you do first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Drive your weight forward and down onto their chest while simultaneously widening your knees for base. This denies the hip escape angle that creates the rotational leverage for the sweep. Do not try to posture up, as this lifts your weight and makes the sweep easier."
@@ -72,7 +72,7 @@ description: "How to defend against Kimura Sweep in BJJ. Recognition cues, defen
     },
     {
       "@type": "Question",
-      "name": "Why is extending your trapped arm to escape the grip a dangerous mistake?",
+      "name": "Kimura grip on you: what is the danger of straightening your arm?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Extending the arm straightens it into a position where your opponent can transition directly to an armbar attack. The figure-four grip controls a straight arm effectively, so extension does not break the grip but instead opens a more dangerous submission threat while weakening your base."
@@ -80,7 +80,7 @@ description: "How to defend against Kimura Sweep in BJJ. Recognition cues, defen
     },
     {
       "@type": "Question",
-      "name": "How can you turn a defended Kimura Sweep into a guard passing opportunity?",
+      "name": "Kimura Sweep, you shut it down: how do you turn it into a pass?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When your opponent commits both arms to the Kimura grip and opens their guard to create sweep angle, their legs are no longer fully controlling your hips. After neutralizing the sweep by flattening your weight or stripping the grip, immediately drive your hips through the open guard space and work to pass before they can re-close their guard."
@@ -88,7 +88,7 @@ description: "How to defend against Kimura Sweep in BJJ. Recognition cues, defen
     },
     {
       "@type": "Question",
-      "name": "Defending the Kimura sweep, they open guard and post a foot to drive — what adjustment do you make?",
+      "name": "Kimura Sweep, they open guard and post a foot: how do you adjust?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Post your free hand on the mat on the side they are sweeping you toward while dropping your hip on the opposite side. The posted hand creates a tripod base absorbing the sweep momentum. Simultaneously, attempt to trap their posted foot with your leg to eliminate their driving platform and collapse the sweep mechanics."

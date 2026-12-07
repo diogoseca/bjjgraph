@@ -916,7 +916,7 @@
   },
   "flashcards_position": [
     {
-      "question": "What structural elements define the Standing Back Control configuration?",
+      "question": "Standing Back Control: what defines it?",
       "answer": "Standing Back Control is defined by a chest-to-back connection between two vertical opponents, with the rear player's torso pressed against the front player's spine. Upper-body control is established through a harness or seat belt grip (one arm over the shoulder, one under the armpit) or a body lock, preventing the front player from rotating to face. Often some form of lower-body engagement, such as hooks inside the thighs or a standing body triangle, attempts to compromise the front player's base. The absence of the mat as a reference point is what distinguishes this from grounded back control, making the configuration inherently transitional.",
       "answer_line": "Chest-to-back plus harness, no mat",
       "distractors": {
@@ -927,7 +927,8 @@
         "trap": [
           "Both players facing each other"
         ]
-      }
+      },
+      "id": "9c2b3a2e"
     },
     {
       "question": "Why is Standing Back Control considered inherently less stable than its grounded counterpart?",

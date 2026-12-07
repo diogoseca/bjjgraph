@@ -676,8 +676,22 @@
             "duration": 210,
             "vertical": false,
             "start": 40,
-            "front": true,
             "verified": "2026-11-04"
+          }
+        ]
+      },
+      {
+        "escape": "One-handed triangle clearing",
+        "clips": [
+          {
+            "id": "kXvNLzTMVPk",
+            "title": "Rear Naked Choke to Escape",
+            "channel": "Applied Pressure MMA",
+            "duration": 46,
+            "vertical": false,
+            "start": 10,
+            "front": true,
+            "verified": "2026-11-29"
           }
         ]
       }

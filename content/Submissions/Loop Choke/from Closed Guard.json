@@ -400,7 +400,7 @@
         }
       },
       {
-        "question": "What immediate actions must you take when your training partner taps to the loop choke?",
+        "question": "Loop Choke, they tap: what do you do right away?",
         "answer": "Upon feeling or hearing any tap signal, you must immediately release the collar grip completely and remove all rotational pressure from the loop. Disengage from the guard position and create space between you and your partner. Check your partner's alertness and awareness before continuing. Allow a minimum of 60 seconds recovery time before resuming training. Never hesitate, question whether the tap was genuine, or attempt to get one more second of pressure. All tap signals must be honored instantly and completely.",
         "safety_critical": true,
         "answer_line": "Release instantly, check on them",
@@ -412,7 +412,8 @@
           "trap": [
             "Hold one more second to lock it"
           ]
-        }
+        },
+        "id": "3578af5a"
       },
       {
         "question": "Why must posture be broken before inserting the deep collar grip from closed guard?",
@@ -593,7 +594,7 @@
         }
       },
       {
-        "question": "When should you tap to the loop choke rather than continue attempting to escape?",
+        "question": "Loop Choke, defending: at what point must you tap?",
         "answer": "You should tap immediately when you feel bilateral compression on both carotid arteries with the collar loop fully closed and the opponent's turning motion complete. Once the loop is locked with proper depth and the rotation has wrapped the collar circumferentially around your neck, unconsciousness can occur within 8-12 seconds. There is no safe escape window once the loop choke is fully applied with correct mechanics. Continuing to resist a properly locked blood choke risks loss of consciousness, which is far more dangerous than tapping and resetting. In training, always err on the side of tapping early.",
         "safety_critical": true,
         "answer_line": "Tap once both carotids compress",
@@ -605,7 +606,8 @@
           "trap": [
             "Bridge hard to escape first"
           ]
-        }
+        },
+        "id": "f95f23ac"
       },
       {
         "question": "Why does pulling backward away from the attacker tighten the loop choke instead of freeing you?",
@@ -681,8 +683,7 @@
         "title": "Loop choke escape",
         "channel": "Ninja Pinto",
         "duration": 60,
-        "vertical": false,
-        "front": true
+        "vertical": false
       },
       {
         "id": "CO1cWjtlsFw",

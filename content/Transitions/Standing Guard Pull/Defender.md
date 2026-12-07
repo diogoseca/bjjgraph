@@ -56,7 +56,7 @@ description: "Defend against the Standing Guard Pull in BJJ. Recognition cues, c
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What are the earliest recognition cues that your opponent is about to pull guard from standing?",
+      "name": "Standing Guard Pull: what are the earliest signs it is coming?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The three earliest cues are: grip tightening on collar and sleeve with a shift from active hand fighting to anchored holding, a foot stepping between your legs to create the descent anchor point, and a visible drop in their center of gravity as they round their shoulders and break their own posture. These cues typically occur in sequence over one to two seconds, and recognizing the first cue—grip anchoring—gives you the maximum response window. The most reliable single indicator is the combination of deepened grips with a foot repositioning between your stance."
@@ -160,6 +160,16 @@ description: "Defend against the Standing Guard Pull in BJJ. Recognition cues, c
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "How to defend the guard pull!",
+      "description": "Standing Guard Pull (Defender) film study: How to defend the guard pull!.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/B4ATLQtL1ok/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/B4ATLQtL1ok?start=30",
+      "url": "https://www.youtube.com/watch?v=B4ATLQtL1ok",
+      "duration": "PT206S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "The guard pull counter the editor wish he\u0027d watched before his competition...\u2026",
       "description": "Standing Guard Pull (Defender) film study: The guard pull counter the editor wish he\u0027d watched before his competition...\u2026.",
       "thumbnailUrl": "https://i.ytimg.com/vi/Cnht4EL_Ato/hqdefault.jpg",
@@ -169,7 +179,7 @@ description: "Defend against the Standing Guard Pull in BJJ. Recognition cues, c
     },
     {
       "@type": "VideoObject",
-      "position": 2,
+      "position": 3,
       "name": "Guard Pull Counter",
       "description": "Standing Guard Pull (Defender) film study: Guard Pull Counter.",
       "thumbnailUrl": "https://i.ytimg.com/vi/gstQuj57i_Y/hqdefault.jpg",
@@ -200,6 +210,14 @@ As the defender facing a Standing Guard Pull, your primary objective is to preve
 
 <p class="section-subtitle">Watch Standing Guard Pull (Defender) in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=B4ATLQtL1ok&start=30)
+
+<p class="clip-credit"><strong>How to defend the guard pull!</strong> · 3:26 · <a href="https://www.youtube.com/watch?v=B4ATLQtL1ok&t=30s" rel="noopener">Watch on YouTube from 0:30</a></p>
+
+</div>
 
 <div class="film-clip">
 

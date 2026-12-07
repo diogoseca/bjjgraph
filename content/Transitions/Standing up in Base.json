@@ -544,7 +544,7 @@
     ],
     "flashcards": [
       {
-        "question": "When is the best window to counter their technical standup, and why intervene early?",
+        "question": "Technical Standup: when is your best window to counter it?",
         "answer": "The most effective counter window is during the posting hand phase, before the opponent establishes their frame and lead foot position. Early intervention is critical because once the bottom player has a stable tripod base (posting hand, lead foot, and trailing knee), they have structural support that is difficult to collapse with pressure alone. During the posting phase, the opponent has only one new base point and has not yet created distance with their frame, making it possible to collapse their structure with relatively low effort. Each subsequent phase of the standup creates additional stability, making your counter exponentially harder. The posting hand phase lasts roughly one second, so recognition speed is paramount.",
         "answer_line": "Collapse it at the posting hand",
         "distractors": {
@@ -555,10 +555,11 @@
           "trap": [
             "Let the tripod base form first"
           ]
-        }
+        },
+        "id": "c83bcc62"
       },
       {
-        "question": "They elevate their hips and step through: what is your highest-percentage response on top?",
+        "question": "Turtle Top, they raise hips and step through: what is your best move?",
         "answer": "At this stage, preventing the standup is less likely than capitalizing on it for back control. As they step through, their hips are elevated and exposed, creating ideal conditions for hook insertion. Immediately secure a seatbelt grip if not already established and insert your near-side hook into the space between their thigh and the mat. Follow their upward movement by climbing onto their back rather than pulling them down. Their step-through motion actually assists your transition to back control because they are creating the exact body position you need for hook placement. Attempting to drag them back down at this phase often fails and wastes energy.",
         "answer_line": "Insert hook, climb to their back",
         "distractors": {
@@ -569,10 +570,11 @@
           "trap": [
             "Pull them flat to the mat"
           ]
-        }
+        },
+        "id": "ef2e0551"
       },
       {
-        "question": "How do you circle on turtle top to counter a standup without giving up space?",
+        "question": "Turtle Top, they stand up: how do you circle without giving space?",
         "answer": "Maintain constant chest-to-back contact during all lateral movement by using short, shuffling steps rather than large repositioning movements. Keep one hand controlling their near hip at all times as your anchor point, and move your feet in small increments while your upper body pressure never lifts. Think of your chest as glued to their back with your feet circling underneath you. The common error is stepping wide and briefly lifting your chest to reposition, which creates exactly the space the bottom player needs. If you must take a larger step, compensate by driving your shoulder into their back during the transition to maintain weight.",
         "answer_line": "Small steps, chest stays glued",
         "distractors": {
@@ -583,10 +585,11 @@
           "trap": [
             "Step wide and lose contact"
           ]
-        }
+        },
+        "id": "03427df6"
       },
       {
-        "question": "What separates turtle-top pressure that stops a standup from pressure that only slows it?",
+        "question": "Turtle Top: what makes pressure stop a standup, not just slow it?",
         "answer": "Effective prevention requires three simultaneous elements: chest weight driving at a 45-degree angle into opponent's upper back and shoulders, at least one hand controlling their near hip to prevent elevation, and your own hips staying low and connected rather than floating above their body. Pressure that merely slows the standup typically has only one or two of these elements. Most commonly, top players apply chest pressure but neglect hip control, allowing the bottom player to elevate despite the weight. Or they control hips with hands but keep their own body weight too high to create meaningful compression. All three elements must be present simultaneously to truly prevent the standup rather than just delaying it.",
         "answer_line": "All three present simultaneously",
         "distractors": {
@@ -597,10 +600,11 @@
           "trap": [
             "Ride high on their back on toes"
           ]
-        }
+        },
+        "id": "3a4dc5ee"
       },
       {
-        "question": "When is allowing their standup and taking the back better than preventing it?",
+        "question": "Turtle Top: when is letting them stand and taking the back better?",
         "answer": "It is better to allow the standup and convert to back control when you already have a seatbelt grip established but cannot insert hooks from the mat-level position, when the opponent's standup is technically strong and prevention would require excessive energy expenditure, or when you are in a competition scenario where back control points are more valuable than maintaining a zero-point turtle top position. The key indicator is whether you have upper body control: if your harness grip is secure, the standup actually helps you by creating space for hooks. If you have no upper body control, allowing the standup simply loses the position. Make this decision before the standup begins based on your grip quality, not reactively during the attempt.",
         "answer_line": "When seatbelt grip is already locked",
         "distractors": {
@@ -611,7 +615,8 @@
           "trap": [
             "Allow it with no grips secured"
           ]
-        }
+        },
+        "id": "2065dd77"
       }
     ],
     "training_progressions": [
@@ -642,6 +647,7 @@
         "title": "Attacking When They Stand Up from Turtle: the 4-Point Position (No Gi…",
         "channel": "Brian Glick",
         "duration": 355,
+        "start": 112,
         "vertical": false,
         "front": true
       },

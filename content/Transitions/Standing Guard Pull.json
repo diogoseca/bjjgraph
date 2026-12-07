@@ -408,6 +408,7 @@
         "title": "Kids BJJ Yellow / White Belt - Open Guard Pull",
         "channel": "Absolute MMA",
         "duration": 79,
+        "start": 23,
         "vertical": false,
         "front": true
       }
@@ -496,7 +497,7 @@
     ],
     "flashcards": [
       {
-        "question": "What are the earliest recognition cues that your opponent is about to pull guard from standing?",
+        "question": "Standing Guard Pull: what are the earliest signs it is coming?",
         "answer": "The three earliest cues are: grip tightening on collar and sleeve with a shift from active hand fighting to anchored holding, a foot stepping between your legs to create the descent anchor point, and a visible drop in their center of gravity as they round their shoulders and break their own posture. These cues typically occur in sequence over one to two seconds, and recognizing the first cue—grip anchoring—gives you the maximum response window. The most reliable single indicator is the combination of deepened grips with a foot repositioning between your stance.",
         "answer_line": "Grip anchor, foot step-in, drop",
         "distractors": {
@@ -507,7 +508,8 @@
           "trap": [
             "Wait for them to sit down"
           ]
-        }
+        },
+        "id": "61b1f258"
       },
       {
         "question": "How should your weight shift the instant you read a guard pull coming?",
@@ -590,12 +592,21 @@
     ],
     "clips": [
       {
+        "id": "B4ATLQtL1ok",
+        "title": "How to defend the guard pull!",
+        "channel": "Team Osiris HTX",
+        "duration": 206,
+        "vertical": false,
+        "start": 30,
+        "front": true,
+        "verified": "2026-11-30"
+      },
+      {
         "id": "Cnht4EL_Ato",
         "title": "The guard pull counter the editor wish he'd watched before his competition...…",
         "channel": "JeanJacquesMachado",
         "duration": 161,
         "vertical": false,
-        "front": true,
         "verified": "2026-11-04"
       },
       {

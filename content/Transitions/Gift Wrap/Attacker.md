@@ -82,7 +82,7 @@ description: "How to execute Gift Wrap in BJJ. Attacking perspective with setup,
     },
     {
       "@type": "Question",
-      "name": "What is the optimal height to maintain the trapped arm across the opponent's body?",
+      "name": "Gift Wrap: where across their body should the trapped arm sit?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The trapped arm should be pulled high across the opponent's chest toward their opposite shoulder. This high positioning prevents arm recovery through shoulder rotation and maintains maximum control effectiveness. If the arm drifts too low toward the hip or waist, the opponent gains mechanical advantage to extract the arm through rotational movements."
@@ -186,6 +186,16 @@ description: "How to execute Gift Wrap in BJJ. Attacking perspective with setup,
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "Setting up the Gift Wrap from Mount",
+      "description": "Gift Wrap (Attacker) film study: Setting up the Gift Wrap from Mount.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/26xN6gftepQ/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/26xN6gftepQ?start=10",
+      "url": "https://www.youtube.com/watch?v=26xN6gftepQ",
+      "duration": "PT99S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "Mount To Gift Wrap To Tap: MOUNT/GIFT WRAP",
       "description": "Gift Wrap (Attacker) film study: Mount To Gift Wrap To Tap: MOUNT/GIFT WRAP.",
       "thumbnailUrl": "https://i.ytimg.com/vi/X3yIMfhGHnk/hqdefault.jpg",
@@ -195,7 +205,7 @@ description: "How to execute Gift Wrap in BJJ. Attacking perspective with setup,
     },
     {
       "@type": "VideoObject",
-      "position": 2,
+      "position": 3,
       "name": "The Gift Wrap in 2 Minutes - No GI BJJ",
       "description": "Gift Wrap (Attacker) film study: The Gift Wrap in 2 Minutes - No GI BJJ.",
       "thumbnailUrl": "https://i.ytimg.com/vi/5bw7poxVJ1E/hqdefault.jpg",
@@ -230,6 +240,14 @@ The key to successful Gift Wrap entries lies in understanding opponent reactions
 
 <p class="section-subtitle">Watch Gift Wrap (Attacker) in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=26xN6gftepQ&start=10)
+
+<p class="clip-credit"><strong>Setting up the Gift Wrap from Mount</strong> · 1:39 · <a href="https://www.youtube.com/watch?v=26xN6gftepQ&t=10s" rel="noopener">Watch on YouTube from 0:10</a></p>
+
+</div>
 
 <div class="film-clip">
 

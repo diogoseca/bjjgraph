@@ -450,6 +450,7 @@
         "title": "Dogfight Overhook Series- Part 1 Darce from the overhook.",
         "channel": "Ashure Elbanna",
         "duration": 81,
+        "start": 25,
         "vertical": false,
         "front": true
       },
@@ -649,12 +650,13 @@
     ],
     "clips": [
       {
-        "id": "dM1xebWBFzc",
-        "title": "Underhook Half Guard vs Darce and Guillotine",
-        "channel": "Absolute MMA St Kilda - Melbourne",
-        "duration": 369,
+        "id": "RfQErkvhZI4",
+        "title": "Darce Choke Defense Options",
+        "channel": "New Concept BJJ",
+        "duration": 192,
         "vertical": false,
-        "front": true
+        "front": true,
+        "verified": "2026-12-01"
       },
       {
         "id": "ug2Kxs54GuU",

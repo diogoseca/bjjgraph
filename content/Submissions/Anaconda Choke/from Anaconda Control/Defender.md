@@ -163,7 +163,7 @@ description: "How to defend against Anaconda Choke in BJJ. Recognition cues, ear
       "name": "Anaconda choke defense (BJJ)",
       "description": "Anaconda Choke from Anaconda Control (Defender) film study: Anaconda choke defense (BJJ).",
       "thumbnailUrl": "https://i.ytimg.com/vi/SXm9wA1HcvM/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/SXm9wA1HcvM",
+      "embedUrl": "https://www.youtube.com/embed/SXm9wA1HcvM?start=31",
       "url": "https://www.youtube.com/watch?v=SXm9wA1HcvM",
       "duration": "PT64S"
     }
@@ -198,9 +198,9 @@ The Anaconda's bilateral compression mechanism means that both your opponent's a
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=SXm9wA1HcvM)
+![](https://www.youtube.com/watch?v=SXm9wA1HcvM&start=31)
 
-<p class="clip-credit"><strong>Anaconda choke defense (BJJ)</strong> · 1:04 · <a href="https://www.youtube.com/watch?v=SXm9wA1HcvM" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Anaconda choke defense (BJJ)</strong> · 1:04 · <a href="https://www.youtube.com/watch?v=SXm9wA1HcvM&t=31s" rel="noopener">Watch on YouTube from 0:31</a></p>
 
 </div>
 

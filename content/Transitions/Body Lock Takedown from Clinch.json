@@ -403,6 +403,7 @@
         "title": "Body Lock Clinch Take Down",
         "channel": "Blue Base Jiu Jitsu",
         "duration": 73,
+        "start": 26,
         "vertical": false,
         "front": true
       },
@@ -582,6 +583,7 @@
         "title": "Bump & Dig – Body Lock Takedown Defense",
         "channel": "Spartan Fitness MMA Birmingham, AL (SBG Alabama)",
         "duration": 304,
+        "start": 86,
         "vertical": false,
         "front": true
       }

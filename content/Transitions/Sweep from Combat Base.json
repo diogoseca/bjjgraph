@@ -374,6 +374,7 @@
         "title": "Sweep the Combat Base",
         "channel": "Sticks and Stones BJJ",
         "duration": 205,
+        "start": 28,
         "vertical": false,
         "front": true
       }

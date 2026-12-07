@@ -2,7 +2,10 @@ import { expect, test, type Page } from "@playwright/test"
 import { resolve } from "node:path"
 import { journey } from "../dsl"
 
-/** MASTER THE GAME IS A LIST WITH ONE BUTTON (L1, v1.290.0; the owner's U197 b, 17 Nov 2026: "I want a call to action here.
+/** (PUX1, v1.353.0: the page now opens on its first card, and this list is behind ≡ in the navigation: `openMaster` reaches it
+ * the way a player does, and a list target pressed while a card is open goes through ≡ first, `press`. The card-first page
+ * itself is e2e/journeys/practice-card-first.spec.ts.)
+ * MASTER THE GAME IS A LIST WITH ONE BUTTON (L1, v1.290.0; the owner's U197 b, 17 Nov 2026: "I want a call to action here.
  * When we click that button, we should go for the first item on the list and then reveal the navigation buttons. I don't
  * want to have the section which reads 'Places you have been'"), with the orchestrator's rulings on Part A2 and L1-SEAM.
  * The BUILT page, one seeded player (tests/_practice_order_fixture.mjs: owed cards at 8 positions, so the plan is the worth
@@ -72,7 +75,8 @@ import { journey } from "../dsl"
  *         after a deck's last answer: the list stays, nothing opens by itself" (the fault this journey found: on the build
  *         without the fix the step is red 16 of 16)
  *   L1-R2l a place the player opens does not cancel the pending walk (`_masterGo`)      → the same test, at "a place the player
- *         opened stays open: the pending walk does not pull it away"
+ *         opened stays open: the pending walk does not pull it away" (NOT KILLED SINCE PUX1: the place's row is behind ≡ while a
+ *         card is open, and ≡ cancels the walk itself, so the route this mutant needed is gone; recorded so nobody reads it as covered)
  * L1-R3 (the third read of PR #434, its one fix; and the orchestrator taking back L1-R2's ruling on `explored`), the same way:
  *   L1-R3c the row's opener does not move a deck off an answered card (`_sessionRow`'s `open`) → "every door into a place…" at
  *         "the button / the row / openMasterAt / ‹ across decks opens a card that is not yet answered" (four soft steps, one a
@@ -101,6 +105,9 @@ const dot = (seat: string) => seat.replace("|", " · ")
 const GONE = "Gone Position|Top"
 
 async function press(page: Page, selector: string, what: string, touch: boolean, scroll = true) {
+  // PUX1: while an ask is open the list (the places' rows, its button, Belt lessons, More new cards, the details) waits behind ≡
+  // in the navigation; a target of the list not on screen then is reached the way a player reaches it, ≡ first
+  if (selector !== "[data-master-list]" && await page.locator("[data-master-dock]").isVisible() && !(await page.locator(selector).first().isVisible())) await press(page, "[data-master-list]", "≡, the list", touch, false)
   if (scroll) await page.locator(selector).first().scrollIntoViewIfNeeded()
   const at = await page.evaluate((sel) => {
     const el = document.querySelector(sel) as HTMLElement | null
@@ -162,6 +169,8 @@ async function openMaster(page: Page, touch: boolean) {
   await press(page, '[data-explore-stats] [data-b="due"]', "the Master the game row", touch)
   await expect(page.locator("[data-practice-page]")).toHaveCount(1)
   await expect.poll(() => page.evaluate(() => (window as W).__neural._session?.plan?.order || null), { timeout: 30_000, message: "the worth plan lands" }).toBe("worth")
+  // PUX1: the page opens on its first card (practice-card-first.spec.ts); the list these journeys are about is behind ≡
+  await journey(page).masterList()
   await expect(page.locator('[data-master-row][data-master-group="plan"]').first(), "the rows are painted").toBeVisible({ timeout: 30_000 })
 }
 
@@ -191,7 +200,7 @@ const openCard = (page: Page) => page.evaluate(() => {
   const text = (html: string) => { const d = document.createElement("div"); d.innerHTML = html; return d.textContent }
   const card = el ? (a._cardsOf(a.flashcards.decks[k]) || []).find((c: W) => text(c.q || c.front || "") === el.textContent) : null
   if (!card) return null
-  const qh = a.qhash(card.q), r = a.srs[k] && a.srs[k][qh]
+  const qh = a.cardKey(card), r = a.srs[k] && a.srs[k][qh]
   return { key: k as string, qh: qh as string, today: !!(r && r[2] === a._epochDay()) }
 })
 const answeredToday = (page: Page, card: { key: string; qh: string }) => page.evaluate(({ key, qh }) => {
@@ -350,11 +359,12 @@ for (const touch of [true, false]) {
       await expect(page.locator("[data-mini-q]:visible"), "its first ask is open").toHaveCount(1, { timeout: 30_000 })
       const seats = await planSeats(page)
       expect(await openSeat(page), "the place asked for is the one open").toBe(seats[1])
-      const inView = await page.locator("[data-master-row][data-on]").evaluate((el) => {
+      // PUX1: with a card open the place's row is not drawn (the list waits behind ≡): the card it opened is what is in view
+      const inView = await page.locator("[data-master-ask] [data-mini-deck]:visible").evaluate((el) => {
         const r = el.getBoundingClientRect(), l = el.closest(".ng-pane-drillhead + div")!.getBoundingClientRect()
-        return r.top >= l.top - 1 && r.bottom <= l.bottom + 1
+        return r.height > 0 && r.top >= l.top - 1 && r.top <= l.bottom - 40
       })
-      expect(inView, "its row is scrolled into view").toBe(true)
+      expect(inView, "its card is in view").toBe(true)
       // a place with nothing due: a free review, counted like any answer
       await page.evaluate((k) => (window as W).__neural.openMasterAt(k), rest[0])
       await expect.poll(() => openSeat(page), { message: "the free review is open" }).toBe(rest[0])
@@ -479,9 +489,14 @@ for (const touch of [true, false]) {
       // THE LAST CARD OF THE PLAN'S SHARE, AND AT ONCE THE PLACE'S OWN ROW (no ≡ between): every deck the session holds here is
       // answered and the place still owes, so the press takes in what it owes; and the walk to the next deck, still pending
       // from that answer, must not pull the player off the card just opened (L1-R2, the fault this journey found)
+      // PUX1: with a card open the place's row is behind ≡, so "at once" is now Got it, ≡, the row, each pressed as soon as it
+      // shows. ≡ cancels the walk itself (L1-R2k, pinned below), so L1-R2l ("a place the player opens cancels the pending
+      // walk", `_masterGo`) has no route left on this page and is NOT killed here any more: recorded, not covered.
       await press(page, `${bar} [data-mini-reveal]`, "Reveal", touch, false)
-      const got = await point(`${bar} [data-mini-got]`, "Got it"), again = await point(row, "the place's own row")
-      await tap(got); await tap(again)
+      const got = await point(`${bar} [data-mini-got]`, "Got it")
+      await tap(got)
+      await tap(await point("[data-master-list]", "≡, the list"))
+      await tap(await point(row, "the place's own row"))
       left--
       expect(left, "premise: the place still owes after the plan's share").toBeGreaterThan(0)
       await page.waitForTimeout(900)
@@ -598,7 +613,7 @@ for (const touch of [true, false]) {
         const a = (window as W).__neural, day = a._epochDay()
         await a.hydrateDeck(seat)
         for (const c of a._cardsOf(a.flashcards.decks[seat]) || []) {
-          const qh = a.qhash(c.q), n = Object.values(a.srs[seat]).filter((r: W) => r[0] <= day && r[2] < day).length
+          const qh = a.cardKey(c), n = Object.values(a.srs[seat]).filter((r: W) => r[0] <= day && r[2] < day).length
           if (n >= 4) break
           if (!a.srs[seat][qh]) a.srs[seat][qh] = [day - 20, 7, day - 27]
         }
@@ -652,7 +667,7 @@ for (const touch of [true, false]) {
           if (!a.flashcards.decks[k]) continue
           await a.hydrateDeck(k)
           const c = (a._cardsOf(a.flashcards.decks[k]) || [])[0]; if (!c) continue
-          const qh = a.qhash(c.q)
+          const qh = a.cardKey(c)
           a.srs = { [k]: { [qh]: [day - 1, 365, day - 366] } }; const known = a.rating().points
           a.srs = { [k]: { [qh]: [day + 1, 1, day] } }; const missed = a.rating().points   // the row a miss leaves
           if (typeof known === "number" && typeof missed === "number" && (!best || known - missed > best.dip)) best = { key: k, qh, dip: known - missed }
@@ -683,7 +698,10 @@ for (const touch of [true, false]) {
       await expect.poll(() => page.evaluate(({ key, qh }) => { const a = (window as W).__neural, r = a.srs[key] && a.srs[key][qh]; return !!(r && r[2] === a._epochDay()) }, { key: rig!.key, qh: rig!.qh }), { message: "premise: the card is answered (its own deck's row is today's)" }).toBe(true)
       const after = await rows()
       expect(Number(after.now), `premise: the number moved by a whole point or more (${open.now} → ${after.now})`).toBeLessThan(Number(open.now))
-      expect([after.master!.on, after.drawer ? after.drawer.on : false], "(with a place open neither belt row is on screen)").toEqual([false, false])
+      // PUX1: the page's own belt line stays on top with a place open (the owner, 1 Dec) and prints the number after the
+      // answer; the drawer's own row stays out of sight
+      expect(after.drawer ? after.drawer.on : false, "(the drawer's own row is not on screen)").toBe(false)
+      await expect.poll(async () => { const r = await rows(); return [r.master!.on, r.master!.n] }, { timeout: 15_000, message: "with a place open the belt line is on screen and prints the number after the answer" }).toEqual([true, after.now])
       // back to the list: the row on screen reads the number as it is now
       await press(page, "[data-master-list]", "back to the list", touch, false)
       await expect.poll(async () => { const r = await rows(); return [r.master!.on, r.master!.n] }, { timeout: 15_000, message: "the list's own row prints the number as it is now, not as it was when the page opened" }).toEqual([true, after.now])
@@ -717,7 +735,7 @@ for (const touch of [true, false]) {
           const a = (window as W).__neural, day = a._epochDay()
           await a.hydrateDeck(seat)
           for (const c of a._cardsOf(a.flashcards.decks[seat]) || []) {
-            const qh = a.qhash(c.q), n = Object.values(a.srs[seat]).filter((r: W) => r[0] <= day && r[2] < day).length
+            const qh = a.cardKey(c), n = Object.values(a.srs[seat]).filter((r: W) => r[0] <= day && r[2] < day).length
             if (n >= 4) break
             if (!a.srs[seat][qh]) a.srs[seat][qh] = [day - 20, 7, day - 27]
           }
@@ -942,7 +960,8 @@ test.describe("1440x900, mouse: the reader's findings 4 to 6 (L1-R1)", () => {
       await expect(page.locator("[data-mini-q]:visible"), "its first ask is open").toHaveCount(1, { timeout: 30_000 })
       expect(await openSeat(page), "the place asked for").toBe(seat)
       await expect(page.locator(`[data-master-row="${seat}"]`), "its row is marked").toHaveAttribute("data-on", "")
-      await expect(page.locator(`[data-master-row="${seat}"]`), "and in view").toBeInViewport()
+      // PUX1: with a card open the row is behind ≡; the card it opened is what is in view
+      await expect(page.locator("[data-master-ask] [data-mini-deck]:visible"), "and its card in view").toBeInViewport()
     })
   }
 

@@ -88,7 +88,7 @@ description: "Complete defensive guide against the Transition to Quarter Guard. 
     },
     {
       "@type": "Question",
-      "name": "What role does your free leg play in defending against this transition?",
+      "name": "Half Guard to Quarter Guard: what does your free leg do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Your free leg serves as a critical defensive tool that should be actively employed rather than left passive. Use it to create knee shield frames against their chest to prevent forward advancement, push against their hip to create space for hip escaping, insert a butterfly hook to elevate and disrupt their base, or post on the mat to generate power for sweeping attempts. A passive free leg is wasted defensive potential that allows the top player to advance unopposed through your guard structure."

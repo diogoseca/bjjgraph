@@ -49,7 +49,7 @@ description: "Master the arm-in guillotine from guillotine control. Learn grip m
       "name": "Arm in Guillotine Finishing Details || BJJ Tip",
       "description": "Arm in Guillotine from Guillotine Control film study: Arm in Guillotine Finishing Details || BJJ Tip.",
       "thumbnailUrl": "https://i.ytimg.com/vi/io9H0qe6iss/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/io9H0qe6iss",
+      "embedUrl": "https://www.youtube.com/embed/io9H0qe6iss?start=64",
       "url": "https://www.youtube.com/watch?v=io9H0qe6iss",
       "duration": "PT195S"
     }
@@ -111,9 +111,9 @@ Strategically, this submission creates a particularly difficult defensive puzzle
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=io9H0qe6iss)
+![](https://www.youtube.com/watch?v=io9H0qe6iss&start=64)
 
-<p class="clip-credit"><strong>Arm in Guillotine Finishing Details || BJJ Tip</strong> · 3:15 · <a href="https://www.youtube.com/watch?v=io9H0qe6iss" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Arm in Guillotine Finishing Details || BJJ Tip</strong> · 3:15 · <a href="https://www.youtube.com/watch?v=io9H0qe6iss&t=64s" rel="noopener">Watch on YouTube from 1:04</a></p>
 
 </div>
 

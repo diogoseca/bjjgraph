@@ -369,12 +369,21 @@
     "safety_considerations": "The back door escape is generally low-risk for joint injuries since it does not involve submission mechanics or extreme joint manipulation. The primary safety concern is cervical spine protection during the turning motion. Maintain chin tucked firmly to chest throughout to prevent awkward neck positioning if opponent applies crossface pressure during the turn. Avoid explosive attempts if you have existing neck or shoulder injuries that could be aggravated by rapid rotation under load. In training, partners should allow the escape at reduced speed until the escaper has developed sufficient technique and speed to protect their back during the full-speed transition.",
     "clips": [
       {
+        "id": "R-b7WzS7cMw",
+        "title": "Half Guard Reversal and Back Door Escape",
+        "channel": "5th Element BJJ/MMA",
+        "duration": 149,
+        "vertical": false,
+        "start": 82,
+        "front": true,
+        "verified": "2026-12-02"
+      },
+      {
         "id": "lUi03XC7lBY",
         "title": "Half Guard Back Door Escape",
         "channel": "James Noto",
         "duration": 58,
         "vertical": false,
-        "front": true,
         "verified": "2026-11-16"
       }
     ]
@@ -455,7 +464,7 @@
     ],
     "flashcards": [
       {
-        "question": "What earliest cues tell you your half guard bottom opponent is starting a back door escape?",
+        "question": "Back Door Escape, you're on top: what is the earliest sign of it?",
         "answer": "The earliest cues include the opponent ceasing their underhook fight and redirecting hip escape movement away from you rather than toward you, a noticeable relaxation in their framing pressure against your chest as they prepare to redirect energy, and small adjustments to their leg position preparing to release the half guard trap. The tactile cue of hip pressure shifting direction away from your body is the most reliable early indicator and should trigger immediate defensive response.",
         "answer_line": "Hip pressure shifts away",
         "distractors": {
@@ -466,10 +475,11 @@
           "trap": [
             "Underhook grip gets tighter"
           ]
-        }
+        },
+        "id": "544d5ea7"
       },
       {
-        "question": "When should you choose to follow the escape for a back take versus stuff the escape entirely?",
+        "question": "Back Door Escape: when do you stuff it and when do you follow?",
         "answer": "Stuff the escape when you recognize the intent before the turning motion begins, when the legs are still entangled and the opponent has only started the initial hip escape. Heavy crossface pressure and hip control can prevent the escape entirely at this stage. Follow for the back take once the opponent's shoulders have begun rotating and they have released or are releasing the leg entanglement. At that point, fighting the turn wastes energy and creates scrambles, while following with your chest gives you direct access to the exposed back.",
         "answer_line": "Stuff early, follow once turning",
         "distractors": {
@@ -480,10 +490,11 @@
           "trap": [
             "Fight the turn once it's begun"
           ]
-        }
+        },
+        "id": "e4514097"
       },
       {
-        "question": "They reach turtle via the back door escape before you get back control—what are your priorities?",
+        "question": "Back Door Escape, they turtle before you take the back: what first?",
         "answer": "Immediately establish chest pressure on their upper back while working for seatbelt grip. Do not reach around wildly. Methodically establish the over-under harness by threading your choking arm over their shoulder while your other arm goes under their armpit. Keep your hips connected to their hips to prevent sit-throughs and technical standups. Time is critical because their first action will be to initiate a turtle escape, so establishing at least one hook and seatbelt within three seconds is essential for converting to full back control.",
         "answer_line": "Chest pressure, then seatbelt",
         "distractors": {
@@ -494,10 +505,11 @@
           "trap": [
             "Dive for a leg to flatten them"
           ]
-        }
+        },
+        "id": "ce11d6ff"
       },
       {
-        "question": "How does your weight distribution on half guard top affect their back door escape?",
+        "question": "Back Door Escape, you're on top: how is your weight best used?",
         "answer": "Forward-distributed weight through your chest and crossface makes the initial hip escape nearly impossible, effectively preventing the escape before it develops. Weight distributed too far back on your heels or hips creates the space between your chest and their body that the escape requires for the turning motion. However, extremely forward weight commitment can be exploited by the opponent using your momentum to accelerate their turn. The optimal distribution is heavy forward pressure with lateral mobility, keeping approximately seventy percent of weight through your upper body connection.",
         "answer_line": "Heavy forward, stay mobile",
         "distractors": {
@@ -508,7 +520,8 @@
           "trap": [
             "Extreme forward commitment"
           ]
-        }
+        },
+        "id": "0c7c3589"
       }
     ],
     "training_progressions": [

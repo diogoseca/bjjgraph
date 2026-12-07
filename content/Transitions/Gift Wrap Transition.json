@@ -229,7 +229,7 @@
         }
       },
       {
-        "question": "What is the optimal height to maintain the trapped arm across the opponent's body?",
+        "question": "Gift Wrap: where across their body should the trapped arm sit?",
         "answer": "The trapped arm should be pulled high across the opponent's chest toward their opposite shoulder. This high positioning prevents arm recovery through shoulder rotation and maintains maximum control effectiveness. If the arm drifts too low toward the hip or waist, the opponent gains mechanical advantage to extract the arm through rotational movements. The rule is simple: high equals tight.",
         "answer_line": "High toward opposite shoulder",
         "distractors": {
@@ -240,7 +240,8 @@
           "trap": [
             "Low toward the hip or waist"
           ]
-        }
+        },
+        "id": "bceb482c"
       },
       {
         "question": "Your opponent keeps their arms tight to their body - how do you create the Gift Wrap entry?",
@@ -327,7 +328,7 @@
         }
       },
       {
-        "question": "What grip should you use on the trapped arm and why does grip placement matter?",
+        "question": "Trapped arm: what grip do you use to control it?",
         "answer": "Use a two-on-one grip: your same-side hand on the opponent's wrist and your opposite hand on their elbow or tricep. The wrist hand gives distance control while the elbow hand provides leverage, and this dual-point control prevents the opponent from circling their elbow free — the primary escape from single-point wrist grips. Gripping too high on the arm near the shoulder reduces your mechanical advantage, while gripping only the wrist allows elbow rotation escapes.",
         "distractors": {
           "plausible": [
@@ -338,7 +339,8 @@
             "Grip only the wrist joint"
           ]
         },
-        "answer_line": "Two-on-one: wrist and elbow"
+        "answer_line": "Two-on-one: wrist and elbow",
+        "id": "986dfd9d"
       },
       {
         "question": "Your Gift Wrap fails from high mount and they recover the arm: what do you do next?",
@@ -363,7 +365,6 @@
         "channel": "Rolling Past 50 - BJJ with Kevin",
         "duration": 99,
         "vertical": false,
-        "front": true,
         "verified": "2026-11-09"
       },
       {

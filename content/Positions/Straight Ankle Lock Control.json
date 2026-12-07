@@ -852,7 +852,7 @@
   },
   "flashcards_position": [
     {
-      "question": "What spatial configuration makes it straight ankle lock control rather than a leg tangle?",
+      "question": "Straight Ankle Lock Control: what sets it apart from a leg tangle?",
       "answer": "One player sits or lies roughly perpendicular to the other, with the trapped foot pulled tight across their hip line and the near leg wrapped over the entangled thigh. The perpendicular angle is what converts a loose leg grab into a controlling position, because it lets the hip act as the fulcrum against which the ankle is levered. The trapped leg is isolated so its owner cannot simply retract it, while the entangling legs sit between the two bodies to police the distance. Without this cross-body angle and the foot pinned to the hip, the configuration is just a passing leg-grab with no submission structure.",
       "answer_line": "Perpendicular angle, foot pinned",
       "distractors": {
@@ -863,10 +863,11 @@
         "trap": [
           "Same-side leg grab, no angle"
         ]
-      }
+      },
+      "id": "9f0a6600"
     },
     {
-      "question": "Why is the hip line, rather than the hands, the true control point of this position?",
+      "question": "Straight Ankle Lock Control: what matters more than your hand grip?",
       "answer": "The ankle is pinched between the controlling forearm and the crest of the hip, so the hip supplies the immovable base against which all Achilles pressure is generated. Hands can grip tightly, but arm strength alone cannot overcome the calf and the natural give of the ankle; the leverage only materializes when the foot is trapped against the pelvis and the back arches to drive the hip forward. This is why the position is described as position-before-submission: the hip must own the ankle before the grip means anything. Both players understand the fight as a contest over whether the foot stays pinned to the hip line or slides off it.",
       "answer_line": "Hip is the fulcrum for leverage",
       "distractors": {
@@ -877,7 +878,8 @@
         "trap": [
           "Arm strength powers the finish"
         ]
-      }
+      },
+      "id": "c4614ace"
     },
     {
       "question": "What role do the entangling legs play beyond simply holding the trapped leg in place?",

@@ -68,7 +68,7 @@ description: "How to execute Crossface Pass in BJJ. Attacking perspective with s
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the primary purpose of the crossface in this passing technique?",
+      "name": "Crossface Pass: what is the main job of the crossface?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The crossface serves to control the opponent's head and upper body, preventing them from turning into you or creating effective defensive frames. It creates a wedge that keeps them flattened to their back, restricts their mobility, and establishes the control necessary to safely extract your trapped leg without them following with their hips or recovering guard. The diagonal downward force vector simultaneously flattens and turns the head."
@@ -84,7 +84,7 @@ description: "How to execute Crossface Pass in BJJ. Attacking perspective with s
     },
     {
       "@type": "Question",
-      "name": "Your opponent secures a deep underhook before you can establish the crossface - how do you adjust?",
+      "name": "Crossface Pass, they underhook deep before your crossface: what now?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Abandon the crossface pass and switch to a knee slice or backstep pass, which work with or around the deep underhook. A deep underhook gives the opponent the rotational power to turn into you and threaten sweeps or back takes, making the crossface pass significantly harder to complete. Alternatively, apply a strong whizzer to limit the underhook's effectiveness while switching your passing angle."
@@ -92,7 +92,7 @@ description: "How to execute Crossface Pass in BJJ. Attacking perspective with s
     },
     {
       "@type": "Question",
-      "name": "What is the correct leg extraction motion and why does a straight pull fail?",
+      "name": "Crossface Pass: what path does your knee take to free the trapped leg?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Extract your leg using a circular arc: knee up and back, then down and out, rather than pulling straight backward. Pulling straight back aligns your force directly against the strongest axis of their leg lock, effectively tightening their grip. The circular path exploits the anatomical weakness in the defender's leg lock by changing the angle of extraction to one their legs cannot effectively resist. The arc also helps maintain your balance and forward pressure throughout the movement."
@@ -100,7 +100,7 @@ description: "How to execute Crossface Pass in BJJ. Attacking perspective with s
     },
     {
       "@type": "Question",
-      "name": "Half guard top with crossface: they start inserting a knee shield. What is your immediate response?",
+      "name": "Crossface Pass, they start a knee shield: what do you do first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Drive your weight forward and downward aggressively the instant you feel the knee shield starting, closing the space before their knee fully enters. Use your crossface-side hip to pin the inserting knee back down while increasing shoulder pressure. If the knee gets partially in, immediately transition to a smash pass or knee cut approach rather than fighting an established knee shield — prevention through forward pressure is always easier than passing the shield once it is set."
@@ -180,6 +180,16 @@ description: "How to execute Crossface Pass in BJJ. Attacking perspective with s
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "Half Guard Pass - cross face, underhook, and shoulder pressure",
+      "description": "Crossface Pass (Attacker) film study: Half Guard Pass - cross face, underhook, and shoulder pressure.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/6eVu3JvalvI/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/6eVu3JvalvI?start=12",
+      "url": "https://www.youtube.com/watch?v=6eVu3JvalvI",
+      "duration": "PT273S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "12. Half Guard Top Cross Body Pass",
       "description": "Crossface Pass (Attacker) film study: 12. Half Guard Top Cross Body Pass.",
       "thumbnailUrl": "https://i.ytimg.com/vi/qqaMVmLxklI/hqdefault.jpg",
@@ -212,6 +222,14 @@ Once the crossface is established and shoulder pressure is driving the opponent 
 
 <p class="section-subtitle">Watch Crossface Pass (Attacker) in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=6eVu3JvalvI&start=12)
+
+<p class="clip-credit"><strong>Half Guard Pass - cross face, underhook, and shoulder pressure</strong> · 4:33 · <a href="https://www.youtube.com/watch?v=6eVu3JvalvI&t=12s" rel="noopener">Watch on YouTube from 0:12</a></p>
+
+</div>
 
 <div class="film-clip">
 

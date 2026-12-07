@@ -540,12 +540,20 @@
     ],
     "clips": [
       {
+        "id": "C2mC8OiW7_s",
+        "title": "Easy Lasso Guard Prevention and Counter",
+        "channel": "BJJ4Breakfast",
+        "duration": 138,
+        "vertical": false,
+        "front": true,
+        "verified": "2026-12-02"
+      },
+      {
         "id": "GOzoDB10XkY",
         "title": "Lasso & Spider Guard Defense | Technique Breakdown",
         "channel": "Binder Brazilian Jiu Jitsu",
         "duration": 244,
-        "vertical": false,
-        "front": true
+        "vertical": false
       }
     ]
   }

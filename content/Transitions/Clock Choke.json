@@ -566,12 +566,21 @@
     ],
     "clips": [
       {
+        "id": "FFK5Y8dBDTg",
+        "title": "Clock Choke Escape Late Stage",
+        "channel": "Ante Dzolic",
+        "duration": 227,
+        "vertical": false,
+        "start": 17,
+        "front": true,
+        "verified": "2026-11-30"
+      },
+      {
         "id": "5DnhNOvP66I",
         "title": "Clock choke escape",
         "channel": "Renato Migliaccio",
         "duration": 11,
-        "vertical": false,
-        "front": true
+        "vertical": false
       },
       {
         "id": "bHIR07WZ8yI",

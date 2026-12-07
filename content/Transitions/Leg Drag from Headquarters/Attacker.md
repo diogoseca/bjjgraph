@@ -189,7 +189,7 @@ description: "Complete attacking guide for the leg drag pass from headquarters. 
       "name": "Headquarters Position - Leg Drag",
       "description": "Leg Drag from Headquarters (Attacker) film study: Headquarters Position - Leg Drag.",
       "thumbnailUrl": "https://i.ytimg.com/vi/RZ9cDa-7s1o/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/RZ9cDa-7s1o",
+      "embedUrl": "https://www.youtube.com/embed/RZ9cDa-7s1o?start=22",
       "url": "https://www.youtube.com/watch?v=RZ9cDa-7s1o",
       "duration": "PT550S"
     }
@@ -221,9 +221,9 @@ From the attacker's perspective, the leg drag from headquarters is most effectiv
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=RZ9cDa-7s1o)
+![](https://www.youtube.com/watch?v=RZ9cDa-7s1o&start=22)
 
-<p class="clip-credit"><strong>Headquarters Position - Leg Drag</strong> · 9:10 · <a href="https://www.youtube.com/watch?v=RZ9cDa-7s1o" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Headquarters Position - Leg Drag</strong> · 9:10 · <a href="https://www.youtube.com/watch?v=RZ9cDa-7s1o&t=22s" rel="noopener">Watch on YouTube from 0:22</a></p>
 
 </div>
 

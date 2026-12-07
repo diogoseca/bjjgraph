@@ -49,7 +49,7 @@ description: "Learn the Armbar Finish from Armbar Control in BJJ. Step-by-step e
       "name": "Stop Racking Yourself with Armbars in BJJ",
       "description": "Armbar from Armbar Control film study: Stop Racking Yourself with Armbars in BJJ.",
       "thumbnailUrl": "https://i.ytimg.com/vi/kZsCLF6O-Cg/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/kZsCLF6O-Cg",
+      "embedUrl": "https://www.youtube.com/embed/kZsCLF6O-Cg?start=29",
       "url": "https://www.youtube.com/watch?v=kZsCLF6O-Cg",
       "duration": "PT146S"
     },
@@ -121,9 +121,9 @@ The finish itself requires coordinated opposing vectors: hips drive toward the c
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=kZsCLF6O-Cg)
+![](https://www.youtube.com/watch?v=kZsCLF6O-Cg&start=29)
 
-<p class="clip-credit"><strong>Stop Racking Yourself with Armbars in BJJ</strong> · 2:26 · <a href="https://www.youtube.com/watch?v=kZsCLF6O-Cg" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Stop Racking Yourself with Armbars in BJJ</strong> · 2:26 · <a href="https://www.youtube.com/watch?v=kZsCLF6O-Cg&t=29s" rel="noopener">Watch on YouTube from 0:29</a></p>
 
 </div>
 

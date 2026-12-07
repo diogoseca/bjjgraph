@@ -266,7 +266,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the primary mechanical principle that makes the Toreando Pass effective?",
+        "question": "Toreando Pass: what main mechanical principle makes it work?",
         "answer": "The Toreando Pass works by moving your body laterally in one direction while forcefully redirecting the opponent's legs the opposite way. This creates opposing vectors of movement that separate the guard player's upper and lower body, breaking their ability to maintain connection and opening a clear passing lane. The effectiveness comes from the simultaneous nature of these opposing movements, preventing the opponent from adjusting their position in time to maintain guard.",
         "distractors": {
           "plausible": [
@@ -277,10 +277,11 @@
             "Push straight forward through legs"
           ]
         },
-        "answer_line": "Opposing lateral vectors split guard"
+        "answer_line": "Opposing lateral vectors split guard",
+        "id": "9d0292b7"
       },
       {
-        "question": "How should you modify the Toreando Pass when facing an opponent with strong De La Riva guard?",
+        "question": "Toreando vs a strong De La Riva guard: how do you adjust?",
         "answer": "Against strong De La Riva guard, you must first address the hook before attempting the Toreando. Clear the De La Riva hook by pushing the hooking leg across the opponent's body or stepping back to create space. Once the hook is cleared, establish your knee grips and execute the Toreando immediately before they can re-establish the hook. Alternatively, use a specific De La Riva pass first to clear the position, then chain into Toreando as they attempt to recover to open guard.",
         "answer_line": "Clear the hook, then Toreando",
         "distractors": {
@@ -291,10 +292,11 @@
           "trap": [
             "Force Toreando with hook active"
           ]
-        }
+        },
+        "id": "d573a7e2"
       },
       {
-        "question": "Why is the angle of your lateral step critical to the success of the Toreando Pass?",
+        "question": "Toreando Pass: what angle do you step at?",
         "answer": "Stepping at 45-90 degrees creates a geometric advantage that prevents the opponent's hips from tracking your movement while keeping forward pressure. If you step too far forward (less than 45 degrees), the opponent can easily adjust their hips to follow you and maintain guard. If you step truly perpendicular (90+ degrees), you may lose forward pressure and create space for guard recovery. The optimal 45-90 degree angle combines lateral movement with forward advancement, making it impossible for the opponent to maintain guard structure while keeping you close enough to immediately establish upper body control.",
         "distractors": {
           "plausible": [
@@ -305,10 +307,11 @@
             "Step back into their leg entry"
           ]
         },
-        "answer_line": "45-90 degree angle step"
+        "answer_line": "45-90 degree angle step",
+        "id": "c6eaccc6"
       },
       {
-        "question": "What are the most common grip variations used in the Toreando Pass and when should each be employed?",
+        "question": "Toreando Pass: how do you choose which grips to use?",
         "answer": "The main Toreando grips are knee grips, pant grips below the knee, ankle/cuff grips, sleeve-and-knee combination, and two-on-one leg control. Knee grips are the standard default in gi, providing good control and leverage. Pant grips below the knees give stronger control but require closer proximity. Ankle/cuff grips offer maximum leg immobilization, best against flexible opponents or strong frames. The sleeve and knee combination is used when you already have sleeve control from standing—maintain it while adding knee control. Two-on-one leg control puts both hands on one leg with body positioning controlling the other, used when the opponent's grips prevent bilateral control. The choice depends on the opponent's guard style, their grip fighting, and your current grip configuration.",
         "distractors": {
           "plausible": [
@@ -319,10 +322,11 @@
             "Grab both sleeves, ignore legs"
           ]
         },
-        "answer_line": "Knee grip default, ankle if flexible"
+        "answer_line": "Knee grip default, ankle if flexible",
+        "id": "e72c6bac"
       },
       {
-        "question": "How does the Toreando Pass integrate into a comprehensive guard passing system?",
+        "question": "Toreando Pass: what role does it play in your passing system?",
         "answer": "The Toreando Pass functions as a high-level entry point in a guard passing system that chains with multiple other passes. When executed from standing, it complements knee cut passes, double under passes, and leg drag sequences. If the opponent defends the Toreando by following your movement, you can transition to over-under pass or back take. If they create distance to counter, you can switch to long step or knee slice passes. The Toreando's primary value in a system is its ability to quickly clear open guard configurations and create binary defensive choices - either the opponent allows the pass or they expose themselves to complementary passing sequences. Elite passers use the Toreando as both a primary pass and a setup for their entire passing game.",
         "answer_line": "Entry that chains to other passes",
         "distractors": {
@@ -333,10 +337,11 @@
           "trap": [
             "Keep forcing it into a leg entry"
           ]
-        }
+        },
+        "id": "fd92526a"
       },
       {
-        "question": "What is the most critical timing element in executing the Toreando Pass?",
+        "question": "Toreando Pass: what is the most critical timing element?",
         "answer": "The most critical timing element is the simultaneous execution of the lateral step and leg redirection. These two movements must happen as one coordinated action, not as separate sequential steps. If you redirect the legs first and then step, the opponent has time to recognize the pass and defend. If you step first and then redirect the legs, they can establish hooks or frames during your movement. The explosive, simultaneous nature of coordinating these elements is what creates the 'bullfighter' effect where you evade in one direction as the opponent's 'charge' (their legs) goes the other direction, unable to change course mid-movement.",
         "answer_line": "Step and redirect simultaneously",
         "distractors": {
@@ -347,10 +352,11 @@
           "trap": [
             "Freeze mid-pass, let them invert"
           ]
-        }
+        },
+        "id": "a87d4c98"
       },
       {
-        "question": "What is the most common defense to the toreando pass, and how do you counter it?",
+        "question": "Toreando Pass: what is their most common defense and your counter?",
         "answer": "Expect the opponent to turn their hips and shoulders toward you to follow your lateral movement; counter by taking the back or establishing headquarters. This turning motion is the most common and effective defensive response as they attempt to maintain guard while you move. Since they are actively turning into you, their back becomes exposed, making this defensive choice create offensive opportunities for you. Alternatively, if you recognize they habitually turn to defend the Toreando, you can fake the Toreando motion to bait the turn, then capitalize on their predictable reaction with a pre-planned technique.",
         "distractors": {
           "plausible": [
@@ -361,10 +367,11 @@
             "Dive across and expose your back"
           ]
         },
-        "answer_line": "They turn in — take the back"
+        "answer_line": "They turn in — take the back",
+        "id": "5a070762"
       },
       {
-        "question": "They post both feet on your hips as you reach for knee grips for the toreando — adjustment?",
+        "question": "Toreando, they post both feet on your hips: how do you adjust?",
         "answer": "When the opponent has feet on your hips, do not try to fight both feet simultaneously. Control one ankle with both hands and pin that leg to the mat or across their body. Once one leg is neutralized, the remaining foot on your hip cannot generate sufficient force to maintain distance alone. Step laterally past the cleared side and immediately execute the Toreando before they can replace the controlled leg. Alternatively, grip both ankles low and use a quick push-pull motion — push one ankle while pulling the other — to break the symmetry of their double-foot frame and create your passing lane.",
         "answer_line": "Pin one ankle, pass that side",
         "distractors": {
@@ -375,10 +382,11 @@
           "trap": [
             "Lean forward onto both feet"
           ]
-        }
+        },
+        "id": "b07391cb"
       },
       {
-        "question": "They catch half guard mid-toreando as you pass — how do you recover the pass?",
+        "question": "Toreando, they catch half guard: how do you recover the pass?",
         "answer": "If the opponent captures half guard during your Toreando, do not attempt to rip your leg free, as this wastes energy and creates scramble risk. Instead, immediately establish crossface and underhook control on the trapped side, drop your hip weight onto their inside thigh, and transition your attack to a knee cut pass or backstep pass from the half guard position. The Toreando momentum has already compromised their guard structure, so a secondary pass from half guard has a high success rate. Maintain chest-to-chest pressure while working the leg free methodically.",
         "answer_line": "Crossface, drop hip, knee cut",
         "distractors": {
@@ -389,10 +397,11 @@
           "trap": [
             "Turn away to pull the leg free"
           ]
-        }
+        },
+        "id": "d0146324"
       },
       {
-        "question": "During the toreando redirection, which direction should you push their legs, and why?",
+        "question": "Toreando Pass: which direction do you push their legs?",
         "answer": "The force should be applied diagonally downward toward the mat on the side opposite to your lateral step, not simply pushing the legs sideways. Pushing their knees toward the floor at roughly a 45-degree angle pins the legs against the mat surface, which prevents the opponent from following with their hips. A purely horizontal push allows the opponent's hips to rotate and track your movement, but the downward component uses gravity and mat friction to anchor the legs in place while you complete the lateral step and advance your hips past the guard line.",
         "answer_line": "Diagonal down at 45 degrees",
         "distractors": {
@@ -403,10 +412,11 @@
           "trap": [
             "Push legs toward your own hips"
           ]
-        }
+        },
+        "id": "899399d4"
       },
       {
-        "question": "What grip adjustments are needed when performing the Toreando Pass in no-gi compared to gi?",
+        "question": "No-gi Toreando: how do your grip and speed change from gi?",
         "answer": "In no-gi, you lose access to pant and sleeve grips, so you must adapt to skin-contact control points. Grip behind both knees in the crease using a cupping grip, or control the shins with forearm pressure rather than hand grips. The pass must be executed with more speed and commitment because friction-based control is less secure than fabric grips. Consider using a slight push-and-release timing where you compress the knees momentarily then explode laterally during the brief window before the opponent can re-establish foot placement. Wrist control replaces sleeve grips if one hand needs to address upper body connection.",
         "answer_line": "Cup behind knees, commit fast",
         "distractors": {
@@ -417,10 +427,11 @@
           "trap": [
             "Linger in their leg-lock range"
           ]
-        }
+        },
+        "id": "f031caaf"
       },
       {
-        "question": "Your toreando is blocked and they start inverting to re-guard — what chain attack do you take?",
+        "question": "Toreando blocked, they invert to re-guard: what do you attack next?",
         "answer": "When the opponent inverts, their legs come overhead and their hips lift off the mat, which paradoxically opens them to leg drag and back exposure. As they invert, maintain control of at least one leg and redirect it across their body into a leg drag position rather than fighting the inversion directly. From leg drag, you can immediately consolidate side control or pursue a back take as their turning motion exposes the far hip. If they complete the inversion, circle toward their head rather than chasing the legs — this prevents them from re-establishing guard and often leads to a front headlock or north-south opportunity.",
         "answer_line": "Leg drag or chase to back",
         "distractors": {
@@ -431,7 +442,8 @@
           "trap": [
             "Dive for a leg lock blindly"
           ]
-        }
+        },
+        "id": "29f9d1f0"
       }
     ],
     "safety_considerations": "The Toreando Pass is generally a safe passing technique when practiced with proper control and awareness. Primary safety considerations include controlling your explosive lateral movement to avoid knee injuries to yourself (from sudden directional changes) and to your partner (from excessive force when redirecting their legs). When redirecting the opponent's legs, maintain awareness of their knee and hip flexibility - do not force their legs beyond their comfortable range of motion, particularly when they are less flexible. During drilling, communicate with your partner about the speed and force level, especially when first learning the explosive timing. Be cautious when executing the pass near the training area boundaries to avoid driving your partner into walls or other students. In competition or live sparring, be aware that the Toreando can create scramble situations where both practitioners may end up in awkward positions - maintain control throughout the pass to prevent accidental injuries. Partners with existing knee or hip injuries should communicate these limitations before training this pass.",
@@ -441,6 +453,7 @@
         "title": "Torreando/Bull Fighter Pass Quick Instructional",
         "channel": "Maverick TV",
         "duration": 194,
+        "start": 48,
         "vertical": false,
         "front": true
       },
@@ -548,7 +561,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the single most important early-stage defensive action against the Toreando Pass?",
+        "question": "Toreando: what is your most important early defense?",
         "answer": "The most important early-stage action is denying bilateral grip control through proactive grip fighting. If you prevent the passer from establishing strong grips on both of your knees or pant legs, the Toreando cannot be executed effectively. Use two-on-one grip breaks to strip any hand that reaches for your legs, and maintain at least one sleeve or wrist grip that occupies one of their hands. This forces the passer into a single-grip scenario where the pass is far less effective and gives you time to establish offensive guard positions.",
         "answer_line": "Grip fight to deny his leg grips",
         "distractors": {
@@ -559,10 +572,11 @@
           "trap": [
             "Turn belly-down to scramble out"
           ]
-        }
+        },
+        "id": "4e93a9ec"
       },
       {
-        "question": "They grip both your knees and step left for a toreando — what should your hips do?",
+        "question": "Toreando, they grip both knees and step left: what do your hips do?",
         "answer": "Immediately rotate your hips to face left, matching the direction of the passer's movement. Your belly button must track toward their chest at all times. Use a combination of hip escape toward the passing side and shoulder walk to maintain alignment. Simultaneously, fight to strip at least one grip — if you can free one knee while tracking their movement, the pass fails because they lose the bilateral control needed for effective leg redirection. If both grips remain, continue tracking with your hips while looking for an opportunity to insert a De La Riva or Reverse De La Riva hook on their lead leg.",
         "answer_line": "Rotate hips with them, strip a grip",
         "distractors": {
@@ -573,10 +587,11 @@
           "trap": [
             "Turn belly-down away from them"
           ]
-        }
+        },
+        "id": "e387be5d"
       },
       {
-        "question": "When should you invert against the toreando, and when should you avoid it?",
+        "question": "Toreando: when is the right time to invert?",
         "answer": "Inversion via granby roll is appropriate when the passer has partially completed the pass — your legs have been redirected to one side and their hips are approaching your hip line, but they have not yet established chest-to-chest pressure. The granby creates distance and allows you to re-face the passer from a guard position. Inversion should be avoided when the passer has already established upper body connection or crossface, because inverting under pressure exposes your back and allows them to take back control. It should also be avoided if you lack the flexibility or timing to complete the roll cleanly, as a stalled inversion leaves you in the worst possible position.",
         "answer_line": "Before chest pressure lands",
         "distractors": {
@@ -587,10 +602,11 @@
           "trap": [
             "Invert once back is exposed"
           ]
-        }
+        },
+        "id": "99e41351"
       },
       {
-        "question": "How does maintaining a collar grip change the defensive dynamics against the Toreando?",
+        "question": "Toreando: how does keeping a collar grip change your defense?",
         "answer": "A collar grip fundamentally changes the Toreando dynamic because it gives you a constant connection to the passer's upper body that their lateral step cannot break. As they step sideways, you can use the collar grip to pull them off-balance in the direction of their movement, amplifying their momentum beyond their control. This converts their passing energy into a sweep opportunity. The collar grip also prevents them from freely posturing up and establishing full extension on your legs, keeping the engagement closer where your feet-on-hips frames are most effective. The tradeoff is that one hand is committed to the collar rather than defending your legs, so this strategy works best when combined with active foot positioning.",
         "answer_line": "Collar grip converts pass to sweep",
         "distractors": {
@@ -601,10 +617,11 @@
           "trap": [
             "Release legs to chase the collar"
           ]
-        }
+        },
+        "id": "af6d3f66"
       },
       {
-        "question": "Your guard was toreando-passed and they are settling into side control — last-resort recovery?",
+        "question": "Toreando passed, side control settling: what is your last-resort move?",
         "answer": "In the brief window between the pass completion and full side control consolidation, your best recovery option is to insert your near-side knee between your bodies to establish a knee shield or half guard. Frame against their shoulder with your near-side forearm to create just enough space for the knee insertion. If the knee shield is blocked, immediately hip escape away and attempt to get your far foot on their hip as a secondary frame. The critical principle is to never accept the flat-on-back pinned position — any partial guard recovery (even quarter guard with just a foot hooked) gives you significantly better escape odds than allowing full side control consolidation with crossface and hip control established.",
         "answer_line": "Frame and insert knee shield",
         "distractors": {
@@ -615,7 +632,8 @@
           "trap": [
             "Turn belly-down and turtle"
           ]
-        }
+        },
+        "id": "0c7c3828"
       }
     ],
     "training_progressions": [

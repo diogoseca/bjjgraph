@@ -39,6 +39,21 @@ export const NG_FLOW_H = 11;        // EDGE keeps the (9,10,11,12) mixture becau
 export const NG_FLOW_MCAP = 0.15;   // `mastery()`'s cap: the full drill headroom of one deck
 export const NG_FLOW_PLO = 0.05;    // `moveChance`'s clamp
 export const NG_FLOW_PHI = 0.95;
+// YOUR DEFENCE OF A SUBMISSION (v1.340.0, BLEND1; the owner's U244 note: an escape earns its place by how likely you are to be
+// there times how much escaping changes the result, "a chink in your armor"). The game: when the opponent goes for a finish,
+// your escape chance is `ngKnowledgeEscapeChance` = 1 − the finish's rate + your mastery of its Defender deck
+// (`defendKeyFor`), clamped to [0.08, 0.92]. So here the opponent's finish lands at its authored rate LESS your mastery of that
+// deck, never below 0.08 and never above the authored rate: at mastery 0 every number is the one before v1.340.0. The Python
+// twin is scripts/solve_flow.py (DEF_LO); `validate:flow` checks this derivative against finite differences. WHO READS IT: the
+// plan's value (practice-queue.src.js), and since U248 the weak spots (`ngFlowScore`) too, the defending half of a submission
+// being a node of the graph (the owner's note, 1 Dec). The derivative is taken in `ngFlowAdjoint` from V[ply-1]
+// (`ngFlowBackward` keeps it), so the backward pass is the one it was, the finish's rate aside.
+// AND OF HIS POSITIONAL MOVE (DEF1; the owner's U246 b, "Yes, by up to 15 points, the same as an escape"): since then the game
+// draws his sweep, pass or takedown at its rate less your defence of it too (knowledge-profile's ngKnowledgeOpponentWeights, the
+// floor NG_KNOWLEDGE_OPP_FLOOR equal to this one), so every opponent move with both a success and a miss registers its Defender
+// deck here. Same formula, mastery alone (FLOW has no sharpness, as for escapes); its miss cells already share the rest in
+// their own proportions, as the game's table does.
+export const NG_FLOW_DEF_LO = 0.08;
 const KW = 1, KL = 2, KS = 3;       // cell kind: actor wins / actor loses / continue
 
 function ngFlowFlip(k) {
@@ -215,6 +230,12 @@ export function ngFlowBuild(app, opts) {
       const lamRow = (er && er.lam && er.lam[lamIdx]) || null;
       hand.push({ att: row.att || 0, p0: a.p0, succ: a.succ, miss: a.miss,
                   deck: deckOf(tn.t + "|Attacker"), name: tn.t,
+                  // the DEFENDER deck, for the player it is done to (this hand is their opponent's at the paired state):
+                  // registered only where drilling it can move the move (an authored rate above the floor). A finish since
+                  // v1.340.0; any other move since DEF1, when it has a miss to take what its success gives up (the game's
+                  // table is left as authored otherwise). Its index is given after PASS 3, where he moves (`theirTurn`).
+                  dkey: (tn.ty === "submissions" || (a.succ.length && a.miss.length)) && a.p0 > NG_FLOW_DEF_LO ? tn.t + "|Defender" : null,
+                  ddeck: -1,
                   ord: tn.o == null ? -1 : tn.o,            // the PERMANENT id the ledger keys on
                   e0: lamRow ? (lamRow[0] || 0) : 0,        // EDGE at rest — an L1 feature
                   sub: tn.ty === "submissions" ? 1 : 0 });
@@ -249,6 +270,20 @@ export function ngFlowBuild(app, opts) {
   for (let i = 0; i < hands.length; i++) {
     const f = flipIdx[i];
     theirs.push(f < 0 ? [] : hands[f].map((a) => [bind(a.succ, false), bind(a.miss, false)]));
+  }
+  // YOUR DEFENCE IS REGISTERED WHERE HE MOVES (DEF1). He moves at a state only after a move of yours leaves you there without
+  // the initiative (a cell that does not keep it: a miss, a chained landing); a success keeps it, and a roll starts on your
+  // turn. A Defender deck dealt only at a state no such cell reaches would be a registered deck with no gradient, which
+  // `validate:flow` refuses (9 such when every move's deck was registered, e.g. Pass Piranha Guard's). The same rule as
+  // scripts/solve_flow.py's `their_turn`.
+  const theirTurn = new Uint8Array(states.length);
+  for (let i = 0; i < mine.length; i++) for (let t = 0; t < mine[i].length; t++) {
+    if (!(hands[i][t].att > 0)) continue;
+    for (const cells of mine[i][t]) for (const c of cells) if (c[1] === KS && c[2] >= 0 && !c[3]) theirTurn[c[2]] = 1;
+  }
+  for (let i = 0; i < states.length; i++) {
+    const f = flipIdx[i];
+    if (f >= 0 && theirTurn[i]) for (const a of hands[f]) if (a.dkey) a.ddeck = deckOf(a.dkey);
   }
 
   // the ledger join: a recorded (posDeckKey, ordinal) has to find its action. Built here so no
@@ -311,20 +346,44 @@ function ngFlowP(K, m, i, t) {
 }
 
 /**
+ * The opponent's move as the game deals it against YOUR defence: it lands at its authored rate less your mastery of its
+ * Defender deck (NG_FLOW_DEF_LO): a finish since v1.340.0, every other move since DEF1. dp/dm of that deck is −1 above the
+ * floor, 0 at it and for a move with no Defender deck registered.
+ */
+export function ngFlowOppP(m, a) {   // exported for tests/def1_opponent_defence.test.mjs (the rule's FLOW reader)
+  if (!(a.ddeck >= 0)) return a.p0;
+  const raw = a.p0 - m[a.ddeck], floor = Math.min(a.p0, NG_FLOW_DEF_LO);
+  return raw <= floor ? floor : raw;
+}
+// its derivative: −1 above the floor, 0 at it or for a move your defence does not reach (no array: this runs per state,
+// move and ply, and an allocation there cost the weak spots' solve ~30% on a phone)
+function ngFlowOppD(m, a) { return a.ddeck >= 0 && a.p0 - m[a.ddeck] > Math.min(a.p0, NG_FLOW_DEF_LO) ? -1 : 0; }
+
+/**
  * Policy evaluation. `solve_edge_values.solve()` with argmax replaced by pi — the initiative
  * asymmetry, the paired-role opponent and the free stay-put ply are the SHIPPED recursion,
  * because FLOW must price the game the app actually deals.
  *
  * The opponent always samples the AUTHORED distribution: their rates are not something you
- * drill, so no personal policy is applied on their turn.
+ * drill, so no personal policy is applied on their turn — except your defence of their move,
+ * which lowers its success (ngFlowOppP: a finish since v1.340.0, every move since DEF1).
  */
-export function ngFlowBackward(K, m, lam, H, pi, keepAB) {
+export function ngFlowBackward(K, m, lam, H, pi, keepAB) { return ngFlowRun(ngFlowBackwardSteps(K, m, lam, H, pi, keepAB)); }
+// THE SOLVE IN SLICES (the orchestrator's fix-plan-warmup: a 4x-slowed phone ran the plan's value as tasks of 0.24-1.2 s, and a
+// tap waited for each). The backward pass and the adjoint are GENERATORS that yield after every ply; the sync names above and
+// below drive them straight through (`ngFlowRun`), so the weak spots and every other caller run one implementation, unchanged.
+// Only the plan's warm-up (practice-queue.src.js, `ngPqWarm`) steps them, a few plies a task. Pinned by
+// e2e/journeys/practice-order.spec.ts ("the value warms up in slices…") and tests/plan_blend.test.mjs.
+export function ngFlowRun(g) { let r; while (!(r = g.next()).done); return r.value; }
+function* ngFlowBackwardSteps(K, m, lam, H, pi, keepAB) {
   const n = K.n, P = pi || K.att;
   let Vw = new Float64Array(n), Vl = new Float64Array(n);
   let Uw = new Float64Array(n), Ul = new Float64Array(n);
-  const AB = keepAB ? [] : null;
+  // `VS`: V[ply-1] at every ply, kept for the adjoint's derivative of YOUR DEFENCE (references: every ply makes new arrays)
+  const AB = keepAB ? [] : null, VS = keepAB ? [] : null;
   for (let ply = 1; ply <= H; ply++) {
     const pVw = Vw, pVl = Vl, pUw = Uw, pUl = Ul;
+    if (keepAB) VS.push([pVw, pVl]);
     // ---- THEIR turn: reads V[ply-1] only, so it is well founded before mine
     const nUw = new Float64Array(n), nUl = new Float64Array(n);
     for (let i = 0; i < n; i++) {
@@ -333,10 +392,10 @@ export function ngFlowBackward(K, m, lam, H, pi, keepAB) {
       const f = K.flipIdx[i], acts = K.hands[f];
       let w = 0, l = 0;
       for (let t = 0; t < hand.length; t++) {
-        const a = acts[t];
+        const a = acts[t], p = ngFlowOppP(m, a);
         let aw = 0, al = 0;
         for (let b = 0; b < 2; b++) {
-          const bw = b === 0 ? a.p0 : 1 - a.p0, cells = hand[t][b];
+          const bw = b === 0 ? p : 1 - p, cells = hand[t][b];
           if (bw <= 0 || !cells.length) continue;
           for (let c = 0; c < cells.length; c++) {
             const cell = cells[c], x = bw * cell[0];
@@ -385,8 +444,9 @@ export function ngFlowBackward(K, m, lam, H, pi, keepAB) {
     }
     Vw = nVw; Vl = nVl;
     if (keepAB) AB.push(abPly);
+    yield ply;
   }
-  return { Vw: Vw, Vl: Vl, Uw: Uw, Ul: Ul, AB: AB };
+  return { Vw: Vw, Vl: Vl, Uw: Uw, Ul: Ul, AB: AB, VS: VS };
 }
 
 /** The number FLOW maximises: your expected p_win - lam*p_loss over a whole roll. */
@@ -409,9 +469,11 @@ export function ngFlowV0(K, m, lam, H, pi, d0) {
  * horizon) AND from rho_V[ply+1] (hand-over, the previous iteration), so rho_V at a ply must be
  * distributed BEFORE rho_U at that same ply is read.
  */
-export function ngFlowAdjoint(K, m, lam, H, pi, d0) {
+export function ngFlowAdjoint(K, m, lam, H, pi, d0) { return ngFlowRun(ngFlowAdjointSteps(K, m, lam, H, pi, d0)); }
+// (a `const`, not `function*`: every export-strip in the build and the harnesses reads `export function `, a space after it)
+export const ngFlowAdjointSteps = function* (K, m, lam, H, pi, d0) {
   const n = K.n, P = pi || K.att;
-  const bk = ngFlowBackward(K, m, lam, H, P, true);
+  const bk = yield* ngFlowBackwardSteps(K, m, lam, H, P, true);
   let V0 = 0;
   const d = [];
   for (let i = 0; i < n; i++) { d.push(d0 ? d0[i] : 1 / n); V0 += d[i] * (bk.Vw[i] - lam * bk.Vl[i]); }
@@ -421,7 +483,7 @@ export function ngFlowAdjoint(K, m, lam, H, pi, d0) {
   for (let i = 0; i < n; i++) rhoV[H][i] = d[i];
 
   for (let ply = H; ply >= 1; ply--) {
-    const ab = bk.AB[ply - 1], rv = rhoV[ply];
+    const ab = bk.AB[ply - 1], vs = bk.VS[ply - 1], rv = rhoV[ply];
     // ---- 1. distribute rho_V[ply]
     for (let i = 0; i < n; i++) {
       const r = rv[i];
@@ -462,19 +524,26 @@ export function ngFlowAdjoint(K, m, lam, H, pi, d0) {
       for (let t = 0; t < hand.length; t++) {
         const a = acts[t], w = r * a.att;
         if (w === 0) continue;
+        // YOUR DEFENCE: d(their move)/d(their rate) is its success branch less its miss branch, at V[ply-1], and your
+        // drilling lowers that rate (dp −1). A branch of weight 0 (an authored certainty) still has a value to differ by,
+        // so no branch is skipped here; it adds 0 to the occupancy
+        const p = ngFlowOppP(m, a), dp = ngFlowOppD(m, a);
+        let dv = 0;
         for (let b = 0; b < 2; b++) {
-          const bw = b === 0 ? a.p0 : 1 - a.p0, cells = hand[t][b];
-          if (bw <= 0 || !cells.length) continue;
+          const bw = b === 0 ? p : 1 - p, cells = hand[t][b];
           for (let c = 0; c < cells.length; c++) {
-            const cell = cells[c];
-            if (cell[1] === KS && cell[2] >= 0) rhoV[ply - 1][cell[2]] += w * bw * cell[0];
+            const cell = cells[c], j = cell[2];
+            if (dp) dv += (b ? -cell[0] : cell[0]) * (cell[1] === KW ? -lam : cell[1] === KL ? 1 : j >= 0 ? vs[0][j] - lam * vs[1][j] : 0);
+            if (cell[1] === KS && j >= 0) rhoV[ply - 1][j] += w * bw * cell[0];
           }
         }
+        if (dp) grad[a.ddeck] += w * dv * dp;
       }
     }
+    yield ply;
   }
   return { grad: grad, V0: V0, rhoV: rhoV };
-}
+};
 
 /**
  * The FINITE gain for one deck: V0 with it at the drill cap, minus V0 now.
@@ -733,7 +802,15 @@ export function ngFlowScore(app, opts) {
   if (!K || !K.n) return null;
   const lam = o.lam != null ? o.lam : 2;
   const H = o.H || NG_FLOW_H;
-  const shortlist = o.shortlist || 40;
+  // HOW MANY ROWS ARE RE-SOLVED EXACTLY: the caller's number, 0 included. It was `o.shortlist || 40`, so the app's `shortlist: 0`
+  // (rank by the adjoint alone) re-solved 40 decks on every rebuild: 350-520 ms in node after an answer against 80-150 (U248,
+  // 1 Dec), on the grade itself for a player with the training-day email on. The default, with no number given, stays 40
+  const shortlist = o.shortlist != null ? o.shortlist : 40;
+  // HOW MANY ROWS ARE LISTED, apart from how many are re-solved (#498's reader, F1): at least the first `depth` positive rows,
+  // past the last cut too (their gain linear, their tier null). It was the shortlist's number, so a true 0 ended the list at the
+  // 40% cut: EMPTY when one deck held over 40% of what is left to gain (ranked 0, My weak spots 0 places, the fallback plan 0
+  // rows), and a player near the top of the game went from 8 places to 2. Default 40, the list the app held since v1.138.0
+  const depth = o.depth != null ? o.depth : 40;
 
   // the ledger, if there is one. Never a silent fallback: `personal` is null and says so.
   let personal = null;
@@ -750,6 +827,12 @@ export function ngFlowScore(app, opts) {
   if (typeof mastery === "function") {
     for (let i = 0; i < K.deckKeys.length; i++) m[i] = Math.max(0, Math.min(NG_FLOW_MCAP, mastery(K.deckKeys[i]) || 0));
   }
+
+  // WEAK SPOTS HOLD EVERY NODE THE ENGINE PRICES (U248, the owner's note, 1 Dec: "it should show all nodes (positions,
+  // transitions, submissions), if those escapes … are nodes in the graph then yes"): your defence of a finish is read here as the
+  // plan reads it, so a submission's defending half (a role node) is ranked with the rest. From v1.340.0 until then it was read as 0
+  // and kept out (BLEND1's reader, F1). A transition's defending half is a node too, but no odds read it (U246), so it prices 0 and
+  // stays out by itself. Pinned by tests/plan_blend.test.mjs ("weak spots hold every node the engine prices…")
 
   // the start law (`ngFlowStart`): null is the uniform "Anywhere" start
   const st = o.start || ngFlowStart(K, null);
@@ -772,7 +855,7 @@ export function ngFlowScore(app, opts) {
     const share = R0 > 0 ? cum / R0 : 1;
     let tier = null;
     for (let c = 0; c < NG_FLOW_CUTS.length; c++) if (share <= NG_FLOW_CUTS[c]) { tier = NG_FLOW_TIERS[c]; break; }
-    if (tier == null && r >= shortlist) break;            // past the last cut: stop paying for it
+    if (tier == null && r >= Math.max(shortlist, depth)) break;   // past the last cut and the listing depth: stop
     out.push({ deck: K.deckKeys[k], gain: gain, lin: lin, exact: exact != null,
                tier: tier, share: R0 > 0 ? gain / R0 : 0, pos: k < K.nPosDecks });
   }

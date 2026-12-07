@@ -902,7 +902,7 @@
   },
   "flashcards_position": [
     {
-      "question": "What structural configuration defines the mounted triangle versus a standard mount?",
+      "question": "Mounted Triangle: what leg setup sets it apart from a standard mount?",
       "answer": "In the mounted triangle the top player threads one leg over the bottom player's shoulder and across the back of their neck, then tucks that ankle behind the crook of the opposite knee to form a figure-four that traps the neck and one of the bottom player's arms. This differs from standard mount, where both knees pin the mat beside the torso, because one leg has left the floor to encircle the head. The result is a hybrid state fusing mount's positional dominance with an active triangle-choke and armbar threat. The trade is inherent: the top player gains an immediate finish but surrenders part of the two-knee base that makes plain mount so stable.",
       "answer_line": "Leg over neck, ankle behind knee",
       "distractors": {
@@ -913,7 +913,8 @@
         "trap": [
           "Both legs hook under their hips"
         ]
-      }
+      },
+      "id": "33ad9a63"
     },
     {
       "question": "Which arm-and-neck relationship is the load-bearing feature of the mounted triangle?",

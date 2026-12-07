@@ -46,6 +46,16 @@ description: "Master the far side armbar from knee on belly in BJJ. Complete gui
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "Knee on Belly Far Side Armbar",
+      "description": "Far Side Armbar from KOB film study: Knee on Belly Far Side Armbar.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/uYYJp7SaT4E/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/uYYJp7SaT4E?start=12",
+      "url": "https://www.youtube.com/watch?v=uYYJp7SaT4E",
+      "duration": "PT191S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "Far Side Armbar from Knee on Belly",
       "description": "Far Side Armbar from KOB film study: Far Side Armbar from Knee on Belly.",
       "thumbnailUrl": "https://i.ytimg.com/vi/OXMOkdBo1Ao/hqdefault.jpg",
@@ -102,6 +112,14 @@ The technique fits within a broader knee on belly attack system where each submi
 
 <p class="section-subtitle">Watch Far Side Armbar from KOB in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=uYYJp7SaT4E&start=12)
+
+<p class="clip-credit"><strong>Knee on Belly Far Side Armbar</strong> · 3:11 · <a href="https://www.youtube.com/watch?v=uYYJp7SaT4E&t=12s" rel="noopener">Watch on YouTube from 0:12</a></p>
+
+</div>
 
 <div class="film-clip">
 

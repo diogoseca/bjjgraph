@@ -56,7 +56,7 @@ description: "How to prevent and defend the Transition to Shoulder of Justice fr
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest cue that side control is shifting to Shoulder of Justice?",
+      "name": "Side Control: what is the first cue of a Shoulder of Justice?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is feeling the opponent begin to walk their chest forward toward your head while maintaining side control. This forward movement precedes the shoulder angle change and is the moment when defensive action is most effective. You may also notice them adjusting their near-side hand to trap your arm, which is a setup action that precedes the chest walk-up."
@@ -64,7 +64,7 @@ description: "How to prevent and defend the Transition to Shoulder of Justice fr
     },
     {
       "@type": "Question",
-      "name": "Why is the transitional window the best time to attempt a defensive shrimp?",
+      "name": "Shoulder of Justice: when is the best window to shrimp?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "During the chest walk-up, the attacker must shift their weight forward, which momentarily lightens their hip connection to your near hip line. This brief window of reduced hip pressure is the optimal time for a shrimp because the primary barrier to shrimping, their heavy hip weight, is temporarily reduced. Once the Shoulder of Justice is fully established with re-consolidated hip pressure, shrimping becomes significantly harder."
@@ -80,7 +80,7 @@ description: "How to prevent and defend the Transition to Shoulder of Justice fr
     },
     {
       "@type": "Question",
-      "name": "What gives you the best escape chance once Shoulder of Justice is already locked in?",
+      "name": "Shoulder of Justice, locked in: what is your best escape chance?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Timing a shrimp escape when the attacker shifts weight for a submission attempt or positional advancement gives you the best chance. When they initiate a kimura, mount transition, or north-south spin, their base changes and hip connection lightens momentarily. Use that window for a deliberate hip escape to insert a knee for half guard. This requires patience and the discipline to wait for the right moment rather than forcing an escape under maximum pressure."
@@ -152,6 +152,16 @@ description: "How to prevent and defend the Transition to Shoulder of Justice fr
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "Side control escape (Shoulder trick)",
+      "description": "Side Control to Shoulder of Justice (Defender) film study: Side control escape (Shoulder trick).",
+      "thumbnailUrl": "https://i.ytimg.com/vi/kYcMvSDftVo/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/kYcMvSDftVo?start=17",
+      "url": "https://www.youtube.com/watch?v=kYcMvSDftVo",
+      "duration": "PT187S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "How To Easily Escape From Side Control Even Under Crushing Shoulder Pressure",
       "description": "Side Control to Shoulder of Justice (Defender) film study: How To Easily Escape From Side Control Even Under Crushing Shoulder Pressure.",
       "thumbnailUrl": "https://i.ytimg.com/vi/nP9qNUwpRO0/hqdefault.jpg",
@@ -182,6 +192,14 @@ Defending the Transition to Shoulder of Justice requires recognizing the attack 
 
 <p class="section-subtitle">Watch Side Control to Shoulder of Justice (Defender) in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=kYcMvSDftVo&start=17)
+
+<p class="clip-credit"><strong>Side control escape (Shoulder trick)</strong> · 3:07 · <a href="https://www.youtube.com/watch?v=kYcMvSDftVo&t=17s" rel="noopener">Watch on YouTube from 0:17</a></p>
+
+</div>
 
 <div class="film-clip">
 

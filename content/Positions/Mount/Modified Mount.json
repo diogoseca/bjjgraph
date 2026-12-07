@@ -860,7 +860,7 @@
   },
   "flashcards_position": [
     {
-      "question": "What leg configuration defines Modified Mount and distinguishes it from standard mount?",
+      "question": "Modified Mount: what leg position sets it apart from standard mount?",
       "answer": "Modified Mount is an asymmetric top-mount variation in which one of the top player's legs posts wide to the side with the foot flat on the mat, while the opposite knee stays pinned diagonally across the torso. Standard mount keeps both knees down and hips squared, distributing weight evenly across the opponent's midline. The posted leg converts one side of the base from a knee anchor into a wide bracing strut, which is the single structural feature that makes the position what it is. This trade sacrifices some symmetric pinning pressure in exchange for a broader, bridge-resistant base and a hip already partially rotated toward armbar geometry.",
       "answer_line": "One leg posted, one knee across",
       "distractors": {
@@ -871,7 +871,8 @@
         "trap": [
           "Both legs hooked behind knees"
         ]
-      }
+      },
+      "id": "553f60bf"
     },
     {
       "question": "How is weight distributed between the two contact points in Modified Mount?",

@@ -163,7 +163,7 @@ description: "How to defend against Whip-up Sweep in BJJ. Recognition cues, defe
       "name": "Indian Death Lock counter to Whip Up",
       "description": "Whip-up Sweep (Defender) film study: Indian Death Lock counter to Whip Up.",
       "thumbnailUrl": "https://i.ytimg.com/vi/msc2L6tMESs/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/msc2L6tMESs",
+      "embedUrl": "https://www.youtube.com/embed/msc2L6tMESs?start=66",
       "url": "https://www.youtube.com/watch?v=msc2L6tMESs",
       "duration": "PT387S"
     }
@@ -195,9 +195,9 @@ The critical defensive window occurs during the opponent's transition from flat 
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=msc2L6tMESs)
+![](https://www.youtube.com/watch?v=msc2L6tMESs&start=66)
 
-<p class="clip-credit"><strong>Indian Death Lock counter to Whip Up</strong> · 6:27 · <a href="https://www.youtube.com/watch?v=msc2L6tMESs" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Indian Death Lock counter to Whip Up</strong> · 6:27 · <a href="https://www.youtube.com/watch?v=msc2L6tMESs&t=66s" rel="noopener">Watch on YouTube from 1:06</a></p>
 
 </div>
 

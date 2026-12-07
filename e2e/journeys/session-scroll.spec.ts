@@ -48,7 +48,9 @@ const fit = (page: Page): Promise<Fit> =>
     // the card's header: its deck's row, or, when that row only repeats its place and is not drawn (L1-R0, Master the game),
     // the place's own row above it
     const deckRow = (deck.parentElement as HTMLElement).previousElementSibling as HTMLElement;
-    const row = deckRow.offsetParent !== null ? deckRow : (document.querySelector("[data-master-row][data-on]") as HTMLElement) || deckRow;
+    // (PUX1: with a card open the place's row is behind ≡ and not drawn, so the header is the card's own top)
+    const place = document.querySelector("[data-master-row][data-on]") as HTMLElement | null;
+    const row = deckRow.offsetParent !== null ? deckRow : place && place.offsetParent !== null ? place : deck;
     const lr = list.getBoundingClientRect(), rr = row.getBoundingClientRect(), dr = deck.getBoundingClientRect();
     return {
       key: deck.getAttribute("data-mini-deck"),
@@ -77,10 +79,10 @@ const plantReviews = () => {
   let planted = 0;
   for (const k of Object.keys(decks).sort()) {
     const cards = a._cardsOf(decks[k]);
-    if (!cards || !cards.length || a._sharedDecksFor(cards[0].q, k)) continue;   // a shared card would be covered by ONE row
+    if (!cards || !cards.length || a._sharedDecksFor(cards[0], k)) continue;   // a shared card would be covered by ONE row
     const i = a.nodeForKey(k);
     if (i >= 0 && !a.rsAllowsIdx(i)) continue;
-    a.srs[k] = { [a.qhash(cards[0].q)]: [today - 1, 3, today - 4] };
+    a.srs[k] = { [a.cardKey(cards[0])]: [today - 1, 3, today - 4] };
     a.prep[k] = 1;   // puts the deck in the "reviewing" bucket too
     if (++planted >= 30) break;
   }
@@ -186,6 +188,7 @@ test("a Practice queue jump made far below the card, then walked with ↓ and �
     await page.waitForTimeout(100);
   };
   await j.readerLayoutSettled();   // opening the pane moves the reader; clickByMouse measures, then presses (§6.3)
+  await j.masterList();   // PUX1: the session's queue is on the list, behind ≡ while a card is open
   await scrollListTo("[data-practice-details] > summary");
   await j.clickByMouse("[data-practice-details] > summary", "open the session queue");
   await page.waitForTimeout(200);
@@ -193,8 +196,10 @@ test("a Practice queue jump made far below the card, then walked with ↓ and �
   // nth-of-type, not nth-child: since v1.278.0 the queue names each position (a <p data-practice-visit>) before its decks
   const jump = "[data-practice-queue] button:nth-of-type(" + (idx + 1) + ")";
   await scrollListTo(jump);
-  const away = await fit(page);
-  expect(away.rowTop, "the open deck has left the top of the scroller").toBeLessThan(0);
+  // PUX1: the queue is on the list (≡), where no deck is open, so the premise is the scroll itself: the list was moved well
+  // down to reach the button (until PUX1: "the open deck has left the top of the scroller", the card and the queue together)
+  const away = await page.evaluate(() => ((document.querySelector("[data-session]") as HTMLElement).closest(".ng-pane-drillhead + div") as HTMLElement).scrollTop);
+  expect(away, "the list was scrolled down to the queue's button").toBeGreaterThan(100);
   await j.clickByMouse(jump, "a queue button far below the card");
   await page.waitForTimeout(400);
   const clicked = await fit(page);

@@ -56,7 +56,7 @@ description: "How to defend against Hip Bump Sweep in BJJ. Recognition cues, def
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why is maintaining strong posture the most important defensive principle against the Hip Bump Sweep?",
+      "name": "Hip Bump Sweep: what is the main reason strong posture stops it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Strong posture denies the fundamental prerequisite for the Hip Bump Sweep. The sweep requires the attacker to have broken your posture forward so your weight is distributed onto them, giving them something to bump against and redirect. With strong upright posture and hips back, there is insufficient forward weight to redirect, the bump angle becomes ineffective, and the attacker cannot generate the leverage needed. Posture maintenance prevents the entire attack triangle from being initiated."
@@ -64,7 +64,7 @@ description: "How to defend against Hip Bump Sweep in BJJ. Recognition cues, def
     },
     {
       "@type": "Question",
-      "name": "Your opponent opens guard and posts a hand behind their hip; what is your immediate reaction?",
+      "name": "Closed Guard, they open and post a hand behind their hip: what now?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "This is the primary recognition cue that a Hip Bump Sweep is being initiated. Your immediate reaction should be to drive your hips backward while simultaneously widening your base and fighting to strip their grip on your wrist or sleeve. Do not wait for the explosive bump before reacting. The posting hand behind their hip means they are committing to the sweep, and you have a narrow window between guard opening and full bump commitment to neutralize the threat through posture recovery."
@@ -72,7 +72,7 @@ description: "How to defend against Hip Bump Sweep in BJJ. Recognition cues, def
     },
     {
       "@type": "Question",
-      "name": "How do you defend the hip bump when they chain it with Kimura and guillotine?",
+      "name": "Hip Bump Sweep chained with Kimura and guillotine: how do you defend?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Against an attacker who uses the full chain attack system, avoid predictable single-response defenses. If you always post your hand, they will exploit the Kimura. If you always pull your arm back, they will attack the Guillotine. The optimal defense is preventing the sweep from being initiated through posture maintenance. When the sweep is already in motion, vary between posting (but retracting quickly), sprawling, and grip stripping. The key is unpredictability - never give them the same defensive pattern twice in a row, and always be prepared for the follow-up attack corresponding to your chosen defense."
@@ -80,7 +80,7 @@ description: "How to defend against Hip Bump Sweep in BJJ. Recognition cues, def
     },
     {
       "@type": "Question",
-      "name": "What base adjustments do you make when you recognize a hip bump sweep setup?",
+      "name": "Hip Bump Sweep setup: how do you adjust your base to stop it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately widen your knees beyond shoulder width to increase your base of support against the diagonal sweep force. Shift your weight slightly toward your heels rather than forward onto your knees. Drop your hips slightly to lower your center of gravity. If possible, angle your body so you are not perfectly square to the attacker, reducing the effectiveness of their diagonal bump angle. These adjustments transform your base from a narrow target easily displaced laterally into a wide, stable platform that absorbs the hip bump force."
@@ -156,7 +156,7 @@ description: "How to defend against Hip Bump Sweep in BJJ. Recognition cues, def
       "name": "Bump Sweep Defense",
       "description": "Hip Bump Sweep (Defender) film study: Bump Sweep Defense.",
       "thumbnailUrl": "https://i.ytimg.com/vi/Bqy30Ua9dkQ/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/Bqy30Ua9dkQ",
+      "embedUrl": "https://www.youtube.com/embed/Bqy30Ua9dkQ?start=60",
       "url": "https://www.youtube.com/watch?v=Bqy30Ua9dkQ",
       "duration": "PT109S"
     }
@@ -193,9 +193,9 @@ Advanced defense against the Hip Bump requires understanding the entire attack t
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=Bqy30Ua9dkQ)
+![](https://www.youtube.com/watch?v=Bqy30Ua9dkQ&start=60)
 
-<p class="clip-credit"><strong>Bump Sweep Defense</strong> · 1:49 · <a href="https://www.youtube.com/watch?v=Bqy30Ua9dkQ" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Bump Sweep Defense</strong> · 1:49 · <a href="https://www.youtube.com/watch?v=Bqy30Ua9dkQ&t=60s" rel="noopener">Watch on YouTube from 1:00</a></p>
 
 </div>
 

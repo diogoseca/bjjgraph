@@ -68,7 +68,7 @@ description: "How to execute Leg Drag Pass in BJJ. Attacking perspective with se
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the primary mechanical principle that makes the leg drag pass effective?",
+      "name": "Leg Drag: what main mechanic makes the pass work?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The leg drag creates a structural collapse by removing one of the opponent's legs from their centerline and pinning it across their body. This eliminates their ability to create frames, insert hooks, or generate the hip mobility necessary for guard retention. By dragging the leg across rather than simply pushing it aside, the passer creates an angle where the opponent's legs work against each other rather than coordinating defensive movements. This positional disruption is what allows the passer to safely circle to the back or side without facing offensive threats."
@@ -76,7 +76,7 @@ description: "How to execute Leg Drag Pass in BJJ. Attacking perspective with se
     },
     {
       "@type": "Question",
-      "name": "Why is chest pressure on the trapped leg crucial throughout the leg drag?",
+      "name": "Leg Drag: what is the main job of chest pressure on the trapped leg?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Chest pressure pins the trapped leg 'dead', preventing the opponent from pulling it back to their centerline to recover guard. It also serves several other critical functions: it lets the passer use body weight rather than arm strength for control (making the pass more efficient), and it keeps the passer's base low and stable, making sweeps difficult. Without consistent chest pressure, the leg drag becomes merely a temporary leg grip that can be easily escaped."
@@ -84,7 +84,7 @@ description: "How to execute Leg Drag Pass in BJJ. Attacking perspective with se
     },
     {
       "@type": "Question",
-      "name": "What should you do if your opponent establishes a strong frame on your face during the leg drag?",
+      "name": "Leg Drag, they get a strong frame on your face: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Either swim your head underneath the frame toward the mat, or switch to a knee slice and drive your shoulder through the frame instead. In the first solution, you duck under their frame while maintaining the leg drag control with your arm and chest. In the second, you release the drag position and cut your knee across their bottom leg, using your shoulder rather than your head to drive through. Both solutions maintain forward passing pressure while addressing the frame obstacle. The key is to never abandon the leg control or allow the frame to create enough space for guard recovery."
@@ -92,7 +92,7 @@ description: "How to execute Leg Drag Pass in BJJ. Attacking perspective with se
     },
     {
       "@type": "Question",
-      "name": "How does leg drag weight distribution and positioning differ from other guard passes?",
+      "name": "Leg Drag: what sets its weight and hips apart from other passes?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The leg drag uses angular, diagonal chest pressure across the trapped leg while the hips stay mobile to circle around it. Unlike stack passes or pressure passes where weight is directed straight down through the opponent's center mass, the passer's chest pressure is diagonal rather than directly vertical, and the hips must remain capable of circling rather than being posted in a static position. This creates a dynamic pass where the passer constantly moves around an axis (the trapped leg) rather than driving through a fixed point. The body positioning is lower and tighter to the opponent compared to long-step or toreando passes, but more mobile than smash or knee slice variations."
@@ -100,7 +100,7 @@ description: "How to execute Leg Drag Pass in BJJ. Attacking perspective with se
     },
     {
       "@type": "Question",
-      "name": "When should you transition from attempting the leg drag to accepting a back take opportunity?",
+      "name": "Leg Drag: when do you switch to taking the back?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "You should immediately transition to back control when the opponent turns their shoulders away from you in an attempt to prevent the side control finish. This typically happens as you're circling toward their back and they recognize the pass is succeeding. Rather than forcing the completion to side control, recognize that their defensive turn has exposed their back, and immediately establish seat belt control (one arm over shoulder, one under armpit) and begin inserting hooks. This is often considered the ideal outcome of a leg drag as back control is a superior position. The key recognition point is seeing their chest turn away from you rather than staying square or turning into you."
@@ -108,7 +108,7 @@ description: "How to execute Leg Drag Pass in BJJ. Attacking perspective with se
     },
     {
       "@type": "Question",
-      "name": "What are the most common grip configurations for initiating a leg drag, and when would you use each?",
+      "name": "Leg Drag: what are the most common starting grips?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The main grips are same-side pant at the knee, two-hands-on-one-leg, ankle grip with a hip frame, and knee grip with an underhook. In detail: (1) Same-side pant grip at the knee with the opposite hand controlling collar or sleeve — most standard for gi, provides good control of upper and lower body; (2) Two-hands-on-one-leg grip — used when the opponent is strongly defending and you need maximum leg control before initiating the pass; (3) Ankle/foot grip with the opposite hand framing the hip — common in no-gi where pant grips aren't available, requires faster execution; (4) Knee grip with the opposite hand underhooking their same-side arm — creates upper body control that prevents sit-ups and frames. The choice depends on gi vs no-gi, the opponent's guard style, and your preferred passing strategy."
@@ -183,7 +183,7 @@ description: "How to execute Leg Drag Pass in BJJ. Attacking perspective with se
       "name": "Headquarters Position - Leg Drag",
       "description": "Leg Drag Pass (Attacker) film study: Headquarters Position - Leg Drag.",
       "thumbnailUrl": "https://i.ytimg.com/vi/RZ9cDa-7s1o/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/RZ9cDa-7s1o",
+      "embedUrl": "https://www.youtube.com/embed/RZ9cDa-7s1o?start=26",
       "url": "https://www.youtube.com/watch?v=RZ9cDa-7s1o",
       "duration": "PT550S"
     }
@@ -213,9 +213,9 @@ The Leg Drag Pass is one of the most fundamental and high-percentage guard passi
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=RZ9cDa-7s1o)
+![](https://www.youtube.com/watch?v=RZ9cDa-7s1o&start=26)
 
-<p class="clip-credit"><strong>Headquarters Position - Leg Drag</strong> · 9:10 · <a href="https://www.youtube.com/watch?v=RZ9cDa-7s1o" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Headquarters Position - Leg Drag</strong> · 9:10 · <a href="https://www.youtube.com/watch?v=RZ9cDa-7s1o&t=26s" rel="noopener">Watch on YouTube from 0:26</a></p>
 
 </div>
 

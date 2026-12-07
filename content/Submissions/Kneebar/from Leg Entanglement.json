@@ -521,13 +521,14 @@
     ],
     "clips": [
       {
-        "id": "reb8ennYps8",
-        "title": "Ashi Garami Followup: Kneebar Transition from Irimi (BJJ / No Gi Jiu-Jitsu /…",
-        "channel": "Brian Glick",
-        "duration": 280,
+        "id": "ZjUjsfoUGGQ",
+        "title": "The Kneebar from Reverse Ashi, from Top",
+        "channel": "Mads H. BJJ",
+        "duration": 691,
         "vertical": false,
+        "start": 350,
         "front": true,
-        "verified": "2026-11-04"
+        "verified": "2026-12-01"
       }
     ]
   },
@@ -675,7 +676,7 @@
         }
       },
       {
-        "question": "Why is an explosive rotational escape the most dangerous error under kneebar finishing pressure?",
+        "question": "Kneebar under pressure: why is an explosive spinning escape so risky?",
         "answer": "Explosive rotation while the knee is under hyperextension pressure introduces torsional force in a plane the knee joint is not designed to resist. The knee primarily functions in flexion and extension; adding rotational torque under hyperextension load attacks the anterior cruciate ligament in addition to the posterior cruciate ligament already under stress. This compound loading mechanism can cause simultaneous multi-ligament injury, which is catastrophically worse than a single-ligament tear. Multi-ligament knee injuries often require multiple surgeries, 12+ months of rehabilitation, and may result in permanent joint instability. A controlled tap preserves all ligaments intact and allows immediate return to training.",
         "safety_critical": true,
         "answer_line": "Rotation compounds ACL injury",
@@ -687,7 +688,8 @@
           "trap": [
             "Twist out explosively"
           ]
-        }
+        },
+        "id": "496206f6"
       }
     ],
     "training_progressions": [
@@ -718,8 +720,7 @@
         "title": "How to Defend a Kneebar (and Prevent a Backstep Pass)",
         "channel": "Revolution BJJ",
         "duration": 59,
-        "vertical": false,
-        "front": true
+        "vertical": false
       }
     ]
   }

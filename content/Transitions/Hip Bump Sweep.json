@@ -250,7 +250,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the primary purpose of controlling your opponent's arm during the Hip Bump Sweep?",
+        "question": "Hip Bump Sweep: what is the main purpose of controlling their arm?",
         "answer": "Arm control stops the opponent from posting to block the sweep and sets up the Kimura chain if they post with their other arm. These two purposes work together: denying the near-side post forces them to either concede the sweep or reach with the far arm, which feeds directly into the Kimura. The arm control is the linchpin that makes the entire closed guard attack system work together.",
         "distractors": {
           "plausible": [
@@ -261,7 +261,8 @@
             "Free the arm, they post and pass"
           ]
         },
-        "answer_line": "Block post, feed Kimura"
+        "answer_line": "Block post, feed Kimura",
+        "id": "f94f9940"
       },
       {
         "question": "Why must you create a 45-degree angle before executing the hip bump?",
@@ -278,7 +279,7 @@
         }
       },
       {
-        "question": "How do the Hip Bump Sweep, Kimura, and Guillotine form an attack triangle in closed guard?",
+        "question": "Closed Guard: what links Hip Bump, Kimura and Guillotine as a chain?",
         "answer": "These three techniques form a chain attack system where defending one technique opens another. When you attempt the Hip Bump, if the opponent posts their free hand, that arm is perfectly positioned for a Kimura. If they defend the Kimura by pulling their arm back, their head comes forward into Guillotine position. If they defend the Guillotine by pulling back, you return to Hip Bump opportunity. This creates a continuous cycle with no safe defensive option.",
         "answer_line": "Defending one feeds the next",
         "distractors": {
@@ -289,10 +290,11 @@
           "trap": [
             "Stall open guard and get passed"
           ]
-        }
+        },
+        "id": "1977e3cc"
       },
       {
-        "question": "They post a hand on the mat as you start the hip bump sweep — how do you adjust?",
+        "question": "Hip Bump Sweep, they post a hand as you start: how do you adjust?",
         "answer": "The moment you feel them post, abandon the sweep and immediately transition to the Kimura. Their posting hand is planted on the mat with elbow exposed, which is the ideal Kimura setup. Release their other wrist, reach over their posting arm to secure the figure-four grip on their wrist, and rotate the Kimura by driving their hand toward their back. The key is recognizing the post instantly and switching without hesitation.",
         "answer_line": "Switch instantly to Kimura",
         "distractors": {
@@ -303,10 +305,11 @@
           "trap": [
             "Push through the sweep anyway"
           ]
-        }
+        },
+        "id": "214196e4"
       },
       {
-        "question": "What is the most critical hip movement in the Hip Bump Sweep and how should force be directed?",
+        "question": "Hip Bump Sweep: what is the most important hip movement?",
         "answer": "The critical movement is an explosive diagonal hip drive at approximately 45 degrees toward the controlled arm side, not straight forward. Force must be generated simultaneously from the posting hand pushing off the mat and the driving foot pushing into the mat. The hip and shoulder on the sweeping side make contact with the opponent's torso, creating a unified driving force. The diagonal direction exploits the structural weakness in their base where they cannot post because you control that arm.",
         "answer_line": "Explosive diagonal hip drive",
         "distractors": {
@@ -317,10 +320,11 @@
           "trap": [
             "Let go of wrist to push off"
           ]
-        }
+        },
+        "id": "a55fddd0"
       },
       {
-        "question": "What grip adjustments are necessary when performing the Hip Bump Sweep in no-gi compared to gi?",
+        "question": "Hip Bump Sweep in no-gi: how do your grips change from gi?",
         "answer": "In no-gi, you cannot grip sleeves or collar, so you must control the opponent's wrist directly with a C-grip or monkey grip. The free hand wraps around the back of their head in an overhook style or controls their tricep for posture breaking. The mechanics of the bump remain identical, but the explosive commitment must be greater because no-gi grips are inherently less secure due to sweat. Timing becomes even more critical since you cannot sustain prolonged grip control.",
         "answer_line": "C-grip wrist, overhook head",
         "distractors": {
@@ -331,10 +335,11 @@
           "trap": [
             "Hunt grips while they pass"
           ]
-        }
+        },
+        "id": "98e986f7"
       },
       {
-        "question": "They sprawl their hips back as you sit up for the hip bump — what options remain?",
+        "question": "Hip Bump Sweep, they sprawl back as you sit up: what do you do?",
         "answer": "When they sprawl back, several options exist depending on how far they retreat. If they sprawl but keep their upper body forward, you can emphasize pulling their head down aggressively while driving through at a steeper angle. If they create significant distance, transition to a Guillotine by wrapping their neck as they lean forward to sprawl. You can also use the sit-up motion to transition to a technical stand-up and reset to a neutral standing position. The sprawl defense creates distance but often compromises their upper body posture.",
         "answer_line": "Wrap the neck for guillotine",
         "distractors": {
@@ -345,10 +350,11 @@
           "trap": [
             "Follow up and give up the back"
           ]
-        }
+        },
+        "id": "e94cc1ad"
       },
       {
-        "question": "What conditions must exist before you should open your guard to attempt the Hip Bump Sweep?",
+        "question": "Hip Bump Sweep: what must be true before you open your guard?",
         "answer": "Open your guard only with posture broken, same-side wrist or sleeve controlled, their weight forward, and a clear path for your posting hand. All four conditions matter: head below hip level confirms broken posture, and their weight must be distributed forward rather than sitting back on their heels. Opening the guard without these conditions exposes you to guard passes and trades the defensive security of closed guard for a low-percentage sweep attempt.",
         "distractors": {
           "plausible": [
@@ -359,7 +365,8 @@
             "Open guard to create space"
           ]
         },
-        "answer_line": "Posture broken, wrist control"
+        "answer_line": "Posture broken, wrist control",
+        "id": "706e8c35"
       },
       {
         "question": "Why is the hip bump sweep so effective as they try to posture up?",
@@ -376,7 +383,7 @@
         "answer_line": "Redirect their rising momentum"
       },
       {
-        "question": "After the hip bump sweep lands you in mount, what three things do you establish first?",
+        "question": "Hip Bump Sweep, you land in mount: what do you secure first?",
         "answer": "First, settle your hips low onto their solar plexus area with heavy downward pressure to prevent immediate bridge escapes. Second, establish a wide base by spreading your knees to the mat on either side of their torso to absorb any bridging or hip escape attempts. Third, secure upper body control through collar grips, crossface pressure, or maintaining the arm control you carried from the sweep. Rushing to submissions before consolidating mount is a common error that leads to losing the position you just earned.",
         "answer_line": "Low hips, wide base, control",
         "distractors": {
@@ -387,18 +394,28 @@
           "trap": [
             "Rush straight to a submission"
           ]
-        }
+        },
+        "id": "7e917601"
       }
     ],
     "safety_considerations": "The Hip Bump Sweep is generally a very safe technique for both practitioners when executed with proper control. The primary safety concern is ensuring you do not land with excessive force on your opponent after the sweep - control your descent to mount rather than slamming down. When practicing, ensure adequate mat space for the sweeping motion, as you need room to hip bump and roll through. Partners should communicate clearly, especially during initial learning phases with minimal resistance. Avoid cranking the Kimura or Guillotine during chain attack drilling unless both partners are prepared for submission attempts. For beginners, it is important to drill the explosive hip movement gradually, building power over time rather than attempting maximum force immediately, which could lead to muscle strains. The posting hand should be placed carefully to avoid wrist injuries - fingers pointed away from the body with a strong, flat palm base.",
     "clips": [
       {
+        "id": "jh04Qp8n32Y",
+        "title": "Hip Bump Sweep From Closed Guard - Brazilian Jiu Jitsu Fundamentals",
+        "channel": "Springfield BJJ Network",
+        "duration": 184,
+        "vertical": false,
+        "start": 25,
+        "front": true,
+        "verified": "2026-11-29"
+      },
+      {
         "id": "O1hBu9yZkX0",
         "title": "Hip Bump Sweep: competition tips",
         "channel": "Grand Union Jiu Jitsu",
         "duration": 38,
-        "vertical": false,
-        "front": true
+        "vertical": false
       },
       {
         "id": "h8_sHO2W44Q",
@@ -498,7 +515,7 @@
     ],
     "flashcards": [
       {
-        "question": "Why is maintaining strong posture the most important defensive principle against the Hip Bump Sweep?",
+        "question": "Hip Bump Sweep: what is the main reason strong posture stops it?",
         "answer": "Strong posture denies the fundamental prerequisite for the Hip Bump Sweep. The sweep requires the attacker to have broken your posture forward so your weight is distributed onto them, giving them something to bump against and redirect. With strong upright posture and hips back, there is insufficient forward weight to redirect, the bump angle becomes ineffective, and the attacker cannot generate the leverage needed. Posture maintenance prevents the entire attack triangle from being initiated.",
         "answer_line": "Denies weight to redirect",
         "distractors": {
@@ -509,10 +526,11 @@
           "trap": [
             "Lean forward for pressure"
           ]
-        }
+        },
+        "id": "ba74bfac"
       },
       {
-        "question": "Your opponent opens guard and posts a hand behind their hip; what is your immediate reaction?",
+        "question": "Closed Guard, they open and post a hand behind their hip: what now?",
         "answer": "This is the primary recognition cue that a Hip Bump Sweep is being initiated. Your immediate reaction should be to drive your hips backward while simultaneously widening your base and fighting to strip their grip on your wrist or sleeve. Do not wait for the explosive bump before reacting. The posting hand behind their hip means they are committing to the sweep, and you have a narrow window between guard opening and full bump commitment to neutralize the threat through posture recovery.",
         "answer_line": "Hips back, strip their grip",
         "distractors": {
@@ -523,10 +541,11 @@
           "trap": [
             "Post your hand toward them"
           ]
-        }
+        },
+        "id": "6448b447"
       },
       {
-        "question": "How do you defend the hip bump when they chain it with Kimura and guillotine?",
+        "question": "Hip Bump Sweep chained with Kimura and guillotine: how do you defend?",
         "answer": "Against an attacker who uses the full chain attack system, avoid predictable single-response defenses. If you always post your hand, they will exploit the Kimura. If you always pull your arm back, they will attack the Guillotine. The optimal defense is preventing the sweep from being initiated through posture maintenance. When the sweep is already in motion, vary between posting (but retracting quickly), sprawling, and grip stripping. The key is unpredictability - never give them the same defensive pattern twice in a row, and always be prepared for the follow-up attack corresponding to your chosen defense.",
         "answer_line": "Stay unpredictable, hold posture",
         "distractors": {
@@ -537,10 +556,11 @@
           "trap": [
             "Post the same arm every time"
           ]
-        }
+        },
+        "id": "39d07f64"
       },
       {
-        "question": "What base adjustments do you make when you recognize a hip bump sweep setup?",
+        "question": "Hip Bump Sweep setup: how do you adjust your base to stop it?",
         "answer": "Immediately widen your knees beyond shoulder width to increase your base of support against the diagonal sweep force. Shift your weight slightly toward your heels rather than forward onto your knees. Drop your hips slightly to lower your center of gravity. If possible, angle your body so you are not perfectly square to the attacker, reducing the effectiveness of their diagonal bump angle. These adjustments transform your base from a narrow target easily displaced laterally into a wide, stable platform that absorbs the hip bump force.",
         "answer_line": "Widen knees, weight to heels",
         "distractors": {
@@ -551,7 +571,8 @@
           "trap": [
             "Post a hand and lean forward"
           ]
-        }
+        },
+        "id": "8ae63fc7"
       }
     ],
     "training_progressions": [
@@ -582,6 +603,7 @@
         "title": "Bump Sweep Defense",
         "channel": "Gladiators Academy of Lafayette",
         "duration": 109,
+        "start": 60,
         "vertical": false,
         "front": true
       }

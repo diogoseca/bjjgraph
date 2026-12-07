@@ -56,7 +56,7 @@ description: "How to defend against Electric Chair Transition in BJJ. Recognitio
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Earliest cue that an Electric Chair transition is starting from the lockdown?",
+      "name": "Electric Chair from Lockdown: what is the first sign they're starting?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is the bottom player establishing a deep underhook reaching across your back to your far lat or belt area. This grip change signals their intent to transition from standard lockdown retention to the Electric Chair attack sequence. Recognizing and contesting this underhook immediately is your best defensive opportunity, as all subsequent Electric Chair mechanics depend on this upper body control being established."
@@ -64,7 +64,7 @@ description: "How to defend against Electric Chair Transition in BJJ. Recognitio
     },
     {
       "@type": "Question",
-      "name": "Why is sitting back away from the pressure the worst response to the Electric Chair?",
+      "name": "Electric Chair: what makes sitting back the worst response?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Leaning back creates space for the bottom player to achieve full hip extension and the perpendicular angle that maximizes splitting pressure. The Electric Chair mechanism requires the attacker to elevate your trapped leg and angle their body - both actions become easier when you create distance. Forward pressure compresses their space, limits hip extension, and prevents the angle creation that makes the position dangerous."
@@ -72,7 +72,7 @@ description: "How to defend against Electric Chair Transition in BJJ. Recognitio
     },
     {
       "@type": "Question",
-      "name": "They have the underhook and are reaching for your ankle — best defensive action right now?",
+      "name": "Electric Chair, they underhook and reach for your ankle: best move?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "This grip change is the attacker's most vulnerable moment because they've released upper body control to reach for the ankle. Immediately drive heavy crossface pressure forward to flatten them while pulling your near foot away from their reaching hand. If you can deny the ankle grip while maintaining forward pressure, the Electric Chair loses its splitting action and reverts to a standard lockdown battle you can work to escape."
@@ -80,7 +80,7 @@ description: "How to defend against Electric Chair Transition in BJJ. Recognitio
     },
     {
       "@type": "Question",
-      "name": "When should you attempt the windshield wiper leg extraction and what risk does it carry?",
+      "name": "Electric Chair: when do you use the windshield wiper, at what risk?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Attempt the windshield wiper when the transition is progressing past the point where grip stripping is viable - when both the underhook and ankle grip are established but before full elevation is achieved. The primary risk is that the rotation exposes the crab ride hook position. If the bottom player recognizes and follows your rotation rather than fighting to maintain the Electric Chair path, they can transition directly to the Truck, which presents an equally dangerous set of submission threats."
@@ -88,7 +88,7 @@ description: "How to defend against Electric Chair Transition in BJJ. Recognitio
     },
     {
       "@type": "Question",
-      "name": "How does the limp leg concept help defend against the Electric Chair Transition?",
+      "name": "Electric Chair: what should you do with your trapped leg?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The limp leg concept involves deliberately relaxing your trapped leg rather than tensing against the lockdown. A stiff leg provides the attacker with a rigid lever that amplifies their lockdown extension force, making elevation easier and the submission pressure more effective. A relaxed leg absorbs force, reduces the mechanical advantage of the lockdown lever, and creates more mobility for circular extraction motions when escape opportunities arise."
@@ -96,7 +96,7 @@ description: "How to defend against Electric Chair Transition in BJJ. Recognitio
     },
     {
       "@type": "Question",
-      "name": "They elevate your leg and the splitting pressure builds — what is your escape sequence in order?",
+      "name": "Electric Chair, they lift your leg: what is your escape order?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "First, drive your chest weight forward aggressively to deny further angle creation. Second, use your free hand to attack the ankle grip by prying their fingers or pulling your foot away. Third, drive your free leg's knee toward the mat on the lockdown side to counter the elevation force. Fourth, work to separate their lockdown feet by using knee pressure against their triangle. The key is addressing these in order rather than scrambling, as each step reduces the position's effectiveness incrementally."
@@ -171,7 +171,7 @@ description: "How to defend against Electric Chair Transition in BJJ. Recognitio
       "name": "Lockdown and Electric Chair counters and escapes for Jiu-Jitsu, MMA and\u2026",
       "description": "Electric Chair Transition (Defender) film study: Lockdown and Electric Chair counters and escapes for Jiu-Jitsu, MMA and\u2026.",
       "thumbnailUrl": "https://i.ytimg.com/vi/3A6oRsDf3oU/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/3A6oRsDf3oU",
+      "embedUrl": "https://www.youtube.com/embed/3A6oRsDf3oU?start=183",
       "url": "https://www.youtube.com/watch?v=3A6oRsDf3oU",
       "duration": "PT285S"
     }
@@ -205,9 +205,9 @@ Understanding the attacker's sequencing is your greatest defensive asset. The tr
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=3A6oRsDf3oU)
+![](https://www.youtube.com/watch?v=3A6oRsDf3oU&start=183)
 
-<p class="clip-credit"><strong>Lockdown and Electric Chair counters and escapes for Jiu-Jitsu, MMA and…</strong> · 4:45 · <a href="https://www.youtube.com/watch?v=3A6oRsDf3oU" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Lockdown and Electric Chair counters and escapes for Jiu-Jitsu, MMA and…</strong> · 4:45 · <a href="https://www.youtube.com/watch?v=3A6oRsDf3oU&t=183s" rel="noopener">Watch on YouTube from 3:03</a></p>
 
 </div>
 

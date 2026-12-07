@@ -335,7 +335,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the optimal hip-to-shoulder distance when maintaining armbar control?",
+        "question": "Armbar Control: where should your hips be?",
         "answer": "Your hips should be positioned as close to the opponent's shoulder as possible, ideally with zero gap between your hip bone and their shoulder joint. This maximizes leverage by reducing the moment arm the opponent can use to defend, and ensures that any hip elevation translates directly into extension pressure on the elbow joint.",
         "answer_line": "Zero gap, hips to shoulder",
         "distractors": {
@@ -346,10 +346,11 @@
           "trap": [
             "Leave space to adjust hips"
           ]
-        }
+        },
+        "id": "eeadc59d"
       },
       {
-        "question": "Your opponent starts to sit up and stack forward - what adjustment do you make?",
+        "question": "Armbar Control, they start to sit up and stack you: how do you adjust?",
         "answer": "When the opponent begins stacking, immediately transition your leg positioning by bringing your top leg (the one across their face) tighter against their neck and driving your knee toward the mat on the far side. This creates a wedge that prevents further forward movement. If stacking continues, flow to triangle by swinging your leg over their head, as their forward posture actually facilitates this transition.",
         "answer_line": "Tighten leg, knee down, triangle",
         "distractors": {
@@ -360,7 +361,8 @@
           "trap": [
             "Let go of legs, hug the arm"
           ]
-        }
+        },
+        "id": "3fd30a71"
       },
       {
         "question": "Why should the opponent's thumb point upward during the armbar finish?",
@@ -391,7 +393,7 @@
         }
       },
       {
-        "question": "How do you recover when your opponent extracts a few inches of their arm?",
+        "question": "Armbar Control, they slip a few inches of arm out: what do you do?",
         "answer": "Immediately re-grip higher on their arm (toward the elbow), pinch your knees together harder, and scoot your hips closer to their shoulder to recapture the lost distance. Do not chase the wrist - instead, control whatever portion of the arm remains accessible while repositioning your body. If significant space is lost, consider transitioning to triangle or omoplata rather than fighting for a deteriorating armbar.",
         "answer_line": "Re-grip higher, scoot hips in",
         "distractors": {
@@ -402,10 +404,11 @@
           "trap": [
             "Release grip and start over"
           ]
-        }
+        },
+        "id": "a8f29782"
       },
       {
-        "question": "What is the proper leg positioning for controlling the opponent's upper body?",
+        "question": "Armbar Control: where do your legs go to control their upper body?",
         "answer": "One leg crosses over the opponent's face/neck with your hamstring pressing against their cheek and your calf hooking behind their head. The other leg positions across their chest with your thigh applying downward pressure. Both legs work together to prevent the opponent from sitting up or turning into the position. Avoid crossing your feet, which compromises hip mobility.",
         "answer_line": "One leg over face, one on chest",
         "distractors": {
@@ -416,10 +419,11 @@
           "trap": [
             "Cross your feet to lock tighter"
           ]
-        }
+        },
+        "id": "0ccfa39e"
       },
       {
-        "question": "How do you distribute your weight to prevent the opponent from bridging out of armbar control?",
+        "question": "Armbar Control: how do you use your weight to stop them bridging out?",
         "answer": "Concentrate your weight through your hips directly against the opponent's shoulder, creating a downward anchor point. Your upper body should stay slightly elevated rather than flat on the mat, allowing you to adjust dynamically to bridging attempts. If the opponent bridges, follow their hip movement by scooting your hips to maintain the shoulder connection rather than trying to resist with static weight. Your legs provide the secondary anchor by squeezing inward against their head and torso.",
         "answer_line": "Weight into shoulder, follow bridge",
         "distractors": {
@@ -430,10 +434,11 @@
           "trap": [
             "Lie flat, brace against bridge"
           ]
-        }
+        },
+        "id": "7f8a6758"
       },
       {
-        "question": "Your opponent begins to roll toward the trapped arm side - what is your immediate response?",
+        "question": "Armbar Control, they roll to the trapped-arm side: what do you do?",
         "answer": "When the opponent rolls toward the controlled arm side, follow their roll while maintaining your grip configuration. As they rotate, your body position naturally transitions toward a mounted armbar or belly-down armbar position. Keep your knees pinched and continue the arm isolation. If they roll away from the controlled arm, immediately tighten your leg control and consider switching to a triangle attack as this escape exposes their neck.",
         "answer_line": "Follow roll, keep knees pinched",
         "distractors": {
@@ -444,7 +449,8 @@
           "trap": [
             "Let go of legs to chase roll"
           ]
-        }
+        },
+        "id": "4657a10b"
       }
     ],
     "clips": [
@@ -879,7 +885,7 @@
   },
   "flashcards_position": [
     {
-      "question": "What defines the Armbar Control configuration regardless of which player holds it?",
+      "question": "Armbar Control: what defines the position, whoever holds it?",
       "answer": "Armbar Control is a limb-isolation position in which one player's single arm is trapped and extended across the other player's hips while both of that player's legs clamp the torso and head. The defining feature is that the elbow joint is stacked over a hip fulcrum, aligning the hyperextension plane with the direction of hip elevation. Both grips concentrate on the isolated wrist and forearm, pulling it toward the controlling player's chest centerline. The configuration only exists while the arm remains isolated from its owner's torso; reconnecting the arm to the body dissolves the position.",
       "answer_line": "Arm isolated over hip fulcrum",
       "distractors": {
@@ -890,10 +896,11 @@
         "trap": [
           "Chest-to-chest pin, no isolation"
         ]
-      }
+      },
+      "id": "259be1e7"
     },
     {
-      "question": "What are the five interconnected control points that make Armbar Control function as a unit?",
+      "question": "Armbar Control: what are the five control points that work as a unit?",
       "answer": "The system consists of two hands gripping the isolated wrist and forearm, the hips positioned as a fulcrum against the shoulder, one leg across the chest or throat, one leg controlling the head, and pinched knees eliminating space. These points work as a single machine rather than independent grips: the legs prevent the trapped player from posturing up, the hips supply the extension fulcrum, and the hands direct the finishing vector. Compromising any one element degrades the whole, which is why the position is simultaneously powerful and defeatable. This shared mechanical map is what both players read from opposite perspectives.",
       "answer_line": "Hands, hips, legs, pinched knees",
       "distractors": {
@@ -904,7 +911,8 @@
         "trap": [
           "Feet crossed, arms circling neck"
         ]
-      }
+      },
+      "id": "31649c1e"
     },
     {
       "question": "Why is the hip-to-shoulder relationship the key geometry of Armbar Control?",

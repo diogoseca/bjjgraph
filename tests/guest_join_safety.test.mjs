@@ -99,7 +99,7 @@ function randomBlob(a, r) {
     if (r() < 0.7) b.prep[k] = (r() * 6) | 0;
     if (r() < 0.5) b.rec[k] = (r() * 5) | 0;
     DECKS[k].cards.forEach((c, i) => {
-      const h = a.qhash(c.q);
+      const h = a.cardKey(c);
       if (r() < 0.6) (b.stage[k] = b.stage[k] || {})[h] = 1 + ((r() * 4) | 0);
       if (r() < 0.5) { const last = DAY - ((r() * 3) | 0), ivl = 1 + ((r() * 9) | 0); (b.srs[k] = b.srs[k] || {})[h] = [last + ivl, ivl, last]; }
     });
@@ -743,8 +743,16 @@ test("M5. a modifier set signed out after a join joins at the next sign-in; the 
   pressMods(h.get(), [["Kimura", "Submission", 0]]);
   let a = await h.signIn("A");
   a._editMod(a.userMods.find((m) => m.name === "Kimura"), (row) => { row[0] = 75; }); a._flushSave();   // the account changes it
+  // M5-TIE (1 Dec 2026, CI run 46738409425: Darce Choke listed before Kimura). The list's order is `born`, then the name
+  // (`ngModsRead`: a strict total order, the same on every device), and `born` is the add's Date.now(). On a fast runner
+  // everything from Kimura's add to Darce Choke's can fit in one millisecond: both rows were then born together and the name
+  // decided (66 of 500 warm runs locally; every red a tie, every tie red). A player's later press is never in the same
+  // millisecond, so the guest's press below runs on a clock at least one past Kimura's birth, and never earlier than the real
+  // one. THE CLAIM IS UNCHANGED: the new one joins, after the account's, and the account's Kimura stays 75.
+  const kimuraBorn = a.userMods.find((m) => m.name === "Kimura").born;
   const g = h.signOut();
-  pressMods(g, [["Darce Choke", "Submission", 3]]);
+  const clock = Date.now; Date.now = () => Math.max(clock(), kimuraBorn + 1);
+  try { pressMods(g, [["Darce Choke", "Submission", 3]]); } finally { Date.now = clock; }
   g._editMod(g.userMods.find((m) => m.name === "Kimura"), (row) => { row[0] = 10; }); g._flushSave();     // the guest changes its own
   a = await h.signIn("A");
   assert.deepEqual(a.userMods.map((m) => [m.name, m.pct]), [["Kimura", 75], ["Darce Choke", 53]], "the new one joins; the account's Kimura stays 75");

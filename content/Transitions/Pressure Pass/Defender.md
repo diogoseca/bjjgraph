@@ -56,7 +56,7 @@ description: "How to defend against Pressure Pass in BJJ. Recognition cues, defe
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the most critical defensive action when you recognize a pressure pass is being initiated?",
+      "name": "Pressure Pass starting: what is your most critical defensive action?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The most critical action is establishing frames with your forearms against the passer's shoulders and hips before they settle their weight. Early frames prevent chest-to-chest contact, maintain distance for leg involvement, and create the structural foundation for all subsequent escape attempts. Once the passer settles heavy pressure without frames in place, every defensive action requires significantly more energy and has lower probability of success."
@@ -64,7 +64,7 @@ description: "How to defend against Pressure Pass in BJJ. Recognition cues, defe
     },
     {
       "@type": "Question",
-      "name": "Why is hip movement more important than arm strength when defending a pressure pass?",
+      "name": "Pressure Pass defense: what can hip movement do that arms can't?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Hip movement through shrimping and bridging creates actual space between your body and the passer's, which is necessary for reinserting your legs into a guard position. Arm strength alone cannot overcome the gravitational advantage of a pressure passer because their entire body weight exceeds what your arms can push. Hip escapes change the angle of engagement and create lateral space that the passer must chase, while your frames only need to maintain the space your hips create rather than generate it independently."
@@ -72,7 +72,7 @@ description: "How to defend against Pressure Pass in BJJ. Recognition cues, defe
     },
     {
       "@type": "Question",
-      "name": "They have the crossface and are clearing your near leg. What is your best option now?",
+      "name": "Pressure Pass, they crossface and clear your near leg: what's best?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "At this late stage, your best option is to immediately get your hand inside the crossface to create a frame against their neck, then execute a strong hip escape away from the passing direction while simultaneously working to reinsert your near knee as a shield. If the leg is already cleared, you must bridge into the passer to disrupt their balance, then hip escape in the opposite direction to recover at least half guard. The priority is preventing full side control consolidation rather than returning to open guard."
@@ -80,7 +80,7 @@ description: "How to defend against Pressure Pass in BJJ. Recognition cues, defe
     },
     {
       "@type": "Question",
-      "name": "When during the pressure pass sequence is the passer most vulnerable to a sweep?",
+      "name": "Pressure Pass: when is the passer most open to your sweep?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The passer is most vulnerable to a sweep during weight transitions, specifically when they shift their weight to step over your leg or advance from one position to the next. At these moments, their base narrows and their center of gravity shifts, creating a brief window where a well-timed butterfly hook elevation, underhook-based reversal, or bridge can redirect their momentum. The moment between clearing a leg and consolidating side control is the final high-percentage sweep opportunity before the position stabilizes."
@@ -88,7 +88,7 @@ description: "How to defend against Pressure Pass in BJJ. Recognition cues, defe
     },
     {
       "@type": "Question",
-      "name": "What is the defensive hierarchy when trapped under heavy pressure with crossface established?",
+      "name": "Pressure Pass, heavy crossface: what is your order of defense?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The hierarchy is: first protect your neck and arms from immediate submission threats (tuck chin, keep elbows tight), second prevent position advancement to mount by blocking the knee line with your near arm and hip, third create incremental space through micro hip escapes timed to the opponent's movements or breathing, and fourth work to recover guard once sufficient space exists. Attempting to skip steps in this hierarchy, such as going straight for guard recovery without first creating space, results in wasted energy and potential submission exposure."
