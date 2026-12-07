@@ -7720,6 +7720,8 @@ class Component extends DCLogic {
   }
 
   _gameplanProgress(s) {
+    // a list's session (LISTDECK1) is done when ITS cards are: the day's debt elsewhere never holds it open (list-deck.src.js)
+    if (s.deckList) return (s.live = this._gameplanRuntime.ngListDeckProgress(s.review, { srs: this.srs, day: this._epochDay() }));
     const decks = this._gameplanDecks();
     if (s.review) {
       // The eager path owns only the frozen review obligation. Learning selection
@@ -7768,7 +7770,7 @@ class Component extends DCLogic {
     // L2: a session whose cards are answered is not done while its plan still has a move to ask (a position's cloze)
     const done = p.complete && !(s.plan && s.plan.moves && this._asksMoves() && s.plan.moves.some((m) => { const r = this.moves && this.moves[m.key] && this.moves[m.key][m.move]; return !(r && r[2] === this._epochDay()); }));
     if (complete && !done) complete.remove();
-    if (!complete && done && p.total > 0) s.completion.appendChild(this._sessionDoneCard(s));
+    if (!complete && done && p.total > 0 && s.completion) s.completion.appendChild(this._sessionDoneCard(s));   // a list's session (LISTDECK1) has no slot: its end card is `renderSession`'s
   }
   /**
    * TODAY AGAINST THE DAILY GOAL (owner U56 e: "the goal today is to do 20 flashcards"). `done` is the
@@ -7899,11 +7901,16 @@ class Component extends DCLogic {
     this._miniReg = {}; this._sessionPaint = {}; this._openMini = null; this._openRow = null; this._focusRow = null;
     this._sessionOpeners = [];
     if (s.practice) { this._renderPractice(s, list); return; }
+    // a list's due cards all answered: it goes on to its new cards (LISTDECK1), as Practice deals new only when nothing is due
+    if (s.deckList && s.review?.more && this._gameplanProgress(s).complete) { this._listDeckSnap(s); return; }
     const n = s.keys.length;
     this.setDrillHeader(s.label, s.sub || n + " techniques", this._sessionDone(s) + "/" + n);
     if (!n) {
       const empty = document.createElement("p"); empty.setAttribute("data-session-empty", "1");
-      empty.textContent = "Nothing to practise here right now."; list.appendChild(empty); return;
+      empty.textContent = s.empty || "Nothing to practise here right now."; list.appendChild(empty);
+      // nothing due in a list, nothing new: every card of it anyway, the drill it had before (LISTDECK1 keeps it)
+      if (s.review) { const all = this.drillBtn("Go through every card"); all.setAttribute("data-list-deck-all", "1"); all.onclick = () => this._listDeckAll(s); list.appendChild(all); }
+      return;
     }
     if (this._sessionDone(s) >= n) { list.appendChild(this._sessionDoneCard(s)); return; }
     const wrap = document.createElement("div"); wrap.setAttribute("data-session", "1");
@@ -8381,7 +8388,7 @@ class Component extends DCLogic {
         (done ? "rgba(28,58,44,.5)" : open ? "rgba(58,72,118,.5)" : "rgba(255,255,255,.025)") + ";" + (own ? "display:none;" : "");   // last: the row's own display:flex is above
       const label = this._deckCountLabel(key, true);
       // PRACTICE'S MIX, said per row (U56 e): a review or a new deck, read from the plan's own rows
-      const kind = s.plan ? s.plan.due.some((x) => x.key === key) ? "due" : s.plan.fresh.some((x) => x.key === key) ? ((f) => (f.owed && f.owed.length ? "due" : f.source === "place" ? "free" : "new"))(s.plan.fresh.find((x) => x.key === key)) : "" : s.review ? s.review.rows.some(x => x.key === key) ? "due" : "new" : "";
+      const kind = s.plan ? s.plan.due.some((x) => x.key === key) ? "due" : s.plan.fresh.some((x) => x.key === key) ? ((f) => (f.owed && f.owed.length ? "due" : f.source === "place" ? "free" : "new"))(s.plan.fresh.find((x) => x.key === key)) : "" : s.review ? (s.review.rows.find(x => x.key === key) || { kind: "new" }).kind : "";   // a list's new rows say so (LISTDECK1)
       if (kind) r.setAttribute("data-practice-kind", kind);
       r.innerHTML =
         '<span style="width:9px;height:9px;border-radius:' + (cat === "Position" ? "50%" : "2px") + ';background:' + (done ? "#7ee0a8" : (catCol[cat] || "#9fb0d8")) + ';flex:none;"></span>' +
@@ -8530,7 +8537,7 @@ class Component extends DCLogic {
       const op = this._sessionOpeners && this._sessionOpeners[nextAt];
       if (op) { if (!this._czEnter(s, nextAt)) op(); this._scrollFocusedDeck(); }
       if (s.plan || s.review) this._paintGameplanProgress(s);
-      else {
+      if (!s.practice) {   // a list's session (LISTDECK1) is a review AND keeps this foot and count
         const f = this.drillFootRef.current; if (f) f.replaceChildren(this._sessionFoot(s));
         this.setDrillHeader(s.label, s.sub || "", this._sessionDone(s) + "/" + n);
       }
@@ -11690,27 +11697,51 @@ class Component extends DCLogic {
     this.track("neural_share_cue_opened", { kind: cue ? cue.kind : "none" });
   }
   /** A session over a list's decks — the "and drill them" half of the thesis. */
+  // A LIST IS A DECK, STUDIED WITH THE NORMAL REVIEW METHOD (LISTDECK1, v1.375.0; the owner, 7 Dec 2026: "any list can be
+  // turned into a deck for training … and also the normal flashcard review method!"). Until then this dealt EVERY card of every
+  // deck in the list, in list order, whatever was due. Now it asks Practice's way over the list's decks only: what is due
+  // first (oldest first), then, once nothing in the list is due, its new cards in the list's order; a learned card that is
+  // not due is not asked, and the empty state offers every card anyway (`_listDeckAll`, the old drill, kept). The order is
+  // list-deck.src.js's (deferred, through the study runtime); its cards grade through `gradeRecall` as every surface does,
+  // so a card answered here is answered everywhere. Nothing new is stored. Pinned by e2e/journeys/list-deck.spec.ts.
   openListSession(listId) {
-    const idxs = this.listIdxs(listId);
-    if (!idxs.length) return;
-    // A LIST HAS TWO HALVES AND THEY ANSWER DIFFERENTLY (v1.167.0). Its CONTENT is a record — a
-    // class a coach posted stays what they posted, so `listIdxs` is left whole and the rows still
-    // render. What is DEALT from it is material, and material obeys the ruleset. Filtering
-    // `listIdxs` itself would be the tempting half-fix and is wrong in the other direction: it
-    // would silently shrink a received class and re-encode a shorter share code.
-    const live = idxs.filter((i) => this.rsAllowsIdx(i));
-    const keys = [];
-    for (const i of live) { const k = this.deckKeyFor(this.nodes[i]).key; if (k && keys.indexOf(k) < 0) keys.push(k); }
+    const keys = this._listKeys(listId);
     if (!keys.length) return;
     const l = this._listsMap()[listId];
     const label = listId === "__shared" ? "Shared class" : (l && l.name) || "Class list";
-    this._session = { keys: keys, label: label, idx: 0 };
-    this._sessionNodes = live;
-    this.frameNodes(live);
+    // it opens at once (the press is answered), loading, and is filled in place when the runtime and the list's cards are in:
+    // what is new can only be read off a deck's cards
+    const s = this._session = { keys: [], all: keys, label, sub: "Loading cards…", empty: "Loading cards…", idx: 0, deckList: listId };
+    this._sessionNodes = this.listIdxs(listId).filter((i) => this.rsAllowsIdx(i));
+    this.frameNodes(this._sessionNodes);
     this.renderSession();
     this.deckReady = true; this.deckOpen = true; this.applyDeckVisibility();
     this.track("neural_share_list_drill", { list: listId, techniques: keys.length, shared: listId === "__shared" });
+    Promise.all([this._ensureGameplanRuntime(), this.hydrateDecks(keys)]).then(([ready]) => {
+      if (this._session !== s) return;
+      if (ready) this._listDeckSnap(s); else this._listDeckAll(s);   // no runtime: the whole list, as before, never nothing
+    });
   }
+  // A LIST HAS TWO HALVES AND THEY ANSWER DIFFERENTLY (v1.167.0). Its CONTENT is a record — a class a coach posted stays what
+  // they posted, so `listIdxs` is left whole and the rows still render. What is DEALT from it is material, and material obeys
+  // the ruleset. Filtering `listIdxs` itself would be the tempting half-fix and is wrong in the other direction: it would
+  // silently shrink a received class and re-encode a shorter share code. So: the decks a list deals, in its order, each once,
+  // the ruleset's and the manifest's only (an item with no deck has nothing to ask; LISTDECK1 dropped it from the session).
+  _listKeys(listId) {
+    const decks = this.flashcards?.decks || {}, keys = [];
+    for (const i of this.listIdxs(listId)) { const k = this.rsAllowsIdx(i) && this.deckKeyFor(this.nodes[i]).key; if (k && decks[k] && !keys.includes(k)) keys.push(k); }
+    return keys;
+  }
+  // the list's obligation now (`ngListDeck`): its due cards, or, when nothing in it is due, its new cards
+  _listDeckSnap(s) {
+    const R = this._gameplanRuntime, day = this._epochDay(), r = R.ngListDeckReview(R.ngListDeck({ keys: s.all, srs: this.srs, day, decks: this._gameplanDecks() }), day);
+    Object.assign(s, { review: r, live: null, keys: r.rows.map((x) => x.key), sub: r.sub, empty: r.empty, idx: 0 });
+    this.renderSession();
+  }
+  // every card of the list, whatever is due: the drill a list had before LISTDECK1
+  _listDeckAll(s) { Object.assign(s, { review: null, live: null, keys: s.all, sub: null, idx: 0 }); this.renderSession(); }
+  // how many of a list's cards are due: distinct questions in the due pool (`duePool`, as the drawer's figure counts) over its decks
+  _listDue(keys, pool) { const q = new Set(); for (const e of pool || this.duePool()) if (keys.includes(e.key)) q.add(e.qh); return q.size; }
 
   // ---------- add affordance (dossier, Explore rows, graph seat) ----------
   /**
@@ -12108,7 +12139,8 @@ class Component extends DCLogic {
     const el = this._openAnchoredMenu({ open: ["data-list-menu-open", listId], menuKey: listId, label: "Actions for “" + l.name + "”",
       kicker: "List", title: l.name, anchor, byKey,
       // Delete is last and in its own ink: set apart from Share link, the press a coach makes in front of the class
-      items: [["rename", "Rename"], ["duplicate", "Duplicate"], ["share", "Share link"], ["delete", "Delete", { warn: true }]],
+      // "Practice this list" first (LISTDECK1): shown and skipped when the list has no card to ask (empty, or none in this ruleset)
+      items: [["practice", "Practice this list", { disabled: !this._listKeys(listId).length }], ["rename", "Rename"], ["duplicate", "Duplicate"], ["share", "Share link"], ["delete", "Delete", { warn: true }]],
       choose: (k) => this._listMenuChoose(listId, k) });
     this.track("neural_list_menu_opened", { lists: this.listsArray().length });
     return el;
@@ -12182,6 +12214,7 @@ class Component extends DCLogic {
   _listMenuChoose(listId, k) {
     this.closeListPicker();
     const l = this._listsMap()[listId]; if (!l) return false;
+    if (k === "practice") { this.openListSession(listId); return true; }
     if (k === "rename") { this.startListRename(listId, "menu"); return true; }
     if (k === "duplicate") return !!this.duplicateList(listId);
     if (k === "share") { void this.shareList(listId); return true; }
@@ -12955,6 +12988,7 @@ class Component extends DCLogic {
       list.appendChild(sec);
       return;
     }
+    const pool = this.duePool();   // once for every row's due figure (LISTDECK1)
     for (const id of ids) {
       const l = this._listsMap()[id];
       const row = document.createElement("div");
@@ -12983,6 +13017,8 @@ class Component extends DCLogic {
       // 38px with the 24px desktop figure. A desktop keeps its sizes. `isMobile()` is the house's thumb test (the star's
       // own `_listAddButton` sizes by it).
       const thumb = this.isMobile();
+      // A LIST IS A DECK (LISTDECK1): the decks it deals and how many of its cards are due, said on the row
+      const lk = this._listKeys(id), due = lk.length ? this._listDue(lk, pool) : 0;
       row.style.cssText = "display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:" + (thumb ? "0 22px" : "7px 22px") + ";border-radius:7px;cursor:pointer;border:0;background:" + (lit ? "rgba(58,72,118,.45)" : "transparent") + ";";
       if (!lit) {
         row.addEventListener("mouseenter", () => { if (this._listFocusId !== id) row.style.background = "rgba(255,255,255,.045)"; });
@@ -13075,6 +13111,8 @@ class Component extends DCLogic {
         count.style.cssText = "flex:none;font-size:10.5px;color:#7e8aa3;";
         count.textContent = String(l.items.length);
         main.appendChild(count);
+        // ...and how many of its cards are due, in Practice's Review ink (LISTDECK1): "3 due"; nothing when none is
+        if (due) { const d = document.createElement("span"); d.setAttribute("data-list-due", String(due)); d.style.cssText = "flex:none;font-size:10.5px;font-weight:600;color:#e9bd70;"; d.textContent = due + " due"; main.appendChild(d); }
       }
       row.appendChild(main);
 
@@ -13085,8 +13123,11 @@ class Component extends DCLogic {
       // v1.293.5's pencil); they all move into one menu (`openListMenu`): Rename · Duplicate · Share link · Delete.
       // Not a cogwheel: that reads as settings. Always visible (hover-only is what hid rename), Share's ink, 44px on a
       // phone with its box in the row's empty right padding (the glyph where the × sat), 24px on a desktop.
-      // NO DRILL CONTROL ON A LIST ROW (v1.103.7, owner), and none in the menu either. `openListSession` is NOT dead:
-      // `[data-shared-drill]` ("Drill these") still runs it on a RECEIVED class.
+      // A LIST IS STUDIED AS A DECK (LISTDECK1, v1.375.0): "Practice this list" leads this menu and opens the list (below). The
+      // owner's word of 7 December 2026 ("any list can be turned into a deck for training … make that pls!") reverses
+      // v1.103.7's "no drill control on a list row, and none in the menu either". The ROW itself stays one line: its press
+      // still lights the list, and the control is in its menu and on the open list. `[data-shared-drill]` ("Drill these")
+      // runs the same session on a RECEIVED class.
       const menuOpen = this._pickMenu === id && !!this._pickEl;
       const dots = document.createElement("button");
       dots.type = "button";
@@ -13094,7 +13135,7 @@ class Component extends DCLogic {
       dots.setAttribute("aria-haspopup", "menu");
       dots.setAttribute("aria-expanded", menuOpen ? "true" : "false");
       dots.setAttribute("aria-label", "Actions for “" + l.name + "”");
-      dots.title = "Rename, duplicate, share or delete";
+      dots.title = "Practice, rename, duplicate, share or delete";
       dots.innerHTML = '<svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="5" r="2"></circle><circle cx="12" cy="12" r="2"></circle><circle cx="12" cy="19" r="2"></circle></svg>';
       dots.style.cssText = "flex:none;width:" + (thumb ? 44 : 24) + "px;height:" + (thumb ? 44 : 24) + "px;" + (thumb ? "margin-right:-8px;" : "") + "pointer-events:auto;cursor:pointer;font-family:inherit;padding:0;border:0;border-radius:" + (thumb ? 11 : 7) + "px;background:transparent;color:#9ab0e0;display:inline-flex;align-items:center;justify-content:center;line-height:1;transition:background .15s,color .15s;";
       // the hover wash on a pointer that hovers only: a phone emulates the mouse's enter at a tap and never its leave, so
@@ -13136,6 +13177,14 @@ class Component extends DCLogic {
         items.setAttribute("data-list-items", id);
         // no rule, no inset card: Explore's own sections just list their children underneath
         items.style.cssText = "flex-basis:100%;width:100%;min-width:0;margin-top:2px;";
+        // THE OPEN LIST'S ONE CLEAR PRESS (LISTDECK1): its cards as a deck, due first; not drawn when it has nothing to ask
+        if (lk.length) {
+          const go = this.drillBtn(due ? "Practice this list · " + due + " due" : "Practice this list", true);
+          go.setAttribute("data-list-practice", id);
+          go.style.cssText += "display:block;width:calc(100% - 10px);margin:4px 0 6px 10px;min-height:" + (thumb ? 44 : 34) + "px;";
+          go.addEventListener("click", (e) => { e.stopPropagation(); this.openListSession(id); });
+          items.appendChild(go);
+        }
         if (!l.items.length) {
           const em = document.createElement("div");
           em.setAttribute("data-list-empty", id);
