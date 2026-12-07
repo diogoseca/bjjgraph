@@ -198,6 +198,7 @@ test.describe("1440 by mouse", () => {
     const j = journey(page)
     await j.boot("/", { payloads: { "flashcards/_index.json": { never: true } } })
     await j.land("Mount Top")
+    await page.evaluate(() => (window as W).__neural.set("mcMode", "classic"))   // front and back: Reveal, then Got it
     const L = await page.evaluate((names) => {
       const a = (window as W).__neural, id = a.newList("Before the cards"), keys: string[] = []
       for (const t of names) { const n = a.nodes.find((x: W) => x.t === t); a.addToList(n.id, id); keys.push(a.deckKeyFor(n).key) }
