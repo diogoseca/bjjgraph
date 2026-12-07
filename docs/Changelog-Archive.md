@@ -24855,3 +24855,57 @@ regenerated from scratch; exit 0):
 - **Re-checked after merging dev `d2c260845` (v1.377.0, METER2: no neural file) and the re-version to v1.383.0:** eager
   393,310 B (+1 B, the baked version string), deferred unchanged at 573,273 B; list-deck and lists-menu 9 of 9;
   `ci:validate` 29 of 29; the census app rows re-seeded again (the four model-bound bundles only, a new sha each).
+
+**The independent reader's findings on PR #516 (`reports/review-pr516.md`, "MERGE AFTER FIXES"; stored data clean), fixed
+the same night on the orchestrator's brief, each verified in the code first:**
+- **H1, the one a player would have met:** "Go through every card" opened on **"Session complete — The lesson goals in this
+  session are complete."** with no card asked, for every real player. The drill had no obligation (`review` null), so a row
+  counted done by lesson credit (`lessonDone`: `prep[key] >= _deckGoal(key)`, at most 3), and every card of a learned list
+  has already earned that. The journey passed only because it never seeded `prep`. **Proof:** the touch test with `prep`
+  seeded as a real player has it, run on the PR's head `d3fbbc54b`, red at its first answer (the page: the end card, no
+  card); the same file on the fix, green. The fix gives the drill its own done rule (`drillAll`): a deck is done when every
+  one of its cards was answered today, read through the mini deck's own one-grade-per-question-per-day latch, now one method
+  (`_gradedToday`), so a card counted done is one the deck would not grade again, and after midnight the count starts again.
+  It opens on its cards even if all were answered today (its end card is for a run the player finishes, `gradedHere`), and
+  its rows count answered-today over the deck's cards. The journey now seeds `prep`; mutant LDJ-6 (the rule back to lesson
+  credit) turns it red.
+- **M1, the orchestrator's ruling:** "Go through every card" in EVERY state of a list session (under the rows, under the end
+  card, as the empty state's press), on own lists and on a received class, so "Drill these" can still ask every card
+  whatever is due. `tests/artifacts/sidebar_capabilities.md` row 54 now says what changed for Drill these: the button and
+  its event are unchanged, the session asks what is due first, and every card is one press away. LDJ-9.
+- **M2:** an own list's practice fires `neural_list_practice_opened` (`{ techniques }`); `neural_share_list_drill` fires only
+  for a received class, with the props it always had. Pinned in list-deck.spec.ts and share-lists.spec.ts. LDJ-10.
+- **L1:** a press before the deck manifest lands works as on dev. `_listKeys` takes every playable item's deck key while
+  there is no deck table; the session opens at once ("Loading cards…"), waits for the manifest (`_whenDecks`, flushed by
+  `onFlashcardsReady`), reads the keys again strictly and deals. The lists drawn without the runtime or the manifest are
+  drawn again when both are in (`_listsCatchUp`). LDJ-7.
+- **L2:** the row's "N due" and the session's due cards are one computation, `ngListDeckDue` over the same helper
+  (`ngListDebt`) and the same decks (`_gameplanDecks(false, keys)`); `_listDue` and its `duePool` read are gone. Before, a
+  shared question filed under a deck that no longer holds it said "1 due" on the row and "Nothing in this list is due"
+  inside. Unit LD-8.
+- **L4:** past midnight a list session takes the new day's obligation (once, on the next beat), so it keeps counting; the
+  answers given are stored either way. LDJ-8.
+- **L7:** oldest-first pinned by a unit a sort by name, by size, by the list's order or a reversal each fails (LD-6, LD-7),
+  and the 1440 journey now seeds Upa Escape older than Armbar, last in the list with the smaller debt. The ruleset on lists
+  has a journey (no-gi: a gi-only technique is never dealt or counted, a list of gi-only techniques has nothing to
+  practise; LDJ-5). The assertion that could never fail was `play-from-row.spec.ts:73` (`[data-list-row] >
+  [data-list-practice]`: the button is always a grandchild), not list-deck.spec.ts:73 as the brief said; it now finds every
+  Practice button, checks it sits under the list's techniques, and requires one. LDJ-11.
+- **Not done, as the orchestrator scoped it:** L3 (a due card asked nowhere), L5 ("next due" can name a retired card), L6
+  (the session waits for every deck to load).
+- **A test fault the area run found in my own new spec:** the pre-manifest journey never set front-and-back mode, so its
+  last answer met a multiple-choice card with no "Got it" and it was red on clean code (and therefore red under four
+  mutants for a reason that was not theirs; each of those was also red on its own named assertion). Fixed in its own
+  commit and re-run three times.
+
+**Proof of the fixes (7 Dec 2026, local, under the build lock, on the tree merged with dev `45d870dc8`):**
+- Units: `tests/list_deck.test.mjs` 9 tests; LD-1 to LD-8 each red on its named test, the module byte-identical after.
+  `npm run test:units` 2186 of 2186.
+- Journey mutants LDJ-5 to LDJ-11, each on a real `dev:neural:app` rebuild, each red on its named assertion; app.src.jsx
+  byte-identical after; the clean control green but for the mode fault above.
+- Area: 19 journey files (the 18 before and dev's gameplan-learning-loop.spec.ts, since `_gameplanDecks` changed), 172 of
+  173, the one red the pre-manifest test's mode fault; then list-deck.spec.ts x3 after the mode fix, 12 of 12.
+- **Bytes:** eager 393,875 B gzip (+1,249 on dev's 392,626; +565 for these fixes), 6,125 B under the 400,000 action line.
+  Deferred raw 573,439 B, +166 on 573,273: +207 of list-deck.src.js and -41 from PR #517 (dev's own deploy log: 571,318);
+  the ceiling moved to it in its own commit. First-hand core 413,132 B gzip (+556), total 446,202 B.
+- Census: app rows re-seeded with `validate:build-shape:app`.
