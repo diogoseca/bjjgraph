@@ -3,6 +3,7 @@ import { test, expect, type Page } from "@playwright/test";
 import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { journey } from "../dsl";
+import { ngWireConcepts } from "../../neural/src/wire-keys.src.js";
 
 // The DSL intentionally serves empty dossier chunks. These journeys override that route
 // with explicit fixtures or the real built Learning dossiers; absence cannot satisfy them.
@@ -196,6 +197,7 @@ test("all 26 authored Learning articles are reachable with complete bodies", asy
     return r.fulfill({ body: readFileSync(resolve(__dirname, "../../source/public/static/neural/content", name)), contentType: "application/json" });
   });
   const catalog = JSON.parse(readFileSync(resolve(__dirname, "../../source/public/static/neural/concepts.json"), "utf8"));
+  ngWireConcepts(catalog.concepts);   // url + key are rebuilt by the app's rule, not shipped (ROOM1, v1.373.0)
   const learning = catalog.concepts.filter((c: any) => c.cat === "Learning");
   expect(learning).toHaveLength(26);
   expect(catalog._meta.mdOnlyPages.filter((p: string) => p.startsWith("Learning/"))).toEqual([]);

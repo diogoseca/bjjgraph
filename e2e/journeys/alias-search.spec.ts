@@ -11,11 +11,17 @@ const fixture = (page: Page) => page.evaluate(() => {
     ["Rear Naked Choke from Back Control", { aka: [], family: { name: "Rear Naked Choke", aka: ["Mata Leão", "RNC"] } }],
     ["Knee on Belly Top", { aka: ["Knee Mount", "Knee on Stomach", "Knee on Chest", "KOB", "Uki Gatame", "Joelho na Barriga"] }],
   ];
-  return Object.fromEntries(entries.map(([name, meta]) => {
+  // aliases.json is format 2 since ROOM1 (v1.373.0): each family's aliases once, its member sites under it. The records
+  // above are the per-site shape the app holds after ngWireAliases decodes; the wire is built from them here.
+  const sites: Record<string, string[]> = {}, families = new Map<string, { name: string; aka: string[]; sites: Record<string, string[]> }>();
+  for (const [name, meta] of entries as [string, { aka: string[]; family?: { name: string; aka: string[] } }][]) {
     const n = a.nodes.find((n: any) => n.rep && n.t === name);
     if (!n) throw new Error("Missing fixture site: " + name);
-    return [n.id, meta];
-  }));
+    if (!meta.family) { sites[n.id] = meta.aka; continue; }
+    if (!families.has(meta.family.name)) families.set(meta.family.name, { ...meta.family, sites: {} });
+    families.get(meta.family.name)!.sites[n.id] = meta.aka;
+  }
+  return { sites, families: [...families.values()] };
 });
 
 // v1.254.1: the old search modal is retired (no control and no key opened it). These cases drive the one search a player reaches,

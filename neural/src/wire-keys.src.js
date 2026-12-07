@@ -197,3 +197,70 @@ export function ngWireScoreWeights(c, frame, nodes) {
   }
   return { w, unresolved: 0 };
 }
+
+/**
+ * concepts.json's index rows, rebuilt to the shape the app has always held (ROOM1, v1.373.0). The emitter writes
+ * neither `url` nor `key`, because each is a fixed rule over fields the row already carries: `url` = "/" + `id` (the
+ * page path) and `key` = `name` + "|" + `cat` (the dossier key a concept's body is fetched by). That was 6,348 B of
+ * the deferred download. scripts/regenerate_neural_data.py refuses to drop a field this rule would not rebuild
+ * exactly. A row that already carries either (an older wire, a spec's fixture) keeps it. Returns how many rows it
+ * rebuilt, so a caller can refuse zero.
+ */
+export function ngWireConcepts(rows) {
+  let n = 0;
+  for (const c of rows || []) {
+    if (!c || typeof c.id !== "string") continue;
+    if (c.url === undefined) c.url = "/" + c.id;
+    if (c.key === undefined && typeof c.name === "string" && typeof c.cat === "string") c.key = c.name + "|" + c.cat;
+    n++;
+  }
+  return n;
+}
+
+/**
+ * aliases.json, format 2 (ROOM1, v1.373.0): each submission family's aka list is written ONCE, with its member sites
+ * under it, instead of once per member (155 members of 16 families repeated `{name, aka}`: 12,754 B of a 25,060 B
+ * deferred file).
+ *
+ *   {sites: {"<site>": [aka…]}, families: [{name, aka: [aka…], sites: {"<site>": [own aka…]}}]}
+ *
+ * Decodes to the shape format 1 shipped and the app has always held, site -> {aka} or {aka, family: {name, aka}}, a
+ * fresh object per site. Returns null for ANY malformed part (the same strings rule the app's validator applied to
+ * format 1) and for a site named twice, so the caller treats it as a malformed body. The fetch is versioned
+ * (`aliases.json?v=<version>`), so a bundle never meets another release's format. The emitter round-trips its own
+ * output through the Python twin of this rule and refuses to write a file that does not decode to its index.
+ */
+export function ngWireAliases(data) {
+  const strings = (xs) => Array.isArray(xs) && xs.every((s) => typeof s === "string" && s.trim());
+  if (!data || typeof data !== "object" || !data.sites || typeof data.sites !== "object" || Array.isArray(data.sites) || !Array.isArray(data.families)) return null;
+  const out = {};
+  for (const [site, aka] of Object.entries(data.sites)) {
+    if (!strings(aka)) return null;
+    out[site] = { aka };
+  }
+  for (const f of data.families) {
+    if (!f || typeof f.name !== "string" || !f.name.trim() || !strings(f.aka) || !f.sites || typeof f.sites !== "object") return null;
+    for (const [site, aka] of Object.entries(f.sites)) {
+      if (!strings(aka) || out[site]) return null;
+      out[site] = { aka, family: { name: f.name, aka: f.aka.slice() } };
+    }
+  }
+  return Object.keys(out).length ? out : null;
+}
+
+/**
+ * graph-data.json's `linkRuns` (ROOM1, v1.373.0): the base web's [source, target] index pairs, written as runs that share
+ * a source, `[a, b1, b2, …]` for the consecutive pairs [a, b1], [a, b2], … 5,124 pairs come in 194 runs: 4,225 B gzip
+ * off the largest boot file. Decodes to exactly the pairs `links` carried, in the same order (the pair split keeps
+ * the FIRST of a duplicate, so order is behaviour). A NEW key, never a reshaped `links`, so a reader that was not
+ * moved finds nothing instead of misreading something. A wire that still carries `links` (an older graph-data.json on
+ * a CDN edge, cached 4 h under a fixed URL while neural.js is versioned per deploy; a spec's fixture) is returned as
+ * it is. A run that is not an array is skipped, as ingest skips a malformed pair. The Python twin is
+ * scripts/_wire_links.py, which the emitter round-trips its own output through before it writes the file.
+ */
+export function ngWireLinks(data) {
+  if (!data || !Array.isArray(data.linkRuns)) return data ? data.links : undefined;
+  const out = [];
+  for (const run of data.linkRuns) if (Array.isArray(run)) for (let i = 1; i < run.length; i++) out.push([run[0], run[i]]);
+  return out;
+}
