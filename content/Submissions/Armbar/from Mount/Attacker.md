@@ -68,7 +68,7 @@ description: "How to execute Armbar from Mount in BJJ. Attacking perspective wit
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the minimum application time for an armbar in training and why is this critical?",
+      "name": "Armbar in training: what is the least time you take to apply it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The minimum application time in training should be 3-5 seconds of progressive, smooth pressure. This is critical because the elbow joint can be seriously injured with sudden force, potentially causing ligament tears or dislocation that require months of recovery or surgery. Training at slower speeds allows partners to recognize the danger and tap safely while still learning proper mechanics. Competition speed should only be used in actual competition where both participants accept the injury risk."
@@ -84,7 +84,7 @@ description: "How to execute Armbar from Mount in BJJ. Attacking perspective wit
     },
     {
       "@type": "Question",
-      "name": "What are the three most important control points during the armbar transition from mount?",
+      "name": "Mount armbar: what are the three key control points in the transition?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The three key control points are two-handed wrist control, pinning their tricep to your chest, and squeezing your knees on their head. Two hands on the wrist prevent the arm from escaping during the transition; keeping the tricep glued to your chest eliminates the hitchhiker escape; and clamping your knees together stops them from turning into you. Losing any one of these three points significantly reduces success probability and may cost you the position entirely."
@@ -92,7 +92,7 @@ description: "How to execute Armbar from Mount in BJJ. Attacking perspective wit
     },
     {
       "@type": "Question",
-      "name": "How should you respond if opponent begins to successfully stack you during the armbar transition?",
+      "name": "Armbar from Mount, they start stacking you: how do you respond?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "If opponent achieves a successful stack during the transition, you should NOT try to force the armbar against their forward pressure. Instead, maintain wrist control and use their momentum to your advantage by pivoting underneath them, often resulting in a sweep to mounted armbar from the bottom. Alternatively, release your bottom leg and use an underhook to transition to back control as they drive forward. Fighting against a successful stack typically results in losing the position and potentially giving up top position."

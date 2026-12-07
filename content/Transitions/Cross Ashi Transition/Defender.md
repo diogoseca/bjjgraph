@@ -56,7 +56,7 @@ description: "How to defend against Cross Ashi Transition in BJJ. Recognition cu
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "When is the optimal moment to attempt your escape during the Cross Ashi Transition?",
+      "name": "Cross Ashi Transition, defending: when is the best moment to escape?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The optimal escape window occurs during the 1-2 seconds when the attacker's outside leg disengages from the Ushiro configuration and before it crosses into the Cross Ashi position. During this phase, the attacker has only their inside hook and grip controlling you. This is when their leg control is at its absolute weakest, making leg extraction most likely to succeed."
@@ -64,7 +64,7 @@ description: "How to defend against Cross Ashi Transition in BJJ. Recognition cu
     },
     {
       "@type": "Question",
-      "name": "What foot position must you maintain throughout your defense against this transition?",
+      "name": "Cross Ashi Transition, defending: what foot position do you keep?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Maintain dorsiflexion (foot flexed with toes pulled toward shin) on your trapped leg throughout the entire defensive sequence. This position pulls the heel closer to your calf, making it significantly harder for the attacker to establish the grip needed for heel hook finishing mechanics. Never point your toes or relax your foot, as even momentary relaxation creates heel exposure."
@@ -72,7 +72,7 @@ description: "How to defend against Cross Ashi Transition in BJJ. Recognition cu
     },
     {
       "@type": "Question",
-      "name": "Your attacker tightens their heel grip before the leg switch. What does it mean and what do you do?",
+      "name": "Cross Ashi Transition, heel grip tightens: what does it signal?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The grip tightening signals the attacker is about to begin the transition and is securing their submission control as insurance before loosening leg position. Respond by immediately engaging aggressive hand fighting to strip or weaken their heel grip before the leg switch begins. If you can compromise their grip before the transition starts, the escape window becomes significantly larger when their legs reconfigure."
@@ -80,7 +80,7 @@ description: "How to defend against Cross Ashi Transition in BJJ. Recognition cu
     },
     {
       "@type": "Question",
-      "name": "Why is rotating your hips away from the attacker an effective defense, and what risk does it carry?",
+      "name": "Cross Ashi Transition: what does turning hips away gain and risk?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Hip rotation away from the attacker denies them the perpendicular alignment they need for Cross Ashi-Garami. Without this angle, they cannot achieve optimal finishing leverage even if they complete the leg cross. The risk is that your rotation may expose a different heel angle that the attacker can exploit from an intermediate position between Ushiro and Cross Ashi, potentially creating a submission opportunity that did not exist before."
@@ -88,7 +88,7 @@ description: "How to defend against Cross Ashi Transition in BJJ. Recognition cu
     },
     {
       "@type": "Question",
-      "name": "Your escape fails and they complete Cross Ashi. What is your immediate priority?",
+      "name": "Cross Ashi, your escape failed: what is your first priority?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately shift to Cross Ashi-Garami defensive positioning: keep your trapped knee bent with heel toward your hip, sit up to create frames on the attacker's body, and begin aggressive hand fighting to prevent them from locking a heel hook grip. Do not continue attempting the same escape that just failed. Instead, settle into proper defensive structure and look for the next escape opportunity when the attacker adjusts their position or attempts a submission."

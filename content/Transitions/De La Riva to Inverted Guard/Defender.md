@@ -50,7 +50,7 @@ description: "How to defend the De La Riva to Inverted Guard entry in BJJ. Recog
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What two dependencies should the defender attack to shut down the De La Riva inversion?",
+      "name": "De La Riva inversion: which two things do you attack to stop it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The De La Riva hook and the controlling upper-body grip. The inversion depends on the bottom player keeping the hook engaged to steer and tether the spin, and on an upper-body grip — collar, sleeve, or pant cuff — to pull themselves underneath you. Stripping the grip removes the pulling power and freeing the hook removes the connection, so attacking either one stalls the transition; attacking both denies it entirely."
@@ -58,7 +58,7 @@ description: "How to defend the De La Riva to Inverted Guard entry in BJJ. Recog
     },
     {
       "@type": "Question",
-      "name": "Which direction should you step when freeing the leg to defend the inversion, and why?",
+      "name": "De La Riva inversion: which way do you step when freeing the leg?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Circle away from the direction the bottom player is spinning. The whole point of the inversion is to set up a back-take angle, so if you step out in the same direction as their rotation you walk straight into the berimbolo and give up your back. Taking your hip and base in the opposite direction makes their spin chase empty space and preserves your passing position."
@@ -66,7 +66,7 @@ description: "How to defend the De La Riva to Inverted Guard entry in BJJ. Recog
     },
     {
       "@type": "Question",
-      "name": "When stacking the inverted player, why must you control their legs before committing your weight?",
+      "name": "Stacking an inverted player: what do you control first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Because uncontrolled forward weight is exactly the rotation energy the berimbolo feeds on. If you lean in before pinning the legs, the bottom player redirects your momentum into their spin and takes your back. By controlling the legs first and then driving a deliberate stack, you flatten them onto their shoulders and pass to side control without handing them the back take."

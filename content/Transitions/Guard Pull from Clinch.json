@@ -489,7 +489,7 @@
     ],
     "flashcards": [
       {
-        "question": "What are the earliest recognition cues that your opponent is about to pull guard from the clinch?",
+        "question": "Clinch, they may pull guard: what are the earliest cues you see?",
         "answer": "The earliest cues are a sudden change in grip configuration — opponent shifts from wrestling ties to collar and sleeve grips — combined with their hips beginning to drop backward while upper body connection is maintained through pulling grips. You may also notice their lead foot stepping outside your stance to create the angular path for sitting. Recognizing these cues within the first half-second provides enough time to sprawl, strip grips, or drive forward to counter effectively.",
         "answer_line": "Grip change + hips dropping",
         "distractors": {
@@ -500,10 +500,11 @@
           "trap": [
             "Wait for them to sit down"
           ]
-        }
+        },
+        "id": "9989041a"
       },
       {
-        "question": "They sit for a guard pull while you have an underhook — what's your best counter?",
+        "question": "Guard Pull, you have an underhook: what is your best counter?",
         "answer": "Drive forward immediately with your underhook side, pushing your chest into their shoulder while circling to the underhook side. This forward pressure combined with lateral angle prevents them from achieving a square guard closure. Your goal is to arrive at their hip before they can lock their ankles, allowing you to establish a passing position from knee slide or headquarters. The underhook gives you inside position that makes their guard pull significantly harder to complete cleanly.",
         "answer_line": "Drive forward, circle to hip",
         "distractors": {
@@ -514,10 +515,11 @@
           "trap": [
             "Follow them down flat"
           ]
-        }
+        },
+        "id": "f825b20f"
       },
       {
-        "question": "How do you adjust your stance against a guard pull to avoid ending up in closed guard?",
+        "question": "Clinch, they pull guard: how do you adjust your stance?",
         "answer": "Immediately lower your hips and widen your base while driving your hands to their hips or biceps to create distance and prevent being pulled forward. Do not follow them down by bending at the waist, as this feeds directly into closed guard with broken posture. If they complete the sit, immediately establish combat base with one knee up and one knee down rather than dropping both knees between their legs, preserving your mobility options for standing guard break.",
         "answer_line": "Widen base, hands to hips",
         "distractors": {
@@ -528,10 +530,11 @@
           "trap": [
             "Bend at waist and follow down"
           ]
-        }
+        },
+        "id": "15b2fd86"
       },
       {
-        "question": "What is the critical window where the guard puller is most vulnerable and how do you exploit it?",
+        "question": "Guard Pull: what do you do in the window before they lock ankles?",
         "answer": "The critical window is the 1-2 seconds between when their hips contact the mat and when they lock their ankles behind your back. During this transition, their legs are in motion and cannot generate the squeezing pressure needed for full closed guard control. Exploit this window by immediately driving a knee through the centerline of their guard, wedging it between their thighs before closure. This knee wedge prevents guard closure and gives an immediate passing advantage from inside their open guard.",
         "answer_line": "Knee wedge before ankle lock",
         "distractors": {
@@ -542,10 +545,11 @@
           "trap": [
             "Wait for guard to fully close"
           ]
-        }
+        },
+        "id": "657b23b9"
       },
       {
-        "question": "They close guard on you after pulling — what is your priority in the first five seconds?",
+        "question": "Closed Guard, they just pulled: what is your first priority?",
         "answer": "Your immediate priority is establishing strong defensive posture before they can break you down and begin attacking. Place both hands on their hips, straighten your spine, and drive your chest up while keeping your head elevated above your hips. Do not reach for grips or attempt to pass yet — first establish the structural posture that prevents triangles, armbars, and cross collar chokes. Once posture is secured, begin systematic grip fighting to work toward guard opening sequences.",
         "answer_line": "Posture: hands on hips, chest up",
         "distractors": {
@@ -556,7 +560,8 @@
           "trap": [
             "Put head down, hunch forward"
           ]
-        }
+        },
+        "id": "011a5bb0"
       }
     ],
     "training_progressions": [

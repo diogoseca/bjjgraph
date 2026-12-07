@@ -93,7 +93,7 @@
     ],
     "flashcards": [
       {
-        "question": "Caught in the Electric Chair, your opponent extends their hips harder — what do you adjust?",
+        "question": "Electric Chair top, they extend their hips harder: what do you adjust?",
         "answer": "Drive your chest weight forward onto opponent while simultaneously relaxing your trapped leg (limp leg). This prevents them from achieving the perpendicular angle needed for maximum submission pressure. Use your free leg to push their hips flat to the mat, reducing their extension leverage.",
         "answer_line": "Chest forward, relax trapped leg",
         "distractors": {
@@ -104,10 +104,11 @@
           "trap": [
             "Post hands behind for base"
           ]
-        }
+        },
+        "id": "1970d1b0"
       },
       {
-        "question": "What are the essential grips and controls for maintaining defensive posture in Electric Chair Top?",
+        "question": "Electric Chair top: which grips and base keep your posture defended?",
         "answer": "Prioritize crossface control with your nearside arm to prevent opponent from achieving optimal angle. Use your farside arm to control their underhook or establish a whizzer. Your free leg must post wide for base while your head drives into their shoulder on the crossface side.",
         "answer_line": "Crossface + whizzer, wide base",
         "distractors": {
@@ -118,7 +119,8 @@
           "trap": [
             "Post hands back for balance"
           ]
-        }
+        },
+        "id": "8c6d246a"
       },
       {
         "question": "How do you shut down the Old School sweep attempt from this position?",
@@ -149,7 +151,7 @@
         }
       },
       {
-        "question": "How should you distribute your weight to minimize sweep and submission threats?",
+        "question": "Electric Chair, top: how do you split your weight to stop sweeps?",
         "answer": "Keep approximately 70% of your weight forward on your chest and shoulder pressure against opponent. Never lean back or post hands behind you. Your free leg should be posted wide at a 45-degree angle for maximum base. Hips should stay as low as possible while driving forward.",
         "answer_line": "70% weight forward, hips low",
         "distractors": {
@@ -160,10 +162,11 @@
           "trap": [
             "Post hands behind for base"
           ]
-        }
+        },
+        "id": "92d9baa3"
       },
       {
-        "question": "Your opponent suddenly releases lockdown pressure to transition - what do you do?",
+        "question": "Electric Chair, top, they suddenly release the lockdown: what now?",
         "answer": "Immediately extract your trapped leg by driving your knee toward their hip. Transition directly to passing by establishing knee slice position or smash pass posture before they can re-engage the lockdown. Do not hesitate - any delay allows them to reestablish control or transition to another guard.",
         "answer_line": "Extract knee, pass immediately",
         "distractors": {
@@ -174,7 +177,8 @@
           "trap": [
             "Retreat to guard recovery"
           ]
-        }
+        },
+        "id": "4bc8d922"
       },
       {
         "question": "How do you manage energy when stuck in the Electric Chair position?",
@@ -191,7 +195,7 @@
         }
       },
       {
-        "question": "You've partly escaped the lockdown but not passed, and they regrip — how do you recover?",
+        "question": "Electric Chair, partly escaped and they regrip: what do you do?",
         "answer": "Immediately re-establish crossface pressure and wide base. If they've secured a new lockdown, restart the break sequence from the beginning. If they're transitioning to another guard, use the moment of transition to advance your position before their new guard is established. Never allow them to settle into a new controlling position.",
         "answer_line": "Reset crossface, restart break",
         "distractors": {
@@ -202,7 +206,8 @@
           "trap": [
             "Relax and reassess passively"
           ]
-        }
+        },
+        "id": "885d8b22"
       }
     ],
     "decision_tree": [
@@ -466,7 +471,7 @@
     ],
     "flashcards": [
       {
-        "question": "Your opponent drives forward to flatten you — how do you keep the Electric Chair?",
+        "question": "Electric Chair, they drive to flatten you: how do you keep it?",
         "answer": "Use the underhook to pull yourself toward their far hip while simultaneously extending the lockdown to prevent them from settling their weight. Angle your hips further perpendicular to create more splitting pressure. If they commit too far forward, immediately transition to the Old School sweep using their momentum.",
         "answer_line": "Underhook pull, angle perpendicular",
         "distractors": {
@@ -477,7 +482,8 @@
           "trap": [
             "Let them settle then retry"
           ]
-        }
+        },
+        "id": "73275a82"
       },
       {
         "question": "What are the essential grips for maintaining Electric Chair Bottom?",
@@ -508,7 +514,7 @@
         }
       },
       {
-        "question": "What is the correct grip sequence when establishing the Electric Chair from lockdown?",
+        "question": "Electric Chair from lockdown, bottom: what is the grip order?",
         "answer": "First establish tight lockdown with proper heel and instep positioning. Second, secure deep underhook reaching to opponent's far lat before they can establish crossface. Third, once underhook is secure, release near hand to control opponent's ankle. Never sacrifice lockdown tension for grip changes.",
         "answer_line": "Lockdown first, then underhook",
         "distractors": {
@@ -519,10 +525,11 @@
           "trap": [
             "Release lockdown for grips"
           ]
-        }
+        },
+        "id": "bc9d5559"
       },
       {
-        "question": "How should you apply pressure to maximize both sweep and submission threat?",
+        "question": "Electric Chair, bottom: how do you apply pressure for both threats?",
         "answer": "Extend your lockdown while pulling opponent's ankle toward your hip, creating a splitting action through their groin and hip. Pull with underhook to stretch their upper body in opposite direction. This creates a dilemma: if they resist the stretch, they become light for the sweep; if they base to prevent sweep, they take more submission pressure.",
         "answer_line": "Split legs, stretch upper body",
         "distractors": {
@@ -533,7 +540,8 @@
           "trap": [
             "Release ankle to control head"
           ]
-        }
+        },
+        "id": "5c79627c"
       },
       {
         "question": "Your opponent postures up to relieve the pressure - what do you do?",
@@ -550,7 +558,7 @@
         }
       },
       {
-        "question": "How do you manage energy when maintaining Electric Chair against a defensive opponent?",
+        "question": "Electric Chair, bottom: how do you manage energy against a defender?",
         "answer": "Apply consistent but not maximal pressure through lockdown and underhook. Use opponent's resistance against them by timing sweep attempts with their defensive movements. Rest between attacking cycles by maintaining position without full extension. Force opponent to carry your weight through the underhook.",
         "answer_line": "Steady pressure, time the sweep",
         "distractors": {
@@ -561,10 +569,11 @@
           "trap": [
             "Attack constantly at full extension"
           ]
-        }
+        },
+        "id": "c48bc114"
       },
       {
-        "question": "Your lockdown is broken but you still have the underhook — where do you transition?",
+        "question": "Electric Chair, lockdown broken, underhook kept: where do you go?",
         "answer": "If lockdown is compromised but underhook remains, immediately transition to Deep Half Guard by diving underneath opponent toward their far hip. Alternatively, if they've created space, use the underhook to sit up toward Dogfight position. Never try to re-engage a broken lockdown against a moving opponent - flow to the next available position.",
         "answer_line": "Flow to Deep Half via underhook",
         "distractors": {
@@ -575,7 +584,8 @@
           "trap": [
             "Fight to restore lost lockdown"
           ]
-        }
+        },
+        "id": "1c7619f5"
       }
     ],
     "decision_tree": [

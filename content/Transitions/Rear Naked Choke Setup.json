@@ -251,7 +251,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the optimal palm orientation when inserting your choking arm beneath the opponent's chin?",
+        "question": "Rear Naked Choke entry: how do you set your palm and elbow?",
         "answer": "The palm should face down toward the opponent's chest, not up toward the ceiling. Palm-down insertion keeps your elbow tight against your own ribs, making it extremely difficult for the opponent to trap your arm with their hands or by tucking their chin. Palm-up insertion creates space between your elbow and body that opponents exploit to secure two-on-one control of your attacking arm.",
         "answer_line": "Palm down, elbow tight to ribs",
         "distractors": {
@@ -262,10 +262,11 @@
           "trap": [
             "Flare elbow wide for depth"
           ]
-        }
+        },
+        "id": "e2502031"
       },
       {
-        "question": "They tuck the chin so you cannot get under it: what adjustment opens the neck for the RNC?",
+        "question": "RNC setup, they tuck the chin: what adjustment opens the neck?",
         "answer": "Attack the jaw line by sliding your forearm across their face rather than trying to go under the chin. The discomfort of your forearm bone pressing against their jaw typically forces them to turn their head or lift their chin to escape the pressure. Alternatively, use your free hand to cup their forehead and physically lift their chin, or create an angle change by shifting your hips to the choking side while pulling their far shoulder toward you with the harness grip.",
         "answer_line": "Saw forearm across the jaw line",
         "distractors": {
@@ -276,10 +277,11 @@
           "trap": [
             "Let go of the seatbelt to pry"
           ]
-        }
+        },
+        "id": "1de052e6"
       },
       {
-        "question": "Where should your choking hand be placed when establishing the figure-four grip, and why?",
+        "question": "RNC setup: where does your choking hand grip?",
         "answer": "Your choking hand should grip your own opposite bicep, not be placed behind the opponent's head. The bicep grip creates the mechanical structure that makes the choke effective—your forearm and bicep form a V-shape that closes around both carotid arteries when you squeeze. Placing your hand behind their head before gripping your bicep leaves you with a much weaker configuration that relies on arm strength rather than proper leverage.",
         "answer_line": "Grip your own opposite bicep",
         "distractors": {
@@ -290,10 +292,11 @@
           "trap": [
             "Crank the neck with both hands"
           ]
-        }
+        },
+        "id": "acb3b79f"
       },
       {
-        "question": "They two-on-one your choking arm before you insert it under the chin: how do you recover?",
+        "question": "RNC setup, they two-on-one your choking arm: what do you strip first?",
         "answer": "Use your free hand to strip their top grip first, targeting their wrist and peeling it away from your arm. Once you clear the top hand, their bottom grip becomes much weaker and easier to strip. Alternatively, abandon the choke temporarily and attack their now-exposed arm—the same arm they're using to defend is vulnerable to armbar from back or can be trapped in crucifix position. Their defensive commitment creates offensive openings elsewhere.",
         "answer_line": "Strip the top hand first",
         "distractors": {
@@ -304,7 +307,8 @@
           "trap": [
             "Force the arm through anyway"
           ]
-        }
+        },
+        "id": "afb845da"
       },
       {
         "question": "What creates RNC finishing pressure: arm flexion or chest expansion?",
@@ -321,7 +325,7 @@
         }
       },
       {
-        "question": "Your RNC arm is under the chin but shallow: how do you deepen it without losing position?",
+        "question": "RNC, arm under the chin but shallow: how do you deepen it?",
         "answer": "Walk your arm deeper by rotating your choking shoulder forward while pulling your elbow tight across your own body. This motion slides your forearm further across their neck without creating the space that would allow them to escape or trap your arm. Simultaneously pull their head into the choke with your non-choking hand. Never accept a shallow position—a properly deep choke finishes in 3-5 seconds while a shallow choke may not finish at all.",
         "answer_line": "Rotate shoulder, pull elbow tight",
         "distractors": {
@@ -332,10 +336,11 @@
           "trap": [
             "Let go and reinsert the arm"
           ]
-        }
+        },
+        "id": "3cf86cb9"
       },
       {
-        "question": "They hip escape to put their back on the mat with your RNC partly set: what is your response?",
+        "question": "RNC partly set, they hip escape onto their back: what do you do?",
         "answer": "Follow their movement with your body while maintaining your grip structure and chest contact. If they successfully get their back to the mat, you transition to mounted crucifix or S-mount position. The choke can often still be finished from this modified position as long as you maintained your arm configuration. Do not release the choke to chase the back control—your grip is already partially established and worth preserving.",
         "answer_line": "Follow, keep chest connection",
         "distractors": {
@@ -346,10 +351,11 @@
           "trap": [
             "Sit back to reset position"
           ]
-        }
+        },
+        "id": "e5652dd1"
       },
       {
-        "question": "Most common positional error when focused on setting up the RNC from back control?",
+        "question": "Back Control, RNC setup: what is the most common positional error?",
         "answer": "Losing chest-to-back connection while focusing on the arm insertion and grip fighting. When your chest separates from their back, you create space that allows them to turn toward you, escape your hooks, or recover to turtle. The solution is to maintain constant forward pressure through your chest throughout the entire setup sequence—if you feel space developing, re-establish chest contact immediately before continuing the choke work.",
         "answer_line": "Losing chest-to-back connection",
         "distractors": {
@@ -360,10 +366,11 @@
           "trap": [
             "Releasing hooks to grip fight"
           ]
-        }
+        },
+        "id": "a39a79e9"
       },
       {
-        "question": "They reach back for your head as you set the RNC: threat or opportunity?",
+        "question": "RNC setup, they reach back for your head: what do you go after?",
         "answer": "This is an opportunity. When they reach back for your head, they remove one or both hands from defending their neck and expose their arm for attacks. Keep your head tight to their shoulder where they cannot effectively grip it, then strip any grip they do establish immediately. Their reaching arm becomes vulnerable to armbar from back or can be trapped for crucifix. Meanwhile, their neck defense is now compromised by their positional choice.",
         "answer_line": "Opportunity, attack exposed arm",
         "distractors": {
@@ -374,7 +381,8 @@
           "trap": [
             "Give up the back to disengage"
           ]
-        }
+        },
+        "id": "3e4d2c0b"
       },
       {
         "question": "Setting up the RNC: strip their grips first or create the angle first?",
@@ -391,7 +399,7 @@
         }
       },
       {
-        "question": "What timing cues show the neck is exposed and ready for RNC arm insertion?",
+        "question": "RNC setup: what timing cues show the neck is open for arm insertion?",
         "answer": "The optimal timing window opens when you've successfully stripped their defending grip and their chin lifts momentarily—either from your angle change pulling their shoulder back, or from their attempt to reposition their defense. Watch for the gap appearing between their chin and chest, and for the moment when their defending hand moves away from their neck. Insert immediately when you see daylight under the chin, as this window closes quickly once they recognize the exposure.",
         "answer_line": "Gap under chin, hand leaves neck",
         "distractors": {
@@ -402,10 +410,11 @@
           "trap": [
             "Force it in while they grip"
           ]
-        }
+        },
+        "id": "2143c6c0"
       },
       {
-        "question": "What hook adjustments keep back control while freeing your hands for the RNC setup?",
+        "question": "RNC setup: how do you adjust your hooks to free your hands?",
         "answer": "During the setup, your hooks should actively clamp inward with your heels driving into their inner thighs rather than passively resting. If you need additional stability, consider transitioning to body triangle before committing heavily to the choke setup—this frees both hands for grip fighting without risking hook escapes. If using hooks, keep them deep with toes pointed outward and maintain constant inward pressure throughout the hand fighting sequence to prevent clearance attempts.",
         "answer_line": "Clamp hooks in or lock triangle",
         "distractors": {
@@ -416,7 +425,8 @@
           "trap": [
             "Cross your ankles in front"
           ]
-        }
+        },
+        "id": "98fe8416"
       }
     ],
     "safety_considerations": "The Rear Naked Choke is a blood choke that restricts blood flow to the brain through compression of the carotid arteries. Unconsciousness can occur within 8-15 seconds of a properly applied choke, making immediate tap recognition and release essential. Training partners must tap clearly and early when the choke is secured—do not attempt to fight through a locked RNC to prove toughness. The choking practitioner must release immediately upon feeling the tap, as even a few additional seconds of pressure after unconsciousness begins can cause harm. When practicing, use controlled pressure and communicate clearly with your partner. If a partner goes unconscious, immediately release all pressure, position them on their side, and monitor their breathing—most will regain consciousness within 10-20 seconds. In training, establish clear tap protocols and never apply finishing pressure at full intensity unless your partner has explicitly consented to live finishing attempts.",

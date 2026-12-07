@@ -56,7 +56,7 @@ description: "How to defend against Kimura from Mount in BJJ. Recognition, escap
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Under mount, what is the earliest cue a Kimura is being set up, and why act early?",
+      "name": "Mount bottom, Kimura setup: what is the earliest cue you feel?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is feeling the attacker grab your wrist with their same-side hand while in mount and begin isolating it away from your body. Early defense is critical because the Kimura becomes progressively harder to defend at each stage: wrist control is the easiest to fight, the figure-four grip is harder, the perpendicular angle is very difficult, and once the circular rotation begins, only the tap is safe. Each 1-2 seconds of delayed response eliminates defensive options exponentially."
@@ -64,7 +64,7 @@ description: "How to defend against Kimura from Mount in BJJ. Recognition, escap
     },
     {
       "@type": "Question",
-      "name": "Why should you never straighten your trapped arm when defending the Kimura from mount?",
+      "name": "Mount bottom, Kimura defense: what do you do with your trapped arm?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Straightening the trapped arm removes the bent-elbow configuration that makes Kimura defense possible (gripping belt, pants, or clasping hands) and simultaneously creates a fully extended arm that is mechanically indefensible against an armbar. The attacker can immediately transition from Kimura to armbar by stepping their leg over your face and falling back. You effectively trade one submission threat for a worse one while abandoning your grip defense. Keep the arm bent at all times and focus on grip defense and positional escape instead."
@@ -72,7 +72,7 @@ description: "How to defend against Kimura from Mount in BJJ. Recognition, escap
     },
     {
       "@type": "Question",
-      "name": "At what point during the Kimura from mount defense should you tap rather than continue fighting?",
+      "name": "Kimura from mount, defending: at what point do you tap?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "You should tap when the attacker has established proper perpendicular angle, your grip defense has been broken, your elbow has been elevated to ribcage height, and the circular rotation driving your hand down toward your hip and lower back has begun with your hand past the midpoint of the arc. At this stage, the mechanical advantage is overwhelmingly in the attacker's favor and continued resistance risks rotator cuff tears, shoulder dislocation, or labrum damage. Tapping early preserves your training longevity. There is no shame in tapping to a properly executed Kimura - the mistake was allowing the position to reach this stage, not the decision to tap."
@@ -80,7 +80,7 @@ description: "How to defend against Kimura from Mount in BJJ. Recognition, escap
     },
     {
       "@type": "Question",
-      "name": "Under mount, how do you combine Kimura defense with mount escape instead of separating them?",
+      "name": "Mount bottom, Kimura threat: what two things do you combine to defend?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The most effective approach uses one hand for grip defense (gripping belt, pants, or clasping hands to prevent rotation) while simultaneously using hip movement to disrupt the attacker's perpendicular angle. When the attacker shifts their weight to establish the Kimura angle, their base becomes compromised on the opposite side, creating a bridge-and-roll opportunity. Similarly, the attacker's commitment to the figure-four grip means they cannot post their hands to prevent a well-timed hip escape. By combining grip stalling with active positional escape, you address both the submission and the mount simultaneously."
@@ -88,7 +88,7 @@ description: "How to defend against Kimura from Mount in BJJ. Recognition, escap
     },
     {
       "@type": "Question",
-      "name": "Under mount, they lock the figure-four and shift to the perpendicular angle—what is your defense?",
+      "name": "Mount bottom, figure-four locked: what is your defense?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately grip your own belt or pants with your trapped hand to prevent rotation. With your free hand, frame against their far hip to prevent them from completing the perpendicular angle shift. Begin hip escaping away from the trapped arm to collapse their angle and insert your knee. If they have already established the angle, switch to timing a bridge toward the trapped arm side when their base is weakest (during the weight shift). Throughout, keep your trapped arm bent and elbow tight to your ribs. If all defensive options fail and the rotation begins, tap before injury occurs."

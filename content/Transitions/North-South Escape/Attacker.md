@@ -76,7 +76,7 @@ description: "How to execute North-South Escape in BJJ. Attacking perspective wi
     },
     {
       "@type": "Question",
-      "name": "Escaping north-south, why turn away from their head rather than toward it?",
+      "name": "North-South, bottom: which way do you turn to escape?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Turning away from the opponent's head (toward their legs) creates better angles for inserting your knee shield and prevents them from easily transitioning to stronger control positions like mount or gift wrap. Turning toward their head plays into their strongest control points and makes the escape significantly more difficult while exposing you to additional attacks."

@@ -97,7 +97,7 @@
     ],
     "flashcards": [
       {
-        "question": "Your opponent wraps a lapel around your leg—what is your first priority?",
+        "question": "Lapel Guard, lapel wrapped round your leg: what do you do first?",
         "answer": "Address the lapel configuration immediately before attempting any passing sequence. The fabric creates a mechanical barrier that persists even after breaking hand grips, so you must either clear the configuration entirely or use specific backstep mechanics to navigate around it rather than fighting through.",
         "answer_line": "Clear the lapel before passing",
         "distractors": {
@@ -108,10 +108,11 @@
           "trap": [
             "Force pass through the wrap"
           ]
-        }
+        },
+        "id": "7e4283e9"
       },
       {
-        "question": "They feed your lapel around your lead leg in combat base—how do you prevent worm guard?",
+        "question": "Lapel Guard, lapel fed round your lead leg: how do you stop worm?",
         "answer": "Immediately establish dominant grips on their collar and sleeve while applying forward pressure. Step your lead leg back to prevent the lapel from completing its wrap around your knee. The key is engaging with grip fighting and pressure before they complete the configuration, as prevention is far easier than clearing an established wrap.",
         "answer_line": "Grip fight, step leg back",
         "distractors": {
@@ -122,10 +123,11 @@
           "trap": [
             "Let them finish the wrap"
           ]
-        }
+        },
+        "id": "b30b7d11"
       },
       {
-        "question": "How does energy management differ when passing lapel guard compared to traditional open guards?",
+        "question": "Passing Lapel Guard, top: how do you manage your energy against it?",
         "answer": "Lapel guard inverts typical energy dynamics—the bottom player maintains control with low effort while you must actively problem-solve. This creates pressure to act quickly before fatigue sets in, but rushing causes defensive errors. The solution is systematic clearing combined with immediate passing pressure, solving the problem and advancing position in one continuous action.",
         "answer_line": "Clear systematically, then pass",
         "distractors": {
@@ -136,10 +138,11 @@
           "trap": [
             "Grind it out with strength"
           ]
-        }
+        },
+        "id": "357d435b"
       },
       {
-        "question": "What are the essential grips for clearing a worm guard lapel configuration?",
+        "question": "Worm Guard Lapel, top: which grips do you use to clear the wrap?",
         "answer": "Control the opponent's gripping hand first to prevent them from adjusting the wrap, then use your free hand to work the fabric off your leg systematically. A collar grip with your clearing hand helps maintain pressure while you address the configuration. Avoid pulling the lapel with muscular force—instead use technical unwinding motions.",
         "answer_line": "Control their hand, unwind lapel",
         "distractors": {
@@ -150,10 +153,11 @@
           "trap": [
             "Rip the lapel with force"
           ]
-        }
+        },
+        "id": "d8d8f601"
       },
       {
-        "question": "Your opponent has squid guard with your lapel around your posting arm—how do you pass?",
+        "question": "Squid Guard, lapel around your posting arm: how do you pass?",
         "answer": "Create distance to reduce the leverage they gain from the arm configuration, or apply heavy pressure passing that compresses them despite the lapel barrier. The squid guard's arm wrap is less restrictive to leg movement than worm guard, so leg-based passing like toreando becomes viable once you manage the arm entanglement or commit to pressure through it.",
         "answer_line": "Create distance or pressure through",
         "distractors": {
@@ -164,10 +168,11 @@
           "trap": [
             "Try to muscle the arm free"
           ]
-        }
+        },
+        "id": "ffa1621b"
       },
       {
-        "question": "How do you identify whether your opponent is playing worm guard versus squid guard versus ringworm?",
+        "question": "Lapel Guard: how do you tell worm, squid and ringworm apart?",
         "answer": "Worm guard has the lapel wrapped around your leg, typically threaded behind the knee. Squid guard wraps the lapel around your arm, usually the posting arm. Ringworm combines elements with multiple wraps creating complex configurations. Recognition is critical because each requires different technical solutions—backstep for worm, pressure or distance for squid, full reset for ringworm.",
         "answer_line": "Leg=worm, arm=squid, both=ringworm",
         "distractors": {
@@ -178,10 +183,11 @@
           "trap": [
             "All wraps require the same fix"
           ]
-        }
+        },
+        "id": "1d6cd389"
       },
       {
-        "question": "Your opponent sits up from lapel guard to take your back—what counter keeps your position?",
+        "question": "Lapel Guard, they sit up for your back: what counter keeps position?",
         "answer": "Backstep immediately when they elevate their torso, using their forward momentum to disengage from the lapel configuration and circle to turtle position. Their commitment to the sit-up opens the path around the lapel barrier. Maintain heavy shoulder pressure during the backstep to prevent them from completing the back take.",
         "answer_line": "Backstep, circle to turtle",
         "distractors": {
@@ -192,10 +198,11 @@
           "trap": [
             "Chase the back take blindly"
           ]
-        }
+        },
+        "id": "1df2ea4b"
       },
       {
-        "question": "What is the most common mistake clearing a lapel wrap, and how does it cost you?",
+        "question": "Clearing a Lapel Wrap: what is the most common mistake?",
         "answer": "Using excessive force to rip the lapel free causes rapid grip fatigue and is often unsuccessful because the fabric is wrapped around body parts rather than just gripped. This compromises your position by draining energy, potentially damaging the gi, and leaving you in the same trapped position but now fatigued. Technical unwinding or navigating around is always superior to forcing.",
         "answer_line": "Ripping it free with brute force",
         "distractors": {
@@ -206,7 +213,8 @@
           "trap": [
             "Muscle through, ignore fatigue"
           ]
-        }
+        },
+        "id": "bf342374"
       }
     ],
     "decision_tree": [
@@ -561,7 +569,7 @@
         }
       },
       {
-        "question": "They drive heavy pressure to smash your lapel guard—what adjustment prevents the pass?",
+        "question": "Lapel Guard, they smash forward with heavy pressure: what do you do?",
         "answer": "Transition to squid guard by redirecting the lapel around their posting arm instead of their leg. Their forward pressure actually aids this reconfiguration. Alternatively, use their forward momentum to load a back take, as driving forward opens the path behind them. The key is converting their pressure into your offensive opportunity rather than fighting it directly.",
         "answer_line": "Convert to squid guard or back take",
         "distractors": {
@@ -572,10 +580,11 @@
           "trap": [
             "Meet pressure with more pressure"
           ]
-        }
+        },
+        "id": "b0d3c94b"
       },
       {
-        "question": "How do you distribute your weight to maintain lapel guard against a standing opponent?",
+        "question": "Lapel Guard, they stand: how do you distribute your weight?",
         "answer": "Keep your hips angled toward your lapel grip side, not flat on your back. Your non-lapel leg creates an active frame or hooks their lead leg for additional control. Shoulder weight stays light with the ability to sit up quickly for back takes. The lapel provides primary control while your hips and legs remain dynamic for transitions.",
         "answer_line": "Angle hips to lapel side",
         "distractors": {
@@ -586,10 +595,11 @@
           "trap": [
             "Post both hands on the mat"
           ]
-        }
+        },
+        "id": "d72a8504"
       },
       {
-        "question": "What is the most common error when holding lapel grips, and how does it compromise retention?",
+        "question": "Lapel Guard: what is the most common grip error hurting retention?",
         "answer": "Gripping the lapel fabric with excessive forearm tension rather than structural alignment causes rapid forearm fatigue. Within 2-3 minutes of death-gripping, your control fails completely. The correction is hooking fingers through the lapel and using body positioning to maintain tension, allowing the skeletal structure rather than muscles to do the work.",
         "answer_line": "Death-gripping with forearms",
         "distractors": {
@@ -600,10 +610,11 @@
           "trap": [
             "Squeeze harder to hold longer"
           ]
-        }
+        },
+        "id": "3e2c007a"
       },
       {
-        "question": "Your opponent successfully strips your primary lapel grip—what immediate recovery maintains guard?",
+        "question": "Lapel Guard, they strip your main grip: what recovery keeps guard?",
         "answer": "Transition to spider guard by immediately bicep controlling both arms, or flow to lasso guard by wrapping your leg around their arm. These traditional guards share similar control principles and don't require re-establishing the lapel configuration. Alternatively, re-extract the lapel from a safer angle before they advance position.",
         "answer_line": "Flow to spider or lasso guard",
         "distractors": {
@@ -614,10 +625,11 @@
           "trap": [
             "Chase the grip, abandon frame"
           ]
-        }
+        },
+        "id": "3a4ca582"
       },
       {
-        "question": "How do you shut down the backstep escape when your opponent recognizes they're in worm guard?",
+        "question": "Worm Guard, they backstep to escape: what do you do?",
         "answer": "Maintain sleeve control on the same side as your lapel wrap to prevent them from posting and changing angle. When they begin the backstep motion, sit up aggressively and pursue the back take rather than trying to hold them in place. Their backstep actually opens the path to their back if you follow their rotation.",
         "answer_line": "Hold sleeve, chase the back",
         "distractors": {
@@ -628,10 +640,11 @@
           "trap": [
             "Hold them still, don't follow"
           ]
-        }
+        },
+        "id": "d011ab99"
       },
       {
-        "question": "From lapel guard, they post a hand to stop your sweep—what attack does that open?",
+        "question": "Lapel Guard, they post a hand to stop your sweep: what attack opens?",
         "answer": "The posted arm is vulnerable to omoplata. Rotate your hips under their posting arm while maintaining lapel control, threading your leg over their shoulder. Their base post becomes the setup for shoulder lock control. This is a classic lapel guard dilemma—defending the sweep opens the submission.",
         "answer_line": "Attack the omoplata",
         "distractors": {
@@ -642,10 +655,11 @@
           "trap": [
             "Let go and reset position"
           ]
-        }
+        },
+        "id": "edad4f93"
       },
       {
-        "question": "How do you manage energy while your opponent fights to clear your lapel wrap?",
+        "question": "Lapel Guard: how do you spend energy while they fight your wrap?",
         "answer": "Let the lapel configuration do the work rather than actively fighting their clearing attempts. Maintain structural grips and wait for specific reactions—their energy expenditure far exceeds yours. When they create openings through aggressive clearing, capitalize with sweeps or submissions. Patience is a weapon when you control the exchange with low energy output.",
         "answer_line": "Let the wrap work, stay patient",
         "distractors": {
@@ -656,7 +670,8 @@
           "trap": [
             "Fight every clearing attempt"
           ]
-        }
+        },
+        "id": "acd8bcca"
       }
     ],
     "decision_tree": [

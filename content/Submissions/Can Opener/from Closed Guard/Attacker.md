@@ -84,7 +84,7 @@ description: "How to execute Can Opener in BJJ. Attacking perspective with setup
     },
     {
       "@type": "Question",
-      "name": "What are the breaking point indicators that signal imminent cervical injury during a Can Opener?",
+      "name": "Can Opener on your neck: which signs mean injury is imminent?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Unlike joint locks where pain increases gradually before structural failure, cervical injuries from the Can Opener often lack clear warning signs before catastrophic damage occurs. Indicators include sharp, shooting pain radiating down the arms or spine, sudden numbness or tingling in extremities, inability to resist the pressure despite muscular effort, and audible popping or grinding sounds from the neck. The critical danger is that serious disc herniation or vertebral damage can occur without these warning signs, making the technique inherently unpredictable. Practitioners must tap immediately at the first sign of discomfort rather than waiting for clear breaking point indicators."
@@ -92,7 +92,7 @@ description: "How to execute Can Opener in BJJ. Attacking perspective with setup
     },
     {
       "@type": "Question",
-      "name": "What is the most effective defense against someone attempting a Can Opener from your closed guard?",
+      "name": "Closed Guard, they go for a Can Opener: what is your best defense?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The most effective defense is preventing the setup through proper grip control - maintaining strong collar and sleeve grips that prevent the opponent from swimming hands behind your head. If they begin to establish hand position, immediately break their posture down to your chest by pulling them forward with collar grips, eliminating the space needed for them to generate compression leverage. Breaking their posture down completely neutralizes the mechanical advantage required for the technique. Additionally, maintaining active guard retention with hip movement and angle changes prevents them from establishing the stable base needed for sustained pressure."
@@ -100,7 +100,7 @@ description: "How to execute Can Opener in BJJ. Attacking perspective with setup
     },
     {
       "@type": "Question",
-      "name": "If someone applies a Can Opener to you in training, what is the safest immediate response?",
+      "name": "Can Opener on you in training: what is the safest first response?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately open your guard to relieve the pressure on your neck, while simultaneously using verbal communication to tell your partner to stop. Do not attempt to tough it out or wait for the pressure to build. As you open your guard, frame against their hips and create distance to fully escape the compression. After escaping, communicate clearly with your partner about gym rules and safety standards. If any neck pain, numbness, or restricted motion persists beyond a few minutes, stop training and seek medical evaluation. Never continue rolling if you experience cervical spine symptoms."
@@ -108,7 +108,7 @@ description: "How to execute Can Opener in BJJ. Attacking perspective with setup
     },
     {
       "@type": "Question",
-      "name": "What control requirements must be established before the Can Opener can generate finishing pressure?",
+      "name": "Can Opener, Closed Guard top: which hand grip must you have first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The attacker requires secure bilateral hand position behind the opponent's head with interlaced fingers at the skull base, creating a unified pulling structure. The forearms must be positioned along the sides of the neck to create compression surfaces. The attacker's posture must be partially upright with enough space to generate leverage despite being inside closed guard. The bottom player's guard must remain closed to trap them in place, preventing the hip escape that would relieve pressure. Without all these elements simultaneously present, the technique cannot generate dangerous force levels."

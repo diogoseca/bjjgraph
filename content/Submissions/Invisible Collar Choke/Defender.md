@@ -72,7 +72,7 @@ description: "Recognize Invisible Collar Choke and interrupt its required connec
     },
     {
       "@type": "Question",
-      "name": "Against Invisible Collar Choke, does interrupting one grip guarantee a new position?",
+      "name": "Invisible Collar Choke: does one broken grip free you?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed."

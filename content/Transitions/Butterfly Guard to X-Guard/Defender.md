@@ -56,7 +56,7 @@ description: "How to defend against Butterfly Guard to X-Guard in BJJ. Recogniti
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the most critical timing window for defending the butterfly to X-Guard transition?",
+      "name": "Butterfly Guard to X-Guard: when is your best window to defend?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The most critical defensive window is during the opponent's hip slide phase, after they have created butterfly elevation but before they thread their inside leg deep behind your knee. Once the inside hook is secured past the knee joint, the X-Guard structure becomes extremely difficult to dismantle. Early intervention during the hip slide gives you maximum defensive options including leg retraction, knee drive, or hip framing, all of which become ineffective once full hooks are established."
@@ -64,7 +64,7 @@ description: "How to defend against Butterfly Guard to X-Guard in BJJ. Recogniti
     },
     {
       "@type": "Question",
-      "name": "Why should you avoid explosively ripping your leg out of partially established X-Guard hooks?",
+      "name": "X-Guard, hooks partly in: why not rip your leg out explosively?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Explosive leg extraction against established hooks risks knee and ankle injury for both practitioners because the X-Guard configuration wraps around the knee joint. The opponent's two-leg structure is also mechanically stronger than your single-leg pulling force from that angle, so brute force often fails anyway. Instead, use technical extraction by pushing the inside hook toward the mat with your hands while controlled stepping the leg backward, systematically dismantling the position rather than fighting through it."
@@ -72,7 +72,7 @@ description: "How to defend against Butterfly Guard to X-Guard in BJJ. Recogniti
     },
     {
       "@type": "Question",
-      "name": "How does your weight distribution affect your vulnerability to the butterfly to X-Guard transition?",
+      "name": "Butterfly Guard: how does your weight set up their X-Guard entry?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "If your weight is committed heavily forward with one leg posted deeply, you create the exact condition the opponent needs for X-Guard entry. Your weight-bearing posted leg cannot be quickly retracted without losing balance, making it an easy capture target. Maintaining balanced distribution with hips back and center of gravity between both legs means you can retract either leg instantly when you detect the hip slide. The opponent needs your forward commitment to make this transition work, so denying that commitment is the most fundamental defense."
@@ -80,7 +80,7 @@ description: "How to defend against Butterfly Guard to X-Guard in BJJ. Recogniti
     },
     {
       "@type": "Question",
-      "name": "They slide hips toward your right leg but lack the deep knee hook: what is your best defense?",
+      "name": "Butterfly Guard, they hip slide, no deep hook yet: how do you defend?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "At this mid-transition moment you have three primary options ranked by effectiveness: first, retract your right leg immediately by stepping it back before the inside hook threads behind the knee. Second, drive your right knee firmly to the mat to smash through the hook placement attempt and flatten their guard. Third, post both hands on their hips to frame and prevent the hip slide from progressing further underneath you. The choice depends on your balance and grip situation, but leg retraction is highest percentage if you have sufficient base to execute it without falling forward."
@@ -88,7 +88,7 @@ description: "How to defend against Butterfly Guard to X-Guard in BJJ. Recogniti
     },
     {
       "@type": "Question",
-      "name": "What cue tells you an X-Guard entry is coming rather than a standard butterfly sweep?",
+      "name": "Butterfly Guard: what cue shows an X-Guard entry, not a sweep?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The key distinguishing cue is the opponent's body angle rotation. In a standard butterfly sweep, the opponent elevates you directly overhead or to one side while maintaining a facing angle toward you. In an X-Guard entry, the opponent rotates their shoulders perpendicular to your posted leg, sliding their hips underneath rather than elevating overhead. You will also notice one butterfly hook release while the other maintains deep contact, and their upper body pulls laterally rather than upward. Recognizing this perpendicular rotation is the earliest reliable indicator of X-Guard entry versus sweep."

@@ -50,7 +50,7 @@ description: "How to defend against Restore Back Control in BJJ. Continue escape
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why is continuous movement essential when the attacker attempts to restore back control?",
+      "name": "Restore Back Control, defending: why keep moving the whole time?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Continuous movement prevents the attacker from executing their restoration hierarchy. They need momentary stability to re-insert hooks, tighten chest contact, and recover grips. If you keep moving, they must constantly adjust rather than executing restoration steps. Pausing gives them the time window needed to re-insert a hook or switch grips, which resets your escape progress."
@@ -58,7 +58,7 @@ description: "How to defend against Restore Back Control in BJJ. Continue escape
     },
     {
       "@type": "Question",
-      "name": "Escaping the back, you feel their chest pressing deeper into you—what is your priority?",
+      "name": "Back escape, their chest presses deeper: what is your priority?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Create hip distance immediately. The attacker is prioritizing chest connection because it is their primary anchor for restoration. Drive your hips away from them by scooting forward or bridging to create space. Once chest connection is broken, their hooks and grips become much less effective. Do not stop to fight their grips—address the chest pressure first."
@@ -74,7 +74,7 @@ description: "How to defend against Restore Back Control in BJJ. Continue escape
     },
     {
       "@type": "Question",
-      "name": "You cleared both hooks but they keep a strong seat belt—what escape sequence follows?",
+      "name": "Back Control, hooks cleared but seatbelt stays: what do you do first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "With both hooks cleared, your legs are free to move but the seat belt maintains upper body connection. First, scoot your hips forward and away to stretch out the chest-to-back connection, making the seat belt the only remaining control point. Then use two-on-one grip fighting on the choking arm to break or weaken the seat belt. As the grip loosens, immediately turn toward the underhook side to face the opponent. The key is creating maximum hip distance before committing to the turn, because the seat belt without hooks lacks the lower body control to follow your rotation effectively."
@@ -82,7 +82,7 @@ description: "How to defend against Restore Back Control in BJJ. Continue escape
     },
     {
       "@type": "Question",
-      "name": "What neck protection must you maintain while using your hands to strip a re-inserting hook?",
+      "name": "Back escape, hand stripping a hook: how do you protect your neck?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When committing a hand to hook defense, you must keep your chin tucked tightly to your chest and your opposite shoulder elevated to close the gap on the choking side. The hand defending the hook should work quickly with a short, decisive push on the foot rather than an extended grip fight that leaves your neck exposed for multiple seconds. Ideally, use the hand on the same side as the re-inserting hook so your opposite arm remains available for neck defense. If both hands must momentarily leave neck defense, bunch your shoulders up toward your ears and tuck your chin maximally to create a structural barrier that buys you the fraction of a second needed to complete the hook strip."

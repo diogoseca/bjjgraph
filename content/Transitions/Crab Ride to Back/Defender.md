@@ -56,7 +56,7 @@ description: "How to defend against Crab Ride to Back in BJJ. Recognition cues, 
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the most critical moment to attempt an escape from the Crab Ride to Back transition?",
+      "name": "Crab Ride to Back, defending: when is the best moment to escape?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The most critical escape window occurs when the attacker releases near arm control to establish the seat belt grip. During this brief transition, the attacker has reduced control over your posting ability and their weight shifts to accommodate the grip change. A well-timed sit-through, Granby roll, or explosive stand-up during this moment has the highest success rate because you exploit the gap between control configurations rather than fighting against fully established control points."
@@ -64,7 +64,7 @@ description: "How to defend against Crab Ride to Back in BJJ. Recognition cues, 
     },
     {
       "@type": "Question",
-      "name": "Why is it a mistake to focus all defensive effort on stripping hooks while ignoring the seat belt?",
+      "name": "Crab Ride defense: why must you fight the seatbelt, not just hooks?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The seat belt provides the upper body dominance that allows the attacker to reinsert hooks at will. Even if you temporarily strip a hook, a completed seat belt means the attacker maintains chest-to-back connection and arm control sufficient to simply thread the hook back in. Effective defense must address both control layers simultaneously: use your elbows tight to deny the underhook for the seat belt while using active hip movement and leg defense to manage hook depth. Stripping hooks without addressing the seat belt is like bailing water without plugging the hole."
@@ -72,7 +72,7 @@ description: "How to defend against Crab Ride to Back in BJJ. Recognition cues, 
     },
     {
       "@type": "Question",
-      "name": "How should you manage your energy when defending the Crab Ride to Back over an extended sequence?",
+      "name": "Crab Ride defense: how do you spend your energy over a long sequence?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Defend actively but conserve explosive energy for specific escape windows rather than maintaining constant maximum effort. Between escape attempts, focus on maintaining strong turtle base, keeping elbows tight, and chin tucked with controlled breathing. When you identify a grip transition or weight shift by the attacker, commit fully to a single explosive technique with clear directional purpose. If the escape attempt fails, immediately return to active defense and recovery rather than chaining multiple weak attempts that drain energy without creating meaningful escape opportunities."
@@ -80,7 +80,7 @@ description: "How to defend against Crab Ride to Back in BJJ. Recognition cues, 
     },
     {
       "@type": "Question",
-      "name": "Defending crab ride: they have one hook and reach for the seat belt. What is your priority?",
+      "name": "Crab Ride defense, one hook in, they reach for the seatbelt: what now?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Your immediate priority is preventing the seat belt completion by using your far hand to fight their reaching arm while simultaneously initiating a sit-through toward the hook side. The reaching motion creates a momentary weight shift forward and upward that compromises their hook anchor. By dropping your near hip to the mat and turning into them during this reach, you exploit the window where their control is divided between maintaining the hook and establishing the new grip. This is the highest-percentage defensive timing in the entire transition sequence."
@@ -88,7 +88,7 @@ description: "How to defend against Crab Ride to Back in BJJ. Recognition cues, 
     },
     {
       "@type": "Question",
-      "name": "Defending crab ride: what body position should you hold before any escape attempt?",
+      "name": "Crab Ride defense: what body position do you hold before escaping?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Maintain a tight turtle with knees wide enough for base but not so wide that you lose hip mobility. Keep your elbows pinched to your sides to deny underhook access, chin tucked to your chest to preemptively protect the neck, and shoulders slightly shrugged to reduce the space available for the over-shoulder grip. Your weight should be actively distributed through all four posting points rather than passively sitting. This defensive posture does not escape the position but significantly slows the attacker's progression through the control sequence, buying you time to identify escape windows."

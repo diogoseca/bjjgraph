@@ -56,7 +56,7 @@ description: "How to defend against De La Riva to X-Guard Transition in BJJ. Rec
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest recognition cue that your opponent is initiating the DLR to X-Guard transition?",
+      "name": "DLR to X-Guard, defending: what is the earliest cue they're starting?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest reliable cue is the grip transition: the bottom player releases their collar or sleeve grip and reaches for an underhook or deep pant grip on your near side. This grip change precedes the hook reconfiguration by several seconds and signals the beginning of the transition sequence. The hip rotation underneath follows shortly after, but the grip switch is detectable first."
@@ -64,7 +64,7 @@ description: "How to defend against De La Riva to X-Guard Transition in BJJ. Rec
     },
     {
       "@type": "Question",
-      "name": "Defending DLR to X-guard, why is the bottom hook insertion more critical than the DLR release?",
+      "name": "Defending DLR to X-Guard: why must you stop the bottom hook first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The bottom X-Guard hook (behind your knee) is the load-bearing structure of the entire X-Guard position. It creates the elevation fulcrum that powers all sweeps. Without it, the top hook across the hips has no leverage. If you allow the bottom hook to seat deeply but prevent the top hook, the bottom player can still transition to Single Leg X. But if you prevent the bottom hook, the entire transition fails regardless of other factors."
@@ -72,7 +72,7 @@ description: "How to defend against De La Riva to X-Guard Transition in BJJ. Rec
     },
     {
       "@type": "Question",
-      "name": "They have an underhook and are threading a leg under your stance. What is your immediate response?",
+      "name": "X-Guard entry, underhook in, they thread a leg: how do you respond?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately strip the underhook by swimming your arm inside and peeling their grip while simultaneously dropping your hips low and driving your weight onto the threading leg to block its path. If you can only do one thing, block the leg insertion by narrowing your stance and driving your knee toward the mat on the threatened side. The underhook without hooks is recoverable; hooks without underhook still leads to X-Guard."
@@ -80,7 +80,7 @@ description: "How to defend against De La Riva to X-Guard Transition in BJJ. Rec
     },
     {
       "@type": "Question",
-      "name": "Why is backing away without grip strips an ineffective defense against this transition?",
+      "name": "DLR to X-Guard, defending: why does backing away fail with grips on?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The bottom player's underhook and remaining hook connections act as tethers that allow them to follow your backward movement while maintaining their transition angle. Backing away actually helps them by creating more space for hook insertion and rotation. Effective defense requires addressing the control points (stripping underhook, blocking hook insertion, peeling DLR hook) before creating distance. Only after connections are broken does distance become a useful defensive tool."
@@ -88,7 +88,7 @@ description: "How to defend against De La Riva to X-Guard Transition in BJJ. Rec
     },
     {
       "@type": "Question",
-      "name": "How does your defense change once the X-guard transition is nearly complete with both hooks in?",
+      "name": "DLR to X-guard, both hooks in: how does your defense change?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "At 80% completion, proactive prevention is no longer viable. Switch to damage control: immediately lower your center of gravity, widen your base as much as possible, and fight for crossface or collar tie control to prevent the final hip positioning adjustment. If they achieve full elevation, accept the sweep is likely and focus on landing in the best possible position (half guard top or scramble) rather than fighting a lost battle from X-Guard top where you'll expend energy and still get swept."

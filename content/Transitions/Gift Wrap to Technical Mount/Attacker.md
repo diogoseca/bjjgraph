@@ -68,7 +68,7 @@ description: "How to execute Gift Wrap to Technical Mount in BJJ. Attacking pers
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the primary trigger that indicates it is time to initiate this transition?",
+      "name": "Gift Wrap top: what do you feel that tells you to go to mount?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The primary trigger is feeling opponent begin hip rotation toward you. This rotation typically occurs when they attempt to relieve back pressure, create escape angles, or defend choke attacks. The transition redirects this defensive movement into the mounted position rather than allowing escape."
@@ -84,7 +84,7 @@ description: "How to execute Gift Wrap to Technical Mount in BJJ. Attacking pers
     },
     {
       "@type": "Question",
-      "name": "Your opponent posts their free arm against your transitioning knee - how do you respond?",
+      "name": "Gift Wrap to mount, they post a free arm on your knee: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Drive through the single-arm frame using committed hip pressure while maintaining Gift Wrap tightness. A single arm lacks structural integrity to stop a committed knee drive. If the frame persists, immediately threaten armbar on the extended framing arm - this creates a dilemma where they must choose between blocking the mount or protecting the arm."
@@ -92,7 +92,7 @@ description: "How to execute Gift Wrap to Technical Mount in BJJ. Attacking pers
     },
     {
       "@type": "Question",
-      "name": "What critical mistake causes practitioners to end in half guard instead of mount?",
+      "name": "Gift Wrap to mount: what mistake leaves you in half guard, not mount?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Failing to clear the knee past the opponent's hip line before they flatten their hips results in half guard or quarter guard. The knee must cross completely while the opponent is still rotating. Half measures create half guard. The solution is committing fully to knee clearance at the perpendicular point of rotation."
@@ -108,7 +108,7 @@ description: "How to execute Gift Wrap to Technical Mount in BJJ. Attacking pers
     },
     {
       "@type": "Question",
-      "name": "Your opponent continues rolling past mount attempting guard recovery - what is your response?",
+      "name": "Gift Wrap to mount, they roll past mount for guard: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Post your far foot firmly and drop weight low to anchor. Use the Gift Wrap arm control to stop upper body rotation while the posted leg prevents hip rotation. If they persist despite these measures, follow their momentum and establish technical mount on the opposite side rather than fighting their direction."

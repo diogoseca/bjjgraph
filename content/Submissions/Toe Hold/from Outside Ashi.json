@@ -555,7 +555,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the earliest cue that they are attacking a toe hold from outside ashi top?",
+        "question": "Outside Ashi, they attack a toe hold: what is the earliest cue?",
         "answer": "The earliest cue is the opponent redirecting their hands away from their normal defensive positioning—protecting their trapped leg or maintaining frames—and reaching toward your feet. Specifically, watch for their near-side hand moving toward the ball of your foot or your toes. This hand movement precedes the figure-four establishment by 1-2 seconds, providing a critical defensive window where grip prevention is straightforward. The physical sensation of your foot being cupped or gripped is the secondary cue, but by that point you are already behind in the defensive sequence.",
         "safety_critical": false,
         "answer_line": "Hand reaching toward your foot",
@@ -567,10 +567,11 @@
           "trap": [
             "Wait for the figure-four to lock"
           ]
-        }
+        },
+        "id": "69d7daf9"
       },
       {
-        "question": "Toe hold defense: how do you balance stripping the grip against keeping your own entanglement?",
+        "question": "Toe hold defense: how do you split grip stripping and your hooks?",
         "answer": "The correct priority depends on the toe hold's progression stage. If you detect the grip attempt early before figure-four establishment, you can often strip the grip with one hand while maintaining your entanglement with your legs—no positional sacrifice needed. If the figure-four is locked but rotation has not started, address it immediately by stripping the cupping hand while keeping your hooks active. Only abandon your entanglement entirely if the toe hold is fully locked with active rotation that you cannot relieve through hip rotation or grip stripping. Critically, the opponent's commitment to the toe hold actually creates advancement opportunities because their hands leave their defensive positioning.",
         "safety_critical": false,
         "answer_line": "Strip grip early, keep hooks",
@@ -582,10 +583,11 @@
           "trap": [
             "Let the grip lock in as bait"
           ]
-        }
+        },
+        "id": "fc3e966d"
       },
       {
-        "question": "At what point should you tap to a toe hold rather than continuing to defend?",
+        "question": "Toe hold, defending: when should you tap rather than keep defending?",
         "answer": "Tap immediately when you feel sharp rotational pain in your ankle or knee that you cannot relieve through hip rotation or grip fighting within 2-3 seconds of continuous effort. The toe hold's primary danger is its ability to cause structural ligament damage before pain becomes unbearable—the ankle's structural failure threshold and pain threshold are dangerously close. If the figure-four is fully locked, your foot is pressed against their chest, and your hip rotation is blocked by their leg control, the structural risk is extreme and the submission is essentially complete. In training, always err heavily on the side of tapping early. No training roll justifies ligament surgery.",
         "safety_critical": true,
         "answer_line": "Sharp pain unrelieved in seconds",
@@ -597,10 +599,11 @@
           "trap": [
             "Grit through it to avoid tapping"
           ]
-        }
+        },
+        "id": "e521d945"
       },
       {
-        "question": "What best escapes a partially applied toe hold once rotation has already begun?",
+        "question": "Toe hold, defending, rotation already started: what escapes it best?",
         "answer": "Rotating your hips in the same direction the opponent is twisting your foot provides the most immediate pressure relief because it collapses the rotational angle between your foot and your leg. This hip rotation buys critical time to strip the figure-four grip. Combine the hip rotation with two-on-one grip fighting targeting the cupping hand (the hand wrapped around your toes and ball of foot) specifically. Once you break that cupping grip, the figure-four loses its structural integrity and you can retract your foot. The combination of hip rotation plus targeted grip stripping is significantly more effective than either technique applied alone.",
         "safety_critical": false,
         "answer_line": "Rotate hips with twist, strip grip",
@@ -612,10 +615,11 @@
           "trap": [
             "Yank your foot straight out"
           ]
-        }
+        },
+        "id": "94df5ea5"
       },
       {
-        "question": "How can you use the opponent's toe hold attempt to advance your own leg entanglement position?",
+        "question": "Outside Ashi, they attack your toe: how do you advance your legs?",
         "answer": "When the opponent commits both hands to the toe hold, they remove their hands from defensive hip positioning and frame structures that were preventing your advancement. This creates a window to advance your leg entanglement from Outside Ashi to Inside Ashi-Garami or even toward Saddle. Thread your inside leg deeper into the inside space while their attention and grip resources are focused on your foot. The advancement often forces them to abandon the toe hold entirely to address the worsening entanglement threatening a higher-percentage heel hook. This counter-advancement is the highest-level defensive response because it transforms their offense into your positional improvement.",
         "safety_critical": false,
         "answer_line": "Thread leg deeper toward saddle",
@@ -627,10 +631,11 @@
           "trap": [
             "Switch to attacking their arms"
           ]
-        }
+        },
+        "id": "74069361"
       },
       {
-        "question": "Which structures does a toe hold endanger, and how should that shape your defensive urgency?",
+        "question": "Toe hold, defending: which joints are at risk?",
         "answer": "The toe hold threatens the lateral ankle ligaments (anterior talofibular, calcaneofibular) through direct rotational force, plus the metatarsal joints through compression and twist. Critically, rotational torque transmits through the tibial-fibular connection to the knee, threatening the MCL and meniscus. This multi-joint kinetic chain means that even if your ankle feels manageable, your knee may be approaching structural failure simultaneously. You cannot rely solely on ankle pain as your warning system. If you feel any rotational pressure that you cannot immediately relieve through hip rotation or grip fighting, treat it as an emergency requiring instant defensive response or immediate tap.",
         "safety_critical": true,
         "answer_line": "Ankle and knee both at risk",
@@ -642,10 +647,11 @@
           "trap": [
             "Ignore mild pressure, keep rolling"
           ]
-        }
+        },
+        "id": "f62333fb"
       },
       {
-        "question": "How does your toe hold defense change across initial grip, figure-four lock, and rotation?",
+        "question": "Toe hold defense: how does the effort change from grip to rotation?",
         "answer": "At the initial grip stage when the opponent cups your foot, defense is straightforward: retract your foot or strip their single-hand grip with minimal effort and no positional sacrifice. At the figure-four lock stage when both arms are connected but no rotation has begun, defense requires more committed two-on-one grip fighting targeting the cupping hand, combined with hip movement to prevent the opponent from settling into position. Once active rotation begins, defense becomes urgent and requires simultaneous hip rotation in the direction of the twist plus aggressive grip stripping. If you cannot relieve pressure within 2-3 seconds of active rotation, tap immediately. Each successive stage demands progressively more energy and urgency, making early recognition and prevention vastly superior to late-stage escape attempts.",
         "safety_critical": true,
         "answer_line": "Easier early, urgent once rotating",
@@ -657,10 +663,11 @@
           "trap": [
             "Relax after the figure-four locks"
           ]
-        }
+        },
+        "id": "9bfc2cab"
       },
       {
-        "question": "Training toe hold: you feel a sharp pop in your ankle. What is the correct response?",
+        "question": "Toe hold in training, sharp pop in your ankle: what do you do?",
         "answer": "Stop all movement immediately and tap emphatically with both verbal and physical signals. Do not attempt to work through any sharp pain or popping sensation. After tapping and being released, do not continue rolling in that session. Inform your training partner and coaching staff, apply ice immediately, and carefully assess the joint's range of motion without forcing it. Even if the pain subsides quickly, a pop may indicate ligament micro-tearing that worsens significantly with continued activity. Seek medical evaluation before returning to any training involving leg locks. In competition, the same principle applies—no match result justifies risking long-term joint damage from a partially torn ligament that could have healed with early intervention and rest.",
         "safety_critical": true,
         "answer_line": "Tap now, stop rolling, ice it",
@@ -672,7 +679,8 @@
           "trap": [
             "Keep going to salvage the win"
           ]
-        }
+        },
+        "id": "bb2961eb"
       }
     ],
     "training_progressions": [

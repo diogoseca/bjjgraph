@@ -56,7 +56,7 @@ description: "Crackhead Control to Mission Control (defender): Avoid extending a
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Crackhead to Mission (top): As the second leg lowers, how should your elbow recover?",
+      "name": "Crackhead to Mission, top: where does your elbow go as leg lowers?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Use the changing leg configuration to recover an inside elbow while the shoulder is still free to move."
@@ -64,7 +64,7 @@ description: "Crackhead Control to Mission Control (defender): Avoid extending a
     },
     {
       "@type": "Question",
-      "name": "Crackhead to Mission (top): Why can lowering one high leg leave posture restricted?",
+      "name": "Crackhead to Mission, top: what keeps you low after one leg drops?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Removal of the second leg does not remove the original Mission Control connection."
@@ -72,7 +72,7 @@ description: "Crackhead Control to Mission Control (defender): Avoid extending a
     },
     {
       "@type": "Question",
-      "name": "Crackhead to Mission (top): Which opening lets an early frame check the hip line as a leg lowers?",
+      "name": "Crackhead to Mission, top: where is the early frame as a leg lowers?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Use early inside space at the hip or thigh while preserving a balanced base."
@@ -80,7 +80,7 @@ description: "Crackhead Control to Mission Control (defender): Avoid extending a
     },
     {
       "@type": "Question",
-      "name": "Crackhead to Mission (top): What must release before you stand tall after the leg lowers?",
+      "name": "Crackhead to Mission, leg lowered: what releases before you stand?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Clear the retained high connection before lifting the head and chest through it."
@@ -88,7 +88,7 @@ description: "Crackhead Control to Mission Control (defender): Avoid extending a
     },
     {
       "@type": "Question",
-      "name": "Crackhead to Mission (top): What can forward pressure do while the first leg still traps your arm?",
+      "name": "Crackhead to Mission, arm still trapped: what does pushing forward do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Retained arm control must be addressed directly; stacking the partner is not evidence that the high connection has opened."

@@ -303,7 +303,7 @@
         "id": "f3dc1747"
       },
       {
-        "question": "They clasp their hands as you rotate belly-down — how do you beat that defense?",
+        "question": "Belly Down Armbar, they clasp hands as you rotate: how do you beat it?",
         "answer": "Complete the rotation to prone position even with their hands clasped, because the belly-down body weight creates far more grip-breaking force than the supine position. Once prone, wedge your forearm between their clasped hands and lever them apart, or attack the top hand by peeling individual fingers. The gravity-assisted pressure of the prone position makes hand clasping a temporary delay rather than a permanent defense.",
         "safety_critical": false,
         "answer_line": "Finish rotation, pry hands apart",
@@ -315,10 +315,11 @@
           "trap": [
             "Lift leg off their face"
           ]
-        }
+        },
+        "id": "ab37224b"
       },
       {
-        "question": "What grip configuration must you maintain throughout the rotational transition?",
+        "question": "Belly Down Armbar: which wrist grip do you keep during the rotation?",
         "answer": "Maintain a strong two-on-one wrist grip where both hands wrap around the opponent's wrist with thumbs overlapping on the inside. Forearms should squeeze together creating a vise around the wrist. This grip must never release during the rotation, as any momentary slack allows arm retraction. The monkey grip variation with interlocking fingers around the wrist provides the most secure hold during dynamic movement.",
         "safety_critical": false,
         "answer_line": "Two-on-one wrist grip, thumbs in",
@@ -330,10 +331,11 @@
           "trap": [
             "Loose grip, adjust as needed"
           ]
-        }
+        },
+        "id": "b63ac003"
       },
       {
-        "question": "At what point during the belly down armbar sequence does the defender pass the point of no escape?",
+        "question": "Belly Down Armbar, top: at what point can they no longer escape?",
         "answer": "The point of no escape occurs when the attacker completes the prone rotation with knees pinched and hips tight to the shoulder. Once the attacker's body weight is driving downward through the arm with knees clamped, the defender cannot generate sufficient force to retract the arm or rotate out. The transition window is the last reliable escape opportunity, which is why defenders must act before the rotation completes.",
         "safety_critical": false,
         "answer_line": "Knees pinched, hips to shoulder",
@@ -345,10 +347,11 @@
           "trap": [
             "Wait until prone, then escape"
           ]
-        }
+        },
+        "id": "a585dacd"
       },
       {
-        "question": "What is the most common finishing error that reduces belly down armbar effectiveness?",
+        "question": "Belly Down Armbar: what is the most common finishing error?",
         "answer": "The most common error is landing with hips too far from the opponent's shoulder after the rotation. This displaces the fulcrum point from the elbow joint and forces the attacker to rely on arm strength rather than body weight for the finish. The correction is to actively scoot hips toward the shoulder during and after the rotation, ensuring the elbow sits directly in the hip crease with zero gap.",
         "safety_critical": false,
         "answer_line": "Hips too far from their shoulder",
@@ -360,10 +363,11 @@
           "trap": [
             "Rolling belly-up to crank harder"
           ]
-        }
+        },
+        "id": "4fbe4ec5"
       },
       {
-        "question": "Your opponent starts bridging explosively during your belly-down rotation - how do you adjust?",
+        "question": "Belly Down Armbar, they bridge hard as you rotate: what do you do?",
         "answer": "Absorb the bridge momentum by following the opponent's hip movement rather than fighting against it. Tighten your wrist grip and use their upward energy to assist your rotation. As they bridge, their arm extends slightly which actually helps your finishing position. Once they return to the mat, immediately pinch knees and establish the prone control. Their bridge energy is wasted against the rotational transition.",
         "safety_critical": false,
         "answer_line": "Follow the bridge, keep grip tight",
@@ -375,10 +379,11 @@
           "trap": [
             "Release grip to reset position"
           ]
-        }
+        },
+        "id": "01d7cf92"
       },
       {
-        "question": "Why must extension be applied slower in the belly-down armbar than in the standard armbar?",
+        "question": "Belly Down Armbar: why must you apply extension slower than standard?",
         "answer": "The belly-down position creates dramatically greater mechanical advantage than the standard supine armbar because the attacker's entire body weight drives through the arm via gravity rather than just hip bridge force. This amplified leverage means the elbow reaches its structural limit much faster with less perceived effort from the attacker. Applying pressure quickly risks serious ligament damage or fracture before the defender can signal a tap.",
         "safety_critical": true,
         "answer_line": "Body weight multiplies the leverage",
@@ -390,10 +395,11 @@
           "trap": [
             "Crank fast before they defend"
           ]
-        }
+        },
+        "id": "b11a8165"
       },
       {
-        "question": "What is the proper release protocol after your opponent taps to the belly down armbar?",
+        "question": "Belly Down Armbar, they tap: in what order do you release?",
         "answer": "Release extension pressure immediately by lowering the wrist away from your chest, then release the knee squeeze around the arm, then disengage completely from the prone position. Do not wait for a second tap or verbal confirmation. Check your partner's elbow mobility and ask about any discomfort before continuing training. If there is any doubt about whether a tap occurred, release immediately since the position can be safely re-established.",
         "safety_critical": true,
         "answer_line": "Free the wrist, then the knees",
@@ -405,10 +411,11 @@
           "trap": [
             "Hold the lock for a second tap"
           ]
-        }
+        },
+        "id": "fdd4c4e7"
       },
       {
-        "question": "In competition, how do you set up the belly-down transition to maximize finishing probability?",
+        "question": "Belly Down Armbar, competition: how do you set up the transition?",
         "answer": "In competition, use the standard armbar finish as a genuine first attack rather than a feint. Apply real finishing pressure from supine to force the opponent into committed defensive reactions like hand clasping or stacking. When you feel their defense lock in, immediately transition to belly-down while their defensive structure is oriented against the wrong finishing vector. The two-phase attack is most effective when both threats are real.",
         "safety_critical": false,
         "answer_line": "Real attempt, then transition",
@@ -420,10 +427,11 @@
           "trap": [
             "Loosen knees while rotating"
           ]
-        }
+        },
+        "id": "92a9ab3d"
       },
       {
-        "question": "What tells you the elbow is near breaking during the belly-down armbar finish?",
+        "question": "Belly Down Armbar finish: what tells you the elbow is near breaking?",
         "answer": "Key indicators include the arm reaching full extension against resistance, visible straightening of the elbow joint, the defender's body tensing or arching involuntarily, any vocalization or facial expression of distress, and feeling the arm become rigid against your hip pressure. When you feel the arm lock out against your extension pressure with no remaining flexion, the joint is at its structural limit. Ease pressure slightly and wait for the tap rather than continuing to apply force past this point.",
         "safety_critical": true,
         "answer_line": "Arm locks out, no give left",
@@ -435,7 +443,8 @@
           "trap": [
             "Continue until you hear a pop"
           ]
-        }
+        },
+        "id": "7cc31841"
       }
     ],
     "clips": [

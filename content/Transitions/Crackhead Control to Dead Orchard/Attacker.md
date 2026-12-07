@@ -68,7 +68,7 @@ description: "From Crackhead Control, the bottom player uses the double-bagger s
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Crackhead Control to Dead Orchard: what does keep the first connection require?",
+      "name": "Crackhead Control to Dead Orchard: what first connection do you keep?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Begin as the bottom player with Crackhead's second leg reinforcing the first high-leg clinch."
@@ -76,7 +76,7 @@ description: "From Crackhead Control, the bottom player uses the double-bagger s
     },
     {
       "@type": "Question",
-      "name": "Crackhead Control to Dead Orchard: what does support the high legs require?",
+      "name": "Crackhead Control to Dead Orchard: how do you support the high legs?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Keep the knees supported by the hip angle; do not pull a foot against a fixed knee to make the transition."
@@ -84,7 +84,7 @@ description: "From Crackhead Control, the bottom player uses the double-bagger s
     },
     {
       "@type": "Question",
-      "name": "Crackhead Control to Dead Orchard: what does work the double bagger require?",
+      "name": "Crackhead Control to Dead Orchard: what does the double bagger hold?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Use the double-bagger sequence to organize both high-leg connections while keeping the opponent close."
@@ -92,7 +92,7 @@ description: "From Crackhead Control, the bottom player uses the double-bagger s
     },
     {
       "@type": "Question",
-      "name": "Crackhead Control to Dead Orchard: what does collect both arms require?",
+      "name": "Crackhead Control to Dead Orchard: what do you collect in the legs?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Bring both opposing arms into the high enclosure before closing the triangle."
@@ -100,7 +100,7 @@ description: "From Crackhead Control, the bottom player uses the double-bagger s
     },
     {
       "@type": "Question",
-      "name": "Crackhead Control to Dead Orchard: what does close the high triangle require?",
+      "name": "Crackhead Control to Dead Orchard: what closes the high triangle?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Form the high leg triangle around the shoulder line with both arms contained and no finishing pressure applied."
@@ -108,7 +108,7 @@ description: "From Crackhead Control, the bottom player uses the double-bagger s
     },
     {
       "@type": "Question",
-      "name": "Crackhead Control to Dead Orchard: what does confirm dead orchard require?",
+      "name": "Crackhead Control to Dead Orchard: what confirms Dead Orchard?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The success is Dead Orchard Control/Bottom. An armbar requires its own wrist and elbow control after this checkpoint."

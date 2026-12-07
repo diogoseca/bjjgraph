@@ -432,7 +432,7 @@
     ],
     "flashcards": [
       {
-        "question": "Passing knee shield, what is the earliest cue they are closing guard on you?",
+        "question": "Passing Knee Shield: what is the earliest cue they are closing guard?",
         "answer": "The earliest cue is a change in their knee shield pressure from offensive pushing with sweep threats to purely distance-creating pushing, combined with a diagonal hip escape motion away from you. When the bottom player shifts from threatening sweeps to creating maximum distance with their frame while their hips begin angling away, they are setting up the leg extraction. Recognizing this shift before the hip escape completes gives you the reaction time to shut down the attempt.",
         "answer_line": "Shield shifts to distance + hip out",
         "distractors": {
@@ -443,10 +443,11 @@
           "trap": [
             "Shield slackens, drive to pass"
           ]
-        }
+        },
+        "id": "3631d446"
       },
       {
-        "question": "How should you adjust your weight distribution to prevent the guard closure?",
+        "question": "Knee Shield, defending guard closure: how do you set your weight?",
         "answer": "Shift your weight low and forward into their knee shield area, driving your hips toward the mat and your shoulder into their upper chest or crossface position. Your weight should be concentrated through your chest and shoulder rather than distributed evenly on your knees, which creates the crushing forward pressure that eliminates the space they need for the hip escape and subsequent leg extraction sequence.",
         "answer_line": "Weight low and forward, chest down",
         "distractors": {
@@ -457,10 +458,11 @@
           "trap": [
             "Posture up tall onto your knees"
           ]
-        }
+        },
+        "id": "0de2bd2e"
       },
       {
-        "question": "You spot the leg extraction late and their leg is partly free: what is your best recovery?",
+        "question": "Knee Shield, their leg is partly free: what is your best recovery?",
         "answer": "Immediately control their extracting leg at the knee or ankle, preventing them from swinging it fully around your back to lock ankles. Step your far leg back and angle your body to create a passing angle rather than allowing guard closure. If you can trap their partially freed leg between your arm and body before they complete the wrap, you establish an open guard passing position rather than being pulled into closed guard.",
         "answer_line": "Trap the leg, angle off to pass",
         "distractors": {
@@ -471,10 +473,11 @@
           "trap": [
             "Let the leg swing to lock ankles"
           ]
-        }
+        },
+        "id": "b1828d8e"
       },
       {
-        "question": "They close full guard on you from knee shield: what immediate actions limit the damage?",
+        "question": "Knee Shield, they close guard: what do you do first?",
         "answer": "Immediately establish strong posture by sitting upright with your spine straight and head positioned directly over your hips. Place both hands on their hips to create distance and prevent them from breaking your posture for attacks. Begin the standard closed guard top survival sequence: posture first, then grip fight, then guard opening. The faster you establish posture after guard closure, the fewer offensive options they can develop against you.",
         "answer_line": "Posture up, hands on their hips",
         "distractors": {
@@ -485,7 +488,8 @@
           "trap": [
             "Lean chest forward to flatten them"
           ]
-        }
+        },
+        "id": "b94829ef"
       }
     ],
     "training_progressions": [

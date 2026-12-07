@@ -249,7 +249,7 @@
     ],
     "flashcards": [
       {
-        "question": "When are you most vulnerable moving from mount to knee on belly, and how do you reduce the risk?",
+        "question": "Mount to Knee on Belly: how do you lift your knee to reduce risk?",
         "answer": "The most vulnerable moment occurs when you lift your transitioning knee off the mat, as your base is reduced to a single posted foot and your grip pressure. During this phase, the bottom player can exploit the reduced hip control to hip escape, catch your leg for half guard recovery, or bridge to create separation. Minimize this vulnerability by maintaining strong forward pressure through loaded grips, timing the lift when the opponent's hands are committed elsewhere, and executing the movement with committed speed rather than tentative incremental adjustments.",
         "answer_line": "Load grips, lift knee decisively",
         "distractors": {
@@ -260,10 +260,11 @@
           "trap": [
             "Release grips to lift faster"
           ]
-        }
+        },
+        "id": "2441c2e1"
       },
       {
-        "question": "When should you take knee on belly instead of continuing to attack from mount?",
+        "question": "Mount top: when do you take knee on belly instead of attacking?",
         "answer": "Transition to KOB when the mounted opponent has established effective defensive frames that neutralize your submission entries, when you need to change offensive angles to bypass their defensive patterns, or when your mount attacks have stalled and the opponent is defending without significant energy expenditure. KOB creates entirely different defensive requirements and forces them to adapt to concentrated diaphragm pressure and enhanced mobility threats, breaking the defensive rhythm they established against mount.",
         "answer_line": "When mount attacks stall out",
         "distractors": {
@@ -274,10 +275,11 @@
           "trap": [
             "Abandon mount for a quick pass"
           ]
-        }
+        },
+        "id": "0e53d0c0"
       },
       {
-        "question": "What grip configuration provides the most control during the transition?",
+        "question": "Mount to Knee on Belly: which grips give the most control?",
         "answer": "The most effective configuration combines a near-side collar grip with a far-side belt or pants grip. The collar grip controls the opponent's upper body rotation and prevents them from sitting up or turning away during the weight shift. The far-side hip control prevents the shrimping motion that enables guard recovery. Both grips must remain loaded with forward pressure throughout the entire transition to compensate for the momentary reduction in hip-to-hip control as the knee lifts.",
         "answer_line": "Near collar, far belt or pants",
         "distractors": {
@@ -288,10 +290,11 @@
           "trap": [
             "Release grips during the shift"
           ]
-        }
+        },
+        "id": "06db5970"
       },
       {
-        "question": "Your mounted opponent frames hard on your hips: how does that affect your knee on belly entry?",
+        "question": "Mount, they frame hard on your hips: how does it affect KOB entry?",
         "answer": "Strong hip frames actually create an opportunity for the KOB transition because the opponent's hands are committed to managing distance rather than available for catching your leg or recovering guard. Their frames are designed to resist mount pressure but become less effective against the lateral weight shift of a KOB entry. Time your transition when their frames are fully committed to resisting your forward pressure, as they cannot simultaneously push your hips and intercept your transitioning knee.",
         "answer_line": "Frames commit hands, aids transition",
         "distractors": {
@@ -302,10 +305,11 @@
           "trap": [
             "Push through frames with arms"
           ]
-        }
+        },
+        "id": "8bcf2309"
       },
       {
-        "question": "How should you position your base foot before initiating the transition?",
+        "question": "Mount to Knee on Belly: where do you post your base foot first?",
         "answer": "The base foot must be posted wide to the mat on the side opposite your transitioning knee, with toes gripping the mat surface and the knee slightly bent for dynamic mobility. Plant it far enough from the opponent that it provides a stable triangular base but close enough to maintain forward pressure through your upper body grips. The foot should be angled slightly outward to maximize lateral stability, positioned outside the opponent's shoulder line to prevent sweeps or hooks during the transition phase.",
         "answer_line": "Post wide, toes gripping mat",
         "distractors": {
@@ -316,10 +320,11 @@
           "trap": [
             "Keep both knees on the mat"
           ]
-        }
+        },
+        "id": "560a8078"
       },
       {
-        "question": "What is the optimal knee placement upon arriving in KOB and why does it matter?",
+        "question": "Mount to Knee on Belly: where does your knee land on them?",
         "answer": "The knee should land directly on the solar plexus or lower diaphragm, with the shin perpendicular to the opponent's centerline. This placement creates maximum respiratory disruption by compressing the diaphragm against the spine, forcing urgent defensive reactions that open submission opportunities. Placing the knee too high on the chest allows the opponent to breathe freely and frame effectively, while placing it too low on the abdomen reduces the pressure sensation and gives them more time to mount organized defensive responses.",
         "answer_line": "Knee on solar plexus/diaphragm",
         "distractors": {
@@ -330,10 +335,11 @@
           "trap": [
             "Knee on the far shoulder"
           ]
-        }
+        },
+        "id": "278f7154"
       },
       {
-        "question": "Your opponent bridges explosively as you begin lifting your knee to transition - how do you respond?",
+        "question": "Mount to KOB, they bridge as your knee lifts: what do you do?",
         "answer": "If the opponent bridges before your knee is fully off the mat, abort the transition and re-settle into mount, using the bridging momentum to slide higher toward high mount. If your knee is already in transition, accelerate the movement by posting your base foot firmly and driving the knee through to KOB position, using your grip pressure to pin their shoulders despite the bridge. The bridge is most dangerous when you are between positions, so commit decisively to either staying in mount or completing the KOB transition rather than lingering in the vulnerable intermediate phase.",
         "answer_line": "Commit fully, don't linger between",
         "distractors": {
@@ -344,10 +350,11 @@
           "trap": [
             "Post both hands to catch fall"
           ]
-        }
+        },
+        "id": "a272a61d"
       },
       {
-        "question": "How does the Mount to KOB transition integrate with your overall top pressure cycling game?",
+        "question": "Mount to Knee on Belly: how does it fit your top pressure game?",
         "answer": "The transition creates a dynamic positional cycling system where you flow between mount, KOB, and side control based on the opponent's defensive reactions. Each position requires different defensive responses from the bottom player, preventing them from developing effective escape patterns against any single position. When mount attacks stall, transition to KOB for new angles. When KOB escapes develop, drop to side control or advance back to mount. This cycling compounds fatigue and frustration, degrading the quality of their escape attempts over time until submission openings emerge.",
         "answer_line": "Cycle mount, KOB, side control",
         "distractors": {
@@ -358,10 +365,11 @@
           "trap": [
             "Abandon top for back takes only"
           ]
-        }
+        },
+        "id": "c68cc5af"
       },
       {
-        "question": "Which direction should your grips drive during the weight shift from mount to knee on belly?",
+        "question": "Mount to Knee on Belly: which direction do your grips drive?",
         "answer": "The primary force direction should be forward and downward, driving through your collar and belt grips to pin the opponent's shoulders and hips to the mat. This forward pressure serves two purposes: it prevents the hip escape that exploits reduced hip-to-hip control during the knee lift, and it loads your weight onto your grip contact points rather than your transitioning knee. The forward vector should increase as your knee lifts, creating a compensating pressure mechanism that fills the control gap left by removing one ground contact point from the straddling mount position.",
         "answer_line": "Forward and downward through grips",
         "distractors": {
@@ -372,10 +380,11 @@
           "trap": [
             "Pull opponent's arms upward"
           ]
-        }
+        },
+        "id": "5418b24d"
       },
       {
-        "question": "They catch your transitioning leg and recover half guard before KOB — your options?",
+        "question": "Mount to KOB, caught into half guard: what are your options?",
         "answer": "If the leg is caught before KOB is established, you have three primary responses. First, use your free leg to pummel inside their legs and extract the caught leg back to mount position. Second, drive through the catch using a knee slice motion to complete the pass to side control rather than KOB. Third, use the half guard top position as a platform for submission attacks like the kimura or darce choke that punish their commitment to the leg catch. The worst response is to remain static in the half guard position without immediately pursuing one of these options, as this allows them to consolidate their defensive structure.",
         "answer_line": "Pummel free leg, extract to mount",
         "distractors": {
@@ -386,7 +395,8 @@
           "trap": [
             "Stay static, reset grips first"
           ]
-        }
+        },
+        "id": "4f74b4d2"
       }
     ],
     "safety_considerations": "The Mount to Knee on Belly transition carries moderate injury risk primarily from knee placement. Avoid dropping bodyweight suddenly onto the training partner's sternum, floating ribs, or xiphoid process, which can cause bruising, rib contusion, or cartilage damage. During drilling, place the knee with controlled pressure and gradually increase weight. Allow training partners to tap or verbally signal if diaphragm pressure becomes overwhelming. Be particularly careful with smaller training partners where the weight differential amplifies the concentrated pressure through the knee contact point.",
@@ -475,7 +485,7 @@
     ],
     "flashcards": [
       {
-        "question": "What are the earliest cues that the top player is setting up knee on belly from mount?",
+        "question": "Mount bottom: what early cues show they are going to knee on belly?",
         "answer": "The earliest cues include the top player shifting to an asymmetric base by posting one foot out wide, adjusting grips to collar and belt simultaneously, leaning weight forward through their hands and chest, and opening their knees from the tight mount position. Any combination of these asymmetric base adjustments signals an imminent KOB transition. Recognizing these cues early gives you the maximum defensive window to initiate frames or hip escapes before the transition completes.",
         "answer_line": "Wide foot post, forward lean, grips",
         "distractors": {
@@ -486,10 +496,11 @@
           "trap": [
             "Sudden collar choke attempt"
           ]
-        }
+        },
+        "id": "586a2920"
       },
       {
-        "question": "Why is catching the transitioning leg for half guard recovery considered the best defensive outcome?",
+        "question": "Mount bottom, catching their transitioning leg: what position results?",
         "answer": "Catching the transitioning leg forces the top player from mount, which is worth four points and offers devastating submission chains, down to half guard top where they must re-pass your guard with no additional points scored. This represents a massive positional regression for the attacker. From half guard bottom, you have established offensive systems including underhook sweeps, deep half entries, and back take sequences that are completely unavailable from under mount. The positional trade fundamentally changes the exchange in your favor.",
         "answer_line": "Regresses mount to half guard",
         "distractors": {
@@ -500,10 +511,11 @@
           "trap": [
             "Exposes back to the top player"
           ]
-        }
+        },
+        "id": "69f5571b"
       },
       {
-        "question": "From mount bottom, they post a foot wide and lean forward — your immediate response?",
+        "question": "Mount bottom, they post a foot wide and lean forward: what first?",
         "answer": "Your immediate response should be to frame on their far hip with your near hand and begin shrimping your hips away from the side where they posted their foot. This hip escape creates the angle needed to either prevent the knee landing on your solar plexus or to insert your legs between theirs to catch the transitioning leg. The critical error is waiting until the knee is already on your torso, as the concentrated pressure makes all subsequent defensive actions significantly harder. React to the base change, not the knee placement.",
         "answer_line": "Frame far hip, shrimp away",
         "distractors": {
@@ -514,10 +526,11 @@
           "trap": [
             "Push knee away with straight arms"
           ]
-        }
+        },
+        "id": "95af4841"
       },
       {
-        "question": "What is the danger of pushing the top player's knee with extended arms during this transition?",
+        "question": "Mount to KOB, bottom: what does pushing their knee straight-armed do?",
         "answer": "Extended arms become immediately vulnerable to armbar and kimura attacks, particularly from the resulting KOB position where the top player has enhanced mobility to capitalize on arm isolation. Pushing with straight arms also fails to create the lateral hip movement needed for actual escape, as you are fighting their weight vertically rather than escaping horizontally. Instead, use structural frames with elbows tight to your body, directing force into their hip, and combine framing with hip escape mechanics that create real positional change.",
         "answer_line": "Exposes arm to armbar/kimura",
         "distractors": {
@@ -528,10 +541,11 @@
           "trap": [
             "Guarantees an easy sweep"
           ]
-        }
+        },
+        "id": "cb9a2363"
       },
       {
-        "question": "Your frame fails and their knee lands on your torso — how do you chain your escape actions?",
+        "question": "Knee on belly, your frame failed: what escape sequence do you chain?",
         "answer": "If the initial frame fails and the knee lands on your torso, immediately shift from prevention to escape mode. First, turn to your side facing away from the knee pressure to reduce the surface area and create hip escape angles. Second, frame on their posted knee and far hip to prevent full weight settlement. Third, execute a hip escape away from the knee while inserting a knee shield or butterfly hook to begin guard recovery. Do not pause between these actions, as each creates incremental space that makes the next step possible, and stopping allows the top player to consolidate full KOB control.",
         "answer_line": "Turn, frame, shrimp, insert hook",
         "distractors": {
@@ -542,7 +556,8 @@
           "trap": [
             "Pause between each defensive step"
           ]
-        }
+        },
+        "id": "c1d917ea"
       }
     ],
     "training_progressions": [

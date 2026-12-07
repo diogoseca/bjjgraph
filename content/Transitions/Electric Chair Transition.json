@@ -226,7 +226,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the primary mechanical driver of the Electric Chair Transition?",
+        "question": "Electric Chair Transition: what mainly drives the elevation?",
         "answer": "Hip extension is the primary mechanical driver. While the underhook and ankle grip maintain control, powerful hip extension creates the elevation force that moves opponent's trapped leg into the Electric Chair position. Using arm strength instead of hip extension leads to rapid fatigue and weak positional pressure that opponents can easily resist.",
         "answer_line": "Hip extension power",
         "distractors": {
@@ -237,10 +237,11 @@
           "trap": [
             "Yank leg with arm strength"
           ]
-        }
+        },
+        "id": "846375d7"
       },
       {
-        "question": "Why must you maintain lockdown tension when reaching for the ankle grip?",
+        "question": "Electric Chair: what does lockdown tension do as you grab the ankle?",
         "answer": "Releasing lockdown tension during the grip change allows the opponent to extract their trapped leg and pass to side control. The lockdown is the foundational control that enables all Electric Chair mechanics. Without constant lockdown pressure, there is no anchor point to generate leverage and no mechanism to prevent immediate escape.",
         "answer_line": "Anchors leverage, blocks escape",
         "distractors": {
@@ -251,10 +252,11 @@
           "trap": [
             "Release it to speed up grip"
           ]
-        }
+        },
+        "id": "590c19e8"
       },
       {
-        "question": "They post their far hand as you start elevating for the Electric Chair — two best options?",
+        "question": "Electric Chair, they post their far hand: what are your two options?",
         "answer": "Option one: Use your free hand to control their posting arm by grabbing their wrist and pulling it across their body, eliminating their base. Option two: Redirect to Old School sweep since their posting commits their weight, making them vulnerable to the backward roll. Choose based on which grip is more accessible and their weight distribution.",
         "answer_line": "Strip post or hit Old School",
         "distractors": {
@@ -265,7 +267,8 @@
           "trap": [
             "Release lockdown to chase post"
           ]
-        }
+        },
+        "id": "9b39f0c4"
       },
       {
         "question": "What body angle should you achieve during the transition and why?",
@@ -282,7 +285,7 @@
         }
       },
       {
-        "question": "They windshield wiper the trapped leg to escape — which transition does that open?",
+        "question": "Electric Chair, they windshield wiper the leg: what transition opens?",
         "answer": "The windshield wiper motion exposes the crab ride position and creates an immediate Truck entry opportunity. Rather than fighting to maintain the Electric Chair path against their rotation, follow their movement and transition to Truck. Their defensive rotation actually facilitates your entry to an equally dangerous attacking position.",
         "answer_line": "Follow rotation into Truck",
         "distractors": {
@@ -293,10 +296,11 @@
           "trap": [
             "Release everything and reset"
           ]
-        }
+        },
+        "id": "600fe76d"
       },
       {
-        "question": "What determines the correct timing to initiate the Electric Chair Transition?",
+        "question": "Electric Chair Transition: when is the best time to start it?",
         "answer": "Initiate when the opponent's weight is committed forward, making them light enough to elevate with the lockdown. Other prime windows are when they are distracted defending your underhook or upper-body attacks, or immediately after you break their posture. Attempting against a well-postured opponent with good base typically fails. The transition works best when the opponent is already reacting to your lockdown pressure rather than establishing defensive position.",
         "distractors": {
           "plausible": [
@@ -307,7 +311,8 @@
             "Attempt against strong posture"
           ]
         },
-        "answer_line": "Weight committed forward"
+        "answer_line": "Weight committed forward",
+        "id": "b446918b"
       },
       {
         "question": "How deep must the underhook be before initiating hip elevation?",
@@ -324,7 +329,7 @@
         }
       },
       {
-        "question": "They drive weight forward hard as you set the underhook — how do you adapt?",
+        "question": "Electric Chair, they drive weight forward as you underhook: what now?",
         "answer": "Use their forward momentum to accelerate the transition by immediately extending your hips as they drive forward. Their weight commitment actually helps elevate their trapped leg. Alternatively, if they drive extremely hard, redirect to the whip-up variation combining their forward momentum with your extension, or dive underneath for Deep Half Guard entry.",
         "answer_line": "Use momentum to accelerate",
         "distractors": {
@@ -335,10 +340,11 @@
           "trap": [
             "Fight their forward pressure"
           ]
-        }
+        },
+        "id": "c0751ca7"
       },
       {
-        "question": "What three control points must work in coordination during the transition?",
+        "question": "Electric Chair Transition: which three control points work together?",
         "answer": "The three coordinated control points are lockdown tension, a deep underhook, and an ankle grip on the near leg. Lockdown tension controls the trapped leg and creates the lever, the deep underhook stretches the upper body and prevents posture recovery, and the ankle grip pulls the near leg toward your hip creating the split. All three must work in coordination — losing any single control point compromises the entire transition and enables escape.",
         "distractors": {
           "plausible": [
@@ -349,10 +355,11 @@
             "Two grips suffice, skip one"
           ]
         },
-        "answer_line": "Lockdown, underhook, ankle grip"
+        "answer_line": "Lockdown, underhook, ankle grip",
+        "id": "8ba0ccb9"
       },
       {
-        "question": "How does the Electric Chair Transition create a dilemma for the defending player?",
+        "question": "Electric Chair Transition: what happens when they defend it?",
         "answer": "The transition forces a choice: defending the elevation by posting exposes them to the Old School sweep, while allowing the transition subjects them to Electric Chair submission threat. If they focus on extracting their leg, they expose the Truck entry. This multi-threat nature means any defensive choice opens a different offensive opportunity, making the transition difficult to stop completely.",
         "answer_line": "Every defense opens new attack",
         "distractors": {
@@ -363,7 +370,8 @@
           "trap": [
             "Extracting the leg is safe"
           ]
-        }
+        },
+        "id": "fd38bcfc"
       }
     ],
     "safety_considerations": "The Electric Chair Transition involves significant pressure on the opponent's knee, hip, and groin area. Apply the splitting pressure progressively over several seconds rather than explosively to allow partners time to tap if necessary. Partners with limited hip flexibility or existing knee/groin injuries should communicate limitations before drilling. The transition itself is relatively safe, but the resulting Electric Chair position carries submission risk requiring careful pressure application. Tap early when caught in training - the compression nature of the Electric Chair can cause injury before pain fully registers.",

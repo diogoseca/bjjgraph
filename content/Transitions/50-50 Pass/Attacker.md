@@ -74,7 +74,7 @@ description: "How to execute 50-50 Pass in BJJ. Attacking perspective with setup
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the absolute first priority when attempting to pass from 50-50 Guard?",
+      "name": "50-50 Guard, top: what is your first priority when passing?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Protecting your heel from inside heel hook attacks. You must control opponent's grip hand or hide your heel by keeping your knee line tight before attempting any passing movements. Heel safety always comes before offensive action in leg entanglements."
@@ -82,7 +82,7 @@ description: "How to execute 50-50 Pass in BJJ. Attacking perspective with setup
     },
     {
       "@type": "Question",
-      "name": "Why must you create space at the hip connection before extracting your bottom leg?",
+      "name": "50-50 Pass: why create space at the hip before extracting your leg?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The hip connection is where the entanglement is tightest. Without creating space first, your leg cannot physically move free from the entanglement. Attempting to extract without space wastes energy and keeps you trapped. The space allows your knee to move in a circular path out of the entanglement."
@@ -98,7 +98,7 @@ description: "How to execute 50-50 Pass in BJJ. Attacking perspective with setup
     },
     {
       "@type": "Question",
-      "name": "How do you maintain passing pressure while extracting your legs from the entanglement?",
+      "name": "50-50 Pass: how do you keep pressure while pulling your legs out?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "By keeping heavy shoulder pressure on opponent's chest with a strong crossface throughout the entire sequence. Your upper body remains in constant contact and creates downward pressure while your lower body extracts. This prevents opponent from sitting up or creating angles to defend."
@@ -106,7 +106,7 @@ description: "How to execute 50-50 Pass in BJJ. Attacking perspective with setup
     },
     {
       "@type": "Question",
-      "name": "They get a strong two-handed heel grip during your 50-50 pass—what do you do immediately?",
+      "name": "50-50 Pass, they get a two-handed heel grip: what do you do first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately abandon the pass and address the heel hook threat. Use both hands to break their grip on your heel, starting with the hand cupping your heel. Only after successfully breaking their grips should you resume the passing sequence. Forcing the pass with a heel hook grip secured will result in submission or serious injury."
@@ -114,7 +114,7 @@ description: "How to execute 50-50 Pass in BJJ. Attacking perspective with setup
     },
     {
       "@type": "Question",
-      "name": "Which way do you rotate your knee when they threaten an inside heel hook during extraction?",
+      "name": "50-50 Pass, inside heel hook threat: which way do you turn your knee?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Rotate your knee inward toward your opposite hip. This takes tension off the heel hook mechanism by aligning your knee and heel, reducing the rotational torque that causes injury. The inward knee rotation is the primary defensive mechanism against inside heel hooks throughout the passing sequence."

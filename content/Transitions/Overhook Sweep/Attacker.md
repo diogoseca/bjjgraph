@@ -76,7 +76,7 @@ description: "How to execute the Overhook Sweep from closed guard in BJJ. Step-b
     },
     {
       "@type": "Question",
-      "name": "They post their right hand on the mat inside your closed guard: how do you capitalize?",
+      "name": "Closed Guard, they post their right hand: what do you do next?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The posted right hand creates an immediate overhook opportunity. Thread your left arm over their right tricep and lock it tight against your body. Simultaneously, secure collar or head control with your right hand to prevent posture recovery. Their posted arm is now trapped and their base is compromised on that side. Shift your hips to create the angle, then execute the sweep toward the trapped arm side where their base is weakest."
@@ -108,7 +108,7 @@ description: "How to execute the Overhook Sweep from closed guard in BJJ. Step-b
     },
     {
       "@type": "Question",
-      "name": "What is the primary function of the outside leg during the overhook sweep execution?",
+      "name": "Overhook Sweep: what does your outside leg do during the sweep?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The outside leg hooks over the opponent's back and acts as the primary lever to elevate their hips while simultaneously off-balancing them toward the trapped arm side. This leg generates the actual sweeping power in combination with the inside foot pushing off the mat. Without this leg leverage, the sweep becomes purely arm-strength dependent, which is insufficient to roll a resisting opponent. The scissoring action between outside leg pulling and inside foot pushing creates the rotational force."

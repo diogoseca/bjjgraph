@@ -88,7 +88,7 @@ description: "Learn the Open Guard to De La Riva transition as the bottom player
     },
     {
       "@type": "Question",
-      "name": "Why must the ankle grip be established before committing to the hook thread?",
+      "name": "De La Riva entry: why must the ankle grip come before the hook thread?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The ankle grip serves as the anchor that prevents the opponent from simply stepping their lead leg backward when they feel the hook beginning to thread. Without this grip, the hook has no holding mechanism during the threading phase, and the opponent can deny the entry with minimal effort by retracting their leg out of range."
@@ -96,7 +96,7 @@ description: "Learn the Open Guard to De La Riva transition as the bottom player
     },
     {
       "@type": "Question",
-      "name": "What role does the non-hooking leg play during the Open Guard to DLR transition?",
+      "name": "Open Guard to De La Riva: what does your non-hooking leg do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The non-hooking leg serves as the primary distance management tool during the transition. Placed on the opponent's far hip, bicep, or knee, it prevents them from driving forward with smash pressure that would flatten your hips and collapse the guard structure before the DLR can be fully established."
@@ -104,7 +104,7 @@ description: "Learn the Open Guard to De La Riva transition as the bottom player
     },
     {
       "@type": "Question",
-      "name": "Your opponent backsteps to clear the DLR hook during your entry attempt - how do you respond?",
+      "name": "De La Riva entry, they backstep to clear your hook: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Follow their retreating leg with your hook while maintaining the ankle grip to keep the connection alive. If they complete the backstep past your leg line, immediately transition to Reverse De La Riva guard by inverting your hook to the inside of their leg. The key is maintaining at least one control point during the transition rather than allowing a complete reset to neutral."
@@ -112,7 +112,7 @@ description: "Learn the Open Guard to De La Riva transition as the bottom player
     },
     {
       "@type": "Question",
-      "name": "What grip combination creates the strongest initial DLR control after the hook is established?",
+      "name": "De La Riva, hook in: which grips give the strongest early control?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The strongest initial control combines the same-side ankle or pant grip with a cross grip on the opponent's far sleeve or collar. This diagonal control system creates opposing forces that break the opponent's posture and prevent them from squaring up. The ankle grip anchors the hook while the cross grip disrupts their upper body alignment."
@@ -120,7 +120,7 @@ description: "Learn the Open Guard to De La Riva transition as the bottom player
     },
     {
       "@type": "Question",
-      "name": "Your DLR ankle grip is stripped with the hook half-threaded: what is your immediate response?",
+      "name": "De La Riva, ankle grip stripped, hook half-in: what do you do first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately retract the hook and reset to open guard rather than trying to maintain a compromised position. A hook without the anchoring ankle grip provides no meaningful control and leaves your leg extended and vulnerable to pinning and passing. Re-establish the ankle grip from open guard and reattempt the entry with proper sequencing."

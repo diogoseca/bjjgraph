@@ -74,7 +74,7 @@ description: "Complete guide to executing the Combat Base to Headquarters transi
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the optimal timing window for initiating the Combat Base to Headquarters transition?",
+      "name": "Combat Base to Headquarters: when is the best time to start the entry?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The optimal timing window occurs immediately after breaking the opponent's controlling grips, during their grip reset phase when their legs momentarily stop active guard retention. Secondary windows include when the opponent commits to a single-leg frame (foot on hip) that you can redirect, or when they briefly flatten their hips to rest. The key is recognizing moments of defensive passivity rather than forcing through active resistance."
@@ -82,7 +82,7 @@ description: "Complete guide to executing the Combat Base to Headquarters transi
     },
     {
       "@type": "Question",
-      "name": "What grip and base conditions must be established before committing to the knee drive?",
+      "name": "Headquarters: what must you have before committing to the knee drive?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "You need a reliable controlling grip on the target leg at knee level or below—pants grip at the knee is ideal in gi. The opponent's guard must be open without closed guard or deep hook entanglements on your posted leg. Your combat base must be stable with upright posture, and any active frames or hooks in the path of your advancing knee must be cleared. Advancing without these conditions dramatically increases the chance of being swept or having the entry blocked."
@@ -90,7 +90,7 @@ description: "Complete guide to executing the Combat Base to Headquarters transi
     },
     {
       "@type": "Question",
-      "name": "What role does hip engagement play versus upper body lean in the knee drive phase?",
+      "name": "Headquarters knee drive: what drives the knee forward?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Hip engagement is the primary driver of the knee advancement—the hips shift forward and slightly downward to propel the knee into the pinning position while the spine remains vertical. Upper body lean is the most common error and creates vulnerability to triangles, armbars, and forward sweeps by shifting the center of gravity over the opponent's guard. The distinction is critical: proper hip-driven advancement maintains base integrity, while upper-body-driven advancement compromises it entirely."
@@ -106,7 +106,7 @@ description: "Complete guide to executing the Combat Base to Headquarters transi
     },
     {
       "@type": "Question",
-      "name": "Passing to headquarters, they insert a butterfly hook under your thigh: how do you adjust?",
+      "name": "Headquarters pass, butterfly hook under your thigh: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Stop the forward advance immediately and address the hook before it generates elevation. Post your free hand on the mat for emergency base stability. Drive the hooked leg's knee downward toward the mat to strip the butterfly hook using your hip weight rather than muscular force. Once the hook is stripped, quickly re-establish your controlling grip on the opponent's leg and resume the knee drive before they can reinsert the hook. If the hook is too deep, reset to full combat base and clear it from a stable position."
@@ -114,7 +114,7 @@ description: "Complete guide to executing the Combat Base to Headquarters transi
     },
     {
       "@type": "Question",
-      "name": "Why must the posting leg be established wide and perpendicular immediately after the leg pin?",
+      "name": "Headquarters: why post your leg wide and across right after the pin?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The wide perpendicular post creates a triangulated base structure that provides multi-directional stability during the most vulnerable phase of the transition—the settling period when you are adjusting grips and establishing upper body control. Without this immediate post, the narrow base makes you susceptible to lateral sweeps and forward-backward off-balancing during a moment when your weight distribution is actively shifting. The perpendicular angle specifically defends against the most common sweep directions from bottom guard."

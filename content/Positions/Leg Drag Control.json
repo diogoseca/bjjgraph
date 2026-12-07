@@ -88,7 +88,7 @@
     ],
     "flashcards": [
       {
-        "question": "They bridge hard while you hold leg drag control — what adjustment do you make?",
+        "question": "Leg Drag Control, top, they bridge hard: what adjustment do you make?",
         "answer": "When the opponent bridges, drive your chest pressure lower into their hip while posting your free hand wide on the mat for base. The bridge creates momentary space, so immediately follow their movement and use it to advance to mount or slide to side control. Do not fight the bridge statically—flow with it and use the momentum to consolidate.",
         "answer_line": "Flow with bridge, advance up",
         "distractors": {
@@ -99,10 +99,11 @@
           "trap": [
             "Stand up, risk being swept"
           ]
-        }
+        },
+        "id": "aa1f8fab"
       },
       {
-        "question": "What are the essential grips for maintaining leg drag control from top position?",
+        "question": "Leg Drag Control, top: which grips keep the position?",
         "answer": "The primary grip is on the opponent's dragged leg, controlling the hip, pants, or belt to maintain the crossed-leg configuration. The secondary grip controls the far shoulder, establishes a crossface, or controls the head to prevent rotation. In no-gi, you use underhooks and overhooks on the leg combined with shoulder or head pressure. Both grips work together as a system—losing either compromises the position.",
         "answer_line": "Leg grip + shoulder/head control",
         "distractors": {
@@ -113,10 +114,11 @@
           "trap": [
             "Underhook both, release the leg"
           ]
-        }
+        },
+        "id": "ef92c1b9"
       },
       {
-        "question": "How do you shut down the opponent's primary escape when they try to hip escape and recover guard?",
+        "question": "Leg Drag Control, top: how do you shut down their hip escape?",
         "answer": "When the opponent hip escapes, immediately drive your hips forward and increase shoulder or head pressure to close the space they create. Follow their hip movement with your body, maintaining the crossed-leg configuration. If they create significant space, transition to knee on belly or switch your angle to re-establish control before they can insert a knee shield or hook.",
         "distractors": {
           "plausible": [
@@ -127,10 +129,11 @@
             "Ease up, let them reset guard"
           ]
         },
-        "answer_line": "Drive hips forward, add pressure"
+        "answer_line": "Drive hips forward, add pressure",
+        "id": "63c29e49"
       },
       {
-        "question": "What are your grip priorities when you feel your opponent starting to create space?",
+        "question": "Leg Drag, top: which grip do you prioritize when they create space?",
         "answer": "When space is created, prioritize the shoulder or head control over the leg control. The upper body control prevents them from facing you and re-guarding, while the leg will naturally stay trapped if you maintain hip pressure. If you must choose, release the leg grip temporarily to establish stronger upper body control, then immediately re-secure the leg once they're stabilized.",
         "answer_line": "Prioritize shoulder/head grip",
         "distractors": {
@@ -141,10 +144,11 @@
           "trap": [
             "Release both grips, re-shoot"
           ]
-        }
+        },
+        "id": "3fb80c4b"
       },
       {
-        "question": "How should you apply pressure in leg drag control without exhausting yourself?",
+        "question": "Leg Drag Control, top: what kind of pressure saves your energy?",
         "answer": "Use skeletal alignment rather than muscular effort. Keep your chest bone-on-bone with their hip, letting gravity do the work. Your elbows should stay tight to your body, not flared. Drive pressure at 45-degree angles rather than straight down—this is more efficient and harder to escape. Stay on the balls of your feet ready to transition rather than sitting heavy, which wastes energy and slows your reactions.",
         "answer_line": "Skeletal pressure at 45 degrees",
         "distractors": {
@@ -155,10 +159,11 @@
           "trap": [
             "Sit heavy, flare your elbows"
           ]
-        }
+        },
+        "id": "7098fef8"
       },
       {
-        "question": "Your opponent turns away from you while in leg drag control—how do you anticipate and respond?",
+        "question": "Leg Drag Control, top, they turn away: how do you respond?",
         "answer": "The moment you feel them start to turn away, immediately release your shoulder control and reach over their back for the far hip or seatbelt control. Your leg control arm slides under their armpit or around their waist. Insert your bottom hook first as they expose their back, then secure the seatbelt grip before inserting the second hook. Turning away is what you want them to do—follow immediately and the back take is high-percentage.",
         "answer_line": "Follow the turn, seatbelt+hook",
         "distractors": {
@@ -169,10 +174,11 @@
           "trap": [
             "Dive for hooks, skip seatbelt"
           ]
-        }
+        },
+        "id": "704af9da"
       },
       {
-        "question": "How do you manage energy when your opponent is actively defending in leg drag control?",
+        "question": "Leg Drag Control, top, they defend: how do you save energy?",
         "answer": "The key is making your opponent work harder than you. Constantly threaten advancement—back take, mount, or side control—forcing them to react. Each time they defend one attack, immediately threaten another. This drains their energy while you use efficient mechanics. If they stall, maintain position with minimal effort using proper pressure angles, then explode when an opening appears. The position should feel active but not exhausting.",
         "answer_line": "Chain threats, force reactions",
         "distractors": {
@@ -183,10 +189,11 @@
           "trap": [
             "Grip fight hard the whole time"
           ]
-        }
+        },
+        "id": "5ba6d778"
       },
       {
-        "question": "Your opponent partially escapes and gets a knee shield in—how do you recover your leg drag control?",
+        "question": "Leg Drag Control, top, they get a knee shield: how do you recover?",
         "answer": "When a knee shield enters, you've lost pure leg drag control. Do not force the leg drag against the shield—this wastes energy. Instead, use the knee shield as leverage: push it across their body while circling to the opposite side to re-establish the leg drag on the other leg, or collapse the shield by driving into their hip and transitioning to a smash pass. Alternatively, backstep to leg entanglement entries if they overcommit to the shield.",
         "answer_line": "Redirect shield, switch sides",
         "distractors": {
@@ -197,7 +204,8 @@
           "trap": [
             "Force the leg drag through it"
           ]
-        }
+        },
+        "id": "22870306"
       }
     ],
     "decision_tree": [

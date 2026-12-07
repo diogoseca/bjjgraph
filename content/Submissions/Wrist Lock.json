@@ -292,7 +292,7 @@
     ],
     "flashcards": [
       {
-        "question": "In which direction do you bend the wrist to finish the standard wrist lock (mão de vaca)?",
+        "question": "Standard wrist lock: which way do you bend the wrist to finish?",
         "answer": "You bend it in flexion — folding the opponent's palm and fingers down toward the inside of their own forearm until the carpal joint reaches end range. The standard mão de vaca is a flexion lock, not an extension lock.",
         "safety_critical": false,
         "answer_line": "Flexion toward the forearm",
@@ -304,10 +304,11 @@
           "trap": [
             "Snap it fast past the tap"
           ]
-        }
+        },
+        "id": "fb086cae"
       },
       {
-        "question": "Why is a posturing opponent who plants a stiff hand on your chest vulnerable to the wrist lock?",
+        "question": "Wrist Lock: why is a stiff hand posted on your chest vulnerable?",
         "answer": "A straight, posting arm pre-loads the wrist: the harder they push, the straighter the joint becomes and the shorter the path to flexion. You pin that planted palm flat and fold it toward their forearm with minimal motion.",
         "safety_critical": false,
         "answer_line": "Straight arm pre-loads the joint",
@@ -319,7 +320,8 @@
           "trap": [
             "Ignore the post, get stacked"
           ]
-        }
+        },
+        "id": "cc8ce2f8"
       },
       {
         "question": "What must you control besides the hand for the wrist lock to work?",
@@ -337,7 +339,7 @@
         }
       },
       {
-        "question": "Why should you pin the opponent's palm to a solid base before applying the lock?",
+        "question": "Wrist Lock: why do you pin the palm to a solid base before the fold?",
         "answer": "Pinning the palm flat against your sternum, hip, or the mat stops the hand from retracting and gives you a stable platform to fold against, so your body weight rather than finger strength loads the wrist.",
         "safety_critical": false,
         "answer_line": "Pin it, then fold with bodyweight",
@@ -349,10 +351,11 @@
           "trap": [
             "Two-hand it, give up your base"
           ]
-        }
+        },
+        "id": "c5e7981a"
       },
       {
-        "question": "How do you generate finishing pressure on the wrist without out-muscling a strong opponent?",
+        "question": "Wrist Lock: how do you get finishing pressure without strength?",
         "answer": "Drive the fold with your chest, hips, or a small torso rotation against a pinned palm, using whole-body mechanics. The motion stays small; the wrist has very little range, so precision and a stable base matter more than raw strength.",
         "safety_critical": false,
         "answer_line": "Chest/hip drive, small motion",
@@ -364,7 +367,8 @@
           "trap": [
             "Jerk it fast for a quick tap"
           ]
-        }
+        },
+        "id": "706577f4"
       },
       {
         "question": "How can a defended Kimura or Americana be converted into a wrist lock?",
@@ -412,7 +416,7 @@
         }
       },
       {
-        "question": "They posture and plant both hands to open your closed guard — how do you attack with a wrist lock?",
+        "question": "Closed Guard, they plant both hands to open it: how do you wrist lock?",
         "answer": "Trap one planted palm flat against your chest, control that elbow line, and fold the hand toward their forearm into flexion. Their posting pressure shortens the finish, and even a failed attempt can break their posture and grip.",
         "safety_critical": false,
         "answer_line": "Trap palm, fold toward forearm",
@@ -424,7 +428,8 @@
           "trap": [
             "Open guard, let them stack you"
           ]
-        }
+        },
+        "id": "c795f209"
       },
       {
         "question": "If your wrist lock fails from closed guard, what is the safe fallback?",
@@ -543,7 +548,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the single most reliable way to escape a wrist lock once your hand is trapped?",
+        "question": "Wrist Lock, hand trapped: what is your most reliable escape?",
         "answer": "Bend your elbow and retract the whole arm toward your body. The wrist lock dies when the elbow bends, because your forearm then follows your hand and the joint unloads instead of reaching end range.",
         "safety_critical": false,
         "answer_line": "Bend elbow, draw arm to body",
@@ -555,10 +560,11 @@
           "trap": [
             "Rip the hand straight out fast"
           ]
-        }
+        },
+        "id": "3841a39f"
       },
       {
-        "question": "Why is leaving a straight, planted hand on a closed-guard opponent dangerous?",
+        "question": "Closed Guard, defending: why is a straight posting hand risky?",
         "answer": "A stiff, posting hand is the exact lever the wrist lock attacks. Your own pushing pressure pre-loads the wrist, so the opponent only has to pin the palm and fold it toward your forearm to reach the finish quickly.",
         "safety_critical": false,
         "answer_line": "Posting pre-loads the wrist",
@@ -570,10 +576,11 @@
           "trap": [
             "Push off harder to create space"
           ]
-        }
+        },
+        "id": "6fdfbc6b"
       },
       {
-        "question": "Why must you recognize the wrist lock early rather than waiting to feel pain?",
+        "question": "Wrist Lock, defending: why recognize it before you feel any pain?",
         "answer": "The wrist and carpal joints have almost no range before injury, so by the time you feel sharp pain you are essentially at the finish. Early recognition of the palm pin and fold is what gives you time to escape.",
         "safety_critical": true,
         "answer_line": "Little range before injury",
@@ -585,10 +592,11 @@
           "trap": [
             "Wait for a sharp pop to react"
           ]
-        }
+        },
+        "id": "325de5cf"
       },
       {
-        "question": "How can changing the shape of your hand disrupt a developing wrist lock?",
+        "question": "Wrist Lock, defending: how does changing your hand shape stop it?",
         "answer": "Splaying your fingers and gripping disperses the flat palm pin, so the wrist cannot fold as a single rigid unit. Breaking up that pin buys time to bend the elbow and retract the arm before the lock develops.",
         "safety_critical": false,
         "distractors": {
@@ -600,10 +608,11 @@
             "Grab their sleeve to stall"
           ]
         },
-        "answer_line": "Splay fingers, break the pin"
+        "answer_line": "Splay fingers, break the pin",
+        "id": "7a8ff9e5"
       },
       {
-        "question": "If your hand is genuinely pinned and the wrist is folded to end range, what should you do?",
+        "question": "Wrist Lock, hand pinned and wrist folded to end range: what do you do?",
         "answer": "Tap early — no grip, posture, or position is worth a wrist sprain or fracture from a joint with so little margin. Tap with the free hand, foot, or voice, and reset rather than fighting a sealed lock.",
         "safety_critical": true,
         "distractors": {
@@ -615,7 +624,8 @@
             "Rip the hand free by rolling"
           ]
         },
-        "answer_line": "Tap early, don't fight it"
+        "answer_line": "Tap early, don't fight it",
+        "id": "0f4bdf6e"
       }
     ],
     "training_progressions": [

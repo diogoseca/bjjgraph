@@ -56,7 +56,7 @@ description: "Defend against the Rear Naked Choke from Harness. Learn recognitio
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do you recognize that the Rear Naked Choke from Harness is being initiated?",
+      "name": "Rear Naked Choke from Harness, defending: what shows it is starting?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Key recognition cues include the opponent's over-the-shoulder arm beginning to slide from the chest toward the jawline, the opponent releasing their harness grip lock to free the choking hand, increased chest pressure and head positioning changes, and the opponent's free hand starting to strip your defensive grips on the choking wrist. Early recognition before the arm passes the collarbone is critical for successful defense."
@@ -64,7 +64,7 @@ description: "Defend against the Rear Naked Choke from Harness. Learn recognitio
     },
     {
       "@type": "Question",
-      "name": "What is the correct priority sequence when defending the Rear Naked Choke from Harness?",
+      "name": "Rear Naked Choke from Harness, defending: in what order do you defend?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The priority sequence is: first, establish two-on-one grip control on the choking arm to prevent it from reaching the neck. Second, protect the neck with chin tuck and shoulder elevation as a secondary barrier. Third, prevent or remove hooks to restore lower body mobility. Fourth, create angles through hip escape and turn toward the underhook side to disrupt the attacker's alignment. Fifth, complete the escape to guard or turtle. Never skip steps or address a lower priority before securing the higher ones."
@@ -72,7 +72,7 @@ description: "Defend against the Rear Naked Choke from Harness. Learn recognitio
     },
     {
       "@type": "Question",
-      "name": "When should you tap to the Rear Naked Choke and what is the safest way to signal submission?",
+      "name": "Rear Naked Choke: when do you tap?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Tap immediately once the figure-four lock is secured and the squeeze begins producing bilateral carotid pressure. Do not wait for vision changes or lightheadedness. Signal with a clear physical tap on the opponent's arm or body using multiple rapid taps, or verbally say 'tap' loudly. If your hands are trapped, use foot taps on the mat. A properly locked RNC produces unconsciousness within 6-10 seconds, so the window for tapping is narrow once the choke is fully applied."
@@ -80,7 +80,7 @@ description: "Defend against the Rear Naked Choke from Harness. Learn recognitio
     },
     {
       "@type": "Question",
-      "name": "What escape options remain if the choking arm is already partially under your chin?",
+      "name": "Rear Naked Choke, arm under your chin: what do you do to escape?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately grab the choking wrist with both hands and pull it below your chin while simultaneously tucking your chin hard to trap the forearm against your jawline. Turn your chin toward the inside of the choking elbow to create space and reduce compression. If the arm continues advancing, fight the lock hand by preventing it from connecting to the bicep. As a last resort, attempt an explosive turn toward the underhook side to create enough rotational force to dislodge the choking arm before the figure-four locks."
@@ -88,7 +88,7 @@ description: "Defend against the Rear Naked Choke from Harness. Learn recognitio
     },
     {
       "@type": "Question",
-      "name": "How does proper body positioning reduce the effectiveness of the attacker's choke attempt?",
+      "name": "Rear Naked Choke defense: how should you position your body?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Maintaining a slightly rounded posture with shoulders curled forward reduces the space available for the choking arm to slide under the chin. Turning slightly toward the underhook side disrupts the attacker's bilateral alignment and makes the seatbelt less structurally effective. Keeping hips low and heavy on the mat reduces the attacker's leverage from their hooks. Elevating the shoulder on the choking side creates a physical shelf that blocks forearm entry. These positioning details compound to make the choke significantly harder to execute."

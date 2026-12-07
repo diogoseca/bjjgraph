@@ -174,7 +174,7 @@
     ],
     "flashcards": [
       {
-        "question": "Invisible Collar to Chill Dog: what does confirm the starting enclosure require?",
+        "question": "Invisible Collar to Chill Dog: what confirms the starting enclosure?",
         "answer": "Begin as the bottom holder with the two-leg Invisible Collar enclosure established.",
         "answer_line": "Both high legs form the clinch",
         "distractors": {
@@ -185,10 +185,11 @@
           "trap": [
             "Finishing while the neck twists"
           ]
-        }
+        },
+        "id": "f3a005f0"
       },
       {
-        "question": "Invisible Collar to Chill Dog: what does remove finishing pressure require?",
+        "question": "Invisible Collar to Chill Dog: what must you release first?",
         "answer": "Remove any finishing pressure before opening the high-leg arrangement.",
         "answer_line": "Neck pressure released first",
         "distractors": {
@@ -199,10 +200,11 @@
           "trap": [
             "Pulling the foot against the knee"
           ]
-        }
+        },
+        "id": "d2cf10a9"
       },
       {
-        "question": "Invisible Collar to Chill Dog: what does retain the first connection require?",
+        "question": "Invisible Collar to Chill Dog: what stays intact when opening leg two?",
         "answer": "Preserve the first neck-cleared knee-hug connection as you prepare to open the second leg.",
         "answer_line": "Neck-cleared knee hug stays intact",
         "distractors": {
@@ -213,10 +215,11 @@
           "trap": [
             "Removing both legs from the start"
           ]
-        }
+        },
+        "id": "965afa09"
       },
       {
-        "question": "Invisible Collar to Chill Dog: what does open the reinforcing leg require?",
+        "question": "Invisible Collar to Chill Dog: how do you open the reinforcing leg?",
         "answer": "Open the second leg through a comfortable hip angle without wrenching the foot or knee.",
         "answer_line": "Second leg opens through the hip",
         "distractors": {
@@ -227,10 +230,11 @@
           "trap": [
             "A rear seatbelt with two hooks"
           ]
-        }
+        },
+        "id": "7d691050"
       },
       {
-        "question": "Invisible Collar to Chill Dog: what does confirm chill dog require?",
+        "question": "Invisible Collar to Chill Dog: what connection stays when you reset?",
         "answer": "The completed reset is Chill Dog/Bottom with the neck-cleared connection retained.",
         "answer_line": "First high-leg connection remains",
         "distractors": {
@@ -241,10 +245,11 @@
           "trap": [
             "Finishing while the neck twists"
           ]
-        }
+        },
+        "id": "43e662c5"
       },
       {
-        "question": "Invisible Collar to Chill Dog: what does recognize full release require?",
+        "question": "Invisible Collar to Chill Dog: what do you have if both legs lower?",
         "answer": "If the first connection also releases, recognize ordinary closed guard before attempting another high-leg entry.",
         "answer_line": "Ordinary guard if both legs lower",
         "distractors": {
@@ -255,7 +260,8 @@
           "trap": [
             "Pulling the foot against the knee"
           ]
-        }
+        },
+        "id": "ece8a223"
       }
     ],
     "safety_considerations": "Practice cooperatively with controlled movement. Stop at any tap, verbal signal, or distress; release all joint or neck pressure before changing direction. Do not force a trapped knee, shoulder, or neck to preserve the route."
@@ -335,16 +341,19 @@
     ],
     "flashcards": [
       {
-        "question": "Against Invisible Collar to Chill Dog, what connection do you address first?",
-        "answer": "Wait for finishing pressure to release before changing posture."
+        "question": "Invisible Collar to Chill Dog, defending: what do you address first?",
+        "answer": "Wait for finishing pressure to release before changing posture.",
+        "id": "063395d4"
       },
       {
         "question": "Against Invisible Collar to Chill Dog, when must you stop moving?",
         "answer": "Stop at a tap, verbal signal, distress, or a loaded joint or neck. Release before changing direction."
       },
       {
-        "question": "Against Invisible Collar to Chill Dog, does interrupting one grip guarantee a new position?",
-        "answer": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed."
+        "question": "Invisible Collar to Chill Dog: one grip broken, what do you check?",
+        "answer": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed.",
+        "answer_line": "The remaining body and leg controls",
+        "id": "33e3f940"
       }
     ],
     "training_progressions": [

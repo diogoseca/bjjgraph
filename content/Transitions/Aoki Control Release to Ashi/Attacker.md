@@ -68,7 +68,7 @@ description: "The Aoki holder removes finishing pressure and opens the foot grip
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Aoki Control Release to Ashi: what does identify the holding side require?",
+      "name": "Aoki Control Release to Ashi: what does the holding side own?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Begin as the holder in Aoki Lock Control/Bottom with the foot grip and the leg connection established."
@@ -76,7 +76,7 @@ description: "The Aoki holder removes finishing pressure and opens the foot grip
     },
     {
       "@type": "Question",
-      "name": "Aoki Control Release to Ashi: what does unload the foot require?",
+      "name": "Aoki Control Release to Ashi: what happens to foot pressure first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Remove the finishing pressure before allowing the captured foot to change angle."
@@ -84,7 +84,7 @@ description: "The Aoki holder removes finishing pressure and opens the foot grip
     },
     {
       "@type": "Question",
-      "name": "Aoki Control Release to Ashi: what does open the grip require?",
+      "name": "Aoki Control Release to Ashi: what do your hands do to the foot?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Open the foot grip without pulling the foot through a fixed knee angle."
@@ -92,7 +92,7 @@ description: "The Aoki holder removes finishing pressure and opens the foot grip
     },
     {
       "@type": "Question",
-      "name": "Aoki Control Release to Ashi: what does retain the legs require?",
+      "name": "Aoki Control Release to Ashi: what must you keep as the grip opens?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Keep the established Ashi Garami leg connection while the foot grip is released."
@@ -100,7 +100,7 @@ description: "The Aoki holder removes finishing pressure and opens the foot grip
     },
     {
       "@type": "Question",
-      "name": "Aoki Control Release to Ashi: what does confirm the reset require?",
+      "name": "Aoki Control Release to Ashi: what position confirms the reset?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The completed reset is Ashi Garami/Bottom, with no foot-lock finishing pressure."
@@ -108,7 +108,7 @@ description: "The Aoki holder removes finishing pressure and opens the foot grip
     },
     {
       "@type": "Question",
-      "name": "Aoki Control Release to Ashi: what does recognize lost contact require?",
+      "name": "Aoki Control Release to Ashi: what do you have if the legs disengage?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "If the leg connection also opens, recognize Open Guard/Bottom before choosing another attack."

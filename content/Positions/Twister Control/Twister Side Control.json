@@ -384,7 +384,7 @@
     ],
     "flashcards": [
       {
-        "question": "Which two controls must be held at once in twister side control on top?",
+        "question": "Twister Side Control top: which two controls must you hold at once?",
         "answer": "The leg entanglement around the bottom player's near leg and shoulder pressure driving their near shoulder toward the mat must be maintained simultaneously. The leg hook restricts hip mobility and creates the foundation for spinal submissions, while shoulder pressure prevents defensive turning and frame creation. Losing either element significantly reduces control quality and submission accessibility.",
         "answer_line": "Leg hook + shoulder pressure",
         "distractors": {
@@ -395,10 +395,11 @@
           "trap": [
             "Grip far arm, ignore legs"
           ]
-        }
+        },
+        "id": "7abc6e3d"
       },
       {
-        "question": "Chasing the twister, they bridge explosively - what adjustment do you make?",
+        "question": "Twister, they bridge explosively: what adjustment do you make?",
         "answer": "Immediately post your outside leg wide to expand your base and absorb the bridging force. Shift weight distribution away from the forward-leaning submission posture toward a more balanced control position. Maintain the leg hook but temporarily pause submission pursuit until you've neutralized the bridge attempt and re-established stable control. Only resume offensive action when your base is secure.",
         "answer_line": "Post base wide, pause finish",
         "distractors": {
@@ -409,10 +410,11 @@
           "trap": [
             "Release legs to sprawl heavy"
           ]
-        }
+        },
+        "id": "a48dc3b7"
       },
       {
-        "question": "In twister side control, how should weight differ between holding control and attacking?",
+        "question": "Twister Side Control: how does your weight change when you attack?",
         "answer": "During control maintenance, weight should be evenly distributed between shoulder pressure and leg positioning to create a stable, self-sustaining control structure. When pursuing submissions, weight shifts more dynamically - forward for the twister finish, laterally for darce or anaconda attempts. The key is maintaining enough base to prevent reversals while creating the specific mechanical leverage each submission requires.",
         "answer_line": "Even for control, shift to attack",
         "distractors": {
@@ -423,10 +425,11 @@
           "trap": [
             "Drop full weight chest-to-chest"
           ]
-        }
+        },
+        "id": "cea548f3"
       },
       {
-        "question": "From twister side control, they turn into you to build frames - what submissions follow?",
+        "question": "Twister Side Control, they turn into you: which submissions follow?",
         "answer": "When the bottom player turns toward you exposing their neck, immediately transition to front choke attacks. The darce choke becomes high-percentage as their turning motion feeds their arm across their body, and the anaconda choke is available if you can circle to the opposite side. Recognize this defensive pattern as an offensive opportunity rather than a positional threat.",
         "answer_line": "Attack darce or anaconda",
         "distractors": {
@@ -437,10 +440,11 @@
           "trap": [
             "Release pressure to reset"
           ]
-        }
+        },
+        "id": "2b6c453e"
       },
       {
-        "question": "In twister side control, your leg entanglement loosens as they move their hips - how do you recover?",
+        "question": "Twister Side Control top, your leg hook loosens: how do you recover?",
         "answer": "Immediately re-establish the leg hook by driving your knee deeper behind their knee and squeezing actively with your legs. Simultaneously increase shoulder pressure to limit their ability to continue creating hip movement. If the entanglement becomes too shallow, consider transitioning to truck position to reset the leg control before returning to twister side control, rather than fighting a losing battle with compromised mechanics.",
         "answer_line": "Re-hook knee deep, or reset truck",
         "distractors": {
@@ -451,10 +455,11 @@
           "trap": [
             "Let go, shoot for a takedown"
           ]
-        }
+        },
+        "id": "d87ea949"
       },
       {
-        "question": "What distinguishes successful submission pursuit from positions lost due to over-aggression?",
+        "question": "Twister Side Control, top: what sets a good attack from over-reaching?",
         "answer": "Successful submission pursuit maintains base integrity throughout - the outside leg stays posted, shoulder pressure continues, and the leg hook remains active even while attacking. Over-aggression abandons these control elements in pursuit of the finish, creating openings for escape. Elite practitioners threaten submissions while maintaining 70-80% of their positional control, only fully committing when all prerequisites for finishing are met.",
         "answer_line": "Keep base while threatening finish",
         "distractors": {
@@ -465,10 +470,11 @@
           "trap": [
             "Abandon leg hook for both hands"
           ]
-        }
+        },
+        "id": "91dff517"
       },
       {
-        "question": "From twister side control, how do you build dilemmas so every defensive choice loses?",
+        "question": "Twister Side Control top: how do you make every defensive choice lose?",
         "answer": "Structure your attacks so each defensive response opens another submission pathway. When they protect against the twister by preventing spinal rotation, their frames often expose the arm for kimura. When they turn in to relieve shoulder pressure, the neck becomes vulnerable for darce or anaconda. When they turn away, they gift back exposure. Constantly threaten multiple chains so no single defensive focus can neutralize your offense.",
         "answer_line": "Chain attacks off each defense",
         "distractors": {
@@ -479,10 +485,11 @@
           "trap": [
             "Release control to reset entry"
           ]
-        }
+        },
+        "id": "59187ca1"
       },
       {
-        "question": "What are the key grip priorities when controlling from twister side control top?",
+        "question": "Twister Side Control, top: which grips come first, in order?",
         "answer": "The primary grip is the leg hook entanglement - this cannot be compromised. Secondary grips include controlling the near shoulder (either directly or through chest pressure), controlling the near wrist to prevent frames, and potentially securing the chin strap for twister finish attempts. In no-gi, hip positioning often replaces traditional grips, using body placement rather than handles to maintain control.",
         "answer_line": "Leg hook first, shoulder next",
         "distractors": {
@@ -493,7 +500,8 @@
           "trap": [
             "Drop leg hook for double grips"
           ]
-        }
+        },
+        "id": "ccda83e8"
       }
     ],
     "clips": [
@@ -774,7 +782,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the correct hierarchy of defensive priorities when trapped in twister side control bottom?",
+        "question": "Twister Side Control, bottom: in what order do you defend?",
         "answer": "The defensive hierarchy is: first protect the spine and prevent full rotational torque, second create upper body frames to reduce shoulder pressure, third systematically extract the legs from entanglement, and fourth create sufficient space to re-guard or achieve a neutral position. Attempting to skip steps typically results in submission or transition to worse positions. Each layer must be addressed before the next becomes viable.",
         "answer_line": "Spine, frames, legs, then space",
         "distractors": {
@@ -785,10 +793,11 @@
           "trap": [
             "Turn away immediately for space"
           ]
-        }
+        },
+        "id": "75ee2316"
       },
       {
-        "question": "Your opponent begins applying rotational torque to your spine - what is your immediate response?",
+        "question": "Twister Side Control, they twist your spine: what do you do first?",
         "answer": "Immediately use both hands to block spinal rotation by grabbing your own knee or thigh on the side being rotated, preventing the twister mechanics from completing. This takes priority over all other defensive concerns. Only after neutralizing the immediate spinal threat should you address other positional problems. Do not attempt leg extraction or escape while under active spinal attack.",
         "answer_line": "Grab own knee, block rotation",
         "distractors": {
@@ -799,10 +808,11 @@
           "trap": [
             "Extract legs immediately"
           ]
-        }
+        },
+        "id": "70beae22"
       },
       {
-        "question": "What type of frames should you build and where should they be positioned?",
+        "question": "Twister Side Control, bottom: what frames do you build, and where?",
         "answer": "Build structural frames with elbows bent and connected to your hip, creating barriers rather than muscular pushing. The primary frame goes against the opponent's shoulder or hip to prevent them from consolidating weight. Never extend arms straight as this creates vulnerability to arm attacks and fails to create meaningful separation. Frames should redirect force rather than try to push the opponent away.",
         "answer_line": "Bent-elbow frames at shoulder/hip",
         "distractors": {
@@ -813,10 +823,11 @@
           "trap": [
             "Extend arms fully to push off"
           ]
-        }
+        },
+        "id": "493c8d1d"
       },
       {
-        "question": "Why is turning away from the top player a critical error even when it relieves shoulder pressure?",
+        "question": "Twister Side Control, bottom: what does turning away from them do?",
         "answer": "Turning away gifts back exposure and actually deepens the twister setup by increasing spinal rotation - exactly what the submission requires. The momentary relief from shoulder pressure is replaced by worse positional vulnerability and accelerated submission mechanics. Always maintain facing toward the top player's hips while using frames to create separation rather than turning your back.",
         "answer_line": "Deepens twist, exposes back",
         "distractors": {
@@ -827,10 +838,11 @@
           "trap": [
             "Turn away to relieve pressure"
           ]
-        }
+        },
+        "id": "9a6cec29"
       },
       {
-        "question": "How should you manage energy expenditure when defending twister side control?",
+        "question": "Twister Side Control, bottom: how do you manage your energy?",
         "answer": "Use small adjustments and strategic timing rather than constant muscular effort or explosive escape attempts. Failed explosive escapes leave you exhausted and more vulnerable. The goal is gradual improvement through incremental gains while conserving energy for the final escape sequence when opportunity presents. Move efficiently, time your efforts with the opponent's movements, and accept that escape may require extended defensive sequences.",
         "answer_line": "Small timed moves, save energy",
         "distractors": {
@@ -841,10 +853,11 @@
           "trap": [
             "Panic-bridge again and again"
           ]
-        }
+        },
+        "id": "764fde3a"
       },
       {
-        "question": "When does technical stand-up become a viable escape option from twister side control bottom?",
+        "question": "Twister Side Control, bottom: when can you use a technical stand-up?",
         "answer": "Technical stand-up becomes viable only after creating sufficient upper body separation through effective framing and achieving partial leg extraction to restore some hip mobility. Attempting technical stand-up while the opponent maintains full control will fail and potentially worsen your position. The escape requires sequential success: frames first, then leg extraction, then the technical stand-up becomes possible.",
         "answer_line": "After frames and leg extraction",
         "distractors": {
@@ -855,10 +868,11 @@
           "trap": [
             "Attempt before they adjust"
           ]
-        }
+        },
+        "id": "72df92f0"
       },
       {
-        "question": "What timing window should you look for when attempting the granby roll escape?",
+        "question": "Granby Roll, bottom of Twister Side Control: when do you roll?",
         "answer": "The optimal timing for granby roll is when the top player attempts to deepen their control by moving toward back exposure or when they shift weight to pursue a submission. This movement creates momentary gaps in their control structure. The granby uses their forward momentum against them, rolling away from the pressure rather than into it. Never granby when the opponent has fully consolidated control.",
         "answer_line": "When they shift weight to attack",
         "distractors": {
@@ -869,10 +883,11 @@
           "trap": [
             "Roll into their pressure"
           ]
-        }
+        },
+        "id": "5ac9b1ff"
       },
       {
-        "question": "How do you sequence the leg extraction process without creating worse positions?",
+        "question": "Twister Side Control, bottom: how do you sequence leg extraction?",
         "answer": "Leg extraction must be coordinated with upper body frames - never attempt to extract legs while the opponent has full shoulder control, as this often deepens the entanglement. First establish frames to limit their ability to follow your hip movement, then systematically work to unhook one leg at a time using hip extension and small circular movements. Maintain defensive posture throughout extraction rather than rushing to complete escape.",
         "answer_line": "Frame first, extract one leg",
         "distractors": {
@@ -883,7 +898,8 @@
           "trap": [
             "Rush extraction under pressure"
           ]
-        }
+        },
+        "id": "efbb3f93"
       }
     ],
     "clips": [
@@ -916,7 +932,7 @@
   },
   "flashcards_position": [
     {
-      "question": "What structure defines twister side control and separates it from an ordinary side control pin?",
+      "question": "Twister Side Control: what sets it apart from ordinary side control?",
       "answer": "Twister side control is a lateral pin in which the top player entangles the bottom player's near leg with a leg hook while positioning their body perpendicular or angled across the torso, rather than relying on chest-to-chest immobilization. The defining feature is that the lower-body entanglement elevates and rotates the bottom player's hips while upper-body pressure drives the near shoulder toward the mat, twisting the spine along its long axis. This coupling of leg control and shoulder control is what generates lateral spinal torque, the mechanical signature absent from conventional side control. It is a 10th Planet position that deliberately trades the flat, stable pin for submission proximity.",
       "answer_line": "Leg hook plus lateral shoulder pin",
       "distractors": {
@@ -927,7 +943,8 @@
         "trap": [
           "Flat pin, ignore the legs"
         ]
-      }
+      },
+      "id": "1b4c0fdd"
     },
     {
       "question": "Why is the near-leg entanglement foundational to twister side control rather than optional?",

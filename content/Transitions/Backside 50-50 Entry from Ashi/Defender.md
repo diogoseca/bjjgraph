@@ -56,7 +56,7 @@ description: "Defend against the Backside 50-50 Entry from Inside Ashi Garami. R
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest recognition cue that the Backside 50-50 Entry is being attempted?",
+      "name": "Backside 50-50 Entry: what is the earliest cue they are starting it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is the lightening or removal of the attacker's inside leg pressure from across your hip. This is the first mechanical action of the entry because the inside leg must be withdrawn to begin the rotation. You will feel the pressure on your hip suddenly decrease or disappear entirely. This is your signal to immediately begin defensive action, as the transition has been initiated and the attacker's control is at its weakest point."
@@ -64,7 +64,7 @@ description: "Defend against the Backside 50-50 Entry from Inside Ashi Garami. R
     },
     {
       "@type": "Question",
-      "name": "Why is extracting your leg during the Backside 50-50 entry easier than after it completes?",
+      "name": "Backside 50-50 entry: how does their control change as you extract?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "During the entry, the attacker's control is reduced from three points (inside leg, outside leg hook, heel grip) to two points (outside leg hook, heel grip) because they must remove their inside leg to begin rotation. This creates the narrowest but most effective defensive window. After the transition completes, the attacker has re-established three points of control in the mirrored 50-50 configuration plus knee-line and hip control, making extraction significantly more difficult."
@@ -72,7 +72,7 @@ description: "Defend against the Backside 50-50 Entry from Inside Ashi Garami. R
     },
     {
       "@type": "Question",
-      "name": "As the Backside 50-50 entry starts, do you keep defending the heel or switch to anti-rotation?",
+      "name": "Inside Ashi, they enter Backside 50-50: what do you defend first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Switch immediately to anti-rotation defense. Your heel defense was solving the right problem from inside ashi, but the attacker is now bypassing it entirely by changing positions. Maintaining heel defense while they rotate behind you means you will have a well-defended heel from a much worse position. Redirect your defensive energy to turning to face them, blocking their rotation path, or extracting your leg. The positional threat of Backside 50-50 outweighs the submission threat from inside ashi."

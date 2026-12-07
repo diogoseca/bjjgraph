@@ -50,7 +50,7 @@ description: "Defend against the guillotine choke from Twister Control. Recognit
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What cues show the attacker switching from Twister Control to a guillotine?",
+      "name": "Twister Control: what do you feel when they switch to a guillotine?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The primary cues are the release of the attacker's Twister grip on your head or arm, the feeling of their forearm threading under your chin, and a shift in chest pressure from your back toward your neck and shoulders. A turn-in escape that feels unexpectedly easy often indicates the attacker is encouraging the turn to access your neck for the guillotine."
@@ -58,7 +58,7 @@ description: "Defend against the guillotine choke from Twister Control. Recognit
     },
     {
       "@type": "Question",
-      "name": "What is the safest way to tap when caught in the guillotine from Twister Control?",
+      "name": "Guillotine from Twister Control: how do you tap safely?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Tap clearly and repeatedly with your hand on the opponent's body, your own body, or the mat. If your hands are trapped, use a verbal tap by saying 'tap' clearly. You can also tap with your feet on the mat. Tap early when you recognize the grip is locked and you cannot escape, as the combined rotational and choking pressure in this position causes rapid unconsciousness."
@@ -66,7 +66,7 @@ description: "Defend against the guillotine choke from Twister Control. Recognit
     },
     {
       "@type": "Question",
-      "name": "Why is the chin tuck essential before attempting any turn-in escape from Twister Control?",
+      "name": "Twister Control, turn-in escape: why must you tuck your chin first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The chin tuck creates a physical barrier that prevents the attacker's forearm from reaching the throat and carotid arteries. Without the chin tuck, turning into the attacker exposes the entire front of the neck, providing a clean path for the guillotine. The chin must be buried into the collarbone before any rotational escape is attempted, making it the single most important preemptive defensive action."
@@ -74,7 +74,7 @@ description: "Defend against the guillotine choke from Twister Control. Recognit
     },
     {
       "@type": "Question",
-      "name": "When should you prioritize the grip strip versus attempting a spin-through escape?",
+      "name": "Guillotine from Twister Control: when do you strip the grip?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Prioritize the grip strip when the guillotine is not yet fully clasped and the attacker still has partial leg entanglement. Attempt the spin-through when the grip is locked but the attacker has lost leg control or has not yet pulled guard. The grip strip is safer because it eliminates the choke directly, while the spin-through risks temporarily tightening the choke during the transition."
@@ -82,7 +82,7 @@ description: "Defend against the guillotine choke from Twister Control. Recognit
     },
     {
       "@type": "Question",
-      "name": "What makes the guillotine from Twister Control more dangerous than a standard standing guillotine?",
+      "name": "Twister Control guillotine: what makes it worse than a standing one?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The pre-existing spinal rotation from Twister Control compromises your core strength and defensive posture before the guillotine is even applied. Your neck muscles are already under strain from the twist, reducing your ability to resist the choke. The residual leg entanglement prevents the posturing and distance creation that normally defeats guillotine attempts, and the combined rotational and compressive forces create faster submission than either attack alone."

@@ -178,7 +178,7 @@
     ],
     "flashcards": [
       {
-        "question": "Buggy Choke from Buggy Choke: what does identify the holder require?",
+        "question": "Buggy Choke: which player owns the loop?",
         "answer": "Begin underneath side control with your same-side arm and leg forming the Buggy loop around the opponent's head and one arm.",
         "answer_line": "Bottom player owns the loop",
         "distractors": {
@@ -189,10 +189,11 @@
           "trap": [
             "An ankle lever below the hips"
           ]
-        }
+        },
+        "id": "6b27365f"
       },
       {
-        "question": "Buggy Choke from Buggy Choke: what does check the enclosure require?",
+        "question": "Buggy Choke: what must be inside the loop before you add pressure?",
         "answer": "Confirm the head-and-one-arm enclosure before adding pressure; side-control contact alone is not the choke.",
         "answer_line": "Head and one arm inside the loop",
         "distractors": {
@@ -203,10 +204,11 @@
           "trap": [
             "Pressure continued after a tap"
           ]
-        }
+        },
+        "id": "660cedf7"
       },
       {
-        "question": "Buggy Choke from Buggy Choke: what does support the leg require?",
+        "question": "Buggy Choke: what keeps your raised leg supported?",
         "answer": "Keep the raised leg supported by a comfortable hip angle rather than pulling the foot against a fixed knee.",
         "answer_line": "Comfortable hip and knee alignment",
         "distractors": {
@@ -217,10 +219,11 @@
           "trap": [
             "A jacket grip around the collar"
           ]
-        }
+        },
+        "id": "3c6e5b7e"
       },
       {
-        "question": "Buggy Choke from Buggy Choke: what does apply controlled pressure require?",
+        "question": "Buggy Choke from Buggy Choke: how do you apply pressure in training?",
         "answer": "Take up the choke pressure gradually with a cooperative partner and qualified supervision.",
         "answer_line": "Gradual pressure through the loop",
         "distractors": {
@@ -231,10 +234,11 @@
           "trap": [
             "Top player applying the choke"
           ]
-        }
+        },
+        "id": "7776b249"
       },
       {
-        "question": "Buggy Choke from Buggy Choke: what does recognize interruption require?",
+        "question": "Buggy Choke, bottom: what does an interrupted finish leave?",
         "answer": "An interrupted finish may leave the Buggy loop intact; complete loop loss returns you to Side Control/Bottom.",
         "answer_line": "A retained loop may lack a finish",
         "distractors": {
@@ -245,10 +249,11 @@
           "trap": [
             "An ankle lever below the hips"
           ]
-        }
+        },
+        "id": "c9657877"
       },
       {
-        "question": "Buggy Choke from Buggy Choke: what does release at a signal require?",
+        "question": "Buggy Choke: what do you do with the pressure the moment they tap?",
         "answer": "Release immediately at a hand tap, foot tap, verbal signal or distress, then free the head and arm without forcing the knee.",
         "answer_line": "Remove pressure at the first tap",
         "distractors": {
@@ -259,7 +264,8 @@
           "trap": [
             "Pressure continued after a tap"
           ]
-        }
+        },
+        "id": "6c0529db"
       }
     ],
     "clips": [
@@ -359,8 +365,9 @@
         "answer": "Stop at a tap, verbal signal, distress, or a loaded joint or neck. Release before changing direction."
       },
       {
-        "question": "Against Buggy Choke from Buggy Choke, does interrupting one grip guarantee a new position?",
-        "answer": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed."
+        "question": "Buggy Choke from Buggy Choke: does one broken grip free you?",
+        "answer": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed.",
+        "id": "c1451769"
       }
     ],
     "training_progressions": [

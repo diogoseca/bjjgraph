@@ -56,7 +56,7 @@ description: "Defend the Rear Naked Choke from Seat Belt Control Back. Recogniti
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Defending seat belt back control: what cues signal the RNC attempt is starting?",
+      "name": "Seat belt back, defending: what first signals the choke is starting?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The primary cue is the attacker's over-arm hand releasing the seat belt grip connection — you will feel the hand separation at your chest or lat. Simultaneously, the attacker's chest pressure typically increases as they commit weight forward for stability during the transition. The under-arm may shift to pin your near-side defending hand. You may also feel the attacker's head move to one side as they position for the choking angle. Recognizing these cues early — particularly the hand release — gives you the critical 1-2 second window to establish defensive grips before the forearm reaches your neck."
@@ -64,7 +64,7 @@ description: "Defend the Rear Naked Choke from Seat Belt Control Back. Recogniti
     },
     {
       "@type": "Question",
-      "name": "What is the safest way to signal a tap when caught in the Rear Naked Choke from back control?",
+      "name": "Rear Naked Choke, caught: what is the safest way to tap?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Use multiple simultaneous tap signals to ensure the attacker recognizes the tap immediately. Tap rapidly on the attacker's arm or body with your hand — this is the most direct signal since they will feel it through the choking arm. Simultaneously, say 'tap' verbally in case the physical tap is not felt. If your hands are trapped, use foot taps on the mat. Any audible sound or physical signal should be treated as a tap. Tap early when you feel the choke lock rather than waiting until the pressure builds — the figure-four lock position means the choke will only tighten from this point, and delayed tapping risks loss of consciousness."
@@ -72,7 +72,7 @@ description: "Defend the Rear Naked Choke from Seat Belt Control Back. Recogniti
     },
     {
       "@type": "Question",
-      "name": "What are the primary defensive options available at different stages of the choke setup?",
+      "name": "Seat belt back, defending the choke: what do you do early, then mid?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Early stage (attacker still in seat belt): Focus on grip fighting the seat belt structure and clearing hooks to prepare escape paths — this is the best time to escape because the attacker has not yet committed to the choke. Middle stage (choking arm near neck): Two-on-one the choking wrist immediately and maintain tight chin tuck — your only goal is preventing forearm entry under the chin. Late stage (forearm under chin, figure-four being established): This is an emergency — pull the choking wrist down toward your chest with maximum effort while trying to slip your chin back over the forearm. If the figure-four locks behind your head, tap immediately."
@@ -80,7 +80,7 @@ description: "Defend the Rear Naked Choke from Seat Belt Control Back. Recogniti
     },
     {
       "@type": "Question",
-      "name": "Their forearm has partly slipped under your chin from seat belt; what is your emergency defense?",
+      "name": "Seat belt back, forearm slips under chin: what do you do first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately two-on-one the choking wrist and pull it down and across your body toward your far hip with maximum urgency. Simultaneously re-tuck your chin as hard as possible, trying to slip the jawline back over the forearm to re-establish the chin barrier. Turn your head toward the bicep of the choking arm rather than away from it — this closes the remaining space. If these actions do not dislodge the forearm within 2-3 seconds and you feel the attacker establishing the figure-four behind your head, tap immediately. This is not a position where continued resistance is safe."
@@ -88,7 +88,7 @@ description: "Defend the Rear Naked Choke from Seat Belt Control Back. Recogniti
     },
     {
       "@type": "Question",
-      "name": "What is the correct priority order for escaping seat belt back control under an active choke?",
+      "name": "Seat belt back, choke active: what is your escape priority order?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Priority 1: Protect the neck — chin tucked, hands defending collar line, never leave the neck exposed. Priority 2: Control the choking arm — two-on-one the threatening wrist to prevent advancement toward the neck. Priority 3: Break or weaken the seat belt grip connection — one hand fights the wrist while hip movement disrupts the grip structure. Priority 4: Clear hooks — once the grip is weakened and neck is defended, use hip escapes to remove at least the bottom hook. Priority 5: Turn and face — with hooks cleared and grips broken, rotate to face the attacker and recover guard. Never advance to a lower priority while a higher priority is unresolved."

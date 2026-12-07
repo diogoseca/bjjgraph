@@ -68,7 +68,7 @@ description: "Capturing the foot, placing the blade on the tendon, and extending
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What distinguishes the Achilles Lock from the Straight Ankle Lock mechanically?",
+      "name": "Achilles Lock: what sets it apart from the Straight Ankle Lock?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The Achilles Lock compresses the Achilles tendon with the blade of the forearm driven across it, while the Straight Ankle Lock hyperextends the ankle joint. The corpus disambiguates them by mechanism, and the finishing details follow from that difference."
@@ -100,7 +100,7 @@ description: "Capturing the foot, placing the blade on the tendon, and extending
     },
     {
       "@type": "Question",
-      "name": "What does the blade need to be resting on, and what happens if it is not?",
+      "name": "Achilles Lock: what must your forearm blade rest on?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The sharp radial edge of the forearm must sit directly on the Achilles tendon. If it slides into the soft belly of the calf, the pressure becomes a painful squeeze rather than a submission, and the opponent is warned while you have nothing."

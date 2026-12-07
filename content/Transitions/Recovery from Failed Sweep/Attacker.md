@@ -74,7 +74,7 @@ description: "Learn to convert failed sweep attempts into productive scrambles f
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the most critical timing window for initiating the scramble after a sweep fails?",
+      "name": "Failed Sweep: how soon must you start the scramble?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The scramble must be initiated within 1-2 seconds of recognizing the sweep failure. Beyond this window, the opponent recovers their base and establishes stable defensive positioning that makes the scramble significantly harder. The momentum from the original sweep attempt dissipates rapidly, and the opponent's weight redistributes to counter any follow-up. Immediate action while the opponent is still adjusting from their sweep defense is essential for success."
@@ -82,7 +82,7 @@ description: "Learn to convert failed sweep attempts into productive scrambles f
     },
     {
       "@type": "Question",
-      "name": "They post their hand wide to stop your scissor sweep: how do you turn it into a scramble?",
+      "name": "Failed Scissor Sweep, they post a hand wide: how do you scramble?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When your opponent posts their hand against your scissor sweep, their weight shifts laterally and their base becomes temporarily compromised on the posting side. Redirect your momentum by turning toward the posting side, maintaining your collar grip, and using your bottom leg to push off the mat while your top leg disengages from the scissor position. Come to your knees on the posting side where the opponent has committed their hand to the mat, giving you an underhook opportunity since their posting arm cannot defend it simultaneously."
@@ -90,7 +90,7 @@ description: "Learn to convert failed sweep attempts into productive scrambles f
     },
     {
       "@type": "Question",
-      "name": "What grip should you prioritize maintaining when transitioning from failed sweep to scramble?",
+      "name": "Failed Sweep scramble: which grip do you keep first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The collar grip is the highest-priority grip to maintain because it provides control over the opponent's posture, prevents them from creating distance, and gives you a pulling handle to assist your build-up to knees. If the collar grip is lost, a sleeve grip or wrist control allows you to prevent them from posting or framing against your scramble entry. The worst scenario is losing all upper body grips, which leaves only leg hooks for connection and makes building up against a prepared opponent extremely difficult."
@@ -98,7 +98,7 @@ description: "Learn to convert failed sweep attempts into productive scrambles f
     },
     {
       "@type": "Question",
-      "name": "How does the direction of your failed sweep affect the optimal scramble entry angle?",
+      "name": "Failed sweep: which direction is the best scramble entry angle?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The scramble entry should redirect perpendicular to the original sweep direction rather than continuing to push the same way. If the sweep was lateral like a scissor sweep, redirect forward or backward. If the sweep was forward like a hip bump, redirect laterally. This direction change exploits the fact that the opponent's defensive weight is set against the original vector, and the perpendicular redirect catches them with unbalanced weight distribution, creating a mechanical advantage for your scramble entry."
@@ -106,7 +106,7 @@ description: "Learn to convert failed sweep attempts into productive scrambles f
     },
     {
       "@type": "Question",
-      "name": "What is the role of the near-side underhook during the scramble from failed sweep?",
+      "name": "Failed Sweep scramble: what does your near-side underhook do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The underhook is the primary positional weapon during the scramble because it provides three critical advantages: directional control over the opponent's upper body movement, prevention of the crossface that would flatten you back to bottom, and a platform for completing the position reversal to top. The near-side underhook should be attacked immediately upon building up to knees. Without the underhook, the opponent can drive a crossface and flatten you back to guard, negating the entire scramble attempt."
@@ -114,7 +114,7 @@ description: "Learn to convert failed sweep attempts into productive scrambles f
     },
     {
       "@type": "Question",
-      "name": "They sprawl as you scramble up after a failed de la Riva sweep: what adjustment?",
+      "name": "Failed De La Riva Sweep, they sprawl as you rise: what do you adjust?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When the opponent sprawls, their hips drop back and their weight drives forward through their hands and chest. Rather than fighting the sprawl directly, redirect underneath for a deep half guard entry by threading your near shoulder under their hip line while they are committed forward. Alternatively, if you maintained collar control, snap them forward as they sprawl to pull their weight over your body and continue the sweep from the new angle. The sprawl actually removes their base from underneath them if you can redirect the forward momentum below their center of gravity."

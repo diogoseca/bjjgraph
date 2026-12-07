@@ -68,7 +68,7 @@ description: "The bottom Zombie player completes the contested hand-clearing act
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Zombie to New York: what does identify the contested pummel require?",
+      "name": "Zombie to New York: in a contested pummel, what is still happening?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Begin in the Zombie hand-clearing checkpoint, before completed New York control has been secured."
@@ -76,7 +76,7 @@ description: "The bottom Zombie player completes the contested hand-clearing act
     },
     {
       "@type": "Question",
-      "name": "Zombie to New York: what does keep the first high connection require?",
+      "name": "Zombie to New York: which high connection do you keep while clearing?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Retain the first high-leg connection while the opposing hand is being cleared."
@@ -84,7 +84,7 @@ description: "The bottom Zombie player completes the contested hand-clearing act
     },
     {
       "@type": "Question",
-      "name": "Zombie to New York: what does complete hand clearance require?",
+      "name": "Zombie to New York: where must their hand end up to be cleared?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Complete the hand-clearing action rather than treating a partially displaced hand as success."
@@ -92,7 +92,7 @@ description: "The bottom Zombie player completes the contested hand-clearing act
     },
     {
       "@type": "Question",
-      "name": "Zombie to New York: what does establish the knee hug require?",
+      "name": "Zombie to New York: what does the knee hug complete?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Establish the knee-hug connection after the hand reaches the mat."
@@ -100,7 +100,7 @@ description: "The bottom Zombie player completes the contested hand-clearing act
     },
     {
       "@type": "Question",
-      "name": "Zombie to New York: what does confirm new york require?",
+      "name": "Zombie to New York: what position confirms you have arrived?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The destination is New York/Bottom only after both the hand-to-mat and knee-hug checkpoints exist."
@@ -108,7 +108,7 @@ description: "The bottom Zombie player completes the contested hand-clearing act
     },
     {
       "@type": "Question",
-      "name": "Zombie to New York: what does recognize an interrupted pummel require?",
+      "name": "Zombie to New York: if their hand returns, what setup do you have?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "If the hand-clearing connection is lost, recognize the retained Mission Control configuration before starting again."

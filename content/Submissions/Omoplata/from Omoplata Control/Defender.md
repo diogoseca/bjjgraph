@@ -50,7 +50,7 @@ description: "Essential defensive guide against the omoplata finish from control
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "As defender, what are the earliest cues that the omoplata finish is starting from control?",
+      "name": "Omoplata Control, defending: what are the earliest finish cues?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cues are the attacker securing a grip on your belt or far hip, and beginning to adjust their hip angle to perpendicular. You will feel increased pressure from their shin across your upper back as they drive their knee down, and their body will begin rising as they sit up tall. Recognizing these setup movements gives you the best chance to initiate escape before the finishing pressure becomes overwhelming."
@@ -58,7 +58,7 @@ description: "Essential defensive guide against the omoplata finish from control
     },
     {
       "@type": "Question",
-      "name": "When should you tap to the omoplata, and what signals mean you are nearing injury?",
+      "name": "Omoplata, defending: what signals tell you to tap before injury?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Tap when you feel sharp pain in the shoulder joint, when you sense the shoulder reaching the end of its natural range of external rotation, or when the pressure transitions from uncomfortable to painful. Warning signals include a stretching sensation deep in the shoulder capsule, inability to resist the rotation with muscular effort, and the feeling that the shoulder is about to pop or shift. Tap early and tap clearly. Shoulder injuries from omoplatas are among the most serious in BJJ and often require surgical intervention."
@@ -66,7 +66,7 @@ description: "Essential defensive guide against the omoplata finish from control
     },
     {
       "@type": "Question",
-      "name": "What is the optimal timing window for the forward roll escape against the omoplata finish?",
+      "name": "Omoplata Control: when is the best time for the forward roll?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The optimal window is after the attacker has committed to the finishing sequence by sitting up but before they have secured a deep belt or hip grip. Once the belt grip is locked in, the roll becomes extremely difficult because they can anchor your hips to the mat. If you feel them reaching for your belt, that is your trigger to initiate the roll immediately. A well-timed roll when the attacker is sitting up can use their own elevated position against them."
@@ -74,7 +74,7 @@ description: "Essential defensive guide against the omoplata finish from control
     },
     {
       "@type": "Question",
-      "name": "What defensive options remain when both the forward roll and posturing escapes have failed?",
+      "name": "Omoplata Control, roll and posture failed: what options remain?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When the primary escapes have failed, your remaining options are arm extraction through elbow rotation and lateral hip movement to reduce the finishing angle. Focus on turning your elbow inward while pushing against their controlling leg with your free hand. If extraction fails, move your hips laterally away from the attacker to reduce the shoulder rotation angle and buy time. If all escape options are exhausted and you feel increasing shoulder pressure, tap immediately rather than risk injury by attempting to endure the submission."

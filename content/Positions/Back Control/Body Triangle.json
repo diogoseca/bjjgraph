@@ -92,7 +92,7 @@
     ],
     "flashcards": [
       {
-        "question": "They turn toward your triangle leg from back control—what adjustment keeps control?",
+        "question": "Body Triangle, they turn toward the leg: what keeps control?",
         "answer": "Follow their turn by adjusting your hip angle to stay behind them, and increase squeeze pressure momentarily to discourage the turning motion. Use your upper body control (seatbelt) to pull them back toward a flatter position. If they persist, prepare to transition to crucifix or armbar as their turning creates arm exposure opportunities.",
         "answer_line": "Match hip angle, squeeze, seatbelt",
         "distractors": {
@@ -103,10 +103,11 @@
           "trap": [
             "Let go and re-establish hooks"
           ]
-        }
+        },
+        "id": "20da8ee5"
       },
       {
-        "question": "What are the essential grip configurations for maintaining body triangle control?",
+        "question": "Body Triangle top: which upper body grip setup keeps control?",
         "answer": "The seatbelt grip (over-under around their torso with hands clasped) is primary, with the choking arm over their shoulder and control arm under their armpit. Keep elbows tight to prevent grip breaks. In gi, collar grips provide additional neck threat. Your upper body grips work together with the triangle to create complete body immobilization.",
         "answer_line": "Seatbelt: over-under, elbows tight",
         "distractors": {
@@ -117,10 +118,11 @@
           "trap": [
             "Release seatbelt to grab collar"
           ]
-        }
+        },
+        "id": "315eec69"
       },
       {
-        "question": "How do you modulate squeeze pressure effectively to conserve energy while maintaining control?",
+        "question": "Body Triangle top: how do you vary squeeze to save energy?",
         "answer": "Apply baseline light squeeze sufficient to maintain the lock without exhausting your legs. Increase pressure strategically when opponent attempts escape, when hunting submissions, or to accelerate their fatigue. Use pulsing pressure (squeeze-release-squeeze) rather than constant maximum effort to prevent your own muscle fatigue while keeping opponent uncomfortable.",
         "answer_line": "Light baseline, spike when needed",
         "distractors": {
@@ -131,10 +133,11 @@
           "trap": [
             "Relax fully between attacks"
           ]
-        }
+        },
+        "id": "b63ab035"
       },
       {
-        "question": "They post hands on your locked foot to clear the body triangle—how do you respond?",
+        "question": "Body Triangle, they post hands on your foot: how do you respond?",
         "answer": "This exposes their arms for attack. Immediately transition to armbar by isolating the reaching arm, or transition to crucifix by trapping that arm while maintaining back control. Their hands on your foot mean hands not protecting their neck, so alternatively increase neck attack pressure. The clearing attempt itself creates the submission opportunity.",
         "answer_line": "Attack exposed arm - armbar/crucifix",
         "distractors": {
@@ -145,10 +148,11 @@
           "trap": [
             "Release the leg to defend"
           ]
-        }
+        },
+        "id": "1a506f90"
       },
       {
-        "question": "What is the optimal height to position your body triangle on opponent's torso and why?",
+        "question": "Body Triangle: where on their torso do you set it?",
         "answer": "Position the triangle around the lower ribcage and diaphragm area, typically just above the belly button level. Too high allows better breathing and easier clearing. Too low provides less control and may slip off. The lower rib position maximizes breathing restriction while securing the locked legs against the hip bones to prevent downward slippage.",
         "answer_line": "Lower ribs, just above navel",
         "distractors": {
@@ -159,10 +163,11 @@
           "trap": [
             "As high as possible near neck"
           ]
-        }
+        },
+        "id": "56aa6d03"
       },
       {
-        "question": "How do you recover control if opponent partially clears the triangle lock?",
+        "question": "Body Triangle, they partly clear the lock: how do you regain control?",
         "answer": "Immediately re-engage by pulling your escaping foot back behind your knee, using your hand to assist if necessary. Simultaneously tighten chest-to-back connection and pull them toward you with your upper body grips. If the full triangle cannot be immediately re-established, transition to hooks momentarily, stabilize, then work to re-lock the triangle from the hooks position.",
         "answer_line": "Re-hook foot, pull chest tight",
         "distractors": {
@@ -173,10 +178,11 @@
           "trap": [
             "Let go and disengage entirely"
           ]
-        }
+        },
+        "id": "1b0d71ad"
       },
       {
-        "question": "What base adjustments prevent opponent from rolling you over while maintaining the body triangle?",
+        "question": "Body Triangle top: what base adjustments stop them rolling you over?",
         "answer": "Keep your hips on the mat beside opponent rather than elevated on their back. This creates a post that prevents rolling. If they attempt to roll toward your triangle leg, post your elbow or hand on the mat. If they roll away from the triangle leg, follow the roll while maintaining chest connection and use the momentum to end up in mount with triangle still locked.",
         "answer_line": "Hips on mat, post to block roll",
         "distractors": {
@@ -187,10 +193,11 @@
           "trap": [
             "Ride high on their back"
           ]
-        }
+        },
+        "id": "fc08487b"
       },
       {
-        "question": "They hand fight your seatbelt in the body triangle—how do you keep the position stable?",
+        "question": "Body Triangle, they hand fight your seatbelt: how do you stay stable?",
         "answer": "Keep elbows extremely tight to your body to prevent grip breaks. Use your triangle squeeze to restrict their movement and breathing, which limits their hand fighting effectiveness. Cycle between different upper body grip configurations - if they break seatbelt, transition to collar grips or over-under, then work back to seatbelt. The triangle provides positional security even during grip transitions.",
         "answer_line": "Tight elbows, cycle grip types",
         "distractors": {
@@ -201,7 +208,8 @@
           "trap": [
             "Let go of seatbelt to punch"
           ]
-        }
+        },
+        "id": "f755b8f6"
       }
     ],
     "decision_tree": [
@@ -484,7 +492,7 @@
     ],
     "flashcards": [
       {
-        "question": "They squeeze the body triangle tighter as you try to clear it—what do you change?",
+        "question": "Body Triangle, they squeeze tighter: what do you target?",
         "answer": "Stop fighting the squeeze directly and focus on attacking the lock mechanics instead. Target the foot behind their knee by creating space with your hips first, then using your hand to push their ankle out of the figure-four lock. The tighter they squeeze, the more committed their legs become, making the lock position itself the vulnerability rather than the pressure.",
         "answer_line": "Attack ankle behind their knee",
         "distractors": {
@@ -495,10 +503,11 @@
           "trap": [
             "Push against their shins hard"
           ]
-        }
+        },
+        "id": "c8ecb047"
       },
       {
-        "question": "What are the essential defensive positions for your hands when trapped in body triangle?",
+        "question": "Body Triangle, bottom: what must one hand always do?",
         "answer": "One hand should always be defending your neck by keeping your chin tucked and hand positioned to block choking arm entry. The second hand fights their controlling hand or works to create frames against their body. Never have both hands attacking the triangle simultaneously as this exposes your neck completely to their submission attempts.",
         "answer_line": "One hand defends neck always",
         "distractors": {
@@ -509,10 +518,11 @@
           "trap": [
             "Both hands clear the triangle"
           ]
-        }
+        },
+        "id": "e960cfe7"
       },
       {
-        "question": "How should you manage your breathing when the body triangle restricts your diaphragm?",
+        "question": "Body Triangle: how do you breathe when it restricts your diaphragm?",
         "answer": "Take controlled, shallow breaths using your chest rather than trying to breathe deeply with your diaphragm. Avoid holding your breath or breathing erratically as this accelerates panic and oxygen depletion. Accept that you cannot take full breaths and work efficiently with reduced oxygen, saving explosive efforts for critical escape moments rather than constant struggling.",
         "answer_line": "Shallow chest breaths, stay calm",
         "distractors": {
@@ -523,10 +533,11 @@
           "trap": [
             "Panic-breathe to get more air"
           ]
-        }
+        },
+        "id": "440bea76"
       },
       {
-        "question": "Your opponent starts increasing squeeze pressure - what is your immediate priority?",
+        "question": "Body Triangle, they squeeze harder: what is your first move?",
         "answer": "Immediately turn your body toward the triangle leg to reduce the squeezing angle and surface area. By angling your torso toward the locked leg side, you reduce the effectiveness of their squeeze while positioning yourself to begin attacking the lock. This buys time without requiring excessive energy expenditure.",
         "answer_line": "Turn torso toward triangle leg",
         "distractors": {
@@ -537,10 +548,11 @@
           "trap": [
             "Try to bridge explosively now"
           ]
-        }
+        },
+        "id": "fba07066"
       },
       {
-        "question": "What is the primary vulnerability in the body triangle lock you should target for escape?",
+        "question": "Body Triangle: which part of the lock is the main weakness to target?",
         "answer": "The foot tucked behind their knee is the structural weakness of the body triangle. If you can push this foot out of position, the entire lock fails. Target this by first creating space through hip movement, then using your hand to attack the ankle position rather than trying to pry their legs apart with strength.",
         "answer_line": "Foot tucked behind their knee",
         "distractors": {
@@ -551,10 +563,11 @@
           "trap": [
             "Try to pry the whole leg apart"
           ]
-        }
+        },
+        "id": "66621bf1"
       },
       {
-        "question": "They nearly sink a rear naked choke as you clear the body triangle—what do you do?",
+        "question": "Body Triangle, bottom, they nearly sink a choke: what do you do?",
         "answer": "Immediately prioritize neck defense by tucking your chin deeply and bringing both hands to protect your throat. The triangle escape becomes secondary - you must survive the choke attempt first. Once you've defended the immediate choke threat, resume systematic escape work but expect opponent to attack neck again when you redirect attention to the triangle.",
         "answer_line": "Defend neck first, chin tucked",
         "distractors": {
@@ -565,7 +578,8 @@
           "trap": [
             "Ignore choke, push through"
           ]
-        }
+        },
+        "id": "f70af164"
       },
       {
         "question": "What base fundamentals help reduce the body triangle's effectiveness?",
@@ -582,7 +596,7 @@
         }
       },
       {
-        "question": "You partly cleared the body triangle and they try to relock it—how do you prevent that?",
+        "question": "Body Triangle, partly cleared, they try to relock: what do you do?",
         "answer": "As soon as you feel the triangle loosen, immediately insert your elbow or forearm between your body and their legs to prevent re-locking. Continue turning into them while maintaining this frame. The key is not pausing to rest after breaking the initial lock - opponent will quickly re-establish if you don't immediately occupy the space you've created.",
         "answer_line": "Frame elbow in the gap fast",
         "distractors": {
@@ -593,7 +607,8 @@
           "trap": [
             "Rest before continuing escape"
           ]
-        }
+        },
+        "id": "dee8cd15"
       }
     ],
     "decision_tree": [

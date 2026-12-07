@@ -68,7 +68,7 @@ description: "The short armbar from Dead Orchard uses the high triangle around b
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Armbar from Dead Orchard Control: what does confirm the enclosure require?",
+      "name": "Armbar from Dead Orchard Control: what confirms the enclosure?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Begin underneath with Dead Orchard's high figure-four containing both opposing arms at the shoulder line."
@@ -76,7 +76,7 @@ description: "The short armbar from Dead Orchard uses the high triangle around b
     },
     {
       "@type": "Question",
-      "name": "Armbar from Dead Orchard Control: what does choose the captured arm require?",
+      "name": "Armbar from Dead Orchard Control: how do you choose the captured arm?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Control one captured wrist without letting the other arm or shoulder escape the established high triangle."
@@ -84,7 +84,7 @@ description: "The short armbar from Dead Orchard uses the high triangle around b
     },
     {
       "@type": "Question",
-      "name": "Armbar from Dead Orchard Control: what does keep the elbow controlled require?",
+      "name": "Armbar from Dead Orchard Control: what keeps the elbow controlled?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Maintain the elbow's relationship to the leg frame before attempting any extension."
@@ -92,7 +92,7 @@ description: "The short armbar from Dead Orchard uses the high triangle around b
     },
     {
       "@type": "Question",
-      "name": "Armbar from Dead Orchard Control: what does align the arm require?",
+      "name": "Armbar from Dead Orchard Control: what must line up to extend the arm?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Adjust through a comfortable hip angle so the elbow extends along its natural line, with no wrist or shoulder twist."
@@ -100,7 +100,7 @@ description: "The short armbar from Dead Orchard uses the high triangle around b
     },
     {
       "@type": "Question",
-      "name": "Armbar from Dead Orchard Control: what does apply pressure gradually require?",
+      "name": "Armbar from Dead Orchard Control: how do you apply pressure gradually?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Take up slack gradually. The trained partner taps before the elbow is forced beyond its range; never chase a late response."
@@ -108,7 +108,7 @@ description: "The short armbar from Dead Orchard uses the high triangle around b
     },
     {
       "@type": "Question",
-      "name": "Armbar from Dead Orchard Control: what does release at the first signal require?",
+      "name": "Dead Orchard armbar: what do you do at the first tap signal?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Stop immediately for a hand tap, foot tap, verbal stop, or other distress. Remove the extension before opening the high legs."

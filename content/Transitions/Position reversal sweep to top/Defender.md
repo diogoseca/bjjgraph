@@ -56,7 +56,7 @@ description: "How to defend against Position reversal sweep to top in BJJ. Recog
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Defending in 50-50, what is the earliest cue that they are setting up the reversal sweep?",
+      "name": "50-50, defending: what is the earliest cue of their reversal sweep?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is opponent fighting aggressively for inside leg position by pressing their shin or calf against the inside of your leg structure. This precedes all other sweep components—hip angle, grip fighting, and elevation. Addressing inside position recovery immediately prevents the entire sweep chain from developing. If they cannot establish inside control, the sweep has near-zero probability of success."
@@ -64,7 +64,7 @@ description: "How to defend against Position reversal sweep to top in BJJ. Recog
     },
     {
       "@type": "Question",
-      "name": "Why is maintaining heavy hip pressure the most effective passive defense against this sweep?",
+      "name": "50-50: what part of their sweep does heavy hip pressure deny?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Heavy hip pressure directly denies the elevation component that provides the mechanical force for the sweep. The sweep requires the bottom player to lift your weight upward before rotating—without successful elevation, no rotation is possible. Constant downward hip pressure through your pelvis into their lower abdomen means they must generate enough force to lift your entire bodyweight, which is exponentially harder than lifting light hips. This makes elevation the highest-energy component for the attacker."
@@ -72,7 +72,7 @@ description: "How to defend against Position reversal sweep to top in BJJ. Recog
     },
     {
       "@type": "Question",
-      "name": "Top 50-50: they have inside position and hip angle. What is your defensive priority sequence?",
+      "name": "Top 50-50, they have inside position and angle: what is your priority?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "First, immediately drop your hips and widen your base to deny the elevation component even though they have inside position. Second, address the inside position by fighting your own leg back to inside control angle. Third, consider attacking their heel aggressively to force them back into defensive mode. Do not attempt all three simultaneously—the elevation denial is most urgent because once they elevate, the sweep becomes very difficult to stop regardless of other factors."
@@ -80,7 +80,7 @@ description: "How to defend against Position reversal sweep to top in BJJ. Recog
     },
     {
       "@type": "Question",
-      "name": "When should you consider disengaging from 50-50 rather than defending the sweep in place?",
+      "name": "50-50 defending: when do you disengage instead of defending the sweep?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Disengage when opponent has established clear inside position advantage, created significant hip angle, and your defensive adjustments have failed to deny these conditions. At that point, the sweep probability is very high and continued resistance risks being swept to a worse position. Disengagement sacrifices your top offensive position but resets to neutral, which is better than being reversed to bottom 50-50 where you face the same heel hook threats you were previously applying."
@@ -88,7 +88,7 @@ description: "How to defend against Position reversal sweep to top in BJJ. Recog
     },
     {
       "@type": "Question",
-      "name": "Top 50-50: they start elevating as you reach for their heel. Finish the heel or defend the sweep?",
+      "name": "Top 50-50, they elevate as you reach for the heel: what now?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Address the sweep immediately by driving your hips back down and widening your base. An in-progress heel attack that has not secured control will not finish faster than the sweep completes. If you had strong heel control already established, the sweep would be unlikely—the fact that they are elevating means your heel attack is insufficiently developed. Prioritize position over a speculative submission attempt. You can always re-attack the heel once you have re-established stable top position."

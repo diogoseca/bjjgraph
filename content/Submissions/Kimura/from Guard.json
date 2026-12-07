@@ -317,7 +317,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the minimum safe Kimura application time in training, and why does it matter?",
+        "question": "Kimura in training: what is the minimum safe application time?",
         "answer": "The minimum safe application time is 3-5 seconds of progressive, smooth pressure. This is critical because shoulder joints have multiple structures (rotator cuff, labrum, capsule, ligaments) that can be catastrophically damaged by sudden force. Gradual pressure allows your training partner to recognize the danger and tap before injury occurs, whereas explosive application can cause permanent damage before they can signal submission. In training, safety always supersedes finishing the submission quickly.",
         "safety_critical": true,
         "answer_line": "3-5 sec, progressive pressure",
@@ -329,10 +329,11 @@
           "trap": [
             "Snap it on fast for the tap"
           ]
-        }
+        },
+        "id": "39b88255"
       },
       {
-        "question": "Why create a 90-degree angle before applying rotational pressure in the Kimura from guard?",
+        "question": "Kimura from guard: why make a 90-degree angle before you crank?",
         "answer": "The perpendicular angle is essential because it prevents opponent from simply rolling forward through the submission to escape. When you remain square to them, they can follow the direction of pressure and spin out safely. The 90-degree angle creates a mechanical disadvantage for their escape while maximizing your leverage for applying rotational pressure to the shoulder joint. Additionally, this angle allows you to use your entire body and leg positioning to prevent their movement while keeping their elbow fixed to your centerline.",
         "safety_critical": false,
         "answer_line": "Stops them rolling through",
@@ -344,10 +345,11 @@
           "trap": [
             "Open guard and square up"
           ]
-        }
+        },
+        "id": "500284d9"
       },
       {
-        "question": "What are three immediate actions you must take when your training partner taps to a Kimura?",
+        "question": "Kimura: what three things do you do when your training partner taps?",
         "answer": "First, immediately stop all rotational pressure on the shoulder - cease the finishing motion completely. Second, release the figure-four grip while maintaining gentle support of their arm to prevent sudden uncontrolled movement. Third, allow your partner to control their own arm's return to neutral position rather than quickly releasing it, as sudden release can cause secondary injury to the stressed joint structures. Finally, verbally check with your partner before resuming any training activity to ensure they are okay.",
         "safety_critical": true,
         "answer_line": "Stop, support, let them recover",
@@ -359,10 +361,11 @@
           "trap": [
             "Keep cranking for a second tap"
           ]
-        }
+        },
+        "id": "9871b709"
       },
       {
-        "question": "Why must the elbow stay pinned to your centerline in the Kimura, and what if it drifts?",
+        "question": "Kimura: what job does the elbow pinned to your centerline do?",
         "answer": "The elbow pinned to your centerline serves as the fixed fulcrum point for creating rotational leverage on the shoulder joint. When the elbow is stable against your chest, rotating their wrist creates pure shoulder rotation pressure with maximum mechanical advantage. If the elbow drifts away from your body, opponent can straighten their arm, distributing pressure along the entire arm length rather than concentrating it at the shoulder. This eliminates your leverage and allows easy escape. The stationary elbow is what transforms wrist rotation into effective shoulder lock pressure.",
         "safety_critical": false,
         "answer_line": "Elbow pinned is the fixed fulcrum",
@@ -374,10 +377,11 @@
           "trap": [
             "Let elbow float to track wrist"
           ]
-        }
+        },
+        "id": "4c39540d"
       },
       {
-        "question": "They grip their own gi or belt to block the figure-four — what are three tactical responses?",
+        "question": "Kimura, they grip their own gi to block: what are your three options?",
         "answer": "When opponents grip their own gi to defend the Kimura, attack with sweeps, switch to other submissions, or create angles that break the grip. First, recognize that their defensive grip significantly weakens their base and posture, making sweeps highly effective — execute hip bump sweep, scissor sweep, or other guard sweeps. Second, transition to alternative submissions that capitalize on their compromised structure, such as triangle choke or omoplata, while maintaining wrist control. Third, use your body weight and positioning to methodically break their defensive grip by creating angles that make holding their own gi mechanically disadvantageous. The key principle is that forcing the finish against strong defense is lower percentage than transitioning to attacks that their defense actually facilitates.",
         "safety_critical": false,
         "distractors": {
@@ -389,10 +393,11 @@
             "Open guard to muscle the grip"
           ]
         },
-        "answer_line": "Sweep, switch sub, break grip"
+        "answer_line": "Sweep, switch sub, break grip",
+        "id": "082bbae3"
       },
       {
-        "question": "Which structures does the Kimura endanger, and what are typical recovery times if damaged?",
+        "question": "Kimura: which structures does it endanger, and how long to recover?",
         "answer": "The Kimura mainly risks the rotator cuff, shoulder capsule and labrum, and posterior dislocation, with recoveries of 3 to 12+ months. Rotator cuff tears (supraspinatus, infraspinatus, teres minor) require 3-6 months recovery and potentially surgery; capsule and labrum damage requires 4-8 months including possible surgical repair; posterior shoulder dislocation is catastrophic, requiring 6-12 months with surgery; and in extreme cases a spiral fracture of the humerus requires 6-12+ months with surgical fixation. These extended recovery times emphasize why controlled, progressive application is absolutely mandatory in training environments. Competition intensity is never appropriate during drilling or regular sparring.",
         "safety_critical": true,
         "distractors": {
@@ -404,10 +409,11 @@
             "Low risk, crank it fast"
           ]
         },
-        "answer_line": "Cuff, capsule, labrum; 3-12 months"
+        "answer_line": "Cuff, capsule, labrum; 3-12 months",
+        "id": "9c46d060"
       },
       {
-        "question": "What is the Kimura trap concept, and how does it turn a defended lock into attacks?",
+        "question": "Kimura trap: what idea turns a defended lock into other attacks?",
         "answer": "The Kimura trap treats the figure-four grip as a control position, converting defended locks into back takes, sweeps, and other submissions. When opponent defends the submission by rolling forward, you maintain the grip and take their back. When they defend by sitting up or posturing, you use the grip to execute sweeps to top position. When they turn into the lock, you can transition to armbars or other joint locks. The trap philosophy means you never lose the Kimura — you either finish it, sweep with it, take the back with it, or transition to other submissions from it. This makes the Kimura one of the most versatile control positions in BJJ.",
         "safety_critical": false,
         "distractors": {
@@ -419,10 +425,11 @@
             "Crank until they roll on top"
           ]
         },
-        "answer_line": "Grip is control, keep attacking"
+        "answer_line": "Grip is control, keep attacking",
+        "id": "88eec4d3"
       },
       {
-        "question": "They posture up while your Kimura grip is only partial — what adjustment keeps the attack?",
+        "question": "Kimura, partial grip, they posture up: how do you keep the attack?",
         "answer": "When opponent postures, immediately use your legs to break their posture by pulling them forward with your guard closure or hooking their hips. Simultaneously, secure your hip escape angle by shrimping perpendicular to their body. If they continue posturing despite leg pressure, transition to hip bump sweep using their elevated posture against them - the Kimura grip provides excellent control during the sweep motion. Alternatively, if they create significant space, shoot your leg over their shoulder to maintain connection and consider transitioning to triangle or omoplata depending on arm position. The key is never allowing them to fully establish posture while maintaining figure-four grip integrity.",
         "safety_critical": false,
         "answer_line": "Break posture, angle, sweep",
@@ -434,10 +441,11 @@
           "trap": [
             "Let them stand to finish higher"
           ]
-        }
+        },
+        "id": "0aa504c3"
       },
       {
-        "question": "Their wrist slips during the final Kimura rotation — what grip adjustments restore pressure?",
+        "question": "Kimura, their wrist slips mid-rotation: how do you restore pressure?",
         "answer": "If the wrist slips, deepen to an overlapping four-finger grip, regrip your own wrist tighter, and clamp your elbows to your ribs. Switch your top hand from wrist-on-wrist to a deeper four-finger grip around their wrist, overlapping your fingers, while your bottom hand grips your own wrist more deeply for a tighter figure-four configuration. Adjusting your elbow position to clamp against your ribs creates additional friction. If slipping continues, pause the rotation, re-establish a secure grip position, then resume pressure rather than forcing through with compromised control. A lost grip during maximum rotation risks sudden release injuries to both practitioners.",
         "safety_critical": true,
         "distractors": {
@@ -449,10 +457,11 @@
             "Open guard to chase the arm"
           ]
         },
-        "answer_line": "Deepen grip, clamp elbows to ribs"
+        "answer_line": "Deepen grip, clamp elbows to ribs",
+        "id": "189ae1f8"
       },
       {
-        "question": "When does the Kimura reach the point of no escape, and what shows it is locked?",
+        "question": "Kimura: what three things show it is locked with no escape?",
         "answer": "The Kimura locks once the elbow is pinned to centerline, hips are perpendicular, and internal rotation passes roughly 45-60 degrees. The point of no escape requires: elbow pinned to centerline with no space for straightening, perpendicular hip angle established preventing roll-through, figure-four grip secured with no gaps, and rotation begun past 45 degrees driving the wrist toward their lower back. Physical indicators of a locked submission include feeling significant resistance increase in the shoulder joint, opponent's body beginning to rotate involuntarily following their arm, visible tension in their shoulder and neck muscles, and their free hand frantically searching for tap or escape rather than defending the grip. Once past approximately 60 degrees of internal rotation with proper elbow position, escape becomes extremely difficult without accepting significant shoulder damage.",
         "safety_critical": false,
         "distractors": {
@@ -464,10 +473,11 @@
             "Relax the elbow pin to rotate"
           ]
         },
-        "answer_line": "Elbow pinned, hips 90°, past 45°"
+        "answer_line": "Elbow pinned, hips 90°, past 45°",
+        "id": "081c5a6a"
       },
       {
-        "question": "During the Kimura, how do you tell productive resistance from dangerous structural failure?",
+        "question": "Kimura: how do you tell normal resistance from a joint about to fail?",
         "answer": "Productive resistance is steady muscular tension that fades gradually; pops, clicks, grinding, or sudden give signal structural failure. Productive resistance feels like consistent muscular tension opposing your rotation — the shoulder progressively gives way under sustained pressure as muscles fatigue. Dangerous structural failure presents as sudden changes: unexpected pops, clicks, or cracking sounds; sudden reduction in resistance where there was significant resistance before; opponent's body language shifting from active defense to passive acceptance or panic; any grinding sensations transmitted through the grip. If you experience any sudden changes in resistance quality, immediately stop all pressure and check with your partner. Progressive muscle fatigue is normal; sudden mechanical changes indicate potential injury in progress.",
         "safety_critical": true,
         "distractors": {
@@ -479,10 +489,11 @@
             "Crank harder past the pop"
           ]
         },
-        "answer_line": "Steady tension safe; pops = stop"
+        "answer_line": "Steady tension safe; pops = stop",
+        "id": "28090431"
       },
       {
-        "question": "How does Kimura timing and pressure in competition differ from training application?",
+        "question": "Kimura: how does competition timing and pressure differ from training?",
         "answer": "In competition, grips and angles are established faster (2-3 seconds), but final rotational pressure remains progressive and controlled. You may apply faster initial control and positioning to prevent defensive reactions, but the final rotation should still allow your opponent opportunity to tap. Key differences include: accepting that opponent will fight harder requiring stronger grip control, being prepared to transition immediately if they defend rather than forcing, and understanding that referees will stop the match if tap is not given but injury appears imminent. Even in competition, sudden jerking application is unnecessary and dangerous — controlled pressure with committed intent achieves the finish while maintaining safety standards.",
         "safety_critical": false,
         "distractors": {
@@ -494,7 +505,8 @@
             "Snap the rotation to beat time"
           ]
         },
-        "answer_line": "Faster grips, controlled finish"
+        "answer_line": "Faster grips, controlled finish",
+        "id": "83242898"
       }
     ],
     "clips": [

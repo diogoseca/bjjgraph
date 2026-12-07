@@ -56,7 +56,7 @@ description: "Master defending the far side armbar from knee on belly. Recogniti
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest recognition cue that indicates a far side armbar attempt from knee on belly?",
+      "name": "Far Side Armbar from KOB, defending: what is the earliest cue?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is the attacker releasing their collar grip with their near hand and reaching across your body. This grip transition happens before the leg swing and represents the point where prevention is easiest. If you see the attacker's hand leave your collar and cross your centerline toward your far arm, immediately tuck your far elbow and begin your defensive response before they can establish wrist control."
@@ -64,7 +64,7 @@ description: "Master defending the far side armbar from knee on belly. Recogniti
     },
     {
       "@type": "Question",
-      "name": "Why does bridging toward the attacker work as a defense during the leg swing phase?",
+      "name": "Far Side Armbar, mid leg swing: what makes bridging into them work?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "During the leg swing, the attacker is balanced on their knee with one leg in the air and their weight shifting. This is their most unstable moment in the entire technique sequence. Bridging toward them puts force directly into their compromised base, disrupting their balance before they can establish the armbar control position. The bridge must be timed during the swing — too early and they have not committed yet, too late and they have already secured the position."
@@ -72,7 +72,7 @@ description: "Master defending the far side armbar from knee on belly. Recogniti
     },
     {
       "@type": "Question",
-      "name": "They've captured your far wrist from KOB and are sitting back: what do you prioritize?",
+      "name": "KOB, they capture your far wrist and sit back: what do you do first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "If the attacker is sitting back with your wrist captured, immediately bend your elbow and rotate your thumb toward the ceiling to strengthen the joint structure. Simultaneously reach your free hand to grip your own wrist, creating a two-hand defensive connection. Then focus on controlling the leg across your face by pushing it toward the attacker's body. Finally, bridge your hips and begin turning toward the trapped arm to initiate a stack defense or hitchhiker escape sequence."
@@ -80,7 +80,7 @@ description: "Master defending the far side armbar from knee on belly. Recogniti
     },
     {
       "@type": "Question",
-      "name": "How does keeping your elbows tight to your body prevent the far side armbar from developing?",
+      "name": "Far Side Armbar defense: how do tight elbows stop it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Elbows-tight positioning eliminates the first requirement of the far side armbar: arm accessibility. The attacker needs your far arm extended or away from your body to capture the wrist and begin isolation. With your elbows pinned to your ribs and hands near your chest or gripping your own gi, the attacker cannot establish the wrist control needed to initiate the transition. They must either force your arm out through pressure changes, wasting time and energy, or abandon this attack for a different option."
@@ -88,7 +88,7 @@ description: "Master defending the far side armbar from knee on belly. Recogniti
     },
     {
       "@type": "Question",
-      "name": "You blocked the far side armbar but are still under KOB: what escapes open up?",
+      "name": "KOB, you blocked the far side armbar: what escapes open up?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "After blocking the armbar attempt, the attacker's grip structure has been disrupted and they need to re-establish collar and belt control. This grip transition creates a window for standard knee on belly escapes: frame on the knee and hip escape to recover guard, turn into the attacker for an underhook, or use the momentary instability to initiate a technical stand-up. The failed armbar attempt actually improves your escape chances because the attacker must rebuild their entire control framework from scratch."

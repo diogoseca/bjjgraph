@@ -64,7 +64,7 @@ description: "Defend the Homer Simpson Sweep from deep half guard top. Recogniti
     },
     {
       "@type": "Question",
-      "name": "What base adjustment provides the strongest defense against the Homer Simpson come-up?",
+      "name": "Homer Simpson Sweep, defending: what base stops the come-up best?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "A wide base with hips sprawled low and forward, combined with heavy crossface pressure driving the bottom player's upper body to the mat. The free leg should post far to the side creating a wide triangular base. Weight should be distributed forward through the shoulder and crossface rather than sitting back on the heels. This combination removes the space needed for the come-up while providing structural resistance to the forward driving force."
@@ -72,7 +72,7 @@ description: "Defend the Homer Simpson Sweep from deep half guard top. Recogniti
     },
     {
       "@type": "Question",
-      "name": "How do you capitalize on a failed Homer Simpson Sweep attempt to improve your position?",
+      "name": "Homer Simpson Sweep, defending: what do you do after blocking it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When the bottom player commits to the Homer Simpson come-up and you successfully block it with sprawling crossface pressure, immediately work to extract your trapped leg while they are recovering from the failed attempt. Their failed drive forward momentarily disrupts their deep underhook tightness and body positioning. Use this recovery window to circle your hips, strip the underhook, and transition to half guard top or begin a backstep pass."
@@ -80,7 +80,7 @@ description: "Defend the Homer Simpson Sweep from deep half guard top. Recogniti
     },
     {
       "@type": "Question",
-      "name": "What distinguishes the defensive approach to Homer Simpson from defending the waiter sweep?",
+      "name": "Homer Simpson vs waiter sweep: how does your weight shift differ?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Homer Simpson defense requires forward sprawling pressure with heavy crossface to prevent the upward come-up motion, driving the bottom player back to the mat. Waiter sweep defense requires backward weight shift with low hips to prevent lateral hip elevation. These are opposite weight distribution responses, which is precisely why the two sweeps create a dilemma. The key is recognizing which sweep is being initiated through grip placement and foot positioning before committing to the appropriate defensive weight shift."
@@ -88,7 +88,7 @@ description: "Defend the Homer Simpson Sweep from deep half guard top. Recogniti
     },
     {
       "@type": "Question",
-      "name": "Their underhook loosens during the Homer Simpson come-up: how do you exploit it?",
+      "name": "Homer Simpson come-up, their underhook loosens: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "A loosening underhook during the come-up is a critical defensive opportunity. Immediately drive your crossface pressure harder to flatten them while simultaneously circling your far knee upward and back to extract the trapped leg from the weakened underhook. The extraction should be a smooth circular motion - knee up, back, then down and out - rather than a straight pull. Complete the extraction to transition to half guard top or side control before the bottom player can re-secure the underhook."

@@ -74,7 +74,7 @@ description: "How to execute the Loop Choke from Closed Guard in BJJ. Attacking 
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the minimum time period you should take to apply full choking pressure during training?",
+      "name": "Loop Choke in training: how long do you take to apply full pressure?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The minimum application time is 3-5 seconds from initial tightness to full pressure. This progressive application gives your training partner adequate time to recognize the choke and tap safely. Competition-speed application is never appropriate in training. The choke should tighten gradually through progressive rotation and grip tightening, allowing your partner to feel the compression building and tap at any point before full pressure is reached."
@@ -82,7 +82,7 @@ description: "How to execute the Loop Choke from Closed Guard in BJJ. Attacking 
     },
     {
       "@type": "Question",
-      "name": "What anatomical structures does the Loop Choke from Closed Guard target to produce unconsciousness?",
+      "name": "Loop Choke from Closed Guard: which parts of the neck does it squeeze?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The loop choke targets the carotid arteries and jugular veins on both sides of the neck. The collar wraps in a loop configuration that compresses these blood vessels bilaterally, restricting blood flow to and from the brain. When applied correctly with a deep grip past the trachea, the collar creates circumferential compression around the neck's vascular structures rather than crushing the airway. This bilateral carotid compression causes unconsciousness within 8-12 seconds of full application."
@@ -90,7 +90,7 @@ description: "How to execute the Loop Choke from Closed Guard in BJJ. Attacking 
     },
     {
       "@type": "Question",
-      "name": "They start to posture up while you hold the deep collar grip in closed guard: what do you do?",
+      "name": "Loop Choke, deep collar grip, they posture up: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately use your legs to pull their hips forward while driving your heels into their lower back, collapsing their posture back down. Simultaneously, use the head control hand to pull their head toward your chest. If they generate significant upward force, use that momentum to initiate the loop choke sequence by opening your guard and turning into the choke as they rise. Their upward posturing can actually help deepen the collar grip as the collar slides further around the neck during the positional change."
@@ -106,7 +106,7 @@ description: "How to execute the Loop Choke from Closed Guard in BJJ. Attacking 
     },
     {
       "@type": "Question",
-      "name": "No tap after 6 seconds of full loop choke pressure from closed guard: what should you do?",
+      "name": "Loop Choke, closed guard, no tap after 6 seconds: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "If the choke has not produced a tap within 6 seconds, the setup is likely incorrect - most commonly the collar grip is too shallow, creating an air choke rather than a blood choke. You should release the pressure and either reset the grip to achieve proper depth or transition to a different attack. Continuing to force a poorly positioned choke is both ineffective and dangerous, as prolonged air choke pressure risks tracheal damage without achieving submission. A properly positioned blood choke produces a tap within 3-5 seconds."
@@ -114,7 +114,7 @@ description: "How to execute the Loop Choke from Closed Guard in BJJ. Attacking 
     },
     {
       "@type": "Question",
-      "name": "What grip depth indicators confirm the collar is set before you turn into the loop choke?",
+      "name": "Loop Choke, closed guard: what grip depth tells you the collar is set?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Key indicators of proper grip depth include: all four fingers have passed the trachea and are positioned against the side or back of the neck, the thumb presses against the lateral side of the neck creating a C-shape around the neck's vascular structures, the collar material has no slack between your hand and the opponent's neck, and when you apply light tension you can feel the collar tightening around the sides of the neck rather than across the front of the throat. If you feel the collar pressing on the adam's apple or windpipe, the grip is too shallow and must be deepened before turning."

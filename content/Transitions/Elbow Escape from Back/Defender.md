@@ -50,7 +50,7 @@ description: "Complete guide to defending against the elbow escape from your bac
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest tactile cue that your opponent is beginning an elbow escape attempt?",
+      "name": "Back Control: what do you feel first when they start an elbow escape?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is when the opponent begins two-on-one grip fighting on your choking arm combined with subtle controlled hip shifting downward. This grip fight signals they are methodically securing neck defense as the precursor to the framing phase, rather than the panicked arm flailing associated with less organized escape attempts."
@@ -58,7 +58,7 @@ description: "Complete guide to defending against the elbow escape from your bac
     },
     {
       "@type": "Question",
-      "name": "How do you adjust hook depth when their elbow frame pressures your top leg?",
+      "name": "Back Control: how do you adjust hook depth against their elbow frame?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Drive your hook deeper by actively pulling your heel toward the opponent's far hip, increasing muscular engagement to resist the elbow frame. Simultaneously drive your hips forward to maintain hip-to-hip connection and eliminate the space the opponent needs for their downward hip escape. The combination of deeper hooks and forward hip pressure counters both the frame leverage and the hip escape direction."
@@ -66,7 +66,7 @@ description: "Complete guide to defending against the elbow escape from your bac
     },
     {
       "@type": "Question",
-      "name": "At what point during the escape should you transition to mount instead of fighting for back control?",
+      "name": "Back Control escape: at what point do you follow them to mount?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Transition to mount when the opponent has cleared one hook and their body rotation has sufficient momentum that re-establishing the hook is unlikely before they complete the turn. The decision point is when you feel their hips rotate past approximately forty-five degrees toward facing you. At this angle, fighting for back control is lower percentage than flowing with their turn to establish mount."
@@ -74,7 +74,7 @@ description: "Complete guide to defending against the elbow escape from your bac
     },
     {
       "@type": "Question",
-      "name": "Which seatbelt adjustment stops them stripping your harness grip during their escape?",
+      "name": "Back Control, they escape: which seatbelt adjustment keeps your grip?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Clasp your hands tightly together at the centerline of the opponent's chest with your choking arm over their shoulder and control arm under their armpit. When they begin stripping, drive your chest pressure forward into their back to create compression that makes grip breaking mechanically harder. You can also switch to a higher seatbelt position with your choking arm across their throat."
@@ -82,7 +82,7 @@ description: "Complete guide to defending against the elbow escape from your bac
     },
     {
       "@type": "Question",
-      "name": "How does early recognition of the two-on-one grip fight inform your immediate defensive response?",
+      "name": "Back Control, they start a two-on-one grip fight: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Recognizing the two-on-one grip fight as the first phase of a systematic elbow escape tells you the opponent has shifted from panicked defense to organized escape methodology. This should trigger immediate tightening of all control points: deepen hooks, increase forward hip pressure, re-secure seatbelt with maximum chest-to-back connection, and consider proactive body triangle transition before the framing phase begins."

@@ -318,7 +318,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the main advantage of posting one leg in Modified Mount instead of both knees down?",
+        "question": "Modified Mount: what is the main gain of posting one leg?",
         "answer": "The posted leg creates a significantly wider base that prevents explosive bridge-and-roll reversals. When an opponent attempts to bridge and roll, the posted foot acts as a structural anchor that stops the momentum, whereas standard mount with both knees down is more vulnerable to being rolled. The trade-off is slightly less even weight distribution across the opponent's torso.",
         "answer_line": "Anchors base vs bridge-and-roll",
         "distractors": {
@@ -329,10 +329,11 @@
           "trap": [
             "Keeps both knees floating free"
           ]
-        }
+        },
+        "id": "dd5817fd"
       },
       {
-        "question": "They bridge hard toward your posted-leg side in Modified Mount — how do you adjust your base?",
+        "question": "Modified Mount, they bridge toward your posted leg: how do you adjust?",
         "answer": "Drive your posted foot into the mat and widen the base slightly while simultaneously dropping your chest pressure heavier through the across-body knee. The posted leg should absorb the bridge momentum like a buttress. If the bridge is particularly strong, shift your hips slightly toward the posted leg side to load more weight into the anchor point. Never lift off the across-body knee during the bridge - that connection prevents the turning momentum they need.",
         "answer_line": "Plant posted foot, weight the knee",
         "distractors": {
@@ -343,10 +344,11 @@
           "trap": [
             "Lift the across-body knee off"
           ]
-        }
+        },
+        "id": "8d479b87"
       },
       {
-        "question": "What are the essential grips for maintaining Modified Mount control before attacking?",
+        "question": "Modified Mount: which grips do you take before attacking?",
         "answer": "Primary grip priorities are cross-face or collar control with your top hand to prevent the opponent from turning their head away, and an underhook or hip control with your bottom hand to block their elbow-knee reconnection. In gi, collar grips provide both control and choke threats. In no-gi, head-and-arm control serves the same function. The across-body knee and posted leg handle structural control while your arms manage upper body positioning and submission setups.",
         "answer_line": "Cross-face plus underhook control",
         "distractors": {
@@ -357,10 +359,11 @@
           "trap": [
             "Release cross-face to free hand"
           ]
-        }
+        },
+        "id": "65edc4e6"
       },
       {
-        "question": "How do you shut down the opponent's primary escape - hip escaping toward the posted leg?",
+        "question": "Modified Mount: how do you stop their hip escape to your posted leg?",
         "answer": "When you feel the opponent beginning to hip escape toward the posted leg, immediately follow their hip movement by sliding your posted foot laterally to cut off the escape angle. Simultaneously increase downward pressure through the across-body knee to pin their near-side hip. If they persist, transition to high mount by walking your knees toward their head, which removes the posted leg vulnerability entirely. The key is anticipating the escape direction and moving your base before they generate enough momentum.",
         "answer_line": "Slide foot, then walk to high mount",
         "distractors": {
@@ -371,10 +374,11 @@
           "trap": [
             "Let go and re-shoot the mount"
           ]
-        }
+        },
+        "id": "11c5d50e"
       },
       {
-        "question": "How do you apply pressure in Modified Mount to maximize control while saving energy?",
+        "question": "Modified Mount, top: how do you apply pressure and save energy?",
         "answer": "Settle your weight through skeletal alignment rather than muscular tension. The across-body knee should carry 60-70% of your weight through bone-on-bone contact with their ribcage, while the posted leg acts as a passive structural support. Keep your hips heavy and relaxed rather than elevated and tense. Use gravity as your primary tool - drop your chest toward their face to create claustrophobic pressure. This lets you maintain control for extended periods without fatigue.",
         "answer_line": "Skeletal weight, knee on ribs",
         "distractors": {
@@ -385,10 +389,11 @@
           "trap": [
             "Bear down with arm strength"
           ]
-        }
+        },
+        "id": "1771cc55"
       },
       {
-        "question": "In Modified Mount they frame with an elbow inside your across-body knee — how do you recover?",
+        "question": "Modified Mount, elbow frame inside your knee: how do you recover?",
         "answer": "Immediately drive your across-body knee back over their elbow by circling it forward and downward, using your hip weight to crush the frame. If the frame is already established, switch tactics - use the frame as an invitation to attack the extended arm with an americana or kimura, or swim your knee back inside by momentarily lifting and re-inserting behind their elbow. Threaten submissions on the framing arm to force retraction, then re-establish knee position.",
         "answer_line": "Recircle knee, attack the arm",
         "distractors": {
@@ -399,10 +404,11 @@
           "trap": [
             "Sit back to escape the frame"
           ]
-        }
+        },
+        "id": "b7fe5e72"
       },
       {
-        "question": "When should you transition from Modified Mount to standard mount versus staying in Modified Mount?",
+        "question": "Modified Mount: what do you read to choose staying or switching?",
         "answer": "Stay in Modified Mount when the opponent has demonstrated strong bridge-and-roll escapes, when you are actively setting up armbars or triangles, or when you need maximum stability during grip fighting. Transition to standard mount when the opponent primarily uses hip escapes toward your posted leg, when you want even pressure distribution for cross chokes, or when the opponent has been flattened and is no longer threatening explosive reversals. Read escape tendencies in the first few seconds and choose accordingly.",
         "answer_line": "Stay for bridges, switch for hips",
         "distractors": {
@@ -413,10 +419,11 @@
           "trap": [
             "Switch whenever they bridge hard"
           ]
-        }
+        },
+        "id": "abfb39e0"
       },
       {
-        "question": "From Modified Mount, how do you open up an opponent with elbows tight and chin tucked?",
+        "question": "Modified Mount, elbows tight and chin tucked: how do you open them up?",
         "answer": "Begin by threatening the cross collar choke or applying collar pressure to their neck area, forcing them to bring hands up to defend. As they reach to strip your collar grip, immediately capture the extended arm and transition to armbar through S-mount. If they keep one arm defending choke and one tight, attack the americana on the tight arm - when they straighten to defend, switch to armbar. The principle is creating dilemmas where every defensive choice opens a different attack path.",
         "answer_line": "Threat choke, then chase the arm",
         "distractors": {
@@ -427,7 +434,8 @@
           "trap": [
             "Extend your own arm to bait"
           ]
-        }
+        },
+        "id": "a800ac26"
       }
     ],
     "clips": [
@@ -736,7 +744,7 @@
     ],
     "flashcards": [
       {
-        "question": "Why should you escape toward the posted leg side rather than toward the across-body knee?",
+        "question": "Modified Mount, bottom: why escape to the posted leg side?",
         "answer": "The posted leg side has inherently weaker control because the opponent's weight is primarily distributed through the across-body knee onto your torso. The posted leg is extended outward for stability, creating a gap between their hip and your body that can be exploited with hip escapes. Escaping toward the across-body knee means fighting directly into their strongest control point where maximum pressure is applied, wasting energy with minimal progress.",
         "answer_line": "Posted side has the control gap",
         "distractors": {
@@ -747,10 +755,11 @@
           "trap": [
             "Escape into the across-body knee"
           ]
-        }
+        },
+        "id": "34ebaa0b"
       },
       {
-        "question": "Under Modified Mount, how do you protect your near-side arm from the armbar it sets up?",
+        "question": "Modified Mount, bottom: how do you protect your near-side arm?",
         "answer": "Keep the near-side arm tight against your body with your elbow glued to your hip and your hand protecting your neck or gripping your own collar. Never extend this arm upward to frame on their chest or push, as this creates the exact arm isolation the opponent needs for the armbar. Frame on their hips with your far-side arm instead, maintaining the near-side arm in a defensive position throughout your escape attempts.",
         "answer_line": "Elbow glued tight to the hip",
         "distractors": {
@@ -761,10 +770,11 @@
           "trap": [
             "Extend near arm to push away"
           ]
-        }
+        },
+        "id": "622d817b"
       },
       {
-        "question": "What frames should you establish before attempting a hip escape from Modified Mount?",
+        "question": "Modified Mount, bottom: which frames do you set before a hip escape?",
         "answer": "Establish a frame with your far-side hand on their hip bone to create initial space and prevent them from following your hip movement. Your near-side elbow should connect to your own hip, protecting that arm. If possible, get your far-side knee up toward their hip as well to create a knee-elbow frame. These frames must be set before hip escaping - without them, the opponent simply rides your movement and maintains control.",
         "answer_line": "Far hand on hip, elbow to hip",
         "distractors": {
@@ -775,10 +785,11 @@
           "trap": [
             "Push off with the near-side arm"
           ]
-        }
+        },
+        "id": "92fc5960"
       },
       {
-        "question": "They grab your near-side wrist for an armbar from Modified Mount — what is your response?",
+        "question": "Modified Mount, bottom, they grab your near wrist: how do you respond?",
         "answer": "The moment you feel them grip your wrist, immediately bring your elbow tight to your hip and grip your own opposite lapel or clasp your hands together to create a two-arm defensive structure. Simultaneously bridge toward the posted leg side - their commitment to the armbar grip shifts their weight and creates a brief window for escape. If they persist with the armbar setup, turn your body toward them to prevent the hip rotation they need.",
         "answer_line": "Clasp hands, bridge to posted side",
         "distractors": {
@@ -789,10 +800,11 @@
           "trap": [
             "Straighten arm to break the grip"
           ]
-        }
+        },
+        "id": "a06060f9"
       },
       {
-        "question": "What is the optimal timing window to attack your escape from Modified Mount?",
+        "question": "Modified Mount, bottom: when do you attack your escape?",
         "answer": "The best timing windows are: when the opponent reaches for a submission and their weight shifts momentarily reducing controlling pressure, during transitions when they adjust from standard mount to Modified Mount or vice versa, when they post their leg farther than optimal creating extra space to exploit, and when they shift weight forward to establish high mount creating an opening for hip escape behind them. Patience to wait for these windows rather than forcing escapes is the key tactical discipline.",
         "answer_line": "Attack when they shift for subs",
         "distractors": {
@@ -803,10 +815,11 @@
           "trap": [
             "Bridge explosively at any moment"
           ]
-        }
+        },
+        "id": "5ceaca26"
       },
       {
-        "question": "How do you recognize which leg your opponent has posted in Modified Mount through feel alone?",
+        "question": "Modified Mount, bottom: how do you feel which leg they posted?",
         "answer": "Feel for where the primary pressure is coming from - the across-body knee will create downward crushing pressure on your torso, while the posted leg side will feel lighter with space between their hip and your body. You can also feel for their foot flat on the mat on one side versus knee down on the other. Visual recognition is difficult when mounted, so develop tactile sensitivity through drilling to instantly identify the configuration without looking.",
         "answer_line": "Heavy knee side vs light foot side",
         "distractors": {
@@ -817,10 +830,11 @@
           "trap": [
             "Assume knee side always posted"
           ]
-        }
+        },
+        "id": "4b6f11ad"
       },
       {
-        "question": "Your opponent begins transitioning from Modified Mount toward S-mount - how should you respond?",
+        "question": "Modified Mount, they start moving to S-mount: how do you respond?",
         "answer": "The S-mount transition creates escape opportunities because the opponent must lift their across-body knee to reposition it. As they initiate the slide, immediately turn toward the posted leg side aggressively and drive your hips away. If you cannot escape outright, dive for deep half guard under their elevated leg before it settles into S-mount position. The critical window is during the actual transition - once S-mount is established, escape becomes significantly harder.",
         "answer_line": "Turn to posted side during slide",
         "distractors": {
@@ -831,10 +845,11 @@
           "trap": [
             "Bridge into the elevated leg"
           ]
-        }
+        },
+        "id": "0667387d"
       },
       {
-        "question": "How should you manage your energy when trapped in Modified Mount against a patient opponent?",
+        "question": "Modified Mount, bottom, patient opponent: how do you manage energy?",
         "answer": "Avoid explosive movements that the posted leg is designed to absorb - bridges and explosive escapes waste enormous energy against this position's stability. Instead, use small technical hip escapes combined with frames, accepting incremental progress. Keep breathing controlled and deep despite the pressure. Wait for genuine openings like grip changes or submission attempts rather than forcing escapes. The opponent is expending less energy than in standard mount, so patience and technical precision beat explosive attempts that exhaust you.",
         "answer_line": "Small hip escapes, wait for gaps",
         "distractors": {
@@ -845,7 +860,8 @@
           "trap": [
             "Explosive bridge every chance"
           ]
-        }
+        },
+        "id": "73d6ac35"
       }
     ],
     "clips": [

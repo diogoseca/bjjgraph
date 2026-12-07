@@ -663,7 +663,7 @@
     ],
     "flashcards": [
       {
-        "question": "Your opponent starts to stack you by driving their weight forward - what adjustment do you make?",
+        "question": "Omoplata, they drive forward to stack you: how do you adjust?",
         "answer": "When being stacked, immediately move your hips laterally away from the opponent to create a sharper angle on their shoulder. This redirects their forward pressure into rotational pressure on the shoulder joint rather than allowing them to compress you. Simultaneously, use your free leg to hook their far hip and pull yourself toward their back, which both relieves the stacking pressure and sets up the sweep or back take. Never fight the stack straight-on - always angle away.",
         "answer_line": "Angle hips away from stack",
         "distractors": {
@@ -674,10 +674,11 @@
           "trap": [
             "Square up and drive into them"
           ]
-        }
+        },
+        "id": "b92855b4"
       },
       {
-        "question": "What are the essential control points for maintaining omoplata control from bottom?",
+        "question": "Omoplata, bottom: what are the essential control points?",
         "answer": "The primary control point is your leg over their shoulder with the shin applying constant pressure across their upper back. Secondary is hip proximity to their trapped shoulder, which should be as close as possible to prevent arm extraction. Third is control of their posting arm or belt/hip to limit their base. Your free leg acts as a dynamic fourth control point, hooking their hip to prevent backward escape and assisting with sweeps and transitions.",
         "answer_line": "Shin, hips tight, control arm",
         "distractors": {
@@ -688,10 +689,11 @@
           "trap": [
             "Release free leg for comfort"
           ]
-        }
+        },
+        "id": "59f5b284"
       },
       {
-        "question": "How do you shut down the opponent's attempt to roll through the omoplata?",
+        "question": "Omoplata, bottom, they try to roll through: how do you shut it down?",
         "answer": "The forward roll is actually an opportunity rather than a threat when properly managed. Maintain your shin pressure across their back as they initiate the roll and follow them through it. Use your grip on their belt or hip to control the speed and direction of the roll. As they complete the roll, you should end up on top with options to either maintain the omoplata position, sweep to mount, or transition to back control by following their momentum.",
         "answer_line": "Follow roll, sweep to top",
         "distractors": {
@@ -702,7 +704,8 @@
           "trap": [
             "Hold the lock mid-roll, fight"
           ]
-        }
+        },
+        "id": "e676f1d4"
       },
       {
         "question": "What grip priorities should you establish in omoplata control bottom?",
@@ -719,7 +722,7 @@
         }
       },
       {
-        "question": "How do you apply shoulder pressure while staying safe from counters in omoplata bottom?",
+        "question": "Omoplata: how do you apply shoulder pressure while staying safe?",
         "answer": "Apply pressure by sitting up perpendicular to their body while maintaining your leg across their back. Lean away from them slightly to increase shoulder rotation while keeping your hips close. Control their hip with your near hand to prevent them from turning into you. Your free leg should be posted or hooking their far hip for stability. Apply pressure gradually and be ready to transition to the sweep or back take if they attempt to roll rather than tap.",
         "answer_line": "Perpendicular, lean, hip control",
         "distractors": {
@@ -730,10 +733,11 @@
           "trap": [
             "Release hip grip to sit up"
           ]
-        }
+        },
+        "id": "8644c8ae"
       },
       {
-        "question": "Your opponent is pulling their arm out of the omoplata - what immediate adjustments do you make?",
+        "question": "Omoplata, bottom, they pull their arm out: what do you do right away?",
         "answer": "If the arm begins extracting, immediately increase leg pressure by driving your knee toward the mat across their back. If extraction continues, transition immediately rather than chasing the lost position. The most direct option is to throw for a triangle choke since their head is already between your legs. Alternatively, switch to an armbar by swinging your leg over their face while controlling their wrist. The key is recognizing early and transitioning before they fully escape rather than fighting to maintain a compromised omoplata.",
         "answer_line": "Drive knee, switch to triangle",
         "distractors": {
@@ -744,10 +748,11 @@
           "trap": [
             "Chase the arm to re-secure"
           ]
-        }
+        },
+        "id": "2549fbac"
       },
       {
-        "question": "How should you manage energy expenditure while attacking from omoplata control bottom?",
+        "question": "Omoplata, bottom: how do you manage your energy while attacking?",
         "answer": "Use gravity and body mechanics rather than muscular effort to maintain control. Keep your hips heavy against their shoulder and let your leg weight do the work across their back. Avoid constant squeezing or gripping which rapidly depletes your energy. Stay relaxed between attack attempts and explode only when executing sweeps or transitions. The position should drain your opponent's energy as they work to escape while you conserve energy by using efficient positioning.",
         "answer_line": "Use gravity, not muscle",
         "distractors": {
@@ -758,10 +763,11 @@
           "trap": [
             "Relax and release shin pressure"
           ]
-        }
+        },
+        "id": "9fcbf81c"
       },
       {
-        "question": "Your opponent partially postures and creates some distance - how do you recover control?",
+        "question": "Omoplata, they partly posture and make distance: how do you recover?",
         "answer": "When they create space by partial posturing, use your grip on their belt or hip to pull yourself toward them rather than trying to pull them down. Simultaneously increase shin pressure across their back. If they achieve significant posture, this is the trigger to sweep rather than insist on pulling them back down. Use their elevated posture against them by executing the omoplata sweep, driving forward as they rise and following through to mount or side control. Alternatively, if they pull the arm free, immediately transition to triangle or armbar.",
         "answer_line": "Pull in or sweep on posture",
         "distractors": {
@@ -772,7 +778,8 @@
           "trap": [
             "Release leg to let them stand"
           ]
-        }
+        },
+        "id": "acc66334"
       }
     ],
     "clips": [

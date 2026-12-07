@@ -179,7 +179,7 @@
     ],
     "flashcards": [
       {
-        "question": "Hindulotine to Anaconda Choke: what does recognize the evidence limit require?",
+        "question": "Hindulotine to Anaconda Choke: what evidence backs this continuation?",
         "answer": "Exploratory anaconda-style continuation reported by one practitioner against an unskilled partner, with retained New York and deeper foot/armpit alignment; no instructor endorsement or competitive validation. Anaconda Control/Top labels the controller seat and does not establish a physical sweep or require releasing the legs.",
         "answer_line": "One exploratory practitioner report",
         "distractors": {
@@ -190,10 +190,11 @@
           "trap": [
             "A completed physical sweep"
           ]
-        }
+        },
+        "id": "acefff8a"
       },
       {
-        "question": "Hindulotine to Anaconda Choke: what does identify the starting actor require?",
+        "question": "Hindulotine to Anaconda Choke: who starts with the leg-in control?",
         "answer": "The performer begins as the bottom Hindu Control holder, with the leg-in enclosure already established.",
         "answer_line": "Bottom owns the leg-in control",
         "distractors": {
@@ -204,10 +205,11 @@
           "trap": [
             "A guaranteed submission finish"
           ]
-        }
+        },
+        "id": "d4d6a149"
       },
       {
-        "question": "Hindulotine to Anaconda Choke: what does retain the reported connection require?",
+        "question": "Hindulotine to Anaconda Choke: what connection must you keep?",
         "answer": "The report describes retaining New York during the exploration; releasing the legs is not an established prerequisite.",
         "answer_line": "New York connection stays present",
         "distractors": {
@@ -218,10 +220,11 @@
           "trap": [
             "An instructor-validated sequence"
           ]
-        }
+        },
+        "id": "507fa34a"
       },
       {
-        "question": "Hindulotine to Anaconda Choke: what does protect the high leg require?",
+        "question": "Hindulotine to Anaconda Choke: how do you protect your high leg?",
         "answer": "Keep the raised knee supported and the neck unloaded while assessing any change of alignment.",
         "answer_line": "Hip angle supports the raised knee",
         "distractors": {
@@ -232,10 +235,11 @@
           "trap": [
             "An obligatory release of both legs"
           ]
-        }
+        },
+        "id": "6cd9079b"
       },
       {
-        "question": "Hindulotine to Anaconda Choke: what does recognize the reported alignment require?",
+        "question": "Hindulotine to Anaconda Choke: what adjustment is reported?",
         "answer": "The reported adjustment involves deeper foot-and-armpit alignment. It has not been validated by an instructor or in competition.",
         "answer_line": "Deeper foot-and-armpit alignment",
         "distractors": {
@@ -246,10 +250,11 @@
           "trap": [
             "A completed physical sweep"
           ]
-        }
+        },
+        "id": "5eef3e3a"
       },
       {
-        "question": "Hindulotine to Anaconda Choke: what does interpret the destination require?",
+        "question": "Hindulotine to Anaconda Choke: what does Anaconda Control mean here?",
         "answer": "Anaconda Control/Top is the model's controller-seat label for the candidate configuration. This label does not claim a physical reversal or a submission finish.",
         "answer_line": "Controller seat does not mean sweep",
         "distractors": {
@@ -260,7 +265,8 @@
           "trap": [
             "A guaranteed submission finish"
           ]
-        }
+        },
+        "id": "27165177"
       }
     ],
     "safety_considerations": "Practice cooperatively with controlled movement. Stop at any tap, verbal signal, or distress; release all joint or neck pressure before changing direction. Do not force a trapped knee, shoulder, or neck to preserve the route."
@@ -348,8 +354,10 @@
         "answer": "Stop at a tap, verbal signal, distress, or a loaded joint or neck. Release before changing direction."
       },
       {
-        "question": "Against Hindulotine to Anaconda Choke, does interrupting one grip guarantee a new position?",
-        "answer": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed."
+        "question": "Hindulotine to Anaconda Choke: one grip broken, what do you check?",
+        "answer": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed.",
+        "answer_line": "The remaining body and leg controls",
+        "id": "8910f644"
       }
     ],
     "training_progressions": [

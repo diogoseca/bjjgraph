@@ -68,7 +68,7 @@ description: "How to execute Sit Through to Guard in BJJ. Attacking perspective 
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the optimal timing window for initiating the sit through from turtle?",
+      "name": "Sit Through from turtle: when do you start it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The optimal timing is when your opponent commits their weight forward, typically when attempting a front headlock, driving into you for a flatten attempt, or circling aggressively for back control. This forward commitment prevents them from easily following your lateral movement and creates the space needed for your leg to thread through. Initiating when their weight is neutral or back allows them to follow your rotation and establish back control."
@@ -84,7 +84,7 @@ description: "How to execute Sit Through to Guard in BJJ. Attacking perspective 
     },
     {
       "@type": "Question",
-      "name": "Turtle: they sit heavy on your upper back without committing forward - how do you open it?",
+      "name": "Turtle, they sit heavy but don't commit forward: how do you open it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Use feints and movement to draw them forward. Push back into them slightly then suddenly release, or threaten a granby roll to make them commit weight forward to prevent it. You can also shift your weight toward one side, inviting them to follow, then execute the sit through to the opposite side when they commit. The goal is to convert their neutral pressure into directional commitment you can exploit."
@@ -92,7 +92,7 @@ description: "How to execute Sit Through to Guard in BJJ. Attacking perspective 
     },
     {
       "@type": "Question",
-      "name": "How do you defend against the guillotine threat during the sit through rotation?",
+      "name": "Sit Through from turtle, guillotine threat: how do you defend?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Keep your chin tucked tightly to your chest throughout the entire movement. Your shoulder on the posting-arm side naturally protects one side of your neck, while the tucked chin protects the front and opposite side. If opponent does secure a guillotine grip, continue the rotation to get your body past their choking arm rather than stopping mid-movement, as stopping gives them time to lock the submission."
@@ -100,7 +100,7 @@ description: "How to execute Sit Through to Guard in BJJ. Attacking perspective 
     },
     {
       "@type": "Question",
-      "name": "Your sit through from turtle keeps getting followed for the back: what do you change?",
+      "name": "Sit Through, they follow to your back: what do you change?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The counter indicates your framing arm is insufficient or your timing is off. First, ensure you establish a strong frame before initiating. Second, verify you're only attempting when opponent's weight commits forward. Third, consider chaining techniques: if they successfully follow, immediately transition to a second sit through in the opposite direction or chain into a granby roll using their forward momentum against them. The combination of better framing and chained escapes makes following much harder."
@@ -108,7 +108,7 @@ description: "How to execute Sit Through to Guard in BJJ. Attacking perspective 
     },
     {
       "@type": "Question",
-      "name": "After the sit through from turtle, what decides closed guard versus half guard?",
+      "name": "Sit Through from turtle: what decides closed guard or half guard?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The decision depends on where your threading leg ends up relative to opponent's body. If your leg clears completely past their hips and you can get your second leg around them, close your guard. If opponent's leg gets caught between yours during the rotation, immediately lock half guard rather than fighting for the full close. Also consider your preferred game: if you are stronger from half guard, intentionally target that position by controlling their leg during the rotation."

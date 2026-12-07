@@ -297,7 +297,7 @@
         }
       },
       {
-        "question": "Why keep at least one leg touching your opponent throughout guard recovery?",
+        "question": "Double Sleeve Guard recovery: what leg contact do you keep?",
         "answer": "Continuous leg contact prevents the opponent from freely disengaging and resetting at a distance where they can choose their passing angle without resistance. If both legs lose contact simultaneously during the transition from extended to retracted position, the passer can step laterally, redirect around the legs, or drive directly through the gap. Maintaining at least one shin, foot, or knee touching the opponent ensures you retain some ability to track their movement and redirect your recovery to match their passing direction.",
         "answer_line": "Keep at least one leg touching",
         "distractors": {
@@ -308,7 +308,8 @@
           "trap": [
             "Release legs to reset distance"
           ]
-        }
+        },
+        "id": "ec72dccf"
       },
       {
         "question": "They post a hand on your hip to block your hip escape during recovery—how do you adjust?",

@@ -454,7 +454,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the earliest cue that they will attempt the hip escape from mounted crucifix?",
+        "question": "Mounted Crucifix: what is the earliest cue they will hip escape?",
         "answer": "The earliest cue is the opponent firmly planting both feet on the mat and loading their hips by pressing their lower back into the ground. This preparatory position is necessary to generate bridging force and typically occurs one to two seconds before the explosive movement. Secondary cues include changes in breathing pattern, subtle hip rocking, and core tensing. Recognizing these preparatory movements allows you to preemptively tighten control before the escape begins.",
         "answer_line": "Feet planted, hips loading",
         "distractors": {
@@ -465,10 +465,11 @@
           "trap": [
             "Wait for the bridge to react"
           ]
-        }
+        },
+        "id": "f0517c5d"
       },
       {
-        "question": "How should you adjust your weight distribution when you feel the opponent begin to bridge?",
+        "question": "Mounted Crucifix, they start to bridge: how do you adjust your weight?",
         "answer": "Immediately drive your weight forward and down, lowering your center of gravity toward their chest while squeezing knees tight. Avoid posting hands on the mat if possible, as this lifts weight off the opponent. Instead, use your chest pressure and hip heaviness to absorb the bridge. If the bridge has a directional component, shift your weight slightly toward the opposite side to counter the lateral force while maintaining leg entanglement on the trapped arms.",
         "answer_line": "Drop weight forward, squeeze knees",
         "distractors": {
@@ -479,10 +480,11 @@
           "trap": [
             "Rise up on your hands"
           ]
-        }
+        },
+        "id": "8fbd8abe"
       },
       {
-        "question": "When should you abandon maintaining mounted crucifix and transition to back control instead?",
+        "question": "Mounted Crucifix: when do you let it go and take the back?",
         "answer": "Transition to back control when the opponent's hip escape has created more than approximately thirty degrees of angular displacement and their arm is beginning to slide free from your leg entanglement. At this point, maintaining crucifix requires fighting against their momentum, while following the direction of their escape naturally positions you for back hooks. The opponent's own escape movement provides the momentum for your transition. Recognizing this tipping point and committing to back control preserves dominant position rather than losing control entirely.",
         "answer_line": "30-degree shift, arm slipping",
         "distractors": {
@@ -493,10 +495,11 @@
           "trap": [
             "Chase a straight armbar instead"
           ]
-        }
+        },
+        "id": "66c8944c"
       },
       {
-        "question": "They time their crucifix escapes to your submission setups; how do you break that pattern?",
+        "question": "Crucifix top, they time escapes to your setups: how do you break it?",
         "answer": "Vary your attack rhythm by feinting submissions without fully committing, forcing the opponent to react defensively without receiving the weight shift they rely on for escape timing. Alternate between genuine submission threats and pressure maintenance phases so the opponent cannot predict when the weight shift will occur. You can also bait the escape by simulating a weight shift and then immediately tightening control when they initiate the bridge, catching them in a compromised position with depleted energy.",
         "answer_line": "Feint attacks, vary the rhythm",
         "distractors": {
@@ -507,7 +510,8 @@
           "trap": [
             "Commit fully to every setup"
           ]
-        }
+        },
+        "id": "ed409085"
       }
     ],
     "training_progressions": [

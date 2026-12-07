@@ -56,7 +56,7 @@ description: "How to defend against Float Passing in BJJ. Recognition cues, defe
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why is defending float passing fundamentally different from defending pressure passing?",
+      "name": "Float Passing, defending: how does it differ from pressure passing?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Against pressure passing, the defender uses frames to create space against heavy weight and drives. Against float passing, there is no heavy pressure to frame against, so the defender must instead focus on tracking the passer's lateral movement with hip adjustments, maintaining connection points through grips and hooks, and creating offensive threats that disrupt the floating rhythm. The defensive priority shifts from space creation to movement matching and connection maintenance."
@@ -64,7 +64,7 @@ description: "How to defend against Float Passing in BJJ. Recognition cues, defe
     },
     {
       "@type": "Question",
-      "name": "What is the single most important body mechanic for tracking a float passer's lateral movement?",
+      "name": "Float pass defense: what main body mechanic tracks their movement?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Hip escaping to follow the passer's direction is the most critical mechanic. Your hips must lead all defensive adjustments because they position your legs between you and the passer. Upper body rotation alone cannot keep your guard structure aligned with a circling opponent. By hip escaping toward the side the passer is moving to, your legs naturally stay as barriers in their path. This is why float passers specifically look for moments when the defender's hips stop moving as their primary passing windows."
@@ -72,7 +72,7 @@ description: "How to defend against Float Passing in BJJ. Recognition cues, defe
     },
     {
       "@type": "Question",
-      "name": "When during the float passer's movement cycle is the best time to attempt a sweep?",
+      "name": "Float Passing, bottom: when is the best time to attempt a sweep?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The optimal sweep timing is during the passer's direction change, when they transition from circling one direction to the other. At this moment, their base narrows as their feet come together, their weight shifts to redistribute for the new direction, and their grip adjustments may momentarily loosen. Attacking with a sweep that aligns with their existing momentum during this transition catches them at their most vulnerable. Attempting sweeps during their stable circling phase, when base is wide and balance is centered, has a much lower success rate."
@@ -80,7 +80,7 @@ description: "How to defend against Float Passing in BJJ. Recognition cues, defe
     },
     {
       "@type": "Question",
-      "name": "They are float passing and you have no upper body grips — minimum viable defense?",
+      "name": "Float Passing, no upper body grips: what is your minimum defense?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Your minimum viable defense without upper body grips is active feet on their hips combined with constant hip adjustment to track their movement. Place both feet on their hip bones with your knees slightly bent, creating a pushing frame that controls distance. As they circle, pivot your hips to keep both feet aimed at their centerline. This prevents them from closing distance for the pass. From this feet-on-hips position, you can work to re-establish grips on their sleeves or collar when they reach to adjust your legs, converting a survival position back into an active guard."
@@ -88,7 +88,7 @@ description: "How to defend against Float Passing in BJJ. Recognition cues, defe
     },
     {
       "@type": "Question",
-      "name": "How do you adjust guard retention when the float passer drops from standing to combat base?",
+      "name": "Float Passing, they drop to combat base: how do you adjust guard?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When the passer drops to combat base, their floating range decreases but their proximity increases. Shift from distance-management defense to close-range retention by inserting a knee shield or shin frame across their hip line. Establish collar and sleeve grips more aggressively since they are now within range. The combat base float is slower and more predictable than standing float, so you can use butterfly hooks or lasso guard to create entanglements that are harder for them to circle out of. Their lower position also makes them more vulnerable to collar drags and arm drags."

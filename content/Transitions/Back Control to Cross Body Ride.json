@@ -455,7 +455,7 @@
     ],
     "flashcards": [
       {
-        "question": "What earliest cue tells you they're taking a cross body ride rather than just adjusting hooks?",
+        "question": "Back Control: what first cue says cross body ride, not a hook reset?",
         "answer": "The earliest cue is feeling the opponent's hips begin rotating laterally while their chest pressure remains constant or increases on your back. A hook adjustment feels like the opponent's legs momentarily disengage and re-engage from the same direction. A cross body ride transition feels like the opponent's lower body is swinging to one side while their upper body stays pinned to your back. The harness grip also typically tightens noticeably as they prepare for the rotational shift.",
         "answer_line": "Hips rotate, chest pressure holds",
         "distractors": {
@@ -466,10 +466,11 @@
           "trap": [
             "Roll toward the swinging legs"
           ]
-        }
+        },
+        "id": "a0afdd26"
       },
       {
-        "question": "Why escape during the shift to cross body ride rather than after it's established?",
+        "question": "Shift to cross body ride: what makes escaping now easier than later?",
         "answer": "During the transition, the opponent's base is temporarily compromised because they are between two stable positions. Their hooks are disengaged, their hips are moving, and their weight distribution is shifting from behind to beside you. This creates approximately a one to two second window where their ability to follow your defensive movement is reduced. Once cross body ride is fully established with chest pressure, near-side knee, and far-side base, the three control points create a stable tripod that is dramatically harder to disrupt.",
         "answer_line": "Their base is briefly unstable",
         "distractors": {
@@ -480,10 +481,11 @@
           "trap": [
             "Settled ride is easier to break"
           ]
-        }
+        },
+        "id": "e3adc3b4"
       },
       {
-        "question": "Your opponent has full cross body ride—what is your first defensive priority?",
+        "question": "Cross body ride, they have it fully: what do you protect first?",
         "answer": "First priority is protecting your neck and near-side arm by keeping your chin tucked and elbows tight to your ribs. Second priority is preventing the opponent from flattening you by maintaining knee elevation and hip mobility. Third priority is creating movement through small hip adjustments that prevent the opponent from settling their weight. Fourth priority is chaining escape attempts using sit-outs, hip escapes, and granby rolls in combination rather than committing to single efforts. Accept that escape from consolidated cross body ride requires patience and chained attempts rather than a single explosive movement.",
         "answer_line": "Protect neck and near-side arm",
         "distractors": {
@@ -494,10 +496,11 @@
           "trap": [
             "Turn belly-down to bridge out"
           ]
-        }
+        },
+        "id": "078466fd"
       },
       {
-        "question": "How does your cross body ride defense change depending on which side they arrive from?",
+        "question": "Cross body ride, they arrive from one side: which way do you sit out?",
         "answer": "The defensive principles remain the same regardless of side, but the direction of your escape attempts must match the side of the transition. Your sit-out should be directed toward the same side the opponent is arriving from, as this turns you to face them before they consolidate. Your hip escape should be directed away from their arriving knee to create maximum separation. The near-side arm on the side they are arriving from is the arm most at risk for isolation, so prioritize tucking that elbow even more tightly than the far arm.",
         "answer_line": "Sit-out toward their arriving side",
         "distractors": {
@@ -508,7 +511,8 @@
           "trap": [
             "Turn belly-down to face away"
           ]
-        }
+        },
+        "id": "1b65a45c"
       }
     ],
     "training_progressions": [

@@ -92,7 +92,7 @@ description: "How to execute Body Triangle Lock in BJJ. Attacking perspective wi
     },
     {
       "@type": "Question",
-      "name": "They turn into you as you release your hook to thread the body triangle: how do you respond?",
+      "name": "Body Triangle, they turn in as you release a hook: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Use your Gift Wrap arm control to pull their trapped shoulder back toward you, preventing the turn. If they successfully turn despite this, abandon the body triangle attempt and follow them to technical mount while maintaining the Gift Wrap. Do not force the triangle against a turning opponent as you will lose position."
@@ -100,7 +100,7 @@ description: "How to execute Body Triangle Lock in BJJ. Attacking perspective wi
     },
     {
       "@type": "Question",
-      "name": "What is the optimal timing window to initiate the body triangle thread?",
+      "name": "Body Triangle: when is the best moment to start the leg thread?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The optimal window is when the opponent is settled and not actively escaping, such as after an exhale or a failed escape attempt. Other good moments are when they pause to recover or are focused on defending their neck rather than moving their hips. Initiating during explosive movement often results in lost position."
@@ -108,7 +108,7 @@ description: "How to execute Body Triangle Lock in BJJ. Attacking perspective wi
     },
     {
       "@type": "Question",
-      "name": "Where on their torso should the body triangle sit for best effect and safety?",
+      "name": "Body Triangle: where on their torso should it sit?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Position the body triangle across the lower ribcage and upper abdomen area, below the floating ribs. This provides maximum hip control while avoiding injury risk to the floating ribs. Squeezing across the floating ribs can cause fractures and should be avoided in training."

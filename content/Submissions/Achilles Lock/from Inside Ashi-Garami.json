@@ -277,10 +277,11 @@
     ],
     "flashcards": [
       {
-        "question": "What distinguishes the Achilles Lock from the Straight Ankle Lock mechanically?",
+        "question": "Achilles Lock: what sets it apart from the Straight Ankle Lock?",
         "answer": "The Achilles Lock compresses the Achilles tendon with the blade of the forearm driven across it, while the Straight Ankle Lock hyperextends the ankle joint. The corpus disambiguates them by mechanism, and the finishing details follow from that difference.",
         "safety_critical": false,
-        "answer_line": "Compression, not hyperextension"
+        "answer_line": "Compression, not hyperextension",
+        "id": "cf12634f"
       },
       {
         "question": "What is the required order of operations for this finish?",
@@ -301,10 +302,11 @@
         "answer_line": "The tendon fails without warning"
       },
       {
-        "question": "What does the blade need to be resting on, and what happens if it is not?",
+        "question": "Achilles Lock: what must your forearm blade rest on?",
         "answer": "The sharp radial edge of the forearm must sit directly on the Achilles tendon. If it slides into the soft belly of the calf, the pressure becomes a painful squeeze rather than a submission, and the opponent is warned while you have nothing.",
         "safety_critical": false,
-        "answer_line": "The tendon, never the calf"
+        "answer_line": "The tendon, never the calf",
+        "id": "6b11ffa2"
       },
       {
         "question": "In what order do you release this submission?",
@@ -436,10 +438,11 @@
         "answer_line": "Knee rotation, before they pinch"
       },
       {
-        "question": "How do you tell an Achilles Lock from a heel hook, and why does it matter?",
+        "question": "Achilles Lock vs heel hook: what sets their forces apart?",
         "answer": "An Achilles Lock puts the blade of the forearm across the back of the ankle and compresses; a heel hook captures the heel and rotates. It matters because counter-rotating against a compression attack achieves nothing and can feed you straight into a real heel hook grip.",
         "safety_critical": true,
-        "answer_line": "Blade compresses; hook rotates"
+        "answer_line": "Blade compresses; hook rotates",
+        "id": "24e0294c"
       }
     ],
     "training_progressions": [

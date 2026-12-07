@@ -74,7 +74,7 @@ description: "Master the attacking mechanics of the Underhook from Knee Shield. 
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the optimal timing window for initiating the underhook attempt from knee shield?",
+      "name": "Underhook, Knee Shield: when do you start the underhook attempt?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The best timing window occurs when the opponent shifts their weight forward during a passing attempt or adjusts their grips. Look for moments when they drive into your knee shield—this forward commitment means they cannot immediately retract to counter your underhook. You can also create the window by pushing outward with the knee shield and then dropping it as they push back, using their forward momentum against them. Attempting the underhook while the opponent is settled with balanced weight and both hands controlling your upper body has the lowest success rate."
@@ -82,7 +82,7 @@ description: "Master the attacking mechanics of the Underhook from Knee Shield. 
     },
     {
       "@type": "Question",
-      "name": "What conditions must exist before you attempt the underhook from knee shield?",
+      "name": "Knee Shield: what must be in place before the underhook?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Four conditions should be present: First, you need at least one controlling grip on the opponent's upper body to prevent their crossface during the transition. Second, your hips must be mobile and not flattened to the mat, giving you the ability to turn into the opponent. Third, your near-side arm must have a clear swimming path under their armpit, meaning their elbow is not pinned tight to their body. Fourth, your bottom leg hook should be secure to maintain the half guard structure—losing the hook during the underhook attempt results in a complete guard pass."
@@ -90,7 +90,7 @@ description: "Master the attacking mechanics of the Underhook from Knee Shield. 
     },
     {
       "@type": "Question",
-      "name": "What is the most critical mechanical detail that separates a successful underhook from a failed one?",
+      "name": "Underhook, Knee Shield: how far must your arm reach to make it work?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Depth of penetration is the single most important mechanical factor. The underhook must reach past the opponent's armpit to their far shoulder blade or lat muscle. A shallow underhook that only reaches the near hip provides no meaningful leverage for sweeps and is easily countered by a whizzer. The depth is achieved by turning your shoulder inward and driving it under the opponent's armpit while simultaneously pressing your head against their chest to create the angle needed for deep penetration past the armpit."
@@ -98,7 +98,7 @@ description: "Master the attacking mechanics of the Underhook from Knee Shield. 
     },
     {
       "@type": "Question",
-      "name": "Your underhook attempt stalls because the opponent establishes a strong whizzer—how do you adjust?",
+      "name": "Knee Shield underhook, they get a strong whizzer: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Do not fight the whizzer head-on by trying to muscle through it. Instead, immediately drop your level and transition to a deep half guard entry, diving under the opponent's base and using their forward whizzer pressure against them. Alternatively, if you still have your knee shield partially in place, reset to full knee shield by pulling your arm back and re-establishing the frame. The worst response is to remain in a halfway position with a compromised underhook and no knee shield, as this leaves you vulnerable to both flattening and passing."
@@ -106,7 +106,7 @@ description: "Master the attacking mechanics of the Underhook from Knee Shield. 
     },
     {
       "@type": "Question",
-      "name": "What grip configuration provides the highest success rate for the underhook entry?",
+      "name": "Knee Shield underhook entry: which grip works best?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "In gi, a cross collar grip with your outside hand provides the strongest control during the transition because it prevents the opponent from posturing away and gives you pulling power to assist the underhook entry. In no-gi, controlling the opponent's far wrist or tricep with your outside hand serves a similar purpose. The near-side hand should be framing on their bicep before swimming through—this frame monitors the space and converts directly into the underhook motion without a grip change that could telegraph your intention to the opponent."
@@ -114,7 +114,7 @@ description: "Master the attacking mechanics of the Underhook from Knee Shield. 
     },
     {
       "@type": "Question",
-      "name": "In what direction should you apply force when driving for the underhook and elevating to Dogfight?",
+      "name": "Knee Shield underhook to Dogfight: which direction do you drive?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The primary force vector should be diagonal—forward and slightly upward through the underhook side. Drive your shoulder under and past the opponent's armpit while simultaneously pressing your head into their chest and your hips forward. This diagonal vector is critical because a purely horizontal drive gets stuffed by the crossface, while a purely upward drive lifts you into an unstable position without forward pressure. The diagonal creates a wedge effect that is extremely difficult for the top player to counter with either crossface or whizzer alone."

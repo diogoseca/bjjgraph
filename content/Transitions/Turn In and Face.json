@@ -271,7 +271,7 @@
         }
       },
       {
-        "question": "Your opponent begins inserting back hooks as you initiate the turn — how do you adjust?",
+        "question": "Turn In and Face, they insert back hooks: how do you adjust?",
         "answer": "Accelerate the rotation to complete the full turn before both hooks are established. If one hook enters during the turn, continue rotating past the facing position into a seated guard and immediately begin back escape protocols by fighting the bottom hook first. Do not abandon the turn and return to turtle, as you will end up in a worse position with partial back control already established.",
         "answer_line": "Accelerate turn, fight bottom hook",
         "distractors": {
@@ -282,7 +282,8 @@
           "trap": [
             "Abandon turn, return to turtle"
           ]
-        }
+        },
+        "id": "4c3fafab"
       },
       {
         "question": "What are the critical mechanical details of the knee-drive rotation?",
@@ -299,7 +300,7 @@
         }
       },
       {
-        "question": "After your turn in and face, they drive chest pressure—what is your immediate response?",
+        "question": "Turn In and Face, they drive chest pressure: what do you do, in order?",
         "answer": "Establish inside frames immediately with both forearms against the opponent's chest and shoulders to prevent them from closing distance. Then execute a sharp hip escape away from the opponent while maintaining frame contact to create space for leg insertion. The frames must be the immediate priority — without them, the opponent converts to side control or mount before guard can be recovered.",
         "answer_line": "Frames first, then hip escape",
         "distractors": {
@@ -310,10 +311,11 @@
           "trap": [
             "Push straight back with arms"
           ]
-        }
+        },
+        "id": "39803806"
       },
       {
-        "question": "From buggy choke bottom, how do you choose turn in and face over sitting to half guard?",
+        "question": "Buggy Choke bottom: when do you pick Turn In and Face over half guard?",
         "answer": "Turn In and Face is optimal when you retain enough posture and hip mobility to generate rotational momentum, and the opponent's body pressure has not fully flattened you. Sit to half guard is preferable when body pressure is heavy but grips are relatively shallow, as the sitting motion requires less rotational space. If fully flattened with deep grips and heavy pressure, accepting a controlled transition to back control may be the best option.",
         "answer_line": "Turn if mobile, not flattened",
         "distractors": {
@@ -324,10 +326,11 @@
           "trap": [
             "Turn even when fully flattened"
           ]
-        }
+        },
+        "id": "f52cabbb"
       },
       {
-        "question": "What defensive structure must you establish immediately upon completing the rotation?",
+        "question": "Turn In and Face: which frames do you set right after turning?",
         "answer": "Inside frames with both forearms positioned against the opponent's chest, biceps, and shoulder line. These frames create a defensive barrier that prevents the opponent from closing distance for side control, re-establishing the buggy choke angle, or converting to a front headlock or guillotine. The frames also create the space necessary for the subsequent hip escape and guard insertion sequence.",
         "answer_line": "Inside frames on chest and arms",
         "distractors": {
@@ -338,10 +341,11 @@
           "trap": [
             "Push away with straight arms"
           ]
-        }
+        },
+        "id": "1b2cba0e"
       },
       {
-        "question": "They drop the buggy choke and shoot a guillotine mid-turn—what is your counter?",
+        "question": "Turn In and Face, they switch to a guillotine: what is your counter?",
         "answer": "Keep your chin tucked throughout the rotation to limit neck exposure. If you feel guillotine grips establishing, immediately swim your near arm to an underhook position which blocks the chin strap and prevents the lock from closing. If the guillotine is partially locked, continue the turn to face the opponent and pass your head to the choke side while applying shoulder pressure to break the grip open.",
         "answer_line": "Chin tucked, swim to underhook",
         "distractors": {
@@ -352,10 +356,11 @@
           "trap": [
             "Pull the head back for space"
           ]
-        }
+        },
+        "id": "0019f50e"
       },
       {
-        "question": "What chain attacks should you prepare if the initial turn stalls mid-rotation?",
+        "question": "Turn In and Face, the turn stalls mid-rotation: what do you switch to?",
         "answer": "If the turn stalls at a half-rotation, immediately switch to a sit-through by kicking the near leg through to land in seated guard. If hip mobility is compromised, drop to a hip escape on the side you have partially rotated to and work to insert a knee shield for half guard recovery. The key principle is never returning to the original turtle position — any forward progress should be converted to an alternative escape pathway rather than abandoned.",
         "answer_line": "Kick through to seated guard",
         "distractors": {
@@ -366,7 +371,8 @@
           "trap": [
             "Reset all the way back to turtle"
           ]
-        }
+        },
+        "id": "7470b3b8"
       }
     ],
     "safety_considerations": "Turn In and Face involves rapid rotational movement of the neck and spine under load while a choking grip may still be partially engaged. Practice the rotation slowly at first to avoid neck strain from twisting against an active choke. Partners should release choking pressure progressively as the defender initiates the turn during drilling. There is a brief moment during mid-rotation where the choke may momentarily tighten before the angle collapses — practitioners with neck injuries or cervical spine issues should communicate this to training partners and use reduced resistance. Tap immediately if the choke tightens beyond safe tolerance during the turn rather than forcing through the rotation.",

@@ -98,7 +98,7 @@ description: "How to execute Turn In and Face in BJJ. Attacking perspective with
     },
     {
       "@type": "Question",
-      "name": "Your opponent begins inserting back hooks as you initiate the turn — how do you adjust?",
+      "name": "Turn In and Face, they insert back hooks: how do you adjust?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Accelerate the rotation to complete the full turn before both hooks are established. If one hook enters during the turn, continue rotating past the facing position into a seated guard and immediately begin back escape protocols by fighting the bottom hook first. Do not abandon the turn and return to turtle, as you will end up in a worse position with partial back control already established."
@@ -114,7 +114,7 @@ description: "How to execute Turn In and Face in BJJ. Attacking perspective with
     },
     {
       "@type": "Question",
-      "name": "After your turn in and face, they drive chest pressure—what is your immediate response?",
+      "name": "Turn In and Face, they drive chest pressure: what do you do, in order?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Establish inside frames immediately with both forearms against the opponent's chest and shoulders to prevent them from closing distance. Then execute a sharp hip escape away from the opponent while maintaining frame contact to create space for leg insertion. The frames must be the immediate priority — without them, the opponent converts to side control or mount before guard can be recovered."

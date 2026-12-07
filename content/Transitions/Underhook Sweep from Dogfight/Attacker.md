@@ -80,7 +80,7 @@ description: "Execute the Underhook Sweep from Dogfight to reverse position in B
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How deep must the underhook be for the dogfight sweep, and why does a shallow one fail?",
+      "name": "Dogfight underhook sweep: how deep must your underhook reach?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The underhook must reach at minimum the opponent's far lat, ideally their far shoulder blade. A shallow underhook that only contacts the near hip or ribcage lacks sufficient lever length to generate the rotational force needed to topple the opponent over their trapped knee. The deeper the underhook penetrates, the greater the mechanical advantage and the harder it is for the opponent to strip the grip through whizzer pressure."
@@ -88,7 +88,7 @@ description: "Execute the Underhook Sweep from Dogfight to reverse position in B
     },
     {
       "@type": "Question",
-      "name": "Why must you control the opponent's far-side hip, knee, or ankle before initiating the drive?",
+      "name": "Dogfight sweep: why control their far hip, knee or ankle first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Far-side control removes the opponent's primary defense against the sweep—posting their far hand or leg to create a tripod base. Without this control, even a powerful drive is easily stopped by a simple far-side post. Controlling the far side collapses their base from a stable triangle to an unstable line, making the diagonal drive effective with significantly less force required."
@@ -96,7 +96,7 @@ description: "Execute the Underhook Sweep from Dogfight to reverse position in B
     },
     {
       "@type": "Question",
-      "name": "They post their far hand wide to defend your dogfight underhook sweep: how do you respond?",
+      "name": "Dogfight underhook sweep, they post their far hand wide: what now?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The wide far-hand post exposes their far side and creates an immediate back take opportunity. Rather than forcing the sweep against their reinforced base, circle your underhook toward a seatbelt grip, drive your chest into their exposed back, and begin establishing back control. The wide post that defends the sweep simultaneously removes their primary defense against the back take, creating a built-in offensive chain."
@@ -104,7 +104,7 @@ description: "Execute the Underhook Sweep from Dogfight to reverse position in B
     },
     {
       "@type": "Question",
-      "name": "What force direction finishes the dogfight underhook sweep, and why is straight forward weaker?",
+      "name": "Dogfight underhook sweep: which direction do you drive to finish?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The optimal force direction is diagonal—across the opponent's centerline and over their trapped knee. A straight-forward drive attacks the opponent's strongest balance axis, where they can brace against linear force using their entire body structure. The diagonal drive attacks the weakest point in their base, rotating them over the trapped knee where they have no posting ability, converting the contest from a strength match into a leverage-based technique."
@@ -112,7 +112,7 @@ description: "Execute the Underhook Sweep from Dogfight to reverse position in B
     },
     {
       "@type": "Question",
-      "name": "Where should your primary force generation come from during the explosive drive phase?",
+      "name": "Dogfight underhook sweep: where does your drive force come from?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The primary force should come from your outside posting leg, driving off the ball of your foot with an explosive hip drive forward. The underhook arm provides direction and connection but not the primary force. Generating power through leg drive produces significantly more force than arm pulling, fatigues more slowly, and does not telegraph the sweep through visible upper-body strain that alerts the opponent."
@@ -120,7 +120,7 @@ description: "Execute the Underhook Sweep from Dogfight to reverse position in B
     },
     {
       "@type": "Question",
-      "name": "They drive in with heavy whizzer and crossface as you set the dogfight sweep: what adjustment?",
+      "name": "Dogfight sweep, they drive with whizzer and crossface: what now?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Rather than fighting their forward pressure head-on, redirect it by either entering deep half guard underneath their momentum or by absorbing the drive momentarily and timing a counter-sweep as their weight shifts past their base. If the whizzer pressure is manageable, use their forward commitment against them by loading your drive in the opposite direction of their force, catching them off-balance as their center of gravity moves too far forward."

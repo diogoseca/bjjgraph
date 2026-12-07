@@ -68,7 +68,7 @@ description: "The bottom closed-guard player establishes the leg-in Hindu head e
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Closed Guard to Hindulotine: what does start from closed guard require?",
+      "name": "Closed Guard to Hindulotine, bottom: how are you facing at the start?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Begin as the bottom closed-guard player with both players facing one another."
@@ -76,7 +76,7 @@ description: "The bottom closed-guard player establishes the leg-in Hindu head e
     },
     {
       "@type": "Question",
-      "name": "Closed Guard to Hindulotine: what does control the head safely require?",
+      "name": "Closed Guard to Hindulotine: how do you control the head safely?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Establish comfortable head control while avoiding forced neck rotation."
@@ -84,7 +84,7 @@ description: "The bottom closed-guard player establishes the leg-in Hindu head e
     },
     {
       "@type": "Question",
-      "name": "Closed Guard to Hindulotine: what does make space for the leg require?",
+      "name": "Closed Guard to Hindulotine: what movement makes space for the leg?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Adjust the hips to create space for the taught leg-in arrangement while keeping the raised knee supported."
@@ -92,7 +92,7 @@ description: "The bottom closed-guard player establishes the leg-in Hindu head e
     },
     {
       "@type": "Question",
-      "name": "Closed Guard to Hindulotine: what does establish the leg-in enclosure require?",
+      "name": "Closed Guard to Hindulotine: how do you form the leg-in enclosure?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Bring the leg into the Hindu Control head enclosure without forcing the knee or adding spinal torque."
@@ -100,7 +100,7 @@ description: "The bottom closed-guard player establishes the leg-in Hindu head e
     },
     {
       "@type": "Question",
-      "name": "Closed Guard to Hindulotine: what does confirm hindu control require?",
+      "name": "Closed Guard to Hindulotine: who holds the finished enclosure?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Recognize Hindulotine/Bottom only when the leg-in control is established; the legacy position identity is retained."
@@ -108,7 +108,7 @@ description: "The bottom closed-guard player establishes the leg-in Hindu head e
     },
     {
       "@type": "Question",
-      "name": "Closed Guard to Hindulotine: what does pause before finishing require?",
+      "name": "Closed Guard to Hindulotine: what do you get before a separate finish?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Stop at the control checkpoint. If the enclosure fails, recognize ordinary closed or open guard before trying another action."

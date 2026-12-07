@@ -74,7 +74,7 @@ description: "How to execute Triangle to Armbar in BJJ. Attacking perspective wi
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why is the triangle to armbar transition considered a high-percentage attack combination?",
+      "name": "Triangle to Armbar: what makes this combination high-percentage?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The transition is high-percentage because defending the triangle choke naturally positions the opponent's arm in vulnerable placement for the armbar. The leg control established during the triangle remains intact during the transition, preventing escape. The opponent's defensive focus on relieving choking pressure creates cognitive distraction from the developing armbar threat, and the trapped arm is already isolated inside the triangle configuration, eliminating the most difficult step of any armbar attack."
@@ -82,7 +82,7 @@ description: "How to execute Triangle to Armbar in BJJ. Attacking perspective wi
     },
     {
       "@type": "Question",
-      "name": "What is the primary timing indicator that signals readiness to transition from triangle to armbar?",
+      "name": "Triangle: what is the main sign it's time to go to the armbar?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The primary indicator is when the opponent commits their trapped arm to a defensive action inside the triangle, typically framing against your thigh, pushing on your hip, or attempting to create space to relieve choking pressure. This committed arm movement exposes the limb for overhook isolation. Attempting the transition before the opponent commits to this defense often results in loss of control because the arm is not yet sufficiently exposed."
@@ -90,7 +90,7 @@ description: "How to execute Triangle to Armbar in BJJ. Attacking perspective wi
     },
     {
       "@type": "Question",
-      "name": "Your opponent begins to stack forward aggressively during your pivot to armbar. How do you adjust?",
+      "name": "Triangle to Armbar, they stack you hard: how do you adjust?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When the opponent stacks forward, you have two primary options. First, use their forward momentum to transition to omoplata by releasing the far leg from their neck and swinging it over their back while maintaining arm control. Second, abandon the armbar temporarily and return to tight triangle control, breaking their posture back down with head control grips before resetting the angle. The key is recognizing the stack early and flowing to the appropriate response rather than forcing the armbar against strong forward pressure."
@@ -106,7 +106,7 @@ description: "How to execute Triangle to Armbar in BJJ. Attacking perspective wi
     },
     {
       "@type": "Question",
-      "name": "What grip sequence should you follow when transitioning from overhook to finishing control?",
+      "name": "Triangle to Armbar: in what order do you grip their arm?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Begin with a deep overhook pulling the arm tight across your chest during the initial isolation phase. As you pivot your hips perpendicular, transition one hand to the opponent's wrist while maintaining the overhook with the other. Once the angle is fully established and knees are pinched, switch to two-handed wrist or forearm control with thumbs on the inside of the wrist. This progression ensures you never have a moment without arm control during the transition."
@@ -114,7 +114,7 @@ description: "How to execute Triangle to Armbar in BJJ. Attacking perspective wi
     },
     {
       "@type": "Question",
-      "name": "They glue the elbow to their body, blocking arm isolation for the armbar: what are your options?",
+      "name": "Triangle to Armbar, they clamp the elbow tight: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When the opponent clamps their elbow tight, return to triangle choke pressure to force them to use that arm defensively. You can also attack the opposite arm if it reaches inside the triangle during their defensive adjustment. A third option is to use a gift wrap grip by reaching under their armpit and controlling their far wrist, which forces the near arm to separate from the body. The key principle is that static elbow defense cannot be maintained indefinitely against active triangle pressure."

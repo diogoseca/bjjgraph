@@ -68,7 +68,7 @@ description: "How to execute Closed Guard to Triangle in BJJ. Attacking perspect
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why is creating an angle with your hips essential for a successful triangle from closed guard?",
+      "name": "Closed Guard Triangle: what does angling your hips do to your leg?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Creating an angle positions your thigh and calf bone perpendicular to the opponent's neck, allowing them to compress the carotid arteries effectively. Without this angle, the choke relies only on forward pressure which is easily defended by posturing. The angle also prevents the opponent from simply pulling straight back to escape, as your body position blocks their escape path and creates a tighter mechanical lock."
@@ -76,7 +76,7 @@ description: "How to execute Closed Guard to Triangle in BJJ. Attacking perspect
     },
     {
       "@type": "Question",
-      "name": "When is the optimal moment to throw your leg over the shoulder for the triangle?",
+      "name": "Closed Guard Triangle: when do you throw your leg over the shoulder?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The optimal timing window is immediately after you have confirmed arm isolation across the centerline and completed your hip escape to create the angle. The leg throw must happen while your collar or head grip is still actively pulling the opponent's posture down—if you wait too long, they may recover posture, and if you throw too early before the angle is established, the triangle will be loose. The moment the opponent's shoulder dips forward under your grip pressure is the highest-percentage window."
@@ -84,7 +84,7 @@ description: "How to execute Closed Guard to Triangle in BJJ. Attacking perspect
     },
     {
       "@type": "Question",
-      "name": "They post a free hand as you open guard for the triangle: how do you adjust your entry?",
+      "name": "Triangle, they post a free hand as you open guard: how do you adjust?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When the opponent posts a hand on the mat, they create an additional base point that makes the arm isolation harder but also exposes that posting arm. Use your foot on their hip to bump them laterally toward the posting arm, collapsing their base. Alternatively, switch your target to the posting arm—push it across their centerline with your grip hand while using the foot on hip to create the angle. The posting hand is committed to the mat, making it easier to redirect across their body for the triangle entry."
@@ -92,7 +92,7 @@ description: "How to execute Closed Guard to Triangle in BJJ. Attacking perspect
     },
     {
       "@type": "Question",
-      "name": "What grip configurations from closed guard best facilitate the transition to triangle?",
+      "name": "Closed Guard to Triangle: which grips set up the entry best?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The most effective grip combinations include: collar and sleeve grip (controlling posture while isolating the arm), double sleeve grips (allowing manipulation of arm positioning across centerline), and overhook with wrist control (creating immediate arm isolation). The collar and sleeve combination is most versatile as it provides posture control while setting up the arm isolation necessary for triangle entry. In no-gi, a collar tie with wrist control provides similar mechanics."
@@ -100,7 +100,7 @@ description: "How to execute Closed Guard to Triangle in BJJ. Attacking perspect
     },
     {
       "@type": "Question",
-      "name": "What must be in place before you open your closed guard for the triangle?",
+      "name": "Closed Guard Triangle: what must be set before you open your guard?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Before opening the guard, you must have confirmed: broken posture with the opponent's head and shoulders pulled forward, secure grip on at least one sleeve or wrist with that arm controllable across centerline, your hips are already beginning to shift for the angle rather than remaining square, and the opponent's free arm is not positioned to create an immediate base or counter. Opening the guard without these conditions typically results in the opponent recovering posture and either defending or passing."
@@ -108,7 +108,7 @@ description: "How to execute Closed Guard to Triangle in BJJ. Attacking perspect
     },
     {
       "@type": "Question",
-      "name": "How should you adjust your triangle if the opponent successfully stands up and begins to stack you?",
+      "name": "Triangle, they stand and start to stack you: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When the opponent stands and stacks, maintain your triangle lock and use your hands to control their hips or belt to prevent them from driving forward. Shoulder walk backward to create more space and prevent compression on your neck. If their hips come forward, transition to omoplata by releasing the locking leg and swinging it over their back. If they keep their hips back while standing, extend the trapped arm for an armbar. The critical principle is to never release the triangle lock during their stand-up—their elevation actually assists your hip elevation for a tighter finish if you maintain the configuration."

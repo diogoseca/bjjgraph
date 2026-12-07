@@ -276,16 +276,18 @@
     ],
     "flashcards": [
       {
-        "question": "What should you preserve first as the passer clears your Demi connection?",
-        "answer": "Preserve a working leg barrier and the useful collar or lapel connection, without reaching after cloth that has already been lost."
+        "question": "Demi Guard, they start clearing it: what do you preserve first?",
+        "answer": "Preserve a working leg barrier and the useful collar or lapel connection, without reaching after cloth that has already been lost.",
+        "id": "7f403975"
       },
       {
         "question": "Which passer mistake can supply a sweep during the lapel clear?",
         "answer": "A forward reach that loses base can load your remaining foot-and-lapel structure and create an elevation opportunity."
       },
       {
-        "question": "What should replace your lost lapel control if a leg remains reachable?",
-        "answer": "Recover an ordinary guard such as half guard around the reachable leg instead of holding ineffective fabric while being passed."
+        "question": "Demi Guard, lapel control lost, leg reachable: what replaces it?",
+        "answer": "Recover an ordinary guard such as half guard around the reachable leg instead of holding ineffective fabric while being passed.",
+        "id": "41882fdf"
       }
     ],
     "training_progressions": [

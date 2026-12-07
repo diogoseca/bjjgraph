@@ -72,7 +72,7 @@ description: "Recognize Escape Dead Orchard Control and interrupt its required c
     },
     {
       "@type": "Question",
-      "name": "Against Escape Dead Orchard Control, does interrupting one grip guarantee a new position?",
+      "name": "Escape Dead Orchard Control: one grip broken, what do you check?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed."

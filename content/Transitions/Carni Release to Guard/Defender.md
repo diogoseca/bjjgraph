@@ -72,7 +72,7 @@ description: "Recognize Carni Release to Guard and interrupt its required connec
     },
     {
       "@type": "Question",
-      "name": "Against Carni Release to Guard, does interrupting one grip guarantee a new position?",
+      "name": "Carni Release to Guard: one grip broken, what do you check?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed."

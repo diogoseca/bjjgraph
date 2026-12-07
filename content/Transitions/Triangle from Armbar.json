@@ -494,7 +494,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the earliest recognition cue that the attacker is transitioning from armbar to triangle?",
+        "question": "Armbar control: what is your earliest cue they are going to triangle?",
         "answer": "The earliest cue is a change in the leg pressure across your face and neck. In armbar control, the attacker's legs create specific downward and inward pressure to control your upper body. When this pressure suddenly shifts, lifts, or releases—particularly if the far-side leg begins moving—it indicates the attacker is opening their leg configuration for the triangle transition. This leg movement precedes the grip change and arm repositioning, making it the first available signal for defensive response.",
         "answer_line": "Leg pressure on your face shifts",
         "distractors": {
@@ -505,10 +505,11 @@
           "trap": [
             "Wait until the choke feels tight"
           ]
-        }
+        },
+        "id": "c8d1675c"
       },
       {
-        "question": "Why is the transition window between armbar and triangle your best defensive opportunity?",
+        "question": "Armbar to triangle, defending: what weakens during their switch?",
         "answer": "During the transition, the attacker must temporarily unlock their legs from armbar configuration before relocking in triangle configuration. This creates a brief period where their leg control over your upper body is significantly reduced—neither the armbar squeeze nor the triangle lock is active. Additionally, the attacker often transitions from a two-handed arm grip to a single-hand grip, further reducing their control. This convergence of reduced leg control and weakened grip creates a window where your posture recovery and arm extraction attempts face minimal resistance.",
         "answer_line": "Legs unlocked, grip weakened",
         "distractors": {
@@ -519,10 +520,11 @@
           "trap": [
             "Push into the choke to rush past it"
           ]
-        }
+        },
+        "id": "b4c092bd"
       },
       {
-        "question": "How should you modify your armbar defense to simultaneously protect against the triangle transition?",
+        "question": "Armbar Control, defending: how do you also guard against the triangle?",
         "answer": "Standard armbar defense (clasped hands with bent arm, head close to attacker's hips) creates ideal triangle entry conditions. To defend both threats simultaneously, maintain your arm defense but keep your head elevated with strong posture rather than allowing it to sink toward the attacker's hips. Use your free hand to control the attacker's far leg (the one that would swing for the triangle) rather than placing it purely for armbar defense. This dual-threat awareness forces the attacker to deal with your leg control before initiating the triangle transition, buying additional reaction time.",
         "answer_line": "Keep head up, control far leg",
         "distractors": {
@@ -533,10 +535,11 @@
           "trap": [
             "Sink your head to their hips"
           ]
-        }
+        },
+        "id": "3ad35e49"
       },
       {
-        "question": "They lock the triangle from armbar but haven't angled off yet: what is your first priority?",
+        "question": "Triangle from armbar, they lock it but haven't angled: what now?",
         "answer": "Immediately square your hips to the attacker's centerline and drive forward with stacking pressure. The triangle choke requires a 30-45 degree angle between the attacker's body and yours to achieve effective carotid compression. By squaring up and stacking before they can angle off, you neutralize the choking geometry even though the lock is established. From this squared, stacked position, work systematic triangle escapes: posture recovery, arm extraction, and eventually passing the guard. Time is critical because the attacker will actively fight to reestablish the angle.",
         "answer_line": "Square hips and stack forward",
         "distractors": {
@@ -547,10 +550,11 @@
           "trap": [
             "Relax and wait it out"
           ]
-        }
+        },
+        "id": "1adbdcf6"
       },
       {
-        "question": "What is the risk of using your free hand to block the leg swing, and when is it worth taking?",
+        "question": "Triangle from armbar: what risk comes with blocking the leg swing?",
         "answer": "Blocking the leg swing with your free hand removes that hand from its defensive role in the armbar escape. While your hand is occupied catching the attacker's shin, you lose the ability to create frames, assist in arm extraction, or maintain defensive posture against the armbar itself. The attacker may use this momentary gap to adjust their armbar grip and accelerate the finish on your trapped arm. However, this risk is worth taking when you have a strong armbar defense position (bent arm, clasped hands solid) and the leg swing is clearly initiating—preventing the triangle is often more valuable than maintaining redundant armbar defense, since the triangle from this position is typically a higher-percentage finish than the stalled armbar.",
         "answer_line": "Hand leaves armbar defense open",
         "distractors": {
@@ -561,7 +565,8 @@
           "trap": [
             "Always block it, no downside"
           ]
-        }
+        },
+        "id": "cde083a8"
       }
     ],
     "training_progressions": [

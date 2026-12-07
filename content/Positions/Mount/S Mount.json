@@ -788,7 +788,7 @@
     ],
     "flashcards": [
       {
-        "question": "On S Mount bottom, they drop weight and extend your trapped arm - what is your defense?",
+        "question": "S Mount bottom, they extend your trapped arm: what is your defense?",
         "answer": "Grip your own collar or lapel with the trapped hand, keeping the elbow bent at 90 degrees or greater. Simultaneously drive your free hand into their near hip to create a frame. Never straighten the arm to resist - bent arms are exponentially harder to attack. If they're pulling hard, curl toward your trapped arm rather than extending away from it.",
         "answer_line": "Grip collar, keep elbow bent",
         "distractors": {
@@ -799,10 +799,11 @@
           "trap": [
             "Straighten arm to resist pull"
           ]
-        }
+        },
+        "id": "b54ef56f"
       },
       {
-        "question": "What are the essential body positions you must maintain when trapped in S Mount bottom?",
+        "question": "S Mount bottom, trapped: what body positions must you keep?",
         "answer": "Keep your trapped arm bent with hand gripping your collar, elbow tight to your ribs. Your free hand controls opponent's near leg or frames against their hip. Shoulders stay relatively flat to prevent back exposure, but hips should be mobile and ready to escape. Chin tucked to protect neck. Never let both arms extend or get trapped simultaneously.",
         "answer_line": "Bent arm on collar, control leg",
         "distractors": {
@@ -813,10 +814,11 @@
           "trap": [
             "Expose back to escape faster"
           ]
-        }
+        },
+        "id": "80ea30a0"
       },
       {
-        "question": "How do you prevent your opponent from stepping fully over your head to complete the armbar?",
+        "question": "Armbar defense: how do you stop them stepping over your head?",
         "answer": "Use your free hand to hook or control their near leg at the knee or shin, physically blocking their ability to step over. This is your primary defensive tool - losing leg control usually means losing the arm. Combine this with hip escaping toward their legs to create distance that makes the step-over mechanically more difficult.",
         "answer_line": "Hook their near leg, block step-over",
         "distractors": {
@@ -827,10 +829,11 @@
           "trap": [
             "Let go of leg to frame face"
           ]
-        }
+        },
+        "id": "5a0b6fad"
       },
       {
-        "question": "What grip priorities must you maintain when defending against S Mount attacks?",
+        "question": "S Mount bottom, defending: which grip comes first?",
         "answer": "First priority: trapped hand grips own collar to keep arm bent. Second priority: free hand controls opponent's near leg. Never abandon the collar grip to push with both hands - this extends your trapped arm into the submission. The collar grip is non-negotiable; the leg control prevents the finish. Both must be maintained simultaneously.",
         "answer_line": "Trapped hand grips own collar",
         "distractors": {
@@ -841,10 +844,11 @@
           "trap": [
             "Push away with both hands"
           ]
-        }
+        },
+        "id": "5d3723c7"
       },
       {
-        "question": "How should you use hip movement when attempting to escape S Mount bottom?",
+        "question": "S Mount bottom: how do you use your hips to escape?",
         "answer": "Hip escape toward your opponent's legs (the direction away from your trapped arm) while maintaining arm protection and leg control. Small, controlled shrimps create cumulative space. Do not explosive hip escape without a plan - this often extends the trapped arm. Time your hip movement when opponent adjusts position or attacks, not when they're settled and heavy.",
         "answer_line": "Shrimp toward their legs, timed",
         "distractors": {
@@ -855,10 +859,11 @@
           "trap": [
             "Push straight up to stand"
           ]
-        }
+        },
+        "id": "8213f43d"
       },
       {
-        "question": "Your opponent momentarily releases wrist control to readjust their grip - what do you do?",
+        "question": "Wrist control, they loosen it to regrip: what do you do first?",
         "answer": "Immediately pull your arm back to your body, gripping your collar before they can re-establish control. This is your window - even a split second of released pressure is an opportunity. Simultaneously hip escape to create distance. If you successfully extract the arm, immediately frame and recover to mount or half guard rather than staying flat.",
         "answer_line": "Pull arm to collar, hip escape",
         "distractors": {
@@ -869,10 +874,11 @@
           "trap": [
             "Try to sweep before securing arm"
           ]
-        }
+        },
+        "id": "ddd91a20"
       },
       {
-        "question": "How do you manage energy conservation when trapped in S Mount for extended periods?",
+        "question": "S Mount, bottom, trapped for a long time: how do you conserve energy?",
         "answer": "Use defensive structure rather than muscular resistance - let your bent arm and collar grip do the work. Don't fight constantly; wait for opponent's adjustments to attempt escapes. Breathe steadily to avoid panic-induced fatigue. Small positional improvements compound over time. Accept that survival may require patience rather than explosive escape attempts.",
         "answer_line": "Use structure, wait, breathe steady",
         "distractors": {
@@ -883,10 +889,11 @@
           "trap": [
             "Explode immediately to escape"
           ]
-        }
+        },
+        "id": "84ff57bd"
       },
       {
-        "question": "What should you do if your arm becomes fully extended and opponent has proper armbar control?",
+        "question": "Armbar fully extended, their control set: what do you do?",
         "answer": "Tap immediately. Once the arm is fully extended with opponent's hips tight to your shoulder and their legs controlling your body, the armbar is complete. Continuing to resist risks serious elbow injury. There is no shame in tapping to a properly executed submission - train again tomorrow. Recognize the submission is finished before the injury occurs.",
         "answer_line": "Tap immediately",
         "distractors": {
@@ -897,7 +904,8 @@
           "trap": [
             "Fight the extension to escape"
           ]
-        }
+        },
+        "id": "2884edd6"
       }
     ],
     "clips": [

@@ -56,7 +56,7 @@ description: "How to defend against Kimura from Half Guard in BJJ. Recognition, 
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest recognition cue that a Kimura attack is being initiated from bottom half guard?",
+      "name": "Half Guard top: what grip change first signals their Kimura?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is feeling the bottom player's underhook hand release from your back and swim toward your wrist or forearm, creating 2-on-1 control. This grip transition from standard underhook to wrist control signals the beginning of the Kimura sequence. At this moment, you should immediately retract your arm tight to your body and drive forward with crossface pressure. Waiting for the figure-four to be completed makes defense significantly harder."
@@ -64,7 +64,7 @@ description: "How to defend against Kimura from Half Guard in BJJ. Recognition, 
     },
     {
       "@type": "Question",
-      "name": "Why is rolling forward a dangerous escape when caught in a half guard Kimura?",
+      "name": "Half Guard Kimura defense: what goes wrong when you roll forward?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Rolling forward is dangerous because the attacker maintains the figure-four Kimura grip throughout your entire roll. You end the roll with your back exposed and the attacker attached to your back with the Kimura still locked. This converts a submission defense situation into a back exposure plus submission threat, which is objectively worse. The attacker can then finish the Kimura from back control or transition to rear naked choke. Instead of rolling, drive backward into the attacker or circle away."
@@ -72,7 +72,7 @@ description: "How to defend against Kimura from Half Guard in BJJ. Recognition, 
     },
     {
       "@type": "Question",
-      "name": "When does Kimura defense become critically urgent from half guard top, and what do you do?",
+      "name": "Half Guard top, Kimura grip forming: what is your urgent defense?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Defense becomes critically urgent the moment you feel the figure-four grip closing around your wrist. Once locked with hip connection and perpendicular angle, the attacker's trilemma (submission, sweep, back take) is fully active and each defensive choice opens a different attack. You should act before this point by stripping their initial wrist control, retracting your arm to your centerline, and driving heavy crossface pressure to flatten them. If figure-four is locked, immediately grab your own thigh or belt to stall rotation while working grip breaks."
@@ -80,7 +80,7 @@ description: "How to defend against Kimura from Half Guard in BJJ. Recognition, 
     },
     {
       "@type": "Question",
-      "name": "You feel Kimura rotation starting and can't break the figure-four: what do you do?",
+      "name": "Kimura, rotation starting, you can't break the grip: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "If rotation has started and grip breaks have failed, you must tap immediately if you feel sharp pain or sense the joint reaching its limit. In a training context, tap early rather than risking a rotator cuff tear or shoulder dislocation. If there is still room before damage, turn your body to face the attacker (rotating toward them, not away) while pulling your elbow aggressively toward your hip. This can create momentary slack. However, never attempt to endure rotation past the pain point - the shoulder joint can suffer permanent damage within fractions of a second once the rotational limit is reached."
@@ -96,7 +96,7 @@ description: "How to defend against Kimura from Half Guard in BJJ. Recognition, 
     },
     {
       "@type": "Question",
-      "name": "What is the earliest cue that the bottom player is going for a Kimura from half guard?",
+      "name": "Half Guard top: what is the earliest cue they are going for a Kimura?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is when the bottom player releases their underhook or primary frame to reach for your arm, typically your posting hand or the arm establishing crossface. You may also feel their inside hand beginning to thread under your tricep or their body angle shifting aggressively to their side. Recognizing these early movements before the figure-four is locked gives you the widest window for prevention through arm retraction or forward pressure."

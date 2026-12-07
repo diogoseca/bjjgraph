@@ -68,7 +68,7 @@ description: "The bottom Chill Dog holder closes the second high leg after neck 
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Chill Dog to Invisible Collar: what does confirm the starting guard require?",
+      "name": "Chill Dog to Invisible Collar: what confirms the starting guard?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Begin as the bottom Chill Dog holder after the neck-clearing step has been completed."
@@ -76,7 +76,7 @@ description: "The bottom Chill Dog holder closes the second high leg after neck 
     },
     {
       "@type": "Question",
-      "name": "Chill Dog to Invisible Collar: what does retain the arm connection require?",
+      "name": "Chill Dog to Invisible Collar: what must you keep before legs close?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Maintain the isolated-arm checkpoint before introducing the second high leg."
@@ -84,7 +84,7 @@ description: "The bottom Chill Dog holder closes the second high leg after neck 
     },
     {
       "@type": "Question",
-      "name": "Chill Dog to Invisible Collar: what does support the first leg require?",
+      "name": "Chill Dog to Invisible Collar: what supports the first raised leg?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Keep the first raised leg supported by the hip angle while preserving the cleared-neck connection."
@@ -92,7 +92,7 @@ description: "The bottom Chill Dog holder closes the second high leg after neck 
     },
     {
       "@type": "Question",
-      "name": "Chill Dog to Invisible Collar: what does close the second leg require?",
+      "name": "Chill Dog to Invisible Collar: what does your second high leg add?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Bring the second high leg into the enclosure without pulling either foot against a fixed knee."
@@ -100,7 +100,7 @@ description: "The bottom Chill Dog holder closes the second high leg after neck 
     },
     {
       "@type": "Question",
-      "name": "Chill Dog to Invisible Collar: what does confirm the high clinch require?",
+      "name": "Chill Dog to Invisible Collar: what confirms the high clinch?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Confirm the distinct two-leg Invisible Collar enclosure as the bottom holder."
@@ -108,7 +108,7 @@ description: "The bottom Chill Dog holder closes the second high leg after neck 
     },
     {
       "@type": "Question",
-      "name": "Chill Dog to Invisible Collar: what does recognize a failed exchange require?",
+      "name": "Chill Dog to Invisible Collar, second leg opens: what remains?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "If the second leg cannot close, recognize the remaining Chill Dog configuration before choosing another action."

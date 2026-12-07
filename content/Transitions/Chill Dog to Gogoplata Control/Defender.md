@@ -56,7 +56,7 @@ description: "Recognize Chill Dog to Gogoplata Control and interrupt its require
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Against Chill Dog to Gogoplata Control, what connection do you address first?",
+      "name": "Chill Dog, they go for Gogoplata: what do you address first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Recognize the cleared-neck angle before the shin enters."
@@ -72,7 +72,7 @@ description: "Recognize Chill Dog to Gogoplata Control and interrupt its require
     },
     {
       "@type": "Question",
-      "name": "Against Chill Dog to Gogoplata Control, does interrupting one grip guarantee a new position?",
+      "name": "Chill Dog to Gogoplata Control: one grip broken, what do you check?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed."

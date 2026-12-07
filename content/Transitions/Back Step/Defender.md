@@ -56,7 +56,7 @@ description: "How to defend against Back Step in BJJ. Recognition cues, defensiv
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What's the earliest cue they're back stepping rather than just extracting the leg from your ashi?",
+      "name": "Ashi defense: what first cue says back step, not leg extraction?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is the direction of their pressure and weight shift. A standard leg extraction involves the opponent pulling their leg backward and away from you, shifting weight rearward. A back step involves the opposite - the opponent drives forward with chest pressure onto your upper body while their free hand reaches to clear your top leg. This forward commitment is the distinguishing signal that differentiates a pass attempt from an escape attempt and should trigger your defensive response immediately."
@@ -64,7 +64,7 @@ description: "How to defend against Back Step in BJJ. Recognition cues, defensiv
     },
     {
       "@type": "Question",
-      "name": "Why does threatening a heel hook defend the back step even if you can't finish it?",
+      "name": "Back Step defense: what does a heel hook threat force them to do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The heel hook threat creates a dilemma for the opponent: if they continue the back step while your heel hook grip is engaged, the rotational force of their stepping motion combined with your grip can cause serious knee injury. This forces them to stop their pass, address the submission threat by stripping your grips, and restart their sequence. Even an imperfect heel hook attempt buys you critical seconds to re-establish your posture and tighten your leg entanglement. The threat is often as effective as the actual submission in disrupting the pass."
@@ -72,7 +72,7 @@ description: "How to defend against Back Step in BJJ. Recognition cues, defensiv
     },
     {
       "@type": "Question",
-      "name": "They've cleared your top leg mid back step: what best prevents the pass now?",
+      "name": "Back Step, they cleared your top leg: what best stops the pass now?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "At this late stage, your best option is guard recovery rather than trying to re-establish the broken leg entanglement. As their leg clears over your body, immediately work to insert your near knee between your bodies to establish a knee shield or half guard. Your hands should be creating frames on their shoulders and hips to prevent them from settling their weight. The window for this recovery is extremely short - you must act during their stepping motion before they drive shoulder pressure and establish crossface control."
@@ -80,7 +80,7 @@ description: "How to defend against Back Step in BJJ. Recognition cues, defensiv
     },
     {
       "@type": "Question",
-      "name": "How does maintaining seated posture mechanically prevent the back step from succeeding?",
+      "name": "Back Step defense: what does staying seated upright keep in place?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Seated posture prevents the back step through multiple mechanical advantages. First, your upright torso keeps your leg triangle structure intact because your hips are angled correctly to maintain the figure-4 lock. Second, an upright position means the opponent cannot generate the forward chest pressure needed to flatten you and free their trapped leg. Third, your seated position keeps your arms in optimal position to create frames and threaten submissions. When you are driven flat, all three of these mechanical advantages disappear simultaneously, which is why posture is the foundational defensive element."
@@ -88,7 +88,7 @@ description: "How to defend against Back Step in BJJ. Recognition cues, defensiv
     },
     {
       "@type": "Question",
-      "name": "From ashi, when is a counter-roll or inversion better than recovering guard against the back step?",
+      "name": "Back Step defense: when do you invert instead of recovering guard?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The counter-roll is appropriate when the opponent commits aggressively to the back step with significant forward momentum and their weight is already passing over your body. In this scenario, their committed momentum can be redirected by inverting underneath them. Guard recovery is the better choice when the opponent is methodically and slowly executing the back step with controlled pressure, because their controlled weight distribution makes inversion extremely difficult and likely to fail. Assess their speed and commitment - explosive passes invite inversions, methodical passes require positional guard recovery."

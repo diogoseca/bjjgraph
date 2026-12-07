@@ -174,7 +174,7 @@
     ],
     "flashcards": [
       {
-        "question": "Invisible Collar Guard Reset: what does identify the holder require?",
+        "question": "Invisible Collar Guard Reset: which player holds the clinch?",
         "answer": "Begin as the bottom holder of the Invisible Collar high-leg enclosure.",
         "answer_line": "Bottom owns the facing high clinch",
         "distractors": {
@@ -185,10 +185,11 @@
           "trap": [
             "A knee forced through resistance"
           ]
-        }
+        },
+        "id": "c7b711f1"
       },
       {
-        "question": "Invisible Collar Guard Reset: what does unload the neck require?",
+        "question": "Invisible Collar Guard Reset: what do you do first with neck pressure?",
         "answer": "Release all neck pressure before changing the high-leg connections.",
         "answer_line": "Finishing pressure released first",
         "distractors": {
@@ -199,10 +200,11 @@
           "trap": [
             "A finish maintained during release"
           ]
-        }
+        },
+        "id": "702d2b7d"
       },
       {
-        "question": "Invisible Collar Guard Reset: what does open the high legs require?",
+        "question": "Invisible Collar Guard Reset: what leads the opening of the high legs?",
         "answer": "Open the enclosure through the hips while keeping the raised knees comfortable and supported.",
         "answer_line": "Hip-led opening of the enclosure",
         "distractors": {
@@ -213,10 +215,11 @@
           "trap": [
             "A pass without clearing the legs"
           ]
-        }
+        },
+        "id": "60ebeb3a"
       },
       {
-        "question": "Invisible Collar Guard Reset: what does keep facing frames require?",
+        "question": "Invisible Collar Guard Reset: what keeps you facing as the legs lower?",
         "answer": "Retain inside frames as the legs lower so you remain facing the opponent.",
         "answer_line": "Inside frames protect the reset",
         "distractors": {
@@ -227,10 +230,11 @@
           "trap": [
             "A rear choke with two hooks"
           ]
-        }
+        },
+        "id": "215d5c27"
       },
       {
-        "question": "Invisible Collar Guard Reset: what does close ordinary guard require?",
+        "question": "Invisible Collar Guard Reset: where do you end up?",
         "answer": "Restore ordinary Closed Guard/Bottom when the distance permits the ankles to close comfortably.",
         "answer_line": "Closed guard from underneath",
         "distractors": {
@@ -241,10 +245,11 @@
           "trap": [
             "A knee forced through resistance"
           ]
-        }
+        },
+        "id": "79d610f1"
       },
       {
-        "question": "Invisible Collar Guard Reset: what does recognize open guard require?",
+        "question": "Invisible Collar Guard Reset: what do you have if ankles stay open?",
         "answer": "If the ankles cannot close, recognize Open Guard/Bottom instead of forcing the high enclosure back together.",
         "answer_line": "Facing guard if ankles stay open",
         "distractors": {
@@ -255,7 +260,8 @@
           "trap": [
             "A finish maintained during release"
           ]
-        }
+        },
+        "id": "3a6ce8e7"
       }
     ],
     "safety_considerations": "Practice cooperatively with controlled movement. Stop at any tap, verbal signal, or distress; release all joint or neck pressure before changing direction. Do not force a trapped knee, shoulder, or neck to preserve the route."
@@ -343,8 +349,10 @@
         "answer": "Stop at a tap, verbal signal, distress, or a loaded joint or neck. Release before changing direction."
       },
       {
-        "question": "Against Invisible Collar Guard Reset, does interrupting one grip guarantee a new position?",
-        "answer": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed."
+        "question": "Invisible Collar Guard Reset: one grip broken, what do you check?",
+        "answer": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed.",
+        "answer_line": "The remaining body and leg controls",
+        "id": "0ae3f20b"
       }
     ],
     "training_progressions": [

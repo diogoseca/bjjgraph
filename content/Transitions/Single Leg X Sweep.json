@@ -248,7 +248,7 @@
     ],
     "flashcards": [
       {
-        "question": "What are the two primary components that create the X-frame structure in Single Leg X Guard?",
+        "question": "Single Leg X Guard: what two leg positions make the X-frame?",
         "answer": "The bottom leg hooked behind the opponent's knee and the top leg extended across their hip or lower abdomen. These two legs create opposing forces that form an X-configuration, allowing you to control both the captured leg and the opponent's posture simultaneously.",
         "answer_line": "Bottom hook + top leg on hip",
         "distractors": {
@@ -259,10 +259,11 @@
           "trap": [
             "Two overhooks, no leg control"
           ]
-        }
+        },
+        "id": "050be0bc"
       },
       {
-        "question": "Why is it important to break the opponent's posture before initiating the sweep?",
+        "question": "Single Leg X Sweep: what does breaking their posture first do?",
         "answer": "Breaking posture eliminates the opponent's ability to maintain an upright base and post their hands effectively. When their upper body is pulled forward and down, their weight shifts forward over the captured leg, making it impossible for them to maintain balance when you elevate that leg. An upright opponent can easily step back or base out to counter the sweep.",
         "answer_line": "Shifts weight onto captured leg",
         "distractors": {
@@ -273,10 +274,11 @@
           "trap": [
             "Skip it, elevate leg first"
           ]
-        }
+        },
+        "id": "3bedb5dd"
       },
       {
-        "question": "Your opponent successfully steps their captured leg back to create distance - how do you respond?",
+        "question": "Single Leg X Guard, they step the trapped leg back: what do you do?",
         "answer": "Maintain connection with your bottom leg hook and immediately scoot your hips forward to follow their movement, re-establishing your frames and tension. If they create too much distance to maintain Single Leg X, transition to standing guard, technical stand-up, or convert to a different guard retention system rather than losing the position entirely.",
         "answer_line": "Scoot hips forward, keep hook",
         "distractors": {
@@ -287,10 +289,11 @@
           "trap": [
             "Chase with both hands, let go"
           ]
-        }
+        },
+        "id": "4b3b6bb5"
       },
       {
-        "question": "How does the Single Leg X Sweep differ biomechanically from arm-drag based sweeps?",
+        "question": "Single Leg X Sweep: how does the force differ from arm-drag sweeps?",
         "answer": "The Single Leg X Sweep generates force primarily through leg extension and elevation rather than pulling with the upper body. Your legs create approximately 80% of the sweeping force by extending into the opponent's hips and elevating their captured leg, while your arms serve mainly to guide and control posture. This creates a more powerful lever system that doesn't rely on grip strength or arm strength, making it effective even against larger opponents.",
         "answer_line": "Legs drive it, arms just guide",
         "distractors": {
@@ -301,7 +304,8 @@
           "trap": [
             "Yank hard with upper body"
           ]
-        }
+        },
+        "id": "fdf53855"
       },
       {
         "question": "When should you release your bottom hook during the sweep execution?",
@@ -318,7 +322,7 @@
         }
       },
       {
-        "question": "What are the primary follow-up options after successfully completing the Single Leg X Sweep?",
+        "question": "Single Leg X Sweep: what are your main follow-ups after the sweep?",
         "answer": "After sweeping, you can advance to side control or mount by passing their guard, maintain leg entanglement to attack kneebar or other leg locks, transition to back control if they turn away, or establish top half guard if they recover partial guard. The choice depends on your positional hierarchy priorities, the ruleset, and how the opponent defends during the sweep completion.",
         "answer_line": "Pass, leg lock, or take back",
         "distractors": {
@@ -329,10 +333,11 @@
           "trap": [
             "Stand up and reset to feet"
           ]
-        }
+        },
+        "id": "8ace3cac"
       },
       {
-        "question": "How should your hips move during the sweep execution to maximize effectiveness?",
+        "question": "Single Leg X Sweep: how should your hips move during the sweep?",
         "answer": "Your hips must be mobile and follow the sweeping motion by rotating in the direction of the sweep. As you elevate and extend, your hips should shift and rotate, allowing you to come up on your shoulder and use your entire body weight to amplify the sweeping force. Static hips result in a weak sweep that stalls midway and gives the opponent time to recover.",
         "answer_line": "Rotate hips into the sweep",
         "distractors": {
@@ -343,10 +348,11 @@
           "trap": [
             "Freeze hips, pull with arms"
           ]
-        }
+        },
+        "id": "22dfa2c8"
       },
       {
-        "question": "They post their far hand on the mat as you start the Single Leg X sweep: what's the adjustment?",
+        "question": "Single Leg X Sweep, they post their far hand: what's the adjustment?",
         "answer": "The posted hand creates an anchor point you can exploit. Attack their posted arm with your free hand to strip the post, or switch to a kiss-of-the-dragon style inversion by ducking under their base to emerge behind them for back control. Alternatively, redirect the sweep angle toward the posted hand side using waiter sweep mechanics, turning their defensive post into a liability by sweeping them over their own arm.",
         "answer_line": "Attack the post or invert",
         "distractors": {
@@ -357,10 +363,11 @@
           "trap": [
             "Push into their strong post"
           ]
-        }
+        },
+        "id": "30a80c10"
       },
       {
-        "question": "What grip configuration maximizes your sweeping power from Single Leg X Guard?",
+        "question": "Single Leg X Guard: which grips give your sweep the most power?",
         "answer": "The highest-percentage grip configuration is same-side sleeve control combined with a cross-collar or far-shoulder grip. The sleeve grip prevents your opponent from posting their near hand to defend the sweep, while the collar or shoulder grip allows you to pull their upper body forward and down to break posture. In no-gi, a wrist grip on the near side combined with an overhook or collar tie on the far side achieves similar two-point control.",
         "answer_line": "Sleeve + collar/shoulder grip",
         "distractors": {
@@ -371,10 +378,11 @@
           "trap": [
             "Grab both ankles instead"
           ]
-        }
+        },
+        "id": "ad8afa5e"
       },
       {
-        "question": "What is the optimal timing window to initiate the sweep, and what cues should you look for?",
+        "question": "Single Leg X Sweep: when is the best moment to start the sweep?",
         "answer": "The optimal timing window is when the opponent shifts their weight onto the captured leg, typically as they attempt to step back, adjust their base, or initiate a passing sequence. Key cues include feeling increased pressure on your bottom hook (indicating weight loading), seeing their free leg lift or shift, or sensing them pull their upper body backward to create posture. Initiating the sweep during these weight-transfer moments means the opponent is already committed in a direction that the sweep exploits.",
         "answer_line": "Weight loads onto trapped leg",
         "distractors": {
@@ -385,10 +393,11 @@
           "trap": [
             "Wait until they pass fully"
           ]
-        }
+        },
+        "id": "c58a70cd"
       },
       {
-        "question": "They drive forward and flatten your Single Leg X: how do you chain to another attack?",
+        "question": "Single Leg X, they drive in and flatten you: how do you chain attacks?",
         "answer": "When the opponent drives forward, their weight commitment creates vulnerability to inversion-based attacks. Use your top leg frame as a barrier to redirect their pressure laterally rather than absorbing it. From there, you can invert underneath them for a kiss-of-the-dragon back take, transition to deep half guard by releasing the top hook and threading underneath, or convert to ashi garami by controlling the ankle and rotating your hips to entangle their leg in a submission-oriented position.",
         "answer_line": "Frame, invert, take back/leg",
         "distractors": {
@@ -399,7 +408,8 @@
           "trap": [
             "Absorb pressure, turtle up"
           ]
-        }
+        },
+        "id": "4bca7b16"
       }
     ],
     "safety_considerations": "The Single Leg X Sweep is generally safe to practice at all experience levels when executed with control and awareness. Primary safety concerns include maintaining control during the opponent's fall to prevent awkward landings and ensuring smooth transitions that don't create sudden jerking motions on the captured leg. When practicing, both partners should communicate and the person being swept should be prepared to breakfall appropriately. Avoid yanking or explosively jerking the hooked leg, as this can create knee torque. Instead, focus on smooth, controlled elevation and rotation. Advanced practitioners should be especially mindful when transitioning to leg attacks after the sweep, ensuring proper progression and control before applying submissions. Always tap early when being swept into compromised positions, and release immediately when partner taps during follow-up submissions.",

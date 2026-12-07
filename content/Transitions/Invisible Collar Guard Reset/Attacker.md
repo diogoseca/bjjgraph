@@ -68,7 +68,7 @@ description: "The Invisible Collar holder unloads the neck, opens the high-leg c
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Invisible Collar Guard Reset: what does identify the holder require?",
+      "name": "Invisible Collar Guard Reset: which player holds the clinch?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Begin as the bottom holder of the Invisible Collar high-leg enclosure."
@@ -76,7 +76,7 @@ description: "The Invisible Collar holder unloads the neck, opens the high-leg c
     },
     {
       "@type": "Question",
-      "name": "Invisible Collar Guard Reset: what does unload the neck require?",
+      "name": "Invisible Collar Guard Reset: what do you do first with neck pressure?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Release all neck pressure before changing the high-leg connections."
@@ -84,7 +84,7 @@ description: "The Invisible Collar holder unloads the neck, opens the high-leg c
     },
     {
       "@type": "Question",
-      "name": "Invisible Collar Guard Reset: what does open the high legs require?",
+      "name": "Invisible Collar Guard Reset: what leads the opening of the high legs?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Open the enclosure through the hips while keeping the raised knees comfortable and supported."
@@ -92,7 +92,7 @@ description: "The Invisible Collar holder unloads the neck, opens the high-leg c
     },
     {
       "@type": "Question",
-      "name": "Invisible Collar Guard Reset: what does keep facing frames require?",
+      "name": "Invisible Collar Guard Reset: what keeps you facing as the legs lower?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Retain inside frames as the legs lower so you remain facing the opponent."
@@ -100,7 +100,7 @@ description: "The Invisible Collar holder unloads the neck, opens the high-leg c
     },
     {
       "@type": "Question",
-      "name": "Invisible Collar Guard Reset: what does close ordinary guard require?",
+      "name": "Invisible Collar Guard Reset: where do you end up?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Restore ordinary Closed Guard/Bottom when the distance permits the ankles to close comfortably."
@@ -108,7 +108,7 @@ description: "The Invisible Collar holder unloads the neck, opens the high-leg c
     },
     {
       "@type": "Question",
-      "name": "Invisible Collar Guard Reset: what does recognize open guard require?",
+      "name": "Invisible Collar Guard Reset: what do you have if ankles stay open?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "If the ankles cannot close, recognize Open Guard/Bottom instead of forcing the high enclosure back together."

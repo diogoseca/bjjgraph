@@ -497,7 +497,7 @@
     ],
     "flashcards": [
       {
-        "question": "Aoki from Control defense: what warns you that a straight-ankle response may be inadequate?",
+        "question": "Aoki Control: what tells you it's not a plain straight ankle lock?",
         "answer": "Your outward-turned foot is enclosed by their upper body. Treat an outward-turned foot caught by the upper body as a rotational lock rather than an ordinary straight ankle lock.",
         "answer_line": "Turned-out foot clamped to the torso",
         "distractors": {
@@ -508,10 +508,11 @@
           "trap": [
             "Hands on shin without foot contact"
           ]
-        }
+        },
+        "id": "1b90f093"
       },
       {
-        "question": "Aoki from Control defense: before their grip closes, what should you contest?",
+        "question": "Aoki Control defense: what do you contest before their grip closes?",
         "answer": "The arm wrapping your foot while recovering its position. Hand fight and recover foot position before the attacker connects around the foot.",
         "answer_line": "The wrapping arm; recover your foot",
         "distractors": {
@@ -522,10 +523,11 @@
           "trap": [
             "The mat behind you with both hands"
           ]
-        }
+        },
+        "id": "5dea0385"
       },
       {
-        "question": "Aoki from Control defense: why avoid turning your torso against a foot that remains fixed?",
+        "question": "Aoki Control: what can turning against a fixed foot load?",
         "answer": "The turn can transfer load into the captured knee. Keep the torso from rotating independently of a foot and leg that remain restrained; have the full enclosure released before turning away.",
         "answer_line": "The turn can load the trapped knee",
         "distractors": {
@@ -536,10 +538,11 @@
           "trap": [
             "The foot turns freely in the clamp"
           ]
-        }
+        },
+        "id": "06d68265"
       },
       {
-        "question": "Aoki from Control defense: how do you protect the outside foot while holding standard ashi?",
+        "question": "Aoki Control defense: how do you protect your outside foot in ashi?",
         "answer": "Keep the inside knee close to that outside foot. This preventive detail closes access to the outside foot before an Aoki grip is established. It is not an escape to apply after the foot is already locked.",
         "answer_line": "Keep inside knee near outside foot",
         "distractors": {
@@ -550,10 +553,11 @@
           "trap": [
             "Extend the post across their torso"
           ]
-        }
+        },
+        "id": "9070c674"
       },
       {
-        "question": "Aoki from Control defense: what is the problem with testing a secure lock for remaining movement?",
+        "question": "Aoki Lock Control, defending: what makes testing a secure lock risky?",
         "answer": "Joint load may rise before pain provides a warning. Stop at a secure rotational capture rather than testing whether the joint still tolerates movement.",
         "answer_line": "Joint load can precede the warning",
         "distractors": {
@@ -564,10 +568,11 @@
           "trap": [
             "A painless foot cannot load a knee"
           ]
-        }
+        },
+        "id": "1bcda4f0"
       },
       {
-        "question": "Aoki from Control defense: what should be free before you stand or turn after release?",
+        "question": "Aoki Control: after release, what must be free before you turn?",
         "answer": "The entire foot enclosure and leg restraint. Wait for the entire enclosure to open before standing, turning, or restarting the exchange.",
         "answer_line": "The foot clamp and leg restraint",
         "distractors": {
@@ -579,7 +584,8 @@
             "Only one hand of the linked grip"
           ]
         },
-        "safety_critical": true
+        "safety_critical": true,
+        "id": "2adea1a8"
       }
     ],
     "training_progressions": [

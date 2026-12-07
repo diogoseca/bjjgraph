@@ -297,7 +297,7 @@
         }
       },
       {
-        "question": "X Pass (top): Why is grinding chest pressure through locked half guard different?",
+        "question": "X Pass, top: how is it unlike grinding through locked half guard?",
         "answer": "The kick-back action clears a loose leg connection. A firmly locked half guard must be released first; chest-to-chest crossface pressure alone is a different pass.",
         "answer_line": "No standing backward leg clearance",
         "distractors": {
@@ -308,10 +308,11 @@
           "trap": [
             "Same finish means same pass action"
           ]
-        }
+        },
+        "id": "f60d761b"
       },
       {
-        "question": "X Pass (top): Your ankle remains fixed as you start to kick. What next?",
+        "question": "X Pass, top, your ankle stays trapped as you start to kick: what next?",
         "answer": "Move through available space with a stable base. Stop and release any trapped neck, shoulder or knee before changing direction; do not force a roll or stack to preserve the route.",
         "answer_line": "Free entanglement before retraction",
         "distractors": {
@@ -322,10 +323,11 @@
           "trap": [
             "Drop upper grip, retract caught leg"
           ]
-        }
+        },
+        "id": "ea9bd70d"
       },
       {
-        "question": "X Pass (top): Why must hip control continue after the knees are passed?",
+        "question": "X Pass, top: why keep hip control after the knees are passed?",
         "answer": "Use the circling angle and hip control to prevent the knees recovering before the upper-body pin settles.",
         "answer_line": "They can turn and reinsert a knee",
         "distractors": {
@@ -336,7 +338,8 @@
           "trap": [
             "Old ankle grip prevents hip turns"
           ]
-        }
+        },
+        "id": "a62a5506"
       }
     ],
     "safety_considerations": "Move through available space with a stable base. Stop and release any trapped neck, shoulder or knee before changing direction; do not force a roll or stack to preserve the route.",

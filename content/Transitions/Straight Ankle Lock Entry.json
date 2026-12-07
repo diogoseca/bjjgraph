@@ -239,7 +239,7 @@
     ],
     "flashcards": [
       {
-        "question": "When is the best time to start the straight ankle lock entry from inverted guard?",
+        "question": "Ankle Lock Entry from inverted guard: when do you best start it?",
         "answer": "Attack when the opponent commits weight onto their lead foot — stepping forward, reaching for your legs, or starting a pass. This weight commitment prevents them from quickly retracting the targeted foot and gives you the critical extra time needed to complete the entry sequence. Attacking a retreating or evenly balanced opponent dramatically reduces success rates.",
         "distractors": {
           "plausible": [
@@ -250,10 +250,11 @@
             "Dive at the foot as they retreat"
           ]
         },
-        "answer_line": "Weight commits to lead foot"
+        "answer_line": "Weight commits to lead foot",
+        "id": "2c0706e8"
       },
       {
-        "question": "What conditions must exist in your inverted guard before you can attempt the ankle lock entry?",
+        "question": "Inverted Guard: what must be true before you try the ankle lock entry?",
         "answer": "You need hips elevated to chest height, at least one leg contacting the opponent's lower body, and clear sight of their weighted foot. Active core engagement keeps the elevated position stable, and the leg contact prevents disengagement. Without hip elevation you lack the lateral reach for leg framing, without leg contact the opponent can simply walk away, and without target identification you risk attacking the wrong foot.",
         "distractors": {
           "plausible": [
@@ -264,10 +265,11 @@
             "Reach for the foot with hips flat"
           ]
         },
-        "answer_line": "Hips high, leg contact, target seen"
+        "answer_line": "Hips high, leg contact, target seen",
+        "id": "4e069ca6"
       },
       {
-        "question": "Why must your outside leg cross their hip line before your inside leg threads behind the knee?",
+        "question": "Ankle Lock Entry: why does your outside leg go first?",
         "answer": "The outside leg serves as a barrier that prevents the opponent from stepping backward or circling away from the entry. If you thread the inside leg first without blocking their retreat path, the opponent can simply step their lead foot back and your inside leg threads into empty space. The outside leg pins their base in place, creating the frame that allows the inside leg to complete the entanglement against a trapped opponent.",
         "answer_line": "Outside leg blocks retreat first",
         "distractors": {
@@ -278,10 +280,11 @@
           "trap": [
             "Skip outside leg, grab ankle"
           ]
-        }
+        },
+        "id": "7722ad69"
       },
       {
-        "question": "They strip your ankle grip before your figure-four closes: how do you adjust?",
+        "question": "Ankle Lock Entry, they strip your grip early: what do you do next?",
         "answer": "Immediately transition to a kneebar attack on the same leg. Since your legs are already partially entangled around their lower body, thread deeper by pushing your inside leg higher behind their knee while your outside leg crosses over their thigh. The opponent's hand-fighting to strip your ankle grip commits their upper body forward and away from their knee, creating the opening for the kneebar. Do not attempt to re-grip the ankle from a compromised position.",
         "answer_line": "Switch to kneebar, thread higher",
         "distractors": {
@@ -292,10 +295,11 @@
           "trap": [
             "Crank the ankle through defense"
           ]
-        }
+        },
+        "id": "6188e4db"
       },
       {
-        "question": "What grip configuration provides the strongest control on the captured ankle?",
+        "question": "Ankle Lock Entry: what grip gives the strongest control of the ankle?",
         "answer": "The near hand cups under the heel while the far hand wraps over the top of the foot near the toes to control dorsiflexion. Both hands pull the ankle tight against your chest with the forearm blade of your bottom arm aligned across the Achilles tendon. This two-on-one configuration controls all planes of foot movement and creates the proper lever for finishing pressure.",
         "distractors": {
           "plausible": [
@@ -306,10 +310,11 @@
             "Open your knees to adjust grip"
           ]
         },
-        "answer_line": "Heel cupped, toes wrapped, chest"
+        "answer_line": "Heel cupped, toes wrapped, chest",
+        "id": "0022768c"
       },
       {
-        "question": "They drive into a stack pass as you start the ankle lock entry: what is your best response?",
+        "question": "Ankle Lock Entry, they drive into a stack: what do you do?",
         "answer": "Abort the entry and use their forward pressure to Granby roll back to guard, or redirect their momentum into an X-Guard entry. For the X-Guard option, hook both feet into their hips as they drive. The stack pass negates your inverted base by folding your body, eliminating the hip elevation necessary for the entry, and trying to fight through a committed stack from inverted typically results in being flattened and passed.",
         "distractors": {
           "plausible": [
@@ -320,10 +325,11 @@
             "Stay inverted and force the entry"
           ]
         },
-        "answer_line": "Granby roll or hit X-Guard"
+        "answer_line": "Granby roll or hit X-Guard",
+        "id": "1cc1aede"
       },
       {
-        "question": "What is the critical hip adjustment after establishing the figure-four and ankle grip?",
+        "question": "Ankle Lock Entry: what key hip move comes after figure-four and grip?",
         "answer": "You must hip escape away from the captured leg to angle your body perpendicular to their trapped limb. This angular adjustment aligns your forearm blade properly across the Achilles tendon for maximum submission pressure. Staying flat on your back with hips square provides no finishing angle and allows the opponent to rotate their knee inward to relieve pressure. Your belly button should point toward the opponent's trapped knee in the final control position.",
         "answer_line": "Hip escape perpendicular to leg",
         "distractors": {
@@ -334,10 +340,11 @@
           "trap": [
             "Roll toward their trapped leg"
           ]
-        }
+        },
+        "id": "edd1ac0b"
       },
       {
-        "question": "They sit to their knees as your legs start framing for the ankle lock entry: how do you capitalize?",
+        "question": "Ankle Lock Entry, they sit to their knees: what do you switch to?",
         "answer": "Their level change directly opens the path to Inside Ashi-Garami. As they kneel, their legs become accessible at a lower height where your inverted legs can thread deeper around their thigh. Abandon the straight ankle lock entry and transition to a standard seated leg entanglement, using the inverted hip elevation to shoot your legs into an Inside Ashi-Garami configuration with superior hip control over their trapped leg.",
         "answer_line": "Thread legs to Inside Ashi-Garami",
         "distractors": {
@@ -348,10 +355,11 @@
           "trap": [
             "Uncross legs and flatten out"
           ]
-        }
+        },
+        "id": "502da34d"
       },
       {
-        "question": "Why is targeting the lead foot more effective than the rear foot against a staggered stance?",
+        "question": "Staggered stance: why attack the lead foot rather than the rear foot?",
         "answer": "The lead foot bears significantly more weight in a staggered stance and cannot be retracted without the opponent losing balance and compromising their base. The rear foot carries less weight and can be pulled back quickly with minimal positional consequence. Attacking the weighted lead foot exploits biomechanical reality - the opponent must either abandon their stance entirely or accept the entanglement, giving you a decisive timing advantage in completing the entry.",
         "answer_line": "Lead foot carries most weight",
         "distractors": {
@@ -362,10 +370,11 @@
           "trap": [
             "Dive at the rear foot, lose guard"
           ]
-        }
+        },
+        "id": "e0477f50"
       },
       {
-        "question": "When they defend the ankle, how do you chain the entry into the kneebar from inverted?",
+        "question": "Ankle Lock Entry, they defend the ankle: how do you chain to kneebar?",
         "answer": "Both attacks use the same initial leg framing mechanics from inverted. When the opponent defends the ankle by curling their toes, flexing their foot, or stripping your grip, your legs are already positioned around their lower body. Continue threading your inside leg higher behind their knee while your outside leg crosses over the thigh rather than the shin. This upward migration converts the ankle attack frame into a kneebar frame, catching them mid-defense when their focus is on protecting the ankle.",
         "answer_line": "Thread leg higher, cross thigh",
         "distractors": {
@@ -376,7 +385,8 @@
           "trap": [
             "Force ankle lock through defense"
           ]
-        }
+        },
+        "id": "9cfdda10"
       }
     ],
     "safety_considerations": "The straight ankle lock targets the Achilles tendon and ankle joint, which are vulnerable to acute injury if excessive force is applied or if the technique is executed with poor alignment. Always apply finishing pressure gradually during training, allowing your partner time to tap before the joint reaches its end range. Avoid explosive cranking motions that can cause ligament damage faster than your partner can signal submission. Partners with pre-existing ankle, foot, or Achilles tendon injuries should communicate these before drilling. The inverted inverted position also carries neck and cervical spine risk if you are stacked while inverted - tap immediately if your neck is compressed during a failed entry rather than fighting through the stack. Release all pressure instantly when your partner taps and reset cleanly before the next repetition.",

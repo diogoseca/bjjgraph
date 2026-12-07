@@ -68,7 +68,7 @@ description: "The bottom player counters a leg-weave pass by establishing an und
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Dogfight Position: what does recognize the pressure require?",
+      "name": "Dogfight Position: what pressure must you recognize?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Begin underneath the arm-weaving passer, with a frame protecting the space around your upper body."
@@ -76,7 +76,7 @@ description: "The bottom player counters a leg-weave pass by establishing an und
     },
     {
       "@type": "Question",
-      "name": "Dogfight Position: what does keep inside space require?",
+      "name": "Dogfight Position: what do you build before rising to keep space?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Use the frame to make room for the underhook without reaching an unsupported arm away from the body."
@@ -84,7 +84,7 @@ description: "The bottom player counters a leg-weave pass by establishing an und
     },
     {
       "@type": "Question",
-      "name": "Dogfight Position: what does establish the underhook require?",
+      "name": "Dogfight Position: what must the underhook connect to before you rise?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Connect the underhook before trying to lift the shoulders and rise underneath the passer."
@@ -92,7 +92,7 @@ description: "The bottom player counters a leg-weave pass by establishing an und
     },
     {
       "@type": "Question",
-      "name": "Dogfight Position: what does connect to the far leg require?",
+      "name": "Dogfight Position: what do you connect to under their base?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Add the far-leg connection described by the counter while keeping your head and shoulder supported."
@@ -100,7 +100,7 @@ description: "The bottom player counters a leg-weave pass by establishing an und
     },
     {
       "@type": "Question",
-      "name": "Dogfight Position: what does rise with the connection require?",
+      "name": "Dogfight Position: how do you rise while keeping the connection?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Come up through the available elbow and knee base while retaining the underhook and leg connection."
@@ -108,7 +108,7 @@ description: "The bottom player counters a leg-weave pass by establishing an und
     },
     {
       "@type": "Question",
-      "name": "Dogfight Position: what does stop at dogfight require?",
+      "name": "Dogfight Position: where does this exchange end?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The success is Dogfight Position/Bottom. A later reversal or pass requires its own completed action."

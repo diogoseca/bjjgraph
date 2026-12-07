@@ -331,7 +331,7 @@
     ],
     "flashcards": [
       {
-        "question": "How long should Kimura shoulder rotation take in training, and why does that matter?",
+        "question": "Kimura: how long should shoulder rotation take in training?",
         "answer": "The minimum application time is 3-5 seconds of progressive, smooth rotation. This is critical because the shoulder joint is extremely vulnerable to sudden torque, and rapid application can cause rotator cuff tears, shoulder dislocation, or labral damage before the partner has time to recognize the danger and tap. Slow application in training protects your partner's long-term health while still teaching proper finishing mechanics. Competition speed is faster but should never involve jerking motions.",
         "safety_critical": true,
         "answer_line": "3-5 sec, slow and smooth",
@@ -343,10 +343,11 @@
           "trap": [
             "Snap it fast to end quickly"
           ]
-        }
+        },
+        "id": "13991d62"
       },
       {
-        "question": "What three threats does the half guard Kimura create, and how does their defense pick your path?",
+        "question": "Half Guard Kimura, bottom: what three threats does it create?",
         "answer": "The three primary threats are: (1) the Kimura submission itself through shoulder rotation, (2) the sweep to top position when opponent posts their free hand, and (3) the back take when opponent turns into the grip to relieve pressure. The opponent's defensive choice determines your path: if they stay stationary and defend the rotation, continue to submission; if they post out, execute the sweep; if they turn toward you, take the back. This trilemma structure makes the position so powerful.",
         "safety_critical": false,
         "answer_line": "Submission, sweep, or back take",
@@ -358,10 +359,11 @@
           "trap": [
             "Release grip and scramble to pass"
           ]
-        }
+        },
+        "id": "2a0de2cd"
       },
       {
-        "question": "Why is maintaining hip-to-hip connection critical during Kimura execution from bottom half guard?",
+        "question": "Half Guard Kimura, bottom: why keep hip-to-hip connection?",
         "answer": "Hip-to-hip connection prevents the opponent from performing a granby roll (forward roll over their shoulder) to escape the submission. Without this connection, there's space for them to roll forward, which both escapes the Kimura and potentially reverses the position. The connection must be maintained from figure-four completion through the initial rotation phase. Only release it intentionally when transitioning to the sweep or back take based on their defensive reactions.",
         "safety_critical": false,
         "answer_line": "Blocks their forward granby roll",
@@ -373,10 +375,11 @@
           "trap": [
             "Release hips to speed rotation"
           ]
-        }
+        },
+        "id": "e796544c"
       },
       {
-        "question": "What immediate actions must you take after your partner taps to a Kimura from half guard?",
+        "question": "Kimura, partner taps: what do you do right away?",
         "answer": "Immediately: (1) stop all rotational pressure on the shoulder, (2) release the figure-four grip configuration, (3) slowly return their arm to a neutral position avoiding sudden movements, (4) release all positional control including half guard, and (5) check with your partner about their shoulder condition before continuing training. Never release explosively or drop their arm suddenly, as this can cause additional injury even after the tap.",
         "safety_critical": true,
         "answer_line": "Stop, release, guide arm, check in",
@@ -388,10 +391,11 @@
           "trap": [
             "Yank the arm free and reset"
           ]
-        }
+        },
+        "id": "29ca3053"
       },
       {
-        "question": "Why keep their elbow tight to their body and off the mat during the half guard Kimura?",
+        "question": "Half Guard Kimura: why keep their elbow tight and off the mat?",
         "answer": "Keeping the elbow isolated close to the ribs and off the mat maintains the structural vulnerability of the shoulder joint. If their elbow touches the mat, they gain a posting base that allows them to generate counter-pressure and escape the rotational mechanics of the submission. The isolated elbow position maximizes leverage for shoulder rotation while minimizing their defensive options. This positional detail is the difference between a tight, high-percentage submission and a defended escape opportunity.",
         "safety_critical": false,
         "answer_line": "Elbow off mat kills posting base",
@@ -403,10 +407,11 @@
           "trap": [
             "Let elbow touch mat, then rotate"
           ]
-        }
+        },
+        "id": "610ce4fd"
       },
       {
-        "question": "What is the correct Kimura figure-four grip, and which grip error weakens it?",
+        "question": "Kimura figure-four: which grip error weakens it?",
         "answer": "The proper figure-four uses a palm-to-palm or wrist-to-wrist grip where you control the opponent's wrist with one hand and grip your own wrist with the other hand, creating a closed loop. The common mistake is gripping your own fingers instead of wrist, which creates a weaker connection that can be broken under pressure. Another error is crossing your arms incorrectly so that rotation moves the wrong direction. The figure-four should be tight and secure before any rotational pressure is applied.",
         "safety_critical": false,
         "answer_line": "Grip your own wrist, not fingers",
@@ -418,10 +423,11 @@
           "trap": [
             "Let go of the wrist to re-clasp"
           ]
-        }
+        },
+        "id": "35a72de4"
       },
       {
-        "question": "They rotate to relieve shoulder pressure mid-Kimura: what adjustment secures the finish?",
+        "question": "Kimura, they rotate to ease shoulder pressure: what finishes it?",
         "answer": "When the opponent rotates to relieve pressure, you must follow their rotation while maintaining the figure-four grip. Drive your chest forward into their back as they turn, keeping constant pressure on the shoulder joint throughout their movement. If they continue turning fully toward you, this becomes your back take opportunity - release half guard and establish hooks. The key is never allowing slack in the submission during their movement; your body follows theirs like a shadow.",
         "safety_critical": false,
         "answer_line": "Follow their turn, grip stays tight",
@@ -433,10 +439,11 @@
           "trap": [
             "Let go of the wrist to re-grip"
           ]
-        }
+        },
+        "id": "41f6ee58"
       },
       {
-        "question": "What does the Kimura attack, and at what point does it become inescapable?",
+        "question": "Kimura: at what point does it become inescapable?",
         "answer": "The Kimura attacks the glenohumeral joint (shoulder) through internal rotation, driving the bent forearm toward the lower back, stressing the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis) and the labrum. The submission becomes inescapable once the opponent's wrist passes behind their hip line with their elbow pinned. At this angle, the shoulder joint reaches its rotational limit and any further movement creates joint failure. Before this point, opponents can still bridge, roll, or extract their arm.",
         "safety_critical": false,
         "answer_line": "Wrist behind hip line, elbow pinned",
@@ -448,10 +455,11 @@
           "trap": [
             "Crank rotation before pinning elbow"
           ]
-        }
+        },
+        "id": "8cfbb1d7"
       },
       {
-        "question": "How do you adjust the finish when they straighten their arm against your Kimura?",
+        "question": "Kimura from Half Guard, they straighten their arm: how do you adjust?",
         "answer": "When the opponent straightens their arm, the Kimura grip becomes less effective because the bent elbow creates the fulcrum for rotation. Immediately transition to an armbar by maintaining your grip on their wrist, swinging your top leg over their face, and extending their arm against your hips. The straightened arm actually makes the armbar easier. Alternatively, you can re-bend their arm by pulling their wrist toward their shoulder while driving your hip into their elbow, forcing the 90-degree angle needed for the Kimura.",
         "safety_critical": false,
         "answer_line": "Switch to armbar off straight arm",
@@ -463,10 +471,11 @@
           "trap": [
             "Abandon half guard to chase arm"
           ]
-        }
+        },
+        "id": "f6e93803"
       },
       {
-        "question": "What indicators tell you the opponent is about to tap before they actually signal?",
+        "question": "Kimura: what signs show they are about to tap before they signal?",
         "answer": "Key pre-tap indicators include: (1) sudden cessation of defensive movement or resistance, (2) audible exhale or grunt indicating distress, (3) their free hand moving toward your body to tap rather than continuing to defend, (4) facial grimacing or tension visible in jaw and neck, (5) shoulder elevation indicating they're trying to relieve pressure passively. Recognizing these signs allows you to ease pressure in training without requiring explicit tap, demonstrating control and protecting your partner.",
         "safety_critical": true,
         "answer_line": "Freezes, grunts, hand reaches up",
@@ -478,10 +487,11 @@
           "trap": [
             "Assume they're fine until the tap"
           ]
-        }
+        },
+        "id": "4b0ebefd"
       },
       {
-        "question": "Attacking a Kimura from bottom half guard, how do you stop them from stacking you?",
+        "question": "Half Guard Kimura, bottom: how do you stop them stacking you?",
         "answer": "To prevent stacking, maintain a strong angle perpendicular to your opponent rather than staying flat underneath them. Keep your near-side shoulder blade on the mat while angling your hips away, creating an L-shape. Use your bottom knee shield or butterfly hook to create space and prevent them from driving their weight forward. If they begin stacking, swim your top leg over their shoulder to create additional leverage and frame. The perpendicular angle makes stacking mechanically difficult.",
         "safety_critical": false,
         "answer_line": "Angle perpendicular, form an L",
@@ -493,10 +503,11 @@
           "trap": [
             "Flatten out and let them stack"
           ]
-        }
+        },
+        "id": "90ee9fb2"
       },
       {
-        "question": "Where is the Kimura's point of no return, and when do you stop applying pressure in training?",
+        "question": "Kimura in training: where do you stop applying pressure?",
         "answer": "The point of no return occurs when the opponent's wrist reaches approximately mid-back level (between shoulder blades) with their elbow remaining tight to their ribs. At this position, the shoulder has reached maximum internal rotation and any additional pressure will cause tissue damage. In training, stop at approximately 70-80% of this rotation - when you feel firm resistance in the joint rather than muscular resistance. If your partner hasn't tapped by this point, verbal check or slight pressure increase signals them to tap without risking injury.",
         "safety_critical": true,
         "answer_line": "Stop at firm resistance, ~75%",
@@ -508,10 +519,11 @@
           "trap": [
             "Crank past the elastic give"
           ]
-        }
+        },
+        "id": "f72a3722"
       },
       {
-        "question": "What is the optimal timing window for establishing the Kimura grip from half guard bottom?",
+        "question": "Half Guard Kimura, bottom: when is the best moment to get the grip?",
         "answer": "The best timing occurs when the top player posts their hand on the mat for base, reaches across your body for crossface or underhook, or extends their arm during a passing attempt. These moments create arm exposure with the opponent's weight committed in a direction that makes retraction difficult. Attempting the grip when the opponent has their elbows tight and weight settled results in significantly lower success.",
         "answer_line": "When they post a hand for base",
         "distractors": {
@@ -522,10 +534,11 @@
           "trap": [
             "When their elbows are tight"
           ]
-        }
+        },
+        "id": "5841dcb8"
       },
       {
-        "question": "Why must the inside arm thread deep near the opponent's elbow rather than their wrist?",
+        "question": "Half Guard Kimura: how deep does your inside arm thread?",
         "answer": "Threading deep near the elbow provides substantially greater mechanical leverage for both controlling the shoulder joint and finishing the Kimura submission. A shallow grip near the wrist allows the opponent to straighten their arm and power out of the figure-four configuration through simple extension. The deep thread creates a shorter lever arm that requires less strength to maintain and generates more rotational force on the shoulder girdle.",
         "answer_line": "Deep elbow grip, not wrist",
         "distractors": {
@@ -536,10 +549,11 @@
           "trap": [
             "Grip the wrist for control"
           ]
-        }
+        },
+        "id": "b7b3090f"
       },
       {
-        "question": "They post their far hand while you're in bottom half guard: how do you enter the Kimura?",
+        "question": "Half Guard Kimura, bottom, they post their far hand: how do you enter?",
         "answer": "Secure their posted wrist with your outside hand using a quick C-grip before they retract. Immediately thread your inside arm deep under their tricep toward the elbow while pulling their wrist toward your centerline. Complete the figure-four by grabbing your own wrist. The posting hand is the most vulnerable target because their weight is committed forward through that arm, making retraction slow and giving you a larger entry window.",
         "answer_line": "C-grip wrist, thread to elbow",
         "distractors": {
@@ -550,10 +564,11 @@
           "trap": [
             "Overhook the arm and roll"
           ]
-        }
+        },
+        "id": "b004110c"
       },
       {
-        "question": "What is the critical hip position required before attempting the Kimura grip from half guard?",
+        "question": "Kimura grip from Half Guard: what hip position do you need first?",
         "answer": "You must be on your side with your inside hip elevated off the mat, creating an angle toward the opponent rather than lying flat on your back. This side position enables you to thread your inside arm under their tricep effectively and provides the hip mobility needed to drive the arm across their centerline. Attempting the Kimura while flat results in insufficient arm reach, weak grip leverage, and vulnerability to being smashed and passed.",
         "answer_line": "Inside hip up, angle to them",
         "distractors": {
@@ -564,10 +579,11 @@
           "trap": [
             "Stay flat to stay safe"
           ]
-        }
+        },
+        "id": "8ff29303"
       },
       {
-        "question": "They pull their arm back after you lock the Kimura grip: what is your response?",
+        "question": "Kimura grip locked, they pull their arm back: what do you do?",
         "answer": "Maintain the grip firmly with elbows tight to your body and immediately increase rotational pressure on their shoulder to make extraction uncomfortable. Simultaneously use your hips to bridge into them, driving their trapped arm further across their centerline. Their arm retraction attempt can be converted into a sweep opportunity by using their pulling momentum against their own base. Never chase their arm by extending your own arms, as this compromises your grip structure.",
         "answer_line": "Hold tight, bridge into sweep",
         "distractors": {
@@ -578,10 +594,11 @@
           "trap": [
             "Chase arm by extending yours"
           ]
-        }
+        },
+        "id": "0e0dd838"
       },
       {
-        "question": "What grip configuration is essential for maximum control in the Kimura from half guard?",
+        "question": "Half Guard Kimura: which grip setup gives you maximum control?",
         "answer": "The figure-four configuration requires your inside hand to grip your own outside wrist after threading deep under the opponent's tricep near the elbow. Your outside hand maintains a C-grip on the opponent's wrist with your thumb wrapped around for maximum control. Both elbows should be pulled tight to your body to create structural integrity. The grip functions as a closed chain where your body weight reinforces the lock rather than relying on grip strength alone.",
         "answer_line": "Figure-four, elbows tight",
         "distractors": {
@@ -592,10 +609,11 @@
           "trap": [
             "Loose grip, rely on strength"
           ]
-        }
+        },
+        "id": "68e9a11b"
       },
       {
-        "question": "They drive forward to flatten you after you get wrist control: what do you do?",
+        "question": "Kimura grip, they drive forward to flatten you: what do you do?",
         "answer": "Use their forward momentum to complete the Kimura grip faster by pulling their wrist toward your centerline as they drive. Their forward pressure actually assists the arm threading process by bringing their tricep closer to your inside hand. Once the figure-four is locked, their forward drive can be redirected into a rolling Kimura sweep where you use their committed weight to come on top. The key is to redirect their pressure through the Kimura system rather than fighting it.",
         "answer_line": "Use momentum, finish grip fast",
         "distractors": {
@@ -606,10 +624,11 @@
           "trap": [
             "Release wrist, frame instead"
           ]
-        }
+        },
+        "id": "da07b69f"
       },
       {
-        "question": "What role does the half guard leg entanglement play during the Kimura grip establishment?",
+        "question": "Kimura from Half Guard: what does the leg entanglement do for you?",
         "answer": "The half guard leg entanglement serves as the critical anchor preventing the top player from disengaging and pulling away when you attack their arm. Without maintaining the leg entanglement, the top player can sprawl back, create distance, and extract their arm before the Kimura grip is consolidated. The trapped leg also limits their ability to change angle or circle to pass, keeping them in the plane where your arm attack is most effective.",
         "answer_line": "Anchors them, stops retreat",
         "distractors": {
@@ -620,10 +639,11 @@
           "trap": [
             "Free your legs to attack arm"
           ]
-        }
+        },
+        "id": "c92b33f4"
       },
       {
-        "question": "Your Kimura entry fails and they retract the arm: what chain attacks are available?",
+        "question": "Half Guard Kimura, they retract the arm: what do you chain to?",
         "answer": "When the Kimura entry fails, you have several immediate follow-up options that exploit the opponent's defensive reaction. Their arm retraction typically pulls their weight backward, which opens underhook access on the same side for a standard half guard sweep or back take. If they retract by pulling their elbow tight, you can switch to an overhook on that arm and threaten overhook sweeps. The failed Kimura attempt also creates a momentary disruption in their passing pressure, giving you a window to re-establish knee shield or transition to deep half guard.",
         "answer_line": "Underhook sweep or overhook",
         "distractors": {
@@ -634,10 +654,11 @@
           "trap": [
             "Chase the retracting arm"
           ]
-        }
+        },
+        "id": "9457fda1"
       },
       {
-        "question": "How does combining the lockdown with the Kimura grip entry change the attack mechanics?",
+        "question": "Half Guard Kimura: what does adding the lockdown do to the arm attack?",
         "answer": "The lockdown anchors the opponent's trapped leg and forces their hips low, breaking their posture and preventing them from posturing up or disengaging when you attack the arm. This creates a more controlled entry environment where the opponent must post their hand to resist the lockdown's pulling force, directly exposing the arm you need for the Kimura. The lockdown also prevents the knee slice pass counter because their leg is immobilized, eliminating the highest-percentage defensive response to the Kimura entry from half guard.",
         "answer_line": "Lockdown forces post, exposes arm",
         "distractors": {
@@ -648,7 +669,8 @@
           "trap": [
             "Release lockdown to attack arm"
           ]
-        }
+        },
+        "id": "2638ca5b"
       }
     ],
     "clips": [
@@ -759,7 +781,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the earliest recognition cue that a Kimura attack is being initiated from bottom half guard?",
+        "question": "Half Guard top: what grip change first signals their Kimura?",
         "answer": "The earliest cue is feeling the bottom player's underhook hand release from your back and swim toward your wrist or forearm, creating 2-on-1 control. This grip transition from standard underhook to wrist control signals the beginning of the Kimura sequence. At this moment, you should immediately retract your arm tight to your body and drive forward with crossface pressure. Waiting for the figure-four to be completed makes defense significantly harder.",
         "safety_critical": false,
         "answer_line": "Underhook releases, swims to wrist",
@@ -771,10 +793,11 @@
           "trap": [
             "Wait for rotation to begin"
           ]
-        }
+        },
+        "id": "a75d615a"
       },
       {
-        "question": "Why is rolling forward a dangerous escape when caught in a half guard Kimura?",
+        "question": "Half Guard Kimura defense: what goes wrong when you roll forward?",
         "answer": "Rolling forward is dangerous because the attacker maintains the figure-four Kimura grip throughout your entire roll. You end the roll with your back exposed and the attacker attached to your back with the Kimura still locked. This converts a submission defense situation into a back exposure plus submission threat, which is objectively worse. The attacker can then finish the Kimura from back control or transition to rear naked choke. Instead of rolling, drive backward into the attacker or circle away.",
         "safety_critical": true,
         "answer_line": "Grip stays locked, back exposed",
@@ -786,10 +809,11 @@
           "trap": [
             "Roll forward to escape the grip"
           ]
-        }
+        },
+        "id": "13006537"
       },
       {
-        "question": "When does Kimura defense become critically urgent from half guard top, and what do you do?",
+        "question": "Half Guard top, Kimura grip forming: what is your urgent defense?",
         "answer": "Defense becomes critically urgent the moment you feel the figure-four grip closing around your wrist. Once locked with hip connection and perpendicular angle, the attacker's trilemma (submission, sweep, back take) is fully active and each defensive choice opens a different attack. You should act before this point by stripping their initial wrist control, retracting your arm to your centerline, and driving heavy crossface pressure to flatten them. If figure-four is locked, immediately grab your own thigh or belt to stall rotation while working grip breaks.",
         "safety_critical": false,
         "answer_line": "Strip wrist before figure-four locks",
@@ -801,10 +825,11 @@
           "trap": [
             "Stay still, let grip settle first"
           ]
-        }
+        },
+        "id": "1cfa0ea9"
       },
       {
-        "question": "You feel Kimura rotation starting and can't break the figure-four: what do you do?",
+        "question": "Kimura, rotation starting, you can't break the grip: what do you do?",
         "answer": "If rotation has started and grip breaks have failed, you must tap immediately if you feel sharp pain or sense the joint reaching its limit. In a training context, tap early rather than risking a rotator cuff tear or shoulder dislocation. If there is still room before damage, turn your body to face the attacker (rotating toward them, not away) while pulling your elbow aggressively toward your hip. This can create momentary slack. However, never attempt to endure rotation past the pain point - the shoulder joint can suffer permanent damage within fractions of a second once the rotational limit is reached.",
         "safety_critical": true,
         "answer_line": "Tap early, don't fight rotation",
@@ -816,7 +841,8 @@
           "trap": [
             "Resist rotation with straight arm"
           ]
-        }
+        },
+        "id": "ffd8bf56"
       },
       {
         "question": "How do you defend the Kimura sweep that pivots off your posted hand?",
@@ -834,7 +860,7 @@
         }
       },
       {
-        "question": "What is the earliest cue that the bottom player is going for a Kimura from half guard?",
+        "question": "Half Guard top: what is the earliest cue they are going for a Kimura?",
         "answer": "The earliest cue is when the bottom player releases their underhook or primary frame to reach for your arm, typically your posting hand or the arm establishing crossface. You may also feel their inside hand beginning to thread under your tricep or their body angle shifting aggressively to their side. Recognizing these early movements before the figure-four is locked gives you the widest window for prevention through arm retraction or forward pressure.",
         "answer_line": "They release frame to grab arm",
         "distractors": {
@@ -845,10 +871,11 @@
           "trap": [
             "They dive for an underhook"
           ]
-        }
+        },
+        "id": "11db3c78"
       },
       {
-        "question": "They have wrist control but no figure-four yet: what is your best immediate response?",
+        "question": "Half Guard top, wrist grabbed, no figure-four yet: what do you do?",
         "answer": "Immediately pull your arm back toward your own hip while simultaneously driving your chest forward and down into the opponent's torso. The combination of arm retraction with forward pressure makes it nearly impossible for them to thread their inside arm under your tricep. If you cannot retract the arm, circle your elbow inward toward your own body to close the space under your tricep that they need for the thread. Speed is critical because once the figure-four locks, extraction becomes exponentially harder.",
         "answer_line": "Retract arm, drive chest down",
         "distractors": {
@@ -859,10 +886,11 @@
           "trap": [
             "Extend arm to break the grip"
           ]
-        }
+        },
+        "id": "d240b5de"
       },
       {
-        "question": "How does maintaining proper arm discipline prevent the Kimura from half guard?",
+        "question": "Half Guard bottom: what arm habits stop the Kimura?",
         "answer": "Keep your elbows connected to your body as the default position, never posting your hand near the opponent's centerline where it becomes vulnerable. When you must post for base, use the hand on the far side away from the opponent's reach. If establishing crossface, drive your arm across with your elbow tight rather than reaching with an extended arm. This discipline eliminates the arm exposure that creates the Kimura entry window entirely.",
         "answer_line": "Keep elbows tight, no reach",
         "distractors": {
@@ -873,10 +901,11 @@
           "trap": [
             "Reach across for crossface"
           ]
-        }
+        },
+        "id": "4f8a9eaa"
       },
       {
-        "question": "After defending their Kimura from half guard top, what positional opportunity opens up?",
+        "question": "Half Guard top, you defend their Kimura: what opening do you get?",
         "answer": "When the bottom player commits both hands to the Kimura attempt, they sacrifice their primary frames and underhook control. This creates an immediate passing window because they have no defensive structure remaining to prevent your weight from settling. Drive your chest forward and down while working to free your trapped leg, as their lack of frames allows you to complete the pass to side control. Their failed Kimura attempt often leaves them flat on their back without the hip angle needed for guard retention.",
         "answer_line": "Pass while they lack frames",
         "distractors": {
@@ -887,10 +916,11 @@
           "trap": [
             "Back away to reset posture"
           ]
-        }
+        },
+        "id": "c1bc5d27"
       },
       {
-        "question": "Why is driving weight forward better than retreating when defending the Kimura grip?",
+        "question": "Half Guard top, Kimura defense: what does driving forward do to them?",
         "answer": "Forward pressure flattens the bottom player's hip angle, which is the structural foundation they need for threading their arm and completing the figure-four. When you retreat or lean back, you create the exact space they need to deepen their grip and access sweeping leverage. Forward pressure also pins their shoulders and reduces their ability to turn to their side, which is essential for the Kimura entry mechanics. Additionally, your forward weight makes their cross-body arm pull ineffective because your mass resists the directional force of the Kimura system.",
         "answer_line": "Forward pressure flattens hips",
         "distractors": {
@@ -901,10 +931,11 @@
           "trap": [
             "Lean back to avoid the grip"
           ]
-        }
+        },
+        "id": "e583283a"
       },
       {
-        "question": "They have a full Kimura grip and threaten the sweep: what is your defensive priority?",
+        "question": "Kimura from Half Guard, full grip and sweep threat: what comes first?",
         "answer": "Your immediate priority is preventing the sweep rather than stripping the grip, because losing top position with the Kimura grip intact puts you in a far worse situation. Widen your base by posting your free hand far to the side and sprawling your hips to lower your center of gravity. Simultaneously drive your chest into their torso to flatten their hips and reduce their sweeping leverage. Once your base is stabilized against the sweep, begin working the grip break through controlled circular elbow movement combined with sustained forward pressure to degrade the figure-four structure.",
         "answer_line": "Stop sweep first, then grip",
         "distractors": {
@@ -915,7 +946,8 @@
           "trap": [
             "Roll away to escape the sweep"
           ]
-        }
+        },
+        "id": "e7ec7484"
       }
     ],
     "training_progressions": [

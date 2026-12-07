@@ -80,7 +80,7 @@ description: "Execute the bridge escape from mounted crucifix in BJJ. Step-by-st
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why must you bridge toward the trapped arm side rather than the free arm side?",
+      "name": "Mounted Crucifix, bridge escape: which direction do you bridge?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Bridging toward the trapped arm side creates maximum disruption to the leg entanglement because it drives the opponent's weight and hips away from the anchor point of their leg control. This direction exploits the structural weakness in the crucifix configuration where the trapping leg must maintain pressure against your arm. Bridging the opposite direction compresses the entanglement tighter, making extraction more difficult and wasting the explosive effort entirely."

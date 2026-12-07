@@ -50,7 +50,7 @@ description: "Defend against the kneebar from kneebar control position. Recognit
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do you recognize that a kneebar from kneebar control is being set up against you?",
+      "name": "Kneebar Control: what cues show the kneebar is being set up?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Key recognition cues include the opponent wrapping both arms around your lower leg near the ankle with elbows squeezed tight, feeling their hips driving into contact with the back of your knee joint, and sensing their legs tightening around your body to restrict hip rotation. The earlier you recognize these cues, the more defensive options remain available. Once the grip is consolidated and hip pressure established, defensive difficulty increases dramatically."
@@ -66,7 +66,7 @@ description: "Defend against the kneebar from kneebar control position. Recognit
     },
     {
       "@type": "Question",
-      "name": "What defensive options are available against the kneebar from kneebar control at different stages?",
+      "name": "Kneebar Control, defending: what do you do at each stage?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Early defense (before grip consolidation): fight grips, prevent arm wrap, kick leg free. Mid-stage defense (grip established but posture intact): maintain strong bent-knee position, rotate hips toward attacker to disrupt angle, use free leg to push and create distance. Late-stage defense (posture breaking): explosive extraction attempt if grip loosens, or immediate tap if leg begins straightening under force. The later the stage, the fewer options remain and the more critical timely tapping becomes."
@@ -74,7 +74,7 @@ description: "Defend against the kneebar from kneebar control position. Recognit
     },
     {
       "@type": "Question",
-      "name": "Why is maintaining a bent-knee position the most critical first line of defense against the kneebar?",
+      "name": "Kneebar Control: why is a bent knee your first defense?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "A bent knee physically cannot be hyperextended because the hamstring contraction prevents the joint from reaching the range of motion where ligament damage occurs. As long as the knee remains significantly bent (below approximately 150 degrees of extension), the kneebar lacks sufficient leverage to create a submission threat regardless of how strong the attacker's hip drive is. This defense buys time for escape attempts and forces the attacker to invest energy in breaking your posture."
@@ -82,7 +82,7 @@ description: "Defend against the kneebar from kneebar control position. Recognit
     },
     {
       "@type": "Question",
-      "name": "The attacker uses rhythmic hip pulses on your bent-knee kneebar defense: how do you respond?",
+      "name": "Kneebar Control, bent knee, they pulse their hips: how do you respond?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Counter rhythmic hip pulses by timing your hip rotation with their pulses—as they drive forward, rotate your hips toward them to redirect the force away from direct hyperextension. Simultaneously, use your free leg to push against their hip during each pulse to create incremental separation. If their pulses are weakening your defense over time, prioritize immediate escape attempts during the brief relaxation phase between pulses rather than waiting until your hamstring endurance fails completely."

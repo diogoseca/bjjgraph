@@ -74,7 +74,7 @@ description: "How to execute the Armbar Finish in BJJ. Attacking perspective wit
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What are the five positional checkpoints you must confirm before committing to the armbar finish?",
+      "name": "Armbar Control: what do you check before you commit to the finish?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The five checkpoints are: (1) hip-to-shoulder proximity with zero gap between your hip bone and the opponent's deltoid, (2) thumb-up arm orientation ensuring the elbow's weakest plane aligns with your hip elevation, (3) leg control with one leg across the face and one across the chest, (4) wrist grip secured below the elbow line with both hands pulling toward your sternum, and (5) knees pinched together eliminating lateral space for arm rotation or extraction."
@@ -82,7 +82,7 @@ description: "How to execute the Armbar Finish in BJJ. Attacking perspective wit
     },
     {
       "@type": "Question",
-      "name": "In armbar control, they S-grip their hands to block extension — how do you break that defense?",
+      "name": "Armbar Control, they S-grip: what do you use first to break it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Attack the grip systematically: first, maintain hip bridge pressure to fatigue their grip over 5-10 seconds. If that fails, use one hand to peel their top hand's fingers while the other hand maintains wrist control. You can also wedge your wrist into the crease of their elbow to create a bicep slicer threat that forces them to release. A fourth option is switching to figure-four grip control and using rotational torque rather than linear extension to break the clasp."
@@ -90,7 +90,7 @@ description: "How to execute the Armbar Finish in BJJ. Attacking perspective wit
     },
     {
       "@type": "Question",
-      "name": "Which joint does the armbar finish attack, and what movement generates the force?",
+      "name": "Armbar finish: which movement generates the force on their elbow?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The armbar finish attacks the elbow joint, specifically hyperextending it against the collateral ligaments (ulnar and radial) and the annular ligament. The primary force-generating movement is the glute bridge driving hips toward the ceiling. The pubic bone acts as the fulcrum positioned behind the opponent's elbow, and hip elevation creates the hyperextension vector. This engages the largest muscle groups (glutes, hamstrings, core) rather than relying on arm strength, making the finish sustainable and powerful."
@@ -98,7 +98,7 @@ description: "How to execute the Armbar Finish in BJJ. Attacking perspective wit
     },
     {
       "@type": "Question",
-      "name": "They start the hitchhiker escape from your armbar control — what is your immediate response?",
+      "name": "Armbar control, they start the hitchhiker escape: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately clamp your top leg (the one crossing their face) tighter against their neck to block the rotational escape. If they continue turning, you have two options: follow their rotation by transitioning to a belly-down armbar position while maintaining grip, or abandon the armbar and swing your chest-side leg over their head to enter triangle control, which their turning motion actually facilitates. Do not try to force the standard finish against an active hitchhiker escape."
@@ -106,7 +106,7 @@ description: "How to execute the Armbar Finish in BJJ. Attacking perspective wit
     },
     {
       "@type": "Question",
-      "name": "Why must the opponent's thumb point upward during the finish and what happens if it rotates?",
+      "name": "Armbar finish: what does keeping their thumb up do to the elbow?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Thumb-up orientation positions the elbow joint so the hyperextension plane aligns directly with your hip elevation vector. When the thumb points downward or sideways, the forearm bones can rotate to distribute pressure across a wider surface area rather than concentrating it on the elbow ligaments. The thumb-up position creates the weakest structural configuration for the joint, requiring significantly less force to generate a tap. Allowing thumb rotation reduces effectiveness by 40-50%."
@@ -114,7 +114,7 @@ description: "How to execute the Armbar Finish in BJJ. Attacking perspective wit
     },
     {
       "@type": "Question",
-      "name": "What grip configuration provides the strongest wrist control for the armbar finish?",
+      "name": "Armbar finish: which wrist grip and pull gives the strongest control?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Both hands grip the opponent's wrist area with thumbs positioned on the radial (thumb) side of their forearm. Hands pull toward your sternum centerline—not laterally toward either shoulder. For enhanced control, stack your hands so the bottom hand grips the wrist while the top hand reinforces by gripping over the bottom hand or cupping the forearm. In no-gi, a monkey grip (thumbless) around the wrist with cupped palms provides the most reliable hold against sweat."

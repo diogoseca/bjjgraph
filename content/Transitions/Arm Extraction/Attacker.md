@@ -68,7 +68,7 @@ description: "How to execute Arm Extraction in BJJ. Attacking perspective with s
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What control must you address first before extracting your arm from bottom side control?",
+      "name": "Arm Extraction from bottom Side Control: what do you do first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The primary control mechanism is the opponent's upper body connection, specifically the underhook or crossface that traps your arm and prevents shoulder rotation. This arm control prevents you from creating the necessary space for escape. By identifying and extracting this trapped arm first, you eliminate the opponent's primary control point and create the foundation for full guard recovery. The trapped arm is typically on the side where opponent's chest makes contact with yours."
@@ -76,7 +76,7 @@ description: "How to execute Arm Extraction in BJJ. Attacking perspective with s
     },
     {
       "@type": "Question",
-      "name": "Why is shoulder rotation essential to arm extraction, and what error blocks it?",
+      "name": "Arm Extraction: what must your shoulders do to free the trapped elbow?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Shoulder rotation creates the necessary space between your shoulder and the mat, allowing your trapped elbow to clear opponent's chest pressure. Without this rotation, your arm has no pathway to extract through. The most common error preventing rotation is maintaining a flat back with both shoulders on the mat. This position allows opponent to settle their full weight and eliminates any space. By turning slightly on your side (even 10-15 degrees) and using frames to maintain this angle, you create the rotational space needed for the extraction to work."
@@ -84,7 +84,7 @@ description: "How to execute Arm Extraction in BJJ. Attacking perspective with s
     },
     {
       "@type": "Question",
-      "name": "They add chest pressure and follow your shoulder rotation mid-extraction. How do you respond?",
+      "name": "Arm Extraction, they follow your shoulder with pressure: what next?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When opponent follows your shoulder rotation and increases pressure, you should not fight against this heavy forward commitment. Instead, switch to a different escape pathway that exploits their forward momentum—either the bridge and roll escape (which uses their forward pressure against them) or the knee-elbow escape. Alternatively, pause the extraction attempt, re-establish your frames, and wait for opponent to shift their weight or adjust their position before attempting again. Fighting against maximum pressure is inefficient and exposes you to submissions."
@@ -92,7 +92,7 @@ description: "How to execute Arm Extraction in BJJ. Attacking perspective with s
     },
     {
       "@type": "Question",
-      "name": "Should the trapped arm push, pull, or thread during the extraction, and how?",
+      "name": "Arm Extraction: how does the trapped arm move through to get out?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The trapped arm should move in a threading or circular motion, not pushing or pulling. Pull your elbow tight to your ribs and rotate your forearm to create a wedge, then drive your forearm across your centerline, threading it between your chest and opponent's chest. The elbow moves first, followed by the forearm and hand in a smooth circular path. Once the elbow clears, immediately bring your hand to your opposite shoulder to create a frame. This threading motion is much more technical and energy-efficient than attempting to push opponent away or pull your arm out with force."
@@ -100,7 +100,7 @@ description: "How to execute Arm Extraction in BJJ. Attacking perspective with s
     },
     {
       "@type": "Question",
-      "name": "Why keep your frames through the whole escape, and when is it safe to release them?",
+      "name": "Arm Extraction: when do you release your frames?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Frames are your primary defensive structure preventing opponent from re-establishing or improving their control. They create and maintain the space necessary for your hips to escape and your guard to recover. Releasing frames prematurely allows opponent to immediately collapse the space and re-establish side control, often with better positioning than before. Frames should only be released once your guard is completely established—either fully closed, knee shield secured with grips, or butterfly hooks established with proper controls. Until that moment, frames are non-negotiable defensive requirements."
@@ -108,7 +108,7 @@ description: "How to execute Arm Extraction in BJJ. Attacking perspective with s
     },
     {
       "@type": "Question",
-      "name": "How does the arm extraction technique differ when applied in gi versus no-gi contexts?",
+      "name": "No-gi Arm Extraction: which guard do you favor recovering?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "In gi, you have additional grip options for both frames and final guard establishment (collar and sleeve grips), which can make the technique more secure once executed. However, gi fabric can also be used by opponent to establish stronger crossface control, making the initial extraction more difficult. In no-gi, the extraction mechanics are fundamentally the same, but you should generally target butterfly guard or knee shield recovery rather than closed guard, as closed guard is harder to establish and maintain without gi grips. No-gi arm extraction often requires tighter frames and more precise timing due to increased slipperiness and faster pace."

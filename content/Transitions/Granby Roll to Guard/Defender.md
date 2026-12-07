@@ -72,7 +72,7 @@ description: "Recognize Granby Roll to Guard and interrupt its required connecti
     },
     {
       "@type": "Question",
-      "name": "Against Granby Roll to Guard, does interrupting one grip guarantee a new position?",
+      "name": "Granby Roll to Guard: one grip broken, what do you check?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed."

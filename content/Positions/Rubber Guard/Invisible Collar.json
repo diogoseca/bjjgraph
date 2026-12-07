@@ -42,7 +42,7 @@
     "overview": "The top player is responsible for recognizing and defending the control. The bottom player faces the kneeling or leaning top player in a high guard. One arm has been isolated through the New York and neck-clearing sequence. The second leg closes high behind the head to reinforce the first controlling leg. The bottom player maintains the knee hug and uses the hips to keep the enclosure comfortable.\n\nThe free leg moving behind your head is an attempt to reinforce posture control, even without a collar grip. Keep the head aligned and the captured elbow compact rather than twisting against the enclosure. Avoid driving all weight onto the partner's shoulders while the legs are locked high.\n\nCreate space at the hip and thigh before trying to raise the head or extract the arm. Bring the elbow back between the bodies after the high closure opens. Tap immediately to a choke or joint pressure; posture recovery is an early defense, not a late escape guarantee.\n\nThe collar is a leg-based posture-control configuration; it does not require a jacket collar or place the attacker behind the opponent. Neck-cleared arm isolation distinguishes the basic path from a high guard that still contains both arms. Avoid sustained neck compression, forced stacking, and foot pulling against a fixed knee. Agree on verbal taps and open both the hand and leg controls immediately on a stop signal.\n\nThe high leg-and-arm enclosure can create vascular choke pressure when it closes around the sides of the neck. Misplaced pressure against the windpipe or a sideways pull that becomes a neck crank is a reason to open the enclosure, not squeeze harder. Do not mistake the absence of a jacket grip for the absence of a choke: tap before neck compression develops, and wait for both legs and the controlling arm to release before lifting posture.",
     "flashcards": [
       {
-        "question": "Invisible Collar defense: what is the free leg trying to achieve as it moves behind your head?",
+        "question": "Invisible Collar, top: what is their free leg doing behind your head?",
         "answer": "The free leg moving behind your head is an attempt to reinforce posture control, even without a collar grip.",
         "answer_line": "Reinforce the high posture clinch",
         "distractors": {
@@ -53,10 +53,11 @@
           "trap": [
             "Replace high leg with a waist clamp"
           ]
-        }
+        },
+        "id": "8ac15752"
       },
       {
-        "question": "Invisible Collar defense: how should you manage your head and captured elbow while still enclosed?",
+        "question": "Invisible Collar, top: how do you hold head and elbow while enclosed?",
         "answer": "Keep the head aligned and the captured elbow compact rather than twisting against the enclosure.",
         "answer_line": "Head aligned, held elbow compact",
         "distractors": {
@@ -67,10 +68,11 @@
           "trap": [
             "Rotate torso with the neck fixed"
           ]
-        }
+        },
+        "id": "9a76078c"
       },
       {
-        "question": "Invisible Collar defense: where does forward stacking weight concentrate on the guard player?",
+        "question": "Invisible Collar, top: where does stacking weight land on them?",
         "answer": "Driving forward under the high legs can fold the bottom player onto the shoulders and neck. Keep a balanced base and create space instead of using that compression to force a release.",
         "answer_line": "Across the shoulders and upper back",
         "distractors": {
@@ -81,10 +83,11 @@
           "trap": [
             "Through hands, with the torso free"
           ]
-        }
+        },
+        "id": "162af497"
       },
       {
-        "question": "Invisible Collar defense: how should you create room before recovering upright posture?",
+        "question": "Invisible Collar, top: how do you make room before you posture up?",
         "answer": "Create space at the hip and thigh before raising the head or extracting the arm. Pulling against a fixed knee or trapped shoulder does not safely supply that clearance.",
         "answer_line": "Frame hip and thigh, then raise head",
         "distractors": {
@@ -95,10 +98,11 @@
           "trap": [
             "Drag wrist, leaving shoulder fixed"
           ]
-        }
+        },
+        "id": "fa54d94f"
       },
       {
-        "question": "Invisible Collar defense: after the high closure opens, where should the isolated elbow return?",
+        "question": "Invisible Collar, top, the closure opens: where does your elbow go?",
         "answer": "Bring the elbow back between the bodies after the high closure opens.",
         "answer_line": "Between bodies, near your ribs",
         "distractors": {
@@ -109,10 +113,11 @@
           "trap": [
             "Behind your torso, hand on mat"
           ]
-        }
+        },
+        "id": "2ee67180"
       },
       {
-        "question": "Invisible Collar defense: why is early posture recovery different from a late escape guarantee?",
+        "question": "Invisible Collar, top: why is early posture recovery no sure escape?",
         "answer": "Tap immediately to a choke or joint pressure; posture recovery is an early defense, not a late escape guarantee.",
         "answer_line": "Neck or joint may already be loaded",
         "distractors": {
@@ -123,10 +128,11 @@
           "trap": [
             "No neck risk once knee hug loosens"
           ]
-        }
+        },
+        "id": "c637dd03"
       },
       {
-        "question": "Invisible Collar defense: what new contact must you account for after the free leg rises?",
+        "question": "Invisible Collar, top: once their free leg rises, what must you watch?",
         "answer": "The opponent faces you from high guard. The second leg reinforces the posture-control enclosure, so the original high shin is no longer its only leg contact.",
         "answer_line": "A second leg bracing the first",
         "distractors": {
@@ -137,10 +143,11 @@
           "trap": [
             "Your elbow inside the first knee"
           ]
-        }
+        },
+        "id": "ca65e9eb"
       },
       {
-        "question": "Invisible Collar defense: which feature distinguishes its basic path from an unisolated high guard?",
+        "question": "Invisible Collar, top: what sets it apart from plain high guard?",
         "answer": "The collar is a leg-based posture-control configuration; it does not require a jacket collar or place the attacker behind the opponent. Neck-cleared arm isolation distinguishes the basic path from a high guard that still contains both arms.",
         "answer_line": "Arm trap, neck clear, high closure",
         "distractors": {
@@ -151,7 +158,8 @@
           "trap": [
             "Low crossed ankles, frames available"
           ]
-        }
+        },
+        "id": "50186851"
       }
     ],
     "state_properties": {
@@ -346,7 +354,7 @@
     "overview": "The bottom player is responsible for maintaining the control. The bottom player faces the kneeling or leaning top player in a high guard. One arm has been isolated through the New York and neck-clearing sequence. The second leg closes high behind the head to reinforce the first controlling leg. The bottom player maintains the knee hug and uses the hips to keep the enclosure comfortable.\n\nKeep the elbow separated from an inside frame before closing the second leg. Maintain the cleared hand position and knee hug as the free leg comes higher. Bring the second leg into the high clinch through hip motion; do not pull the foot into position against resistance.\n\nHold the upper body close with the whole leg configuration rather than squeezing or wrenching the neck. Monitor frames and posture so an arm extraction does not silently undo the control. Release the high clinch and rebuild ordinary frames if the position becomes a stack or causes knee discomfort.\n\nThe collar is a leg-based posture-control configuration; it does not require a jacket collar or place the attacker behind the opponent. Neck-cleared arm isolation distinguishes the basic path from a high guard that still contains both arms. Avoid sustained neck compression, forced stacking, and foot pulling against a fixed knee. Agree on verbal taps and open both the hand and leg controls immediately on a stop signal.\n\nUse the reinforced leg connection to manage posture while an inside forearm prevents chest pressure from collapsing the space in front of you. If the partner starts to stack, release enough of the high clinch to recover safe frames instead of pulling the knees toward the head.",
     "flashcards": [
       {
-        "question": "Invisible Collar control: what must stay separated from the inside framing space?",
+        "question": "Invisible Collar: what must stay out of the inside framing space?",
         "answer": "Keep the elbow separated from an inside frame before closing the second leg.",
         "answer_line": "The previously isolated elbow",
         "distractors": {
@@ -357,10 +365,11 @@
           "trap": [
             "Free elbow, held arm framing inside"
           ]
-        }
+        },
+        "id": "77520ee1"
       },
       {
-        "question": "Invisible Collar control: what should remain while your second leg rises?",
+        "question": "Invisible Collar: what must you keep while your second leg rises?",
         "answer": "Maintain the cleared hand position and knee hug as the free leg comes higher.",
         "answer_line": "The cleared hand and knee hug",
         "distractors": {
@@ -371,10 +380,11 @@
           "trap": [
             "Their held elbow back between chests"
           ]
-        }
+        },
+        "id": "ad34be34"
       },
       {
-        "question": "Invisible Collar control: how should you bring the free leg into the high clinch?",
+        "question": "Invisible Collar: how do you bring the free leg into the high clinch?",
         "answer": "Bring the second leg into the high clinch through hip motion; do not pull the foot into position against resistance.",
         "answer_line": "Move hips with the knee supported",
         "distractors": {
@@ -385,10 +395,11 @@
           "trap": [
             "Let knee drift as heel is hauled up"
           ]
-        }
+        },
+        "id": "7043b878"
       },
       {
-        "question": "Invisible Collar control: what should hold the opponent's upper body close?",
+        "question": "Invisible Collar: what holds their upper body close?",
         "answer": "Hold the upper body close with the whole leg configuration rather than squeezing or wrenching the neck.",
         "answer_line": "The connected high-leg configuration",
         "distractors": {
@@ -399,7 +410,8 @@
           "trap": [
             "Throat pressure with both legs loose"
           ]
-        }
+        },
+        "id": "51c0ab5f"
       },
       {
         "question": "Invisible Collar control: why must you track the opponent's free arm?",
@@ -416,7 +428,7 @@
         }
       },
       {
-        "question": "Invisible Collar control: what is the reset if you become stacked or your knee is uncomfortable?",
+        "question": "Invisible Collar, stacked or knee sore: what is the reset?",
         "answer": "Release the high clinch and rebuild ordinary frames if the position becomes a stack or causes knee discomfort.",
         "answer_line": "Open clinch; rebuild guard frames",
         "distractors": {
@@ -427,10 +439,11 @@
           "trap": [
             "Hold until they lift you upright"
           ]
-        }
+        },
+        "id": "91ac0c79"
       },
       {
-        "question": "Invisible Collar control: which body adjustment helps the reinforcing leg reach comfortably?",
+        "question": "Invisible Collar: what body adjustment lets the second leg reach?",
         "answer": "Face the opponent from underneath and adjust your hips to bring the supported leg into reach. Do not force the foot across a fixed knee to imitate the shape.",
         "answer_line": "Angle hips; support the raised knee",
         "distractors": {
@@ -441,10 +454,11 @@
           "trap": [
             "Turn away, bent leg fixed under load"
           ]
-        }
+        },
+        "id": "afc65f2b"
       },
       {
-        "question": "Invisible Collar control: what does the word collar refer to in this position?",
+        "question": "Invisible Collar: what does the word collar refer to?",
         "answer": "The collar is a leg-based posture-control configuration; it does not require a jacket collar or place the attacker behind the opponent. Neck-cleared arm isolation distinguishes the basic path from a high guard that still contains both arms.",
         "answer_line": "High legs enclosing the upper body",
         "distractors": {
@@ -455,7 +469,8 @@
           "trap": [
             "Low crossed ankles, arm frames free"
           ]
-        }
+        },
+        "id": "b3f7652b"
       }
     ],
     "state_properties": {

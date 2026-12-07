@@ -84,7 +84,7 @@ description: "How to execute Roll to Turtle in BJJ. Attacking perspective with s
     },
     {
       "@type": "Question",
-      "name": "They drive a heavy crossface in side control — how does that affect your roll to turtle timing?",
+      "name": "Roll to Turtle, under a heavy crossface: which way do you turn?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Heavy crossface pressure actually creates favorable timing for the roll because the opponent's weight is committed forward and high. Use their forward pressure against them by turning into it rather than fighting against it. The momentum of their crossface can be redirected to assist your rotation while their committed base makes following your movement more difficult."
@@ -100,7 +100,7 @@ description: "How to execute Roll to Turtle in BJJ. Attacking perspective with s
     },
     {
       "@type": "Question",
-      "name": "How do you counter an opponent who consistently follows your roll and establishes seatbelt control?",
+      "name": "Roll to Turtle, they follow and get the seatbelt: how do you counter?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "If the opponent consistently follows your roll, chain your movement into a granby roll in the opposite direction using their forward momentum against them. Alternatively, execute the roll more explosively with better frame establishment, or feint the roll and change direction when they commit to following. The key principle is continuous motion rather than settling into static turtle."
@@ -108,7 +108,7 @@ description: "How to execute Roll to Turtle in BJJ. Attacking perspective with s
     },
     {
       "@type": "Question",
-      "name": "What determines whether you should attempt roll to turtle versus hip escape from side control?",
+      "name": "Side Control bottom: what makes you roll to turtle, not hip escape?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Choose roll to turtle when opponent has heavy crossface pressure and tight hip control that blocks traditional hip escapes, or when their weight is committed forward. Choose hip escape when there is space to shrimp and create angles, when opponent's weight is relatively light, or when you can insert a knee for half guard recovery. Roll to turtle works best when fighting the crossface has already failed."

@@ -254,7 +254,7 @@
     ],
     "flashcards": [
       {
-        "question": "When is the best moment to start the knee on belly transition from settled side control?",
+        "question": "Knee on Belly from side control: when do you start the transition?",
         "answer": "The optimal window is during the opponent's exhalation phase, when their diaphragm is contracted and defensive strength is temporarily reduced. After 3-4 breath cycles of progressively increasing consolidation pressure, the opponent's defensive frames weaken and reaction time slows. The ideal moment is when you feel their chest deflate beneath you and their frame pressure drops. Additionally, immediately after a failed escape attempt is excellent timing, as the opponent has expended energy and needs a recovery beat.",
         "answer_line": "Exhale phase, after failed escape",
         "distractors": {
@@ -265,10 +265,11 @@
           "trap": [
             "Mid-scramble, catch them off guard"
           ]
-        }
+        },
+        "id": "a839ec07"
       },
       {
-        "question": "They frame with their far arm as you elevate your hips for the knee — how do you adjust?",
+        "question": "Knee on Belly entry, they frame with the far arm: how do you adjust?",
         "answer": "Do not fight the frame directly during the transition, as this creates a stalemate that stalls your movement. Instead, you have two options: first, if the frame is weak, drive through it by accelerating the knee insertion and using your bodyweight to collapse the frame as the knee lands. Second, if the frame is strong, abort the knee insertion, settle back to side control, and use the exposed framing arm as a submission target for kimura or americana before reattempting the transition once the arm is controlled or retracted.",
         "answer_line": "Read frame: drive through or abort",
         "distractors": {
@@ -279,10 +280,11 @@
           "trap": [
             "Grab and rip the framing arm"
           ]
-        }
+        },
+        "id": "a610fbe0"
       },
       {
-        "question": "What grip must be maintained throughout the transition and why is it the critical anchor point?",
+        "question": "Knee on Belly transition: which grip do you keep throughout?",
         "answer": "The collar grip on the far side serves as the critical anchor because it provides continuous head control that prevents the opponent from sitting up, turning, or generating the posture needed for effective escape movements. This grip persists through all phases of the transition: it controls head positioning during the hip elevation, prevents the opponent from following your movement to create scrambles, and transitions directly into the standard knee on belly control grip for choke threats and continued head management.",
         "answer_line": "Far-side collar grip",
         "distractors": {
@@ -293,10 +295,11 @@
           "trap": [
             "Grip the far wrist"
           ]
-        }
+        },
+        "id": "99f48864"
       },
       {
-        "question": "Where exactly should the knee land, and what goes wrong if it's too high or too low?",
+        "question": "Knee on Belly: where does your knee land?",
         "answer": "The knee should be placed directly on the solar plexus, the soft area between the lower ribcage and the navel, with the shin perpendicular to the opponent's centerline. Placement too high on the sternum or chest reduces pressure effectiveness because the ribcage provides structural support that absorbs force, and it brings your weight too far forward, compromising base stability. Placement too low on the hips or upper thighs allows the opponent to absorb force through their pelvic structure and hip muscles, maintaining normal breathing capacity and full defensive strength.",
         "answer_line": "Solar plexus, shin perpendicular",
         "distractors": {
@@ -307,10 +310,11 @@
           "trap": [
             "Knee on ribs, base leaned back"
           ]
-        }
+        },
+        "id": "f6a827ae"
       },
       {
-        "question": "Your knee on belly attempt fails to their bridge — what sequence do you follow next?",
+        "question": "Side Control, knee on belly fails to a bridge: what next?",
         "answer": "Immediately re-consolidate side control by dropping your chest back onto the opponent and re-establishing crossface pressure. Do not chase the knee on belly from a compromised position, as this typically results in further positional degradation. Once re-consolidated, increase pressure for another 2-3 breathing cycles to re-suppress the opponent's defensive capacity. On the second attempt, use the opponent's anticipation of knee on belly against them by feinting the transition to bait a premature bridge, then inserting the knee as they descend from the bridge apex when their hips are weakest.",
         "answer_line": "Re-consolidate, then feint & insert",
         "distractors": {
@@ -321,10 +325,11 @@
           "trap": [
             "Force the knee through the bridge"
           ]
-        }
+        },
+        "id": "515ad6e2"
       },
       {
-        "question": "What difference between chest and knee pressure makes the transitional moment vulnerable?",
+        "question": "Knee on Belly transition: when do they face the least pressure?",
         "answer": "Chest pressure in side control distributes force across a broad surface area through the pectoral muscles and ribcage, creating comprehensive but diffuse control. Knee pressure concentrates force through a single small contact point, creating intense localized pressure on the diaphragm. The vulnerability exists because transitioning between these two pressure types requires momentarily lifting the broad chest contact before the concentrated knee contact is established. This gap, typically lasting half a second in expert execution, is when the opponent faces the least pressure and has maximum escape potential.",
         "answer_line": "Chest lifts before knee lands",
         "distractors": {
@@ -335,10 +340,11 @@
           "trap": [
             "Rush the knee before chest lifts"
           ]
-        }
+        },
+        "id": "397da8cf"
       },
       {
-        "question": "They frame and push your knee off — what chain attack does that reaction open?",
+        "question": "Knee on Belly entry, they push your knee: which attack does that open?",
         "answer": "When the opponent extends their arms to push the knee, their arms become isolated and vulnerable. The extended pushing arm is perfectly positioned for an armbar finish by capturing the wrist, pivoting your hips, and swinging your leg over their head. Alternatively, if they push with the far arm, the exposed elbow creates a kimura entry point. If they push with both arms, their neck becomes unprotected for cross collar choke or baseball bat choke entries. Every pushing reaction creates a specific submission pathway that the attacker should be prepared to exploit immediately.",
         "answer_line": "Armbar/kimura the pushing arm",
         "distractors": {
@@ -349,10 +355,11 @@
           "trap": [
             "Chase the knee back onto belly"
           ]
-        }
+        },
+        "id": "63e6ee89"
       },
       {
-        "question": "Which cues say your opponent is ready for knee on belly, and which say wait?",
+        "question": "Knee on Belly: which cues say they are ready for the transition?",
         "answer": "Transition when you observe: labored breathing with visible chest heaving, frame collapse where their arms no longer maintain structural resistance, reduced hip activity indicating they have stopped attempting hip escapes, and a flat body position with shoulders fully pinned to the mat. Wait when you observe: active framing with structural integrity in their arms, rhythmic hip escape attempts indicating preserved energy, controlled breathing suggesting they are managing the pressure effectively, or their body angled on their side rather than flat. The opponent's energy state determines whether the transition window is open.",
         "answer_line": "Labored breath, flat & framed-out",
         "distractors": {
@@ -363,7 +370,8 @@
           "trap": [
             "Active framing signals go time"
           ]
-        }
+        },
+        "id": "6293a364"
       }
     ],
     "safety_considerations": "This transition involves placing concentrated pressure on the opponent's solar plexus and diaphragm through the knee. In training, insert the knee with controlled force rather than dropping full bodyweight explosively onto the contact point. Monitor your partner's breathing and facial expressions for signs of respiratory distress. Never bounce on the knee to increase pressure during drilling. When practicing with smaller or less experienced partners, reduce initial pressure and allow them to acclimate to the sensation before applying full training intensity. Tap immediately if you feel any sharp pain or cannot breathe during defensive drilling.",

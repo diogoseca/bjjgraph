@@ -56,7 +56,7 @@ description: "How to prevent the Defensive Roll escape from Twister Control. Rec
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What three conditions does the defensive roll need, and how do you deny each from twister control?",
+      "name": "Twister Control top: what three things stop the defensive roll?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The three conditions are: momentary loosening of leg control (deny by maintaining constant tight leg entanglement even during grip transitions), a free posting arm (deny by controlling or pinning their free arm), and committed hip drive in the rolling direction (deny by maintaining heavy chest pressure that compresses their ability to load their hips). Removing any single condition prevents the roll."
@@ -64,7 +64,7 @@ description: "How to prevent the Defensive Roll escape from Twister Control. Rec
     },
     {
       "@type": "Question",
-      "name": "The bottom player tucks their chin and tenses their core in twister control — what do you do?",
+      "name": "Twister Control top, they tuck chin and tense core: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "These are classic preparation signals for the Defensive Roll. Immediately tighten your leg entanglement, drive your chest pressure heavier into their upper back, and look to control their free arm. If possible, accelerate your own attack sequence - either commit to the Twister finish or transition to an alternative submission. The goal is to either finish before they roll or remove the conditions needed for the escape."
@@ -72,7 +72,7 @@ description: "How to prevent the Defensive Roll escape from Twister Control. Rec
     },
     {
       "@type": "Question",
-      "name": "The bottom player initiates the roll and you cannot stop it. What is the optimal follow-up strategy?",
+      "name": "Twister Control top, the roll can't be stopped: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Ride the roll by maintaining chest-to-back connection throughout the rotational movement. As they complete the roll into Turtle, immediately work to insert your hooks and establish a seatbelt harness for conventional back control. Do not release and reset - the brief scramble during the roll is your best window to secure back control before they can establish defensive Turtle frames."
@@ -80,7 +80,7 @@ description: "How to prevent the Defensive Roll escape from Twister Control. Rec
     },
     {
       "@type": "Question",
-      "name": "Why is it dangerous to loosen leg control while reaching for the Twister finish grip?",
+      "name": "Twister Control top: why is loosening your legs dangerous?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Loosening leg control to reach for the finish creates the exact timing window the bottom player is waiting for to initiate the Defensive Roll. The leg entanglement is the foundation of Twister Control - without it, the rotational constraint that makes the position dangerous disappears. Always maintain leg control as the top priority and adjust upper body grips incrementally rather than sacrificing leg pressure for the finish."
@@ -88,7 +88,7 @@ description: "How to prevent the Defensive Roll escape from Twister Control. Rec
     },
     {
       "@type": "Question",
-      "name": "How does maintaining chest pressure specifically prevent the Defensive Roll?",
+      "name": "Twister Control, top: how does chest pressure stop the Defensive Roll?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Chest pressure compresses the bottom player's torso against the mat, eliminating the hip elevation they need to generate rolling momentum. The Defensive Roll requires the bottom player to drive their hips forcefully in the rolling direction, which is only possible if they have space to load and explode. Heavy chest pressure removes this space, keeping them flat and unable to create the directional force needed for the escape."

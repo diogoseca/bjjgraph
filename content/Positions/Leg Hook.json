@@ -91,7 +91,7 @@
     ],
     "flashcards": [
       {
-        "question": "What three points of contact form the stable tripod base in Leg Hook Top position?",
+        "question": "Leg Hook top: what three points of contact form your tripod base?",
         "answer": "The stable tripod base consists of the hooked leg, the grounded knee, and upper body pressure distributed through chest and shoulder contact. This three-point distribution creates maximum stability while resisting the bottom player's attempts to off-balance or reverse you. The weight should shift dynamically between these points based on opponent reactions.",
         "answer_line": "Hooked leg, knee, chest pressure",
         "distractors": {
@@ -102,10 +102,11 @@
           "trap": [
             "Lift chest, focus on leg control"
           ]
-        }
+        },
+        "id": "b637075b"
       },
       {
-        "question": "Your opponent starts hip escaping away from your hook - what adjustment do you make?",
+        "question": "Leg Hook top, they hip escape away: what adjustment do you make?",
         "answer": "Immediately follow their hip movement by circling your hips in the same direction while maintaining the hook tension. Use your far hand to control their hip and prevent further escape distance. Drive your chest pressure forward and slightly toward the direction they're escaping to cut off the angle. If they create significant space, transition to leg drag mechanics to re-establish control.",
         "answer_line": "Circle hips, control far hip",
         "distractors": {
@@ -116,10 +117,11 @@
           "trap": [
             "Release hook to reposition"
           ]
-        }
+        },
+        "id": "d4b54a02"
       },
       {
-        "question": "Why is controlling the far hip critical for maintaining Leg Hook Top position?",
+        "question": "Leg Hook top: what does controlling the far hip do for you?",
         "answer": "Far hip control prevents the bottom player from executing hip escapes, turning into you, or creating the angular movement needed to recover guard. Without this control, they can use their free leg to push off your hips or establish butterfly hooks. The far hip grip acts as a tether that keeps them flat and limits their defensive options to only those that don't require hip mobility.",
         "answer_line": "Blocks hip escape and turn-in",
         "distractors": {
@@ -130,10 +132,11 @@
           "trap": [
             "Let hips move, control chest"
           ]
-        }
+        },
+        "id": "96a61396"
       },
       {
-        "question": "What is the primary error that allows bottom players to recover guard from Leg Hook Top?",
+        "question": "Leg Hook top: what main error lets the bottom player recover guard?",
         "answer": "Lifting chest and shoulder pressure off the bottom player's upper body to focus entirely on leg control is the primary error. This allows them to sit up, establish frames, or create space for guard recovery. The leg hook alone provides insufficient control - it must be combined with constant upper body pressure to create a complete control system that addresses both halves of their body.",
         "answer_line": "Lifting chest, losing pressure",
         "distractors": {
@@ -144,10 +147,11 @@
           "trap": [
             "Passing before hip is flattened"
           ]
-        }
+        },
+        "id": "077f8159"
       },
       {
-        "question": "Your opponent inserts a butterfly hook with their free leg - how do you respond?",
+        "question": "Leg Hook top, they insert a butterfly hook: how do you respond?",
         "answer": "Immediately flatten the butterfly hook by driving your hip weight down onto their thigh while maintaining your primary leg hook. Use your free hand to push their knee to the mat or pin it against their other leg. Shift to a more smashing pressure distribution to eliminate the space they need to elevate you with the butterfly hook. If the hook is deep, consider transitioning to a smash pass variation.",
         "answer_line": "Drive hip weight, pin the knee",
         "distractors": {
@@ -158,10 +162,11 @@
           "trap": [
             "Let them elevate, then re-hook"
           ]
-        }
+        },
+        "id": "e31e4b37"
       },
       {
-        "question": "What angle should your body maintain relative to the bottom player during Leg Hook Top?",
+        "question": "Leg Hook top: what angle do you keep to the bottom player?",
         "answer": "Position your body at 45-90 degrees relative to the bottom player rather than squared up directly. This passing angle creates efficient force direction for pass completion, limits their framing effectiveness, and provides better mobility to adjust to their defensive reactions. A squared-up posture makes you vulnerable to their frames and limits your passing options.",
         "answer_line": "45-90 degrees, not squared up",
         "distractors": {
@@ -172,10 +177,11 @@
           "trap": [
             "Square up to smash both hips"
           ]
-        }
+        },
+        "id": "67bc4b67"
       },
       {
-        "question": "How do you prevent being swept when transitioning from Leg Hook Top to knee slice pass?",
+        "question": "Leg Hook top to knee slice pass: how do you avoid being swept?",
         "answer": "Maintain the far hip control grip throughout the transition and keep your weight low with hips driving forward. Don't lift your weight to create the slice - drive through with hip pressure while keeping chest contact. The common sweep opportunity occurs when passers elevate their hips too high during the knee slice entry, so keep your center of gravity low and use lateral pressure rather than upward movement.",
         "answer_line": "Keep hips low, drive forward",
         "distractors": {
@@ -186,10 +192,11 @@
           "trap": [
             "Elevate hips to angle the slice"
           ]
-        }
+        },
+        "id": "45a2afa2"
       },
       {
-        "question": "What indicates the optimal timing to advance from Leg Hook Top to pass completion?",
+        "question": "Leg Hook top: what tells you it's time to complete the pass?",
         "answer": "The optimal timing is when the bottom player's defensive frames collapse or when they commit to a single escape direction. Signs include: their far leg stops actively defending, their upper body flattens to the mat, they stop fighting the crossface, or they commit to turning away. Attempting to advance while they're actively framing and mobile typically results in guard recovery or scramble opportunities.",
         "answer_line": "Frames collapse, they flatten",
         "distractors": {
@@ -200,7 +207,8 @@
           "trap": [
             "Advance while still framing hard"
           ]
-        }
+        },
+        "id": "d4a0971a"
       }
     ],
     "decision_tree": [
@@ -912,7 +920,7 @@
   },
   "flashcards_position": [
     {
-      "question": "What structure defines the Leg Hook position versus a standard half guard?",
+      "question": "Leg Hook: what sets it apart from standard half guard?",
       "answer": "One player's leg is threaded as an active hook around the opponent's leg rather than passively wrapped, creating a dynamic entanglement instead of a static clamp. The hooking leg maintains constant tension against the trapped limb, controlling that leg's base and hip mobility as a mechanical lever. This live connection is what makes the position transitional: it invites continuous adjustment and off-balancing rather than the stationary knee-line battle of classic half guard. Because the hook can steer weight, it bridges half guard into deep half, X-guard, and leg-entanglement systems that a passive wrap cannot access.",
       "answer_line": "Active threaded hook, not a wrap",
       "distractors": {
@@ -923,7 +931,8 @@
         "trap": [
           "A static clamp on the leg"
         ]
-      }
+      },
+      "id": "c25b5068"
     },
     {
       "question": "Why is the hooked leg a mechanical lever rather than just a restraint?",

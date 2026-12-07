@@ -470,7 +470,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the first defensive priority when you recognize the Short Choke Attack is being set up?",
+        "question": "Short Choke setup: what is your first defensive priority?",
         "answer": "The first priority is establishing and maintaining a tight chin tuck to seal the space under your chin. This is your most immediate and effective defense because once the attacker's arm threads under the chin, the choke becomes exponentially harder to stop. Chin protection must come before trapped arm recovery, positional escapes, or any other defensive action.",
         "answer_line": "Tuck chin tight immediately",
         "distractors": {
@@ -481,10 +481,11 @@
           "trap": [
             "Grab the mat and turtle up"
           ]
-        }
+        },
+        "id": "b160bc7e"
       },
       {
-        "question": "They push your forehead to tilt your head for the short choke — how do you defend?",
+        "question": "Gift Wrap bottom, forehead push to tilt your head: how do you defend?",
         "answer": "Resist the forehead pressure by driving your chin down hard toward your chest while simultaneously turning your face toward the side the attacker is trying to access. Use your free hand to grip fight their forehead hand away or redirect it. If you cannot prevent the tilt, use hip movement to change the angle and deny the threading path from the new head position.",
         "answer_line": "Chin down, turn face away",
         "distractors": {
@@ -495,10 +496,11 @@
           "trap": [
             "Let head tilt, tuck shoulder"
           ]
-        }
+        },
+        "id": "7c3da382"
       },
       {
-        "question": "When is the optimal moment to attempt trapped arm recovery during a Short Choke Attack sequence?",
+        "question": "Short Choke defense: when is the best time to free your trapped arm?",
         "answer": "The optimal window is when the attacker begins transitioning their free arm from reinforcing the Gift Wrap to threading the choke. During this transition, their control on the Gift Wrap momentarily weakens as their attention divides between maintaining the arm trap and executing the choke. This divided focus creates the best opportunity for shoulder rotation and hip shrimping to extract the trapped arm.",
         "answer_line": "When attacker's free arm threads",
         "distractors": {
@@ -509,10 +511,11 @@
           "trap": [
             "After the choke is fully locked"
           ]
-        }
+        },
+        "id": "8f1ac8e5"
       },
       {
-        "question": "Why is staying on your side critical when defending the Short Choke from Gift Wrap Bottom?",
+        "question": "Short Choke defense: what does staying on your side preserve?",
         "answer": "Staying on your side preserves the hip mobility essential for bridging, shrimping, and creating escape angles. When flattened onto your back, you lose mechanical advantage for all defensive hip movements, the attacker's weight pins you more effectively, and the chin-to-chest seal becomes harder to maintain. Side positioning also reduces the attacker's ability to generate optimal choking angles.",
         "answer_line": "Preserves hips for escapes",
         "distractors": {
@@ -523,10 +526,11 @@
           "trap": [
             "Flatten out to load posture"
           ]
-        }
+        },
+        "id": "078ef279"
       },
       {
-        "question": "Their arm is under your chin but the figure-four isn't locked yet — what do you do?",
+        "question": "Gift Wrap, their arm under your chin, figure-four not set: what now?",
         "answer": "Immediately use your free hand to grip their threading arm at the wrist and pull it down toward your chest, preventing the figure-four connection. Simultaneously turn your chin toward their threading arm to reduce the choking angle. This narrow window before grip completion is your last high-percentage defensive opportunity, so commit fully to stripping the arm rather than splitting focus between multiple defensive actions.",
         "answer_line": "Strip wrist down to chest",
         "distractors": {
@@ -537,10 +541,11 @@
           "trap": [
             "Reach back to grab their leg"
           ]
-        }
+        },
+        "id": "2315c45c"
       },
       {
-        "question": "How does defending the short choke differ from defending an RNC from back control?",
+        "question": "Gift Wrap bottom short choke: what sets its defense apart from an RNC?",
         "answer": "The critical difference is that you have only one free arm instead of two for defensive grip fighting. Standard RNC defense relies on two-on-one grip control on the choking arm, but from Gift Wrap Bottom your trapped arm cannot participate. This means every defensive action with your free arm must be more precise and efficiently timed, and you must supplement hand defense with chin positioning, hip angles, and shoulder shrugs that do not require arm involvement.",
         "answer_line": "Only one free arm to defend",
         "distractors": {
@@ -551,7 +556,8 @@
           "trap": [
             "Trapped arm can still grip fight"
           ]
-        }
+        },
+        "id": "3f9ef902"
       }
     ],
     "training_progressions": [

@@ -74,7 +74,7 @@ description: "How to execute Back Take from Ashi in BJJ. Attacking perspective w
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the primary trigger that signals the correct moment to initiate the back take from ashi?",
+      "name": "Ashi back take: what do they do that tells you to start the move?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The primary trigger is when your opponent commits their weight forward - specifically when they sit up aggressively to address your leg control, reach forward to strip your grips on their heel, or lean toward you while defending heel exposure. This forward weight commitment shifts their center of gravity away from their back and creates the exposure necessary for the transition. Without this trigger, forcing the back take typically results in losing both the leg entanglement and the back take opportunity."
@@ -82,7 +82,7 @@ description: "How to execute Back Take from Ashi in BJJ. Attacking perspective w
     },
     {
       "@type": "Question",
-      "name": "What position do you start Back Take from Ashi from and what must be established?",
+      "name": "Back Take from Ashi, top: what position do you start from?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "This technique starts from Inside Ashi-Garami with you in the top/controlling position. You must have your inside leg across opponent's hip and outside leg hooking behind their knee, with established control of their trapped leg. The opponent's heel should be effectively defended or rotated away, making immediate leg attack submission unlikely, which creates the strategic motivation to transition."
@@ -90,7 +90,7 @@ description: "How to execute Back Take from Ashi in BJJ. Attacking perspective w
     },
     {
       "@type": "Question",
-      "name": "What are the grip transitions required from start to finish during this technique?",
+      "name": "Ashi back take: which grips do you use from start to finish, in order?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "You begin with whatever grips control the trapped leg in ashi, typically a C-grip or figure-four on the heel. Before releasing leg control, you must secure upper body connection with at least one arm reaching to opponent's far shoulder, collar, or establishing an underhook. During the circling phase you maintain the outside leg hook as your primary anchor. Final grips are seatbelt configuration with one arm over the shoulder and one under the armpit, hands clasped together at the sternum."
@@ -98,7 +98,7 @@ description: "How to execute Back Take from Ashi in BJJ. Attacking perspective w
     },
     {
       "@type": "Question",
-      "name": "From inside ashi they defend the heel hook staying low and compact: what should you do?",
+      "name": "Ashi back take, they defend the heel hook low and compact: what now?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Do not force the back take. Continue threatening leg attacks to provoke the forward reaction you need. Alternate between straight ankle lock pressure, toe hold threats, and kneebar setups to force them to address your leg control. Each defensive adjustment they make requires them to engage their hands and shift weight. Eventually they must sit up or reach forward to address the persistent threats, and that is your window. Patience here is critical - forcing the back take against a low, compact defender almost always fails."
@@ -106,7 +106,7 @@ description: "How to execute Back Take from Ashi in BJJ. Attacking perspective w
     },
     {
       "@type": "Question",
-      "name": "What is the correct sequencing for releasing leg control and why does this order matter?",
+      "name": "Ashi back take: in what order do you release your legs and grips?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Always secure upper body grip first before releasing any leg control. Then release your inside leg from across their hip while maintaining the outside leg hook as an anchor. Use the freed inside leg to push off the mat and circle toward their back. Only release the outside leg hook after the first back hook is inserted and the seatbelt is established. This sequencing ensures continuous control at every phase - if you release leg control before establishing upper body connection, the opponent has a clean window to escape with no tether to them."
@@ -114,7 +114,7 @@ description: "How to execute Back Take from Ashi in BJJ. Attacking perspective w
     },
     {
       "@type": "Question",
-      "name": "Your opponent stands up explosively as you initiate the back take - how do you adjust?",
+      "name": "Ashi back take, they stand up explosively: how do you adjust?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Maintain any grip on their leg, pants, or upper body and use their standing motion to pull yourself up to standing back control rather than trying to pull them back down. Their base is compromised during the explosive stand, so a single leg takedown attempt is also viable. If you have good outside leg connection near their hip, consider inverting for a Kiss of the Dragon entry which uses their upward momentum against them. The key principle is redirecting their energy rather than fighting it."

@@ -56,7 +56,7 @@ description: "Defend the North-South Choke from North-South position. Recognitio
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do you recognize a north-south choke setup before their arm threads under your neck?",
+      "name": "North-South Choke defense: what do you feel before the arm threads?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The primary recognition cue is feeling your opponent slide their body to one side from standard North-South, shifting from centered chest pressure to an angled position. You will feel their arm release control on one side as they free their choking hand. Their shoulder begins driving specifically into one side of your neck rather than general chest pressure. Recognizing these cues early is critical because defensive options decrease dramatically once the arm passes under the neck."
@@ -64,7 +64,7 @@ description: "Defend the North-South Choke from North-South position. Recognitio
     },
     {
       "@type": "Question",
-      "name": "What is the safest way to tap when caught in a fully locked North-South Choke?",
+      "name": "North-South Choke, fully locked: how do you tap safely?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Tap rapidly and repeatedly with whichever hand has the clearest access to your opponent's body - multiple rapid taps on their back, side, or leg. If your hands are trapped, tap your feet rapidly on the mat. Verbal submission is always valid. Tap as soon as you feel the bilateral compression lock in rather than fighting through it, because this is a blood choke that causes unconsciousness within seconds. There is no shame in tapping early to a locked choke - it protects your brain from oxygen deprivation."
@@ -80,7 +80,7 @@ description: "Defend the North-South Choke from North-South position. Recognitio
     },
     {
       "@type": "Question",
-      "name": "Why is early recognition more important than escape technique when defending the North-South Choke?",
+      "name": "North-South Choke defense: why must you react before it is set?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The North-South Choke has a defined point of no return once the grip is secured and hips begin dropping, after which escape probability drops below ten percent. Unlike joint locks where you may have time to work an escape under pressure, blood chokes compress both carotid arteries simultaneously and cause unconsciousness within seconds of full compression. Early recognition allows you to frame and create space during the setup phase when the opponent's control is weakest, rather than fighting a locked submission with vanishing time before unconsciousness."
@@ -88,7 +88,7 @@ description: "Defend the North-South Choke from North-South position. Recognitio
     },
     {
       "@type": "Question",
-      "name": "Their arm is threaded under your neck in north-south but the grip is not set—what do you do first?",
+      "name": "North-South, their arm under your neck, grip not set: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "This is your last viable defense window. Immediately use both hands to fight the threading arm, specifically grabbing their wrist to prevent them from closing any grip. Simultaneously hip escape away from the choking side to create an angle that reduces their shoulder pressure on your near-side carotid. If you can strip the arm out, immediately reestablish frames against their chest. If you cannot strip the arm, continue hip escaping while fighting the grip to buy time for guard recovery. Do not waste time on any other defensive action - grip prevention is the sole priority."

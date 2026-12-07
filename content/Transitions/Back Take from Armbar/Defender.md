@@ -56,7 +56,7 @@ description: "Learn to defend the back take from armbar position in BJJ. Recogni
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the most reliable indicator that your opponent is transitioning from armbar to back take?",
+      "name": "Armbar defense: what is the best sign they are going to your back?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The most reliable indicator is feeling the leg across your face lift or lighten combined with a grip change from your wrist or forearm to your far shoulder or collar. These two simultaneous changes indicate the attacker is abandoning the armbar finish in favor of positional transition. Weight distribution also shifts from perpendicular extension pressure to lateral movement tracking toward your back."
@@ -64,7 +64,7 @@ description: "Learn to defend the back take from armbar position in BJJ. Recogni
     },
     {
       "@type": "Question",
-      "name": "During the back take transition, what should your primary defensive priority be?",
+      "name": "Armbar defense, they go for your back: what is your main priority?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Your primary defensive priority shifts from arm protection to preventing hook insertion at your hips. Once the attacker abandons the armbar, your arm is no longer the primary target. Block hook insertion by pinching your elbows to your hips, keeping your knees tight, and preventing the attacker's legs from threading between your thighs. Denying hooks prevents full back control establishment."
@@ -80,7 +80,7 @@ description: "Learn to defend the back take from armbar position in BJJ. Recogni
     },
     {
       "@type": "Question",
-      "name": "Why is it dangerous to continue turning once you recognize the back take attempt?",
+      "name": "Armbar defense, back take coming: why is continuing to turn dangerous?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Continuing to turn provides the exact rotational momentum the attacker needs to access your back. Your turning was originally appropriate for armbar defense, but once the attacker shifts to back take, your rotation directly assists their transition by exposing your spine and creating space for hook insertion. Stopping or reversing your rotation forces the attacker to generate all the positional change themselves, dramatically reducing their success rate."
@@ -88,7 +88,7 @@ description: "Learn to defend the back take from armbar position in BJJ. Recogni
     },
     {
       "@type": "Question",
-      "name": "What body position best prevents successful hook insertion during the back take?",
+      "name": "Armbar defense, back take: what body position best blocks the hooks?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The most effective position is a tight turtle with elbows pinched firmly to your hips, knees drawn close to your chest, and chin tucked. This creates a compact defensive shell that eliminates the space between your torso and thighs where the attacker needs to thread hooks. Combined with active hand fighting on any leg that attempts to enter, this position makes full back control establishment significantly more difficult for the attacker."
@@ -96,7 +96,7 @@ description: "Learn to defend the back take from armbar position in BJJ. Recogni
     },
     {
       "@type": "Question",
-      "name": "Your opponent has secured one hook but not the seatbelt - what is your best defensive response?",
+      "name": "Armbar to back take, defending, one hook in, no seatbelt: what now?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Focus on preventing the seatbelt establishment since that is the control point that will lock you into back control. Use both hands to fight the attacker's arms and prevent them from clasping hands at your chest. Simultaneously, address the single hook by trapping it with your legs or using one hand to strip it while the other maintains upper body defense. A single hook alone provides limited control, so denying the seatbelt keeps the position recoverable and prevents the attacker from consolidating full back control."

@@ -74,7 +74,7 @@ description: "How to execute Rolling to Guard in BJJ. Complete guide covering se
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why is it critical to tuck your chin during a rolling to guard movement?",
+      "name": "Rolling to Guard: what does tucking your chin do for you?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Tucking the chin protects the cervical spine by ensuring the roll occurs across the upper back and shoulders rather than directly on the head or neck. Without the chin tuck, body weight landing on the crown or back of the head creates dangerous compression forces on the cervical vertebrae. Additionally, a tucked chin keeps the neck muscles engaged as stabilizers throughout the rotation, prevents the opponent from accessing the neck for chokes during the transitional moment, and maintains better visual tracking of the opponent's position."

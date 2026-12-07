@@ -80,7 +80,7 @@ description: "Execute the S Mount Armbar Setup in BJJ. Step-by-step guide coveri
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the most critical grip to maintain throughout the S Mount Armbar Setup transition?",
+      "name": "S-Mount Armbar: which grip do you keep through the fall-back?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Two-on-one wrist control on the trapped arm is the non-negotiable grip maintained from S Mount through armbar control. Losing wrist control at any point during the transition allows the opponent to retract their arm and escape. Both hands should grip the wrist or forearm with thumbs on the inside, maintaining constant inward tension throughout the fall-back."
@@ -88,7 +88,7 @@ description: "Execute the S Mount Armbar Setup in BJJ. Step-by-step guide coveri
     },
     {
       "@type": "Question",
-      "name": "S-mount armbar: they grab their own collar as you fall back—how do you respond?",
+      "name": "S-Mount Armbar, they grab their collar: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Address the collar grip before continuing the transition. Use both hands to pry their fingers off the collar one at a time, or wedge your forearm under their wrist to lever the grip open. If the grip is too strong to break, switch to a mounted triangle by threading your leg under their chin, as the bent arm creates the necessary opening for the triangle configuration."
@@ -96,7 +96,7 @@ description: "Execute the S Mount Armbar Setup in BJJ. Step-by-step guide coveri
     },
     {
       "@type": "Question",
-      "name": "Why must you pinch your knees together before leaning back into armbar control?",
+      "name": "S Mount Armbar: why pinch your knees before leaning back?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Pinching knees creates a secondary control mechanism trapping the arm between your thighs independently of hand grips. During the fall-back, your body changes angle and hands may need to readjust. Without the knee pinch, the arm can slip out laterally through this adjustment window. The compression also makes arm retraction mechanically more difficult for the defender."
@@ -104,7 +104,7 @@ description: "Execute the S Mount Armbar Setup in BJJ. Step-by-step guide coveri
     },
     {
       "@type": "Question",
-      "name": "What should you do if the opponent bridges and creates significant space during your transition?",
+      "name": "S Mount armbar, they bridge and create space: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately assess whether you can complete the armbar from the adjusted position. If wrist control is intact and the arm remains between your legs, follow their movement and finish from the new angle. If space is too great and control is compromised, abandon the armbar attempt and recover mount position before the opponent can fully escape. Remaining in a compromised half-committed position is the worst option."
@@ -112,7 +112,7 @@ description: "Execute the S Mount Armbar Setup in BJJ. Step-by-step guide coveri
     },
     {
       "@type": "Question",
-      "name": "How do you prevent the opponent's free arm from interfering with the armbar setup?",
+      "name": "S Mount Armbar Setup: how do you stop their free arm interfering?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Before committing to the fall-back, use your near knee to pin the opponent's free arm against their body or the mat. Apply downward pressure through your shin across their chest to limit arm mobility. If their free hand reaches despite knee pressure, use your near hand momentarily to deflect it before re-gripping the wrist. Neutralizing the free arm eliminates the opponent's primary defensive tool."
@@ -120,7 +120,7 @@ description: "Execute the S Mount Armbar Setup in BJJ. Step-by-step guide coveri
     },
     {
       "@type": "Question",
-      "name": "What is the optimal body positioning during the fall-back transition from S Mount to armbar control?",
+      "name": "S-Mount fall-back to armbar: how do you use your hips?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Your hips should maintain constant contact with the opponent's shoulder throughout, serving as a pivot point. Lead the lean-back with your hips rather than shoulders, allowing weight to transfer gradually. Your legs tighten during descent: the leg over the head drops snug against the face while the leg across the torso maintains chest control. The transition should feel like a controlled descent with the arm locked between your legs."

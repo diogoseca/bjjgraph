@@ -468,7 +468,7 @@
         }
       },
       {
-        "question": "You feel them swimming an arm over your bicep for the overhook — immediate response?",
+        "question": "Diamond Guard, they swim for the overhook: what do you do first?",
         "answer": "Pull your arm straight back immediately before the overhook deepens past your tricep. The critical window is the first two seconds before the opponent's elbow clears your arm and the hook locks against their ribs. Simultaneously drive your hips back to create distance and begin posture recovery. If the arm strip succeeds, immediately establish both hands on the opponent's hips and sit tall to prevent a re-attempt. Speed of recognition and reaction determines success — a two-second delay typically means the overhook is already too deep to strip without a more complex escape.",
         "answer_line": "Pull arm back before it deepens",
         "distractors": {
@@ -479,10 +479,11 @@
           "trap": [
             "Let overhook set, then escape"
           ]
-        }
+        },
+        "id": "b90cddb2"
       },
       {
-        "question": "Caught in a partial diamond, why address head control before stripping the overhook?",
+        "question": "Partial Diamond, defending: why free your head before the overhook?",
         "answer": "Head control maintains broken posture by pulling your head and spine into a compressed, rounded position. In this posture-broken state, your arm has almost no leverage for stripping the overhook because the pulling angle is compromised and your muscular force is fighting both the overhook grip and the postural compression simultaneously. Breaking head control first allows partial posture recovery, which restores your arm leverage and pulling angle, making the subsequent overhook strip significantly more effective. Additionally, pulling your arm backward against head control can inadvertently deepen the overhook by driving your arm further into the hook.",
         "answer_line": "Broken posture kills strip leverage",
         "distractors": {
@@ -493,10 +494,11 @@
           "trap": [
             "Pull arm straight back immediately"
           ]
-        }
+        },
+        "id": "50c0f9e5"
       },
       {
-        "question": "They have a full diamond with deep overhook and head control — what escape order?",
+        "question": "Full Diamond, overhook and head control: what is your escape order?",
         "answer": "First, circle your head to the outside of the head-controlling hand to break the diamond geometry and begin relieving postural compression. Second, use your free hand to peel or fight the head control grip while your head circles. Third, once head control is weakened and you begin recovering posture, drive your hips back and strip the overhook by pulling your arm toward your body rather than straight backward. If grip stripping is unsuccessful, stand up to change the force dynamics entirely — standing breaks the closed guard simultaneously and transitions to open guard where the diamond grips are significantly less effective.",
         "answer_line": "Circle head out, peel grip, strip",
         "distractors": {
@@ -507,10 +509,11 @@
           "trap": [
             "Pull arm straight back to escape"
           ]
-        }
+        },
+        "id": "b52873de"
       },
       {
-        "question": "How does standing up change the defensive dynamics when the opponent is establishing diamond guard?",
+        "question": "Diamond Guard setup, defending: what does standing up do for you?",
         "answer": "Standing changes the force geometry from a ground-based horizontal pull against vertical posture into a fully vertical alignment where gravity assists your posture recovery. From standing, your full body weight works to straighten your spine rather than fighting the diamond pull from a kneeling position. Standing also begins breaking the closed guard by stretching the opponent's legs, which weakens their heel pressure and reduces the reinforcing effect the legs provide to the diamond frame. The combination of postural recovery through standing and guard opening through leg stretch addresses both components of the diamond system simultaneously.",
         "answer_line": "Gravity aids posture, opens guard",
         "distractors": {
@@ -521,7 +524,8 @@
           "trap": [
             "Stay seated and fight grips"
           ]
-        }
+        },
+        "id": "628dbcd4"
       }
     ],
     "training_progressions": [

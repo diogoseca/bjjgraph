@@ -317,7 +317,7 @@
     ],
     "flashcards": [
       {
-        "question": "On top, they posture to pull their arm free - how do you maintain overhook control?",
+        "question": "Overhook Guard, top, they posture to pull free: how do you keep it?",
         "answer": "Drive constant shoulder pressure into the overhooked arm while keeping your hips heavy and forward. The shoulder acts as a wedge that pins their arm to your body. Simultaneously maintain chest-to-chest contact to eliminate space they need to extract their arm, and use your free hand to control their opposite arm or collar to prevent them from generating leverage.",
         "answer_line": "Drive shoulder pressure, stay heavy",
         "distractors": {
@@ -328,10 +328,11 @@
           "trap": [
             "Back off to create space"
           ]
-        }
+        },
+        "id": "0aeb54a0"
       },
       {
-        "question": "They bridge for space while you hold the overhook on top - how do you adjust your weight?",
+        "question": "Overhook Guard, top, they bridge: how do you adjust your weight?",
         "answer": "Drop your hips lower and drive your weight forward through your chest into their torso, not backward. Widen your base with your knees to absorb the bridging motion. As they bridge, use their movement to advance your position by walking your feet forward and increasing the angle of pressure through your shoulder. Never lift your hips high during their bridge as this creates the space they need to escape.",
         "answer_line": "Drop hips, drive forward, widen base",
         "distractors": {
@@ -342,10 +343,11 @@
           "trap": [
             "Lift hips high to ride bridge"
           ]
-        }
+        },
+        "id": "62e51fcc"
       },
       {
-        "question": "What are the essential grip priorities for maintaining overhook guard top position effectively?",
+        "question": "Overhook Guard, top: what is your grip priority order?",
         "answer": "Primary grip is the overhook itself, with your arm threaded deep under their arm and your hand controlling their shoulder blade or lat. Secondary priority is controlling their free arm with your opposite hand - grip their wrist, sleeve, or collar to prevent frames. In gi, use collar grips to reinforce control; in no-gi, use wrist control or underhook their free arm.",
         "answer_line": "Deep overhook first, then free arm",
         "distractors": {
@@ -356,10 +358,11 @@
           "trap": [
             "Grip their far leg instead"
           ]
-        }
+        },
+        "id": "04237b8b"
       },
       {
-        "question": "How do you shut down your opponent's primary escape of turning away to recover guard?",
+        "question": "Overhook Guard, top: how do you stop their turn away to get guard?",
         "answer": "When you feel them begin to turn, immediately drive your shoulder pressure forward and follow their rotation. Keep your chest glued to their back or side as they turn. If they commit to turning, capitalize by transitioning to back control rather than trying to flatten them again. Use your free hand to block their hip rotation by controlling their far hip or belt.",
         "answer_line": "Follow the turn, take the back",
         "distractors": {
@@ -370,10 +373,11 @@
           "trap": [
             "Let go and reset your grips"
           ]
-        }
+        },
+        "id": "49ffe979"
       },
       {
-        "question": "What is the proper shoulder pressure application technique from overhook guard top?",
+        "question": "Overhook Guard, top: how do you apply shoulder pressure?",
         "answer": "Position your shoulder at approximately 45 degrees across their chest, driving into the junction of their neck and shoulder on the trapped arm side. Your weight should flow through your shoulder like a blade cutting across their body. Keep your head low on the opposite side of the overhook, and maintain a driving angle that pins both their shoulder and arm simultaneously. The pressure should feel like you're trying to touch their opposite shoulder with yours.",
         "answer_line": "45-degree angle into shoulder",
         "distractors": {
@@ -384,10 +388,11 @@
           "trap": [
             "Post head high for base"
           ]
-        }
+        },
+        "id": "cf210ae1"
       },
       {
-        "question": "They recover half guard while you keep the overhook - what is your passing strategy?",
+        "question": "Overhook Guard, top, they get half guard: what is your pass plan?",
         "answer": "Maintain the overhook control as your anchor point and immediately switch your passing strategy to half guard techniques. Use the overhook to flatten their upper body while addressing the half guard with knee slice or over-under mechanics. The overhook actually enhances your half guard passing by eliminating one of their primary frames. Focus on keeping shoulder pressure while your lower body works the pass.",
         "answer_line": "Keep overhook, pass with knee slice",
         "distractors": {
@@ -398,10 +403,11 @@
           "trap": [
             "Release overhook to free hands"
           ]
-        }
+        },
+        "id": "515f8b55"
       },
       {
-        "question": "How do you manage energy expenditure to maintain this position for extended periods?",
+        "question": "Overhook Guard, top: how do you save energy holding this pass?",
         "answer": "Distribute your weight efficiently through your skeletal structure rather than relying on muscular tension. Keep your elbows tight to your body, use your chest and shoulder as the primary pressure tools, and maintain a low center of gravity. Breathe rhythmically and avoid death-gripping. Progress the pass systematically rather than fighting for static control - active passing is less tiring than holding a stalemate.",
         "answer_line": "Structure over strength, relaxed",
         "distractors": {
@@ -412,10 +418,11 @@
           "trap": [
             "Death-grip and tense up"
           ]
-        }
+        },
+        "id": "1497c1e3"
       },
       {
-        "question": "Your opponent explosively frames with their free arm against your face - how do you recover control?",
+        "question": "Overhook Guard, top, they frame on your face: how do you recover?",
         "answer": "Turn your head to the side and drive your chin down, making the frame slip off your face rather than stopping your forward pressure. Simultaneously use your free hand to swim inside their framing arm and redirect it to the mat or pin it to their body. Never back away from the frame as this surrenders your position. Increase your forward pressure through the frame and angle your approach to bypass it.",
         "answer_line": "Slip frame, swim hand inside",
         "distractors": {
@@ -426,7 +433,8 @@
           "trap": [
             "Back away to create space"
           ]
-        }
+        },
+        "id": "6d3b2081"
       }
     ],
     "clips": []
@@ -711,7 +719,7 @@
     ],
     "flashcards": [
       {
-        "question": "Where should your hand grip for an overhook from guard that holds up under pressure?",
+        "question": "Overhook Guard: where does your hand grip to hold up under pressure?",
         "answer": "Thread your arm deep over and around the opponent's arm so your hand grips their lat muscle, shoulder blade, or far side of their back. Your elbow should be tight to your ribs, not flaring out. The deeper your hand reaches behind their shoulder, the harder it is for them to strip the control. Avoid gripping just around their tricep as this shallow grip is easily broken.",
         "answer_line": "Thread deep, grip lat not tricep",
         "distractors": {
@@ -722,10 +730,11 @@
           "trap": [
             "Grip only around the tricep"
           ]
-        }
+        },
+        "id": "0edc6f4d"
       },
       {
-        "question": "They posture up forcefully against your overhook guard - what adjustments keep your control?",
+        "question": "Overhook Guard, they posture up hard: what adjustments keep control?",
         "answer": "Pull your overhook elbow tighter to your ribs while your hand pulls down on their lat. Simultaneously use your legs to prevent their hips from backing away by squeezing your knees together and pulling your heels toward your glutes. Add a collar or head grip with your free hand to create a second anchor point. If they continue posturing, follow their movement by sitting up with them rather than staying flat.",
         "answer_line": "Pull elbow tight, squeeze knees",
         "distractors": {
@@ -736,10 +745,11 @@
           "trap": [
             "Loosen overhook to re-grip"
           ]
-        }
+        },
+        "id": "74586930"
       },
       {
-        "question": "What are the essential grips needed to maintain overhook guard bottom against a pressure passer?",
+        "question": "Overhook Guard vs a pressure passer: which grips do you need?",
         "answer": "The overhook itself is primary, with your hand deep on their lat or back. Your free hand must control their opposite arm - grab their wrist, sleeve, or collar to prevent them from establishing a crossface or strong frame. In gi, collar grip behind their neck provides excellent posture control. In no-gi, cup behind their head or control their tricep. Both grips working together prevent them from establishing any passing pressure.",
         "answer_line": "Deep overhook, control free arm",
         "distractors": {
@@ -750,10 +760,11 @@
           "trap": [
             "Grip their belt, let arms go"
           ]
-        }
+        },
+        "id": "6c86dcfb"
       },
       {
-        "question": "How do you stop them stacking your hips when you attack from overhook guard?",
+        "question": "Overhook Guard: how do you stop them stacking your hips?",
         "answer": "Create angle before they can stack by hip escaping toward the overhook side. This positions your body at 45 degrees where stacking is mechanically difficult. Use your overhook to pull their shoulder down and toward you, preventing them from driving forward. If they begin stacking, immediately pivot your hips further to the side and transition to omoplata or triangle where their forward pressure becomes a liability.",
         "answer_line": "Angle toward overhook side early",
         "distractors": {
@@ -764,10 +775,11 @@
           "trap": [
             "Push straight into their chest"
           ]
-        }
+        },
+        "id": "0d5e351c"
       },
       {
-        "question": "How do you apply overhook shoulder pressure from guard to break their posture?",
+        "question": "Overhook Guard: how do you pull the overhook to break their posture?",
         "answer": "Pull your overhook elbow down toward your hip while your hand pulls their lat toward you. This creates a rotational force that breaks their posture by collapsing their shoulder forward and down. Combine this with your legs pulling their hips toward you. The pressure should feel like you're trying to curl their shoulder into your chest. Maintain constant tension rather than jerking motions.",
         "answer_line": "Pull elbow down, curl shoulder in",
         "distractors": {
@@ -778,10 +790,11 @@
           "trap": [
             "Yank hard, then release grip"
           ]
-        }
+        },
+        "id": "51646391"
       },
       {
-        "question": "They get a knee inside your overhook guard - how do you recover without losing the overhook?",
+        "question": "Overhook Guard, they get a knee inside: how do you keep the overhook?",
         "answer": "Keep the overhook control as your anchor while immediately adjusting your leg position. Hip escape away from the knee that entered, creating space to recover your guard or transition to half guard with the overhook still intact. The overhook actually makes their knee position worse for passing because they can't post on that side. Use the overhook to keep their upper body controlled while your legs work to re-establish full guard closure.",
         "answer_line": "Keep overhook, escape hips away",
         "distractors": {
@@ -792,10 +805,11 @@
           "trap": [
             "Let go and stand to reset"
           ]
-        }
+        },
+        "id": "6cb17c70"
       },
       {
-        "question": "How should you manage energy when maintaining overhook guard for extended guard retention?",
+        "question": "Overhook Guard, holding it a long time: how do you manage your energy?",
         "answer": "Use your skeletal structure rather than constant muscle tension - keep your elbow pinned to your ribs naturally, let your body weight pull on the overhook rather than actively gripping hard constantly. Breathe rhythmically and stay relaxed between attack attempts. Use micro-adjustments rather than big movements. Attack when opportunities present themselves rather than fighting for static control. A relaxed, active guard is sustainable; a tense, death-grip guard exhausts you quickly.",
         "answer_line": "Relaxed structure, micro-adjust",
         "distractors": {
@@ -806,10 +820,11 @@
           "trap": [
             "Death-grip the overhook always"
           ]
-        }
+        },
+        "id": "9abd7d4f"
       },
       {
-        "question": "They explosively rip their arm from your overhook guard - what is your immediate counter?",
+        "question": "Overhook Guard, they rip their arm out: what is your first counter?",
         "answer": "Follow their arm movement rather than fighting it directly. As they pull, immediately transition to triangle by shooting your overhook-side leg over their shoulder since their posture is broken and arm is pulled back. Alternatively, switch to kimura grip as their arm extracts - their pulling motion actually assists your kimura entry. The key is to flow with their energy into an attack rather than losing a grip-fighting battle.",
         "answer_line": "Flow with pull, attack triangle",
         "distractors": {
@@ -820,7 +835,8 @@
           "trap": [
             "Grip-fight to hold overhook"
           ]
-        }
+        },
+        "id": "2cbb3a7d"
       }
     ],
     "clips": [
@@ -836,7 +852,7 @@
   },
   "flashcards_position": [
     {
-      "question": "What configuration defines Overhook Guard rather than a neutral guard exchange?",
+      "question": "Overhook Guard: what setup sets it apart from a neutral guard?",
       "answer": "Overhook Guard is defined by one player wrapping an arm over and around one of the opponent's arms, threading it near the shoulder so the hand grips the lat, shoulder blade, or far back rather than merely encircling the tricep. This is layered onto an existing guard structure such as closed, half, butterfly, or open guard, so the position is a control overlay rather than a standalone frame. The defining feature is asymmetry: only one of the opponent's arms is trapped, which trades the balanced control of a symmetric guard for a direct lever on one shoulder. The whizzer-style arm connection is what makes it Overhook Guard regardless of which underlying guard hosts it.",
       "answer_line": "One arm trapped, layered on guard",
       "distractors": {
@@ -847,10 +863,11 @@
         "trap": [
           "Grip only around the tricep"
         ]
-      }
+      },
+      "id": "0d680475"
     },
     {
-      "question": "Why does overhook depth, not just having the overhook, decide control in Overhook Guard?",
+      "question": "Overhook Guard: how deep must your overhook be to control them?",
       "answer": "A shallow overhook that wraps only the tricep sits on a mobile, rotating segment of the arm, so the trapped player can circle the elbow and slip free with minimal effort. A deep overhook that reaches the lat or shoulder blade connects to the torso itself, which cannot rotate away independently, converting the grip into control over the whole shoulder girdle. Depth also shortens the lever between the grip and the shoulder joint, amplifying every posture-breaking pull. This is why both players fight over centimeters of overhook depth: the deeper hand dictates whose structure governs the exchange.",
       "answer_line": "Deep grip to lat, not tricep",
       "distractors": {
@@ -861,7 +878,8 @@
         "trap": [
           "Grip the tricep and hold tight"
         ]
-      }
+      },
+      "id": "e858537d"
     },
     {
       "question": "In Overhook Guard, how does trapping only one arm shape the position's dynamics?",

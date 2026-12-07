@@ -534,7 +534,7 @@
     ],
     "flashcards": [
       {
-        "question": "What are the earliest recognition cues that your opponent is switching from armbar to kimura?",
+        "question": "Armbar Control, defending: what is the first sign of a kimura switch?",
         "answer": "The earliest cue is feeling one of the attacker's hands release wrist control and begin threading under your bent forearm from the outside. You may also notice a shift in pressure direction from a linear pull along your arm's length to a circular or rotational force around your forearm. The grip configuration change from open wrist control to an encircling figure-four pattern is the definitive confirmation.",
         "safety_critical": false,
         "answer_line": "Hand threads under your forearm",
@@ -546,10 +546,11 @@
           "trap": [
             "Wait until shoulder pain starts"
           ]
-        }
+        },
+        "id": "9ce1a8f5"
       },
       {
-        "question": "When should you tap to the Kimura from Armbar Control to prevent injury?",
+        "question": "Kimura from Armbar Control: when do you tap to protect your shoulder?",
         "answer": "Tap as soon as you feel the internal rotation of your shoulder reaching the limit of your comfortable range of motion. Do not wait for pain, as shoulder damage often occurs before significant pain registers. If the figure-four is locked, the elbow is pinned, and the rotation has begun, the mechanical advantage is overwhelmingly in the attacker's favor. Tapping early in training preserves your shoulder health and allows you to train the next day.",
         "safety_critical": true,
         "answer_line": "Tap at comfortable rotation limit",
@@ -561,10 +562,11 @@
           "trap": [
             "Wait for sharp pain, then tap"
           ]
-        }
+        },
+        "id": "c5b97084"
       },
       {
-        "question": "What defensive positioning prevents the kimura rotation from being effective?",
+        "question": "Kimura from armbar control, defending: what positioning stops it?",
         "answer": "The most effective defensive positioning combines three elements: keeping your elbow pinned tight against your own ribs to deny the fulcrum, pointing your hand toward the ceiling to strengthen the rotator cuff's resistance to internal rotation, and turning your body toward the trapped arm side so your torso rotation counteracts the attacker's rotational force. This three-layer defense addresses the submission's mechanics at each point of the lever system.",
         "safety_critical": false,
         "answer_line": "Elbow to ribs, hand to ceiling",
@@ -576,10 +578,11 @@
           "trap": [
             "Straighten arm to beat rotation"
           ]
-        }
+        },
+        "id": "f1ef4e09"
       },
       {
-        "question": "How can you exploit the armbar-kimura dilemma to create defensive opportunities?",
+        "question": "Armbar-kimura dilemma: how do you use it to defend?",
         "answer": "The dilemma works in both directions. By quickly alternating between straightening your arm (kimura defense but armbar vulnerability) and bending it (armbar defense but kimura vulnerability), you force the attacker to constantly transition between attacks. Each transition creates a brief window where their grip is changing and control is reduced. Time your escape attempt to coincide with these transition moments when the attacker is between grips.",
         "safety_critical": false,
         "answer_line": "Alternate arm bend to force resets",
@@ -591,10 +594,11 @@
           "trap": [
             "Relax arm fully to reduce pressure"
           ]
-        }
+        },
+        "id": "b4fea8e0"
       },
       {
-        "question": "What is the correct bridging direction when defending the Kimura from Armbar Control?",
+        "question": "Kimura from Armbar Control, defending: which way do you bridge?",
         "answer": "Bridge toward the kimura side, meaning toward the direction your forearm is being rotated. This directly opposes the attacker's rotational force and disrupts their hip-to-shoulder anchor. Bridging in the opposite direction is a critical error that assists the attacker's rotation. Combine the bridge with pulling your elbow tight to your ribs and turning your body into the direction of the bridge for maximum defensive effect.",
         "safety_critical": false,
         "answer_line": "Bridge toward the kimura side",
@@ -606,7 +610,8 @@
           "trap": [
             "Bridge away from the kimura side"
           ]
-        }
+        },
+        "id": "a09af2c8"
       }
     ],
     "training_progressions": [

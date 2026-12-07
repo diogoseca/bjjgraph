@@ -56,7 +56,7 @@ description: "How to defend against Mir Lock in BJJ. Recognition, escape paths, 
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the most critical early defense when your arm is being isolated under side control?",
+      "name": "Side control, your arm is isolated: what is the first defense?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The most critical early defensive action is to grip your own belt, gi lapel, or pants with the threatened hand to create an anchor that prevents the attacker from extending your arm and establishing the figure-four grip. This must happen before the attacker locks the figure-four, because once the grip is secured and the elbow begins to elevate, your defensive options narrow dramatically. Simultaneously, you should pull your elbow tight toward your ribs and begin hip escaping to create distance from the attacker's chest pressure."
@@ -64,7 +64,7 @@ description: "How to defend against Mir Lock in BJJ. Recognition, escape paths, 
     },
     {
       "@type": "Question",
-      "name": "Why is it dangerous to bridge away from the trapped arm when defending the Mir Lock?",
+      "name": "Mir Lock defense: why is bridging away from the trapped arm bad?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Bridging away from the trapped arm increases the distance between your torso and the captured arm, which opens the shoulder angle and actually makes the hyperextension worse. The Mir Lock works by creating external rotation combined with backward leverage - bridging away amplifies this mechanical disadvantage. Instead, you should bridge and turn toward the trapped arm side, which closes the angle between your arm and torso, reduces the hyperextension force, and potentially allows you to roll into the attacker to disrupt their base and grip structure."
@@ -72,7 +72,7 @@ description: "How to defend against Mir Lock in BJJ. Recognition, escape paths, 
     },
     {
       "@type": "Question",
-      "name": "At what point should you abandon escape attempts and tap to the Mir Lock?",
+      "name": "Mir Lock, defending: what tells you to stop escaping and tap?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "You should tap immediately when you feel the figure-four grip is fully locked, your elbow is elevated, and the attacker's chest weight is driving through your shoulder with the wrist being pulled toward your hip. At this stage, the submission is past the point of no return and continuing to resist risks catastrophic injury including shoulder dislocation, rotator cuff tears, or labral damage. The transition from discomfort to structural damage in the Mir Lock is extremely rapid due to the straight-arm mechanics, often occurring within 1-2 seconds of the breaking angle being achieved. Tap early, tap often, and live to train another day."
@@ -80,7 +80,7 @@ description: "How to defend against Mir Lock in BJJ. Recognition, escape paths, 
     },
     {
       "@type": "Question",
-      "name": "How does the defender's body rotation affect the Mir Lock's effectiveness?",
+      "name": "Mir Lock, defending: which way do you turn your body?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Turning your body toward the trapped arm (rolling onto your side facing the captured arm) closes the angle between your torso and the extended arm, which directly reduces the hyperextension force the attacker can generate. This rotation takes the shoulder out of the vulnerable externally-rotated and hyperextended position and brings it closer to a neutral anatomical position. Conversely, remaining flat on your back or turning away from the trapped arm opens this angle and makes the submission tighter. Defensive body rotation should be combined with bridging and grip fighting for maximum effectiveness."
@@ -88,7 +88,7 @@ description: "How to defend against Mir Lock in BJJ. Recognition, escape paths, 
     },
     {
       "@type": "Question",
-      "name": "What distinguishes the Mir Lock defense from a standard Americana defense?",
+      "name": "Mir Lock defense: what sets it apart from an Americana defense?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The key difference is urgency and the direction of danger. The standard Americana attacks a bent arm with lateral rotation and the defender can buy time by bending the arm deeper or straightening it slightly. The Mir Lock attacks a straight or near-straight arm with hyperextension and external rotation, meaning straightening the arm (which helps against Americana) actually makes the Mir Lock worse. Against the Mir Lock, the defender must bend the arm and pull the elbow tight to the ribs, bridge toward the trapped arm rather than away, and recognize that the submission reaches its breaking point much faster due to the body-weight-driven mechanics. The defensive window is significantly shorter."

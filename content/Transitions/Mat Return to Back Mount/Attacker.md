@@ -106,7 +106,7 @@ description: "How to execute Mat Return to Back Mount in BJJ. Attacking perspect
     },
     {
       "@type": "Question",
-      "name": "Your opponent posts their foot wide as you attempt the mat return - how do you adjust?",
+      "name": "Mat Return, they post a foot wide: how do you adjust?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Switch the takedown direction to attack the opposite side where their base is now compromised by the wide post, or lift the posted leg directly using your hook or a hand to remove their anchor point. Their defensive post often creates vulnerability on the opposite side that you can immediately exploit."
@@ -114,7 +114,7 @@ description: "How to execute Mat Return to Back Mount in BJJ. Attacking perspect
     },
     {
       "@type": "Question",
-      "name": "What is the most critical action immediately after landing from the mat return?",
+      "name": "Mat Return, just landed: what is the most important action first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Establishing hooks inside opponent's thighs within one second of contacting the mat. This prevents turtle escapes, hip escapes, and guard recovery attempts before the opponent can organize their defense. The hooks must be prioritized even before adjusting grips or attacking submissions."

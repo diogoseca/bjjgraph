@@ -82,7 +82,7 @@ description: "How to execute the Transition to Double Sleeve Guard in BJJ. Step-
     },
     {
       "@type": "Question",
-      "name": "What grip depth and configuration provides optimal sleeve control with minimal fatigue?",
+      "name": "Double Sleeve Guard: how do you grip the sleeve to save energy?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Grip deep at the cuff with four fingers inside the sleeve opening and thumb on the outside, forming a pistol grip. This configuration places your grip at the narrowest point of the sleeve where the opponent has minimal leverage for grip breaking. Keeping your elbows tight to your ribs creates a structural frame where your skeleton supports the grip rather than relying solely on forearm muscles, significantly reducing fatigue over extended exchanges."
@@ -90,7 +90,7 @@ description: "How to execute the Transition to Double Sleeve Guard in BJJ. Step-
     },
     {
       "@type": "Question",
-      "name": "They post a free hand after you get one sleeve: how do you take the second grip?",
+      "name": "Double Sleeve Guard, they post a free hand: how do you get grip two?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "A posted hand is a committed hand. Push their same-side hip with your foot to further load weight onto the posting hand, then use your first sleeve grip to pull their controlled arm across your centerline. This diagonal force rotates their torso and makes it impossible to maintain the post. As they lift their posting hand to recover balance, immediately shoot your free hand to their cuff before they can retract the arm."
@@ -98,7 +98,7 @@ description: "How to execute the Transition to Double Sleeve Guard in BJJ. Step-
     },
     {
       "@type": "Question",
-      "name": "What is the most critical hip movement during the transition to double sleeve guard?",
+      "name": "Double Sleeve Guard entry: which hip movement matters most?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The slight hip elevation and lateral angle during grip acquisition is the most critical hip movement. Your hips should never be flat on the mat during the transition. Elevating your hips slightly allows you to angle toward the side of your initial grip target, shortening the distance your hand must travel. After securing both grips, angling your hips loads sweep potential to one side and creates the asymmetric guard structure needed for effective push-pull offense."
@@ -106,7 +106,7 @@ description: "How to execute the Transition to Double Sleeve Guard in BJJ. Step-
     },
     {
       "@type": "Question",
-      "name": "They rotate to strip your first sleeve grip before you get the second: what do you do?",
+      "name": "Double Sleeve Guard, they rotate to strip your first sleeve: what now?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "If the grip strip is in progress but not complete, curl your wrist inward and pull your elbow tighter to your rib while extending your same-side leg to push them away, which reduces the effectiveness of their rotation. If the grip breaks entirely, immediately re-grip the same sleeve or transition your free hand to a collar grip to maintain at least one control point. Never fight for a losing grip with extended arms, as this compromises your guard structure."
@@ -114,7 +114,7 @@ description: "How to execute the Transition to Double Sleeve Guard in BJJ. Step-
     },
     {
       "@type": "Question",
-      "name": "Against what type of passer should you avoid attempting the double sleeve transition?",
+      "name": "Double Sleeve Guard entry: which passers should you avoid it against?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Avoid this transition against pressure passers who have already established strong pants grips at your knees or ankles. Their leg control creates a grip-fighting disadvantage where you are reaching for sleeves while they control your lower body. Similarly, opponents who keep their elbows pinched tight to their body and maintain a very low posture present poor targets for sleeve gripping. Against these opponents, butterfly guard, half guard, or closed guard entries are more appropriate."

@@ -178,7 +178,7 @@
     ],
     "flashcards": [
       {
-        "question": "Invisible Collar Choke: what does identify the holding side require?",
+        "question": "Invisible Collar Choke: who holds the high-leg enclosure?",
         "answer": "Begin as the bottom holder of the established Invisible Collar enclosure, facing the opponent.",
         "answer_line": "Bottom owns the high-leg enclosure",
         "distractors": {
@@ -189,10 +189,11 @@
           "trap": [
             "An ankle lever below the hips"
           ]
-        }
+        },
+        "id": "5ba25387"
       },
       {
-        "question": "Invisible Collar Choke: what does confirm the enclosure require?",
+        "question": "Invisible Collar Choke: what confirms the enclosure?",
         "answer": "Confirm the high-leg and arm connections before attempting any finishing pressure.",
         "answer_line": "High legs contain the shoulder line",
         "distractors": {
@@ -203,10 +204,11 @@
           "trap": [
             "Pressure continued after the tap"
           ]
-        }
+        },
+        "id": "e1db428b"
       },
       {
-        "question": "Invisible Collar Choke: what does support the high legs require?",
+        "question": "Invisible Collar Choke: what supports both raised knees?",
         "answer": "Keep both raised knees supported through the hip angle while maintaining the enclosure.",
         "answer_line": "Hip angle supports both raised knees",
         "distractors": {
@@ -217,10 +219,11 @@
           "trap": [
             "Neck cranking through resistance"
           ]
-        }
+        },
+        "id": "515f32b1"
       },
       {
-        "question": "Invisible Collar Choke: what does apply the choke carefully require?",
+        "question": "Invisible Collar Choke: how do you apply the choke carefully?",
         "answer": "Use only the demonstrated vascular-choke configuration; do not substitute a neck crank when alignment is missing.",
         "answer_line": "Gradual pressure without neck twist",
         "distractors": {
@@ -231,10 +234,11 @@
           "trap": [
             "A jacket grip from rear control"
           ]
-        }
+        },
+        "id": "372c22f2"
       },
       {
-        "question": "Invisible Collar Choke: what does recognize an interrupted finish require?",
+        "question": "Invisible Collar Choke, finish interrupted: what may still be intact?",
         "answer": "An interrupted finish may leave Invisible Collar intact; opening the second leg can return to Chill Dog.",
         "answer_line": "The high clinch may remain intact",
         "distractors": {
@@ -245,10 +249,11 @@
           "trap": [
             "An ankle lever below the hips"
           ]
-        }
+        },
+        "id": "06333772"
       },
       {
-        "question": "Invisible Collar Choke: what does release immediately require?",
+        "question": "Invisible Collar Choke: what do you do at the first tap or signal?",
         "answer": "Stop at a hand tap, foot tap, verbal signal or distress. Remove choke pressure before opening the legs.",
         "answer_line": "Unload the neck at the first signal",
         "distractors": {
@@ -259,7 +264,8 @@
           "trap": [
             "Pressure continued after the tap"
           ]
-        }
+        },
+        "id": "cd013e73"
       }
     ],
     "clips": [
@@ -357,8 +363,9 @@
         "answer": "Stop at a tap, verbal signal, distress, or a loaded joint or neck. Release before changing direction."
       },
       {
-        "question": "Against Invisible Collar Choke, does interrupting one grip guarantee a new position?",
-        "answer": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed."
+        "question": "Invisible Collar Choke: does one broken grip free you?",
+        "answer": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed.",
+        "id": "316220d9"
       }
     ],
     "training_progressions": [

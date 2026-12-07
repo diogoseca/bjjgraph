@@ -100,7 +100,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the optimal weight distribution for maintaining Pocket Half Guard Top position?",
+        "question": "Pocket Half Guard top: how do you distribute your weight?",
         "answer": "Weight should be distributed primarily through the chest and shoulder into the opponent's upper torso, with your hips staying low and connected to their body. Avoid putting weight on your knees as this reduces pressure effectiveness. Drive forward pressure through your sternum into their chest while keeping your base wide with one leg posted for stability.",
         "answer_line": "Chest pressure, hips low, wide base",
         "distractors": {
@@ -111,10 +111,11 @@
           "trap": [
             "Sit up tall off their chest"
           ]
-        }
+        },
+        "id": "eed45eaf"
       },
       {
-        "question": "Your opponent starts creating frames with their free arm - what adjustment prevents this?",
+        "question": "Pocket Half Guard top, they start framing with a free arm: what now?",
         "answer": "Immediately use your free hand (non-underhook side) to pin their near arm to their body or control their wrist before they complete the frame. If the frame is partially established, drive your shoulder deeper into the crossface position while simultaneously pulling with your underhook to collapse their defensive structure. The key is addressing frames early before they become fully established.",
         "answer_line": "Pin their wrist before framing",
         "distractors": {
@@ -125,10 +126,11 @@
           "trap": [
             "Let them frame, pass around it"
           ]
-        }
+        },
+        "id": "3fb2a285"
       },
       {
-        "question": "What are the essential grips for maintaining dominant control in this position?",
+        "question": "Pocket Half Guard top: which grip is the primary one for control?",
         "answer": "The primary grip is your deep underhook reaching across the opponent's back to their far lat or shoulder blade. Secondary grips include crossface control with your forearm across their jaw, wrist control on their near arm, or belt/pants grip on their far hip. The underhook depth is non-negotiable - shallow underhook compromises all control.",
         "answer_line": "Deep underhook to far lat",
         "distractors": {
@@ -139,10 +141,11 @@
           "trap": [
             "Shallow underhook, near shoulder"
           ]
-        }
+        },
+        "id": "2e6ca2d5"
       },
       {
-        "question": "How do you shut down the opponent's primary Deep Half Guard escape attempt?",
+        "question": "Pocket Half Guard top: how do you shut down their Deep Half scoot?",
         "answer": "When you feel opponent scooting their hips under you for deep half entry, immediately switch your hips to sprawl position while maintaining underhook pressure. Drive your trapped knee toward the mat to prevent them from getting underneath you. If they're already entering, abandon the underhook pass and transition to addressing the deep half guard before it's fully established.",
         "answer_line": "Sprawl hips, drive knee down",
         "distractors": {
@@ -153,10 +156,11 @@
           "trap": [
             "Keep passing, ignore the scoot"
           ]
-        }
+        },
+        "id": "eb9b5d7c"
       },
       {
-        "question": "Your opponent bridges explosively - what is the correct response to maintain position?",
+        "question": "Pocket Half Guard top, they bridge hard: how do you keep position?",
         "answer": "Do not fight the bridge directly. Instead, base out wide with your free leg while maintaining chest connection and underhook control. Ride the bridge by staying connected rather than trying to pin them down. Wait for them to return to the mat (bridges fatigue within 1-2 seconds), then immediately re-establish flattening pressure and continue your pass progression.",
         "answer_line": "Base wide, ride the bridge",
         "distractors": {
@@ -167,10 +171,11 @@
           "trap": [
             "Post hands and stiff-arm up"
           ]
-        }
+        },
+        "id": "0d7e72ee"
       },
       {
-        "question": "What base fundamentals prevent you from being swept from this position?",
+        "question": "Pocket Half Guard top: what base keeps you from being swept?",
         "answer": "Maintain a triangular base with one knee and your posted foot creating wide support. Never have both knees close together or directly under your hips. Keep your weight distributed forward through your chest, not back on your heels. If opponent threatens a sweep, immediately widen your base in the direction of the sweep rather than stiffening against it.",
         "answer_line": "Triangular base, widen to sweep",
         "distractors": {
@@ -181,10 +186,11 @@
           "trap": [
             "Stiffen and resist the sweep"
           ]
-        }
+        },
+        "id": "a14e9281"
       },
       {
-        "question": "How do you manage energy expenditure while maintaining crushing pressure for extended periods?",
+        "question": "Pocket Half Guard top: how do you save energy holding heavy pressure?",
         "answer": "Use skeletal alignment rather than muscular effort - let your body weight create pressure through proper positioning. Rest your chest on their body rather than holding yourself up. Breathe calmly and avoid unnecessary movements. Progress methodically toward the pass rather than rushing, which wastes energy. Your underhook should maintain passive tension from grip position, not active pulling force.",
         "answer_line": "Skeletal alignment, rest chest",
         "distractors": {
@@ -195,10 +201,11 @@
           "trap": [
             "Pull underhook hard constantly"
           ]
-        }
+        },
+        "id": "c666f1bc"
       },
       {
-        "question": "The opponent partially recovers their knee shield - how do you prevent full guard recovery?",
+        "question": "Pocket Half Guard, they half-retake the shield: how do you stop it?",
         "answer": "Immediately drive your shoulder deeper into crossface while using your underhook to pull their far shoulder toward you. This creates opposing forces that collapse the knee shield. Use your free hand to push their knee down toward the mat while maintaining chest pressure. If the knee shield is solidly established, consider abandoning direct pressure and transitioning to a knee slice angle instead.",
         "answer_line": "Crossface deep, pull far shoulder",
         "distractors": {
@@ -209,7 +216,8 @@
           "trap": [
             "Back off and reset guard"
           ]
-        }
+        },
+        "id": "3a1c5d9d"
       }
     ],
     "decision_tree": [
@@ -495,7 +503,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the optimal underhook depth and grip placement for maintaining Pocket Half Guard Bottom?",
+        "question": "Pocket Half Guard, bottom: how deep should your underhook go?",
         "answer": "Your underhook must reach completely across the opponent's back, with your hand gripping their far lat, far armpit, or belt line. A grip on just their near shoulder or arm is too shallow and provides insufficient control. The deep grip controls their upper body rotation and prevents them from driving their chest into you. Think of your arm wrapping around their torso, not just reaching under their armpit.",
         "answer_line": "Wrap arm fully around torso",
         "distractors": {
@@ -506,10 +514,11 @@
           "trap": [
             "Grab their sleeve for control"
           ]
-        }
+        },
+        "id": "1a785692"
       },
       {
-        "question": "Your opponent drives forward to flatten you in Pocket Half Guard — what do you do?",
+        "question": "Pocket Half Guard, they drive forward to flatten you: what do you do?",
         "answer": "Immediately increase your bottom leg frame pressure against their hip while simultaneously pulling with your underhook to create counter-rotation. If the pressure is overwhelming, transition to deep half guard by scooting your hips under them. The key is using their forward pressure as energy for your transition rather than fighting directly against it. Never accept being flattened - always have an escape route in motion.",
         "answer_line": "Frame leg, pull underhook, rotate",
         "distractors": {
@@ -520,10 +529,11 @@
           "trap": [
             "Relax and accept the pressure"
           ]
-        }
+        },
+        "id": "0d69ec42"
       },
       {
-        "question": "What are the essential control points that must be maintained to prevent guard passing?",
+        "question": "Pocket Half Guard, bottom: which control points stop the pass?",
         "answer": "Three critical control points: 1) Deep underhook with grip on far side of opponent's back, 2) Bottom leg actively framing against their near hip to maintain pocket space, and 3) Half guard leg lock trapping their leg between both of yours. Losing any one of these compromises the position - losing the underhook allows flattening, losing the pocket frame allows advancement, and losing the leg lock allows them to extract and pass.",
         "answer_line": "Underhook, hip frame, leg lock",
         "distractors": {
@@ -534,10 +544,11 @@
           "trap": [
             "Just hold the underhook tight"
           ]
-        }
+        },
+        "id": "531210d5"
       },
       {
-        "question": "How do you shut down the opponent's primary crossface and pressure pass attempt?",
+        "question": "Pocket Half Guard, bottom: how do you shut down their crossface?",
         "answer": "Prevention is critical - use your head positioned tight on the underhook side to create a barrier against the crossface. Your forehead should be against their ribs or chest, making it physically difficult for them to thread their arm across your face. If they begin establishing crossface, immediately create angle by turning into your underhook and threatening the Old School sweep, which forces them to abandon the crossface to defend.",
         "answer_line": "Head tight, threaten Old School",
         "distractors": {
@@ -548,10 +559,11 @@
           "trap": [
             "Let them crossface, turtle up"
           ]
-        }
+        },
+        "id": "b21c2631"
       },
       {
-        "question": "Your opponent begins stripping your underhook - what is the correct response?",
+        "question": "Pocket Half Guard, they strip your underhook: what do you do?",
         "answer": "First, reinforce your underhook grip by pulling your elbow tighter to your body and re-gripping deeper on their back. If they're successfully stripping it despite resistance, do not accept a shallow underhook position. Instead, immediately transition to an alternative guard (knee shield, butterfly hooks, or deep half) where you have defensive options without relying on the underhook. Fighting to maintain a compromised underhook is worse than transitioning to a fresh position.",
         "answer_line": "Reinforce grip, or switch guards",
         "distractors": {
@@ -562,10 +574,11 @@
           "trap": [
             "Let go and turtle away"
           ]
-        }
+        },
+        "id": "b363ac5d"
       },
       {
-        "question": "What base fundamentals keep your hip mobile and prevent flattening in this position?",
+        "question": "Pocket Half Guard, bottom: how do you keep your hips mobile?",
         "answer": "Keep your bottom hip slightly elevated off the mat rather than completely pinned down. Your bottom leg frame against their hip creates the space for this elevation. Avoid having your shoulders flat and squared to the ceiling - maintain a slight angle toward your underhook side. Active hip movement is essential; if you feel yourself being flattened, immediately shrimp or hip escape to create angle before you're completely pinned.",
         "answer_line": "Hip elevated, shrimp if flattened",
         "distractors": {
@@ -576,10 +589,11 @@
           "trap": [
             "Push chest up to create space"
           ]
-        }
+        },
+        "id": "bab42aa9"
       },
       {
-        "question": "How do you manage energy expenditure while maintaining offensive threat from bottom?",
+        "question": "Pocket Half Guard, bottom: how do you save energy and stay a threat?",
         "answer": "Use grip positioning and skeletal alignment rather than constant muscular effort. Your underhook should hang on their body using your grip, not continuous pulling force. Save explosive energy for actual sweep attempts rather than constant resistance. Threaten sweeps with positioning and angles rather than repetitive failed attempts. If you're breathing heavily in this position, you're working too hard - refine your structure.",
         "answer_line": "Save bursts, grip not muscle",
         "distractors": {
@@ -590,10 +604,11 @@
           "trap": [
             "Hold breath, grind through it"
           ]
-        }
+        },
+        "id": "5e7beb00"
       },
       {
-        "question": "They partially pass but you keep half guard — how do you recover Pocket Half Guard?",
+        "question": "Pocket Half Guard, partly passed: what do you do first to recover?",
         "answer": "First priority is preventing further advancement by maintaining your half guard leg lock. Then work to recover your underhook by framing against their shoulder with your free arm to create space, then swimming your arm back to underhook position. Simultaneously use hip escapes to recreate angle and reestablish your bottom leg frame. The sequence is: stop advancement, create space, recover underhook, reestablish pocket frame.",
         "answer_line": "Stop pass, recover underhook",
         "distractors": {
@@ -604,7 +619,8 @@
           "trap": [
             "Let them pass, reset from bottom"
           ]
-        }
+        },
+        "id": "507a8cde"
       }
     ],
     "decision_tree": [
@@ -835,7 +851,7 @@
   },
   "flashcards_position": [
     {
-      "question": "What structural feature defines Pocket Half Guard and distinguishes it from standard half guard?",
+      "question": "Pocket Half Guard: what sets its underhook apart from half guard?",
       "answer": "The defining feature is a deep underhook that reaches completely across the opponent's back to grip the far lat, far armpit, or belt line, rather than the shallow near-side underhook of standard half guard. This depth is what lets the underhooking player control the opponent's upper-body rotation. Combined with a bottom-leg frame against the near hip, it creates the namesake 'pocket' space. The battle over underhook depth is the single most important variable in the position for both players.",
       "answer_line": "Deep far-side underhook",
       "distractors": {
@@ -846,7 +862,8 @@
         "trap": [
           "No underhook, hooks only"
         ]
-      }
+      },
+      "id": "0ceb46bb"
     },
     {
       "question": "Where exactly is the 'pocket' in Pocket Half Guard and how is it formed?",

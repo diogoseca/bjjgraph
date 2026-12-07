@@ -809,7 +809,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the correct weight distribution for maintaining K-Guard Bottom against a pressure passer?",
+        "question": "K-Guard bottom, pressure passer: where does your weight go?",
         "answer": "Weight should be distributed primarily on your shoulder and hip rather than flat on your back. Keep your head elevated off the mat to maintain spine angle that enables hip mobility. Your hooks should be actively loaded with tension - the inverted hook pulling the trapped leg across centerline while the butterfly hook creates constant upward pressure. This positioning allows you to redirect their pressure rather than absorbing it directly.",
         "answer_line": "Weight on shoulder/hip, head up",
         "distractors": {
@@ -820,10 +820,11 @@
           "trap": [
             "Lie flat, absorb the pressure"
           ]
-        }
+        },
+        "id": "872034e2"
       },
       {
-        "question": "Your opponent starts driving heavy crossface pressure to flatten you - what adjustment do you make?",
+        "question": "K-Guard bottom, they crossface to flatten you: what do you do first?",
         "answer": "Immediately increase angle by moving your hips in a circular motion away from the pressure while maintaining your hook connections. Frame with your inside arm against their crossface to create distance, and coordinate this with increased butterfly hook pressure to elevate their weight off you. If they continue driving, use their forward commitment to enter Deep Half Guard by diving under their weight rather than fighting the pressure directly.",
         "answer_line": "Circle hips, frame the crossface",
         "distractors": {
@@ -834,10 +835,11 @@
           "trap": [
             "Let them flatten, reverse later"
           ]
-        }
+        },
+        "id": "690b3e57"
       },
       {
-        "question": "What are the essential hook mechanics that distinguish K-Guard from standard half guard?",
+        "question": "K-Guard: which hooks set it apart from standard half guard?",
         "answer": "The defining characteristic is the inverted inside hook that crosses over the opponent's trapped leg with your knee pointing toward their far hip, combined with an active outside butterfly hook at hip level. Unlike standard half guard where hooks primarily retain, K-Guard hooks create dynamic off-balancing through simultaneous lateral pulling (inverted hook) and vertical elevation (butterfly hook). Both hooks must maintain active tension creating a push-pull system rather than static retention.",
         "answer_line": "Inverted hook plus butterfly hook",
         "distractors": {
@@ -848,7 +850,8 @@
           "trap": [
             "Static double hook clamp"
           ]
-        }
+        },
+        "id": "eb1eaba3"
       },
       {
         "question": "How do you shut down the knee slice pass from K-Guard Bottom?",
@@ -865,7 +868,7 @@
         }
       },
       {
-        "question": "What are the grip priorities for maintaining effective K-Guard retention?",
+        "question": "K-Guard, bottom: which grip do you take first to keep retention?",
         "answer": "Primary grip should be an inside underhook or cross-face frame to prevent them from establishing chest-to-chest pressure. Secondary grip controls their far sleeve or collar to limit their posting options during sweep attempts. All grips should be active and coordinated with your hook actions - pushing with frames while pulling with hooks creates the amplified off-balancing effect that makes K-Guard effective. Avoid death-gripping statically as this creates predictable defensive positions.",
         "answer_line": "Underhook or crossface frame first",
         "distractors": {
@@ -876,10 +879,11 @@
           "trap": [
             "Death-grip one static frame"
           ]
-        }
+        },
+        "id": "2736a7dd"
       },
       {
-        "question": "Your opponent begins extracting their trapped leg and stepping back - what sequence do you follow?",
+        "question": "K-Guard, they extract their trapped leg and step back: what do you do?",
         "answer": "As they step back, maintain your butterfly hook connection and follow their movement by extending your hips toward them. This creates the perfect entry for Single Leg X-Guard or standard X-Guard transitions. Use their backward momentum against them by immediately threatening the elevation sweep - their defensive extraction actually gives you the angle and distance needed for these high-percentage sweeps. Key is maintaining hook connection throughout their extraction attempt.",
         "answer_line": "Follow with hips, enter X-Guard",
         "distractors": {
@@ -890,10 +894,11 @@
           "trap": [
             "Let them fully step back and stand"
           ]
-        }
+        },
+        "id": "66b891c2"
       },
       {
-        "question": "How do you manage energy when maintaining K-Guard against a persistent pressure passer?",
+        "question": "K-Guard, bottom: how do you save energy against a pressure passer?",
         "answer": "Use your skeletal structure rather than muscular effort for retention - proper spine angle and hook positioning should allow you to redirect pressure without constant effort. Move your hips in small, efficient circular patterns rather than large explosive movements. Let their forward pressure load your hooks for sweep opportunities rather than fighting it. Maintain active but not maximal tension in hooks, saving explosive effort for sweep execution rather than retention.",
         "answer_line": "Use structure, small hip circles",
         "distractors": {
@@ -904,10 +909,11 @@
           "trap": [
             "Match their strength constantly"
           ]
-        }
+        },
+        "id": "3bdeb38d"
       },
       {
-        "question": "They control your inside arm and flatten your K-guard hooks—how do you recover?",
+        "question": "K-Guard, inside arm trapped and hooks flattened: how do you recover?",
         "answer": "First priority is recovering inside arm position through swimming motions or framing against their shoulder. Simultaneously increase hip movement to create angles that prevent complete flattening. If they continue progressing, transition to Deep Half Guard by diving your upper body under their weight while maintaining bottom leg hook connection. Alternatively, release the inverted hook and recover to Butterfly Guard if they've created enough distance - maintaining a guard position is preferable to getting completely flattened.",
         "answer_line": "Recover inside arm, increase angle",
         "distractors": {
@@ -918,7 +924,8 @@
           "trap": [
             "Let go of all hooks and turtle"
           ]
-        }
+        },
+        "id": "90ef365d"
       }
     ],
     "clips": [
@@ -943,7 +950,7 @@
   },
   "flashcards_position": [
     {
-      "question": "What leg configuration defines K-Guard and gives the position its name?",
+      "question": "K-Guard: which leg setup gives the position its name?",
       "answer": "K-Guard is defined by an inverted inside hook that crosses over the opponent's trapped leg with the bottom player's knee pointing toward the opponent's far hip, paired with an active outside butterfly hook seated at hip level under the opponent's free leg. Viewed from the side, the crossed inside leg and elevated outside leg form the diagonal-and-vertical shape of a 'K', which names the position. This dual-hook structure sits at the intersection of deep half guard and butterfly guard, trapping one of the opponent's legs while leaving the other as a base. The two hooks working in opposition are what separate K-Guard from a static half guard clamp.",
       "answer_line": "Crossed hook, raised outside hook",
       "distractors": {
@@ -954,10 +961,11 @@
         "trap": [
           "Single deep half hook only"
         ]
-      }
+      },
+      "id": "2d664dbd"
     },
     {
-      "question": "Why is K-Guard considered a dynamic position rather than a static retention structure?",
+      "question": "K-Guard: what do the two hooks do that keeps it dynamic?",
       "answer": "The two hooks pull in different directions simultaneously: the inverted inside hook drags the trapped leg laterally across the centerline while the butterfly hook drives vertically to elevate, creating a constant push-pull that never lets the top player settle. This opposition means the configuration is always loading toward an off-balance rather than merely holding ground. Because neither hook is purely defensive, small shifts in either one immediately change the balance vectors both players must manage. The position lives on continuous angle change and tension, so a passive K-Guard collapses into standard smash-passing control almost instantly.",
       "answer_line": "Hooks pull opposite ways constantly",
       "distractors": {
@@ -968,7 +976,8 @@
         "trap": [
           "Lock both hooks still and wait"
         ]
-      }
+      },
+      "id": "bc224b71"
     },
     {
       "question": "How does the trapped leg create the asymmetric balance that both players fight over?",

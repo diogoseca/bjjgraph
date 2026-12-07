@@ -74,7 +74,7 @@ description: "Learn to execute the turn into opponent escape from back control i
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the optimal timing window to initiate the turn into your opponent from back control?",
+      "name": "Turn into them from back control: when do you start the turn?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The best timing is when your opponent loosens their seatbelt grip to attempt a choke entry or switches between grip configurations. During the transition between one grip and another, their control is momentarily weakened, creating a window where your rotation faces less resistance. Additionally, when they shift weight to attack your neck, their hook control often loosens as they commit their upper body to the choke attempt, opening the window for hip movement and hook clearing."
@@ -82,7 +82,7 @@ description: "Learn to execute the turn into opponent escape from back control i
     },
     {
       "@type": "Question",
-      "name": "What conditions must be established before attempting to turn into your opponent?",
+      "name": "Turn into them from back bottom: what must be set before you turn?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "You must have your neck defense secured with chin tucked and at least one hand controlling the opponent's choking arm in a two-on-one configuration. The bottom hook should be cleared or neutralized, and you should have created a hip angle by scooting toward the underhook side. Attempting to turn without these prerequisites exposes your neck during rotation and dramatically increases submission risk, making the escape attempt more dangerous than remaining in back control."
@@ -90,7 +90,7 @@ description: "Learn to execute the turn into opponent escape from back control i
     },
     {
       "@type": "Question",
-      "name": "What is the critical hip movement that enables successful rotation during this escape?",
+      "name": "Back escape turn: which way do you scoot your hips?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The hip escape toward the underhook side is the foundational movement. You must scoot your hips toward the side where your opponent's arm passes under your armpit, creating an angle that allows your shoulders and torso to rotate toward them. Without this initial hip angle, your rotation is blocked by their chest-to-back connection and hook leverage, making the turn mechanically impossible against a connected opponent who maintains proper positioning."
@@ -98,7 +98,7 @@ description: "Learn to execute the turn into opponent escape from back control i
     },
     {
       "@type": "Question",
-      "name": "What is the most common reason this escape fails at the moment of rotation?",
+      "name": "Turn into them from back bottom: what most often makes it fail?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Failing to clear the bottom hook before rotating is the primary failure point. When the bottom hook remains engaged inside your thigh during the turn attempt, it acts as an anchor that prevents your hips from completing the rotation and allows your opponent to follow your movement while maintaining back control. The hook must be stripped or bypassed through hip elevation before committing to the rotational turn to avoid this common mechanical failure."
@@ -106,7 +106,7 @@ description: "Learn to execute the turn into opponent escape from back control i
     },
     {
       "@type": "Question",
-      "name": "What grip configuration must you maintain throughout the turning sequence?",
+      "name": "Turn into them from back bottom: which grip do you keep throughout?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Maintain two-on-one control on the opponent's choking arm throughout the entire rotation. Your top hand grips their wrist while your bottom hand controls their forearm or elbow. This grip prevents them from sinking a choke during the vulnerable rotation phase and provides a lever to assist your turn. Releasing this grip prematurely to post or frame is the most common error leading to submission during the escape attempt."

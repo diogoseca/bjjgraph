@@ -216,7 +216,7 @@
         }
       },
       {
-        "question": "Complete Leg Weave Pass (top): What pressure direction reduces the shield?",
+        "question": "Leg Weave Pass, top: which pressure direction collapses their shield?",
         "answer": "Use aligned shoulder pressure and chest pressure to bring the knees together without twisting the knee joint.",
         "answer_line": "Fold upper knee toward lower knee",
         "distractors": {
@@ -227,10 +227,11 @@
           "trap": [
             "Press shin in, leave knees separated"
           ]
-        }
+        },
+        "id": "33764ac5"
       },
       {
-        "question": "Complete Leg Weave Pass (top): What arm exposure invites a kimura counter?",
+        "question": "Leg Weave Pass, top: which arm position invites a kimura counter?",
         "answer": "Avoid leaving the weaving arm extended where the bottom player can sit up into a kimura.",
         "answer_line": "Long arm, wrist and elbow exposed",
         "distractors": {
@@ -241,10 +242,11 @@
           "trap": [
             "Bent elbow at ribs, wrist hidden"
           ]
-        }
+        },
+        "id": "bcedb44f"
       },
       {
-        "question": "Complete Leg Weave Pass (top): What lets you move without tipping over the woven arm?",
+        "question": "Leg Weave Pass, top: what lets you move without tipping over the arm?",
         "answer": "Move the hips and feet without collapsing all weight over the woven arm.",
         "answer_line": "An outside base with hips and feet",
         "distractors": {
@@ -255,10 +257,11 @@
           "trap": [
             "Knees under chest, weight past arm"
           ]
-        }
+        },
+        "id": "adaf63c1"
       },
       {
-        "question": "Complete Leg Weave Pass (top): A half-guard hook still catches your foot. What remains?",
+        "question": "Leg Weave Pass, top, a hook still catches your foot: what remains?",
         "answer": "Remove the remaining foot or half-guard hook before establishing side control.",
         "answer_line": "Clear hook before settling the pin",
         "distractors": {
@@ -269,10 +272,11 @@
           "trap": [
             "Withdraw weave before freeing ankle"
           ]
-        }
+        },
+        "id": "b24ae1ae"
       },
       {
-        "question": "Complete Leg Weave Pass (top): The opponent turns their hips and adds a frame. What now?",
+        "question": "Leg Weave Pass, top, they turn their hips and add a frame: what now?",
         "answer": "If the bottom player turns or inserts a frame, keep control of distance and reset the pass rather than forcing a fixed angle.",
         "answer_line": "Track hip turn and reset pass angle",
         "distractors": {
@@ -283,10 +287,11 @@
           "trap": [
             "Keep base still, drive past frame"
           ]
-        }
+        },
+        "id": "221145cb"
       },
       {
-        "question": "Complete Leg Weave Pass (top): What configuration starts this completion sequence?",
+        "question": "Leg Weave Pass, top: what setup starts the completion sequence?",
         "answer": "The top passer begins in Leg Weave, facing a knee shield or linked leg frame.",
         "answer_line": "Top arm already joins their knees",
         "distractors": {
@@ -297,10 +302,11 @@
           "trap": [
             "Knees apart, weaving arm outside"
           ]
-        }
+        },
+        "id": "d9d22ed6"
       },
       {
-        "question": "Complete Leg Weave Pass (top): After leg clearance, what stabilizes the side pin?",
+        "question": "Leg Weave Pass, top: once legs are clear, what holds the side pin?",
         "answer": "Transfer from the joined knees to side-control hip and shoulder controls once the legs are clear.",
         "answer_line": "Hip block and supported upper body",
         "distractors": {
@@ -311,7 +317,8 @@
           "trap": [
             "Upper-body pressure, near hip free"
           ]
-        }
+        },
+        "id": "ef0c2cbb"
       }
     ],
     "safety_considerations": "Move through available space with a stable base. Stop and release any trapped neck, shoulder or knee before changing direction; do not force a roll or stack to preserve the route.",

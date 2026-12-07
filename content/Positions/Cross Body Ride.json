@@ -97,7 +97,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the optimal chest placement for maintaining maximum control in Cross Body Ride?",
+        "question": "Cross Body Ride, top: how is your chest placed for maximum control?",
         "answer": "Position your chest perpendicular across the opponent's upper back, with your sternum contacting the area between their shoulder blades and spine. This creates downward pressure that collapses their turtle structure while your shoulder drives into their near-side shoulder blade. The perpendicular angle prevents them from rolling in either direction and maximizes your weight transfer efficiency.",
         "answer_line": "Perpendicular chest across back",
         "distractors": {
@@ -108,10 +108,11 @@
           "trap": [
             "Drop full weight onto hips"
           ]
-        }
+        },
+        "id": "cb63e48b"
       },
       {
-        "question": "Your opponent shifts weight forward and tries to stand from cross body ride — what do you adjust?",
+        "question": "Cross Body Ride, they shift weight forward to stand: what do you do?",
         "answer": "Immediately transition your weight forward onto their shoulders to drive them back down while simultaneously threading your near-side arm deeper under their armpit for seatbelt control. Use your far leg to post wide for base, then consider transitioning to crab ride if they continue standing attempts. Never chase their hips backward - stay connected to their upper body and let your weight work.",
         "answer_line": "Drive weight forward, seatbelt arm",
         "distractors": {
@@ -122,10 +123,11 @@
           "trap": [
             "Release grips and re-shoot legs"
           ]
-        }
+        },
+        "id": "98382354"
       },
       {
-        "question": "What are the three primary control points you must establish before attempting transitions?",
+        "question": "Cross Body Ride to back: which control point do you get first?",
         "answer": "First, establish chest-to-back connection with perpendicular pressure across their spine. Second, secure near-side control through an underhook, overhook, or seatbelt grip that prevents them from turning into you. Third, control their far hip with your near-side knee or hook to prevent guard recovery. These three points create a stable platform for any back attack transition.",
         "answer_line": "Chest-to-back pressure first",
         "distractors": {
@@ -136,10 +138,11 @@
           "trap": [
             "Abandon hips to finish the choke"
           ]
-        }
+        },
+        "id": "77337ef2"
       },
       {
-        "question": "How do you prevent the opponent from executing a successful granby roll escape?",
+        "question": "Cross Body Ride, top: how do you stop their granby roll escape?",
         "answer": "Maintain heavy forward pressure through your chest into their shoulders rather than sitting back on their hips. When you sense them loading for the roll by shifting weight to one shoulder, immediately adjust your angle to follow their intended direction while increasing pressure. Your near-side hook should block their hip from initiating the rotation. If they commit to rolling, follow them and use their momentum to accelerate your back take.",
         "answer_line": "Follow their roll, add pressure",
         "distractors": {
@@ -150,10 +153,11 @@
           "trap": [
             "Release chest pressure to reset"
           ]
-        }
+        },
+        "id": "388249e4"
       },
       {
-        "question": "Transitioning from cross body ride to back control, what error most often loses the position?",
+        "question": "Cross Body Ride to back: what error most often loses the position?",
         "answer": "The critical error is releasing chest pressure prematurely before securing the seatbelt grip and at least one hook. Many practitioners lift their chest to insert hooks, which creates space for the opponent to turn, granby, or sit to guard. Instead, maintain crushing chest pressure throughout the entire transition, threading your arms for seatbelt while your chest pins them, only inserting hooks once upper body control is fully secured.",
         "answer_line": "Releasing chest pressure too early",
         "distractors": {
@@ -164,10 +168,11 @@
           "trap": [
             "Lifting chest to jam hooks in fast"
           ]
-        }
+        },
+        "id": "a52343e1"
       },
       {
-        "question": "In cross body ride, how do you break an opponent who hides their arms from crucifix entries?",
+        "question": "Cross Body Ride: how do you open up arms they hide from crucifix?",
         "answer": "When the opponent hides their arms, they sacrifice base and mobility. Use this to your advantage by threatening the back take more aggressively, forcing them to post a hand to prevent flattening. Alternatively, apply heavy shoulder pressure while walking your hips toward their head, which eventually forces them to extend an arm for balance. The key is creating dilemmas rather than waiting for mistakes.",
         "answer_line": "Pressure toward head, force a post",
         "distractors": {
@@ -178,10 +183,11 @@
           "trap": [
             "Grab the wrist and yank it free"
           ]
-        }
+        },
+        "id": "e8380227"
       },
       {
-        "question": "How do you manage energy expenditure while maintaining dominant cross body control?",
+        "question": "Cross Body Ride, top: what do you use to hold control without tiring?",
         "answer": "Efficient control relies on skeletal structure rather than muscular effort. Position your weight through your shoulder and chest bones into their back, keeping your core engaged but relaxed. Avoid gripping excessively - use hooks and wedges instead of death grips. Move only when necessary, letting gravity and bone-on-bone pressure do the work. The opponent should feel crushed while you feel relatively relaxed.",
         "answer_line": "Bone pressure, not muscle grip",
         "distractors": {
@@ -192,10 +198,11 @@
           "trap": [
             "Squeeze with arms to hold position"
           ]
-        }
+        },
+        "id": "4d489667"
       },
       {
-        "question": "What signals indicate the optimal moment to commit to a back take transition?",
+        "question": "Cross Body Ride: what cue tells you to commit to the back take?",
         "answer": "Watch for these triggers: opponent's weight shifts forward as they try to build base, their near arm extends to post or push, they attempt to sit through toward your hooks, or they begin rotating their hips toward you. Any defensive reaction that moves their weight away from the center creates the window. The moment their structure breaks, immediately secure seatbelt and begin hook insertion while they're compromised.",
         "answer_line": "Any weight shift breaking structure",
         "distractors": {
@@ -206,7 +213,8 @@
           "trap": [
             "Attack the instant you get on top"
           ]
-        }
+        },
+        "id": "d9750972"
       }
     ],
     "decision_tree": [
@@ -584,7 +592,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is your first defensive priority when caught in cross body ride bottom?",
+        "question": "Cross Body Ride, bottom: what is your first defensive priority?",
         "answer": "Immediately protect your neck by tucking your chin tightly to your chest and bringing your hands to your collar/neck area. Simultaneously keep your elbows pinned to your ribs to prevent arm isolation for crucifix or kimura attacks. This defensive shell buys time to assess the situation and plan your escape, preventing immediate submission threats while you work on position improvement.",
         "answer_line": "Tuck chin, elbows to ribs",
         "distractors": {
@@ -595,10 +603,11 @@
           "trap": [
             "Extend arms to frame off shoulders"
           ]
-        }
+        },
+        "id": "70c09216"
       },
       {
-        "question": "Under cross body ride, how do you keep structure as they drive shoulder pressure to flatten you?",
+        "question": "Cross Body Ride bottom, shoulder pressure: how do you keep structure?",
         "answer": "Widen your base by spreading your knees slightly and driving your hips away from the pressure angle. Post on your forearm on the side receiving pressure rather than a flat hand, as this creates a stronger frame. Keep your core engaged and resist the urge to flatten - even maintaining a few inches of elevation preserves your escape options. If you feel yourself collapsing, immediately hip escape in the direction opposite the pressure.",
         "answer_line": "Post forearm, widen base",
         "distractors": {
@@ -609,7 +618,8 @@
           "trap": [
             "Push straight into the pressure"
           ]
-        }
+        },
+        "id": "c8dfe525"
       },
       {
         "question": "When is the optimal moment to attempt a granby roll escape?",
@@ -626,7 +636,7 @@
         }
       },
       {
-        "question": "How do you prevent arm isolation when the opponent is hunting for crucifix?",
+        "question": "Cross Body Ride, bottom, crucifix hunt: how do you protect your arms?",
         "answer": "Keep both elbows glued to your ribs at all times, with forearms creating frames close to your body. If they control one wrist, immediately pull that arm back toward your centerline while shifting your hips away. The key is never extending your arms to post or push - any extended arm becomes a lever for crucifix entry. Use your entire torso to rotate and retract any compromised arm rather than fighting their grip strength directly.",
         "answer_line": "Elbows glued, retract trapped wrist",
         "distractors": {
@@ -637,10 +647,11 @@
           "trap": [
             "Extend arm to push them away"
           ]
-        }
+        },
+        "id": "c52f611b"
       },
       {
-        "question": "What role does hip movement play in surviving and escaping cross body ride?",
+        "question": "Cross Body Ride, bottom: what role do your hips play in escaping?",
         "answer": "Hip movement is your primary escape engine from this position. Mobile hips prevent flattening, create angles for escape, and disrupt opponent's weight distribution. Small constant hip adjustments keep your opponent reactive rather than offensive. For escapes, explosive hip movement in one direction while creating a frame in the opposite direction generates the space needed to insert guards or stand. Static hips equal certain position loss.",
         "answer_line": "Constant hip movement drives escape",
         "distractors": {
@@ -651,10 +662,11 @@
           "trap": [
             "Stay flat and wait for a mistake"
           ]
-        }
+        },
+        "id": "deb6fbda"
       },
       {
-        "question": "Your opponent has nearly flattened you and is securing hooks - what is your emergency response?",
+        "question": "Cross Body Ride, bottom, nearly flattened, hooks going in: what now?",
         "answer": "The moment you feel hooks entering, this becomes your highest priority to address before they're fully secured. Immediately bridge explosively to one side while reaching back to fight the near-side hook. Even if you can't prevent both hooks, preventing the second hook preserves escape options. If hooks are secured, immediately protect your neck and work to clear one hook at a time using your legs to trap and peel their feet. Time is critical - every second they consolidate makes escape exponentially harder.",
         "answer_line": "Bridge hard, fight the near hook",
         "distractors": {
@@ -665,10 +677,11 @@
           "trap": [
             "Turn to face them, exposing back"
           ]
-        }
+        },
+        "id": "2ec3e0d0"
       },
       {
-        "question": "How do you chain escape attempts when individual techniques are being shut down?",
+        "question": "Cross Body Ride, bottom: how do you link escapes when one is stopped?",
         "answer": "Never commit to a single escape attempt - always chain techniques based on opponent's reaction. If your granby roll is blocked, use that momentum to attempt a sit-out in the opposite direction. If they follow your hip escape, immediately stand to technical base. The goal is continuous movement that prevents the opponent from settling their weight. Create a decision tree: first attempt creates reaction, second attempt exploits that reaction, third attempt capitalizes if they over-correct.",
         "answer_line": "Chain escapes off their reaction",
         "distractors": {
@@ -679,7 +692,8 @@
           "trap": [
             "Commit fully to first escape try"
           ]
-        }
+        },
+        "id": "8702d0dd"
       },
       {
         "question": "What grip fighting priorities should you maintain while defending?",
@@ -991,7 +1005,7 @@
   },
   "flashcards_position": [
     {
-      "question": "What spatial configuration defines the Cross Body Ride versus a standard turtle-top ride?",
+      "question": "Cross Body Ride: what body angle sets it apart from a turtle-top ride?",
       "answer": "The defining feature is the top player lying perpendicular across the turtled player's back rather than facing the same direction over the spine. This cross-body orientation directs the top player's chest and shoulder weight laterally across the opponent's shoulder blades and spine instead of front-to-back. The perpendicular alignment is what generates the collapsing pressure and raises the cost of the standard granby and sit-out escapes that a parallel ride leaves more open, because the bottom player must now reorient against a sideways load. Trading the mobility of a parallel ride for this fixed perpendicular angle is the position's central bargain.",
       "answer_line": "Perpendicular, chest on blades",
       "distractors": {
@@ -1002,10 +1016,11 @@
         "trap": [
           "Sit on hips for a stable base"
         ]
-      }
+      },
+      "id": "149b08f5"
     },
     {
-      "question": "Why can't standard turtle defenses neutralize the cross body ride's perpendicular pressure?",
+      "question": "Cross Body Ride: why don't standard turtle defenses shed its pressure?",
       "answer": "In a parallel ride the bottom player can rotate their spine along its long axis to shed weight, but perpendicular pressure loads the shoulder blades laterally against that axis, where the turtle structure has no rotational give. The bottom player's frames and hip escapes are oriented to shed front-to-back force, so cross-body weight arrives on an unprotected vector. This forces the collapsing player to reorient their entire base rather than simply adjusting a frame. The mismatch between the direction of pressure and the direction of the defensive structure is what makes the ride so difficult to relieve.",
       "answer_line": "Loads blades against rotation axis",
       "distractors": {
@@ -1016,7 +1031,8 @@
         "trap": [
           "Weak angle, easy to bridge out"
         ]
-      }
+      },
+      "id": "3cc2da1a"
     },
     {
       "question": "What are the shared control points that both players are fighting over in the Cross Body Ride?",

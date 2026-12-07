@@ -255,7 +255,7 @@
     ],
     "flashcards": [
       {
-        "question": "Why is hand fighting and grip prevention critical before attempting the turtle to guard rotation?",
+        "question": "Turtle to guard: what do you do with their grips before you rotate?",
         "answer": "Hand fighting prevents opponent from establishing seat belt control or harness grips that would allow them to follow your rotation and secure back control. If opponent has strong grips, especially the seat belt, they can maintain their position as you rotate, converting your escape attempt into their back control. Stripping grips first ensures you can rotate freely without opponent maintaining dominant control. Additionally, controlling opponent's hands prevents them from establishing hooks that would make the position even more dangerous and the rotation mechanically impossible.",
         "answer_line": "Strip grips before rotating",
         "distractors": {
@@ -266,10 +266,11 @@
           "trap": [
             "Let grips stay, just rotate"
           ]
-        }
+        },
+        "id": "a0089f48"
       },
       {
-        "question": "What is the most critical hip movement that initiates a successful turtle to guard rotation?",
+        "question": "Turtle to guard: which hip movement starts the rotation?",
         "answer": "The lateral hip shift away from opponent's weight commitment is the most critical movement. This hip shift creates a gap between your body and opponent's weight, which is the prerequisite for any rotation. Without this initial space creation, your hips remain pinned and rotation is mechanically impossible. The movement should originate from driving off your legs to push your hips laterally, not from twisting your torso. The shift must be explosive and timed to when opponent's weight is committed forward or to one side, creating a momentary window where their pressure cannot follow your hip displacement.",
         "answer_line": "Lateral hip shift off weight",
         "distractors": {
@@ -280,10 +281,11 @@
           "trap": [
             "Sit hips into opponent"
           ]
-        }
+        },
+        "id": "eab620c5"
       },
       {
-        "question": "They get one hook in while you are in turtle. How do you adjust your guard recovery?",
+        "question": "Turtle, they get one hook in: how do you adjust your guard recovery?",
         "answer": "With one hook in, immediately address the hook before attempting rotation. Trap the hooking foot by clamping your hand on their ankle or heel, then extract your hip away from the hook side by shifting laterally. Once the hook is controlled, you have two primary options: sit through to the hook side to trap their leg in half guard, using their own hook against them, or rotate to the opposite side where the hook provides less control. The sit-through option is often higher percentage because you convert their offensive hook into your half guard entanglement. Never attempt a full rotation with an unaddressed hook as opponent will follow your movement directly into back control.",
         "answer_line": "Trap the hook, then react",
         "distractors": {
@@ -294,10 +296,11 @@
           "trap": [
             "Ignore hook, explosive rotate"
           ]
-        }
+        },
+        "id": "28d6b84f"
       },
       {
-        "question": "Which seat belt hand do you strip first from turtle, and in what direction do you break it?",
+        "question": "Turtle, seatbelt on: which hand do you strip first and which way?",
         "answer": "Strip the choking hand first, which is the arm that passes over your shoulder toward your neck. This is the higher-priority threat because it enables rear naked choke attacks. To break this grip, use both hands in a two-on-one configuration, peeling their wrist away from your chest by pushing their hand toward their thumb line, which is the weakest axis of any grip. Push diagonally downward and away from your neck rather than straight out. Once the choking hand is stripped, the under-arm harness hand loses most of its offensive threat and becomes easier to manage, creating the window for your rotation.",
         "answer_line": "Strip choking hand toward thumb",
         "distractors": {
@@ -308,10 +311,11 @@
           "trap": [
             "Push hand toward their palm"
           ]
-        }
+        },
+        "id": "a1ed7c5d"
       },
       {
-        "question": "What conditions must exist before you commit to the explosive rotation from turtle to guard?",
+        "question": "Turtle to guard: what must be true before you commit to the rotation?",
         "answer": "Four conditions should be present before committing to rotation. First, opponent's grips must be minimal or stripped, particularly no seat belt control established. Second, opponent's hooks must be addressed, meaning no hooks in or at most one hook that you have trapped at the ankle. Third, you must have created lateral space through a hip shift, giving your body room to rotate without being pinned by opponent's weight. Fourth, opponent's weight must be committed in a readable direction, either forward, to one side, or high on your back, which creates the timing window. Attempting rotation without these prerequisites results in failed escapes that waste energy and often give opponent better control than they had before.",
         "answer_line": "Grips clear, hooks safe, space made",
         "distractors": {
@@ -322,10 +326,11 @@
           "trap": [
             "Rotate as soon as hooks are in"
           ]
-        }
+        },
+        "id": "e96de770"
       },
       {
-        "question": "Your rotation to guard works but they drive a cross-face as you land. Immediate response?",
+        "question": "Turtle to guard, they drive a cross-face as you land: what do you do?",
         "answer": "Frame immediately with your forearm across their neck and jawline to stop the cross-face from flattening you. Simultaneously, use your opposite hand to grip their sleeve or wrist on the cross-facing arm to prevent them from driving through. Your legs must be active, locking closed guard immediately if possible to pull them off-base. If closed guard is not available, establish a knee shield with your near-side knee against their chest or hip to create distance. The cross-face only works if they can drive your head sideways, so your frame must address the head pressure first. Once stabilized, threaten a sweep or submission to stop their forward momentum rather than playing purely defensive.",
         "answer_line": "Frame face, grip arm, active legs",
         "distractors": {
@@ -336,10 +341,11 @@
           "trap": [
             "Let head turn, escape hips"
           ]
-        }
+        },
+        "id": "ff05736b"
       },
       {
-        "question": "Which direction do you drive your outside leg in the turtle-to-guard rotation, and why?",
+        "question": "Turtle to guard: which way do you drive your outside leg?",
         "answer": "Drive off the outside leg in a diagonal direction, pushing backward and toward the opposite hip. This creates angular momentum that rotates your entire body as a unit rather than just twisting your torso. The outside leg acts as a pivot lever, and the diagonal push generates rotational force through your pelvis and core that turns you to face the opponent. Pushing straight back only creates linear motion without rotation, while pushing purely laterally does not generate enough turning force. The diagonal vector maximizes both the rotational component and the space creation, allowing your inside knee to thread between you and opponent as your hips turn underneath your body.",
         "answer_line": "Diagonal drive, outside leg back",
         "distractors": {
@@ -350,10 +356,11 @@
           "trap": [
             "Drive forward into opponent"
           ]
-        }
+        },
+        "id": "1fbf73fb"
       },
       {
-        "question": "Your turtle rotation fails and they sprawl to flatten you: what technique chain recovers guard?",
+        "question": "Turtle, rotation fails, they sprawl: what sequence recovers guard?",
         "answer": "After a failed rotation against a sprawl, chain into a hip escape sequence by shrimping your hips away from the pressure side to create an angle. From this angled position, establish an elbow-knee frame on the flattened side to prevent them from re-centering their weight. If the frame creates enough space, attempt a second rotation from the new angle. If still pinned, transition to a granby roll by rolling over the shoulder opposite to their pressure, using their forward commitment against them. If the granby is also blocked, switch to a technical standup by posting your near-side hand on the mat, stepping your far-side foot forward, and driving up explosively. The key principle is never resting after a failed attempt but immediately chaining into the next option.",
         "answer_line": "Shrimp, frame, granby, stand",
         "distractors": {
@@ -364,10 +371,11 @@
           "trap": [
             "Stop moving, rest and reset"
           ]
-        }
+        },
+        "id": "4328133d"
       },
       {
-        "question": "Rotating out of turtle, how do you choose closed, half, or butterfly guard?",
+        "question": "Turtle to guard: what decides closed, half, or butterfly guard?",
         "answer": "The decision depends on opponent's positioning and distance during your rotation. If opponent is close and squared up with their hips between your legs as you complete rotation, Closed Guard is ideal because you can immediately lock your ankles behind their back. If one of opponent's legs is trapped or blocked during rotation, or they are offset to one side, Half Guard becomes the natural position since your inside leg is already between you. If opponent is more upright with space between your hips and theirs, Butterfly Guard with hooks inside their thighs provides better distance management and immediate sweep threats. Consider your personal strengths as well: if your Half Guard game is strongest, thread your leg intentionally during rotation.",
         "answer_line": "Match guard to opponent's angle",
         "distractors": {
@@ -378,10 +386,11 @@
           "trap": [
             "Force half guard even when open"
           ]
-        }
+        },
+        "id": "13afe48a"
       },
       {
-        "question": "They shift weight to your left to take your back: which way and when do you rotate out of turtle?",
+        "question": "Turtle, they shift weight to your left: which way do you rotate?",
         "answer": "When opponent shifts weight to your left side, their right side becomes light and unsupported, creating an immediate timing window to rotate toward their right. The moment you feel their weight commit laterally is the optimal window because they cannot redirect their mass quickly enough to follow your rotation in the opposite direction. Execute the hip shift to your right simultaneously with their left-side weight commitment, then drive off your left leg to rotate toward the light side. This window lasts only a fraction of a second before they can readjust, so the rotation must be pre-loaded and explosive. Their lateral weight shift also means their hooks and grips are strongest on the committed side and weakest on the escape side.",
         "answer_line": "Rotate toward the light side",
         "distractors": {
@@ -392,7 +401,8 @@
           "trap": [
             "Push into the heavy side"
           ]
-        }
+        },
+        "id": "94046774"
       }
     ],
     "safety_considerations": "The turtle to guard transition is generally safe when executed with proper technique, but several considerations apply. Avoid jerky or uncontrolled rotation that could strain the neck or spine, particularly when opponent is riding heavy weight on your back. Maintain a tucked chin throughout to protect the neck from cranks or chokes during the rotation phase. If opponent has secured strong back control with both hooks during the attempt, immediately prioritize defending against chokes rather than forcing the rotation further. When drilling, partners should release pressure if bottom person's neck is compressed or movement is blocked in an unsafe position. Beginners should focus on technical precision at slow speed before adding explosive power to prevent injury from falls or awkward landings during the rotation. Training partners must communicate about resistance levels and gradually increase intensity as technical proficiency develops.",

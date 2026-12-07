@@ -68,7 +68,7 @@ description: "How to execute Ankle Lock Finish in BJJ. Attacking perspective wit
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the primary goal of the Ankle Lock Finish from Ushiro Ashi-Garami?",
+      "name": "Ankle Lock Finish from Ushiro Ashi-Garami: what is the main goal?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The primary goal is to capitalize on the opponent's compromised defensive position during their inversion escape attempt by securing an ankle lock submission. The reversed hip orientation creates unique finishing opportunities where the opponent's attention is divided between escaping and defending, making it an optimal moment to apply breaking pressure."
@@ -76,7 +76,7 @@ description: "How to execute Ankle Lock Finish in BJJ. Attacking perspective wit
     },
     {
       "@type": "Question",
-      "name": "What position do you start the Ankle Lock Finish from and what conditions must exist?",
+      "name": "Ankle Lock Finish: what setup must you have before you start it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The Ankle Lock Finish starts from Ushiro Ashi-Garami top position with a figure-four leg configuration and the opponent's heel accessible. This position occurs when you've maintained leg entanglement after your opponent inverted to escape a standard ashi-garami. Your outside leg must cross over their trapped knee to complete the figure-four, and their heel must be exposed enough to establish your finishing grip."
@@ -92,7 +92,7 @@ description: "How to execute Ankle Lock Finish in BJJ. Attacking perspective wit
     },
     {
       "@type": "Question",
-      "name": "Your opponent defends by strongly flexing their foot and pointing their toes - how do you adapt?",
+      "name": "Ankle Lock Finish, they flex the foot, toes pointed: how do you adapt?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When the opponent employs boot defense, switch to an Estima Lock grip where your hands clasp on top of their foot rather than the heel. Alternatively, if rules permit, transition to a heel hook attack since their flexed foot creates heel exposure from a different angle. The key is recognizing that continued pressure on the same configuration will be ineffective."

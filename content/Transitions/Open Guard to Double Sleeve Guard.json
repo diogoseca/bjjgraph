@@ -263,7 +263,7 @@
         }
       },
       {
-        "question": "What grip depth and configuration provides optimal sleeve control with minimal fatigue?",
+        "question": "Double Sleeve Guard: how do you grip the sleeve to save energy?",
         "answer": "Grip deep at the cuff with four fingers inside the sleeve opening and thumb on the outside, forming a pistol grip. This configuration places your grip at the narrowest point of the sleeve where the opponent has minimal leverage for grip breaking. Keeping your elbows tight to your ribs creates a structural frame where your skeleton supports the grip rather than relying solely on forearm muscles, significantly reducing fatigue over extended exchanges.",
         "answer_line": "Deep cuff, thumb out, elbows tight",
         "distractors": {
@@ -274,10 +274,11 @@
           "trap": [
             "Grip loosely with straight arms"
           ]
-        }
+        },
+        "id": "ff056161"
       },
       {
-        "question": "They post a free hand after you get one sleeve: how do you take the second grip?",
+        "question": "Double Sleeve Guard, they post a free hand: how do you get grip two?",
         "answer": "A posted hand is a committed hand. Push their same-side hip with your foot to further load weight onto the posting hand, then use your first sleeve grip to pull their controlled arm across your centerline. This diagonal force rotates their torso and makes it impossible to maintain the post. As they lift their posting hand to recover balance, immediately shoot your free hand to their cuff before they can retract the arm.",
         "answer_line": "Load post, pull arm across, grab",
         "distractors": {
@@ -288,10 +289,11 @@
           "trap": [
             "Release grip to attack post arm"
           ]
-        }
+        },
+        "id": "ab6ff4ed"
       },
       {
-        "question": "What is the most critical hip movement during the transition to double sleeve guard?",
+        "question": "Double Sleeve Guard entry: which hip movement matters most?",
         "answer": "The slight hip elevation and lateral angle during grip acquisition is the most critical hip movement. Your hips should never be flat on the mat during the transition. Elevating your hips slightly allows you to angle toward the side of your initial grip target, shortening the distance your hand must travel. After securing both grips, angling your hips loads sweep potential to one side and creates the asymmetric guard structure needed for effective push-pull offense.",
         "answer_line": "Elevate hips, angle to target",
         "distractors": {
@@ -302,10 +304,11 @@
           "trap": [
             "Flatten hips to add pressure"
           ]
-        }
+        },
+        "id": "256db8cd"
       },
       {
-        "question": "They rotate to strip your first sleeve grip before you get the second: what do you do?",
+        "question": "Double Sleeve Guard, they rotate to strip your first sleeve: what now?",
         "answer": "If the grip strip is in progress but not complete, curl your wrist inward and pull your elbow tighter to your rib while extending your same-side leg to push them away, which reduces the effectiveness of their rotation. If the grip breaks entirely, immediately re-grip the same sleeve or transition your free hand to a collar grip to maintain at least one control point. Never fight for a losing grip with extended arms, as this compromises your guard structure.",
         "answer_line": "Curl wrist, tuck elbow, push leg",
         "distractors": {
@@ -316,10 +319,11 @@
           "trap": [
             "Fight grip with extended arm"
           ]
-        }
+        },
+        "id": "3d7b1f55"
       },
       {
-        "question": "Against what type of passer should you avoid attempting the double sleeve transition?",
+        "question": "Double Sleeve Guard entry: which passers should you avoid it against?",
         "answer": "Avoid this transition against pressure passers who have already established strong pants grips at your knees or ankles. Their leg control creates a grip-fighting disadvantage where you are reaching for sleeves while they control your lower body. Similarly, opponents who keep their elbows pinched tight to their body and maintain a very low posture present poor targets for sleeve gripping. Against these opponents, butterfly guard, half guard, or closed guard entries are more appropriate.",
         "answer_line": "Pressure passers with leg grips",
         "distractors": {
@@ -330,10 +334,11 @@
           "trap": [
             "Any opponent bigger than you"
           ]
-        }
+        },
+        "id": "d79e79cf"
       },
       {
-        "question": "How does one sleeve grip plus opposite-hip foot pressure open up the second grip?",
+        "question": "Double Sleeve: how do a sleeve and an opposite-hip push open grip two?",
         "answer": "Pulling one sleeve toward your hip while pushing the opposite hip with your foot creates a rotational force through the opponent's torso. This rotation brings their free arm forward involuntarily as they attempt to maintain balance. The diagonal force also compromises their base in a way that straight push-pull cannot, because it attacks their equilibrium along an axis they cannot easily resist with standard posture adjustments. This makes the second grip acquisition a consequence of the first rather than an independent action.",
         "answer_line": "Rotation drags free arm forward",
         "distractors": {
@@ -344,10 +349,11 @@
           "trap": [
             "Push same-side hip, not opposite"
           ]
-        }
+        },
+        "id": "0564a203"
       },
       {
-        "question": "Your double sleeve sweep is blocked and they regain posture: what do you chain into?",
+        "question": "Blocked Double Sleeve Sweep, they posture up: what do you chain into?",
         "answer": "Maintain your sleeve grips and immediately transition your foot placement. If a scissor sweep was blocked, redirect to a pendulum sweep in the opposite direction using the opponent's recovery momentum. If they posture strongly with both arms pulled back, their backward weight distribution creates an opportunity for a sit-up guard transition or technical stand-up. Alternatively, convert one sleeve grip to a lasso or spider configuration to enter a different guard system that exploits the angle their recovery created.",
         "answer_line": "Chain to pendulum or lasso entry",
         "distractors": {
@@ -358,7 +364,8 @@
           "trap": [
             "Let go and stand up to reset"
           ]
-        }
+        },
+        "id": "33bbd21e"
       }
     ],
     "safety_considerations": "This transition involves sustained grip fighting which can cause finger and forearm injuries over time. Use proper pistol grip technique to distribute load across all fingers rather than relying on fingertip grips. Release grips immediately if you feel sharp pain in finger joints or tendons. Avoid forcing grip acquisition against explosive resistance that could hyperextend your fingers. Tape fingers prophylactically if you train this position frequently. Communicate with training partners about grip intensity during drilling to prevent accidental joint injuries.",

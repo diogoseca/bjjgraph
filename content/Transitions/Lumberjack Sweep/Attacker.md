@@ -68,7 +68,7 @@ description: "How to execute Lumberjack Sweep in BJJ. Attacking perspective with
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the most critical positional requirement before attempting the lumberjack sweep?",
+      "name": "Lumberjack Sweep: what must you have before you attempt it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Establishing a deep underhook that reaches the opponent's far shoulder blade while creating a 45-degree angle with your body. Without this positional foundation, the sweep lacks the necessary leverage to elevate the opponent, and they can easily defend by establishing crossface control or posting their arms."
@@ -76,7 +76,7 @@ description: "How to execute Lumberjack Sweep in BJJ. Attacking perspective with
     },
     {
       "@type": "Question",
-      "name": "Why is creating an angle by hipping out essential to the lumberjack sweep's effectiveness?",
+      "name": "Lumberjack Sweep: why must you hip out to create an angle first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The angle positions your hips beneath the opponent's center of gravity, creating the leverage necessary to elevate and rotate them. Without this angle, you're trying to lift them directly upward against gravity, which requires significantly more strength and is easily defended. The 45-degree angle also prevents them from driving their shoulder into your face for crossface control."
@@ -84,7 +84,7 @@ description: "How to execute Lumberjack Sweep in BJJ. Attacking perspective with
     },
     {
       "@type": "Question",
-      "name": "How do you respond if they get a strong crossface during your lumberjack sweep attempt?",
+      "name": "Lumberjack Sweep, they get a strong crossface: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately abandon the sweep attempt and transition to deep half guard or electric chair position. Use your underhook to swim deeper rather than fighting the crossface directly, as the crossface negates the sweeping leverage. Once in deep half, you can reset and attack with different techniques that work against the crossface pressure."
@@ -100,7 +100,7 @@ description: "How to execute Lumberjack Sweep in BJJ. Attacking perspective with
     },
     {
       "@type": "Question",
-      "name": "Which half guard attacks should the lumberjack sweep chain with in a complete system?",
+      "name": "Lumberjack Sweep: which half guard attacks does it chain with?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The lumberjack sweep functions as a primary sweeping option from half guard bottom that works particularly well against forward pressure. It chains naturally with deep half guard entries (when opponent defends with crossface), kimura attacks (when opponent posts their arm), electric chair submissions (when opponent sprawls back), and old school sweeps (when opponent shifts weight to defend lumberjack). Advanced players use the threat of the lumberjack sweep to create openings for these other techniques, developing a complete system where all options feed into each other based on opponent's defensive reactions."
@@ -108,7 +108,7 @@ description: "How to execute Lumberjack Sweep in BJJ. Attacking perspective with
     },
     {
       "@type": "Question",
-      "name": "What timing cues indicate the optimal moment to initiate the lumberjack sweep?",
+      "name": "Lumberjack Sweep: when is the best moment to start it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The sweep should be executed when the opponent commits their weight forward toward the pass, when they're actively trying to establish crossface and their weight shifts, or immediately after you establish the underhook before they can counter it. You want to catch them in motion rather than when they're statically based. Additionally, if they lift their trapped leg to extract it, this creates a moment of reduced base that's ideal for sweep initiation."

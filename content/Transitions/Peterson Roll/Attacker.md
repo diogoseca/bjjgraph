@@ -92,7 +92,7 @@ description: "How to execute Peterson Roll in BJJ. Attacking perspective with se
     },
     {
       "@type": "Question",
-      "name": "Your opponent posts their free hand as you initiate the Peterson Roll - what should you do?",
+      "name": "Peterson Roll, they post their free hand: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "If opponent successfully posts to stop your roll, immediately chain to an alternative escape. Switch to a granby roll in the opposite direction using their posting commitment against them, or if they've lifted their weight to post, explode into a technical standup. Never continue fighting for a Peterson Roll that has been defended - flow to the next option in your escape chain."
@@ -108,7 +108,7 @@ description: "How to execute Peterson Roll in BJJ. Attacking perspective with se
     },
     {
       "@type": "Question",
-      "name": "How does the Peterson Roll differ from the Granby Roll in purpose and execution?",
+      "name": "Peterson Roll: what sets it apart from the Granby Roll?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The Granby Roll aims for guard recovery by rolling away from the opponent and creating separation, typically landing in closed or open guard. The Peterson Roll is an offensive reversal that brings you to top position by rolling with the opponent trapped. The Peterson requires capturing opponent's arm and uses their forward pressure, while the Granby uses explosive shoulder roll mechanics to create distance. Peterson scores points; Granby escapes to neutral."

@@ -74,7 +74,7 @@ description: "Finish the Wrist Lock (mão de vaca) from closed guard: trap the p
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "In which direction do you bend the wrist to finish the standard wrist lock (mão de vaca)?",
+      "name": "Standard wrist lock: which way do you bend the wrist to finish?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "You bend it in flexion — folding the opponent's palm and fingers down toward the inside of their own forearm until the carpal joint reaches end range. The standard mão de vaca is a flexion lock, not an extension lock."
@@ -82,7 +82,7 @@ description: "Finish the Wrist Lock (mão de vaca) from closed guard: trap the p
     },
     {
       "@type": "Question",
-      "name": "Why is a posturing opponent who plants a stiff hand on your chest vulnerable to the wrist lock?",
+      "name": "Wrist Lock: why is a stiff hand posted on your chest vulnerable?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "A straight, posting arm pre-loads the wrist: the harder they push, the straighter the joint becomes and the shorter the path to flexion. You pin that planted palm flat and fold it toward their forearm with minimal motion."
@@ -98,7 +98,7 @@ description: "Finish the Wrist Lock (mão de vaca) from closed guard: trap the p
     },
     {
       "@type": "Question",
-      "name": "Why should you pin the opponent's palm to a solid base before applying the lock?",
+      "name": "Wrist Lock: why do you pin the palm to a solid base before the fold?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Pinning the palm flat against your sternum, hip, or the mat stops the hand from retracting and gives you a stable platform to fold against, so your body weight rather than finger strength loads the wrist."
@@ -106,7 +106,7 @@ description: "Finish the Wrist Lock (mão de vaca) from closed guard: trap the p
     },
     {
       "@type": "Question",
-      "name": "How do you generate finishing pressure on the wrist without out-muscling a strong opponent?",
+      "name": "Wrist Lock: how do you get finishing pressure without strength?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Drive the fold with your chest, hips, or a small torso rotation against a pinned palm, using whole-body mechanics. The motion stays small; the wrist has very little range, so precision and a stable base matter more than raw strength."

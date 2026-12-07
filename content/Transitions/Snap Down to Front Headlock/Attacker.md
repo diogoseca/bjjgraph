@@ -74,7 +74,7 @@ description: "How to execute Snap Down to Front Headlock in BJJ. Attacking persp
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which two grips must you have before snapping down to a front headlock?",
+      "name": "Snap Down to Front Headlock: which two grips do you need first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The two critical grips are: (1) Primary head/neck control with hand positioned behind opponent's skull or neck with firm pressure, and (2) Secondary control point on opponent's tricep, lat, or overhook on near arm. This two-point control system prevents opponent from posting or creating defensive frames while providing the leverage to direct their descent and maintain control throughout the transition."
@@ -82,7 +82,7 @@ description: "How to execute Snap Down to Front Headlock in BJJ. Attacking persp
     },
     {
       "@type": "Question",
-      "name": "In the snap down, why drive your hips forward instead of just pulling with your arms?",
+      "name": "Snap Down: how do you generate the power instead of just arm pulling?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Hip drive is essential because arm strength alone generates insufficient force to overcome an opponent's structural base and postural resistance. By driving hips forward while pulling downward, you engage larger muscle groups including lats, core, and hips, creating significantly more power. Forward hip drive also positions your body weight over the opponent as they descend, establishing the dominant angle necessary for front headlock control and preventing posture recovery."
@@ -90,7 +90,7 @@ description: "How to execute Snap Down to Front Headlock in BJJ. Attacking persp
     },
     {
       "@type": "Question",
-      "name": "Your opponent sprawls and drives forward as you start the snap down: what do you do?",
+      "name": "Snap Down, they sprawl and drive forward: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When opponent sprawls and drives forward, redirect to alternative techniques rather than forcing the snap. Use their forward drive to change levels and attack their legs with single or double leg takedowns since they have committed their weight forward. Alternatively, execute an arm drag to access their back, or redirect to guillotine if their head is exposed during the sprawl. The key is recognizing the failed snap early and immediately transitioning rather than continuing against their momentum."
@@ -106,7 +106,7 @@ description: "How to execute Snap Down to Front Headlock in BJJ. Attacking persp
     },
     {
       "@type": "Question",
-      "name": "Which submissions open up immediately once you establish front headlock control?",
+      "name": "Front Headlock: which submissions open up right after the snap down?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Front headlock control immediately opens the guillotine, anaconda, and darce chokes, plus various neck cranks, depending on the opponent's reactions. The guillotine uses your existing head control to secure the choking grip, the anaconda transitions your grip to trap their arm against their neck, and the darce threads under the far arm with the opposite-side grip configuration. The specific submission selected depends on the opponent's defensive reactions, their body positioning, and which grips were established during the snap down."
@@ -114,7 +114,7 @@ description: "How to execute Snap Down to Front Headlock in BJJ. Attacking persp
     },
     {
       "@type": "Question",
-      "name": "Your opponent posts their hand to the mat after the snap - how do you adjust your attack?",
+      "name": "Snap Down, they post a hand on the mat: how do you adjust?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When opponent posts to the mat, their posted arm becomes vulnerable. Attack the posted arm with a kimura grip by controlling their wrist and threading behind the elbow. Alternatively, circle toward the posted side while maintaining head control to collapse the structural frame by driving your shoulder into their tricep. You can also use the post as a cue to transition to anaconda or darce choke, as the posted arm creates the arm-in configuration these submissions require."

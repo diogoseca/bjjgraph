@@ -498,7 +498,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the earliest cue that a deep half entry is starting from flattened half guard?",
+        "question": "Flattened Half Guard top: what is the earliest cue of deep half?",
         "answer": "The earliest cue is the bottom player's near hip beginning to rotate toward your legs instead of staying flat against the mat. This hip rotation is the prerequisite for the entire entry movement. Without it, they cannot thread their arm or slide underneath your hips. Detecting this rotation before the arm thread begins gives you maximum time to counter with crossface pressure and hip sprawl.",
         "answer_line": "Near hip rotating toward legs",
         "distractors": {
@@ -509,10 +509,11 @@
           "trap": [
             "Wait for the underhook to see it"
           ]
-        }
+        },
+        "id": "d22adaa9"
       },
       {
-        "question": "Why does dropping your hip weight beat the deep half entry early but help it if timed late?",
+        "question": "Deep Half Entry, top: when is dropping your hip weight best timed?",
         "answer": "When timed early before the underhook is established, dropping hip weight removes the space underneath your hips that the bottom player needs to thread through, collapsing their entry path. When timed late after the underhook and shoulder wedge are in place, your descending weight loads directly onto their leverage system, effectively assisting their sweep mechanics. The shoulder wedge converts your downward pressure into horizontal sweep force.",
         "answer_line": "Drop weight early, not late",
         "distractors": {
@@ -523,10 +524,11 @@
           "trap": [
             "Drop weight after underhook lands"
           ]
-        }
+        },
+        "id": "006dcc94"
       },
       {
-        "question": "They have threaded the arm halfway but no shoulder wedge yet — what is your best response?",
+        "question": "Deep Half Entry, arm half threaded, no wedge yet: what do you do?",
         "answer": "Immediately whizzer the threading arm with your near arm to prevent it from reaching deeper around your far leg. Simultaneously drive your crossface pressure forward and sprawl your hips back to re-flatten the bottom player. The partial thread gives you a window. Once the shoulder clears your hip and the wedge is established, the position dramatically favors the bottom player. Address the arm control now while recovery is still possible.",
         "answer_line": "Whizzer the arm, crossface, sprawl",
         "distractors": {
@@ -537,10 +539,11 @@
           "trap": [
             "Let the shoulder clear then act"
           ]
-        }
+        },
+        "id": "517b9ef0"
       },
       {
-        "question": "How does maintaining crossface pressure specifically prevent the deep half entry?",
+        "question": "Deep Half Entry: how does crossface pressure stop the entry?",
         "answer": "Crossface pressure limits the bottom player's ability to rotate their hips, which is the essential first movement of the entry sequence. By driving their head away from the direction they need to turn, the crossface creates structural opposition to the hip rotation. Without the hip turn, the bottom player cannot achieve the angle needed to slide their body underneath your base, effectively shutting down the entry at its foundation.",
         "answer_line": "Blocks the hip rotation start",
         "distractors": {
@@ -551,10 +554,11 @@
           "trap": [
             "Ease crossface to save energy"
           ]
-        }
+        },
+        "id": "4b762822"
       },
       {
-        "question": "When should you backstep instead of re-flattening a bottom player entering deep half?",
+        "question": "Deep Half Entry: when do you backstep instead of re-flattening?",
         "answer": "The backstep is appropriate when the bottom player has committed significantly to the entry. Their frames are abandoned and their half guard hook is loosened. At this point, their commitment creates a vulnerability window where your leg can be extracted. Attempting the backstep too early before they commit gives them space without the positional compromise, and they may use the created space for frame recovery instead.",
         "answer_line": "When frames and hook are gone",
         "distractors": {
@@ -565,7 +569,8 @@
           "trap": [
             "Immediately at the first hint"
           ]
-        }
+        },
+        "id": "031dccf4"
       }
     ],
     "training_progressions": [

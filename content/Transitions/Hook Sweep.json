@@ -472,7 +472,7 @@
     ],
     "flashcards": [
       {
-        "question": "What are the three mechanical elements of the hook sweep that you must disrupt as a defender?",
+        "question": "Hook Sweep defense: which three elements of the sweep do you disrupt?",
         "answer": "The three elements are the 45-degree angle that removes your base on the sweeping side, the deep hook under your thigh that generates lifting force, and the upper body grips that pull you forward and laterally to break your balance. Neutralizing any one of these three elements prevents the attacker from coordinating the sweep effectively. The most efficient defense targets whichever element is weakest in the current moment, whether that means re-squaring your hips to deny the angle, keeping hooks shallow through hip positioning, or stripping grips to prevent the pull.",
         "answer_line": "Angle, hook depth, and grips",
         "distractors": {
@@ -483,10 +483,11 @@
           "trap": [
             "Post your hand immediately"
           ]
-        }
+        },
+        "id": "280fe29c"
       },
       {
-        "question": "Why deal with butterfly hooks using hip positioning instead of your hands?",
+        "question": "Butterfly Guard, defending: what do you do with hips against hooks?",
         "answer": "Addressing hooks through hip positioning preserves your posture and keeps your hands available for posting and grip fighting, whereas reaching down to grab feet breaks your posture, removes your defensive posting ability, and rarely succeeds against properly flexed hooks that grip the inner thigh securely. By pushing your knees together you compress the space available for hooks, and by sprawling your hips back you move beyond the effective range of the hooks entirely. Both approaches solve the hook problem without compromising your defensive structure or creating submission vulnerabilities.",
         "answer_line": "Squeeze knees, sprawl hips",
         "distractors": {
@@ -497,10 +498,11 @@
           "trap": [
             "Reach down and rip the hook"
           ]
-        }
+        },
+        "id": "48d35941"
       },
       {
-        "question": "At what point in the hook sweep does defending become much less effective?",
+        "question": "Hook Sweep defense: when is defending most effective?",
         "answer": "Defensive intervention becomes dramatically less effective once the attacker has achieved all three setup elements simultaneously: the 45-degree angle, deep hook placement, and strong upper body grips with forward pull. Once the coordinated lift-and-pull begins from this fully loaded position, the defender's realistic options narrow to posting, which itself carries submission risk. The critical window for effective defense is during the setup phase when the attacker is establishing angle, deepening hooks, and fighting for grips. Intervening during any of these setup actions is far more energy-efficient and has a much higher success rate than attempting to resist a fully committed sweep.",
         "answer_line": "Defend early, during setup",
         "distractors": {
@@ -511,10 +513,11 @@
           "trap": [
             "Post hand after lift starts"
           ]
-        }
+        },
+        "id": "a8a48e43"
       },
       {
-        "question": "How can you turn a successful hook sweep defense into a guard passing opportunity?",
+        "question": "Hook Sweep, you stopped it: which side do you pass toward?",
         "answer": "When the attacker commits to the hook sweep, they create structural vulnerabilities in their guard. Their lateral hip shift to create the sweeping angle opens a passing lane on the opposite side where their guard retention is weakest. After posting to stop the sweep, you can immediately redirect your passing pressure to the side the opponent angled away from, exploiting their compromised guard structure. Additionally, if you sprawl to neutralize hooks, the distance created can be used to initiate standing passes or toreando passes before the opponent can re-establish their butterfly guard structure. The key is transitioning from defense to offense without a pause.",
         "answer_line": "Pass toward their angled-away side",
         "distractors": {
@@ -525,7 +528,8 @@
           "trap": [
             "Dive for a leg lock instead"
           ]
-        }
+        },
+        "id": "d1660cae"
       }
     ],
     "training_progressions": [

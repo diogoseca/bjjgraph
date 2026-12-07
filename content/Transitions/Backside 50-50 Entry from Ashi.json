@@ -465,7 +465,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the earliest recognition cue that the Backside 50-50 Entry is being attempted?",
+        "question": "Backside 50-50 Entry: what is the earliest cue they are starting it?",
         "answer": "The earliest cue is the lightening or removal of the attacker's inside leg pressure from across your hip. This is the first mechanical action of the entry because the inside leg must be withdrawn to begin the rotation. You will feel the pressure on your hip suddenly decrease or disappear entirely. This is your signal to immediately begin defensive action, as the transition has been initiated and the attacker's control is at its weakest point.",
         "answer_line": "Inside leg pressure leaves your hip",
         "distractors": {
@@ -476,10 +476,11 @@
           "trap": [
             "Outside grip tightens — sit still"
           ]
-        }
+        },
+        "id": "4422bbd4"
       },
       {
-        "question": "Why is extracting your leg during the Backside 50-50 entry easier than after it completes?",
+        "question": "Backside 50-50 entry: how does their control change as you extract?",
         "answer": "During the entry, the attacker's control is reduced from three points (inside leg, outside leg hook, heel grip) to two points (outside leg hook, heel grip) because they must remove their inside leg to begin rotation. This creates the narrowest but most effective defensive window. After the transition completes, the attacker has re-established three points of control in the mirrored 50-50 configuration plus knee-line and hip control, making extraction significantly more difficult.",
         "answer_line": "Control drops to two points",
         "distractors": {
@@ -490,10 +491,11 @@
           "trap": [
             "Stall until 50-50 completes"
           ]
-        }
+        },
+        "id": "6140efce"
       },
       {
-        "question": "As the Backside 50-50 entry starts, do you keep defending the heel or switch to anti-rotation?",
+        "question": "Inside Ashi, they enter Backside 50-50: what do you defend first?",
         "answer": "Switch immediately to anti-rotation defense. Your heel defense was solving the right problem from inside ashi, but the attacker is now bypassing it entirely by changing positions. Maintaining heel defense while they rotate behind you means you will have a well-defended heel from a much worse position. Redirect your defensive energy to turning to face them, blocking their rotation path, or extracting your leg. The positional threat of Backside 50-50 outweighs the submission threat from inside ashi.",
         "answer_line": "Switch to anti-rotation immediately",
         "distractors": {
@@ -504,7 +506,8 @@
           "trap": [
             "Release frames to protect the heel"
           ]
-        }
+        },
+        "id": "507a323c"
       },
       {
         "question": "How do you defend against the rolling inversion variant of the entry?",

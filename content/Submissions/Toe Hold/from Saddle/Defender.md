@@ -50,7 +50,7 @@ description: "Defend against the toe hold from saddle position with early recogn
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do you recognize that your opponent is transitioning from heel hook to toe hold from saddle?",
+      "name": "Saddle, defending: how do you spot a heel hook turn into a toe hold?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Watch for the grip change: the opponent releases their standard heel hook grip and reaches over the top of your foot instead of cupping under the heel. You will feel wrapping pressure around the ball of your foot and toes rather than cupping pressure on the heel. The opponent may also shift their upper body angle slightly to accommodate the different grip configuration required for the figure-four lock."
@@ -66,7 +66,7 @@ description: "Defend against the toe hold from saddle position with early recogn
     },
     {
       "@type": "Question",
-      "name": "What defensive actions are available before the toe hold figure-four grip is fully locked?",
+      "name": "Saddle toe hold defense: what do you do before the figure-four locks?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Before the figure-four locks, you can strip the initial hand grip using two-on-one fighting, straighten your leg to remove the rotational angle, frame on the opponent's hips to create extraction space, or rotate your foot to make the grip difficult to establish. The window is small since the opponent only needs a few seconds to lock the figure-four, so early recognition and immediate action are critical for successful defense."
@@ -74,7 +74,7 @@ description: "Defend against the toe hold from saddle position with early recogn
     },
     {
       "@type": "Question",
-      "name": "Why is it dangerous to pull your leg away when the toe hold rotation has already started?",
+      "name": "Toe hold, rotation started: what makes pulling your leg away risky?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Pulling the leg away adds your own muscular force to the rotational stress the opponent is already applying to the ankle joint. This amplifies the torque on the ligaments and can cause the ankle to fail catastrophically before either you or your opponent can react. Instead, move your body toward the opponent to reduce the effective lever arm and decrease the rotational stress on the joint."
@@ -82,7 +82,7 @@ description: "Defend against the toe hold from saddle position with early recogn
     },
     {
       "@type": "Question",
-      "name": "What is the submission dilemma the defender faces when the attacker has saddle control?",
+      "name": "Saddle, defending: what submission dilemma do you face?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The defender must choose between hiding the heel to prevent heel hooks, which exposes the ball of the foot to toe holds, and protecting the foot, which re-exposes the heel to heel hook attacks. This forced choice between two submission threats is what makes the saddle position so dangerous. The only real solution is to escape the underlying leg entanglement rather than trying to defend individual submissions indefinitely."

@@ -843,7 +843,7 @@
     ],
     "flashcards": [
       {
-        "question": "Your opponent postures up hard against your collar grip — what adjustment do you make?",
+        "question": "Collar Sleeve Guard, they posture against your collar grip: what now?",
         "answer": "Pull the collar at a 45-degree angle toward one of your shoulders rather than straight back toward your chest. This angular pull creates rotational force that is much harder to resist than a linear pull. Simultaneously elevate your hips and pump your legs to add lower body force to the pull. If they continue posturing, transition to a sweep that capitalizes on their backward weight shift, such as a flower sweep or sitting guard sweep, rather than fighting a losing strength battle.",
         "answer_line": "Angle pull 45°, pump hips",
         "distractors": {
@@ -854,10 +854,11 @@
           "trap": [
             "Match strength with strength"
           ]
-        }
+        },
+        "id": "1f439f8f"
       },
       {
-        "question": "What are the essential grips for maintaining effective collar sleeve guard?",
+        "question": "Collar Sleeve Guard: which grips do you keep on collar and sleeve?",
         "answer": "The cross-collar grip should have four fingers deep inside the collar near the opponent's shoulder or upper chest, with thumb outside for maximum purchase. This grip controls posture and creates rotational leverage. The same-side sleeve grip controls at the wrist or mid-forearm, never higher than the elbow, to prevent posting and manage distance. The wrist-level grip gives you the longest lever arm and maximum control over where their hand can reach.",
         "answer_line": "Deep collar, wrist-level sleeve",
         "distractors": {
@@ -868,7 +869,8 @@
           "trap": [
             "Grip both of their collars"
           ]
-        }
+        },
+        "id": "c16e0c79"
       },
       {
         "question": "How do you shut down a toreando pass attempt from collar sleeve guard?",
@@ -885,7 +887,7 @@
         }
       },
       {
-        "question": "What grip priorities guide your attack selection from collar sleeve guard?",
+        "question": "Collar Sleeve Guard: what decides which attack you choose?",
         "answer": "Your attack options flow from which grip is strongest. If your collar grip is deep and controlling their posture effectively, prioritize sweeps that use collar pulls like pendulum and flower sweeps. If your sleeve grip has full extension preventing their posting, triangles become high percentage because they cannot use that arm to defend. When both grips are strong, you can chain any attack because their defensive options are limited. Always secure the collar grip first as it provides more versatile control.",
         "answer_line": "Follow the strongest grip",
         "distractors": {
@@ -896,10 +898,11 @@
           "trap": [
             "Release grips, go blind"
           ]
-        }
+        },
+        "id": "d3dd0e9b"
       },
       {
-        "question": "How should you apply off-balancing pressure to set up sweeps from collar sleeve guard?",
+        "question": "Collar Sleeve Guard: how do you off-balance them to set up sweeps?",
         "answer": "Create continuous multi-directional off-balancing rather than single committed pulls. Alternate between pulling their collar forward to break posture, then angular pulls toward your shoulders to create rotational instability. Use your legs actively - pump the hip with the sleeve-side foot on their bicep or hip while your other leg hooks behind their leg or elevates for attacks. This constant movement prevents them from settling their weight and creates the loading moment where a committed sweep becomes high percentage. The goal is to make them constantly adjust their base until they commit too far in one direction.",
         "answer_line": "Multi-direction pulls, active legs",
         "distractors": {
@@ -910,10 +913,11 @@
           "trap": [
             "Release sleeve, free hands"
           ]
-        }
+        },
+        "id": "5c42a6b1"
       },
       {
-        "question": "They break your sleeve grip and drive their knee through to pass — how do you recover guard?",
+        "question": "Collar Sleeve Guard, sleeve grip lost, they drive through: what now?",
         "answer": "Immediately hip escape away from their advancing knee while maintaining your collar grip anchor. Use your free hand to frame on their shoulder or bicep on the passing side to create space. If space allows, re-establish sleeve control before they complete the pass. If they have too much momentum, transition to lasso guard by threading your leg around their arm on the passing side, or transition to De La Riva by inserting a hook on their far leg. The collar grip gives you a connection point to work guard retention even when other grips are lost.",
         "answer_line": "Hip escape, frame, keep collar",
         "distractors": {
@@ -924,10 +928,11 @@
           "trap": [
             "Let go of collar, scramble"
           ]
-        }
+        },
+        "id": "be1d92d4"
       },
       {
-        "question": "What indicators tell you it's time to transition from sweep attempts to triangle attacks?",
+        "question": "Collar Sleeve Guard: what says switch from sweeps to triangle?",
         "answer": "The primary indicator is when the opponent posts their free hand on the mat or your body to defend sweep attempts. This hand posting creates the arm isolation needed for triangle entry. Watch for their free arm to extend forward - this is your cue to immediately shoot your leg over their shoulder while pulling their head down with the collar grip. Other indicators include when they elevate onto their toes for base (hips become light making leg entry easier) or when they square up to you directly (makes their arm more accessible to your leg).",
         "answer_line": "Their free hand posts down",
         "distractors": {
@@ -938,10 +943,11 @@
           "trap": [
             "Release collar, grab leg"
           ]
-        }
+        },
+        "id": "79b55292"
       },
       {
-        "question": "How do you manage energy during extended collar sleeve guard exchanges without becoming passive?",
+        "question": "Collar Sleeve Guard, long exchanges: how do you spend your energy?",
         "answer": "Develop a rhythm that alternates between high-intensity attack sequences and lower-intensity control phases. During attack phases (10-15 seconds), commit fully to sweep or submission chains with active hip movement. During control phases (5-10 seconds), maintain grip tension and hip elevation but reduce large movements while you recover grip strength and assess their reactions. Never go completely passive - always maintain some degree of off-balancing pressure through your grips. Focus on efficiency by using hip movement to amplify grip power rather than relying solely on grip strength.",
         "answer_line": "Attack bursts, brief control",
         "distractors": {
@@ -952,7 +958,8 @@
           "trap": [
             "Go passive, hold grips only"
           ]
-        }
+        },
+        "id": "031d0ad6"
       }
     ],
     "clips": [

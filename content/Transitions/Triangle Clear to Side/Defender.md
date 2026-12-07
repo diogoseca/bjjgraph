@@ -56,7 +56,7 @@ description: "How to defend against Triangle Clear to Side in BJJ. Recognition c
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "They move a hand off neck defense to attack your triangle ankle: what is your priority?",
+      "name": "Triangle, they leave neck defense to clear your ankle: what now?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Your immediate priority is a dual response: attack their now-exposed neck with your choking arm while simultaneously tightening your triangle by pulling the ankle deeper behind your knee with leg strength. The exposed throat is a higher-value target than simply re-locking the triangle. If you can force them to abandon the clearing and return their hand to neck defense, you have reset their escape while advancing your choke position. The clearing attempt itself is the opening you should exploit offensively."
@@ -64,7 +64,7 @@ description: "How to defend against Triangle Clear to Side in BJJ. Recognition c
     },
     {
       "@type": "Question",
-      "name": "How should you modulate your body triangle squeeze pressure during their escape sequence?",
+      "name": "Body triangle bottom: how should you use squeeze during their escape?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Maintain moderate baseline squeeze that conserves your leg energy while keeping the opponent uncomfortable and breathing-restricted. Reserve maximum squeeze pressure for two specific moments: when they bridge to create space for the clearing hand, and when you feel the ankle beginning to shift out of the locked position. Pulsing pressure at these critical moments is far more effective than constant maximum effort, which fatigues your legs and actually makes the triangle looser over time as your muscles tire."
@@ -72,7 +72,7 @@ description: "How to defend against Triangle Clear to Side in BJJ. Recognition c
     },
     {
       "@type": "Question",
-      "name": "They wedge an elbow between your legs and their torso after a partial clear: what now?",
+      "name": "Body Triangle, they wedge an elbow after a partial clear: what now?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The elbow wedge is a critical frame that prevents re-locking. Your best response is to shift your hip angle to stay behind them while increasing upper body pressure through your seatbelt grip to limit their ability to rotate further. Simultaneously, use your top leg to press down on their elbow frame, collapsing the space they created. If the frame is too established to collapse, transition to hooks immediately to maintain back control rather than fighting a losing battle to re-establish the full triangle around their now-framed torso."

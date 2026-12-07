@@ -68,7 +68,7 @@ description: "Grip Strip from Buggy Choke (attacker): Watch for an arm reaching 
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Grip Strip from Buggy Choke (top): Which connection is the early grip-fighting target?",
+      "name": "Buggy Choke top: which connection do you grip-fight early?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Watch for an arm reaching past your head and connecting to the same-side leg."
@@ -76,7 +76,7 @@ description: "Grip Strip from Buggy Choke (attacker): Watch for an arm reaching 
     },
     {
       "@type": "Question",
-      "name": "Grip Strip from Buggy Choke (top): Why keep your base on the mat during the strip?",
+      "name": "Buggy Choke top: what is the risk of lifting them during the strip?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Maintain grounded support and address the early connection without lifting or using the linked knee as leverage."
@@ -84,7 +84,7 @@ description: "Grip Strip from Buggy Choke (attacker): Watch for an arm reaching 
     },
     {
       "@type": "Question",
-      "name": "Grip Strip from Buggy Choke (top): What is the useful timing for an inside frame?",
+      "name": "Buggy Choke top: when do you put in the inside frame?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Use safe inside frames before the arm-to-leg loop fully closes; do not pull or twist the partner's knee."
@@ -92,7 +92,7 @@ description: "Grip Strip from Buggy Choke (attacker): Watch for an arm reaching 
     },
     {
       "@type": "Question",
-      "name": "Grip Strip from Buggy Choke (top): The grip opens but the loop stays snug. What must you verify?",
+      "name": "Buggy Choke top, grip opens but loop stays snug: what must you check?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "A change in hand grip does not itself establish escape; verify release of the head-and-arm enclosure."
@@ -100,7 +100,7 @@ description: "Grip Strip from Buggy Choke (attacker): Watch for an arm reaching 
     },
     {
       "@type": "Question",
-      "name": "Grip Strip from Buggy Choke (top): After clearance, where should side-control attachment act?",
+      "name": "Buggy Choke top, head free: where does your side control go?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Establish Side Control only after the head is free. Keep the shoulders and hips controlled while moving outside the legs."
@@ -108,7 +108,7 @@ description: "Grip Strip from Buggy Choke (attacker): Watch for an arm reaching 
     },
     {
       "@type": "Question",
-      "name": "Grip Strip from Buggy Choke (top): What should precede settling a crossface?",
+      "name": "Buggy Choke top: what must come before you settle the crossface?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Chest and shoulder pressure belong to the new side pin after loop release, not to forcing the old choke apart."

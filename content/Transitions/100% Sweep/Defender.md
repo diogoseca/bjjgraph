@@ -56,7 +56,7 @@ description: "How to defend against the 100% Sweep in BJJ. Recognition cues, def
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest recognition cue that a 100% Sweep is being set up?",
+      "name": "100% Sweep, defending: what is the earliest cue you feel?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is feeling the opponent pull one of your arms across their body with two-handed control or establish an overhook clamping your tricep. This arm isolation always precedes the hip angle and planted foot, so recognizing and responding to the arm trap attempt gives you the maximum defensive window. Secondary cues include feeling their hips shift laterally and sensing their guard unlock on one side as they prepare to plant a foot."
@@ -64,7 +64,7 @@ description: "How to defend against the 100% Sweep in BJJ. Recognition cues, def
     },
     {
       "@type": "Question",
-      "name": "Why is base widening more effective than posture recovery once the arm is already trapped?",
+      "name": "100% Sweep, arm trapped: what do you do instead of posturing up?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Once the arm is trapped, posture recovery alone is insufficient because the opponent already has the fulcrum point established. Explosive posturing can even accelerate the sweep by lifting your center of gravity and making you easier to roll. Base widening directly addresses the mechanical requirement of the sweep by increasing the distance between your support points, which exponentially increases the force required to roll you. A low, wide base with hips driven forward makes the rolling motion structurally impossible even with a solid arm trap, buying you time to work on extracting the arm from a stable position."
@@ -72,7 +72,7 @@ description: "How to defend against the 100% Sweep in BJJ. Recognition cues, def
     },
     {
       "@type": "Question",
-      "name": "Your arm is trapped and the 100% Sweep hip drive has started—what is your last-resort defense?",
+      "name": "100% Sweep, arm trapped, hip drive started: what is your last defense?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When the sweep is already in deep execution, your last-resort defense is posting your free hand wide on the mat to the side opposite the sweep direction while simultaneously driving your weight over that posting arm. This creates a structural brace that can arrest the rolling momentum even mid-sweep. However, you must immediately recognize that this posting arm is now vulnerable to kimura attack, so as soon as the sweep momentum is stopped, you need to extract the trapped arm and retract the posting hand back to your body before the opponent can transition to the submission. This is a temporary emergency measure, not a sustainable defensive position."
@@ -80,7 +80,7 @@ description: "How to defend against the 100% Sweep in BJJ. Recognition cues, def
     },
     {
       "@type": "Question",
-      "name": "How does the defender's response to a 100% Sweep attempt differ between gi and no-gi?",
+      "name": "100% Sweep, defending: how does your response differ in gi and no-gi?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "In gi, the opponent has stronger grip options for the arm trap through sleeve and collar control, making early grip fighting and grip breaking essential for prevention. The defender should prioritize stripping sleeve grips before they develop into arm isolation. In no-gi, the arm trap relies on overhooks and wrist control which are less secure but faster to establish due to the lack of friction. The defender can more easily extract a trapped arm through sweat and skin slip, but must respond faster because the opponent will use more explosive timing to compensate for reduced grip security. In both contexts, base widening and hip positioning remain the primary structural defenses."
@@ -88,7 +88,7 @@ description: "How to defend against the 100% Sweep in BJJ. Recognition cues, def
     },
     {
       "@type": "Question",
-      "name": "What submission threats should you be aware of when defending the 100% Sweep?",
+      "name": "100% Sweep, defending: which submissions should you watch for?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The primary submission threats during defense are kimura on the posting arm if you brace against the sweep with your free hand, guillotine choke if you drive your head forward while trying to recover posture with your arm trapped, and triangle choke if you pull one arm free but leave the other in a compromised position creating the arm-in/arm-out configuration. Understanding these chains is critical because many defenders escape the sweep only to be submitted by the follow-up attack. Your defensive movements should keep both arms close to your body and your head position neutral to avoid feeding into these submission transitions."

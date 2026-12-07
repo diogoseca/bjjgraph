@@ -56,7 +56,7 @@ description: "How to defend against Bridge and Turn to Turtle from North-South t
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the most reliable way to prevent the bridge-and-turn escape from North-South?",
+      "name": "North-South top: how do you best stop the bridge-and-turn?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The most reliable prevention combines three elements: maintaining heavy forward chest pressure distributed across the opponent's upper body to restrict their breathing and bridge power, controlling at least one arm to eliminate the rotational assist needed for the turn, and keeping a wide base with low hips that can absorb the angled bridge force without being displaced. Denying any one of the three prerequisites (planted feet, free arm, weight shift) significantly reduces escape success."
@@ -64,7 +64,7 @@ description: "How to defend against Bridge and Turn to Turtle from North-South t
     },
     {
       "@type": "Question",
-      "name": "You feel your opponent plant their feet and begin tensing their hips—what should you do?",
+      "name": "North-South top, they plant their feet and tense hips: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately widen your base by sprawling your legs outward and lower your hips while driving your chest pressure forward and downward. This creates maximum stability against the incoming bridge. Simultaneously, tighten your arm control to prevent the rotational turn. If you were setting up a submission, abandon it and prioritize base stability. The goal is to make the bridge fail before it generates momentum, forcing them to waste energy on a futile attempt."
@@ -72,7 +72,7 @@ description: "How to defend against Bridge and Turn to Turtle from North-South t
     },
     {
       "@type": "Question",
-      "name": "Their bridge from north-south bottom is mid-turn: re-establish north-south or follow to the back?",
+      "name": "North-South top, they turn mid-bridge: where do you go?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Follow to back control immediately. Once the turn is committed and succeeding, fighting to re-establish North-South is low-percentage and wastes the window to secure a superior position. As they rotate to all fours, secure seatbelt grip and insert your near-side hook before they can tighten their turtle shell. Back control with hooks is worth 4 points and offers higher submission probability than North-South, making the opponent's escape attempt backfire."
@@ -80,7 +80,7 @@ description: "How to defend against Bridge and Turn to Turtle from North-South t
     },
     {
       "@type": "Question",
-      "name": "How do your own submission attempts from North-South create vulnerability to the bridge-and-turn?",
+      "name": "North-South top, you attack: how does it open the bridge-and-turn?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Every submission attempt requires weight redistribution and arm movement that creates the timing window the opponent needs. Reaching for a kimura shifts your weight to one side, lifting your chest to set up a North-South choke reduces the pinning pressure, and adjusting your arms for any attack temporarily frees the opponent's arms. The key is recognizing that you must either commit fully to the submission with speed or re-consolidate your base between attempts rather than leaving yourself in a compromised transitional weight distribution."
@@ -88,7 +88,7 @@ description: "How to defend against Bridge and Turn to Turtle from North-South t
     },
     {
       "@type": "Question",
-      "name": "What separates a successful follow to back control from a failed one when they turn to turtle?",
+      "name": "Back control, they turn to turtle: what makes your follow succeed?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The critical factor is speed of upper body control establishment. Successful follows involve immediately securing seatbelt grip as the opponent rotates, maintaining chest-to-back contact throughout the transition, and inserting the near-side hook before the opponent can tuck their elbows to knees in a defensive shell. Failed follows typically involve a gap in chest contact during the transition, allowing the opponent to establish a tight turtle that resists hook insertion. The seatbelt must be established during the rotation, not after the opponent reaches all fours."

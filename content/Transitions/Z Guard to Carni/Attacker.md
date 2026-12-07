@@ -68,7 +68,7 @@ description: "From bottom Z-Guard, the Carni entry passes through the Jersey sho
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Z Guard to Carni: what does keep the guard connection require?",
+      "name": "Z Guard to Carni: what is your starting position?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Begin underneath in Z-Guard with a stable knee-shield connection and access to the opponent's shoulder."
@@ -76,7 +76,7 @@ description: "From bottom Z-Guard, the Carni entry passes through the Jersey sho
     },
     {
       "@type": "Question",
-      "name": "Z Guard to Carni: what does establish jersey control require?",
+      "name": "Z Guard to Carni: what connection do you make for jersey control?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Use the Jersey intermediate taught with this entry rather than treating knee-shield contact as a completed Carni."
@@ -84,7 +84,7 @@ description: "From bottom Z-Guard, the Carni entry passes through the Jersey sho
     },
     {
       "@type": "Question",
-      "name": "Z Guard to Carni: what does make space by the head require?",
+      "name": "Z Guard to Carni: what makes space by their head?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Use the frame and hip angle to give the high leg a clear path around the head without pulling on a fixed knee."
@@ -92,7 +92,7 @@ description: "From bottom Z-Guard, the Carni entry passes through the Jersey sho
     },
     {
       "@type": "Question",
-      "name": "Z Guard to Carni: what does clear the high leg require?",
+      "name": "Z Guard to Carni: how does your high leg clear their head?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Move the high leg through the available space while keeping the opposing arm close."
@@ -100,7 +100,7 @@ description: "From bottom Z-Guard, the Carni entry passes through the Jersey sho
     },
     {
       "@type": "Question",
-      "name": "Z Guard to Carni: what does retain the upper arm require?",
+      "name": "Z Guard to Carni: how do you hold their upper arm?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Hold the upper arm at the triceps as the leg and torso angle establish the shoulder enclosure."
@@ -108,7 +108,7 @@ description: "From bottom Z-Guard, the Carni entry passes through the Jersey sho
     },
     {
       "@type": "Question",
-      "name": "Z Guard to Carni: what does stop at carni control require?",
+      "name": "Z Guard to Carni: what do you secure before the finish?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The entry succeeds at Carni/Bottom. Wrist leverage and finishing pressure belong to the separate shoulder-lock action."

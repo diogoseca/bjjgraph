@@ -56,7 +56,7 @@ description: "How to defend against 50-50 Pass in BJJ. Recognition cues, defensi
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What first tells you they are passing from 50-50 rather than attacking a submission?",
+      "name": "50-50 Pass, defending: what first tells you they pass, not submit?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The primary cue is shoulder pressure driving forward into your chest combined with a crossface. Submission attackers typically sit back or angle their hips for heel exposure, while passers drive their weight forward and up to establish control over your upper body. The crossface specifically indicates passing intent because it prevents you from sitting up, which is unnecessary for leg lock attacks."
@@ -64,7 +64,7 @@ description: "How to defend against 50-50 Pass in BJJ. Recognition cues, defensi
     },
     {
       "@type": "Question",
-      "name": "They freed their bottom leg and are about to step over—when is your re-entanglement window?",
+      "name": "50-50 Pass, they free the bottom leg: when can you re-entangle?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The window exists between bottom leg extraction and the moment the top leg clears your hip line. This is typically a half-second to one-second gap. Thread your freed leg back between their legs during this window, targeting the space between their thighs. If the top leg has already crossed your hip, the window has closed and you must transition to half guard retention or framing instead."
@@ -72,7 +72,7 @@ description: "How to defend against 50-50 Pass in BJJ. Recognition cues, defensi
     },
     {
       "@type": "Question",
-      "name": "How does threatening submissions help you defend the pass even if you do not finish them?",
+      "name": "50-50 Pass, defending: what do submission threats do to the passer?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Submission threats force the passer to divide their attention between heel defense and leg extraction. Every moment they spend breaking your grips or protecting their heel is a moment they are not progressing the pass. This creates a resource competition where the passer cannot simultaneously defend submissions and extract legs, buying you time to re-establish entanglement or sit up to break their control."
@@ -80,7 +80,7 @@ description: "How to defend against 50-50 Pass in BJJ. Recognition cues, defensi
     },
     {
       "@type": "Question",
-      "name": "When should you transition from 50-50 retention to half guard recovery during a pass defense?",
+      "name": "50-50 Pass, defending: when do you switch to half guard recovery?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Transition to half guard recovery when the passer has freed their bottom leg and is actively stepping over with their top leg. At this point, re-entanglement probability drops below useful levels. Instead, use your inside leg to hook their stepping leg and establish a half guard frame. This is a controlled concession that preserves a guard position rather than accepting full side control."
@@ -88,7 +88,7 @@ description: "How to defend against 50-50 Pass in BJJ. Recognition cues, defensi
     },
     {
       "@type": "Question",
-      "name": "They pump to progressively extract their leg in the 50-50 pass—how do you counter that?",
+      "name": "50-50 Pass, defending, they pump their leg out: how do you counter?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Match their rhythm by following each pump with your own hip scoot toward them, never allowing the gap to widen. Additionally, use their forward pressure phase (when they drive back into you) as your window to secure deeper entanglement and grip their heel. The pumping motion temporarily lightens their hip pressure on the return phase, which is your best moment to sit up and break their upper body control."

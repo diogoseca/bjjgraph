@@ -56,7 +56,7 @@ description: "How to defend against Anaconda Choke in BJJ. Recognition cues, ear
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the single most important early defense against the Anaconda choke during the setup phase?",
+      "name": "Anaconda setup, defending: what is the most important early defense?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The most important early defense is preventing your arm from being trapped against your neck. As soon as you feel your opponent threading their arm under your neck, immediately work to straighten your near-side arm and pull it free from the developing loop. This removes the shoulder-to-neck compression that creates bilateral carotid pressure. Without your trapped arm, the Anaconda loses half its choking mechanism and your opponent is forced to either abandon the attack or transition to a different submission."
@@ -64,7 +64,7 @@ description: "How to defend against Anaconda Choke in BJJ. Recognition cues, ear
     },
     {
       "@type": "Question",
-      "name": "Caught in a fully locked anaconda after the roll, what is your survival and escape sequence?",
+      "name": "Anaconda Control, they roll and lock it fully: how do you escape?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "First, use your free hand to attack the grip at the point where their hands connect - pull on their top wrist to create any space at all around your neck. Simultaneously, work to straighten your trapped arm even partially. If you can create breathing space, bridge explosively toward your opponent while continuing to attack their grip. Use the bridge momentum to turn into them and recover a scramble position. If the choke is fully locked with no space and you cannot effectively fight the grip, tap immediately - the Anaconda causes unconsciousness in 3-5 seconds once both carotids are compressed."
@@ -72,7 +72,7 @@ description: "How to defend against Anaconda Choke in BJJ. Recognition cues, ear
     },
     {
       "@type": "Question",
-      "name": "Which way should you circle to escape anaconda control, and why does direction matter?",
+      "name": "Anaconda control, defending: which way do you circle to escape?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Circle away from the choking arm side - this means moving toward your free-side shoulder. Circling in this direction works against the constricting loop by creating the angle that opens the choke and allows your trapped arm to escape. Circling toward the choking arm (the wrong direction) tightens the loop around your neck and drives your shoulder deeper into your own carotid. The correct circling direction also creates distance from your opponent's hips, reducing their ability to drive finishing pressure."
@@ -80,7 +80,7 @@ description: "How to defend against Anaconda Choke in BJJ. Recognition cues, ear
     },
     {
       "@type": "Question",
-      "name": "They locked the figure-four but have not rolled yet — how do you use this window?",
+      "name": "Anaconda Control, defending, figure-four locked, no roll: what now?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "This is a critical defensive window because the Anaconda is significantly harder to finish from the top position without the roll. Use your free hand to post on their hip or thigh to prevent the roll. Simultaneously, work to straighten your trapped arm. If you can prevent the roll and extract your arm, the choke collapses. Even if you cannot free the arm, denying the roll forces your opponent to hold the Anaconda from top where hip pressure is unavailable, giving you time to hand fight and eventually escape. Keep your base wide and low to resist the roll."
@@ -88,7 +88,7 @@ description: "How to defend against Anaconda Choke in BJJ. Recognition cues, ear
     },
     {
       "@type": "Question",
-      "name": "How should you manage your breathing and energy when caught in Anaconda control?",
+      "name": "Anaconda Control, defending: how should you breathe?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Take short, controlled breaths through your nose rather than gasping through your mouth. Deep panicked breaths expand your chest and neck, which can actually tighten the choke. Keep your breathing shallow and steady while you work defensive hand positions. Avoid spending energy on explosive movements that lack technical purpose - each failed explosive escape drains energy you need for sustained grip fighting. If you feel tunnel vision, lightheadedness, or the inability to effectively fight the grip, tap immediately. Training safely is more important than escaping every submission."

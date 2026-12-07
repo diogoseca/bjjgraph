@@ -286,7 +286,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the most important principle when finding yourself in reverse mount top position?",
+        "question": "Reverse Mount, top: what is the most important principle to follow?",
         "answer": "Recognize that reverse mount is a transitional position and must be converted quickly to either standard mount or back control within 3-5 seconds. Attempting to maintain reverse mount long-term leads to progressively decreasing stability and increasing escape probability for the opponent.",
         "answer_line": "Convert fast within 3-5 seconds",
         "distractors": {
@@ -297,10 +297,11 @@
           "trap": [
             "Lock in a submission immediately"
           ]
-        }
+        },
+        "id": "16fd0258"
       },
       {
-        "question": "How do you distribute weight to control reverse mount despite the backward orientation?",
+        "question": "Reverse Mount, top: how do you distribute your weight to control them?",
         "answer": "Keep hips heavy and sink your weight directly onto the opponent's sternum or upper abdomen through your buttocks and lower back. Maintain forward lean with core engagement to eliminate space between your lower body and their chest. The weight should feel oppressive to the bottom player even without head control.",
         "answer_line": "Sink hip weight onto sternum",
         "distractors": {
@@ -311,10 +312,11 @@
           "trap": [
             "Lean back for balance"
           ]
-        }
+        },
+        "id": "9a163e78"
       },
       {
-        "question": "Your opponent starts bridging strongly while you're in reverse mount - what adjustment do you make?",
+        "question": "Reverse Mount, top, they bridge strongly: what do you do?",
         "answer": "Ride the bridge by maintaining heavy hips and wide knee base while using your posted hands for balance. As they land from the bridge, immediately initiate your transition to standard mount by spinning toward their head, using their exhausted moment post-bridge as your window for smooth conversion.",
         "answer_line": "Ride bridge, then spin to mount",
         "distractors": {
@@ -325,10 +327,11 @@
           "trap": [
             "Jump off to avoid the bridge"
           ]
-        }
+        },
+        "id": "2594461f"
       },
       {
-        "question": "What are the essential base requirements for maintaining stability in reverse mount?",
+        "question": "Reverse Mount, top: what base do you need to stay stable?",
         "answer": "Keep knees wide and positioned outside opponent's ribcage to create a broad base similar to standard mount but adjusted for backward orientation. Feet should be positioned near or past opponent's shoulders. At least one hand should be posted on the mat at all times for balance support and to sense opponent's movement.",
         "answer_line": "Wide knees, one hand posted",
         "distractors": {
@@ -339,10 +342,11 @@
           "trap": [
             "Sit high on their hips"
           ]
-        }
+        },
+        "id": "ced68e4f"
       },
       {
-        "question": "When does reverse mount arise in rolling, and how should you respond on recognizing it?",
+        "question": "Reverse Mount, top, once you recognize it: what do you do first?",
         "answer": "Reverse mount typically occurs during scrambles, failed back take attempts, or when opponents turn away during standard mount control. Upon recognition, immediately assess whether back control (inserting hooks from the reverse position) or standard mount (180-degree rotation) is the better option based on opponent's body position and defensive posture.",
         "answer_line": "Assess back take vs mount",
         "distractors": {
@@ -353,10 +357,11 @@
           "trap": [
             "Chase a submission right away"
           ]
-        }
+        },
+        "id": "b391c5c9"
       },
       {
-        "question": "In reverse mount, they turn to their side to hip escape—how do you capitalize?",
+        "question": "Reverse Mount, top, they turn to hip escape: how do you capitalize?",
         "answer": "Their turn exposes their back, creating an excellent opportunity for back take. Insert your first hook on the side they're turning toward, establish seat belt control, and follow with your second hook to secure full back control. This is often a higher-percentage transition than forcing them flat for standard mount.",
         "answer_line": "Insert hook, take the back",
         "distractors": {
@@ -367,10 +372,11 @@
           "trap": [
             "Post up and look for an armbar"
           ]
-        }
+        },
+        "id": "59232230"
       },
       {
-        "question": "Why is over-committing to submissions from reverse mount considered a critical error?",
+        "question": "Reverse Mount, top: why is over-committing to a submission a mistake?",
         "answer": "Reverse mount is inherently unstable and submission attempts require committing your base and control to the attack. Over-committing often results in complete position loss as the opponent escapes during the submission attempt. Standard mount and back control offer far superior submission platforms, so prioritize transitioning to these positions rather than forcing low-percentage attacks from reverse mount.",
         "answer_line": "Unstable base risks the position",
         "distractors": {
@@ -381,10 +387,11 @@
           "trap": [
             "Commit fully, finish now"
           ]
-        }
+        },
+        "id": "30254929"
       },
       {
-        "question": "How do you manage energy expenditure when controlling from reverse mount?",
+        "question": "Reverse Mount, top: how do you save energy while controlling?",
         "answer": "Minimize energy expenditure by keeping transitions brief - make your decision within 3-5 seconds and execute smoothly. Use structural control through proper knee and hip positioning rather than muscular effort. Relying on proprioception rather than constantly looking backward reduces tension and conserves energy. The goal is efficient flow to a superior position, not prolonged battle for unstable control.",
         "answer_line": "Decide fast, use structure",
         "distractors": {
@@ -395,7 +402,8 @@
           "trap": [
             "Hold position as long as possible"
           ]
-        }
+        },
+        "id": "10c7530a"
       }
     ],
     "clips": [
@@ -792,7 +800,7 @@
   },
   "flashcards_position": [
     {
-      "question": "What spatial configuration defines reverse mount and distinguishes it from standard mount?",
+      "question": "Reverse Mount: what sets it apart from standard mount?",
       "answer": "In reverse mount the top player sits astride the bottom player's torso but faces toward their feet, so the top player's back is turned to the opponent's head. This inverts every relationship of standard mount: there is no head or shoulder control, no line of sight to the opponent's face, and the top player's weight sits over the sternum or upper abdomen while their hips point toward the opponent's legs. Because the orientation is reversed rather than the elevation, it still scores as mount under IBJJF (4 points) despite the fundamentally different control dynamics.",
       "answer_line": "Top faces their feet, not head",
       "distractors": {
@@ -803,10 +811,11 @@
         "trap": [
           "Doesn't count as mount for points"
         ]
-      }
+      },
+      "id": "2179ffc8"
     },
     {
-      "question": "Why is reverse mount transitional rather than a stable position for either player?",
+      "question": "Reverse Mount: why is it unstable for both players?",
       "answer": "The backward orientation removes the head-and-arm control that anchors standard mount, so the top player has no upper-body attachment to arrest the opponent's movement and must rely purely on hip weight and base. This makes the configuration inherently unstable and time-sensitive, favoring whichever player acts first. For the top player it is a launch point to standard mount or back control, and for the bottom player it is a brief window to escape before hooks are inserted, which is why holding it statically only raises escape probability for the bottom.",
       "answer_line": "No head control makes it unstable",
       "distractors": {
@@ -817,7 +826,8 @@
         "trap": [
           "Actually a strong finishing hold"
         ]
-      }
+      },
+      "id": "56fcd200"
     },
     {
       "question": "Where must the top player's weight concentrate for reverse mount to control at all?",

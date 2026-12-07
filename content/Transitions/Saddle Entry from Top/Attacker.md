@@ -74,7 +74,7 @@ description: "How to execute Saddle Entry from Top in BJJ. Attacking perspective
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which leg steps over first entering saddle from top, and why does that sequence matter?",
+      "name": "Saddle Entry from top: which leg steps over first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Your outside leg (furthest from opponent's hips) should step toward their hip first to create the proper entry angle. This positioning prevents opponent from rotating away and creates the geometric foundation for threading your inside leg over and under their controlled leg. Stepping with the wrong leg first creates poor angles and leaves you vulnerable to sweeps or makes the entanglement impossible to complete correctly."
@@ -82,7 +82,7 @@ description: "How to execute Saddle Entry from Top in BJJ. Attacking perspective
     },
     {
       "@type": "Question",
-      "name": "What control must you keep through the saddle entry, and what happens if you lose it?",
+      "name": "Saddle Entry: what control must you keep through the entry?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Maintaining constant hand control on the opponent's near leg (ankle and knee/thigh) throughout the entire entry sequence is most critical. If you release this control during the step-over or threading motion, the opponent will immediately retract their leg, escaping the entry entirely. This often leaves you in a vulnerable scramble position or causes complete loss of top position. The leg control should only be replaced by your leg entanglement, never released into empty space."
@@ -90,7 +90,7 @@ description: "How to execute Saddle Entry from Top in BJJ. Attacking perspective
     },
     {
       "@type": "Question",
-      "name": "Where should your inside thigh sit in the finished saddle, and why does that matter?",
+      "name": "Saddle, finished: where should your inside thigh sit?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Your inside thigh should sit high on the opponent's inner thigh, as close to their hip as possible, with your legs forming a tight triangle around their leg. This high positioning creates maximum control over their hip rotation and prevents them from squaring their hips or clearing their knee line. When positioned too low (near their ankle), the saddle lacks mechanical advantage, allows easier foot extraction, and makes submissions extremely difficult to finish."
@@ -98,7 +98,7 @@ description: "How to execute Saddle Entry from Top in BJJ. Attacking perspective
     },
     {
       "@type": "Question",
-      "name": "Right after securing saddle from top, what prevents the most common escape?",
+      "name": "Saddle from top: what do you control first to stop the common escape?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately control the opponent's far leg with your outside arm by pinning it to your chest or controlling their knee. This prevents them from squaring their hips and clearing their knee line, which is the most high-percentage escape from saddle position. Without this control, even a well-executed entry can be escaped quickly by a knowledgeable opponent."
@@ -106,7 +106,7 @@ description: "How to execute Saddle Entry from Top in BJJ. Attacking perspective
     },
     {
       "@type": "Question",
-      "name": "They retract the near leg as you grip it during the saddle entry: what are two responses?",
+      "name": "Saddle Entry, they retract the near leg: what are your two responses?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "First option: Follow their leg retraction and transition to an alternative passing position or pursue different leg entanglement entries such as Outside Ashi or 50-50, using their defensive movement against them. Second option: Use their leg retraction to advance to a better passing position entirely, such as moving to side control or mount while they are focused on leg defense. The key principle is adaptability - when one entry path closes, immediately recognize and pursue the opened alternatives rather than forcing a defended technique."
@@ -114,7 +114,7 @@ description: "How to execute Saddle Entry from Top in BJJ. Attacking perspective
     },
     {
       "@type": "Question",
-      "name": "Which way must your upper body face after entering saddle, and why is that unusual for top?",
+      "name": "Saddle, after entering: which way must your chest face?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "You must rotate your upper body to face the opponent's trapped leg rather than maintaining chest-to-chest orientation typical of most top positions. Your chest should face their knee, not their face. This orientation is critical because it prevents opponent from obtaining upper body control, optimizes your leverage for heel and toe attacks, and positions your hips correctly for maintaining the entanglement. Failing to rotate and remaining chest-to-chest gives the opponent paths to escape and prevents effective submission attacks."

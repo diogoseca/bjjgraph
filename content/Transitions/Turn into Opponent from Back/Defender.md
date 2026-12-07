@@ -50,7 +50,7 @@ description: "Defend against the turn into opponent escape from back control. Re
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do you recognize that your opponent is about to attempt a turn into you from back control?",
+      "name": "Back Control: what is the first sign they will turn into you?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Key recognition cues include the opponent scooting their hips toward your underhook side, beginning to strip your seatbelt grip with a two-on-one hand configuration, attempting to clear your bottom hook with their foot or knee, and initiating shoulder rotation toward you. The hip scoot is typically the earliest indicator and provides the most reaction time for defensive adjustment before the escape gains momentum."
@@ -58,7 +58,7 @@ description: "Defend against the turn into opponent escape from back control. Re
     },
     {
       "@type": "Question",
-      "name": "What is the most effective response when you feel your opponent beginning to rotate toward you?",
+      "name": "Back Control, they rotate toward you: what is your best response?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately tighten your bottom hook by driving it deeper and clamping your knee against their hip. Simultaneously drive your chest forward into their back to eliminate the space needed for rotation. Re-establish your seatbelt grip if it has been partially stripped, prioritizing the choking arm control over the shoulder. The combination of tightened hooks and forward chest pressure makes the rotation mechanically impossible without first re-creating space."
@@ -66,7 +66,7 @@ description: "Defend against the turn into opponent escape from back control. Re
     },
     {
       "@type": "Question",
-      "name": "When their turn out of your back control is inevitable, what transition should you take?",
+      "name": "Back Control, their turn is unstoppable: what do you transition to?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Follow the turn and transition to mount rather than fighting to maintain back control once hooks are lost. As they rotate toward you, swing your top leg over their body and establish mount position before they can close their guard. This requires releasing your hooks proactively and climbing to mount during the rotation rather than clinging to a back control position that is already compromised. Mount is still a dominant 4-point position and preserves your advantage."
@@ -74,7 +74,7 @@ description: "Defend against the turn into opponent escape from back control. Re
     },
     {
       "@type": "Question",
-      "name": "How does your defensive approach change when you have body triangle locked versus standard hooks?",
+      "name": "Back Control with body triangle: how does it stop their turn?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "With body triangle, the rotation escape is significantly harder for your opponent because the locked legs prevent the initial hip scoot and hook clearing that enables the turn. Focus on maintaining your body triangle lock and attacking the neck rather than worrying about hook defense. If they do begin to rotate despite the body triangle, the locked legs follow their rotation automatically, often maintaining back control through the turn attempt without requiring manual hook adjustment."
@@ -82,7 +82,7 @@ description: "Defend against the turn into opponent escape from back control. Re
     },
     {
       "@type": "Question",
-      "name": "What grip adjustments prevent the two-on-one strip that initiates this escape?",
+      "name": "Back Control: which grip adjustments stop their two-on-one strip?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Keep your choking arm's elbow tight against their body rather than reaching loosely around their neck, which gives them a lever to grip. Establish a deep collar grip or chin strap rather than a loose neck wrap that is easily controlled with two hands. Use your free hand to cross-grip their wrist or forearm, preventing them from establishing the second hand on your choking arm. Active hand fighting that disrupts their grip establishment is more effective than static grip holding."

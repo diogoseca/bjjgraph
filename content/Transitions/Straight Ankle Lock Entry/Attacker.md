@@ -74,7 +74,7 @@ description: "How to execute Straight Ankle Lock Entry in BJJ. Attacking perspec
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "When is the best time to start the straight ankle lock entry from inverted guard?",
+      "name": "Ankle Lock Entry from inverted guard: when do you best start it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Attack when the opponent commits weight onto their lead foot — stepping forward, reaching for your legs, or starting a pass. This weight commitment prevents them from quickly retracting the targeted foot and gives you the critical extra time needed to complete the entry sequence. Attacking a retreating or evenly balanced opponent dramatically reduces success rates."
@@ -82,7 +82,7 @@ description: "How to execute Straight Ankle Lock Entry in BJJ. Attacking perspec
     },
     {
       "@type": "Question",
-      "name": "What conditions must exist in your inverted guard before you can attempt the ankle lock entry?",
+      "name": "Inverted Guard: what must be true before you try the ankle lock entry?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "You need hips elevated to chest height, at least one leg contacting the opponent's lower body, and clear sight of their weighted foot. Active core engagement keeps the elevated position stable, and the leg contact prevents disengagement. Without hip elevation you lack the lateral reach for leg framing, without leg contact the opponent can simply walk away, and without target identification you risk attacking the wrong foot."
@@ -90,7 +90,7 @@ description: "How to execute Straight Ankle Lock Entry in BJJ. Attacking perspec
     },
     {
       "@type": "Question",
-      "name": "Why must your outside leg cross their hip line before your inside leg threads behind the knee?",
+      "name": "Ankle Lock Entry: why does your outside leg go first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The outside leg serves as a barrier that prevents the opponent from stepping backward or circling away from the entry. If you thread the inside leg first without blocking their retreat path, the opponent can simply step their lead foot back and your inside leg threads into empty space. The outside leg pins their base in place, creating the frame that allows the inside leg to complete the entanglement against a trapped opponent."
@@ -98,7 +98,7 @@ description: "How to execute Straight Ankle Lock Entry in BJJ. Attacking perspec
     },
     {
       "@type": "Question",
-      "name": "They strip your ankle grip before your figure-four closes: how do you adjust?",
+      "name": "Ankle Lock Entry, they strip your grip early: what do you do next?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately transition to a kneebar attack on the same leg. Since your legs are already partially entangled around their lower body, thread deeper by pushing your inside leg higher behind their knee while your outside leg crosses over their thigh. The opponent's hand-fighting to strip your ankle grip commits their upper body forward and away from their knee, creating the opening for the kneebar. Do not attempt to re-grip the ankle from a compromised position."
@@ -106,7 +106,7 @@ description: "How to execute Straight Ankle Lock Entry in BJJ. Attacking perspec
     },
     {
       "@type": "Question",
-      "name": "What grip configuration provides the strongest control on the captured ankle?",
+      "name": "Ankle Lock Entry: what grip gives the strongest control of the ankle?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The near hand cups under the heel while the far hand wraps over the top of the foot near the toes to control dorsiflexion. Both hands pull the ankle tight against your chest with the forearm blade of your bottom arm aligned across the Achilles tendon. This two-on-one configuration controls all planes of foot movement and creates the proper lever for finishing pressure."
@@ -114,7 +114,7 @@ description: "How to execute Straight Ankle Lock Entry in BJJ. Attacking perspec
     },
     {
       "@type": "Question",
-      "name": "They drive into a stack pass as you start the ankle lock entry: what is your best response?",
+      "name": "Ankle Lock Entry, they drive into a stack: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Abort the entry and use their forward pressure to Granby roll back to guard, or redirect their momentum into an X-Guard entry. For the X-Guard option, hook both feet into their hips as they drive. The stack pass negates your inverted base by folding your body, eliminating the hip elevation necessary for the entry, and trying to fight through a committed stack from inverted typically results in being flattened and passed."

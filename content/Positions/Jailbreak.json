@@ -731,7 +731,7 @@
     ],
     "flashcards": [
       {
-        "question": "What single control point must you keep throughout the jailbreak escape?",
+        "question": "Jailbreak: which single control point do you keep throughout?",
         "answer": "The underhook on the same side as your trapped leg is the essential control point. This underhook serves as the connection that prevents the top player from separating from you during the roll, enables you to control the direction of the escape, and provides the leverage needed to complete the inversion. Without maintaining this underhook, the top player can easily disengage, follow to mount, or re-establish dominant top position during your escape attempt.",
         "answer_line": "Same-side underhook",
         "distractors": {
@@ -742,10 +742,11 @@
           "trap": [
             "Release grips to create space"
           ]
-        }
+        },
+        "id": "916339d8"
       },
       {
-        "question": "The top player drives their chest forward to flatten you - what adjustment do you make?",
+        "question": "Jailbreak bottom, they drive their chest forward: what do you do?",
         "answer": "When the top player commits weight forward to flatten you, this is actually the optimal moment to execute the jailbreak. Use their forward momentum against them by immediately initiating the explosive roll. Their forward weight commitment means their base is compromised and vulnerable to being rolled through. The key is recognizing this moment and reacting explosively rather than trying to frame against the pressure. Tighten your underhook, tuck your chin, and roll through the pressure.",
         "answer_line": "Roll explosively into their pressure",
         "distractors": {
@@ -756,10 +757,11 @@
           "trap": [
             "Try to stand and create space"
           ]
-        }
+        },
+        "id": "77e0f9d2"
       },
       {
-        "question": "What are the essential body mechanics for executing the Jailbreak roll safely and effectively?",
+        "question": "Jailbreak roll: what body mechanics make it safe and effective?",
         "answer": "Essential mechanics include: chin tucked to chest to protect neck and enable smooth rolling, shoulders actively inverting toward the mat while maintaining underhook connection, free leg posting against mat to generate propulsion, hips turned toward trapped leg side to create angular momentum, and elbow of underhook arm tight to your hip to maintain structural connection. The movement should be explosive and committed - partial execution results in getting stuck in worse position.",
         "answer_line": "Tuck chin, invert shoulders, roll",
         "distractors": {
@@ -770,10 +772,11 @@
           "trap": [
             "Keep chin up, expose your neck"
           ]
-        }
+        },
+        "id": "a41475df"
       },
       {
-        "question": "How do you shut down the primary counter (top player following to mount) when executing Jailbreak?",
+        "question": "Jailbreak: how do you stop them following your roll to mount?",
         "answer": "The primary defense against the follow-to-mount counter is maintaining underhook connection and reading the opponent's reaction. If they follow your roll, continue the momentum rather than stopping at turtle - chain directly into a back take by using your underhook to pull yourself behind them while they chase. If you feel them loading weight to follow, accelerate your roll and keep moving. The worst outcome is stopping mid-roll which allows them to establish mount.",
         "answer_line": "Keep rolling into a back take",
         "distractors": {
@@ -784,10 +787,11 @@
           "trap": [
             "Pause mid-roll to check position"
           ]
-        }
+        },
+        "id": "c6e606ba"
       },
       {
-        "question": "What determines whether you should attempt the Jailbreak versus switching to Deep Half entry?",
+        "question": "Jailbreak or Deep Half entry: what decides which one you use?",
         "answer": "The decision depends on the top player's weight distribution and base width. Jailbreak is optimal when they commit weight forward onto your upper body with a narrow base, making them vulnerable to being rolled. Deep half entry is better when they base wide with hips back to prevent the roll, as this creates space to dive underneath them. Read their pressure - forward commitment means jailbreak, wide defensive base means deep half. Both options use the underhook as the entry point.",
         "answer_line": "Narrow base = jailbreak entry",
         "distractors": {
@@ -798,10 +802,11 @@
           "trap": [
             "Force the roll regardless of base"
           ]
-        }
+        },
+        "id": "ce1ee946"
       },
       {
-        "question": "Your underhook gets stripped mid-escape attempt - what is your recovery protocol?",
+        "question": "Jailbreak, they strip your underhook mid-escape: what do you do?",
         "answer": "When the underhook is lost mid-escape, immediately abort the jailbreak attempt and switch to emergency defense. You have two options: establish frames against their shoulder and hip while shrimping to recover half guard, or continue to turtle and play defensive turtle escapes. Never try to complete the jailbreak without the underhook as this guarantees they follow to mount or side control. The underhook is your lifeline - without it, the escape mechanics don't work.",
         "answer_line": "Abort, frame and shrimp to half",
         "distractors": {
@@ -812,10 +817,11 @@
           "trap": [
             "Complete the roll without underhook"
           ]
-        }
+        },
+        "id": "ecaae4b8"
       },
       {
-        "question": "How do you manage energy expenditure when the top player is preventing your escape attempts?",
+        "question": "Jailbreak bottom: how do you save energy while they stop your escape?",
         "answer": "Energy management in Jailbreak Bottom requires strategic patience combined with explosive execution. Don't continuously fight for the escape against a well-based opponent. Instead, maintain your underhook defensively while waiting for them to commit weight forward for their pass. When they don't commit, consider switching to lockdown to recover energy, or threatening other attacks to force reactions. Save your explosive energy for moments when their weight is forward and the escape mechanics will work.",
         "answer_line": "Wait, defend, strike when forward",
         "distractors": {
@@ -826,10 +832,11 @@
           "trap": [
             "Burn energy attacking on repeat"
           ]
-        }
+        },
+        "id": "22c41c47"
       },
       {
-        "question": "Your jailbreak fails and you end up in turtle—how do you continue the escape?",
+        "question": "Jailbreak fails and you land in turtle: how do you continue?",
         "answer": "If you reach turtle after a jailbreak attempt, immediately protect your neck and far arm from chokes and back takes. Your options from turtle include: sitting through to guard recovery by posting and rotating, standing up through a technical stand-up if you can create space, or attacking with a Peterson roll or Granby to re-guard. The key is staying active in turtle rather than stalling, as the opponent will quickly establish back control if you remain static. Chain your escape attempts together.",
         "answer_line": "Protect neck, stay active in turtle",
         "distractors": {
@@ -840,14 +847,15 @@
           "trap": [
             "Expose your neck to reach guard"
           ]
-        }
+        },
+        "id": "c938a941"
       }
     ],
     "clips": []
   },
   "flashcards_position": [
     {
-      "question": "What structure distinguishes the jailbreak from ordinary bottom half guard?",
+      "question": "Jailbreak: what sets it apart from ordinary bottom half guard?",
       "answer": "The Jailbreak is defined by the bottom player's legs extending away from the torso to create distance while a same-side underhook links the two players together, rather than the compact knee-shield-and-frame structure of standard half guard. Because the top player is driving forward weight against a defender whose traditional frames have been compromised, the extended legs act as the last passing barrier instead of an entangling hook. This combination of extended-leg distance plus a live underhook is what makes the position simultaneously a passing lane for the top player and an escape launch point for the bottom player. Neither element alone creates the Jailbreak; it is the tension between the leg extension and the underhook connection that gives the position its identity.",
       "answer_line": "Extended legs plus live underhook",
       "distractors": {
@@ -858,10 +866,11 @@
         "trap": [
           "Locked lockdown around the leg"
         ]
-      }
+      },
+      "id": "0e030111"
     },
     {
-      "question": "Why is the same-side underhook considered the mechanical fulcrum of the Jailbreak for both players?",
+      "question": "Jailbreak: what does the same-side underhook control for both players?",
       "answer": "The underhook is the single connection point that couples the two bodies together, so whoever controls it dictates whether the position resolves as an escape or a completed pass. For the bottom player it prevents the top player from separating during the inversion and steers the direction of the roll, while for the top player neutralizing or over-hooking it is the prerequisite to flattening the opponent and passing. Because the underhook governs the shared axis of rotation, the entire exchange centers on who owns that arm. This is why every variation from both perspectives is framed around either maintaining or defeating the underhook.",
       "answer_line": "Controls the shared rotation axis",
       "distractors": {
@@ -872,7 +881,8 @@
         "trap": [
           "Release it to create rolling space"
         ]
-      }
+      },
+      "id": "7222fa05"
     },
     {
       "question": "How does forward weight commitment from the top player make the Jailbreak roll mechanically viable?",

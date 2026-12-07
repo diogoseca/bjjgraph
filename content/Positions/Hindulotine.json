@@ -186,7 +186,7 @@
     ],
     "flashcards": [
       {
-        "question": "Hindulotine defense: which arm movement signals the developing Hindu Control enclosure?",
+        "question": "Hindulotine, defending: which arm move signals the enclosure forming?",
         "answer": "An elbow traveling over the opponent's raised foot toward your shoulder signals Hindu Control.",
         "answer_line": "Elbow over foot toward your shoulder",
         "distractors": {
@@ -197,10 +197,11 @@
           "trap": [
             "Forearm across waist, below the leg"
           ]
-        }
+        },
+        "id": "d8edfa9f"
       },
       {
-        "question": "Hindulotine defense: what makes turning your head against the closed enclosure hazardous?",
+        "question": "Hindulotine, enclosure closed: what makes turning your head hazardous?",
         "answer": "Avoid twisting the head against a fixed leg-and-arm enclosure.",
         "answer_line": "The loop fixes a neck being turned",
         "distractors": {
@@ -211,10 +212,11 @@
           "trap": [
             "Knee support sends force into chest"
           ]
-        }
+        },
+        "id": "f061ff2b"
       },
       {
-        "question": "Hindulotine defense: before the finishing hands join, where should your frame work?",
+        "question": "Hindulotine defense: where does your frame go before their hands join?",
         "answer": "Use an inside hand frame before the attacker connects the finishing grip.",
         "answer_line": "Inside the closing hand connection",
         "distractors": {
@@ -225,10 +227,11 @@
           "trap": [
             "Post behind before blocking the hand"
           ]
-        }
+        },
+        "id": "fe45bc9f"
       },
       {
-        "question": "Hindulotine defense: why doesn't clearing the lower leg prove the choke has opened?",
+        "question": "Hindulotine, top: what can still hold after you clear the lower leg?",
         "answer": "The lower-body pass can leave the hands and raised leg enclosing the neck. Check that connection rather than treating a new hip position as a release.",
         "answer_line": "The upper neck enclosure can remain",
         "distractors": {
@@ -239,10 +242,11 @@
           "trap": [
             "Side position forces hands apart"
           ]
-        }
+        },
+        "id": "515f8f58"
       },
       {
-        "question": "Hindulotine defense: what must loosen before you withdraw your head and raise your shoulders?",
+        "question": "Hindulotine defense: what must loosen before you pull your head out?",
         "answer": "Move the head and shoulders free after the hand and high-leg controls have loosened.",
         "answer_line": "The hand grip and the high-leg clamp",
         "distractors": {
@@ -253,10 +257,11 @@
           "trap": [
             "Only hips, hands and foot unchanged"
           ]
-        }
+        },
+        "id": "294df75c"
       },
       {
-        "question": "Hindulotine defense: why should a secured choke be stopped before dizziness?",
+        "question": "Hindulotine, top: why stop a secured choke before you feel dizzy?",
         "answer": "Do not wait for dizziness or severe pain before stopping a choke attempt.",
         "answer_line": "Neck pressure can impair awareness",
         "distractors": {
@@ -267,10 +272,11 @@
           "trap": [
             "A free hand allows a later escape"
           ]
-        }
+        },
+        "id": "b3c42b06"
       },
       {
-        "question": "Hindulotine defense: where is the attacker's raised knee as the arm circles toward you?",
+        "question": "Hindulotine, their arm circles toward you: where is their raised knee?",
         "answer": "The bottom player is on the back or hip with the raised rubber-guard knee close to the torso.",
         "answer_line": "Close to their torso in high guard",
         "distractors": {
@@ -281,10 +287,11 @@
           "trap": [
             "Locked straight at your lower back"
           ]
-        }
+        },
+        "id": "d834262b"
       },
       {
-        "question": "Hindulotine defense: what separates this enclosure from an ordinary front-headlock guillotine?",
+        "question": "Hindulotine: what sets it apart from a front-headlock guillotine?",
         "answer": "Hindu Control is the holding configuration; Hindulotine names the choke applied from it. The raised leg contributes to head control, so an ordinary front-headlock guillotine does not by itself establish this position.",
         "answer_line": "A raised guard leg controls the head",
         "distractors": {
@@ -295,7 +302,8 @@
           "trap": [
             "Arm-in choke without any raised leg"
           ]
-        }
+        },
+        "id": "92e977cf"
       }
     ],
     "clips": []
@@ -504,7 +512,7 @@
     ],
     "flashcards": [
       {
-        "question": "Hindu Control: how do you make room for the arm while supporting the raised knee?",
+        "question": "Hindu Control: how do you make room for the arm and support the knee?",
         "answer": "Hug the knee and turn onto the hip to create room for the arm path.",
         "answer_line": "Hug the knee and turn onto your hip",
         "distractors": {
@@ -515,7 +523,8 @@
           "trap": [
             "Drop the knee while reaching up"
           ]
-        }
+        },
+        "id": "609510b0"
       },
       {
         "question": "Hindu Control: which route does your controlling arm take?",
@@ -532,7 +541,7 @@
         }
       },
       {
-        "question": "Hindu Control: before reaching for the second hand, what should already be stable?",
+        "question": "Hindu Control: what do you hold before reaching for the second hand?",
         "answer": "Hold the head and leg enclosure without finishing pressure before seeking the second hand.",
         "answer_line": "Head held in the arm-and-leg loop",
         "distractors": {
@@ -543,10 +552,11 @@
           "trap": [
             "Head contact with no knee support"
           ]
-        }
+        },
+        "id": "d75bf5ff"
       },
       {
-        "question": "Hindulotine: how do the early and later demonstrations differ in their hand connection?",
+        "question": "Hindulotine: how does the early hand grip differ from the later one?",
         "answer": "Use the grip taught by your instructor; the later S-grip teaching differs from the early reverse-gable demonstration.",
         "answer_line": "Early reverse-gable; later S-grip",
         "distractors": {
@@ -557,10 +567,11 @@
           "trap": [
             "Double wrists, then plain gable"
           ]
-        }
+        },
+        "id": "42e845cf"
       },
       {
-        "question": "Hindu Control: which connection decides whether the neck stays restrained after the lower-leg pass?",
+        "question": "Hindu Control, lower leg passed: which connection keeps the neck held?",
         "answer": "Check the retained high leg-and-arm connection. A lower-body pass can occur while this upper enclosure remains closed.",
         "answer_line": "The upper enclosure around the head",
         "distractors": {
@@ -571,7 +582,8 @@
           "trap": [
             "The passing knee beyond the hip"
           ]
-        }
+        },
+        "id": "badd0119"
       },
       {
         "question": "Hindulotine: what must you release when your partner taps?",
@@ -588,7 +600,7 @@
         }
       },
       {
-        "question": "Hindu Control: where should your raised knee stay relative to your trunk?",
+        "question": "Hindu Control: where is your raised knee relative to your torso?",
         "answer": "The bottom player is on the back or hip with the raised rubber-guard knee close to the torso.",
         "answer_line": "Close beside your torso for support",
         "distractors": {
@@ -599,10 +611,11 @@
           "trap": [
             "Wide while the ankle is pulled in"
           ]
-        }
+        },
+        "id": "d2420b74"
       },
       {
-        "question": "Hindu Control: what changes when the holding configuration becomes a Hindulotine attempt?",
+        "question": "Hindu Control to Hindulotine: what changes when the choke starts?",
         "answer": "Hindu Control is the holding configuration; Hindulotine names the choke applied from it. The raised leg contributes to head control, so an ordinary front-headlock guillotine does not by itself establish this position.",
         "answer_line": "The enclosure loads the neck",
         "distractors": {
@@ -613,7 +626,8 @@
           "trap": [
             "Knee unsupported; foot pulled away"
           ]
-        }
+        },
+        "id": "e4c98425"
       }
     ],
     "clips": []

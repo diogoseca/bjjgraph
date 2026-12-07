@@ -50,7 +50,7 @@ description: "How to defend against Choke from Crucifix in BJJ. Recognition, esc
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the first defensive priority when you recognize a choke attempt from crucifix bottom?",
+      "name": "Crucifix, bottom, choke coming: what is your first defensive priority?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The first priority is immediate neck protection through aggressive chin tuck to the chest and shoulder elevation toward the ears. This creates physical barriers that prevent the attacker's forearm from sliding under your chin. Because both arms are trapped, you cannot use traditional grip-fighting defense, so your neck positioning is your primary and often only line of defense against the choke. This must happen instantly upon recognition - every second of delay allows the attacker to improve their choking angle and insertion depth."
@@ -58,7 +58,7 @@ description: "How to defend against Choke from Crucifix in BJJ. Recognition, esc
     },
     {
       "@type": "Question",
-      "name": "Why is freeing a trapped arm more important than directly fighting the choking grip?",
+      "name": "Crucifix choke: why free a trapped arm before fighting the grip?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "With both arms trapped by the attacker's legs, you lack the range of motion and leverage to effectively reach or strip the choking grip. Attempting to fight the choke with trapped arms wastes energy on an impossible task. Freeing even one arm restores your ability to create defensive frames, strip grips, protect your neck with your hand, and execute standard back escape sequences. Arm freedom is the prerequisite that enables all other defensive options. The correct hierarchy is: protect neck with chin, extract an arm, then fight the choke with your freed hand."
@@ -66,7 +66,7 @@ description: "How to defend against Choke from Crucifix in BJJ. Recognition, esc
     },
     {
       "@type": "Question",
-      "name": "When is the optimal moment to attempt an escape from the crucifix during a choke attempt?",
+      "name": "Crucifix, choke attempt: when is the best moment to escape?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The optimal escape window occurs when the attacker commits both hands to the choking sequence and shifts their weight forward to insert their arm under your chin. During this transition, their leg pressure on your trapped arms often decreases momentarily as their focus and body mechanics shift toward the choke finish. This brief reduction in leg control creates the highest-probability window for arm extraction through hip rotation and angle change. Timing your defensive movement to this weight shift rather than fighting against fully consolidated control dramatically increases escape success rates."
@@ -82,7 +82,7 @@ description: "How to defend against Choke from Crucifix in BJJ. Recognition, esc
     },
     {
       "@type": "Question",
-      "name": "How does the forward roll escape work against a crucifix choke, and what are its risks?",
+      "name": "Crucifix choke: when does the forward roll escape work?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The forward roll involves using your hips and legs to generate momentum rolling toward the attacker and over your own shoulder, aiming to tumble through the crucifix structure and break the arm traps. This works best when the attacker has a high base with their hips elevated above your shoulder line, as their elevated position provides space for the rolling motion. The primary risk is that a well-positioned attacker can follow the roll and transition to mounted crucifix, which provides even greater control and choking angles. The roll should only be attempted when the attacker's base is compromised and before the choke is deeply seated. It is a high-commitment escape that either works decisively or worsens your position."

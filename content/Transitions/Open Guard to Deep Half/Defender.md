@@ -56,7 +56,7 @@ description: "How to defend against Open Guard to Deep Half in BJJ. Recognition 
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest cue your opponent is entering deep half from open guard?",
+      "name": "Open Guard, top: what is the earliest cue they're entering deep half?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is the combination of a strong hip escape creating a 45-degree angle with their hips and simultaneous gripping of your pants at the knee or ankle. This setup precedes the dive by one to two seconds and is your best intervention window. If you wait until their head begins dropping below your hip line, the entry is already significantly progressed and harder to prevent."
@@ -64,7 +64,7 @@ description: "How to defend against Open Guard to Deep Half in BJJ. Recognition 
     },
     {
       "@type": "Question",
-      "name": "Why is driving your weight forward the wrong response when you feel your opponent diving underneath?",
+      "name": "Open Guard defending, they dive under: what does driving forward do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Forward pressure loads your weight directly onto the frame your opponent is building underneath you, which is exactly what powers their sweep mechanics from deep half. Their deep underhook and shoulder wedge are designed to redirect your downward force into lateral sweeping leverage. By driving forward, you are essentially providing the energy they need to complete high-percentage sweeps like the old school and waiter variations."
@@ -72,7 +72,7 @@ description: "How to defend against Open Guard to Deep Half in BJJ. Recognition 
     },
     {
       "@type": "Question",
-      "name": "They are partway into deep half but lack the underhook: what is your optimal response?",
+      "name": "Deep Half Guard, top, they lack the underhook: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "This is the critical window to prevent deep half from being established. Immediately drive crossface pressure into their face and jaw to flatten their upper body against the mat. Simultaneously drop your near knee toward the mat to block further threading and widen your base with your free leg. Focus on preventing the deep underhook from being secured — without it, the position has no offensive foundation and you can begin passing from half guard top."
@@ -80,7 +80,7 @@ description: "How to defend against Open Guard to Deep Half in BJJ. Recognition 
     },
     {
       "@type": "Question",
-      "name": "How should you extract your trapped leg after your opponent fully establishes deep half guard?",
+      "name": "Deep Half, they have it set: how do you extract your trapped leg?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Use a slow, circular extraction motion rather than explosive pulling. First establish strong crossface pressure and widen your base with your free leg. Then work your trapped knee upward, backward, and then out in a circular path while maintaining constant crossface and hip pressure. Explosive straight-back pulling creates the momentum shifts that facilitate their sweeps. The methodical circular extraction denies them the dynamic energy they need."
@@ -88,7 +88,7 @@ description: "How to defend against Open Guard to Deep Half in BJJ. Recognition 
     },
     {
       "@type": "Question",
-      "name": "What defensive grip is the highest priority once your opponent reaches deep half guard?",
+      "name": "Deep Half Guard, top: which control do you get first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Crossface control is the absolute highest priority. Whether using your forearm across their jaw or your shoulder driving into their face, crossface limits their ability to look up, adjust angles, and generate the rotation needed for sweeps. Without crossface, all other defensive measures become significantly less effective because the bottom player can freely position and time their attacks. Establish crossface before attempting any leg extraction."

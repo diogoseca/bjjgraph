@@ -407,7 +407,7 @@
     },
     "flashcards": [
       {
-        "question": "They two-on-one your choking arm to peel the seatbelt — what adjustment keeps your control?",
+        "question": "Rear Clinch, they two-on-one your seatbelt arm: what do you do?",
         "answer": "Switch to a bodylock configuration by sliding the threatened arm down to their waist and clasping hands around their midsection. This removes the arm from the vulnerable position while maintaining chest-to-back connection. Simultaneously drive your hips forward to prevent them from creating space during the grip transition, and look to re-establish the seatbelt once their hand fighting resets.",
         "answer_line": "Slide to bodylock, drive hips in",
         "distractors": {
@@ -418,10 +418,11 @@
           "trap": [
             "Release the arm and back off"
           ]
-        }
+        },
+        "id": "c9f8c004"
       },
       {
-        "question": "Which grips maintain Standing Rear Clinch, and what is the hierarchy between them?",
+        "question": "Standing Rear Clinch: what is the grip order, from best to least?",
         "answer": "The three primary grip configurations are seatbelt (one arm over shoulder, one under armpit), bodylock (both arms around waist with hands clasped), and collar ties (gi-specific collar and lapel control). The seatbelt is highest priority as it controls the upper body and creates submission threats. The bodylock is the most secure for takedowns and preventing separation. Collar ties offer distance management in gi. You must flow between all three as the opponent defends each.",
         "answer_line": "Seatbelt top, then bodylock, ties",
         "distractors": {
@@ -432,10 +433,11 @@
           "trap": [
             "Any grip works equally well"
           ]
-        }
+        },
+        "id": "2ef19787"
       },
       {
-        "question": "You have a bodylock standing and they drop and sit to guard — how do you keep your advantage?",
+        "question": "Standing bodylock, they drop and sit to guard: what do you do?",
         "answer": "Follow them to the ground immediately by stepping your hips to the side and executing a bodylock pass, driving your shoulder into their back as they descend. Do not release the bodylock grip. Use your chest-to-back pressure to prevent them from establishing guard hooks. If they manage to sit, transition to a bodylock pass to side control by walking your hips around their seated guard before they can recover and establish defensive frames.",
         "answer_line": "Follow down, bodylock pass",
         "distractors": {
@@ -446,10 +448,11 @@
           "trap": [
             "Let go and posture up standing"
           ]
-        }
+        },
+        "id": "24ee257b"
       },
       {
-        "question": "How should weight be distributed between your feet when maintaining Standing Rear Clinch?",
+        "question": "Standing Rear Clinch: how do you place your weight on your feet?",
         "answer": "Weight should be on the balls of both feet with knees slightly bent, approximately 60% of your weight driving forward into the opponent through chest-to-back pressure and 40% maintaining your own base. Avoid going flat-footed or loading onto your heels, as this kills your ability to follow movement. Your feet should be staggered slightly with one foot forward to create a stable triangular base that allows you to follow the opponent in any direction while maintaining heavy forward pressure.",
         "answer_line": "Balls of feet, 60% pressure forward",
         "distractors": {
@@ -460,10 +463,11 @@
           "trap": [
             "Lean back onto your heels"
           ]
-        }
+        },
+        "id": "2f152c22"
       },
       {
-        "question": "Why offset your hips to one side in Standing Rear Clinch, and which side is preferable?",
+        "question": "Standing Rear Clinch: which side do you offset your hips toward?",
         "answer": "Hips directly behind the opponent allow them to sit straight back onto you, creating a scramble or reversal. Offsetting to one side at roughly 45 degrees prevents this by forcing them to turn into your pressure before they can sit. The preferable side depends on your grip configuration: with a seatbelt, offset toward the underhook side (arm under their armpit) because this creates superior leverage for mat returns and makes it harder for them to peel your choking arm. This angle also loads your weight diagonally across their back.",
         "answer_line": "45° offset toward underhook side",
         "distractors": {
@@ -474,10 +478,11 @@
           "trap": [
             "Square hips directly behind them"
           ]
-        }
+        },
+        "id": "02936c0f"
       },
       {
-        "question": "Standing rear clinch: they spin aggressively to face you — what is your counter?",
+        "question": "Standing Rear Clinch, they spin to face you: what is your counter?",
         "answer": "Circle in the same direction as their spin to maintain your position behind them, using your chest connection as the pivot point. Keep your hips tight and follow their rotation step-for-step. If they generate significant momentum, use that energy to execute a snap down to front headlock as they turn, converting their rotational force into a level change that puts them in a disadvantageous position. The key is never fighting their spin head-on but rather matching or redirecting it.",
         "answer_line": "Circle with the spin, or snap down",
         "distractors": {
@@ -488,10 +493,11 @@
           "trap": [
             "Fight the spin head-on"
           ]
-        }
+        },
+        "id": "8d409378"
       },
       {
-        "question": "How do you manage energy expenditure in Standing Rear Clinch during a long competition match?",
+        "question": "Standing Rear Clinch, long match: how do you save energy?",
         "answer": "Use structural pressure rather than muscular effort by letting your body weight do the work through chest-to-back connection and hip positioning. Avoid squeezing grips with maximum force continuously; instead, maintain moderate grip tension and pulse tighter only when the opponent initiates escapes. Keep your breathing controlled and use the position to rest relative to your opponent, who is carrying your weight and fighting to escape. Transition to ground control within 30-90 seconds rather than stalling in the standing clinch indefinitely, as prolonged standing grappling drains both players.",
         "answer_line": "Structural pressure, not muscling",
         "distractors": {
@@ -502,10 +508,11 @@
           "trap": [
             "Sit to guard to rest"
           ]
-        }
+        },
+        "id": "f2bab1f0"
       },
       {
-        "question": "Rear clinch: they open six inches of space but you keep a waist grip — how do you recover control?",
+        "question": "Rear Clinch, space opens, waist grip kept: how do you recover?",
         "answer": "Immediately close the gap by driving your hips forward and re-establishing chest-to-back contact before they can turn or create more space. Use the remaining waist grip as an anchor point and step your feet closer while pulling their hips back toward you. Once chest contact is re-established, secure a second grip (seatbelt or second arm around waist) and re-angle your hips to the side. If you cannot close the gap, use the single grip to transition to a different attack like a mat return or bodylock takedown rather than fighting to hold a deteriorating position.",
         "answer_line": "Drive hips in, close the gap fast",
         "distractors": {
@@ -516,7 +523,8 @@
           "trap": [
             "Let go and re-shoot from distance"
           ]
-        }
+        },
+        "id": "473de011"
       }
     ],
     "clips": [
@@ -545,7 +553,7 @@
     "overview": "Standing Rear Clinch Bottom is the urgent defensive position you occupy when an opponent has attached chest-to-back behind you while you are still on your feet, threatening rear takedowns, mat returns, and standing chokes before the fight even reaches the ground. Unlike ground-based back defense where hooks and a seatbelt pin you in place, the standing variant keeps your feet under you, which is both your greatest asset and your biggest liability: you retain the mobility to switch, turn, and sprawl, but you are also one level change away from being lifted and dumped into bottom back control with hooks already threatening.\n\nThe defensive priority sequence is strict and non-negotiable: protect the neck first, attack the grip second, lower the base third, and only then create the hip angle that lets you switch or turn to face the opponent. Skipping ahead—reaching for legs while a choking arm is live, or spinning before the grip is compromised—is the single most common way bottom players turn a recoverable position into a finished one. Because the opponent's control rests on three pillars (their locked grip, their chest-to-back pressure, and their hip alignment behind you), breaking any one pillar cascades into weakening the others and opens your escape window.\n\nTime is the defining constraint. Every second the opponent spends consolidating—settling their weight, offsetting their hips, deepening a seatbelt—shrinks your odds dramatically, which is why elite defense is proactive hand-fighting and immediate level change rather than waiting to feel what the attacker does. For the serious no-gi and MMA competitor this is a must-own skill set, since standing back exposure happens constantly off failed shots, scrambles, and guard-pull attempts; the ability to reliably escape here is what prevents a momentary lapse from becoming a match-ending sequence through the rear naked choke or a completed back take.",
     "flashcards": [
       {
-        "question": "What is your first priority the instant an opponent locks a standing rear clinch behind you?",
+        "question": "Standing Rear Clinch, they lock it: what is your first priority?",
         "answer": "Protect your neck. If a seatbelt arm is crossing your throat, control that choking arm with a two-on-one grip and tuck your chin before attempting any escape. The standing rear naked choke is the fastest finish available here, so it must be neutralized before you fight the body lock, lower your base, or try to switch out.",
         "answer_line": "Protect neck, tuck chin, two-on-one",
         "distractors": {
@@ -556,10 +564,11 @@
           "trap": [
             "Fight the bodylock grip first"
           ]
-        }
+        },
+        "id": "b29dfb5c"
       },
       {
-        "question": "Why must you lower your base before trying to break the grip or switch out?",
+        "question": "Rear Clinch: why lower your base before breaking grip or switching?",
         "answer": "Dropping your knees and hips does three things: it makes you far harder to lift for a suplex or mat return, it gives you a pivot point below the opponent's grip line to generate switch leverage, and it counters their forward pressure. Staying tall keeps you one level change away from being dumped into bottom back control.",
         "answer_line": "Hard to lift, gives switch leverage",
         "distractors": {
@@ -570,10 +579,11 @@
           "trap": [
             "Stand tall to see the escape route"
           ]
-        }
+        },
+        "id": "48967127"
       },
       {
-        "question": "They shift weight to one side for a takedown — how do you turn that into your escape?",
+        "question": "Rear Clinch, they shift weight for a takedown: how do you escape?",
         "answer": "Use their committed weight shift as the trigger for a standing switch. Drop your level, reach your near arm back to anchor behind their hip or thigh, and explosively rotate toward them. Their forward and lateral momentum carries them past your center line as you pivot underneath, converting their attack into a reversal toward a clinch or rear control of your own.",
         "answer_line": "Switch off their weight shift",
         "distractors": {
@@ -584,10 +594,11 @@
           "trap": [
             "Pull straight forward to escape"
           ]
-        }
+        },
+        "id": "712c3a0d"
       },
       {
-        "question": "What is the mechanical difference between pulling straight forward to escape and stepping laterally?",
+        "question": "Rear Clinch: how does a side step differ from pulling straight?",
         "answer": "Pulling straight forward preserves the opponent's chest-to-back alignment—they simply walk their hips forward and stay glued to your back. Stepping laterally creates a hip angle that forces them to rotate their entire body to follow, opening a timing gap. Lateral movement attacks the structural weakness of the clinch; linear retreat attacks its strength.",
         "answer_line": "Lateral step forces them to rotate",
         "distractors": {
@@ -598,10 +609,11 @@
           "trap": [
             "Pull straight forward to escape"
           ]
-        }
+        },
+        "id": "4a749516"
       },
       {
-        "question": "When turning in to face the opponent, which way should you rotate and why?",
+        "question": "Standing Rear Clinch: which way do you rotate to face them?",
         "answer": "Always turn toward the underhook side—the side where your arm is already under the opponent's arm. Rotating that direction lets you emerge with an active underhook and structural control in the resulting clinch. Turning toward the overhook side traps your arm, gifting the opponent a gift-wrap or an easy re-take of the back.",
         "answer_line": "Turn toward your underhook side",
         "distractors": {
@@ -612,10 +624,11 @@
           "trap": [
             "Yank your underhook arm free first"
           ]
-        }
+        },
+        "id": "54e74c20"
       },
       {
-        "question": "The opponent is driving forward hard, trying to run you to the mat—what are your two main options?",
+        "question": "Rear Clinch, they run you toward the mat: what are two main options?",
         "answer": "First, sprawl your hips back and down while hooking a leg to defend the mat return and keep both feet anchored. Second, redirect that forward drive into a snap down to front headlock: as their posture breaks over you, drop your level and steer their head down, converting their pressure into a front headlock where you control the exchange.",
         "answer_line": "Sprawl back, or snap to headlock",
         "distractors": {
@@ -626,10 +639,11 @@
           "trap": [
             "Stand tall and absorb the drive"
           ]
-        }
+        },
+        "id": "629ef90d"
       },
       {
-        "question": "How do you manage energy when stuck in a standing rear clinch against a strong opponent?",
+        "question": "Standing Rear Clinch: how do you save energy against a stronger foe?",
         "answer": "Avoid panicked, continuous thrashing, which drains your gas tank and feeds the opponent's back takes. Keep a wide, low base as your baseline survival posture, hand-fight with purpose to deny the grip, and save explosive movement for genuine windows—when the opponent shifts weight or transitions grips. Controlled urgency at the right moment beats constant maximum effort.",
         "answer_line": "Low base, save bursts for windows",
         "distractors": {
@@ -640,10 +654,11 @@
           "trap": [
             "Explode nonstop to break the grip"
           ]
-        }
+        },
+        "id": "94806bee"
       },
       {
-        "question": "Your switch is stuffed because they re-square their hips — what do you do next?",
+        "question": "Rear Clinch, your switch is stuffed as they re-square: what next?",
         "answer": "Change the plane of attack rather than forcing the same switch. Chain to a snap down if their weight comes forward, or to a counter throw if they over-commit to one side. The key principle is to keep rotating between lateral, vertical, and directional escapes so the opponent cannot settle into a pattern-based counter. Never stall halfway through a blocked pivot.",
         "answer_line": "Chain a new angle, snap or throw",
         "distractors": {
@@ -654,7 +669,8 @@
           "trap": [
             "Stall halfway through the pivot"
           ]
-        }
+        },
+        "id": "3827a517"
       }
     ],
     "state_properties": {
@@ -905,7 +921,7 @@
   },
   "flashcards_position": [
     {
-      "question": "What configuration distinguishes Standing Rear Clinch from other standing positions?",
+      "question": "Standing Rear Clinch: what sets its body position apart from others?",
       "answer": "Standing Rear Clinch is defined by one player attaching chest-to-back behind an upright opponent, with at least one arm wrapped around the upper body or waist via a seatbelt, body lock, or collar-tie grip. The rear player occupies the blind angle where the front player cannot see or square up to them, and both remain on their feet with the engagement not yet on the mat. This chest-to-back attachment while standing is what separates it from a neutral clinch, where the players face each other, and from ground back control, where hooks and body weight replace footwork as the primary pin.",
       "answer_line": "Chest-to-back, blind angle, standing",
       "distractors": {
@@ -916,10 +932,11 @@
         "trap": [
           "Grabbing collar from the front"
         ]
-      }
+      },
+      "id": "67693a44"
     },
     {
-      "question": "What are the three Standing Rear Clinch grips, and what does each prioritize?",
+      "question": "Standing Rear Clinch: what does each main grip prioritize?",
       "answer": "The three primary grips are the seatbelt (one arm over the shoulder, one under the opposite armpit), the body lock (both arms encircling the waist with clasped hands), and collar ties (gi-specific collar and lapel control). The seatbelt prioritizes upper-body control and creates the most direct choke threat, while the body lock prioritizes takedown security and preventing separation. Collar ties add distance management and posture control in the gi. Because each grip can be attacked, the connecting player must be able to flow between all three as the exchange evolves.",
       "answer_line": "Seatbelt chokes, bodylock takes down",
       "distractors": {
@@ -930,7 +947,8 @@
         "trap": [
           "Only the seatbelt grip matters"
         ]
-      }
+      },
+      "id": "4845434b"
     },
     {
       "question": "Why must the rear player's hips stay offset rather than squared directly behind them?",

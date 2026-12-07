@@ -50,7 +50,7 @@ description: "How to defend the Double Unders entry from Open Guard bottom in BJ
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the single most important moment to recognize when defending the Double Unders entry?",
+      "name": "Double Unders defense: what moment do you most need to recognize?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The moment the passer clears your feet off their hips and steps forward to close distance to your thighs. This is the alarm that the underhook entry is imminent. Acting in that narrow window - framing on the hip and inserting a knee shield before both arms are under your thighs - is far easier than escaping a fully locked and stacked control after the hands have clasped."
@@ -66,7 +66,7 @@ description: "How to defend the Double Unders entry from Open Guard bottom in BJ
     },
     {
       "@type": "Question",
-      "name": "How can the passer's commitment of both arms under your legs be turned against them?",
+      "name": "Defending Double Unders, both their arms under your legs: what now?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Because both of the passer's arms are buried under your legs, they cannot post, which leaves their back and their balance exposed. Before their hands clasp and their head anchors, you can dive your head below their hip line into deep half guard, or bridge sharply toward the open side to tip their unpostable base over and come up on top. Their commitment becomes your reversal opportunity."

@@ -74,7 +74,7 @@ description: "How to execute Single Leg X Sweep in BJJ. Attacking perspective wi
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What are the two primary components that create the X-frame structure in Single Leg X Guard?",
+      "name": "Single Leg X Guard: what two leg positions make the X-frame?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The bottom leg hooked behind the opponent's knee and the top leg extended across their hip or lower abdomen. These two legs create opposing forces that form an X-configuration, allowing you to control both the captured leg and the opponent's posture simultaneously."
@@ -82,7 +82,7 @@ description: "How to execute Single Leg X Sweep in BJJ. Attacking perspective wi
     },
     {
       "@type": "Question",
-      "name": "Why is it important to break the opponent's posture before initiating the sweep?",
+      "name": "Single Leg X Sweep: what does breaking their posture first do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Breaking posture eliminates the opponent's ability to maintain an upright base and post their hands effectively. When their upper body is pulled forward and down, their weight shifts forward over the captured leg, making it impossible for them to maintain balance when you elevate that leg. An upright opponent can easily step back or base out to counter the sweep."
@@ -90,7 +90,7 @@ description: "How to execute Single Leg X Sweep in BJJ. Attacking perspective wi
     },
     {
       "@type": "Question",
-      "name": "Your opponent successfully steps their captured leg back to create distance - how do you respond?",
+      "name": "Single Leg X Guard, they step the trapped leg back: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Maintain connection with your bottom leg hook and immediately scoot your hips forward to follow their movement, re-establishing your frames and tension. If they create too much distance to maintain Single Leg X, transition to standing guard, technical stand-up, or convert to a different guard retention system rather than losing the position entirely."
@@ -98,7 +98,7 @@ description: "How to execute Single Leg X Sweep in BJJ. Attacking perspective wi
     },
     {
       "@type": "Question",
-      "name": "How does the Single Leg X Sweep differ biomechanically from arm-drag based sweeps?",
+      "name": "Single Leg X Sweep: how does the force differ from arm-drag sweeps?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The Single Leg X Sweep generates force primarily through leg extension and elevation rather than pulling with the upper body. Your legs create approximately 80% of the sweeping force by extending into the opponent's hips and elevating their captured leg, while your arms serve mainly to guide and control posture. This creates a more powerful lever system that doesn't rely on grip strength or arm strength, making it effective even against larger opponents."
@@ -114,7 +114,7 @@ description: "How to execute Single Leg X Sweep in BJJ. Attacking perspective wi
     },
     {
       "@type": "Question",
-      "name": "What are the primary follow-up options after successfully completing the Single Leg X Sweep?",
+      "name": "Single Leg X Sweep: what are your main follow-ups after the sweep?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "After sweeping, you can advance to side control or mount by passing their guard, maintain leg entanglement to attack kneebar or other leg locks, transition to back control if they turn away, or establish top half guard if they recover partial guard. The choice depends on your positional hierarchy priorities, the ruleset, and how the opponent defends during the sweep completion."

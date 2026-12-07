@@ -474,7 +474,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the earliest cue that your opponent is switching from inside ashi to outside ashi?",
+        "question": "Inside to outside ashi, defending: what is the earliest cue?",
         "answer": "The earliest cue is feeling the attacker's hips begin to rotate away from the inside angle toward the outside of your trapped leg. This hip rotation precedes the actual leg switch and signals the directional change in their body alignment. You may also notice reduced pressure from their inside leg across your hip as it begins to withdraw. Reacting to the hip rotation rather than waiting for the leg switch gives you the maximum time to execute your defensive response.",
         "answer_line": "Hips rotate away from inside",
         "distractors": {
@@ -485,10 +485,11 @@
           "trap": [
             "Wait for the full leg switch"
           ]
-        }
+        },
+        "id": "9bc0a840"
       },
       {
-        "question": "Why is the inside-to-outside ashi switch a better escape window than defending locked outside ashi?",
+        "question": "Inside to outside ashi: why is the switch the best time to escape?",
         "answer": "During the transition, the attacker's figure-four triangle is temporarily loosened as they reconfigure their legs. This brief looseness creates the only moment where the structural integrity of the entanglement is compromised. Once outside ashi is fully established with a tight triangle, the escape requires overcoming complete positional control. The transition window may last less than one second, but it represents a significantly higher probability of successful escape than fighting a fully locked position.",
         "answer_line": "Triangle loosens during switch",
         "distractors": {
@@ -499,10 +500,11 @@
           "trap": [
             "Fight the locked position instead"
           ]
-        }
+        },
+        "id": "01b6c561"
       },
       {
-        "question": "You miss the escape window during their switch to outside ashi. What is your next priority?",
+        "question": "Outside ashi, escape window missed: what do you do next?",
         "answer": "If you cannot escape during the transition window, immediately prioritize hiding your heel by rotating your knee inward and tucking your foot toward your body. The outside ashi configuration provides direct access to outside heel hooks, which are the primary danger. By protecting the heel first, you buy time to work a systematic escape from the established outside ashi position. Additionally, establish frames with your free leg and hands to prevent the attacker from closing distance for finishing mechanics.",
         "answer_line": "Hide the heel, tuck foot in",
         "distractors": {
@@ -513,10 +515,11 @@
           "trap": [
             "Extend leg straight to power out"
           ]
-        }
+        },
+        "id": "ab345b89"
       },
       {
-        "question": "How does defending the inside-to-outside ashi switch differ from defending a direct outside entry?",
+        "question": "Inside to outside ashi, defending: what sets it apart from direct?",
         "answer": "The key difference is the vulnerability window. A direct outside ashi entry typically occurs from a scramble or guard pass where the attacker establishes control in one motion. The transition from inside to outside ashi requires the attacker to disassemble one configuration before establishing another, creating a brief gap in control. Your defensive strategy should specifically exploit this gap, which does not exist in direct entries. The transition also telegraphs the direction change through recognizable hip rotation cues.",
         "answer_line": "Transition creates a control gap",
         "distractors": {
@@ -527,7 +530,8 @@
           "trap": [
             "No real difference exists"
           ]
-        }
+        },
+        "id": "6486eb94"
       }
     ],
     "training_progressions": [

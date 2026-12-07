@@ -56,7 +56,7 @@ description: "Defend against the Underhook Sweep from Dogfight in BJJ. Learn to 
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest and most reliable recognition cue that the Underhook Sweep is being set up?",
+      "name": "Dogfight, defending: what is the earliest cue of the Underhook Sweep?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest and most reliable cue is the opponent's free hand reaching across to control your far hip, far knee, or far ankle. While increased underhook pressure can indicate a sweep, it could also indicate a back take or general position fight. The free hand reaching for far-side control is the clearest specific indicator of the underhook sweep, as no other dogfight attack requires this particular grip setup."
@@ -64,7 +64,7 @@ description: "Defend against the Underhook Sweep from Dogfight in BJJ. Learn to 
     },
     {
       "@type": "Question",
-      "name": "Why is proactive base maintenance more effective than reactive posting against this sweep?",
+      "name": "Dogfight, defending the Underhook Sweep: when must your base be set?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The underhook sweep relies on an explosive drive that generates momentum rapidly. Once the drive initiates and your weight begins shifting past the tipping point, reactive posting arrives too late to generate sufficient counterforce. Proactive base maintenance means your far-side post is already established before the drive begins, distributing your weight across a stable triangle that can absorb the force without requiring a rapid positional adjustment under pressure."
@@ -72,7 +72,7 @@ description: "Defend against the Underhook Sweep from Dogfight in BJJ. Learn to 
     },
     {
       "@type": "Question",
-      "name": "They have a deep underhook and just grabbed your far knee in dogfight: immediate priority?",
+      "name": "Dogfight, deep underhook plus far-knee grab: what is your priority?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Your immediate priority is stripping their free hand from your far knee before they can initiate the drive. Once they have both the deep underhook and far-side control, all sweep prerequisites are met and the probability of a successful sweep increases dramatically. Use your near-side hand to peel their grip while simultaneously widening your base and driving your whizzer downward. If you cannot strip the grip in time, immediately drive forward with maximum crossface pressure to flatten them before they can execute the explosive drive phase."
@@ -80,7 +80,7 @@ description: "Defend against the Underhook Sweep from Dogfight in BJJ. Learn to 
     },
     {
       "@type": "Question",
-      "name": "How do you balance defending the underhook sweep without exposing yourself to the back take?",
+      "name": "Dogfight, bottom: how do you stop the sweep without giving the back?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The key is using your whizzer and crossface as your primary defense rather than relying solely on far-side posting. A wide far-side post defends the sweep effectively but exposes your back. Instead, keep your whizzer active and pulling downward to limit underhook depth, drive crossface pressure to collapse posture, and maintain your far-side post at moderate width rather than maximum extension. This balanced defensive posture addresses both the sweep and back take threats simultaneously without overcommitting to either."
@@ -88,7 +88,7 @@ description: "Defend against the Underhook Sweep from Dogfight in BJJ. Learn to 
     },
     {
       "@type": "Question",
-      "name": "What is the best counter-attack available when you successfully defend the Underhook Sweep?",
+      "name": "Dogfight, you defended the Underhook Sweep: what is your best counter?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The best counter-attack is to immediately drive forward with whizzer and crossface pressure to flatten the opponent back to half guard bottom. After a failed sweep attempt, the sweeper's weight is typically shifted forward and off-balance from the drive, creating a window where forward pressure can collapse their posture before they can reset to neutral dogfight. This counter converts a defensive success into an offensive opportunity by taking advantage of the opponent's post-sweep vulnerability."

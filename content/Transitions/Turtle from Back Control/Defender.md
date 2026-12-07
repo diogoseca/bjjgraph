@@ -56,7 +56,7 @@ description: "Master defending against turtle escapes from back control in BJJ. 
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest indication that your opponent is preparing to escape back control to turtle?",
+      "name": "Back control: what first shows they will escape to turtle?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is a change in their hand fighting behavior, specifically when they transition from purely defensive two-on-one neck protection to actively trying to strip your seatbelt grip or control your wrists. This signals they are preparing to address your hooks next, as the escape requires sequential dismantling of your control points starting with upper body grip neutralization."
@@ -64,7 +64,7 @@ description: "Master defending against turtle escapes from back control in BJJ. 
     },
     {
       "@type": "Question",
-      "name": "Your opponent strips your near-side hook - should you fight to re-insert it or transition to mount?",
+      "name": "Back control, they strip your near hook: what decides your choice?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "This depends on your remaining controls. If your seatbelt is still tight and they have not created significant angle with their hips, fight to re-insert the hook by driving your knee back inside their thigh. If they have already begun turning their hips and your seatbelt is compromised, transition to mount immediately by walking your top leg over their body, as fighting for a lost hook wastes the window for mount."
@@ -72,7 +72,7 @@ description: "Master defending against turtle escapes from back control in BJJ. 
     },
     {
       "@type": "Question",
-      "name": "When is the best moment to attack the rear naked choke as they escape to turtle?",
+      "name": "Back control, turtle escape: when do you attack the rear naked choke?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The optimal moment is when the opponent moves their hands from your choking arm to address your hooks. This defensive hand transition creates a 1-2 second window where their neck is unprotected while their hands are occupied with hook fighting. Recognize this hand movement and immediately advance the choking arm behind their neck. Even if the choke does not finish, it forces them to abandon the escape and return to neck defense."
@@ -80,7 +80,7 @@ description: "Master defending against turtle escapes from back control in BJJ. 
     },
     {
       "@type": "Question",
-      "name": "How does switching to body triangle configuration affect your ability to prevent the turtle escape?",
+      "name": "Body triangle, back escape: what does it do to their hips?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Body triangle provides vastly superior hip control compared to standard hooks, making the hip escape phase of the turtle escape nearly impossible to execute. The locked leg configuration prevents the opponent from extending their legs to strip hooks and maintains constant compression around their waist. However, the transition itself requires briefly loosening hook control, and the opponent can target the locked ankle to relieve pressure if they turn toward the locked-leg side."
@@ -88,7 +88,7 @@ description: "Master defending against turtle escapes from back control in BJJ. 
     },
     {
       "@type": "Question",
-      "name": "How should you shift your weight from back control as they start hip escaping?",
+      "name": "Back Control, they start hip escaping: how do you shift your weight?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Drive your weight forward and down through your chest, angling the pressure toward the mat on the side the opponent is trying to hip escape toward. This creates downward resistance against their lateral hip movement. Simultaneously squeeze your hooks tighter and pull with your seatbelt in the opposite direction of their hip escape. The goal is to make their hip escape feel like they are dragging your entire body weight with them."

@@ -84,7 +84,7 @@ description: "How to execute Explosive Bridge to Turtle in BJJ. Attacking perspe
     },
     {
       "@type": "Question",
-      "name": "Why must the bridge be directed laterally toward the trapped arm side rather than straight up?",
+      "name": "Explosive Bridge to Turtle: why bridge toward the trapped arm, not up?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "A lateral bridge toward the trapped arm creates both the space needed for arm extraction AND the rotational momentum required to complete the turn to turtle. Bridging straight up only lifts opponent temporarily without creating extraction angle or turning momentum. The diagonal direction makes the opponent's leg control mechanically weaker and sets up the natural rotation into turtle position."
@@ -92,7 +92,7 @@ description: "How to execute Explosive Bridge to Turtle in BJJ. Attacking perspe
     },
     {
       "@type": "Question",
-      "name": "In mounted crucifix bottom, they flatten your hips when you bridge: how do you adjust?",
+      "name": "Mounted Crucifix bottom, they flatten your hips on a bridge: what now?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Wait for their attack setup, as any submission attempt requires them to shift weight forward or adjust position, compromising their base. Alternatively, fake the bridge one direction to draw their weight, then explosively commit the opposite direction. You can also chain small movements to bait reactions before committing to the explosive attempt when their counter-positioning creates vulnerability."
@@ -100,7 +100,7 @@ description: "How to execute Explosive Bridge to Turtle in BJJ. Attacking perspe
     },
     {
       "@type": "Question",
-      "name": "Escaping mounted crucifix bottom, what if they already have a choke grip set?",
+      "name": "Mounted Crucifix bottom, choke grip already set: what do you do first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Address the immediate choke threat before attempting the bridge escape. The explosive bridge can actually accelerate a blood choke by driving your neck against their grip. First work to strip their choking grip or create defensive space at your neck through posture adjustments and whatever arm mobility you have. Only commit to the positional escape once the immediate submission threat is neutralized."
@@ -108,7 +108,7 @@ description: "How to execute Explosive Bridge to Turtle in BJJ. Attacking perspe
     },
     {
       "@type": "Question",
-      "name": "Why is arm extraction simultaneous with the bridge rather than a separate sequential step?",
+      "name": "Explosive Bridge to Turtle: why pull the arm out during the bridge?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The bridge creates a brief window where opponent's leg control loosens due to balance disruption. This window closes rapidly as they recover. Treating arm extraction as a separate step means the window may close before extraction completes. The arm slides free through space created by hip movement - it's the same motion generating both effects. Timing extraction with bridge peak maximizes the space available and momentum assistance."

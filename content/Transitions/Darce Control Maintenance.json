@@ -444,7 +444,7 @@
     ],
     "flashcards": [
       {
-        "question": "Why should you move toward the darce choke rather than pulling away from it when defending?",
+        "question": "Darce Control, defending: which way do you move relative to the choke?",
         "answer": "Moving toward the choke by turning your body into the opponent reduces the angle needed for carotid compression, effectively loosening the choke. It also creates space on the opposite side of your neck where you can work to extract the trapped arm. Pulling away stretches your neck into the compression and gives the opponent additional space to drive their grip deeper, paradoxically making the choke tighter and more dangerous.",
         "answer_line": "Turn into the choke",
         "distractors": {
@@ -455,10 +455,11 @@
           "trap": [
             "Yank your head back hard"
           ]
-        }
+        },
+        "id": "87ed18d7"
       },
       {
-        "question": "Caught in darce control, what defensive action should you prioritize first?",
+        "question": "Darce control, defending: what do you do first?",
         "answer": "Extracting the trapped arm is the highest priority because the arm-in configuration is the fundamental mechanism that makes the darce choke effective. Without the arm trapped between your body and the choking arm, the choke cannot generate sufficient compression on the carotid arteries. Every other defensive action is secondary to arm extraction. Use your free hand to grip the trapped wrist and pull it toward your centerline while turning into the opponent.",
         "answer_line": "Extract the trapped arm",
         "distractors": {
@@ -469,10 +470,11 @@
           "trap": [
             "Push against their chest"
           ]
-        }
+        },
+        "id": "b8a3e1a7"
       },
       {
-        "question": "How do you tell your opponent has switched from a darce finish to darce maintenance?",
+        "question": "Darce Control, defending: how do you tell they switched to holding it?",
         "answer": "The shift to maintenance is characterized by the opponent settling their body weight structurally rather than squeezing explosively, walking their hips to optimize their angle and base, and making small positional adjustments rather than committing to a single finishing direction. Their pressure becomes steady and rhythmic rather than the intense burst of an immediate choke attempt. Recognizing this shift is important because it means you have slightly more time to organize your defense but also that the opponent is building toward a stronger finishing position.",
         "answer_line": "Steady weight, hips adjusting",
         "distractors": {
@@ -483,10 +485,11 @@
           "trap": [
             "Assume immediate finish coming"
           ]
-        }
+        },
+        "id": "83795668"
       },
       {
-        "question": "Stuck in darce control and can't extract your trapped arm: what escape should you try?",
+        "question": "Darce control, trapped arm won't come out: what escape do you try?",
         "answer": "If arm extraction fails, execute a granby roll or sit-through to change your body angle relative to the choke. Wait for the opponent to shift their weight forward during a grip adjustment, then drive your hips under their body and rotate to recover half guard or closed guard. The key is timing the roll to when their base is least stable. If rolling is also blocked, frame against their hip with your free hand and walk your hips away to change the engagement angle enough to neutralize the choke pressure.",
         "answer_line": "Granby roll to change angle",
         "distractors": {
@@ -497,7 +500,8 @@
           "trap": [
             "Muscle the arm out by force"
           ]
-        }
+        },
+        "id": "ceb34bb3"
       }
     ],
     "training_progressions": [

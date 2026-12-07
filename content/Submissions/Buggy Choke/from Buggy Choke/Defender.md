@@ -72,7 +72,7 @@ description: "Recognize Buggy Choke from Buggy Choke and interrupt its required 
     },
     {
       "@type": "Question",
-      "name": "Against Buggy Choke from Buggy Choke, does interrupting one grip guarantee a new position?",
+      "name": "Buggy Choke from Buggy Choke: does one broken grip free you?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed."

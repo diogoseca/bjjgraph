@@ -56,7 +56,7 @@ description: "Defend against the Standing Switch from Rear Clinch. Recognition c
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest recognition cue that your opponent is about to attempt a standing switch?",
+      "name": "Standing Switch defense: what is the earliest cue they are going?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is a sudden drop in the opponent's hip level accompanied by increased knee bend, lowering their center of gravity below your controlling grip line. This level change is the prerequisite for the switch because the opponent needs a pivot point below your grip to generate rotational leverage. You can feel this through your grips as the opponent's torso drops away from your chest contact and your arms begin to angle downward. Reacting at this pre-switch phase gives you the maximum time window to counter."
@@ -64,7 +64,7 @@ description: "Defend against the Standing Switch from Rear Clinch. Recognition c
     },
     {
       "@type": "Question",
-      "name": "Why is even weight distribution across their back essential to preventing the switch?",
+      "name": "Standing Switch, defending: what does even weight on their back deny?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Even weight distribution denies the opponent a clear rotational path because they need to pivot toward the side where there is less resistance. If your weight is loaded to the right side of their back, they can switch left where your pressure is minimal. By keeping weight centered and evenly distributed, both sides present equal resistance to rotation, forcing the opponent to generate significantly more force to execute the switch in either direction. This even distribution also keeps your own base balanced and prevents them from using your asymmetric weight against you."
@@ -72,7 +72,7 @@ description: "Defend against the Standing Switch from Rear Clinch. Recognition c
     },
     {
       "@type": "Question",
-      "name": "They have thrown two switch feints without committing: how should your defense change?",
+      "name": "Standing Switch, they feint twice without committing: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Multiple feints indicate the opponent is testing your reactions and looking for a pattern to exploit. Avoid over-reacting to subsequent feints with large defensive movements, as this creates the timing windows they seek. Instead, maintain steady baseline pressure and grip tension without dramatic reactions. Simultaneously, recognize that a full-commitment switch is imminent and pre-load your mat return option so that when they finally commit, you can capitalize on their lowered base and rotational movement with an immediate takedown counter rather than a purely defensive response."
@@ -80,7 +80,7 @@ description: "Defend against the Standing Switch from Rear Clinch. Recognition c
     },
     {
       "@type": "Question",
-      "name": "How does the mat return counter work as a response to the switch, and what is the critical timing?",
+      "name": "Standing Switch defense: when do you time the mat return counter?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The mat return counter exploits the opponent's compromised base during the switch—when they drop their hips and begin rotating, their feet are no longer optimally positioned for balance. The critical timing is after the opponent has committed to the level change but before they complete significant rotation. At this moment, drive your hips forward and down while lifting slightly with your locked grip, then step your outside leg past their near-side hip to trip or drive them to the mat. If executed too early, they have not yet compromised their base. If too late, they complete the rotation and you drive into empty space."

@@ -769,7 +769,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the first priority when you find yourself in North-South bottom?",
+        "question": "North-South bottom: what do you do first?",
         "answer": "The immediate priority is establishing controlled breathing and creating basic frames with your forearms against your opponent's chest. Panic breathing leads to rapid fatigue and poor decision-making. Place your forearms perpendicular to their chest to create structural frames, not pushing with muscle strength. This creates the minimum space needed for breathing while you assess your escape options.",
         "answer_line": "Breathe calm, build forearm frames",
         "distractors": {
@@ -780,10 +780,11 @@
           "trap": [
             "Hold breath and go rigid"
           ]
-        }
+        },
+        "id": "faa6ba45"
       },
       {
-        "question": "Under North-South, their weight is crushing your chest - how do you adjust to breathe?",
+        "question": "North-South, bottom, chest crushed: how do you breathe?",
         "answer": "Turn your body slightly to one side rather than remaining flat on your back - this angles your rib cage and creates space for lung expansion. Combine this with forearm frames against their chest to maintain the space. Time your inhales during their micro-adjustments or weight shifts, and exhale during their heavy pressure phases. Small incremental hip escapes also progressively reduce the chest-to-chest contact area.",
         "answer_line": "Turn slightly, frame to breathe",
         "distractors": {
@@ -794,7 +795,8 @@
           "trap": [
             "Bridge hard immediately"
           ]
-        }
+        },
+        "id": "e444ba4a"
       },
       {
         "question": "What are the essential frames needed to begin your escape sequence?",
@@ -811,7 +813,7 @@
         }
       },
       {
-        "question": "How do you prevent your opponent from isolating your arm for a kimura attack?",
+        "question": "North-South, bottom: how do you stop a kimura arm isolation?",
         "answer": "Keep your elbows tight to your body at all times - never let your arm extend away from your torso or cross your centerline. When creating frames, your elbows should remain within the width of your shoulders. If they begin isolating an arm, immediately pull that elbow back tight to your ribs and fight for inside wrist control. Use your hip escape to angle away from the threatened arm, making the kimura grip more difficult to secure.",
         "answer_line": "Keep elbows tight to your ribs",
         "distractors": {
@@ -822,10 +824,11 @@
           "trap": [
             "Post arm out for base"
           ]
-        }
+        },
+        "id": "cd6815c6"
       },
       {
-        "question": "Your opponent begins transitioning toward mount - what is your immediate response?",
+        "question": "North-South bottom, they start moving to mount: what do you do first?",
         "answer": "This is actually your best escape opportunity. As they shift weight to step over, their chest pressure momentarily decreases. Immediately insert your knee between your bodies, creating a knee shield. Your knee should reach their hip or chest line, with your shin perpendicular to their body. If you're too slow for the knee shield, turn to turtle position rather than accepting mount - turtle is more escapable than mount.",
         "answer_line": "Insert knee shield, or turtle",
         "distractors": {
@@ -836,10 +839,11 @@
           "trap": [
             "Give back, accept full mount"
           ]
-        }
+        },
+        "id": "11e44a81"
       },
       {
-        "question": "When is the optimal timing to attempt a bridge and roll escape from North-South?",
+        "question": "North-South bottom, bridge and roll: when do you time the bridge?",
         "answer": "The optimal timing is when your opponent reaches for a submission, particularly the kimura. As they isolate your arm and shift their weight to one side for the grip, their base becomes compromised. Bridge explosively toward the side they're reaching, trapping their posted arm if possible. This timing is critical - bridging against a settled opponent with proper base wastes energy and fails. Wait for their weight commitment to create the vulnerability.",
         "answer_line": "Bridge as they reach for kimura",
         "distractors": {
@@ -850,10 +854,11 @@
           "trap": [
             "Bridge against a set base"
           ]
-        }
+        },
+        "id": "7075e97b"
       },
       {
-        "question": "How do you manage energy to avoid exhaustion while escaping North-South?",
+        "question": "North-South, bottom: how do you manage your energy while escaping?",
         "answer": "Focus on small, technical movements rather than explosive scrambles. Chain multiple small hip escapes together, moving inches at a time. Rest between escape attempts by establishing frames and controlling your breathing. Never fight directly against their weight - use timing and technique to escape during their movements or transitions. Recognize that one hip escape rarely succeeds; plan for 3-5 connected shrimps. Patience and systematic effort beats panic and exhaustion.",
         "answer_line": "Chain small shrimps, rest frames",
         "distractors": {
@@ -864,10 +869,11 @@
           "trap": [
             "Scramble hard nonstop"
           ]
-        }
+        },
+        "id": "ecf4a8c9"
       },
       {
-        "question": "You've made space escaping North-South - how do you stop them re-consolidating control?",
+        "question": "North-South, bottom, space made: how do you stop them regaining it?",
         "answer": "Immediately insert your knee or both knees between your bodies before they can close the distance. Maintain your frames throughout - the space you created is worthless without frames to keep it. Continue your hip escape to increase the distance. If they drive forward to re-consolidate, use the momentum to complete your turn toward guard recovery. Never pause or rest in a partial escape position - maintain constant motion toward a stable guard.",
         "answer_line": "Insert knees, keep moving to guard",
         "distractors": {
@@ -878,7 +884,8 @@
           "trap": [
             "Relax once space appears"
           ]
-        }
+        },
+        "id": "e35b5ed5"
       }
     ],
     "clips": [

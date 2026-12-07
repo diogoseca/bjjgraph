@@ -68,7 +68,7 @@
     ],
     "flashcards": [
       {
-        "question": "Buggy defense: what connection should you recognize before the loop closes?",
+        "question": "Buggy Choke, top: what connection shows before the loop closes?",
         "answer": "Watch for an arm reaching past your head and connecting to the same-side leg.",
         "answer_line": "Arm joined to their same-side leg",
         "distractors": {
@@ -79,10 +79,11 @@
           "trap": [
             "Low chest frames with the leg down"
           ]
-        }
+        },
+        "id": "2c2534cd"
       },
       {
-        "question": "Buggy defense: while their hand and leg are still separate, what denies the enclosure?",
+        "question": "Buggy Choke defense, hand and leg still separate: what stops the loop?",
         "answer": "Use balanced posture and safe inside frames before the loop closes.",
         "answer_line": "Balanced posture and an inside frame",
         "distractors": {
@@ -93,10 +94,11 @@
           "trap": [
             "Circle north-south with a low head"
           ]
-        }
+        },
+        "id": "9d6ed55d"
       },
       {
-        "question": "Buggy defense: why does holding side control not remove the choke threat?",
+        "question": "Side Control, top: why can the Buggy Choke still catch you?",
         "answer": "Treat the choke as live even though you hold top side control.",
         "answer_line": "The loop can still trap head and arm",
         "distractors": {
@@ -107,10 +109,11 @@
           "trap": [
             "A crossface removes the neck loop"
           ]
-        }
+        },
+        "id": "8ff2b514"
       },
       {
-        "question": "Buggy defense: what must be freed before changing to a north-south pin?",
+        "question": "Buggy Choke defense: what do you free before changing to north-south?",
         "answer": "Free the head-and-arm enclosure before changing to north-south or chasing another pin.",
         "answer_line": "Your head and arm from the loop",
         "distractors": {
@@ -121,7 +124,8 @@
           "trap": [
             "Your hips, with the loop unchanged"
           ]
-        }
+        },
+        "id": "7b3209a0"
       },
       {
         "question": "Buggy defense: why is lifting the bottom player a poor escape drill?",
@@ -138,7 +142,7 @@
         }
       },
       {
-        "question": "Buggy defense: what should trigger a stop even while you still occupy top position?",
+        "question": "Buggy Choke, top: when do you stop even though you hold top position?",
         "answer": "Stop before dizziness or loss of normal responsiveness; top position does not make a secured choke safe.",
         "answer_line": "A secure neck loop, before symptoms",
         "distractors": {
@@ -149,10 +153,11 @@
           "trap": [
             "No head movement after testing it"
           ]
-        }
+        },
+        "id": "34a115d7"
       },
       {
-        "question": "Buggy defense: what bottom-player orientation appears in the reviewed side-control entry?",
+        "question": "Buggy Choke, top: how is the bottom player turned in the entry?",
         "answer": "The top player is beside the bottom player in side-control geometry.",
         "answer_line": "Under the pin, partly facing you",
         "distractors": {
@@ -163,7 +168,8 @@
           "trap": [
             "Belly down, shoulders facing the mat"
           ]
-        }
+        },
+        "id": "ef69a4ff"
       },
       {
         "question": "Buggy defense: what supplies the loop around your upper body?",

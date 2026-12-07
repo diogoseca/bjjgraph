@@ -274,7 +274,7 @@
         }
       },
       {
-        "question": "Escaping north-south, why turn away from their head rather than toward it?",
+        "question": "North-South, bottom: which way do you turn to escape?",
         "answer": "Turning away from the opponent's head (toward their legs) creates better angles for inserting your knee shield and prevents them from easily transitioning to stronger control positions like mount or gift wrap. Turning toward their head plays into their strongest control points and makes the escape significantly more difficult while exposing you to additional attacks.",
         "answer_line": "Turn away from their head",
         "distractors": {
@@ -285,7 +285,8 @@
           "trap": [
             "Turn into their gift wrap"
           ]
-        }
+        },
+        "id": "e348e0a9"
       },
       {
         "question": "Escaping north-south, what timing should you look for to launch the escape?",

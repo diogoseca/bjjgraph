@@ -250,7 +250,7 @@
     ],
     "flashcards": [
       {
-        "question": "When is the ideal moment to start the crossface on an opponent in dogfight?",
+        "question": "Crossface from Dogfight: when is the best moment to start it?",
         "answer": "The optimal timing is when the opponent drives forward with their underhook, committing their weight and momentum toward you. At this moment, their base is loaded forward and their ability to retreat or change direction is momentarily compromised. By redirecting their forward momentum downward with the crossface, you use their own energy against them rather than fighting a static battle against their established posture.",
         "answer_line": "When they drive underhook forward",
         "distractors": {
@@ -261,10 +261,11 @@
           "trap": [
             "Once their base is fully settled"
           ]
-        }
+        },
+        "id": "003afa2b"
       },
       {
-        "question": "What grips and control must you have before attempting the crossface from dogfight?",
+        "question": "Crossface from Dogfight: which grip and control must you have first?",
         "answer": "You must have a secure whizzer or overhook on the opponent's underhook arm with your elbow pulled tight to your ribs, your shoulder positioned on the near side of the opponent's face with access to the jawline, and sufficient base through your posted free hand or leg to generate forward driving force. Without the whizzer controlling the underhook, the crossface attempt exposes you to back takes and sweeps.",
         "answer_line": "Whizzer locked, elbow tight to ribs",
         "distractors": {
@@ -275,10 +276,11 @@
           "trap": [
             "Release whizzer to free hand"
           ]
-        }
+        },
+        "id": "23731703"
       },
       {
-        "question": "Which part of your body presses their face in the crossface, and why does that point matter?",
+        "question": "Crossface: which part of your body presses into their jaw?",
         "answer": "The bony edge of your shoulder blade (scapula) should make primary contact with the opponent's jawline or cheekbone. This contact point is important because bone-on-bone pressure creates concentrated force that is far more structurally disruptive than soft tissue contact. The shoulder blade acts as a wedge that turns the head with mechanical precision, and the discomfort forces reactive head turning that accelerates postural collapse.",
         "answer_line": "Shoulder blade into the jawline",
         "distractors": {
@@ -289,10 +291,11 @@
           "trap": [
             "Push against their collarbone"
           ]
-        }
+        },
+        "id": "2c043e55"
       },
       {
-        "question": "What is the most common reason the crossface fails to flatten the opponent in dogfight?",
+        "question": "Dogfight crossface: why does it most often fail to flatten them?",
         "answer": "The most common failure is driving the crossface horizontally rather than at a downward angle. When the force is directed sideways, the opponent can absorb it by posting their free leg wide and bracing against the lateral pressure. The crossface must be driven at a 45-degree downward angle into the jaw to create force that pushes the opponent toward the mat, combining shoulder pressure with hip drop to use gravity as an ally.",
         "answer_line": "Driving horizontal, not downward",
         "distractors": {
@@ -303,10 +306,11 @@
           "trap": [
             "Drive straight up and over"
           ]
-        }
+        },
+        "id": "cd455246"
       },
       {
-        "question": "In dogfight they frame your shoulder, blocking the crossface. How do you adjust?",
+        "question": "Dogfight, they frame your shoulder to block the crossface: what now?",
         "answer": "Swim your crossface arm underneath or around the opponent's framing arm to bypass the stiff arm entirely. If their arm is extended to frame, this creates a kimura opportunity by capturing the extended wrist and rotating their shoulder. Alternatively, change the angle by stepping your base leg to the opposite side and attacking from a new angle that their frame does not cover. The key is working around the frame rather than forcing through it.",
         "answer_line": "Swim under the framing arm",
         "distractors": {
@@ -317,10 +321,11 @@
           "trap": [
             "Release underhook to peel frame"
           ]
-        }
+        },
+        "id": "a9140a23"
       },
       {
-        "question": "Which direction do you drive crossface pressure in dogfight, and how does that break their base?",
+        "question": "Crossface from Dogfight: which direction do you drive the pressure?",
         "answer": "Drive the crossface at a 45-degree downward angle, directing force toward the mat on the far side of the opponent's body. This direction matters because the opponent's base in dogfight is primarily supported by their knees underneath their hips. Downward-angled pressure collapses their structure by driving their head and shoulders below their hips, breaking the vertical alignment they need to maintain the kneeling posture and generate forward underhook pressure.",
         "answer_line": "45-degree angle toward the mat",
         "distractors": {
@@ -331,10 +336,11 @@
           "trap": [
             "Pull upward to break posture"
           ]
-        }
+        },
+        "id": "e958ad34"
       },
       {
-        "question": "They sit back to a knee shield before you flatten them from dogfight. What do you chain into?",
+        "question": "Dogfight, they sit back to knee shield: what pass do you chain into?",
         "answer": "The partial crossface has already compromised their posture, so do not waste energy trying to re-establish the dogfight. Instead, follow them down with heavy chest pressure and immediately chain into a Knee Slice Pass or Smash Pass against the knee shield. The crossface and these pressure passes share the same forward weight-distribution principles, making the transition seamless. Keep your head and shoulder pressure active throughout so the knee shield cannot fully reset your distance.",
         "answer_line": "Chain into a knee slice pass",
         "distractors": {
@@ -345,10 +351,11 @@
           "trap": [
             "Release pressure to reset"
           ]
-        }
+        },
+        "id": "eadd13ac"
       },
       {
-        "question": "After flattening them to side control, how do you turn that crossface straight into an attack?",
+        "question": "Crossface, they're flat in side control: what attack do you start?",
         "answer": "The same crossface that flattened the opponent transitions directly into side-control submissions. Maintain the shoulder and forearm pressure across the jaw and, as you settle your hips, trap the near arm for an Americana or step over and bury your head for an Arm Triangle as the opponent turns their face away from the pressure. Because the head control is never released, you arrive in side control already attacking rather than resetting, denying the opponent any recovery window.",
         "answer_line": "Trap the arm for an Americana",
         "distractors": {
@@ -359,7 +366,8 @@
           "trap": [
             "Let go of crossface to switch base"
           ]
-        }
+        },
+        "id": "543e977d"
       }
     ],
     "safety_considerations": "The crossface involves significant pressure on the face, jaw, and neck. Apply pressure progressively rather than with sudden explosive force to avoid accidental jaw injuries or neck strains. Be aware that driving the shoulder blade into the throat rather than the jaw can cause tracheal compression—always target the jawline and cheekbone. In training, communicate with your partner about pressure intensity and release immediately if they tap or express discomfort. Avoid cranking or twisting motions on the neck.",
@@ -447,7 +455,7 @@
     ],
     "flashcards": [
       {
-        "question": "In dogfight, what earliest tactile cues warn you a crossface is coming?",
+        "question": "Dogfight: what do you feel first that warns a crossface is coming?",
         "answer": "The earliest cues are a tightening of the whizzer with the opponent's elbow pulling close to their ribs, their near shoulder beginning to angle toward your face rather than maintaining neutral position, and a subtle lowering of their hips signaling preparation for gravitational pressure. You may also feel their head shift to the far side of your body, creating the fulcrum angle needed for the crossface rotation. Recognizing these pre-attack signals gives you a one-to-two-second window to preempt the crossface.",
         "answer_line": "Whizzer tightens, shoulder angles in",
         "distractors": {
@@ -458,10 +466,11 @@
           "trap": [
             "They loosen underhook pressure"
           ]
-        }
+        },
+        "id": "ecd2dbc8"
       },
       {
-        "question": "Feeling crossface pressure in dogfight, what is your single most important defensive action?",
+        "question": "Dogfight, they crossface you: what is your most important defense?",
         "answer": "The single most important action is tucking your chin toward your underhook side and driving your forehead into the opponent's chest or neck. This prevents the crossface from turning your head—which is the primary mechanism by which the crossface breaks posture. When the head stays turned toward the underhook, the opponent cannot generate the rotational force needed to flatten you. This chin tuck must be combined with continued forward pressure through the underhook.",
         "answer_line": "Tuck chin, drive forehead forward",
         "distractors": {
@@ -472,7 +481,8 @@
           "trap": [
             "Let go of underhook to frame"
           ]
-        }
+        },
+        "id": "a4480512"
       },
       {
         "question": "How can you convert a crossface attempt into a back take opportunity?",
@@ -489,7 +499,7 @@
         }
       },
       {
-        "question": "Why is maintaining your underhook depth critical when defending against the crossface?",
+        "question": "Dogfight crossface defense: where should your underhook reach?",
         "answer": "The underhook serves as your primary structural support and offensive threat in the dogfight. If you abandon it to defend the crossface with both hands, you lose the mechanical structure that keeps you upright and the offensive threat that forces the opponent to respect your sweeps. The underhook creates a forward driving vector that opposes the crossface pressure, and its depth determines how much leverage you can generate. A deep underhook reaching the far shoulder provides maximum resistance, while a shallow underhook at the hip provides almost none.",
         "answer_line": "Deep underhook to the far shoulder",
         "distractors": {
@@ -500,7 +510,8 @@
           "trap": [
             "Abandon underhook for two hands"
           ]
-        }
+        },
+        "id": "90326856"
       }
     ],
     "training_progressions": [

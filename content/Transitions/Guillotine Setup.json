@@ -487,7 +487,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the earliest cue that their front headlock is becoming a guillotine setup?",
+        "question": "Front Headlock: what is the earliest cue it is becoming a guillotine?",
         "answer": "The earliest cue is feeling the pressure on your neck shift from the back to the front—specifically, when the attacker releases their standard front headlock grip on the back of your neck and begins repositioning their arm under your chin. You will also feel their far-shoulder control hand release as they prepare to clasp both hands together. This transitional moment is your best defensive window because the attacker has temporarily loosened their overall control to reconfigure for the guillotine.",
         "answer_line": "Neck pressure shifts back to front",
         "distractors": {
@@ -498,10 +498,11 @@
           "trap": [
             "Wait until hands are clasped"
           ]
-        }
+        },
+        "id": "431a8806"
       },
       {
-        "question": "Defending a guillotine setup, why is driving forward into the attacker sometimes correct?",
+        "question": "Guillotine defense: what does driving forward do to their setup?",
         "answer": "Driving forward disrupts the attacker's base and angle during their most vulnerable transitional moment—when they are stepping laterally to create the 45-degree angle necessary for the guillotine. Forward pressure collapses their structure, prevents them from completing the angle change, and can reverse the positional dynamic entirely. The counterintuitive nature of this defense is precisely why it works: most practitioners pull away, which extends the neck and tightens the choke. Driving forward compresses the space and makes it difficult for the attacker to generate the upward lifting force required for the choke.",
         "answer_line": "Collapses their angle and base",
         "distractors": {
@@ -512,10 +513,11 @@
           "trap": [
             "Pull head back to create space"
           ]
-        }
+        },
+        "id": "66eefc80"
       },
       {
-        "question": "They have a gable grip and an angle but haven't pulled guard yet—your best defense now?",
+        "question": "Guillotine, gable grip and angle, no pull yet: how do you defend?",
         "answer": "At this stage, your best option is two-on-one grip fighting on the choking arm combined with aggressive circling away from the choking side. Use both hands to control the attacker's choking wrist and peel it away from your throat while simultaneously circling your body away from their angle. Your chin must remain tucked throughout. If you cannot break the grip, your secondary option is to posture up explosively while hand fighting, using the moment before they pull guard as your last opportunity to create enough space to extract your head.",
         "answer_line": "Two-on-one grip fight, circle away",
         "distractors": {
@@ -526,10 +528,11 @@
           "trap": [
             "Turn in toward the choking arm"
           ]
-        }
+        },
+        "id": "c2e4d851"
       },
       {
-        "question": "How does your guillotine defense differ against a standing finish versus a guard pull?",
+        "question": "Guillotine defense: standing finish versus guard pull, what differs?",
         "answer": "Against a standing finish, the attacker relies on dropping their weight and arching backward for choking pressure, so your defense involves driving forward to prevent them from creating downward leverage while hand fighting the grip. Staying connected hip-to-hip neutralizes the standing finish. Against a guard pull, the attacker will use their legs to control your posture and create a second compression point. Your defense shifts to preventing the guard closure—sprawl your hips back and keep your posture tall to deny them the leg control that makes the bottom guillotine dangerous. The key distinction is forward pressure for standing and postural extension for guard pull.",
         "answer_line": "Forward pressure vs sprawl/posture",
         "distractors": {
@@ -540,10 +543,11 @@
           "trap": [
             "Drop your base and sit back"
           ]
-        }
+        },
+        "id": "60da11f0"
       },
       {
-        "question": "How do you adjust when you recognize an arm-in guillotine instead of a standard one?",
+        "question": "Arm-in Guillotine: how do you adjust to defend it?",
         "answer": "The arm-in guillotine traps your near arm inside the choking loop along with your neck, which changes the choking mechanics and makes certain standard defenses less effective. Your key adjustment is to pull your trapped arm out before the grip consolidates—swim your elbow down and back to extract it from the loop. If extraction fails, turn your body toward the trapped arm side (the opposite direction from standard guillotine defense) because the arm-in variation finishes best when you are squared up or turned away. Additionally, the trapped arm actually provides a small buffer against the choke, so you have slightly more time to work your defense compared to a standard guillotine.",
         "answer_line": "Extract trapped arm before set",
         "distractors": {
@@ -554,7 +558,8 @@
           "trap": [
             "Sit to guard with arm trapped"
           ]
-        }
+        },
+        "id": "341c7ce0"
       }
     ],
     "training_progressions": [

@@ -485,7 +485,7 @@
     ],
     "flashcards": [
       {
-        "question": "When is the optimal moment to attempt arm recovery against Gift Wrap Maintenance?",
+        "question": "Gift Wrap, defending: when do you try to recover your arm?",
         "answer": "The optimal moment is during the attacker's transition between control phases—specifically when they adjust their wrist grip, shift hooks, or initiate a submission threat. Each of these actions requires the attacker to momentarily reduce pressure on at least one control point, creating a window of reduced resistance. The worst time is when the attacker has just re-established full control after their own adjustment.",
         "answer_line": "During attacker's control transition",
         "distractors": {
@@ -496,10 +496,11 @@
           "trap": [
             "Force it against the threaded angle"
           ]
-        }
+        },
+        "id": "4c06d25a"
       },
       {
-        "question": "What should your free arm prioritize during Gift Wrap Maintenance defense?",
+        "question": "Gift Wrap bottom: what should your free arm do first?",
         "answer": "The free arm must prioritize neck defense above all other tasks. The rear naked choke is the most immediate finishing threat from Gift Wrap, and the trapped arm cannot help defend it. Keep the free hand positioned near your chin and jaw line, ready to grip-fight any choking arm that approaches your neck. Only repurpose the free arm for escape mechanics when you are certain no choke threat is imminent.",
         "answer_line": "Guard the neck from the choke",
         "distractors": {
@@ -510,10 +511,11 @@
           "trap": [
             "Reach back to strip their hooks"
           ]
-        }
+        },
+        "id": "f5b11e1d"
       },
       {
-        "question": "Why is hip positioning more important than arm strength for escaping Gift Wrap control?",
+        "question": "Gift Wrap escape: what do your hips give you that arm strength can't?",
         "answer": "Hip positioning generates the torso angles and rotational mechanics needed for arm recovery, while arm strength alone cannot overcome the mechanical lock of a properly threaded arm trap. Shrimping creates the shoulder rotation angle that allows the trapped arm to withdraw along its entry path. Without hip movement, the arm must fight directly against the threading angle, which requires far more force than the defensive position allows.",
         "answer_line": "Hips create the rotation angle",
         "distractors": {
@@ -524,10 +526,11 @@
           "trap": [
             "Stay flat and yank the arm free"
           ]
-        }
+        },
+        "id": "64871bc3"
       },
       {
-        "question": "They threaten a rear naked choke between Gift Wrap cycles: how does your escape plan change?",
+        "question": "Gift Wrap, rear naked choke threat: how does your escape plan change?",
         "answer": "The choke threat actually creates an escape opportunity if managed correctly. When the attacker commits their free arm to the choke attempt, their overall positional control temporarily decreases because they are redirecting attention toward the finish. Defend the choke with your free arm first, then immediately exploit the reduced positional control to attempt arm recovery or hip escape before they re-establish full maintenance.",
         "answer_line": "Defend choke first, then escape",
         "distractors": {
@@ -538,10 +541,11 @@
           "trap": [
             "Turn belly-down to bridge free"
           ]
-        }
+        },
+        "id": "ee4910de"
       },
       {
-        "question": "How do you prevent energy depletion while defending Gift Wrap Maintenance over extended periods?",
+        "question": "Gift Wrap bottom, held for a long time: how do you save energy?",
         "answer": "Keep your trapped arm completely relaxed between escape attempts—constant pulling accomplishes nothing against a locked position and drains energy rapidly. Breathe steadily through your nose to prevent respiratory fatigue. Focus movement energy into short, precise escape attempts during identified windows rather than continuous struggling. Accept that Gift Wrap defense is a patience game where one well-timed attempt succeeds more often than twenty poorly-timed ones.",
         "answer_line": "Relax arm, breathe, be patient",
         "distractors": {
@@ -552,7 +556,8 @@
           "trap": [
             "Expose your neck to free the arm"
           ]
-        }
+        },
+        "id": "f6aea389"
       }
     ],
     "training_progressions": [

@@ -50,7 +50,7 @@ description: "How to survive and escape the Rear Naked Choke from Gift Wrap. Lea
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do you recognize that the attacker is transitioning from Gift Wrap control to the RNC attempt?",
+      "name": "Gift Wrap to RNC: what do you see that signals the choke is coming?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The primary cue is the attacker's free hand (non-trapping hand) moving from your body toward your neck or jaw line. You may feel their fingers probing under your chin or along your collar bone. Additionally, the attacker often adjusts their chest pressure and hook positioning immediately before releasing the arm trap, creating a subtle weight shift that signals the transition is imminent."
@@ -66,7 +66,7 @@ description: "How to survive and escape the Rear Naked Choke from Gift Wrap. Lea
     },
     {
       "@type": "Question",
-      "name": "Their choking arm cleared your chin but the figure-four isn't locked — how do you defend?",
+      "name": "Gift Wrap RNC, arm past your chin, no figure-four: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "This is a narrow but critical window. Use your free hand to grip the choking forearm and pull it toward the crook-of-elbow side to prevent full seating. Simultaneously turn your chin aggressively toward the elbow crook to relieve carotid pressure. Attempt to strip one hook with your legs while turning your hips to face the attacker. If you can prevent the support hand from locking behind your head, the choke cannot achieve full bilateral compression."
@@ -74,7 +74,7 @@ description: "How to survive and escape the Rear Naked Choke from Gift Wrap. Lea
     },
     {
       "@type": "Question",
-      "name": "Why is staying on your side essential to surviving the Gift Wrap RNC rather than lying flat?",
+      "name": "Gift Wrap RNC defense: what does staying on your side preserve?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Side positioning preserves hip mobility for shrimping and escape angles. When you flatten to your back, the attacker's hooks gain maximum leverage, your hips become pinned, and the attacker can settle their weight more effectively. Side positioning also reduces the effectiveness of certain choke angles by changing the geometry of the forearm against the neck. Every back escape fundamentally requires hip movement that flat positioning eliminates."

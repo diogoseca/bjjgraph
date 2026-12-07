@@ -254,7 +254,7 @@
     },
     "flashcards": [
       {
-        "question": "What are the essential grips for maintaining toe hold control from the top position?",
+        "question": "Toe Hold Control, top: what grip and foot placement do you keep?",
         "answer": "The essential grips involve a figure-four or gable grip configuration with both hands clasped around the opponent's foot and lower ankle. The opponent's foot should be secured deeply in the armpit with the blade of the foot pressed against the lateral ribs. Elbows must stay tight to the body to create a closed system that isolates the ankle joint and prevents foot extraction.",
         "answer_line": "Figure-four grip, foot in armpit",
         "distractors": {
@@ -265,10 +265,11 @@
           "trap": [
             "Let elbows flare for reach"
           ]
-        }
+        },
+        "id": "002b225b"
       },
       {
-        "question": "Your opponent starts to sit up and post on their elbows - what adjustment do you make?",
+        "question": "Toe Hold Control, they sit up on their elbows: what do you do?",
         "answer": "Immediately apply forward pressure with your chest over their lower leg to drive them back down. Simultaneously adjust your hip positioning to maintain knee line control. If they continue to posture, transition to saddle entry by crossing your legs over their trapped leg, which converts their sit-up momentum into a deeper entanglement rather than allowing escape.",
         "answer_line": "Chest pressure to flatten them",
         "distractors": {
@@ -279,10 +280,11 @@
           "trap": [
             "Release control to reposition"
           ]
-        }
+        },
+        "id": "3364af3b"
       },
       {
-        "question": "How should you distribute your weight to maintain positional dominance in toe hold control?",
+        "question": "Toe Hold Control, top: how do you spread your weight to stay dominant?",
         "answer": "Weight should be distributed across your knees and hips with forward pressure applied through your chest onto the opponent's lower leg. This prevents them from sitting up while maintaining mobility for angle adjustments. Avoid settling your full weight static in one place - maintain dynamic balance that allows quick repositioning in response to escape attempts.",
         "answer_line": "Dynamic weight, chest pressure",
         "distractors": {
@@ -293,7 +295,8 @@
           "trap": [
             "Lean back to crank the ankle"
           ]
-        }
+        },
+        "id": "c7dd0b21"
       },
       {
         "question": "Toe Hold Control: how do you shut down their main escape?",
@@ -311,7 +314,7 @@
         "id": "885427a2"
       },
       {
-        "question": "Your opponent rotates their knee outward attempting to clear the entanglement - what do you do?",
+        "question": "Toe Hold Control, they rotate their knee outward: what do you do?",
         "answer": "Follow their rotation by transitioning to outside ashi-garami position. Their outward knee rotation actually improves your angle for outside heel hook entries. Maintain your grip on their foot while repositioning your legs to control the new angle. This converts their defensive movement into an offensive opportunity rather than allowing escape.",
         "answer_line": "Follow to outside ashi, heel hook",
         "distractors": {
@@ -322,10 +325,11 @@
           "trap": [
             "Let them clear the entanglement"
           ]
-        }
+        },
+        "id": "fce00717"
       },
       {
-        "question": "What grip priorities should you establish before attempting any rotational pressure?",
+        "question": "Toe Hold Control, top: what do you secure, in order, before rotating?",
         "answer": "First secure deep foot positioning with the blade pressed firmly against your ribs. Then establish the figure-four grip with hands clasped below the ankle joint. Control the knee line through hip positioning before any rotation. Only apply rotational pressure once these three control points are absolute - rushing the finish before complete control typically results in position loss.",
         "answer_line": "Foot, grip, knee line, then rotate",
         "distractors": {
@@ -336,10 +340,11 @@
           "trap": [
             "Crank hard before foot is deep"
           ]
-        }
+        },
+        "id": "cb4db685"
       },
       {
-        "question": "How do you apply pressure progressively rather than explosively from toe hold control?",
+        "question": "Toe Hold Control, top: how do you add rotational pressure safely?",
         "answer": "Begin with positional control and grip establishment without any rotational force. Then slowly increase rotational tension through controlled wrist rotation while monitoring your partner's response. This progressive application gives them clear tap opportunity and prevents injury. The distinction between controlled technique and dangerous force is the speed and warning - technical application is slow enough for recognition and tap.",
         "answer_line": "Slow rotation gives time to tap",
         "distractors": {
@@ -350,10 +355,11 @@
           "trap": [
             "Jerk the twist to beat the tap"
           ]
-        }
+        },
+        "id": "ee7c9fe2"
       },
       {
-        "question": "Toe hold: they partially escape but you keep some grip — how do you recover position?",
+        "question": "Toe Hold Control, they partly escape: what do you do next?",
         "answer": "Do not attempt to re-establish the exact same position from weakened control. Instead, transition systematically through the leg lock hierarchy - if they've created distance, pursue outside ashi entry. If they've straightened their leg, transition to kneebar. Use their partial escape to enter a fresh attacking position rather than fighting to rebuild the degraded toe hold control.",
         "answer_line": "Enter fresh attack, don't rebuild",
         "distractors": {
@@ -364,7 +370,8 @@
           "trap": [
             "Chase the leg across the mat"
           ]
-        }
+        },
+        "id": "efb6ef06"
       }
     ],
     "name": "Toe Hold Control Top",
@@ -649,7 +656,7 @@
     },
     "flashcards": [
       {
-        "question": "What is your immediate priority the moment you recognize you are caught in toe hold control?",
+        "question": "Toe Hold, you are caught: what is your first priority?",
         "answer": "The immediate priority is protecting the ankle by internally rotating your trapped foot (pointing toes toward your opposite leg) to hide the heel and limit rotational leverage. Simultaneously, use both hands to control opponent's wrists and prevent them from completing the figure-four grip or applying additional rotational pressure. This buys time for systematic escape rather than allowing immediate submission threat.",
         "answer_line": "Rotate foot in, control wrists",
         "distractors": {
@@ -660,10 +667,11 @@
           "trap": [
             "Point toes outward to twist free"
           ]
-        }
+        },
+        "id": "ebb4dd3c"
       },
       {
-        "question": "They apply rotational pressure to your ankle in a toe hold — when should you tap?",
+        "question": "Toe Hold, they rotate your ankle: when should you tap?",
         "answer": "Tap immediately when you feel significant rotational stress on the ankle joint with no escape available, when the knee begins to torque in an unnatural direction, or when grip breaking attempts are failing against locked submission mechanics. With toe holds, the injury timeline is extremely short - ligament damage can occur within fractions of a second once the breaking mechanics are applied. Career longevity is more valuable than any single training round.",
         "answer_line": "Tap at first ankle rotation stress",
         "distractors": {
@@ -674,10 +682,11 @@
           "trap": [
             "Power through to break the grip"
           ]
-        }
+        },
+        "id": "d1bac427"
       },
       {
-        "question": "How should you use your free leg defensively from toe hold control bottom?",
+        "question": "Toe Hold, bottom: what should your free leg do defensively?",
         "answer": "Keep your free leg actively engaged by framing on opponent's hips to create distance, hooking their far leg to limit their mobility, or preparing counter-entanglement positions. Never leave it passive or straight. The free leg creates space for grip breaks, prevents opponent from tightening control, and sets up escape pathways to single leg X or 50-50 positions when grips are cleared.",
         "answer_line": "Frame, hook, or counter-entangle",
         "distractors": {
@@ -688,10 +697,11 @@
           "trap": [
             "Tuck free leg under your body"
           ]
-        }
+        },
+        "id": "cf077c4d"
       },
       {
-        "question": "What is the correct sequence for escaping - grip break first or leg extraction first?",
+        "question": "Toe Hold defense: what comes before extracting the leg?",
         "answer": "Always prioritize grip breaking before leg extraction. Attempting to extract your leg while opponent maintains the toe hold grip is ineffective and dangerous - they simply re-establish control after failed escape attempts. Use two-on-one wrist control to break the figure-four configuration first, eliminating the submission threat, then systematically extract your leg through angular movement rather than straight pulling.",
         "answer_line": "Break grip first, then extract",
         "distractors": {
@@ -702,10 +712,11 @@
           "trap": [
             "Force leg out against toe hold"
           ]
-        }
+        },
+        "id": "6b3cb773"
       },
       {
-        "question": "They loosen the toe hold grip to switch to a heel hook — what does that open for you?",
+        "question": "Toe Hold, they loosen the grip for a heel hook: what does that open?",
         "answer": "This grip transition creates a critical window for escape. Use this moment to establish inside position on their leg through inside ashi entry, or immediately work guard replacement to open guard. The grip loosening during transitions is often the best escape opportunity you'll get - recognize and exploit it immediately rather than waiting for them to settle into a new control position.",
         "answer_line": "Exploit the gap - inside ashi entry",
         "distractors": {
@@ -716,10 +727,11 @@
           "trap": [
             "Stay still to avoid detection"
           ]
-        }
+        },
+        "id": "d93a0fbe"
       },
       {
-        "question": "Why is maintaining upper body posture so important from toe hold control bottom?",
+        "question": "Toe Hold, bottom: what does keeping your upper body posture give you?",
         "answer": "Upper body posture on elbows or sitting provides the ability to create angles, generate leverage for grip breaks, and use your upper body weight to assist escapes. When flattened completely on your back, you lose all these mechanical advantages - you cannot effectively fight grips, create hip movement, or transition to counter positions. Active upper body posture maintains your defensive options throughout the escape sequence.",
         "answer_line": "Posture creates angles to escape",
         "distractors": {
@@ -730,10 +742,11 @@
           "trap": [
             "Flatten out to absorb pressure"
           ]
-        }
+        },
+        "id": "be9aa678"
       },
       {
-        "question": "What knee orientation should you maintain with your trapped leg and why?",
+        "question": "Toe Hold, bottom: which way should your trapped knee point?",
         "answer": "Keep your endangered knee pointed toward your opponent throughout the defensive sequence. External knee rotation dramatically increases rotational leverage on your ankle joint, accelerating submission danger exponentially. Use hip internal rotation to protect ankle alignment - this reduces the mechanical advantage your opponent has for the toe hold finish while you work systematic grip breaks and escape.",
         "answer_line": "Point knee toward opponent",
         "distractors": {
@@ -744,10 +757,11 @@
           "trap": [
             "Rotate knee outward to escape"
           ]
-        }
+        },
+        "id": "57e7361a"
       },
       {
-        "question": "After successfully breaking opponent's grip control, how do you safely complete the escape?",
+        "question": "Toe Hold, grip broken: how do you finish the escape safely?",
         "answer": "Extract your leg through controlled angular movement rather than straight pulling - circle your knee toward your chest while maintaining internal rotation of the foot. Immediately establish distance by recovering to open guard, single leg X-guard, or 50-50 guard with your free leg creating hooks for control. Never remain in range after grip clearance as this allows immediate re-entry to the leg entanglement.",
         "answer_line": "Circle knee out, recover to guard",
         "distractors": {
@@ -758,7 +772,8 @@
           "trap": [
             "Linger in range after clearing"
           ]
-        }
+        },
+        "id": "7c1fa301"
       }
     ],
     "name": "Toe Hold Control Bottom",
@@ -844,7 +859,7 @@
   },
   "flashcards_position": [
     {
-      "question": "What grip configuration defines Toe Hold Control and distinguishes it from other leg entanglements?",
+      "question": "Toe Hold Control: what grip sets it apart from other leg locks?",
       "answer": "Toe Hold Control is defined by one player's figure-four grip locking around the opponent's foot, where one hand caps the blade or top of the foot and the second hand clasps that gripping wrist to close the loop. The trapped leg is isolated inside a base entanglement such as ashi garami or the saddle so the hip and knee cannot generate defensive power. Unlike heel hook control, which loads the heel to torque the knee, the toe hold configuration concentrates rotational force on the ankle and foot itself. The defining feature is that the foot is captured as a lever independent of the rest of the leg, making the ankle the primary joint under threat.",
       "answer_line": "Figure-four traps foot as a lever",
       "distractors": {
@@ -855,10 +870,11 @@
         "trap": [
           "Foot free, only knee isolated"
         ]
-      }
+      },
+      "id": "f95b2206"
     },
     {
-      "question": "Why is the figure-four grip the mechanical heart of this position for both players?",
+      "question": "Toe Hold Control: why is the figure-four grip so important?",
       "answer": "The figure-four creates a closed kinetic chain: the gripping hand caps the foot while the second hand clasps the first wrist, so force applied by the shoulders and back transmits directly into the foot without leaking through open grip points. This closed loop is what lets the controlling player rotate the foot as a rigid unit and what the trapped player must break to neutralize the threat. Because the loop is self-reinforcing, small grip adjustments translate into large changes in rotational leverage on the ankle. Both players orient their entire game around whether this loop is intact, tightening, or being pried open at the wrist.",
       "answer_line": "Closed loop channels full torque",
       "distractors": {
@@ -869,7 +885,8 @@
         "trap": [
           "Loosen loop for finishing speed"
         ]
-      }
+      },
+      "id": "48d93a84"
     },
     {
       "question": "How does knee-line control govern rotational leverage in toe hold control?",

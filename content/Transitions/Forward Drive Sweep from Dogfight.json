@@ -484,7 +484,7 @@
     ],
     "flashcards": [
       {
-        "question": "Earliest cue your opponent is setting up the forward drive sweep from dogfight?",
+        "question": "Dogfight, top: what is the earliest cue of their forward drive sweep?",
         "answer": "The earliest cue is the opponent deepening their underhook significantly toward your far shoulder, combined with their free hand reaching across to control your far hip or knee. These grip changes precede the actual drive by one to two seconds and represent the setup phase where defensive intervention is most effective. A shallow underhook at the near hip cannot generate forward drive sweep mechanics, so the deepening of the grip is the critical early warning signal.",
         "answer_line": "Underhook deepens to far shoulder",
         "distractors": {
@@ -495,10 +495,11 @@
           "trap": [
             "Wait until the drive begins"
           ]
-        }
+        },
+        "id": "2f2b3c89"
       },
       {
-        "question": "They get a deep underhook and load forward pressure in dogfight: what is your first priority?",
+        "question": "Dogfight, they get a deep underhook and drive: what do you do first?",
         "answer": "Your immediate priority is establishing base stability through hip sprawl and far-leg posting before the opponent generates full momentum. Drop your hips back and widen your far leg simultaneously while increasing downward whizzer pressure. The goal is to create a stable tripod base that prevents toppling within the first half-second of their forward drive. Attempting to strip the underhook at this stage is too slow and risks losing the base battle entirely.",
         "answer_line": "Sprawl hips, post far leg wide",
         "distractors": {
@@ -509,10 +510,11 @@
           "trap": [
             "Match their forward pressure head-on"
           ]
-        }
+        },
+        "id": "af9ec237"
       },
       {
-        "question": "How does your whizzer differ when defending the forward drive versus a back take?",
+        "question": "Dogfight whizzer: how do you pull against the drive and back take?",
         "answer": "Against the forward drive, your whizzer should pull downward and slightly backward to counteract the opponent's upward and forward driving force through the underhook. Against a back take, the whizzer must grip tighter and pull the opponent's arm across your body to prevent them from circling behind you. The directional pull is fundamentally different - anti-forward-drive whizzer pulls down to kill elevation, while anti-back-take whizzer pulls inward to prevent hip clearing.",
         "answer_line": "Pull down vs. pull arm across body",
         "distractors": {
@@ -523,10 +525,11 @@
           "trap": [
             "Release whizzer to reframe on hips"
           ]
-        }
+        },
+        "id": "4d29e332"
       },
       {
-        "question": "What counter-attack opportunity opens when you successfully defend the Forward Drive Sweep?",
+        "question": "Dogfight, you stopped their sweep: what counter do you attack with?",
         "answer": "After defending the sweep, the opponent is momentarily off-balance from their failed forward commitment. This creates a window to crossface aggressively and drive them back to flattened half guard, attempt to strip the underhook while they recover their base, or begin passing their half guard by pressuring forward through their compromised posture. The key is attacking immediately during their recovery phase rather than allowing them to reset to a neutral dogfight position where they can attempt the sweep again.",
         "answer_line": "Crossface and drive them back flat",
         "distractors": {
@@ -537,7 +540,8 @@
           "trap": [
             "Release pressure to let them recover"
           ]
-        }
+        },
+        "id": "9249f775"
       }
     ],
     "training_progressions": [

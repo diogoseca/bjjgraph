@@ -82,7 +82,7 @@ description: "Execute the Roll from Rodeo Ride escape in BJJ. Step-by-step rolli
     },
     {
       "@type": "Question",
-      "name": "Why must you roll toward the free arm side rather than the controlled arm side?",
+      "name": "Rodeo Ride, bottom: which direction do you roll?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Rolling toward the free arm side allows you to post with that arm to guide the rotation's direction and speed, while the absence of opponent control on that side provides the path of least resistance for your body to rotate through. Rolling toward the controlled arm means fighting against both the opponent's grip and their established weight pressure simultaneously, which dramatically reduces success probability and often results in the opponent following you directly into back control with positional advantage."

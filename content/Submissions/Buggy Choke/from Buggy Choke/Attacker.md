@@ -68,7 +68,7 @@ description: "The bottom player finishes from the established Buggy arm-and-leg 
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Buggy Choke from Buggy Choke: what does identify the holder require?",
+      "name": "Buggy Choke: which player owns the loop?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Begin underneath side control with your same-side arm and leg forming the Buggy loop around the opponent's head and one arm."
@@ -76,7 +76,7 @@ description: "The bottom player finishes from the established Buggy arm-and-leg 
     },
     {
       "@type": "Question",
-      "name": "Buggy Choke from Buggy Choke: what does check the enclosure require?",
+      "name": "Buggy Choke: what must be inside the loop before you add pressure?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Confirm the head-and-one-arm enclosure before adding pressure; side-control contact alone is not the choke."
@@ -84,7 +84,7 @@ description: "The bottom player finishes from the established Buggy arm-and-leg 
     },
     {
       "@type": "Question",
-      "name": "Buggy Choke from Buggy Choke: what does support the leg require?",
+      "name": "Buggy Choke: what keeps your raised leg supported?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Keep the raised leg supported by a comfortable hip angle rather than pulling the foot against a fixed knee."
@@ -92,7 +92,7 @@ description: "The bottom player finishes from the established Buggy arm-and-leg 
     },
     {
       "@type": "Question",
-      "name": "Buggy Choke from Buggy Choke: what does apply controlled pressure require?",
+      "name": "Buggy Choke from Buggy Choke: how do you apply pressure in training?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Take up the choke pressure gradually with a cooperative partner and qualified supervision."
@@ -100,7 +100,7 @@ description: "The bottom player finishes from the established Buggy arm-and-leg 
     },
     {
       "@type": "Question",
-      "name": "Buggy Choke from Buggy Choke: what does recognize interruption require?",
+      "name": "Buggy Choke, bottom: what does an interrupted finish leave?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "An interrupted finish may leave the Buggy loop intact; complete loop loss returns you to Side Control/Bottom."
@@ -108,7 +108,7 @@ description: "The bottom player finishes from the established Buggy arm-and-leg 
     },
     {
       "@type": "Question",
-      "name": "Buggy Choke from Buggy Choke: what does release at a signal require?",
+      "name": "Buggy Choke: what do you do with the pressure the moment they tap?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Release immediately at a hand tap, foot tap, verbal signal or distress, then free the head and arm without forcing the knee."
