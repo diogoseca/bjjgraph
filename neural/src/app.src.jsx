@@ -24976,8 +24976,8 @@ class Component extends DCLogic {
         if (dragging && moved < 5 && e && e.type !== "pointercancel" && !closing && !aside) {
           // UXLAB #25 (owner, 2026-12-04: "Sidebar closes on a press outside it", reversing the pane law's "on desktop a graph click
           // NEVER closes the pane"), U259 a (owner, 2026-12-07): A TAP ON THE MAP BESIDE THE DRAWER (a computer's: a phone's is
-          // consumed above) CLOSES IT. On a place it goes on, after, to what the place does with the drawer beside it; on the bare map
-          // the close is ALL it does, so with an article open the first tap closes only the drawer and a second closes the page. Not
+          // consumed above) CLOSES IT. On a place it goes on, after, to what the place does with the drawer beside it (but during a
+          // live roll the close is all it does, M2 below); on the bare map the close is ALL it does, so with an article open the first tap closes only the drawer and a second closes the page. Not
           // a press that has closed something of its own (`spent`), and not during Master the game (U258 a, dev's predicate: the
           // session's drawer stays, and the bare map does what it does beside it, the page closing, the session kept: `_bareMap`).
           // DURING MASTER THE GAME A PRESS ON A PLACE IS A PRESS ON THE MAP (U258-R1, the reader's finding 1; his words: "a click on
@@ -25023,11 +25023,22 @@ class Component extends DCLogic {
             //    search or a list row): that is reading a place, and a press there is how the map is browsed (another place,
             //    one press) and the ONLY way to read the other seat of the place you read (D-318 U6a: the pair's other half,
             //    `readingOtherHalf` in e2e/dsl.ts). Neither was among the paths the ruling took; Esc and the bare map close it;
-            //  · the drawer open beside the map (pane law: the drawer holds the game); the place the drawer showed (`_shownNode`,
-            //    pressed as named, L3: that place, either half, and no other: during its camera lease a press on ANOTHER place
-            //    leaves as anywhere in a roll, ESC2-R2, the reader's F3); a press that has already closed something of its own
-            //    (`spent`: a film ended, a menu shut), as on the bare map.
-            if (!this._roam && !this.deckShown && !(sh && (this._hover.idx === sh.idx || this._hover.idx === sh.pi)) && !(this.paused && !this._played)) { if (!spent) this._tapBackground(); }
+            //  · the place the drawer showed (`_shownNode`, pressed as named, L3: that place, either half, and no other: during its
+            //    camera lease a press on ANOTHER place leaves as anywhere in a roll, ESC2-R2, the reader's F3); a press that has
+            //    already closed something of its own (`spent`: a film ended, a menu shut), as on the bare map.
+            // WITH THE DRAWER OPEN BESIDE THE MAP, THAT PRESS ONLY CLOSES THE DRAWER (PR #513's independent reader, M2; the
+            // orchestrator's ruling, 7 Dec 2026: "the first press on the map, bare OR on a place, only closes the drawer: it starts
+            // no new roll and throws nothing away. The next press does what it does on dev"). Until it, the drawer open was on the
+            // list above ("the drawer holds the game"): the press went on to `stageRollAt`, or `openDossier` on the orb you stand
+            // on, and since UXLAB #25 the drawer closed after it, so a click meant to dismiss the drawer, landing on that ~150 px
+            // orb, ended the live roll and started another: ESC2's failure mode behind the drawer. Now the test is ESC2's whatever
+            // the drawer, and with the drawer open its leave is the close below and nothing else (`!this.deckShown` on
+            // `_tapBackground`), so the next press, the drawer shut, is ESC2's, as on dev. ITS ROLL with the drawer open: the
+            // drawer's own pause (`_paneAutoPaused`, the pause its close gives back) does not hold the board, so a roll the drawer
+            // stopped is still one in play; a board held before the drawer opened (staged, read: `paused`, never `_played`), free
+            // roam and a reference page are routed as before, the drawer closing after (H1 keeps what lit the map), and so is the
+            // place the drawer showed (L3's one press: last-rolls-places.spec.ts). Pinned by live-roll-drawer-press.spec.ts.
+            if (!this._roam && !(sh && (this._hover.idx === sh.idx || this._hover.idx === sh.pi)) && !(this.paused && !this._paneAutoPaused && !this._played)) { if (!spent && !this.deckShown) this._tapBackground(); }
             else {
               if (e.type === "pointerup") this._trackExplore(this._hover.idx, "graph");
               if (this._hover.idx === this.currentPos) this.openDossier(this._hover.idx, 0, 0, 1);
