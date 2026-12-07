@@ -16,6 +16,8 @@ const S = await load("study-scheduler.src.js"), K = await load("knowledge-profil
 const { ngGameplanStudyProvider: coordinate } = await load("gameplan-study-provider.src.js");
 const { ngGameplanStudyPresent } = await load("gameplan-study-presenter.src.js");
 const M = createRequire(import.meta.url)(fileURLToPath(new URL("mdp-identity.src.js", source)));
+// the convention the study worker stamps (mdp-exposure.src.js), never a copy: the presenter must accept exactly it (EXPO1)
+const { NG_MDP_EXPOSURE_CONVENTION } = createRequire(import.meta.url)(fileURLToPath(new URL("mdp-exposure.src.js", source)));
 const clone = x => structuredClone(x), keys = ["Move|Attacker", "Move|Defender"];
 const flush = async () => { for (let i = 0; i < 20; i++) await Promise.resolve(); };
 const deferred = () => { let resolve, reject; const promise = new Promise((a, b) => { resolve = a; reject = b; }); return { promise, resolve, reject }; };
@@ -115,7 +117,7 @@ async function readyPayload(h, worker, options = {}) {
   };
   const exposure = async args => {
     const b = baseline.bridgeReceipt, native = { kind: "evaluated-policy", policyId: baseline.policyId, startDistributionHash: b.nativeStartDistributionHash,
-      contractHash: b.nativeStamp.contractHash, behaviorCompression: false, exposureConvention: "chosen-execution-escape-input-reads-v1",
+      contractHash: b.nativeStamp.contractHash, behaviorCompression: false, exposureConvention: NG_MDP_EXPOSURE_CONVENTION,
       supportHash: b.supportHash, kernelHash: "toy-kernel", policyHash: "toy-policy", labelAdmission: { kind: "admitted-native-label-replay",
         sourceSupportHash: b.supportHash, queryHash: "toy-labels", ...b.admission } };
     return { status: "ready", stamp: baseline.stamp, policyId: baseline.policyId, startDistributionHash: c.startDistributionHash,

@@ -66,7 +66,7 @@ test("the Function entry bundles the built table and answers a category rule bef
 
 // v1.335.0: the monthly allowance (site/allowance-edge.mjs) wraps this entry. Off it changes nothing (the test above runs
 // with no METER_HOLD); ON, the bundled entry itself must count and hold back, or the allowance is not wired in.
-test("the Function entry runs the monthly allowance when METER_HOLD is on: it is wired into functions/_middleware.js", async () => {
+test("the Function entry runs the monthly allowance when METER_HOLD is on: it is wired into functions/_middleware.js", async (t) => {
   const root = layout(true);
   try {
     const result = await build(options(root));
@@ -74,6 +74,9 @@ test("the Function entry runs the monthly allowance when METER_HOLD is on: it is
     fs.writeFileSync(out, result.outputFiles[0].text);
     const { onRequest } = await import(pathToFileURL(out));
     const { fakeD1 } = await import("./_fake_d1.mjs");
+    // the store's 300 ms bound on the test's clock, after the build (FLAKE1, tests/allowance_edge.test.mjs's hook): a runner
+    // that gives this process no CPU for 300 ms before the first count's HMACs would make it fail open ("state=unknown")
+    t.mock.timers.enable({ apis: ["setTimeout"] });
     const env = { METER_HOLD: "on", METER_VISITOR_LIMIT: "1", METER_NET_FACTOR: "1", METER_DB: fakeD1(),
       ASSETS: { fetch: async () => new Response("", { status: 404 }) } };
     const article = () => new Response(`<html><head></head><body><h1>T</h1><article><p>${"x".repeat(90)}</p><p>WHOLE-BODY</p></article></body></html>`,

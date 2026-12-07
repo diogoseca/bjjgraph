@@ -150,13 +150,15 @@ function projectionEvidence(projection, row, context) {
     need(delta > 0 && delta === d.jointDelta && delta <= d.headroom, "changed-projected-joint-headroom");
   }
 }
+// The convention is mdp-exposure.src.js's NG_MDP_EXPOSURE_CONVENTION, spelled here so this main-thread file loads none of the
+// worker's code; the presenter and host tests stamp the worker's own constant, so the two cannot part silently (EXPO1).
 function exposureEvidence(e, row, baseline, context) {
   need(e && e.status === "ready" && equal(e.stamp, context.baselineStamp) && e.startDistributionHash === context.startDistributionHash &&
     e.policyId === context.exposurePolicyId && e.policyId === baseline.policyId && equal(e.records, row.exposure), "missing-or-unbound-role-exposure");
   const p = e.provenance, b = e.bridgeReceipt, base = baseline.bridgeReceipt;
   need(p && p.kind === "evaluated-policy" && p.policyId === e.policyId && p.contractHash === context.baselineStamp.contractHash &&
     p.startDistributionHash === context.startDistributionHash && p.behaviorCompression === false &&
-    e.stateEquivalence?.exposureLabelsPreserved !== false && p.exposureConvention === "chosen-execution-escape-input-reads-v1" &&
+    e.stateEquivalence?.exposureLabelsPreserved !== false && p.exposureConvention === "chosen-execution-escape-defense-input-reads-v2" &&
     p.supportHash === base.supportHash && word(p.kernelHash) && word(p.policyHash), "unvalidated-literal-label-exposure");
   need(b && equal(Object.fromEntries(Object.entries(b).filter(([k]) => !["nativeExposureStamp", "nativeExposureProvenance"].includes(k))), base) &&
     equal(b.nativeExposureStamp, base.nativeStamp), "changed-exposure-native-binding");

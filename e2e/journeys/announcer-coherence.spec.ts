@@ -124,8 +124,13 @@ test("BOTH opponent branches use the same verb — a submission attempt is not y
  * `_tickDecision` stamps `_evCountdown = d` when it writes the line, any other `setEvent` clears
  * the stamp (so "Time's up" is untouched — it reaches `setEvent` too), and `clearOptions` drops
  * the line if the stamp is still standing when the hand is torn down.
+ *
+ * ESC2 (v1.359.0): the owner's press on another node amid the countdown now LEAVES the roll for the
+ * bare map instead of staging that node (ruling a: "if I click the graph, it exits it with no
+ * trace"), so this test was renamed from "...does not survive staging another node" and its
+ * staging premise became the leave's. Every assertion on the line, the window and the stamp stands.
  */
-test("a Decide countdown does not survive staging another node", async ({ page }) => {
+test("a Decide countdown does not survive a press on another node", async ({ page }) => {
   const j = journey(page);
   await j.boot("/");
   // THE START IS RIGGED (v1.198.2, §6.3). Left to `rng("start-pos")` this journey opened somewhere
@@ -215,12 +220,19 @@ test("a Decide countdown does not survive staging another node", async ({ page }
     .toEqual({ hit:target!.idx, from:target!.from, exposed:true,
       hot:true, kicker:"Answer", opacity:"1" });
   await page.mouse.click(target!.sx, target!.sy);
-  const staged = await page.evaluate(() => {
+  // ESC2 (v1.359.0, the orchestrator's ruling a on the owner's "if I click the graph, it exits it with no trace"): a press on
+  // a node DURING A ROLL leaves the roll for the bare map; until then it staged the node pressed, and this test asserted that
+  // staging ({ current, focus, staged } = the node). The owner's complaint is the same, and so is every assertion after this
+  // one: the sentence must not outlive its hand, whichever way the hand ends. The leave reaches `clearOptions` (in
+  // `_enterRoam`), which releases the stamped line as staging did; `_bareMap` then hides the announcer outright, so a mutant of
+  // `clearOptions`' stamp alone (R10) no longer turns this test red (the bare map covers it; the search test below names it). Staging another node one press away,
+  // from the bare map, is restart-notice.spec.ts claim 2 and esc-leaves-roll.spec.ts.
+  const left = await page.evaluate(() => {
     const a: any = (window as any).__neural;
-    return { current:a.currentPos, focus:a.focusIdx, staged:a._staged, paused:!!a.paused };
+    return { roam:!!a._roam, focus:a.focusIdx, paused:!!a.paused };
   });
-  expect(staged, "the real click admitted staging at the selected position")
-    .toEqual({ current:target!.idx, focus:target!.idx, staged:target!.idx, paused:true });
+  expect(left, "the real click amid the countdown left the round: free roam, nothing selected, the game stopped")
+    .toEqual({ roam:true, focus:-1, paused:true });
   await j.advance(1500);
 
   const after = await page.evaluate(() => {
@@ -246,13 +258,119 @@ test("a Decide countdown does not survive staging another node", async ({ page }
     orphaned,
     `the stuck countdown is gone (opacity ${after.opacity}, kicker "${after.kicker}")`,
   ).toBe(false);
-  expect(after.paused, "the game is paused, as the owner observed").toBe(true);
+  expect(after.paused, "the game is stopped, as the owner observed (free roam now, a staged board until v1.359.0)").toBe(true);
   // v1.133.0: the window belongs to the QUESTION — after staging it is either a fresh window or
   // not yet armed; a drained orphan is the bug. v1.134.0 sharpened "fresh": the clock never
   // pauses ("that's our test to the user", owner), so the staged question's window is already
   // draining when we read it — fresh means WELL ABOVE the ≤3s band the orphan was stuck in,
   // not byte-equal to total.
   expect(after.remaining == null || after.remaining > 3000, "no drained orphan window").toBe(true);
+  expect(after.stamp, "the ownership stamp was released with it").toBe(true);
+});
+
+/**
+ * ...AND STAGED FROM THE DRAWER (ESC2-R2, the reader of PR #508, F5). The press above now leaves the roll, and the leave hides
+ * the announcer whole (`_bareMap`). A place picked in the drawer's search is the other road off a live countdown, and it has
+ * TWO releases (a probe traced the calls): the reference teardown runs first (`_leaveRollForReference`, whose own
+ * `setEvent("", "", "muted")` releases the stamp and blanks the line), then the staging (`rollFromPosition` -> `clearOptions`
+ * -> `_dropCountdownEvent`). So `clearOptions`' release alone (R10) is a NON-KILL here as above, named: the teardown releases
+ * the stamp too. With both dropped (R10x) this test is red ("the countdown is gone": opacity 1, kicker "Answer"): what it pins
+ * is the road's outcome, whichever of its writers does it. R10 ALONE is red at the next test, the drawer-open map press.
+ */
+test("a Decide countdown does not survive a place staged from the drawer's search", async ({ page }) => {
+  const j = journey(page);
+  await j.boot("/");
+  await j.rig("role", [0]);
+  await page.evaluate(() => {
+    const a: any = (window as any).__neural;
+    const idx = a.nodes.findIndex((n: any) => n.id === "Positions/Front-Headlock");
+    if (idx < 0) throw new Error("position not found: Positions/Front-Headlock");
+    a.rigStart(idx);
+  });
+  await j.advance(6000);
+  await j.engage();
+  await j.openQuestion();
+  for (let i = 0; i < 40; i++) {
+    await j.advance(500);
+    if ((await announced(page)).label === "Answer") break;
+  }
+  expect((await announced(page)).label, "the countdown really is on screen").toBe("Answer");
+  await j.clickByMouse(".ng-search", "the search icon");
+  await expect(page.locator(".ng-explorer-search input"), "the drawer's search, focused").toBeFocused();
+  await page.keyboard.type("side control");
+  await expect(page.locator(".ng-learning-list"), "its results").toContainText(/\d+ results?/);
+  const premise = await page.evaluate(() => {
+    const a: any = (window as any).__neural;
+    return { hot: a._evCountdown != null && a._evCountdown === a._decision, kicker: a.evKickerRef.current?.textContent, opacity: a.evRef.current?.style.opacity };
+  });
+  expect(premise, "the countdown line is still up, stamped, as the place is picked").toEqual({ hot: true, kicker: "Answer", opacity: "1" });
+  await j.clickByMouse('div:has(> [data-search-row="Positions/Side-Control"]) [data-seat-press="top"]', "Side Control's Top in the search");
+  await j.advance(1500);
+  const after = await page.evaluate(() => {
+    const a: any = (window as any).__neural;
+    return { t: a.nodes[a.currentPos]?.t || "", opacity: a.evRef.current.style.opacity, kicker: a.evKickerRef.current?.textContent, stamp: a._evCountdown == null };
+  });
+  expect(after.t, "the pick staged Side Control").toMatch(/Side Control/);
+  expect(after.opacity !== "0" && after.kicker === "Answer", `the countdown is gone (opacity ${after.opacity}, kicker "${after.kicker}")`).toBe(false);
+  expect(after.stamp, "the ownership stamp was released with it").toBe(true);
+});
+
+/**
+ * ...AND STAGED FROM THE MAP BESIDE THE OPEN DRAWER (ESC2-R3, the reader of PR #508's R2-2). With the drawer open on a
+ * computer a press on a place still stages it in one press (pane law; the reader's F4, ruled to stand), through
+ * `stageRollAt` -> `rollFromPosition` -> `clearOptions`. On this road nothing else writes the announcer (no reference teardown,
+ * and `rollFromPosition` writes it only when it refuses), so `clearOptions`' release (`_dropCountdownEvent`) is the ONLY writer
+ * that takes the line: R10 is red here ("the countdown is gone": opacity 1, kicker "Answer").
+ */
+test("a Decide countdown does not survive a place pressed beside the open drawer", async ({ page }) => {
+  const j = journey(page);
+  await j.boot("/");
+  await j.rig("role", [0]);
+  await page.evaluate(() => {
+    const a: any = (window as any).__neural;
+    const idx = a.nodes.findIndex((n: any) => n.id === "Positions/Front-Headlock");
+    if (idx < 0) throw new Error("position not found: Positions/Front-Headlock");
+    a.rigStart(idx);
+  });
+  await j.advance(6000);
+  await j.engage();
+  await j.openQuestion();
+  for (let i = 0; i < 40; i++) {
+    await j.advance(500);
+    if ((await announced(page)).label === "Answer") break;
+  }
+  expect((await announced(page)).label, "the countdown really is on screen").toBe("Answer");
+  await j.clickByMouse(".ng-logo", "open the drawer");
+  await j.advance(300);
+  // a position orb beside the drawer: the canvas owns its drawn point and the app's own picker gives it there
+  const target = await page.evaluate(() => {
+    const a: any = (window as any).__neural, rect = a.canvas.getBoundingClientRect(), scale = a.W / a.cam.vw, was = a._hover;
+    const seat = a.nodes[a.currentPos], visible = a._rulesetMask();
+    try {
+      for (const n of a.nodes) {
+        if (n.ty !== "positions" || n.pairId === seat.pairId || !visible[n.idx] || !a.rsAllowsIdx(n.idx)) continue;
+        const sx = rect.left + (n.x - a.cam.cx) * scale + a.W / 2, sy = rect.top + (a._LY(n) - a.cam.cy) * scale + a.H / 2;
+        if (!(sx > 24 && sx < innerWidth - 24 && sy > 68 && sy < innerHeight - 24) || document.elementFromPoint(sx, sy) !== a.canvas) continue;
+        a._hover = null; a._updateHover({ type: "pointerup", clientX: sx, clientY: sy });
+        if (a._hover?.idx === n.idx) return { idx: n.idx, t: n.t, sx, sy };
+      }
+    } finally { a._hover = was; }
+    return null;
+  });
+  expect(target, "a pressable position orb beside the drawer").not.toBeNull();
+  const premise = await page.evaluate(() => {
+    const a: any = (window as any).__neural;
+    return { drawer: !!a.deckShown, hot: a._evCountdown != null && a._evCountdown === a._decision, kicker: a.evKickerRef.current?.textContent, opacity: a.evRef.current?.style.opacity };
+  });
+  expect(premise, "the drawer open, the countdown line still up and stamped, as the place is pressed").toEqual({ drawer: true, hot: true, kicker: "Answer", opacity: "1" });
+  await page.mouse.click(target!.sx, target!.sy);
+  await j.advance(1500);
+  const after = await page.evaluate(() => {
+    const a: any = (window as any).__neural;
+    return { here: a.currentPos, opacity: a.evRef.current.style.opacity, kicker: a.evKickerRef.current?.textContent, stamp: a._evCountdown == null };
+  });
+  expect(after.here, `the press staged ${target!.t}`).toBe(target!.idx);
+  expect(after.opacity !== "0" && after.kicker === "Answer", `the countdown is gone (opacity ${after.opacity}, kicker "${after.kicker}")`).toBe(false);
   expect(after.stamp, "the ownership stamp was released with it").toBe(true);
 });
 

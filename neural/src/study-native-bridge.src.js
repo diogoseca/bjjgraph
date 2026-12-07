@@ -204,13 +204,15 @@ export function ngStudyCreateBridge(configuration,deps) {
  }catch(e){return unavailable(e.message);}finally{
   if(prepared&&!retained){try{releasePrepared(prepared);}catch(error){return unavailable('study-release-failed:'+error.message);}}
  }}
+ // The convention below is mdp-exposure.src.js's NG_MDP_EXPOSURE_CONVENTION, spelled out (this ESM file is linked apart from the
+ // worker's concatenated laws); the bridge, presenter and host tests stamp the worker's own constant, so they cannot part (EXPO1).
  async function exposure(args){try{
   const c=context(args),check=lifecycle(c.request);check();const artifact=cache.get(c.key);need(artifact&&artifact.binding.policyId===args.policyId,'missing-bound-baseline-policy');need(typeof deps.exposure==='function','missing-exposure-provider');
   const labels=clone(args.deckKeys).map(({deckKey,role})=>({deckKey,role}));need(labels.length>0&&new Set(labels.map(x=>M.ngMdpStable(x))).size===labels.length&&labels.every(x=>['Top','Bottom','Attacker','Defender'].includes(x.role)&&typeof x.deckKey==='string'&&x.deckKey.endsWith('|'+x.role)),'invalid-exposure-labels');
   const p=artifact.prepared;const binding={kind:'native-solver',model:p.model,request:p.request,evaluation:artifact.solved};
   const reply=freeze(clone(await deps.exposure({binding,startDistribution:p.startDistribution,startDistributionHash:p.startDistributionHash,labels,profile:c.profile,runtime:config.runtime,admission:config.admission},{...stageBudget(b,'maxExposureMilliseconds'),cancelled:()=>{check();return false;}})));check();
   envelope(M,p.request,reply.stamp);need(reply.status==='ready'&&reply.policyId===args.policyId&&reply.startDistributionHash===p.startDistributionHash,'stale-native-exposure');
-  const pr=reply.provenance;need(pr?.kind==='evaluated-policy'&&pr.policyId===args.policyId&&pr.contractHash===M.ngMdpContractHash(p.request)&&pr.startDistributionHash===p.startDistributionHash&&pr.behaviorCompression===false&&pr.exposureConvention==='chosen-execution-escape-input-reads-v1','unbound-exposure');
+  const pr=reply.provenance;need(pr?.kind==='evaluated-policy'&&pr.policyId===args.policyId&&pr.contractHash===M.ngMdpContractHash(p.request)&&pr.startDistributionHash===p.startDistributionHash&&pr.behaviorCompression===false&&pr.exposureConvention==='chosen-execution-escape-defense-input-reads-v2','unbound-exposure');
   const la=pr.labelAdmission;need(la?.kind==='admitted-native-label-replay'&&eq(la.lawHashes,config.admission.lawHashes)&&la.metadataHash===config.admission.metadataHash&&la.queryHash===M.ngMdpDigest(labels)&&la.sourceSupportHash===artifact.binding.supportHash,'unadmitted-exposure-labels');
   need(pr.supportHash===artifact.binding.supportHash&&typeof pr.kernelHash==='string'&&pr.kernelHash&&typeof pr.policyHash==='string'&&pr.policyHash,'missing-exposure-binding');
   need(reply.stateEquivalence?.exposureLabelsPreserved!==false&&Array.isArray(reply.records)&&reply.records.length===labels.length,'partial-exposure');
