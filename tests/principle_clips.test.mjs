@@ -5,6 +5,7 @@ import { readFileSync, readdirSync } from "node:fs";
 import { resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { spawnSync } from "node:child_process";
+import { ngWireConcepts } from "../neural/src/wire-keys.src.js";
 
 const root = fileURLToPath(new URL("../", import.meta.url));
 const read = (path) => JSON.parse(readFileSync(path, "utf8"));
@@ -49,7 +50,9 @@ print(json.dumps(out['clips']))
 
 test("every authored principle's clips reach its emitted body, never the lightweight index", () => {
   const payload = resolve(root, "source/quartz/static/neural");
-  const concepts = read(resolve(payload, "concepts.json")).concepts.filter((c) => c.cat === "Principle");
+  const all = read(resolve(payload, "concepts.json")).concepts;
+  assert.ok(ngWireConcepts(all) > 0, "the index rows were rebuilt (url + key are not shipped since ROOM1)");
+  const concepts = all.filter((c) => c.cat === "Principle");
   assert.ok(concepts.length > 0, "principle index was emitted");
   const bodies = new Map();
   const keys = new Set(concepts.map((c) => c.key));

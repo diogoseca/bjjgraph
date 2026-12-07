@@ -3098,9 +3098,20 @@ def build_concepts(node_ids: list[str]) -> tuple[dict, dict]:
                 md_missing.append(f"{folder}/{md.stem}")
 
     concepts.sort(key=lambda c: (c["cat"] != "Principle", c["name"].lower()))
+    # THE INDEX SHIPS NEITHER `url` NOR `key` (ROOM1, v1.373.0): each is a fixed rule over fields the row
+    # already carries, `url` = "/" + id and `key` = name + "|" + cat, and the readers rebuild both with ONE
+    # function, ngWireConcepts (neural/src/wire-keys.src.js; the app at its fetch, the specs and the unit suite
+    # at their disk reads; check_systems_payload.py spells the key rule in Python). 6,348 B of the deferred
+    # download. A row the rule would not rebuild exactly is a build error, never a silent drop.
+    for c in concepts:
+        url, key = c.pop("url"), c.pop("key")
+        if url != f"/{c['id']}" or key != f"{c['name']}|{c['cat']}":
+            raise SystemExit(
+                f"[neural] concept {c['id']!r}: url {url!r} / key {key!r} do not follow the rule the readers "
+                f"rebuild them by (\"/\" + id, name + \"|\" + cat), so they cannot be left out of concepts.json")
     # Generated from content/Principles/*.json and content/Learning/*.json. nodes
     # name graph ids, nodeMask encodes permanent share ordinals as a hex bitset,
-    # and allNodes covers every graph site. key addresses the content/ dossier.
+    # and allNodes covers every graph site. The dossier key (name|cat) and the url are rebuilt by the readers.
     # mdOnlyPages names authored .md without a sibling .json or structured body.
     return (
         {

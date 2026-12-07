@@ -197,3 +197,23 @@ export function ngWireScoreWeights(c, frame, nodes) {
   }
   return { w, unresolved: 0 };
 }
+
+/**
+ * concepts.json's index rows, rebuilt to the shape the app has always held (ROOM1, v1.373.0). The emitter writes
+ * neither `url` nor `key`, because each is a fixed rule over fields the row already carries: `url` = "/" + `id` (the
+ * page path) and `key` = `name` + "|" + `cat` (the dossier key a concept's body is fetched by). That was 6,348 B of
+ * the deferred download. scripts/regenerate_neural_data.py refuses to drop a field this rule would not rebuild
+ * exactly. A row that already carries either (an older wire, a spec's fixture) keeps it. Returns how many rows it
+ * rebuilt, so a caller can refuse zero.
+ */
+export function ngWireConcepts(rows) {
+  let n = 0;
+  for (const c of rows || []) {
+    if (!c || typeof c.id !== "string") continue;
+    if (c.url === undefined) c.url = "/" + c.id;
+    if (c.key === undefined && typeof c.name === "string" && typeof c.cat === "string") c.key = c.name + "|" + c.cat;
+    n++;
+  }
+  return n;
+}
+

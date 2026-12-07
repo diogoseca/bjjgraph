@@ -5049,7 +5049,7 @@ class Component extends DCLogic {
       .then((cr) => (cr.ok ? cr.json() : null))
       .catch(() => null)
       .then((c) => {
-        if (c && Array.isArray(c.concepts) && c.concepts.length) { this.concepts = c.concepts; this._onConcepts(); }
+        if (c && Array.isArray(c.concepts) && c.concepts.length) { ngWireConcepts(c.concepts); this.concepts = c.concepts; this._onConcepts(); }   // url + key are rebuilt, not shipped (ROOM1)
         else { this._conceptsMissing = true; this._afterPress(() => { if (this.deckShown && this._viewMode === "explore" && !this._systemId) this._renderPaneBody(); }); }   // no index: the placeholders go
         return this.concepts || [];
       });
