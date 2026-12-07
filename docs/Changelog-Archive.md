@@ -24592,3 +24592,47 @@ new there, as planned. `reports/wording.md`, PRODPROBE.
   bundle moves.
 
 **Tokens (B4):** the writer $8.78 + $6.49 (the hard-70 rerun), the judge $20.19 + $9.79; total $45.25.
+
+## v1.377.0 — A slow store still counts the page (METER2; the owner's U253 a, 7 Dec 2026)
+
+**What it was** (found in FLAKE1, v1.363.0). At the edge (`site/allowance-edge.mjs`), a signed-out reader's new page is
+counted by one conditional insert in the store, raced against a 300 ms bound (`within`, `STORE_MS`). Past the bound the
+page is served whole, the documented fail-open (`state=unknown; reason=store-timeout`), and the count went on unawaited
+and outside `waitUntil`, so the platform could cancel it once the response was sent: that page went uncounted. Asked
+whether to count it anyway, the owner said yes.
+
+**Now.** When the bound passes, the count already on its way is handed to `context.waitUntil`: the response is not held,
+and the write lands afterwards. It is that same promise, never a second statement, so a page is counted once whichever
+way the store answers, and the conditional insert still admits nothing past the connection's limit. A late count that
+fails is logged with its reason only (no address, no page), noted per UTC day as `late-count-failed` in `meter_daily`,
+and resolved, never thrown. Every request that was not counted before is still not counted. Off (the default), nothing
+runs. The account's count (the database, aborted at 800 ms) is unchanged.
+
+**Tests** (`tests/allowance_edge.test.mjs`; the fake store `tests/_fake_d1.mjs`). The fake now plays the end of a request:
+`end()` refuses every later statement, as the runtime may cancel work nobody kept alive, so a late write that was not
+handed to `waitUntil` cannot land in the test either (node alone would let it finish). Its latency can change mid-test or
+depend on the statement, and a statement can be made to fail. Four new tests:
+- a store holding 5 pages turns slow (a second per statement): the 6th page is served whole at the bound (250 to 900 ms,
+  before the store's first answer), the store still holds 5 when the page goes out and 6 once the request's kept work has
+  settled, with one insert; the page then reads `counted`;
+- on time (the frozen clock), nothing is written after the verdict and nothing is left pending; a full connection on a
+  slow store is served whole and gains nothing late (90 stays 90, then `over`);
+- a late count that fails: one log line, without the address or the page, the note written, nothing the request kept
+  rejects, nothing counted;
+- every request the source does not count today, one case for each branch that returns before the store's count,
+  reaches no count on time or late, against a control that counts once.
+
+**Mutants: 11 of 11 red** (each one edit to the module, both edge test files run, the file restored from git):
+| mutant | red at |
+|---|---|
+| the late count dropped | the slow-store test (5 !== 6) and the failure test |
+| the late count left running but not kept | the same two |
+| a second count when late | the slow-store test (2 inserts) and the one-count test |
+| a second count after an on-time verdict | the one-count, slow-store and not-counted tests |
+| a late write for every request | 5 tests, the not-counted one included |
+| the failure thrown to the platform | the failure test |
+| the failure not logged / the address logged / not noted | the failure test, each |
+| kept on every error but the timeout | the slow-store and failure tests |
+| the response waits for the store | 17 tests |
+
+**Runs.** The edge file 31 of 31, six times, three at once; with the bundle test 34 of 34.
