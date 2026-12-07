@@ -1479,7 +1479,7 @@ class Reader {
       if (toc) {
         toc.hidden = root.dataset.readerReady !== "true" || !fits;
         root.toggleAttribute("data-indexed", !toc.hidden);
-        // v1.359.0 (the owner's lab "medal" #30): the map's search icon sits under the drawer button, in this column, so the
+        // v1.371.0 (the owner's lab "medal" #30): the map's search icon sits under the drawer button, in this column, so the
         // index starts 12px under it (the drawer's own gap) where the two meet; the index's whole fit is the reading index's bake
         const ic = rect(a.wrapRef.current.querySelector(".ng-search")), tt = ic && ic.right > lead && ic.left < lead + tocWidth ? Math.max(top, ic.bottom + 12) : top;
         for (const [key, value] of Object.entries({ left: lead, right: "auto", top: tt, "max-height": Math.max(44, end - tt) })) style(toc, key, value);

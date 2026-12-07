@@ -113,7 +113,7 @@ test("signed in, the name, the initial and the address are printed only inside p
   await expect(page.locator(".ngAcctChip b")).toHaveText(NAME);
   await expect(page.locator(".ngAcctChip .ng-badge-av")).toHaveText(INITIAL);
   // a screen reader hears the badge as before: its accessible name is still its text (the avatar is aria-hidden, as it was).
-  // v1.359.0 (the owner's lab "medal" #10): the badge's "Today: … cards · … rolls" line left it, so that text is the name alone
+  // v1.371.0 (the owner's lab "medal" #10): the badge's "Today: … cards · … rolls" line left it, so that text is the name alone
   // (until then `^<name> Today`)
   await expect(page.getByRole("button", { name: new RegExp("^" + NAME + "$") })).toHaveCount(1);
   await expectNothingOutsideMarks(page, "the badge", NAME);

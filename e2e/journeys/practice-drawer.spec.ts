@@ -19,7 +19,7 @@ const CLASSIC = { answerMode: "classic" } as const
  *       (160 characters, the ceiling `mcClip` allows a choice) and its longest explanation, at 390x631 too; and the
  *       choices of a recognition card
  *  PD5  Practice keeps its own solid background, and the drawer's foot stays while practising, its goal slab marked so
- *       (v1.359.0, the owner's lab "medal" #44 / #46; from v1.248.0 the foot, badge and all, was hidden while practising)
+ *       (v1.371.0, the owner's lab "medal" #44 / #46; from v1.248.0 the foot, badge and all, was hidden while practising)
  *
  * Presses are a player's: `j.clickByMouse` (measured centre, `elementFromPoint` names the target, no scrolling); a
  * control below the fold is first scrolled to as a player scrolls the drawer. The harness serves the real
@@ -322,7 +322,7 @@ test("PD5: Practice keeps its own solid background, and the drawer's foot stays 
   await openPractice(page, j);
   const practising = await look();
   expect(practising.bg, "PD5: Practice is opaque, so the paused game cannot show through").toBe("rgb(17, 21, 34)");
-  // v1.359.0 (#44 / #46): the foot stays, its slab saying the day's goal and the days to the next step (until then hidden here)
+  // v1.371.0 (#44 / #46): the foot stays, its slab saying the day's goal and the days to the next step (until then hidden here)
   expect([practising.badge, practising.practising], "PD5: the foot stays while practising, its goal slab marked practising").toEqual([true, true]);
   await j.clickByMouse("[data-pane-back]", "‹ Practice");
   const back = await look();

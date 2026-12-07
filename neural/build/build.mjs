@@ -104,8 +104,8 @@ const beltRule = stripExports("belt.src.js");
 // rating.src.js (v1.269.0): the ONE definition of the rating — the share of the game recalled now, its points and
 // the belt lines (table a). Pure and shared like the belt rule: the unit suite imports the identical source.
 const ratingRule = stripExports("rating.src.js");
-// belt-avatar.src.js (v1.359.0): what the player's belted avatar wears, for the sidebar's foot and the map's corner. Pure like
-// the two above; the unit suite imports it. Its drawing and the slab's pace are the deferred belt-art.js below (v1.367.0).
+// belt-avatar.src.js (v1.371.0): what the player's belted avatar wears, for the sidebar's foot and the map's corner. Pure like
+// the two above; the unit suite imports it. Its drawing and the slab's pace are the deferred belt-art.js below (v1.371.0).
 const beltAvatar = stripExports("belt-avatar.src.js");
 {
   // EVERY top-level binding form, not just function/const: two `let NGL_FOO` in one scope is
@@ -481,7 +481,7 @@ await build({
   minify: true, legalComments: "none", outfile: R("dist/mastery-gold.js"), logLevel: "info",
 });
 
-// The belt drawn (the knot, one line) and the slab's pace (v1.367.0, the owner's U264 a: out of the boot payload). No static
+// The belt drawn (the knot, one line) and the slab's pace (v1.371.0, the owner's U264 a: out of the boot payload). No static
 // import: the app's `_ensureBeltArt` imports it one frame and a task after the first playable hand, or on intent (the drawer
 // opened, the first press or key). Declared in check_payload_budget.py's DEFERRED; banned on boot by payload-first-hand.
 await build({

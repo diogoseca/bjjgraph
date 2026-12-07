@@ -181,7 +181,7 @@ DEFERRED = (
     "app/game-study.worker.js",
     "app/settings-ui.js",
     "app/mastery-gold.js",
-    # v1.367.0 (U264 a): the belt drawn and the slab's pace, imported after the first playable hand or on intent.
+    # v1.371.0 (U264 a): the belt drawn and the slab's pace, imported after the first playable hand or on intent.
     "app/belt-art.js",
 )
 

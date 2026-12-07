@@ -113,7 +113,7 @@ const BANNED_ON_BOOT = [
   /\/game-study\.worker\.js(\?|$)/,
   /\/settings-ui\.js(\?|$)/,
   /\/mastery-gold\.js(\?|$)/,
-  /\/belt-art\.js(\?|$)/,   // v1.367.0: the belt drawn and the slab's pace, after the first hand (`_ensureBeltArt`)
+  /\/belt-art\.js(\?|$)/,   // v1.371.0: the belt drawn and the slab's pace, after the first hand (`_ensureBeltArt`)
 ]
 
 test("@curated a first-time visitor reaches a playable hand inside the payload budget", async ({

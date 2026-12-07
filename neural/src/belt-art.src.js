@@ -1,4 +1,4 @@
-// THE BELT DRAWN, AND HOW FAR ITS NEXT STEP IS: the later half of the belted avatar (v1.367.0, the owner's U264 a, "trim to
+// THE BELT DRAWN, AND HOW FAR ITS NEXT STEP IS: the later half of the belted avatar (v1.371.0, the owner's U264 a, "trim to
 // fit": the 400,000 B action line on the boot payload does not move). The avatar's FIRST half is eager (belt-avatar.src.js
 // `ngBeltAvatarState`, what it wears; the disc and its letter are in the template), so a player sees his disc on the map's
 // first frame; this half is a deferred module, `app/belt-art.js` (neural/build/build.mjs; declared in
@@ -25,9 +25,9 @@
 // The drawing's contract, pinned by tests/belt_avatar.test.mjs: a 48x56 viewBox; `.cl` takes the belt's colour, `.slv` is the
 // rank bar, `.sp1`..`.sp4` its four stripe slots (each also `.sp`), every id is written `ID-…` (made unique per avatar here),
 // and `ID-blur` (the generator's shadow filter) is defined whenever the knot uses it.
-// #89's knot is written as small as it draws (v1.367.0, 3,381 -> 3,005 characters): only attributes equal to their SVG
+// #89's knot is written as small as it draws (v1.371.0, 3,381 -> 3,005 characters): only attributes equal to their SVG
 // defaults went (a gradient's x1 y1 0, x2 1, y2 0; a stop's offset 0 and colour black; a rect's y 0) and "27.0" is "27".
-// Proved pixel-identical to the v1.359.0 drawing at 4x for white, blue and purple with 0-4 stripes and black (16 avatars,
+// Proved pixel-identical to the untrimmed drawing at 4x for white, blue and purple with 0-4 stripes and black (16 avatars,
 // byte-equal screenshots under the shipped stylesheet, 7 Dec; a 0.02 change in one stop's opacity, or one stripe slot unclassed, is not).
 export const NG_BELT_KNOT = {"name":"Tied in 3D (#89)","defs":"<linearGradient id=\"ID-v\" x2=\"0\" y2=\"1\"><stop stop-color=\"#fff\" stop-opacity=\".42\"/><stop offset=\".32\" stop-color=\"#fff\" stop-opacity=\"0\"/><stop offset=\".68\" stop-opacity=\".04\"/><stop offset=\"1\" stop-opacity=\".34\"/></linearGradient><linearGradient id=\"ID-h\"><stop stop-opacity=\".5\"/><stop offset=\".16\" stop-opacity=\"0\"/><stop offset=\".84\" stop-opacity=\"0\"/><stop offset=\"1\" stop-opacity=\".5\"/></linearGradient><linearGradient id=\"ID-t\"><stop stop-opacity=\".3\"/><stop offset=\".28\" stop-color=\"#fff\" stop-opacity=\".24\"/><stop offset=\".58\" stop-color=\"#fff\" stop-opacity=\"0\"/><stop offset=\"1\" stop-opacity=\".34\"/></linearGradient><linearGradient id=\"ID-k\" x2=\".35\" y2=\"1\"><stop stop-color=\"#fff\" stop-opacity=\".5\"/><stop offset=\".45\" stop-color=\"#fff\" stop-opacity=\".04\"/><stop offset=\"1\" stop-opacity=\".36\"/></linearGradient>","inner":"<path class=\"cl\" d=\"M5.9 25.4Q24 31.2 42.1 25.4L38.9 31.6Q24 38.4 9.1 31.6Z\"/><path d=\"M5.9 25.4Q24 31.2 42.1 25.4L38.9 31.6Q24 38.4 9.1 31.6Z\" fill=\"url(#ID-v)\"/><path d=\"M5.9 25.4Q24 31.2 42.1 25.4L38.9 31.6Q24 38.4 9.1 31.6Z\" fill=\"url(#ID-h)\"/><path class=\"st\" d=\"M7.3 27Q24 33.1 40.7 27M8.1 28.4Q24 34.8 39.9 28.4M8.9 29.9Q24 36.5 39.1 29.9\"/><g transform=\"translate(22.2 33.2) rotate(56)\"><rect class=\"cl\" x=\"-3.1\" width=\"6.2\" height=\"18\" rx=\".8\"/><path class=\"st\" d=\"M-1.6 2V17M1.6 2V17\"/><rect x=\"-3.1\" width=\"6.2\" height=\"18\" rx=\".8\" fill=\"url(#ID-t)\"/></g><g transform=\"translate(25.8 33.2) rotate(-56)\"><rect class=\"cl\" x=\"-3.1\" width=\"6.2\" height=\"18\" rx=\".8\"/><rect class=\"slv\" x=\"-3.1\" y=\"9.4\" width=\"6.2\" height=\"6\"/><rect class=\"sp sp1\" x=\"-3.1\" y=\"10.15\" width=\"6.2\" height=\".85\"/><rect class=\"sp sp2\" x=\"-3.1\" y=\"11.45\" width=\"6.2\" height=\".85\"/><rect class=\"sp sp3\" x=\"-3.1\" y=\"12.75\" width=\"6.2\" height=\".85\"/><rect class=\"sp sp4\" x=\"-3.1\" y=\"14.05\" width=\"6.2\" height=\".85\"/><path class=\"st\" d=\"M-1.6 2V9M1.6 2V9\"/><rect x=\"-3.1\" width=\"6.2\" height=\"18\" rx=\".8\" fill=\"url(#ID-t)\"/></g><g transform=\"rotate(-9 24 31.2)\"><rect class=\"cl\" x=\"19.7\" y=\"23.9\" width=\"8.6\" height=\"14.4\" rx=\"2.8\"/><rect class=\"bk\" x=\"19.7\" y=\"23.9\" width=\"8.6\" height=\"14.4\" rx=\"2.8\"/><rect x=\"19.7\" y=\"23.9\" width=\"8.6\" height=\"14.4\" rx=\"2.8\" fill=\"url(#ID-t)\"/><path class=\"st\" d=\"M22 25.4V37M26 25.4V37\"/></g><g transform=\"rotate(-15 24 31.4)\"><rect class=\"cl\" x=\"16.4\" y=\"27.7\" width=\"15.2\" height=\"7.6\" rx=\"2.4\"/><rect x=\"16.4\" y=\"27.7\" width=\"15.2\" height=\"7.6\" rx=\"2.4\" fill=\"url(#ID-k)\"/><path class=\"st\" d=\"M17.6 30.2H30.4M17.6 32.6H30.4\"/><path class=\"hl\" d=\"M17.9 28.5H30.1\"/><path class=\"cr\" d=\"M17.8 34.6H30.2\"/><path d=\"M21.2 27.9Q22.4 31.5 21.4 35.1\" fill=\"none\" stroke=\"rgba(0,0,0,.22)\" stroke-width=\".5\" stroke-linecap=\"round\"/></g>"};
 
@@ -98,7 +98,7 @@ export function ngBeltPace(input) {
 }
 
 /**
- * THIS PLAYER'S PACE FROM THE APP'S OWN STATE (the app's `_beltPace` until v1.367.0): the drawer's reading `r` (`rating()`,
+ * THIS PLAYER'S PACE FROM THE APP'S OWN STATE (the app's `_beltPace` before the trim): the drawer's reading `r` (`rating()`,
  * final and "ok", else null), the stored day counts (`_days`), today's goal, and the app's own local-date key (`_dayKey`), over
  * the NG_BELT_PACE_DAYS completed days before `now`. The rule and what it does not cover are `ngBeltPace`'s.
  */

@@ -258,7 +258,7 @@ for (const touch of [true, false]) {
       const names = rows.map((r) => r.name!)
       // NOTHING MOVES UNDER THE FINGER AT THE FIRST "Had it?" (L2-R1, finding 3: the line over the rows was two lines only
       // while nothing was tapped, and every row jumped 15 px): each row's top before the first tap, after it, after all four
-      // v1.359.0 (the owner's lab "medal" #44, #46): the drawer's foot stays in practice, so at 390x631 the last rows sit below
+      // v1.371.0 (the owner's lab "medal" #44, #46): the drawer's foot stays in practice, so at 390x631 the last rows sit below
       // the fold and are scrolled to, as a player scrolls; the first tap is made with no scroll, and the rows are compared on
       // the cloze's own top after the rest (until then every row was on screen and all were read on the window's)
       const tops = await rowTops(page), offs = await rowOffsets(page), small = await page.locator("[data-cloze] .in small").innerText()
@@ -306,7 +306,7 @@ for (const touch of [true, false]) {
       expect(rows.map((r) => r.when), "each row says when it comes back").toEqual(rows.map((r, i) => (r.had ? `back in ${held[i].row![0] - DAY} days` : "again on Wednesday")))
       expect(rows.filter((r) => r.had).every((r, i) => held[rows.indexOf(r)].row![0] - DAY >= 7), "a Yes on a move a week old comes back in a week or more").toBe(true)
       await expect(page.locator("[data-plan-goal]"), "the day's count reads the six").toContainText("6 of 20 today")
-      // v1.359.0: the goal slab's line (until then the badge's "Today: 6 of 20 cards", `[data-badge-today]`; the lab's #10, #34)
+      // v1.371.0: the goal slab's line (until then the badge's "Today: 6 of 20 cards", `[data-badge-today]`; the lab's #10, #34)
       await expect(page.locator("[data-goal-slab] [data-goal-line]"), "and the goal slab counts the six moves").toContainText("6 of 20")
       // UNDO'S REACH is at least 44 px each way, measured at its edges (L2-R1, finding 4: the first row covered its lower 8 px)
       const reach = await page.locator("[data-cloze] .un").evaluate((el) => {

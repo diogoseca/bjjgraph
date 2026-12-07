@@ -687,7 +687,7 @@ drawn inside a node at any zoom; zoom changes how many nodes you can see, never 
 One pane, anchored left, 360px: **the drawer** (v1.242.0, owner A5 / E1 / T-b), opened by one
 drawer icon with no label (an amber dot while reviews are owed). It is ONE list, in the owner's
 order: Search, **Explore** (an expandable list: Positions, Transitions, Submissions, Systems,
-Principles, Learning — the category folds below), **Your lists**, **Last rolls**. Its foot (v1.359.0): the goal
+Principles, Learning — the category folds below), **Your lists**, **Last rolls**. Its foot (v1.371.0): the goal
 slab ("3 of 20 · reach today's goal", Master the game's door; in it, days to the next step at his pace) over the
 **badge**, a belted avatar (as the map's corner; its belt: `belt-art.js`, deferred) and a cog: a short menu (Settings,
 Feedback, sign in/out; Terms · Privacy · GitHub small). Master the game opens on its first card, the next one peeking

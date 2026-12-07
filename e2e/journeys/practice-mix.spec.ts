@@ -50,7 +50,7 @@ async function inDetails(page: any, read: () => Promise<void>) {
   await expect(page.locator('[data-session-section="Practice"]'), "the count line is visible").toBeVisible();
   await read();
   if (!was) { await d.locator("> summary").click(); await expect(d).not.toHaveAttribute("open", ""); }
-  // v1.359.0: the drawer's foot stays in practice (the owner's lab "medal" #44 / #46), so at 1440x900 the list scrolls and the
+  // v1.371.0: the drawer's foot stays in practice (the owner's lab "medal" #44 / #46), so at 1440x900 the list scrolls and the
   // fold's summary, scrolled to above, leaves the list's button above the fold: scrolled back to, as a player does, then pressed
   if (listed && await page.locator("[data-master-start]").isEnabled()) { await page.locator("[data-master-start]").scrollIntoViewIfNeeded(); await journey(page).startMaster(); }
 }

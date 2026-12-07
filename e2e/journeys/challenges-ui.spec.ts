@@ -630,7 +630,7 @@ test.describe("Challenges UI", () => {
     const j = journey(page);
     await j.boot("/", { keepTutorial: true });
 
-    // v1.242.0 (owner A5/U46): one drawer icon, no "Menu" label, still a 44px target. v1.359.0: the map's player (the
+    // v1.242.0 (owner A5/U46): one drawer icon, no "Menu" label, still a 44px target. v1.371.0: the map's player (the
     // owner's lab "medal" #11) opens the sidebar too and its name says so ("You, White belt, 0 stripes: open the sidebar"),
     // so the drawer icon is the button named exactly this
     const opener = page.getByRole("button", { name: "Open the sidebar", exact: true });

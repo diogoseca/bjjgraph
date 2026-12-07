@@ -9,7 +9,7 @@ import { beforeNeuralAuthNavigate, signInNeuralAuthSDK, waitNeuralAuthOwner } fr
  *
  * What a player SEES and what a press does, on the served build, by mouse at 1440x900 and by touch at 390x631:
  *   belt   the first time his number shows (his first day), under the belt row: "Your belt lives in this browser only."
- *          (v1.359.0, the owner's lab "medal" #10: the drawer's list has no belt row, its belt is worn by the badge's avatar, so
+ *          (v1.371.0, the owner's lab "medal" #10: the drawer's list has no belt row, its belt is worn by the badge's avatar, so
  *          there the line stands over the badge's row, under the goal slab; under Master the game's own belt row, as before)
  *   list   his first list, once it holds a technique, on its own row: "Kept in this browser only."
  *   done   a Master the game session's Done card: "Today's N answers are kept in this browser only."
@@ -24,7 +24,7 @@ import { beforeNeuralAuthNavigate, signInNeuralAuthSDK, waitNeuralAuthOwner } fr
  *   M2 list   the row draws the line on an EMPTY first list            → "list …" red ("an empty list is kept nowhere")
  *   M3 done   `_sessionDoneCard` no longer asks for the line           → "done …" red
  *   M4 badge  a ✕ hides the line for 1 day instead of 7               → "badge …" red (day 6 shows it)
- *   M5 badge  `_footLineSeen` asks only whether the foot is on screen (v1.367.0's reader, finding 3)
+ *   M5 badge  `_footLineSeen` asks only whether the foot is on screen (v1.371.0's reader, finding 3)
  *                                                                     → "badge … opened straight into Master the game" red
  * NOT PINNED: the line's look (the screens in the PR are the evidence); `pagehide`'s write of the mark (the drawer's close
  * writes the same mark, and that is what is asserted).
@@ -122,7 +122,7 @@ for (const v of VIEWS) test(`belt (${v.name}): his first number brings the line 
   await expect(page.locator(".ngAcctChip .ng-you-av")).toHaveAttribute("data-belt-state", "ok", { timeout: 30_000 })
   await expect(page.locator('[data-save-line="belt"]')).toBeVisible()
   expect(await lines(page), "the one line, his belt's").toEqual([{ kind: "belt", text: "Your belt lives in this browser only.", shown: true }])
-  // v1.359.0: over the badge's row, under the goal slab (until then "it stands under the belt row", the drawer list's)
+  // v1.371.0: over the badge's row, under the goal slab (until then "it stands under the belt row", the drawer list's)
   expect(await page.locator('[data-save-line="belt"]').evaluate((el) => !!el.nextElementSibling?.matches("[data-you-row]") && !!el.previousElementSibling?.matches("[data-goal-slab]")), "it stands over the badge, under the slab").toBe(true)
   const inside = await page.locator('[data-save-line="belt"]').evaluate((el) => { const r = el.getBoundingClientRect(), d = (el.closest(".ng-drill") as HTMLElement).getBoundingClientRect(); return r.left >= d.left && r.right <= d.right + 0.5 })
   expect(inside, "inside the drawer").toBe(true)
@@ -219,7 +219,7 @@ test("done (1440 mouse): a Master the game session's Done card says what he just
   await expect(page.locator('[data-session-complete] [data-save-line="done"]')).toBeVisible()
   const done = await lines(page)
   expect(done.map((l) => [l.kind, l.shown]), "one line, in the Done card").toEqual([["done", true]])
-  // v1.359.0: the goal slab counts them (until then the badge's "Today: N of 20 cards", `[data-badge-today]`)
+  // v1.371.0: the goal slab counts them (until then the badge's "Today: N of 20 cards", `[data-badge-today]`)
   const today = Number((await page.locator("[data-goal-slab] [data-goal-line]").innerText()).match(/^(\d+) of/)![1])
   expect(today, "premise: the day's answers").toBeGreaterThanOrEqual(20)
   expect(done[0].text, "it names today's answers as the goal slab counts them").toBe(`Today's ${today} answers are kept in this browser only.`)
@@ -242,7 +242,7 @@ for (const v of VIEWS) test(`badge (${v.name}): a later day names what is kept h
   const cards = await page.evaluate(() => (window as W).__neural._saveHeld().cards)
   expect(cards, "premise: he holds answered cards").toBeGreaterThan(0)
   expect(await lines(page), "the one line, the badge's").toEqual([{ kind: "badge", text: `In this browser only: ${cards} cards and 1 list.`, shown: true }])
-  // v1.359.0: over the badge's row (the avatar, the name, the guest's link and the cog; until then the chip itself)
+  // v1.371.0: over the badge's row (the avatar, the name, the guest's link and the cog; until then the chip itself)
   expect(await page.locator('[data-save-line="badge"]').evaluate((el) => el.nextElementSibling === document.querySelector("[data-you-row]")), "it stands over the badge").toBe(true)
   await expect(page.locator('[data-save-line="badge"] [data-save-line-save]'), "no Save of its own").toHaveCount(0)
   expect(await reach(page, "[data-badge-save]"), "the badge's Save is a 44 px target").toEqual([true, true, true, true])
@@ -269,8 +269,8 @@ for (const v of VIEWS) test(`badge (${v.name}): a later day names what is kept h
   expect(await lines(page), "the line it answered is gone").toEqual([])
 })
 
-// THE FOOT STAYS ON MASTER THE GAME'S PAGE (v1.359.0), ITS LINE DOES NOT (challenge-ui.css): a drawer opened straight onto that
-// page, by the map's play, must not spend a line there that nobody sees (the independent reader of v1.367.0, finding 3: the
+// THE FOOT STAYS ON MASTER THE GAME'S PAGE (v1.371.0), ITS LINE DOES NOT (challenge-ui.css): a drawer opened straight onto that
+// page, by the map's play, must not spend a line there that nobody sees (the independent reader of v1.371.0, finding 3: the
 // badge's line was placed hidden, its day marked and `neural_save_line_shown` sent, and the list showed none that day)
 for (const v of VIEWS) test(`badge (${v.name}): a drawer opened straight into Master the game spends no line it cannot show`, async ({ page }) => {
   await page.setViewportSize({ width: v.w, height: v.h })
@@ -283,7 +283,7 @@ for (const v of VIEWS) test(`badge (${v.name}): a drawer opened straight into Ma
   expect(await page.evaluate(() => (window as W).__neural._saveHeld().later), "premise: a later day, the badge's").toBe(true)
   await press(page, "[data-map-play]", "the map's play", v.touch)
   await expect(page.locator("[data-practice-page]"), "the drawer opens on Master the game's page").toHaveCount(1)
-  await expect(page.locator(".ng-acctwrap"), "premise: the foot is on screen there (v1.359.0)").toBeVisible()
+  await expect(page.locator(".ng-acctwrap"), "premise: the foot is on screen there (v1.371.0)").toBeVisible()
   await page.waitForTimeout(600)
   expect(await lines(page), "no line placed where it is hidden").toEqual([])
   expect(shown, "none counted as shown").toEqual([])

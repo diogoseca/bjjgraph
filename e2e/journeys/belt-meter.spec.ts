@@ -16,12 +16,12 @@ import { journey } from "../dsl";
 //     .ng-knowledge-meter, no .ng-belt-road, on any tab;
 //   · the score stays exposed in ONE place: the Explore tab subtitle, "Mastered N%"
 //     (word first, integer percent — gameScore() itself is untouched);
-//   · the ONLY belt visuals left are the belt WORN, drawn round your avatar (v1.359.0, the owner's
+//   · the ONLY belt visuals left are the belt WORN, drawn round your avatar (v1.371.0, the owner's
 //     lab "medal" #89: the badge's at the drawer's foot and the map player's, one drawing,
 //     .ng-you-av .ng-belt-art; e2e/journeys/belt-avatar.spec.ts owns it), Master the game's own
 //     belt row (.ng-belt; tests/belt_row.test.mjs), and the corridor's section rails
 //     (challenges-ui.spec.ts owns those). The drawer list's belt row (v1.276.0, the Challenges tab's
-//     mini ladder belt before it) left with the list's Master the game row in v1.359.0.
+//     mini ladder belt before it) left with the list's Master the game row in v1.371.0.
 // ══════════════════════════════════════════════════════════════════════════════════════
 
 const openTab = async (page: Page, view: string) => {
@@ -59,7 +59,7 @@ test.describe("Score belt retired", () => {
     expect(sub).toMatch(new RegExp("^Mastered \\d+ · " + Math.round(score * 100) + "%$"));
     await page.keyboard.press("Escape");
 
-    // the belt worn, round your avatar, the badge's and the map player's (v1.359.0, one drawing; before: the drawer list's
+    // the belt worn, round your avatar, the badge's and the map player's (v1.371.0, one drawing; before: the drawer list's
     // one belt on its "Master the game" row, "[data-belt-row] .ng-belt", v1.276.0, and the Challenges tab's ladder belt under
     // the Path row before that, "[data-path-belt] .ng-tab-belt")
     await expect(page.locator(".ng-you-av .ng-belt-art")).toHaveCount(2);

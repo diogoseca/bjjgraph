@@ -1,4 +1,4 @@
-// THE PLAYER AND THE BELT HE WEARS (v1.359.0; the owner's design lab "medal", 3-4 Dec 2026: #10, #11, #13, #26, #30, #89, #37)
+// THE PLAYER AND THE BELT HE WEARS (v1.371.0; the owner's design lab "medal", 3-4 Dec 2026: #10, #11, #13, #26, #30, #89, #37)
 // — pure and stateless, like belt.src.js and rating.src.js: concatenated into the bundle by neural/build/build.mjs (exports
 // stripped), imported as a module by tests/belt_avatar.test.mjs. Nothing here reads the DOM, storage or the app: the app hands
 // in what it already knows (the worn level, the rating row) and paints what comes back.
@@ -7,7 +7,7 @@
 // (`[data-map-you]`) carry the SAME markup (the template's `<span class="ng-you-av">` with its disc) and are painted by the
 // same app method (`_paintYou`), so they can never show two belts.
 //
-// THIS FILE IS THE EAGER HALF (v1.367.0, the owner's U264 a, "trim to fit"): what the avatar WEARS, written on the first frame
+// THIS FILE IS THE EAGER HALF (v1.371.0, the owner's U264 a, "trim to fit"): what the avatar WEARS, written on the first frame
 // as attributes (`data-belt`, `data-stripes`, `--belt`, the label, the black belt's number). The DRAWING (the knot, one line,
 // `NG_BELT_KNOT`) and the slab's PACE are the deferred half, belt-art.src.js (`app/belt-art.js`), fetched after the first
 // hand: the disc shows first and the belt a moment later, drawn from these attributes, so never a wrong belt or stripe count.

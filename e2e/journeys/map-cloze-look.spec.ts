@@ -215,7 +215,7 @@ const theRoll = (page: Page) => page.evaluate(() => {
     card: a._landEl && a._landEl.isConnected ? (a._landIdx as number) : null, url: location.pathname }
 })
 /** a point of the visible map with nothing under it (the app's own hover test), or with a node under it (`node`) */
-// A thumb's distance (24 px) from every control as well (v1.359.0): the search icon now stands in the map band's left column
+// A thumb's distance (24 px) from every control as well (v1.371.0): the search icon now stands in the map band's left column
 // (the owner's lab "medal" #30), and a touch's own adjustment takes a tap 4 px from it to it (Chromium's touch adjustment)
 const mapPoint = (page: Page, node: boolean) => page.evaluate((node) => {
   const a = (window as W).__neural, c = a.canvas.getBoundingClientRect(), R = a._viewRect()
