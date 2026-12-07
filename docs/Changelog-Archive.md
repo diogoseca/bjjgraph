@@ -24598,15 +24598,16 @@ and `[data-b="due"]`), its `data-practicing` (the predicate of the panel's `data
 
 **The trim (v1.367.0, the owner's U264 a: "trim to fit"; this branch's share: eager at most 399,446 B gzip, +250 on dev
 v1.363.0's 399,196; deferred at most 594,961 B raw, +4,500 on 590,461).** The belt's DRAWING and the slab's PACE left the
-eager bundle for `app/belt-art.js` (4,340 B raw), asked by `_ensureBeltArt` as dev's game values are (`_ensureGameValues`: a
-playable hand, one frame, one task), at the first press or key, or when the drawer opens, whichever comes first; it never
-starts before the first hand (payload-first-hand.spec.ts bans it on boot). Until it lands each avatar shows its disc (now the
+eager bundle for `app/belt-art.js` (4,340 B raw), asked by `_ensureBeltArt` from dev's own start of the game values
+(`_ensureGameValues`' activation task: a playable hand painted, one frame, one task; no schedule of its own, so
+tests/game_value_app.test.mjs's frame and import counts hold), at the first press or key, or when the drawer opens, whichever
+comes first; it never starts before the first hand (payload-first-hand.spec.ts bans it on boot). Until it lands each avatar shows its disc (now the
 template's, so the first frame has it) and already wears its belt and stripes as attributes, so the drawing that lands can
 only be the right one, and the slab reads its count without the days. The knot was compacted losslessly (the gradients' and
 stops' default attributes dropped, `width` / `height` / `focusable` left to the stylesheet; byte-equal screenshots before and
 after), its unused blur filter is written only for a knot that uses it, and the dead `practice` glyph of the drawer's old row
 went. Removed from the CSS: three declarations that change nothing (a default, and two the global `*` rule already sets). Measured (dev:neural:app, check_payload_budget.py,
-stale worker cores removed first): eager 404,396 -> 402,952 B gzip (+3,756 on dev's 399,196, so 3,506 B over the share),
+stale worker cores removed first): eager 404,396 -> 402,876 B gzip (+3,680 on dev's 399,196, so 3,430 B over the share),
 deferred 594,934 B raw (+4,473, 27 B under the share). THE SHARE IS NOT MET on eager: what is left is the two-tier foot's and
 the map player's markup, styles and painters (neural.js +2,427 B gzip: the foot's template about 500, the player's 135; neural.css
 +1,328 B: the foot's rules about 765, the avatar's 444, the player's 250), which a first frame shows and so cannot wait for a

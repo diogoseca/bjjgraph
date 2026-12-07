@@ -1456,7 +1456,7 @@ class Component extends DCLogic {
     this._paintYou();
     // THE BELT DRAWN COMES AT THE FIRST PRESS OR KEY TOO (v1.367.0), if the first hand has not brought it (`_ensureBeltArt`): a
     // visit that holds the board or reads, or that left the roll before its hand, still sees its belt once it touches anything
-    for (const type of ["pointerdown", "keydown"]) this._on(window, type, () => this._ensureBeltArt(true), { capture: true, once: true });
+    for (const type of ["pointerdown", "keydown"]) this._on(window, type, () => this._ensureBeltArt(), { capture: true, once: true });
     for (const logoEl of this.wrapRef.current.querySelectorAll(".ng-logo,.ng-search,[data-map-you] button")) {
       logoEl.addEventListener("pointerdown", (e) => e.stopPropagation());
       logoEl.addEventListener("wheel", (e) => e.stopPropagation(), { passive: false });
@@ -4261,7 +4261,7 @@ class Component extends DCLogic {
     if (open !== wasShown && this.renderChallengeCue) this.renderChallengeCue(); // cue removal hook (the cue itself is retired)
     // today's numbers, fresh on every open: the dot, the guest's link and the slab's line (only the line: the slab's plan status
     // is `_paintTrain`'s, from the list's render and `_refreshGameplanUI`, so reopening on a study surface asks the planner nothing)
-    if (open) { this._paintBadge(); this._paintGoal(); this._ensureBeltArt(true); }   // the foot's belt is on screen now (v1.367.0)
+    if (open) { this._paintBadge(); this._paintGoal(); this._ensureBeltArt(); }   // the foot's belt is on screen now (v1.367.0)
     this._layoutPane();
     this.updateUiShift(0);
     this.forceUpdate();
@@ -9798,7 +9798,7 @@ class Component extends DCLogic {
       step = A.ngBeltNextStep(ngRatingRow(this.beltWorn().level, r && r.frame === frame ? r : null), NG_BELT_IDS);
       const d = step && A.ngBeltDays(step.to, A.ngBeltPaceOf(r, this._days, this.practiceGoal(), (x) => this._dayKey(x)));
       if (d) html += " \u00b7 " + b(d + (d === 1 ? " day" : " days")) + " to " + step.label;
-    } else if (on) this._ensureBeltArt(true);
+    } else if (on) this._ensureBeltArt();
     // the points behind the days, on the line itself (the button's own tooltip says what a press does)
     const tip = on && step ? step.to + " points to " + step.label : "";
     if (line && line.title !== tip) line.title = tip;
@@ -9862,27 +9862,22 @@ class Component extends DCLogic {
   /**
    * THE BELT DRAWN AND THE SLAB'S PACE, AFTER THE FIRST HAND (v1.367.0, the owner's U264 a: the boot payload trimmed to fit
    * under his 400,000 B line). belt-art.src.js is a deferred module (`app/belt-art.js`), never on the boot path (the first-hand
-   * gate bans it by name). It is imported, once:
-   *   - after the first playable hand (`_gameValuePlayable`, the value modules' own test), one frame and a task later, as
-   *     `_ensureGameValues` starts those: the hand paints first; `_ensureGameValues` calls this at every one of its triggers;
-   *   - at once on intent (`now`): the drawer opened (its foot wears the belt), Master the game open (the slab's days), the
-   *     first press or key anywhere (a visit that never deals a hand: a held board, an article, a roll left before its hand).
+   * gate bans it by name). It is imported, once, at the first of:
+   *   - the value modules' own start after the first playable hand (`_ensureGameValues`' activation task: the hand painted,
+   *     one frame and a task later, `_gameValuePlayable` asked again), so it rides their schedule and adds none of its own;
+   *   - intent: the drawer opened (its foot wears the belt), Master the game open (the slab's days), the first press or key
+   *     anywhere (a visit that never deals a hand: a held board, an article, a roll left before its hand).
    * Until it lands the avatars wear their disc and the slab its count; then `_paintYou` draws the belt from the attributes
-   * already written and `_paintGoal` adds the days, so it comes late, never wrong. A failed import is dropped, so the next
-   * trigger asks again (a named warning, never a silent fallback).
+   * already written and `_paintGoal` adds the days, so it comes late, never wrong. Nothing is asked before the app is drawn
+   * (no wrapper, nothing to draw into). A failed import is dropped, so the next trigger asks again (a named warning, never a
+   * silent fallback).
    */
-  _ensureBeltArt(now) {
-    if (this._beltArtLoad || this.__ngDestroyed || typeof window === "undefined" || typeof requestAnimationFrame !== "function") return;
-    if (!now) {
-      if (this._beltArtArmed || !this._gameValuePlayable()) return;
-      this._beltArtArmed = true;
-      requestAnimationFrame(() => setTimeout(() => this._ensureBeltArt(true), 0));
-      return;
-    }
+  _ensureBeltArt() {
+    if (this._beltArtLoad || this.__ngDestroyed || typeof window === "undefined" || !this.wrapRef?.current) return;
     this._beltArtLoad = import(this._appAsset("belt-art.js")).then((m) => {
       if (this.__ngDestroyed) return;
       this._beltArt = m; this._paintYou(); this._paintGoal();
-    }).catch((error) => { this._beltArtLoad = null; this._beltArtArmed = false; console.warn("[belt] the drawing could not load", error); });
+    }).catch((error) => { this._beltArtLoad = null; console.warn("[belt] the drawing could not load", error); });
   }
   /**
    * THE CORNER IS ITS OWN UNLESS SOMETHING ELSE TAKES IT (#11): every frame (`updateUiShift`), with the drawer shut, the seat is
@@ -17095,7 +17090,6 @@ class Component extends DCLogic {
     this._gameValueActivationFrame = null; this._gameValueActivationTask = null;
   }
   _ensureGameValues() {
-    this._ensureBeltArt();   // the belt drawn and the slab's pace, one frame and a task after a playable hand (v1.367.0)
     if (this.__ngDestroyed || this._choiceValueSource || this._gameValueRuntime || this._gameValueLoading || this._gameValueFailed
       || this._gameValueActivationFrame != null || this._gameValueActivationTask != null
       || typeof window === "undefined" || typeof Worker === "undefined" || typeof requestAnimationFrame !== "function") return;
@@ -17113,6 +17107,7 @@ class Component extends DCLogic {
       this._gameValueActivationTask = setTimeout(() => {
         this._gameValueActivationTask = null;
         if (!this._gameValuePlayable()) { if (!this.__ngDestroyed) this._gameValueState = "idle"; return; }
+        this._ensureBeltArt();   // the belt drawn and the slab's pace ride this start (v1.367.0, `_ensureBeltArt`)
         this._gameValueActivationAt = performance.now();
         this._gameValueContextRevision = this._gameValueContextRevision || 0;
         this._gameValueRollRevision = this._gameValueRollRevision || 0;

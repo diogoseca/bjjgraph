@@ -19,8 +19,8 @@ import { journey } from "../dsl"
  *      deferred `app/belt-art.js`): with that file held, the blue record's avatars already wear blue and two stripes as
  *      attributes and show their disc, with no belt drawn at all; the first press asks for the file; released, both avatars
  *      draw blue with tape on exactly two slots. The harness deals no hand on its own, so the press is the trigger here; the
- *      first-hand path (one frame and a task after a playable hand) is what payload-first-hand.spec.ts sees on a real boot,
- *      the file listed among the requests started after the hand.
+ *      first-hand path (the value modules' start, one frame and a task after a playable hand) is what a real boot takes, and
+ *      payload-first-hand.spec.ts keeps the file off the boot path.
  * The pure half (the knot's contract, what an avatar wears, the next step, the pace) is tests/belt_avatar.test.mjs.
  *
  * Red-proof (each applied to the source, rebuilt, this file run, restored; all five RED at the test named, 4 Dec 2026, on a
@@ -31,7 +31,7 @@ import { journey } from "../dsl"
  *   E4 `_paintGoal` counts `this.cardsToday` (the day's first credits)  → "the slab says a real practice count"
  *   E5 `_paintYou` skips the map's avatar                              → "both avatars wear it"
  * v1.367.0 (the drawing deferred), each applied to the source, rebuilt, this file run, restored (recorded in the archive entry):
- *   E6 the drawing asked for at mount (`_ensureBeltArt(true)` on boot, the eager way)
+ *   E6 the drawing asked for at mount (`_ensureBeltArt()` on boot, the eager way)
  *                                                                      → "drawn a moment later" ("nothing has asked for the drawing")
  *   E7 two stripes taped on the wrong slots (helmet.html `:is(.sp3,.sp4)`) → "drawn a moment later" ("white tape on the earned slots")
  *   E8 no first-press trigger (`_ensureBeltArt` on pointerdown/keydown)    → "drawn a moment later" ("the first key asks for the drawing")
