@@ -10730,9 +10730,10 @@ class Component extends DCLogic {
     // PANE LAW: on desktop a graph click NEVER closes the pane — the tab, the ✕ and Esc do.
     // Mobile keeps exactly one dismissal: the pane covers the screen there, so tapping the
     // exposed 20% graph strip is the only way back out.
-    // UXLAB #25 (owner, 2026-12-04) reversed the desktop half: a click outside the drawer now closes it at any width (the
-    // press-outside pair in `attachInput`), and goes on to what it was on. This seam stays the phone's, whose tap is consumed.
-    if (this.deckOpen && this.sbOffset() === 0) { this.setDeckOpen(false); this._session = null; this._sessionNodes = null; this._inSession = false; }
+    // UXLAB #25 (owner, 2026-12-04) reversed the desktop half: a click outside the drawer now closes it at any width (`attachInput`:
+    // the map's tap router and the press-outside pair). This seam stays the phone's, whose tap is consumed.
+    // U258 a (owner, 2026-12-07): never during Master the game: its drawer stays and its session goes on (the tap is consumed).
+    if (this.deckOpen && this.sbOffset() === 0 && !this._practiceInDrawer()) { this.setDeckOpen(false); this._session = null; this._sessionNodes = null; this._inSession = false; }
   }
   renderExplorer() {
     // HELD WHILE A LIST ITEM IS IN THE HAND (LISTS-R Slice 3, the lease: `_listDragStart`): it runs once when the drag ends
@@ -24787,39 +24788,6 @@ class Component extends DCLogic {
         if (this._landTarget(e.target) || this.optionsRef.current?.contains(e.target)) { e.preventDefault(); e.stopImmediatePropagation(); }
       };
       for (const ev of ["pointerdown", "click"]) this._on(document, ev, late, { capture: true });
-      // UXLAB #25 (owner, 2026-12-04: "Sidebar closes on a press outside it"; this reverses the pane law's "on desktop a graph click
-      // NEVER closes the pane", `closeDeckIfStudying`): while the drawer shows, a CLICK outside it closes it, as its ✕ does: a primary
-      // press that went down outside and lifted within 6px of where it went down, never having strayed further. A drag (a pan of the
-      // map) never closes it, and nothing is swallowed: the press goes on to whatever it was on (the map's tap router, a card, a
-      // button). On the document, capture phase, passive: the wrap's pointer capture (§6.1) retargets the pointerup, so only the
-      // pointerdown's target is read. NOT OUTSIDE: the drawer, its own toggle (`.ng-logo` closes it itself), the reader and its
-      // index, a menu or a dialog and what opens one (`aria-haspopup`: the seat star, whose list menu works beside an open drawer,
-      // STAR1), a notice's own controls (`role=status`/`alert`: the reward card's ✕, which on a phone lies over the drawer's top and
-      // past its edge, the account banner, the replay bar), and the z ladder's deliberate screens (90-99: the modal, the account
-      // menu, the play sheet). A
-      // phone's drawer already closes on the tap that reaches the map strip, consumed there (SIDE-R2 P1): this then finds it shut.
-      let down = null;
-      const inside = (t) => {
-        for (let el = t; el && el.nodeType === 1; el = el.parentElement) {
-          if (el === this._readerEl || el === this._readerTocEl || el.matches(".ng-explorer,.ng-logo,[role=menu],[role=dialog],[aria-modal=true],[aria-haspopup],[role=status],[role=alert]") || parseInt(getComputedStyle(el).zIndex) >= 90) return true;
-        }
-        return false;
-      };
-      // (and a press on the drawer's own box is the drawer's whatever lies over it there: a toast laid over its top, the reward
-      // card on a phone, is put away without taking the drawer with it)
-      const overDrawer = (e) => { const r = this.drillRef.current?.getBoundingClientRect(); return !!r && e.clientX >= r.left && e.clientX <= r.right && e.clientY >= r.top && e.clientY <= r.bottom; };
-      this._on(document, "pointerdown", (e) => {
-        // (a press while the account menu is up is that menu's: it closes the menu, `_acctMenuAway`, and only the menu)
-        down = this.deckShown && !this._acctMenuOpen && e.isPrimary && e.button === 0 && !inside(e.target) && !overDrawer(e) ? { id: e.pointerId, x: e.clientX, y: e.clientY } : null;
-      }, { capture: true, passive: true });
-      this._on(document, "pointermove", (e) => {
-        if (down && e.pointerId === down.id && Math.max(Math.abs(e.clientX - down.x), Math.abs(e.clientY - down.y)) > 6) down = null;
-      }, { capture: true, passive: true });
-      this._on(document, "pointercancel", () => { down = null; }, { capture: true, passive: true });
-      this._on(document, "pointerup", (e) => {
-        const d = down; down = null;
-        if (d && e.pointerId === d.id && Math.max(Math.abs(e.clientX - d.x), Math.abs(e.clientY - d.y)) <= 6 && this.deckShown) this.setDeckOpen(false);
-      }, { capture: true, passive: true });
     }
     const el = this.wrapRef.current;
     let dragging = false, lx = 0, ly = 0, dsx = 0, dsy = 0, moved = 0, closing = false, spent = false, czTap = false, aside = false;   // czTap: a press that may be a cloze look's way back (S3); aside: below
@@ -24850,9 +24818,10 @@ class Component extends DCLogic {
       // drawer's way out, and it went on into the tap router at pointerup: over a node it staged a roll
       // there (the live roll discarded), over the background it dismissed the landing card. It closes,
       // and that is all it does; a drag begun with it still pans.
-      const shown = this.deckShown;
+      // (U258 a: during Master the game the drawer stays and the tap is still the drawer's, consumed: a phone's drawer covers the map)
+      const shown = this.deckShown && !this.sbOffset();
       this.closeDeckIfStudying();
-      if (ptrs.size === 0) closing = shown && !this.deckShown;
+      if (ptrs.size === 0) closing = shown;
       // A HAND ON THE GRAPH ENDS THE FILM (v1.106.5). This covers pan, pinch and tap in one place —
       // the overlays that own controls have already returned above, and the replay bar is a
       // root-plane sibling of this wrap, so its own ✕ never reaches here. NOT the tap that closes the
@@ -24972,6 +24941,16 @@ class Component extends DCLogic {
         // ladder's first step, the question: a fault older than BGCLOSE), on a node it opened that node. It ends the gesture
         // and presses nothing: the capture is released, the pointer forgotten, a pinch or a pan ended, as above and below.
         if (dragging && moved < 5 && e && e.type !== "pointercancel" && !closing && !aside) {
+          // UXLAB #25 (owner, 2026-12-04: "Sidebar closes on a press outside it", reversing the pane law's "on desktop a graph click
+          // NEVER closes the pane"), U259 a (owner, 2026-12-07): A TAP ON THE MAP BESIDE THE DRAWER (a computer's: a phone's is
+          // consumed above) CLOSES IT. On a place it goes on, after, to what the place does with the drawer beside it; on the bare map
+          // the close is ALL it does, so with an article open the first tap closes only the drawer and a second closes the page. Not
+          // a press that has closed something of its own (`spent`), and not during Master the game (U258 a, dev's predicate: the
+          // session's drawer stays, and the bare map does what it does beside it, the page closing, the session kept: `_bareMap`);
+          // the close is read AFTER the press, so a press on a place, which ends that session (`stageRollAt`), closes it. A press OFF the
+          // map outside the drawer is the reader's press-outside pair's (reader.src.js, `installReader`), deferred with it: before
+          // the reader's install nothing lies outside the drawer to press but the map (the page, its card, hand and film come with it).
+          const pane = () => !spent && this.deckShown && !this._practiceInDrawer(), bare = pane();
           this._updateHover(e);
           if (this._hover && this._hover.idx >= 0) {
             // ── TAPPING A NODE IS COMING BACK (v1.129.5) ─────────────────────────────────────
@@ -25012,7 +24991,8 @@ class Component extends DCLogic {
               if (this._hover.idx === this.currentPos) this.openDossier(this._hover.idx);
               else this.stageRollAt(this._hover.idx);
             }
-          } else if (!spent) { this._tapBackground(); }
+          } else if (!spent && !bare) { this._tapBackground(); }
+          if (pane()) this.setDeckOpen(false);
         }
         dragging = false; closing = false; spent = false; aside = false; el.style.cursor = "grab";
       }

@@ -256,6 +256,30 @@ export async function installReader(app) {
     // the click and the pointer's own events are cancelled; a touch event is stopped, never cancelled, so it can stay passive.
     on(window, type, event => reader.shield(event), { capture: true, passive: type.startsWith("touch") });
   }
+  // UXLAB #25 (owner, 2026-12-04: "Sidebar closes on a press outside it"): THE PRESS-OUTSIDE PAIR. While the drawer shows, a CLICK
+  // outside it closes it, as its ✕ does: a primary press that lifts within 6px of where it went down, and it goes on to what it was on
+  // (a button, a card). A press on the MAP (its canvas) is the app's tap router's (`attachInput`, `end`: a tap closes the drawer
+  // there, and on the bare map that is all it does, U259 a); this pair takes every other press, and is deferred with the
+  // reader, whose install comes with the first page (a landing's, an article's): before it nothing outside the drawer can be pressed
+  // but the map. Capture phase: the wrap's pointer capture (§6.1) retargets the pointerup, so only the pointerdown's target is read.
+  // NOT OUTSIDE: the drawer's own column (it runs the full height from the left: whatever lies over it there, a toast over its top,
+  // the reward card on a phone, is the drawer's too), its toggle
+  // (`.ng-logo` closes it itself), the reader and its index, a menu or a dialog and what opens one (`aria-haspopup`: the seat star,
+  // whose list menu works beside an open drawer, STAR1), a notice's own controls (`role=status`/`alert`: the reward card's ✕, the
+  // account banner, the replay bar), the z ladder's deliberate screens (90-99: the modal, the account menu, the play sheet), and a
+  // press that closed a menu (`_pressAway`, as on the map: that press is the menu's). NOT DURING MASTER THE GAME (U258 a, owner
+  // 2026-12-07): its drawer stays, whatever is pressed outside it (`_practiceInDrawer`, dev's own predicate).
+  let down = null;
+  const inside = (t) => {
+    for (; t; t = t.parentElement) if (t.matches(".ng-logo,.ng-reader,.ng-reader-toc,[role=menu],[role=dialog],[aria-haspopup],[role=status],[role=alert]") || getComputedStyle(t).zIndex >= 90) return true;
+  };
+  on(document, "pointerdown", (e) => {
+    down = app.deckShown && !app._practiceInDrawer() && e.isPrimary && !e.button && e.clientX > rect(app.drillRef.current).right && e.target != app.canvasRef.current && !inside(e.target) ? e : null;
+  }, true);
+  on(document, "pointerup", (e) => {
+    const d = down; down = null;
+    if (d && app._pressAway != d.timeStamp && e.pointerId == d.pointerId && Math.hypot(e.clientX - d.clientX, e.clientY - d.clientY) <= 6 && app.deckShown) app.setDeckOpen(false);
+  }, true);
   reader.hooked = true; reader.publishCard(app._landEl);
 }
 
