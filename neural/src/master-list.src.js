@@ -319,6 +319,14 @@ export const NG_PRACTICE_LOOK = {
 export const ngMasterLookCSS = (L) =>
   // one ask on the card: the open place's row (its header), the ask; never the belt, the slim line, the other rows, the rule
   C + ">:is([data-master-top],[data-master-slim],[data-master-note],[data-plan-more],[data-master-details])," + P + "[data-master-card=ask]>:is([data-master-belts],[data-master-shelf])," + C + ">[data-master-rows]>:not([data-master-ask]):not([data-on]),[data-master-ask] :is(p[data-gameplan-reason],p[data-gameplan-reason]~details,[data-mini-graded]),[data-mini-deck]>div:has(>span.mt),[data-mini-deck]>div>div:not([data-mini-q]):not(.mx-kind),.ng-mbar>[hidden]," + P + ".ng-mrow[data-on]:has(+[data-cz]){display:none!important}" +
+  // THE LIST'S BELT LINE (PUX1, the owner's 1 Dec words: "more discrete… less contrasting text or more transparent, and left
+  // and right margins or padding smaller than the next or previous elements which fits strange"; the lab's patch #39). #45
+  // took the belt line off the CARD only: the list (a corridor door, the day's goal met, the planner cold) still draws it,
+  // and without these rules it carries the drawer row's inset (helmet.html `.ng-dr-rank`, 41 px left for an icon this page
+  // has not, 12 right) inside the sheet's own edges. Its edges are the list's (no side margin), 12 px under it, the bar at
+  // .75, the number 12 px, the line 11.5 px and muted. Pinned by practice-card-first.spec.ts ("the belt line is on the list").
+  "[data-master-top] .ng-dr-rank{margin:0 0 12px}[data-master-top] .ng-dr-rank-top{opacity:.75}[data-master-top] .ng-belt-num{font-size:12px;color:#aab2c8}" +
+  "[data-master-top] .ng-dr-rank-line{font-size:11.5px;color:rgba(154,162,189,.8)}[data-master-top] .ng-dr-rank-line b{color:#c0c7da;font-weight:650}" +
   C + " .ng-mrow[data-on]{width:100%;margin:0 0 2px;padding:2px 10px;background:none;pointer-events:none}" + C + " .ng-mrow[data-on] :is(.ng-mchev,.ng-mprog,.ng-mgold,.ng-mbody small){display:none}" +
   C + " .ng-mrow[data-on] .ng-mname{font-size:15px;font-weight:600;line-height:1.3;color:#e9ecf4}" + C + " .ng-mname em{font-size:13px;font-weight:500;letter-spacing:0;text-transform:none;color:#8f98b5!important}" + C + " .ng-mname em::before{content:'· ';color:#5d6580}" +
   C + " .ng-mnew{font-size:11.5px;font-weight:600;color:#e9cf98}" +

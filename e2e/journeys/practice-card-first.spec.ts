@@ -31,7 +31,11 @@ import { journey, masterListSeam } from "../dsl"
  * claims above are reversed: NO belt line or count on the card (#45, #59), NO peek of the next place (#55), NO ≡ (#43). The
  * list still shows where a door asks for it, through `_masterList`; "≡" in the tests below is that seam (`masterListSeam`),
  * and K1's claim (the list asked for spends the page's card-first) holds through it. The open place's row is the card's
- * header. The new opening is pinned in practice-card-over.spec.ts too.
+ * header. The new opening is pinned in practice-card-over.spec.ts too. The belt line's own look (PUX1, the owner's 1 Dec
+ * words) still holds on the list: its edges are the button block's under it. The reader of the practice branch (7 Dec)
+ * found the v1.360.0 rewrite of `ngMasterLookCSS` had dropped its `[data-master-top]` rules, so the list's belt line sat
+ * 41 px in; that build (ad23006b0) is this claim's mutant, red at both sizes on "the list's belt line: its left and right
+ * edges". NOT COVERED there: the line's quieter type (the bar at .75, the 12 px number, the 11.5 px line) is not asserted.
  * NOT COVERED: the cloze as the first ask (these journeys answer cards: `knowsPlanMoves`; master-cloze.spec.ts opens it).
  * THE READER OF PR #494 (PUX1-R1, reports/review-pr494.md): its findings 1-6 are the R1- tests below, each red on the head it
  * was found on (3a82e83de) before its fix, each with its mutant (each red on the named test; the cloze's is in
@@ -115,6 +119,7 @@ const page$ = (page: Page) => page.evaluate(() => {
   return {
     list: !!(s && s.list), key: s ? s.keys[s.idx] : null, card: box(mini), reveal: shown("[data-master-dock] .mr:not([disabled])"),
     rows: shown("[data-master-row]"), belt: box(document.querySelector("[data-master-top] [data-belt-row]")), count: box(document.querySelector("[data-master-slim]")),
+    cta: box(document.querySelector("[data-master-cta]")),
     countText: (document.querySelector("[data-plan-goal]") as HTMLElement | null)?.innerText || "",
     peeks: shown("[data-master-peek]"), peek: box(document.querySelector("[data-master-peek]")), peekText: (document.querySelector("[data-master-peek]") as HTMLElement | null)?.textContent || "",
     at: a._focusedMini && a._focusedMini() && a._focusedMini().at ? a._focusedMini().at() : null,
@@ -173,6 +178,12 @@ for (const touch of [true, false]) {
       for (const [sel, what] of [["[data-master-belts]", "Belt lessons"], ["[data-plan-more]", "More new cards"], ["[data-practice-details]", "Session details & queue"], ["[data-master-start]", "the button back to today's card"]] as const)
         await expect(page.locator(sel), `${what} is on the list`).toBeVisible()
       expect(l.belt, "the belt line is on the list too").not.toBeNull()
+      // ... with PUX1's edges (the owner, 1 Dec: its margins "smaller than the next or previous elements which fits strange"):
+      // #45 took the belt line off the card only, so on the list it still runs edge to edge with the element under it, the
+      // button and the day's bar (`[data-master-cta]`; the list shows no count line), not inset by the drawer row's 41 px
+      // (helmet.html `.ng-dr-rank`)
+      expect(l.cta, "premise: the button and the day's bar are on the list").not.toBeNull()
+      expect([Math.round(l.belt!.l), Math.round(l.belt!.r)], "the list's belt line: its left and right edges are the button block's").toEqual([Math.round(l.cta!.l), Math.round(l.cta!.r)])
     })
 
     test(`the card's node is the map's one look, on the side it asks about (${touch ? "touch" : "mouse"})`, async ({ page }) => {
