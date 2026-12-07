@@ -62,7 +62,9 @@ test("the canonical palette maps every catalog cue to a synthesis voice", async 
     }
     return {
       cues: catalog.length,
-      groups: new Set(catalog.map((cue: any) => cue.group)).size,
+      // ROOM1 (v1.373.0): the app's catalog carries what the engine plays, never the /dev lab's words (label, group,
+      // durationMs, context, character live in sound-notes.src.js). The lab's own build now checks its seven groups.
+      labWords: catalog.filter((cue: any) => ["label", "group", "durationMs", "context", "character"].some((k) => k in cue)).length,
       voices: app.sound.soundLog.slice(start).map((entry: any) => entry.patch),
       winner: catalog.find((cue: any) => cue.beat === "victory_cascade")?.voice,
       loser: catalog.find((cue: any) => cue.beat === "defeat_drain")?.voice,
@@ -82,7 +84,7 @@ test("the canonical palette maps every catalog cue to a synthesis voice", async 
   })
 
   expect(palette.cues).toBeGreaterThanOrEqual(40)
-  expect(palette.groups).toBeGreaterThanOrEqual(7)
+  expect(palette.labWords, "no cue in the app's catalog carries the lab's words").toBe(0)
   expect(palette.voices).toHaveLength(palette.cues)
   expect(palette.voices).not.toContain("boom")
   expect(palette.voices).not.toContain("deal-arp")
