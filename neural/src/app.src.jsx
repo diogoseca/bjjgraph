@@ -4167,7 +4167,8 @@ class Component extends DCLogic {
 
   // The ONLY way the pane opens or closes is a user action routed through here (or through the
   // direct-assign study entry points). Nothing in the roll loop may call it — see PANE LAW below.
-  setDeckOpen(open) {
+  // `keepLit`: a close that comes from a press on the MAP keeps what lit it (`applyDeckVisibility`, H1); every other close clears.
+  setDeckOpen(open, keepLit) {
     if (open && !this.deckOpen) this.track("neural_drill_opened", { deck_key: this._posKey || null });
     if (!open) {
       this._listDragRelease();   // a lifter of the list drag's lease (`_listDragStart`): the drawer is closing
@@ -4175,11 +4176,11 @@ class Component extends DCLogic {
       if (this._mcAdvT) { clearTimeout(this._mcAdvT); this._mcAdvT = null; } // a closed deck must not auto-advance
     }
     this.deckOpen = !!open;       // sticky: once opened it stays open across lands until closed
-    this.applyDeckVisibility();
+    this.applyDeckVisibility(keepLit);
     if (!open && this._session && this._session.cz) { this._czSync(); this._undoRelease(); }   // L2: the map as it is today; a held push goes
     this.lastInteract = this.now;
   }
-  applyDeckVisibility() {
+  applyDeckVisibility(keepLit) {
     // an anchored chooser cannot outlive the surface it hangs off (v1.99.5)
     if (this._pickEl) this.closeListPicker();
     const open = this.deckReady && this.deckOpen;
@@ -4239,8 +4240,17 @@ class Component extends DCLogic {
       // was dismissed made the link's whole promise unreachable on the only device it ships
       // to. A LIST selection therefore survives a mobile close (desktop keeps the original
       // clear-on-close: there the pane never covered the graph, so nothing was hidden).
+      // ── AND ON A COMPUTER, A CLOSE THAT COMES FROM A PRESS ON THE MAP KEEPS WHAT LIT IT (`keepLit`; PR #513's independent
+      // reader, H1, and the orchestrator's ruling, 7 Dec 2026) ── UXLAB #25 made a press on the map close the drawer (the tap
+      // router, `attachInput` `end`), and this clear then took the System, the Principle or the list that lit the map, its focus
+      // set and the System's preview: a press on a lit place beside a System's guide staged the place and ended the walk, where
+      // on dev (whose map press never closed the drawer on a computer) the guide and its light stayed and the player walked the
+      // set one place at a time. The press on the map is the same wish as a phone's close (to look at the graph), so it keeps
+      // the whole of it: `_systemId`, `_conceptId`, `_listFocusId`, `_focusIdxSet`, the preview and the concept film, and the
+      // drawer opened again is on what lit it. Every other close (the ✕, Esc, the toggle, a press OFF the map outside the
+      // drawer: the reader's pair) clears as before. Pinned by e2e/journeys/map-press-keeps-lit.spec.ts.
       const keepList = this.isMobile() && this._listFocusId && this.listIdxs(this._listFocusId).length ? this._listFocusId : null;
-      this.clearFocus();
+      if (!keepLit) this.clearFocus();
       if (keepList) { this._listFocusId = keepList; this.setFocusIdxSet(this.listIdxs(keepList), true); }
       this._learningViewsTracked = {};
       const fallback = this._tutEl
@@ -14332,9 +14342,10 @@ class Component extends DCLogic {
   }
   // ---------- dossier: the technique page, living in the left pane ----------
   isMobile() { return (this.W || window.innerWidth) <= 640; }
-  openDossier(idx, skipCam, surface) {
-    this._stopSystemPreview();
-    this._stopConceptFilm();
+  // `keepLit`: pressed on the map (the tap router): its close keeps what lit the map (`applyDeckVisibility`, H1), the System's
+  // preview and the Principle's film with it (the drawer opened again is on them); from the drawer's own rows they stop as before
+  openDossier(idx, skipCam, surface, keepLit) {
+    if (!keepLit) { this._stopSystemPreview(); this._stopConceptFilm(); }
     const n = this.nodes && this.nodes[idx]; if (!n) return;
     if (!skipCam && surface) this._trackExplore(idx, surface);
     if (this._pickEl) this.closeListPicker(); // the chooser's anchor is about to be re-rendered away
@@ -14359,7 +14370,7 @@ class Component extends DCLogic {
     // current node again (owner 2026-10-15, v1.227.0). Keeping the old position's
     // live engagement here let a sidebar/list restage inherit its prior roll.
     this.stageRollAt(idx);
-    if (this.deckShown) this.setDeckOpen(false);
+    if (this.deckShown) this.setDeckOpen(false, keepLit);
     // v1.255.1: no latch of its own. `_dossierAutoPaused` was released only by the dossier's close, which no path reached,
     // so it was written and never read; it went with the dossier. The pause itself is unchanged.
     if (!this.paused) this.setPaused(true);
@@ -14503,8 +14514,9 @@ class Component extends DCLogic {
    *    which every way back in retires (`_exitStudyTo`, `openMasterAt`), so with the drawer shut its rings are a mark of
    *    nothing open: they go. With the drawer showing it (a computer: a press on the bare map leaves the drawer open, pane
    *    law) the session is open and keeps them. NOT the roll's, and kept: `_focusIdxSet`, the light of a page or a list the
-   *    drawer opened. The drawer's close clears it on a computer; on a phone a lit list stays lit on purpose (`keepList`,
-   *    `applyDeckVisibility`: closing the drawer there is how you look at the graph). Nothing in a roll writes it.
+   *    drawer opened. The drawer's close clears it on a computer, but for a close that comes from a press on the map (`keepLit`,
+   *    H1); on a phone a lit list stays lit on purpose (`keepList`, `applyDeckVisibility`: closing the drawer there is how you
+   *    look at the graph). Nothing in a roll writes it.
    * What it does NOT touch: anything stored (the roll was filed by `_closeRoll` exactly as before), the drawer (pane law),
    * the camera (the caller's pull-back), and a place the drawer lights on purpose (`_shown`, a cloze: their own lifters).
    */
@@ -25002,11 +25014,11 @@ class Component extends DCLogic {
             if (!this._roam && !this.deckShown && !(sh && (this._hover.idx === sh.idx || this._hover.idx === sh.pi)) && !(this.paused && !this._played)) { if (!spent) this._tapBackground(); }
             else {
               if (e.type === "pointerup") this._trackExplore(this._hover.idx, "graph");
-              if (this._hover.idx === this.currentPos) this.openDossier(this._hover.idx);
+              if (this._hover.idx === this.currentPos) this.openDossier(this._hover.idx, 0, 0, 1);
               else this.stageRollAt(this._hover.idx);
             }
           } else if (!spent && !bare) { this._tapBackground(); }
-          if (pane()) this.setDeckOpen(false);
+          if (pane()) this.setDeckOpen(false, 1);   // a close from a press on the map keeps what lit it (H1, `applyDeckVisibility`)
         }
         dragging = false; closing = false; spent = false; aside = false; el.style.cursor = "grab";
       }
