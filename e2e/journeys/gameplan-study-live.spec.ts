@@ -84,7 +84,7 @@ async function boot(page: Page) {
  *  "N new" door used to; the planner is loaded first, so the press lands on the plan view every time. */
 async function openStudy(page: Page, touch: boolean) {
   await hit(page, page.locator('[data-explore-stats] [data-b="due"]').first(), touch);
-  // v1.360.0 (the owner's lab #43): Practice shows no list before its first card, so the details are reached once it is open
+  // v1.372.0 (the owner's lab #43): Practice shows no list before its first card, so the details are reached once it is open
   await journey(page).startMaster(touch);
   await hit(page, page.locator("[data-practice-details] > summary"), touch);
   // the plan view repaints as its decks land: a button replaced before the press is located afresh

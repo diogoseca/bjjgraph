@@ -297,7 +297,7 @@ for (const touch of [false, true]) {
         await journey(page).startMaster(touch)
         const shownNow = (sel: string) => page.evaluate((q) => [...document.querySelectorAll(q)].some((e) => (e as HTMLElement).getClientRects().length > 0 && !(e as HTMLButtonElement).disabled), sel)
         // L2 (v1.292.0): once the plan is in, a place asks its MOVES first, as a cloze (Show, then › grades each asked move,
-        // v1.360.0, the owner's lab #52: Done is gone; each is one of the day's answers and is stored as a card's is).
+        // v1.372.0, the owner's lab #52: Done is gone; each is one of the day's answers and is stored as a card's is).
         // Whichever the first ask is, it is answered
         const show = "[data-master-bar] [data-cz-show]", done = "[data-master-bar] [data-cz-step]"
         await expect.poll(async () => { await tick(); return (await shownNow(choice)) || (await shownNow(reveal)) || (await shownNow(show)) }, { message: "premise: the session's first ask has an answer to press", timeout: 15_000 }).toBe(true)

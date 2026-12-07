@@ -77,7 +77,7 @@ async function press(page: Page, selector: string, what: string, touch: boolean)
   // in the navigation; a target of the list not on screen then is reached the way a player reaches it, ≡ first
   if (selector !== "[data-master-list]" && await page.locator("[data-master-dock]").isVisible() && !(await page.locator(selector).first().isVisible())) await masterListSeam(page)
   await page.locator(selector).first().scrollIntoViewIfNeeded()
-  // the drawer's ✕ over a practice card is dimmed with the head (v1.360.0, the owner's lab #66: .14) and still its own press
+  // the drawer's ✕ over a practice card is dimmed with the head (v1.372.0, the owner's lab #66: .14) and still its own press
   const floor = selector === ".ng-explorer-close" && await page.locator(".ng-drill[data-practice-page]").count() > 0 ? 0.1 : 0.5
   const at = await page.evaluate(([sel, floor]) => {
     const el = document.querySelector(sel as string) as HTMLElement | null
@@ -210,7 +210,7 @@ for (const touch of [true, false]) {
       await expect(page.locator("[data-master-dock]"), "the card is back").toBeVisible()
       // paging the queue moves the heading with the open card, and stores nothing
       for (let i = 1; i < Math.min(4, s.keys.length); i++) {
-        await stepTechnique(page, 1)   // v1.360.0, the owner's lab #61: ↓ ↑ no longer page Master the game; → walks to the next technique
+        await stepTechnique(page, 1)   // v1.372.0, the owner's lab #61: ↓ ↑ no longer page Master the game; → walks to the next technique
         await expect.poll(() => page.evaluate(() => (window as W).__neural._session.idx), { message: "the queue moves on" }).toBe(i)
         const r = s.rows.find((x: W) => x.key === s.keys[i])
         await expect(page.locator("[data-practice-section]")).toHaveText(`${r.seat ? dot(r.seat) : "Other cards"} · position ${r.visit + 1} of ${s.visits.length}`)
@@ -484,7 +484,7 @@ for (const touch of [true, false]) {
       expect((await state()).owed, "premise: cards still owed at the end").toBeGreaterThan(0)
       await expect(page.locator("[data-session-complete]"), "the end card names what was done today").toContainText(/You reviewed \d+ of \d+ cards today\./)
       await expect(page.locator("[data-session-complete]"), "the end card names no owed count").not.toContainText(/due/)
-      // v1.368.0 (U262 a): over the card the ✕ folds it, as the dimmed part's press does; a second ✕ closes the drawer
+      // v1.372.0 (U262 a): over the card the ✕ folds it, as the dimmed part's press does; a second ✕ closes the drawer
       await press(page, ".ng-explorer-close", "fold the card", touch)
       await expect(page.locator("[data-practice-page]"), "the ✕ folds the card").toHaveCount(0)
       await press(page, ".ng-explorer-close", "close the drawer", touch)
@@ -607,7 +607,7 @@ for (const touch of [true, false]) {
         // …and that check can see a move (the reader's control for K7a, PUX1-R2): the list's top padding 16 px more, the card
         // goes with it. (`!important`: a rule of the list's own holds its padding-top at 10 px, so an inline padding is never
         // applied; that is why K7a's mutant, an inline 16 px, moved nothing: the mutant was inert, not this check blind)
-        // Since v1.360.0 the sheet stands at the foot of the drawer (the owner's lab #38: `align-self:end`, its height capped), so
+        // Since v1.372.0 the sheet stands at the foot of the drawer (the owner's lab #38: `align-self:end`, its height capped), so
         // a padding moves its card by less than itself; the control moves the sheet whole, 16 px down
         const pad = (px: number) => page.evaluate((v) => { const L = (window as W).__neural.drillListRef.current as HTMLElement
           if (v) L.style.setProperty("translate", "0 " + v + "px", "important"); else L.style.removeProperty("translate") }, px)

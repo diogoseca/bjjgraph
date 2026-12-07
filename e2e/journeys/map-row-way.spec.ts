@@ -426,19 +426,19 @@ test.describe("820x1180, touch (a tablet)", () => {
     expect(await way(), "the same name again: off (W12)").toBeNull()
     await tap(r0)
     expect(await way(), "lit again").toBe(r0.idx)
-    // the next tap, anywhere: here the card's question (before v1.360.0 a row's "Had it?", which the owner's lab #52 took away)
+    // the next tap, anywhere: here the card's question (before v1.372.0 a row's "Had it?", which the owner's lab #52 took away)
     const tg = await page.evaluate((i) => { const el = document.querySelector("[data-cloze] .mx-czq") as HTMLElement, b = el.getBoundingClientRect(), x = b.left + Math.min(40, b.width / 2), y = b.top + b.height / 4; return { x, y, on: el.contains(document.elementFromPoint(x, y)) } }, r1.i)
     expect(tg.on, "premise: the point is the card's question").toBe(true)
     await page.touchscreen.tap(tg.x, tg.y)
     expect(await way(), "the next tap, anywhere: the question ends it (W14)").toBeNull()
-    // the cloze left and opened again, by a mouse (a tablet's trackpad): it opens hidden again (v1.360.0, #77), and nothing is lit
+    // the cloze left and opened again, by a mouse (a tablet's trackpad): it opens hidden again (v1.372.0, #77), and nothing is lit
     await tap(r0)
     expect(await way(), "lit again").toBe(r0.idx)
     await masterListSeam(page)
     await press(page, `[data-master-row="${SEAT}"]`, "the place's row again", false)
     await expect(page.locator(`[data-cloze="${SEAT}"]`), "its cloze is open again").toBeVisible()
     await page.mouse.move(2, 2)
-    // v1.360.0 (the owner's lab #77): a card met again is hidden again
+    // v1.372.0 (the owner's lab #77): a card met again is hidden again
     expect(await page.evaluate((seat) => (window as W).__neural._session.cz.get(seat).shown, SEAT), "met again: hidden").toBe(false)
     expect(await way(), "the cloze left and opened again: not lit (W16)").toBeNull()
     await press(page, "[data-master-bar] [data-cz-show]", "Show", false, false)
@@ -453,7 +453,7 @@ test.describe("820x1180, touch (a tablet)", () => {
     await press(page, "[data-master-bar] [data-cz-show]", "Show", false, false)
     await page.mouse.move(2, 2)
     expect(await way(), "Try again, and Show again: not lit (W11)").toBeNull()
-    // ›, by the mouse (v1.360.0, #52: it grades and moves on)
+    // ›, by the mouse (v1.372.0, #52: it grades and moves on)
     await tap(again[0])
     expect(await way(), "lit again").toBe(again[0].idx)
     await press(page, "[data-master-bar] [data-cz-step]", "›", false, false)

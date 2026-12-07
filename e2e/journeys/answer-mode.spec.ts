@@ -189,7 +189,7 @@ test("Practice: a stored Recall asks a new card front and back; a stored Multipl
   await j.startMaster()   // L1 (v1.290.0): Master the game opens as a list with one button; its press opens the day's first card, as the row did by itself before
   const open = '[data-session-row][aria-expanded="true"] + div'
   await expect(page.locator(open + " [data-mini-q]"), "the first card is up").toHaveCount(1, { timeout: 20_000 })
-  await expect(page.locator("[data-master-bar] [data-mini-reveal]"), "Recall: a new card asks front and back").toHaveText(/Show/)   // v1.360.0 (lab #52): Reveal is Show
+  await expect(page.locator("[data-master-bar] [data-mini-reveal]"), "Recall: a new card asks front and back").toHaveText(/Show/)   // v1.372.0 (lab #52): Reveal is Show
   await expect(page.locator(open + " [data-practice-mc-opt]")).toHaveCount(0)
   const { key, q } = await practiceCard(page)
   await page.evaluate(([k, qq]) => { const a = (window as W).__neural, c = (a._cardsOf(a.flashcards.decks[k]) || []).find((x: W) => x.q === qq) || qq; a.set("mcMode", "mc"); a._bumpStage(k, c, 2, 2); a.renderSession() }, [key, q])
@@ -482,7 +482,7 @@ for (const touch of [false, true]) {
       // (v1.293.0: Settings is reached from the badge, and Master the game's foot is its own navigation, so the player goes
       // back by the brand, to Last rolls, chooses Auto there, and presses Practise here again. The place then opens on its
       // first card not answered today, the rule of every door into a place: the "next card" this step used to page to.)
-      await foldPractice(page, touch)   // v1.360.0 (lab #65): the dimmed head folds the card, back where it was opened from
+      await foldPractice(page, touch)   // v1.372.0 (lab #65): the dimmed head folds the card, back where it was opened from
       await expect(page.locator(".ng-drawer-brand")).toHaveText("‹ Last rolls")
       await settings()
       await shown('[data-mode-pick="auto"]')

@@ -1351,7 +1351,7 @@ class Component extends DCLogic {
     [this.optionsRef.current, this.drillRef.current, this.shareCueRef.current].forEach((el) => {
       if (el) { el.addEventListener("pointerdown", (e) => e.stopPropagation()); el.addEventListener("wheel", (e) => e.stopPropagation(), { passive: false }); }
     });
-    // A PRESS ON THE DIMMED SIDEBAR OR ON THE GOAL SLAB FOLDS THE PRACTICE CARD (v1.360.0, the owner's lab #38 and #43): the view
+    // A PRESS ON THE DIMMED SIDEBAR OR ON THE GOAL SLAB FOLDS THE PRACTICE CARD (v1.372.0, the owner's lab #38 and #43): the view
     // under the card takes no pointer (challenge-ui.css), so that press lands on the drawer itself; the slab, at the foot, is
     // the goal slab's box, `[data-goal-slab]` (THE ONE SEAM with the slab's owner, the belt branch, v1.367.0: harmless where
     // no slab is drawn), taken here before its own press. AND THE DRAWER'S ✕ (`.ng-explorer-close`) FOLDS IT THE SAME WAY (U262 a,
@@ -1508,7 +1508,7 @@ class Component extends DCLogic {
         // THE INLINE SESSION'S TWO AXES (v1.137.0, owner: "I can go back and forth between
         // techniques and between flashcards"). Same shape as the History-home branch above and
         // the same `_focusedMini` handle — ←/→ page the open deck's cards, ↑/↓ walk the queue.
-        // IN MASTER THE GAME ONLY ← → CHANGE THE CARD (v1.360.0, the owner's lab #61, newer than L2 item 12's ↑ ↓): they are
+        // IN MASTER THE GAME ONLY ← → CHANGE THE CARD (v1.372.0, the owner's lab #61, newer than L2 item 12's ↑ ↓): they are
         // ‹ › in the foot (`_masterStep`, across decks and places), and ↑ ↓ keep their usual jobs (the card's own scroll)
         e.preventDefault();
         if (e.key === "ArrowUp" || e.key === "ArrowDown") this.sessionNav(e.key === "ArrowDown" ? 1 : -1, true);
@@ -4054,7 +4054,7 @@ class Component extends DCLogic {
   setDrillHeader(title, sub, countText, role, roleColor) {
     const head = this.drillHeadRef.current; if (!head) return;
     // Practice's way back is the brand, "‹ Practice" (`_paintDrawerHead`), as Path's is, so its head is the belt line alone
-    // (until v1.368.0 the belt line, `[data-practice-belt]`: this head is not shown under the card, `_layoutPane`, so the trim took it)
+    // (until v1.372.0 the belt line, `[data-practice-belt]`: this head is not shown under the card, `_layoutPane`, so the trim took it)
     if (this._practiceInDrawer()) { head.replaceChildren(); return; }
     head.innerHTML =
       '<div style="display:flex;align-items:center;height:40px;margin-bottom:12px;">' +
@@ -4318,7 +4318,7 @@ class Component extends DCLogic {
   _askSearch() { if (!this._searchAsked) { this._searchAsked = true; this._syncExploreTools(); } }
   _syncExploreTools(study) {
     const tools = this.explorerToolsRef.current; if (!tools) return;
-    // (the practice card lies over the sidebar, which keeps its search as it was: v1.360.0, `_layoutPane`)
+    // (the practice card lies over the sidebar, which keeps its search as it was: v1.372.0, `_layoutPane`)
     const show = this._viewMode === "explore" && !((study == null ? this._paneStudyActive() : study) && !this._practiceInDrawer()) && (this._searchAsked || !this._exploreDetailOwnsList());
     tools.style.display = show ? "flex" : "none";
     // a row that hides takes its caret with it, at once: the browser moves the focus off a hidden field only at its next
@@ -4331,7 +4331,7 @@ class Component extends DCLogic {
     const study = this._paneStudyActive();
     if (study && !this._paneWasStudy) this._paneReturnTab = this._viewMode; // remember where ‹ Back goes
     this._paneWasStudy = study;
-    // PRACTICE IS A CARD LAID OVER THE SIDEBAR (v1.360.0; the owner's lab, #38 and #71, newer than U135 a): the sidebar keeps
+    // PRACTICE IS A CARD LAID OVER THE SIDEBAR (v1.372.0; the owner's lab, #38 and #71, newer than U135 a): the sidebar keeps
     // the view it had (the list or a page, its scroll, its search), dimmed behind the card, and the drawer is a grid for it
     // (challenge-ui.css). `card` is that state; every other study surface still takes the drawer over.
     const card = this._practiceInDrawer();
@@ -4465,9 +4465,9 @@ class Component extends DCLogic {
     else this._renderPaneBody();
     if (origin) {
       this.focusIdx = origin.node;
-      this._putReaderAway("practice");   // the card's fold: its article stays away until you go somewhere else (v1.360.0, #48)
+      this._putReaderAway("practice");   // the card's fold: its article stays away until you go somewhere else (v1.372.0, #48)
       // and the close's mark comes back with the address (BGCLOSE-R1, F2): the card's own replace (its place as the address,
-      // master-list.src.js `ngCardPage`, v1.360.0) is a new path, which drops `ngMap`, so the origin keeps it (v1.368.0)
+      // master-list.src.js `ngCardPage`, v1.372.0) is a new path, which drops `ngMap`, so the origin keeps it (v1.372.0)
       this._writeUrl(origin.path, origin.mark ? { ngMap: true } : {}, true, origin.title);
       this.explorerListRef.current.scrollTop = origin.scroll;
       const focus = origin.focus?.isConnected ? origin.focus : this.explorerListRef.current?.querySelector('[data-b="due"], [data-track]');
@@ -6341,7 +6341,7 @@ class Component extends DCLogic {
         '<div style="border:1px solid rgba(120,150,255,.2);border-radius:11px;background:linear-gradient(160deg,rgba(32,40,68,.55),rgba(13,16,30,.6));padding:14px 15px 13px;box-shadow:0 6px 18px rgba(0,0,0,.2);">' +
           // scope chip: only on higher-tier (general) cards blended in — names the position/family
           // the card is about, so it reads as a concept rather than a state:role-specific detail.
-          // THE CARD SAYS WHAT KIND IT IS (v1.360.0, the owner's lab #53 and #60): "Multiple choice" (a revisit too) or "Flashcard"
+          // THE CARD SAYS WHAT KIND IT IS (v1.372.0, the owner's lab #53 and #60): "Multiple choice" (a revisit too) or "Flashcard"
           '<div class="mx-kind">' + (this.mcActive(key, card) ? "Multiple choice" : "Flashcard") + '</div>' +
           (card.tag ? '<div style="display:inline-block;font-size:8.5px;letter-spacing:.1em;text-transform:uppercase;font-weight:800;color:#9ab0e0;background:rgba(90,140,255,.13);border:1px solid rgba(120,150,255,.26);border-radius:999px;padding:2px 8px;margin-bottom:9px;">' + card.tag + '</div>' : '') +
           '<div data-mini-q="1" style="font-size:13px;line-height:1.5;color:#e3e9f4;font-weight:500;">' + (card.q || card.front || "") + '</div>' +
@@ -6381,7 +6381,7 @@ class Component extends DCLogic {
         } else {
           const choices = this._mcBlock(card, key, () => {
             st.revealed = true;
-            // ANSWERED, › LEADS ON (v1.360.0, the owner's lab #59 and #60, which take "Next card" away): one action at a time
+            // ANSWERED, › LEADS ON (v1.372.0, the owner's lab #59 and #60, which take "Next card" away): one action at a time
             mr.hidden = true;
             if (onGrade) onGrade();
             this._refreshGameplanUI();
@@ -8094,7 +8094,7 @@ class Component extends DCLogic {
     start.onclick = () => this._masterStart(s);
     keep.onclick = () => this._practiceNextRound(s);
     // the navigation, shown only after the press, in the drawer's pinned foot (`_masterMode`): the OPEN CARD'S OWN buttons, moved
-    // in (`_masterDock`; L1-R0, the orchestrator's ruling: one bar for the open ask, in the foot). NO LIST BUTTON (v1.360.0, the
+    // in (`_masterDock`; L1-R0, the orchestrator's ruling: one bar for the open ask, in the foot). NO LIST BUTTON (v1.372.0, the
     // owner's lab #43, which takes PUX1's ≡ away): the list still shows where a door asks for it (`_masterList`)
     const dock = s.dock = document.createElement("div"); dock.className = "ng-mdock"; dock.setAttribute("data-master-dock", "1");
     dock.innerHTML = '<span class="ng-mbar" data-master-bar="1"></span>';
@@ -8112,7 +8112,7 @@ class Component extends DCLogic {
   // the list (`s.list`: ≡, or no card to open) the belt and the button; with a card open the belt (PUX1), the slim line, the open
   // card and the navigation
   _masterMode(s) {
-    // the drawer's card is alone (v1.360.0, the owner's lab #45 and #79; PUX1 kept the belt, `s.top`, over a card): no belt
+    // the drawer's card is alone (v1.372.0, the owner's lab #45 and #79; PUX1 kept the belt, `s.top`, over a card): no belt
     // block and no slim line, from its first paint, before the planner's chunk brings the card's look (P1-A at 390×631)
     const L = !!s.list, card = !L && this._practiceInDrawer();
     s.cta.hidden = !L; s.ask.hidden = L; s.slim.hidden = L || card; s.top.hidden = card;
@@ -8280,7 +8280,7 @@ class Component extends DCLogic {
    * ONE BAR FOR THE OPEN ASK, IN THE FOOT (L1-R0, the orchestrator's ruling on the pictures of PR #434: "TWO Reveal buttons",
    * the card's own row and the foot's). The open card draws its row as every inline card does (`_miniDeck`); here its SAME
    * buttons (their data attributes, their handlers) are moved into the foot: ‹, Show (or what a multiple-choice card's row
-   * shows: "Pick an answer", then nothing, › leading: v1.360.0, the owner's lab #59/#60; ≡ went with #43), ›; once revealed
+   * shows: "Pick an answer", then nothing, › leading: v1.372.0, the owner's lab #59/#60; ≡ went with #43), ›; once revealed
    * and not graded, Review again and Got it in Show's place. The card's emptied rows go. The keys are the card's own (← → Space
    * ⏎; ↑ ↓ page no more, #61). ‹ and › walk
    * the asks in the plan's order and cross from a deck's last card to the next deck's first (`_masterStep`), so "Previous
@@ -8607,8 +8607,8 @@ class Component extends DCLogic {
       '</div>' + this._keyLegend();
     return el;
   }
-  /** The keys that drive a queue: the pinned foot's last line. (Practice's page drew it under the card too, until v1.368.0:
-   *  the card shows no keys, the owner's lab #54 and #74, so the card's look hid it from v1.360.0 on, and the trim took it.) */
+  /** The keys that drive a queue: the pinned foot's last line. (Practice's page drew it under the card too, until v1.372.0:
+   *  the card shows no keys, the owner's lab #54 and #74, so the card's look hid it from v1.372.0 on, and the trim took it.) */
   _keyLegend() {
     const kb = '<span style="display:inline-block;min-width:13px;text-align:center;padding:1px 3px;border-radius:3px;background:rgba(255,255,255,.06);color:#9aa6bd;">', dot = '<span style="color:#3d4761;">·</span>';
     return '<div style="display:flex;align-items:center;justify-content:center;gap:10px;font-size:9.5px;font-weight:600;letter-spacing:.02em;color:#6b7691;">' +
@@ -9760,7 +9760,7 @@ class Component extends DCLogic {
   }
   _paintDrawerHead() {
     const b = this.viewToggleRef?.current; if (!b) return;
-    // PRACTICE KEEPS THE LOGO (v1.360.0, the owner's lab #65; "‹ Master the game" from v1.276.0): the card lies over the
+    // PRACTICE KEEPS THE LOGO (v1.372.0, the owner's lab #65; "‹ Master the game" from v1.276.0): the card lies over the
     // sidebar, so the head has no view to name; a press on it still folds the card (`drawerHome`), so it keeps the study
     // Back's marker while Practice is open: one `[data-pane-back]` on screen either way (a deck's own ‹ Back is in the drill head)
     const card = this._practiceInDrawer(), sub = !this._paneStudyActive() && this._viewMode === "history" && "Last rolls";
@@ -18147,12 +18147,12 @@ class Component extends DCLogic {
    * (master-cloze.src.js, at ›: one write per move per day). `list`: [[state "<site ordinal>/<role>", move, ok], …].
    * The row, the journal line, the revision and the republish are here and nowhere else, ONCE for the whole list.
    * Returns the rows written (`wrote`: [state, move, row]).
-   * THE CONFIRM'S UNDO IS GONE (v1.368.0, the trim, U264 a): v1.360.0 took the cloze's Undo off the card (the owner's lab #52:
+   * THE CONFIRM'S UNDO IS GONE (v1.372.0, the trim, U264 a): v1.372.0 took the cloze's Undo off the card (the owner's lab #52:
    * Show, then › grades), which left `_ungradeMoves`, the journal's `unjournal` and `journalMark` (progress-owner.src.js),
    * and the cloud push's hold while an Undo was offered (`_undoHold`, `_undoEnd`, `_undoRelease`, `_undoHeld`, read by
    * `_pushCloud`, the drawer's close and a hidden tab) with no caller: the confirm set the hold and let it go at once. All
    * of it left with the trim; a confirm's save pushes as every save does. Its tests left with it (tests/master_cloze.test.mjs,
-   * tests/progress_owner.integration.test.mjs, L2-R1 and L2-R2: docs/Changelog-Archive.md v1.368.0 lists them).
+   * tests/progress_owner.integration.test.mjs, L2-R1 and L2-R2: docs/Changelog-Archive.md v1.372.0 lists them).
    */
   _gradeMoves(list) {
     const m = (this.moves = this.moves || {}), day = this._epochDay(), lines = [];
@@ -19427,7 +19427,7 @@ class Component extends DCLogic {
    *  2026-11-11: "take care of it"). Until then free roam left the node's article and its index on screen: U114 a had retired
    *  the one control that put them away. `_readerAway` is a latch, so all of its writers are named here (§6.5):
    *   SET      by `_enterRoam` (a press on the bare map, which closes the page whole since BGCLOSE: the only way in); and, as
-   *            "practice", by each practice card that opens and by its fold (v1.360.0, the owner's lab #48: the page follows the
+   *            "practice", by each practice card that opens and by its fold (v1.372.0, the owner's lab #48: the page follows the
    *            card, and after the fold "the article stays away until you go somewhere else"; master-list.src.js `ngMasterCard`,
    *            `_exitStudyTo`), and by the card's "Hide article" (#49).
    *   LIFTED   by `_readArticle`, as each request reaches the reader: the next landing's own (`_queueReader`), or one asked for
@@ -21058,7 +21058,7 @@ class Component extends DCLogic {
     // restores where it was opened from (`origin`, `_exitStudyTo`); one opened before the page's own landing remembered
     // "no node selected", and its Back put that over the landing: the map's selection gone, 6 of 6, where a late
     // session's Back leaves the page's node selected.
-    // Since v1.360.0 an open card owns the address and the title (the owner's lab #48, `ngCardPage`): then the page's own are
+    // Since v1.372.0 an open card owns the address and the title (the owner's lab #48, `ngCardPage`): then the page's own are
     // the ones the session was opened on, and only the node is the landing's; the card's own article (its pill, #49) is
     // no page of the player's, so it changes nothing of where the fold goes back to.
     if (pageArrival && this._sessionShown() && this._session.origin && !this._session.artOn)

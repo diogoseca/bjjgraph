@@ -27,7 +27,7 @@
 // second line reads it now; the map will, in L2b).
 // NOT HERE: a player on "Multiple choice" gets no cloze (the app hands the plan no moves, `_asksMoves`) until L4.
 //
-// v1.360.0 (the owner's lab, #50 #52 #72 #77 #78): the answers are drawn from the start, blurred, not as bars; Show, then
+// v1.372.0 (the owner's lab, #50 #52 #72 #77 #78): the answers are drawn from the start, blurred, not as bars; Show, then
 // "Try again" or ›, which grades (no "Had it?", no Done, no Undo); a graded card met again is blurred again, Show / Hide.
 // Pure where it can be (`ngClozeLeads`, `ngClozeAsk`: tests/master_cloze.test.mjs); the rest paints through
 // the app's own readers, as master-list.src.js does. Pinned by e2e/journeys/master-cloze.spec.ts.
@@ -404,7 +404,7 @@ function ngClozePeek(app, s) {
   ngClozeDraw(app, s, c);
 }
 // THE GRADE AT › (#52): every asked move, had unless the card was hidden again to try again, through the one confirm below
-// (the app's one writer, `_gradeMoves`); no Undo is offered (and since v1.368.0 none is held: app.src.jsx `_gradeMoves`)
+// (the app's one writer, `_gradeMoves`); no Undo is offered (and since v1.372.0 none is held: app.src.jsx `_gradeMoves`)
 function ngClozeGrade(app, s, c) {
   c.had = new Set(c.again ? [] : c.rows.filter((r) => r.ask).map((r) => r.id));
   c.shown = true;

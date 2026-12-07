@@ -565,12 +565,12 @@ test("a guest's damaged record is healed at its first save: the unique strings o
 
 // ── L2-R1 (v1.292.0, the reader of PR #438 and the orchestrator's rulings, 18 Nov 2026): the cloze's confirm, on the real
 // app class and the real owner host, with a storage that can remove a key and a cloud that HOLDS a record.
-// THE CONFIRM'S UNDO LEFT WITH THE TRIM (v1.368.0, U264 a): the card offers none since v1.360.0 (the owner's lab #52), so
+// THE CONFIRM'S UNDO LEFT WITH THE TRIM (v1.372.0, U264 a): the card offers none since v1.372.0 (the owner's lab #52), so
 // `_ungradeMoves`, the journal's `unjournal` and `journalMark`, and the push's hold while an Undo was offered (`_undoHold`,
 // `_undoEnd`, `_undoRelease`, `_undoHeld`) had no caller and went. With them went "two new moves at a place that had none,
 // Done then Undo…", "the cloud push waits while an Undo is offered…" and "a hidden tab ends the hold…", and the mutants
 // L2-R1a to L2-R1e and L2-R2a to L2-R2c. In their place: "a confirm's save pushes as every save does" (no hold).
-// MUTANT (v1.368.0, applied alone, red on the named tests): `_gradeMoves` without `_saveProgress()` → "a confirm's save
+// MUTANT (v1.372.0, applied alone, red on the named tests): `_gradeMoves` without `_saveProgress()` → "a confirm's save
 // pushes as every save does" and "a cloze's Done pushes the rows a roll's answers push…".
 const memory2 = () => { const m = memory(); m.removeItem = k => { m.rows.delete(k); }; return m; };
 const PENDING = owner => ngProgressLocalKey(owner, 'pending');
@@ -595,7 +595,7 @@ async function signedIn(cloud, mem = memory2()) {
   const s = { cz: new Map() }; a._session = s; a.deckShown = true; a._painted = 0; a._paintPractice = () => { a._painted++; };
   return { h, a, s, mem };
 }
-test('a confirm\'s save pushes as every save does: no hold, one push holding the rows (v1.368.0, the Undo gone)', async () => fakeTimers(async ({ flush }) => withDocument({ hidden: false, visibilityState: 'visible' }, async () => {
+test('a confirm\'s save pushes as every save does: no hold, one push holding the rows (v1.372.0, the Undo gone)', async () => fakeTimers(async ({ flush }) => withDocument({ hidden: false, visibilityState: 'visible' }, async () => {
   const cloud = { blob: blob({ 'Mount|Top': 3 }, { moves: { '76/bottom': { 301: [20000, 7, 19993, 1, 7, 7] } } }), pushes: 0 };
   const { a, s } = await signedIn(cloud); await flush(); await flush();
   const p0 = cloud.pushes;

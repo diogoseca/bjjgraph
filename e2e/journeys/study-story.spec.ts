@@ -35,7 +35,7 @@ test("White Challenge study story: lesson → MC → recall → checkpoint → e
 
   // ── the front door: Challenges is the default learning view ──
   await j.openCorridor(); // v1.287.0: the Path row left the drawer; its corridor is Master the game's, opened by its row (the DSL's one door)
-  await expect(page.locator(".ng-drill[data-practice-page]"), "Master the game is open (before: the brand read ‹ Master the game; v1.360.0, the owner's lab #65: the head keeps the BJJGraph logo over the practice card)").toHaveCount(1); // the Path's until v1.287.0
+  await expect(page.locator(".ng-drill[data-practice-page]"), "Master the game is open (before: the brand read ‹ Master the game; v1.372.0, the owner's lab #65: the head keeps the BJJGraph logo over the practice card)").toHaveCount(1); // the Path's until v1.287.0
   // back to the list: a lesson study opened over Master the game would be one of its session rows, not the study surface
   // this story walks (the Path held no session, so it opened straight from there until v1.287.0)
   await j.clickByMouse(".ng-drawer-brand", "back to the drawer's list");

@@ -1,7 +1,7 @@
 import { expect, test, type Page } from "@playwright/test"
 import { journey } from "../dsl"
 
-/** THE PRACTICE CARD OVER THE SIDEBAR (v1.360.0; the owner's design lab, 3 to 4 Dec 2026, patches #38 to #82). Master the
+/** THE PRACTICE CARD OVER THE SIDEBAR (v1.372.0; the owner's design lab, 3 to 4 Dec 2026, patches #38 to #82). Master the
  * game no longer takes the sidebar over: the sidebar keeps the view it had (the list, its scroll, its search), dimmed, and
  * the card lies over its lower part, docked on the drawer's bottom block (`.ng-acctwrap`); its head keeps the BJJGraph logo
  * (#65). The first place's first ask is open at once, with no list button (#43). A "Guess the moves" card draws its real
@@ -17,10 +17,10 @@ import { journey } from "../dsl"
  *   4. ↑ ↓ never change the card (→ does, and before Show writes nothing);
  *   5. a card met again (←) is hidden again: Show / Hide on Space, nothing written;
  *   6. the drawer's ✕ folds the card exactly as the dimmed part does, and the drawer stays open on what it showed; with no card
- *      up, the ✕ closes the drawer (U262 a, 7 Dec 2026; v1.368.0);
+ *      up, the ✕ closes the drawer (U262 a, 7 Dec 2026; v1.372.0);
  *   7. a press on the goal slab folds the card: `[data-goal-slab]`, the seam with the belt branch (v1.367.0), whose slab is
  *      not on this branch, so the journey lays a stand-in carrying the attribute where that slab stands (`.ng-acctwrap`).
- * MUTANTS (v1.368.0, built into the bundle, run against this file under the lock, red where named): the ✕ out of the fold
+ * MUTANTS (v1.372.0, built into the bundle, run against this file under the lock, red where named): the ✕ out of the fold
  *   (app.src.jsx, the drill's `fold` without `.ng-explorer-close`) → 6 at "the ✕ folds the card"; the slab's selector back
  *   to `[data-practice-slab]` → 7 at "the slab's press folds the card".
  * MUTANTS NOT RUN for tests 1-5 (listed for the reader of the PR to take): the card taking the sidebar over again

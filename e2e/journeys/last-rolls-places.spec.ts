@@ -372,7 +372,7 @@ for (const touch of [false, true]) {
       await expect(page.locator("[data-mini-q]:visible")).toHaveCount(1, { timeout: 20_000 })
       expect(await page.evaluate(() => { const a = (window as W).__neural, s = a._session; return { cloze: s.czOpen, key: s.keys[s.idx], q: (document.querySelector("[data-mini-q]") as HTMLElement).textContent } }), "the row's own press opens the same ask").toEqual(first)
       // and the way back is Last rolls
-      await foldPractice(page, touch)   // v1.360.0 (lab #65): the dimmed head folds the card, back where it was opened from
+      await foldPractice(page, touch)   // v1.372.0 (lab #65): the dimmed head folds the card, back where it was opened from
       await expect(page.locator(".ng-drawer-brand"), "the brand leads back to Last rolls").toHaveText("‹ Last rolls")
       await expect(page.locator(row(keys[0])).first()).toBeVisible()
       // R6: the row it was pressed on is open again, and in view
@@ -398,7 +398,7 @@ for (const touch of [false, true]) {
       await press(page, `${open} [data-practice-mc-opt="${first.right}"]`, "the right answer", touch)
       await expect.poll(() => page.evaluate(({ key, qh }) => { const a = (window as W).__neural; return !!(a.srs[key] && a.srs[key][qh]) }, first), { message: "premise: it is answered" }).toBe(true)
       expect(await page.evaluate((k) => (window as W).__neural._deckState[k], first.key), "premise: the deck remembers its first place as answered and revealed").toMatchObject({ idx: 0, revealed: true })
-      await foldPractice(page, touch)   // v1.360.0 (lab #65): the dimmed head folds the card, back where it was opened from
+      await foldPractice(page, touch)   // v1.372.0 (lab #65): the dimmed head folds the card, back where it was opened from
       // (the way back opens the row it was pressed on, R6: its Practise here is there to press)
       await press(page, `${row("Mount|Top")} + .ng-hact [data-hist-go]`, "Practise here, again", touch)
       await expect(page.locator(open + " [data-practice-mc-opt]"), "the place opens on a card not yet answered, asked as a new card is").toHaveCount(3, { timeout: 30_000 })
@@ -416,7 +416,7 @@ for (const touch of [false, true]) {
       await expect(page.locator('[data-master-row="Mount|Top"] [data-master-gold]'), "Master the game's row carries the mark").toHaveCount(1, { timeout: 30_000 })
       // knowsPlanMoves marked more moves at the plan's places; Mount, top is asked for what it holds NOW, in both lists
       const there = await page.locator('[data-master-row="Mount|Top"] [data-master-gold]').evaluate((el) => el.outerHTML)
-      await foldPractice(page, touch)   // v1.360.0 (lab #65): the dimmed head folds the card, back where it was opened from
+      await foldPractice(page, touch)   // v1.372.0 (lab #65): the dimmed head folds the card, back where it was opened from
       await expect(page.locator(row("Mount|Top")).first()).toBeVisible()
       const again = await page.locator(row("Mount|Top")).first().locator("[data-master-gold]").evaluate((el) => el.outerHTML)
       expect(there, "the same mark, the same number, in Master the game's row and in Last rolls' row").toBe(again)
@@ -438,7 +438,7 @@ for (const touch of [false, true]) {
       await expect(page.locator("[data-mini-q]:visible"), "and no card before it").toHaveCount(0)
       // the same press for a player who asked for multiple choice everywhere: cards only
       await page.evaluate(() => (window as W).__neural.set("mcMode", "mc"))
-      await foldPractice(page, touch)   // v1.360.0 (lab #65): the dimmed head folds the card, back where it was opened from
+      await foldPractice(page, touch)   // v1.372.0 (lab #65): the dimmed head folds the card, back where it was opened from
       await press(page, `${row(keys[0])} + .ng-hact [data-hist-go]`, "Practise here, on the row the way back opened", touch)
       await expect(page.locator("[data-mini-q]:visible"), "Multiple choice: its card").toHaveCount(1, { timeout: 30_000 })
       await expect(page.locator("[data-cloze]:visible"), "and no cloze").toHaveCount(0)
@@ -732,7 +732,7 @@ test.describe("the keys act on a row the player can see, 1440x900", () => {
     await press(page, `${past} [data-hist-go]`, "Practise here", false)
     await expect(page.locator("[data-practice-page]")).toHaveCount(1)
     await expect(page.locator("[data-mini-q]:visible")).toHaveCount(1, { timeout: 30_000 })
-    await foldPractice(page, false)   // v1.360.0 (lab #65): the dimmed head folds the card, back where it was opened from
+    await foldPractice(page, false)   // v1.372.0 (lab #65): the dimmed head folds the card, back where it was opened from
     await expect(page.locator(`${past} ${row("Mount|Top")}`), "the past roll is unfolded again").toBeVisible()
     await expect(page.locator(`${past} [data-hist-show]`), "and the row it was pressed on is open, with its actions").toBeVisible()
     await expect(page.locator(`${past} [data-hist-go]`)).toBeInViewport({ ratio: 1 })

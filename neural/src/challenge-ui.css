@@ -68,7 +68,7 @@
   padding: 4px 24px 16px !important;
 }
 
-/* PRACTICE IS A CARD OVER THE SIDEBAR (v1.360.0; the owner's lab, patches #38, #71 and #66, newer than U135 a's view of its
+/* PRACTICE IS A CARD OVER THE SIDEBAR (v1.372.0; the owner's lab, patches #38, #71 and #66, newer than U135 a's view of its
    own, v1.261.0). The drawer is a grid while it practises (`_layoutPane` writes `display:grid`): its head, the search, then
    the view it had, spanning down to the account's row, left exactly as it was (view, scroll, search) and dimmed; the card
    (the drill list, then its foot with the bar) lies over that view's lower part, docked on the drawer's bottom block,
@@ -76,7 +76,7 @@
    below, so the bar gives up its bottom corners). A press on the dimmed part, on that slab or on the ✕ folds the card
    (`drawerHome`, from the drawer's own click, app.src.jsx; the ✕ is U262 a). The drill head is not shown (#45: no belt
    block; `_layoutPane`). The card's own look rides the deferred bundle (master-list.src.js).
-   THE CARD HAS ONE SIZE ON A SCREEN (v1.368.0, for U266 a's empty frame, answered 7 Dec 2026: "the first
+   THE CARD HAS ONE SIZE ON A SCREEN (v1.372.0, for U266 a's empty frame, answered 7 Dec 2026: "the first
    card fills the frame and nothing jumps"): the sheet is 452 px tall, the room a "Guess the moves" card takes at its cap of
    six moves at 1440x900 in the lab (#38-#82), or the whole room where there is less (a short phone); a longer card scrolls
    in it, a shorter one leaves the sheet's lower part empty. The bar keeps its 46 px buttons' height when it is empty. While

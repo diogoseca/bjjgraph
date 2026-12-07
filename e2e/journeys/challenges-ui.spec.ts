@@ -46,7 +46,7 @@ test.describe("Challenges UI", () => {
     await expect(page.locator(".ng-knowledge-header")).toHaveCount(0);
     // v1.242.0: the tabs became the drawer's rows; the view holding this corridor says where you are in the brand (the
     // Path's until v1.287.0, Master the game's since)
-    await expect(page.locator(".ng-drill[data-practice-page]"), "Master the game is open (before: the brand read ‹ Master the game; v1.360.0, the owner's lab #65: the head keeps the BJJGraph logo over the practice card)").toHaveCount(1);
+    await expect(page.locator(".ng-drill[data-practice-page]"), "Master the game is open (before: the brand read ‹ Master the game; v1.372.0, the owner's lab #65: the head keeps the BJJGraph logo over the practice card)").toHaveCount(1);
 
     const tracks = page.locator(".ng-track-card");
     await expect(tracks).toHaveCount(5);
@@ -319,7 +319,7 @@ test.describe("Challenges UI", () => {
     // O1 (v1.287.0, SET1 slice B): View Collection opened the Path with the shelf open; the Path left the drawer, and the same
     // shelf sits at the foot of Master the game's corridor, open and scrolled into view
     await reward.locator("[data-reward-collection]").click();
-    await expect(page.locator(".ng-drill[data-practice-page]"), "View Collection opens Master the game (before: the brand read ‹ Master the game; v1.360.0, the owner's lab #65: the head keeps the BJJGraph logo over the practice card)").toHaveCount(1);
+    await expect(page.locator(".ng-drill[data-practice-page]"), "View Collection opens Master the game (before: the brand read ‹ Master the game; v1.372.0, the owner's lab #65: the head keeps the BJJGraph logo over the practice card)").toHaveCount(1);
     await expect(page.locator("[data-practice-page] [data-rewards-shelf]")).toHaveAttribute("open", "");
     await expect.poll(() => page.evaluate(() => {
       // Master the game scrolls in the drawer's study list (`drillListRef`), not the home list: read the shelf off the screen
@@ -395,7 +395,7 @@ test.describe("Challenges UI", () => {
       // Master the game's corridor opens at the belt you wear (Black here), the earlier ones one press away; the Path drew all five
       await expect(page.locator("[data-practice-page] .ng-track-card[data-track='black']"), "Enter on the row opens the corridor").toHaveCount(1);
       // L1 (v1.290.0): the corridor sits folded under "Belt lessons", the list's last row; the keyboard opens it there first
-      // (PUX1: the page opens on its first card once the plan is in. SINCE v1.360.0, the owner's lab #43, the card has no ≡: no
+      // (PUX1: the page opens on its first card once the plan is in. SINCE v1.372.0, the owner's lab #43, the card has no ≡: no
       // key reaches the list from a card, only the app's doors do, through `_masterList`; the journey shows it that way
       // (`masterList`, which waits out the card's own opening), and the keyboard takes it from there)
       await j.masterList();
@@ -406,7 +406,7 @@ test.describe("Challenges UI", () => {
       await expect(black).toHaveAttribute("aria-pressed", "false");
       await page.keyboard.press("Enter");
       await expect(black, "Enter selects the advanced track").toHaveAttribute("aria-pressed", "true");
-      // v1.368.0 (U262 a): over Master the game's card the ✕ folds it, as the dimmed part's press does, the drawer staying
+      // v1.372.0 (U262 a): over Master the game's card the ✕ folds it, as the dimmed part's press does, the drawer staying
       // open ("Fold the practice card"); the next ✕ is the drawer's "Close panel"
       await tabTo(".ng-explorer-close", "Fold the practice card");
       await page.keyboard.press("Enter");

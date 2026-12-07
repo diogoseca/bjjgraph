@@ -109,7 +109,7 @@ async function press(page: Page, selector: string, what: string, touch: boolean,
   // in the navigation; a target of the list not on screen then is reached the way a player reaches it, ≡ first
   if (selector !== "[data-master-list]" && await page.locator("[data-master-dock]").isVisible() && !(await page.locator(selector).first().isVisible())) await masterListSeam(page)
   if (scroll) await page.locator(selector).first().scrollIntoViewIfNeeded()
-  // the drawer's ✕ over a practice card is dimmed with the head (v1.360.0, the owner's lab #66: .14) and still its own press
+  // the drawer's ✕ over a practice card is dimmed with the head (v1.372.0, the owner's lab #66: .14) and still its own press
   const floor = selector === ".ng-explorer-close" && await page.locator(".ng-drill[data-practice-page]").count() > 0 ? 0.1 : 0.5
   const at = await page.evaluate(([sel, floor]) => {
     const el = document.querySelector(sel as string) as HTMLElement | null
@@ -247,7 +247,7 @@ for (const touch of [true, false]) {
     })
 
     // DRAW2: the planner still loading when Master the game opens (held here, then let in): the list is drawn as it opens
-    // ("Loading your positions…", Belt lessons), and the plan fills it in place. SINCE v1.368.0 (U266 a) the page opens on
+    // ("Loading your positions…", Belt lessons), and the plan fills it in place. SINCE v1.372.0 (U266 a) the page opens on
     // the card's empty frame, which waits for its first card 3 s at most (`_unframe`), then gives way to that list: Belt
     // lessons is pressed as the list shows (until then 80 ms after the press, the list standing at once), and
     // stays the same row and stays unfolded when the plan lands, and the plan's rows then open as pressed
@@ -321,7 +321,7 @@ for (const touch of [true, false]) {
         return { top: r.top, bottom: r.bottom, h: innerHeight, sizes: [...el.querySelectorAll("button")].map((c) => Math.round(c.getBoundingClientRect().height)) }
       })
       expect(dock.bottom, "inside the screen").toBeLessThanOrEqual(dock.h)
-      // (since v1.360.0 the foot's own row stands under it, the owner's lab #38: the card's bar meets it, in the screen's lower part)
+      // (since v1.372.0 the foot's own row stands under it, the owner's lab #38: the card's bar meets it, in the screen's lower part)
       expect(dock.top, "at the foot, in thumb reach").toBeGreaterThan(dock.h * 0.6)
       for (const h of dock.sizes) expect(h).toBeGreaterThanOrEqual(44)
       // L1-R0: ONE bar for the open ask, in the foot: ≡, then the card's own ‹ Reveal ›; the card keeps no button row
@@ -415,7 +415,7 @@ for (const touch of [true, false]) {
       await expect(page.locator(`${bar} [data-mini-got]`), "still revealed").toBeVisible()
       await press(page, `${bar} .mp`, "‹ to the answered card", touch, false)
       await press(page, `${bar} [data-mini-reveal]`, "Reveal it", touch, false)
-      // (its "Graded — next card →" line is drawn and not shown since v1.360.0, the owner's lab #54 and #59: the bar's › leads)
+      // (its "Graded — next card →" line is drawn and not shown since v1.372.0, the owner's lab #54 and #59: the bar's › leads)
       await expect(page.locator("[data-master-ask] [data-mini-graded]"), "the answered card is not asked again: it is marked graded").toHaveCount(1)
       await expect(page.locator(`${bar} [data-mini-got]`), "and offers no grade").toHaveCount(0)
       await clean(page, "≡ and the button")
@@ -478,7 +478,7 @@ for (const touch of [true, false]) {
         const at = await page.evaluate((q) => {
           const el = document.querySelector(q) as HTMLElement | null
           if (!el) return { ok: false, x: 0, y: 0 }
-          el.scrollIntoView({ block: "nearest" })   // (the list in the card is shorter since v1.360.0, the owner's lab #38: at 390×631 a row may sit a scroll away)
+          el.scrollIntoView({ block: "nearest" })   // (the list in the card is shorter since v1.372.0, the owner's lab #38: at 390×631 a row may sit a scroll away)
           const r = el.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2, top = document.elementFromPoint(x, y)
           return { ok: !!top && (top === el || el.contains(top)) && x >= 0 && y >= 0 && x <= innerWidth && y <= innerHeight, x, y }
         }, sel)
@@ -503,7 +503,7 @@ for (const touch of [true, false]) {
       await press(page, `${bar} [data-mini-reveal]`, "Reveal", touch, false)
       const got = await point(`${bar} [data-mini-got]`, "Got it")
       await tap(got)
-      await masterListSeam(page)   // (no ≡ since v1.360.0, the owner's lab #43: the list through the seam the app's doors use)
+      await masterListSeam(page)   // (no ≡ since v1.372.0, the owner's lab #43: the list through the seam the app's doors use)
       await tap(await point(row, "the place's own row"))
       left--
       expect(left, "premise: the place still owes after the plan's share").toBeGreaterThan(0)
@@ -530,7 +530,7 @@ for (const touch of [true, false]) {
         // THE PLACE'S LAST OWED CARD, AND AT ONCE ≡: the list shows, and nothing opens by itself (the walk to the next
         // unfinished deck was still pending, and a card opened from the list 520 ms later)
         const last = await point(`${bar} [data-mini-got]`, "Got it")
-        await tap(last); await masterListSeam(page)   // (no ≡ since v1.360.0, #43: the seam, at once)
+        await tap(last); await masterListSeam(page)   // (no ≡ since v1.372.0, #43: the seam, at once)
         left--
         await page.waitForTimeout(900)
         await expect(page.locator("[data-master-start]"), "≡ right after a deck's last answer: the list stays, nothing opens by itself").toBeVisible()
@@ -706,7 +706,7 @@ for (const touch of [true, false]) {
       await expect.poll(() => page.evaluate(({ key, qh }) => { const a = (window as W).__neural, r = a.srs[key] && a.srs[key][qh]; return !!(r && r[2] === a._epochDay()) }, { key: rig!.key, qh: rig!.qh }), { message: "premise: the card is answered (its own deck's row is today's)" }).toBe(true)
       const after = await rows()
       expect(Number(after.now), `premise: the number moved by a whole point or more (${open.now} → ${after.now})`).toBeLessThan(Number(open.now))
-      // v1.360.0 (the owner's lab #45, #66, #71; until then PUX1 kept the page's belt line on top of a card, the owner, 1 Dec):
+      // v1.372.0 (the owner's lab #45, #66, #71; until then PUX1 kept the page's belt line on top of a card, the owner, 1 Dec):
       // the card shows no belt line, and the drawer's own row is behind it, dimmed with the sidebar it keeps; the line's
       // number is written all the same
       expect(await page.evaluate(() => { let a = 1; for (let n = document.querySelector("[data-explore-stats] [data-belt-number]") as HTMLElement | null; n; n = n.parentElement) a *= Number(getComputedStyle(n).opacity); return a }), "(the drawer's own row is dimmed behind the card)").toBeLessThan(0.2)
@@ -715,12 +715,12 @@ for (const touch of [true, false]) {
       await masterListSeam(page)
       await expect.poll(async () => { const r = await rows(); return [r.master!.on, r.master!.n] }, { timeout: 15_000, message: "the list's own row prints the number as it is now, not as it was when the page opened" }).toEqual([true, after.now])
       // and the drawer's own row, when the drawer's list is back
-      await foldPractice(page, touch)   // v1.360.0 (lab #65): the dimmed head folds the card, back where it was opened from
+      await foldPractice(page, touch)   // v1.372.0 (lab #65): the dimmed head folds the card, back where it was opened from
       await expect.poll(async () => { const r = await rows(); return r.drawer ? [r.drawer.on, r.drawer.n] : null }, { timeout: 15_000, message: "the drawer's own row prints it too" }).toEqual([true, after.now])
       await clean(page, "the belt row")
     })
 
-    // (RETIRED v1.360.0: L2 item 12's "↑ ↓ land on a card that is still owed, at a place the plan took one card of four from",
+    // (RETIRED v1.372.0: L2 item 12's "↑ ↓ land on a card that is still owed, at a place the plan took one card of four from",
     // both keys. The owner's lab #61, newer than that ruling: only ← → change the card in Master the game, and ↑ ↓ page
     // nothing there. ‹ › across decks keep the claim that every door into a place opens on a card not yet answered: the
     // test "every door into a place…" above.)
@@ -881,7 +881,7 @@ test.describe("1440x900, mouse: the reader's findings 4 to 6 (L1-R1)", () => {
 
   // L1-R1b, the reader's finding 2 (measured 5 of 5): Esc and ✕ shut the drawer and KEPT the session, so openMasterAt returned
   // with the drawer shut, no card and no beat. L3 calls it from Last rolls. At once, and with the game settled 10 s.
-  // SINCE v1.368.0 (U262 a) the ✕ folds a card that is up, as the dimmed part's press does (the session ends, the drawer
+  // SINCE v1.372.0 (U262 a) the ✕ folds a card that is up, as the dimmed part's press does (the session ends, the drawer
   // stays open), and only a second ✕ shuts the drawer: no session is kept behind the ✕ any more, and openMasterAt starts one
   // from the shut drawer. Esc still shuts the drawer and keeps the session (the finding's own path)
   for (const shut of ["Esc", "the drawer's ✕"]) for (const wait of [0, 10_000]) {

@@ -68,7 +68,7 @@ for (const width of [390, 1440]) test.describe(`index landing ${width}`, () => {
       if (width === 390) await page.touchscreen.tap(x, y)
       else await page.mouse.click(x, y)
       // v1.261.0 (owner U135 a): Practice is a view in the drawer and the brand names it, as it names Path
-      await expect(page.locator(".ng-drill[data-practice-page]"), "the press aimed before landing opens Master the game (before: the brand read ‹ Master the game; v1.360.0, the owner's lab #65: the head keeps the BJJGraph logo over the practice card; the card names the view)").toHaveCount(1)
+      await expect(page.locator(".ng-drill[data-practice-page]"), "the press aimed before landing opens Master the game (before: the brand read ‹ Master the game; v1.372.0, the owner's lab #65: the head keeps the BJJGraph logo over the practice card; the card names the view)").toHaveCount(1)
     } finally { release() }
   })
 })
@@ -249,7 +249,7 @@ test("@curated Practice and Last rolls open their views, and the brand leads bac
   // titled by what it holds: the compact head carries the belt, so the owed reviews head the card
   // section instead (practice-mix.spec pins the mix). v1.261.0 (owner U135 a): Practice is a view in the
   // drawer, as Path was, so "Practice" is in the brand ("‹ Practice"), no longer in the study head.
-  await expect(page.locator(".ng-drill[data-practice-page]"), "the row opens the session (before: the brand read ‹ Master the game; v1.360.0, the owner's lab #65: the head keeps the BJJGraph logo over the practice card; the card names the view)").toHaveCount(1)
+  await expect(page.locator(".ng-drill[data-practice-page]"), "the row opens the session (before: the brand read ‹ Master the game; v1.372.0, the owner's lab #65: the head keeps the BJJGraph logo over the practice card; the card names the view)").toHaveCount(1)
   // until v1.278.0 titled by the owed reviews ("Due reviews · 2 cards"); Practice now goes position by position (U171 a),
   // so the card section is titled by the open card's position, the first of the plan's
   await expect.poll(() => page.evaluate(() => (window as W).__neural._session?.plan?.order || null), { message: "the worth plan lands" }).toBe("worth")
@@ -263,7 +263,7 @@ test("@curated Practice and Last rolls open their views, and the brand leads bac
   await page.keyboard.press("Enter")
   await expect(page.locator("[data-drawer-explore]"), "Enter on ‹ Back leaves the session").toBeVisible()
   await j.clickByMouse('[data-explore-stats] [data-b="due"]', "Practice, again")
-  await expect(page.locator(".ng-drill[data-practice-page]"), "Master the game open (before: the brand read ‹ Master the game; v1.360.0, the owner's lab #65: the head keeps the BJJGraph logo over the practice card; the card names the view)").toHaveCount(1)
+  await expect(page.locator(".ng-drill[data-practice-page]"), "Master the game open (before: the brand read ‹ Master the game; v1.372.0, the owner's lab #65: the head keeps the BJJGraph logo over the practice card; the card names the view)").toHaveCount(1)
   await j.clickByMouse(".ng-drawer-brand", "the brand, out of the session")
   await expect(page.locator("[data-drawer-explore]")).toBeVisible()
 })
@@ -292,7 +292,7 @@ test("a repaint between pressing Practice and releasing it does not swallow the 
   await page.mouse.down()
   await page.evaluate(() => (window as W).__neural._paintTrain())
   await page.mouse.up()
-  await expect(page.locator(".ng-drill[data-practice-page]"), "the press opened the session (v1.360.0, the owner's lab #65: the head keeps the BJJGraph logo over the practice card; the card names the view)").toHaveCount(1) // v1.261.0: the brand names the view; v1.276.0: "Master the game" (before: ‹ Practice)
+  await expect(page.locator(".ng-drill[data-practice-page]"), "the press opened the session (v1.372.0, the owner's lab #65: the head keeps the BJJGraph logo over the practice card; the card names the view)").toHaveCount(1) // v1.261.0: the brand names the view; v1.276.0: "Master the game" (before: ‹ Practice)
 })
 
 test("a principle lights its places and fades the rest of the map to ~20%, smoothly", async ({ page }) => {

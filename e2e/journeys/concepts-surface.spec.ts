@@ -1313,7 +1313,7 @@ test("clicking the pressed Explore tab returns a drilled Principle, then a Syste
   // ── v1.242.0: Path was a row of the list (no pressed tab to re-press); its brand led home again. v1.287.0: the Path row
   // left the drawer, and the same claim holds of Master the game, which holds its corridor ──
   await j.openCorridor({ allBelts: false });
-  await expect(page.locator(".ng-drill[data-practice-page]"), "Master the game is open (before: the brand read ‹ Master the game; v1.360.0, the owner's lab #65: the head keeps the BJJGraph logo over the practice card)").toHaveCount(1);
+  await expect(page.locator(".ng-drill[data-practice-page]"), "Master the game is open (before: the brand read ‹ Master the game; v1.372.0, the owner's lab #65: the head keeps the BJJGraph logo over the practice card)").toHaveCount(1);
   await j.clickByMouse(tab, "the brand, from Master the game");
   await expect(rows, "the root list is back").toHaveCount(principles.length);
   expect(errors, "no page errors along the way").toEqual([]);

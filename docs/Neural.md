@@ -861,7 +861,7 @@ first, and says so. “Keep practising” deals the next round into
 the session, past the goal too; “More new cards” and a Path lesson add new ones at the player's press. A shared
 question is one obligation.
 
-Master the game is a card over the dimmed sidebar, open at once, one size on a screen (v1.360.0, v1.368.0): an empty
+Master the game is a card over the dimmed sidebar, open at once, one size on a screen (v1.372.0): an empty
 `aria-busy` frame until its first ask (3 s at most); Show, then › grades; Space after Show hides (not had); ← → page.
 The dimmed part, the ✕ and the goal slab (`[data-goal-slab]`) fold it. Its list (a door, the goal met, the planner cold)
 keeps PUX1's quiet belt line at the list's own edges (`ngMasterLookCSS`).
