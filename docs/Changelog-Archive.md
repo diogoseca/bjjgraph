@@ -24532,8 +24532,11 @@ follow-ups below; 4,179 cards in 490 files, 22.3% of gi card traffic), reworded 
 (CARD1-S2). Average 86.2 → 63.7 characters, longest 70, 946 at 60 or under; 158 are safety-critical cards. **34 yes/no cards**
 ("…does interrupting one grip guarantee a new position?", answer "No. …") now ask for recall, and each gains an answer line
 written from its own answer ("The remaining body and leg controls", 31; "You must still finish it", 3), which the app shows as
-the short answer; the full answer is unchanged. The question-length ratchet's baseline moves 17,745 → 13,671 in the same
-change (`check_question_length.py --accept --reason`).
+the short answer; the full answer is unchanged. With a real answer instead of "No.", those cards now build multiple choice:
+the MC audit counts 72 of 72 cards viable in the 24 decks that hold them (48 before), so `tests/artifacts/mc_worklist.json`,
+which `validate:mc` rewrites on every run and nothing reads, is re-emitted in the same change (its deck list unchanged).
+The question-length ratchet's baseline moves 17,745 → 13,671 in the same change (`check_question_length.py --accept
+--reason`).
 
 **Proved on production first (PRODPROBE, 7 Dec, v1.363.0):** a guest in a fresh headless browser on bjjgraph.org (every
 request off the origin and every non-GET aborted), seeded with progress under the OLD wording's keys for seven cards of B1 to B3
