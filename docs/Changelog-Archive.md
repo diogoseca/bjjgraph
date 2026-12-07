@@ -24523,3 +24523,57 @@ live capstone's roll went on as an ordinary one on 14 moves (unreachable today: 
 rulesets). Info 4 (older than CAP1): a throw in the capstone's own `rollFromPosition` cancels it, so the half-started
 ordinary roll cannot end as the capstone and write. content-capstone.spec.ts: two CAP1 tests; L1 (CAP1's null) red at the
 first only, I4 (no catch) red at the second only, its write shown (attempts.white 2 -> 3).
+
+## v1.369.0 — 4,174 more questions, shorter and clearer, every card's progress kept; the yes/no cards ask for recall (WORD1 B4; the owner's U238 a, 1 to 7 Dec 2026)
+
+**What a player sees:** the next 4,174 most-met long questions (ranks 2,001 to 6,000 by the rating's weight, plus the named
+follow-ups below; 4,179 cards in 490 files, 22.3% of gi card traffic), reworded under the owner's card style
+(`docs/Content.md`). Each card carries `id` = the hash of the question it replaced, so no grade, schedule or shared group moves
+(CARD1-S2). Average 86.2 → 63.7 characters, longest 70, 946 at 60 or under; 158 are safety-critical cards. **34 yes/no cards**
+("…does interrupting one grip guarantee a new position?", answer "No. …") now ask for recall, and each gains an answer line
+written from its own answer ("The remaining body and leg controls", 31; "You must still finish it", 3), which the app shows as
+the short answer; the full answer is unchanged. The question-length ratchet's baseline moves 17,745 → 13,671 in the same
+change (`check_question_length.py --accept --reason`).
+
+**Proved on production first (PRODPROBE, 7 Dec, v1.363.0):** a guest in a fresh headless browser on bjjgraph.org (every
+request off the origin and every non-GET aborted), seeded with progress under the OLD wording's keys for seven cards of B1 to B3
+(a position, a technique, a submission, an escape, a yes/no, B2's split shared question and one shared by 22 decks): each
+reads its grade and due date on its new wording, the due count is the four owed, Practice lists their decks as Review and
+offers none as new; an unseeded reworded control shows as new; the split's other copy, which took its own id in B2, starts
+new there, as planned. `reports/wording.md`, PRODPROBE.
+
+**The batch** (`scripts/rewrite_questions.py`, one batch of 4,174 texts in traffic order, plus the follow-ups by name):
+- **The follow-ups:** 2 decks that asked one question twice (Combat Base, Electric Chair: worded apart, one fact each, the
+  B2 ruling (a)); 12 cards whose question held its answer (each now asks for it); 172 cards of one broken template (all
+  rewritten); the 34 yes/no cards (answer lines first, then reworded). 7 other cards keep a short yes/no question, because
+  their own answer line is "Yes" or "No".
+- **Hard 70:** the first pass (a soft 70) returned 2,096 rewrites over 70: B4's texts often lack the position's name, and
+  naming it first made them longer. Those were rerun with the batch's limit at 70.
+- **Written** by Sonnet 5.5, **judged** by Opus 5.5, **read card by card** by the wording seat: 407 overrides, most of them
+  fragments the hard limit made ("…: best response?"), the rest a wrong role, an answer given away, a lost condition or an
+  invented trigger. Re-judged: 4,167 "same"; 3 "unsure" (cards whose answer line is empty or odd in the card itself); 4
+  "changed" kept on purpose (the two Combat Base twins worded apart, and two whose new text fits the answer line better).
+- **One card by hand:** `content/Positions/Demi Guard.json` is not in the house JSON format, and the tool refuses to reformat
+  a whole file, so its one card was reworded in place with its key and skipped in the batch.
+- **A tool fault found** (not fixed here): when one chunk of `--propose` or `--judge` fails, the main loop stops saving, but the
+  pool still runs, and pays for, every queued chunk. Nothing was lost: the saved call envelopes were taken through the tool's
+  own check.
+
+**Checked:**
+- `--verify-batch`: 21,719 cards compared, 4,178 reworded by the batch, 0 faults (and the hand-edited card).
+- `check_card_keys.py --baseline-ref origin/dev`: 22,328 kept by their key, 4,179 reworded with their id.
+- `check_shared_questions.py`: 84 groups, all 54 with different answers reviewed; `validate_json --all` valid; the ratchet OK
+  at 13,671.
+- No old text in the payload, graph.json or the 478 changed pages (dev's copies hold them all). The pages move in 2,163 FAQ
+  question names only. graph.json moves in card objects' question and id (the 34 also in their answer line), plus two
+  submission hub lists that grow in graph.json only (belly-down-armbar 18 → 19, loop-choke 7 → 9: B3's near-duplicate effect;
+  no wire deck changes its card count, and graph-data.json is byte-identical with either graph.json).
+- After the merge of dev v1.363.0: md, hubs, graph-base and graph-strength reproduce the merged tree (only graph.json's
+  `generated` stamp differs).
+
+**Payload** (against the capture of v1.355.0, dev's census tree; dev's content since is the same):
+- 681 on-demand deck chunks: −32,410 B raw, +9,361 B gzip (the random 8-hex ids do not compress);
+- the deck manifest, the live files, `curriculum.json`, graph-data.json and every dossier chunk are byte-identical, so no study
+  bundle moves.
+
+**Tokens (B4):** the writer $8.78 + $6.49 (the hard-70 rerun), the judge $20.19 + $9.79; total $45.25.
