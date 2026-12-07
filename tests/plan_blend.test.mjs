@@ -1,6 +1,6 @@
 // THE VALUE ORDER (v1.340.0, BLEND1; the owner's U230 c and U243, 1 Dec 2026) — what Master the game's NEW material comes by:
 // the gain a right answer brings to `win − λ·loss` over a roll from standing, the way the player plays (FLOW's exact adjoint),
-// traffic ordering only equal values. λ is 0 since v1.376.0 (U267 a, 7 Dec: win chance only, no setting): the gain in the
+// traffic ordering only equal values. λ is 0 since v1.382.0 (U267 a, 7 Dec: win chance only, no setting): the gain in the
 // chance to WIN; until then 3 (U229 c). neural/src/practice-queue.src.js (`ngPracticeValue`, `ngPracticeVisits({value})`,
 // `ngPracticeOrder({flow, mastery})`), the planner's words (neural/src/gameplan.src.js) and the app's join (`planSummary`).
 //
@@ -49,7 +49,7 @@
 //   U9  the line names the top tier's first two, whatever their cards (F3)  → "the stored line's second name brings a card…"
 //   U10 the worth builder's More new cards dedupe dropped (gameplan.src.js)   → "More new cards on the worth plan…"
 //   U11 a deck's grades counted as its cards before it loads (round 2, R2-1)   → "the stored line's second name…" (the stale grade)
-// MUTANTS (v1.376.0, LOSS3: win chance only, the owner's U267 a), the same way:
+// MUTANTS (v1.382.0, LOSS3: win chance only, the owner's U267 a), the same way:
 //   W1  the loss weight back at 3 (practice-queue.src.js NG_PQ_LOSS)        → "a card's value is FLOW's gain from standing…" (the
 //                                                                             value with no λ is the win-only gradient), "the app
 //                                                                             prices new things by value, and says so" and "the six
@@ -202,7 +202,7 @@ test("a card's value is FLOW's gain from standing, at its λ", () => {
     for (const it of items) assert.equal(v.g.get(it.id), grad[K.deckIdx.get(it.deck)] * 0.03, `λ ${lam}: ${it.deck}`);
   }
   // WIN CHANCE ONLY (U267 a, the owner, 7 Dec): with no λ given, a card is worth its gain in the chance to WIN alone, FLOW at λ 0.
-  // A loss and a roll that runs out are both "not a win". Until v1.376.0 the weight was 3 (U229 c); LOSS1's setting never shipped
+  // A loss and a roll that runs out are both "not a win". Until v1.382.0 the weight was 3 (U229 c); LOSS1's setting never shipped
   assert.equal(NG_PQ_LOSS, 0, "no loss weight: \"if i want to win the tournament, i gotta increase the win chance every time\"");
   const vd = ngPracticeValue({ items, flow: F, mastery: (k) => a.mastery(k), game }), g0 = ngFlowAdjoint(K, m, 0, NG_FLOW_H, null, d0).grad;
   assert.equal(vd.status, "ok");
@@ -242,7 +242,7 @@ test("the app prices new things by value, and says so; a cold FLOW is today's or
   const fresh = plan.fresh.filter((r) => r.kind === "new");
   assert.ok(fresh.length > 0);
   for (const r of fresh) assert.equal(r.reason, "New cards, picked for how much they raise your chance of winning a roll from standing.");
-  // the clause ends at "the way you play": no loss weight is named (until v1.376.0 ", a loss counting as 3 wins" followed)
+  // the clause ends at "the way you play": no loss weight is named (until v1.382.0 ", a loss counting as 3 wins" followed)
   assert.match(plan.why, /the ones that most raise your chance of winning a roll from standing first, the way you play; a card due in a deck/);
   assert.doesNotMatch(plan.why, /loss counting|counting as/);
   // FLOW cold (a boot before the payload): the order is the traffic order, field for field, and the plan says why

@@ -24732,7 +24732,7 @@ files run, the file restored from git:
 
 **Runs.** The edge file 35 of 35, three times at once; with the bundle test 38 of 38.
 
-## v1.376.0 — Master the game picks new things by the chance to win alone: no loss weight, no setting (LOSS3; the owner's U267 a, 7 Dec 2026)
+## v1.382.0 — Master the game picks new things by the chance to win alone: no loss weight, no setting (LOSS3; the owner's U267 a, 7 Dec 2026)
 
 **The owner, 7 Dec:** "if i want to win the tournament, i gotta increase the win chance every time … maybe avoid it would be
 best". U267 asked how the plan should weigh a loss; his answer a: win chance only, no setting. LOSS1's Settings row (PR #507,
@@ -24773,6 +24773,6 @@ chance from standing over the plan's 11 plies after each):
 - the new player's first plan, built from weak spots: gi 8 of 16 change (Mount top replaces Half Guard bottom as the second
   deck), win after 16 55.54 → 56.13 %; no-gi unchanged.
 
-**Payload** (after merging ROOM1): eager 392,627 B gzip against dev's 392,626. The one byte is the version's digits: the same
-neural.js with its baked "1.376.0" written "1.373.0" gzips exactly one byte smaller, and nothing of this change is in the eager
-bundle. Deferred 571,318 B raw against dev's ceiling of 571,359 (not moved): the clause's 41 B leave gameplan.js (73,287 -> 73,246).
+**Payload** (renumbered v1.382.0 on dev v1.377.0): eager 392,626 B gzip. Nothing of this change is in the eager bundle: the same
+neural.js with dev's "1.377.0" baked in gzips one byte larger, so the version's digits are the whole difference. Deferred
+571,318 B raw against dev's ceiling of 571,359 (not moved): the clause's 41 B leave gameplan.js (73,287 -> 73,246).

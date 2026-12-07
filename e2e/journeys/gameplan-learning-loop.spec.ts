@@ -197,7 +197,7 @@ test("dashboard and opened plan share counts, target overrun and keyboard-access
   // nothing due in this ruleset's game is left (until then "Practice asks …" and "… only when nothing is due.")
   await expect(reasons, "opening it shows the reasons").toContainText("Master the game asks the cards that are due first, position by position, starting where it is worth most");
   await expect(reasons, "and the owner's rule for new cards").toContainText("New cards come only when nothing due in this game is left");
-  // v1.376.0 (U267 a, win chance only): the new cards' reason ends at "the way you play" and names no loss weight (until then
+  // v1.382.0 (U267 a, win chance only): the new cards' reason ends at "the way you play" and names no loss weight (until then
   // ", a loss counting as 3 wins" followed, U229 c). POSITIVE on purpose: a "not.toContainText" alone would also pass on a plan
   // that never reached its value order. Mutant W2 (the words back): red here and in tests/plan_blend.test.mjs
   await expect(reasons, "win chance only: no loss weight named").toContainText("raise your chance of winning a roll from standing first, the way you play; a card due");
