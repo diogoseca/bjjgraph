@@ -65,6 +65,12 @@ async function drag(page: Page, from: { x: number; y: number }, to: { x: number;
   await page.mouse.down();
   await page.mouse.move(from.x + 6, from.y + 4, { steps: 3 });
   await page.mouse.move(to.x, to.y, { steps: 14 });
+  // THE LAST dragover MUST BE THE TARGET'S OWN (LISTDECK1, v1.375.0). The browser delivers a held drag's moves coalesced
+  // (measured: 5 dragover events for these 17 moves), so the last one can be one taken on the way, over a row the hand
+  // only crossed: an open list's "Practice this list" button put the item 44px lower and the last event landed on the
+  // list it is in, nothing marked. A real hand keeps the events coming while it holds; two small moves at the target do.
+  await page.mouse.move(to.x + 1, to.y, { steps: 2 });
+  await page.mouse.move(to.x, to.y, { steps: 2 });
   if (mid) await mid();
   if (release) await page.mouse.up();
 }

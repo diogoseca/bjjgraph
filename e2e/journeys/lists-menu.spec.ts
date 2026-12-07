@@ -85,7 +85,9 @@ const menuWhole = async (page: Page, id: string, vw: number, vh: number, thumb: 
     if (thumb) expect(b.height, k + " is a thumb tall").toBeGreaterThanOrEqual(44);
     expect(await hitsAll(page, itemSel(id, k)), k + ": its whole box is its own").toEqual([]);
   }
-  // never over the hand: no dealt card under it
+  // never over the hand: no dealt card under it. Since LISTDECK1 (v1.375.0) the menu is five thumb rows (281px), more than the
+  // 258px above the tray at 390x631; `_placeListPicker` then rises to the inset. Mutant LDJ-4 (that fallback removed, rebuilt)
+  // turned the 390 pair red here, 7 Dec 2026.
   const cards = await page.evaluate(() => [...document.querySelectorAll("[data-tech]")].map((e) => e.getBoundingClientRect()).filter((r) => r.width > 0).map((r) => ({ x: r.left, y: r.top, width: r.width, height: r.height })));
   for (const c of cards) expect(overlap(m, c), "the menu covers no card of the hand").toBe(0);
 };
@@ -255,12 +257,13 @@ test("the menu's keys: Enter opens it on its first item, ↑ ↓ Home End move, 
   await page.locator(dots).focus();
   await page.keyboard.press("Enter");
   await expect(page.locator(menuSel(S.id))).toBeVisible();
-  expect(await focused(), "a key opens it on its first item").toBe("rename");
-  await page.keyboard.press("ArrowDown"); expect(await focused()).toBe("duplicate");
+  // the first item is "Practice this list" since LISTDECK1 (v1.375.0, the owner's word of 7 Dec 2026; list-deck.spec.ts)
+  expect(await focused(), "a key opens it on its first item").toBe("practice");
+  await page.keyboard.press("ArrowDown"); expect(await focused()).toBe("rename");
   await page.keyboard.press("End"); expect(await focused()).toBe("delete");
-  await page.keyboard.press("ArrowDown"); expect(await focused(), "↓ wraps").toBe("rename");
+  await page.keyboard.press("ArrowDown"); expect(await focused(), "↓ wraps").toBe("practice");
   await page.keyboard.press("ArrowUp"); expect(await focused(), "↑ wraps").toBe("delete");
-  await page.keyboard.press("Home"); expect(await focused()).toBe("rename");
+  await page.keyboard.press("Home"); expect(await focused()).toBe("practice");
   await page.keyboard.press("Escape");
   await expect(page.locator(menuSel(S.id)), "Esc closes it").toHaveCount(0);
   expect(await focused(), "…focus back on ⋮").toBe("dots");

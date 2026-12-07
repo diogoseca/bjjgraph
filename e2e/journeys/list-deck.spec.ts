@@ -17,10 +17,13 @@ import { journey } from "../dsl"
  * its schedule rows are SEEDED through the app's own model (setup only); answers are real presses ("Reveal", "Got it").
  * The order itself is pinned pure by tests/list_deck.test.mjs.
  *
- * Mutants, each on a real rebuild, red here, the clean build green before and after:
- *   LDJ-1 the menu without "Practice this list"                              → "its menu leads with Practice this list"
+ * Mutants (run 7 Dec 2026), each on a real rebuild (`npm run dev:neural:app`: a bare build.mjs refuses an edited app.src.jsx,
+ * whose hash the model manifest pins, and then the spec runs on the OLD bundle — the first round's LDJ-1 and LDJ-3 "results"
+ * were exactly that), red here; the clean build green after, app.src.jsx byte-identical:
+ *   LDJ-1 the menu without "Practice this list"                              → "its menu leads with Practice this list" (both tests)
  *   LDJ-2 new cards dealt before the due ones (ngListDeckReview, new first)  → "the session asks what is due first"
  *   LDJ-3 no step from the due cards to the new ones (renderSession's hop)   → "…then the list's new cards, in its order"
+ *   LDJ-4 (in lists-menu.spec.ts) the five-row menu left by its anchor over the hand at 390x631 → "the menu covers no card"
  */
 
 type W = any

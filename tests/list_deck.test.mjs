@@ -2,12 +2,13 @@
 // order (due first, then its new cards in the list's order), its words, and how far it is. The page that runs it is pinned by
 // e2e/journeys/list-deck.spec.ts.
 //
-// MUTANTS (each applied alone to list-deck.src.js, red on the named test; the clean file green before and after):
-//   LD-1 the debt read over every deck, not the list's            → "only the list's decks are owed"
+// MUTANTS (run 7 Dec 2026: each applied alone to list-deck.src.js, red on the named test; 7 of 7 green before and after, the
+// file byte-identical after; script and output in the LISTDECK1 archive entry):
+//   LD-1 the debt read over every deck, not the list's            → "only the list's decks are owed" (and the outside-due test)
 //   LD-2 new cards dealt while a list card is due                 → "due first: the new cards wait until nothing in the list is due"
 //   LD-3 a question answered in another deck counted as new       → "a question answered anywhere is never new"
 //   LD-4 new rows in deck-name order, not the list's              → "new cards come in the list's own order"
-//   LD-5 progress read against the whole day's debt               → "a card due outside the list never holds the session open"
+//   LD-5 yesterday's session read as complete (day check dropped) → "a card due outside the list never holds the session open"
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { ngListDeck, ngListDeckReview, ngListDeckProgress } from "../neural/src/list-deck.src.js";

@@ -12390,13 +12390,19 @@ class Component extends DCLogic {
     // menu over the tray does not merely look wrong: at z:90 it OWNS those taps, so the card the
     // user reaches for next delivers its click to a "New list" row instead. (Caught by
     // lists-picker's clock journey, where committing the move became impossible.) The tray's
-    // measured top is the ceiling; only a viewport with no room above it gives way.
+    // measured top is the ceiling; only a viewport with no room above it gives way, and then it
+    // gives as LITTLE as it can: a menu that sits above its own anchor rises to the 8px inset, so
+    // it overhangs the tray's head and not its cards (LISTDECK1, v1.375.0, 7 Dec 2026: "Practice
+    // this list" made a list's ⋮ menu five thumb rows, 281px, and at 390x631 the room above the
+    // tray is 258px; left by its anchor it covered the hand's cards, lists-menu.spec.ts's 390 pair).
+    // Never when it hangs BELOW its anchor: rising to the inset would put it over the button.
     const tray = this.optionsRef && this.optionsRef.current;
     if (tray) {
       const tr = tray.getBoundingClientRect();
       if (tr.height > 0 && top + h > tr.top - 8) {
         const above = Math.round(tr.top - h - 8);
         if (above >= 8) top = above;
+        else if (top + h <= r.top) top = 8;
       }
     }
     top = Math.max(8, Math.min(top, vh - h - 8));
