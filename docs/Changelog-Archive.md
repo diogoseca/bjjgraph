@@ -24535,7 +24535,7 @@ rulesets). Info 4 (older than CAP1): a throw in the capstone's own `rollFromPosi
 ordinary roll cannot end as the capstone and write. content-capstone.spec.ts: two CAP1 tests; L1 (CAP1's null) red at the
 first only, I4 (no catch) red at the second only, its write shown (attempts.white 2 -> 3).
 
-## v1.359.0 — You and your belt: the drawer's foot in two tiers, the belted avatar on the map, the days to the next step (YOU & YOUR BELT; the owner's design lab "medal", 3–4 Dec 2026)
+## v1.367.0 — You and your belt: the drawer's foot in two tiers, the belted avatar on the map, the days to the next step (YOU & YOUR BELT; the owner's design lab "medal", 3–4 Dec 2026; built as v1.359.0, trimmed as v1.367.0)
 
 **What the player sees.** The drawer's foot is two tiers (#10, #12). On top, the **goal slab**: a full-width button that reads
 "3 of 20 · reach today's goal" (#34) over a stitched thread in the belt's colour (green once the goal is met), with an outline
@@ -24552,16 +24552,20 @@ hidden in practice since v1.248.0), takes the practice bar's background (#46), a
 1st stripe" (#44); with no number there is no days part, and the line steps its size down to 10.5 px rather than cut.
 
 **Where each piece lives.**
-- `neural/src/belt-avatar.src.js` (new, pure, in the eager bundle after rating.src.js): THE KNOT as ONE constant
-  (`NG_BELT_KNOT`, a one-line swap for any of the lab's knots.json candidates, which keep the same drawing contract: a 48x56
-  viewBox, `.cl` the belt colour, `.slv` the bar, `.sp1`–`.sp4` the slots, ids written `ID-…`); `ngBeltArtSVG` (ids made
-  unique per avatar), `ngBeltAvatarHTML` (the one drawing both avatars use), `ngBeltAvatarState` (what an avatar wears, from
-  the belt row's own reading), `ngBeltNextStep`, `ngBeltPace`, `ngBeltDays`.
-- app.src.jsx: `_mountYou` / `_paintYou` (one painter for both avatars, at every reading, `_syncBelt` and `updateAccountUI`);
-  `_paintTrain` / `_paintGoal` / `_fitGoalLine` (the slab, painted in place, written only when it changed); `_beltPace`;
-  `_mapPlayer`, `_mapPlay`, `mapYouSeat`, `_paintMapYou`; `_paintBadge` (the drawer's dot), `_paintBadgeCta`, `_badgeCta`.
+- `neural/src/belt-avatar.src.js` (new, pure, in the eager bundle after rating.src.js): `ngBeltAvatarState` (what an avatar
+  wears, from the belt row's own reading), written on the first frame as attributes.
+- `neural/src/belt-art.src.js` (new in v1.367.0, pure, the deferred `app/belt-art.js`, esbuild ESM like mastery-gold.js): THE
+  KNOT as ONE constant (`NG_BELT_KNOT`, a one-line swap for any of the lab's knots.json candidates, which keep the same
+  drawing contract: a 48x56 viewBox, `.cl` the belt colour, `.slv` the bar, `.sp1`–`.sp4` the slots, ids written `ID-…`);
+  `ngBeltArtSVG` (ids made unique per avatar, the generator's blur filter only when the knot uses it), `ngBeltArtHTML` (what
+  a host receives: the drawing and the tag), `ngBeltNextStep`, `ngBeltPace`, `ngBeltPaceOf` (the pace from the app's own
+  state, the old `_beltPace`), `ngBeltDays`.
+- app.src.jsx: `_paintYou` (one painter for both avatars, at every reading, `_syncBelt` and `updateAccountUI`; it adds the
+  drawing to a host once `belt-art.js` is in); `_ensureBeltArt` (the deferred load);
+  `_paintTrain` / `_paintGoal` / `_fitGoalLine` (the slab, painted in place, written only when it changed);
+  `_mapPlayer`, `_mapPlay`, `_paintMapYou`; `_paintBadge` (the drawer's dot), `_paintBadgeCta`, `_badgeCta`.
   The drawer list's `_renderTrain` and its belt row are gone; Master the game keeps its own belt row and number.
-- xdc-template.html: the cluster `[data-map-you]` (siblings of `.ng-logo` / `.ng-search`, z 7 under the drawer's 8, the
+- xdc-template.html: the cluster `[data-map-you]` (`data-map-foot`, the reading index's seam; siblings of `.ng-logo` / `.ng-search`, z 7 under the drawer's 8, the
   §6.1 pointerdown guard on both buttons, hidden with the logo while the drawer is open), and the two-tier foot.
 - helmet.html: one set of tokens (`--ng-you-x`, `--ng-you-pb`, `--ng-you-row`, `--ng-you-gap`, `--ng-slab`) places the foot and
   the map's cluster, so opening the drawer leaves you in place. `[data-crowd]` takes the cluster out of reach at once and
@@ -24583,12 +24587,30 @@ his own points per item). Not covered, and said at the code: `days` counts a rev
 pace is an upper bound; the number is never stored by day, so the pace is derived, not measured.
 
 **Hooks for the two other bakes.** For the reading index (agent A): `[data-map-you]`, the corner's seat, which keeps its box
-whether it shows or not, and `app.mapYouSeat()` → `{left, top, right, bottom, shown}` in viewport pixels; and, in the meantime,
+whether it shows or not, carries `data-map-foot` (v1.367.0: the index's band reads every bottom-left control by that
+attribute, its rect and its computed visibility; `mapYouSeat()` went) and calls `this._reader?.layout()` when `data-crowd`
+shows or hides it; and, in the meantime,
 the index's top (reader.src.js `layout`): where the search icon now stands in the index's column, the index starts 12 px under
 it (at 1440 it was drawn over the icon). The index's whole fit, its end included, is A's. For the practice card
 that grows from the slab (agent C, #38): `[data-goal-slab]` (the box; its button keeps the old row's `[data-explore-stats]`
 and `[data-b="due"]`), its `data-practicing` (the predicate of the panel's `data-practice-page`, written by `_layoutPane`),
 `app.practiceOpen()`, and `app._goalPress()` (the slab's door, one place to change).
+
+**The trim (v1.367.0, the owner's U264 a: "trim to fit"; this branch's share: eager at most 399,446 B gzip, +250 on dev
+v1.363.0's 399,196; deferred at most 594,961 B raw, +4,500 on 590,461).** The belt's DRAWING and the slab's PACE left the
+eager bundle for `app/belt-art.js` (4,340 B raw), asked by `_ensureBeltArt` as dev's game values are (`_ensureGameValues`: a
+playable hand, one frame, one task), at the first press or key, or when the drawer opens, whichever comes first; it never
+starts before the first hand (payload-first-hand.spec.ts bans it on boot). Until it lands each avatar shows its disc (now the
+template's, so the first frame has it) and already wears its belt and stripes as attributes, so the drawing that lands can
+only be the right one, and the slab reads its count without the days. The knot was compacted losslessly (the gradients' and
+stops' default attributes dropped, `width` / `height` / `focusable` left to the stylesheet; byte-equal screenshots before and
+after), its unused blur filter is written only for a knot that uses it, and the dead `practice` glyph of the drawer's old row
+went. Removed from the CSS: three declarations that change nothing (a default, and two the global `*` rule already sets). Measured (dev:neural:app, check_payload_budget.py,
+stale worker cores removed first): eager 404,396 -> 402,952 B gzip (+3,756 on dev's 399,196, so 3,506 B over the share),
+deferred 594,934 B raw (+4,473, 27 B under the share). THE SHARE IS NOT MET on eager: what is left is the two-tier foot's and
+the map player's markup, styles and painters (neural.js +2,427 B gzip: the foot's template about 500, the player's 135; neural.css
++1,328 B: the foot's rules about 765, the avatar's 444, the player's 250), which a first frame shows and so cannot wait for a
+deferred file; moving the avatar's drawing CSS too (363 B gzip, 1,615 B raw) would cost the deferred share.
 
 **Patches.** Built: #10, #11, #12, #13, #26, #29, #30, #34, #37, #44, #46, #89. Adapted: #2 (only what #10 keeps of it: the
 guest's "Log in" or "Save" by stake; its pill, its map twin and the C3 foot are superseded); #42 (its rule, the real pace, is
@@ -24619,14 +24641,20 @@ same avatar on the same spot, and two buttons of one name in the tab order would
 - The guest's link: always "Save" (v1.242.0) → "Log in" until he has something here (#10; sidebar.spec.ts).
 
 **Tests and mutants.**
-- tests/belt_avatar.test.mjs (11 tests, new): the knot's contract, what an avatar wears, the next step, the pace and its
-  fallback. AV-M1 to AV-M7 are each red on a named test; two equivalent mutants are recorded in its header.
+- tests/belt_avatar.test.mjs (12 tests, new): the knot's contract, what an avatar wears, the next step, the pace and its
+  fallback, and (v1.367.0) the pace from the app's own state (`ngBeltPaceOf`: the 14 completed days before today). AV-M1 to
+  AV-M9 are each red on a named test; two equivalent mutants are recorded in its header.
 - e2e/journeys/belt-avatar.spec.ts (5 journeys, 1440 by mouse, new): the player opens the drawer from the foot avatar's very
   spot; the play opens Master the game; one card graded "again" in it moves the slab's "n of 20" with `practiceToday()`
   (`cardsToday` does not move, so a slab reading first credits is caught); with a number, the days to the next step against
   Master the game's own row at the documented pace; blue with two stripes and black with its tag, loaded as the app loads a
   guest's record. E1 to E5 (the player's press, the play's §6.1 guard, the map avatar's seat, the count's source, the map
-  avatar's painter) are each red on the journey named in its header, on a build where it is green.
+  avatar's painter) are each red on the journey named in its header, on a build where it is green. v1.367.0: the blue
+  journey holds `app/belt-art.js` and checks the disc alone (blue and two stripes already written, nothing drawn, the file
+  not asked), the first key asking for it, and both avatars drawn blue with tape on exactly two slots once it lands; the
+  seat is read as the index's seam (`[data-map-foot]`, one, shown, holding the play and the avatar). E6 (the drawing asked
+  at mount), E7 (two stripes taped on the wrong slots), E8 (no first-press trigger) and E9 (`data-map-foot` dropped) are
+  each red on a rebuilt tree, the sources restored after.
 - tests/gameplan_stats_repaint.test.mjs re-pinned on the slab (5 tests: painted in place, a repaint that changes nothing
   writes nothing; its mutant, an unconditional write, is red). tests/analytics_exploration.test.mjs drops the gone
   `_renderTrain`. tests/artifacts/deploy_gate.json: the renamed @curated sidebar row.
@@ -24657,10 +24685,12 @@ two other bakes' suites at the same time (load average 10 to 11 on six cores).
   site build; `npm run build` is not a seat's); payload-first-hand is the bytes below (first hand +6,260 B on its baseline,
   over the 6,000 B step cap).
 
-**Bytes.** Eager +5,203 B gzip on GI1's build (398,693 → 403,896; about 3.8 kB of it neural.js, 1.3 kB neural.css): the
+**Bytes (v1.359.0; v1.367.0's are in "The trim" above).** Eager +5,203 B gzip on GI1's build (398,693 → 403,896; about 3.8 kB of it neural.js, 1.3 kB neural.css): the
 two-tier foot, the map's player and play, the belt drawing (the knot alone is about 780 B) and their styles. That is over
 the 5,000 B step cap and over the owner's 400,000 B action line: the gate (e2e-full) stops this build, and the coordinator
 holds the decision. Deferred +133 B raw (589,885 → 590,018), all of it reader.js (the index's top); the ceiling is set to
 that measure in its own commit (ruling A).
 
-**Stored data.** None changes: no key is added, renamed or rewritten; the avatar and the slab read what is stored.
+**Stored data.** None changes: no key is added, renamed or rewritten; the avatar and the slab read what is stored (the pace
+reads the progress blob's `days`, already loaded as `_days`; the save offer still reads `rollDays`). Checked again for
+v1.367.0 against dev v1.363.0: no new storage read or write in the branch's diff.

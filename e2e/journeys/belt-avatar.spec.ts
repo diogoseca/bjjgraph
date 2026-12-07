@@ -15,6 +15,12 @@ import { journey } from "../dsl"
  *      own progress load (`initialState`, the guest blob), dress both avatars alike: the colour, white tape on the earned
  *      slots and a ghost on the rest, and on black no slots and the number (the unit's, for the same record) on a red tag
  *      inside the 48 px box.
+ *   5. THE BELT IS DRAWN A MOMENT LATER, NEVER WRONG (v1.367.0, the owner's U264 a: the drawing and the slab's pace are the
+ *      deferred `app/belt-art.js`): with that file held, the blue record's avatars already wear blue and two stripes as
+ *      attributes and show their disc, with no belt drawn at all; the first press asks for the file; released, both avatars
+ *      draw blue with tape on exactly two slots. The harness deals no hand on its own, so the press is the trigger here; the
+ *      first-hand path (one frame and a task after a playable hand) is what payload-first-hand.spec.ts sees on a real boot,
+ *      the file listed among the requests started after the hand.
  * The pure half (the knot's contract, what an avatar wears, the next step, the pace) is tests/belt_avatar.test.mjs.
  *
  * Red-proof (each applied to the source, rebuilt, this file run, restored; all five RED at the test named, 4 Dec 2026, on a
@@ -24,12 +30,19 @@ import { journey } from "../dsl"
  *   E3 the map avatar's top token off by 4 px (helmet.html)            → "on the very spot of the foot's avatar"
  *   E4 `_paintGoal` counts `this.cardsToday` (the day's first credits)  → "the slab says a real practice count"
  *   E5 `_paintYou` skips the map's avatar                              → "both avatars wear it"
+ * v1.367.0 (the drawing deferred), each applied to the source, rebuilt, this file run, restored (recorded in the archive entry):
+ *   E6 the drawing asked for at mount (`_ensureBeltArt(true)` on boot, the eager way)
+ *                                                                      → "drawn a moment later" ("nothing has asked for the drawing")
+ *   E7 two stripes taped on the wrong slots (helmet.html `:is(.sp3,.sp4)`) → "drawn a moment later" ("white tape on the earned slots")
+ *   E8 no first-press trigger (`_ensureBeltArt` on pointerdown/keydown)    → "drawn a moment later" ("the first key asks for the drawing")
+ *   E9 the seam's attribute dropped (`data-map-foot`)                      → "the player opens the sidebar" ("the corner's seat is the
+ *                                                                         index's seam")
  */
 
 type W = any
 const SERVED = resolve(__dirname, "../../source/public/static/neural")
 
-async function bootRecord(page: Page, lvl: number | null) {
+async function bootRecord(page: Page, lvl: number | null, payloads?: Record<string, { never?: boolean }>) {
   const { ratingFixture, ratingApp } = await import("../../tests/_rating_fixture.mjs")
   const fx = ratingFixture(SERVED)
   const a = ratingApp(SERVED, "gi")
@@ -40,7 +53,7 @@ async function bootRecord(page: Page, lvl: number | null) {
   if (lvl != null) blob.belts = { won: {}, lvl: { n: lvl, t: 1 } }
   await page.addInitScript((d) => { (window as W).__NG_EPOCH_DAY__ = d }, fx.day)
   const j = journey(page)
-  await j.boot("/", { initialState: blob })
+  await j.boot("/", { initialState: blob, payloads })
   await expect.poll(() => page.evaluate(() => {
     const x = (window as W).__neural
     return !!(x && x.nodes && x.nodes.length && x.flashcards && x.flashcards.decks && x.curriculum && x.belts && x.belts.lvl && x._progressLoaded)
@@ -48,16 +61,18 @@ async function bootRecord(page: Page, lvl: number | null) {
   return { j, number: String(Math.floor(want.points)) }
 }
 
-/** both avatars, as painted and as drawn: the belt, the stripes' fills, the tag */
+/** both avatars, as painted and as drawn: the belt, the stripes' fills, the tag (the drawing is deferred: wait for `drawn` first) */
 const avatars = (page: Page) => page.evaluate(() => [".ngAcctChip .ng-you-av", "[data-map-player] .ng-you-av"].map((sel) => {
   const el = document.querySelector(sel) as HTMLElement, fill = (s: string) => { const r = el.querySelector(s); return r ? getComputedStyle(r).fill : null }
-  const slv = el.querySelector(".slv"), tag = el.querySelector("[data-belt-tag]") as HTMLElement, tr = tag.getBoundingClientRect(), box = el.getBoundingClientRect()
+  const slv = el.querySelector(".slv"), tag = el.querySelector("[data-belt-tag]") as HTMLElement, tr = tag ? tag.getBoundingClientRect() : null, box = el.getBoundingClientRect()
   return { belt: el.getAttribute("data-belt"), stripes: el.getAttribute("data-stripes"), state: el.getAttribute("data-belt-state"), number: el.getAttribute("data-belt-number"),
     cl: fill(".cl"), bar: slv ? getComputedStyle(slv).fill : null, slots: [".sp1", ".sp2", ".sp3", ".sp4"].map((s) => { const r = el.querySelector(s); return r ? (getComputedStyle(r).display === "none" ? "none" : getComputedStyle(r).fill) : null }),
-    tag: getComputedStyle(tag).display === "none" ? null : { text: tag.textContent, size: getComputedStyle(tag).fontSize, nums: getComputedStyle(tag).fontVariantNumeric, bg: getComputedStyle(tag).backgroundColor,
+    tag: !tag || !tr || getComputedStyle(tag).display === "none" ? null : { text: tag.textContent, size: getComputedStyle(tag).fontSize, nums: getComputedStyle(tag).fontVariantNumeric, bg: getComputedStyle(tag).backgroundColor,
       inside: tr.left >= box.left - 0.5 && tr.right <= box.left + 48.5 } }
 }))
 const TAPE = "rgb(241, 237, 226)", GHOST = "rgba(241, 237, 226, 0.1)"
+/** the deferred drawing is in both avatars (`app/belt-art.js`, `_ensureBeltArt`) */
+const drawn = (page: Page) => expect(page.locator(".ng-you-av .ng-belt-art"), "the belt is drawn in both avatars").toHaveCount(2, { timeout: 30_000 })
 
 test("the player opens the sidebar: on the foot avatar's very spot, and its press opens the drawer", async ({ page }) => {
   const j = journey(page)
@@ -66,9 +81,13 @@ test("the player opens the sidebar: on the foot avatar's very spot, and its pres
   await expect(page.locator("[data-map-player]"), "the player holds the map's corner").toBeVisible()
   const shut = await page.evaluate(() => {
     const r = (s: string) => { const b = document.querySelector(s)!.getBoundingClientRect(); return [b.left, b.top, b.width, b.height] }
-    return { disc: r("[data-map-player] .ng-badge-av"), play: r("[data-map-play]"), seat: (window as W).__neural.mapYouSeat() }
+    // the reading index's seam (v1.367.0): ONE box carries `data-map-foot`, the player's, holding the play and the avatar
+    const foot = [...document.querySelectorAll("[data-map-foot]")], box = foot[0]?.getBoundingClientRect()
+    return { disc: r("[data-map-player] .ng-badge-av"), play: r("[data-map-play]"),
+      seam: { count: foot.length, isYou: foot[0]?.hasAttribute("data-map-you"), visibility: foot[0] ? getComputedStyle(foot[0]).visibility : null,
+        holds: !!box && r("[data-map-play]")[1] >= box.top && r("[data-map-player] .ng-badge-av")[1] + 38 <= box.bottom } }
   })
-  expect(shut.seat && shut.seat.shown, "its seat is named and shown (mapYouSeat)").toBe(true)
+  expect(shut.seam, "the corner's seat is the index's seam, shown, and holds the play and the avatar").toEqual({ count: 1, isYou: true, visibility: "visible", holds: true })
   await j.clickByMouse("[data-map-player]", "the player on the map")
   await expect.poll(() => page.evaluate(() => !!(window as W).__neural.deckShown), { message: "the press opens the drawer" }).toBe(true)
   await expect(page.locator(".ng-learning-list"), "on its list").toBeVisible()
@@ -122,6 +141,9 @@ test("with a number, practising: the days to the next step at his own pace, agai
   await j.masterList()
   const row = page.locator("[data-master-top] [data-belt-row]")
   await expect(row).toHaveAttribute("data-belt-state", "ok", { timeout: 30_000 })
+  // the pace comes with the deferred drawing (v1.367.0), which the drawer's opening asked for: the days join the count
+  await drawn(page)
+  await expect(page.locator("[data-goal-line]")).toContainText(" to ", { timeout: 30_000 })
   const got = await page.evaluate(() => {
     const a = (window as W).__neural, r = a._beltReading
     const first = (document.querySelector("[data-master-top] [data-belt-line] > div") as HTMLElement).innerText.replace(/ /g, " ").trim()
@@ -140,8 +162,26 @@ test("with a number, practising: the days to the next step at his own pace, agai
   expect(got.tip, "the points behind the days, on the line (#42)").toBe(`${m![1]} points to ${m![2]}`)
 })
 
-test("the belt follows real state: blue with two stripes on both avatars, from a record loaded as the app loads one", async ({ page }) => {
-  await bootRecord(page, 7)
+test("the belt is drawn a moment later, never wrong: blue with two stripes, from a record loaded as the app loads one", async ({ page }) => {
+  const { j } = await bootRecord(page, 7, { "app/belt-art.js": { never: true } })
+  // BEFORE THE DRAWING: what the avatars wear is already written, the disc shows, and no belt is drawn (none to be wrong)
+  const before = await page.evaluate(() => [".ngAcctChip .ng-you-av", "[data-map-player] .ng-you-av"].map((sel) => {
+    const el = document.querySelector(sel) as HTMLElement, disc = getComputedStyle(el.querySelector(".ng-badge-av")!)
+    return { belt: el.getAttribute("data-belt"), stripes: el.getAttribute("data-stripes"), drawn: el.querySelectorAll(".ng-belt-art,[data-belt-tag]").length, disc: [disc.width, disc.height] }
+  }))
+  expect(before, "blue and two stripes written, the 38 px disc, nothing drawn").toEqual([0, 1].map(() => ({ belt: "blue", stripes: "2", drawn: 0, disc: ["38px", "38px"] })))
+  // the map's disc is on screen (the foot's waits in the shut drawer)
+  const disc = await page.locator("[data-map-player] .ng-badge-av").boundingBox()
+  expect([disc?.width, disc?.height], "the map's disc shows on its own").toEqual([38, 38])
+  const asked = () => j.payloadTimeline().filter((e) => /\/app\/belt-art\.js/.test(e.url)).length
+  expect(asked(), "nothing has asked for the drawing: no hand dealt, no input").toBe(0)
+  // THE FIRST PRESS ASKS FOR IT (a key: the drawer icon would hide the map's avatar); held, still nothing drawn
+  await page.keyboard.press("Shift")
+  await expect.poll(asked, { message: "the first key asks for the drawing" }).toBe(1)
+  expect(await page.locator(".ng-you-av .ng-belt-art").count(), "held: still nothing drawn").toBe(0)
+  // LANDED: both avatars draw the belt they already wore
+  j.releasePayload("app/belt-art.js")
+  await drawn(page)
   const [foot, map] = await avatars(page)
   expect(foot, "both avatars wear it").toEqual(map)
   expect([foot.belt, foot.stripes, foot.cl], "blue, two stripes, in the belt row's colour").toEqual(["blue", "2", "rgb(44, 82, 153)"])
@@ -151,9 +191,10 @@ test("the belt follows real state: blue with two stripes on both avatars, from a
 
 test("the belt follows real state: black wears no stripes, and its number on the red tag inside the avatar", async ({ page }) => {
   const { j, number } = await bootRecord(page, 20)
-  // the number is read where it always is, when the drawer opens (never on the boot path)
+  // the number is read where it always is, when the drawer opens (never on the boot path); the drawer asks for the drawing too
   await j.clickByMouse(".ng-logo", "the drawer icon")
   await expect(page.locator(".ngAcctChip .ng-you-av")).toHaveAttribute("data-belt-state", "ok", { timeout: 30_000 })
+  await drawn(page)
   const [foot, map] = await avatars(page)
   expect(foot, "both avatars wear it").toEqual(map)
   expect([foot.belt, foot.stripes, foot.number], "black, no stripes, the unit's number for the same record").toEqual(["black", "0", number])

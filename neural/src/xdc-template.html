@@ -91,14 +91,15 @@
   <!-- YOU, ON THE MAP (v1.359.0, the owner's lab "medal" #11, #13, #26, #29, #30): the belted avatar in the map's bottom-left corner,
        on the very spot of the drawer foot's own avatar (left 12, its disc's top 60 px up), and the play above it at the height of
        the foot's play. The avatar opens the drawer; the play opens Master the game (`openPlanSession("due")`). The box is the
-       corner's seat (`mapYouSeat()`, for the reading index above it); `data-crowd` hides both while something else takes the
-       corner (`_paintMapYou`, every frame, from measured rects), and the drawer hides them as it hides the logo. The avatar's
-       markup is filled at boot from the one drawing (`ngBeltAvatarHTML`), as the foot's is. -->
-  <div ref="{{ mapYouRef }}" class="ng-mapyou" data-map-you="1">
+       corner's seat: `data-map-foot` (v1.367.0) is the reading index's seam, which ends 12 px above it; `data-crowd` hides both
+       while something else takes the corner (`_paintMapYou`, every frame, from measured rects), and the drawer hides them as it
+       hides the logo. The avatar is the foot's markup, its disc first; the belt is drawn into it once the deferred drawing lands
+       (`_ensureBeltArt`, `_paintYou`), as the foot's is. -->
+  <div ref="{{ mapYouRef }}" class="ng-mapyou" data-map-you="1" data-map-foot="1">
     <button type="button" class="ng-mapyou-play" data-map-play="1" aria-label="Master the game: start today's session" title="Master the game" onClick="{{ mapPlay }}" style="pointer-events:auto;">
       <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z"></path></svg>
     </button>
-    <button type="button" class="ng-mapyou-me" data-map-player="1" aria-label="You: open the sidebar" title="Open the sidebar" onClick="{{ mapPlayer }}" style="pointer-events:auto;"><span class="ng-you-av" data-you-av="map" data-belt="white" data-stripes="0"></span></button>
+    <button type="button" class="ng-mapyou-me" data-map-player="1" aria-label="You: open the sidebar" title="Open the sidebar" onClick="{{ mapPlayer }}" style="pointer-events:auto;"><span class="ng-you-av" data-you-av="map" data-belt="white" data-stripes="0"><span class="ng-badge-av" aria-hidden="true">G</span></span></button>
   </div>
 
   <!-- transport controls (bottom center) -->
@@ -182,7 +183,7 @@
       </div>
       <div class="ng-you" data-you-row="1">
         <button ref="{{ acctChipRef }}" type="button" class="ngAcctChip" aria-haspopup="menu" aria-expanded="false" onClick="{{ toggleAccountMenu }}">
-          <span class="ng-you-av" data-you-av="foot" data-belt="white" data-stripes="0"></span><span class="ng-badge-who"><b>Guest</b></span>
+          <span class="ng-you-av" data-you-av="foot" data-belt="white" data-stripes="0"><span class="ng-badge-av" aria-hidden="true">G</span></span><span class="ng-badge-who"><b>Guest</b></span>
         </button>
         <button ref="{{ acctCtaRef }}" type="button" class="ngSignupCta" data-badge-save="1" onClick="{{ openSignup }}" style="display:none;">Log in</button>
         <button type="button" class="ng-you-cog" data-you-cog="1" aria-label="Account and settings" title="Account and settings" aria-haspopup="menu" onClick="{{ toggleAccountMenu }}">

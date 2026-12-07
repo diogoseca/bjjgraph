@@ -103,8 +103,8 @@
      the gap between the tiers and the slab's height. The map's play is centred on the slab's play (89 px up), the player's disc
      on the badge's (its top 60 px up). */
   :root{--ng-you-x:12px;--ng-you-pb:12px;--ng-you-row:48px;--ng-you-gap:6px;--ng-slab:44px;}
-  .ng-acctwrap{flex:none;display:flex;flex-direction:column;align-items:stretch;gap:var(--ng-you-gap);padding:8px var(--ng-you-x) var(--ng-you-pb);border-top:1px solid rgba(150,170,210,.1);background:rgba(15,17,30,.35);}
-  .ng-acctwrap button{margin:0;font-family:"Plus Jakarta Sans",sans-serif;-webkit-tap-highlight-color:transparent;box-sizing:border-box;}
+  .ng-acctwrap{flex:none;display:flex;flex-direction:column;gap:var(--ng-you-gap);padding:8px var(--ng-you-x) var(--ng-you-pb);border-top:1px solid rgba(150,170,210,.1);background:rgba(15,17,30,.35);}
+  .ng-acctwrap button{margin:0;font-family:"Plus Jakarta Sans",sans-serif;-webkit-tap-highlight-color:transparent;}
   /* the goal slab (#10, #34): the line, a stitched thread in the belt's colour (green once the goal is met), the play (#29) */
   .ng-goal-go{position:relative;display:flex;align-items:flex-end;gap:10px;width:100%;height:var(--ng-slab);padding:0 5px 5px 12px;border:1px solid rgba(150,170,210,.14);border-radius:12px;background:rgba(255,255,255,.035);color:inherit;text-align:left;cursor:pointer;transition:border-color .15s,background-color .15s;}
   .ng-goal-go:hover{border-color:rgba(158,163,255,.4);background:rgba(255,255,255,.05);}
@@ -140,12 +140,13 @@
   .ng-you-cog:hover{background:rgba(255,255,255,.06);color:#f0f2fa;}
   .ng-you-cog svg{width:18px;height:18px;display:block;}
   :is(.ng-goal-go,.ngAcctChip,.ngSignupCta,.ng-you-cog,.ng-mapyou-play,.ng-mapyou-me):focus-visible{outline:2px solid #9ea3ff;outline-offset:2px;}
-  /* THE BELTED AVATAR (#89, belt-avatar.src.js): a 38 px disc lifted 6 px, the belt round its bottom only, drawn in SVG over it
-     (`.ng-belt-art`, the knot one constant there), and a black belt's number on a red tag inside the 48 px box (#37). Both class
-     vocabularies are styled, #89's and the knot generator's, so swapping the knot needs no CSS. The stripes are one attribute
-     (`data-stripes`): the slots up to it are white tape, the rest a ghost; black has no slots. */
+  /* THE BELTED AVATAR (#89): a 38 px disc lifted 6 px (the template's, on the first frame), the belt round its bottom only, drawn
+     in SVG over it (`.ng-belt-art`, belt-art.src.js, the knot one constant there; a deferred module since v1.367.0, so it lands
+     a moment after the disc), and a black belt's number on a red tag inside the 48 px box (#37). Both class vocabularies are
+     styled, #89's and the knot generator's, so swapping the knot needs no CSS. The stripes are one attribute (`data-stripes`):
+     the slots up to it are white tape, the rest a ghost; black has no slots. */
   .ng-you-av{position:relative;flex:none;display:block;width:var(--ng-you-row);height:var(--ng-you-row);}
-  .ng-you-av .ng-badge-av{position:absolute;z-index:2;left:5px;top:0;width:38px;height:38px;box-sizing:border-box;padding-bottom:6px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#4a6cff,#9a5cff);color:#fff;font:700 15px/1 "Plus Jakarta Sans",sans-serif;box-shadow:0 0 0 1px rgba(0,0,0,.32),0 0 3px 1px rgba(0,0,0,.3);transition:filter .15s;}
+  .ng-you-av .ng-badge-av{position:absolute;z-index:2;left:5px;top:0;width:38px;height:38px;padding-bottom:6px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#4a6cff,#9a5cff);color:#fff;font:700 15px/1 "Plus Jakarta Sans",sans-serif;box-shadow:0 0 0 1px rgba(0,0,0,.32),0 0 3px 1px rgba(0,0,0,.3);transition:filter .15s;}
   .ng-belt-art{position:absolute;z-index:3;left:0;top:0;width:48px;height:56px;overflow:visible;pointer-events:none;filter:drop-shadow(0 1.1px 1.1px rgba(0,0,0,.6)) drop-shadow(0 0 .4px rgba(0,0,0,.45));}
   .ng-belt-art .cl{fill:var(--belt,#e6e2d6);}
   .ng-belt-art .st{fill:none;stroke:rgba(0,0,0,.17);stroke-width:.32;stroke-dasharray:.85 .55;}

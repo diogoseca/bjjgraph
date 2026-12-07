@@ -465,7 +465,7 @@ const NG_PANE_TABS = ["explore", "history"];
 // The drawer's glyphs (owner board E1 / T-b): stroked 24px paths, drawn by `ngIcon`.
 const NG_IC = {
   explore: '<circle cx="12" cy="12" r="8.5"/><path d="M15.4 8.6l-2.1 4.7-4.7 2.1 2.1-4.7z"/>',
-  practice: '<rect x="4.5" y="5" width="15" height="14.5" rx="2.5"/><path d="M4.5 9.5h15M9 3v3.5M15 3v3.5M9.5 14.2l1.8 1.8 3.4-3.6"/>',
+  // (`practice`, the Practice row's glyph, left with that row in v1.359.0: Master the game's door is the foot's goal slab)
 };
 function ngIcon(d) { return '<svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">' + d + '</svg>'; }
 const NG_DRAWER_LOGO = '<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><path d="M6.5 16.5l5-9 6 7" stroke="#9ea3ff" stroke-width="1.8" fill="none" stroke-linecap="round"/><circle cx="6.5" cy="16.5" r="2.6" fill="#9ea3ff"/><path d="M11.5 4.6l2.6 2.9-2.6 2.9-2.6-2.9z" fill="#d5d9ea"/><path d="M17.5 11.9l3 5.1h-6z" fill="#e8c070"/></svg>';
@@ -567,7 +567,7 @@ class Component extends DCLogic {
   acctMenuRef = React.createRef();
   acctCtaRef = React.createRef();
   goalSlabRef = React.createRef();   // the drawer foot's goal slab (v1.359.0): `[data-goal-slab]`, the old Master the game row's handles
-  mapYouRef = React.createRef();     // the map's bottom-left player and play (v1.359.0): `[data-map-you]`, `mapYouSeat()`
+  mapYouRef = React.createRef();     // the map's bottom-left player and play (v1.359.0): `[data-map-you]`, the index's `[data-map-foot]`
   acctCloseRef = React.createRef();
   acctSpacerRef = React.createRef();
   menuRef = React.createRef();
@@ -1453,7 +1453,10 @@ class Component extends DCLogic {
     if (this.modalRef.current && this.__ngRoot && this.modalRef.current.parentElement !== this.__ngRoot) this.__ngRoot.appendChild(this.modalRef.current);
     // The drawer button and the search icon beside it (v1.254.0): a press must not reach attachInput's capture on the wrap (§6.1).
     // The map's player and play (v1.359.0) are the same kind of control, so they take the same guard.
-    this._mountYou();
+    this._paintYou();
+    // THE BELT DRAWN COMES AT THE FIRST PRESS OR KEY TOO (v1.367.0), if the first hand has not brought it (`_ensureBeltArt`): a
+    // visit that holds the board or reads, or that left the roll before its hand, still sees its belt once it touches anything
+    for (const type of ["pointerdown", "keydown"]) this._on(window, type, () => this._ensureBeltArt(true), { capture: true, once: true });
     for (const logoEl of this.wrapRef.current.querySelectorAll(".ng-logo,.ng-search,[data-map-you] button")) {
       logoEl.addEventListener("pointerdown", (e) => e.stopPropagation());
       logoEl.addEventListener("wheel", (e) => e.stopPropagation(), { passive: false });
@@ -4258,7 +4261,7 @@ class Component extends DCLogic {
     if (open !== wasShown && this.renderChallengeCue) this.renderChallengeCue(); // cue removal hook (the cue itself is retired)
     // today's numbers, fresh on every open: the dot, the guest's link and the slab's line (only the line: the slab's plan status
     // is `_paintTrain`'s, from the list's render and `_refreshGameplanUI`, so reopening on a study surface asks the planner nothing)
-    if (open) { this._paintBadge(); this._paintGoal(); }
+    if (open) { this._paintBadge(); this._paintGoal(); this._ensureBeltArt(true); }   // the foot's belt is on screen now (v1.367.0)
     this._layoutPane();
     this.updateUiShift(0);
     this.forceUpdate();
@@ -9378,7 +9381,7 @@ class Component extends DCLogic {
     // marked while they print the identity, BEFORE it is written (NG_NO_CAPTURE); "Guest" and "Offline" stay readable to analytics
     name.classList.toggle(NG_NO_CAPTURE, !!this.user);
     name.textContent = offline ? "Offline" : this.user ? this.user.name : "Guest";
-    // BOTH AVATARS' LETTER (v1.359.0): the badge's and the map's player (`_mountYou`), each marked the same way
+    // BOTH AVATARS' LETTER (v1.359.0): the badge's and the map's player (`_paintYou`), each marked the same way
     for (const av of this.wrapRef.current?.querySelectorAll(".ng-you-av .ng-badge-av") || []) {
       av.classList.toggle(NG_NO_CAPTURE, !!this.user);
       av.textContent = offline ? "!" : this.user ? this.user.initial : "G";
@@ -9778,21 +9781,24 @@ class Component extends DCLogic {
   /**
    * THE SLAB'S LINE AND THREAD. Shut: "<n> of <goal> · reach today's goal" (#34). While Master the game is open (#44): "<n> of
    * <goal> today's goal · <d> days to <next>", the next step being the belt line's first ("1st stripe", or a belt, "blue"), and
-   * the days that step's points at this player's own pace (`_beltPace`, belt-avatar.src.js `ngBeltPace`); with no number (or
-   * no pace) there is no "· days" part. THE LINE NEVER CUTS: it steps its size down, half a pixel at a time, to 10.5 px at
-   * most (#44), measured only when its text or width changed. Written only when it changed (SIDE-R2 M10).
+   * the days that step's points at this player's own pace (belt-art.src.js `ngBeltPaceOf`, `ngBeltPace`); with no number (or
+   * no pace) there is no "· days" part. THE PACE IS DEFERRED (v1.367.0, U264 a): it comes with the belt's drawing
+   * (`_ensureBeltArt`), which the drawer's opening already asked for, so the days join the count when it lands and never
+   * stand in for anything before. THE LINE NEVER CUTS: it steps its size down, half a pixel at a time, to 10.5 px at most
+   * (#44), measured only when its text or width changed. Written only when it changed (SIDE-R2 M10).
    */
   _paintGoal(t) {
     const box = this._goalSlab(); if (!box) return;
     t = t || this.practiceToday();
     const on = this.practiceOpen(), line = box.querySelector("[data-goal-line]"), b = (x) => "<b>" + x + "</b>";
     let html = b(t.done) + " of " + b(t.goal) + (on ? " today's goal" : " \u00b7 reach today's goal"), step = null;
-    if (on) {
+    const A = on && this._beltArt;
+    if (A) {
       const r = this._beltReading, frame = this._giMode === "nogi" ? "nogi" : "gi";
-      step = ngBeltNextStep(ngRatingRow(this.beltWorn().level, r && r.frame === frame ? r : null), NG_BELT_IDS);
-      const d = step && ngBeltDays(step.to, this._beltPace(r));
+      step = A.ngBeltNextStep(ngRatingRow(this.beltWorn().level, r && r.frame === frame ? r : null), NG_BELT_IDS);
+      const d = step && A.ngBeltDays(step.to, A.ngBeltPaceOf(r, this._days, this.practiceGoal(), (x) => this._dayKey(x)));
       if (d) html += " \u00b7 " + b(d + (d === 1 ? " day" : " days")) + " to " + step.label;
-    }
+    } else if (on) this._ensureBeltArt(true);
     // the points behind the days, on the line itself (the button's own tooltip says what a press does)
     const tip = on && step ? step.to + " points to " + step.label : "";
     if (line && line.title !== tip) line.title = tip;
@@ -9812,36 +9818,19 @@ class Component extends DCLogic {
     line._ngFit = key;
   }
   /**
-   * THIS PLAYER'S PACE, in points a day (#42 / #44, "days, not points"; the lab ASSUMED 20 a day). From what is stored and
-   * synced: the reading's number and the items it priced (`rating()`), and the cards answered right per local day over the
-   * last NG_BELT_PACE_DAYS completed days (the progress blob's `days`, `_days`). A player with no completed day in the window
-   * is read at today's goal instead (the FALLBACK: goal x his own points per item). The rule and what it does not cover are
-   * in `ngBeltPace`. null without a final "ok" reading.
-   */
-  _beltPace(r) {
-    if (!r || r.status !== "ok" || !r.final || !Number.isFinite(r.points)) return null;
-    const now = new Date(), past = [];
-    for (let i = NG_BELT_PACE_DAYS; i >= 1; i--) past.push(this._dayKey(new Date(now.getFullYear(), now.getMonth(), now.getDate() - i)));
-    return ngBeltPace({ points: r.points, items: r.counts && r.counts.weighted, days: this._days || {}, past, goal: this.practiceGoal() });
-  }
-  /**
    * YOU (v1.359.0, the owner's lab "medal" #10, #11, #13, #37, #89): the two avatars, the badge's at the drawer's foot and the
-   * map's in its corner, are ONE drawing (`ngBeltAvatarHTML`, belt-avatar.src.js), filled at boot, and ONE painter
+   * map's in its corner, are ONE markup (the template's `[data-you-av]` hosts, each with its disc) and ONE painter
    * (`_paintYou`), so they can never wear two belts. What they wear is the belt row's own reading: `ngRatingRow` of the level
    * worn (`beltWorn()`) and the drawer's reading (`_beltReading`, the same frame only), so the colour, the stripes and, on a
    * black belt, the number on its red tag are Master the game's belt row's. Painted wherever the belt can move: the row's
    * paint (`_paintBeltRow`, every reading), `_syncBelt` (every grade, load, merge and ruleset flip) and `updateAccountUI`.
+   * THE BELT IS DRAWN A MOMENT LATER (v1.367.0, U264 a): the drawing is the deferred belt-art.js (`_ensureBeltArt`); once it is
+   * here, the first paint puts it in each host (`ngBeltArtHTML`, ids unique per host), under the attributes written below.
    */
-  _mountYou() {
-    let n = 0;
-    for (const host of this.wrapRef.current?.querySelectorAll("[data-you-av]") || []) {
-      if (!host.firstChild) host.innerHTML = ngBeltAvatarHTML("ngyou" + n + "-" + host.getAttribute("data-you-av"));
-      n++;
-    }
-    this._paintYou();
-  }
   _paintYou(v) {
     const root = this.wrapRef?.current; if (!root) return;   // nothing drawn yet: nothing to paint
+    const A = this._beltArt;
+    if (A) for (const host of root.querySelectorAll("[data-you-av]")) if (!host.querySelector(".ng-belt-art")) host.insertAdjacentHTML("beforeend", A.ngBeltArtHTML("ngyou-" + host.getAttribute("data-you-av")));
     if (!v) { const r = this._beltReading, frame = this._giMode === "nogi" ? "nogi" : "gi"; v = ngRatingRow(this.beltWorn().level, r && r.frame === frame ? r : null); }
     const w = ngBeltAvatarState(v, NG_BELT_IDS, NG_BELT_ROW_COLORS);
     for (const el of root.querySelectorAll(".ng-you-av[data-belt]")) {
@@ -9871,14 +9860,29 @@ class Component extends DCLogic {
     this.openPlanSession("due", undefined, "map");
   }
   /**
-   * THE CORNER'S SEAT, for whatever docks beside it (the reading index fits between the search icon and it): the box of
-   * `[data-map-you]`, which keeps its place whether it shows or not (hidden is `visibility`, never `display`). In viewport
-   * pixels; null before the app is drawn.
+   * THE BELT DRAWN AND THE SLAB'S PACE, AFTER THE FIRST HAND (v1.367.0, the owner's U264 a: the boot payload trimmed to fit
+   * under his 400,000 B line). belt-art.src.js is a deferred module (`app/belt-art.js`), never on the boot path (the first-hand
+   * gate bans it by name). It is imported, once:
+   *   - after the first playable hand (`_gameValuePlayable`, the value modules' own test), one frame and a task later, as
+   *     `_ensureGameValues` starts those: the hand paints first; `_ensureGameValues` calls this at every one of its triggers;
+   *   - at once on intent (`now`): the drawer opened (its foot wears the belt), Master the game open (the slab's days), the
+   *     first press or key anywhere (a visit that never deals a hand: a held board, an article, a roll left before its hand).
+   * Until it lands the avatars wear their disc and the slab its count; then `_paintYou` draws the belt from the attributes
+   * already written and `_paintGoal` adds the days, so it comes late, never wrong. A failed import is dropped, so the next
+   * trigger asks again (a named warning, never a silent fallback).
    */
-  mapYouSeat() {
-    const el = this.mapYouRef?.current; if (!el?.isConnected) return null;
-    const r = el.getBoundingClientRect();
-    return r.width ? { left: r.left, top: r.top, right: r.right, bottom: r.bottom, shown: !el.hasAttribute("data-crowd") && el.style.visibility !== "hidden" } : null;
+  _ensureBeltArt(now) {
+    if (this._beltArtLoad || this.__ngDestroyed || typeof window === "undefined" || typeof requestAnimationFrame !== "function") return;
+    if (!now) {
+      if (this._beltArtArmed || !this._gameValuePlayable()) return;
+      this._beltArtArmed = true;
+      requestAnimationFrame(() => setTimeout(() => this._ensureBeltArt(true), 0));
+      return;
+    }
+    this._beltArtLoad = import(this._appAsset("belt-art.js")).then((m) => {
+      if (this.__ngDestroyed) return;
+      this._beltArt = m; this._paintYou(); this._paintGoal();
+    }).catch((error) => { this._beltArtLoad = null; this._beltArtArmed = false; console.warn("[belt] the drawing could not load", error); });
   }
   /**
    * THE CORNER IS ITS OWN UNLESS SOMETHING ELSE TAKES IT (#11): every frame (`updateUiShift`), with the drawer shut, the seat is
@@ -9904,7 +9908,9 @@ class Component extends DCLogic {
     };
     let crowd = [this._reader?.articleEl, this._readerTocEl, ...this._landSurfaces(), this._replayEl].some(hits);
     if (!crowd && op && op.children.length && this._handShown()) for (const c of op.children) if (hits(c)) { crowd = true; break; }
-    if (el.hasAttribute("data-crowd") !== crowd) el.toggleAttribute("data-crowd", crowd);
+    // THE READING INDEX'S SEAM (`data-map-foot` on the box): it ends 12 px above the player while he holds the corner; told at
+    // once here, and its every-frame layout (`_layoutLandHorizontal`) sees the fade's hidden land 0.2 s later
+    if (el.hasAttribute("data-crowd") !== crowd) { el.toggleAttribute("data-crowd", crowd); this._reader?.layout(); }
   }
   /**
    * THE DRAWER'S DOT (owner U46 b's badge line, "Today: 12 of 20 cards · 2 rolls", left with the two-tier foot in v1.359.0:
@@ -17089,6 +17095,7 @@ class Component extends DCLogic {
     this._gameValueActivationFrame = null; this._gameValueActivationTask = null;
   }
   _ensureGameValues() {
+    this._ensureBeltArt();   // the belt drawn and the slab's pace, one frame and a task after a playable hand (v1.367.0)
     if (this.__ngDestroyed || this._choiceValueSource || this._gameValueRuntime || this._gameValueLoading || this._gameValueFailed
       || this._gameValueActivationFrame != null || this._gameValueActivationTask != null
       || typeof window === "undefined" || typeof Worker === "undefined" || typeof requestAnimationFrame !== "function") return;
