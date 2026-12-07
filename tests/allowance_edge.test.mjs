@@ -454,6 +454,7 @@ test("nothing that is not counted today gains a count: none of these reaches the
     ["switched off", { env: { METER_HOLD: "off" } }],
     ["HEAD", { method: "HEAD" }],
     ["not an article", { path: "/Principles/Alignment" }],
+    ["an address that does not decode", { path: "/Transitions/%E0%A4%A" }],
     ["no such page", { status: 404 }],
     ["not HTML", { type: "text/markdown; charset=utf-8" }],
     ["a prefetch", { headers: { "sec-purpose": "prefetch" } }],
