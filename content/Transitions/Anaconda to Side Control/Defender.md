@@ -56,7 +56,7 @@ description: "Master defensive strategies against the Anaconda to Side Control g
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest recognition cue that the attacker is setting up the gator roll?",
+      "name": "Anaconda defense: what's the earliest sign of the gator roll?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is the attacker walking their hips laterally to one side while maintaining chest pressure on your trapped shoulder. This hip adjustment is the first step of the gator roll setup because it creates the angle necessary for the forward roll trajectory. The moment you feel their hips shifting to one side, you should immediately strengthen your far-hand post and prepare to base out against the incoming roll. Addressing this setup early is far more effective than trying to counter the roll once the step-over has begun."
@@ -64,7 +64,7 @@ description: "Master defensive strategies against the Anaconda to Side Control g
     },
     {
       "@type": "Question",
-      "name": "What is the most effective single defensive action against the gator roll?",
+      "name": "Gator roll defense: what is the single best action?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Maintaining a strong far-hand post on the mat is the single most effective defensive action because it creates a structural brace that prevents the attacker from achieving the base-break necessary to complete the roll. The posted hand acts as a strut that props up your body and resists the rotational force. Without collapsing your post, the attacker cannot generate enough rolling momentum to carry you underneath them. Prioritize this post above all other defensive actions including grip fighting or hip escaping."
@@ -72,7 +72,7 @@ description: "Master defensive strategies against the Anaconda to Side Control g
     },
     {
       "@type": "Question",
-      "name": "The attacker has committed to the roll and it cannot be stopped — what is your best strategy?",
+      "name": "Anaconda defense, gator roll can't be stopped: what is your best play?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When the roll is fully committed and unstoppable, shift your strategy from prevention to counter-scrambling. Go with the rolling momentum rather than fighting it, and use the brief moment of positional chaos during the landing to fight for top position. Attack the attacker's grip during the rotation when centrifugal forces are naturally pulling it apart, and drive your hips and knees into them as you land to establish top half guard. The attacker is most vulnerable during the landing phase because they are focused on completing the roll rather than defending against a scramble."
@@ -80,7 +80,7 @@ description: "Master defensive strategies against the Anaconda to Side Control g
     },
     {
       "@type": "Question",
-      "name": "How should you time your defensive response relative to the attacker's step-over?",
+      "name": "Gator roll defense: when do you time your response to their step-over?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Your defensive response should be timed before the step-over, not during or after it. Once the attacker lifts their far leg to step over your back, the roll is nearly committed and becomes exponentially harder to stop. The optimal defensive window is during the hip-walking phase when the attacker is adjusting their angle. Strengthen your post and base during this phase to make the step-over unsuccessful. If you miss this window and the step-over begins, immediately transition to the counter-scramble strategy rather than trying to stop the committed roll."
@@ -88,7 +88,7 @@ description: "Master defensive strategies against the Anaconda to Side Control g
     },
     {
       "@type": "Question",
-      "name": "After successfully preventing the gator roll, what should be your immediate next action?",
+      "name": "Anaconda, you stop the gator roll: what do you do next?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "After blocking the roll, immediately shift focus to escaping the anaconda grip while the attacker is recovering from the failed attempt. Their failed roll often loosens the grip slightly and shifts their weight to a less optimal position. Use your free hand to attack their choking arm's wrist or elbow, pulling it away from your neck to create space. Simultaneously work your hips away from the attacker to reduce their chest pressure. The post-failed-roll moment is the best window for grip escape because the attacker must re-establish their setup, giving you several seconds of reduced pressure to work with."

@@ -80,7 +80,7 @@ description: "Execute the shoulder walk escape from back control in BJJ. Step-by
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the optimal size of each individual shoulder drive during the shoulder walk escape?",
+      "name": "Shoulder Walk from back: how big should each shoulder drive be?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Each individual shoulder drive should displace your body approximately one to two inches relative to the opponent's hook line. This small increment is critical because it falls below the opponent's reaction threshold, making it difficult for them to track and follow your movement with their hips. Larger drives telegraph the escape and allow the opponent to counter-adjust, while smaller drives lack sufficient cumulative effect. The escape typically requires fifteen to twenty of these micro-drives to achieve enough displacement for hook clearance."
@@ -88,7 +88,7 @@ description: "Execute the shoulder walk escape from back control in BJJ. Step-by
     },
     {
       "@type": "Question",
-      "name": "Why must neck defense continue throughout the shoulder walk escape rather than between reps?",
+      "name": "Shoulder Walk Escape: what danger keeps neck defense on all the way?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The shoulder walk requires sustained multi-repetition movement that exposes your neck to attack during the entire sequence. If you release neck defense to focus on the escape, the opponent has ample time to sink a rear naked choke or other neck attack during the fifteen to twenty shoulder drives needed. The technique is fundamentally a dual-task coordination exercise where your top hand maintains two-on-one choking arm control while your shoulders and bottom hand execute the escape movement independently."
@@ -96,7 +96,7 @@ description: "Execute the shoulder walk escape from back control in BJJ. Step-by
     },
     {
       "@type": "Question",
-      "name": "They scoot their hips down to follow your shoulder walk — how do you change your movement?",
+      "name": "Shoulder Walk Escape, they scoot down with you: how do you change?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Switch from straight downward shoulder drives to diagonal angle changes, alternating between walking toward the underhook side and the overhook side. This forces the opponent to track your movement in two planes simultaneously rather than simply following a linear path. The angular displacement disrupts their hip alignment and makes it mechanically harder to maintain hook depth because their hips cannot efficiently follow diagonal movement while maintaining bilateral hook control."
@@ -104,7 +104,7 @@ description: "Execute the shoulder walk escape from back control in BJJ. Step-by
     },
     {
       "@type": "Question",
-      "name": "What grip must your bottom hand maintain during the shoulder walk and why is it essential?",
+      "name": "Shoulder Walk Escape: what must your bottom hand do throughout?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Your bottom hand must actively control or strip the opponent's seatbelt underhook grip throughout the shoulder walk sequence. Without bottom hand control on the seatbelt, the opponent's underhook follows your body downward as you walk your shoulders, maintaining their upper body connection and ability to drag you back up. Pinning their wrist to your hip or systematically peeling their grip creates the necessary separation between your upper body and theirs, complementing the lower body separation created by the shoulder walk itself."
@@ -112,7 +112,7 @@ description: "Execute the shoulder walk escape from back control in BJJ. Step-by
     },
     {
       "@type": "Question",
-      "name": "How do you determine the precise moment to transition from shoulder walking to direct hook removal?",
+      "name": "Shoulder Walk Escape: what do you feel that says switch to hooks?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The transition point is identified through proprioceptive awareness of the opponent's hook depth. When you feel their heels positioned near the outside of your thighs rather than deep inside near the groin, their hooks have become shallow enough for direct removal. At this point, continued shoulder walking yields diminishing returns and risks giving the opponent time to counter-adjust. The hook clearing phase should be executed as a committed hip escape with simultaneous hand removal of the bottom hook first."
@@ -120,7 +120,7 @@ description: "Execute the shoulder walk escape from back control in BJJ. Step-by
     },
     {
       "@type": "Question",
-      "name": "What is the main mechanical difference between shoulder walk and hip escape from back control?",
+      "name": "Shoulder walk vs hip escape from back: what sets them apart?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The shoulder walk generates displacement through upper body shoulder blade drives against the mat, moving your torso downward while hooks remain relatively stationary. The hip escape generates displacement through hip movement creating lateral separation from the opponent. The shoulder walk is incremental and cumulative requiring many repetitions, while hip escapes are typically executed as single decisive movements. The shoulder walk is more effective when hooks are deep and hip escapes are difficult, while hip escapes are more effective once hooks have been made shallow through shoulder walking."

@@ -828,7 +828,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the optimal placement and angle for the shin connection in shin-to-shin guard?",
+        "question": "Shin-to-Shin: where and at what angle do you place your shin?",
         "answer": "Position your shin across the lower third of the opponent's tibia at approximately 45 degrees perpendicular to their leg. This placement creates maximum leverage for off-balancing while making it mechanically difficult for them to clear without exposing themselves to transitions. Too high (near knee) reduces leverage; too low (near ankle) allows easy clearing; too shallow an angle provides insufficient control over their base.",
         "answer_line": "Lower third of tibia, 45 degrees",
         "distractors": {
@@ -839,10 +839,11 @@
           "trap": [
             "Flat parallel contact along shin"
           ]
-        }
+        },
+        "id": "48516295"
       },
       {
-        "question": "They circle away and strip your ankle grip: how do you keep the shin-to-shin connection?",
+        "question": "Shin-to-Shin, they circle and strip your grip: what do you do?",
         "answer": "Follow their movement by adjusting your hip angle in the same direction, keeping your shin pressure constant while rotating to match their circle. Simultaneously reinforce your grip or establish a new control point on their leg before the original is stripped. If they continue circling aggressively, this often creates ideal timing for single leg X entry as their weight shifts over the trapped leg.",
         "answer_line": "Follow their circle, regrip fast",
         "distractors": {
@@ -853,10 +854,11 @@
           "trap": [
             "Release and reset your position"
           ]
-        }
+        },
+        "id": "8f6169fe"
       },
       {
-        "question": "What are the primary grips you should prioritize from shin-to-shin bottom and why?",
+        "question": "Shin-to-Shin bottom: which grips do you prioritize first?",
         "answer": "Prioritize sleeve grip on the same side as your shin connection to prevent them from posting and to assist with off-balancing, combined with either collar grip for posture control or pants/belt grip for distance management. These grips prevent the opponent from achieving dominant passing grips while allowing you to manage distance and set up sweeps. Without upper body control, the shin connection alone is insufficient to prevent being passed.",
         "answer_line": "Same-side sleeve plus collar grip",
         "distractors": {
@@ -867,10 +869,11 @@
           "trap": [
             "No grips, rely on shin alone"
           ]
-        }
+        },
+        "id": "ff991bba"
       },
       {
-        "question": "From shin-to-shin, they drop their weight and drive forward: what transition do you take?",
+        "question": "Shin-to-Shin, they drop their weight and drive forward: what next?",
         "answer": "Their forward pressure actually creates the ideal setup for butterfly sweep or elevation to X-guard. Use their forward momentum against them by transitioning your shin-to-shin hook to a butterfly hook, then execute the butterfly sweep using their committed weight. Alternatively, if you can get underneath them, use the forward pressure to facilitate X-guard entry by getting your second hook in and elevating.",
         "answer_line": "Butterfly sweep off their momentum",
         "distractors": {
@@ -881,10 +884,11 @@
           "trap": [
             "Push back against their pressure"
           ]
-        }
+        },
+        "id": "8a59b124"
       },
       {
-        "question": "How do you recognize when shin-to-shin has been neutralized and it's time to transition?",
+        "question": "Shin-to-Shin: what sign says it's neutralized, so you switch guards?",
         "answer": "Key indicators include: your shin pressure no longer affecting their base, opponent has established dominant upper body grips that control your posture, you cannot generate off-balancing force despite hip adjustment, opponent's weight is no longer threatened by your connection, or they've successfully changed the angle to make your shin contact ineffective. When these occur, immediately flow to single leg X, De La Riva, or butterfly rather than fighting a losing battle.",
         "answer_line": "No more leverage — flow to SLX/DLR",
         "distractors": {
@@ -895,10 +899,11 @@
           "trap": [
             "Keep fighting the same connection"
           ]
-        }
+        },
+        "id": "da42df1b"
       },
       {
-        "question": "What role does hip mobility play in maintaining effective shin-to-shin guard?",
+        "question": "Shin-to-Shin bottom: what does hip mobility do for your guard?",
         "answer": "Hip mobility is essential for creating dynamic pressure adjustments, maintaining the shin connection angle as opponents move, generating off-balancing force without relying solely on arm strength, enabling smooth transitions to related guards, and recovering position when partially cleared. Mobile hips allow you to constantly threaten while making your guard an active puzzle rather than a static barrier that can be systematically dismantled.",
         "answer_line": "Adjusts angle and off-balances them",
         "distractors": {
@@ -909,10 +914,11 @@
           "trap": [
             "Plant hips still for max stability"
           ]
-        }
+        },
+        "id": "2126d20e"
       },
       {
-        "question": "They clear your shin and start a knee slice: what is your highest-percentage recovery?",
+        "question": "Shin-to-Shin, they start a knee slice: what is your best recovery?",
         "answer": "As the shin is cleared during a knee slice, your best option is typically to pummel your inside leg to establish knee shield in their path while simultaneously establishing frames and recovering guard angle. If the knee slice is already past the initial stage, transition to half guard retention or consider using their forward momentum to enter deep half guard. The key is immediate recognition—the sooner you respond, the more options remain available.",
         "answer_line": "Pummel to knee shield, frame up",
         "distractors": {
@@ -923,10 +929,11 @@
           "trap": [
             "Flatten out and turtle away"
           ]
-        }
+        },
+        "id": "0376c610"
       },
       {
-        "question": "How do you manage your free leg in shin-to-shin guard so it can't be used against you?",
+        "question": "Shin-to-Shin: how do you use your free leg so they can't grip it?",
         "answer": "Keep your free leg active and positioned to serve multiple functions: use it to frame against their hip or shoulder to control distance, post it on the mat for base adjustments and hip mobility, use it to threaten secondary entries like De La Riva or butterfly, and most importantly, keep it moving so they cannot grip it and use it as a handle to break your structure. A static free leg is easily controlled and becomes a liability.",
         "answer_line": "Keep it active, frame and threaten",
         "distractors": {
@@ -937,7 +944,8 @@
           "trap": [
             "Leave it flat and motionless"
           ]
-        }
+        },
+        "id": "a3cb34df"
       }
     ],
     "clips": [
@@ -953,7 +961,7 @@
   },
   "flashcards_position": [
     {
-      "question": "What configuration defines Shin-to-Shin Guard and distinguishes it from other seated open guards?",
+      "question": "Shin-to-Shin Guard: what setup sets it apart from other seated guards?",
       "answer": "Shin-to-Shin Guard is defined by the bottom player pressing one shin across the opponent's same-side shin, forming a perpendicular crossing point roughly at the lower third of the tibia. This single lower-body connection is the position's signature, distinguishing it from De La Riva (which wraps the outside of the leg) or butterfly (which hooks under the thighs). The crossing shins create a lever rather than a hook, so the connection controls the opponent's base through angular pressure instead of elevation. Both players orient around this contact point, making it the fulcrum that governs distance, balance, and every available transition.",
       "answer_line": "Crossed shins, same-side lever",
       "distractors": {
@@ -964,10 +972,11 @@
         "trap": [
           "Flat parallel shin, no angle"
         ]
-      }
+      },
+      "id": "ed4c44fd"
     },
     {
-      "question": "Why does the shin's perpendicular angle matter more than the force applied through it?",
+      "question": "Shin-to-Shin Guard: why does the shin's angle matter more than force?",
       "answer": "The perpendicular crossing turns the shin into a lever, so the bottom player can compromise the opponent's base with minimal energy rather than a strength contest. A shallow or parallel angle lets the top player simply slide their leg free or step over with little resistance, collapsing the connection entirely. At roughly 45 degrees across the lower tibia, the shin sits where the opponent has the least mechanical advantage to clear it, forcing them to either fight the angle or expose themselves to a transition. This is why both players constantly contest the angle itself, not just push harder into the contact.",
       "answer_line": "Lever at 45° beats raw strength",
       "distractors": {
@@ -978,7 +987,8 @@
         "trap": [
           "Push shin flat and parallel"
         ]
-      }
+      },
+      "id": "b9dc1b3d"
     },
     {
       "question": "What is the fundamental dilemma the shin connection imposes on the standing player?",

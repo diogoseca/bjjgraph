@@ -50,7 +50,7 @@ description: "How to defend against Arm Crush in BJJ. Recognition, escape paths,
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest recognition cue that an Arm Crush is being set up from side control?",
+      "name": "Arm Crush, side control: what is the earliest cue you feel?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is feeling the attacker's far arm sliding underneath your near elbow while they maintain heavy chest pressure. This wedging motion is distinct from normal side control grips because the attacker is threading their forearm between your upper arm and your ribcage rather than controlling your wrist or shoulder. As soon as you feel this wedge, you must react by extracting your elbow before the figure-four grip locks."
@@ -58,7 +58,7 @@ description: "How to defend against Arm Crush in BJJ. Recognition, escape paths,
     },
     {
       "@type": "Question",
-      "name": "Why tap immediately once the Arm Crush is locked and pressure is building?",
+      "name": "Arm Crush locked, pressure building: why tap right away?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The Arm Crush combines two injury mechanisms simultaneously - crushing compression and rotational torque on the shoulder. Unlike single-vector submissions where you might have seconds to work an escape, the dual-force application of the Arm Crush can cause rotator cuff tears, labrum damage, or shoulder dislocation within 1-2 seconds of maximum pressure. The shoulder joint has very limited structural tolerance for combined compression and rotation, and the damage threshold arrives much faster than with standard Americanas or Kimuras. Protecting your long-term shoulder health takes absolute priority over any competitive outcome."
@@ -66,7 +66,7 @@ description: "How to defend against Arm Crush in BJJ. Recognition, escape paths,
     },
     {
       "@type": "Question",
-      "name": "Why should you turn toward the attacker rather than away when defending the Arm Crush?",
+      "name": "Arm Crush defense: why turn toward them rather than away?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Turning toward the attacker closes the angle between your shoulder and their chest, which directly reduces the crushing pressure vector. The Arm Crush relies on your shoulder being compressed between the attacker's chest weight and your own ribcage at approximately a 45-degree angle. By turning into them, you flatten this angle and reduce the mechanical advantage of the submission. Turning away actually increases the rotational torque component because it stretches your shoulder further from its neutral position while the grip holds it in place."
@@ -74,7 +74,7 @@ description: "How to defend against Arm Crush in BJJ. Recognition, escape paths,
     },
     {
       "@type": "Question",
-      "name": "What defensive frames should you establish to prevent the Arm Crush setup?",
+      "name": "Arm Crush, defending: what defensive frames do you set up?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The primary defensive frame is your near forearm positioned vertically against the attacker's chest or hip, creating a structural brace that maintains space between your elbow and your ribcage. This prevents the attacker from wedging their arm underneath. Your far hand should control the attacker's far shoulder or bicep to limit their ability to adjust their angle. Keep your elbows active and mobile rather than pinned tight to your ribs - the Arm Crush specifically targets opponents who lock their elbows defensively against their body."
@@ -82,7 +82,7 @@ description: "How to defend against Arm Crush in BJJ. Recognition, escape paths,
     },
     {
       "@type": "Question",
-      "name": "Your partner spikes an Arm Crush and your shoulder hurts sharply — what should happen next?",
+      "name": "Arm Crush, sharp shoulder pain in training: what should happen next?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Both partners should stop immediately. The injured person should remain still and avoid moving the shoulder through its range of motion until the initial pain subsides. Do not attempt to test the shoulder by rotating it forcefully. Apply ice if available. If pain persists, there is any clicking or grinding sensation, or range of motion is limited, seek medical evaluation before returning to training. The training partner should be reminded that the Arm Crush must always be applied with slow, progressive pressure in training regardless of circumstance. Report the incident to your instructor."

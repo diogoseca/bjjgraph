@@ -72,7 +72,7 @@ description: "Recognize Backstep from Leg Weave and interrupt its required conne
     },
     {
       "@type": "Question",
-      "name": "Against Backstep from Leg Weave, does interrupting one grip guarantee a new position?",
+      "name": "Backstep from Leg Weave: one grip broken, what do you check?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed."

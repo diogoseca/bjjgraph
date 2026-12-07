@@ -258,7 +258,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the optimal timing window for initiating the Combat Base to Headquarters transition?",
+        "question": "Combat Base to Headquarters: when is the best time to start the entry?",
         "answer": "The optimal timing window occurs immediately after breaking the opponent's controlling grips, during their grip reset phase when their legs momentarily stop active guard retention. Secondary windows include when the opponent commits to a single-leg frame (foot on hip) that you can redirect, or when they briefly flatten their hips to rest. The key is recognizing moments of defensive passivity rather than forcing through active resistance.",
         "answer_line": "Opponent's grip-reset phase",
         "distractors": {
@@ -269,10 +269,11 @@
           "trap": [
             "Force through active guard retention"
           ]
-        }
+        },
+        "id": "e2df6055"
       },
       {
-        "question": "What grip and base conditions must be established before committing to the knee drive?",
+        "question": "Headquarters: what must you have before committing to the knee drive?",
         "answer": "You need a reliable controlling grip on the target leg at knee level or below—pants grip at the knee is ideal in gi. The opponent's guard must be open without closed guard or deep hook entanglements on your posted leg. Your combat base must be stable with upright posture, and any active frames or hooks in the path of your advancing knee must be cleared. Advancing without these conditions dramatically increases the chance of being swept or having the entry blocked.",
         "answer_line": "Leg grip, open guard, hooks cleared",
         "distractors": {
@@ -283,10 +284,11 @@
           "trap": [
             "Drive knee before clearing hooks"
           ]
-        }
+        },
+        "id": "779a87dd"
       },
       {
-        "question": "What role does hip engagement play versus upper body lean in the knee drive phase?",
+        "question": "Headquarters knee drive: what drives the knee forward?",
         "answer": "Hip engagement is the primary driver of the knee advancement—the hips shift forward and slightly downward to propel the knee into the pinning position while the spine remains vertical. Upper body lean is the most common error and creates vulnerability to triangles, armbars, and forward sweeps by shifting the center of gravity over the opponent's guard. The distinction is critical: proper hip-driven advancement maintains base integrity, while upper-body-driven advancement compromises it entirely.",
         "answer_line": "Hips drive, spine stays vertical",
         "distractors": {
@@ -297,7 +299,8 @@
           "trap": [
             "Lean over guard to smash pass"
           ]
-        }
+        },
+        "id": "f85be9bf"
       },
       {
         "question": "Combat Base to Headquarters: why does it most often fail?",
@@ -315,7 +318,7 @@
         "id": "9e993672"
       },
       {
-        "question": "Passing to headquarters, they insert a butterfly hook under your thigh: how do you adjust?",
+        "question": "Headquarters pass, butterfly hook under your thigh: what do you do?",
         "answer": "Stop the forward advance immediately and address the hook before it generates elevation. Post your free hand on the mat for emergency base stability. Drive the hooked leg's knee downward toward the mat to strip the butterfly hook using your hip weight rather than muscular force. Once the hook is stripped, quickly re-establish your controlling grip on the opponent's leg and resume the knee drive before they can reinsert the hook. If the hook is too deep, reset to full combat base and clear it from a stable position.",
         "answer_line": "Stop, strip hook with hip weight",
         "distractors": {
@@ -326,10 +329,11 @@
           "trap": [
             "Keep driving knee to finish pass"
           ]
-        }
+        },
+        "id": "bc664f45"
       },
       {
-        "question": "Why must the posting leg be established wide and perpendicular immediately after the leg pin?",
+        "question": "Headquarters: why post your leg wide and across right after the pin?",
         "answer": "The wide perpendicular post creates a triangulated base structure that provides multi-directional stability during the most vulnerable phase of the transition—the settling period when you are adjusting grips and establishing upper body control. Without this immediate post, the narrow base makes you susceptible to lateral sweeps and forward-backward off-balancing during a moment when your weight distribution is actively shifting. The perpendicular angle specifically defends against the most common sweep directions from bottom guard.",
         "answer_line": "Triangulated base resists sweeps",
         "distractors": {
@@ -340,10 +344,11 @@
           "trap": [
             "Narrow base for a faster transition"
           ]
-        }
+        },
+        "id": "b20936ed"
       },
       {
-        "question": "A strong knee shield blocks your headquarters entry: what are your follow-up options?",
+        "question": "Headquarters entry, knee shield blocks you: what are your follow-ups?",
         "answer": "Three primary options exist: first, collapse the knee shield by angling your hips to compress their knee toward the mat while maintaining your pants grip, converting directly into a smash pass trajectory. Second, abandon the headquarters entry and use the opponent's knee shield commitment against them by switching to a toreando pass that redirects around the shield. Third, maintain your combat base grip and wait for the opponent to withdraw the shield, then immediately re-attempt the drive during the withdrawal window. The choice depends on the opponent's grip strength and whether they have secondary frames established.",
         "answer_line": "Collapse shield or switch pass",
         "distractors": {
@@ -354,10 +359,11 @@
           "trap": [
             "Release grip and disengage"
           ]
-        }
+        },
+        "id": "043e2a96"
       },
       {
-        "question": "How does the direction of pinning force change between gi and no-gi when establishing the leg trap?",
+        "question": "Headquarters leg trap: how does pin direction differ in gi and no-gi?",
         "answer": "In gi, the pants grip at the knee allows you to pull the leg laterally and downward simultaneously, directing force at roughly 45 degrees across the opponent's body while your knee drives vertically down. In no-gi, without the pants grip anchor, the pinning force must be more directly downward through hip weight and knee squeeze, as there is less ability to redirect the leg laterally. No-gi entries often require faster execution because the opponent's leg is more slippery and harder to maintain control of during the transition phase.",
         "answer_line": "Gi: 45° pull; no-gi: straight down",
         "distractors": {
@@ -368,10 +374,11 @@
           "trap": [
             "Slow down the entry in no-gi"
           ]
-        }
+        },
+        "id": "ee2bf2da"
       },
       {
-        "question": "Entering headquarters, what's the order for adding upper body control, and why that order?",
+        "question": "Headquarters: in what order do you add upper body control?",
         "answer": "The correct sequence is: leg pin confirmed, wide base posted, then upper body control established as the final phase. This order matters because attempting upper body control before the leg pin is secure allows the opponent to use their leg freedom to recover guard or insert hooks. Attempting upper body control before posting the base wide leaves you vulnerable to sweeps during the grip transition. By the time you reach for the collar, cross-face, or underhook, your lower body structure should be completely stable and self-sustaining.",
         "answer_line": "Leg pin, wide base, then upper body",
         "distractors": {
@@ -382,7 +389,8 @@
           "trap": [
             "Reach for the collar before the pin"
           ]
-        }
+        },
+        "id": "01cad0d9"
       }
     ],
     "safety_considerations": "This transition involves controlled pressure on the opponent's knee and leg during the pinning phase. Apply leg pinning pressure gradually through hip weight rather than explosive knee drops that could damage the opponent's knee joint or meniscus. During drilling, maintain awareness of your partner's knee alignment—if their leg is bent at an awkward angle during the pin, adjust your position before applying full weight. Release immediately if your partner signals discomfort in their knee or hip. The weight transfer phase requires controlled movement to prevent accidental headbutts or elbow strikes during advancement.",
@@ -476,7 +484,7 @@
     ],
     "flashcards": [
       {
-        "question": "What's the earliest cue that the top player is moving from combat base to headquarters?",
+        "question": "Combat Base: what's the earliest cue they're going to headquarters?",
         "answer": "The earliest cue is the passer establishing a pants grip at your knee level with the hand on their posted-knee side, combined with their opposite hand moving to strip your frames or grips. This grip change precedes the physical knee drive by one to two seconds, providing a critical reaction window. Secondary cues include the posted knee shifting inward and forward from its neutral position and a noticeable weight shift onto the posted knee.",
         "answer_line": "Pants grip at your knee level",
         "distractors": {
@@ -487,10 +495,11 @@
           "trap": [
             "Wait until the knee touches mat"
           ]
-        }
+        },
+        "id": "94d1c0e2"
       },
       {
-        "question": "They drive their knee down to pin your leg for headquarters: your top defensive priority?",
+        "question": "Headquarters entry, they pin your leg with a knee: what comes first?",
         "answer": "Your highest priority is inserting a knee shield across the passer's torso before their knee passes your thigh line. The knee shield provides a structural barrier that the passer cannot simply power through, buying time for grip establishment and additional defensive layers. If the knee shield window has already passed, the secondary priority is inserting a butterfly hook under their thigh to create elevation and sweep opportunities during their compromised weight transfer phase.",
         "answer_line": "Insert knee shield immediately",
         "distractors": {
@@ -501,10 +510,11 @@
           "trap": [
             "Sit up to scramble away"
           ]
-        }
+        },
+        "id": "541d28b5"
       },
       {
-        "question": "How does your defense change if the passer pins your near leg versus your far leg?",
+        "question": "Combat Base: which defense fits a near-leg pin versus a far-leg pin?",
         "answer": "When the passer controls your near leg (the leg closest to their posted knee), the knee shield is your primary defense since the short distance allows quick frame insertion. When they control your far leg, De La Riva hooks and foot-on-hip frames become more effective because the crossing angle required for the far leg pin creates more time and space for defensive structure establishment. The far leg pin is also inherently weaker for the passer since their body mechanics are less aligned, making your defensive reactions more likely to succeed.",
         "answer_line": "Near leg: knee shield; far: DLR",
         "distractors": {
@@ -515,10 +525,11 @@
           "trap": [
             "Ignore the far leg, it's weaker"
           ]
-        }
+        },
+        "id": "864e2029"
       },
       {
-        "question": "Why is escaping established headquarters much harder than preventing the entry?",
+        "question": "Headquarters, defending: why is escaping harder than stopping entry?",
         "answer": "Once headquarters is established, the passer has a stable triangulated base, sustained downward pressure on your pinned leg through hip weight and skeletal alignment, and upper body control that limits your framing ability. Escaping requires overcoming all three control layers simultaneously, which demands far more energy than establishing a single preventive frame before the entry. The passer also has multiple passing options that punish escape attempts, creating a dilemma where defensive movement opens passing lanes.",
         "answer_line": "Three control layers combine",
         "distractors": {
@@ -529,10 +540,11 @@
           "trap": [
             "Try to power out with your legs"
           ]
-        }
+        },
+        "id": "2ecdd8cc"
       },
       {
-        "question": "What counters open up during the passer's combat base to headquarters transition?",
+        "question": "Combat Base, they step to headquarters: what counter do you hit?",
         "answer": "The passer's weight transfer phase creates a narrow window where their base is compromised—weight is shifting forward, the posting leg has not yet been repositioned, and their grips are transitioning between positions. During this window, butterfly hook elevations have the highest success rate for sweeps. Additionally, the passer's forward commitment can be exploited for arm drag entries to back takes or kimura grip attacks on the arm controlling your leg, especially when their opposite hand releases upper body control to clear your frames.",
         "answer_line": "Butterfly sweep during weight shift",
         "distractors": {
@@ -543,7 +555,8 @@
           "trap": [
             "Wait until headquarters is locked"
           ]
-        }
+        },
+        "id": "963cfe86"
       }
     ],
     "training_progressions": [

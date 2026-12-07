@@ -68,7 +68,7 @@ description: "How to execute Crab Ride to Back in BJJ. Attacking perspective wit
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the proper sequence for establishing control during the Crab Ride to Back transition?",
+      "name": "Crab Ride top: what do you secure first on the way to the back?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The proper sequence is: establish Crab Ride position with first hook and near arm control, begin seat belt grip by securing the top arm over the far shoulder, release near arm control and immediately insert bottom arm under near armpit to complete seat belt, insert second hook while maintaining seat belt control, execute the transition to back mount through rolling or sliding, and finally consolidate the back control position. This sequence ensures continuous control throughout the transition without creating escape opportunities."
@@ -76,7 +76,7 @@ description: "How to execute Crab Ride to Back in BJJ. Attacking perspective wit
     },
     {
       "@type": "Question",
-      "name": "Why is controlling the opponent's near arm crucial in the early stages of this transition?",
+      "name": "Crab Ride top: what does controlling their near arm stop them doing?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Controlling the near arm prevents the opponent from posting and creating a strong defensive frame, which would block seat belt completion and potentially allow escape to guard or standing position. The near arm control maintains the opponent's compromised posture and limited base while you establish the seat belt grip. Once the seat belt is partially established, you can release the near arm to complete the bottom portion of the grip without giving the opponent time to establish defensive frames."
@@ -84,7 +84,7 @@ description: "How to execute Crab Ride to Back in BJJ. Attacking perspective wit
     },
     {
       "@type": "Question",
-      "name": "Crab ride top: your opponent sits to their hip and turns into you. How do you adjust?",
+      "name": "Crab Ride top, they sit to a hip and turn in: how do you adjust?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "If the opponent turns into you, maintain strong near arm control and use your hook to prevent the hip movement initially. If they successfully begin the turn, follow their motion and transition to alternative positions like crucifix or truck rather than forcing the back take and potentially losing position entirely. Their turning motion often exposes the far arm for crucifix entry or creates leg entanglement opportunities for truck position. This demonstrates the principle of following opponent movement rather than rigid technique application."
@@ -92,7 +92,7 @@ description: "How to execute Crab Ride to Back in BJJ. Attacking perspective wit
     },
     {
       "@type": "Question",
-      "name": "How does proper hook depth affect the success rate of the Crab Ride to Back transition?",
+      "name": "Crab Ride to Back: where do your hooks need to sit?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Deep hooks positioned at the hip crease with feet controlling the hip flexors are essential for maintaining control throughout the transition, especially during the roll or slide to back mount. Shallow hooks can be cleared by the opponent during the transition, resulting in loss of position or reversal. Deep hooks survive the dynamic movement and provide the stability necessary for consolidating back control. The depth must be established before committing to the final transition phase."
@@ -100,7 +100,7 @@ description: "How to execute Crab Ride to Back in BJJ. Attacking perspective wit
     },
     {
       "@type": "Question",
-      "name": "Crab ride to back: when do you use the roll-to-back versus the slide-to-back?",
+      "name": "Crab Ride top: when do you use the roll versus the slide to the back?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The roll-to-back variation is used when the opponent is flattened in turtle with minimal space underneath. You execute a controlled roll to your side while pulling them with you, ending with them in front and you on their back. The slide-to-back variation is used when there is space underneath the opponent. You slide your hips through while pulling them back into you, transitioning to back mount without a full roll. Both require maintained seat belt control and deep hooks, but the choice depends on the opponent's posture and available space."
@@ -108,7 +108,7 @@ description: "How to execute Crab Ride to Back in BJJ. Attacking perspective wit
     },
     {
       "@type": "Question",
-      "name": "Crab ride to back: your opponent traps your bottom hook with their leg. What do you do?",
+      "name": "Crab Ride top, they trap your bottom hook: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Accept the single hook position temporarily rather than fighting to free it immediately, as that struggle creates space for escape. Maintain tight seat belt control as your priority and use your free leg to post and adjust your angle. The trapped hook actually serves as an anchor point, and you can use it as a pivot to work for better positioning. If the entanglement deepens, consider transitioning to truck control where the leg configuration becomes advantageous for twister or calf slicer attacks while preserving the path to back control."

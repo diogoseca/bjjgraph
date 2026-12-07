@@ -490,7 +490,7 @@
     ],
     "flashcards": [
       {
-        "question": "Hindulotine defense: which approach of the opponent's arm signals the leg-in guillotine?",
+        "question": "Hindulotine defense: which arm movement signals the leg-in guillotine?",
         "answer": "Elbow over their raised foot toward your shoulder. An elbow passing over the raised foot toward your shoulder signals the leg-in guillotine setup.",
         "answer_line": "Elbow over foot toward your shoulder",
         "distractors": {
@@ -501,10 +501,11 @@
           "trap": [
             "Forearms outside head, below ribs"
           ]
-        }
+        },
+        "id": "ecf6d48f"
       },
       {
-        "question": "Hindulotine defense: which action completes the choke's upper-body connection?",
+        "question": "Hindulotine defense: what completes the choke's upper-body connection?",
         "answer": "The two hands joining around the neck enclosure. Use an early inside frame before both hands close around the neck enclosure.",
         "answer_line": "Hands joining around the neck",
         "distractors": {
@@ -515,10 +516,11 @@
           "trap": [
             "Both hands staying on your near arm"
           ]
-        }
+        },
+        "id": "e1167d3c"
       },
       {
-        "question": "Hindulotine defense: why should you avoid a sharp head turn against the secured grip?",
+        "question": "Hindulotine: what fixes your neck if you turn your head sharply?",
         "answer": "The fixed leg and forearm restrain the neck during a turn. Avoid turning the head sharply against the fixed leg and forearm.",
         "answer_line": "Leg and forearm fix the turning neck",
         "distractors": {
@@ -529,10 +531,11 @@
           "trap": [
             "Raised knee prevents neck pressure"
           ]
-        }
+        },
+        "id": "18ccf7f5"
       },
       {
-        "question": "Hindulotine defense: does clearing the lower leg alone establish that the choke has opened?",
+        "question": "Hindulotine defense: does clearing the lower leg open the choke?",
         "answer": "No; the upper enclosure can remain closed. The hands and raised leg may retain the head even after a lower-body pass. Continue to recognize that enclosure and tap if it is secured.",
         "answer_line": "No; the upper loop can stay closed",
         "distractors": {
@@ -543,10 +546,11 @@
           "trap": [
             "Yes; side position stops neck load"
           ]
-        }
+        },
+        "id": "2ad37f00"
       },
       {
-        "question": "Hindulotine defense: what must the partner do after your tap before you move away?",
+        "question": "Hindulotine, after your tap: what must they open before you move away?",
         "answer": "Open both hands and lower the raised leg. The whole enclosure must open before the bodies turn or separate. A positional pass is not itself evidence that the neck has been released.",
         "answer_line": "Open both hands; lower the high leg",
         "distractors": {
@@ -557,7 +561,8 @@
           "trap": [
             "Release low hook, retain head grip"
           ]
-        }
+        },
+        "id": "066f1881"
       }
     ],
     "training_progressions": [

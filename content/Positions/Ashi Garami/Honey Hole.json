@@ -111,7 +111,7 @@
     ],
     "flashcards": [
       {
-        "question": "What hip adjustment should you make when your opponent begins rotating their body toward you?",
+        "question": "Honey Hole top, they rotate toward you: what do your hips do?",
         "answer": "Follow their rotation by driving your hips forward and down, maintaining perpendicular alignment while increasing pressure through your outside leg across their hip. Your hips must move with them to prevent them from creating the angle needed to extract their leg. Simultaneously tighten your inside leg triangle to prevent any slack that rotation could exploit.",
         "answer_line": "Drive hips forward and down",
         "distractors": {
@@ -122,10 +122,11 @@
           "trap": [
             "Release outside leg for heel"
           ]
-        }
+        },
+        "id": "8bf7efa8"
       },
       {
-        "question": "What are the three essential control points for maintaining Honey Hole position?",
+        "question": "Honey Hole top: what are the three essential control points?",
         "answer": "The three essential control points are: (1) Inside leg triangle around opponent's thigh controlling hip rotation, (2) Outside leg crossing their hip with shin pressure pinning them down, and (3) Upper body control through grips on their far leg, belt/shorts, or arm to prevent them from sitting up and creating frames. All three must work together for dominant control.",
         "answer_line": "Leg triangle, hip pin, upper grip",
         "distractors": {
@@ -136,10 +137,11 @@
           "trap": [
             "Underhook and cross collar grip"
           ]
-        }
+        },
+        "id": "4bb56855"
       },
       {
-        "question": "How do you shut down the primary hip rotation escape from Honey Hole top?",
+        "question": "Honey Hole top: how do you shut down their main hip rotation escape?",
         "answer": "Anticipate the rotation by maintaining constant downward hip pressure through your outside leg, which acts as a wedge against their hip. When you feel them load up to rotate, drive your hips forward and slightly toward their centerline, collapsing any space they need to turn. Keep your inside leg triangle tight and your body perpendicular - rotation becomes impossible when your weight pins their hip flat.",
         "answer_line": "Outside leg pins hip down",
         "distractors": {
@@ -150,10 +152,11 @@
           "trap": [
             "Release outside leg to chase heel"
           ]
-        }
+        },
+        "id": "2c8009c3"
       },
       {
-        "question": "What grip priorities should you establish before attempting heel hook from Honey Hole?",
+        "question": "Honey Hole top: what is your grip order before the heel hook?",
         "answer": "First priority is controlling opponent's far leg or hip to prevent rotation and boot scooting. Second is securing their upper body to stop them from sitting up. Only then grip the heel - cup the heel with fingers on top, thumb underneath, with your other hand controlling their ankle or wrist. Gripping heel before securing control telegraphs the attack and gives them time to defend.",
         "answer_line": "Control leg, body, then heel",
         "distractors": {
@@ -164,10 +167,11 @@
           "trap": [
             "Grab heel immediately to finish"
           ]
-        }
+        },
+        "id": "b0370bbf"
       },
       {
-        "question": "In Honey Hole, how do you apply pressure to drain their energy while keeping position?",
+        "question": "Honey Hole top: how do you apply pressure to drain their energy?",
         "answer": "Apply pressure through your outside leg driving across their hip while keeping your hips tight against their trapped leg. Your body weight should flow through your hips and legs, not through pushing with arms. Maintain steady, crushing pressure rather than explosive bursts - this forces them to work constantly against your weight while you conserve energy. The triangle configuration does the work; you just maintain tension.",
         "answer_line": "Steady hip pressure, not arms",
         "distractors": {
@@ -178,10 +182,11 @@
           "trap": [
             "Constant heel cranking pressure"
           ]
-        }
+        },
+        "id": "7596202f"
       },
       {
-        "question": "In Honey Hole top, they bridge and try to invert toward your legs - what do you adjust?",
+        "question": "Honey Hole top, they bridge and invert: what do you adjust?",
         "answer": "Immediately drive your outside leg deeper across their hip while posting your far hand on the mat for base. Shift your hips slightly away from their inversion direction to prevent them from rolling underneath you. If they commit heavily to the inversion, consider transitioning to their back as they turn, or tighten your triangle and follow their movement while maintaining heel access. Never let them complete the inversion without immediate positional adjustment.",
         "answer_line": "Drive outside leg deeper, post",
         "distractors": {
@@ -192,10 +197,11 @@
           "trap": [
             "Let go of triangle, chase back"
           ]
-        }
+        },
+        "id": "360a1e0a"
       },
       {
-        "question": "How do you manage your energy when opponent is actively defending for extended periods?",
+        "question": "Honey Hole top: how do you manage energy when they defend for long?",
         "answer": "Let the position do the work - your triangle and hip pressure require minimal effort to maintain once properly established. Focus on steady, consistent pressure rather than explosive adjustments that drain your cardio. When they rest, you rest. When they move, make small efficient adjustments rather than large corrections. Attack submissions only when openings appear naturally from their defensive errors, not through forced attempts that waste energy.",
         "answer_line": "Rest when they rest, stay steady",
         "distractors": {
@@ -206,10 +212,11 @@
           "trap": [
             "Grind nonstop to exhaust them"
           ]
-        }
+        },
+        "id": "94550e26"
       },
       {
-        "question": "They partly extract their leg but you keep the Honey Hole triangle - how do you recover?",
+        "question": "Honey Hole top, they partly extract their leg: how do you recover?",
         "answer": "Immediately drive your hips forward to close the space they created, using your outside leg to push their hip back down. Re-tighten your inside leg triangle by pulling your ankle deeper behind their leg. Use your far hand to grip their pants/shorts at the knee and pull their leg back into the entanglement. Re-establish perpendicular alignment and hip pressure before they can create more space. Speed is critical - partial escapes must be recovered immediately.",
         "answer_line": "Drive hips in, retighten fast",
         "distractors": {
@@ -220,7 +227,8 @@
           "trap": [
             "Chase heel grip instead of hips"
           ]
-        }
+        },
+        "id": "aed44b0b"
       }
     ],
     "decision_tree": [
@@ -544,7 +552,7 @@
     ],
     "flashcards": [
       {
-        "question": "They just locked the Honey Hole triangle but have no heel grip - what is your priority?",
+        "question": "Honey Hole, triangle locked, no heel grip yet: what is your priority?",
         "answer": "Explosive escape BEFORE they grip your heel. The moment you feel the triangle forming, commit 100% to rotational escape toward their legs or inversion away from their control. You have 1-2 seconds maximum before heel grip makes escape dramatically harder. Do not assess the situation - react immediately with your chosen escape direction. Every fraction of a second of hesitation reduces your success probability.",
         "answer_line": "Explode out before heel grip",
         "distractors": {
@@ -555,10 +563,11 @@
           "trap": [
             "Wait and conserve energy"
           ]
-        }
+        },
+        "id": "e86dec7e"
       },
       {
-        "question": "What are the key indicators that tell you escape is no longer viable and you must tap?",
+        "question": "Honey Hole, heel hook: what signs tell you to tap now?",
         "answer": "Tap immediately when: (1) opponent has secured heel grip with proper hand configuration (four fingers on top, thumb below), (2) their breaking mechanics are engaged with their elbows driving toward their chest, and (3) you feel ANY rotational pressure on your knee. The timeline from grip to injury can be under 2 seconds. If you're debating whether to tap, you should already be tapping.",
         "answer_line": "Heel gripped, rotation felt, tap",
         "distractors": {
@@ -569,10 +578,11 @@
           "trap": [
             "Power out against the twist"
           ]
-        }
+        },
+        "id": "7093bfa7"
       },
       {
-        "question": "How do you use your free leg to maximize escape probability from Honey Hole bottom?",
+        "question": "Honey Hole bottom: how do you use your free leg to escape?",
         "answer": "Your free leg is your primary escape tool. Keep it mobile and actively posting - use it to push against opponent's hip to create space, hook their legs to initiate rotation into 50-50, or post on the mat for technical standup if space appears. Never let opponent control both legs. If they reach for your free leg, that's your window to explosively escape with the trapped leg while their attention is divided.",
         "answer_line": "Push hip, hook toward 50-50",
         "distractors": {
@@ -583,10 +593,11 @@
           "trap": [
             "Let them control both legs"
           ]
-        }
+        },
+        "id": "3bd3c4c7"
       },
       {
-        "question": "Their Honey Hole triangle loosens as they adjust grips - what escape do you attempt?",
+        "question": "Honey Hole, their triangle loosens as they adjust grips: what escape?",
         "answer": "Immediately execute explosive hip escape combined with rotation toward their legs to enter 50-50 guard, which neutralizes their inside position advantage. Drive your free foot into their hip while rotating your trapped leg's knee toward their centerline. The goal is to get your legs entangled with theirs in symmetrical position rather than staying in the asymmetric disadvantage. Speed and commitment are essential - this window closes in under one second.",
         "answer_line": "Explode and rotate into 50-50",
         "distractors": {
@@ -597,10 +608,11 @@
           "trap": [
             "Relax and reset your breathing"
           ]
-        }
+        },
+        "id": "e789a097"
       },
       {
-        "question": "Your Honey Hole escape failed and the triangle is back - what grip-fighting comes first?",
+        "question": "Honey Hole, triangle is back: what do you fight first?",
         "answer": "Fight their heel grip with both hands immediately. Your top priority is preventing them from cupping your heel with four fingers on top. Use two-on-one grip fighting to strip their hands, keeping your toes pointed toward them (hiding the heel). This is a last-resort defense that only delays the inevitable - continue attempting positional escapes between grip-fighting exchanges. If they establish full heel grip despite your grip fighting, prepare to tap.",
         "answer_line": "Fight heel grip, toes hidden",
         "distractors": {
@@ -611,10 +623,11 @@
           "trap": [
             "Rip trapped leg straight out"
           ]
-        }
+        },
+        "id": "c70e7a4c"
       },
       {
-        "question": "How do you recover when your first escape attempt fails but you've created some space?",
+        "question": "Honey Hole, first escape failed but space opened: what do you do next?",
         "answer": "Do not pause to rest or reassess - immediately chain into your second escape attempt while any space exists. If rotation escape failed, try inversion. If inversion failed, try technical standup. Use all available energy in the first 3-5 seconds of being caught. The position only gets worse with time as opponent settles weight and tightens control. Sequential explosive attempts are more effective than single attempts followed by recovery.",
         "answer_line": "Chain immediately to next attempt",
         "distractors": {
@@ -625,10 +638,11 @@
           "trap": [
             "Rest and conserve energy"
           ]
-        }
+        },
+        "id": "6d0376aa"
       },
       {
-        "question": "What body position should you maintain to minimize knee injury risk while defending?",
+        "question": "Honey Hole, defending: how should your knee line up to stay safe?",
         "answer": "Keep your trapped leg's knee pointing in the same direction as your toes - this alignment protects your knee ligaments from rotational damage. Never let your knee face a different direction than your foot, as this twisted position is exactly what heel hooks exploit. If opponent begins rotating your heel, turn your entire body in the same direction to keep knee and foot aligned, then tap if you cannot complete the turn.",
         "answer_line": "Keep knee aligned with toes",
         "distractors": {
@@ -639,10 +653,11 @@
           "trap": [
             "Twist free against their grip"
           ]
-        }
+        },
+        "id": "3fca7ebb"
       },
       {
-        "question": "After tapping to a heel hook in training, what should you immediately assess about your defense?",
+        "question": "Honey Hole, you tapped to a heel hook: what do you review first?",
         "answer": "Analyze the moment position was established: (1) What entry did they use and when could you have prevented it? (2) Did you hesitate after feeling the triangle form? (3) Was your escape attempt fully committed or half-hearted? (4) Did you grip-fight effectively? Prevention and early escape are far more trainable than late-stage defense. Most heel hook submissions happen because the bottom player didn't react in the first 1-2 seconds.",
         "answer_line": "Check entry, reaction, commitment",
         "distractors": {
@@ -653,7 +668,8 @@
           "trap": [
             "Vow to hold out longer next time"
           ]
-        }
+        },
+        "id": "29f44b8f"
       }
     ],
     "decision_tree": [

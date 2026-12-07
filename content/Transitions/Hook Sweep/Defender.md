@@ -56,7 +56,7 @@ description: "How to defend against the Hook Sweep from Butterfly Guard in BJJ. 
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What are the three mechanical elements of the hook sweep that you must disrupt as a defender?",
+      "name": "Hook Sweep defense: which three elements of the sweep do you disrupt?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The three elements are the 45-degree angle that removes your base on the sweeping side, the deep hook under your thigh that generates lifting force, and the upper body grips that pull you forward and laterally to break your balance. Neutralizing any one of these three elements prevents the attacker from coordinating the sweep effectively. The most efficient defense targets whichever element is weakest in the current moment, whether that means re-squaring your hips to deny the angle, keeping hooks shallow through hip positioning, or stripping grips to prevent the pull."
@@ -64,7 +64,7 @@ description: "How to defend against the Hook Sweep from Butterfly Guard in BJJ. 
     },
     {
       "@type": "Question",
-      "name": "Why deal with butterfly hooks using hip positioning instead of your hands?",
+      "name": "Butterfly Guard, defending: what do you do with hips against hooks?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Addressing hooks through hip positioning preserves your posture and keeps your hands available for posting and grip fighting, whereas reaching down to grab feet breaks your posture, removes your defensive posting ability, and rarely succeeds against properly flexed hooks that grip the inner thigh securely. By pushing your knees together you compress the space available for hooks, and by sprawling your hips back you move beyond the effective range of the hooks entirely. Both approaches solve the hook problem without compromising your defensive structure or creating submission vulnerabilities."
@@ -72,7 +72,7 @@ description: "How to defend against the Hook Sweep from Butterfly Guard in BJJ. 
     },
     {
       "@type": "Question",
-      "name": "At what point in the hook sweep does defending become much less effective?",
+      "name": "Hook Sweep defense: when is defending most effective?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Defensive intervention becomes dramatically less effective once the attacker has achieved all three setup elements simultaneously: the 45-degree angle, deep hook placement, and strong upper body grips with forward pull. Once the coordinated lift-and-pull begins from this fully loaded position, the defender's realistic options narrow to posting, which itself carries submission risk. The critical window for effective defense is during the setup phase when the attacker is establishing angle, deepening hooks, and fighting for grips. Intervening during any of these setup actions is far more energy-efficient and has a much higher success rate than attempting to resist a fully committed sweep."
@@ -80,7 +80,7 @@ description: "How to defend against the Hook Sweep from Butterfly Guard in BJJ. 
     },
     {
       "@type": "Question",
-      "name": "How can you turn a successful hook sweep defense into a guard passing opportunity?",
+      "name": "Hook Sweep, you stopped it: which side do you pass toward?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When the attacker commits to the hook sweep, they create structural vulnerabilities in their guard. Their lateral hip shift to create the sweeping angle opens a passing lane on the opposite side where their guard retention is weakest. After posting to stop the sweep, you can immediately redirect your passing pressure to the side the opponent angled away from, exploiting their compromised guard structure. Additionally, if you sprawl to neutralize hooks, the distance created can be used to initiate standing passes or toreando passes before the opponent can re-establish their butterfly guard structure. The key is transitioning from defense to offense without a pause."

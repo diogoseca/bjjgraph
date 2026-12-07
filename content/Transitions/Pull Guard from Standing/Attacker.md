@@ -74,7 +74,7 @@ description: "Execute the guard pull from standing in BJJ. Step-by-step grip set
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the optimal timing window for initiating a guard pull from standing?",
+      "name": "Pull Guard from Standing: when is the best moment to start the pull?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The optimal timing is when your opponent drives forward with their weight or commits to an offensive action like a grip establishment or level change. Their forward momentum assists your transition to the ground and makes it significantly harder for them to sprawl or disengage. Pulling against a retreating or neutral opponent requires more grip strength, creates separation, and gives them substantially more time to react with defensive measures like sprawling, stripping grips, or driving a knee through the centerline."
@@ -82,7 +82,7 @@ description: "Execute the guard pull from standing in BJJ. Step-by-step grip set
     },
     {
       "@type": "Question",
-      "name": "Which grips must you set before pulling guard from standing, and why are they critical?",
+      "name": "Guard Pull from Standing: which grips do you set before you sit?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "You must establish at least one dominant controlling grip before initiating the sit. In gi, a cross collar grip at chest level combined with a same-side sleeve grip at the wrist provides the strongest control configuration. The collar grip creates a pulling angle that loads the opponent's weight forward while giving immediate posture-breaking ability once guard is closed. The sleeve grip prevents their free hand from posting on your hip or establishing a frame that blocks guard closure — covering the two primary defensive responses to guard pull attempts."
@@ -90,7 +90,7 @@ description: "Execute the guard pull from standing in BJJ. Step-by-step grip set
     },
     {
       "@type": "Question",
-      "name": "What is the most critical hip movement during the descent phase of the guard pull?",
+      "name": "Guard Pull descent: at what angle do you sit your hips?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The most critical movement is sitting at a 30-degree angle off the opponent's centerline rather than straight backward. This angular displacement prevents the opponent from driving straight forward over you into an immediate passing position during the transition. The angle forces them to change trajectory to follow, buying critical time for guard closure. Additionally, sitting at an angle naturally creates superior hip position for guard closure since your hips are already turned to accept the opponent's body between your legs, eliminating the flat-to-angled adjustment needed after a straight sit."
@@ -98,7 +98,7 @@ description: "Execute the guard pull from standing in BJJ. Step-by-step grip set
     },
     {
       "@type": "Question",
-      "name": "Why do most guard pull attempts fail to reach closed guard at the purple belt level and above?",
+      "name": "Guard Pull, higher belts: what most often stops you closing guard?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The most common failure at higher levels is the opponent timing a knee slice or knee drive through the centerline during the transition gap. As you sit, there is a brief window where your legs are in motion and not yet locked. Experienced opponents recognize guard pull cues and immediately drive a knee through the gap before guard closure completes. The correction is ensuring your legs close as a single coordinated simultaneous action rather than sequentially, and using your sleeve grip to actively prevent their knee from advancing into the gap between your closing legs."
@@ -106,7 +106,7 @@ description: "Execute the guard pull from standing in BJJ. Step-by-step grip set
     },
     {
       "@type": "Question",
-      "name": "How should grip tension change throughout the different phases of the guard pull?",
+      "name": "Guard Pull from Standing: how does your grip tension change?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Grip tension follows a deliberate progression: moderate during initial establishment to avoid telegraphing intent, sharply increased during the sit phase to maintain connection and pull opponent's weight forward, then sustained at maximum through guard closure to prevent disengagement. After ankles lock, transition from pulling tension to posture-breaking tension by redirecting the collar grip downward while adding heel pressure into the lower back. Many practitioners make the error of relaxing grips once seated, which gives the opponent the moment they need to establish defensive posture."
@@ -114,7 +114,7 @@ description: "Execute the guard pull from standing in BJJ. Step-by-step grip set
     },
     {
       "@type": "Question",
-      "name": "Your opponent posts their hand on your hip as you begin sitting — how do you adjust mid-pull?",
+      "name": "Guard Pull, they post a hand on your hip: what do you use to adjust?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The posted hand is the immediate obstacle to guard closure. Use your sleeve grip to redirect their posting hand by pushing it across your body toward the opposite hip, clearing the path for your legs to close. If you cannot redirect the hand, accelerate your leg closure on the side where the hand is not blocking and use your far leg to hook around their waist first, then sweep the near leg around to complete closure while your grip controls the posting arm. The critical principle is that the sleeve grip exists specifically to prevent this scenario — if the post occurs despite sleeve control, it indicates your sleeve grip was too passive during the descent."

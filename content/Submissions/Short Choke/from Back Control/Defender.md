@@ -74,7 +74,7 @@ description: "Learn to defend and escape the Short Choke from Back Control in BJ
     },
     {
       "@type": "Question",
-      "name": "Why attack the gripping wrist instead of pulling the collar off your neck against the Short Choke?",
+      "name": "Short Choke, they grip your collar: what do you attack to defend?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The gi collar distributes grip force across a wide surface area, making it extremely resistant to being pulled away from the neck once an attacker has established a deep grip. Targeting the attacker's wrist with two-on-one control attacks the weakest point in the grip chain, specifically the connection between their fingers and the collar fabric. Peeling individual fingers and rotating the wrist outward is far more energy-efficient than fighting the structural integrity of the gi material itself."

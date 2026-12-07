@@ -68,7 +68,7 @@ description: "Leg Weave Escape to Half Guard uses inside frames and hip movement
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Leg Weave Escape to Half Guard: what does identify the weave require?",
+      "name": "Leg Weave Escape: where is their arm when the weave is on?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The passer has threaded an arm between your knee-shield legs and is compressing them together."
@@ -76,7 +76,7 @@ description: "Leg Weave Escape to Half Guard uses inside frames and hip movement
     },
     {
       "@type": "Question",
-      "name": "Leg Weave Escape to Half Guard: what does keep an upper-body frame require?",
+      "name": "Leg Weave Escape to Half Guard: what keeps your upper-body frame?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Maintain a useful upper-body frame so the passer cannot settle chest pressure while you move the hips."
@@ -84,7 +84,7 @@ description: "Leg Weave Escape to Half Guard uses inside frames and hip movement
     },
     {
       "@type": "Question",
-      "name": "Leg Weave Escape to Half Guard: what does create room at the hips require?",
+      "name": "Leg Weave Escape to Half Guard: how do you create room at the hips?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Move the hips through the space protected by your frame; do not turn a knee against the pinned lower leg."
@@ -92,7 +92,7 @@ description: "Leg Weave Escape to Half Guard uses inside frames and hip movement
     },
     {
       "@type": "Question",
-      "name": "Leg Weave Escape to Half Guard: what does separate the knees require?",
+      "name": "Leg Weave Escape: what do you free from their woven arm?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Recover enough separation to bring your inside knee between the bodies rather than forcing a leg through pressure."
@@ -100,7 +100,7 @@ description: "Leg Weave Escape to Half Guard uses inside frames and hip movement
     },
     {
       "@type": "Question",
-      "name": "Leg Weave Escape to Half Guard: what does restore the shield require?",
+      "name": "Leg Weave Escape: what goes between the torsos to restore the shield?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Reinsert the knee shield and keep a lower-leg connection around one of the passer's legs."
@@ -108,7 +108,7 @@ description: "Leg Weave Escape to Half Guard uses inside frames and hip movement
     },
     {
       "@type": "Question",
-      "name": "Leg Weave Escape to Half Guard: what does confirm bottom half guard require?",
+      "name": "Leg Weave Escape to Half Guard: what confirms you are in bottom half?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The completed recovery is Half Guard/Bottom. If the weave remains, the recovery has not yet succeeded."

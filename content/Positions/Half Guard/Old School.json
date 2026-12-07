@@ -97,7 +97,7 @@
     ],
     "flashcards": [
       {
-        "question": "In Old School, they bridge and roll toward the lockdown side — how do you stop the sweep?",
+        "question": "Old School top, they bridge toward lockdown side: how do you stop it?",
         "answer": "Post your free leg wider with the knee angled outward at 45 degrees while simultaneously driving increased crossface pressure and dropping your chest weight onto their sternum. The wide base removes their sweeping angle while the increased pressure prevents them from completing the rotation. Never try to balance by posting on your hands - keep weight through your chest.",
         "answer_line": "Wide leg post, chest pressure",
         "distractors": {
@@ -108,10 +108,11 @@
           "trap": [
             "Post on hands, lift hips"
           ]
-        }
+        },
+        "id": "5bd1b1e2"
       },
       {
-        "question": "What are the essential grips and pressure points for maintaining Old School Top position?",
+        "question": "Old School top: which grips and pressure points keep the position?",
         "answer": "The three essential control points are: 1) Deep whizzer threaded under opponent's armpit with hand gripping your own thigh or their hip, 2) Heavy crossface pressure with shoulder driving into their jaw/face forcing head turn, and 3) Chest-to-chest connection with weight distributed forward. These create a structural framework that prevents both sweeping and reguarding attempts.",
         "answer_line": "Whizzer, crossface, chest-to-chest",
         "distractors": {
@@ -122,10 +123,11 @@
           "trap": [
             "Base on hands, sit up tall"
           ]
-        }
+        },
+        "id": "63898938"
       },
       {
-        "question": "How do you shut down the Old School Sweep when opponent has underhook and head control established?",
+        "question": "Old School top, they have underhook and head: how do you stop it?",
         "answer": "Drive your whizzer deep and clamp your elbow tight to your body to control their underhooking arm's mobility. Increase crossface pressure dramatically to turn their head away and break their pulling angle. Keep hips low and heavy - never raise them as this feeds directly into their sweep mechanics. Post free leg extremely wide to remove their rotational leverage entirely.",
         "answer_line": "Deep whizzer, hips low, wide post",
         "distractors": {
@@ -136,10 +138,11 @@
           "trap": [
             "Raise hips to create space"
           ]
-        }
+        },
+        "id": "5b00a38c"
       },
       {
-        "question": "What grip priorities should you establish when first recognizing opponent's lockdown?",
+        "question": "Old School top, you spot their lockdown: which grip do you take first?",
         "answer": "First priority is the whizzer - thread it deep immediately before they can secure strong underhook position. Second priority is establishing crossface pressure with opposite shoulder. Third is controlling their far arm to prevent them securing head control. These must happen in rapid sequence within 2-3 seconds of recognizing the lockdown configuration.",
         "answer_line": "Whizzer deep first",
         "distractors": {
@@ -150,10 +153,11 @@
           "trap": [
             "Stand up to pass"
           ]
-        }
+        },
+        "id": "23008b12"
       },
       {
-        "question": "How should you apply pressure to flatten the bottom player without creating space they can exploit?",
+        "question": "Old School top: how do you flatten them without giving space?",
         "answer": "Drive your weight forward and downward through your chest, not through your hips or hands. Your sternum should press directly into their sternum while your crossface shoulder drives into their face. Keep hands light and only for balance adjustments. This creates smothering pressure that limits their hip mobility - the foundation of all lockdown attacks.",
         "answer_line": "Chest weight down, hands light",
         "distractors": {
@@ -164,10 +168,11 @@
           "trap": [
             "Post heavy on hands for base"
           ]
-        }
+        },
+        "id": "0a289943"
       },
       {
-        "question": "Your opponent pumps the lockdown for sweep momentum — how do you counter it from the top?",
+        "question": "Old School top, they pump the lockdown: how do you counter it?",
         "answer": "Feel for the rhythm of their leg extension attempts and time your base adjustments accordingly. When you feel them beginning to extend, immediately sprawl your hips slightly back while maintaining chest connection and driving crossface pressure. The sprawl removes the leverage they need while keeping your weight on them prevents the space creation they're seeking.",
         "answer_line": "Sprawl hips back, keep chest tight",
         "distractors": {
@@ -178,10 +183,11 @@
           "trap": [
             "Stand up to escape the pump"
           ]
-        }
+        },
+        "id": "4e5bba59"
       },
       {
-        "question": "How do you manage energy expenditure when stuck in extended Old School Top battles?",
+        "question": "Old School top, long battle: how do you save energy?",
         "answer": "Relax into the position using skeletal structure rather than muscular tension for control. Your whizzer should be deep enough that it holds structurally without squeezing. Crossface pressure comes from body weight positioning, not shoulder muscle. Breathe steadily and avoid reactive explosive movements that burn energy - patience and systematic pressure exhaust them faster than you.",
         "answer_line": "Use structure, not muscle",
         "distractors": {
@@ -192,10 +198,11 @@
           "trap": [
             "Muscle through with bursts"
           ]
-        }
+        },
+        "id": "74468d2f"
       },
       {
-        "question": "They break your crossface and start coming up to dogfight — how do you keep the position?",
+        "question": "Old School top, crossface broken, they dogfight up: what do you do?",
         "answer": "Immediately increase whizzer pressure to stop their rotation while sprawling your hips back to remove their lifting angle. If they're already coming up, switch your whizzer to an underhook and circle toward their back rather than fighting for the flattened position. The back take becomes available when they commit to coming up - use their momentum against them rather than fighting it directly.",
         "answer_line": "Switch whizzer to underhook, back",
         "distractors": {
@@ -206,7 +213,8 @@
           "trap": [
             "Let them stand to reset position"
           ]
-        }
+        },
+        "id": "cb1d40be"
       }
     ],
     "decision_tree": [

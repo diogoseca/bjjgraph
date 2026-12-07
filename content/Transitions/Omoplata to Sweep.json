@@ -500,7 +500,7 @@
     ],
     "flashcards": [
       {
-        "question": "Caught in omoplata, what is your most important action as you feel the sweep starting?",
+        "question": "Omoplata defense, sweep starting: what is your most important action?",
         "answer": "The most important action is posting your free hand wide and far from your centerline on the opposite side of the trapped arm. This creates a wide base that geometrically resists the rotational force of the sweep. Without this post, even a technically imperfect sweep will succeed because you have no structural resistance to the rotational momentum. The post must be established before the attacker controls your free arm.",
         "answer_line": "Post free hand wide",
         "distractors": {
@@ -511,10 +511,11 @@
           "trap": [
             "Pull trapped arm free first"
           ]
-        }
+        },
+        "id": "96cdde8c"
       },
       {
-        "question": "Why does rolling forward to escape the omoplata make you more vulnerable to the sweep?",
+        "question": "Omoplata defense: why does rolling forward help their sweep?",
         "answer": "Rolling forward provides exactly the rotational momentum the attacker needs to complete the sweep. The forward roll shifts your weight past the tipping point where your base can resist the sweep, and the attacker simply follows your momentum to end up in mount. This is the most common beginner error because the forward roll feels like an escape from the shoulder pressure, but it trades a submission threat for a complete positional reversal. Instead, drive weight backward toward the attacker's hips.",
         "answer_line": "Feeds the sweep's momentum",
         "distractors": {
@@ -525,7 +526,8 @@
           "trap": [
             "Rolling forward is the escape"
           ]
-        }
+        },
+        "id": "c98fbed5"
       },
       {
         "question": "How do you time trapped arm extraction to avoid feeding the sweep?",
@@ -542,7 +544,7 @@
         }
       },
       {
-        "question": "They grip your free wrist and elevate their hips from omoplata: what is your immediate response?",
+        "question": "Omoplata, they grip your free wrist and lift their hips: what first?",
         "answer": "Immediately strip the wrist grip by rotating your hand toward your thumb, which is the weakest point of any grip. Simultaneously drive your weight backward and lower your hips to deny their hip elevation. If you cannot strip the grip within one to two seconds, abandon wrist recovery and post your elbow wide as a secondary base structure while working to sit back toward the attacker's hips. Speed of grip-stripping response is critical because once the attacker has your free arm controlled and their hips elevated, the sweep becomes extremely difficult to stop.",
         "answer_line": "Strip grip, drive weight back",
         "distractors": {
@@ -553,10 +555,11 @@
           "trap": [
             "Post hand forward to block"
           ]
-        }
+        },
+        "id": "cc21e999"
       },
       {
-        "question": "What defensive position should you adopt if the sweep is already past the point of no return?",
+        "question": "Omoplata, the sweep can't be stopped: what do you do?",
         "answer": "If the sweep is fully committed and cannot be stopped, immediately focus on damage mitigation rather than sweep prevention. As you are being rolled, work to extract your trapped arm during the transition when leg control momentarily loosens. If possible, step your far leg over the attacker's head mid-roll to reverse the position. If neither option works, prepare for mount defense by getting your elbows tight to your body, establishing frames at the hip line, and beginning hip escape mechanics immediately upon landing to prevent the attacker from settling into a consolidated mount.",
         "answer_line": "Extract arm, frame, prep escape",
         "distractors": {
@@ -567,7 +570,8 @@
           "trap": [
             "Go limp and accept mount"
           ]
-        }
+        },
+        "id": "4e175c09"
       }
     ],
     "training_progressions": [

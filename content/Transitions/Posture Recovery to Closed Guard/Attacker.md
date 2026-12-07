@@ -68,7 +68,7 @@ description: "Posture Recovery to Closed Guard (attacker): Avoid extending an ar
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Posture Recovery to Closed Guard (top): How do you avoid offering an arm-lock lever?",
+      "name": "Closed Guard recovery, top: how do you avoid offering an armbar?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Keep the elbows compact while addressing the high clinch instead of straightening them to force posture."
@@ -76,7 +76,7 @@ description: "Posture Recovery to Closed Guard (attacker): Avoid extending an ar
     },
     {
       "@type": "Question",
-      "name": "Posture Recovery to Closed Guard (top): What reinforces Crackhead's restriction on your head?",
+      "name": "Crackhead Control, top: what reinforces the restriction on your head?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The added high leg reinforces upper-body posture control; the lower guard must be assessed separately after release."
@@ -84,7 +84,7 @@ description: "Posture Recovery to Closed Guard (attacker): Avoid extending an ar
     },
     {
       "@type": "Question",
-      "name": "Posture Recovery to Closed Guard (top): What can preserve space before high closure?",
+      "name": "Closed Guard recovery, top: what keeps space before high closure?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Early inside frames manage the hip line before the upper-body clinch closes tightly."
@@ -92,7 +92,7 @@ description: "Posture Recovery to Closed Guard (attacker): Avoid extending an ar
     },
     {
       "@type": "Question",
-      "name": "Posture Recovery to Closed Guard (top): How do you create slack without twisting a trapped arm?",
+      "name": "Posture recovery, top: how do you make slack without twisting the arm?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Create space at the hip and thigh with the head and arm aligned, then use the released opening."
@@ -100,7 +100,7 @@ description: "Posture Recovery to Closed Guard (attacker): Avoid extending an ar
     },
     {
       "@type": "Question",
-      "name": "Posture Recovery to Closed Guard (top): What must happen before the shoulder withdraws?",
+      "name": "Crackhead Control, top: what must open before your shoulder withdraws?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Clear both the high-leg connection and any upper-arm overhook before withdrawing the shoulder and elbow."
@@ -108,7 +108,7 @@ description: "Posture Recovery to Closed Guard (attacker): Avoid extending an ar
     },
     {
       "@type": "Question",
-      "name": "Posture Recovery to Closed Guard (top): Upright with shoulders free, what confirms closed guard?",
+      "name": "Closed Guard recovery, shoulders free: what confirms closed guard?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "After upper-body clearance, closed guard exists only if the bottom player's legs reclose lower around the torso."

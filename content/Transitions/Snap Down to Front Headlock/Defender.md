@@ -56,7 +56,7 @@ description: "How to defend against Snap Down to Front Headlock in BJJ. Recognit
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest and most effective point to defend against a snap down attempt?",
+      "name": "Snap Down, defending: how do you stop it at the earliest point?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest and most effective defense point is during grip establishment, before the attacker secures their hand behind your head. Active hand fighting that denies the initial head control grip eliminates the snap down threat entirely. Once the attacker has both a head grip and secondary control point, defending becomes significantly harder. The principle is that preventing the setup is always easier than defending the execution."
@@ -64,7 +64,7 @@ description: "How to defend against Snap Down to Front Headlock in BJJ. Recognit
     },
     {
       "@type": "Question",
-      "name": "You feel them loading your weight forward just before the snap down: what do you do?",
+      "name": "Snap down, they load your weight forward: what do you do first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The loading phase is your critical reaction window. Immediately recover posture by driving your hips underneath you and pulling your head back while simultaneously stripping their grip with a two-on-one break. Alternatively, use their forward pull as timing for a level change and shoot a takedown, since their weight commitment forward compromises their ability to sprawl. The worst response is to simply resist the pull with muscular tension, as this gives them the resistance they need to time the explosive snap."
@@ -72,7 +72,7 @@ description: "How to defend against Snap Down to Front Headlock in BJJ. Recognit
     },
     {
       "@type": "Question",
-      "name": "After being snapped down, why is standing up dangerous without controlling their choking arm?",
+      "name": "Snap down: why is standing before controlling their arm dangerous?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Standing up without controlling the choking arm is dangerous because the upward extension of your body tightens any neck control the attacker has, particularly guillotine-style grips. As you drive upward, your neck extends against their forearm, essentially finishing the choke for them. You must first secure the choking arm at the wrist or elbow, pulling it away from your neck to create space, before attempting to stand. Controlling the arm neutralizes the submission threat during your posture recovery."
@@ -80,7 +80,7 @@ description: "How to defend against Snap Down to Front Headlock in BJJ. Recognit
     },
     {
       "@type": "Question",
-      "name": "Which direction should you circle when escaping a partially successful snap down, and why?",
+      "name": "Snap Down, partly caught: which way do you circle to escape?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Circle away from the attacker's choking arm side. If their right arm is around your head, circle to your left. This direction creates the maximum angle displacement from their submission grips, makes it harder for them to maintain head control, and positions you to recover guard or re-establish the clinch. Circling toward the choking arm side compresses your neck into their grip and makes guillotine, anaconda, and darce submissions significantly easier to finish."
@@ -88,7 +88,7 @@ description: "How to defend against Snap Down to Front Headlock in BJJ. Recognit
     },
     {
       "@type": "Question",
-      "name": "How can you use the attacker's commitment to the snap down as a counter-wrestling opportunity?",
+      "name": "Snap down defense: how do you turn their commitment into offense?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When the attacker commits to the snap, their weight shifts forward and their hips drive toward you. This forward commitment creates an opening for counter-takedowns because their base is temporarily compromised. As you feel the snap initiate, change levels and shoot for a single or double leg takedown. Their forward momentum makes it difficult for them to sprawl, and the level change removes your head from their grip trajectory. This transforms a defensive situation into an offensive one, but requires confident timing and willingness to shoot during the pressure of being attacked."

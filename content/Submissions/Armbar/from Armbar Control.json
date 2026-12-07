@@ -304,7 +304,7 @@
     ],
     "flashcards": [
       {
-        "question": "What are the five positional checkpoints you must confirm before committing to the armbar finish?",
+        "question": "Armbar Control: what do you check before you commit to the finish?",
         "answer": "The five checkpoints are: (1) hip-to-shoulder proximity with zero gap between your hip bone and the opponent's deltoid, (2) thumb-up arm orientation ensuring the elbow's weakest plane aligns with your hip elevation, (3) leg control with one leg across the face and one across the chest, (4) wrist grip secured below the elbow line with both hands pulling toward your sternum, and (5) knees pinched together eliminating lateral space for arm rotation or extraction.",
         "answer_line": "Hip tight, thumb up, knees pinched",
         "distractors": {
@@ -315,10 +315,11 @@
           "trap": [
             "Kick legs off and rip the arm"
           ]
-        }
+        },
+        "id": "dc351504"
       },
       {
-        "question": "In armbar control, they S-grip their hands to block extension — how do you break that defense?",
+        "question": "Armbar Control, they S-grip: what do you use first to break it?",
         "answer": "Attack the grip systematically: first, maintain hip bridge pressure to fatigue their grip over 5-10 seconds. If that fails, use one hand to peel their top hand's fingers while the other hand maintains wrist control. You can also wedge your wrist into the crease of their elbow to create a bicep slicer threat that forces them to release. A fourth option is switching to figure-four grip control and using rotational torque rather than linear extension to break the clasp.",
         "answer_line": "Bridge pressure to fatigue grip",
         "distractors": {
@@ -329,10 +330,11 @@
           "trap": [
             "Release legs to pry with both hands"
           ]
-        }
+        },
+        "id": "f698bd82"
       },
       {
-        "question": "Which joint does the armbar finish attack, and what movement generates the force?",
+        "question": "Armbar finish: which movement generates the force on their elbow?",
         "answer": "The armbar finish attacks the elbow joint, specifically hyperextending it against the collateral ligaments (ulnar and radial) and the annular ligament. The primary force-generating movement is the glute bridge driving hips toward the ceiling. The pubic bone acts as the fulcrum positioned behind the opponent's elbow, and hip elevation creates the hyperextension vector. This engages the largest muscle groups (glutes, hamstrings, core) rather than relying on arm strength, making the finish sustainable and powerful.",
         "answer_line": "Bridge hips to hyperextend elbow",
         "distractors": {
@@ -343,10 +345,11 @@
           "trap": [
             "Sit up to crank the arm harder"
           ]
-        }
+        },
+        "id": "2f8aa785"
       },
       {
-        "question": "They start the hitchhiker escape from your armbar control — what is your immediate response?",
+        "question": "Armbar control, they start the hitchhiker escape: what do you do?",
         "answer": "Immediately clamp your top leg (the one crossing their face) tighter against their neck to block the rotational escape. If they continue turning, you have two options: follow their rotation by transitioning to a belly-down armbar position while maintaining grip, or abandon the armbar and swing your chest-side leg over their head to enter triangle control, which their turning motion actually facilitates. Do not try to force the standard finish against an active hitchhiker escape.",
         "answer_line": "Clamp face-leg, block rotation",
         "distractors": {
@@ -357,10 +360,11 @@
           "trap": [
             "Open legs to chase the wrist"
           ]
-        }
+        },
+        "id": "c4a34dc1"
       },
       {
-        "question": "Why must the opponent's thumb point upward during the finish and what happens if it rotates?",
+        "question": "Armbar finish: what does keeping their thumb up do to the elbow?",
         "answer": "Thumb-up orientation positions the elbow joint so the hyperextension plane aligns directly with your hip elevation vector. When the thumb points downward or sideways, the forearm bones can rotate to distribute pressure across a wider surface area rather than concentrating it on the elbow ligaments. The thumb-up position creates the weakest structural configuration for the joint, requiring significantly less force to generate a tap. Allowing thumb rotation reduces effectiveness by 40-50%.",
         "answer_line": "Locks joint in weakest position",
         "distractors": {
@@ -371,10 +375,11 @@
           "trap": [
             "Crank harder as they spin free"
           ]
-        }
+        },
+        "id": "9a9011fd"
       },
       {
-        "question": "What grip configuration provides the strongest wrist control for the armbar finish?",
+        "question": "Armbar finish: which wrist grip and pull gives the strongest control?",
         "answer": "Both hands grip the opponent's wrist area with thumbs positioned on the radial (thumb) side of their forearm. Hands pull toward your sternum centerline—not laterally toward either shoulder. For enhanced control, stack your hands so the bottom hand grips the wrist while the top hand reinforces by gripping over the bottom hand or cupping the forearm. In no-gi, a monkey grip (thumbless) around the wrist with cupped palms provides the most reliable hold against sweat.",
         "answer_line": "Thumbs radial side, pull to sternum",
         "distractors": {
@@ -385,10 +390,11 @@
           "trap": [
             "Shove wrist away, gap at hip"
           ]
-        }
+        },
+        "id": "8d9184d2"
       },
       {
-        "question": "When should you abandon the armbar finish and transition to an alternative attack?",
+        "question": "Armbar finish: when do you give it up and switch attacks?",
         "answer": "Transition when: (1) the opponent successfully extracts more than 3 inches of arm length and you cannot re-close the gap by scooting hips, (2) their stacking pressure has folded your body to the point where hip elevation is impossible, (3) they have established a deep grip defense that you cannot break after two attempts, or (4) they are actively completing a hitchhiker escape and your leg control has been compromised. The best transitions are triangle (for stacking), omoplata (for bent arm), and belly-down armbar (for rolling).",
         "safety_critical": true,
         "answer_line": "Arm extracted, gap won't close",
@@ -400,10 +406,11 @@
           "trap": [
             "Crank harder while being stacked"
           ]
-        }
+        },
+        "id": "e34a1567"
       },
       {
-        "question": "In the armbar finish, how do the hip bridge and the hand pull differ in force direction?",
+        "question": "Armbar finish: how do the hip bridge and hand pull directions compare?",
         "answer": "The hip bridge drives force vertically toward the ceiling, pressing the pubic bone fulcrum into the back of the elbow joint. The hand pull drives force horizontally toward your sternum, extending the forearm away from the opponent's body. These two vectors are approximately perpendicular to each other, creating a scissoring action that concentrates maximum hyperextension pressure on the elbow. If both forces were in the same direction, the submission would push the arm away rather than hyperextending the joint.",
         "answer_line": "Bridge up, pull in perpendicular",
         "distractors": {
@@ -414,10 +421,11 @@
           "trap": [
             "Drop hips and haul on the arm"
           ]
-        }
+        },
+        "id": "0c5a7125"
       },
       {
-        "question": "What conditions indicate the armbar is properly loaded and the opponent's tap is imminent?",
+        "question": "Armbar: what signs show it's fully loaded and the tap is near?",
         "answer": "The arm is properly loaded when: the opponent's forearm blade is pressed firmly against your pubic bone with no gap, their elbow is visibly beginning to hyperextend past the natural 180-degree line, their grip defense has broken or weakened to the point of trembling, and they are no longer actively attempting escape movements but instead bracing against the pressure. At this stage, maintain steady pressure rather than increasing force—the tap will come within 2-3 seconds.",
         "safety_critical": true,
         "answer_line": "Forearm tight, elbow past straight",
@@ -429,10 +437,11 @@
           "trap": [
             "Crank fast before they escape"
           ]
-        }
+        },
+        "id": "01781852"
       },
       {
-        "question": "What is the entry requirement that must exist before you can attempt the armbar finish?",
+        "question": "Armbar finish: what must you have in place before you start it?",
         "answer": "You must have established full Armbar Control with the opponent's arm isolated across your centerline, both hands securing their wrist or forearm, hips tight to their shoulder, and legs controlling their upper body. Attempting the finish from a loose or partially established control position is the primary reason armbars fail—the opponent can exploit any gap in the control chain to mount a defense before the extension pressure becomes inescapable.",
         "answer_line": "Arm isolated, hips glued to shoulder",
         "distractors": {
@@ -443,10 +452,11 @@
           "trap": [
             "Start finishing from loose control"
           ]
-        }
+        },
+        "id": "b78246ff"
       },
       {
-        "question": "What are the injury risks of the armbar finish, and how should you apply pressure in training?",
+        "question": "Armbar finish in training: how do you apply pressure and release?",
         "answer": "The primary risks are elbow hyperextension causing collateral ligament sprains or complete tears (4-8 weeks to 6 months recovery), ulnar collateral ligament rupture potentially requiring surgical repair (6-12 months recovery), and radial head subluxation from explosive resistance. To prevent these, always apply finishing pressure progressively over 2-3 seconds minimum rather than jerking explosively. Release immediately upon any tap signal. During drilling, stop before full extension and communicate pressure levels with your partner. Never continue the finish if your partner's arm slips suddenly due to sweat.",
         "safety_critical": true,
         "answer_line": "Slow pressure, release on the tap",
@@ -458,7 +468,8 @@
           "trap": [
             "Crank through their resistance"
           ]
-        }
+        },
+        "id": "f3dc0637"
       }
     ],
     "clips": [

@@ -50,7 +50,7 @@ description: "Learn to defend the Mount to Knee on Belly transition. Recognize s
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What are the earliest cues that the top player is setting up knee on belly from mount?",
+      "name": "Mount bottom: what early cues show they are going to knee on belly?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cues include the top player shifting to an asymmetric base by posting one foot out wide, adjusting grips to collar and belt simultaneously, leaning weight forward through their hands and chest, and opening their knees from the tight mount position. Any combination of these asymmetric base adjustments signals an imminent KOB transition. Recognizing these cues early gives you the maximum defensive window to initiate frames or hip escapes before the transition completes."
@@ -58,7 +58,7 @@ description: "Learn to defend the Mount to Knee on Belly transition. Recognize s
     },
     {
       "@type": "Question",
-      "name": "Why is catching the transitioning leg for half guard recovery considered the best defensive outcome?",
+      "name": "Mount bottom, catching their transitioning leg: what position results?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Catching the transitioning leg forces the top player from mount, which is worth four points and offers devastating submission chains, down to half guard top where they must re-pass your guard with no additional points scored. This represents a massive positional regression for the attacker. From half guard bottom, you have established offensive systems including underhook sweeps, deep half entries, and back take sequences that are completely unavailable from under mount. The positional trade fundamentally changes the exchange in your favor."
@@ -66,7 +66,7 @@ description: "Learn to defend the Mount to Knee on Belly transition. Recognize s
     },
     {
       "@type": "Question",
-      "name": "From mount bottom, they post a foot wide and lean forward — your immediate response?",
+      "name": "Mount bottom, they post a foot wide and lean forward: what first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Your immediate response should be to frame on their far hip with your near hand and begin shrimping your hips away from the side where they posted their foot. This hip escape creates the angle needed to either prevent the knee landing on your solar plexus or to insert your legs between theirs to catch the transitioning leg. The critical error is waiting until the knee is already on your torso, as the concentrated pressure makes all subsequent defensive actions significantly harder. React to the base change, not the knee placement."
@@ -74,7 +74,7 @@ description: "Learn to defend the Mount to Knee on Belly transition. Recognize s
     },
     {
       "@type": "Question",
-      "name": "What is the danger of pushing the top player's knee with extended arms during this transition?",
+      "name": "Mount to KOB, bottom: what does pushing their knee straight-armed do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Extended arms become immediately vulnerable to armbar and kimura attacks, particularly from the resulting KOB position where the top player has enhanced mobility to capitalize on arm isolation. Pushing with straight arms also fails to create the lateral hip movement needed for actual escape, as you are fighting their weight vertically rather than escaping horizontally. Instead, use structural frames with elbows tight to your body, directing force into their hip, and combine framing with hip escape mechanics that create real positional change."
@@ -82,7 +82,7 @@ description: "Learn to defend the Mount to Knee on Belly transition. Recognize s
     },
     {
       "@type": "Question",
-      "name": "Your frame fails and their knee lands on your torso — how do you chain your escape actions?",
+      "name": "Knee on belly, your frame failed: what escape sequence do you chain?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "If the initial frame fails and the knee lands on your torso, immediately shift from prevention to escape mode. First, turn to your side facing away from the knee pressure to reduce the surface area and create hip escape angles. Second, frame on their posted knee and far hip to prevent full weight settlement. Third, execute a hip escape away from the knee while inserting a knee shield or butterfly hook to begin guard recovery. Do not pause between these actions, as each creates incremental space that makes the next step possible, and stopping allows the top player to consolidate full KOB control."

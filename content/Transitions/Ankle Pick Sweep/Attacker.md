@@ -74,7 +74,7 @@ description: "How to execute Ankle Pick Sweep in BJJ. Attacking perspective with
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the primary mechanical principle that makes the ankle pick sweep effective?",
+      "name": "Ankle Pick Sweep: what makes it work?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The ankle pick sweep works by creating opposing forces - pulling the upper body in one direction while sweeping the ankle in the opposite direction. This creates a diagonal, rotational force that removes the opponent's base and makes it mechanically impossible to resist the sweep without posting hands or moving their feet, both of which create openings for follow-up attacks."
@@ -98,7 +98,7 @@ description: "How to execute Ankle Pick Sweep in BJJ. Attacking perspective with
     },
     {
       "@type": "Question",
-      "name": "How do you counter an opponent who posts their hand during the ankle pick sweep?",
+      "name": "Ankle Pick Sweep, they post their hand: what do you attack?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When the opponent posts their hand, you have multiple options: transition to attacking the posted arm with a kimura grip, use an arm drag to take the back, convert to a single leg takedown by maintaining the ankle and coming up on your knees, or switch to attacking the opposite ankle if their weight shifts. The key is to recognize the post early and fluidly transition to the counter-attack without releasing your existing controls."
@@ -114,7 +114,7 @@ description: "How to execute Ankle Pick Sweep in BJJ. Attacking perspective with
     },
     {
       "@type": "Question",
-      "name": "How should you integrate the ankle pick sweep into a comprehensive seated guard system?",
+      "name": "Ankle Pick Sweep: what do you chain it with from seated guard?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The ankle pick sweep should be part of a system that includes single leg X entries, butterfly guard transitions, and arm drags. Use the ankle pick as your primary sweep when opponent is standing with exposed ankles, but be ready to chain it with single leg attacks when they defend by stepping back, or transition to butterfly hooks when they drop their level. The threat of the ankle pick also makes opponents more defensive, which opens up opportunities for arm drags and back takes. In competition, alternating between these attacks prevents opponents from developing a consistent defense."

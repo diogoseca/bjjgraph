@@ -104,7 +104,7 @@
     ],
     "flashcards": [
       {
-        "question": "In quarter guard top, they hip escape and turn to their side—what adjustment do you make?",
+        "question": "Quarter Guard top, they hip escape to their side: what do you do?",
         "answer": "Immediately increase crossface pressure by driving your shoulder into their jaw and far cheek to flatten them back down. Simultaneously walk your hips toward their head to cut off the angle they're creating. If they continue turning despite pressure, recognize this as a back take opportunity rather than forcing the pass—follow their rotation and transition to back control since their movement has exposed their back.",
         "answer_line": "Crossface hard, follow to back take",
         "distractors": {
@@ -115,10 +115,11 @@
           "trap": [
             "Release crossface, chase legs"
           ]
-        }
+        },
+        "id": "9afc8d80"
       },
       {
-        "question": "What are the essential grips and control points for maintaining quarter guard top position?",
+        "question": "Quarter Guard top: which grips and control points do you keep?",
         "answer": "The primary control points are crossface pressure with your shoulder against their far cheek or jaw, far hip control with your hand preventing rotation, and chest-to-chest connection distributing weight through their upper body. Secondary controls include near-side arm pinning to prevent frames and knee positioning past their hip line to block guard recovery. The crossface is the most critical—without it, all other controls become less effective.",
         "answer_line": "Crossface + far hip control",
         "distractors": {
@@ -129,10 +130,11 @@
           "trap": [
             "Grab both legs, ignore upper body"
           ]
-        }
+        },
+        "id": "946b0294"
       },
       {
-        "question": "How do you shut down the bottom player's primary escape of recovering knee shield half guard?",
+        "question": "Quarter Guard top: how do you stop them recovering knee shield?",
         "answer": "Prevent knee shield recovery by maintaining forward hip pressure that closes the space needed for knee insertion, controlling their near-side knee with your hand or shin pressure to push it toward the mat, and keeping your chest heavy on their upper body so they cannot create the angle needed for knee shield. If you feel them attempting to insert the knee, immediately slide your passing knee across faster to cut off the space before the shield can establish.",
         "answer_line": "Pin the knee, close hip space",
         "distractors": {
@@ -143,10 +145,11 @@
           "trap": [
             "Back away to create space"
           ]
-        }
+        },
+        "id": "30d64375"
       },
       {
-        "question": "What weight distribution keeps quarter guard top controlling yet mobile enough to pass?",
+        "question": "Quarter Guard top: what weight split keeps you heavy yet mobile?",
         "answer": "Distribute approximately seventy percent of your weight forward through your chest and shoulder into opponent's upper body, with thirty percent remaining on your base leg and posting hand for sweep defense. The weight should feel like controlled directional pressure toward their far shoulder rather than simply heavy downward pressure. Your hips should remain light and mobile, ready to slide across instantly when defensive structure breaks.",
         "answer_line": "70% forward chest, 30% base leg",
         "distractors": {
@@ -157,10 +160,11 @@
           "trap": [
             "All weight on trail knee"
           ]
-        }
+        },
+        "id": "895abe2b"
       },
       {
-        "question": "How do you keep crossface pressure in quarter guard top without gassing out?",
+        "question": "Quarter Guard top: how do you keep the crossface without gassing out?",
         "answer": "Use skeletal structure rather than muscular effort by positioning your shoulder blade as the pressure point against their face, letting your body weight create the pressure rather than actively pushing. Keep your elbow tight to your ribs and drive through your legs and hips rather than your arms. The pressure should feel effortless to maintain—if you're getting tired from crossface, you're muscling it rather than using proper positioning and weight distribution.",
         "answer_line": "Use skeletal structure, not arms",
         "distractors": {
@@ -171,10 +175,11 @@
           "trap": [
             "Muscle the crossface with your hand"
           ]
-        }
+        },
+        "id": "bf70d092"
       },
       {
-        "question": "They get a near-side underhook against your quarter guard top—what do you do?",
+        "question": "Quarter Guard top, they get a near-side underhook: what do you do?",
         "answer": "When opponent establishes underhook, immediately increase downward pressure to prevent them from using it to come up to their side. You have two options: whizzer the underhook by overhooking their arm and driving your weight down while continuing the pass, or switch to underhook pass variation by accepting their underhook and using it as a control point while stepping around. Never ignore the underhook—it's their primary tool for sweeping or recovering guard.",
         "answer_line": "Whizzer it or pass around it",
         "distractors": {
@@ -185,10 +190,11 @@
           "trap": [
             "Let go of crossface to strip it"
           ]
-        }
+        },
+        "id": "1ae740bb"
       },
       {
-        "question": "How do you manage energy holding pressure in quarter guard top to avoid fatigue?",
+        "question": "Quarter Guard top: how do you hold pressure without tiring out?",
         "answer": "Energy management requires using your body weight and positioning rather than muscular effort. Let gravity do the work by positioning your chest at the correct angle where weight naturally transfers through opponent. Breathe steadily and avoid holding tension in muscles not actively engaged. Keep the position transitional—spending five to ten seconds maximum before completing pass. If you're fatiguing in quarter guard, you're either muscling or staying too long.",
         "answer_line": "Weight not muscle, pass fast",
         "distractors": {
@@ -199,10 +205,11 @@
           "trap": [
             "Rest your weight, stall it out"
           ]
-        }
+        },
+        "id": "0614e305"
       },
       {
-        "question": "In quarter guard top, when do you recover the crossface versus follow them to the back?",
+        "question": "Quarter Guard top: when do you recover crossface or take the back?",
         "answer": "If they're less than forty-five degrees turned and you can re-establish crossface by driving your shoulder back across their face, recover the crossface and continue the original pass. If they've turned past forty-five degrees and your crossface has slipped to their shoulder or back, follow their momentum immediately to back control rather than trying to flatten them again. The decision point is whether your shoulder can contact their face—if yes, recover; if no, take the back.",
         "answer_line": "Recover under 45°, else take back",
         "distractors": {
@@ -213,7 +220,8 @@
           "trap": [
             "Chase the far arm for kimura"
           ]
-        }
+        },
+        "id": "613c5afb"
       }
     ],
     "decision_tree": [
@@ -551,7 +559,7 @@
     ],
     "flashcards": [
       {
-        "question": "In quarter guard bottom, they crossface hard to flatten you—what adjustment do you make?",
+        "question": "Quarter Guard bottom, they crossface hard: what do you do?",
         "answer": "Immediately turn your head away from the crossface while driving your underhook elbow toward the ceiling to create space. Use your free leg to frame against their hip or post on the mat to prevent being flattened. Hip escape away from the pressure to create an angle that reduces the effectiveness of their crossface. If crossface becomes too dominant, transition immediately to deep half guard by getting underneath their weight rather than fighting the pressure directly.",
         "answer_line": "Turn head, elbow up, hip escape",
         "distractors": {
@@ -562,10 +570,11 @@
           "trap": [
             "Turn into the crossface pressure"
           ]
-        }
+        },
+        "id": "84e72b58"
       },
       {
-        "question": "What are the essential grips and control points for surviving quarter guard bottom?",
+        "question": "Quarter Guard bottom: which grip is essential to survive?",
         "answer": "The underhook is absolutely essential—your forearm must be deeply connected to opponent's lat or armpit with elbow pointing toward ceiling. Secondary controls include free leg positioning as a frame or hook against their hip, your non-underhook hand blocking crossface attempts or controlling their posting arm, and hip angle maintenance at thirty to forty-five degrees off the mat. Without the underhook, you have no offensive options and will be passed within seconds.",
         "answer_line": "Deep underhook, elbow to ceiling",
         "distractors": {
@@ -576,10 +585,11 @@
           "trap": [
             "Flatten out and turtle up"
           ]
-        }
+        },
+        "id": "e168375d"
       },
       {
-        "question": "How do you shut down the top player's primary attack of completing the pass to side control?",
+        "question": "Quarter Guard bottom: how do you stop them passing to side control?",
         "answer": "Prevent pass completion by maintaining hip mobility through constant angle adjustments away from the passing direction. Use your free leg to create frames against their chest or hip that prevent their weight from settling. Keep your underhook active by pulling their weight toward you rather than letting them drive through. If they flatten you completely, the pass is inevitable—staying on your side with active underhook is the key defensive principle.",
         "answer_line": "Angle out, frame, keep underhook",
         "distractors": {
@@ -590,10 +600,11 @@
           "trap": [
             "Drop underhook, frame both hands"
           ]
-        }
+        },
+        "id": "f3d5e0d5"
       },
       {
-        "question": "What is the priority order for grips when your underhook is being stripped by crossface pressure?",
+        "question": "Quarter Guard, crossface strips your underhook: what do you do first?",
         "answer": "Priority order: First, fight to maintain underhook depth by turning into opponent and driving elbow toward ceiling. Second, if underhook is being stripped, immediately use that arm to frame against their neck to prevent crossface while hip escaping to recover angle. Third, use free leg to establish butterfly hook or knee shield as you fight for underhook recovery. Never go flat without either the underhook or a strong frame—being flat without controls means immediate pass completion.",
         "answer_line": "Fight underhook, then frame neck",
         "distractors": {
@@ -604,10 +615,11 @@
           "trap": [
             "Go flat, wait for opportunity"
           ]
-        }
+        },
+        "id": "70979098"
       },
       {
-        "question": "How do you apply offensive pressure from quarter guard bottom rather than just defending?",
+        "question": "Quarter Guard bottom: how do you put offensive pressure on them?",
         "answer": "Offensive pressure comes from the underhook combined with hip movement. Pull opponent's weight onto you using the underhook while simultaneously hip escaping to create angles for sweeps. Attack immediately when they post their hand to base—this is the moment for old school sweep or back take. Use your free leg to off-balance by pushing against their hip in the opposite direction of your underhook pull. The threat of sweeps is what prevents them from committing fully to the pass.",
         "answer_line": "Pull with underhook, attack the post",
         "distractors": {
@@ -618,10 +630,11 @@
           "trap": [
             "Release underhook to grab both legs"
           ]
-        }
+        },
+        "id": "861bb91f"
       },
       {
-        "question": "In quarter guard bottom, they post their near hand—what opportunity does that create?",
+        "question": "Quarter Guard bottom, they post their near hand: what can you do?",
         "answer": "A posted hand creates a back take opportunity because their weight is distributed away from you and their back is exposed. Immediately use your underhook to start climbing toward their back while your free leg kicks through for the first hook. Alternatively, the posted hand removes their ability to prevent the old school sweep—drive into them with your underhook while using your free leg to elevate, and they cannot base without removing the post. Recognize posted hand as green light for immediate offensive action.",
         "answer_line": "Climb to back or sweep the post",
         "distractors": {
@@ -632,10 +645,11 @@
           "trap": [
             "Let go of underhook, grab the post"
           ]
-        }
+        },
+        "id": "15f88bc7"
       },
       {
-        "question": "How do you manage energy while defending quarter guard bottom under sustained pressure?",
+        "question": "Quarter Guard bottom, under pressure: how do you save energy?",
         "answer": "Energy management requires using frames and positioning rather than muscling against pressure. Let your skeletal structure absorb pressure through proper angles rather than fighting with strength. Time your explosive movements for when opponent commits weight or posts—don't fight continuously but rather create brief windows for sweeps. If you're getting exhausted, recognize that quarter guard is not sustainable and commit to either sweep, back take, or guard recovery within five seconds rather than extending the fight.",
         "answer_line": "Frame smart, explode on their post",
         "distractors": {
@@ -646,10 +660,11 @@
           "trap": [
             "Hold static frame indefinitely"
           ]
-        }
+        },
+        "id": "4ca5bd71"
       },
       {
-        "question": "As they extract the trapped leg from quarter guard bottom, what decides retention vs transition?",
+        "question": "Quarter Guard, they free the leg: what decides fight or switch?",
         "answer": "If your underhook is deep and you still have hip angle, fight for retention by tightening your leg engagement and using underhook to prevent them from posturing away. If your underhook is compromised or you're flattened, don't waste energy on retention—immediately transition. Options include: deep half guard entry if their weight is forward, butterfly guard recovery using the free leg, or back take if they're turning away during extraction. The decision point is underhook quality—good underhook means fight, compromised underhook means transition immediately.",
         "answer_line": "Underhook quality decides the switch",
         "distractors": {
@@ -660,7 +675,8 @@
           "trap": [
             "Let leg go, stand straight up"
           ]
-        }
+        },
+        "id": "52bba79d"
       }
     ],
     "decision_tree": [
@@ -926,7 +942,7 @@
   },
   "flashcards_position": [
     {
-      "question": "What structural configuration distinguishes quarter guard from full half guard?",
+      "question": "Quarter Guard vs full half guard: where are the top player's hips?",
       "answer": "Quarter guard exists when the bottom player has lost roughly three-quarters of their leg entanglement, retaining only minimal contact through a weakened knee shield, a partial butterfly hook without full insertion, or a quarter lockdown with reduced squeeze. The top player's hips have already advanced past the bottom player's hip centerline by roughly six inches, whereas in full half guard the passer's hips remain trapped behind that line. This produces an asymmetric roughly 3:1 control advantage for the top player instead of half guard's near-even entanglement. The reduced leg connection is the defining feature: enough to prevent an instant pass, but not enough to sustain the position statically.",
       "answer_line": "Passer's hips past the centerline",
       "distractors": {
@@ -937,10 +953,11 @@
         "trap": [
           "No leg contact at all remains"
         ]
-      }
+      },
+      "id": "968b2df8"
     },
     {
-      "question": "Why is the underhook the pivotal control point that governs the entire position for both players?",
+      "question": "Quarter guard: what does the underhook decide?",
       "answer": "The underhook is the single contested anchor around which quarter guard resolves: the player who owns it dictates whether the position becomes a sweep and back-take platform or a completed pass. For the bottom player it prevents the top player's shoulder pressure from flattening them and supplies the pulling leverage needed to off-balance. For the top player, stripping or neutralizing that underhook with crossface pressure is the prerequisite to consolidating side control. Because leg control is nearly gone, upper-body connection through the underhook substitutes for the leg engagement that would normally do this work in full half guard.",
       "answer_line": "Underhook decides sweep vs pass",
       "distractors": {
@@ -951,7 +968,8 @@
         "trap": [
           "Whoever postures up wins the fight"
         ]
-      }
+      },
+      "id": "f769e2f3"
     },
     {
       "question": "How does hip angle decide whether quarter guard leads to a pass or a sweep?",

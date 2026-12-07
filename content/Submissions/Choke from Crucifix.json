@@ -572,7 +572,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the first defensive priority when you recognize a choke attempt from crucifix bottom?",
+        "question": "Crucifix, bottom, choke coming: what is your first defensive priority?",
         "answer": "The first priority is immediate neck protection through aggressive chin tuck to the chest and shoulder elevation toward the ears. This creates physical barriers that prevent the attacker's forearm from sliding under your chin. Because both arms are trapped, you cannot use traditional grip-fighting defense, so your neck positioning is your primary and often only line of defense against the choke. This must happen instantly upon recognition - every second of delay allows the attacker to improve their choking angle and insertion depth.",
         "safety_critical": true,
         "answer_line": "Tuck chin, shrug shoulders up",
@@ -584,10 +584,11 @@
           "trap": [
             "Relax neck to conserve energy"
           ]
-        }
+        },
+        "id": "51d1c263"
       },
       {
-        "question": "Why is freeing a trapped arm more important than directly fighting the choking grip?",
+        "question": "Crucifix choke: why free a trapped arm before fighting the grip?",
         "answer": "With both arms trapped by the attacker's legs, you lack the range of motion and leverage to effectively reach or strip the choking grip. Attempting to fight the choke with trapped arms wastes energy on an impossible task. Freeing even one arm restores your ability to create defensive frames, strip grips, protect your neck with your hand, and execute standard back escape sequences. Arm freedom is the prerequisite that enables all other defensive options. The correct hierarchy is: protect neck with chin, extract an arm, then fight the choke with your freed hand.",
         "safety_critical": false,
         "answer_line": "Trapped arms can't reach grip",
@@ -599,10 +600,11 @@
           "trap": [
             "Stay still, defend with neck only"
           ]
-        }
+        },
+        "id": "b3e255ff"
       },
       {
-        "question": "When is the optimal moment to attempt an escape from the crucifix during a choke attempt?",
+        "question": "Crucifix, choke attempt: when is the best moment to escape?",
         "answer": "The optimal escape window occurs when the attacker commits both hands to the choking sequence and shifts their weight forward to insert their arm under your chin. During this transition, their leg pressure on your trapped arms often decreases momentarily as their focus and body mechanics shift toward the choke finish. This brief reduction in leg control creates the highest-probability window for arm extraction through hip rotation and angle change. Timing your defensive movement to this weight shift rather than fighting against fully consolidated control dramatically increases escape success rates.",
         "safety_critical": false,
         "answer_line": "When attacker shifts to insert arm",
@@ -614,7 +616,8 @@
           "trap": [
             "Wait passively for a leg lapse"
           ]
-        }
+        },
+        "id": "38f14452"
       },
       {
         "question": "You feel the crucifix choke dimming your vision - what should you do?",
@@ -632,7 +635,7 @@
         }
       },
       {
-        "question": "How does the forward roll escape work against a crucifix choke, and what are its risks?",
+        "question": "Crucifix choke: when does the forward roll escape work?",
         "answer": "The forward roll involves using your hips and legs to generate momentum rolling toward the attacker and over your own shoulder, aiming to tumble through the crucifix structure and break the arm traps. This works best when the attacker has a high base with their hips elevated above your shoulder line, as their elevated position provides space for the rolling motion. The primary risk is that a well-positioned attacker can follow the roll and transition to mounted crucifix, which provides even greater control and choking angles. The roll should only be attempted when the attacker's base is compromised and before the choke is deeply seated. It is a high-commitment escape that either works decisively or worsens your position.",
         "safety_critical": false,
         "answer_line": "Roll through when their base is high",
@@ -644,7 +647,8 @@
           "trap": [
             "Roll against a low base"
           ]
-        }
+        },
+        "id": "494d2410"
       }
     ],
     "training_progressions": [

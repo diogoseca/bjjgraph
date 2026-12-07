@@ -74,7 +74,7 @@ description: "How to execute Double Under Pass in BJJ. Attacking perspective wit
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What must you establish before clearing the legs in the double under pass?",
+      "name": "Double under pass: what must you get before clearing the legs?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The most critical element is establishing heavy, constant chest-to-chest pressure while maintaining deep bilateral underhooks. Without this consolidated pressure, the opponent can easily create space with frames, recover guard, or execute sweeps. The pressure must be so dominant that the opponent's mobility is severely restricted before you begin the lateral movement to clear legs."
@@ -82,7 +82,7 @@ description: "How to execute Double Under Pass in BJJ. Attacking perspective wit
     },
     {
       "@type": "Question",
-      "name": "Why is lateral movement preferred over forward movement when clearing legs in the double under pass?",
+      "name": "Double Under Pass: why move sideways, not forward, to clear the legs?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Lateral movement is preferred because it allows you to maintain constant chest pressure throughout the pass while methodically clearing one leg at a time. Forward movement tends to create vertical stacking pressure that can allow the opponent to invert, granby, or create scrambles. Lateral stepping keeps the opponent flat and controlled while systematically removing their defensive frames and leg barriers."
@@ -90,7 +90,7 @@ description: "How to execute Double Under Pass in BJJ. Attacking perspective wit
     },
     {
       "@type": "Question",
-      "name": "They frame on your head and make distance during the double under pass: what do you do?",
+      "name": "Double under pass, they frame on your head: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Drive through their frames by lowering your head position and increasing downward chest pressure while circling toward the side of the frame. Do not allow vertical space to develop—instead, continuously drop your weight onto them. If necessary, transition your head to the opposite side of their body while maintaining underhook control, negating the mechanical advantage of their frame."
@@ -98,7 +98,7 @@ description: "How to execute Double Under Pass in BJJ. Attacking perspective wit
     },
     {
       "@type": "Question",
-      "name": "At what point in the double under pass sequence is it safe to release your underhook grips?",
+      "name": "Double under pass: when is it safe to release your underhooks?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "You should only release your underhook grips when both of the opponent's legs are completely cleared and you are perpendicular to their body in a position to immediately establish traditional side control controls (cross-face and far arm control). Releasing the grips prematurely is one of the most common errors and often results in immediate guard recovery by the opponent."
@@ -106,7 +106,7 @@ description: "How to execute Double Under Pass in BJJ. Attacking perspective wit
     },
     {
       "@type": "Question",
-      "name": "They insert a knee for half guard as you step laterally in the double under pass: how do you adjust?",
+      "name": "Double under pass, they insert a knee as you step: how do you adjust?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately stop the lateral movement and drive your hips back down onto their hips to prevent the knee from penetrating further. Lower your chest pressure and use your near-side underhook to control their bottom leg, pinning it to the mat. If the knee is already partially inserted, transition to a half guard passing sequence by maintaining your underhook control, establishing crossface, and working to clear the half guard hook before resuming the pass."
@@ -114,7 +114,7 @@ description: "How to execute Double Under Pass in BJJ. Attacking perspective wit
     },
     {
       "@type": "Question",
-      "name": "Which hand grip behind their back gives the most control in the double under position?",
+      "name": "Double Under Pass: which grip behind their back gives most control?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "A gable grip (palm-to-palm with fingers interlocked) provides the strongest connection and is preferred for maximum control. This grip allows you to squeeze your elbows together, tightening the underhooks and preventing the opponent from creating any space. The gable grip also facilitates the stacking variation when needed and provides better control when lifting or manipulating the opponent's hips during the pass."

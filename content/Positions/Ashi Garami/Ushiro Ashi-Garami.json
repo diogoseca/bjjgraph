@@ -70,7 +70,7 @@
     "overview": "Ushiro ashi-garami top represents an advanced attacking position within modern leg lock systems where the practitioner has maintained leg entanglement despite the opponent's inversion escape attempt. This reversed configuration requires specific technical adjustments to standard ashi-garami attacks, creating unique submission opportunities and transition paths that sophisticated leg lock players must master for complete system effectiveness.\n\nThe attacking practitioner in ushiro ashi-garami has adapted their leg configuration to follow the opponent's inversion, maintaining a figure-four entanglement from a reversed angle. The outside leg crosses over the opponent's trapped leg while the inside leg remains underneath, creating heel hook and ankle lock opportunities that require different grips and finishing mechanics than standard ashi-garami variations. The reversed orientation changes optimal grip positions, hip placement, and upper body control strategies.\n\nThe primary strategic objective from ushiro ashi-garami top is preventing complete escape while establishing sufficient control for submission attempts. This involves specific adjustments to leg pressure, grip fighting, and body positioning that account for the opponent's inverted hip orientation. Secondary objectives include transitioning to higher-control positions like saddle or honey hole, or following the opponent's continued inversion to establish back control.\n\nOffensive success in ushiro ashi-garami requires understanding how the reversed configuration affects submission mechanics. Heel hooks from ushiro require different hand positions and hip angles than standard outside or inside ashi-garami. The inverted defender's hip position creates both obstacles and opportunities—obstacles in achieving optimal finishing leverage, opportunities in catching opponents during their escape attempts when their defensive attention is focused on leg clearing rather than submission prevention.\n\nThe position frequently occurs in high-level no-gi competition when opponents attempt sophisticated ashi-garami escapes through inversion. Attackers who lack ushiro maintenance skills lose control entirely during these escape attempts, while those who have developed the position can maintain offensive pressure throughout the opponent's defensive movements. This technical knowledge gap often determines outcomes in leg entanglement exchanges between advanced practitioners.\n\nControl maintenance in ushiro ashi-garami requires constant adjustment to the opponent's escape efforts. Unlike more static positions, ushiro ashi-garami exists in a state of dynamic tension where both participants are moving through transitional sequences. The attacker must balance commitment to immediate submission attempts against readiness to follow further positional changes, maintaining offensive initiative throughout the scramble sequence.",
     "flashcards": [
       {
-        "question": "How must you adjust your legs as your opponent inverts from standard ashi-garami?",
+        "question": "Ushiro Ashi-Garami, they invert: how do your legs adjust?",
         "answer": "As the opponent inverts, you must adapt your figure-four by keeping your outside leg crossing over their knee line while your inside leg stays underneath. Follow their hip rotation rather than fighting it, adjusting your leg pressure to maintain entanglement integrity throughout their movement. This creates the ushiro configuration where you can still attack despite their reversed hip orientation.",
         "answer_line": "Track hip rotation, keep figure-four",
         "distractors": {
@@ -81,10 +81,11 @@
           "trap": [
             "Fight their rotation, hold rigid"
           ]
-        }
+        },
+        "id": "37d40b4e"
       },
       {
-        "question": "Their heel is briefly exposed as they invert—what should you prioritize?",
+        "question": "Ushiro Ashi-Garami, heel exposed as they invert: when do you take it?",
         "answer": "When the heel becomes exposed during inversion, you face a timing decision. If the exposure is clear and your grip position is favorable, immediately attack the heel hook before they complete rotation. However, if their inversion is progressing rapidly and your grip isn't optimal, prioritize following to maintain entanglement and transition to saddle or back control rather than a low-percentage submission attempt.",
         "answer_line": "Take it only with a good grip",
         "distractors": {
@@ -95,10 +96,11 @@
           "trap": [
             "Force heel hook regardless of grip"
           ]
-        }
+        },
+        "id": "ef7273dc"
       },
       {
-        "question": "How does grip placement differ for heel hooks in ushiro versus standard outside ashi-garami?",
+        "question": "Ushiro heel hook: where do your hands go versus outside ashi?",
         "answer": "In ushiro, your opponent's inverted hip position changes the optimal heel hook grip angle. You typically need to adjust your hand placement closer to your own hip line rather than reaching across their body. The reversed configuration often requires a more compact finishing position with different shoulder and hip alignment relative to their trapped leg compared to standard outside ashi mechanics.",
         "answer_line": "Keep hands closer to your hip",
         "distractors": {
@@ -109,10 +111,11 @@
           "trap": [
             "Extend arm across, loosen frame"
           ]
-        }
+        },
+        "id": "f9b1c2e3"
       },
       {
-        "question": "What indicates that you should abandon the submission attempt and transition to saddle instead?",
+        "question": "Ushiro Ashi-Garami, top: when do you switch to saddle?",
         "answer": "Transition to saddle when your opponent has successfully cleared your outside leg but your inside leg remains deeply controlling their thigh. Also transition when their continued rotation makes heel hook leverage progressively worse, or when their hand fighting has successfully prevented heel exposure for more than 3-4 seconds. The inside leg control creates the entry point for saddle transition.",
         "answer_line": "Outside leg clear, inside deep",
         "distractors": {
@@ -123,10 +126,11 @@
           "trap": [
             "Keep forcing the heel hook"
           ]
-        }
+        },
+        "id": "1920b572"
       },
       {
-        "question": "Their free leg is working under your body as they invert—how do you handle that leg?",
+        "question": "Ushiro Ashi-Garami, their free leg works under you: what do you do?",
         "answer": "Use your outside leg to actively control their free leg by pressing it away from your center line. If their free leg gets underneath you, they gain a rotational lever to complete escape or enter counter-entanglement. Maintain outside leg pressure on their free thigh while using your inside leg to control the entangled leg, preventing them from using the free leg as a posting or pushing mechanism.",
         "answer_line": "Press their free leg away",
         "distractors": {
@@ -137,10 +141,11 @@
           "trap": [
             "Let it slide under for control"
           ]
-        }
+        },
+        "id": "e041755d"
       },
       {
-        "question": "When is following to back control the superior option compared to maintaining ushiro ashi-garami?",
+        "question": "Ushiro Ashi-Garami, top: when do you follow to back control?",
         "answer": "Follow to back control when your opponent commits fully to turtle rotation and turns their back to escape, when your leg entanglement has degraded to the point where submission attempts have low success probability, or when they've cleared both legs but their turtle position exposes back access. The back take becomes optimal when their rotation momentum is too strong to reverse for leg attacks.",
         "answer_line": "They fully turn, exposing back",
         "distractors": {
@@ -151,10 +156,11 @@
           "trap": [
             "Chase a low-percentage heel hook"
           ]
-        }
+        },
+        "id": "b9fb1cc9"
       },
       {
-        "question": "How do you maintain weight distribution to keep your opponent pinned while attacking from ushiro?",
+        "question": "Ushiro Ashi-Garami, top: how do you drive weight to keep them pinned?",
         "answer": "Keep your hips heavy and connected to the opponent's trapped leg, distributing weight through your inside leg control on their thigh. Avoid lifting your hips to reach for grips, as this creates space for escape. Instead, angle your torso toward the trapped leg while maintaining constant downward pressure through your figure-four. Your weight should feel like it is driving through your inside leg into their thigh rather than floating above them.",
         "answer_line": "Drive weight through inside leg",
         "distractors": {
@@ -165,10 +171,11 @@
           "trap": [
             "Float above them for mobility"
           ]
-        }
+        },
+        "id": "7d948aca"
       },
       {
-        "question": "What are the key indicators that your opponent is about to attempt a counter-attack on your legs?",
+        "question": "Ushiro Ashi-Garami, top: what shows they're starting a leg counter?",
         "answer": "Watch for their free hand reaching toward your legs rather than defending their heel, hip movement that creates angle toward your lower body rather than away, attempts to square their hips back toward you during the inversion, or deliberate slowing of their escape rotation. These indicate they're shifting from escape to counter-attack, requiring you to either accelerate your finish or address their leg entanglement attempt.",
         "answer_line": "Free hand reaches for your legs",
         "distractors": {
@@ -179,7 +186,8 @@
           "trap": [
             "Assume they're only escaping"
           ]
-        }
+        },
+        "id": "8891883f"
       }
     ],
     "state_properties": {
@@ -483,7 +491,7 @@
     "overview": "Ushiro ashi-garami bottom represents a critical juncture in leg lock defense where the practitioner has attempted to invert and escape from standard ashi-garami positions but remains partially entangled. This reversed configuration creates both immediate submission danger and potential escape opportunities depending on the depth of the opponent's control and the defender's technical knowledge.\n\nThe defensive practitioner in ushiro ashi-garami has their leg trapped in a reversed figure-four configuration with their hips inverted relative to standard positions. The opponent's outside leg crosses over the trapped leg while their inside leg remains underneath, creating heel hook and ankle lock threats from an unusual angle. The defender's inverted position changes the biomechanics of both submission defense and escape sequences, requiring specific technical adjustments.\n\nThe primary strategic objective from ushiro ashi-garami bottom is completing the escape sequence that the inversion initiated. This involves clearing the opponent's legs entirely while protecting against heel hooks during the extraction process. Secondary objectives include counter-attacking with leg locks from the inverted position or transitioning to more favorable defensive configurations like single leg x-guard or deep half guard.\n\nDefensive success in ushiro ashi-garami requires understanding the specific submission mechanics from reversed positions. Heel hooks from ushiro ashi-garami require different grip configurations and hip positioning than standard variations, creating windows of opportunity during the attacker's adjustment phase. Defenders must capitalize on these windows while maintaining awareness of ankle lock threats that may be more readily available from the reversed angle.\n\nThe position frequently occurs in high-level no-gi competition when sophisticated defenders attempt to escape leg entanglements through inversion. Attackers who have developed ushiro ashi-garami maintenance skills can prevent complete escape, creating scramble situations that favor practitioners with superior technical knowledge of the reversed configuration. Defensive practitioners must develop both escape proficiency and submission awareness to navigate these scrambles successfully.\n\nEnergy management in ushiro ashi-garami bottom is critical, as panicked escape attempts often worsen position or create submission opportunities. Systematic clearing of the opponent's legs while controlling distance and managing grips provides the highest success rates across skill levels. Understanding when to prioritize escape versus when to accept transitional positions like turtle or deep half guard is essential for defensive success.",
     "flashcards": [
       {
-        "question": "You've inverted to escape but your leg is still trapped - what is the critical first priority?",
+        "question": "Ushiro, inverted with leg still trapped: what comes first?",
         "answer": "The critical first priority is protecting your heel from exposure by maintaining dorsiflexion (foot flexed toward shin) throughout the entire escape sequence. Never point your toes or relax your foot, as this creates the opening for a finishing heel hook grip. Simultaneously use your hands to control the opponent's inside knee to prevent them from deepening the entanglement or transitioning to saddle.",
         "answer_line": "Flex foot, protect your heel",
         "distractors": {
@@ -494,10 +502,11 @@
           "trap": [
             "Point toes, relax the foot"
           ]
-        }
+        },
+        "id": "9a85aab3"
       },
       {
-        "question": "What distinguishes a shallow ushiro entanglement from a deep one needing another plan?",
+        "question": "Ushiro, deep control on you: what plan replaces forcing extraction?",
         "answer": "In shallow entanglement, the opponent's inside leg has minimal control below your knee and their upper body grips haven't established heel access. You can complete rotation to standing or turtle. In deep entanglement, their inside leg controls your thigh deeply, their outside leg is tight over your knee line, and they're working heel grips. Deep entanglement requires accepting turtle or deep half guard rather than forcing extraction.",
         "answer_line": "Deep control: accept turtle",
         "distractors": {
@@ -508,10 +517,11 @@
           "trap": [
             "Force extraction from deep control"
           ]
-        }
+        },
+        "id": "b328a3a9"
       },
       {
-        "question": "In ushiro, they shift grips to attack the heel hook—what counter-attack window opens?",
+        "question": "Ushiro, they shift grips for a heel hook: what is your counter?",
         "answer": "When the opponent releases their inside leg control or shifts their hands to establish heel grips, their own legs often become exposed for counter-entanglement. Watch for their adjustment phase where they're focused on offense rather than defense. You can enter your own outside ashi-garami on their free leg during this window, creating a leg lock exchange situation that favors whoever established position first.",
         "answer_line": "Enter ashi on their exposed leg",
         "distractors": {
@@ -522,10 +532,11 @@
           "trap": [
             "Rush your own heel hook blindly"
           ]
-        }
+        },
+        "id": "0e994893"
       },
       {
-        "question": "How do you clear their ushiro leg entanglement without feeding them submissions?",
+        "question": "Ushiro Ashi-Garami, bottom: how do you clear their legs safely?",
         "answer": "Clear legs in sequence while maintaining heel protection. Use your hands to control opponent's inside knee first, preventing saddle transition. Then work to clear their outside leg by pulling your trapped leg away while pushing their hip with your free leg. Never extend your trapped leg toward the opponent as this deepens control. Create space incrementally rather than explosive movement that creates heel exposure.",
         "answer_line": "Control knee first, clear slowly",
         "distractors": {
@@ -536,10 +547,11 @@
           "trap": [
             "Extend trapped leg toward them"
           ]
-        }
+        },
+        "id": "ccdd5f14"
       },
       {
-        "question": "When should you accept turtle position instead of continuing to fight the leg extraction?",
+        "question": "Ushiro, bottom: when do you accept turtle over leg extraction?",
         "answer": "Accept turtle when opponent's control is too deep to safely extract your leg, when their heel hook grip is established and continuing rotation is the only way to prevent the finish, when you've been defending for more than 5-6 seconds without progress, or when your energy is depleting rapidly from escape attempts. Turtle is a safer transitional position than remaining in deep ushiro entanglement.",
         "answer_line": "Grip set, extraction isn't working",
         "distractors": {
@@ -550,10 +562,11 @@
           "trap": [
             "Keep struggling past exhaustion"
           ]
-        }
+        },
+        "id": "c735d0af"
       },
       {
-        "question": "What foot position must you maintain throughout the entire escape sequence and why?",
+        "question": "Ushiro escape: what foot position do you keep throughout?",
         "answer": "Maintain dorsiflexion (foot flexed toward shin with toes pulled up) throughout the entire escape. This position protects the heel by pulling it closer to your lower leg, making it difficult for the opponent to establish the grip needed for heel hook finishing. Pointing toes or relaxing the foot creates slack that exposes the heel to finishing grips even during successful escape attempts.",
         "answer_line": "Dorsiflex foot, toes pulled up",
         "distractors": {
@@ -564,10 +577,11 @@
           "trap": [
             "Point toes, expose the heel"
           ]
-        }
+        },
+        "id": "f08246da"
       },
       {
-        "question": "In ushiro, their inside leg controls your thigh deeply—what are they likely doing next?",
+        "question": "Ushiro, their inside leg controls your thigh deep: what comes next?",
         "answer": "Deep inside leg control on your thigh indicates they're preparing to transition to saddle or honey hole rather than finishing from ushiro. Their next action will likely involve stepping their outside leg through to complete the saddle configuration. You must use your hands to block their inside knee and create separation before they can complete this transition, or accelerate your turtle rotation to deny the positional improvement.",
         "answer_line": "They're setting up the saddle",
         "distractors": {
@@ -578,10 +592,11 @@
           "trap": [
             "Relax and let them finish setup"
           ]
-        }
+        },
+        "id": "31072e3f"
       },
       {
-        "question": "How do you manage energy expenditure when escape attempts aren't immediately successful?",
+        "question": "Ushiro Ashi-Garami, bottom: how do you pace energy when stuck?",
         "answer": "Execute deliberate, methodical escape sequences rather than explosive scrambling. Focus energy on grip fighting to prevent heel exposure and controlling opponent's inside knee. Rest in relative safety by maintaining heel protection rather than continuous escape attempts. Recognize when to accept transitional positions like turtle or deep half guard rather than exhausting yourself on low-percentage extraction attempts from deep entanglement.",
         "answer_line": "Move deliberately, rest safely",
         "distractors": {
@@ -592,7 +607,8 @@
           "trap": [
             "Burn energy on low-percent escapes"
           ]
-        }
+        },
+        "id": "8d46b922"
       }
     ],
     "state_properties": {

@@ -56,7 +56,7 @@ description: "How to defend and counter the Bolo Sweep in BJJ. Recognition cues,
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest recognition cue that a Bolo Sweep is being set up from De La Riva guard?",
+      "name": "Defending Bolo from De La Riva: what is the earliest cue it is coming?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is the attacker pulling aggressively with their collar or sleeve grip while simultaneously extending the De La Riva hook outward, creating a combined forward-and-lateral force on your base. This combined pull displaces your weight onto the hooked leg and creates the angular opening the attacker needs for inversion. Early detection is critical because the Bolo becomes exponentially harder to defend once the rotation has started. Before the inversion, you can strip grips, sit hips back, or backstep to remove the hook. Once the attacker is spinning underneath, your defensive options narrow significantly."
@@ -64,7 +64,7 @@ description: "How to defend and counter the Bolo Sweep in BJJ. Recognition cues,
     },
     {
       "@type": "Question",
-      "name": "Defending the Bolo, why strip the upper body grip before removing the DLR hook?",
+      "name": "Defending Bolo: why strip the upper body grip before the DLR hook?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The collar or sleeve grip provides the forward pulling force that initiates the rotation and displaces your weight onto the hooked leg. Without this grip, the attacker cannot pull your shoulders down and forward to create the angular displacement needed for inversion entry. The De La Riva hook alone primarily functions as a guard retention and off-balancing tool, but it cannot generate the combined forward-and-lateral force required for the Bolo's rotational mechanics. Stripping the upper body grip neutralizes the Bolo threat immediately while leaving the attacker in basic De La Riva guard, whereas removing only the hook still leaves them with a pulling grip that can redirect into Kiss of the Dragon or other inversion entries."
@@ -72,7 +72,7 @@ description: "How to defend and counter the Bolo Sweep in BJJ. Recognition cues,
     },
     {
       "@type": "Question",
-      "name": "They are halfway through their Bolo spin under you: what is your best response?",
+      "name": "Bolo defense, they are halfway through the spin: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "At the halfway point, the highest percentage response is to drive your hips forward and down aggressively while counter-rotating to follow the direction of their spin. This combination collapses the space the attacker needs to complete the rotation and keeps your chest facing their body to prevent back exposure. Pure counter-rotation without forward pressure allows them to continue spinning, and pure forward pressure without turning can expose your back if they redirect. The combination of both movements simultaneously is what makes this defense effective. Upon successfully stopping the rotation, immediately transition to a passing sequence rather than resetting to neutral."
@@ -80,7 +80,7 @@ description: "How to defend and counter the Bolo Sweep in BJJ. Recognition cues,
     },
     {
       "@type": "Question",
-      "name": "How does your defense change against Kiss of the Dragon versus a standard Bolo?",
+      "name": "Kiss of the Dragon, not Bolo: how does your defense change?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The Kiss of the Dragon attacks from the opposite direction - the attacker releases the DLR hook and spins through to the far side rather than rotating around the hooked leg. Against the standard Bolo, sitting your hips back denies forward weight loading and is an effective early defense. Against Kiss of the Dragon, sitting back actually creates more space for the attacker to spin through underneath you. The correct defense against Kiss of the Dragon is to drive forward with pressure and close distance to prevent the spin-through, and to protect the far side of your back since the attack vector is reversed. Recognizing which direction the attacker is rotating determines your entire defensive approach."
@@ -88,7 +88,7 @@ description: "How to defend and counter the Bolo Sweep in BJJ. Recognition cues,
     },
     {
       "@type": "Question",
-      "name": "What passing opportunities become available after successfully defending a committed Bolo attempt?",
+      "name": "Bolo Sweep defended: what opportunity opens right after?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "A failed Bolo leaves the attacker in a compromised guard position - partially inverted, with disrupted hip position and potentially broken grips. Immediate passing opportunities include smash passing over their flattened hips to side control, leg drag passing by controlling the legs that are displaced from the failed inversion, toreando passing while they are still recovering guard structure, and backstep passing to the opposite side of their compromised DLR hook. The critical principle is to attack the pass immediately rather than allowing them to recover to standard De La Riva guard. The 2-3 second window after a failed Bolo represents the highest percentage passing opportunity from the De La Riva engagement."

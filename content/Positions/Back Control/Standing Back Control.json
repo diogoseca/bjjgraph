@@ -89,7 +89,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the essential first action when you achieve standing back control?",
+        "question": "Standing Back Control: what is your first action once you get it?",
         "answer": "Immediately establish secure harness or seat belt control with one arm over the opponent's shoulder and one under their armpit. Without this upper body connection, the position collapses rapidly as the opponent can simply turn to face you. The harness must be locked before pursuing any submissions or takedowns.",
         "answer_line": "Establish harness control",
         "distractors": {
@@ -100,10 +100,11 @@
           "trap": [
             "Release harness, chase choke"
           ]
-        }
+        },
+        "id": "7a001bdd"
       },
       {
-        "question": "Your opponent starts widening their base and prying at your hooks - what adjustment should you make?",
+        "question": "Standing Back Control, they pry at your hooks: what do you adjust?",
         "answer": "Transition to a body triangle by crossing your ankles around their waist, or if that's not available, reinforce your hooks by driving your heels deeper into their inner thighs while increasing chest pressure. You can also use this as a cue to immediately take them down before they can fully address your leg control, as their focus on hooks creates opportunity for the mat return.",
         "answer_line": "Triangle up or take them down",
         "distractors": {
@@ -114,10 +115,11 @@
           "trap": [
             "Let go of hooks, reset base"
           ]
-        }
+        },
+        "id": "57835a1f"
       },
       {
-        "question": "How should you distribute your weight when maintaining standing back control?",
+        "question": "Standing Back Control, top: how do you distribute your weight?",
         "answer": "Stay heavy on the opponent's back with consistent chest-to-back pressure, making them carry your weight while you maintain your own balance through a slightly wider stance. Your weight should drive forward and downward through your chest connection, not through your arms alone. This creates exhausting pressure while keeping you stable for attacks.",
         "answer_line": "Chest pressure, wide base",
         "distractors": {
@@ -128,10 +130,11 @@
           "trap": [
             "Hang all your weight off arms"
           ]
-        }
+        },
+        "id": "548bf859"
       },
       {
-        "question": "When should you choose to take your opponent down versus attempting a standing submission?",
+        "question": "Standing Back Control: when do you take them down instead of choking?",
         "answer": "Take them down when they maintain strong defensive posture with chin tucked and hands protecting the neck, or when they're actively fighting your grips making choke attempts difficult. Pursue standing submissions when their posture is broken forward, their chin is exposed, or they've stopped defending their neck to focus on grip fighting or escaping your hooks.",
         "answer_line": "Takedown if posture stays tight",
         "distractors": {
@@ -142,10 +145,11 @@
           "trap": [
             "Always rush the choke"
           ]
-        }
+        },
+        "id": "19859ac3"
       },
       {
-        "question": "Your opponent explosively turns their shoulders trying to face you - how do you respond?",
+        "question": "Standing Back Control, they explode into a turn: how do you respond?",
         "answer": "Follow their rotation by circling with them while maintaining chest connection and harness grip. If they complete a partial turn, transition to front headlock control rather than fighting to maintain back position against their momentum. Alternatively, use their turning motion to take them down to side control by driving through the turn and forcing them to the mat.",
         "answer_line": "Follow turn, keep chest connection",
         "distractors": {
@@ -156,10 +160,11 @@
           "trap": [
             "Stiff-arm to block the turn"
           ]
-        }
+        },
+        "id": "e0d8d991"
       },
       {
-        "question": "What are the grip priorities for the choking arm versus the control arm in the harness?",
+        "question": "Standing Back Control: what do the control arm and choke arm each do?",
         "answer": "The arm over the shoulder (choking arm) should be positioned to threaten the neck and eventually slide under the chin. The arm under the armpit (control arm) grips your own bicep or wrist to lock the harness tight. The control arm prevents separation and rotation while the choking arm positions for the finish. Never abandon the control arm grip to chase the choke prematurely.",
         "answer_line": "Control arm locks, choke arm sets",
         "distractors": {
@@ -170,10 +175,11 @@
           "trap": [
             "Abandon control arm for choke"
           ]
-        }
+        },
+        "id": "6b992d5a"
       },
       {
-        "question": "How do you prevent losing the position when your opponent drops their weight suddenly?",
+        "question": "Standing Back Control, they drop their weight: how do you stay on?",
         "answer": "Maintain harness grip and follow them down to the ground, transitioning to grounded back control. Use the descent to establish hooks if you didn't have them, or convert to body triangle during the transition. The key is anticipating this defensive movement and treating it as an opportunity to consolidate rather than fighting to keep them standing.",
         "answer_line": "Follow down, keep harness locked",
         "distractors": {
@@ -184,10 +190,11 @@
           "trap": [
             "Let go and re-shoot takedown"
           ]
-        }
+        },
+        "id": "ea8e1330"
       },
       {
-        "question": "What common mistake leads to arm fatigue and eventual position loss from standing back control?",
+        "question": "Standing Back Control: what mistake tires your arms and loses it?",
         "answer": "Using only arm strength to control the opponent without committing body weight through chest connection. This creates an arm wrestling match that exhausts your grip strength quickly. The correction is to use your entire body weight pressing into their back, with arms serving to control direction and prevent rotation rather than providing all the holding force.",
         "answer_line": "Controlling with arms, not weight",
         "distractors": {
@@ -198,7 +205,8 @@
           "trap": [
             "Release grip to rest arms"
           ]
-        }
+        },
+        "id": "d4d5f25d"
       }
     ],
     "decision_tree": [

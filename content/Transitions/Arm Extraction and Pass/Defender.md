@@ -56,7 +56,7 @@ description: "Arm Extraction and Pass (defender): Establish the first high leg a
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Arm Extraction and Pass (bottom): What supports the clinch before adding your second leg?",
+      "name": "Arm Extraction: what holds the clinch before you add your second leg?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Build the first high-leg and hand connection before adding the second leg behind the opponent's head."
@@ -64,7 +64,7 @@ description: "Arm Extraction and Pass (defender): Establish the first high leg a
     },
     {
       "@type": "Question",
-      "name": "Arm Extraction and Pass (bottom): How can the second high leg reinforce the clinch?",
+      "name": "Arm Extraction, bottom: how does the second high leg help clinch?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The reinforcing leg should follow a comfortable hip angle; do not force the foot against a fixed knee to retain the top player."
@@ -72,7 +72,7 @@ description: "Arm Extraction and Pass (defender): Establish the first high leg a
     },
     {
       "@type": "Question",
-      "name": "Arm Extraction and Pass (bottom): What must you check before treating the clinch as Dead Orchard?",
+      "name": "Arm Extraction and Pass, bottom: what makes the clinch Dead Orchard?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Track both opposing elbows and the actual leg closure. Crackhead's reinforced clinch does not automatically become Dead Orchard."
@@ -80,7 +80,7 @@ description: "Arm Extraction and Pass (defender): Establish the first high leg a
     },
     {
       "@type": "Question",
-      "name": "Arm Extraction and Pass (bottom): How do you retain space when the passer frees the arm?",
+      "name": "Arm Extraction, bottom: how do you keep space when they free the arm?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "As the clinch opens, frame the shoulder, make a short hip escape and reconnect elbow and knee before the passer fills the gap."
@@ -88,7 +88,7 @@ description: "Arm Extraction and Pass (defender): Establish the first high leg a
     },
     {
       "@type": "Question",
-      "name": "Arm Extraction and Pass (bottom): How do you return to Mission Control during the extraction?",
+      "name": "Arm Extraction and Pass: how do your legs return to Mission Control?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Return to one-leg control by lowering the reinforcing leg while keeping the original high shin and hand connected."

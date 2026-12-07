@@ -256,7 +256,7 @@
         }
       },
       {
-        "question": "What angle should your body create relative to your opponent's spine during the Darce setup?",
+        "question": "Darce setup: what angle should your body make to their spine?",
         "answer": "Your body should be approximately perpendicular (90 degrees) to your opponent's spine. This angle maximizes leverage, prevents escape pathways, and creates the optimal position for threading your arm deep around their neck. Too shallow allows turning away; too deep loses control and allows them to roll through.",
         "answer_line": "Perpendicular, 90 degrees",
         "distractors": {
@@ -267,10 +267,11 @@
           "trap": [
             "Line up parallel with their spine"
           ]
-        }
+        },
+        "id": "af89782f"
       },
       {
-        "question": "Your opponent grabs your threading arm and prevents deep penetration — how do you adjust?",
+        "question": "Darce setup, they grab your threading arm: what do you switch to?",
         "answer": "Don't fight the grip — flow to an alternative attack like the Anaconda, crucifix, or back take that exploits their defensive commitment. Switching to an Anaconda means adjusting your grip configuration, the crucifix comes from controlling their defending arm, and their grip on your threading arm can itself open the transition to back control. The key is never to fight their grip directly but to punish their commitment to defending the Darce.",
         "distractors": {
           "plausible": [
@@ -281,7 +282,8 @@
             "Release the head to fix the grip"
           ]
         },
-        "answer_line": "Flow to Anaconda or back take"
+        "answer_line": "Flow to Anaconda or back take",
+        "id": "ecc2eb42"
       },
       {
         "question": "Why is shoulder pressure important during the Darce setup sequence?",
@@ -312,7 +314,7 @@
         }
       },
       {
-        "question": "What grip configuration do you use to lock the Darce, and what direction should force be applied?",
+        "question": "Darce lock: which grip do you use, and which way do you squeeze?",
         "answer": "The primary grip is a figure-four where your threading arm grabs your own bicep, and your free hand cups the back of the opponent's head. Force direction is critical — your threading arm pulls inward toward your own chest while the head-control hand drives the opponent's head forward and down. These opposing forces create the compression that makes the choke effective. The squeeze is inward and forward, not downward.",
         "answer_line": "Figure-four, squeeze in and forward",
         "distractors": {
@@ -323,10 +325,11 @@
           "trap": [
             "Crank the neck sideways"
           ]
-        }
+        },
+        "id": "2f84e27d"
       },
       {
-        "question": "Your opponent posts their near arm hard and starts creating distance — what do you do?",
+        "question": "Front Headlock, they post their near arm: what do you do first?",
         "answer": "Circle toward their posted arm while keeping your head-control arm tight around their head. Their posted arm is weight-bearing, meaning they cannot retract it without collapsing. Use this to your advantage by circling into the post, which collapses their base. Alternatively, attack the posted arm with a kimura grip to break the post and restore your control. Never allow the distance to grow — react immediately to the first sign of posting.",
         "answer_line": "Circle into the post, collapse it",
         "distractors": {
@@ -337,10 +340,11 @@
           "trap": [
             "Give ground and let them stand"
           ]
-        }
+        },
+        "id": "cc8b96b5"
       },
       {
-        "question": "If the Darce setup is fully blocked and you cannot thread, what chain attacks are available?",
+        "question": "Darce setup, thread blocked: which attacks do you chain to?",
         "answer": "Treat the front headlock as a hub — flow to the Anaconda, guillotine, back take, or Japanese necktie rather than forcing the blocked Darce. Reverse your arm threading direction for the Anaconda, adjust your grip under the chin for the guillotine, circle behind as they defend the choke threat to take the back, or adjust your leg position to attack the Japanese necktie. All are high-percentage chains, and a blocked Darce should flow directly into the next attack rather than being forced.",
         "distractors": {
           "plausible": [
@@ -351,7 +355,8 @@
             "Let the head go to re-grip"
           ]
         },
-        "answer_line": "Flow to Anaconda, guillotine, back"
+        "answer_line": "Flow to Anaconda, guillotine, back",
+        "id": "988d464a"
       }
     ],
     "safety_considerations": "Practice Darce setups with controlled pressure and clear communication with training partners. When drilling the setup phase, focus on positional control rather than applying choking pressure until both partners understand the mechanics. The threading motion should be deliberate and smooth to avoid injury to shoulders or neck. Partners should maintain open communication about pressure levels, especially when adding resistance during training progressions. When transitioning from setup to finish, always release immediately when partner taps. Beginners should work under supervision of experienced practitioners or instructors who can correct technical errors before they become dangerous habits. The neck and cervical spine are vulnerable during front headlock positions, so avoid excessive cranking or twisting motions. Always ensure training partner understands how to tap from various positions before applying any submission setup.",

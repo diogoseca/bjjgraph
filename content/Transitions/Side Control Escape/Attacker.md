@@ -68,7 +68,7 @@ description: "How to execute Side Control Escape in BJJ. Systematic frame-based 
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Escaping side control, why turn your hips toward them instead of only shrimping for space?",
+      "name": "Side Control bottom: why turn your hips in rather than only shrimp?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Turning the hips toward the opponent is critical because guard recovery requires getting your knees between you and your opponent to insert knee shield or butterfly hooks. Simply creating linear space while remaining flat on your back allows the opponent to easily follow your movement and resettle their position, negating the space you created. By rotating the hips during the escape, you convert linear distance into the angular positioning needed for guard structure insertion. The hip rotation also changes the pressure dynamics - the opponent can no longer drive straight down through their chest onto yours, and must reorient their passing approach entirely."
@@ -76,7 +76,7 @@ description: "How to execute Side Control Escape in BJJ. Systematic frame-based 
     },
     {
       "@type": "Question",
-      "name": "What is the proper timing relationship between the bridge and the hip escape?",
+      "name": "Side Control bottom: when do you shrimp relative to the bridge?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The bridge and shrimp must be executed as a connected sequence with no pause between them. First, you bridge powerfully upward to momentarily disrupt the opponent's base and create initial space. The critical timing occurs when landing from the bridge - you must immediately execute the hip escape without resetting to flat position. This window lasts only 1-2 seconds before the opponent can resettle their weight. The bridge creates the opportunity by lifting the opponent's pressure, and the immediate shrimp capitalizes on it before they can react and close the space. Inserting any delay between bridge and shrimp wastes the window entirely."
@@ -84,7 +84,7 @@ description: "How to execute Side Control Escape in BJJ. Systematic frame-based 
     },
     {
       "@type": "Question",
-      "name": "How should you adjust your escape strategy when the opponent has achieved deep crossface control?",
+      "name": "Side Control bottom, deep crossface: which escape do you switch to?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When the opponent has deep crossface, continuing with the standard escape toward them becomes extremely difficult because the crossface prevents hip rotation in their direction. You should consider switching to ghost escape mechanics - turning away from opponent instead of toward them, creating space with far-side hip movement, then performing a granby roll or simply recovering to turtle before working back to guard. Alternatively, commit to intensive hand fighting using two-on-one grip breaks to strip the crossface before continuing the standard escape. Never fight directly against established crossface pressure with your neck; redirect your strategy to a different escape angle or remove the controlling grip first."
@@ -92,7 +92,7 @@ description: "How to execute Side Control Escape in BJJ. Systematic frame-based 
     },
     {
       "@type": "Question",
-      "name": "What is the purpose of maintaining frames throughout the entire escape sequence?",
+      "name": "Side Control bottom: what kind of frame do you keep throughout?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Frames serve multiple critical functions during side control escape: they prevent the opponent's weight from fully settling and crushing down on you, they maintain distance management creating the space necessary for hip movement, they provide structural leverage points for your bridges and shrimps, and they protect your neck from crossface and submission attempts. Importantly, frames are rigid skeletal structures using bone alignment, not muscular pushing efforts. Maintaining frames throughout the escape ensures you never give the opponent an opportunity to completely flatten you out and resettle. The transition between frames must be seamless - never remove one frame until the next structural barrier is already in place."
@@ -100,7 +100,7 @@ description: "How to execute Side Control Escape in BJJ. Systematic frame-based 
     },
     {
       "@type": "Question",
-      "name": "They shift to knee on belly as you create space — how do you adjust your escape?",
+      "name": "Side Control bottom, they shift to knee on belly: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When the opponent transitions to knee on belly, immediately redirect your frames to address the new threat rather than continuing the side control escape against empty space. Push against their knee with both hands while shrimping your hips toward the direction of their posted leg. The knee on belly position is inherently less stable than settled side control, which creates better guard recovery opportunities. If they commit to maintaining knee on belly, the space created allows you to potentially take their back as they focus on balance. The key is recognizing the transition early through the weight shift off your chest and adapting your frames immediately to the new pressure vector."
@@ -108,7 +108,7 @@ description: "How to execute Side Control Escape in BJJ. Systematic frame-based 
     },
     {
       "@type": "Question",
-      "name": "What indicators tell you the optimal moment to initiate your escape sequence?",
+      "name": "Side Control bottom: when do you start your escape?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The optimal escape windows occur when the opponent's weight shifts or their attention diverts. Specific tactile and visual indicators include: opponent reaching for a submission grip which lightens their hip pressure momentarily, opponent adjusting their base or switching their leg positioning to set up a transition, opponent moving toward north-south or mount which creates momentary instability during the shift, or opponent raising their head to survey the mat. You should feel for weight distribution changes through your frames - when pressure lifts even slightly from your hips, that is the cue to bridge. Avoid initiating when opponent has fully settled their weight with active crossface drive, as these attempts waste energy and fail against a stable base."

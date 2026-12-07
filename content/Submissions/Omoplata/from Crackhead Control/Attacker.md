@@ -68,7 +68,7 @@ description: "An omoplata from Crackhead Control requires releasing the reinforc
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Omoplata from Crackhead Control: what does recognize the high clinch require?",
+      "name": "Omoplata from Crackhead Control: what makes up the high clinch?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Begin as the bottom holder of the high two-leg clinch; the shoulder must still be separately isolated."
@@ -76,7 +76,7 @@ description: "An omoplata from Crackhead Control requires releasing the reinforc
     },
     {
       "@type": "Question",
-      "name": "Omoplata from Crackhead Control: what does release the reinforcement require?",
+      "name": "Omoplata from Crackhead Control: what happens to the second leg?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Open the reinforcing leg while retaining enough upper-body connection to organize the shoulder entry."
@@ -84,7 +84,7 @@ description: "An omoplata from Crackhead Control requires releasing the reinforc
     },
     {
       "@type": "Question",
-      "name": "Omoplata from Crackhead Control: what does isolate one arm require?",
+      "name": "Omoplata from Crackhead Control: how do you isolate one arm?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Bring the leg into the omoplata shoulder enclosure while keeping the opponent's wrist and upper arm controlled."
@@ -92,7 +92,7 @@ description: "An omoplata from Crackhead Control requires releasing the reinforc
     },
     {
       "@type": "Question",
-      "name": "Omoplata from Crackhead Control: what does build the finishing angle require?",
+      "name": "Omoplata from Crackhead Control: what builds the finishing angle?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Establish the body angle and hip control that stop the opponent from freely following the shoulder movement."
@@ -100,7 +100,7 @@ description: "An omoplata from Crackhead Control requires releasing the reinforc
     },
     {
       "@type": "Question",
-      "name": "Omoplata from Crackhead Control: what does load the shoulder gradually require?",
+      "name": "Omoplata from Crackhead Control: how do you load the shoulder?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Take up slack without bouncing or forcing the knee; stop before the shoulder is driven beyond its available range."
@@ -108,7 +108,7 @@ description: "An omoplata from Crackhead Control requires releasing the reinforc
     },
     {
       "@type": "Question",
-      "name": "Omoplata from Crackhead Control: what does release the whole enclosure require?",
+      "name": "Omoplata from Crackhead Control: in what order do you release the arm?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Stop at a tap or verbal signal, remove the joint pressure, and release the leg clamp so the arm can move freely."

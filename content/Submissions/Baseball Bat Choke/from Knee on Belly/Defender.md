@@ -56,7 +56,7 @@ description: "Complete defensive guide against the Baseball Bat Choke from Knee 
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do you recognize that a Baseball Bat Choke is being set up from Knee on Belly?",
+      "name": "Baseball Bat Choke from Knee on Belly: what first shows it's coming?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The primary recognition cue is the attacker's near hand releasing standard KOB control grips and reaching across your body toward the far-side collar with a palm-up orientation. They may also increase knee pressure immediately before the reach to provoke a hand reaction from you. A secondary cue is the attacker threading fingers behind your neck through the collar fabric. Early recognition at the first-grip stage is critical because defense becomes exponentially harder once both grips are established."
@@ -64,7 +64,7 @@ description: "Complete defensive guide against the Baseball Bat Choke from Knee 
     },
     {
       "@type": "Question",
-      "name": "What is the safest way to tap to the Baseball Bat Choke from Knee on Belly?",
+      "name": "Baseball Bat Choke from Knee on Belly: how do you tap safely?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Tap clearly and immediately using any available method: verbal tap saying 'tap' loudly, physical hand tap on the attacker's body or the mat with at least two distinct taps, or foot tap on the mat if hands are trapped. The critical safety principle is to tap early when you recognize the choke is locked — once both deep grips are set and the spin is complete, do not wait for the choke to fully engage before tapping. Blood chokes cause unconsciousness within seconds, so a delayed tap can result in going to sleep. If you cannot physically tap, going limp signals distress."
@@ -72,7 +72,7 @@ description: "Complete defensive guide against the Baseball Bat Choke from Knee 
     },
     {
       "@type": "Question",
-      "name": "What defensive options are available against the Baseball Bat Choke from Knee on Belly?",
+      "name": "Baseball Bat Choke from Knee on Belly: what is your main defense?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The primary defense is two-on-one grip stripping on the first collar grip before the second grip is established. This requires recognizing the collar reach early and committing both hands to grip fighting despite the knee pressure. The secondary defense is turning into the attacker to close the collar access angle. The tertiary defense is hip escaping during the spin transition when the attacker lifts their knee, recovering guard before the spin completes. After the spin is complete with deep grips, there is no effective defense — only the tap."
@@ -80,7 +80,7 @@ description: "Complete defensive guide against the Baseball Bat Choke from Knee 
     },
     {
       "@type": "Question",
-      "name": "Why is it a critical error to turn away from the attacker when defending the Baseball Bat Choke?",
+      "name": "Baseball Bat Choke defense: what does turning away expose?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Turning away from the attacker exposes the far-side collar completely, making it effortless for them to thread a deep palm-up grip behind your neck. The natural instinct under knee pressure is to turn away from the pain, but this reaction directly enables the choke setup. The correct response is to turn toward the attacker, closing the collar angle and potentially establishing an underhook. Turning in reduces the available collar fabric and makes grip insertion significantly more difficult for the attacker."
@@ -88,7 +88,7 @@ description: "Complete defensive guide against the Baseball Bat Choke from Knee 
     },
     {
       "@type": "Question",
-      "name": "At what point should you abandon escape attempts and simply tap to this choke?",
+      "name": "Baseball Bat Choke, defending: when do you stop escaping and tap?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "You should tap immediately once both collar grips are deep (knuckles behind neck) and the attacker has completed the spin with their chest on the mat. At this stage, the torsional force through the collar is locked by the attacker's body position and gravity — no amount of grip fighting or bridging will release it. Continuing to fight past this point risks losing consciousness within 5-8 seconds. Training the discipline to tap at this recognition point is essential for long-term safety and allows you to reset and work on earlier defensive timing."

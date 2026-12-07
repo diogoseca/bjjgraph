@@ -76,7 +76,7 @@ description: "Learn to execute the kneebar finish from established kneebar contr
     },
     {
       "@type": "Question",
-      "name": "Your opponent holds a strong bent-knee defense in kneebar control: what avoids a stalemate?",
+      "name": "Kneebar Control, they hold a bent-knee defense: what attack next?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "After 10 seconds of unsuccessful posture breaking, transition to an alternate attack rather than forcing the kneebar. Redirect your grip toward the foot for a toe hold, which attacks a different joint and forces the opponent to change their defensive posture. Alternatively, use the kneebar threat to create a reaction that opens pathways to heel hook by adjusting leg entanglement. Continuing to force against a locked defense wastes energy and reduces subsequent attack effectiveness."
@@ -84,7 +84,7 @@ description: "Learn to execute the kneebar finish from established kneebar contr
     },
     {
       "@type": "Question",
-      "name": "What control requirements must be established before committing to the kneebar finish?",
+      "name": "Kneebar Control, top: what control do you need before you finish?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Before committing to the finish, you must have: tight arm control around the lower leg near the ankle with elbows squeezed together, hips positioned directly against the back of the opponent's knee with no gap, at least one leg entangling the opponent's body to prevent hip rotation, and the opponent's defensive posture at least partially compromised through initial pulling pressure. Attempting the finish without these prerequisites results in low-percentage attacks that waste positional advantage."
@@ -92,7 +92,7 @@ description: "Learn to execute the kneebar finish from established kneebar contr
     },
     {
       "@type": "Question",
-      "name": "At what point during the kneebar extension does the opponent reach the point of no escape?",
+      "name": "Kneebar: at what extension and hip position can they no longer escape?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The point of no escape occurs when the opponent's leg has been straightened past approximately 160 degrees of extension while the attacker maintains tight hip connection and arm control. Once the leg passes this threshold with hips driving forward, the opponent cannot generate enough hamstring force to re-bend the knee against the attacker's full-body leverage. Before this point, defensive options remain viable. After this point, the tap becomes inevitable and the attacker must apply pressure slowly to allow time for the tap signal."
@@ -100,7 +100,7 @@ description: "Learn to execute the kneebar finish from established kneebar contr
     },
     {
       "@type": "Question",
-      "name": "How do you adjust your grip if your opponent rotates their foot during the kneebar finish?",
+      "name": "Kneebar finish, they rotate their foot: how do you adjust your grip?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When the opponent rotates their foot, tighten elbow squeeze to prevent further rotation and adjust your grip to track the movement. If the foot rotates inward (toward your body), maintain kneebar angle by following with slight hip adjustment. If the foot rotates outward, this may expose the heel—consider transitioning to heel hook if the rotation is significant. The key is preventing the rotation from converting your hyperextension angle into a less threatening rotational angle where the knee joint has more tolerance."
@@ -108,7 +108,7 @@ description: "Learn to execute the kneebar finish from established kneebar contr
     },
     {
       "@type": "Question",
-      "name": "What are the most dangerous finishing errors that could injure a training partner?",
+      "name": "Kneebar finish, attacker: what is the most dangerous training error?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The most dangerous errors are: jerking or spiking the extension rather than applying progressive pressure, continuing to apply pressure after receiving a tap signal, using competition-speed finishing in training, and failing to recognize that the submission is locked before full extension. The knee joint can sustain permanent damage in under one second of uncontrolled hyperextension. Always apply pressure over a minimum 3-5 second window in training and release immediately upon any tap, verbal signal, or distress vocalization."

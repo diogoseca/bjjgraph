@@ -84,7 +84,7 @@ description: "How to execute Grip Break in BJJ. Attacking perspective with setup
     },
     {
       "@type": "Question",
-      "name": "Why must you re-grip or create distance right after breaking your opponent's grip?",
+      "name": "Grip Break: what must you do right after breaking their grip?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Breaking a grip creates only a momentary window of advantage that lasts 1-2 seconds. If you don't capitalize on this window by establishing your own superior grips or creating distance with frames, your opponent will simply re-establish their grips and you've wasted energy without gaining any tactical advantage. The follow-up action is what transforms a grip break from a defensive reaction into an offensive opportunity."
@@ -92,7 +92,7 @@ description: "How to execute Grip Break in BJJ. Attacking perspective with setup
     },
     {
       "@type": "Question",
-      "name": "How should you prioritize which grips to break when an opponent has multiple grips established?",
+      "name": "Grip Break, they have several grips: which grip do you break first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Prioritize breaking grips based on three factors: which grips most directly threaten your position, which grips prevent your intended technique, and which grips enable your opponent's most dangerous attacks. Generally, collar grips that break your posture, sleeve grips that prevent your frames, and pant grips near your knees that enable passing take highest priority. The specific priority depends on your position and tactical goals."
@@ -100,7 +100,7 @@ description: "How to execute Grip Break in BJJ. Attacking perspective with setup
     },
     {
       "@type": "Question",
-      "name": "From open guard bottom, when should you break a deep cross-collar grip pulling you down?",
+      "name": "Open Guard bottom, deep cross-collar grip: when do you break it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The optimal timing is immediately, before the grip consolidates into full posture control. As soon as you feel the collar grip tighten and pressure begin on your neck, bring both hands to their gripping wrist and push their hand down toward your belt line while simultaneously extending your spine and framing with your legs. Waiting even 2-3 seconds allows them to establish head control and compound the grip with their other hand, making the break exponentially harder."
@@ -108,7 +108,7 @@ description: "How to execute Grip Break in BJJ. Attacking perspective with setup
     },
     {
       "@type": "Question",
-      "name": "Your opponent switches sleeve to collar as you start a two-on-one break. How do you adjust?",
+      "name": "Two-on-one Grip Break, they switch sleeve to collar: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately redirect your two-on-one to address the new collar grip since collar grips are almost always higher priority than sleeve grips due to posture and choke threats. Use the hand closest to their switching hand to intercept and control their wrist before the collar grip consolidates. The key is tracking their hand during the switch rather than completing the now-irrelevant sleeve break. This read-and-react ability separates intermediate from advanced grip fighters."

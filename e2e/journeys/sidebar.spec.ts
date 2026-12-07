@@ -273,6 +273,10 @@ test("@curated Practice and Last rolls open their views, and the brand leads bac
 // leaves the browser no common target, so no click is dispatched at all. Nothing changed, nothing is written.
 // Until v1.278.0 the press landed on the "N due" pill; the pill left the drawer (U171 a), so it lands on the row's
 // count, the part `_paintTrain` rewrites.
+// THE SEEDED ROW'S KEY (this test and two below, the same seed): a card's progress is keyed by `cardKey(c)` (CARD1-S2), which
+// is its `k` once its question was reworded, NOT `qhash(c.q)`. They keyed by `qhash(q)` until WORD1 B4 (v1.369.0) reworded
+// 3-4 Mount Top's first card (k 4515ff4a, qhash 90a1ccaa): the row then sat under a key no card has, nothing was owed, and
+// "the closed drawer's icon wears an amber dot" went red (dueCount 0; 1 under cardKey, measured on that wire).
 test("a repaint between pressing Practice and releasing it does not swallow the press", async ({ page }) => {
   const j = journey(page)
   await j.boot("/")
@@ -280,7 +284,7 @@ test("a repaint between pressing Practice and releasing it does not swallow the 
     const a = (window as W).__neural, day = a._epochDay()
     const key = Object.keys(a.flashcards.decks).find((k: string) => k.endsWith("|Top") && a._deckCardCount(a.flashcards.decks[k]) >= 2)
     await a.hydrateDecks([key])
-    a.srs = { [key]: { [a.qhash(a._cardsOf(a.flashcards.decks[key])[0].q)]: [day - 1, 3, day - 4] } }
+    a.srs = { [key]: { [a.cardKey(a._cardsOf(a.flashcards.decks[key])[0])]: [day - 1, 3, day - 4] } }
   })
   await openDrawer(j, page)
   const pill = (await j.boxOf('[data-explore-stats] [data-b="due"] .ng-dr-tail', "Practice's count, the part a repaint rewrites"))
@@ -455,7 +459,7 @@ test.describe("phone 390x844", () => {
       const a = (window as W).__neural, day = a._epochDay()
       const key = Object.keys(a.flashcards.decks).find((k: string) => k.endsWith("|Top") && a._deckCardCount(a.flashcards.decks[k]) >= 2)
       await a.hydrateDecks([key])
-      a.srs = { [key]: { [a.qhash(a._cardsOf(a.flashcards.decks[key])[0].q)]: [day - 1, 3, day - 4] } }
+      a.srs = { [key]: { [a.cardKey(a._cardsOf(a.flashcards.decks[key])[0])]: [day - 1, 3, day - 4] } }
     })
     await openDrawer(j, page)
       await j.knowsPlanMoves()   // L2 (v1.292.0): a place's moves come before its cards; this journey is about the cards
@@ -645,7 +649,7 @@ test.describe("phone 390x844", () => {
       const a = (window as W).__neural, day = a._epochDay()
       const key = Object.keys(a.flashcards.decks).find((k: string) => k.endsWith("|Top") && a._deckCardCount(a.flashcards.decks[k]) >= 2)
       await a.hydrateDecks([key])
-      a.srs = { [key]: { [a.qhash(a._cardsOf(a.flashcards.decks[key])[0].q)]: [day - 1, 3, day - 4] } }
+      a.srs = { [key]: { [a.cardKey(a._cardsOf(a.flashcards.decks[key])[0])]: [day - 1, 3, day - 4] } }
       a.updateAccountUI()
     })
     await expect(dot, "a review owed: the dot").toBeVisible()

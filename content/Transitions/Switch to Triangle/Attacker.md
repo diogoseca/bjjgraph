@@ -74,7 +74,7 @@ description: "How to execute Switch to Triangle in BJJ. Attacking perspective wi
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why is creating a 45-90 degree hip angle essential before executing the switch to triangle?",
+      "name": "Switch to Triangle: why do you need a 45-90 degree hip angle first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Creating a hip angle is essential because it positions your body perpendicular to your opponent's torso, providing the geometric leverage necessary for your leg to effectively cross their neck and shoulder. Without this angle, your leg either cannot reach properly or crosses too low on their back, resulting in a weak triangle lacking compression mechanics. The angle also prevents the opponent from maintaining center position and using posture to defend. Attempting the triangle from a flat, square position is one of the most common errors and rarely succeeds against trained practitioners because the choking geometry requires offset alignment."
@@ -82,7 +82,7 @@ description: "How to execute Switch to Triangle in BJJ. Attacking perspective wi
     },
     {
       "@type": "Question",
-      "name": "They pull their arm free from your armbar—what is the timing window for the triangle switch?",
+      "name": "Armbar to Triangle, arm pulled free: how long is your window?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The optimal timing window is the 1-2 second period immediately after they retract their arm but before they re-establish posture and base. During this window, their arm is moving backward (creating the one-arm-in configuration), their weight is shifting (compromising base), and their attention is focused on the arm they just freed rather than the new threat developing at their neck. You must already have your hip angle partially established from the armbar attempt, and your overhook or head control must be in place before they fully withdraw. Waiting even slightly too long allows them to reconnect their defensive structure."
@@ -90,7 +90,7 @@ description: "How to execute Switch to Triangle in BJJ. Attacking perspective wi
     },
     {
       "@type": "Question",
-      "name": "What control points should you maintain during the transition to prevent opponent escape?",
+      "name": "Switch to Triangle: what control do you keep during the transition?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "You must maintain at least one strong control point throughout the entire transition: an overhook on their defending arm, head control with your hand cupping behind their skull, or a deep collar grip pulling their posture forward. These anchors serve multiple purposes - they break posture preventing escape, they provide a base for your hip movement during angle creation, and they limit the opponent's ability to circle away or stack. The critical rule is never having zero control points active simultaneously. Establish the new grip before releasing the old one, creating a seamless chain of control through the transition."
@@ -98,7 +98,7 @@ description: "How to execute Switch to Triangle in BJJ. Attacking perspective wi
     },
     {
       "@type": "Question",
-      "name": "Your opponent begins stacking you as you attempt to lock the triangle - how do you adjust?",
+      "name": "Switch to Triangle, they start stacking you: how do you adjust?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately post on your elbow to prevent your back from going flat, which is the prerequisite for a successful stack pass. Create frames with your free hand against their hip or thigh to resist forward pressure. Use your bottom leg to push their hip away, creating space that prevents the stack from compressing your position. If the stack becomes severe, follow their forward momentum into an omoplata by releasing the triangle lock and swimming your leg over their shoulder, or use the stacking energy to sweep them forward. Never stubbornly hold a triangle while being stacked flat - transition or adjust before you lose positional control entirely."
@@ -106,7 +106,7 @@ description: "How to execute Switch to Triangle in BJJ. Attacking perspective wi
     },
     {
       "@type": "Question",
-      "name": "What is the most critical hip movement when switching from an armbar attempt to the triangle?",
+      "name": "Armbar to Triangle switch: what is the most critical hip movement?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The most critical hip movement is the lateral hip escape (shrimp) to the side opposite your choking leg, combined with a pivot that rotates your hips from the armbar angle into the triangle angle. During the armbar, your hips are angled to isolate the arm. For the triangle, you need to redirect that angle so your hips face perpendicular to the opponent's centerline with your choking leg positioned to cross their neck. This is not simply a leg movement - it requires driving off your bottom foot on the mat or their hip to generate the rotational force. Without this hip pivot, you end up trying to force the triangle from the armbar angle, which produces a weak, easily defended position."
@@ -114,7 +114,7 @@ description: "How to execute Switch to Triangle in BJJ. Attacking perspective wi
     },
     {
       "@type": "Question",
-      "name": "What grip adjustments are required when switching from a kimura attack to the triangle?",
+      "name": "Kimura to Triangle: how do you adjust your grips during the switch?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When switching from kimura, you must transition from the figure-four wrist-and-arm grip to a head control or overhook anchor. Release the wrist grip last - your overhook on their arm from the kimura becomes your primary control point during the switch. As you release their wrist, immediately cup the back of their head or grip their collar to pull their posture down. The overhook you already have from the kimura position provides excellent control during the hip angle change. The common error is releasing both kimura grips simultaneously, which gives the opponent a free moment to posture and reset."

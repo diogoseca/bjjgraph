@@ -250,7 +250,7 @@
     ],
     "flashcards": [
       {
-        "question": "Why must you shift weight to the mounted side before extracting the posting leg?",
+        "question": "Mount to 3-4 Mount: what do you do before extracting the posting leg?",
         "answer": "The weight shift ensures the opponent feels increased pressure during the transition rather than a momentary reduction in control. Without loading weight onto the mounted side first, extracting a leg creates a pressure vacuum that gives the opponent a window for hip escape or frame insertion. The weight transfer also pre-loads the mounted knee for the consolidation drive that follows extraction, making the entire sequence feel like one continuous pressure application rather than a disjointed position change.",
         "answer_line": "Shift weight first, no vacuum",
         "distractors": {
@@ -261,10 +261,11 @@
           "trap": [
             "Skip the shift, extract instantly"
           ]
-        }
+        },
+        "id": "f3b6f0ea"
       },
       {
-        "question": "Your mounted opponent tucks both elbows against collar chokes: how does that open 3-4 Mount?",
+        "question": "Mount, they tuck both elbows against chokes: why does 3-4 Mount work?",
         "answer": "When both elbows are tucked tight, the opponent's arms are committed to neck defense and cannot establish frames or grips to exploit your base change. Their tight arm positioning also means they cannot insert knee shields during the extraction window. This defensive posture creates an ideal transition opportunity because the primary counters to the 3-4 Mount entry—framing, gripping your leg, and knee insertion—are all neutralized by their elbow-tight position. Transition to 3-4 Mount, then attack the Americana or armbar that their elbow position exposes.",
         "answer_line": "Arms committed, no counters",
         "distractors": {
@@ -275,10 +276,11 @@
           "trap": [
             "Attack the choke harder instead"
           ]
-        }
+        },
+        "id": "588f8163"
       },
       {
-        "question": "For the 3-4 Mount knee extraction, what is the difference between a high and low arc, and why?",
+        "question": "3-4 Mount knee extraction: which arc keeps you tight to their hip?",
         "answer": "A high-arc extraction lifts the knee upward and over the opponent's hip, creating visible space between your body and theirs that telegraphs the movement and allows frame insertion. A low-arc extraction slides the knee outward along the mat surface, maintaining proximity to the opponent's body throughout the movement. The low arc matters because it preserves the seal between your hip and their torso, preventing the gap that experienced opponents exploit for knee shield insertion or hip escape initiation. The difference in outcome is significant—high-arc extraction fails against competent defenders approximately twice as often as low-arc technique.",
         "answer_line": "Low arc, stay glued to hip",
         "distractors": {
@@ -289,10 +291,11 @@
           "trap": [
             "Lift knee high and fast"
           ]
-        }
+        },
+        "id": "d2a3a804"
       },
       {
-        "question": "They hip escape right as you extract your right leg for 3-4 Mount: what is your response?",
+        "question": "3-4 Mount, they hip escape as you extract your leg: what do you do?",
         "answer": "Immediately abort the extraction and drive both knees back inside to standard mount. Drop your hips and flatten your weight onto their torso to kill the hip escape momentum. Re-establish settled mount pressure, then wait for the opponent to settle before reattempting. Continuing the extraction into an active hip escape compounds their movement with your base change, creating a high probability of losing mount entirely. The correct response is always to prioritize position retention over completing a transition that has been countered.",
         "answer_line": "Abort, drive knees back in",
         "distractors": {
@@ -303,10 +306,11 @@
           "trap": [
             "Chase the hip escape sideways"
           ]
-        }
+        },
+        "id": "c8a94b65"
       },
       {
-        "question": "Which controlling grip provides the most security during the transition, and why?",
+        "question": "Mount to 3-4 Mount: which control gives the most security?",
         "answer": "The crossface (underhook with shoulder pressure into their jaw) provides the most security because it controls head position, prevents turning, restricts hip escape on the crossface side, and does not require hand positioning that interferes with the leg extraction. Collar grips are effective but can be stripped during the transition. Wrist pins work but limit your own posting ability. The crossface establishes a structural control point that maintains pressure independent of your lower body configuration, making it the ideal anchor for the base change.",
         "answer_line": "Crossface controls the head",
         "distractors": {
@@ -317,10 +321,11 @@
           "trap": [
             "Underhook their far leg"
           ]
-        }
+        },
+        "id": "bc3f59dc"
       },
       {
-        "question": "How do you decide which leg to extract for the 3-4 Mount configuration?",
+        "question": "3-4 Mount, top: which leg do you extract?",
         "answer": "Extract the leg on the side where the opponent is directing their defensive energy and frames. If they are framing strongly on your left side, extract your right leg and post it, keeping your left knee mounted on their weaker defensive side. This principle ensures your mounted knee faces minimal resistance while the posted leg is on the side where the opponent has already committed their defensive structure. Additionally, consider your intended follow-up attack—if you want to set up an armbar on their right arm, mount with your left knee and post your right leg to create the correct angle.",
         "answer_line": "Extract toward their framing side",
         "distractors": {
@@ -331,10 +336,11 @@
           "trap": [
             "Extract whichever leg is closer"
           ]
-        }
+        },
+        "id": "d9288eca"
       },
       {
-        "question": "What happens if you attempt the transition when the opponent is actively bridging?",
+        "question": "Mount to 3-4 Mount, they bridge hard: what do you do before changing?",
         "answer": "Changing your base configuration during an active bridge is extremely dangerous because you are voluntarily reducing your contact points while the opponent is generating maximum upward force. The bridge displaces your center of gravity upward while the leg extraction removes one of your stabilizing contact points simultaneously, creating compounding instability. The likely result is losing mount entirely—either through a successful bridge-and-roll reversal or the opponent creating enough space to recover half guard or full guard. Always wait for the bridge to fail and the opponent to settle before initiating the transition.",
         "answer_line": "Wait for bridge to settle",
         "distractors": {
@@ -345,10 +351,11 @@
           "trap": [
             "Change base mid-bridge"
           ]
-        }
+        },
+        "id": "bf9f1ecd"
       },
       {
-        "question": "After completing the transition to 3-4 Mount, what is the most important consolidation action?",
+        "question": "3-4 Mount, just arrived: what is your first consolidation action?",
         "answer": "Driving the remaining mounted knee deeper into the opponent's ribs or armpit is the most critical consolidation action. This wedging motion eliminates any residual space created during the transition window and establishes the characteristic directional pressure of 3-4 Mount. Without this consolidation drive, the mounted side remains loose enough for the opponent to insert frames or begin shrimp escapes. The knee drive should be combined with forward chest pressure to create a heavy, settled position before considering any subsequent attacks or transitions.",
         "answer_line": "Drive mounted knee in deep",
         "distractors": {
@@ -359,10 +366,11 @@
           "trap": [
             "Immediately hunt the submission"
           ]
-        }
+        },
+        "id": "0a8ae684"
       },
       {
-        "question": "They frame on your hip as you enter 3-4 Mount: do you abandon the transition or continue?",
+        "question": "3-4 Mount, they frame on your hip: what decides whether you continue?",
         "answer": "It depends on frame depth. A shallow frame where the hand contacts your hip without significant extension can be driven through by increasing hip pressure and completing the knee extraction—the posted foot will restore your base before the frame becomes problematic. However, a deep frame where the opponent has their forearm wedged between your hip and their body with elbow-to-knee connection creates structural space that will widen as you extract. In this case, abandon the transition, strip or collapse the frame using crossface pressure and wrist control, re-settle standard mount, then reattempt once the frame is neutralized.",
         "answer_line": "Depends on frame depth",
         "distractors": {
@@ -373,10 +381,11 @@
           "trap": [
             "Ignore the frame and speed up"
           ]
-        }
+        },
+        "id": "6e18ec85"
       },
       {
-        "question": "How do the reaction-based and grip-first entries to 3-4 Mount differ in timing and risk?",
+        "question": "3-4 Mount: how do reaction and grip-first entries differ in risk?",
         "answer": "The grip-first variant establishes control before the transition begins, making the extraction safer but potentially alerting the opponent to a positional change through the grip itself. The reaction-based variant uses a submission threat to freeze the opponent's hips and occupy their arms, creating a distraction window for leg extraction. The reaction-based entry carries higher risk because it requires committing to a credible submission feint while simultaneously executing the base change—if the opponent does not react to the feint, you may find yourself mid-extraction without the expected freeze. The grip-first variant is more reliable against all opponents, while the reaction-based variant is more effective specifically against experienced defenders who counter grip establishment.",
         "answer_line": "Feint freezes, grip is safer",
         "distractors": {
@@ -387,7 +396,8 @@
           "trap": [
             "Skip both grip and feint"
           ]
-        }
+        },
+        "id": "5c42a6bc"
       }
     ],
     "safety_considerations": "The Transition to 3-4 Mount is a positional adjustment with low inherent injury risk. However, practitioners should avoid driving the posted knee into training partners with excessive force during the consolidation phase, as concentrated knee pressure on the ribcage can cause bruising or rib injuries. During drilling, communicate with your partner about pressure levels and avoid full competition intensity on the knee drive until both practitioners are comfortable with the position. The primary safety concern is the bottom player's breathing—heavy chest pressure combined with a tight mounted knee can restrict breathing significantly, so monitor your partner for distress signals and allow breathing space during extended drilling sessions.",

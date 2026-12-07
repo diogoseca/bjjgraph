@@ -76,7 +76,7 @@ description: "How to execute Gift Wrap Control in BJJ. Attacking perspective wit
     },
     {
       "@type": "Question",
-      "name": "What grip do you secure after threading the opponent's arm across their throat?",
+      "name": "Gift Wrap, arm threaded across their throat: what grip do you secure?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "After threading their arm, you reach under their tricep and grab your own bicep (creating a figure-four lock) or grip their far shoulder for deeper control. This secures the wrapped arm and prevents them from straightening or recovering it."
@@ -84,7 +84,7 @@ description: "How to execute Gift Wrap Control in BJJ. Attacking perspective wit
     },
     {
       "@type": "Question",
-      "name": "Your opponent posts their far hand on your hip as you attempt the wrap—what adjustment do you make?",
+      "name": "Gift Wrap, they post their far hand on your hip: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When they post on your hip, the wrap is not available. Maintain Kuzure Kesa Gatame pressure and wait. Their posting arm will eventually tire or they will reach toward you to attempt an escape. That reaching motion creates the wrap opportunity. Alternatively, attack the posted arm with americana or kimura pressure."
@@ -92,7 +92,7 @@ description: "How to execute Gift Wrap Control in BJJ. Attacking perspective wit
     },
     {
       "@type": "Question",
-      "name": "Why must the wrapped arm cross the opponent's throat rather than their chest?",
+      "name": "Gift Wrap: what does crossing their throat do that the chest does not?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Crossing the throat maximizes control by restricting breathing and creating discomfort that limits defensive movement. Chest placement allows relatively free breathing and space to work frames. The throat position also sets up collar chokes and adds psychological pressure that makes opponents more likely to give up position."
@@ -108,7 +108,7 @@ description: "How to execute Gift Wrap Control in BJJ. Attacking perspective wit
     },
     {
       "@type": "Question",
-      "name": "Your opponent straightens their far arm explosively as you begin the wrap—how do you respond?",
+      "name": "Gift Wrap, they explosively straighten their far arm: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Convert immediately to armbar or americana. Their defensive straightening exposes the arm for submission. Do not chase the wrap against an extended arm—the straightening is actually a mistake that creates a better opportunity. Secure the extended wrist and transition to the submission appropriate for their arm angle."

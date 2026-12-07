@@ -56,7 +56,7 @@ description: "Defend the toe hold from Outside Ashi-Garami in BJJ. Recognition c
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest cue that they are attacking a toe hold from outside ashi top?",
+      "name": "Outside Ashi, they attack a toe hold: what is the earliest cue?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is the opponent redirecting their hands away from their normal defensive positioning—protecting their trapped leg or maintaining frames—and reaching toward your feet. Specifically, watch for their near-side hand moving toward the ball of your foot or your toes. This hand movement precedes the figure-four establishment by 1-2 seconds, providing a critical defensive window where grip prevention is straightforward. The physical sensation of your foot being cupped or gripped is the secondary cue, but by that point you are already behind in the defensive sequence."
@@ -64,7 +64,7 @@ description: "Defend the toe hold from Outside Ashi-Garami in BJJ. Recognition c
     },
     {
       "@type": "Question",
-      "name": "Toe hold defense: how do you balance stripping the grip against keeping your own entanglement?",
+      "name": "Toe hold defense: how do you split grip stripping and your hooks?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The correct priority depends on the toe hold's progression stage. If you detect the grip attempt early before figure-four establishment, you can often strip the grip with one hand while maintaining your entanglement with your legs—no positional sacrifice needed. If the figure-four is locked but rotation has not started, address it immediately by stripping the cupping hand while keeping your hooks active. Only abandon your entanglement entirely if the toe hold is fully locked with active rotation that you cannot relieve through hip rotation or grip stripping. Critically, the opponent's commitment to the toe hold actually creates advancement opportunities because their hands leave their defensive positioning."
@@ -72,7 +72,7 @@ description: "Defend the toe hold from Outside Ashi-Garami in BJJ. Recognition c
     },
     {
       "@type": "Question",
-      "name": "At what point should you tap to a toe hold rather than continuing to defend?",
+      "name": "Toe hold, defending: when should you tap rather than keep defending?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Tap immediately when you feel sharp rotational pain in your ankle or knee that you cannot relieve through hip rotation or grip fighting within 2-3 seconds of continuous effort. The toe hold's primary danger is its ability to cause structural ligament damage before pain becomes unbearable—the ankle's structural failure threshold and pain threshold are dangerously close. If the figure-four is fully locked, your foot is pressed against their chest, and your hip rotation is blocked by their leg control, the structural risk is extreme and the submission is essentially complete. In training, always err heavily on the side of tapping early. No training roll justifies ligament surgery."
@@ -80,7 +80,7 @@ description: "Defend the toe hold from Outside Ashi-Garami in BJJ. Recognition c
     },
     {
       "@type": "Question",
-      "name": "What best escapes a partially applied toe hold once rotation has already begun?",
+      "name": "Toe hold, defending, rotation already started: what escapes it best?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Rotating your hips in the same direction the opponent is twisting your foot provides the most immediate pressure relief because it collapses the rotational angle between your foot and your leg. This hip rotation buys critical time to strip the figure-four grip. Combine the hip rotation with two-on-one grip fighting targeting the cupping hand (the hand wrapped around your toes and ball of foot) specifically. Once you break that cupping grip, the figure-four loses its structural integrity and you can retract your foot. The combination of hip rotation plus targeted grip stripping is significantly more effective than either technique applied alone."
@@ -88,7 +88,7 @@ description: "Defend the toe hold from Outside Ashi-Garami in BJJ. Recognition c
     },
     {
       "@type": "Question",
-      "name": "How can you use the opponent's toe hold attempt to advance your own leg entanglement position?",
+      "name": "Outside Ashi, they attack your toe: how do you advance your legs?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When the opponent commits both hands to the toe hold, they remove their hands from defensive hip positioning and frame structures that were preventing your advancement. This creates a window to advance your leg entanglement from Outside Ashi to Inside Ashi-Garami or even toward Saddle. Thread your inside leg deeper into the inside space while their attention and grip resources are focused on your foot. The advancement often forces them to abandon the toe hold entirely to address the worsening entanglement threatening a higher-percentage heel hook. This counter-advancement is the highest-level defensive response because it transforms their offense into your positional improvement."
@@ -96,7 +96,7 @@ description: "Defend the toe hold from Outside Ashi-Garami in BJJ. Recognition c
     },
     {
       "@type": "Question",
-      "name": "Which structures does a toe hold endanger, and how should that shape your defensive urgency?",
+      "name": "Toe hold, defending: which joints are at risk?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The toe hold threatens the lateral ankle ligaments (anterior talofibular, calcaneofibular) through direct rotational force, plus the metatarsal joints through compression and twist. Critically, rotational torque transmits through the tibial-fibular connection to the knee, threatening the MCL and meniscus. This multi-joint kinetic chain means that even if your ankle feels manageable, your knee may be approaching structural failure simultaneously. You cannot rely solely on ankle pain as your warning system. If you feel any rotational pressure that you cannot immediately relieve through hip rotation or grip fighting, treat it as an emergency requiring instant defensive response or immediate tap."

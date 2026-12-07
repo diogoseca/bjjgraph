@@ -244,7 +244,7 @@
         "id": "bceb482c"
       },
       {
-        "question": "Your opponent keeps their arms tight to their body - how do you create the Gift Wrap entry?",
+        "question": "Gift Wrap from High Mount, arms tight: how do you enter?",
         "answer": "Use submission feints to force defensive arm extension. Attack an Ezekiel choke, collar choke, or americana - any threat that forces them to use their arms defensively. As they push on your attacking arm or extend to create frames, immediately abandon the submission attempt and attack the exposed arm for the Gift Wrap. Their defensive reaction creates the arm isolation you need.",
         "answer_line": "Feint submissions, then trap arm",
         "distractors": {
@@ -255,10 +255,11 @@
           "trap": [
             "Grip fight the wrist directly"
           ]
-        }
+        },
+        "id": "6312607a"
       },
       {
-        "question": "What is the critical relationship between mount control and the Gift Wrap Transition?",
+        "question": "Gift Wrap from High Mount: what must you keep first?",
         "answer": "Mount control must be maintained throughout the transition - the Gift Wrap is an enhancement to mount, not a replacement for it. Your knees must stay tight near their armpits, your weight must stay forward, and your hips must stay heavy. If you neglect mount fundamentals while focusing on the arm trap, you risk losing the entire position. Establish solid mount first, then add the arm trap while maintaining all mount control principles.",
         "answer_line": "Keep mount fundamentals first",
         "distractors": {
@@ -269,10 +270,11 @@
           "trap": [
             "Loosen knees to reach the arm"
           ]
-        }
+        },
+        "id": "cd401843"
       },
       {
-        "question": "They grip-fight your wrist control as you thread from high mount: what adjustment do you make?",
+        "question": "High Mount Gift Wrap, they grip-fight your wrist: what do you do?",
         "answer": "Their grip fighting on your wrist control hand is occupying their free arm. Threaten their exposed neck with your threading arm side - this forces a defensive priority shift. They must choose between continuing to fight your wrist grip or defending their neck. Either choice opens an opportunity: if they release your wrist to defend neck, complete the wrap immediately. If they continue grip fighting, attack the neck.",
         "answer_line": "Threaten neck to shift priority",
         "distractors": {
@@ -283,10 +285,11 @@
           "trap": [
             "Release wrist to grab the collar"
           ]
-        }
+        },
+        "id": "c7d48f7f"
       },
       {
-        "question": "How do you respond when the opponent bridges explosively during the Gift Wrap entry?",
+        "question": "Gift Wrap entry, they bridge explosively: how do you respond?",
         "answer": "Post your free hand wide toward their head to create a stable tripod base while driving your hips down into their chest. The key is anticipating the bridge and loading your weight forward before they complete the explosive movement. If you're already committed to the threading, continue the wrap - your forward pressure should absorb their bridge. Use their settling movement after the bridge fails to complete the arm trap.",
         "answer_line": "Post wide, drive hips down",
         "distractors": {
@@ -297,10 +300,11 @@
           "trap": [
             "Post hands on the mat behind you"
           ]
-        }
+        },
+        "id": "7d8d9faf"
       },
       {
-        "question": "Why is high mount better than standard mount for entering the Gift Wrap?",
+        "question": "Gift Wrap entry: what does High Mount give you over standard mount?",
         "answer": "High Mount positions your body higher on the opponent's chest, putting your arms in optimal position to thread under their armpits without having to reach up. The elevated position also creates more downward pressure on their upper body, making arm recovery more difficult once the trap is established. Additionally, High Mount restricts their hip mobility more severely, reducing their ability to bridge during your transition attempt.",
         "answer_line": "Arms align to thread armpits",
         "distractors": {
@@ -311,10 +315,11 @@
           "trap": [
             "Lower base for better balance"
           ]
-        }
+        },
+        "id": "cd526460"
       },
       {
-        "question": "After establishing Gift Wrap, your opponent begins turning toward you - how do you capitalize?",
+        "question": "Gift Wrap in mount, they turn toward you: what do you do?",
         "answer": "Their turn toward you is actually an opportunity rather than an escape. Follow their rotation while maintaining the Gift Wrap arm control and transition to Technical Mount or back control. Use your hooks to guide their rotation rather than fighting it. The arm trap remains intact throughout the transition, and you end in an even more dominant position. Never fight to keep them flat - flow with their movement to advance.",
         "answer_line": "Flow with turn to back control",
         "distractors": {
@@ -325,7 +330,8 @@
           "trap": [
             "Force them back down forcefully"
           ]
-        }
+        },
+        "id": "b89b65cd"
       },
       {
         "question": "Trapped arm: what grip do you use to control it?",
@@ -343,7 +349,7 @@
         "id": "986dfd9d"
       },
       {
-        "question": "Your Gift Wrap fails from high mount and they recover the arm: what do you do next?",
+        "question": "High Mount Gift Wrap fails, they recover the arm: what do you do next?",
         "answer": "Do not chase the same arm immediately. Instead, use the failed attempt as a setup for your next attack. The arm recovery movement often creates openings elsewhere - their opposite arm may have extended, their posture may have changed, or their neck may be exposed. Threaten a submission on whatever target their recovery exposed, then re-attack the Gift Wrap when they defend that new threat. Chaining attacks creates the entries that isolated attempts cannot.",
         "answer_line": "Chain attacks off new openings",
         "distractors": {
@@ -354,7 +360,8 @@
           "trap": [
             "Grab deeper for a stronger grip"
           ]
-        }
+        },
+        "id": "51a96355"
       }
     ],
     "safety_considerations": "The Gift Wrap Transition is generally low-risk when executed with proper technique. Primary safety concern is avoiding excessive force on the trapped arm, which could cause shoulder strain. Pull the arm across the chest using positional pressure rather than cranking force. During training, tap early if the shoulder position becomes uncomfortable. Partners should release the trap immediately upon tap, as continued pressure on an isolated arm can cause injury. Avoid explosive jerking movements when establishing the wrap - smooth, steady pressure is both more effective and safer.",
@@ -464,7 +471,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the earliest recognition cue that a Gift Wrap attempt is beginning?",
+        "question": "Gift Wrap from High Mount: what is the earliest cue it's starting?",
         "answer": "The earliest cue is feeling the attacker establish single-hand wrist or forearm control on one of your arms while their opposite hand begins reaching toward your armpit. This two-hand coordination, where one hand pins and the other prepares to thread, is the signature setup motion. Recognizing this before the threading begins gives you the maximum defensive window to retract your arm and close your armpit space.",
         "answer_line": "Wrist control plus hand to armpit",
         "distractors": {
@@ -475,10 +482,11 @@
           "trap": [
             "Wait until arm is fully trapped"
           ]
-        }
+        },
+        "id": "8a0740f8"
       },
       {
-        "question": "Why is the attacker's threading phase the best moment to attempt a bridge escape?",
+        "question": "Gift Wrap threading, defending: what makes it the best time to bridge?",
         "answer": "During the threading phase, the attacker must reach one arm under your armpit while the other hand manages your wrist. This commits both hands to the wrap setup, leaving neither hand available to post against a bridge. Additionally, the threading requires the attacker to shift weight laterally, compromising their mount base. This combination of committed hands and shifted weight creates the largest instability window in the entire Gift Wrap sequence.",
         "answer_line": "Both hands committed, weight shifted",
         "distractors": {
@@ -489,10 +497,11 @@
           "trap": [
             "Wait for the grip transfer to finish"
           ]
-        }
+        },
+        "id": "08362a67"
       },
       {
-        "question": "Your arm is pulled across your chest but the grip transfer is incomplete: what do you do?",
+        "question": "Gift Wrap, arm across your chest, transfer incomplete: what do you do?",
         "answer": "Attack the incomplete grip transfer with two-on-one hand fighting. Both your hands should target the attacker's grip on your wrist, stripping it before the threading arm can secure the transfer. Simultaneously, rotate your trapped shoulder forward and toward the mat to reduce the angle the attacker needs to complete the wrap. This must be done explosively because the grip transfer window is brief - once the threading hand secures your wrist, the mechanical advantage shifts decisively to the attacker.",
         "answer_line": "Strip wrist grip, roll shoulder in",
         "distractors": {
@@ -503,10 +512,11 @@
           "trap": [
             "Pull the trapped arm backward"
           ]
-        }
+        },
+        "id": "66dd34cc"
       },
       {
-        "question": "How should you position your arms to minimize Gift Wrap vulnerability from High Mount bottom?",
+        "question": "High Mount bottom: how do you position your arms against Gift Wrap?",
         "answer": "Keep both elbows pinned tight to your ribs with forearms vertical and hands positioned near your chin and collarbones. This creates a defensive shell where no arm is isolated from your centerline. The key is preventing any gap between your elbow and your ribs, as this gap is what the attacker exploits to begin the threading. When you must use frames, keep them short and bent rather than extended, and immediately retract after each defensive action.",
         "answer_line": "Elbows pinned tight to ribs",
         "distractors": {
@@ -517,10 +527,11 @@
           "trap": [
             "Extend arms to push them off"
           ]
-        }
+        },
+        "id": "077e0546"
       },
       {
-        "question": "They feint a choke from high mount: how do you defend without giving up the Gift Wrap?",
+        "question": "High Mount bottom, they feint a choke: how do you stop the Gift Wrap?",
         "answer": "Defend the choke with minimal arm extension. Tuck your chin hard and use your hands close to your neck rather than pushing away on their arms. If you must push, use one short frame while keeping the other arm completely retracted against your ribs. The attacker wants you to extend both arms in a panic response to the choke threat because that creates the arm isolation needed for the Gift Wrap. Disciplined, compact defense forces them to actually commit to the choke rather than using it as bait.",
         "answer_line": "Minimal frame, arm stays retracted",
         "distractors": {
@@ -531,7 +542,8 @@
           "trap": [
             "Extend both arms to block choke"
           ]
-        }
+        },
+        "id": "0f14578e"
       }
     ],
     "training_progressions": [

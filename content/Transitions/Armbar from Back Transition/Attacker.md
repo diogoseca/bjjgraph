@@ -82,7 +82,7 @@ description: "How to execute the Armbar from Back Transition in BJJ. Complete at
     },
     {
       "@type": "Question",
-      "name": "What specific defensive behavior creates the optimal timing window for this transition?",
+      "name": "Armbar from back: what defensive behavior gives you the best timing?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The optimal timing occurs when the opponent commits both hands to defending your choking arm, typically in a two-on-one grip configuration to prevent the rear naked choke. This defensive commitment exposes their arm structure and makes retraction difficult when you initiate the armbar transition."
@@ -90,7 +90,7 @@ description: "How to execute the Armbar from Back Transition in BJJ. Complete at
     },
     {
       "@type": "Question",
-      "name": "What is the critical function of the leg that crosses over the opponent's face during transition?",
+      "name": "Armbar from back: what does your leg across their face do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The leg across the face serves multiple critical functions: it prevents the opponent from turning to face you, controls their posture to prevent stacking, acts as a pivot point for your rotation during descent, and ultimately controls their head position to prevent escape once the armbar is secured."
@@ -98,7 +98,7 @@ description: "How to execute the Armbar from Back Transition in BJJ. Complete at
     },
     {
       "@type": "Question",
-      "name": "Your opponent begins retracting their arm as you initiate the transition - how should you respond?",
+      "name": "Armbar from the back, they pull their arm out: what do you do first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "If the arm retracts early in the transition, immediately return to rear naked choke attack since their arm retraction opens neck access. If you are mid-transition, consider switching to the opposite arm if exposed, or completing the transition and attacking the other arm from armbar position."
@@ -114,7 +114,7 @@ description: "How to execute the Armbar from Back Transition in BJJ. Complete at
     },
     {
       "@type": "Question",
-      "name": "How do you prevent the stack counter where opponent drives forward during the transition?",
+      "name": "Armbar from back: how do you stop them stacking and driving forward?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Maintain heavy leg pressure across the opponent's face throughout the descent and landing. If they begin stacking, use the leg to push their face away while scooting your hips out. Alternatively, continue rotation to belly-down armbar if they commit fully to the stack."

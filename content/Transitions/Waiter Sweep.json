@@ -193,7 +193,7 @@
     ],
     "flashcards": [
       {
-        "question": "Waiter Sweep (bottom): Where should your shoulder go to establish deep half?",
+        "question": "Waiter Sweep: where does your shoulder go to get deep half?",
         "answer": "Bring the shoulder under the hip while controlling the leg and protecting the exposed arm.",
         "answer_line": "Under their hip with leg control",
         "distractors": {
@@ -204,10 +204,11 @@
           "trap": [
             "Under chest, both hips out of reach"
           ]
-        }
+        },
+        "id": "47935226"
       },
       {
-        "question": "Waiter Sweep (bottom): Why shift the opponent's weight before lifting the leg?",
+        "question": "Waiter Sweep: why shift their weight before lifting the leg?",
         "answer": "Shift the opponent's weight enough to make the controlled leg available for elevation.",
         "answer_line": "To lighten the leg for elevation",
         "distractors": {
@@ -218,7 +219,8 @@
           "trap": [
             "To lift before weight leaves foot"
           ]
-        }
+        },
+        "id": "e7796cef"
       },
       {
         "question": "Waiter Sweep (bottom): What forms the waiter shelf?",
@@ -235,7 +237,7 @@
         }
       },
       {
-        "question": "Waiter Sweep (bottom): In the gi version, which grip captures the posting arm?",
+        "question": "Waiter Sweep, gi: which grip captures the posting arm?",
         "answer": "Use an appropriate sleeve grip in gi or a suitable arm connection without assuming the same grip exists in no-gi.",
         "answer_line": "Grip the posting arm's sleeve",
         "distractors": {
@@ -246,7 +248,8 @@
           "trap": [
             "Trouser cuff, supporting hand free"
           ]
-        }
+        },
+        "id": "b957db81"
       },
       {
         "question": "Waiter Sweep (bottom): What must cooperate to tip the base?",
@@ -263,7 +266,7 @@
         }
       },
       {
-        "question": "Waiter Sweep (bottom): You come on top with a leg still caught. What next?",
+        "question": "Waiter Sweep, you come up on top, leg still caught: what next?",
         "answer": "Follow the hips to a stable top position; pass the remaining leg only if that separate opening exists.",
         "answer_line": "Settle top half guard before passing",
         "distractors": {
@@ -274,10 +277,11 @@
           "trap": [
             "Pull leg free before top balance"
           ]
-        }
+        },
+        "id": "d9c44d9b"
       },
       {
-        "question": "Waiter Sweep (bottom): What distinguishes the starting hip relationship?",
+        "question": "Waiter Sweep: how are your hips set relative to theirs at the start?",
         "answer": "The bottom player is underneath the opponent's hips in deep half guard with one leg available to be lifted and supported.",
         "answer_line": "Under their hips, one leg can lift",
         "distractors": {
@@ -288,10 +292,11 @@
           "trap": [
             "Shallow half, head outside their hip"
           ]
-        }
+        },
+        "id": "3018e49d"
       },
       {
-        "question": "Waiter Sweep (bottom): Why is an underhook wrestle-up alone not the waiter mechanism?",
+        "question": "Waiter Sweep: what do you need besides an underhook wrestle-up?",
         "answer": "The waiter leg shelf and deep-half hip position distinguish this sweep from a generic underhook wrestle-up. The landing may retain half guard; side control requires clearing the legs.",
         "answer_line": "A raised leg shelf is still needed",
         "distractors": {
@@ -302,10 +307,11 @@
           "trap": [
             "Driving from knees copies leg lift"
           ]
-        }
+        },
+        "id": "1e842eae"
       },
       {
-        "question": "Waiter Sweep (bottom): The knee cannot follow the lifted leg freely. What should you do?",
+        "question": "Waiter Sweep, bottom, the knee can't follow your lifted leg: what now?",
         "answer": "Move through available space with a stable base. Stop and release any trapped neck, shoulder or knee before changing direction; do not force a roll or stack to preserve the route.",
         "answer_line": "Release restraint before any twist",
         "distractors": {
@@ -316,7 +322,8 @@
           "trap": [
             "Free sleeve only, leg still held"
           ]
-        }
+        },
+        "id": "183be389"
       },
       {
         "question": "Waiter Sweep (bottom): How does hip movement help build the shelf?",

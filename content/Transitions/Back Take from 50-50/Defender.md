@@ -56,7 +56,7 @@ description: "How to defend against Back Take from 50-50 in BJJ. Recognition cue
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "From 50-50 bottom, what's the earliest cue they're switching from leg attacks to your back?",
+      "name": "50-50 bottom: what is the earliest cue they're switching to your back?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is when your opponent's near-side arm shifts from controlling your foot, ankle, or heel to reaching over your shoulder blade or threading under your armpit. This grip change indicates they are abandoning the leg attack in favor of establishing upper body control for the back take. You may also feel their leg entanglement tension decrease simultaneously as they prepare to extract."
@@ -64,7 +64,7 @@ description: "How to defend against Back Take from 50-50 in BJJ. Recognition cue
     },
     {
       "@type": "Question",
-      "name": "Why is turning toward your opponent rather than away from them the correct defensive response?",
+      "name": "50-50 back take defense: why turn toward them, not away?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Turning toward your opponent closes the angle they need to reach your back and allows you to establish defensive frames on their shoulders and chest. Turning away presents your back directly and accelerates their circling motion, effectively doing their work for them. By facing your opponent, you force them to work through your frames and arm defenses to achieve chest-to-back connection, dramatically reducing their success rate."
@@ -72,7 +72,7 @@ description: "How to defend against Back Take from 50-50 in BJJ. Recognition cue
     },
     {
       "@type": "Question",
-      "name": "They have a partial harness but haven't freed their legs from 50-50: what's your best defense?",
+      "name": "50-50, partial harness, legs still tangled: what's your best defense?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately re-attack their legs with a counter heel hook or ankle lock. Since they still have their legs entangled in the 50-50, their own legs are vulnerable. By threatening a counter-submission, you force them to choose between completing the back take while risking a leg lock finish, or releasing the harness grip to defend their own legs. This dilemma typically causes them to abandon the back take attempt and return to leg lock defense."
@@ -80,7 +80,7 @@ description: "How to defend against Back Take from 50-50 in BJJ. Recognition cue
     },
     {
       "@type": "Question",
-      "name": "How should you distribute your defensive attention between heel protection and back take prevention?",
+      "name": "50-50, defending: how do you split attention between heel and back?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Use your knee rotation as the primary heel defense mechanism rather than committing both hands to grip fighting on your foot. By tucking your heel through inward knee rotation, you free at least one arm to frame against the upper body approach. When you detect the back take intent, shift both arms to framing and upper body defense since your opponent has abandoned the heel attack anyway. The key insight is that you cannot defend both threats with your hands simultaneously, so structural heel defense through knee position is essential."
@@ -88,7 +88,7 @@ description: "How to defend against Back Take from 50-50 in BJJ. Recognition cue
     },
     {
       "@type": "Question",
-      "name": "What counter-offensive opportunities does the opponent's back take attempt create for you?",
+      "name": "50-50, they go for your back: what counter-offensive chances open up?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When your opponent commits to the back take by releasing leg entanglement and reaching for upper body control, their own legs become momentarily unprotected. This creates opportunities for counter heel hooks, ankle locks, and re-entanglement. Additionally, the weight shift required for the back take can compromise their base, creating sweep opportunities. The most effective defenders use these counter-offensive windows to force the attacker back into the leg lock exchange rather than purely defending the positional transition."

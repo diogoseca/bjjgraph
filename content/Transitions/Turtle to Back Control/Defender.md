@@ -62,7 +62,7 @@ description: "How to defend against Turtle to Back Control in BJJ. Recognition c
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the critical defensive window for preventing the turtle to back control transition?",
+      "name": "Turtle, defending the back take: when is your best window to defend?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The critical defensive window is the period before the attacker secures their first hook. Once both hooks are established with seatbelt control, you are in full back control facing a much more difficult escape scenario. All defensive actions should be concentrated in the phase before hook insertion, specifically targeting the attacker's seatbelt grip and hip control. The most effective defenses are executed within the first three to five seconds of feeling chest contact from behind."
@@ -70,7 +70,7 @@ description: "How to defend against Turtle to Back Control in BJJ. Recognition c
     },
     {
       "@type": "Question",
-      "name": "Why is passivity the single greatest error when defending turtle bottom against a back take?",
+      "name": "Turtle bottom: why is staying passive the biggest mistake?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Passivity gives the attacker unlimited time to methodically establish each control point in their sequence: chest pressure, seatbelt, hip block, posture flatten, near hook, far hook. Each step becomes progressively harder to defend once the previous step is completed. By remaining static, you allow the attacker to execute their optimal progression without interference. Constant motion disrupts their timing, prevents weight settling, and creates escape windows that only exist during transitions between their control phases."
@@ -78,7 +78,7 @@ description: "How to defend against Turtle to Back Control in BJJ. Recognition c
     },
     {
       "@type": "Question",
-      "name": "You feel their arm threading under your armpit for the seatbelt in turtle. What do you do?",
+      "name": "Turtle, their arm threads under your armpit: what do you do first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately use two hands to control their threading arm at the wrist or forearm, preventing them from completing the seatbelt connection. Simultaneously begin moving your hips, either sitting back toward guard or shifting laterally to create an angle that disrupts their chest-to-back alignment. The two-on-one grip gives you leverage advantage on a single arm. Do not try to fight both arms simultaneously. Controlling the choking arm specifically is highest priority because it prevents the most dangerous submissions from being set up."
@@ -86,7 +86,7 @@ description: "How to defend against Turtle to Back Control in BJJ. Recognition c
     },
     {
       "@type": "Question",
-      "name": "They have the seatbelt and are inserting the near hook on your turtle. What options remain?",
+      "name": "Turtle, they have the seatbelt, near hook going in: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "At this late stage, your options narrow but are not eliminated. Kick your near leg back explosively to prevent the hook from setting inside your thigh. Simultaneously drive your hips away from the hooking leg side. If the hook does set, immediately work to prevent the second hook by turning toward the hook side, as a single hook is still escapable. You can also attempt to sit through to half guard on the hook side, using the hook against the attacker by trapping it during your rotation. The key is not conceding both hooks, as each additional control point makes escape exponentially harder."
@@ -94,7 +94,7 @@ description: "How to defend against Turtle to Back Control in BJJ. Recognition c
     },
     {
       "@type": "Question",
-      "name": "How should you manage your energy when defending repeated back take attempts from turtle?",
+      "name": "Turtle, defending repeated back takes: how do you spend your energy?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Save explosive movement for genuine escape opportunities rather than fighting every grip with maximum effort. Use your defensive structure, tight elbows, rounded back, and tucked chin, as your primary passive defense since this costs minimal energy. When the attacker transitions between control phases, such as releasing one grip to reach for another, that is when you invest explosive energy into escape attempts. If an escape fails, immediately return to tight defensive structure rather than continuing to scramble. Recognize that turtle is unsustainable and commit to decisive escape attempts rather than prolonged grip fighting battles."

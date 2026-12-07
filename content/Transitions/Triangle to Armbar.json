@@ -264,7 +264,7 @@
     ],
     "flashcards": [
       {
-        "question": "Why is the triangle to armbar transition considered a high-percentage attack combination?",
+        "question": "Triangle to Armbar: what makes this combination high-percentage?",
         "answer": "The transition is high-percentage because defending the triangle choke naturally positions the opponent's arm in vulnerable placement for the armbar. The leg control established during the triangle remains intact during the transition, preventing escape. The opponent's defensive focus on relieving choking pressure creates cognitive distraction from the developing armbar threat, and the trapped arm is already isolated inside the triangle configuration, eliminating the most difficult step of any armbar attack.",
         "answer_line": "Defended arm is already isolated",
         "distractors": {
@@ -275,10 +275,11 @@
           "trap": [
             "Release legs to grab the arm"
           ]
-        }
+        },
+        "id": "ba1d296b"
       },
       {
-        "question": "What is the primary timing indicator that signals readiness to transition from triangle to armbar?",
+        "question": "Triangle: what is the main sign it's time to go to the armbar?",
         "answer": "The primary indicator is when the opponent commits their trapped arm to a defensive action inside the triangle, typically framing against your thigh, pushing on your hip, or attempting to create space to relieve choking pressure. This committed arm movement exposes the limb for overhook isolation. Attempting the transition before the opponent commits to this defense often results in loss of control because the arm is not yet sufficiently exposed.",
         "answer_line": "Arm frames/pushes to defend choke",
         "distractors": {
@@ -289,10 +290,11 @@
           "trap": [
             "Pivot immediately off the entry"
           ]
-        }
+        },
+        "id": "3e69aff2"
       },
       {
-        "question": "Your opponent begins to stack forward aggressively during your pivot to armbar. How do you adjust?",
+        "question": "Triangle to Armbar, they stack you hard: how do you adjust?",
         "answer": "When the opponent stacks forward, you have two primary options. First, use their forward momentum to transition to omoplata by releasing the far leg from their neck and swinging it over their back while maintaining arm control. Second, abandon the armbar temporarily and return to tight triangle control, breaking their posture back down with head control grips before resetting the angle. The key is recognizing the stack early and flowing to the appropriate response rather than forcing the armbar against strong forward pressure.",
         "answer_line": "Flow to omoplata or reset triangle",
         "distractors": {
@@ -303,7 +305,8 @@
           "trap": [
             "Let go of both legs and stand"
           ]
-        }
+        },
+        "id": "83e3b086"
       },
       {
         "question": "What is the most critical hip movement during this transition and why?",
@@ -320,7 +323,7 @@
         }
       },
       {
-        "question": "What grip sequence should you follow when transitioning from overhook to finishing control?",
+        "question": "Triangle to Armbar: in what order do you grip their arm?",
         "answer": "Begin with a deep overhook pulling the arm tight across your chest during the initial isolation phase. As you pivot your hips perpendicular, transition one hand to the opponent's wrist while maintaining the overhook with the other. Once the angle is fully established and knees are pinched, switch to two-handed wrist or forearm control with thumbs on the inside of the wrist. This progression ensures you never have a moment without arm control during the transition.",
         "answer_line": "Overhook first, then wrist control",
         "distractors": {
@@ -331,10 +334,11 @@
           "trap": [
             "Release arm control to switch hands"
           ]
-        }
+        },
+        "id": "a30c3cff"
       },
       {
-        "question": "They glue the elbow to their body, blocking arm isolation for the armbar: what are your options?",
+        "question": "Triangle to Armbar, they clamp the elbow tight: what do you do?",
         "answer": "When the opponent clamps their elbow tight, return to triangle choke pressure to force them to use that arm defensively. You can also attack the opposite arm if it reaches inside the triangle during their defensive adjustment. A third option is to use a gift wrap grip by reaching under their armpit and controlling their far wrist, which forces the near arm to separate from the body. The key principle is that static elbow defense cannot be maintained indefinitely against active triangle pressure.",
         "answer_line": "Reapply choke to force the arm out",
         "distractors": {
@@ -345,10 +349,11 @@
           "trap": [
             "Release the legs to strip elbow"
           ]
-        }
+        },
+        "id": "a8b80f19"
       },
       {
-        "question": "Why must you maintain leg pressure throughout the transition even though you are switching attacks?",
+        "question": "Triangle to Armbar: why keep leg pressure while switching attacks?",
         "answer": "Maintaining leg pressure preserves positional control and prevents the opponent from posturing up or creating escape space during the vulnerable transition phase. The legs provide the foundational control system constraining the opponent's movement options, keeping their head and shoulders controlled even as you shift focus to attacking the arm. Releasing leg pressure prematurely is the most common cause of losing both submissions, as the opponent can explosively posture and extract themselves from danger.",
         "answer_line": "Legs prevent posture and escape",
         "distractors": {
@@ -359,10 +364,11 @@
           "trap": [
             "Release legs once overhook is set"
           ]
-        }
+        },
+        "id": "a9712daa"
       },
       {
-        "question": "What body angle to your opponent do you want for the armbar finish off the triangle?",
+        "question": "Triangle to Armbar: what angle should your body make to their torso?",
         "answer": "Your body should be perpendicular (90 degrees) to your opponent's torso, with your hips aligned across their shoulder line and the trapped arm secured across your centerline. The leg across their face provides downward pressure preventing them from turning into you, while the other leg hooks behind their shoulder or across their chest. This perpendicular alignment maximizes leverage on the elbow joint while minimizing the opponent's ability to roll, stack, or escape the position.",
         "answer_line": "Perpendicular, hips on shoulder line",
         "distractors": {
@@ -373,10 +379,11 @@
           "trap": [
             "Angle away from trapped arm"
           ]
-        }
+        },
+        "id": "03e9c68a"
       },
       {
-        "question": "What are the key differences between the overhook and wrist control phases of arm isolation?",
+        "question": "Triangle to Armbar: when do you use the overhook versus wrist control?",
         "answer": "The overhook is established earlier in the sequence and prevents the opponent from retracting their arm during the initial pivot phase. It provides superior control during dynamic hip movement because it wraps completely around the arm. Wrist control is established after the angle is set and provides precise directional control for the finishing phase, preventing the opponent from gripping hands together or creating defensive connections. Advanced practitioners transition smoothly from overhook to wrist control as they complete the pivot.",
         "answer_line": "Overhook early, wrist late to finish",
         "distractors": {
@@ -387,10 +394,11 @@
           "trap": [
             "Drop overhook before wrist is set"
           ]
-        }
+        },
+        "id": "367e7bc4"
       },
       {
-        "question": "How does the triangle to armbar transition create a dilemma for the defending opponent?",
+        "question": "Triangle to Armbar, attacking: what dilemma does it create for them?",
         "answer": "The opponent faces a three-way dilemma. If they defend the triangle by posturing up or using their trapped arm to frame, the armbar becomes available. If they defend the armbar by stacking forward, the omoplata opens. If they defend both by extracting the trapped arm, the back take presents itself. Every defensive response to one attack directly enables another, creating a system where the opponent cannot address all threats simultaneously. This forces them into reactive decision-making under increasing fatigue and pressure.",
         "answer_line": "Every defense opens another attack",
         "distractors": {
@@ -401,10 +409,11 @@
           "trap": [
             "Any single defense stops it all"
           ]
-        }
+        },
+        "id": "f3fd7156"
       },
       {
-        "question": "What conditions justify switching from the triangle choke to the armbar instead of finishing?",
+        "question": "Triangle to Armbar: when do you switch to the armbar, not finish?",
         "answer": "Attempt the transition when the opponent has successfully reduced the choking pressure of your triangle through posture, hand positioning, or shoulder rotation, but has not escaped the leg configuration. Specifically, look for their trapped arm actively pushing against your thigh or hip rather than being compressed against their own neck. If the triangle choke is still viable and the opponent is fading, finish the choke rather than transitioning. The armbar transition is a response to effective triangle defense, not a replacement for a working choke.",
         "answer_line": "Choke fading, arm pushes free",
         "distractors": {
@@ -415,7 +424,8 @@
           "trap": [
             "Abandon a still-working choke"
           ]
-        }
+        },
+        "id": "a8e28a80"
       }
     ],
     "safety_considerations": "The triangle to armbar transition is generally safe to practice at all training intensities when proper communication and tapping protocols are observed. The primary safety concern is the armbar finish itself: apply extension pressure gradually and smoothly, never explosively jerking the joint. Partners must tap early when they feel elbow pressure, as hyperextension injuries can occur rapidly once the arm straightens past its natural range. During the transition phase, be aware of neck pressure from leg configuration changes and pause if your partner indicates discomfort or restricted breathing. When drilling, maintain control throughout rather than rushing through steps, as uncontrolled pivoting can result in accidental knee contact to the face. Beginners should spend extensive time with cooperative drilling before applying in live situations. Always establish clear tapping protocols before drilling armbar sequences.",

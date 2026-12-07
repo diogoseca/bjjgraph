@@ -50,7 +50,7 @@ description: "Recognize and respond to Pass from Demi Guard while protecting bal
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What should you preserve first as the passer clears your Demi connection?",
+      "name": "Demi Guard, they start clearing it: what do you preserve first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Preserve a working leg barrier and the useful collar or lapel connection, without reaching after cloth that has already been lost."
@@ -66,7 +66,7 @@ description: "Recognize and respond to Pass from Demi Guard while protecting bal
     },
     {
       "@type": "Question",
-      "name": "What should replace your lost lapel control if a leg remains reachable?",
+      "name": "Demi Guard, lapel control lost, leg reachable: what replaces it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Recover an ordinary guard such as half guard around the reachable leg instead of holding ineffective fabric while being passed."

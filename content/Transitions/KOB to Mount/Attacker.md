@@ -80,7 +80,7 @@ description: "Learn to execute the Knee on Belly to Mount transition. Step-by-st
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the optimal timing window for initiating the KOB to Mount transition?",
+      "name": "Knee on Belly to Mount: when is the best moment to step over?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The optimal window opens when the bottom player's arms are committed to defending KOB pressure rather than establishing positional frames. Specifically, when they push against your knee, bridge reactively, or retract their arms after a submission threat. These moments leave the transition path unobstructed and their hip escape mechanics compromised by their current defensive commitment."
@@ -88,7 +88,7 @@ description: "Learn to execute the Knee on Belly to Mount transition. Step-by-st
     },
     {
       "@type": "Question",
-      "name": "What grip configuration provides the most control during the step-over?",
+      "name": "Knee on Belly step-over: which grips give you the most control?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Near-side collar grip combined with far-side hip or pants grip provides optimal control. The collar grip anchors your upper body position and prevents the opponent from sitting up during the transition. The far-hip grip prevents defensive turning and shrimping that would create space for guard recovery. At least one grip must be maintained throughout the entire step-over movement."
@@ -96,7 +96,7 @@ description: "Learn to execute the Knee on Belly to Mount transition. Step-by-st
     },
     {
       "@type": "Question",
-      "name": "Why is maintaining driving knee pressure throughout the transition critical for success?",
+      "name": "KOB to Mount: why keep driving knee pressure during the step-over?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Lifting the knee before the step-over completes creates immediate space between your weight and the opponent's torso. This space allows frame insertion, knee shield recovery, or hip escape—all of which defeat the transition. Continuous knee pressure keeps the opponent pinned and their defensive options limited during the vulnerable weight transfer phase when your base is temporarily compromised."
@@ -104,7 +104,7 @@ description: "Learn to execute the Knee on Belly to Mount transition. Step-by-st
     },
     {
       "@type": "Question",
-      "name": "They push hard on your knee as you set up KOB to mount — how do you capitalize?",
+      "name": "Knee on Belly, they push hard on your knee: how do you capitalize?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Their extended arms pushing against your knee are committed to vertical force rather than positional defense. This creates two opportunities: immediately initiate the step-over while their arms are occupied and unable to block the incoming leg, or attack the extended arms with a far-side armbar to punish the push and force them to retract, creating an even better transition window on the next attempt."
@@ -112,7 +112,7 @@ description: "Learn to execute the Knee on Belly to Mount transition. Step-by-st
     },
     {
       "@type": "Question",
-      "name": "What mechanical error in the KOB to mount step-over lets them recover half guard?",
+      "name": "KOB to Mount, top: what step-over error lets them recover half guard?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The most common failure is swinging the leg too slowly or hesitantly, giving the bottom player time to insert a knee shield between your legs before mount is established. This slow swing creates an extended window where the opponent can thread their knee across your body and establish half guard. The correction is committing fully to the step-over with speed and clearing any knee insertion attempts with your swinging leg."
@@ -120,7 +120,7 @@ description: "Learn to execute the Knee on Belly to Mount transition. Step-by-st
     },
     {
       "@type": "Question",
-      "name": "How does the direction of your weight transfer affect the success of the transition?",
+      "name": "Knee on Belly step-over to mount: which way does your weight go?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Weight must transfer forward and downward through the hips, never upward or backward. Forward hip drive maintains pressure on the opponent's torso during the transition and makes the mount landing heavy and immediate. Sitting upward or shifting weight backward during the step-over creates a tall center of gravity vulnerable to bridges and provides space for hip escapes underneath you."

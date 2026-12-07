@@ -456,7 +456,7 @@
     ],
     "flashcards": [
       {
-        "question": "What's the highest-percentage option when they disengage from inside ashi-garami?",
+        "question": "Inside Ashi-Garami, they disengage: what is your best option?",
         "answer": "Counter-entanglement is the highest-percentage option because the bottom player's legs are most vulnerable during the disengagement phase. As they release their inside hooking leg, it becomes exposed for your counter-step, and their attention is divided between disengaging and composing guard. Securing your own ashi garami during this window reverses the positional dynamic from defensive to offensive with minimal effort, as you are capitalizing on the movement the bottom player is already creating.",
         "answer_line": "Counter-entangle their leg",
         "distractors": {
@@ -467,10 +467,11 @@
           "trap": [
             "Back away to reset distance"
           ]
-        }
+        },
+        "id": "a9f0257f"
       },
       {
-        "question": "When should you stand instead of counter-entangling as they recover guard from inside ashi?",
+        "question": "Inside ashi, they recover guard: when do you stand up instead?",
         "answer": "Stand when the bottom player's leg disengagement is rapid and their legs are already transitioning toward guard barriers rather than remaining exposed for counter-entanglement. Also choose standing when you are fatigued from defending the leg attack and need to reset to a neutral position, or when your own leg lock defense skills make counter-entanglement risky. Standing creates vertical distance that denies close-range guard and allows you to establish combat base with fresh passing angles.",
         "answer_line": "Stand when disengagement is fast",
         "distractors": {
@@ -481,10 +482,11 @@
           "trap": [
             "Dive for a leg lock instead"
           ]
-        }
+        },
+        "id": "c54d16f9"
       },
       {
-        "question": "They get one foot on your hip during recovery—how do you stop full guard recomposition?",
+        "question": "Inside ashi, they start recovering guard, foot on your hip: what now?",
         "answer": "Grip their ankle controlling the foot on your hip and redirect it either across your body for a leg drag or downward to remove the barrier. Simultaneously advance with your free hand on their other knee or hip to prevent the second leg from establishing a matching barrier. The single foot-on-hip is their intermediate barrier—address it immediately before the second leg arrives to complete the guard structure, as two legs in guard position is significantly harder to pass than one.",
         "answer_line": "Grip ankle, redirect before 2nd leg",
         "distractors": {
@@ -495,7 +497,8 @@
           "trap": [
             "Back away to avoid the sweep"
           ]
-        }
+        },
+        "id": "14e16542"
       }
     ],
     "training_progressions": [

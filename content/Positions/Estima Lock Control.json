@@ -310,7 +310,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the correct figure-four grip configuration for maintaining Estima Lock control?",
+        "question": "Estima Lock: how do your hands make the figure-four grip?",
         "answer": "The figure-four grip secures the heel as a fixed point while the forearm blade positions across the top of the foot. Both hands work together with one hand controlling the heel direction and the other reinforcing the forearm placement. This creates a unified structure where rotational pressure can be applied without releasing any control points.",
         "answer_line": "Heel fixed, forearm blade lever",
         "distractors": {
@@ -321,10 +321,11 @@
           "trap": [
             "Let go of heel for toes"
           ]
-        }
+        },
+        "id": "7526bca7"
       },
       {
-        "question": "In Estima Lock Control, they sit up and post their free leg. What adjustment do you make?",
+        "question": "Estima Lock, they sit up and post their free leg: what do you do?",
         "answer": "When the opponent sits up and posts, you should use your legs or body position to control their free leg mobility, consider transitioning to a different leg entanglement like the saddle through a backstep, or increase hip pressure against their calf to prevent further posture improvement. The sitting up motion indicates they are building frames, so you must either finish quickly or transition before they establish strong defensive positioning.",
         "answer_line": "Control free leg, finish fast",
         "distractors": {
@@ -335,10 +336,11 @@
           "trap": [
             "Let go, chase the back"
           ]
-        }
+        },
+        "id": "3d648e13"
       },
       {
-        "question": "In the Estima Lock, they pull their knee toward their chest for slack. How do you adjust your hips?",
+        "question": "Estima Lock top, they pull knee in for slack: what do your hips do?",
         "answer": "Drive your hips forward immediately to close the gap they are creating. Your hip pressure against their calf is the fulcrum that prevents leg retraction—any slack means your hips have drifted too far from their leg. Re-establish contact by scooting your body weight toward their trapped leg and pinning their calf between your hip and the mat. Simultaneously check that your forearm lever is still properly positioned across the top of their foot.",
         "answer_line": "Drive hips forward, pin calf",
         "distractors": {
@@ -349,10 +351,11 @@
           "trap": [
             "Let go and reset angle"
           ]
-        }
+        },
+        "id": "5b7b62c9"
       },
       {
-        "question": "What is the primary rotational direction for applying Estima Lock pressure and why?",
+        "question": "Estima Lock: which direction do you rotate the foot to apply pressure?",
         "answer": "Rotational pressure is applied toward the opponent's body while controlling the heel as a fixed point. The forearm acts as a fulcrum across the top of the foot, and the rotation creates torque on the ankle joint and stress on the Achilles tendon. Pure pulling without rotation creates minimal pressure and allows easy defensive foot positioning.",
         "answer_line": "Rotate toward their body",
         "distractors": {
@@ -363,10 +366,11 @@
           "trap": [
             "Yank straight up fast"
           ]
-        }
+        },
+        "id": "0583ec42"
       },
       {
-        "question": "In the Estima Lock, they turn their foot away from the lock angle. How do you capitalize?",
+        "question": "Estima Lock top, they turn their foot away: what attack follows?",
         "answer": "When the opponent turns their foot away from the Estima Lock angle, their toes become exposed for a toe hold attack. This is a natural transition opportunity where you maintain control while adjusting your grip configuration to attack the now-available toe hold angle. The defensive movement that defeats one attack often opens another.",
         "answer_line": "Transition to toe hold",
         "distractors": {
@@ -377,10 +381,11 @@
           "trap": [
             "Abandon the position"
           ]
-        }
+        },
+        "id": "6e7ed1f4"
       },
       {
-        "question": "How do you distribute your weight to maintain Estima Lock control without excessive muscular effort?",
+        "question": "Estima Lock top: how do you hold control without arm strength?",
         "answer": "Weight distribution relies on structural positioning rather than muscular effort. Keep your body weight working through the grip by letting gravity assist control rather than squeezing with arms. Use hip pressure against their calf as the primary anchoring mechanism, and maintain a stable base that requires minimal postural adjustment. If you are burning forearm energy to hold the grip, your hip placement needs correction.",
         "answer_line": "Hip pressure, not arm strength",
         "distractors": {
@@ -391,10 +396,11 @@
           "trap": [
             "Lean back off their leg"
           ]
-        }
+        },
+        "id": "9576de12"
       },
       {
-        "question": "In the Estima Lock, what signals say the ankle stabilized and you should switch attacks?",
+        "question": "Estima Lock: when the ankle stabilizes, what do you do?",
         "answer": "Key signals include: the opponent successfully counter-rotating to neutralize your rotational angle, their free leg establishing strong defensive frames you cannot break, their hips creating space despite your pressure, or their upper body achieving seated posture with active frames on your hips. When rotational pressure stops generating increasing resistance through the ankle, the lock's effectiveness has been neutralized. Transition immediately to toe hold, ashi garami, or saddle to maintain offensive momentum.",
         "answer_line": "Ankle stabilizes, switch attack",
         "distractors": {
@@ -405,10 +411,11 @@
           "trap": [
             "Release foot, attack arm"
           ]
-        }
+        },
+        "id": "488ff5ef"
       },
       {
-        "question": "They partly extract their foot from your Estima Lock but stay in range. How do you recover control?",
+        "question": "Estima Lock top, their foot half escapes: how do you regain it?",
         "answer": "When partial extraction occurs but they remain in range, immediately re-address the foot control by clearing any defensive frames with your legs, re-establishing the figure-four grip before they can complete extraction, and adjusting hip pressure to prevent further foot retraction. The key is recognizing the partial escape early and addressing it before full extraction occurs.",
         "answer_line": "Re-clear frames, re-grip fast",
         "distractors": {
@@ -419,7 +426,8 @@
           "trap": [
             "Switch positions right away"
           ]
-        }
+        },
+        "id": "846d2dc1"
       }
     ],
     "clips": [
@@ -675,7 +683,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the first defensive action you should take when caught in an Estima Lock?",
+        "question": "Estima Lock, bottom: what is your first defensive action?",
         "answer": "Immediately address the inverted foot position by counter-rotating the ankle to reduce strain on the joint and ligaments. This buys time and reduces immediate submission pressure. Simultaneously begin establishing frames on the opponent's hips or torso while keeping your free leg active and mobile for defensive leverage.",
         "answer_line": "Counter-rotate the ankle",
         "distractors": {
@@ -686,10 +694,11 @@
           "trap": [
             "Yank foot out explosively"
           ]
-        }
+        },
+        "id": "547e820b"
       },
       {
-        "question": "Caught in an Estima Lock as they apply rotation, what signals mean you should tap?",
+        "question": "Estima Lock, they rotate: what do you feel that means tap?",
         "answer": "Tap signals include: sharp pain in the ankle joint or Achilles tendon area, sensation of the ankle being twisted beyond normal range, inability to reduce pressure through counter-rotation, loss of hip mobility preventing escape attempts, and recognition that the mechanical completion of the lock has occurred. When any of these signals appear, immediate tap preserves joint health and training longevity.",
         "answer_line": "Sharp ankle or Achilles pain",
         "distractors": {
@@ -700,10 +709,11 @@
           "trap": [
             "Wait to see if it worsens"
           ]
-        }
+        },
+        "id": "db196017"
       },
       {
-        "question": "In an Estima Lock, your trapped knee straightens and pressure spikes. Why, and what do you do?",
+        "question": "Estima Lock, trapped knee straightens: what do you do first?",
         "answer": "A straight knee creates a direct line of force transmission that dramatically amplifies the Estima Lock's mechanical advantage on your ankle joint. The increased pressure occurs because all of the opponent's rotational force now transfers directly through the ankle without any absorption from the bent knee. Immediately re-bend your knee to reduce this linear force transmission. Use circular hip movements rather than linear pushing to restore your escape angles while protecting the joint.",
         "answer_line": "Re-bend the knee immediately",
         "distractors": {
@@ -714,10 +724,11 @@
           "trap": [
             "Straighten leg further"
           ]
-        }
+        },
+        "id": "2870811b"
       },
       {
-        "question": "Caught in an Estima Lock, your free leg is flat and idle. What adjustment do you make?",
+        "question": "Estima Lock, free leg flat and idle: where do you put your free foot?",
         "answer": "Activate the free leg immediately by positioning your foot on the opponent's hip, inner thigh, or behind their knee. This leg is your primary escape lever and leaving it passive surrenders critical defensive capability. Push their hips to create distance, hook their leg to generate structural instability, or establish a butterfly hook for potential elevation. The opponent's ability to maintain control depends heavily on restricting your hip mobility, and an active free leg is the most effective tool for generating the space and angles needed for extraction.",
         "answer_line": "Hook it on hip or knee",
         "distractors": {
@@ -728,10 +739,11 @@
           "trap": [
             "Leave it flat, use hands"
           ]
-        }
+        },
+        "id": "75d8172e"
       },
       {
-        "question": "Your opponent's grip momentarily loosens as they adjust their position—what is the correct response?",
+        "question": "Estima Lock, their grip loosens as they adjust: what do you do?",
         "answer": "Immediately capitalize on grip loosening by initiating leg extraction before they can re-establish tight control. Simultaneously create frames on their hips to generate additional space and use your free leg to push or hook. The moment of grip adjustment is your best escape window—act decisively rather than waiting for a better opportunity that may not come.",
         "answer_line": "Extract the leg immediately",
         "distractors": {
@@ -742,10 +754,11 @@
           "trap": [
             "Relax and reset position"
           ]
-        }
+        },
+        "id": "fd3b64c0"
       },
       {
-        "question": "Why is it a mistake to grab the opponent's hands directly when trying to escape?",
+        "question": "Estima Lock escape: why is grabbing their hands first a mistake?",
         "answer": "Grabbing hands without addressing body position wastes energy on grip fighting while the opponent maintains superior positional control. They can simply re-grip while maintaining the same structural advantage because you have not changed the fundamental positional dynamic. The correct approach prioritizes creating frames on their hips or torso to generate space first, then systematically addressing grips while maintaining your defensive structure.",
         "answer_line": "Wastes energy, ignores hips",
         "distractors": {
@@ -756,10 +769,11 @@
           "trap": [
             "Grip fight, ignore hips"
           ]
-        }
+        },
+        "id": "f41620c0"
       },
       {
-        "question": "What happens if you attempt an explosive roll or spin without first establishing proper frames?",
+        "question": "Estima Lock: what happens if you explode or spin without frames?",
         "answer": "Explosive movements without proper setup increase torque on the trapped ankle dangerously and can cause self-inflicted injury. The opponent typically follows the movement while maintaining the lock, resulting in worse position with the same or greater submission pressure. Controlled technical movements with frames established first allow incremental position improvements rather than explosive gambling that often backfires.",
         "answer_line": "Increases torque, risks injury",
         "distractors": {
@@ -770,10 +784,11 @@
           "trap": [
             "Fastest, safest escape"
           ]
-        }
+        },
+        "id": "43abe18b"
       },
       {
-        "question": "In an Estima Lock, your shoulders flatten and you lose your angle. How do you recover mobility?",
+        "question": "Estima Lock, bottom, shoulders flat: how do you recover your angle?",
         "answer": "Post immediately with your far hand (the hand on the side away from the trapped leg) and drive your elbow into the mat to create a posting base. Turn your shoulders back toward the trapped leg side by bridging slightly and using the posted hand as a pivot point. Simultaneously activate your free leg to push the opponent's hips and create space that allows your upper body to recover its angle. Being flattened eliminates the hip mobility required for extraction, so recovering this angle is an urgent priority before continuing any escape attempt.",
         "answer_line": "Post far hand, turn shoulders",
         "distractors": {
@@ -784,14 +799,15 @@
           "trap": [
             "Stay flat and wait it out"
           ]
-        }
+        },
+        "id": "5d447a44"
       }
     ],
     "clips": []
   },
   "flashcards_position": [
     {
-      "question": "What structural feature distinguishes the Estima Lock from a straight ankle lock?",
+      "question": "Estima Lock: what sets it apart from a straight ankle lock?",
       "answer": "The defining feature is the inverted foot orientation, where the trapped foot is twisted so the heel sits higher than the toes and rotational torque replaces the straight-line plantar extension of a conventional ankle lock. Instead of hyperextending the ankle along its natural axis, the configuration loads the joint through rotation, stressing the ankle complex and Achilles tendon at an unnatural angle. This changes both the finishing mechanics and the escape angles, because counter-rotating the ankle rather than simply pulling the foot straight out becomes the relevant defensive lever. It is this rotational vector, not compression along the foot's length, that makes the position what it is.",
       "answer_line": "Inverted foot, rotational torque",
       "distractors": {
@@ -802,10 +818,11 @@
         "trap": [
           "Straight-line plantar force"
         ]
-      }
+      },
+      "id": "832e6b2e"
     },
     {
-      "question": "Where is the Estima Lock's fulcrum, and why does it matter to both players?",
+      "question": "Estima Lock: where is the fulcrum that the torque pivots against?",
       "answer": "The fulcrum is formed by the controlling player's hip and forearm bearing against the trapped leg's lower shin and the top of the foot, with the heel held as the fixed point around which rotation occurs. Torque generated at the foot pivots against this braced structure, so the ankle joint is the pressure point while the shin and heel are the anchors. For the controlling player, keeping the fulcrum tight against the calf is what converts small movements into joint pressure; for the trapped player, breaking the connection between hip and calf collapses the fulcrum and neutralizes the torque. Both are therefore fighting over the same contact points, just from opposite intentions.",
       "answer_line": "Hip/forearm brace on calf",
       "distractors": {
@@ -816,7 +833,8 @@
         "trap": [
           "Grip strength alone holds it"
         ]
-      }
+      },
+      "id": "16483a02"
     },
     {
       "question": "How does the figure-four grip around the foot establish the control that defines this position?",

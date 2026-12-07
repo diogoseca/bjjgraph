@@ -309,7 +309,7 @@
     },
     "flashcards": [
       {
-        "question": "They pump their knee to extract the leg from your Leg Knot — what keeps control?",
+        "question": "Leg Knot top, they pump their knee to extract: what keeps control?",
         "answer": "Apply increased knee pressure on opponent's trapped thigh while tightening leg crossing configuration. Simultaneously adjust hip angle to close any gaps created by the pumping motion, and consider transitioning to a tighter entanglement like Saddle if space is being created.",
         "answer_line": "Increase knee pressure, tighten",
         "distractors": {
@@ -320,10 +320,11 @@
           "trap": [
             "Release grips to reposition"
           ]
-        }
+        },
+        "id": "5eabade6"
       },
       {
-        "question": "What are the essential control points for maintaining Leg Knot Top position?",
+        "question": "Leg Knot top: what are the main control points you keep?",
         "answer": "The essential control points are: systematic leg crossing through opponent's legs creating multiple entanglement points, knee pressure on opponent's trapped thigh, upper body posture preventing opponent from sitting up, hip positioning at optimal distance for attacks, and awareness of opponent's free leg to prevent defensive frames.",
         "answer_line": "Knee pressure, posture, hip control",
         "distractors": {
@@ -334,10 +335,11 @@
           "trap": [
             "Ignore opponent's free leg"
           ]
-        }
+        },
+        "id": "ebf636bb"
       },
       {
-        "question": "How do you shut down the opponent's primary escape of sitting up and establishing frames?",
+        "question": "Leg Knot top: how do you stop them sitting up and framing?",
         "answer": "Maintain forward upper body posture with hands actively blocking or controlling opponent's torso. Keep hips at proper distance so opponent cannot generate leverage to sit up. If they begin sitting up, drive forward with chest pressure while maintaining leg entanglement, or immediately transition to a submission attempt that capitalizes on their compromised posture.",
         "answer_line": "Forward pressure, block torso",
         "distractors": {
@@ -348,7 +350,8 @@
           "trap": [
             "Post hands back, give up posture"
           ]
-        }
+        },
+        "id": "90250e6b"
       },
       {
         "question": "What grip priorities should you maintain from Leg Knot Top?",
@@ -365,7 +368,7 @@
         }
       },
       {
-        "question": "How should you apply pressure from Leg Knot Top to break down opponent's defense?",
+        "question": "Leg Knot top: how do you pressure them to break down their defense?",
         "answer": "Apply pressure through multiple vectors: knee pressure on trapped thigh restricts hip mobility, forward weight distribution prevents sitting up, systematic tightening of leg crossing eliminates slack. Create dilemmas by threatening multiple submissions simultaneously - if they defend the heel hook by flexing knee, attack the kneebar; if they extend to escape kneebar, expose the heel.",
         "answer_line": "Threaten heel hook and kneebar",
         "distractors": {
@@ -376,10 +379,11 @@
           "trap": [
             "Abandon control to force a sub"
           ]
-        }
+        },
+        "id": "8eaa83cd"
       },
       {
-        "question": "From Leg Knot top, they frame their free leg on your hip — how do you recover control?",
+        "question": "Leg Knot top, their free leg frames your hip: how do you recover?",
         "answer": "Circle your hips away from the framing leg while maintaining leg entanglement, removing the leverage point. Use your own hands to clear the frame by pushing the leg down or swimming under it. If the frame is strong, consider transitioning to a different angle or advancing to Saddle position where their frame becomes less effective. Never simply drive into a solid frame as this wastes energy.",
         "answer_line": "Circle hips away, clear frame",
         "distractors": {
@@ -390,10 +394,11 @@
           "trap": [
             "Push straight into their frame"
           ]
-        }
+        },
+        "id": "abea68f6"
       },
       {
-        "question": "What is the proper energy management strategy when controlling Leg Knot Top?",
+        "question": "Leg Knot top: how do you manage your energy while controlling?",
         "answer": "Energy management focuses on using positioning rather than strength. Maintain entanglement through proper leg crossing rather than squeezing. Let body weight do the work of controlling distance rather than arm strength. Work submissions methodically with proper mechanics rather than forcing. Rest in controlling position while opponent expends energy escaping. Attack when opponent creates openings through their own movement.",
         "answer_line": "Use position, not strength",
         "distractors": {
@@ -404,10 +409,11 @@
           "trap": [
             "Muscle through with arm strength"
           ]
-        }
+        },
+        "id": "ec5f0187"
       },
       {
-        "question": "After a failed heel hook attempt, what is the proper recovery sequence to maintain position?",
+        "question": "Failed heel hook, Leg Knot top: what do you do first to keep position?",
         "answer": "Immediately reset leg crossing configuration before opponent can extract. Return hands to controlling opponent's hip and free leg. Re-establish proper distance and upper body posture. Assess what defensive adjustment opponent made and prepare alternative attack (toe hold if they're hiding heel, kneebar if they're flexing knee). The key is never completely abandoning position during attack attempts.",
         "answer_line": "Reset crossing, reassess attack",
         "distractors": {
@@ -418,7 +424,8 @@
           "trap": [
             "Let go completely to restart"
           ]
-        }
+        },
+        "id": "0454b508"
       }
     ],
     "clips": [
@@ -717,7 +724,7 @@
     },
     "flashcards": [
       {
-        "question": "In Leg Knot bottom, they grab your heel and start rotating — what is your immediate response?",
+        "question": "Leg Knot bottom, they grab your heel and rotate: what do you do first?",
         "answer": "Immediately turn into the opponent (toward the attacking side) to hide the heel. Point your toes toward opponent's hip to protect heel exposure. Simultaneously use your free leg to push against their hip to create distance. If rotation has begun, initiate an emergency Granby roll to extract the leg before breaking mechanics are established. The key is speed - address the heel hook threat before attempting any positional escape.",
         "answer_line": "Turn in, hide heel, push away",
         "distractors": {
@@ -728,7 +735,8 @@
           "trap": [
             "Extend the leg straight to escape"
           ]
-        }
+        },
+        "id": "f778cec3"
       },
       {
         "question": "What are the essential defensive frames for surviving Leg Knot Bottom?",
@@ -745,7 +753,7 @@
         }
       },
       {
-        "question": "How do you shut down the opponent's primary attack of crossing your knee line to achieve Saddle?",
+        "question": "Leg Knot, defending: how do you stop them crossing your knee line?",
         "answer": "Maintain inside knee line by keeping your trapped leg's knee pointing inward at all times. Use your free leg to actively block opponent's attempts to triangulate or cross their leg over yours. If they begin crossing, immediately pump your knee upward while turning your hip toward them to prevent the cross. Consider preemptively counter-entangling to 50-50 rather than letting them achieve Saddle position.",
         "answer_line": "Keep knee inward, block crossing",
         "distractors": {
@@ -756,10 +764,11 @@
           "trap": [
             "Let leg extend straight out"
           ]
-        }
+        },
+        "id": "ab9b1782"
       },
       {
-        "question": "What grip priorities should you maintain from Leg Knot Bottom for defense?",
+        "question": "Leg Knot bottom: which grip do you prioritize first for defense?",
         "answer": "Primary grip priority is controlling your own foot/ankle to prevent opponent from securing heel grip - use both hands if necessary. Secondary priority is controlling opponent's controlling hand to strip grips. Tertiary priority is gripping opponent's far hip or belt to assist with hip mobility and escape movements. Never prioritize offensive grips over protective grips when under active leg lock threat.",
         "answer_line": "Protect your own foot/ankle",
         "distractors": {
@@ -770,10 +779,11 @@
           "trap": [
             "Chase offense, ignore heel grip"
           ]
-        }
+        },
+        "id": "9047225d"
       },
       {
-        "question": "From Leg Knot bottom, how do you manage their forward driving pressure?",
+        "question": "Leg Knot bottom: how do you handle their forward driving pressure?",
         "answer": "Do not resist the drive head-on as this wastes energy. Instead, redirect the energy by turning your hips and using the momentum to initiate an escape. If they stack heavily, the space created behind their hips becomes your escape route - hip escape out the back door while their weight is committed forward. Use your free leg frame to prevent them from flattening you while you work the escape angle.",
         "answer_line": "Redirect, hip escape the space",
         "distractors": {
@@ -784,10 +794,11 @@
           "trap": [
             "Brace head-on against the drive"
           ]
-        }
+        },
+        "id": "2144d37d"
       },
       {
-        "question": "Your opponent's grip breaks momentarily during a transition attempt - how do you capitalize?",
+        "question": "Leg Knot, their grip breaks mid-transition: what do you do first?",
         "answer": "Immediately extract the trapped leg using a limp leg motion (relaxing the leg to slide out) combined with hip escape. Don't wait to see if they'll re-establish - act instantly. As the leg clears, transition directly to a safer position like Half Guard or Single Leg X rather than neutral, as neutral positions allow them to re-attack. Speed and commitment are essential during these brief windows.",
         "answer_line": "Limp leg out, hip escape fast",
         "distractors": {
@@ -798,10 +809,11 @@
           "trap": [
             "Pause in neutral position"
           ]
-        }
+        },
+        "id": "3f32831e"
       },
       {
-        "question": "What is the proper energy management strategy when defending Leg Knot Bottom?",
+        "question": "Leg Knot bottom: how do you manage your energy while defending?",
         "answer": "Avoid explosive thrashing which tightens entanglements and depletes energy rapidly. Use technique over strength - proper hip positioning and angles are more effective than muscling out. Stay relaxed until the moment of escape, then commit fully. Let opponent work for submissions while you defend efficiently. When you see an escape window, explode through it completely rather than making half-efforts that can be countered.",
         "answer_line": "Stay relaxed, explode at window",
         "distractors": {
@@ -812,10 +824,11 @@
           "trap": [
             "Explode continuously, burn energy"
           ]
-        }
+        },
+        "id": "10e08b72"
       },
       {
-        "question": "After a failed escape attempt that returns you to Leg Knot Bottom, what is the recovery sequence?",
+        "question": "Leg Knot bottom, your escape failed: what do you do first to reset?",
         "answer": "Immediately reassess heel protection and knee line - opponent may have improved position during your escape attempt. Re-establish defensive frames with free leg. Return hands to protective grips on your foot/ankle. Identify what defensive element failed and address it before next attempt. Consider a different escape route since opponent may be anticipating repeated attempts at the same escape. Reset breathing and stay calm.",
         "answer_line": "Reassess heel, reset frames",
         "distractors": {
@@ -826,7 +839,8 @@
           "trap": [
             "Abandon frames, thrash wildly"
           ]
-        }
+        },
+        "id": "57e7011a"
       }
     ],
     "clips": []

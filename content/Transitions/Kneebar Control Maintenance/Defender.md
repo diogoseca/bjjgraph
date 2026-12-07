@@ -56,7 +56,7 @@ description: "Complete guide to escaping kneebar control maintenance in BJJ. Lea
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the most important ongoing defensive action while trapped in kneebar control maintenance?",
+      "name": "Kneebar Control, defending: what is your main defense throughout?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Maintaining an aggressive knee bend with continuous effort to pull your knee toward your own chest. This is the foundational defense because it directly prevents the hyperextension that causes joint damage and submission. Every other escape strategy operates on top of this baseline - you rotate, push, and frame while keeping the knee bent. Abandoning the bend at any point during escape attempts exposes you to the finish."
@@ -64,7 +64,7 @@ description: "Complete guide to escaping kneebar control maintenance in BJJ. Lea
     },
     {
       "@type": "Question",
-      "name": "How do you identify the optimal moment to attempt a full escape from kneebar control maintenance?",
+      "name": "Kneebar Control, defending: when do you try a full escape?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The optimal escape windows occur during the attacker's maintenance cycle transitions: when they adjust their grip configuration (momentary pulling pressure reduction), shift their base positioning (reduced bridge resistance), or recover from a submission pressure burst (temporarily lifted weight and forward balance commitment). Train to feel these micro-transitions through tactile awareness of their grip pressure, weight distribution, and body position changes."
@@ -72,7 +72,7 @@ description: "Complete guide to escaping kneebar control maintenance in BJJ. Lea
     },
     {
       "@type": "Question",
-      "name": "Why should you avoid straightening your trapped leg as an escape strategy?",
+      "name": "Kneebar Control, defending: why keep your trapped knee bent?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Straightening the leg provides the attacker with the exact configuration they need for a hyperextension finish. A straight leg against the fulcrum of their hips creates maximum leverage for the kneebar submission. Even if your intention is to push away or create distance, the risk of providing a finishing angle outweighs the potential distance gained. All escape movements must maintain the protective knee bend while generating rotation or linear distance through hip movement."
@@ -80,7 +80,7 @@ description: "Complete guide to escaping kneebar control maintenance in BJJ. Lea
     },
     {
       "@type": "Question",
-      "name": "Your hip frame fails and they pin your free leg in the kneebar; what is your priority?",
+      "name": "Kneebar Control, they pin your free leg: what is your priority?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately refocus on maximizing knee bend on the trapped leg and begin working to free your pinned leg through hip escaping and circular ankle movement. With both legs controlled, your defensive options narrow to upper body frames and explosive bridging. Use your hands to grab your own shin and reinforce the knee bend. If possible, hook their controlling arm with your free hand to begin disrupting their grip. Avoid panicking into a flat, extended position - maintain defensive composure and work incrementally to recover your free leg before attempting the next escape."

@@ -326,12 +326,16 @@ for (const touch of [false, true]) {
 // their load FAILS the card asks front and back and can be answered.
 // THE REQUEST IS REAL, held (or failed) at the route. Every card carries its own authored wrong answers, so for most cards the
 // options need no other deck and are ready a microtask after the card is drawn: nothing to hold. 141 of 21,269 cards
-// (both rulesets, measured on this wire) need another deck's answers; COLD_DECK holds such cards, and the journey finds one
-// with the app's own dry pass (`mcDistractors` under `_mcNeed`, as `_warmMcPool` runs it), then holds exactly the chunks
-// that pass asked for. If content moves the deck off that list, the premise fails by name.
+// (both rulesets, measured on the wire of v1.355.0's time, before WORD1 B4) need another deck's answers; COLD_DECK holds such
+// cards, and the journey finds one with the app's own dry pass (`mcDistractors` under `_mcNeed`, as `_warmMcPool` runs it),
+// then holds exactly the chunks that pass asked for. If content moves the deck off that list, the premise fails by name.
+// It was Backstep from Leg Weave Defender until WORD1 B4 (v1.369.0) gave that deck's bare "No." card an answer line of its
+// own, which fills its options from its own deck. Carni Shoulder Lock Defender has the same shape (three cards, one answered
+// "No."), and its "No." stays: graph.json carries answer lines for submission decks only in the 30 reviewed ones
+// (scripts/regenerate_graph.py, REVIEWED_SUBMISSION_MC_DECKS, D-321).
 // Mutants: the old footer (Reveal drawn while loading, setting `revealed` itself) → red at "no reveal control while they
 // load"; a failed load left loading → red at "a failed load asks front and back".
-const COLD_DECK = "Backstep from Leg Weave|Defender"
+const COLD_DECK = "Carni Shoulder Lock|Defender"
 for (const touch of [false, true]) {
   test.describe(touch ? "touch 390x631, options on their way" : "mouse 1440x900, options on their way", () => {
     test.use(touch ? { hasTouch: true, isMobile: true, viewport: { width: 390, height: 631 } } : { viewport: { width: 1440, height: 900 } })

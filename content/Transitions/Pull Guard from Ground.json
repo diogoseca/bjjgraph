@@ -253,7 +253,7 @@
     ],
     "flashcards": [
       {
-        "question": "They sprawl and drive their hips back as you pull guard from the ground. How do you adjust?",
+        "question": "Guard pull, they sprawl and drive their hips back: how do you adjust?",
         "answer": "Maintain collar grip tension and abandon the closed guard attempt. Instead, insert butterfly hooks or establish shin-to-shin contact as intermediate control. Use their sprawling momentum to set up a collar drag that pulls them past you, or transition to seated guard with feet on hips. The key adjustment is recognizing the sprawl early and redirecting to a guard variation that works with their retreating hips rather than forcing closed guard against backward pressure.",
         "answer_line": "Switch to butterfly hooks",
         "distractors": {
@@ -264,10 +264,11 @@
           "trap": [
             "Chase legs, drop collar grip"
           ]
-        }
+        },
+        "id": "70f90d8b"
       },
       {
-        "question": "What is the most critical grip configuration for a successful guard pull from ground position?",
+        "question": "Pulling Guard from Ground: which grip setup works best?",
         "answer": "A deep cross-collar grip serves as the primary pulling mechanism, with fingers inserted behind the collar at the base of the neck. This grip provides the strongest forward-pulling leverage for breaking posture and closing distance. The secondary grip should be a same-side sleeve or wrist control that prevents the opponent from posting to resist the pull. Together, these grips create a two-point control system that generates diagonal pulling force, making it mechanically difficult for the opponent to maintain their base and resist the pull simultaneously.",
         "answer_line": "Deep collar grip plus sleeve control",
         "distractors": {
@@ -278,10 +279,11 @@
           "trap": [
             "Single collar grip, free hand loose"
           ]
-        }
+        },
+        "id": "20d8f781"
       },
       {
-        "question": "You have collar and sleeve, but they post a hand on your hip for distance. Response?",
+        "question": "Guard Pull, collar and sleeve, they post on your hip: what do you do?",
         "answer": "Attack the posting arm with a two-on-one grip break, pulling their wrist across your body to eliminate the frame while maintaining your collar grip connection. Alternatively, angle your body 45 degrees toward the side opposite their post, bypassing the frame laterally. If neither works immediately, use your feet on their hips to create a momentary push that disrupts their posting structure, then immediately shoot your legs around their waist during the brief moment their frame is compromised.",
         "answer_line": "Break the post with two-on-one",
         "distractors": {
@@ -292,10 +294,11 @@
           "trap": [
             "Release collar grip to grab post"
           ]
-        }
+        },
+        "id": "ec832122"
       },
       {
-        "question": "What hip movement generates the necessary elevation to close guard from a seated position?",
+        "question": "Closing Guard from Seated: what hip movement gives you the elevation?",
         "answer": "An explosive posterior pelvic bridge where you drive your hips forward and upward toward your opponent's midsection while simultaneously pulling them downward with your grips. The bridge starts from your sit bones, driving through your feet planted on the mat slightly behind your hips for leverage. The motion should launch your hips upward to the level of your opponent's belt line, creating the height needed for your legs to wrap around their waist above their hip bones. Think of projecting your hips toward their sternum rather than simply lifting upward.",
         "answer_line": "Explosive hip bridge into guard",
         "distractors": {
@@ -306,10 +309,11 @@
           "trap": [
             "Pull with arms, keep hips flat"
           ]
-        }
+        },
+        "id": "08ded8f9"
       },
       {
-        "question": "What is the primary timing window for executing a guard pull from ground position?",
+        "question": "Pulling Guard from Ground: when is the best time to pull?",
         "answer": "The optimal window is during your opponent's forward weight transfer, specifically when they step toward you or shift their center of gravity forward over their lead foot. This forward commitment makes it mechanically difficult for them to sprawl back and creates momentum that assists your pulling motion. Secondary windows include moments when opponent is adjusting grips with one hand released, transitioning between stances, or looking away to assess position. The pull should be explosive and committed once you recognize the timing window rather than gradual.",
         "answer_line": "Pull as they step forward",
         "distractors": {
@@ -320,10 +324,11 @@
           "trap": [
             "Pull while they retreat fast"
           ]
-        }
+        },
+        "id": "08a4aa39"
       },
       {
-        "question": "Your guard pull leaves both legs on one side of their hip. How do you recover closed guard?",
+        "question": "Guard Pull, both legs on one side: how do you recover closed guard?",
         "answer": "Immediately hip escape toward the side where your legs are positioned to create the angle needed to swing your far leg across their body. Maintain collar grip tension to prevent them from posturing away during the adjustment. Use your near leg as a hook on their hip to maintain connection while your far leg swings around to complete the wrap. If they begin to pass toward the open side, abandon closed guard recovery and transition to half guard or De La Riva hook on the near leg to retain guard engagement.",
         "answer_line": "Hip escape, swing far leg across",
         "distractors": {
@@ -334,10 +339,11 @@
           "trap": [
             "Let go of collar to grab legs"
           ]
-        }
+        },
+        "id": "ab63a7aa"
       },
       {
-        "question": "They circle laterally as you pull guard from seated. How do you track their movement?",
+        "question": "Guard pull, they circle laterally as you sit: how do you track them?",
         "answer": "Pivot on your seated hip in the direction of their circle while maintaining grip tension through your collar connection. Use your sleeve grip to steer their upper body back toward your centerline as your hips rotate to follow. Plant your outside hand briefly for base during the pivot if needed. If they circle faster than you can track, use the collar grip to execute a collar drag in their circling direction, converting their lateral momentum into a forward pull that creates the guard closure opportunity from a different angle.",
         "answer_line": "Pivot hips, steer with sleeve grip",
         "distractors": {
@@ -348,10 +354,11 @@
           "trap": [
             "Stand up to cut the angle"
           ]
-        }
+        },
+        "id": "bf896635"
       },
       {
-        "question": "What are the two most common failure points when closing guard on a ground-based pull?",
+        "question": "Closed Guard pull: what are the two most common failure points?",
         "answer": "First, insufficient hip elevation where the practitioner's hips remain too low to wrap legs above the opponent's hip bones. This results from relying solely on arm pulling without engaging the hip bridge, leaving the legs scraping ineffectively below the opponent's waist. Second, delayed ankle lock timing where the practitioner wraps legs but fails to immediately cross ankles, allowing the opponent a two-to-three second window to posture and begin opening the guard before it fully closes. Both failures stem from treating the technique as sequential steps rather than one explosive coordinated motion.",
         "answer_line": "Low hips and late ankle lock",
         "distractors": {
@@ -362,10 +369,11 @@
           "trap": [
             "Pausing mid-motion to adjust grips"
           ]
-        }
+        },
+        "id": "00a200da"
       },
       {
-        "question": "They grab your collar and push you flat as you pull. What adjustment prevents this?",
+        "question": "Guard Pull, they collar-push you flat: what adjustment prevents it?",
         "answer": "Frame against their pushing arm with your free hand on their wrist or elbow to create structural resistance against being flattened. Simultaneously angle your body 30-45 degrees off-center so their push drives past your shoulder rather than directly through your centerline. If already partially flattened, immediately place feet on their hips to establish distance control frames, strip their collar grip with a two-on-one break, and re-attempt the pull from the feet-on-hips position where you have superior leverage for managing distance and generating the pull.",
         "answer_line": "Frame the arm, angle off-center",
         "distractors": {
@@ -376,10 +384,11 @@
           "trap": [
             "Yank collar grip harder to sit up"
           ]
-        }
+        },
+        "id": "50cc3641"
       },
       {
-        "question": "What role does body angle play in the success of a ground-based guard pull?",
+        "question": "Guard Pull: what body angle do you pull from, relative to them?",
         "answer": "Body angle is critical because a squared-up position allows the opponent to drive straight through with sprawl pressure or stiff-arm frames. Positioning your body at a 30-45 degree angle relative to your opponent creates an off-center pulling vector that is significantly harder to resist with a straight sprawl. The angle also positions one leg closer to their far hip, making the wrap easier to complete. Additionally, the angled position allows you to use your near-side hip as a pivot point for the bridge, generating rotational force that supplements the linear pull and creates a spiral entry into guard closure.",
         "answer_line": "Angle 30-45 degrees off-center",
         "distractors": {
@@ -390,7 +399,8 @@
           "trap": [
             "Square up directly to their chest"
           ]
-        }
+        },
+        "id": "ec0228e2"
       },
       {
         "question": "Why is establishing grips before pulling guard critically important?",
@@ -407,7 +417,7 @@
         }
       },
       {
-        "question": "What is the most common mistake that leads to hard impact when pulling guard?",
+        "question": "Pulling Guard: how do you drop to avoid a hard impact?",
         "answer": "Dropping straight down rather than sitting back is the primary cause of hard impacts. Practitioners who fall or jump straight down land heavily on their tailbone, risking injury and losing control. The correct technique involves sitting back smoothly as if sitting into a chair behind you, keeping the back rounded and core engaged to control the descent. This distributes impact across a larger surface area and maintains body control throughout the movement.",
         "answer_line": "Sit back like into a chair behind",
         "distractors": {
@@ -418,10 +428,11 @@
           "trap": [
             "Jump guard with no grips"
           ]
-        }
+        },
+        "id": "775d3fcd"
       },
       {
-        "question": "How do you prevent opponent from backing away and disengaging during a guard pull?",
+        "question": "Guard pull: how do you stop them backing away and disengaging?",
         "answer": "Prevention requires three key elements: strong grip control established before sitting, breaking opponent's posture forward as you initiate the pull, and stepping in close to reduce distance. The grips must be maintained with constant tension throughout the descent. Breaking posture forward prevents them from pulling their weight back. Close proximity ensures your legs can immediately establish hooks, wraps, or frames that prevent separation. If they do back away, you must aggressively scoot hips forward while maintaining grips and re-establish guard connections quickly.",
         "answer_line": "Break posture, step in close",
         "distractors": {
@@ -432,10 +443,11 @@
           "trap": [
             "Sit back immediately, grip later"
           ]
-        }
+        },
+        "id": "9b93a263"
       },
       {
-        "question": "What are the key differences between pulling to closed guard versus open guard positions?",
+        "question": "Guard Pull: how does a closed guard pull differ from an open one?",
         "answer": "Closed guard pull prioritizes immediate control and posture breaking, using leg wrap around waist to create a closed system that prevents opponent movement. Open guard pulls establish distance control points with feet on hips, biceps, or establishing specific hooks (DLR, spider, etc.), maintaining connection while allowing more mobility. Closed guard requires closer proximity and works well against pressure passers. Open guards require more precise positioning and grip configurations specific to each guard type, but offer better options for creating angles and off-balancing. Open guards also transition more easily between different guard variations based on opponent's reactions.",
         "answer_line": "Closed wraps close; open sets hooks",
         "distractors": {
@@ -446,10 +458,11 @@
           "trap": [
             "Skip hooks and force a leg wrap"
           ]
-        }
+        },
+        "id": "16b01f9a"
       },
       {
-        "question": "They sprawl forward with heavy pressure right after you pull guard. How do you respond?",
+        "question": "Guard Pull, they sprawl heavy on you: how do you respond?",
         "answer": "Rather than fighting the pressure directly, use it to your advantage by creating angles and establishing underhooks or deep positions. As they sprawl forward, rotate your hips to the side to prevent being flattened, and look for entries to butterfly hooks, deep half guard, or X-guard positions. The forward pressure can be redirected into sweep opportunities since their weight is already committed forward. You can also use the pressure to establish lockdown or deep half positions that nullify their passing pressure and create offensive opportunities. The key is accepting the pressure and using it rather than trying to push it away, which typically fails against heavier opponents.",
         "answer_line": "Rotate hips, redirect the pressure",
         "distractors": {
@@ -460,10 +473,11 @@
           "trap": [
             "Fight pressure straight on"
           ]
-        }
+        },
+        "id": "b6a858ee"
       },
       {
-        "question": "What grip configurations are most effective for pulling to different guard types, and why?",
+        "question": "Guard Pull: what decides which grips you take?",
         "answer": "For closed guard, two sleeve grips or collar-and-sleeve provide strong posture breaking control. Spider guard requires two sleeve grips to establish bicep control points. De La Riva pull needs cross-collar grip and same-side sleeve to set up the hook properly. Lasso guard requires deep collar grip and opposite sleeve. Butterfly guard pull works well with double underhooks or overhook-underhook combinations. Each configuration serves the specific mechanical requirements of that guard: sleeve grips extend distance control, collar grips break posture and create off-balancing, underhooks enable close-range control and lift mechanics. The grips must facilitate both the pulling motion and the immediate establishment of the target guard position without requiring grip changes during transition.",
         "answer_line": "Grips must match target guard type",
         "distractors": {
@@ -474,10 +488,11 @@
           "trap": [
             "Grab grips, decide guard later"
           ]
-        }
+        },
+        "id": "bf57b1e2"
       },
       {
-        "question": "They circle away and refuse grips: when is the best moment to initiate the guard pull?",
+        "question": "Guard pull, they circle away and refuse grips: when do you pull?",
         "answer": "The optimal window occurs during one of three moments: when the opponent steps forward to re-engage after circling, when they reach to establish their own grip creating a brief commitment, or when their weight shifts onto their lead foot during a direction change. In each case, their momentum is momentarily fixed, making it difficult to disengage quickly. Secure your grips during this commitment window and immediately sit, using their forward or lateral momentum to assist your pull. Attempting to pull while they are actively moving backward or circling away results in failed connection and wasted energy.",
         "answer_line": "Pull when they step in to grip",
         "distractors": {
@@ -488,10 +503,11 @@
           "trap": [
             "Chase them while they backpedal"
           ]
-        }
+        },
+        "id": "822b5e22"
       },
       {
-        "question": "Your guard pull is blocked and you land with no guard. What is the chain sequence?",
+        "question": "Pulling Guard, pull blocked and no guard: what do you do first?",
         "answer": "If you land without established guard, your immediate priority is to prevent the pass rather than chase your original guard. First, get feet on hips to create distance and establish a temporary frame. From this open guard recovery, you have several options: shoot for a single leg if they stand tall over you, invert to establish De La Riva or reverse De La Riva hooks, or scoot your hips back and sit up to re-engage from seated guard. The worst option is lying flat and trying to re-close guard against a standing opponent. Accept the failed pull and transition to your strongest open guard system rather than fighting to recover closed guard from a compromised position.",
         "answer_line": "Feet on hips, recover open guard",
         "distractors": {
@@ -502,10 +518,11 @@
           "trap": [
             "Stay flat, try to reclose guard"
           ]
-        }
+        },
+        "id": "6fab86fd"
       },
       {
-        "question": "How does the guard pull differ in no-gi compared to gi, and what adjustments must you make?",
+        "question": "Guard pull, no-gi versus gi: what adjustments do you make?",
         "answer": "Without the gi, you lose collar and sleeve grips, which are the primary pulling mechanisms. In no-gi, the guard pull relies on wrist control, collar ties, and two-on-one arm control to create connection. The descent must be faster because no-gi grips are easier to strip, reducing the window of control. Pulling to closed guard becomes higher percentage in no-gi because it eliminates the grip advantage the top player has in open guard. Sitting guard pulls to butterfly or single leg X are particularly effective in no-gi since these positions use body hooks rather than fabric grips for control. Overhook and underhook combinations replace collar grips as the primary connection method during the descent.",
         "answer_line": "Use wrist/collar ties, pull faster",
         "distractors": {
@@ -516,10 +533,11 @@
           "trap": [
             "Wait for a gi-style collar grip"
           ]
-        }
+        },
+        "id": "8fcde80e"
       },
       {
-        "question": "How do competition ruleset differences affect your guard pull strategy and timing?",
+        "question": "Guard Pull: what do you check to time your pull in competition?",
         "answer": "In IBJJF rules, both players pulling guard simultaneously results in a referee stand-up, so you must commit decisively before your opponent sits. Some rulesets penalize guard pulling directly or award advantages to the opponent who remains standing. In ADCC, pulling guard results in a negative point after the initial period, making it a calculated risk rather than a free strategic choice. In sub-only formats, guard pulling carries no point penalty and can be used freely. Understanding the ruleset determines whether you pull immediately to establish your game, or use the guard pull as a defensive bail-out when takedown exchanges become unfavorable. Your grip timing and descent speed should adjust based on whether penalties exist for failed or simultaneous pulls.",
         "answer_line": "Match pull timing to ruleset rules",
         "distractors": {
@@ -530,7 +548,8 @@
           "trap": [
             "Pull guard freely under ADCC rules"
           ]
-        }
+        },
+        "id": "5e6e13d8"
       }
     ],
     "safety_considerations": "Guard pulls from ground carry risk of knee and ankle injuries if legs become trapped or twisted during the wrapping motion. Never force a guard pull when your legs are entangled in an awkward position that could stress the knee laterally. Practice hip bridges at controlled speed before adding resistance to avoid lower back strain. Ensure clear communication with training partners during guard pull drills to prevent collisions, particularly when bridging explosively toward a standing opponent. In competition, be aware that jumping closed guard is illegal at most belt levels due to knee injury risk - ground-based pulls avoid this concern but still require controlled leg placement.",
@@ -628,7 +647,7 @@
     ],
     "flashcards": [
       {
-        "question": "Earliest cue that your opponent is pulling guard from a seated or ground position?",
+        "question": "Pull Guard from Ground, defending: what is the earliest cue?",
         "answer": "The earliest cue is the establishment of a deep collar grip with visible tension loading through their arm toward your neck or upper back. This grip precedes all other guard pull mechanics and signals intent to pull. Secondary early cues include their hips shifting forward with knees opening wider than normal seated posture, and their free hand reaching for your sleeve or wrist to establish the secondary connection. Reacting at the collar grip stage gives you maximum time to implement defensive responses before the explosive pull phase begins.",
         "answer_line": "Deep collar grip loading tension",
         "distractors": {
@@ -639,10 +658,11 @@
           "trap": [
             "Wait until ankles lock to react"
           ]
-        }
+        },
+        "id": "9816b46d"
       },
       {
-        "question": "They have a strong collar grip and are loading their hips to pull. Top defensive priority?",
+        "question": "Collar grip, they load their hips to pull: what is your top priority?",
         "answer": "The highest priority is simultaneously breaking the collar grip and sprawling your hips back in one coordinated motion. Use a two-on-one grip break where both hands strip their collar grip while your hips drive backward to create distance. If you cannot break the grip immediately, the sprawl alone buys time by moving your hips beyond their leg wrapping range. Do not attempt to pass or advance while they have loaded pulling tension, as forward movement will accelerate the guard pull rather than counter it.",
         "answer_line": "Strip grip and sprawl hips back",
         "distractors": {
@@ -653,10 +673,11 @@
           "trap": [
             "Advance forward into the pull"
           ]
-        }
+        },
+        "id": "8f1a4c84"
       },
       {
-        "question": "Which base adjustment keeps you from being pulled into closed guard by a seated opponent?",
+        "question": "Standing vs. a seated pull: how do you adjust your base to stay up?",
         "answer": "Lower your center of gravity by bending your knees deeper and widening your stance beyond shoulder width. Shift your weight distribution toward your heels rather than your toes, which counters forward pulling force. Keep your hips back with a slight posterior tilt that makes it structurally difficult to be pulled forward. Position your feet in a staggered stance with one foot slightly behind to provide braking force against the pull. This athletic base allows you to absorb pulling pressure through your legs and core rather than being pulled off-balance.",
         "answer_line": "Lower base, weight toward heels",
         "distractors": {
@@ -667,10 +688,11 @@
           "trap": [
             "Lean forward to counter the pull"
           ]
-        }
+        },
+        "id": "983652b7"
       },
       {
-        "question": "Their legs are around your waist but ankles aren't locked. What is your defensive window?",
+        "question": "Closed Guard, ankles not yet locked: what do you do first?",
         "answer": "This is your critical two-to-three second window before guard consolidation. Immediately drive both hands to their hips and push your body upright while arching your back to create maximum distance between your torso and theirs. Simultaneously work one hand under their top leg and push the knee toward the mat to prevent ankle lock. If you can posture up and push one leg down before they cross ankles, you convert a potential closed guard into an open guard where you have passing options. Speed is essential as this window closes once ankles lock.",
         "answer_line": "Push hips, arch up before lock",
         "distractors": {
@@ -681,10 +703,11 @@
           "trap": [
             "Stay bent forward and posture down"
           ]
-        }
+        },
+        "id": "88f980eb"
       },
       {
-        "question": "How should your hand placement differ against a ground guard pull versus a standing one?",
+        "question": "Ground guard pull, defending: where do you put your hands?",
         "answer": "Against a ground guard pull, your hands should prioritize hip-level frames rather than the chest-level posture control used against standing pulls. Place both hands on opponent's hips or inner thighs to create a structural barrier at the exact level where their legs will attempt to wrap. This frame placement intercepts the leg wrap at its origin point rather than fighting it after legs are already around your body. Against standing pulls, hands typically control posture at collar and elbow level since the threat comes from being pulled downward. The different threat vectors require different frame heights and angles.",
         "answer_line": "Frame the hips, not the collar",
         "distractors": {
@@ -695,10 +718,11 @@
           "trap": [
             "Ignore hand placement, just sprawl"
           ]
-        }
+        },
+        "id": "79f48360"
       },
       {
-        "question": "What is the most critical timing window for defending against a guard pull?",
+        "question": "Standing vs. guard pull: when is the best moment to pass?",
         "answer": "The most critical window is the two-second gap between when the opponent begins their descent and when their guard structure solidifies with locked ankles or established hooks. During this window, the puller's legs are transitioning and not yet in a defensive configuration. Driving forward with immediate passing pressure during this moment bypasses their intended guard entirely. The secondary window is before the pull starts — during grip establishment — when stripping grips prevents the pull from initiating at all. Missing both windows means accepting the guard and working a systematic guard opening, which is significantly harder.",
         "answer_line": "Pass before guard structure sets",
         "distractors": {
@@ -709,10 +733,11 @@
           "trap": [
             "Let the guard settle, then pass"
           ]
-        }
+        },
+        "id": "d4f0521e"
       },
       {
-        "question": "They get collar and sleeve and start sitting: disengage or drive forward, and how do you decide?",
+        "question": "Collar and sleeve, they sit: how do you choose strip or drive?",
         "answer": "The decision depends on grip depth and your distance. If their grips are shallow and you can strip them with a quick two-on-one break, disengage immediately by stepping back and breaking grips to reset standing. If their grips are deep and locked — particularly a deep collar grip pulling your posture — disengaging becomes dangerous because they will pull you off balance as you retreat. In this case, commit forward by driving your chest into them while keeping your hips low, using their pulling force to accelerate your passing entry. The wrong choice is hesitating between the two options, which gives them time to establish guard while you are neither passing nor disengaging.",
         "answer_line": "Strip shallow grips; drive deep ones",
         "distractors": {
@@ -723,10 +748,11 @@
           "trap": [
             "Hesitate to judge grip depth first"
           ]
-        }
+        },
+        "id": "68e94327"
       },
       {
-        "question": "How should your weight distribution change when you recognize a guard pull attempt?",
+        "question": "Guard pull, you see it coming: where does your weight go?",
         "answer": "Upon recognizing the pull, shift your weight forward onto the balls of your feet and lower your center of gravity by bending your knees. This forward-loaded stance serves two purposes: it makes you harder to pull off balance since your weight resists the backward pull of their grips, and it pre-loads your body for an immediate forward drive into passing pressure. Avoid shifting weight to your heels, which is the natural defensive reaction but actually makes you easier to pull forward because your base has no forward resistance. Keep your hips under your shoulders with slight forward lean, ready to either sprawl or drive.",
         "answer_line": "Weight forward, onto balls of feet",
         "distractors": {
@@ -737,10 +763,11 @@
           "trap": [
             "Lean back onto your heels"
           ]
-        }
+        },
+        "id": "8a42146b"
       },
       {
-        "question": "They pulled guard and closed it as you drove forward. What went wrong and what now?",
+        "question": "Closed Guard pulled as you drove in: what was the error, and now what?",
         "answer": "The likely error was driving forward without controlling their legs first, or arriving too late after their guard had already organized. Once closed guard is established, you must shift to a systematic guard opening approach: establish upright posture by driving your hips forward and chest up, place both hands on their hips or biceps to create distance, and begin working a standing or kneeling guard break. Do not try to force a pass with ankles still locked. The key lesson is that the forward drive must include immediate leg control — gripping pants at the knees or cupping behind the knees — to prevent the ankles from locking during your approach.",
         "answer_line": "Control legs first, then guard-break",
         "distractors": {
@@ -751,10 +778,11 @@
           "trap": [
             "Push down harder to break ankles"
           ]
-        }
+        },
+        "id": "ca80674b"
       },
       {
-        "question": "How do competition rulesets affect your defensive strategy against guard pulls?",
+        "question": "Guard pull, defending: how do competition rules shape your response?",
         "answer": "In IBJJF rules, the guard puller receives no penalty while you may receive an advantage for forcing a stand-up, so aggressive forward pressure and immediate passing attempts are rewarded. In ADCC, the guard puller receives a negative point after the initial period, meaning you can simply disengage and take the point lead without risking a pass attempt. In sub-only formats, there is no positional scoring, so your response should be based purely on your passing confidence versus the risk of being swept or submitted. Understanding the ruleset determines whether you should accept the guard and work patiently, or aggressively contest every pull with immediate passing pressure to maximize scoring opportunities.",
         "answer_line": "Match defense to the ruleset stakes",
         "distractors": {
@@ -765,7 +793,8 @@
           "trap": [
             "Disengage even under IBJJF rules"
           ]
-        }
+        },
+        "id": "5e94ebf5"
       }
     ],
     "training_progressions": [

@@ -99,7 +99,7 @@
     ],
     "flashcards": [
       {
-        "question": "Passing double sleeve guard, you feel yourself pulled forward. What adjustment do you make?",
+        "question": "Double Sleeve Guard top, pulled forward: what adjustment do you make?",
         "answer": "Immediately widen your base by stepping your feet wider apart, sit your hips back while keeping your chest up, and engage your core to resist the forward pull. Rather than fighting the grips with your arms, use your entire body structure to maintain posture. Think about driving your hips away from your opponent while keeping your shoulders over your knees to maintain balance.",
         "answer_line": "Widen base, sit hips back",
         "distractors": {
@@ -110,10 +110,11 @@
           "trap": [
             "Lean forward into the pull"
           ]
-        }
+        },
+        "id": "c6c9395f"
       },
       {
-        "question": "What are the essential grip breaking mechanics for defeating double sleeve control?",
+        "question": "Double Sleeve Guard, top: how do you break their sleeve grips?",
         "answer": "Effective grip breaking uses leverage and hip rotation rather than arm strength. The primary techniques include: rotating your wrist toward opponent's thumb (weakest part of grip), posting your elbow on their hip to create a fulcrum for breaking, stepping laterally while rotating your arm to create angular force, and two-on-one breaks where you grip your own sleeve and pull while stepping. Hip movement multiplies breaking power significantly.",
         "answer_line": "Rotate toward their thumb",
         "distractors": {
@@ -124,10 +125,11 @@
           "trap": [
             "Fight strength against strength"
           ]
-        }
+        },
+        "id": "e81d8179"
       },
       {
-        "question": "How should you distribute your weight when attempting to pass against double sleeve guard?",
+        "question": "Double Sleeve Guard, top: how should your weight sit when you pass?",
         "answer": "Keep your weight centered between both feet with hips back and chest slightly forward. Avoid leaning too far forward as this makes you vulnerable to forward-pulling sweeps. Your weight should be dynamic, ready to shift based on their reactions. When initiating a pass, commit your weight decisively in one direction rather than staying neutral, but only after breaking at least one grip or creating a favorable angle.",
         "answer_line": "Weight centered, hips back",
         "distractors": {
@@ -138,10 +140,11 @@
           "trap": [
             "Lunge forward off-balance"
           ]
-        }
+        },
+        "id": "f5bcac68"
       },
       {
-        "question": "Passing double sleeve guard, they start inserting feet on your biceps. How do you respond?",
+        "question": "Double Sleeve Guard top, feet hit your biceps: how do you respond?",
         "answer": "Address the feet immediately before they establish bicep control, as this strengthens their position significantly. Options include: swimming your elbows inside their feet to knock them down, stepping back quickly to remove the contact point and reset, or committing to a quick toreando pass before they can settle the bicep hooks. Never allow them to establish both bicep hooks with sleeve grips simultaneously.",
         "answer_line": "Swim elbows inside their feet",
         "distractors": {
@@ -152,10 +155,11 @@
           "trap": [
             "Let both hooks settle in"
           ]
-        }
+        },
+        "id": "6939cd9d"
       },
       {
-        "question": "What common posture error leads to triangles and omoplatas from double sleeve guard?",
+        "question": "Double Sleeve Guard top: what posture error gives up triangles?",
         "answer": "Allowing your shoulders to dip below hip level while your head is pulled forward creates the primary submission window. When you lean forward with bent posture, your head enters the triangle zone and your shoulders become vulnerable to omoplata rotations. Additionally, reaching forward with one arm while the other stays back creates the arm isolation needed for these submissions. Maintain symmetrical posture with both shoulders at the same height.",
         "answer_line": "Shoulders dip, head pulled forward",
         "distractors": {
@@ -166,10 +170,11 @@
           "trap": [
             "Reach forward with one arm"
           ]
-        }
+        },
+        "id": "cfa16999"
       },
       {
-        "question": "How do you maintain forward passing pressure after successfully breaking one sleeve grip?",
+        "question": "Double Sleeve Guard top, one grip broken: how do you keep pressure?",
         "answer": "Immediately establish your own grip on their leg, belt, or collar with your freed hand - don't leave it empty. Step toward the freed side to create an angle that diminishes their remaining grip's effectiveness. Your new grip should be controlling their leg on the passing side, preventing them from re-establishing their guard structure. Continue moving forward without pausing, as any hesitation allows them to re-grip.",
         "answer_line": "Re-grip leg, belt, or collar",
         "distractors": {
@@ -180,10 +185,11 @@
           "trap": [
             "Leave hand free, push forward"
           ]
-        }
+        },
+        "id": "1552da1c"
       },
       {
-        "question": "Your double sleeve guard opponent cycles their legs between your arms. How do you pass?",
+        "question": "Double Sleeve Guard top, they cycle their legs: how do you pass?",
         "answer": "Dynamic leg movement indicates they're defending reactively rather than attacking. Time your grip break and pass initiation to coincide with their leg movement, attacking when legs are in transition between positions. The knee slice pass is particularly effective here because you can enter during the movement window. Alternatively, control both legs simultaneously with a toreando grip to freeze their movement before passing.",
         "answer_line": "Attack legs mid-transition",
         "distractors": {
@@ -194,10 +200,11 @@
           "trap": [
             "Force a static leg lock entry"
           ]
-        }
+        },
+        "id": "20bfacbb"
       },
       {
-        "question": "How do you manage energy to sustain passing pressure on a skilled double sleeve guard player?",
+        "question": "Double Sleeve Guard top: how do you pace your energy while passing?",
         "answer": "Avoid extended grip fighting battles where both players are pulling constantly. Instead, use cycles of pressure and release: apply grip breaking pressure for 3-5 seconds, then maintain position without fighting if unsuccessful, then try a different angle. Stay mobile with your feet while keeping your arms relaxed between attempts. Chain grip breaks with passing attempts so energy expenditure directly contributes to position advancement rather than isolated grip battles.",
         "answer_line": "Cycle pressure then release",
         "distractors": {
@@ -208,7 +215,8 @@
           "trap": [
             "Burn max effort on one break"
           ]
-        }
+        },
+        "id": "f6c0f82c"
       }
     ],
     "decision_tree": [
@@ -537,7 +545,7 @@
     ],
     "flashcards": [
       {
-        "question": "In double sleeve guard, they rotate their wrists to break your grips. What adjustment keeps control?",
+        "question": "Double Sleeve Guard, they rotate wrists: what adjustment keeps grips?",
         "answer": "Immediately pull your elbows tight to your ribs while curling your wrists inward, creating a structure where your grip strength is reinforced by your arm position rather than isolated finger strength. Simultaneously extend your legs to push them away, which makes their rotation less effective because they're being stretched. Re-grip deeper on the cuff if needed, as grip depth near the wrist opening provides maximum control with minimal effort.",
         "answer_line": "Elbows tight, wrists curled in",
         "distractors": {
@@ -548,10 +556,11 @@
           "trap": [
             "Let elbows flare out wide"
           ]
-        }
+        },
+        "id": "369c6c72"
       },
       {
-        "question": "What are the essential grip configurations for maintaining double sleeve control?",
+        "question": "Double Sleeve Guard: where and how do you grip the sleeves?",
         "answer": "Grip at or near the cuffs with four fingers inside the sleeve opening and thumb outside, creating a pistol grip. Your grip should be deep enough that your knuckles touch the inside of the cuff. Maintain constant pulling tension toward your hips with both arms bent at approximately 90 degrees. Your elbows should stay close to your body rather than flaring outward, which both strengthens your grip and positions you for sweeps.",
         "answer_line": "Pistol grip at the cuffs",
         "distractors": {
@@ -562,10 +571,11 @@
           "trap": [
             "Grip near the shoulder seam"
           ]
-        }
+        },
+        "id": "7d2a4c14"
       },
       {
-        "question": "How should you position your hips and legs to maintain optimal distance against a standing opponent?",
+        "question": "Double Sleeve Guard bottom: how do you set your hips and feet?",
         "answer": "Keep your hips elevated slightly off the mat with feet actively pushing on opponent's hips or biceps. Your legs should be bent at approximately 45-90 degrees depending on their distance - more bent when they're closer, more extended when they're further. Never let your hips rest flat on the mat as this eliminates your mobility. Your feet should push with the balls of your feet, not your heels, for maximum control and quick repositioning.",
         "answer_line": "Hips elevated, feet pushing hips",
         "distractors": {
@@ -576,10 +586,11 @@
           "trap": [
             "Let hips rest flat on mat"
           ]
-        }
+        },
+        "id": "7a8c3766"
       },
       {
-        "question": "Your opponent successfully breaks one of your sleeve grips and begins to pass - how do you recover?",
+        "question": "Double Sleeve Guard, they strip a grip and pass: how do you recover?",
         "answer": "Immediately use your remaining sleeve grip to pull them off-balance while creating an angle with your hips. Hip out toward the freed side to create distance and prevent them from achieving passing pressure. Your free hand should immediately seek to re-grip their sleeve, control their collar, or frame on their bicep. Transition to lasso guard, spider guard, or collar sleeve guard rather than fighting to re-establish double sleeve from a compromised position.",
         "answer_line": "Hip out, re-grip or transition",
         "distractors": {
@@ -590,10 +601,11 @@
           "trap": [
             "Keep hips square, hold ground"
           ]
-        }
+        },
+        "id": "97f294fe"
       },
       {
-        "question": "What body mechanics create the most effective sweeping power from double sleeve guard?",
+        "question": "Double Sleeve Guard: what body mechanics create your sweeping power?",
         "answer": "Combine push-pull mechanics with hip rotation for maximum sweeping power. Your feet push in one direction while your sleeve grips pull in another, creating rotational force. Your hips should come off the mat and rotate in the sweeping direction while your shoulders stay relatively fixed. The power comes from your core rotation and leg extension, not your arms pulling - your arms direct the force while your legs and hips generate it.",
         "answer_line": "Push-pull with hip rotation",
         "distractors": {
@@ -604,10 +616,11 @@
           "trap": [
             "Yank arms while hips stay flat"
           ]
-        }
+        },
+        "id": "0555d7dd"
       },
       {
-        "question": "In double sleeve guard, they posture and pull their arms back. What sweep does this open?",
+        "question": "Double Sleeve Guard, they pull back: how do you use it to sweep?",
         "answer": "Their backward posture creates an excellent opportunity for the push sweep or technical stand-up. When they pull back, follow their momentum by sitting up while maintaining one sleeve grip. Use their backward energy to come to seated position or standing. Alternatively, if they pull back while you have feet on their hips, extend your legs explosively while pulling their sleeves to create a double ankle sweep opportunity as their base lifts.",
         "answer_line": "Follow momentum, push sweep",
         "distractors": {
@@ -618,10 +631,11 @@
           "trap": [
             "Chase with a forward lunge"
           ]
-        }
+        },
+        "id": "156f14d6"
       },
       {
-        "question": "How do you recognize the optimal moment to attempt a sweep versus maintaining guard retention?",
+        "question": "Double Sleeve Guard: when do you sweep instead of retaining guard?",
         "answer": "Sweep when opponent's weight shifts uncommitted in one direction, when they reach to break your grip (their posting hand is occupied), when they step laterally creating a vulnerable base, or when they lean forward attempting to pressure pass. Maintain retention when their base is solid and symmetrical, when they have a hand ready to post, or when they're patiently working grip breaks without committing weight. Read their hips and shoulders - movement there precedes balance vulnerability.",
         "answer_line": "Sweep when weight shifts uncommitted",
         "distractors": {
@@ -632,10 +646,11 @@
           "trap": [
             "Sweep when their base is solid"
           ]
-        }
+        },
+        "id": "96184604"
       },
       {
-        "question": "Your grips are fatiguing in double sleeve guard. How do you save energy and keep control?",
+        "question": "Double Sleeve Guard, grips fatiguing: what do you do to save energy?",
         "answer": "Transition one grip to a more sustainable position like lasso or spider guard where the gi wrapping provides mechanical advantage requiring less grip strength. Alternate which hand is doing primary pulling work. Use your legs to do more of the controlling work, posting feet firmly on hips to maintain distance without requiring constant sleeve tension. Consider closing guard briefly to recover grip strength if opponent gets close enough. Strategic guard transitions preserve grip endurance better than sustained double sleeve fighting.",
         "answer_line": "Transition to lasso or spider",
         "distractors": {
@@ -646,7 +661,8 @@
           "trap": [
             "Keep fighting same grip battle"
           ]
-        }
+        },
+        "id": "4b7a1aad"
       }
     ],
     "decision_tree": [
@@ -990,7 +1006,7 @@
   },
   "flashcards_position": [
     {
-      "question": "What structural configuration defines double sleeve guard and separates it from other open guards?",
+      "question": "Double Sleeve Guard: what setup sets it apart from other open guards?",
       "answer": "Double Sleeve Guard is defined by the bottom player gripping both of the opponent's sleeve cuffs simultaneously while framing the feet against the hips or biceps to hold distance. Unlike collar-based or leg-entanglement guards, control here runs entirely through the opponent's arms, meaning both of their hands are occupied and cannot grip the pants, belt, or legs. This creates a bilateral, symmetrical connection that ties the top player's upper-body movement to the bottom player's grip fighting. The signature trait is that the sleeve grips and the foot frames form two independent control layers working together to manage distance and posture.",
       "answer_line": "Both sleeves gripped, feet framing",
       "distractors": {
@@ -1001,10 +1017,11 @@
         "trap": [
           "Grip belt while feet push hips"
         ]
-      }
+      },
+      "id": "a3a3c42f"
     },
     {
-      "question": "Why are the sleeve cuffs the preferred gripping point rather than higher up the arm?",
+      "question": "Double Sleeve Guard: why grip the cuffs instead of higher on the arm?",
       "answer": "Gripping at or near the cuff places the control at the far end of the lever formed by the opponent's arm, giving the gripper maximum mechanical advantage and the opponent minimal leverage to rotate free. A cuff grip with fingers inside the sleeve opening and the elbow tucked to the ribs converts finger strength into a structural hook reinforced by the whole arm. Gripping higher toward the shoulder shortens the lever the gripper controls while lengthening the arc through which the opponent can whip the arm loose. This is why the cuff position is the single most contested real estate in the exchange for both players.",
       "answer_line": "Cuff grip maximizes leverage",
       "distractors": {
@@ -1015,7 +1032,8 @@
         "trap": [
           "Grip near the shoulder for control"
         ]
-      }
+      },
+      "id": "05380d2c"
     },
     {
       "question": "How do the sleeve grips and foot frames combine to manage distance in this position?",

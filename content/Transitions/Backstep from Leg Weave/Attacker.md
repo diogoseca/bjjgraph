@@ -68,7 +68,7 @@ description: "Backstep from Leg Weave uses the passer's woven arm and upper-body
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Backstep from Leg Weave: what does locate the controlling limb require?",
+      "name": "Backstep from Leg Weave: which of your limbs makes the weave?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "You are the top passer. The arm connecting the opponent's legs defines the weave, not a leg threaded through a trap."
@@ -76,7 +76,7 @@ description: "Backstep from Leg Weave uses the passer's woven arm and upper-body
     },
     {
       "@type": "Question",
-      "name": "Backstep from Leg Weave: what does keep the upper body supported require?",
+      "name": "Backstep from Leg Weave: how do you keep your upper body supported?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Control the upper body while keeping your weight supported; do not hang on the opponent's neck."
@@ -84,7 +84,7 @@ description: "Backstep from Leg Weave uses the passer's woven arm and upper-body
     },
     {
       "@type": "Question",
-      "name": "Backstep from Leg Weave: what does check the stepping leg require?",
+      "name": "Backstep from Leg Weave: what must be true of your stepping leg first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Before backstepping, make sure the moving leg and knee can turn without a retained hook fixing the lower leg."
@@ -92,7 +92,7 @@ description: "Backstep from Leg Weave uses the passer's woven arm and upper-body
     },
     {
       "@type": "Question",
-      "name": "Backstep from Leg Weave: what does change the passing angle require?",
+      "name": "Backstep from Leg Weave: how do you change the passing angle?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Move the free leg behind to change the angle while maintaining contact and watching the opponent's knees."
@@ -100,7 +100,7 @@ description: "Backstep from Leg Weave uses the passer's woven arm and upper-body
     },
     {
       "@type": "Question",
-      "name": "Backstep from Leg Weave: what does clear the remaining hook require?",
+      "name": "Backstep from Leg Weave: what must be cleared before your hips pass?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Remove the remaining hook or knee barrier before bringing the hips past the guard."
@@ -108,7 +108,7 @@ description: "Backstep from Leg Weave uses the passer's woven arm and upper-body
     },
     {
       "@type": "Question",
-      "name": "Backstep from Leg Weave: what does consolidate top control require?",
+      "name": "Backstep from Leg Weave: how do you settle into side control?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Settle Side Control/Top only after leg clearance. If a leg remains caught after losing the weave, you are still the top player in half guard."

@@ -56,7 +56,7 @@ description: "Defend against the Knee Torque Sweep from half guard top. Recognit
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest cue that they are setting up a knee torque sweep from half guard bottom?",
+      "name": "Half Guard top: what is the earliest cue of a Knee Torque Sweep?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is the opponent repositioning their legs from standard half guard hooks into a scissors-like configuration around your trapped knee, with one leg moving behind and one in front of the knee joint. This is typically accompanied by the opponent turning sharply onto their side and fighting aggressively for the underhook, signaling they are creating the structural foundation needed for the rotational sweep."
@@ -64,7 +64,7 @@ description: "Defend against the Knee Torque Sweep from half guard top. Recognit
     },
     {
       "@type": "Question",
-      "name": "How should you adjust your base when you feel rotational pressure on your trapped knee?",
+      "name": "Knee Torque Sweep, torque on your trapped knee: how do you adjust?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately widen your base by posting your free leg out to the side and driving your free-side hip toward the mat, creating a wide triangular base structure. Simultaneously post your free hand on the mat for additional lateral stability. This widened base provides structural resistance against the lateral sweeping force while you work to neutralize the torque through crossface pressure or leg extraction."
@@ -72,7 +72,7 @@ description: "Defend against the Knee Torque Sweep from half guard top. Recognit
     },
     {
       "@type": "Question",
-      "name": "What is the primary risk of posting your hand wide to defend the sweep?",
+      "name": "Knee Torque Sweep defense: what is the main risk of posting wide?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The primary risk is that the posted arm becomes vulnerable to a kimura attack. When you post your hand wide to brace against the sweep, the opponent can transition from the sweep attempt to grip your wrist and thread their far arm behind your elbow, establishing a kimura grip that forces you to choose between defending the submission and maintaining your posted base against the sweep."
@@ -80,7 +80,7 @@ description: "Defend against the Knee Torque Sweep from half guard top. Recognit
     },
     {
       "@type": "Question",
-      "name": "When should you attempt to extract your trapped leg during the knee torque sweep defense?",
+      "name": "Knee Torque Sweep, defending: when do you extract your trapped leg?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The optimal extraction timing is when you have successfully neutralized the torque threat through crossface pressure or when the opponent loosens their leg grip during a torque angle adjustment. Attempting extraction while the scissors configuration is tight and active will likely fail and may leave you more off-balanced. Wait for a gap in their entanglement control, then drive your hip forward and swim the knee free in one committed motion."

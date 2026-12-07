@@ -56,7 +56,7 @@ description: "Learn to defend the High Guard to Rubber Guard transition from top
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest cue that they are climbing from high guard into rubber guard?",
+      "name": "High Guard: what is the earliest cue they are going rubber guard?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is feeling your opponent's hips rising and their guard climbing higher on your torso beyond the normal waist position, combined with a strong collar pull breaking your posture and an overhook attempt on your near arm. These signals indicate rubber guard entry within seconds. Early recognition at the posture break phase provides the best defensive window."
@@ -64,7 +64,7 @@ description: "Learn to defend the High Guard to Rubber Guard transition from top
     },
     {
       "@type": "Question",
-      "name": "What is the most dangerous moment during this transition where your submission risk is highest?",
+      "name": "Mission Control, defending: when is your submission risk highest?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The most dangerous moment occurs when you attempt to pull your trapped arm free after Mission Control is partially or fully established. Pulling the arm out creates the exact arm configuration needed for a triangle choke entry. You should address the leg control first by pushing the opponent's foot off your shoulder before attempting to extract the trapped arm."
@@ -72,7 +72,7 @@ description: "Learn to defend the High Guard to Rubber Guard transition from top
     },
     {
       "@type": "Question",
-      "name": "What posture recovery technique is most effective against the high guard climb?",
+      "name": "High Guard climb, defending: which posture recovery works best?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Place both hands on the opponent's hips or ribcage and drive your hips back while straightening your spine, creating a structural frame that resists their pulling force. Simultaneously work your elbows tight to your body to prevent overhook establishment. Combine hip-back drive with elbow control rather than just muscling your head up, which they can easily counter with grip adjustments."
@@ -80,7 +80,7 @@ description: "Learn to defend the High Guard to Rubber Guard transition from top
     },
     {
       "@type": "Question",
-      "name": "When should you attempt to stand up as a defense against this transition?",
+      "name": "High Guard climb, defending: when should you stand up?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Standing is most effective during the early phase when your posture is only partially broken and the guard has not yet climbed above your waist. Once you feel the opponent's hips rising, immediately post one foot and drive up. Standing creates distance that makes the high guard climb mechanically impossible and may break the closed guard entirely for passing."
@@ -88,7 +88,7 @@ description: "Learn to defend the High Guard to Rubber Guard transition from top
     },
     {
       "@type": "Question",
-      "name": "What is the biggest mistake top players make when defending against Rubber Guard entry?",
+      "name": "Rubber Guard entry, top: what is the biggest mistake when defending?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The biggest mistake is waiting too long to react, allowing the opponent to fully establish Mission Control before attempting any escape. Every named position in the Rubber Guard system becomes progressively harder to escape. Defending during the posture break or guard climb phase is exponentially easier than defending once the leg is threaded and the foot is secured across your back."
