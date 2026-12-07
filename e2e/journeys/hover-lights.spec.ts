@@ -595,10 +595,10 @@ test.describe("1440x900", () => {
     const line = lit({ f: still.f, v: [still.v[0], moving.v[0]] }, 0, 1)
     test.info().annotations.push({ type: "measured", description: JSON.stringify({ node: t.id, points: still.f.length, worst, line, pub: still.pub }) })
     expect(still.f.length, "premise: 40 or more points of the way read on screen").toBeGreaterThanOrEqual(40)
-    expect(still.pub, "the frame published the way, still (no phase)").toEqual({ path: [f, t.idx], k: null })
     expect(worst, "nothing travels: the way is the same at every moment of what would be a pulse").toBe(0)
     expect(line.n / line.of, `the way is drawn, still and dashed, from the instant of rest (${JSON.stringify(line)})`).toBeGreaterThanOrEqual(0.3)
     expect(line.n / line.of, `dashed, not solid (${JSON.stringify(line)})`).toBeLessThan(0.9)
+    expect(still.pub, "the frame published the way, still (no phase)").toEqual({ path: [f, t.idx], k: null })
   })
 })
 

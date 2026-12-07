@@ -24803,3 +24803,66 @@ met by a dealt move's hover name over a roll, which the star rule's scope now st
 seat-star files again: 45 passed. The owner's sheets (local only): the preview v1.363.0 against this build at 1440x900, a
 guest, dark, the pointer drawn in, on the bare map, beside an article and during a roll, and a six-frame strip of the mouse
 crossing the bare map; shooting them is what found both fixes above.
+
+### HOVER3 (7 Dec 2026): the pulse, from the main node to the hovered one
+
+**The ask** (the owner, 7 Dec 2026, answering U256 with c, on HOVER2's sheets): "I like the effect better in example 1,
+but in example 2, it's strange because they're comparing different things. The starting position from selected and the
+after are different ... I don't really like the third example ... 'During your roll, the mouse is resting on a node.' ...
+I was thinking of some animation, like a pulse of signals from the main position to this position ... every few seconds,
+having a pulse, so the people understand where the actual aligners being used are ... It differentiates, even though
+coloring is approximately the same. It's helpful to have it like this dashed line that moves from the inbound to the
+outbound node you see." ("aligners" is dictation for the edges in use.) The orchestrator's reading: keep HOVER2's light;
+add the pulse; build nothing new for the roll and shoot it both ways; re-shoot every pair from the same start.
+
+**What it does** (`_hoverPath`, the pulse right after the active edges pass in `draw()`; eager core). While a resting mouse
+lights a node (`hv`, HOVER2's `_hoverLit`) and a main node is lit (`drawFocus`: the selected node, or where you stand), a
+dash 30 % of the way long travels from the main node to the hovered one: first 0.35 s after the rest, then every 2.6 s,
+1.1 s along, fading in and out at its ends, on the lines the edges pass draws (each node's STORED y), in the hovered node's
+map colour, 2.2 px wide, dashed 7/5 px. The way is read from the map's DIRECTED likelihoods (`_edgeW`: a position's moves,
+a move's landings), so it runs in the direction of play: one edge, or one move between (the likeliest product), never
+through the pair's own tie, never off the ruleset. No way, no pulse; nothing is computed while nothing is lit, so a roll
+(no light, ESC2) and a mouse gone draw none. Under reduced motion the way is drawn still and dashed, 0.6 alpha, from the
+instant of rest. `_lastHoverPulse` publishes `{path, k}` (k null when still, -1 between pulses) for the specs. The bare map
+has no main node, so a hover there lights without a pulse (a question to the orchestrator).
+
+**The roll, both ways** (nothing built for it): (a) as built, a rest over a roll lights nothing; (b) shot by patching the
+page in the shooting script only (a dealt move's node counts as pressable, for the light alone), the hovered move lit and
+the pulse running from where you stand; nothing selected, opened or moved. Not in the PR.
+
+**Payload** (merged onto dev v1.377.0, ROOM1 in): eager gzip 393,334 B against dev's 392,626 B, +708 B for HOVER2 and
+HOVER3 together, 6,666 B under the action line; deferred 571,359 B, dev's own. On the pre-ROOM1 tree the pulse alone was
+about +540 B gzip (399,923 B against HOVER2's 399,379 B).
+
+**Pinned by e2e/journeys/hover-lights.spec.ts**, four journeys: the pulse read as pixels along the way at one instant,
+frames drawn off screen with only the mouse's rest time moved (which only the pulse reads while a node is lit), against
+the frame of the instant of rest; the leave read at 14 set instants against the same instants before the mouse came (the
+selected node's own edges change with the clock, 48 at worst, so two different instants are no control: the first
+version's leave step went red on a correct build for exactly that). Measured on the merged build, Mount's page, the mouse on
+Mount Control: a dash at 0.12 of the way early in a pulse, 0.50 halfway, 0.87 late (34, 76, 66 of 227 points lit); 0
+between pulses and after the leave; the still line under reduced motion on 176 of 227 points (dashed: round caps had
+closed the 5 px gaps to under 3, unreadable by a 3x3 read and less crisp to the eye, so the dash is butt-capped).
+Mutants, each built into the bundle and run against the four:
+| mutant | what it breaks | red on |
+|---|---|---|
+| P1 | the way computed and published, never stroked | the pulse (halfway, 0 of 227 points lit); reduced motion (no still line) |
+| P2 | no edge check: a straight line from the main node to any lit node | none to a node with no way (410) |
+| P3 | the pulse follows the mouse's rest, not the light (`_hover.idx` for `hv`) | during a roll (402) |
+| P4 | the pulse keeps the last lit node after the mouse leaves | the pulse, the leave step (407) |
+| P5 | it travels under reduced motion | reduced motion, "nothing travels" |
+| P6 | reversed: from the hovered node to the main one | the pulse (early in a pulse the dash at 0.867 of the way) |
+| P7 | no pause between pulses (every 1.3 s) | the pulse (a dash between two pulses) |
+
+P4 and P5 were run twice: the first leave step compared for exact equality, and on P2's and P5's runs (code paths that
+test does not touch) it read 1, a unit of anti-aliasing between two reads seconds apart: a stricter claim than "no dash",
+so the step now reads for a dash (24), and P4 still reads 407 there; P5 was first caught by the publish check, which now
+comes after the pixels, and is red on "nothing travels".
+
+Not covered: that nothing is computed while nothing is lit (a mutant computing the way every frame draws the same
+pixels); the two-step way's choice among several moves between (a test reads a one-edge way).
+
+**Runs** (local, under the shared lock): hover-lights.spec.ts on the merged build, 13 passed; the 40 core journey files
+that read the map's pixels or the hover, or move a mouse over a drawn frame, on the final bundle: 673 passed, 6 skipped,
+0 failed (all 40 ran). The owner's sheets (local only, /home/user/tmp-pw/hover3/): the preview v1.369.0 against this
+build, the same seeded start, node and zoom in each pair; a three-frame strip of one pulse; both roll frames; a 9.8 s
+webm (1.06 MB) of one hover with three pulses and the leave.
