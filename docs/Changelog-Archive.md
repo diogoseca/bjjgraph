@@ -24524,15 +24524,19 @@ rulesets). Info 4 (older than CAP1): a throw in the capstone's own `rollFromPosi
 ordinary roll cannot end as the capstone and write. content-capstone.spec.ts: two CAP1 tests; L1 (CAP1's null) red at the
 first only, I4 (no catch) red at the second only, its write shown (attempts.white 2 -> 3).
 
-## v1.369.0 — 4,174 more questions, shorter and clearer, every card's progress kept; the yes/no cards ask for recall (WORD1 B4; the owner's U238 a, 1 to 7 Dec 2026)
+## v1.369.0 — 4,171 more questions, shorter and clearer, every card's progress kept; 24 yes/no cards ask for recall (WORD1 B4; the owner's U238 a, 1 to 7 Dec 2026)
 
-**What a player sees:** the next 4,174 most-met long questions (ranks 2,001 to 6,000 by the rating's weight, plus the named
-follow-ups below; 4,179 cards in 490 files, 22.3% of gi card traffic), reworded under the owner's card style
+**What a player sees:** the next 4,171 most-met long questions (ranks 2,001 to 6,000 by the rating's weight, plus the named
+follow-ups below; 4,176 cards in 487 files, 22.3% of gi card traffic), reworded under the owner's card style
 (`docs/Content.md`). Each card carries `id` = the hash of the question it replaced, so no grade, schedule or shared group moves
-(CARD1-S2). Average 86.2 → 63.7 characters, longest 70, 946 at 60 or under; 158 are safety-critical cards. **34 yes/no cards**
-("…does interrupting one grip guarantee a new position?", answer "No. …") now ask for recall, and each gains an answer line
-written from its own answer ("The remaining body and leg controls", 31; "You must still finish it", 3), which the app shows as
-the short answer; the full answer is unchanged. With a real answer instead of "No.", those cards now build multiple choice:
+(CARD1-S2). Average 86.2 → 63.7 characters, longest 70, 947 at 60 or under; 158 are safety-critical cards. **24 yes/no cards**
+on transition decks ("…does interrupting one grip guarantee a new position?", answer "No. …") now ask for recall, and each
+gains an answer line written from its own answer ("The remaining body and leg controls"), which the app shows as the short
+answer; the full answer is unchanged. **10 more such cards sit on submission decks**, whose answer lines graph.json does not
+carry outside the 30 reviewed decks (`REVIEWED_SUBMISSION_MC_DECKS`, D-321), so the app would show "No." under a recall
+question: 7 keep a short yes/no question instead ("Carni Shoulder Lock: does one broken grip free you?"), and 3 keep dev's
+text, already 70 or under ("Does entering Kimura from Triangle Control complete the submission?"). Found by the capture
+package's own rule (every planned answer line must reach its wire slot), before any capture. With a real answer instead of "No.", those cards now build multiple choice:
 the MC audit counts 72 of 72 cards viable in the 24 decks that hold them (48 before), so `tests/artifacts/mc_worklist.json`,
 which `validate:mc` rewrites on every run and nothing reads, is re-emitted in the same change (its deck list unchanged).
 The question-length ratchet's baseline moves 17,745 → 13,671 in the same change (`check_question_length.py --accept
@@ -24563,19 +24567,20 @@ new there, as planned. `reports/wording.md`, PRODPROBE.
   own check.
 
 **Checked:**
-- `--verify-batch`: 21,719 cards compared, 4,178 reworded by the batch, 0 faults (and the hand-edited card).
-- `check_card_keys.py --baseline-ref origin/dev`: 22,328 kept by their key, 4,179 reworded with their id.
+- `--verify-batch --base 1a2714c95` (the answer-line commit): 21,719 cards compared; the only faults are the 10 submission
+  cards above, changed by hand after the batch, and the hand-edited Demi Guard card.
+- `check_card_keys.py --baseline-ref origin/dev`: 22,328 kept by their key, 4,176 reworded with their id.
 - `check_shared_questions.py`: 84 groups, all 54 with different answers reviewed; `validate_json --all` valid; the ratchet OK
   at 13,671.
-- No old text in the payload, graph.json or the 478 changed pages (dev's copies hold them all). The pages move in 2,163 FAQ
-  question names only. graph.json moves in card objects' question and id (the 34 also in their answer line), plus two
+- No replaced text in the payload, graph.json or the 475 changed pages (dev's copies hold them all). The pages move in 2,160 FAQ
+  question names only. graph.json moves in card objects' question and id (the 24 also in their answer line), plus two
   submission hub lists that grow in graph.json only (belly-down-armbar 18 → 19, loop-choke 7 → 9: B3's near-duplicate effect;
   no wire deck changes its card count, and graph-data.json is byte-identical with either graph.json).
-- After the merge of dev v1.363.0: md, hubs, graph-base and graph-strength reproduce the merged tree (only graph.json's
-  `generated` stamp differs).
+- After the merge of dev v1.363.0, and again after the 10 cards: md, hubs, graph-base and graph-strength reproduce the tree
+  (only graph.json's `generated` stamp differs).
 
 **Payload** (against the capture of v1.355.0, dev's census tree; dev's content since is the same):
-- 681 on-demand deck chunks: −32,410 B raw, +9,361 B gzip (the random 8-hex ids do not compress);
+- 678 on-demand deck chunks: −32,474 B raw, +9,300 B gzip (the random 8-hex ids do not compress);
 - the deck manifest, the live files, `curriculum.json`, graph-data.json and every dossier chunk are byte-identical, so no study
   bundle moves.
 

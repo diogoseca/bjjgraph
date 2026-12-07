@@ -711263,7 +711263,7 @@
           "safetyCritical": false
         },
         {
-          "question": "Carni Shoulder Lock: one grip broken, what do you check?",
+          "question": "Carni Shoulder Lock: does one broken grip free you?",
           "answer": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed.",
           "id": "e3e33eb1",
           "safetyCritical": false
@@ -711398,7 +711398,7 @@
           "safetyCritical": false
         },
         {
-          "question": "Carni Shoulder Lock: one grip broken, what do you check?",
+          "question": "Carni Shoulder Lock: does one broken grip free you?",
           "answer": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed.",
           "id": "e3e33eb1",
           "safetyCritical": false
@@ -712087,7 +712087,7 @@
           "safetyCritical": false
         },
         {
-          "question": "Invisible Collar Choke: one grip broken, what do you check?",
+          "question": "Invisible Collar Choke: does one broken grip free you?",
           "answer": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed.",
           "id": "316220d9",
           "safetyCritical": false
@@ -712222,7 +712222,7 @@
           "safetyCritical": false
         },
         {
-          "question": "Invisible Collar Choke: one grip broken, what do you check?",
+          "question": "Invisible Collar Choke: does one broken grip free you?",
           "answer": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed.",
           "id": "316220d9",
           "safetyCritical": false
@@ -714697,7 +714697,7 @@
           "safetyCritical": false
         },
         {
-          "question": "Triangle from Crackhead Control: one grip broken, what do you check?",
+          "question": "Triangle Choke from Crackhead Control: does one broken grip free you?",
           "answer": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed.",
           "id": "21c546f8",
           "safetyCritical": false
@@ -714832,7 +714832,7 @@
           "safetyCritical": false
         },
         {
-          "question": "Triangle from Crackhead Control: one grip broken, what do you check?",
+          "question": "Triangle Choke from Crackhead Control: does one broken grip free you?",
           "answer": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed.",
           "id": "21c546f8",
           "safetyCritical": false
@@ -730994,9 +730994,8 @@
           "safetyCritical": false
         },
         {
-          "question": "Kimura from Triangle Control: once you enter, what is still left?",
+          "question": "Does entering Kimura from Triangle Control complete the submission?",
           "answer": "No. The attacker must still finish, and the defender can respond.",
-          "id": "8386fbd1",
           "safetyCritical": false
         },
         {
@@ -731065,9 +731064,8 @@
           "safetyCritical": false
         },
         {
-          "question": "Kimura from Triangle Control: once you enter, what is still left?",
+          "question": "Does entering Kimura from Triangle Control complete the submission?",
           "answer": "No. The attacker must still finish, and the defender can respond.",
-          "id": "8386fbd1",
           "safetyCritical": false
         },
         {
@@ -732774,7 +732772,7 @@
           "safetyCritical": false
         },
         {
-          "question": "Buggy Choke from Buggy Choke: one grip broken, what do you check?",
+          "question": "Buggy Choke from Buggy Choke: does one broken grip free you?",
           "answer": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed.",
           "id": "c1451769",
           "safetyCritical": false
@@ -732910,7 +732908,7 @@
           "safetyCritical": false
         },
         {
-          "question": "Buggy Choke from Buggy Choke: one grip broken, what do you check?",
+          "question": "Buggy Choke from Buggy Choke: does one broken grip free you?",
           "answer": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed.",
           "id": "c1451769",
           "safetyCritical": false
@@ -744579,7 +744577,7 @@
           "safetyCritical": false
         },
         {
-          "question": "Baratoplata from Crackhead Control: grip broken, what do you check?",
+          "question": "Baratoplata from Crackhead Control: does one broken grip free you?",
           "answer": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed.",
           "id": "f1a97315",
           "safetyCritical": false
@@ -744714,7 +744712,7 @@
           "safetyCritical": false
         },
         {
-          "question": "Baratoplata from Crackhead Control: grip broken, what do you check?",
+          "question": "Baratoplata from Crackhead Control: does one broken grip free you?",
           "answer": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed.",
           "id": "f1a97315",
           "safetyCritical": false
@@ -755900,7 +755898,7 @@
           "safetyCritical": false
         },
         {
-          "question": "Armbar from Dead Orchard Control: one grip broken, what do you check?",
+          "question": "Armbar from Dead Orchard Control: does one broken grip free you?",
           "answer": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed.",
           "id": "0222b6be",
           "safetyCritical": false
@@ -756036,7 +756034,7 @@
           "safetyCritical": false
         },
         {
-          "question": "Armbar from Dead Orchard Control: one grip broken, what do you check?",
+          "question": "Armbar from Dead Orchard Control: does one broken grip free you?",
           "answer": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed.",
           "id": "0222b6be",
           "safetyCritical": false
@@ -757954,9 +757952,8 @@
           "safetyCritical": false
         },
         {
-          "question": "Armbar from Triangle Control: once you enter, what is still left?",
+          "question": "Does entering Armbar from Triangle Control complete the submission?",
           "answer": "No. The attacker must still finish, and the defender can respond.",
-          "id": "b51da949",
           "safetyCritical": false
         },
         {
@@ -758025,9 +758022,8 @@
           "safetyCritical": false
         },
         {
-          "question": "Armbar from Triangle Control: once you enter, what is still left?",
+          "question": "Does entering Armbar from Triangle Control complete the submission?",
           "answer": "No. The attacker must still finish, and the defender can respond.",
-          "id": "b51da949",
           "safetyCritical": false
         },
         {
@@ -772446,9 +772442,8 @@
           "safetyCritical": false
         },
         {
-          "question": "Americana from Triangle Control: once you enter, what is still left?",
+          "question": "Does entering Americana from Triangle Control complete the submission?",
           "answer": "No. The attacker must still finish, and the defender can respond.",
-          "id": "a4215c3b",
           "safetyCritical": false
         },
         {
@@ -772517,9 +772512,8 @@
           "safetyCritical": false
         },
         {
-          "question": "Americana from Triangle Control: once you enter, what is still left?",
+          "question": "Does entering Americana from Triangle Control complete the submission?",
           "answer": "No. The attacker must still finish, and the defender can respond.",
-          "id": "a4215c3b",
           "safetyCritical": false
         },
         {
@@ -777291,7 +777285,7 @@
           "safetyCritical": false
         },
         {
-          "question": "Omoplata from Crackhead Control: one grip broken, what do you check?",
+          "question": "Omoplata from Crackhead Control: does one broken grip free you?",
           "answer": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed.",
           "id": "8d95112d",
           "safetyCritical": false
@@ -777426,7 +777420,7 @@
           "safetyCritical": false
         },
         {
-          "question": "Omoplata from Crackhead Control: one grip broken, what do you check?",
+          "question": "Omoplata from Crackhead Control: does one broken grip free you?",
           "answer": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed.",
           "id": "8d95112d",
           "safetyCritical": false

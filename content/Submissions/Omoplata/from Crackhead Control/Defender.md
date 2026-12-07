@@ -66,7 +66,7 @@ description: "Recognize Omoplata from Crackhead Control and interrupt its requir
     },
     {
       "@type": "Question",
-      "name": "Omoplata from Crackhead Control: one grip broken, what do you check?",
+      "name": "Omoplata from Crackhead Control: does one broken grip free you?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed."

@@ -369,9 +369,8 @@
         "answer": "Stop at a tap, verbal signal, distress, or a loaded joint or neck. Release before changing direction."
       },
       {
-        "question": "Armbar from Dead Orchard Control: one grip broken, what do you check?",
+        "question": "Armbar from Dead Orchard Control: does one broken grip free you?",
         "answer": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed.",
-        "answer_line": "The remaining body and leg controls",
         "id": "0222b6be"
       }
     ],

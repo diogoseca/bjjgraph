@@ -92,7 +92,7 @@ description: "Armbar from an established triangle entanglement, with attack and 
     },
     {
       "@type": "Question",
-      "name": "Armbar from Triangle Control: once you enter, what is still left?",
+      "name": "Does entering Armbar from Triangle Control complete the submission?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "No. The attacker must still finish, and the defender can respond."

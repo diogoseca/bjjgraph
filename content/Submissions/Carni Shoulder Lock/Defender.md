@@ -72,7 +72,7 @@ description: "Recognize Carni Shoulder Lock and interrupt its required connectio
     },
     {
       "@type": "Question",
-      "name": "Carni Shoulder Lock: one grip broken, what do you check?",
+      "name": "Carni Shoulder Lock: does one broken grip free you?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed."
