@@ -371,3 +371,337 @@ test.describe("Content capstones", () => {
     }
   });
 });
+
+
+// ── CAP1: A CAPSTONE LIVES ONLY IN THE ROLL IT STARTS (the reader of PR #508's F8; the orchestrator's CAP1 brief) ──────────
+// Until CAP1 `_beltTest` outlived every end but its own verdict: Esc (or a press on the map) left the roll, and the next roll
+// anywhere ran as the capstone, with the ordinary budget, and its end burned an attempt (`belts.attempts`) or won the belt
+// (`belts.won`). Now a capstone is cancelled cleanly by the close (`_bareMap`) and by any roll `startBeltTest` did not start
+// (`rollFromPosition`), AFTER the ruleset refusal (a refused seat keeps the board, a live capstone included); a refused
+// capstone start stops. STORED PROGRESS ONLY ADDS: every test seeds saved progress (two earlier White attempts) and reads the
+// SAVED blob's `belts.attempts` and `belts.won` at the end against what they held when the capstone started; the change only
+// stops wrong writes. The checks before the stored one are soft, so a mutant that keeps the capstone shows its write too.
+// RED-PROOF at the foot.
+const SAVED_ATTEMPTS = { white: 2 };
+function savedBlob() {
+  const b: any = capstoneReadyBlob();
+  b.belts.attempts = { ...SAVED_ATTEMPTS };
+  return b;
+}
+/** The two capstone results, `belts.attempts` and `belts.won`: in the saved blob (written first, as the app writes it) and
+ *  in the app. Only these two: an ordinary roll may write the belts' other fields, and that is not this claim. */
+const beltsOf = (page: any) => page.evaluate(() => {
+  const a = (window as any).__neural;
+  a._flushSave();
+  const raw = localStorage.getItem("bjj-neural-owner:guest:progress");
+  const blob = raw ? JSON.parse(raw).blob : null;
+  const two = (b: any) => (b ? { attempts: b.attempts ?? null, won: b.won ?? null } : null);
+  return { memory: JSON.parse(JSON.stringify(two(a.belts))), disk: two(blob && blob.belts) };
+});
+const capstoneOf = (page: any) => page.evaluate(() => {
+  const a = (window as any).__neural;
+  return { live: !!a._beltTest, max: a.maxMoves, roam: !!a._roam, here: a.nodes[a.currentPos]?.id ?? null };
+});
+const beatsFrom = (page: any, n: number) =>
+  page.evaluate((k: number) => (window as any).__neural.beats.slice(k).map((b: any) => b.beat), n);
+
+/** The White capstone started from its row, its hand dealt; the beat count and the saved belts at that moment. */
+async function startWhite(page: any, j: any, before?: (page: any) => Promise<void>) {
+  await j.boot("/", { initialState: savedBlob() });
+  if (before) await before(page);
+  await j.land("Mount Top");
+  await openTrack(page);
+  await page.locator(`[data-capstone="${WHITE.id}"] button`).click();
+  await j.advanceUntil("belt_test_start", 20000);
+  await awaitCapstoneHand(j);
+  const c = await capstoneOf(page);
+  expect({ live: c.live, max: c.max }, "premise: the capstone is live, on its own budget").toEqual({ live: true, max: WHITE.test.maxMoves });
+  const saved = await beltsOf(page);
+  expect(saved.disk?.attempts, "premise: the saved attempts, as seeded").toEqual(SAVED_ATTEMPTS);
+  expect(saved.disk?.won?.[WHITE.id], "premise: the White capstone is not won").toBeUndefined();
+  return { b0: await page.evaluate(() => (window as any).__neural.beats.length), saved };
+}
+
+/** Esc during the capstone: the roll leaves for the bare map, and the capstone is cancelled with it at once. */
+async function escape(page: any, j: any) {
+  await page.keyboard.press("Escape");
+  await j.advance(100);
+  const c = await capstoneOf(page);
+  // soft, here and in `ordinaryRollWritesNothing`: a capstone that survives is the fault, and the write it makes at the
+  // next roll's end is the harm; with these soft, a mutant that keeps it alive shows both (RED-PROOF)
+  expect.soft({ roam: c.roam, live: c.live }, "+0.1 s: the roll left for the bare map, the capstone cancelled with it").toEqual({ roam: true, live: false });
+}
+
+/** A press on node `idx` where the app's own picker gives it at its drawn point and the canvas owns that point; the wheel
+ *  zooms the camera in at it until it does (the bare map is framed whole). */
+async function pressNode(page: any, j: any, idx: number) {
+  for (let i = 0; i < 10; i++) {
+    const p = await page.evaluate((k: number) => {
+      const a = (window as any).__neural, rect = a.canvas.getBoundingClientRect(), s = a.W / a.cam.vw, n = a.nodes[k], was = a._hover;
+      const x = rect.left + a.W / 2 + (n.x - a.cam.cx) * s, y = rect.top + a.H / 2 + (a._LY(n) - a.cam.cy) * s;
+      try {
+        a._hover = null; a._updateHover({ type: "pointerup", clientX: x, clientY: y });
+        return { x, y, ok: a._hover?.idx === k && document.elementFromPoint(x, y) === a.canvas };
+      } finally { a._hover = was; }
+    }, idx);
+    if (p.ok) { await page.mouse.click(p.x, p.y); return; }
+    await page.mouse.move(p.x, p.y); await page.mouse.wheel(0, -400); await j.advance(300);
+  }
+  throw new Error(`node ${idx} never became pressable where it is drawn`);
+}
+/** A place other than the one stood on (either half), pressable where it is drawn: the app's own picker gives it at its
+ *  drawn point and the canvas owns that point (beside an open drawer, not under it or the board). At a roll's close zoom
+ *  the few places in view can all be covered, so the wheel zooms the map out, over a point the canvas owns, until one is not. */
+async function pressablePlace(page: any, j: any) {
+  for (let i = 0; i < 8; i++) {
+    const r = await page.evaluate(() => {
+      const a = (window as any).__neural, rect = a.canvas.getBoundingClientRect(), s = a.W / a.cam.vw, was = a._hover;
+      const here = a.nodes[a.currentPos], skip = new Set([a.currentPos, here?.pi]);
+      const owns = (x: number, y: number) => document.elementFromPoint(x, y) === a.canvas;
+      try {
+        for (const n of a.nodes) {
+          if (n.ty !== "positions" || skip.has(n.idx) || !a.rsAllows(n)) continue;
+          const x = rect.left + a.W / 2 + (n.x - a.cam.cx) * s, y = rect.top + a.H / 2 + (a._LY(n) - a.cam.cy) * s;
+          if (x < rect.left + 20 || x > rect.right - 20 || y < rect.top + 20 || y > rect.bottom - 20) continue;
+          a._hover = null; a._updateHover({ type: "pointerup", clientX: x, clientY: y });
+          if (a._hover?.idx === n.idx && owns(x, y)) return { idx: n.idx as number };
+        }
+      } finally { a._hover = was; }
+      for (let gy = 0.15; gy < 0.9; gy += 0.1) for (let gx = 0.95; gx > 0.05; gx -= 0.05) {
+        const x = rect.left + rect.width * gx, y = rect.top + rect.height * gy;
+        if (owns(x, y)) return { idx: -1, x, y };
+      }
+      return { idx: -1 };
+    });
+    if (r.idx >= 0) return r.idx;
+    if (r.x == null) break;
+    await page.mouse.move(r.x, r.y); await page.mouse.wheel(0, 600); await j.advance(300);
+  }
+  return -1;
+}
+/** `j.advanceUntil` asks whether a beat was EVER emitted: after an earlier roll's end, "roll_end" is true at once. This waits
+ *  for one emitted after the beat count `from`. */
+async function advanceUntilAfter(page: any, j: any, beat: string, from: number, capMs = 30000) {
+  for (let spent = 0; spent < capMs; spent += 400) {
+    if ((await beatsFrom(page, from)).includes(beat)) return;
+    await j.advance(400);
+  }
+  throw new Error(`beat "${beat}" not emitted after #${from} within ${capMs} ms of sim time`);
+}
+/** A place's node by its hub id (`startBeltTest`'s own lookup), or its role member when `role` is given (`_seatMember`). */
+const idOf = (page: any, id: string, role?: string) => page.evaluate(([x, r]: [string, string?]) => {
+  const a = (window as any).__neural, k = a._idIndex.get(x);
+  if (k == null) throw new Error(`no node ${x}`);
+  return r ? a._seatMember(k, r) : k;
+}, [id, role]);
+
+/** The roll that follows is an ordinary one, and its end writes nothing to the belts. */
+async function ordinaryRollWritesNothing(page: any, j: any, b0: number, saved: any, end: [string, string?], what: string) {
+  await j.advance(1500);
+  const c = await capstoneOf(page);
+  expect.soft({ live: c.live, roam: c.roam }, `${what}: a roll, not the capstone`).toEqual({ live: false, roam: false });
+  expect.soft(c.max, `${what}: the ordinary budget, not the capstone's ${WHITE.test.maxMoves}`).not.toBe(WHITE.test.maxMoves);
+  await page.evaluate(([kind, name]: [string, string?]) => (window as any).__neural.endRound(kind, name), end);
+  await j.advance(500);
+  expect.soft((await beatsFrom(page, b0)).filter((b: string) => b.startsWith("belt_test")), `${what}: no capstone beat after the start`).toEqual([]);
+  expect(await beltsOf(page), `${what}: the saved belts as they were (attempts ${JSON.stringify(SAVED_ATTEMPTS)}, no belt won)`).toEqual(saved);
+}
+
+test.describe("CAP1: a capstone lives only in the roll it starts", () => {
+  test("Esc during the capstone, then a roll at another place: no attempt, no belt, the saved progress untouched", async ({ page }) => {
+    const j = journey(page);
+    const { b0, saved } = await startWhite(page, j);
+    await escape(page, j);
+    await pressNode(page, j, await idOf(page, "Positions/Side-Control"));
+    await ordinaryRollWritesNothing(page, j, b0, saved, ["lose", "Armbar"], "a roll at Side Control, lost");
+  });
+
+  test("Esc during the capstone, then a roll at the capstone's own place: no attempt, no belt", async ({ page }) => {
+    const j = journey(page);
+    const { b0, saved } = await startWhite(page, j);
+    await escape(page, j);
+    await pressNode(page, j, await idOf(page, "Positions/Mount", "bottom"));
+    await ordinaryRollWritesNothing(page, j, b0, saved, ["reset"], "a roll at Mount Bottom, ended on the move limit");
+  });
+
+  test("Esc during the capstone, then Master the game, then a place: the row offers the capstone again, the roll writes nothing", async ({ page }) => {
+    const j = journey(page);
+    const { b0, saved } = await startWhite(page, j);
+    await escape(page, j);
+    await openTrack(page);
+    await expect(page.locator(`[data-capstone="${WHITE.id}"] button`), "the capstone can be started again").toHaveText("Start capstone");
+    await expect(page.locator(`[data-capstone="${WHITE.id}"] button`)).toBeEnabled();
+    await page.keyboard.press("Escape");   // the drawer shut
+    await j.advance(300);
+    expect(await page.evaluate(() => !!(window as any).__neural.deckShown), "premise: the drawer shut").toBe(false);
+    await pressNode(page, j, await idOf(page, "Positions/Side-Control"));
+    await ordinaryRollWritesNothing(page, j, b0, saved, ["win", "Armbar"], "a roll at Side Control, won");
+  });
+
+  test("a place pressed beside the open drawer during the capstone starts an ordinary roll: the capstone cancelled, nothing written", async ({ page }) => {
+    // beside an open drawer a press on a place stages it in one press (the pane law; ESC2's F4 ruling), through `stageRollAt`
+    // and `rollFromPosition`, never the close (`_bareMap`): the road that pins `rollFromPosition`'s own clear (C1 at the
+    // foot). (The drawer's search does not pin it: its press opens the page, and `_leaveRollForReference` always cleared.)
+    const j = journey(page);
+    const { b0, saved } = await startWhite(page, j);
+    await j.clickByMouse(".ng-logo", "open the drawer");
+    await j.advance(300);
+    expect(await page.evaluate(() => !!(window as any).__neural.deckShown), "premise: the drawer open beside the map").toBe(true);
+    const place = await pressablePlace(page, j);
+    expect(place, "premise: a place drawn beside the drawer").toBeGreaterThanOrEqual(0);
+    expect((await capstoneOf(page)).live, "premise: the capstone still live").toBe(true);
+    await pressNode(page, j, place);
+    await j.advance(300);
+    expect(await page.evaluate((k: number) => { const a = (window as any).__neural; return a.currentPos === k || a.currentPos === a.nodes[k].pi; }, place),
+      "premise: the press staged that place (either half)").toBe(true);
+    await ordinaryRollWritesNothing(page, j, b0, saved, ["lose", "Armbar"], "a roll staged beside the drawer, lost");
+  });
+
+  test("a stage the ruleset refuses during the capstone keeps the capstone: its own end still writes", async ({ page }) => {
+    const j = journey(page);
+    const { b0 } = await startWhite(page, j, (p) => p.evaluate(() => (window as any).__neural.setGiMode("nogi")));
+    const before = await capstoneOf(page);
+    // a seat the no-gi ruleset bars, asked for while the capstone runs: the funnel's refusal (a list row's ▶, a row's Roll
+    // from here or a Back/Forward pop reach it the same way)
+    const refused = await page.evaluate(() => {
+      const a = (window as any).__neural;
+      return a.rollFromPosition(a._seatMember(a._idIndex.get("Positions/Spider-Guard"), "bottom"), undefined, "bottom");
+    });
+    expect(refused, "premise: the seat is refused").toBe(false);
+    const after = await capstoneOf(page);
+    expect(after, "the board keeps its roll, and the capstone with it").toEqual(before);
+    await page.evaluate(() => (window as any).__neural.endRound("lose", "Armbar"));
+    await j.advance(500);
+    expect((await beatsFrom(page, b0)).filter((b: string) => b.startsWith("belt_test")), "the capstone's own verdict").toEqual(["belt_test_lost"]);
+    expect((await beltsOf(page)).disk?.attempts, "its end writes its attempt, as before").toEqual({ white: SAVED_ATTEMPTS.white + 1 });
+  });
+
+  test("a capstone start the ruleset refuses stops: the roll on the board stays an ordinary one", async ({ page }) => {
+    const j = journey(page);
+    await j.boot("/", { initialState: savedBlob() });
+    await page.evaluate(() => (window as any).__neural.setGiMode("nogi"));
+    await j.land("Mount Top");
+    // THE FIXTURE IS AUTHORED: no capstone starts on a seat a ruleset bars today (tests/artifacts/ruleset_availability.json),
+    // so the White capstone's start is moved, in the loaded curriculum, to a no-gi-barred place
+    await page.evaluate(() => {
+      const t = (window as any).__neural.curriculum.belts[0].test;
+      t.startNodeId = "Positions/Spider-Guard"; t.startDeckKey = "Spider Guard|Bottom";
+    });
+    const before = await capstoneOf(page);
+    const saved = await beltsOf(page);
+    await openTrack(page);
+    await page.locator(`[data-capstone="${WHITE.id}"] button`).click();
+    await j.advance(300);
+    const after = await capstoneOf(page);
+    expect(after, "the refused start leaves no capstone, the roll and its budget as they were").toEqual(before);
+    expect(await page.evaluate(() => (window as any).__neural.evTextRef.current?.textContent || ""), "the refusal is said").toMatch(/gi-only/);
+    const centre = await page.evaluate(() => {
+      const a = (window as any).__neural;
+      return { op: a.evCenterRef.current?.style.opacity ?? null, text: a.evcTextRef.current?.textContent || "" };
+    });
+    expect(centre.op === "0" || !/capstone/i.test(centre.text), `the centre does not go on announcing a capstone (${JSON.stringify(centre)})`).toBe(true);
+    await page.evaluate(() => (window as any).__neural.endRound("lose", "Armbar"));
+    await j.advance(500);
+    expect(await beltsOf(page), "that roll's end writes nothing to the belts").toEqual(saved);
+  });
+
+  test("after Esc the capstone starts again from its row, and its ends write as before: a loss, then a win played to a tap", async ({ page }) => {
+    const j = journey(page);
+    const { b0, saved } = await startWhite(page, j);
+    await escape(page, j);
+    const again = async (what: string) => {
+      await openTrack(page);
+      await expect(page.locator(`[data-capstone="${WHITE.id}"] button`), `${what}: the row offers the capstone`).toHaveText("Start capstone");
+      const mark = await page.evaluate(() => (window as any).__neural.beats.length);
+      await page.locator(`[data-capstone="${WHITE.id}"] button`).click();
+      await advanceUntilAfter(page, j, "belt_test_start", mark, 20000);
+      await awaitCapstoneHand(j);
+      expect(await capstoneOf(page).then((c: any) => ({ live: c.live, max: c.max })), `${what}: the capstone, on its own budget`).toEqual({ live: true, max: WHITE.test.maxMoves });
+    };
+    await again("after Esc");
+    await page.evaluate(() => (window as any).__neural.endRound("lose", "Armbar"));   // its verdict, as a tap on the player ends it
+    await j.advance(3000);
+    let disk = (await beltsOf(page)).disk;
+    expect(disk?.attempts, "the loss writes its attempt").toEqual({ white: SAVED_ATTEMPTS.white + 1 });
+    expect(disk?.won?.[WHITE.id], "and no belt").toBeUndefined();
+    await again("after the loss");
+    const mark = await page.evaluate(() => (window as any).__neural.beats.length);
+    expect(await playToTap(j, page), "played to a tap").toBe(true);
+    await advanceUntilAfter(page, j, "roll_end", mark);   // playToTap's own wait saw the loss's roll_end
+    expect((await beatsFrom(page, b0)).filter((b: string) => b.startsWith("belt_test")), "two more starts, a loss and a win, nothing for the left one")
+      .toEqual(["belt_test_start", "belt_test_lost", "belt_test_start", "belt_test_won"]);
+    disk = (await beltsOf(page)).disk;
+    expect(disk?.attempts, "the attempts as the loss left them").toEqual({ white: SAVED_ATTEMPTS.white + 1 });
+    expect(disk?.won?.[WHITE.id]?.byPoints, "the belt won, by a tap").toBe(false);
+    expect(Object.keys(disk.won || {}), "no other belt won").toEqual([WHITE.id]);
+  });
+
+  test("a capstone start the ruleset refuses while another capstone is live gives that one back: it plays on, and its end writes", async ({ page }) => {
+    // the reader of PR #509's Low 1: `startBeltTest` had already replaced the live capstone when the refusal came, and set it
+    // to null, so the board's roll went on as an ordinary one on the capstone's 14 moves. A refused seat keeps the roll the
+    // board has, a live capstone included (`rollFromPosition`)
+    const j = journey(page);
+    const { b0 } = await startWhite(page, j, (p) => p.evaluate(() => (window as any).__neural.setGiMode("nogi")));
+    const before = await capstoneOf(page);
+    await page.evaluate(() => {
+      const a = (window as any).__neural;
+      (window as any).__capstoneA = a._beltTest;
+      const t = a.curriculum.belts[0].test;   // the authored fixture of the refused-start test: a no-gi-barred start
+      t.startNodeId = "Positions/Spider-Guard"; t.startDeckKey = "Spider Guard|Bottom";
+    });
+    await openTrack(page);
+    await page.locator(`[data-capstone="${WHITE.id}"] button`).click();
+    await j.advance(300);
+    expect(await page.evaluate(() => (window as any).__neural.evTextRef.current?.textContent || ""), "premise: the refusal is said").toMatch(/gi-only/);
+    expect.soft(await capstoneOf(page), "the board's roll as it was: the capstone live, its 14 moves").toEqual(before);
+    expect.soft(await page.evaluate(() => (window as any).__neural._beltTest === (window as any).__capstoneA), "the very capstone that was live").toBe(true);
+    await page.evaluate(() => (window as any).__neural.endRound("lose", "Armbar"));
+    await j.advance(500);
+    expect((await beatsFrom(page, b0)).filter((b: string) => b.startsWith("belt_test")), "the refused start's own beat (Low 2, known), then the live one's verdict")
+      .toEqual(["belt_test_start", "belt_test_lost"]);
+    expect((await beltsOf(page)).disk?.attempts, "its end writes its attempt").toEqual({ white: SAVED_ATTEMPTS.white + 1 });
+  });
+
+  test("a throw in the capstone's own start cancels it: the half-started roll is an ordinary one and its end writes nothing", async ({ page }) => {
+    // the reader of PR #509's Info 4 (older than CAP1): `_beltStarting` was reset by its `finally`, but `_beltTest` stayed on a
+    // roll begun on the ordinary budget, and that roll's end wrote. The throw is made AFTER the roll is staged, in the
+    // capstone's own `rollFromPosition` (the latest point a throw can come from it)
+    const j = journey(page);
+    await j.boot("/", { initialState: savedBlob() });
+    await j.land("Mount Top");
+    await page.waitForFunction(() => !!(window as any).__neural?.curriculum, null, { timeout: 30_000 });
+    const b0 = await page.evaluate(() => (window as any).__neural.beats.length);
+    const saved = await beltsOf(page);
+    const threw = await page.evaluate(() => {
+      const a = (window as any).__neural, orig = a.rollFromPosition;
+      a.rollFromPosition = function (...x: any[]) { const r = orig.apply(this, x); if (this._beltStarting) throw new Error("FLAKE1 test throw"); return r; };
+      try { a.startBeltTest("white"); return null; } catch (e: any) { return String(e && e.message); } finally { a.rollFromPosition = orig; }
+    });
+    expect(threw, "premise: the start threw, from its own roll").toBe("FLAKE1 test throw");
+    const c = await page.evaluate(() => { const a = (window as any).__neural; return { live: !!a._beltTest, starting: !!a._beltStarting, max: a.maxMoves }; });
+    expect.soft(c, "no capstone, the flag down, the ordinary budget").toEqual({ live: false, starting: false, max: c.max });
+    expect.soft(c.max, "the ordinary budget").not.toBe(WHITE.test.maxMoves);
+    await page.evaluate(() => (window as any).__neural.endRound("lose", "Armbar"));
+    await j.advance(500);
+    expect.soft((await beatsFrom(page, b0)).filter((b: string) => b.startsWith("belt_test")), "the start's beat, and no verdict").toEqual(["belt_test_start"]);
+    expect(await beltsOf(page), "the saved belts as they were").toEqual(saved);
+  });
+});
+
+// CAP1 RED-PROOF (v1.361.0; each mutant rebuilt into the served bundle, the 7 CAP1 tests run; test N = the Nth CAP1 test):
+//   C0  dev's capstone (the three clears and the refused start's stop removed): red at 1-4, 6, 7. The writes shown: after
+//       Esc a lost roll at Side Control and a move-limit end at Mount Bottom each wrote attempts.white 2 -> 3, a won roll
+//       after Master the game wrote belts.won.white, a press beside the drawer 2 -> 3; the refused start left the capstone
+//       live on 14 moves. Green at 5 (dev keeps a capstone on a refused stage too).
+//   C1  `rollFromPosition`'s clear removed: red at 4 only (attempts 2 -> 3). The close still clears, so 1-3 and 7 stay green.
+//   C2  `_bareMap`'s clear removed: red at 1, 2, 3 and 7, at the +0.1 s check only. NOT KILLED: a stored write; the next
+//       roll's clear (`rollFromPosition`) cancels it first, so the close's clear is what keeps the left board truthful.
+//   C3  `rollFromPosition`'s clear moved before its ruleset refusal: red at 5 only.
+//   C4  `startBeltTest` goes on after a refused start: red at 6 only (live, the budget 11 -> 14).
+//   C4b the refused start's centre card left up: red at 6 only ("White Foundations capstone", opacity 1).
+//   C5  `_beltStarting` never set: red at the six that start a capstone (no capstone hand is ever dealt); green at 6.
+//   (v1.363.0, the reader of PR #509) L1 a refused start drops the capstone it replaced (CAP1's line): red at the Low 1 test
+//       only (the capstone gone, not the same object, no verdict at its end). I4 the throw's `catch` removed (dev's): red at
+//       the Info 4 test only (the capstone live after the throw; its end gave a verdict and wrote an attempt, white 2 -> 3).
+// The drawer's search does not pin `rollFromPosition`'s clear: its seat press opens the page, and `_leaveRollForReference`
+// already cleared the capstone on dev (C0 and C1 green there, measured), so test 4 presses a place on the map beside the drawer.

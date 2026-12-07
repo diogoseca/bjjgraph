@@ -157,6 +157,12 @@
    "file": "neural/src/app.src.jsx",
    "snippet": "this._idIndex.get(",
    "reason": "List content — see `siteIdOf`. An item's ⋮ › Share (LISTS-MENU-2 part 2) shares the page of a technique the player saved to their own list: the record, not material the app deals. The row stays shown in every ruleset (`_listItemRow`), and the page it links to exists in both; refusing to share it under today's ruleset would make one of the row's own actions vanish with no reason the player can see."
+  },
+  "neural/src/app.src.jsx::_bareMap::for (const n of this.nodes": {
+   "fn": "_bareMap",
+   "file": "neural/src/app.src.jsx",
+   "snippet": "for (const n of this.nodes",
+   "reason": "A RESET, not a surface: nothing is shown or offered by it. Leaving a roll (Esc, or a press on the map: ESC2) puts every node's light back to -99, as `ingest` leaves a node no light has touched, so no highlight survives the close. Filtered by the mask, it would leave the light on any node the mask hides now but did not when it was lit (a ruleset switch mid-roll): the very trace the close exists to take away. Pinned by e2e/journeys/esc-leaves-roll.spec.ts (mutant K2, the loop dropped: red at Esc at your turn and at the verdict)."
   }
  }
 }

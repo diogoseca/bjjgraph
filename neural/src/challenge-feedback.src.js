@@ -39,6 +39,7 @@ const NG_CHALLENGE_FEEDBACK_METHODS = {
   queueChallengeReward(kind, id) {
     this._challengeRewardQueue = this._challengeRewardQueue || [];
     this._challengeRewardQueue.push({ kind, id });
+    this._rewardBare = false;   // a reward earned after a roll was left lifts the bare map's hold (ESC2, `_bareMap`)
     if (!this._challengeRewardActive) this.showNextChallengeReward();
   },
 
@@ -56,8 +57,10 @@ const NG_CHALLENGE_FEEDBACK_METHODS = {
   // OPP1 (v1.300.0; the orchestrator's point 6): the opponent's turn holds it too, from his miss until he can act
   // (`_chainOpen`): it used to appear in the calm area the chain is framed in, as `opponentDefend` cleared the exchange.
   // `_chainEnd` releases it, as clearExecution does.
+  // ESC2: and the bare map left by a roll holds it (`_rewardBare`, set by `_bareMap`; its lifters: `_noticesBack` when a roll
+  // begins, and a reward earned after, above): no notice shows on the exit, and none is lost.
   showNextChallengeReward() {
-    if (this._execution || this._filmTheater || this.__ngDestroyed || this._chainOpen?.()) return;
+    if (this._execution || this._filmTheater || this.__ngDestroyed || this._chainOpen?.() || this._rewardBare) return;
     // OPP1-R1: ...and for NG_CHAIN.settle after the hand that ended his turn (`_chainEnd`), so it comes once the hand has settled
     if (this._rewardAfter != null && this.now < this._rewardAfter) return;
     const reward = (this._challengeRewardQueue || []).shift();
