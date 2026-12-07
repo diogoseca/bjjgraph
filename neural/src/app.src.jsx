@@ -24767,6 +24767,17 @@ class Component extends DCLogic {
   // never by touch (a tap's pointerup writes `_hover` too); never the node in focus, already lit; and only a rest that came
   // where a press selects (`s`): a press or an Esc that leaves a roll shows the bare map unlit (ESC2), and the mouse's next
   // move lights it. It never selects, stages, opens the article, moves the camera or the address, and sends nothing.
+  // THE WAY THE HOVER'S PULSE TRAVELS (HOVER3): from the main node `f` to the hovered `h`, along the map's own DIRECTED
+  // likelihoods (`_edgeW`: a position's moves, a move's landings), so it runs in the direction of play: one edge, or one move
+  // between (the likeliest), never through the pair's own tie; null when there is no such way (no pulse).
+  _hoverPath(f, h, rs) {
+    const W = this._edgeW, NN = this.nodes.length, n = this.nodes[f];
+    if (!W || !n || h === n.pi || !rs[h]) return null;
+    if (W.get(f * NN + h) > 0) return [f, h];
+    let best = null, bw = 0;
+    for (const t of this.adj[f] || []) { const w = (W.get(f * NN + t) || 0) * (W.get(t * NN + h) || 0); if (w > bw && rs[t]) { bw = w; best = [f, t, h]; } }
+    return best;
+  }
   _hoverLit(f, LY, sc) {
     const h = this._hover, n = h && h.m && h.s && this.nodes[h.idx];
     return n && h.idx !== f && Math.hypot((n.x - this.cam.cx) * sc + this.W / 2 - h.x, (LY(n) - this.cam.cy) * sc + this.H / 2 - h.y) < 28 && this._pressSelects(h.idx) ? h.idx : -1;
@@ -25474,6 +25485,33 @@ class Component extends DCLogic {
           ctx.strokeStyle = g2;
           ctx.beginPath(); ctx.moveTo(cn.x, cn.y); ctx.lineTo(o.x, o.y); ctx.stroke();
         }
+      }
+    }
+    // THE HOVER'S PULSE (HOVER3; the owner, 7 Dec 2026: "a pulse of signals from the main position to this position ... every
+    // few seconds ... like this dashed line that moves from the inbound to the outbound node"). While a resting mouse lights a
+    // node (`hv`) and the main node is lit (`drawFocus`: the selected node, or where you stand), a dashed stretch travels the
+    // way from it to the hovered one (`_hoverPath`) every few seconds, on the lines the edges pass draws above (their stored
+    // y), so a hover reads "from here, that way" where its colours are close to the selection's. None without such a way, and
+    // nothing to compute when nothing is hovered. Reduced motion: the way drawn still and dashed. Timed from the rest
+    // (`_hover.t`), first 0.35 s after it, then every 2.6 s, 1.1 s along; published for the specs (`_lastHoverPulse`).
+    const hp = hv >= 0 && drawFocus >= 0 && this._hoverPath(drawFocus, hv, rsOk);
+    this._lastHoverPulse = null;
+    if (hp) {
+      const P = hp.map((i) => this.nodes[i]), seg = [], still = this._reducedMotion(), age = this.now - (this._hover.t || 0) - 0.35;
+      let L = 0; for (let i = 1; i < P.length; i++) L += seg[i - 1] = Math.hypot(P[i].x - P[i - 1].x, P[i].y - P[i - 1].y);
+      const k = still ? 1 : age >= 0 && age % 2.6 < 1.1 ? age % 2.6 / 1.1 : -1;
+      this._lastHoverPulse = { path: hp, k: still ? null : k };
+      if (k >= 0 && L > 0) {
+        const len = L * 0.3, s1 = still ? L : Math.min(L, k * (L + len)), s0 = still ? 0 : Math.max(0, k * (L + len) - len);
+        const at = (d) => { let i = 0; while (i < seg.length - 1 && d > seg[i]) d -= seg[i++]; const f = seg[i] ? Math.min(1, d / seg[i]) : 0; return { i, x: P[i].x + (P[i + 1].x - P[i].x) * f, y: P[i].y + (P[i + 1].y - P[i].y) * f }; };
+        const a = at(s0), b = at(s1);
+        ctx.save();
+        ctx.setLineDash([7 / scale, 5 / scale]); ctx.lineDashOffset = still ? 0 : -this.now * 36 / scale;
+        ctx.lineWidth = 2.2 / scale; ctx.lineCap = "round";
+        ctx.strokeStyle = this.rgba(this._mapColor(P[P.length - 1]), (still ? 0.6 : 0.95 * Math.min(1, 4 * k, 4 * (1 - k))) * A);
+        ctx.beginPath(); ctx.moveTo(a.x, a.y); for (let i = a.i + 1; i <= b.i; i++) ctx.lineTo(P[i].x, P[i].y); ctx.lineTo(b.x, b.y); ctx.stroke();
+        ctx.restore();
+        Object.assign(this._lastHoverPulse, { from: [a.x, a.y], to: [b.x, b.y] });
       }
     }
     // edge anticipation: the chosen edge brightens + tightens before the pulse launches
