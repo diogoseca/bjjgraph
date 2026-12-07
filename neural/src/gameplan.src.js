@@ -6,7 +6,7 @@ import { ngPracticeOrder, ngPracticeValueGen } from "./practice-queue.src.js";
 // the value order's counters (v1.340.0): plans built, solves made, warm-ups landed; read by the journeys through the runtime
 export { ngPracticeCounts } from "./practice-queue.src.js";
 // Master the game's list (L1, v1.290.0) rides this deferred bundle: the runtime the page already waits for
-export { ngMasterRows, ngMasterStart, ngMasterWhen, ngMasterPaint } from "./master-list.src.js";
+export { ngMasterRows, ngMasterStart, ngMasterWhen, ngMasterPaint, ngMasterCard, ngHoverLook } from "./master-list.src.js";
 // the cloze (L2, v1.292.0): a position's moves, asked in the list; the app calls these through the runtime
 export { ngClozeGo, ngClozeStep, ngClozeClose, ngClozeResume, ngClozeFrame, ngClozeWay, ngClozeLeads, ngClozeBack, ngClozeSay, ngClozeLeadsOf } from "./master-cloze.src.js";
 // the light (L2b S1, v1.295.0): what the map shows where; `draw()` calls it through the runtime (`_drawLight`)
@@ -202,7 +202,7 @@ export function ngGameplanBuild({ day, ruleset, revision, stamp, target = 20, de
       fresh.push(row); spent += count;
       questions.forEach((q) => used.add(q));
       if (spent >= room) full = true;
-    } else { full = true; more.push({ ...row, kind: "optional" }); }
+    } else { full = true; more.push({ ...row, kind: "optional" }); questions.forEach((q) => used.add(q)); }   // U248: below
   }
   for (const r of debt.rows.concat(fresh)) {
     r.related = ranking.rows.filter((other) => other.key !== r.key &&
@@ -284,7 +284,11 @@ function ngGameplanWorth({ day, ruleset, revision, stamp, budget, decks, debt, r
     const d = decks[r.key];
     if (keys.has(r.key) || !d) continue;
     const questions = [...new Set(d.questions || [])].filter((q) => !used.has(q)), pending = d.exact ? 0 : Math.max(0, d.count - (d.questions || []).length);
-    if (questions.length + pending) more.push({ ...r, rank: index + 1, questions, pending, count: questions.length + pending, kind: "optional" });
+    // A ROW OF "MORE NEW CARDS" BRINGS CARDS NO EARLIER ROW BROUGHT (U248): its questions are taken as it is listed. The weak
+    // spots list one row per node since U248: a place's two seats are two nodes, and 13 of 133 places hold the same cards on both
+    // (Side Control, Half Guard, Mount…; the other 120 share 2 of about 10, measured with cards loaded: before they load, both lists
+    // hold only the shared ids). Without this the button offered both seats of those and the second added nothing (practice-order.spec.ts)
+    if (questions.length + pending) { more.push({ ...r, rank: index + 1, questions, pending, count: questions.length + pending, kind: "optional" }); questions.forEach((q) => used.add(q)); }
   }
   for (const r of rows) {
     r.related = ranking.rows.filter((other) => other.key !== r.key && (decks[other.key].questions || []).some((q) => r.questions.includes(q)))

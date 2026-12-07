@@ -23909,3 +23909,617 @@ sections of `scripts/regenerate_content_json.py`. The weekly bot's agent prompt 
 | the workflow prompt line removed | the two workflow bots |
 
 **Next:** B4's content PR runs `--accept --reason "B4: …"` in the same commit as its rewording.
+
+## v1.350.1 — The deployed console gate re-asks the platform's not-ready 404 before judging it (GATE1, PR #499, 1 Dec 2026)
+
+**Why:** "Deployed console is clean" failed on 3 of 100 preview deploys (13 Nov to 1 Dec: runs 44510591591, 46684246854,
+46765698243), each on ONE position page that answered 200 seconds later; all three re-runs were green. Production had 7
+green deploys since 9 Oct, 2 of them opening on the same not-ready 404, so the weekly promotion carried the same risk.
+- The 404 was not a second document: the app moves the address bar with `pushState`, and its reader `fetch()`es the
+  article right after landing (`neural/src/reader.src.js` `page`: the role page, then its hub).
+- Readiness is not monotonic. The gate's own lines show the SAME URL `/` flipping: 404, 200, 404, 200, 404, 404, 200, 200,
+  200 over 41 s (46669612873); 200, 404, 200 (46734517285); 200, 200, 404, 200 (the re-run of 46765698243). One failed run
+  was READY three times from its first answer. Proving more paths up front would only sample more.
+- Cloudflare documents no readiness window for a new deployment URL (Serving Pages, Known issues, Preview deployments).
+- Measured, read-only: a deployment the edge does not know answers 404 with NO CSP and the "Deployment Not Found" page (no
+  `/postscript.js`); our 404 carries our CSP (`_headers` and the middleware) and loads `/postscript.js`, as a document and
+  via `fetch()`. The three failures recorded only a status.
+
+**The change** (`scripts/check_deployed_console.mjs`, no workflow edit):
+- a same-origin 404 with that signature is re-asked after the pass by `waitForReady` itself (our page 3 times in a row,
+  60 s, at most 3 URLs), and only then discounted with the browser's exact "Failed to load resource ... 404" line for it,
+  counted and printed; "the not-ready exception matched nothing" otherwise;
+- still offenders: our own 404 even if served a moment later, our document with its header lost, our CSP over a foreign
+  body, any other status, an unread body, a URL never served, a 4th URL, any other console line;
+- every same-origin error answer prints its traits (CSP, document, title, cf-ray);
+- each body read is bounded at 5 s: on the live preview one real 404 body never settled until the browser closed, which
+  would have hung the deploy job.
+
+**Proof:** `tests/deployed_console.test.mjs`, 43 tests (31 unchanged). 15 one-line mutants, each red at a named case,
+among them a re-ask that reports served whatever it saw -> "a REAL missing page fails by name". Two survived the first pass
+(the console line at any URL; any text at the URL) until the case was ordered to expose them. Unpinned: `main()` calling
+the re-ask at all; without it nothing is discounted (fails closed). Live: the recorder on real answers, and the whole gate
+against the preview (exit 0).
+
+## v1.352.0 — Weak spots for every node: the defending halves join, one row per node, "My weak spots" on the first 8 places (feat-weak-spots-all-nodes; the owner's U248 note, 1 Dec 2026)
+
+**His words (U248, 1 Dec):** he ticked "keep weak spots as they are for now", and his note overrides it: "it should show all
+nodes (positions, transitions, submissions), if those escapes (transitions i imagine) are nodes in the graph then yes".
+
+**Which Defender decks are nodes.** All 1,298 in the manifest open a graph role-node: 1,011 transition defending halves and 287
+submission ones (graph.json: 1,011 transitions and 287 real submissions each carry an attacker and a defender role-node; the 62
+family hubs carry none). The escapes listed inside a submission are not nodes. FLOW prices 270 submission halves in gi and 254 in
+no-gi (`ddeck`, the finishes above NG_FLOW_DEF_LO); a transition's defending half prices 0 until U246.
+
+**What changed.**
+- `ngFlowScore` reads your defence of a finish (F1's block, v1.340.0, gone): the defending halves are ranked and count in R0.
+- `weakSpots()` keeps one row per node (deck), not per family.
+- `_weakStates` opens on the first 8 places of the list, whatever their tier. The old rule (the leaking tier, widened to 8 only
+  while it mapped fewer than 3) is what the reader's F1 measured: R0 +11–16% put a third place into "leaking" and took a white
+  belt from 8 places to 3.
+- `ngFlowScore`'s shortlist is the caller's number, 0 included. `o.shortlist || 40` turned the app's `shortlist: 0` into 40 exact
+  re-solves on every rebuild (after every answer; inside the grade for a digest subscriber). At 390×631, 4×: the rebuild after an answer 820–1,317 ms → 212–304 ms. In node: 350–520 → 80–146 ms.
+
+- "More new cards" (gameplan.src.js, both builders) lists a deck only for cards no earlier row brought. 13 of 133 places hold
+  the same cards on both seats (the other 120 share 2 of about 10, with cards loaded; the reader's F2 corrected "all 133"), so
+  with one row per node it offered both seats of those and the second added nothing: 10 offered, 6 came
+  (practice-order.spec.ts:154 red before the fix). tests/gameplan_runtime.test.mjs P1-C now pins the copy offered once, and still
+  the session's own guard.
+
+**Measured** (seven players, Anywhere, gi and no-gi; the table is in the PR body): every player opens on 8 places, 6–8 of them
+today's. The leaking tier names both seats of a place (a new player: Side Control top and bottom). The digest's line keeps its
+shape; its values move. The defending halves are 3–15 rows a player; the first in gi is the 11th–17th row, in no-gi the 7th–14th.
+The table the owner saw first used the 40 exact rows; without them a new player's leaking tier holds 2 rows, not 3.
+
+**Tests and mutants.** tests/plan_blend.test.mjs: three tests replace F1's (every priced node listed, one per node, the line's
+shape; the first 8 places, never fewer when the total grows, tiers relabelled; no odds number reads the weak spots).
+tests/flow.test.mjs: one row per node; a shortlist of 0. Mutants U1–U6 each red on a named test.
+
+**The independent reader's fixes (FIX FIRST on #498).**
+- F1: with the shortlist honoured, the list ended at the 40% cut. It was EMPTY when one deck held over 40% of what was left to
+  gain (dev 1 row / 1 place / 1 plan row → 0 / 0 / 0), and a near-master fell from 8 places to 2. Fix: a listing `depth`
+  (default 40) apart from the exact re-solves. Every edge player holds at least dev's counts; F1 leaves the seven players' tiers,
+  places and lines as they were (the guard player's list grows 28 → 39 rows). F3 below then changes five of their lines. Test: the
+  edge players, floors derived from the corpus (dev's first 40 rows), both rulesets. Mutant U8 is killed.
+- F2: "all 133 places share every card" was measured before cards load. Loaded: 13 of 133; the rest share 2 of about 10.
+  Corrected here and in the comment; the code was right.
+- F3: the email line's second name is the first later row of the top tier that brings a card the first does not. The shape
+  `[n, word, key, key]` is kept. It changes the second name for five of the seven players (new, one card, white, returning, white
+  belt): a new player's line names Side Control top alone, a white player's Half Guard bottom and Closed Guard top. Mutant U9 is killed.
+- Round 2, R2-1: before a deck loaded, a grade of a card it no longer holds counted as one of its cards, so the same progress
+  stored two lines on two devices. A deck's cards are now read only from the manifest (shared ids and `n`). The test loads cards
+  and requires one line loaded or not. Mutant U11 is killed.
+- The worth builder's "More new cards" dedupe survived every unit; a test now kills it (U10).
+
+**Bytes.** Eager +17 B gzip on dev v1.350.0 (397,767 → 397,784); −105 B before the reader's fixes, +66 B after round 1. Deferred +48 B raw (gameplan.js); the ceiling to 581,621 B in its own commit (U207 a).
+
+## v1.353.0 — Master the game opens on its first card; one look for the node in focus, reached by a card and a settled hover (PUX1, 1 Dec 2026)
+
+The owner, 1 Dec: "should instead show the first card open ready to be solved, with card navigation buttons on the bottom
+there should only be space for the current and the next to peek after right? and it shows on the graph"; on the map:
+"whatever technique is open, just not with the article, which is equivalent to navigating the graph and hovering it". The
+logic only; every visual value sits in `NG_PRACTICE_LOOK` (master-list.src.js) for the lab's settled design. Inventory of
+the old page's capabilities: `bjj-orchestrator/reports/practiceux.md`.
+
+**Shipped.** The page opens on the card its button would open (`ngMasterPaint`), once per session (`s.auto`), never after a
+corridor door, Belt lessons, the details fold, ≡, the goal met or nothing to ask. A card open (`data-master-card`): the belt
+line on top, the count, the card, ONE peek naming what › opens, the navigation; the list behind ≡; a lesson from the shelf
+keeps its ladder (`"shelf"`). **One look (`_lookAt`):** a card (on its side, `_seatMember`) and a settled hover
+(`ngHoverLook`: 0.4 s, a mouse, paused only, 24 px deaf after its flight, 0.7 s off the map gives the look back) get
+select's framing (`rollCamTarget`), the flare and `_shown` (named, lit). "Show on the map" keeps `locateNode` (the phone's
+T7/L3 tap rules are built on it); the cloze keeps `ngClozeMap`. Found on the way: `flare()` before the first frame left the
+bloom's age NaN and every draw threw (`|| 0`).
+
+**The reader of PR #494 (PUX1-R1, FIX FIRST).** Each finding reproduced as a journey on its head first, then fixed and
+pinned by a mutant (spec headers). 1. ≡ bounced back to a card the player had opened (`s.auto` was set only by the
+auto-open): ≡ (`_masterList`) now spends it, and the queued open re-asks when it runs. 2. The look's 7 s lease outlived it
+(the roll under a held camera after Esc, a hovered node lit, a staged board's follow-cam): §6.5's single slot, so the look
+takes no lease and owns the camera as an open cloze does, only while the game is held; no hover's look over a cloze.
+3. A corridor door with a card open shows the list. 4. `openMasterAt` spends the queued card-first. 5. No look on an orb
+the ruleset hides. 6. Reduced motion snaps. 7. practice-order's card top, PD2's framing pinned.
+
+**Round 2 (MERGE, three small things).** R2-1, the orchestrator's call until the owner settles hover in the lab: a hover's
+look only while the drawer is open (`NG_HOVER.drawerOnly`; the question is in the lab's lab-settled.md): on a page arrival
+a resting mouse had flown the camera off the page's own position (Mount under the article's index) and dimmed the map. A
+pan or one wheel notch ending a card's look (`releaseCamera`) is pinned (R2-2). The K7a mystery: an `!important` rule
+holds the list's padding-top, so the mutant's inline padding never applied; the inert mutant, not a blind check. The
+control inside "has not moved" now shifts the list with `important`, and so does K7e, red at both sizes.
+
+## v1.353.1 — One key for flowScore's cache, read by the study inputs too: "Compare practice choices → Next roll" under My weak spots finds its ranking (fix-study-weak-key; #498's reader, 2 Dec 2026)
+
+**The fault.** `game-study-inputs.src.js` built the FLOW cache key itself, with 5 segments (`stage/flow/λ/day/giMode`).
+`flowScore()` has written 6 since v1.208.0 (`…/gi|nogi/start`). So with the next-roll start set to My weak spots, a study
+request for "Next roll, same length and opponent strength" never found the ranking the controls had just computed. It stopped
+with `weak-start-ranking-not-captured`, so no comparison came back. The unit fixture hand-wrote
+the same 5-segment key, so the specs stayed green. Found by #498's independent reader.
+
+**The change.**
+- `_flowScoreKey()` on the app is the one builder of the key; `flowScore()` uses it.
+- The study inputs read `view._flowScoreKey()`. The view is `Object.create(app)` and overrides none of the key's inputs.
+
+**Tests and mutants.** `tests/game_study_inputs.test.mjs` fills the cache through the app's own `flowScore()` (`cacheRanking`),
+never a hand-written key. A new test: the weak start reads the ranking under the key the app wrote, and refuses it, by name,
+once an answer moves the key. It runs in gi only, because the fixture builds the gi variant only. Mutant K1 (the 5-segment key
+back) turns 3 tests red. No journey drives the next-roll comparison at all (gameplan-study-live compares the current position only, and its header
+makes no next-roll claim), so the unit on the real app component is the pin.
+
+**Bytes.** Eager +20 B gzip against dev v1.352.0 (397,784 → 397,804). Deferred −81 B raw (game-study.js); its ceiling stays at 581,621 B.
+
+## v1.355.0 — 30 cards of the owner's two video lists get the scout's video as their front; 39 of his scout's 69 links refused, each with its reason (VID2, the owner's video scout, 2 Dec 2026)
+
+**What came in.** The owner's video scout answered the two lists FIND1 left (U227, 157 cards whose video shows something
+else; U228, 95 cards whose video sells in its description): 69 links with a start time, 183 "none found" with the
+searches tried. Every line was checked against its list row first (number, name, seat, the video shown now): all 252
+match.
+
+**The rule, unchanged.** A scout's line is a claim. In order: the ban list (FIND1's, plus its later refusals: 963 videos
+refused everywhere, 4,559 card bans); oEmbed 200 and the watch page playable and embeddable; landscape (portrait-thumbnail
+probe and the page's thumbnail shape); the description read from YouTube's own watch page against the sales pattern
+(also NFKC); English captions; no pitch in the speech; then two Sonnet judges on the stretch from the start second
+(RUBRIC_J, the second call in the other order); then the seat's own read of every accept. One polite queue: 255
+requests, one at a time, no refusal and no bot check.
+
+**What passed.** 30: list A 14 (12 of the cards PR #486 left with no video, 2 that still showed the wrong one, which stays
+behind without `front`), list B 16 (the selling video leaves the card, U228 c, in its own commit). Two starts are the
+seat's, not the scout's (B 48 and B 60: the scout's 0:00 is a greeting or an introduction), judged again at the new
+start; three second-judge answers that left the start check empty were asked once more. Rows carry id, a title with no person's, gym's or channel's name, channel,
+duration, shape, start, `front`, `verified`.
+
+**What did not, by source.** Ban list 4 (the gogoplata video on B 82 and B 84 links the channel's DVD shop); script 1 (a
+description advertising paid live instruction); judges 28; the seat's read 6, three of them two-judge accepts overturned:
+A 101 (a different sweep from the leg weave than the card's sleeve-and-trouser counter), B 14 (circles from the turtle
+to the leg, never stands up), B 67 (the arm-only short choke; the card's "short choke" is authored as a gi lapel choke,
+which the owner may want to look at). Judgement calls left visible: A 131's description holds crypto donation addresses
+(counted clean: nothing sold); B 101's holds the gym's address and phone (no class pitch).
+
+**Checks.** Every changed record equals dev with clips masked (29, then 15); card by card, the 30 shipped arrays are the new
+row plus the old rows less `front`, the 16 drops lose exactly the selling row, every other clips array is byte-identical
+(planted changes refused); `validate:json` valid. The payload: 29 on-demand dossier chunks, +573 B gzip (+1,746 B raw),
+each equal to the base capture's once this PR's videos are taken out; nothing eager or deferred, no data file.
+
+## v1.356.0 — Your defence of his positional move: the opponent's sweep, pass or takedown succeeds at its rate less your defence of it (DEF1; the owner's U246 b, 1 Dec 2026)
+
+**His words (U246 b):** "Yes, by up to 15 points, the same as an escape."
+
+**The rule** (`ngKnowledgeOpponentWeights` / `ngKnowledgeOpponentSuccess` / `ngKnowledgeOpponentDefenseKey`, knowledge-profile.src.js):
+his positional move succeeds at its rate less your defence, `ngKnowledgeBonus(profile, "<move>|Defender").total` (3 points a card
+up to 15, plus the sharpness after an answer). It never goes below min(rate, `NG_KNOWLEDGE_OPP_FLOOR` 0.08), and the other rows
+share the rest in their own proportions. At no defence it returns the table it was given. A finish is not read: its defence is
+the escape.
+
+**Readers.**
+- The game's draw: `opponentDefend` → `drawOutcome(act, null, _opponentDefense)`, one `rng("outcome")` as before.
+- The threat card: `choiceChance`, the rule on the authored rate.
+- The solver: mdp-adapter `opponentPositionalRows` → `opponentRows`. At no defence it is the cached `rows` path; otherwise the
+  defence is in its own cache key.
+- FLOW and solve_flow.py: the same formula on mastery. Every opponent move with a success and a miss registers its Defender
+  deck, but only where he moves (`theirTurn` / `their_turn`: a state some move of yours, with a real attempt weight, leaves you
+  on without the initiative). Registered everywhere, 9 decks carried no gradient (e.g. Pass Piranha Guard's).
+- All three bundles that hand the solver its K namespace now carry the two new functions (game-bundles, study-bundles,
+  worker-core). The first build stopped on game-bundles' check; the other two lists have none.
+
+**Measured** (the game's own solver, gi, 11 moves, opponent skill 0.13; dev's law files against the branch's, no patch):
+- New and white players: all 6 positions, 111 cards and 101 threat cards are byte-identical.
+- White + partial defence (1–4 cards in each of 68 defending decks): positions +0.1 to +0.7 points. Threat cards up to +6.8
+  (Switch to Triangle 69.3% → 76.1%). None of the 212 falls.
+- Experienced: positions +0 to +0.6.
+- The three kimura-trap entries fall about 2 points as threats, because they succeed into the Kimura Trap, which the authored
+  game makes better for you: Kimura from Crab Ride 79.6% → 77.6%, Kimura from Back 68.6% → 66.0%, Shoulder of Justice Kimura
+  Setup 76.7% → 74.5%.
+- FLOW: 97 positional defences (gi) and 88 (no-gi) are worth a hair below zero, the largest −0.35% of the best deck's worth.
+  The census moved: negDecks 19 → 107, negDecksGi 16 → 113.
+- The frozen first-20 of the 14 sample players is unchanged.
+- The new player's stored weak-spots line is now [3, leaking, Side Control|Top, Half Guard|Bottom].
+
+**Tests and mutants.**
+- tests/def1_opponent_defence.test.mjs (4 tests): D1–D7 are each red on a named test.
+- flow.test:
+  - the census;
+  - Knee Shield Retention's defence named as a proven rounding gap (Python with whole-percent shares gives the JS −2.193e-4
+    exactly);
+  - the zero band capped per game at its measurement + 2 (0/0 from Anywhere, 36/59 from Standing).
+- plan_blend: the defending halves of moves are priced; the line above; the chink fixture marks small decks' real cards.
+- validate:flow: OK, coverage 2681/2681, ratchet unchanged.
+- The exposure pins (adapter, knowledge) re-pinned once, after the last law edit.
+
+**A hand's solve at 390×631, the processor slowed 4×** (K-Guard top, rigged; 15 solves a player):
+- new: dev 1,769 ms → 1,812 ms;
+- white + defence: 1,722 → 1,724 ms.
+No measurable cost.
+
+**Bytes.** Eager +374 B gzip against dev v1.353.1's own deploy figure (398,177 → 398,551), against an estimate of 150–250 B;
+the same +374 on v1.353.0. Deferred +1,426 B raw (587,752 → 589,178): the ceiling to that measure in its own commit (ruling A).
+
+**The independent reader (FIX FIRST, tests only; the code right).** Draw against solver equal on 4,142 cells to 3e-16; zero
+defence byte-identical to dev on 8,512 comparisons; the owner's three numbers reproduced. Its fixes, each first reproduced
+surviving the relevant files:
+- M1, the draw dropping your combo's skew under defence (draw against Win % on 1,906 of 2,182 gi cells, up to 5.6 points):
+  test 3 now runs at combo 0 and 3.
+- M2, the skew dropped from the solver's opponent cache key: test 2 solves two combos in one adapter, both orders.
+- M3, FLOW's JS floor at 0: test 3 holds every registered defence at full mastery, the floor reached on every move under 23%.
+- The worker core's and the study bundles' K lists are scanned like the game bundles'. A mutant list missing a law stops the
+  build by name, and a control build passes.
+- Its finding 1 is older than DEF1: in gi, his threat card and FLOW read the community gi rate, his draw the one table's
+  share. It went to the owner as U250.
+- "Nothing moves at no defending card" holds for draws and Win %, not for the weak-spots list (the new player's line 2 → 3).
+
+**Not in this PR.** "Compare practice choices" labels only your own moves' reads, so a positional move's defending deck is
+still withheld there as "zero-baseline-exposure": a follow-up PR, queued behind this merge. Any content change to the
+kimura-trap or hair-width moves is the owner's call.
+
+## v1.357.0 — In gi, his move plays its gi rate: the opponent's whole-table draw at the rate his card shows (GI1; the owner's U250 b, 3 Dec 2026)
+
+**His words (U250 b):** "The game plays the gi rate, measured first". A DRAFT PR that waits for the owner on its measurement.
+
+**The fault (DEF1's reader, its finding 1, older than DEF1).** The wire ships ONE outcome table per move, written for its scalar
+rate `cal.successRate`, the no-gi one. A move may also carry `successRateByRuleset.gi`, its published gi rate. In gi his threat
+card (`choiceChance`) and FLOW read that gi rate, while his draw in the game and in the solver played the one table's share.
+That gi rate is NOT a count of votes (PR #505's reader). For 11 of the 12 largest shifts shown to the owner it is the calibration
+prior in templates/votes.json (`extrapolated: true`, calibrate+review run 2026-07-07): the community entry there is only the seed
+(vote_count 30, no real vote). Berimbolo Entry has one real vote. Four of them are also set in calibration/overrides.json
+(Inside Sankaku Heel Hook, Lasso Sweep, Berimbolo Entry, Omoplata from Lasso). The authored `success_rate` in content (50–58, the
+same in both rulesets) is neither the number before nor the one after. The choice is between two calibration priors: the no-gi one
+(10–12% for lapel moves, which cannot exist in no-gi) and the gi one.
+Measured on the wire: 1,440 tables (142 of them listing tables), 1,193 without a ruleset rate; in gi 223 tables move, and the 24
+gi-only listings (scalar rate null) are already at their gi rate; in no-gi none moves, because no table carries a no-gi rate.
+
+**The rule** (`ngKnowledgeRulesetTable(act, ruleset)`, knowledge-profile.src.js): where this ruleset's rate differs from the
+table's own, the success rows are rescaled to it and the other rows share the rest in their own proportions (DEF1's
+renormalisation), the mass kept. Elsewhere it returns the node itself, so every no-gi draw is the draw of before, bit for bit.
+Order: the ruleset's rate first, then your combo's skew, then your defence (DEF1).
+
+**Readers.**
+- The game: `drawOutcome` with no branch (`opponentDefend`'s destination draw), one `rng("outcome")` as before. The table is a
+  copy carrying the rate's weights in the authored order, so the cell drawn is handed back as the AUTHORED one by its position.
+  The first build returned the copy, and outcome-kernel.spec.ts went red on it ("drawOutcome with no branch is unchanged"),
+  because its probe node (Knee Slice Pass, 53.6% written, 56.8% in gi) is one of the 223. The code was changed, not the spec.
+- The solver: mdp-adapter `opponentRows`, through a `rulesetTable` memo (one per move as played). No defence and the table's
+  own rate is the cached `rows` path itself.
+- Your own moves draw inside their branch, which a rescale of the whole table does not change. The threat card and FLOW
+  already read the gi rate. All three K lists (game-bundles, study-bundles, worker-core) carry the new function.
+
+**Measured** (the game's own solver, gi, 11 moves, opponent skill 0.13; before = dev v1.356.0's law files, after = the branch's;
+every start a roll can open on, startRoll's own seat on both sides, 242 starts; probe in the planner's scratch):
+- What he plays: 81 of 130 positions change (106 of 250 seats); 194 moves, 98 up and 96 down; median shift 5 points, 18 by 10
+  or more (two of them, Ashi Garami Escape and Matrix Back Take, by exactly 10), 9 by 20 or more. Largest: Inside Sankaku Heel Hook 60% → 10%; Worm Guard Entry and Lapel to Lasso Guard 10% → 50%;
+  Squid Guard Entry 10% → 47%; Lasso Sweep 12% → 38%; Berimbolo Entry 19% → 40%; Toreando Pass 38% → 23%.
+- Your Win %, new player: median +0.1 point, worst −0.6 (Lasso Guard, you on top: 79.7% → 79.1%), best +1.3 (Inside Sankaku,
+  you underneath: 55.7% → 57.0%); 220 starts rise, 22 fall. White belt: median +0.1, worst −0.6 (84.0% → 83.3%), best +1.5
+  (62.4% → 63.9%); 222 rise, 20 fall. The six hub starts move by at most 0.2 points.
+- No-gi: before against after as exact rationals at 532 seats (a new player and one who drilled every defence, combo 0 and
+  3: 29,760 rows) and 134 whole solves from 67 starts: 0 differ.
+
+**Tests and mutants.**
+- tests/gi1_ruleset_rate.test.mjs (4 tests): G1–G8 are each red on a named test. G4 (the rule rescaling where the rate is the
+  table's own) first survived, because no table on the wire carries a no-gi rate; test 1 now builds that case from a real
+  table. G8 (a table already at its rate rescaled by a factor of 1) is red on the 24 gi-only listings' identity.
+- G9 (the draw returns the rate's copy): red on knowledge_profile_corpus (the captured-prior guard now expects the authored
+  row) and, on a mutant build, on outcome-kernel.spec.ts. veteran-authored-outcomes-never-mutated.spec.ts stays green under
+  G9: its Mount Top move carries no gi rate, so it does not guard GI1.
+- DEF1's test 2 and the captured-prior guard in knowledge_profile_corpus read his table at this ruleset's rate; the guard
+  counts its gi-rate draws and asserts none in no-gi.
+- The exposure pins (adapter, knowledge) re-pinned once after the last law edit; label-neutral, the rule reads no deck.
+
+**Runs.** Units 2,141 pass, 0 fail, 20 skipped (before the authored-cell fix; the three touched files 10/10 after it). A clean build,
+then 210 journeys (209 + the outcome-kernel red above), gameplan-study-live 8, and 4 gen specs. After the fix: the six journeys
+that draw his table (86 tests), all 15 gen specs that call drawOutcome (16 tests), and the outcome-kernel spec unchanged.
+
+**Bytes.** Eager +142 B gzip on DEF1's build (398,551 → 398,693): about 121 B for the rule, which the app imports, and 21 B for
+the authored-cell hand-back. That is over the 100 B line, so the orchestrator was asked before the push. Deferred +707 B raw
+(589,178 → 589,885): the rule in the worker core and the study bundles, plus the adapter's memo. The ceiling is set to that
+measure in its own commit (ruling A). The study's solver reads the same rows, so Compare practice choices and the plan's
+win-chance gains move in gi as the Win % above.
+
+**Stored data.** None changes: no key is added, renamed or rewritten, and the rule reads no deck and writes nothing. In gi his
+dice are weighted differently, and so is every value the solver gives (Win %, the study's comparisons and the plan).
+
+## v1.358.0 — "Compare practice choices" counts your defending decks too: the read DEF1 added on his turn is labelled (EXPO1; DEF1's recorded gap, queued 2 Dec 2026)
+
+**The gap (recorded by DEF1, v1.356.0, in mdp-exposure.src.js and its PR body).** Since DEF1 his positional move succeeds at
+its rate less your defence of it: on his turn the solver reads your `<move>|Defender` deck (mdp-adapter `opponentRows`). The
+study's exposure labels (convention `chosen-execution-escape-input-reads-v1`) counted only YOUR reads: your executions (the
+position deck and the move's deck) and your escapes (the panic deck). So a defending deck of his positional move had exposure
+exactly 0 in every comparison, and the presenter withheld it ("zero-baseline-exposure"), though practising it now moves Win %.
+The plan built from a comparison drops it the same way (gameplan.src.js keeps a row only at exposure > 0).
+
+**The fix.** Convention v2, `chosen-execution-escape-defense-input-reads-v2`:
+- The adapter's opponent turn names the move each branch resolves: `branchMoves` on his forced action, the technique of his
+  positional move a row belongs to, else null (a finish he goes for, his escape, a reset). Provenance only: no branch,
+  probability or event changes, no solve reads it, and the expansion keeps it beside its branches.
+- The exposure wrapper gives each row of his positional move one `defense` read of that move's defending deck, the key DEF1's
+  rule reads (`ngKnowledgeOpponentDefenseKey`, now required of the knowledge namespace the wrapper is handed). One read per
+  row: the rows of one move sum to his chance of trying it. A finish he goes for reads nothing of yours on his turn (its
+  defence is your escape, labelled on your turn, as before). A turn the adapter does not name fails closed
+  (`missing-exposure-opponent-moves`), never as "no read".
+- Your own reads are untouched. The study-native bridge and the presenter accept only v2; their tests (and the host's) stamp
+  the worker's own constant, `NG_MDP_EXPOSURE_CONVENTION`, so the three cannot part silently (mutant X7 below).
+- The adapter pin re-pinned once (e37045… → 129456…), with its line in mdp-exposure's header; the knowledge pin does not move.
+
+**Measured** (the game's own solver, cap 11, opponent skill 0.13; a new player and a white belt, the six hub starts on both
+seats, gi and no-gi: 48 runs; before = dev v1.357.0's adapter and exposure files, after = the branch's; every defending deck
+his positional moves read anywhere in the literal model queried at once; probe in the planner's scratch, expo1/probe.mjs):
+- Win % and the plan: the same policy and the same Win % at all 48 starts (the kernel is untouched).
+- Before: of the 449–491 defending decks his moves read somewhere in each model, 0 had any exposure: all were withheld.
+- After: 193–232 per start have exposure above 0 (medians: gi 215 new, 210 white; no-gi 216.5 new, 213 white). The others
+  are reachable only off the baseline plan, so they stay at 0 and are still withheld, correctly.
+- The most-read are his moves at the start itself, each tried in 7–15% of games: from Open Guard with you underneath, Knee
+  Slice Pass, Leg Drag Pass and Body Lock Pass (15% each); from Mount with you underneath, S-Mount Transition, Mounted
+  Triangle and Mount to 3/4 Mount (7% each).
+- The live Win % path (behaviour compression on, as the game's worker runs it): the median of 5 alternated runs at three hub
+  starts in gi is 0.95–1.08 times its time before, within the noise, the Win % identical (expo1/bench.mjs).
+
+**Tests and mutants.** tests/expo1_defence_exposure.test.mjs (3 tests, the real emitted corpus, both rulesets; 45 s on a
+lightly loaded box and 98 s under load as PR #506's reader measured, 65 s at load average 5, mostly test 3):
+1. his turn names its moves (1,064 turns, 2,612 moves, 8,536 rows, 1,232 other branches): one move's named rows are exactly
+   its own rows (`threats()`, `opponentPositionalRows` at weight 1) times one factor, his chance of trying it;
+2. the labels: each named row reads exactly the deck the game reads for that move (app.src.jsx `_opponentDefense`), the other
+   1,232 branches read nothing of yours, a finish reads nothing even when the adapter names it (round 2: this pins the
+   wrapper's `ty`), and a turn without names, with a name short, or naming a move the graph lacks fails;
+3. the exposure the comparison reads (the worker's own provider record): from his turn one move before the roll's end, at
+   every 8th seat (122 starts, 346 defending decks), each deck is read with at least his chance of trying the move, and exactly
+   it at the 287 where his turn cannot come round again (an escape of yours can bring it back, which reads it again).
+Mutants, each applied alone, each red on a named test: X1 v1's labels (2, 3); X2 every row named after his first move
+(1, 3); X3 no names (1, 2, 3); X4 his Attacker deck instead of your Defender one (2, 3); X5 one read per turn, not per row
+(2, 3); X6 a missing name read as "no read" (2); X7 the presenter left on v1 (21 tests in gameplan_study_presenter and
+gameplan_study_host), the bridge left on v1 (8 in study_native_bridge and game_study_engine). The adapter pin: tests 2 and 3
+hash the adapter file and the wrapper compares it with its pin, so any edit to the adapter turns them red on
+`unsupported-exposure-label-law`. Round 1 ran X2 and X3 with the pin NOT moved (1, 2, 3 each: 2 and 3 there were the pin); round
+2 moved the pin to each mutant's hash, and the lists above are what is red on its merits (test 2 compares a label with the
+adapter's own name, so it cannot see X2's wrong one). The other mutants touch no pinned file. The fixture of
+mdp_exposure_adapter's opponent-phase test carries the adapter's new `branchMoves` (none named).
+Round 2 (PR #506's reader, MERGE with four LOW findings): its mutants A5 (the presenter accepts v1 or v2), A6 (the bridge
+accepts v1 or v2) and A2 (the wrapper drops `ty`) survived round 1. Three tests were added and each is red under its mutant
+alone: the presenter refuses an exposure labelled v1 on the convention check (A5), the bridge refuses it as `unbound-exposure`
+(A6), and test 2's named finish (A2, red on that assertion). No source changed in round 2, so no app row or byte moved.
+
+**Runs.** Two unit runs, with different failures (as round 1 wrote this line, it named only the first):
+- `npm run test:units`, outside CI: 2,143 pass, 1 fail, 20 skipped. The fail is verify_clips' 0.1 s deadline case under the
+  probe's load, which passes alone. The 20 skipped are allowance_sql's: `@electric-sql/pglite` is absent from this worktree's
+  `source/node_modules`, a skip outside CI.
+- `npm run ci:validate`, where CI is set: that absence is a FAIL. With the unit step re-run alone, 2,143 of 2,144 pass, and the
+  one fail is allowance_sql. Its full run also had the verify_clips case red once.
+- A clean build (served app dirs and stale worker cores removed first), then 19 journey files that run the solver's worker, the study
+or his turn (game-value-cancel-ack, game-value-live, choice-value, auth-owner, article-sections, gameplan-study-live,
+guest-join, lists-move, lists-two-browsers, opponent-off, payload-first-hand, practice-page, opponent-turn-chain,
+defending-arrivals, defending-landing, opponent-landing-seat, submission-card-odds, winbar-fold, state-win): 216/216.
+
+**Bytes.** Eager unchanged (398,693 B gzip, GI1's figure): every changed file is deferred. Deferred +576 B raw (589,885 →
+590,461): the adapter's branch names in the worker core and the study worker, the study worker's defence labels, and the two
+convention strings; the ceiling set to that measure in its own commit (ruling A).
+
+**Stored data.** None changes: no key is added, renamed or rewritten, no probability, draw or Win % moves (the same policy and
+the same Win % before and after, at all 48 measured starts). Only which decks a comparison may show changes.
+
+## v1.359.0 — Leaving a roll leaves no trace: Esc, a press on the map, even while the roll is starting (ESC2; the owner, 4 Dec 2026)
+
+The owner, 4 December: "Pressing Escape should, even when it says 'Starting the roll' and it hasn't shown us the roll yet and
+hasn't started zooming towards a node, already cancel it. It should stop showing 'Starting the roll' and stop showing or
+highlighting any node it has highlighted in the process yet." And: "At any point that we're playing the game, if I click
+Escape or if I click the graph, it exits it with no trace of it: no article, no selected node, no previous highlights,
+nothing." "no toasts". Seat esc, report `bjj-orchestrator/reports/esc.md`.
+
+**What it was** (a survey of v1.357.0, 88 cases: eight moments of a roll, Esc and a press on empty map, 1440x900 with a mouse
+and 390x631 with touch, read 0.6 s and 5 s after the press). ESC1's close (`_closePage`) put the page away but not the roll
+around it:
+- before the start was picked, the boot's intro handed over anyway and a roll started 2 s after the close;
+- during "Starting the roll" and "Restarting the roll" the text stayed up for good with the start node named and starred:
+  `_arriveLabelT` was ended only by the timers the close had just dropped;
+- on his turn "Your … failed / Opponent goes for …" stayed up for good (the announcer is hidden by `clearExecution`, which
+  free roam never reaches);
+- the hand's light (up to 18 ripples, 14 nodes lit and named), the trail and the victory light stayed on the map ~3 s;
+- the map press framed the node it closed, a little wider, and during a start went on flying towards it;
+- a reward notice queued behind the roll could show on the bare map (`clearTimers` and the chain's end release the queue);
+- (found by the new journey's first run) on his turn the opponent's chain (OPP1) stayed named and lit for its 0.6 s fade.
+
+**What shipped.** `_bareMap`, called by `_closePage` after `_enterRoam`, so Esc and every press that closes take the same
+path: the start cancelled whole (`introDone`, `_endArrival`), the centre and the announcer hidden, every node's light, the
+ripples, trail and pulse and the opponent's ended chain cleared, and the notice queue held (`_rewardBare`) until the next
+roll begins (`_noticesBack`, at both roll starts; `queueChallengeReward` also lifts it, a new notice being the player's own).
+The map press now pulls back to the whole map as Esc does (`_pullBack`), so `_enterRoam` no longer frames anything. Its loop
+over every node is a reset, not a surface, and is named so in `tests/artifacts/ruleset_surfaces.json`: filtered by the mask,
+it would leave the light on a node hidden since it was lit (`validate:surfaces`).
+
+**The ruling on node presses (a).** The map is not an answering surface (only the hand and the card answer), so during a roll
+a press on ANY node leaves it too: "if I click the graph, it exits it". A drag, a swipe or a pinch only moves the camera.
+"During a roll" is `!_roam && !deckShown && !_shownNode() && !(paused && !_played)`; a place's board held before its first
+move (a URL arrival, a list or search pick) is reading, not a roll, and keeps its one press: another place stages there, and
+the pair's other half switches the seat (D-318 U6a, `readingOtherHalf`, ten specs). Four one-press paths are LOST, by the
+ruling (the fourth named in round 3, when the PR's CI found its spec):
+1. a new roll at another place mid-roll now takes two presses: the first leaves, the second (on the bare map) stages it, as a
+   press in free roam always did;
+2. a press on the node you stand on no longer rebuilds the roll there;
+3. at the end screen (the verdict, then the countdown) a press on a place leaves instead of staging it
+   (restart-notice.spec.ts claim 2, rewritten to assert the exit and the second press);
+4. during a live roll, switching the read seat by pressing the other half of the place you stand on takes two presses: the
+   first leaves, the second, on that half on the bare map, reads its seat (dual-node-role-url.spec.ts's map-play test,
+   rewritten in round 3). On a held board it is still one press.
+The visible way to start a roll after leaving: a press on any place on the bare map (`stageRollAt`), and in the drawer Last
+rolls and Practise here.
+
+**Stored data: none changes.** `_closeRoll` files exactly as before: nothing before the first landing, `roll_discarded` after
+a landing with no move, `roll_archived` into Last rolls after a move. Measured identical before and after, 24 of 24. The only
+key written before a start shows is the first-visit marker (`bjj-neural-firstroll`), as before.
+
+**The specs that pressed the old way.** A survey bundle reported each press that reached a new ESC2 path (a node press
+leaving a roll, a held board's one press kept) by a beacon placed in the running test by time: 677 tests in 70 files (every
+file that presses Esc or the map), 34 beacons, none unplaced. Seven reds. Six pressed a node mid-roll and expected the old
+staging; each now asserts the leave and keeps its claim, said at its site: restart-notice.spec.ts claim 2 (four tests: the
+exit, then a second press on a place stages it framed close; its "the reader is back where it was" went with the page that
+press now closes), announcer-coherence.spec.ts (renamed "…does not survive a press on another node"; every assertion on the
+line, the window and the stamp kept), defending-arrivals.spec.ts (the caught orb's press leaves with no trace; a second
+restages a calm journey, judged by the same `calm`), last-rolls-places.spec.ts (with nothing named, the half-pick asserted on
+the bare map after the leave) and reading-meter.spec.ts (three: a mid-roll press is two presses, `leaveByPress` then the
+place). The seventh, map-light.spec.ts "a still board, Show then Esc", touched no ESC2 path (no beacon); green 4 of 4 on this
+build, a notice-timing race. 19 passing tests in 6 files used the held board's one press (map-press-closes-page 11,
+article-sections, free-roam-article and hidden-sections 2 each, land-layers and roll-card 1 each), and pass as they are. The
+unit suite's tests/analytics_exploration.test.mjs went red twice under `ci:validate`: its fixture set no clock state, so it
+read as mid-roll. It is now the held board its URL makes it, its synthetic events carry a `timeStamp` (without one, `spent`
+read every press as spent), and a roll case asserts the leave (red under K5; its two held-board tests red under K7).
+
+**The journey and its mutants.** `e2e/journeys/esc-leaves-roll.spec.ts`, 70 tests at 1440x900 (mouse) and 390x631 (touch),
+asserting by what is drawn and present (the centre, the announcer, the card, the film, the hand, every article section and
+the index, the names and the light the frame drew, the address), at +0.1 s and through the 3 s after: Esc and a press on the
+bare map at 12 moments (the intro, the pick, the camera flying in, the board mounting, the hand dealt, the hand-over, your
+turn, between turns, his turn, the verdict, the countdown, Restarting the roll), a node press at 4, a drag and a pinch that
+keep the roll, the held board's one press, the notice held and given back, the way back after the end screen, and the stored
+records as today at each. Each mutant one replacement, rebuilt, its named tests run at both sizes, restored: K1 the intro's
+hand-over left (a roll arrives late, 4 red); K2b the start's arrival left (its node named, 6); K6 no pull-back (the camera
+goes on flying in, 6); K2 the light left (a highlight, 4); K8 the chain left (4); K3 the announcer left (2); K9 the centre
+left (22); K3b the notice not held (a toast at the close, 2); K3c the hold never lifted (2); K4 the reader left (the page
+open, 2); K5 the node branch not wired (6); K5b the map press not wired (2); K7 the held board not exempt (2).
+restart-notice's M2 (`clearTimers`' end-screen lines, all three) went green through that file, the close now covering them;
+it is red again at a new 1440 test, the drawer open at the end screen and a place pressed beside it (the staging path still
+through `clearTimers`; the framing, 2.9 px against 5.3). M2b and M2c alone are named non-kills there.
+
+**Real time, slow profile** (CPU x4, 400 ms latency, 200 kB/s, a cold cache, no pumped clock, 8 s of frames after each
+press): Esc on the phone before the pick and at 0, 400, 700, 1000 and 1500 ms into "Starting the roll", and on the desktop
+before the pick and at 150, 700 and 1500 ms; a tap on the phone at seven moments, twice (14 taps, each one's landing read
+from its pointerdown: 11 on bare map, 3 on a node). Every one: the bare map at once, 0 late frames, the start node's drawn
+radius never growing after the press, the camera back at the whole map. Two faults of the measurement, found and fixed: the
+first finder's 700 ms tap landed on a hand card that rose between finding and tapping (the finder now keeps above the hand),
+and where the start's close framing left no bare point it made no tap (it now presses a node).
+
+**Bytes.** Round 1: eager gzip 398,884 B against dev v1.358.0's 398,693 (its deploy log), +191 B (raw +500). Round 2: 399,109 B,
++416 B on dev's base and 891 B under the action line (LOSS1's ~90 B in parallel would leave ~801). Round 3: 399,120 B, +427 B on
+dev's base and 880 B under the line (~790 with LOSS1's ~90 B). Deferred unchanged (590,461 B). A first reading showed deferred
+72,119 B over: a stale worker core from an earlier build of this branch, left in `neural/dist/` (which `dev:neural:app` copies
+whole); removed, the figure is dev's.
+
+**Round 2: the reader of PR #508** (`bjj-orchestrator/reports/review-pr508.md`, verdict FIX FIRST). The owner's rule is "no
+trace ... nothing", so a trace that existed before this PR is in scope where `_bareMap` takes it in a few lines.
+- F1 (new): a press on the map before ingest reached `_pullBack`, which threw on `this.nodes` (undefined), and the throw
+  skipped attachInput's reset line, leaving the drag half ended. Esc threw the same way, on dev too. `_closePage` now does
+  nothing until the map exists (`!Array.isArray(this.nodes)`): no error, no drag left behind, and the boot deals its roll.
+- F2: the win bar kept the closed roll's marker and its "Win NN%". `_bareMap` puts it back as free roam has it: no marker,
+  the label "Win", no `data-win-chance`.
+- F10: the momentum chip ("momentum ×2") and its pop stayed. `_bareMap` sets momentum to 0 and takes both, as the reference
+  page leaves them. No odds move: `startRoll` and `rollFromPosition` each zero `_combo` already, and `momentumMod` reads it
+  only during a roll, so the next roll's odds are the ones it had before.
+- The slow-motion dim (`_slowmo`) and the outcome flash (`flashFx`'s tint) stop at the close; the shake and the hit-stop
+  went already (`_enterRoam` → `clearEngagement`). Sounds already playing are NOT stopped: the sound module's only stop
+  (`NGSound.stop()`) closes the AudioContext, and its unlock runs once, so after it the app would be silent. A cue
+  has at most 2.5 s left.
+- F9: `_sessionNodes` (the rings of a Practice or Master the game session) belongs to the session, not the roll. Esc shuts the
+  drawer first and keeps `_session`, so its rings stayed on the bare map with nothing showing why; `_bareMap` now takes them
+  when the drawer does not show the session (`_sessionShown()`). With the drawer open on a computer (a bare-map press leaves it
+  open, pane law), the session is on the screen and keeps its rings. `_focusIdxSet` is a page's or a list's light (Show on the
+  map, a Principle, a list), not the roll's, and stays.
+- F3: the camera-lease exemption (a place shown on the map) covers that place alone; a press on another place leaves the roll.
+- F7: `_pullBack` frames the visible map beside an open drawer (from `_paneLayout`'s left edge), not the canvas under it. Not
+  `_viewRect()`, which still answers the hidden reader's band in free roam (74..386 px of 900 at 1440x900).
+- A right or a middle click is never a press on the map (`aside`, read at the first pointer's `button`); it used to act as
+  one everywhere, so a right click mid-roll left it.
+- The kicker: a start left before it was played counted in `_rollsBegun`, so the next start said "Restarting the roll". It now
+  reads `_everPlayed`, set once a roll's clock runs with a hand dealt after its arrival (`_arriveGlideUntil` null), so a start
+  left under "Starting the roll" is not an earlier roll, and a roll played and left is.
+- F5: restart-notice and announcer-coherence each gain a test that stages a place from the drawer's search while the end
+  screen's countdown, or a Decide countdown, is up: a path that never reaches `_closePage`.
+
+**Rulings (no code).**
+- F4: with the drawer open on a computer, a press on a node still stages it in one press (pane law: the drawer holds the game,
+  `!this.deckShown` in the node rule). It stands, as ruling (a)'s option: "during a roll" requires the drawer shut.
+- F6, a LOSS, accepted: a reward card held by the close (`_rewardBare`) lives in memory. It is lost if the app remounts (the
+  close, then Back: Quartz remounts) or if no roll follows. The reward itself is stored (challenges, badges and coins in the
+  blob); only the card announcing it is lost.
+- Analytics, a STEP CHANGE for any dashboard reader: (1) a node press during a roll now leaves it and sends no explore event
+  (`neural_node_opened`, `neural_connection_followed` or `neural_side_crossed` with surface "graph"; `_trackExplore` is on the
+  staging branch only); (2) a close with a landing question on the card sends `land_q_declined` with reason "bg", which the
+  funnel reads as question_ignored. Both from v1.359.0.
+
+**F8, reported, not changed** (the orchestrator decides or takes it to the owner): a capstone outlives the roll it started in.
+`_beltTest` is cleared only by `startRoll`, `endRound`'s verdict and `_leaveRollForReference`; the close keeps it, so the next
+roll staged anywhere (after Master the game too) runs as the capstone, with the ordinary roll's budget (9 to 12 moves, not its
+14), and writes `belts.attempts[belt]` or `belts.won[belt]` at its end. Measured (a scratch probe, the White capstone): lost at
+Side Control, +1 attempt; a finish there, won; at its own place on points with 0 moves, won. A `startRoll` (Restart, the end
+screen's own new roll) cancels it cleanly. On dev a press on another place does the same in one press, no Esc needed; this PR
+changes none of it. Proposal: a capstone lives only in the roll `startBeltTest` starts, and a close is a clean cancel, as
+`startRoll`'s is.
+
+**Round 2's proof.** The journey is now 96 tests (two skip at 390). New: two moments (your turn with its Win % up;
+momentum ×2) under Esc and the bare press, a node press between turns, and a test per fix (the press and Esc before the map
+exists, the kicker, right and middle clicks, the lease press, a shut and an open session's rings with the framing beside the
+drawer, and Esc with the momentum pop up and with the outcome flash up). Each mutant is one replacement, rebuilt, with its
+named tests run at both sizes:
+- R1, the map check: 2 red (the throw);
+- R2, the win bar: 4; R2b, its label alone: 3 of 4 (on the fourth a value refresh repainted it, a second writer); R2c, its
+  marker: 4;
+- R3, momentum: 4; R3b, the pop: 2, at the pop test only (the moment presses after the pop's 1.15 s fade);
+- R4, the dim and the flash: 6; R4b, the flash alone: 2, at the flash test only;
+- R5, a shut session's rings kept: 2; R5b, an open session's taken: 1;
+- R6, the kicker by `_rollsBegun`: 2; R6b, without the arrival check: 2;
+- R7, no button check: 1; R8, every shown place exempt: 2; R9, the pull-back from 0: 1.
+
+F5's road: a place picked in the drawer's search runs the reference teardown (`_leaveRollForReference`: `hideCenter`,
+`endZoom = false`, `setEvent("", …)`) before staging. So on that road `clearOptions`' countdown release (R10) and `clearTimers`'
+end-screen lines (M2, M2a-c) are second writers, named non-kills. With both writers dropped the new tests are red (R10x: the
+Decide line stays; M2cx: "New roll in" stays).
+
+The regression covered every spec that reads what round 2 touches (the win bar, momentum, sessions, Show on the map, the
+pull-back, the kicker, the held board, the capstone): 7 groups plus 22 generated momentum specs, 663 passed, 0 red.
+
+The survey's 88 cases ran on the final build, read after 600 ms of real time: all 48 Esc and bare-map reads were on the bare
+map with no trace. Read with no real wait, 12 showed the announcer: the 0.45 s CSS fade, caught mid-way by the pumped clock
+(the journey always waits). The survey's one node press between turns at 390 left the roll on: its pointerdown landed on
+the card just played ("Gift Wrap … Executing…", in the hand, fully opaque), which had moved over the point after the survey
+chose it on the canvas. A press on a card is not a press on the map. The journey's own press there, checked to land on the
+canvas, leaves at both sizes.
+
+**Round 3: the reader's round 2** (`bjj-orchestrator/reports/review-pr508.md`, "Round 2", FIX FIRST).
+- **R2-1.** CI shard 1/4 was red on both heads (runs 47373417847 and 47394528118): dual-node-role-url.spec.ts's "native pair
+  clicks during map play keep both role URLs", four places, "Received /". No local run had included that file, and round 2's
+  READY came before its CI finished. A STALE SPEC under ruling a: the test lands in a live roll and presses the other half of
+  the place it stands on, and the node rule sends that press to the close. With the rule removed (mutant NR, dev's routing)
+  the first press switches seats, to "/Positions/<slug>/Bottom". The orchestrator's ruling to keep that switch mid-roll was
+  withdrawn (the owner: any click on the graph during play exits; at the roll's zoom the halves sit under the pointer). The
+  test now asserts the two-press road (header: the steps), both role URLs kept; the loss is the fourth lost path above.
+- **R2-2.** Round 2's F5 tests took the search road, where the reference teardown is a second writer. One 1440 test each now
+  presses a place beside the open drawer (the F4 road) with a countdown up: R10, M2, M2a and M2c are red there; M2b stays
+  green, named (`rollFromPosition` hides the centre itself).
+- **R2-3.** `aside` is recomputed on a press by a pointer the map still holds (a right button's lost pointerup). A journey test
+  dispatches the lost press; with round 2's line (R11) the next left click stays in the roll.
+- **Every spec.** 186 of 336 spec files name a surface this PR touches; the 70 never in a run of mine (57 journeys, 13
+  generated) ran on the final build: 577 passed, 0 red, 0 skipped. The four changed specs in full: 142 passed, 5 skipped
+  (mouse-only, or the drawer beside the map, at 390).
+- **For the capstone PR (F8):** clear after `rollFromPosition`'s ruleset refusal return, and `startBeltTest` must stop when
+  `rollFromPosition` returns false (the reader's two extra paths).
+
+## v1.361.0 — A capstone lives only in the roll it starts (CAP1; F8, from the reader of PR #508)
+
+**What it was** (on dev v1.359.0): Esc, or a press on the map, left a capstone's roll but kept `_beltTest`, and the next roll
+(a place pressed, beside the drawer too; Master the game, then a place) ran as the capstone on the ordinary budget: its end
+burned an attempt or won the belt. **Now** `rollFromPosition` cancels it unless `startBeltTest` is the caller
+(`_beltStarting`), after its ruleset refusal (a refused seat keeps the board, a live capstone included); `_bareMap` cancels
+it; a refused capstone start stops, its centre card hidden. A clean cancel: no attempt, no belt, no beat; nothing saved is
+touched. Pinned by content-capstone.spec.ts (7 CAP1 tests; C0-C5 and the one non-kill in its footer).
+
+## v1.363.0 — The allowance edge's tests read the store's answer on their own clock (FLAKE1); a refused or broken capstone start (the reader of PR #509)
+
+**FLAKE1, what it was** (dev's push run 47416957348, ci-validate, green on re-run): "ON, signed out: 90 new pages…" read
+`state=unknown` where it expects `open`, at the loop's first count, the test 318 ms long where it takes ~100. **Classified:
+TEST TIMING.** Every store count races a real 300 ms `setTimeout` (`within`, `STORE_MS`); its HMACs wait on the thread pool
+(WebCrypto). A process given no CPU for 300 ms before a count's last HMAC wakes to find the timer due first and fails open,
+although the store answers at once. The first count of a store is the most exposed (its salt reads come before the HMACs).
+- **Reproduced.** A 350 ms stall in hit 1's first store read gives the exact failure (`reason=store-timeout`, the count
+  still landing: a bound, not an abort); the same stall at hit 45 (after the HMACs) gives none. Under a 3% or 2% CPU quota
+  the real file failed 4 runs of 4 at that test (the concurrency test 4 of 4, the crawler and prefetch tests once each);
+  in one such run with every reason printed, 22 were `store-timeout` (one the slow-store test's own), the other unknowns
+  each a test's own subject. Plain 2-core oversubscription (103 file runs beside the unit suite,
+  156,600 probe hits) never stalled 300 ms. In CI: once in ~300 ci-validate runs since 16 Nov.
+- **What a visitor would see.** The documented fail-open: the page whole, no wall, `x-bjj-allowance: state=unknown;
+  reason=store-timeout`, the reason noted in `meter_daily` (under `waitUntil`). The count itself goes on unawaited and is
+  not under `waitUntil`, so the edge may drop it: that page goes uncounted. All of it runs only where the Pages variable
+  `METER_HOLD` is "on" (off by default).
+- **Fix, tests only.** allowance_edge.test.mjs freezes `setTimeout` file-wide (`t.mock.timers` in a `beforeEach`); the fake
+  store's latency keeps the real timer (_fake_d1.mjs captures it at load); the three tests whose subject is a bound take the
+  real clock back. The store's 300 ms is now pinned on both sides (no sooner than 250 ms, within 1 s), so freezing cannot
+  hide a bound cut to nothing. redirect_fallback_bundle.test.mjs's metered test, which counts through the same fake, freezes
+  after its build. Mutants: STORE_MS 0 and 30,000 red at the store-bound test only; `<= ?3` red at 19 tests; "counted" for
+  "open" red at 21; the hook removed under the stall red at 21; the fake's latency on the frozen clock red at 18 (a hang
+  fails fast). The stall itself: 0 red. Under the same quotas: 34 of 34, 4 runs of 4.
+
+**The capstone's start** (app.src.jsx `startBeltTest`). Low 1: a start the ruleset refuses gives back the capstone it
+replaced (`was`), as `rollFromPosition`'s comment says a refused seat keeps the board's roll; CAP1 had set it to null, so a
+live capstone's roll went on as an ordinary one on 14 moves (unreachable today: all five starts are allowed in both
+rulesets). Info 4 (older than CAP1): a throw in the capstone's own `rollFromPosition` cancels it, so the half-started
+ordinary roll cannot end as the capstone and write. content-capstone.spec.ts: two CAP1 tests; L1 (CAP1's null) red at the
+first only, I4 (no catch) red at the second only, its write shown (attempts.white 2 -> 3).

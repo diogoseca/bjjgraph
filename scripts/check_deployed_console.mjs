@@ -22,7 +22,8 @@
 //      resources are also fetched at the address the app actually reached;
 //   4. console errors in the page.
 //
-// TWO NAMED EXCEPTIONS, each as narrow as its evidence; nothing else is discounted.
+// THREE NAMED EXCEPTIONS, each as narrow as its evidence; nothing else is discounted. The third, the platform's
+// not-ready answer on a fresh deployment, is discounted only after its URL is re-asked and serves our page: see NOT-READY.
 //
 // 1. Cloudflare's, and it can only apply off production. Cloudflare Web Analytics posts to
 // cloudflareinsights.com/cdn-cgi/rum, which answers CORS only for the analytics site's own host,
@@ -60,6 +61,8 @@
 // It reads POSTHOG_API_HOST (both deploy jobs export it) ONLY to print that host as <posthog-proxy>:
 // its logs are public, and the proxy's name stays out of this repo (see report()).
 // Exit: 0 clean · 1 offenders (each printed), or the deployment URL never became ready · 2 could not run.
+// No workflow change came with the re-ask: it runs inside this script, after the browser closes, at most REASK_MAX_URLS ×
+// REASK_TIMEOUT_MS, and only when an answer carried the not-ready signature.
 import { pathToFileURL } from "node:url"
 
 export const ANALYTICS_SITE_HOST = "bjjgraph.org"
@@ -104,8 +107,22 @@ export function classify(log) {
   if (!log.csp || !/script-src/.test(log.csp))
     offenders.push(`no CSP on the document: every violation check is vacuous (${log.csp ? "no script-src" : "header absent"})`)
   for (const v of log.violations ?? []) offenders.push(`CSP ${v.dir}: ${v.blocked}${v.src ? ` (loaded by ${v.src})` : ""}`)
-  for (const r of log.responses ?? [])
-    if (r.status >= 400 && sameOrigin(r.url)) offenders.push(`HTTP ${r.status}: ${r.url}`)
+  // A same-origin error answer is an offender unless it is the PLATFORM's not-ready answer AND its URL, re-asked after the
+  // pass, then answered as our page READY_STREAK times in a row (NOT-READY, below). Our own 404 carries our CSP: never discounted.
+  const reasked = new Map((log.reasked ?? []).map((q) => [q.url, q]))
+  const served = new Map()
+  const notReady = []
+  for (const r of log.responses ?? []) {
+    if (!(r.status >= 400 && sameOrigin(r.url))) continue
+    const platform = platformNotReady(r)
+    const q = platform ? reasked.get(r.url) : undefined
+    if (q?.ready) {
+      notReady.push(`HTTP ${r.status}: ${r.url} (${answerTraits(r)}); re-asked: our page ${READY_STREAK} times in a row after ${q.attempts} attempts over ${Math.round(q.waitedMs / 1000)}s`)
+      served.set(r.url, (served.get(r.url) ?? 0) + 1)
+    } else if (platform)
+      offenders.push(`HTTP ${r.status}: ${r.url} (${answerTraits(r)}; ${q ? `re-asked ${q.attempts} times over ${Math.round(q.waitedMs / 1000)}s and never answered as our page: ${q.last}` : "not re-asked"})`)
+    else offenders.push(`HTTP ${r.status}: ${r.url}${r.csp === undefined ? "" : ` (${answerTraits(r)})`}`)
+  }
   for (const f of log.failed ?? []) if (sameOrigin(f.url)) offenders.push(`request failed (${f.err}): ${f.url}`)
   for (const m of log.relative ?? []) offenders.push(`page-relative resource URL: ${m}`)
   for (const m of log.headFetch ?? []) offenders.push(`head resource at the reached address: ${m}`)
@@ -114,13 +131,17 @@ export function classify(log) {
     const rum = c.at === RUM || (c.text.includes(RUM) && /CORS|Access-Control-Allow-Origin/.test(c.text))
     if (offProduction && rum) discounted.push(`${c.text.slice(0, 120)} @ ${c.at}`)
     else if (ytPlayerPolicy(c)) playerPolicy.push(`${c.text.slice(0, 160)} @ ${c.at}`)
-    else offenders.push(`console error: ${c.text.slice(0, 300)}${c.at ? ` @ ${c.at}` : ""}`)
+    // the browser's own line for a discounted answer: that exact text, at that URL, once per discounted answer
+    else if (FAILED_LOAD_404.test(c.text) && served.get(c.at) > 0) {
+      served.set(c.at, served.get(c.at) - 1)
+      notReady.push(`console: ${c.text.slice(0, 120)} @ ${c.at}`)
+    } else offenders.push(`console error: ${c.text.slice(0, 300)}${c.at ? ` @ ${c.at}` : ""}`)
   }
   for (const e of log.pageErrors ?? []) offenders.push(`uncaught page error: ${e}`)
   if (!log.navigated) offenders.push(`the app never moved the address bar (still ${log.finalPath ?? "?"}): the client-side navigation was not exercised`)
   if (!log.played) offenders.push(`no move was played (${log.playError ?? "no hand dealt"}): the roll was not exercised`)
   if (!(log.headChecked >= 4)) offenders.push(`only ${log.headChecked ?? 0} same-origin head resources were checked; expected >= 4`)
-  return { offenders, discounted, playerPolicy, offProduction }
+  return { offenders, discounted, playerPolicy, notReady, offProduction }
 }
 
 async function run(originArg) {
@@ -139,7 +160,18 @@ async function run(originArg) {
       )
     })
     const page = await ctx.newPage()
-    page.on("response", (r) => log.responses.push({ status: r.status(), url: r.url() }))
+    // A same-origin error answer also records what it WAS (NOT-READY, below): our CSP or none, our document or not, its
+    // title and its cf-ray. An unreadable body records marker null, which is never the platform's signature (fails closed).
+    const bodies = []
+    page.on("response", (r) => {
+      const rec = { status: r.status(), url: r.url() }
+      log.responses.push(rec)
+      let own = false
+      try {
+        own = new URL(rec.url).origin === origin
+      } catch {}
+      if (rec.status >= 400 && own) bodies.push(describeAnswer(rec, r.headers(), () => r.text()))
+    })
     page.on("requestfailed", (r) => log.failed.push({ url: r.url(), err: r.failure()?.errorText ?? "?" }))
     page.on("console", (m) => {
       if (m.type() === "error") log.console.push({ text: m.text(), at: m.location().url || "" })
@@ -200,6 +232,7 @@ async function run(originArg) {
       if (res.status() !== 200) log.headFetch.push(`${res.status()} ${new URL(href).pathname} (from ${dom.at})`)
     }
     await drain()
+    await Promise.allSettled(bodies)
     log.hosts = [...new Set(log.responses.map((r) => new URL(r.url).host))].sort()
   } finally {
     await browser.close()
@@ -236,7 +269,7 @@ export function redactor(host) {
  *  redactor here, and `main` prints nothing it did not get from this function. */
 export function report(log, env = process.env) {
   const r = redactor(proxyHost(env))
-  const { offenders, discounted, playerPolicy, offProduction } = classify(log)
+  const { offenders, discounted, playerPolicy, notReady, offProduction } = classify(log)
   const out = [
     `[deployed-console] ${log.origin}: ${log.responses.length} responses from ${log.hosts.length} hosts ` +
       `(${log.hosts.join(" ")}); navigated to ${log.finalPath}; move played: ${!!log.played}; ` +
@@ -249,6 +282,9 @@ export function report(log, env = process.env) {
   if (playerPolicy.length)
     out.push(`[deployed-console] discounted ${playerPolicy.length} console error(s) from YouTube's own player script (a third party's line, not ours): a ruled Permissions-Policy feature (${YT_PLAYER_DENIED_FEATURES.join(", ")}) its cross-origin embed is not granted, and we grant none to silence a log:\n  ${playerPolicy.join("\n  ")}`)
   else out.push("[deployed-console] the YouTube player Permissions-Policy exception matched nothing")
+  if (notReady.length)
+    out.push(`[deployed-console] discounted ${notReady.length} not-ready answer(s): the platform's own 404 on a fresh deployment (no CSP, not this site's document), each URL re-asked after the pass until it answered as our page ${READY_STREAK} times in a row:\n  ${notReady.join("\n  ")}`)
+  else out.push("[deployed-console] the not-ready exception matched nothing")
   if (offenders.length) err.push(`[deployed-console] FAIL — ${offenders.length} offender(s):\n  ${offenders.join("\n  ")}`)
   else out.push("[deployed-console] OK — clean console, no CSP violation, no broken same-origin URL")
   return { out: out.map(r), err: err.map(r), code: offenders.length ? 1 : 0 }
@@ -287,6 +323,7 @@ export async function waitForReady(url, {
   timeoutMs = READY_TIMEOUT_MS,
   intervalMs = 5_000,
   log = (line) => console.log(line),
+  label = "readiness",
 } = {}) {
   const start = now()
   let attempts = 0
@@ -307,11 +344,86 @@ export async function waitForReady(url, {
     streak = verdict.ready ? streak + 1 : 0
     const waitedMs = now() - start
     const elapsed = Math.round(waitedMs / 1000)
-    log(`[deployed-console] readiness attempt ${attempts} at ${elapsed}s: ${verdict.ready ? "READY" : "not ready"} (${streak}/${READY_STREAK}): ${verdict.why}`)
+    log(`[deployed-console] ${label} attempt ${attempts} at ${elapsed}s: ${verdict.ready ? "READY" : "not ready"} (${streak}/${READY_STREAK}): ${verdict.why}`)
     if (streak >= READY_STREAK && waitedMs <= timeoutMs) return { ready: true, attempts, waitedMs, last }
     if (waitedMs + intervalMs > timeoutMs) return { ready: false, attempts, waitedMs, last }
     await sleep(intervalMs)
   }
+}
+
+// NOT-READY ANSWERS DURING THE PASS (GATE1, 2026-12-01). Readiness on `/` does not prove the browser's later requests: a fresh
+// deployment becomes ready request by request, not path by path. The SAME URL `/` answered 404, 200, 404, 200, 404, 404, 200,
+// 200, 200 over 41 s (run 46669612873) and 200, 404, 200 (run 46734517285), and one run was READY three times from its first
+// answer, then 404'd a page the browser asked for later (46684246854). In 100 dev deploys (13 Nov to 1 Dec), three failed this way,
+// each on ONE position page the app's reader fetched right after landing (neural/src/reader.src.js `page`: the role page, then
+// its hub) plus the browser's own console line for it; each URL answered 200 minutes later, and all three re-runs were green
+// (44510591591, 46684246854, 46765698243; the last one's readiness went 200, 200, 404, 200 on `/` again). Proving more paths up front would only sample more answers, and the landing is the app's own draw.
+// THE SIGNATURE, measured read-only: a deployment the edge does not know answers 404 with NO CSP header and the platform's own
+// page ("Deployment Not Found", which does not load /postscript.js); OUR 404 carries our CSP (the _headers file and the
+// middleware both set it) and loads /postscript.js. So: an answer with that signature is re-asked after the pass, by the same
+// rule as readiness (READY_STREAK answers in a row that are our document, bounded), and is discounted, COUNTED and printed only
+// if that URL then serves our page. Still an offender: our own 404 (it carries our CSP), any other status, an answer whose body
+// could not be read, a URL that never serves our page within REASK_TIMEOUT_MS, a URL past the first REASK_MAX_URLS, and every
+// console line but the browser's own "Failed to load resource ... 404" at a discounted URL, once per discounted answer.
+// EVERY same-origin error answer prints these traits (CSP, document, title, cf-ray), ours included: the three failures above
+// recorded only a status, so which answer the browser met there is not known; the next one will say.
+export const REASK_TIMEOUT_MS = 60_000
+export const REASK_MAX_URLS = 3
+const FAILED_LOAD_404 = /^Failed to load resource: the server responded with a status of 404 \([^)]*\)$/
+
+// A body read is BOUNDED: measured on the live preview (GATE1), one of four real 404 bodies Playwright was asked for never settled
+// until the browser closed, and an unbounded wait for it would hang the deploy job until its timeout.
+export const BODY_TIMEOUT_MS = 5_000
+
+/** Records on `rec` what an answer WAS: our CSP or none (`csp`), our document or not (`marker`; null when the body could not
+ *  be read within `timeoutMs`, which is never the signature), its title and cf-ray. `headers` as Playwright gives them. */
+export async function describeAnswer(rec, headers, text, { timeoutMs = BODY_TIMEOUT_MS } = {}) {
+  const h = Object.fromEntries(Object.entries(headers ?? {}).map(([k, v]) => [k.toLowerCase(), v]))
+  rec.csp = !!(h["content-security-policy-report-only"] || h["content-security-policy"])
+  rec.ray = h["cf-ray"] ?? ""
+  let timer
+  try {
+    const late = new Promise((_, reject) => (timer = setTimeout(() => reject(new Error("body not read in time")), timeoutMs)))
+    const body = String(await Promise.race([Promise.resolve().then(text), late]))
+    rec.marker = body.includes(READY_MARKER)
+    rec.title = (body.match(/<title>([^<]*)<\/title>/i)?.[1] ?? "").trim().slice(0, 80)
+  } catch {
+    rec.marker = null
+  } finally {
+    clearTimeout(timer)
+  }
+  return rec
+}
+
+/** One recorded same-origin error answer -> is it the platform's not-ready answer (404, no CSP, not our document)? Pure. */
+export function platformNotReady(r) {
+  return r?.status === 404 && r.csp === false && r.marker === false
+}
+function answerTraits(r) {
+  return `${r.csp ? "our CSP" : "no CSP"}, ${r.marker ? `loads ${READY_MARKER}` : r.marker === false ? "not this site's document" : "body unread"}` +
+    `${r.title ? `, title "${r.title}"` : ""}${r.ray ? `, cf-ray ${r.ray}` : ""}`
+}
+
+/** The distinct same-origin URLs whose answers carry the not-ready signature, first seen first. Pure. */
+export function notReadyUrls(log) {
+  const origin = new URL(log.origin).origin
+  const urls = []
+  for (const r of log.responses ?? []) {
+    let own = false
+    try {
+      own = new URL(r.url).origin === origin
+    } catch {}
+    if (own && platformNotReady(r) && !urls.includes(r.url)) urls.push(r.url)
+  }
+  return urls
+}
+
+/** Re-asks the first REASK_MAX_URLS of them by the readiness rule; the rest are not re-asked, so they stay offenders. */
+export async function reaskNotReady(log, { timeoutMs = REASK_TIMEOUT_MS, ...opts } = {}) {
+  const out = []
+  for (const url of notReadyUrls(log).slice(0, REASK_MAX_URLS))
+    out.push({ url, ...(await waitForReady(url, { ...opts, timeoutMs, label: `re-ask ${new URL(url).pathname}:` })) })
+  return out
 }
 
 async function main() {
@@ -334,6 +446,7 @@ async function main() {
     console.error(r(`[deployed-console] could not run against ${originArg}: ${e?.message ?? e}`))
     process.exit(2)
   }
+  log.reasked = await reaskNotReady(log, { log: (line) => console.log(r(line)) })
   const { out, err, code } = report(log)
   for (const line of out) console.log(line)
   for (const line of err) console.error(line)

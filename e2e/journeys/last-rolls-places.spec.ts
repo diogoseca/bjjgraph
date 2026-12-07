@@ -122,6 +122,9 @@ import { journey, recordDiff } from "../dsl"
 type W = any
 
 async function press(page: Page, selector: string, what: string, touch: boolean) {
+  // PUX1: while an ask is open the list (the places' rows, its button, Belt lessons, More new cards, the details) waits behind ≡
+  // in the navigation; a target of the list not on screen then is reached the way a player reaches it, ≡ first
+  if (selector !== "[data-master-list]" && await page.locator("[data-master-dock]").isVisible() && !(await page.locator(selector).first().isVisible())) await press(page, "[data-master-list]", "≡, the list", touch)
   for (let i = 0; ; i++) {
     try { await page.locator(selector).first().scrollIntoViewIfNeeded({ timeout: 3_000 }); break }
     catch (e) { if (i >= 4) throw e; await page.waitForTimeout(250) }
@@ -929,7 +932,7 @@ test.describe("on a phone, Show on the map is a look: the hold and every way it 
   // with it; the zoom stays where the look put it, so Mount's two orbs are still drawn on one pixel. A press where the
   // app's own hit test picks the BOTTOM orb then stages Mount on the bottom: the half the finger picked, not the half a
   // name would have chosen.
-  test("on a phone, with no place named, a press on a pair drawn on one pixel takes the half it picks", async ({ page }) => {
+  test("on a phone, with no place named, a press on a pair drawn on one pixel takes the half it picks (on the bare map: during a roll it leaves)", async ({ page }) => {
     const { j } = await looking(page)
     for (let i = 0; i < 30 && !framed(await onScreen(page, "Mount|Top")); i++) await j.advance(200)
     const p = await emptyMapPoint(page)
@@ -944,7 +947,29 @@ test.describe("on a phone, Show on the map is a look: the hold and every way it 
     expect(off!.apart, "premise: the two orbs are under 8 px apart on this screen (the distance the named press goes by)").toBeLessThan(8)
     const picked = await page.evaluate((i) => (window as W).__neural.nodes[i].role as string, off!.picks)
     expect(picked, "premise: the half the hit test picks there is the bottom one").toBe("bottom")
+    // ESC2 (v1.359.0, ruling a on the owner's "if I click the graph, it exits it with no trace"): the pan let the roll run
+    // again, and DURING A ROLL a press on a node leaves it for the bare map, whichever half it picks. Until then this press
+    // staged the half it picked, which was this test's claim; the claim now lives where a node press still stages: the bare
+    // map. So: this press leaves (nothing staged, free roam, the address the map's), and the half-pick is asserted on the
+    // bare map, with Mount's two orbs brought back under 8 px apart by a real wheel (the leave pulled back to the whole map).
     await page.touchscreen.tap(off!.x, off!.y)
+    await j.advance(400)
+    expect(await page.evaluate(() => { const a = (window as W).__neural; return { roam: !!a._roam, shown: a._shownNode(), url: location.pathname } }),
+      "during the roll the press leaves it, whichever half it picks: free roam, nothing shown, the map's address").toEqual({ roam: true, shown: null, url: "/" })
+    await j.advance(3000)   // the pull-back to the whole map
+    let bare: Awaited<ReturnType<typeof otherHalfPoint>> = null
+    for (let i = 0; i < 24 && !(bare && bare.apart < 8); i++) {
+      const o = await orbPoint(page, "Mount|Top")
+      await page.mouse.move(o.x, o.y); await page.mouse.wheel(0, -160); await j.advance(100)
+      bare = await otherHalfPoint(page, "Mount|Top")
+    }
+    expect(bare, "premise, on the bare map: a point within 3 px of Mount's top orb where the hit test picks its bottom orb").not.toBeNull()
+    expect(bare!.apart, "premise: the two orbs are under 8 px apart on this screen").toBeLessThan(8)
+    const rest = await emptyMapPoint(page)   // the wheel's pointer off the pair, so no hover label names it
+    if (rest) await page.mouse.move(rest.x, rest.y)
+    await j.advance(100)
+    expect(await named(page, "Mount|Top"), "premise: nothing is named on the bare map").toBe(false)
+    await page.touchscreen.tap(bare!.x, bare!.y)
     await j.advance(400)
     expect(await page.evaluate(() => { const a = (window as W).__neural; return { staged: a._staged != null && a.nodes[a._staged] ? (a.nodes[a._staged].t as string) : null, side: a.playerRole as string } }),
       "with nothing named, the press takes the half it picks: Mount, on the bottom").toEqual({ staged: "Mount Top", side: "bottom" })

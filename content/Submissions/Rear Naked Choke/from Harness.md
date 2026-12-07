@@ -46,12 +46,12 @@ description: "Master the Rear Naked Choke from Harness in BJJ. Complete guide to
     {
       "@type": "VideoObject",
       "position": 1,
-      "name": "RNC Details From Seatbelt",
-      "description": "Rear Naked Choke from Harness film study: RNC Details From Seatbelt.",
-      "thumbnailUrl": "https://i.ytimg.com/vi/3H5ZyHEHfpI/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/3H5ZyHEHfpI",
-      "url": "https://www.youtube.com/watch?v=3H5ZyHEHfpI",
-      "duration": "PT133S"
+      "name": "Rear Naked Choke to Short Choke",
+      "description": "Rear Naked Choke from Harness film study: Rear Naked Choke to Short Choke.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/AumcM8Sq4kQ/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/AumcM8Sq4kQ?start=27",
+      "url": "https://www.youtube.com/watch?v=AumcM8Sq4kQ",
+      "duration": "PT279S"
     },
     {
       "@type": "VideoObject",
@@ -121,9 +121,9 @@ Strategically, this creates a cascading dilemma system. The opponent must commit
 
 <div class="film-clip">
 
-![](https://www.youtube.com/watch?v=3H5ZyHEHfpI)
+![](https://www.youtube.com/watch?v=AumcM8Sq4kQ&start=27)
 
-<p class="clip-credit"><strong>RNC Details From Seatbelt</strong> · 2:13 · <a href="https://www.youtube.com/watch?v=3H5ZyHEHfpI" rel="noopener">Watch on YouTube</a></p>
+<p class="clip-credit"><strong>Rear Naked Choke to Short Choke</strong> · 4:39 · <a href="https://www.youtube.com/watch?v=AumcM8Sq4kQ&t=27s" rel="noopener">Watch on YouTube from 0:27</a></p>
 
 </div>
 

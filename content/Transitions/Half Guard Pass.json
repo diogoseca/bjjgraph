@@ -402,12 +402,14 @@
     "safety_considerations": "Half guard passing is generally safe when practiced with proper control and progressive resistance. The primary safety concerns involve knee and hip injuries to the passing player if they attempt to violently rip their trapped leg free without proper technique - this can stress knee ligaments and hip flexors. Always extract your leg using proper hip positioning and pressure rather than forceful yanking. For the bottom player, ensure your partner doesn't drive crossface pressure excessively hard onto your neck or face, especially when learning. Bottom players should be aware of potential shoulder and rib pressure and communicate if pressure becomes uncomfortable. When practicing lockdown defenses, the top player should use controlled movements when whipping their leg to break the hold rather than violent kicking that could injure their partner's legs. Both partners should build pressure gradually during training rather than applying maximum force immediately. Advanced practitioners should be particularly careful when practicing against deep half guard attempts, as mistimed movements can result in awkward falls or knee torque.",
     "clips": [
       {
-        "id": "kTSMGYlVJKY",
-        "title": "EASY Way to Free Your Foot While Passing Half Guard",
-        "channel": "Kameron Ross",
-        "duration": 54,
+        "id": "IMZ5fz0nmJo",
+        "title": "Half Guard Pass: Reverse Knee Cut",
+        "channel": "Great Grappling",
+        "duration": 168,
         "vertical": false,
-        "front": true
+        "start": 29,
+        "front": true,
+        "verified": "2026-12-02"
       },
       {
         "id": "ftsB4fpRROk",
@@ -619,11 +621,14 @@
     ],
     "clips": [
       {
-        "id": "ZP6eavAmATU",
-        "title": "Recovering The Underhook From Bottom Half-Guard",
-        "channel": "MMA Leech",
-        "duration": 230,
-        "front": true
+        "id": "D2SbyUSllM4",
+        "title": "Recovering the Underhook from Bottom Half Guard",
+        "channel": "Dimitri Chrisos Jiu Jitsu Academy",
+        "duration": 165,
+        "vertical": false,
+        "start": 10,
+        "front": true,
+        "verified": "2026-12-02"
       }
     ]
   }

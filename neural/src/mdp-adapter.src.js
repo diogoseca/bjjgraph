@@ -225,6 +225,31 @@ function ngMdpCreateGameAdapter(graph, profile, knowledge, runtime) {
     const result=table.outcomes.map((out, i) => ({ out, p: ngMdpDiv(weights[i], total) })).filter(r => r.p[0]);
     outcomeCache.set(cacheKey,result);return result;
   }
+  // HIS MOVE AT THIS RULESET'S RATE (GI1, U250 b): knowledge-profile's ngKnowledgeRulesetTable, one per move as played
+  // (`actAt` hands out one object per move and state); the node itself wherever the rate is the table's own (all of no-gi).
+  const rulesetMemo = new WeakMap();
+  function rulesetTable(act) {
+    let t = rulesetMemo.get(act);
+    if (!t) { t = K.ngKnowledgeRulesetTable(act, graph.ruleset); rulesetMemo.set(act, t); }
+    return t;
+  }
+  // THE OPPONENT'S MOVE AGAINST YOUR DEFENCE OF IT (DEF1): the game's draw (`opponentDefend`) through the one rule,
+  // knowledge-profile's ngKnowledgeOpponentWeights, with your defence read as an escape reads it (`bonusTotal`, at this
+  // state's arrival age), on his table at this ruleset's rate (GI1). No defence and the table's own rate is the cached `rows`
+  // path itself, so those get the same rationals as before (all of no-gi). Its own cache key carries the defence: two states
+  // of one solve differ by their arrival age. One adapter is one ruleset (`graph.ruleset`), so the key needs none.
+  function opponentRows(act, s) {
+    const key = K.ngKnowledgeOpponentDefenseKey(act), d = key ? bonusTotal(key, s.arrivalAge) : 0, at = rulesetTable(act);
+    if (!(d > 0) && at === act) return rows(act, null, s);
+    const skew = K.ngKnowledgeSkew(s.combo), cacheKey = ngMdpStable([act.id, act.here == null ? null : act.here, 'opponent', skew, d]);
+    if (outcomeCache.has(cacheKey)) return outcomeCache.get(cacheKey);
+    const table = K.ngKnowledgeOpponentWeights(at, skew, d);
+    if (!table || !table.outcomes || !table.outcomes.length) return [{ p: ratOf(1), out: null }];
+    if (!(table.total > 0)) return [{ p: ratOf(1), out: table.outcomes[0] }];
+    const weights = table.weights.map(ngMdpRat), total = weights.reduce(ngMdpAdd, ratOf(0));
+    const result = table.outcomes.map((out, i) => ({ out, p: ngMdpDiv(weights[i], total) })).filter(r => r.p[0]);
+    outcomeCache.set(cacheKey, result); return result;
+  }
   function weightedRows(act,success,s,chance){
     const key=ngMdpStable([act.id,act.here==null?null:act.here,success,K.ngKnowledgeSkew(s.combo),chance]);
     if(!massCache.has(key)){
@@ -283,7 +308,7 @@ function ngMdpCreateGameAdapter(graph, profile, knowledge, runtime) {
   // probe weights it 1. One implementation for both, so a threat card and the game cannot disagree.
   function opponentPositionalRows(s, a, weight, request) {
     const out = [], act = actAt(a.techniqueId, canonical(s.nodeId, flip(s.role)));
-    for (const row of rows(act, null, s)) {
+    for (const row of opponentRows(act, s)) {
       const r = destination(row.out), dest = r.terminal ? s.nodeId : r.nodeId || a.destinationId || s.nodeId;
       const target = node(dest), caught = sub(target);
       const role = caught ? flip(caught.fromRole) : r.role ? flip(r.role) : act.fallbackRole ? flip(act.fallbackRole) : s.role;
@@ -335,14 +360,19 @@ function ngMdpCreateGameAdapter(graph, profile, knowledge, runtime) {
     const out = { id: stateId, snapshot: s, actions: [] };
     const endpoint = (...args) => endpointOf(request, ...args), finishMove = (...args) => finishMoveOf(request, ...args);
     if (s.phase === 'opponent') {
-      const branches = [], actionId = ngMdpActionId(stateId, n.id, 'forced', null, 'actual-opponent');
-      out.actions.push({ id: actionId, branches });
+      // THE MOVE EACH BRANCH RESOLVES (EXPO1, v1.358.0): `branchMoves[i]` is the technique of his positional move that branch
+      // `i` is a row of (`opponentPositionalRows`, drawn against your `<move>|Defender` deck since DEF1), else null: a finish
+      // he goes for, his escape, a reset. Provenance only: no branch, probability or event changes, and no solve reads it.
+      // The study's exposure labels read it (mdp-exposure.src.js), so that deck's read on his turn is counted.
+      const branches = [], branchMoves = [], add = (b, move) => { branches.push(b); branchMoves.push(move || null); };
+      const actionId = ngMdpActionId(stateId, n.id, 'forced', null, 'actual-opponent');
+      out.actions.push({ id: actionId, branches, branchMoves });
       if (submission) {
-        if (s.role !== submission.fromRole) branches.push(endpoint(ratOf(1), defend(s, submission), ['enter-defense']));
+        if (s.role !== submission.fromRole) add(endpoint(ratOf(1), defend(s, submission), ['enter-defense']));
         else {
           const responses = hand(s, flip(s.role), request);
-          if (!responses.length) branches.push(endpoint(ratOf(1), arrive(s), ['arrival']));
-          for (const response of responses) branches.push(opponentEscapeRow(s, response, ratOf('1/' + responses.length), request));
+          if (!responses.length) add(endpoint(ratOf(1), arrive(s), ['arrival']));
+          for (const response of responses) add(opponentEscapeRow(s, response, ratOf('1/' + responses.length), request));
         }
         return out;
       }
@@ -352,15 +382,15 @@ function ngMdpCreateGameAdapter(graph, profile, knowledge, runtime) {
       let trans = options.filter(a => node(a.techniqueId).ty !== 'submissions');
       if (challenge) { const eligible = trans.filter(poolAllows); if (eligible.length) trans = eligible; }
       if (!subs.length && !trans.length) {
-        branches.push(endpoint(ratOf(1), null, ['terminal'], classify(s, 'reset', 'no-action-reset', request))); return out;
+        add(endpoint(ratOf(1), null, ['terminal'], classify(s, 'reset', 'no-action-reset', request))); return out;
       }
       // O1 (v1.300.2; the owner's ruling U209 a): with finishes only, a finish every time (1, it was .9), as the game's
       // `_oppFinishChance` (app.src.jsx); so no positional row is drawn from a finish there (it was the other 10%)
       const pf = ratOf(subs.length ? trans.length ? Math.max(.18, Math.min(.85, .34 + value(n, s.role, true) * .55)) : 1 : 0);
-      for (const a of subs) branches.push(endpoint(ngMdpDiv(pf, ratOf(subs.length)), defend(s, node(a.techniqueId)), ['opponent-submission', 'enter-defense']));
+      for (const a of subs) add(endpoint(ngMdpDiv(pf, ratOf(subs.length)), defend(s, node(a.techniqueId)), ['opponent-submission', 'enter-defense']));
       trans.sort((a,b) => value(node(b.destinationId || b.techniqueId), s.role, true) - value(node(a.destinationId || a.techniqueId), s.role, true));
       const fallback = trans.slice(0, 3);
-      for (const a of fallback) branches.push(...opponentPositionalRows(s, a, ngMdpDiv(ngMdpSub(ratOf(1), pf), ratOf(fallback.length)), request));
+      for (const a of fallback) for (const b of opponentPositionalRows(s, a, ngMdpDiv(ngMdpSub(ratOf(1), pf), ratOf(fallback.length)), request)) add(b, a.techniqueId);
       return out;
     }
     const actions = hand(s, s.role, request);

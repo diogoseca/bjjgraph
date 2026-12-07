@@ -700,12 +700,14 @@
     ],
     "clips": [
       {
-        "id": "gWfgCEvGZTo",
-        "title": "BJJ | How To Hitchhiker Armbar Escape",
-        "channel": "Evolve Mixed Martial Arts",
-        "duration": 58,
+        "id": "nli8iLuPFKA",
+        "title": "Basic Armbar Escape: Hitchhiker Breakdown",
+        "channel": "BlackBeltJohnny",
+        "duration": 194,
         "vertical": false,
-        "front": true
+        "start": 54,
+        "front": true,
+        "verified": "2026-12-02"
       },
       {
         "id": "kNdKfUdgO4I",

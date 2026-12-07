@@ -46,6 +46,16 @@ description: "Master the Double Sleeve to Lasso guard transition in BJJ. Learn g
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "Easy Lasso Guard Prevention and Counter",
+      "description": "Double Sleeve to Lasso film study: Easy Lasso Guard Prevention and Counter.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/C2mC8OiW7_s/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/C2mC8OiW7_s",
+      "url": "https://www.youtube.com/watch?v=C2mC8OiW7_s",
+      "duration": "PT138S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "Lasso \u0026 Spider Guard Defense | Technique Breakdown",
       "description": "Double Sleeve to Lasso film study: Lasso \u0026 Spider Guard Defense | Technique Breakdown.",
       "thumbnailUrl": "https://i.ytimg.com/vi/GOzoDB10XkY/hqdefault.jpg",
@@ -102,6 +112,14 @@ From a systems perspective, the Double Sleeve to Lasso transition serves as a cr
 
 <p class="section-subtitle">Watch Double Sleeve to Lasso in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=C2mC8OiW7_s)
+
+<p class="clip-credit"><strong>Easy Lasso Guard Prevention and Counter</strong> · 2:18 · <a href="https://www.youtube.com/watch?v=C2mC8OiW7_s" rel="noopener">Watch on YouTube</a></p>
+
+</div>
 
 <div class="film-clip">
 

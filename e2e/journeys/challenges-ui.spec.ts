@@ -395,6 +395,8 @@ test.describe("Challenges UI", () => {
       // Master the game's corridor opens at the belt you wear (Black here), the earlier ones one press away; the Path drew all five
       await expect(page.locator("[data-practice-page] .ng-track-card[data-track='black']"), "Enter on the row opens the corridor").toHaveCount(1);
       // L1 (v1.290.0): the corridor sits folded under "Belt lessons", the list's last row; the keyboard opens it there first
+      // (PUX1: the page opens on its first card once the plan is in, the list behind ≡: Tab to ≡ and Enter, the keyboard's way)
+      if (await page.locator("[data-master-dock]").isVisible()) { await tabTo("[data-master-list]", "≡, the list"); await page.keyboard.press("Enter"); }
       const belts = await tabTo("[data-master-belts]", "Belt lessons");
       await page.keyboard.press("Enter");
       await expect(belts, "Enter unfolds the shelf").toHaveAttribute("aria-expanded", "true");

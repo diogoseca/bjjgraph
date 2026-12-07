@@ -39,6 +39,10 @@ const CLASSIC = { answerMode: "classic" } as const
 // L1-R2 (the second reader of PR #434, its point 9): the count line sits inside the folded "Session details & queue"; it is
 // read with the fold open (opened by its own summary), and the fold is put back as it was
 async function inDetails(page: any, read: () => Promise<void>) {
+  // PUX1: with a card open the fold is on the list, behind ≡: there and back, the list's button bringing the card again
+  // (only when there is one to open: a finished session's list is where the player is then)
+  const listed = (await page.locator("[data-master-dock]").isVisible()) && !(await page.locator("[data-practice-details]").isVisible());
+  if (listed) await journey(page).masterList();
   const d = page.locator("[data-practice-details]");
   const was = await d.evaluate((el: HTMLDetailsElement) => el.open);
   if (!was) { await d.locator("> summary").scrollIntoViewIfNeeded(); await d.locator("> summary").click(); }
@@ -46,6 +50,7 @@ async function inDetails(page: any, read: () => Promise<void>) {
   await expect(page.locator('[data-session-section="Practice"]'), "the count line is visible").toBeVisible();
   await read();
   if (!was) { await d.locator("> summary").click(); await expect(d).not.toHaveAttribute("open", ""); }
+  if (listed && await page.locator("[data-master-start]").isEnabled()) await journey(page).startMaster();
 }
 async function setup(page: any, seed: { due: number, answered: number }, beforeOpen?: () => Promise<void>) {
   const j = journey(page, CLASSIC);
@@ -93,6 +98,9 @@ async function openPractice(j: any, cold = false) {
 /** A measured mouse press on a deck control, scrolled into the pane first: the pane chose the row. */
 async function press(page: any, j: any, sel: string, what: string) {
   await expect(page.locator(sel)).toHaveCount(1, { timeout: 5_000 });
+  // PUX1: while a card is open the list (the session's details with it) waits behind ≡; a list target not on screen then
+  // is reached the way a player reaches it, ≡ first
+  if (sel !== "[data-master-list]" && await page.locator("[data-master-dock]").isVisible() && !(await page.locator(sel).first().isVisible())) await j.masterList();
   await page.locator(sel).scrollIntoViewIfNeeded();
   await j.clickByMouse(sel, what);
 }

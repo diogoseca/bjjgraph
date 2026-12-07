@@ -192,6 +192,16 @@ description: "Learn to recover the underhook from flattened half guard bottom. S
     {
       "@type": "VideoObject",
       "position": 1,
+      "name": "Half Guard: Regaining the Underhook",
+      "description": "Underhook Recovery from Flattened (Attacker) film study: Half Guard: Regaining the Underhook.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/zrfHKezxtas/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/zrfHKezxtas?start=53",
+      "url": "https://www.youtube.com/watch?v=zrfHKezxtas",
+      "duration": "PT261S"
+    },
+    {
+      "@type": "VideoObject",
+      "position": 2,
       "name": "Recovering Underhook in Half Guard",
       "description": "Underhook Recovery from Flattened (Attacker) film study: Recovering Underhook in Half Guard.",
       "thumbnailUrl": "https://i.ytimg.com/vi/Hq7lPJmjXvU/hqdefault.jpg",
@@ -222,6 +232,14 @@ As the bottom player in flattened half guard, recovering the underhook is your h
 
 <p class="section-subtitle">Watch Underhook Recovery from Flattened (Attacker) in action — curated instructionals</p>
 
+
+<div class="film-clip">
+
+![](https://www.youtube.com/watch?v=zrfHKezxtas&start=53)
+
+<p class="clip-credit"><strong>Half Guard: Regaining the Underhook</strong> · 4:21 · <a href="https://www.youtube.com/watch?v=zrfHKezxtas&t=53s" rel="noopener">Watch on YouTube from 0:53</a></p>
+
+</div>
 
 <div class="film-clip">
 
