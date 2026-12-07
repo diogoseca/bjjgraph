@@ -111,7 +111,7 @@ test("1440 by mouse: ⋮ is the row's one control; its menu's Rename, Duplicate,
   await j.clickByMouse(dots, "⋮");
   await expect(page.locator(menuSel(S.id))).toBeVisible();
   await expect(page.locator(dots)).toHaveAttribute("aria-expanded", "true");
-  expect(await page.locator(`${menuSel(S.id)} [data-list-menu-item]`).allTextContents()).toEqual(["Rename", "Duplicate", "Share link", "Delete"]);
+  expect(await page.locator(`${menuSel(S.id)} [data-list-menu-item]`).allTextContents()).toEqual(["Practice this list", "Rename", "Duplicate", "Share link", "Delete"]);   // LISTDECK1 (v1.375.0) leads it: list-deck.spec.ts
   await menuWhole(page, S.id, 1440, 900, false, "1440");
 
   // Rename: today's editor, focused and selected; Enter saves; focus back on ⋮
