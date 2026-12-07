@@ -24807,3 +24807,6 @@ regenerated from scratch; exit 0):
   measured before the merge. The ceiling moved to that measured use in its own commit; 26,727 B remain under the owner's
   600,000.
 - **First-hand:** core 412,576 B gzip, total 445,646 B (warn band: over the 365,000 target, under the 465,000 action).
+- **Re-checked after merging dev `d2c260845` (v1.377.0, METER2: no neural file) and the re-version to v1.383.0:** eager
+  393,310 B (+1 B, the baked version string), deferred unchanged at 573,273 B; list-deck and lists-menu 9 of 9;
+  `ci:validate` 29 of 29; the census app rows re-seeded again (the four model-bound bundles only, a new sha each).
