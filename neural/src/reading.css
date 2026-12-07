@@ -152,12 +152,12 @@ article>:is(.also-known-as,.often-confused-with)>em { display:none; }
 .ng-reader [data-reader-media-slot]:empty { display:none; }
 /* UXLAB #88, #91 (owner, 2026-12-04): the index is a band between the map's search and the controls at its foot (reader.src.js, the
    band's one writer). Its rows scroll inside it with no scrollbar; an edge fades only while there is more that way (`indexFade`). */
-.ng-reader-toc { position:fixed;z-index:6;width:200px;box-sizing:border-box;overflow-x:hidden;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:none;touch-action:pan-y;cursor:auto;background:none;border:0;box-shadow:none;padding:0;color:#d6def0;font:13px/1.4 "Plus Jakarta Sans",sans-serif;text-shadow:1px 0 #111726,-1px 0 #111726,0 1px #111726,0 -1px #111726; }
+.ng-reader-toc { position:fixed;z-index:6;width:200px;box-sizing:border-box;overflow-x:hidden;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:none;touch-action:pan-y;cursor:auto;background:none;border:0;box-shadow:none;padding:0 0 5px;color:#d6def0;font:13px/1.4 "Plus Jakarta Sans",sans-serif;text-shadow:1px 0 #111726,-1px 0 #111726,0 1px #111726,0 -1px #111726; }
 .ng-reader-toc::-webkit-scrollbar { display:none; }
-.ng-reader-toc[data-toc-fade] { -webkit-mask-image:var(--toc-fade);mask-image:var(--toc-fade); }
-.ng-reader-toc[data-toc-fade=t] { --toc-fade:linear-gradient(to bottom,transparent,#000 22px); }
-.ng-reader-toc[data-toc-fade=b] { --toc-fade:linear-gradient(to bottom,#000 calc(100% - 28px),transparent); }
-.ng-reader-toc[data-toc-fade=tb] { --toc-fade:linear-gradient(to bottom,transparent,#000 22px,#000 calc(100% - 28px),transparent); }
+/* one mask, its two ends set by the attribute's letters ("t", "b", "tb"): 22px at the top, 28px at the foot, none where 0 */
+.ng-reader-toc[data-toc-fade] { --f:linear-gradient(#0000,#000 var(--t,0px),#000 calc(100% - var(--b,0px)),#0000);-webkit-mask-image:var(--f);mask-image:var(--f); }
+[data-toc-fade*=t] { --t:22px; }
+[data-toc-fade*=b] { --b:28px; }
 .ng-reader-toc[hidden] { display:none!important; }
 .ng-reader-toc h2 { margin:0 8px 8px;font:600 16px/1.25 "Space Grotesk",sans-serif;color:#f0f3fa; }
 /* UXLAB #92, #94, #95: the name leads; the seat's word follows in a quieter face, and the origin is a subtitle under both. The meter's
@@ -167,9 +167,12 @@ article>:is(.also-known-as,.often-confused-with)>em { display:none; }
 /* U9 b: each row's opacity follows how much of its part is in view (syncIndex, 0.35 to 0.85). */
 .ng-reader-toc-row { display:flex;align-items:center;gap:2px;transition:opacity .3s ease; }
 .ng-reader-toc-row .ng-section-eye { color:#8b97b0; }
-/* UXLAB #91: a 34px pitch (20px line, 7px above and below). The link fills its row, so the whole pitch is its target and no two
-   targets overlap; the index stands only past 1,350px of free width, where 24px is the pane's control figure (WCAG 2.2 AA 2.5.8). */
-.ng-reader-toc-row a { min-height:34px;display:flex;align-items:center;box-sizing:border-box;padding:7px 8px;line-height:20px;color:inherit!important;transition:none;overflow-wrap:anywhere;text-decoration:none; }
+/* UXLAB #91: rows that LOOK 34px apart (20px line, 7px above and below), each a 44px tap zone, v1.228.0's minimum (U260 a, owner
+   2026-12-07): the link's hit area runs 5px past its box above and below (`::before`), so two neighbours share 10px at their
+   seam, where the lower row, painted later, takes the press. The index's own 5px at its foot keeps the last row's zone inside it
+   (no overflow, so no fade). */
+.ng-reader-toc-row a { position:relative;min-height:34px;display:flex;align-items:center;box-sizing:border-box;padding:7px 8px;line-height:20px;color:inherit!important;transition:none;overflow-wrap:anywhere;text-decoration:none; }
+.ng-reader-toc-row a::before { content:"";position:absolute;inset:-5px 0; }
 .ng-reader-toc-row a:hover { text-decoration:underline;text-underline-offset:3px; }
 .ng-reader-toc-row[data-collapsed=true] a:hover { color:inherit!important; }
 .ng-reader[data-reference] .ng-reader-head { justify-content:flex-start; }

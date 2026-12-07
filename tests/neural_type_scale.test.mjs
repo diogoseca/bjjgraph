@@ -21,7 +21,7 @@ import { knowledgeSource } from "./_knowledge_profile_harness.mjs";
 //
 // THREE COUPLINGS, one question each:
 //   1. the announcer must read BELOW the name, at every breakpoint;
-//   2. the draw, `richLabel` and `_labelWidthPx` must all read `nameFontPx()` — that trio was
+//   2. the draw, `richLabel` and `_labelWidthPx` must all read `nameFontPx(n)` — that trio was
 //      hand-copied literals, and `dual-pair.spec.ts` measures `_labelWidthPx`, NOT the render, so
 //      a drift there mis-frames the phone with every existing test still green (CLAUDE.md 6.5);
 //   3. the template's inline size is a first-frame guess and must stay a plain literal, because
@@ -186,17 +186,40 @@ test("the phone keeps the label size its width bound was measured at", () => {
   );
 });
 
+// U261 a (owner, 2026-12-07): "on a phone the current name is 22.5 px when it fits the screen, else 18". The fit is
+// `_labelWidthPx` at 22.5 against the room a phone's framing leaves it (`rollCamTarget`: the orb's margin, the pair's widest
+// orb drawn twice at the roll's zoom, the gap and the edge's 12px). The widths here are stubbed so the rule itself is read;
+// the drawn sizes and the 320px bound on the real names are dual-pair.spec.ts, map-names.spec.ts and phone-name-fit.spec.ts.
+// MUTANTS (each red here after a clean control): the fit's comparison inverted; the orb term dropped (the 1px-over case).
+test("a phone draws a name that fits at 22.5px and one that would run off at 18px", () => {
+  const a = at(390);
+  a.graphW = 4000;
+  a.nodes = [{ idx: 0, r: 20, pi: 1 }, { idx: 1, r: 24, pi: 0 }];
+  let wide = 0;
+  a._labelWidthPx = (_n, px) => { assert.equal(px, 22.5, "the fit is measured at the size it would be drawn at"); return wide; };
+  const orb = 2.56 * 24 * Math.max(0.4, Math.min(1, 2 * a.ROLL_ZOOM)) * a.W / a.graphW / a.ROLL_ZOOM;
+  const room = a.W - a.NG_LABEL_LEFT_MIN - 23 - orb;
+  wide = room - 1;
+  assert.equal(a.nameFontPx(a.nodes[0]), 22.5, "a name 1px inside its room is drawn at 22.5px");
+  wide = room + 1;
+  assert.equal(a.nameFontPx(a.nodes[0]), 18, "a name 1px past its room (the pair's wider orb counted) is drawn at 18px");
+  assert.equal(a.nameFontPx(), 18, "with no node to measure, the bound");
+  a.W = 1024;
+  assert.equal(a.nameFontPx(a.nodes[0]), 30, "a computer's name is 30px whatever its length");
+});
+
 test("the draw, richLabel and _labelWidthPx all read nameFontPx() — no hand-copied mirrors", () => {
   // CLAUDE.md 6.5: `_labelWidthPx` is a MEASUREMENT of what the draw will do, and dual-pair.spec.ts
   // reads the measurement rather than the render — so a literal re-appearing at any of these three
   // sites is invisible to every other gate in the repo.
   const sites = [
-    [/const namePx = focused \? this\.nameFontPx\(\) : 15;/, "pair-group draw"],
+    // U261 a (2026-12-07): the size is the NODE's on a phone, so each site passes the node it draws
+    [/const namePx = focused \? this\.nameFontPx\(n\) : 15;/, "pair-group draw"],
     [
-      /const rNamePx = big \? this\.nameFontPx\(\) : 13;/,
+      /const rNamePx = big \? this\.nameFontPx\(n\) : 13;/,
       "richLabel big branch",
     ],
-    [/const px = this\.nameFontPx\(\);/, "_labelWidthPx"],
+    [/_labelWidthPx\(n, px = this\.nameFontPx\(n\)\) \{/, "_labelWidthPx"],
   ];
   for (const [re, what] of sites) {
     assert.equal(

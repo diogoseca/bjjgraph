@@ -1,5 +1,7 @@
 import { expect, test, type Page } from "@playwright/test"
 import { journey } from "../dsl"
+import { readFileSync } from "node:fs"
+import { resolve } from "node:path"
 
 /**
  * v1.254.0 (owner, 2026-11-10), three notes on the dev preview:
@@ -12,7 +14,7 @@ import { journey } from "../dsl"
  * legend (the key and the win bar) moved from the bottom left, where the player's controls stand now, to the bottom right,
  * right-aligned; it shows for its first 3 s of the map's frames, fades over 0.6 s, and is then hidden (visibility, so out of the
  * accessibility tree; it never took a press) for the rest of the visit, the map alone included. A once-per-visit flag
- * (`_legendGone`, `updateUiShift`), never a replayed animation. So note 2's step-aside is gone with the bar's place in the index's
+ * (`_legendAt`, the first frame's time, `updateUiShift`), never a replayed animation. So note 2's step-aside is gone with the bar's place in the index's
  * column, and note 1 holds only inside those 3 s (the key still shows on the map alone and stays away on a revealed node).
  *
  * THE CLAIMS, by mouse and by touch:
@@ -195,6 +197,50 @@ for (const [width, height, touch] of [[390, 631, true], [1440, 900, false]] as [
   })
 }
 
+/**
+ * IN ITS 3 S THE LEGEND GIVES WAY TO THE SHARE CUE WHERE THE TWO MEET (UXLAB #35; v1.366.0 reads the meeting as one comparison:
+ * both stand at the bottom right and the cue is never below the legend's foot, so the legend's top above the cue's foot is a
+ * meeting). Arrived on a shared link (a computer's drawer, opened on the shared list, shut by its ✕), with the cue up inside
+ * the legend's first 3 s of frames: on a computer the cue's corner is the legend's (bottom 24 and 30), so the legend is away; on a
+ * phone the cue stands above it (bottom 84), so the legend shows.
+ * MUTANT (red here by name after a clean control): the give-way dropped, only the 3 s read ("1440x900: the legend is away
+ * while the cue is in its corner").
+ */
+for (const [width, height, touch] of [[1440, 900, false], [390, 844, true]] as [number, number, boolean][]) {
+  test.describe(`a shared link, ${width}x${height}`, () => {
+    test.use({ viewport: { width, height }, hasTouch: touch, isMobile: touch })
+    test(`in its 3 s the legend gives way to the share cue only where they meet (${width}x${height})`, async ({ page }) => {
+      const j = journey(page)
+      await j.boot("/")
+      await j.land("Mount Top")
+      const code = await page.evaluate(() => {
+        const a = (window as W).__neural, ids = (a.adj[a.currentPos] || []).map((i: number) => a.nodes[i])
+          .filter((x: W) => x && typeof x.o === "number" && (x.ty === "transitions" || x.ty === "submissions")).slice(0, 3).map((x: W) => x.id)
+        const lid = a.newList(); for (const id of ids) a.addToList(id, lid)
+        return a.listShareCode(lid)
+      })
+      // the production `/l/* /l.html 200` rewrite (share-camera.spec.ts)
+      const shell = readFileSync(resolve(__dirname, "../../source/public/l.html"))
+      await page.route("**/l/*", (r) => r.fulfill({ status: 200, contentType: "text/html; charset=utf-8", body: shell }))
+      await j.boot(`/l/${code}`)
+      // a computer opens the drawer on the shared list, and the cue waits while the drawer owns its corner: its button shuts it
+      await j.advance(50)
+      if (await page.evaluate(() => !!(window as W).__neural.deckShown)) await j.clickByMouse(".ng-explorer-close", "the drawer's close")
+      const read = () => page.evaluate(() => {
+        const a = (window as W).__neural, box = a.legendRef.current.parentElement as HTMLElement, cue = a.shareCueRef.current as HTMLElement
+        const lr = box.getBoundingClientRect(), cr = cue.getBoundingClientRect()
+        return { cue: cr.height > 0, meet: cr.height > 0 && lr.left < cr.right && lr.right > cr.left && lr.top < cr.bottom && lr.bottom > cr.top,
+          away: box.hasAttribute("data-away"), t: a.now - (a._legendAt || a.now) }
+      })
+      await expect.poll(async () => { await j.advance(50); return (await read()).cue }, { message: "premise: the share cue is up" }).toBe(true)
+      const r = await read()
+      expect(r.t, "premise: inside the legend's first 3 s").toBeLessThan(3)
+      if (touch) expect([r.meet, r.away], `${width}x${height}: the cue stands above the legend, and the legend shows`).toEqual([false, false])
+      else expect([r.meet, r.away], `${width}x${height}: the legend is away while the cue is in its corner`).toEqual([true, true])
+    })
+  })
+}
+
 // Red-proof (v1.254.0, on the served bundle against green baselines; each killed at the named claim):
 //   tests/artifacts/neural_app_mutants.mjs
 //     key-shows-over-article ... `_mapAlone` without the article ......... a node revealed: the key is away
@@ -203,8 +249,8 @@ for (const [width, height, touch] of [[390, 631, true], [1440, 900, false]] as [
 //     search-icon-over-drawer / search-no-focus (390 by touch) ............. a press opens the drawer
 //     slash-own-path ("/" off the seam) .................................... "/" takes the same seam
 //     search-phone-seat-lost (neural.css) .................................. 6px right of the drawer button
-//   UXLAB #9/#35 (1.358.0), each alone on the served bundle (agent A's rounds, 4 Dec): the flag never set (`_legendGone` stays
-//   false) ... past 3 s the legend is hidden; the flag cleared in free roam ... the map alone does not bring the legend back;
+//   UXLAB #9/#35 (1.358.0), each alone on the served bundle (agent A's rounds, 4 Dec): the flag never set (since 1.366.0 the time
+//   never read: `_legendAt` taken every frame) ... past 3 s the legend is hidden; the flag cleared in free roam ... the map alone does not bring the legend back;
 //   `left:38px` back in the template ... 38px from the right; the key's align-items dropped ... right-aligned (each row's word).
 //   (v1.254.0's bar-never-away / bar-clearance-lost / bar-away-sticks mutants retired with the bar's step-aside, UXLAB #35.)
 // UNGUARDED: reader.src.js's execution-label occupied list naming `.ng-search` (no journey frames a travelling name there).

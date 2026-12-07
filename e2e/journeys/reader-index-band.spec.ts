@@ -8,7 +8,10 @@ import { journey } from "../dsl"
  * The index stood at the reader's own top and ran to the article's end, its rows 44px apart (v1.228.0's 44px minimum) with a
  * scrollbar down its side. Now (the lab's #88 took the rows to 28px, its #91 back up to 34px):
  *  - its top is 12px under the lowest control at the top of its column (the drawer button and search), measured, not assumed;
- *  - its rows are 34px apart, the whole pitch the row's target (no overlap with the next), and 8px of air under its heading;
+ *  - its rows are 34px apart, each row's box its whole pitch, and 8px of air under its heading; each row's PRESS ZONE is 44px
+ *    (U260 a, owner 2026-12-07: "the rows LOOK 34 px apart, and each keeps a tap zone of at least 44 px"): its link's hit area
+ *    runs 5px past its box above and below, so neighbours share 10px at their seam, where the lower row (painted later) takes
+ *    the press, and the first and last rows answer 5px past the list's ends (the second test);
  *  - it shows no scrollbar; it fades at an edge only while there is more to scroll that way (`data-toc-fade`: t, b, tb, or none);
  *  - its foot is the reader's bottom reserve, or 12px over a map control in that corner (`[data-map-foot]`, the seam the
  *    bottom-left controls join; none on dev today, so the reserve is the foot here).
@@ -45,7 +48,7 @@ test("the index sits 12px under the search, its rows 34px apart, no scrollbar, a
   expect(tall.top - tall.controls, `12px under the search (and the drawer button) ${JSON.stringify(tall)}`).toBeCloseTo(12, 0)
   expect(tall.rows[0][0] - tall.h2, "8px of air under the heading").toBeCloseTo(8, 0)
   for (let i = 1; i < tall.rows.length; i++) expect(tall.rows[i][0] - tall.rows[i - 1][0], `row ${i} is 34px under row ${i - 1}`).toBeCloseTo(34, 0)
-  for (const [, h] of tall.rows) expect(h, "each row's target is its whole pitch").toBeCloseTo(34, 0)
+  for (const [, h] of tall.rows) expect(h, "each row's box is its whole pitch").toBeCloseTo(34, 0)
   expect([tall.bar, tall.barStyle], "no scrollbar").toEqual([0, "none"])
   expect(tall.over, "premise: at 1440x900 every row fits").toBeLessThanOrEqual(0)
   expect([tall.fade, tall.mask], "no fade with nothing to scroll").toEqual([null, "none"])
@@ -91,4 +94,48 @@ test("the index sits 12px under the search, its rows 34px apart, no scrollbar, a
     return { inView: r.top >= 0 && r.bottom <= innerHeight, hit: !!e && el.contains(e) }
   })
   expect(last, "the last row is on screen and owns its point").toEqual({ inView: true, hit: true })
+})
+
+/**
+ * U260 a (owner, 2026-12-07): THE ROWS LOOK 34PX APART AND EACH KEEPS A 44PX TAP ZONE. By the page's own hit-testing
+ * (`elementFromPoint`), near each row's edges: alone (its neighbours taking no press) every row answers from 4.5px above its box
+ * to 4.5px below it and not at 6px, a 44px zone; with every row live, 4px above a row is that row (the seam's lower row), 4px
+ * under the last is the last (the index's 5px foot keeps its zone inside it), and every point down the list answers a row
+ * (no dead seam). MUTANTS (each red here by name after a clean control): the link's `::before` dropped ("alone, row 0 answers
+ * 44px"); its inset -3px ("alone, ..."); the index's 5px foot dropped (first test: "every row fits", the zone overflowing it).
+ */
+test("each index row keeps a 44px press zone though the rows look 34px apart (U260 a)", async ({ page }) => {
+  const j = journey(page)
+  await j.boot("/Positions/Side-Control/Bottom", { beforeNavigate: async () => { await page.route("**/static/neural/content/*.json", route => route.continue()) } })
+  await expect(page.locator('[data-reader][data-reader-ready="true"]')).toBeVisible()
+  await expect(page.locator(".ng-reader-toc"), "premise: the index stands beside the grid").toBeVisible()
+  await j.readerLayoutSettled(); await j.advance(50)
+  const zones = await page.evaluate(() => {
+    const rows = [...document.querySelectorAll(".ng-reader-toc-row a")] as HTMLElement[]
+    const hit = (x: number, y: number) => { const e = document.elementFromPoint(x, y); return rows.findIndex((r) => !!e && r.contains(e)) }
+    // alone: every other ROW taking no press (its line and all in it, not only its link: the line is painted over the rows
+    // before it, and its link sets its own pointer-events)
+    const lines = rows.map((r) => [r.closest(".ng-reader-toc-row") as HTMLElement, ...r.closest(".ng-reader-toc-row")!.querySelectorAll<HTMLElement>("*")])
+    const alone = rows.map((el, i) => {
+      const kept: [HTMLElement, string][] = []
+      lines.forEach((o, k) => { if (k !== i) for (const e of o) { kept.push([e, e.style.pointerEvents]); e.style.pointerEvents = "none" } })
+      const r = el.getBoundingClientRect(), x = r.left + 24
+      const out = { i, box: r.height, in: [hit(x, r.top - 4.5), hit(x, r.bottom + 4.5)], out: [hit(x, r.top - 6), hit(x, r.bottom + 6)] }
+      for (const [e, v] of kept) e.style.pointerEvents = v
+      return out
+    })
+    const live = rows.map((el, i) => { const r = el.getBoundingClientRect(); return hit(r.left + 24, r.top - 4) === i })
+    const last = rows[rows.length - 1].getBoundingClientRect(), first = rows[0].getBoundingClientRect()
+    const dead: number[] = []
+    for (let y = first.top - 4.5; y <= last.bottom + 4.5; y += 1) if (hit(first.left + 24, y) < 0) dead.push(y)
+    return { n: rows.length, alone, live, lastBelow: hit(last.left + 24, last.bottom + 4) === rows.length - 1, dead }
+  })
+  expect(zones.n, "premise: the real article gives the index its rows").toBeGreaterThan(8)
+  for (const z of zones.alone) {
+    expect(z.box, `premise: row ${z.i} looks 34px tall`).toBeCloseTo(34, 0)
+    expect([z.in, z.out], `alone, row ${z.i} answers 44px: 4.5px past its box above and below, not 6px`).toEqual([[z.i, z.i], [-1, -1]])
+  }
+  expect(zones.live.every(Boolean), `with every row live, 4px above a row is that row (the seam's lower row) ${JSON.stringify(zones.live)}`).toBe(true)
+  expect(zones.lastBelow, "4px under the last row is the last row").toBe(true)
+  expect(zones.dead, "every point down the list answers a row").toEqual([])
 })

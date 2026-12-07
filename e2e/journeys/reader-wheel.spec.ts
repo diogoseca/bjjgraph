@@ -7,17 +7,19 @@ import { journey } from "../dsl"
  *
  * The hand's row took every wheel over it (v1.123.0: a vertical wheel cannot scroll a sideways row in any browser, so the row
  * mapped deltaY to its glide), and in the reader that row sits in the middle of a page that scrolls: reading down the article
- * with the wheel stopped dead on it and slid the cards sideways instead. Now the row reads the wheel's direction: where a box
- * above it scrolls vertically (the reader), a vertical wheel is the page's (no preventDefault, no glide) and only an across wheel
- * (a trackpad's swipe, Shift+wheel) glides the row; where nothing above scrolls, deltaY still glides it (v1.123.0). One writer of
- * the row's scrollLeft either way: `_trayGlideBy` (§6.5).
+ * with the wheel stopped dead on it and slid the cards sideways instead. Now, in the reader, the wheel's direction is read: a
+ * vertical wheel over the row is the page's, and the reader keeps it from the row (its capture listener on its own root stops it
+ * on the way down: no preventDefault, no glide, so the reader scrolls), while an across wheel (a trackpad's swipe, Shift+wheel)
+ * goes on to the row and glides it; where nothing above scrolls (no reader, or a page too short to scroll), deltaY still glides
+ * it (v1.123.0, the app's own handler, dev's). One writer of the row's scrollLeft either way: `_trayGlideBy` (§6.5). The rule is
+ * the reader's, deferred with it (reader.src.js; v1.366.0 moved it out of the app's first payload).
  *
  * THE CLAIMS, by a real mouse wheel at 1440x900 on a page whose hand overflows (Closed Guard bottom):
  *  - a vertical wheel over the row scrolls the reader down and leaves the row where it was, with no glide under way;
  *  - an across wheel over the row glides it, and leaves the reader where it was.
- * Mutants, red here by name: the ancestor test removed (the row glides on deltaY again): "a vertical wheel over the moves
- * scrolls the page"; the across branch dropped (only deltaY read, so an across wheel goes unhandled and the browser scrolls the
- * row itself): "an across wheel glides the row (the app's glide ...)".
+ * Mutants, red here by name: the reader's listener removed (the row glides on deltaY again): "a vertical wheel over the moves
+ * scrolls the page"; the listener stopping every wheel, the direction not read (an across wheel never reaches the row): "an
+ * across wheel moves the row".
  */
 const at = (page: Page) => page.evaluate(() => {
   const a = (window as any).__neural, row = a.optionsRef.current as HTMLElement, r = row.getBoundingClientRect()

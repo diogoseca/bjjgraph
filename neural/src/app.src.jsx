@@ -62,12 +62,14 @@ const NG_LAND_ANSWER_STEPS = Object.freeze([
   Object.freeze({ correct: 0.02, wrong: -0.02, trap: -0.04 }),
   Object.freeze({ correct: 0.01, wrong: -0.01, trap: -0.02 }),
 ]);
+// UXLAB #87 (owner, 2026-12-04: "the current place's name and role stand out"): the name's growth (`nameFontPx`: 24 -> 30px, and a
+// phone's 18 -> 22.5 where it fits), and the current place's ROLE line (the canvas sub-line, "BOTTOM", "FINISHING") x1.3 at weight 800,
+// letter-spaced: 11 -> 14.3px in the single label, 12 -> 15.6px in the pair's group. Every width that lays it out (the star's x, the
+// block's width, the claims, `_labelWidthPx`) is measured at that size, with that spacing (`draw`).
+const NG_NAME_FIT = 22.5, NG_ROLE_PX = [14.3, 15.6], NG_ROLE_LS = "0.6px";
 // The option tray's own horizontal inset, both ends (`updateUiShift` writes it; the pane's reserve is
 // added on the left only). The template's inline 24px is the same value for the first paint.
 const NG_TRAY_INSET = 24;
-// UXLAB #9, #35 (owner, 2026-12-04: "Legend: 3 s, then fades away"; "bottom right, shown once"): how long the map's legend (the key and
-// the win bar) shows from the map's first frame, once a visit (`updateUiShift`, its one writer). It then fades (.6s, helmet.html).
-const NG_LEGEND_SEC = 3;
 // The drawer search draws its first 40 rows on a keystroke and the rest as the list scrolls (`_renderSearch`, v1.257.0).
 // Pinned by e2e/journeys/search-rank.spec.ts, which also holds the per-keystroke budget this was sized for.
 const NG_SEARCH_PAGE = 40;
@@ -942,18 +944,22 @@ class Component extends DCLogic {
   //                  not worth 1px of type. On a phone the rank is restored by the announcer
   //                  alone, which drops further there — see `_applyTypeScale`.
   // UXLAB #87 (owner, 2026-12-04: "the current place's name and role stand out"): the wide step went from 24px to 30px (x1.25,
-  // `NG_NAME_K`). The narrow one stays at 18: it is the measured bound above (320px admits at most 19px before dual-pair.spec.ts's
-  // `labelRight < W` goes red; tests/neural_type_scale.test.mjs pins `<= 19`), and the lab's 22.5px is past it. An open question.
-  NG_NAME_K = 1.25;
+  // x1.25). The narrow one grows the same x1.25, to 22.5px (`NG_NAME_FIT`), for a NAME THAT FITS (U261 a, owner 2026-12-07: "22.5 px
+  // when it fits the screen, 18 px only for a name that would run off"): 18 stays the bound above for the rest (`nameFontPx`).
+  // (The role line's sizes and spacing, `NG_ROLE_PX` and `NG_ROLE_LS`, and `NG_NAME_FIT` are module constants: no spec reads them.)
   NG_NAME_PX = 30;
   NG_NAME_PX_NARROW = 18;
-  // ...and the current place's ROLE line (the canvas sub-line, "BOTTOM", "FINISHING"): x1.3 at weight 800, letter-spaced. Every
-  // width that lays it out (the star's x, the block's width, the claims) is measured at that size, with that spacing (`draw`).
-  NG_ROLE_K = 1.3;
-  NG_ROLE_LS = "0.6px";
   /** The size the graph draws the CURRENT STATE's name at. The draw, `richLabel` and
-   *  `_labelWidthPx` all read this; never re-type the number. */
-  nameFontPx() { return this.isMobile() ? this.NG_NAME_PX_NARROW : this.NG_NAME_PX; }
+   *  `_labelWidthPx` all read this; never re-type the number.
+   *  ON A PHONE IT IS THE NODE'S (U261 a): 22.5px where that name fits the room a phone's framing gives it, else 18. The room is
+   *  the screen less the orb's margin (`NG_LABEL_LEFT_MIN`), the pair's widest drawn orb twice (at the roll's zoom, the closest the
+   *  camera frames: `rollCamTarget`), the 11px gap and the draw's 12px at the right edge; the width is `_labelWidthPx` at 22.5,
+   *  the widest of its rows. A node no name is asked for, 18 (dual-pair.spec.ts and map-names.spec.ts hold 320px). */
+  nameFontPx(n) {
+    // the orb drawn at the roll's zoom: `rollCamTarget`'s `rDrawn` (x1.28) at vw = graphW x ROLL_ZOOM, twice (2.56)
+    return !this.isMobile() ? this.NG_NAME_PX : n && this._labelWidthPx(n, NG_NAME_FIT) + 2.56 * Math.max(n.r, (this.nodes[n.pi] || n).r) * Math.max(0.4, Math.min(1, 2 * this.ROLL_ZOOM)) * this.W / this.graphW / this.ROLL_ZOOM + this.NG_LABEL_LEFT_MIN + 23 <= this.W ? NG_NAME_FIT : this.NG_NAME_PX_NARROW;
+  }
+
   /** The announcer is a STATUS LINE and must read below the name of the state it describes.
    *  Kept a full step down at both widths (30/18 and 18/15 = 1.67x and 1.2x since UXLAB #87, plus a weight step,
    *  700 against 600). Pinned by tests/neural_type_scale.test.mjs. */
@@ -1370,21 +1376,11 @@ class Component extends DCLogic {
     // could reach card 34 only by dragging or by clicking "see more" repeatedly. Take the larger
     // of the two deltas so a trackpad's real horizontal gesture still works unchanged.
     const orow = this.optionsRef.current;
-    // UXLAB #90 (owner, 2026-12-04: "scrolling over the moves scrolls the page down, not the moves sideways"): where something above the
-    // row scrolls vertically (the reader, which adopts the row into its column), a VERTICAL wheel is that page's: it is left alone (no
-    // preventDefault) and the browser scrolls the page, and only a horizontal gesture glides the row. Where nothing above can scroll
-    // (the map's own tray), a vertical wheel still glides the row, as above. `_trayGlideBy` stays the row's one scrollLeft writer (§6.5).
-    const pageAbove = () => {
-      for (let el = orow.parentElement; el && el !== document.body; el = el.parentElement) {
-        if (el.scrollHeight - el.clientHeight > 1 && /^(auto|scroll)$/.test(getComputedStyle(el).overflowY)) return true;
-      }
-      return false;
-    };
+    // (UXLAB #90: in the reader, which adopts this row into its column, a VERTICAL wheel over it is the page's: the reader stops it on
+    // its way down to here, never preventing it, while its page can scroll. reader.src.js, its root's capture listener.)
     if (orow) orow.addEventListener("wheel", (e) => {
       if (orow.scrollWidth - orow.clientWidth < 1) return;   // nothing folded — leave the page alone
-      const across = Math.abs(e.deltaX) > Math.abs(e.deltaY);
-      if (!across && pageAbove()) return;
-      const d = across ? e.deltaX : e.deltaY;
+      const d = Math.abs(e.deltaX) > Math.abs(e.deltaY) ? e.deltaX : e.deltaY;
       if (!d) return;
       e.preventDefault();
       this._trayGlideBy(orow, d);
@@ -4472,8 +4468,9 @@ class Component extends DCLogic {
   // from a line that was only come upon (belt, badge). A line come upon never takes it from another on screen.
   // THE MARK (approved by the orchestrator, 24 Nov): NG_SAVE_LINES_KEY, a plain browser key beside `bjj_view_mode` and
   // `bjj_gi_mode`. Never in the progress blob, never a setting, never synced, never read for an account. Its whole shape:
-  // `{in: 1 once a sign-in happened here, <kind>: [day shown, day hidden]}` in local epoch days (0 = never), four fixed
-  // kinds, under 100 B. A ✕ and a sign-in write it at once; a SHOWING is written when it ends (the drawer closes, the page
+  // `{in: 1 once a sign-in happened here, <kind>: [day shown, day hidden]}` in local epoch days (0 = never), three fixed
+  // kinds (UXLAB #81, v1.366.0, took the fourth, `badge`: a stored badge pair is read by nothing and dropped at the next
+  // write, `_saveMarksFlush`), under 100 B. A ✕ and a sign-in write it at once; a SHOWING is written when it ends (the drawer closes, the page
   // hides, the app goes), so a drawer that is only read writes nothing while it is open (belt-row.spec.ts and
   // master-cloze.spec.ts compare storage key by key across exactly that). Storage that cannot be read shows nothing: a
   // "once a day" that cannot be kept is not promised.
@@ -4568,24 +4565,18 @@ class Component extends DCLogic {
     if (m && !m.in) { m.in = 1; this._saveMkDirty = true; this._saveMarksFlush(); }
   }
   /**
-   * WHAT A GUEST KEEPS HERE: the cards (and moves) he has answered, his lists, the belt he wears, and whether any of it is
-   * from an EARLIER day (a card or move last answered before today, a day of answers or rolls before today, a list made
-   * before today), which is what makes this a second day.
+   * A LATER DAY: a guest keeps something here (cards or moves he has answered, a list) and some of it is from an EARLIER day (a
+   * card or move last answered before today, a day of answers or rolls before today, a list made before today). The belt's line is
+   * his first day's only. (UXLAB #81 took the badge's line, the only reader of what is kept, its counts and the belt: `_saveHeld`.)
    */
-  _saveHeld() {
-    const today = this._epochDay(), todayKey = this._dayKey(), midnight = new Date().setHours(0, 0, 0, 0), qs = new Set();
-    let moves = 0, later = false;
-    for (const cards of Object.values(this.srs || {})) for (const [q, c] of Object.entries(cards || {})) {
-      if (Array.isArray(c) && Number.isInteger(c[2])) { qs.add(q); if (c[2] < today) later = true; }
+  _saveLater() {
+    const today = this._epochDay(), todayKey = this._dayKey(), midnight = new Date().setHours(0, 0, 0, 0), ids = this.listsArray(), lists = this._listsMap();
+    let n = ids.length, later = ids.some((id) => (lists[id].t || 0) < midnight);
+    for (const book of [this.srs, this.moves]) for (const deck of Object.values(book || {})) for (const c of Object.values(deck || {})) {
+      if (Array.isArray(c) && Number.isInteger(c[2])) { n++; if (c[2] < today) later = true; }
     }
-    for (const seat of Object.values(this.moves || {})) for (const r of Object.values(seat || {})) {
-      if (Array.isArray(r) && Number.isInteger(r[2])) { moves++; if (r[2] < today) later = true; }
-    }
-    for (const days of [this._days, this._rollDays]) for (const k of Object.keys(days || {})) if (k < todayKey && days[k] > 0) later = true;
-    const ids = this.listsArray(), lists = this._listsMap();
-    if (ids.some((id) => (lists[id].t || 0) < midnight)) later = true;
-    const cards = qs.size + moves;
-    return { cards: cards, lists: ids.length, belt: this.beltWorn(), later: later && cards + ids.length > 0 };
+    for (const days of [this._days, this._rollDays]) for (const k in days) if (k < todayKey && days[k] > 0) later = true;
+    return later && n > 0;
   }
   /** THE DRAWER OPENS: on his first day the belt row's number says what is kept here (a later day's badge line went, UXLAB #81) */
   _saveLinesOnOpen() {
@@ -4595,7 +4586,7 @@ class Component extends DCLogic {
   _placeBeltLine() {
     if (!this._beltNumShown || !this._saveLineOk()) return;
     // the stored mark and the day first: a line spent today reads no layout at all (this runs at every repaint of the row)
-    if (!(this._saveLine && this._saveLine.kind === "belt") && (!this._saveLineFree("belt") || this._saveHeld().later)) return;
+    if (!(this._saveLine && this._saveLine.kind === "belt") && (!this._saveLineFree("belt") || this._saveLater())) return;
     const row = [...(this.drillRef?.current?.querySelectorAll("[data-belt-row]") || [])].find((r) => r.getClientRects().length);
     if (!row) return;
     const el = this._saveLineFor("belt", "Your belt lives in this browser only.", false);
@@ -16446,22 +16437,24 @@ class Component extends DCLogic {
     // it is away too, so the column runs to the bottom edge. Only while that column is on screen: the map alone keeps the bar. Away is
     // hidden, never unpainted: `_paintWinThermometer` writes it on every decision, so a resize that brings it back shows today's number.
     // UXLAB #9, #35 (owner, 2026-12-04): the legend, key and bar together, stands in the map's bottom-RIGHT corner (xdc-template.html;
-    // the bottom-left is the player's), shows for its first NG_LEGEND_SEC seconds on the page, fades, and is then away for the rest
-    // of the visit: a flag on the app, set once, from the frame clock (`this.now`: the page's real time in the rAF loop, paused or
-    // not; the pumped clock in test mode), and written here on every frame, so a legend drawn again later is away from its first
-    // frame and no animation can replay. Not an `after()` timer: `startRoll` clears those at the intro's end, before 3s. Away is
-    // `visibility:hidden` after the fade (helmet.html): out of hit-testing and the accessibility tree (§6.1). Before then it gives
-    // way to the share cue where the two boxes meet (the cue's corner on a desktop, MEASURED). The bar's old step aside for the
-    // index went with the move: the index is in the left column, the bar no longer is.
-    const leg = this.legendRef.current, bar = this.legendMarkRef.current?.closest(".ng-winbar"), alone = this._mapAlone(), box = leg?.parentElement, now = this.now;
-    if (box && !this._legendGone && now >= 0) { if (this._legendAt == null) this._legendAt = now; else if (now - this._legendAt >= NG_LEGEND_SEC) this._legendGone = true; }
-    const cue = !this._legendGone && box && this.shareCueRef.current, cr = cue && cue.getClientRects().length && cue.getBoundingClientRect(), lr = cr && box.getBoundingClientRect();
-    if (box) box.toggleAttribute("data-away", !!this._legendGone || !!lr && lr.left < cr.right && lr.right > cr.left && lr.top < cr.bottom && lr.bottom > cr.top);
+    // the bottom-left is the player's), shows for its first 3 seconds on the page, fades, and is then away for the rest
+    // of the visit: its first frame's time on the app (`_legendAt`, set once), from the frame clock (`this.now`: the page's real
+    // time in the rAF loop, paused or not, never going back; the pumped clock in test mode), and the test written here on every
+    // frame, so a legend drawn again later is away from its first frame and no animation can replay. Not an `after()` timer:
+    // `startRoll` clears those at the intro's end, before 3s. Away is `visibility:hidden` after the fade (helmet.html): out of
+    // hit-testing and the accessibility tree (§6.1). Before then it gives way to the share cue where the two boxes meet (the cue's
+    // corner on a desktop, MEASURED: both stand at the bottom right, the cue never below the legend's foot (its own foot is 24px
+    // up at the least, and it is 44px tall), so the legend's top above the cue's foot is a meeting; a hidden cue's foot is 0). The
+    // bar's old step aside for the index went with the move: the index is in the left column.
+    const leg = this.legendRef.current, bar = this.legendMarkRef.current?.closest(".ng-winbar"), alone = this._mapAlone(), box = leg?.parentElement;
+    this._legendAt ||= this.now;   // the first frame's time (a 0 is taken again: one frame later)
+    const gone = this.now - this._legendAt >= 3;
+    box?.toggleAttribute("data-away", gone || box.getBoundingClientRect().top < this.shareCueRef.current.getBoundingClientRect().bottom);
     if (leg) leg.toggleAttribute("data-away", !alone);
     // OFF1: a study has no Win %, so the bar is away for the whole study
     if (bar) bar.toggleAttribute("data-away", !!this._studyRoll || !alone && !!this._reader?.barUnder);
     // fade the key out only while option cards actually overlap it; fade back in otherwise
-    if (leg && op && !this._legendGone) {
+    if (leg && op && !gone) {
       let overlap = false;
       if (op.children.length && this._handShown()) {   // a put-away hand (v1.171.0) covers nothing
         const lr = leg.getBoundingClientRect();
@@ -23868,12 +23861,11 @@ class Component extends DCLogic {
   // actual font. Cached per node + headline size, because the follow-cam calls `rollCamTarget`
   // every frame and `measureText` is not free. Measured on a SCRATCH context: `this.ctx` is
   // mid-frame state during a draw and its `font` is state, so borrowing it would be a heisenbug.
-  _labelWidthPx(n) {
+  _labelWidthPx(n, px = this.nameFontPx(n)) {
     // ONE SOURCE WITH THE DRAW (v1.138.0, two-row names v1.173.2). The pair group and the merged
     // rich label now draw the same short headline plus optional qualifier. Measuring the old
     // inline `displayName` after the draw stopped using it shifted qualified phone labels left by
     // space the visible rows did not occupy.
-    const px = this.nameFontPx();
     const key = n.idx + "|" + px + "|" + this.playerRole;   // the single label's role word is the player's seat (`roleLabel`)
     this._labelWCache = this._labelWCache || new Map();
     const hit = this._labelWCache.get(key);
@@ -23893,8 +23885,8 @@ class Component extends DCLogic {
         }
         // UXLAB #87: the focus's role line is drawn x1.3 at 800, letter-spaced, and a long seat word ("ATTEMPTING") can now be the
         // widest row over a short name: measured at the draw's own font and spacing (`focusRoleF`, `NG_ROLE_LS`), then put back
-        c.font = "800 " + +((n.pi >= 0 ? 12 : 11) * this.NG_ROLE_K).toFixed(2) + "px " + fam + ", sans-serif";
-        c.letterSpacing = this.NG_ROLE_LS;
+        c.font = "800 " + NG_ROLE_PX[+(n.pi >= 0)] + "px " + fam + ", sans-serif";
+        c.letterSpacing = NG_ROLE_LS;
         w = Math.max(w, c.measureText(n.pi >= 0 ? this.seatWord(n.ty, n.z > 0) : String(this.roleLabel()).toUpperCase()).width || 0);
         c.letterSpacing = "0px";
       }
@@ -25890,8 +25882,8 @@ class Component extends DCLogic {
       const NB = this._nameBlocks(), wid = (f, s) => s ? (ctx.font = f, ctx.measureText(s).width) : 0;
       // UXLAB #87: the current place's role line (11px in the single label, 12px in the pair's group, before): its font, and its
       // spacing switched on for exactly the lines that are measured or written at that font (`ctx.letterSpacing` is state)
-      const roleFam = this._displayFam || "'Space Grotesk'", focusRoleF = (px) => "800 " + +(px * this.NG_ROLE_K).toFixed(2) + "px " + roleFam + ", sans-serif";
-      const spaced = (on) => { ctx.letterSpacing = on ? this.NG_ROLE_LS : "0px"; };
+      const roleFam = this._displayFam || "'Space Grotesk'", focusRoleF = (i) => "800 " + NG_ROLE_PX[i] + "px " + roleFam + ", sans-serif";
+      const spaced = (on) => { ctx.letterSpacing = on ? NG_ROLE_LS : "0px"; };
       const widRole = (f, s, on) => { spaced(on); const w = wid(f, s); spaced(false); return w; };
       // `own` (v1.281.1, STAR3, the reader of #422's D1, ruled): only the group whose OWN star opened the list menu does not count
       // the menu (STAR2's `pick`); every other pointer label keeps clear of it, as move names do
@@ -25951,8 +25943,8 @@ class Component extends DCLogic {
           // heading's stands, unmoved, as the label it will be (its role word and size), until the label has a place to go to
           const n = this.nodes[drawFocus]; if (!n) return;
           still = true;
-          rest = [restLine(this.seatWord(n.ty, trav.above), "800", (n.pi >= 0 ? 12 : 11) * this.NG_ROLE_K, NaN, NaN, this.myColor(n), 1, true),
-            restLine(this.graphName(n), "700", this.nameFontPx(), NaN, NaN, { r: 240, g: 243, b: 248 }, 1)];
+          rest = [restLine(this.seatWord(n.ty, trav.above), "800", NG_ROLE_PX[+(n.pi >= 0)], NaN, NaN, this.myColor(n), 1, true),
+            restLine(this.graphName(n), "700", this.nameFontPx(n), NaN, NaN, { r: 240, g: 243, b: 248 }, 1)];
         } else trav.lastRest = rest;
         const dfam = this._displayFam || "'Space Grotesk'", font = (l, px) => l.weight + " " + px + "px " + dfam + ", sans-serif";
         const nm = rest.find((l) => !l.role && l.weight === "700") || rest[0];
@@ -25991,22 +25983,22 @@ class Component extends DCLogic {
         const sp = this.splitName(n.t);
         const main = this.graphName(n);
         const qual = n.ty === "positions" ? "" : sp.from || "";
-        const dfam0 = this._displayFam || "'Space Grotesk'", rNamePx0 = big ? this.nameFontPx() : 13;
+        const dfam0 = this._displayFam || "'Space Grotesk'", rNamePx0 = big ? this.nameFontPx(n) : 13;
         // Shift the existing role/name pair together by half a row when a qualifier appears, so
         // adding the third line does not move the visual centre of the whole merged label.
         const lift = qual ? this.NG_LABEL_LEAD / 2 : 0;
         // UXLAB #87 (owner: "the name's top edge kept where it was, its baseline moves down by the growth, so it never meets the
-        // role"): these offsets were set for the size before x1.25 (`NG_NAME_PX / NG_NAME_K`), so a grown name drops its baseline by
+        // role"): these offsets were set for the size before x1.25 (24px), so a grown name drops its baseline by
         // its ascent's share of the growth (0.72 of a px of size) and the role stays. 0 on a phone, whose 18px did not grow. (The
         // pair group's role clears its name by `nameClr`, which already scales with the name.)
-        const drop = big ? 0.72 * Math.max(0, rNamePx0 - this.NG_NAME_PX / this.NG_NAME_K) : 0;
+        const drop = big ? 0.72 * Math.max(0, rNamePx0 - 24) : 0;
         const roleY = sy - (big ? 7 : 5) - lift;
         const nameY = sy + (big ? 11 : 9) - lift + drop;
         const qualY = nameY + this.NG_LABEL_LEAD;
-        const roleF = big ? focusRoleF(11) : "700 10px " + dfam0 + ", sans-serif";
+        const roleF = big ? focusRoleF(0) : "700 10px " + dfam0 + ", sans-serif";
         let ox = sx + halfW(n) + 11;
         if (big) {   // the position's own: placed (POSNAME); its width as it will be drawn, trimmed to the room its side has
-          const t0 = roleY - 11 * this.NG_ROLE_K, b0 = (qual ? qualY : nameY) + 4;
+          const t0 = roleY - NG_ROLE_PX[0], b0 = (qual ? qualY : nameY) + 4;
           const wBlock = (room) => Math.max(widRole(roleF, role.toUpperCase(), true) + 15 + starPx / 2, Math.min(room, wid("700 " + rNamePx0 + "px " + dfam0 + ", sans-serif", main)), Math.min(room, wid("600 11.5px " + dfam0 + ", sans-serif", qual)));
           const x1 = sx - halfW(n) - 11, wR = wBlock(Math.max(60, W - ox - 12)), wL = wBlock(Math.max(60, x1 - 12));
           const pu = clearP(ox, ox + wR, t0, b0), pm = !pu && clearP(x1 - wL, x1, t0, b0);
@@ -26025,7 +26017,7 @@ class Component extends DCLogic {
         put(role.toUpperCase(), ox, roleY); ink(role.toUpperCase(), ox, roleY);
         if (big) star({ idx, roleX: ox, x: ox + ctx.measureText(role.toUpperCase()).width + 15, y: roleY - 4, alpha: lA * starA });
         spaced(false);
-        const rNamePx = big ? this.nameFontPx() : 13;
+        const rNamePx = big ? this.nameFontPx(n) : 13;
         ctx.font = (big ? "700 " : "600 ") + rNamePx + "px " + dfam + ", sans-serif";
         ctx.fillStyle = this.rgba({ r: 240, g: 243, b: 248 }, lA);
         const drawnMain = this._fitText(ctx, main, maxW);
@@ -26037,11 +26029,11 @@ class Component extends DCLogic {
           ctx.fillStyle = this.rgba({ r: 240, g: 243, b: 248 }, lA * 0.62);
           put(drawnQual, ox, qualY); ink(drawnQual, ox, qualY);
         }
-        if (tr) trav.rest = [restLine(role.toUpperCase(), "800", 11 * this.NG_ROLE_K, ox, roleY, roleCol, 1, true), restLine(drawnMain, "700", rNamePx, ox, nameY, { r: 240, g: 243, b: 248 }, 1),
+        if (tr) trav.rest = [restLine(role.toUpperCase(), "800", NG_ROLE_PX[0], ox, roleY, roleCol, 1, true), restLine(drawnMain, "700", rNamePx, ox, nameY, { r: 240, g: 243, b: 248 }, 1),
           drawnQual && restLine(drawnQual, "600", 11.5, ox, qualY, { r: 240, g: 243, b: 248 }, 0.62)].filter(Boolean);
         ctx.shadowBlur = 0;
         // Published draw output: canvas has no DOM, and `ox`/baselines are draw-local geometry.
-        this._lastRichLabel = { idx: idx, kicker: role, name: drawnMain, qual: drawnQual, big: !!big, ox: ox, roleY: roleY, nameY: nameY, qualY: qual ? qualY : null, namePx: rNamePx, roleFont: roleF, roleLs: big ? this.NG_ROLE_LS : "0px" };
+        this._lastRichLabel = { idx: idx, kicker: role, name: drawnMain, qual: drawnQual, big: !!big, ox: ox, roleY: roleY, nameY: nameY, qualY: qual ? qualY : null, namePx: rNamePx, roleFont: roleF, roleLs: big && NG_ROLE_LS };
       };
       // active move during travel: "ATTACKING / Triangle Choke" etc.
       if (this.pulse && this.activeMove) {
@@ -26141,7 +26133,7 @@ class Component extends DCLogic {
         const lift = qual ? this.NG_LABEL_LEAD / 2 : 0;
         const nameY = sy + 6 - lift;
         const qualY = nameY + this.NG_LABEL_LEAD;
-        const namePx = focused ? this.nameFontPx() : 15;
+        const namePx = focused ? this.nameFontPx(n) : 15;
         // THE ROLE WORD RIDES ITS ORB (v1.135.0) unless that tears apart two adjacent subtitle
         // rows (v1.173.2). Above roles still sit beside their upper member, and an unqualified
         // lower role still follows its lower member. A qualified lower role instead sits exactly
@@ -26160,7 +26152,7 @@ class Component extends DCLogic {
             : Math.max(nameY + nameClr, syAct + 4);
         // THE POINTER'S GROUP TAKES THE OTHER SIDE OF ITS PAIR when its own is off the map, under a control or on the position's
         // name (v1.275.0, `side`); the position's own group never moves ("the name never moves").
-        const fN = "700 " + namePx + "px " + dfam + ", sans-serif", fQ = "600 " + (focused ? "11.5px " : "10.5px ") + dfam + ", sans-serif", fS = focused ? focusRoleF(12) : "700 11px " + dfam + ", sans-serif";
+        const fN = "700 " + namePx + "px " + dfam + ", sans-serif", fQ = "600 " + (focused ? "11.5px " : "10.5px ") + dfam + ", sans-serif", fS = focused ? focusRoleF(1) : "700 11px " + dfam + ", sans-serif";
         const gw = Math.max(wid(fN, nm), wid(fQ, qual), widRole(fS, sub, focused) + 15 + starPx / 2), gt = Math.min(nameY, subY) - namePx, gb = Math.max(qualY, subY) + 4;
         // the position's own group is placed (POSNAME): its usual side, the mirror, or not this frame (`true`: named, nothing
         // else stands in for it); the pointer's group mirrors once as before (`side`)
@@ -26190,13 +26182,13 @@ class Component extends DCLogic {
         // and there is no DOM to read it back from, so a spec asserting the type hierarchy would
         // otherwise have to re-type the number and agree with a broken build by construction
         // (CLAUDE.md 6.3). Read by e2e/journeys/announcer-coherence.spec.ts.
-        this._lastPairLabel = { idx: n.idx, ox: ox, sy: sy, main: drawnMain, qual: drawnQual, sub: sub, above: above, focused: focused, midY: sy, nameY: nameY, qualY: qual ? qualY : null, subY: subY, namePx: namePx, subFont: fS, subLs: focused ? this.NG_ROLE_LS : "0px", travel: tr ? trav.p : null };
+        this._lastPairLabel = { idx: n.idx, ox: ox, sy: sy, main: drawnMain, qual: drawnQual, sub: sub, above: above, focused: focused, midY: sy, nameY: nameY, qualY: qual ? qualY : null, subY: subY, namePx: namePx, subFont: fS, subLs: focused && NG_ROLE_LS, travel: tr ? trav.p : null };
         ctx.font = fS; spaced(focused);
         ctx.fillStyle = this.rgba(subCol, aF);
         put(sub, ox, subY); ink(sub, ox, subY);
         star({ idx: act.idx, roleX: ox, x: ox + ctx.measureText(sub).width + 15, y: subY - 4, alpha: focused ? aF * starA : aF });
         spaced(false);
-        if (tr) trav.rest = [restLine(sub, "800", 12 * this.NG_ROLE_K, ox, subY, subCol, 1, true), restLine(drawnMain, "700", namePx, ox, nameY, { r: 240, g: 243, b: 248 }, 1),
+        if (tr) trav.rest = [restLine(sub, "800", NG_ROLE_PX[1], ox, subY, subCol, 1, true), restLine(drawnMain, "700", namePx, ox, nameY, { r: 240, g: 243, b: 248 }, 1),
           drawnQual && restLine(drawnQual, "600", 11.5, ox, qualY, { r: 240, g: 243, b: 248 }, 0.62)].filter(Boolean);
         ctx.shadowBlur = 0;
         return true;

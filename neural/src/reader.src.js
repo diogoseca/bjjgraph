@@ -341,6 +341,14 @@ class Reader {
         event.stopPropagation();
       }, { passive: true });
     }
+    // UXLAB #90 (owner, 2026-12-04: "scrolling over the moves scrolls the page down, not the moves sideways"): the hand's row, adopted
+    // into this column, glides on any wheel (the app's own listener on the row, v1.123.0: deltaY too, as on the map's tray, where nothing
+    // above it scrolls). Here a VERTICAL wheel over it is the page's while the page can scroll: stopped on its way down to the row,
+    // never prevented, so the browser scrolls the page. An across wheel (a trackpad's swipe, Shift+wheel) goes on to the row and
+    // glides it (`_trayGlideBy`, still the row's one scrollLeft writer, §6.5). Deferred with the reader: the map alone has no page.
+    listen(this.root, "wheel", (event) => {
+      if (Math.abs(event.deltaX) <= Math.abs(event.deltaY) && this.root.scrollHeight - this.root.clientHeight > 1 && app.optionsRef.current.contains(event.target)) event.stopPropagation();
+    }, { capture: true, passive: true });
     listen(this.root, "keydown", (event) => {
       // the search's keys go on to the app from the article too (REFSEARCH: a late "/" was dead here)
       if (event.key !== "Escape" && !this.app._isSearchKey(event) && !this.gameInput(event)) { this.readingInteraction(); event.stopPropagation(); }
@@ -1278,7 +1286,8 @@ class Reader {
     const c = this.contents;
     if (!c || c.hidden) return;
     const fade = (c.scrollTop > 1 ? "t" : "") + (c.scrollTop + c.clientHeight < c.scrollHeight - 1 ? "b" : "");
-    if ((c.getAttribute("data-toc-fade") || "") != fade) fade ? c.setAttribute("data-toc-fade", fade) : c.removeAttribute("data-toc-fade");
+    // written only when it changes (a scroll's every event reads it); none is no attribute, so no mask
+    fade ? c.dataset.tocFade != fade && (c.dataset.tocFade = fade) : delete c.dataset.tocFade;
   }
   layout() {
     if (this.layoutFrame || this.app.__ngDestroyed) return;
@@ -1525,11 +1534,11 @@ class Reader {
         // from the reader's own top to the article's end, as before. The rows scroll inside the band (reading.css: no scrollbar,
         // a fade at an edge only while there is more that way, `indexFade`). THE ONE WRITER of the index's inline geometry is this
         // block: the lab's mock-up fought it from outside every 600ms and the index jumped each second.
-        const column = (selector, edge) => [...a.wrapRef.current.querySelectorAll(selector)].flatMap(el => {
+        const column = (selector, edge, gap) => [...a.wrapRef.current.querySelectorAll(selector)].flatMap(el => {
           const r = rect(el);
-          return r?.height && r.right > lead && r.left < lead + tocWidth && getComputedStyle(el).visibility != "hidden" ? [r[edge]] : [];
+          return r.height && r.right > lead && r.left < lead + tocWidth && getComputedStyle(el).visibility != "hidden" ? [r[edge] + gap] : [];
         });
-        const bandTop = Math.max(top, ...column(".ng-logo,.ng-search", "bottom").map(y => y + 12)), bandEnd = Math.min(end, ...column("[data-map-foot]", "top").map(y => y - 12));
+        const bandTop = Math.max(top, ...column(".ng-logo,.ng-search", "bottom", 12)), bandEnd = Math.min(end, ...column("[data-map-foot]", "top", -12));
         for (const [key, value] of Object.entries({ left: lead, right: "auto", top: bandTop, "max-height": Math.max(44, bandEnd - bandTop) })) style(toc, key, value);
         this.indexFade();
       }

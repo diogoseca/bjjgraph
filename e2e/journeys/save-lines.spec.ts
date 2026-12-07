@@ -227,12 +227,12 @@ test("done (1440 mouse): a Master the game session's Done card says what he just
 })
 
 /** his FIRST day again on day `x`: every answer of `record(true)` re-dated to it, so the belt's line is owed on `x` by every rule
- * but the one under test (`_saveHeld().later` is false) */
+ * but the one under test (`_saveLater()` is false) */
 const firstDay = (page: Page, x: number) => page.evaluate((x) => {
   const a = (window as W).__neural; (window as W).__NG_EPOCH_DAY__ = x
   for (const cards of Object.values(a.srs || {}) as W[]) for (const c of Object.values(cards || {}) as W[]) if (Array.isArray(c)) c[2] = x
   for (const seat of Object.values(a.moves || {}) as W[]) for (const r of Object.values(seat || {}) as W[]) if (Array.isArray(r)) r[2] = x
-  return a._saveHeld().later
+  return a._saveLater()
 }, x)
 
 for (const v of VIEWS) test(`✕ (${v.name}): a line's ✕ hides it for a week; a later day puts no line over the badge, whose Save stays`, async ({ page }) => {
@@ -260,7 +260,7 @@ for (const v of VIEWS) test(`✕ (${v.name}): a line's ✕ hides it for a week; 
   // UXLAB #81: A LATER DAY (his answers from day 7 now behind him) shows no line, the badge's included; the badge's Save stays
   await closeDrawer(page, v.touch)
   await setDay(page, d + 8)
-  expect(await page.evaluate(() => (window as W).__neural._saveHeld()), "premise: a later day, holding answered cards").toMatchObject({ later: true })
+  expect(await page.evaluate(() => (window as W).__neural._saveLater()), "premise: a later day, holding answered cards").toBe(true)
   await openDrawer(page, v.touch)
   await expect(page.locator("[data-belt-row]").first()).toHaveAttribute("data-belt-state", "ok", { timeout: 30_000 })
   await page.waitForTimeout(600)
@@ -298,6 +298,6 @@ test("never for a signed-in player, and gone for good once he signed in on this 
   await firstDay(page, fx.day + 60)
   await openDrawer(page, false)
   await page.waitForTimeout(600)
-  expect(await page.evaluate(() => { const a = (window as W).__neural; return [!!a.user, a._saveHeld().later, a._saveHeld().cards > 0] }), "premise: a guest again, on his first day, holding cards (the belt line's every other condition)").toEqual([false, false, true])
+  expect(await page.evaluate(() => { const a = (window as W).__neural; return [!!a.user, a._saveLater(), Object.values(a.srs || {}).some((d: W) => Object.keys(d || {}).length > 0)] }), "premise: a guest again, on his first day, holding cards (the belt line's every other condition)").toEqual([false, false, true])
   expect(await lines(page), "a guest again on this browser: none").toEqual([])
 })
