@@ -4466,7 +4466,9 @@ class Component extends DCLogic {
     if (origin) {
       this.focusIdx = origin.node;
       this._putReaderAway("practice");   // the card's fold: its article stays away until you go somewhere else (v1.360.0, #48)
-      this._writeUrl(origin.path, {}, true, origin.title);
+      // and the close's mark comes back with the address (BGCLOSE-R1, F2): the card's own replace (its place as the address,
+      // master-list.src.js `ngCardPage`, v1.360.0) is a new path, which drops `ngMap`, so the origin keeps it (v1.368.0)
+      this._writeUrl(origin.path, origin.mark ? { ngMap: true } : {}, true, origin.title);
       this.explorerListRef.current.scrollTop = origin.scroll;
       const focus = origin.focus?.isConnected ? origin.focus : this.explorerListRef.current?.querySelector('[data-b="due"], [data-track]');
       focus?.focus({ preventScroll: true });
@@ -7546,7 +7548,7 @@ class Component extends DCLogic {
       const list = this.explorerListRef.current;
       // it opens as the list (L1, `s.list`); a corridor door opens it with the belt shelf unfolded (`openCorridor`)
       s = this._session = { practice: true, list: true, beltsOpen: surface === "corridor", frame: surface !== "corridor", keys, review, idx: 0, anchor, bucket: "plan",
-        origin: { view: this._viewMode, scroll: list?.scrollTop || 0, node: this.focusIdx, path: location.href, title: document.title, focus: document.activeElement } };
+        origin: { view: this._viewMode, scroll: list?.scrollTop || 0, node: this.focusIdx, path: location.href, title: document.title, focus: document.activeElement, mark: !!globalThis.history?.state?.ngMap } };
       this._stopSystemPreview(); this._stopConceptFilm();
       this.closeModal();
       // THE FRAME WAITS 3 S AT MOST (`_paintFrame`'s last lifter): the planner's usual half second, and a slow network's chunk;

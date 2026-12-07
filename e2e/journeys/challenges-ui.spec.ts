@@ -406,6 +406,11 @@ test.describe("Challenges UI", () => {
       await expect(black).toHaveAttribute("aria-pressed", "false");
       await page.keyboard.press("Enter");
       await expect(black, "Enter selects the advanced track").toHaveAttribute("aria-pressed", "true");
+      // v1.368.0 (U262 a): over Master the game's card the ✕ folds it, as the dimmed part's press does, the drawer staying
+      // open ("Fold the practice card"); the next ✕ is the drawer's "Close panel"
+      await tabTo(".ng-explorer-close", "Fold the practice card");
+      await page.keyboard.press("Enter");
+      await expect(page.locator("[data-practice-page]"), "Enter on the ✕ folds the card").toHaveCount(0);
       await tabTo(".ng-explorer-close", "Close");
       await page.keyboard.press("Enter");
       await expect(page.locator(".ng-explorer")).toBeHidden();

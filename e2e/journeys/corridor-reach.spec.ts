@@ -141,7 +141,10 @@ for (const touch of [false, true]) {
       test(`View Collection from ${door}, the plan warm, lands on an open shelf and counts one visit (${tag})`, async ({ page }) => {
         const { errors } = await bootMid(page)
         await openMaster(page, touch, !door.endsWith("as its list"))
-        await press(page, ".ng-explorer-close", "close the drawer from Master the game (the plan is warm now)", touch)
+        // v1.368.0 (U262 a): over the card the ✕ folds it, the drawer staying open; the next ✕ closes the drawer
+        await press(page, ".ng-explorer-close", "fold Master the game's card (the plan is warm now)", touch)
+        await expect(page.locator(".ng-drill[data-practice-page]"), "the ✕ folds the card").toHaveCount(0)
+        await press(page, ".ng-explorer-close", "close the drawer", touch)
         if (!door.startsWith("the map")) {
           await press(page, ".ng-logo", "open the drawer", touch)
           if (await practice(page)) await foldPractice(page, touch)   // the dimmed head folds the card (v1.360.0, the owner's lab #65)
