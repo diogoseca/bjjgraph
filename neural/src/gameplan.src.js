@@ -11,7 +11,7 @@ export { ngMasterRows, ngMasterStart, ngMasterWhen, ngMasterPaint, ngMasterCard,
 export { ngClozeGo, ngClozeStep, ngClozeClose, ngClozeResume, ngClozeFrame, ngClozeWay, ngClozeLeads, ngClozeBack, ngClozeSay, ngClozeLeadsOf } from "./master-cloze.src.js";
 // the light (L2b S1, v1.295.0): what the map shows where; `draw()` calls it through the runtime (`_drawLight`)
 export { ngLightDraw } from "./map-light.src.js";
-// a list studied as a deck (LISTDECK1, v1.375.0): due first, then its new cards; `openListSession` calls these through the runtime
+// a list studied as a deck (LISTDECK1, v1.383.0): due first, then its new cards; `openListSession` calls these through the runtime
 export { ngListDeck, ngListDeckReview, ngListDeckProgress } from "./list-deck.src.js";
 export const NG_GAMEPLAN_VERSION = 1;
 

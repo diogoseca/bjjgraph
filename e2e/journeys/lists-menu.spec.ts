@@ -85,7 +85,7 @@ const menuWhole = async (page: Page, id: string, vw: number, vh: number, thumb: 
     if (thumb) expect(b.height, k + " is a thumb tall").toBeGreaterThanOrEqual(44);
     expect(await hitsAll(page, itemSel(id, k)), k + ": its whole box is its own").toEqual([]);
   }
-  // never over the hand: no dealt card under it. Since LISTDECK1 (v1.375.0) the menu is five thumb rows (281px), more than the
+  // never over the hand: no dealt card under it. Since LISTDECK1 (v1.383.0) the menu is five thumb rows (281px), more than the
   // 258px above the tray at 390x631; `_placeListPicker` then rises to the inset. Mutant LDJ-4 (that fallback removed, rebuilt)
   // turned the 390 pair red here, 7 Dec 2026.
   const cards = await page.evaluate(() => [...document.querySelectorAll("[data-tech]")].map((e) => e.getBoundingClientRect()).filter((r) => r.width > 0).map((r) => ({ x: r.left, y: r.top, width: r.width, height: r.height })));
@@ -113,7 +113,7 @@ test("1440 by mouse: ⋮ is the row's one control; its menu's Rename, Duplicate,
   await j.clickByMouse(dots, "⋮");
   await expect(page.locator(menuSel(S.id))).toBeVisible();
   await expect(page.locator(dots)).toHaveAttribute("aria-expanded", "true");
-  expect(await page.locator(`${menuSel(S.id)} [data-list-menu-item]`).allTextContents()).toEqual(["Practice this list", "Rename", "Duplicate", "Share link", "Delete"]);   // LISTDECK1 (v1.375.0) leads it: list-deck.spec.ts
+  expect(await page.locator(`${menuSel(S.id)} [data-list-menu-item]`).allTextContents()).toEqual(["Practice this list", "Rename", "Duplicate", "Share link", "Delete"]);   // LISTDECK1 (v1.383.0) leads it: list-deck.spec.ts
   await menuWhole(page, S.id, 1440, 900, false, "1440");
 
   // Rename: today's editor, focused and selected; Enter saves; focus back on ⋮
@@ -257,7 +257,7 @@ test("the menu's keys: Enter opens it on its first item, ↑ ↓ Home End move, 
   await page.locator(dots).focus();
   await page.keyboard.press("Enter");
   await expect(page.locator(menuSel(S.id))).toBeVisible();
-  // the first item is "Practice this list" since LISTDECK1 (v1.375.0, the owner's word of 7 Dec 2026; list-deck.spec.ts)
+  // the first item is "Practice this list" since LISTDECK1 (v1.383.0, the owner's word of 7 Dec 2026; list-deck.spec.ts)
   expect(await focused(), "a key opens it on its first item").toBe("practice");
   await page.keyboard.press("ArrowDown"); expect(await focused()).toBe("rename");
   await page.keyboard.press("End"); expect(await focused()).toBe("delete");

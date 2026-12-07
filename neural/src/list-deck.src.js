@@ -1,4 +1,4 @@
-// A LIST IS A DECK (LISTDECK1, v1.375.0). The owner, 7 Dec 2026: "any list can be turned into a deck for training. That can be
+// A LIST IS A DECK (LISTDECK1, v1.383.0). The owner, 7 Dec 2026: "any list can be turned into a deck for training. That can be
 // your game plan and you can train specifically those cards and techniques", "is it even necessary if we have lists that we
 // can flashcard study (make that pls!)" and "and also the normal flashcard review method!".
 //

@@ -24732,7 +24732,7 @@ files run, the file restored from git:
 
 **Runs.** The edge file 35 of 35, three times at once; with the bundle test 38 of 38.
 
-## v1.375.0 — Any saved list is a flashcard deck, studied the normal way: what is due first, then its new cards (LISTDECK1; the owner, 7 Dec 2026)
+## v1.383.0 — Any saved list is a flashcard deck, studied the normal way: what is due first, then its new cards (LISTDECK1; the owner, 7 Dec 2026)
 
 **The owner's words, 7 Dec 2026:** "any list can be turned into a deck for training. That can be your game plan and you can
 train specifically those cards and techniques", "is it even necessary if we have lists that we can flashcard study (make that

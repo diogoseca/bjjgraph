@@ -1,4 +1,4 @@
-// A list studied as a deck (LISTDECK1, v1.375.0): neural/src/list-deck.src.js, pure. What a list's session asks and in what
+// A list studied as a deck (LISTDECK1, v1.383.0): neural/src/list-deck.src.js, pure. What a list's session asks and in what
 // order (due first, then its new cards in the list's order), its words, and how far it is. The page that runs it is pinned by
 // e2e/journeys/list-deck.spec.ts.
 //

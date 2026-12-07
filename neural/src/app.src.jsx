@@ -11699,7 +11699,7 @@ class Component extends DCLogic {
     this.track("neural_share_cue_opened", { kind: cue ? cue.kind : "none" });
   }
   /** A session over a list's decks — the "and drill them" half of the thesis. */
-  // A LIST IS A DECK, STUDIED WITH THE NORMAL REVIEW METHOD (LISTDECK1, v1.375.0; the owner, 7 Dec 2026: "any list can be
+  // A LIST IS A DECK, STUDIED WITH THE NORMAL REVIEW METHOD (LISTDECK1, v1.383.0; the owner, 7 Dec 2026: "any list can be
   // turned into a deck for training … and also the normal flashcard review method!"). Until then this dealt EVERY card of every
   // deck in the list, in list order, whatever was due. Now it asks Practice's way over the list's decks only: what is due
   // first (oldest first), then, once nothing in the list is due, its new cards in the list's order; a learned card that is
@@ -12394,7 +12394,7 @@ class Component extends DCLogic {
     // lists-picker's clock journey, where committing the move became impossible.) The tray's
     // measured top is the ceiling; only a viewport with no room above it gives way, and then it
     // gives as LITTLE as it can: a menu that sits above its own anchor rises to the 8px inset, so
-    // it overhangs the tray's head and not its cards (LISTDECK1, v1.375.0, 7 Dec 2026: "Practice
+    // it overhangs the tray's head and not its cards (LISTDECK1, v1.383.0, 7 Dec 2026: "Practice
     // this list" made a list's ⋮ menu five thumb rows, 281px, and at 390x631 the room above the
     // tray is 258px; left by its anchor it covered the hand's cards, lists-menu.spec.ts's 390 pair).
     // Never when it hangs BELOW its anchor: rising to the inset would put it over the button.
@@ -13131,7 +13131,7 @@ class Component extends DCLogic {
       // v1.293.5's pencil); they all move into one menu (`openListMenu`): Rename · Duplicate · Share link · Delete.
       // Not a cogwheel: that reads as settings. Always visible (hover-only is what hid rename), Share's ink, 44px on a
       // phone with its box in the row's empty right padding (the glyph where the × sat), 24px on a desktop.
-      // A LIST IS STUDIED AS A DECK (LISTDECK1, v1.375.0): "Practice this list" leads this menu and opens the list (below). The
+      // A LIST IS STUDIED AS A DECK (LISTDECK1, v1.383.0): "Practice this list" leads this menu and opens the list (below). The
       // owner's word of 7 December 2026 ("any list can be turned into a deck for training … make that pls!") reverses
       // v1.103.7's "no drill control on a list row, and none in the menu either". The ROW itself stays one line: its press
       // still lights the list, and the control is in its menu and on the open list. `[data-shared-drill]` ("Drill these")

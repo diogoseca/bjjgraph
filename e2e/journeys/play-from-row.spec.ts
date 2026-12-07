@@ -65,7 +65,7 @@ test("▶ rides every technique row — and never the list itself", async ({ pag
     await page.evaluate(() => document.querySelectorAll("[data-list-row] > [data-play-from]").length),
     "a list is a collection — it is not a state you can roll from",
   ).toBe(0);
-  // NO STUDY CONTROL ON THE ROW'S OWN LINE. v1.103.7 (owner) had none anywhere; LISTDECK1 (v1.375.0, the owner's word of
+  // NO STUDY CONTROL ON THE ROW'S OWN LINE. v1.103.7 (owner) had none anywhere; LISTDECK1 (v1.383.0, the owner's word of
   // 7 Dec 2026: "any list can be turned into a deck for training") puts "Practice this list" in the row's ⋮ menu and on the
   // OPEN list (list-deck.spec.ts), never on the row's line, which stays light-it / read-it / ⋮. `openListSession` also runs a
   // RECEIVED class's "Drill these".
