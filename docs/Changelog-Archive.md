@@ -24592,3 +24592,46 @@ new there, as planned. `reports/wording.md`, PRODPROBE.
   bundle moves.
 
 **Tokens (B4):** the writer $8.78 + $6.49 (the hard-70 rerun), the judge $20.19 + $9.79; total $45.25.
+
+## v1.376.0 — Master the game picks new things by the chance to win alone: no loss weight, no setting (LOSS3; the owner's U267 a, 7 Dec 2026)
+
+**The owner, 7 Dec:** "if i want to win the tournament, i gotta increase the win chance every time … maybe avoid it would be
+best". U267 asked how the plan should weigh a loss; his answer a: win chance only, no setting. LOSS1's Settings row (PR #507,
+"a loss counts as 1 to 5 wins") closed unmerged.
+
+**What changed:** `NG_PQ_LOSS` 3 → 0 (practice-queue.src.js), so a new thing is worth its gain in the chance to WIN a roll from
+standing, FLOW's adjoint at λ 0: a loss and a roll that runs out are both "not a win". "Why these decks?" no longer ends the
+new-card clause on ", a loss counting as 3 wins" (U229 c, 1 Dec). No stored key, no setting, nothing a player saved changes. No
+Python twin exists: the Python `lam` values are EDGE's and FLOW's own 2.
+
+**Why there is nothing left to choose (LOSS2, reports/planner.md):** a roll ends in a win, a loss or the moves running out
+(9 to 12 a roll; from standing with one card answered, 52 / 21 / 27 %). The weight only ever acted through the third: with a
+roll that runs out decided on points (the belt test's rule, or "whoever is ahead"), weights 0, 1, 3 and 5 gave the same order for
+all ten sample players. The Win % card was already lexicographic (win first, losses only as a tie-break), so the plan and the
+card now agree.
+
+**Measured** (scratch/planner/loss3/loss3.mjs, dev's source frozen at c3c358d44 against this branch, the wire of v1.369.0; each
+plan's first 20 new things, win chance from standing over the plan's 11 plies after each):
+- the plan the app builds equals dev's order at λ 0 for all 14 sample players (7 players × gi / no-gi), and My weak spots are
+  byte-identical before and after;
+- positions moved in the first 20: one 16 / 12 (gi / no-gi), white 11 / 16, top 12 / 16, guard 14 / 16, chink 2 / 0; the new
+  player (weak spots' plan) and the returning player (a day of reviews) 0;
+- win chance after 20, dev → this: one +0.21 / +0.27, white +0.72 / −0.25, top 0.00 / +0.01, guard +0.35 / +0.18, chink 0 / 0.
+  The one fall (no-gi white) is the law's visits: new things come position by position, so the order is not the greedy one;
+- `tests/artifacts/plan_value_first20.json` re-pinned (PLAN_VALUE_UPDATE=1): the same counts, by the test's own walk. dev's own
+  plan_blend.test.mjs passed 19 / 19 on dev's source and the same wire first, so the re-pin is the constant's alone.
+
+**Mutants** (each alone on the branch, against tests/plan_blend.test.mjs; recorded in its header):
+- W1, the weight back at 3: tests 5, 7 and 8 red;
+- W2, the words back: test 7 red, and the journey gameplan-learning-loop's new positive pin.
+
+**Not changed, a proposal for the owner:** My weak spots still rank at 2 (`NG_EDGE_LAM`, through `flowScore`'s
+`lam`). At 0 (one line in `flowScore`, the game's hands untouched), for the new player, the white belt and the guard player:
+- nearly every row changes rank (gi 65 / 67, 96 / 98, 33 / 39), but 7 to 10 of the top 10 stay in it;
+- 10 to 37 rows leave the list, most of them defending a finish (14, 23, 6 in gi), since stopping a finish is then worth only the
+  wins it later allows;
+- the new player's first plan, built from weak spots: gi 8 of 16 change (Mount top replaces Half Guard bottom as the second
+  deck), win after 16 55.54 → 56.13 %; no-gi unchanged.
+
+**Payload:** eager 399,197 B gzip, dev's own figure: the change is in the deferred planner only (gameplan.js), so the first
+download neither grows nor shrinks. Deferred 590,420 B raw (the ceiling 590,461 B is not moved): the clause's 41 B leave gameplan.js.

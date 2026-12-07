@@ -90,9 +90,12 @@ const NG_PQ_BEST = 6;         // a position's owed worth is its six best
 const NG_PQ_NEW = 0.75;       // what an answer to a never-answered thing brings back
 const NG_PQ_GUARD = 3;        // the owed things due longest, asked every session whatever their worth
 const NG_PQ_SLOTS = 4;        // new cards a deck can give in one day: its visit's 4
-// how much worse a loss is than a win in the value: his "you'd have to win 3 to compensate for 1 loss" (1 Dec). LOSS1 makes it
-// the player's own setting; until then this is the value's λ, and nothing else reads it (Win chance and the dealt order keep theirs)
-export const NG_PQ_LOSS = 3;
+// WIN CHANCE ONLY, NO SETTING (U267 a, the owner, 7 Dec): a new thing is worth what it adds to your chance of winning the roll,
+// the number every card shows. A loss and a roll that runs out are both "not a win" ("if i want to win the tournament, i gotta
+// increase the win chance every time"), so there is no loss weight to choose. It was 3 from 1 Dec (his U229 c) and LOSS1's
+// setting (PR #507) closed unmerged. The weight only ever acted through rolls that run out: with every roll decided on points,
+// weights 0 to 5 gave the same order (reports/planner.md, LOSS2). The λ parameter stays for the units; nothing else reads this
+export const NG_PQ_LOSS = 0;
 // where the value is measured from: standing (his note, and U80 b, 30 Oct: Practice gains from a standardized standing start)
 export const NG_PQ_START = "standing-position";
 // HOW OFTEN THE PLAN PRICES AGAIN while it picks today's new things (the owner's U244, "then the next, then the next"): "item",
