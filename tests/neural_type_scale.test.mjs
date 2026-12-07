@@ -187,22 +187,25 @@ test("the phone keeps the label size its width bound was measured at", () => {
 });
 
 // U261 a (owner, 2026-12-07): "on a phone the current name is 22.5 px when it fits the screen, else 18". The fit is
-// `_labelWidthPx` at 22.5 against the room a phone's framing leaves it (`rollCamTarget`: the orb's margin, the pair's widest
-// orb drawn twice at the roll's zoom, the gap and the edge's 12px). The widths here are stubbed so the rule itself is read;
-// the drawn sizes and the 320px bound on the real names are dual-pair.spec.ts, map-names.spec.ts and phone-name-fit.spec.ts.
-// MUTANTS (each red here after a clean control): the fit's comparison inverted; the orb term dropped (the 1px-over case).
+// `_labelWidthPx` at 22.5 against the room a phone's framing leaves it (`rollCamTarget`: the orb's margin, the pair's wider
+// orb at the roll's zoom, its focus mark x1.28 to its middle and its widest ring x3 past it, which the label clears (`halfW`):
+// U261-R1, the reader's finding 2, where the first cut's x1.28 twice cut names that a dealt move's x2.4 ring pushed 3.9px on),
+// the gap and the edge's 12px. The widths here are stubbed so the rule itself is read; the drawn sizes and the 320px bound on
+// the real names are dual-pair.spec.ts, map-names.spec.ts and phone-name-fit.spec.ts.
+// MUTANTS (each red here after a clean control): the fit's comparison inverted; the orb term dropped (the 1px-over case); the
+// first cut's x1.28 twice (1.024 for 1.712 in the source: the 1px-over case).
 test("a phone draws a name that fits at 22.5px and one that would run off at 18px", () => {
   const a = at(390);
   a.graphW = 4000;
   a.nodes = [{ idx: 0, r: 20, pi: 1 }, { idx: 1, r: 24, pi: 0 }];
   let wide = 0;
   a._labelWidthPx = (_n, px) => { assert.equal(px, 22.5, "the fit is measured at the size it would be drawn at"); return wide; };
-  const orb = 2.56 * 24 * Math.max(0.4, Math.min(1, 2 * a.ROLL_ZOOM)) * a.W / a.graphW / a.ROLL_ZOOM;
+  const orb = (1.28 + 3) * 24 * Math.max(0.4, Math.min(1, 2 * a.ROLL_ZOOM)) * a.W / a.graphW / a.ROLL_ZOOM;
   const room = a.W - a.NG_LABEL_LEFT_MIN - 23 - orb;
   wide = room - 1;
   assert.equal(a.nameFontPx(a.nodes[0]), 22.5, "a name 1px inside its room is drawn at 22.5px");
   wide = room + 1;
-  assert.equal(a.nameFontPx(a.nodes[0]), 18, "a name 1px past its room (the pair's wider orb counted) is drawn at 18px");
+  assert.equal(a.nameFontPx(a.nodes[0]), 18, "a name 1px past its room (the pair's wider orb counted, its widest ring past it) is drawn at 18px");
   assert.equal(a.nameFontPx(), 18, "with no node to measure, the bound");
   a.W = 1024;
   assert.equal(a.nameFontPx(a.nodes[0]), 30, "a computer's name is 30px whatever its length");

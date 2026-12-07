@@ -952,12 +952,26 @@ class Component extends DCLogic {
   /** The size the graph draws the CURRENT STATE's name at. The draw, `richLabel` and
    *  `_labelWidthPx` all read this; never re-type the number.
    *  ON A PHONE IT IS THE NODE'S (U261 a): 22.5px where that name fits the room a phone's framing gives it, else 18. The room is
-   *  the screen less the orb's margin (`NG_LABEL_LEFT_MIN`), the pair's widest drawn orb twice (at the roll's zoom, the closest the
-   *  camera frames: `rollCamTarget`), the 11px gap and the draw's 12px at the right edge; the width is `_labelWidthPx` at 22.5,
-   *  the widest of its rows. A node no name is asked for, 18 (dual-pair.spec.ts and map-names.spec.ts hold 320px). */
+   *  the screen less the orb's margin (`NG_LABEL_LEFT_MIN`), the orb up to its middle, then the orb's far half as the label
+   *  clears it (at the roll's zoom, the closest the camera frames: `rollCamTarget`), the 11px gap and the draw's 12px at the right
+   *  edge; the width is `_labelWidthPx` at 22.5, the widest of its rows. A node no name is asked for, 18 (dual-pair.spec.ts and
+   *  map-names.spec.ts hold 320px).
+   *  THE FAR HALF IS THE WIDEST RING THE ORB CAN WEAR (U261-R1, the reader's finding 2). The framing holds the orb off the left edge
+   *  by its focus mark (`rollCamTarget`'s `rDrawn`, x1.28), but the label starts past whatever ring the orb wears (`halfW`, i.e.
+   *  `_nodeHalfW`: x2.4 for a dealt move, x2.7 for a page's or a list's light, x3 for a session's ring). The first cut counted the
+   *  focus mark twice, so a dealt technique's label (its hand on a phone rings it x2.4) started 3.9px past the room the rule gave
+   *  it: measured at 390, "High Guard to Rubber Guard", classified to fit with 0.7px to spare, was drawn at 22.5 and cut to
+   *  "High Guard to Rubber Gu…" (label at x 73.7, 3.9 past the rule's 69.8) where 18 holds it whole. NOT DECIDED FROM EACH FRAME'S
+   *  ROOM: that room moves with the camera through every flight and arrival and with every ring dealt or lifted, so a name near
+   *  the bound would change size in mid-flight or when its hand is dealt; the rings come and go, so the room is taken with the
+   *  widest (x3): a name is 22.5 only where it fits whatever its orb wears, and keeps its size while it is the place you stand on.
+   *  Pinned by phone-name-fit.spec.ts ("the widest names at 22.5 are drawn whole").
+   *  (A camera the player moves, a pan or a pinch, gives the room it gives: the name is fitted to it, `_fitText`, as on dev.) */
   nameFontPx(n) {
-    // the orb drawn at the roll's zoom: `rollCamTarget`'s `rDrawn` (x1.28) at vw = graphW x ROLL_ZOOM, twice (2.56)
-    return !this.isMobile() ? this.NG_NAME_PX : n && this._labelWidthPx(n, NG_NAME_FIT) + 2.56 * Math.max(n.r, (this.nodes[n.pi] || n).r) * Math.max(0.4, Math.min(1, 2 * this.ROLL_ZOOM)) * this.W / this.graphW / this.ROLL_ZOOM + this.NG_LABEL_LEFT_MIN + 23 <= this.W ? NG_NAME_FIT : this.NG_NAME_PX_NARROW;
+    // at vw = graphW x ROLL_ZOOM (scale W / vw): the focus mark x1.28 to the orb's middle and the widest ring x3 past it, 4.28 radii,
+    // at the node scale there, `nodeK` = max(0.4, min(1, 2 x ROLL_ZOOM)): its floor, 0.4, while ROLL_ZOOM is under 0.2 (0.085), so
+    // 4.28 x 0.4 = 1.712 (tests/neural_type_scale.test.mjs computes the room from nodeK's whole rule and goes red if that moves)
+    return !this.isMobile() ? this.NG_NAME_PX : n && this._labelWidthPx(n, NG_NAME_FIT) + 1.712 * Math.max(n.r, (this.nodes[n.pi] || n).r) * this.W / this.graphW / this.ROLL_ZOOM + this.NG_LABEL_LEFT_MIN + 23 <= this.W ? NG_NAME_FIT : this.NG_NAME_PX_NARROW;
   }
 
   /** The announcer is a STATUS LINE and must read below the name of the state it describes.
@@ -24939,13 +24953,20 @@ class Component extends DCLogic {
           // consumed above) CLOSES IT. On a place it goes on, after, to what the place does with the drawer beside it; on the bare map
           // the close is ALL it does, so with an article open the first tap closes only the drawer and a second closes the page. Not
           // a press that has closed something of its own (`spent`), and not during Master the game (U258 a, dev's predicate: the
-          // session's drawer stays, and the bare map does what it does beside it, the page closing, the session kept: `_bareMap`);
-          // the close is read AFTER the press, so a press on a place, which ends that session (`stageRollAt`), closes it. A press OFF the
-          // map outside the drawer is the reader's press-outside pair's (reader.src.js, `installReader`), deferred with it: before
-          // the reader's install nothing lies outside the drawer to press but the map (the page, its card, hand and film come with it).
+          // session's drawer stays, and the bare map does what it does beside it, the page closing, the session kept: `_bareMap`).
+          // DURING MASTER THE GAME A PRESS ON A PLACE IS A PRESS ON THE MAP (U258-R1, the reader's finding 1; his words: "a click on
+          // the map leaves the sidebar and its card alone; the card folds only from the dimmed sidebar, its head or the slab"). It
+          // went on to the place (`stageRollAt`), which ends the session (`rollFromPosition`, as on dev) and so closed the drawer
+          // too: the card, the session and the drawer went in one click. Now it does what the bare map does beside the session
+          // (`_tapBackground`), as during a roll a press on a node leaves it as the bare map does (ESC2, below): the map is not the
+          // session's surface, and a place is opened once the card is folded. A phone's strip tap was the drawer's already
+          // (consumed at pointerdown). The close is read after the press, as before (`openDossier` shuts the drawer itself).
+          // A press OFF the map outside the drawer is the reader's press-outside pair's (reader.src.js, `installReader`), deferred with
+          // it: before the reader's install nothing lies outside the drawer to press but the map (the page, its card, hand and film
+          // come with it).
           const pane = () => !spent && this.deckShown && !this._practiceInDrawer(), bare = pane();
           this._updateHover(e);
-          if (this._hover && this._hover.idx >= 0) {
+          if (this._hover?.idx >= 0 && !this._practiceInDrawer()) {
             // ── TAPPING A NODE IS COMING BACK (v1.129.5) ─────────────────────────────────────
             // Owner: "sometimes when i click techniques like Float Passing … nothing happens, no
             // navigation, no url change, no new dialog … nothing but the node lighting up", and
