@@ -26,6 +26,7 @@
     "validate:redirect-limits": "python3 scripts/check_redirect_limits.py",
     "validate:redirect-limits:source": "python3 scripts/check_redirect_limits.py --source",
     "validate:payload": "python3 scripts/check_payload_budget.py",
+    "validate:sitemap-dates": "python3 scripts/check_sitemap_dates.py",
     "validate:build-chains": "python3 scripts/check_build_chains.py",
     "validate:build-shape": "python3 scripts/check_build_fingerprint.py",
     "validate:build-shape:update": "python3 scripts/check_build_fingerprint.py --update",
