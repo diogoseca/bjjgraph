@@ -90,8 +90,11 @@ for (const path of [
     expect(proof.horizontalTabs).toBe(0)
     // Positions read in the owner's order (2026-11-01): article-order.spec.ts. Everything else keeps this one, except that
     // S1 a (owner, 2026-11-06): a submission's guide leaves this order and goes last; safety-line.spec.ts pins it.
+    // WAS: a transition and a submission read this list too, mistakes last. NOW (MORE2, the owner's U269 a, 8 Dec 2026): a technique
+    // reads its mistakes third and its related principles after its own (related-principles.spec.ts); a reference page keeps it.
     const main = /^\/Positions\//.test(path) ? ['videos', 'aka', 'confused', 'definition', 'principles', 'options', 'safety', 'mistakes', 'statistics', 'overview', 'prerequisites', 'training']
-      : ['videos', 'overview', 'principles', 'recognition', 'setup', 'prerequisites', 'options', ...(path.startsWith('/Submissions/') ? [] : ['safety']), 'mistakes']
+      : /^\/(Transitions|Submissions)\//.test(path) ? ['videos', 'overview', 'mistakes', 'principles', 'principle-links', 'recognition', 'setup', 'prerequisites', 'options', ...(path.startsWith('/Submissions/') ? [] : ['safety'])]
+      : ['videos', 'overview', 'principles', 'recognition', 'setup', 'prerequisites', 'options', 'safety', 'mistakes']
     const actual = proof.types.filter(t => main.includes(t!))
     expect([...new Set(actual)]).toEqual(main.filter(t => proof.types.includes(t)))
     if (proof.types.includes('related')) expect(proof.types.slice(proof.types.indexOf('related'))).toEqual(proof.reference && proof.types.includes('sources') ? ['related', 'sources'] : ['related'])

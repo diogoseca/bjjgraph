@@ -61,6 +61,10 @@ import { journey } from '../dsl'
 // the block nearest the top are the same at both depths; line-dom-first kills that mutant on "opening Explore keeps the line".
 // read-more-no-reflow: with no observer on the tiles a later layout still sorts them, so the observer alone is not what this pins;
 // columns-stale-height is its gate, on a tile that grows with no other layout to carry it.
+// columns-close-waits-a-frame SURVIVES (found by MORE2's review fixes, 8 Dec 2026, against a green baseline): on dev e76171105's reader too,
+// so it predates MORE2. With no layoutNow after the close, the columns are already hole-free in the same task (a throwaway probe: Mount/Top,
+// Closed-Guard/Bottom and Side-Control/Top, 24px every gap, with or without the arrival's question declined), so this test's hole count
+// cannot see the call it names. UNGUARDED until a test reads what that call decides (the sides) rather than the gaps.
 //   u59-tab-rtl            Tab walks the tiles in the order the eye does (the columns mirrored)
 //   u59-measure-unset      prose lines keep a readable measure (the 46ch column removed)
 //   line-dom-first         opening Explore keeps the topmost line of EITHER column (the first block in source order)
@@ -580,12 +584,18 @@ test('closing a tile moves nothing before it, reflows what follows, and reopenin
   columns(back)
 })
 
-// U100 a: what the split is for, on the page that left the most behind: no split leaves 1,217px under the other column here, the split 22px.
+// U100 a: what the split is for. It was measured on Knee Slice Pass, the page that left the most behind (no split left 1,217px under
+// the other column, the split 22px); since MORE2 this journey opens Toreando Pass, for the reason below.
 // BLIND SPOT, named: "the columns end together" holds on a Transition, where Training is last, and this journey runs on one. A Submission
 // could not pass it: Safety stands last and alone there, median 1,592px against 916px with no split. That is U111, the owner's question.
-const KNEE = '/Transitions/Knee-Slice-Pass/Attacker'
+// WAS: Knee Slice Pass. NOW (MORE2, v1.393.0, the owner's U269 a): a technique reads its mistakes third, and on Knee Slice Pass that
+// leaves the left column so short before Training that all six phases fill it and the columns end 328px apart. The packing did not
+// change, the page did: over 32 sampled technique pages the columns end closer than on dev (median gap 177 -> 121px, mean 250 -> 192;
+// 8 pages better by over 200px, 4 worse). Toreando Pass keeps the claim's shape (six phases in both columns, 9px apart), and both of
+// this journey's mutants, columns-end-apart and training-one-tile-columns, were re-run red on it.
+const KNEE = '/Transitions/Knee-Slice-Pass/Attacker', TOREANDO = '/Transitions/Toreando-Pass/Attacker'
 test('U100 a at 1440x900 the phases fill both columns and the columns end together', async ({ page }) => {
-  await boot(page, 1440, 900, KNEE)
+  await boot(page, 1440, 900, TOREANDO)
   const d = await dashboard(page), left = (t: Dash['tiles'][number]) => Math.round(t.box.left)
   columns(d)
   const lanes = [...new Set(d.tiles.map(left))]
@@ -677,8 +687,11 @@ test('the index follows each section of /Systems, whose eight rows share one typ
 
 // #345's review: a closed tile stays connected, so the hold kept a line that no longer has a box, read its top as 0, and threw the reader
 // up by heldY on every pass of the pane's slide. It predates #345, and Training's one ✕ over many tiles widened it. hold-closed-line.
+// WAS: Knee Slice Pass. NOW (MORE2, v1.393.0): a technique's mistakes come third, which moves Options beside Training's heading there,
+// and the hold takes the first line at or below the top in EITHER column, so it held an Options line. Of 24 sampled transitions, 15 keep
+// a Training line nearest under this scroll; Toreando Pass is one, with six phases. hold-closed-line was re-run red on it.
 test('a held line whose tile closes is let go, and the pane closing leaves the reader where it was', async ({ page }) => {
-  const j = await boot(page, 1440, 900, KNEE)
+  const j = await boot(page, 1440, 900, TOREANDO)
   await expect(page.locator('[data-reward-close]')).toBeHidden({ timeout: 15000 })
   await page.emulateMedia({ reducedMotion: 'no-preference' })
   await page.locator(READY).evaluate(e => { const t = e.querySelector('[data-reader-body]>[data-section-type=training]>h2')!; e.scrollTop += t.getBoundingClientRect().top - e.getBoundingClientRect().top - 2 })

@@ -23330,23 +23330,16 @@ since v1.255.0** (when `moves` shipped), so no orphaned escape row exists and no
 - the card-key gate's escapes half (scripts/check_card_keys.py, already in ci-validate): each side compiled by ITS OWN
   code (a `short_response` change re-keys every card and fails too), paired by key, then label, then the authored row
   and destination, then the destination alone; a clipped card's row must follow its rename; counts printed, 0 fails;
-- the content bot's `restore_escape_labels`, beside `restore_questions`: a label the model changed gets its action
-  back, ids are carried or stripped, and the shown schema hides the new `id`. Until now any Saturday run could re-key
-  953 of the 1,049 cards (only the clipped ones were refused); none had been.
+- the content bot's `restore_escape_labels`: a label the model changed gets its action back, ids are carried or
+  stripped, the shown schema hides `id`. Until now a Saturday run could re-key 953 of the 1,049 cards; none had.
 
-**With no ids nothing moves.** The 1,049 compiled escapes are byte-identical under dev's code and this branch's; dev's
-emit and this one's write the same 5,051 wire files but for the MDP manifest and its two variant descriptors, whose
-provenance alone moved (the emitter's and the app's hashes, so the mechanics hashes): the details hash and all 63 MDP
-parts are unchanged. A differential of 100 seeded records (944 escape answers on each build: own and threat, Yes and
-No, Undo, pulls both ways, a guest join, reboots) read 9,776 readings on dev be6c881dd and on this build: 0 differ; a
-key one character off differs in 7,710.
+**With no ids nothing moves.** The 1,049 escapes compile byte-identical; of 5,051 wire files only the MDP manifest and
+its two variants moved (provenance hashes; all 63 MDP parts unchanged). 100 seeded records (944 escape answers, Undo,
+pulls, a guest join, reboots) read 9,776 readings on dev be6c881dd and this build: 0 differ; a key one character off, 7,710.
 
-**An older build** keys an escape by the label it is shown. `tests/artifacts/_old_escape_key.mjs` ran the real class and
-host of production v1.306.2, of v1.298.0 (production until 30 Nov, possibly still open in a tab) and of dev v1.308.0 on a
-keyed row: each keeps it through load, save, a pull both ways, a guest join and a second tab beside this build, the
-pushes stop after round one, and it reads the reworded card as new, filing its answer under the new label's hash (hidden
-once that tab reloads). No build deletes a moves cell, so no step had to reach production first (ruling d). A control
-whose merge drops the keyed cell fails checks 2 to 7.
+**An older build** keys an escape by its label: `tests/artifacts/_old_escape_key.mjs` ran production v1.306.2, v1.298.0
+and dev v1.308.0 on a keyed row; each keeps it through load, save, pulls, a guest join and a second tab, and files a
+reworded card's answer under the new label's hash. No build deletes a moves cell (ruling d); a control that drops it fails.
 
 **Mutants, each red on a named test** (13): `_moveKey` ignoring `k`, or keyed by the label alone (escape_key 2, 3); the
 emitter's `k` on every id, the field named `id` (escape_key 2), the collision refusal (escape_key 4); the gate's base
@@ -23374,14 +23367,11 @@ replaced, as the template's sentence could be read; a wrong first id). Fixed in 
   only on submissions that make escape cards (not the 1,011 transitions that carry options);
 - an id ending in a newline: Python's `$` matched before it, the app's pattern does not; the three patterns (cards, the
   card emitter, escapes) now end in `\Z`;
-- the hidden-moves journey asserts the escape's key rule, not its label's hash, so it stays true once that escape is keyed;
-- the gate prints the faults found before it stops; the sweep behind the 0-of-9,776 figure is committed
-  (`tests/artifacts/_escape_key_sweep.mjs`; re-run against dev 5b7d68045: 0 differ, its mutant 7,710);
-- PR #480's new question writer, `apply_batch`, is pinned to leave defensive options byte-identical.
+- hidden-moves asserts the key rule, not the label's hash; the gate prints its faults before stopping; the 9,776-reading
+  sweep is committed (`tests/artifacts/_escape_key_sweep.mjs`); PR #480's `apply_batch` leaves defensive options alone.
 The reader's cases A to I through the new gate: every one that orphans a key fails; B' and H (the id kept) pass; D (a
-rewording that also changes its destination) still passes, read as a card deleted and another added. Mutants, each alone,
-each red on a named test: 21, the reader's three survivors among them (the gate's destination step, its compared-nothing
-floor, the bot's place step).
+rewording that also changes its destination) still passes, as a deletion plus an addition. Mutants: 21, each red on a named
+test, the reader's three survivors among them.
 
 **R2, after the reader's re-check (F1, F2 and the minor items FIXED; one new fault).** N1: R1's way out for a new
 escape, "its own label's hash" as its id, was byte for byte a rewording whose id is the hash of its NEW label, so that
@@ -25020,3 +25010,17 @@ MP journey first survived: it waited only for sleep, and the look's camera lease
 the look on their own deadlines; it now starts from no deadline pending (`_dueT`). **Bytes:** eager 395,456 B gzip (4,544
 under the action line); neural.js 821,695 B raw (+179 for the round); deferred 573,571 (+32, M3's guard; the ceiling moved
 to it in its own commit, SLEEP1 Q4 a); the census app rows re-seeded.
+
+## v1.393.0 — A technique reads its mistakes third and its related principles after its own, each opened in place (MORE2; the owner's U269 a, 8 Dec 2026)
+
+His note: "related principles should have the link be a small icon right of the principle name, and it should show after
+essential principles". A technique reads How it works, Common mistakes, Essential principles, Related principles, then as
+before (TECHNIQUE_ORDER). Related: the principles naming the move (`refs`, both halves; 51 principles, 655 technique sites).
+A name opens in place, the 44px icon a new tab; neither ends a roll.
+**Specs moved** (WAS/NOW at each): article-sections, article-order, safety-line, reading-navigation; article-dashboard's
+U100 a and held-line journeys to Toreando Pass (Knee's columns now end 328px apart; 32 pages: median gap 177 -> 121px).
+**Review fixes** (Cobbler's rulings): own `ng-rp` classes (Explore's card and the belt's rows own the old); no 2 s
+wait, the section lands late in place, the line read held; a failed index retried; a bare name is the site's link (Leg
+Entanglement, a Position: 38 sites lose their only row); no family sentence as the why; no position refs.
+**Mutants, each red:** M1-M20 (related-principles.spec.ts); order-position-list, order-reaches-others, columns-end-apart,
+training-one-tile-columns, hold-closed-line. **Bytes:** eager 0; deferred 580,836 (+7,265), its ceiling in its own commit.
