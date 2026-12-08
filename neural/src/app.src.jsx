@@ -16470,8 +16470,9 @@ class Component extends DCLogic {
     const m = this.legendMarkRef.current; if (!m || !this.adv) return;
     const dt = this._mdt || 0.016;
     this.adv.cur += (this.adv.target - this.adv.cur) * (1 - Math.exp(-dt / 0.26));
-    // (SLEEP1) it lands: within 0.005 of its target (the marker's own step, `toFixed(2)`) it IS there, so the bar can sleep
-    if (Math.abs(this.adv.target - this.adv.cur) < 0.005) this.adv.cur = this.adv.target; else this._live("win");
+    // (SLEEP1) it lands: within 0.005 of its target (the marker's own step, `toFixed(2)`) it IS there, so the bar can sleep.
+    // Production only (`_fr`), like the camera's arrival: test mode eases as it always did (the reader of PR #518)
+    if (Math.abs(this.adv.target - this.adv.cur) < 0.005) { if (this._fr) this.adv.cur = this.adv.target; } else this._live("win");
     m.style.left = (100 - this.adv.cur).toFixed(2) + "%"; // v1.134.0 (owner): Win rides LEFT now — the scale is mirrored at the writer, the model is untouched
     m.style.opacity = this.adv.shown ? (this.adv.stale ? "0.35" : "1") : "0";
     if (this.adv.glow > 0) { this.adv.glow = Math.max(0, this.adv.glow - dt / 0.95); this._live("win"); }
@@ -24754,7 +24755,10 @@ class Component extends DCLogic {
     if (!lf && ctx.holdLift) {
       // Pausing freezes the framing, including its screen-space clearance. A
       // manual camera write adopts a fresh integrator with zero lift as usual.
-      L.v = 0;
+      // (SLEEP1, the reader of PR #518, M1) ...and the frozen lift is its own target, for the arrival below only (`L.w` keeps
+      // what it was): measured against 0, a lift left at 0.75 to 85 px by a paused or staged board kept the camera "moving"
+      // on 599 of 600 frames, so that map never slept. Pinned by tests/camera_rest.test.mjs.
+      L.v = 0; want = L.o;
     } else if (continuous && Math.abs(want - prevWant) < (W <= 640 ? 4 : 12) && !L.wait && (L.exact || Math.abs(want - L.o) < 1.5)) {
       L.v = dt > 0 ? (want - L.o) / dt : 0; L.o = want; L.exact = true;
     } else {
@@ -24769,10 +24773,23 @@ class Component extends DCLogic {
     // the target leaves or a flight starts. Arrival is sticky on purpose: judged afresh each frame from the drawn place, a
     // camera a hair over the line read as moving on the first short frame after a wake, stepped, and moved the pulses (the
     // auditor's one miss). Production only: in test mode nothing sleeps and the camera is exactly as before.
-    const off = (Math.abs(TV.x - next.x) + Math.abs(TV.y - next.y)) * W / next.w + Math.abs(Math.log(TV.w / next.w)) * W + Math.abs(want - L.o);
+    // What the reader of PR #518 found, each now part of the rule (all three were invisible to every journey, which run in
+    // test mode, where `_fr` is null and nothing holds; map-sleeps.spec.ts and tests/camera_rest.test.mjs drive them in
+    // production mode):
+    //   H2  "arrived" was only "next is at its target", and a DIRECTED POSE hands a target equal to itself (`_openingFrame`
+    //       before the pick: the graph's centre at the pose's own width), so the opening's zoom held still for 1.3 s and then
+    //       cut 1.9x in one frame. So the step the camera itself takes this frame counts as well as the distance still to go:
+    //       no target that travels with the camera reads as arrived (a pose frame standing still arrives for that one frame,
+    //       and the next step it takes is motion again).
+    //   H1  the hold RETURNED before the display write, and the pane's inset reaches the screen only there (`TV` is pane-free,
+    //       so it never moves while `uiShift` eases): at rest, the drawer opened and the map did not slide, then jumped 180 px
+    //       at the next retarget. The hold keeps the place it arrived at (base and lift) and still SHOWS it at this frame's
+    //       inset and size, as every other frame does.
+    const off = (Math.abs(TV.x - next.x) + Math.abs(TV.y - next.y) + Math.abs(next.x - base.x) + Math.abs(next.y - base.y)) * W / next.w
+      + (Math.abs(Math.log(TV.w / next.w)) + Math.abs(Math.log(next.w / base.w))) * W + Math.abs(want - L.o) + Math.abs(L.o - o0);
     if (m.flight || off > NG_CAM_REST_PX) { m.rest = 0; this._live("camera"); }
     else if (this._fr) {
-      if (m.rest && m.shown) { m.base = base; m.v = { x: 0, y: 0, l: 0 }; L.o = o0; L.v = 0; return; }
+      if (m.rest && m.shown) { next = m.base = base; L.o = o0; }
       m.rest = 1; m.v = { x: 0, y: 0, l: 0 }; L.v = 0;
     }
     const cx = next.x - frac * next.w, cy = next.y + L.o * next.w / W;
@@ -24843,9 +24860,9 @@ class Component extends DCLogic {
   _within(t0, d) { const b = this.now - t0 < d; if (b) this._due(t0 + d); return b; }
   requestFrame(why) {
     const f = this._fr; if (!f) return;   // test mode (the pump draws) or not started
-    // a frame already asked for draws the change; one RUNNING may have drawn before it, so it asks for one more. Neither
-    // restarts the calm count: a waker that fires on every frame must not be able to keep a still map awake (the count is
-    // the movers' to restart, `_live`)
+    // a frame already asked for draws the change; one RUNNING may have drawn before it, so it asks for one more (`_again`,
+    // granted up to twice the calm count, `_frameFn`). Neither restarts the calm count: a waker that fires on every frame must
+    // not be able to keep a still map awake (the count is the movers' to restart, `_live`)
     if (this._raf) { if (this._raf < 0) this._again = 1; return; }
     clearTimeout(this._zzTo); this._calm = 0;
     const t = performance.now() / 1000;
@@ -24875,16 +24892,28 @@ class Component extends DCLogic {
       f.drawn++; f.why = this._lv; this._ambOn = !!this._lv;
       this._mo?.takeRecords();
       if (this._lv) this._calm = 0;
-      if (this._lv || this._again || ++this._calm < NG_SLEEP_CALM) { this._raf = requestAnimationFrame(this._frameFn); return; }
+      // (the reader of PR #518) a waker run by the frame itself (`_again`: only code inside `_tick` can call one while a frame
+      // runs; every event waits for the frame to end) gets frames past the calm count, never an endless run of them: written
+      // `_lv || _again || ++_calm`, it skipped the count, so one called on every frame kept a still map awake for ever (seen:
+      // `resize()` on a wrap of no size, every frame). Pinned by map-sleeps.spec.ts ("a waker every frame").
+      if (this._lv || ++this._calm < NG_SLEEP_CALM || this._again && this._calm < 2 * NG_SLEEP_CALM) { this._raf = requestAnimationFrame(this._frameFn); return; }
       this._raf = 0; this._zz = this._now; f.slept++;
       if (this._dueT < Infinity) this._zzTo = setTimeout(() => this.requestFrame("due"), Math.max(0, this._dueT - this._now) * 1000 + 4);
     };
+    // a CSS transition or animation moves a card's box, which the names and the camera read: awake while it runs (its end wakes
+    // too). 0.6 s, though an animation can be longer (the reader of PR #518: ngRise and ngRiseFade 1.3 s, ngComboPop 1.15 s,
+    // ngPop 1.1 s), so a name can sit on a still-rising pop for up to 0.7 s, until its end wakes the map. Tried at 1.4 s for
+    // animations and taken back: the window keeps the WHOLE map drawing, and it added ~50 frames after a camera flight
+    // (map-sleeps.spec.ts's camera journey measured 59 and 56 frames after the last visible move, against its 40).
     const wake = () => this.requestFrame("input"), css = (e) => { if (/run|start/.test(e.type)) this._cssT = this.now + 0.6; this.requestFrame("css"); };
-    // (no touch events: a touch fires the pointer events too, and a pan the browser takes over ends in pointercancel, then scroll)
-    for (const e of ["pointerdown", "pointermove", "pointerup", "pointercancel", "wheel", "keydown", "keyup", "scroll", "focusin", "focusout"])
+    // (no touch events: a touch fires the pointer events too, and a pan the browser takes over ends in pointercancel, then scroll.
+    // `pointerout`: a pointer leaving the window moves nothing else, and the hover look's leave wait starts there:
+    // master-list.src.js's own `pointerout` listener, the reader of PR #518)
+    for (const e of ["pointerdown", "pointermove", "pointerup", "pointercancel", "pointerout", "wheel", "keydown", "keyup", "scroll", "focusin", "focusout"])
       this._on(window, e, wake, { capture: true, passive: true });
-    // a CSS transition or animation moves a card's box, which the names and the camera read: awake while it runs (its end wakes too)
     for (const e of ["transitionrun", "animationstart", "transitionend", "animationend"]) this._on(window, e, css, true);
+    // a 2D canvas whose context the GPU lost is blank when it comes back, until a frame draws it (the reader of PR #518)
+    if (this.canvas) this._on(this.canvas, "contextrestored", () => this.requestFrame("context"));
     this._on(document, "visibilitychange", () => this.requestFrame("shown"));
     try {
       // A WRITE OF THE VALUE ALREADY THERE IS NO CHANGE, and the browser records it all the same (`setAttribute`, `hidden`, a

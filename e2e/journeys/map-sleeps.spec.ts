@@ -7,11 +7,16 @@ import { expect, test, type Page } from "@playwright/test"
  * progress. The loop now sleeps when nothing needs a frame and wakes on anything that does (`startLoop`, `requestFrame`,
  * `_live`, `_before` in neural/src/app.src.jsx; its header is THE INVENTORY).
  *
- * HOW THESE RUN: WITHOUT TEST MODE. In test mode no loop runs at all (the pump, `advance()`, draws on demand), so nothing could
- * sleep there; every other journey is untouched by this change for the same reason. Here the app boots as in production, the
- * first roll's draws pinned through the production pre-boot rig (`__NEURAL_RIG`, as payload-first-hand.spec.ts), the network
- * hermetic, and time is REAL. The debug counter is `__neural._fr` ({ drawn, slept, woke: { why: n }, why }); `_zz` is set
- * exactly while the loop sleeps.
+ * HOW THESE RUN: IN PRODUCTION MODE, and how it is entered. Test mode is `window.__NEURAL_TEST__`, which the DSL's
+ * `journey(page).boot` sets before the app loads (e2e/dsl.ts) and the app reads through `isTest()`: there no loop runs at all
+ * (the pump, `advance()`, draws on demand), `_fr` stays null, and every sleep path, the camera's arrival hold included, is off.
+ * So every other journey is untouched by this change, AND BLIND TO IT: the reader of PR #518 found the hold freezing the
+ * drawer's slide (H1) and the opening's zoom (H2) while every journey that frames the pane or the opening ran green in test
+ * mode. This file never calls the DSL's boot: its own `boot()` is a plain `page.goto("/")`, so `startLoop` runs the rAF loop
+ * and sets `_fr`, the first roll's draws pinned through the production pre-boot rig (`__NEURAL_RIG`, as
+ * payload-first-hand.spec.ts), the network hermetic, and time REAL. The debug counter is `__neural._fr` ({ drawn, slept,
+ * woke: { why: n }, why }); `_zz` is set exactly while the loop sleeps. A new claim about the loop, the camera's arrival or
+ * anything production-only belongs here (or in tests/camera_rest.test.mjs, which drives `_camStep` with `_fr` set).
  *
  * THE CLAIMS, each red under the mutant named (a mutant of the app removing the one thing the claim is about), and WHERE it
  * goes red, as measured on 8 Dec (scratch/shared/sleep/mutants.py, every mutant's own run):
@@ -50,16 +55,41 @@ import { expect, test, type Page } from "@playwright/test"
  *  5. THE CAMERA ARRIVES: after its last visible move (0.05 px) the map sleeps within 40 frames, and the slept frame is the
  *     map; the springs alone approach for ever (~6 s here, ~25 s on a phone at a quarter speed).
  *       M16  NG_CAM_REST_PX = 0                     red at the boot's wait for sleep (the boot's own flight never arrives)
+ *  6. THE OPENING'S ZOOM IS FLOWN on every frame of it, sampled from the first frame drawn (H2: a directed pose hands a target
+ *     equal to itself, so "at its target" read as arrived from frame 2, held 1.3 s, then cut 1.9x).
+ *       R2   the arrival measure without the camera's own step          TO_MEASURE_R2
+ *  7. THE DRAWER OPENED AT REST SLIDES THE MAP over its ease, by half its width, and back when it closes (H1: the hold
+ *     returned before the display write, and the pane's inset reaches the screen only there).
+ *       R1   the hold returns before the display write                  TO_MEASURE_R1
+ *  8. A WAKER RUN BY EVERY FRAME DOES NOT KEEP A STILL MAP AWAKE (`_again`; a wrap of no size calls `resize()` every frame).
+ *       MA   `_lv || _again || ++_calm` (the waker skips the count)      TO_MEASURE_MA
+ *  9. context    a canvas whose context comes back is drawn             MC   TO_MEASURE_MC
+ * 10. THE HOVER LOOK ENDS 0.7 S AFTER THE POINTER LEAVES THE WINDOW, on a map asleep when it left (`pointerout` wakes it).
+ *       MP   `pointerout` not an input waker                            TO_MEASURE_MP
  * WHAT IT DOES NOT SEE: the deferred bundle landing ("runtime"), the map's paint ("paint"), a re-ingest ("data") and a web
  * font landing ("font") have no journey of their own (each is a one-line wake at its seam, and each also changes the DOM or
- * comes with a beat); a CSS transition's window ("css") is UNGUARDED here. Test mode, where every other journey runs, has no
- * loop: the frame comparison of dev's build and this one there is scratch evidence in the PR body, not a gate.
+ * comes with a beat); a CSS transition's window ("css", 0.6 s) is UNGUARDED here. A paused board's
+ * frozen lift (M1 of the reader) and the hover look across a deploy (M3) are pinned without a browser:
+ * tests/camera_rest.test.mjs and tests/hover_look.test.mjs. Test mode, where every other journey runs, has no loop: the
+ * frame comparison of dev's build and this one there is scratch evidence in the PR body, not a gate.
  */
 
 const RIG = { "start-pos": [0], role: [0], "ai-skill": [0.5], "max-moves": [0.5] }
 
-async function boot(page: Page) {
+async function boot(page: Page, opts: { opening?: boolean } = {}) {
   await page.addInitScript((rig) => { (window as any).__NEURAL_RIG = rig }, RIG)
+  // THE OPENING, frame by frame from the first: one sample per frame the app DREW (`_fr.drawn` moved), taken by a frame
+  // callback asked for before the app's, so it reads what the previous frame left. It stops once the map first sleeps.
+  if (opts.opening) await page.addInitScript(() => {
+    const S: any[] = ((window as any).__openS = [])
+    const look = () => {
+      const a = (window as any).__neural
+      if (a && a._fr && a.cam && (!S.length || S[S.length - 1].d !== a._fr.drawn))
+        S.push({ d: a._fr.drawn, now: a.now, vw: a.cam.vw, poses: a._camPoses || 0, pick: a._camOpen ? a._camOpen.pick ?? null : undefined })
+      if (!(a && a._zz != null && a.introDone)) requestAnimationFrame(look)
+    }
+    requestAnimationFrame(look)
+  })
   await page.route("**/*", (r) => {
     const u = r.request().url()
     if (/^(http:\/\/localhost|http:\/\/127\.|data:|blob:|about:)/.test(u)) return r.continue()
@@ -333,6 +363,103 @@ test.describe("the map sleeps when it is still (SLEEP1)", () => {
     expect(flight.frozen, "a pulse in flight on a sleeping map (frozen where it was drawn)").toEqual([])
     await asleep(page, 30_000)
     await staysAsleep(page, 1000)
+    await fixedPoint(page)
+  })
+
+  // ── the camera's arrival and what still moves the picture at rest (the reader of PR #518: H1, H2) ──────────────────────
+  test("the opening's zoom is flown on every frame of it, never held and then cut", async ({ page }) => {
+    await boot(page, { opening: true })
+    const S: any[] = await page.evaluate(() => (window as any).__openS)
+    const directed = S.filter((x, i) => i > 0 && x.poses > S[i - 1].poses)
+    expect(directed.length, "premise: the opening was a directed pose (`_openingFrame`), frame by frame").toBeGreaterThan(30)
+    // before the pick the pose zooms in on every frame: a frame whose clock moved and whose view did not is the camera held
+    const held: any[] = [], cuts: any[] = []
+    S.forEach((x, i) => {
+      if (i === 0 || !(x.poses > S[i - 1].poses)) return
+      const p = S[i - 1], dt = x.now - p.now
+      if (p.pick === null && x.pick === null && dt > 0 && x.vw === p.vw) held.push({ i, now: +x.now.toFixed(3), vw: Math.round(x.vw) })
+      // camera-continuity.spec.ts's bound, 1.07 a frame at 60 fps, stated per 60th of a second (time here is REAL)
+      const r = Math.abs(Math.log(x.vw / p.vw)) / Math.max(1, dt * 60)
+      if (r > Math.log(1.07)) cuts.push({ i, ratio: +(x.vw / p.vw).toFixed(3), dtMs: Math.round(dt * 1000) })
+    })
+    expect(held.slice(0, 4), `frames before the pick where the zoom stood still (${held.length})`).toEqual([])
+    expect(cuts.slice(0, 4), `frames whose zoom changed more than 1.07 per 60th of a second (${cuts.length})`).toEqual([])
+    await fixedPoint(page)
+  })
+
+  test("the drawer opened at rest: the map slides with it over its ease, and back when it closes", async ({ page }) => {
+    await boot(page)
+    // the world point at the centre of the screen, where every frame left it (`cam`): its screen x, frame by frame
+    const record = () => page.evaluate(() => {
+      const a = (window as any).__neural, ff = (a.__ff ||= a._frameFn), px = a.cam.cx   // the app's own frame, wrapped once
+      a.__xs = [a.W / 2 + (px - a.cam.cx) * a.W / a.cam.vw]   // where it stands before the press (the ease moves it on frame 1)
+      a._frameFn = (ms: number) => { ff(ms); a.__xs.push(a.W / 2 + (px - a.cam.cx) * a.W / a.cam.vw) }
+    })
+    const read = () => page.evaluate(() => { const a = (window as any).__neural, xs: number[] = a.__xs; let jump = 0; for (let i = 1; i < xs.length; i++) jump = Math.max(jump, Math.abs(xs[i] - xs[i - 1])); return { n: xs.length, first: xs[0], last: xs[xs.length - 1], jump, left: a._paneLayout().left, shown: a.deckShown } })
+    await record()
+    const box = (await page.locator(".ng-logo").boundingBox())!
+    await page.mouse.click(box.x + box.width / 2, box.y + box.height / 2)
+    await asleep(page, 15_000)
+    const o = await read()
+    expect(o.shown, "premise: the drawer is open").toBe(true)
+    expect(o.left, "premise: it takes room on the left (desktop)").toBeGreaterThan(200)
+    // the slide is the pane's inset, half its width; nothing else moves the camera here (the game pauses, the pane law)
+    expect(Math.abs(o.last - o.first - o.left / 2), `the map slid by half the drawer (${JSON.stringify(o)})`).toBeLessThan(3)
+    expect(o.jump, `no frame of the slide jumps (${JSON.stringify(o)})`).toBeLessThan(20)
+    await fixedPoint(page)
+    await record()
+    await page.keyboard.press("Escape")
+    await asleep(page, 15_000)
+    const c = await read()
+    expect(c.shown, "premise: the drawer is shut").toBe(false)
+    expect(Math.abs(c.first - c.last - o.left / 2), `the map slid back (${JSON.stringify(c)})`).toBeLessThan(3)
+    expect(c.jump, `no frame of the slide back jumps (${JSON.stringify(c)})`).toBeLessThan(20)
+    await fixedPoint(page)
+  })
+
+  // ── wakers the reader of PR #518 found missing or unbounded ────────────────────────────────────────────────────────────
+  test("a waker run by every frame does not keep a still map awake (`_again`)", async ({ page }) => {
+    await boot(page)
+    // a wrap of no size: every frame then finds the canvas the wrong size and calls `resize()`, which asks for a frame
+    // (`requestFrame("resize")`) from inside the frame running, and returns (nothing to size)
+    await page.evaluate(() => { (window as any).__neural.wrapRef.current.style.display = "none" })
+    await asleep(page, 5_000)
+    await staysAsleep(page, 1000)
+    await page.evaluate(() => { (window as any).__neural.wrapRef.current.style.display = "" })
+    await asleep(page, 5_000)
+    await fixedPoint(page)
+  })
+
+  test("context: a canvas whose context comes back is drawn again", async ({ page }) => {
+    await boot(page)
+    const o = await openOrb(page)
+    const p0 = await pixels(page)
+    // (a 2D context cannot be lost on purpose; its event is what the browser sends when the GPU gives it back, blank)
+    await wakesBy(page, "context", () => page.evaluate((i) => { const a = (window as any).__neural; a._sessionNodes = [i]; a.canvas.dispatchEvent(new Event("contextrestored")) }, o!.idx))
+    await asleep(page)
+    expect(await pixels(page), "the ring set with it is drawn").not.toBe(p0)
+    await fixedPoint(page)
+  })
+
+  test("the hover look ends 0.7 s after the pointer leaves the window, on a map that was asleep", async ({ page }) => {
+    await boot(page)
+    const box = (await page.locator(".ng-logo").boundingBox())!
+    await page.mouse.click(box.x + box.width / 2, box.y + box.height / 2)
+    await page.waitForFunction(() => { const a = (window as any).__neural; return a.deckShown && a.paused && a._gameplanRuntime?.ngHoverLook }, null, { timeout: 30_000 })
+    await asleep(page, 15_000)
+    // the look: a mouse resting 0.4 s on an orb with the drawer open (PUX1, master-list.src.js)
+    let looked = false
+    for (const o of await openOrbs(page)) {
+      await page.mouse.move(o.x, o.y)
+      looked = await page.waitForFunction(() => (window as any).__neural._shown?.by === 2, null, { timeout: 2_000 }).then(() => true, () => false)
+      if (looked) break
+    }
+    expect(looked, "premise: a resting mouse brought up the look").toBe(true)
+    await asleep(page, 5_000)
+    // the pointer leaves the window (no element under it): the event a browser sends, on the map's canvas
+    await page.evaluate(() => (window as any).__neural.canvas.dispatchEvent(new PointerEvent("pointerout", { bubbles: true, relatedTarget: null })))
+    await expect.poll(() => page.evaluate(() => (window as any).__neural._shown?.by ?? null), { message: "the look ended, on the map's own deadline", timeout: 3_000 }).not.toBe(2)
+    await asleep(page, 5_000)
     await fixedPoint(page)
   })
 })

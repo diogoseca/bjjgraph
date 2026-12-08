@@ -429,7 +429,12 @@ export function ngHoverLook(app) {
   // (SLEEP1) both waits are asked through the app's `_within`, so the map, asleep, wakes when one ends (app.src.jsx, `startLoop`).
   // `app.now` is the clock `_tick` set just before calling this (a number on both callers), so the old `now = app.now || 0`
   // local, used only above once the waits moved, went: the deferred ceiling has no room for the wake's own 16 bytes.
-  if (sh && sh.by === 2 && app._hoverOff != null && !app._within(app._hoverOff, NG_HOVER.leave)) {
+  // AN APP FROM BEFORE THE DEPLOY HAS NO `_within` (the reader of PR #518, M3): a tab opened before it fetches THIS runtime the
+  // first time it needs it (`_fetchGameplanRuntime`, no version check), so a bare call threw in `_tick` on every hovered paused
+  // frame, skipping the camera and the draw. Without it the wait is the subtraction it always was (an old app never sleeps).
+  // Pinned by tests/hover_look.test.mjs.
+  const within = (t, d) => app._within ? app._within(t, d) : app.now - t < d;
+  if (sh && sh.by === 2 && app._hoverOff != null && !within(app._hoverOff, NG_HOVER.leave)) {
     app._shown = null;
     const s = app._session;
     if (s && s.practice && !s.list && s.czOpen == null && app._sessionInline()) app._cardLook(s.keys[s.idx || 0]);   // (a cloze shows its place its own way)
@@ -438,7 +443,7 @@ export function ngHoverLook(app) {
   if (app._czAt()) return;   // an open cloze holds the map (PUX1-R1, the reader of PR #494, finding 2)
   const d = app._hoverDeaf;
   if (d && Math.hypot(ngPtr.x - d.x, ngPtr.y - d.y) >= NG_HOVER.deaf) app._hoverDeaf = null;
-  if (!h || !(h.idx >= 0) || !ngPtr.m || app._replay || app._hoverDeaf || app._within(h.t || 0, NG_HOVER.settle)) return;
+  if (!h || !(h.idx >= 0) || !ngPtr.m || app._replay || app._hoverDeaf || within(h.t || 0, NG_HOVER.settle)) return;
   const n = app.nodes && app.nodes[h.idx], f = app.focusIdx;
   if (!n || (sh && (sh.i === h.idx || sh.i === n.pi)) || h.idx === f || (n.pi >= 0 && n.pi === f)) return;
   app._lookAt(h.idx, 2);
