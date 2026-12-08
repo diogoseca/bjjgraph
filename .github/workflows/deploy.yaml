@@ -9,7 +9,7 @@ on:
 # whole site and only then activates the deployment, and the run continues on into
 # Lighthouse, the graph.json release and the IndexNow submission. Killing a run
 # mid-flight can leave a half-uploaded deployment, a release tag with no assets, or
-# IndexNow pointing at a sitemap that was never published. A newer push therefore
+# an IndexNow ping for pages that were never published. A newer push therefore
 # QUEUES behind the running deploy instead of superseding it.
 concurrency:
   group: deploy-prod-${{ github.ref }}
@@ -511,6 +511,10 @@ jobs:
   # measurements and every check. A refused submission FAILS this job. It runs after the site is live, so that
   # blocks nothing and rolls nothing back; it turns the run red, and the next deploy's base (the last successful
   # run of this workflow) reaches back past it and submits those pages again. `actions: read` is that base lookup.
+  # READING A RED RUN: a red `indexnow` job means the site is live and the ping was refused or unreachable, not that
+  # the deploy failed; its log's `FAIL <CHECK>` line says which. Nothing automated reads this run's conclusion.
+  # Pinned (no if, no continue-on-error, --base auto, no --dry-run, actions: read) by tests/indexnow_workflows.test.mjs.
+  # The checkout keeps no token: every git call here is local, and the runs API gets the token from GH_TOKEN alone.
   indexnow:
     needs:
       - deploy
@@ -523,6 +527,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           fetch-depth: 0
+          persist-credentials: false
 
       - name: Submit the pages this deploy changed to IndexNow
         env:

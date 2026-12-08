@@ -25168,6 +25168,44 @@ refused, and the job was green. Three causes, all in the pinned `bojieyang/index
 N14 (the root copy deleted) is red in `tests/agent_discovery_test.py`. Not covered: the live runs API's filter
 semantics, checked by hand on 8 Dec.
 
+**Review round (same version).** The independent reader's verdict was MERGE AFTER FIXES, with no High. It found two
+Mediums, both unpinned claims at the centre of the PR, and ten Lows.
+- **M1, the wiring.** One line in a workflow could undo the PR with every script test green: `continue-on-error` or
+  `--dry-run` on the ping, or a preview that submits. `tests/indexnow_workflows.test.mjs` now reads every workflow
+  with PyYAML. Only deploy.yaml and deploy-dev.yaml may call the script, once each:
+  - the production call is the `indexnow` job's, after `deploy`, with no `if` and no `continue-on-error`;
+  - it reads exactly `--base auto` with no `--dry-run`, and keeps `actions: read`, GH_TOKEN and a full-history
+    checkout;
+  - the preview's only call is `--check-key-only`.
+  Sixteen mutants on a parsed copy are each named. Two more on the real files turned it red: `continue-on-error` on
+  the job, and `--check-key-only` deleted.
+- **M2, the resubmission.** "A red week is resubmitted" rested on `status=success` in a query no test read: the
+  reviewer dropped it and all 10 tests stayed green. The fake runs API now applies `branch`, `status` and `per_page`
+  as GitHub does. It lists a newer failed run and a newer run on another branch above the real base. Dropping either
+  filter turns the first test red (N15, N16).
+- **The Lows, all fixed:**
+  - **Redirects.** No request follows one. A 302 on the key URL (to /static/, say) and a 303 on the POST are failures;
+    urllib used to replay a POST as a body-less GET and print PASS (N17).
+  - **Retries.** A network error, a 429 and a 5xx are retried with doubling backoff on the runs API, the sitemap and
+    the POST. Then the run fails with one `FAIL` line, never a traceback, and a 429 is red once the retries are
+    spent (N18 to N20). Retries do not apply to a 403 or a 422.
+  - **The zero-pages guard is pinned** (N21).
+  - **`git ls-tree -z`.** A fixture page with a `"` in its name is quoted without it (N25).
+  - **JOIN's noindex rule is now the site's own.** It is the postprocessor contract's parse: one `noindex: true` line
+    in the leading frontmatter, a trailing comment allowed; a body line is text (N24).
+  - **One unjoinable page no longer blocks the week.** Up to three such pages (a draft, an ignored file name) each get
+    a warning annotation and are not submitted; a fourth fails (N22, N23).
+  - **The non-ancestor message says what is true:** usually an older run re-run after a newer one succeeded.
+  - **Wording.** CLAUDE.md's two lines now say the preview only checks its key, and deploy.yaml's header comment no
+    longer describes the old sitemap-driven action.
+  - **Credentials.** The ping's checkout keeps no token. The preview passes its deployment URL through `env:`.
+  - **Reading a red run.** The job comment says a red `indexnow` job means the site is live and the ping was refused
+    or unreachable; the deploy did not fail.
+- **Accepted, not fixed (L6).** Deleted and renamed-away pages are not submitted, although IndexNow asks for deleted
+  URLs too. The sitemap and the 301s still reach crawlers.
+- **Re-run after the fixes.** All 23 script mutants (N1 to N13 re-anchored, N15 to N25) are red at their named tests,
+  and every file was restored byte for byte. N7 is retired with the test it hit; N23 is its successor.
+
 **Not done.** Deleted pages are counted, not submitted. The first production run after this diffs from the deploy before
 it, whose ping was refused like every other: pages promoted before that were never accepted by IndexNow (search engines
 still read the sitemap). A one-off `--base <older sha>` run would cover them; not done without the owner's word.
