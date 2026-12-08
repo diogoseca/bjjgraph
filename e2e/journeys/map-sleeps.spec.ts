@@ -93,6 +93,12 @@ import { expect, test, type Page } from "@playwright/test"
  *       MB   the band's max-height half a pixel off every other layout  red at "a frame was drawn at rest" (dom 15), at 1440x900
  *       MF   `indexFade` without its change guard (removed, then set)   red at "a frame was drawn at rest" (dom 11), at 1440x520: the
  *            set's record has no old value, so dev's filter counts it; the guard, not the filter, holds the fade at rest
+ * 14. A SECTION THAT ARRIVES LATE (v1.395.0: PR #519's Related principles, dev v1.393.0, merged here): the concepts index held
+ *     until the map has slept with Hip Bump Sweep's article up, then let through; the section and its index row land (one
+ *     `layoutNow`, the held line's one scroll), the map sleeps again, stays asleep, and the slept map is the map. NO MUTANT OF
+ *     ITS OWN: the landing adds no writer of its own to the reader's layout (its card and row are laid out by the passes 13 gates,
+ *     red there under M14, MB and MF; its scroll is one assignment), so a removal that keeps the map awake only here was not
+ *     found; it is the regression gate for the late path in production mode. Green at --workers=1 on the merged tree (8 Dec 2026).
  * WHAT IT DOES NOT SEE: the deferred bundle landing ("runtime"), the map's paint ("paint"), a re-ingest ("data") and a web
  * font landing ("font") have no journey of their own (each is a one-line wake at its seam, and each also changes the DOM or
  * comes with a beat); a CSS transition's window ("css", 0.6 s) is UNGUARDED here. A paused board's
@@ -103,7 +109,7 @@ import { expect, test, type Page } from "@playwright/test"
 
 const RIG = { "start-pos": [0], role: [0], "ai-skill": [0.5], "max-moves": [0.5] }
 
-async function boot(page: Page, opts: { opening?: boolean; path?: string; legend?: boolean } = {}) {
+async function boot(page: Page, opts: { opening?: boolean; path?: string; legend?: boolean; held?: () => Promise<unknown> } = {}) {
   await page.addInitScript((rig) => { (window as any).__NEURAL_RIG = rig }, RIG)
   // THE LEGEND'S KEY ON THE FIRST MAP (header, 11): the first time it is seen on screen (on the map alone, not gone, its fade in
   // past half), and the first time it is gone, on the wall clock (`now`'s while the map sleeps), every 10 ms by a plain timer
@@ -138,6 +144,9 @@ async function boot(page: Page, opts: { opening?: boolean; path?: string; legend
     if (/fonts\.(googleapis|gstatic)\.com/.test(u)) return r.fulfill({ status: 200, contentType: "text/css", body: "" })
     return r.abort()
   })
+  // a route of the claim's own over the hermetic one (Playwright matches the last registered first): claim 14 holds the
+  // concepts index, then hands it on (`fallback`)
+  if (opts.held) await opts.held()
   await page.goto(opts.path || "/", { waitUntil: "commit" })
   await page.waitForFunction(() => {
     const a = (window as any).__neural
@@ -648,6 +657,28 @@ test.describe("the map sleeps when it is still (SLEEP1)", () => {
     await page.mouse.move(i0.x, i0.y)
     await page.mouse.wheel(0, 20)
     await expect.poll(async () => (await index(page))!.fade, { message: "scrolled a little: both edges fade", timeout: 3_000 }).toBe("tb")
+    await asleep(page, 15_000)
+    await staysAsleep(page, 1500)
+    await fixedPoint(page)
+  })
+
+  test("a section that arrives late: laid out where the article stands, and the map sleeps again (PR #519's Related principles)", async ({ page }) => {
+    // PR #519 (dev v1.393.0) draws a technique's article without waiting for the concepts index and lands its Related principles
+    // when it comes (`lateLinks`: the card, its index row, one `layoutNow`, the held line put back by a scroll of the reader).
+    // Held here until the map has slept with the article up, then released: the reader's layout and its scroll wake the map
+    // as any page change does, and it sleeps again; at rest, nothing it brought keeps a frame going.
+    let release!: () => void
+    const gate = new Promise<void>((done) => { release = done })
+    await boot(page, { path: "/Transitions/Hip-Bump-Sweep/Attacker", held: () => page.route("**/static/neural/concepts.json", async (r) => { await gate; await r.fallback() }) })
+    await expect(page.locator('[data-reader][data-reader-ready="true"]'), "premise: the article is open").toBeVisible()
+    const LINKS = '[data-reader-body] > .ng-section-card[data-section-type="principle-links"]'
+    expect(await page.locator(LINKS).count(), "premise: drawn without its Related principles, the index held").toBe(0)
+    await expect.poll(async () => (await index(page))?.shown, { message: "premise: its index stands beside it", timeout: 10_000 }).toBe(true)
+    await staysAsleep(page, 1000)
+    const rows0 = await page.locator(".ng-reader-toc-row").count()
+    release()
+    await expect(page.locator(LINKS), "the section arrives").toHaveCount(1)
+    await expect.poll(() => page.locator(".ng-reader-toc-row").count(), { message: "its index row with it" }).toBe(rows0 + 1)
     await asleep(page, 15_000)
     await staysAsleep(page, 1500)
     await fixedPoint(page)

@@ -160,3 +160,104 @@ test("each index row answers its own words, the boundaries midway, the ends 5px 
     expect(ids.indexOf(await page.evaluate(() => (window as any).__tocClicks.slice(-1)[0])), `a press ${under}px under row ${i}'s words opens row ${i}, not the next`).toBe(i)
   }
 })
+
+/**
+ * A SECTION THAT ARRIVES LATE (PR #519, dev v1.393.0, merged here at v1.395.0; the orchestrator's ruling: "PR #519 added a
+ * late-arriving Related principles section to the reader ...: check your reader index band and the held line against a section
+ * that arrives late"). A technique's article is drawn without waiting for the concepts index, and its Related principles land
+ * when the index does (`lateLinks`): the card in its place, its index row (`tocRow`), one `layoutNow` (the band's one writer,
+ * which reads the fade, `indexFade`), and THE HELD LINE: the line being read, the first paragraph or list item at or under the
+ * reader's top (the pick `layoutNow`'s `held` makes for a change of the grid's width), put back where it stood on screen.
+ * THE CLAIMS, at 1440x900 by mouse, on Hip Bump Sweep's attacking page (four principles name the move), concepts.json held until
+ * the page and its index are laid out, the article scrolled so Setup's first line is the one being read (below the section's
+ * place, so the late card lands above it), and a control at the band's foot (a fixture carrying `data-map-foot`, the seam the
+ * corner's controls join) set so every row fits with 17px to spare: released, the index gains Related principles' row, right after
+ * Essential principles; the band keeps its top 12px under the search and its foot 12px over the control, its rows 34px apart,
+ * and each row answers its own box (the page's own hit-testing at its words' middle, the new row with them); one row more than
+ * the band holds, the rows now scroll and the fade says where more of them are (measured: "b", painted, the index not scrolled
+ * since the release, so the layout the section brought wrote it); the held line has not moved. The fixture taken away, the band
+ * runs to the rows' end, the fade gone.
+ * No fix was needed: green on the merged tree as first built (8 Dec 2026). MUTANTS (each built alone and run after a green
+ * control, the served reader.js the mutant's by sha256, the build back byte-identical after): MLATE, `indexFade` dropped from
+ * `layoutNow`'s band (its scroll's call kept) → red at "the rows scroll now, and the fade says where more of them are" (null and
+ * no mask, where "b": scrolled 0 of 17, the index not scrolled once since the release); MHELD, `lateLinks` without its held
+ * line's scroll (dev's) → red at "the held line stays where it was" (76.2 -> 343.2 px).
+ */
+test("a section that arrives late: the index gains its row, the band still fits and answers by row, its fade follows, the held line stays", async ({ page }) => {
+  const HIP = "/Transitions/Hip-Bump-Sweep/Attacker"
+  let asked = 0, release!: () => void
+  const gate = new Promise<void>((done) => { release = done })
+  const j = journey(page)
+  await j.boot(HIP, { beforeNavigate: async () => {
+    await page.route("**/static/neural/content/*.json", (route) => route.continue())
+    await page.route("**/static/neural/concepts.json", async (r) => { asked++; await gate; await r.fallback() })
+  } })
+  await expect(page.locator('[data-reader][data-reader-ready="true"]')).toBeVisible()
+  await expect(page.locator(".ng-reader-toc"), "premise: the index stands beside the grid").toBeVisible()
+  expect(asked, "premise: the article asked for the concepts index, and it is held").toBe(1)
+  const LINKS = '[data-reader-body] > .ng-section-card[data-section-type="principle-links"]'
+  expect(await page.locator(LINKS).count(), "premise: the article is drawn without it").toBe(0)
+  // NOT readerLayoutSettled while the index is held: it waits for the owed section (e2e/dsl.ts)
+  await j.scrollSettled("[data-reader]"); await j.advance(50)
+  const t0 = await band(page)
+  // a control at the band's foot: every row fits, 17px to spare
+  const footTop = Math.round(t0.top + (t0.over + (await page.evaluate(() => (window as any).__neural._readerTocEl.clientHeight))) + 17 + 12)
+  await page.evaluate((footTop) => {
+    const a = (window as any).__neural, wrap = a.wrapRef.current as HTMLElement, wr = wrap.getBoundingClientRect(), t = a._readerTocEl.getBoundingClientRect()
+    const d = document.createElement("div"); d.id = "rib-late-foot"; d.setAttribute("data-map-foot", "")
+    Object.assign(d.style, { position: "absolute", left: t.left - wr.left + "px", top: footTop - wr.top + "px", width: "120px", height: "36px", pointerEvents: "none" })
+    wrap.appendChild(d); a._reader.layout()
+  }, footTop)
+  await j.scrollSettled("[data-reader]"); await j.advance(50)
+  const before = await band(page), room = () => page.evaluate(() => { const t = (window as any).__neural._readerTocEl as HTMLElement; return { max: parseFloat(getComputedStyle(t).maxHeight), content: t.scrollHeight } })
+  const r0 = await room()
+  expect({ fits: before.over <= 0, fade: before.fade, end: Math.round(before.top + r0.max) }, `premise: the band ends 12px over the control and every row fits (${Math.round(r0.max - r0.content)}px to spare), no fade ${JSON.stringify({ before, r0 })}`)
+    .toEqual({ fits: true, fade: null, end: footTop - 12 })
+  // the line being read: Setup's first line, 2px under the reader's top (as related-principles.spec.ts, test 6, holds it)
+  const line = '[data-reader-body] > .ng-section-card[data-section-type="setup"] li'
+  await page.locator(line).first().evaluate((e) => { const r = e.closest("[data-reader]")!; r.scrollTop += e.getBoundingClientRect().top - r.getBoundingClientRect().top - 2 })
+  await j.scrollSettled("[data-reader]")
+  const held = () => page.evaluate((sel) => {
+    const r = document.querySelector("[data-reader]")!, top = r.getBoundingClientRect().top, e = document.querySelector(sel)!
+    const first = [...(window as any).__neural._reader.articleEl.querySelectorAll("p,li")].map((x: Element) => ({ x, y: x.getBoundingClientRect().top }))
+      .filter((q: { y: number }) => q.y >= top - 0.5).sort((p: { y: number }, q: { y: number }) => p.y - q.y)[0]?.x
+    return { y: e.getBoundingClientRect().top, first: first === e, text: e.textContent }
+  }, line)
+  const h0 = await held()
+  expect(h0.first, "premise: it is the line at the reader's top").toBe(true)
+  await page.evaluate(() => { const w = window as any; w.__tocScrolls = 0; w.__neural._readerTocEl.addEventListener("scroll", () => { w.__tocScrolls++ }) })
+  release()
+  await expect(page.locator(LINKS), "the section arrives with the index").toHaveCount(1)
+  await j.readerLayoutSettled(); await j.advance(50)
+  const types = await page.locator(".ng-reader-toc-row[data-toc-type]").evaluateAll((rows) => rows.map((r) => r.getAttribute("data-toc-type")))
+  expect(types.indexOf("principle-links"), `the index gains Related principles' row, right after Essential principles (${types.join(", ")})`).toBe(types.indexOf("principles") + 1)
+  const after = await band(page)
+  expect(after.rows.length, "one row more").toBe(before.rows.length + 1)
+  expect(after.top, "the band's top stays 12px under the search").toBeCloseTo(before.top, 0)
+  expect(after.bottom, "its foot stays 12px over the control").toBeCloseTo(footTop - 12, 0)
+  for (let i = 1; i < after.rows.length; i++) expect(after.rows[i][0] - after.rows[i - 1][0], `row ${i} is 34px under row ${i - 1}`).toBeCloseTo(34, 0)
+  const answers = await page.evaluate(() => {
+    const t = (window as any).__neural._readerTocEl as HTMLElement, b = t.getBoundingClientRect()
+    return [...t.querySelectorAll(".ng-reader-toc-row a")].map((a) => {
+      const g = document.createRange(); g.selectNodeContents(a); const rs = [...g.getClientRects()]
+      const x = rs[0].left + 4, y = (Math.min(...rs.map((r) => r.top)) + Math.max(...rs.map((r) => r.bottom))) / 2
+      if (y < b.top || y > b.bottom) return null   // under the fold of the band: scrolled to, not pressed here
+      const e = document.elementFromPoint(x, y)
+      return !!e && a.contains(e)
+    })
+  })
+  expect(answers.filter((x) => x === false), `each row in the band answers its own words (${JSON.stringify(answers)})`).toEqual([])
+  expect(answers.filter((x) => x === true).length, "premise: the rows in the band were pressed for").toBeGreaterThan(8)
+  expect(after.over, `premise: one row more than the band holds ${JSON.stringify(after)}`).toBeGreaterThan(0)
+  // the fade says where more rows are: "t" above (scrolled), "b" below (more under the foot), as the rows stand now
+  const where = (after.scroll > 1 ? "t" : "") + (after.scroll < after.over - 1 ? "b" : "")
+  expect({ fade: after.fade, painted: after.mask !== "none" }, `the rows scroll now, and the fade says where more of them are (scrolled ${after.scroll} of ${after.over}; index scrolls since the release: ${await page.evaluate(() => (window as any).__tocScrolls)})`)
+    .toEqual({ fade: where || null, painted: true })
+  const h1 = await held()
+  expect(h1.text, "the same line").toBe(h0.text)
+  expect(Math.abs(h1.y - h0.y), `the held line stays where it was (${h0.y} -> ${h1.y})`).toBeLessThanOrEqual(1)
+  await page.evaluate(() => { document.getElementById("rib-late-foot")!.remove(); (window as any).__neural._reader.layout() })
+  await j.readerLayoutSettled(); await j.advance(50)
+  const free = await band(page)
+  expect({ fits: free.over <= 0, fade: free.fade }, "the control gone: the band runs to the rows' end again, no fade").toEqual({ fits: true, fade: null })
+})
