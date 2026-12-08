@@ -817,3 +817,254 @@ test.describe("the reader's pair against an app from before the deploy, by mouse
   })
 })
 
+/**
+ * A RECEIVED CLASS'S RUN KEEPS ITS DRAWER (LAB ANSWER 9 a's untested case, PR #513's independent reader, Re-check 2: "No spec runs
+ * this case ... but the code path is identical"). A shared class's link (`/l/<code>`, built as share-lists.spec.ts builds one: a
+ * coach's list of the six techniques above, `listShareCode`) opens on a fresh device with the drawer on the class, and its "Drill
+ * these" (`[data-shared-drill]`) is `openListSession("__shared")`: a run whose `deckList` is the truthy "__shared", kept by the
+ * same term as an own list's (`s.deckList && !this._studyOpen`). The recipient has studied these moves before (their first cards
+ * due, seeded on the recipient's device as the own list's tests seed theirs), so the run asks at once.
+ * THE CLAIMS, one answer in: by mouse at 1440x900 a click on the bare map, on a place, and on a box beside the drawer (a page
+ * landed first, so the reader's pair is installed: on the link's arrival nothing is; the page is the class's first place,
+ * pressed on the map, H1's walk, and the drawer opened again on the class), each in its own test; by touch at 390x844 a tap on
+ * the strip. After each the drawer is open on the same run with its progress, nothing staged and nothing filed, and the next
+ * answer counts in place. Each of the drawer's own ways out still ends it: Esc (and a place pressed then stages there), its ✕,
+ * and ‹ Back (the drawer stays, on Explore). On a phone nothing opens at the link's arrival: its "Class ▸" opens the drawer on
+ * the class. MUTANT MA (8 Dec 2026, built alone and run after a green control, as above: the list-run term removed from
+ * `_keepDrawer`, `s.deckList && !this._studyOpen`): red at all four keep claims (by mouse the drawer shut, the run's rows gone;
+ * by touch the run and its list gone too: drawer false, run false, list null).
+ */
+/** The class's link opened as a player opens it, the moves' first cards due on the recipient's device, "Drill these" pressed,
+ *  one answer in. `landed`: a page landed first (the class's first lit place pressed on the map, the drawer opened again). */
+async function receivedRun(page: Page, j: ReturnType<typeof journey>, touch: boolean, landed = false) {
+  await j.boot("/")
+  await j.land("Mount Top")
+  const code = await page.evaluate((names) => {
+    const a = (window as W).__neural, id = a.newList()
+    for (const t of names) a.addToList(a.nodes.find((n: W) => n.t === t).id, id)
+    return a.listShareCode(id) as string
+  }, RUN_LIST)
+  // the site serves `/l/<code>` with its link shell (source/public/l.html); the test server serves files only
+  const shell = readFileSync(resolve(__dirname, "../../source/public/l.html"))
+  await page.route("**/l/*", (r) => r.fulfill({ status: 200, contentType: "text/html; charset=utf-8", body: shell }))
+  await j.boot(`/l/${code}`)
+  await j.advance(3000)
+  await expect.poll(() => page.evaluate(() => ((window as W).__neural._sharedIncoming?.ids || []).length), { message: "premise: the link's class arrived" }).toBe(RUN_LIST.length)
+  await page.evaluate(() => (window as W).__neural.set("mcMode", "classic"))
+  const keys = await page.evaluate(async () => {
+    const a = (window as W).__neural, nodes = ((a._sharedIncoming?.ids || []) as string[]).map((id: string) => a.nodes.find((n: W) => n.id === id))
+    const today = a._epochDay(), out: string[] = []
+    for (const n of nodes) {
+      const k = a.deckKeyFor(n).key; out.push(k)
+      if (n.t !== "Armbar from Mount" && n.t !== "Upa Escape") continue
+      await a.hydrateDeck(k)
+      a.srs[k] = a.srs[k] || {}
+      for (const c of a._cardsOf(a.flashcards.decks[k]).filter((c: W) => c.q).slice(0, n.t === "Upa Escape" ? 1 : 3)) a.srs[k][a.cardKey(c)] = [today - (n.t === "Upa Escape" ? 1 : 3), 7, today - 9]
+    }
+    return out
+  })
+  expect(keys.length, "premise: the link resolved to the six techniques").toBe(RUN_LIST.length)
+  // at a computer the class's drawer is open at arrival; on a phone nothing auto-opens, and "Class ▸" opens it on the class
+  if (touch && !(await page.evaluate(() => !!(window as W).__neural.deckShown))) { await hit(page, j, "[data-share-open]", "Class ▸", true); await j.advance(600) }
+  expect(await page.evaluate(() => !!(window as W).__neural.deckShown), "premise: the class's drawer open").toBe(true)
+  if (landed) {
+    // H1's walk: the class's first lit place pressed beside its drawer stages there (its page lands, and the reader with it), the
+    // drawer closes and the class stays lit; the drawer icon opens it again on the class
+    const lit = await page.evaluate(() => {
+      const a = (window as W).__neural, was = a._hover, set = a._focusIdxSet, left = document.querySelector(".ng-explorer")!.getBoundingClientRect().right
+      try {
+        for (let y = 90; y < innerHeight - 90; y += 5) for (let x = innerWidth - 8; x > left + 8; x -= 5) {
+          if (document.elementFromPoint(x, y) !== a.canvasRef.current) continue
+          a._hover = null; a._updateHover({ type: "pointerup", clientX: x, clientY: y })
+          if (a._hover && a._hover.idx >= 0 && set && set.has(a._hover.idx)) return [x, y] as [number, number]
+        }
+        return null
+      } finally { a._hover = was }
+    })
+    expect(lit, "premise: a lit place of the class beside its drawer").not.toBeNull()
+    await page.mouse.move(lit![0] - 20, lit![1] - 20); await page.mouse.move(...lit!)
+    await page.mouse.click(...lit!); await j.advance(1500)
+    await expect(page.locator('[data-reader][data-reader-ready="true"]'), "premise: the place's page landed").toBeVisible({ timeout: 20_000 })
+    expect(await page.evaluate(() => !!(window as W).__neural._reader?.hooked), "premise: the reader, and with it the press-outside pair, is installed").toBe(true)
+    await hit(page, j, ".ng-logo", "the drawer icon", touch); await j.advance(300)
+  }
+  await paneSettled(page)
+  await hit(page, j, "[data-shared-drill]", "Drill these", touch)
+  await expect.poll(() => page.evaluate(() => (window as W).__neural._session?.review?.phase), { timeout: 20_000 }).toBe("due")
+  await answerCard(page, j, touch)
+  await page.evaluate(() => { (window as W).__run = (window as W).__neural._session })
+  const r = await runOf(page, keys)
+  expect({ drawer: r.drawer, run: r.run, list: r.list, rows: r.rows, answered: r.answered }, "premise: the received class's run open in the drawer, one answer in")
+    .toEqual({ drawer: true, run: true, list: "__shared", rows: true, answered: 1 })
+  return { keys, r0: r }
+}
+test.describe("a received class's run, by mouse, 1440x900", () => {
+  test.use({ viewport: { width: 1440, height: 900 } })
+  for (const [where, out] of [["the bare map", "Esc"], ["a place", "its ✕"], ["a box beside the drawer", "‹ Back"]] as const) {
+    test(`a received class's run ("Drill these"): a click on ${where} leaves the drawer on the run; ${out} still ends it (LAB ANSWER 9 a)`, async ({ page }) => {
+      const errors: string[] = []
+      page.on("pageerror", (e) => errors.push(e.message))
+      const j = journey(page)
+      const { keys, r0 } = await receivedRun(page, j, false, where === "a box beside the drawer")
+      const n0 = await stagedN(page), f0 = await filedN(page)
+      if (where === "the bare map") {
+        const p = await barePoint(page)
+        expect(p, "premise: a point of bare map outside the drawer").not.toBeNull()
+        await page.mouse.click(...p!)
+      } else if (where === "a place") {
+        const p = await placePoint(page)
+        expect(p, "premise: a place drawn beside the drawer").not.toBeNull()
+        await page.mouse.move(p!.at[0] - 20, p!.at[1] - 20); await page.mouse.move(...p!.at)
+        await page.mouse.click(...p!.at)
+      } else {
+        const beside = await page.evaluate(() => {
+          const a = (window as W).__neural, ex = document.querySelector(".ng-explorer")!.getBoundingClientRect()
+          const d = document.createElement("div"); d.id = "rc-beside"
+          Object.assign(d.style, { position: "fixed", left: ex.right + 160 + "px", top: "300px", width: "160px", height: "60px", zIndex: "89" })
+          ;(a.__ngRoot || document.body).appendChild(d)
+          const r = d.getBoundingClientRect()
+          return { at: [r.left + 40, r.top + 30] as [number, number], top: document.elementFromPoint(r.left + 40, r.top + 30) === d }
+        })
+        expect(beside.top, "premise: the box beside the drawer is what the press meets").toBe(true)
+        await page.mouse.click(...beside.at)
+        await page.evaluate(() => document.getElementById("rc-beside")!.remove())
+      }
+      await j.advance(300)
+      expect({ ...(await runOf(page, keys)), staged: (await stagedN(page)) - n0, filed: (await filedN(page)) - f0 },
+        `by mouse: a click on ${where} leaves the drawer open on the received class's run, its progress kept, nothing staged or filed`).toEqual({ ...r0, staged: 0, filed: 0 })
+      await answerCard(page, j, false)
+      expect(await runOf(page, keys), "the run goes on: the next answer counts, in place").toMatchObject({ drawer: true, run: true, list: "__shared", rows: true, answered: 2 })
+      if (out === "Esc") {
+        await page.keyboard.press("Escape"); await j.advance(500)
+        expect((await runOf(page, keys)).drawer, "Esc still ends the run: the drawer shuts, as on dev").toBe(false)
+        const s0 = await stagedN(page), p = await anyPlace(page)
+        expect(p, "premise: a place on the map").not.toBeNull()
+        await page.mouse.move(p!.at[0] - 20, p!.at[1] - 20); await page.mouse.move(...p!.at)
+        await page.mouse.click(...p!.at); await j.advance(800)
+        const f = await page.evaluate(() => (window as W).__neural.focusIdx as number)
+        expect({ staged: (await stagedN(page)) - s0, there: f === p!.idx || f === p!.pi }, "a received class's run shut by Esc: a press on a place stages there, as on dev").toEqual({ staged: 1, there: true })
+      } else if (out === "its ✕") {
+        await j.clickByMouse(".ng-explorer-close", "the drawer's ✕"); await j.advance(500)
+        expect((await runOf(page, keys)).drawer, "the drawer's ✕ still ends the run: the drawer shuts, as on dev").toBe(false)
+        await j.clickByMouse(".ng-logo", "the drawer icon"); await j.advance(300)
+        expect(await page.evaluate(() => ({ drawer: !!(window as W).__neural.deckShown, run: !!(window as W).__neural._session })), "...and the drawer opened again shows no run").toEqual({ drawer: true, run: false })
+      } else {
+        await j.clickByMouse("[data-pane-back]", "‹ Back"); await j.advance(500)
+        expect(await page.evaluate(() => ({ drawer: !!(window as W).__neural.deckShown, run: !!(window as W).__neural._session, view: (window as W).__neural._viewMode })), "‹ Back still ends the run: the drawer stays, on Explore, as on dev").toEqual({ drawer: true, run: false, view: "explore" })
+      }
+      expect(errors, "no page error").toEqual([])
+    })
+  }
+})
+test.describe("a received class's run, by touch, 390x844", () => {
+  test.use({ hasTouch: true, isMobile: true, viewport: { width: 390, height: 844 } })
+  test(`a received class's run ("Drill these"): a tap on the strip leaves the drawer on the run; its ✕ still ends it (LAB ANSWER 9 a)`, async ({ page }) => {
+    const errors: string[] = []
+    page.on("pageerror", (e) => errors.push(e.message))
+    const j = journey(page)
+    const { keys, r0 } = await receivedRun(page, j, true)
+    const n0 = await stagedN(page), f0 = await filedN(page)
+    const p = await stripPoint(page)
+    expect(p, "premise: a point of the map's strip beside the drawer, no control within a finger's reach").not.toBeNull()
+    await page.touchscreen.tap(...p!); await j.advance(300)
+    expect({ ...(await runOf(page, keys)), staged: (await stagedN(page)) - n0, filed: (await filedN(page)) - f0 },
+      "by touch: a tap on the strip leaves the drawer open on the received class's run, its progress kept, nothing staged or filed").toEqual({ ...r0, staged: 0, filed: 0 })
+    await answerCard(page, j, true)
+    expect(await runOf(page, keys), "the run goes on: the next answer counts, in place").toMatchObject({ drawer: true, run: true, list: "__shared", rows: true, answered: 2 })
+    await hit(page, j, ".ng-explorer-close", "the drawer's ✕", true); await j.advance(500)
+    expect((await runOf(page, keys)).drawer, "the drawer's ✕ still ends the run: the drawer shuts, as on dev").toBe(false)
+    expect(errors, "no page error").toEqual([])
+  })
+})
+
+/**
+ * A PLAYED ROLL UNDER A KEEPING DRAWER (LAB ANSWER 9 a's untested case, PR #513's independent reader, Re-check 2: "the 9 a tests
+ * use `j.land` and make no move, so their `filed: 0` holds without a roll to file"). A move is made first (a transition, its
+ * success rigged), so the roll is a played one and Last rolls has something to file; then the drawer keeps: a list run (each of
+ * its controls), and beside it, for the same presses, Master the game and a unit's lesson deck (a session's deck, M1). By mouse
+ * at 1440x900, the bare map then a place, or a place then the bare map. The reader's reading, measured here: beside a drawer that
+ * keeps, a press on the map, bare or on a place, is the bare map's (`_tapBackground` → `_closePage`, U258-R1), so the FIRST press
+ * closes the page: the address the site's root, free roam, the played roll filed in Last rolls once (`roll_archived`, one more
+ * on the shelf, nothing thrown away), nothing staged; the drawer and what it shows stay, the same session (a list run's progress
+ * whole, and its next answer counts). The SECOND press, in free roam beside the same drawer, does nothing more.
+ * ON DEV (6644f4317, measured before the merge by a scratch probe of the same steps, never committed; dev has no keep, and on a
+ * computer its map press never closed the drawer): the bare map's press did the same there (the page closed, the played roll
+ * filed once, the drawer and its run or session kept); a place, first or second, staged there: the played roll filed (first) or
+ * none to file (second, from free roam), a new roll's page up, and the list run, Master the game or the session ended with it
+ * (`same` false; the session's deck left open), the drawer on Explore. On this branch the four drawers read alike, a list run
+ * exactly as Master the game and a session's deck (the same probe, the same presses: path "/", roam, one `roll_archived`, one
+ * more on the shelf, nothing staged, the same session, and nothing more on the second press).
+ * MUTANT MA (the list-run term removed, as above): red at the four list-run tests' first claim (the drawer shut, the page still
+ * up, nothing filed: the press that only closes the drawer, U259 a and M2); Master the game and a session's deck green.
+ */
+const KINDS = ["a list run (Practice this list)", "a list run (Go through every card)", "Master the game", "a session's deck"] as const
+async function playOne(page: Page, j: ReturnType<typeof journey>) {
+  const t = await page.evaluate(() => { const a = (window as W).__neural; for (const i of a.optionIdxs || []) if (a.nodes[i].ty === "transitions") return a.nodes[i].t; return "" })
+  expect(t, "premise: a transition to play").toBeTruthy()
+  await j.rig("resolve", [0.01]); await j.rig("outcome", [0.01]); await j.rig("opp-finish", [0.99])
+  await j.pick(t)
+  await j.nextHand()
+  const r = await page.evaluate(() => { const a = (window as W).__neural; return { played: !!a._played, log: (a.rollLog || []).length, roam: !!a._roam } })
+  expect(r.played && !r.roam && r.log >= 2, `premise: a played roll, one move made (${JSON.stringify(r)})`).toBe(true)
+  return r.log
+}
+/** What a press beside the keeping drawer can touch: the page, the roll and its filing, a staging, the drawer and its session. */
+const underneath = (page: Page) => page.evaluate(() => {
+  const a = (window as W).__neural, beats = ((a.beats || []) as W[]).map((b) => b.beat as string)
+  return { path: location.pathname, roam: !!a._roam, filed: beats.filter((b) => b === "roll_archived").length, dropped: beats.filter((b) => b === "roll_discarded").length,
+    shelf: (a._pastRolls || []).length, staged: beats.filter((b) => b === "roll_staged").length, drawer: !!a.deckShown, same: !!a._session && a._session === (window as W).__held }
+})
+for (const kind of KINDS) {
+  for (const first of ["the bare map", "a place"] as const) {
+    test.describe(`${kind} over a played roll, by mouse, 1440x900`, () => {
+      test.use({ viewport: { width: 1440, height: 900 } })
+      test(`${kind} over a played roll: ${first} first closes the page and files the roll once; the drawer and its ${kind.startsWith("a list run") ? "run" : "session"} stay, nothing staged (LAB ANSWER 9 a, U258-R1)`, async ({ page }) => {
+        const errors: string[] = []
+        page.on("pageerror", (e) => errors.push(e.message))
+        const j = journey(page)
+        let L: { id: string; keys: string[] } | null = null, r0: W = null
+        await j.boot("/")
+        await j.land("Mount Top")
+        await page.evaluate(() => (window as W).__neural.set("mcMode", "classic"))
+        const log = await playOne(page, j)
+        if (kind.startsWith("a list run")) {
+          L = await seedList(page, "Mount, the whole class", RUN_LIST, { "Armbar from Mount": [3, -3, 9], "Upa Escape": [1, -1, 6] })
+          await hit(page, j, ".ng-logo", "the drawer icon", false)
+          await paneSettled(page)
+          r0 = await startRun(page, j, L, kind === "a list run (Go through every card)" ? "Go through every card" : "Practice this list", false)
+        } else if (kind === "Master the game") await j.openCorridor({ allBelts: false })
+        else await lessonDeck(page, j)
+        await page.evaluate(() => { (window as W).__held = (window as W).__neural._session })
+        const u0 = await underneath(page)
+        expect({ roam: u0.roam, drawer: u0.drawer, same: u0.same, page: u0.path !== "/" },
+          `premise: ${kind} open in the drawer over the played roll, its page up`).toEqual({ roam: false, drawer: true, same: true, page: true })
+        const press = async (which: string) => {
+          if (which === "the bare map") {
+            const p = await barePoint(page)
+            expect(p, "premise: a point of bare map beside the drawer").not.toBeNull()
+            await page.mouse.click(...p!)
+          } else {
+            const p = await placePoint(page)
+            expect(p, "premise: a place drawn beside the drawer").not.toBeNull()
+            await page.mouse.move(p!.at[0] - 20, p!.at[1] - 20); await page.mouse.move(...p!.at)
+            await page.mouse.click(...p!.at)
+          }
+          await j.advance(800)
+        }
+        const second = first === "the bare map" ? "a place" : "the bare map"
+        await press(first)
+        const closed = { ...u0, path: "/", roam: true, filed: u0.filed + 1, shelf: u0.shelf + 1 }
+        expect(await underneath(page), `${kind}: ${first} closes the page and files the played roll once (Last rolls one more), nothing staged; the drawer and its session stay`).toEqual(closed)
+        expect(await page.evaluate(() => (((window as W).__neural._pastRolls || [])[0]?.log || []).length), "the roll filed is the one played").toBe(log)
+        if (L) expect(await runOf(page, L.keys), `${kind}: the run's progress is whole`).toEqual(r0)
+        await press(second)
+        expect(await underneath(page), `${kind}: then ${second}, in free roam beside the same drawer, does nothing more`).toEqual(closed)
+        if (L) {
+          await answerCard(page, j, false)
+          expect(await runOf(page, L.keys), "the run goes on: the next answer counts, in place").toMatchObject({ drawer: true, run: true, rows: true, answered: 2 })
+        }
+        expect(errors, "no page error").toEqual([])
+      })
+    })
+  }
+}
