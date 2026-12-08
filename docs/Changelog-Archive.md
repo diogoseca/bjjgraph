@@ -24909,3 +24909,31 @@ the same night on the orchestrator's brief, each verified in the code first:**
   Deferred raw 573,439 B, +166 on 573,273: +207 of list-deck.src.js and -41 from PR #517 (dev's own deploy log: 571,318);
   the ceiling moved to it in its own commit. First-hand core 413,132 B gzip (+556), total 446,202 B.
 - Census: app rows re-seeded with `validate:build-shape:app`.
+
+**The reader's re-check at `0f5cbee26` ("MERGE AFTER FIXES": H1, M1, M2 and the lows fixed, stored data clean), and two
+Mediums the fixes made, fixed the same night:**
+- **N1, the late figures redrew Explore under a hand.** `_listsCatchUp` called `renderExplorer()` with none of the guards
+  the other async callers use and no scroll or caret kept. Explore's root path empties the list and does not restore
+  `scrollTop`. It ran on the first drawer opening of every page load (the study runtime is fetched then and lands later:
+  SIDE-R2 B1), so the list jumped to its top, a press in flight could meet a replaced row (the DRAW2 class), and a rename
+  being typed lost its field. Now nothing is redrawn: each row's `[data-list-due]` and the open list's button label are
+  painted where they stand (`_listDueChip`, `_listPracticeLabel`, shared with the first draw). Journey: `gameplan.js` held
+  by a gated route (the pattern of gameplan-learning-loop.spec.ts), a rename typed and its caret moved, then released; the
+  rows are the same elements (marked before), the field keeps focus, text and caret, the scroll is kept, and the rename
+  commits as typed. Mutant LDJ-12 (the old redraw) is red on "the figures land in place".
+- **N2, the row counted retired cards until the deck loaded.** An unloaded deck's questions are its schedule rows, and
+  `ngGameplanDebt` excludes a retired question only for a loaded deck, so the reader's probe said 3 on the row and 1 inside.
+  The list's due rows now take the app's own live test (`live`, the app passes `_rowLive`, DUE1's test, as `duePool`
+  reads it) and drop a row it calls retired before anything counts it, for the row and the session alike; a row not known
+  yet still counts, as in `duePool`. Unit: the reader's probe, 1 before and after the deck loads, 3 when nothing is known;
+  LD-9 (the predicate ignored) is red. NOT pinned by a journey: the app's two call sites passing the test (a journey would
+  have to fake the rating's live set or a retired grade); the spec header says so.
+- **Left as follow-ups, listed in the PR:** L3, L5, L6 (the reader: no reason not to merge), N3 (the every-card drill's end
+  card still says "The lesson goals in this session are complete."), N5 (a manifest that never arrives leaves a list
+  session on "Loading cards…"). N4 (zero deferred headroom) stands: the ceiling moved again, below.
+
+**Proof (8 Dec 2026, under the build lock):** units 10 tests, LD-1 to LD-9 each red, the module byte-identical after; the
+13 other list and share journey files 80 of 80; list-deck.spec.ts x3 15 of 15; LDJ-12 red on its named assertion, the
+clean control 5 of 5, app.src.jsx byte-identical to HEAD after. **Bytes:** eager 394,033 B gzip (+158), 5,967 B under
+400,000; deferred raw 573,530 B (+91, the predicate), the ceiling moved to it in its own commit; first-hand core 413,293 B
+gzip (+161), total 446,363 B. Census app rows re-seeded.
