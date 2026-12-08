@@ -342,3 +342,26 @@ test.describe("a session's deck and a deck that is not one, by mouse, 1440x900",
     expect((await deckOf(page)).drawer, "the Mastered deck over a session: a click on the bare map closes the drawer").toBe(false)
   })
 })
+
+// CONTENT-CAPSTONE'S REAL BREAK (CI run 47898072344, content-capstone.spec.ts:527), BY TOUCH. The router's place branch reads the
+// keep only while the drawer shows (`!(this.deckShown && this._keepDrawer())`, `attachInput` `end`), and a phone's tap reaches the
+// same line: Master the game opened in free roam and shut by Esc, a tap on a place stages there, as on dev (the CI triage measured
+// staged 0 at 390x844 on c86c6e24a's bundle, where the branch read `_practiceInDrawer` alone, and a staged roll on dev). The mouse
+// case is "Master the game shut by Esc" above. Added at v1.385.0; NOT yet run here, nor its mutant (the place branch's
+// `deckShown` dropped), which is the build step's.
+test.describe("Master the game shut by Esc, by touch, 390x844", () => {
+  test.use({ hasTouch: true, isMobile: true, viewport: { width: 390, height: 844 } })
+  test("Master the game shut by Esc: a tap on a place stages there, as on dev", async ({ page }) => {
+    const j = journey(page)
+    await freeRoam(page, j)
+    await j.openCorridor()
+    expect((await deckOf(page)).keep, "premise: Master the game keeps its drawer").toBe(true)
+    for (let i = 0; i < 3 && (await deckOf(page)).drawer; i++) { await page.keyboard.press("Escape"); await j.advance(500) }
+    expect((await deckOf(page)).drawer, "premise: Master the game: Esc shut the drawer").toBe(false)
+    const n0 = await stagedN(page), p = await anyPlace(page)
+    expect(p, "premise: a place on the map").not.toBeNull()
+    await page.touchscreen.tap(...p!.at); await j.advance(800)
+    const f = await page.evaluate(() => (window as W).__neural.focusIdx as number)
+    expect({ staged: (await stagedN(page)) - n0, there: f === p!.idx || f === p!.pi }, "Master the game shut by Esc, by touch: a tap on a place stages there").toEqual({ staged: 1, there: true })
+  })
+})
