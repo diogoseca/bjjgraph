@@ -24821,3 +24821,76 @@ answers built short; both are fixed here, each with the test that would have cau
 - **Runs.** 27 specs that read the map's press, the drawer or the label (the round's 25, practice-card-first and master-cloze):
   346 passed, 1 skipped, 0 failed; `npm run test:units` 2,167 of 2,167; `@curated` 63 of 64, the one red the copied site build's
   stale 1.357.0 stamp in /postscript.js (bundle-version.spec.ts, as before: `npm run build` is not run here).
+
+**The independent reader's findings on PR #513 (v1.370.0, 7 Dec 2026).** The PR's independent reader read its code (no browser)
+and found one high and four medium; the orchestrator ruled on each. H1, M1 and M2 are here, each reproduced on the pre-fix build
+(c86c6e24a) at its journey's red claim, compared with dev v1.369.0 (c3c358d44, served read-only, probed by mouse), fixed, and
+pinned by a journey and a mutant.
+- **H1 (a press on a lit place beside the drawer wiped what lit it).** UXLAB #25 made a press on the map close the drawer on a
+  computer, and that close (`applyDeckVisibility`) ran `clearFocus`: the System, the Principle or the list that lit the map
+  (`_systemId`, `_conceptId`, `_listFocusId`), the focus set and the System's preview went with it, so the walk a System offers
+  (press a lit place, read it, press the next) ended at its first step. Dev, probed at 1440x900 on a System of 40 places (Side
+  Crucifix and Arm Isolation): the press stages the place, and the drawer stays on the guide, its 40 lit, its preview kept; a
+  second press the same. Now `setDeckOpen(open, keepLit)` passes `keepLit` to `applyDeckVisibility`, which skips `clearFocus` for a close that
+  comes from a press on the map: the tap router's (`attachInput`'s `end`) and `openDossier`'s on the orb you stand on, which with
+  `keepLit` also keeps the preview and the Principle's film. Every other close (the ✕, Esc, the toggle, the reader's pair off the
+  map) clears as before, and a phone's close keeps a lit list as it did (`keepList`). The drawer opened again is on what lit the
+  map, one press from the walk. Journey: map-press-keeps-lit.spec.ts (new), at 1440x900 by mouse, a System (its preview the same
+  element), a Principle and a list of the player's own: a lit place pressed beside the drawer stages there and the light stays; the
+  place's page put away by the bare map (BGCLOSE, the light kept, as on dev); a second lit place the same; the drawer opened again
+  on its page; the orb you stand on pressed beside it, the same. Red on the pre-fix build in all three at "the drawer closes, and
+  what lit the map stays" (the set empty; the System, Principle or list null). Mutants: `clearFocus` on every close → red in all three at that claim;
+  `openDossier` stopping the preview on a map press → red at "system: the orb you stand on: the drawer closes, and what lit the map
+  stays".
+- **M1 (a checkpoint, or a session's deck, lost to a click outside).** U258 a asked `_practiceInDrawer`, which is false during a
+  checkpoint and over a deck, so the first click beside such a drawer closed it, and the close cancelled the quiz
+  (`_cancelCheckpoint`, `checkpoint_abandoned`) and its progress. Dev kept the drawer and the quiz through a press on the bare map
+  (its map press never closed the drawer on a computer); a press on a place there staged the place, whose roll cancels the
+  checkpoint (`rollFromPosition`), the drawer kept. Now one predicate, `_keepDrawer()` (Master the game's session, any checkpoint,
+  a deck opened while a session is open: `studyFromSession`), stands at every closer a press outside reaches: the tap router's
+  close and its place branch (a place there is a press on the map, as U258-R1 has it), the reader's press-outside pair
+  (reader.src.js) and `closeDeckIfStudying`. ON A PHONE this means a strip tap during a checkpoint or a session's deck is consumed
+  and leaves them, as during Master the game (dev closed the drawer there and abandoned the quiz); the ways out are the drawer's
+  own, its ✕, ‹ Back and Esc. Journey: practice-map-press.spec.ts, two new tests: a checkpoint started from Master the game, one
+  answer in; by mouse at 1440x900 a click on the bare map, on a place and on a box beside the drawer, by touch at 390x844 a tap on
+  the strip, each leaving the drawer, the quiz and its progress; the next answer counts; the ✕ still cancels it. Red on the
+  pre-fix build at "by mouse: a click on the bare map leaves the drawer, the quiz and its progress" and "by touch: a tap on the
+  strip leaves ...". Mutants, each predicate alone back to `_practiceInDrawer`: the router's → red at "by mouse: a click on the
+  bare map ..."; the pair's → red at "by mouse: a click on a box beside the drawer ..."; `closeDeckIfStudying`'s → red at "by
+  touch: a tap on the strip ...".
+- **M2 (a click meant to close the drawer ended the live roll).** With the drawer open the router routed a press on a place as dev
+  did ("the drawer holds the game": `stageRollAt`, or `openDossier` on the orb you stand on, a fresh roll) and, since UXLAB #25,
+  closed the drawer after; at the roll's zoom the orb you stand on is about 150 px across, so a click meant to dismiss the drawer
+  often filed the roll and staged another (on the pre-fix build: the roll filed, a new one staged, the clock stopped). Dev, probed,
+  did the same on that orb (its press closed the drawer too, through `openDossier`); on another place, by its code, it staged the
+  place with the drawer left open. A LIVE ROLL is ESC2's roll read with the drawer's own pause discounted: `!_roam && !(paused && !_paneAutoPaused &&
+  !_played)`, i.e. not free roam or a reference page, and not a board held before its first move, where the pause the drawer took
+  does not count as holding it. In one, with the drawer open, the first press, bare or on a place, does only the close (no
+  `_tapBackground`, nothing staged or filed; the pane law gives the clock back), and the next, the drawer shut, is ESC2's, as on
+  dev. ESC2's exception stands, by the ruling's "the next press does what it does on dev" read with L3's: the place the drawer
+  showed (`_shownNode`, "Show on the map") opens in one press (last-rolls-places.spec.ts, "a submission a roll passed through has
+  Show on the map alone", green), and so does a press already SPENT beside the open drawer (a film ended, a menu shut; no close of
+  the drawer follows it), which on a place goes on to the place as it always did (BGCLOSE-R1's F6, map-press-closes-page.spec.ts:
+  the first cut, without this, went red there at "during a film, a press on a node ends the film, and the node is staged" at 1074
+  and 1440, the film's board being a fresh roll the drawer had stopped). A board staged before the drawer opened routes as before,
+  the close keeping the light (H1).
+  Journey: live-roll-drawer-press.spec.ts (new), at 1440x900 by mouse, a roll in play on Mount and the drawer opened by its icon: a
+  press on the orb you stand on, on another place and on the bare map each closes the drawer and the same roll goes on (the place,
+  its log, nothing staged or filed, the clock running); then, the drawer shut, a press on a place leaves the roll (ESC2: free
+  roam, the address "/"), and the next stages the place. Red on the pre-fix build at "the orb you stand on: the drawer closes, and
+  the same roll goes on". Mutants: dev's test back (`!this.deckShown`, the drawer's pause counted) → red at that claim; the spent
+  press's exemption dropped → map-press-closes-page.spec.ts red at F6's "during a film, a press on a node ends the film, and the
+  node is staged".
+- **Docs.** Neural.md's pane law names the three (H1, M2, M1) and `_keepDrawer`'s cases; the branch's own lines there were
+  trimmed to fit its ceiling (74,014 of 74,017).
+- **Mutants**, each alone in the served bundle (source/public's neural.js or reader.js, patched from the clean build; the clean
+  build copied back after each, the source never touched), each red at its named claim (above) against the clean green runs below:
+  H1's two and M1's three on the build of 631a34991 (M2's follow-up touches neither), M2's two on 6fe75e261's.
+- **The figures (check_payload_budget.py on a clean dev:neural:app build of these fixes, stale worker cores removed first).** Eager
+  399,392 B gzip (+56 on 399,336; dev v1.369.0 399,197, +195; under 399,700); deferred 592,454 B raw (-6: reader.js's pair names
+  the shorter predicate; the ceiling, 592,460, unchanged).
+- **Stored keys.** None read, written or changed.
+- **Runs** (this tree, port 8491, `--workers=2`, on the build of 6fe75e261). The 13 journey files that read the map's press, the
+  drawer or a lit set (the three above, pane-law, early-presses, map-cloze-place, seat-star, map-press-closes-page, sidebar,
+  systems-surface, concepts-surface, share-lists, last-rolls-places): 259 passed, 0 failed; `npm run test:units` 2,167 of 2,167;
+  `validate:claudemd` OK.
