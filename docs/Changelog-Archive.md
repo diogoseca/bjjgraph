@@ -24642,7 +24642,7 @@ animation; since v1.370.0 its first frame's time, `_legendAt`). Inside its 3 s t
 against the grid's two edges, since the bar stands on the right; the lane for the share cue's reserve is unchanged). It also gives
 way to the share cue in that corner. The v1.254.0 step-aside for the index went with the bar's place in the index's column.
 (PR #513's M3, below, narrowed this: only the KEY goes after its 3 s; the win bar stays for the roll under WINBAR1's rules, and the
-legend stands left of a share cue in its corner instead of giving way to it.)
+legend stands above a share cue in its corner instead of giving way to it.)
 
 **The drawer (#25; reverses the pane law's "on desktop a graph click NEVER closes the pane").** While the drawer shows, a primary
 press that goes down outside it and lifts within 6px of where it went down closes it as its ✕ does; a drag (a pan) never does, and
@@ -24681,8 +24681,8 @@ the named claim against a green run of the same specs:
 - reader-wheel.spec.ts: the ancestor test removed ("a vertical wheel over the moves scrolls the page"); only deltaY read ("an
   across wheel glides the row (the app's glide ...)": the first version of that claim stayed green, the browser scrolling the
   unhandled row itself, so the spec now counts `_trayGlideBy`'s calls).
-- legend-search.spec.ts: the flag never set ("past 3 s the legend is hidden", three tests); the flag cleared in free roam ("the
-  map alone does not bring the legend back"); `left:38px` back ("the legend stands 38px from the right"); the key's
+- legend-search.spec.ts: the flag never set ("past 3 s the key is hidden", three tests); the flag cleared in free roam ("the
+  map alone does not bring the key back"); `left:38px` back ("the legend stands 38px from the right"); the key's
   align-items dropped ("right-aligned", once its rows' words were measured: the rows themselves stretch to the edge).
 - pane-law.spec.ts: the close removed ("a click on the map closes the drawer"); the 6px rule dropped ("a drag pans the map and
   leaves the drawer open"); the reader not inside ("a press on the article leaves the drawer open"); the pointerup stopped ("the
@@ -24758,8 +24758,8 @@ origin/dev v1.363.0 (a merge, no rebase); renumbered from v1.358.0, whose number
   phone-name-fit.spec.ts (U261 a: at 390 "Mount" and "Reverse De La Riva Guard" drawn at 22.5px, "Long Step Around Ringworm" at
   18, each ending on the screen; at 320 "Mount" 22.5, "Reverse De La Riva Guard" 18); reader-index-band.spec.ts's second test
   (U260 a: each row alone answers 4.5px past its box and not 6px; live, 4px above a row is that row; 4px under the last is the
-  last; no dead point down the list; rewritten by PR #513's M4 to the zones a player gets, every row live); legend-search.spec.ts's shared-link pair (the give-way: away at 1440 where the cue meets
-  it, shown at 390 where it does not); tests/neural_type_scale.test.mjs's U261 rule (22.5 1px inside the room, 18 1px past it,
+  last; no dead point down the list; rewritten by PR #513's M4 to the zones a player gets, every row live); legend-search.spec.ts's shared-link pair (as PR #513's M3 left it: at 1440 the legend
+  12px above the cue and its bar staying, past the key's 3 s and after the first landing; at 390 the cue above the legend); tests/neural_type_scale.test.mjs's U261 rule (22.5 1px inside the room, 18 1px past it,
   the pair's wider orb counted). Rewritten: pane-law.spec.ts (U259 a: the first bare-map click closes only the drawer, the page
   stays, a second closes it; a box beside the drawer, the reader's pair's: a 7px drag leaves the drawer, a click closes it).
   Back to dev's claims: map-cloze-place.spec.ts (U258 a: Master the game's drawer stays on a bare-map click, the page closing).
@@ -24776,7 +24776,7 @@ origin/dev v1.363.0 (a merge, no rebase); renumbered from v1.358.0, whose number
   ("a vertical wheel over the moves scrolls the page"). legend-search.spec.ts: the give-way dropped, in the served bundle's
   response (a throwaway copy of the test routing it; on its own build the claim's premise had failed first: a computer's arrival
   opens the drawer, and the test now shuts it by its ✕) ("1440x900: the legend is away while the cue is in its corner"; that claim
-  went with PR #513's M3: the legend now stands left of the cue, and legend-cue-unread pins it). The
+  went with PR #513's M3: the legend now stands above the cue, and legend-cue-unread pins it). The
   unit: the fit's orb term without the partner ("a name 1px past its room").
 
 **The reader's two findings (v1.370.0, 7 Dec 2026; U258-R1 and U261-R1).** An independent reader of this round found two of the
@@ -24829,11 +24829,13 @@ answers built short; both are fixed here, each with the test that would have cau
   346 passed, 1 skipped, 0 failed; `npm run test:units` 2,167 of 2,167; `@curated` 63 of 64, the one red the copied site build's
   stale 1.357.0 stamp in /postscript.js (bundle-version.spec.ts, as before: `npm run build` is not run here).
 
-**The independent reader's findings on PR #513 (v1.370.0, 7 Dec 2026).** The PR's independent reader read its code (no browser)
-and found one high and four medium; the orchestrator ruled on each. H1, M1 and M2 are here, each reproduced on the pre-fix build
-(c86c6e24a) at its journey's red claim, compared with dev v1.369.0 (c3c358d44, served read-only, probed by mouse), fixed, and
-pinned by a journey and a mutant.
-- **H1 (a press on a lit place beside the drawer wiped what lit it).** UXLAB #25 made a press on the map close the drawer on a
+**The independent reader's findings on PR #513 (v1.370.0, 7-8 Dec 2026).** The PR's independent reader read its code (no browser)
+and found one high (H1), four medium (M1-M4), three low (L1-L3) and a wrong constant's name; the orchestrator ruled on each. One
+bullet per finding, each fixed (none refuted): what was wrong, measured on the build before its fix (H1, M1, M2: c86c6e24a; M3,
+M4, L1-L3: b71d58ad2), compared with dev v1.369.0 (c3c358d44, served read-only, probed by mouse), and the journey red there and
+green after, and the mutant red at its claim. Four checkers then read the fixes (each reproduced here on 7b3239693, the build
+before this round, and fixed or recorded); what they found closes each finding's bullet ("The checkers").
+- **H1 (a press on a lit place beside the drawer wiped what lit it): fixed.** UXLAB #25 made a press on the map close the drawer on a
   computer, and that close (`applyDeckVisibility`) ran `clearFocus`: the System, the Principle or the list that lit the map
   (`_systemId`, `_conceptId`, `_listFocusId`), the focus set and the System's preview went with it, so the walk a System offers
   (press a lit place, read it, press the next) ended at its first step. Dev, probed at 1440x900 on a System of 40 places (Side
@@ -24848,8 +24850,16 @@ pinned by a journey and a mutant.
   on its page; the orb you stand on pressed beside it, the same. Red on the pre-fix build in all three at "the drawer closes, and
   what lit the map stays" (the set empty; the System, Principle or list null). Mutants: `clearFocus` on every close → red in all three at that claim;
   `openDossier` stopping the preview on a map press → red at "system: the orb you stand on: the drawer closes, and what lit the map
-  stays".
-- **M1 (a checkpoint, or a session's deck, lost to a click outside).** U258 a asked `_practiceInDrawer`, which is false during a
+  stays". The checkers: a shared class's link (`/l/<code>`) opens the drawer at arrival, before the intro has chosen a place, so
+  M2's test read the drawer's pause as a live roll's: the first press on a lit place only closed the drawer, and the intro then
+  started a roll elsewhere (7b3239693 at 1440: nothing staged, a roll at Open Guard, played; dev: the place staged and held, the
+  drawer open). The drawer's pause makes a live roll only once the roll has a place (`currentPos`), and the close after a staging
+  gives back no pause the drawer took (the staged board holds its own clock). Now Half Guard Top is staged and held there, the
+  class still lit (six places), the drawer shut (the System's walk pins the second step). map-press-keeps-lit.spec.ts's
+  shared-class test, red on 7b3239693 at "a shared class: the press stages the roll there, as on dev"; mutants: `currentPos`
+  unread → red there; the close's latch line dropped → red at "a shared class: the board holds its clock there". Recorded, not
+  reproduced: a System's preview playing while hidden (the test harness blocks YouTube, so the player never mounts).
+- **M1 (a checkpoint, or a session's deck, lost to a click outside): fixed.** U258 a asked `_practiceInDrawer`, which is false during a
   checkpoint and over a deck, so the first click beside such a drawer closed it, and the close cancelled the quiz
   (`_cancelCheckpoint`, `checkpoint_abandoned`) and its progress. Dev kept the drawer and the quiz through a press on the bare map
   (its map press never closed the drawer on a computer); a press on a place there staged the place, whose roll cancels the
@@ -24864,8 +24874,19 @@ pinned by a journey and a mutant.
   pre-fix build at "by mouse: a click on the bare map leaves the drawer, the quiz and its progress" and "by touch: a tap on the
   strip leaves ...". Mutants, each predicate alone back to `_practiceInDrawer`: the router's → red at "by mouse: a click on the
   bare map ..."; the pair's → red at "by mouse: a click on a box beside the drawer ..."; `closeDeckIfStudying`'s → red at "by
-  touch: a tap on the strip ...".
-- **M2 (a click meant to close the drawer ended the live roll).** With the drawer open the router routed a press on a place as dev
+  touch: a tap on the strip ...". The checkers: the first cut kept the drawer for any deck while a session was open (the Mastered
+  deck opened from the badge over a unit's lessons, a deck like any other on dev), and read the keep with the drawer shut, so a
+  session's deck or Master the game shut by Esc left a press on a place staging nothing (dev stages it: Closed Guard Bottom, Knee
+  on Belly Top). `_keepDrawer` is now a checkpoint, Master the game or the session's own deck (`_inSession`: set by
+  `studyFromSession` and a checkpoint, cleared by `openStudy`), and the router's place branch reads it only while the drawer shows.
+  practice-map-press.spec.ts, four tests: a session's deck keeps its drawer through a click on the bare map (green on 7b3239693:
+  a pin); shut by Esc, a session's deck and Master the game each let a press on a place stage there (red on 7b3239693); the
+  Mastered deck over a session's: a click on the bare map closes the drawer (red on 7b3239693). Mutants: `practice` alone → red at
+  "a session's deck: a click on the bare map leaves the drawer and its deck"; the `deckShown` gate dropped → red at both "shut by
+  Esc"; any deck (`this.deck`, the first cut) and `openStudy` leaving `_inSession` set → each red at "the Mastered deck over a
+  session". Kept as ruled: a phone's strip tap keeps a session's deck ("a click outside does not abandon it" has no width).
+  Recorded, outside the rulings: `_exitStudyTo` restores a closed page's address (dev does the same).
+- **M2 (a click meant to close the drawer ended the live roll): fixed.** With the drawer open the router routed a press on a place as dev
   did ("the drawer holds the game": `stageRollAt`, or `openDossier` on the orb you stand on, a fresh roll) and, since UXLAB #25,
   closed the drawer after; at the roll's zoom the orb you stand on is about 150 px across, so a click meant to dismiss the drawer
   often filed the roll and staged another (on the pre-fix build: the roll filed, a new one staged, the clock stopped). Dev, probed,
@@ -24887,42 +24908,48 @@ pinned by a journey and a mutant.
   roam, the address "/"), and the next stages the place. Red on the pre-fix build at "the orb you stand on: the drawer closes, and
   the same roll goes on". Mutants: dev's test back (`!this.deckShown`, the drawer's pause counted) → red at that claim; the spent
   press's exemption dropped → map-press-closes-page.spec.ts red at F6's "during a film, a press on a node ends the film, and the
-  node is staged".
-- **Docs.** Neural.md's pane law names the three (H1, M2, M1) and `_keepDrawer`'s cases; the branch's own lines there were
-  trimmed to fit its ceiling (74,014 of 74,017).
-- **Mutants**, each alone in the served bundle (source/public's neural.js or reader.js, patched from the clean build; the clean
-  build copied back after each, the source never touched), each red at its named claim (above) against the clean green runs below:
-  H1's two and M1's three on the build of 631a34991 (M2's follow-up touches neither), M2's two on 6fe75e261's.
-- **The figures (check_payload_budget.py on a clean dev:neural:app build of these fixes, stale worker cores removed first).** Eager
-  399,392 B gzip (+56 on 399,336; dev v1.369.0 399,197, +195; under 399,700); deferred 592,454 B raw (-6: reader.js's pair names
-  the shorter predicate; the ceiling, 592,460, unchanged).
-- **Stored keys.** None read, written or changed.
-- **Runs** (this tree, port 8491, `--workers=2`, on the build of 6fe75e261). The 13 journey files that read the map's press, the
-  drawer or a lit set (the three above, pane-law, early-presses, map-cloze-place, seat-star, map-press-closes-page, sidebar,
-  systems-surface, concepts-surface, share-lists, last-rolls-places): 259 passed, 0 failed; `npm run test:units` 2,167 of 2,167;
-  `validate:claudemd` OK.
-
-**The reader's four smaller findings and M3, M4 (PR #513, the orchestrator's rulings; a second agent, on fixa's commits).** Each
-measured on the pre-fix build (b71d58ad2, served on port 8491; dev v1.369.0 served read-only from bake-base where a figure is dev's),
-fixed, and pinned by a journey red on that build at the named claim (a coverage gap: green on both) and a mutant red at it on the
-fixed build.
-- **M3 (the Win/Lose bar went with the legend's 3 s).** The first cut put the whole legend box away (`data-away` on `.ng-legend`)
+  node is staged". The checkers: (a) a press that shut a menu (the badge's) beside the open drawer was "spent", and the exemption
+  sent it on to the place: the live roll filed and a fresh one staged (7b3239693 and dev alike). Only a film's spent press goes on
+  now (`spent` 2); a menu's shuts the menu and nothing else. (b) This round's probe: a mouse resting 0.4 s on a place beside the
+  drawer names it (`ngHoverLook`, which runs only while the game is held, here by the drawer), and the named place counted as L3's
+  shown place, so a press on it filed the roll and staged there; a hover's look (by 2) is no longer exempt.
+  live-roll-drawer-press.spec.ts gains the two, red on 7b3239693 at "a press that shuts the menu shuts it, and the same roll goes
+  on" and "the place a resting mouse named: the drawer closes, and the same roll goes on". Mutants: every spent press exempt →
+  red at the menu's claim; the hover's look exempt → red at the resting mouse's. Five specs pressed a place beside the open drawer in a live roll
+  and claimed it staged, red since M2 (esc-leaves-roll's since U259); rewritten to the close, and each mutant they killed moved to
+  a road that still stages: restart-notice (the verdict and the countdown: the first press only closes the drawer; a URL board's
+  round end, held, then a press on a place: M2, M2a; a technique's ▶ in the drawer's Explore with "New roll in N…" up: M2, M2c),
+  announcer-coherence (a Decide countdown: the close; Explore's ▶: R10), content-capstone (the capstone goes on; Explore's ▶:
+  C1), esc-leaves-roll (beside a session's list the close, the rings kept; beside Master the game, which keeps its drawer, the
+  roll left and framed beside it: R9, R5b). Each re-run in its new place, red there: M2 at "S Mount Top is framed close" (2.9px
+  against 5.3 at the press) and at "+100 ms: its roll begun elsewhere, no countdown line, the verdict gone"; M2a at the first,
+  M2c at the second; R10 at "the countdown is gone" (opacity 1, "Answer"); C1 at "a technique's roll from Explore, lost: a roll,
+  not the capstone"; R9 at "every place of the map beside the drawer" (346..1454 against the edge at 360); R5b at "its rings
+  stay". M2b stays the named non-kill (`rollFromPosition` hides the centre itself).
+- **M3 (the Win/Lose bar went with the legend's 3 s): fixed.** The first cut put the whole legend box away (`data-away` on `.ng-legend`)
   once its 3 s were up or where it met the share cue, so the live bar, information rather than legend, was gone for the visit.
   Ruling: the bar stays for the whole roll under dev's own rules (WINBAR1: away under the column, back on the map alone or with room
   again; OFF1: away for a study); only the key shows its 3 s, then fades and stays away. `updateUiShift` now writes the key's own
   `data-gone` (`.ng-legendkey[data-gone]`, its .6s fade) and the bar's `data-away` from dev's rules alone; the box is never put away.
   Kept, the bar would meet a share cue on a computer (measured at 1440x900 on a shared link: bar 1237-1402 x 845-870, cue
-  1290-1416 x 832-876), so the legend stands 12px left of a showing cue (the writer sets the box's `right`, 38px otherwise; a
-  phone's cue stands above the legend, as before). Claims restored at the bar's bottom-right place: legend-search "past the key's 3
+  1290-1416 x 832-876), so the legend stands 12px above a showing cue (the writer sets the box's `bottom`, 30px otherwise; a
+  phone's cue stands above the legend, as before; the first cut stood it left of the cue, below). Claims restored at the bar's bottom-right place: legend-search "past the key's 3
   s the win bar stays", "the map alone keeps the win bar", and a 1440 / 1024 / 1440 test ("where the column takes its room, the bar
   steps aside", the film's seat row keeping the figure; "with room again, the bar comes back"); winbar-fold's "a resize that brings
   it back shows it" test back; sidebar "the Win/Lose bar stays"; free-roam-article reads the key's `data-gone`; the shared-link test
-  "the legend stands 12px left of the share cue, clear of it". Every bar read waits 0.7 s of real time first (a bar being put away
+  "the legend stands 12px above the share cue, clear of it". Every bar read waits 0.7 s of real time first (a bar being put away
   is visible through its fade). Red on the pre-fix build at each of those (legend-search 1440 and 768 at "past the key's 3 s the win
-  bar stays", the 1440 test at "with room, past the key's 3 s, the bar shows", the shared link at "the legend stands 12px left",
+  bar stays", the 1440 test at "with room, past the key's 3 s, the bar shows", the shared link at "the legend stands 12px above",
   winbar-fold at "shown at 1440, past the key's 3 s", sidebar at "the Win/Lose bar stays"). Mutant, the bar put away with the key
   (`winbar-hidden-with-key`, -fold, -sidebar): red at "past the key's 3 s the win bar stays", "shown at 1440, past the key's 3 s" and "the Win/Lose bar stays".
-- **M4 (a press just under a row's words opened the row below).** Measured at 1440x900, every row live, y in 1px steps down three
+  The checkers: the first cut stood the legend 12px LEFT of the cue (its `right`), which on a shared link carried the bar under
+  the reader's column: from the first landing it was away, then hidden, for the rest of the roll (7b3239693 at 1440: bar
+  1113-1278 x 845-870, under the column from +6 s, hidden from +10.5 s). Standing 12px above the cue, the bar is at 1237-1402 x
+  795-820, clear of the cue and the column, shown through +12 s. The shared-link test claims "the legend stands 12px above the
+  share cue, clear of it" (red on 7b3239693 there, the gap 12px across, -38px up) and "after the first landing the bar stays over
+  the cue". legend-cue-unread and legend-right-lost retargeted to the writer's `bottom` and re-run: red at "the legend stands 12px
+  above the share cue, clear of it" and at "the legend stands 38px from the right, 30px from the bottom".
+- **M4 (a press just under a row's words opened the row below): fixed.** Measured at 1440x900, every row live, y in 1px steps down three
   real indexes (Side Control bottom, Mount top: 14 rows; Closed Guard bottom: 13): a middle row answered [box top - 5, box top + 29)
   (34px, shifted 5px up), its words at [top + 9, top + 24], so from 4px under a row's words to its box's foot a press opened the
   row below (real presses: 3px under, the row; 6px under, the next, on rows 1 to 5 of each). Now each row's `::before` is its own
@@ -24931,14 +24958,15 @@ fixed build.
   a press on a row's words opens it, each middle row answers exactly its 34px box, the first and last 39px, the boundaries midway,
   real presses 3px and 6px under rows 1 to 3 open that row. Red on the pre-fix build at "row 1 answers its own 34px box" (zone
   [130.5, 164.5] for box [136, 170]). Mutant, the old `inset:-5px 0` on every row: red at "row 1 answers its own 34px box". The archive's U260 a no longer claims
-  a 44px zone per row: zones that do not overlap cannot be 44px at a 34px pitch.
-- **L1 (a phone's single label: the name crowded its role).** Measured at 390x844, the camera pulled back to the single label (scale
+  a 44px zone per row: zones that do not overlap cannot be 44px at a 34px pitch. The PR body's 44px line is corrected with the
+  measured zones (the wording supplied for the push; this branch does not push).
+- **L1 (a phone's single label: the name crowded its role): fixed.** Measured at 390x844, the camera pulled back to the single label (scale
   1.58), the ink gap between the role's baseline and the name's top: dev 5px (Mount and Long Step Around Ringworm, both 18px); the
   pre-fix build 3px on Mount (22.5px) and 5px on the 18px name. `richLabel`'s drop now counts a phone's growth from its own 18px
   (`NG_NAME_PX_NARROW`), not a computer's 24, and its comment says so. Journey: phone-name-fit.spec.ts, "on a phone the single
   label's name stands about 5px under its role" (4.5 to 6.5px, Mount at 22.5px and Long Step at 18px). Red on the pre-fix build at
   "Mount: about 5px under its role" (gap 3). Mutant, the growth from 24 again: red at "Mount: about 5px under its role" (gap 3).
-- **L2 (mutant labels re-pointed, not re-run).** Every legend row of neural_app_mutants.mjs re-run on the fixed build, retargeted
+- **L2 (mutant labels re-pointed, not re-run): fixed.** Every legend row of neural_app_mutants.mjs re-run on the fixed build, retargeted
   where the minifier had renamed its locals, its grep and claim set to a test and a claim that exist: 26 of 26 killed at their claims, each against a green baseline (the key's rules: key-shows-over-article, key-never-away,
   key-never-shown, key-away-css-lost; its 3 s: key-gone-never-set, key-gone-css-lost, key-gone-cleared-in-roam; its place:
   legend-right-lost, key-align-lost, legend-cue-unread; M3's three winbar-hidden-with-key rows; the step-aside at the column:
@@ -24947,7 +24975,7 @@ fixed build.
   it is red at. The Principle case is back ("an article on screen is a node revealed: the key stays away on a page", /Principles/
   Microing: no card, no film, the article on screen, read inside the key's 3 s; green on both builds). `_mapAlone` without its article clause (key-shows-over-article) is red there; run against the Mount page test instead it
   SURVIVES (the card and the film keep the key away), as the reader expected, and the footer says so.
-- **L3.** (1) practice-map-press: during Master the game a click on a box beside the drawer (a fixture outside it, not the canvas)
+- **L3 (three untested cases): fixed.** (1) practice-map-press: during Master the game a click on a box beside the drawer (a fixture outside it, not the canvas)
   leaves the drawer and the session (a new test; reader.js is unchanged by these fixes); mutant, the pair without its `_keepDrawer()`
   guard:
   red at "by mouse: a click on a box beside the drawer leaves Master the game's drawer and its session". The pair is
@@ -24958,13 +24986,29 @@ fixed build.
   test dropped and the row's handler reading deltaX only: both red at "where the page cannot scroll, a vertical wheel over the moves glides the row". (3) legend-search's touch test reaches the index's end by a
   finger's drag (CDP touch events) instead of setting `scrollTop`; at 1366x768 Mount's index no longer overflows (34px rows; the
   premise red on the pre-fix build), so the test stands at 1366x560. Mutant, the index's `touch-action:pan-y` made none: red at "a finger's drag scrolls the index to its end".
-- **Text.** The archive said `NG_NAME_K` for the 30px step; the code's constant is `NG_NAME_PX` (30). Corrected.
-- **Docs.** Neural.md: the index's rows "each its own box" (no 44px), the legend's line names the key's 3 s and the bar staying;
-  this branch's own lines trimmed to fit (74,017 of 74,017).
-- **The figures (check_payload_budget.py on a clean dev:neural:app build, stale worker cores removed first).** Eager 399,425 B gzip
-  (under 399,700); deferred 592,551 B raw, +91 B on 592,460, all reading.css (M4's two end-row rules): the ceiling set to it in
-  its own commit.
-- **Runs** (port 8491, `--workers=2`, the fixed build): the ruling's batch, 12 files (legend-search, winbar-fold,
-  sidebar, reader-index-band, phone-name-fit, map-names, article-sections, free-roam-article, option-overflow, choice-row-ends,
-  reader-wheel, practice-map-press): 133 passed, 0 failed; practice-map-press again with the pair's test: 6 of 6.
-  `validate:claudemd` OK. Units and ci:validate are the orchestrator's.
+- **NG_NAME_PX (a constant's name): fixed.** The archive said `NG_NAME_K` for the 30px step; the code's constant is `NG_NAME_PX`
+  (30). Corrected.
+- **Docs.** Neural.md: the pane law says a press on the map keeps the light (H1; a click off the drawer elsewhere clears it), a
+  live roll's first press only closes the drawer (U259, M2), and a session's deck keeps it (U258, M1); the index's rows "each its
+  own box" (no 44px); the legend's line names the key's 3 s and the bar staying; the reader and the legend end above the share
+  cue. This branch's own lines trimmed to fit (74,016 of 74,017).
+- **Mutants**, each alone in the served bundle against a clean control. H1's, M1's and M2's first rounds: source/public's neural.js
+  or reader.js patched from the clean build and copied back after each. This round: one Playwright project per variant, the
+  branch's build served through a scratch proxy that answers neural.js with the variant the project names (a request header);
+  the clean and the pre-fix (7b3239693) projects ran in the same batches. Seventeen variants this round, each red at the claim its bullet names: H1's two (`currentPos` unread, the
+  latch line dropped), M1's four (`practice` alone, the `deckShown` gate dropped, any deck, `openStudy` leaving `_inSession`), M2's
+  two (every spent press exempt, the hover's look exempt), the seven moved with its rewritten specs (M2, M2a, M2c, R10, C1, R9,
+  R5b) and M3's two legend rows.
+- **The figures (check_payload_budget.py on a clean dev:neural:app build, stale worker cores removed first).** After H1, M1 and
+  M2: eager 399,392 B gzip, deferred 592,454 B raw. After M3-L3: 399,425 and 592,551 (+91, reading.css; the ceiling set to it in
+  its own commit). After the checkers: eager 399,459 B gzip (dev v1.369.0 399,197; under 399,700), deferred
+  592,551 B raw (unchanged, at its ceiling); the first hand 452,032 B gzip (1,712,560 B raw), its core 418,983 B gzip.
+- **Stored keys.** None read, written or changed.
+- **Runs** (`--workers=2`). H1-M2 (port 8491, 6fe75e261's build): 13 journey files, 259 of 259; units 2,167 of 2,167. M3-L3: 12
+  files, 133 of 133. After the checkers (port 8491, this build): the batch of every spec this branch touches (the 21
+  files of `git diff --name-only c3c358d44...HEAD -- e2e/journeys`, with map-press-closes-page and last-rolls-places, which read the spent and the
+  shown exemptions): 429 passed, 2 failed, 8 skipped. The two were this branch's own journeys: live-roll-drawer-press's resting
+  mouse aimed while the map still glided beside the freshly opened drawer, and map-press-keeps-lit's list scrolled to a row the
+  drawer had just re-rendered; both steadied, their two files 21 of 21 over three repeats, the hover's mutant still red. Units
+  2,167 of 2,167. `npm run ci:validate -- --keep-going`: 29 steps replayed, 27 ok; the two red are the known actionlint pair (its
+  install, and the workflow check it feeds, exit 127: no actionlint binary on this machine).
