@@ -25025,7 +25025,7 @@ Entanglement, a Position: 38 sites lose their only row); no family sentence as t
 **Mutants, each red:** M1-M20 (related-principles.spec.ts); order-position-list, order-reaches-others, columns-end-apart,
 training-one-tile-columns, hold-closed-line. **Bytes:** eager 0; deferred 580,836 (+7,265), its ceiling in its own commit.
 
-## v1.398.0 — The sitemap's dates are real commit dates, not the second the deploy checked the site out (SITEMAP1; the owner, 8 Dec 2026)
+## v1.393.1 — The sitemap's dates are each page's last commit, not the second the deploy checked the site out (SITEMAP1; the owner, 8 Dec 2026)
 
 **The fault, measured.** Production's sitemap had 4,547 URLs and 771 distinct `<lastmod>` values, all on 7 Dec 2026, inside
 04:03:42.830 to 04:03:43.601 UTC. The deploy job logged "Checking out the ref" at 04:03:42.790 and wrote its files over the
@@ -25066,7 +25066,7 @@ The orchestrator's ruling made it smaller:
 
 **The gate,** `scripts/check_sitemap_dates.py`, runs in both deploys (a seventh named deploy-only gate in
 `check_build_chains.py`) and in e2e-full's build. That last step is now guarded too (`pr_build_gates`): exactly once,
-after `site-build`, under its success condition. The gate fails on:
+after `site-build`, under its success condition, with neither the step nor its job continue-on-error. The gate fails on:
 - under 4,000 URLs;
 - under 99% dated;
 - under 5 UTC days;
@@ -25078,10 +25078,10 @@ after `site-build`, under its success condition. The gate fails on:
 - production's 7 Dec sitemap: DISTINCT_DAYS 1 and AFTER_HEAD 4,547;
 - dev's own CI build of 6644f4317: DISTINCT_DAYS 1 and AFTER_HEAD 4,547.
 
-**Mutants: 16 red.**
+**Mutants: 17 red.**
 - emitter: 4 (`tests/emitter_filesystem.test.mjs`);
 - gate: 8 (`tests/sitemap_dates.test.mjs`);
-- e2e-full guard: 4 (`tests/build_chains.test.mjs`).
+- e2e-full guard: 5 (`tests/build_chains.test.mjs`), a job-level `continue-on-error` included.
 
 One non-kill, recorded in the spec header: an unguarded `<pubDate>` survives, because a page without a date never reaches
 the feed's ten there.

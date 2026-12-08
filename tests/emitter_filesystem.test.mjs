@@ -985,7 +985,7 @@ test("ContentIndex emits four artifacts, strips description/date from the JSON, 
   assert.equal(items, 10, "rssLimit is 10; the feed carried a different number of items")
 
   // WHICH TEN, AND IN WHAT ORDER. Requested by V, and the division of labour is the point:
-  // until v1.398.0 the feed's selection in production was genuinely nondeterministic, because the
+  // until v1.393.1 the feed's selection in production was genuinely nondeterministic, because the
   // sort key was `created`, the source file's checkout birth time (D-71); it is now `modified`,
   // the page's own last commit (SITEMAP1) — and the whole-emit
   // differ has to normalise the RSS set and therefore stops being evidence for selection and

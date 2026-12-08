@@ -1,4 +1,4 @@
-// ── THE SITEMAP DATES GATE (SITEMAP1, v1.398.0) ────────────────────────────────────────────────
+// ── THE SITEMAP DATES GATE (SITEMAP1, v1.393.1) ────────────────────────────────────────────────
 //
 // scripts/check_sitemap_dates.py runs in BOTH deploys (and e2e-full's build) against the built
 // sitemap.xml. This file drives the real CLI over synthetic sitemaps, one per failure shape, so
@@ -15,10 +15,10 @@
 //   no lastmod      a sitemap that prints no dates — red on DATED_SHARE
 //   empty / future / invalid / git cannot date HEAD — red on URLS / FUTURE / INVALID / HEAD_TIME
 //
-// The real production sitemap is the red proof recorded in docs/Changelog-Archive.md (v1.398.0);
+// The real production sitemap is the red proof recorded in docs/Changelog-Archive.md (v1.393.1);
 // it is not committed (638 KB), so the collapse shape below reproduces its numbers instead.
 //
-// MUTANTS THAT MUST TURN THIS FILE RED (each run on v1.398.0):
+// MUTANTS THAT MUST TURN THIS FILE RED (each run on v1.393.1):
 //   - `dt > head` → `dt > now` in AFTER_HEAD                          … kills "partial leak"
 //   - a build-day share cap of 95% put back                           … kills "deploy-day bulk"
 //   - MIN_DISTINCT_DAYS = 1                                            … kills "collapse" (the FAIL list)

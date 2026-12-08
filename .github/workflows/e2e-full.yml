@@ -134,10 +134,10 @@ jobs:
         if: ${{ !cancelled() && steps.site-build.outcome == 'success' }}
         run: npm run validate:build-shape
 
-      # SITEMAP1 (v1.398.0): the gate both deploys run (scripts/check_sitemap_dates.py), here too so a PR's own CI
+      # SITEMAP1 (v1.393.1): the gate both deploys run (scripts/check_sitemap_dates.py), here too so a PR's own CI
       # build, from the same full-history checkout, proves its <lastmod> dates before anything ships.
       # Guarded by scripts/check_build_chains.py (pr_build_gates): exactly once, after site-build, under this `if`.
-      - name: Sitemap dates are real commit dates (gate)
+      - name: Sitemap dates spread over days, none after the built commit (gate)
         if: ${{ !cancelled() && steps.site-build.outcome == 'success' }}
         run: npm run validate:sitemap-dates
 

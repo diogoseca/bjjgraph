@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Gate the built sitemap's <lastmod> dates: each must be a real commit date, not the deploy's clock.
+"""Gate the built sitemap's <lastmod> dates: none after the built commit or the clock, spread over enough days.
 
-THE FAULT THIS GUARDS (SITEMAP1, v1.398.0). Until v1.398.0 the sitemap printed each page's
+THE FAULT THIS GUARDS (SITEMAP1, v1.393.1). Until v1.393.1 the sitemap printed each page's
 `created` date, and `created` was only ever the file's birth time on disk. A deploy builds from a
 fresh checkout, so every page was born in the same second: on 7 Dec 2026 all 4,547 production
 <lastmod> values fell inside the 0.77 s the deploy's checkout spent writing files
@@ -35,7 +35,7 @@ measured the wrong set: today's pages, not the tree a deploy on that day would h
 The checks read git for HEAD's time (the deploys check out with fetch-depth 0). If git cannot
 answer, the gate FAILS with HEAD_TIME; it does not skip. --head-time and --now replay a past
 build, e.g. the production sitemap fetched on 7 Dec 2026 (the red proof in
-docs/Changelog-Archive.md, v1.398.0).
+docs/Changelog-Archive.md, v1.393.1).
 """
 from __future__ import annotations
 
@@ -49,7 +49,7 @@ import subprocess
 import sys
 
 ROOT = Path(__file__).resolve().parent.parent
-MIN_URLS = 4000  # 4,547 at v1.398.0
+MIN_URLS = 4000  # 4,547 at v1.393.1
 MIN_DATED_SHARE = 0.99
 MIN_DISTINCT_DAYS = 5
 

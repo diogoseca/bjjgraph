@@ -49,7 +49,7 @@ UniqueLoader.add_constructor(yaml.resolver.BaseResolver.DEFAULT_MAPPING_TAG, uni
 # from either deployment. Adding another exception requires a reason here and a spec.
 DEPLOY_ONLY = {
     ('python3', 'scripts/check_seo_parity.py', '--artifact-only'): 'SEO ratchet against the deployed tree',
-    # SITEMAP1 (v1.398.0): the sitemap's <lastmod> dates against the deploy's OWN checkout, whose
+    # SITEMAP1 (v1.393.1): the sitemap's <lastmod> dates against the deploy's OWN checkout, whose
     # fresh files are what made every date the deploy time. Spec: tests/sitemap_dates.test.mjs.
     ('python3', 'scripts/check_sitemap_dates.py'): 'sitemap dates against the deploy checkout',
     ('python3', 'scripts/check_systems_payload.py'): 'resolved Systems payload',
@@ -646,11 +646,12 @@ def baseline_deploy(local, deploy, context):
     return result
 
 
-# THE PR BUILD RUNS THE SITEMAP GATE TOO (v1.398.0, SITEMAP1). e2e-full.yml's build job runs it on the PR's own CI
+# THE PR BUILD RUNS THE SITEMAP GATE TOO (v1.393.1, SITEMAP1). e2e-full.yml's build job runs it on the PR's own CI
 # build, so a change that breaks the sitemap's dates goes red before it merges, not at the next deploy. Nothing else
 # read that call site (this file compared only the two deploy chains), so deleting or disabling the step passed every
 # gate. Guarded here as the deploys are: exactly once in the workflow, in the job that owns PR_BUILD_STEP and after it,
-# conditioned on that build's success exactly as written, never ignored, from the repository root, and still expanding
+# conditioned on that build's success exactly as written, never ignored (neither the step nor its job may be
+# continue-on-error), from the repository root, and still expanding
 # to the gate itself. Pinned by tests/build_chains.test.mjs.
 PR_BUILD_STEP = 'site-build'
 PR_BUILD_IF = "${{ !cancelled() && steps.site-build.outcome == 'success' }}"
@@ -679,6 +680,8 @@ def pr_build_gates(root):
         if str(s['run']).strip() != body or s.get('if') != PR_BUILD_IF or s.get('continue-on-error') or rel('.', cwd) != '.':
             raise ContractError(f'{path.name}: the PR build gate must read {body!r} under if {PR_BUILD_IF!r}, '
                                 f'unignored, from the repository root')
+        if jobs[name].get('continue-on-error'):
+            raise ContractError(f'{path.name}: the job that runs the PR build gate {gate} is continue-on-error, so its red is ignored')
         if [c[1] for c in commands(root, body)] != [args]:
             raise ContractError(f'{path.name}: {body!r} no longer expands to {gate}')
     print(f'{path.name}: {len(PR_BUILD_GATES)} PR build gate(s) after {PR_BUILD_STEP!r}: '

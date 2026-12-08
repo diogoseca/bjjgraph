@@ -32,11 +32,11 @@ function fixture(fn) {
     { name: 'Build Quartz', run: [...shared, ...extras].join('\n') },
     { uses: 'cloudflare/wrangler-action@pinned', with: { command: 'pages deploy source/public' } },
   ] } } }]))
-  // e2e-full.yml's build job (v1.398.0, SITEMAP1): the PR's own CI build runs the sitemap gate after `site-build`.
+  // e2e-full.yml's build job (v1.393.1, SITEMAP1): the PR's own CI build runs the sitemap gate after `site-build`.
   // Kept apart from `workflows`, whose loops below expect a deploy job in every entry.
   const pr = { jobs: { build: { steps: [
     { name: 'Build production site', id: 'site-build', run: 'node emit.mjs' },
-    { name: 'Sitemap dates are real commit dates (gate)', if: PR_IF, run: 'npm run validate:sitemap-dates' },
+    { name: 'Sitemap dates spread over days, none after the built commit (gate)', if: PR_IF, run: 'npm run validate:sitemap-dates' },
   ] } } }
   function run() {
     writeFileSync(join(root, 'package.json'), JSON.stringify(pkg))
@@ -426,10 +426,11 @@ test('the publishing tool link made conditional fails as a changed program', () 
   withWrangler(f, { linkStep: { if: 'always()' } }); red(f.run(), /changed publishing-tool link program/)
 }))
 
-// THE PR BUILD'S SITEMAP GATE (v1.398.0, SITEMAP1). e2e-full.yml runs scripts/check_sitemap_dates.py on the PR's own CI
+// THE PR BUILD'S SITEMAP GATE (v1.393.1, SITEMAP1). e2e-full.yml runs scripts/check_sitemap_dates.py on the PR's own CI
 // build; nothing read that call site before, so deleting it passed every gate. Mutants, each red here: skip
 // pr_build_gates() -> every red case below; drop the order check -> "before the build"; drop the `if`/ignore check ->
-// "unconditional" and "ignored"; drop the expansion check -> "expands to something else".
+// "unconditional" and "ignored"; drop the job-level check -> "a continue-on-error job"; drop the expansion check ->
+// "expands to something else". NOT guarded: that e2e-full still triggers on pull_request (the reader's R3, left as is).
 const prGate = (pr) => pr.jobs.build.steps.find(s => String(s.run).includes('validate:sitemap-dates'))
 test('e2e-full.yml: the PR build runs the sitemap gate once, after the site build', () => fixture(({run}) => {
   const r = run(); assert.equal(r.status, 0, r.output)
@@ -452,6 +453,9 @@ test('e2e-full.yml: an unconditional or ignored sitemap gate is red', () => {
     fixture(({pr,run}) => { change(prGate(pr)); red(run(), /the PR build gate must read 'npm run validate:sitemap-dates' under if/) })
   }
 })
+test('e2e-full.yml: a continue-on-error job around the sitemap gate is red', () => fixture(({pr,run}) => {
+  pr.jobs.build['continue-on-error'] = true; red(run(), /the job that runs the PR build gate python3 scripts\/check_sitemap_dates\.py is continue-on-error/)
+}))
 test('e2e-full.yml: the npm script expanding to something else is red', () => fixture(({pkg,run}) => {
   pkg.scripts['validate:sitemap-dates'] = 'true'; red(run(), /'npm run validate:sitemap-dates' no longer expands to python3 scripts\/check_sitemap_dates\.py/)
 }))

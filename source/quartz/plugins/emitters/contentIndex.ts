@@ -106,7 +106,7 @@ export const ContentIndex: QuartzEmitterPlugin<Partial<Options>> = (opts) => {
         const linkIndex: ContentIndex = new Map()
         for (const [tree, file] of content) {
           const slug = file.data.slug!
-          // SITEMAP1 (v1.398.0): the sitemap's <lastmod> and the feed's <pubDate> print the page's
+          // SITEMAP1 (v1.393.1): the sitemap's <lastmod> and the feed's <pubDate> print the page's
           // `modified` date, the same value JSON-LD dateModified, article:modified_time and the
           // visible "Last updated" line already print (lastmod.ts: the page's own last commit,
           // from the driver's one Git walk). They read `getDate` (defaultDateType "created") until
@@ -115,9 +115,13 @@ export const ContentIndex: QuartzEmitterPlugin<Partial<Options>> = (opts) => {
           // the 0.77 s the deploy's checkout spent writing files (7 Dec 2026, 04:03:42.830 to
           // 43.601 UTC). A date after this build (a commit whose clock ran ahead) is not evidence:
           // the sitemap and the feed print none. dateModified still prints it, as on dev, because
-          // that is lastmod.ts's choice and lastmod.ts is a frozen file. Absent stays absent: the
-          // old `?? new Date()` printed the build clock, and a missing date printed the word
-          // "undefined". Gated by scripts/check_sitemap_dates.py in both deploys and e2e-full.
+          // that is lastmod.ts's choice and lastmod.ts is a frozen file. A missing date prints
+          // nothing here: no `?? new Date()` (the old build-clock fallback), and no word
+          // "undefined". What this emitter cannot see: lastmod.ts's own fallbacks still hand an
+          // untracked page a date (the file's mtime, else the parse clock), and that date is
+          // before `buildTime`, so it prints. Only the gate's AFTER_HEAD check catches it (a
+          // checkout's or parser's clock is always later than the built commit), and it fails the
+          // deploy. Gated by scripts/check_sitemap_dates.py in both deploys and e2e-full.
           const modified = file.data.dates?.modified
           const date = modified && modified.getTime() <= buildTime ? modified : undefined
           if (opts?.includeEmptyFiles || (file.data.text && file.data.text !== "")) {
