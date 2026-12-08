@@ -73,6 +73,26 @@ import { expect, test, type Page } from "@playwright/test"
  *  9. context    a canvas whose context comes back is drawn             MC   red: no frame is drawn
  * 10. THE HOVER LOOK ENDS 0.7 S AFTER THE POINTER LEAVES THE WINDOW, on a map asleep when it left (`pointerout` wakes it).
  *       MP   `pointerout` not an input waker                            red: the look outlives 3 s
+ * READER & CHROME (v1.390.0, PR #513): the branch's movers, audited against THE INVENTORY (its `legend` line). Measured 8 Dec,
+ * each mutant built alone from source and run against its own claim, the bundle rebuilt clean after (cmp, 42 files):
+ * 11. THE LEGEND'S KEY GOES AT ITS 3 S, ON A MAP ASLEEP WHEN THEY END (UXLAB #9/#35, M3). On the first map it is on screen from
+ *     the boot's first frames and gone at its 3 s (`_legendAt`), the Win/Lose bar staying. No boot measured sleeps inside the 3 s
+ *     ("/" sleeps at 6.8 s, an article at 3.7 s with the key already away, a legal page not at all), so on the bare map (Esc,
+ *     free roam) its first frame is taken again, the map sleeps, and the key goes at its 3 s on its own deadline (`due`).
+ *       MK   the 3 s as the bare subtraction (no `_within`)             red at "the key is gone 3 s after its first frame, on a map
+ *                                                                      asleep when they end"
+ *       MBAR the bar put away with the key (M3's first cut)             red at "the Win/Lose bar stays past the key (M3)"
+ * 12. A PRESS ON THE BARE MAP BESIDE THE OPEN DRAWER CLOSES IT (UXLAB #25, U259 a; on dev a map press never closed it on a
+ *     computer), the map sliding back by half the drawer with no frame jumping, and the roll goes on (M2: only the drawer).
+ *       MPANE `updateUiShift` without `_live("pane")`                    red at "the map slid back by half the drawer" (12 of 150 px)
+ *       MC   the router's close dropped (no `setDeckOpen(false, 1)`)    red at "the press closed the drawer"
+ * 13. AN ARTICLE AND ITS INDEX ON SCREEN, THE MAP SLEEPS: at 1440x900; at 1440x520, the rows overflowing the band and its foot
+ *     fading ("b"); and scrolled by a wheel over it ("tb"). The reader's layout runs from the map's frames, so a write of its
+ *     that changes something every time keeps the map awake for ever (M14's gate).
+ *       M14  every attribute record counts (dev's filter gone)          red at "a frame was drawn at rest" (dom 14), at 1440x900
+ *       MB   the band's max-height half a pixel off every other layout  red at "a frame was drawn at rest" (dom 15), at 1440x900
+ *       MF   `indexFade` without its change guard (removed, then set)   red at "a frame was drawn at rest" (dom 11), at 1440x520: the
+ *            set's record has no old value, so dev's filter counts it; the guard, not the filter, holds the fade at rest
  * WHAT IT DOES NOT SEE: the deferred bundle landing ("runtime"), the map's paint ("paint"), a re-ingest ("data") and a web
  * font landing ("font") have no journey of their own (each is a one-line wake at its seam, and each also changes the DOM or
  * comes with a beat); a CSS transition's window ("css", 0.6 s) is UNGUARDED here. A paused board's
@@ -83,8 +103,23 @@ import { expect, test, type Page } from "@playwright/test"
 
 const RIG = { "start-pos": [0], role: [0], "ai-skill": [0.5], "max-moves": [0.5] }
 
-async function boot(page: Page, opts: { opening?: boolean } = {}) {
+async function boot(page: Page, opts: { opening?: boolean; path?: string; legend?: boolean } = {}) {
   await page.addInitScript((rig) => { (window as any).__NEURAL_RIG = rig }, RIG)
+  // THE LEGEND'S KEY ON THE FIRST MAP (header, 11): the first time it is seen on screen (on the map alone, not gone, its fade in
+  // past half), and the first time it is gone, on the wall clock (`now`'s while the map sleeps), every 10 ms by a plain timer
+  if (opts.legend) await page.addInitScript(() => {
+    const w = window as any, S = (w.__keyS = { at: null as number | null, shown: null as number | null, gone: null as number | null })
+    const look = () => {
+      const a = w.__neural, k = a && a.legendRef && a.legendRef.current, t = performance.now() / 1000
+      if (k && a._legendAt) {
+        S.at = a._legendAt
+        if (S.shown == null && !k.hasAttribute("data-away") && !k.hasAttribute("data-gone") && +getComputedStyle(k).opacity > 0.5) S.shown = t
+        if (S.gone == null && k.hasAttribute("data-gone")) S.gone = t
+      }
+      if (S.gone == null) setTimeout(look, 10)
+    }
+    look()
+  })
   // THE OPENING, frame by frame from the first: one sample per frame the app DREW (`_fr.drawn` moved), taken by a frame
   // callback asked for before the app's, so it reads what the previous frame left. It stops once the map first sleeps.
   if (opts.opening) await page.addInitScript(() => {
@@ -103,7 +138,7 @@ async function boot(page: Page, opts: { opening?: boolean } = {}) {
     if (/fonts\.(googleapis|gstatic)\.com/.test(u)) return r.fulfill({ status: 200, contentType: "text/css", body: "" })
     return r.abort()
   })
-  await page.goto("/", { waitUntil: "commit" })
+  await page.goto(opts.path || "/", { waitUntil: "commit" })
   await page.waitForFunction(() => {
     const a = (window as any).__neural
     return !!(a && a._fr && a.nodes && a.nodes.length > 1000 && a.introDone)
@@ -486,6 +521,129 @@ test.describe("the map sleeps when it is still (SLEEP1)", () => {
     await page.evaluate(() => (window as any).__neural.canvas.dispatchEvent(new PointerEvent("pointerout", { bubbles: true, relatedTarget: null })))
     await expect.poll(() => page.evaluate(() => (window as any).__neural._shown?.by ?? null), { message: "the look ended, on the map's own deadline", timeout: 3_000 }).not.toBe(2)
     await asleep(page, 5_000)
+    await fixedPoint(page)
+  })
+
+  // ── the movers of READER & CHROME (v1.390.0, PR #513), in production mode (header, 11 and 12) ──────────────────────────
+  /** the legend's key and the Win/Lose bar as the screen has them (`updateUiShift`, their one writer), and the map's clock */
+  const legend = (page: Page) => page.evaluate(() => {
+    const a = (window as any).__neural, k = a.legendRef.current as HTMLElement, bar = a.legendMarkRef.current?.closest(".ng-winbar") as HTMLElement | null
+    const ks = getComputedStyle(k), bs = bar && getComputedStyle(bar), br = bar && bar.getBoundingClientRect()
+    return { gone: k.hasAttribute("data-gone"), away: k.hasAttribute("data-away"), keyVis: ks.visibility, keyOp: +ks.opacity, at: a._legendAt, now: a.now, dueT: a._dueT,
+      bar: bar && bs && br ? { away: bar.hasAttribute("data-away"), vis: bs.visibility, op: +bs.opacity, w: br.width } : null }
+  })
+
+  test("the legend's key goes 3 s after its first frame, on a map asleep when they end, and the Win/Lose bar stays", async ({ page }) => {
+    await boot(page, { legend: true })
+    // THE FIRST MAP: the key was on screen from the boot's first frames and went at its 3 s (`_legendAt`), the map awake through
+    // them (the opening and the first landing); the Win/Lose bar is on screen past it, the roll going on (M3)
+    const k = await page.evaluate(() => (window as any).__keyS)
+    expect(k.shown, `the key shows on the first map (${JSON.stringify(k)})`).not.toBeNull()
+    expect(k.gone - k.at, `the key is gone at its 3 s on the first map (${JSON.stringify(k)})`).toBeGreaterThan(2.98)
+    expect(k.gone - k.at, `the key is gone at its 3 s on the first map (${JSON.stringify(k)})`).toBeLessThan(3.3)
+    const b = await legend(page)
+    expect(!!b.bar && !b.bar.away && b.bar.vis === "visible" && b.bar.op > 0.9 && b.bar.w > 0, `the Win/Lose bar stays past the key (M3) (${JSON.stringify(b)})`).toBe(true)
+    // THE BARE MAP: Esc leaves the roll (free roam), the map alone, where the key would show but for its 3 s; asleep with no
+    // deadline pending (`_dueT`: `userActiveNow`'s 4 s after the key press is the last), so only the key's own can wake it below
+    await page.keyboard.press("Escape")
+    await page.waitForFunction(() => { const a = (window as any).__neural; return a._roam && a._zz != null && a._dueT === Infinity }, null, { timeout: 20_000 })
+    const r = await legend(page)
+    expect(!r.away && r.gone && r.keyVis === "hidden", `premise: the map alone, the key gone for the visit (${JSON.stringify(r)})`).toBe(true)
+    // A KEY WHOSE 3 S END ON A SLEEPING MAP. No boot measured sleeps inside them ("/" at 6.8 s, an article at 3.7 s with the key
+    // already away, a legal page never), so its first frame is taken again here (`_legendAt`): its attribute lifted from outside
+    // a frame wakes the map once ("dom"), and that frame is the key's first
+    await page.evaluate(() => {
+      const a = (window as any).__neural, k = a.legendRef.current as HTMLElement; a.__goneAt = null
+      new MutationObserver(() => { if (k.hasAttribute("data-gone") && a.__goneAt == null) a.__goneAt = { t: performance.now() / 1000, woke: { ...a._fr.woke } } })
+        .observe(k, { attributes: true, attributeFilter: ["data-gone"] })
+      a._legendAt = 0; k.removeAttribute("data-gone")
+    })
+    await expect.poll(async () => { const s = await legend(page); return !s.gone && !s.away && s.keyVis === "visible" && s.keyOp > 0.9 },
+      { message: "premise: the key shows again, on the map alone", timeout: 3_000 }).toBe(true)
+    // ...and the map falls asleep inside its 3 s (the fade in and its CSS window, ~0.7 s)
+    await asleep(page, 2_500)
+    const s0 = await legend(page), d0 = (await stats(page)).woke.due || 0
+    expect(s0.now - s0.at, `premise: asleep before the key's 3 s end (${JSON.stringify(s0)})`).toBeLessThan(2.8)
+    // THE CLAIM: the key goes at its 3 s, on a map asleep when they end
+    await expect.poll(() => page.evaluate(() => (window as any).__neural.__goneAt != null),
+      { message: "the key is gone 3 s after its first frame, on a map asleep when they end", timeout: 5_000 }).toBe(true)
+    const g = await page.evaluate(() => (window as any).__neural.__goneAt)
+    expect(g.t - s0.at, `gone at its 3 s, neither before nor late (${JSON.stringify({ g, s0 })})`).toBeGreaterThan(2.98)
+    expect(g.t - s0.at, `gone at its 3 s, neither before nor late (${JSON.stringify({ g, s0 })})`).toBeLessThan(3.4)
+    // ...on the map's own deadline: it slept with the key's 3 s as its next (`_dueT`), and that woke it ("due")
+    expect(Math.abs(s0.dueT - s0.at - 3), `the sleeping map's next deadline is the key's 3 s (${JSON.stringify(s0)})`).toBeLessThan(1e-6)
+    expect(g.woke.due || 0, `woken for it by its deadline: ${JSON.stringify(g.woke)}`).toBe(d0 + 1)
+    await asleep(page, 5_000)
+    const e = await legend(page)
+    expect(e.gone && e.keyVis === "hidden", `the key is hidden for the visit (${JSON.stringify(e)})`).toBe(true)
+    expect(!!e.bar && !e.bar.away && e.bar.vis === "visible" && e.bar.op > 0.9, `the Win/Lose bar stays (M3) (${JSON.stringify(e)})`).toBe(true)
+    await staysAsleep(page, 1000)
+    await fixedPoint(page)
+  })
+
+  test("a press on the bare map beside the open drawer closes it, the map sliding back over its ease, and the roll goes on", async ({ page }) => {
+    await boot(page)
+    // as "the drawer opened at rest" above: the world point at the centre of the screen, its screen x frame by frame
+    const record = () => page.evaluate(() => {
+      const a = (window as any).__neural, ff = (a.__ff ||= a._frameFn), px = a.cam.cx
+      a.__xs = [a.W / 2 + (px - a.cam.cx) * a.W / a.cam.vw]
+      a._frameFn = (ms: number) => { ff(ms); a.__xs.push(a.W / 2 + (px - a.cam.cx) * a.W / a.cam.vw) }
+    })
+    const read = () => page.evaluate(() => { const a = (window as any).__neural, xs: number[] = a.__xs; let jump = 0; for (let i = 1; i < xs.length; i++) jump = Math.max(jump, Math.abs(xs[i] - xs[i - 1])); return { n: xs.length, first: xs[0], last: xs[xs.length - 1], jump, left: a._paneLayout().left, shown: a.deckShown, roll: !a._roam && a.currentPos != null && !!a._landEl?.isConnected } })
+    const logo = (await page.locator(".ng-logo").boundingBox())!
+    await page.mouse.click(logo.x + logo.width / 2, logo.y + logo.height / 2)
+    await asleep(page, 15_000)
+    const left = await page.evaluate(() => (window as any).__neural._paneLayout().left)
+    expect(left, "premise: the drawer is open, on the left (desktop)").toBeGreaterThan(200)
+    // a spot of the bare map beside it: the canvas there, and no place the map names under the pointer (its own hit test)
+    let spot: { x: number; y: number } | null = null
+    for (const [fx, fy] of [[0.55, 0.2], [0.85, 0.25], [0.6, 0.8], [0.9, 0.7], [0.7, 0.15], [0.5, 0.85]]) {
+      const x = left + (1440 - left) * fx, y = 900 * fy
+      if (!(await page.evaluate(([x, y]) => document.elementFromPoint(x, y) === (window as any).__neural.canvasRef.current, [x, y]))) continue
+      await page.mouse.move(x, y)
+      await asleep(page, 15_000)
+      if (await page.evaluate(() => { const h = (window as any).__neural._hover; return !h || !(h.idx >= 0) })) { spot = { x, y }; break }
+    }
+    expect(spot, "premise: a spot of the bare map beside the drawer").not.toBeNull()
+    await page.waitForFunction(() => { const a = (window as any).__neural; return a._zz != null && a._dueT === Infinity }, null, { timeout: 20_000 })
+    await record()
+    await page.mouse.down(); await page.mouse.up()
+    await asleep(page, 15_000)
+    const c = await read()
+    expect(c.shown, `the press closed the drawer (UXLAB #25, U259 a) (${JSON.stringify(c)})`).toBe(false)
+    expect(c.roll, `...and only the drawer: the roll goes on (M2) (${JSON.stringify(c)})`).toBe(true)
+    expect(Math.abs(c.first - c.last - left / 2), `the map slid back by half the drawer (${JSON.stringify(c)})`).toBeLessThan(3)
+    expect(c.jump, `no frame of the slide back jumps (${JSON.stringify(c)})`).toBeLessThan(45)
+    await staysAsleep(page, 1000)
+    await fixedPoint(page)
+  })
+
+  /** the reader's index (its band, `layoutNow`; its fade, `indexFade`) */
+  const index = (page: Page) => page.evaluate(() => {
+    const t = document.querySelector(".ng-reader-toc") as HTMLElement | null, r = t && t.getBoundingClientRect()
+    return t && r ? { shown: !t.hidden && r.height > 0 && getComputedStyle(t).visibility === "visible", over: t.scrollHeight - t.clientHeight, scroll: t.scrollTop,
+      fade: t.getAttribute("data-toc-fade"), x: r.left + r.width / 2, y: r.top + r.height / 2 } : null
+  })
+
+  test("an article and its index on screen: the map sleeps, the reader's layout and the index's fade waking nothing at rest", async ({ page }) => {
+    await boot(page, { path: "/Positions/Side-Control/Bottom" })
+    await expect(page.locator('[data-reader][data-reader-ready="true"]'), "premise: the article is open").toBeVisible()
+    await expect.poll(async () => (await index(page))?.shown, { message: "premise: its index stands beside it", timeout: 10_000 }).toBe(true)
+    await staysAsleep(page, 1500)
+    await fixedPoint(page)
+    // A SHORT SCREEN: the rows overflow the band, and its foot fades
+    await page.setViewportSize({ width: 1440, height: 520 })
+    await asleep(page, 15_000)
+    const i0 = (await index(page))!
+    expect(i0.over, `premise: the rows overflow the band at 1440x520 (${JSON.stringify(i0)})`).toBeGreaterThan(40)
+    expect(i0.fade, "its foot fades").toBe("b")
+    await staysAsleep(page, 1000)
+    // SCROLLED by a wheel over it: both edges fade (written on its own scroll), and the map falls asleep again
+    await page.mouse.move(i0.x, i0.y)
+    await page.mouse.wheel(0, 20)
+    await expect.poll(async () => (await index(page))!.fade, { message: "scrolled a little: both edges fade", timeout: 3_000 }).toBe("tb")
+    await asleep(page, 15_000)
+    await staysAsleep(page, 1500)
     await fixedPoint(page)
   })
 })
