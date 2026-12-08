@@ -1,6 +1,6 @@
 {
   "name": "bjjgraph",
-  "version": "1.382.0",
+  "version": "1.383.0",
   "description": "BJJ knowledge graph and state machine",
   "scripts": {
     "postinstall": "cd source && npm install",
