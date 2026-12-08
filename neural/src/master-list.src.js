@@ -423,11 +423,13 @@ if (typeof window !== "undefined" && window.addEventListener) {
   window.addEventListener("pointerout", (e) => { if (!e.relatedTarget) ngPtr.map = false; }, { capture: true, passive: true });   // off the window
 }
 export function ngHoverLook(app) {
-  const h = app._hover, sh = app._shown, now = app.now || 0;
+  const h = app._hover, sh = app._shown;
   if (NG_HOVER.drawerOnly && !app.deckShown) { if (sh && sh.by === 2) app._shown = null; return; }
-  if (ngPtr.map) app._hoverOff = null; else if (app._hoverOff == null) app._hoverOff = now;
-  // (SLEEP1) both waits are asked through the app's `_before`, so the map, asleep, wakes when one ends (app.src.jsx, `startLoop`)
-  if (sh && sh.by === 2 && app._hoverOff != null && !app._before(app._hoverOff + NG_HOVER.leave)) {
+  if (ngPtr.map) app._hoverOff = null; else if (app._hoverOff == null) app._hoverOff = app.now;
+  // (SLEEP1) both waits are asked through the app's `_within`, so the map, asleep, wakes when one ends (app.src.jsx, `startLoop`).
+  // `app.now` is the clock `_tick` set just before calling this (a number on both callers), so the old `now = app.now || 0`
+  // local, used only above once the waits moved, went: the deferred ceiling has no room for the wake's own 16 bytes.
+  if (sh && sh.by === 2 && app._hoverOff != null && !app._within(app._hoverOff, NG_HOVER.leave)) {
     app._shown = null;
     const s = app._session;
     if (s && s.practice && !s.list && s.czOpen == null && app._sessionInline()) app._cardLook(s.keys[s.idx || 0]);   // (a cloze shows its place its own way)
@@ -436,7 +438,7 @@ export function ngHoverLook(app) {
   if (app._czAt()) return;   // an open cloze holds the map (PUX1-R1, the reader of PR #494, finding 2)
   const d = app._hoverDeaf;
   if (d && Math.hypot(ngPtr.x - d.x, ngPtr.y - d.y) >= NG_HOVER.deaf) app._hoverDeaf = null;
-  if (!h || !(h.idx >= 0) || !ngPtr.m || app._replay || app._hoverDeaf || app._before((h.t || 0) + NG_HOVER.settle)) return;
+  if (!h || !(h.idx >= 0) || !ngPtr.m || app._replay || app._hoverDeaf || app._within(h.t || 0, NG_HOVER.settle)) return;
   const n = app.nodes && app.nodes[h.idx], f = app.focusIdx;
   if (!n || (sh && (sh.i === h.idx || sh.i === n.pi)) || h.idx === f || (n.pi >= 0 && n.pi === f)) return;
   app._lookAt(h.idx, 2);

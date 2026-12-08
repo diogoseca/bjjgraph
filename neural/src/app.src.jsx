@@ -2584,6 +2584,7 @@ class Component extends DCLogic {
   // `cap`: the longest a leg of this path may take, in seconds at signal speed 1 (OPP1: the opponent's turn, NG_CHAIN.leg)
   startTravel(path, onArrive, cap) {
     this.pulse = { path, seg: 0, t: 0, onArrive, done: false, t0: this.now, tint: this.activeMove ? this.activeMove.col : null, cap: cap || null };
+    this.requestFrame("travel");   // (SLEEP1) a pulse sent from anywhere (a timer, a fetch's answer) sets off at once
   }
   /** `amp` scales the bloom this node gets; the places the roll STOPS pass ARRIVE_BLOOM. */
   // `trail` (v1.275.0): one of MANY lit together (a path, a cascade, a wide replay beat, the ripple): its name is best effort.
@@ -23747,7 +23748,7 @@ class Component extends DCLogic {
   }
 
   // ---------- camera ----------
-  userActiveNow() { return this._before((this.lastInteract || -99) + 4); }   // (SLEEP1: its end, the camera's follow again, wakes the map)
+  userActiveNow() { return this._within(this.lastInteract || -99, 4); }   // (SLEEP1: its end, the camera's follow again, wakes the map)
   /**
    * WHERE THE CAMERA PUTS THE STATE YOU ARE PLAYING (v1.103.2) — ONE function, so a click that
    * navigates and the settled follow-cam cannot land on different compositions.
@@ -24790,7 +24791,8 @@ class Component extends DCLogic {
   // at its own gate, during the frame, never by a list kept elsewhere (a second copy of a gate goes stale: CLAUDE.md 6.5):
   //   `_live(why)`   this is still moving: draw the next frame too (a travel, the camera, a fade, a ripple, the clock...);
   //   `_before(t)`   "is it before t?", answered AND remembered: whatever changes at t wakes the map at t (a hold ends, a hover
-  //                  label goes, a name may come back...). `_due(t)` is the bare half.
+  //                  label goes, a name may come back...). `_within(t0, d)` asks "less than d since t0?" the same way; `_due(t)`
+  //                  is the bare half.
   // A frame that declared neither is a CALM frame; after NG_SLEEP_CALM of them in a row the loop does not ask for another, and
   // sets one timer for the earliest `_due` (if any). Anything else that changes what the map shows asks for a frame through
   // the ONE seam, `requestFrame(why)`; the wakers (THE INVENTORY, each named where it calls it):
@@ -24810,6 +24812,7 @@ class Component extends DCLogic {
   //   timer       every `after()` (the roll's steps, the restart, a reveal...), as it fires;
   //   beat        every `fx()` beat (the gameplay vocabulary: a beat from a worker, a fetch or a timer is a state change);
   //   flare       every `flare()` (a node lit from anywhere); camera: every deliberate flight (`holdCamera`, its lease);
+  //   travel      every `startTravel()` (a pulse sent from anywhere);
   //   setting     `set()`; knowledge `_publishKnowledge` (the gold outlines); paint `_rebuildMapPaint` (the site mix);
   //   data        `ingest`; runtime: the deferred gameplan bundle landing (the light, the look); font: a web font landing (every
   //               name's face and width, `_onChoiceFonts`); due: a `_due` time reached.
@@ -24835,6 +24838,9 @@ class Component extends DCLogic {
   _live(why) { if (!this._lv) this._lv = why; }
   _due(t) { if (t < this._dueT) this._dueT = t; }
   _before(t) { const b = this.now < t; if (b) this._due(t); return b; }
+  // the same for a wait written as "less than d since t0": the subtraction kept as it was written, so a pumped test clock
+  // landing exactly on the boundary decides as it always did (`now - t0 < d` and `now < t0 + d` can differ by one ulp)
+  _within(t0, d) { const b = this.now - t0 < d; if (b) this._due(t0 + d); return b; }
   requestFrame(why) {
     const f = this._fr; if (!f) return;   // test mode (the pump draws) or not started
     // a frame already asked for draws the change; one RUNNING may have drawn before it, so it asks for one more. Neither
@@ -26458,7 +26464,7 @@ class Component extends DCLogic {
       const heldStar = this._seatStarButtons && [...this._seatStarButtons.values()].find((b) =>
         b === this._pickAnchor || b.matches(":hover, :focus-visible"));
       const _hovNode = heldStar ? this.nodes[Number(heldStar.getAttribute("data-seat-star"))]
-        : (this._hover && this._hover.idx >= 0 && this._before((this._hover.t || 0) + 0.5))
+        : (this._hover && this._hover.idx >= 0 && this._within(this._hover.t || 0, 0.5))
           ? this.nodes[this._hover.idx] : this._shownNode() || (cz && cz.n);   // ...else the place "Show on the map" showed (L3, `_showPlace`), else an open cloze's (L2b S2, `_czAt`)
       if (drawFocus >= 0 && !this.pulse) {
         const n = this.nodes[drawFocus];

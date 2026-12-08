@@ -13,37 +13,47 @@ import { expect, test, type Page } from "@playwright/test"
  * hermetic, and time is REAL. The debug counter is `__neural._fr` ({ drawn, slept, woke: { why: n }, why }); `_zz` is set
  * exactly while the loop sleeps.
  *
- * THE CLAIMS, each red under the mutant named (a mutant of the app, removing the one thing the claim is about):
+ * THE CLAIMS, each red under the mutant named (a mutant of the app removing the one thing the claim is about), and WHERE it
+ * goes red, as measured on 8 Dec (scratch/shared/sleep/mutants.py, every mutant's own run):
  *  1. ASLEEP AT REST, AND THE SLEEPING MAP IS THE MAP: after the boot no frame is drawn for 1.5 s of real time, and a frame
  *     forced then is, pixel for pixel, the canvas that was left. A mover that forgot to say it moves would differ there: the
  *     general gate for every animation the inventory might have missed, here on the boot's own board.
- *     Mutant M0: `_frameFn` never sleeps (always asks for the next frame) → red at "no frame drawn". M13: the pulses on the
-     wall clock (they move between the sleeping frame and the forced one) → red at "the sleeping map is the map". M14: a
-     write of the value already there counts as a change (the reader's layout pass rewrites its parts' attributes from its
-     own frame, so the map never sleeps on a desktop) → red at the boot's wait for sleep.
- *  2. A WAKE FOR EACH WAKER, each proved by what a player would see, never by the counter alone (the counter only NAMES the
- *     waker that did it, so a waker covered twice still has a mutant that turns it red):
- *       input    a pointer resting on an orb names it (the hover label), drawn at once         M1: no input waker
- *       resize   a resized canvas is drawn again (it is blank until then)                        M2: no wake in `resize()`
- *       shown    the page shown again draws                                                       M3: no `visibilitychange` waker
- *       dom      a DOM change outside the app draws (the map reads the DOM)                       M4: no MutationObserver
- *       timer    a step on the app's own timer (`after`) is drawn                                M5: no wake in `after`'s fire
- *       beat     a gameplay beat (`fx`) from outside a frame is drawn                            M6: no wake in `fx`
- *       flare    a node lit from outside a frame blooms, and the map stays awake while it fades  M7: no wake in `flare`
- *       setting  a setting written is drawn                                                      M8: no wake in `set`
- *       knowledge  knowledge published (the gold outlines) is drawn                              M9: no wake in `_publishKnowledge`
- *       due      the hover label goes half a second after the pointer stopped, with no event     M10: no timer for `_dueT`
- *       camera   a flight started from a timer (`frameNodes`, the lease) is flown                 M15: no wake in `holdCamera`
- *  3. A MOVE PLAYED RUNS TO ITS END (the pulse travels while the camera, held by the tap, does not follow it), then the map
- *     sleeps, and the slept map is again the map.                                                 M11: no `_live("travel")`
- *  4. A LIT NODE FADES OVER ITS 3.2 S, AWAKE THROUGH IT (not frozen at its first frame).            M12: no `_live("flare")`
+ *       M0   `_frameFn` never sleeps                                          red at the boot's wait for sleep
+ *       M13  the pulses on the wall clock (they move between the slept frame and the forced one)
+ *                                                                             red at "the sleeping map is the map"
+ *       M14  a write of the value already there counts as a change (the reader's layout pass rewrites its parts' attributes
+ *            from its own frame)                                              red at "a frame was drawn at rest" (23 dom wakes)
+ *  2. A WAKE FOR EACH WAKER (`wakesBy`): the act, outside any frame; then a frame is drawn; the waker the counter names is the
+ *     one under test; and what the act changed is on the canvas. Where the act ALSO wakes the map another way in this harness
+ *     (a beat, a DOM change), the picture arrives anyway and the kill is the COUNTER's: those are marked, so nobody reads them
+ *     as proved by what a player sees.
+ *       input      a pointer resting on an orb is named                       M1   red at the counter (a beat woke it too)
+ *       resize     a resized canvas is drawn again (blank until then)         M2   red at the counter (so did a DOM change)
+ *       shown      the page shown again draws                                 M3   red: no frame is drawn
+ *       dom        a DOM change outside the app draws                         M4   red: no frame is drawn
+ *       timer      a step on the app's own timer (`after`) is drawn           M5   red: no frame is drawn
+ *       beat       a gameplay beat (`fx`) from outside a frame is drawn       M6   red: no frame is drawn
+ *       flare      a node lit from outside a frame blooms                     M7   red: no frame is drawn
+ *       setting    a setting written is drawn                                 M8   red: no frame is drawn
+ *       knowledge  knowledge published (the gold outlines) is drawn           M9   red at the counter (a DOM change woke it too)
+ *       due        the hover label goes 0.5 s after the pointer stopped       M10  red: the name stays
+ *       camera     a flight started from a timer (`frameNodes`) is flown      M15  red: no frame is drawn
+ *  3. A PULSE TRAVELS TO ITS END, NEVER FROZEN MID-FLIGHT: one leg sent from a plain timer (so only `startTravel`'s own
+ *     wake sets it off), the camera held, nothing else moving; sampled every 10 ms, a pulse in flight on a sleeping map is
+ *     frozen where it was drawn.
+ *       M11  no `_live("travel")`                         red at "a pulse in flight on a sleeping map", 3 runs of 3
+ *       M17  no wake in `startTravel`                     red at "a pulse in flight on a sleeping map", 3 runs of 3
+ *     A MOVE PLAYED runs to its end under the same sampler, then the map sleeps and the slept map is the map. It is NOT
+ *     M11's gate: in a real move the cards' transitions, the flares and the camera's follow cover most of the flight, and
+ *     it caught M11 in 2 mutant runs of 5 (the rest flew covered, or froze and were revived by the next wake).
+ *  4. A LIT NODE FADES OVER ITS 3.2 S, AWAKE THROUGH IT.   M12 no `_live("flare")`: red at "awake while the light fades"
  *  5. THE CAMERA ARRIVES: after its last visible move (0.05 px) the map sleeps within 40 frames, and the slept frame is the
- *     map; the springs alone approach for ever (~6 s here, ~25 s on a phone at a quarter speed). M16: NG_CAM_REST_PX = 0
- * WHAT IT DOES NOT SEE: the deferred bundle landing ("runtime"), the map's paint ("paint") and a re-ingest ("data") have no
- * journey of their own (each is a one-line wake at its seam, and each also changes the DOM or comes with a beat), nor does a
- * web font landing ("font"); a CSS
- * transition's window ("css") is UNGUARDED here. Nothing a player sees changes in test mode, where the frame comparison of
- * dev's build and this one is (scratch evidence in the PR body, not a gate).
+ *     map; the springs alone approach for ever (~6 s here, ~25 s on a phone at a quarter speed).
+ *       M16  NG_CAM_REST_PX = 0                     red at the boot's wait for sleep (the boot's own flight never arrives)
+ * WHAT IT DOES NOT SEE: the deferred bundle landing ("runtime"), the map's paint ("paint"), a re-ingest ("data") and a web
+ * font landing ("font") have no journey of their own (each is a one-line wake at its seam, and each also changes the DOM or
+ * comes with a beat); a CSS transition's window ("css") is UNGUARDED here. Test mode, where every other journey runs, has no
+ * loop: the frame comparison of dev's build and this one there is scratch evidence in the PR body, not a gate.
  */
 
 const RIG = { "start-pos": [0], role: [0], "ai-skill": [0.5], "max-moves": [0.5] }
@@ -258,16 +268,69 @@ test.describe("the map sleeps when it is still (SLEEP1)", () => {
     await fixedPoint(page)
   })
 
+  test("travel: a pulse sent from outside any frame travels to its end, never frozen mid-flight", async ({ page }) => {
+    await boot(page)
+    // nothing else moves: the camera held where it is (a lease, so it does not follow the pulse's head), the boot's light long
+    // faded (the map slept), no card in motion. Past the edge's 0.38 s tension only the travel can keep the map awake.
+    await page.evaluate(() => (window as any).__neural.holdCamera(120))
+    await asleep(page)
+    const leg = await page.evaluate(() => {
+      const a = (window as any).__neural, from = a.nodes[a.currentPos]
+      // one leg of 2 to 4 s (`updateTravel`: its length / 175 at signal speed 1, never under 0.6 s)
+      const far = (n: any) => Math.hypot(n.x - from.x, n.y - from.y)
+      const to = a.nodes.find((n: any) => a.rsAllowsIdx(n.idx) && far(n) > 350 && far(n) < 700)
+      return to ? { from: from.idx, to: to.idx } : null
+    })
+    expect(leg, "premise: a place 350 to 700 away").not.toBeNull()
+    await page.evaluate(({ from, to }) => {
+      const a = (window as any).__neural, out: any[] = (a.__frozen = [])
+      a.__flight = 0; a.__arrived = false
+      a.__probe = setInterval(() => {
+        const p = a.pulse
+        if (!p || p.done || a.paused) return
+        a.__flight++
+        if (a._zz != null && out.length < 5) out.push({ seg: p.seg, t: +p.t.toFixed(3), woke: { ...a._fr.woke } })
+      }, 10)
+      // a plain timer, not the app's `after` (which wakes the map itself): only `startTravel`'s own wake can set it off
+      setTimeout(() => a.startTravel([from, to], () => { a.__arrived = true }), 50)
+    }, leg!)
+    // until it arrives or is seen frozen (a frozen pulse may never arrive: the freeze is the claim, so it is asserted first)
+    await expect.poll(() => page.evaluate(() => { const a = (window as any).__neural; return a.__arrived || a.__frozen.length > 0 }), { timeout: 15_000 }).toBe(true)
+    const flight = await page.evaluate(() => { const a = (window as any).__neural; clearInterval(a.__probe); return { samples: a.__flight, frozen: a.__frozen, arrived: a.__arrived } })
+    expect(flight.frozen, "a pulse in flight on a sleeping map (frozen where it was drawn)").toEqual([])
+    expect(flight.arrived, "the pulse arrived").toBe(true)
+    expect(flight.samples, "premise: the pulse was seen in flight for over a second").toBeGreaterThan(100)
+    await asleep(page, 10_000)
+    await fixedPoint(page)
+  })
+
   test("a move played runs to its end, then the map sleeps", async ({ page }) => {
     await boot(page)
     const card = page.locator("[data-tech]").first()
     await card.waitFor({ state: "visible", timeout: 30_000 })
     const box = (await card.boundingBox())!
     const beats0 = await page.evaluate(() => (window as any).__neural.beats.length)
+    // THE PULSE NEVER STANDS STILL MID-FLIGHT: sampled every 10 ms from the press, a pulse in flight (`pulse`, not `done`, the
+    // game not held) on a map that is asleep is a pulse frozen where it was drawn. Waiting for the move to end cannot see that:
+    // a frozen pulse is revived by whatever wakes the map next (a deadline, a beat), and the move still ends: the end-only
+    // version of this test killed M11 in one mutant run of two.
+    await page.evaluate(() => {
+      const a = (window as any).__neural, out: any[] = (a.__frozen = [])
+      a.__flight = 0
+      a.__probe = setInterval(() => {
+        const p = a.pulse
+        if (!p || p.done || a.paused) return
+        a.__flight++
+        if (a._zz != null && out.length < 5) out.push({ seg: p.seg, t: +p.t.toFixed(3), lastWhy: a._fr.why, woke: { ...a._fr.woke } })
+      }, 10)
+    })
     await page.mouse.click(box.x + box.width / 2, box.y + box.height / 2)
     // the move resolves: the next hand is dealt (or the roll ends), which only the travel's arrival sets off
     await expect.poll(() => page.evaluate((n) => (window as any).__neural.beats.slice(n).some((b: any) => b.beat === "options_dealt" || b.beat === "roll_end"), beats0),
       { message: "the move ran to its end on a map that was asleep when it was played", timeout: 30_000 }).toBe(true)
+    const flight = await page.evaluate(() => { const a = (window as any).__neural; clearInterval(a.__probe); return { samples: a.__flight, frozen: a.__frozen } })
+    expect(flight.samples, "premise: a pulse was seen in flight").toBeGreaterThan(20)
+    expect(flight.frozen, "a pulse in flight on a sleeping map (frozen where it was drawn)").toEqual([])
     await asleep(page, 30_000)
     await staysAsleep(page, 1000)
     await fixedPoint(page)
