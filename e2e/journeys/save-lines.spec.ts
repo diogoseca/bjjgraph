@@ -4,7 +4,7 @@ import { resolve } from "node:path"
 import { journey } from "../dsl"
 import { beforeNeuralAuthNavigate, signInNeuralAuthSDK, waitNeuralAuthOwner } from "../fixtures/neural-auth-sdk"
 
-/** THE SAVE LINES (SAVE1, v1.301.3; the owner's U215 a, 24 Nov: "Go"). Four quiet lines, each at the moment a guest has just
+/** THE SAVE LINES (SAVE1, v1.301.3; the owner's U215 a, 24 Nov: "Go"). Three quiet lines, each at the moment a guest has just
  * made something he would lose, each naming it, never a modal: `_saveLineFor` and its header in app.src.jsx.
  *
  * What a player SEES and what a press does, on the served build, by mouse at 1440x900 and by touch at 390x631:
@@ -13,7 +13,9 @@ import { beforeNeuralAuthNavigate, signInNeuralAuthSDK, waitNeuralAuthOwner } fr
  *          there the line stands over the badge's row, under the goal slab; under Master the game's own belt row, as before)
  *   list   his first list, once it holds a technique, on its own row: "Kept in this browser only."
  *   done   a Master the game session's Done card: "Today's N answers are kept in this browser only."
- *   badge  a later day, over the badge: "In this browser only: N cards, N lists and your … belt." (its Save is the badge's)
+ * UXLAB #81 (owner, 2026-12-04): the fourth, the badge's ("In this browser only: N cards …" over the badge on a later day), is gone,
+ * so a later day's drawer opens with no line at all; the badge's own Save stays and still opens the sign-in. (v1.392.0 drops it
+ * here as the reader's v1.390.0 does: `_saveHeld` and `_placeBadgeLine` went, `_saveLater` reads the later day.)
  * and the rules: a Save opens the sign-in; one line on screen at a time (a list made takes the slot from the belt's); each
  * at most once a day (closing and reopening the drawer, and a reload, the same day show none); a ✕ hides that line for a
  * week (day 6 none, day 7 back); never for a signed-in player, and gone for good once anyone signed in on the browser. The
@@ -23,9 +25,10 @@ import { beforeNeuralAuthNavigate, signInNeuralAuthSDK, waitNeuralAuthOwner } fr
  *   M1 belt   `_paintBeltRow` no longer calls `_placeBeltLine()`        → "belt …" red (the number lands after the open)
  *   M2 list   the row draws the line on an EMPTY first list            → "list …" red ("an empty list is kept nowhere")
  *   M3 done   `_sessionDoneCard` no longer asks for the line           → "done …" red
- *   M4 badge  a ✕ hides the line for 1 day instead of 7               → "badge …" red (day 6 shows it)
- *   M5 badge  `_footLineSeen` asks only whether the foot is on screen (v1.392.0's reader, finding 3)
- *                                                                     → "badge … opened straight into Master the game" red
+ *   M4 ✕      a ✕ hides the line for 1 day instead of 7               → "✕ …" red (day 6 shows it; it was the badge line's test)
+ *   M5 foot   `_footLineSeen` asks only whether the foot is on screen (v1.392.0's reader, finding 3)
+ *                                                                     → "foot … opened straight into Master the game" red (the
+ *                                                                       badge line's test until UXLAB #81, the belt's over the badge now)
  * NOT PINNED: the line's look (the screens in the PR are the evidence); `pagehide`'s write of the mark (the drawer's close
  * writes the same mark, and that is what is asserted).
  * NOT SERVED HERE: the cloud (the auth fixture's account starts empty); dossiers (the harness's `{}`: no film strip).
@@ -145,13 +148,13 @@ for (const v of VIEWS) test(`belt (${v.name}): his first number brings the line 
   await expect(page.locator(".ngAcctChip .ng-you-av")).toHaveAttribute("data-belt-state", "ok", { timeout: 30_000 })
   await page.waitForTimeout(400)
   expect(await lines(page), "the same day, after a reload: none").toEqual([])
-  // THE NEXT DAY is a later day: the badge says what is kept here, and the belt's line is not shown
+  // THE NEXT DAY is a later day: the belt's line is not shown, and nor is the badge's (UXLAB #81)
   await closeDrawer(page, v.touch)
   await setDay(page, fx.day + 1)
   await openDrawer(page, v.touch)
   await expect(page.locator(".ngAcctChip .ng-you-av")).toHaveAttribute("data-belt-state", "ok", { timeout: 30_000 })
   await page.waitForTimeout(400)
-  expect((await lines(page)).map((l) => l.kind), "a later day: the badge's line, not the belt's").toEqual(["badge"])
+  expect(await lines(page), "a later day: no line, the belt's or the badge's").toEqual([])
 })
 
 for (const v of VIEWS) test(`list (${v.name}): his first list says where it is kept once it holds a technique, and takes the slot from the belt's`, async ({ page }) => {
@@ -230,86 +233,97 @@ test("done (1440 mouse): a Master the game session's Done card says what he just
   expect(await lines(page), "the line it answered is gone").toEqual([])
 })
 
-for (const v of VIEWS) test(`badge (${v.name}): a later day names what is kept here; its Save is the badge's; a ✕ hides it for a week`, async ({ page }) => {
+/** his FIRST day again on day `x`: every answer of `record(true)` re-dated to it, so the belt's line is owed on `x` by every rule
+ * but the one under test (`_saveLater()` is false) */
+const firstDay = (page: Page, x: number) => page.evaluate((x) => {
+  const a = (window as W).__neural; (window as W).__NG_EPOCH_DAY__ = x
+  for (const cards of Object.values(a.srs || {}) as W[]) for (const c of Object.values(cards || {}) as W[]) if (Array.isArray(c)) c[2] = x
+  for (const seat of Object.values(a.moves || {}) as W[]) for (const r of Object.values(seat || {}) as W[]) if (Array.isArray(r)) r[2] = x
+  return a._saveLater()
+}, x)
+
+// UXLAB #81 (v1.392.0 here, as the reader's v1.390.0): the badge's test, "a later day names what is kept here; its Save is the
+// badge's; a ✕ hides it for a week", is restated on the belt's line (the ✕'s week) and on a later day showing no line at all
+for (const v of VIEWS) test(`✕ (${v.name}): a line's ✕ hides it for a week; a later day puts no line over the badge, whose Save stays`, async ({ page }) => {
   await page.setViewportSize({ width: v.w, height: v.h })
-  const fx = await record(false)
-  const d = fx.day + 1
+  const fx = await record(true)
+  const d = fx.day
   await bootGuest(page, fx, d)
-  // a list he made on an earlier day (a list made NOW is his first list's own moment, which would take the slot: "list …")
-  await page.evaluate(() => { const a = (window as W).__neural, n = a.nodes.find((x: W) => /^Transitions\//.test(x.id)); a._listsMap().l1 = { name: "Tuesday class", items: [a.siteIdOf(n.id)], t: 1 } })
   await openDrawer(page, v.touch)
-  await expect(page.locator('[data-save-line="badge"]')).toBeVisible()
-  const cards = await page.evaluate(() => (window as W).__neural._saveHeld().cards)
-  expect(cards, "premise: he holds answered cards").toBeGreaterThan(0)
-  expect(await lines(page), "the one line, the badge's").toEqual([{ kind: "badge", text: `In this browser only: ${cards} cards and 1 list.`, shown: true }])
-  // v1.392.0: over the badge's row (the avatar, the name, the guest's link and the cog; until then the chip itself)
-  expect(await page.locator('[data-save-line="badge"]').evaluate((el) => el.nextElementSibling === document.querySelector("[data-you-row]")), "it stands over the badge").toBe(true)
-  await expect(page.locator('[data-save-line="badge"] [data-save-line-save]'), "no Save of its own").toHaveCount(0)
-  expect(await reach(page, "[data-badge-save]"), "the badge's Save is a 44 px target").toEqual([true, true, true, true])
-  expect(await reach(page, '[data-save-line="badge"] [data-save-line-x]'), "its ✕ is a 44 px target").toEqual([true, true, true, true])
-  await page.waitForTimeout(600)
-  expect((await lines(page)).map((l) => l.kind), "the belt's number shows, and its line does not: a later day is the badge's").toEqual(["badge"])
+  await expect(page.locator('[data-save-line="belt"]')).toBeVisible()
   // THE ✕: gone, and written at once
-  await press(page, '[data-save-line="badge"] [data-save-line-x]', "the badge line's ✕", v.touch)
+  await press(page, '[data-save-line="belt"] [data-save-line-x]', "the belt line's ✕", v.touch)
   expect(await lines(page), "gone").toEqual([])
-  expect(JSON.parse((await marks(page))!), "hidden the day it was shown").toEqual({ badge: [d, d] })
-  // A WEEK: day 6 none, day 7 back
+  expect(JSON.parse((await marks(page))!), "hidden the day it was shown").toEqual({ belt: [d, d] })
+  // A WEEK: day 6 none, day 7 back, each his first day
   await closeDrawer(page, v.touch)
-  await setDay(page, d + 6)
+  expect(await firstDay(page, d + 6), "premise: day 6 is a first day").toBe(false)
   await openDrawer(page, v.touch)
+  await expect(page.locator(".ngAcctChip .ng-you-av")).toHaveAttribute("data-belt-state", "ok", { timeout: 30_000 })
   await page.waitForTimeout(600)
   expect(await lines(page), "six days on: none").toEqual([])
   await closeDrawer(page, v.touch)
-  await setDay(page, d + 7)
+  expect(await firstDay(page, d + 7), "premise: day 7 is a first day").toBe(false)
   await openDrawer(page, v.touch)
-  await expect(page.locator('[data-save-line="badge"]')).toBeVisible()
-  // ITS SAVE IS THE BADGE'S: the sign-in opens and the line goes
+  await expect(page.locator('[data-save-line="belt"]'), "seven days on: back").toBeVisible()
+  // UXLAB #81: A LATER DAY (his answers from day 7 now behind him) shows no line, the badge's included; the badge's Save stays
+  await closeDrawer(page, v.touch)
+  await setDay(page, d + 8)
+  expect(await page.evaluate(() => (window as W).__neural._saveLater()), "premise: a later day, holding answered cards").toBe(true)
+  await openDrawer(page, v.touch)
+  await expect(page.locator(".ngAcctChip .ng-you-av")).toHaveAttribute("data-belt-state", "ok", { timeout: 30_000 })
+  await page.waitForTimeout(600)
+  expect(await lines(page), "a later day: no line").toEqual([])
+  expect(await page.evaluate(() => document.querySelector(".ng-acctwrap .ng-saveln")), "nothing over the badge").toBeNull()
+  expect(await reach(page, "[data-badge-save]"), "the badge's Save is a 44 px target").toEqual([true, true, true, true])
   await press(page, "[data-badge-save]", "the badge's Save", v.touch)
   await signInOpened(page)
-  expect(await lines(page), "the line it answered is gone").toEqual([])
 })
 
 // THE FOOT STAYS ON MASTER THE GAME'S PAGE (v1.392.0), ITS LINE DOES NOT (challenge-ui.css): a drawer opened straight onto that
 // page, by the map's play, must not spend a line there that nobody sees (the independent reader of v1.392.0, finding 3: the
-// badge's line was placed hidden, its day marked and `neural_save_line_shown` sent, and the list showed none that day)
-for (const v of VIEWS) test(`badge (${v.name}): a drawer opened straight into Master the game spends no line it cannot show`, async ({ page }) => {
+// badge's line was placed hidden, its day marked and `neural_save_line_shown` sent, and the list showed none that day). The
+// badge's line went with UXLAB #81 (v1.392.0 here); the belt's stands in the foot too, over the badge, on his first day, and
+// asks the same (`_footLineSeen`), so the claim is restated on it: Master the game opens on its card, its belt row behind ≡
+for (const v of VIEWS) test(`foot (${v.name}): a drawer opened straight into Master the game spends no line it cannot show`, async ({ page }) => {
   await page.setViewportSize({ width: v.w, height: v.h })
-  const fx = await record(false)
-  const d = fx.day + 1
-  await bootGuest(page, fx, d)
+  const fx = await record(true)
+  await bootGuest(page, fx)
   const shown: string[] = []
   await page.exposeFunction("__lineShown", (line: string) => { shown.push(line) })
   await page.evaluate(() => { const a = (window as W).__neural, track = a.track.bind(a); a.track = (n: string, p: W) => { if (n === "neural_save_line_shown") (window as W).__lineShown(p.line); return track(n, p) } })
-  expect(await page.evaluate(() => (window as W).__neural._saveHeld().later), "premise: a later day, the badge's").toBe(true)
+  expect(await page.evaluate(() => (window as W).__neural._saveLater()), "premise: his first day, the belt's").toBe(false)
   await press(page, "[data-map-play]", "the map's play", v.touch)
   await expect(page.locator("[data-practice-page]"), "the drawer opens on Master the game's page").toHaveCount(1)
   await expect(page.locator(".ng-acctwrap"), "premise: the foot is on screen there (v1.392.0)").toBeVisible()
+  await expect(page.locator(".ngAcctChip .ng-you-av"), "premise: his number is in").toHaveAttribute("data-belt-state", "ok", { timeout: 30_000 })
+  expect(await page.evaluate(() => [...document.querySelectorAll("[data-belt-row]")].some((r) => r.getClientRects().length)), "premise: no belt row on screen (the card is up)").toBe(false)
   await page.waitForTimeout(600)
   expect(await lines(page), "no line placed where it is hidden").toEqual([])
   expect(shown, "none counted as shown").toEqual([])
   await closeDrawer(page, v.touch)
   expect(await marks(page), "no day spent").toBeNull()
-  // the same day, the drawer's list: the line he is owed is there
+  // the same day, the drawer's list: the line he is owed is there, over the badge
   await openDrawer(page, v.touch)
-  await expect(page.locator('[data-save-line="badge"]')).toBeVisible()
-  expect((await lines(page)).map((l) => [l.kind, l.shown]), "the badge's line, on screen").toEqual([["badge", true]])
-  expect(shown, "counted once, when it showed").toEqual(["badge"])
+  await expect(page.locator('[data-save-line="belt"]')).toBeVisible()
+  expect((await lines(page)).map((l) => [l.kind, l.shown]), "the belt's line, on screen").toEqual([["belt", true]])
+  expect(shown, "counted once, when it showed").toEqual(["belt"])
 })
 
 test("never for a signed-in player, and gone for good once he signed in on this browser", async ({ page }) => {
-  const fx = await record(false)
-  await page.addInitScript((d) => { (window as W).__NG_EPOCH_DAY__ = d }, fx.day + 1)
+  const fx = await record(true)
+  await page.addInitScript((d) => { (window as W).__NG_EPOCH_DAY__ = d }, fx.day)
   const j = journey(page)
   await j.boot("/", { beforeNavigate: beforeNeuralAuthNavigate, initialState: fx.blob })
   await waitNeuralAuthOwner(page, null)
-  // the control: the same guest, the same day, sees the badge's line
+  // the control: the same guest, the same day, sees the belt's line (his first day; the badge's line went in UXLAB #81)
   await openDrawer(page, false)
-  await expect(page.locator('[data-save-line="badge"]'), "control: a guest on a later day sees it").toBeVisible()
+  await expect(page.locator('[data-save-line="belt"]'), "control: a guest on his first day sees it").toBeVisible()
   await closeDrawer(page, false)
   await signInNeuralAuthSDK(page, "save-lines-user", { email: "player@example.com", name: "Player" })
   expect(JSON.parse((await marks(page))!).in, "a sign-in is written at once").toBe(1)
-  // signed in, on a day no line has shown: nothing, wherever a line would stand
-  await setDay(page, fx.day + 30)
+  // signed in, on a first day no line has shown: nothing, wherever a line would stand
+  await firstDay(page, fx.day + 30)
   await openDrawer(page, false)
   await page.waitForTimeout(600)
   expect(await lines(page), "signed in: none").toEqual([])
@@ -320,9 +334,9 @@ test("never for a signed-in player, and gone for good once he signed in on this 
   // signed out again, a guest on this browser: still none (gone for good)
   await page.evaluate(() => (window as W).__bjjAuth.signOut())
   await waitNeuralAuthOwner(page, null)
-  await setDay(page, fx.day + 60)
+  await firstDay(page, fx.day + 60)
   await openDrawer(page, false)
   await page.waitForTimeout(600)
-  expect(await page.evaluate(() => { const a = (window as W).__neural; return [!!a.user, a._saveHeld().later, a._saveHeld().cards > 0] }), "premise: a guest again, on a later day, holding cards (the line's every other condition)").toEqual([false, true, true])
+  expect(await page.evaluate(() => { const a = (window as W).__neural; return [!!a.user, a._saveLater(), Object.values(a.srs || {}).some((d: W) => Object.keys(d || {}).length > 0)] }), "premise: a guest again, on his first day, holding cards (the belt line's every other condition)").toEqual([false, false, true])
   expect(await lines(page), "a guest again on this browser: none").toEqual([])
 })

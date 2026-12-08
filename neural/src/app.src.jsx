@@ -18,9 +18,10 @@ const NG_OUTCOME_BUBBLE = false;
 // v1.255.2: a sign-in this browser started (see _signinCompleted), and how long it may take to complete: 30 minutes for a log-in or
 // Google's round trip, 24 hours for a sign-up's email confirmation. One localStorage key per browser, never per account: no owner.
 const NG_SIGNIN_INTENT_KEY = "bjj-neural-signin-intent", NG_SIGNIN_INTENT_MS = 30 * 60 * 1000, NG_SIGNIN_CREATE_MS = 24 * 60 * 60 * 1000;
-// SAVE1 (v1.301.3): the save lines' own mark, one browser key and never an account's (see `_saveLineFor`); the four lines;
-// a ✕ hides its line for this many days
-const NG_SAVE_LINES_KEY = "bjj_save_lines", NG_SAVE_LINE_KINDS = ["belt", "list", "done", "badge"], NG_SAVE_LINE_WEEK = 7;
+// SAVE1 (v1.301.3): the save lines' own mark, one browser key and never an account's (see `_saveLineFor`); the three lines (the
+// badge's fourth went in UXLAB #81, and a mark stored for it is dropped at the next write: a browser key, never a setting); a ✕ hides
+// its line for this many days
+const NG_SAVE_LINES_KEY = "bjj_save_lines", NG_SAVE_LINE_KINDS = ["belt", "list", "done"], NG_SAVE_LINE_WEEK = 7;
 // THE SIGNED-IN NAME, ITS INITIAL AND THE ADDRESS NEVER REACH ANALYTICS (v1.261.2). The app never calls identify(), but it PRINTS the
 // identity, and PostHog's autocapture and session replay read what is printed. posthog-js 1.447.12, as the site loads it: a click's
 // target and every ancestor to <body> go into `$elements_chain` with ALL their attributes (`attr__title`, `attr__aria-label`, data-*)
@@ -4283,7 +4284,7 @@ class Component extends DCLogic {
     this.forceUpdate();
     this._paneTransition = false;
     // SAVE1: a save line lives while the drawer shows. Closing drops it (one of the slot's lifters) and writes the day it
-    // was shown; opening asks for the one a guest is owed on screen now, the badge's or the belt's (`_saveLinesOnOpen`)
+    // was shown; opening asks for the one a guest is owed on screen now, the belt's on his first day (`_saveLinesOnOpen`)
     if (open && !wasShown) this._saveLinesOnOpen();
     else if (!open && wasShown) { this._saveLineDrop(); this._saveMarksFlush(); }
   }
@@ -4464,27 +4465,30 @@ class Component extends DCLogic {
     this._noteBlackBelt();
   }
   // ── THE SAVE LINES (SAVE1, v1.301.3; the owner's U215 a, 24 Nov: "Go") ──────────────────────────────────────────────
-  // FOUR QUIET LINES, each at the moment a guest has just made something he would lose, each naming it: never a modal, never
+  // THREE QUIET LINES, each at the moment a guest has just made something he would lose, each naming it: never a modal, never
   // in the way of play. One line, one Save (the sign-in there is, `openAuth("create")`) and a ✕. Where each stands:
   //   belt   under the belt row, on his first day, once its number shows (`_placeBeltLine`)
   //   list   on the row of the first list he makes (`newList` marks it, the Your lists rows draw it)
   //   done   in a Master the game session's Done card (`_sessionDoneCard`)
-  //   badge  over the account badge on a later day: what is kept here, cards, lists, the belt (`_saveLinesOnOpen`). Its Save
-  //          is the badge's own Save beside it (`[data-badge-save]`, `_saveLineSave`), so it carries none of its own.
+  // UXLAB #81 (owner, 2026-12-04: no "In this browser only: N cards." note): the fourth, the badge's line over the account badge on
+  // a later day ("In this browser only: N cards, N lists and your … belt."), is gone; the badge's own Save (`[data-badge-save]`)
+  // stays. A later day still carries no belt line (`_placeBeltLine`), so a later day's drawer now opens with no line at all.
   // THE RULES: a guest only, while the drawer shows (an account, or one played offline, never sees one); gone for good once
   // anyone has signed in on this browser; each at most once a local day; its ✕ hides that one for a week; ONE ON SCREEN AT A
-  // TIME. On a later day the belt's is the badge's to say, so a day carries one of the two, never both.
+  // TIME.
   // THEY REPLACED THE TOAST (SAVE1-R0, the orchestrator's ruling, 24 Nov): `maybeShowSaveHint` put "Save your progress / Open
   // the sidebar to keep it" in the announcer once a page, after a guest's second answered card or twentieth move (the
   // `save_hint` beat, `bumpBounce`'s only purpose), and it is deleted: the lines say the same where it is true, its second
   // line no longer was (the sidebar keeps nothing), and five nudges were one too many.
   // THE ONE SLOT (`_saveLine`, §6.5) AND ITS LIFTERS, the complete set: the drawer closing (`applyDeckVisibility`), a ✕, a
   // Save (the badge's included), a sign-in (`updateAccountUI`), and a later MOMENT (a list made, a session done) taking it
-  // from a line that was only come upon (belt, badge). A line come upon never takes it from another on screen.
+  // from a line that was only come upon (the belt's; the badge's went with UXLAB #81). A line come upon never takes it from
+  // another on screen.
   // THE MARK (approved by the orchestrator, 24 Nov): NG_SAVE_LINES_KEY, a plain browser key beside `bjj_view_mode` and
   // `bjj_gi_mode`. Never in the progress blob, never a setting, never synced, never read for an account. Its whole shape:
-  // `{in: 1 once a sign-in happened here, <kind>: [day shown, day hidden]}` in local epoch days (0 = never), four fixed
-  // kinds, under 100 B. A ✕ and a sign-in write it at once; a SHOWING is written when it ends (the drawer closes, the page
+  // `{in: 1 once a sign-in happened here, <kind>: [day shown, day hidden]}` in local epoch days (0 = never), three fixed
+  // kinds (UXLAB #81, v1.390.0, took the fourth, `badge`: a stored badge pair is read by nothing and dropped at the next
+  // write, `_saveMarksFlush`), under 100 B. A ✕ and a sign-in write it at once; a SHOWING is written when it ends (the drawer closes, the page
   // hides, the app goes), so a drawer that is only read writes nothing while it is open (belt-row.spec.ts and
   // master-cloze.spec.ts compare storage key by key across exactly that). Storage that cannot be read shows nothing: a
   // "once a day" that cannot be kept is not promised.
@@ -4554,7 +4558,7 @@ class Component extends DCLogic {
       el.appendChild(b);
       return b;
     };
-    if (kind !== "badge") btn("data-save-line-save", "Save your progress: create an account", "<span>Save</span>", () => this._saveLineSave());
+    btn("data-save-line-save", "Save your progress: create an account", "<span>Save</span>", () => this._saveLineSave());
     btn("data-save-line-x", "Not now", '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>', () => this._saveLineHide(kind)).title = "Not now (hidden for a week)";
     return el;
   }
@@ -4579,58 +4583,38 @@ class Component extends DCLogic {
     if (m && !m.in) { m.in = 1; this._saveMkDirty = true; this._saveMarksFlush(); }
   }
   /**
-   * WHAT A GUEST KEEPS HERE: the cards (and moves) he has answered, his lists, the belt he wears, and whether any of it is
-   * from an EARLIER day (a card or move last answered before today, a day of answers or rolls before today, a list made
-   * before today), which is what makes this a second day.
+   * A LATER DAY: a guest keeps something here (cards or moves he has answered, a list) and some of it is from an EARLIER day (a
+   * card or move last answered before today, a day of answers or rolls before today, a list made before today). The belt's line is
+   * his first day's only. (UXLAB #81 took the badge's line, the only reader of what is kept, its counts and the belt: `_saveHeld`.)
    */
-  _saveHeld() {
-    const today = this._epochDay(), todayKey = this._dayKey(), midnight = new Date().setHours(0, 0, 0, 0), qs = new Set();
-    let moves = 0, later = false;
-    for (const cards of Object.values(this.srs || {})) for (const [q, c] of Object.entries(cards || {})) {
-      if (Array.isArray(c) && Number.isInteger(c[2])) { qs.add(q); if (c[2] < today) later = true; }
+  _saveLater() {
+    const today = this._epochDay(), todayKey = this._dayKey(), midnight = new Date().setHours(0, 0, 0, 0), ids = this.listsArray(), lists = this._listsMap();
+    let n = ids.length, later = ids.some((id) => (lists[id].t || 0) < midnight);
+    for (const book of [this.srs, this.moves]) for (const deck of Object.values(book || {})) for (const c of Object.values(deck || {})) {
+      if (Array.isArray(c) && Number.isInteger(c[2])) { n++; if (c[2] < today) later = true; }
     }
-    for (const seat of Object.values(this.moves || {})) for (const r of Object.values(seat || {})) {
-      if (Array.isArray(r) && Number.isInteger(r[2])) { moves++; if (r[2] < today) later = true; }
-    }
-    for (const days of [this._days, this._rollDays]) for (const k of Object.keys(days || {})) if (k < todayKey && days[k] > 0) later = true;
-    const ids = this.listsArray(), lists = this._listsMap();
-    if (ids.some((id) => (lists[id].t || 0) < midnight)) later = true;
-    const cards = qs.size + moves;
-    return { cards: cards, lists: ids.length, belt: this.beltWorn(), later: later && cards + ids.length > 0 };
+    for (const days of [this._days, this._rollDays]) for (const k in days) if (k < todayKey && days[k] > 0) later = true;
+    return later && n > 0;
   }
-  /** THE DRAWER OPENS: on a later day the badge says what is kept here; on his first day the belt row's number does */
+  /** THE DRAWER OPENS: on his first day the belt row's number says what is kept here (a later day's badge line went, UXLAB #81) */
   _saveLinesOnOpen() {
-    if (!this._saveLineOk()) return;
-    const held = this._saveHeld();
-    if (held.later) this._placeBadgeLine(held); else this._placeBeltLine();
+    if (this._saveLineOk()) this._placeBeltLine();
   }
   /**
    * CAN A LINE IN THE FOOT BE SEEN: the foot on screen, and not on Master the game's page, where challenge-ui.css hides the
    * foot's line (`[data-practice-page] .ng-acctwrap [data-save-line]`, so a phone's card keeps that room). Since v1.392.0 the
    * foot itself stays there, so "on screen" alone let a drawer opened straight into Master the game (the map's play) spend
    * the day's line unseen: its day marked and `neural_save_line_shown` sent for a line nobody saw (the independent reader of
-   * v1.392.0, finding 3). Both lines that stand in the foot ask this: the badge's, and the belt's over the badge.
+   * v1.392.0, finding 3). The line that stands in the foot asks this: the belt's, over the badge (the badge's own line over
+   * it went with UXLAB #81; `_footLineSeen` stays for the belt's).
    */
   _footLineSeen() { return !!this.accountRef.current?.getClientRects().length && !this._practiceInDrawer(); }
-  _placeBadgeLine(held) {
-    // over YOU, the badge's row (v1.392.0: the badge is the drawer's last row, under the goal slab)
-    const wrap = this.accountRef.current, chip = this.acctChipRef.current?.closest("[data-you-row]");
-    if (!wrap || !chip || !this._footLineSeen() || !this._saveLineFree("badge")) return;
-    const n = (k, one, many) => k.toLocaleString("en") + " " + (k === 1 ? one : many), parts = [];
-    if (held.cards) parts.push(n(held.cards, "card", "cards"));
-    if (held.lists) parts.push(n(held.lists, "list", "lists"));
-    if (held.belt.level > 0) parts.push("your " + held.belt.id + " belt");
-    if (!parts.length) return;
-    const said = parts.length > 1 ? parts.slice(0, -1).join(", ") + " and " + parts[parts.length - 1] : parts[0];
-    const el = this._saveLineFor("badge", "In this browser only: " + said + ".", false);
-    if (el && el.nextElementSibling !== chip) wrap.insertBefore(el, chip);
-  }
-  /** the line under the belt row on screen, once its number shows, on his first day (a later day is the badge's); with no
-   *  belt row on screen (the drawer's list: its row left in v1.392.0), over the badge, whose avatar wears the belt */
+  /** the line under the belt row on screen, once its number shows, on his first day only; with no belt row on screen (the
+   *  drawer's list: its row left in v1.392.0), over the badge, whose avatar wears the belt */
   _placeBeltLine() {
     if (!this._beltNumShown || !this._saveLineOk()) return;
     // the stored mark and the day first: a line spent today reads no layout at all (this runs at every repaint of the row)
-    if (!(this._saveLine && this._saveLine.kind === "belt") && (!this._saveLineFree("belt") || this._saveHeld().later)) return;
+    if (!(this._saveLine && this._saveLine.kind === "belt") && (!this._saveLineFree("belt") || this._saveLater())) return;
     const row = [...(this.drillRef?.current?.querySelectorAll("[data-belt-row]") || [])].find((r) => r.getClientRects().length);
     const you = !row && this._footLineSeen() ? this.acctChipRef.current?.closest("[data-you-row]") : null;
     if (!row && !you) return;
@@ -5463,7 +5447,7 @@ class Component extends DCLogic {
     this._challengeRuntime = this._challengeRuntime || {};
       this.prep = Object.assign({}, p.prep || {});
       this._days = Object.assign({}, p.days || {});
-      this._rollDays = Object.assign({}, p.rollDays || {});   // rolls a day (SIDE-R2 M4): `_saveHeld`'s later day
+      this._rollDays = Object.assign({}, p.rollDays || {});   // rolls a day (SIDE-R2 M4): `_saveLater`'s later day
       this.dayLog = Object.assign({}, p.dayLog || {});
       if (p.settings) this.settings = Object.assign({}, this.settings || {}, p.settings);
       this._settingsAt = Object.assign({}, p.settingsAt || {});
@@ -9941,10 +9925,9 @@ class Component extends DCLogic {
    * compared with what can lie over the map's bottom-left (the reading column, its index, the landing card, its film and
    * stack, the hand's cards, the replay bar), by their measured rects; any of them within 8 px of it hides the player and the
    * play (`data-crowd`, visibility: no layout moves, so nothing feeds back). The drawer open keeps the last answer.
-   * THE LEGEND SHARES THE CORNER until its own patches move it (the lab's #9 / #35: bottom right, then gone; not built here):
-   * while the player holds the corner the legend stands right of it (helmet.html), its win bar ending where the index's column
-   * does, so the reading column's test (WINBAR1, `barUnder`, measured) answers as at its own seat. The player's seat never
-   * reads the bar, so nothing feeds back.
+   * THE LEGEND IS NOT ITS NEIGHBOUR: the interim seat that stood it right of the player (helmet.html, the legend and its win bar
+   * beside him) is dropped in v1.392.0 for the reader's own (the lab's #9 / #35, READER & CHROME v1.390.0: the legend in the
+   * map's bottom right, its key gone a few seconds after its first frame), which this branch lands after. The seat reads no legend.
    */
   _paintMapYou() {
     const el = this.mapYouRef?.current; if (!el || this.deckShown) return;
@@ -16786,8 +16769,7 @@ class Component extends DCLogic {
     // WINBAR1 (owner, 2026-11-11): and where the bar falls under the reader's column (`barUnder`, measured by the reader's own layout)
     // it is away too, so the column runs to the bottom edge. Only while that column is on screen: the map alone keeps the bar. Away is
     // hidden, never unpainted: `_paintWinThermometer` writes it on every decision, so a resize that brings it back shows today's number.
-    // THE MAP'S PLAYER (v1.392.0) first: whether it holds the corner decides where the legend stands (helmet.html, `.ng-legend`
-    // beside it), and the legend's own checks below read the legend where it then is
+    // THE MAP'S PLAYER (v1.392.0): does something else hold the corner, from what is on screen this frame (`_paintMapYou`)
     this._paintMapYou();
     const leg = this.legendRef.current, bar = this.legendMarkRef.current?.closest(".ng-winbar"), alone = this._mapAlone();
     if (leg) leg.toggleAttribute("data-away", !alone);
@@ -22016,7 +21998,7 @@ class Component extends DCLogic {
       this._pastRolls.unshift({ log: log.slice(), outcome: this._lastOutcome || "reset", ts: Date.now(), finish: this._lastFinish || null });
       if (this._pastRolls.length > 40) this._pastRolls.pop();
       // THE DAY'S ROLLS SURVIVE A RELOAD (SIDE-R2 M4): the shelf above is this visit's, so the day's rolls count here, per
-      // local day beside `days`, on the roll ledger's own debounce. Read by the save lines (`_saveHeld`, a later day); the badge's
+      // local day beside `days`, on the roll ledger's own debounce. Read by the save lines (`_saveLater`, a later day); the badge's
       // "Today: … rolls" that also read it left with the two-tier foot (v1.392.0). Kept and synced as it was.
       const dk = this._dayKey(), rd = (this._rollDays = this._rollDays || {});
       rd[dk] = (rd[dk] || 0) + 1; this._saveFlowSoon();

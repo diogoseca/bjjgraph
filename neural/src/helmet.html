@@ -180,14 +180,9 @@
   .ng-mapyou-play{left:calc((var(--ng-you-row) - 44px) / 2);bottom:calc(8px + var(--ng-you-row) + var(--ng-you-gap) + 1px);width:44px;height:44px;border-radius:12px;display:flex;align-items:center;justify-content:center;color:#cbd4e6;filter:drop-shadow(0 1px 3px rgba(0,0,0,.7));transition:background .14s,color .14s;}
   .ng-mapyou-play svg{width:22px;height:22px;}
   .ng-mapyou-play:hover{background:rgba(255,255,255,.07);color:#fff;}
-  /* while the player holds the corner the legend steps right of it (`_paintMapYou`; the legend's own patches, #9 / #35,
-     move it bottom right: not built here) */
-  .ng-mapyou:not([data-crowd]) ~ .ng-legend{left:calc(var(--ng-you-x) + var(--ng-you-row) + 16px)!important;}
-  /* beside him the win bar ends where the reading index's column does (24 + 200 px), so it keeps clear of the reading column
-     as it did at its own seat (WINBAR1's measured test, `barUnder`): 165 px from x 76 would end 5 px inside it at 1440 */
-  @media (min-width:641px){.ng-mapyou:not([data-crowd]) ~ .ng-legend .ng-winbar{width:calc(224px - var(--ng-you-x) - var(--ng-you-row) - 16px)!important;}}
   /* SAVE1 (v1.301.3): THE SAVE LINES (`_saveLineFor`). One quiet line, a faint weave for texture, its Save and its ✕ each a
-     44 px target. The badge's line (no Save of its own) wraps the badge onto a second row above the name. */
+     44 px target. In the foot the belt's line stands over the badge's row (`.ng-acctwrap>[data-save-line]`); the badge's own line
+     went with UXLAB #81 (v1.392.0 here, as the reader's v1.390.0). */
   .ng-saveln{display:flex;align-items:center;gap:0;min-height:44px;padding:0 0 0 12px;box-sizing:border-box;border-radius:11px;border:1px solid rgba(140,165,255,.17);background:repeating-linear-gradient(135deg,rgba(160,180,255,.05) 0 1px,transparent 1px 6px),linear-gradient(180deg,rgba(64,82,160,.16),rgba(40,52,110,.12));font:500 12px/1.4 "Plus Jakarta Sans",sans-serif;color:#b6bfd8;text-align:left;}
   .ng-saveln-t{flex:1;min-width:0;padding:7px 4px 7px 0;text-wrap:pretty;}
   .ng-saveln button{flex:none;min-width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center;padding:0;border:0;background:transparent;cursor:pointer;font-family:inherit;color:inherit;}

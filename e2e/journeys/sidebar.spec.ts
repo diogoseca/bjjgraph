@@ -229,7 +229,7 @@ test("the goal slab shows today's cards before it is pressed, a real grade moves
   expect(await page.evaluate(() => ((window as W).__neural._pastRolls || []).length), "premise: the shelf itself did not survive").toBe(0)
   await openDrawer(j, page)
   await expect(today, "the day's cards survived the reload").toHaveText("4 of 20 · reach today's goal")
-  // the rolls no longer show in the foot (v1.392.0); the count is still kept and synced, and the save offer reads it (`_saveHeld`)
+  // the rolls no longer show in the foot (v1.392.0); the count is still kept and synced, and the save offer reads it (`_saveLater`)
   expect(await rolls(), "the day's roll survived the reload").toBe(1)
 })
 
