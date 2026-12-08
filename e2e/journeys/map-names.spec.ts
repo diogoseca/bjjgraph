@@ -874,7 +874,7 @@ test.describe("a drag (1440x900)", () => {
     test.setTimeout(240_000)
     await seat(page, "Standing Position Top", "top")
     const cam0 = await camOf(page)
-    // PREMISE RESTATED (UXLAB #87, 1.385.0): pulled back 1.4x, was 2x. The seat's own name and role grew (30px, the role x1.3), and at
+    // PREMISE RESTATED (UXLAB #87, 1.390.0): pulled back 1.4x, was 2x. The seat's own name and role grew (30px, the role x1.3), and at
     // 2x every name whose orb leaves the canvas was then refused on its way back beside the larger label: the recording had no
     // subject for "follows its orb back" (0 of 0; dev's build 2 of 2; 1.6x: 1 of 1; 1.8x and 2.5x: none). At 1.4x: 2 of 3.
     // The receipts above that reach this drag (M21, M24, M26, M28) were taken on the 2x recording and were NOT re-run at 1.4x.

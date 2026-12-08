@@ -787,7 +787,7 @@ for (const v of VIEWS) test.describe(v.name, () => {
 //  R9  the pull-back's box from 0: red at "with the drawer open on a session…", since PR #513's M2 "with Master the game
 //      open…" (the map spans 346..1454 px, the drawer's edge
 //      at 360)
-//  (v1.385.0: "with the drawer open on a session…" gained the second press, whose shut drawer's rings are R5's claim and whose
+//  (v1.390.0: "with the drawer open on a session…" gained the second press, whose shut drawer's rings are R5's claim and whose
 //      whole-screen framing is the pull-back's with no drawer: NOT yet run as mutants there; R5 is to be re-run against it)
 // NON-KILL here: none. R10 (`clearOptions`' countdown release) is named in announcer-coherence.spec.ts, M2a-c in
 // restart-notice.spec.ts.

@@ -4526,7 +4526,7 @@ class Component extends DCLogic {
   // THE MARK (approved by the orchestrator, 24 Nov): NG_SAVE_LINES_KEY, a plain browser key beside `bjj_view_mode` and
   // `bjj_gi_mode`. Never in the progress blob, never a setting, never synced, never read for an account. Its whole shape:
   // `{in: 1 once a sign-in happened here, <kind>: [day shown, day hidden]}` in local epoch days (0 = never), three fixed
-  // kinds (UXLAB #81, v1.385.0, took the fourth, `badge`: a stored badge pair is read by nothing and dropped at the next
+  // kinds (UXLAB #81, v1.390.0, took the fourth, `badge`: a stored badge pair is read by nothing and dropped at the next
   // write, `_saveMarksFlush`), under 100 B. A ✕ and a sign-in write it at once; a SHOWING is written when it ends (the drawer closes, the page
   // hides, the app goes), so a drawer that is only read writes nothing while it is open (belt-row.spec.ts and
   // master-cloze.spec.ts compare storage key by key across exactly that). Storage that cannot be read shows nothing: a
