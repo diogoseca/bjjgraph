@@ -115,6 +115,44 @@ for (const touch of [false, true]) {
 }
 
 /**
+ * PR #513's L3 (its independent reader: no journey reached the pair's own guard, so a mutant removing it survived). During Master
+ * the game a press outside the drawer that is NOT the map (a box of the app's root plane, neither the canvas nor the reader) is the
+ * reader's press-outside pair's, and the pair asks `_keepDrawer` itself: the drawer and the session stay. The pair is deferred with
+ * the reader, installed with the first page, so a page is landed first (the U258 a test above boots on the map alone, where the
+ * pair is not there yet, so a box beside the drawer there proves nothing about it: measured, its mutant survived there).
+ * By mouse at 1440x900. MUTANT (red here by name after a clean control): the pair's guard removed ("by mouse: a click on a box
+ * beside the drawer leaves Master the game's drawer and its session").
+ */
+test.describe("Master the game and the reader's pair, by mouse, 1440x900", () => {
+  test.use({ viewport: { width: 1440, height: 900 } })
+  test("a click on a box beside Master the game's drawer leaves the drawer and its session (the reader's press-outside pair, U258 a)", async ({ page }) => {
+    const errors: string[] = []
+    page.on("pageerror", (e) => errors.push(e.message))
+    const j = journey(page)
+    await j.boot("/")
+    await j.land("Mount Top")
+    await expect(page.locator('[data-reader][data-reader-ready="true"]')).toBeVisible()
+    expect(await page.evaluate(() => !!(window as W).__neural._reader?.hooked), "premise: the reader, and with it the press-outside pair, is installed").toBe(true)
+    await j.openCorridor({ allBelts: false })
+    await expect.poll(() => state(page).then((s) => s.shown && s.practice), { message: "premise: Master the game is open in the drawer" }).toBe(true)
+    expect(await page.evaluate(() => { (window as W).__openSession = (window as W).__neural._session; return !!(window as W).__openSession }), "premise: a session is open").toBe(true)
+    const beside = await page.evaluate(() => {
+      const a = (window as W).__neural, ex = document.querySelector(".ng-explorer")!.getBoundingClientRect()
+      const d = document.createElement("div"); d.id = "mg-beside"
+      Object.assign(d.style, { position: "fixed", left: ex.right + 160 + "px", top: "300px", width: "160px", height: "60px", zIndex: "89" })
+      ;(a.__ngRoot || document.body).appendChild(d)
+      const r = d.getBoundingClientRect()
+      return { at: [r.left + 40, r.top + 30] as [number, number], top: document.elementFromPoint(r.left + 40, r.top + 30) === d }
+    })
+    expect(beside.top, "premise: the box beside the drawer is what the press meets").toBe(true)
+    await page.mouse.click(...beside.at); await j.advance(300)
+    await page.evaluate(() => document.getElementById("mg-beside")!.remove())
+    expect(await state(page), "by mouse: a click on a box beside the drawer leaves Master the game's drawer and its session").toEqual({ shown: true, practice: true, same: true })
+    expect(errors, "no page error").toEqual([])
+  })
+})
+
+/**
  * A CHECKPOINT KEEPS ITS DRAWER (PR #513's independent reader, M1; the orchestrator's ruling, 7 Dec 2026: "a checkpoint quiz, or
  * a deck opened from a session, counts as 'keep the drawer': a click outside does not abandon it (dev never closed the drawer on
  * a map click on a computer)"). U258 a read dev's `_practiceInDrawer`, which is false during a checkpoint and over a session's

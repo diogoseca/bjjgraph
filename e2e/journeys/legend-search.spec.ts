@@ -29,7 +29,7 @@ import { resolve } from "node:path"
  *  - the win bar stays past the key's 3 s: on the map, on a node's page beside the index, on the map alone again (at 768, where
  *    it was away under the column); where a narrower screen puts it under the column it is away, the film's seat row keeping the
  *    figure, and with room again it comes back; beside a share cue it stands 12px left of it (a phone's cue stands above it);
- *  - the legend never meets the index; every index row stays reachable (1366x768 by touch) and answers its press.
+ *  - the legend never meets the index; every index row stays reachable (1366x560 by a finger's drag) and answers its press.
  *  - the search icon is a 44px target 6px right of the drawer button, at its top, covering neither the index nor the stage;
  *    every sampled point of it at 390x631 hits it; a press opens the drawer with its search box focused; it is hidden while the
  *    drawer is open; "/" takes the same seam.
@@ -200,17 +200,40 @@ const sectionAt = (page: Page, type: string) => page.evaluate(t => {
   return { top: Math.round(b.top - root.top), visible: b.bottom > 0 && b.top < innerHeight }
 }, type)
 
-test.describe("1366x768, by touch", () => {
-  test.use({ viewport: { width: 1366, height: 768 }, hasTouch: true })
-  test("v1.254.0: on a short laptop screen the index's last row answers a tap (1366x768, by touch)", async ({ page }) => {
+/** A finger's drag through CDP (short-phone-answers.spec.ts's): down at (x, y0), dy px UP in 12 moves, held still, then lifted. */
+async function finger(page: Page, x: number, y0: number, dy: number) {
+  const cdp = await page.context().newCDPSession(page)
+  const t = (type: string, y?: number) => cdp.send("Input.dispatchTouchEvent", { type, touchPoints: y == null ? [] : [{ x, y }] })
+  await t("touchStart", y0)
+  for (let i = 1; i <= 12; i++) { await t("touchMove", y0 - (i * dy) / 12); await page.waitForTimeout(16) }
+  await page.waitForTimeout(150)
+  await t("touchEnd")
+  await cdp.detach()
+}
+test.describe("1366x560, by touch", () => {
+  test.use({ viewport: { width: 1366, height: 560 }, hasTouch: true })
+  // L3 of PR #513's reader: the index's end reached by a FINGER, dragged up the index (its rows scroll inside its band, UXLAB #88),
+  // where this test had set `scrollTop` itself. At 1366x768, this test's size until now, the index of Mount's real page no longer
+  // overflows its band (34px rows, not dev's 44: measured on the build before PR #513's fixes, this premise red), so the old `scrollTop`
+  // scrolled nothing and the last row stood on screen anyway; 560 tall (a short laptop's window with a taskbar and the browser's
+  // bars) gives the drag a subject.
+  test("v1.254.0: on a short laptop screen a finger's drag reaches the index's last row, and it answers a tap (1366x560, by touch)", async ({ page }) => {
     const j = journey(page)
-    await j.boot("/Positions/Mount/Top", { beforeNavigate: async () => { await page.route("**/static/neural/content/*.json", route => route.continue()) } })
-    await expect(page.locator('[data-reader][data-reader-ready="true"]')).toBeVisible()
+    await realPage(page, j, "/Positions/Mount/Top")
     await expect(page.locator(".ng-reader-toc"), "premise: the index stands beside the grid").toBeVisible()
     await j.readerLayoutSettled(); await frame(j)
+    const toc = () => page.evaluate(() => { const t = document.querySelector(".ng-reader-toc") as HTMLElement, r = t.getBoundingClientRect(); return { left: r.left, top: r.top, bottom: r.bottom, scroll: t.scrollTop, max: t.scrollHeight - t.clientHeight } })
+    const t0 = await toc()
+    expect(t0.max, "premise: the index's rows overflow its band").toBeGreaterThan(20)
+    for (let i = 0; i < 6 && (await toc()).scroll < t0.max - 1; i++) {
+      const t = await toc()
+      await finger(page, t.left + 40, t.bottom - 30, Math.max(60, t.bottom - t.top - 90))
+      await page.waitForTimeout(300)
+    }
+    expect((await toc()).scroll, "a finger's drag scrolls the index to its end").toBeGreaterThanOrEqual(t0.max - 1)
+    await j.readerLayoutSettled(); await frame(j)
     const row = await page.evaluate(() => {
-      const t = document.querySelector(".ng-reader-toc") as HTMLElement, rows = [...t.querySelectorAll(".ng-reader-toc-row a")] as HTMLElement[], last = rows[rows.length - 1]
-      t.scrollTop = t.scrollHeight   // a finger's swipe down the index: the rows scroll inside its band (UXLAB #88)
+      const rows = [...document.querySelectorAll(".ng-reader-toc-row a")] as HTMLElement[], last = rows[rows.length - 1]
       const r = last.getBoundingClientRect(), e = document.elementFromPoint(r.left + 24, r.top + r.height / 2)
       return { x: r.left + 24, y: r.top + r.height / 2, inView: r.bottom <= innerHeight, hit: !!e && last.contains(e), type: last.closest(".ng-reader-toc-row")!.getAttribute("data-toc-type") }
     })
@@ -338,6 +361,8 @@ for (const [width, height, touch] of [[1440, 900, false], [390, 844, true]] as [
 //     search-icon-over-drawer / search-no-focus (390 by touch) ............. a press opens the drawer
 //     slash-own-path ("/" off the seam) .................................... "/" takes the same seam
 //     search-phone-seat-lost (neural.css) .................................. 6px right of the drawer button
+//   reading.css, alone on the served build (PR #513's L3): the index's `touch-action:pan-y` -> none ... a finger's drag scrolls the
+//   index to its end.
 //   RETIRED (PR #513's L2): key-away-sticks (the key no longer comes back past its 3 s, and inside them no journey leaves the map alone
 //   and returns); bar-clearance-lost and bar-never-away-touch, with the bar's place in the index's column.
 // UNGUARDED: reader.src.js's execution-label occupied list naming `.ng-search` (no journey frames a travelling name there).
