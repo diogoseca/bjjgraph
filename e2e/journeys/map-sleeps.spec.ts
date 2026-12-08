@@ -633,6 +633,12 @@ test.describe("the map sleeps when it is still (SLEEP1)", () => {
     await fixedPoint(page)
     // A SHORT SCREEN: the rows overflow the band, and its foot fades
     await page.setViewportSize({ width: 1440, height: 520 })
+    // the band laid out at 520 before the sleep is read: `asleep` alone can resolve on the sleep from BEFORE the resize (the
+    // reader lays out from its ResizeObserver a frame or two later), and the read below then saw the band at 900 (LAB ANSWER 9
+    // a's round, 8 Dec 2026, --workers=1: red 5 of 25, over 0, no fade, `asleep` back 17-20 ms after the resize with 0-1 frames
+    // drawn; the band laid out unasked by 75-80 ms, over 63, "b"). The read and its claims below are unchanged; with this wait
+    // 20 of 20 and the file 22 of 22 at --workers=1, and MF (header, 13) still red at 1440x520 (dom 13).
+    await expect.poll(async () => (await index(page))!.over, { message: "the band laid out at 1440x520", timeout: 5_000 }).toBeGreaterThan(40)
     await asleep(page, 15_000)
     const i0 = (await index(page))!
     expect(i0.over, `premise: the rows overflow the band at 1440x520 (${JSON.stringify(i0)})`).toBeGreaterThan(40)
