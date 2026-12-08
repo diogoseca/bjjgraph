@@ -613,9 +613,10 @@ for (const v of VIEWS) test.describe(v.name, () => {
     expect(await page.evaluate(() => (window as W).__neural._sessionNodes), "no session rings: `draw()` rings `_sessionNodes`").toBeNull()
   })
 
-  // F9 (drawer open) and F7: on a computer a press on the bare map leaves the drawer open (pane law); a session it shows is
-  // open and keeps its rings, and the whole map is framed in the part of the screen beside the drawer
-  test("with the drawer open on a session, a press on the bare map leaves the roll: the rings stay, and the whole map is framed beside the drawer", async ({ page }) => {
+  // F9 (drawer open), since U259 and PR #513's M2: beside a session's list a press on the map closes the drawer (U259: a list
+  // is not a deck), and during a live roll that first press does nothing else (M2: "it starts no new roll and throws nothing
+  // away"): the roll goes on and the session's rings stay on its map (the shut drawer's, F9 above). The next press is ESC2's.
+  test("with the drawer open on a session, the first press on the bare map only closes the drawer: the roll goes on, the rings stay", async ({ page }) => {
     test.skip(v.touch, "at 390 the drawer is the screen: a press beside it shuts it and does nothing else (SIDE-R2 P1)")
     const j = journey(page)
     await yours(page, j)
@@ -623,8 +624,26 @@ for (const v of VIEWS) test.describe(v.name, () => {
     await j.advance(300); await realWait(page)
     const rings0 = await page.evaluate(() => ((window as W).__neural._sessionNodes || []).length)
     expect(rings0, "premise: a session open, its places ringed").toBeGreaterThan(0)
+    const pts = await points(page), url0 = await page.evaluate(() => location.pathname)
+    expect(pts.bare, "a bare point beside the drawer").not.toBeNull()
+    await press(page, false, pts.bare!)
+    await j.advance(300)
+    expect(await page.evaluate(() => { const a = (window as W).__neural; return { roam: !!a._roam, drawer: !!a.deckShown, url: location.pathname, rings: (a._sessionNodes || []).length } }),
+      "the drawer closes and nothing else: the roll and its page go on, the rings stay").toEqual({ roam: false, drawer: false, url: url0, rings: rings0 })
+  })
+
+  // F7 and R9: where the drawer KEEPS (Master the game, `_keepDrawer`) a press on the bare map during a roll leaves the roll as
+  // the bare map does (ESC2) and the drawer stays (pane law, U258): the whole map is framed in the part of the screen beside it.
+  test("with Master the game open, a press on the bare map leaves the roll: the drawer stays, and the whole map is framed beside it", async ({ page }) => {
+    test.skip(v.touch, "at 390 the drawer is the screen: a press beside it is the drawer's own (SIDE-R2 P1)")
+    const j = journey(page)
+    await yours(page, j)
+    await j.openCorridor()
+    await j.advance(300); await realWait(page)
+    const rings0 = await page.evaluate(() => ((window as W).__neural._sessionNodes || []).length)
     const edge = await page.evaluate(() => Math.round((window as W).__neural.drillRef.current.getBoundingClientRect().right))
     expect(edge, "premise: the drawer docked on the left").toBeGreaterThan(200)
+    expect(await page.evaluate(() => !!(window as W).__neural._roam), "premise: the roll is on").toBe(false)
     const pts = await points(page)
     expect(pts.bare, "a bare point beside the drawer").not.toBeNull()
     await press(page, false, pts.bare!)
@@ -726,13 +745,15 @@ for (const v of VIEWS) test.describe(v.name, () => {
 //  R4b the flash alone left: red at both "Esc while the outcome flash is up…" (+0.1 s: its tint at 0.069); green at every
 //      moment, none having a flash up when it presses
 //  R5  a shut drawer's session rings kept: red at both "a session's rings left…"
-//  R5b every session's rings taken: red at "with the drawer open on a session…" (1440: the rings 0)
+//  R5b every session's rings taken: red at "with the drawer open on a session…" (1440: the rings 0); since PR #513's M2
+//      at "with Master the game open…" if its session rings places (the rings counted there), named at the foot
 //  R6  the kicker reading `_rollsBegun > 1` again: red at both "a start left before it was played…" ("Restarting the roll /
 //      Mount" after a start left unplayed)
 //  R6b `_everPlayed` set with any hand dealt (no arrival check): red at the same two
 //  R7  no button check: red at "a right or a middle click…" (1440: the right click left the roll)
 //  R8  every place exempt while one is shown: red at both "while a place is shown…" (another place, "Chill Dog Top", staged)
-//  R9  the pull-back's box from 0: red at "with the drawer open on a session…" (the map spans 346..1454 px, the drawer's edge
+//  R9  the pull-back's box from 0: red at "with the drawer open on a session…", since PR #513's M2 "with Master the game
+//      open…" (the map spans 346..1454 px, the drawer's edge
 //      at 360)
 // NON-KILL here: none. R10 (`clearOptions`' countdown release) is named in announcer-coherence.spec.ts, M2a-c in
 // restart-notice.spec.ts.
