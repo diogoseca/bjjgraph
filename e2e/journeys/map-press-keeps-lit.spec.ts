@@ -201,7 +201,9 @@ test("a list: a press on a lit place beside its drawer stages there and keeps th
   expect(await page.evaluate((lid) => (window as W).__neural.lists[lid].items.length, id), "premise: the list holds four places").toBe(4)
   await j.clickByMouse(".ng-logo", "the drawer icon")
   for (let k = 0; k < 2 && (await page.evaluate((lid) => (window as W).__neural._listFocusId !== lid, id)); k++) {
-    await page.locator(`[data-list-open="${id}"]`).scrollIntoViewIfNeeded()
+    for (let t = 0; t < 3; t++) {   // the drawer's list may re-render under the scroll (its row replaced): ask for the row again
+      try { await page.locator(`[data-list-open="${id}"]`).scrollIntoViewIfNeeded({ timeout: 5000 }); break } catch { await j.advance(300) }
+    }
     await j.clickByMouse(`[data-list-open="${id}"]`, "the list's chevron")
   }
   expect(await page.evaluate(() => (window as W).__neural._listFocusId), "premise: the list's press lit it").toBe(id)
