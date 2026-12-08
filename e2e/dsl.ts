@@ -717,8 +717,12 @@ export class Journey {
         const geometry = JSON.stringify(elements.map((el: HTMLElement) => el.getBoundingClientRect().toJSON()));
         const animating = elements.some((el: HTMLElement) => el.getAnimations({ subtree: true }).some(animation =>
           (animation.pending || animation.playState === "running") && Number.isFinite(animation.effect?.getComputedTiming().endTime)));
-        if (!r.layoutFrame && !r.laying && !animating && geometry === previous) return;
-        previous = !r.layoutFrame && !r.laying && !animating ? geometry : "";
+        // MORE2 (v1.393.0): a technique article is drawn without waiting for the concepts index, and its Related principles arrive
+        // when the index does (reader.src.js: the late section); until then the layout is not the page's own. A spec that HOLDS
+        // concepts.json on a technique page must not call this while it holds it (related-principles.spec.ts, test 6, does not).
+        const owed = !!r.linksOwed;
+        if (!r.layoutFrame && !r.laying && !owed && !animating && geometry === previous) return;
+        previous = !r.layoutFrame && !r.laying && !owed && !animating ? geometry : "";
       }
     });
     return this;

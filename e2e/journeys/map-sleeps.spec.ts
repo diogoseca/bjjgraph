@@ -73,7 +73,7 @@ import { expect, test, type Page } from "@playwright/test"
  *  9. context    a canvas whose context comes back is drawn             MC   red: no frame is drawn
  * 10. THE HOVER LOOK ENDS 0.7 S AFTER THE POINTER LEAVES THE WINDOW, on a map asleep when it left (`pointerout` wakes it).
  *       MP   `pointerout` not an input waker                            red: the look outlives 3 s
- * 11. THE HOVER'S PULSE (HOVER3, v1.389.0) IS A WAKER BY NAME, `hoverpulse`: a mouse resting on a move of the page's position
+ * 11. THE HOVER'S PULSE (HOVER3, v1.394.0) IS A WAKER BY NAME, `hoverpulse`: a mouse resting on a move of the page's position
  *     (Mount's page) sends a dash every 2.6 s; each travels its whole way on frames of its own, the map ASLEEP between two and
  *     woken for the next by the pulse's own timer (`_due(t, "hoverpulse")`); once the mouse leaves, no pulse wakes it again.
  *     Under reduced motion the way is drawn still, and the map sleeps with it lit. Mutants (scratch/practice-ux/hover3,

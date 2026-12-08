@@ -177,8 +177,8 @@ const systemsPayload = () => {
 const of = (cat: "Principle" | "Learning") =>
   payload().concepts.filter((c) => c.cat === cat);
 
-/** concepts.json is a DEFERRED payload: only the Explore tab's two concept sections read it, so
- *  boot does not fetch it and there is deliberately no idle warm. Asking for it here is what the
+/** concepts.json is a DEFERRED payload: the Explore tab's two concept sections read it, and since MORE2 (v1.393.0) a technique
+ *  article asks for it too (its Related principles), never the boot itself: there is deliberately no idle warm. Asking for it here is what the
  *  first reader does. A timeout means the SERVED site is missing concepts.json, or serves a
  *  bundle that never asks for it (`npm run dev:neural` + a build). */
 const awaitConcepts = async (page: Page) => {
