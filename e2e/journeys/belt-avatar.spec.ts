@@ -232,3 +232,66 @@ test("the belt follows real state: black wears no stripes, and its number on the
   expect(foot.bar, "the red bar").toBe("rgb(179, 38, 45)")
   expect(foot.tag, "the number on a red tag, 8.5 px tabular figures, inside the 48 px box (#37)").toEqual({ text: number, size: "8.5px", nums: "tabular-nums", bg: "rgb(184, 40, 47)", inside: true })
 })
+
+/** a press the way a player makes it on a phone: a tap at the measured centre, nothing on top (save-lines.spec.ts' `press`) */
+async function tap(page: Page, sel: string, what: string) {
+  const at = await page.evaluate((s) => {
+    const el = [...document.querySelectorAll(s)].find((e) => e.getClientRects().length) as HTMLElement | undefined
+    if (!el) return null
+    const r = el.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2
+    if (x < 0 || y < 0 || x > innerWidth || y > innerHeight) return null
+    const top = document.elementFromPoint(x, y)
+    return top && (top === el || el.contains(top)) ? { x, y } : null
+  }, sel)
+  expect(at, what + ": its centre is on screen and nothing covers it").not.toBeNull()
+  await page.touchscreen.tap(at!.x, at!.y)
+}
+/** the drawer's foot as a player sees it: the slab and the you row, each shown or not, and where the slab ends */
+const foot = (page: Page) => page.evaluate(() => {
+  const box = (s: string) => { const e = document.querySelector(s) as HTMLElement; const r = e.getBoundingClientRect(); return { shown: e.getClientRects().length > 0 && getComputedStyle(e).visibility !== "hidden", top: r.top, bottom: r.bottom } }
+  const slab = box("[data-goal-slab]"), you = box("[data-you-row]"), wrap = box(".ng-acctwrap")
+  return { slab: slab.shown, you: you.shown, slabOnScreen: slab.shown && slab.top >= 0 && slab.bottom <= innerHeight, slabLast: Math.round(wrap.bottom - slab.bottom) }
+})
+
+/**
+ * Q5 A (the owner, 8 Dec 2026): "on a short phone, while a card is open, the foot shows only the goal slab (its press still folds
+ * the card) and the you row hides; it returns when the card folds. Pinned at 390x631 by a journey." A short phone is one under
+ * 700 px tall (APTS-R4: the real p10 is 631), at a phone's width (640 px or less, `isMobile`); the card is Master the game's, in
+ * the drawer (`data-practice-page`, the slab's `data-practicing`). FOLDED HERE BY THE DRAWER'S BACK ("‹ Master the game",
+ * `drawerHome`): the slab's own press folding the card is the practice branch's (its capture press on `[data-goal-slab]`); on
+ * this branch the slab's press is Master the game's door (`_goalPress`), so int-uxlab pins the slab's fold.
+ * Red-proof (v1.392.0, recorded in the archive entry): the build before the rule, RED at "the you row hides while the card is
+ * open"; Q5-M1 the short line at 600 px (helmet.html, `max-height:699px` → `600px`) → RED at "the you row hides while the card is
+ * open"; Q5-M2 the rule's `[data-practicing]` dropped → RED at "the drawer's list: both tiers" (it hides only while a card is up).
+ */
+test.describe("a short phone while a card is open: the foot is the goal slab alone (Q5 a)", () => {
+  test.use({ hasTouch: true })
+  for (const v of [{ w: 390, h: 631, short: true }, { w: 390, h: 844, short: false }]) test(`${v.w}x${v.h}: ${v.short ? "the you row hides while the card is open and returns when it folds" : "not short: the you row stays"}`, async ({ page }) => {
+    await page.setViewportSize({ width: v.w, height: v.h })
+    const j = journey(page, { answerMode: "classic" })
+    await j.boot("/")
+    await page.waitForFunction(() => !!(window as W).__neural?.curriculum && !!(window as W).__neural._progressLoaded)
+    await j.knowsPlanMoves()
+    await tap(page, ".ng-logo", "the drawer icon")
+    await expect(page.locator(".ng-drawer-head")).toBeVisible()
+    expect(await foot(page), "the drawer's list: both tiers").toMatchObject({ slab: true, you: true })
+    await tap(page, '[data-goal-slab] [data-b="due"]', "the goal slab")
+    await expect(page.locator("[data-practice-page]"), "the slab opens Master the game").toHaveCount(1)
+    await j.startMaster(true)
+    await expect(page.locator("[data-goal-slab]"), "premise: the slab knows a card is open").toHaveAttribute("data-practicing", "")
+    if (v.short) {
+      await expect(page.locator("[data-you-row]"), "the you row hides while the card is open").toBeHidden()
+      expect(await foot(page), "the foot is the slab alone, on screen, its last row").toEqual({ slab: true, you: false, slabOnScreen: true, slabLast: 12 })
+    } else {
+      await expect(page.locator("[data-you-row]"), "not short: the you row stays").toBeVisible()
+      expect(await foot(page), "both tiers").toMatchObject({ slab: true, you: true })
+    }
+    // THE CARD FOLDS (the drawer's back, `drawerHome`): the you row is back
+    await tap(page, ".ng-drawer-brand", "the drawer's back")
+    await expect(page.locator("[data-practice-page]"), "the card folded").toHaveCount(0)
+    await expect(page.locator("[data-goal-slab]")).not.toHaveAttribute("data-practicing", "")
+    await expect(page.locator("[data-you-row]"), "the you row is back once the card folds").toBeVisible()
+    expect(await foot(page), "both tiers").toMatchObject({ slab: true, you: true })
+  })
+})
+

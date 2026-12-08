@@ -118,6 +118,10 @@
   :is(.ng-goal-play,.ng-mapyou-play) path{fill:none;stroke:currentColor;stroke-width:1.7;stroke-linejoin:round;}
   /* while Master the game is open (#44, #46): the drill foot's own background, and a line that steps down instead of cutting */
   .ng-goal[data-practicing] .ng-goal-go{background:linear-gradient(rgba(15,17,30,.55),rgba(15,17,30,.55)),#191d31;}
+  /* A SHORT PHONE WHILE A CARD IS OPEN (the owner's Q5 a, 8 Dec): under 700 px tall (APTS-R4: the real p10 is 631) at a phone's
+     width (`isMobile`, 640 px), the foot is the slab alone while Master the game's card is up (`data-practicing`, the slab's
+     `practiceOpen()`), and you come back when it folds; the slab's press folding the card is the practice branch's */
+  @media (max-width:640px) and (max-height:699px){.ng-goal[data-practicing]~[data-you-row]{display:none;}}
   /* you, the drawer's last row: the badge (the belted avatar and the name; it opens the menu), the guest's link, the cog */
   .ng-you{position:relative;display:flex;align-items:center;gap:10px;height:var(--ng-you-row);min-width:0;}
   .ngAcctChip{flex:1;min-width:0;height:var(--ng-you-row);display:flex;align-items:center;gap:10px;padding:0;border:0;border-radius:12px;background:transparent;color:inherit;text-align:left;cursor:pointer;}
