@@ -25024,3 +25024,74 @@ wait, the section lands late in place, the line read held; a failed index retrie
 Entanglement, a Position: 38 sites lose their only row); no family sentence as the why; no position refs.
 **Mutants, each red:** M1-M20 (related-principles.spec.ts); order-position-list, order-reaches-others, columns-end-apart,
 training-one-tile-columns, hold-closed-line. **Bytes:** eager 0; deferred 580,836 (+7,265), its ceiling in its own commit.
+
+## v1.393.1 — The sitemap's dates are each page's last commit, not the second the deploy checked the site out (SITEMAP1; the owner, 8 Dec 2026)
+
+**The fault, measured.** Production's sitemap had 4,547 URLs and 771 distinct `<lastmod>` values, all on 7 Dec 2026, inside
+04:03:42.830 to 04:03:43.601 UTC. The deploy job logged "Checking out the ref" at 04:03:42.790 and wrote its files over the
+next second. Dev's own CI build of 6644f4317 shows the same shape: 987 values within 17:14:18.076 to 17:14:19.063 on 8 Dec.
+
+**The cause.** The sitemap and the RSS feed read `created` (`getDate`, `defaultDateType: "created"`). Only the
+filesystem tier ever set `created`: the git tier set `modified` and `published`, and no content page authors `date`. So it
+was each file's birth time, the same second on a fresh checkout. History was not the problem: both deploys check out
+`fetch-depth: 0`, the same run dated 4,590 of 4,590 Markdown paths, and `dateModified` already printed real commits.
+
+**What ships.** `source/quartz/plugins/emitters/contentIndex.ts` alone changes:
+- The sitemap's `<lastmod>` and the feed's `<pubDate>` print the page's `modified` date: its own last commit, the value
+  `dateModified`, `article:modified_time` and "Last updated" already print. Those three are byte-identical to dev's own
+  CI build on all 6,049 pages that print one.
+- A date after the build (a commit whose clock ran ahead) prints nothing. `dateModified` still prints it, as on dev;
+  that choice is lastmod.ts's, and lastmod.ts is frozen.
+- The feed's ten are the ten most recently modified pages.
+- Build cost: none (the emitter reads a date the transformer already computed).
+
+**Round 1, and why it was cut** (the independent review of PR #520, MERGE AFTER FIXES).
+Round 1 dated each generated page by its SOURCE JSON's last commit and carried that into `dateModified`: 3,375 of 4,549
+pages moved, 2,065 later and 1,310 earlier. The review found:
+- M2: on a corpus-wide JSON commit that rule puts about 99.5% of `dateModified` on one day. The existing spread gate
+  (`publication_date_policy.json`: modified max day share 0.95 and at least 16 days, run by the @curated
+  `published-time.spec.ts` in both deploys) then stays red for days.
+- M1: round 1's build-day cap (95%) rested on a measurement of the wrong set. It counted today's pages, not the tree a
+  deploy on that day would have built; at the time, 5 of the 7 cited days were over 95% (26 May: 99.8%).
+
+The orchestrator's ruling made it smaller:
+- the sitemap prints the date dev already publishes;
+- lastmod.ts is untouched, so no frozen-surfaces record is needed;
+- the build-day check goes.
+
+**What moved (local build at this head):**
+- the sitemap went from 1,191 values on 3 days (the worktree's checkout times) to 48 values on 26 days
+  (26 May to 7 Dec 2026), with 0 undated;
+- each URL's `<lastmod>` equals its own page's `dateModified` on 4,547 of 4,547 (4,545 by JSON-LD `dateModified`; the home page and one Cross Collar Choke `Finish` page print none, and equal their `article:modified_time`) URLs.
+
+**The gate,** `scripts/check_sitemap_dates.py`, runs in both deploys (a seventh named deploy-only gate in
+`check_build_chains.py`) and in e2e-full's build. That last step is now guarded too (`pr_build_gates`): exactly once,
+after `site-build`, under its success condition, with neither the step nor its job continue-on-error. The gate fails on:
+- under 4,000 URLs;
+- under 99% dated;
+- under 5 UTC days;
+- any date after HEAD's commit, or in the future;
+- an invalid date;
+- a HEAD that git cannot date.
+
+**Red proof:**
+- production's 7 Dec sitemap: DISTINCT_DAYS 1 and AFTER_HEAD 4,547;
+- dev's own CI build of 6644f4317: DISTINCT_DAYS 1 and AFTER_HEAD 4,547.
+
+**Mutants: 17 red.**
+- emitter: 4 (`tests/emitter_filesystem.test.mjs`);
+- gate: 8 (`tests/sitemap_dates.test.mjs`);
+- e2e-full guard: 5 (`tests/build_chains.test.mjs`), a job-level `continue-on-error` included.
+
+One non-kill, recorded in the spec header: an unguarded `<pubDate>` survives, because a page without a date never reaches
+the feed's ten there.
+
+**What is true about these dates, and what is not:**
+- Accepted (M3): a page is dated by the commit that changed it on its own branch, not by its merge or promotion. So on
+  production a `<lastmod>` can trail the deploy that published it by up to a week (7 Dec promotion: median 5.7 days).
+- Not a guarantee: the date is the page's last commit as the driver's one Git walk finds it (topo-order, first seen).
+  A merge that resolves a conflict to dev's side can move it back, as it already could for `dateModified`.
+
+**Follow-up, not in this PR:** the 73 tag pages still list each page's checkout birth time (`created`, through PageList).
+The fix measured in round 1 is one line, `created ||= published`, in lastmod.ts's git tier. It needs the owner's
+frozen-surfaces record.
