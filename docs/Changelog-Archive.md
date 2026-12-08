@@ -24593,6 +24593,351 @@ new there, as planned. `reports/wording.md`, PRODPROBE.
 
 **Tokens (B4):** the writer $8.78 + $6.49 (the hard-70 rerun), the judge $20.19 + $9.79; total $45.25.
 
+## v1.373.0 — Room in the first download, and nothing a player can see changes (ROOM1; the orchestrator's brief make-room, 7 Dec 2026)
+
+**Why:** dev's first download (`neural.eager_gzip_bytes`, `check_payload_budget.py`) stood at 399,197 B against the
+owner's 400,000 B action line, and the deferred set at 590,461 B raw against his 600,000 B (U207 a). The owner's lab
+design did not fit: the belt branch needs about +3,800 B eager and +4,500 B deferred, the reader and practice +141 B
+and +3,624 B, the hover light +183 B. The brief: at least 6,000 B eager and 8,000 B deferred, no change a player can
+see, no line moved.
+
+**Measured, dev v1.369.0 (c3c358d44) against this branch,** each from a clean emit and bundle with the served neural
+folders removed first:
+
+| | dev | ROOM1 | moved |
+|---|---:|---:|---:|
+| eager gzip (`check_payload_budget.py`) | 399,197 | 392,626 | −6,571 |
+| deferred raw | 590,461 | 571,359 | −19,102 |
+| first hand, gzip (`payload-first-hand`) | 452,873 | 444,960 | −7,913 |
+| first hand, core (the delta basis) | 418,740 | 411,890 | −6,850 |
+
+(dev's first-hand figures are from its own deploy run, 47847440534; this branch's from the journey run here, whose
+shell files and postscript.js come from an older local Quartz build: the gzip total's extra −1,063 B is that
+postscript, outside the core. The core's −6,850 B is this branch's: dev's neural.js, rebuilt byte for byte from its
+own entry, and dev's graph-data.json, rebuilt byte for byte by writing the runs back as pairs, gzip at the journey's
+own level to −2,266 B and −4,452 B against this branch's, and neural.css's −130 B makes −6,848 B.)
+
+**What moved, one commit each:**
+
+- **S1, neural.css −130 B gzip:** six `@keyframes` no rule, no bundle and no spec named (`ngFadeUp`, `ngHintFade`,
+  `ngTabPulse`, `ngCount`, `ngNudge`, `ngPulseChip`).
+- **S2, neural.js −2,461 B gzip:** the sound catalog's words (label, group, durationMs, context, character, 7,662 B
+  raw over 44 cues) left the app; the engine never read them. They live in `neural/src/sound-notes.src.js`, which only
+  `scripts/build_forward_components.mjs` appends for the /dev sound lab. `sound.spec.ts` had asserted "at least 7
+  groups" on the app's catalog, which my first survey missed (it read only `cue.beat` in the spec's header): that
+  claim moved to the lab's build, and the spec now pins the trim itself.
+- **S3, concepts.json −6,348 B raw:** no `url` and no `key`; `ngWireConcepts` rebuilds both (`"/" + id`,
+  `name + "|" + cat`, 89 of 89).
+- **S4, aliases.json −12,754 B raw:** format 2 writes each submission family's aliases once (155 members of 16
+  families repeated them); `ngWireAliases` decodes to the old per-site record.
+- **S5, graph-data.json −4,221 B gzip:** `linkRuns` (5,124 pairs in 194 runs) under a new key; `ngWireLinks` and
+  `scripts/_wire_links.py` decode to the same pairs in the same order. A `links` wire still passes through, because
+  graph-data.json is cached 4 h under a fixed URL while neural.js is versioned per deploy. The three decoders cost
+  neural.js +241 B gzip, so S2 and S5 net −2,220 B there.
+
+**Readers moved, and what the survey missed first.** Every wire change was surveyed with `| wc -l` and moved reader by
+reader; three classes of reader escaped the first pass and were caught by the unit suite: (1) tests that call the
+emitter IN PROCESS (`build_concepts`) and read the row's key (`principle_applicability`, a second class in
+`learning_content.py`); (2) app-eval tests with their own prelude, which never loaded wire-keys.src.js
+(`mdp_data_corpus`, `mdp_corpus`, `opp_finish_chance`, `study_uncounted`; `scripts/semantics/wire_semantics.mjs` too,
+offline, given the prelude and not run here: its recorded hash in `tests/artifacts/semantics/scalars_consequences.json`
+moves at its next recompute); (3) a test that extracts `_deriveDualPairs` alone and feeds it the raw wire
+(`knowledge_scenario_manifest_corpus`). A fourth escaped the unit suite and was caught by the journeys: `alias-search.spec.ts` names the file as a
+regex, `/\/aliases\.json(?:\?|$)/`, so a literal grep for `aliases.json` cannot see it; its fixture now builds
+format 2. The lesson for the next wire trim: grep for the EMITTER FUNCTION, for `app.src.jsx` evaluations and for
+the file name with its dot escaped, as well as for the file name.
+
+**Proof.** `tests/room1_wire_trims.test.mjs` compares the decoded links with the committed layout's own links mapped
+through the emitted nodes (5,124 pairs, order included) and every rebuilt concept key with that concept's own body;
+the dossier test compares every decoded alias site with the authored content. Mutants: L1 (a run read from its third
+slot) and C1 (key as cat|name) red in room1_wire_trims, A1 (a family's aka dropped) red in neural_dossier_content;
+the emitter refuses a links encoder that drops a pair (P1) and an alias decoder that drops an aka (P2). The MDP data
+built from the new file equals the mechanics from decoded, permuted pairs (`mdp_data_corpus`). Units: 2,169 tests,
+2,149 pass, 0 fail. The 21 journeys that read the touched files (sound, the /dev lab, concepts, learning, video, every search and alias
+surface, the reading hydration, the pair split's four, cold start, first hand): 240 passed, 1 skipped (dual-pair's
+standing `test.fixme`), after the alias spec's fixture moved; the lab's build and `validate:forward` green.
+
+**Listed, not built (each needs its own job):** `cal.avail` omitted when both rulesets hold (−1,148 B gzip, ~12 disk
+readers including the availability validator, §6.6); a technique's origin as one `toTab` index (−2,446 B, ~25 readers
+including the MDP transport); node `id` derived from type and title (T3, −9,756 B, the primary key of 126 files);
+curriculum lessons by ordinal (−1,743 B, ~40 readers, many gen specs); systems-index `detailHash` (a URL, excluded).
+The "schedule writer the worker bundles carry" (LATE2's follow-up) measured 0 B: esbuild already drops it.
+
+**Ceilings:** `neural.deferred_raw_bytes` tightened 590,461 -> 571,359 B (28,641 B of the owner's 600,000 remain).
+The payload policy's two accepted baselines were not moved: that checkpoint is the orchestrator's.
+
+## v1.377.0 — A slow store or database still counts the page (METER2; the owner's U253 a, 7 Dec 2026)
+
+**What it was** (found in FLAKE1, v1.363.0). At the edge (`site/allowance-edge.mjs`), a signed-out reader's new page is
+counted by one conditional insert in the store, raced against a 300 ms bound (`within`, `STORE_MS`). Past the bound the
+page is served whole, the documented fail-open (`state=unknown; reason=store-timeout`), and the count went on unawaited
+and outside `waitUntil`, so the platform could cancel it once the response was sent: that page went uncounted. A
+signed-in reader's count (the account's database, `open_page`) was aborted at 800 ms, so a slow database never counted
+either. Asked whether to count it anyway, the owner said yes; the orchestrator ruled that this covers both.
+
+**Now.** When the bound passes (300 ms for the store, 800 ms for the database), the count already on its way is handed to
+`context.waitUntil`: the response is not held, and the count lands afterwards. It is that same promise, never a second
+statement or call, so a page is counted once whichever way the answer comes, and the store's conditional insert still
+admits nothing past the connection's limit. The database's call is no longer aborted at its bound; its own abort moves to
+25 s, inside the platform's limit for kept work. A late network count skips the verdict's read nobody would use. Only a
+timeout defers a count; an error ends it. A late count that fails is logged with its reason only (no address, no page),
+noted per UTC day as `late-count-failed` in `meter_daily`, and resolved, never thrown. Notes stay best effort (bounded at
+300 ms), so on a slow store `meter_daily` can undercount; the log line is the complete record. Off (the default), nothing
+runs.
+
+**The month's end** (the reader's L1). Kept alive for up to the platform's limit, a December count on a cold isolate could
+resume after January's first request had rolled the store over, then re-create December's table and mint a new December
+salt. Now the mint asks, in the same statement, that no later month exists (`INSERT … SELECT … WHERE NOT EXISTS (… month >
+?1)`), a refused mint is `store-late-month`, and the month's table is created only once its salt is confirmed. Left, and
+written at the code: a salt read just before a rollover can still let one row land, under a salt the store no longer holds
+(linked to nothing), in a table the next month's first request drops.
+
+**Tests** (`tests/allowance_edge.test.mjs`; the fake store `tests/_fake_d1.mjs`). The fakes play the end of a request:
+`end()` refuses every later statement or call, as the runtime may cancel work nobody kept alive, so a late write that was
+not handed to `waitUntil` cannot land in the test either (node alone would let it finish). The store's latency can change
+mid-test or depend on the statement, and a statement can be made to fail. Every request in the file now runs with a
+`waitUntil`, settles what it kept, and is checked for one property: a response the store's count did not decide leaves
+the count tables as it found them, on time and late, and nothing kept rejects; a closing test fails below 55 requests of
+15 kinds (measured 60 and 17). That property replaces a first-round test that gathered the uncounted cases in one place.
+New tests:
+- a store holding 5 pages turns slow (a second per statement): the 6th page is served whole at the bound (250 to 900 ms),
+  the store holds 5 when the page goes out and 6 once the request's kept work has settled, with one insert and no
+  verdict read;
+- the production entry (`withAllowance`, a context built as Pages builds one, its `waitUntil` bound to the worker's
+  context) hands the platform's `waitUntil` through, and the late count lands;
+- on time nothing is written after the verdict; a full connection on a slow store gains nothing late (90 stays 90);
+- a late count that fails: one log line without the address or the page, the note written, nothing kept rejects;
+- the month's end: December's count kept past January's rollover leaves only January's table and salt, logged as
+  `store-late-month`;
+- a slow database holding 5 of a reader's pages counts the 6th after the response, with one call; on time one call; a late
+  database failure is logged (`account-500`) and noted, never thrown;
+- a store failing at once and a late month refused at once defer nothing.
+
+**Mutants: 22 of 22 red** in the review round (11 of 11 in the first), each one edit to one committed file, both edge test
+files run, the file restored from git:
+| mutant | red at |
+|---|---|
+| the network's late count dropped, or left running but not kept | the slow-store, entry, failure and month's-end tests |
+| a second count when late / after an on-time verdict | the slow-store and one-count tests |
+| a late write for every request | 9 tests, through the no-count property |
+| the failure thrown / not logged / the address logged / not noted | the failure test (and the month's-end and database ones) |
+| kept on every error but the timeout / every store error deferred | the store-failing and late-month tests among others |
+| the response waits for the store / for the database | 21 / 24 tests |
+| the entry stops passing `waitUntil` | the entry test (1 !== 2) |
+| the mint without the later-month check / the tables before the salt | the month's-end test |
+| the late verdict read not skipped | the slow-store test |
+| the database's late count dropped / a second call / aborted at the bound | the database tests |
+| every database error deferred | the signed-in test (its notes, exactly) |
+| the property never runs | the closing floor test (0 of 0) |
+
+**Runs.** The edge file 35 of 35, three times at once; with the bundle test 38 of 38.
+
+## v1.382.0 — Master the game picks new things by the chance to win alone: no loss weight, no setting (LOSS3; the owner's U267 a, 7 Dec 2026)
+
+**The owner, 7 Dec:** "if i want to win the tournament, i gotta increase the win chance every time … maybe avoid it would be
+best". U267 asked how the plan should weigh a loss; his answer a: win chance only, no setting. LOSS1's Settings row (PR #507,
+"a loss counts as 1 to 5 wins") closed unmerged.
+
+**What changed:** `NG_PQ_LOSS` 3 → 0 (practice-queue.src.js), so a new thing is worth its gain in the chance to WIN a roll from
+standing, FLOW's adjoint at λ 0: a loss and a roll that runs out are both "not a win". "Why these decks?" no longer ends the
+new-card clause on ", a loss counting as 3 wins" (U229 c, 1 Dec). No stored key, no setting, nothing a player saved changes. No
+Python twin exists: the Python `lam` values are EDGE's and FLOW's own 2.
+
+**Why there is nothing left to choose (LOSS2, reports/planner.md):** a roll ends in a win, a loss or the moves running out
+(9 to 12 a roll; from standing with one card answered, 52 / 21 / 27 %). The weight only ever acted through the third: with a
+roll that runs out decided on points (the belt test's rule, or "whoever is ahead"), weights 0, 1, 3 and 5 gave the same order for
+all ten sample players. The Win % card was already lexicographic (win first, losses only as a tie-break), so the plan and the
+card now agree.
+
+**Measured** (scratch/planner/loss3/loss3.mjs, dev's source frozen against this branch, each on its wire: c3c358d44 on v1.369.0's,
+and again after merging ROOM1, 14224fc78 on v1.373.0's, with every number identical; each plan's first 20 new things, win
+chance from standing over the plan's 11 plies after each):
+- the plan the app builds equals dev's order at λ 0 for all 14 sample players (7 players × gi / no-gi), and My weak spots are
+  byte-identical before and after;
+- positions moved in the first 20: one 16 / 12 (gi / no-gi), white 11 / 16, top 12 / 16, guard 14 / 16, chink 2 / 0; the new
+  player (weak spots' plan) and the returning player (a day of reviews) 0;
+- win chance after 20, dev → this: one +0.21 / +0.27, white +0.72 / −0.25, top 0.00 / +0.01, guard +0.35 / +0.18, chink 0 / 0.
+  The one fall (no-gi white) is the law's visits: new things come position by position, so the order is not the greedy one;
+- `tests/artifacts/plan_value_first20.json` re-pinned (PLAN_VALUE_UPDATE=1): the same counts, by the test's own walk. dev's own
+  plan_blend.test.mjs passed 19 / 19 on dev's source and the same wire first (both wires), so the re-pin is the constant's alone.
+
+**Mutants** (each alone on the branch, against tests/plan_blend.test.mjs; recorded in its header):
+- W1, the weight back at 3: tests 5, 7 and 8 red;
+- W2, the words back: test 7 red, and the journey gameplan-learning-loop's new positive pin.
+
+**Not changed, a proposal for the owner:** My weak spots still rank at 2 (`NG_EDGE_LAM`, through `flowScore`'s
+`lam`). At 0 (one line in `flowScore`, the game's hands untouched), for the new player, the white belt and the guard player:
+- nearly every row changes rank (gi 65 / 67, 96 / 98, 33 / 39), but 7 to 10 of the top 10 stay in it;
+- 10 to 37 rows leave the list, most of them defending a finish (14, 23, 6 in gi), since stopping a finish is then worth only the
+  wins it later allows;
+- the new player's first plan, built from weak spots: gi 8 of 16 change (Mount top replaces Half Guard bottom as the second
+  deck), win after 16 55.54 → 56.13 %; no-gi unchanged.
+
+**Payload** (renumbered v1.382.0 on dev v1.377.0): eager 392,626 B gzip. Nothing of this change is in the eager bundle: the same
+neural.js with dev's "1.377.0" baked in gzips one byte larger, so the version's digits are the whole difference. Deferred
+571,318 B raw against dev's ceiling of 571,359 (not moved): the clause's 41 B leave gameplan.js (73,287 -> 73,246).
+
+## v1.383.0 — Any saved list is a flashcard deck, studied the normal way: what is due first, then its new cards (LISTDECK1; the owner, 7 Dec 2026)
+
+**The owner's words, 7 Dec 2026:** "any list can be turned into a deck for training. That can be your game plan and you can
+train specifically those cards and techniques", "is it even necessary if we have lists that we can flashcard study (make that
+pls!)" and "and also the normal flashcard review method!".
+
+**What a player sees:** every saved list's ⋮ menu leads with **Practice this list** (shown, and not choosable, when the list
+has nothing playable in the ruleset), and an open list carries the same as a clear button (44 px tall by touch). A row whose
+list owes cards says so ("3 due"). The session is Practice's review method over that list only: the list's due cards first,
+oldest first (`ngGameplanDebt` over the list's decks), then, once nothing in it is due, its new cards in the list's own order,
+by itself; a learned card that is not due is not asked. The grade buttons are the usual ones and every grade is written under
+the card's usual key (`gradeRecall` → `ngKnowledgeApplyGrade`), so the day's due count, Practice and every other deck that
+shares the question move with it. Nothing is due and nothing new: the list says when its next card is due ("…due in 9 days")
+and offers "Go through every card" (the old drill, `[data-list-deck-all]`). A received class keeps "Drill these" on the same
+engine. No new stored key; nothing re-keyed; storage only adds.
+
+**Inventory first** (every door to flashcard review on dev `c3c358d44`, from the source; the table is in the seat's report):
+Master the game (`openPlanSession("due")`: due first, oldest first, new cards only when nothing is due, by worth, toward the
+daily goal of 20); "Everything owed, oldest first" inside it (`_openOwedPractice`); a deck from an article or the Due Today
+browser (`openStudy`: one deck, every card); the due figure (opens Master the game; `openDueSession` has no caller left); a
+System's drill and the bucket sessions (`openSession`: every card); a received class's "Drill these" (`openListSession`:
+every card, due or not); a card on a roll's landing. Every door ends in one writer (`gradeRecall` → `_gradeKnowledge`; the
+landing card calls `_gradeKnowledge` itself). So "the normal method" already
+existed as one door, over everything; what was missing was that method over ONE list, and a door to it from the list (a
+saved list had none: the v1.103.7 "NO DRILL CONTROL" comment, rewritten here with the owner's date). The old drill counted a
+technique done by `lessonDone`; a list session now counts the list's own cards answered today (`ngListDeckProgress`). The
+ruleset filter on dealt decks and the whole list content were already right and are kept (`_listKeys`); an item with no deck
+in the manifest no longer gets an empty row.
+
+**Where it lives:** the order and the words are pure, in `neural/src/list-deck.src.js` (`ngListDeck`, `ngListDeckReview`,
+`ngListDeckProgress`), re-exported by the deferred `gameplan.js`, so the boot payload carries only the app's call sites.
+`openListSession` hydrates the list's decks and the runtime together, then snapshots the obligation (`_listDeckSnap`); a
+snapshot whose due half is done steps to the new half on the next render. The shared session code changes nothing for
+Practice: the foot's walk now keys on `!s.practice` instead of `!(s.plan || s.review)`, and `plan`/`review` were only ever
+written on practice sessions (`_practiceAppend` and the two practice constructors).
+
+**Two specs that knew the old shape:**
+- **The ⋮ menu is five thumb rows (281 px) and at 390×631 the room above the hand's tray is 258 px.** Left by its anchor the
+  menu covered the hand's cards (lists-menu.spec.ts, the 390 pair). `_placeListPicker` now gives way as little as it can: a
+  menu that sits above its own anchor and cannot clear the tray rises to the 8 px inset, over the tray's head and not its
+  cards. Never when it hangs below its anchor (it would cover the button).
+- **lists-drag.spec.ts's 1440 pair went red on clean code with the button.** The browser coalesces a held drag's moves
+  (measured: 5 dragover events for 17 moves), and the open list's button put the item 44 px lower, so the last event landed on
+  the list it is in and nothing was marked. The helper now ends with two small moves at the target. Same 18 of 18 (three
+  repeats) on dev's build and this branch's.
+
+**Proof (7 Dec 2026, local, under the build lock):**
+- **Units:** `tests/list_deck.test.mjs`, 7 tests. Mutants LD-1 to LD-5 (the debt read over every deck; new cards dealt while
+  one is due; a question answered elsewhere counted new; new rows in deck-name order; yesterday's session read complete),
+  each red on its named test, 7 of 7 green before and after, the module byte-identical after.
+- **Journeys:** `e2e/journeys/list-deck.spec.ts` (1440 by mouse; 390x631 by touch). Mutants LDJ-1 (no menu item), LDJ-2 (new
+  before due), LDJ-3 (no step from due to new) and LDJ-4 (the placement fallback removed, red in lists-menu.spec.ts), each
+  on a real rebuild, each red on its named assertion; clean controls green, app.src.jsx byte-identical after.
+- **A mutant trap worth knowing:** an app mutant rebuilt with a bare `node neural/build/build.mjs` does not build, because the
+  model manifest pins sha256(app.src.jsx) (`game-bundles.mjs`, "graph/gameplay changed after metadata emission"). A script
+  that does not stop on that runs the spec on the PREVIOUS bundle: the first round's LDJ-1 "passed" and its LDJ-3 "failed"
+  were both that. `npm run dev:neural:app` re-pins (it runs `regenerate:mdp` first). Each mutant's log now says "built".
+- **The area:** 18 journeys, 160 of 160 (every list journey, share-lists, play-from-row, answer-mode, and practice-page,
+  practice-order and srs-due for the shared session painter).
+- **After merging dev `14224fc78` (ROOM1, which changed the wire's shape):** the neural payload was regenerated from scratch,
+  then 8 journeys ran, 89 of 89 (list-deck, lists-menu, lists-drag, lists-picker, play-from-row, share-lists, answer-mode,
+  practice-page). `npm run ci:validate`: 29 of 29 replayed steps passed.
+- **Census:** the app rows were re-seeded with `validate:build-shape:app`. neural.js +2,014 B and gameplan.js +1,914 B; the
+  four model-bound bundles keep their size with a new sha.
+- **Local replay holes found:** `ci:validate` needs `ACTIONLINT=` pointing at the pinned binary. A worktree whose
+  `source/node_modules` links to an install made before 1 Dec lacks `@electric-sql/pglite` and fails step 25.
+
+**Bytes** (`check_payload_budget.py` on the merged tree, dev `14224fc78` v1.373.0 (ROOM1) merged, the neural payload
+regenerated from scratch; exit 0):
+- **Eager:** gzip 393,309 B, +683 B on dev's 392,626; 6,691 B under the 400,000 action line. (Before the merge: 399,881 B on
+  dev's 399,197, 119 B under; ROOM1 made the room.)
+- **Deferred:** raw 573,273 B, +1,914 B on ROOM1's 571,359, all of it `gameplan.js` (list-deck.src.js), the same +1,914 it
+  measured before the merge. The ceiling moved to that measured use in its own commit; 26,727 B remain under the owner's
+  600,000.
+- **First-hand:** core 412,576 B gzip, total 445,646 B (warn band: over the 365,000 target, under the 465,000 action).
+- **Re-checked after merging dev `d2c260845` (v1.377.0, METER2: no neural file) and the re-version to v1.383.0:** eager
+  393,310 B (+1 B, the baked version string), deferred unchanged at 573,273 B; list-deck and lists-menu 9 of 9;
+  `ci:validate` 29 of 29; the census app rows re-seeded again (the four model-bound bundles only, a new sha each).
+
+**The independent reader's findings on PR #516 (`reports/review-pr516.md`, "MERGE AFTER FIXES"; stored data clean), fixed
+the same night on the orchestrator's brief, each verified in the code first:**
+- **H1, the one a player would have met:** "Go through every card" opened on **"Session complete — The lesson goals in this
+  session are complete."** with no card asked, for every real player. The drill had no obligation (`review` null), so a row
+  counted done by lesson credit (`lessonDone`: `prep[key] >= _deckGoal(key)`, at most 3), and every card of a learned list
+  has already earned that. The journey passed only because it never seeded `prep`. **Proof:** the touch test with `prep`
+  seeded as a real player has it, run on the PR's head `d3fbbc54b`, red at its first answer (the page: the end card, no
+  card); the same file on the fix, green. The fix gives the drill its own done rule (`drillAll`): a deck is done when every
+  one of its cards was answered today, read through the mini deck's own one-grade-per-question-per-day latch, now one method
+  (`_gradedToday`), so a card counted done is one the deck would not grade again, and after midnight the count starts again.
+  It opens on its cards even if all were answered today (its end card is for a run the player finishes, `gradedHere`), and
+  its rows count answered-today over the deck's cards. The journey now seeds `prep`; mutant LDJ-6 (the rule back to lesson
+  credit) turns it red.
+- **M1, the orchestrator's ruling:** "Go through every card" in EVERY state of a list session (under the rows, under the end
+  card, as the empty state's press), on own lists and on a received class, so "Drill these" can still ask every card
+  whatever is due. `tests/artifacts/sidebar_capabilities.md` row 54 now says what changed for Drill these: the button and
+  its event are unchanged, the session asks what is due first, and every card is one press away. LDJ-9.
+- **M2:** an own list's practice fires `neural_list_practice_opened` (`{ techniques }`); `neural_share_list_drill` fires only
+  for a received class, with the props it always had. Pinned in list-deck.spec.ts and share-lists.spec.ts. LDJ-10.
+- **L1:** a press before the deck manifest lands works as on dev. `_listKeys` takes every playable item's deck key while
+  there is no deck table; the session opens at once ("Loading cards…"), waits for the manifest (`_whenDecks`, flushed by
+  `onFlashcardsReady`), reads the keys again strictly and deals. The lists drawn without the runtime or the manifest are
+  drawn again when both are in (`_listsCatchUp`). LDJ-7.
+- **L2:** the row's "N due" and the session's due cards are one computation, `ngListDeckDue` over the same helper
+  (`ngListDebt`) and the same decks (`_gameplanDecks(false, keys)`); `_listDue` and its `duePool` read are gone. Before, a
+  shared question filed under a deck that no longer holds it said "1 due" on the row and "Nothing in this list is due"
+  inside. Unit LD-8.
+- **L4:** past midnight a list session takes the new day's obligation (once, on the next beat), so it keeps counting; the
+  answers given are stored either way. LDJ-8.
+- **L7:** oldest-first pinned by a unit a sort by name, by size, by the list's order or a reversal each fails (LD-6, LD-7),
+  and the 1440 journey now seeds Upa Escape older than Armbar, last in the list with the smaller debt. The ruleset on lists
+  has a journey (no-gi: a gi-only technique is never dealt or counted, a list of gi-only techniques has nothing to
+  practise; LDJ-5). The assertion that could never fail was `play-from-row.spec.ts:73` (`[data-list-row] >
+  [data-list-practice]`: the button is always a grandchild), not list-deck.spec.ts:73 as the brief said; it now finds every
+  Practice button, checks it sits under the list's techniques, and requires one. LDJ-11.
+- **Not done, as the orchestrator scoped it:** L3 (a due card asked nowhere), L5 ("next due" can name a retired card), L6
+  (the session waits for every deck to load).
+- **A test fault the area run found in my own new spec:** the pre-manifest journey never set front-and-back mode, so its
+  last answer met a multiple-choice card with no "Got it" and it was red on clean code (and therefore red under four
+  mutants for a reason that was not theirs; each of those was also red on its own named assertion). Fixed in its own
+  commit and re-run three times.
+
+**Proof of the fixes (7 Dec 2026, local, under the build lock, on the tree merged with dev `45d870dc8`):**
+- Units: `tests/list_deck.test.mjs` 9 tests; LD-1 to LD-8 each red on its named test, the module byte-identical after.
+  `npm run test:units` 2186 of 2186.
+- Journey mutants LDJ-5 to LDJ-11, each on a real `dev:neural:app` rebuild, each red on its named assertion; app.src.jsx
+  byte-identical after; the clean control green but for the mode fault above.
+- Area: 19 journey files (the 18 before and dev's gameplan-learning-loop.spec.ts, since `_gameplanDecks` changed), 172 of
+  173, the one red the pre-manifest test's mode fault; then list-deck.spec.ts x3 after the mode fix, 12 of 12.
+- **Bytes:** eager 393,875 B gzip (+1,249 on dev's 392,626; +565 for these fixes), 6,125 B under the 400,000 action line.
+  Deferred raw 573,439 B, +166 on 573,273: +207 of list-deck.src.js and -41 from PR #517 (dev's own deploy log: 571,318);
+  the ceiling moved to it in its own commit. First-hand core 413,132 B gzip (+556), total 446,202 B.
+- Census: app rows re-seeded with `validate:build-shape:app`.
+
+**The reader's re-check at `0f5cbee26` ("MERGE AFTER FIXES": H1, M1, M2 and the lows fixed, stored data clean), and two
+Mediums the fixes made, fixed the same night:**
+- **N1, the late figures redrew Explore under a hand.** `_listsCatchUp` called `renderExplorer()` with none of the guards
+  the other async callers use and no scroll or caret kept. Explore's root path empties the list and does not restore
+  `scrollTop`. It ran on the first drawer opening of every page load (the study runtime is fetched then and lands later:
+  SIDE-R2 B1), so the list jumped to its top, a press in flight could meet a replaced row (the DRAW2 class), and a rename
+  being typed lost its field. Now nothing is redrawn: each row's `[data-list-due]` and the open list's button label are
+  painted where they stand (`_listDueChip`, `_listPracticeLabel`, shared with the first draw). Journey: `gameplan.js` held
+  by a gated route (the pattern of gameplan-learning-loop.spec.ts), a rename typed and its caret moved, then released; the
+  rows are the same elements (marked before), the field keeps focus, text and caret, the scroll is kept, and the rename
+  commits as typed. Mutant LDJ-12 (the old redraw) is red on "the figures land in place".
+- **N2, the row counted retired cards until the deck loaded.** An unloaded deck's questions are its schedule rows, and
+  `ngGameplanDebt` excludes a retired question only for a loaded deck, so the reader's probe said 3 on the row and 1 inside.
+  The list's due rows now take the app's own live test (`live`, the app passes `_rowLive`, DUE1's test, as `duePool`
+  reads it) and drop a row it calls retired before anything counts it, for the row and the session alike; a row not known
+  yet still counts, as in `duePool`. Unit: the reader's probe, 1 before and after the deck loads, 3 when nothing is known;
+  LD-9 (the predicate ignored) is red. NOT pinned by a journey: the app's two call sites passing the test (a journey would
+  have to fake the rating's live set or a retired grade); the spec header says so.
+- **Left as follow-ups, listed in the PR:** L3, L5, L6 (the reader: no reason not to merge), N3 (the every-card drill's end
+  card still says "The lesson goals in this session are complete."), N5 (a manifest that never arrives leaves a list
+  session on "Loading cards…"). N4 (zero deferred headroom) stands: the ceiling moved again, below.
+
+**Proof (8 Dec 2026, under the build lock):** units 10 tests, LD-1 to LD-9 each red, the module byte-identical after; the
+13 other list and share journey files 80 of 80; list-deck.spec.ts x3 15 of 15; LDJ-12 red on its named assertion, the
+clean control 5 of 5, app.src.jsx byte-identical to HEAD after. **Bytes:** eager 394,033 B gzip (+158), 5,967 B under
+400,000; deferred raw 573,530 B (+91, the predicate), the ceiling moved to it in its own commit; first-hand core 413,293 B
+gzip (+161), total 446,363 B. Census app rows re-seeded.
+
 ## v1.370.0 — The reader's index as a band of the map's column, its heading name first; the legend once, bottom right; a click off the drawer closes it, the bare map's first click only that and never in Master the game; the moves' wheel is the page's; the current place's label grows, a phone's where it fits (READER & CHROME; the owner's design lab, UXLAB #9 #25 #35 #81 #87 #88 #90 #91 #92 #94 #95, 4 Dec 2026; his answers U258 to U261, 7 Dec 2026)
 
 **His words (the lab's patch titles).** "TOC fits between search and play", "TOC: more room between items", the index heading's

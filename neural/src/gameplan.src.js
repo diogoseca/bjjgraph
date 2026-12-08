@@ -11,6 +11,8 @@ export { ngMasterRows, ngMasterStart, ngMasterWhen, ngMasterPaint, ngMasterCard,
 export { ngClozeGo, ngClozeStep, ngClozeClose, ngClozeResume, ngClozeFrame, ngClozeWay, ngClozeLeads, ngClozeBack, ngClozeSay, ngClozeLeadsOf } from "./master-cloze.src.js";
 // the light (L2b S1, v1.295.0): what the map shows where; `draw()` calls it through the runtime (`_drawLight`)
 export { ngLightDraw } from "./map-light.src.js";
+// a list studied as a deck (LISTDECK1, v1.383.0): due first, then its new cards; `openListSession` calls these through the runtime
+export { ngListDeck, ngListDeckDue, ngListDeckReview, ngListDeckProgress } from "./list-deck.src.js";
 export const NG_GAMEPLAN_VERSION = 1;
 
 function ngGameplanFreeze(value) {
@@ -316,11 +318,14 @@ function ngGameplanWorth({ day, ruleset, revision, stamp, budget, decks, debt, r
     // finding 1); and "Keep practising" deals the next round, "More new cards" adds whole techniques (finding 5)
     // the view's name since v1.276.0 (owner U169 c), "Master the game": the deferred planner cannot see app.src.jsx's
     // NG_PRACTICE_NAME, so the words are here; tests/practice_queue.test.mjs pins the two equal
+    // v1.382.0 (U267 a, win chance only): the new-card clause ends at "the way you play". Until then it went on ", a loss counting
+    // as 3 wins" (U229 c), the one place a player read the plan's loss weight. Pinned by tests/plan_blend.test.mjs and
+    // e2e/journeys/gameplan-learning-loop.spec.ts
     why: "Master the game asks the cards that are due first, position by position, starting where it is worth most: what comes up most in " +
       "your rolls and what you are closest to forgetting. It asks about six at a position at a time, and a position comes round again " +
       "while its cards are due. " + (guarded ? "The three cards due longest come every day, " + (order.moves ? "moves among them, " : "") + "so none waits forever. " : "") + "New cards come only when nothing " +
       "due in this game is left" + (byValue ? ", the ones that most raise your chance of winning a roll from standing first, the way you " +
-      "play, a loss counting as " + order.value.lam + " wins" : "") + "; a card due in a deck this ruleset leaves out waits in \u201cEverything owed, oldest first\u201d. " +
+      "play" : "") + "; a card due in a deck this ruleset leaves out waits in \u201cEverything owed, oldest first\u201d. " +
       "Correct answers make your moves more likely to work in the game; that is not a measure of real grappling. A question two decks " +
       "share counts once. \u201cKeep practising\u201d deals the next round; \u201cMore new cards\u201d adds whole new techniques: " +
       ranking.assumptions.join(" "),

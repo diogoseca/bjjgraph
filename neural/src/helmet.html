@@ -4,9 +4,8 @@
 <style>
   html,body{margin:0;padding:0;height:100%;background:#1a1a2e;overflow:hidden;}
   *{box-sizing:border-box;}
-  @keyframes ngFadeUp{from{opacity:0;transform:translateY(10px);}to{opacity:1;transform:translateY(0);}}
-  @keyframes ngHintFade{0%{opacity:0;}12%,68%{opacity:.5;}100%{opacity:0;}}
-  @keyframes ngTabPulse{0%,100%{box-shadow:0 6px 26px rgba(0,0,0,.4),0 0 0 0 rgba(120,160,255,.34);}50%{box-shadow:0 6px 26px rgba(0,0,0,.4),0 0 0 7px rgba(120,160,255,0);}}
+  /* ROOM1 (v1.373.0): six keyframes left here that no rule, no bundle and no spec named (ngFadeUp, ngHintFade, ngTabPulse,
+     ngCount, ngNudge, ngPulseChip): 523 B raw, 130 B gzip of the first download. A new animation names its own. */
   /* THE TRAY'S FADE IS EARNED (v1.213.2, owner 2026-10-01: "after scrolling to the rightmost node,
      there should be some padding at the end, and no darkened fading since we reached the end"). It
      was one constant mask on both edges, so the last card stayed darkened at the end, the first at
@@ -54,14 +53,11 @@
   .ng-legendkey[data-gone]{opacity:0!important;visibility:hidden;transition:opacity .6s ease-in,visibility 0s .6s!important;}
   .ng-winbar[data-away]{opacity:0;visibility:hidden;transition:opacity .3s ease,visibility 0s .3s;}
   @keyframes ngSpin{to{transform:rotate(360deg);}}
-  @keyframes ngCount{from{transform:scaleX(1);}to{transform:scaleX(0);}}
   @keyframes ngCardIn{from{opacity:0;transform:translateY(8px);}to{opacity:1;transform:translateY(0);}}
   /* ngCardIn overrides `transform` outright, which silently drops the translateX(-50%) that
      horizontally centres a left:50% overlay: the card enters half its own width to the right and
      snaps into place when the animation ends. Anything centred that way needs this variant. */
   @keyframes ngCardInX{from{opacity:0;transform:translate(-50%,8px);}to{opacity:1;transform:translate(-50%,0);}}
-  @keyframes ngNudge{0%,100%{transform:translateX(0);}50%{transform:translateX(5px);}}
-  @keyframes ngPulseChip{0%,100%{box-shadow:0 0 0 0 rgba(120,170,255,.5);}50%{box-shadow:0 0 0 6px rgba(120,170,255,0);}}
   /* ---------- THE DRAWER (v1.242.0, owner A5 / E1 / T-b) ----------
      rows read as one list: a 19px stroked glyph, the name, a quiet tail; the Explore categories
      hang off a thin guide line; Train's Practice tail is today's goal bar. */
