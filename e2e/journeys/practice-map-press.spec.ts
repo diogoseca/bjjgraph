@@ -347,8 +347,10 @@ test.describe("a session's deck and a deck that is not one, by mouse, 1440x900",
 // keep only while the drawer shows (`!(this.deckShown && this._keepDrawer())`, `attachInput` `end`), and a phone's tap reaches the
 // same line: Master the game opened in free roam and shut by Esc, a tap on a place stages there, as on dev (the CI triage measured
 // staged 0 at 390x844 on c86c6e24a's bundle, where the branch read `_practiceInDrawer` alone, and a staged roll on dev). The mouse
-// case is "Master the game shut by Esc" above. Added at v1.390.0, and run (local config, port 8491, under the lock, 8 Dec 2026):
-// green 3 of 3 (the checker) and 1 of 1 (the control); its mutant, the place branch without `deckShown` (`!this._keepDrawer()`),
+// case is "Master the game shut by Esc" above. Added at v1.390.0, and run (8 Dec 2026): green in the checker's run of three
+// different tests, once each, on scratch copies served on 8485 (the two by mouse, "a session's deck shut by Esc" and "Master the
+// game shut by Esc", and this touch test), and 1 of 1 as the control (local config, port 8491, under the lock); its mutant, the
+// place branch without `deckShown` (`!this._keepDrawer()`),
 // rebuilt into the served bundle and run alone, red at "Master the game shut by Esc, by touch: a tap on a place stages there"
 // (staged 0, not there); the source restored, the build back byte-identical.
 test.describe("Master the game shut by Esc, by touch, 390x844", () => {
@@ -387,6 +389,13 @@ test.describe("Master the game shut by Esc, by touch, 390x844", () => {
  * mouse at "by mouse: a click on ... leaves the drawer open on the run" (drawer false), the two by touch at "by touch: a tap on the
  * strip ..." (drawer false, run false: the strip's close ended the run), the finished run's first press at "while it asks, the
  * run keeps its drawer" (drawer false); the deck over a run green (it claims a close). Green after, 30 of 30 over three repeats.
+ * MUTANTS (8 Dec 2026, each one replacement in app.src.jsx, rebuilt with dev:neural:app, run alone after a green control, the
+ * source restored by git checkout and rebuilt, the build back byte-identical by sha256, 559 of 559): the term removed → red at
+ * every keep claim, 9 of 10 (the deck over a run green); `asking` never cleared (renderSession's `s.asking = false` dropped: the
+ * term kept after the run finished) → red at "a finished list run keeps nothing" (the drawer stayed); `!this._studyOpen` dropped
+ * → red at "the Mastered deck over a list run: a click on the bare map closes the drawer" (it stayed); the router's place branch
+ * reading the keep with the drawer shut (`!this._keepDrawer()`: the term read after Esc ended the run) → red at both "a list run
+ * shut by Esc: a press on a place stages there" (staged 0, not there).
  */
 const RUN_LIST = ["Armbar from Mount", "Upa Escape", "Americana from Mount", "Cross Collar Choke from Mount", "Ezekiel Choke from Mount", "Elbow Escape from Mount"]
 /** A saved list made through the app's own functions, and per name schedule rows for its first cards: { name: [count, dueIn, lastAgo] }. */

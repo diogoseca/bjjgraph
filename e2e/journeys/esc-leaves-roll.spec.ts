@@ -659,6 +659,13 @@ for (const v of VIEWS) test.describe(v.name, () => {
     expect(s2.ringsNull, "the shut drawer's session rings go with the close (as \"a session's rings left on the map by a shut drawer\")").toBe(true)
     const vp = page.viewportSize()!
     expect([s2.minX >= -2, s2.maxX <= vp.width + 2, s2.minY >= 62, s2.maxY <= vp.height + 2], `the whole map framed on the whole screen (${s2.minX}..${s2.maxX}, ${s2.minY}..${s2.maxY})`).toEqual([true, true, true, true])
+    // ...AND AT THE WHOLE SCREEN'S SIZE (R9x, at the foot): the pull-back fits every place at padding 1.3 in the box from 0 to W
+    // under the top row, so a map wider than that box's shape (its width binds the fit, whatever the scale) is W / 1.3 wide. Inside
+    // the screen alone, a map framed beside the shut drawer's last edge passed (830 px of 1108 at 1440). Tolerance: 1% of the fit,
+    // from the clean build's numbers (the foot).
+    const wide = s2.maxX - s2.minX, fit = vp.width / 1.3
+    expect(wide / (s2.maxY - s2.minY), "premise: the map is wider than the screen's shape under the top row, so its width binds the fit").toBeGreaterThan(vp.width / (vp.height - 64))
+    expect(Math.abs(wide - fit), `the whole map as wide as the whole screen's fit, W / 1.3 = ${fit.toFixed(1)} px (it spans ${wide})`).toBeLessThanOrEqual(fit * 0.01)
   })
 
   // F7 and R9: where the drawer KEEPS (Master the game, `_keepDrawer`) a press on the bare map during a roll leaves the roll as
@@ -795,11 +802,16 @@ for (const v of VIEWS) test.describe(v.name, () => {
 //      config, port 8491, under the lock, 8 Dec 2026; the source restored, the build back byte-identical): R5 red at "the shut
 //      drawer's session rings go with the close" (false); K6 (`_closePage` without `_pullBack`) red at "the whole map framed on
 //      the whole screen" (-1424..3356, -772..1846: no pull-back); R9x, R9's dual (the pull-back's box beside the drawer's last
-//      edge, 360, though it is shut), SURVIVES: the map framed 305..1135 x 255..710, inside the screen at the width beside the
-//      drawer, where the fix frames 166..1274 x 179..786. The claim reads only that every place is inside the screen; one that
-//      would kill R9x (proposed, not added): the map as wide as the whole screen's fit, W / 1.3 (1108 at 1440; R9x 830))
-// NON-KILL here: R9x (above). R10 (`clearOptions`' countdown release) is named in announcer-coherence.spec.ts, M2a-c in
-// restart-notice.spec.ts.
+//      edge, 360, though it is shut), SURVIVED: the map framed 305..1135 x 255..710, inside the screen at the width beside the
+//      drawer, where the fix frames 166..1274 x 179..786; the claim read only that every place is inside the screen)
+//  R9x KILLED (v1.390.0, LAB ANSWER 9 a's round, 8 Dec 2026): the claim added after it, "the whole map as wide as the whole
+//      screen's fit, W / 1.3", with its premise that the map is wider than the screen's shape under the top row (1108 / 607 =
+//      1.83 against 1440 / 836 = 1.72, so its width binds the fit at any scale). The clean build, three runs: 166..1274, 1108 px
+//      against 1107.7, 0.3 px off (the two edges rounded); the tolerance, 1% of the fit (11.1 px), is 37 times that, and R9x,
+//      run alone after a green control (local config, port 8491, under the lock; the source restored by git checkout and
+//      rebuilt, the build back byte-identical by sha256), red there: it spans 830, 277.7 px short (25 times the tolerance).
+// NON-KILL here: none (R9x above is killed). R10 (`clearOptions`' countdown release) is named in announcer-coherence.spec.ts,
+// M2a-c in restart-notice.spec.ts.
 // ROUND 3 (the reader's round 2, R2-3):
 //  R11 `aside` set only with no pointer in hand (round 2's line): red at "a right press whose pointerup never came…" (the
 //      left click stayed in the roll: the address "/Positions/Mount/Top" at +0.1 s)
