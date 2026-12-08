@@ -14,7 +14,7 @@ import { journey } from '../dsl'
 //
 // Claims and the control that breaks each, in tests/artifacts/article_sections_mutants.mjs:
 //   order-position-list      a position reads in the owner's order (the old list on every page)
-//   order-reaches-others     every other page keeps today's order, safety included (the new list everywhere)
+//   order-reaches-others     a transition keeps the technique order, safety included (the position's list everywhere)
 //   relations-not-split      the relations are tiles of their own (the aside stays one block in How it works)
 //   definition-in-overview   the definition is its own tile (state-invariants back in How it works)
 //   wikilink-printed         no tile prints a wikilink's brackets (the name not resolved)
@@ -269,10 +269,14 @@ test('a page\'s own disclosures keep their summaries when opened', async ({ page
   expect(d.shown, 'every summary stays').toBe(d.own)
 })
 
-test('every other page keeps today\'s order, and safety stays where it sorts', async ({ page }) => {
+test('a transition keeps the technique order, not a position\'s, and safety stays where it sorts', async ({ page }) => {
   await boot(page, 1440, 900, '/Transitions/Knee-Slice-Pass/Attacker')
   const d = await tiles(page), kinds = [...new Set(d.open.map(t => t.type))]
-  expect(kinds.slice(0, 7), 'a transition reads as it did').toEqual(['overview', 'principles', 'setup', 'options', 'safety', 'mistakes', 'outcomes'])
+  // WAS (title too: "every other page keeps today's order"): ['overview', 'principles', 'setup', 'options', 'safety', 'mistakes',
+  // 'outcomes'], "a transition reads as it did". NOW (MORE2, the
+  // owner's U269 a, 8 Dec 2026): a technique reads its mistakes third and its related principles after its own
+  // (related-principles.spec.ts); what follows them keeps its order, safety included.
+  expect(kinds.slice(0, 8), 'a transition reads in the technique order').toEqual(['overview', 'mistakes', 'principles', 'principle-links', 'setup', 'options', 'safety', 'outcomes'])
   const section = d.open.filter(t => t.type === 'overview')
   expect(section.map(t => t.title), 'its section takes the new name too').toEqual(['How it works'])
   expect(await page.locator('[data-section-type=overview] summary').count(), 'and stays whole: Read more is a position\'s').toBe(0)

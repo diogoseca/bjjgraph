@@ -5111,6 +5111,8 @@ class Component extends DCLogic {
   // Same posture, same reasoning as systems.json above: nothing on the roll path reads a concept,
   // so boot must not pay for one. The index carries only what the LIST and the graph HIGHLIGHT
   // need; each concept's readable body is a dossier chunk fetched when the panel opens.
+  // MORE2: a technique article asks too, and forgets a failed fetch it asked for (reader.src.js, `open`), so a blip there never
+  // empties Explore's lists for the session; Explore's own failure is still kept, and its draw never asks twice.
   _ensureConcepts() {
     this._ensureReferenceCSS();
     if (this._conceptsWait) return this._conceptsWait;
