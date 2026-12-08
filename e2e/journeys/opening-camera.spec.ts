@@ -78,6 +78,16 @@ import { journey } from "../dsl";
  *   reduced motion ignored, the name set flying → STILL
  *   and the relaxed ones re-proved: the board popping at full opacity → FADE (under 0.1), no ride → RIDE (board frames only),
  *   a zoom landing at speed → SOFT (against its peak)
+ * U261 a (owner, 2026-12-07: "22.5 px when it fits the screen, 18 px only for a name that would run off"; PR #513, v1.385.0):
+ *   TRAVEL's size claim was ONE assertion, `start > rest + 4`, whose 4px stood in for "at the heading's size" while a phone's
+ *   label rested at 18px under a 26px heading (8px apart). A phone's label now rests at 22.5px where its name fits (Mount Top's
+ *   does), 3.5px under the heading, so the stand-in went red at 390 on a build whose claim holds (CI run 47898072344 at
+ *   c86c6e24a: :311, :543 and :576 at 390x844, "26 > 26.5"). It is now the claim itself, two assertions: the name sets out AT
+ *   the heading's computed size (`headPx`: the `.ng-evc-name` font size `_arriveStartPose` reads; |start - heading| < 0.5), and
+ *   larger than the label's (start > rest, strict). The old assertion was run against the fix first (the CI triage, on
+ *   c86c6e24a's bundle): false at 390 (start 26, heading 26, rest 22.5; dev 26, 26, 18), true at 1440 (38, 38, 30); the build
+ *   step re-runs it on this tree and records its numbers. The snapped-name mutant (start = rest) reads 22.5 against a 26px
+ *   heading at 390 and 30 against 38 at 1440, so the first of the two holds it at both widths (by arithmetic: to be re-run).
  * WHAT THE HARNESS DOES NOT DO (CLAUDE.md 6.4), and so what a case here must author itself:
  *   - every content chunk is served as `{}`, so no node has a Videos row: the real-content cases inject Mount Top's
  *     content with two clips (a re-review found the film riding twice and fading at o-squared where no spec looked);
@@ -100,8 +110,9 @@ type F = { t: number; el: number; W: number; H: number; cx: number; cy: number; 
   film: number | null; filmO: number | null; filmVis: string | null; secLive: number; askHit: boolean | null;
   // OPEN1, the one name: the token's land and kick, the name as the frame drew it in flight (`_lastArriveName`), the label
   // at rest (`_lastPairLabel`/`_lastRichLabel`, null `travel`), and the VISIBLE COPIES of the state's name this frame
-  t0: number; land: number | null; kick: number | null; wait: number; name: string | null; copies: number;
-  tv: { p: number; alpha: number; name?: Line; role?: Line } | null; label: { ox: number; nameY: number; travel: number | null } | null; domName: number };
+  // `headPx` (U261 a): the centre block's name line's computed font size, the size the travelling name sets out at
+  t0: number; land: number | null; kick: number | null; wait: number; name: string | null; copies: number; headPx: number;
+  tv:{ p: number; alpha: number; name?: Line; role?: Line } | null; label: { ox: number; nameY: number; travel: number | null } | null; domName: number };
 // `article` is measured from the board's own top: in a restart the board sinks while it fades, on purpose
 
 const frame = (page: Page) => page.evaluate(() => {
@@ -149,7 +160,8 @@ const frame = (page: Page) => page.evaluate(() => {
   const copies = (domName > 0.05 ? 1 : 0) + painted;
   const op = a._camOpen;
   return { t: a.now, el: a.now - a.startTime, W, H, cx: a.cam.cx, cy: a.cam.cy, vw: a.cam.vw, t0: a.startTime,
-    land: op?.land ?? null, kick: op?.kick ?? null, wait: op?.waitRate || 0, name, copies, domName, tv: tv ? JSON.parse(JSON.stringify(tv)) : null,
+    land: op?.land ?? null, kick: op?.kick ?? null, wait: op?.waitRate || 0, name, copies, domName,
+    headPx: txt ? parseFloat(getComputedStyle(txt).fontSize) : NaN, tv:tv ? JSON.parse(JSON.stringify(tv)) : null,
     label: pl ? { ox: pl.ox, nameY: pl.nameY, travel: pl.travel ?? null } : null,
     node: mid ? { x: W / 2 + (mid.x - a.cam.cx) * s, y: H / 2 + (mid.y - a.cam.cy) * s } : null,
     pick: a._camOpen?.pick ?? null, secO, open,
@@ -227,7 +239,9 @@ const expectOneName = (S: F[], pick: number) => {
   expect(fl.length, "premise: the name was in flight").toBeGreaterThan(20);
   const n0 = fl[0].tv!.name!;
   expect(Math.abs(n0.x + n0.w / 2 - fl[0].W / 2), `TRAVEL: it sets out centred (its centre at ${(n0.x + n0.w / 2).toFixed(1)} of ${fl[0].W})`).toBeLessThan(2);
-  expect(n0.px, "TRAVEL: ...at the heading's size, larger than the label's").toBeGreaterThan(n0.rest.px + 4);
+  // (U261 a: the two halves of what was `n0.px > n0.rest.px + 4`, the header says why)
+  expect(Math.abs(n0.px - fl[0].headPx), `TRAVEL: ...it starts at the heading's size (${n0.px} against the heading's ${fl[0].headPx})`).toBeLessThan(0.5);
+  expect(n0.px, "TRAVEL: ...larger than the label's (U261 a: a phone's 22.5px where the name fits)").toBeGreaterThan(n0.rest.px);
   const mid = fl.find((f) => f.tv!.p >= 0.4 && f.tv!.p <= 0.7);
   expect(mid, "premise: a frame mid-flight").toBeTruthy();
   const m = mid!.tv!.name!;
