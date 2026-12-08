@@ -17,7 +17,8 @@ const read=p=>readFileSync(new URL('../'+p,import.meta.url),'utf8');
 const M=new Function('module','require',read('neural/src/mdp-identity.src.js')+'\n'+read('neural/src/mdp-model.src.js')+'\nconst core=module.exports;\n'+read('neural/src/mdp-adapter.src.js')+'\nreturn {...core,...module.exports};')({exports:{}},createRequire(new URL('../neural/src/mdp-model.src.js',import.meta.url)));
 const knowledgeSource=readFileSync(process.env.BJJ_MDP_KNOWLEDGE_SOURCE||new URL('../neural/src/knowledge-profile.src.js',import.meta.url),'utf8');
 const K=await import('data:text/javascript;base64,'+Buffer.from(knowledgeSource).toString('base64'));
-const Component=new Function('DCLogic','React',knowledgeSource.replace(/^export /gm,'')+'\n'+read('neural/src/app.src.jsx')+'\nreturn Component;')(class {},{createRef:()=>({current:null})});
+// wire-keys.src.js leads the prelude as in the bundle: ingest decodes the wire's `linkRuns` with it (ROOM1).
+const Component=new Function('DCLogic','React',read('neural/src/wire-keys.src.js').replace(/^export /gm,'')+'\n'+knowledgeSource.replace(/^export /gm,'')+'\n'+read('neural/src/app.src.jsx')+'\nreturn Component;')(class {},{createRef:()=>({current:null})});
 const sourceRoot=fileURLToPath(new URL('..',import.meta.url));
 const wireDirectory=process.env.BJJ_MDP_WIRE_DIR||resolve(sourceRoot,'source/quartz/static/neural');
 let directory=process.env.BJJ_MDP_METADATA_DIR;

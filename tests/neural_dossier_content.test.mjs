@@ -6,6 +6,7 @@ import { readFileSync, readdirSync, statSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { spawnSync } from "node:child_process";
+import { ngWireAliases } from "../neural/src/wire-keys.src.js";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const PAYLOAD = join(ROOT, "source/quartz/static/neural");
@@ -25,7 +26,9 @@ const familyOf = ({ path }) => families.get(dirname(path));
 const chunks = files(join(PAYLOAD, "content"));
 const dossiers = Object.assign({}, ...chunks.map(read));
 const wire = read(join(PAYLOAD, "graph-data.json"));
-const aliases = read(join(PAYLOAD, "aliases.json"));
+// aliases.json is format 2 since ROOM1 (each family's aka once); the app's own decoder rebuilds the per-site record.
+const aliases = ngWireAliases(read(join(PAYLOAD, "aliases.json")));
+if (!aliases) throw new Error("aliases.json does not decode (format 2, ngWireAliases)");
 const ownAliases = (data) => data.aliases || [];
 const confuse = (data) => (data?.disambiguations || []).map(({ name, reason }) => ({ n: name, why: reason }));
 

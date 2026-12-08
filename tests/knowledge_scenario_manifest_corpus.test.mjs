@@ -10,7 +10,7 @@ import { fileURLToPath } from "node:url";
 import { ngKnowledgeFingerprint } from "../neural/src/knowledge-profile.src.js";
 import { ngKnowledgeScenarioManifestHash } from "../neural/src/knowledge-scenarios.src.js";
 import { ngKnowledgeScenarioManifestProduce } from "../neural/src/knowledge-scenario-manifest.src.js";
-import { ngWireDecks, ngWireDeckIndex } from "../neural/src/wire-keys.src.js";
+import { ngWireDecks, ngWireDeckIndex, ngWireLinks } from "../neural/src/wire-keys.src.js";
 import { knowledgeSource } from "./_knowledge_profile_harness.mjs";
 
 const root = process.env.KNOWLEDGE_MANIFEST_SOURCE_ROOT || fileURLToPath(new URL("../", import.meta.url));
@@ -74,6 +74,8 @@ test("every real role deck maps once to the actual app's source identity and cal
   const app = new Function("return ({\n" + methods.join(",\n") + "\n});")();
   app.currentPos = -1;
   const paired = structuredClone(graph);
+  // ingest expands the wire's `linkRuns` (ROOM1) before it calls the pair split; this extracted method gets the same.
+  paired.links = ngWireLinks(paired); delete paired.linkRuns;
   assert.equal(app._deriveDualPairs(paired), true);
   assert.ok(graph.nodes.length > 1000 && keys.length > 2000, "positive real-corpus floor");
   assert.equal(paired.nodes.length, keys.length);

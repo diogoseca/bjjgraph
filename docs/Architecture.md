@@ -300,14 +300,14 @@ into `source/public/static/neural/`; the loader uses `/static/neural/` as the da
 | Payload, relative to the data base | Purpose | Loaded |
 | --- | --- | --- |
 | `app/neural.js`, `app/neural.css` | Browser runtime and styles | Boot |
-| `graph-data.json` | Compact nodes, links, rates, outcomes, availability and value tables | Boot |
+| `graph-data.json` | Compact nodes, links (as `linkRuns`, decoded by `ngWireLinks` / `scripts/_wire_links.py`), rates, outcomes, availability and value tables | Boot |
 | `flashcards/_index.json` | Deck inventory (keyed by share ordinal), card counts and shared-question credit index | Boot |
 | `curriculum.json` | Lessons, checkpoints, content tracks and modeled score weights | Boot |
 | `flashcards/<hash>.json` | Cards for a requested deck | On demand |
 | `content/<hash>.json` | Technique/position dossier or reference-page body | On demand |
 | `submission-details/<hash>.json` | Submission responses and explanations | On submission entry |
 | `systems.json`, `concepts.json` | Reference indexes, graph memberships, and compact System previews | On first use |
-| `aliases.json` | Exact site ID to own and family alias metadata | Explore/search intent |
+| `aliases.json` | Exact site ID to own and family alias metadata (each family's aliases written once; `ngWireAliases`) | Explore/search intent |
 
 Chunk addressing uses `fnv1a32` in [_neural_content.py](../scripts/_neural_content.py), matching
 the app's `qhash` over UTF-16 code units. Files contain key-to-value maps, so hash collisions can

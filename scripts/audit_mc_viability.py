@@ -38,6 +38,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
+from _wire_links import link_pairs  # noqa: E402
 GRAPH_DATA = ROOT / "source/quartz/static/neural/graph-data.json"
 # The corpus is the per-deck CHUNK set — flashcards.json (the 16.4MB boot monolith) was deleted
 # in v1.80.4. _neural_decks.load_decks assembles the same {key: {cat, role, cards}} map, so this
@@ -164,7 +165,7 @@ def build_neighbors(gd: dict, decks: dict) -> dict:
     """deckKey -> neighbor deck keys via graph adjacency (mirrors nodeForKey + adj walk)."""
     id2idx = {n["id"]: i for i, n in enumerate(gd["nodes"])}
     adj = defaultdict(set)
-    for l in gd["links"]:
+    for l in link_pairs(gd):   # `linkRuns` since ROOM1, decoded to the pairs (scripts/_wire_links.py)
         # wire v2 (v1.107.0): links are [sourceIdx, targetIdx] pairs; the legacy object
         # spelling still parses so an old fixture keeps working.
         if isinstance(l, list):

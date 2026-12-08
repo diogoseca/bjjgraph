@@ -41,6 +41,7 @@ REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 sys.path.insert(0, os.path.join(REPO, "scripts"))
 
 from solve_edge_values import Model, Opts, load_graph, flip  # noqa: E402
+from _wire_links import link_pairs  # noqa: E402
 
 PAYLOAD = os.path.join(REPO, "source", "quartz", "static", "neural", "graph-data.json")
 
@@ -51,7 +52,7 @@ def shipped_pools():
         data = json.load(fh)
     nodes = data["nodes"]
     adj = [[] for _ in nodes]
-    for l in data["links"]:
+    for l in link_pairs(data):   # `linkRuns` since ROOM1 (scripts/_wire_links.py)
         a, b = (l[0], l[1]) if isinstance(l, list) else (None, None)
         if a is None or b is None or a == b:
             continue

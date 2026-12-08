@@ -18,7 +18,8 @@ import { readFileSync } from "node:fs";
 
 const read = (p) => readFileSync(new URL("../" + p, import.meta.url), "utf8");
 const knowledge = read("neural/src/knowledge-profile.src.js");
-const { Component, NG_STUDY_UNCOUNTED } = new Function("DCLogic", "React", knowledge.replace(/^export /gm, "") + "\n" + read("neural/src/app.src.jsx") +
+// wire-keys.src.js leads the prelude as in the bundle: ingest decodes the wire's `linkRuns` with it (ROOM1).
+const { Component, NG_STUDY_UNCOUNTED } = new Function("DCLogic", "React", read("neural/src/wire-keys.src.js").replace(/^export /gm, "") + "\n" + knowledge.replace(/^export /gm, "") + "\n" + read("neural/src/app.src.jsx") +
   "\nreturn { Component, NG_STUDY_UNCOUNTED };")(class {}, { createRef: () => ({ current: null }) });
 const defs = new Function(read("neural/src/challenge-definitions.src.js").replace(/^export /gm, "") +
   "\nreturn { NG_ALL_CHALLENGES, NG_BADGE_DEFINITIONS, NG_MAT_COINS };")();

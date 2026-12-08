@@ -150,11 +150,13 @@ class LearningEmission(unittest.TestCase):
                 row = next(c for c in index["concepts"] if c["name"] == data["name"])
                 self.assertEqual(row["title"], data["display_title"])
                 self.assertEqual(row["id"], "Learning/Stable-Learning-Name")
-                self.assertEqual(row["key"], "Stable Learning Name|Learning")
-                self.assertEqual(row["url"], "/Learning/Stable-Learning-Name")
-                for field in ("contexts", "assessment", "references", "relatedReadings", "overview"):
+                # ROOM1 (v1.373.0): the index row ships neither url nor key; the readers rebuild both by rule
+                # ("/" + id, name + "|" + cat), and the body is filed under exactly that key.
+                for field in ("contexts", "assessment", "references", "relatedReadings", "overview", "url", "key"):
                     self.assertNotIn(field, row)
-                body = bodies[row["key"]]
+                self.assertEqual(f"{row['name']}|{row['cat']}", "Stable Learning Name|Learning")
+                body = bodies[f"{row['name']}|{row['cat']}"]
+                self.assertEqual(body["url"], "/" + row["id"])
                 self.assertEqual(body["relatedReadings"], [
                     {"id": "Principles/Frames", "cat": "Principle", "title": "Frames", "url": "/Principles/Frames"},
                     {"id": "Systems/Target-Guide", "cat": "System", "title": "A focused guide", "url": "/Systems/Target-Guide"},
@@ -164,7 +166,7 @@ class LearningEmission(unittest.TestCase):
                 data["related_content"][1]["name"] = "Systems/Target-Guide"
                 (content / "Learning/Stable Learning Name.json").write_text(json.dumps(data))
                 _, bodies = neural.build_concepts([])
-                self.assertEqual(bodies[row["key"]]["relatedReadings"][1]["id"], "Systems/Target-Guide")
+                self.assertEqual(bodies[f"{row['name']}|{row['cat']}"]["relatedReadings"][1]["id"], "Systems/Target-Guide")
                 data["related_content"][1]["name"] = "Missing guide"
                 (content / "Learning/Stable Learning Name.json").write_text(json.dumps(data))
                 with self.assertRaisesRegex(ValueError, "unresolved related reading: Missing guide"):
@@ -237,10 +239,15 @@ class LearningPublishedWire(unittest.TestCase):
                 row = rows[path.stem]
                 self.assertEqual(row.get("title", row["name"]), source.get("display_title", source["name"]))
                 self.assertEqual(row["summary"], source["summary"])
-                self.assertEqual(row["key"], source["name"] + "|Learning")
-                self.assertEqual(row["url"], "/Learning/" + quartz_slug(path.stem))
-                chunk = json.loads((folder / "content" / (fnv1a32(row["key"]) + ".json")).read_text())
-                body = chunk[row["key"]]
+                # ROOM1 (v1.373.0): the row ships no key or url; the readers rebuild both by rule (ngWireConcepts).
+                self.assertNotIn("key", row)
+                self.assertNotIn("url", row)
+                key = row["name"] + "|" + row["cat"]
+                self.assertEqual(key, source["name"] + "|Learning")
+                self.assertEqual("/" + row["id"], "/Learning/" + quartz_slug(path.stem))
+                chunk = json.loads((folder / "content" / (fnv1a32(key) + ".json")).read_text())
+                body = chunk[key]
+                self.assertEqual(body["url"], "/" + row["id"])
                 self.assertEqual(body["overview"], source["overview"])
                 self.assertEqual(body["points"], source["key_takeaways"])
                 self.assertEqual(body["contexts"], [{"c": x["scenario"], "how": x["application"], "outcome": x["outcome"]} for x in source["bjj_applications"]])

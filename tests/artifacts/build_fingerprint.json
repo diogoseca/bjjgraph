@@ -3,11 +3,11 @@
   "app_provenance": {
    "command": "npm run regenerate:neural",
    "esbuild": "0.27.0",
-   "git_head": "580690e3507311cd572575b6532cb251ba06a3bb",
+   "git_head": "a3af82809b96766b23dde58d76bd73146ead225d",
    "inputs": {
-    "tree": "d133edb276ad711a024608a8b106b3a69e2da349"
+    "tree": "98dc786c071cd85b1f3b5a089615873ee58fbb7e"
    },
-   "package_version": "1.371.0",
+   "package_version": "1.388.0",
    "rows_from": "neural/dist",
    "schema": "app-assets-rebuild-v2"
   },
@@ -58,33 +58,29 @@
  },
  "_note": "Committed census for scripts/check_build_fingerprint.py. Re-seed with --update (and a guarded capture's receipt) whenever the emit legitimately changes (content edits move article_links and the @type histogram), or with --update-app-assets when only static/neural/app/** moved, and say in the commit message what moved and why. This is the cheap shape gate; per-page byte/field comparison is scripts/emit_diff.py against an external golden snapshot.",
  "app_assets": {
-  "count": 15,
+  "count": 14,
   "files": {
-   "static/neural/app/belt-art.js": {
-    "bytes": 4340,
-    "sha256": "be266a24b17b3ab9e153016a15510128c352539e6da67bd4a0c9bf948ce7246d"
-   },
    "static/neural/app/choice-values.js": {
     "bytes": 18802,
     "sha256": "8352bf3a40a1d42443b5fbfaa7e3f7a41bbbd33c8dcecdc2d168c1406146e98d"
    },
    "static/neural/app/game-model.worker.js": {
     "bytes": 2869,
-    "sha256": "9410122fecc7ca598284389bbb8c0ee0d97f47b7383fb3f593aa05f09763eee1"
+    "sha256": "827fa96dd349f4d0d98a697c48a0fbf1cc27265ebf042d3789b1bc49adc4cc17"
    },
    "static/neural/app/game-study.js": {
     "bytes": 78867,
-    "sha256": "7d9eddf95be17eafbab72a959d37a871200993b10a20055641c9358cbace19f2",
+    "sha256": "cfaaba2a0c7483496da258d8a01e6732a5d7762bcf5b130e810eeb98c08c9a40",
     "version_token": "normalised"
    },
    "static/neural/app/game-study.worker.js": {
     "bytes": 112379,
-    "sha256": "58a075dfdefd4e2a0d9c368c3bdbfa897e72eeb6955af0187bee1a7e36d15dac",
+    "sha256": "1672993692101ff45a2f4748a71b8862fcf78d09c947f222e06db4fc27b3fd3e",
     "version_token": "normalised"
    },
    "static/neural/app/game-values.js": {
     "bytes": 28182,
-    "sha256": "2c4da7a6e97a5461b1cbd2e700452c0def6b635993ce769deb2f3a46cccfd02f",
+    "sha256": "ac92037ad84258101fa2748f11ae1256177efbea6d8383a60876bbf029e561dc",
     "version_token": "normalised"
    },
    "static/neural/app/game-worker-core-8fb4c67157d70782121019ffbc7f87e314d074d425c0f16df7c9ac919deb3f75.js": {
@@ -92,25 +88,25 @@
     "sha256": "8fb4c67157d70782121019ffbc7f87e314d074d425c0f16df7c9ac919deb3f75"
    },
    "static/neural/app/gameplan.js": {
-    "bytes": 73287,
-    "sha256": "5fc47fc2872b4866d48cedcdc315df34b9d992ff5674ca4985839f2a655c950f"
+    "bytes": 75499,
+    "sha256": "6e8bb7496ba7b66d324e84eab11053bfba9db30a28a57e208702b41712e81d0e"
    },
    "static/neural/app/mastery-gold.js": {
     "bytes": 892,
-    "sha256": "7d1be1cccab20fcb9940a73e6e70a447850675182c7ba9f8c71d7b779857a03f"
+    "sha256": "ec8f567a6f736239dab612a393d9026a4a3770821fb42b572bf9523cadb58951"
    },
    "static/neural/app/neural.css": {
-    "bytes": 68574,
-    "sha256": "a473cca4c1c8a0bf4bd617f862c260a3126c4cb83aeee9733927201cc59a1d43"
+    "bytes": 61842,
+    "sha256": "56814ba1771eaea399188b1b1976caa1ee27109f6f15fb8dea0e3d2b9e91a455"
    },
    "static/neural/app/neural.js": {
-    "bytes": 827981,
-    "sha256": "375111e49329b3ef3cd86498fe9fe0a5b708b97c788b5802c18286412f8b9ad2",
+    "bytes": 821695,
+    "sha256": "c30d698f16074b7e7a87721788b58b0e612825619745cae5549eddb7e624f912",
     "version_token": "normalised"
    },
    "static/neural/app/reader.js": {
-    "bytes": 50237,
-    "sha256": "5e007deec99c892c9b86cd3ad76d2e82274f5ce4b778057ce8dfea33b2b26a40"
+    "bytes": 50104,
+    "sha256": "16e8f37c5e6a7ee8399aacd9975fee1ea6b6b8fab81e4de0dbc44d238b734cd1"
    },
    "static/neural/app/reading.css": {
     "bytes": 11787,

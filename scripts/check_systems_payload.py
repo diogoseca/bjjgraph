@@ -435,8 +435,11 @@ def main() -> None:
                for s in payload.get("systems") or []]
     if CONCEPTS.exists():
         try:
+            # A concept row ships no `key` since ROOM1 (v1.373.0): it is name + "|" + cat, the rule the app's
+            # ngWireConcepts rebuilds it by (neural/src/wire-keys.src.js). An older row that carries one keeps it.
             for c in json.loads(CONCEPTS.read_text()).get("concepts") or []:
-                entries.append((c.get("id", "<no id>"), c.get("key") or "",
+                ckey = c.get("key") or (f"{c['name']}|{c['cat']}" if c.get("name") and c.get("cat") else "")
+                entries.append((c.get("id", "<no id>"), ckey,
                                 c.get("cat") if c.get("cat") in BODY_BLOCKS else "Principle"))
         except json.JSONDecodeError as exc:
             errors.append(f"concepts.json does not parse — {exc}")

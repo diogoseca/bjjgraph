@@ -116,12 +116,18 @@ for (const f of ["render.js", "fixtures.js"]) {
   await copyFile(resolve(root, "workers/digest", f), resolve(output, "email", f));
 }
 
+// The lab's engine is the app's sound.src.js plus its words, sound-notes.src.js (ROOM1, v1.373.0): the app's bundle carries
+// only what the engine plays, so the labels, groups, durations and descriptions this lab shows ride here alone. The checks
+// below run on the joined source, so a cue without words still fails this build.
 const soundSourcePath = resolve(root, "neural/src/sound.src.js");
-const soundSource = await readFile(soundSourcePath, "utf8");
+const soundSource =
+  (await readFile(soundSourcePath, "utf8")) +
+  "\n" +
+  (await readFile(resolve(root, "neural/src/sound-notes.src.js"), "utf8"));
 const soundSandbox = {};
 soundSandbox.globalThis = soundSandbox;
 runInNewContext(soundSource, soundSandbox, {
-  filename: "neural/src/sound.src.js",
+  filename: "neural/src/sound.src.js + sound-notes.src.js",
 });
 const soundCatalog = soundSandbox.NG_SOUND_CATALOG;
 if (!Array.isArray(soundCatalog) || soundCatalog.length < 40) {
@@ -160,6 +166,15 @@ for (const cue of soundCatalog) {
   }
   soundBeats.add(cue.beat);
 }
+// The lab files its cues under at least seven groups. sound.spec.ts asserted this on the app's catalog until ROOM1
+// (v1.373.0) moved each cue's words, its group included, out of the app and into sound-notes.src.js, so the claim is
+// checked here, where the groups now live.
+const soundGroups = new Set(soundCatalog.map((cue) => cue.group));
+if (soundGroups.size < 7) {
+  throw new Error(
+    `[forward] Neural sound catalog files its cues under ${soundGroups.size} group(s); the lab expects at least 7`,
+  );
+}
 for (const requiredBeat of [
   "commit",
   "defend_start",
@@ -189,7 +204,7 @@ for (const shot of [
     throw new Error(`[forward] experiments page is missing its evidence image: ${src}`);
   }
 }
-await copyFile(soundSourcePath, resolve(output, "sounds/sound-engine.js"));
+await writeFile(resolve(output, "sounds/sound-engine.js"), soundSource);
 await writeFile(
   resolve(output, "sounds/sound-catalog.json"),
   `${JSON.stringify({ cues: soundCatalog }, null, 2)}\n`,

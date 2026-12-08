@@ -44,7 +44,8 @@ generated+committed static asset):
     aliases, graph membership, neutral verified products and compact opening-preview metadata.
     Rich guide evidence and non-graph references live only in deferred System dossiers. Referral activation
     is an emitted-artifact postbuild step, never source content.
-  - aliases.json : deferred exact site-id -> {aka:[], family?:{name,aka:[]}} index.
+  - aliases.json : deferred exact site-id alias index, format 2 {sites, families} (ROOM1); decoded by
+                   ngWireAliases to site-id -> {aka:[], family?:{name,aka:[]}}.
     Own aliases and inherited family aliases retain provenance; no graph wire changes.
 
 Deterministic (stable ordering) so re-runs diff cleanly; safe to wire into `regenerate`.
@@ -3098,9 +3099,20 @@ def build_concepts(node_ids: list[str]) -> tuple[dict, dict]:
                 md_missing.append(f"{folder}/{md.stem}")
 
     concepts.sort(key=lambda c: (c["cat"] != "Principle", c["name"].lower()))
+    # THE INDEX SHIPS NEITHER `url` NOR `key` (ROOM1, v1.373.0): each is a fixed rule over fields the row
+    # already carries, `url` = "/" + id and `key` = name + "|" + cat, and the readers rebuild both with ONE
+    # function, ngWireConcepts (neural/src/wire-keys.src.js; the app at its fetch, the specs and the unit suite
+    # at their disk reads; check_systems_payload.py spells the key rule in Python). 6,348 B of the deferred
+    # download. A row the rule would not rebuild exactly is a build error, never a silent drop.
+    for c in concepts:
+        url, key = c.pop("url"), c.pop("key")
+        if url != f"/{c['id']}" or key != f"{c['name']}|{c['cat']}":
+            raise SystemExit(
+                f"[neural] concept {c['id']!r}: url {url!r} / key {key!r} do not follow the rule the readers "
+                f"rebuild them by (\"/\" + id, name + \"|\" + cat), so they cannot be left out of concepts.json")
     # Generated from content/Principles/*.json and content/Learning/*.json. nodes
     # name graph ids, nodeMask encodes permanent share ordinals as a hex bitset,
-    # and allNodes covers every graph site. key addresses the content/ dossier.
+    # and allNodes covers every graph site. The dossier key (name|cat) and the url are rebuilt by the readers.
     # mdOnlyPages names authored .md without a sibling .json or structured body.
     return (
         {
@@ -3184,6 +3196,48 @@ def build_alias_index(nodes: list[dict]) -> dict:
     return dict(sorted(index.items()))
 
 
+def decode_alias_index(wire: dict) -> dict:
+    """The Python twin of ngWireAliases (neural/src/wire-keys.src.js): format 2 back to site -> record."""
+    out = {site: {"aka": aka} for site, aka in wire["sites"].items()}
+    for fam in wire["families"]:
+        for site, aka in fam["sites"].items():
+            if site in out:
+                raise SystemExit(f"[neural] aliases.json names {site!r} twice")
+            out[site] = {"aka": aka, "family": {"name": fam["name"], "aka": list(fam["aka"])}}
+    return out
+
+
+def encode_alias_index(index: dict) -> dict:
+    """aliases.json format 2 (ROOM1, v1.373.0): each submission family's aka list once, its member sites under it.
+
+    Format 1 repeated `{name, aka}` on every member: 155 sites of 16 families, 12,754 B of a 25,060 B deferred file.
+    The app decodes with ngWireAliases (neural/src/wire-keys.src.js) to exactly the per-site record format 1
+    shipped. Two members of one family naming different aka lists would make the shared list a lie, so that is a
+    build error; and the file is written only if it decodes back to the index, every site and every field.
+    """
+    sites, families = {}, {}
+    for site, rec in index.items():
+        fam = rec.get("family")
+        if not fam:
+            sites[site] = rec["aka"]
+            continue
+        slot = families.setdefault(fam["name"], {"name": fam["name"], "aka": fam["aka"], "sites": {}})
+        if slot["aka"] != fam["aka"]:
+            raise SystemExit(f"[neural] alias family {fam['name']!r}: {site} names aka {fam['aka']!r}, another "
+                             f"member {slot['aka']!r}; format 2 holds one list per family")
+        slot["sites"][site] = rec["aka"]
+    wire = {"sites": sites, "families": list(families.values())}
+    if decode_alias_index(wire) != index:
+        raise SystemExit("[neural] aliases.json format 2 does not decode to the alias index; refusing to emit")
+    members = sum(len(f["sites"]) for f in families.values())
+    print(f"  aliases.json format 2: {len(sites)} plain sites + {members} members of {len(families)} families, "
+          f"round trip exact")
+    if not sites or not members:
+        raise SystemExit("[neural] aliases.json format 2: zero plain sites or zero family members; the encoder "
+                         "matched nothing, which reads exactly like a pass")
+    return wire
+
+
 def main() -> None:
     if not LAYOUT.exists() or not GRAPH.exists():
         print(f"ERROR: need {LAYOUT} and {GRAPH} (run regenerate:graph first)", file=sys.stderr)
@@ -3205,10 +3259,15 @@ def main() -> None:
     gd = build_graph_data(layout, graph, ordinals)
     from submission_choices import write_details
     write_details(ROOT, OUT_DIR)
-    (OUT_DIR / "graph-data.json").write_text(json.dumps(gd, ensure_ascii=False, separators=(",", ":")))
+    # The base web ships as `linkRuns` (ROOM1, v1.373.0; scripts/_wire_links.py): `gd` keeps its `links` pairs in
+    # memory for everything below, and only the written file carries the runs.
+    from _wire_links import with_link_runs
+    gd_wire = with_link_runs(gd)
+    print(f"  graph-data.json linkRuns: {len(gd['links'])} links in {len(gd_wire['linkRuns'])} runs, round trip exact")
+    (OUT_DIR / "graph-data.json").write_text(json.dumps(gd_wire, ensure_ascii=False, separators=(",", ":")))
     aliases = build_alias_index(gd["nodes"])
     (OUT_DIR / "aliases.json").write_text(
-        json.dumps(aliases, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+        json.dumps(encode_alias_index(aliases), ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 
     # Retired payloads: delete them if an older tree still has them. These are the two files the
     # whole first-run defect was made of (16.4MB + 21.2MB), the output dir is gitignored, and a

@@ -2,6 +2,7 @@ import { expect, test, type Page } from "@playwright/test";
 import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { journey } from "../dsl";
+import { ngWireConcepts } from "../../neural/src/wire-keys.src.js";
 
 /**
  * CONCEPTS — Principles and Learning, inside the app.
@@ -104,6 +105,8 @@ const payload = () => {
     for (const rel of PAYLOAD_PATHS) {
       try {
         PAYLOAD = JSON.parse(readFileSync(resolve(__dirname, rel), "utf8"));
+        // url + key ride no wire since ROOM1 (v1.373.0): rebuilt here by the app's own rule, as the app does.
+        ngWireConcepts(PAYLOAD!.concepts);
         break;
       } catch {
         /* next candidate */

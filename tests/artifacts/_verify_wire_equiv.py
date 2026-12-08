@@ -24,6 +24,7 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
 sys.path.insert(0, os.path.join(ROOT, "scripts"))
+from _wire_links import link_pairs  # noqa: E402
 
 
 def load_mod(name, path):
@@ -125,7 +126,7 @@ for l in OLD["links"]:
     if aa is None or bb is None or aa == bb:
         continue
     old_pairs.append([aa, bb])
-new_pairs = [l for l in NEW["links"] if isinstance(l, list) and l[0] != l[1]]
+new_pairs = [l for l in link_pairs(NEW) if isinstance(l, list) and l[0] != l[1]]   # linkRuns since ROOM1
 check(old_pairs == new_pairs, f"link pairs differ: {len(old_pairs)} vs {len(new_pairs)}")
 
 # ── 7: position half of _edgeW ────────────────────────────────────────────────────────────
