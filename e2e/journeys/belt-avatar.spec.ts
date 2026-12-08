@@ -339,9 +339,11 @@ test("a black belt's label is 11 px and its digits sit centred in it (Q8 a)", as
     ctx.font = `${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`
     const m = ctx.measureText(tag.textContent || "")
     return { text: tag.textContent, left: tag.offsetLeft, top: tag.offsetTop, height: cs.height, line: cs.lineHeight, size: cs.fontSize,
-      off: Math.abs((base - (m.actualBoundingBoxAscent - m.actualBoundingBoxDescent) / 2) - (r.top + r.height / 2)) }
+      d: (base - (m.actualBoundingBoxAscent - m.actualBoundingBoxDescent) / 2) - (r.top + r.height / 2) }
   })
   expect([fit.text, fit.left, fit.top, fit.size, fit.line], "where the lab had it: 24, 38, 8.5 px on an 11 px line").toEqual([number, 24, 38, "8.5px", "11px"])
+  // within half a pixel, read to 0.01 px: the baseline sits on the pixel grid, so in an odd-height box the best is a half pixel
+  const off = Math.round(Math.abs(fit.d) * 100) / 100
+  expect(off, `the digits' centre within 0.5 px of the label's (${Math.abs(fit.d).toFixed(3)} px ${fit.d < 0 ? "high" : "low"})`).toBeLessThanOrEqual(0.5)
   expect(fit.height, "the label is 11 px").toBe("11px")
-  expect(fit.off, `the digits' centre within 0.5 px of the label's (off by ${fit.off.toFixed(3)} px)`).toBeLessThan(0.5)
 })

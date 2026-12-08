@@ -27,8 +27,9 @@ import { beforeNeuralAuthNavigate, signInNeuralAuthSDK, waitNeuralAuthOwner } fr
  *   M3 done   `_sessionDoneCard` no longer asks for the line           → "done …" red
  *   M4 ✕      a ✕ hides the line for 1 day instead of 7               → "✕ …" red (day 6 shows it; it was the badge line's test)
  *   M5 foot   `_footLineSeen` asks only whether the foot is on screen (v1.392.0's reader, finding 3)
- *                                                                     → "foot … opened straight into Master the game" red (the
- *                                                                       badge line's test until UXLAB #81, the belt's over the badge now)
+ *                                                                     → was "foot …" red on the badge's line; EQUIVALENT on the
+ *                                                                       belt's (Master the game's belt row takes it), 8 Dec
+ *   M5b foot  `_placeBeltLine` reads no belt row                      → "foot … opened straight into Master the game" red
  * NOT PINNED: the line's look (the screens in the PR are the evidence); `pagehide`'s write of the mark (the drawer's close
  * writes the same mark, and that is what is asserted).
  * NOT SERVED HERE: the cloud (the auth fixture's account starts empty); dossiers (the harness's `{}`: no film strip).
@@ -283,8 +284,11 @@ for (const v of VIEWS) test(`✕ (${v.name}): a line's ✕ hides it for a week; 
 // THE FOOT STAYS ON MASTER THE GAME'S PAGE (v1.392.0), ITS LINE DOES NOT (challenge-ui.css): a drawer opened straight onto that
 // page, by the map's play, must not spend a line there that nobody sees (the independent reader of v1.392.0, finding 3: the
 // badge's line was placed hidden, its day marked and `neural_save_line_shown` sent, and the list showed none that day). The
-// badge's line went with UXLAB #81 (v1.392.0 here); the belt's stands in the foot too, over the badge, on his first day, and
-// asks the same (`_footLineSeen`), so the claim is restated on it: Master the game opens on its card, its belt row behind ≡
+// badge's line went with UXLAB #81 (v1.392.0 here); restated on the belt's (8 Dec). Master the game draws its own belt row on
+// top of its card (PUX1), so there the belt's line stands under that row, seen, and the foot is not where it goes; the day it
+// marks is a day it was seen. The first restatement read "no belt row on screen (the card is up)": false at 1440 and at
+// 390x631, measured, so it was put this way. M5 (`_footLineSeen` without its practice half) is EQUIVALENT on this flow (the
+// row takes the line); M5b, the belt's line reading no belt row, is RED at "the belt's line, on Master the game's page".
 for (const v of VIEWS) test(`foot (${v.name}): a drawer opened straight into Master the game spends no line it cannot show`, async ({ page }) => {
   await page.setViewportSize({ width: v.w, height: v.h })
   const fx = await record(true)
@@ -297,17 +301,17 @@ for (const v of VIEWS) test(`foot (${v.name}): a drawer opened straight into Mas
   await expect(page.locator("[data-practice-page]"), "the drawer opens on Master the game's page").toHaveCount(1)
   await expect(page.locator(".ng-acctwrap"), "premise: the foot is on screen there (v1.392.0)").toBeVisible()
   await expect(page.locator(".ngAcctChip .ng-you-av"), "premise: his number is in").toHaveAttribute("data-belt-state", "ok", { timeout: 30_000 })
-  expect(await page.evaluate(() => [...document.querySelectorAll("[data-belt-row]")].some((r) => r.getClientRects().length)), "premise: no belt row on screen (the card is up)").toBe(false)
-  await page.waitForTimeout(600)
-  expect(await lines(page), "no line placed where it is hidden").toEqual([])
-  expect(shown, "none counted as shown").toEqual([])
+  await expect(page.locator('[data-practice-page] [data-save-line="belt"]'), "the belt's line, on Master the game's page").toBeVisible()
+  const at = await page.evaluate(() => { const l = document.querySelector('[data-save-line="belt"]')!; return { underRow: !!l.previousElementSibling?.matches("[data-belt-row]"), inFoot: !!l.closest(".ng-acctwrap") } })
+  expect(at, "under Master the game's own belt row, not in the foot, where the page hides a line").toEqual({ underRow: true, inFoot: false })
+  expect((await lines(page)).map((l) => [l.kind, l.shown]), "one line, on screen").toEqual([["belt", true]])
+  expect(shown, "counted once, a line seen").toEqual(["belt"])
   await closeDrawer(page, v.touch)
-  expect(await marks(page), "no day spent").toBeNull()
-  // the same day, the drawer's list: the line he is owed is there, over the badge
+  expect(await marks(page), "the day is marked for a line seen").not.toBeNull()
+  // the same day, the drawer's list: none again (once a day)
   await openDrawer(page, v.touch)
-  await expect(page.locator('[data-save-line="belt"]')).toBeVisible()
-  expect((await lines(page)).map((l) => [l.kind, l.shown]), "the belt's line, on screen").toEqual([["belt", true]])
-  expect(shown, "counted once, when it showed").toEqual(["belt"])
+  await page.waitForTimeout(600)
+  expect(await lines(page), "once a day: none on the list after").toEqual([])
 })
 
 test("never for a signed-in player, and gone for good once he signed in on this browser", async ({ page }) => {
