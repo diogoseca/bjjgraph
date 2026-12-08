@@ -397,14 +397,19 @@ test.describe("Master the game shut by Esc, by touch, 390x844", () => {
  * 2026): both loading tests red at their keep claim (by mouse drawer false, loading false, the run kept hidden; by touch drawer,
  * run and list gone); the finished run's old claim, "a finished list run keeps nothing: beside its end card a click on the bare
  * map closes the drawer", run as it stood on the new build: red (expected false, received true), restated (the ruling's "exactly").
- * Green after, the file whole 72 of 72 over three repeats.
- * FIRST ROUND'S MUTANTS, of a1ea67911's term (8 Dec 2026, each one replacement in app.src.jsx, rebuilt with dev:neural:app, run alone after a green control, the
- * source restored by git checkout and rebuilt, the build back byte-identical by sha256, 559 of 559): the term removed → red at
- * every keep claim, 9 of 10 (the deck over a run green); `asking` never cleared (renderSession's `s.asking = false` dropped: the
- * term kept after the run finished) → red at "a finished list run keeps nothing" (the drawer stayed); `!this._studyOpen` dropped
- * → red at "the Mastered deck over a list run: a click on the bare map closes the drawer" (it stayed); the router's place branch
- * reading the keep with the drawer shut (`!this._keepDrawer()`: the term read after Esc ended the run) → red at both "a list run
- * shut by Esc: a press on a place stages there" (staged 0, not there).
+ * Green after: the file whole 72 of 72 over three repeats; these 13, 65 of 65 over five (local config, port 8491).
+ * MUTANTS (second round, 8 Dec 2026; each a replacement in app.src.jsx built with dev:neural:app and run alone after a green
+ * control, the served neural.js fetched from the run's own server while it ran and matching the mutant's build, the source
+ * restored by git checkout and rebuilt, the build back byte-identical by sha256, 565 of 565): MA, the term removed → 11 of these
+ * 13 red, each at its keep claim (drawer false; by touch the run and its list gone too; the finished run at "while it asks"), the
+ * graded session deck and the deck over a run green (its first run: ten, the eleventh red in its setup, `paneSettled`); MN, the
+ * narrowing back (`asking` set and read: dc69d4bae's term, its neural.js byte-identical to dc69d4bae's) → red at both loading
+ * tests' keep claims (drawer false, loading false; by touch the run gone too) and at "a finished list run keeps its drawer:
+ * beside its end card ..." (drawer false, end false), the other ten green; MC, `!this._studyOpen` dropped → red at "the Mastered
+ * deck over a list run: a click on the bare map closes the drawer" (expected false, received true); MD, the router's place branch
+ * reading the keep with the drawer shut (`!this._keepDrawer()`) → red at both "a list run shut by Esc: a press on a place stages
+ * there" (staged 0, not there). The first round's four, on a1ea67911's term, were red the same way (the term removed, `asking`
+ * never cleared, no `_studyOpen`, the place branch without `deckShown`).
  */
 const RUN_LIST = ["Armbar from Mount", "Upa Escape", "Americana from Mount", "Cross Collar Choke from Mount", "Ezekiel Choke from Mount", "Elbow Escape from Mount"]
 /** A saved list made through the app's own functions, and per name schedule rows for its first cards: { name: [count, dueIn, lastAgo] }. */
@@ -469,6 +474,16 @@ async function answerCard(page: Page, j: ReturnType<typeof journey>, touch: bool
   await hit(page, j, open + " [data-mini-got]", "Got it", touch)
   await j.advance(300)
 }
+/** The drawer's Explore pane as it stays: drawn again when the Systems land (`_onSystems`) and when the Principles do (`_onConcepts`),
+ *  both in before a press is aimed at a list's row. The setup waited for the Systems alone, and once (the first mutant run of LAB
+ *  ANSWER 9 a's second round, 8 Dec 2026) the Principles' redraw replaced the list's ⋮ while the press was being aimed ("Element is
+ *  not attached to the DOM"); a probe of the served build (18 openings) saw the lists drawn four times after the drawer icon (its
+ *  opening, a held job, the Systems', the Principles'), the last as late as 304 ms. A player's press is not lost there
+ *  (`_afterPress` holds a redraw for a press in flight). The Principles are set and drawn in one task (`_onConcepts`). */
+async function paneSettled(page: Page) {
+  await page.evaluate(() => { const a = (window as W).__neural; a._ensureSystems(); a._ensureConcepts() })
+  await expect.poll(() => page.evaluate(() => { const a = (window as W).__neural; return !!a.systems && (!!(a.concepts && a.concepts.length) || !!a._conceptsMissing) }), { timeout: 20_000 }).toBe(true)
+}
 /** Boot, land a page (the reader's pair comes with it), the list made, the drawer opened on it. */
 async function listReady(page: Page, j: ReturnType<typeof journey>, touch: boolean, initialState?: object) {
   await j.boot("/", initialState ? { initialState } : {})
@@ -479,8 +494,7 @@ async function listReady(page: Page, j: ReturnType<typeof journey>, touch: boole
   const L = await seedList(page, "Mount, the whole class", RUN_LIST, { "Armbar from Mount": [3, -3, 9], "Upa Escape": [1, -1, 6] })
   expect(L.missing, "premise: the six techniques are on the wire").toEqual([])
   await hit(page, j, ".ng-logo", "the drawer icon", touch)
-  await page.evaluate(() => (window as W).__neural._ensureSystems())
-  await expect.poll(() => page.evaluate(() => !!(window as W).__neural.systems), { timeout: 20_000 }).toBe(true)
+  await paneSettled(page)
   return L
 }
 /** The run started by `ctrl` from the list's ⋮ menu, one answer in; `__run` is the run the drawer must keep. */
@@ -672,8 +686,7 @@ test.describe("a list run that has finished, and a deck over a run, by mouse, 14
       return { id, keys: [k] }
     })
     await j.clickByMouse(".ng-logo", "the drawer icon")
-    await page.evaluate(() => (window as W).__neural._ensureSystems())
-    await expect.poll(() => page.evaluate(() => !!(window as W).__neural.systems), { timeout: 20_000 }).toBe(true)
+    await paneSettled(page)
     await hit(page, j, `[data-list-menu="${L.id}"]`, "the list's ⋮", false)
     await hit(page, j, `[data-list-menu-open="${L.id}"] [data-list-menu-item="practice"]`, "Practice this list", false)
     await expect.poll(() => page.evaluate(() => (window as W).__neural._session?.review?.phase), { timeout: 20_000 }).toBe("due")
