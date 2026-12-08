@@ -499,6 +499,18 @@ test.describe("the map sleeps when it is still (SLEEP1)", () => {
    *  `_edgeW`), where the canvas owns the point and the picker names it, the longest way first (120 px or more) */
   async function mountMove(page: Page) {
     await boot(page, { path: "/Positions/Mount" })
+    // the cards' figures land late (a worker's answer, "Works —" -> a figure), and each landing is a DOM change that wakes the
+    // map: measured on dev v1.393.0 on this box, up to a second after the boot's first sleep (the same landing reds claim 1
+    // here on dev's own app). So the premise is a QUIET map: asleep, and not one frame drawn for 2 s, before the mouse comes
+    let quiet = false
+    for (let i = 0; i < 15 && !quiet; i++) {
+      await asleep(page)
+      const d0 = (await stats(page)).drawn
+      await page.waitForTimeout(2_000)
+      const s = await stats(page)
+      quiet = s.asleep && s.drawn === d0
+    }
+    expect(quiet, "premise: the page settled (asleep, no frame drawn for 2 s)").toBe(true)
     const t = await page.evaluate(() => {
       const a = (window as any).__neural, c = a.canvas.getBoundingClientRect(), sc = a.W / a.cam.vw, f = a.focusIdx, keep = a._hover, out: any[] = []
       if (!(f >= 0 && a.paused)) return { premise: [f, !!a.paused] }
