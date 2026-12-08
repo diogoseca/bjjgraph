@@ -36,7 +36,7 @@ const BACKSTOP = ',this._readerAway&&this._putReaderAway(o>0||this._landIdx==nul
 // killed, then RETIRED with its subject (BGCLOSE-R2, F9: the keep-away it removed is gone from the app). On the BGCLOSE-R2 build
 // (19 Nov 2026, 13:3x) nothing-lifts and open-keeps-away, whose lift was re-derived, killed at their claims. Not run on v1.294.0:
 // put-away-forgets, return-renders-again, page-roams, legend-no-put-away.
-// v1.390.0 (UXLAB #9/#35 took the key away past its 3 s): key-reads-boxes-only and legend-no-put-away had lost their claims (the
+// v1.395.0 (UXLAB #9/#35 took the key away past its 3 s): key-reads-boxes-only and legend-no-put-away had lost their claims (the
 // key's "shows" and a renamed test); retargeted, and both killed at their claims on the merged build (8 Dec 2026, port 8491).
 // [name, spec, grep, mutate(bundle), claim]
 const controls = [
@@ -50,7 +50,7 @@ const controls = [
   ['index-stays', spec, 'each way in.*\\(1440, by touch\\)', s => once(s, ',this._readerTocEl&&(this._readerTocEl.style.display=e?"none":"")', '', 'index-stays'),
     'free roam: the index is not on screen (one press, the card up)'],
   // Claim 2: the key reads the screen, and the hidden article keeps its box, so `_mapAlone` must read visibility.
-  // v1.390.0 (UXLAB #9/#35, PR #513's M3): past its 3 s the key is gone whatever `_mapAlone` says, so the claim that sees this is
+  // v1.395.0 (UXLAB #9/#35, PR #513's M3): past its 3 s the key is gone whatever `_mapAlone` says, so the claim that sees this is
   // the win bar's (WINBAR1 puts it away under a column on screen); retargeted to it, and the minifier's e -> t, on the merged build.
   ['key-reads-boxes-only', spec, 'each way in.*\\(390, by mouse\\)', s => once(s, 'i.bottom>0&&i.top<t&&getComputedStyle(s).visibility!=="hidden"', 'i.bottom>0&&i.top<t', 'key-reads-boxes-only'),
     'free roam is the map alone, and the win bar shows (one press, the card up)'],
@@ -75,7 +75,7 @@ const controls = [
   // ...and a late render builds a new index, which only the backstop's repaint keeps away.
   ['repaint-lost', spec, 'arrives after free roam began', s => once(s, BACKSTOP, ',o}', 'repaint-lost'),
     'free roam: the article is not on screen (a late article)'],
-  // legend-search's free-roam half: free roam is the map alone because the article is away (v1.390.0: the test renamed, its
+  // legend-search's free-roam half: free roam is the map alone because the article is away (v1.395.0: the test renamed, its
   // premise reworded with the key gone for the visit; retargeted to both).
   ['legend-no-put-away', 'legend-search.spec.ts', 'the legend shows at the bottom right.*1440, by mouse', s => once(s, SET, UNSET, 'legend-no-put-away'),
     'premise: free roam, the map alone again'],

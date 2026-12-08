@@ -78,7 +78,7 @@ import { journey } from "../dsl";
  *   reduced motion ignored, the name set flying → STILL
  *   and the relaxed ones re-proved: the board popping at full opacity → FADE (under 0.1), no ride → RIDE (board frames only),
  *   a zoom landing at speed → SOFT (against its peak)
- * U261 a (owner, 2026-12-07: "22.5 px when it fits the screen, 18 px only for a name that would run off"; PR #513, v1.390.0):
+ * U261 a (owner, 2026-12-07: "22.5 px when it fits the screen, 18 px only for a name that would run off"; PR #513, v1.395.0):
  *   TRAVEL's size claim was ONE assertion, `start > rest + 4`, whose 4px stood in for "at the heading's size" while a phone's
  *   label rested at 18px under a 26px heading (8px apart). A phone's label now rests at 22.5px where its name fits (Mount Top's
  *   does), 3.5px under the heading, so the stand-in went red at 390 on a build whose claim holds (CI run 47898072344 at

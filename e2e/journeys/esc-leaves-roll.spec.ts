@@ -797,14 +797,14 @@ for (const v of VIEWS) test.describe(v.name, () => {
 //  R9  the pull-back's box from 0: red at "with the drawer open on a session…", since PR #513's M2 "with Master the game
 //      open…" (the map spans 346..1454 px, the drawer's edge
 //      at 360)
-//  (v1.390.0: "with the drawer open on a session…" gained the second press, whose shut drawer's rings are R5's claim and whose
+//  (v1.395.0: "with the drawer open on a session…" gained the second press, whose shut drawer's rings are R5's claim and whose
 //      whole-screen framing is the pull-back's with no drawer. Run there at 1440x900, each alone after a green control (local
 //      config, port 8491, under the lock, 8 Dec 2026; the source restored, the build back byte-identical): R5 red at "the shut
 //      drawer's session rings go with the close" (false); K6 (`_closePage` without `_pullBack`) red at "the whole map framed on
 //      the whole screen" (-1424..3356, -772..1846: no pull-back); R9x, R9's dual (the pull-back's box beside the drawer's last
 //      edge, 360, though it is shut), SURVIVED: the map framed 305..1135 x 255..710, inside the screen at the width beside the
 //      drawer, where the fix frames 166..1274 x 179..786; the claim read only that every place is inside the screen)
-//  R9x KILLED (v1.390.0, LAB ANSWER 9 a's round, 8 Dec 2026): the claim added after it, "the whole map as wide as the whole
+//  R9x KILLED (v1.395.0, LAB ANSWER 9 a's round, 8 Dec 2026): the claim added after it, "the whole map as wide as the whole
 //      screen's fit, W / 1.3", with its premise that the map is wider than the screen's shape under the top row (1108 / 607 =
 //      1.83 against 1440 / 836 = 1.72, so its width binds the fit at any scale). The clean build, three runs: 166..1274, 1108 px
 //      against 1107.7, 0.3 px off (the two edges rounded); the tolerance, 1% of the fit (11.1 px), is 37 times that, and R9x,

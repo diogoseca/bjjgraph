@@ -25025,7 +25025,7 @@ Entanglement, a Position: 38 sites lose their only row); no family sentence as t
 **Mutants, each red:** M1-M20 (related-principles.spec.ts); order-position-list, order-reaches-others, columns-end-apart,
 training-one-tile-columns, hold-closed-line. **Bytes:** eager 0; deferred 580,836 (+7,265), its ceiling in its own commit.
 
-## v1.390.0 — The reader's index as a band of the map's column, its heading name first; the legend once, bottom right; a click off the drawer closes it, the bare map's first click only that and never in Master the game; the moves' wheel is the page's; the current place's label grows, a phone's where it fits (READER & CHROME; the owner's design lab, UXLAB #9 #25 #35 #81 #87 #88 #90 #91 #92 #94 #95, 4 Dec 2026; his answers U258 to U261, 7 Dec 2026)
+## v1.395.0 — The reader's index as a band of the map's column, its heading name first; the legend once, bottom right; a click off the drawer closes it, the bare map's first click only that and never in Master the game; the moves' wheel is the page's; the current place's label grows, a phone's where it fits (READER & CHROME; the owner's design lab, UXLAB #9 #25 #35 #81 #87 #88 #90 #91 #92 #94 #95, 4 Dec 2026; his answers U258 to U261, 7 Dec 2026)
 
 **His words (the lab's patch titles).** "TOC fits between search and play", "TOC: more room between items", the index heading's
 name first with the seat as a quieter word and the origin under it, "Scrolling over the moves scrolls the page down, not the moves
@@ -25051,7 +25051,7 @@ own word (`seatWord(kind, primary)`, title-cased: Finishing/Escaping on a submis
 10.5px/1.3 #8f98b5, 3px above. Aliases, family and duplicate qualifiers are not shown there. The meter's wall clones the heading's
 nodes; its h2 styles the two classes at 14px and 12px (rendered and checked on a walled page).
 
-**The moves' wheel (#90; app.src.jsx, the `.ng-optionrow` wheel listener; since v1.390.0 the reader's, below).** Where a box above the row scrolls vertically (the
+**The moves' wheel (#90; app.src.jsx, the `.ng-optionrow` wheel listener; since v1.395.0 the reader's, below).** Where a box above the row scrolls vertically (the
 reader) a vertical wheel is left to the page (no preventDefault, no glide) and only an across wheel glides the row; where nothing
 above scrolls, deltaY still glides it (v1.123.0). `_trayGlideBy` stays the one writer of the row's scrollLeft. On dev the hand
 always lands inside the reader, so option-overflow.spec.ts and choice-row-ends.spec.ts now reach the far end with an across wheel.
@@ -25130,7 +25130,7 @@ coordinator's 1.357.0 site build (no full build here, by the brief). The three n
 8 of 8. `npm run ci:validate -- --keep-going`: 27 of 29 steps (the actionlint pair: no binary here); its units 2,161 of 2,161
 (an earlier `npm run test:units` 2,160: verify_clips' deadline test, red under load, green alone).
 
-**This round (v1.390.0, 7 Dec 2026): the owner's answers U258 to U261, and the trim to the lab's payload share.** Merged with
+**This round (v1.395.0, 7 Dec 2026): the owner's answers U258 to U261, and the trim to the lab's payload share.** Merged with
 origin/dev v1.363.0 (a merge, no rebase); renumbered from v1.358.0, whose number dev's EXPO1 took; merged again with origin/dev v1.369.0
 (c3c358d44) and renumbered from v1.366.0.
 - **U258 a (Master the game keeps its drawer).** During Master the game a press on the bare map leaves the drawer and its
@@ -25192,7 +25192,7 @@ origin/dev v1.363.0 (a merge, no rebase); renumbered from v1.358.0, whose number
   went with PR #513's M3: the legend now stands above the cue, and legend-cue-unread pins it). The
   unit: the fit's orb term without the partner ("a name 1px past its room").
 
-**The reader's two findings (v1.390.0, 7 Dec 2026; U258-R1 and U261-R1).** An independent reader found two answers built short;
+**The reader's two findings (v1.395.0, 7 Dec 2026; U258-R1 and U261-R1).** An independent reader found two answers built short;
 both fixed, each with the test that would have caught it.
 - **U258-R1 (a press on a place during Master the game).** The first cut built U258 a for the bare map only: on a computer one
   click on a PLACE beside Master the game's drawer went on to that place (`stageRollAt`), whose roll ended the session
@@ -25241,7 +25241,7 @@ both fixed, each with the test that would have caught it.
   346 passed, 1 skipped, 0 failed; `npm run test:units` 2,167 of 2,167; `@curated` 63 of 64, the one red the copied site build's
   stale 1.357.0 stamp in /postscript.js (bundle-version.spec.ts, as before: `npm run build` is not run here).
 
-**The independent reader's findings on PR #513 (v1.390.0, 7-8 Dec 2026).** The PR's independent reader read its code (no browser)
+**The independent reader's findings on PR #513 (v1.395.0, 7-8 Dec 2026).** The PR's independent reader read its code (no browser)
 and found one high (H1), four medium (M1-M4), three low (L1-L3) and a wrong constant's name; the orchestrator ruled on each. One
 bullet per finding, each fixed (none refuted): what was wrong, measured on the build before its fix (H1, M1, M2: c86c6e24a; M3,
 M4, L1-L3: b71d58ad2), compared with dev v1.369.0 (c3c358d44, served read-only, probed by mouse), and the journey red there and

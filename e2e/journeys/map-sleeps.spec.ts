@@ -73,7 +73,7 @@ import { expect, test, type Page } from "@playwright/test"
  *  9. context    a canvas whose context comes back is drawn             MC   red: no frame is drawn
  * 10. THE HOVER LOOK ENDS 0.7 S AFTER THE POINTER LEAVES THE WINDOW, on a map asleep when it left (`pointerout` wakes it).
  *       MP   `pointerout` not an input waker                            red: the look outlives 3 s
- * READER & CHROME (v1.390.0, PR #513): the branch's movers, audited against THE INVENTORY (its `legend` line). Measured 8 Dec,
+ * READER & CHROME (v1.395.0, PR #513): the branch's movers, audited against THE INVENTORY (its `legend` line). Measured 8 Dec,
  * each mutant built alone from source and run against its own claim, the bundle rebuilt clean after (cmp, 42 files):
  * 11. THE LEGEND'S KEY GOES AT ITS 3 S, ON A MAP ASLEEP WHEN THEY END (UXLAB #9/#35, M3). On the first map it is on screen from
  *     the boot's first frames and gone at its 3 s (`_legendAt`), the Win/Lose bar staying. No boot measured sleeps inside the 3 s
@@ -524,7 +524,7 @@ test.describe("the map sleeps when it is still (SLEEP1)", () => {
     await fixedPoint(page)
   })
 
-  // ── the movers of READER & CHROME (v1.390.0, PR #513), in production mode (header, 11 and 12) ──────────────────────────
+  // ── the movers of READER & CHROME (v1.395.0, PR #513), in production mode (header, 11 and 12) ──────────────────────────
   /** the legend's key and the Win/Lose bar as the screen has them (`updateUiShift`, their one writer), and the map's clock */
   const legend = (page: Page) => page.evaluate(() => {
     const a = (window as any).__neural, k = a.legendRef.current as HTMLElement, bar = a.legendMarkRef.current?.closest(".ng-winbar") as HTMLElement | null

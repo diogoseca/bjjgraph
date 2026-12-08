@@ -347,7 +347,7 @@ test.describe("a session's deck and a deck that is not one, by mouse, 1440x900",
 // keep only while the drawer shows (`!(this.deckShown && this._keepDrawer())`, `attachInput` `end`), and a phone's tap reaches the
 // same line: Master the game opened in free roam and shut by Esc, a tap on a place stages there, as on dev (the CI triage measured
 // staged 0 at 390x844 on c86c6e24a's bundle, where the branch read `_practiceInDrawer` alone, and a staged roll on dev). The mouse
-// case is "Master the game shut by Esc" above. Added at v1.390.0, and run (8 Dec 2026): green in the checker's run of three
+// case is "Master the game shut by Esc" above. Added at v1.395.0, and run (8 Dec 2026): green in the checker's run of three
 // different tests, once each, on scratch copies served on 8485 (the two by mouse, "a session's deck shut by Esc" and "Master the
 // game shut by Esc", and this touch test), and 1 of 1 as the control (local config, port 8491, under the lock); its mutant, the
 // place branch without `deckShown` (`!this._keepDrawer()`),

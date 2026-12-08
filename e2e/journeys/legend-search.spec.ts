@@ -34,7 +34,7 @@ import { resolve } from "node:path"
  *  - the search icon is a 44px target 6px right of the drawer button, at its top, covering neither the index nor the stage;
  *    every sampled point of it at 390x631 hits it; a press opens the drawer with its search box focused; it is hidden while the
  *    drawer is open; "/" takes the same seam.
- * Dev's 768-by-touch half of "the key is hidden once a node is revealed", run on v1.390.0's merged build (8 Dec 2026): green by
+ * Dev's 768-by-touch half of "the key is hidden once a node is revealed", run on v1.395.0's merged build (8 Dec 2026): green by
  * dev's steps (read 5.4 s past the key's first frame, so its 3 s hide it too) and on a node's page on arrival inside them (0.03 s:
  * the card and the film on screen, the key away by `data-away`, not `data-gone`). Only its 1440 mouse form is kept here.
  * HARNESS: frames move only with `j.advance` (test mode arms no rAF loop), so each read pumps one first, and the key's 3 s are
@@ -404,7 +404,7 @@ for (const [width, height, touch] of [[1440, 900, false], [390, 844, true]] as [
 //     search-phone-seat-lost (neural.css) .................................. 6px right of the drawer button
 //   reading.css, alone on the served build (PR #513's L3): the index's `touch-action:pan-y` -> none ... a finger's drag scrolls the
 //   index to its end.
-//   Re-run on v1.390.0's merged build (8 Dec 2026): bar-never-away and winbar-away-on-map-alone, retargeted (the minifier's f -> p),
+//   Re-run on v1.395.0's merged build (8 Dec 2026): bar-never-away and winbar-away-on-map-alone, retargeted (the minifier's f -> p),
 //   killed at their claims.
 //   tests/artifacts/article_sections_mutants.mjs (on the reader)
 //     index-press-goes-nowhere (an index row's scroll to its section dropped, 1440x560) .. the last row's press goes to its section

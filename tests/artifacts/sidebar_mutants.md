@@ -50,7 +50,7 @@ App (`e2e/journeys/sidebar.spec.ts` unless named, the one named test ran per mut
 | D3 Explore's categories in the old order (Systems first) | KILLED | "…in that order" |
 | D4 a third row under Train (a Gaps row) | KILLED | "…in that order" |
 | D5 the word-spacing rule removed (the face's 0.143em gap) | KILLED | "…in that order" (the differential; it SURVIVED the first, absolute version of the assertion, because the harness never loads the Google face) |
-| D6 the drawer pushes the legend | KILLED | "the drawer draws over the map and the legend, and the legend never moves" (renamed in v1.390.0, UXLAB #35: "the drawer draws over the map, and the legend never moves", its claim "the legend did not move" kept; not re-run there) |
+| D6 the drawer pushes the legend | KILLED | "the drawer draws over the map and the legend, and the legend never moves" (renamed in v1.395.0, UXLAB #35: "the drawer draws over the map, and the legend never moves", its claim "the legend did not move" kept; not re-run there) |
 | D7 the badge's today line ignores today's answers | KILLED | "the badge shows today's cards and rolls before it is opened, and a real grade moves it" |
 | D8 Practice's pill counts techniques, not cards | KILLED | "Practice, Path and Last rolls open their views, and the brand leads back" |
 | D9 the brand never says where you are (no "‹ Path") | KILLED | "Practice, Path and Last rolls open their views, and the brand leads back" |

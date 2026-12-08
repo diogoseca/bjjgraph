@@ -319,7 +319,7 @@ const controls = [
     [['if(e.length){let m=document.createElement("button");m.type="button",m.setAttribute("data-film-close","1")', 'if(1){let m=document.createElement("button");m.type="button",m.setAttribute("data-film-close","1")']],
     'nothing to dismiss: no ✕'],
   // v1.254.0 (owner, 2026-11-10): the legend's key shows on the map alone (`_mapAlone`, read from the screen every frame). PR #513's L2
-  // re-ran every legend row on the fixed build (v1.390.0 had pointed them at titles and claims that no longer existed) and retargeted it.
+  // re-ran every legend row on the fixed build (v1.395.0 had pointed them at titles and claims that no longer existed) and retargeted it.
   ['key-shows-over-article', 'legend-search.spec.ts', 'a Principle',
     [['this._landEl,this._landFilmEl,(e=this._reader)==null?void 0:e.articleEl]', 'this._landEl,this._landFilmEl,(e=this._reader)==null?void 0:null]']],
     'an article on screen is a node revealed: the key stays away on a page'],
@@ -331,7 +331,7 @@ const controls = [
   // the visit past its 3 s, so free roam no longer brings it back, and inside its 3 s no journey leaves the map alone and returns.
   ['key-away-css-lost', 'legend-search.spec.ts', 'on a node.s page the key is away', [], 'a node revealed: the key is away',
     [['.ng-legendkey[data-away]{opacity:0!important;visibility:hidden;transition:opacity .3s ease,visibility 0s .3s!important}', '']]],
-  // UXLAB #9/#35 (v1.390.0) and PR #513's M3: the KEY goes after its 3 s, for the visit (`data-gone`); the win bar keeps WINBAR1's and
+  // UXLAB #9/#35 (v1.395.0) and PR #513's M3: the KEY goes after its 3 s, for the visit (`data-gone`); the win bar keeps WINBAR1's and
   // OFF1's rules; the legend stands at the bottom right, 12px left of a share cue in that corner.
   ['key-gone-never-set', 'legend-search.spec.ts', 'the legend shows at the bottom right.*1440, by mouse',
     [['n.toggleAttribute("data-gone",l)', 'n.toggleAttribute("data-gone",!1)']], 'past 3 s the key is hidden'],
@@ -400,7 +400,7 @@ const controls = [
     [['catch(f){this._signinAbandoned(),a(f&&f.message||"Google sign-in failed.', 'catch(f){a(f&&f.message||"Google sign-in failed.']], 'a failed attempt leaves no intent (Google)'],
   // WINBAR1 (owner, 2026-11-11: "the win-lose bar shouldn't show for such screens"): where the bar falls under the reader's grid it is
   // (PR #513's L2 retargeted these five on the fixed build: the minifier had renamed their locals. The merges with dev 5da7a4322 and
-  // e76171105 renamed the reader's local again, f -> p; retargeted on v1.390.0's merged build, 8 Dec 2026, with bar-never-away.)
+  // e76171105 renamed the reader's local again, f -> p; retargeted on v1.395.0's merged build, 8 Dec 2026, with bar-never-away.)
   // away, the reserve no longer counts it, and the one painter keeps writing it while away. One control per claim of winbar-fold.spec.ts.
   ['winbar-under-shown', 'winbar-fold.spec.ts', '574x760',
     [['||!o&&!!((p=this._reader)!=null&&p.barUnder))', ')']], 'the win bar is not visible'],

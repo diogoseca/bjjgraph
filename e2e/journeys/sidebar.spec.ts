@@ -168,7 +168,7 @@ test("the drawer lists Search, Explore, Practice, your lists and Last rolls, in 
 
 // CLAIM CHANGED (UXLAB #35, owner 2026-12-04): the legend stands at the bottom right now, out of the drawer's side (its key shows
 // only its first 3 s, legend-search.spec.ts); "the drawer is on top of the legend" has nothing left to cover. What stays: the
-// legend never moves for the drawer. Dev's assertion run on v1.390.0's merged build (8 Dec 2026, after a landing on Mount Top):
+// legend never moves for the drawer. Dev's assertion run on v1.395.0's merged build (8 Dec 2026, after a landing on Mount Top):
 // red at "the drawer is on top of the legend", the legend's point (8px into its box at 1237, 765 of 1440x900) the map's canvas.
 test("the drawer draws over the map, and the legend never moves", async ({ page }) => {
   const j = journey(page)
