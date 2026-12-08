@@ -8,10 +8,10 @@ import { journey } from "../dsl"
  * The index stood at the reader's own top and ran to the article's end, its rows 44px apart (v1.228.0's 44px minimum) with a
  * scrollbar down its side. Now (the lab's #88 took the rows to 28px, its #91 back up to 34px):
  *  - its top is 12px under the lowest control at the top of its column (the drawer button and search), measured, not assumed;
- *  - its rows are 34px apart, each row's box its whole pitch, and 8px of air under its heading; each row's PRESS ZONE is 44px
- *    (U260 a, owner 2026-12-07: "the rows LOOK 34 px apart, and each keeps a tap zone of at least 44 px"): its link's hit area
- *    runs 5px past its box above and below, so neighbours share 10px at their seam, where the lower row (painted later) takes
- *    the press, and the first and last rows answer 5px past the list's ends (the second test);
+ *  - its rows are 34px apart, each row's box its whole pitch, and 8px of air under its heading; each row's PRESS ZONE is its own
+ *    box, the boundary midway between two rows' words, and the first and last rows answer 5px past the list's ends (U260 a,
+ *    owner 2026-12-07; PR #513's M4: zones that do not overlap cannot be 44px at a 34px pitch, and the first cut's overlapping
+ *    44px areas opened the row below for a press just under a row's words; the second test);
  *  - it shows no scrollbar; it fades at an edge only while there is more to scroll that way (`data-toc-fade`: t, b, tb, or none);
  *  - its foot is the reader's bottom reserve, or 12px over a map control in that corner (`[data-map-foot]`, the seam the
  *    bottom-left controls join; none on dev today, so the reserve is the foot here).
@@ -97,45 +97,66 @@ test("the index sits 12px under the search, its rows 34px apart, no scrollbar, a
 })
 
 /**
- * U260 a (owner, 2026-12-07): THE ROWS LOOK 34PX APART AND EACH KEEPS A 44PX TAP ZONE. By the page's own hit-testing
- * (`elementFromPoint`), near each row's edges: alone (its neighbours taking no press) every row answers from 4.5px above its box
- * to 4.5px below it and not at 6px, a 44px zone; with every row live, 4px above a row is that row (the seam's lower row), 4px
- * under the last is the last (the index's 5px foot keeps its zone inside it), and every point down the list answers a row
- * (no dead seam). MUTANTS (each red here by name after a clean control): the link's `::before` dropped ("alone, row 0 answers
- * 44px"); its inset -3px ("alone, ..."); the index's 5px foot dropped (first test: "every row fits", the zone overflowing it).
+ * U260 a (owner, 2026-12-07) AS A PLAYER GETS IT, every row live (PR #513's M4; the orchestrator's ruling: "the 34 px pitch
+ * stands ... measure the zone a player really gets with the neighbours enabled ... if a press 3 to 7 px under a row's words opens
+ * the row below, centre each row's exclusive zone on its words"). The first cut gave each link a hit area 5px past its box above
+ * and below (`::before`, `inset:-5px 0`); the lower row, painted later, won every seam, so each middle row answered 34px shifted
+ * 5px UP: measured on that build at 1440x900, every row live, y in 1px steps (Side Control bottom, Mount top, Closed Guard bottom,
+ * 13 or 14 rows each), a middle row answered [box top - 5, box top + 29), its words standing at [box top + 9, box top + 24], so a
+ * press from 4px under its words to its box's foot opened the row below (by real presses, 3px under: the row; 6px: the next). 44px zones
+ * that do not overlap cannot exist at a 34px pitch. Now a middle row answers its own box, the boundary midway between two rows'
+ * words, and only the ends reach past the list: the first row 5px above it, the last 5px below it (reading.css).
+ * By the page's own hit-testing (`elementFromPoint`) down the index in 0.5px steps at the words' x, and by real mouse presses:
+ *  - no point down the list is dead, from 5px above the first row to 5px below the last;
+ *  - a press anywhere on a row's own words opens that row;
+ *  - each middle row answers exactly its own 34px box (its exclusive height), the boundary midway between the words; the first
+ *    row answers 39px (5px above its box), the last 39px (5px below its box);
+ *  - a real press 3px and 6px under a middle row's words opens that row, not the next.
+ * MUTANT (red here by name after a clean control): the first cut's `inset:-5px 0` on every row ("row 1 answers its own 34px box").
  */
-test("each index row keeps a 44px press zone though the rows look 34px apart (U260 a)", async ({ page }) => {
+test("each index row answers its own words, the boundaries midway, the ends 5px past the list (U260 a, PR #513 M4)", async ({ page }) => {
   const j = journey(page)
   await j.boot("/Positions/Side-Control/Bottom", { beforeNavigate: async () => { await page.route("**/static/neural/content/*.json", route => route.continue()) } })
   await expect(page.locator('[data-reader][data-reader-ready="true"]')).toBeVisible()
   await expect(page.locator(".ng-reader-toc"), "premise: the index stands beside the grid").toBeVisible()
   await j.readerLayoutSettled(); await j.advance(50)
-  const zones = await page.evaluate(() => {
-    const rows = [...document.querySelectorAll(".ng-reader-toc-row a")] as HTMLElement[]
-    const hit = (x: number, y: number) => { const e = document.elementFromPoint(x, y); return rows.findIndex((r) => !!e && r.contains(e)) }
-    // alone: every other ROW taking no press (its line and all in it, not only its link: the line is painted over the rows
-    // before it, and its link sets its own pointer-events)
-    const lines = rows.map((r) => [r.closest(".ng-reader-toc-row") as HTMLElement, ...r.closest(".ng-reader-toc-row")!.querySelectorAll<HTMLElement>("*")])
-    const alone = rows.map((el, i) => {
-      const kept: [HTMLElement, string][] = []
-      lines.forEach((o, k) => { if (k !== i) for (const e of o) { kept.push([e, e.style.pointerEvents]); e.style.pointerEvents = "none" } })
-      const r = el.getBoundingClientRect(), x = r.left + 24
-      const out = { i, box: r.height, in: [hit(x, r.top - 4.5), hit(x, r.bottom + 4.5)], out: [hit(x, r.top - 6), hit(x, r.bottom + 6)] }
-      for (const [e, v] of kept) e.style.pointerEvents = v
-      return out
-    })
-    const live = rows.map((el, i) => { const r = el.getBoundingClientRect(); return hit(r.left + 24, r.top - 4) === i })
-    const last = rows[rows.length - 1].getBoundingClientRect(), first = rows[0].getBoundingClientRect()
-    const dead: number[] = []
-    for (let y = first.top - 4.5; y <= last.bottom + 4.5; y += 1) if (hit(first.left + 24, y) < 0) dead.push(y)
-    return { n: rows.length, alone, live, lastBelow: hit(last.left + 24, last.bottom + 4) === rows.length - 1, dead }
+  const m = await page.evaluate(() => {
+    const rows = [...document.querySelectorAll(".ng-reader-toc-row a")] as HTMLElement[], x = rows[0].getBoundingClientRect().left + 24
+    const hit = (y: number) => { const e = document.elementFromPoint(x, y); return rows.findIndex((r) => !!e && r.contains(e)) }
+    const box = rows.map((r) => { const b = r.getBoundingClientRect(); return [b.top, b.bottom] })
+    const words = rows.map((a) => { const g = document.createRange(); g.selectNodeContents(a); const rs = [...g.getClientRects()]; return [Math.min(...rs.map((r) => r.top)), Math.max(...rs.map((r) => r.bottom))] })
+    const zone = rows.map(() => [Infinity, -Infinity]), dead: number[] = []
+    for (let y = box[0][0] - 10; y <= box[rows.length - 1][1] + 10; y += 0.5) {
+      const i = hit(y)
+      if (i >= 0) { zone[i][0] = Math.min(zone[i][0], y); zone[i][1] = Math.max(zone[i][1], y + 0.5) }
+      else if (y >= box[0][0] - 5 && y < box[rows.length - 1][1] + 5) dead.push(y)
+    }
+    return { n: rows.length, x, box, words, zone, dead }
   })
-  expect(zones.n, "premise: the real article gives the index its rows").toBeGreaterThan(8)
-  for (const z of zones.alone) {
-    expect(z.box, `premise: row ${z.i} looks 34px tall`).toBeCloseTo(34, 0)
-    expect([z.in, z.out], `alone, row ${z.i} answers 44px: 4.5px past its box above and below, not 6px`).toEqual([[z.i, z.i], [-1, -1]])
+  expect(m.n, "premise: the real article gives the index its rows").toBeGreaterThan(8)
+  expect(m.dead, "no dead point down the list").toEqual([])
+  const last = m.n - 1
+  for (let i = 0; i < m.n; i++) {
+    const [top, bottom] = m.box[i], [wt, wb] = m.words[i], [zt, zb] = m.zone[i]
+    expect(bottom - top, `premise: row ${i} looks 34px tall`).toBeCloseTo(34, 0)
+    expect(zt <= wt && zb >= wb, `a press anywhere on row ${i}'s own words opens it ${JSON.stringify({ zone: m.zone[i], words: m.words[i] })}`).toBe(true)
   }
-  expect(zones.live.every(Boolean), `with every row live, 4px above a row is that row (the seam's lower row) ${JSON.stringify(zones.live)}`).toBe(true)
-  expect(zones.lastBelow, "4px under the last row is the last row").toBe(true)
-  expect(zones.dead, "every point down the list answers a row").toEqual([])
+  // the exclusive heights (hit-testing rounds a coordinate to the pixel, so an edge reads within half a pixel): the middle rows
+  // first, then the ends
+  const near = (a: number, b: number) => Math.abs(a - b) <= 0.5
+  for (let i = 1; i < last; i++) {
+    const [top, bottom] = m.box[i], [zt, zb] = m.zone[i]
+    expect([near(zt, top), near(zb, bottom)], `row ${i} answers its own 34px box ${JSON.stringify({ zone: m.zone[i], box: m.box[i] })}`).toEqual([true, true])
+  }
+  expect([near(m.zone[0][0], m.box[0][0] - 5), near(m.zone[0][1], m.box[0][1])], `the first row answers 39px, 5px above its box ${JSON.stringify({ zone: m.zone[0], box: m.box[0] })}`).toEqual([true, true])
+  expect([near(m.zone[last][0], m.box[last][0]), near(m.zone[last][1], m.box[last][1] + 5)], `the last row answers 39px, 5px below its box ${JSON.stringify({ zone: m.zone[last], box: m.box[last] })}`).toEqual([true, true])
+  for (let i = 0; i < last; i++) expect(Math.abs(m.zone[i][1] - (m.words[i][1] + m.words[i + 1][0]) / 2), `the boundary under row ${i} is midway between its words and the next row's`).toBeLessThanOrEqual(1)
+  // a player's press under a row's words, inside its own box: the link it reaches (the index's own click, `link`)
+  await page.evaluate(() => { const w = window as any; w.__tocClicks = []; document.querySelector(".ng-reader-toc")!.addEventListener("click", (e) => { w.__tocClicks.push((e.target as HTMLElement).closest("a")?.getAttribute("data-section-link") ?? null) }, true) })
+  const ids = await page.evaluate(() => [...document.querySelectorAll(".ng-reader-toc-row a")].map((a) => a.getAttribute("data-section-link")))
+  for (const i of [1, 2, 3]) for (const under of [3, 6]) {
+    const words = await page.evaluate((i) => { const a = document.querySelectorAll(".ng-reader-toc-row a")[i], g = document.createRange(); g.selectNodeContents(a); return Math.max(...[...g.getClientRects()].map((r) => r.bottom)) }, i)
+    await page.mouse.click(m.x, words + under); await j.advance(300); await j.readerLayoutSettled()
+    expect(ids.indexOf(await page.evaluate(() => (window as any).__tocClicks.slice(-1)[0])), `a press ${under}px under row ${i}'s words opens row ${i}, not the next`).toBe(i)
+  }
 })

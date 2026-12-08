@@ -167,12 +167,16 @@ article>:is(.also-known-as,.often-confused-with)>em { display:none; }
 /* U9 b: each row's opacity follows how much of its part is in view (syncIndex, 0.35 to 0.85). */
 .ng-reader-toc-row { display:flex;align-items:center;gap:2px;transition:opacity .3s ease; }
 .ng-reader-toc-row .ng-section-eye { color:#8b97b0; }
-/* UXLAB #91: rows that LOOK 34px apart (20px line, 7px above and below), each a 44px tap zone, v1.228.0's minimum (U260 a, owner
-   2026-12-07): the link's hit area runs 5px past its box above and below (`::before`), so two neighbours share 10px at their
-   seam, where the lower row, painted later, takes the press. The index's own 5px at its foot keeps the last row's zone inside it
-   (no overflow, so no fade). */
+/* UXLAB #91: rows that LOOK 34px apart (20px line, 7px above and below). U260 a (owner 2026-12-07) asked each a 44px tap zone;
+   at a 34px pitch zones that do not overlap cannot be 44px, and the first cut (`inset:-5px 0` on every row, the lower row taking
+   each seam) gave a middle row 34px shifted 5px UP, so a press from 4px under its words opened the row below (PR #513's M4,
+   measured at 1440x900). Each row now answers its own box, the boundary midway between two rows' words; only the ends reach 5px past the
+   list (`::before`): the first row above, the last below, where the index's own 5px foot keeps its zone inside it (no overflow,
+   so no fade). reader-index-band.spec.ts measures the zones with every row live. */
 .ng-reader-toc-row a { position:relative;min-height:34px;display:flex;align-items:center;box-sizing:border-box;padding:7px 8px;line-height:20px;color:inherit!important;transition:none;overflow-wrap:anywhere;text-decoration:none; }
-.ng-reader-toc-row a::before { content:"";position:absolute;inset:-5px 0; }
+.ng-reader-toc-row a::before { content:"";position:absolute;inset:0; }
+.ng-reader-toc-row:first-of-type a::before { top:-5px; }
+.ng-reader-toc-row:last-child a::before { bottom:-5px; }
 .ng-reader-toc-row a:hover { text-decoration:underline;text-underline-offset:3px; }
 .ng-reader-toc-row[data-collapsed=true] a:hover { color:inherit!important; }
 .ng-reader[data-reference] .ng-reader-head { justify-content:flex-start; }
