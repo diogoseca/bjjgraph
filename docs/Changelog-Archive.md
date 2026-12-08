@@ -25095,3 +25095,79 @@ the feed's ten there.
 **Follow-up, not in this PR:** the 73 tag pages still list each page's checkout birth time (`created`, through PageList).
 The fix measured in round 1 is one line, `created ||= published`, in lastmod.ts's git tier. It needs the owner's
 frozen-surfaces record.
+
+## v1.393.2 — The production deploy's change ping is accepted again: the key at the site root, the deployed diff as the URL list, and a refusal turns the job red (INDEXNOW1; 8 Dec 2026)
+
+**The fault, measured.** deploy.yaml's `indexnow` job ended "SUBMIT FAILED. Response: Forbidden, Reason: In case of key
+not valid" on every production deploy read, back to run 37591783268. On 7 Dec (run 47746508955) it sent 100 URLs, was
+refused, and the job was green. Three causes, all in the pinned `bojieyang/indexnow-action` v3 or in how it was used:
+1. The key file is committed under `source/quartz/static/`, which Quartz serves at /static/. On production
+   /static/<key>.txt answered 200 with the key. /<key>.txt, where the protocol looks when no keyLocation is named,
+   answered the site's 404 page (text/html). The action does take a `key-location`, but naming /static/ cannot work: "the
+   location of a key file determines the set of URLs that can be included with this key" (indexnow.org/documentation),
+   so a key under /static/ vouches only for /static/ URLs.
+2. The action's `failure-strategy` defaults to `ignore`: a refusal is a notice, and the job stays green.
+3. It submits the sitemap URLs whose lastmod is inside `since` (1 day), capped at `limit` (100). Since SITEMAP1 a
+   lastmod is the page's own last commit, and production is promoted weekly from a dev commit cut days earlier.
+   Measured with the build's own date walk (topo-order, combined merges, first seen, committer date):
+   - 7 Dec (c92a80bc6 over 91d4f8709): 690 changed pages; a 1-day window holds 0, 7 days 464, 8 days all 690.
+   - 30 Nov (91d4f8709 over 235db19a2): no page changed; 8 days hold 0, 14 days hold 1,122 unchanged ones.
+   - The 14 Dec candidate (6644f4317 over c92a80bc6): 475 changed, 465 of them dated more than a week before the
+     deploy; 8 days hold 10 of them beside 3 unchanged pages; 14 days hold all 475 beside 431 unchanged.
+   No date window tracks a promotion, so the URL list is now the deployed diff.
+
+**What ships.**
+- `scripts/regenerate_agent_discovery.py` copies the key file to the site root; the /static/ copy stays. Which committed
+  file is the key is one rule, `scripts/_indexnow.py`, shared with the submitter.
+- `scripts/indexnow_submit.py` (stdlib only) replaces the action. Its checks, in order:
+  - KEY;
+  - KEY_URL: GET the root key URL the submission names, which must answer 200 with the key, retrying for a minute;
+  - BASE: `--base auto`, the head commit of the newest successful deploy.yaml run on main other than this one, which
+    must be an ancestor of HEAD;
+  - SITEMAP;
+  - JOIN: every content .md at HEAD maps to a live sitemap URL through `quartz_page_path`, or is noindex;
+  - DIFF: the added and modified pages between BASE and HEAD;
+  - SUBMIT: in batches of at most 10,000; 200 and 202 pass, anything else fails.
+
+  The key is never printed, and an endpoint's answer is redacted.
+- deploy.yaml's `indexnow` job runs it: a full-depth checkout, plus `actions: read` for the base lookup. The key is no
+  longer written in the workflow.
+- A refused submission fails the job. The job runs after the site is live, so this blocks nothing. The run goes red, and
+  the next deploy's base (the last successful run) reaches back past it, so those pages are submitted again. A failure
+  rather than a warning, because the action's notice was in every one of those logs and nobody saw it.
+- deploy-dev.yaml: the preview never submitted and still does not (it has no IndexNow job). After its deploy it now runs
+  `--check-key-only` on wrangler's own deployment URL. So a build that loses the root copy goes red on the preview, a
+  week before production would find out.
+- `tests/bot_workflows_test.py` drops the action from its reviewed list.
+
+**Measured on real data.**
+- On production's live sitemap with the c92a80bc6 tree: JOIN 4,547 of 4,549 content pages. The other 2, Game Over and
+  Tree, are noindex.
+- DIFF over 91d4f8709 gives 690 URLs, equal to the walk.
+- The runs API's newest success is run 47746508955 at c92a80bc6.
+- Red proof: `--check-key-only` against production today fails KEY_URL with HTTP 404 (text/html).
+- On a full local build, the root copy is byte-identical to the committed key file. The headers and payload gates pass.
+  `check_census` moves exactly three build-census rows: files 15,836 to 15,837, `text_opaque` 4,613 to 4,614, and
+  `<root>` 30 to 31. Re-seeding them is the guarded `--update --content-receipt`, which is the orchestrator's.
+
+**Mutants, each red at its named test.** N1 to N13 in `tests/indexnow_submit.test.mjs`:
+- a refusal passes;
+- a key check on status only;
+- a /static/ keyLocation;
+- an unredacted answer;
+- every sitemap URL submitted;
+- noindex ignored;
+- a join that never fails;
+- this run as its own base;
+- no ancestor test;
+- one unbatched request;
+- check-key-only falling through;
+- a dry run that posts;
+- a key rule without its body test.
+
+N14 (the root copy deleted) is red in `tests/agent_discovery_test.py`. Not covered: the live runs API's filter
+semantics, checked by hand on 8 Dec.
+
+**Not done.** Deleted pages are counted, not submitted. The first production run after this diffs from the deploy before
+it, whose ping was refused like every other: pages promoted before that were never accepted by IndexNow (search engines
+still read the sitemap). A one-off `--base <older sha>` run would cover them; not done without the owner's word.
