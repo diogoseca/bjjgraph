@@ -688,8 +688,8 @@ One pane, anchored left, 360px: **the drawer** (v1.242.0, owner A5 / E1 / T-b), 
 drawer icon with no label (an amber dot while reviews are owed). It is ONE list, in the owner's
 order: Search, **Explore** (an expandable list: Positions, Transitions, Submissions, Systems,
 Principles, Learning — the category folds below), **Your lists**, **Last rolls**. Its foot (v1.392.0): the goal
-slab ("3 of 20 · reach today's goal", Master the game's door; in it, days to the next step at his pace) over the
-**badge**, a belted avatar (as the map's corner; its belt: `belt-art.js`, deferred) and a cog: a short menu (Settings,
+slab ("3 of 20 · reach today's goal", Master the game's door; in it, days to the next step) over the **badge**
+(not on a short phone with a card up), a belted avatar (the map's, black's numbered), a cog: a short menu (Settings,
 Feedback, sign in/out; Terms · Privacy · GitHub small). Master the game opens on its first card, the next one peeking
 (PUX1); ≡ is its list (L1). A card or a settled hover is the map's one look (`_lookAt`). Last rolls: the roll history.
 The view ids are `explore` · `history`; a request for `challenges` (or `collection`) opens Master the game

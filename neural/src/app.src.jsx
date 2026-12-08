@@ -9922,12 +9922,18 @@ class Component extends DCLogic {
    * v1.392.0, finding 2). At most 3 retries a visit (`_beltArtTries`): Master the game's paints are triggers too, so a browser
    * that stays offline asks 4 times in all, never once a paint.
    */
+  /** a black belt: the one whose avatar wears its number (`ngBeltAvatarState`'s tag), so its row is read from the start */
+  _beltBlack() { return this.beltWorn().level >= NG_RATING_BLACK; }
   _ensureBeltArt() {
     const n = this._beltArtTries || 0;
     if (this._beltArtLoad || n > 3 || this.__ngDestroyed || typeof window === "undefined" || !this.wrapRef?.current) return;
     this._beltArtLoad = import(this._appAsset("belt-art.js") + (n ? "&retry=" + n : "")).then((m) => {
       if (this.__ngDestroyed) return;
       this._beltArt = m; this._paintYou(); this._paintGoal();
+      // A BLACK BELT'S NUMBER FROM THE START (the owner's Q8 a, 8 Dec): black wears its number on the tag, so its row is read
+      // now, the drawing's moment (after the first hand, or the first press or key: never on the boot path), not only when the
+      // drawer first opens; a reading already in hand is kept. Early (the game not in yet), `_syncBelt` asks once more.
+      if (this._beltBlack() && !this._beltReading) this._askBeltRow();
     }).catch((error) => { this._beltArtLoad = null; this._beltArtTries = n + 1; console.warn("[belt] the drawing could not load", error); });
   }
   /**
@@ -10161,7 +10167,8 @@ class Component extends DCLogic {
   }
   /**
    * THE ROW'S READING. Opening the drawer asks (`applyDeckVisibility`), and so does coming back to the list
-   * (`drawerHome`); nothing else moves it, so the number on screen never moves by itself. The number is shown only when
+   * (`drawerHome`); a black belt's is asked once more, when the belt's drawing lands (`_ensureBeltArt`, Q8 a: its number is on
+   * the map's player); nothing else moves it, so the number on screen never moves by itself. The number is shown only when
    * the reading is FINAL (`ratingCheck()`, the live check of v1.273.0): until then the row wears the belt held and a quiet
    * placeholder of the number's width. A reading in hand is used at once (a check that landed is never fetched again);
    * otherwise the row waits, asks, and paints what lands. A check that failed (offline) is asked once more at the next
@@ -10304,8 +10311,9 @@ class Component extends DCLogic {
     // did not change: e2e/gen/holder-passive-boot-blob-fixpoint.spec.ts); a belt raised above saves at once and carries it.
     // It fires nothing: only the number's own rise is a promotion (`_noteRatingLevel`).
     const lifted = this._raiseLevel(this._pathLevel());
-    // the drawer opened before the game was in: it asks once more now that an input landed (`_askBeltRow`)
-    if (this._beltAskLater && this.deckShown) { this._beltAskLater = false; this._askBeltRow(); }
+    // the drawer opened before the game was in: it asks once more now that an input landed (`_askBeltRow`); so does a black
+    // belt's early ask, the drawer shut or not (Q8 a: its number is on the map's player too, `_ensureBeltArt`)
+    if (this._beltAskLater && (this.deckShown || this._beltBlack())) { this._beltAskLater = false; this._askBeltRow(); }
     if (dirty) this._saveProgress();
     if (lifted) this._paintBeltRow();
     this._noteBlackBelt();

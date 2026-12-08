@@ -295,3 +295,53 @@ test.describe("a short phone while a card is open: the foot is the goal slab alo
   })
 })
 
+/**
+ * Q8 A (the owner, 8 Dec 2026): "keep the label where the lab had it; the map shows a black belt's number from the start (not
+ * only after the drawer has opened once); the label goes back to 11px so the digits sit centred; a journey for each".
+ * FROM THE START: the number was read only when the drawer opened (`_askBeltRow`), so the map's player wore a black belt with
+ * no tag until then. A black belt's row is now asked when the drawing lands (`_ensureBeltArt`: after the first hand, or at the
+ * first press or key; never on the boot path), and asked once more when the game comes in if it was early (`_syncBelt`). The
+ * harness deals no hand on its own, so the first key is the start here.
+ * THE LABEL (the lab's elo-tag-fit: left 24, top 38, 8.5 px tabular figures on an 11 px line) is 11 px tall again (12 px since
+ * this branch's first cut, which put the digits half a pixel high); its digits' ink centre is measured against its box: the baseline read off a
+ * zero-size marker in the tag, the digits' ink above it from the face the tag is drawn in (`measureText`).
+ * Red-proof (v1.392.0, recorded in the archive entry): the build before, RED at "the number on the map's player, the drawer
+ * never opened" (1440 and 390) and at "the label is 11 px"; Q8-M1 no black ask when the drawing lands (`_ensureBeltArt`) → RED
+ * at the first; Q8-M2 the label 12 px again (helmet.html) → RED at the second.
+ */
+for (const v of [{ name: "1440", w: 1440, h: 900 }, { name: "390", w: 390, h: 844 }]) test(`a black belt's number is on the map's player from the start, the drawer never opened (${v.name}, Q8 a)`, async ({ page }) => {
+  await page.setViewportSize({ width: v.w, height: v.h })
+  const { j, number } = await bootRecord(page, 20)
+  expect(await page.evaluate(() => (window as W).__neural.beltWorn().level), "premise: a black belt").toBe(20)
+  // THE START: the first key (the harness deals no hand by itself; a real visit's first hand asks the same)
+  await page.keyboard.press("Shift")
+  await drawn(page)
+  const tag = page.locator("[data-map-player] [data-belt-tag]")
+  await expect(tag, "the number on the map's player, the drawer never opened").toHaveText(number, { timeout: 30_000 })
+  await expect(tag, "on screen").toBeVisible()
+  await expect(page.locator("[data-map-player] .ng-you-av"), "the avatar says it").toHaveAttribute("data-belt-number", number)
+  expect(await page.evaluate(() => !!(window as W).__neural.deckShown), "the drawer never opened").toBe(false)
+  await expect(page.locator(".ng-drawer-head")).toBeHidden()
+  await expect(page.locator("[data-map-player]"), "its name says the rating").toHaveAttribute("aria-label", `You, Black belt, rating ${number}: open the sidebar`)
+  void j
+})
+
+test("a black belt's label is 11 px and its digits sit centred in it (Q8 a)", async ({ page }) => {
+  const { j, number } = await bootRecord(page, 20)
+  await j.clickByMouse(".ng-logo", "the drawer icon")
+  await expect(page.locator(".ngAcctChip .ng-you-av")).toHaveAttribute("data-belt-state", "ok", { timeout: 30_000 })
+  await drawn(page)
+  const fit = await page.locator(".ngAcctChip [data-belt-tag]").evaluate((tag: HTMLElement) => {
+    const cs = getComputedStyle(tag), r = tag.getBoundingClientRect()
+    const mark = document.createElement("span"); mark.style.cssText = "display:inline-block;width:0;height:0;vertical-align:baseline"
+    tag.appendChild(mark); const base = mark.getBoundingClientRect().bottom; mark.remove()
+    const ctx = document.createElement("canvas").getContext("2d")!
+    ctx.font = `${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`
+    const m = ctx.measureText(tag.textContent || "")
+    return { text: tag.textContent, left: tag.offsetLeft, top: tag.offsetTop, height: cs.height, line: cs.lineHeight, size: cs.fontSize,
+      off: Math.abs((base - (m.actualBoundingBoxAscent - m.actualBoundingBoxDescent) / 2) - (r.top + r.height / 2)) }
+  })
+  expect([fit.text, fit.left, fit.top, fit.size, fit.line], "where the lab had it: 24, 38, 8.5 px on an 11 px line").toEqual([number, 24, 38, "8.5px", "11px"])
+  expect(fit.height, "the label is 11 px").toBe("11px")
+  expect(fit.off, `the digits' centre within 0.5 px of the label's (off by ${fit.off.toFixed(3)} px)`).toBeLessThan(0.5)
+})
