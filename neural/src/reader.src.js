@@ -281,12 +281,17 @@ export async function installReader(app) {
   // press that closed a menu (`_pressAway`, as on the map: that press is the menu's). NOT WHILE THE DRAWER KEEPS (`_keepDrawer`,
   // the one predicate of every closer): Master the game (U258 a, owner 2026-12-07), a checkpoint and a session's deck (M1, PR
   // #513's independent reader, 7 Dec 2026), a list run (LAB ANSWER 9 a): its drawer stays, whatever is pressed outside it.
+  // AN APP FROM BEFORE THE DEPLOY HAS NO `_keepDrawer` (N1, PR #513's independent reader, Re-check 2): this file is fetched when
+  // the first page comes (`_appAsset`, `?v=` the app's version) and the server holds only the new one, so a tab opened before
+  // the deploy runs this pair against an app without it, and a bare call threw on every press while its drawer showed. Its own
+  // predicate, `_practiceInDrawer` (Master the game), answers there, as PR #518's M3 guards `_within` in master-list.js.
+  const keeps = () => app._keepDrawer ? app._keepDrawer() : app._practiceInDrawer();
   let down = null;
   const inside = (t) => {
     for (; t; t = t.parentElement) if (t.matches(".ng-logo,.ng-reader,.ng-reader-toc,[role=menu],[role=dialog],[aria-haspopup],[role=status],[role=alert]") || getComputedStyle(t).zIndex >= 90) return true;
   };
   on(document, "pointerdown", (e) => {
-    down = app.deckShown && !app._keepDrawer() && e.isPrimary && !e.button && e.clientX > rect(app.drillRef.current).right && e.target != app.canvasRef.current && !inside(e.target) ? e : null;
+    down = app.deckShown && !keeps() && e.isPrimary && !e.button && e.clientX > rect(app.drillRef.current).right && e.target != app.canvasRef.current && !inside(e.target) ? e : null;
   }, true);
   on(document, "pointerup", (e) => {
     const d = down; down = null;
