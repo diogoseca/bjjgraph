@@ -165,6 +165,10 @@ const points = (page: Page, skip: number[] = []) => page.evaluate((skip) => {
   const inView = (p: W) => p.x > 24 && p.y > 70 && p.x < innerWidth - 24 && p.y < innerHeight - 24
   const picks = (p: W) => { a._hover = null; a._updateHover({ type: "pointerup", clientX: p.x, clientY: p.y }); return a._hover && a._hover.idx >= 0 ? a._hover.idx : -1 }
   const owns = (p: W) => document.elementFromPoint(p.x, p.y) === a.canvas
+  // another place: a thumb's distance (24 px) from every control as well (v1.392.0, as map-cloze-look.spec.ts): the search icon
+  // stands in the map's left column under the drawer button (the owner's lab "medal" #30), and a tap 9 px under it went to it
+  // (Chromium's touch adjustment), so "the press landed on the map" failed at 390x631 for a place at (48, 115)
+  const thumb = (p: W) => [[0, 0], [24, 0], [-24, 0], [0, 24], [0, -24]].every(([dx, dy]) => owns({ x: p.x + dx, y: p.y + dy }))
   const out: W = { bare: null, place: null, move: null, here: null }
   try {
     const cur = a.currentPos != null && a.currentPos >= 0 ? a.nodes[a.currentPos] : null
@@ -173,7 +177,7 @@ const points = (page: Page, skip: number[] = []) => page.evaluate((skip) => {
     for (const k of hand) { const n = a.nodes[k as number], p = P(n); if (inView(p) && owns(p) && picks(p) === k) { out.move = { ...p, t: n.t }; break } }
     const c = cur ? P(cur) : { x: innerWidth / 2, y: innerHeight / 2 }
     const pool = a.nodes.filter((n: W) => n.ty === "positions" && n.rep !== false && !seat.has(n.idx) && !hand.has(n.idx) && !skip.includes(n.idx) && a.rsAllows(n))
-      .map((n: W) => ({ n, p: P(n) })).filter((q: W) => inView(q.p) && owns(q.p))
+      .map((n: W) => ({ n, p: P(n) })).filter((q: W) => inView(q.p) && thumb(q.p))
       .sort((u: W, v: W) => Math.hypot(u.p.x - c.x, u.p.y - c.y) - Math.hypot(v.p.x - c.x, v.p.y - c.y))
     for (const q of pool) if (picks(q.p) === q.n.idx) { out.place = { ...q.p, t: q.n.t, idx: q.n.idx }; break }
     outer: for (let fy = 0.3; fy <= 0.8; fy += 0.04) for (let fx = 0.12; fx <= 0.88; fx += 0.04) {
