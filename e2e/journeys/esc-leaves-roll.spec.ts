@@ -791,8 +791,14 @@ for (const v of VIEWS) test.describe(v.name, () => {
 //      open…" (the map spans 346..1454 px, the drawer's edge
 //      at 360)
 //  (v1.390.0: "with the drawer open on a session…" gained the second press, whose shut drawer's rings are R5's claim and whose
-//      whole-screen framing is the pull-back's with no drawer: NOT yet run as mutants there; R5 is to be re-run against it)
-// NON-KILL here: none. R10 (`clearOptions`' countdown release) is named in announcer-coherence.spec.ts, M2a-c in
+//      whole-screen framing is the pull-back's with no drawer. Run there at 1440x900, each alone after a green control (local
+//      config, port 8491, under the lock, 8 Dec 2026; the source restored, the build back byte-identical): R5 red at "the shut
+//      drawer's session rings go with the close" (false); K6 (`_closePage` without `_pullBack`) red at "the whole map framed on
+//      the whole screen" (-1424..3356, -772..1846: no pull-back); R9x, R9's dual (the pull-back's box beside the drawer's last
+//      edge, 360, though it is shut), SURVIVES: the map framed 305..1135 x 255..710, inside the screen at the width beside the
+//      drawer, where the fix frames 166..1274 x 179..786. The claim reads only that every place is inside the screen; one that
+//      would kill R9x (proposed, not added): the map as wide as the whole screen's fit, W / 1.3 (1108 at 1440; R9x 830))
+// NON-KILL here: R9x (above). R10 (`clearOptions`' countdown release) is named in announcer-coherence.spec.ts, M2a-c in
 // restart-notice.spec.ts.
 // ROUND 3 (the reader's round 2, R2-3):
 //  R11 `aside` set only with no pointer in hand (round 2's line): red at "a right press whose pointerup never came…" (the

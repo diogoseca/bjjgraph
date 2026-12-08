@@ -347,8 +347,10 @@ test.describe("a session's deck and a deck that is not one, by mouse, 1440x900",
 // keep only while the drawer shows (`!(this.deckShown && this._keepDrawer())`, `attachInput` `end`), and a phone's tap reaches the
 // same line: Master the game opened in free roam and shut by Esc, a tap on a place stages there, as on dev (the CI triage measured
 // staged 0 at 390x844 on c86c6e24a's bundle, where the branch read `_practiceInDrawer` alone, and a staged roll on dev). The mouse
-// case is "Master the game shut by Esc" above. Added at v1.390.0; NOT yet run here, nor its mutant (the place branch's
-// `deckShown` dropped), which is the build step's.
+// case is "Master the game shut by Esc" above. Added at v1.390.0, and run (local config, port 8491, under the lock, 8 Dec 2026):
+// green 3 of 3 (the checker) and 1 of 1 (the control); its mutant, the place branch without `deckShown` (`!this._keepDrawer()`),
+// rebuilt into the served bundle and run alone, red at "Master the game shut by Esc, by touch: a tap on a place stages there"
+// (staged 0, not there); the source restored, the build back byte-identical.
 test.describe("Master the game shut by Esc, by touch, 390x844", () => {
   test.use({ hasTouch: true, isMobile: true, viewport: { width: 390, height: 844 } })
   test("Master the game shut by Esc: a tap on a place stages there, as on dev", async ({ page }) => {

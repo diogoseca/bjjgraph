@@ -85,9 +85,13 @@ import { journey } from "../dsl";
  *   c86c6e24a: :311, :543 and :576 at 390x844, "26 > 26.5"). It is now the claim itself, two assertions: the name sets out AT
  *   the heading's computed size (`headPx`: the `.ng-evc-name` font size `_arriveStartPose` reads; |start - heading| < 0.5), and
  *   larger than the label's (start > rest, strict). The old assertion was run against the fix first (the CI triage, on
- *   c86c6e24a's bundle): false at 390 (start 26, heading 26, rest 22.5; dev 26, 26, 18), true at 1440 (38, 38, 30); the build
- *   step re-runs it on this tree and records its numbers. The snapped-name mutant (start = rest) reads 22.5 against a 26px
- *   heading at 390 and 30 against 38 at 1440, so the first of the two holds it at both widths (by arithmetic: to be re-run).
+ *   c86c6e24a's bundle): false at 390 (start 26, heading 26, rest 22.5; dev 26, 26, 18), true at 1440 (38, 38, 30). Run again
+ *   on this tree in place of the pair (local config, port 8491, under the lock, 8 Dec 2026): false in the three 390 tests (the
+ *   restart and the one name at 390x844, the one name at 390x631: start 26, heading 26, rest 22.5, "26 > 26.5"), true at
+ *   1440x900 (38, 38, 30: 38 > 34). The snapped-name mutant (`drawTravel`'s start size set to the rest's, `sPx = nm.px`),
+ *   rebuilt into the served bundle and run alone against the pair after a green control (4 of 4): red in all four tests at the
+ *   first, "TRAVEL: ...it starts at the heading's size" (22.5 against the heading's 26 at 390, 30 against 38 at 1440); the
+ *   source restored, the build back byte-identical.
  * WHAT THE HARNESS DOES NOT DO (CLAUDE.md 6.4), and so what a case here must author itself:
  *   - every content chunk is served as `{}`, so no node has a Videos row: the real-content cases inject Mount Top's
  *     content with two clips (a re-review found the film riding twice and fading at o-squared where no spec looked);
