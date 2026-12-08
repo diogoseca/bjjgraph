@@ -24860,24 +24860,25 @@ coloring is approximately the same. It's helpful to have it like this dashed lin
 outbound node you see." ("aligners" is dictation for the edges in use.) The orchestrator's reading: keep HOVER2's light;
 add the pulse; build nothing new for the roll and shoot it both ways; re-shoot every pair from the same start.
 
-**What it does** (`_hoverPath`, the pulse right after the active edges pass in `draw()`; eager core). While a resting mouse
-lights a node (`hv`, HOVER2's `_hoverLit`) and a main node is lit (`drawFocus`: the selected node, or where you stand), a
-dash 30 % of the way long travels from the main node to the hovered one: first 0.35 s after the rest, then every 2.6 s,
-1.1 s along, fading in and out at its ends, on the lines the edges pass draws (each node's STORED y), in the hovered node's
-map colour, 2.2 px wide, dashed 7/5 px. The way is read from the map's DIRECTED likelihoods (`_edgeW`: a position's moves,
-a move's landings), so it runs in the direction of play: one edge, or one move between (the likeliest product), never
-through the pair's own tie, never off the ruleset. No way, no pulse; nothing is computed while nothing is lit, so a roll
-(no light, ESC2) and a mouse gone draw none. Under reduced motion the way is drawn still and dashed, 0.6 alpha, from the
-instant of rest. `_lastHoverPulse` publishes `{path, k}` (k null when still, -1 between pulses) for the specs. The bare map
-has no main node, so a hover there lights without a pulse (a question to the orchestrator).
+**What it does** (`_hoverPath`, the pulse right after the active edges pass in `draw()`; eager core). While a resting
+mouse lights a node (`hv`, HOVER2's `_hoverLit`) and a main node is lit (`drawFocus`: the selected node, or where you
+stand), a dash 30 % of the way long travels from the main node to the hovered one: first 0.35 s after the rest, then
+every 2.6 s, 1.1 s along, fading in and out at its ends, on the lines the edges pass draws (each node's STORED y), in
+the hovered node's map colour, 2.2 px wide, dashed 7/5 px. The way is read from the map's DIRECTED likelihoods
+(`_edgeW`: a position's moves, a move's landings), so it runs in the direction of play: one edge, or one move between
+(the likeliest product), never through the pair's own tie, never off the ruleset (`rsAllowsIdx`, so validate:surfaces
+counts its walk as masked). No way, no pulse; nothing is computed while nothing is lit, so a roll (no light, ESC2) and a
+mouse gone draw none. Under reduced motion the way is drawn still and dashed, 0.6 alpha, from the instant of rest.
+`_lastHoverPulse` publishes `{path, k}` (k null when still, -1 between pulses) for the specs. The bare map has no main
+node, so a hover there lights without a pulse (a question to the orchestrator).
 
 **The roll, both ways** (nothing built for it): (a) as built, a rest over a roll lights nothing; (b) shot by patching the
 page in the shooting script only (a dealt move's node counts as pressable, for the light alone), the hovered move lit and
 the pulse running from where you stand; nothing selected, opened or moved. Not in the PR.
 
-**Payload** (merged onto dev v1.377.0, ROOM1 in): eager gzip 393,334 B against dev's 392,626 B, +708 B for HOVER2 and
-HOVER3 together, 6,666 B under the action line; deferred 571,359 B, dev's own. On the pre-ROOM1 tree the pulse alone was
-about +540 B gzip (399,923 B against HOVER2's 399,379 B).
+**Payload** (merged onto dev v1.382.0, ROOM1 in): eager gzip 393,337 B against ROOM1's dev figure of 392,626 B, +711 B
+for HOVER2 and HOVER3 together, 6,663 B under the action line; deferred 571,318 B, dev's own (nothing deferred added).
+On the pre-ROOM1 tree the pulse alone was about +540 B gzip (399,923 B against HOVER2's 399,379 B).
 
 **Pinned by e2e/journeys/hover-lights.spec.ts**, four journeys: the pulse read as pixels along the way at one instant,
 frames drawn off screen with only the mouse's rest time moved (which only the pulse reads while a node is lit), against
