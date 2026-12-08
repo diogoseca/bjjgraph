@@ -25037,8 +25037,10 @@ class Component extends DCLogic {
             // drawer's own pause (`_paneAutoPaused`, the pause its close gives back) does not hold the board, so a roll the drawer
             // stopped is still one in play; a board held before the drawer opened (staged, read: `paused`, never `_played`), free
             // roam and a reference page are routed as before, the drawer closing after (H1 keeps what lit the map), and so is the
-            // place the drawer showed (L3's one press: last-rolls-places.spec.ts). Pinned by live-roll-drawer-press.spec.ts.
-            if (!this._roam && !(sh && (this._hover.idx === sh.idx || this._hover.idx === sh.pi)) && !(this.paused && !this._paneAutoPaused && !this._played)) { if (!spent && !this.deckShown) this._tapBackground(); }
+            // place the drawer showed (L3's one press: last-rolls-places.spec.ts), and so is a press already SPENT beside it (a film
+            // ended, a menu shut: no close of the drawer follows, `pane`), which on a place goes on to it as it always did
+            // (BGCLOSE-R1's F6, map-press-closes-page.spec.ts: red without this). Pinned by live-roll-drawer-press.spec.ts.
+            if (!this._roam && !(spent && this.deckShown) && !(sh && (this._hover.idx === sh.idx || this._hover.idx === sh.pi)) && !(this.paused && !this._paneAutoPaused && !this._played)) { if (!spent && !this.deckShown) this._tapBackground(); }
             else {
               if (e.type === "pointerup") this._trackExplore(this._hover.idx, "graph");
               if (this._hover.idx === this.currentPos) this.openDossier(this._hover.idx, 0, 0, 1);
