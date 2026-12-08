@@ -25428,6 +25428,16 @@ before this round, and fixed or recorded); what they found closes each finding's
   first landing put the bar away under WINBAR1), now read in one task, 10 of 10, its mutant red. The audit's silent four:
   legend-search's wheel and mouse press at 1440x560 and its ghost-press claim back, seven harness rows retargeted and run (six red,
   ghost-press-reopens-card its recorded non-kill), one new (red); its weaker four's old assertions run, outcomes in the specs.
-  Open: a list run shut by a map press on a computer, which dev keeps (not M1's two cases). Figures (dev e76171105): eager 395,689
+  Figures (dev e76171105): eager 395,689
   B gzip (395,456), deferred 575,661 B raw (573,571; its ceiling set to it), first hand 448,068 B, core 414,998 B (447,794,
   414,724). Units 2,188 of 2,188; `npm run ci:validate -- --keep-going` 27 of 29 (the actionlint pair).
+- **LAB ANSWER 9 a (8 Dec 2026).** A list run (either control) keeps its drawer as a session's deck does (M1): a press on the bare
+  map, on a place or beside the drawer, or a phone's strip tap, leaves it on the same card, nothing staged or filed; Esc, ✕ and
+  ‹ Back still end it. One term in `_keepDrawer`: `s.deckList && s.asking && !this._studyOpen` (rows drawn, not loading, empty or
+  done; no deck over it). practice-map-press's ten: 9 red on f38d36686 at their keep claims (the tenth claims a close), 30 of 30
+  after; red under the term gone (9), `asking` never cleared, no `_studyOpen`, the place branch without `deckShown`. R9x killed
+  (the map W / 1.3 wide: 1108 px; R9x 830). Sweep (_keepDrawer 2, deckList 2, closeDeckIfStudying 4, the two
+  controls 5 and 3, list-deck 5, lists-menu 2, studyFromSession 3, openStudy 14, pane-back 9, explorer-close 39, press-outside 26,
+  strip tap 20: 85 files): 1,202 passed, 5 red, no break (two read `neural/dist` from e2e/, green from the root; three timings,
+  green alone); map-sleeps 13 now waits for its band at 520 (red 5 of 25 before), 22 of 22. Eager 395,714, deferred 575,661,
+  first hand 448,098 / core 415,028 B; units 2,202; ci:validate 27 of 29.
