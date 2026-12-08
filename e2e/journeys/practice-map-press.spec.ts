@@ -367,3 +367,270 @@ test.describe("Master the game shut by Esc, by touch, 390x844", () => {
     expect({ staged: (await stagedN(page)) - n0, there: f === p!.idx || f === p!.pi }, "Master the game shut by Esc, by touch: a tap on a place stages there").toEqual({ staged: 1, there: true })
   })
 })
+
+/**
+ * A LIST RUN KEEPS ITS DRAWER (LAB ANSWER 9 a; the orchestrator, 8 Dec 2026: "A list run keeps the drawer exactly as a session
+ * deck does under M1 (one term in _keepDrawer) ...; Esc, the close button and Back still end it; on a phone a strip tap keeps it
+ * too, for the same reason"). A saved list's run (LISTDECK1: "Practice this list" from its ⋮ menu, "Go through every card" inside
+ * the run) is a `_session` with `deckList`, which no term of `_keepDrawer` read: the first click outside the drawer closed it and
+ * the run with it, where dev, whose map press never closed the drawer on a computer, kept it (a phone's strip tap closed it on
+ * both). The term: a list run while it asks (`deckList` and `asking`, its rows drawn by `renderSession`: not its loading, its
+ * empty state or its end card) with no other deck over it (`_studyOpen`: a deck opened from the badge is a deck as any).
+ * THE CLAIMS, for each control, one answer in: by mouse at 1440x900 a click on the bare map, on a place, and on a box beside the
+ * drawer (a page landed first, so the reader's pair is installed), each in its own test; by touch at 390x844 a tap on the strip.
+ * After each the drawer is open on the same run with its progress (the card it is on, the answers given), nothing staged and
+ * nothing filed in Last rolls, and the next answer counts in place. Each of the drawer's own ways out still ends the run, as on
+ * dev: Esc (and a place pressed then stages there: the keep is read only while the drawer shows), its ✕, and ‹ Back. A list
+ * merely open on its page keeps nothing (a click on the bare map closes the drawer), nor does a finished run (its end card), nor
+ * the Mastered deck opened over a run.
+ * RED BEFORE (f38d36686's build, local config, port 8491, 8 Dec 2026): 9 of these 10 red, each at its keep claim: the six by
+ * mouse at "by mouse: a click on ... leaves the drawer open on the run" (drawer false), the two by touch at "by touch: a tap on the
+ * strip ..." (drawer false, run false: the strip's close ended the run), the finished run's first press at "while it asks, the
+ * run keeps its drawer" (drawer false); the deck over a run green (it claims a close). Green after, 30 of 30 over three repeats.
+ */
+const RUN_LIST = ["Armbar from Mount", "Upa Escape", "Americana from Mount", "Cross Collar Choke from Mount", "Ezekiel Choke from Mount", "Elbow Escape from Mount"]
+/** A saved list made through the app's own functions, and per name schedule rows for its first cards: { name: [count, dueIn, lastAgo] }. */
+const seedList = (page: Page, listName: string, names: string[], rows: Record<string, [number, number, number]>) =>
+  page.evaluate(async ({ listName, names, rows }) => {
+    const a = (window as W).__neural, id = a.newList(listName)
+    const picks = names.map((t: string) => a.nodes.find((n: W) => n.t === t))
+    if (picks.some((n: W) => !n)) return { id, missing: names.filter((_: string, i: number) => !picks[i]), keys: [] as string[] }
+    for (const n of picks) a.addToList(n.id, id)
+    a._listExpand().clear()
+    const today = a._epochDay()
+    for (const [t, [n, dueIn, lastAgo]] of Object.entries(rows) as [string, [number, number, number]][]) {
+      const k = a.deckKeyFor(picks[names.indexOf(t)]).key
+      await a.hydrateDeck(k)
+      a.srs[k] = a.srs[k] || {}
+      for (const c of a._cardsOf(a.flashcards.decks[k]).filter((c: W) => c.q).slice(0, n)) a.srs[k][a.cardKey(c)] = [today + dueIn, 7, today - lastAgo]
+    }
+    return { id, missing: [] as string[], keys: picks.map((n: W) => a.deckKeyFor(n).key) as string[] }
+  }, { listName, names, rows })
+/** A press at the control's measured centre, the point checked as the control's own (CLAUDE.md §6.1, §6.3): a click, or a tap. */
+async function hit(page: Page, j: ReturnType<typeof journey>, sel: string, what: string, touch: boolean) {
+  await page.locator(sel).first().scrollIntoViewIfNeeded()
+  if (!touch) { await j.clickByMouse(sel, what); return }
+  const at = await page.evaluate((sel) => {
+    const el = document.querySelector(sel) as HTMLElement, r = el.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2, top = document.elementFromPoint(x, y)
+    return { ok: !!top && (top === el || el.contains(top)), x, y }
+  }, sel)
+  expect(at.ok, `${what}: the point under the tap is the control's`).toBe(true)
+  await page.touchscreen.tap(at.x, at.y)
+}
+/** The run as the drawer shows it: open, the same run, its rows, the card it is on, and the answers given today in the list. */
+const runOf = (page: Page, keys: string[]) => page.evaluate((keys) => {
+  const a = (window as W).__neural, s = a._session, today = a._epochDay(), row = document.querySelector('[data-session-row][aria-expanded="true"]')
+  const key = row && row.getAttribute("data-session-row")
+  let answered = 0
+  for (const k of keys) for (const r of Object.values(a.srs[k] || {}) as W[]) if (Array.isArray(r) && r[2] === today) answered++
+  return { drawer: !!a.deckShown, run: !!s && s === (window as W).__run, list: s ? (s.deckList as string) || null : null, rows: !!(document.querySelector("[data-session]") as HTMLElement | null)?.offsetParent,
+    card: key && a._deckState && a._deckState[key] ? key + " #" + a._deckState[key].idx : null, answered }
+}, keys)
+/** A point of the map's strip beside a phone's drawer with no control within a finger's reach (24 px): a tap is adjusted to a
+ *  control near it (measured: the reward card's ✕, 7 px off, took a tap meant for the strip, and the drawer stayed for that). */
+const stripPoint = (page: Page) => page.evaluate(() => {
+  const a = (window as W).__neural, was = a._hover, ex = document.querySelector(".ng-explorer")!.getBoundingClientRect()
+  const control = (x: number, y: number) => { const t = document.elementFromPoint(x, y) as HTMLElement | null; return !!t && t !== a.canvasRef.current && !!t.closest("button,a,input,select,textarea,[role=button],[tabindex]") }
+  const ring = [[0, 0], [-24, 0], [24, 0], [0, -24], [0, 24], [-17, -17], [17, -17], [-17, 17], [17, 17]]
+  try {
+    for (let y = 120; y < innerHeight - 120; y += 23) for (let x = innerWidth - 8; x > ex.right + 4; x -= 9) {
+      if (document.elementFromPoint(x, y) !== a.canvasRef.current || ring.some(([dx, dy]) => control(x + dx, y + dy))) continue
+      a._hover = null; a._updateHover({ type: "pointerup", clientX: x, clientY: y })
+      if (!a._hover || a._hover.idx < 0) return [x, y] as [number, number]
+    }
+    return null
+  } finally { a._hover = was }
+})
+const filedN = (page: Page) => page.evaluate(() => (((window as W).__neural.beats || []) as W[]).filter((b) => b.beat === "roll_archived").length)
+/** Answer the open card as a player does in front-and-back mode: Reveal, then Got it. */
+async function answerCard(page: Page, j: ReturnType<typeof journey>, touch: boolean) {
+  const open = '[data-session-row][aria-expanded="true"] + div'
+  await expect(page.locator('[data-session-row][aria-expanded="true"]:not([data-session-done])')).toHaveCount(1, { timeout: 20_000 })
+  await expect(page.locator(open + " [data-mini-reveal]")).toBeVisible({ timeout: 20_000 })
+  await hit(page, j, open + " [data-mini-reveal]", "Reveal", touch)
+  await hit(page, j, open + " [data-mini-got]", "Got it", touch)
+  await j.advance(300)
+}
+/** Boot, land a page (the reader's pair comes with it), the list made, the drawer opened on it. */
+async function listReady(page: Page, j: ReturnType<typeof journey>, touch: boolean, initialState?: object) {
+  await j.boot("/", initialState ? { initialState } : {})
+  await j.land("Mount Top")
+  await page.evaluate(() => (window as W).__neural.set("mcMode", "classic"))
+  await expect(page.locator('[data-reader][data-reader-ready="true"]')).toBeVisible()
+  // Armbar's first three cards came due three days ago and Upa Escape's first yesterday: four due, oldest first
+  const L = await seedList(page, "Mount, the whole class", RUN_LIST, { "Armbar from Mount": [3, -3, 9], "Upa Escape": [1, -1, 6] })
+  expect(L.missing, "premise: the six techniques are on the wire").toEqual([])
+  await hit(page, j, ".ng-logo", "the drawer icon", touch)
+  await page.evaluate(() => (window as W).__neural._ensureSystems())
+  await expect.poll(() => page.evaluate(() => !!(window as W).__neural.systems), { timeout: 20_000 }).toBe(true)
+  return L
+}
+/** The run started by `ctrl` from the list's ⋮ menu, one answer in; `__run` is the run the drawer must keep. */
+async function startRun(page: Page, j: ReturnType<typeof journey>, L: { id: string; keys: string[] }, ctrl: string, touch: boolean) {
+  await hit(page, j, `[data-list-menu="${L.id}"]`, "the list's ⋮", touch)
+  await hit(page, j, `[data-list-menu-open="${L.id}"] [data-list-menu-item="practice"]`, "Practice this list", touch)
+  await expect.poll(() => page.evaluate(() => (window as W).__neural._session?.review?.phase), { timeout: 20_000 }).toBe("due")
+  if (ctrl === "Go through every card") {
+    await hit(page, j, "[data-list-deck-all]", "Go through every card", touch)
+    await expect.poll(() => page.evaluate(() => !!(window as W).__neural._session?.drillAll), { timeout: 10_000 }).toBe(true)
+  }
+  await answerCard(page, j, touch)
+  await page.evaluate(() => { (window as W).__run = (window as W).__neural._session })
+  const r = await runOf(page, L.keys)
+  expect({ drawer: r.drawer, run: r.run, list: r.list, rows: r.rows, answered: r.answered }, `premise: ${ctrl}: the run open in the drawer, one answer in`)
+    .toEqual({ drawer: true, run: true, list: L.id, rows: true, answered: 1 })
+  return r
+}
+const CONTROLS = ["Practice this list", "Go through every card"] as const
+for (const ctrl of CONTROLS) {
+  test.describe(`a list run (${ctrl}), by mouse, 1440x900`, () => {
+    test.use({ viewport: { width: 1440, height: 900 } })
+    for (const [where, out] of [["the bare map", "Esc"], ["a place", "its ✕"], ["a box beside the drawer", "‹ Back"]] as const) {
+      test(`${ctrl}: a click on ${where} leaves the drawer on the run; ${out} still ends it (LAB ANSWER 9 a)`, async ({ page }) => {
+        const errors: string[] = []
+        page.on("pageerror", (e) => errors.push(e.message))
+        const j = journey(page)
+        const L = await listReady(page, j, false)
+        if (where === "the bare map") {
+          // the list merely open on its page keeps nothing: the click closes the drawer (UXLAB #25), and the drawer icon brings it back
+          await hit(page, j, `[data-list-open="${L.id}"]`, "the list's chevron", false); await j.advance(600)
+          const p0 = await barePoint(page)
+          expect(p0, "premise: a point of bare map outside the drawer").not.toBeNull()
+          await page.mouse.click(...p0!); await j.advance(300)
+          expect(await page.evaluate(() => ({ drawer: !!(window as W).__neural.deckShown, keep: !!(window as W).__neural._keepDrawer() })), "a list open on its page keeps nothing: a click on the bare map closes the drawer").toEqual({ drawer: false, keep: false })
+          await hit(page, j, ".ng-logo", "the drawer icon", false); await j.advance(300)
+        }
+        const r0 = await startRun(page, j, L, ctrl, false)
+        const n0 = await stagedN(page), f0 = await filedN(page)
+        if (where === "the bare map") {
+          const p = await barePoint(page)
+          expect(p, "premise: a point of bare map outside the drawer").not.toBeNull()
+          await page.mouse.click(...p!)
+        } else if (where === "a place") {
+          const p = await placePoint(page)
+          expect(p, "premise: a place drawn beside the drawer").not.toBeNull()
+          await page.mouse.move(p!.at[0] - 20, p!.at[1] - 20); await page.mouse.move(...p!.at)
+          await page.mouse.click(...p!.at)
+        } else {
+          expect(await page.evaluate(() => !!(window as W).__neural._reader?.hooked), "premise: the reader, and with it the press-outside pair, is installed").toBe(true)
+          const beside = await page.evaluate(() => {
+            const a = (window as W).__neural, ex = document.querySelector(".ng-explorer")!.getBoundingClientRect()
+            const d = document.createElement("div"); d.id = "lr-beside"
+            Object.assign(d.style, { position: "fixed", left: ex.right + 160 + "px", top: "300px", width: "160px", height: "60px", zIndex: "89" })
+            ;(a.__ngRoot || document.body).appendChild(d)
+            const r = d.getBoundingClientRect()
+            return { at: [r.left + 40, r.top + 30] as [number, number], top: document.elementFromPoint(r.left + 40, r.top + 30) === d }
+          })
+          expect(beside.top, "premise: the box beside the drawer is what the press meets").toBe(true)
+          await page.mouse.click(...beside.at)
+          await page.evaluate(() => document.getElementById("lr-beside")!.remove())
+        }
+        await j.advance(300)
+        expect({ ...(await runOf(page, L.keys)), staged: (await stagedN(page)) - n0, filed: (await filedN(page)) - f0 },
+          `by mouse: a click on ${where} leaves the drawer open on the run, its progress kept, nothing staged or filed (${ctrl})`).toEqual({ ...r0, staged: 0, filed: 0 })
+        await answerCard(page, j, false)
+        expect((await runOf(page, L.keys)), "the run goes on: the next answer counts, in place").toMatchObject({ drawer: true, run: true, rows: true, answered: 2 })
+        if (out === "Esc") {
+          await page.keyboard.press("Escape"); await j.advance(500)
+          expect((await runOf(page, L.keys)).drawer, "Esc still ends the run: the drawer shuts, as on dev").toBe(false)
+          const s0 = await stagedN(page), p = await anyPlace(page)
+          expect(p, "premise: a place on the map").not.toBeNull()
+          await page.mouse.move(p!.at[0] - 20, p!.at[1] - 20); await page.mouse.move(...p!.at)
+          await page.mouse.click(...p!.at); await j.advance(800)
+          const f = await page.evaluate(() => (window as W).__neural.focusIdx as number)
+          expect({ staged: (await stagedN(page)) - s0, there: f === p!.idx || f === p!.pi }, "a list run shut by Esc: a press on a place stages there, as on dev").toEqual({ staged: 1, there: true })
+        } else if (out === "its ✕") {
+          await j.clickByMouse(".ng-explorer-close", "the drawer's ✕"); await j.advance(500)
+          expect((await runOf(page, L.keys)).drawer, "the drawer's ✕ still ends the run: the drawer shuts, as on dev").toBe(false)
+          await j.clickByMouse(".ng-logo", "the drawer icon"); await j.advance(300)
+          expect(await page.evaluate(() => ({ drawer: !!(window as W).__neural.deckShown, run: !!(window as W).__neural._session })), "...and the drawer opened again shows no run").toEqual({ drawer: true, run: false })
+        } else {
+          await j.clickByMouse("[data-pane-back]", "‹ Back"); await j.advance(500)
+          expect(await page.evaluate(() => ({ drawer: !!(window as W).__neural.deckShown, run: !!(window as W).__neural._session, view: (window as W).__neural._viewMode })), "‹ Back still ends the run: the drawer stays, on Explore, as on dev").toEqual({ drawer: true, run: false, view: "explore" })
+        }
+        expect(errors, "no page error").toEqual([])
+      })
+    }
+  })
+  test.describe(`a list run (${ctrl}), by touch, 390x844`, () => {
+    test.use({ hasTouch: true, isMobile: true, viewport: { width: 390, height: 844 } })
+    test(`${ctrl}: a tap on the strip leaves the drawer on the run; its ✕ still ends it (LAB ANSWER 9 a)`, async ({ page }) => {
+      const errors: string[] = []
+      page.on("pageerror", (e) => errors.push(e.message))
+      const j = journey(page)
+      const L = await listReady(page, j, true)
+      const r0 = await startRun(page, j, L, ctrl, true)
+      const n0 = await stagedN(page), f0 = await filedN(page)
+      const p = await stripPoint(page)
+      expect(p, "premise: a point of the map's strip beside the drawer, no control within a finger's reach").not.toBeNull()
+      await page.touchscreen.tap(...p!); await j.advance(300)
+      expect({ ...(await runOf(page, L.keys)), staged: (await stagedN(page)) - n0, filed: (await filedN(page)) - f0 },
+        `by touch: a tap on the strip leaves the drawer open on the run, its progress kept, nothing staged or filed (${ctrl})`).toEqual({ ...r0, staged: 0, filed: 0 })
+      await answerCard(page, j, true)
+      expect((await runOf(page, L.keys)), "the run goes on: the next answer counts, in place").toMatchObject({ drawer: true, run: true, rows: true, answered: 2 })
+      await hit(page, j, ".ng-explorer-close", "the drawer's ✕", true); await j.advance(500)
+      expect((await runOf(page, L.keys)).drawer, "the drawer's ✕ still ends the run: the drawer shuts, as on dev").toBe(false)
+      expect(errors, "no page error").toEqual([])
+    })
+  })
+}
+test.describe("a list run that has finished, and a deck over a run, by mouse, 1440x900", () => {
+  test.use({ viewport: { width: 1440, height: 900 } })
+  test("a finished list run keeps nothing: beside its end card a click on the bare map closes the drawer (LAB ANSWER 9 a)", async ({ page }) => {
+    const j = journey(page)
+    await j.boot("/")
+    await j.land("Mount Top")
+    await page.evaluate(() => (window as W).__neural.set("mcMode", "classic"))
+    // every card of Upa Escape learned, due in 9 days, but its first, due yesterday: one card to ask, and nothing new after it
+    const L = await page.evaluate(async () => {
+      const a = (window as W).__neural, n = a.nodes.find((x: W) => x.t === "Upa Escape"), k = a.deckKeyFor(n).key, id = a.newList("Upa, one card due")
+      a.addToList(n.id, id); a._listExpand().clear()
+      await a.hydrateDeck(k)
+      const today = a._epochDay(), qs = a._cardsOf(a.flashcards.decks[k]).filter((c: W) => c.q).map((c: W) => a.cardKey(c))
+      a.srs[k] = {}
+      qs.forEach((q: string, i: number) => { a.srs[k][q] = i ? [today + 9, 7, today - 5] : [today - 1, 7, today - 6] })
+      return { id, keys: [k] }
+    })
+    await j.clickByMouse(".ng-logo", "the drawer icon")
+    await page.evaluate(() => (window as W).__neural._ensureSystems())
+    await expect.poll(() => page.evaluate(() => !!(window as W).__neural.systems), { timeout: 20_000 }).toBe(true)
+    await hit(page, j, `[data-list-menu="${L.id}"]`, "the list's ⋮", false)
+    await hit(page, j, `[data-list-menu-open="${L.id}"] [data-list-menu-item="practice"]`, "Practice this list", false)
+    await expect.poll(() => page.evaluate(() => (window as W).__neural._session?.review?.phase), { timeout: 20_000 }).toBe("due")
+    await page.evaluate(() => { (window as W).__run = (window as W).__neural._session })
+    const p0 = await barePoint(page)
+    expect(p0, "premise: a point of bare map outside the drawer").not.toBeNull()
+    await page.mouse.click(...p0!); await j.advance(300)
+    expect(await runOf(page, L.keys), "while it asks, the run keeps its drawer: a click on the bare map leaves it").toMatchObject({ drawer: true, run: true, rows: true, answered: 0 })
+    await answerCard(page, j, false)
+    await expect(page.locator("[data-session-complete]"), "premise: the run finished, its end card shown").toBeVisible({ timeout: 10_000 })
+    const p = await barePoint(page)
+    expect(p, "premise: a point of bare map outside the drawer").not.toBeNull()
+    await page.mouse.click(...p!); await j.advance(300)
+    expect(await page.evaluate(() => !!(window as W).__neural.deckShown), "a finished list run keeps nothing: beside its end card a click on the bare map closes the drawer").toBe(false)
+  })
+  test("the Mastered deck opened over a list run is a deck as any: a click on the bare map closes the drawer (LAB ANSWER 9 a)", async ({ page }) => {
+    const j = journey(page)
+    const prep: Record<string, number> = {}
+    for (const l of UNIT1.lessons) prep[l.deckKey] = 3
+    const L = await listReady(page, j, false, { v: 2, prep, rec: { ...prep }, stage: {}, units: {}, belts: { won: {} }, days: {}, settings: {} })
+    await startRun(page, j, L, "Practice this list", false)
+    await j.clickByMouse(".ngAcctChip", "the badge"); await j.advance(200)
+    await j.clickByMouse("[data-menu-mastered]", "Mastered"); await j.advance(300)
+    const row = await page.evaluate(() => {
+      const card = (window as W).__neural.modalCardRef.current as HTMLElement
+      const r = [...card.querySelectorAll("div")].find((d) => (d as HTMLElement).style.cursor === "pointer") as HTMLElement | undefined
+      if (!r) return null
+      const b = r.getBoundingClientRect(); return [b.left + b.width / 2, b.top + b.height / 2] as [number, number]
+    })
+    expect(row, "premise: a Mastered row").not.toBeNull()
+    await page.mouse.click(...row!); await j.advance(600); await j.decksSettled(); await j.advance(200)
+    const d = await deckOf(page)
+    expect({ drawer: d.drawer, deck: d.deck, run: await page.evaluate(() => (window as W).__neural._session === (window as W).__run) }, "premise: the Mastered deck open, the list run still open under it")
+      .toEqual({ drawer: true, deck: true, run: true })
+    const bare = await barePoint(page)
+    expect(bare, "premise: a point of bare map outside the drawer").not.toBeNull()
+    await page.mouse.click(...bare!); await j.advance(300)
+    expect((await deckOf(page)).drawer, "the Mastered deck over a list run: a click on the bare map closes the drawer").toBe(false)
+  })
+})

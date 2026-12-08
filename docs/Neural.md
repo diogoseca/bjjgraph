@@ -93,7 +93,7 @@ desktop the map ends at half the window, or `NG_LIVE_ANSWER_ROOM` above its bott
 144px; it reads the window alone, so nothing moves when a question opens. Half of all cards need a scroll for their last
 answer (his ruling). **U90 note:** the asking line's text starts on the "Your moves" label's left edge. **U101 b, U103 a:** a position's How it works opens short, a hub on both text sections; Read more opens the rest in place, one way. Each tile's
 text is a centred 46ch column, except an article holding a wide table.
-The media slot is outside the prose measure. The reader and the legend end above the share cue in its corner;
+The media slot is outside the prose measure. Reader and legend end above the share cue;
 the account badge lives in the drawer. When the grid's width changes (Explore
 opening, a resize) and the article has scrolled above the reader's top, `layoutNow` keeps the text block nearest the
 reader's top, in either column, in place; at the arrival the stage holds still. A tile click does nothing; the node band, Moves and question
@@ -445,8 +445,8 @@ expired — the buttons still TALK: a clicked wrong answer takes the red mark (t
 exploratory red lets go), the green never moves, and none of it emits a beat or touches a
 ledger (`explore` in `_mcBlock`). A landing that asks nothing has no clock at all. The option cards' bottom bars are static — nothing on the hand drains. Deck warm-up takes the hand's first `NG_PREFETCH_CAP` cards
 
-The tray scrolls by wheel (`deltaX`; `deltaY` too unless the reader scrolls, #90) and mouse drag (touch: the platform). A drag
-past a few pixels suppresses the click, lest it play a card. One rAF owns `scrollLeft`: `_trayStop()` is called by a new grab, by `tweenScroll`
+The tray scrolls by wheel (`deltaX`; `deltaY` unless the reader scrolls, #90) and mouse drag (touch: native). A drag
+past a few px suppresses the click, lest it play a card. One rAF owns `scrollLeft`: `_trayStop()` is called by a new grab, by `tweenScroll`
 and by `clearOptions`.
 
 ### Resolution
@@ -712,7 +712,7 @@ the free width; game-control overlap paints beneath the pane. Phones retain the 
 retains its two columns. Closing restores the layout without resetting the card or reading position.
 
 **Pane law: the pane is manual-only.** Nothing in the roll loop opens or closes it; a click off it does (#25), a map
-press keeps the light (H1); on the bare map or in a live roll only that (U259, M2); not in Master the game, a checkpoint or a session's deck (U258, M1).
+press keeps the light (H1); on the bare map or in a live roll only that (U259, M2); not in Master the game, a checkpoint, a session's deck or a live list run (U258, M1, LAB ANSWER 9 a).
 **Open = the game stops. Close = it resumes, only if the pane stopped it**: one latch (`_paneAutoPaused`) in `applyDeckVisibility`
 (entry points set `deckOpen`). A hand-paused roll stays paused.
 Closing Settings through its backdrop keeps the pause while the drawer is open, including during a catch.

@@ -4346,8 +4346,15 @@ class Component extends DCLogic {
   // (`_inSession`: `studyFromSession` sets it, a cold deck included; the session's list, `openStudy` and every exit clear it): the
   // first cut read any deck while a session was open, so a deck opened from the badge over a System's review kept its drawer and a
   // place pressed beside it did nothing (the checker of PR #513's fixes; dev staged it). Read only while the drawer shows (`end`).
-  // Pinned by e2e/journeys/practice-map-press.spec.ts (a checkpoint, by mouse and by touch; a session's deck; a deck that is not one).
-  _keepDrawer() { const s = this._session; return !!(this._checkpoint || s && (s.practice || this._inSession)); }
+  // A LIST RUN KEEPS IT TOO (LAB ANSWER 9 a, the orchestrator, 8 Dec 2026: "A list run keeps the drawer exactly as a session deck
+  // does under M1 ...; Esc, the close button and Back still end it; on a phone a strip tap keeps it too"): a saved list's run,
+  // "Practice this list" or "Go through every card" (`openListSession`, `deckList`), WHILE IT ASKS (`asking`: `renderSession`
+  // drew its rows, not its loading, its empty state or its end card, so a finished run keeps nothing) and no other deck is over
+  // it (`_studyOpen`: the Mastered deck opened from the badge is a deck as any). Until it a click outside closed the drawer and
+  // the run went with it, where dev kept it on a computer (measured on both, 8 Dec 2026).
+  // Pinned by e2e/journeys/practice-map-press.spec.ts (a checkpoint, by mouse and by touch; a session's deck; a deck that is not one;
+  // a list run, each control, by mouse and by touch, a finished run and a deck over one).
+  _keepDrawer() { const s = this._session; return !!(this._checkpoint || s && (s.practice || this._inSession || s.deckList && s.asking && !this._studyOpen)); }
   // Does a System or Concept detail view own the Explore body right now? The SAME predicate
   // renderExplorer branches on (a live query outranks either), kept here so the chrome above
   // the list and the list itself cannot disagree about what is showing.
@@ -7970,7 +7977,7 @@ class Component extends DCLogic {
     this.deck = null; this.drillEntries = null; this._studyOpen = null; this._inSession = false;
     list.replaceChildren();
     this._miniReg = {}; this._sessionPaint = {}; this._openMini = null; this._openRow = null; this._focusRow = null;
-    this._sessionOpeners = [];
+    this._sessionOpeners = []; s.asking = false;   // true once its rows are drawn, below (a list run keeps its drawer: `_keepDrawer`)
     if (s.practice) { this._renderPractice(s, list); return; }
     // a list's due cards all answered: it goes on to its new cards (LISTDECK1), as Practice deals new only when nothing is due
     if (s.deckList && s.review && (s.review.day !== this._epochDay() || (s.review.more && this._gameplanProgress(s).complete))) { this._listDeckSnap(s); return; }
@@ -7990,7 +7997,7 @@ class Component extends DCLogic {
       const row = this._sessionRow(key, i, s, this.flashcards?.decks || {});
       wrap.appendChild(row.el); this._sessionOpeners.push(row.open);
     });
-    list.appendChild(wrap);
+    list.appendChild(wrap); s.asking = true;
     this._listDeckAllDoor(s, list);
     this._sessionOpeners[Math.max(0, Math.min(n - 1, s.idx || 0))]?.();
     const foot = this.drillFootRef.current;
@@ -10804,7 +10811,7 @@ class Component extends DCLogic {
     // UXLAB #25 (owner, 2026-12-04) reversed the desktop half: a click outside the drawer now closes it at any width (`attachInput`:
     // the map's tap router and the press-outside pair). This seam stays the phone's, whose tap is consumed.
     // U258 a (owner, 2026-12-07): never during Master the game: its drawer stays and its session goes on (the tap is consumed).
-    // M1 (7 Dec 2026): nor during a checkpoint or a session's deck (`_keepDrawer`, the one predicate of every closer).
+    // M1 (7 Dec 2026): nor during a checkpoint or a session's deck (`_keepDrawer`, the one predicate of every closer); LAB ANSWER 9 a: a list run.
     if (this.deckOpen && this.sbOffset() === 0 && !this._keepDrawer()) { this.setDeckOpen(false); this._session = null; this._sessionNodes = null; this._inSession = false; }
   }
   renderExplorer() {
@@ -25343,7 +25350,7 @@ class Component extends DCLogic {
           // it: before the reader's install nothing lies outside the drawer to press but the map (the page, its card, hand and film
           // come with it).
           // M1 (PR #513's independent reader; the orchestrator's ruling, 7 Dec 2026): and not while the drawer keeps (`_keepDrawer`:
-          // Master the game, a checkpoint, a session's deck), where a press on a place is a press on the map, as U258-R1 has it.
+          // Master the game, a checkpoint, a session's deck; a list run, LAB ANSWER 9 a), where a press on a place is a press on the map, as U258-R1 has it.
           // ONLY WHILE THAT DRAWER SHOWS (the checker of PR #513's fixes): Esc shuts the drawer and keeps its session or deck, and a
           // place pressed then did nothing at all until the session ended, where dev staged it (content-capstone.spec.ts, "Esc during
           // the capstone, then Master the game, then a place"; practice-map-press.spec.ts, a session's deck shut by Esc).
