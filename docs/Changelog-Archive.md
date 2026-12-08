@@ -25414,3 +25414,20 @@ before this round, and fixed or recorded); what they found closes each finding's
   during the drawer's glide; map-press-keeps-lit's row re-rendered under it), steadied: 21 of 21 over three repeats, the hover's
   mutant still red. Units 2,167 of 2,167. `npm run ci:validate -- --keep-going`: 27 of 29 (the actionlint pair, exit 127: no
   binary here).
+- **The syncs (8 Dec 2026).** Merged dev 5da7a4322 (PR #516) and e76171105 (PR #518, SLEEP1); renumbered 1.385.0, then 1.390.0. CI
+  run 47898072344's five reds on c86c6e24a, all green on this head: esc-leaves-roll:618 STALE SPEC (lab #25, U259 a, M2; the old
+  assertion's red is the run itself), restated to both presses; content-capstone:527 REAL BREAK (Master the game shut by Esc left
+  every place dead), fixed by the router's `deckShown` gate and pinned by practice-map-press by mouse and by touch;
+  opening-camera:311, :543, :576 STALE SPEC (U261 a), the old `px > rest + 4` false at 390 (26 vs 26.5), true at 1440 (38 vs 34),
+  now the heading's size. SLEEP1: each mover here checked against THE INVENTORY; only the key's 3 s had no waker, now asked through
+  `_within` (a `due`); the bar and the step above the cue ride `dom`, the drawer's close input then `pane`, the index's band and
+  fade write only a change, the labels are still at rest. map-sleeps claims 11 to 13 (the key on a sleeping map, the bar staying; a
+  map press closing the drawer, the slide back; an article and its index at rest), red under MK, MBAR, MPANE, MC, M14, MB and MF;
+  22 of 22. The sweep of e615af55e (every journey and the generated suite): 2,450 passed, 2 failed, 13 skipped; bundle-version:68
+  DEV RED (the local site's stamp, 1.383.0; green with it corrected), sidebar:395 a FLAKE of the test's (its wall-time wait let the
+  first landing put the bar away under WINBAR1), now read in one task, 10 of 10, its mutant red. The audit's silent four:
+  legend-search's wheel and mouse press at 1440x560 and its ghost-press claim back, seven harness rows retargeted and run (six red,
+  ghost-press-reopens-card its recorded non-kill), one new (red); its weaker four's old assertions run, outcomes in the specs.
+  Open: a list run shut by a map press on a computer, which dev keeps (not M1's two cases). Figures (dev e76171105): eager 395,689
+  B gzip (395,456), deferred 575,661 B raw (573,571; its ceiling set to it), first hand 448,068 B, core 414,998 B (447,794,
+  414,724). Units 2,188 of 2,188; `npm run ci:validate -- --keep-going` 27 of 29 (the actionlint pair).
