@@ -24976,3 +24976,46 @@ catches it and M17 (no wake in `startTravel`) 3 runs of 3. The survey (101 files
 passed, 7 gen 7 passed, units in ci:validate. **Bytes:** eager 395,382 B gzip (+1,349 on dev's 394,033; 4,618 under the
 action line), neural.js +3,823 B raw; deferred +9 B raw (the hover look's two waits, after inlining a clock local), over
 LISTDECK1's exact ceiling: SLEEP1 Q3. NOT gated: the runtime, paint, data and font wakers; the CSS window is UNGUARDED.
+
+**The independent reader of PR #518: MERGE AFTER FIXES** (reports/review-pr518.md). Each finding reproduced on the branch,
+then was fixed; none could show in CI, where every journey runs in test mode (`__NEURAL_TEST__`, set by the DSL's boot):
+`_fr` is null there and the camera's arrival hold is off.
+- H1. The hold RETURNED before the display write, the only place the pane's inset reaches the screen: at rest the desktop
+  drawer opened, the map stood still, then jumped 180 px at the next retarget. The hold now keeps its place and still
+  shows it at the frame's inset.
+- H2. A directed pose hands a target equal to itself (`_openingFrame` before the pick), so the opening's zoom read as
+  arrived from frame 2: held 1.3 s, then cut 1.9x. The camera's own step now counts beside the distance to go (one general
+  guard; a pose check beside it could not be proved by a mutant). It also ends a flight as dev does: the last flight frame
+  lands on the goal still stepping 0.33 px and used to stop dead there; now the spring carries it ~1.2 px past and back
+  over ~1.2 s, 44 to 67 frames after the last 0.05 px move, so the camera journey's bound went from 40 to 90 frames (the
+  law is in its header). I first blamed the CSS window, tried at 1.4 s in the same round; logging every mover per frame
+  showed the camera alone live, and the bundle from before the fixes passed 3 of 3.
+- M1. A paused lift was measured against 0, so a staged or paused board under a residual lift (0.75 to 85 px) drew 599 of
+  600 frames and never slept. The frozen lift is its own target now.
+- M3. The deferred runtime called `app._within`, which an app from before the deploy lacks, throwing on every hovered
+  paused frame. It falls back to the subtraction (+32 B deferred, SLEEP1 Q4).
+- M2, what a player DOES see (the orchestrator's ruling: keep it, show the owner): with `NG_AMBIENT_WAKES` false the orbs'
+  breath, the seat's glow and the dealt, lit and suggested rings stand still whenever nothing moves. Recorded at 1440x900,
+  a dealt hand at rest, 10 s each: /home/user/tmp-pw/sleep1/breath-before.webm (dev 5da7a4322: 10 different canvas
+  pictures in 10 one-second samples) and breath-after.webm (1, and 0 frames drawn). Keeping a slow breath (4 redraws a
+  second while a hand is dealt): a redraw is 1.4 ms of app work at 1440x900 and 6.5 ms on the slow-phone profile (390x631,
+  CPU 4x), ~6 and ~44 ms of main thread with the paint; 40 wakes in 10 s, each with its 3 calm frames, took 7% and 53% of
+  the main thread, where one frame a tick would be ~2% and ~18%; asleep, 0.
+- Lows taken: a waker run by the frame itself (`_again`) skipped the calm count, so one called every frame kept the map
+  awake; `pointerout` and `contextrestored` now wake it; the Win marker's snap is production only. Declined: a longer CSS
+  window (1.4 s is ~48 more whole-map frames per animation start, to spare a name under 0.7 s over a rising pop);
+  observing `<head>` and `<html>` (settings wake through `set()`, and a periodic writer there would keep the map awake);
+  the `_hides` and label-age caches (they age on `now`, the wall clock while asleep).
+- Checked: at rest, the boot board, a position's, a Principle's and a System's page and the drawer open drew 0 frames in 5
+  s and slept (after a move played, 4, then asleep); test mode, dev against the branch: SAME at all 12 steps; the 7
+  journeys naming what this round touched: 183 passed, 3 skipped by design.
+**Proof.** tests/camera_rest.test.mjs (12 tests, `_camStep` with `_fr` set; R1 to R4 red) and tests/hover_look.test.mjs
+(2; H-1 and H-2 red); map-sleeps.spec.ts gains five production-mode journeys (the opening, the drawer, a waker every
+frame, the restored context, the hover look's leave). **Mutants of the round, each red on the final tree:** R1 (the hold
+before the display write: no slide, 720 to 720), R2 (no step in the arrival: 70 frames held before the pick), MA (`_again`
+skips the count: never sleeps), MC (no `contextrestored` waker: no frame), MP (no `pointerout` waker: the look outlives 3
+s), M16b (`NG_CAM_REST_PX = 1e-6`: 171 frames against 90); M0, M15 and M16 again red; the clean spec 19 of 19 twice. The
+MP journey first survived: it waited only for sleep, and the look's camera lease, the hover label or `userActiveNow` ended
+the look on their own deadlines; it now starts from no deadline pending (`_dueT`). **Bytes:** eager 395,456 B gzip (4,544
+under the action line); neural.js 821,695 B raw (+179 for the round); deferred 573,571, 32 over the moved ceiling (M3's
+guard: SLEEP1 Q4, the payload gate's only red); the census app rows re-seeded.
