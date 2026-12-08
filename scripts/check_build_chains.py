@@ -2,7 +2,7 @@
 """NOT check_build_fingerprint.py (V's emitted-tree gate): compare the three step lists.
 
 Expand npm aliases/hooks and shell cwd changes, preserving order and duplicates. Compare
-root build with BOTH inline deploy chains; six explicitly named deploy-only checks are
+root build with BOTH inline deploy chains; seven explicitly named deploy-only checks are
 required, not silently discarded. Unknown shell grammar fails closed. This is a static
 chain contract, not a shell interpreter, an Actions simulator, or proof of emitted bytes.
 
@@ -44,11 +44,14 @@ def unique_mapping(loader, node, deep=False):
 
 UniqueLoader.add_constructor(yaml.resolver.BaseResolver.DEFAULT_MAPPING_TAG, unique_mapping)
 
-# These six validate the deployment environment or its built tree. Local build has
+# These validate the deployment environment or its built tree. Local build has
 # historically omitted them; retaining that distinction does not authorize deletion
 # from either deployment. Adding another exception requires a reason here and a spec.
 DEPLOY_ONLY = {
     ('python3', 'scripts/check_seo_parity.py', '--artifact-only'): 'SEO ratchet against the deployed tree',
+    # SITEMAP1 (v1.398.0): the sitemap's <lastmod> dates against the deploy's OWN checkout, whose
+    # fresh files are what made every date the deploy time. Spec: tests/sitemap_dates.test.mjs.
+    ('python3', 'scripts/check_sitemap_dates.py'): 'sitemap dates against the deploy checkout',
     ('python3', 'scripts/check_systems_payload.py'): 'resolved Systems payload',
     ('python3', 'scripts/check_affiliate_surface.py', '--built'): 'deploy referral state',
     ('python3', 'scripts/check_analytics_surface.py'): 'deploy PostHog environment',
@@ -681,7 +684,7 @@ def check(root):
             if headers in deploy and llms in deploy and not (deploy.index(headers) < deploy.index(seo) < deploy.index(llms)):
                 errors.append(f'{name}: SEO gate must stay between headers validation and llms emit')
             affiliate_interval(comparable, name)
-            print(f'{name}: compared {len(local)} local / {len(comparable)} deploy steps; 6 required deploy-only gates ({sum(required.values())} expanded commands)')
+            print(f'{name}: compared {len(local)} local / {len(comparable)} deploy steps; {len(DEPLOY_ONLY) + 1} required deploy-only gates ({sum(required.values())} expanded commands)')
             adjusted = baseline_deploy(local, comparable, name)
             if adjusted != local:
                 errors.append(f'{name}: build-chain divergence\n' + '\n'.join(difflib.unified_diff([label(c) for c in local], [label(c) for c in comparable], fromfile='package.json build (expanded)', tofile=name, lineterm='')))

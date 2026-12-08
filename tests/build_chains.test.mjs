@@ -15,7 +15,7 @@ import { spawnSync } from 'node:child_process'
 const gate = resolve('scripts/check_build_chains.py')
 const PROMOTION = 'node scripts/deploy_gate.mjs promotion'
 const shared = ['node emit.mjs', 'node forward.mjs', 'node share.mjs', 'python3 scripts/apply_affiliate_ref.py', 'python3 scripts/regenerate_agent_discovery.py', 'python3 scripts/apply_affiliate_ref.py', 'python3 scripts/check_payload_budget.py']
-const extras = ['cd source && python3 ../scripts/check_seo_parity.py --artifact-only && cd ..', 'python3 scripts/check_systems_payload.py', 'python3 scripts/check_affiliate_surface.py --built', 'python3 scripts/check_analytics_surface.py', 'node scripts/check_analytics_nokey.mjs', 'npm run test:curated']
+const extras = ['cd source && python3 ../scripts/check_seo_parity.py --artifact-only && cd ..', 'python3 scripts/check_sitemap_dates.py', 'python3 scripts/check_systems_payload.py', 'python3 scripts/check_affiliate_surface.py --built', 'python3 scripts/check_analytics_surface.py', 'node scripts/check_analytics_nokey.mjs', 'npm run test:curated']
 function fixture(fn) {
   const root = mkdtempSync(join(tmpdir(), 'build-chains-'))
   mkdirSync(join(root, '.github/workflows'), { recursive: true })
@@ -41,11 +41,11 @@ function fixture(fn) {
 }
 const step = (w, name) => w[name].jobs.deploy.steps.find(s => s.name === 'Build Quartz')
 function red(r, pattern) { assert.equal(r.status, 1, r.output); assert.match(r.output, pattern) }
-// Authored fixture: seven shared commands and six single-command deploy gates.
+// Authored fixture: seven shared commands and seven single-command deploy gates.
 // Compare complete lines so 70 cannot satisfy an expected count of 7.
 const fixtureChainSummaries = [
-  'deploy.yaml: compared 7 local / 7 deploy steps; 6 required deploy-only gates (6 expanded commands)',
-  'deploy-dev.yaml: compared 7 local / 7 deploy steps; 6 required deploy-only gates (6 expanded commands)',
+  'deploy.yaml: compared 7 local / 7 deploy steps; 7 required deploy-only gates (7 expanded commands)',
+  'deploy-dev.yaml: compared 7 local / 7 deploy steps; 7 required deploy-only gates (7 expanded commands)',
 ]
 function assertChainFixtureCounts(output) {
   const summaries = output.split(/\r?\n/).filter(line => line.includes(': compared '))
@@ -85,10 +85,10 @@ test('chain count control rejects deficient, excess and duplicate summaries', ()
     ['compared 7 local', 'compared 70 local'],
     ['/ 7 deploy', '/ 6 deploy'],
     ['/ 7 deploy', '/ 70 deploy'],
-    ['6 required', '5 required'],
-    ['6 required', '60 required'],
-    ['(6 expanded', '(5 expanded'],
-    ['(6 expanded', '(60 expanded'],
+    ['7 required', '6 required'],
+    ['7 required', '70 required'],
+    ['(7 expanded', '(6 expanded'],
+    ['(7 expanded', '(70 expanded'],
   ]) {
     assert.equal(output.split(before).length - 1, 2, `missing count-control anchor: ${before}`)
     assert.throws(() => assertChainFixtureCounts(output.replaceAll(before, after)), assert.AssertionError)

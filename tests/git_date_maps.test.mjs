@@ -518,3 +518,100 @@ test("native parse workers receive the authoritative programme date policy for e
     "Date transport coverage: 3 host maps, 2/2 worker pages, 2/2 worker threads, 2/2 dates, 1 merge-resolution date, 1 unchanged page, 0 fallback flags by programme policy",
   );
 });
+
+// SITEMAP1 (v1.398.0): a page's modified date is when its CONTENT changed. `X.md` and `X/<Role>.md`
+// are generated from `X.json`, so they take that JSON's last commit: a source edit the generator has
+// not re-rendered moves them, and a regeneration (a template change) does not. Every other page keeps
+// its own history. Publication is untouched. The transformer's `changed` (what the sitemap prints)
+// reads only that batched value: never the native reader, the filesystem or a future clock.
+// Mutants, each red here on v1.398.0: pageSource returns the page itself; the role rule drops its
+// exact-case set; the walk's JSON pathspec is removed (the collector throws, both maps go empty);
+// the scope leaves the cache key; `changed ||= batched` removed; the future guard removed;
+// `created ||= published` removed (created falls back to the file's birth time).
+// NON-KILL, by design: counting JSON additions as publication commits changes only the copy pass's
+// cost, never its dates (an added JSON has no Markdown record), so no assertion here can see it.
+test("SITEMAP1: generated pages take their source JSON's last commit; others keep their own", async (t) => {
+  const f = fixture(t);
+  const put = (name, text) => {
+    fs.mkdirSync(path.dirname(path.join(f.cwd, name)), { recursive: true });
+    fs.writeFileSync(path.join(f.cwd, name), text);
+  };
+  put("content/Pos.json", '{"v":1}\n');
+  put("content/Pos.md", "hub\n");
+  put("content/Pos/Top.md", "top\n");
+  put("content/Pos/top.md", "a lower-case survivor the generator does not write\n");
+  put("content/terms.md", "terms\n");
+  put("docs/Guide.json", '{"v":1}\n');
+  put("docs/Guide.md", "outside the content directory\n");
+  f.commit("add", 2020);
+  put("content/Pos.json", '{"v":2}\n');
+  put("docs/Guide.json", '{"v":2}\n');
+  f.commit("a source edit, not re-rendered yet", 2021);
+  put("content/Pos.md", "hub, new template\n");
+  put("content/Pos/Top.md", "top, new template\n");
+  put("content/Pos/top.md", "survivor edited\n");
+  f.commit("regenerate: a template change", 2022);
+  put("content/terms.md", "terms edited\n");
+  f.commit("hand edit", 2023);
+
+  const scoped = await api.gitDateMaps(path.join(f.cwd, "content"));
+  const whole = await maps(f.cwd);
+  const expected = {
+    "content/Pos.md": iso(2021),
+    "content/Pos/Top.md": iso(2021),
+    "content/Pos/top.md": iso(2022),
+    "content/terms.md": iso(2023),
+  };
+  assert.deepEqual(scoped.modified, { ...expected, "docs/Guide.md": iso(2020) },
+    "under the content directory a page takes its source's date; outside it, its own");
+  assert.deepEqual(whole.modified, { ...expected, "docs/Guide.md": iso(2021) },
+    "scoped to the whole repository, every page with a sibling JSON maps (the scope is in the cache key)");
+  for (const m of [scoped, whole]) {
+    assert.deepEqual(m.published, {
+      "content/Pos.md": iso(2020),
+      "content/Pos/Top.md": iso(2020),
+      "content/Pos/top.md": iso(2020),
+      "content/terms.md": iso(2020),
+      "docs/Guide.md": iso(2020),
+    }, "publication stays each page's own first appearance");
+  }
+
+  // Never backwards: unrelated history (a side branch, a merge, other pages) moves no date.
+  f.git("checkout", "-q", "-b", "side");
+  put("content/Other.md", "other\n");
+  f.commit("side work", 2024);
+  f.git("checkout", "-q", "main");
+  put("content/Another.md", "another\n");
+  f.commit("main work", 2024);
+  f.git("merge", "-q", "--no-ff", "-m", "merge side", "side");
+  put("content/Future.md", "a commit clock ahead of the build\n");
+  f.commit("clock ahead", 2099);
+  const later = await api.gitDateMaps(path.join(f.cwd, "content"));
+  for (const [page, date] of Object.entries(expected)) {
+    assert.equal(later.modified[page], date, `${page} moved without a change to its source`);
+  }
+
+  // The transformer: `changed` is the batched content date or nothing.
+  const transform = async (name) => {
+    const file = { cwd: path.join(f.cwd, "source"), data: { filePath: `../content/${name}` } };
+    await CreatedModifiedDate().markdownPlugins({
+      gitPublicationDates: later.published,
+      gitModifiedDates: later.modified,
+      gitModifiedDatesFromMerge: {},
+    })[0]()({}, file);
+    return file.data.dates;
+  };
+  const top = await transform("Pos/Top.md");
+  assert.equal(top.changed?.toISOString(), iso(2021), "a role page's sitemap date is its hub JSON's last commit");
+  assert.equal(top.modified.toISOString(), iso(2021), "and its modified date (JSON-LD, the visible line) agrees");
+  assert.equal(top.created.toISOString(), iso(2020), "created is the page's publication, not the checkout's birth time (tag listings)");
+  assert.equal((await transform("terms.md")).changed?.toISOString(), iso(2023));
+  assert.equal((await transform("Future.md")).changed, undefined, "a commit dated after the build is not a date");
+  put("content/Untracked.md", "not committed\n");
+  const untracked = await transform("Untracked.md");
+  assert.equal(untracked.changed, undefined, "an unknown history prints no date, not the file's mtime");
+  assert.ok(untracked.modified instanceof Date, "modified keeps its filesystem fallback (unchanged contract)");
+  console.log(
+    "SITEMAP1 coverage: 5 pages x 2 scopes, 3 source-mapped, 2 own, 1 out of scope, 4 unmoved by later history, 6 transformer cases",
+  );
+});

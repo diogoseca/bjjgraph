@@ -49,6 +49,10 @@
 //   - `contentIndex.ts`: `.slice(1, limit+1)`, i.e. a different ten       … kills "feed order"
 //   - `contentIndex.ts`: reverse the date comparator                      … kills "feed order"
 //   - `contentIndex.ts`: return -1 for equal dates (reverses ties)        … kills "feed order"
+//   - `contentIndex.ts`: date from `getDate()` (created) not `dates.changed` … kills "feed order"
+//     and "lastmod value" (SITEMAP1: the fixture's `created` is ONE checkout instant, as in CI)
+//   - `contentIndex.ts`: `dates.changed ?? new Date()`                   … kills "feed order" (the undated page tops the feed on the clock)
+//   - `contentIndex.ts`: `${content.date && …}` for <lastmod> or <pubDate> … kills "undated"
 //     NON-KILL, and the direction matters: returning +1 for equal dates SURVIVES. V8 uses
 //     insertion sort below ~22 elements, and a positive result for a tie means "leave it where
 //     it is", so that mutant is a behavioural no-op on ties. Only the -1 direction actually
@@ -140,6 +144,7 @@ import path from "node:path"
 
 const args = JSON.parse(process.env.BJJ_PROBE_ARGS)
 const emptyResources = { css: [], js: [] }
+const CHECKOUT = "2026-12-07T04:03:42.830Z"
 
 const mkctx = (o) => ({
   buildId: "emitter-filesystem-probe",
@@ -186,7 +191,9 @@ if (args.kind === "contentindex") {
   // reads only slug/frontmatter/text/links/description/dates off it — no AST, no render.
   const content = args.pages.map((p) => [
     null,
-    { data: { ...p, dates: p.created ? { created: new Date(p.created), modified: new Date(p.created), published: new Date(p.created) } : undefined } },
+    // SITEMAP1: created is one shared instant, as a fresh CI checkout's birth times are; only
+    // changed carries the page's own date. An emitter reading created sees nothing but ties.
+    { data: { ...p, dates: p.created ? { created: new Date(CHECKOUT), modified: new Date(CHECKOUT), published: new Date(p.created), changed: new Date(p.created) } : p.undated ? { created: new Date(CHECKOUT), modified: new Date(CHECKOUT) } : undefined } },
   ])
   const ctx = mkctx(args)
   ctx.cfg.configuration = realConfig.configuration
@@ -900,6 +907,17 @@ test("ContentIndex emits four artifacts, strips description/date from the JSON, 
     description: "description of the empty page",
     created: "2026-01-01T00:00:00.000Z",
   })
+  // SITEMAP1: a page whose content date is UNKNOWN, shaped as lastmod.ts leaves it (created and
+  // modified present, changed absent). It must print no <lastmod> — never the build clock, never
+  // the word "undefined" — and sort after every dated page, outside the feed's ten.
+  pages.push({
+    slug: "Section/Undated",
+    frontmatter: { title: "Undated", tags: [] },
+    text: "body of a page whose history is unknown",
+    links: [],
+    description: "description of the undated page",
+    undated: true,
+  })
 
   const { value } = probe(SNIPPET, {
     env: {
@@ -962,8 +980,9 @@ test("ContentIndex emits four artifacts, strips description/date from the JSON, 
   assert.equal(items, 10, "rssLimit is 10; the feed carried a different number of items")
 
   // WHICH TEN, AND IN WHAT ORDER. Requested by V, and the division of labour is the point:
-  // in production the feed's selection is genuinely nondeterministic, because the sort key is
-  // `created`, which on this host is the source file's checkout mtime (D-71) — so the whole-emit
+  // until v1.398.0 the feed's selection in production was genuinely nondeterministic, because the
+  // sort key was `created`, the source file's checkout birth time (D-71); it is now `changed`,
+  // the source's last commit (SITEMAP1) — and the whole-emit
   // differ has to normalise the RSS set and therefore stops being evidence for selection and
   // order. In a FIXTURE the dates are ours, so both are fully determined and assertable. That is
   // D-51 exactly: where the differ cannot see it, the fixture is the gate.
@@ -1031,7 +1050,20 @@ test("ContentIndex emits four artifacts, strips description/date from the JSON, 
   // (Do not assert on the literal: it renders "undefined", not "false", and the golden contains
   // neither — a `!includes("false")` check is green against the very mutant it names.)
   const lastmods = (value.sitemap.match(/<lastmod>/g) ?? []).length
-  assert.equal(lastmods, locs, "a <loc> lost its <lastmod>; the date was stripped before the sitemap was generated")
+  const dated = pages.filter((p) => p.created).length
+  assert.ok(dated > 0 && dated === locs - 1, "coverage floor: the fixture lost its dated pages or its undated one")
+  assert.equal(lastmods, dated, "a dated <loc> lost its <lastmod> (the date was stripped before the sitemap was generated), or the undated page gained one")
+
+  // SITEMAP1, "lastmod value": the date printed is the page's CONTENT date, not `created` (one
+  // checkout instant for every page here, as on a fresh CI checkout).
+  const urlOf = (slug) =>
+    value.sitemap.match(new RegExp(`<url>\\s*<loc>https://bjjgraph\\.org/${slug}</loc>([\\s\\S]*?)</url>`))?.[1]
+  assert.match(urlOf("Section/Page-08") ?? "", /<lastmod>2026-09-01T00:00:00\.000Z<\/lastmod>/, "Page-08's <lastmod> is not its content date")
+  // SITEMAP1, "undated": absent stays absent.
+  const undatedEntry = urlOf("Section/Undated")
+  assert.ok(undatedEntry !== undefined, "coverage floor: the undated page is missing from the sitemap")
+  assert.doesNotMatch(undatedEntry, /lastmod|undefined/, "the undated page printed a <lastmod> or a bare word")
+  assert.doesNotMatch(value.sitemap + value.rss, /undefined/, "a missing date rendered as the word undefined")
 
   // The gzip is a real gzip OF THE JUST-WRITTEN JSON, and it is deterministic: node's zlib writes
   // MTIME=0 into the header, which is why two builds of identical source produce identical bytes.

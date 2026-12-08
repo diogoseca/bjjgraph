@@ -1,7 +1,6 @@
 import { Root } from "hast"
 import { track } from "./emitLedger"
 import { GlobalConfiguration } from "../../cfg"
-import { getDate } from "../../components/Date"
 import { escapeHTML } from "../../util/escape"
 import { FilePath, FullSlug, SimpleSlug, joinSegments, simplifySlug } from "../../util/path"
 import { QuartzEmitterPlugin } from "../types"
@@ -46,7 +45,7 @@ function generateSiteMap(cfg: GlobalConfiguration, idx: ContentIndex): string {
   const base = cfg.baseUrl ?? ""
   const createURLEntry = (slug: SimpleSlug, content: ContentDetails): string => `<url>
     <loc>https://${joinSegments(base, encodeURI(slug))}</loc>
-    ${content.date && `<lastmod>${content.date.toISOString()}</lastmod>`}
+    ${content.date ? `<lastmod>${content.date.toISOString()}</lastmod>` : ""}
   </url>`
   const urls = Array.from(idx)
     .map(([slug, content]) => createURLEntry(simplifySlug(slug), content))
@@ -62,7 +61,7 @@ function generateRSSFeed(cfg: GlobalConfiguration, idx: ContentIndex, limit?: nu
     <link>https://${joinSegments(base, encodeURI(slug))}</link>
     <guid>https://${joinSegments(base, encodeURI(slug))}</guid>
     <description>${content.richContent ?? content.description}</description>
-    <pubDate>${content.date?.toUTCString()}</pubDate>
+    ${content.date ? `<pubDate>${content.date.toUTCString()}</pubDate>` : ""}
   </item>`
 
   const items = Array.from(idx)
@@ -106,7 +105,15 @@ export const ContentIndex: QuartzEmitterPlugin<Partial<Options>> = (opts) => {
         const linkIndex: ContentIndex = new Map()
         for (const [tree, file] of content) {
           const slug = file.data.slug!
-          const date = getDate(ctx.cfg.configuration, file.data) ?? new Date()
+          // SITEMAP1 (v1.398.0): the sitemap's <lastmod> and the feed's <pubDate> are when the
+          // page's content last changed (lastmod.ts `changed`: its source JSON's last commit).
+          // They read `getDate` (defaultDateType "created") until now, and `created` is only ever
+          // the file's BIRTH TIME: on a fresh CI checkout every page was born in the same second,
+          // so all 4,547 production <lastmod> values fell inside the 0.77 s the deploy's checkout
+          // spent writing files (7 Dec 2026, 04:03:42.830 to 43.601 UTC). Absent stays absent:
+          // the old `?? new Date()` printed the build clock, and a missing date printed the word
+          // "undefined" inside <lastmod>. Gated by scripts/check_sitemap_dates.py in both deploys.
+          const date = file.data.dates?.changed
           if (opts?.includeEmptyFiles || (file.data.text && file.data.text !== "")) {
             linkIndex.set(slug, {
               title: file.data.frontmatter?.title!,
