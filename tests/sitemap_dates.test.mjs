@@ -5,23 +5,27 @@
 // each check is proven to fire on its own and to stay quiet on the honest shapes beside it.
 //
 //   collapse        every date in one second after HEAD: the production sitemap of 7 Dec 2026
-//                   (4,547 values in 04:03:42.830-43.601, HEAD 04:02:41) — red three ways
+//                   (4,547 values in 04:03:42.830-43.601, HEAD 04:02:41) — red on DISTINCT_DAYS and
+//                   AFTER_HEAD
 //   partial leak    honest dates plus 5% on the checkout clock: ONLY AFTER_HEAD sees it, which is
-//                   why that check exists and a share cap alone is not enough
-//   honest bulk     93% of pages changed on the build day by a commit before HEAD (the 26 May 2026
-//                   shape, 92.9%) — must PASS: a small build-day cap would have failed 7 real days
-//   shallow         no dates at all (the history the build could not read) — red on DATED_SHARE
-//   empty / future / invalid — red on URLS / FUTURE / INVALID
+//                   why that check exists and a spread check alone is not enough
+//   deploy-day bulk 4,525 of 4,547 pages changed on the build day by a commit before HEAD (a
+//                   corpus-wide commit, then a deploy) — must PASS: round 1's build-day cap failed
+//                   it, and nothing in a sitemap alone tells it from a collapse
+//   no lastmod      a sitemap that prints no dates — red on DATED_SHARE
+//   empty / future / invalid / git cannot date HEAD — red on URLS / FUTURE / INVALID / HEAD_TIME
 //
 // The real production sitemap is the red proof recorded in docs/Changelog-Archive.md (v1.398.0);
 // it is not committed (638 KB), so the collapse shape below reproduces its numbers instead.
 //
 // MUTANTS THAT MUST TURN THIS FILE RED (each run on v1.398.0):
 //   - `dt > head` → `dt > now` in AFTER_HEAD                          … kills "partial leak"
-//   - MAX_BUILD_DAY_SHARE = 0.10 (the "small share" first proposed)    … kills "honest bulk"
-//   - MIN_DISTINCT_DAYS = 1                                            … kills "collapse" (count of FAILs)
-//   - `if not mod: continue` → count an undated URL as dated           … kills "shallow"
+//   - a build-day share cap of 95% put back                           … kills "deploy-day bulk"
+//   - MIN_DISTINCT_DAYS = 1                                            … kills "collapse" (the FAIL list)
+//   - `if not mod: continue` → count an undated URL as dated           … kills "no lastmod"
 //   - drop the URLS floor                                              … kills "empty"
+//   - head_time() answers the clock when git fails                     … kills "git cannot date HEAD"
+//   - drop the FUTURE check, or the INVALID check                      … kills "future / invalid"
 import test from "node:test"
 import assert from "node:assert/strict"
 import { mkdtempSync, rmSync, writeFileSync } from "node:fs"
@@ -76,15 +80,15 @@ test("an honest sitemap passes and says what it counted", () => {
   assert.match(r.out, /^PASS sitemap dates/m)
 })
 
-test("collapse: the 7 Dec production shape is red on days, build-day share and after-HEAD", () => {
+test("collapse: the 7 Dec production shape is red on days and after-HEAD", () => {
   const collapse = Array.from({ length: N }, (_, i) =>
     new Date(Date.parse("2026-12-07T04:03:42.830Z") + Math.round((i * 771) / N)).toISOString(),
   )
   const r = run(collapse)
   assert.equal(r.status, 1, r.out)
-  assert.deepEqual(fails(r.out), ["DISTINCT_DAYS", "BUILD_DAY_SHARE", "AFTER_HEAD"], r.out)
+  assert.deepEqual(fails(r.out), ["DISTINCT_DAYS", "AFTER_HEAD"], r.out)
+  assert.match(r.out, /DISTINCT_DAYS 1 < 5/)
   assert.match(r.out, /AFTER_HEAD 4547 dates later than HEAD's commit/)
-  assert.match(r.out, /BUILD_DAY_SHARE 4547\/4547 on 2026-12-07 = 100\.00% > 95%/)
 })
 
 test("partial leak: 5% on the checkout clock is red on AFTER_HEAD alone", () => {
@@ -94,14 +98,16 @@ test("partial leak: 5% on the checkout clock is red on AFTER_HEAD alone", () => 
   assert.deepEqual(fails(r.out), ["AFTER_HEAD"], r.out)
 })
 
-test("honest bulk edit: 93% on the build day, all before HEAD, passes", () => {
-  const bulk = honest.map((d, i) => (i % 100 < 93 ? "2026-12-07T01:00:00Z" : d))
+test("deploy-day bulk: a commit before HEAD that dates 4,525 of 4,547 pages on the build day passes", () => {
+  const bulk = honest.map((d, i) => (i < 4525 ? "2026-12-07T02:10:00Z" : d))
   const r = run(bulk)
   assert.equal(r.status, 0, r.out)
-  assert.match(r.out, /build day 2026-12-07: 93\.\d\d%/)
+  assert.match(r.out, /largest days \[\('2026-12-07', 4525\)/)
+  assert.match(r.out, /on (\d+) UTC days/)
+  assert.ok(Number(r.out.match(/on (\d+) UTC days/)[1]) >= 5, r.out)
 })
 
-test("shallow history: undated pages print no date and the gate is red on DATED_SHARE", () => {
+test("no lastmod: a sitemap that prints no dates is red on DATED_SHARE", () => {
   const r = run(Array.from({ length: N }, () => undefined))
   assert.equal(r.status, 1, r.out)
   assert.ok(fails(r.out).includes("DATED_SHARE"), r.out)
@@ -133,6 +139,14 @@ test("without --head-time the gate reads HEAD from git and fails if it cannot", 
     const r = spawnSync("python3", [GATE, "--sitemap", file], { encoding: "utf8" })
     assert.equal(r.status, 0, r.stdout + r.stderr)
     assert.match(r.stdout, /after HEAD \(20\d\d-/)
+    // git cannot answer: a named FAIL and exit 1, never a skip, never a traceback.
+    const broken = spawnSync("python3", [GATE, "--sitemap", file], {
+      encoding: "utf8",
+      env: { ...process.env, GIT_DIR: join(dir, "no-such-repo") },
+    })
+    assert.equal(broken.status, 1, broken.stdout + broken.stderr)
+    assert.match(broken.stdout, /^FAIL HEAD_TIME git could not date HEAD/m)
+    assert.doesNotMatch(broken.stderr, /Traceback/)
   } finally {
     rmSync(dir, { recursive: true, force: true })
   }

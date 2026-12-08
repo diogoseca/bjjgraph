@@ -20,7 +20,6 @@ const UNTRACKED_WARN_LIMIT = 5
 // Each parser worker loads this module once, even though it creates a transformer per
 // chunk. Report the missing provenance once rather than once for every undated page.
 let reportedMissingPublicationDate = false
-let reportedMissingChangeDate = false
 
 // libgit2 pathspecs are always "/"-separated. `fullFp` below is assembled with `path.posix.join`,
 // so this is a no-op on posix and repairs the mixed separators on Windows.
@@ -56,11 +55,6 @@ export const CreatedModifiedDate: QuartzTransformerPlugin<Partial<Options>> = (u
             let created: MaybeDate = undefined
             let modified: MaybeDate = undefined
             let published: MaybeDate = undefined
-            // SITEMAP1: when the page's CONTENT last changed: authored, or the batched walk's
-            // date (its source JSON's last commit, util/publication.ts `pageSource`). Never the
-            // native per-file reader, the filesystem or the clock: absent means unknown, and the
-            // sitemap then prints no <lastmod> rather than a false one.
-            let changed: MaybeDate = undefined
 
             const fp = file.data.filePath!
             const fullFp = path.isAbsolute(fp) ? fp : path.posix.join(file.cwd, fp)
@@ -74,9 +68,6 @@ export const CreatedModifiedDate: QuartzTransformerPlugin<Partial<Options>> = (u
                 modified ||= file.data.frontmatter.lastmod as MaybeDate
                 modified ||= file.data.frontmatter.updated as MaybeDate
                 modified ||= file.data.frontmatter["last-modified"] as MaybeDate
-                changed ||= (file.data.frontmatter.lastmod ||
-                  file.data.frontmatter.updated ||
-                  file.data.frontmatter["last-modified"]) as MaybeDate
                 published ||= (file.data.frontmatter.publishDate ??
                   file.data.frontmatter.date) as MaybeDate
               } else if (source === "git") {
@@ -140,12 +131,6 @@ export const CreatedModifiedDate: QuartzTransformerPlugin<Partial<Options>> = (u
                   const dates = ctx.gitPublicationDates ?? (await gitPublicationDates(repoWorkdir))
                   published = dates[gitFp]
                 }
-                // SITEMAP1 (v1.398.0): a page was CREATED when it was first published. Until now
-                // only the filesystem set `created`, so it was the file's birth time: on a fresh
-                // CI checkout, the deploy's second for every page. The sitemap printed it (now
-                // `changed`), and the 73 tag pages still list it (PageList, defaultDateType
-                // "created"). An untracked file keeps the filesystem tier's birth time.
-                created ||= published
 
                 try {
                   // D-202/D-195: the driver walks git ONCE for the whole corpus and hands the
@@ -186,7 +171,6 @@ export const CreatedModifiedDate: QuartzTransformerPlugin<Partial<Options>> = (u
                     ctx.gitModifiedDates && !ctx.gitModifiedDatesFromMerge?.[gitFp]
                       ? ctx.gitModifiedDates[gitFp]
                       : undefined
-                  changed ||= batched
                   modified ||= batched ?? (await repo.getFileLatestModifiedDateAsync(gitFp))
                 } catch {
                   // With the path right, the only cause left is a file git genuinely does not
@@ -221,22 +205,10 @@ export const CreatedModifiedDate: QuartzTransformerPlugin<Partial<Options>> = (u
                   `article:published_time and datePublished (reported once per worker)`,
               )
             }
-            // Never a future date: a commit clock ahead of this build is not evidence.
-            const changeDate = coerceDate(fp, changed)
-            const knownChange =
-              changeDate && changeDate.getTime() <= Date.now() ? changeDate : undefined
-            if (!knownChange && !reportedMissingChangeDate) {
-              reportedMissingChangeDate = true
-              console.log(
-                `Content dates: no authored or batched Git date${changeDate ? " in the past" : ""} ` +
-                  `for ${fp}; undated pages print no sitemap <lastmod> (reported once per worker)`,
-              )
-            }
             file.data.dates = {
               created: coerceDate(fp, created) ?? new Date(),
               modified: coerceDate(fp, modified) ?? new Date(),
               published: publicationDate,
-              changed: knownChange,
             }
           }
         },
@@ -251,7 +223,6 @@ declare module "vfile" {
       created: Date
       modified: Date
       published?: Date
-      changed?: Date
     }
   }
 }

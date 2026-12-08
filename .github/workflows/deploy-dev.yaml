@@ -184,12 +184,12 @@ jobs:
       - name: No person's name in clip credits, structured data or the served payload
         run: npm run validate:no-names:built
 
-      # SITEMAP1 (v1.398.0): every <lastmod> must say when its page's content changed (its source JSON's last
-      # commit), never this checkout. Until v1.398.0 all 4,547 were the second this job's checkout wrote the files,
-      # because the sitemap printed each file's birth time. It fails on a single day, more than 95% on the build
-      # day, any date later than the built commit or the clock, under 99% of URLs dated, or fewer than 4,000 URLs,
-      # and needs the full history this job checks out (fetch-depth: 0). Deploy-only (scripts/check_build_chains.py).
-      - name: Sitemap dates say when each page changed (gate)
+      # SITEMAP1 (v1.398.0): every <lastmod> must be a real commit date (the page's own last commit, the date its
+      # dateModified prints), never this checkout. Until v1.398.0 all 4,547 were the second this job's checkout wrote
+      # the files, because the sitemap printed each file's birth time. It fails on any date later than the built
+      # commit or the clock, fewer than 5 UTC days, under 99% of URLs dated, or fewer than 4,000 URLs, and needs the
+      # full history this job checks out (fetch-depth: 0). Deploy-only (scripts/check_build_chains.py).
+      - name: Sitemap dates are real commit dates (gate)
         run: python3 scripts/check_sitemap_dates.py
 
       # Every displayed placeholder fails, with or without a configured ref.

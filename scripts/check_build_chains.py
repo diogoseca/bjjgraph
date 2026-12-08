@@ -9,7 +9,7 @@ chain contract, not a shell interpreter, an Actions simulator, or proof of emitt
 PyYAML is NEW: the shared developer box already has it, CI need not. A missing import is
 fatal. Every workflow job invoking this gate (directly, via build, or via its unit spec)
 must first install PyYAML; check that provisioning here too. No requirements.txt is implied.
-Inputs: root/source package.json, both deploy workflows, all workflow gate call sites.
+Inputs: root/source package.json, both deploy workflows, e2e-full.yml's PR build gates, all workflow gate call sites.
 """
 from __future__ import annotations
 import argparse
@@ -646,6 +646,45 @@ def baseline_deploy(local, deploy, context):
     return result
 
 
+# THE PR BUILD RUNS THE SITEMAP GATE TOO (v1.398.0, SITEMAP1). e2e-full.yml's build job runs it on the PR's own CI
+# build, so a change that breaks the sitemap's dates goes red before it merges, not at the next deploy. Nothing else
+# read that call site (this file compared only the two deploy chains), so deleting or disabling the step passed every
+# gate. Guarded here as the deploys are: exactly once in the workflow, in the job that owns PR_BUILD_STEP and after it,
+# conditioned on that build's success exactly as written, never ignored, from the repository root, and still expanding
+# to the gate itself. Pinned by tests/build_chains.test.mjs.
+PR_BUILD_STEP = 'site-build'
+PR_BUILD_IF = "${{ !cancelled() && steps.site-build.outcome == 'success' }}"
+PR_BUILD_GATES = {('python3', 'scripts/check_sitemap_dates.py'): ('npm run validate:sitemap-dates', ('check_sitemap_dates', 'validate:sitemap-dates'))}
+
+
+def pr_build_gates(root):
+    path = root / '.github/workflows/e2e-full.yml'
+    workflow = load_workflow(path)
+    jobs = workflow['jobs']
+    owners = [name for name, job in jobs.items() if any(s.get('id') == PR_BUILD_STEP for s in job.get('steps') or [])]
+    if len(owners) != 1:
+        raise ContractError(f'{path.name}: expected exactly one job with a step id {PR_BUILD_STEP!r}, found {len(owners)}')
+    for args, (body, tokens) in PR_BUILD_GATES.items():
+        gate = shlex.join(args)
+        sites = [(name, i, s) for name, job in jobs.items() for i, s in enumerate(job.get('steps') or [])
+                 if any(t in str(s.get('run', '')) for t in tokens)]
+        if len(sites) != 1:
+            raise ContractError(f'{path.name}: the PR build gate {gate} must run exactly once; found {len(sites)}')
+        name, i, s = sites[0]
+        steps = jobs[name]['steps']
+        build = next(k for k, x in enumerate(steps) if x.get('id') == PR_BUILD_STEP) if name == owners[0] else None
+        if build is None or i <= build:
+            raise ContractError(f'{path.name}: the PR build gate {gate} must run after {PR_BUILD_STEP!r}, in its job')
+        cwd = s.get('working-directory', jobs[name].get('defaults', {}).get('run', {}).get('working-directory', '.'))
+        if str(s['run']).strip() != body or s.get('if') != PR_BUILD_IF or s.get('continue-on-error') or rel('.', cwd) != '.':
+            raise ContractError(f'{path.name}: the PR build gate must read {body!r} under if {PR_BUILD_IF!r}, '
+                                f'unignored, from the repository root')
+        if [c[1] for c in commands(root, body)] != [args]:
+            raise ContractError(f'{path.name}: {body!r} no longer expands to {gate}')
+    print(f'{path.name}: {len(PR_BUILD_GATES)} PR build gate(s) after {PR_BUILD_STEP!r}: '
+          + ', '.join(shlex.join(a) for a in PR_BUILD_GATES))
+
+
 def check(root):
     errors = []
     local = commands(root, 'npm run build')
@@ -690,6 +729,10 @@ def check(root):
                 errors.append(f'{name}: build-chain divergence\n' + '\n'.join(difflib.unified_diff([label(c) for c in local], [label(c) for c in comparable], fromfile='package.json build (expanded)', tofile=name, lineterm='')))
         except ContractError as exc:
             errors.append(str(exc))
+    try:
+        pr_build_gates(root)
+    except ContractError as exc:
+        errors.append(str(exc))
     try:
         provisioning(root)
     except ContractError as exc:

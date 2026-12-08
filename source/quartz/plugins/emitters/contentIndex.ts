@@ -101,19 +101,25 @@ export const ContentIndex: QuartzEmitterPlugin<Partial<Options>> = (opts) => {
     async emit(ctx, content, _resources) {
       return track("ContentIndex", async () => {
         const cfg = ctx.cfg.configuration
+        const buildTime = Date.now()
         const emitted: FilePath[] = []
         const linkIndex: ContentIndex = new Map()
         for (const [tree, file] of content) {
           const slug = file.data.slug!
-          // SITEMAP1 (v1.398.0): the sitemap's <lastmod> and the feed's <pubDate> are when the
-          // page's content last changed (lastmod.ts `changed`: its source JSON's last commit).
-          // They read `getDate` (defaultDateType "created") until now, and `created` is only ever
-          // the file's BIRTH TIME: on a fresh CI checkout every page was born in the same second,
-          // so all 4,547 production <lastmod> values fell inside the 0.77 s the deploy's checkout
-          // spent writing files (7 Dec 2026, 04:03:42.830 to 43.601 UTC). Absent stays absent:
-          // the old `?? new Date()` printed the build clock, and a missing date printed the word
-          // "undefined" inside <lastmod>. Gated by scripts/check_sitemap_dates.py in both deploys.
-          const date = file.data.dates?.changed
+          // SITEMAP1 (v1.398.0): the sitemap's <lastmod> and the feed's <pubDate> print the page's
+          // `modified` date, the same value JSON-LD dateModified, article:modified_time and the
+          // visible "Last updated" line already print (lastmod.ts: the page's own last commit,
+          // from the driver's one Git walk). They read `getDate` (defaultDateType "created") until
+          // now, and `created` is only ever the file's BIRTH TIME: on a fresh CI checkout every
+          // page was born in the same second, so all 4,547 production <lastmod> values fell inside
+          // the 0.77 s the deploy's checkout spent writing files (7 Dec 2026, 04:03:42.830 to
+          // 43.601 UTC). A date after this build (a commit whose clock ran ahead) is not evidence:
+          // the sitemap and the feed print none. dateModified still prints it, as on dev, because
+          // that is lastmod.ts's choice and lastmod.ts is a frozen file. Absent stays absent: the
+          // old `?? new Date()` printed the build clock, and a missing date printed the word
+          // "undefined". Gated by scripts/check_sitemap_dates.py in both deploys and e2e-full.
+          const modified = file.data.dates?.modified
+          const date = modified && modified.getTime() <= buildTime ? modified : undefined
           if (opts?.includeEmptyFiles || (file.data.text && file.data.text !== "")) {
             linkIndex.set(slug, {
               title: file.data.frontmatter?.title!,

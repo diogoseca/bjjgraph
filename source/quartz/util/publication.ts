@@ -1,5 +1,4 @@
 import { execFile } from "node:child_process"
-import fs from "node:fs"
 import path from "node:path"
 import { promisify } from "node:util"
 
@@ -13,33 +12,6 @@ export interface GitDateMaps {
 
 const pending = new Map<string, Promise<GitDateMaps>>()
 const emptyDates = (): GitDateMaps => ({ published: {}, modified: {}, modifiedFromMerge: {} })
-
-// SITEMAP1 (v1.398.0): the role pages scripts/regenerate_md_from_json.py writes beside a
-// hub JSON (`_ROLE_PAGES` there): `X.json` renders `X.md` and `X/<Role>.md`. Exact case on
-// purpose: lower-case `top.md` / `bottom.md` survivors are not written by the generator, so
-// they keep their own history.
-const ROLE_PAGES = new Set(["Top.md", "Bottom.md", "Attacker.md", "Defender.md"])
-
-/**
- * The tracked file a page's CONTENT comes from: `X.md` and `X/<Role>.md` are generated from
- * `X.json`, so that JSON's last commit is when the page last changed. A regeneration rewrites
- * every `.md` wholesale (a template change restamps 1,310 pages whose source did not move), and
- * a JSON edit the generator has not re-rendered yet is still a change to the page the app reads.
- * Any other page (terms, privacy, the category hubs, the home page) is its own source.
- * Only pages under `scope` (the content directory, repo-relative; "" = the whole repo) map.
- */
-export function pageSource(page: string, tracked: Set<string>, scope: string): string {
-  if (!page.endsWith(".md") || (scope && !page.startsWith(scope + "/"))) return page
-  const sibling = page.slice(0, -3) + ".json"
-  if (tracked.has(sibling)) return sibling
-  const slash = page.lastIndexOf("/")
-  const dir = page.slice(0, Math.max(slash, 0))
-  if (slash > 0 && dir !== scope && ROLE_PAGES.has(page.slice(slash + 1))) {
-    const hub = dir + ".json"
-    if (tracked.has(hub)) return hub
-  }
-  return page
-}
 
 async function git(cwd: string, args: string[], input?: string): Promise<string> {
   if (input === undefined) {
@@ -76,23 +48,15 @@ async function git(cwd: string, args: string[], input?: string): Promise<string>
  * No filesystem or clock fallback. Shallow/unavailable history is unknown. Preparation
  * runs once before parser workers and its immutable lookup is passed to each worker.
  */
-async function collect(cwd: string, head: string, scope: string): Promise<GitDateMaps> {
+async function collect(cwd: string, head: string): Promise<GitDateMaps> {
   const started = performance.now()
   if ((await git(cwd, ["rev-parse", "--is-shallow-repository"])).trim() === "true") {
     console.log("Git date history is shallow; both derived date maps stay absent")
     return emptyDates()
   }
-  const tree = (await git(cwd, ["ls-tree", "-rz", "--name-only", head])).split("\0")
-  const paths = tree.filter((name) => name.endsWith(".md"))
-  // SITEMAP1: one walk covers the pages AND their source JSON. `modified` stays keyed by page;
-  // its value is the page's SOURCE's last commit (pageSource above). Publication is unchanged:
-  // only Markdown additions feed the copy-detection pass below.
-  const trackedFiles = new Set(tree)
-  const sources = new Map<string, string>()
-  for (const page of paths) {
-    const source = pageSource(page, trackedFiles, scope)
-    if (source !== page) sources.set(page, source)
-  }
+  const paths = (await git(cwd, ["ls-tree", "-rz", "--name-only", head]))
+    .split("\0")
+    .filter((name) => name.endsWith(".md"))
   const changes = await git(cwd, [
     "log",
     "--topo-order",
@@ -104,31 +68,13 @@ async function collect(cwd: string, head: string, scope: string): Promise<GitDat
     head,
     "--",
     "*.md",
-    scope ? `:(glob)${scope}/**/*.json` : "*.json",
   ])
-  const history = modificationDatesFromHistory(changes, [...paths, ...new Set(sources.values())])
-  const { additionCommits } = history
-  const modified: Record<string, string> = {}
-  const modifiedFromMerge: Record<string, true> = {}
-  let fromSource = 0
-  for (const page of paths) {
-    const source = sources.get(page) ?? page
-    if (!Object.hasOwn(history.modified, source)) continue
-    modified[page] = history.modified[source]
-    if (history.modifiedFromMerge[source]) modifiedFromMerge[page] = true
-    if (source !== page) fromSource += 1
-  }
-  console.log(
-    `Page content dates: ${fromSource} of ${Object.keys(modified).length} dated pages take ` +
-      `their source JSON's last commit (${sources.size} pages have one)`,
+  const { modified, modifiedFromMerge, additionCommits } = modificationDatesFromHistory(
+    changes,
+    paths,
   )
-  if (sources.size && !fromSource) {
-    // Absence must not read as success: pages with a source and no source date is the
-    // shape of a pathspec that matched nothing.
-    throw new Error(`${sources.size} pages have a source JSON but none has a Git date`)
-  }
   if (!additionCommits.length) return { published: {}, modified, modifiedFromMerge }
-  const lineage = await git(
+  const history = await git(
     cwd,
     [
       "-c",
@@ -149,7 +95,7 @@ async function collect(cwd: string, head: string, scope: string): Promise<GitDat
     ],
     additionCommits.join("\n") + "\n",
   )
-  const dates = publicationDatesFromHistory(lineage, paths)
+  const dates = publicationDatesFromHistory(history, paths)
   console.log(
     `Publication history: ${Object.keys(dates).length}/${paths.length} Markdown paths, ` +
       `${new Set(Object.values(dates)).size} publication timestamps; ` +
@@ -193,9 +139,7 @@ function modificationDatesFromHistory(history: string, paths: string[]) {
         // Keep this inside the selection guard: an older merge must not taint a later edit.
         if (token.length > 1) modifiedFromMerge[name] = true
       }
-      // Markdown additions only: the walk also carries source JSON (SITEMAP1), and the
-      // publication pass must see exactly the commits it saw before.
-      if (token === "A" && name.endsWith(".md")) additionCommits.add(commit)
+      if (token === "A") additionCommits.add(commit)
     } else {
       throw new Error(`Unexpected Git modification record: ${token}`)
     }
@@ -252,16 +196,11 @@ export async function gitDateMaps(directory: string): Promise<GitDateMaps> {
   try {
     const cwd = path.resolve((await git(directory, ["rev-parse", "--show-toplevel"])).trim())
     const head = (await git(cwd, ["rev-parse", "HEAD"])).trim()
-    // The directory scopes which pages map to a source JSON (the driver passes the content
-    // directory); it is part of the key, so two scopes never share one result.
-    const relative = path.relative(cwd, await fs.promises.realpath(directory)).split(path.sep)
-    const scope =
-      relative[0] === ".." || path.isAbsolute(relative.join("/")) ? "" : relative.join("/")
-    const key = `${cwd}\0${head}\0${scope}`
+    const key = `${cwd}\0${head}`
     if (!pending.has(key)) {
       pending.set(
         key,
-        collect(cwd, head, scope).catch((error) => {
+        collect(cwd, head).catch((error) => {
           console.warn(
             `Git date history unavailable; both derived date maps stay absent: ${error.message}`,
           )
