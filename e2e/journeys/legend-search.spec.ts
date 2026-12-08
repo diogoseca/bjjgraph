@@ -154,6 +154,19 @@ test.describe("a page on arrival, 1440 by mouse", () => {
     const fig = await seatFigure(page)
     expect(fig.seat, "the bar and the film's seat row print the same figure").toBe(fig.bar.replace(/%/g, ""))
   })
+  // L2 of PR #513's reader: the case dev had, an article ALONE on screen (no card, no film): a page (a Principle with no videos, by
+  // its URL), which free roam never puts away. Not Base: its own film is on screen too, and a film alone already keeps the key
+  // away. Read inside the key's 3 s, where "away" is the article's doing and not the 3 s's.
+  test("v1.254.0: an article alone on screen is a node revealed: inside its 3 s the key stays away on a page (a Principle)", async ({ page }) => {
+    const j = journey(page)
+    await j.boot("/Principles/Microing")
+    await expect(page.locator('[data-reader][data-reader-ready="true"]')).toHaveAttribute("data-reader-path", "/Principles/Microing")
+    await j.readerLayoutSettled(); await frame(j)
+    const read = await legend(page)
+    expect({ card: read.card, film: read.film, article: read.article }, "premise: a page, its article alone on screen").toEqual({ card: false, film: false, article: true })
+    expect(read.t, "premise: inside the key's 3 s").toBeLessThan(2.5)
+    await expect(page.locator(".ng-legendkey"), "an article on screen is a node revealed: the key stays away on a page").toBeHidden()
+  })
 })
 
 const bar = (page: Page) => page.evaluate(() => getComputedStyle(document.querySelector(".ng-winbar")!).visibility)
@@ -305,16 +318,26 @@ for (const [width, height, touch] of [[1440, 900, false], [390, 844, true]] as [
   })
 }
 
-// Red-proof (v1.254.0, on the served bundle against green baselines; each killed at the named claim):
+// Red-proof (re-run by PR #513's L2 on its fixed build, each mutant alone on the served bundle against a green baseline, each killed at
+// the named claim; the harness rows were retargeted to this build):
 //   tests/artifacts/neural_app_mutants.mjs
-//     key-shows-over-article ... `_mapAlone` without the article ......... a node revealed: the key is away
-//     key-never-shown .................................................... it shows on arrival, the key on the map alone
+//     key-shows-over-article (`_mapAlone` without the article) ............ an article on screen is a node revealed: the key stays away on a
+//                                                                             page (the Principle; on Mount it SURVIVES, its card and film keep the key away)
+//     key-never-away / key-away-css-lost (neural.css) ...................... a node revealed: the key is away
+//     key-never-shown ...................................................... it shows on arrival, the key on the map alone
+//     key-gone-never-set / key-gone-css-lost (neural.css) .................. past 3 s the key is hidden
+//     key-gone-cleared-in-roam ............................................. the map alone does not bring the key back
+//     legend-right-lost (the writer's 38 -> 0) ............................. the legend stands 38px from the right, 30px from the bottom
+//     key-align-lost (the key's align-items dropped) ....................... right-aligned
+//     legend-cue-unread (the share cue's place not read) ................... the legend stands 12px left of the share cue, clear of it
+//     winbar-hidden-with-key (PR #513's M3: the bar away with the key) ..... past the key's 3 s the win bar stays
+//     winbar-away-on-map-alone (WINBAR2, 768 by touch) ..................... the map alone keeps the win bar
+//     bar-never-away / bar-away-css-lost (neural.css) ...................... where the column takes its room, the bar steps aside
+//     bar-away-sticks ...................................................... with room again, the bar comes back
 //     search-icon-capture (the icon's pointerdown stop removed, §6.1) ...... a press opens the drawer
 //     search-icon-over-drawer / search-no-focus (390 by touch) ............. a press opens the drawer
 //     slash-own-path ("/" off the seam) .................................... "/" takes the same seam
 //     search-phone-seat-lost (neural.css) .................................. 6px right of the drawer button
-//   UXLAB #9/#35 (1.370.0), each alone on the served bundle (agent A's rounds, 4 Dec): the flag never set (since 1.370.0 the time
-//   never read: `_legendAt` taken every frame) ... past 3 s the legend is hidden; the flag cleared in free roam ... the map alone does not bring the legend back;
-//   `left:38px` back in the template ... 38px from the right; the key's align-items dropped ... right-aligned (each row's word).
-//   (v1.254.0's bar-never-away / bar-clearance-lost / bar-away-sticks mutants retired with the bar's step-aside, UXLAB #35.)
+//   RETIRED (PR #513's L2): key-away-sticks (the key no longer comes back past its 3 s, and inside them no journey leaves the map alone
+//   and returns); bar-clearance-lost and bar-never-away-touch, with the bar's place in the index's column.
 // UNGUARDED: reader.src.js's execution-label occupied list naming `.ng-search` (no journey frames a travelling name there).

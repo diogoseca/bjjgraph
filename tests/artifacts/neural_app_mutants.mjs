@@ -318,35 +318,58 @@ const controls = [
   ['film-none-close-back', 'film-suggest.spec.ts', 'about that move at 1440',
     [['if(e.length){let m=document.createElement("button");m.type="button",m.setAttribute("data-film-close","1")', 'if(1){let m=document.createElement("button");m.type="button",m.setAttribute("data-film-close","1")']],
     'nothing to dismiss: no ✕'],
-  // v1.254.0 (owner, 2026-11-10): the legend's key shows on the map alone (`_mapAlone`, read from the screen every frame).
-  ['key-shows-over-article', 'legend-search.spec.ts', 'nowhere a node is revealed \\(1440',
-    [['this._landEl,this._landFilmEl,(t=this._reader)==null?void 0:t.articleEl]', 'this._landEl,this._landFilmEl,(t=this._reader)==null?void 0:null]']], 'an article on screen is a node revealed'],
-  ['key-never-away', 'legend-search.spec.ts', 'nowhere a node is revealed \\(1440',
-    [['n&&n.toggleAttribute("data-away",!this._mapAlone())', 'n&&n.toggleAttribute("data-away",!1)']], 'the key is hidden once a node is revealed'],
-  ['key-never-shown', 'legend-search.spec.ts', 'nowhere a node is revealed \\(1440',
-    [['n&&n.toggleAttribute("data-away",!this._mapAlone())', 'n&&n.toggleAttribute("data-away",!0)']], 'the key shows on the map alone'],
-  ['key-away-sticks', 'legend-search.spec.ts', 'nowhere a node is revealed \\(1440',
-    [['n&&n.toggleAttribute("data-away",!this._mapAlone())', 'n&&!this._mapAlone()&&n.toggleAttribute("data-away",!0)']], 'the key comes back when the map is alone again'],
-  ['key-away-css-lost', 'legend-search.spec.ts', 'nowhere a node is revealed \\(768', [], 'the key is hidden once a node is revealed',
+  // v1.254.0 (owner, 2026-11-10): the legend's key shows on the map alone (`_mapAlone`, read from the screen every frame). PR #513's L2
+  // re-ran every legend row on the fixed build (v1.370.0 had pointed them at titles and claims that no longer existed) and retargeted it.
+  ['key-shows-over-article', 'legend-search.spec.ts', 'a Principle',
+    [['this._landEl,this._landFilmEl,(e=this._reader)==null?void 0:e.articleEl]', 'this._landEl,this._landFilmEl,(e=this._reader)==null?void 0:null]']],
+    'an article on screen is a node revealed: the key stays away on a page'],
+  ['key-never-away', 'legend-search.spec.ts', 'on a node.s page the key is away',
+    [['n.toggleAttribute("data-away",!o)', 'n.toggleAttribute("data-away",!1)']], 'a node revealed: the key is away'],
+  ['key-never-shown', 'legend-search.spec.ts', 'the legend shows at the bottom right.*1440, by mouse',
+    [['n.toggleAttribute("data-away",!o)', 'n.toggleAttribute("data-away",!0)']], 'it shows on arrival, the key on the map alone'],
+  // RETIRED by PR #513's L2: key-away-sticks ("the key comes back when the map is alone again"). Since UXLAB #35 the key is gone for
+  // the visit past its 3 s, so free roam no longer brings it back, and inside its 3 s no journey leaves the map alone and returns.
+  ['key-away-css-lost', 'legend-search.spec.ts', 'on a node.s page the key is away', [], 'a node revealed: the key is away',
     [['.ng-legendkey[data-away]{opacity:0!important;visibility:hidden;transition:opacity .3s ease,visibility 0s .3s!important}', '']]],
-  // v1.254.0: the win bar steps aside where it meets the index or comes within its 12px clearance, and comes back with room.
+  // UXLAB #9/#35 (v1.370.0) and PR #513's M3: the KEY goes after its 3 s, for the visit (`data-gone`); the win bar keeps WINBAR1's and
+  // OFF1's rules; the legend stands at the bottom right, 12px left of a share cue in that corner.
+  ['key-gone-never-set', 'legend-search.spec.ts', 'the legend shows at the bottom right.*1440, by mouse',
+    [['n.toggleAttribute("data-gone",l)', 'n.toggleAttribute("data-gone",!1)']], 'past 3 s the key is hidden'],
+  ['key-gone-css-lost', 'legend-search.spec.ts', 'the legend shows at the bottom right.*1440, by mouse', [], 'past 3 s the key is hidden',
+    [['.ng-legendkey[data-gone]{opacity:0!important;visibility:hidden;transition:opacity .6s ease-in,visibility 0s .6s!important}', '']]],
+  ['key-gone-cleared-in-roam', 'legend-search.spec.ts', 'the legend shows at the bottom right.*1440, by mouse',
+    [['n.toggleAttribute("data-gone",l)', 'n.toggleAttribute("data-gone",l&&!this._roam)']], 'the map alone does not bring the key back'],
+  ['legend-right-lost', 'legend-search.spec.ts', 'the legend shows at the bottom right.*1440, by mouse',
+    [['this.W-a.left+12:38)+"px"', 'this.W-a.left+12:0)+"px"']], 'the legend stands 38px from the right, 30px from the bottom'],
+  ['key-align-lost', 'legend-search.spec.ts', 'the legend shows at the bottom right.*1440, by mouse',
+    [['class="ng-legendkey" style="display:flex;flex-direction:column;align-items:flex-end;', 'class="ng-legendkey" style="display:flex;flex-direction:column;']],
+    'right-aligned'],
+  ['legend-cue-unread', 'legend-search.spec.ts', 'a shared link, 1440x900',
+    [['(a.height?this.W-a.left+12:38)', '(38)']], 'the legend stands 12px left of the share cue, clear of it'],
+  // PR #513's M3: the win bar hidden with the key, after its 3 s (the first cut's whole-box `data-away`), in each spec that pins it.
+  ['winbar-hidden-with-key', 'legend-search.spec.ts', 'the legend shows at the bottom right.*1440, by mouse',
+    [['r.toggleAttribute("data-away",!!this._studyRoll||', 'r.toggleAttribute("data-away",l||!!this._studyRoll||']], "past the key's 3 s the win bar stays"],
+  ['winbar-hidden-with-key-fold', 'winbar-fold.spec.ts', 'resize that brings it back',
+    [['r.toggleAttribute("data-away",!!this._studyRoll||', 'r.toggleAttribute("data-away",l||!!this._studyRoll||']], "shown at 1440, past the key's 3 s"],
+  ['winbar-hidden-with-key-sidebar', 'sidebar.spec.ts', 'a left swipe closes the drawer',
+    [['r.toggleAttribute("data-away",!!this._studyRoll||', 'r.toggleAttribute("data-away",l||!!this._studyRoll||']], 'the Win/Lose bar stays'],
+  // v1.254.0's step-aside ("comes back when there is room") at the bar's place since UXLAB #35, the bottom right: what takes its room
+  // there is the reader's column (WINBAR1's `barUnder`). RETIRED by PR #513's L2 with the code they mutated (the bar's place in the
+  // index's column and its 12px clearance): bar-clearance-lost, bar-never-away-touch.
   ['bar-never-away', 'legend-search.spec.ts', 'win bar steps aside',
-    [['r.toggleAttribute("data-away",!!c&&c.height>0&&h.left<c.right&&h.right>c.left&&h.top<c.bottom+12)', 'r.toggleAttribute("data-away",!1)']], 'the bar steps aside'],
-  ['bar-clearance-lost', 'legend-search.spec.ts', 'win bar steps aside',
-    [['h.top<c.bottom+12)', 'h.top<c.bottom)']], 'within 12px of the index'],
+    [['||!o&&!!((f=this._reader)!=null&&f.barUnder))', ')']], 'where the column takes its room, the bar steps aside'],
   ['bar-away-sticks', 'legend-search.spec.ts', 'win bar steps aside',
-    [['r.toggleAttribute("data-away",!!c&&', 'r.toggleAttribute("data-away",r.hasAttribute("data-away")||!!c&&']], 'with room again, the bar comes back'],
-  ['bar-never-away-touch', 'legend-search.spec.ts', '1366x768, by touch',
-    [['r.toggleAttribute("data-away",!!c&&c.height>0&&h.left<c.right&&h.right>c.left&&h.top<c.bottom+12)', 'r.toggleAttribute("data-away",!1)']], 'the bar is away'],
-  ['bar-away-css-lost', 'legend-search.spec.ts', 'win bar steps aside', [], 'the bar steps aside',
+    [['r.toggleAttribute("data-away",!!this._studyRoll||', 'r.toggleAttribute("data-away",r.hasAttribute("data-away")||!!this._studyRoll||']],
+    'with room again, the bar comes back'],
+  ['bar-away-css-lost', 'legend-search.spec.ts', 'win bar steps aside', [], 'where the column takes its room, the bar steps aside',
     [['.ng-winbar[data-away]{opacity:0;visibility:hidden;transition:opacity .3s ease,visibility 0s .3s}', '']]],
   // v1.254.0: the search icon beside the drawer button: its own press path (§6.1), hidden with the drawer open, one seam with "/".
   ['search-icon-capture', 'legend-search.spec.ts', 'search icon.*1440x900',
     [['querySelectorAll(".ng-logo,.ng-search"))n.addEventListener', 'querySelectorAll(".ng-logo"))n.addEventListener']], 'a press opens the drawer'],
   ['search-icon-over-drawer', 'legend-search.spec.ts', 'search icon.*390x631',
-    [['querySelectorAll(".ng-logo,.ng-search"))||[])n.style.visibility', 'querySelectorAll(".ng-logo"))||[])n.style.visibility']], 'a press opens the drawer'],
+    [['n.querySelectorAll(".ng-logo,.ng-search"))||[])r.style.visibility', 'n.querySelectorAll(".ng-logo"))||[])r.style.visibility']], 'a press opens the drawer'],
   ['search-no-focus', 'legend-search.spec.ts', 'search icon.*390x631',
-    [['(t=this.explorerSearchRef.current)==null||t.focus(),this.fx("search_open"', 'this.fx("search_open"']], 'a press opens the drawer'],
+    [['(e=this.explorerSearchRef.current)==null||e.focus(),this.fx("search_open"', 'this.fx("search_open"']], 'a press opens the drawer'],
   ['slash-own-path', 'legend-search.spec.ts', 'search icon.*1440x900',
     [['this.openSearchPane("key")', '(this.openPane("explore"),this.explorerSearchRef.current.focus())']], 'takes the same seam'],
   ['search-phone-seat-lost', 'legend-search.spec.ts', 'search icon.*390x631', [], '6px right of the drawer button',
@@ -376,21 +399,22 @@ const controls = [
   ['google-failure-keeps-intent', 'signin-intent.spec.ts', 'fails in place leaves no intent',
     [['catch(f){this._signinAbandoned(),a(f&&f.message||"Google sign-in failed.', 'catch(f){a(f&&f.message||"Google sign-in failed.']], 'a failed attempt leaves no intent (Google)'],
   // WINBAR1 (owner, 2026-11-11: "the win-lose bar shouldn't show for such screens"): where the bar falls under the reader's grid it is
+  // (PR #513's L2 retargeted these five on the fixed build: the minifier had renamed their locals.)
   // away, the reserve no longer counts it, and the one painter keeps writing it while away. One control per claim of winbar-fold.spec.ts.
   ['winbar-under-shown', 'winbar-fold.spec.ts', '574x760',
-    [['||!o&&!!((u=this._reader)!=null&&u.barUnder))', ')']], 'the win bar is not visible'],
+    [['||!o&&!!((f=this._reader)!=null&&f.barUnder))', ')']], 'the win bar is not visible'],
   ['winbar-reserve-bar-back', 'winbar-fold.spec.ts', '574x760',
     [['for(let s of[this.shareCueRef.current]){', 'for(let s of[this.shareCueRef.current,this.wrapRef.current.querySelector(".ng-winbar")]){']], "the column's bottom is the viewport's bottom"],
   ['winbar-reserve-floor', 'winbar-fold.spec.ts', '390x631',
-    [['_readerReserve(e){let t=0;', '_readerReserve(e){let t=41;']], "the column's bottom is the viewport's bottom"],
+    [['_readerReserve(t){let e=0;', '_readerReserve(t){let e=41;']], "the column's bottom is the viewport's bottom"],
   ['winbar-away-everywhere', 'winbar-fold.spec.ts', '1440x900',
-    [['||!o&&!!((u=this._reader)!=null&&u.barUnder))', '||!o)']], 'the win bar shows'],
+    [['||!o&&!!((f=this._reader)!=null&&f.barUnder))', '||!o)']], 'the win bar shows'],
   // WINBAR2 (owner's pick U137 a): the other half of the rule, the bar is away only while the column is on screen; free roam is the
   // map alone and has it back (legend-search at 768, where it was away under the column).
   ['winbar-away-on-map-alone', 'legend-search.spec.ts', '768, by touch',
-    [['||!o&&!!((u=this._reader)!=null&&u.barUnder))', '||!!((u=this._reader)!=null&&u.barUnder))']], 'the map alone keeps the win bar'],
+    [['||!o&&!!((f=this._reader)!=null&&f.barUnder))', '||!!((f=this._reader)!=null&&f.barUnder))']], 'the map alone keeps the win bar'],
   ['winbar-paint-skips-away', 'winbar-fold.spec.ts', 'keeps today',
-    [['_paintWinThermometer(e){if(!this.adv)return;', '_paintWinThermometer(e){if(!this.adv||this.legendMarkRef.current?.closest(".ng-winbar")?.hasAttribute("data-away"))return;']],
+    [['_paintWinThermometer(t){if(!this.adv)return;', '_paintWinThermometer(t){if(!this.adv||this.legendMarkRef.current?.closest(".ng-winbar")?.hasAttribute("data-away"))return;']],
     'not the one it went away with'],
 ]
 const only = process.env.NEURAL_MUTANT_ONLY ? new RegExp(process.env.NEURAL_MUTANT_ONLY) : null
