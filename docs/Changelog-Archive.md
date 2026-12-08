@@ -25050,8 +25050,8 @@ motion draws the way still and dashed. The bare map has no main node, so it has 
 nothing was built: (a) as built; (b) by a page patch in the shoot script only.
 
 **Payload.** HOVER2 on dev v1.363.0: +183 B gzip (399,379 B). Both on dev v1.382.0 (ROOM1 in): eager 393,337 B against
-dev's 392,626 B, +711 B, the pulse about +540 B of it. Final, on dev v1.383.0: eager 394,744 B, 5,256 B of room; deferred
-573,530 B, dev's own (nothing deferred added).
+dev's 392,626 B, +711 B, the pulse about +540 B of it. Final, on dev v1.388.0 (SLEEP1 in): eager 396,219 B against dev's
+395,456 B (its deploy log), +763 B with the waker, 3,781 B of room; deferred 573,571 B, dev's own (nothing deferred added).
 
 **Pinned by e2e/journeys/hover-lights.spec.ts** (13 tests). The light is read as pixels: the real frame drawn twice off
 screen, lit and with no pointer, on the glow's ring and along each edge, plus the mark from `shapePath`. The pulse is read
@@ -25093,3 +25093,24 @@ pixels or the hover gave 673 passed, 6 skipped, 0 failed; hover-lights passed 13
 passed 29 of 29. The owner's sheets (local): /home/user/tmp-pw/hover2/ and /home/user/tmp-pw/hover3/, the preview against
 this build from the same seeded start, node and zoom, plus a pulse strip, both roll frames and a 9.8 s webm. Shooting them
 found the star-box and leave faults.
+
+**The map's sleep (SLEEP1, merged at v1.389.0).** The map now stops drawing when nothing moves, and the pulse is an
+animation on a map that would otherwise sleep, so it is a waker by name (`hoverpulse`): `_live` while a pulse travels;
+between two the map sleeps with the pulse's own timer set for the next (`_due(t, why)`: `_due` now takes the name its timer
+wakes with, "due" by default); none under reduced motion. The hover-lights journeys run in test mode, where no loop runs,
+so they cannot see this. Pinned in PRODUCTION mode by map-sleeps.spec.ts, claim 11. On Mount's page with the mouse on Mount
+Control, over 3 runs, pulses began at 0.36 to 0.38, 2.95 to 2.96 and 5.56 to 5.58 s after the rest. Each ran 43 to 54
+frames from k 0.01 to 0.99, with 3 or 4 calm frames between two and then sleep, and there were 3 `hoverpulse` wakes. After
+the leave, no pulse woke the map in 5.5 s, and once the pointer's own deadlines passed it stayed asleep for 3 s. Under reduced motion it sleeps with the still way lit. Mutants, each built:
+| mutant | what it breaks | red on |
+|---|---|---|
+| W1 | no `_live` in flight | "each pulse travels its whole way" (frozen at k 0.04) |
+| W2 | no `_due` between two | "a pulse every 2.6 s" (none) |
+| W3 | live between two as well | "asleep between two pulses" (71, 72 frames) |
+| W4 | the last lit node kept after the leave (P4) | "no pulse woke the map after the leave" |
+| W5 | the timer unnamed | "woken by its own name" (`due` 3) |
+| W6 | live under reduced motion | "asleep with the still way drawn" |
+
+W1 and W6 were proven twice: first red at the pulse count and at a bare wait, so the steps were reordered and named. The
+merge's one conflict (the hover label's 0.5 s, now `_within`) keeps HOVER2's rule (named while lit). map-sleeps 21 of 21
+and hover-lights 13 of 13 pass on the merged build.
