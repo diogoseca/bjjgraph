@@ -673,6 +673,8 @@ for (const v of VIEWS) test.describe(v.name, () => {
     await j.openCorridor()
     await j.advance(300); await realWait(page)
     const rings0 = await page.evaluate(() => ((window as W).__neural._sessionNodes || []).length)
+    // dev's premise, moved here with the framing (the move had dropped it, so "its rings stay" could hold as 0 == 0)
+    expect(rings0, "premise: a session open, its places ringed").toBeGreaterThan(0)
     const edge = await page.evaluate(() => Math.round((window as W).__neural.drillRef.current.getBoundingClientRect().right))
     expect(edge, "premise: the drawer docked on the left").toBeGreaterThan(200)
     expect(await page.evaluate(() => !!(window as W).__neural._roam), "premise: the roll is on").toBe(false)
@@ -778,7 +780,8 @@ for (const v of VIEWS) test.describe(v.name, () => {
 //      moment, none having a flash up when it presses
 //  R5  a shut drawer's session rings kept: red at both "a session's rings left…"
 //  R5b every session's rings taken: red at "with the drawer open on a session…" (1440: the rings 0); since PR #513's M2
-//      at "with Master the game open…" if its session rings places (the rings counted there), named at the foot
+//      at "with Master the game open…", whose premise "a session open, its places ringed" (dropped in the move, back since
+//      the sync of 8 Dec 2026, green) keeps "its rings stay" from holding as 0 == 0; R5b not re-run there
 //  R6  the kicker reading `_rollsBegun > 1` again: red at both "a start left before it was played…" ("Restarting the roll /
 //      Mount" after a start left unplayed)
 //  R6b `_everPlayed` set with any hand dealt (no arrival check): red at the same two

@@ -29,10 +29,14 @@ import { resolve } from "node:path"
  *  - the win bar stays past the key's 3 s: on the map, on a node's page beside the index, on the map alone again (at 768, where
  *    it was away under the column); where a narrower screen puts it under the column it is away, the film's seat row keeping the
  *    figure, and with room again it comes back; over a share cue it stands 12px above it, and stays through the first landing;
- *  - the legend never meets the index; every index row stays reachable (1366x560 by a finger's drag) and answers its press.
+ *  - the legend never meets the index; every index row stays reachable (1440x560 by wheel, 1366x560 by a finger's drag) and
+ *    answers its press.
  *  - the search icon is a 44px target 6px right of the drawer button, at its top, covering neither the index nor the stage;
  *    every sampled point of it at 390x631 hits it; a press opens the drawer with its search box focused; it is hidden while the
  *    drawer is open; "/" takes the same seam.
+ * Dev's 768-by-touch half of "the key is hidden once a node is revealed", run on v1.390.0's merged build (8 Dec 2026): green by
+ * dev's steps (read 5.4 s past the key's first frame, so its 3 s hide it too) and on a node's page on arrival inside them (0.03 s:
+ * the card and the film on screen, the key away by `data-away`, not `data-gone`). Only its 1440 mouse form is kept here.
  * HARNESS: frames move only with `j.advance` (test mode arms no rAF loop), so each read pumps one first, and the key's 3 s are
  * pumped frame time; its 0.6 s fade is a CSS transition in wall time, so the hidden state is polled, and a bar that STAYS is read
  * once the slowest fade would be over (`barStays`: a bar put away is still visible through its transition). The DSL serves `{}`
@@ -115,6 +119,8 @@ for (const [width, height, touch] of [[1440, 900, false], [768, 1024, true]] as 
       const tap = await emptyMap(page); expect(tap, "premise: an empty point on the map").not.toBeNull()
       if (touch) await page.touchscreen.tap(...tap!); else await page.mouse.click(...tap!)
       await j.readerLayoutSettled(); await frame(j)
+      // dev's claim kept in its own words (v1.254.0's ghost press; the harness row ghost-press-reopens-card greps this test)
+      expect((await legend(page)).card, "the tap that closed the card does not reopen it").toBe(false)
       const roam = await legend(page)
       expect({ card: roam.card, film: roam.film, roam: roam.roam, article: roam.article }, "premise: free roam, the map alone again").toEqual({ card: false, film: false, roam: true, article: false })
       for (let i = 0; i < 4; i++) { await frame(j); expect(await keyShown(page), "the map alone does not bring the key back").toBe("hidden") }
@@ -210,6 +216,33 @@ async function finger(page: Page, x: number, y0: number, dy: number) {
   await t("touchEnd")
   await cdp.detach()
 }
+test.describe("1440x560, by mouse", () => {
+  test.use({ viewport: { width: 1440, height: 560 } })
+  // Dev's mouse half of "every index row stays reachable ... and answers its press" (1440x560 by wheel), which the first round
+  // dropped with the step-aside it shared a test with: the wheel over the index brings its last row into the index's own view (its
+  // rows scroll inside its band since UXLAB #88), the row owns its point, and a real mouse press goes to its section.
+  // reader-index-band.spec.ts pins the wheel and the hit at 1440x520; the press is this test's.
+  test("v1.254.0: a wheel over the index reaches its last row, and it answers a mouse press (1440x560, by mouse)", async ({ page }) => {
+    const j = journey(page)
+    await realPage(page, j, "/Positions/Mount/Top")
+    await expect(page.locator(".ng-reader-toc"), "premise: the index stands beside the grid").toBeVisible()
+    await j.readerLayoutSettled(); await frame(j)
+    const t = await page.evaluate(() => { const r = document.querySelector(".ng-reader-toc")!.getBoundingClientRect(); return { left: r.left, top: r.top } })
+    await page.mouse.move(t.left + 60, t.top + 80)
+    for (let i = 0; i < 10; i++) { await page.mouse.wheel(0, 200); await page.waitForTimeout(60) }
+    await j.readerLayoutSettled(); await frame(j)
+    const last = await page.evaluate(() => {
+      const rows = [...document.querySelectorAll(".ng-reader-toc-row a")] as HTMLElement[], el = rows[rows.length - 1], r = el.getBoundingClientRect()
+      const e = document.elementFromPoint(r.left + 24, r.top + r.height / 2)
+      return { x: r.left + 24, y: r.top + r.height / 2, inView: r.top >= 0 && r.bottom <= innerHeight, hit: !!e && el.contains(e), type: el.closest(".ng-reader-toc-row")!.getAttribute("data-toc-type") }
+    })
+    expect(last, "the index's last row is reachable by wheel and owns its point").toMatchObject({ inView: true, hit: true })
+    expect((await sectionAt(page, last.type!))?.visible, "premise: its section is not on screen yet").toBe(false)
+    await page.mouse.click(last.x, last.y)
+    await j.readerLayoutSettled()
+    expect((await sectionAt(page, last.type!))?.visible, "the last row's press goes to its section").toBe(true)
+  })
+})
 test.describe("1366x560, by touch", () => {
   test.use({ viewport: { width: 1366, height: 560 }, hasTouch: true })
   // L3 of PR #513's reader: the index's end reached by a FINGER, dragged up the index (its rows scroll inside its band, UXLAB #88),
@@ -371,6 +404,14 @@ for (const [width, height, touch] of [[1440, 900, false], [390, 844, true]] as [
 //     search-phone-seat-lost (neural.css) .................................. 6px right of the drawer button
 //   reading.css, alone on the served build (PR #513's L3): the index's `touch-action:pan-y` -> none ... a finger's drag scrolls the
 //   index to its end.
+//   Re-run on v1.390.0's merged build (8 Dec 2026): bar-never-away and winbar-away-on-map-alone, retargeted (the minifier's f -> p),
+//   killed at their claims.
+//   tests/artifacts/article_sections_mutants.mjs (on the reader)
+//     index-press-goes-nowhere (an index row's scroll to its section dropped, 1440x560) .. the last row's press goes to its section
+//     NON-KILL, recorded: ghost-press-reopens-card (the button guard removed, 768 by touch): since BGCLOSE the label its press landed
+//     on is never on screen; the claim's words stay ("the tap that closed the card does not reopen it"); hidden-sections pins it.
+//   tests/artifacts/free_roam_mutants.mjs
+//     legend-no-put-away (free roam leaves the article up, 1440) ........... premise: free roam, the map alone again
 //   RETIRED (PR #513's L2): key-away-sticks (the key no longer comes back past its 3 s, and inside them no journey leaves the map alone
 //   and returns); bar-clearance-lost and bar-never-away-touch, with the bar's place in the index's column.
 // UNGUARDED: reader.src.js's execution-label occupied list naming `.ng-search` (no journey frames a travelling name there).

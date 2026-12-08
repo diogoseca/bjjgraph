@@ -565,7 +565,11 @@ const mutants = [
   // tap had taken away and is never on screen now; legend-search keeps the claim's words ("does not reopen it") and can no longer
   // fail for this mutant (run on v1.294.0's build, 19 Nov 2026: legend-search 2 of 2 green). The guard is still pinned: the same
   // mutant is red in hidden-sections.spec.ts (1 of 15) at "the press brings the message back".
-  ['ghost-press-reopens-card', 'legend-search.spec.ts', 'nowhere a node is revealed \\(768', s => replace(s, 'if (!event.detail || node.contains(downOn)) action(event);', 'action(event);')],
+  // v1.390.0 (UXLAB #9/#35 renamed the test; its grep had matched nothing since): retargeted to the renamed test at 768 by touch,
+  // where the claim's words are kept; re-run on v1.390.0's merged build, 8 Dec 2026, still a recorded NON-KILL there.
+  ['ghost-press-reopens-card', 'legend-search.spec.ts', 'the legend shows at the bottom right.*768, by touch', s => replace(s, 'if (!event.detail || node.contains(downOn)) action(event);', 'action(event);')],
+  // v1.390.0: the index row's press goes nowhere (its section's scroll dropped): legend-search's mouse half at 1440x560, restored.
+  ['index-press-goes-nowhere', 'legend-search.spec.ts', '1440x560, by mouse', s => replace(s, 'else if (section) this.scrollTo(section.card, section.toggle);', 'else if (section) {}')],
   // WINBAR1 (2026-11-11): the reader's measured answer "the bar falls under the grid" is what puts the bar away (claim 1 of winbar-fold).
   ['winbar-under-unpublished', 'winbar-fold.spec.ts', '574x760', s => replace(s, 'this.barUnder = !!bar && bar.left < lane.right && bar.right > lane.left;', 'this.barUnder = false;')],
   // WINBAR1: something that clips the article leaves its last section out of reach although the column runs to the edge (claim 3).

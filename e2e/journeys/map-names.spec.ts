@@ -878,6 +878,8 @@ test.describe("a drag (1440x900)", () => {
     // 2x every name whose orb leaves the canvas was then refused on its way back beside the larger label: the recording had no
     // subject for "follows its orb back" (0 of 0; dev's build 2 of 2; 1.6x: 1 of 1; 1.8x and 2.5x: none). At 1.4x: 2 of 3.
     // The receipts above that reach this drag (M21, M24, M26, M28) were taken on the 2x recording and were NOT re-run at 1.4x.
+    // The old 2x run on v1.390.0's merged build (8 Dec 2026): red at "a name whose orb left the canvas came back with it while the
+    // camera still moved" (0), as above.
     await pullBack(page, 1.4, cam0)
     await watchCands(page)
     // pressed on the open map above the row, then 120 moves of 6 px left and 2 px down and 120 straight back, one drawn

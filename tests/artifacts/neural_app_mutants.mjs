@@ -357,7 +357,7 @@ const controls = [
   // there is the reader's column (WINBAR1's `barUnder`). RETIRED by PR #513's L2 with the code they mutated (the bar's place in the
   // index's column and its 12px clearance): bar-clearance-lost, bar-never-away-touch.
   ['bar-never-away', 'legend-search.spec.ts', 'win bar steps aside',
-    [['||!o&&!!((f=this._reader)!=null&&f.barUnder))', ')']], 'where the column takes its room, the bar steps aside'],
+    [['||!o&&!!((p=this._reader)!=null&&p.barUnder))', ')']], 'where the column takes its room, the bar steps aside'],
   ['bar-away-sticks', 'legend-search.spec.ts', 'win bar steps aside',
     [['r.toggleAttribute("data-away",!!this._studyRoll||', 'r.toggleAttribute("data-away",r.hasAttribute("data-away")||!!this._studyRoll||']],
     'with room again, the bar comes back'],
@@ -399,20 +399,21 @@ const controls = [
   ['google-failure-keeps-intent', 'signin-intent.spec.ts', 'fails in place leaves no intent',
     [['catch(f){this._signinAbandoned(),a(f&&f.message||"Google sign-in failed.', 'catch(f){a(f&&f.message||"Google sign-in failed.']], 'a failed attempt leaves no intent (Google)'],
   // WINBAR1 (owner, 2026-11-11: "the win-lose bar shouldn't show for such screens"): where the bar falls under the reader's grid it is
-  // (PR #513's L2 retargeted these five on the fixed build: the minifier had renamed their locals.)
+  // (PR #513's L2 retargeted these five on the fixed build: the minifier had renamed their locals. The merges with dev 5da7a4322 and
+  // e76171105 renamed the reader's local again, f -> p; retargeted on v1.390.0's merged build, 8 Dec 2026, with bar-never-away.)
   // away, the reserve no longer counts it, and the one painter keeps writing it while away. One control per claim of winbar-fold.spec.ts.
   ['winbar-under-shown', 'winbar-fold.spec.ts', '574x760',
-    [['||!o&&!!((f=this._reader)!=null&&f.barUnder))', ')']], 'the win bar is not visible'],
+    [['||!o&&!!((p=this._reader)!=null&&p.barUnder))', ')']], 'the win bar is not visible'],
   ['winbar-reserve-bar-back', 'winbar-fold.spec.ts', '574x760',
     [['for(let s of[this.shareCueRef.current]){', 'for(let s of[this.shareCueRef.current,this.wrapRef.current.querySelector(".ng-winbar")]){']], "the column's bottom is the viewport's bottom"],
   ['winbar-reserve-floor', 'winbar-fold.spec.ts', '390x631',
     [['_readerReserve(t){let e=0;', '_readerReserve(t){let e=41;']], "the column's bottom is the viewport's bottom"],
   ['winbar-away-everywhere', 'winbar-fold.spec.ts', '1440x900',
-    [['||!o&&!!((f=this._reader)!=null&&f.barUnder))', '||!o)']], 'the win bar shows'],
+    [['||!o&&!!((p=this._reader)!=null&&p.barUnder))', '||!o)']], 'the win bar shows'],
   // WINBAR2 (owner's pick U137 a): the other half of the rule, the bar is away only while the column is on screen; free roam is the
   // map alone and has it back (legend-search at 768, where it was away under the column).
   ['winbar-away-on-map-alone', 'legend-search.spec.ts', '768, by touch',
-    [['||!o&&!!((f=this._reader)!=null&&f.barUnder))', '||!!((f=this._reader)!=null&&f.barUnder))']], 'the map alone keeps the win bar'],
+    [['||!o&&!!((p=this._reader)!=null&&p.barUnder))', '||!!((p=this._reader)!=null&&p.barUnder))']], 'the map alone keeps the win bar'],
   ['winbar-paint-skips-away', 'winbar-fold.spec.ts', 'keeps today',
     [['_paintWinThermometer(t){if(!this.adv)return;', '_paintWinThermometer(t){if(!this.adv||this.legendMarkRef.current?.closest(".ng-winbar")?.hasAttribute("data-away"))return;']],
     'not the one it went away with'],
