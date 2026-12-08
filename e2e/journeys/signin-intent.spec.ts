@@ -62,7 +62,7 @@ async function openLogin(page: Page, j: ReturnType<typeof journey>) {
   await j.clickByMouse(".ngAcctChip", "the badge")
   await j.clickByMouse("[data-menu-login]", "Log in")
 }
-// the sign-in sheet's own buttons (v1.371.0: the drawer's foot has a guest's "Log in" too, the owner's lab "medal" #10, so a
+// the sign-in sheet's own buttons (v1.392.0: the drawer's foot has a guest's "Log in" too, the owner's lab "medal" #10, so a
 // button found by its words alone, document-wide, was that one; until then the sheet's was the page's only "Log in")
 async function tagButton(page: Page, text: RegExp, attr: string) {
   await page.evaluate(([src, a]) => {

@@ -111,7 +111,7 @@ async function firstAnswer(page: any, j: any) {
   expect(geometry.left).toBeGreaterThanOrEqual(0);
   expect(geometry.right).toBeLessThanOrEqual(geometry.width);
   expect(geometry.hit, "P1-A: primary response is hit-testable").toBe(true);
-  // v1.371.0 (the owner's lab "medal" #44 / #46): the drawer's foot stays in practice, so on a short phone (390x631) the
+  // v1.392.0 (the owner's lab "medal" #44 / #46): the drawer's foot stays in practice, so on a short phone (390x631) the
   // opened row is brought under the slim line by the list's own scroll (`_masterShow`), by no more than the foot takes
   // (45 px of its 118 measured); until then the list had that room and opened unscrolled there too
   if (geometry.screen < 700) expect(geometry.scroll, "P1-A: entry scrolled no further than the foot's room").toBeLessThanOrEqual(geometry.foot);
@@ -617,7 +617,7 @@ for (const viewport of [{ width: 390, height: 631 }, { width: 1440, height: 900 
     const list = (document.querySelector("[data-session]") as HTMLElement).closest(".ng-pane-drillhead + div") as HTMLElement, box = list.getBoundingClientRect();
     const rect = (sel: string) => document.querySelector(sel)!.getBoundingClientRect();
     const inside = (sel: string) => rect(sel).top >= box.top && rect(sel).bottom <= box.bottom + 1;
-    // v1.371.0 (the owner's lab "medal" #44 / #46): the drawer's foot stays in practice, so at 390x631 the list (356 px) is
+    // v1.392.0 (the owner's lab "medal" #44 / #46): the drawer's foot stays in practice, so at 390x631 the list (356 px) is
     // shorter than the end card (372 px); the card is then on screen as far as the list holds it: its foot inside, and the
     // list showing nothing but the card and Keep practising (until then the whole card fitted)
     const r = rect("[data-session-complete]"), m = rect("[data-plan-more]"), shown = Math.min(r.bottom, box.bottom) - Math.max(r.top, box.top)

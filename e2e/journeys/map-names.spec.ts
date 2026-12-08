@@ -878,7 +878,7 @@ test.describe("a drag (1440x900)", () => {
     await watchCands(page)
     // pressed on the open map above the row, then 120 moves of 6 px right and 2 px down and 120 straight back, one drawn
     // frame each (R1 finding 7; R2 D2: a drag that REVERSES brings back orbs that left the canvas, with their names).
-    // v1.371.0: the mirror of the drag until then (from x 1300, 6 px LEFT). The reading index now starts under the map's search
+    // v1.392.0: the mirror of the drag until then (from x 1300, 6 px LEFT). The reading index now starts under the map's search
     // icon, which moved into the drawer button's column (the owner's lab "medal" #30), so it ends 44 px lower, over the strip
     // between it and the legend where the names that left with their orbs had stood (2 such names with the index at its old
     // top, 0 at its new one, this build, measured): the rule below had no subject. Rightwards the names that go with their orbs

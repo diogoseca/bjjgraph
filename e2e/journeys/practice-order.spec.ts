@@ -159,7 +159,7 @@ for (const touch of [true, false]) {
       const fx = orderFixture(SERVED)
       await boot(page, fx.day, fx.blob, {}, DEFAULT)
       await press(page, ".ng-logo", "open the drawer", touch)
-      // the row: today's count, no due (v1.371.0: the goal slab at the drawer's foot, the lab's #10 and #34; until then the
+      // the row: today's count, no due (v1.392.0: the goal slab at the drawer's foot, the lab's #10 and #34; until then the
       // list's row, its tail "0/20")
       const row = '[data-explore-stats] [data-b="due"]'
       await expect(page.locator(row), "the Practice row").toBeVisible()
@@ -449,7 +449,7 @@ for (const touch of [true, false]) {
       // held only because the belt row's check happened to land before the tap. Now the journey waits for what a player can
       // see when it lands: the belt row's reading, final (`data-belt-state="ok"`). The set landing AFTER the tap is the test
       // "the guard holds when the live set lands after the tap" below.
-      // (v1.371.0: the badge's avatar wears the reading, the drawer list's belt row having left with the lab's #10)
+      // (v1.392.0: the badge's avatar wears the reading, the drawer list's belt row having left with the lab's #10)
       await expect(page.locator(".ngAcctChip .ng-you-av"), "the live set is in: the belt row's reading is final").toHaveAttribute("data-belt-state", "ok", { timeout: 30_000 })
       // (the Path's band followed the dot's rule here, with its chip's words, until it left with the Path in v1.287.0)
       await press(page, '[data-explore-stats] [data-b="due"]', "the Practice row", touch)

@@ -3,7 +3,7 @@
 // v1.242.0: the stat row became the drawer's Practice row (owner U56 e). Its due cell IS the row
 // (`data-b="due"`), "N new" and the loading states live in its tooltip, and the FGD13 rule — repaint
 // in place, never under a pointer — moved with it into `_paintTrain`.
-// v1.371.0 (the owner's lab "medal" #10, #34): the row left the drawer's list for its foot, as the GOAL SLAB, drawn once by the
+// v1.392.0 (the owner's lab "medal" #10, #34): the row left the drawer's list for its foot, as the GOAL SLAB, drawn once by the
 // template (`goalSlabRef`) with the row's handles and painted in place by the same `_paintTrain`: "<n> of <goal> · reach today's
 // goal" and a thread, where the row had a pill and "n/goal". The fixture below is that template's slab.
 import test from 'node:test';
@@ -50,7 +50,7 @@ test('absent planner: the Practice row shows today\'s count and the loading stat
  assert.equal(row.getAttribute('data-new'),null);assert.equal(row.getAttribute('data-due-decks'),null);
  // v1.276.0 (STAGE2-GO 7): the tooltip opens with what a tap does; and (U171 a, this PR) it names no due count
  assert.match(row.title,/^Start today's session · 0 answered today · Suggestions loading/);assert.doesNotMatch(row.title,/0 new|due/);
- // v1.371.0 (#34): the slab's own words, today's count against the goal, never a due count
+ // v1.392.0 (#34): the slab's own words, today's count against the goal, never a due count
  assert.equal(line.html,"<b>0</b> of <b>20</b> \u00b7 reach today's goal");assert.doesNotMatch(line.html,/due|ng-dr-pill/);
  assert.equal(box.style.getPropertyValue('--goal'),'0%');assert.equal(box.getAttribute('data-practicing'),null);
  row.click();assert.deepEqual(f.calls.plans,['due']);assert.equal(f.tasks.length,0);
@@ -84,7 +84,7 @@ test('a late refresh repaints the mounted Practice row in place and keeps its li
 });
 
 // v1.242.0 to v1.358: the Train block lived in the drawer's list, which payload arrivals rebuild, so it was ONE element
-// re-appended on every rebuild. v1.371.0: the slab is the template's, outside the list, so no rebuild reaches it; what is
+// re-appended on every rebuild. v1.392.0: the slab is the template's, outside the list, so no rebuild reaches it; what is
 // left of the rule is that a repaint writes the line only when it changed (SIDE-R2 M10: a rewrite under a pointer swallows a
 // press). Mutant: `_paintGoal` writing `innerHTML` unconditionally turns this red at "written once".
 test('the slab is painted, never rebuilt: a repaint that changes nothing writes nothing',()=>{

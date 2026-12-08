@@ -9,7 +9,7 @@ import { journey } from "../dsl"
  * touch: the belt worn (the held level, never below the Path's), the number only once its live check has landed, rounded
  * down, the line of distances, the dip's second line when the number sits below what is worn, and a tap on today's door
  * opening today's session. Reading the belt writes nothing but the one added value (`belts.lvl`), compared key by key.
- * v1.371.0 (the owner's lab "medal" #10, #89): THE DRAWER'S ROW LEFT. The drawer's Master the game row became the goal slab at
+ * v1.392.0 (the owner's lab "medal" #10, #89): THE DRAWER'S ROW LEFT. The drawer's Master the game row became the goal slab at
  * its foot, and the belt is worn by the badge's avatar beside it (`.ngAcctChip .ng-you-av`: `data-belt`, `data-stripes`,
  * `data-belt-state`, `data-belt-number`); the number and its lines are Master the game's own belt row's
  * (`[data-master-top] [data-belt-row]`, one press away). So the drawer opening is read off the avatar, and the row off Master
@@ -58,7 +58,7 @@ const stored = (page: Page) => page.evaluate((k) => {
   return { keys: out, blob: raw ? JSON.parse(raw).blob : null }
 }, KEY)
 
-/** what the badge's avatar wears, and the badge's box (v1.371.0) */
+/** what the badge's avatar wears, and the badge's box (v1.392.0) */
 const youState = (page: Page) => page.evaluate(() => {
   const el = document.querySelector(".ngAcctChip .ng-you-av") as HTMLElement, r = (document.querySelector(".ngAcctChip") as HTMLElement).getBoundingClientRect()
   return { state: el.getAttribute("data-belt-state"), belt: el.getAttribute("data-belt"), stripes: el.getAttribute("data-stripes"), number: el.getAttribute("data-belt-number"),
@@ -140,7 +140,7 @@ async function story(page: Page, touch: boolean) {
     expect(b1[k], "the blob's " + k + " is unchanged").toEqual(b0[k])
   }
 
-  // 4. today's door (the goal slab, v1.371.0) says what a tap does and opens today's session; Master the game's own row carries
+  // 4. today's door (the goal slab, v1.392.0) says what a tap does and opens today's session; Master the game's own row carries
   // the number and the line of distances
   const hit = await page.evaluate(() => {
     const row = document.querySelector('[data-explore-stats] [data-b="due"]') as HTMLElement
@@ -244,7 +244,7 @@ test("a brand-new visitor at 1440: white, no number, one quiet line", async ({ p
   await expect(page.locator(".ngAcctChip .ng-you-av")).toHaveAttribute("data-belt-state", "none", { timeout: 30_000 })
   const you = await youState(page)
   expect([you.belt, you.stripes, you.number], "the avatar: white, no number").toEqual(["white", "0", ""])
-  // its quiet line is Master the game's row's now (v1.371.0)
+  // its quiet line is Master the game's row's now (v1.392.0)
   await press(page, '[data-explore-stats] [data-b="due"]', "the goal slab", false)
   await journey(page).masterList()
   await expect(page.locator("[data-master-top] [data-belt-row]")).toHaveAttribute("data-belt-state", "none", { timeout: 30_000 })

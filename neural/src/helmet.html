@@ -93,7 +93,7 @@
   .ng-dr-rank-line b{font-weight:700;color:#eef1f6;font-variant-numeric:tabular-nums;}
   .ng-dr-dot{flex:none;width:8px;height:8px;margin:0 5.5px;border-radius:50%;}
   .ng-dr-none{padding:4px 10px 8px 40px;font-size:12.5px;color:#7e8aa3;}
-  /* YOU AND YOUR BELT (v1.371.0, the owner's lab "medal": #10 #12 #13 #26 #29 #30 #34 #37 #44 #46 #89). The drawer's foot is two
+  /* YOU AND YOUR BELT (v1.392.0, the owner's lab "medal": #10 #12 #13 #26 #29 #30 #34 #37 #44 #46 #89). The drawer's foot is two
      tiers, the goal slab over you (the drawer's last row); the map's player and play sit on the same spot with the drawer shut.
      ONE SET OF TOKENS places both, so opening the drawer leaves you where you were: the foot's side and bottom padding, its row,
      the gap between the tiers and the slab's height. The map's play is centred on the slab's play (89 px up), the player's disc
@@ -137,7 +137,7 @@
   .ng-you-cog svg{width:18px;height:18px;display:block;}
   :is(.ng-goal-go,.ngAcctChip,.ngSignupCta,.ng-you-cog,.ng-mapyou-play,.ng-mapyou-me):focus-visible{outline:2px solid #9ea3ff;outline-offset:2px;}
   /* THE BELTED AVATAR (#89): a 38 px disc lifted 6 px (the template's, on the first frame), the belt round its bottom only, drawn
-     in SVG over it (`.ng-belt-art`, belt-art.src.js, the knot one constant there; a deferred module since v1.371.0, so it lands
+     in SVG over it (`.ng-belt-art`, belt-art.src.js, the knot one constant there; a deferred module since v1.392.0, so it lands
      a moment after the disc), and a black belt's number on a red tag inside the 48 px box (#37). Both class vocabularies are
      styled, #89's and the knot generator's, so swapping the knot needs no CSS. The stripes are one attribute (`data-stripes`):
      the slots up to it are white tape, the rest a ghost; black has no slots. */
@@ -357,9 +357,9 @@
   @media (max-width:640px){
     .ng-sharecue{bottom:84px!important;right:14px!important;}
     .ng-logo{top:16px!important;left:10px!important;}
-    .ng-search{top:62px!important;left:10px!important;}   /* under the drawer button, in its column (v1.371.0, #30) */
+    .ng-search{top:62px!important;left:10px!important;}   /* under the drawer button, in its column (v1.392.0, #30) */
     .ng-drill{width:88vw!important;}
-    .ng-evtoast{width:min(86vw,calc(100vw - 128px))!important;}   /* clear of the drawer button's column (x 10-54), which holds search too since v1.371.0 */
+    .ng-evtoast{width:min(86vw,calc(100vw - 128px))!important;}   /* clear of the drawer button's column (x 10-54), which holds search too since v1.392.0 */
     .ng-optionrow{padding-top:10px!important;padding-bottom:6px!important;gap:9px!important;}
     .ng-optionrow:not([data-flush]){padding-left:12px!important;padding-right:12px!important;}
     .ng-legendkey{display:none!important;}
