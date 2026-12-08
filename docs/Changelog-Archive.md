@@ -25054,8 +25054,9 @@ motion draws the way still and dashed. The bare map has no main node, so it has 
 nothing was built: (a) as built; (b) by a page patch in the shoot script only.
 
 **Payload.** HOVER2 on dev v1.363.0: +183 B gzip (399,379 B). Both on dev v1.382.0 (ROOM1 in): eager 393,337 B against
-dev's 392,626 B, +711 B, the pulse about +540 B of it. Final, on dev v1.388.0 (SLEEP1 in): eager 396,219 B against dev's
-395,456 B (its deploy log), +763 B with the waker, 3,781 B of room; deferred 573,571 B, dev's own (nothing deferred added).
+dev's 392,626 B, +711 B, the pulse about +540 B of it. On dev v1.388.0 (SLEEP1 in): eager 396,219 B against dev's 395,456 B
+(its deploy log), +763 B with the waker. Final, on dev v1.393.0: eager 396,218 B against dev's 395,456 B, +762 B, 3,782 B
+of room; deferred 580,963 B, dev's own (nothing deferred added).
 
 **Pinned by e2e/journeys/hover-lights.spec.ts** (13 tests). The light is read as pixels: the real frame drawn twice off
 screen, lit and with no pointer, on the glow's ring and along each edge, plus the mark from `shapePath`. The pulse is read
@@ -25118,3 +25119,10 @@ the leave, no pulse woke the map in 5.5 s, and once the pointer's own deadlines 
 W1 and W6 were proven twice: first red at the pulse count and at a bare wait, so the steps were reordered and named. The
 merge's one conflict (the hover label's 0.5 s, now `_within`) keeps HOVER2's rule (named while lit). map-sleeps 21 of 21
 and hover-lights 13 of 13 pass on the merged build.
+
+On dev v1.393.0, for about an hour on this box, the page landed card figures up to a second after the boot's first sleep,
+and each woke the map (a DOM change). That redded claim 1 3 of 3 on dev's own app.src.jsx as on this branch's. Later both
+passed claim 1 and "due" 6 of 6, and this branch both files 34 of 34. It is a timing race on this box, not a property of
+either build, and dev's CI passes it. The pulse's journeys are now proof against it. They start from a quiet page (no frame
+for 2 s), and after the leave and under reduced motion they assert the pulse's OWN reasons (no frame it kept going, no wake
+by its name), not "no frame at all". W4 and W6 were re-proved at those steps, and W1 to W6 are red on v1.393.0.
