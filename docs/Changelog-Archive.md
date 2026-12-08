@@ -24937,3 +24937,42 @@ Mediums the fixes made, fixed the same night:**
 clean control 5 of 5, app.src.jsx byte-identical to HEAD after. **Bytes:** eager 394,033 B gzip (+158), 5,967 B under
 400,000; deferred raw 573,530 B (+91, the predicate), the ceiling moved to it in its own commit; first-hand core 413,293 B
 gzip (+161), total 446,363 B. Census app rows re-seeded.
+
+## v1.388.0 — The map stops redrawing itself when nothing moves (SLEEP1; the owner, 7 Dec 2026)
+
+The owner, 7 Dec: "when nothing is moving yeah, the map should stop redrawing itself". `startLoop` drew the whole map on
+every animation frame for as long as the page was open; at CPU 4x a frame takes 0.1 to 0.4 s, so a phone was never idle
+and a tap waited for the frame in progress.
+
+**What changed.** Each mover says it still moves at its own gate, during the frame (`_live(why)`), and each deadline is
+asked through `_before(t)` / `_within(t0, d)`, which remember it. A pulse sent from anywhere (`startTravel`) wakes it.
+After NG_SLEEP_CALM (3) calm frames the loop sleeps, with one timer for the earliest deadline. Everything else that
+changes what the map shows wakes it through `requestFrame(why)`. Test mode has no loop and is untouched. The inventory is
+the header above `requestFrame`; the debug counter is `_fr`.
+
+**What the first builds taught (each is a comment at its code).**
+- The map never slept at first: 175 wakes in 175 frames at rest. The reader's layout pass writes its parts' attributes
+  back to the values they hold, and a same-value write is still a mutation record. The observer keeps old values now.
+- The pulses (SLEEP1 Q1 a) ran on the wall clock; a clock that stopped only while asleep still moved them through each
+  wake's 3 calm frames, and the auditor (a frame forced on a sleeping map = the map) missed on every check. They run now
+  only after a frame in which something moved.
+- The camera's exact springs never arrive: the last change a float can hold lands ~6 s after the visible motion, ~25 s on
+  a slow phone, and 2 of 5 slow-phone runs stayed awake on billionths of a pixel. Within 0.02 screen px it arrives and
+  holds, sticky (judged afresh each frame, a camera a hair over the line stepped on the first short frame after a wake).
+- Five waits had been rewritten from `now - t0 < d` to `now < t0 + d`, one ulp apart at an exact boundary on a pumped
+  clock: `_within` keeps the subtraction, so test mode decides as it always did.
+
+**Measured** (CPU 4x, 390x631, touch, real time, 5 runs each; dev 45d870dc8 against 94bfaf93f): frames in 10 idle seconds
+136/47/40/40/41 -> 0 in every run; CPU in those 10 s ~10.1 s -> 2 to 7 ms; tap input delay median 316 ms (p95 557) -> 4 ms
+(6); tap to the end of the next drawn frame 330 ms (572) -> 21 ms (29). Final tree, 2 more runs: 0 frames, 2 ms. Phone
+audit: 0 misses in 25. Test mode, dev against the branch, 12 pumped steps (a still map, a move, the landing, a flare, a
+camera flight): bit-identical at all 12; the dev-against-dev control too.
+
+**Proof.** map-sleeps.spec.ts, 14 tests, no test mode. 18 mutants, each red: the header says where, and which three are
+the counter's kill rather than the picture's (the act also woke the map another way in the harness). The move-played test
+caught M11 (no `_live("travel")`) in 2 runs of 5, because a real move's transitions, flares and camera cover most of the
+flight; the travel test (one leg from a plain timer, the camera held, a 10 ms sampler for a pulse frozen mid-flight)
+catches it and M17 (no wake in `startTravel`) 3 runs of 3. The survey (101 files naming a touched symbol): 44 journeys 701
+passed, 7 gen 7 passed, units in ci:validate. **Bytes:** eager 395,382 B gzip (+1,349 on dev's 394,033; 4,618 under the
+action line), neural.js +3,823 B raw; deferred +9 B raw (the hover look's two waits, after inlining a clock local), over
+LISTDECK1's exact ceiling: SLEEP1 Q3. NOT gated: the runtime, paint, data and font wakers; the CSS window is UNGUARDED.
