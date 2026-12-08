@@ -94,3 +94,46 @@ test("the widest names a phone draws at 22.5px are drawn whole, and the two the 
     expect(d!.right, `390px: ${d!.full} ends on the screen`).toBeLessThan(d!.W)
   }
 })
+
+/**
+ * PR #513's L1: the single label's name keeps its distance from its role line on a phone. That label (`richLabel`, the focus's
+ * name where its pair is too merged to carry the group: the map pulled back) keeps its role's baseline and drops a grown name's
+ * baseline by its ascent's share of the growth, so the name's top stays where it was (#87). Its growth was counted from a
+ * computer's 24px, which a phone's 22.5px never passes (U261 a), so a phone's 22.5px name rose toward its role. Measured at
+ * 390x844, the camera pulled back to a scale of 1.58 (the single label), the ink gap between the role's baseline and the name's
+ * top: dev v1.369.0 5px on Mount (18px there) and on Long Step Around Ringworm (18px); this branch before the fix 3px on Mount
+ * (22.5px) and 5px on the 18px name. Now a phone's growth counts from its own 18px.
+ * THE CLAIM, at 390x844 by touch, the camera written as a pinch would leave it (map-light.spec.ts's way: a phone has no wheel),
+ * from the single label's own published geometry (`_lastRichLabel`: the role's and the name's baselines and the name's size) and
+ * the drawn name's ink measured at that font: about 5px between the role's baseline and the name's top, as on dev, for a name at
+ * 22.5px and one at 18px.
+ * MUTANT (red here by name after a clean control): the growth counted from 24 on a phone too ("Mount: about 5px under its role").
+ */
+async function pulledBack(page: Page, j: ReturnType<typeof journey>) {
+  const read = () => page.evaluate(() => {
+    const a = (window as W).__neural, r = a._lastRichLabel
+    if (!r || !r.big || r.idx !== a.focusIdx) return null
+    const ctx = document.createElement("canvas").getContext("2d")!, fam = a._displayFam || "'Space Grotesk'"
+    ctx.font = `700 ${r.namePx}px ${fam}, sans-serif`
+    return { name: r.name, px: r.namePx, scale: +(a.W / a.cam.vw).toFixed(2), gap: r.nameY - ctx.measureText(r.name).actualBoundingBoxAscent - r.roleY }
+  })
+  for (const f of [1.25, 1.5, 1.75, 2, 2.5, 3]) {
+    await page.evaluate((f) => { const a = (window as W).__neural; a.__vw0 = a.__vw0 || a.cam.vw; a.cam.vw = a.__vw0 * f; a.cam.lvw = Math.log(a.cam.vw); a.camTarget.vw = a.cam.vw }, f)
+    await j.advance(100)
+    const g = await read(); if (g) return g
+  }
+  return null
+}
+test("on a phone the single label's name stands about 5px under its role, as on dev (PR #513 L1)", async ({ page }) => {
+  const j = journey(page)
+  for (const [path, px] of [[MOUNT, 22.5], [LONG, 18]] as [string, number][]) {
+    await j.boot(path)
+    await expect(page.locator('[data-reader-ready="true"]')).toBeVisible()
+    await settle(page, j)
+    const g = await pulledBack(page, j)
+    expect(g, `premise: pulled back, the single label names the focus (${path})`).not.toBeNull()
+    expect(g!.px, `premise: ${g!.name} is drawn at ${px}px`).toBe(px)
+    expect(g!.gap, `${g!.name}: about 5px under its role (${JSON.stringify(g)})`).toBeGreaterThanOrEqual(4.5)
+    expect(g!.gap, `${g!.name}: and no further than 6.5px (${JSON.stringify(g)})`).toBeLessThanOrEqual(6.5)
+  }
+})

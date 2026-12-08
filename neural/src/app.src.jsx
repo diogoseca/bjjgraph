@@ -26051,10 +26051,12 @@ class Component extends DCLogic {
         // adding the third line does not move the visual centre of the whole merged label.
         const lift = qual ? this.NG_LABEL_LEAD / 2 : 0;
         // UXLAB #87 (owner: "the name's top edge kept where it was, its baseline moves down by the growth, so it never meets the
-        // role"): these offsets were set for the size before x1.25 (24px), so a grown name drops its baseline by
-        // its ascent's share of the growth (0.72 of a px of size) and the role stays. 0 on a phone, whose 18px did not grow. (The
-        // pair group's role clears its name by `nameClr`, which already scales with the name.)
-        const drop = big ? 0.72 * Math.max(0, rNamePx0 - 24) : 0;
+        // role"): these offsets were set for the size before x1.25 (a computer's 24px, a phone's 18px), so a grown name drops its
+        // baseline by its ascent's share of the growth (0.72 of a px of size) and the role stays. A phone's grows too since U261 a
+        // (18 to 22.5px where the name fits; PR #513's L1: with no drop its top rose, the ink gap under the role 3px where dev's 18px
+        // name had 5, measured at 390x844), so its growth counts from its own 18. (The pair group's role clears its name by
+        // `nameClr`, which scales with the name.)
+        const drop = big ? 0.72 * Math.max(0, rNamePx0 - (this.isMobile() ? this.NG_NAME_PX_NARROW : 24)) : 0;
         const roleY = sy - (big ? 7 : 5) - lift;
         const nameY = sy + (big ? 11 : 9) - lift + drop;
         const qualY = nameY + this.NG_LABEL_LEAD;
