@@ -24772,12 +24772,12 @@ class Component extends DCLogic {
   // THE WAY THE HOVER'S PULSE TRAVELS (HOVER3): from the main node `f` to the hovered `h`, along the map's own DIRECTED
   // likelihoods (`_edgeW`: a position's moves, a move's landings), so it runs in the direction of play: one edge, or one move
   // between (the likeliest), never through the pair's own tie; null when there is no such way (no pulse).
-  _hoverPath(f, h, rs) {
+  _hoverPath(f, h) {
     const W = this._edgeW, NN = this.nodes.length, n = this.nodes[f];
-    if (!W || !n || h === n.pi || !rs[h]) return null;
+    if (!W || !n || h === n.pi || !this.rsAllowsIdx(h)) return null;
     if (W.get(f * NN + h) > 0) return [f, h];
     let best = null, bw = 0;
-    for (const t of this.adj[f] || []) { const w = (W.get(f * NN + t) || 0) * (W.get(t * NN + h) || 0); if (w > bw && rs[t]) { bw = w; best = [f, t, h]; } }
+    for (const t of this.adj[f] || []) { const w = (W.get(f * NN + t) || 0) * (W.get(t * NN + h) || 0); if (w > bw && this.rsAllowsIdx(t)) { bw = w; best = [f, t, h]; } }
     return best;
   }
   _hoverLit(f, LY, sc) {
@@ -25496,7 +25496,7 @@ class Component extends DCLogic {
     // y), so a hover reads "from here, that way" where its colours are close to the selection's. None without such a way, and
     // nothing to compute when nothing is hovered. Reduced motion: the way drawn still and dashed. Timed from the rest
     // (`_hover.t`), first 0.35 s after it, then every 2.6 s, 1.1 s along; published for the specs (`_lastHoverPulse`).
-    const hp = hv >= 0 && drawFocus >= 0 && this._hoverPath(drawFocus, hv, rsOk);
+    const hp = hv >= 0 && drawFocus >= 0 && this._hoverPath(drawFocus, hv);
     this._lastHoverPulse = null;
     if (hp) {
       const P = hp.map((i) => this.nodes[i]), seg = [], still = this._reducedMotion(), age = this.now - (this._hover.t || 0) - 0.35;
