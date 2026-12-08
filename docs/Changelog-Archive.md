@@ -25131,10 +25131,10 @@ origin/dev v1.363.0 (a merge, no rebase); renumbered from v1.358.0, whose number
 (c3c358d44) and renumbered from v1.366.0.
 - **U258 a (Master the game keeps its drawer).** During Master the game a press on the bare map leaves the drawer and its
   session, by dev's own predicate (`_practiceInDrawer`). The map's tap router closes the drawer only when that predicate is
-  false (read after the press); a press on a place is a press on the map too, since U258-R1 below (this round's first cut let
-  it go on to the place, whose roll ended the session, and so shut the drawer); on a phone the strip's tap stays the drawer's,
-  consumed, and `closeDeckIfStudying` no longer closes it during Master the game. This answers the open question the first round left (its pane-law restatement, "no exception for practice",
-  is withdrawn: the drawer opened again after such a press is Master the game, not its home).
+  false (read after the press); a press on a place is a press on the map too, since U258-R1 below (the first cut let it go on
+  to the place, whose roll ended the session and shut the drawer); on a phone the strip's tap stays the drawer's,
+  consumed, and `closeDeckIfStudying` no longer closes it during Master the game. It answers the first round's open question (its
+  "no exception for practice" is withdrawn: the drawer opened again is Master the game, not its home).
 - **U259 a (the bare map's first click closes only the drawer).** With the drawer and a page open on a computer, the first click
   on the bare map closes the drawer and does nothing else; a second closes the page (BGCLOSE). With the drawer shut the first
   click closes the page, as on dev. The close is the router's (`attachInput`'s `end`); the first round's document pair no longer
@@ -25188,8 +25188,8 @@ origin/dev v1.363.0 (a merge, no rebase); renumbered from v1.358.0, whose number
   went with PR #513's M3: the legend now stands above the cue, and legend-cue-unread pins it). The
   unit: the fit's orb term without the partner ("a name 1px past its room").
 
-**The reader's two findings (v1.390.0, 7 Dec 2026; U258-R1 and U261-R1).** An independent reader of this round found two of the
-answers built short; both are fixed here, each with the test that would have caught it.
+**The reader's two findings (v1.390.0, 7 Dec 2026; U258-R1 and U261-R1).** An independent reader found two answers built short;
+both fixed, each with the test that would have caught it.
 - **U258-R1 (a press on a place during Master the game).** The first cut built U258 a for the bare map only: on a computer one
   click on a PLACE beside Master the game's drawer went on to that place (`stageRollAt`), whose roll ended the session
   (`rollFromPosition`, as on dev) and so, read after the press, shut the drawer too: the card, its session and the drawer went in
@@ -25408,11 +25408,11 @@ before this round, and fixed or recorded); what they found closes each finding's
   592,551 B raw (unchanged, at its ceiling); the first hand 452,032 B gzip (1,712,560 B raw), its core 418,983 B gzip.
 - **Stored keys.** None read, written or changed.
 - **Runs** (`--workers=2`). H1-M2 (port 8491, 6fe75e261's build): 13 journey files, 259 of 259; units 2,167 of 2,167. M3-L3: 12
-  files, 133 of 133. After the checkers (port 8491, this build): the batch of every spec this branch touches (the 21
+  files, 133 of 133. After the checkers (port 8491, this build): every spec this branch touches (the 21
   files of `git diff --name-only c3c358d44...HEAD -- e2e/journeys`, with map-press-closes-page and last-rolls-places, which read the spent and the
   shown exemptions): 429 passed, 2 failed, 8 skipped. The two, this branch's own (live-roll-drawer-press's resting mouse aimed
   during the drawer's glide; map-press-keeps-lit's row re-rendered under it), steadied: 21 of 21 over three repeats, the hover's
-  mutant still red. Units 2,167 of 2,167. `npm run ci:validate -- --keep-going`: 27 of 29 (the actionlint pair, exit 127: no
+  mutant still red. Units 2,167 of 2,167. `npm run ci:validate -- --keep-going`: 27 of 29 (the actionlint pair: no
   binary here).
 - **The syncs (8 Dec 2026).** Merged dev 5da7a4322 (PR #516) and e76171105 (PR #518, SLEEP1); renumbered 1.385.0, then 1.390.0. CI
   run 47898072344's five reds on c86c6e24a, all green on this head: esc-leaves-roll:618 STALE SPEC (lab #25, U259 a, M2; the old
@@ -25431,13 +25431,14 @@ before this round, and fixed or recorded); what they found closes each finding's
   Figures (dev e76171105): eager 395,689
   B gzip (395,456), deferred 575,661 B raw (573,571; its ceiling set to it), first hand 448,068 B, core 414,998 B (447,794,
   414,724). Units 2,188 of 2,188; `npm run ci:validate -- --keep-going` 27 of 29 (the actionlint pair).
-- **LAB ANSWER 9 a (8 Dec 2026).** A list run (either control) keeps its drawer as a session's deck does (M1): a press on the bare
-  map, on a place or beside the drawer, or a phone's strip tap, leaves it on the same card, nothing staged or filed; Esc, ✕ and
-  ‹ Back still end it. One term in `_keepDrawer`: `s.deckList && s.asking && !this._studyOpen` (rows drawn, not loading, empty or
-  done; no deck over it). practice-map-press's ten: 9 red on f38d36686 at their keep claims (the tenth claims a close), 30 of 30
-  after; red under the term gone (9), `asking` never cleared, no `_studyOpen`, the place branch without `deckShown`. R9x killed
-  (the map W / 1.3 wide: 1108 px; R9x 830). Sweep (_keepDrawer 2, deckList 2, closeDeckIfStudying 4, the two
-  controls 5 and 3, list-deck 5, lists-menu 2, studyFromSession 3, openStudy 14, pane-back 9, explorer-close 39, press-outside 26,
-  strip tap 20: 85 files): 1,202 passed, 5 red, no break (two read `neural/dist` from e2e/, green from the root; three timings,
-  green alone); map-sleeps 13 now waits for its band at 520 (red 5 of 25 before), 22 of 22. Eager 395,714, deferred 575,661,
-  first hand 448,098 / core 415,028 B; units 2,202; ci:validate 27 of 29.
+- **LAB ANSWER 9 a (8 Dec 2026).** A list run (either control) keeps its drawer as a session's deck does (M1), from the press that
+  opens it to an exit, its loading and end card included: a press on the bare map, a place or beside the drawer, or a phone's
+  strip tap, leaves it, nothing staged or filed; Esc, ✕ and ‹ Back end it; a deck opened over it (Mastered) keeps nothing. One
+  term in `_keepDrawer`: `s.deckList && !this._studyOpen`; the first cut's `asking` (rows drawn only) let a press beside
+  "Loading cards…" or the end card close it, where a session's cold deck and "Session complete" keep. practice-map-press: 9 of
+  10 red on f38d36686 at their keep claims; both loading tests (decks held) red on dc69d4bae; "a finished list run keeps
+  nothing" red on the fix, restated, M1's graded deck pinned; 72 of 72 (x3). Red under the term gone (11 of 13), `asking` back
+  (loading, end card), no `_studyOpen`, the place branch without `deckShown`; the setup waits for the Principles' redraw. R9x
+  killed (map W / 1.3: 1108 px; R9x 830). Sweep from the root (87 files; 2 new, reading `_studyOpen`): 1,220 passed, 0 red, 9
+  skipped; map-sleeps 13 waits for its band at 520 (red 5 of 25 before), 22 of 22 alone. Eager 395,696, deferred 575,661,
+  first hand 448,076 / core 415,006 B; units 2,202; ci:validate 27 of 29.
