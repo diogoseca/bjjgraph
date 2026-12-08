@@ -1382,7 +1382,11 @@ class Component extends DCLogic {
     this.ctx = this.canvas.getContext("2d");
     this._ro = new ResizeObserver(() => this.resize());
     this._ro.observe(this.wrapRef.current);
-    this._onChoiceFonts = () => { this._inkM = this._nm = null; this.fitChoiceTitles(); this.requestFrame("font"); };   // a font that lands changes every map name's width (`_planNames`), and its face (SLEEP1: a waker)
+    // a font that lands changes every map name's width (`_planNames`), and its face (SLEEP1: a waker). AND THE WIDTHS `_labelWidthPx`
+    // KEEPS (N2, PR #513's independent reader, Re-check 2): on a phone its 22.5px width decides the name's size (`nameFontPx`), so a
+    // name measured on the fallback face before Space Grotesk landed kept that face's verdict for the visit. Pinned by
+    // phone-name-fit.spec.ts ("the web font landing").
+    this._onChoiceFonts = () => { this._inkM = this._nm = this._labelWCache = null; this.fitChoiceTitles(); this.requestFrame("font"); };
     this._on(document.fonts, "loadingdone", this._onChoiceFonts);
     this._onWinResize = () => this.resize();
     this._on(window, "resize", this._onWinResize);

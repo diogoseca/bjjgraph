@@ -137,3 +137,64 @@ test("on a phone the single label's name stands about 5px under its role, as on 
     expect(g!.gap, `${g!.name}: and no further than 6.5px (${JSON.stringify(g)})`).toBeLessThanOrEqual(6.5)
   }
 })
+
+/**
+ * N2 (PR #513's independent reader, Re-check 2): THE 22.5/18 DECISION IS RE-MADE WHEN THE WEB FONT LANDS. `nameFontPx` reads
+ * `_labelWidthPx(n, 22.5)`, which `_labelWCache` keeps by `idx|px|role`; the font-landing hook (`_onChoiceFonts`, on
+ * `document.fonts` "loadingdone") cleared `_inkM` and `_nm` but not this cache, so a name measured before Space Grotesk landed
+ * kept the fallback face's width for the visit, and on a phone that width picks the type size: a name near the bound could be
+ * drawn at 22.5 and cut to "…" (U261-R1's failure) or held at 18 where 22.5 fits. The hook now clears it too.
+ * HOW IT LANDS HERE: the harness answers Google Fonts with an empty stylesheet (e2e/dsl.ts), so no Space Grotesk ever loads and
+ * every width is the fallback's. This test then lands a real face under the name "Space Grotesk" (a FontFace from a local
+ * monospace font, which every Linux runner with Chromium's dependencies carries) after every name was sized on the fallback:
+ * the browser fires "loadingdone" itself, the app's own hook runs, and widths really change.
+ * THE CLAIMS, at 390x844 by touch: premise, the landed face changes the decision for some names (sized before it on the fallback,
+ * every name the app's own way, `nameFontPx`, as the draw sizes those it frames); then, with the cache as the hook left it,
+ * every name's size is the one a fresh measure on the landed face gives (the cache emptied by hand: the measure the hook must
+ * cause); and the current place's name is drawn at its fresh size.
+ * RED WITHOUT IT (MN2, 8 Dec 2026: the hook back to clearing `_inkM` and `_nm` only, built alone, the served neural.js the
+ * mutant's by sha256, the build back byte-identical after): red at "every name is sized on the face that landed" (378 names on
+ * the fallback's verdict, e.g. "Half Guard to Back Take: 22.5 (fresh 18)"); green with it.
+ */
+test("the web font landing re-makes the 22.5/18 decision on the face that landed (N2)", async ({ page }) => {
+  const j = journey(page)
+  await j.boot(MOUNT)
+  await expect(page.locator('[data-reader-ready="true"]')).toBeVisible()
+  await settle(page, j)
+  const before: Record<string, number> = await page.evaluate(() => {
+    const a = (window as W).__neural, out: Record<string, number> = {}
+    for (const n of a.nodes) if (n && a.rsAllowsIdx(n.idx)) out[n.idx] = a.nameFontPx(n)
+    return out
+  })
+  const face = await page.evaluate(async () => {
+    const f = new FontFace("Space Grotesk", 'local("DejaVu Sans Mono Bold"), local("DejaVuSansMono-Bold"), local("Liberation Mono Bold"), local("LiberationMono-Bold"), local("DejaVu Sans Mono"), local("Liberation Mono")', { weight: "100 900" })
+    let done = 0
+    document.fonts.addEventListener("loadingdone", () => { done++ })
+    document.fonts.add(f)
+    try { await f.load() } catch (e) { return { status: f.status, done } }
+    await document.fonts.ready
+    for (let i = 0; i < 20 && !done; i++) await new Promise((r) => setTimeout(r, 50))
+    return { status: f.status, done }
+  })
+  expect(face.status, "premise: a face for Space Grotesk landed").toBe("loaded")
+  expect(face.done, "premise: the browser said so (`loadingdone`, the event the app's hook listens to)").toBeGreaterThan(0)
+  await j.advance(400)
+  const m = await page.evaluate((before) => {
+    const a = (window as W).__neural, after: Record<string, number> = {}
+    for (const k of Object.keys(before)) after[k] = a.nameFontPx(a.nodes[+k])
+    a._labelWCache = null   // a fresh measure of every name on the face that is there now
+    const moved: string[] = [], stale: string[] = []
+    for (const k of Object.keys(before)) {
+      const n = a.nodes[+k], fresh = a.nameFontPx(n)
+      if (fresh !== before[k]) moved.push(n.t)
+      if (after[k] !== fresh) stale.push(`${n.t}: ${after[k]} (fresh ${fresh})`)
+    }
+    return { moved, stale, n: Object.keys(before).length }
+  }, before)
+  expect(m.moved.length, `premise: the face that landed moves some names across the bound (${m.moved.slice(0, 4).join(", ")}, of ${m.n})`).toBeGreaterThan(0)
+  expect({ stale: m.stale.length, first: m.stale.slice(0, 6) }, "every name is sized on the face that landed, none on the fallback's width").toEqual({ stale: 0, first: [] })
+  await j.advance(400)
+  const d = await drawn(page)
+  expect(d, "premise: the current place's name is drawn").not.toBeNull()
+  expect(d!.px, `${d!.name} is drawn at its size on the landed face`).toBe(d!.rule)
+})
