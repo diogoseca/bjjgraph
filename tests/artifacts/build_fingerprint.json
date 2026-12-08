@@ -3,9 +3,9 @@
   "app_provenance": {
    "command": "npm run regenerate:neural",
    "esbuild": "0.27.0",
-   "git_head": "6bce0a46e6105ea61ded92401b0f570a760ee343",
+   "git_head": "bdfa3604c2c0ef909b0bef5ae972035f9550268b",
    "inputs": {
-    "tree": "050ec6e8ae764f56f1f57ca50db37fe66a482516"
+    "tree": "39117e34ff625915b346c7422412f7978e56f07d"
    },
    "package_version": "1.393.0",
    "rows_from": "neural/dist",
@@ -66,21 +66,21 @@
    },
    "static/neural/app/game-model.worker.js": {
     "bytes": 2869,
-    "sha256": "55880e62266013fb6e31f8e9f0e155ac6008bcc4ebf27514af58693dc78ebdd8"
+    "sha256": "bcb2e1d91b49b366a0ee86d8c7b06e124f5270fb124a883b32a2b524e333ed32"
    },
    "static/neural/app/game-study.js": {
     "bytes": 78867,
-    "sha256": "5e171a87795f6ffcd2e81f1c998d60d909166fe099d584b2c1f408acb295b6ba",
+    "sha256": "d9a326a65ed3bb1651873c28edc9b1ab3431be87a8fe6ed3cea49bcf250c5529",
     "version_token": "normalised"
    },
    "static/neural/app/game-study.worker.js": {
     "bytes": 112379,
-    "sha256": "191cd37f4c23591d1b1b6bf9228f89e087bec19dca57956a3a38bf8e7f4b32a3",
+    "sha256": "23d28b1112b7251e9199f147b464b2b3e424e30e4b45600c905176fe07e19ab0",
     "version_token": "normalised"
    },
    "static/neural/app/game-values.js": {
     "bytes": 28182,
-    "sha256": "dd3f12b222b6e1d1aabc502f72bef4bfd8b7284d8e06f8c2bfecfe6791dc4803",
+    "sha256": "bda9c56443b8be48ed8c1af0408b97c69e4add1142c58ac33d6a8665e81f63e6",
     "version_token": "normalised"
    },
    "static/neural/app/game-worker-core-8fb4c67157d70782121019ffbc7f87e314d074d425c0f16df7c9ac919deb3f75.js": {
@@ -105,12 +105,12 @@
     "version_token": "normalised"
    },
    "static/neural/app/reader.js": {
-    "bytes": 52362,
-    "sha256": "bb1403350c3e16919d6ab6af7b92d4a8acfbe7b1e6330c0d72da031c0bc3087c"
+    "bytes": 53561,
+    "sha256": "16878a4c6b06848cac82b9eff58d7bb6ba4300c83d1bb287773217a688126372"
    },
    "static/neural/app/reading.css": {
-    "bytes": 12564,
-    "sha256": "357a63cf79eec692ff59b52136ee864300dd950ad76cc894b990af37b86cd9a2"
+    "bytes": 12544,
+    "sha256": "58a364ec3c2edf2f2d6c7650c0d4e1ac99886dd77947eadf56aab87d734a7fb2"
    },
    "static/neural/app/reference.css": {
     "bytes": 15146,
