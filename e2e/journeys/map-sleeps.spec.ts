@@ -664,7 +664,7 @@ test.describe("the map sleeps when it is still (SLEEP1)", () => {
 
   test("a section that arrives late: laid out where the article stands, and the map sleeps again (PR #519's Related principles)", async ({ page }) => {
     // PR #519 (dev v1.393.0) draws a technique's article without waiting for the concepts index and lands its Related principles
-    // when it comes (`lateLinks`: the card, its index row, one `layoutNow`, the held line put back by a scroll of the reader).
+    // when it comes (the reader's lateLinks lays out the card, its index row, one `layoutNow`, the held line put back by a scroll of the reader).
     // Held here until the map has slept with the article up, then released: the reader's layout and its scroll wake the map
     // as any page change does, and it sleeps again; at rest, nothing it brought keeps a frame going.
     let release!: () => void

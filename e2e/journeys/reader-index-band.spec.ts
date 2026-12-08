@@ -165,7 +165,7 @@ test("each index row answers its own words, the boundaries midway, the ends 5px 
  * A SECTION THAT ARRIVES LATE (PR #519, dev v1.393.0, merged here at v1.395.0; the orchestrator's ruling: "PR #519 added a
  * late-arriving Related principles section to the reader ...: check your reader index band and the held line against a section
  * that arrives late"). A technique's article is drawn without waiting for the concepts index, and its Related principles land
- * when the index does (`lateLinks`): the card in its place, its index row (`tocRow`), one `layoutNow` (the band's one writer,
+ * when the index does (the reader's lateLinks): the card in its place, its index row (its tocRow), one `layoutNow` (the band's one writer,
  * which reads the fade, `indexFade`), and THE HELD LINE: the line being read, the first paragraph or list item at or under the
  * reader's top (the pick `layoutNow`'s `held` makes for a change of the grid's width), put back where it stood on screen.
  * THE CLAIMS, at 1440x900 by mouse, on Hip Bump Sweep's attacking page (four principles name the move), concepts.json held until
@@ -180,7 +180,7 @@ test("each index row answers its own words, the boundaries midway, the ends 5px 
  * No fix was needed: green on the merged tree as first built (8 Dec 2026). MUTANTS (each built alone and run after a green
  * control, the served reader.js the mutant's by sha256, the build back byte-identical after): MLATE, `indexFade` dropped from
  * `layoutNow`'s band (its scroll's call kept) → red at "the rows scroll now, and the fade says where more of them are" (null and
- * no mask, where "b": scrolled 0 of 17, the index not scrolled once since the release); MHELD, `lateLinks` without its held
+ * no mask, where "b": scrolled 0 of 17, the index not scrolled once since the release); MHELD, the reader's lateLinks without its held
  * line's scroll (dev's) → red at "the held line stays where it was" (76.2 -> 343.2 px).
  */
 test("a section that arrives late: the index gains its row, the band still fits and answers by row, its fade follows, the held line stays", async ({ page }) => {
