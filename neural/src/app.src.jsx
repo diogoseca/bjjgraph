@@ -16664,9 +16664,15 @@ class Component extends DCLogic {
     // as a phone's cue stands above it: at the bar's own x, so WINBAR1 reads the bar where it always stands. (The first cut stood it
     // 12px left of the cue, which carried the bar under the column, and WINBAR1 put it away for the whole shared visit from the first
     // landing: the checker of PR #513's fixes.) A hidden cue has no height; a phone's stylesheet holds the legend at 27px.
+    // THE MAP SLEEPS (SLEEP1, dev v1.388.0): this writer runs only in a frame, so the key's 3 s are asked through `_within` (THE
+    // INVENTORY, `startLoop`): a map asleep before they end wakes at them (`due`) and the key goes on time, then the map sleeps
+    // again. No boot measured sleeps inside them today (the opening and the first landing keep it awake past them: "/" sleeps at
+    // 6.8 s, an article at 3.7 s), so the deadline is the key's own, not a lucky neighbour's. Pinned by map-sleeps.spec.ts ("the
+    // legend's key goes 3 s after its first frame, on a map asleep when they end"). Everything else here is written in the frame
+    // that changes it: the bar's and the key's away (the DOM they read wakes the map, `dom`), the step above the cue (its display).
     const leg = this.legendRef.current, bar = this.legendMarkRef.current?.closest(".ng-winbar"), alone = this._mapAlone(), cue = this.shareCueRef.current.getBoundingClientRect();
     this._legendAt ||= this.now;   // the first frame's time (a 0 is taken again: one frame later)
-    const gone = this.now - this._legendAt >= 3;
+    const gone = !this._within(this._legendAt, 3);
     if (leg) { leg.toggleAttribute("data-gone", gone); leg.toggleAttribute("data-away", !alone); leg.parentElement.style.bottom = (cue.height ? this.H - cue.top + 12 : 30) + "px"; }
     // OFF1: a study has no Win %, so the bar is away for the whole study
     if (bar) bar.toggleAttribute("data-away", !!this._studyRoll || !alone && !!this._reader?.barUnder);
@@ -24905,6 +24911,12 @@ class Component extends DCLogic {
   //   setting     `set()`; knowledge `_publishKnowledge` (the gold outlines); paint `_rebuildMapPaint` (the site mix);
   //   data        `ingest`; runtime: the deferred gameplan bundle landing (the light, the look); font: a web font landing (every
   //               name's face and width, `_onChoiceFonts`); due: a `_due` time reached.
+  //   legend      (READER & CHROME, v1.390.0, PR #513) the legend's KEY, gone 3 s after its first frame (`_legendAt`,
+  //               `updateUiShift`): a `due`, asked through `_within`. The branch's other movers ride the wakers above: the
+  //               drawer closed by a press on the map or off the drawer (input; its slide, "pane"), the index's band and fade
+  //               (the reader writes only a change, so `dom` sees nothing at rest; its scroll is input), the Win/Lose bar and the
+  //               legend's step above the share cue (written in the frame, from DOM that wakes it), the 30 and 22.5px names and
+  //               the role line (still at rest; the travelling name is "name"). Pinned by map-sleeps.spec.ts, 11 to 13.
   // THE CLOCK WHILE ASLEEP. `this.now` is the frame's time, stamped by `_tick`; code running between frames (a handler, a timer,
   // a fetch) stamps it too (`flare`, `lastInteract`, `_hover.t`, a beat's `t`). Asleep, the last frame may be minutes old, so a
   // stamp would be born expired (a flare already out, a hover already settled). So while the loop sleeps `now` reads the wall
