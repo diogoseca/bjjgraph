@@ -719,7 +719,11 @@ test.describe("CAP1: a capstone lives only in the roll it starts", () => {
 //       after Master the game wrote belts.won.white, a press beside the drawer 2 -> 3; the refused start left the capstone
 //       live on 14 moves. Green at 5 (dev keeps a capstone on a refused stage too).
 //   C1  `rollFromPosition`'s clear removed: red at 4 only (attempts 2 -> 3). The close still clears, so 1-3 and 7 stay green.
-//       (PR #513's M2: test 4's press beside the open drawer now only closes it; C1's road is test 4b, at the foot.)
+//       (PR #513's M2: test 4's press beside the open drawer now only closes it; C1's road is test 4b, at the foot.) RED AT 4b
+//       ONLY, run on v1.395.0's merged build (8 Dec 2026; the mutant built alone, the file whole after a green control of 17, the
+//       served neural.js the mutant's by sha256, the build back byte-identical after): 16 green, 4b red at "a technique's roll
+//       from Explore, lost: a roll, not the capstone" (live true), "no capstone beat after the start" (["belt_test_lost"]) and
+//       "the saved belts as they were" (attempts.white 2 -> 3).
 //   C2  `_bareMap`'s clear removed: red at 1, 2, 3 and 7, at the +0.1 s check only. NOT KILLED: a stored write; the next
 //       roll's clear (`rollFromPosition`) cancels it first, so the close's clear is what keeps the left board truthful.
 //   C3  `rollFromPosition`'s clear moved before its ruleset refusal: red at 5 only.
