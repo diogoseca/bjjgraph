@@ -37,6 +37,11 @@ import { journey } from "../dsl"
  *   LDJ-9 "Go through every card" only in the empty state                    → "every card anyway, in every state"
  *   LDJ-10 an own list's practice tracked as the share funnel's event        → "its own event, never the share funnel's"
  *   LDJ-11 (in play-from-row.spec.ts) the open list's button on the row's own line → "never on the row's own line"
+ * Added for the reader's re-check (N1), run the same way:
+ *   LDJ-12 `_listsCatchUp` redraws Explore again (`renderExplorer()`, its first body) → "…the figures land in place"
+ *   NOT PINNED HERE: the app passing its live test into the list's due rows (`live: this._listLive()`, re-check N2). The
+ *   module drops a row the test calls retired (tests/list_deck.test.mjs, LD-9); a journey would have to fake the rating's
+ *   live set or a retired grade, so a mutant dropping `live:` at the app's two call sites survives these journeys.
  *   The H1 proof itself: the touch test with lesson credit seeded, run on the PR's head before the fix (d3fbbc54b), red.
  */
 
@@ -217,6 +222,58 @@ test.describe("1440 by mouse", () => {
     await expect.poll(() => session(page).then((s) => s && s.phase), { message: "…and deals the list once the cards are in", timeout: 20_000 }).toBe("new")
     expect((await session(page))!.keys, "every technique's new cards, in the list's order").toEqual(L.keys)
     await answer(page, false)
+  })
+
+  test("the lists' due figures land in place when the study runtime does: a rename being typed keeps its field, text and caret, and the list keeps its scroll", async ({ page }) => {
+    // the reader's re-check, N1: the runtime is fetched when the drawer opens and lands later (seconds on a slow phone). The
+    // rows drawn before it have no due figure; when it lands, the figures must be PAINTED, never Explore redrawn under a hand
+    const j = journey(page)
+    await j.boot("/")
+    await j.land("Mount Top")
+    let release!: () => void, asked = 0
+    const gate = new Promise<void>((r) => { release = r })
+    await page.route("**/app/gameplan.js*", async (route) => { asked++; await gate; await route.continue() })   // after boot's routes: it wins
+    try {
+      const L = await seed(page, "Due when it lands", ["Armbar from Mount"], { "Armbar from Mount": [1, -1, 5] })
+      const R = await seed(page, "Being renamed", ["Upa Escape"], {})
+      expect(await page.evaluate(() => !!(window as W).__neural._gameplanRuntime), "premise: no study runtime yet").toBe(false)
+      await openPane(page, false)
+      await expect.poll(() => asked, { message: "premise: the drawer's opening asked for the runtime, and it is held" }).toBeGreaterThan(0)
+      const row = `[data-list-row="${L.id}"]`
+      await page.locator(`[data-list-row="${R.id}"]`).scrollIntoViewIfNeeded()
+      await expect(page.locator(`${row} [data-list-due]`), "premise: no figure before the runtime").toHaveCount(0)
+
+      // a rename being typed: ⋮ → Rename, a new name typed over the old, the caret moved back two letters
+      await j.clickByMouse(`[data-list-menu="${R.id}"]`, "⋮")
+      await j.clickByMouse(`[data-list-menu-open="${R.id}"] [data-list-menu-item="rename"]`, "Rename")
+      const inp = `[data-list-rename="${R.id}"]`
+      await expect(page.locator(inp)).toBeFocused()
+      await page.keyboard.type("Tuesday")
+      await page.keyboard.press("ArrowLeft")
+      await page.keyboard.press("ArrowLeft")
+      // the scroll and the two rows as they stand, marked, so a redraw (a new element) cannot pass as the same
+      const before = await page.evaluate(({ row, inp }) => {
+        const el = document.querySelector(row) as W, field = document.querySelector(inp) as W
+        el.__n1 = 1; field.__n1 = 1
+        let sc: W = el.parentElement; while (sc && !(sc.scrollHeight > sc.clientHeight && /auto|scroll/.test(getComputedStyle(sc).overflowY))) sc = sc.parentElement
+        return { scroll: sc ? sc.scrollTop : null }
+      }, { row, inp })
+
+      release()
+      await expect.poll(() => page.evaluate(() => !!(window as W).__neural._gameplanRuntime), { message: "the runtime landed", timeout: 20_000 }).toBe(true)
+      await expect(page.locator(`${row} [data-list-due]`), "the figure arrives with the runtime").toHaveText("1 due", { timeout: 10_000 })
+      const after = await page.evaluate(({ row, inp }) => {
+        const el = document.querySelector(row) as W, field = document.querySelector(inp) as W, f = document.activeElement as W
+        let sc: W = el && el.parentElement; while (sc && !(sc.scrollHeight > sc.clientHeight && /auto|scroll/.test(getComputedStyle(sc).overflowY))) sc = sc.parentElement
+        return { sameRow: !!(el && el.__n1), sameField: !!(field && field.__n1), focused: f === field, value: field && field.value,
+          caret: field ? [field.selectionStart, field.selectionEnd] : null, scroll: sc ? sc.scrollTop : null }
+      }, { row, inp })
+      expect([after.sameRow, after.sameField], "the figures land in place: the rows are the same elements, nothing redrawn").toEqual([true, true])
+      expect({ focused: after.focused, value: after.value, caret: after.caret }, "a rename being typed keeps its field, text and caret").toEqual({ focused: true, value: "Tuesday", caret: [5, 5] })
+      expect(after.scroll, "the list keeps its scroll").toBe(before.scroll)
+      await page.keyboard.press("Enter")
+      await expect(page.locator(`[data-list-name="${R.id}"]`), "…and the rename commits as typed").toHaveText("Tuesday")
+    } finally { release() }
   })
 
   test("a no-gi player's list never deals a gi-only technique; past midnight the session keeps counting", async ({ page }) => {

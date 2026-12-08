@@ -26,10 +26,12 @@ const ngListN = (n, one, many) => n + " " + (n === 1 ? one : many);
 // come from here. The row used to read the app's `duePool`, a second answer to the same question, and the two disagreed on a
 // shared question filed under a deck that no longer holds it ("1 due" on the row, "Nothing in this list is due" inside).
 // Oldest due first, as `ngGameplanDebt` orders it: never re-sorted here (tests/list_deck.test.mjs pins it against a sort by name).
-function ngListDebt({ keys = [], srs = {}, day, decks = {} }) {
+// `live(deck, question)`: the app's own test (`_rowLive`); a row it calls retired (false) is dropped before anything counts it.
+// An unloaded deck's questions ARE its schedule rows, so without it a retired row was counted until the deck loaded (N2).
+function ngListDebt({ keys = [], srs = {}, day, decks = {}, live }) {
   const scope = [...new Set(keys)].filter((k) => Object.hasOwn(decks, k));
   const mine = {}, own = {};
-  for (const k of scope) { own[k] = decks[k]; if (srs[k]) mine[k] = srs[k]; }
+  for (const k of scope) { own[k] = decks[k]; if (srs[k]) mine[k] = live ? Object.fromEntries(Object.entries(srs[k]).filter(([q]) => live(k, q) !== false)) : srs[k]; }
   return { scope, due: ngGameplanDebt({ srs: mine, day, decks: own }).rows };
 }
 
@@ -39,8 +41,8 @@ export function ngListDeckDue(args) {
 }
 
 /** What the list holds for review today: { due, fresh, missing, next } (rows as Practice's, `kind` "due" or "new"). */
-export function ngListDeck({ keys = [], srs = {}, day, decks = {} }) {
-  const { scope, due } = ngListDebt({ keys, srs, day, decks });
+export function ngListDeck({ keys = [], srs = {}, day, decks = {}, live }) {
+  const { scope, due } = ngListDebt({ keys, srs, day, decks, live });
   // every question with a row anywhere has been answered: it is due or it is learned, never new
   const seen = new Set();
   for (const cards of Object.values(srs || {})) for (const qh of Object.keys(cards || {})) seen.add(qh);

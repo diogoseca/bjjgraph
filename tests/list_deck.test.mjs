@@ -13,6 +13,8 @@
 //   LD-6 the due rows re-sorted by deck name                      → "oldest due first: never by name, size or the list's order"
 //   LD-7 the due rows reversed                                    → "oldest due first: never by name, size or the list's order"
 //   LD-8 the row's figure counted from the list's raw srs rows    → "the row's figure is the session's due count, one computation"
+// Added for the reader's re-check (N2), run the same way:
+//   LD-9 the app's live test ignored (`live` dropped in ngListDebt) → "a row known retired is never counted, its deck loaded or not"
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { ngListDeck, ngListDeckDue, ngListDeckReview, ngListDeckProgress } from "../neural/src/list-deck.src.js";
@@ -115,4 +117,20 @@ test("the row's figure is the session's due count, one computation", () => {
   assert.equal(ngListDeckDue(args), review.count, "the row says what the session asks");
   assert.equal(ngListDeckDue(args), 2);
   assert.equal(ngListDeckDue({ ...args, srs: {} }), 0, "nothing due, no figure");
+});
+
+test("a row known retired is never counted, its deck loaded or not", () => {
+  // The reader's probe (re-check N2): Armbar's cards are not loaded yet, so its questions are its schedule rows. a1 is live;
+  // x8 and x9 are retired (the app's `_rowLive` says false). The row said "3 due" until the deck loaded, then "1 card due".
+  const srs = { "Armbar|Attacker": { a1: due(), x8: due(), x9: due() } };
+  const cold = { ...decks, "Armbar|Attacker": { count: 3, exact: false, questions: ["a1", "x8", "x9"] } };
+  const live = (k, q) => q === "a1";
+  const args = { keys: ["Armbar|Attacker"], srs, day: DAY, live };
+  assert.equal(ngListDeckDue({ ...args, decks: cold }), 1, "the deck not loaded: only the live row counts");
+  const loaded = ngListDeckReview(ngListDeck({ ...args, decks }), DAY);
+  assert.deepEqual([loaded.phase, loaded.questions], ["due", ["a1"]]);
+  assert.equal(ngListDeckDue({ ...args, decks }), loaded.count, "the deck loaded: the row says what the session asks");
+  assert.equal(ngListDeckDue({ ...args, decks: cold }), loaded.count, "…and said it before the deck loaded");
+  // not known yet (null) still counts, as the app's due pool counts it: only a row KNOWN retired is dropped
+  assert.equal(ngListDeckDue({ ...args, decks: cold, live: () => null }), 3);
 });

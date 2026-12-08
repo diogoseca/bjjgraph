@@ -11754,12 +11754,32 @@ class Component extends DCLogic {
     if (this.flashcards && this.flashcards.decks) return Promise.resolve();
     return new Promise((res) => (this._decksWaiters = this._decksWaiters || []).push(res));
   }
-  /** The lists drawn before the runtime or the manifest could give their due figures are drawn again once both are in. */
+  // THE LISTS' DUE FIGURES LAND WHERE THEY STAND (the reader of PR #516, N1). A list drawn before the study runtime or the
+  // deck manifest has no figure yet (`_listDueN`); once both are in, each row's "N due" and its open list's button label are
+  // painted in place. It used to redraw Explore (`renderExplorer`), unguarded, on the first drawer opening of every page
+  // load (the runtime is fetched then, SIDE-R2 B1): the list jumped to its top, a press in flight met a replaced row (the
+  // DRAW2 class) and a rename being typed lost its field. Nothing here rebuilds a row, so scroll, focus, caret and a press
+  // are untouched. Pinned by list-deck.spec.ts ("…land in place when the study runtime does…").
   _listsCatchUp() {
     if (!this._listsLate || !this._gameplanRuntime || !(this.flashcards && this.flashcards.decks)) return;
     this._listsLate = false;
-    try { this.renderExplorer(); } catch (e) { /* non-fatal */ }
+    for (const row of document.querySelectorAll("[data-list-row]")) {
+      const id = row.getAttribute("data-list-row"), lk = this._listKeys(id), due = lk.length ? this._listDueN(lk) : 0;
+      const old = row.querySelector("[data-list-due]"), count = row.querySelector("[data-list-count]"), go = row.querySelector("[data-list-practice]");
+      if (old) old.remove();
+      if (due && count) count.after(this._listDueChip(due));
+      if (go) { if (lk.length) go.textContent = this._listPracticeLabel(due); else go.remove(); }
+    }
   }
+  // the row's "3 due", in Practice's Review ink, and the open list's button: one shape for the draw and the late paint
+  _listDueChip(due) {
+    const d = document.createElement("span");
+    d.setAttribute("data-list-due", String(due));
+    d.style.cssText = "flex:none;font-size:10.5px;font-weight:600;color:#e9bd70;";
+    d.textContent = due + " due";
+    return d;
+  }
+  _listPracticeLabel(due) { return due ? "Practice this list · " + due + " due" : "Practice this list"; }
   // A LIST HAS TWO HALVES AND THEY ANSWER DIFFERENTLY (v1.167.0). Its CONTENT is a record — a class a coach posted stays what
   // they posted, so `listIdxs` is left whole and the rows still render. What is DEALT from it is material, and material obeys
   // the ruleset. Filtering `listIdxs` itself would be the tempting half-fix and is wrong in the other direction: it would
@@ -11774,7 +11794,7 @@ class Component extends DCLogic {
   }
   // the list's obligation now (`ngListDeck`): its due cards, or, when nothing in it is due, its new cards
   _listDeckSnap(s) {
-    const R = this._gameplanRuntime, day = this._epochDay(), r = R.ngListDeckReview(R.ngListDeck({ keys: s.all, srs: this.srs, day, decks: this._gameplanDecks(false, s.all) }), day);
+    const R = this._gameplanRuntime, day = this._epochDay(), r = R.ngListDeckReview(R.ngListDeck({ keys: s.all, srs: this.srs, day, decks: this._gameplanDecks(false, s.all), live: this._listLive() }), day);
     Object.assign(s, { review: r, live: null, drillAll: false, keys: r.rows.map((x) => x.key), sub: r.sub, empty: r.empty, idx: 0 });
     this.renderSession();
   }
@@ -11788,8 +11808,12 @@ class Component extends DCLogic {
   _listDueN(keys) {
     const R = this._gameplanRuntime;
     if (!R || !(this.flashcards && this.flashcards.decks)) { this._listsLate = true; return 0; }
-    return R.ngListDeckDue({ keys, srs: this.srs, day: this._epochDay(), decks: this._gameplanDecks(false, keys) });
+    return R.ngListDeckDue({ keys, srs: this.srs, day: this._epochDay(), decks: this._gameplanDecks(false, keys), live: this._listLive() });
   }
+  // A ROW KNOWN RETIRED IS NEVER COUNTED OR ASKED (the reader of PR #516, N2): `_rowLive`, DUE1's own test, as `duePool`
+  // reads it. Without it the row's figure counted every due row of a deck whose cards were not loaded yet, retired ones
+  // too ("3 due" on the row, "1 card due" inside). Not known yet (null) still counts, as `duePool` counts it.
+  _listLive() { return (k, q) => this._rowLive(k, q); }
   // "GO THROUGH EVERY CARD" IN EVERY STATE of a list's session, own list or received class (the orchestrator's ruling of 7 Dec
   // 2026 on the reader's M1: "Drill these" can still ask every card whatever is due): under the rows, under the end card, and
   // as the empty state's one press. Not on the every-card drill itself, nor while the cards are loading.
@@ -13190,7 +13214,7 @@ class Component extends DCLogic {
         count.textContent = String(l.items.length);
         main.appendChild(count);
         // ...and how many of its cards are due, in Practice's Review ink (LISTDECK1): "3 due"; nothing when none is
-        if (due) { const d = document.createElement("span"); d.setAttribute("data-list-due", String(due)); d.style.cssText = "flex:none;font-size:10.5px;font-weight:600;color:#e9bd70;"; d.textContent = due + " due"; main.appendChild(d); }
+        if (due) main.appendChild(this._listDueChip(due));
       }
       row.appendChild(main);
 
@@ -13257,7 +13281,7 @@ class Component extends DCLogic {
         items.style.cssText = "flex-basis:100%;width:100%;min-width:0;margin-top:2px;";
         // THE OPEN LIST'S ONE CLEAR PRESS (LISTDECK1): its cards as a deck, due first; not drawn when it has nothing to ask
         if (lk.length) {
-          const go = this.drillBtn(due ? "Practice this list · " + due + " due" : "Practice this list", true);
+          const go = this.drillBtn(this._listPracticeLabel(due), true);
           go.setAttribute("data-list-practice", id);
           go.style.cssText += "display:block;width:calc(100% - 10px);margin:4px 0 6px 10px;min-height:" + (thumb ? 44 : 34) + "px;";
           go.addEventListener("click", (e) => { e.stopPropagation(); this.openListSession(id); });
