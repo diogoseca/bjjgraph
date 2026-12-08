@@ -18,8 +18,9 @@ import { journey } from "../dsl"
  *     index has no box (at 390 it never has one), no sampled point of their last boxes is theirs (elementFromPoint), and a real
  *     press on bare map inside the article's last box reaches nothing of the reader. Never opacity: hidden, not faded.
  *  2. The map's key follows its rule (`_mapAlone`): with nothing of a node on screen, free roam is the map alone, so it shows.
- *     CLAIM CHANGED (UXLAB #9/#35, owner 2026-12-04): the whole legend shows only its first 3 s of the visit, then is gone for
- *     good (legend-search.spec.ts), so free roam, seconds into the visit, has it hidden: the map alone no longer brings it back.
+ *     CLAIM CHANGED (UXLAB #9/#35, owner 2026-12-04): the key shows only its first 3 s of the visit, then is gone for good
+ *     (legend-search.spec.ts), so free roam, seconds into the visit, has it hidden: the map alone no longer brings it back. The
+ *     win bar stays (PR #513's M3: information, not legend), and the map alone keeps it (WINBAR1's other half).
  *  3. Landing again brings them back. On the node free roam left: the same article, not rendered again, and not sent back to its
  *     top; at 1440 the index too. Entering free roam itself moves nothing: the reader's scroll is the same before and after.
  *  4. An article opened on purpose from free roam shows: a Principle's row in the drawer.
@@ -137,14 +138,16 @@ async function roamed(page: Page, j: ReturnType<typeof journey>, touch: boolean,
   const after = await screenOf(page)
   expect({ clicks: await page.evaluate(() => (window as W).__readerClicks), roam: after.roam, visibility: after.articleVisibility },
     `free roam: a press where the article was reaches nothing of it (${how})`).toEqual({ clicks: 0, roam: true, visibility: "hidden" })
-  // UXLAB #9/#35: the legend's 3 s are long past, so the map alone keeps it away (it was "the key shows"). The flag is pumped
+  // UXLAB #9/#35: the key's 3 s are long past, so the map alone keeps it away (it was "the key shows"). The flag is pumped
   // time's; the fade is CSS, on the browser's own clock (helmet.html: hidden .6s after the flag), and a run read the box still
   // visible with the flag set, 7.8 s of pumped time in: inside the fade's .6s of real time. So the flag first, then the fade's
   // end awaited in real time, then hidden through 3 more frames (a flag dropped and set again would restart the fade and show it)
-  const legend = () => page.evaluate(() => { const b = (window as W).__neural.legendRef.current.parentElement; return [b.hasAttribute("data-away"), getComputedStyle(b).visibility] })
-  expect((await legend())[0], `free roam is the map alone, and the legend is away (${how})`).toBe(true)
-  await expect.poll(async () => (await legend())[1], { message: `the legend's fade ends hidden (${how})`, timeout: 3000 }).toBe("hidden")
-  for (let i = 0; i < 3; i++) { await frame(j); expect(await legend(), `free roam is the map alone, and the legend stays gone (${how})`).toEqual([true, "hidden"]) }
+  const key = () => page.evaluate(() => { const k = (window as W).__neural.legendRef.current; return [k.hasAttribute("data-gone"), getComputedStyle(k).visibility] })
+  expect((await key())[0], `free roam is the map alone, and the key is gone (${how})`).toBe(true)
+  await expect.poll(async () => (await key())[1], { message: `the key's fade ends hidden (${how})`, timeout: 3000 }).toBe("hidden")
+  for (let i = 0; i < 3; i++) { await frame(j); expect(await key(), `free roam is the map alone, and the key stays gone (${how})`).toEqual([true, "hidden"]) }
+  // PR #513's M3: the win bar is not the key; the map alone keeps it (WINBAR1's other half, U137 a)
+  expect(await page.evaluate(() => getComputedStyle(document.querySelector(".ng-winbar")!).visibility), `free roam is the map alone, and the win bar shows (${how})`).toBe("visible")
 }
 
 for (const [width, height, touch] of [[390, 844, false], [390, 844, true], [1440, 900, false], [1440, 900, true]] as [number, number, boolean][]) {

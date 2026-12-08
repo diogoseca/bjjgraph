@@ -12,22 +12,30 @@ import { resolve } from "node:path"
  *  3. "A search icon on the right of the dashboard, next to the open drawer icon."
  * CLAIMS CHANGED (UXLAB #9 and #35, owner 2026-12-04: "Legend: 3 s, then fades away", "Legend: bottom right, shown once"): the
  * legend (the key and the win bar) moved from the bottom left, where the player's controls stand now, to the bottom right,
- * right-aligned; it shows for its first 3 s of the map's frames, fades over 0.6 s, and is then hidden (visibility, so out of the
- * accessibility tree; it never took a press) for the rest of the visit, the map alone included. A once-per-visit flag
- * (`_legendAt`, the first frame's time, `updateUiShift`), never a replayed animation. So note 2's step-aside is gone with the bar's place in the index's
- * column, and note 1 holds only inside those 3 s (the key still shows on the map alone and stays away on a revealed node).
+ * right-aligned, and its KEY shows for its first 3 s of the map's frames, fades over 0.6 s, and is then hidden (visibility, so out
+ * of the accessibility tree; it never took a press) for the rest of the visit, the map alone included. A once-per-visit flag
+ * (`_legendAt`, the first frame's time, `updateUiShift`), never a replayed animation. So note 1 holds only inside those 3 s.
+ * PR #513's M3 (orchestrator's ruling, 2026-12-07): "the live Win/Lose bar is information, not legend: it stays for the whole
+ * roll"; only the key goes. The bar keeps dev's own rules: away under the reader's column while it is on screen (WINBAR1) and
+ * back on the map alone (U137 a). Note 2's step-aside went with the bar's place in the index's column; at the bottom right what
+ * puts the bar away for want of room is the column of a narrower screen, and with room again it comes back. A share cue stands
+ * in the same corner on a computer, so the legend stands left of it.
  *
  * THE CLAIMS, by mouse and by touch:
  *  - the legend stands at the bottom right, right-aligned (the key and the bar end at its right edge), and shows on arrival;
- *  - in its first 3 s the key shows on the map alone and is hidden on a page whose article is on screen (`_mapAlone`), while the
- *    bar shows; past 3 s of frames the whole legend is hidden, and it stays hidden: on the map alone again, and after a resize;
- *  - the film's seat row keeps the win figure once the bar is gone; the legend never meets the index; every index row stays
- *    reachable (1366x768 by touch) and answers its press.
+ *  - in its first 3 s the key shows on the map alone and is hidden while a node's card, film or article is on screen
+ *    (`_mapAlone`), on a page whose article is alone on screen too (a Principle by its URL); past 3 s of frames the key is
+ *    hidden, and it stays hidden: on the map alone again, and after a resize;
+ *  - the win bar stays past the key's 3 s: on the map, on a node's page beside the index, on the map alone again (at 768, where
+ *    it was away under the column); where a narrower screen puts it under the column it is away, the film's seat row keeping the
+ *    figure, and with room again it comes back; beside a share cue it stands 12px left of it (a phone's cue stands above it);
+ *  - the legend never meets the index; every index row stays reachable (1366x768 by touch) and answers its press.
  *  - the search icon is a 44px target 6px right of the drawer button, at its top, covering neither the index nor the stage;
  *    every sampled point of it at 390x631 hits it; a press opens the drawer with its search box focused; it is hidden while the
  *    drawer is open; "/" takes the same seam.
- * HARNESS: frames move only with `j.advance` (test mode arms no rAF loop), so each read pumps one first, and the legend's 3 s are
- * pumped frame time; its 0.6 s fade is a CSS transition in wall time, so the hidden state is polled. The DSL serves `{}`
+ * HARNESS: frames move only with `j.advance` (test mode arms no rAF loop), so each read pumps one first, and the key's 3 s are
+ * pumped frame time; its 0.6 s fade is a CSS transition in wall time, so the hidden state is polled, and a bar that STAYS is read
+ * once the slowest fade would be over (`barStays`: a bar put away is still visible through its transition). The DSL serves `{}`
  * dossiers; the seat-row case routes real ones so the film has its seat row. Red-proof is at the foot of this file.
  */
 
@@ -43,8 +51,17 @@ const legend = (page: Page) => page.evaluate(() => {
   const key = [...k.children].map(c => ((c as HTMLElement).lastElementChild as HTMLElement).getBoundingClientRect().right)
   return { box: getComputedStyle(box).visibility, key: getComputedStyle(k).visibility + " " + getComputedStyle(k).opacity, bar: getComputedStyle(bar).visibility,
     right: innerWidth - r.right, bottom: innerHeight - r.bottom, keyRight: r.right - kr.right, barRight: r.right - br.right, rows: key.map(x => r.right - x),
-    now: a.now as number, article: on(a._reader?.articleEl), card: on(a._landEl), film: on(a._landFilmEl), roam: !!a._roam }
+    now: a.now as number, t: a.now - (a._legendAt || a.now), article: on(a._reader?.articleEl), card: on(a._landEl), film: on(a._landFilmEl), roam: !!a._roam }
 })
+const keyShown = async (page: Page) => (await legend(page)).key.split(" ")[0]
+/** The win bar as a player sees it once any fade has run: its own decision, then its computed visibility (inherited from the
+ *  legend's box too) after 0.7 s of real time, longer than the slowest of the legend's transitions (0.6 s). */
+const barStays = async (page: Page) => {
+  await page.waitForTimeout(700)
+  return page.evaluate(() => { const b = document.querySelector(".ng-winbar") as HTMLElement; return { away: b.hasAttribute("data-away"), visibility: getComputedStyle(b).visibility } })
+}
+const STAYS = { away: false, visibility: "visible" }
+const under = (page: Page) => page.evaluate(() => { const b = document.querySelector(".ng-winbar")!.getBoundingClientRect(), g = document.querySelector("[data-reader-body]")!.getBoundingClientRect(); return b.left < g.right && b.right > g.left })
 /** A point of bare map: the canvas owns it AND the app's own picker (`_updateHover`, the tap's hit test) finds no node there. */
 const emptyMap = (page: Page) => page.evaluate(() => {
   const a = (window as W).__neural, was = a._hover
@@ -61,7 +78,7 @@ const emptyMap = (page: Page) => page.evaluate(() => {
 for (const [width, height, touch] of [[1440, 900, false], [768, 1024, true]] as [number, number, boolean][]) {
   test.describe(`${width}x${height}, by ${touch ? "touch" : "mouse"}`, () => {
     test.use({ viewport: { width, height }, hasTouch: touch })
-    test(`UXLAB #9/#35: the legend shows at the bottom right for its first 3 s, the key on the map alone, then is gone for the visit (${width}, by ${touch ? "touch" : "mouse"})`, async ({ page }) => {
+    test(`UXLAB #9/#35: the legend shows at the bottom right, its key for its first 3 s and on the map alone, then gone for the visit; the win bar stays (${width}, by ${touch ? "touch" : "mouse"})`, async ({ page }) => {
       const j = journey(page)
       await j.boot("/")
       await frame(j)
@@ -71,38 +88,57 @@ for (const [width, height, touch] of [[1440, 900, false], [768, 1024, true]] as 
       expect([Math.round(start.right), Math.round(start.bottom)], "the legend stands 38px from the right, 30px from the bottom").toEqual([38, 30])
       expect([Math.round(start.keyRight), Math.round(start.barRight), ...start.rows.map(Math.round)], "right-aligned: the key, each row's word and the bar end at its right edge").toEqual([0, 0, ...start.rows.map(() => 0)])
       await expect.poll(async () => { await frame(j); const l = await legend(page); return [l.box, l.key, l.bar].join(" ") }, { message: "it shows on arrival, the key on the map alone" }).toBe("visible visible 1 visible")
-      // ...for its first 3 s of frames, then fades and is hidden
+      // ...the key for its first 3 s of frames, then it fades and is hidden
       const left = 2.9 - (await legend(page)).now
       if (left > 0) await j.advance(left * 1000)
-      expect((await legend(page)).box, "still shown just under 3 s").toBe("visible")
+      expect(await keyShown(page), "the key still shows just under 3 s").toBe("visible")
       await j.advance(300)
-      await expect.poll(async () => (await legend(page)).box, { message: "past 3 s the legend is hidden" }).toBe("hidden")
-      await expect(page.locator(".ng-legend"), "and out of the accessibility tree").toBeHidden()
-      // it stays gone: a landing, then the map alone again (free roam, U123), where the key used to come back
+      await expect.poll(() => keyShown(page), { message: "past 3 s the key is hidden" }).toBe("hidden")
+      await expect(page.locator(".ng-legendkey"), "and out of the accessibility tree").toBeHidden()
+      expect(await barStays(page), "past the key's 3 s the win bar stays (PR #513 M3: information, not legend)").toEqual(STAYS)
+      // a landing: the bar stays where it is clear of the reader's grid (1440, beside the index) and is away where it falls under
+      // it (768), measured from the boxes (WINBAR1, owner 2026-11-11; winbar-fold.spec.ts pins the 768 half)
       await j.land("Mount Top")
       await expect(page.locator('[data-reader][data-reader-ready="true"]')).toBeVisible()
       await j.readerLayoutSettled(); await frame(j)
+      const landed = await legend(page)
+      expect(landed.card || landed.article, `premise: the node's card or article is on screen ${JSON.stringify(landed)}`).toBe(true)
+      expect(await under(page), "premise: the bar falls under the grid at 768 and not at 1440").toBe(width < 1000)
+      if (width < 1000) await expect(page.locator(".ng-winbar"), "under the column the win bar is away").toBeHidden()
+      else expect(await barStays(page), "the win bar stays").toEqual(STAYS)
+      // A patch earned at this landing shows its notice at the top; put it away first, so no tap below lands on it.
       const reward = await page.evaluate(() => { const b = document.querySelector("[data-reward-close]"), r = b?.getBoundingClientRect(); return r && r.width ? [r.left + r.width / 2, r.top + r.height / 2] as [number, number] : null })
       if (reward) { if (touch) await page.touchscreen.tap(...reward); else await page.mouse.click(...reward); await j.advance(600); await j.readerLayoutSettled() }
+      // Free roam: one press on the bare map closes the page, and the article goes with it (U123; BGCLOSE, v1.294.0): the map
+      // alone again, where the key used to come back
       await j.advance(600)
       const tap = await emptyMap(page); expect(tap, "premise: an empty point on the map").not.toBeNull()
       if (touch) await page.touchscreen.tap(...tap!); else await page.mouse.click(...tap!)
       await j.readerLayoutSettled(); await frame(j)
       const roam = await legend(page)
       expect({ card: roam.card, film: roam.film, roam: roam.roam, article: roam.article }, "premise: free roam, the map alone again").toEqual({ card: false, film: false, roam: true, article: false })
-      for (let i = 0; i < 4; i++) { await frame(j); expect((await legend(page)).box, "the map alone does not bring the legend back").toBe("hidden") }
+      for (let i = 0; i < 4; i++) { await frame(j); expect(await keyShown(page), "the map alone does not bring the key back").toBe("hidden") }
+      // WINBAR1's other half (owner's pick U137 a): the bar is away only while the article's column is on screen, so the map alone
+      // has it back, at 768 too (where it was away under the column above)
+      await expect.poll(async () => { await frame(j); return page.evaluate(() => getComputedStyle(document.querySelector(".ng-winbar")!).visibility) }, { message: "the map alone keeps the win bar" }).toBe("visible")
+      expect(await barStays(page), "the map alone keeps the win bar").toEqual(STAYS)
       await page.setViewportSize({ width: width - 40, height }); await settle(j)
-      expect((await legend(page)).box, "nor does a resize").toBe("hidden")
+      expect(await keyShown(page), "nor does a resize bring the key back").toBe("hidden")
     })
   })
 }
 
+const seatFigure = (page: Page) => page.evaluate(() => ({ bar: document.querySelector(".ng-winbar [data-legend-win]")!.getAttribute("data-win-chance")!, seat: document.querySelector("[data-current-film-win]")?.textContent ?? null }))
+const realPage = async (page: Page, j: ReturnType<typeof journey>, path: string) => {
+  await j.boot(path, { beforeNavigate: async () => { await page.route("**/static/neural/content/*.json", route => route.continue()) } })
+  await expect(page.locator('[data-reader][data-reader-ready="true"]')).toBeVisible()
+}
+
 test.describe("a page on arrival, 1440 by mouse", () => {
   test.use({ viewport: { width: 1440, height: 900 } })
-  test("UXLAB #9/#35: on a page the key is away from the start, the bar shows its 3 s, and the film's seat row keeps the figure after", async ({ page }) => {
+  test("UXLAB #9/#35: on a node's page the key is away from the start; the bar shows, and past the key's 3 s it stays, with the film's seat row's figure", async ({ page }) => {
     const j = journey(page)
-    await j.boot("/Positions/Mount/Top", { beforeNavigate: async () => { await page.route("**/static/neural/content/*.json", route => route.continue()) } })
-    await expect(page.locator('[data-reader][data-reader-ready="true"]')).toBeVisible()
+    await realPage(page, j, "/Positions/Mount/Top")
     await frame(j)
     const first = await legend(page)
     expect(first.now, "premise: inside the legend's 3 s").toBeLessThan(2.5)
@@ -112,10 +148,35 @@ test.describe("a page on arrival, 1440 by mouse", () => {
     const toc = await page.evaluate(() => { const t = (window as W).__neural._readerTocEl, r = t && !t.hidden ? t.getBoundingClientRect() : null, b = document.querySelector(".ng-legend")!.getBoundingClientRect(); return r && { meets: b.left < r.right && b.right > r.left && b.top < r.bottom && b.bottom > r.top } })
     expect(toc, "the legend never meets the index").toEqual({ meets: false })
     await j.advance(3200)
-    await expect.poll(async () => (await legend(page)).box, { message: "past 3 s the legend is hidden" }).toBe("hidden")
+    await expect.poll(() => page.evaluate(() => (window as W).__neural.legendRef.current.hasAttribute("data-gone")), { message: "premise: past 3 s, the key is gone" }).toBe(true)
+    expect(await barStays(page), "past the key's 3 s the bar stays on the page (PR #513 M3)").toEqual(STAYS)
     await expect.poll(() => page.locator(".ng-winbar [data-legend-win]").getAttribute("data-win-chance"), { message: "premise: the bar's number is worked out", timeout: 60_000 }).toMatch(/\d/)
-    const fig = await page.evaluate(() => ({ bar: document.querySelector(".ng-winbar [data-legend-win]")!.getAttribute("data-win-chance")!, seat: document.querySelector("[data-current-film-win]")?.textContent ?? null }))
-    expect(fig.seat, "the film's seat row keeps the figure once the bar is gone").toBe(fig.bar.replace(/%/g, ""))
+    const fig = await seatFigure(page)
+    expect(fig.seat, "the bar and the film's seat row print the same figure").toBe(fig.bar.replace(/%/g, ""))
+  })
+})
+
+const bar = (page: Page) => page.evaluate(() => getComputedStyle(document.querySelector(".ng-winbar")!).visibility)
+test.describe("1440, by mouse", () => {
+  test.use({ viewport: { width: 1440, height: 900 } })
+  // v1.254.0's step-aside ("comes back when there is room") at the bar's place since UXLAB #35, the bottom right: what takes its
+  // room there is the reader's column on a narrower screen (WINBAR1, `barUnder`), and with room again the bar comes back.
+  test("v1.254.0, WINBAR1: the win bar steps aside where the column takes its room, the film's seat row keeping the figure, and with room again, the bar comes back (1440, by mouse)", async ({ page }) => {
+    const j = journey(page)
+    await realPage(page, j, "/Positions/Mount/Top")
+    await expect(page.locator(".ng-reader-toc"), "premise: the index stands beside the grid").toBeVisible()
+    await j.readerLayoutSettled(); await frame(j)
+    await j.advance(3200); await settle(j)
+    expect(await under(page), "premise: at 1440x900 the bar is clear of the grid").toBe(false)
+    expect(await barStays(page), "with room, past the key's 3 s, the bar shows").toEqual(STAYS)
+    await page.setViewportSize({ width: 1024, height: 900 }); await settle(j)
+    expect(await under(page), "premise: at 1024x900 the bar falls under the grid").toBe(true)
+    await expect.poll(async () => { await frame(j); return bar(page) }, { message: "where the column takes its room, the bar steps aside" }).toBe("hidden")
+    await expect.poll(() => page.locator(".ng-winbar [data-legend-win]").getAttribute("data-win-chance"), { message: "premise: the bar's number is worked out", timeout: 60_000 }).toMatch(/\d/)
+    const fig = await seatFigure(page)
+    expect(fig.seat, "the film's seat row keeps the figure while the bar is away").toBe(fig.bar.replace(/%/g, ""))
+    await page.setViewportSize({ width: 1440, height: 900 }); await settle(j)
+    expect(await barStays(page), "with room again, the bar comes back").toEqual(STAYS)
   })
 })
 
@@ -198,18 +259,19 @@ for (const [width, height, touch] of [[390, 631, true], [1440, 900, false]] as [
 }
 
 /**
- * IN ITS 3 S THE LEGEND GIVES WAY TO THE SHARE CUE WHERE THE TWO MEET (UXLAB #35; v1.370.0 reads the meeting as one comparison:
- * both stand at the bottom right and the cue is never below the legend's foot, so the legend's top above the cue's foot is a
- * meeting). Arrived on a shared link (a computer's drawer, opened on the shared list, shut by its ✕), with the cue up inside
- * the legend's first 3 s of frames: on a computer the cue's corner is the legend's (bottom 24 and 30), so the legend is away; on a
- * phone the cue stands above it (bottom 84), so the legend shows.
- * MUTANT (red here by name after a clean control): the give-way dropped, only the 3 s read ("1440x900: the legend is away
- * while the cue is in its corner").
+ * THE LEGEND AND THE SHARE CUE SHARE A CORNER ON A COMPUTER (UXLAB #35): the cue's foot 24px up and 44px tall, the legend's foot
+ * 30px up, so the two always meet there. The first round put the whole legend away while they met; since PR #513's M3 the win bar
+ * stays for the roll, so the legend stands 12px LEFT of a cue that shows (`updateUiShift` sets its `right`), and back at 38px when
+ * the cue goes. Arrived on a shared link (a computer's drawer, opened on the shared list, shut by its ✕), with the cue up inside
+ * the key's first 3 s: on a computer the legend stands clear of the cue, left of it, and shows; past the key's 3 s the bar stays
+ * there. On a phone the cue stands above the legend (bottom 84), and the phone's stylesheet keeps the legend at 14px.
+ * MUTANT (red here by name after a clean control): the legend's `right` never written ("1440x900: the legend stands 12px left of
+ * the share cue, clear of it").
  */
 for (const [width, height, touch] of [[1440, 900, false], [390, 844, true]] as [number, number, boolean][]) {
   test.describe(`a shared link, ${width}x${height}`, () => {
     test.use({ viewport: { width, height }, hasTouch: touch, isMobile: touch })
-    test(`in its 3 s the legend gives way to the share cue only where they meet (${width}x${height})`, async ({ page }) => {
+    test(`the legend stands clear of the share cue, and its bar stays beside it (${width}x${height})`, async ({ page }) => {
       const j = journey(page)
       await j.boot("/")
       await j.land("Mount Top")
@@ -230,13 +292,15 @@ for (const [width, height, touch] of [[1440, 900, false], [390, 844, true]] as [
         const a = (window as W).__neural, box = a.legendRef.current.parentElement as HTMLElement, cue = a.shareCueRef.current as HTMLElement
         const lr = box.getBoundingClientRect(), cr = cue.getBoundingClientRect()
         return { cue: cr.height > 0, meet: cr.height > 0 && lr.left < cr.right && lr.right > cr.left && lr.top < cr.bottom && lr.bottom > cr.top,
-          away: box.hasAttribute("data-away"), t: a.now - (a._legendAt || a.now) }
+          gap: Math.round(cr.left - lr.right), shown: getComputedStyle(box).visibility, t: a.now - (a._legendAt || a.now) }
       })
       await expect.poll(async () => { await j.advance(50); return (await read()).cue }, { message: "premise: the share cue is up" }).toBe(true)
       const r = await read()
-      expect(r.t, "premise: inside the legend's first 3 s").toBeLessThan(3)
-      if (touch) expect([r.meet, r.away], `${width}x${height}: the cue stands above the legend, and the legend shows`).toEqual([false, false])
-      else expect([r.meet, r.away], `${width}x${height}: the legend is away while the cue is in its corner`).toEqual([true, true])
+      expect(r.t, "premise: inside the key's first 3 s").toBeLessThan(3)
+      if (touch) expect([r.meet, r.shown], `${width}x${height}: the cue stands above the legend, and the legend shows`).toEqual([false, "visible"])
+      else expect([r.meet, r.gap, r.shown], `${width}x${height}: the legend stands 12px left of the share cue, clear of it`).toEqual([false, 12, "visible"])
+      await j.advance(3200)
+      if (!touch) expect(await barStays(page), `${width}x${height}: past the key's 3 s the bar stays beside the cue`).toEqual(STAYS)
     })
   })
 }

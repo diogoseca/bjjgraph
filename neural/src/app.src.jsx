@@ -16477,21 +16477,21 @@ class Component extends DCLogic {
     // WINBAR1 (owner, 2026-11-11): and where the bar falls under the reader's column (`barUnder`, measured by the reader's own layout)
     // it is away too, so the column runs to the bottom edge. Only while that column is on screen: the map alone keeps the bar. Away is
     // hidden, never unpainted: `_paintWinThermometer` writes it on every decision, so a resize that brings it back shows today's number.
-    // UXLAB #9, #35 (owner, 2026-12-04): the legend, key and bar together, stands in the map's bottom-RIGHT corner (xdc-template.html;
-    // the bottom-left is the player's), shows for its first 3 seconds on the page, fades, and is then away for the rest
-    // of the visit: its first frame's time on the app (`_legendAt`, set once), from the frame clock (`this.now`: the page's real
+    // UXLAB #9, #35 (owner, 2026-12-04): the legend stands in the map's bottom-RIGHT corner (xdc-template.html; the bottom-left is
+    // the player's), and its KEY shows for its first 3 seconds on the page, fades, and is then gone for the rest of the visit
+    // (`data-gone`): its first frame's time on the app (`_legendAt`, set once), from the frame clock (`this.now`: the page's real
     // time in the rAF loop, paused or not, never going back; the pumped clock in test mode), and the test written here on every
-    // frame, so a legend drawn again later is away from its first frame and no animation can replay. Not an `after()` timer:
-    // `startRoll` clears those at the intro's end, before 3s. Away is `visibility:hidden` after the fade (helmet.html): out of
-    // hit-testing and the accessibility tree (§6.1). Before then it gives way to the share cue where the two boxes meet (the cue's
-    // corner on a desktop, MEASURED: both stand at the bottom right, the cue never below the legend's foot (its own foot is 24px
-    // up at the least, and it is 44px tall), so the legend's top above the cue's foot is a meeting; a hidden cue's foot is 0). The
-    // bar's old step aside for the index went with the move: the index is in the left column.
-    const leg = this.legendRef.current, bar = this.legendMarkRef.current?.closest(".ng-winbar"), alone = this._mapAlone(), box = leg?.parentElement;
+    // frame, so a key drawn again later is gone from its first frame and no animation can replay. Not an `after()` timer:
+    // `startRoll` clears those at the intro's end, before 3s. Gone is `visibility:hidden` after the fade (helmet.html): out of
+    // hit-testing and the accessibility tree (§6.1). PR #513's M3 (orchestrator's ruling, 2026-12-07): the live Win/Lose bar is
+    // information, not legend, and stays for the whole roll under its own rules above (WINBAR1 and OFF1; v1.254.0's step aside
+    // for the index went with the bar's place in the index's column). The share cue stands in the same corner on a computer (its
+    // foot 24px up, 44px tall, so it always meets the legend's 30px foot there), so the legend stands 12px left of a cue that
+    // shows, never under it; a hidden cue has no height, and a phone's stylesheet holds the legend at 14px (the cue above it).
+    const leg = this.legendRef.current, bar = this.legendMarkRef.current?.closest(".ng-winbar"), alone = this._mapAlone(), cue = this.shareCueRef.current.getBoundingClientRect();
     this._legendAt ||= this.now;   // the first frame's time (a 0 is taken again: one frame later)
     const gone = this.now - this._legendAt >= 3;
-    box?.toggleAttribute("data-away", gone || box.getBoundingClientRect().top < this.shareCueRef.current.getBoundingClientRect().bottom);
-    if (leg) leg.toggleAttribute("data-away", !alone);
+    if (leg) { leg.toggleAttribute("data-gone", gone); leg.toggleAttribute("data-away", !alone); leg.parentElement.style.right = (cue.height ? this.W - cue.left + 12 : 38) + "px"; }
     // OFF1: a study has no Win %, so the bar is away for the whole study
     if (bar) bar.toggleAttribute("data-away", !!this._studyRoll || !alone && !!this._reader?.barUnder);
     // fade the key out only while option cards actually overlap it; fade back in otherwise

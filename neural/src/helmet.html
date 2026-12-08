@@ -44,14 +44,14 @@
   [data-reader-pending]{visibility:hidden!important;}
   .ng-logo,.ng-search{transition:background .14s,color .14s;filter:drop-shadow(0 1px 3px rgba(0,0,0,.7));}
   .ng-logo:hover,.ng-search:hover{background:rgba(255,255,255,.07)!important;color:#fff!important;}
-  /* v1.254.0: the legend's key shows on the map alone, and the win bar steps aside for the index (updateUiShift, the one writer).
+  /* v1.254.0: the legend's key shows on the map alone; the win bar steps aside under the column (WINBAR1; updateUiShift, the one writer).
      Hidden, never removed: visibility takes each out of hit-testing and the accessibility tree, and the bar keeps its one painter.
      The key's !importants outrank its inline opacity (the hand's fade) and its inline .6s transition. */
   .ng-legendkey[data-away]{opacity:0!important;visibility:hidden;transition:opacity .3s ease,visibility 0s .3s!important;}
   .ng-winbar{transition:opacity .3s ease;}
-  /* UXLAB #9, #35: the whole legend, its first seconds on the page over, fades for .6s and is then hidden for the visit */
-  .ng-legend{transition:opacity .6s ease-in;}
-  .ng-legend[data-away]{opacity:0;visibility:hidden;transition:opacity .6s ease-in,visibility 0s .6s;}
+  /* UXLAB #9, #35: the KEY, its first seconds on the page over, fades for .6s and is then hidden for the visit (`data-gone`; after
+     the rule above, so its .6s wins). PR #513's M3: only the key. The win bar is information, not legend, and keeps its own rules */
+  .ng-legendkey[data-gone]{opacity:0!important;visibility:hidden;transition:opacity .6s ease-in,visibility 0s .6s!important;}
   .ng-winbar[data-away]{opacity:0;visibility:hidden;transition:opacity .3s ease,visibility 0s .3s;}
   @keyframes ngSpin{to{transform:rotate(360deg);}}
   @keyframes ngCount{from{transform:scaleX(1);}to{transform:scaleX(0);}}

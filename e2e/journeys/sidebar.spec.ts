@@ -166,9 +166,9 @@ test("the drawer lists Search, Explore, Practice, your lists and Last rolls, in 
   await expect(cats).toHaveCount(6)
 })
 
-// CLAIM CHANGED (UXLAB #35, owner 2026-12-04): the legend stands at the bottom right now, out of the drawer's side, and shows
-// only its first 3 s (legend-search.spec.ts); "the drawer is on top of the legend" has nothing left to cover. What stays: the
-// legend never moves for the drawer, read while it shows (from its box: a hidden box has no Playwright bounding box).
+// CLAIM CHANGED (UXLAB #35, owner 2026-12-04): the legend stands at the bottom right now, out of the drawer's side (its key shows
+// only its first 3 s, legend-search.spec.ts); "the drawer is on top of the legend" has nothing left to cover. What stays: the
+// legend never moves for the drawer.
 test("the drawer draws over the map, and the legend never moves", async ({ page }) => {
   const j = journey(page)
   await j.boot("/")
@@ -418,11 +418,14 @@ test("on a phone, a left swipe closes the drawer", async ({ page }) => {
   await openDrawer(j, page)
   await page.mouse.click(386, 420)
   await expect.poll(() => drawer(page), { message: "a tap on the exposed strip closes the drawer" }).toBe(false)
-  // the legend's key is hidden on a phone (row 144); the Win/Lose bar stayed until UXLAB #9/#35 (owner 2026-12-04): the whole
-  // legend shows its first 3 s of the visit's frames (legend-search.spec.ts), so past them it is gone too
+  // the legend's key is hidden on a phone (row 144); the Win/Lose bar stays, past the key's 3 s too (UXLAB #9/#35 took the whole
+  // legend away after them; PR #513's M3: "the live Win/Lose bar is information, not legend: it stays for the whole roll"), read
+  // after the slowest of the legend's fades (0.6 s), through which a bar being put away is still visible. MUTANT (harness row
+  // winbar-hidden-with-key-sidebar, the bar put away with the key): red here at "the Win/Lose bar stays"
   await expect(page.locator(".ng-legendkey")).toBeHidden()
   await j.advance(3200)
-  await expect(page.locator(".ng-legend")).toBeHidden()
+  await page.waitForTimeout(700)
+  await expect(page.locator(".ng-winbar"), "the Win/Lose bar stays").toBeVisible()
 })
 
 /** A touch drag dispatched on `sel`, bubbling to the drawer (the retired pager spec's idiom). Two
