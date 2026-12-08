@@ -3,9 +3,9 @@
   "app_provenance": {
    "command": "npm run regenerate:neural",
    "esbuild": "0.27.0",
-   "git_head": "b99dd5ed780404b3d624c531e46d11b06662db9f",
+   "git_head": "3eb08bd41785478f56146b41d9d9c855640a10ff",
    "inputs": {
-    "tree": "1146a3ae6d13e62470a65ad1ab253b534e3cfcd8"
+    "tree": "bcc40cbf184753e2114eb83c4229732a8db828f7"
    },
    "package_version": "1.390.0",
    "rows_from": "neural/dist",
@@ -66,21 +66,21 @@
    },
    "static/neural/app/game-model.worker.js": {
     "bytes": 2869,
-    "sha256": "3e7483a5addae28a12895ad4de59c176f81235718abbf1b224207d2b628af9d6"
+    "sha256": "a254162a9868af8888be635fe7ecfb1817fec3984b5a841c08e0fd43bf8d4e79"
    },
    "static/neural/app/game-study.js": {
     "bytes": 78867,
-    "sha256": "babcc5f97ae7bb3c3ff1b677358fa938772d381d4cace3046af410b6ebe4b0a6",
+    "sha256": "cfd2b1f237b95ebf8af32cde93e246ccd18fa39d7e4ee304085a265cdefcbddf",
     "version_token": "normalised"
    },
    "static/neural/app/game-study.worker.js": {
     "bytes": 112379,
-    "sha256": "99b0ba3d19ee6888213195cafcaab2c3f483d471d4f432e998e871e15827da52",
+    "sha256": "89e9391f67b13011842ca6701128762a8a99a74692916172dfc99f014795ff9d",
     "version_token": "normalised"
    },
    "static/neural/app/game-values.js": {
     "bytes": 28182,
-    "sha256": "e9f9f34dcf9dcd0937024c419a87ebf1d3d0a8205523961979fd5f64ecacf874",
+    "sha256": "cdcf277245370c7c7f48890a25f4e0d58a64d7a42834445eafe6a16baeed9857",
     "version_token": "normalised"
    },
    "static/neural/app/game-worker-core-8fb4c67157d70782121019ffbc7f87e314d074d425c0f16df7c9ac919deb3f75.js": {
@@ -100,8 +100,8 @@
     "sha256": "6b5ea6d0d0a64b07a38f6f1b0c04fa9e77aca6567b0e259ced6bd211b1f7f196"
    },
    "static/neural/app/neural.js": {
-    "bytes": 821994,
-    "sha256": "a36482a273c46772cc5f2c97953c27bec49d5046ec0d682f074e5907e5d0577f",
+    "bytes": 822058,
+    "sha256": "a9ea7b84b9d81b77423ee2090fca56ac22d5332c051608babe5ffa09c2950808",
     "version_token": "normalised"
    },
    "static/neural/app/reader.js": {
