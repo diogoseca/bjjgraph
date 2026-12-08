@@ -24966,9 +24966,9 @@ mask array was invisible to validate:surfaces). No way, no pulse, and nothing is
 motion draws the way still and dashed. The bare map has no main node, so it has no pulse. The roll was shot both ways and
 nothing was built: (a) as built; (b) by a page patch in the shoot script only.
 
-**Payload.** HOVER2 on dev v1.363.0: +183 B gzip (399,379 B). Final, merged onto dev v1.383.0 (ROOM1 in): eager 393,337 B
-against ROOM1's 392,626 B, +711 B for both, 6,663 B of room. Nothing deferred was added. Before ROOM1 the pulse alone was
-about +540 B.
+**Payload.** HOVER2 on dev v1.363.0: +183 B gzip (399,379 B). Both on dev v1.382.0 (ROOM1 in): eager 393,337 B against
+dev's 392,626 B, +711 B, the pulse about +540 B of it. Final, on dev v1.383.0: eager 394,744 B, 5,256 B of room; deferred
+573,530 B, dev's own (nothing deferred added).
 
 **Pinned by e2e/journeys/hover-lights.spec.ts** (13 tests). The light is read as pixels: the real frame drawn twice off
 screen, lit and with no pointer, on the glow's ring and along each edge, plus the mark from `shapePath`. The pulse is read
