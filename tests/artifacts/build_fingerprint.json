@@ -3,9 +3,9 @@
   "app_provenance": {
    "command": "npm run regenerate:neural",
    "esbuild": "0.27.0",
-   "git_head": "3e031a7f8b1daf3d45e68ee8f3dae9cfd5b21610",
+   "git_head": "a3af82809b96766b23dde58d76bd73146ead225d",
    "inputs": {
-    "tree": "8167bfefbdbcc5b130171610f7ee5377c68be264"
+    "tree": "98dc786c071cd85b1f3b5a089615873ee58fbb7e"
    },
    "package_version": "1.388.0",
    "rows_from": "neural/dist",
@@ -66,21 +66,21 @@
    },
    "static/neural/app/game-model.worker.js": {
     "bytes": 2869,
-    "sha256": "a0acda12a979eb3bf4338606cef7367fa35684484cad378d68ed07d221f83231"
+    "sha256": "827fa96dd349f4d0d98a697c48a0fbf1cc27265ebf042d3789b1bc49adc4cc17"
    },
    "static/neural/app/game-study.js": {
     "bytes": 78867,
-    "sha256": "dbe5478e3699e2902452e69c0a95c7dbb76af3b672bff0ae36f31d0e46cce747",
+    "sha256": "cfaaba2a0c7483496da258d8a01e6732a5d7762bcf5b130e810eeb98c08c9a40",
     "version_token": "normalised"
    },
    "static/neural/app/game-study.worker.js": {
     "bytes": 112379,
-    "sha256": "3f40b24d5fb0a625ef6b0840b8d3a29387955470dccf63a81e7874bf259d826c",
+    "sha256": "1672993692101ff45a2f4748a71b8862fcf78d09c947f222e06db4fc27b3fd3e",
     "version_token": "normalised"
    },
    "static/neural/app/game-values.js": {
     "bytes": 28182,
-    "sha256": "c82e226f87f2e631b552cc7837402aeda6960df52a849b88f8ac40b53ec1045e",
+    "sha256": "ac92037ad84258101fa2748f11ae1256177efbea6d8383a60876bbf029e561dc",
     "version_token": "normalised"
    },
    "static/neural/app/game-worker-core-8fb4c67157d70782121019ffbc7f87e314d074d425c0f16df7c9ac919deb3f75.js": {
@@ -88,8 +88,8 @@
     "sha256": "8fb4c67157d70782121019ffbc7f87e314d074d425c0f16df7c9ac919deb3f75"
    },
    "static/neural/app/gameplan.js": {
-    "bytes": 75467,
-    "sha256": "e00ac31d597d512b2483a0d72d9faf7117b230be4c206a75c886f152fc526672"
+    "bytes": 75499,
+    "sha256": "6e8bb7496ba7b66d324e84eab11053bfba9db30a28a57e208702b41712e81d0e"
    },
    "static/neural/app/mastery-gold.js": {
     "bytes": 892,
@@ -100,8 +100,8 @@
     "sha256": "56814ba1771eaea399188b1b1976caa1ee27109f6f15fb8dea0e3d2b9e91a455"
    },
    "static/neural/app/neural.js": {
-    "bytes": 821516,
-    "sha256": "a54539c413efdbf01cb7bd573f5aa9ad40d7c2855c6f794a5c43c8eac070c1a9",
+    "bytes": 821695,
+    "sha256": "c30d698f16074b7e7a87721788b58b0e612825619745cae5549eddb7e624f912",
     "version_token": "normalised"
    },
    "static/neural/app/reader.js": {
