@@ -46,11 +46,11 @@ function drawer(production, open = true) {
   const xs = [sx()];
   const goal = open ? 1 : 0;
   for (let i = 0; i < 300; i++) { ui += (goal - ui) * (1 - Math.exp(-DT / 0.4)); if (Math.abs(goal - ui) < 0.001) ui = goal; step(); xs.push(sx()); }
-  let held = 0; for (let i = 0; i < 60; i++) held += step() ? 1 : 0;      // the drawer still: does the camera say it moves?
+  let still = 0; for (let i = 0; i < 60; i++) still += step() ? 1 : 0;      // the drawer still: does the camera say it moves?
   a.camTarget.cx += 0.5 * a.cam.vw / a.W;                                  // then any half-pixel retarget
   const after = []; for (let i = 0; i < 3; i++) { step(); after.push(sx()); }
   let jump = 0; for (let i = 1; i < xs.length; i++) jump = Math.max(jump, Math.abs(xs[i] - xs[i - 1]));
-  return { start: xs[0], end: xs[xs.length - 1], jump, held, after };
+  return { start: xs[0], end: xs[xs.length - 1], jump, still, after };
 }
 for (const production of [true, false]) {
   const mode = production ? "production" : "test mode (the control: no hold there)";
@@ -68,7 +68,7 @@ for (const production of [true, false]) {
 }
 test("H1 the hold still holds: once the drawer is still, the camera says it moves on no frame (production)", () => {
   const r = drawer(true);
-  assert.equal(r.held, 0, "frames the resting camera declared live after the slide: " + JSON.stringify(r));
+  assert.equal(r.still, 0, "frames the resting camera declared live after the slide: " + JSON.stringify(r));
 });
 
 // ── H2: a directed pose hands a target equal to itself ───────────────────────────────────────────────────────────────────
