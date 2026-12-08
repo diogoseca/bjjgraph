@@ -2954,13 +2954,39 @@ def build_concepts(node_ids: list[str]) -> tuple[dict, dict]:
     # move EXPLICITLY: the principle's own glue (its related_content and its reviewed family selectors) and the moves whose own
     # related_content names the principle, gathered here once (the reverse half). NEVER its applicability terms (nodeMask): a
     # blanket principle ("Base", "Frames") applies to hundreds of sites, and a list of hundreds is not "related". The same
-    # reverse rule the applicability walk below uses (`reverse`), so the two halves cannot disagree on what "names it" means.
+    # reverse rule the applicability walk below uses (`reverse`), with one difference, the review's L1 (Cobbler's ruling, 8 Dec 2026):
+    # a BARE name resolves as the site's own pages resolve it (regenerate_md_from_json.py, `build_wikilink_resolver`: a file stem
+    # first, Positions > Transitions > Submissions > Principles, then the aliases in the same order). "Leg Entanglement" is both a
+    # Position and a Principle, and the move's own page links it to the Position, so it names the principle only when the source
+    # writes "Principles/Leg Entanglement". The applicability walk keeps its rule (its lit sets are Explore's, not this PR's).
+    site_first: dict = {}               # a bare name -> the category the site's link resolves it to
+    site_alias: dict = {}
+    for category in ("Positions", "Transitions", "Submissions", "Principles"):
+        for f in sorted((ROOT / "content" / category).rglob("*.json")):
+            site_first.setdefault(f.stem, category)
+            try:
+                d = json.loads(f.read_text(encoding="utf-8"))
+            except (OSError, ValueError):
+                continue
+            if not isinstance(d, dict):
+                continue
+            for alias in [d.get("name")] + list(d.get("aliases") or []):
+                if isinstance(alias, str) and alias.strip() and alias != f.stem:
+                    site_alias.setdefault(slugify(alias), category)
     named_by: dict = {}
+    principle_names = {slugify(a) for c, _f, _p, n, d in raw if c == "Principle" for a in [n, *(d.get("aliases") or [])]}
+    site_kept = 0                       # a principle's bare name the site links to another page: counted and printed
     for ctype, source_path, source, _instruction in principle_sources:
         for ref in source.get("related_content") or []:
             if isinstance(ref, dict) and ref.get("name"):
-                named_by.setdefault(slugify(str(ref["name"]).removeprefix("Principles/")), []).append(
-                    (ctype, source.get("name") or source_path.stem))
+                written = str(ref["name"])
+                bare = written.removeprefix("Principles/")
+                if bare == written and (site_first.get(bare) or site_alias.get(slugify(bare)) or "Principles") != "Principles":
+                    site_kept += slugify(bare) in principle_names
+                    continue
+                named_by.setdefault(slugify(bare), []).append((ctype, source.get("name") or source_path.stem))
+    print(f"concepts.json refs: {site_kept} bare related_content name(s) on a move spell a principle but are another page's on "
+          f"the site (a Position first), so they name no principle")
     stats: dict = {}                    # rung coverage, printed and shipped in _meta
     non_graph = md_only = path_spelled = fam_expanded = 0
     for cat, folder, path, name, data in raw:
@@ -3020,7 +3046,9 @@ def build_concepts(node_ids: list[str]) -> tuple[dict, dict]:
                 if not hits:
                     raise ValueError(f"{name}: unknown applicability family {family!r}")
                 nodes.extend(hits)
-                glue.append({"ref": family, "nodes": hits, "role": "This submission family uses or opposes the principle across its variants."})
+                # `fam`, as a System's glue marks one (above): this role is one sentence for every family, never an authored why, so
+                # a technique's Related principles shows the summary alone for it (the review's L6, Cobbler's ruling, 8 Dec 2026).
+                glue.append({"ref": family, "nodes": hits, "role": "This submission family uses or opposes the principle across its variants.", "fam": 1})
             own_names = {slugify(name), *(slugify(a) for a in data.get("aliases", []))}
             for ctype, source_path, source, instruction in principle_sources:
                 matches = [term for term, pattern in zip(applicability.get("terms", []), patterns)
@@ -3058,6 +3086,9 @@ def build_concepts(node_ids: list[str]) -> tuple[dict, dict]:
             for alias in {slugify(name), *(slugify(a) for a in data.get("aliases", []))}:
                 for ctype, move in named_by.get(alias, []):
                     refs.update(_resolve_member(move, ctype, None, ids, idx, {})[0] or [])
+            # Moves only (the review's L5): the section is a technique's, and no page reads a position's refs. Positions shipped
+            # 219 of 939 for nobody, and counted in the floor below, which then stayed green with every technique ref gone.
+            refs = {nid for nid in refs if nid.startswith(("Transitions/", "Submissions/"))}
             lost = sorted(nid for nid in refs if nid not in ordinals)
             if lost:
                 raise SystemExit(f"[neural] {name}: {len(lost)} related move(s) carry no share ordinal ({lost[:5]}), so a "
@@ -3329,7 +3360,7 @@ def main() -> None:
           f"{cm['mdOnly']} .md-only page(s) skipped)")
     # MORE2: POSITIVE COVERAGE (CLAUDE.md section 6.6). Zero refs would ship a technique article with no Related principles
     # anywhere, which looks exactly like "no principle names this move".
-    print(f"concepts.json refs: {cm['refPrinciples']} principles name {cm['refs']} moves explicitly "
+    print(f"concepts.json refs: {cm['refPrinciples']} principles name {cm['refs']} technique sites explicitly "
           f"(a technique article's Related principles)")
     if not cm["refs"]:
         raise SystemExit("[neural] concepts: no principle names a single move (`refs`), so every technique article would "

@@ -61,6 +61,10 @@ import { journey } from '../dsl'
 // the block nearest the top are the same at both depths; line-dom-first kills that mutant on "opening Explore keeps the line".
 // read-more-no-reflow: with no observer on the tiles a later layout still sorts them, so the observer alone is not what this pins;
 // columns-stale-height is its gate, on a tile that grows with no other layout to carry it.
+// columns-close-waits-a-frame SURVIVES (found by MORE2's review fixes, 8 Dec 2026, against a green baseline): on dev e76171105's reader too,
+// so it predates MORE2. With no layoutNow after the close, the columns are already hole-free in the same task (a throwaway probe: Mount/Top,
+// Closed-Guard/Bottom and Side-Control/Top, 24px every gap, with or without the arrival's question declined), so this test's hole count
+// cannot see the call it names. UNGUARDED until a test reads what that call decides (the sides) rather than the gaps.
 //   u59-tab-rtl            Tab walks the tiles in the order the eye does (the columns mirrored)
 //   u59-measure-unset      prose lines keep a readable measure (the 46ch column removed)
 //   line-dom-first         opening Explore keeps the topmost line of EITHER column (the first block in source order)
@@ -580,7 +584,8 @@ test('closing a tile moves nothing before it, reflows what follows, and reopenin
   columns(back)
 })
 
-// U100 a: what the split is for, on the page that left the most behind: no split leaves 1,217px under the other column here, the split 22px.
+// U100 a: what the split is for. It was measured on Knee Slice Pass, the page that left the most behind (no split left 1,217px under
+// the other column, the split 22px); since MORE2 this journey opens Toreando Pass, for the reason below.
 // BLIND SPOT, named: "the columns end together" holds on a Transition, where Training is last, and this journey runs on one. A Submission
 // could not pass it: Safety stands last and alone there, median 1,592px against 916px with no split. That is U111, the owner's question.
 // WAS: Knee Slice Pass. NOW (MORE2, v1.393.0, the owner's U269 a): a technique reads its mistakes third, and on Knee Slice Pass that

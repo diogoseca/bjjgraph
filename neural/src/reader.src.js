@@ -18,10 +18,8 @@ const REFERENCE = /^\/(Principles|Learning|Systems)\//;
 const cleanPath = (path) => decodeURI(new URL(path, location.href).pathname).replace(/\.html$/, "").replace(/\/$/, "") || "/";
 const pathRole = path => (path.split("/").pop() || "Guide") + " perspective";
 // MORE2: a technique's article (and only one) carries its Related principles, from the concepts index asked for with the page.
+// The article never waits for it (the review's L2, Cobbler's ruling): one drawn first gets the section when the index lands (`lateLinks`).
 const TECHNIQUE = /^\/(Transitions|Submissions)\//;
-// The index arrives with the page or the page goes without it (`open`): one still on its way is not worth a late article, and a
-// section added later would move what is under a reader's finger. The next technique's article has it.
-const PRINCIPLES_WAIT_MS = 2000;
 
 // Shared with the deferred Settings UI. Persist semantic types, never a route,
 // translated heading or ordinal. Additions do not delete old settings (§6.6).
@@ -425,7 +423,10 @@ class Reader {
     this.sections = []; this.mediaSlot = null; this.leadCells = 0;
     this.articleEl.replaceChildren(...(this.head.parentElement === this.articleEl ? [this.head] : []), element("p", { role: "status" }, "Loading the complete article…"));
     this.sync();
-    const concepts = TECHNIQUE.test(path) && this.app._ensureConcepts();   // MORE2: with the page, never after it
+    // MORE2: with the page, never after it. A failed index is not the session's answer (the review's L2, Cobbler's ruling): the app
+    // keeps a failed fetch, which empties Explore's Principles and Learning lists for good, so the reader forgets the one it asked for,
+    // once, and the next technique article (or Explore's next draw) asks again. Here and not in `_ensureConcepts`: the eager bundle.
+    const a = this.app, concepts = TECHNIQUE.test(path) && a._ensureConcepts().then(list => { if (!list.length && a._conceptsMissing) a._conceptsWait = a._conceptsMissing = null; });
     try {
       const record = await this.page(path, controller.signal);
       // A hub includes its context and the full default perspective below it. A
@@ -439,7 +440,6 @@ class Reader {
         const roleLink = this.roleLinks(record.html, path)[0];
         if (roleLink) { context = record; guidePath = roleLink.pathname; guide = await this.page(guidePath, controller.signal); }
       }
-      if (concepts) await Promise.race([concepts, new Promise(done => setTimeout(done, PRINCIPLES_WAIT_MS))]);
       if (serial !== this.renderSerial || this.app.__ngDestroyed) return;
       // METER1: decided once, here, for the page about to be shown (never for one that failed to load or was overtaken)
       this.metered = this.meter(path, intent, hit, pick);
@@ -453,6 +453,8 @@ class Reader {
       this.layoutNow();
       if (url.hash) this.anchor(url.hash);
       else if (this.interacting && this.app._readerMayFocus()) this.heading.focus({ preventScroll: true });   // REFSEARCH
+      // MORE2: an index that lands after the article (`lateLinks`); `linksOwed` until then, which the harness waits on (e2e/dsl.ts)
+      if (concepts) { this.linksOwed = serial; concepts.then(() => this.lateLinks(serial)); }
     } catch (error) {
       if (serial !== this.renderSerial || error.name === "AbortError" || this.app.__ngDestroyed) return;
       // #331's review (R1): Retry reopens the address as asked, its #section included; `path` is normalised and has none.
@@ -542,12 +544,69 @@ class Reader {
       } catch (e) { this.meterFault("unwall", e); }
     });
   }
+  // MORE2 (the owner's U269 a; his note: "related principles should have the link be a small icon right of the principle name").
+  // The Principles that name this move explicitly (`refs`; the emitter's rule, never a blanket principle's applicability), a row
+  // each. Its name opens its gist IN PLACE (the summary, and the line its own page authors on why it names this move, once that
+  // body lands), so nothing navigates and a roll keeps its seat, its question, its log and its address; so does the rest of the
+  // row. The icon is its own 44px target beside the name, a sibling and never inside the press that toggles, and opens the whole
+  // page in a new tab for the same reason (`link` leaves a _blank link to the browser). It is a section like any other: its ✕,
+  // its index row, its Settings switch (`principle-links`). Every class is its own `ng-rp` (the review's M1: the Explore card and
+  // the belt's row own `ng-principle-*`). A technique's Attacker, Defender and hub pages all carry it: the refs name the move, and
+  // `moveIds` takes its pair and its site. Pinned by e2e/journeys/related-principles.spec.ts.
+  principleLinks(source = this.linkSource) {
+    const links = source ? this.relatedPrinciples(this.path.replace(ROLES, "")) : [];
+    if (!links.length) return null;
+    const box = element("section", { "data-source-id": "principle-links" });
+    links.forEach((c, i) => {
+      const fold = element("div", { class: "ng-rp", "data-principle": c.id }), row = element("div", { class: "ng-rp-row" });
+      const id = "reader-principle-" + this.renderSerial + "-" + i, more = element("div", { class: "ng-rp-body", id, hidden: "" });
+      const flip = () => {
+        const open = more.hidden;
+        more.hidden = !open; name.setAttribute("aria-expanded", open); fold.toggleAttribute("data-open", open);
+        if (open) this.principleWhy(more, c);
+        this.readingInteraction();
+      };
+      const name = button(c.name, flip, { class: "ng-rp-name", "aria-expanded": "false", "aria-controls": id });
+      const page = element("a", { class: "ng-rp-page", href: c.url, target: "_blank", rel: "noopener", "aria-label": c.name + ": the whole page, in a new tab", title: "The whole page, in a new tab" });
+      const rest = element("span", { class: "ng-rp-fold", "aria-hidden": "true" });
+      page.innerHTML = NEW_TAB;
+      listen(rest, "click", () => rest.contains(downOn) && flip());
+      more.append(element("p", { "data-why": "", hidden: "" }), element("p", {}, c.summary));
+      row.append(name, page, rest); fold.append(row, more); box.append(fold);
+    });
+    return { type: "principle-links", title: Object.fromEntries(SECTION_TYPES)["principle-links"], parts: [{ node: box, source }] };
+  }
+  // MORE2 (the review's L2, Cobbler's ruling, 8 Dec 2026): the article is drawn at once and never waits for the concepts index. One
+  // drawn before the index landed gets its Related principles when it does: the card in its place (right after Essential principles,
+  // the order's rank), its index row, its saved switch; and the line the reader is on stays where it is on screen (the same pick as
+  // `layoutNow`'s held line: the first line at or below the reader's top, in either column). Not while a press is down on the card
+  // (`_readerPress`, which `layoutNow` waits for too), never over a wall (METER1), never twice, never for an article since replaced.
+  lateLinks(serial) {
+    const a = this.app, root = this.root;
+    if (a._readerPress && serial === this.renderSerial) return void setTimeout(() => this.lateLinks(serial), 100);
+    if (this.linksOwed === serial) this.linksOwed = 0;
+    if (serial !== this.renderSerial || a.__ngDestroyed || this.metered?.wall || !this.body?.isConnected || this.sections.some(s => s.type === "principle-links")) return;
+    const group = this.principleLinks();
+    if (!group) return;
+    const top = rect(root).top, before = TECHNIQUE_ORDER.slice(0, TECHNIQUE_ORDER.indexOf("principle-links"));
+    let line = null, was = 1 / 0;
+    for (const e of this.articleEl.querySelectorAll("p,li")) { const y = rect(e).top; if (y >= top - 0.5 && y < was) { was = y; line = e; } }
+    let at = this.sections.findIndex(s => !before.includes(s.type));
+    if (at < 0) at = this.sections.length;
+    const next = this.sections[at], card = this.tile(group, this.sections.length + 1, at), section = this.sections[at];
+    this.body.insertBefore(card, next?.card || null);
+    const row = this.tocRow(section), after = this.sections.slice(at + 1).find(s => s.row)?.row;
+    this.contents?.insertBefore(row, after || null);
+    this.syncSections();
+    this.layoutNow();
+    if (line?.offsetWidth) { root.scrollTop += Math.round(rect(line).top - was); this.placeTop = root.scrollTop; }
+  }
   // MORE2: the ids a principle's `refs` can name this move by: its site, and either member of its pair
   moveIds(hub) {
     const a = this.app, n = a.nodes[a._nodeAndRoleForPath(hub).idx];
     return new Set(n ? [n.id, n.pairId, a.siteIdOf(n.id)].filter(Boolean) : []);
   }
-  // the Principles whose `refs` hold this move, by name; none until the concepts index has landed (`open`)
+  // the Principles whose `refs` hold this move, by name; none until the concepts index has landed (`lateLinks` adds them then)
   relatedPrinciples(hub) {
     const ids = this.moveIds(hub), byOrdinal = this.app._ordinalIndex();
     return ids.size ? (this.app.concepts || []).filter(c => c.refs?.some(o => ids.has(byOrdinal.get(o)))).sort((x, y) => x.name.localeCompare(y.name)) : [];
@@ -556,7 +615,8 @@ class Reader {
   // A principle related only because the move names it has no such line, and shows its summary alone.
   principleWhy(more, c) {
     const a = this.app, ids = this.moveIds(this.path.replace(ROLES, "")), line = more.firstChild;
-    const show = body => { const role = body?.glue?.find(g => g.nodes?.some(id => ids.has(id)))?.role; line.textContent = role || ""; line.hidden = !role; };
+    // never a family's one sentence for all (`fam`, the review's L6): an authored line, or the summary alone
+    const show = body => { const role = body?.glue?.find(g => !g.fam && g.nodes?.some(id => ids.has(id)))?.role; line.textContent = role || ""; line.hidden = !role; };
     show(a._docBody(c.key, () => show(a._docBody(c.key))));
   }
   async highlightReference(path, serial) {
@@ -690,13 +750,7 @@ class Reader {
     contents.append(indexTitle);
     // D-338: the index navigates and shows what is closed; it no longer opens or closes a
     // section (the section's own ✕ and label do), and "Section settings" is gone from it.
-    for (const section of this.readingOrder(!!node)) {
-      if (section.more) continue;
-      const row = element("div", { class: "ng-reader-toc-row", "data-toc-section": section.id, "data-toc-type": section.type });
-      const link = element("a", { href: "#" + section.id, "data-section-link": section.id, "aria-label": "Go to " + section.title }, section.title);
-      link.style.pointerEvents = "auto";
-      row.append(link, eyeOff()); contents.append(row); section.row = row;
-    }
+    for (const section of this.readingOrder(!!node)) if (!section.more) contents.append(this.tocRow(section));
     // U131 b2 retired U25 a's "Hidden sections" disclosure: a closed section stays where it is, hidden (syncSections).
     this.articleEl.append(body);
     // METER1: the wall names the page as the index does (its heading here is the one a reader can see: the head's h1 is hidden),
@@ -765,35 +819,10 @@ class Reader {
       buckets.get(key).parts.push(part);
     }
     if (this.referenceClips.length && !buckets.has("videos")) buckets.set("videos", { type: "videos", title: "Video", parts: [] });
-    // MORE2 (the owner's U269 a; his note: "related principles should have the link be a small icon right of the principle name").
-    // The Principles that name this move explicitly (`refs`; the emitter's rule, never a blanket principle's applicability), a row
-    // each. Its name opens its gist IN PLACE (the summary, and the line its own page authors on why it names this move, once that
-    // body lands), so nothing navigates and a roll keeps its seat, its question, its log and its address; so does the rest of the
-    // row. The icon is its own 44px target beside the name, a sibling and never inside the press that toggles, and opens the whole
-    // page in a new tab for the same reason (`link` leaves a _blank link to the browser). It is a section like any other: its ✕,
-    // its index row, its Settings switch (`principle-links`). Pinned by e2e/journeys/related-principles.spec.ts.
-    const links = (transition || submission) && parts.length ? this.relatedPrinciples(path.replace(ROLES, "")) : [];
-    if (links.length) {
-      const box = element("section", { "data-source-id": "principle-links" });
-      links.forEach((c, i) => {
-        const fold = element("div", { class: "ng-principle", "data-principle": c.id }), row = element("div", { class: "ng-principle-row" });
-        const id = "reader-principle-" + this.renderSerial + "-" + i, more = element("div", { class: "ng-principle-body", id, hidden: "" });
-        const flip = () => {
-          const open = more.hidden;
-          more.hidden = !open; name.setAttribute("aria-expanded", open); fold.toggleAttribute("data-open", open);
-          if (open) this.principleWhy(more, c);
-          this.readingInteraction();
-        };
-        const name = button(c.name, flip, { class: "ng-principle-name", "aria-expanded": "false", "aria-controls": id });
-        const page = element("a", { class: "ng-principle-page", href: c.url, target: "_blank", rel: "noopener", "aria-label": c.name + ": the whole page, in a new tab", title: "The whole page, in a new tab" });
-        const rest = element("span", { class: "ng-principle-fold", "aria-hidden": "true" });
-        page.innerHTML = NEW_TAB;
-        listen(rest, "click", () => rest.contains(downOn) && flip());
-        more.append(element("p", { "data-why": "", hidden: "" }), element("p", {}, c.summary));
-        row.append(name, page, rest); fold.append(row, more); box.append(fold);
-      });
-      buckets.set("principle-links", { type: "principle-links", title: labels["principle-links"], parts: [{ node: box, source: parts.at(-1).source }] });
-    }
+    // MORE2: the related principles (`principleLinks`), from the guide's page (the last part's; the index for one that lands later)
+    this.linkSource = (transition || submission) && parts[parts.length - 1]?.source;
+    const links = this.principleLinks();
+    if (links) buckets.set("principle-links", links);
     // U101 b, U102 a (owner, 2026-11-06, replacing the split into tiles): "there should only be one overview, and it shouldn't be
     // called 'overview.'" A position's section opens with its first sentences and "Read more" opens the rest in place, one way, so
     // the label goes with the opening. Every word stays in the DOM. The class, because Learning, Systems and Submission family
@@ -835,44 +864,56 @@ class Reader {
     this.sections = []; this.mediaSlot = null;
     this.tileSizer.disconnect();
     body.replaceChildren();
-    ordered.forEach((group, index) => {
-      // U65 note (owner, 2026-10-29): game pages already show the film in the stage. Retire their
-      // duplicate credits tile; retain only its closed-section control and index preference. Reference
-      // pages keep the full Videos tile because it is their player's home.
-      const control = group.type === "videos" && !REFERENCE.test(path);
-      const id = "reader-section-" + this.renderSerial + "-" + index;
-      const card = element("section", { class: "ng-section-card", "data-section-type": group.type, id });
-      card.toggleAttribute("data-media-control", control);
-      const heading = element("h2", { id: id + "-title" });
-      const toggle = button("", () => {
-        const opening = !sectionShown(this.app, group.type);
-        this.toggleSection(group.type);
-        if (!opening) this.notice(group.type, card);
-        // A close too, in this task: the columns are layoutNow's, and until it runs the tiles after this one keep the old sides.
-        this.layoutNow();
-        if (opening) this.scrollTo(card, toggle);
-      }, { "data-section-toggle": group.type, "aria-controls": id + "-body" });
-      toggle.append(...faces(group.type, group.title)); heading.append(element("span", { class: "ng-section-title" }, group.title), toggle);
-      const content = element("div", { class: "ng-section-body", id: id + "-body" });
-      if (group.type === "videos") { this.mediaSlot = element("div", { "data-reader-media-slot": "" }); content.append(this.mediaSlot); }
-      for (const part of control ? [] : group.parts) {
-        const fragment = element("article", { "data-reader-article": part.source.dataset.readerArticle, "data-source-path": part.source.dataset.sourcePath });
-        if (!ROLES.test(path) && group.parts.some(p => p.source.dataset.readerArticle !== part.source.dataset.readerArticle)) {
-          // v1.251.4: once for a run of parts from one page, not once a part: a hub's How it works said "For both sides" twice in a row.
-          const said = part.source.dataset.readerArticle === "hub" ? "For both sides" : pathRole(part.source.dataset.sourcePath);
-          if (said != group.said) fragment.append(element("p", { class: "ng-section-provenance" }, group.said = said));
-        }
-        // Keep authored headings, anchors and complete safety text in the source
-        // fragment. The new heading supplies the visible semantic group title.
-        const sourceHeading = part.node.nodeType === 1 && part.node.querySelector("h2");
-        if (sourceHeading && group.parts.length === 1) sourceHeading.classList.add("ng-section-source-title");
-        fragment.append(part.node); content.append(fragment);
+    ordered.forEach((group, index) => body.append(this.tile(group, index)));
+  }
+  // One section's card (its heading, its ✕, its body), into `this.sections` at `at`: `splitSections` deals them all, `lateLinks` one late.
+  tile(group, index, at = this.sections.length) {
+    const path = this.path;
+    // U65 note (owner, 2026-10-29): game pages already show the film in the stage. Retire their
+    // duplicate credits tile; retain only its closed-section control and index preference. Reference
+    // pages keep the full Videos tile because it is their player's home.
+    const control = group.type === "videos" && !REFERENCE.test(path);
+    const id = "reader-section-" + this.renderSerial + "-" + index;
+    const card = element("section", { class: "ng-section-card", "data-section-type": group.type, id });
+    card.toggleAttribute("data-media-control", control);
+    const heading = element("h2", { id: id + "-title" });
+    const toggle = button("", () => {
+      const opening = !sectionShown(this.app, group.type);
+      this.toggleSection(group.type);
+      if (!opening) this.notice(group.type, card);
+      // A close too, in this task: the columns are layoutNow's, and until it runs the tiles after this one keep the old sides.
+      this.layoutNow();
+      if (opening) this.scrollTo(card, toggle);
+    }, { "data-section-toggle": group.type, "aria-controls": id + "-body" });
+    toggle.append(...faces(group.type, group.title)); heading.append(element("span", { class: "ng-section-title" }, group.title), toggle);
+    const content = element("div", { class: "ng-section-body", id: id + "-body" });
+    if (group.type === "videos") { this.mediaSlot = element("div", { "data-reader-media-slot": "" }); content.append(this.mediaSlot); }
+    for (const part of control ? [] : group.parts) {
+      const fragment = element("article", { "data-reader-article": part.source.dataset.readerArticle, "data-source-path": part.source.dataset.sourcePath });
+      if (!ROLES.test(path) && group.parts.some(p => p.source.dataset.readerArticle !== part.source.dataset.readerArticle)) {
+        // v1.251.4: once for a run of parts from one page, not once a part: a hub's How it works said "For both sides" twice in a row.
+        const said = part.source.dataset.readerArticle === "hub" ? "For both sides" : pathRole(part.source.dataset.sourcePath);
+        if (said != group.said) fragment.append(element("p", { class: "ng-section-provenance" }, group.said = said));
       }
-      if (!group.more) { card.setAttribute("aria-labelledby", heading.id); card.append(heading); }
-      card.append(content); body.append(card);
-      this.sections.push({ ...group, id, card, body: content, toggle, control });
-      this.tileSizer.observe(card);
-    });
+      // Keep authored headings, anchors and complete safety text in the source
+      // fragment. The new heading supplies the visible semantic group title.
+      const sourceHeading = part.node.nodeType === 1 && part.node.querySelector("h2");
+      if (sourceHeading && group.parts.length === 1) sourceHeading.classList.add("ng-section-source-title");
+      fragment.append(part.node); content.append(fragment);
+    }
+    if (!group.more) { card.setAttribute("aria-labelledby", heading.id); card.append(heading); }
+    card.append(content);
+    this.sections.splice(at, 0, { ...group, id, card, body: content, toggle, control });
+    this.tileSizer.observe(card);
+    return card;
+  }
+  // a section's index row (`render`'s, and `lateLinks`' for one that arrives late)
+  tocRow(section) {
+    const row = element("div", { class: "ng-reader-toc-row", "data-toc-section": section.id, "data-toc-type": section.type });
+    const link = element("a", { href: "#" + section.id, "data-section-link": section.id, "aria-label": "Go to " + section.title }, section.title);
+    link.style.pointerEvents = "auto";
+    row.append(link, eyeOff());
+    return section.row = row;
   }
   // D-338 (owner): Video, Moves, Questions, then the article in its own order.
   readingOrder(game) {

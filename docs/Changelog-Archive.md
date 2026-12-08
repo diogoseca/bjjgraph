@@ -25014,10 +25014,13 @@ to it in its own commit, SLEEP1 Q4 a); the census app rows re-seeded.
 ## v1.393.0 — A technique reads its mistakes third and its related principles after its own, each opened in place (MORE2; the owner's U269 a, 8 Dec 2026)
 
 His note: "related principles should have the link be a small icon right of the principle name, and it should show after
-essential principles". Transitions and submissions read How it works, Common mistakes, Essential principles, Related
-principles, then as before (TECHNIQUE_ORDER). Related principles: those naming the move (concepts.json `refs`, both halves;
-62 principles, 939 moves). A name opens in place; the 44px icon opens the page in a new tab; neither ends a roll.
+essential principles". A technique reads How it works, Common mistakes, Essential principles, Related principles, then as
+before (TECHNIQUE_ORDER). Related: the principles naming the move (`refs`, both halves; 51 principles, 655 technique sites).
+A name opens in place, the 44px icon a new tab; neither ends a roll.
 **Specs moved** (WAS/NOW at each): article-sections, article-order, safety-line, reading-navigation; article-dashboard's
 U100 a and held-line journeys to Toreando Pass (Knee's columns now end 328px apart; 32 pages: median gap 177 -> 121px).
-**Mutants, each red:** M1-M9 (related-principles.spec.ts); order-position-list, order-reaches-others, columns-end-apart,
+**Review fixes** (Cobbler's rulings): own `ng-rp` classes (Explore's card and the belt's rows own the old); no 2 s
+wait, the section lands late in place, the line read held; a failed index retried; a bare name is the site's link (Leg
+Entanglement, a Position: 38 sites lose their only row); no family sentence as the why; no position refs.
+**Mutants, each red:** M1-M20 (related-principles.spec.ts); order-position-list, order-reaches-others, columns-end-apart,
 training-one-tile-columns, hold-closed-line. **Bytes:** eager 0; deferred 580,836 (+7,265), its ceiling in its own commit.
