@@ -419,13 +419,29 @@ test("on a phone, a left swipe closes the drawer", async ({ page }) => {
   await page.mouse.click(386, 420)
   await expect.poll(() => drawer(page), { message: "a tap on the exposed strip closes the drawer" }).toBe(false)
   // the legend's key is hidden on a phone (row 144); the Win/Lose bar stays, past the key's 3 s too (UXLAB #9/#35 took the whole
-  // legend away after them; PR #513's M3: "the live Win/Lose bar is information, not legend: it stays for the whole roll"), read
-  // after the slowest of the legend's fades (0.6 s), through which a bar being put away is still visible. MUTANT (harness row
-  // winbar-hidden-with-key-sidebar, the bar put away with the key): red here at "the Win/Lose bar stays"
+  // legend away after them; PR #513's M3: "the live Win/Lose bar is information, not legend: it stays for the whole roll") on the
+  // map alone. MUTANT (harness row winbar-hidden-with-key-sidebar, the bar put away with the key): red here at "the Win/Lose bar stays"
+  // STEADIED (the sweep of 8 Dec 2026, red once in 2,362: "the Win/Lose bar stays" read a hidden bar). It pumped the 3.2 s, then
+  // waited 0.7 s of wall time for the legend's fades; in that wait the roll's first landing (pumped inside the 3.2 s, published
+  // by the reader in wall time) put its card and article on screen, where WINBAR1 rightly puts the bar away at 390 (`barUnder`),
+  // and the bar was hidden whenever a layout pass wrote that before the read (probed: the map alone in 11 of 11 runs right after
+  // the pump, not alone in 11 of 11 after the wait; written away in 2 of 8 under load). The instability was the test's: it read
+  // its claim in a state its premise no longer held. Now the pump, the premises (past the key's 3 s, the map alone) and the claim
+  // are read in ONE task, so nothing published in wall time can come between them, and the bar's transitions are finished in
+  // place of the wall-time wait (a bar being put away is visible through them): its decision and what a player sees once any
+  // fade has run.
   await expect(page.locator(".ng-legendkey")).toBeHidden()
-  await j.advance(3200)
-  await page.waitForTimeout(700)
-  await expect(page.locator(".ng-winbar"), "the Win/Lose bar stays").toBeVisible()
+  const past = await page.evaluate(() => {
+    const a = (window as W).__neural, bar = document.querySelector(".ng-winbar") as HTMLElement
+    a.advance(3200)
+    getComputedStyle(bar).visibility   // a style pass: a transition the frames' writes started exists from here
+    for (let el: HTMLElement | null = bar; el; el = el.parentElement) for (const x of el.getAnimations()) { try { x.finish() } catch {} }
+    const r = bar.getBoundingClientRect()
+    return { t: a.now - a._legendAt, alone: a._mapAlone(), away: bar.hasAttribute("data-away"), visibility: getComputedStyle(bar).visibility, box: r.width > 0 && r.height > 0 }
+  })
+  expect(past.t, "premise: past the key's 3 s").toBeGreaterThan(3)
+  expect(past.alone, "premise: the map alone (no landing's card or article on screen yet)").toBe(true)
+  expect({ away: past.away, visibility: past.visibility, box: past.box }, "the Win/Lose bar stays").toEqual({ away: false, visibility: "visible", box: true })
 })
 
 /** A touch drag dispatched on `sel`, bubbling to the drawer (the retired pager spec's idiom). Two
