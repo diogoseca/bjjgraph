@@ -57,6 +57,9 @@ import { expect, test, type Page } from "@playwright/test"
  *     the flight hands its last step's speed to the tracking spring, which carries the camera ~1.2 px past the target and
  *     back over ~1.2 s, as dev does (the arrival counts the camera's own step, H2, so it no longer stops dead the frame a
  *     flight ends at 0.33 px a frame), and the return crosses 0.05 px a frame or stays just under it.
+ *     THE BOUND ASSUMES 60 FPS, as headless Chromium draws here: the springs run on time, so the same tail (0.7 to
+ *     1.1 s) is twice the frames at 120 fps (the reader of PR #518 measured 125 there). On a faster display the claim
+ *     is the same seconds.
  *       M16  NG_CAM_REST_PX = 0                     red at the boot's wait for sleep (the boot's own flight never arrives)
  *       M16b NG_CAM_REST_PX = 1e-6                  red at the bound: 171 frames (168 of them the camera's own)
  *  6. THE OPENING'S ZOOM IS FLOWN on every frame of it, sampled from the first frame drawn (H2: a directed pose hands a target
@@ -303,7 +306,8 @@ test.describe("the map sleeps when it is still (SLEEP1)", () => {
     // the last frame that moved the camera by a twentieth of a pixel or more: after it, the map sleeps within 1.5 s (the
     // springs reach NG_CAM_REST_PX, then NG_SLEEP_CALM calm frames), where an exact spring left alone runs for hundreds. The
     // bound is the law's, not a margin on one run: from a return at 0.05 px a frame (~0.6 px still to go, the spring's tail
-    // shrinking ~8% a frame) to 0.02 px is ~45 frames, and ~65 when the last such frame is the overshoot's way out (header, 5)
+    // shrinking ~8% a frame) to 0.02 px is ~45 frames, and ~65 when the last such frame is the overshoot's way out
+    // (header, 5). Frames at 60 fps: the springs run on time, so 120 fps doubles the count (the header says so)
     let last = -1
     moves.forEach((m, i) => { if (m >= 0.05) last = i })
     const after = whys.slice(last + 1), tally: Record<string, number> = {}
