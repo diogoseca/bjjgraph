@@ -5265,8 +5265,10 @@ class Component extends DCLogic {
    *  flight of zero length handed the tracking spring a huge velocity, vw 147 → 31 million → 2241 over 3 s). `_pull`'s LIFTERS: its own deadline, and any
    *  press or key (`_pullStop`, from the window's two capture listeners), which leaves the camera where it is, at rest. A
    *  wheel or a pinch writes the camera and its target whole, and takes over by itself.
-   *  THE VISIBLE MAP, BESIDE AN OPEN DRAWER (ESC2-R2, the reader's F7): on a computer a press on the bare map leaves the drawer
-   *  open (pane law), and the whole map framed at the canvas's width put its left part under the drawer. The box starts at
+   *  THE VISIBLE MAP, BESIDE AN OPEN DRAWER (ESC2-R2, the reader's F7): on a computer a press on the bare map beside a drawer
+   *  that KEEPS leaves it open (Master the game, `_keepDrawer`: U258 a, U258-R1; elsewhere, since UXLAB #25, U259 a and M2, the
+   *  first press only closes the drawer and the next finds it shut), and the whole map framed at the canvas's width put its
+   *  left part under the drawer. The box starts at
    *  the drawer's edge (`_paneLayout`, the camera's own measure; 0 with it shut and on a phone, where it is the screen), and
    *  `_fitView` records that centre, so `_paneCameraTarget` adds nothing twice. */
   _pullBack() {
@@ -14680,8 +14682,9 @@ class Component extends DCLogic {
    *  · THE RINGS OF A SESSION THE DRAWER DOES NOT SHOW (F9). `_sessionNodes` rings and names a drawer session's places (a
    *    "Suggested for you" bucket, Practice, a lesson, a list's drill). Esc shuts the drawer first and keeps `_session`,
    *    which every way back in retires (`_exitStudyTo`, `openMasterAt`), so with the drawer shut its rings are a mark of
-   *    nothing open: they go. With the drawer showing it (a computer: a press on the bare map leaves the drawer open, pane
-   *    law) the session is open and keeps them. NOT the roll's, and kept: `_focusIdxSet`, the light of a page or a list the
+   *    nothing open: they go. With the drawer showing it (a computer, beside a drawer that keeps: Master the game, U258 a,
+   *    `_keepDrawer`; beside any other, since UXLAB #25, U259 a and M2, the first press only closes the drawer and this runs
+   *    at the second, the drawer shut) the session is open and keeps them. NOT the roll's, and kept: `_focusIdxSet`, the light of a page or a list the
    *    drawer opened. The drawer's close clears it on a computer, but for a close that comes from a press on the map (`keepLit`,
    *    H1); on a phone a lit list stays lit on purpose (`keepList`, `applyDeckVisibility`: closing the drawer there is how you
    *    look at the graph). Nothing in a roll writes it.
