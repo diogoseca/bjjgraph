@@ -25024,3 +25024,52 @@ wait, the section lands late in place, the line read held; a failed index retrie
 Entanglement, a Position: 38 sites lose their only row); no family sentence as the why; no position refs.
 **Mutants, each red:** M1-M20 (related-principles.spec.ts); order-position-list, order-reaches-others, columns-end-apart,
 training-one-tile-columns, hold-closed-line. **Bytes:** eager 0; deferred 580,836 (+7,265), its ceiling in its own commit.
+
+## v1.398.0 — The sitemap's dates say when each page changed, not when the deploy checked it out (SITEMAP1; the owner, 8 Dec 2026)
+
+**The fault, measured.** Production's sitemap had 4,547 URLs and 771 distinct `<lastmod>` values, all on 7 Dec 2026, inside
+04:03:42.830 to 04:03:43.601 UTC. The deploy job logged "Checking out the ref" at 04:03:42.790 and wrote its files over the
+next second. **The cause:** the sitemap and the RSS feed read `created` (`getDate`, `defaultDateType: "created"`). Only the
+filesystem tier ever set `created`: the git tier set `modified` and `published`, and no content page authors `date`. So it
+was each file's birth time, the same second on a fresh checkout. History was not the problem: both deploys check out
+`fetch-depth: 0`, the same run dated 4,590 of 4,590 Markdown paths, and `dateModified` already printed real commits.
+
+**A page's date now** is when its content changed (`pageSource`, `source/quartz/util/publication.ts`):
+- `X.md` and `X/<Role>.md` take `X.json`'s last commit. A template change regenerates every `.md` and is no page change;
+  a JSON edit the generator has not re-rendered is one.
+- Other pages take their own last commit: the hubs, terms, privacy, home, and 11 survivors the generator does not write,
+  lower-case `top.md`/`bottom.md` and `Cross Collar Choke/Finish*`.
+
+One `git log` pass now also reads `content/**/*.json`: 0.73 to 1.07 s (best of 3). The copy-detection pass sees the same
+commits, and the publication map is byte-identical on the real repo (4,590 paths).
+
+The transformer's new `changed` is authored or batched, never native, filesystem, clock or a commit dated after the build.
+The sitemap prints it or nothing; the old `?? new Date()` printed the build clock, and a missing date printed "undefined".
+`created ||= published` makes the 73 tag pages list first-publication dates, no longer the checkout's day.
+
+**What moved (local build):**
+- the sitemap: 1,191 values on 3 days before (the worktree's checkout times), 67 on 30 days after (26 May to 7 Dec), 0 undated;
+- `dateModified`: 3,375 of 4,549 pages move, 2,065 later and 1,310 earlier (regenerations no longer count; those move back
+  once). OG/JSON-LD now agree with the sitemap, and the visible "Last updated" line follows;
+- the RSS feed: its 10 items are the most recently changed pages, no longer arbitrary;
+- unchanged: `datePublished`, llms.txt, the share shell, contentIndex.json (none prints a date).
+
+**The gate,** `scripts/check_sitemap_dates.py`: both deploys (a seventh named deploy-only gate in `check_build_chains.py`) and
+e2e-full's build. It fails on:
+- under 4,000 URLs;
+- under 99% dated;
+- under 5 UTC days;
+- over 95% on the build day;
+- any date after HEAD's commit, or in the future.
+
+95%, not small: on 7 days since May, honest commits changed the sources of over 91% of today's pages (26 May 92.9%).
+AFTER_HEAD is the sharp check: a checkout clock is always later than HEAD.
+
+**Red proof:**
+- production's 7 Dec sitemap fails DISTINCT_DAYS 1, BUILD_DAY_SHARE 100% and AFTER_HEAD 4,547 (main's commit at 04:02:41);
+- the local pre-change build fails DISTINCT_DAYS 3 and AFTER_HEAD 475.
+
+**Mutants, each red:**
+- gate: 5 (`tests/sitemap_dates.test.mjs`);
+- collector and transformer: 7 (`tests/git_date_maps.test.mjs`);
+- emitter: 3 (`tests/emitter_filesystem.test.mjs`, whose fixture now gives every page one checkout `created`).
