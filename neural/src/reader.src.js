@@ -17,12 +17,17 @@ const ROLES = /\/(Top|Bottom|Attacker|Defender)$/i;
 const REFERENCE = /^\/(Principles|Learning|Systems)\//;
 const cleanPath = (path) => decodeURI(new URL(path, location.href).pathname).replace(/\.html$/, "").replace(/\/$/, "") || "/";
 const pathRole = path => (path.split("/").pop() || "Guide") + " perspective";
+// MORE2: a technique's article (and only one) carries its Related principles, from the concepts index asked for with the page.
+const TECHNIQUE = /^\/(Transitions|Submissions)\//;
+// The index arrives with the page or the page goes without it (`open`): one still on its way is not worth a late article, and a
+// section added later would move what is under a reader's finger. The next technique's article has it.
+const PRINCIPLES_WAIT_MS = 2000;
 
 // Shared with the deferred Settings UI. Persist semantic types, never a route,
 // translated heading or ordinal. Additions do not delete old settings (§6.6).
 export const SECTION_TYPES = [
   ["videos", "Video"], ["aka", "Also known as"], ["confused", "Often confused with"], ["definition", "Position definition"],
-  ["overview", "How it works"], ["principles", "Essential principles"],
+  ["overview", "How it works"], ["principles", "Essential principles"], ["principle-links", "Related principles"],
   ["recognition", "Recognition"], ["setup", "Setup"], ["prerequisites", "Prerequisites"],
   ["options", "Options and applications"], ["safety", "Safety guides"], ["mistakes", "Common mistakes"],
   ["escapes", "Escape paths"], ["favorable-outcomes", "Favorable outcomes"], ["outcomes", "Outcomes"],
@@ -67,6 +72,12 @@ const SECTION_ORDER = ["videos", "overview", "principles", "recognition", "setup
 // safety keeps its seat between options and mistakes (S1 a moved only a submission's guide). Position pages only: the reader
 // sorts the article, so this is the live order; the templates' order is what a no-JS page shows.
 const POSITION_ORDER = "videos aka confused definition principles options safety mistakes statistics overview prerequisites training".split(" ");
+// MORE2 (the owner's U269 a, 8 Dec 2026, building the MORE1 sheets he saw: "mistakes first, related principles one tap away"; his
+// note: "related principles ... should show after essential principles"). A TECHNIQUE's article (a transition or a submission, either
+// role or the hub) reads What it is, then its common mistakes, then its essential principles and the principles that name it, then
+// the rest as before. A submission's guide still goes last (S1 a, `rank`). Positions and reference pages keep their orders above.
+// Pinned by e2e/journeys/related-principles.spec.ts.
+const TECHNIQUE_ORDER = "videos overview mistakes principles principle-links recognition setup prerequisites options safety".split(" ");
 // D-338 (owner): one close icon, the same on every width, and a closed section becomes a
 // light label (its glyph above its name, no box). Both faces live in the one toggle and CSS
 // shows the face that matches [data-collapsed]: replacing a child between pointerdown and
@@ -74,6 +85,8 @@ const POSITION_ORDER = "videos aka confused definition principles options safety
 // U11 (owner, 2026-10-21): sections no longer have icons. A closed one reads as its greyed name followed by
 // an eye with a slash, so people understand it is hidden.
 const EYE_OFF = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7-10-7-10-7zm7 0a3 3 0 1 0 6 0 3 3 0 1 0-6 0M3 3l18 18"/></svg>';
+// MORE2: "open in a new tab", the small icon right of a related principle's name
+const NEW_TAB = '<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6m0-6-9 9m7 1v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>';
 function eyeOff() { const icon = element("span", { class: "ng-section-eye", "aria-hidden": "true" }); icon.innerHTML = EYE_OFF; return icon; }
 // HIDESEC2 (owner, U131, 2026-11-11: "b2, Settings own it, with the message in place"; his note: "This is also valid for other sections
 // that are closed ... and the name of the section should be bold or some other style to differentiate it from the other text in the
@@ -412,6 +425,7 @@ class Reader {
     this.sections = []; this.mediaSlot = null; this.leadCells = 0;
     this.articleEl.replaceChildren(...(this.head.parentElement === this.articleEl ? [this.head] : []), element("p", { role: "status" }, "Loading the complete article…"));
     this.sync();
+    const concepts = TECHNIQUE.test(path) && this.app._ensureConcepts();   // MORE2: with the page, never after it
     try {
       const record = await this.page(path, controller.signal);
       // A hub includes its context and the full default perspective below it. A
@@ -425,6 +439,7 @@ class Reader {
         const roleLink = this.roleLinks(record.html, path)[0];
         if (roleLink) { context = record; guidePath = roleLink.pathname; guide = await this.page(guidePath, controller.signal); }
       }
+      if (concepts) await Promise.race([concepts, new Promise(done => setTimeout(done, PRINCIPLES_WAIT_MS))]);
       if (serial !== this.renderSerial || this.app.__ngDestroyed) return;
       // METER1: decided once, here, for the page about to be shown (never for one that failed to load or was overtaken)
       this.metered = this.meter(path, intent, hit, pick);
@@ -526,6 +541,23 @@ class Reader {
         if (cards && line) { line.dataset.meterCards = cards.join("/"); line.textContent = ngMeterCardsLine(cards); }
       } catch (e) { this.meterFault("unwall", e); }
     });
+  }
+  // MORE2: the ids a principle's `refs` can name this move by: its site, and either member of its pair
+  moveIds(hub) {
+    const a = this.app, n = a.nodes[a._nodeAndRoleForPath(hub).idx];
+    return new Set(n ? [n.id, n.pairId, a.siteIdOf(n.id)].filter(Boolean) : []);
+  }
+  // the Principles whose `refs` hold this move, by name; none until the concepts index has landed (`open`)
+  relatedPrinciples(hub) {
+    const ids = this.moveIds(hub), byOrdinal = this.app._ordinalIndex();
+    return ids.size ? (this.app.concepts || []).filter(c => c.refs?.some(o => ids.has(byOrdinal.get(o)))).sort((x, y) => x.name.localeCompare(y.name)) : [];
+  }
+  // why THIS principle names THIS move: the line its own page authors (its glue's role), from its body, one chunk fetched on the open.
+  // A principle related only because the move names it has no such line, and shows its summary alone.
+  principleWhy(more, c) {
+    const a = this.app, ids = this.moveIds(this.path.replace(ROLES, "")), line = more.firstChild;
+    const show = body => { const role = body?.glue?.find(g => g.nodes?.some(id => ids.has(id)))?.role; line.textContent = role || ""; line.hidden = !role; };
+    show(a._docBody(c.key, () => show(a._docBody(c.key))));
   }
   async highlightReference(path, serial) {
     const a = this.app, id = path.slice(1), system = path.startsWith("/Systems/");
@@ -733,6 +765,35 @@ class Reader {
       buckets.get(key).parts.push(part);
     }
     if (this.referenceClips.length && !buckets.has("videos")) buckets.set("videos", { type: "videos", title: "Video", parts: [] });
+    // MORE2 (the owner's U269 a; his note: "related principles should have the link be a small icon right of the principle name").
+    // The Principles that name this move explicitly (`refs`; the emitter's rule, never a blanket principle's applicability), a row
+    // each. Its name opens its gist IN PLACE (the summary, and the line its own page authors on why it names this move, once that
+    // body lands), so nothing navigates and a roll keeps its seat, its question, its log and its address; so does the rest of the
+    // row. The icon is its own 44px target beside the name, a sibling and never inside the press that toggles, and opens the whole
+    // page in a new tab for the same reason (`link` leaves a _blank link to the browser). It is a section like any other: its ✕,
+    // its index row, its Settings switch (`principle-links`). Pinned by e2e/journeys/related-principles.spec.ts.
+    const links = (transition || submission) && parts.length ? this.relatedPrinciples(path.replace(ROLES, "")) : [];
+    if (links.length) {
+      const box = element("section", { "data-source-id": "principle-links" });
+      links.forEach((c, i) => {
+        const fold = element("div", { class: "ng-principle", "data-principle": c.id }), row = element("div", { class: "ng-principle-row" });
+        const id = "reader-principle-" + this.renderSerial + "-" + i, more = element("div", { class: "ng-principle-body", id, hidden: "" });
+        const flip = () => {
+          const open = more.hidden;
+          more.hidden = !open; name.setAttribute("aria-expanded", open); fold.toggleAttribute("data-open", open);
+          if (open) this.principleWhy(more, c);
+          this.readingInteraction();
+        };
+        const name = button(c.name, flip, { class: "ng-principle-name", "aria-expanded": "false", "aria-controls": id });
+        const page = element("a", { class: "ng-principle-page", href: c.url, target: "_blank", rel: "noopener", "aria-label": c.name + ": the whole page, in a new tab", title: "The whole page, in a new tab" });
+        const rest = element("span", { class: "ng-principle-fold", "aria-hidden": "true" });
+        page.innerHTML = NEW_TAB;
+        listen(rest, "click", () => rest.contains(downOn) && flip());
+        more.append(element("p", { "data-why": "", hidden: "" }), element("p", {}, c.summary));
+        row.append(name, page, rest); fold.append(row, more); box.append(fold);
+      });
+      buckets.set("principle-links", { type: "principle-links", title: labels["principle-links"], parts: [{ node: box, source: parts.at(-1).source }] });
+    }
     // U101 b, U102 a (owner, 2026-11-06, replacing the split into tiles): "there should only be one overview, and it shouldn't be
     // called 'overview.'" A position's section opens with its first sentences and "Read more" opens the rest in place, one way, so
     // the label goes with the opening. Every word stays in the DOM. The class, because Learning, Systems and Submission family
@@ -754,7 +815,7 @@ class Reader {
     }
     // U111, U112 a (owner, 2026-11-09): a submission's guide is cut in its template, so the reader shows the page's own Safety section
     // whole: the injury risks and the closing "Go slow." line (templates/Submissions/TEMPLATE-DUAL.md.jinja2). No reader code, 0 B.
-    const order = position ? POSITION_ORDER : SECTION_ORDER;
+    const order = position ? POSITION_ORDER : transition || submission ? TECHNIQUE_ORDER : SECTION_ORDER;
     const ordered = [...buckets.values()].sort((a, b) => {
       // S1 a (owner, 2026-11-06): on a submission the full guide is the last teaching section, before Related,
       // and one line above the steps carries the rule. Transitions share the section id and keep their place.

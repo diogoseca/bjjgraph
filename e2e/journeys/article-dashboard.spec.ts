@@ -583,9 +583,14 @@ test('closing a tile moves nothing before it, reflows what follows, and reopenin
 // U100 a: what the split is for, on the page that left the most behind: no split leaves 1,217px under the other column here, the split 22px.
 // BLIND SPOT, named: "the columns end together" holds on a Transition, where Training is last, and this journey runs on one. A Submission
 // could not pass it: Safety stands last and alone there, median 1,592px against 916px with no split. That is U111, the owner's question.
-const KNEE = '/Transitions/Knee-Slice-Pass/Attacker'
+// WAS: Knee Slice Pass. NOW (MORE2, v1.393.0, the owner's U269 a): a technique reads its mistakes third, and on Knee Slice Pass that
+// leaves the left column so short before Training that all six phases fill it and the columns end 328px apart. The packing did not
+// change, the page did: over 32 sampled technique pages the columns end closer than on dev (median gap 177 -> 121px, mean 250 -> 192;
+// 8 pages better by over 200px, 4 worse). Toreando Pass keeps the claim's shape (six phases in both columns, 9px apart), and both of
+// this journey's mutants, columns-end-apart and training-one-tile-columns, were re-run red on it.
+const KNEE = '/Transitions/Knee-Slice-Pass/Attacker', TOREANDO = '/Transitions/Toreando-Pass/Attacker'
 test('U100 a at 1440x900 the phases fill both columns and the columns end together', async ({ page }) => {
-  await boot(page, 1440, 900, KNEE)
+  await boot(page, 1440, 900, TOREANDO)
   const d = await dashboard(page), left = (t: Dash['tiles'][number]) => Math.round(t.box.left)
   columns(d)
   const lanes = [...new Set(d.tiles.map(left))]
@@ -677,8 +682,11 @@ test('the index follows each section of /Systems, whose eight rows share one typ
 
 // #345's review: a closed tile stays connected, so the hold kept a line that no longer has a box, read its top as 0, and threw the reader
 // up by heldY on every pass of the pane's slide. It predates #345, and Training's one ✕ over many tiles widened it. hold-closed-line.
+// WAS: Knee Slice Pass. NOW (MORE2, v1.393.0): a technique's mistakes come third, which moves Options beside Training's heading there,
+// and the hold takes the first line at or below the top in EITHER column, so it held an Options line. Of 24 sampled transitions, 15 keep
+// a Training line nearest under this scroll; Toreando Pass is one, with six phases. hold-closed-line was re-run red on it.
 test('a held line whose tile closes is let go, and the pane closing leaves the reader where it was', async ({ page }) => {
-  const j = await boot(page, 1440, 900, KNEE)
+  const j = await boot(page, 1440, 900, TOREANDO)
   await expect(page.locator('[data-reward-close]')).toBeHidden({ timeout: 15000 })
   await page.emulateMedia({ reducedMotion: 'no-preference' })
   await page.locator(READY).evaluate(e => { const t = e.querySelector('[data-reader-body]>[data-section-type=training]>h2')!; e.scrollTop += t.getBoundingClientRect().top - e.getBoundingClientRect().top - 2 })

@@ -218,8 +218,9 @@ const mutants = [
   // width (the account pill), so opening the pane at 1024 no longer moves it, the scrollport never grows and the
   // browser never clamps in this journey. The restore is still code; this control no longer exercises it.
   // Owner (2026-11-01): the claims of article-order.spec.ts, one control each.
-  ['order-position-list', 'article-order.spec.ts', 'a position reads in the owner', s => replace(s, 'const order = position ? POSITION_ORDER : SECTION_ORDER;', 'const order = SECTION_ORDER;')],
-  ['order-reaches-others', 'article-order.spec.ts', 'every other page keeps', s => replace(s, 'const order = position ? POSITION_ORDER : SECTION_ORDER;', 'const order = POSITION_ORDER;')],
+  // MORE2 (v1.393.0): the order line gained the technique branch (TECHNIQUE_ORDER); both rows retargeted onto it, both killed again.
+  ['order-position-list', 'article-order.spec.ts', 'a position reads in the owner', s => replace(s, 'const order = position ? POSITION_ORDER : transition || submission ? TECHNIQUE_ORDER : SECTION_ORDER;', 'const order = SECTION_ORDER;')],
+  ['order-reaches-others', 'article-order.spec.ts', 'every other page keeps', s => replace(s, 'const order = position ? POSITION_ORDER : transition || submission ? TECHNIQUE_ORDER : SECTION_ORDER;', 'const order = POSITION_ORDER;')],
   ['relations-not-split', 'article-order.spec.ts', 'a position reads in the owner', s => replace(s, ' + (position ? ",.entity-relations" : "")', '')],
   ['definition-in-overview', 'article-order.spec.ts', 'a position reads in the owner', s => replace(replace(s, '  "definition": "state-invariants",\n', ''), '"overview": "overview definition"', '"overview": "overview definition state-invariants"')],
   ['wikilink-printed', 'article-order.spec.ts', 'a position reads in the owner', s => replace(s, 'if (type === "confused") n.innerHTML = n.innerHTML.replace(/\\[\\[.*?\\|(.*?)]]/, "$1");', '')],

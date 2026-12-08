@@ -128,6 +128,18 @@ h2+.ng-section-body { padding-top:0; }
 /* U101 b: "Read more" on a position's How it works. One way: it goes once the text has opened. */
 .ng-rm>summary { color:#adc9ff; }
 .ng-rm[open]>summary { display:none; }
+/* MORE2 (owner, U269 a): a related principle's row. The name (the reader's link colour) and the rest of the row open its gist in
+   place; the small icon right of the name is its own 44px target, beside the name and never over it, and opens the whole page. */
+.ng-principle+.ng-principle { border-top:1px solid #2c3650; }
+.ng-principle-row { display:flex;align-items:center;min-height:44px; }
+.ng-reader-article .ng-principle-name { flex:0 1 auto;margin:0;padding:0;background:none;border:0;border-radius:0;color:#adc9ff;font-weight:600;text-align:left; }
+.ng-section-body .ng-principle-page { flex:none;display:grid;place-items:center;width:44px;height:44px;color:#8b97b0; }
+.ng-section-body .ng-principle-page:hover { color:#adc9ff; }
+.ng-principle-fold { flex:1;align-self:stretch;display:flex;align-items:center;justify-content:flex-end;color:#8b97b0;cursor:pointer; }
+.ng-principle-fold::after { content:"+"; }
+.ng-principle[data-open] .ng-principle-fold::after { content:"\2212"; }
+.ng-principle-body>p { margin:0 0 12px!important; }
+.ng-principle-body>[data-why] { color:#e7edf8; }
 /* D-489/HATGO489b: hatnotes and Related badges share muted prose; CTA text keeps the reader link color above. */
 .ng-section-body :is(.section-subtitle,.entity-relations,.entity-relations *) { opacity:1;color:#b6c5df; }
 [data-section-type=definition] .ng-section-title { opacity:.45;font-size:10px; }

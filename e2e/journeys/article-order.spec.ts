@@ -272,7 +272,10 @@ test('a page\'s own disclosures keep their summaries when opened', async ({ page
 test('every other page keeps today\'s order, and safety stays where it sorts', async ({ page }) => {
   await boot(page, 1440, 900, '/Transitions/Knee-Slice-Pass/Attacker')
   const d = await tiles(page), kinds = [...new Set(d.open.map(t => t.type))]
-  expect(kinds.slice(0, 7), 'a transition reads as it did').toEqual(['overview', 'principles', 'setup', 'options', 'safety', 'mistakes', 'outcomes'])
+  // WAS: ['overview', 'principles', 'setup', 'options', 'safety', 'mistakes', 'outcomes'], "a transition reads as it did". NOW (MORE2, the
+  // owner's U269 a, 8 Dec 2026): a technique reads its mistakes third and its related principles after its own
+  // (related-principles.spec.ts); what follows them keeps its order, safety included.
+  expect(kinds.slice(0, 8), 'a transition reads in the technique order').toEqual(['overview', 'mistakes', 'principles', 'principle-links', 'setup', 'options', 'safety', 'outcomes'])
   const section = d.open.filter(t => t.type === 'overview')
   expect(section.map(t => t.title), 'its section takes the new name too').toEqual(['How it works'])
   expect(await page.locator('[data-section-type=overview] summary').count(), 'and stays whole: Read more is a position\'s').toBe(0)
