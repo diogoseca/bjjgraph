@@ -237,3 +237,108 @@ for (const touch of [false, true]) {
     })
   })
 }
+
+/**
+ * A SESSION'S DECK AND A DECK THAT IS NOT ONE (the checkers of M1's fix). The ruling: "a checkpoint quiz, or a deck opened from a
+ * session, counts as keep the drawer". The first cut kept the drawer for ANY deck while a session was open (the Mastered deck
+ * opened from the badge over a unit's lessons kept it, a deck as any other on dev), and it read the keep with the drawer shut too:
+ * a session's deck or Master the game shut by Esc left a press on a place staging nothing. Now the keep is a session's own deck
+ * (`_inSession`, set by `studyFromSession` and a checkpoint, cleared by `openStudy`), read only while the drawer shows.
+ * THE CLAIMS, by mouse at 1440x900 in free roam: a unit's lesson deck (its session's) keeps the drawer through a click on the bare
+ * map; shut by Esc, it (and Master the game) lets a press on a place stage there, as on dev; the Mastered deck opened over that
+ * session is a deck as any: a click on the bare map closes the drawer. The lesson's deck is opened through `openLessonStudy`,
+ * the seam a unit's next-lesson button calls (challenge-ui.src.js).
+ * MUTANTS (red here by name after a clean control): `_keepDrawer` without a session's deck (`practice` alone) → "a session's
+ * deck: a click on the bare map leaves the drawer and its deck"; the keep read with the drawer shut (the place branch's
+ * `deckShown` dropped) → "shut by Esc: a press on a place stages there"; any deck while a session is open (`this.deck`, the
+ * first cut) and `openStudy` leaving `_inSession` set → "the Mastered deck over a session: a click on the bare map closes the
+ * drawer".
+ */
+const deckOf = (page: Page) => page.evaluate(() => {
+  const a = (window as W).__neural
+  return { drawer: !!a.deckShown, deck: !!(a.deck && a.deck.length), key: a._posKey as string | null, session: !!a._session, inSession: !!a._inSession, keep: !!a._keepDrawer() }
+})
+const stagedN = (page: Page) => page.evaluate(() => (((window as W).__neural.beats || []) as W[]).filter((b) => b.beat === "roll_staged").length)
+/** A place anywhere on the map (beside the drawer when it shows), not the board's own: the canvas owns the point, the picker finds it. */
+const anyPlace = (page: Page) => page.evaluate(() => {
+  const a = (window as W).__neural, was = a._hover, left = a.deckShown ? document.querySelector(".ng-explorer")!.getBoundingClientRect().right : 0
+  const own = new Set([a.currentPos, a.focusIdx].flatMap((i: number) => (a.nodes[i] ? [i, a.nodes[i].pi] : [])))
+  try {
+    for (let y = 120; y < innerHeight - 120; y += 13) for (let x = innerWidth - 30; x > left + 6; x -= 7) {
+      if (document.elementFromPoint(x, y) !== a.canvasRef.current) continue
+      a._hover = null; a._updateHover({ type: "pointerup", clientX: x, clientY: y })
+      if (a._hover && a._hover.idx >= 0 && !own.has(a._hover.idx)) return { at: [x, y] as [number, number], idx: a._hover.idx as number, pi: a.nodes[a._hover.idx].pi as number }
+    }
+    return null
+  } finally { a._hover = was }
+})
+async function freeRoam(page: Page, j: ReturnType<typeof journey>, initialState?: object) {
+  await j.boot("/", initialState ? { initialState } : {})
+  await j.land("Mount Top"); await j.advance(1000)
+  await page.keyboard.press("Escape"); await j.advance(800)
+  expect(await page.evaluate(() => !!(window as W).__neural._roam), "premise: free roam (Esc left the roll)").toBe(true)
+}
+async function lessonDeck(page: Page, j: ReturnType<typeof journey>) {
+  await j.clickByMouse(".ng-logo", "the drawer icon")
+  await page.evaluate(() => {
+    const a = (window as W).__neural, dk = Object.keys(a._lessonIndex || {})[0], e = a._lessonIndex[dk]
+    a.openLessonStudy({ deckKey: dk, nodeId: e.nodeId }, { name: e.unit, lessons: [{ deckKey: dk, nodeId: e.nodeId }] }, { id: e.belt })
+  })
+  await j.advance(600); await j.decksSettled()
+  await page.waitForFunction(() => (((window as W).__neural || {}).deck || []).length > 0, null, { timeout: 20_000 })
+}
+test.describe("a session's deck and a deck that is not one, by mouse, 1440x900", () => {
+  test.use({ viewport: { width: 1440, height: 900 } })
+  test("a session's deck keeps its drawer through a click on the bare map (M1)", async ({ page }) => {
+    const j = journey(page)
+    await freeRoam(page, j)
+    await lessonDeck(page, j)
+    const d0 = await deckOf(page)
+    expect({ ...d0, keep: true }, "premise: a unit's lesson deck, its session's").toEqual({ ...d0, drawer: true, deck: true, session: true, inSession: true, keep: true })
+    const bare = await barePoint(page)
+    expect(bare, "premise: a point of bare map outside the drawer").not.toBeNull()
+    await page.mouse.click(...bare!); await j.advance(300)
+    expect(await deckOf(page), "a session's deck: a click on the bare map leaves the drawer and its deck").toEqual({ ...d0, keep: true })
+  })
+  for (const kind of ["a session's deck", "Master the game"] as const) {
+    test(`${kind} shut by Esc: a press on a place stages there, as on dev`, async ({ page }) => {
+      const j = journey(page)
+      await freeRoam(page, j)
+      if (kind === "Master the game") await j.openCorridor(); else await lessonDeck(page, j)
+      expect((await deckOf(page)).keep, `premise: ${kind} keeps its drawer`).toBe(true)
+      for (let i = 0; i < 3 && (await deckOf(page)).drawer; i++) { await page.keyboard.press("Escape"); await j.advance(500) }
+      expect((await deckOf(page)).drawer, `premise: ${kind}: Esc shut the drawer`).toBe(false)
+      const n0 = await stagedN(page), p = await anyPlace(page)
+      expect(p, "premise: a place on the map").not.toBeNull()
+      await page.mouse.move(p!.at[0] - 20, p!.at[1] - 20); await page.mouse.move(...p!.at)
+      await page.mouse.click(...p!.at); await j.advance(800)
+      const f = await page.evaluate(() => (window as W).__neural.focusIdx as number)
+      expect({ staged: (await stagedN(page)) - n0, there: f === p!.idx || f === p!.pi }, `${kind} shut by Esc: a press on a place stages there`).toEqual({ staged: 1, there: true })
+    })
+  }
+  test("the Mastered deck opened over a session's is a deck as any: a click on the bare map closes the drawer", async ({ page }) => {
+    const j = journey(page)
+    const prep: Record<string, number> = {}
+    for (const l of UNIT1.lessons) prep[l.deckKey] = 3
+    await freeRoam(page, j, { v: 2, prep, rec: { ...prep }, stage: {}, units: {}, belts: { won: {} }, days: {}, settings: {} })
+    await lessonDeck(page, j)
+    expect((await deckOf(page)).inSession, "premise: the session's own deck open").toBe(true)
+    await j.clickByMouse(".ngAcctChip", "the badge"); await j.advance(200)
+    await j.clickByMouse("[data-menu-mastered]", "Mastered"); await j.advance(300)
+    const row = await page.evaluate(() => {
+      const card = (window as W).__neural.modalCardRef.current as HTMLElement
+      const r = [...card.querySelectorAll("div")].find((d) => (d as HTMLElement).style.cursor === "pointer") as HTMLElement | undefined
+      if (!r) return null
+      const b = r.getBoundingClientRect(); return [b.left + b.width / 2, b.top + b.height / 2] as [number, number]
+    })
+    expect(row, "premise: a Mastered row").not.toBeNull()
+    await page.mouse.click(...row!); await j.advance(600); await j.decksSettled(); await j.advance(200)
+    const d = await deckOf(page)
+    expect({ drawer: d.drawer, deck: d.deck, session: d.session, key: d.key !== null }, `premise: the Mastered deck open, the session still open under it (its own deck's mark: ${d.inSession})`)
+      .toEqual({ drawer: true, deck: true, session: true, key: true })
+    const bare = await barePoint(page)
+    expect(bare, "premise: a point of bare map outside the drawer").not.toBeNull()
+    await page.mouse.click(...bare!); await j.advance(300)
+    expect((await deckOf(page)).drawer, "the Mastered deck over a session: a click on the bare map closes the drawer").toBe(false)
+  })
+})

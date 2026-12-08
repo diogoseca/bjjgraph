@@ -19,7 +19,7 @@ import { resolve } from "node:path"
  * roll"; only the key goes. The bar keeps dev's own rules: away under the reader's column while it is on screen (WINBAR1) and
  * back on the map alone (U137 a). Note 2's step-aside went with the bar's place in the index's column; at the bottom right what
  * puts the bar away for want of room is the column of a narrower screen, and with room again it comes back. A share cue stands
- * in the same corner on a computer, so the legend stands left of it.
+ * in the same corner on a computer, so the legend stands above it.
  *
  * THE CLAIMS, by mouse and by touch:
  *  - the legend stands at the bottom right, right-aligned (the key and the bar end at its right edge), and shows on arrival;
@@ -28,7 +28,7 @@ import { resolve } from "node:path"
  *    hidden, and it stays hidden: on the map alone again, and after a resize;
  *  - the win bar stays past the key's 3 s: on the map, on a node's page beside the index, on the map alone again (at 768, where
  *    it was away under the column); where a narrower screen puts it under the column it is away, the film's seat row keeping the
- *    figure, and with room again it comes back; beside a share cue it stands 12px left of it (a phone's cue stands above it);
+ *    figure, and with room again it comes back; over a share cue it stands 12px above it, and stays through the first landing;
  *  - the legend never meets the index; every index row stays reachable (1366x560 by a finger's drag) and answers its press.
  *  - the search icon is a 44px target 6px right of the drawer button, at its top, covering neither the index nor the stage;
  *    every sampled point of it at 390x631 hits it; a press opens the drawer with its search box focused; it is hidden while the
@@ -297,12 +297,14 @@ for (const [width, height, touch] of [[390, 631, true], [1440, 900, false]] as [
 /**
  * THE LEGEND AND THE SHARE CUE SHARE A CORNER ON A COMPUTER (UXLAB #35): the cue's foot 24px up and 44px tall, the legend's foot
  * 30px up, so the two always meet there. The first round put the whole legend away while they met; since PR #513's M3 the win bar
- * stays for the roll, so the legend stands 12px LEFT of a cue that shows (`updateUiShift` sets its `right`), and back at 38px when
- * the cue goes. Arrived on a shared link (a computer's drawer, opened on the shared list, shut by its ✕), with the cue up inside
- * the key's first 3 s: on a computer the legend stands clear of the cue, left of it, and shows; past the key's 3 s the bar stays
- * there. On a phone the cue stands above the legend (bottom 84), and the phone's stylesheet keeps the legend at 14px.
- * MUTANT (red here by name after a clean control): the legend's `right` never written ("1440x900: the legend stands 12px left of
- * the share cue, clear of it").
+ * stays for the roll, so the legend stands 12px ABOVE a cue that shows (`updateUiShift` sets its `bottom`), and back at 30px when
+ * the cue goes. (Its first cut stood it 12px LEFT of the cue, which carried the bar under the reader's column: at the first
+ * landing the bar went away, then hidden, for the rest of the roll; a checker of the fixes.) Arrived on a shared link (a
+ * computer's drawer, opened on the shared list, shut by its ✕), with the cue up inside the key's first 3 s: on a computer the
+ * legend stands clear of the cue, above it, and shows; past the key's 3 s the bar stays there, and after the first landing (its
+ * article on screen) too. On a phone the cue stands above the legend (bottom 84), and the phone's stylesheet keeps the legend at
+ * 14px. MUTANT (red here by name after a clean control): the cue's place not read ("1440x900: the legend stands 12px above the
+ * share cue, clear of it").
  */
 for (const [width, height, touch] of [[1440, 900, false], [390, 844, true]] as [number, number, boolean][]) {
   test.describe(`a shared link, ${width}x${height}`, () => {
@@ -328,15 +330,21 @@ for (const [width, height, touch] of [[1440, 900, false], [390, 844, true]] as [
         const a = (window as W).__neural, box = a.legendRef.current.parentElement as HTMLElement, cue = a.shareCueRef.current as HTMLElement
         const lr = box.getBoundingClientRect(), cr = cue.getBoundingClientRect()
         return { cue: cr.height > 0, meet: cr.height > 0 && lr.left < cr.right && lr.right > cr.left && lr.top < cr.bottom && lr.bottom > cr.top,
-          gap: Math.round(cr.left - lr.right), shown: getComputedStyle(box).visibility, t: a.now - (a._legendAt || a.now) }
+          gap: Math.round(cr.top - lr.bottom), shown: getComputedStyle(box).visibility, t: a.now - (a._legendAt || a.now) }
       })
       await expect.poll(async () => { await j.advance(50); return (await read()).cue }, { message: "premise: the share cue is up" }).toBe(true)
       const r = await read()
       expect(r.t, "premise: inside the key's first 3 s").toBeLessThan(3)
       if (touch) expect([r.meet, r.shown], `${width}x${height}: the cue stands above the legend, and the legend shows`).toEqual([false, "visible"])
-      else expect([r.meet, r.gap, r.shown], `${width}x${height}: the legend stands 12px left of the share cue, clear of it`).toEqual([false, 12, "visible"])
+      else expect([r.meet, r.gap, r.shown], `${width}x${height}: the legend stands 12px above the share cue, clear of it`).toEqual([false, 12, "visible"])
       await j.advance(3200)
-      if (!touch) expect(await barStays(page), `${width}x${height}: past the key's 3 s the bar stays beside the cue`).toEqual(STAYS)
+      if (!touch) {
+        expect(await barStays(page), `${width}x${height}: past the key's 3 s the bar stays over the cue`).toEqual(STAYS)
+        await expect.poll(async () => { await j.advance(500); return page.evaluate(() => { const a = (window as W).__neural, el = a._reader?.articleEl as HTMLElement | undefined; return !!el?.isConnected && getComputedStyle(el).visibility === "visible" && !a._mapAlone() }) },
+          { timeout: 30_000, message: "premise: the first landing, its article on screen" }).toBe(true)
+        await j.advance(4500)
+        expect(await barStays(page), `${width}x${height}: after the first landing the bar stays over the cue`).toEqual(STAYS)
+      }
     })
   })
 }
@@ -350,9 +358,9 @@ for (const [width, height, touch] of [[1440, 900, false], [390, 844, true]] as [
 //     key-never-shown ...................................................... it shows on arrival, the key on the map alone
 //     key-gone-never-set / key-gone-css-lost (neural.css) .................. past 3 s the key is hidden
 //     key-gone-cleared-in-roam ............................................. the map alone does not bring the key back
-//     legend-right-lost (the writer's 38 -> 0) ............................. the legend stands 38px from the right, 30px from the bottom
+//     legend-right-lost (the writer's 30 -> 0) ............................. the legend stands 38px from the right, 30px from the bottom
 //     key-align-lost (the key's align-items dropped) ....................... right-aligned
-//     legend-cue-unread (the share cue's place not read) ................... the legend stands 12px left of the share cue, clear of it
+//     legend-cue-unread (the share cue's place not read) ................... the legend stands 12px above the share cue, clear of it
 //     winbar-hidden-with-key (PR #513's M3: the bar away with the key) ..... past the key's 3 s the win bar stays
 //     winbar-away-on-map-alone (WINBAR2, 768 by touch) ..................... the map alone keeps the win bar
 //     bar-never-away / bar-away-css-lost (neural.css) ...................... where the column takes its room, the bar steps aside

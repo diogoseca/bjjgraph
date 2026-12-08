@@ -4326,9 +4326,12 @@ class Component extends DCLogic {
   // outside the drawer reaches: the map's tap router (its close and its place branch, `attachInput` `end`), the reader's
   // press-outside pair (reader.src.js), and a phone's strip tap (`closeDeckIfStudying`), so ON A PHONE a tap on the strip beside
   // a checkpoint or a session's deck is consumed and leaves them, as it leaves Master the game (U258 a); dev closed the drawer
-  // there and abandoned the quiz. Their ways out are the drawer's own: its ✕, ‹ Back and Esc.
-  // Pinned by e2e/journeys/practice-map-press.spec.ts (a checkpoint, by mouse and by touch).
-  _keepDrawer() { const s = this._session; return !!(this._checkpoint || s && (s.practice || this.deck)); }
+  // there and abandoned the quiz. Their ways out are the drawer's own: its ✕, ‹ Back and Esc. A SESSION'S deck is the one it opened
+  // (`_inSession`: `studyFromSession` sets it, a cold deck included; the session's list, `openStudy` and every exit clear it): the
+  // first cut read any deck while a session was open, so a deck opened from the badge over a System's review kept its drawer and a
+  // place pressed beside it did nothing (the checker of PR #513's fixes; dev staged it). Read only while the drawer shows (`end`).
+  // Pinned by e2e/journeys/practice-map-press.spec.ts (a checkpoint, by mouse and by touch; a session's deck; a deck that is not one).
+  _keepDrawer() { const s = this._session; return !!(this._checkpoint || s && (s.practice || this._inSession)); }
   // Does a System or Concept detail view own the Explore body right now? The SAME predicate
   // renderExplorer branches on (a live query outranks either), kept here so the chrome above
   // the list and the list itself cannot disagree about what is showing.
@@ -7300,7 +7303,7 @@ class Component extends DCLogic {
   openStudy(key) {
     // open the drill sidebar focused on this deck, regardless of current state
     // (same on-demand residency rule as studyFromSession: a study surface IS its cards)
-    this._studyOpen = key;
+    this._studyOpen = key; this._inSession = false;   // not the session's deck (`_keepDrawer`)
     if (!this._deckResident(key)) this.hydrateDeck(key).then(() => this._restudy(key));
     this.drillEntries = [this._entryForKey(key, this._session && this._session.filter)];
     this._posKey = key; this.activeDrill = 0; this.deckIdx = 0; this.revealed = false;
@@ -16486,12 +16489,14 @@ class Component extends DCLogic {
     // hit-testing and the accessibility tree (§6.1). PR #513's M3 (orchestrator's ruling, 2026-12-07): the live Win/Lose bar is
     // information, not legend, and stays for the whole roll under its own rules above (WINBAR1 and OFF1; v1.254.0's step aside
     // for the index went with the bar's place in the index's column). The share cue stands in the same corner on a computer (its
-    // foot 24px up, 44px tall, so it always meets the legend's 30px foot there), so the legend stands 12px left of a cue that
-    // shows, never under it; a hidden cue has no height, and a phone's stylesheet holds the legend at 14px (the cue above it).
+    // foot 24px up, 44px tall, so it always meets the legend's 30px foot there), so the legend stands 12px ABOVE a cue that shows,
+    // as a phone's cue stands above it: at the bar's own x, so WINBAR1 reads the bar where it always stands. (The first cut stood it
+    // 12px left of the cue, which carried the bar under the column, and WINBAR1 put it away for the whole shared visit from the first
+    // landing: the checker of PR #513's fixes.) A hidden cue has no height; a phone's stylesheet holds the legend at 27px.
     const leg = this.legendRef.current, bar = this.legendMarkRef.current?.closest(".ng-winbar"), alone = this._mapAlone(), cue = this.shareCueRef.current.getBoundingClientRect();
     this._legendAt ||= this.now;   // the first frame's time (a 0 is taken again: one frame later)
     const gone = this.now - this._legendAt >= 3;
-    if (leg) { leg.toggleAttribute("data-gone", gone); leg.toggleAttribute("data-away", !alone); leg.parentElement.style.right = (cue.height ? this.W - cue.left + 12 : 38) + "px"; }
+    if (leg) { leg.toggleAttribute("data-gone", gone); leg.toggleAttribute("data-away", !alone); leg.parentElement.style.bottom = (cue.height ? this.H - cue.top + 12 : 30) + "px"; }
     // OFF1: a study has no Win %, so the bar is away for the whole study
     if (bar) bar.toggleAttribute("data-away", !!this._studyRoll || !alone && !!this._reader?.barUnder);
     // fade the key out only while option cards actually overlap it; fade back in otherwise
@@ -24868,7 +24873,8 @@ class Component extends DCLogic {
       // menu, or the film, and the whole page with its roll. On the bare map that press now does its one thing; on a
       // node it does what it always did (the film ends and the node is staged), except during a roll, where a press on a
       // node is a press on the map (ESC2) and does its one thing too.
-      if (ptrs.size === 0) spent = this._pressAway === e.timeStamp || (!!this._replay && !closing);
+      // (2: the press ended a film; 1: it shut a menu. Beside the open drawer during a live roll only a film's goes on, M2 in `end`.)
+      if (ptrs.size === 0) spent = this._replay && !closing ? 2 : +(this._pressAway === e.timeStamp);
       // A RIGHT OR MIDDLE CLICK IS NOT A PRESS (ESC2-R2, the reader of PR #508): the router took any button, so the context
       // menu's click left a roll, closed a page or staged a place. It still pans and ends a film or a look (a hand on the map);
       // it is never a tap (`end`). Touch and a pen's tip report the primary button. A press by a pointer the map still holds
@@ -24992,9 +24998,12 @@ class Component extends DCLogic {
           // come with it).
           // M1 (PR #513's independent reader; the orchestrator's ruling, 7 Dec 2026): and not while the drawer keeps (`_keepDrawer`:
           // Master the game, a checkpoint, a session's deck), where a press on a place is a press on the map, as U258-R1 has it.
+          // ONLY WHILE THAT DRAWER SHOWS (the checker of PR #513's fixes): Esc shuts the drawer and keeps its session or deck, and a
+          // place pressed then did nothing at all until the session ended, where dev staged it (content-capstone.spec.ts, "Esc during
+          // the capstone, then Master the game, then a place"; practice-map-press.spec.ts, a session's deck shut by Esc).
           const pane = () => !spent && this.deckShown && !this._keepDrawer(), bare = pane();
           this._updateHover(e);
-          if (this._hover?.idx >= 0 && !this._keepDrawer()) {
+          if (this._hover?.idx >= 0 && !(this.deckShown && this._keepDrawer())) {
             // ── TAPPING A NODE IS COMING BACK (v1.129.5) ─────────────────────────────────────
             // Owner: "sometimes when i click techniques like Float Passing … nothing happens, no
             // navigation, no url change, no new dialog … nothing but the node lighting up", and
@@ -25037,12 +25046,22 @@ class Component extends DCLogic {
             // drawer's own pause (`_paneAutoPaused`, the pause its close gives back) does not hold the board, so a roll the drawer
             // stopped is still one in play; a board held before the drawer opened (staged, read: `paused`, never `_played`), free
             // roam and a reference page are routed as before, the drawer closing after (H1 keeps what lit the map), and so is the
-            // place the drawer showed (L3's one press: last-rolls-places.spec.ts), and so is a press already SPENT beside it (a film
-            // ended, a menu shut: no close of the drawer follows, `pane`), which on a place goes on to it as it always did
+            // place the drawer showed (L3's one press: last-rolls-places.spec.ts), and so is a press already SPENT on a film beside it
+            // (the film ended: no close of the drawer follows, `pane`), which on a place goes on to it as it always did
             // (BGCLOSE-R1's F6, map-press-closes-page.spec.ts: red without this). Pinned by live-roll-drawer-press.spec.ts.
-            if (!this._roam && !(spent && this.deckShown) && !(sh && (this._hover.idx === sh.idx || this._hover.idx === sh.pi)) && !(this.paused && !this._paneAutoPaused && !this._played)) { if (!spent && !this.deckShown) this._tapBackground(); }
+            // THE CHECKERS OF PR #513's FIXES: (a) only a FILM's spent press (`spent` 2): a press that shut a menu beside the drawer
+            // filed the live roll and staged a fresh one, the very thing M2 forbids, so it now does its one thing (the menu) and the
+            // roll goes on; (b) the drawer's pause makes a roll only once the roll has a PLACE (`currentPos`): a shared class's link
+            // opens the drawer at ingest, before the intro has chosen one, and its first press on a lit place closed the drawer and
+            // let the intro start a roll at a random place, where dev staged the place pressed (H1's "walking a shared class one
+            // place at a time ... stays"; map-press-keeps-lit.spec.ts); (c) a board staged beside the drawer holds its own clock, so
+            // the close that follows gives back no pause the drawer took (dev: the staged board held, the drawer open beside it);
+            // (d) a HOVER's look (`ngHoverLook`, by 2) is not a place shown: it lights only because the drawer holds the clock, and
+            // a press on the orb a resting mouse had named filed the roll (live-roll-drawer-press.spec.ts).
+            if (!this._roam && !(spent > 1 && this.deckShown) && !(sh && this._shown.by !== 2 && (this._hover.idx === sh.idx || this._hover.idx === sh.pi)) && !(this.paused && !(this._paneAutoPaused && this.currentPos != null) && !this._played)) { if (!spent && !this.deckShown) this._tapBackground(); }
             else {
               if (e.type === "pointerup") this._trackExplore(this._hover.idx, "graph");
+              if (pane()) this._paneAutoPaused = false;
               if (this._hover.idx === this.currentPos) this.openDossier(this._hover.idx, 0, 0, 1);
               else this.stageRollAt(this._hover.idx);
             }

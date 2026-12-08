@@ -176,7 +176,7 @@
 
   <!-- legend (bottom right, right-aligned: UXLAB #35; the bottom-left is the player's). Its key shows for its first seconds on the
        page and is then gone for the visit; the win bar stays for the roll (`updateUiShift`, its one writer; helmet.html
-       `.ng-legendkey[data-gone]`). It stands left of a share cue in its corner (the writer sets `right`; 38px is its own). -->
+       `.ng-legendkey[data-gone]`). It stands above a share cue in its corner (the writer sets `bottom`; 30px is its own). -->
   <div class="ng-legend" style="position:absolute;bottom:30px;right:38px;z-index:1;display:flex;flex-direction:column;align-items:flex-end;gap:16px;pointer-events:none;">
     <div ref="{{ legendRef }}" class="ng-legendkey" style="display:flex;flex-direction:column;align-items:flex-end;gap:11px;opacity:0;transition:opacity .6s ease;">
       <div style="display:flex;align-items:center;gap:11px;">

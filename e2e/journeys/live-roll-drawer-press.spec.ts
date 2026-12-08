@@ -21,9 +21,17 @@ import { journey } from "../dsl"
  * (the place it stands on, its log, nothing staged, nothing filed, the clock running again). Then, the drawer shut, the next
  * press on a place does what dev does: it leaves the roll (ESC2: free roam, the address the site's root), and the press after
  * that, in free roam, stages the place.
- * MUTANT (red here by name after a clean control): the router's place branch routed as before with the drawer open (dev's
+ * THE CHECKERS OF THE FIXES (two more roads into the same press, each a live roll the first cut let through):
+ *  - a press that shuts a menu (the badge's) over a live roll beside the open drawer: it was "spent", and a spent press went on
+ *    to the place, filing the roll and staging a fresh one; now it shuts the menu and nothing else (only a film's spent press,
+ *    which ended the film, goes on: map-press-closes-page.spec.ts, BGCLOSE-R1's F6);
+ *  - a mouse resting on another place beside the drawer names it (the hover's look, `ngHoverLook`, while the drawer holds the
+ *    clock), and the named place counted as one the drawer had shown (L3's exception), so a press on it filed the roll.
+ * MUTANTS (red here by name after a clean control): the router's place branch routed as before with the drawer open (dev's
  * `!this.deckShown` in ESC2's test, the drawer's pause counted) → "the orb you stand on: the drawer closes, and the same roll
- * goes on".
+ * goes on"; every spent press exempt (`!(spent && this.deckShown)`, the first cut) → "a press that
+ * shuts the menu shuts it, and the same roll goes on"; a hover's look exempt as a shown place → "the place a resting mouse
+ * named: the drawer closes, and the same roll goes on".
  */
 
 type W = any
@@ -90,5 +98,60 @@ test("during a live roll the first press on the map beside the open drawer only 
   const now = await page.evaluate(() => { const a = (window as W).__neural; return { focus: a.focusIdx as number, staged: a._staged != null } })
   expect({ staged: (await roll(page)).staged - live.staged, there: (now.focus === there.idx || now.focus === (await page.evaluate((i) => (window as W).__neural.nodes[i].pi, there.idx))) && now.staged },
     "and the press after, in free roam, stages the place").toEqual({ staged: 1, there: true })
+  expect(errors, "no page error").toEqual([])
+})
+
+test("a press that shuts a menu over a live roll beside the open drawer shuts the menu and does nothing else", async ({ page }) => {
+  const errors: string[] = []
+  page.on("pageerror", (e) => errors.push(e.message))
+  const j = journey(page)
+  await j.boot("/")
+  await j.land("Mount Top")
+  await j.advance(1500)
+  const live = await roll(page)
+  expect({ running: live.running, played: live.played, roam: live.roam }, "premise: a roll in play").toEqual({ running: true, played: true, roam: false })
+  await j.clickByMouse(".ng-logo", "the drawer icon")
+  const p = await point(page, "own")
+  expect(p, "premise: the orb you stand on, beside the drawer").not.toBeNull()
+  await j.clickByMouse(".ngAcctChip", "the badge")
+  await expect(page.locator("[data-menu-mastered]"), "premise: the badge's menu is open").toBeVisible()
+  await page.mouse.move(p!.at[0] - 20, p!.at[1] - 20); await page.mouse.move(...p!.at)
+  await page.mouse.click(...p!.at); await j.advance(300)
+  await expect(page.locator("[data-menu-mastered]"), "the press shuts the menu").toBeHidden()
+  expect(await roll(page), "a press that shuts the menu shuts it, and the same roll goes on").toEqual({ ...live, drawer: true, running: false })
+  expect(errors, "no page error").toEqual([])
+})
+
+test("a place a resting mouse named beside the open drawer: the first press on it only closes the drawer", async ({ page }) => {
+  const errors: string[] = []
+  page.on("pageerror", (e) => errors.push(e.message))
+  const j = journey(page)
+  await j.boot("/")
+  await j.land("Mount Top")
+  await j.advance(1500)
+  const live = await roll(page)
+  await j.clickByMouse(".ng-logo", "the drawer icon")
+  const p = await point(page, "other")
+  expect(p, "premise: another place beside the drawer").not.toBeNull()
+  await page.mouse.move(p!.at[0] - 20, p!.at[1] - 20); await page.mouse.move(...p!.at)
+  // the hover settles (0.4 s) and its look frames the place
+  for (let k = 0; k < 40 && !(await page.evaluate(() => (window as W).__neural._shown?.by === 2)); k++) { await j.advance(100); await page.waitForTimeout(30) }
+  await j.advance(600)
+  const named = await page.evaluate((i) => {
+    const a = (window as W).__neural, was = a._hover, r = a.canvasRef.current.getBoundingClientRect(), k = a.W / a.cam.vw, ly = a._LY || ((n: W) => n.y), n = a.nodes[i]
+    const x = Math.round(r.left + a.W / 2 + (n.x - a.cam.cx) * k), y = Math.round(r.top + a.H / 2 + (ly(n) - a.cam.cy) * k)
+    const shown = a._shownNode()?.idx ?? null, by = a._shown?.by ?? null
+    try {
+      a._hover = null; a._updateHover({ type: "pointerup", clientX: x, clientY: y })
+      return { at: [x, y] as [number, number], under: a._hover ? a._hover.idx : -1, canvas: document.elementFromPoint(x, y) === a.canvasRef.current, shown, by }
+    } finally { a._hover = was }
+  }, p!.idx)
+  expect({ under: named.under, canvas: named.canvas, shown: named.shown, by: named.by }, "premise: the resting mouse named the place (the hover's look), drawn beside the drawer")
+    .toEqual({ under: p!.idx, canvas: true, shown: p!.idx, by: 2 })
+  await page.mouse.move(named.at[0] + 20, named.at[1] + 20); await page.mouse.move(...named.at)
+  await page.mouse.click(...named.at); await j.advance(300)
+  const r = await roll(page)
+  expect({ drawer: r.drawer, stands: r.stands, log: r.log, staged: r.staged, filed: r.filed, roam: r.roam }, "the place a resting mouse named: the drawer closes, and the same roll goes on")
+    .toEqual({ drawer: false, stands: live.stands, log: live.log, staged: live.staged, filed: live.filed, roam: false })
   expect(errors, "no page error").toEqual([])
 })

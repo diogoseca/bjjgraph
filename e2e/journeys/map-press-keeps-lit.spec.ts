@@ -1,4 +1,5 @@
 import { expect, test, type Page } from "@playwright/test"
+import { readFileSync } from "node:fs"
 import { journey } from "../dsl"
 
 /**
@@ -26,6 +27,12 @@ import { journey } from "../dsl"
  * MUTANTS (red here by name after a clean control): the close's keep dropped (`applyDeckVisibility` clearing on every close) →
  * "the drawer closes, and what lit the map stays"; `openDossier` stopping the preview on a map press → "the orb you stand on:
  * the drawer closes, and what lit the map stays" (the System's walk).
+ * A SHARED CLASS (its link, `/l/<code>`; a checker of the fixes): the link opens the drawer at arrival, before the intro has
+ * chosen a place, so the drawer's pause was read as a live roll's and the first press on a lit place only closed the drawer, the
+ * intro then starting a roll somewhere else. Now, as on dev, the press stages the place pressed and the board holds its clock
+ * there (dev: staged, held, the drawer open beside it); the drawer closes and the class stays lit. MUTANTS: the drawer's pause
+ * counted with no place yet (`currentPos` unread) → "a shared class: the press stages the roll there, as on dev"; the drawer's
+ * pause given back by the close that follows a staging → "a shared class: the board holds its clock there".
  */
 
 type W = any
@@ -199,4 +206,35 @@ test("a list: a press on a lit place beside its drawer stages there and keeps th
   }
   expect(await page.evaluate(() => (window as W).__neural._listFocusId), "premise: the list's press lit it").toBe(id)
   await walk(page, j, "list", null)
+})
+
+test("a shared class's link: a press on a lit place beside its drawer stages there, the board held, and keeps the class lit (H1)", async ({ page }) => {
+  const errors: string[] = []
+  page.on("pageerror", (e) => errors.push(e.message))
+  const j = journey(page)
+  await j.boot("/")
+  await j.land("Mount Top")
+  const code = await page.evaluate(() => {
+    const a = (window as W).__neural, lid = a.newList()
+    for (const k of ["Mount|Top", "Side Control|Top", "Knee on Belly|Top", "North-South|Top", "Closed Guard|Bottom", "Half Guard|Bottom"]) { const i = a.nodeForKey(k); if (i != null && i >= 0) a.addToList(a.nodes[i].id, lid) }
+    return a.listShareCode(lid) as string
+  })
+  // the site serves `/l/<code>` with its link shell (source/public/l.html); the test server serves files only
+  const shell = readFileSync(`${__dirname}/../../source/public/l.html`)
+  await page.route("**/l/*", (r) => r.fulfill({ status: 200, contentType: "text/html; charset=utf-8", body: shell }))
+  await j.boot(`/l/${code}`)
+  await j.advance(3000)
+  const before = await lit(page)
+  expect({ drawer: before.drawer, lit: before.set.split(",").length }, "premise: the class's drawer open at arrival, its six places lit").toEqual({ drawer: true, lit: 6 })
+  const n0 = await staged(page)
+  const one = await pressLit(page, j, [], "a shared class, the first press")
+  const after1 = await at(page)
+  expect({ staged: (await staged(page)) - n0, there: [one.idx, one.pi].includes(after1.focus) && after1.staged },
+    "a shared class: the press stages the roll there, as on dev").toEqual({ staged: 1, there: true })
+  expect(await lit(page), "a shared class: the drawer closes, and what lit the map stays").toEqual({ ...before, drawer: false })
+  await j.advance(2000)
+  expect(await page.evaluate(() => { const a = (window as W).__neural; return { stands: a.currentPos as number, paused: !!a.paused, played: !!a._played } }),
+    "a shared class: the board holds its clock there").toEqual({ stands: after1.focus, paused: true, played: false })
+  expect(await lit(page), "a shared class: and the map is still lit by it").toEqual({ ...before, drawer: false })
+  expect(errors, "no page error").toEqual([])
 })
