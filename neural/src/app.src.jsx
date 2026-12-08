@@ -4348,13 +4348,17 @@ class Component extends DCLogic {
   // place pressed beside it did nothing (the checker of PR #513's fixes; dev staged it). Read only while the drawer shows (`end`).
   // A LIST RUN KEEPS IT TOO (LAB ANSWER 9 a, the orchestrator, 8 Dec 2026: "A list run keeps the drawer exactly as a session deck
   // does under M1 ...; Esc, the close button and Back still end it; on a phone a strip tap keeps it too"): a saved list's run,
-  // "Practice this list" or "Go through every card" (`openListSession`, `deckList`), WHILE IT ASKS (`asking`: `renderSession`
-  // drew its rows, not its loading, its empty state or its end card, so a finished run keeps nothing) and no other deck is over
-  // it (`_studyOpen`: the Mastered deck opened from the badge is a deck as any). Until it a click outside closed the drawer and
-  // the run went with it, where dev kept it on a computer (measured on both, 8 Dec 2026).
-  // Pinned by e2e/journeys/practice-map-press.spec.ts (a checkpoint, by mouse and by touch; a session's deck; a deck that is not one;
-  // a list run, each control, by mouse and by touch, a finished run and a deck over one).
-  _keepDrawer() { const s = this._session; return !!(this._checkpoint || s && (s.practice || this._inSession || s.deckList && s.asking && !this._studyOpen)); }
+  // "Practice this list" or "Go through every card" (`openListSession`, `deckList`), from the press that opens it to one of its
+  // exits (Esc, ✕, ‹ Back, its end card's Close, a way back in that retires `_session`), WHATEVER IT SHOWS: its loading, its rows,
+  // its empty state, its end card. Exactly as a session's deck, which keeps from its cold start (`studyFromSession` sets
+  // `_inSession` before its cards are in) to "Session complete" (measured, 8 Dec 2026: the first cut kept only while the run's
+  // rows were drawn, so a press beside its "Loading cards…" or its end card closed the drawer where a session's deck kept).
+  // NOT WITH ANOTHER DECK OVER IT (`_studyOpen`): null through every state of the run's own (`renderSession` clears it), set only
+  // by a deck opened over it (the Mastered deck from the badge, `openStudy`), a deck as any, as M1 made a badge deck over a
+  // session's review. Until it a click outside closed the drawer and the run went with it, where dev kept it on a computer.
+  // Pinned by e2e/journeys/practice-map-press.spec.ts (a checkpoint, by mouse and by touch; a session's deck, graded to its end
+  // too; a deck that is not one; a list run, each control, by mouse and by touch, while its cards load, finished, a deck over one).
+  _keepDrawer() { const s = this._session; return !!(this._checkpoint || s && (s.practice || this._inSession || s.deckList && !this._studyOpen)); }
   // Does a System or Concept detail view own the Explore body right now? The SAME predicate
   // renderExplorer branches on (a live query outranks either), kept here so the chrome above
   // the list and the list itself cannot disagree about what is showing.
@@ -7977,7 +7981,7 @@ class Component extends DCLogic {
     this.deck = null; this.drillEntries = null; this._studyOpen = null; this._inSession = false;
     list.replaceChildren();
     this._miniReg = {}; this._sessionPaint = {}; this._openMini = null; this._openRow = null; this._focusRow = null;
-    this._sessionOpeners = []; s.asking = false;   // true once its rows are drawn, below (a list run keeps its drawer: `_keepDrawer`)
+    this._sessionOpeners = [];
     if (s.practice) { this._renderPractice(s, list); return; }
     // a list's due cards all answered: it goes on to its new cards (LISTDECK1), as Practice deals new only when nothing is due
     if (s.deckList && s.review && (s.review.day !== this._epochDay() || (s.review.more && this._gameplanProgress(s).complete))) { this._listDeckSnap(s); return; }
@@ -7997,7 +8001,7 @@ class Component extends DCLogic {
       const row = this._sessionRow(key, i, s, this.flashcards?.decks || {});
       wrap.appendChild(row.el); this._sessionOpeners.push(row.open);
     });
-    list.appendChild(wrap); s.asking = true;
+    list.appendChild(wrap);
     this._listDeckAllDoor(s, list);
     this._sessionOpeners[Math.max(0, Math.min(n - 1, s.idx || 0))]?.();
     const foot = this.drillFootRef.current;

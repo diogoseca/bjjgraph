@@ -376,20 +376,29 @@ test.describe("Master the game shut by Esc, by touch, 390x844", () => {
  * too, for the same reason"). A saved list's run (LISTDECK1: "Practice this list" from its ⋮ menu, "Go through every card" inside
  * the run) is a `_session` with `deckList`, which no term of `_keepDrawer` read: the first click outside the drawer closed it and
  * the run with it, where dev, whose map press never closed the drawer on a computer, kept it (a phone's strip tap closed it on
- * both). The term: a list run while it asks (`deckList` and `asking`, its rows drawn by `renderSession`: not its loading, its
- * empty state or its end card) with no other deck over it (`_studyOpen`: a deck opened from the badge is a deck as any).
+ * both). The term: `s.deckList && !this._studyOpen`, a list run from the press that opens it (`openListSession`) to one of its
+ * exits, whatever it shows (its loading, its rows, its empty state, its end card), as a session's deck keeps from its cold start
+ * to "Session complete", with no other deck over it (`_studyOpen`: a deck opened from the badge is a deck as any). The first cut
+ * (a1ea67911) kept only while the run's rows were drawn (`asking`); the check of it measured a press beside "Loading cards…" and
+ * beside the end card closing the drawer where a session's deck kept, against the ruling's "exactly" (second round, 8 Dec 2026).
  * THE CLAIMS, for each control, one answer in: by mouse at 1440x900 a click on the bare map, on a place, and on a box beside the
  * drawer (a page landed first, so the reader's pair is installed), each in its own test; by touch at 390x844 a tap on the strip.
  * After each the drawer is open on the same run with its progress (the card it is on, the answers given), nothing staged and
  * nothing filed in Last rolls, and the next answer counts in place. Each of the drawer's own ways out still ends the run, as on
- * dev: Esc (and a place pressed then stages there: the keep is read only while the drawer shows), its ✕, and ‹ Back. A list
- * merely open on its page keeps nothing (a click on the bare map closes the drawer), nor does a finished run (its end card), nor
- * the Mastered deck opened over a run.
- * RED BEFORE (f38d36686's build, local config, port 8491, 8 Dec 2026): 9 of these 10 red, each at its keep claim: the six by
- * mouse at "by mouse: a click on ... leaves the drawer open on the run" (drawer false), the two by touch at "by touch: a tap on the
- * strip ..." (drawer false, run false: the strip's close ended the run), the finished run's first press at "while it asks, the
- * run keeps its drawer" (drawer false); the deck over a run green (it claims a close). Green after, 30 of 30 over three repeats.
- * MUTANTS (8 Dec 2026, each one replacement in app.src.jsx, rebuilt with dev:neural:app, run alone after a green control, the
+ * dev: Esc (and a place pressed then stages there: the keep is read only while the drawer shows), its ✕, and ‹ Back. WHILE ITS
+ * CARDS LOAD (the list's cold decks held), a click on the bare map and a phone's strip tap leave the drawer on the loading run,
+ * which fills in place, its first answer counting; Esc and the ✕ end it. A FINISHED run keeps its drawer beside its end card, as
+ * a session's deck graded to its end does (pinned beside it), and its ✕ ends it. A list merely open on its page keeps nothing
+ * (a click on the bare map closes the drawer), nor does the Mastered deck opened over a run.
+ * RED BEFORE. First round (f38d36686's build, local config, port 8491, 8 Dec 2026): 9 of 10 red, each at its keep claim: the six
+ * by mouse at "by mouse: a click on ... leaves the drawer open on the run" (drawer false), the two by touch at "by touch: a tap on
+ * the strip ..." (drawer false, run false: the strip's close ended the run), the finished run's first press at "while it asks, the
+ * run keeps its drawer" (drawer false); the deck over a run green (it claims a close). Second round (dc69d4bae's build, 8 Dec
+ * 2026): both loading tests red at their keep claim (by mouse drawer false, loading false, the run kept hidden; by touch drawer,
+ * run and list gone); the finished run's old claim, "a finished list run keeps nothing: beside its end card a click on the bare
+ * map closes the drawer", run as it stood on the new build: red (expected false, received true), restated (the ruling's "exactly").
+ * Green after, the file whole 72 of 72 over three repeats.
+ * FIRST ROUND'S MUTANTS, of a1ea67911's term (8 Dec 2026, each one replacement in app.src.jsx, rebuilt with dev:neural:app, run alone after a green control, the
  * source restored by git checkout and rebuilt, the build back byte-identical by sha256, 559 of 559): the term removed → red at
  * every keep claim, 9 of 10 (the deck over a run green); `asking` never cleared (renderSession's `s.asking = false` dropped: the
  * term kept after the run finished) → red at "a finished list run keeps nothing" (the drawer stayed); `!this._studyOpen` dropped
@@ -583,9 +592,71 @@ for (const ctrl of CONTROLS) {
     })
   })
 }
+/** Hold every deck chunk the app asks for from `on` (the manifest passes), each until `release`: a deck not in yet stays out.
+ *  Registered after the boot, so it sees a request before the harness's own route and hands it on (`fallback`). */
+async function holdDecks(page: Page) {
+  const h = { on: false, held: [] as string[], waiting: [] as (() => void)[] }
+  await page.route("**/flashcards/*.json", async (r) => {
+    if (!h.on || /\/_index\.json/.test(r.request().url())) return r.fallback()
+    h.held.push(new URL(r.request().url()).pathname.split("/").pop()!)
+    await new Promise<void>((res) => h.waiting.push(res))
+    try { await r.fallback() } catch { /* the page went away */ }
+  })
+  return { h, release: () => { h.on = false; for (const go of h.waiting.splice(0)) go() } }
+}
+/** The run while its cards load: open, the same run, and its one line, "Loading cards…". */
+const loadingOf = (page: Page) => page.evaluate(() => {
+  const a = (window as W).__neural, s = a._session, e = document.querySelector("[data-session-empty]") as HTMLElement | null
+  return { drawer: !!a.deckShown, run: !!s && s === (window as W).__run, list: s ? (s.deckList as string) || null : null, loading: !!e?.offsetParent && e.textContent === "Loading cards…" }
+})
+for (const touch of [false, true]) {
+  test.describe(`a list run while its cards load, ${touch ? "by touch, 390x844" : "by mouse, 1440x900"}`, () => {
+    test.use(touch ? { hasTouch: true, isMobile: true, viewport: { width: 390, height: 844 } } : { viewport: { width: 1440, height: 900 } })
+    test(`a list run keeps its drawer while its cards load: ${touch ? "a tap on the strip" : "a click on the bare map"} leaves it loading, the cards fill in place and the first answer counts; ${touch ? "its ✕" : "Esc"} ends it (LAB ANSWER 9 a)`, async ({ page }) => {
+      const errors: string[] = []
+      page.on("pageerror", (e) => errors.push(e.message))
+      const j = journey(page)
+      const L = await listReady(page, j, touch)
+      const hold = await holdDecks(page)
+      const cold = await page.evaluate((keys) => keys.filter((k: string) => !(window as W).__neural._deckResident(k)), L.keys)
+      expect(cold.length, `premise: a deck of the list is not in yet (${cold.join(", ")})`).toBeGreaterThan(0)
+      hold.h.on = true
+      await hit(page, j, `[data-list-menu="${L.id}"]`, "the list's ⋮", touch)
+      await hit(page, j, `[data-list-menu-open="${L.id}"] [data-list-menu-item="practice"]`, "Practice this list", touch)
+      await j.advance(300)
+      await page.evaluate(() => { (window as W).__run = (window as W).__neural._session })
+      await expect.poll(() => hold.h.held.length, { message: "premise: the list's cold decks were asked for, and are held" }).toBeGreaterThan(0)
+      expect(await loadingOf(page), "premise: the run open in the drawer, its cards loading").toEqual({ drawer: true, run: true, list: L.id, loading: true })
+      const n0 = await stagedN(page), f0 = await filedN(page)
+      const p = touch ? await stripPoint(page) : await barePoint(page)
+      expect(p, touch ? "premise: a point of the map's strip beside the drawer, no control within a finger's reach" : "premise: a point of bare map outside the drawer").not.toBeNull()
+      if (touch) await page.touchscreen.tap(...p!); else await page.mouse.click(...p!)
+      await j.advance(300)
+      expect({ ...(await loadingOf(page)), staged: (await stagedN(page)) - n0, filed: (await filedN(page)) - f0 },
+        `${touch ? "by touch: a tap on the strip" : "by mouse: a click on the bare map"} leaves the drawer open on the run, its cards still loading, nothing staged or filed`)
+        .toEqual({ drawer: true, run: true, list: L.id, loading: true, staged: 0, filed: 0 })
+      hold.release()
+      await expect.poll(() => page.evaluate(() => (window as W).__neural._session?.review?.phase), { timeout: 20_000, message: "the cards land" }).toBe("due")
+      expect(await runOf(page, L.keys), "the run fills in place, in the same drawer").toMatchObject({ drawer: true, run: true, list: L.id, rows: true, answered: 0 })
+      await answerCard(page, j, touch)
+      expect(await runOf(page, L.keys), "its first answer counts").toMatchObject({ drawer: true, run: true, rows: true, answered: 1 })
+      if (touch) await hit(page, j, ".ng-explorer-close", "the drawer's ✕", true); else await page.keyboard.press("Escape")
+      await j.advance(500)
+      expect((await runOf(page, L.keys)).drawer, `${touch ? "the drawer's ✕" : "Esc"} still ends the run: the drawer shuts, as on dev`).toBe(false)
+      expect(errors, "no page error").toEqual([])
+    })
+  })
+}
 test.describe("a list run that has finished, and a deck over a run, by mouse, 1440x900", () => {
   test.use({ viewport: { width: 1440, height: 900 } })
-  test("a finished list run keeps nothing: beside its end card a click on the bare map closes the drawer (LAB ANSWER 9 a)", async ({ page }) => {
+  // RESTATED (LAB ANSWER 9 a's second round, 8 Dec 2026). It claimed "a finished list run keeps nothing: beside its end card a click
+  // on the bare map closes the drawer", true under the first cut's `asking`. The ruling's word is "exactly as a session deck does
+  // under M1", and a session's deck graded to its end keeps its drawer beside "Session complete" (the check's measure; pinned in the
+  // next test), so a list run keeps from the press that opens it to an exit (MEDAL-LAB's decision). The old claim, run as it stood
+  // on the new build: red (expected false, received true: the drawer stayed on the end card).
+  test("a finished list run keeps its drawer as a session's deck graded to its end does: beside its end card a click on the bare map leaves it; its ✕ ends it (LAB ANSWER 9 a)", async ({ page }) => {
+    const errors: string[] = []
+    page.on("pageerror", (e) => errors.push(e.message))
     const j = journey(page)
     await j.boot("/")
     await j.land("Mount Top")
@@ -613,10 +684,45 @@ test.describe("a list run that has finished, and a deck over a run, by mouse, 14
     expect(await runOf(page, L.keys), "while it asks, the run keeps its drawer: a click on the bare map leaves it").toMatchObject({ drawer: true, run: true, rows: true, answered: 0 })
     await answerCard(page, j, false)
     await expect(page.locator("[data-session-complete]"), "premise: the run finished, its end card shown").toBeVisible({ timeout: 10_000 })
+    const end = () => page.evaluate(() => {
+      const a = (window as W).__neural, e = document.querySelector("[data-session-complete]") as HTMLElement | null
+      return { drawer: !!a.deckShown, run: !!a._session && a._session === (window as W).__run, end: !!e?.offsetParent }
+    })
+    const n0 = await stagedN(page), f0 = await filedN(page)
     const p = await barePoint(page)
     expect(p, "premise: a point of bare map outside the drawer").not.toBeNull()
     await page.mouse.click(...p!); await j.advance(300)
-    expect(await page.evaluate(() => !!(window as W).__neural.deckShown), "a finished list run keeps nothing: beside its end card a click on the bare map closes the drawer").toBe(false)
+    expect({ ...(await end()), staged: (await stagedN(page)) - n0, filed: (await filedN(page)) - f0 },
+      "a finished list run keeps its drawer: beside its end card a click on the bare map leaves the drawer open on the end card, nothing staged or filed")
+      .toEqual({ drawer: true, run: true, end: true, staged: 0, filed: 0 })
+    await j.clickByMouse(".ng-explorer-close", "the drawer's ✕"); await j.advance(500)
+    expect((await end()).drawer, "the drawer's ✕ still ends the finished run: the drawer shuts").toBe(false)
+    await j.clickByMouse(".ng-logo", "the drawer icon"); await j.advance(300)
+    expect(await page.evaluate(() => ({ drawer: !!(window as W).__neural.deckShown, run: !!(window as W).__neural._session })), "...and the drawer opened again shows no run").toEqual({ drawer: true, run: false })
+    expect(errors, "no page error").toEqual([])
+  })
+  // M1'S OWN FACT THE RESTATEMENT ABOVE RESTS ON (the check's deckdone measure, 8 Dec 2026, pinned here): a unit's lesson deck, its
+  // session's, every card graded and "Session complete" on its end card, still keeps its drawer through a click on the bare map.
+  test("a session's deck graded to its end keeps its drawer beside its end card, as a finished list run does (M1, LAB ANSWER 9 a)", async ({ page }) => {
+    const j = journey(page)
+    await freeRoam(page, j)
+    await page.evaluate(() => (window as W).__neural.set("mcMode", "classic"))
+    await lessonDeck(page, j)
+    await page.evaluate(() => { (window as W).__neural.drillFootRef.current.dataset.studyFoot = "1" })
+    const done = page.locator("[data-session-complete]")
+    let graded = 0
+    for (; graded < 40 && !(await done.isVisible()); graded++) {
+      await expect(page.locator(".ng-drill [data-study-foot] [data-reveal]"), "premise: the next card asks").toBeVisible({ timeout: 20_000 })
+      await j.studyGrade(); await j.advance(400)
+    }
+    await expect(done, `premise: every card graded (${graded}), the session's end card shown`).toContainText("Session complete")
+    const d0 = await deckOf(page)
+    expect({ drawer: d0.drawer, session: d0.session, inSession: d0.inSession, keep: d0.keep }, "premise: the session's own deck, graded to its end, keeps")
+      .toEqual({ drawer: true, session: true, inSession: true, keep: true })
+    const bare = await barePoint(page)
+    expect(bare, "premise: a point of bare map outside the drawer").not.toBeNull()
+    await page.mouse.click(...bare!); await j.advance(300)
+    expect({ ...(await deckOf(page)), end: await done.isVisible() }, "a session's deck graded to its end: a click on the bare map leaves the drawer on its end card").toEqual({ ...d0, end: true })
   })
   test("the Mastered deck opened over a list run is a deck as any: a click on the bare map closes the drawer (LAB ANSWER 9 a)", async ({ page }) => {
     const j = journey(page)

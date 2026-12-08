@@ -712,7 +712,7 @@ the free width; game-control overlap paints beneath the pane. Phones retain the 
 retains its two columns. Closing restores the layout without resetting the card or reading position.
 
 **Pane law: the pane is manual-only.** Nothing in the roll loop opens or closes it; a click off it does (#25), a map
-press keeps the light (H1); on the bare map or in a live roll only that (U259, M2); not in Master the game, a checkpoint, a session's deck or a live list run (U258, M1, LAB ANSWER 9 a).
+press keeps the light (H1); on the bare map or in a live roll only that (U259, M2); not in Master the game, a checkpoint, a session's deck or a list run (U258, M1, LAB ANSWER 9 a).
 **Open = the game stops. Close = it resumes, only if the pane stopped it**: one latch (`_paneAutoPaused`) in `applyDeckVisibility`
 (entry points set `deckOpen`). A hand-paused roll stays paused.
 Closing Settings through its backdrop keeps the pause while the drawer is open, including during a catch.
