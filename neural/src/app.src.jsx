@@ -4269,8 +4269,13 @@ class Component extends DCLogic {
       // the whole of it: `_systemId`, `_conceptId`, `_listFocusId`, `_focusIdxSet`, the preview and the concept film, and the
       // drawer opened again is on what lit it. Every other close (the ✕, Esc, the toggle, a press OFF the map outside the
       // drawer: the reader's pair) clears as before. Pinned by e2e/journeys/map-press-keeps-lit.spec.ts.
+      // THE PREVIEW KEPT IS PAUSED (N3, PR #513's independent reader, Re-check 2): mounted in a shut drawer, a System's intro the
+      // player had unmuted played on with no control on screen. Opened again, the drawer shows it paused, its own control there
+      // to play it; one that comes ready after the close is paused on arrival (`_renderSystemMedia`). Every other close stops it
+      // whole (`clearFocus`). Pinned by map-press-keeps-lit.spec.ts (N3).
       const keepList = this.isMobile() && this._listFocusId && this.listIdxs(this._listFocusId).length ? this._listFocusId : null;
       if (!keepLit) this.clearFocus();
+      else this._systemMedia?.handle?.pause?.();
       if (keepList) { this._listFocusId = keepList; this.setFocusIdxSet(this.listIdxs(keepList), true); }
       this._learningViewsTracked = {};
       const fallback = this._tutEl
@@ -13920,7 +13925,7 @@ class Component extends DCLogic {
         // in that file: it is copied to the site as it is, so its bytes are not stripped like this bundle's.
         if (this._systemMedia !== media || !el.isConnected) return;
         media.handle = ngMountSystemPreview(target, preview, {
-          onReady: () => { fallback.hidden = true; },
+          onReady: () => { fallback.hidden = true; if (!this.deckShown) media.handle?.pause?.(); },   // ready in a drawer a map press shut (N3)
           onError: () => { target.hidden = true; fallback.hidden = false; if (this._systemMedia === media) this._systemPlayer = null; },
         });
         if (media.handle) {

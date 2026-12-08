@@ -240,3 +240,91 @@ test("a shared class's link: a press on a lit place beside its drawer stages the
   expect(await lit(page), "a shared class: and the map is still lit by it").toEqual({ ...before, drawer: false })
   expect(errors, "no page error").toEqual([])
 })
+
+/**
+ * N3 (PR #513's independent reader, Re-check 2): A SYSTEM'S PREVIEW DOES NOT PLAY ON IN THE SHUT DRAWER. H1's close (a press on the
+ * map, `setDeckOpen(false, 1)`) keeps what lit the map and, with it, the System's preview mounted (`applyDeckVisibility` skips
+ * `clearFocus`, whose `_stopSystemPreview` the drawer's own close runs), so a preview the player had unmuted played on with no
+ * control on screen while the new roll staged. The keep close now PAUSES it and keeps it mounted (H1's "the preview kept"
+ * stands): opened again, the drawer shows it where it was, paused; the drawer's own close (its ✕) still stops it whole. A preview
+ * whose player comes ready after such a close is paused as it arrives.
+ * The harness serves no provider (every request off the site is answered by it, never fetched), so the player here is a fixture
+ * of the provider's own API (Bunny's player.js, this System's provider, as systems-surface.spec.ts serves it), the calls the
+ * System's preview receives logged ("play" for the autoplay its embed asks for, at ready); the iframe's page is a stub. The app
+ * reaches it only through the preview's handle (system-preview.src.js: `destroy`, and now `pause`).
+ * THE CLAIMS, at 1440x900 by mouse, on the System's guide: (1) its preview playing, a press on a lit place beside the drawer stages
+ * there and closes the drawer (H1), the preview still mounted, and the player is told to pause and nothing else; nothing plays it
+ * while the drawer is shut; the drawer opened again shows the same preview, still paused; its ✕ then stops it. (2) The player's
+ * script held until the same press has shut the drawer, then let through: it comes ready, its autoplay starts, and it is paused
+ * at once. RED WITHOUT EACH HALF (8 Dec 2026, each built alone and run after a green control, the served neural.js the mutant's
+ * by sha256, the build back byte-identical after): MN3, the keep close's pause removed → red at (1) "the shut drawer's preview
+ * is told to pause, and nothing else" (["play"] alone), (2) green; MN3b, the ready's pause removed → red at (2) "it comes ready,
+ * its autoplay starts, and it is paused at once" (["play"] alone for 5 s), (1) green.
+ */
+async function fakePlayer(page: Page, gate: Promise<void> | null = null) {
+  await page.route(/https:\/\/(iframe\.mediadelivery\.net|player\.mediadelivery\.net)\/embed\//, (r) =>
+    r.fulfill({ contentType: "text/html", body: "<p>Synthetic official player fixture.</p>" }))
+  await page.route("https://assets.mediadelivery.net/playerjs/player-0.1.0.min.js", async (r) => {
+    if (gate) await gate
+    await r.fulfill({ contentType: "application/javascript", body: `
+      window.__playerCalls = window.__playerCalls || [];
+      window.playerjs = { Player: class {
+        constructor(frame) { this.callbacks = {}; this.mine = !!(frame && frame.closest && frame.closest("[data-system-media]")); }
+        log(c) { if (this.mine) window.__playerCalls.push(c); }
+        on(name, callback) { this.callbacks[name] = callback; if (name === "ready") Promise.resolve().then(() => { if (this.callbacks[name] === callback) { this.log("play"); callback(); } }); }
+        off(name) { delete this.callbacks[name]; }
+        pause() { this.log("pause"); }
+        play() { this.log("play"); }
+      } };` })
+  })
+}
+const calls = (page: Page) => page.evaluate(() => [...((window as W).__playerCalls || [])] as string[])
+async function systemGuide(page: Page, j: ReturnType<typeof journey>, gate: Promise<void> | null = null) {
+  await j.boot("/" + SYSTEM, { beforeNavigate: () => fakePlayer(page, gate) })
+  await expect.poll(() => page.evaluate(() => (window as W).__neural._systemId), { timeout: 20_000, message: "premise: the System's page opened its System" }).toBe(SYSTEM)
+  await studyTools(page, j)
+  await expect(page.locator(`[data-system-detail="${SYSTEM}"]`), "premise: the drawer shows the System's guide").toBeVisible()
+  await expect.poll(() => page.evaluate(() => { const a = (window as W).__neural; (window as W).__keptPreview = a._systemMedia ? a._systemMedia.el : null; return !!a._systemMedia?.handle }),
+    { timeout: 20_000, message: "premise: the guide's preview is mounted" }).toBe(true)
+  await j.advance(2500)   // the lit set's camera flight (`frameNodes`)
+}
+test("a System's preview pauses in the drawer a press on the map shut, stays mounted, and is there paused when it opens again (N3)", async ({ page }) => {
+  const errors: string[] = []
+  page.on("pageerror", (e) => errors.push(e.message))
+  const j = journey(page)
+  await systemGuide(page, j)
+  await expect.poll(() => calls(page), { message: "premise: the preview plays (its player ready, the embed's autoplay)" }).toEqual(["play"])
+  const before = await lit(page), n0 = await staged(page)
+  const one = await pressLit(page, j, [], "a System, its preview playing")
+  const after1 = await at(page)
+  expect({ staged: (await staged(page)) - n0, there: [one.idx, one.pi].includes(after1.focus) && after1.staged }, "premise: the press stages the roll there (H1)").toEqual({ staged: 1, there: true })
+  expect(await lit(page), "the drawer closes, and the System, its light and its preview (the same element, mounted) stay (H1)").toEqual({ ...before, drawer: false })
+  expect(await calls(page), "the shut drawer's preview is told to pause, and nothing else").toEqual(["play", "pause"])
+  await j.advance(3000)
+  expect(await calls(page), "nothing plays it while the drawer is shut").toEqual(["play", "pause"])
+  await j.clickByMouse(".ng-logo", "the drawer icon")
+  await expect(page.locator(`[data-system-detail="${SYSTEM}"]`), "the drawer opened again is on the System's guide").toBeVisible()
+  expect(await page.evaluate(() => { const a = (window as W).__neural, el = a._systemMedia?.el as HTMLElement | undefined; return { same: !!el && el === (window as W).__keptPreview && el.isConnected, shown: !!el && el.getBoundingClientRect().height > 0 } }),
+    "the same preview, shown").toEqual({ same: true, shown: true })
+  expect(await calls(page), "and still paused: opening the drawer plays nothing").toEqual(["play", "pause"])
+  await j.clickByMouse(".ng-explorer-close", "the drawer's ✕"); await j.advance(300)
+  expect(await page.evaluate(() => ({ media: (window as W).__neural._systemMedia, mounted: !!(window as W).__keptPreview?.isConnected })), "the drawer's ✕ still stops the preview whole, as before").toEqual({ media: null, mounted: false })
+  expect(errors, "no page error").toEqual([])
+})
+test("a System's preview whose player comes ready after a press on the map shut its drawer is paused as it arrives (N3)", async ({ page }) => {
+  const errors: string[] = []
+  page.on("pageerror", (e) => errors.push(e.message))
+  let release!: () => void
+  const gate = new Promise<void>((done) => { release = done })
+  const j = journey(page)
+  await systemGuide(page, j, gate)
+  expect(await calls(page), "premise: the player's script is held: nothing ready, nothing played").toEqual([])
+  const before = await lit(page)
+  await pressLit(page, j, [], "a System, its player not yet ready")
+  expect(await lit(page), "premise: the drawer closed, the preview kept (H1)").toEqual({ ...before, drawer: false })
+  release()
+  await expect.poll(() => calls(page), { message: "it comes ready, its autoplay starts, and it is paused at once" }).toEqual(["play", "pause"])
+  await j.advance(3000)
+  expect(await calls(page), "and stays paused while the drawer is shut").toEqual(["play", "pause"])
+  expect(errors, "no page error").toEqual([])
+})
