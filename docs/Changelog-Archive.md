@@ -25446,3 +25446,30 @@ before this round, and fixed or recorded); what they found closes each finding's
   killed (map W / 1.3: 1108 px; R9x 830). Sweep from the root (87 files; 2 new, reading `_studyOpen`): 1,220 passed, 0 red, 9
   skipped; map-sleeps 13 waits for its band at 520 (red 5 of 25 before), 22 of 22 alone. Eager 395,696, deferred 575,661,
   first hand 448,076 / core 415,006 B; units 2,202; ci:validate 27 of 29.
+- **The sync with dev v1.393.0 and Re-check 2's three lows (v1.395.0, 8 Dec 2026).** Merged dev 6644f4317 (PR #519, MORE2: a
+  technique's Related principles land when the concepts index does); five files by hand, each hunk in the merge's message
+  (package.json, the lockfile, budget_site.json and build_fingerprint.json dev's, the fingerprint re-seeded last; this archive
+  both entries whole, dev's first), six auto-merged; renumbered 1.390.0 to 1.395.0 (33 lines in 17 files; "renumbered 1.385.0,
+  then 1.390.0" kept as history). D-316 (LAB ANSWER 10 a): merged, the archive stood 470 over this PR's 2,363,038, so its cap
+  rose +50,000 to 2,413,038 in its own commit, by hand, its reason in budget_docs.json's note; Neural.md 74,018 after the merge,
+  this branch's own line trimmed (74,015 of 74,017). THE LATE SECTION: no fix needed; reader-index-band's new test holds the
+  concepts index until the band and its held line are set, then: the row right after Essential principles, the band 12px under
+  its search and 12px over its foot, 34px rows each answering its own words, the fade ("b") written by the layout the section
+  brought (the index not scrolled), the held line moved under 1px; red under MLATE (`indexFade` out of `layoutNow`'s band) and
+  MHELD (no held-line scroll). map-sleeps claim 14: the late landing, then the map asleep again and the slept map the map; no
+  mutant of its own (its writers are 13's). N1: the reader's pair asks `_practiceInDrawer` where an app from before the deploy
+  has no `_keepDrawer` (MN1 red: the drawer shown, "a._keepDrawer is not a function"). N2: `_onChoiceFonts` clears
+  `_labelWCache` (a real face landed under Space Grotesk's name; MN2 red: 378 names on the fallback's verdict). N3: a preview
+  kept by H1's close is paused (`pause()` on the handle), and one that comes ready in the shut drawer is paused as it arrives
+  (MN3, MN3b: each half red alone). 9 a's two cases in practice-map-press: a received class's run ("Drill these" on `/l/<code>`)
+  keeps its drawer by mouse (bare map, a place, beside) and by touch (the strip; "Class ▸" opens it on a phone); a played roll
+  under a keeping drawer: the first press closes the page and files the roll once, nothing staged, the same session, the second
+  nothing more, the four drawers alike (dev staged at a place and ended the run, probed). MA (the list-run term out) red at 8 of
+  12. content-capstone's foot: C1 red at 4b only (16 green). CI run 48113124005 on 5f6f80373: green, no reds. The sweep on
+  9143a1d2d (port 8491; every journey but map-sleeps in five chunks at `--workers=2`, map-sleeps alone at 1, the generated
+  suite): 2,495 passed, 1 red, 13 skipped; the red bundle-version:68 DEV RED (the local site's stamp, 1.383.0; green 2 of 2 with
+  it corrected, the file restored by sha256). map-sleeps 23 of 23, claim 1 green 3 of 3 (red 3 of 3 on dev 6644f4317 here: a
+  frame at rest, woken by boot and dom).
+  Figures (dev 6644f4317 in brackets): eager 395,776 B gzip (395,456), deferred 583,099 B raw (580,963; its ceiling set to it),
+  first hand 448,163 B, core 415,093 B (447,794, 414,724). Units 2,202 of 2,202 (the late comments quoted two of the reader's
+  mangled names: 1 red, unquoted); `npm run ci:validate -- --keep-going` 27 of 29 (the actionlint pair: no binary here).
