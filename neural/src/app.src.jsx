@@ -24780,7 +24780,10 @@ class Component extends DCLogic {
     //       before the pick: the graph's centre at the pose's own width), so the opening's zoom held still for 1.3 s and then
     //       cut 1.9x in one frame. So the step the camera itself takes this frame counts as well as the distance still to go:
     //       no target that travels with the camera reads as arrived (a pose frame standing still arrives for that one frame,
-    //       and the next step it takes is motion again).
+    //       and the next step it takes is motion again). The same term ends a FLIGHT as dev does: the flight's last frame
+    //       lands exactly on its goal still stepping 0.33 px, and was read as arrived, stopping dead; it now hands that speed
+    //       to the tracking spring, ~1.2 px past and back over ~1.2 s, at most about a twentieth of a pixel a frame on its
+    //       way back. That costs 44 to 67 frames after a flight's last visible move (map-sleeps.spec.ts, header 5).
     //   H1  the hold RETURNED before the display write, and the pane's inset reaches the screen only there (`TV` is pane-free,
     //       so it never moves while `uiShift` eases): at rest, the drawer opened and the map did not slide, then jumped 180 px
     //       at the next retarget. The hold keeps the place it arrived at (base and lift) and still SHOWS it at this frame's
@@ -24902,9 +24905,9 @@ class Component extends DCLogic {
     };
     // a CSS transition or animation moves a card's box, which the names and the camera read: awake while it runs (its end wakes
     // too). 0.6 s, though an animation can be longer (the reader of PR #518: ngRise and ngRiseFade 1.3 s, ngComboPop 1.15 s,
-    // ngPop 1.1 s), so a name can sit on a still-rising pop for up to 0.7 s, until its end wakes the map. Tried at 1.4 s for
-    // animations and taken back: the window keeps the WHOLE map drawing, and it added ~50 frames after a camera flight
-    // (map-sleeps.spec.ts's camera journey measured 59 and 56 frames after the last visible move, against its 40).
+    // ngPop 1.1 s), so a name can sit on a still-rising pop for up to 0.7 s, until its end wakes the map. Kept at 0.6 s: the
+    // window keeps the WHOLE map drawing, so 1.4 s would draw ~48 more frames (0.8 s at 60 a second) after every transition
+    // or animation that starts, the hover's and the cards' included, to spare a name a moment over a rising pop.
     const wake = () => this.requestFrame("input"), css = (e) => { if (/run|start/.test(e.type)) this._cssT = this.now + 0.6; this.requestFrame("css"); };
     // (no touch events: a touch fires the pointer events too, and a pan the browser takes over ends in pointercancel, then scroll.
     // `pointerout`: a pointer leaving the window moves nothing else, and the hover look's leave wait starts there:

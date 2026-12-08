@@ -52,9 +52,13 @@ import { expect, test, type Page } from "@playwright/test"
  *     M11's gate: in a real move the cards' transitions, the flares and the camera's follow cover most of the flight, and
  *     it caught M11 in 2 mutant runs of 5 (the rest flew covered, or froze and were revived by the next wake).
  *  4. A LIT NODE FADES OVER ITS 3.2 S, AWAKE THROUGH IT.   M12 no `_live("flare")`: red at "awake while the light fades"
- *  5. THE CAMERA ARRIVES: after its last visible move (0.05 px) the map sleeps within 40 frames, and the slept frame is the
- *     map; the springs alone approach for ever (~6 s here, ~25 s on a phone at a quarter speed).
+ *  5. THE CAMERA ARRIVES: after its last visible move (0.05 px) the map sleeps within 90 frames, and the slept frame is the
+ *     map; the springs alone approach for ever (~6 s here, ~25 s on a phone at a quarter speed). Measured 44 to 67 frames:
+ *     the flight hands its last step's speed to the tracking spring, which carries the camera ~1.2 px past the target and
+ *     back over ~1.2 s, as dev does (the arrival counts the camera's own step, H2, so it no longer stops dead the frame a
+ *     flight ends at 0.33 px a frame), and the return crosses 0.05 px a frame or stays just under it.
  *       M16  NG_CAM_REST_PX = 0                     red at the boot's wait for sleep (the boot's own flight never arrives)
+ *       M16b NG_CAM_REST_PX = 1e-6                  TO_MEASURE_M16B
  *  6. THE OPENING'S ZOOM IS FLOWN on every frame of it, sampled from the first frame drawn (H2: a directed pose hands a target
  *     equal to itself, so "at its target" read as arrived from frame 2, held 1.3 s, then cut 1.9x).
  *       R2   the arrival measure without the camera's own step          TO_MEASURE_R2
@@ -273,13 +277,17 @@ test.describe("the map sleeps when it is still (SLEEP1)", () => {
   test("camera: a flight started outside any frame runs to its end, and its last fraction of a pixel keeps no frame going", async ({ page }) => {
     await boot(page)
     // every frame's camera move, in screen px, read from what the frame left (`cam`), not from the springs
+    // ...and whether the camera itself said it moves on that frame, and what moved first (`_fr.why`): the frames after its last
+    // visible move are the camera's own only where it says so
     await page.evaluate(() => {
-      const a = (window as any).__neural, ff = a._frameFn; let p: number[] | null = null
-      a.__camMoves = []
+      const a = (window as any).__neural, ff = a._frameFn, live = a._live; let p: number[] | null = null, cam = false
+      a.__camMoves = []; a.__camLive = []; a.__why = []
+      a._live = function (why: string) { if (why === "camera") cam = true; return live.call(this, why) }
       a._frameFn = (ms: number) => {
+        cam = false
         ff(ms)
         const c = [a.cam.cx, a.cam.cy, a.cam.vw]
-        if (p) a.__camMoves.push((Math.abs(c[0] - p[0]) + Math.abs(c[1] - p[1])) * a.W / c[2] + Math.abs(Math.log(c[2] / p[2])) * a.W)
+        if (p) { a.__camMoves.push((Math.abs(c[0] - p[0]) + Math.abs(c[1] - p[1])) * a.W / c[2] + Math.abs(Math.log(c[2] / p[2])) * a.W); a.__camLive.push(cam); a.__why.push(a._fr.why) }
         p = c
       }
     })
@@ -289,12 +297,20 @@ test.describe("the map sleeps when it is still (SLEEP1)", () => {
     }))
     await asleep(page, 20_000)
     const moves: number[] = await page.evaluate(() => (window as any).__neural.__camMoves)
+    const camLive: boolean[] = await page.evaluate(() => (window as any).__neural.__camLive)
+    const whys: (string | null)[] = await page.evaluate(() => (window as any).__neural.__why)
     expect(moves.reduce((s, m) => s + m, 0), "premise: the camera flew").toBeGreaterThan(50)
-    // the last frame that moved the camera by a twentieth of a pixel or more: after it, the map sleeps within a few frames
-    // (the springs reach NG_CAM_REST_PX, then NG_SLEEP_CALM calm frames), where an exact spring left alone runs for hundreds
+    // the last frame that moved the camera by a twentieth of a pixel or more: after it, the map sleeps within 1.5 s (the
+    // springs reach NG_CAM_REST_PX, then NG_SLEEP_CALM calm frames), where an exact spring left alone runs for hundreds. The
+    // bound is the law's, not a margin on one run: from a return at 0.05 px a frame (~0.6 px still to go, the spring's tail
+    // shrinking ~8% a frame) to 0.02 px is ~45 frames, and ~65 when the last such frame is the overshoot's way out (header, 5)
     let last = -1
     moves.forEach((m, i) => { if (m >= 0.05) last = i })
-    expect(moves.length - 1 - last, `frames drawn after the camera's last visible move (moves: ${moves.slice(last, last + 6).map((m) => m.toFixed(4)).join(" ")} ...)`).toBeLessThan(40)
+    const after = whys.slice(last + 1), tally: Record<string, number> = {}
+    after.forEach((w) => { tally[w || "(calm)"] = (tally[w || "(calm)"] || 0) + 1 })
+    const own = camLive.slice(last + 1).filter(Boolean).length
+    const seen = `moves: ${moves.slice(last, last + 6).map((m) => m.toFixed(4)).join(" ")} ... ${moves.slice(-4).map((m) => m.toFixed(4)).join(" ")}; after it, what moved first: ${JSON.stringify(tally)}; the camera said it moves on ${own}`
+    expect(moves.length - 1 - last, `frames drawn after the camera's last visible move (${seen})`).toBeLessThan(90)
     await fixedPoint(page)
   })
 
@@ -405,7 +421,10 @@ test.describe("the map sleeps when it is still (SLEEP1)", () => {
     expect(o.left, "premise: it takes room on the left (desktop)").toBeGreaterThan(200)
     // the slide is the pane's inset, half its width; nothing else moves the camera here (the game pauses, the pane law)
     expect(Math.abs(o.last - o.first - o.left / 2), `the map slid by half the drawer (${JSON.stringify(o)})`).toBeLessThan(3)
-    expect(o.jump, `no frame of the slide jumps (${JSON.stringify(o)})`).toBeLessThan(20)
+    // NO FRAME JUMPS: the ease (`updateUiShift`, 0.4 s) moves the map by at most 180 * (1 - e^(-0.05 / 0.4)) = 21.2 px in one
+    // frame, at `_tick`'s longest step (dt clamped at 0.05 s: a slow headless frame reaches it, measured 21.15 px); the
+    // fault this pins moved it 0 px through the ease, then the whole 180 at once
+    expect(o.jump, `no frame of the slide jumps (${JSON.stringify(o)})`).toBeLessThan(45)
     await fixedPoint(page)
     await record()
     await page.keyboard.press("Escape")
@@ -413,7 +432,7 @@ test.describe("the map sleeps when it is still (SLEEP1)", () => {
     const c = await read()
     expect(c.shown, "premise: the drawer is shut").toBe(false)
     expect(Math.abs(c.first - c.last - o.left / 2), `the map slid back (${JSON.stringify(c)})`).toBeLessThan(3)
-    expect(c.jump, `no frame of the slide back jumps (${JSON.stringify(c)})`).toBeLessThan(20)
+    expect(c.jump, `no frame of the slide back jumps (${JSON.stringify(c)})`).toBeLessThan(45)
     await fixedPoint(page)
   })
 
@@ -455,7 +474,10 @@ test.describe("the map sleeps when it is still (SLEEP1)", () => {
       if (looked) break
     }
     expect(looked, "premise: a resting mouse brought up the look").toBe(true)
-    await asleep(page, 5_000)
+    // ...and the map asleep with NO deadline pending (`_dueT`, the earliest `_due` the last frame asked for): the look's own
+    // camera lease, the hover label's half second and `userActiveNow`'s 4 s each wake the map when they end, and any of them
+    // would end the look too (measured: without the `pointerout` waker the look still ended, on one of those)
+    await page.waitForFunction(() => { const a = (window as any).__neural; return a._zz != null && a._dueT === Infinity }, null, { timeout: 20_000 })
     // the pointer leaves the window (no element under it): the event a browser sends, on the map's canvas
     await page.evaluate(() => (window as any).__neural.canvas.dispatchEvent(new PointerEvent("pointerout", { bubbles: true, relatedTarget: null })))
     await expect.poll(() => page.evaluate(() => (window as any).__neural._shown?.by ?? null), { message: "the look ended, on the map's own deadline", timeout: 3_000 }).not.toBe(2)
