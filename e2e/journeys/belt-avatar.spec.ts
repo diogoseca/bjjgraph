@@ -257,12 +257,15 @@ const foot = (page: Page) => page.evaluate(() => {
  * Q5 A (the owner, 8 Dec 2026): "on a short phone, while a card is open, the foot shows only the goal slab (its press still folds
  * the card) and the you row hides; it returns when the card folds. Pinned at 390x631 by a journey." A short phone is one under
  * 700 px tall (APTS-R4: the real p10 is 631), at a phone's width (640 px or less, `isMobile`); the card is Master the game's, in
- * the drawer (`data-practice-page`, the slab's `data-practicing`). FOLDED HERE BY THE DRAWER'S BACK ("‹ Master the game",
- * `drawerHome`): the slab's own press folding the card is the practice branch's (its capture press on `[data-goal-slab]`); on
- * this branch the slab's press is Master the game's door (`_goalPress`), so int-uxlab pins the slab's fold.
+ * the drawer (`data-practice-page`; the page wears `data-master-card` while a card is open, PUX1). FOLDED HERE BY ≡ (back to
+ * Master the game's list, `[data-master-list]`): the card folds and the page stays, so the you row is back on it; then the
+ * drawer's back leaves the page. The slab's own press folding the card is the practice branch's (its capture press on
+ * `[data-goal-slab]`); on this branch the slab's press is Master the game's door (`_goalPress`), so int-uxlab pins that fold.
+ * The first cut keyed the rule on the slab's `data-practicing` (the whole page): it folded by the drawer's back only, and on
+ * the list behind ≡, no card open, the you row stayed hidden (RED here at "the you row is back once the card folds").
  * Red-proof (v1.392.0, recorded in the archive entry): the build before the rule, RED at "the you row hides while the card is
  * open"; Q5-M1 the short line at 600 px (helmet.html, `max-height:699px` → `600px`) → RED at "the you row hides while the card is
- * open"; Q5-M2 the rule's `[data-practicing]` dropped → RED at "the drawer's list: both tiers" (it hides only while a card is up).
+ * open"; Q5-M2 the rule's `:has([data-master-card])` dropped (the whole page) → RED at "the you row is back once the card folds".
  */
 test.describe("a short phone while a card is open: the foot is the goal slab alone (Q5 a)", () => {
   test.use({ hasTouch: true })
@@ -278,7 +281,8 @@ test.describe("a short phone while a card is open: the foot is the goal slab alo
     await tap(page, '[data-goal-slab] [data-b="due"]', "the goal slab")
     await expect(page.locator("[data-practice-page]"), "the slab opens Master the game").toHaveCount(1)
     await j.startMaster(true)
-    await expect(page.locator("[data-goal-slab]"), "premise: the slab knows a card is open").toHaveAttribute("data-practicing", "")
+    await expect(page.locator("[data-goal-slab]"), "premise: the slab knows Master the game is open").toHaveAttribute("data-practicing", "")
+    await expect(page.locator("[data-practice-page] [data-master-card]"), "premise: a card is open (PUX1)").toHaveCount(1)
     if (v.short) {
       await expect(page.locator("[data-you-row]"), "the you row hides while the card is open").toBeHidden()
       expect(await foot(page), "the foot is the slab alone, on screen, its last row").toEqual({ slab: true, you: false, slabOnScreen: true, slabLast: 12 })
@@ -286,11 +290,16 @@ test.describe("a short phone while a card is open: the foot is the goal slab alo
       await expect(page.locator("[data-you-row]"), "not short: the you row stays").toBeVisible()
       expect(await foot(page), "both tiers").toMatchObject({ slab: true, you: true })
     }
-    // THE CARD FOLDS (the drawer's back, `drawerHome`): the you row is back
-    await tap(page, ".ng-drawer-brand", "the drawer's back")
-    await expect(page.locator("[data-practice-page]"), "the card folded").toHaveCount(0)
-    await expect(page.locator("[data-goal-slab]")).not.toHaveAttribute("data-practicing", "")
+    // THE CARD FOLDS (≡, back to Master the game's list): the page stays, no card is open, the you row is back
+    await tap(page, "[data-master-list]", "≡ (back to the list)")
+    await expect(page.locator("[data-practice-page] [data-master-card]"), "the card folded").toHaveCount(0)
+    await expect(page.locator("[data-practice-page]"), "premise: still on Master the game's page").toHaveCount(1)
     await expect(page.locator("[data-you-row]"), "the you row is back once the card folds").toBeVisible()
+    expect(await foot(page), "both tiers").toMatchObject({ slab: true, you: true })
+    // and out of Master the game (the drawer's back, `drawerHome`): both tiers still
+    await tap(page, ".ng-drawer-brand", "the drawer's back")
+    await expect(page.locator("[data-practice-page]"), "the page left").toHaveCount(0)
+    await expect(page.locator("[data-goal-slab]")).not.toHaveAttribute("data-practicing", "")
     expect(await foot(page), "both tiers").toMatchObject({ slab: true, you: true })
   })
 })

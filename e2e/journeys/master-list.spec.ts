@@ -711,11 +711,15 @@ for (const touch of [true, false]) {
       // belt row; the badge's avatar holds the number it wears (`data-belt-number`, before: `[data-explore-stats] [data-belt-number]`)
       // (until v1.392.0 "the drawer's own row is not on screen"; the foot now stays in practice, #44, and its avatar wears the
       // same reading, so it holds the number after the answer as the page's line does)
-      await expect.poll(async () => { const r = await rows(); return r.drawer ? [r.drawer.on, r.drawer.n] : null }, { timeout: 15_000, message: "the badge's avatar, on screen in practice, holds the number after the answer" }).toEqual([true, after.now])
+      // v1.392.0 (the owner's Q5 a, 8 Dec): on a short phone (390x631) the you row, the badge's avatar with it, hides while a
+      // card is open and is back when it folds; until then "on screen in practice" at both sizes ([true, n]: RED at 390x631)
+      const short = await page.evaluate(() => innerWidth <= 640 && innerHeight < 700)
+      await expect.poll(async () => { const r = await rows(); return r.drawer ? [r.drawer.on, r.drawer.n] : null }, { timeout: 15_000, message: `the badge's avatar, ${short ? "hidden on a short phone while the card is open (Q5 a)" : "on screen in practice"}, holds the number after the answer` }).toEqual([!short, after.now])
       await expect.poll(async () => { const r = await rows(); return [r.master!.on, r.master!.n] }, { timeout: 15_000, message: "with a place open the belt line is on screen and prints the number after the answer" }).toEqual([true, after.now])
       // back to the list: the row on screen reads the number as it is now
       await press(page, "[data-master-list]", "back to the list", touch, false)
       await expect.poll(async () => { const r = await rows(); return [r.master!.on, r.master!.n] }, { timeout: 15_000, message: "the list's own row prints the number as it is now, not as it was when the page opened" }).toEqual([true, after.now])
+      await expect.poll(async () => { const r = await rows(); return r.drawer ? [r.drawer.on, r.drawer.n] : null }, { timeout: 15_000, message: "the card folded: the badge's avatar on screen, holding it" }).toEqual([true, after.now])
       // and the drawer's own row, when the drawer's list is back
       await press(page, "[data-drawer-back], .ng-drawer-back, [aria-label=\"Back to the sidebar\"]", "‹ Master the game (Back)", touch, false)
       await expect.poll(async () => { const r = await rows(); return r.drawer ? [r.drawer.on, r.drawer.n] : null }, { timeout: 15_000, message: "the badge's avatar holds it too" }).toEqual([true, after.now])
