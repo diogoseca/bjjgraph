@@ -105,11 +105,11 @@ Reference pages keep their Videos tile and player.
 One close icon (D-338): the card's and hand's ghost ✕, on every section's corner. **U131 b2:** a closed part leaves
 only its message, 5 s (bold name, Settings link, Undo; press rule in `reader.src.js`); Settings → Articles
 (`readerSection.*`, per key) or its Contents row restores it; a one-landing tap keeps its label. Contents floats left, hidden at height ≤500px or under 1,350px free
-width (U97 b); rows navigate, dim what is closed; heading: name, seat, origin under (#92); 12px below search,
-34px rows (44px to press, U260), edge fades (#88); the Moves tray ends short of it. Arrival centres the node above sections; scrolled prose covers it.
+width (U97 b); rows navigate, dim closed parts; heading name, seat, origin (#92); 12px below search,
+34px rows, each its own box (U260), edge fades (#88); the Moves tray ends short of it. Arrival centres the node above sections; scrolled prose covers it.
 
 No control turns the article, Map or Feedback off (U114 a: `readerBook`, `landMap`, `landFeedback`
-unread). Legend: bottom right, 3 s a visit (#35); key: the map alone (`_mapAlone`). `landFilm/Card/Hand` store
+unread). Legend bottom right (#35): key 3 s a visit, map alone (`_mapAlone`); bar stays (M3). `landFilm/Card/Hand` store
 normal visibility; the film follows `readerSection.videos`.
 Hidden questions are not built; hidden hands stay dealt and untimed. Card and hand publish once
 the landing's article renders (≤800ms, D-351); late Videos or film never move them. The hand starts its Win
@@ -722,7 +722,7 @@ Every pauser owns its own latch — `_paneAutoPaused`, `_replayAutoPaused` — s
 still-open pane or replay. Reading holds play until a move or landing-card answer.
 
 On a phone the pane is an 88vw drawer and **is** the screen; closing it shows the graph, keeps a list lit
-and in a replay gives the film the clock. Focus name: 22.5px if it fits, else 18 (U261).
+and in a replay gives the film the clock. Focus name 22.5px if it fits, else 18 (U261).
 
 **A left swipe closes the drawer** (v1.242.0). The tab pager (v1.147.0, v1.151.1) went with the
 tabs; a horizontal-dominant touch drag toward the left edge closes the drawer instead, a vertical drag

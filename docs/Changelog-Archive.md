@@ -24609,7 +24609,8 @@ that corner (the seam the bottom-left play controls join, calling `_reader.layou
 foot is the reader's bottom reserve). `layoutNow` stays the one writer of its inline geometry (the lab's patch re-wrote it every
 600ms from outside). Rows are 34px apart (v1.228.0's 44px minimum before; the lab's #88 took them to 28px and its #91 to 34px),
 the whole pitch the row's link (no overlap; 24px is the pane's control figure, so no 44px negative-margin area was added; U260 a
-below gave each a 44px press zone), 8px under the heading. No scrollbar (`scrollbar-width:none` and the webkit
+below asked each a 44px press zone, which zones that do not overlap cannot have at a 34px pitch: since PR #513's M4 each row answers
+its own box and the ends 5px past the list), 8px under the heading. No scrollbar (`scrollbar-width:none` and the webkit
 pseudo); a mask fades an edge only while there is more to scroll that way (`data-toc-fade` t, b, tb, or none, set on the index's
 scroll and after every layout).
 
@@ -24625,7 +24626,7 @@ above scrolls, deltaY still glides it (v1.123.0). `_trayGlideBy` stays the one w
 always lands inside the reader, so option-overflow.spec.ts and choice-row-ends.spec.ts now reach the far end with an across wheel.
 
 **The current place's label (#87; `draw`: `richLabel`, the pair group, `drawTravel`'s rest lines; `_labelWidthPx`).** The wide name
-step is 30px (24 x1.25, `NG_NAME_K`); the narrow one stays 18px, the measured bound at 320px (tests/neural_type_scale.test.mjs,
+step is 30px (24 x1.25, `NG_NAME_PX`); the narrow one stays 18px, the measured bound at 320px (tests/neural_type_scale.test.mjs,
 dual-pair.spec.ts: the lab's 22.5px is past it; U261 a below: 22.5px where the name fits). The single label keeps its role where it was and drops a grown name's baseline by
 0.72 of the growth (its ascent), as the patch says; the pair group already clears its role by `nameClr`, which scales with the
 name. The focus's role line is 800 at x1.3 (14.3px single, 15.6px pair) with 0.6px letter-spacing, and every width that lays it
@@ -24640,6 +24641,8 @@ fades over 0.6 s, and is then `visibility:hidden` for the rest of the visit (`_l
 animation; since v1.370.0 its first frame's time, `_legendAt`). Inside its 3 s the key keeps v1.254.0's rule (the map alone) and the bar WINBAR1's (away under the grid, now read
 against the grid's two edges, since the bar stands on the right; the lane for the share cue's reserve is unchanged). It also gives
 way to the share cue in that corner. The v1.254.0 step-aside for the index went with the bar's place in the index's column.
+(PR #513's M3, below, narrowed this: only the KEY goes after its 3 s; the win bar stays for the roll under WINBAR1's rules, and the
+legend stands left of a share cue in its corner instead of giving way to it.)
 
 **The drawer (#25; reverses the pane law's "on desktop a graph click NEVER closes the pane").** While the drawer shows, a primary
 press that goes down outside it and lifts within 6px of where it went down closes it as its ✕ does; a drag (a pan) never does, and
@@ -24662,7 +24665,7 @@ not a setting) is dropped at its next write.
 a fixture control carrying `data-map-foot`, the last row's press),
 reader-wheel.spec.ts (vertical wheel scrolls the reader and leaves the row; across wheel glides it and leaves the reader).
 Rewritten to the new contracts: legend-search.spec.ts (legend: place, alignment, 3 s, gone for the visit on the map alone and after
-a resize; the key's rule inside the 3 s; the film's seat row keeps the figure), pane-law.spec.ts (a real-mouse click on the map
+a resize; the key's rule inside the 3 s; the film's seat row keeps the figure; since PR #513's M3 the 3 s are the key's alone), pane-law.spec.ts (a real-mouse click on the map
 closes the drawer and the page; a drag, the drawer, the article and the account menu do not), save-lines.spec.ts (the ✕ test; no
 line over the badge on a later day), article-sections.spec.ts (the heading's text, faces and subtitle line; the drawn role rows),
 winbar-fold.spec.ts, free-roam-article.spec.ts, sidebar.spec.ts, option-overflow.spec.ts, choice-row-ends.spec.ts. A premise
@@ -24719,9 +24722,12 @@ origin/dev v1.363.0 (a merge, no rebase); renumbered from v1.358.0, whose number
   on the bare map closes the drawer and does nothing else; a second closes the page (BGCLOSE). With the drawer shut the first
   click closes the page, as on dev. The close is the router's (`attachInput`'s `end`); the first round's document pair no longer
   sees a press on the map (the canvas).
-- **U260 a (rows that look 34px apart, 44px to press).** Each index link's hit area runs 5px past its box above and below (a
-  `::before`), so neighbours share 10px at their seam, where the lower row, painted later, takes the press; the first and last
-  rows answer 5px past the list's ends (the index's 5px foot keeps the last one inside it, so no overflow and no fade).
+- **U260 a (rows that look 34px apart; the press zones).** This round's cut gave each index link a hit area 5px past its box
+  above and below (a `::before`), so neighbours shared 10px at their seam, where the lower row, painted later, took the press. That
+  is 44px for a row ALONE only: with its neighbours live each middle row answered 34px shifted 5px up, and a press from 4px under
+  its words opened the row below (PR #513's M4, measured, below). Since M4 each row answers its own box, the boundary midway between
+  two rows' words, and only the first and last rows answer 5px past the list's ends (the index's 5px foot keeps the last one inside
+  it, so no overflow and no fade). Zones that do not overlap cannot be 44px at a 34px pitch.
 - **U261 a (a phone's name: 22.5px where it fits).** `nameFontPx(n)` is the node's on a phone: 22.5px (`NG_NAME_FIT`) where
   `_labelWidthPx` at 22.5 fits the room the phone's framing leaves it (the screen less `NG_LABEL_LEFT_MIN`, the pair's wider orb
   at the roll's zoom: its focus mark to its middle as `rollCamTarget` holds it and, since U261-R1 below, its widest ring past it;
@@ -24752,7 +24758,7 @@ origin/dev v1.363.0 (a merge, no rebase); renumbered from v1.358.0, whose number
   phone-name-fit.spec.ts (U261 a: at 390 "Mount" and "Reverse De La Riva Guard" drawn at 22.5px, "Long Step Around Ringworm" at
   18, each ending on the screen; at 320 "Mount" 22.5, "Reverse De La Riva Guard" 18); reader-index-band.spec.ts's second test
   (U260 a: each row alone answers 4.5px past its box and not 6px; live, 4px above a row is that row; 4px under the last is the
-  last; no dead point down the list); legend-search.spec.ts's shared-link pair (the give-way: away at 1440 where the cue meets
+  last; no dead point down the list; rewritten by PR #513's M4 to the zones a player gets, every row live); legend-search.spec.ts's shared-link pair (the give-way: away at 1440 where the cue meets
   it, shown at 390 where it does not); tests/neural_type_scale.test.mjs's U261 rule (22.5 1px inside the room, 18 1px past it,
   the pair's wider orb counted). Rewritten: pane-law.spec.ts (U259 a: the first bare-map click closes only the drawer, the page
   stays, a second closes it; a box beside the drawer, the reader's pair's: a 7px drag leaves the drawer, a click closes it).
@@ -24765,11 +24771,12 @@ origin/dev v1.363.0 (a merge, no rebase); renumbered from v1.358.0, whose number
   stays"); `closeDeckIfStudying` without it ("by touch: the drawer stays"). pane-law.spec.ts: the bare map's `_tapBackground`
   run with the close ("and only the drawer: the page stays (U259 a)"); the pair's pointerup not installed ("a click on a box
   beside the drawer closes it"); the pair's 6px rule dropped ("a drag on a box beside the drawer leaves it open").
-  reader-index-band.spec.ts: the link's zone at -3px ("alone, row 0 answers 44px"). phone-name-fit.spec.ts: 22.5px whatever the
-  length ("390px: Long Step Around Ringw… is drawn at 18px"). reader-wheel.spec.ts: the reader's wheel listener not installed
+  reader-index-band.spec.ts: the link's zone at -3px ("alone, row 0 answers 44px"; that claim went with M4).
+  phone-name-fit.spec.ts: 22.5px whatever the length ("390px: Long Step Around Ringw… is drawn at 18px"). reader-wheel.spec.ts: the reader's wheel listener not installed
   ("a vertical wheel over the moves scrolls the page"). legend-search.spec.ts: the give-way dropped, in the served bundle's
   response (a throwaway copy of the test routing it; on its own build the claim's premise had failed first: a computer's arrival
-  opens the drawer, and the test now shuts it by its ✕) ("1440x900: the legend is away while the cue is in its corner"). The
+  opens the drawer, and the test now shuts it by its ✕) ("1440x900: the legend is away while the cue is in its corner"; that claim
+  went with PR #513's M3: the legend now stands left of the cue, and legend-cue-unread pins it). The
   unit: the fit's orb term without the partner ("a name 1px past its room").
 
 **The reader's two findings (v1.370.0, 7 Dec 2026; U258-R1 and U261-R1).** An independent reader of this round found two of the
@@ -24894,3 +24901,70 @@ pinned by a journey and a mutant.
   drawer or a lit set (the three above, pane-law, early-presses, map-cloze-place, seat-star, map-press-closes-page, sidebar,
   systems-surface, concepts-surface, share-lists, last-rolls-places): 259 passed, 0 failed; `npm run test:units` 2,167 of 2,167;
   `validate:claudemd` OK.
+
+**The reader's four smaller findings and M3, M4 (PR #513, the orchestrator's rulings; a second agent, on fixa's commits).** Each
+measured on the pre-fix build (b71d58ad2, served on port 8491; dev v1.369.0 served read-only from bake-base where a figure is dev's),
+fixed, and pinned by a journey red on that build at the named claim (a coverage gap: green on both) and a mutant red at it on the
+fixed build.
+- **M3 (the Win/Lose bar went with the legend's 3 s).** The first cut put the whole legend box away (`data-away` on `.ng-legend`)
+  once its 3 s were up or where it met the share cue, so the live bar, information rather than legend, was gone for the visit.
+  Ruling: the bar stays for the whole roll under dev's own rules (WINBAR1: away under the column, back on the map alone or with room
+  again; OFF1: away for a study); only the key shows its 3 s, then fades and stays away. `updateUiShift` now writes the key's own
+  `data-gone` (`.ng-legendkey[data-gone]`, its .6s fade) and the bar's `data-away` from dev's rules alone; the box is never put away.
+  Kept, the bar would meet a share cue on a computer (measured at 1440x900 on a shared link: bar 1237-1402 x 845-870, cue
+  1290-1416 x 832-876), so the legend stands 12px left of a showing cue (the writer sets the box's `right`, 38px otherwise; a
+  phone's cue stands above the legend, as before). Claims restored at the bar's bottom-right place: legend-search "past the key's 3
+  s the win bar stays", "the map alone keeps the win bar", and a 1440 / 1024 / 1440 test ("where the column takes its room, the bar
+  steps aside", the film's seat row keeping the figure; "with room again, the bar comes back"); winbar-fold's "a resize that brings
+  it back shows it" test back; sidebar "the Win/Lose bar stays"; free-roam-article reads the key's `data-gone`; the shared-link test
+  "the legend stands 12px left of the share cue, clear of it". Every bar read waits 0.7 s of real time first (a bar being put away
+  is visible through its fade). Red on the pre-fix build at each of those (legend-search 1440 and 768 at "past the key's 3 s the win
+  bar stays", the 1440 test at "with room, past the key's 3 s, the bar shows", the shared link at "the legend stands 12px left",
+  winbar-fold at "shown at 1440, past the key's 3 s", sidebar at "the Win/Lose bar stays"). Mutant, the bar put away with the key
+  (`winbar-hidden-with-key`, -fold, -sidebar): red at "past the key's 3 s the win bar stays", "shown at 1440, past the key's 3 s" and "the Win/Lose bar stays".
+- **M4 (a press just under a row's words opened the row below).** Measured at 1440x900, every row live, y in 1px steps down three
+  real indexes (Side Control bottom, Mount top: 14 rows; Closed Guard bottom: 13): a middle row answered [box top - 5, box top + 29)
+  (34px, shifted 5px up), its words at [top + 9, top + 24], so from 4px under a row's words to its box's foot a press opened the
+  row below (real presses: 3px under, the row; 6px under, the next, on rows 1 to 5 of each). Now each row's `::before` is its own
+  box (`inset:0`), the boundary midway between two rows' words, and only the first row reaches 5px above the list and the last 5px
+  below (reading.css). reader-index-band.spec.ts's second test rewritten to the zone a player gets (0.5px steps): no dead point,
+  a press on a row's words opens it, each middle row answers exactly its 34px box, the first and last 39px, the boundaries midway,
+  real presses 3px and 6px under rows 1 to 3 open that row. Red on the pre-fix build at "row 1 answers its own 34px box" (zone
+  [130.5, 164.5] for box [136, 170]). Mutant, the old `inset:-5px 0` on every row: red at "row 1 answers its own 34px box". The archive's U260 a no longer claims
+  a 44px zone per row: zones that do not overlap cannot be 44px at a 34px pitch.
+- **L1 (a phone's single label: the name crowded its role).** Measured at 390x844, the camera pulled back to the single label (scale
+  1.58), the ink gap between the role's baseline and the name's top: dev 5px (Mount and Long Step Around Ringworm, both 18px); the
+  pre-fix build 3px on Mount (22.5px) and 5px on the 18px name. `richLabel`'s drop now counts a phone's growth from its own 18px
+  (`NG_NAME_PX_NARROW`), not a computer's 24, and its comment says so. Journey: phone-name-fit.spec.ts, "on a phone the single
+  label's name stands about 5px under its role" (4.5 to 6.5px, Mount at 22.5px and Long Step at 18px). Red on the pre-fix build at
+  "Mount: about 5px under its role" (gap 3). Mutant, the growth from 24 again: red at "Mount: about 5px under its role" (gap 3).
+- **L2 (mutant labels re-pointed, not re-run).** Every legend row of neural_app_mutants.mjs re-run on the fixed build, retargeted
+  where the minifier had renamed its locals, its grep and claim set to a test and a claim that exist: 26 of 26 killed at their claims, each against a green baseline (the key's rules: key-shows-over-article, key-never-away,
+  key-never-shown, key-away-css-lost; its 3 s: key-gone-never-set, key-gone-css-lost, key-gone-cleared-in-roam; its place:
+  legend-right-lost, key-align-lost, legend-cue-unread; M3's three winbar-hidden-with-key rows; the step-aside at the column:
+  bar-never-away, bar-away-sticks, bar-away-css-lost; the search icon's four; WINBAR1's six in winbar-fold and legend-search). Retired, with their
+  reasons in the harness: key-away-sticks, bar-clearance-lost, bar-never-away-touch. legend-search's footer lists each with the claim
+  it is red at. The Principle case is back ("an article on screen is a node revealed: the key stays away on a page", /Principles/
+  Microing: no card, no film, the article on screen, read inside the key's 3 s; green on both builds). `_mapAlone` without its article clause (key-shows-over-article) is red there; run against the Mount page test instead it
+  SURVIVES (the card and the film keep the key away), as the reader expected, and the footer says so.
+- **L3.** (1) practice-map-press: during Master the game a click on a box beside the drawer (a fixture outside it, not the canvas)
+  leaves the drawer and the session (a new test; reader.js is unchanged by these fixes); mutant, the pair without its `_keepDrawer()`
+  guard:
+  red at "by mouse: a click on a box beside the drawer leaves Master the game's drawer and its session". The pair is
+  deferred with the reader, so the test lands a page first; on the map alone, before any page, the same press proved nothing (the
+  mutant survived there, measured). (2) reader-wheel: where the page cannot scroll a vertical wheel over the row glides it (dev's v1.123.0 path). No real page
+  is that short (measured at 1440 wide: Closed Guard bottom still scrolls 4,147px at 900 tall and 3,061px at 3,200; the map alone has
+  no hand), so a fixture hides everything in the reader but the row's line. Green on the pre-fix build; mutants, the reader's scroll
+  test dropped and the row's handler reading deltaX only: both red at "where the page cannot scroll, a vertical wheel over the moves glides the row". (3) legend-search's touch test reaches the index's end by a
+  finger's drag (CDP touch events) instead of setting `scrollTop`; at 1366x768 Mount's index no longer overflows (34px rows; the
+  premise red on the pre-fix build), so the test stands at 1366x560. Mutant, the index's `touch-action:pan-y` made none: red at "a finger's drag scrolls the index to its end".
+- **Text.** The archive said `NG_NAME_K` for the 30px step; the code's constant is `NG_NAME_PX` (30). Corrected.
+- **Docs.** Neural.md: the index's rows "each its own box" (no 44px), the legend's line names the key's 3 s and the bar staying;
+  this branch's own lines trimmed to fit (74,017 of 74,017).
+- **The figures (check_payload_budget.py on a clean dev:neural:app build, stale worker cores removed first).** Eager 399,425 B gzip
+  (under 399,700); deferred 592,551 B raw, +91 B on 592,460, all reading.css (M4's two end-row rules): the ceiling set to it in
+  its own commit.
+- **Runs** (port 8491, `--workers=2`, the fixed build): the ruling's batch, 12 files (legend-search, winbar-fold,
+  sidebar, reader-index-band, phone-name-fit, map-names, article-sections, free-roam-article, option-overflow, choice-row-ends,
+  reader-wheel, practice-map-press): 133 passed, 0 failed; practice-map-press again with the pair's test: 6 of 6.
+  `validate:claudemd` OK. Units and ci:validate are the orchestrator's.
