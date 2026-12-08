@@ -24835,7 +24835,8 @@ class Component extends DCLogic {
   //   travel      every `startTravel()` (a pulse sent from anywhere);
   //   setting     `set()`; knowledge `_publishKnowledge` (the gold outlines); paint `_rebuildMapPaint` (the site mix);
   //   data        `ingest`; runtime: the deferred gameplan bundle landing (the light, the look); font: a web font landing (every
-  //               name's face and width, `_onChoiceFonts`); due: a `_due` time reached.
+  //               name's face and width, `_onChoiceFonts`); due: a `_due` time reached; hoverpulse: the next of the hover's
+  //               pulses (HOVER3, `draw()`): live while one travels, asleep between them, woken for the next by its own `_due`.
   // THE CLOCK WHILE ASLEEP. `this.now` is the frame's time, stamped by `_tick`; code running between frames (a handler, a timer,
   // a fetch) stamps it too (`flare`, `lastInteract`, `_hover.t`, a beat's `t`). Asleep, the last frame may be minutes old, so a
   // stamp would be born expired (a flare already out, a hover already settled). So while the loop sleeps `now` reads the wall
@@ -24856,7 +24857,8 @@ class Component extends DCLogic {
   set now(v) { this._now = v; }
   _amb() { if (NG_AMBIENT_WAKES) this._live("pulse"); return this.now - (this._slept || 0); }
   _live(why) { if (!this._lv) this._lv = why; }
-  _due(t) { if (t < this._dueT) this._dueT = t; }
+  // ...named by its caller where a mover has its own deadline (`hoverpulse`), so the counter says which woke the map
+  _due(t, why = "due") { if (t < this._dueT) { this._dueT = t; this._dueWhy = why; } }
   _before(t) { const b = this.now < t; if (b) this._due(t); return b; }
   // the same for a wait written as "less than d since t0": the subtraction kept as it was written, so a pumped test clock
   // landing exactly on the boundary decides as it always did (`now - t0 < d` and `now < t0 + d` can differ by one ulp)
@@ -24901,7 +24903,7 @@ class Component extends DCLogic {
       // `resize()` on a wrap of no size, every frame). Pinned by map-sleeps.spec.ts ("a waker every frame").
       if (this._lv || ++this._calm < NG_SLEEP_CALM || this._again && this._calm < 2 * NG_SLEEP_CALM) { this._raf = requestAnimationFrame(this._frameFn); return; }
       this._raf = 0; this._zz = this._now; f.slept++;
-      if (this._dueT < Infinity) this._zzTo = setTimeout(() => this.requestFrame("due"), Math.max(0, this._dueT - this._now) * 1000 + 4);
+      if (this._dueT < Infinity) this._zzTo = setTimeout(() => this.requestFrame(this._dueWhy), Math.max(0, this._dueT - this._now) * 1000 + 4);
     };
     // a CSS transition or animation moves a card's box, which the names and the camera read: awake while it runs (its end wakes
     // too). 0.6 s, though an animation can be longer (the reader of PR #518: ngRise and ngRiseFade 1.3 s, ngComboPop 1.15 s,
@@ -25836,6 +25838,9 @@ class Component extends DCLogic {
       let L = 0; for (let i = 1; i < P.length; i++) L += seg[i - 1] = Math.hypot(P[i].x - P[i - 1].x, P[i].y - P[i - 1].y);
       const k = still ? 1 : age >= 0 && age % 2.6 < 1.1 ? age % 2.6 / 1.1 : -1;
       this._lastHoverPulse = { path: hp, k: still ? null : k };
+      // (SLEEP1) a waker by name: live while a pulse travels; between two, asleep, its timer set for the next (reduced motion
+      // draws the way still: nothing to wake for). The next starts at the rest + 0.35 s + a whole number of 2.6 s.
+      if (!still) { if (k >= 0) this._live("hoverpulse"); else this._due((this._hover.t || 0) + 0.35 + (age < 0 ? 0 : Math.ceil(age / 2.6) * 2.6), "hoverpulse"); }
       if (k >= 0 && L > 0) {
         const len = L * 0.3, s1 = still ? L : Math.min(L, k * (L + len)), s0 = still ? 0 : Math.max(0, k * (L + len) - len);
         const at = (d) => { let i = 0; while (i < seg.length - 1 && d > seg[i]) d -= seg[i++]; const f = seg[i] ? Math.min(1, d / seg[i]) : 0; return { i, x: P[i].x + (P[i + 1].x - P[i].x) * f, y: P[i].y + (P[i + 1].y - P[i].y) * f }; };

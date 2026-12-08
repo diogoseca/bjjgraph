@@ -59,6 +59,10 @@ import { journey } from "../dsl"
  * NOT COVERED: that nothing is computed when nothing is hovered (`_hoverPath` runs only when `hv >= 0`; a mutant computing it
  * every frame draws the same pixels); the bare map, which has no main node, so no pulse (no test needs one); the two-step
  * way's choice among several moves between (the likeliest product; a test reads only a one-edge way).
+ * THE PULSE AND THE MAP'S SLEEP (SLEEP1, merged at v1.389.0): these journeys run in TEST MODE, where no loop runs and nothing
+ * sleeps, so they are blind to it. That the pulse keeps the map awake while it travels, lets it sleep between two, wakes it for
+ * the next by name (`hoverpulse`) and never again once the mouse leaves is pinned in PRODUCTION mode by map-sleeps.spec.ts
+ * (claim 11, "hoverpulse: ...", mutants W1 to W6).
  */
 
 type W = any
