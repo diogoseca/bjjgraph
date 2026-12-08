@@ -354,6 +354,13 @@ jobs:
       - name: Live redirects answer (gate)
         run: python3 scripts/check_redirect_limits.py --probe "${{ steps.cf.outputs.deployment-url }}"
 
+      # THE INDEXNOW KEY AT THE ROOT (v1.393.2, INDEXNOW1). The preview never submits: this workflow has no IndexNow
+      # job, and a preview must never ping production URLs. But it serves the same build, so the root key file that
+      # production's submission names is checked here first, on wrangler's own deployment URL: 200, and the body is
+      # the key. The key is never printed. Mechanism: scripts/indexnow_submit.py.
+      - name: IndexNow key answers at the root (gate)
+        run: python3 scripts/indexnow_submit.py --check-key-only --site "${{ steps.cf.outputs.deployment-url }}"
+
       # THE GATE'S OWN TIME (v1.263.0, GATE5). Reads the curated step's start and end from this run attempt's jobs
       # API, requires exactly one step of that name (zero or two must not read as fast), warns over the budget's
       # target and goes red over its line (tests/artifacts/deploy_gate_budget.json). It sits AFTER the deploy on
