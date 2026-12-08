@@ -58,18 +58,18 @@ import { expect, test, type Page } from "@playwright/test"
  *     back over ~1.2 s, as dev does (the arrival counts the camera's own step, H2, so it no longer stops dead the frame a
  *     flight ends at 0.33 px a frame), and the return crosses 0.05 px a frame or stays just under it.
  *       M16  NG_CAM_REST_PX = 0                     red at the boot's wait for sleep (the boot's own flight never arrives)
- *       M16b NG_CAM_REST_PX = 1e-6                  TO_MEASURE_M16B
+ *       M16b NG_CAM_REST_PX = 1e-6                  red at the bound: 171 frames (168 of them the camera's own)
  *  6. THE OPENING'S ZOOM IS FLOWN on every frame of it, sampled from the first frame drawn (H2: a directed pose hands a target
  *     equal to itself, so "at its target" read as arrived from frame 2, held 1.3 s, then cut 1.9x).
- *       R2   the arrival measure without the camera's own step          TO_MEASURE_R2
+ *       R2   the arrival measure without the camera's own step          red: 70 frames before the pick held still
  *  7. THE DRAWER OPENED AT REST SLIDES THE MAP over its ease, by half its width, and back when it closes (H1: the hold
  *     returned before the display write, and the pane's inset reaches the screen only there).
- *       R1   the hold returns before the display write                  TO_MEASURE_R1
+ *       R1   the hold returns before the display write                  red: the map did not slide (720 to 720)
  *  8. A WAKER RUN BY EVERY FRAME DOES NOT KEEP A STILL MAP AWAKE (`_again`; a wrap of no size calls `resize()` every frame).
- *       MA   `_lv || _again || ++_calm` (the waker skips the count)      TO_MEASURE_MA
- *  9. context    a canvas whose context comes back is drawn             MC   TO_MEASURE_MC
+ *       MA   `_lv || _again || ++_calm` (the waker skips the count)      red at the wait for sleep
+ *  9. context    a canvas whose context comes back is drawn             MC   red: no frame is drawn
  * 10. THE HOVER LOOK ENDS 0.7 S AFTER THE POINTER LEAVES THE WINDOW, on a map asleep when it left (`pointerout` wakes it).
- *       MP   `pointerout` not an input waker                            TO_MEASURE_MP
+ *       MP   `pointerout` not an input waker                            red: the look outlives 3 s
  * WHAT IT DOES NOT SEE: the deferred bundle landing ("runtime"), the map's paint ("paint"), a re-ingest ("data") and a web
  * font landing ("font") have no journey of their own (each is a one-line wake at its seam, and each also changes the DOM or
  * comes with a beat); a CSS transition's window ("css", 0.6 s) is UNGUARDED here. A paused board's
