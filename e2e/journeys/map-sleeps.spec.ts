@@ -107,6 +107,12 @@ import { expect, test, type Page } from "@playwright/test"
  *     wakes the map), which `boot`'s first sleep does not: without that wait red 20 of 20 at --workers=1 (9 Dec 2026, at that
  *     window, dom 2 to 4); with it 20 of 20, twice, in two sessions. MWAKE (the landing leaves a waker running, a probe, built
  *     alone after a green control) red at the window after the release (dom 20).
+ * 15. THE HOVER'S PULSE (HOVER3, v1.399.0) IS A WAKER BY NAME, `hoverpulse`: a mouse resting on a move of the page's position
+ *     (Mount's page) sends a dash every 2.6 s, THREE PER REST (HOVER6), then its way is drawn still and the map sleeps with the
+ *     mouse on the node; each travels its whole way on frames of its own, the map ASLEEP between two and woken for the next by
+ *     the pulse's own timer (`_due(t, "hoverpulse")`); once the mouse leaves, or the window loses focus, no pulse wakes it.
+ *     Under reduced motion the way is drawn still, and the map sleeps with it lit. Mutants (scratch/practice-ux/hover3,
+ *     mutate3.py W1 to W6, each its own run): see the test's header.
  * WHAT IT DOES NOT SEE: the deferred bundle landing ("runtime"), the map's paint ("paint"), a re-ingest ("data") and a web
  * font landing ("font") have no journey of their own (each is a one-line wake at its seam, and each also changes the DOM or
  * comes with a beat); a CSS transition's window ("css", 0.6 s) is UNGUARDED here. A paused board's
@@ -568,6 +574,225 @@ test.describe("the map sleeps when it is still (SLEEP1)", () => {
     await page.evaluate(() => (window as any).__neural.canvas.dispatchEvent(new PointerEvent("pointerout", { bubbles: true, relatedTarget: null })))
     await expect.poll(() => page.evaluate(() => (window as any).__neural._shown?.by ?? null), { message: "the look ended, on the map's own deadline", timeout: 3_000 }).not.toBe(2)
     await asleep(page, 5_000)
+    await fixedPoint(page)
+  })
+
+  // ── THE HOVER'S PULSE (HOVER3): a waker by name ──────────────────────────────────────────────────────────────────
+  /** Mount's page, its board held and its position in focus; a move of it on screen (a directed edge from the focus,
+   *  `_edgeW`), where the canvas owns the point and the picker names it, the longest way first (120 px or more) */
+  async function mountMove(page: Page) {
+    await boot(page, { path: "/Positions/Mount" })
+    // the cards' figures land late (a worker's answer, "Works —" -> a figure), and each landing is a DOM change that wakes the
+    // map: measured on dev v1.393.0 on this box, up to a second after the boot's first sleep (the same landing reds claim 1
+    // here on dev's own app). So the premise is a QUIET map: asleep, and not one frame drawn for 2 s, before the mouse comes
+    let quiet = false
+    for (let i = 0; i < 15 && !quiet; i++) {
+      await asleep(page)
+      const d0 = (await stats(page)).drawn
+      await page.waitForTimeout(2_000)
+      const s = await stats(page)
+      quiet = s.asleep && s.drawn === d0
+    }
+    expect(quiet, "premise: the page settled (asleep, no frame drawn for 2 s)").toBe(true)
+    const t = await page.evaluate(() => {
+      const a = (window as any).__neural, c = a.canvas.getBoundingClientRect(), sc = a.W / a.cam.vw, f = a.focusIdx, keep = a._hover, out: any[] = []
+      if (!(f >= 0 && a.paused)) return { premise: [f, !!a.paused] }
+      const S = (q: any, y: number) => ({ x: a.W / 2 + (q.x - a.cam.cx) * sc, y: a.H / 2 + (y - a.cam.cy) * sc }), f0 = S(a.nodes[f], a.nodes[f].y)
+      try {
+        for (const n of a.nodes) {
+          const hp = a._hoverPath(f, n.idx)
+          if (!hp || hp.length !== 2) continue
+          const p = S(n, a._LY(n)), e = S(n, n.y)
+          if (p.x < 20 || p.y < 20 || p.x > a.W - 20 || p.y > a.H - 20) continue
+          if (document.elementFromPoint(c.left + p.x, c.top + p.y) !== a.canvas) continue
+          a._hover = null; a._updateHover({ type: "probe", clientX: c.left + p.x, clientY: c.top + p.y, pointerType: "mouse" })
+          if (a._hover && a._hover.idx === n.idx) out.push({ idx: n.idx, id: n.id, x: c.left + p.x, y: c.top + p.y, len: Math.hypot(e.x - f0.x, e.y - f0.y) })
+        }
+      } finally { a._hover = keep }
+      out.sort((p, q) => q.len - p.len)
+      return out.find((o) => o.len >= 120) || null
+    })
+    expect(t && !t.premise ? "found" : JSON.stringify(t), "premise: Mount's board held, its position in focus, a move of it on screen 120 px or more away").toBe("found")
+    return t as { idx: number; id: string; x: number; y: number; len: number }
+  }
+  /** every frame the loop draws from here on: its clock, the pulse's place on its way (k, -1 between two; null with none), the
+   *  node lit, the sleeps so far, and what moved FIRST in it (`_fr.why`) */
+  const sampleFrames = (page: Page) => page.evaluate(() => {
+    const a = (window as any).__neural, ff = a._frameFn
+    a.__hp = []
+    a._frameFn = (ms: number) => { ff(ms); const p = a._lastHoverPulse; a.__hp.push({ now: a.now, k: p ? p.k : null, lit: a._lastHoverLit, slept: a._fr.slept, why: a._fr.why }) }
+  })
+  const framesSince = (page: Page, n: number) => page.evaluate((n) => (window as any).__neural.__hp.slice(n), n)
+  /** a point of the canvas where the picker names nothing (the mouse's way out) */
+  const emptyPoint = (page: Page) => page.evaluate(() => {
+    const a = (window as any).__neural, c = a.canvas.getBoundingClientRect(), keep = a._hover
+    try {
+      for (let y = 60; y < a.H - 40; y += 37) for (let x = 40; x < a.W - 40; x += 41) {
+        if (document.elementFromPoint(c.left + x, c.top + y) !== a.canvas) continue
+        a._hover = null; a._updateHover({ type: "probe", clientX: c.left + x, clientY: c.top + y, pointerType: "mouse" })
+        if (!a._hover) return { x: c.left + x, y: c.top + y }
+      }
+    } finally { a._hover = keep }
+    return null
+  })
+
+  /*
+   * Mutants (each built into the bundle; scratch/practice-ux/hover3/mutate3.py, mutants3.sh):
+   *   W1  no `_live("hoverpulse")`: a pulse in flight is left frozen         red at "each pulse travels its whole way"
+   *   W2  no `_due` between two pulses: the map sleeps and none comes back   red at "a pulse every 2.6 s" (none: the first is due too)
+   *   W3  `_live` between two pulses as well: awake the whole hover          red at "asleep between two pulses" (71, 72 frames)
+   *   W4  the pulse keeps the last lit node after the leave (P4) and wakes   red at "no pulse woke the map after the leave, nor kept a frame going"
+   *   W5  the pulse's timer unnamed (`_due(t)`)                              red at "woken by its own name" ({ due: 3 })
+   *   W6  live under reduced motion too                                      red at "asleep with the still way drawn"
+   *   X1  no cap (HOVER6, NG_HOVER_PULSES): a pulse every 2.6 s for ever     red at "three pulses per rest"
+   *   X2  the window's blur ignored                                          red at "after the blur: no dash"
+   *   O1  an element coming under a still mouse ignored (HOVER6 L3)          red at "under the box: no rest"
+   *   J1  the pulses' clock not carried (every move a new rest; HOVER7 R3)    red at "a jitter is no new rest"
+   *   Measured on the build (3 runs): pulses at 0.36 to 0.38, 2.95 to 2.96 and 5.56 to 5.58 s after the rest, 43 to 54 frames
+   *   each from k 0.01 to 0.99 (the longest step 0.05 s), 3 or 4 calm frames between two, then asleep; 3 `hoverpulse` wakes.
+   */
+  test("hoverpulse: a resting mouse sends a pulse every 2.6 s, the map asleep between two; once the mouse leaves, it sleeps for good", async ({ page }) => {
+    const t = await mountMove(page)
+    await sampleFrames(page)
+    await asleep(page)
+    await wakesBy(page, "input", () => page.mouse.move(t.x, t.y))
+    await expect.poll(() => page.evaluate(() => (window as any).__neural._lastHoverLit), { message: `premise: ${t.id} lit`, timeout: 2_000 }).toBe(t.idx)
+    const s0 = await stats(page), rest = await page.evaluate(() => (window as any).__neural._hover.t)
+    await page.waitForTimeout(7_200)   // three pulses: 0.35, 2.95 and 5.55 s after the rest, each 1.1 s along (the last ends at 6.65)
+    const s1 = await stats(page)
+    // ...and NO MORE (HOVER6, NG_HOVER_PULSES): a fourth would start at 8.15 s and end at 9.25; the mouse stays
+    await page.waitForTimeout(3_300)
+    const s2 = await stats(page)
+    const F: { now: number; k: number | null; lit: number; slept: number; why: string | null }[] = (await page.evaluate(() => (window as any).__neural.__hp)).filter((f: any) => f.now >= rest && f.now < rest + 7.2)
+    const late: typeof F = (await page.evaluate(() => (window as any).__neural.__hp)).filter((f: any) => f.now >= rest + 6.75)
+    // the flights: runs of frames with the dash on its way
+    const flights: (typeof F)[] = []
+    F.forEach((f, i) => { if (f.k != null && f.k >= 0) { if (!(i > 0 && F[i - 1].k != null && F[i - 1].k! >= 0)) flights.push([]); flights[flights.length - 1].push(f) } })
+    const seen = flights.map((fl) => ({ at: +(fl[0].now - rest).toFixed(3), k0: +fl[0].k!.toFixed(3), k1: +fl[fl.length - 1].k!.toFixed(3), frames: fl.length, gap: +Math.max(0, ...fl.slice(1).map((f, i) => f.now - fl[i].now)).toFixed(3) }))
+    const between = flights.slice(1).map((fl, i) => F.slice(F.indexOf(flights[i][flights[i].length - 1]) + 1, F.indexOf(fl[0])))
+    test.info().annotations.push({ type: "measured", description: JSON.stringify({ node: t.id, flights: seen, framesBetween: between.map((b) => b.length), woke: s1.woke, slept: s1.slept - s0.slept }) })
+    expect(F.every((f) => f.lit === t.idx), "premise: the node stayed lit").toBe(true)
+    // first that each pulse drawn ran its whole way (a pulse frozen mid-flight also ends the run of pulses: read it as itself)
+    for (const f of seen.slice(0, 3)) {
+      expect([f.k0 < 0.1, f.k1 > 0.9, f.gap < 0.1], `each pulse travels its whole way, frame after frame (k from, k to, the longest step under 0.1 s): ${JSON.stringify(seen)}`).toEqual([true, true, true])
+    }
+    expect(seen.length, `a pulse every 2.6 s: ${JSON.stringify(seen)}`).toBeGreaterThanOrEqual(3)
+    seen.slice(0, 3).forEach((f, i) => expect(Math.abs(f.at - (0.35 + 2.6 * i)), `pulse ${i + 1} starts on time: ${JSON.stringify(seen)}`).toBeLessThan(0.15))
+    // between two pulses: the calm frames, then asleep until the pulse's own timer
+    for (const b of between.slice(0, 2)) expect([b.length <= 8, b.length > 0 && b[b.length - 1].slept > b[0].slept], `asleep between two pulses (frames ${between.map((x) => x.length)})`).toEqual([true, true])
+    expect((s1.woke.hoverpulse || 0) - (s0.woke.hoverpulse || 0), `woken by its own name: ${JSON.stringify(s1.woke)}`).toBeGreaterThanOrEqual(2)
+    // THREE PULSES PER REST, then the way still and the map asleep with the mouse on the node (the pulse's own reasons: a figure
+    // the page lands meanwhile wakes the map for itself)
+    expect([late.filter((f) => f.k != null && f.k >= 0).length, late.filter((f) => f.why === "hoverpulse").length, (s2.woke.hoverpulse || 0) - (s1.woke.hoverpulse || 0)],
+      `three pulses per rest: after the third no dash, no frame the pulse kept going, no wake by its name (${late.length} frames drawn after it)`).toEqual([0, 0, 0])
+    expect(await page.evaluate(() => { const a = (window as any).__neural, p = a._lastHoverPulse; return [a._lastHoverLit, p && p.path.length, p && p.k] }),
+      "after the third, the node still lit and its way drawn still").toEqual([t.idx, 2, null])
+    await asleep(page, 5_000)
+    // the mouse leaves for a point the map names nothing at
+    const out = await emptyPoint(page)
+    expect(out, "premise: a point of the canvas with nothing under it").not.toBeNull()
+    await page.mouse.move(out!.x, out!.y)
+    await expect.poll(() => page.evaluate(() => (window as any).__neural._lastHoverLit), { timeout: 2_000 }).toBe(-1)
+    const w0 = (await stats(page)).woke.hoverpulse || 0, n0 = (await framesSince(page, 0)).length
+    await page.waitForTimeout(5_500)   // two pulses' time, and past the pointer's own 4 s deadline (`userActiveNow`)
+    // THE PULSE'S OWN reasons, not "no frame at all": the page may still land a figure (a DOM change wakes the map), and that
+    // is no part of this claim (an assertion stricter than its claim goes red on a correct build)
+    const after = await framesSince(page, n0)
+    expect([((await stats(page)).woke.hoverpulse || 0) - w0, after.filter((f: any) => f.why === "hoverpulse").length], "no pulse woke the map after the leave, nor kept a frame going").toEqual([0, 0])
+    expect(await page.evaluate(() => (window as any).__neural._lastHoverPulse)).toBeNull()
+    await asleep(page, 10_000)
+    await fixedPoint(page)
+  })
+
+  // A 1 px JITTER ON THE NODE IS NO NEW REST (HOVER7, the reader's R3 of PR #511's re-check): every move rewrote the rest's
+  // time, and the pulses counted from it, so a hand that never quite stops (a trackpad, a mouse on a soft desk) began three
+  // more each time. The pulses now count from `_hover.pt`, carried while the hover stays on its node; leaving and coming back
+  // starts them again (the claim above, its leave). Jittered back and forth 1 px every 500 ms for 10 s, then still.
+  test("hoverpulse: a 1 px jitter on the node is no new rest: three pulses from the first, then the way still, and the map asleep once the mouse stops", async ({ page }) => {
+    const t = await mountMove(page)
+    await sampleFrames(page)
+    await asleep(page)
+    await page.mouse.move(t.x, t.y)
+    await expect.poll(() => page.evaluate(() => (window as any).__neural._lastHoverLit), { message: `premise: ${t.id} lit`, timeout: 2_000 }).toBe(t.idx)
+    const rest = await page.evaluate(() => (window as any).__neural._hover.pt)
+    const held: number[] = []
+    for (let i = 1; i <= 20; i++) {
+      await page.waitForTimeout(500)
+      await page.mouse.move(t.x + (i % 2), t.y)
+      held.push(await page.evaluate(() => { const a = (window as any).__neural; return a._hover ? a._hover.idx : -1 }))
+    }
+    expect(held, "premise: every jitter on the node").toEqual(held.map(() => t.idx))
+    const F: { now: number; k: number | null; lit: number; why: string | null }[] = (await page.evaluate(() => (window as any).__neural.__hp)).filter((f: any) => f.now >= rest)
+    const starts = F.filter((f, i) => f.k != null && f.k >= 0 && !(i > 0 && F[i - 1].k != null && F[i - 1].k! >= 0)).map((f) => +(f.now - rest).toFixed(3))
+    const late = F.filter((f) => f.now >= rest + 6.75)
+    test.info().annotations.push({ type: "measured", description: JSON.stringify({ node: t.id, pulseStarts: starts, framesAfterThird: late.length }) })
+    expect([F.length > 0 && F.every((f) => f.lit === t.idx), starts.length >= 2, late.length > 0],
+      `premise: the node lit throughout, its pulses drawn, and frames drawn after the third (the jitter's own wakes): ${JSON.stringify(starts)}`).toEqual([true, true, true])
+    expect([starts.filter((s) => s > 5.55 + 0.15).length, late.filter((f) => f.k != null && f.k >= 0).length, late.filter((f) => f.why === "hoverpulse").length],
+      `a jitter is no new rest: no pulse starts after the third, no dash after it, no frame the pulse kept going (starts ${JSON.stringify(starts)}, ${late.length} frames after the third)`).toEqual([0, 0, 0])
+    const w0 = (await stats(page)).woke.hoverpulse || 0
+    await asleep(page, 10_000)
+    expect([((await stats(page)).woke.hoverpulse || 0) - w0, await page.evaluate(() => { const a = (window as any).__neural, p = a._lastHoverPulse; return [a._lastHoverLit, p && p.path.length, p && p.k] })],
+      "the mouse still: asleep, the node still lit and its way drawn still, no wake by the pulse's name").toEqual([0, [t.idx, 2, null]])
+    await fixedPoint(page)
+  })
+
+  test("hoverpulse under reduced motion: the way drawn still, and the map asleep with it lit", async ({ page }) => {
+    await page.emulateMedia({ reducedMotion: "reduce" })
+    const t = await mountMove(page)
+    await sampleFrames(page)
+    await page.mouse.move(t.x, t.y)
+    await expect.poll(() => page.evaluate(() => (window as any).__neural._lastHoverLit), { message: `premise: ${t.id} lit`, timeout: 2_000 }).toBe(t.idx)
+    expect(await page.evaluate(() => { const p = (window as any).__neural._lastHoverPulse; return p && [p.path.length, p.k] }), "the way, drawn still").toEqual([2, null])
+    // 3 s with the way lit: no frame the pulse kept going, no wake by its name (the pulse's OWN reasons: a figure the page lands
+    // meanwhile wakes the map for itself, and is no part of this claim), then asleep with the node still lit
+    const w0 = (await stats(page)).woke.hoverpulse || 0
+    await page.waitForTimeout(3_000)
+    const F = await framesSince(page, 0)
+    expect([F.filter((f: any) => f.why === "hoverpulse").length, ((await stats(page)).woke.hoverpulse || 0) - w0],
+      `asleep with the still way drawn: frames the pulse kept going, and its wakes (${F.length} frames drawn)`).toEqual([0, 0])
+    await asleep(page, 10_000)
+    expect(await page.evaluate(() => (window as any).__neural._lastHoverLit), "the node still lit").toBe(t.idx)
+    await fixedPoint(page)
+  })
+
+  test("hoverpulse: a window that loses focus draws the way still at once, and the map sleeps with the mouse on the node", async ({ page }) => {
+    const t = await mountMove(page)
+    await sampleFrames(page)
+    await page.mouse.move(t.x, t.y)
+    await expect.poll(() => page.evaluate(() => (window as any).__neural._lastHoverLit), { message: `premise: ${t.id} lit`, timeout: 2_000 }).toBe(t.idx)
+    await expect.poll(() => page.evaluate(() => (window as any).__neural._lastHoverPulse?.k ?? -1), { message: "premise: the first pulse under way", timeout: 3_000 }).toBeGreaterThanOrEqual(0)
+    const w0 = (await stats(page)).woke.hoverpulse || 0
+    const n0 = await page.evaluate(() => { window.dispatchEvent(new Event("blur")); return (window as any).__neural.__hp.length })
+    await page.waitForTimeout(6_000)   // two more pulses' time
+    const F = await framesSince(page, n0)
+    expect([F.filter((f: any) => f.k != null && f.k >= 0).length, F.filter((f: any) => f.why === "hoverpulse").length, ((await stats(page)).woke.hoverpulse || 0) - w0],
+      `after the blur: no dash, no frame the pulse kept going, no wake by its name (${F.length} frames drawn)`).toEqual([0, 0, 0])
+    expect(await page.evaluate(() => { const a = (window as any).__neural, p = a._lastHoverPulse; return [a._lastHoverLit, p && p.k] }), "the node still lit, its way still").toEqual([t.idx, null])
+    await asleep(page, 5_000)
+    await fixedPoint(page)
+  })
+
+  test("hoverpulse: an element that comes under the still mouse ends the light and the pulse, and the map sleeps", async ({ page }) => {
+    const t = await mountMove(page)
+    await sampleFrames(page)
+    await page.mouse.move(t.x, t.y)
+    await expect.poll(() => page.evaluate(() => (window as any).__neural._lastHoverPulse?.k ?? -1), { message: `premise: ${t.id} lit, its first pulse under way`, timeout: 3_000 }).toBeGreaterThanOrEqual(0)
+    // a box mounted in the map's wrap under the mouse (as a card, a menu or a sheet the app mounts there): no move comes
+    const n0 = await page.evaluate((p) => {
+      const a = (window as any).__neural, d = document.createElement("div")
+      Object.assign(d.style, { position: "fixed", left: `${p.x - 60}px`, top: `${p.y - 60}px`, width: "120px", height: "120px", background: "#222", zIndex: "50" })
+      d.setAttribute("data-probe-box", ""); a.wrapRef.current.appendChild(d)
+      return a.__hp.length
+    }, t)
+    expect(await page.evaluate((p) => document.elementFromPoint(p.x, p.y)?.hasAttribute("data-probe-box"), t), "premise: the box under the mouse").toBe(true)
+    await expect.poll(() => page.evaluate(() => { const a = (window as any).__neural; return [a._hover ? a._hover.idx : -1, a._lastHoverLit, a._lastHoverPulse] }),
+      { message: "under the box: no rest, nothing lit, no pulse", timeout: 2_000 }).toEqual([-1, -1, null])
+    await asleep(page, 5_000)
+    const w0 = (await stats(page)).woke.hoverpulse || 0
+    await page.waitForTimeout(3_000)
+    const F = await framesSince(page, n0)
+    expect([F.filter((f: any) => f.k != null && f.k >= 0 && f.now > (F[0]?.now ?? 0) + 0.2).length, ((await stats(page)).woke.hoverpulse || 0) - w0], "no pulse beneath it, no wake by its name").toEqual([0, 0])
     await fixedPoint(page)
   })
 

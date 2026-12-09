@@ -281,6 +281,11 @@ const NG_INTRO_HANDOVER = 3.2;     // s: the intro hands a URL arrival (and a bo
 // THE SLEEP (SLEEP1, `startLoop`): calm frames in a row before the loop stops asking for frames. Three, not one: a change
 // measured on the frame after it (a docked card's rect, a band the camera then frames) gets its frame before the sleep.
 const NG_SLEEP_CALM = 3;
+// THE HOVER'S PULSES PER REST (HOVER6, the orchestrator's ruling on the reader's M2 of PR #511): a dash every 2.6 s while a
+// mouse rests on a lit node woke the map ~44% of the frames it drew before SLEEP1, for as long as the mouse stayed. So at
+// most this many per rest; then the way is drawn still (as under reduced motion) and the map sleeps. A new rest (any move,
+// or another node) counts again; a window that loses focus draws it still at once (`_winBlur`, `startLoop`).
+const NG_HOVER_PULSES = 3;
 const NG_CAM_REST_PX = 0.02;   // (SLEEP1) a camera this close to its target, in screen px, has arrived (`_camStep`)
 // The pulses (`_amb`) as motion: true keeps the map awake wherever one is drawn (ruling SLEEP1 Q1 (b)); false, the ruling (a).
 const NG_AMBIENT_WAKES = false;
@@ -12246,7 +12251,7 @@ class Component extends DCLogic {
         b = this._listAddButton(node.id, "seat", 14);
         b.className = "ng-seat-star";
         b.setAttribute("data-seat-star", String(a.idx));
-        b.addEventListener("pointermove", () => { this._hover = { idx: a.idx, t: this.now }; });
+        b.addEventListener("pointermove", () => { if (!this._hover || this._hover.idx !== a.idx) this._hover = { idx: a.idx, t: this.now }; });   // (one already on its pair keeps its carry and its pulses' clock, HOVER7)
         b.style.position = "fixed";
         // AMBIENT GRAPH CHROME LIVES IN THE WRAP, BELOW THE CARDS (v1.221.0). It used to sit on the
         // ROOT plane at z:4, and per the helmet.html z ladder any root-level sibling at z ≥ 1 covers
@@ -25033,7 +25038,8 @@ class Component extends DCLogic {
   // sets one timer for the earliest `_due` (if any). Anything else that changes what the map shows asks for a frame through
   // the ONE seam, `requestFrame(why)`; the wakers (THE INVENTORY, each named where it calls it):
   //   input       every pointer (a touch's too), wheel, key, scroll and focus on the page (capture, on window: before any
-  //               handler, so a handler always runs against a fresh clock, below);
+  //               handler, so a handler always runs against a fresh clock, below); and the window's blur (the hover's way
+  //               drawn still, HOVER6, beside them);
   //   css         a CSS transition or animation starting or ending anywhere on the page: a card sliding in moves the free
   //               band the camera frames (`_viewRect`) under no DOM mutation at all, so for 0.6 s after a start the frame is
   //               live ("css", in `_tick`), and its end wakes the map once more for the box where it came to rest;
@@ -25051,7 +25057,8 @@ class Component extends DCLogic {
   //   travel      every `startTravel()` (a pulse sent from anywhere);
   //   setting     `set()`; knowledge `_publishKnowledge` (the gold outlines); paint `_rebuildMapPaint` (the site mix);
   //   data        `ingest`; runtime: the deferred gameplan bundle landing (the light, the look); font: a web font landing (every
-  //               name's face and width, `_onChoiceFonts`); due: a `_due` time reached.
+  //               name's face and width, `_onChoiceFonts`); due: a `_due` time reached; hoverpulse: the next of the hover's
+  //               pulses (HOVER3, `draw()`): live while one travels, asleep between them, woken for the next by its own `_due`.
   //   legend      (READER & CHROME, v1.395.0, PR #513) the legend's KEY, gone 3 s after its first frame (`_legendAt`,
   //               `updateUiShift`): a `due`, asked through `_within`. The branch's other movers ride the wakers above: the
   //               drawer closed by a press on the map or off the drawer (input; its slide, "pane"), the index's band and fade
@@ -25078,7 +25085,8 @@ class Component extends DCLogic {
   set now(v) { this._now = v; }
   _amb() { if (NG_AMBIENT_WAKES) this._live("pulse"); return this.now - (this._slept || 0); }
   _live(why) { if (!this._lv) this._lv = why; }
-  _due(t) { if (t < this._dueT) this._dueT = t; }
+  // ...named by its caller where a mover has its own deadline (`hoverpulse`), so the counter says which woke the map
+  _due(t, why = "due") { if (t < this._dueT) { this._dueT = t; this._dueWhy = why; } }
   _before(t) { const b = this.now < t; if (b) this._due(t); return b; }
   // the same for a wait written as "less than d since t0": the subtraction kept as it was written, so a pumped test clock
   // landing exactly on the boundary decides as it always did (`now - t0 < d` and `now < t0 + d` can differ by one ulp)
@@ -25123,7 +25131,7 @@ class Component extends DCLogic {
       // `resize()` on a wrap of no size, every frame). Pinned by map-sleeps.spec.ts ("a waker every frame").
       if (this._lv || ++this._calm < NG_SLEEP_CALM || this._again && this._calm < 2 * NG_SLEEP_CALM) { this._raf = requestAnimationFrame(this._frameFn); return; }
       this._raf = 0; this._zz = this._now; f.slept++;
-      if (this._dueT < Infinity) this._zzTo = setTimeout(() => this.requestFrame("due"), Math.max(0, this._dueT - this._now) * 1000 + 4);
+      if (this._dueT < Infinity) this._zzTo = setTimeout(() => this.requestFrame(this._dueWhy), Math.max(0, this._dueT - this._now) * 1000 + 4);
     };
     // a CSS transition or animation moves a card's box, which the names and the camera read: awake while it runs (its end wakes
     // too). 0.6 s, though an animation can be longer (the reader of PR #518: ngRise and ngRiseFade 1.3 s, ngComboPop 1.15 s,
@@ -25137,6 +25145,11 @@ class Component extends DCLogic {
     for (const e of ["pointerdown", "pointermove", "pointerup", "pointercancel", "pointerout", "wheel", "keydown", "keyup", "scroll", "focusin", "focusout"])
       this._on(window, e, wake, { capture: true, passive: true });
     for (const e of ["transitionrun", "animationstart", "transitionend", "animationend"]) this._on(window, e, css, true);
+    // a window that loses focus draws the hover's way still, and the map sleeps (HOVER6, the orchestrator's ruling on M2);
+    // focus back counts nothing until the next move (a new rest starts the pulses again). `blur`: the window's own, not an
+    // element's (those do not bubble to a listener on the window outside the capture phase)
+    this._on(window, "blur", (e) => { if (e.target === window) { this._winBlur = true; wake(); } });
+    this._on(window, "focus", (e) => { if (e.target === window) this._winBlur = false; });
     // a 2D canvas whose context the GPU lost is blank when it comes back, until a frame draws it (the reader of PR #518)
     if (this.canvas) this._on(this.canvas, "contextrestored", () => this.requestFrame("context"));
     this._on(document, "visibilitychange", () => this.requestFrame("shown"));
@@ -25269,10 +25282,19 @@ class Component extends DCLogic {
     if (!this._graphInputOn() || e.type === "pointermove" && e.target !== this.canvas && !e.target.closest?.("[data-seat-star]")) { this._hover = null; return; }
     if (!this.cam || !this.nodes) return;
     const rect = this.canvas.getBoundingClientRect();
+    let star = null;
     if (e.type === "pointermove") {
       const x = e.clientX - rect.left, y = e.clientY - rect.top;
-      const a = (this._seatStarAnchors || []).find((a) => x >= a.roleX - 36 && x <= a.x + 22 && Math.abs(y - a.y) <= 22);
-      if (a) { this._hover = { idx: a.idx, t: this.now }; return; }
+      // a label's star box holds its pair's hover, and its light (HOVER6 L1: the light stays on the way to the star, as the
+      // name does; `star`: lit while the pointer is in that box, `_hoverLit`). `orb`: this hover came from the pair's own orb
+      // (a rest there, then the way to its star), carried along its box (below), which comes first where two boxes overlap
+      const h = this._hover, inBox = (a) => x >= a.roleX - 36 && x <= a.x + 22 && Math.abs(y - a.y) <= 22, A = this._seatStarAnchors || [];
+      star = (h && h.orb && A.find((a) => a.idx === h.idx && inBox(a))) || A.find(inBox) || null;
+      // `pt`: the pulses' clock, carried while the hover stays on this node (HOVER7, the reader's R3: a 1 px jitter is no new rest
+      // for the pulses; leaving and coming back is). `orb` passes on only from a MOUSE's hover (a touch tap writes one too: R1's
+      // sub-case). `p` (below): the node a press here selects, which the light must agree with (`_hoverLit`)
+      if (star) star = { idx: star.idx, t: this.now, m: e.pointerType == "mouse", x, y, s: this._pressSelects(star.idx), star: 1, orb: h && h.idx === star.idx && h.orb && h.m ? 1 : 0, pt: h && h.idx === star.idx && h.pt != null ? h.pt : this.now };
+      if (star && e.target !== this.canvas) { star.p = star.idx; star.btn = 1; this._hover = star; return; }   // on the star's own button: a press there is the pair's own
     }
     const scale = this.W / this.cam.vw;
     const wx = this.cam.cx + (e.clientX - rect.left - this.W / 2) / scale;
@@ -25293,7 +25315,67 @@ class Component extends DCLogic {
       const dx = n.x - wx, dy = ly(n) - wy, d2 = dx * dx + dy * dy;
       if (d2 < bd) { bd = d2; best = n.idx; }
     }
-    this._hover = best >= 0 ? { idx: best, t: this.now } : null;
+    // ...and WHERE A PRESS SELECTS, AN ORB IN REACH ON THE MAP WINS OVER A LABEL'S STAR BOX (HOVER2): the box starts 25 px left
+    // of the label, so it reaches back over its own orb and, zoomed in, over its neighbours', where a press picks the orb; a
+    // mouse resting on an orb there named another node and lit nothing. The box keeps its label's hover where no orb is in
+    // reach (the way to the star), and over a roll as before (no light there; a hovered move's name would meet the seat's own
+    // label and star, which never give way: map-names.spec.ts, "an orb under the mouse is named…").
+    // HOVER6 (the reader's M1 of PR #511): THE WAY FROM A HOVERED PAIR'S ORB TO ITS OWN STAR (~66 px right, ~20 below) passed
+    // within 28 px of other orbs, the hover moved to one, and the label and its star went before the pointer arrived:
+    // measured walking to it in 20 steps, a frame between, 29 of 30 pairs lost on the bare map zoomed in and 2 of 7 on
+    // Mount's page (dev: 0 of 30, 1 of 7). Two rules, each measured: (1) a hover that came from the pair's own orb keeps its
+    // box all the way (`orb`, as dev's box always did): the reader's first proposal alone, (2) below, still lost 21 of 30
+    // zoomed in, where the orbs are drawn large and the way crosses them; (2) anywhere else, an orb wins only where the
+    // pointer is ON ITS DRAWN SHAPE (`_nodeHalfW`, the bare silhouette at this frame's scale), not anywhere in the 28 px pick,
+    // so a mouse arriving on an orb a star box reaches over still lights it, as a press picks it (H12).
+    const onOrb = best >= 0 && Math.sqrt(bd) * scale <= this._nodeHalfW(this.nodes[best], scale, this._nodeK ?? 1, this._lodK ?? 1, true);
+    // (HOVER7, the reader's R1: in the box a press picks again, on its pointerup, with no box: the nearest orb in the 28 px, or
+    // none. That pick rides on the box's hover as `p`, and the pair is lit only where it is the pair: a node is lit only where a
+    // press would select it)
+    if (star && (star.orb || !onOrb || !this._pressSelects(best))) { star.p = best; this._hover = star; return; }
+    // (`m`, `x`, `y`: a MOUSE's rest, and where on the map it rests; `s`: a press there selected it when it came to rest. All
+    // read by the hover's light, `_hoverLit`)
+    const h0 = this._hover;
+    this._hover = best >= 0 ? { idx: best, t: this.now, m: e.pointerType == "mouse", x: e.clientX - rect.left, y: e.clientY - rect.top, s: this._pressSelects(best), orb: 1, pt: h0 && h0.idx === best && h0.pt != null ? h0.pt : this.now } : null;
+  }
+  // WHERE A PRESS ON THE MAP SELECTS (ESC2, and PR #513's M2, merged at v1.395.0): never beside a drawer that keeps (a session's
+  // deck, a checkpoint, a list run: `_keepDrawer`); else free roam and a reference page; the place the drawer showed, either
+  // half (not a hover's look, `by` 2); a board held before its first move (not a roll the drawer paused). Anywhere else a press
+  // leaves the roll, or, the drawer open, only closes the drawer. The tap router and the hover's light both ask it (HOVER2):
+  // so the drawer open over a live roll, or a drawer that keeps, lights nothing, as a press there selects nothing.
+  _pressSelects(i) { const sh = this._shownNode(); return !(this.deckShown && this._keepDrawer()) && (this._roam || !!sh && this._shown.by !== 2 && (i === sh.idx || i === sh.pi) || this.paused && !(this._paneAutoPaused && this.currentPos != null) && !this._played); }
+  // THE HOVER'S LIGHT (HOVER2; the owner, 5 Dec 2026: "i was referring to the highlight of the current node, like the bloom
+  // around it and edges that light up"). A MOUSE resting on a node lights it as the selected node is lit: its edges (the same
+  // pass, the same weights) and its bloom (the same resting glow), and nothing else. NOT the selected node's mark and rim:
+  // they are how the two tell apart when both are up (the selected one a solid, rimmed orb; the hovered one light alone).
+  // It is drawn, never stored: read each frame from `_hover`, and only while the orb is still under the pointer where it
+  // rested (the pick's 28 px, against the frame's own camera and lift), so it goes when the pointer leaves the orb, the map
+  // (`_updateHover`, `pointerleave`) or the camera carries the orb away; no lifter to forget (§6.5). Only where a press on it
+  // selects it (`_pressSelects`): never over a roll (ESC2: a press there leaves it, and the roll's own lights stay readable);
+  // never by touch (a tap's pointerup writes `_hover` too); never the node in focus, already lit; and only a rest that came
+  // where a press selects (`s`): a press or an Esc that leaves a roll shows the bare map unlit (ESC2), and the mouse's next
+  // move lights it. It never selects, stages, opens the article, moves the camera or the address, and sends nothing.
+  // THE WAY THE HOVER'S PULSE TRAVELS (HOVER3): from the main node `f` to the hovered `h`, along the map's own DIRECTED
+  // likelihoods (`_edgeW`: a position's moves, a move's landings), so it runs in the direction of play: one edge, or one move
+  // between (the likeliest), never through the pair's own tie; null when there is no such way (no pulse).
+  _hoverPath(f, h) {
+    const W = this._edgeW, NN = this.nodes.length, n = this.nodes[f];
+    if (!W || !n || h === n.pi || !this.rsAllowsIdx(h)) return null;
+    if (W.get(f * NN + h) > 0) return [f, h];
+    let best = null, bw = 0;
+    for (const t of this.adj[f] || []) { const w = (W.get(f * NN + t) || 0) * (W.get(t * NN + h) || 0); if (w > bw && this.rsAllowsIdx(t)) { bw = w; best = [f, t, h]; } }
+    return best;
+  }
+  _hoverLit(f, LY, sc) {
+    const h = this._hover, n = h && h.m && h.s && this.nodes[h.idx];
+    if (!n || h.idx === f || !this._rulesetMask()[h.idx] || !this._pressSelects(h.idx)) return -1;   // (HOVER6 L2a: a node the ruleset no longer draws)
+    if (h.star && h.p !== h.idx) return -1;   // (HOVER7 R1: in its star box, lit only where a press picks the pair, or on its star)
+    // on the orb as this frame draws it (the pick's 28 px), or on its label's star button, in that box as the last frame drew it
+    // (a press on the star is the pair's own: its list menu). HOVER6's L1 kept the pair lit anywhere in its box; HOVER7's R1 lights
+    // it only where a press selects it, so the label's stretch of the way to the star is dark, the name and the star staying
+    const near = h.btn ? (this._seatStarAnchors || []).some((a) => a.idx === h.idx && h.x >= a.roleX - 36 && h.x <= a.x + 22 && Math.abs(h.y - a.y) <= 22)
+      : Math.hypot((n.x - this.cam.cx) * sc + this.W / 2 - h.x, (LY(n) - this.cam.cy) * sc + this.H / 2 - h.y) < 28;
+    return near ? h.idx : -1;
   }
   sbOffset() { const w = this.W || (this.wrapRef.current ? this.wrapRef.current.clientWidth : 1200); return w <= 640 ? 0 : 360; }
   attachInput() {
@@ -25545,7 +25627,9 @@ class Component extends DCLogic {
             // the close that follows gives back no pause the drawer took (dev: the staged board held, the drawer open beside it);
             // (d) a HOVER's look (`ngHoverLook`, by 2) is not a place shown: it lights only because the drawer holds the clock, and
             // a press on the orb a resting mouse had named filed the roll (live-roll-drawer-press.spec.ts).
-            if (!this._roam && !(spent > 1 && this.deckShown) && !(sh && this._shown.by !== 2 && (this._hover.idx === sh.idx || this._hover.idx === sh.pi)) && !(this.paused && !(this._paneAutoPaused && this.currentPos != null) && !this._played)) { if (!spent && !this.deckShown) this._tapBackground(); }
+            // (dev's test, the same terms: `_pressSelects` is ESC2's rule as one method, which the hover's light asks too, HOVER2;
+            // a film's spent press beside the drawer is the press's own and stays here)
+            if (!(spent > 1 && this.deckShown) && !this._pressSelects(this._hover.idx)) { if (!spent && !this.deckShown) this._tapBackground(); }
             else {
               if (e.type === "pointerup") this._trackExplore(this._hover.idx, "graph");
               if (pane()) this._paneAutoPaused = false;
@@ -25561,6 +25645,11 @@ class Component extends DCLogic {
     };
     el.addEventListener("pointerup", end); el.addEventListener("pointercancel", end);
     el.addEventListener("pointerleave", () => { this._hover = null; });
+    // ...and AN ELEMENT THAT COMES UNDER A STILL POINTER inside the wrap (a card, a menu, a sheet) ends the hover as a move onto
+    // it would (HOVER6, the reader's L3 of PR #511): no move comes, only the browser's own boundary events, and the light and
+    // the pulse ran on beneath it (measured: a box mounted over the lit node, 3 s later still lit and pulsing, the map awake).
+    // A label's star keeps its pair (`_updateHover`'s rule for a move).
+    el.addEventListener("pointerover", (e) => { if (this._hover && e.target !== this.canvas && !e.target.closest?.("[data-seat-star]")) { this._hover = null; this.requestFrame("input"); } });
     el.addEventListener("wheel", (e) => {
       if (!this._graphInputOn()) { this._cancelGraphInput(); return; }
       if (this._landTarget(e.target)) return;
@@ -25883,6 +25972,7 @@ class Component extends DCLogic {
     const lift = nodeK * kLOD;
     const LY = (n) => (n.z ? n.y + n.z * n.h * (1 - lift) : n.y);
     this._LY = LY;   // ONE definition — `pairMid` reads the same lift the frame just drew with
+    const hv = this._lastHoverLit = this._hoverLit(drawFocus, LY, scale);   // the node a resting mouse lights (HOVER2), published
     // ONE ruleset mask for the whole frame, hoisted out of six enumerations below. Reading it per
     // pass rather than per node is the difference between a filter and a stutter at ~1500 nodes.
     const rsOk = this._rulesetMask();
@@ -26034,7 +26124,7 @@ class Component extends DCLogic {
     if (this.adj && this.alpha > 0.05) {
       const NN = this.nodes.length;
       const lit = [];
-      if (drawFocus >= 0) lit.push(drawFocus);
+      for (const fi of [drawFocus, hv]) if (fi >= 0) lit.push(fi);   // ...and a resting mouse's node, the same pass (HOVER2)
       for (const li of lit) {
         const cn = this.nodes[li]; if (!cn || !this.adj[li]) continue;
         const mw = (this._maxW && this._maxW[li]) || 0;
@@ -26049,6 +26139,38 @@ class Component extends DCLogic {
           ctx.strokeStyle = g2;
           ctx.beginPath(); ctx.moveTo(cn.x, cn.y); ctx.lineTo(o.x, o.y); ctx.stroke();
         }
+      }
+    }
+    // THE HOVER'S PULSE (HOVER3; the owner, 7 Dec 2026: "a pulse of signals from the main position to this position ... every
+    // few seconds ... like this dashed line that moves from the inbound to the outbound node"). While a resting mouse lights a
+    // node (`hv`) and the main node is lit (`drawFocus`: the selected node, or where you stand), a dashed stretch travels the
+    // way from it to the hovered one (`_hoverPath`) every few seconds, on the lines the edges pass draws above (their stored
+    // y), so a hover reads "from here, that way" where its colours are close to the selection's. None without such a way, and
+    // nothing to compute when nothing is hovered. Reduced motion: the way drawn still and dashed. Timed from the rest
+    // (`_hover.t`), first 0.35 s after it, then every 2.6 s, 1.1 s along; published for the specs (`_lastHoverPulse`).
+    const hp = hv >= 0 && drawFocus >= 0 && this._hoverPath(drawFocus, hv);
+    this._lastHoverPulse = null;
+    if (hp) {
+      // (HOVER6) still under reduced motion, after NG_HOVER_PULSES pulses of this rest, and in a window that lost focus
+      const t0 = this._hover.pt ?? this._hover.t ?? 0, age = this.now - t0 - 0.35, P = hp.map((i) => this.nodes[i]), seg = [];   // (`pt`: HOVER7 R3)
+      const still = this._reducedMotion() || age >= (NG_HOVER_PULSES - 1) * 2.6 + 1.1 || !!this._winBlur;
+      let L = 0; for (let i = 1; i < P.length; i++) L += seg[i - 1] = Math.hypot(P[i].x - P[i - 1].x, P[i].y - P[i - 1].y);
+      const k = still ? 1 : age >= 0 && age % 2.6 < 1.1 ? age % 2.6 / 1.1 : -1;
+      this._lastHoverPulse = { path: hp, k: still ? null : k };
+      // (SLEEP1) a waker by name: live while a pulse travels; between two, asleep, its timer set for the next (reduced motion
+      // draws the way still: nothing to wake for). The next starts at the rest + 0.35 s + a whole number of 2.6 s.
+      if (!still) { if (k >= 0) this._live("hoverpulse"); else this._due(t0 + 0.35 + (age < 0 ? 0 : Math.ceil(age / 2.6) * 2.6), "hoverpulse"); }
+      if (k >= 0 && L > 0) {
+        const len = L * 0.3, s1 = still ? L : Math.min(L, k * (L + len)), s0 = still ? 0 : Math.max(0, k * (L + len) - len);
+        const at = (d) => { let i = 0; while (i < seg.length - 1 && d > seg[i]) d -= seg[i++]; const f = seg[i] ? Math.min(1, d / seg[i]) : 0; return { i, x: P[i].x + (P[i + 1].x - P[i].x) * f, y: P[i].y + (P[i + 1].y - P[i].y) * f }; };
+        const a = at(s0), b = at(s1);
+        ctx.save();
+        ctx.setLineDash([7 / scale, 5 / scale]); ctx.lineDashOffset = still ? 0 : -this.now * 36 / scale;
+        ctx.lineWidth = 2.2 / scale;
+        ctx.strokeStyle = this.rgba(this._mapColor(P[P.length - 1]), (still ? 0.6 : 0.95 * Math.min(1, 4 * k, 4 * (1 - k))) * A);
+        ctx.beginPath(); ctx.moveTo(a.x, a.y); for (let i = a.i + 1; i <= b.i; i++) ctx.lineTo(P[i].x, P[i].y); ctx.lineTo(b.x, b.y); ctx.stroke();
+        ctx.restore();
+        Object.assign(this._lastHoverPulse, { from: [a.x, a.y], to: [b.x, b.y] });
       }
     }
     // edge anticipation: the chosen edge brightens + tightens before the pulse launches
@@ -26367,12 +26489,13 @@ class Component extends DCLogic {
     // arrival bloom, which means the bloom no longer decays to zero at 1.9s — it decays INTO
     // this, so there is no cliff and no stale state. And it DRAINS into the pulse on departure
     // exactly as the halo did, which is what covers the marker's own cut at `!this.pulse`.
-    if (drawFocus >= 0 && this.nodes[drawFocus]) {
-      const cur = this.nodes[drawFocus];
+    // ...AND A RESTING MOUSE'S NODE WEARS THE SAME GLOW (HOVER2, `_hoverLit`), without the focus's mark and rim above
+    for (const fi of [drawFocus, hv]) if (fi >= 0 && this.nodes[fi]) {
+      const cur = this.nodes[fi];
       const pu = this.pulse;
       let dep = 1;
       if (pu && !pu.done) {
-        dep = pu.path && pu.path[0] === drawFocus
+        dep = pu.path && pu.path[0] === fi
           ? Math.max(0, 1 - (pu.seg + (pu.t || 0)) * 1.4)   // leg 1: stream it into the light
           : 0;                                              // later legs: the light has left
       }
@@ -26781,7 +26904,7 @@ class Component extends DCLogic {
       const heldStar = this._seatStarButtons && [...this._seatStarButtons.values()].find((b) =>
         b === this._pickAnchor || b.matches(":hover, :focus-visible"));
       const _hovNode = heldStar ? this.nodes[Number(heldStar.getAttribute("data-seat-star"))]
-        : (this._hover && this._hover.idx >= 0 && this._within(this._hover.t || 0, 0.5))
+        : (this._hover && this._hover.idx >= 0 && (this._hover.idx === hv || this._within(this._hover.t || 0, 0.5)))   // (named for as long as it is lit, HOVER2; else 0.5 s, its wake due then, SLEEP1)
           ? this.nodes[this._hover.idx] : this._shownNode() || (cz && cz.n);   // ...else the place "Show on the map" showed (L3, `_showPlace`), else an open cloze's (L2b S2, `_czAt`)
       if (drawFocus >= 0 && !this.pulse) {
         const n = this.nodes[drawFocus];
