@@ -65,6 +65,9 @@ const NG_LAND_ANSWER_STEPS = Object.freeze([
 // The option tray's own horizontal inset, both ends (`updateUiShift` writes it; the pane's reserve is
 // added on the left only). The template's inline 24px is the same value for the first paint.
 const NG_TRAY_INSET = 24;
+// THE DRAWER'S FIRST OPEN WAITS FOR ITS FOOT'S RULES (v1.392.0, D2; `applyDeckVisibility`, `_footShow`), at most this long: a
+// load of belt-art.js that has not answered by then shows the drawer anyway, its foot styled when the load lands
+const NG_FOOT_WAIT_MS = 4000;
 // The drawer search draws its first 40 rows on a keystroke and the rest as the list scrolls (`_renderSearch`, v1.257.0).
 // Pinned by e2e/journeys/search-rank.spec.ts, which also holds the per-keystroke budget this was sized for.
 const NG_SEARCH_PAGE = 40;
@@ -4261,7 +4264,13 @@ class Component extends DCLogic {
       if (this._kbNav) setTimeout(() => { try { if (restore && restore.focus) restore.focus(); } catch (e) {} }, 0);
     }
     const panel = this.drillRef.current;
-    if (panel) { panel.style.display = open ? "flex" : "none"; panel.style.pointerEvents = open ? "auto" : "none"; }
+    // THE FIRST OPEN WAITS FOR THE FOOT'S RULES (D2, `_footShow`): laid out, not shown, no presses (`data-foot-wait`, helmet.html),
+    // while belt-art.js is on its way (asked here: the foot wears the belt too); with no load to wait for (its retries spent) it
+    // shows at once
+    if (open) this._ensureBeltArt();
+    const held = !!(open && !this._beltArt && this._beltArtLoad && !this._footLate);
+    if (held && !this._footHeld) this._footHeld = setTimeout(() => this._footShow(1), NG_FOOT_WAIT_MS);
+    if (panel) { panel.style.display = open ? "flex" : "none"; panel.style.pointerEvents = open ? "auto" : "none"; panel.toggleAttribute("data-foot-wait", held); }
     // a phone's drawer takes the screen: its star goes with the names (`covered` in draw()); a desktop's keeps it (`_syncSeatStars`)
     if (open && this.isMobile()) this._syncSeatStars([]);
     // the drill pill is DELETED (v1.99.0) — the share cue is a standalone conditional
@@ -4278,7 +4287,7 @@ class Component extends DCLogic {
     if (open !== wasShown && this.renderChallengeCue) this.renderChallengeCue(); // cue removal hook (the cue itself is retired)
     // today's numbers, fresh on every open: the dot, the guest's link and the slab's line (only the line: the slab's plan status
     // is `_paintTrain`'s, from the list's render and `_refreshGameplanUI`, so reopening on a study surface asks the planner nothing)
-    if (open) { this._paintBadge(); this._paintGoal(); this._ensureBeltArt(); }   // the foot's belt is on screen now (v1.392.0)
+    if (open) { this._paintBadge(); this._paintGoal(); }   // (the foot's belt and rules were asked above, v1.392.0)
     this._layoutPane();
     this.updateUiShift(0);
     this.forceUpdate();
@@ -9913,12 +9922,32 @@ class Component extends DCLogic {
     if (this._beltArtLoad || n > 3 || this.__ngDestroyed || typeof window === "undefined" || !this.wrapRef?.current) return;
     this._beltArtLoad = import(this._appAsset("belt-art.js") + (n ? "&retry=" + n : "")).then((m) => {
       if (this.__ngDestroyed) return;
-      this._beltArt = m; this._paintYou(); this._paintGoal();
+      // ITS STYLESHEET FIRST (D1 + D2, belt-art.css): written once a page (a remounted app finds it; `spa-preserve` keeps it
+      // through Quartz's head patch), before the drawing goes in, so the belt and its tag are never drawn unstyled
+      if (!document.getElementById("ng-belt-css")) { const st = document.createElement("style"); st.id = "ng-belt-css"; st.setAttribute("spa-preserve", ""); st.textContent = m.NG_BELT_CSS; document.head.appendChild(st); }
+      this._beltArt = m; this._paintYou(); this._paintGoal(); this._footShow();
       // A BLACK BELT'S NUMBER FROM THE START (the owner's Q8 a, 8 Dec): black wears its number on the tag, so its row is read
       // now, the drawing's moment (after the first hand, or the first press or key: never on the boot path), not only when the
       // drawer first opens; a reading already in hand is kept. Early (the game not in yet), `_syncBelt` asks once more.
       if (this._beltBlack() && !this._beltReading) this._askBeltRow();
-    }).catch((error) => { this._beltArtLoad = null; this._beltArtTries = n + 1; console.warn("[belt] the drawing could not load", error); });
+    }).catch((error) => { this._beltArtLoad = null; this._beltArtTries = n + 1; console.warn("[belt] the drawing could not load", error); this._footShow(1); });
+  }
+  /**
+   * THE DRAWER'S FIRST OPEN WAITS FOR ITS FOOT (v1.392.0, D2; the BELT BYTES ruling, 9 Dec: "the first drawer open waits for the
+   * sheet, no unstyled foot"). The foot's rules are belt-art.css, inside belt-art.js. An open before they are in (`_beltArt`
+   * unset) is an open in every way but one: the drawer is laid out, the game paused, its body built, the keys and the focus
+   * handed over, but the panel is not shown and takes no press (`applyDeckVisibility`: opacity 0, no pointer events) until
+   * this ends the wait. Every way of opening passes there (the logo, the search, the map's player and play, "/" and Cmd/Ctrl+K,
+   * a hub or a share link opening it at boot, an early press honoured), so none can show the foot unstyled; Esc, or the
+   * drawer shut, ends it as it ends an open. The wait ends when the module lands (its rules written, then this), when its load
+   * fails (`late`: shown at once, unstyled until the retry the open asks for lands), or after NG_FOOT_WAIT_MS (`late`, the
+   * timer `_footHeld` holds). Late is for the rest of the visit: a later open does not wait again.
+   */
+  _footShow(late) {
+    if (!this._footHeld || this.__ngDestroyed) return;
+    clearTimeout(this._footHeld); this._footHeld = 0;
+    if (late) this._footLate = 1;
+    if (this.deckShown) this.applyDeckVisibility();
   }
   /**
    * THE CORNER IS ITS OWN UNLESS SOMETHING ELSE TAKES IT (#11): every frame (`updateUiShift`), with the drawer shut, the seat is

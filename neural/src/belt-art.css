@@ -1,0 +1,81 @@
+/* THE BELT DRAWN AND THE DRAWER'S FOOT, DEFERRED (v1.392.0; the BELT BYTES ruling, 9 Dec: "the belt must give bytes back before
+   it can merge. Do D1 and D2"). These rules left helmet.html's eager <style>: the build (neural/build/build.mjs) strips this
+   file's comments, minifies it and writes it INTO app/belt-art.js (`NG_BELT_CSS`, an esbuild `define`), and the app writes it
+   once as `<style id="ng-belt-css" spa-preserve>` the moment that module lands (`_ensureBeltArt`), before it draws anything.
+   One request: the foot's avatar needed belt-art.js already. The build checks both halves (these selectors in belt-art.js,
+   none of them in neural.css), as it does for reading.css.
+   D1, THE BELT DRAWN (the second half below): everything here styles the drawing and its tag (`ngBeltArtHTML`), which exist
+   only once belt-art.js has landed, so nothing they style is ever on screen without them.
+   D2, THE DRAWER'S FOOT (the first half): the foot is in the drawer from boot, shut. THE FIRST OPEN WAITS FOR THESE RULES: until
+   they are in, an opened drawer is laid out but not shown (opacity 0, no presses: `applyDeckVisibility`), and it shows the
+   moment they land (`_footShow`). The module is asked for after the first hand, on the first press or key, and at the open
+   itself, so the wait is usually none. A failed load shows the drawer at once, and a load that has not answered within
+   NG_FOOT_WAIT_MS shows it then: either way the foot is styled late, when a later load lands (the open's own retry).
+   The order of the rules is theirs in helmet.html; they now come after every eager rule, and the computed styles of the foot
+   and the avatars were compared with the build before the move (e2e/journeys/belt-sheet.spec.ts). */
+  .ng-acctwrap{flex:none;display:flex;flex-direction:column;gap:var(--ng-you-gap);padding:8px var(--ng-you-x) var(--ng-you-pb);border-top:1px solid rgba(150,170,210,.1);background:rgba(15,17,30,.35);}
+  .ng-acctwrap button{margin:0;font-family:"Plus Jakarta Sans",sans-serif;-webkit-tap-highlight-color:transparent;}
+  /* the goal slab (#10, #34): the line, a stitched thread in the belt's colour (green once the goal is met), the play (#29) */
+  .ng-goal-go{position:relative;display:flex;align-items:flex-end;gap:10px;width:100%;height:var(--ng-slab);padding:0 5px 5px 12px;border:1px solid rgba(150,170,210,.14);border-radius:12px;background:rgba(255,255,255,.035);color:inherit;text-align:left;cursor:pointer;transition:border-color .15s,background-color .15s;}
+  .ng-goal-go:hover{border-color:rgba(158,163,255,.4);background:rgba(255,255,255,.05);}
+  .ng-goal-txt{flex:1;min-width:0;align-self:center;display:flex;flex-direction:column;gap:6px;}
+  .ng-goal-line{display:block;font:500 13px/16px "Plus Jakarta Sans",sans-serif;font-variant-numeric:tabular-nums;color:#9aa2bd;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .ng-goal-line b{font-weight:700;color:#f4f6fb;}
+  .ng-goal-thr{position:relative;display:block;height:3px;border-radius:2px;background:rgba(255,255,255,.07);overflow:hidden;}
+  .ng-goal-thr>i{position:absolute;left:0;top:0;bottom:0;width:var(--goal,0%);border-radius:2px;background:repeating-linear-gradient(90deg,rgba(0,0,0,.38) 0 1.5px,transparent 1.5px 3.5px) 0 1px/100% 1px repeat-x,var(--belt,#e6e2d6);transition:width .4s ease;}
+  .ng-goal[data-belt="black"] .ng-goal-thr>i{background:repeating-linear-gradient(90deg,rgba(255,255,255,.45) 0 1.5px,transparent 1.5px 3.5px) 0 1px/100% 1px repeat-x,var(--belt);box-shadow:inset 0 0 0 .5px rgba(255,255,255,.25);}
+  .ng-goal[data-met] .ng-goal-thr>i{background:repeating-linear-gradient(90deg,rgba(0,0,0,.3) 0 1.5px,transparent 1.5px 3.5px) 0 1px/100% 1px repeat-x,#7ee0a8;box-shadow:none;}
+  .ng-goal-play{flex:none;width:34px;height:34px;display:grid;place-items:center;color:#cbd4e6;transition:color .15s;}
+  .ng-goal-go:hover .ng-goal-play{color:#fff;}
+  .ng-goal-play svg{display:block;margin-left:1px;width:20px;height:20px;}
+  .ng-goal-play path{fill:none;stroke:currentColor;stroke-width:1.7;stroke-linejoin:round;}
+  /* while Master the game is open (#44, #46): the drill foot's own background, and a line that steps down instead of cutting */
+  .ng-goal[data-practicing] .ng-goal-go{background:linear-gradient(rgba(15,17,30,.55),rgba(15,17,30,.55)),#191d31;}
+  /* A SHORT PHONE WHILE A CARD IS OPEN (the owner's Q5 a, 8 Dec): under 700 px tall (APTS-R4: the real p10 is 631) at a phone's
+     width (`isMobile`, 640 px), the foot is the slab alone while a card is open on Master the game's page (the page wears
+     `data-master-card`, PUX1's `ngMasterCard`; its list behind ≡ is no card), and you come back when it folds (≡, or the
+     slab's press, which is the practice branch's) */
+  @media (max-width:640px) and (max-height:699px){[data-practice-page]:has([data-master-card]) [data-you-row]{display:none;}}
+  /* you, the drawer's last row: the badge (the belted avatar and the name; it opens the menu), the guest's link, the cog */
+  .ng-you{position:relative;display:flex;align-items:center;gap:10px;height:var(--ng-you-row);min-width:0;}
+  .ngAcctChip{flex:1;min-width:0;height:var(--ng-you-row);display:flex;align-items:center;gap:10px;padding:0;border:0;border-radius:12px;background:transparent;color:inherit;text-align:left;cursor:pointer;}
+  .ngAcctChip:hover .ng-badge-av{filter:brightness(1.1);}
+  .ng-badge-who{flex:1;min-width:0;display:flex;flex-direction:column;justify-content:center;}
+  .ng-you[data-cta] .ng-badge-who{padding-bottom:17px;}
+  .ng-badge-who b{display:block;max-width:100%;font:700 14px/18px "Plus Jakarta Sans",sans-serif;color:#f0f2fa;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .ngAcctChip .ph-no-capture{pointer-events:none;}
+  /* the guest's link under his name (#10): "Log in", or the gold "Save" once he has something here; a 44 px target */
+  .ngSignupCta{position:absolute;left:calc(var(--ng-you-row) + 10px);top:25.5px;height:16px;padding:0;border:0;border-radius:4px;background:none;font:650 12px/16px "Plus Jakarta Sans",sans-serif;color:#a9b6ff;cursor:pointer;text-underline-offset:2px;}
+  .ngSignupCta:hover{text-decoration:underline;}
+  .ngSignupCta[data-cta="save"]{color:#e9cf98;}
+  .ngSignupCta::after{content:"";position:absolute;left:50%;top:50%;width:max(calc(100% + 8px),44px);height:44px;transform:translate(-50%,-50%);}
+  .ng-you-cog{position:relative;flex:none;width:34px;height:34px;display:grid;place-items:center;padding:0;border:0;border-radius:10px;background:none;color:#c7cde0;cursor:pointer;transition:background-color .15s,color .15s;}
+  .ng-you-cog::after{content:"";position:absolute;inset:-5px;}
+  .ng-you-cog:hover{background:rgba(255,255,255,.06);color:#f0f2fa;}
+  .ng-you-cog svg{width:18px;height:18px;display:block;}
+  :is(.ng-goal-go,.ngAcctChip,.ngSignupCta,.ng-you-cog):focus-visible{outline:2px solid #9ea3ff;outline-offset:2px;}
+  .ng-acctwrap>[data-save-line]{margin:0;}
+
+/* THE BELT DRAWN (#89; D1): the belt round the disc's bottom, in SVG over it, and a black belt's number on a red tag inside the
+   48 px box (#37). Both class vocabularies are styled, #89's and the knot generator's, so swapping the knot needs no CSS. The
+   stripes are one attribute (`data-stripes`): the slots up to it are white tape, the rest a ghost; black has no slots. */
+  .ng-belt-art{position:absolute;z-index:3;left:0;top:0;width:48px;height:56px;overflow:visible;pointer-events:none;filter:drop-shadow(0 1.1px 1.1px rgba(0,0,0,.6)) drop-shadow(0 0 .4px rgba(0,0,0,.45));}
+  .ng-belt-art .cl{fill:var(--belt,#e6e2d6);}
+  .ng-belt-art .st{fill:none;stroke:rgba(0,0,0,.17);stroke-width:.32;stroke-dasharray:.85 .55;}
+  .ng-you-av:not([data-belt="white"]) .ng-belt-art .st{stroke:rgba(255,255,255,.15);}
+  .ng-belt-art .bk{fill:rgba(0,0,0,.2);}
+  .ng-belt-art :is(.hl,.khl){fill:none;stroke:rgba(255,255,255,.55);stroke-width:.45;stroke-linecap:round;}
+  .ng-belt-art .cr{fill:none;stroke:rgba(0,0,0,.3);stroke-width:.5;stroke-linecap:round;}
+  .ng-belt-art .ksh{fill:#000;opacity:.42;}
+  .ng-belt-art .kl{fill:#fff;opacity:.26;}
+  .ng-you-av:not([data-belt="white"]) .ng-belt-art .kl{opacity:.16;}
+  .ng-belt-art .kd{fill:#000;opacity:.2;}
+  .ng-belt-art .kin{fill:#000;}
+  .ng-belt-art .ke{fill:none;stroke:rgba(0,0,0,.42);stroke-width:.32;stroke-linejoin:round;}
+  .ng-belt-art .slv{fill:#141418;}
+  .ng-you-av[data-belt="black"] .ng-belt-art .slv{fill:#b3262d;}
+  .ng-belt-art .sp{fill:rgba(241,237,226,.1);}
+  .ng-you-av[data-stripes="1"] .sp1,.ng-you-av[data-stripes="2"] :is(.sp1,.sp2),.ng-you-av[data-stripes="3"] :is(.sp1,.sp2,.sp3),.ng-you-av[data-stripes="4"] .sp{fill:#f1ede2;}
+  .ng-you-av[data-belt="black"] .ng-belt-art .sp{display:none;}
+  .ng-belt-tag{display:none;position:absolute;z-index:5;left:24px;top:38px;height:11px;padding:0 2px;border-radius:2.5px;background:#b8282f;color:#fff;font:700 8.5px/11px "Plus Jakarta Sans",sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap;box-shadow:0 1px 2px rgba(0,0,0,.55),inset 0 0 0 .5px rgba(255,255,255,.2);pointer-events:none;}
+  .ng-you-av[data-tag] .ng-belt-tag{display:block;}
