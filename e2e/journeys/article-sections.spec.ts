@@ -386,10 +386,12 @@ const tocCanvasGeometry = (page: Page, needLabel = true) => page.evaluate((needL
   const label = group || (rich && rich.big && rich.idx === n.idx ? rich : null)
   if (!label && needLabel) throw Error('The current node must have a drawn label')
   const ctx = document.createElement('canvas').getContext('2d')!, fam = a._displayFam || "'Space Grotesk'"
-  const rows = !label ? [] : group ? [[group.main, group.nameY, group.namePx, 700], [group.qual, group.qualY, 11.5, 600], [group.sub, group.subY, 12, 700]]
-    : [[rich.name, rich.nameY, rich.namePx, 700], [rich.qual, rich.qualY, 11.5, 600], [rich.kicker.toUpperCase(), rich.roleY, 11, 700]]
-  const labels = !label ? [] : rows.filter(([text]) => text).map(([text, y, size, weight]) => {
-    ctx.font = `${weight} ${size}px ${fam}, sans-serif`
+  // UXLAB #87: the role line is measured at the font and spacing the frame published (x1.3, 800, letter-spaced on the focus)
+  const f = (weight: number, size: number) => `${weight} ${size}px ${fam}, sans-serif`
+  const rows = !label ? [] : group ? [[group.main, group.nameY, f(700, group.namePx)], [group.qual, group.qualY, f(600, 11.5)], [group.sub, group.subY, group.subFont, group.subLs]]
+    : [[rich.name, rich.nameY, f(700, rich.namePx)], [rich.qual, rich.qualY, f(600, 11.5)], [rich.kicker.toUpperCase(), rich.roleY, rich.roleFont, rich.roleLs]]
+  const labels = !label ? [] : rows.filter(([text]) => text).map(([text, y, font, ls]) => {
+    ctx.font = font as string; (ctx as any).letterSpacing = ls || '0px'
     const m = ctx.measureText(text as string)
     return { left: label.ox - m.actualBoundingBoxLeft, right: label.ox + m.actualBoundingBoxRight,
       top: y - m.actualBoundingBoxAscent, bottom: y + m.actualBoundingBoxDescent, text }
@@ -485,7 +487,9 @@ test('current node stays centred while the native article crosses it at every wi
 for (const viewport of [{ width: 1440, height: 900 }, { width: 1152, height: 900 }, { width: 1024, height: 768 }, { width: 768, height: 1024 }, { width: 390, height: 844 }]) {
   // STALE CONTRACT (D-338, owner): no header names Questions or Moves and the index has no eyes.
   // Each closes with its own ✕ and leaves a legible label that names the surface it reopens.
-  // The index heading reads role first, one phrase (reversing D-331 N1).
+  // CLAIM CHANGED: UXLAB #92, #94, #95 (owner, 2026-12-04), reversing D-338's "role first, one phrase": the index heading reads the
+  // NAME first, then its seat in the graph's own word (`seatWord`: Finishing/Escaping on a submission) as a quieter italic, and the
+  // origin as a small subtitle line under both; an alias is not shown there.
   // STALE CONTRACT (D-355, U9 b and U11): the index sits LEFT of the column; where it shows, a closed part
   // leaves no label in the content and its index row (closed, with its eye) reopens it. Without the index
   // the compact label keeps its 44px target, its contrast and the surface it names.
@@ -495,8 +499,19 @@ for (const viewport of [{ width: 1440, height: 900 }, { width: 1152, height: 900
     await expect(page.locator(READY)).toBeVisible()
     await j.readerLayoutSettled()
     await expect(page.locator('[aria-label="Reading perspectives"]')).toHaveCount(0)
-    await expect(page.locator('.ng-reader-toc h2')).toHaveText('Escaping Loop Choke from Half Guard')
-    expect(await page.locator('.ng-reader-toc h2 small').evaluate(e => getComputedStyle(e).display), 'the qualifier stays in the phrase').toBe('inline')
+    await expect(page.locator('.ng-reader-toc h2')).toHaveText('Loop Choke Escaping from Half Guard')
+    const head = await page.locator('.ng-reader-toc h2').evaluate(h => {
+      const em = h.querySelector('em.ng-reader-role')!, small = h.querySelector('small.ng-reader-from')!, cs = (e: Element) => getComputedStyle(e)
+      const box = (e: Element) => e.getBoundingClientRect()
+      return { name: h.firstChild!.textContent, role: em.textContent, from: small.textContent,
+        roleFace: [cs(em).fontStyle, cs(em).fontWeight, cs(em).fontSize, cs(em).fontFamily.split(',')[0], cs(em).color],
+        fromFace: [cs(small).display, cs(small).fontWeight, cs(small).fontSize, cs(small).color], nameFace: [cs(h).fontSize, cs(h).fontFamily.split(',')[0]],
+        under: box(small).height ? box(small).top >= box(em).bottom - 1 : null }
+    })
+    expect(head, 'the name leads; the seat is a quieter italic in the graph\'s word; the origin is its own small line').toMatchObject({
+      name: 'Loop Choke ', role: 'Escaping', from: 'from Half Guard', nameFace: ['16px', '"Space Grotesk"'],
+      roleFace: ['italic', '500', '12.5px', '"Plus Jakarta Sans"', 'rgb(163, 172, 198)'], fromFace: ['block', '500', '10.5px', 'rgb(143, 152, 181)'] })
+    if (viewport.width >= 1350) expect(head.under, 'the origin is a line under the name and its seat').toBe(true)
     // U104, U108 a (owner, 2026-11-09, as built): the index reads as the screen does, Moves, the question, the video, the article.
     // v1.253.0 (owner, 2026-11-09): "it's just Video on the index right?"
     expect((await page.locator('.ng-reader-toc-row a').allTextContents()).slice(0, 4)).toEqual(['Moves', 'Questions', 'Video', 'How it works'])
@@ -590,7 +605,7 @@ for (const viewport of [{ width: 1440, height: 900 }, { width: 1152, height: 900
     await page.mouse.click(other.x, other.y)
     await j.advance(6000)
     await expect(page.locator(READY)).toHaveAttribute('data-reader-path', LOOP.replace('/Defender', '/Attacker'))
-    await expect(page.locator('.ng-reader-toc h2')).toHaveText('Attacking Loop Choke from Half Guard')
+    await expect(page.locator('.ng-reader-toc h2')).toHaveText('Loop Choke Finishing from Half Guard')   // UXLAB #92: the graph's word
     expect(await state(page)).toMatchObject({ played: false, misses: 0 })
     expect(await page.evaluate(() => {
       const a = (window as any).__neural;

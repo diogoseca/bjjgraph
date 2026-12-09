@@ -43,11 +43,14 @@
   [data-reader-pending]{visibility:hidden!important;}
   .ng-logo,.ng-search{transition:background .14s,color .14s;filter:drop-shadow(0 1px 3px rgba(0,0,0,.7));}
   .ng-logo:hover,.ng-search:hover{background:rgba(255,255,255,.07)!important;color:#fff!important;}
-  /* v1.254.0: the legend's key shows on the map alone, and the win bar steps aside for the index (updateUiShift, the one writer).
+  /* v1.254.0: the legend's key shows on the map alone; the win bar steps aside under the column (WINBAR1; updateUiShift, the one writer).
      Hidden, never removed: visibility takes each out of hit-testing and the accessibility tree, and the bar keeps its one painter.
      The key's !importants outrank its inline opacity (the hand's fade) and its inline .6s transition. */
   .ng-legendkey[data-away]{opacity:0!important;visibility:hidden;transition:opacity .3s ease,visibility 0s .3s!important;}
   .ng-winbar{transition:opacity .3s ease;}
+  /* UXLAB #9, #35: the KEY, its first seconds on the page over, fades for .6s and is then hidden for the visit (`data-gone`; after
+     the rule above, so its .6s wins). PR #513's M3: only the key. The win bar is information, not legend, and keeps its own rules */
+  .ng-legendkey[data-gone]{opacity:0!important;visibility:hidden;transition:opacity .6s ease-in,visibility 0s .6s!important;}
   .ng-winbar[data-away]{opacity:0;visibility:hidden;transition:opacity .3s ease,visibility 0s .3s;}
   @keyframes ngSpin{to{transform:rotate(360deg);}}
   @keyframes ngCardIn{from{opacity:0;transform:translateY(8px);}to{opacity:1;transform:translateY(0);}}
@@ -122,7 +125,6 @@
   [data-save-line="belt"]{margin:0 12px 10px 41px;}
   [data-save-line="list"]{margin:2px 12px 8px 22px;}
   [data-save-line="done"]{margin:0 0 14px;}
-  [data-save-line="badge"]{flex-basis:100%;margin:0 0 4px;}
   /* the badge's menu, portaled to the root above the badge; the small line carries the secondary links */
   .ng-account-menu{position:absolute;right:0;bottom:calc(100% + 10px);width:236px;flex-direction:column;background:linear-gradient(180deg,rgba(26,30,52,.99),rgba(18,21,38,.99));border:1px solid rgba(130,150,190,.22);border-radius:14px;box-shadow:0 14px 44px rgba(0,0,0,.55);padding:5px;animation:ngCardIn .18s ease both;}
   /* LEGAL3 (v1.264.0): the legal boxes (openLegal). Head, text, footer: the text scrolls between them, so "Extended version" and the
@@ -292,13 +294,14 @@
     .ng-optionrow:not([data-flush]){padding-left:12px!important;padding-right:12px!important;}
     .ng-legendkey{display:none!important;}
     .ng-winbar{width:104px!important;}
-    .ng-legend{left:14px!important;bottom:27px!important;gap:0!important;}
+    .ng-legend{right:14px!important;bottom:27px!important;gap:0!important;}
     .ng-landcard{bottom:206px!important;max-height:34vh!important;}
     .ng-landcard{width:calc(100vw - 20px)!important;padding:11px 12px 10px!important;}
     /* the replay bar shares the card's dock, at every width — see its rule above */
     .ng-replaybar{bottom:206px!important;width:calc(100vw - 20px)!important;max-width:none!important;padding:8px 10px!important;}
     /* ── THE BOTTOM THUMB BAND HAS THREE TENANTS ──────────────────────────────────────────
        legend (left:14), transport (centred), drill pill (right:14) — all anchored at 28px.
+       (UXLAB #35: the legend now stands at right:14, below the cue's bottom:84 seat, and only for its first seconds.)
        The share cue's two buttons widen the pill LEFTWARD until, at 390px, it sat on top of
        the transport: the pill's z-index is 6 and the transport's is 4, so the play/pause and
        restart buttons were simply gone (measured: elementFromPoint over play returned the
