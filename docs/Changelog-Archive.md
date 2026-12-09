@@ -25473,3 +25473,31 @@ before this round, and fixed or recorded); what they found closes each finding's
   Figures (dev 6644f4317 in brackets): eager 395,776 B gzip (395,456), deferred 583,099 B raw (580,963; its ceiling set to it),
   first hand 448,163 B, core 415,093 B (447,794, 414,724). Units 2,202 of 2,202 (the late comments quoted two of the reader's
   mangled names: 1 red, unquoted); `npm run ci:validate -- --keep-going` 27 of 29 (the actionlint pair: no binary here).
+- **The sync's verifiers (9 Dec 2026).** Three checked the sync; each finding was reproduced first. N1 IN AN OLD APP: the pair's
+  `_practiceInDrawer` fallback (the reader's suggested fix) kept Master the game alone, so in dev 6644f4317's app with this
+  reader a click on a box beside a list's drawer closed it and one beside a checkpoint's abandoned the quiz, where dev's reader,
+  which has no pair, keeps both (probed in scratch, port 8491). Now the fallback keeps (`: true`): in such an app the pair never
+  arms, as on dev (probed: the list and the checkpoint kept). N1's list claim, run first on the new reader, went red as it must
+  and is restated; a checkpoint test is added; MN1 (a bare call) and MN1P (the first cut) red at both. map-sleeps CLAIM 14: red
+  20 of 20 here at its first window (dom 2 to 4: the page's own hand settling after the map's first sleep, its win chances, then
+  its films' thumbnails, each aborted by the hermetic route). That window now waits for the hand (the value line done, the
+  films' queue empty, every thumbnail done, a quiet second asleep): 20 of 20, then 20 of 20 again in another session; the file
+  whole 23 passed. MWAKE (the landing leaves a waker running) red at the window after the release (dom 20). THE HARNESS'S TWO
+  STALE READER ROWS, this branch's: index-role-after-name (its target gone since UXLAB #92) is retired, and
+  index-role-before-name turns the heading round instead (red at "Loop Choke Escaping from Half Guard");
+  winbar-under-unpublished is retargeted after UXLAB #35 (red at "the win bar is not visible"). Each was killed by the harness
+  itself against a green baseline and again built alone; dev's six stale rows are left to dev. MLAYOUT (lateLinks' own
+  `layoutNow` out) stays green, as found: reader-index-band's header records it UNGUARDED. Not this branch's: a late card
+  landing while the reader sits at its very end moves the held line (1440x560, scrollTop at its 4,750 maximum: 123 -> 254.55 px,
+  the reader only 73 px longer where 205 were needed to hold it), the same numbers on dev 6644f4317 (lateLinks byte-identical):
+  PR #519's, for dev. CORRECTIONS: the merge's message says ten hunks; its own list and a fresh merge (`git merge-tree`, no
+  rerere) give eleven (1, 2, 1, 2, 5). 10e498941's message calls neural.js's 822,024 B dev's row: it is this branch's own
+  (5f6f80373's re-seed), merged clean; dev's is 821,695. N1 was one test of two cases; it is now two tests. CI run 48113124005
+  predates this round's tests: none has run on CI yet (N2's premise needs a local monospace face; CI's `playwright install
+  --with-deps` should bring Liberation Mono, unproven).
+  Runs (port 8491, this round's build, served by sha256): the 25 specs other than map-sleeps that grep names for `_keepDrawer`,
+  the press-outside pair or the drawer's closers, and reader-index-band, at `--workers=2`: 515 passed, 8 skipped (the specs' own
+  touch skips), 0 red; map-sleeps whole at `--workers=1`, 23 passed; `npm run test:units` 2,202 of 2,202. Figures: eager 395,776
+  B gzip (unchanged), deferred 583,080 B raw (-19: reader.js 54,970 -> 54,951; its ceiling set to it), first hand 448,163 B,
+  core 415,093 B (unchanged). `npm run ci:validate -- --keep-going`: 27 of 29 replayed, the two red the actionlint pair (no
+  binary here), as before.
