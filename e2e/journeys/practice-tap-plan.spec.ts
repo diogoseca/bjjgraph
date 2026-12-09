@@ -2,7 +2,8 @@ import { expect, test, type Page } from "@playwright/test";
 import { journey } from "../dsl";
 
 /** TAP1. A TAP on Practice gets the plan a CLICK gets: the same decks in the same order, and the
- * same count line ("N new across M techniques, weakest first"), which is not empty.
+ * same count line ("N positions: M new, by how much they raise your win chance"; until v1.398.0, for a player with no answer,
+ * "N new across M techniques, weakest first"), which is not empty.
  *
  * The defect (v1.248.0 to v1.256.5, production included): `_afterPress` held Practice's plan while
  * the drawer list matched `:hover`, waiting for a pointerleave. After a tap Chrome keeps `:hover` on
@@ -45,6 +46,11 @@ async function openPractice(page: Page, how: "tap" | "click") {
   if (how === "tap") await tap(page, ".ng-logo", "the drawer icon");
   else await j.clickByMouse(".ng-logo", "the drawer icon");
   await expect(page.locator(PRACTICE)).toBeVisible();
+  // PLAN2 (v1.398.0): a guest's first plan is the value order from standing, priced after the frame once the drawer counts it
+  // (lazy, v1.340.0); pressed before that it is the traffic order, "pending". Both runs wait for the price, so the two plans are
+  // compared from the same state (the defect pinned here is the press's own hold, which this wait does not touch)
+  await expect.poll(() => page.evaluate(() => { const rt = (window as any).__neural._gameplanRuntime; return !!(rt && rt.ngPracticeCounts().warmed > 0 && !rt.ngPracticeCounts().pending); }),
+    { timeout: 90_000, message: "the value is priced" }).toBe(true);
   if (how === "tap") await tap(page, PRACTICE, "Practice");
   else await j.clickByMouse(PRACTICE, "Practice");
   await expect(page.locator("[data-practice-page]")).toHaveCount(1);
@@ -63,7 +69,7 @@ for (const viewport of [{ width: 390, height: 844 }, { width: 768, height: 1024 
     await page.setViewportSize(viewport);
     const tapped = await openPractice(page, "tap");
     const clicked = await openPractice(page, "click");
-    expect(clicked.count, "a click's count line names new work").toMatch(/\d+ new across \d+ techniques?/);
+    expect(clicked.count, "a click's count line names new work").toMatch(/\d+ new, by how much they raise your win chance/);
     expect(tapped.count, "the count line a tap gives is the count line a click gives").toBe(clicked.count);
     expect(clicked.rows.length, "deck rows compared (a positive count)").toBeGreaterThan(0);
     expect(tapped.rows, "a tap gives the same decks, in the same order").toEqual(clicked.rows);

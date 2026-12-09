@@ -328,7 +328,12 @@ export function ngPracticeItems({ day, srs, stage, decks, game, seats, live, mov
     if (rows && typeof rows === "object") for (const mv of Object.keys(rows)) mrows.push(st + ":" + mv);
   }
   if (withMoves) counts.moveRows = mrows.length;
-  if (!byQ.size && !mrows.length) return fail("empty");
+  // A RECORD WITH NO ANSWER IS A PLAN TOO (PLAN2, v1.398.0; the owner's U270 a, 9 Dec 2026: "can we do all ubiquitously now
+  // 'Rolls that start standing, as in a match'"). Until then it was `fail("empty")`, so a brand-new player's first day came from
+  // the weak spots (a roll from Anywhere, a loss counted double) while every later day came by value from standing (VISION1). Its
+  // things are all new, owed nothing, and the order prices them like anyone's. master-list.src.js reads the same builder: such a
+  // record now owes 0 at every place instead of "not known", which is true. Pinned by tests/practice_queue.test.mjs and
+  // e2e/journeys/plan-start-standing.spec.ts
   const st = (qh, list) => list.reduce((m, dk) => Math.max(m, (stage && stage[dk] && ngPqNum(stage[dk][qh]) && stage[dk][qh]) || 0), 0);
   // the decks a question is in, its weight and its home; null when no deck of this ruleset's game prices it
   const place = (qh, list) => {
@@ -401,7 +406,7 @@ export function ngPracticeItems({ day, srs, stage, decks, game, seats, live, mov
  * field is added anywhere: the page's shape is today's.
  */
 export function ngPracticeOrder({ day, goal, srs, stage, decks, game, seats, live, moves, moveSeats, flow, mastery, lam = NG_PQ_LOSS,
-  start = NG_PQ_START, greedy = NG_PQ_GREEDY, lazy = false, ready } = {}) {
+  start = NG_PQ_START, greedy = NG_PQ_GREEDY, lazy = false, ready, more = false } = {}) {
   const built = ngPracticeItems({ day, srs, stage, decks, game, seats, live, moves, moveSeats });
   if (built.status !== "ok") return { status: built.status, rows: [], visits: [], counts: { built: built.counts } };
   ngPqCounts.plans++;
@@ -417,7 +422,7 @@ export function ngPracticeOrder({ day, goal, srs, stage, decks, game, seats, liv
   // here. GREEDY: priced again after every position's new things, as if they were learned. `value.status`: "ok", "unused"
   // (nothing new today), "pending", or why not ("no-flow", "no-start").
   const goal0 = Math.max(0, goal), plain = () => ngPracticeVisits({ items: built.items, day, goal: goal0 });
-  let law = null, value = { status: "unused", lam, start, counts: null };
+  let law = null, value = { status: "unused", lam, start, counts: null }, deckValue = null;
   const K = flow && flow.kernel;
   if (flow === undefined) law = plain();
   else if (!K || !K.n || !(K.deckIdx instanceof Map) || typeof mastery !== "function") { law = plain(); if (law.fresh > 0) value = { status: "no-flow", lam, start, counts: null }; }
@@ -456,6 +461,10 @@ export function ngPracticeOrder({ day, goal, srs, stage, decks, game, seats, liv
           const c = { valued: 0, zero: 0, negative: 0, unmatched: 0 }, p0 = memo.solves.get(""), seen = new Set();
           for (const it of built.items) if (it.row == null && !seen.has(it.id)) { seen.add(it.id); p0(it, c); }
           value = { status: "ok", lam, start, counts: c, solves: memo.solves.size };
+          // ONE NEW CARD OF A DECK, AT THE SAME PRICE (PLAN2): what a card of any deck adds to the chance of winning a roll from
+          // the same start, from the solve before today's new things (no solve of its own). "More new cards" reads it
+          // (gameplan.src.js, `ngGameplanWorth`), so the decks it adds prepare for the same roll as today's
+          deckValue = (dk) => p0({ kind: "card", deck: dk });
         }
       } catch (e) { if (e !== NG_PQ_MISS) throw e; law = null; }
     }
@@ -466,6 +475,21 @@ export function ngPracticeOrder({ day, goal, srs, stage, decks, game, seats, liv
         job.byId = new Map(built.items.map((it) => [it.id, it]));
         ngPqWarm(job);
       }
+    }
+    // "MORE NEW CARDS" ON A DAY THAT PRICED NOTHING (PLAN2, v1.398.0): a day of reviews needs no value (v1.340.0: it is priced
+    // only when new material is reached; e2e/journeys/practice-order.spec.ts pins "not one value was priced" at its open), so
+    // its More new cards would be the weak spots. `more` is the player's own press on that button, which reaches new material:
+    // the solve before any new thing (the memo's "", made here, inside the press, if the memo lacks it: ONE solve) prices every
+    // deck as today's new things are priced. Only that press passes it (app.src.jsx `planSummary`'s `more`)
+    if (more && !deckValue) {
+      const M = ngPqMemoFor(job, true);
+      let p0 = M.solves.get("");
+      if (!p0) {
+        job.byId = job.byId || new Map(built.items.map((it) => [it.id, it]));
+        const v = ngPqSolve(job, []);
+        if (v.status === "ok") M.solves.set("", (p0 = v.price));
+      }
+      if (p0) deckValue = (dk) => p0({ kind: "card", deck: dk });
     }
   }
   const byId = new Map(built.items.map((it) => [it.id, it]));
@@ -490,7 +514,7 @@ export function ngPracticeOrder({ day, goal, srs, stage, decks, game, seats, liv
   // position into its first (ANKI1-R1, the reader's finding 4: the page then shows them all, in order)
   return { status: "ok", rows: list, visits, counts: { built: built.counts, law: law.counts, asked: law.n, askedNew: law.fresh,
     lawVisits: law.visits.map((v) => [v.seat, v.ids.length]), ...(withMoves ? { askedMoves: asks.length } : {}) }, law,
-    ...(withMoves ? { moves: asks } : {}), ...(flow !== undefined ? { value } : {}) };
+    ...(withMoves ? { moves: asks } : {}), ...(flow !== undefined ? { value } : {}), ...(deckValue ? { deckValue } : {}), ...(more ? { moreAsked: true } : {}) };
 }
 
 // ── THE VALUE'S MEMO AND ITS WARM-UP (v1.340.0) ──────────────────────────────────────────────────────────────────────

@@ -8,11 +8,16 @@ import { journey } from "../dsl";
  *   Gi pricing:  "ideally fix weak spots now" — a gi player was being ranked on no-gi numbers.
  *   The start:   "it should match the starting point set by the app indeed".
  *
- * THE SURFACE. Explore's "N new" cell opens the study plan, and its new rows (the Practice queue's `data-practice-kind="new"`) ARE the weak-spots
- * ranking whenever no study comparison exists (D1, same day: "fall back to the weak-spots ranking so
- * every player, a new one included, always has a plan"). The section note says so in the plan itself
- * ("weakest first"), and every read below requires that note, so a comparison-ranked plan can never be
- * read as this ranking. Settings is where the player picks the uniform and where the roll starts. Every
+ * THE SURFACE. Explore's "N new" cell opens the study plan, and until v1.398.0 its new rows (the Practice queue's
+ * `data-practice-kind="new"`) WERE the weak-spots ranking whenever no study comparison existed (D1, same day: "fall back to
+ * the weak-spots ranking so every player, a new one included, always has a plan"). PLAN2 (v1.398.0, the owner's U270 a, 9 Dec:
+ * every pick of the next new technique prepares for a roll that starts standing) deals a new player's plan and its "More new
+ * cards" by value from standing, so no plan shows this ranking whole any more; the ranking itself is unchanged (U268 b) and still
+ * decides where "My weak spots" opens a roll and what the plan falls back to while the value cannot be priced. Every read below
+ * is now the ranking THE OPEN PLAN HOLDS (`ngGameplanWeakSpots` over the app's own `_gameplanWeakFallback`, read after the same
+ * presses), and requires the plan to say it holds the weak spots (`status`), so a comparison-ranked plan can never be read as
+ * this ranking. The claims and their floors are unchanged; the mutant table below was recorded on the rendered rows before
+ * v1.398.0 (those rows were this list, cut to the goal) and was not re-run on the new read. Settings is where the player picks the uniform and where the roll starts. Every
  * click is a measured mouse click (`clickByMouse`); every assertion reads the rendered rows by their own
  * marker, `data-session-row` (the deck key), and pairs lists by that identity, never by position.
  *
@@ -164,25 +169,23 @@ async function setStart(j: any, page: Page, v: "standing" | "random" | "weak") {
 }
 
 /**
- * The rendered plan: its new rows, read once the Practice head's own count ("across N techniques")
- * matches the rows on screen. A fresh player owes no reviews, so no row is a review (v1.242.0: one
- * interleaved Practice queue, each row tagged `data-practice-kind`, replaced the two section heads).
+ * The ranking the open plan holds (PLAN2, see the header): read once the Practice page has mounted its plan, which must say it
+ * holds the weak spots (`status`, no comparison) and owe no review (a fresh player). `ngGameplanWeakSpots` is the planner's own
+ * reading of the app's ranking (its gate: decks allowed, with cards and room), the list "More new cards" dealt from until v1.398.0.
  */
 async function readPlan(page: Page): Promise<Plan> {
-  let plan: Plan & { sections: number; maint: number; across: number } = { keys: [], names: [], note: "", sections: 0, maint: 0, across: -1 };
+  let plan: Plan & { status: string | null; due: number } = { keys: [], names: [], note: "", status: null, due: -1 };
   await expect.poll(async () => {
     plan = await page.evaluate(() => {
-      const sec = document.querySelectorAll('[data-session-section="Practice"]');
-      const note = sec.length === 1 ? sec[0].textContent!.replace(/\s+/g, " ") : "";
-      const m = note.match(/new across (\d+) techniques?/);
-      const rows = [...document.querySelectorAll("[data-session] [data-session-row]")] as HTMLElement[];
-      return { keys: rows.map((r) => r.getAttribute("data-session-row") as string), names: rows.map((r) => r.textContent!.split("\n")[0]),
-        note, sections: sec.length, maint: document.querySelectorAll('[data-session] [data-practice-kind="due"]').length, across: m ? +m[1] : -1 };
+      const a = (window as any).__neural, s = a._session, rt = a._gameplanRuntime;
+      if (!document.querySelector("[data-practice-page]") || !s || !s.plan || !rt) return { keys: [], names: [], note: "", status: null, due: -1 };
+      const r = rt.ngGameplanWeakSpots(a._gameplanWeakFallback(), a._gameplanDecks(true)), keys = r.rows.map((x: any) => x.key as string);
+      return { keys, names: keys, note: (r.assumptions || []).join(" "), status: s.plan.status, due: s.plan.dueCards };
     });
-    return plan.sections === 1 && plan.across === plan.keys.length && plan.keys.length > 0;
-  }, { timeout: 30_000, message: "the plan mounts with its new rows" }).toBe(true);
-  expect(plan.maint, "a fresh player owes no reviews").toBe(0);
-  expect(plan.note, "the rows are the weak-spots ranking, and the plan says so").toContain("weakest first");
+    return plan.status !== null && plan.keys.length > 0;
+  }, { timeout: 30_000, message: "the plan mounts, and the ranking it holds is read" }).toBe(true);
+  expect(plan.due, "a fresh player owes no reviews").toBe(0);
+  expect(plan.status, "the plan holds the weak-spots ranking, and says so").toBe("weak-spots");
   return { keys: plan.keys, names: plan.names, note: plan.note };
 }
 

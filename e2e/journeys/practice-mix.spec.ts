@@ -10,7 +10,8 @@ const CLASSIC = { answerMode: "classic" } as const
  * which included past + new (new = gaps) okay? Similar to how Anki mixes known + new cards", and "The
  * goal today is to do 20 flashcards". Three claims, each read off the mounted session the player opens,
  * never recomputed here:
- *   1. a fresh player's Practice holds new gap cards (the weak-spots ranking, D1);
+ *   1. a fresh player's Practice holds new cards, by value from standing (PLAN2, v1.398.0, the owner's U270 a; until then the
+ *      weak-spots ranking, D1), and its words say which rolls they prepare for;
  *   2. a player with due cards gets the planner's queue — with the planner already loaded (2a), and pressed COLD
  *      (2b, SIDE-R2 B1): the drawer's opening asks for the planner, and a queue pressed before it lands is upgraded
  *      to the plan once it does; a revealed, ungraded card stays put (2c, SIDE-R3 N4), even when the planner lands
@@ -61,7 +62,7 @@ async function setup(page: any, seed: { due: number, answered: number }, beforeO
     if (warm && !await a._ensureGameplanRuntime()) throw Error("Study runtime did not load");
     a.setPaused(true);
     a.srs = {}; a.prep = {}; a.stage = {}; a.rec = {}; a.cardDone = new Set(); a._miniGraded = new Set();
-    a._gameplanProvider = null;   // no study comparison: new cards come from the weak-spots ranking (D1)
+    a._gameplanProvider = null;   // no study comparison: new cards by value from standing (PLAN2; the weak spots until v1.398.0, D1)
     const day = a._epochDay();
     // reviews: ONE owed card in each of `due` real decks, so the planner's card ratio has rows to space
     const keys = Object.keys(a.flashcards.decks).filter((k) => k.endsWith("|Top") && a._deckCardCount(a.flashcards.decks[k]) >= 3).slice(0, due + 2);
@@ -116,16 +117,23 @@ async function readQueue(page: any) {
   return rows;
 }
 
-test("Practice: a fresh player's session is new gap cards from the weak-spots ranking", async ({ page }) => {
+test("Practice: a fresh player's session is new cards, by value from standing", async ({ page }) => {
   const { j, fx } = await setup(page, { due: 0, answered: 0 });
   expect(fx.goal, "the default daily goal is 20 cards").toBe(20);
+  // PLAN2: the value is priced after the frame (lazy, v1.340.0); until it is, the plan deals by how often a place comes up in
+  // rolls, and says so. Asked here as the drawer's count asks it, and waited for, so the claim is the value's
+  await expect.poll(() => page.evaluate(() => { const p = (window as any).__neural.planSummary(); return p && p.value ? p.value.status : null; }),
+    { timeout: 90_000, message: "the value is priced for a fresh player" }).toBe("ok");
   await openPractice(j);
   const rows = await readQueue(page);
   console.log(`[practice] fresh: ${rows.length} rows, kinds ${rows.map((r) => r.kind).join(",")}`);
-  expect(rows.every((r) => r.kind === "new"), "every row is a new gap deck").toBe(true);
-  const ranking = await page.evaluate(() => (window as any).__neural.weakSpots().keys as string[]);
-  expect(rows.every((r) => ranking.includes(r.key)), "each comes from the weak-spots ranking").toBe(true);
-  await inDetails(page, () => expect(page.locator('[data-session-section="Practice"]')).toContainText("weakest first"));
+  expect(rows.every((r) => r.kind === "new"), "every row is a new deck").toBe(true);
+  // PLAN2: the worth plan, priced from standing, the same rule as every player's (which things, and in what order:
+  // plan-start-standing.spec.ts and tests/plan_blend.test.mjs)
+  expect(await page.evaluate(() => { const p = (window as any).__neural._session.plan; return [p.order, p.value && p.value.status, p.value && p.value.start]; }),
+    "the worth plan, from standing").toEqual(["worth", "ok", "standing-position"]);
+  await inDetails(page, () => expect(page.locator('[data-session-section="Practice"]')).toContainText("new, by how much they raise your win chance"));
+  await expect(page.locator("[data-plan-more]"), "More new cards, by the same rule").toHaveText("More new cards \u00b7 for rolls that start standing");
   await expect(page.locator("[data-practice-goal]")).toHaveText("Daily goal: 0 of 20 today");
 });
 

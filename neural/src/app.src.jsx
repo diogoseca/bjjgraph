@@ -7059,7 +7059,8 @@ class Component extends DCLogic {
   }
   // `count`: only the plan's counts are read (the drawer row; the warm-up after an answer): the value is never read, only seen
   // to be priced for this mastery (practice-queue.src.js, `lazy` 2)
-  planSummary(count) {
+  // `more` (PLAN2): the player's press on "More new cards" on a day that priced nothing; the decks are priced then (practice-queue.src.js)
+  planSummary(count, more) {
     if (!this._gameplanRuntime) return null;
     // EVERYTHING OPENS (U163 c, owner, 13 Nov): new cards come from every family. Until v1.270.0 a deck outside the worn
     // belt's families got no headroom (and a plan built with no curriculum said so once, `practice_belt_unfiltered`); the
@@ -7067,8 +7068,8 @@ class Component extends DCLogic {
     // WHAT IS WORTH MOST (U171 a, v1.278.0): the order is neural/src/practice-queue.src.js (deferred, in gameplan.js); it
     // prices every question with the rating's own game (`_ratingGame`: one table, one answer) and asks it at the position
     // its deck belongs to: what is due first, and a new card only when nothing is due (the owner's Anki rule, ANKI1). A plan
-    // that could not use it (no game yet, a record with no answer) is today's order, and says so once per reason
-    // (`practice_order_fallback`), never as a worth plan.
+    // that could not use it (no game yet) is today's order, and says so once per reason (`practice_order_fallback`), never as a
+    // worth plan. A record with no answer uses it since PLAN2 (v1.398.0, the owner's U270 a): until then it was one such reason.
     const stamp = this._gameplanStamp(), game = this._ratingGame(this._giMode === "nogi" ? "nogi" : "gi");
     const plan = this._gameplanRuntime.ngGameplanBuild({ day: this._epochDay(), ruleset: this._giMode || "gi",
       revision: this._knowledgeRevision || this._stageVer || 0, stamp,
@@ -7086,7 +7087,7 @@ class Component extends DCLogic {
         // plan it opened with; the row's count never reads the value), so only that is repainted. It used to build the whole plan
         // here: one task of 1.1 to 1.3 s on a 4x-slowed phone (FLOW's weak spots scored again, a deck having landed), and a tap
         // waited for it (fix-plan-warmup); the next open builds it, from the memo
-        lazy: count ? 2 : 1, ready: () => { const s = this._session; if (s && s.practice && !s.keys.length) this._refreshGameplanUI(); },
+        lazy: count ? 2 : 1, more, ready: () => { const s = this._session; if (s && s.practice && !s.keys.length) this._refreshGameplanUI(); },
         // L2: the moves record and the seats its moves are asked at; never on "Multiple choice" (`_asksMoves`)
         ...(this._asksMoves() ? { moves: this.moves || {}, moveSeats: this._practiceSeatsAt.mseats, movesRev: this._movesRev || 0 } : {}) } });
     if (plan.orderStatus !== "ok" && this._orderBeat !== plan.orderStatus) { this._orderBeat = plan.orderStatus; this.fx("practice_order_fallback", { reason: plan.orderStatus }); }
@@ -7554,7 +7555,10 @@ class Component extends DCLogic {
     // changes only what the NEXT steps read: "More new cards" (`more`) and the plan's own summary; the rows stay.
     if (old && old.order === "worth" && !round && !(chosen && chosen.length)) {
       const held = new Set(s.keys);
+      // PLAN2: "More new cards" and its words travel together (`moreFrom`, `moreText`), so a comparison landing never keeps the
+      // words of the value order it replaced
       s.plan = { ...old, more: incoming.more.filter(r => !held.has(r.key)), status: incoming.status, comparison: incoming.comparison,
+        moreFrom: incoming.moreFrom, moreText: incoming.moreText, morePrice: incoming.morePrice,
         assumptions: incoming.assumptions, missing: incoming.missing, why: (incoming.guarded === old.guarded && incoming.why) || old.why };
       this._paintGameplanProgress(s);
       return;
@@ -7815,8 +7819,9 @@ class Component extends DCLogic {
   // the order of today's new decks, for Practice's count line: the plan's own `newFrom` (gameplan.src.js), the same
   // answer the summary line reads (v1.256.2, STAGE2H A a)
   _newOrderText(plan) {
-    return plan.status === "weak-spots" || plan.newFrom === "weak-spots" ? "weakest first"
-      : plan.newFrom === "mixed" ? "ranked by your study comparison, then your weakest spots" : "ranked by your study comparison";
+    // PLAN2 (U270 a): "More new cards" by value says so in the plan's own words (gameplan.src.js `moreText`, deferred)
+    return plan.moreText || (plan.status === "weak-spots" || plan.newFrom === "weak-spots" ? "weakest first"
+      : plan.newFrom === "mixed" ? "ranked by your study comparison, then your weakest spots" : "ranked by your study comparison");
   }
   /** Planner state and all comparison controls live below the active card. */
   _gameplanIntro(s) {
@@ -7996,6 +8001,8 @@ class Component extends DCLogic {
     more.setAttribute("data-plan-more", "1");
     more.onclick = () => {
       if (!s.plan) { this.openPlanSession(s.anchor, "open-plan"); return; }
+      // PLAN2: a day of reviews priced nothing; the press prices its new decks from standing, as the button says (`morePrice`)
+      if (s.plan.morePrice) this._practiceAppend(s, this.planSummary(0, 1));
       const at = s.keys.length;
       this.track("neural_find_more_weaknesses", { techniques: Math.min(10, s.plan.more.length), ranking: s.plan.status });
       this._practiceAppend(s, s.plan, s.plan.more.slice(0, 10));

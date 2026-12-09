@@ -278,7 +278,9 @@ test("the six players' first 20 new things are frozen; what is due never moves",
       got[frame + " " + name] = { order: plan.order, value: plan.value ? plan.value.status : "none", first20: asks.slice(0, 20) };
     }
   }
-  assert.equal(got["gi fresh"].order, "oldest", "a player with no answer keeps today's plan (the weak spots)");
+  // PLAN2 (v1.398.0, the owner's U270 a): a player with no answer is priced like anyone, from standing; until then "oldest", the
+  // weak spots (mutant P1 turns this red)
+  for (const f of ["gi", "nogi"]) assert.deepEqual([got[f + " fresh"].order, got[f + " fresh"].value], ["worth", "ok"], `${f}: day one comes by value from standing`);
   assert.equal(got["gi returning"].value, "unused", "a day of reviews never prices anything");
   if (process.env.PLAN_VALUE_UPDATE) writeFileSync(FIRST20, JSON.stringify({
     note: "BLEND1 (v1.340.0): the first 20 things Master the game asks PLAN2's six sample players and the owner's chink player, gi and no-gi, under the value order. " +
@@ -528,6 +530,55 @@ test("More new cards on the worth plan: every row brings a card no earlier row b
       r.questions.forEach((q) => used.add(q));
     }
   }
+});
+
+// "MORE NEW CARDS" PREPARES FOR THE SAME ROLL (PLAN2, v1.398.0; the owner's U270 a). With no comparison of the player's own, its
+// decks come by what one new card adds to the chance of winning a roll from standing, best first, each worth more than nothing,
+// none of today's, and the button says so; a comparison the player ran keeps its own ranking. The value is recomputed here
+// from FLOW's own pricer (`ngPracticeValue`), never read off the plan. Mutant P2 (the pool back to the weak spots) turns it red
+test("More new cards come by value from standing (on a day of reviews, at the press), unless the player ran a comparison", async () => {
+  for (const frame of ["gi", "nogi"]) for (const who of ["fresh", "one", "white"]) {
+    const a = app(frame, players(app(frame))[who]), p = await settled(a), game = a._ratingGame(frame);
+    assert.deepEqual([p.order, p.value.status, p.moreFrom, p.moreText], ["worth", "ok", "worth", "for rolls that start standing"], `${frame} ${who}`);
+    // at most 100 rows (gameplan.src.js `NG_GAMEPLAN_MORE_ROWS`: ten presses; every deck worth something is ~2,600 and made a plan
+    // 5 to 7 times slower to build)
+    assert.ok(p.more.length >= 10 && p.more.length <= 100, `${frame} ${who}: ${p.more.length} rows`);
+    const today = new Set([...p.due, ...p.fresh].map((r) => r.key));
+    const items = p.more.map((r) => ({ id: r.key, kind: "card", deck: r.key, row: null }));
+    const v = ngPracticeValue({ items, flow: a.flowScore(), mastery: (k) => a.mastery(k), game });
+    const vals = p.more.map((r) => v.g.get(r.key));
+    for (const [i, r] of p.more.entries()) {
+      assert.ok(!today.has(r.key), `${frame} ${who}: ${r.key} is not one of today's`);
+      assert.ok(vals[i] > 0, `${frame} ${who}: ${r.key} is worth something from standing (${vals[i]})`);
+      if (i) assert.ok(vals[i] <= vals[i - 1] + 1e-15, `${frame} ${who}: best first (${p.more[i - 1].key} ${vals[i - 1]} then ${r.key} ${vals[i]})`);
+    }
+    assert.match(p.why, /More new cards\u201d adds whole new techniques, the ones that most raise your chance of winning a roll from standing first\.$/, `${frame} ${who}: the plan says it`);
+  }
+  // A DAY OF REVIEWS prices nothing at its open (v1.340.0's rule, kept), yet its button promises the roll from standing; the
+  // player's press plans again with `more`, ONE solve, and keeps the promise (the solves are counted by the app's own planner,
+  // `gameplanRuntime`, never this file's import). Mutant P2 (the pool back to the weak spots) is red here too
+  for (const frame of ["gi", "nogi"]) {
+    const a = app(frame, players(app(frame)).returning), s0 = gameplanRuntime.ngPracticeCounts().solves, p = await settled(a), game = a._ratingGame(frame);
+    assert.deepEqual([p.value.status, p.dueCards > 0, p.newCards], ["unused", true, 0], `${frame} returning: premise, a day of reviews`);
+    assert.equal(gameplanRuntime.ngPracticeCounts().solves, s0, `${frame} returning: its open priced nothing`);
+    assert.deepEqual([p.moreFrom, p.morePrice, p.moreText], ["weak-spots", true, "for rolls that start standing"], `${frame} returning: the button promises it`);
+    const s1 = gameplanRuntime.ngPracticeCounts().solves, q = a.planSummary(0, 1);
+    assert.equal(gameplanRuntime.ngPracticeCounts().solves - s1, 1, `${frame} returning: the press makes one solve`);
+    assert.deepEqual([q.moreFrom, q.morePrice, q.moreText], ["worth", undefined, "for rolls that start standing"], `${frame} returning: and keeps it`);
+    const v = ngPracticeValue({ items: q.more.map((r) => ({ id: r.key, kind: "card", deck: r.key, row: null })), flow: a.flowScore(), mastery: (k) => a.mastery(k), game });
+    const vals = q.more.map((r) => v.g.get(r.key));
+    assert.ok(q.more.length >= 10 && vals.every((x, i) => x > 0 && (!i || x <= vals[i - 1] + 1e-15)), `${frame} returning: by value, best first`);
+    const s2 = gameplanRuntime.ngPracticeCounts().solves; a.planSummary(0, 1);
+    assert.equal(gameplanRuntime.ngPracticeCounts().solves, s2, `${frame} returning: a second press finds it priced`);
+  }
+  // a comparison the player ran: its ranking, its words; the value order's words do not stay behind
+  const a = app("gi", players(app("gi")).one), p0 = await settled(a), dk = Object.keys(a._gameplanDecks(true)).filter((k) => /\|(Top|Bottom)$/.test(k)).slice(0, 400);
+  const decks = a._gameplanDecks(true), rows = dk.filter((k) => decks[k].headroom > 0 && decks[k].count > 0 && !p0.fresh.some((r) => r.key === k)).slice(0, 3)
+    .map((key, i) => ({ key, status: "ready", score: 3 - i, exposure: 1, headroom: decks[key].headroom, role: key.split("|")[1], reason: "Compared." }));
+  assert.ok(a.setGameplanRecommendations({ kind: "learning-opportunity", status: "ready", stamp: a._gameplanStamp(), assumptions: ["A comparison."], rows }), "the comparison lands");
+  const pc = await settled(a);
+  assert.deepEqual([pc.moreFrom, pc.moreText], ["comparison", undefined], "a comparison keeps its own ranking and words");
+  assert.deepEqual(pc.more.map((r) => r.key), rows.map((r) => r.key), "in its own order");
 });
 
 // THE MEMO PRICES WHAT IS THERE WHEN IT IS READ (BLEND1's reader, F2): a deck's cards land (its "dk#i" placeholders become
