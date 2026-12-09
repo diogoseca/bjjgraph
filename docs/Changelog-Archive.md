@@ -25946,3 +25946,50 @@ on dev v1.393.3:
 On dev v1.395.0, in lock turns of under 20 minutes:
 - hover-lights, map-sleeps and dev's three drawer-press journeys: 42 + 47 passed;
 - the other 35 files that read the hover, a seat star or `_pressSelects`: 629 passed, 9 skipped, 0 failed.
+
+**HOVER7 (9 Dec 2026): the reader's re-check of 765006c0d, MERGE AFTER FIXES.** The version moves to 1.399.0 (R2: dev took
+1.395.0 with PR #513, so 1.394.0 would have moved it back; PR #523's 1.398.0 merges first).
+- **R1 (Medium): in a label's star box the light named the pair while a press selected another node, or nothing.** HOVER6 lit
+  the pair anywhere in its box (L1), but a press picks again on its pointerup with no box: the nearest orb in 28 px, or none.
+  The reader's node probe, on the walk from a pair's orb to its star, found 14 of 21 steps lit where a press selected a
+  neighbour (11) or nothing (3); on a held page that nothing is `_tapBackground`, which closes the page. The ruling: a node is
+  lit only where a press would select it. The box's hover now carries the press's own pick (`p`), and `_hoverLit` gives
+  nothing unless it is the pair; on the star's own button it is (a press there opens the pair's list menu). The hover, the name
+  and the star are unchanged, so M1's reach holds; the label's stretch of the way is dark. A press on a lit label still does not
+  select the pair: that would be new behaviour, the owner's call. The sub-case: a box takes the orb's carry only from a mouse's
+  hover (a touch tap writes one too), and the star button's own `pointermove` keeps a hover already on its pair.
+- **R3 (Low): a 1 px jitter restarted the three pulses.** They count from `_hover.pt`, carried while the hover stays on its
+  node; leaving and coming back starts them again.
+- **R4 (Low), left as ruled:** a click into a clip's iframe blurs the window, so a hover's way is drawn still until the page
+  takes focus again. It errs toward sleeping.
+- **R5:** the stale paragraph above `_pressSelects` went. **R6:** H6 is red in a node unit, `tests/hover_light.test.mjs`.
+
+The reader's probe on this tree: 0 disagreements in each of its four walks (14 of 21, 14 of 18, 8 of 14 and 3 of 9 before),
+and the touch sub-case hovers, lights and presses the same node.
+
+Pinned by:
+- the walk journey, which asks the router at every step (the pick on a pointerup, then `_pressSelects`) and reads lit = press,
+  the star aside, on to a neighbour's orb in the box (the pair hovered, nothing lit, a press selects the neighbour);
+- "Mount's page (a board held)…", a step on the label with no orb in reach;
+- map-sleeps' jitter claim: 1 px every 500 ms for 10 s, then asleep;
+- the unit's four tests.
+
+Mutants, each built (the unit's in node):
+| mutant | what it breaks | red on |
+|---|---|---|
+| G1 | the box's press pick ignored | the walk, "lit only where a press selects it" (Guillotine Setup lit at three steps where a press selects another orb); the unit's walk |
+| L1o | HOVER6's rule back (G1, and the box lit anywhere) | both walks (Ezekiel Choke from Mount lit on its label, a press there selecting nothing); both unit walks |
+| S2 | the star's own button unlit | the walk, its star step |
+| S1, S3 | HOVER6's reach (as before) | "arriving in its box from elsewhere"; "hovered at every step" |
+| J1 | the pulses' clock not carried | the jitter claim (20 pulse starts in 10.7 s); the unit's jitter test |
+| H6 | `_hoverLit` without `_pressSelects` | the unit, "the rule turned under a still mouse" |
+| P4, W2, W3 | re-pointed at the new clock line | the pulse journey; claim 15 (and the jitter claim, W2) |
+
+G1 alone leaves "Mount's page…" green: its label is kept dark by the 28 px test, which now spares the box only on the star
+button. Both layers stay.
+
+**Payload.** Eager gzip 396,982 B: +111 B over 765006c0d's 396,871 B and +1,206 B over dev v1.395.0's 395,776 B, with
+3,018 B of room. Deferred 583,080 B is dev's own. neural.js raw 825,078 → 825,318 B. **Runs** (local, in lock turns under 20
+minutes): hover-lights 16 of 16, map-sleeps 28 of 28; the other 35 files that read the hover, a seat star or `_pressSelects`:
+629 passed, 9 skipped, 0 failed. The Mount's-page walk first failed its premise: Elbow Escape from Back had an orb in reach the
+whole way. It now picks a pair whose way crosses its label with nothing in reach.
