@@ -65,10 +65,19 @@ test("▶ rides every technique row — and never the list itself", async ({ pag
     await page.evaluate(() => document.querySelectorAll("[data-list-row] > [data-play-from]").length),
     "a list is a collection — it is not a state you can roll from",
   ).toBe(0);
-  // NO DRILL CONTROL EITHER (v1.103.7, owner). The row is light-it / read-it / share-it / ×;
-  // the per-item verbs live on the items. `openListSession` stays reachable from a RECEIVED
-  // class's "Drill these", which is the case that needs a study path before anything is saved.
+  // NO STUDY CONTROL ON THE ROW'S OWN LINE. v1.103.7 (owner) had none anywhere; LISTDECK1 (v1.383.0, the owner's word of
+  // 7 Dec 2026: "any list can be turned into a deck for training") puts "Practice this list" in the row's ⋮ menu and on the
+  // OPEN list (list-deck.spec.ts), never on the row's line, which stays light-it / read-it / ⋮. `openListSession` also runs a
+  // RECEIVED class's "Drill these".
   await expect(page.locator("[data-list-drill]")).toHaveCount(0);
+  // The open list's one Practice button sits under its techniques (`[data-list-items]`), never on the row's own line. Until the
+  // reader of PR #516 (L7d) this read `[data-list-row] > [data-list-practice]`, which could never match: the button is always
+  // a grandchild. Now every button is located and its home checked, and there must be one (this list is open, its techniques
+  // have cards), so "none found" cannot pass. Mutant LDJ-11 (the button on the row's line) turns it red.
+  expect(
+    await page.evaluate(() => [...document.querySelectorAll("[data-list-practice]")].map((b) => !!b.closest("[data-list-items]"))),
+    "the open list's Practice button: under its techniques, never on the row's own line",
+  ).toEqual([true]);
   // its actions are behind its ⋮ since LISTS-MENU (Rename · Duplicate · Share link · Delete), never a ▶
   await expect(page.locator("[data-list-menu]")).toHaveCount(1);
   await expect(page.locator("[data-list-share], [data-list-delete]")).toHaveCount(0);

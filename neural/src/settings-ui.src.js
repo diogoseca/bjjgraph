@@ -94,6 +94,9 @@ background:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' wi
 .ng-set-choice:hover{border-color:rgba(150,170,210,.3)}\
 .ng-set-choice[aria-checked=true]{background:rgba(74,108,255,.2);border-color:rgba(150,180,255,.45)}\
 .ng-set-choice:focus-visible{outline:2px solid rgba(160,185,255,.85);outline-offset:2px}\
+.ng-set-choice[aria-disabled=true]{cursor:default;border-style:dashed}.ng-set-choice[aria-disabled=true]:hover{border-color:rgba(150,170,210,.14)}\
+.ng-set-choice[aria-disabled=true] .ng-set-radio{border-style:dashed;opacity:.6}\
+.ng-set-tag.soon{background:rgba(150,170,210,.16);color:#d5dcea}.ng-set-soon{margin:0;font-size:13px;line-height:1.5;color:#cbd4e6}.ng-set-soon:empty{margin-top:-8px}\
 .ng-set-radio{grid-row:1/span 2;display:flex;align-items:center;justify-content:center;width:20px;height:20px;box-sizing:border-box;border-radius:50%;border:2px solid rgba(150,170,210,.5)}\
 .ng-set-choice[aria-checked=true] .ng-set-radio{border-color:#96b4ff}\
 .ng-set-choice[aria-checked=true] .ng-set-radio::after{content:'';width:8px;height:8px;border-radius:50%;background:#96b4ff}\
@@ -155,6 +158,19 @@ const NG_ANSWER_MODES = [
   ["mc", "Multiple choice", "Pick the answer from three. Recognition: easier, good for a first pass. A card is never asked from memory, so the goals that need one proven from memory wait."],
   ["classic", "Recall", "Answer from memory, then reveal and grade yourself. Harder, and what makes it stick. Checkpoints and the defence drill stay multiple choice."],
 ];
+// WHICH ROLLS YOUR NEXT NEW TECHNIQUE PREPARES YOU FOR (PLAN2, v1.398.0; the owner's U270 a, 9 Dec 2026, his words kept short:
+// "can we do all ubiquitously now 'Rolls that start standing, as in a match' … and mark 'b / Rolls that start in a scramble on
+// the ground' … as a coming soon tagged feature switch in settings?"). Standing is what every pick does (practice-queue.src.js
+// NG_PQ_START); the scramble is shown, never chosen: the 4th field is its tag, the 5th what a press on it says. The row STORES
+// NOTHING and fires nothing (no key until the option is real: a settings key can never be deleted, CLAUDE.md §6.6). His
+// "About 2 points better in a scramble, 1 to 2 worse from standing" stays out: measured for a new player only (VISION1).
+// Not "Rolls start": "Where the roll starts" (Rolling) is where YOUR rolls begin, live, and means another thing.
+// Pinned by e2e/journeys/plan-start-standing.spec.ts
+const NG_PLAN_STARTS = [
+  ["standing", "Rolls that start standing, as in a match", "Takedowns and guard pulls first, then side control, closed guard and the back."],
+  ["scramble", "Rolls that start in a scramble on the ground", "Side control, half guard and closed guard first; standing moves to the end.", "Coming soon",
+    "Coming soon. Until then, every new technique is picked for rolls that start standing."],
+];
 export async function ngInstallSettingsPresentation(target, dependencies) {
   if (dependencies.expectedBuild !== NG_SETTINGS_PRESENTATION_BUILD) throw new Error("Settings presentation version mismatch");
   // Share the reader's registry instead of bundling a second copy. Importing the
@@ -192,7 +208,13 @@ export async function ngInstallSettingsPresentation(target, dependencies) {
   const choiceCards = (id, label, choices, now, attr, onPick, tag) => {
     const g = el("div", "ng-set-choices");
     g.setAttribute("role", "radiogroup"); g.setAttribute("aria-label", label); g.setAttribute("data-choices", id);
-    const cards = choices.map(([v, name, line]) => {
+    // A CHOICE THAT IS COMING SOON (PLAN2): `[v, name, line, tag, note]`. Shown with its tag and read as unavailable
+    // (aria-disabled), reached by the arrows and never chosen by them, a click, a tap, Space or Enter; a press says why in the
+    // group's own line (polite), so it is never a dead target
+    // (the line exists, empty, from the first draw: a live region made at the moment it speaks is not always heard)
+    let say = null;
+    if (choices.some((c) => c[3])) { say = el("p", "ng-set-soon"); say.setAttribute("aria-live", "polite"); }
+    const cards = choices.map(([v, name, line, soon, note]) => {
       const on = v === now, c = el("button", "ng-set-choice");
       c.type = "button"; c.setAttribute("role", "radio"); c.setAttribute("aria-checked", on ? "true" : "false");
       c.setAttribute("tabindex", on ? "0" : "-1"); c.setAttribute(attr, v);
@@ -200,19 +222,27 @@ export async function ngInstallSettingsPresentation(target, dependencies) {
       nm.id = "ng-choice-" + id + "-" + v; ln.id = nm.id + "-line"; mark.setAttribute("aria-hidden", "true");
       word.textContent = name; word.setAttribute("data-choice-name", ""); nm.appendChild(word);
       if (tag && tag[0] === v) nm.appendChild(el("span", "ng-set-tag")).textContent = tag[1];
+      if (soon) { c.setAttribute("aria-disabled", "true"); nm.appendChild(el("span", "ng-set-tag soon")).textContent = soon; }
       ln.textContent = line;
       c.setAttribute("aria-labelledby", nm.id); c.setAttribute("aria-describedby", ln.id);
       c.append(mark, nm, ln);
-      c.addEventListener("click", () => { if (v !== now) onPick(v); });
+      // a second press says it again (round 2, the reader's L7): the same words are not read twice from a polite line, so each
+      // press alternates a trailing no-break space; and the line is brought into view (a card at the panel's foot hid it)
+      c.addEventListener("click", () => {
+        if (!soon) { if (v !== now) onPick(v); return; }
+        say.textContent = note + (say.textContent === note ? "\u00a0" : "");
+        say.scrollIntoView?.({ block: "nearest" });
+      });
       g.appendChild(c); return c;
     });
+    if (say) g.appendChild(say);
     g.addEventListener("keydown", (e) => {
       const step = { ArrowDown: 1, ArrowRight: 1, ArrowUp: -1, ArrowLeft: -1 }[e.key];
       if (!step) return;
       e.preventDefault(); e.stopPropagation();
       const at = cards.indexOf(document.activeElement), n = cards.length;
       const to = ((at < 0 ? choices.findIndex((c) => c[0] === now) : at) + step + n) % n;
-      if (choices[to][0] !== now) onPick(choices[to][0]); else cards[to].focus();
+      if (choices[to][0] !== now && !choices[to][3]) onPick(choices[to][0]); else cards[to].focus();
     });
     return g;
   };
@@ -355,6 +385,13 @@ renderSettings() {
           (v) => { this.set("mcMode", v); this.renderSettings(); }, ["auto", "Recommended"]));
         mode.setAttribute("data-answer-mode", "1");
         sec.appendChild(mode);
+      }
+      {
+        // PLAN2: which rolls your next new technique prepares you for. Standing, always: nothing is read or written here
+        const start = words(el("div", "ng-set-row"), "New techniques prepare you for", "Master the game and Practice pick your next new technique for these rolls.");
+        start.appendChild(choiceCards("planstart", "New techniques prepare you for", NG_PLAN_STARTS, "standing", "data-plan-start-pick", () => {}));
+        start.setAttribute("data-plan-start", "1");
+        sec.appendChild(start);
       }
       // (the training-day email row moved to the Notifications tab in v1.150.0)
       // "RECALL MODE (IN PLAY)" LEFT SETTINGS in v1.282.0 (R2): its job is Auto's (a card right twice asks front and back

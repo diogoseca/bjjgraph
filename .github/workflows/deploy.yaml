@@ -9,7 +9,7 @@ on:
 # whole site and only then activates the deployment, and the run continues on into
 # Lighthouse, the graph.json release and the IndexNow submission. Killing a run
 # mid-flight can leave a half-uploaded deployment, a release tag with no assets, or
-# IndexNow pointing at a sitemap that was never published. A newer push therefore
+# an IndexNow ping for pages that were never published. A newer push therefore
 # QUEUES behind the running deploy instead of superseding it.
 concurrency:
   group: deploy-prod-${{ github.ref }}
@@ -218,6 +218,15 @@ jobs:
       # before the deploy-only gates (scripts/check_build_chains.py).
       - name: No person's name in clip credits, structured data or the served payload
         run: npm run validate:no-names:built
+
+      # SITEMAP1 (v1.393.1): the sitemap prints each page's modified date (its own last commit, what dateModified
+      # prints), never this checkout's clock. Until v1.393.1 all 4,547 were the second this job's checkout wrote the
+      # files, because the sitemap printed each file's birth time. The gate proves the dates spread over at least 5 UTC
+      # days and that none is later than the built commit or the clock (a checkout's clock always is), with at least
+      # 4,000 URLs and 99% dated; it needs the full history this job checks out (fetch-depth: 0). Deploy-only
+      # (scripts/check_build_chains.py).
+      - name: Sitemap dates spread over days, none after the built commit (gate)
+        run: python3 scripts/check_sitemap_dates.py
 
       # Every displayed placeholder fails, with or without a configured ref.
       - name: Systems payload gate (dead highlights + dead affiliate links)
@@ -495,21 +504,37 @@ jobs:
           uploadArtifacts: true
           temporaryPublicStorage: true
 
+  # THE CHANGE PING (v1.393.2, INDEXNOW1): every content page this deploy changed, sent to IndexNow. Until v1.393.2
+  # this job ran bojieyang/indexnow-action, and every production submission read back to run 37591783268 was refused
+  # 403 while the job stayed green: the key file lived only under /static/, the action ignored the refusal, and its
+  # one-day lastmod window could not see a weekly promotion. scripts/indexnow_submit.py has the mechanism, the
+  # measurements and every check. A refused submission FAILS this job. It runs after the site is live, so that
+  # blocks nothing and rolls nothing back; it turns the run red, and the next deploy's base (the last successful
+  # run of this workflow) reaches back past it and submits those pages again. `actions: read` is that base lookup.
+  # READING A RED RUN: a red `indexnow` job means the site is live and the ping was refused or unreachable, not that
+  # the deploy failed; its log's `FAIL <CHECK>` line says which. Nothing automated reads this run's conclusion.
+  # Pinned (no if, no continue-on-error, --base auto, no --dry-run, actions: read) by tests/indexnow_workflows.test.mjs.
+  # The checkout keeps no token: every git call here is local, and the runs API gets the token from GH_TOKEN alone.
+  # 20 minutes bounds it: its worst case, every retry and every 30 s timeout spent, is about 13 (the reader's sum).
   indexnow:
     needs:
       - deploy
       - lighthouse-ci
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     permissions:
       contents: read
+      actions: read
     steps:
-      - name: Submit sitemap to IndexNow
-        uses: bojieyang/indexnow-action@38ddfbd93579a8a44c0dee662121bf9d51098f71 # v3
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
-          # The location of the sitemap must start with http(s); XML Sitemap, Sitemap index, RSS and Atom formats are supported.
-          sitemap-location: "https://bjjgraph.org/sitemap.xml"
-          # The IndexNow key - must match the key file at https://bjjgraph.org/77f7cddd8fa9441797b0c5b19106919a.txt
-          key: "77f7cddd8fa9441797b0c5b19106919a"
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Submit the pages this deploy changed to IndexNow
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/indexnow_submit.py --site https://bjjgraph.org --base auto
 
   release:
     needs: deploy

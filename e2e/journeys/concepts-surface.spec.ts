@@ -2,6 +2,7 @@ import { expect, test, type Page } from "@playwright/test";
 import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { journey } from "../dsl";
+import { ngWireConcepts } from "../../neural/src/wire-keys.src.js";
 
 /**
  * CONCEPTS — Principles and Learning, inside the app.
@@ -104,6 +105,8 @@ const payload = () => {
     for (const rel of PAYLOAD_PATHS) {
       try {
         PAYLOAD = JSON.parse(readFileSync(resolve(__dirname, rel), "utf8"));
+        // url + key ride no wire since ROOM1 (v1.373.0): rebuilt here by the app's own rule, as the app does.
+        ngWireConcepts(PAYLOAD!.concepts);
         break;
       } catch {
         /* next candidate */
@@ -174,8 +177,8 @@ const systemsPayload = () => {
 const of = (cat: "Principle" | "Learning") =>
   payload().concepts.filter((c) => c.cat === cat);
 
-/** concepts.json is a DEFERRED payload: only the Explore tab's two concept sections read it, so
- *  boot does not fetch it and there is deliberately no idle warm. Asking for it here is what the
+/** concepts.json is a DEFERRED payload: the Explore tab's two concept sections read it, and since MORE2 (v1.393.0) a technique
+ *  article asks for it too (its Related principles), never the boot itself: there is deliberately no idle warm. Asking for it here is what the
  *  first reader does. A timeout means the SERVED site is missing concepts.json, or serves a
  *  bundle that never asks for it (`npm run dev:neural` + a build). */
 const awaitConcepts = async (page: Page) => {

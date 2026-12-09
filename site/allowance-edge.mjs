@@ -49,11 +49,23 @@
 // check_headers_cache.py reads `functions/` only, so it does not see these values; they differ
 // from `_headers`'s page tier on purpose (a per-reader answer must be private), and only while on.
 //
-// FAIL OPEN, every case: a store that cannot be read or written in 300 ms (a bound, not an abort:
-// the store call may still finish), a database that fails or takes 800 ms, ranges that cannot be
-// fetched, a request dated before the store's newest month, a page whose article or table of
-// contents cannot be read: the page is served whole, the header says `state=unknown` with its
-// `reason`, and the reason is counted per UTC day in the store's `meter_daily` (no identifiers).
+// FAIL OPEN, every case: a store that cannot be read or written in 300 ms, a database that fails or
+// does not answer in 800 ms (both bounds, not aborts), ranges that cannot be fetched, a request dated before the
+// store's newest month, a page whose article or table of contents cannot be read: the page is
+// served whole, the header says `state=unknown` with its `reason`, and the reason is counted per
+// UTC day in the store's `meter_daily` (no identifiers).
+//
+// A SLOW STORE OR DATABASE STILL COUNTS THE PAGE (v1.377.0). The verdict waits for the store at most
+// 300 ms, and for the account's database at most 800 ms; past that the page is served whole at once,
+// and the count already on its way is handed to the platform (`context.waitUntil`), so it still
+// lands after the response has gone. Without that the runtime may cancel it once the response is
+// sent. It is the SAME count, never a second one: the store's single conditional insert (a late one
+// skips the verdict's read), or the database's single call (aborted only at 25 s, inside the
+// platform's limit for kept work). So a page is counted once whichever way the answer comes, and
+// never past the limit. Only a timeout defers a count; an error ends it. A late count that fails is
+// logged (its reason only: no address, no page) and noted as `late-count-failed`; the reader has
+// the page already and never sees it. Notes stay best effort (bounded at 300 ms), so on a slow store
+// `meter_daily` can undercount them; the log line is the complete record.
 //
 // THE NUMBERS are named Pages variables with defaults: a visitor's 30 new pages a month
 // (METER_VISITOR_LIMIT) and a factor of 3 for a connection (METER_NET_FACTOR), so a connection of
@@ -67,7 +79,8 @@ const ROLE = /\/(Top|Bottom|Attacker|Defender)$/i;
 export const siteOf = (path) => path.replace(ROLE, "");
 const FREE_CLAIMS = new Set(["answered", "landing", "opened"]);
 const STORE_MS = 300;
-const ACCOUNT_MS = 800;
+const ACCOUNT_MS = 800;           // the verdict waits this long for the database (a bound, not an abort)
+const ACCOUNT_LATE_MS = 25000;    // the call's own abort: a late count kept alive past the response, inside the platform's limit for kept work
 const RANGES_MS = 1500;
 const DNS_MS = 800;
 const DNS_NAMES = 3;
@@ -219,30 +232,42 @@ async function monthSalt(db, month) {
   const newest = (await db.prepare("SELECT MAX(month) AS m FROM salts").first())?.m;
   if (newest && newest > month) throw late("store-late-month");
   const table = tableOf(month);
-  await db.batch([
+  const tables = [
     db.prepare(`CREATE TABLE IF NOT EXISTS ${table} (net TEXT NOT NULL, page TEXT NOT NULL, PRIMARY KEY (net, page)) WITHOUT ROWID`),
     db.prepare("CREATE TABLE IF NOT EXISTS meter_daily (day TEXT NOT NULL, what TEXT NOT NULL, n INTEGER NOT NULL, PRIMARY KEY (day, what)) WITHOUT ROWID"),
-  ]);
+  ];
   let row = await db.prepare("SELECT salt FROM salts WHERE month = ?").bind(month).first();
   if (!row) {
     // The month's first request: mint its salt, then DROP every EARLIER month's table and salt, so no
     // earlier code can be linked again. Never the current month, never a later one. One table per
     // month: a DROP, never a delete of every row. The daily notes keep two months.
-    await db.prepare("INSERT OR IGNORE INTO salts (month, salt) VALUES (?, ?)")
+    // The mint asks AGAIN, in the same statement, that no later month exists: a slow request (its
+    // count kept alive past the response) can resume after the next month's first request has rolled
+    // over, and must then mint nothing and create nothing (store-late-month). So the month's table
+    // is created only once its salt is confirmed.
+    await db.prepare("INSERT OR IGNORE INTO salts (month, salt) SELECT ?1, ?2 WHERE NOT EXISTS (SELECT 1 FROM salts WHERE month > ?1)")
       .bind(month, hex(crypto.getRandomValues(new Uint8Array(32)))).run();
+    row = await db.prepare("SELECT salt FROM salts WHERE month = ?").bind(month).first();
+    if (!row) throw late("store-late-month");
     const old = await db.prepare("SELECT name FROM sqlite_master WHERE type = 'table' AND name GLOB 'reads_[0-9][0-9][0-9][0-9][0-9][0-9]' AND name < ?")
       .bind(table).all();
     const drops = (old.results || []).map((r) => db.prepare(`DROP TABLE IF EXISTS ${tableOf(r.name.slice(6, 10) + "-" + r.name.slice(10))}`));
     const [y, m] = month.split("-").map(Number);
     const keepFrom = new Date(Date.UTC(y, m - 2, 1)).toISOString().slice(0, 10);
-    await db.batch([...drops, db.prepare("DELETE FROM salts WHERE month < ?").bind(month),
+    await db.batch([...tables, ...drops, db.prepare("DELETE FROM salts WHERE month < ?").bind(month),
       db.prepare("DELETE FROM meter_daily WHERE day < ?").bind(keepFrom)]);
-    row = await db.prepare("SELECT salt FROM salts WHERE month = ?").bind(month).first();
+  } else {
+    // A salt found here can still be dropped by a rollover before the next statement; a count that
+    // then lands writes one row under a salt the store no longer holds (linked to nothing) in a
+    // table the next month's first request drops.
+    await db.batch(tables);
   }
   salts.set(db, new Map([[month, row.salt]]));
   return row.salt;
 }
-export async function countNetwork(db, now, network, site, limit) {
+// `wanted` is asked once the insert is done: a count that is late (its reader served already) skips
+// the verdict's read, which nobody would use.
+export async function countNetwork(db, now, network, site, limit, wanted = () => true) {
   const month = monthOf(now), table = tableOf(month);
   const salt = await monthSalt(db, month);
   const net = (await hmac(salt, "net|" + network)).slice(0, 32);
@@ -252,6 +277,7 @@ export async function countNetwork(db, now, network, site, limit) {
   const ins = await db.prepare(`INSERT OR IGNORE INTO ${table} (net, page) SELECT ?1, ?2 WHERE (SELECT COUNT(*) FROM ${table} WHERE net = ?1) < ?3`)
     .bind(net, page, limit).run();
   const added = Number(ins?.meta?.changes ?? 0) > 0;
+  if (!wanted()) return null;
   const r = await db.prepare(`SELECT COUNT(*) AS n, COALESCE(SUM(page = ?2), 0) AS seen FROM ${table} WHERE net = ?1`).bind(net, page).first();
   const used = Number(r?.n) || 0;
   if (added) return { state: "open", used };
@@ -270,6 +296,12 @@ async function note(env, now, reason) {
     ])), "note-timeout");
   } catch { /* a note is never worth an error */ }
 }
+// A late count that did not land (A SLOW STORE OR DATABASE): logged with its reason only, never an address or a
+// page, and noted. It resolves, never throws: the reader has the page already.
+function lateCountFailed(env, now, e) {
+  console.warn("[allowance] a late count did not land: " + (e?.reason || String(e?.message || e).slice(0, 160)));
+  return note(env, now, "late-count-failed");
+}
 
 // ── the account count (Supabase) ────────────────────────────────────────────────────────────
 // -> a verdict, or { signedOut }, or { notCounted }, or throws { reason } (fail open, noted)
@@ -280,7 +312,7 @@ async function countAccount(env, token, path, fetcher) {
       method: "POST",
       headers: { apikey: env.SUPABASE_ANON_KEY, authorization: "Bearer " + token, "content-type": "application/json" },
       body: JSON.stringify({ page: path }),
-      signal: AbortSignal.timeout(ACCOUNT_MS),
+      signal: AbortSignal.timeout(ACCOUNT_LATE_MS),
     });
   } catch (e) {
     throw late(e?.name === "TimeoutError" || e?.name === "AbortError" ? "account-timeout" : "account-unreachable");
@@ -421,11 +453,15 @@ export function makeAllowance(deps = {}) {
     if (token) {
       if (!env.SUPABASE_URL || !env.SUPABASE_ANON_KEY) await later(note(env, now, "account-config"));
       else {
+        // ONE call to the database, raced against the bound. Late, the same call is kept alive past the
+        // response (A SLOW STORE OR DATABASE): the database counts the page when it answers.
+        const asking = countAccount(env, token, path, fetcher);
         try {
-          const v = await countAccount(env, token, path, fetcher);
+          const v = await within(ACCOUNT_MS, asking, "account-timeout");
           if (v.notCounted) return send({ state: "free", scope: "account", reason: "not-a-counted-page" });
           if (!v.signedOut) return send({ ...v, scope: "account" });
         } catch (e) {
+          if (e.reason === "account-timeout") later(asking.catch((f) => lateCountFailed(env, now, f)));
           return send({ state: "unknown", scope: "account", reason: e.reason || "account-error" });
         }
       }
@@ -437,10 +473,15 @@ export function makeAllowance(deps = {}) {
     const network = networkOf(ip);
     if (!network) return send({ state: "unknown", scope: "network", reason: "no-address" });
     if (!env.METER_DB) return send({ state: "unknown", scope: "network", reason: "store-missing" });
+    // ONE count, raced against the bound. Late, the same count is kept alive past the response (A SLOW
+    // STORE OR DATABASE), and it skips the verdict's read.
+    let served = false;
+    const counting = countNetwork(env.METER_DB, now, network, site, numbers.networkLimit, () => !served);
     try {
-      const v = await within(STORE_MS, countNetwork(env.METER_DB, now, network, site, numbers.networkLimit), "store-timeout");
+      const v = await within(STORE_MS, counting, "store-timeout");
       return send({ ...v, scope: "network", limit: numbers.networkLimit });
     } catch (e) {
+      if (e.reason === "store-timeout") { served = true; later(counting.catch((f) => lateCountFailed(env, now, f))); }
       return send({ state: "unknown", scope: "network", reason: e.reason || "store-error" });
     }
   };

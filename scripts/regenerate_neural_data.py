@@ -44,7 +44,8 @@ generated+committed static asset):
     aliases, graph membership, neutral verified products and compact opening-preview metadata.
     Rich guide evidence and non-graph references live only in deferred System dossiers. Referral activation
     is an emitted-artifact postbuild step, never source content.
-  - aliases.json : deferred exact site-id -> {aka:[], family?:{name,aka:[]}} index.
+  - aliases.json : deferred exact site-id alias index, format 2 {sites, families} (ROOM1); decoded by
+                   ngWireAliases to site-id -> {aka:[], family?:{name,aka:[]}}.
     Own aliases and inherited family aliases retain provenance; no graph wire changes.
 
 Deterministic (stable ordering) so re-runs diff cleanly; safe to wire into `regenerate`.
@@ -2949,6 +2950,43 @@ def build_concepts(node_ids: list[str]) -> tuple[dict, dict]:
     principle_sources = [(ctype, path, source, _principle_instructions(source))
                          for ctype, path, source in _principle_sources()]
     ordinals = load_ordinals()
+    # MORE2 (the owner's U269 a, 8 Dec 2026): a technique's article lists "Related principles", the Principles that name the
+    # move EXPLICITLY: the principle's own glue (its related_content and its reviewed family selectors) and the moves whose own
+    # related_content names the principle, gathered here once (the reverse half). NEVER its applicability terms (nodeMask): a
+    # blanket principle ("Base", "Frames") applies to hundreds of sites, and a list of hundreds is not "related". The same
+    # reverse rule the applicability walk below uses (`reverse`), with one difference, the review's L1 (Cobbler's ruling, 8 Dec 2026):
+    # a BARE name resolves as the site's own pages resolve it (regenerate_md_from_json.py, `build_wikilink_resolver`: a file stem
+    # first, Positions > Transitions > Submissions > Principles, then the aliases in the same order). "Leg Entanglement" is both a
+    # Position and a Principle, and the move's own page links it to the Position, so it names the principle only when the source
+    # writes "Principles/Leg Entanglement". The applicability walk keeps its rule (its lit sets are Explore's, not this PR's).
+    site_first: dict = {}               # a bare name -> the category the site's link resolves it to
+    site_alias: dict = {}
+    for category in ("Positions", "Transitions", "Submissions", "Principles"):
+        for f in sorted((ROOT / "content" / category).rglob("*.json")):
+            site_first.setdefault(f.stem, category)
+            try:
+                d = json.loads(f.read_text(encoding="utf-8"))
+            except (OSError, ValueError):
+                continue
+            if not isinstance(d, dict):
+                continue
+            for alias in [d.get("name")] + list(d.get("aliases") or []):
+                if isinstance(alias, str) and alias.strip() and alias != f.stem:
+                    site_alias.setdefault(slugify(alias), category)
+    named_by: dict = {}
+    principle_names = {slugify(a) for c, _f, _p, n, d in raw if c == "Principle" for a in [n, *(d.get("aliases") or [])]}
+    site_kept = 0                       # a principle's bare name the site links to another page: counted and printed
+    for ctype, source_path, source, _instruction in principle_sources:
+        for ref in source.get("related_content") or []:
+            if isinstance(ref, dict) and ref.get("name"):
+                written = str(ref["name"])
+                bare = written.removeprefix("Principles/")
+                if bare == written and (site_first.get(bare) or site_alias.get(slugify(bare)) or "Principles") != "Principles":
+                    site_kept += slugify(bare) in principle_names
+                    continue
+                named_by.setdefault(slugify(bare), []).append((ctype, source.get("name") or source_path.stem))
+    print(f"concepts.json refs: {site_kept} bare related_content name(s) on a move spell a principle but are another page's on "
+          f"the site (a Position first), so they name no principle")
     stats: dict = {}                    # rung coverage, printed and shipped in _meta
     non_graph = md_only = path_spelled = fam_expanded = 0
     for cat, folder, path, name, data in raw:
@@ -3008,7 +3046,9 @@ def build_concepts(node_ids: list[str]) -> tuple[dict, dict]:
                 if not hits:
                     raise ValueError(f"{name}: unknown applicability family {family!r}")
                 nodes.extend(hits)
-                glue.append({"ref": family, "nodes": hits, "role": "This submission family uses or opposes the principle across its variants."})
+                # `fam`, as a System's glue marks one (above): this role is one sentence for every family, never an authored why, so
+                # a technique's Related principles shows the summary alone for it (the review's L6, Cobbler's ruling, 8 Dec 2026).
+                glue.append({"ref": family, "nodes": hits, "role": "This submission family uses or opposes the principle across its variants.", "fam": 1})
             own_names = {slugify(name), *(slugify(a) for a in data.get("aliases", []))}
             for ctype, source_path, source, instruction in principle_sources:
                 matches = [term for term, pattern in zip(applicability.get("terms", []), patterns)
@@ -3038,6 +3078,21 @@ def build_concepts(node_ids: list[str]) -> tuple[dict, dict]:
         # The chunk key. `|Principle` / `|Learning` keeps it out of the technique key space, which
         # is bare display names — two libraries authoring "Base" would otherwise share a slot.
         key = f"{name}|{cat}"
+        # MORE2: the moves this principle names, as share ordinals (`refs` on its row; the app maps them back with
+        # _ordinalIndex). `{}` as the resolver's stats: these are the same refs again, never new rung coverage.
+        refs: set = set()
+        if cat == "Principle":
+            refs = {nid for g in glue for nid in g["nodes"]}
+            for alias in {slugify(name), *(slugify(a) for a in data.get("aliases", []))}:
+                for ctype, move in named_by.get(alias, []):
+                    refs.update(_resolve_member(move, ctype, None, ids, idx, {})[0] or [])
+            # Moves only (the review's L5): the section is a technique's, and no page reads a position's refs. Positions shipped
+            # 219 of 939 for nobody, and counted in the floor below, which then stayed green with every technique ref gone.
+            refs = {nid for nid in refs if nid.startswith(("Transitions/", "Submissions/"))}
+            lost = sorted(nid for nid in refs if nid not in ordinals)
+            if lost:
+                raise SystemExit(f"[neural] {name}: {len(lost)} related move(s) carry no share ordinal ({lost[:5]}), so a "
+                                 f"technique's Related principles would silently drop them. Run `npm run regenerate:graph`.")
         body = _concept_body(data, cat)
         if cat == "Learning":
             readings, missing_readings = related_readings(data, readings_index)
@@ -3083,6 +3138,7 @@ def build_concepts(node_ids: list[str]) -> tuple[dict, dict]:
             **({"nodes": sorted(set(nodes))} if not applicability else {}),
             **({"nodeMask": format(sum(1 << ordinals[nid] for nid in set(nodes)), "x")} if applicability and not all_nodes else {}),
             **({"allNodes": True} if all_nodes else {}),
+            **({"refs": sorted(ordinals[nid] for nid in refs)} if refs else {}),
             **({"unresolved": unresolved} if unresolved else {}),
         })
 
@@ -3098,9 +3154,20 @@ def build_concepts(node_ids: list[str]) -> tuple[dict, dict]:
                 md_missing.append(f"{folder}/{md.stem}")
 
     concepts.sort(key=lambda c: (c["cat"] != "Principle", c["name"].lower()))
+    # THE INDEX SHIPS NEITHER `url` NOR `key` (ROOM1, v1.373.0): each is a fixed rule over fields the row
+    # already carries, `url` = "/" + id and `key` = name + "|" + cat, and the readers rebuild both with ONE
+    # function, ngWireConcepts (neural/src/wire-keys.src.js; the app at its fetch, the specs and the unit suite
+    # at their disk reads; check_systems_payload.py spells the key rule in Python). 6,348 B of the deferred
+    # download. A row the rule would not rebuild exactly is a build error, never a silent drop.
+    for c in concepts:
+        url, key = c.pop("url"), c.pop("key")
+        if url != f"/{c['id']}" or key != f"{c['name']}|{c['cat']}":
+            raise SystemExit(
+                f"[neural] concept {c['id']!r}: url {url!r} / key {key!r} do not follow the rule the readers "
+                f"rebuild them by (\"/\" + id, name + \"|\" + cat), so they cannot be left out of concepts.json")
     # Generated from content/Principles/*.json and content/Learning/*.json. nodes
     # name graph ids, nodeMask encodes permanent share ordinals as a hex bitset,
-    # and allNodes covers every graph site. key addresses the content/ dossier.
+    # and allNodes covers every graph site. The dossier key (name|cat) and the url are rebuilt by the readers.
     # mdOnlyPages names authored .md without a sibling .json or structured body.
     return (
         {
@@ -3115,6 +3182,8 @@ def build_concepts(node_ids: list[str]) -> tuple[dict, dict]:
                 "pathSpelledRefs": path_spelled,
                 "crossTypeRefs": stats.get("crossType", 0),
                 "familyExpandedRefs": fam_expanded,
+                "refs": sum(len(c.get("refs", [])) for c in concepts),
+                "refPrinciples": sum(1 for c in concepts if c.get("refs")),
                 "mdOnly": md_only,
                 "mdOnlyPages": md_missing,
             },
@@ -3184,6 +3253,48 @@ def build_alias_index(nodes: list[dict]) -> dict:
     return dict(sorted(index.items()))
 
 
+def decode_alias_index(wire: dict) -> dict:
+    """The Python twin of ngWireAliases (neural/src/wire-keys.src.js): format 2 back to site -> record."""
+    out = {site: {"aka": aka} for site, aka in wire["sites"].items()}
+    for fam in wire["families"]:
+        for site, aka in fam["sites"].items():
+            if site in out:
+                raise SystemExit(f"[neural] aliases.json names {site!r} twice")
+            out[site] = {"aka": aka, "family": {"name": fam["name"], "aka": list(fam["aka"])}}
+    return out
+
+
+def encode_alias_index(index: dict) -> dict:
+    """aliases.json format 2 (ROOM1, v1.373.0): each submission family's aka list once, its member sites under it.
+
+    Format 1 repeated `{name, aka}` on every member: 155 sites of 16 families, 12,754 B of a 25,060 B deferred file.
+    The app decodes with ngWireAliases (neural/src/wire-keys.src.js) to exactly the per-site record format 1
+    shipped. Two members of one family naming different aka lists would make the shared list a lie, so that is a
+    build error; and the file is written only if it decodes back to the index, every site and every field.
+    """
+    sites, families = {}, {}
+    for site, rec in index.items():
+        fam = rec.get("family")
+        if not fam:
+            sites[site] = rec["aka"]
+            continue
+        slot = families.setdefault(fam["name"], {"name": fam["name"], "aka": fam["aka"], "sites": {}})
+        if slot["aka"] != fam["aka"]:
+            raise SystemExit(f"[neural] alias family {fam['name']!r}: {site} names aka {fam['aka']!r}, another "
+                             f"member {slot['aka']!r}; format 2 holds one list per family")
+        slot["sites"][site] = rec["aka"]
+    wire = {"sites": sites, "families": list(families.values())}
+    if decode_alias_index(wire) != index:
+        raise SystemExit("[neural] aliases.json format 2 does not decode to the alias index; refusing to emit")
+    members = sum(len(f["sites"]) for f in families.values())
+    print(f"  aliases.json format 2: {len(sites)} plain sites + {members} members of {len(families)} families, "
+          f"round trip exact")
+    if not sites or not members:
+        raise SystemExit("[neural] aliases.json format 2: zero plain sites or zero family members; the encoder "
+                         "matched nothing, which reads exactly like a pass")
+    return wire
+
+
 def main() -> None:
     if not LAYOUT.exists() or not GRAPH.exists():
         print(f"ERROR: need {LAYOUT} and {GRAPH} (run regenerate:graph first)", file=sys.stderr)
@@ -3205,10 +3316,15 @@ def main() -> None:
     gd = build_graph_data(layout, graph, ordinals)
     from submission_choices import write_details
     write_details(ROOT, OUT_DIR)
-    (OUT_DIR / "graph-data.json").write_text(json.dumps(gd, ensure_ascii=False, separators=(",", ":")))
+    # The base web ships as `linkRuns` (ROOM1, v1.373.0; scripts/_wire_links.py): `gd` keeps its `links` pairs in
+    # memory for everything below, and only the written file carries the runs.
+    from _wire_links import with_link_runs
+    gd_wire = with_link_runs(gd)
+    print(f"  graph-data.json linkRuns: {len(gd['links'])} links in {len(gd_wire['linkRuns'])} runs, round trip exact")
+    (OUT_DIR / "graph-data.json").write_text(json.dumps(gd_wire, ensure_ascii=False, separators=(",", ":")))
     aliases = build_alias_index(gd["nodes"])
     (OUT_DIR / "aliases.json").write_text(
-        json.dumps(aliases, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+        json.dumps(encode_alias_index(aliases), ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 
     # Retired payloads: delete them if an older tree still has them. These are the two files the
     # whole first-run defect was made of (16.4MB + 21.2MB), the output dir is gitignored, and a
@@ -3242,6 +3358,13 @@ def main() -> None:
           f"path, {cm['crossTypeRefs']} resolved under a section the author did not type, "
           f"{cm['familyExpandedRefs']} family-expanded and deliberately NOT anchored, "
           f"{cm['mdOnly']} .md-only page(s) skipped)")
+    # MORE2: POSITIVE COVERAGE (CLAUDE.md section 6.6). Zero refs would ship a technique article with no Related principles
+    # anywhere, which looks exactly like "no principle names this move".
+    print(f"concepts.json refs: {cm['refPrinciples']} principles name {cm['refs']} technique sites explicitly "
+          f"(a technique article's Related principles)")
+    if not cm["refs"]:
+        raise SystemExit("[neural] concepts: no principle names a single move (`refs`), so every technique article would "
+                         "lose its Related principles in silence. Check the related_content join above.")
     print(f"concepts/: {len(concept_dossiers)} readable bodies into the content/ chunk space, "
           f"fattest {_cmax} bytes (chunk ceiling 40,000)")
     # POSITIVE COVERAGE, HARD FLOOR (CLAUDE.md section 6.6). Every concept must reach a body: this

@@ -27,7 +27,8 @@ const DEFAULT = {} as const
  *   · one answer short of the goal, the one card left is the one due longest, not the position worth most (the guard);
  *   · paging the queue and "Keep practising" without answering store NOTHING: every localStorage key and value is
  *     byte-identical (the pattern of rating-reader.spec.ts);
- *   · a record with no answer in it is never read as a worth session: today's order serves it, and says so once.
+ *   · a record with no answer in it is dealt by the order like anyone's, naming no fallback (PLAN2, v1.398.0; until then today's
+ *     order served it, the weak spots, and said so once).
  * MUTANTS (v1.278.0), each built into the bundle (`npm run dev:neural:app`) and run against this file under the lock; the
  * table is in docs/Changelog-Archive.md (v1.278.0):
  *   P1 the cold oldest-first queue kept in front of the worth plan (`_practiceAppend`)   → "the session is the plan's queue"
@@ -61,7 +62,7 @@ const DEFAULT = {} as const
  *     untouched, the session takes its plan again (the 3 due longest in the 20, the same first row); touched (a card turned),
  *     the plan is unchanged and one `neural_practice_unguarded` says so. The session's arithmetic, the failed and ended
  *     cases and the once rule are tests/practice_page.test.mjs's (mutants G3 to G6 there).
- *   · R409-6: "a record with no answer…" pins the fold's button reading "More new cards · …" in today's order too.
+ *   · R409-6: "a record with no answer…" pins the fold's button reading "More new cards · …" (until PLAN2, in today's order).
  *   · item 4 (the Path band's chip and reason line at 390x631, 360x740, 320x568 and on a web font, R409-R1): RETIRED with the
  *     band in v1.287.0, its three width tests and its font test with it.
  * NOT COVERED here: the order's arithmetic (the unit suite and its 15 mutants), no-gi on a page (the unit reads both
@@ -220,7 +221,9 @@ for (const touch of [true, false]) {
       // day's positions; a row it adds is named apart, never numbered (STAGE3-R1, finding 3)
       const more = await page.evaluate(() => Math.min(10, (window as W).__neural._session.plan.more.length))
       expect(more, "there is more to add").toBeGreaterThan(0)
-      await expect(page.locator("[data-plan-more]"), "its label says what it adds").toHaveText(/^More new cards · (weakest first|ranked by your study comparison.*)$/)
+      // PLAN2 (v1.398.0): this day of reviews priced nothing, and its button says the press prepares for rolls from standing
+      // (the press prices them then: plan-start-standing.spec.ts); a comparison names itself
+      await expect(page.locator("[data-plan-more]"), "its label says what it adds").toHaveText(/^More new cards · (for rolls that start standing|ranked by your study comparison.*)$/)
       await journey(page).masterList()   // PUX1: it is on the list, behind ≡
       await press(page, "[data-plan-more]", "More new cards", touch)
       await expect.poll(() => page.evaluate(() => (window as W).__neural._session.keys.length)).toBe(s.keys.length + more)
@@ -492,23 +495,26 @@ for (const touch of [true, false]) {
       await expect(dot, "and the closed drawer's icon wears no dot past the goal").toBeHidden()
     })
 
-    test(`a record with no answer is today's order, and says so once (${touch ? "touch" : "mouse"})`, async ({ page }) => {
-      await boot(page, 20770)
+    // PLAN2 (v1.398.0, the owner's U270 a): a record with no answer is dealt by the order like anyone's, never "empty" and the weak
+    // spots (VISION1's one gap). Its player knows no move ("asked": `knowsPlanMoves` would mark every move the plan asks, and the
+    // record would hold answers). plan-start-standing.spec.ts pins what that order is (from standing, standing first)
+    test(`a record with no answer is the order's, and names no fallback (${touch ? "touch" : "mouse"})`, async ({ page }) => {
+      await boot(page, 20770, undefined, {}, CLASSIC, "asked")
       await press(page, ".ng-logo", "open the drawer", touch)
       await press(page, '[data-explore-stats] [data-b="due"]', "the Practice row", touch)
-      await expect.poll(() => page.evaluate(() => (window as W).__neural._session?.plan?.orderStatus || null), { timeout: 30_000, message: "the plan lands" }).toBe("empty")
+      await expect.poll(() => page.evaluate(() => (window as W).__neural._session?.plan?.orderStatus || null), { timeout: 30_000, message: "the plan lands" }).toBe("ok")
       const r = await page.evaluate(() => {
         const a = (window as W).__neural
         return { order: a._session.plan.order, beats: a.beats.filter((b: W) => b.beat === "practice_order_fallback").map((b: W) => b.reason),
           rows: [...document.querySelectorAll("[data-session] [data-session-row]")].map((x) => x.getAttribute("data-practice-kind")) }
       })
-      expect(r.order).toBe("oldest")
-      expect(r.beats, "the fallback is named, once").toEqual(["empty"])
+      expect(r.order).toBe("worth")
+      expect(r.beats, "no fallback is named").toEqual([])
       expect(r.rows.length, "and it still serves a session").toBeGreaterThan(0)
       expect(r.rows.every((k: string) => k === "new"), "of new cards").toBe(true)
       // R409-6 (the orchestrator, seen live on the preview at 10:40, 14 Nov): the fold's button is one button with one label
       // in both orders; here it read "Keep practising · more new cards" while the worth session read "More new cards · …"
-      await expect(page.locator("[data-plan-more]"), "the fold's button, as in a worth session").toHaveText(/^More new cards \u00b7 (weakest first|ranked by your study comparison)/)
+      await expect(page.locator("[data-plan-more]"), "the fold's button, as in a worth session").toHaveText(/^More new cards \u00b7 (for rolls that start standing|weakest first|ranked by your study comparison)/)
     })
 
     // THE GUARD AND THE LIVE SET (R409, the reader's finding 1). The rating's live files are HELD by the harness until after

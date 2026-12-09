@@ -16,6 +16,8 @@ from pathlib import Path
 from urllib.parse import quote, unquote, urljoin, urlsplit
 from xml.etree import ElementTree as ET
 
+from _indexnow import key_file
+
 ROOT = Path(__file__).resolve().parent.parent
 BASE = "https://bjjgraph.org"
 CATEGORIES = ("Positions", "Transitions", "Submissions", "Principles", "Systems", "Learning")
@@ -177,6 +179,12 @@ def generate(public):
         ET.register_namespace("", "http://www.sitemaps.org/schemas/sitemap/0.9")
         tree.write(sitemap, encoding="utf-8", xml_declaration=True)
     shutil.copyfile(ROOT / "source/quartz/static/robots.txt", public / "robots.txt")
+    # THE INDEXNOW KEY AT THE ROOT (v1.393.2, INDEXNOW1). Quartz serves source/quartz/static/ under /static/, and a key
+    # file vouches only for URLs under its own folder, so the /static/ copy vouched for no page and every production
+    # submission was refused 403. This root copy is the keyLocation scripts/indexnow_submit.py names and checks;
+    # the rule for which file is the key is scripts/_indexnow.py. Never print the key.
+    key = key_file(ROOT / "source/quartz/static")
+    shutil.copyfile(key, public / key.name)
     for name in ("auth.md", "api.md", "openapi.json"):
         shutil.copyfile(ROOT / "site" / name, public / name)
     well_known = public / ".well-known"
@@ -199,7 +207,7 @@ def generate(public):
         route = "/" + "/".join("*" if part.startswith("[") else part for part in parts)
         includes.add(route.removesuffix("/index") or "/")
     (public / "_routes.json").write_text(json.dumps({"version": 1, "include": sorted(includes), "exclude": []}, indent=2) + "\n")
-    print(f"[agent_discovery] {len(records)} public Markdown pages; {removed} noindex sitemap entries removed; root discovery files published")
+    print(f"[agent_discovery] {len(records)} public Markdown pages; {removed} noindex sitemap entries removed; root discovery files and the IndexNow key file published")
 
 
 if __name__ == "__main__":

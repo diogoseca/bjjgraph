@@ -11,6 +11,8 @@ export { ngMasterRows, ngMasterStart, ngMasterWhen, ngMasterPaint, ngMasterCard,
 export { ngClozeGo, ngClozeStep, ngClozeClose, ngClozeResume, ngClozeFrame, ngClozeWay, ngClozeLeads, ngClozeAsk, ngClozeLeadsOf } from "./master-cloze.src.js";
 // the light (L2b S1, v1.295.0): what the map shows where; `draw()` calls it through the runtime (`_drawLight`)
 export { ngLightDraw } from "./map-light.src.js";
+// a list studied as a deck (LISTDECK1, v1.383.0): due first, then its new cards; `openListSession` calls these through the runtime
+export { ngListDeck, ngListDeckDue, ngListDeckReview, ngListDeckProgress } from "./list-deck.src.js";
 export const NG_GAMEPLAN_VERSION = 1;
 
 function ngGameplanFreeze(value) {
@@ -60,10 +62,13 @@ export function ngGameplanRecommendations(provider, stamp, decks) {
 }
 
 // D1 (owner, 2026-09-30): "every player, a new one included, always has a plan". With no study
-// comparison to rank by (none requested yet, still computing, or out of date), new material is
-// ranked by the weak-spots ranking the app already computes (FLOW, `weakSpots()`). The plan says so
+// comparison to rank by (none requested yet, still computing, or out of date), the plan's ranking is
+// the weak-spots ranking the app already computes (FLOW, `weakSpots()`). The plan says so
 // (`status: "weak-spots"`, and `comparison` keeps the comparison's own state); it is never passed off
 // as a comparison result. Rows arrive ranked, one per technique family; the same deck gate applies.
+// Since PLAN2 (v1.398.0, the owner's U270 a) NEW material does not come from it on the worth plan: today's new things and
+// "More new cards" come by value from standing (`ngGameplanWorth`); the weak spots rank More new cards only while the value
+// cannot be priced (a cold FLOW, no start, a failed solve), said ("weakest first"), and on today's order (no game yet).
 export function ngGameplanWeakSpots(fallback, decks) {
   const rows = [];
   for (const r of (fallback && fallback.rows) || []) {
@@ -175,7 +180,8 @@ export function ngGameplanBuild({ day, ruleset, revision, stamp, target = 20, de
   const budget = Math.max(0, Math.floor(Number.isFinite(target) ? target : 20)), left = budget - reviewed.length - movesToday;
   // WHAT IS WORTH MOST (U171 a, v1.278.0): the day's rows come from practice-queue.src.js when the app hands it the game:
   // what is due first, worth most first, and a new card only when nothing is due (the owner's Anki rule, ANKI1).
-  // Anything else (no game, no seat map, a record with no answer) is today's order below, and the plan says why.
+  // Anything else (no game, no seat map) is today's order below, and the plan says why. A record with no answer is not one
+  // of them since PLAN2 (v1.398.0): practice-queue.src.js deals it as a session of new things.
   // a goal, never a cap: with nothing left of today's goal, Practice deals another round of the goal's size, by worth
   const order = worth ? ngGameplanOrder({ day, goal: left > 0 ? left : budget, srs, decks, revision, ...worth }) : null;
   if (order && order.status === "ok") return ngGameplanWorth({ day, ruleset, revision, stamp, budget, decks, debt, reviewed, ranking, comparison, order, movesToday });
@@ -258,7 +264,7 @@ function ngGameplanOrder(input) {
   // is rebuilt on every roll exchange (its ledger), and a value rebuilt per exchange would cost a solve a move while nothing the
   // player answered changed; the personal policy it carries refreshes at the next answer (`revision`) or a new kernel
   const key = [input.srs, input.stage, input.game, input.seats, input.day, input.goal, input.revision, exact, input.live,
-    input.moves, input.moveSeats, input.movesRev, input.flow ? input.flow.kernel : input.flow, input.lam, ngPracticeValueGen(), input.lazy];
+    input.moves, input.moveSeats, input.movesRev, input.flow ? input.flow.kernel : input.flow, input.lam, ngPracticeValueGen(), input.lazy, !!input.more];
   const c = ngGameplanOrderAt;
   if (c && c.key.every((v, i) => v === key[i])) return c.order;
   const order = ngPracticeOrder(input);
@@ -266,9 +272,38 @@ function ngGameplanOrder(input) {
   return order;
 }
 
+// "MORE NEW CARDS" BY VALUE (PLAN2): every deck the weak spots' own gate lets in (allowed, cards to ask, headroom left), worth
+// more than nothing from the plan's start, best first, a tie by name. EVERY ROW SAYS WHY IT IS HERE, THE VALUE'S OWN SENTENCE
+// (round 2, the reader's M3): a weak spots row's tier sentence ("Worth polishing once the bigger leaks are closed") under a
+// button that says best first from standing was false. tests/plan_blend.test.mjs pins it. THE RANKING IS THE ORDER'S: every deck priced and sorted once per order (`ngGameplanWorthRank`; the order is
+// memoised above, and its price never changes), and only the gate is read again per plan, since a deck's cards land later.
+// AT MOST 100 ROWS ARE KEPT (`NG_GAMEPLAN_MORE_ROWS`, ten presses of ten): every deck worth more than nothing is about 2,600 (gi
+// 2,648, no-gi 2,420 for a new player); kept whole and ranked per plan, they made every plan 5 to 7 times slower to build (28 to
+// 46 ms against 5 to 6 ms here, about 0.6 MB of rows; measured with the real wire, reports/planner.md, PLAN2) for rows past the
+// tenth press. The weak spots offered 60 to 97
+export const NG_GAMEPLAN_MORE_ROWS = 100;
+const ngGameplanWorthRank = new WeakMap();
+function ngGameplanWorthPool(decks, order) {
+  let rank = ngGameplanWorthRank.get(order);
+  if (!rank) {
+    const priced = [];
+    for (const key of Object.keys(decks)) { const v = order.deckValue(key); if (v > 0) priced.push([key, v]); }
+    priced.sort((a, b) => b[1] - a[1] || ngGameplanCompare(a[0], b[0]));
+    ngGameplanWorthRank.set(order, (rank = priced.map((x) => x[0])));
+  }
+  const out = [];
+  for (const key of rank) {
+    const d = decks[key];
+    if (!d || d.allowed === false || !d.count || !(d.headroom > 0)) continue;
+    out.push({ key, role: key.split("|")[1] || "", source: "worth", reason: "New cards, picked for how much they raise your chance of winning a roll from standing." });
+  }
+  return out;
+}
+
 // THE WORTH PLAN (U171 a): the law's rows in the shape the page plays. A row that holds an owed card is a review row (its
 // `owed` lists those cards; any new card of the same deck rides along), a row of new cards only is a new row. "Keep practising
-// · more new cards" keeps today's ranking (the comparison, else the weak spots), whole decks, as it always has.
+// · more new cards" keeps the comparison's ranking when the player ran one, and otherwise, since PLAN2, the value order's own
+// price (`ngGameplanWorthPool`); until then the weak spots'.
 function ngGameplanWorth({ day, ruleset, revision, stamp, budget, decks, debt, reviewed, ranking, comparison, order, movesToday = 0 }) {
   const card = (n) => n + (n === 1 ? " card" : " cards");
   // THE VALUE ORDER (v1.340.0): when new things came by value, the words say so; when it could not be priced (FLOW cold), the
@@ -280,7 +315,24 @@ function ngGameplanWorth({ day, ruleset, revision, stamp, budget, decks, debt, r
       ? card(r.owed.length) + " due for review, so you keep what you've learned, and " + (r.count - r.owed.length) + " new." : undefined }));
   const due = rows.filter((r) => r.kind === "due"), fresh = rows.filter((r) => r.kind === "new"), keys = new Set(rows.map((r) => r.key));
   const used = new Set([...reviewed, ...rows.flatMap((r) => r.questions)]), more = [];
-  for (const [index, r] of ranking.rows.entries()) {
+  // "MORE NEW CARDS", FOR THE SAME ROLL (PLAN2, v1.398.0; the owner's U270 a, 9 Dec 2026: every pick of your next new technique
+  // prepares for a roll that starts standing). With no comparison of the player's own (the ranking is the weak spots: a roll from
+  // wherever rolls start, a loss counted double), the decks come by what one new card adds from standing, the price today's new
+  // things were dealt by (`order.deckValue`). A COMPARISON THE PLAYER RAN keeps its own ranking: they chose where it starts.
+  // While the value is not priced yet ("pending", a cold FLOW), the weak spots serve, said as before ("weakest first").
+  // `moreFrom` names which, for the button's words (app.src.jsx `_newOrderText`) and the plan's own
+  // A DAY OF REVIEWS priced nothing (practice-queue.src.js: the value only when new material is reached), so it has no deck
+  // price; its button still promises the roll from standing (`morePrice`), and the app keeps the promise: it plans again with
+  // `more`, which prices the decks in slices after the frame, once the button is first in view or at its press, and lands as any
+  // later plan does (app.src.jsx `_practiceMoreLanded`); a press before that waits, said (`moreWait`). THE PROMISE ONLY WHERE IT
+  // CAN BE KEPT (round 2, the reader's L1): a cold FLOW or a start the kernel lacks prices nothing (`order.canPrice` false), so
+  // the button says "weakest first" from the start, never a promise of standing that flips at the press
+  const moreFrom = ranking.status !== "weak-spots" ? "comparison" : typeof order.deckValue === "function" ? "worth" : "weak-spots";
+  const morePrice = moreFrom === "weak-spots" && !order.moreAsked && !!order.canPrice && !!order.value && (order.value.status === "unused" || order.value.status === "pending");
+  const pool = moreFrom === "worth" ? ngGameplanWorthPool(decks, order) : ranking.rows;
+  let moreCapped = false;
+  for (const [index, r] of pool.entries()) {
+    if (moreFrom === "worth" && more.length >= NG_GAMEPLAN_MORE_ROWS) { moreCapped = true; break; }
     const d = decks[r.key];
     if (keys.has(r.key) || !d) continue;
     const questions = [...new Set(d.questions || [])].filter((q) => !used.has(q)), pending = d.exact ? 0 : Math.max(0, d.count - (d.questions || []).length);
@@ -303,7 +355,14 @@ function ngGameplanWorth({ day, ruleset, revision, stamp, budget, decks, debt, r
   return ngGameplanFreeze({
     version: NG_GAMEPLAN_VERSION, day, ruleset, revision, stamp, target: budget, queue: rows.map((r) => r.key),
     reviewed, due, fresh, more, blocked: debt.blocked, dueQuestions, status: ranking.status, comparison,
-    assumptions: ranking.assumptions, newFrom: "worth", order: "worth", orderStatus: "ok",
+    // `moreText`: the words after "More new cards ·" when they come by value, carried here so the eager bundle holds none of them
+    assumptions: ranking.assumptions, newFrom: "worth", moreFrom, ...(moreFrom === "worth" || morePrice ? { moreText: "for rolls that start standing" } : {}),
+    ...(morePrice ? { morePrice, moreWait: "finding the best for rolls that start standing\u2026" } : {}), ...(order.morePending ? { morePending: true } : {}),
+    // WHY THE BUTTON STOPS (round 2, the reader's L9): its list empty, the button says so instead of going grey without a word;
+    // by value the list holds the best 100 (`NG_GAMEPLAN_MORE_ROWS`), so after ten presses that is the reason
+    moreEnd: moreCapped ? "A session adds at most " + NG_GAMEPLAN_MORE_ROWS + " new techniques"
+      : moreFrom === "comparison" ? "That is every technique your comparison ranked" : "That is every new technique for now",
+    order: "worth", orderStatus: "ok",
     visits: order.visits, counts: order.counts, guarded, missing: ranking.missing, room: newCards, newCards, dueCards: dueQuestions.length,
     total, overrun: Math.max(0, reviewed.length + total + ngGameplanMoveTerms({ movesToday, moves: order.moves }) - budget),
     // S0: the asked moves pass through as the order listed them (each visit's `moves` too), with today's move answers. The
@@ -316,14 +375,18 @@ function ngGameplanWorth({ day, ruleset, revision, stamp, budget, decks, debt, r
     // finding 1); and "Keep practising" deals the next round, "More new cards" adds whole techniques (finding 5)
     // the view's name since v1.276.0 (owner U169 c), "Master the game": the deferred planner cannot see app.src.jsx's
     // NG_PRACTICE_NAME, so the words are here; tests/practice_queue.test.mjs pins the two equal
+    // v1.382.0 (U267 a, win chance only): the new-card clause ends at "the way you play". Until then it went on ", a loss counting
+    // as 3 wins" (U229 c), the one place a player read the plan's loss weight. Pinned by tests/plan_blend.test.mjs and
+    // e2e/journeys/gameplan-learning-loop.spec.ts
     why: "Master the game asks the cards that are due first, position by position, starting where it is worth most: what comes up most in " +
       "your rolls and what you are closest to forgetting. It asks about six at a position at a time, and a position comes round again " +
       "while its cards are due. " + (guarded ? "The three cards due longest come every day, " + (order.moves ? "moves among them, " : "") + "so none waits forever. " : "") + "New cards come only when nothing " +
       "due in this game is left" + (byValue ? ", the ones that most raise your chance of winning a roll from standing first, the way you " +
-      "play, a loss counting as " + order.value.lam + " wins" : "") + "; a card due in a deck this ruleset leaves out waits in \u201cEverything owed, oldest first\u201d. " +
+      "play" : "") + "; a card due in a deck this ruleset leaves out waits in \u201cEverything owed, oldest first\u201d. " +
       "Correct answers make your moves more likely to work in the game; that is not a measure of real grappling. A question two decks " +
-      "share counts once. \u201cKeep practising\u201d deals the next round; \u201cMore new cards\u201d adds whole new techniques: " +
-      ranking.assumptions.join(" "),
+      "share counts once. \u201cKeep practising\u201d deals the next round; \u201cMore new cards\u201d adds whole new techniques" +
+      // PLAN2: by value, the same rule as today's new things, and the weak spots' own caveat would describe another ranking
+      (moreFrom === "worth" || morePrice ? ", the ones that most raise your chance of winning a roll from standing first." : ": " + ranking.assumptions.join(" ")),
   });
 }
 
@@ -348,7 +411,8 @@ export function ngGameplanLines(plan, live, key) {
     count: n + (n === 1 ? " position" : " positions") + ": " + (live.dueCards ? cards(live.dueCards) + " to review \u00b7 " : "") +
       (fresh ? fresh + (plan.value && plan.value.status === "ok" ? " new, by how much they raise your win chance" : " new, by how often they come up in your rolls")
         : "new cards come when nothing is due") +
-      (extra ? "; " + extra + " more new, " + (plan.status === "weak-spots" ? "weakest first" : "ranked by your study comparison") : "") +
+      // (PLAN2: rows "More new cards" added by value say so, as its button does; "weakest first" there was false from v1.398.0)
+      (extra ? "; " + extra + " more new, " + ((plan.moreFrom === "worth" && plan.moreText) || (plan.status === "weak-spots" ? "weakest first" : "ranked by your study comparison")) : "") +
       (path ? "; " + path + " from belt lessons" : "") +
       // a card due in a deck this ruleset hides or does not price never stops new cards (ANKI1-R1, finding 1): the line says
       // how many, and where they are, in the words the polite line uses for content that is not available

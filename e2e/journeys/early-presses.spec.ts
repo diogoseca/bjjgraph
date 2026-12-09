@@ -401,7 +401,12 @@ for (const touch of [false, true]) {
 // REFSEARCH-R1, to settle (b): a press on a node of the map with a session open. What the app means to do, from the code
 // (`attachInput`'s tap rule): a press that lands on a node other than the board's own stages a roll there (`stageRollAt` →
 // `rollFromPosition`, the player's caller, which ends any session at its start); a press that lands on no node is the
-// background's, and on a desktop that leaves the panel alone. So the reader's "not taken" presses were presses on no node.
+// background's, and on a desktop that leaves the panel alone (since UXLAB #25 any click outside the panel closes it: both).
+// So the reader's "not taken" presses were presses on no node.
+// SINCE U258 a (owner, 2026-12-07: "during Master the game a click on the map leaves the sidebar and its card alone; the card
+// folds only from the dimmed sidebar, its head or the slab"; U258-R1, the reader's finding 1) the session here is Master the
+// game's, and a press on a node beside it is a press on the map: it stages nothing and leaves the session, its drawer and its
+// view, kept or late alike (it went on to the node, which ended the session and, with UXLAB #25, shut the drawer too).
 // Here the node is one the MAP says is under the pointer (`_hover`, after a real mouse move to its drawn place, the point
 // hit-tested as the canvas), and the press is a real click: kept and late end the same. Like for like: the camera is
 // brought to rest first in both flows (after a kept landing it flies in under the open panel, as after any landing: on a
@@ -410,7 +415,7 @@ for (const touch of [false, true]) {
 // desktop's: on a phone the panel covers the map.
 test.describe("the map, 1440x900", () => {
   test.use({ viewport: { width: 1440, height: 900 } })
-  test("a press on a node of the map ends a session kept across the landing exactly as it ends a late one", async ({ page, context }) => {
+  test("a press on a node of the map leaves a session kept across the landing exactly as it leaves a late one", async ({ page, context }) => {
     const pressNode = async (p: Page) => {
       await expect.poll(async () => { await p.evaluate(() => (window as W).__neural.advance(200)); return p.evaluate(() => { const a = (window as W).__neural; return !!a.camTarget && Math.abs(a.cam.vw - a.camTarget.vw) < 1 }) },
         { message: "premise: the camera has come to rest", timeout: 20_000 }).toBe(true)
@@ -447,8 +452,11 @@ test.describe("the map, 1440x900", () => {
     const p2 = await context.newPage()
     const late = await sessionOn(p2, "/Positions/Mount/Top", false, false)
     const b = await pressNode(p2)
-    expect(b, "premise: a press on a node ends a late session and stages a roll there, the panel left open").toEqual({ sessionEnded: true, practice: false, panelShown: true, view: b.view, staged: 1, paused: true, pressedIsSelected: true })
-    expect(a, "a press on a node of the map ends a kept session exactly as it ends a late one").toEqual(b)
+    // CLAIM CHANGED (U258 a, owner 2026-12-07, above; U258-R1): on dev the press ended the session and staged a roll there, the
+    // panel left open; UXLAB #25 shut the panel with it. During Master the game the press is the map's: nothing staged, the node
+    // not selected, the session the one that was open, Master the game still the drawer's view, the drawer open, the board held
+    expect(b, "premise: a press on a node leaves a late session, its drawer and its view, and stages nothing").toEqual({ sessionEnded: false, practice: true, panelShown: true, view: b.view, staged: 0, paused: true, pressedIsSelected: false })
+    expect(a, "a press on a node of the map leaves a kept session exactly as it leaves a late one").toEqual(b)
     expect(late.errors, "no page error").toEqual([])
   })
 })

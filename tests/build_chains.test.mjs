@@ -14,8 +14,9 @@ import { spawnSync } from 'node:child_process'
 
 const gate = resolve('scripts/check_build_chains.py')
 const PROMOTION = 'node scripts/deploy_gate.mjs promotion'
+const PR_IF = "${{ !cancelled() && steps.site-build.outcome == 'success' }}"
 const shared = ['node emit.mjs', 'node forward.mjs', 'node share.mjs', 'python3 scripts/apply_affiliate_ref.py', 'python3 scripts/regenerate_agent_discovery.py', 'python3 scripts/apply_affiliate_ref.py', 'python3 scripts/check_payload_budget.py']
-const extras = ['cd source && python3 ../scripts/check_seo_parity.py --artifact-only && cd ..', 'python3 scripts/check_systems_payload.py', 'python3 scripts/check_affiliate_surface.py --built', 'python3 scripts/check_analytics_surface.py', 'node scripts/check_analytics_nokey.mjs', 'npm run test:curated']
+const extras = ['cd source && python3 ../scripts/check_seo_parity.py --artifact-only && cd ..', 'python3 scripts/check_sitemap_dates.py', 'python3 scripts/check_systems_payload.py', 'python3 scripts/check_affiliate_surface.py --built', 'python3 scripts/check_analytics_surface.py', 'node scripts/check_analytics_nokey.mjs', 'npm run test:curated']
 function fixture(fn) {
   const root = mkdtempSync(join(tmpdir(), 'build-chains-'))
   mkdirSync(join(root, '.github/workflows'), { recursive: true })
@@ -24,28 +25,35 @@ function fixture(fn) {
     const match = command.match(/python3 (?:\.\.\/)?(scripts\/[^ ]+\.py)/)
     if (match) writeFileSync(join(root, match[1]), 'import sys\n')
   }
-  const pkg = { scripts: { build: shared.join(' && '), 'test:curated': 'node curated.mjs' } }
+  const pkg = { scripts: { build: shared.join(' && '), 'test:curated': 'node curated.mjs', 'validate:sitemap-dates': 'python3 scripts/check_sitemap_dates.py' } }
   const workflows = Object.fromEntries(['deploy.yaml', 'deploy-dev.yaml'].map(name => [name, { jobs: { deploy: { steps: [
     // production-only, before the build: the promotion rule (PRODUCTION_ONLY in the gate, v1.263.3)
     ...(name === 'deploy.yaml' ? [{ name: 'Promoted commit passed the full suite (gate)', run: PROMOTION }] : []),
     { name: 'Build Quartz', run: [...shared, ...extras].join('\n') },
     { uses: 'cloudflare/wrangler-action@pinned', with: { command: 'pages deploy source/public' } },
   ] } } }]))
+  // e2e-full.yml's build job (v1.393.1, SITEMAP1): the PR's own CI build runs the sitemap gate after `site-build`.
+  // Kept apart from `workflows`, whose loops below expect a deploy job in every entry.
+  const pr = { jobs: { build: { steps: [
+    { name: 'Build production site', id: 'site-build', run: 'node emit.mjs' },
+    { name: 'Sitemap dates spread over days, none after the built commit (gate)', if: PR_IF, run: 'npm run validate:sitemap-dates' },
+  ] } } }
   function run() {
     writeFileSync(join(root, 'package.json'), JSON.stringify(pkg))
     for (const [name, workflow] of Object.entries(workflows)) writeFileSync(join(root, '.github/workflows', name), JSON.stringify(workflow))
+    writeFileSync(join(root, '.github/workflows/e2e-full.yml'), JSON.stringify(pr))
     const r = spawnSync('python3', [gate, '--root', root], { encoding: 'utf8' })
     return { status: r.status, output: r.stdout + r.stderr }
   }
-  try { fn({ pkg, workflows, run }) } finally { rmSync(root, { recursive: true, force: true }) }
+  try { fn({ pkg, workflows, pr, run }) } finally { rmSync(root, { recursive: true, force: true }) }
 }
 const step = (w, name) => w[name].jobs.deploy.steps.find(s => s.name === 'Build Quartz')
 function red(r, pattern) { assert.equal(r.status, 1, r.output); assert.match(r.output, pattern) }
-// Authored fixture: seven shared commands and six single-command deploy gates.
+// Authored fixture: seven shared commands and seven single-command deploy gates.
 // Compare complete lines so 70 cannot satisfy an expected count of 7.
 const fixtureChainSummaries = [
-  'deploy.yaml: compared 7 local / 7 deploy steps; 6 required deploy-only gates (6 expanded commands)',
-  'deploy-dev.yaml: compared 7 local / 7 deploy steps; 6 required deploy-only gates (6 expanded commands)',
+  'deploy.yaml: compared 7 local / 7 deploy steps; 7 required deploy-only gates (7 expanded commands)',
+  'deploy-dev.yaml: compared 7 local / 7 deploy steps; 7 required deploy-only gates (7 expanded commands)',
 ]
 function assertChainFixtureCounts(output) {
   const summaries = output.split(/\r?\n/).filter(line => line.includes(': compared '))
@@ -85,10 +93,10 @@ test('chain count control rejects deficient, excess and duplicate summaries', ()
     ['compared 7 local', 'compared 70 local'],
     ['/ 7 deploy', '/ 6 deploy'],
     ['/ 7 deploy', '/ 70 deploy'],
-    ['6 required', '5 required'],
-    ['6 required', '60 required'],
-    ['(6 expanded', '(5 expanded'],
-    ['(6 expanded', '(60 expanded'],
+    ['7 required', '6 required'],
+    ['7 required', '70 required'],
+    ['(7 expanded', '(6 expanded'],
+    ['(7 expanded', '(70 expanded'],
   ]) {
     assert.equal(output.split(before).length - 1, 2, `missing count-control anchor: ${before}`)
     assert.throws(() => assertChainFixtureCounts(output.replaceAll(before, after)), assert.AssertionError)
@@ -416,4 +424,41 @@ test('the publishing tool link with one more command fails as a changed program'
 }))
 test('the publishing tool link made conditional fails as a changed program', () => fixture(f => {
   withWrangler(f, { linkStep: { if: 'always()' } }); red(f.run(), /changed publishing-tool link program/)
+}))
+
+// THE PR BUILD'S SITEMAP GATE (v1.393.1, SITEMAP1). e2e-full.yml runs scripts/check_sitemap_dates.py on the PR's own CI
+// build; nothing read that call site before, so deleting it passed every gate. Mutants, each red here: skip
+// pr_build_gates() -> every red case below; drop the order check -> "before the build"; drop the `if`/ignore check ->
+// "unconditional" and "ignored"; drop the job-level check -> "a continue-on-error job"; drop the expansion check ->
+// "expands to something else". NOT guarded: that e2e-full still triggers on pull_request (the reader's R3, left as is).
+const prGate = (pr) => pr.jobs.build.steps.find(s => String(s.run).includes('validate:sitemap-dates'))
+test('e2e-full.yml: the PR build runs the sitemap gate once, after the site build', () => fixture(({run}) => {
+  const r = run(); assert.equal(r.status, 0, r.output)
+  assert.match(r.output, /^e2e-full\.yml: 1 PR build gate\(s\) after 'site-build': python3 scripts\/check_sitemap_dates\.py$/m)
+}))
+test('e2e-full.yml: without the sitemap gate is red', () => fixture(({pr,run}) => {
+  pr.jobs.build.steps.pop(); red(run(), /PR build gate python3 scripts\/check_sitemap_dates\.py must run exactly once; found 0/)
+}))
+test('e2e-full.yml: the sitemap gate twice is red', () => fixture(({pr,run}) => {
+  pr.jobs.build.steps.push({ ...prGate(pr) }); red(run(), /must run exactly once; found 2/)
+}))
+test('e2e-full.yml: the sitemap gate before the build is red', () => fixture(({pr,run}) => {
+  pr.jobs.build.steps.reverse(); red(run(), /must run after 'site-build', in its job/)
+}))
+test('e2e-full.yml: the sitemap gate in another job is red', () => fixture(({pr,run}) => {
+  pr.jobs.other = { steps: [pr.jobs.build.steps.pop()] }; red(run(), /must run after 'site-build', in its job/)
+}))
+test('e2e-full.yml: an unconditional or ignored sitemap gate is red', () => {
+  for (const change of [(s) => { delete s.if }, (s) => { s.if = 'always()' }, (s) => { s['continue-on-error'] = true }, (s) => { s['working-directory'] = 'source' }]) {
+    fixture(({pr,run}) => { change(prGate(pr)); red(run(), /the PR build gate must read 'npm run validate:sitemap-dates' under if/) })
+  }
+})
+test('e2e-full.yml: a continue-on-error job around the sitemap gate is red', () => fixture(({pr,run}) => {
+  pr.jobs.build['continue-on-error'] = true; red(run(), /the job that runs the PR build gate python3 scripts\/check_sitemap_dates\.py is continue-on-error/)
+}))
+test('e2e-full.yml: the npm script expanding to something else is red', () => fixture(({pkg,run}) => {
+  pkg.scripts['validate:sitemap-dates'] = 'true'; red(run(), /'npm run validate:sitemap-dates' no longer expands to python3 scripts\/check_sitemap_dates\.py/)
+}))
+test('e2e-full.yml: no site build step is red', () => fixture(({pr,run}) => {
+  delete pr.jobs.build.steps[0].id; red(run(), /expected exactly one job with a step id 'site-build', found 0/)
 }))

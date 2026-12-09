@@ -77,9 +77,9 @@ the vignette. The complete linked article appears below the game controls.
 
 **Reading and minimizing.** Articles survive grading and card replacement, with native
 scrolling and 16px prose. The node's other half changes role; no role switch (D-318).
-Order (D-338, U104): Moves, Questions, Videos (no headers), then the titled sections: How it works,
-principles, setup/recognition, options, safety, mistakes, the rest, Related (a submission's safety guide moves to
-just before Related, S1 a; its page keeps only the injury risks and a go-slow line, U112 a); 6px gaps. A position reads: Also known as, Often confused with, Position definition (a faint eyebrow), principles, Decisions, safety, mistakes, Statistics (both with a Beta pill), How it works, prerequisites, training, Related. Learning/System Sources stays last; missing groups are omitted. Hubs include the full Top/Attacker guide; role pages add only
+Order (D-338, U104, U269 a): Moves, Questions, Videos, How it works, mistakes, principles, Related
+principles (open in place; an icon opens a tab), setup/recognition, options, safety, the rest, Related (a submission's
+safety guide just before it, S1 a: risks and Go slow, U112 a); 6px gaps; a reference page: safety, mistakes. A position reads: Also known as, Often confused with, Position definition (a faint eyebrow), principles, Decisions, safety, mistakes, Statistics (both with a Beta pill), How it works, prerequisites, training, Related. Learning/System Sources stays last; missing groups are omitted. Hubs include the full Top/Attacker guide; role pages add only
 shared hub safety. **U100 a:** Transitions, Submissions, any width: a tile per Training phase. Failed loads offer Retry.
 
 **The desktop article: two columns.** Above 660px of grid, on
@@ -93,7 +93,7 @@ desktop the map ends at half the window, or `NG_LIVE_ANSWER_ROOM` above its bott
 144px; it reads the window alone, so nothing moves when a question opens. Half of all cards need a scroll for their last
 answer (his ruling). **U90 note:** the asking line's text starts on the "Your moves" label's left edge. **U101 b, U103 a:** a position's How it works opens short, a hub on both text sections; Read more opens the rest in place, one way. Each tile's
 text is a centred 46ch column, except an article holding a wide table.
-The media slot is outside the prose measure. The reader ends above the conditional share cue in the corner;
+The media slot is outside the prose measure. Reader, legend end above the share cue;
 the account badge lives in the drawer. When the grid's width changes (Explore
 opening, a resize) and the article has scrolled above the reader's top, `layoutNow` keeps the text block nearest the
 reader's top, in either column, in place; at the arrival the stage holds still. A tile click does nothing; the node band, Moves and question
@@ -104,12 +104,12 @@ Reference pages keep their Videos tile and player.
 
 One close icon (D-338): the card's and hand's ghost ✕, on every section's corner. **U131 b2:** a closed part leaves
 only its message, 5 s (bold name, Settings link, Undo; press rule in `reader.src.js`); Settings → Articles
-(`readerSection.*`, per key) or its Contents row restores it; a one-landing tap keeps its label. Contents floats left, taking no space, hidden at height ≤500px or under 1,350px free
-width (U97 b); its rows navigate and dim what is closed, its heading reads role first ("Escaping Loop Choke from Half
-Guard"); the Moves tray ends short of it. Arrival centres the node above sections; scrolled prose covers it.
+(`readerSection.*`, per key) or its Contents row restores it; a one-landing tap keeps its label. Contents floats left, hidden at height ≤500px or under 1,350px free
+width (U97 b); rows navigate, dim closed parts; heading name, seat, origin (#92); 12px below search,
+34px rows, each its own box (U260), edge fades (#88); the Moves tray ends short of it. Arrival centres the node above sections; scrolled prose covers it.
 
 No control turns the article, Map or Feedback off (U114 a: `readerBook`, `landMap`, `landFeedback`
-unread). The key shows on the map alone (`_mapAlone`); the win bar yields 12px from Contents. `landFilm/Card/Hand` store
+unread). Legend bottom right (#35): key 3 s a visit, map alone (`_mapAlone`); bar stays (M3). `landFilm/Card/Hand` store
 normal visibility; the film follows `readerSection.videos`.
 Hidden questions are not built; hidden hands stay dealt and untimed. Card and hand publish once
 the landing's article renders (≤800ms, D-351); late Videos or film never move them. The hand starts its Win
@@ -445,10 +445,8 @@ expired — the buttons still TALK: a clicked wrong answer takes the red mark (t
 exploratory red lets go), the green never moves, and none of it emits a beat or touches a
 ledger (`explore` in `_mcBlock`). A landing that asks nothing has no clock at all. The option cards' bottom bars are static — nothing on the hand drains. Deck warm-up takes the hand's first `NG_PREFETCH_CAP` cards
 
-The tray scrolls by wheel (larger of `deltaX`/`deltaY`) and by mouse drag (mouse only — touch is
-the platform's job). A drag
-that moved more than a few pixels suppresses the click, or every drag ending over a card would
-commit that move. One rAF owns `scrollLeft`: `_trayStop()` is called by a new grab, by `tweenScroll`
+The tray scrolls by wheel (`deltaX`; `deltaY` unless the reader scrolls, #90) and mouse drag (touch: native). A drag
+past a few px suppresses the click, lest it play a card. One rAF owns `scrollLeft`: `_trayStop()` is called by a new grab, by `tweenScroll`
 and by `clearOptions`.
 
 ### Resolution
@@ -713,19 +711,18 @@ The card, videos, article and camera shift beside the pane with the choices. The
 the free width; game-control overlap paints beneath the pane. Phones retain the overlay drawer, and short landscape
 retains its two columns. Closing restores the layout without resetting the card or reading position.
 
-**Pane law: the pane is manual-only.** Nothing in the roll loop opens or closes it. **Open = the
-game stops. Close = the game resumes, but only if the pane is what stopped it** — one latch
-(`_paneAutoPaused`) for the whole pane, taken in `applyDeckVisibility` rather than `setDeckOpen`,
-because several study entry points assign `deckOpen` directly. A hand-paused roll stays paused.
+**Pane law: the pane is manual-only.** Nothing in the roll loop opens or closes it; a click off it does (#25), a map
+press keeps the light (H1); on the bare map or in a live roll only that (U259, M2); not in Master the game, a checkpoint, a session's deck or a list run (U258, M1, LAB ANSWER 9 a).
+**Open = the game stops. Close = it resumes, only if the pane stopped it**: one latch (`_paneAutoPaused`) in `applyDeckVisibility`
+(entry points set `deckOpen`). A hand-paused roll stays paused.
 Closing Settings through its backdrop keeps the pause while the drawer is open, including during a catch.
 The catch-time drawer icon also owns its wheel input, so scrolling over it cannot zoom the map.
 
 Every pauser owns its own latch — `_paneAutoPaused`, `_replayAutoPaused` — so releasing gives back only the pause you took, transferring it to any
 still-open pane or replay. Reading holds play until a move or landing-card answer.
 
-On a phone the pane is an 88vw drawer and **is** the screen, so closing it is how you look at the
-graph: a list focus survives a mobile close, and closing it during a replay hands the clock to the
-film rather than resuming.
+On a phone the pane is an 88vw drawer and **is** the screen; closing it shows the graph, keeps a list lit
+and gives a replay's film the clock. Focus name 22.5px if it fits, else 18 (U261).
 
 **A left swipe closes the drawer** (v1.242.0). The tab pager (v1.147.0, v1.151.1) went with the
 tabs; a horizontal-dominant touch drag toward the left edge closes the drawer instead, a vertical drag

@@ -49,9 +49,10 @@
 //     "…-Control" positions, no-gi's 154 decks) or does not price never stops new cards, as Practice never asks what the
 //     ruleset hides (every surface's rule): the page counts them (`outsideDue`) and sends the player to "Everything owed,
 //     oldest first", where they are (ANKI1-R1, the reader's finding 1; the orchestrator's ruling: keep it, and say it).
-//   · NEVER LOOKED IS NOT A SESSION. With no game (no manifest, no weights, no dealt hands), no seat map, or a record with no
-//     answer in it, `ngPracticeOrder` returns a `status` naming why and no rows; the planner then builds today's order
-//     (oldest first, new decks by the comparison or the weak spots) and says so (`plan.order`, `plan.orderStatus`).
+//   · NEVER LOOKED IS NOT A SESSION. With no game (no manifest, no weights, no dealt hands) or no seat map, `ngPracticeOrder`
+//     returns a `status` naming why and no rows; the planner then builds today's order (oldest first, new decks by the
+//     comparison or the weak spots) and says so (`plan.order`, `plan.orderStatus`). A record with no answer in it is a
+//     session since PLAN2 (v1.398.0, the owner's U270 a: a brand-new player's day one comes by value from standing too).
 //   · one question is ONE thing, however many decks share it: asked once, worth the sum of its decks' weights (the rating's
 //     arithmetic), filed under one deck (its home) for the page.
 //
@@ -90,9 +91,12 @@ const NG_PQ_BEST = 6;         // a position's owed worth is its six best
 const NG_PQ_NEW = 0.75;       // what an answer to a never-answered thing brings back
 const NG_PQ_GUARD = 3;        // the owed things due longest, asked every session whatever their worth
 const NG_PQ_SLOTS = 4;        // new cards a deck can give in one day: its visit's 4
-// how much worse a loss is than a win in the value: his "you'd have to win 3 to compensate for 1 loss" (1 Dec). LOSS1 makes it
-// the player's own setting; until then this is the value's λ, and nothing else reads it (Win chance and the dealt order keep theirs)
-export const NG_PQ_LOSS = 3;
+// WIN CHANCE ONLY, NO SETTING (U267 a, the owner, 7 Dec): a new thing is worth what it adds to your chance of winning the roll,
+// the number every card shows. A loss and a roll that runs out are both "not a win" ("if i want to win the tournament, i gotta
+// increase the win chance every time"), so there is no loss weight to choose. It was 3 from 1 Dec (his U229 c) and LOSS1's
+// setting (PR #507) closed unmerged. The weight only ever acted through rolls that run out: with every roll decided on points,
+// weights 0 to 5 gave the same order (reports/planner.md, LOSS2). The λ parameter stays for the units; nothing else reads this
+export const NG_PQ_LOSS = 0;
 // where the value is measured from: standing (his note, and U80 b, 30 Oct: Practice gains from a standardized standing start)
 export const NG_PQ_START = "standing-position";
 // HOW OFTEN THE PLAN PRICES AGAIN while it picks today's new things (the owner's U244, "then the next, then the next"): "item",
@@ -325,7 +329,12 @@ export function ngPracticeItems({ day, srs, stage, decks, game, seats, live, mov
     if (rows && typeof rows === "object") for (const mv of Object.keys(rows)) mrows.push(st + ":" + mv);
   }
   if (withMoves) counts.moveRows = mrows.length;
-  if (!byQ.size && !mrows.length) return fail("empty");
+  // A RECORD WITH NO ANSWER IS A PLAN TOO (PLAN2, v1.398.0; the owner's U270 a, 9 Dec 2026: "can we do all ubiquitously now
+  // 'Rolls that start standing, as in a match'"). Until then it was `fail("empty")`, so a brand-new player's first day came from
+  // the weak spots (a roll from Anywhere, a loss counted double) while every later day came by value from standing (VISION1). Its
+  // things are all new, owed nothing, and the order prices them like anyone's. master-list.src.js reads the same builder: such a
+  // record now owes 0 at every place instead of "not known", which is true. Pinned by tests/practice_queue.test.mjs and
+  // e2e/journeys/plan-start-standing.spec.ts
   const st = (qh, list) => list.reduce((m, dk) => Math.max(m, (stage && stage[dk] && ngPqNum(stage[dk][qh]) && stage[dk][qh]) || 0), 0);
   // the decks a question is in, its weight and its home; null when no deck of this ruleset's game prices it
   const place = (qh, list) => {
@@ -398,7 +407,7 @@ export function ngPracticeItems({ day, srs, stage, decks, game, seats, live, mov
  * field is added anywhere: the page's shape is today's.
  */
 export function ngPracticeOrder({ day, goal, srs, stage, decks, game, seats, live, moves, moveSeats, flow, mastery, lam = NG_PQ_LOSS,
-  start = NG_PQ_START, greedy = NG_PQ_GREEDY, lazy = false, ready } = {}) {
+  start = NG_PQ_START, greedy = NG_PQ_GREEDY, lazy = false, ready, more = false } = {}) {
   const built = ngPracticeItems({ day, srs, stage, decks, game, seats, live, moves, moveSeats });
   if (built.status !== "ok") return { status: built.status, rows: [], visits: [], counts: { built: built.counts } };
   ngPqCounts.plans++;
@@ -414,7 +423,7 @@ export function ngPracticeOrder({ day, goal, srs, stage, decks, game, seats, liv
   // here. GREEDY: priced again after every position's new things, as if they were learned. `value.status`: "ok", "unused"
   // (nothing new today), "pending", or why not ("no-flow", "no-start").
   const goal0 = Math.max(0, goal), plain = () => ngPracticeVisits({ items: built.items, day, goal: goal0 });
-  let law = null, value = { status: "unused", lam, start, counts: null };
+  let law = null, value = { status: "unused", lam, start, counts: null }, deckValue = null, canPrice = false, morePending = false;
   const K = flow && flow.kernel;
   if (flow === undefined) law = plain();
   else if (!K || !K.n || !(K.deckIdx instanceof Map) || typeof mastery !== "function") { law = plain(); if (law.fresh > 0) value = { status: "no-flow", lam, start, counts: null }; }
@@ -422,8 +431,11 @@ export function ngPracticeOrder({ day, goal, srs, stage, decks, game, seats, liv
   else {
     // the key: the mastery's fingerprint, and the personal policy's once the player has rolled (its CONTENT: the FLOW score is
     // rebuilt after every answer with a policy object of its own, and the same policy must keep its solves)
+    canPrice = true;   // a kernel holding the start: a value can be priced here (gameplan.src.js: More new cards promises it only then)
     const m = ngPqMasteryOf(K, mastery), pi = flow.personal && flow.personal.pi, mk = ngPqKey(m) + (pi ? "/" + ngPqKey(pi) : "");
     const perItem = greedy === "item", job = { K, flow, game, lam, start, mk, m, day, goal: goal0, perItem, items: built.items, ready, byId: null };
+    const M0 = ngPqMemoFor(job, false);
+    if (M0 && M0.moreFailed) canPrice = false;   // More's price failed for this mastery: no plan promises it again until it moves
     const memo = ngPqMemoFor(job, !lazy);
     // COUNT ONLY (`lazy` 2: the drawer row's count, the warm-up after an answer): the plain law, today's cost; it only sees to it
     // that the value is being priced for this mastery, never reads it
@@ -453,6 +465,10 @@ export function ngPracticeOrder({ day, goal, srs, stage, decks, game, seats, liv
           const c = { valued: 0, zero: 0, negative: 0, unmatched: 0 }, p0 = memo.solves.get(""), seen = new Set();
           for (const it of built.items) if (it.row == null && !seen.has(it.id)) { seen.add(it.id); p0(it, c); }
           value = { status: "ok", lam, start, counts: c, solves: memo.solves.size };
+          // ONE NEW CARD OF A DECK, AT THE SAME PRICE (PLAN2): what a card of any deck adds to the chance of winning a roll from
+          // the same start, from the solve before today's new things (no solve of its own). "More new cards" reads it
+          // (gameplan.src.js, `ngGameplanWorth`), so the decks it adds prepare for the same roll as today's
+          deckValue = (dk) => p0({ kind: "card", deck: dk });
         }
       } catch (e) { if (e !== NG_PQ_MISS) throw e; law = null; }
     }
@@ -463,6 +479,25 @@ export function ngPracticeOrder({ day, goal, srs, stage, decks, game, seats, liv
         job.byId = new Map(built.items.map((it) => [it.id, it]));
         ngPqWarm(job);
       }
+    }
+    // "MORE NEW CARDS" ON A DAY THAT PRICED NOTHING (PLAN2, v1.398.0): a day of reviews needs no value (v1.340.0: it is priced
+    // only when new material is reached; e2e/journeys/practice-order.spec.ts pins "not one value was priced" at its open), so
+    // its More new cards would be the weak spots. `more` asks for the solve before any new thing (the memo's ""): it prices every
+    // deck as today's new things are priced. Only the app's More new cards passes it (app.src.jsx `planSummary`'s `more`: the
+    // button first in view, or its press). LAZY, AS EVERY SOLVE IS (round 2, the reader's M2; the orchestrator's ruling, 9 Dec
+    // 2026: the 1 Dec rule stands, no plan solves inside a tap): a memo without it starts its warm-up (`ngPqWarm`, `more`: one
+    // solve, in slices after the frame) and says so (`morePending`); `ready` is called when it is in, or when it failed
+    // (`moreFailed`: kept for this mastery, so the words fall back to the weak spots, said, and nothing is tried again in a
+    // loop). A full warm-up already running for this mastery holds "" too, and the request waits on it. Not lazy (units): here
+    if (more && !deckValue) {
+      const M = ngPqMemoFor(job, true);
+      let p0 = M.solves.get("");
+      if (!p0 && !M.moreFailed) {
+        job.byId = job.byId || new Map(built.items.map((it) => [it.id, it]));
+        if (lazy) { morePending = true; ngPqWarm({ ...job, more: true }); }
+        else { const v = ngPqSolve(job, []); if (v.status === "ok") M.solves.set("", (p0 = v.price)); else M.moreFailed = true; }
+      }
+      if (p0) deckValue = (dk) => p0({ kind: "card", deck: dk });
     }
   }
   const byId = new Map(built.items.map((it) => [it.id, it]));
@@ -487,7 +522,8 @@ export function ngPracticeOrder({ day, goal, srs, stage, decks, game, seats, liv
   // position into its first (ANKI1-R1, the reader's finding 4: the page then shows them all, in order)
   return { status: "ok", rows: list, visits, counts: { built: built.counts, law: law.counts, asked: law.n, askedNew: law.fresh,
     lawVisits: law.visits.map((v) => [v.seat, v.ids.length]), ...(withMoves ? { askedMoves: asks.length } : {}) }, law,
-    ...(withMoves ? { moves: asks } : {}), ...(flow !== undefined ? { value } : {}) };
+    ...(withMoves ? { moves: asks } : {}), ...(flow !== undefined ? { value } : {}), ...(deckValue ? { deckValue } : {}), ...(more ? { moreAsked: true } : {}),
+    ...(canPrice ? { canPrice } : {}), ...(morePending ? { morePending } : {}) };
 }
 
 // ── THE VALUE'S MEMO AND ITS WARM-UP (v1.340.0) ──────────────────────────────────────────────────────────────────────
@@ -497,7 +533,7 @@ export function ngPracticeOrder({ day, goal, srs, stage, decks, game, seats, liv
 let ngPqMemo = null, ngPqJob = null, ngPqGen = 0;
 const NG_PQ_MISS = { miss: true };
 // what the journeys and units read (positive, so "never priced" is a number they can see is zero while plans were built)
-const ngPqCounts = { plans: 0, solves: 0, warmed: 0, slices: 0, sliceMax: 0 };
+const ngPqCounts = { plans: 0, solves: 0, warmed: 0, slices: 0, sliceMax: 0, failed: 0 };
 export function ngPracticeCounts() { return { ...ngPqCounts, gen: ngPqGen, pending: !!ngPqJob }; }
 // the memo's generation: a warm-up that lands bumps it, and the planner's own memo keys on it
 export function ngPracticeValueGen() { return ngPqGen; }
@@ -541,6 +577,23 @@ const ngPqNow = () => (typeof performance === "object" && performance.now ? perf
 // e2e/journeys/practice-order.spec.ts ("the value warms up in slices…") and tests/plan_blend.test.mjs ("lazy: …").
 export const NG_PQ_SLICE = 10;
 const ngPqAsk = () => null;   // the law asks for each value (a function, so it yields); the warm-up answers
+// MORE NEW CARDS' OWN JOB (`job.more`, round 2's M2): the one solve before any new thing, in the same slices
+function* ngPqMoreSteps(job) {
+  const memo = ngPqMemoFor(job, true);
+  if (memo.solves.get("")) return true;
+  const v = yield* ngPqSolveSteps(job, []);
+  if (v.status !== "ok") return false;
+  memo.solves.set("", v.price);
+  return true;
+}
+// it failed (priced nothing, or threw): kept for this mastery, the plans built again (`ngPqGen`), and `ready` told, so a press
+// waiting on it is answered (the weak spots, said) instead of waiting for good
+function ngPqMoreFailed(job, later) {
+  const M = ngPqMemoFor(job, false);
+  if (M) M.moreFailed = true;
+  ngPqGen++; ngPqCounts.failed++;
+  if (typeof job.ready === "function") { if (later) setTimeout(job.ready, 0); else job.ready(); }
+}
 function* ngPqWarmSteps(job) {
   const memo = ngPqMemoFor(job, true), law = ngPqLaw({ items: job.items, day: job.day, goal: job.goal, perItem: job.perItem, value: ngPqAsk });
   let r = law.next();
@@ -562,20 +615,23 @@ function* ngPqWarmSteps(job) {
 }
 function ngPqWarm(job) {
   const J = ngPqJob;
-  if (J && J.items === job.items && J.mk === job.mk && J.K === job.K && J.lam === job.lam && J.start === job.start) { J.ready = job.ready || J.ready; return; }
+  // one walk per mastery and things: a full warm-up holds More's "" first, so a `more` job waits on it; a full one replaces a
+  // `more` job (it prices that and the rest)
+  if (J && J.items === job.items && J.mk === job.mk && J.K === job.K && J.lam === job.lam && J.start === job.start && (!J.more || job.more)) { J.ready = job.ready || J.ready; return; }
   ngPqJob = job;
-  const steps = ngPqWarmSteps(job);
+  const steps = job.more ? ngPqMoreSteps(job) : ngPqWarmSteps(job);
   // a slice is timed whole: its steps and, in the last, `ready` (the app's repaint runs inside the task it times)
   const slice = () => {
     if (ngPqJob !== job) return;
     const t0 = ngPqNow();
     let r;
     try { do r = steps.next(); while (!r.done && ngPqNow() - t0 < NG_PQ_SLICE); }
-    catch (e) { ngPqJob = null; throw e; }
+    catch (e) { ngPqJob = null; if (job.more) ngPqMoreFailed(job, true); throw e; }
     if (!r.done) setTimeout(slice, 0);   // the next slice: a task of its own, input and the page's frames between; not a frame each
     else {
       ngPqJob = null;
       if (r.value) { ngPqGen++; ngPqCounts.warmed++; if (typeof job.ready === "function") job.ready(); }
+      else if (job.more) ngPqMoreFailed(job);
     }
     const dt = ngPqNow() - t0;
     ngPqCounts.slices++;
