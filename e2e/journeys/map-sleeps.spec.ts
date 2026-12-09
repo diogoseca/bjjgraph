@@ -202,21 +202,36 @@ async function staysAsleep(page: Page, ms = 1500) {
  *  20 of 20 at --workers=1 on 10e498941's build ("a frame was drawn at rest", dom 2 to 4), and red with the index not held too.
  *  It waits for the hand: its value line no longer working ("Preparing…", "Calculating…" or "Updating win chances…"), the films'
  *  queue empty and none loading, every thumbnail done, then a quiet second asleep (20 s at most). It returns the wait in ms, or
- *  -1: each caller expects it as a premise, the line after. The windows and every claim after it are unchanged. */
+ *  -1: each caller expects it as a premise, the line after. The windows and every claim after it are unchanged.
+ *  BOUNDED (LEGEND1, PR #513's L-R3-1): from the hand first seen settled to the end of that quiet second may take at most
+ *  `HAND_TO_SLEEP_MS`. Without it the 20 s absorbed a mover the hand's arrival starts that runs for a while and then stops (a map
+ *  that sleeps LATE, not never), which no window after it could see. 3 s is the calm count (NG_SLEEP_CALM, 3 frames) plus the
+ *  quiet second, with room for a loaded runner. */
+const HAND_TO_SLEEP_MS = 3000
 async function handSettles(page: Page): Promise<number> {
-  return page.evaluate(async () => {
+  const r = await page.evaluate(async () => {
     const a = (window as any).__neural, t0 = performance.now(), wait = (ms: number) => new Promise((done) => setTimeout(done, ms))
     const said = () => document.querySelector("[data-choice-value-status]")?.textContent || ""
     const hand = () => !/…$/.test(said()) && !(a._choiceMediaQueue || []).length && !a._choiceMediaActive
       && [...document.querySelectorAll(".ng-choice-media img")].every((i) => (i as HTMLImageElement).complete)
+    let held = -1, last = -1   // the hand first seen settled; and last seen settled again after it was not (measured, LEGEND1)
     while (performance.now() - t0 < 20_000) {
-      if (a._zz == null || !hand()) { await wait(20); continue }
+      if (!hand()) { last = -1; await wait(20); continue }
+      if (held < 0) held = performance.now()
+      if (last < 0) last = performance.now()
+      if (a._zz == null) { await wait(20); continue }
       const d = a._fr.drawn
       await wait(1000)
-      if (a._fr.drawn === d && a._zz != null && hand()) return Math.round(performance.now() - t0)
+      if (a._fr.drawn === d && a._zz != null && hand()) {
+        const now = performance.now()
+        return { ms: Math.round(now - t0), afterHand: Math.round(now - held), afterLast: Math.round(now - last) }
+      }
     }
-    return -1
+    return { ms: -1, afterHand: -1, afterLast: -1 }
   })
+  console.log(`[map-sleeps] handSettles ${JSON.stringify(r)}`)
+  if (r.ms >= 0) expect(r.afterHand, `premise: the map sleeps through its quiet second within ${HAND_TO_SLEEP_MS} ms of the page's hand settling (a mover the hand starts does not run on)`).toBeLessThanOrEqual(HAND_TO_SLEEP_MS)
+  return r.ms
 }
 
 /** THE SLEEPING MAP IS THE MAP: a frame forced while asleep draws exactly the canvas that was left */
