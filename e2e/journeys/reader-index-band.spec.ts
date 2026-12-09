@@ -181,7 +181,10 @@ test("each index row answers its own words, the boundaries midway, the ends 5px 
  * control, the served reader.js the mutant's by sha256, the build back byte-identical after): MLATE, `indexFade` dropped from
  * `layoutNow`'s band (its scroll's call kept) → red at "the rows scroll now, and the fade says where more of them are" (null and
  * no mask, where "b": scrolled 0 of 17, the index not scrolled once since the release); MHELD, the reader's lateLinks without its held
- * line's scroll (dev's) → red at "the held line stays where it was" (76.2 -> 343.2 px).
+ * line's scroll (dev's) → red at "the held line stays where it was" (76.2 -> 343.2 px). UNGUARDED: the reader's lateLinks' own
+ * `layoutNow` (MLAYOUT, the sync's verifier, 9 Dec 2026: that one call removed, this test stays green: the new card's
+ * ResizeObserver lays the reader out again, and the row, the band, its fade and the held line come out the same). The outcomes
+ * are pinned here, not that call.
  */
 test("a section that arrives late: the index gains its row, the band still fits and answers by row, its fade follows, the held line stays", async ({ page }) => {
   const HIP = "/Transitions/Hip-Bump-Sweep/Attacker"
