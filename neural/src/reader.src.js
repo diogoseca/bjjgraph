@@ -283,9 +283,13 @@ export async function installReader(app) {
   // #513's independent reader, 7 Dec 2026), a list run (LAB ANSWER 9 a): its drawer stays, whatever is pressed outside it.
   // AN APP FROM BEFORE THE DEPLOY HAS NO `_keepDrawer` (N1, PR #513's independent reader, Re-check 2): this file is fetched when
   // the first page comes (`_appAsset`, `?v=` the app's version) and the server holds only the new one, so a tab opened before
-  // the deploy runs this pair against an app without it, and a bare call threw on every press while its drawer showed. Its own
-  // predicate, `_practiceInDrawer` (Master the game), answers there, as PR #518's M3 guards `_within` in master-list.js.
-  const keeps = () => app._keepDrawer ? app._keepDrawer() : app._practiceInDrawer();
+  // the deploy runs this pair against an app without it, and a bare call threw on every press while its drawer showed. There the
+  // drawer KEEPS, so the pair never arms, as PR #518's M3 guards `_within` in master-list.js: that app never had the pair (dev's
+  // reader closes nothing on a press outside the drawer), and its map's router never closes the drawer on a computer either. Its
+  // `_practiceInDrawer` (the first cut of this guard) kept Master the game alone, so beside a list, a checkpoint or a session's
+  // deck the pair closed what that app keeps, and a checkpoint was abandoned (the sync's verifier, 9 Dec 2026: dev's app with
+  // this reader, a box beside the drawer).
+  const keeps = () => app._keepDrawer ? app._keepDrawer() : true;
   let down = null;
   const inside = (t) => {
     for (; t; t = t.parentElement) if (t.matches(".ng-logo,.ng-reader,.ng-reader-toc,[role=menu],[role=dialog],[aria-haspopup],[role=status],[role=alert]") || getComputedStyle(t).zIndex >= 90) return true;

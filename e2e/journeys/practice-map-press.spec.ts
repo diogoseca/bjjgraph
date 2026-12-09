@@ -768,20 +768,44 @@ test.describe("a list run that has finished, and a deck over a run, by mouse, 14
  * `app/reader.js?v=<the app's version>` (`_appAsset`) when the first page comes, and the server holds only the new file, so a tab
  * opened before this deploy that lands its first page after it runs this branch's pair against an app with no `_keepDrawer`:
  * every press made while its drawer showed threw "app._keepDrawer is not a function" in the pair's capture listener, and the
- * close the pair decides never came. The pair now asks `_keepDrawer` where the app has it and dev's own predicate,
- * `_practiceInDrawer`, where it does not (as PR #518's M3 guards `_within` in master-list.js). Its one other read of the app
- * that dev lacked, `_pressAway`, is a field: absent, it is never equal to a press's time.
+ * close the pair decides never came. The pair now asks `_keepDrawer` where the app has it, and where it does not the drawer keeps,
+ * so the pair never arms: that app had no pair (dev's reader closes nothing on a press outside the drawer). Its one other read of
+ * the app that dev lacked, `_pressAway`, is a field: absent, it is never equal to a press's time.
+ * CLAIM CHANGED (the sync's verifier, 9 Dec 2026, "the mixed tab behaves as dev": FAILS): the first cut fell back to
+ * `_practiceInDrawer` (the reader's suggested fix, the orchestrator's step 2), which keeps Master the game alone, so in dev's app
+ * with this reader a box beside a list's drawer closed it and one beside a checkpoint's closed it and abandoned the quiz
+ * (`checkpoint_abandoned` 1), where dev's own reader keeps both. That test's list claim ("the click closes it, as
+ * `_practiceInDrawer` (false) says") was run first on the new reader and went red as it must (shown true, no error); it now says
+ * the drawer stays, as dev's, and the checkpoint is a claim of its own.
  * THE CLAIMS, by mouse at 1440x900, the branch's reader against this app with `_keepDrawer` shadowed by `undefined` on the
  * instance for the press alone (its other callers, the map's router and a phone's strip tap, are not reached by a press on a
- * box beside the drawer): the drawer on its list, a click on a box beside it closes it, as `_practiceInDrawer` (false) says;
- * Master the game open, the same click leaves the drawer and its session, as `_practiceInDrawer` (true) says; no page error.
- * RED WITHOUT THE FALLBACK (MN1, 8 Dec 2026: the pair's call back to a bare `app._keepDrawer()`, built alone, the served reader.js
- * the mutant's by sha256, the source restored and the build back byte-identical): red at "the drawer on its list: the click closes
- * it ..." (shown true, errors ["a._keepDrawer is not a function"]); green with it (local config, port 8491).
+ * box beside the drawer): the drawer on its list, a click on a box beside it leaves it; Master the game open, the same click leaves
+ * the drawer and its session; a checkpoint started from Master the game, one answer in, the same click leaves the drawer, the
+ * quiz and its progress, nothing abandoned; no page error. Probed in dev 6644f4317's app with this reader (scratch, 9 Dec): the
+ * list and the checkpoint kept, as on dev; with the first cut, closed and abandoned.
+ * RED WITHOUT THE FALLBACK (9 Dec 2026, each built alone after a green control of both tests, the served reader.js the mutant's by
+ * sha256, the source restored and the build back byte-identical; local config, port 8491): MN1, the pair's call back to a bare
+ * `app._keepDrawer()`, red at the list claim and the checkpoint's (errors ["a._keepDrawer is not a function"]); MN1P, the first
+ * cut's `_practiceInDrawer`, red at the list claim (shown false) and the checkpoint's (the drawer shut, the quiz gone, abandoned 1).
  */
 test.describe("the reader's pair against an app from before the deploy, by mouse, 1440x900 (N1)", () => {
   test.use({ viewport: { width: 1440, height: 900 } })
-  test("an app with no `_keepDrawer`: a click on a box beside the drawer throws nothing and does what `_practiceInDrawer` says (N1)", async ({ page }) => {
+  /** a click on a box beside the drawer, the app without `_keepDrawer` while it is made */
+  async function besideClick(page: Page, j: ReturnType<typeof journey>) {
+    const beside = await page.evaluate(() => {
+      const a = (window as W).__neural, ex = document.querySelector(".ng-explorer")!.getBoundingClientRect()
+      const d = document.createElement("div"); d.id = "n1-beside"
+      Object.assign(d.style, { position: "fixed", left: ex.right + 160 + "px", top: "300px", width: "160px", height: "60px", zIndex: "89" })
+      ;(a.__ngRoot || document.body).appendChild(d)
+      a._keepDrawer = undefined
+      const r = d.getBoundingClientRect()
+      return { at: [r.left + 40, r.top + 30] as [number, number], top: document.elementFromPoint(r.left + 40, r.top + 30) === d, gone: typeof a._keepDrawer }
+    })
+    expect(beside, "premise: the box beside the drawer is what the press meets, and the app has no `_keepDrawer`").toMatchObject({ top: true, gone: "undefined" })
+    await page.mouse.click(...beside.at); await j.advance(300)
+    await page.evaluate(() => { const a = (window as W).__neural; delete a._keepDrawer; document.getElementById("n1-beside")!.remove() })
+  }
+  test("an app with no `_keepDrawer`: a click on a box beside the drawer throws nothing and closes nothing, as dev's reader (N1)", async ({ page }) => {
     const errors: string[] = []
     page.on("pageerror", (e) => errors.push(e.message))
     const j = journey(page)
@@ -789,31 +813,41 @@ test.describe("the reader's pair against an app from before the deploy, by mouse
     await j.land("Mount Top")
     await expect(page.locator('[data-reader][data-reader-ready="true"]')).toBeVisible()
     expect(await page.evaluate(() => !!(window as W).__neural._reader?.hooked), "premise: the reader, and with it the press-outside pair, is installed").toBe(true)
-    /** a click on a box beside the drawer, the app without `_keepDrawer` while it is made */
-    const besideClick = async () => {
-      const beside = await page.evaluate(() => {
-        const a = (window as W).__neural, ex = document.querySelector(".ng-explorer")!.getBoundingClientRect()
-        const d = document.createElement("div"); d.id = "n1-beside"
-        Object.assign(d.style, { position: "fixed", left: ex.right + 160 + "px", top: "300px", width: "160px", height: "60px", zIndex: "89" })
-        ;(a.__ngRoot || document.body).appendChild(d)
-        a._keepDrawer = undefined
-        const r = d.getBoundingClientRect()
-        return { at: [r.left + 40, r.top + 30] as [number, number], top: document.elementFromPoint(r.left + 40, r.top + 30) === d, gone: typeof a._keepDrawer }
-      })
-      expect(beside, "premise: the box beside the drawer is what the press meets, and the app has no `_keepDrawer`").toMatchObject({ top: true, gone: "undefined" })
-      await page.mouse.click(...beside.at); await j.advance(300)
-      await page.evaluate(() => { const a = (window as W).__neural; delete a._keepDrawer; document.getElementById("n1-beside")!.remove() })
-    }
     await j.clickByMouse(".ng-logo", "the drawer icon")
     await expect.poll(() => state(page).then((s) => [s.shown, s.practice]), { message: "premise: the drawer is open on its list" }).toEqual([true, false])
-    await besideClick()
-    expect({ shown: (await state(page)).shown, errors }, "the drawer on its list: the click closes it, as `_practiceInDrawer` (false) says, and throws nothing").toEqual({ shown: false, errors: [] })
+    await besideClick(page, j)
+    expect({ shown: (await state(page)).shown, errors }, "the drawer on its list: the click leaves it, as dev's reader does, and throws nothing").toEqual({ shown: true, errors: [] })
     await j.openCorridor({ allBelts: false })
     await expect.poll(() => state(page).then((s) => s.shown && s.practice), { message: "premise: Master the game is open in the drawer" }).toBe(true)
     expect(await page.evaluate(() => { (window as W).__openSession = (window as W).__neural._session; return !!(window as W).__openSession }), "premise: a session is open").toBe(true)
-    await besideClick()
-    expect({ ...(await state(page)), errors }, "Master the game: the click leaves the drawer and its session, as `_practiceInDrawer` (true) says, and throws nothing")
+    await besideClick(page, j)
+    expect({ ...(await state(page)), errors }, "Master the game: the click leaves the drawer and its session, and throws nothing")
       .toEqual({ shown: true, practice: true, same: true, errors: [] })
+  })
+  test("an app with no `_keepDrawer`: a checkpoint keeps its drawer, the quiz and its progress through a click on a box beside it (N1)", async ({ page }) => {
+    const errors: string[] = []
+    page.on("pageerror", (e) => errors.push(e.message))
+    const j = journey(page)
+    const prep: Record<string, number> = {}
+    for (const l of UNIT1.lessons) prep[l.deckKey] = 3
+    await j.boot("/", { initialState: { v: 2, prep, rec: { ...prep }, stage: {}, units: {}, belts: { won: {} }, days: {}, settings: {} } })
+    await j.land("Mount Top")
+    await expect(page.locator('[data-reader][data-reader-ready="true"]')).toBeVisible()
+    expect(await page.evaluate(() => !!(window as W).__neural._reader?.hooked), "premise: the reader, and with it the press-outside pair, is installed").toBe(true)
+    await j.rig("checkpoint-pick", [0.1, 0.3, 0.5, 0.7, 0.9, 0.2])
+    await j.openCorridor()
+    const cp = `[data-checkpoint="white/${UNIT1.id}"]`
+    await page.locator(cp).first().scrollIntoViewIfNeeded()
+    await j.clickByMouse(cp, "Start checkpoint, in Master the game")
+    await j.decksSettled()
+    await answer(page, j)
+    await page.waitForFunction(() => { const a = (window as W).__neural; return !!a._mc && !!a._checkpoint }, null, { timeout: 20_000 })
+    await page.evaluate(() => { (window as W).__cp = (window as W).__neural._checkpoint })
+    const kept = { drawer: true, quiz: true, at: 1, firstTry: 1, abandoned: 0 }
+    expect(await quiz(page), "premise: the drawer shows the quiz, one right answer in").toEqual(kept)
+    await besideClick(page, j)
+    expect({ ...(await quiz(page)), errors }, "a checkpoint: the click leaves the drawer, the quiz and its progress, nothing abandoned, and throws nothing")
+      .toEqual({ ...kept, errors: [] })
   })
 })
 
