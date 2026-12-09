@@ -422,7 +422,10 @@ test("failed planner load keeps due cards actionable and retries on deliberate i
   }), "the reopened queue itself becomes the plan").toEqual({ same: true, plan: true, review: false });
   // until v1.278.0 the reviews led it ("Due reviews · 2 cards", the review the first row, "2 cards to review across 1
   // technique" first on the count line); the untouched queue now becomes the worth plan WHOLE (U171 a): its first row is the
-  // plan's first, the open card is titled by its position, still answerable, and the count line is the plan's own
+  // plan's first, the open card is titled by its position, still answerable, and the count line is the plan's own.
+  // PLAN2 round 2 (M1): its value is priced after the frame, and a session nobody touched takes the priced plan when it lands,
+  // so the plan is read once it has settled (the line moved from "by how often…" to "by how much…" under a read made before)
+  await journey(page).planSettled();
   const plan = await worthPlan(page);
   await expect(page.locator('[data-session-row][data-session-idx="0"]'), "the first row is the plan's first").toHaveAttribute("data-session-row", plan.queue[0]);
   const open = await page.evaluate(() => { const s = (window as any).__neural._session, r = s.plan.due.concat(s.plan.fresh).find((x: any) => x.key === s.keys[s.idx]);

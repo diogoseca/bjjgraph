@@ -25334,11 +25334,22 @@ was aimed at; the journey now reads what a press chose before what it says, and 
 
 **Round 2 (PR #523's independent reader: MERGE AFTER FIXES, four mediums; the orchestrator's rulings, 9 Dec 2026).**
 - **M1, a fast tapper's day one.** A press on Practice before the value was priced opened on the traffic order and kept it, so
-  "day one starts at standing" held only for a tap after the warm-up. Now `ready` hands the priced plan to a session nobody has
-  touched (`_practiceValueLanded`): no card answered, shown or skipped, no move shown or confirmed (`_practiceTouched`: the face
-  at mount, `moved`, today's answers, the cloze's `shown`/`done`/`had`). It takes the plan whole and opens on its first place,
-  not keeping the open row as `_practiceGuard`'s keepOpen does: keeping it would leave the player on the traffic order's card,
-  which STAGE3-R1 kept only when the player moved to it. A touched session keeps its rows and the plan it opened with.
+  "day one starts at standing" held only for a tap after the warm-up. Now, when the value lands, a session nobody has touched
+  takes the priced plan (`_practiceValueLanded`). Touched (`_practiceTouched`): a card answered, shown or skipped, a move shown
+  or confirmed (the face at mount, `moved`, today's answers, the cloze's `shown`/`done`/`had`), and ANY press of the player's
+  own on the page (`acted`: one capture listener for pointerdown and click on the Practice panel, so a key that activates a
+  control counts, and a touch that scrolls the list counts too), a door (`s.auto` 2), or a card the page did not open by
+  itself (card first, PUX1, `s.auto` 1). The sweep's first run, with only the ruling's three, swapped a card the player had
+  opened with the button; the second, with the opens added, still failed it at touch size (a 240 s timeout, a card of the
+  traffic order open; practice-card-first R1-1 both times: "no card-first open after the player's own card"). __AC__ Only
+  what the page did by itself is taken away. It takes the plan whole, and the card card first had opened is drawn again at the
+  priced plan's first place, its moves first (L2; `renderSession`). It does not keep the open row as `_practiceGuard`'s
+  keepOpen does: the guard re-plans only when the open card survives into the new plan, and the open card here is the
+  traffic order's, which card first opened by itself (STAGE3-R1 keeps an open deck only when the PLAYER moved to it). I had
+  also sent the page back to the list to re-open it there, believing the in-place draw skipped the moves; its mutant (the
+  return taken away) stayed green twice, so the in-place draw already asks them, and the block went. A touched session keeps its rows and the plan it opened with. A journey that acts on the page in the swap's window waits
+  for it: `planSettled` (e2e/dsl.ts), asked by `startMaster` and `masterList`; the first sweep found 22 journeys racing it
+  (master-cloze, practice-page, practice-drawer PD4, answer-mode, srs-due, the learning loop's retry, card-first R1-1).
 - **M2, no solve inside a press (the 1 Dec rule).** More's one solve on a review day ran inside its press (0.40 to 0.47 s at 4x
   CPU). It is now priced after the frame, in slices (`ngPqWarm` with `more`: `ngPqMoreSteps`), when the button is first in view
   (an IntersectionObserver), and merged in its own task. A press before it is in says "More new cards · finding the best for

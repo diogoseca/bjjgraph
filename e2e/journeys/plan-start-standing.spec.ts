@@ -254,6 +254,10 @@ for (const [w, h, touch] of [
       const r = await page.evaluate(() => { const a = (window as W).__neural, p = a._session.plan; return { first: p.visits[0] && p.visits[0].seat, start: p.value.start }; });
       expect(r, "its first place is standing, from standing").toEqual({ first: expect.stringMatching(/^Standing Position\|(Top|Bottom)$/), start: "standing-position" });
       await expect(page.locator("[data-master-start]"), "the page's button names it").toContainText("Standing Position");
+      // and the page opens again as a fresh open would (card first, PUX1): at standing, its moves first (L2), never the traffic
+      // order's place it had opened by itself, nor a card drawn straight past the moves
+      await expect.poll(() => page.evaluate(() => { const s = (window as W).__neural._session; return s.list ? "the list" : s.czOpen != null ? "moves at " + s.czOpen : "a card at " + s.keys[s.idx]; }),
+        { timeout: 30_000, message: "the page opens on standing's moves" }).toMatch(/^moves at Standing Position\|/);
     });
 
     // claim 1, ONE ANSWER BEFORE THE PRICE (round 2, M1): the CPU slowed 20x before the planner is let through, so the answer lands
@@ -272,8 +276,11 @@ for (const [w, h, touch] of [
         await expect.poll(() => page.evaluate(() => { const p = (window as W).__neural._session?.plan; return p ? [p.order, p.value && p.value.status] : null; }),
           { timeout: 90_000, message: "the traffic plan is mounted, its value pending" }).toEqual(["worth", "pending"]);
         const before = await page.evaluate(() => (window as W).__neural._session.keys.slice());
-        // one answer: the button opens the first place on its moves (a cloze), Show, then Done (nothing tapped is "not yet": an answer)
-        await j.startMaster(touch);
+        // one answer: the page opens its first place on its moves by itself (card first, PUX1), else its button does (`startMaster`
+        // waits for the plan to settle, so it is not used here: this answer must land BEFORE the price); Show, then Done (nothing
+        // tapped is "not yet": an answer)
+        await page.locator("[data-master-dock]").waitFor({ state: "visible", timeout: 20_000 }).catch(() => {});
+        if (!(await page.locator("[data-master-dock]").isVisible())) await press(page, j, "[data-master-start]", "Start today's session", touch);
         await expect(page.locator("[data-master-bar] [data-cz-show]"), "premise: the first place asks its moves").toBeVisible({ timeout: 30_000 });
         await press(page, j, "[data-master-bar] [data-cz-show]", "Show", touch);
         await press(page, j, "[data-master-bar] [data-cz-done]", "Done", touch);
