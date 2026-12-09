@@ -136,8 +136,9 @@ type PageState = {
 type NavEvent = { url: string; type: string; userInitiated: boolean; source: string | null; stack: string; allowed: string | null };
 
 /** Master the game's list through the app's one seam for it, `_masterList` (no button since v1.400.0, the owner's lab #43):
- *  what the app's own doors call (a corridor door, a place the list does not hold). Exported for the journeys whose own
- *  press helpers met ≡ before a target on the list. */
+ *  what the app's own doors call (a corridor door, a place the list does not hold), and since route 4 the card's own title
+ *  (a press, practice-list-route.spec.ts). Exported for the journeys whose own press helpers met ≡ before a target on the
+ *  list; they still take the seam, not the title's press. */
 export async function masterListSeam(page: Page) {
   await page.evaluate(() => { const a = (window as W).__neural; if (a._session && !a._session.list) a._masterList(a._session) })
 }
@@ -1170,9 +1171,9 @@ export class Journey {
 
   /** MASTER THE GAME'S LIST (PUX1): the page opens on a card, and its list (the places' rows, Belt lessons, More new cards,
    *  Session details) waits behind it. SINCE v1.400.0 THE CARD HAS NO LIST BUTTON (the owner's lab #43 took PUX1's ≡ away):
-   *  the list shows only where one of the app's own doors asks for it (a corridor door, a place the list does not hold, the
-   *  day's goal met), all through `_masterList`. A journey that pins the list's own rows reaches it through that same seam
-   *  while a card shows (`masterListSeam`); a list already shown is taken. */
+   *  the list shows where one of the app's own doors asks for it (a corridor door, a place the list does not hold, the day's
+   *  goal met) or, since route 4, at a press on the card's own title, all through `_masterList`. A journey that pins the
+   *  list's own rows reaches it through that same seam while a card shows (`masterListSeam`); a list already shown is taken. */
   async masterList() {
     await this.planSettled()   // PLAN2 round 2: the open plan settled first (its rows can still be redrawn)
     await expect(async () => {

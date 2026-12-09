@@ -304,7 +304,10 @@ function ngClozeHTML(app, c) {
   const asked = c.rows.filter((r) => r.ask), [place, side] = c.seat.split("|"), open = c.done ? !!c.peek : c.shown;
   // (`isMobile` reads the window's width: a cloze is also drawn where there is no window, by the progress units)
   const map = typeof window !== "undefined" && app.isMobile() && !c.done ? '<button type="button" class="ng-czmap" data-cz-map="1" aria-label="Show this place on the map"><svg width="12" height="12" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2zM9 4v14M15 6v14"/></svg>Map</button>' : "";
-  return '<div class="mx-kind">Guess the moves' + map + '</div><p class="mx-czq">' + ngCzEsc(ngClozeAsk(asked.length)) + '<span class="mx-where">from <b>' + ngCzEsc(place) + "</b> " + ngCzEsc(side || "") + "?</span></p>" +
+  // (route 4, v1.400.0: the place line's ⌄ folds the card back into the list, as the header it stands for does; #78 hides the
+  // header here. Its press is the page's, master-list.src.js `ngMasterUnfold`; the ⌄ is drawn, so the line's text is unchanged)
+  return '<div class="mx-kind">Guess the moves' + map + '</div><p class="mx-czq">' + ngCzEsc(ngClozeAsk(asked.length)) + '<span class="mx-where"><span>from <b>' + ngCzEsc(place) + "</b> " + ngCzEsc(side || "") +
+    '?</span><button type="button" class="mx-unfold" data-master-unfold="1" aria-expanded="false" aria-label="' + ngCzEsc(place + (side ? ", " + side.toLowerCase() : "") + ": show the list") + '"></button></span></p>' +
     c.rows.map((r) => {
       const had = !r.ask || (!!c.done && c.had.has(r.id)), hid = r.ask && !open;
       return '<div class="cz"' + (hid ? " data-hid" : ' tabindex="0"') + ' data-cz-row="' + (r.ask ? "ask" : "solid") + '"' + (had ? ' data-had="1"' : "") + ' role="group" aria-label="' +
@@ -330,7 +333,8 @@ function ngClozeFit(c) {
 // the rows as one block on the dark sheet (#55, #58, #72: 56 px rows, hairlines between), the question (#50, #60), the blur
 const NG_CLOZE_CSS = "[data-master-ask][data-cz]>:not([data-cloze]){display:none !important}" +
   ".ngz{padding:0 10px 6px;outline:none}.ngz .mx-kind{display:flex;align-items:center;justify-content:space-between}" +
-  ".ngz .mx-czq{margin:0 0 12px;font-size:18px;font-weight:600;line-height:1.35;letter-spacing:-.01em;color:#f3f5fa}.ngz .mx-where{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:500;color:#8f98b5}.ngz .mx-where b{font-weight:700;color:#f3f5fa}" +
+  ".ngz .mx-czq{margin:0 0 12px;font-size:18px;font-weight:600;line-height:1.35;letter-spacing:-.01em;color:#f3f5fa}.ngz .mx-where{display:flex;align-items:center;font-weight:500;color:#8f98b5}.ngz .mx-where>span{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.ngz .mx-where b{font-weight:700;color:#f3f5fa}" +
+  ".ngz .mx-unfold{flex:none;width:40px;height:32px;min-height:0;margin:-4px -10px -4px 0;padding:0;border:0;background:none;color:#8f98b5;font:inherit;cursor:pointer}.ngz .mx-unfold::after{content:'\u203a';display:inline-block;transform:rotate(90deg);font-size:18px;line-height:1}@media (hover:hover){.ngz .mx-unfold:hover{color:#c7cde0}}" +
   ".ngz .cz{position:relative;display:flex;align-items:center;gap:10px;min-height:56px;padding:8px 12px;background:rgba(255,255,255,.045)}.ngz .cz+.cz{box-shadow:inset 0 1px 0 rgba(150,170,210,.08)}" +
   ".ngz .cz:not(.cz+.cz){border-radius:12px 12px 0 0}.ngz .cz:not(:has(+.cz)){border-radius:0 0 12px 12px}.ngz .cz:not(.cz+.cz):not(:has(+.cz)){border-radius:12px}" +
   ".ngz .cz:focus-visible{outline:2px solid rgba(158,163,255,.7)!important;outline-offset:-2px}.ngz .cz[data-hid] .tw{filter:blur(5px);-webkit-user-select:none;user-select:none;cursor:pointer}.ngz .tw{transition:filter .2s}@media (prefers-reduced-motion:reduce){.ngz .tw{transition:none}}" +

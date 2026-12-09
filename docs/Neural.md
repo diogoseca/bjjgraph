@@ -858,8 +858,8 @@ first, and says so. “Keep practising” deals the next round into
 the session, past the goal too; “More new cards” and a Path lesson add new ones at the player's press. A shared
 question is one obligation.
 
-Master the game is a card over the dimmed sidebar (v1.400.0), `aria-busy` till its first ask; Show, then › grades;
-← → page. The dimmed part, ✕ and goal slab fold it.
+Master the game: a card over the dimmed sidebar (v1.400.0), `aria-busy` till its first ask; Show, then › grades;
+← → page; its title's ⌄ lists. Dimmed part, ✕, goal slab fold.
 “Session details & queue” keeps reviewed counts, blocked debt, day notices, reasons, comparison controls
 and loading/retry states. Planner arrival appends even after a reveal or grade; it never replaces
 an engaged card or an in-flight press. Opening asks for the planner. Comparison
