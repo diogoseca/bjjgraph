@@ -7799,7 +7799,7 @@ class Component extends DCLogic {
       const s = this._session, p = this.drillRef.current;
       if (s && s.practice && p && p.hasAttribute("data-practice-page") && e.target && p.contains(e.target)) s.acted = true;
     };
-    document.addEventListener("pointerdown", mark, true); document.addEventListener("click", mark, true);
+    this._on(document, "pointerdown", mark, true); this._on(document, "click", mark, true);   // with the app's life (LEAK1)
   }
   // DAY ONE IS FROM STANDING FOR A FAST TAPPER TOO (round 2, the reader's M1; the orchestrator's ruling, 9 Dec 2026). A session
   // opened while the value was still pricing (a brand-new player's first 0.4 s, 1.4 to 1.6 s on a 4x-slowed phone) took the
