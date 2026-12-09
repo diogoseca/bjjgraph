@@ -25929,3 +25929,224 @@ was aimed at; the journey now reads what a press chose before what it says, and 
   soon" text in Rolling'. Why the survey missed it: it grepped the specs for the selectors and functions PLAN2 changes, never for
   the words it adds; a spec asserting a phrase ABSENT across a shared surface names none of them. Round 1's CI run showed the
   same red, unread before round 2. A change that adds visible words greps the specs for those words.
+
+## v1.399.0 — Hovering a node lights it as the selected node is lit (HOVER2), and a dashed pulse runs to it (HOVER3)
+
+**The asks.** The owner, 5 Dec 2026, on the v1.353.0 hover: "i dont see anything, maybe what you did was a miss, i was
+referring to the highlight of the current node, like the bloom around it and edges that light up" (a hover lit nothing
+outside the drawer, `NG_HOVER.drawerOnly`). Then 7 Dec, answering U256 with c on HOVER2's sheets: example 2 "is strange
+because they're comparing different things. The starting position from selected and the after are different"; "I don't
+really like the third example" (during a roll); "some animation, like a pulse of signals from the main position to this
+position ... every few seconds ... It differentiates, even though coloring is approximately the same ... this dashed line
+that moves from the inbound to the outbound node".
+
+**The light (HOVER2; `_hoverLit`, `_pressSelects`, `draw()`).** A resting mouse lights a node with the SAME edges pass and
+resting glow as the focus, and keeps its name while lit. Only a mouse (`_hover.m`), within the pick's 28 px of the orb as
+drawn, never the focus, and only where a press would select it, both at rest (`_hover.s`) and now: `_pressSelects` is the
+tap router's ESC2 rule as one method both ask. So nothing lights over a roll, and an Esc or a press that leaves one shows
+the bare map unlit. Where a press selects, an orb in reach wins over a label's seat-star box in `_updateHover` (the box
+starts 25 px left of the label and, zoomed in or beside an article, covered orbs). Over a roll the box keeps its old
+precedence (map-names.spec.ts). Never an article, a selection, a roll, an address, an event, or a camera move outside the
+drawer. Told apart from the selected node by the MARK (a solid, rimmed orb, 1.28x).
+
+**The pulse (HOVER3; `_hoverPath`, right after the active edges pass).** While a node is lit and a main node is lit (the
+selected one, or where you stand), a dash 30 % of the way long travels from the main node to it: first 0.35 s after the
+rest, then every 2.6 s, 1.1 s along. It runs on the edges pass's lines (stored y), in the hovered node's colour, 2.2 px,
+dashed 7/5, butt-capped (round caps closed the gaps to under 3 px). The way comes from the DIRECTED likelihoods
+(`_edgeW`): one edge, or one move between (the likeliest), never the pair's own tie, ruleset via `rsAllowsIdx` (a passed-in
+mask array was invisible to validate:surfaces). No way, no pulse, and nothing is computed while nothing is lit. Reduced
+motion draws the way still and dashed. The bare map has no main node, so it has no pulse. The roll was shot both ways and
+nothing was built: (a) as built; (b) by a page patch in the shoot script only.
+
+**Payload.** HOVER2 on dev v1.363.0: +183 B gzip (399,379 B). Both on dev v1.382.0 (ROOM1 in): eager 393,337 B against
+dev's 392,626 B, +711 B, the pulse about +540 B of it. On dev v1.388.0 (SLEEP1 in): eager 396,219 B against dev's 395,456 B
+(its deploy log), +763 B with the waker. Final, on dev v1.393.0: eager 396,218 B against dev's 395,456 B, +762 B, 3,782 B
+of room; deferred 580,963 B, dev's own (nothing deferred added).
+
+**Pinned by e2e/journeys/hover-lights.spec.ts** (13 tests). The light is read as pixels: the real frame drawn twice off
+screen, lit and with no pointer, on the glow's ring and along each edge, plus the mark from `shapePath`. The pulse is read
+along the way at one instant, moving only the rest time, which only the pulse reads while lit. The leave is read at 14 set
+instants against the same instants before the mouse came: the focus's own edges change with the clock (48), and two reads
+seconds apart differ by 1, so the threshold is a dash (24). Measured on Mount's page with the mouse on Mount Control: the
+dash sits at 0.12 / 0.50 / 0.87 of the way early, halfway and late in a pulse; nothing between pulses or after the leave;
+the still line lights 176 of 227 points. Mutants, each built into the bundle, each red on its named test:
+| mutant | what it breaks | red on |
+|---|---|---|
+| H1 / H2 | no glow / no edges for the hovered node | the bare map (ring 9 < 20; edges 0) |
+| H3 | `drawerOnly` false | "never selects…" |
+| H4 | no 28 px test | the bare map, the camera step |
+| H5 | the empty map keeps the last hover | the bare map, the leave |
+| H6 | `_hoverLit` without `_pressSelects` | the drawer shut again |
+| H7 | the hovered node wears the mark | an article open (1.255) |
+| H8 | `_hoverLit` without `m` | a phone |
+| H9 | `_pressSelects` without `deckShown` | the drawer open, during a roll |
+| H10 | the name goes 0.5 s after the stop | the bare map, the name step (and "zoomed in…", its premise) |
+| H11 | `_hoverLit` without `s` | Esc out of a roll (and esc-leaves-roll.spec.ts) |
+| H12 | the seat-star box wins over the orb | zoomed in |
+| P1 | the way never stroked | the pulse (0 of 227 lit); reduced motion |
+| P2 | a straight line to any lit node | none with no way (410) |
+| P3 | follows the rest, not the light | during a roll (402) |
+| P4 | keeps the last lit node after the leave | the pulse, the leave (407) |
+| P5 | travels under reduced motion | reduced motion, "nothing travels" |
+| P6 | reversed | the pulse (early dash at 0.867) |
+| P7 | no pause between pulses | the pulse (a dash between pulses) |
+
+P4 and P5 were proven twice. The first leave step was exact, and read 1 on code it does not touch. The second time, P5 was
+first caught by the publish check, which now comes after the pixels. Not covered: a pen (not a mouse); that nothing is
+computed while nothing is lit; the choice among several moves between. Seen, not changed: the edges pass starts at the
+STORED y, not `LY(n)`.
+
+**Runs** (local, under the lock). HOVER2: 55 files touching the hover, the press router or map pixels gave 854 passed and
+12 failed (esc-leaves-roll: a still mouse lit the bare map on leaving a roll, which `_hover.s` now stops). With both fixes,
+35 files gave 616 passed and 1 failed (map-names, which is why the star rule is scoped). HOVER3: 40 files reading map
+pixels or the hover gave 673 passed, 6 skipped, 0 failed; hover-lights passed 13 of 13 on the final bundle; `ci:validate`
+passed 29 of 29. The owner's sheets (local): /home/user/tmp-pw/hover2/ and /home/user/tmp-pw/hover3/, the preview against
+this build from the same seeded start, node and zoom, plus a pulse strip, both roll frames and a 9.8 s webm. Shooting them
+found the star-box and leave faults.
+
+**The map's sleep (SLEEP1, dev v1.388.0).** The map now stops drawing when nothing moves, and the pulse is an
+animation on a map that would otherwise sleep, so it is a waker by name (`hoverpulse`): `_live` while a pulse travels;
+between two the map sleeps with the pulse's own timer set for the next (`_due(t, why)`: `_due` now takes the name its timer
+wakes with, "due" by default); none under reduced motion. The hover-lights journeys run in test mode, where no loop runs,
+so they cannot see this. Pinned in PRODUCTION mode by map-sleeps.spec.ts, claim 15 (11 before dev v1.395.0 took 11 to 14). On Mount's page with the mouse on Mount
+Control, over 3 runs, pulses began at 0.36 to 0.38, 2.95 to 2.96 and 5.56 to 5.58 s after the rest. Each ran 43 to 54
+frames from k 0.01 to 0.99, with 3 or 4 calm frames between two and then sleep, and there were 3 `hoverpulse` wakes. After
+the leave, no pulse woke the map in 5.5 s, and once the pointer's own deadlines passed it stayed asleep for 3 s. Under reduced motion it sleeps with the still way lit. Mutants, each built:
+| mutant | what it breaks | red on |
+|---|---|---|
+| W1 | no `_live` in flight | "each pulse travels its whole way" (frozen at k 0.04) |
+| W2 | no `_due` between two | "a pulse every 2.6 s" (none) |
+| W3 | live between two as well | "asleep between two pulses" (71, 72 frames) |
+| W4 | the last lit node kept after the leave (P4) | "no pulse woke the map after the leave" |
+| W5 | the timer unnamed | "woken by its own name" (`due` 3) |
+| W6 | live under reduced motion | "asleep with the still way drawn" |
+
+W1 and W6 were proven twice: first red at the pulse count and at a bare wait, so the steps were reordered and named. The
+merge's one conflict (the hover label's 0.5 s, now `_within`) keeps HOVER2's rule (named while lit). map-sleeps 21 of 21
+and hover-lights 13 of 13 pass on the merged build.
+
+On dev v1.393.0, for about an hour on this box, the page landed card figures up to a second after the boot's first sleep,
+and each woke the map (a DOM change). That redded claim 1 3 of 3 on dev's own app.src.jsx as on this branch's. Later both
+passed claim 1 and "due" 6 of 6, and this branch both files 34 of 34. It is a timing race on this box, not a property of
+either build, and dev's CI passes it. The pulse's journeys are now proof against it. They start from a quiet page (no frame
+for 2 s), and after the leave and under reduced motion they assert the pulse's OWN reasons (no frame it kept going, no wake
+by its name), not "no frame at all". W4 and W6 were re-proved at those steps, and W1 to W6 are red on v1.393.0.
+
+**HOVER6 (9 Dec 2026): the independent reader's MERGE AFTER FIXES.** The owner answered U272 with b: ship the light, and
+the pulse during a roll comes later. The fixes:
+
+- **M1, a regression against dev: a hovered pair's star could not be reached from its orb.** HOVER2 let any orb within the
+  pick's 28 px win over a label's star box. On the way from a pair's orb to its own star (about 66 px right and 20 down),
+  the pointer passes within 28 px of other orbs, so the hover moved and the label and its star went before the pointer
+  arrived. Measured by walking to the star in 20 steps with a frame between each: 29 of 30 pairs lost on the bare map
+  zoomed in (dev: 0), and 2 of 7 on Mount's page (dev: 1, Elbow Escape from Back, which no version reaches). The reader's
+  rule on its own, that an orb wins only where the pointer is on its DRAWN shape (`_nodeHalfW`), still lost 21 of 30
+  zoomed in, where orbs are drawn large and the way crosses them. So a hover that came from the pair's own orb keeps its
+  box the whole way (`orb`, as dev's box always did), and that pair's box comes first where two boxes overlap. Anywhere
+  else the drawn-shape rule decides, so H12 holds. After the fix: 30 of 30, and 6 of 7.
+- **L1.** The box's hover carries the mouse's rest, and `_hoverLit` keeps the pair lit while the pointer is in its own box,
+  so the light no longer drops while the name stays.
+- **M2, the orchestrator's ruling (a).** At most three pulses per rest (`NG_HOVER_PULSES`). After that the way is drawn
+  still and the map sleeps with the mouse on the node. A new rest counts again, and a window that loses focus draws the
+  way still at once.
+- **L2.** `_hoverLit` re-checks the ruleset mask: flip the ruleset under a still pointer, and a node it no longer draws is
+  no longer lit.
+- **L3, measured in a real browser.** A box mounted under the still mouse left the node lit and pulsing beneath it for 3 s
+  with the map awake: no move comes, only the browser's own boundary events. The wrap's `pointerover` now ends the hover,
+  as a move onto it would; a label's star keeps its pair.
+- **L4.** Two held states over a roll. As measured on dev v1.393.3:
+  - The drawer open: the node lit at once and the first pulse started at 0.35 s. The drawer's look then flew the camera
+    from about 0.45 s, so the light lasted about 0.5 s and the pulse about 0.2 s.
+  - Show on the map: only the shown place (or its other half) lights, and it pulses from where you stand.
+
+  Merged with dev v1.395.0 (PR #513), the first state is gone. There, with the drawer open over a live roll, a press on the
+  map only closes the drawer. A hover's look is not a place shown, and beside a drawer that keeps (`_keepDrawer`) no press
+  selects. Dev's router test is now `_pressSelects`, and the light asks the same rule, so neither state lights any more. Show
+  on the map still lights its place. The test "the drawer open, during a roll" now reads nothing lit, and "the drawer shut
+  again over a roll" went at the merge: nothing is lit beside the drawer over a roll any more, so it has nothing to read. A
+  journey pins the kept drawer.
+
+Pinned by:
+- hover-lights.spec.ts: the walk to the star (20 steps, every step hovered and lit, then its list menu, and a pointer
+  arriving in the box from elsewhere keeps the pair) and the ruleset flip.
+- map-sleeps.spec.ts, in production mode: three pulses, then nothing for 3.3 s and asleep with the node lit; the window's
+  blur; an element under the still mouse.
+
+Mutants, each built:
+| mutant | what it breaks | red on |
+|---|---|---|
+| H9 | `_pressSelects` with `deckShown` again | "the drawer open, during a roll" (lit) |
+| K1 | `_pressSelects` without the kept drawer | "the bare map beside a session's deck" |
+| S1 | the old rule: an orb anywhere in the 28 px wins over the box | the walk, "arriving in its box from elsewhere" |
+| S2 | the box's hover never lit (L1) | the walk, "lit at every step" (0 of 20) |
+| S3 | no rest carried from the pair's own orb (the drawn-shape rule alone) | the walk, "hovered at every step" (lost at step 8) |
+| R1 | `_hoverLit` without the ruleset mask (L2) | "the ruleset flipped…" |
+| X1 | no cap | claim 15, "three pulses per rest" (51 frames after the third) |
+| X2 | the window's blur ignored | "after the blur: no dash" (142 frames) |
+| O1 | the wrap's `pointerover` ignored (L3) | "under the box: no rest, nothing lit, no pulse" |
+
+H6 (`_hoverLit` without `_pressSelects`) is NOT KILLED since the merge. Its pin read the light leaving as the drawer shut
+over a roll, and with the drawer open over a roll nothing lights any more. A rest also keeps its `s` (false where a press
+selects nothing). Every way found for the rule to turn under a still mouse moves the camera (a session deck's look flies
+it), so the 28 px test (H4) ends the light first. The re-check stays, and the spec's header records the non-kill. S1 first
+survived: at its step the nearest orb was the pair's own, so both rules agreed. The premise now asks for a step
+where the pick's nearest orb is another node's, off its drawn shape. P4, P5 and P6, whose text the cap's line rewrote, are
+red again on the pulse and reduced-motion journeys.
+
+**Payload.** On dev v1.393.3: eager gzip 396,524 B against dev's 395,455 B, +1,069 B for the PR, of which HOVER6 is +306 B.
+Merged with dev v1.395.0: eager 396,871 B against dev's 395,776 B (its deploy log), +1,095 B, with 3,129 B of room.
+Deferred 583,080 B is dev's own: its ceiling, 0 B spare, and nothing deferred added. **Runs** (local, under the lock),
+on dev v1.393.3:
+- the six direct files: 169 passed, 3 skipped;
+- the 36 files that read the hover or a seat star: 646 passed, 6 skipped, 0 failed.
+
+On dev v1.395.0, in lock turns of under 20 minutes:
+- hover-lights, map-sleeps and dev's three drawer-press journeys: 42 + 47 passed;
+- the other 35 files that read the hover, a seat star or `_pressSelects`: 629 passed, 9 skipped, 0 failed.
+
+**HOVER7 (9 Dec 2026): the reader's re-check of 765006c0d, MERGE AFTER FIXES.** The version moves to 1.399.0 (R2: dev took
+1.395.0 with PR #513, so 1.394.0 would have moved it back; PR #523's 1.398.0 merges first).
+- **R1 (Medium): in a label's star box the light named the pair while a press selected another node, or nothing.** HOVER6 lit
+  the pair anywhere in its box (L1), but a press picks again on its pointerup with no box: the nearest orb in 28 px, or none.
+  The reader's node probe, on the walk from a pair's orb to its star, found 14 of 21 steps lit where a press selected a
+  neighbour (11) or nothing (3); on a held page that nothing is `_tapBackground`, which closes the page. The ruling: a node is
+  lit only where a press would select it. The box's hover now carries the press's own pick (`p`), and `_hoverLit` gives
+  nothing unless it is the pair; on the star's own button it is (a press there opens the pair's list menu). The hover, the name
+  and the star are unchanged, so M1's reach holds; the label's stretch of the way is dark. A press on a lit label still does not
+  select the pair: that would be new behaviour, the owner's call. The sub-case: a box takes the orb's carry only from a mouse's
+  hover (a touch tap writes one too), and the star button's own `pointermove` keeps a hover already on its pair.
+- **R3 (Low): a 1 px jitter restarted the three pulses.** They count from `_hover.pt`, carried while the hover stays on its
+  node; leaving and coming back starts them again.
+- **R4 (Low), left as ruled:** a click into a clip's iframe blurs the window, so a hover's way is drawn still until the page
+  takes focus again. It errs toward sleeping.
+- **R5:** the stale paragraph above `_pressSelects` went. **R6:** H6 is red in a node unit, `tests/hover_light.test.mjs`.
+
+The reader's probe on this tree: 0 disagreements in each of its four walks (14 of 21, 14 of 18, 8 of 14 and 3 of 9 before),
+and the touch sub-case hovers, lights and presses the same node.
+
+Pinned by:
+- the walk journey, which asks the router at every step (the pick on a pointerup, then `_pressSelects`) and reads lit = press,
+  the star aside, on to a neighbour's orb in the box (the pair hovered, nothing lit, a press selects the neighbour);
+- "Mount's page (a board held)…", a step on the label with no orb in reach;
+- map-sleeps' jitter claim: 1 px every 500 ms for 10 s, then asleep;
+- the unit's four tests.
+
+Mutants, each built (the unit's in node):
+| mutant | what it breaks | red on |
+|---|---|---|
+| G1 | the box's press pick ignored | the walk, "lit only where a press selects it" (Guillotine Setup lit at three steps where a press selects another orb); the unit's walk |
+| L1o | HOVER6's rule back (G1, and the box lit anywhere) | both walks (Ezekiel Choke from Mount lit on its label, a press there selecting nothing); both unit walks |
+| S2 | the star's own button unlit | the walk, its star step |
+| S1, S3 | HOVER6's reach (as before) | "arriving in its box from elsewhere"; "hovered at every step" |
+| J1 | the pulses' clock not carried | the jitter claim (20 pulse starts in 10.7 s); the unit's jitter test |
+| H6 | `_hoverLit` without `_pressSelects` | the unit, "the rule turned under a still mouse" |
+| P4, W2, W3 | re-pointed at the new clock line | the pulse journey; claim 15 (and the jitter claim, W2) |
+
+G1 alone leaves "Mount's page…" green: its label is kept dark by the 28 px test, which now spares the box only on the star
+button. Both layers stay.
+
+**Payload.** Eager gzip 396,982 B: +111 B over 765006c0d's 396,871 B and +1,206 B over dev v1.395.0's 395,776 B, with
+3,018 B of room. Deferred 583,080 B is dev's own. neural.js raw 825,078 → 825,318 B. **Runs** (local, in lock turns under 20
+minutes): hover-lights 16 of 16, map-sleeps 28 of 28; the other 35 files that read the hover, a seat star or `_pressSelects`:
+629 passed, 9 skipped, 0 failed. The Mount's-page walk first failed its premise: Elbow Escape from Back had an orb in reach the
+whole way. It now picks a pair whose way crosses its label with nothing in reach.
