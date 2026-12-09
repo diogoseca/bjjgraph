@@ -858,10 +858,8 @@ first, and says so. “Keep practising” deals the next round into
 the session, past the goal too; “More new cards” and a Path lesson add new ones at the player's press. A shared
 question is one obligation.
 
-Master the game is a card over the dimmed sidebar, open at once, one size on a screen (v1.400.0): an empty
-`aria-busy` frame until its first ask (3 s at most); Show, then › grades; Space after Show hides (not had); ← → page.
-The dimmed part, the ✕ and the goal slab (`[data-goal-slab]`) fold it. Its list (a door, the goal met, the planner cold)
-keeps PUX1's quiet belt line at the list's own edges (`ngMasterLookCSS`).
+Master the game is a card over the dimmed sidebar (v1.400.0), `aria-busy` till its first ask; Show, then › grades;
+← → page. The dimmed part, ✕ and goal slab fold it.
 “Session details & queue” keeps reviewed counts, blocked debt, day notices, reasons, comparison controls
 and loading/retry states. Planner arrival appends even after a reveal or grade; it never replaces
 an engaged card or an in-flight press. Opening asks for the planner. Comparison
