@@ -804,6 +804,9 @@ class PostprocessorFreshOutputTest(unittest.TestCase):
             shutil.copyfile(ROOT / 'scripts/_slug.py', target.with_name('_slug.py'))
             # v1.237.2: the emitter refuses a file Cloudflare would truncate, using the parser port.
             shutil.copyfile(ROOT / 'scripts/check_redirect_limits.py', target.with_name('check_redirect_limits.py'))
+        if name == 'regenerate_agent_discovery.py':
+            # v1.393.2 (INDEXNOW1): the emitter publishes the IndexNow key at the root by the one rule in _indexnow.py.
+            shutil.copyfile(ROOT / 'scripts/_indexnow.py', target.with_name('_indexnow.py'))
         return target
 
     def run_script(self, script):
@@ -969,6 +972,7 @@ class PostprocessorFreshOutputTest(unittest.TestCase):
     def assert_discovery_error_then_valid_homepage(self, url, diagnostic):
         self.write_input('source/public/index.html', '<title>Fixture home</title><article>Public study.</article>')
         self.write_input('source/quartz/static/robots.txt', 'User-agent: *\nAllow: /\n')
+        self.write_input('source/quartz/static/fixture-indexnow-key.txt', 'fixture-indexnow-key\n')
         for name, text in (('auth.md', '# Access\n'), ('api.md', '# Public API\n'), ('openapi.json', '{}\n')):
             self.write_input('site/' + name, text)
         sitemap = self.write_input('source/public/sitemap.xml', '<urlset><url><loc>https://bjjgraph.org/</loc></url></urlset>')
@@ -984,8 +988,9 @@ class PostprocessorFreshOutputTest(unittest.TestCase):
         green = self.run_script(script)
         self.assertEqual(green.returncode, 0, green.stdout + green.stderr)
         self.assertEqual(green.stdout.splitlines(), [
-            '[agent_discovery] 1 public Markdown pages; 0 noindex sitemap entries removed; root discovery files published',
+            '[agent_discovery] 1 public Markdown pages; 0 noindex sitemap entries removed; root discovery files and the IndexNow key file published',
         ])
+        self.assertEqual((self.public / 'fixture-indexnow-key.txt').read_text(), 'fixture-indexnow-key\n')
         self.assertIn('Public study.', (self.public / 'markdown/index.md').read_text())
         records = json.loads((self.public / 'site-index.json').read_text())['pages']
         self.assertEqual(len(records), 1)
