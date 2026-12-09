@@ -25897,13 +25897,17 @@ the pulse during a roll comes later. The fixes:
 - **L3, measured in a real browser.** A box mounted under the still mouse left the node lit and pulsing beneath it for 3 s
   with the map awake: no move comes, only the browser's own boundary events. The wrap's `pointerover` now ends the hover,
   as a move onto it would; a label's star keeps its pair.
-- **L4.** Two held states over a roll, as built:
-  - The drawer open: the node lights at once and the first pulse starts at 0.35 s. The drawer's look (PUX1, `_shown.by`
-    2) flies the camera from about 0.45 s, and by 0.6 s the orb has left the still pointer, so the light lasts about 0.5 s
-    and the pulse about 0.2 s.
-  - Show on the map: only the shown place lights (or its other half), and it pulses from where you stand.
+- **L4.** Two held states over a roll. As measured on dev v1.393.3:
+  - The drawer open: the node lit at once and the first pulse started at 0.35 s. The drawer's look then flew the camera
+    from about 0.45 s, so the light lasted about 0.5 s and the pulse about 0.2 s.
+  - Show on the map: only the shown place (or its other half) lights, and it pulses from where you stand.
 
-  Both follow `_pressSelects` (ESC2). The look cutting the pulse short is not by design, and the roll-pulse PR settles it.
+  Merged with dev v1.395.0 (PR #513), the first state is gone. There, with the drawer open over a live roll, a press on the
+  map only closes the drawer. A hover's look is not a place shown, and beside a drawer that keeps (`_keepDrawer`) no press
+  selects. Dev's router test is now `_pressSelects`, and the light asks the same rule, so neither state lights any more. Show
+  on the map still lights its place. The test "the drawer open, during a roll" now reads nothing lit, and "the drawer shut
+  again over a roll" went at the merge: nothing is lit beside the drawer over a roll any more, so it has nothing to read. A
+  journey pins the kept drawer.
 
 Pinned by:
 - hover-lights.spec.ts: the walk to the star (20 steps, every step hovered and lit, then its list menu, and a pointer
@@ -25914,6 +25918,8 @@ Pinned by:
 Mutants, each built:
 | mutant | what it breaks | red on |
 |---|---|---|
+| H9 | `_pressSelects` with `deckShown` again | "the drawer open, during a roll" (lit) |
+| K1 | `_pressSelects` without the kept drawer | "the bare map beside a session's deck" |
 | S1 | the old rule: an orb anywhere in the 28 px wins over the box | the walk, "arriving in its box from elsewhere" |
 | S2 | the box's hover never lit (L1) | the walk, "lit at every step" (0 of 20) |
 | S3 | no rest carried from the pair's own orb (the drawn-shape rule alone) | the walk, "hovered at every step" (lost at step 8) |
@@ -25922,7 +25928,11 @@ Mutants, each built:
 | X2 | the window's blur ignored | "after the blur: no dash" (142 frames) |
 | O1 | the wrap's `pointerover` ignored (L3) | "under the box: no rest, nothing lit, no pulse" |
 
-S1 first survived: at its step the nearest orb was the pair's own, so both rules agreed. The premise now asks for a step
+H6 (`_hoverLit` without `_pressSelects`) is NOT KILLED since the merge. Its pin read the light leaving as the drawer shut
+over a roll, and with the drawer open over a roll nothing lights any more. A rest also keeps its `s` (false where a press
+selects nothing). Every way found for the rule to turn under a still mouse moves the camera (a session deck's look flies
+it), so the 28 px test (H4) ends the light first. The re-check stays, and the spec's header records the non-kill. S1 first
+survived: at its step the nearest orb was the pair's own, so both rules agreed. The premise now asks for a step
 where the pick's nearest orb is another node's, off its drawn shape. P4, P5 and P6, whose text the cap's line rewrote, are
 red again on the pulse and reduced-motion journeys.
 
