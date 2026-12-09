@@ -16,6 +16,11 @@ import { journey } from "../dsl"
  *   - the control at 1440x900, beside the index, where the bar is clear of the grid: the bar shows and the column is not cut;
  *   - a bar that is away keeps today's number: shown at 1440, put away at 390, a move made there, and back at 1440 it prints the new
  *     decision's number (the suggested card's), not the one it had when it went away.
+ * UXLAB #9/#35 (owner, 2026-12-04): the legend (the key and this bar) stands at the bottom right, and its key shows only its first
+ * 3 s of the visit (legend-search.spec.ts). The first round took the bar away with the key ("the bar never comes back"); PR #513's
+ * M3 (orchestrator's ruling, 2026-12-07: "the live Win/Lose bar is information, not legend: it stays for the whole roll") put it
+ * back under these rules, so the third claim is dev's again, read past the key's 3 s: shown at 1440, away at 390, a move made, and
+ * a resize that brings it back shows the current decision's number.
  * The safe area: Chromium reports env(safe-area-inset-bottom) as 0 and the page declares no viewport-fit=cover, so "the viewport's
  * bottom (or the safe area)" is the viewport's bottom here; the article's end padding carries the term (reading.css).
  * Red-proof is at the foot of this file.
@@ -105,7 +110,10 @@ test("WINBAR1: a win bar that is away keeps today's number, and a resize that br
   await expect(page.locator(READY)).toBeVisible()
   await settle(j)
   await expect.poll(async () => { const f = await figures(page); return !!f.best && /\d/.test(f.best) && f.bar?.replace(/%/g, "") === f.best }, { message: "premise: the bar shows the first decision's number", timeout: 60_000 }).toBe(true)
-  await expect(page.locator(".ng-winbar"), "premise: shown at 1440").toBeVisible()
+  expect(await page.evaluate(() => { const a = (window as any).__neural; return a.now - a._legendAt }), "premise: past the key's 3 s").toBeGreaterThan(3)
+  // read after the slowest of the legend's fades (0.6 s): a bar being put away is still visible through it
+  await page.waitForTimeout(700)
+  expect(await page.evaluate(() => getComputedStyle(document.querySelector(".ng-winbar")!).visibility), "shown at 1440, past the key's 3 s (PR #513 M3)").toBe("visible")
   const first = await figures(page)
   await page.setViewportSize({ width: 390, height: 844 }); await settle(j)
   await expect(page.locator(".ng-winbar"), "premise: away at 390").toBeHidden()
@@ -124,7 +132,8 @@ test("WINBAR1: a win bar that is away keeps today's number, and a resize that br
   const second = await figures(page)
   expect(second.best, `premise: the two decisions print different numbers ${JSON.stringify({ first, second })}`).not.toBe(first.best)
   await page.setViewportSize({ width: 1440, height: 900 }); await settle(j)
-  await expect(page.locator(".ng-winbar"), "back at 1440 the bar shows").toBeVisible()
+  await page.waitForTimeout(700)
+  expect(await page.evaluate(() => getComputedStyle(document.querySelector(".ng-winbar")!).visibility), "back at 1440 the bar shows: a resize that brings it back shows it").toBe("visible")
   const back = await figures(page)
   expect(back.bar?.replace(/%/g, ""), "and prints the current decision's number, not the one it went away with").toBe(back.best)
   await expect(page.locator(".ng-winbar [data-legend-win]")).toHaveText("Win " + back.bar)
@@ -144,6 +153,8 @@ test("WINBAR1: a win bar that is away keeps today's number, and a resize that br
 //                                  put away is visible for 0.3s. The control now reads data-away, then visibility after the transition.
 //   winbar-paint-skips-away ...... `_paintWinThermometer` returns while the bar is away .... killed: and prints the current decision's
 //                                  number, not the one it went away with
+//   PR #513 M3 (v1.395.0): the bar put away with the key past its 3 s (the first round's rule) .. killed: shown at 1440, past the
+//                                  key's 3 s (PR #513 M3)
 // Re-run with the change (reader-fold.spec.ts): reader-end-double-gap (now killed by "the reader runs to the fold") and
 // reader-reserve-shelf-floor, both killed; legend-restore-blank and legend-not-docked retired with the 8px dock. NOT covered here: a real iPhone's home indicator (Chromium's
 // safe-area inset is 0; see the header).

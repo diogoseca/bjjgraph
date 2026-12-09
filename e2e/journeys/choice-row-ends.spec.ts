@@ -80,10 +80,11 @@ for (const [width, height] of [[1440, 900], [390, 844]]) {
     }
     expect([start.lead, start.trail], "at the left end only the right edge fades: " + start.mask).toEqual([0, FADE_PX])
 
-    // RIGHT END, by the mouse wheel (the tray's glide owns the scroll)
+    // RIGHT END, by the mouse wheel (the tray's glide owns the scroll). Across, since UXLAB #90: the row is in the reader, which
+    // scrolls, so a vertical wheel over it is the page's (reader-wheel.spec.ts)
     const row = (await page.locator(".ng-optionrow").boundingBox())!
     await page.mouse.move(row.x + row.width / 2, row.y + row.height / 2)
-    await expect.poll(async () => { await page.mouse.wheel(0, 2500); return (await ends(page)).x }, { timeout: 30_000 }).toBeGreaterThanOrEqual(start.max - 1)
+    await expect.poll(async () => { await page.mouse.wheel(2500, 0); return (await ends(page)).x }, { timeout: 30_000 }).toBeGreaterThanOrEqual(start.max - 1)
     const end = await settle(page)
     expect(end.x, "reached the right end").toBeGreaterThanOrEqual(end.max - 1)
     if (inset) {

@@ -26,7 +26,7 @@ App (`e2e/journeys/practice-mix.spec.ts`, 3 tests ran per mutant):
 | mutant | verdict | red at |
 |---|---|---|
 | E1 the session dealt reviews-then-new (`plan.queue` ignored) | KILLED | "Practice: a player with due cards gets reviews and new decks, interleaved" |
-| E2 the planner fills the goal from the reviews' share only | KILLED | "Practice: a fresh player's session is new gap cards from the weak-spots ranking" |
+| E2 the planner fills the goal from the reviews' share only | KILLED until v1.398.0; NOT COVERED since | was "Practice: a fresh player's session is new gap cards from the weak-spots ranking". PLAN2 (v1.398.0) deals a fresh player by value (the worth plan), so the path E2 mutates (today's order) is taken only with no game in hand, which no journey here boots; the renamed claim 1 ("…new cards, by value from standing") cannot meet it |
 | E3 the goal line does not count today's answers | KILLED | "Practice: the daily goal shows progress and never blocks a review" |
 | E4 the goal blocks: the queue stops walking once it is met | KILLED | "Practice: the daily goal shows progress and never blocks a review" |
 | E5 app default goal 30 | KILLED | "…fresh player…", "…daily goal shows progress…" |
@@ -50,7 +50,7 @@ App (`e2e/journeys/sidebar.spec.ts` unless named, the one named test ran per mut
 | D3 Explore's categories in the old order (Systems first) | KILLED | "…in that order" |
 | D4 a third row under Train (a Gaps row) | KILLED | "…in that order" |
 | D5 the word-spacing rule removed (the face's 0.143em gap) | KILLED | "…in that order" (the differential; it SURVIVED the first, absolute version of the assertion, because the harness never loads the Google face) |
-| D6 the drawer pushes the legend | KILLED | "the drawer draws over the map and the legend, and the legend never moves" |
+| D6 the drawer pushes the legend | KILLED | "the drawer draws over the map and the legend, and the legend never moves" (renamed in v1.395.0, UXLAB #35: "the drawer draws over the map, and the legend never moves", its claim "the legend did not move" kept; not re-run there) |
 | D7 the badge's today line ignores today's answers | KILLED | "the badge shows today's cards and rolls before it is opened, and a real grade moves it" |
 | D8 Practice's pill counts techniques, not cards | KILLED | "Practice, Path and Last rolls open their views, and the brand leads back" |
 | D9 the brand never says where you are (no "‹ Path") | KILLED | "Practice, Path and Last rolls open their views, and the brand leads back" |

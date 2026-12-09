@@ -100,7 +100,9 @@ test('a transition shares the section id and keeps its guide in place', async ({
   const types = await openTypes(page)
   expect(types).toEqual(expect.arrayContaining(['options', 'safety', 'mistakes']))
   expect(types.indexOf('safety'), 'directly after the options').toBe(types.indexOf('options') + 1)
-  expect(types.indexOf('safety'), 'and above the mistakes').toBeLessThan(types.indexOf('mistakes'))
+  // WAS: "and above the mistakes". NOW (MORE2, the owner's U269 a, 8 Dec 2026): a technique's mistakes come third, right after
+  // How it works (related-principles.spec.ts), so they sit above the guide; the guide's own place, after the options, is unchanged.
+  expect(types.indexOf('mistakes'), 'the mistakes now come before it, third').toBeLessThan(types.indexOf('safety'))
 })
 
 for (const width of [390, 1440]) {

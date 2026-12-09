@@ -150,7 +150,10 @@ const mutants = [
   // claims (it reopens, its contrast, it hides while open) are killed at 1024, the widest viewport without the index.
   // RETIRED (U131 b2, HIDESEC2): question-label-does-nothing. A ✕-closed part leaves no label now; the label left is a one-landing take-away's, pinned by
   // index-reveal.spec.ts at 1152 (reads closed, and a press only ever opens).
-  ['index-role-after-name', sections, 'D-338 1440px', s => replace(s, 'indexTitle.textContent = role + " " + this.app.graphName(node);', 'indexTitle.textContent = this.app.graphName(node) + " · " + role;')],
+  // v1.395.0 (the sync's verifier, 9 Dec 2026): index-role-after-name made D-338's role-first heading name-first, and UXLAB #92 (v1.358.0)
+  // made the heading name-first itself, so its target was gone and it threw "Mutation target moved". Retired with its target; this
+  // control turns the new heading round (the seat first, the name after it), which the same test's "the name leads" must kill.
+  ['index-role-before-name', sections, 'D-338 1440px', s => replace(s, 'indexTitle.replaceChildren(this.app.graphName(node) + " ", element("em", { class: "ng-reader-role" }, word[0] + word.slice(1).toLowerCase()));', 'indexTitle.replaceChildren(element("em", { class: "ng-reader-role" }, word[0] + word.slice(1).toLowerCase()), " " + this.app.graphName(node));')],
   ['section-x-repaint', sections, 'floating contents owns.*dark', s => replace(s, '      if (s.toggle.getAttribute("aria-expanded") !== String(shown)) {', '      if (!s.part) s.toggle.replaceChildren(...faces(s.type, s.title));\n      if (s.toggle.getAttribute("aria-expanded") !== String(shown)) {')],
   ['toc-shifts-column', sections, 'contents and header targets at 1440x900', s => replace(s, 'free.center - parseFloat(art.style.width) / 2', 'free.center - parseFloat(art.style.width) / 2 - 100')],
   // U97 b: the fit is the free width now. The claim is unchanged: a tablet has no index over its article.
@@ -165,7 +168,7 @@ const mutants = [
   ['game-collapsed-contrast', sections, 'D-338 1024px', s => s, css => css + '\n.ng-hidesec-notice{color:#555b68!important}\n'],
   ['defender-hub-leak', contract, 'defender reading excludes.*Rear-Naked-Choke', s => replace(s, `shared.replaceChildren(...shared.querySelectorAll('[data-source-id="safety-considerations"]'));`, '/* mutant: keep the full attacker-rich hub */')],
   ['stale-response', contract, 'a late response cannot repaint', s => replace(replace(s, 'this.abort?.abort();', '/* mutant: no abort */'), 'if (serial !== this.renderSerial || this.app.__ngDestroyed) return;', 'if (this.app.__ngDestroyed) return;')],
-  ['toc-current-targets', contract, 'a late response cannot repaint', s => replace(s, 'row.append(link, eyeOff()); contents.append(row);', 'if (section.type === "options") { link.textContent = "Decisions from bottom"; link.dataset.sectionLink = "stale-bottom"; } row.append(link, eyeOff()); contents.append(row);')],
+  ['toc-current-targets', contract, 'a late response cannot repaint', s => replace(s, 'row.append(link, eyeOff());', 'if (section.type === "options") { link.textContent = "Decisions from bottom"; link.dataset.sectionLink = "stale-bottom"; } row.append(link, eyeOff());')],
   ['reference-videos-removed', seam, 'published reference videos remain playable.*Principles/Frames', s => replace(s, 'if (REFERENCE.test(path) && source)', 'if (false)')],
   ['native-reloads', seam, '1366px media identity and native', s => replace(s, 'if (typeof target.moveBefore === "function")', 'if (false)')],
   ['fallback-no-pause', seam, '1366px media identity and pause-before', s => replace(s, 'else { this.app.pauseLandFilm(); target.appendChild(host);', 'else { target.appendChild(host);')],
@@ -207,7 +210,7 @@ const mutants = [
   ['d338-open-part-keeps-header', sections, 'D-338 1024px', s => replace(s, 's.card.hidden = !(held || closed && this.on(s.part)) || REFERENCE.test(this.path);', 's.card.hidden = REFERENCE.test(this.path);')],
   ['d338-focus-browse-retained', 'reading-mode.spec.ts', '1366px complete article, every close', s => replace(s, 'this.head.append(this.heading, this.tools); this.game.append(this.head);', 'this.tools.append(button("Focus on reading", () => {}, { "data-reading-focus": "" }), button("Browse", () => app.openPane("explore"), { "data-reader-browse": "" })); this.head.append(this.heading, this.tools); this.game.append(this.head);')],
   ['d338-saved-focus-read', 'reading-mode.spec.ts', 'reading perspectives and Back retain canonical content without gameplay$', s => replace(s, 'return !GAME_KEYS[part] || this.app.get(GAME_KEYS[part], true) !== false;', 'return !GAME_KEYS[part] || this.app.get((this.app.get("readingFocus", false) ? { card: "readingCard", hand: "readingHand" } : GAME_KEYS)[part], true) !== false;')],
-  ['d338-index-eyes-retained', sections, 'contents and header targets at 1440x900', s => replace(s, 'row.append(link, eyeOff()); contents.append(row);', 'row.append(link, eyeOff(), button("", () => {}, { "data-toc-eye": section.type })); contents.append(row);')],
+  ['d338-index-eyes-retained', sections, 'contents and header targets at 1440x900', s => replace(s, 'row.append(link, eyeOff());', 'row.append(link, eyeOff(), button("", () => {}, { "data-toc-eye": section.type }));')],
   ['d338-section-settings-retained', sections, 'contents and header targets at 1440x900', s => replace(s, '    contents.append(indexTitle);', '    contents.append(indexTitle, button("Section settings", () => this.app.openSettings("rolling"), { "data-section-settings": "" }));')],
   // U97 b took the index from 1152, so this claim lives at 1440.
   ['d338-tray-under-index', sections, 'D-338 1440px', s => replace(s, 'if (row) position(row, rowLeft, rowTop, flush ? grid + free.left : W);', 'if (row) position(row, 0, rowTop, W);')],
@@ -218,8 +221,9 @@ const mutants = [
   // width (the account pill), so opening the pane at 1024 no longer moves it, the scrollport never grows and the
   // browser never clamps in this journey. The restore is still code; this control no longer exercises it.
   // Owner (2026-11-01): the claims of article-order.spec.ts, one control each.
-  ['order-position-list', 'article-order.spec.ts', 'a position reads in the owner', s => replace(s, 'const order = position ? POSITION_ORDER : SECTION_ORDER;', 'const order = SECTION_ORDER;')],
-  ['order-reaches-others', 'article-order.spec.ts', 'every other page keeps', s => replace(s, 'const order = position ? POSITION_ORDER : SECTION_ORDER;', 'const order = POSITION_ORDER;')],
+  // MORE2 (v1.393.0): the order line gained the technique branch (TECHNIQUE_ORDER); both rows retargeted onto it, both killed again.
+  ['order-position-list', 'article-order.spec.ts', 'a position reads in the owner', s => replace(s, 'const order = position ? POSITION_ORDER : transition || submission ? TECHNIQUE_ORDER : SECTION_ORDER;', 'const order = SECTION_ORDER;')],
+  ['order-reaches-others', 'article-order.spec.ts', 'a transition keeps the technique order', s => replace(s, 'const order = position ? POSITION_ORDER : transition || submission ? TECHNIQUE_ORDER : SECTION_ORDER;', 'const order = POSITION_ORDER;')],
   ['relations-not-split', 'article-order.spec.ts', 'a position reads in the owner', s => replace(s, ' + (position ? ",.entity-relations" : "")', '')],
   ['definition-in-overview', 'article-order.spec.ts', 'a position reads in the owner', s => replace(replace(s, '  "definition": "state-invariants",\n', ''), '"overview": "overview definition"', '"overview": "overview definition state-invariants"')],
   ['wikilink-printed', 'article-order.spec.ts', 'a position reads in the owner', s => replace(s, 'if (type === "confused") n.innerHTML = n.innerHTML.replace(/\\[\\[.*?\\|(.*?)]]/, "$1");', '')],
@@ -233,7 +237,7 @@ const mutants = [
   ['label-hub-reverted', 'article-order.spec.ts', 'Positions/Mount: the seats take', s => replace(s, '"From the top"', '"Top overview"')],
   ['label-shared-reverted', 'article-order.spec.ts', 'Transitions/Knee-Slice-Pass: the seats take', s => replace(s, '"For both sides"', '"Shared overview"')],
   // Past the source-id filter since U103 a: `position` alone removed now reaches a transition's own overview section.
-  ['read-more-everywhere', 'article-order.spec.ts', 'every other page keeps', s => replace(s, 'of position && buckets.get("overview")?.parts || [])', 'of buckets.get("overview")?.parts || [])')],
+  ['read-more-everywhere', 'article-order.spec.ts', 'a transition keeps the technique order', s => replace(s, 'of position && buckets.get("overview")?.parts || [])', 'of buckets.get("overview")?.parts || [])')],
   ['read-more-global-css', 'article-order.spec.ts', 'own disclosures keep their summaries', s => s, css => replace(css, '.ng-rm[open]>summary{display:none}', 'article [open]>summary{display:none}')],
   ['read-more-stays', 'article-dashboard.spec.ts', 'Read more on /Positions/Mount/Top opens in place', s => s, css => replace(css, '.ng-rm[open]>summary{display:none}', '')],
   ['read-more-no-grow', 'article-dashboard.spec.ts', 'Read more on /Positions/Mount/Top opens in place', s => s, css => css + '\n.ng-rm>:not(summary){display:none!important}\n'],
@@ -247,7 +251,7 @@ const mutants = [
   ['row-keeps-inset', 'article-order.spec.ts', 'share both edges', s => replace(s, 'const flush = this.trayFlush = W > 640 || free.width >= 600;', 'const flush = W > 640 || free.width >= 600;')],
   ['row-full-width', 'article-order.spec.ts', 'share both edges', s => replace(s, 'const flush = this.trayFlush = W > 640 || free.width >= 600;', 'const flush = this.trayFlush = !!indexEdge;')],
   ['grid-spans-all', 'article-order.spec.ts', 'no section spans the whole grid at 1440x900', s => s, css => css + '\n[data-reader-body]>[data-section-type=definition]{width:100%}'],
-  ['beta-everywhere', 'article-order.spec.ts', 'every other page keeps', s => s, css => replace(css, ':has([data-source-id=decision-tree],[data-source-id=position-metrics])', '[data-section-type=options]')],
+  ['beta-everywhere', 'article-order.spec.ts', 'a transition keeps the technique order', s => s, css => replace(css, ':has([data-source-id=decision-tree],[data-source-id=position-metrics])', '[data-section-type=options]')],
   ['beta-suffix', 'article-order.spec.ts', 'Beta mark: /Systems', s => s, css => replace(css, ':has([data-source-id=decision-tree],[data-source-id=position-metrics])', ':has([data-source-id$=tree],[data-source-id$=metrics])')],
   ['beta-suffix-training', 'article-order.spec.ts', 'Beta mark: /Positions/Leg-Drag', s => s, css => replace(css, ':has([data-source-id=decision-tree],[data-source-id=position-metrics])', ':has([data-source-id$=tree],[data-source-id$=metrics])')],
   ['relations-label-unscoped', 'article-order.spec.ts', 'a transition keeps the words', s => s, css => replace(css, 'article>:is(.also-known-as,.often-confused-with)>em{display:none}', ':is(.also-known-as,.often-confused-with)>em{display:none}')],
@@ -365,8 +369,8 @@ const mutants = [
   ['columns-gap-lost-rhythm', contract, '1366px reader rhythm', s => s, css => replace(css, 'margin:0 0 var(--gap)', 'margin:0')],
   // A character count for the height: the schemas' field limits, the owner's first thought, and the brief's reason to measure.
   ['columns-tall-tile', 'article-dashboard.spec.ts', 'at 1440x900 the article is two columns', s => replace(s, 'height = rect(s.card).height + 24', 'height = s.body.textContent.length / 3')],
-  ['columns-stale-height', 'article-dashboard.spec.ts', 'a tile that grows reorders', s => replace(s, '      this.tileSizer.observe(card);\n', '')],
-  ['columns-close-waits-a-frame', 'article-dashboard.spec.ts', 'a close sorts the columns in its own task', s => replace(s, '        this.layoutNow();\n        if (opening) this.scrollTo(card, toggle);', '        if (opening) { this.layoutNow(); this.scrollTo(card, toggle); }')],
+  ['columns-stale-height', 'article-dashboard.spec.ts', 'a tile that grows reorders', s => replace(s, '    this.tileSizer.observe(card);\n', '')],
+  ['columns-close-waits-a-frame', 'article-dashboard.spec.ts', 'a close sorts the columns in its own task', s => replace(s, '      this.layoutNow();\n      if (opening) this.scrollTo(card, toggle);', '      if (opening) { this.layoutNow(); this.scrollTo(card, toggle); }')],
   // Closing a tile re-sorts the tiles before it, which is the one thing a close must not do.
   ['columns-close-reorders', 'article-dashboard.spec.ts', 'closing a tile moves nothing', s => replace(s, 'body.hidden = !shown; body.inert = !shown; s.card.hidden = !shown && !held;', 'body.hidden = !shown; body.inert = !shown; s.card.hidden = !shown && !held; if (!shown && !held) this.body.prepend(this.body.lastElementChild);')],
   // The block first in the source, not the one nearest the reader's top: the source order no longer runs down the page.
@@ -385,7 +389,7 @@ const mutants = [
   ['training-one-tile', 'article-order.spec.ts', 'U100 a /Transitions/Knee-Slice-Pass/Attacker', s => replace(s, '(transition || submission) && group.type == "training"', 'false')],
   ['training-numbered', 'article-order.spec.ts', 'U100 a /Transitions/Knee-Slice-Pass/Attacker', s => replace(s, 'if (!group.more) { card.setAttribute("aria-labelledby", heading.id); card.append(heading); }', 'card.setAttribute("aria-labelledby", heading.id); card.append(heading);')],
   ['training-text-lost', 'article-order.spec.ts', 'U100 a /Submissions/Armbar/from-Mount/Attacker', s => replace(s, 'more: 1, parts: [{ ...group.parts[0], node }]', 'more: 1, parts: [{ ...group.parts[0], node: (node.lastChild.remove(), node) }]')],
-  ['training-index-rows', 'article-order.spec.ts', 'U100 a /Transitions/Knee-Slice-Pass/Attacker', s => replace(s, '      if (section.more) continue;\n', '')],
+  ['training-index-rows', 'article-order.spec.ts', 'U100 a /Transitions/Knee-Slice-Pass/Attacker', s => replace(s, 'if (!section.more) contents.append(this.tocRow(section));', 'contents.append(this.tocRow(section));')],
   ['training-flush', 'article-order.spec.ts', 'U100 a /Transitions/Knee-Slice-Pass/Attacker', s => s, css => replace(css, '.ng-section-body{padding:var(--reader-unit)}', '.ng-section-body{padding:0 var(--reader-unit) var(--reader-unit)}')],
   ['training-head-padded', 'article-order.spec.ts', 'U100 a /Transitions/Knee-Slice-Pass/Attacker', s => s, css => replace(css, 'h2+.ng-section-body{padding-top:0}', '')],
   ['training-on-positions', 'article-order.spec.ts', 'U100 a a position keeps', s => replace(s, '(transition || submission) && group.type == "training"', 'group.type == "training"')],
@@ -435,11 +439,11 @@ const mutants = [
   // "Keep the reader's place when the lane count changes": the anchor found but never put back.
   ['u59-place-lost', 'article-dashboard.spec.ts', 'opening Explore keeps', s => replace(s, 'root.scrollTop += Math.round(rect(keep).top - was);', 'root.scrollTop;')],
   // "A link inside a tile still opens its page": the tile swallows its links' clicks.
-  ['u55r-link-swallowed', 'article-dashboard.spec.ts', 'a click on a section tile does nothing', s => replace(s, 'card.append(content); body.append(card);',
-    'card.append(content); body.append(card); card.addEventListener("click", e => { if (e.target.closest("a")) { e.preventDefault(); e.stopPropagation(); } });')],
+  ['u55r-link-swallowed', 'article-dashboard.spec.ts', 'a click on a section tile does nothing', s => replace(s, '    card.append(content);\n',
+    '    card.append(content); card.addEventListener("click", e => { if (e.target.closest("a")) { e.preventDefault(); e.stopPropagation(); } });\n')],
   // "A section tile click does nothing": a click on the tile (not on its links or controls) toggles it.
-  ['u55-tile-click-toggles', 'article-dashboard.spec.ts', 'a click on a section tile does nothing', s => replace(s, 'card.append(content); body.append(card);',
-    'card.append(content); body.append(card); card.addEventListener("click", e => e.target.closest("button,a") || toggle.click());')],
+  ['u55-tile-click-toggles', 'article-dashboard.spec.ts', 'a click on a section tile does nothing', s => replace(s, '    card.append(content);\n',
+    '    card.append(content); card.addEventListener("click", e => e.target.closest("button,a") || toggle.click());\n')],
   // "The node band stays clear": the article pulled up over the game stage to use the space above it.
   ['u55-band-covered', 'article-dashboard.spec.ts', 'at 1440x900 the article is two columns', s => replace(s, 'style(art, "margin-top", 6);', 'style(art, "margin-top", 6 - gameHeight);')],
   // "Uses the width": the grid keeps today's centred column instead of starting at the index's clearance.
@@ -565,9 +569,15 @@ const mutants = [
   // tap had taken away and is never on screen now; legend-search keeps the claim's words ("does not reopen it") and can no longer
   // fail for this mutant (run on v1.294.0's build, 19 Nov 2026: legend-search 2 of 2 green). The guard is still pinned: the same
   // mutant is red in hidden-sections.spec.ts (1 of 15) at "the press brings the message back".
-  ['ghost-press-reopens-card', 'legend-search.spec.ts', 'nowhere a node is revealed \\(768', s => replace(s, 'if (!event.detail || node.contains(downOn)) action(event);', 'action(event);')],
+  // v1.395.0 (UXLAB #9/#35 renamed the test; its grep had matched nothing since): retargeted to the renamed test at 768 by touch,
+  // where the claim's words are kept; re-run on v1.395.0's merged build, 8 Dec 2026, still a recorded NON-KILL there.
+  ['ghost-press-reopens-card', 'legend-search.spec.ts', 'the legend shows at the bottom right.*768, by touch', s => replace(s, 'if (!event.detail || node.contains(downOn)) action(event);', 'action(event);')],
+  // v1.395.0: the index row's press goes nowhere (its section's scroll dropped): legend-search's mouse half at 1440x560, restored.
+  ['index-press-goes-nowhere', 'legend-search.spec.ts', '1440x560, by mouse', s => replace(s, 'else if (section) this.scrollTo(section.card, section.toggle);', 'else if (section) {}')],
   // WINBAR1 (2026-11-11): the reader's measured answer "the bar falls under the grid" is what puts the bar away (claim 1 of winbar-fold).
-  ['winbar-under-unpublished', 'winbar-fold.spec.ts', '574x760', s => replace(s, 'this.barUnder = !!bar && bar.left < lane.right && bar.right > lane.left;', 'this.barUnder = false;')],
+  // v1.395.0 (the sync's verifier, 9 Dec 2026: "Mutation target moved" since UXLAB #35 read "under" against the grid's right edge,
+  // v1.358.0): retargeted onto that line, the mutation the same.
+  ['winbar-under-unpublished', 'winbar-fold.spec.ts', '574x760', s => replace(s, 'this.barUnder = !!bar && bar.left < free.center + grid / 2 && bar.right > lane.left;', 'this.barUnder = false;')],
   // WINBAR1: something that clips the article leaves its last section out of reach although the column runs to the edge (claim 3).
   ['winbar-last-section-clipped', 'winbar-fold.spec.ts', '768x1024', s => s, css => replace(css, '.ng-reader-article{position:relative;', '.ng-reader-article{max-height:2400px;overflow:hidden;position:relative;')],
   // HIDESEC2 (owner, U131 b2): one control per claim of hidden-sections.spec.ts, each red at its own assertion.

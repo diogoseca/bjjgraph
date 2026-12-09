@@ -2,14 +2,14 @@
 """NOT check_build_fingerprint.py (V's emitted-tree gate): compare the three step lists.
 
 Expand npm aliases/hooks and shell cwd changes, preserving order and duplicates. Compare
-root build with BOTH inline deploy chains; six explicitly named deploy-only checks are
+root build with BOTH inline deploy chains; seven explicitly named deploy-only checks are
 required, not silently discarded. Unknown shell grammar fails closed. This is a static
 chain contract, not a shell interpreter, an Actions simulator, or proof of emitted bytes.
 
 PyYAML is NEW: the shared developer box already has it, CI need not. A missing import is
 fatal. Every workflow job invoking this gate (directly, via build, or via its unit spec)
 must first install PyYAML; check that provisioning here too. No requirements.txt is implied.
-Inputs: root/source package.json, both deploy workflows, all workflow gate call sites.
+Inputs: root/source package.json, both deploy workflows, e2e-full.yml's PR build gates, all workflow gate call sites.
 """
 from __future__ import annotations
 import argparse
@@ -44,11 +44,14 @@ def unique_mapping(loader, node, deep=False):
 
 UniqueLoader.add_constructor(yaml.resolver.BaseResolver.DEFAULT_MAPPING_TAG, unique_mapping)
 
-# These six validate the deployment environment or its built tree. Local build has
+# These validate the deployment environment or its built tree. Local build has
 # historically omitted them; retaining that distinction does not authorize deletion
 # from either deployment. Adding another exception requires a reason here and a spec.
 DEPLOY_ONLY = {
     ('python3', 'scripts/check_seo_parity.py', '--artifact-only'): 'SEO ratchet against the deployed tree',
+    # SITEMAP1 (v1.393.1): the sitemap's <lastmod> dates against the deploy's OWN checkout, whose
+    # fresh files are what made every date the deploy time. Spec: tests/sitemap_dates.test.mjs.
+    ('python3', 'scripts/check_sitemap_dates.py'): 'sitemap dates against the deploy checkout',
     ('python3', 'scripts/check_systems_payload.py'): 'resolved Systems payload',
     ('python3', 'scripts/check_affiliate_surface.py', '--built'): 'deploy referral state',
     ('python3', 'scripts/check_analytics_surface.py'): 'deploy PostHog environment',
@@ -643,6 +646,48 @@ def baseline_deploy(local, deploy, context):
     return result
 
 
+# THE PR BUILD RUNS THE SITEMAP GATE TOO (v1.393.1, SITEMAP1). e2e-full.yml's build job runs it on the PR's own CI
+# build, so a change that breaks the sitemap's dates goes red before it merges, not at the next deploy. Nothing else
+# read that call site (this file compared only the two deploy chains), so deleting or disabling the step passed every
+# gate. Guarded here as the deploys are: exactly once in the workflow, in the job that owns PR_BUILD_STEP and after it,
+# conditioned on that build's success exactly as written, never ignored (neither the step nor its job may be
+# continue-on-error), from the repository root, and still expanding
+# to the gate itself. Pinned by tests/build_chains.test.mjs.
+PR_BUILD_STEP = 'site-build'
+PR_BUILD_IF = "${{ !cancelled() && steps.site-build.outcome == 'success' }}"
+PR_BUILD_GATES = {('python3', 'scripts/check_sitemap_dates.py'): ('npm run validate:sitemap-dates', ('check_sitemap_dates', 'validate:sitemap-dates'))}
+
+
+def pr_build_gates(root):
+    path = root / '.github/workflows/e2e-full.yml'
+    workflow = load_workflow(path)
+    jobs = workflow['jobs']
+    owners = [name for name, job in jobs.items() if any(s.get('id') == PR_BUILD_STEP for s in job.get('steps') or [])]
+    if len(owners) != 1:
+        raise ContractError(f'{path.name}: expected exactly one job with a step id {PR_BUILD_STEP!r}, found {len(owners)}')
+    for args, (body, tokens) in PR_BUILD_GATES.items():
+        gate = shlex.join(args)
+        sites = [(name, i, s) for name, job in jobs.items() for i, s in enumerate(job.get('steps') or [])
+                 if any(t in str(s.get('run', '')) for t in tokens)]
+        if len(sites) != 1:
+            raise ContractError(f'{path.name}: the PR build gate {gate} must run exactly once; found {len(sites)}')
+        name, i, s = sites[0]
+        steps = jobs[name]['steps']
+        build = next(k for k, x in enumerate(steps) if x.get('id') == PR_BUILD_STEP) if name == owners[0] else None
+        if build is None or i <= build:
+            raise ContractError(f'{path.name}: the PR build gate {gate} must run after {PR_BUILD_STEP!r}, in its job')
+        cwd = s.get('working-directory', jobs[name].get('defaults', {}).get('run', {}).get('working-directory', '.'))
+        if str(s['run']).strip() != body or s.get('if') != PR_BUILD_IF or s.get('continue-on-error') or rel('.', cwd) != '.':
+            raise ContractError(f'{path.name}: the PR build gate must read {body!r} under if {PR_BUILD_IF!r}, '
+                                f'unignored, from the repository root')
+        if jobs[name].get('continue-on-error'):
+            raise ContractError(f'{path.name}: the job that runs the PR build gate {gate} is continue-on-error, so its red is ignored')
+        if [c[1] for c in commands(root, body)] != [args]:
+            raise ContractError(f'{path.name}: {body!r} no longer expands to {gate}')
+    print(f'{path.name}: {len(PR_BUILD_GATES)} PR build gate(s) after {PR_BUILD_STEP!r}: '
+          + ', '.join(shlex.join(a) for a in PR_BUILD_GATES))
+
+
 def check(root):
     errors = []
     local = commands(root, 'npm run build')
@@ -681,12 +726,16 @@ def check(root):
             if headers in deploy and llms in deploy and not (deploy.index(headers) < deploy.index(seo) < deploy.index(llms)):
                 errors.append(f'{name}: SEO gate must stay between headers validation and llms emit')
             affiliate_interval(comparable, name)
-            print(f'{name}: compared {len(local)} local / {len(comparable)} deploy steps; 6 required deploy-only gates ({sum(required.values())} expanded commands)')
+            print(f'{name}: compared {len(local)} local / {len(comparable)} deploy steps; {len(DEPLOY_ONLY) + 1} required deploy-only gates ({sum(required.values())} expanded commands)')
             adjusted = baseline_deploy(local, comparable, name)
             if adjusted != local:
                 errors.append(f'{name}: build-chain divergence\n' + '\n'.join(difflib.unified_diff([label(c) for c in local], [label(c) for c in comparable], fromfile='package.json build (expanded)', tofile=name, lineterm='')))
         except ContractError as exc:
             errors.append(str(exc))
+    try:
+        pr_build_gates(root)
+    except ContractError as exc:
+        errors.append(str(exc))
     try:
         provisioning(root)
     except ContractError as exc:

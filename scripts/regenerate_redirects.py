@@ -55,6 +55,21 @@ FALLBACK_PREFIXES = tuple(f"/{category}/" for category in CATEGORIES)
 FALLBACK_STATUSES = {301, 302, 303, 307, 308}
 
 
+def walk(cat_dir: Path, pattern: str) -> list[Path]:
+    """Every file under `cat_dir` matching `pattern`, in ONE order on every machine (v1.393.3, REDIR1).
+
+    `rglob` yields a directory's entries in the order the filesystem stores them. On ext4 that is a
+    hash order, stable on one filesystem and different on another, so a local build and CI's emitted
+    the same 1,807 lines with 1,643 generated rules in a different order (INDEXNOW1 REDIRECTS, 9 Dec
+    2026): Cloudflare loaded the same rules either way, but the bytes told two builds apart, and a
+    source two files ever claim would have been won by whichever came first on that disk. Sorted by
+    the path's parts below `cat_dir` (code-point order, no locale), both walks are the same list
+    everywhere. tests/redirect_limits_test.py (WalkOrder) feeds two directory orders and asserts
+    identical bytes.
+    """
+    return sorted(cat_dir.rglob(pattern), key=lambda path: path.relative_to(cat_dir).parts)
+
+
 def canonical_url_for(json_file: Path) -> str:
     """Canonical site URL for a content JSON file: the path Quartz builds its page at (case kept)."""
     rel = json_file.relative_to(CONTENT_DIR).with_suffix("")
@@ -85,7 +100,7 @@ def collect_alias_rules(seen: set[str]) -> list[str]:
         cat_dir = CONTENT_DIR / cat
         if not cat_dir.exists():
             continue
-        for json_file in cat_dir.rglob("*.json"):
+        for json_file in walk(cat_dir, "*.json"):
             try:
                 with open(json_file, "r", encoding="utf-8") as f:
                     data = json.load(f)
@@ -156,7 +171,7 @@ def collect_rules() -> tuple[list[str], list[str], list[str]]:
         cat_dir = CONTENT_DIR / cat
         if not cat_dir.exists():
             continue
-        for md in cat_dir.rglob("*.md"):
+        for md in walk(cat_dir, "*.md"):
             rel = md.relative_to(CONTENT_DIR).with_suffix("")
             if rel.name in ROLE_PAGES:
                 continue

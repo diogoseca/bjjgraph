@@ -331,20 +331,28 @@ test("a null cell is dropped and counted", () => {
   assert.ok(!o.law.asked.some((id) => String(id).startsWith("Z|Attacker#")));
 });
 
-test("never looked is not a session", () => {
+// A RECORD WITH NO ANSWER IS A SESSION TOO (PLAN2, v1.398.0; the owner's U270 a): until then it was "empty" and a brand-new
+// player's first day came from the weak spots (VISION1). Mutant P1 (the "empty" gate back) turns this red, with plan_blend's
+// frozen first 20 and e2e/journeys/plan-start-standing.spec.ts
+test("a record with no answer is a session too: every thing new, nothing owed", () => {
   const base = { day: D, srs: SRS(), stage: {}, decks: DECKS(), game: tiny(), seats: SEATS };
-  assert.equal(ngPracticeItems({ ...base, srs: {} }).status, "empty");
-  assert.equal(ngPracticeItems({ ...base, srs: { "A|Top": { q1: [D, 0, D] } } }).status, "empty", "only malformed rows: nothing read");
+  const blank = ngPracticeItems({ ...base, srs: {} });
+  assert.equal(blank.status, "ok", "never looked: a session of new things");
+  assert.ok(blank.items.length > 0 && blank.items.every((it) => it.row == null), "every thing is new, nothing is owed");
+  assert.equal(ngPracticeItems({ ...base, srs: { "A|Top": { q1: [D, 0, D] } } }).status, "ok", "only malformed rows: nothing owed, all new");
   assert.equal(ngPracticeItems({ ...base, seats: {} }).status, "no-seats");
   assert.equal(ngPracticeItems({ ...base, decks: {} }).status, "no-manifest");
   assert.equal(ngPracticeItems({ ...base, game: { status: "no-weights", total: 0, counts: {} } }).status, "no-weights");
   assert.equal(ngPracticeItems({ ...base, game: undefined }).status, "no-game");
-  // the planner then builds today's order and says so; the weak-spots fallback still serves a session
+  // the planner deals it as it deals anyone's: the worth plan, all new. With no FLOW handed in nothing is priced, so "More new
+  // cards" stays the weak spots, said as before (plan_blend.test.mjs pins the priced case)
   const fallback = { rows: [{ key: "B|Top", reason: "A loose spot." }, { key: "A|Top", reason: "A leak." }], assumptions: ["x"] };
   const plan = G.ngGameplanBuild({ day: D, ruleset: "gi", revision: 1, stamp: "s", target: 20, decks: DECKS(), srs: {}, fallback,
     worth: { game: tiny(), seats: SEATS, stage: {} } });
-  assert.deepEqual([plan.order, plan.orderStatus], ["oldest", "empty"]);
-  assert.deepEqual(plan.fresh.map((r) => r.key), ["B|Top", "A|Top"]);
+  assert.deepEqual([plan.order, plan.orderStatus], ["worth", "ok"]);
+  assert.deepEqual([plan.due.length, plan.dueCards], [0, 0], "nothing is owed");
+  assert.ok(plan.fresh.length > 0 && plan.newCards > 0, "today's new things come from the order");
+  assert.deepEqual([plan.moreFrom, plan.moreText], ["weak-spots", undefined], "nothing priced: More new cards is the weak spots, words unchanged");
   const none = G.ngGameplanBuild({ day: D, ruleset: "gi", revision: 1, stamp: "s", target: 20, decks: DECKS(), srs: SRS(), fallback });
   assert.deepEqual([none.order, none.orderStatus], ["oldest", "off"], "a caller that hands no game gets today's order, named");
 });
@@ -429,6 +437,9 @@ test("a row the order did not place is named apart, never numbered", () => {
   const L = G.ngGameplanLines(withExtra, { dueCards: 3 }, "X|Attacker");
   assert.equal(L.heading, "More new cards");
   assert.match(L.count, /: 3 cards to review · 4 new, by how often they come up in your rolls; 3 more new, weakest first; 1 due card isn't in this game/);
+  // PLAN2 (v1.398.0): rows "More new cards" added by value from standing say so, as its button does
+  const byWorth = G.ngGameplanLines({ ...withExtra, moreFrom: "worth", moreText: "for rolls that start standing" }, { dueCards: 3 }, "X|Attacker");
+  assert.match(byWorth.count, /; 3 more new, for rolls that start standing; /);
   for (const k of withExtra.queue.concat(["X|Attacker"])) {
     const t = G.ngGameplanLines(withExtra, { dueCards: 0 }, k);
     assert.doesNotMatch(t.heading + " " + t.count, /NaN|undefined/, k);

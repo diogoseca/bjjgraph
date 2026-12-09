@@ -285,9 +285,12 @@ test('a complete structured step keeps its long description and plain sibling', 
   await expect(page.locator(READY)).toBeVisible()
   const guide = page.locator('[data-reader-article="guide"]')
   await expect(guide.locator('h3')).toHaveText('Extend hips for the finish')
-  await expect(guide.locator('p').first()).toHaveText(long)
+  // WAS: the guide's first <p>. NOW (MORE2, v1.393.0): Knee Slice Pass's Related principles stand above its steps, and each of their
+  // rows carries a closed <p>, so the step's description is taken as what it is: the paragraph under the step's own heading.
+  const step = guide.locator('h3 + p')
+  await expect(step).toHaveText(long)
   await expect(guide.locator('p').last()).toHaveText('Plain step with no shape')
-  expect(await guide.locator('p').first().evaluate(e => e.textContent!.length)).toBe(804)
+  expect(await step.evaluate(e => e.textContent!.length)).toBe(804)
 })
 
 test('a late real dossier preserves reader focus, scroll and the answered question', async ({ page }) => {
