@@ -21,7 +21,7 @@
 //   L2-7 the row written with its pair at index 3                     → "a cloze of six writes six rows…"
 //   L2-8 the journal line dropped                                     → "a cloze of six writes six rows…"
 //   L2-9 the badge without moves                                      → "six answers are six of the day's 20…"
-// THE CONFIRM'S UNDO LEFT WITH THE TRIM (v1.372.0, U264 a): the card offers none since v1.372.0 (the owner's lab #52), so
+// THE CONFIRM'S UNDO LEFT WITH THE TRIM (v1.400.0, U264 a): the card offers none since v1.400.0 (the owner's lab #52), so
 // `_ungradeMoves` had no caller and went, and with it its four tests here ("Undo takes the confirm back exactly…", "Undo is
 // refused once a row is no longer the row the confirm wrote…", "two new moves at a place that had none, then Undo…", and
 // the last line of "a 'Did not' on a move you knew…", "Undo restores the number exactly") and mutants L2-10, L2-11, L2-15.
@@ -91,7 +91,7 @@ test("the seam: where a row leads is a place and its side, or a finish with no s
   assert.deepEqual(leads([o({ idx: 0, role: "top" }, 40, "failure")]), [], "no success outcome: nothing is said");
 });
 
-// the question over the rows (v1.372.0, the owner's lab #50 and #78; the day's words after Done and the words over the rows,
+// the question over the rows (v1.400.0, the owner's lab #50 and #78; the day's words after Done and the words over the rows,
 // `ngClozeBack` and `ngClozeSay`, left with Done, the "Had it?" taps and "back in 7 days", #52 and #77)
 test("the question", () => {
   assert.equal(ngClozeAsk(4), "Can you guess these 4 moves");

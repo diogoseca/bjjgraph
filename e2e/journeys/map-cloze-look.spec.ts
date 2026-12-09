@@ -176,7 +176,7 @@ const look = (page: Page) => page.evaluate((seat) => {
     light: L ? { k: L.k, place: L.place, holes: L.holes.map((h: W) => h.i), marks: L.marks.map((m: W) => ({ i: m.i, gold: m.gold, pale: !!m.pale })) } : null,
     hidden, names: (a._lastNameBoxes || []).map((b: W) => ({ w: b.w as string, i: b.i as number })),
     pill: pr ? { x: pr.left + pr.width / 2, y: pr.top + pr.height / 2, h: pr.height, top: pr.top, bottom: pr.bottom, inMap: pr.top >= cv.top + R.top && pr.bottom <= cv.top + R.top + R.height && pr.left >= cv.left + R.left && pr.right <= cv.left + R.left + R.width, hit: document.elementFromPoint(pr.left + pr.width / 2, pr.top + pr.height / 2) === pill } : null,
-    bars: document.querySelectorAll(`[data-cloze="${seat}"] [data-cz-row="ask"][data-hid]`).length /* its hidden answers, blurred since v1.372.0 (#50) */, shown: !!(c && c.shown), place: a._seatMember(a.nodeForKey(seat), "bottom") }
+    bars: document.querySelectorAll(`[data-cloze="${seat}"] [data-cz-row="ask"][data-hid]`).length /* its hidden answers, blurred since v1.400.0 (#50) */, shown: !!(c && c.shown), place: a._seatMember(a.nodeForKey(seat), "bottom") }
 }, SEAT)
 /** the place and its moves on screen against the look's calm area (`NG_LIGHT.lookCalm`: 34 / 38 / 34 / 64, its foot clear of
  *  the pill), through the frame's own camera */
@@ -237,7 +237,7 @@ test.describe("390x631, touch", () => {
     // the press: small to the eye, a thumb's size to the touch, and clear of the day's goal line under the heading
     const mp = await page.evaluate(() => {
       const m = document.querySelector("[data-cz-map]") as HTMLElement, r = m.getBoundingClientRect(), g = document.querySelector("[data-master-slim] [data-plan-goal]") as HTMLElement
-      // (since v1.372.0 the card shows no goal line, the owner's lab #45 and #76: the day's goal lives under the card; clear of it then)
+      // (since v1.400.0 the card shows no goal line, the owner's lab #45 and #76: the day's goal lives under the card; clear of it then)
       const gr = g.getBoundingClientRect(), hit = (x: number, y: number) => m.contains(document.elementFromPoint(x, y))
       return { h: r.height, overGoal: g.getClientRects().length > 0 && r.bottom > gr.top + 1, edges: [hit(r.left + r.width / 2, r.top + r.height / 2 - 20), hit(r.left + r.width / 2, r.top + r.height / 2 + 20)] }
     })
@@ -329,7 +329,7 @@ test.describe("390x631, touch", () => {
     v = await look(page)
     expect([v.drawer, v.on, v.same, v.shown], "the pill brings the drawer back on the same shown cloze").toEqual([true, false, true, true])
     expect(await pillGone(page, pill3), "and the pill is gone, nothing of it over the drawer (M18)").toBe(true)
-    // v1.372.0 (the owner's lab #52): › grades the shown card and moves on; the place's Map goes with its cloze, and a graded
+    // v1.400.0 (the owner's lab #52): › grades the shown card and moves on; the place's Map goes with its cloze, and a graded
     // cloze met again draws none
     await press(page, "[data-master-bar] [data-cz-step]", "›", true, false)
     await j.advance(400)

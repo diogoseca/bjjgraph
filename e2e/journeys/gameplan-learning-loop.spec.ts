@@ -136,7 +136,7 @@ async function answerAll(page: any, touch: boolean, again = false) {
 async function hit(page: any, selector: string, touch: boolean) {
   // PUX1: while an ask is open the list (the session's details with it) waits behind ≡ in the navigation; a target of the
   // list not on screen then is reached the way a player reaches it, ≡ first (a target inside the closed details is opened below)
-  if (selector !== "[data-master-list]" && await page.locator("[data-master-dock]").isVisible() && !(await page.locator(selector).first().isVisible()) && !(await page.locator("[data-practice-details]").first().isVisible())) await masterListSeam(page);   // (no ≡ since v1.372.0, the owner's lab #43: the list through the doors' seam)
+  if (selector !== "[data-master-list]" && await page.locator("[data-master-dock]").isVisible() && !(await page.locator(selector).first().isVisible()) && !(await page.locator("[data-practice-details]").first().isVisible())) await masterListSeam(page);   // (no ≡ since v1.400.0, the owner's lab #43: the list through the doors' seam)
   // Scroll is deliberate here because the reader chose a section. The actual
   // hit still checks the measured centre, opacity and intercepting ancestors.
   const target = page.locator(selector).first();

@@ -75,7 +75,7 @@ import { journey, masterListSeam } from "../dsl"
  *   L2-R2e a card that stays down never leaves "cz"        → at "after Show the cards are still down: the player's own setting"
  *          (the step that reads what each down card carries: "badge" again)
  *   L2-R2f a card turned up before the cloze stays up      → at "a card turned up before the cloze opened is face down again"
- * SINCE v1.372.0 (the owner's design lab, 3 to 4 Dec 2026; "Guess the moves"): the cloze is a card over the dimmed sidebar,
+ * SINCE v1.400.0 (the owner's design lab, 3 to 4 Dec 2026; "Guess the moves"): the cloze is a card over the dimmed sidebar,
  * and L2's own controls are reversed by the owner's newer word. The bars are the real answers, blurred 5 px and out of the
  * accessibility tree (#50); there is no "Had it?" toggle, no Done, no Next, and no Undo line or "back on …" times (#52, #76):
  * one action at a time, Show, then ›, and › grades every asked move had, unless Space after Show ("Try again", the old
@@ -332,7 +332,7 @@ for (const touch of [true, false]) {
       expect(checked, "rows checked against their authored table").toBeGreaterThanOrEqual(15)
       expect(finishes, "a row that leads to a finish was among them").toBeGreaterThan(0)
       expect(seconds, "rows with a second place of 25 or more were among them").toBeGreaterThan(0)
-      // WHAT GIVES WAY, IN ORDER: a second place's role never stands where the second place had to go. (Since v1.372.0 the row has
+      // WHAT GIVES WAY, IN ORDER: a second place's role never stands where the second place had to go. (Since v1.400.0 the row has
       // no "Had it?" beside it, #52: the row is always at its full width, and the claims about the toggle's room are retired)
       for (const [name, w] of Object.entries(way)) expect(!w.or && w.orRole, `${name}: no role without its place`).toBe(false)
       console.log("WAY " + tag + " " + JSON.stringify(way))
@@ -378,9 +378,9 @@ for (const touch of [true, false]) {
       expect((await owned(page)).done, "and each was one of the day's answers").toBe(6)
     })
 
-    // (RETIRED v1.372.0, the owner's lab #76: the Undo line went with the tallies after a graded cloze, so L2-R1's two Undo
+    // (RETIRED v1.400.0, the owner's lab #76: the Undo line went with the tallies after a graded cloze, so L2-R1's two Undo
     // journeys, "new moves at a place the record holds nothing for: Done, then Undo…" and "the tab hidden while an Undo is
-    // offered…", have no subject left. A grade is final as a card's is; since v1.372.0 nothing holds its push either: the trim took the
+    // offered…", have no subject left. A grade is final as a card's is; since v1.400.0 nothing holds its push either: the trim took the
     // hold with `_ungradeMoves`, app.src.jsx `_gradeMoves`.)
 
     test(`a move the hand deals and this ruleset's game does not price is never a bar and never in sight (${tag})`, async ({ page }) => {
@@ -418,7 +418,7 @@ for (const touch of [true, false]) {
     // The list button's reading was painted into the drawer's row (the first belt row in the page, hidden there), and the
     // row on screen kept the number from when the page opened. A player who knew six moves a place for a YEAR: a "did
     // not" on six of them moves the number by whole points (the record is rigged, never the app).
-    // v1.372.0: graded by Show, Try again, Show, › (none had); the card shows no belt line (#45), so the list's own row is the
+    // v1.400.0: graded by Show, Try again, Show, › (none had); the card shows no belt line (#45), so the list's own row is the
     // one read; the Undo half is retired (#76)
     test(`the list's own belt row prints the current number after a cloze is graded (${tag})`, async ({ page }) => {
       await setup(page, { old: true })
@@ -446,7 +446,7 @@ for (const touch of [true, false]) {
     // MOVES BEFORE CARDS AT A POSITION (S0's law), whichever way the place is entered: its row's press opens the cloze
     // (`_masterGo`), and so do the two ways that land on a DECK without a press on the row, ↓ ↑ and the walk after a deck's
     // last answer (`_czEnter`). A player who owes six moves at five places and two cards at two of them, a goal of 60.
-    // v1.372.0 (#61): the key is → (↓ no longer pages Master the game), stepping past A's last card
+    // v1.400.0 (#61): the key is → (↓ no longer pages Master the game), stepping past A's last card
     test(`a place entered from another asks its moves first: by →, and by the walk after a deck's last answer (${tag})`, async ({ page }) => {
       test.setTimeout(120_000)
       await setup(page, { cards: ["Mount|Bottom", "Side Control|Bottom"], goal: 60 })
@@ -490,7 +490,7 @@ for (const touch of [true, false]) {
       await expect(page.locator(`[data-cloze="${B}"]`)).toBeVisible()
     })
 
-    // v1.372.0: L2's fade of the second line and the "Had it?" toggle's target are gone (#72, #52): Show takes the blur off,
+    // v1.400.0: L2's fade of the second line and the "Had it?" toggle's target are gone (#72, #52): Show takes the blur off,
     // with a 0.2 s ease, and none under reduced motion; a press on a hidden answer is Show, on a phone too
     test(`Show takes the blur off: eased, at once under reduced motion; a press on a hidden answer is Show (${tag})`, async ({ page }) => {
       await setup(page)
@@ -564,7 +564,7 @@ test.describe("1440x900, mouse: the map beside an open cloze", () => {
     await page.mouse.move(card.x, card.y); await j.advance(400)
     m = await map()
     expect([m.down, m.named], "a pointer on a card turns nothing up and names nothing").toEqual([m.hand, 0])
-    // A HIDDEN MOVE UNDER THE POINTER (L2b S4, ruling (a); since v1.372.0 its blurred answer, #50, where the bar was): the map
+    // A HIDDEN MOVE UNDER THE POINTER (L2b S4, ruling (a); since v1.400.0 its blurred answer, #50, where the bar was): the map
     // lights WHERE its move lives, the place and that one orb standing clear, and singles it out no further: no name, no gold,
     // no hover label, no line, the hand still face down
     const bar = await page.evaluate(() => {
@@ -609,7 +609,7 @@ test.describe("1440x900, mouse: the map beside an open cloze", () => {
     await j.advance(2500)
     const hand = () => page.evaluate(() => {
       const cards = [...document.querySelectorAll('[data-choice-group="you"] .ng-choice-card')] as HTMLElement[]
-      // (what the badge says, read from its own rule: since v1.372.0 the owner's lab #48 puts the whole option row away while a
+      // (what the badge says, read from its own rule: since v1.400.0 the owner's lab #48 puts the whole option row away while a
       // card is open, so its visibility no longer tells the cloze's hiding (data-hide=cz, which says nothing) from that)
       const says = (c: HTMLElement) => { const b = c.querySelector(".ng-choice-badge"); return b && (c.getAttribute("data-hide") !== "cz" || getComputedStyle(b).visibility !== "hidden") ? getComputedStyle(b, "::after").content : "" }
       return { n: cards.length, down: cards.filter((c) => c.hasAttribute("data-hide") && !c.hasAttribute("data-revealed")).length, up: cards.filter((c) => c.hasAttribute("data-revealed")).length,
@@ -643,7 +643,7 @@ test.describe("1440x900, mouse: the map beside an open cloze", () => {
     h = await hand()
     expect([h.down, h.how], "after Show the cards are still down: the player's own setting").toEqual([h.n, "badge"])
     expect(h.offers, "after Show the badge is back on a card that is still down").toBeGreaterThan(0)
-    // (a hover after Show, RETIRED v1.372.0: the owner's lab #48 puts the hand away while a card is open; the place closed, below, hovers)
+    // (a hover after Show, RETIRED v1.400.0: the owner's lab #48 puts the hand away while a card is open; the place closed, below, hovers)
     expect(h.away, "the hand is put away while the card is open (#48)").toBe(true)
     // Hide: held down by the cloze again; then the place closed: the player's own hand
     await press(page, "[data-master-bar] [data-cz-hide]", "Hide", false, false)
@@ -655,7 +655,7 @@ test.describe("1440x900, mouse: the map beside an open cloze", () => {
     h = await hand()
     expect([h.down, h.how, h.offers > 0], "the place closed: the cards down by the player's setting, the offer back").toEqual([h.n, "badge", true])
     expect((await hover()).up, "and a hover reveals").toBe(1)
-    // (this page's hand is the reader's: since v1.372.0 its article stays away after the card, the owner's lab #48, and its game does not)
+    // (this page's hand is the reader's: since v1.400.0 its article stays away after the card, the owner's lab #48, and its game does not)
     expect(await page.evaluate(() => getComputedStyle(document.querySelector(".ng-reader")!).visibility), "the article stays away after the card (#48)").toBe("hidden")
   })
 })

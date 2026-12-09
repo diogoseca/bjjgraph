@@ -56,7 +56,7 @@ async function door(page: any, j: any, keyboard = false, touch = false, belts = 
     await page.touchscreen.tap(b!.x + b!.width / 2, b!.y + b!.height / 2);
   } else await j.clickByMouse(selector, "open Practice");
   await expect(page.locator("[data-practice-page]")).toHaveCount(1);
-  // v1.372.0 (U266 a): the page opens on the card's empty frame (its sheet and bar `aria-busy`, nothing in sight), which waits
+  // v1.400.0 (U266 a): the page opens on the card's empty frame (its sheet and bar `aria-busy`, nothing in sight), which waits
   // for the first card, 3 s at most when the planner is held (then the list and its button, `_unframe`); what the page shows
   // is read once the frame is down (the hidden dock below has an offsetParent, so `shows` would take it for a card)
   await expect(page.locator("[data-practice-page] > [aria-busy]"), "the frame gives way").toHaveCount(0, { timeout: 10_000 });
@@ -267,7 +267,7 @@ for (const paused of [false, true]) test(`P1-E: card arrows, Space, swipe and cl
   await expect(page.locator('[data-practice-page]'), "P1-E: a card swipe cannot dismiss Practice").toBeVisible();
   await expect(q, "P1-E: horizontal swipe pages the card").not.toHaveText(first!);
   await page.waitForTimeout(710); // the shared swipe guard suppresses synthetic clicks for 700 ms
-  // v1.372.0 (U262 a): the ✕ folds the card first, as the dimmed part's press does, the drawer staying open; a second ✕
+  // v1.400.0 (U262 a): the ✕ folds the card first, as the dimmed part's press does, the drawer staying open; a second ✕
   // closes the drawer, and the pause is read then
   await j.clickByMouse(".ng-explorer-close", "fold the card");
   await expect(page.locator("[data-practice-page]"), "P1-E: the ✕ folds the card").toHaveCount(0);
@@ -374,8 +374,8 @@ test("P1-F: Practice retains comparison, rewards and one deliberate visit event"
     await a._ensureGameplanRuntime();
   });
   await door(page, j, false, false, true);
-  // v1.372.0: no key legend on the page. Until then "P1-F: the key legend stays", "←→ card·space show" (v1.372.0; before it,
-  // "←→ card·↑↓ technique·space flip"), read off a line the card's look had hidden since v1.372.0 (the owner's lab #54 and #74:
+  // v1.400.0: no key legend on the page. Until then "P1-F: the key legend stays", "←→ card·space show" (v1.400.0; before it,
+  // "←→ card·↑↓ technique·space flip"), read off a line the card's look had hidden since v1.400.0 (the owner's lab #54 and #74:
   // no keys on the card); the trim took the line, and the drawer's own legend (`_keyLegend`) is the other surfaces'
   await expect(page.locator("[data-practice-keys]"), "no key legend drawn, hidden or not").toHaveCount(0);
   await expect(page.locator('[data-rewards-shelf]'), "P1-F: earned rewards have a destination").toContainText("Clean Checkpoint");
@@ -471,7 +471,7 @@ test("P1-E: an unpoolable recognition card falls back to keyboard recall", async
   // Until v1.278.0 the one owed card opened the queue (most overdue first); the day's queue is now what is worth most
   // (U171 a), so the card is opened the way a player reaches a later row (`openCard`)
   await openCard(page, j, "Mount|Top", await page.evaluate(() => (window as any).__unpoolable));
-  await expect(page.locator('[data-mini-reveal]:visible')).toContainText("Show");   // v1.372.0 (lab #52): Reveal is Show
+  await expect(page.locator('[data-mini-reveal]:visible')).toContainText("Show");   // v1.400.0 (lab #52): Reveal is Show
   await expect(page.locator('[data-mini-reveal]:visible')).toBeEnabled();
   await expect(page.locator('[data-practice-mc-opt]:visible')).toHaveCount(0);
   await page.keyboard.press("Space");
@@ -518,7 +518,7 @@ test("P1-A: long authored answers and enlarged text scroll to an operable grade"
   });
   // Authored short answers top out at 160 characters in this corpus.
   expect(length, "P1-A: a long authored answer was selected").toBeGreaterThanOrEqual(150);
-  // (the enlarged text outranks the card's own type, v1.372.0's look: `.ng-drill[data-practice-page] [data-mini-a]`, master-list.src.js)
+  // (the enlarged text outranks the card's own type, v1.400.0's look: `.ng-drill[data-practice-page] [data-mini-a]`, master-list.src.js)
   await page.addStyleTag({ content: 'html body .ng-drill[data-practice-page] [data-mini-q], html body .ng-drill[data-practice-page] [data-mini-a] { font-size: 30px !important; }' });
   await door(page, j);
   // until v1.278.0 the one owed card opened the queue; it is now opened as a player reaches a later row (U171 a)
@@ -627,7 +627,7 @@ for (const viewport of [{ width: 390, height: 631 }, { width: 1440, height: 900 
     const list = (document.querySelector("[data-session]") as HTMLElement).closest(".ng-pane-drillhead + div") as HTMLElement, box = list.getBoundingClientRect();
     const rect = (sel: string) => document.querySelector(sel)!.getBoundingClientRect();
     const inside = (sel: string) => rect(sel).top >= box.top && rect(sel).bottom <= box.bottom + 1;
-    // v1.372.0 (the owner's lab #54): the key hints are gone from the card, so the end is measured from the card's own block
+    // v1.400.0 (the owner's lab #54): the key hints are gone from the card, so the end is measured from the card's own block
     return { end: inside("[data-session-complete]"), more: inside("[data-plan-more]"), kept: (window as any).__endCard.isConnected,
       // until v1.290.0 the two technique buttons sat between the card and its end; they moved to the drawer's foot (L1)
       gap: rect("[data-session-complete]").top - rect("[data-session]").bottom };
@@ -658,8 +658,8 @@ test("P1-F: one owed card, one stripe and an unplanned visit read as plain count
     await door(page, j, false, false, false, true);
     const count = page.locator('[data-session-section="Practice"]');
     await expect(page.locator("[data-practice-section]")).toHaveText("Due reviews \u00b7 1 card");
-    // (until v1.372.0 also `[data-practice-belt]` "White belt · 1 stripe · Gi", the drill head's belt line, which the card
-    // hides with the head since v1.372.0; the trim took it: the list's belt row, `[data-belt-row]`, is the belt on the page)
+    // (until v1.400.0 also `[data-practice-belt]` "White belt · 1 stripe · Gi", the drill head's belt line, which the card
+    // hides with the head since v1.400.0; the trim took it: the list's belt row, `[data-belt-row]`, is the belt on the page)
     await expect(page.locator("[data-practice-belt]"), "no belt line drawn in the hidden head").toHaveCount(0);
     await expect(count, "P1-F: no plan means no claim about new work").toHaveText("1 card to review across 1 technique");
     release();
@@ -675,7 +675,7 @@ test("P1-F: one owed card, one stripe and an unplanned visit read as plain count
   } finally { release(); }
 });
 
-// P1-E SINCE v1.372.0 (the owner's lab #59/#60: one action at a time, and no "Next card"): an answered card's one action is
+// P1-E SINCE v1.400.0 (the owner's lab #59/#60: one action at a time, and no "Next card"): an answered card's one action is
 // ›, the navigation's own next, pressed by mouse; the middle button goes (before: it read "Next card")
 test("P1-E: an answered recognition card hands the mouse ›, the one way on", async ({ page }) => {
   const j = journey(page, CLASSIC); await j.boot("/");
@@ -737,7 +737,7 @@ test("P1-F: the graph follows the queue beside the page, and rings it", async ({
   };
   await j.advance(3500);
   const first = await glass(); beside(first, "on arrival");
-  await stepTechnique(page, 1);   // v1.372.0, the owner's lab #61: ↓ ↑ no longer page Master the game; → walks to the next technique
+  await stepTechnique(page, 1);   // v1.400.0, the owner's lab #61: ↓ ↑ no longer page Master the game; → walks to the next technique
   await j.advance(3500);
   const second = await glass();
   expect(second.key, "P1-F: → moved the queue").not.toBe(first.key);

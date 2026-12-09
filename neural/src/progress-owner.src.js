@@ -1321,7 +1321,7 @@ export function ngProgressCreateHost({ storage, mount, hold, resolveUser }) {
       return ids;
     },
     // (L2's `unjournal` and `journalMark`, the cloze's Undo taking its answers back out of the journal, left with that Undo:
-    // v1.372.0, app.src.jsx `_gradeMoves`)
+    // v1.400.0, app.src.jsx `_gradeMoves`)
     // AT A PULL: `next` is the pull's merge of this copy with `cloud`. The journal's cards the cloud holds are rebuilt on
     // the cloud's rows from the entries made on or after its row's last answer; entries the cloud already holds are
     // delivered, and entries older than its last answer superseded (NEXT2-R1): both leave the journal; the rebuilt ones

@@ -296,7 +296,7 @@ export function ngMasterPaint(app, s) {
   return { w, open: !!first || !!w.keep || (!v && s.keys.length > 0) };
 }
 
-// ── THE CARD'S LOOK, IN ONE PLACE (v1.372.0; the owner's lab, patches #39 to #82, settled 3 to 4 Dec 2026; PUX1's belt line,
+// ── THE CARD'S LOOK, IN ONE PLACE (v1.400.0; the owner's lab, patches #39 to #82, settled 3 to 4 Dec 2026; PUX1's belt line,
 // next-place peek and ≡ are gone: #45, #55, #43). The card is one dark sheet laid over the sidebar (its frame is eager,
 // challenge-ui.css, so it stands before this bundle is in): the open place's row as its header ("Side Control · Bottom",
 // "New" in quiet gold, no count and no gold tally, #76; hidden on a "Guess the moves" card, whose question names the place,

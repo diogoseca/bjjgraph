@@ -70,7 +70,7 @@ async function press(page: Page, selector: string, what: string, touch: boolean)
     catch (e) { if (i >= 4) throw e; await page.waitForTimeout(250) }
   }
   // cards and sheets fade in (the reward card, Settings): wait until the control is fully shown, then measure the press.
-  // The drawer's ✕ over a practice card is dimmed with the head (v1.372.0, the owner's lab #66: .14), and still its own
+  // The drawer's ✕ over a practice card is dimmed with the head (v1.400.0, the owner's lab #66: .14), and still its own
   // press: #38's fold takes the dimmed list and tools, not the head
   const floor = selector === ".ng-explorer-close" && await page.locator(".ng-drill[data-practice-page]").count() > 0 ? 0.1 : 0.99
   await expect.poll(() => page.evaluate((sel) => {
@@ -141,13 +141,13 @@ for (const touch of [false, true]) {
       test(`View Collection from ${door}, the plan warm, lands on an open shelf and counts one visit (${tag})`, async ({ page }) => {
         const { errors } = await bootMid(page)
         await openMaster(page, touch, !door.endsWith("as its list"))
-        // v1.372.0 (U262 a): over the card the ✕ folds it, the drawer staying open; the next ✕ closes the drawer
+        // v1.400.0 (U262 a): over the card the ✕ folds it, the drawer staying open; the next ✕ closes the drawer
         await press(page, ".ng-explorer-close", "fold Master the game's card (the plan is warm now)", touch)
         await expect(page.locator(".ng-drill[data-practice-page]"), "the ✕ folds the card").toHaveCount(0)
         await press(page, ".ng-explorer-close", "close the drawer", touch)
         if (!door.startsWith("the map")) {
           await press(page, ".ng-logo", "open the drawer", touch)
-          if (await practice(page)) await foldPractice(page, touch)   // the dimmed head folds the card (v1.372.0, the owner's lab #65)
+          if (await practice(page)) await foldPractice(page, touch)   // the dimmed head folds the card (v1.400.0, the owner's lab #65)
           await expect(page.locator("[data-drawer-explore]"), "premise: the drawer's list").toBeVisible()
           if (door.startsWith("Last rolls")) {
             await press(page, '[data-view="history"]', "Last rolls", touch)
@@ -218,7 +218,7 @@ for (const touch of [false, true]) {
         await expect.poll(() => page.evaluate(() => !!(window as W).__neural._checkpoint), { message: "premise: the checkpoint is on" }).toBe(true)
         await press(page, ".ngBack[data-pane-back]", "‹ Back", touch)
         await expect.poll(() => practice(page), { message: "back in Master the game" }).toBe(true)
-        await expect(page.locator(".ng-drill[data-practice-page]"), "Master the game is open (before: the brand read ‹ Master the game; v1.372.0, the owner's lab #65: the head keeps the BJJGraph logo over the practice card)").toHaveCount(1)
+        await expect(page.locator(".ng-drill[data-practice-page]"), "Master the game is open (before: the brand read ‹ Master the game; v1.400.0, the owner's lab #65: the head keeps the BJJGraph logo over the practice card)").toHaveCount(1)
         await expect.poll(() => inView(page, cp), { message: "the checkpoint's row is in view" }).toBe(true)
         expect(await page.evaluate(() => (window as W).__neural._checkpoint), "the quiz was left").toBeNull()
         expect(await inView(page, "[data-practice-page] [data-session-row]"), "premise: the day's cards are out of view, up the page").toBe(false)
@@ -228,7 +228,7 @@ for (const touch of [false, true]) {
           // in the list: on what the player came from, the checkpoint's row (L1-R1b)
           if (!card) expect(await page.evaluate((sel) => document.activeElement === document.querySelector(sel), cp), "the focus is on the checkpoint's row").toBe(true)
           // toward a card that exists: →, or ← from the session's last card (a key moves the queue by itself; ↓ ↑ until
-          // v1.372.0, the owner's lab #61: only ← → change cards)
+          // v1.400.0, the owner's lab #61: only ← → change cards)
           const atEnd = await page.evaluate(() => { const s = (window as W).__neural._session; return (s.idx || 0) + 1 >= s.keys.length })
           await page.keyboard.press(atEnd ? "ArrowLeft" : "ArrowRight")
         } else {

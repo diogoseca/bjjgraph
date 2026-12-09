@@ -27,13 +27,13 @@ import { journey, masterListSeam } from "../dsl"
  * NON-KILL, recorded so nobody reads this file as covering it: hover's deafness after its own flight (`NG_HOVER.deaf`). The
  * jiggle step below is green without it on this fixture, because no orb lands under the still pointer after the flight; a
  * player meets it only where the flight slides another orb under the pointer, which no fixture here arranges.
- * SINCE v1.372.0 (the owner's design lab, 3 to 4 Dec 2026): the card lies over the dimmed sidebar, and three of the opening
+ * SINCE v1.400.0 (the owner's design lab, 3 to 4 Dec 2026): the card lies over the dimmed sidebar, and three of the opening
  * claims above are reversed: NO belt line or count on the card (#45, #59), NO peek of the next place (#55), NO ≡ (#43). The
  * list still shows where a door asks for it, through `_masterList`; "≡" in the tests below is that seam (`masterListSeam`),
  * and K1's claim (the list asked for spends the page's card-first) holds through it. The open place's row is the card's
  * header. The new opening is pinned in practice-card-over.spec.ts too. The belt line's own look (PUX1, the owner's 1 Dec
  * words) still holds on the list: its edges are the button block's under it. The reader of the practice branch (7 Dec)
- * found the v1.372.0 rewrite of `ngMasterLookCSS` had dropped its `[data-master-top]` rules, so the list's belt line sat
+ * found the v1.400.0 rewrite of `ngMasterLookCSS` had dropped its `[data-master-top]` rules, so the list's belt line sat
  * 41 px in; that build (ad23006b0) is this claim's mutant, red at both sizes on "the list's belt line: its left and right
  * edges". NOT COVERED there: the line's quieter type (the bar at .75, the 12 px number, the 11.5 px line) is not asserted.
  * NOT COVERED: the cloze as the first ask (these journeys answer cards: `knowsPlanMoves`; master-cloze.spec.ts opens it).
@@ -158,7 +158,7 @@ for (const touch of [true, false]) {
       expect(p.list, "the page is not the list").toBe(false)
       expect(p.card, "the card is on screen").not.toBeNull()
       expect(p.reveal, "the card is answerable at once: its Reveal is live in the foot").toBe(1)
-      // v1.372.0: the open place's own row is the card's header (#47, #55); no other place's row is on screen
+      // v1.400.0: the open place's own row is the card's header (#47, #55); no other place's row is on screen
       expect(p.rows, "only the open place's row, the card's header").toBe(1)
       expect(p.belt, "no belt line on the card (#45)").toBeNull()
       expect(p.count, "no count line on the card (#59, #76)").toBeNull()
@@ -169,7 +169,7 @@ for (const touch of [true, false]) {
       await j.advance(800)
       const q = await page$(page)
       expect([q.key, q.at && q.at[0]], "› is the same deck's next card").toEqual([p.key, p.at![0] + 1])
-      // the list, through the seam the doors use (no ≡ since v1.372.0), with what it held
+      // the list, through the seam the doors use (no ≡ since v1.400.0), with what it held
       await masterListSeam(page)
       await j.advance(800)
       const l = await page$(page)
@@ -334,7 +334,7 @@ test.describe("the reader's findings, 1440x900, mouse", () => {
     const { j } = await setup(page, { payloads: { "app/gameplan.js": { never: true } } })
     await press(page, ".ng-logo", "open the drawer", false)
     await press(page, '[data-explore-stats] [data-b="due"]', "the Master the game row", false)
-    // v1.372.0 (U266 a): the card's empty frame first, 3 s at most with the planner held (`_unframe`), then the list
+    // v1.400.0 (U266 a): the card's empty frame first, 3 s at most with the planner held (`_unframe`), then the list
     await expect(page.locator("[data-practice-page] > [aria-busy]"), "the frame lifts at 3 s, the planner still held").toHaveCount(0, { timeout: 6_000 })
     await expect(page.locator("[data-master-start]"), "premise: the planner is held, the list shows its button").toBeEnabled({ timeout: 30_000 })
     await press(page, "[data-master-start]", "Start today's session, the planner not in", false)
@@ -388,7 +388,7 @@ test.describe("the reader's findings, 1440x900, mouse", () => {
   // S2-R1's case for the cloze, map-cloze-place.spec.ts). Esc above also shuts the drawer, which ends a card's look by itself;
   // here the card stays open, and only the game running can end its look
   // (R1-2e, "a move played beside an open card: the game runs, and the card's look names, lights and holds nothing", RETIRED
-  // v1.372.0: the owner's lab #48 puts the landing away, the hand's option row included, the whole time a card is open, so no
+  // v1.400.0: the owner's lab #48 puts the landing away, the hand's option row included, the whole time a card is open, so no
   // move can be played beside one; its mutant K2rp stays killed by R1-2b)
 
   test("R1-2c: on a page arrival, a card's look keeps its node framed past the hold: the staged board's camera does not take it back", async ({ page }) => {

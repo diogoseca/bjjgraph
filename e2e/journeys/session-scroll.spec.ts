@@ -206,7 +206,7 @@ test("a Practice queue jump made far below the card, then walked with → and �
   expect(clicked.key, "the queue button opens its own deck").toBe(setup.keys[idx]);
   expectInView(clicked, "after the jump");
 
-  // (v1.372.0, the owner's lab #61: ↓ ↑ no longer page Master the game; → walks to the next technique, and ← back)
+  // (v1.400.0, the owner's lab #61: ↓ ↑ no longer page Master the game; → walks to the next technique, and ← back)
   for (let step = 1; step <= 3; step++) {
     await stepTechnique(page, 1);
     await page.waitForTimeout(400);

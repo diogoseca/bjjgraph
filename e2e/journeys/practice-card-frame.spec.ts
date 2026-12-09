@@ -1,7 +1,7 @@
 import { expect, test, type Page } from "@playwright/test"
 import { journey } from "../dsl"
 
-/** THE EMPTY CARD FRAME (v1.372.0; U266 a, answered 7 Dec 2026, to the question of what shows in the
+/** THE EMPTY CARD FRAME (v1.400.0; U266 a, answered 7 Dec 2026, to the question of what shows in the
  * half second before the first practice card, while the planner works). At once, where the card will be, the card's own sheet
  * and bar (their outline, background and size), with nothing in them, `aria-busy="true"` while they wait; when the first ask
  * lands it fills the frame and NOTHING MOVES (app.src.jsx `_paintFrame`, master-list.src.js `ngMasterCard` and
@@ -15,7 +15,7 @@ import { journey } from "../dsl"
  * Read at every change of the drawer from the press to the first ask (a MutationObserver, after each batch of changes, before
  * the next paint): the sheet's and the bar's boxes (top, left, width, height) within 1 px of the frame's, and no text on
  * screen in them until the ask is there.
- * MUTANTS (v1.372.0; built into the bundle with `npm run dev:neural:app`, this file run against each under the lock; every one
+ * MUTANTS (v1.400.0; built into the bundle with `npm run dev:neural:app`, this file run against each under the lock; every one
  * red where named, the clean bundle green before and after):
  *   F1 the card sized by its content again (challenge-ui.css: the sheet's `height: min(100%, 452px)` → `max-height: 100%`)
  *      → 1 and 2 at "the card's one size", 3 at "the first ask in the frame's box"

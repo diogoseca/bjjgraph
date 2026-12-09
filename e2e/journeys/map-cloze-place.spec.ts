@@ -286,7 +286,7 @@ test.describe("1440x900, mouse", () => {
     await press(page, "[data-master-bar] [data-cz-show]", "Show", false, false)
     await j.advance(450)
     expect((await view(page)).light?.k, "premise: lit again").toBe(1)
-    // v1.372.0 (the owner's lab #52): no Done; › grades the shown card and moves on, so the place is let go
+    // v1.400.0 (the owner's lab #52): no Done; › grades the shown card and moves on, so the place is let go
     await press(page, "[data-master-bar] [data-cz-step]", "›", false, false)
     await j.advance(450)
     const d = await view(page)
@@ -295,7 +295,7 @@ test.describe("1440x900, mouse", () => {
     expect(d.clozeNames.filter((i: number) => v.rows.includes(i)), "and no move of its cloze is named").toEqual([])
   })
 
-  // ("a move played beside an open cloze, before Show / after Show", RETIRED v1.372.0: the owner's lab #48 puts the landing
+  // ("a move played beside an open cloze, before Show / after Show", RETIRED v1.400.0: the owner's lab #48 puts the landing
   // away, the hand's option row included, the whole time a card is open, a cloze too, so no move can be played beside one.
   // KH1 above, killed there, is recorded as not covered here any more.)
 

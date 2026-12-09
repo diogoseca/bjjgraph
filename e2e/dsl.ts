@@ -135,17 +135,17 @@ type PageState = {
 /** One navigation the PAGE started (never the harness's own goto/reload), as the page saw it. */
 type NavEvent = { url: string; type: string; userInitiated: boolean; source: string | null; stack: string; allowed: string | null };
 
-/** Master the game's list through the app's one seam for it, `_masterList` (no button since v1.372.0, the owner's lab #43):
+/** Master the game's list through the app's one seam for it, `_masterList` (no button since v1.400.0, the owner's lab #43):
  *  what the app's own doors call (a corridor door, a place the list does not hold). Exported for the journeys whose own
  *  press helpers met ≡ before a target on the list. */
 export async function masterListSeam(page: Page) {
   await page.evaluate(() => { const a = (window as W).__neural; if (a._session && !a._session.list) a._masterList(a._session) })
 }
 
-/** FOLD THE PRACTICE CARD (v1.372.0, the owner's lab #38 and #65): a press on the sidebar's head, which is dimmed behind the
+/** FOLD THE PRACTICE CARD (v1.400.0, the owner's lab #38 and #65): a press on the sidebar's head, which is dimmed behind the
  *  card on purpose (opacity .14: "a press on it still folds the card, as on any dimmed part"), so the journeys' presses that
  *  refuse a faint control are not used for it. Pressed at the head's measured centre, which must be the head under the point;
- *  `touch`: a tap there. Returns once the card is folded (before v1.372.0 this was "‹ Master the game", the brand's Back). */
+ *  `touch`: a tap there. Returns once the card is folded (before v1.400.0 this was "‹ Master the game", the brand's Back). */
 export async function foldPractice(page: Page, touch = false) {
   const at = await page.evaluate(() => {
     const el = document.querySelector(".ng-drill[data-practice-page] .ng-drawer-brand") as HTMLElement | null
@@ -160,7 +160,7 @@ export async function foldPractice(page: Page, touch = false) {
   await expect(page.locator(".ng-drill[data-practice-page]"), "the press folds the card").toHaveCount(0)
 }
 
-/** THE NEXT (OR PREVIOUS) TECHNIQUE IN MASTER THE GAME, BY KEY (v1.372.0, the owner's lab #61: only ← → change the card, so
+/** THE NEXT (OR PREVIOUS) TECHNIQUE IN MASTER THE GAME, BY KEY (v1.400.0, the owner's lab #61: only ← → change the card, so
  *  ↓ ↑ no longer jump a technique, L1-R0's keys): → (or ←) pressed until the session's open technique changes, the way a
  *  player walks a deck's cards into the next deck's (`_masterStep`), at most `max` presses. Returns the new index. */
 export async function stepTechnique(page: Page, dir: 1 | -1 = 1, max = 16) {
@@ -1157,7 +1157,7 @@ export class Journey {
       await expect(this.page.locator(sel), "Master the game's button").toBeVisible({ timeout: 2_000 })
       await expect(this.page.locator(sel), "the button is ready").toBeEnabled({ timeout: 2_000 })
       if (await this.page.locator(dock).isVisible()) return
-      // the list in the card is shorter than the drawer (v1.372.0, the owner's lab #38): the button may be a scroll away, up
+      // the list in the card is shorter than the drawer (v1.400.0, the owner's lab #38): the button may be a scroll away, up
       await this.page.locator(sel).scrollIntoViewIfNeeded()
       if (touch) {
         const b = await this.page.locator(sel).boundingBox()
@@ -1169,7 +1169,7 @@ export class Journey {
   }
 
   /** MASTER THE GAME'S LIST (PUX1): the page opens on a card, and its list (the places' rows, Belt lessons, More new cards,
-   *  Session details) waits behind it. SINCE v1.372.0 THE CARD HAS NO LIST BUTTON (the owner's lab #43 took PUX1's ≡ away):
+   *  Session details) waits behind it. SINCE v1.400.0 THE CARD HAS NO LIST BUTTON (the owner's lab #43 took PUX1's ≡ away):
    *  the list shows only where one of the app's own doors asks for it (a corridor door, a place the list does not hold, the
    *  day's goal met), all through `_masterList`. A journey that pins the list's own rows reaches it through that same seam
    *  while a card shows (`masterListSeam`); a list already shown is taken. */
@@ -1218,7 +1218,7 @@ export class Journey {
     // can open by itself at any moment until the shelf is unfolded (an unfolded shelf is the player's choice, and no card opens
     // over it), so ≡ and the unfold are ONE retried step
     await expect(async () => {
-      if (await this.page.locator("[data-master-dock]").isVisible()) await masterListSeam(this.page)   // (no ≡ since v1.372.0: `masterList`)
+      if (await this.page.locator("[data-master-dock]").isVisible()) await masterListSeam(this.page)   // (no ≡ since v1.400.0: `masterList`)
       const folded = this.page.locator('[data-master-belts][aria-expanded="false"]')
       if (await folded.count()) {
         await folded.first().scrollIntoViewIfNeeded({ timeout: 2_000 })

@@ -451,11 +451,11 @@ tried.**
 - **`cardOrder` / Option ordering** (Settings) — **retired v1.122.0**; the key is dormant, not
   pruned, because a settings key can never be deleted.
 - **Master the game as a view of its own** (U135 a, v1.261.0; "‹ Master the game", U169 c) —
-  **reversed v1.372.0** (the owner's lab #38, #65, #71): a card over the dimmed sidebar, the
+  **reversed v1.400.0** (the owner's lab #38, #65, #71): a card over the dimmed sidebar, the
   head keeps its logo. PUX1's ≡ and its peek (#43, #55), L2's bars, "Had it?", Done and Undo
   (#50, #52, #76) and L2 item 12's ↑ ↓ (#61) went with it.
-- **The cloze confirm's Undo and the push's hold for it** (L2, L2-R1, v1.292.0) — **deleted v1.372.0** (the trim, U264 a):
-  the card had offered no Undo since v1.372.0, so `_ungradeMoves`, `unjournal`, `journalMark` and `_undoHold` had no caller.
+- **The cloze confirm's Undo and the push's hold for it** (L2, L2-R1, v1.292.0) — **deleted v1.400.0** (the trim, U264 a):
+  the card had offered no Undo since v1.400.0, so `_ungradeMoves`, `unjournal`, `journalMark` and `_undoHold` had no caller.
 
 ### Alternatives that were built or measured, and rejected — do not re-propose
 
@@ -26157,12 +26157,13 @@ minutes): hover-lights 16 of 16, map-sleeps 28 of 28; the other 35 files that re
 629 passed, 9 skipped, 0 failed. The Mount's-page walk first failed its premise: Elbow Escape from Back had an orb in reach the
 whole way. It now picks a pair whose way crosses its label with nothing in reach.
 
-## v1.372.0 — Master the game is a card laid over the sidebar: Show, then ›; the page follows the card (the owner's design lab, 3–4 Dec 2026, patches #38–#82); an empty frame before its first card, the ✕ folds it, and the trim
+## v1.400.0 — Master the game is a card laid over the sidebar: Show, then ›; the page follows the card (the owner's design lab, 3–4 Dec 2026, patches #38–#82); an empty frame before its first card, the ✕ folds it, and the trim
 
-**Its version.** v1.372.0, built in two rounds (after the reader, v1.366.0, and the belt branch, v1.367.0, on dev v1.363.0,
-merged in, never rebased) and renumbered on dev v1.369.0, merged in the same way. Both rounds carry "v1.372.0" in the code,
-the specs and the paragraphs below: the paragraphs before the section "v1.372.0, on dev v1.363.0" are its first round, that
-section at its end the second.
+**Its version.** v1.400.0, built in two rounds (after the reader, v1.366.0, and the belt branch, v1.367.0, on dev v1.363.0,
+merged in, never rebased), renumbered v1.372.0 on dev v1.369.0 and v1.400.0 on dev v1.399.0 (the lab released, 9 Dec 2026),
+each merged in the same way. Every round carries "v1.400.0" in the code, the specs and the paragraphs below (they said
+v1.372.0 until the second renumber): the paragraphs before the section "v1.400.0, on dev v1.363.0" are its first round, that
+section the second, and the section "v1.400.0, on dev v1.399.0" at its end the third.
 
 **His words.** "translate these changes into actual worktree implementation to PR into dev", then "make these effects actually
 work, not just mock data". The lab's patches (an old build, v1.303.0, with injected CSS/HTML/JS) are the visual spec; this
@@ -26217,18 +26218,18 @@ drawer and to the named attribute). The slab's owner sets the attribute; on dev 
 
 **Owner decisions reversed (each cited at the code and in the pinning spec):** U135 a / U169 c (the brand names Practice) by
 #65; PUX1's ≡ and peek by #43 and #55; PUX1's belt line on top of a card (the owner, 1 Dec) by #45, on the card only (the
-list keeps it, v1.372.0's PRACTICE-R1 below); L2's bars, Had it? and
+list keeps it, v1.400.0's PRACTICE-R1 below); L2's bars, Had it? and
 Done (U198, U201 b) by #50 and #52; L2 item 12's ↑ ↓ by #61; v1.276.0's "‹ Master the game" by #65.
 
 **Runs and bytes.** `npm run test:units`: 2,160 passed, 0 failed. `@curated` (local config, 2 workers): 63 of 64; the one red
 is bundle-version's stamp, because the copied site's postscript.js was built at v1.357.0 (a site build of this branch stamps
-v1.372.0). The practice journeys were run file by file; their reds were adapted to the card, then rerun green. One exception:
+v1.400.0). The practice journeys were run file by file; their reds were adapted to the card, then rerun green. One exception:
 practice-order's "warms up in slices" (50 ms bound at 4× CPU) is red at 64 to 99 ms, and as red on dev's own bundle at the
 same hour (77 ms, load average 9 to 10). `npm run ci:validate`: 27 of 29 steps; the two reds are actionlint, which is not
 installed on this seat. Eager gzip 399,267 B (dev 398,693, +574); deferred raw 590,936 B (+1,051, all gameplan.js; the
 ceiling raised in its own commit).
 
-**v1.372.0, on dev v1.363.0 (7 Dec 2026).** dev v1.363.0 merged in (a merge commit, no rebase, no squash). Then the answers
+**v1.400.0, on dev v1.363.0 (7 Dec 2026).** dev v1.363.0 merged in (a merge commit, no rebase, no squash). Then the answers
 U266 a, U262 a and U264 a (the trim):
 - **The empty card frame (U266 a).** In the half second before the first card (the planner's chunk, then a new deck's cards)
   the drawer showed the owed cards' list, then "Loading 8 cards…", then the card: three sizes in a row (346, 185, then 315 px
@@ -26253,7 +26254,7 @@ U266 a, U262 a and U264 a (the trim):
   over a card and now press it twice (practice-page.spec.ts P1-E, practice-order.spec.ts's goal dot, challenges-ui.spec.ts's
   keyboard close, corridor-reach.spec.ts's View Collection, path-visit-telemetry.spec.ts's corridor visits; master-list.spec.ts
   L1-R1b, whose ✕ no longer keeps the session behind a shut drawer: only Esc does, the finding's own path).
-- **The fold keeps the closed map's mark** (BGCLOSE-R1, F2). Since v1.372.0 the card makes its place the address (`ngCardPage`,
+- **The fold keeps the closed map's mark** (BGCLOSE-R1, F2). Since v1.400.0 the card makes its place the address (`ngCardPage`,
   a replace on a new path), which drops the entry's `ngMap`, so the fold's way back (`_exitStudyTo`, a replace of the origin)
   put "/" back without it: map-press-closes-page.spec.ts's "Master the game and its Back on the closed map keep it closed" was
   red at both sizes on this branch. The session's origin now keeps the mark and the way back writes it again.
@@ -26262,12 +26263,12 @@ U266 a, U262 a and U264 a (the trim):
   practice-card-over.spec.ts test 7 lays a stand-in carrying the attribute in `.ng-acctwrap` (its mutant red).
 - **The trim (U264 a): eager back within this branch's share (+100 B gzip on dev v1.363.0's 399,196).** The frame put the
   branch at +771 B eager (scratch builds of `neural/src`, gzip -9 of neural.js + neural.css, against dev v1.363.0's). Each
-  move measured alone, in order: (1) the confirm's Undo, which v1.372.0 took off the card (#52) and so left with no caller:
+  move measured alone, in order: (1) the confirm's Undo, which v1.400.0 took off the card (#52) and so left with no caller:
   `_ungradeMoves`, the journal's `unjournal` and `journalMark` (progress-owner.src.js), and the cloud push's hold while an
   Undo was offered (`_undoHold`, `_undoEnd`, `_undoRelease`, `_undoHeld`, read by `_pushCloud`, the drawer's close and a
   hidden tab), with `_gradeMoves`'s bookkeeping for it: −627 B eager, −96 B deferred; a confirm's save now pushes as every
   save does (tests/progress_owner.integration.test.mjs, a new test and its mutant; the Undo's own tests left, listed in that
-  file and in tests/master_cloze.test.mjs); (2) three lines the card had hidden since v1.372.0: the key legend under the card
+  file and in tests/master_cloze.test.mjs); (2) three lines the card had hidden since v1.400.0: the key legend under the card
   (#54, #74), the drill head's belt line (`[data-practice-belt]`), and `.ng-mdock > button` (the ≡'s, #43): −151 B eager,
   −21 B deferred (practice-page.spec.ts read the legend and the belt line hidden, and now pins that neither is drawn);
   (3) eager rules the card's look overrides (`.ng-practice-cards`' rule and its `--practice-belt`, the practice page's
@@ -26277,9 +26278,9 @@ U266 a, U262 a and U264 a (the trim):
 - **Stored keys.** None new, none changed. The cloze's confirm writes the progress record's `moves` rows through the one
   writer (`_gradeMoves`, as on dev), the journal of undelivered answers through `journal` (as on dev); what left is the Undo's
   own rewrite and removal of that journal key (`unjournal`), which nothing called. Not storage: the card's place is the
-  address with a replace carrying `ngNode` (v1.372.0, `ngCardPage`), and the fold writes the closed map's `ngMap` back.
+  address with a replace carrying `ngNode` (v1.400.0, `ngCardPage`), and the fold writes the closed map's `ngMap` back.
 
-**Runs and bytes (v1.372.0).** On the committed tree, built with `npm run dev:neural:app` (stale worker cores removed), every
+**Runs and bytes (v1.400.0).** On the committed tree, built with `npm run dev:neural:app` (stale worker cores removed), every
 browser run under the build lock with the local config and two workers. Units (`npm run test:units`): 2,160 of 2,160.
 Playwright: the fourteen practice journeys (master-list, practice-card-first, practice-page, practice-card-frame,
 practice-card-over, practice-drawer, practice-mix, master-cloze, practice-order, srs-due, sidebar, gameplan-learning-loop,
@@ -26294,7 +26295,7 @@ actionlint, not installed on this seat. Eager gzip 399,197 B (dev v1.363.0 399,1
 418,722 B (the branch as merged, before these answers: 451,789 and 418,740).
 
 **PRACTICE-R1 (7 Dec 2026; the branch's independent reader, one finding fixed here).** THE LIST'S BELT LINE KEEPS PUX1'S
-LOOK. v1.372.0's rewrite of the card's look (`ngMasterLookCSS`, master-list.src.js) dropped every `[data-master-top]` rule
+LOOK. v1.400.0's rewrite of the card's look (`ngMasterLookCSS`, master-list.src.js) dropped every `[data-master-top]` rule
 with the belt line on top of a card (#45). The list still draws that line (a corridor door such as View Collection or Belt
 lessons, the day's goal met, the planner cold), so it fell back to the drawer row's inset (helmet.html `.ng-dr-rank`, 41 px
 left for an icon this page has not, 12 right): its box ran from 70 px against the button's 29 at 1440×900 and 390×844, the
