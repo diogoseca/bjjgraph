@@ -9,7 +9,13 @@ import { journey } from "../dsl"
  * (app/gameplan.js) held by the harness from boot and released once the frame is measured:
  *   1. 1440x900, mouse, a returning player (six moves due at each of three places, as practice-card-over.spec.ts seeds them):
  *      the first ask is a "Guess the moves" card;
- *   2. 390x844, touch, a new player (nothing seeded): the first ask is a new deck's card, its deck fetched after the plan;
+ *   2. 390x844, touch, a new player who knows the game's moves (no card answered): the first ask is a new deck's card, its
+ *      deck fetched after the plan. (Since PLAN2, v1.398.0, U270 a, a new player's day one opens at Standing Position on its
+ *      moves, a "Guess the moves" card as 1's: the old premise, run first on the merge of dev v1.399.0, was red at "the first
+ *      ask is a deck's card" with "Can you guess these 2 moves from Standing Position Bottom?" in the frame; with standing's
+ *      moves alone known, the next place's moves came first. Every seated move marked known, as practice-card-first.spec.ts's
+ *      player is (`knowsPlanMoves`, here without the planner, which is held), a deck is asked, so 2 keeps the deck's own
+ *      path: F3 and F4 below.)
  *   3. 1440x900: a planner slower than the frame's 3 s gives way to the page it has (the owed cards' list, as before U266: a
  *      list has no bar, so its sheet, the card's size, stands on the foot), and the first card then lands in the frame's box.
  * Read at every change of the drawer from the press to the first ask (a MutationObserver, after each batch of changes, before
@@ -47,7 +53,7 @@ async function press(page: Page, sel: string, what: string, touch: boolean) {
   else await page.mouse.click(at.x, at.y)
 }
 
-async function boot(page: Page, returning: boolean) {
+async function boot(page: Page, returning: boolean, movesKnown = false) {
   await page.addInitScript((d) => { (window as W).__NG_EPOCH_DAY__ = d }, DAY)
   const j = journey(page, { answerMode: "classic" })
   await j.boot("/", { initialState: returning ? { v: 2, explored: PLACES } : undefined, payloads: HELD })
@@ -66,6 +72,23 @@ async function boot(page: Page, returning: boolean) {
     a._movesRev = (a._movesRev || 0) + 1
     a._saveProgress(); a._flushSave()
   }, PLACES)
+  // test 2's new player knows every move the game seats (answered yesterday, due in 30 days), as `knowsPlanMoves` marks them
+  // (dsl.ts) but without the planner, which is held: read off the rating's own game, in the main bundle
+  if (movesKnown) expect(await page.evaluate(() => {
+    const a = (window as W).__neural, d = a._epochDay(), game = a._ratingGame(a._giMode === "nogi" ? "nogi" : "gi")
+    if (!game || game.status !== "ok") return -1
+    a._practiceSeats(game)
+    const at = a._practiceSeatsAt.mseats
+    let n = 0
+    a.moves = a.moves || {}
+    for (const [st, hand] of game.seats) {
+      if (!at[st]) continue
+      for (const [mv, w] of hand) { if (typeof w !== "number") continue; (a.moves[st] = a.moves[st] || {})[mv] = [d + 30, 30, d - 1, 1]; n++ }
+    }
+    a._movesRev = (a._movesRev || 0) + 1
+    a._saveProgress(); a._flushSave()
+    return n
+  }), "premise: the game's seated moves, marked known (a positive count)").toBeGreaterThan(0)
   await page.evaluate(() => (window as W).__neural.setPaused(true))
   expect(await page.evaluate(() => !!(window as W).__neural._gameplanRuntime), "premise: the planner's chunk is held").toBe(false)
   return j
@@ -166,7 +189,7 @@ test.describe("390x844, touch", () => {
   test.use({ viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true })
 
   test("2: a new player: the empty frame at once, then a new deck's card fills it, nothing moving", async ({ page }) => {
-    const j = await boot(page, false)
+    const j = await boot(page, false, true)
     const f = await openFramed(page, j, true)
     expect(f.sheet[3], "the card's one size on a 390x844 phone").toBe(452)
     j.releasePayload("app/gameplan.js")

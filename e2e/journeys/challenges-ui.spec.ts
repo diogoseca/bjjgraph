@@ -395,10 +395,15 @@ test.describe("Challenges UI", () => {
       // Master the game's corridor opens at the belt you wear (Black here), the earlier ones one press away; the Path drew all five
       await expect(page.locator("[data-practice-page] .ng-track-card[data-track='black']"), "Enter on the row opens the corridor").toHaveCount(1);
       // L1 (v1.290.0): the corridor sits folded under "Belt lessons", the list's last row; the keyboard opens it there first
-      // (PUX1: the page opens on its first card once the plan is in. SINCE v1.400.0, the owner's lab #43, the card has no ≡: no
-      // key reaches the list from a card, only the app's doors do, through `_masterList`; the journey shows it that way
-      // (`masterList`, which waits out the card's own opening), and the keyboard takes it from there)
-      await j.masterList();
+      // (PUX1: the page opens on its first card once the plan is in, the list behind it. SINCE v1.400.0, the owner's lab #43, the
+      // card has no ≡; since route 4 its own title is the way, or a "Guess the moves" card's ⌄ on its place line: Tab to it and
+      // Enter, the keyboard's way, as dev's ≡ was. Restated on the merge of dev v1.399.0: the seam `masterList` the branch had
+      // put here now waits for the plan to settle (PLAN2), which this test's paused clock never lets happen: run first on the
+      // merged build, red at 240 s at both entries)
+      if (await page.locator("[data-master-dock]").isVisible()) {
+        const unfold = (await page.locator("[data-cloze] [data-master-unfold]").count()) ? "[data-cloze] [data-master-unfold]" : "[data-master-card] [data-master-row][data-on]";
+        await tabTo(unfold, "the card's title, the list"); await page.keyboard.press("Enter");
+      }
       const belts = await tabTo("[data-master-belts]", "Belt lessons");
       await page.keyboard.press("Enter");
       await expect(belts, "Enter unfolds the shelf").toHaveAttribute("aria-expanded", "true");
