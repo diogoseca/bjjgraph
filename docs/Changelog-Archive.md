@@ -25205,6 +25205,11 @@ Mediums, both unpinned claims at the centre of the PR, and ten Lows.
   URLs too. The sitemap and the 301s still reach crawlers.
 - **Re-run after the fixes.** All 23 script mutants (N1 to N13 re-anchored, N15 to N25) are red at their named tests,
   and every file was restored byte for byte. N7 is retired with the test it hit; N23 is its successor.
+- **The re-check said MERGE.** It found no High and no Medium, and asked for two nits:
+  - `timeout-minutes: 20` on the job, whose worst case is about 13 minutes;
+  - CLAUDE.md naming production as the deploy that runs Lighthouse CI, at line 573 and in §8's table row.
+  Its other Low (R1) was not changed. A changed page that cannot be joined is skipped for good on a green run, with
+  only a warning annotation to show it. That is the ruled policy, and the count is 0 today.
 
 **Not done.** Deleted pages are counted, not submitted. The first production run after this diffs from the deploy before
 it, whose ping was refused like every other: pages promoted before that were never accepted by IndexNow (search engines

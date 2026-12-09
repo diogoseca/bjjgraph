@@ -515,11 +515,13 @@ jobs:
   # the deploy failed; its log's `FAIL <CHECK>` line says which. Nothing automated reads this run's conclusion.
   # Pinned (no if, no continue-on-error, --base auto, no --dry-run, actions: read) by tests/indexnow_workflows.test.mjs.
   # The checkout keeps no token: every git call here is local, and the runs API gets the token from GH_TOKEN alone.
+  # 20 minutes bounds it: its worst case, every retry and every 30 s timeout spent, is about 13 (the reader's sum).
   indexnow:
     needs:
       - deploy
       - lighthouse-ci
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     permissions:
       contents: read
       actions: read
