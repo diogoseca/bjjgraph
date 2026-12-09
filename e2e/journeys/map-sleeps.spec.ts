@@ -99,6 +99,10 @@ import { expect, test, type Page } from "@playwright/test"
  *     ITS OWN: the landing adds no writer of its own to the reader's layout (its card and row are laid out by the passes 13 gates,
  *     red there under M14, MB and MF; its scroll is one assignment), so a removal that keeps the map awake only here was not
  *     found; it is the regression gate for the late path in production mode. Green at --workers=1 on the merged tree (8 Dec 2026).
+ *     Its first window waits for the page's own hand to settle (its win chances, its films' thumbnails: each a DOM change that
+ *     wakes the map), which `boot`'s first sleep does not: without that wait red 20 of 20 at --workers=1 (9 Dec 2026, at that
+ *     window, dom 2 to 4); with it 20 of 20, twice, in two sessions. MWAKE (the landing leaves a waker running, a probe, built
+ *     alone after a green control) red at the window after the release (dom 20).
  * WHAT IT DOES NOT SEE: the deferred bundle landing ("runtime"), the map's paint ("paint"), a re-ingest ("data") and a web
  * font landing ("font") have no journey of their own (each is a one-line wake at its seam, and each also changes the DOM or
  * comes with a beat); a CSS transition's window ("css", 0.6 s) is UNGUARDED here. A paused board's
@@ -674,6 +678,27 @@ test.describe("the map sleeps when it is still (SLEEP1)", () => {
     const LINKS = '[data-reader-body] > .ng-section-card[data-section-type="principle-links"]'
     expect(await page.locator(LINKS).count(), "premise: drawn without its Related principles, the index held").toBe(0)
     await expect.poll(async () => (await index(page))?.shown, { message: "premise: its index stands beside it", timeout: 10_000 }).toBe(true)
+    // THE PAGE'S OWN HAND SETTLES FIRST (the sync's verifier, 9 Dec 2026): `boot` returns on the map's first sleep, and this page's
+    // hand is still arriving then: its win chances land (the value line's sort press goes), and its choice cards' films are
+    // approved two at a time, each thumbnail's request aborted by the hermetic route (the image hidden). Each is a DOM change and
+    // wakes the map, as it must, so the window below opened on them: red 20 of 20 at --workers=1 on 10e498941's build ("a frame
+    // was drawn at rest", dom 2 to 4), and red with the index not held too. It waits now for the hand: its value line no longer
+    // working ("Preparing…", "Calculating…" or "Updating win chances…"), the films' queue empty and none loading, every thumbnail
+    // done, then a quiet second asleep. The window and every claim after it are unchanged.
+    const settled = await page.evaluate(async () => {
+      const a = (window as any).__neural, t0 = performance.now(), wait = (ms: number) => new Promise((done) => setTimeout(done, ms))
+      const said = () => document.querySelector("[data-choice-value-status]")?.textContent || ""
+      const hand = () => !/…$/.test(said()) && !(a._choiceMediaQueue || []).length && !a._choiceMediaActive
+        && [...document.querySelectorAll(".ng-choice-media img")].every((i) => (i as HTMLImageElement).complete)
+      while (performance.now() - t0 < 20_000) {
+        if (a._zz == null || !hand()) { await wait(20); continue }
+        const d = a._fr.drawn
+        await wait(1000)
+        if (a._fr.drawn === d && a._zz != null && hand()) return Math.round(performance.now() - t0)
+      }
+      return -1
+    })
+    expect(settled, "premise: the page's hand settles, the map asleep through a quiet second").toBeGreaterThanOrEqual(0)
     await staysAsleep(page, 1000)
     const rows0 = await page.locator(".ng-reader-toc-row").count()
     release()
