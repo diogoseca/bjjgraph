@@ -121,10 +121,12 @@ test("Practice: a fresh player's session is new cards, by value from standing", 
   const { j, fx } = await setup(page, { due: 0, answered: 0 });
   expect(fx.goal, "the default daily goal is 20 cards").toBe(20);
   // PLAN2: the value is priced after the frame (lazy, v1.340.0); until it is, the plan deals by how often a place comes up in
-  // rolls, and says so. Asked here as the drawer's count asks it, and waited for, so the claim is the value's
+  // rolls, and says so. Asked here as the drawer's count asks it, and waited for, so the claim is the value's. The moves are
+  // marked known FIRST (`openPractice` would mark them after): a known move is a new record, so the value prices again
+  await j.knowsPlanMoves();
   await expect.poll(() => page.evaluate(() => { const p = (window as any).__neural.planSummary(); return p && p.value ? p.value.status : null; }),
     { timeout: 90_000, message: "the value is priced for a fresh player" }).toBe("ok");
-  await openPractice(j);
+  await openPractice(j, true);   // (the moves are marked above)
   const rows = await readQueue(page);
   console.log(`[practice] fresh: ${rows.length} rows, kinds ${rows.map((r) => r.kind).join(",")}`);
   expect(rows.every((r) => r.kind === "new"), "every row is a new deck").toBe(true);

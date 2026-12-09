@@ -472,8 +472,12 @@ test("D1, PLAN2: a new player with no comparison still gets a plan, its new rows
   // the cell is painted by `_refreshGameplanUI`'s zero-delay timer (`_paintTrain`), so it is waited on, not read once
   // (FLAKE1: green as a one-shot read even under a 60 ms repaint delay, the plan landing before the press; nothing promises it)
   await expect(page.locator('[data-explore-stats] [data-b="due"]'), "the Explore cell counts the same plan").toHaveAttribute("data-new", String(got.fresh.length));
-  await expect(page.locator(`[data-gameplan-reason="${got.fresh[0]}"]`), "one plain sentence: why it is here")
-    .toHaveText("New cards, picked for how much they raise your chance of winning a roll from standing.");
+  // one plain sentence: why it is here. Read off the plan's row: the first new deck of a plan by value is a PLACE's own deck
+  // (Standing Position), and Master the game draws no row for a place's own deck (L1-R0), so no line of its own is on the page;
+  // dev's D1 read it from the page because the weak spots' first deck had a row. A returning player's plan is the same since
+  // v1.340.0
+  expect(await page.evaluate(() => (window as any).__neural._session.plan.fresh[0].reason), "one plain sentence: why it is here")
+    .toBe("New cards, picked for how much they raise your chance of winning a roll from standing.");
 });
 
 // P1 deliberately replaces the old completion gate: more work belongs to the same visit.
