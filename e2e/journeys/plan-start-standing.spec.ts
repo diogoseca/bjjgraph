@@ -1,0 +1,453 @@
+import { expect, test, type Page } from "@playwright/test";
+import { resolve } from "node:path";
+import { journey } from "../dsl";
+
+/**
+ * EVERY PICK OF YOUR NEXT NEW TECHNIQUE PREPARES FOR A ROLL THAT STARTS STANDING (PLAN2, v1.398.0; the owner's U270 a, 9 Dec 2026:
+ * "can we do all ubiquitously now 'Rolls that start standing, as in a match' … and mark 'b / Rolls that start in a scramble on
+ * the ground' … as a coming soon tagged feature switch in settings?").
+ *
+ * THE CLAIMS, pressed as a player does (a real mouse at 1074x796, a touch tap at 390x631, each at a measured point the control
+ * owns; the keyboard at 1074x796):
+ *  1. DAY ONE: a player with no answer at all opens Practice on the value order from standing, win chance only (the plan's
+ *     `value`: start standing-position, weight 0), with no fallback named. Its first visit is a standing seat (takedowns and guard
+ *     pulls first). Until v1.398.0 this player got the weak spots (`orderStatus` "empty", order "oldest"): VISION1's one gap.
+ *     A FAST TAPPER TOO (round 2, PR #523's reader, M1): the planner's chunk is held past the press (the warm-up lives in it, so
+ *     the press lands before any price, by construction) and then let through. The plan the session opens with is the traffic
+ *     order, said ("by how often they come up in your rolls"); when the value lands, the untouched session takes the priced
+ *     plan, and its first place is standing. A session with one answer (its first place's moves confirmed; the CPU slowed 20x
+ *     through CDP so the price is still out when the answer lands) keeps its rows and the plan it opened with.
+ *  2. "MORE NEW CARDS" says it prepares for the same roll: "More new cards · for rolls that start standing". On a DAY OF REVIEWS
+ *     (a player owing more than the goal) the open still prices nothing (v1.340.0's rule, practice-order.spec.ts) and the button
+ *     says the same words. Its decks are priced after the frame, in slices, once the button is first in view, NEVER INSIDE A
+ *     PRESS (round 2, M2: listeners on either side of every click read the solve count, and no click's own task made one); one
+ *     solve in all, and the press adds ten by value. A press before the price is in says so on the button ("finding the best…",
+ *     the CPU slowed 20x so the press lands first) and is answered once: a second press while it waits adds nothing more, and
+ *     the event goes once, with the ranking that was really used ("worth", L3). The deck the press opens says why it is here in
+ *     the value's words (M3). After ten presses (100 decks) the button says why it stops (L9; the mouse size only).
+ *  3. THE SETTINGS ROW ("New techniques prepare you for", the Practice group, whose id is `flashcards`): standing is chosen; the scramble is shown, tagged "Coming
+ *     soon", read as an unavailable radio, reached by the arrows and never chosen by a mouse, a touch tap, Space, Enter or an
+ *     arrow; a press on it says why in a line (so it is never a dead target), brought into view, and a second press or Space says
+ *     it again (the line's text changes: round 2, L7; the same text written again is not read again). Opening the row and pressing it writes NO setting
+ *     and NO stored key, and fires no event and no beat. At 390x631 the card is a 44 px target whose edges are its own.
+ *
+ * MUTANTS (each against a green control, the source restored byte for byte after; reports/planner.md, PLAN2):
+ *  P1  the "empty" gate back in ngPracticeItems (a record with no answer is not a session)  → claim 1 red, both sizes
+ *  P2  "More new cards" back to the weak spots (`moreFrom` never "worth")                     → units only: tests/plan_blend.test.mjs,
+ *      "More new cards come by value…" (not run against this journey)
+ *  P3  the scramble an ordinary choice: choiceCards' soon guards gone, the row picks and stores like Answer mode → claim 3 red
+ *      at "the press chooses nothing", mouse and touch
+ *  P3b the arrows' guard alone gone, the row storing like Answer mode (a press and Space still say why) → claim 3 red at "an arrow
+ *      reaches the scramble and does not choose it", the keyboard (mouse size; the touch size presses no key)
+ *  P4  the row writes its choice when drawn (`planStart` stored)                               → claim 3 red, both sizes
+ * MUTANTS, round 2 (the same way, both sizes unless said; reports/planner.md, PLAN2 round 2):
+ *  M1R `ready` never takes the priced plan (`_practiceValueLanded` returns at once)        → claim 1's fast tapper red at "the priced plan is the session's"
+ *  M1T `_practiceTouched` always false (a touched session re-planned)                      → claim 1's one answer red at "and the plan it opened with"
+ *  M2R More's solve back inside the call that asked (practice-queue.src.js, `lazy` ignored) → the press before the price red at "both presses
+ *      landed" (the price, solved whole in the task that first saw the button, was in before the press, whose deck put More behind ≡).
+ *      "No solve inside a press" STAYED GREEN under it: that solve runs in the sighting's task, not a press. The unit pins `lazy`
+ *  M3R More's rows keep the weak spots' reasons (gameplan.src.js)                          → claim 2 red at "the deck it opened says why…"
+ *  L7R the second press writes the same line                                               → claim 3 red at "a second press says it again"
+ *  L9R no stop words (the button greys without one)                                        → claim 2 red at "it says why it stops" (mouse size)
+ * NOT covered here: which places come after the first visit (tests/plan_blend.test.mjs freezes the first 20 for every sample
+ * player, and checks More new cards' order against FLOW's own pricer).
+ */
+
+type W = any;
+const ROW = "[data-plan-start]";
+const pick = (v: string) => `[data-plan-start-pick="${v}"]`;
+const PANEL = '[role="tabpanel"]';
+const NOTE = "Coming soon. Until then, every new technique is picked for rolls that start standing.";
+const WORTH_WHY = "New cards, picked for how much they raise your chance of winning a roll from standing.";
+const MORE = "[data-plan-more]";
+
+/** Hold the planner's chunk (gameplan.js) until `release()`: the warm-up lives in it, so nothing is priced while it is held.
+ *  Armed after boot (boot's routes come first; this one wins: list-deck.spec.ts does the same) and counted (§6.4). */
+async function holdPlanner(page: Page) {
+  let release!: () => void, asked = 0;
+  const gate = new Promise<void>((r) => { release = r; });
+  await page.route("**/app/gameplan.js*", async (route) => { asked++; await gate; await route.continue(); });
+  return { release: () => release(), asked: () => asked };
+}
+
+/** The Practice count line's every text, in order, from now on (the page's own words: "by how often…" is the traffic order). */
+const countLines = (page: Page) => page.evaluate(() => {
+  const w = window as W, seen: string[] = (w.__countLines = []);
+  const read = () => { const e = document.querySelector('[data-practice-details] [data-session-section="Practice"]'); const t = e ? (e.textContent || "") : "";
+    if (t && seen[seen.length - 1] !== t) seen.push(t); };
+  new MutationObserver(read).observe(document.body, { subtree: true, childList: true, characterData: true });
+});
+
+/** A day of reviews (a player owing more than the goal), Practice open on its worth plan. */
+async function bootReviews(page: Page, touch: boolean, beforeOpen?: () => Promise<void>) {
+  // read at test time, never at module load: a shard holds only source/public (practice-order.spec.ts does the same)
+  const { orderFixture } = await import("../../tests/_practice_order_fixture.mjs");
+  const fx = orderFixture(resolve(__dirname, "../../source/public/static/neural"));
+  await page.addInitScript((d) => { (window as W).__NG_EPOCH_DAY__ = d; }, fx.day);
+  const j = journey(page);
+  await j.boot("/", { initialState: fx.blob });
+  await expect.poll(() => page.evaluate(() => {
+    const a = (window as W).__neural;
+    return !!(a && a.nodes && a.nodes.length && a.flashcards && a.flashcards.decks && Object.keys(a.flashcards.decks).length && a.curriculum);
+  }), { timeout: 60_000, message: "graph, deck manifest and curriculum in" }).toBe(true);
+  await press(page, j, ".ng-logo", "open the drawer", touch);
+  // the plan as it is in the frame it lands (an animation frame runs before the button's first sighting is reported, and More's
+  // price runs after that): what the open itself did
+  await page.evaluate(() => {
+    const w = window as W; w.__firstPlan = null;
+    const tick = () => { const a = w.__neural, s = a && a._session, p = s && s.plan;
+      if (p && p.order === "worth") { w.__firstPlan = { value: p.value && p.value.status, newCards: p.newCards, moreFrom: p.moreFrom, morePrice: !!p.morePrice,
+        solves: a._gameplanRuntime.ngPracticeCounts().solves, keys: s.keys.slice() }; return; }
+      requestAnimationFrame(tick); };
+    requestAnimationFrame(tick);
+  });
+  if (beforeOpen) await beforeOpen();
+  await press(page, j, '[data-explore-stats] [data-b="due"]', "the Practice row", touch);
+  await expect.poll(() => page.evaluate(() => (window as W).__firstPlan), { timeout: 60_000, message: "the plan lands" }).not.toBeNull();
+  const open = await page.evaluate(() => (window as W).__firstPlan);
+  expect([open.value, open.newCards, open.moreFrom, open.morePrice], "premise: a day of reviews, More new cards not priced yet").toEqual(["unused", 0, "weak-spots", true]);
+  expect(open.solves, "the open priced nothing").toBe(0);
+  return { j, open };
+}
+
+/** Listeners on either side of every click (capture first, bubble last): the solves made inside each click's own task. */
+const watchClicks = (page: Page) => page.evaluate(() => {
+  const w = window as W, rt = w.__neural._gameplanRuntime, log: number[] = (w.__clickSolves = []);
+  let s0 = 0;
+  document.addEventListener("click", () => { s0 = rt.ngPracticeCounts().solves; }, true);
+  document.addEventListener("click", () => { log.push(rt.ngPracticeCounts().solves - s0); });
+});
+/** Every `neural_find_more_weaknesses` the app sends from here on, with its properties. */
+const watchMore = (page: Page) => page.evaluate(() => {
+  const a = (window as W).__neural, o = a.track.bind(a), log: W[] = (a.__moreSent = []);
+  a.track = (n: string, d: W) => { if (n === "neural_find_more_weaknesses") log.push(d); return o(n, d); };
+});
+
+/** Press at the control's measured centre, which must be its own (a real mouse, or a touch tap). With a card up in Master the
+ *  game (PUX1), "More new cards" is on the list behind ≡, so the player presses ≡ first (practice-order.spec.ts does the same). */
+async function press(page: Page, j: ReturnType<typeof journey>, sel: string, what: string, touch: boolean) {
+  if (sel !== "[data-master-list]" && await page.locator("[data-master-dock]").isVisible() && !(await page.locator(sel).first().isVisible()))
+    await press(page, j, "[data-master-list]", "≡: Master the game's list", touch);
+  await page.locator(sel).first().scrollIntoViewIfNeeded();
+  const at = await page.evaluate((s) => {
+    const el = document.querySelector(s) as HTMLElement | null;
+    if (!el) return { ok: false, why: "no element matches", x: 0, y: 0 };
+    const r = el.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2, top = document.elementFromPoint(x, y);
+    return { ok: !!top && (top === el || el.contains(top)), why: top ? "<" + top.tagName.toLowerCase() + ">" : "nothing", x, y };
+  }, sel);
+  expect(at.ok, `${what}: the point under the press is the control (${at.why})`).toBe(true);
+  if (touch) await page.touchscreen.tap(at.x, at.y);
+  else await j.clickByMouse(sel, what);
+}
+
+/** Two presses back to back on one control (a double press), after the same hit check `press` makes. */
+async function doublePress(page: Page, j: ReturnType<typeof journey>, sel: string, what: string, touch: boolean) {
+  if (await page.locator("[data-master-dock]").isVisible() && !(await page.locator(sel).first().isVisible()))
+    await press(page, j, "[data-master-list]", "≡: Master the game's list", touch);
+  await page.locator(sel).first().scrollIntoViewIfNeeded();
+  const at = await page.evaluate((s) => {
+    const el = document.querySelector(s) as HTMLElement | null;
+    if (!el) return { ok: false, why: "no element matches", x: 0, y: 0 };
+    const r = el.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2, top = document.elementFromPoint(x, y);
+    return { ok: !!top && (top === el || el.contains(top)), why: top ? "<" + top.tagName.toLowerCase() + ">" : "nothing", x, y };
+  }, sel);
+  expect(at.ok, `${what}: the point under the press is the control (${at.why})`).toBe(true);
+  if (touch) { await page.touchscreen.tap(at.x, at.y); await page.touchscreen.tap(at.x, at.y); }
+  else { await page.mouse.click(at.x, at.y); await page.mouse.click(at.x, at.y); }
+}
+
+/** Bring a control wholly into the Settings panel by a real wheel over the panel, and wait until it holds still. */
+async function intoPanel(page: Page, j: ReturnType<typeof journey>, sel: string) {
+  for (let i = 0; i < 30; i++) {
+    await j.scrollSettled(sel);
+    const r = await page.locator(sel).boundingBox(), p = (await page.locator(PANEL).boundingBox())!;
+    if (r && r.y >= p.y && r.y + r.height <= p.y + p.height) return;
+    await page.mouse.move(p.x + p.width / 2, p.y + p.height / 2);
+    await page.mouse.wheel(0, r && r.y < p.y ? -160 : 160);
+  }
+  throw Error(`${sel} never came wholly into the Settings panel`);
+}
+
+/** Every stored key and value, and every setting's write stamp. */
+const stored = (page: Page) => page.evaluate(() => {
+  const a = (window as W).__neural, ls: Record<string, string | null> = {};
+  for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i)!; ls[k] = localStorage.getItem(k); }
+  return { ls, stamps: { ...(a._settingsAt || {}) } as Record<string, number> };
+});
+/** What the row shows: each card's checked and disabled state, the line a press writes. */
+const row = (page: Page) => page.evaluate(([r, s, t]) => {
+  const card = (v: string) => document.querySelector(`${r} [data-plan-start-pick="${v}"]`);
+  return { standing: card("standing")?.getAttribute("aria-checked"), scramble: card("scramble")?.getAttribute("aria-checked"),
+    disabled: card("scramble")?.getAttribute("aria-disabled") ?? null, focus: (document.activeElement as HTMLElement | null)?.getAttribute(s) ?? null,
+    note: document.querySelector(`${r} .ng-set-soon`)?.textContent?.trim() ?? null, raw: document.querySelector(`${r} .ng-set-soon`)?.textContent ?? null,
+    tag: card("scramble")?.querySelector(t)?.textContent ?? null };
+}, [ROW, "data-plan-start-pick", ".ng-set-tag"] as const);
+
+/** Count every event, beat and setting write from here on (the app's own three doors). */
+const spy = (page: Page) => page.evaluate(() => {
+  const a = (window as W).__neural;
+  a.__plan2Spy = [];
+  for (const f of ["track", "fx", "set"]) { const o = a[f].bind(a); a[f] = (...x: W[]) => { a.__plan2Spy.push(f + " " + x[0]); return o(...x); }; }
+});
+const spied = (page: Page) => page.evaluate(() => (window as W).__neural.__plan2Spy as string[]);
+
+async function bootFresh(page: Page) {
+  const j = journey(page);
+  await j.boot("/");
+  await expect.poll(() => page.evaluate(() => {
+    const a = (window as W).__neural;
+    return !!(a && a.nodes && a.nodes.length && a.flashcards && a.flashcards.decks && Object.keys(a.flashcards.decks).length && a.curriculum);
+  }), { timeout: 60_000, message: "graph, deck manifest and curriculum in" }).toBe(true);
+  return j;
+}
+
+for (const [w, h, touch] of [
+  [1074, 796, false],
+  [390, 631, true],
+] as [number, number, boolean][])
+  test.describe(`${w}x${h}`, () => {
+    test.use({ viewport: { width: w, height: h }, hasTouch: touch, isMobile: touch });
+
+    test(`day one: a player with no answer is dealt by value from standing, standing first (${touch ? "touch" : "mouse"})`, async ({ page }) => {
+      const j = await bootFresh(page);
+      expect(await page.evaluate(() => Object.keys((window as W).__neural.srs || {}).length), "premise: not one answer stored").toBe(0);
+      await press(page, j, ".ng-logo", "open the drawer", touch);
+      // the drawer's Practice row counts the plan, which warms the value up after the frame; the tap then plans from it
+      await expect.poll(() => page.evaluate(() => { const rt = (window as W).__neural._gameplanRuntime; return !!(rt && rt.ngPracticeCounts().warmed > 0 && !rt.ngPracticeCounts().pending); }),
+        { timeout: 90_000, message: "the value warmed up for a player with no answer" }).toBe(true);
+      await press(page, j, '[data-explore-stats] [data-b="due"]', "the Practice row", touch);
+      await expect.poll(() => page.evaluate(() => (window as W).__neural._session?.plan?.order || null), { timeout: 30_000, message: "the plan lands" }).toBe("worth");
+      const r = await page.evaluate(() => {
+        const a = (window as W).__neural, p = a._session.plan;
+        return { orderStatus: p.orderStatus, value: p.value && [p.value.status, p.value.start, p.value.lam], first: p.visits[0] && p.visits[0].seat,
+          beats: a.beats.filter((b: W) => b.beat === "practice_order_fallback").map((b: W) => b.reason), due: p.dueCards,
+          kinds: [...document.querySelectorAll("[data-session] [data-session-row]")].map((x) => x.getAttribute("data-practice-kind")) };
+      });
+      expect(r.orderStatus, "the value order, not a fallback").toBe("ok");
+      expect(r.value, "priced for a roll from standing, win chance only").toEqual(["ok", "standing-position", 0]);
+      expect(r.beats, "no fallback named").toEqual([]);
+      expect(r.due, "nothing is owed").toBe(0);
+      expect(r.kinds.length, "a session is served").toBeGreaterThan(0);
+      expect(r.kinds.every((k: string | null) => k === "new"), "of new things").toBe(true);
+      expect(r.first, "the first place is standing: takedowns and guard pulls first").toMatch(/^Standing Position\|(Top|Bottom)$/);
+      // claim 2: the fold's button names the roll its decks prepare for
+      await expect(page.locator("[data-plan-more]"), "More new cards, by the same rule").toHaveText("More new cards \u00b7 for rolls that start standing");
+    });
+
+    // claim 1, a FAST TAPPER (round 2, M1): pressed with the planner still held, so before anything is priced
+    test(`a press before the value is priced: the untouched session takes the priced plan, standing first (${touch ? "touch" : "mouse"})`, async ({ page }) => {
+      const j = await bootFresh(page);
+      const held = await holdPlanner(page);
+      expect(await page.evaluate(() => !!(window as W).__neural._gameplanRuntime), "premise: no planner yet").toBe(false);
+      await press(page, j, ".ng-logo", "open the drawer", touch);
+      await expect.poll(held.asked, { message: "premise: the drawer asked for the planner, and it is held" }).toBeGreaterThan(0);
+      await countLines(page);
+      await press(page, j, '[data-explore-stats] [data-b="due"]', "the Practice row", touch);
+      await expect(page.locator("[data-practice-page]")).toHaveCount(1);
+      expect(await page.evaluate(() => !!(window as W).__neural._gameplanRuntime), "premise: the press landed before the planner, so before any price").toBe(false);
+      held.release();
+      await expect.poll(() => page.evaluate(() => { const p = (window as W).__neural._session?.plan; return p && p.value ? p.value.status : null; }),
+        { timeout: 90_000, message: "the priced plan is the session's" }).toBe("ok");
+      const lines: string[] = await page.evaluate(() => (window as W).__countLines);
+      expect(lines.some((t) => /new, by how often they come up in your rolls/.test(t)), `premise: it opened on the traffic order, said (${JSON.stringify(lines)})`).toBe(true);
+      await expect(page.locator('[data-practice-details] [data-session-section="Practice"]'), "and now says the value").toContainText("new, by how much they raise your win chance");
+      const r = await page.evaluate(() => { const a = (window as W).__neural, p = a._session.plan; return { first: p.visits[0] && p.visits[0].seat, start: p.value.start }; });
+      expect(r, "its first place is standing, from standing").toEqual({ first: expect.stringMatching(/^Standing Position\|(Top|Bottom)$/), start: "standing-position" });
+      await expect(page.locator("[data-master-start]"), "the page's button names it").toContainText("Standing Position");
+      // and the card card first had opened (PUX1, the traffic order's place) is drawn again at standing, its moves first (L2)
+      await expect.poll(() => page.evaluate(() => { const s = (window as W).__neural._session; return s.list ? "the list" : s.czOpen != null ? "moves at " + s.czOpen : "a card at " + s.keys[s.idx]; }),
+        { timeout: 30_000, message: "the page opens on standing's moves" }).toMatch(/^moves at Standing Position\|/);
+    });
+
+    // claim 1, ONE ANSWER BEFORE THE PRICE (round 2, M1): the CPU slowed 20x before the planner is let through, so the answer lands
+    // while the price is still out; the session keeps its rows and the plan it opened with
+    test(`a session with one answer keeps its rows when the value lands (${touch ? "touch" : "mouse"})`, async ({ page }) => {
+      const j = await bootFresh(page);
+      const held = await holdPlanner(page);
+      await press(page, j, ".ng-logo", "open the drawer", touch);
+      await expect.poll(held.asked, { message: "premise: the drawer asked for the planner, and it is held" }).toBeGreaterThan(0);
+      await press(page, j, '[data-explore-stats] [data-b="due"]', "the Practice row", touch);
+      await expect(page.locator("[data-practice-page]")).toHaveCount(1);
+      const cdp = await page.context().newCDPSession(page);
+      try {
+        await cdp.send("Emulation.setCPUThrottlingRate", { rate: 20 });   // before the planner is let through: its warm-up is slowed too
+        held.release();
+        await expect.poll(() => page.evaluate(() => { const p = (window as W).__neural._session?.plan; return p ? [p.order, p.value && p.value.status] : null; }),
+          { timeout: 90_000, message: "the traffic plan is mounted, its value pending" }).toEqual(["worth", "pending"]);
+        const before = await page.evaluate(() => (window as W).__neural._session.keys.slice());
+        // one answer: the page opens its first place on its moves by itself (card first, PUX1), else its button does (`startMaster`
+        // waits for the plan to settle, so it is not used here: this answer must land BEFORE the price); Show, then Done (nothing
+        // tapped is "not yet": an answer)
+        await page.locator("[data-master-dock]").waitFor({ state: "visible", timeout: 20_000 }).catch(() => {});
+        if (!(await page.locator("[data-master-dock]").isVisible())) await press(page, j, "[data-master-start]", "Start today's session", touch);
+        await expect(page.locator("[data-master-bar] [data-cz-show]"), "premise: the first place asks its moves").toBeVisible({ timeout: 30_000 });
+        await press(page, j, "[data-master-bar] [data-cz-show]", "Show", touch);
+        await press(page, j, "[data-master-bar] [data-cz-done]", "Done", touch);
+        await expect.poll(() => page.evaluate(() => (window as W).__neural.practiceToday().done), { timeout: 30_000, message: "an answer counted" }).toBeGreaterThan(0);
+        expect(await page.evaluate(() => (window as W).__neural._session.plan.value.status), "premise: the answer landed while the price was out").toBe("pending");
+        await cdp.send("Emulation.setCPUThrottlingRate", { rate: 1 });
+        await expect.poll(() => page.evaluate(() => { const rt = (window as W).__neural._gameplanRuntime; return rt.ngPracticeCounts().warmed > 0 && !rt.ngPracticeCounts().pending; }),
+          { timeout: 90_000, message: "the value lands" }).toBe(true);
+        await page.waitForTimeout(500);   // `ready` acts after any press in flight (`_afterPress`): give it the time it would take
+        const after = await page.evaluate(() => { const s = (window as W).__neural._session; return { keys: s.keys.slice(), value: s.plan && s.plan.value && s.plan.value.status }; });
+        expect(after.keys, "a touched session keeps its rows").toEqual(before);
+        expect(after.value, "and the plan it opened with").toBe("pending");
+      } finally {
+        await cdp.send("Emulation.setCPUThrottlingRate", { rate: 1 });
+      }
+    });
+
+    test(`a day of reviews: More new cards is priced after the frame, never inside its press, and adds by value from standing (${touch ? "touch" : "mouse"})`, async ({ page }) => {
+      const { j, open } = await bootReviews(page, touch);
+      await watchClicks(page); await watchMore(page);
+      await expect(page.locator(MORE), "the button says the roll it prepares for").toHaveText("More new cards \u00b7 for rolls that start standing");
+      await press(page, j, MORE, "More new cards", touch);
+      await expect.poll(() => page.evaluate(() => (window as W).__neural._session.keys.length), { message: "decks were added" }).toBeGreaterThan(open.keys.length);
+      const after = await page.evaluate(() => {
+        const a = (window as W).__neural, p = a._session.plan;
+        return { moreFrom: p.moreFrom, solves: a._gameplanRuntime.ngPracticeCounts().solves, added: a._session.keys.slice(), clicks: (window as W).__clickSolves, sent: a.__moreSent };
+      });
+      expect(after.moreFrom, "priced from standing").toBe("worth");
+      expect(after.solves, "with one solve in all").toBe(1);
+      expect(after.clicks.length, "clicks were read (a positive count)").toBeGreaterThan(0);
+      expect(after.clicks.filter((n: number) => n !== 0), "no solve inside a press").toEqual([]);
+      expect(after.added.slice(open.keys.length).length, "ten new decks").toBe(10);
+      expect(after.sent.map((d: W) => [d.techniques, d.ranking]), "one event, naming the ranking really used").toEqual([[10, "worth"]]);
+      const first = after.added[open.keys.length];
+      await expect(page.locator(`[data-gameplan-reason="${first}"]`), "the deck it opened says why, in the value's words").toContainText(WORTH_WHY);
+      await expect(page.locator(MORE), "and the button still says so").toHaveText("More new cards \u00b7 for rolls that start standing");
+    });
+
+    test(`a day of reviews: a press before More's price is in says so, and is answered once (${touch ? "touch" : "mouse"})`, async ({ page }) => {
+      const cdp = await page.context().newCDPSession(page);
+      try {
+        // slowed before the open: More's price starts when its button is first seen (maybe at once), and is still out at the press
+        const { j, open } = await bootReviews(page, touch, () => cdp.send("Emulation.setCPUThrottlingRate", { rate: 20 }).then(() => {}));
+        await watchMore(page);
+        // A DOUBLE PRESS, the two back to back as a player's are (two separate presses race the price: the first run's second
+        // press came after it, when the deck it opened had put More behind ≡). Each press is read in the page as it lands, after
+        // the button's own handler: what the press left
+        await page.evaluate((m) => {
+          const w = window as W, log: W[] = (w.__morePresses = []);
+          document.addEventListener("click", (e) => { const b = document.querySelector(m); if (!b || !b.contains(e.target as Node)) return;
+            log.push({ pending: !!w.__neural._session.morePending, text: b.textContent, busy: b.getAttribute("aria-busy") }); });
+        }, MORE);
+        await doublePress(page, j, MORE, "More new cards, twice", touch);
+        await expect.poll(() => page.evaluate(() => (window as W).__morePresses.length), { timeout: 60_000, message: "both presses landed" }).toBe(2);
+        const [w, w2] = await page.evaluate(() => (window as W).__morePresses);
+        expect(w.pending, "premise: the press landed before the price").toBe(true);
+        expect([w.text, w.busy], "the button says it is working").toEqual(["More new cards \u00b7 finding the best for rolls that start standing\u2026", "true"]);
+        expect(w2.pending, "premise: the second press landed while it waited").toBe(true);
+        await cdp.send("Emulation.setCPUThrottlingRate", { rate: 1 });
+        await expect.poll(() => page.evaluate(() => (window as W).__neural._session.keys.length), { timeout: 60_000, message: "the press is answered" }).toBeGreaterThan(open.keys.length);
+        await page.waitForTimeout(500);
+        const r = await page.evaluate(() => { const a = (window as W).__neural, s = a._session; return { n: s.keys.length, pending: !!s.morePending, sent: a.__moreSent }; });
+        expect(r.n - open.keys.length, "ten decks, once: the second press added nothing more").toBe(10);
+        expect([r.pending, r.sent.length, r.sent[0] && r.sent[0].ranking], "one event, by value").toEqual([false, 1, "worth"]);
+        await expect(page.locator(MORE), "the button says its rule again").toHaveText("More new cards \u00b7 for rolls that start standing");
+        await expect(page.locator(MORE)).not.toHaveAttribute("aria-busy", "true");
+      } finally {
+        await cdp.send("Emulation.setCPUThrottlingRate", { rate: 1 });
+      }
+    });
+
+    test(`a day of reviews: after 100 decks More new cards says why it stops (${touch ? "touch" : "mouse"})`, async ({ page }) => {
+      test.skip(touch, "ten presses at one size: the claim is the words, and the target is pinned above at both");
+      const { j, open } = await bootReviews(page, touch);
+      let n = open.keys.length;
+      for (let i = 1; i <= 10; i++) {
+        await press(page, j, MORE, `More new cards, press ${i}`, touch);
+        await expect.poll(() => page.evaluate(() => (window as W).__neural._session.keys.length), { timeout: 30_000, message: `press ${i} adds decks` }).toBeGreaterThan(n);
+        await expect.poll(() => page.evaluate(() => !!(window as W).__neural._session.morePending), { message: `press ${i} answered` }).toBe(false);
+        n = await page.evaluate(() => (window as W).__neural._session.keys.length);
+      }
+      expect(n - open.keys.length, "the session holds the 100 it added").toBeLessThanOrEqual(100);
+      await expect(page.locator(MORE), "it says why it stops").toHaveText("A session adds at most 100 new techniques");
+      await expect(page.locator(MORE)).toBeDisabled();
+    });
+
+    test(`Settings: the scramble start is shown, Coming soon, and cannot be chosen; nothing is stored (${touch ? "touch" : "mouse"})`, async ({ page }) => {
+      const j = await bootFresh(page);
+      // THE PLAYER'S FIRST INTERACTION COMES FIRST (dsl.ts `engage`). A first press anywhere fires "engaged", and on the harness's
+      // boot (the 20 White objectives done, dsl.ts) that beat mints the White patch (challenge_track_cleared, tutorial_done,
+      // patch_earned) and saves the progress blob: any first press does that, not the row. The snapshot is taken once stored data
+      // holds still, BEFORE Settings opens, so a write when the row is drawn is still caught
+      await j.engage();
+      await expect.poll(() => page.evaluate(() => !!(window as W).__neural._engaged), { message: "premise: the player has interacted" }).toBe(true);
+      let last = "";
+      await expect.poll(async () => { const now = JSON.stringify((await stored(page)).ls); const same = now === last; last = now; return same; },
+        { intervals: [400], timeout: 15_000, message: "stored data holds still" }).toBe(true);
+      const before = await stored(page);
+      await page.evaluate(() => (window as W).__neural.openSettings("flashcards"));
+      await expect(page.locator(ROW), "the row is drawn").toHaveCount(1);
+      await j.settingsAtRest();
+      await spy(page);
+      // what a screen reader is told: a group of two, standing checked, the scramble unavailable and named Coming soon
+      const group = page.getByRole("radiogroup", { name: "New techniques prepare you for" });
+      await expect(group.getByRole("radio"), "two choices").toHaveCount(2);
+      await expect(group.getByRole("radio", { name: /^Rolls that start standing, as in a match/, checked: true }), "standing is chosen").toHaveCount(1);
+      await expect(group.getByRole("radio", { name: /^Rolls that start in a scramble on the ground\s*Coming soon$/, disabled: true, checked: false }),
+        "the scramble: unavailable, named Coming soon").toHaveCount(1);
+      let s = await row(page);
+      expect([s.standing, s.scramble, s.disabled, s.tag, s.note], "drawn: standing chosen, the scramble tagged, no line yet").toEqual(["true", "false", "true", "Coming soon", ""]);
+      // a press on the scramble, as a player presses: it says why, and chooses nothing
+      await intoPanel(page, j, pick("scramble"));
+      if (touch) {
+        // THE TARGET AT 390x631: 44 px or more, and every edge point is the card's own: the four edges' midpoints 3 px in, the four
+        // corners inside the card's rounded corner (a point 3 px in at a 12 px corner is outside the card's shape, a miss by
+        // design), and the centre
+        const t = await page.evaluate((sel) => {
+          const el = document.querySelector(sel) as HTMLElement, r = el.getBoundingClientRect(), i = 3;
+          const rad = parseFloat(getComputedStyle(el).borderTopLeftRadius) || 0, c = Math.ceil(rad * (1 - Math.SQRT1_2)) + i;
+          const pts: [number, number][] = [[r.left + c, r.top + c], [r.left + r.width / 2, r.top + i], [r.right - c, r.top + c], [r.left + i, r.top + r.height / 2],
+            [r.left + r.width / 2, r.top + r.height / 2], [r.right - i, r.top + r.height / 2], [r.left + c, r.bottom - c], [r.left + r.width / 2, r.bottom - i], [r.right - c, r.bottom - c]];
+          const miss: string[] = [];
+          for (const [x, y] of pts) { const e = document.elementFromPoint(x, y); if (!e || !(e === el || el.contains(e))) miss.push(`${x.toFixed(0)},${y.toFixed(0)} ${e ? e.tagName.toLowerCase() + "." + (e.className || "") : "nothing"}`); }
+          return { w: r.width, h: r.height, miss };
+        }, pick("scramble"));
+        expect(t.h, "the card is a 44 px target").toBeGreaterThanOrEqual(44);
+        expect(t.miss, "every sampled edge point is the card's own").toEqual([]);
+      }
+      await press(page, j, pick("scramble"), "the scramble card", touch);
+      // what it chose first, then what it says (a row wired to choose draws itself again, and its line goes with it)
+      await j.settingsAtRest();
+      s = await row(page);
+      expect([s.standing, s.scramble], "the press chooses nothing").toEqual(["true", "false"]);
+      await expect.poll(async () => (await row(page)).note, { message: "a press says why" }).toBe(NOTE);
+      await expect(page.locator(`${ROW} .ng-set-soon`), "the line is on screen").toBeInViewport();
+      // a second press says it again (round 2, L7): the line's text changes, its words the same (a polite line reads a change)
+      const said = (await row(page)).raw;
+      await press(page, j, pick("scramble"), "the scramble card, again", touch);
+      await expect.poll(async () => (await row(page)).raw, { message: "a second press says it again" }).not.toBe(said);
+      expect((await row(page)).note, "the same words").toBe(NOTE);
+      if (!touch) {
+        // THE KEYBOARD: Tab from Answer mode's choice lands on standing; the arrows reach the scramble and never choose it; Space
+        // and Enter on it say why; the arrows come back round to standing
+        await page.locator('[data-answer-mode] [role="radio"][aria-checked="true"]').focus();
+        await page.keyboard.press("Tab");
+        expect((await row(page)).focus, "Tab enters the group on the chosen card").toBe("standing");
+        await page.keyboard.press("ArrowDown");
+        s = await row(page);
+        expect([s.focus, s.standing, s.scramble], "an arrow reaches the scramble and does not choose it").toEqual(["scramble", "true", "false"]);
+        const prior = (await row(page)).raw;
+        await page.keyboard.press("Space");
+        await expect.poll(async () => (await row(page)).raw, { message: "Space on it says why, again" }).not.toBe(prior);
+        expect((await row(page)).note, "in the same words").toBe(NOTE);
+        await page.keyboard.press("Enter");
+        s = await row(page);
+        expect([s.focus, s.standing, s.scramble], "Space and Enter choose nothing").toEqual(["scramble", "true", "false"]);
+        await page.keyboard.press("ArrowDown");
+        s = await row(page);
+        expect([s.focus, s.standing, s.scramble], "the next arrow comes back to standing").toEqual(["standing", "true", "false"]);
+        await page.keyboard.press("ArrowUp");
+        s = await row(page);
+        expect([s.focus, s.standing, s.scramble], "and the other way, the same").toEqual(["scramble", "true", "false"]);
+      }
+      expect(await spied(page), "no event, no beat, no setting written").toEqual([]);
+      const after = await stored(page);
+      expect(after.stamps, "no setting's write stamp moved").toEqual(before.stamps);
+      expect(Object.keys(after.ls).filter((k) => after.ls[k] !== before.ls[k] && !/^bjj-neural-(sim|session|last)/.test(k)).filter((k) => /plan|start|scramble/i.test(k)),
+        "no stored key for the choice").toEqual([]);
+      expect(Object.keys(after.ls).filter((k) => !(k in before.ls)), "no new stored key").toEqual([]);
+    });
+  });
