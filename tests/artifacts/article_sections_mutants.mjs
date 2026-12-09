@@ -150,7 +150,10 @@ const mutants = [
   // claims (it reopens, its contrast, it hides while open) are killed at 1024, the widest viewport without the index.
   // RETIRED (U131 b2, HIDESEC2): question-label-does-nothing. A ✕-closed part leaves no label now; the label left is a one-landing take-away's, pinned by
   // index-reveal.spec.ts at 1152 (reads closed, and a press only ever opens).
-  ['index-role-after-name', sections, 'D-338 1440px', s => replace(s, 'indexTitle.textContent = role + " " + this.app.graphName(node);', 'indexTitle.textContent = this.app.graphName(node) + " · " + role;')],
+  // v1.395.0 (the sync's verifier, 9 Dec 2026): index-role-after-name made D-338's role-first heading name-first, and UXLAB #92 (v1.358.0)
+  // made the heading name-first itself, so its target was gone and it threw "Mutation target moved". Retired with its target; this
+  // control turns the new heading round (the seat first, the name after it), which the same test's "the name leads" must kill.
+  ['index-role-before-name', sections, 'D-338 1440px', s => replace(s, 'indexTitle.replaceChildren(this.app.graphName(node) + " ", element("em", { class: "ng-reader-role" }, word[0] + word.slice(1).toLowerCase()));', 'indexTitle.replaceChildren(element("em", { class: "ng-reader-role" }, word[0] + word.slice(1).toLowerCase()), " " + this.app.graphName(node));')],
   ['section-x-repaint', sections, 'floating contents owns.*dark', s => replace(s, '      if (s.toggle.getAttribute("aria-expanded") !== String(shown)) {', '      if (!s.part) s.toggle.replaceChildren(...faces(s.type, s.title));\n      if (s.toggle.getAttribute("aria-expanded") !== String(shown)) {')],
   ['toc-shifts-column', sections, 'contents and header targets at 1440x900', s => replace(s, 'free.center - parseFloat(art.style.width) / 2', 'free.center - parseFloat(art.style.width) / 2 - 100')],
   // U97 b: the fit is the free width now. The claim is unchanged: a tablet has no index over its article.
@@ -572,7 +575,9 @@ const mutants = [
   // v1.395.0: the index row's press goes nowhere (its section's scroll dropped): legend-search's mouse half at 1440x560, restored.
   ['index-press-goes-nowhere', 'legend-search.spec.ts', '1440x560, by mouse', s => replace(s, 'else if (section) this.scrollTo(section.card, section.toggle);', 'else if (section) {}')],
   // WINBAR1 (2026-11-11): the reader's measured answer "the bar falls under the grid" is what puts the bar away (claim 1 of winbar-fold).
-  ['winbar-under-unpublished', 'winbar-fold.spec.ts', '574x760', s => replace(s, 'this.barUnder = !!bar && bar.left < lane.right && bar.right > lane.left;', 'this.barUnder = false;')],
+  // v1.395.0 (the sync's verifier, 9 Dec 2026: "Mutation target moved" since UXLAB #35 read "under" against the grid's right edge,
+  // v1.358.0): retargeted onto that line, the mutation the same.
+  ['winbar-under-unpublished', 'winbar-fold.spec.ts', '574x760', s => replace(s, 'this.barUnder = !!bar && bar.left < free.center + grid / 2 && bar.right > lane.left;', 'this.barUnder = false;')],
   // WINBAR1: something that clips the article leaves its last section out of reach although the column runs to the edge (claim 3).
   ['winbar-last-section-clipped', 'winbar-fold.spec.ts', '768x1024', s => s, css => replace(css, '.ng-reader-article{position:relative;', '.ng-reader-article{max-height:2400px;overflow:hidden;position:relative;')],
   // HIDESEC2 (owner, U131 b2): one control per claim of hidden-sections.spec.ts, each red at its own assertion.
