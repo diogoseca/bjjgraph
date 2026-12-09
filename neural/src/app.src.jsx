@@ -7155,14 +7155,17 @@ class Component extends DCLogic {
         // the priced plan (`_practiceValueLanded`, round 2's M1). A touched session keeps its plan; the row's count never reads the
         // value. It used to build the whole plan here: one task of 1.1 to 1.3 s on a 4x-slowed phone (FLOW's weak spots scored
         // again, a deck having landed), and a tap waited for it (fix-plan-warmup); each of those plans again after any press
-        lazy: count ? 2 : 1, more, ready: () => {
+        // IN A TASK OF ITS OWN, all of it: `ready` runs inside the warm-up's last slice, which practice-order.spec.ts times ("no
+        // task of it runs over 50 ms" at 4x CPU), and reading the session (`_practiceTouched`: today's answers) there put this
+        // branch over it in 4 of 32 runs after dev's v1.395.0 merge, dev 0 of 10 (round 2)
+        lazy: count ? 2 : 1, more, ready: () => setTimeout(() => {
           const s = this._session;
           if (!s || !s.practice) return;
           if (!s.keys.length) this._refreshGameplanUI();
           // M1 first: a day one's More button is in view as it opens, and the priced plan it takes brings More's price with it
           else if (s.plan && s.plan.value && s.plan.value.status === "pending" && !s.morePending && !this._practiceTouched(s)) this._practiceValueLanded(s);
           else if (s.morePending || (s.moreSeen && s.plan && s.plan.morePrice)) this._practiceMoreLanded(s);
-        },
+        }, 0),
         // L2: the moves record and the seats its moves are asked at; never on "Multiple choice" (`_asksMoves`)
         ...(this._asksMoves() ? { moves: this.moves || {}, moveSeats: this._practiceSeatsAt.mseats, movesRev: this._movesRev || 0 } : {}) } });
     if (plan.orderStatus !== "ok" && this._orderBeat !== plan.orderStatus) { this._orderBeat = plan.orderStatus; this.fx("practice_order_fallback", { reason: plan.orderStatus }); }
