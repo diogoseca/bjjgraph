@@ -25418,8 +25418,8 @@ S1 first survived: at its step the nearest orb was the pair's own, so both rules
 where the pick's nearest orb is another node's, off its drawn shape. P4, P5 and P6, whose text the cap's line rewrote, are
 red again on the pulse and reduced-motion journeys.
 
-**Payload.** Eager gzip 396,522 B against dev's 395,455 B (v1.393.1's deploy log; dev's app is unchanged since), +1,067 B
-for the PR, of which HOVER6 is +304 B; 3,478 B of room. Deferred 580,963 B, unchanged. **Runs** (local, under the lock): hover-lights,
+**Payload.** Eager gzip 396,524 B against dev's 395,455 B (v1.393.1's deploy log; dev's app is unchanged since), +1,069 B
+for the PR, of which HOVER6 is +306 B; 3,476 B of room. Deferred 580,963 B, unchanged. **Runs** (local, under the lock): hover-lights,
 map-sleeps, seat-star, seat-star-coverage, map-names and esc-leaves-roll gave 169 passed, 3 skipped and 0 failed before the merge
 with dev v1.393.3. On the merged build, all 36 spec files that read the hover or a seat star gave 646 passed, 6 skipped
 and 0 failed.
