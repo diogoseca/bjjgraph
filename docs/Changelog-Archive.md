@@ -25096,6 +25096,175 @@ the feed's ten there.
 The fix measured in round 1 is one line, `created ||= published`, in lastmod.ts's git tier. It needs the owner's
 frozen-surfaces record.
 
+## v1.393.2 — The production deploy's change ping is accepted again: the key at the site root, the deployed diff as the URL list, and a refusal turns the job red (INDEXNOW1; 8 Dec 2026)
+
+**The fault, measured.** deploy.yaml's `indexnow` job ended "SUBMIT FAILED. Response: Forbidden, Reason: In case of key
+not valid" on every production deploy read, back to run 37591783268. On 7 Dec (run 47746508955) it sent 100 URLs, was
+refused, and the job was green. Three causes, all in the pinned `bojieyang/indexnow-action` v3 or in how it was used:
+1. The key file is committed under `source/quartz/static/`, which Quartz serves at /static/. On production
+   /static/<key>.txt answered 200 with the key. /<key>.txt, where the protocol looks when no keyLocation is named,
+   answered the site's 404 page (text/html). The action does take a `key-location`, but naming /static/ cannot work: "the
+   location of a key file determines the set of URLs that can be included with this key" (indexnow.org/documentation),
+   so a key under /static/ vouches only for /static/ URLs.
+2. The action's `failure-strategy` defaults to `ignore`: a refusal is a notice, and the job stays green.
+3. It submits the sitemap URLs whose lastmod is inside `since` (1 day), capped at `limit` (100). Since SITEMAP1 a
+   lastmod is the page's own last commit, and production is promoted weekly from a dev commit cut days earlier.
+   Measured with the build's own date walk (topo-order, combined merges, first seen, committer date):
+   - 7 Dec (c92a80bc6 over 91d4f8709): 690 changed pages; a 1-day window holds 0, 7 days 464, 8 days all 690.
+   - 30 Nov (91d4f8709 over 235db19a2): no page changed; 8 days hold 0, 14 days hold 1,122 unchanged ones.
+   - The 14 Dec candidate (6644f4317 over c92a80bc6): 475 changed, 465 of them dated more than a week before the
+     deploy; 8 days hold 10 of them beside 3 unchanged pages; 14 days hold all 475 beside 431 unchanged.
+   No date window tracks a promotion, so the URL list is now the deployed diff.
+
+**What ships.**
+- `scripts/regenerate_agent_discovery.py` copies the key file to the site root; the /static/ copy stays. Which committed
+  file is the key is one rule, `scripts/_indexnow.py`, shared with the submitter.
+- `scripts/indexnow_submit.py` (stdlib only) replaces the action. Its checks, in order:
+  - KEY;
+  - KEY_URL: GET the root key URL the submission names, which must answer 200 with the key, retrying for a minute;
+  - BASE: `--base auto`, the head commit of the newest successful deploy.yaml run on main other than this one, which
+    must be an ancestor of HEAD;
+  - SITEMAP;
+  - JOIN: every content .md at HEAD maps to a live sitemap URL through `quartz_page_path`, or is noindex;
+  - DIFF: the added and modified pages between BASE and HEAD;
+  - SUBMIT: in batches of at most 10,000; 200 and 202 pass, anything else fails.
+
+  The key is never printed, and an endpoint's answer is redacted.
+- deploy.yaml's `indexnow` job runs it: a full-depth checkout, plus `actions: read` for the base lookup. The key is no
+  longer written in the workflow.
+- A refused submission fails the job. The job runs after the site is live, so this blocks nothing. The run goes red, and
+  the next deploy's base (the last successful run) reaches back past it, so those pages are submitted again. A failure
+  rather than a warning, because the action's notice was in every one of those logs and nobody saw it.
+- deploy-dev.yaml: the preview never submitted and still does not (it has no IndexNow job). After its deploy it now runs
+  `--check-key-only` on wrangler's own deployment URL. So a build that loses the root copy goes red on the preview, a
+  week before production would find out.
+- `tests/bot_workflows_test.py` drops the action from its reviewed list.
+
+**Measured on real data.**
+- On production's live sitemap with the c92a80bc6 tree: JOIN 4,547 of 4,549 content pages. The other 2, Game Over and
+  Tree, are noindex.
+- DIFF over 91d4f8709 gives 690 URLs, equal to the walk.
+- The runs API's newest success is run 47746508955 at c92a80bc6.
+- Red proof: `--check-key-only` against production today fails KEY_URL with HTTP 404 (text/html).
+- On a full local build, the root copy is byte-identical to the committed key file. The headers and payload gates pass.
+  `check_census` moves exactly three build-census rows: files 15,836 to 15,837, `text_opaque` 4,613 to 4,614, and
+  `<root>` 30 to 31. Re-seeding them is the guarded `--update --content-receipt`, which is the orchestrator's.
+
+**Mutants, each red at its named test.** N1 to N13 in `tests/indexnow_submit.test.mjs`:
+- a refusal passes;
+- a key check on status only;
+- a /static/ keyLocation;
+- an unredacted answer;
+- every sitemap URL submitted;
+- noindex ignored;
+- a join that never fails;
+- this run as its own base;
+- no ancestor test;
+- one unbatched request;
+- check-key-only falling through;
+- a dry run that posts;
+- a key rule without its body test.
+
+N14 (the root copy deleted) is red in `tests/agent_discovery_test.py`. Not covered: the live runs API's filter
+semantics, checked by hand on 8 Dec.
+
+**Review round (same version).** The independent reader's verdict was MERGE AFTER FIXES, with no High. It found two
+Mediums, both unpinned claims at the centre of the PR, and ten Lows.
+- **M1, the wiring.** One line in a workflow could undo the PR with every script test green: `continue-on-error` or
+  `--dry-run` on the ping, or a preview that submits. `tests/indexnow_workflows.test.mjs` now reads every workflow
+  with PyYAML. Only deploy.yaml and deploy-dev.yaml may call the script, once each:
+  - the production call is the `indexnow` job's, after `deploy`, with no `if` and no `continue-on-error`;
+  - it reads exactly `--base auto` with no `--dry-run`, and keeps `actions: read`, GH_TOKEN and a full-history
+    checkout;
+  - the preview's only call is `--check-key-only`.
+  Sixteen mutants on a parsed copy are each named. Two more on the real files turned it red: `continue-on-error` on
+  the job, and `--check-key-only` deleted.
+- **M2, the resubmission.** "A red week is resubmitted" rested on `status=success` in a query no test read: the
+  reviewer dropped it and all 10 tests stayed green. The fake runs API now applies `branch`, `status` and `per_page`
+  as GitHub does. It lists a newer failed run and a newer run on another branch above the real base. Dropping either
+  filter turns the first test red (N15, N16).
+- **The Lows, all fixed:**
+  - **Redirects.** No request follows one. A 302 on the key URL (to /static/, say) and a 303 on the POST are failures;
+    urllib used to replay a POST as a body-less GET and print PASS (N17).
+  - **Retries.** A network error, a 429 and a 5xx are retried with doubling backoff on the runs API, the sitemap and
+    the POST. Then the run fails with one `FAIL` line, never a traceback, and a 429 is red once the retries are
+    spent (N18 to N20). Retries do not apply to a 403 or a 422.
+  - **The zero-pages guard is pinned** (N21).
+  - **`git ls-tree -z`.** A fixture page with a `"` in its name is quoted without it (N25).
+  - **JOIN's noindex rule is now the site's own.** It is the postprocessor contract's parse: one `noindex: true` line
+    in the leading frontmatter, a trailing comment allowed; a body line is text (N24).
+  - **One unjoinable page no longer blocks the week.** Up to three such pages (a draft, an ignored file name) each get
+    a warning annotation and are not submitted; a fourth fails (N22, N23).
+  - **The non-ancestor message says what is true:** usually an older run re-run after a newer one succeeded.
+  - **Wording.** CLAUDE.md's two lines now say the preview only checks its key, and deploy.yaml's header comment no
+    longer describes the old sitemap-driven action.
+  - **Credentials.** The ping's checkout keeps no token. The preview passes its deployment URL through `env:`.
+  - **Reading a red run.** The job comment says a red `indexnow` job means the site is live and the ping was refused
+    or unreachable; the deploy did not fail.
+- **Accepted, not fixed (L6).** Deleted and renamed-away pages are not submitted, although IndexNow asks for deleted
+  URLs too. The sitemap and the 301s still reach crawlers.
+- **Re-run after the fixes.** All 23 script mutants (N1 to N13 re-anchored, N15 to N25) are red at their named tests,
+  and every file was restored byte for byte. N7 is retired with the test it hit; N23 is its successor.
+- **The re-check said MERGE.** It found no High and no Medium, and asked for two nits:
+  - `timeout-minutes: 20` on the job, whose worst case is about 13 minutes;
+  - CLAUDE.md naming production as the deploy that runs Lighthouse CI, at line 573 and in §8's table row.
+  Its other Low (R1) was not changed. A changed page that cannot be joined is skipped for good on a green run, with
+  only a warning annotation to show it. That is the ruled policy, and the count is 0 today.
+
+**Not done.** Deleted pages are counted, not submitted. The first production run after this diffs from the deploy before
+it, whose ping was refused like every other: pages promoted before that were never accepted by IndexNow (search engines
+still read the sitemap). A one-off `--base <older sha>` run would cover them; not done without the owner's word.
+
+## v1.393.3 — `_redirects` is one order on every machine: the generator walks the content tree sorted (REDIR1; 9 Dec 2026)
+
+**The fault.** INDEXNOW1's guarded capture refused at `_redirects`. The local build and CI's build of the same commit
+wrote the same 1,807 lines, 141,269 bytes, in two orders. `scripts/regenerate_redirects.py` walked `rglob("*.json")`
+for the alias rules (since v1.27.1) and `rglob("*.md")` for the case rules (since v1.23.0), unsorted. `rglob` lists a
+directory in the filesystem's own order, a hash order on ext4: stable on one filesystem, different on another.
+- Local builds agree with each other (sha256 `c1db2265…`).
+- CI's builds agree with each other: dev's cf7972388, 6644f4317 and e76171105, and the PR, all `459c14b2…`.
+- The two differ, on 1,638 positions, lines 162 to 1,804. So this predates INDEXNOW1.
+
+**Why no visitor saw it.** Cloudflare files every exact rule in a map keyed by its source and consults it before any
+wildcard (`scripts/check_redirect_limits.py`, the pinned port), so the order of exact rules decides nothing unless a
+source repeats.
+- None is contested: 1,914 candidate sources.
+- 3 repeat, each with one target: two aliases each in Rear Naked Choke.json and Wrist Lock.json slugify alike, and De
+  La Riva Inversion Entry's alias repeats an authored rule, which always comes first.
+
+**What ships.**
+- One helper, `walk()`, sorts by the path's parts below the category directory (code-point order, no locale), and
+  both walks use it.
+- Only the ORDER of `_redirects` changes in the bytes CI deploys:
+  - against CI's previous file, 1,635 positions move, lines 162 to 1,804;
+  - the 161 authored exact rules (lines 1 to 161) and the 3 edge wildcards (lines 1,805 to 1,807) do not move;
+  - `static/redirect-fallback.json` is byte-equal (`be6a597e…`).
+
+**Measured** in process against base 3d9ba3830, into temp dirs, on five directory orders (the disk's own, reversed,
+three seeded shuffles):
+- **The old generator** writes 5 different files, and on this disk reproduces the local capture's bytes exactly.
+- **The new generator** writes one file, `0e6388ca…`, for all five orders.
+- **Unchanged against CI and local:**
+  - the same multiset of lines;
+  - the same loaded rule set: the static map source → (target, status), 1,804 rules, and the dynamic list in order, 3.
+- **INDEXNOW1 REDIRECTS' five-part rule** passes from CI's old bytes to the new ones.
+
+**Gated.** `tests/redirect_limits_test.py`, class `WalkOrder`, run by `test:units` through
+`tests/redirect_limits_py.test.mjs`:
+- **A fixture tree and the real tree**, each fed two directory orders through a wrapped `Path.rglob`. Each case
+  counts that the second order really differs (5,859 paths on the real tree) and asserts identical `_redirects` and
+  fallback bytes.
+- **The fixture holds one source two files claim with two targets.** Sorted, the first file in path order wins on
+  every disk.
+- **The unsorted walk is seeded in the test as the mutant** that tells the two feeds apart.
+- **Three mutants of the generator are each red at both tests:**
+  - `walk()` unsorted;
+  - only the alias walk unsorted;
+  - only the case walk unsorted.
+
+**Not done.** A source two files claim with two targets is still resolved silently, first in path order (0 today). The
+first-wins `seen` set does not report it.
+
 ## v1.394.0 — Hovering a node lights it as the selected node is lit (HOVER2), and a dashed pulse runs to it (HOVER3)
 
 **The asks.** The owner, 5 Dec 2026, on the v1.353.0 hover: "i dont see anything, maybe what you did was a miss, i was
