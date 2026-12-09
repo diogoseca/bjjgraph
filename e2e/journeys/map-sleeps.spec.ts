@@ -107,7 +107,7 @@ import { expect, test, type Page } from "@playwright/test"
  *     wakes the map), which `boot`'s first sleep does not: without that wait red 20 of 20 at --workers=1 (9 Dec 2026, at that
  *     window, dom 2 to 4); with it 20 of 20, twice, in two sessions. MWAKE (the landing leaves a waker running, a probe, built
  *     alone after a green control) red at the window after the release (dom 20).
- * 15. THE HOVER'S PULSE (HOVER3, v1.394.0) IS A WAKER BY NAME, `hoverpulse`: a mouse resting on a move of the page's position
+ * 15. THE HOVER'S PULSE (HOVER3, v1.399.0) IS A WAKER BY NAME, `hoverpulse`: a mouse resting on a move of the page's position
  *     (Mount's page) sends a dash every 2.6 s, THREE PER REST (HOVER6), then its way is drawn still and the map sleeps with the
  *     mouse on the node; each travels its whole way on frames of its own, the map ASLEEP between two and woken for the next by
  *     the pulse's own timer (`_due(t, "hoverpulse")`); once the mouse leaves, or the window loses focus, no pulse wakes it.
@@ -647,6 +647,7 @@ test.describe("the map sleeps when it is still (SLEEP1)", () => {
    *   X1  no cap (HOVER6, NG_HOVER_PULSES): a pulse every 2.6 s for ever     red at "three pulses per rest"
    *   X2  the window's blur ignored                                          red at "after the blur: no dash"
    *   O1  an element coming under a still mouse ignored (HOVER6 L3)          red at "under the box: no rest"
+   *   J1  the pulses' clock not carried (every move a new rest; HOVER7 R3)    red at "a jitter is no new rest"
    *   Measured on the build (3 runs): pulses at 0.36 to 0.38, 2.95 to 2.96 and 5.56 to 5.58 s after the rest, 43 to 54 frames
    *   each from k 0.01 to 0.99 (the longest step 0.05 s), 3 or 4 calm frames between two, then asleep; 3 `hoverpulse` wakes.
    */
@@ -700,6 +701,39 @@ test.describe("the map sleeps when it is still (SLEEP1)", () => {
     expect([((await stats(page)).woke.hoverpulse || 0) - w0, after.filter((f: any) => f.why === "hoverpulse").length], "no pulse woke the map after the leave, nor kept a frame going").toEqual([0, 0])
     expect(await page.evaluate(() => (window as any).__neural._lastHoverPulse)).toBeNull()
     await asleep(page, 10_000)
+    await fixedPoint(page)
+  })
+
+  // A 1 px JITTER ON THE NODE IS NO NEW REST (HOVER7, the reader's R3 of PR #511's re-check): every move rewrote the rest's
+  // time, and the pulses counted from it, so a hand that never quite stops (a trackpad, a mouse on a soft desk) began three
+  // more each time. The pulses now count from `_hover.pt`, carried while the hover stays on its node; leaving and coming back
+  // starts them again (the claim above, its leave). Jittered back and forth 1 px every 500 ms for 10 s, then still.
+  test("hoverpulse: a 1 px jitter on the node is no new rest: three pulses from the first, then the way still, and the map asleep once the mouse stops", async ({ page }) => {
+    const t = await mountMove(page)
+    await sampleFrames(page)
+    await asleep(page)
+    await page.mouse.move(t.x, t.y)
+    await expect.poll(() => page.evaluate(() => (window as any).__neural._lastHoverLit), { message: `premise: ${t.id} lit`, timeout: 2_000 }).toBe(t.idx)
+    const rest = await page.evaluate(() => (window as any).__neural._hover.pt)
+    const held: number[] = []
+    for (let i = 1; i <= 20; i++) {
+      await page.waitForTimeout(500)
+      await page.mouse.move(t.x + (i % 2), t.y)
+      held.push(await page.evaluate(() => { const a = (window as any).__neural; return a._hover ? a._hover.idx : -1 }))
+    }
+    expect(held, "premise: every jitter on the node").toEqual(held.map(() => t.idx))
+    const F: { now: number; k: number | null; lit: number; why: string | null }[] = (await page.evaluate(() => (window as any).__neural.__hp)).filter((f: any) => f.now >= rest)
+    const starts = F.filter((f, i) => f.k != null && f.k >= 0 && !(i > 0 && F[i - 1].k != null && F[i - 1].k! >= 0)).map((f) => +(f.now - rest).toFixed(3))
+    const late = F.filter((f) => f.now >= rest + 6.75)
+    test.info().annotations.push({ type: "measured", description: JSON.stringify({ node: t.id, pulseStarts: starts, framesAfterThird: late.length }) })
+    expect([F.length > 0 && F.every((f) => f.lit === t.idx), starts.length >= 2, late.length > 0],
+      `premise: the node lit throughout, its pulses drawn, and frames drawn after the third (the jitter's own wakes): ${JSON.stringify(starts)}`).toEqual([true, true, true])
+    expect([starts.filter((s) => s > 5.55 + 0.15).length, late.filter((f) => f.k != null && f.k >= 0).length, late.filter((f) => f.why === "hoverpulse").length],
+      `a jitter is no new rest: no pulse starts after the third, no dash after it, no frame the pulse kept going (starts ${JSON.stringify(starts)}, ${late.length} frames after the third)`).toEqual([0, 0, 0])
+    const w0 = (await stats(page)).woke.hoverpulse || 0
+    await asleep(page, 10_000)
+    expect([((await stats(page)).woke.hoverpulse || 0) - w0, await page.evaluate(() => { const a = (window as any).__neural, p = a._lastHoverPulse; return [a._lastHoverLit, p && p.path.length, p && p.k] })],
+      "the mouse still: asleep, the node still lit and its way drawn still, no wake by the pulse's name").toEqual([0, [t.idx, 2, null]])
     await fixedPoint(page)
   })
 

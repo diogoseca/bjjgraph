@@ -22,10 +22,12 @@ import { journey } from "../dsl"
  *   H3  the drawer's look on the bare map too (`NG_HOVER.drawerOnly` false)                  → "a resting mouse never…"
  *   H4  the light stays on the node the camera carried away (no 28 px test in `_hoverLit`)   → "the bare map…" (the camera step)
  *   H5  the pointer on the empty map keeps the last hover (`_updateHover`)                   → "the bare map…" (the leave step)
- *   H6  the light outlives its rule (`_hoverLit` without `_pressSelects`): NOT KILLED since dev v1.395.0's merge. Its pin read
- *       the light leaving as the drawer shut over a roll, which no longer lights; a rest keeps its `s` (false where a press selects
- *       nothing), and every way found for the rule to turn under a still mouse moves the camera (a deck's look flies it), so
- *       the 28 px test (H4) ends the light first. The re-check stays, as cheap as it is; no journey tells it apart.
+ *   H6  the light outlives its rule (`_hoverLit` without `_pressSelects`): no journey here tells it apart since dev v1.395.0's
+ *       merge (every way found for the rule to turn under a still mouse moves the camera, so the 28 px test, H4, ends the light
+ *       first); red in tests/hover_light.test.mjs, "the rule turned under a still mouse" (HOVER7, the reader's R6)
+ *   G1  in a label's star box, lit where a press selects another node (`_hoverLit` without the box's press pick `p`)
+ *       → "zoomed in… lit only where a press selects it", and tests/hover_light.test.mjs; L1o (HOVER6's rule back) → that and
+ *       "Mount's page…" (see the walk's own list)
  *   H7  the hovered node wears the selected node's mark                                      → "an article open…"
  *   H8  a pointer that is not a mouse lights (`_hoverLit` without `m`)                       → "a phone…"
  *   H9  the drawer open, during a roll, lights (`_pressSelects` with `deckShown`, as before PR #513's M2) → "the drawer open…"
@@ -271,20 +273,20 @@ type Fr = { k?: number; gap?: boolean; rest?: boolean; at?: number }
 /** THE PULSE AS THE FRAME DRAWS IT (HOVER3), read along the way `path` (node indices) where the edges pass and the pulse draw it
  *  (each node's STORED y): a point every 3 px of its stretches, clear of each orb on it (its drawn radius + 8 px) and of every
  *  name (12 px out), and per frame asked the brightest RGB sum of a 3x3 at each point, drawn off screen at THIS instant
- *  (`draw()` into a scratch canvas). The frames move only the mouse's rest time, which only the pulse reads while a node is
- *  lit (the name's 0.5 s rule yields to the light): `k`, the pulse k of its travel (0.1 to 0.9); `gap`, between two pulses;
+ *  (`draw()` into a scratch canvas). The frames move only the pulses' clock (`_hover.pt`, HOVER7: the rest, carried while the
+ *  hover stays on its node), which only the pulse reads: `k`, the pulse k of its travel (0.1 to 0.9); `gap`, between two pulses;
  *  `rest`, the instant the mouse came to rest (before the first). `at`: the frame drawn at that instant of the clock instead,
  *  for a map with no rest (the selected node's own edges change with the clock: compare two reads at the same instants). */
 const along = (page: Page, path: number[], frames: Fr[]) => page.evaluate(([path, frames]) => {
-  const a = (window as W).__neural, live = a.ctx, dpr = a.dpr || 1, h = a._hover, t0 = h ? h.t : 0, now0 = a.now
+  const a = (window as W).__neural, live = a.ctx, dpr = a.dpr || 1, h = a._hover, t0 = h ? h.pt : 0, now0 = a.now
   const W = a.W, H = a.H, sc = W / a.cam.vw, S = (q: W, y: number) => ({ x: W / 2 + (q.x - a.cam.cx) * sc, y: H / 2 + (y - a.cam.cy) * sc })
   const shots = (frames as W[]).map((fr) => {
     const c = document.createElement("canvas"); c.width = live.canvas.width; c.height = live.canvas.height
     const ctx = c.getContext("2d", { willReadFrequently: true })!
-    if (h) h.t = fr.k != null ? now0 - 0.35 - 2.6 - fr.k * 1.1 : fr.gap ? now0 - 0.35 - 2.6 - 1.8 : fr.rest ? now0 + 0.2 : t0
+    if (h) h.pt = fr.k != null ? now0 - 0.35 - 2.6 - fr.k * 1.1 : fr.gap ? now0 - 0.35 - 2.6 - 1.8 : fr.rest ? now0 + 0.2 : t0
     a.now = fr.at != null ? fr.at : now0
     a.ctx = ctx; ctx.save()
-    try { a.draw() } finally { a.ctx = live; ctx.restore(); a.now = now0; if (h) h.t = t0 }
+    try { a.draw() } finally { a.ctx = live; ctx.restore(); a.now = now0; if (h) h.pt = t0 }
     return { ctx, names: (a._lastNameBoxes || []).map((b: W) => ({ l: b.l, r: b.r, t: b.t, b: b.b })) }
   })
   a.draw()   // the real frame again on the live canvas, so what the page publishes is not a scratch frame's
@@ -431,7 +433,7 @@ test.describe("1440x900", () => {
   // first press on the map, bare OR on a place, only closes the drawer"). A press there selects nothing, so nothing lights
   // (`_pressSelects`, the one rule both ask). Until that merge this test read "lights the node at once", and a second one, "the
   // drawer shut again over a roll: the light goes with the drawer", read the light leaving; it went at the merge, its subject
-  // gone (nothing lit beside the drawer over a roll), and H6, the light outliving its rule, is red here instead.
+  // gone (nothing lit beside the drawer over a roll), and H9, the drawer open lighting, is red here instead.
   test("the drawer open, during a roll: a resting mouse lights nothing (a press there only closes the drawer), and the drawer's look follows as before", async ({ page }) => {
     const j = journey(page)
     await rolling(j)
@@ -546,27 +548,61 @@ test.describe("1440x900", () => {
     return out
   })
 
+  /** one step of a walk, as the page has it: the hover, the light the last frame drew, what a press HERE selects, asked as the
+   *  tap router asks it (its two calls: the pick again on the pointerup, `_updateHover`, then `_pressSelects`), and whether the
+   *  point is on the pair's own star button (a press there is the pair's own: its list menu) */
+  const stepAt = (page: Page, p: { x: number; y: number }, X: number) => page.evaluate(([p, X]) => {
+    const a = (window as W).__neural, keep = a._hover, h = keep ? keep.idx : -1, lit = a._lastHoverLit, f = a.focusIdx
+    const onStar = !!document.elementFromPoint(p.x, p.y)?.closest(`[data-seat-star="${X}"]`)
+    let press = -1
+    try { a._updateHover({ type: "pointerup", clientX: p.x, clientY: p.y, pointerType: "mouse" }); const i = a._hover ? a._hover.idx : -1; press = i >= 0 && a._pressSelects(i) ? i : -1 }
+    finally { a._hover = keep }
+    return { h, lit, press, onStar, f }
+  }, [p, X] as const)
+  type Step = Awaited<ReturnType<typeof stepAt>>
+  /** walk the mouse from `p0` to `p1` in `n` steps, a frame between (a real mouse gets frames), reading each step */
+  async function walkSteps(page: Page, j: J, p0: { x: number; y: number }, p1: { x: number; y: number }, n: number, X: number) {
+    const out: Step[] = []
+    for (let i = 1; i <= n; i++) {
+      const p = { x: p0.x + (p1.x - p0.x) * i / n, y: p0.y + (p1.y - p0.y) * i / n }
+      await page.mouse.move(p.x, p.y); await j.advance(16)
+      out.push(await stepAt(page, p, X))
+    }
+    return out
+  }
+  /** THE RULE (HOVER2; the orchestrator's ruling on the reader's R1 of the re-check, HOVER7): a node is lit only where a press
+   *  would select it, and the hovered one is, the focus aside; on the pair's star button the pair is lit (a press there is its) */
+  const agrees = (q: Step) => q.lit === (q.onStar ? q.h : q.press === q.h && q.h !== q.f ? q.h : -1)
+  const show = (S: Step[]) => S.map((q) => `${q.h}/${q.lit}/${q.press}${q.onStar ? "*" : ""}`).join(" ")
+
   /*
    * THE WAY TO A HOVERED PAIR'S STAR (HOVER6; the reader's M1 of PR #511). HOVER2 let any orb within the pick's 28 px win over
    * a label's star box where a press selects; the way from a pair's orb to its own star passes within 28 px of other orbs, the
-   * hover moved to one, and the label and its star went before the pointer arrived. Walked in 20 steps with a frame between
-   * (a real mouse gets frames), on the bare map zoomed in: lost for 29 of 30 pairs before the fix (dev: 0 of 30), and 2 of 7 on
-   * Mount's page (dev 1 of 7, Elbow Escape from Back, which this fix does not change). Now an orb wins only where the pointer is
-   * on its DRAWN shape (`_nodeHalfW`), and the star box carries the mouse's rest, so the pair stays lit on the way (L1).
+   * hover moved to one, and the label and its star went before the pointer arrived. Walked in 20 steps with a frame between, on
+   * the bare map zoomed in: lost for 29 of 30 pairs before the fix (dev: 0 of 30), and 2 of 7 on Mount's page (dev 1 of 7,
+   * Elbow Escape from Back, which this fix does not change). A hover from the pair's own orb keeps its box all the way; anywhere
+   * else an orb wins only on its DRAWN shape (`_nodeHalfW`).
+   * AND THE LIGHT AGREES WITH THE PRESS AT EVERY STEP (HOVER7, the re-check's R1): HOVER6 lit the pair anywhere in its box, so on
+   * a neighbour's orb in it a click selected the neighbour under the pair's light (the reader's probe: 14 of 21 steps). The box's
+   * hover now carries the press's own pick (`p`), and the pair is lit only where it is the pair, or on its star.
    *   S1  the old rule: any orb within 28 px wins                      → "arriving in its box from elsewhere"
    *   S3  no rest carried from the pair's own orb (the drawn-shape rule alone: lost 21 of 30) → "hovered at every step"
-   *   S2  the star box's hover unlit (L1: `_hoverLit` false for `star`)   → "lit at every step"
+   *   S2  the star's own button unlit                                    → "lit only where a press selects it" (the star step)
+   *   G1  the press pick (`p`) ignored                                    → "lit only where a press selects it" (Guillotine Setup lit
+   *       at three steps where a press selects another orb); "Mount's page…" stays green, its label held dark by the 28 px test
+   *   L1o HOVER6's rule back (G1, and the box lit anywhere in it)        → here, and "Mount's page…" (Ezekiel Choke from Mount lit
+   *       on its label, a press there selecting nothing)
    *   R1  `_hoverLit` without the ruleset mask (L2a)                     → "the ruleset flipped under a still pointer"
    * H12 ("zoomed in…", above) holds: a mouse ON an orb a star box reaches over lights that orb.
    */
-  test("zoomed in on the bare map: from a hovered pair's orb to its own star in 20 steps, the pair stays hovered and lit, and its star opens the list menu", async ({ page }) => {
+  test("zoomed in on the bare map: from a hovered pair's orb to its own star in 20 steps, the pair stays hovered, lit only where a press selects it, and its star opens the list menu", async ({ page }) => {
     const j = journey(page)
     await bare(page, j)
     await page.mouse.move(720, 450)
     for (let i = 0; i < 4; i++) { await page.mouse.wheel(0, -240); await j.advance(250) }
     await camAtRest(page, j)
-    // a pair whose straight way to its star passes within the pick's 28 px of another orb, off that orb's drawn shape: the way
-    // the old rule cut (read from the map's own geometry, `_nodeHalfW` at this frame's scale)
+    // a pair whose straight way to its star passes within the pick's 28 px of another orb, off that orb's drawn shape (the way the
+    // old rule cut), and with a neighbour's orb inside its box whose centre the pick gives to that neighbour (the stop)
     let got: W = null
     const tried: string[] = []
     for (const o of (await pairOrbs(page)).slice(0, 20)) {
@@ -575,47 +611,92 @@ test.describe("1440x900", () => {
       const st = page.locator(`[data-seat-star="${o.idx}"]`)
       if (!(await st.count())) { tried.push(`${o.t}: no star`); continue }
       const b = (await st.boundingBox())!, s = { x: b.x + b.width / 2, y: b.y + b.height / 2 }
-      // a step inside the pair's own star box where the pick's nearest orb within 28 px is another's, off its drawn shape
-      const cut = await page.evaluate(([o, s]) => {
-        const a = (window as W).__neural, rect = a.canvas.getBoundingClientRect(), sc = a.W / a.cam.vw, me = a.nodes[o.idx]
+      const geo = await page.evaluate(([o, s]) => {
+        const a = (window as W).__neural, rect = a.canvas.getBoundingClientRect(), sc = a.W / a.cam.vw, me = a.nodes[o.idx], f = a.focusIdx
         const box = (a._seatStarAnchors || []).find((q: W) => q.idx === o.idx)
         if (!box) return null
-        for (let i = 1; i <= 20; i++) {
-          const px = o.x + (s.x - o.x) * i / 20, py = o.y + (s.y - o.y) * i / 20, x = px - rect.left, y = py - rect.top
-          if (!(x >= box.roleX - 36 && x <= box.x + 22 && Math.abs(y - box.y) <= 22)) continue
-          // the NEAREST orb within 28 px (the pick's own choice) is another node's, and the point is off its drawn shape
-          let best: W = null, bd = 28
-          for (const n of a.nodes) {
-            if (!a.rsAllowsIdx(n.idx)) continue
-            const d = Math.hypot(rect.left + a.W / 2 + (n.x - a.cam.cx) * sc - px, rect.top + a.H / 2 + (a._LY(n) - a.cam.cy) * sc - py)
-            if (d < bd) { bd = d; best = n }
-          }
-          if (best && best.idx !== o.idx && best.idx !== me.pi && bd > a._nodeHalfW(best, sc, a._nodeK, a._lodK, true)) return { t: best.t, x: px, y: py }
+        const inBox = (px: number, py: number) => { const x = px - rect.left, y = py - rect.top; return x >= box.roleX - 36 && x <= box.x + 22 && Math.abs(y - box.y) <= 22 }
+        const at = (n: W) => ({ x: rect.left + a.W / 2 + (n.x - a.cam.cx) * sc, y: rect.top + a.H / 2 + (a._LY(n) - a.cam.cy) * sc })
+        const nearest = (px: number, py: number) => { let best: W = null, bd = 28; for (const n of a.nodes) { if (!a.rsAllowsIdx(n.idx)) continue; const q = at(n), d = Math.hypot(q.x - px, q.y - py); if (d < bd) { bd = d; best = n } } return { best, bd } }
+        let cut: W = null
+        for (let i = 1; i <= 20 && !cut; i++) {
+          const px = o.x + (s.x - o.x) * i / 20, py = o.y + (s.y - o.y) * i / 20
+          if (!inBox(px, py)) continue
+          const { best, bd } = nearest(px, py)
+          if (best && best.idx !== o.idx && best.idx !== me.pi && bd > a._nodeHalfW(best, sc, a._nodeK, a._lodK, true)) cut = { t: best.t, x: px, y: py }
         }
-        return null
+        let stop: W = null
+        for (const n of a.nodes) {
+          if (n.idx === o.idx || n.idx === me.pi || n.idx === f || !a.rsAllowsIdx(n.idx)) continue
+          const q = at(n)
+          if (inBox(q.x, q.y) && document.elementFromPoint(q.x, q.y) === a.canvas && nearest(q.x, q.y).best?.idx === n.idx) { stop = { idx: n.idx, t: n.t, x: q.x, y: q.y }; break }
+        }
+        return { cut, stop }
       }, [o, s] as const)
-      if (!cut) { tried.push(`${o.t}: way clear`); continue }
-      got = { o, s, cut }; break
+      if (!geo?.cut) { tried.push(`${o.t}: way clear`); continue }
+      if (!geo.stop) { tried.push(`${o.t}: no neighbour's orb in its box`); continue }
+      got = { o, s, ...geo }; break
     }
-    expect(got, `premise: a hovered pair whose way to its star passes within 28 px of another orb (${tried.join(" · ")})`).not.toBeNull()
+    expect(got, `premise: a hovered pair whose way to its star crosses another orb's pick, with a neighbour's orb in its box (${tried.join(" · ")})`).not.toBeNull()
     const { o, s } = got
-    const steps: number[][] = []
-    for (let i = 1; i <= 20; i++) {
-      await page.mouse.move(o.x + (s.x - o.x) * i / 20, o.y + (s.y - o.y) * i / 20); await j.advance(16)
-      steps.push(await page.evaluate(() => { const a = (window as W).__neural; return [a._hover ? a._hover.idx : -1, a._lastHoverLit] }))
-    }
-    const at = `${o.t}, past ${got.cut.t}: ${JSON.stringify(steps)}`
-    expect(steps.map((q) => q[0] === o.idx), `hovered at every step (${at})`).toEqual(steps.map(() => true))
-    expect(steps.map((q) => q[1] === o.idx), `lit at every step (${at})`).toEqual(steps.map(() => true))
-    // a pointer ARRIVING at that step from elsewhere (not from the pair's orb: no rest carried) is in the pair's box, off the
+    const S = await walkSteps(page, j, o, s, 20, o.idx)
+    const at = `${o.t}, past ${got.cut.t} (hover/lit/press, * on the star): ${show(S)}`
+    expect(S.map((q) => q.h === o.idx), `hovered at every step (${at})`).toEqual(S.map(() => true))
+    expect(S.map(agrees), `lit only where a press selects it, at every step (${at})`).toEqual(S.map(() => true))
+    expect([S.some((q) => q.lit === o.idx && !q.onStar), S.some((q) => q.press !== o.idx && !q.onStar), S[S.length - 1].onStar],
+      `premise: the walk lit the pair on its orb, crossed steps where a press selects another or nothing, and ended on its star (${at})`).toEqual([true, true, true])
+    // a pointer ARRIVING at the cut from elsewhere (not from the pair's orb: no rest carried) is in the pair's box, off the
     // other orb's drawn shape: the box keeps its pair (the drawn-shape rule; the app's own picker, as a move there runs it)
     expect(await page.evaluate((p) => {
       const a = (window as W).__neural, keep = a._hover
       try { a._hover = null; a._updateHover({ type: "pointermove", target: a.canvas, clientX: p.x, clientY: p.y, pointerType: "mouse" }); return a._hover ? a._hover.idx : -1 } finally { a._hover = keep }
     }, got.cut), `arriving in its box from elsewhere, off ${got.cut.t}'s drawn shape: still ${o.t}`).toBe(o.idx)
+    // ...on from the star to the neighbour's orb in the box, and stopped there: the pair keeps the hover (its name and star stay),
+    // nothing is lit, and a press there selects the neighbour
+    const T = await walkSteps(page, j, s, got.stop, 8, o.idx)
+    const end = T[T.length - 1], at2 = `${o.t} to ${got.stop.t}: ${show(T)}`
+    expect(T.map(agrees), `lit only where a press selects it, on to the neighbour (${at2})`).toEqual(T.map(() => true))
+    expect([end.h, end.lit, end.press], `stopped on ${got.stop.t}'s orb in ${o.t}'s box: the pair hovered, nothing lit, a press selects ${got.stop.t} (${at2})`).toEqual([o.idx, -1, got.stop.idx])
+    await walkSteps(page, j, got.stop, s, 8, o.idx)
     await j.clickByMouse(`[data-seat-star="${o.idx}"]`, "the hovered pair's star")
     await expect(page.locator("[data-list-picker]"), "its list menu opens").toBeVisible()
     expect(await page.evaluate(() => (window as W).__neural._pickAnchor?.getAttribute("data-seat-star")), "...for that pair").toBe(String(o.idx))
+  })
+
+  test("Mount's page (a board held): on the way to a pair's star the label, no orb in reach, lights nothing (a press there would close the page)", async ({ page }) => {
+    const j = journey(page)
+    await mountArticle(page, j)
+    let got: W = null
+    const tried: string[] = []
+    for (const o of await pairOrbs(page)) {
+      await page.mouse.move(5, 5); await j.advance(600)
+      await page.mouse.move(o.x, o.y); await j.advance(100)
+      const st = page.locator(`[data-seat-star="${o.idx}"]`)
+      if (!(await st.count())) { tried.push(`${o.t}: no star`); continue }
+      const b = (await st.boundingBox())!, s = { x: b.x + b.width / 2, y: b.y + b.height / 2 }
+      // a step of its way, off its star, where the app's own pick (a press's pointerup) finds no orb in reach
+      const bare = await page.evaluate(([o, s]) => {
+        const a = (window as W).__neural, keep = a._hover
+        try {
+          for (let i = 1; i <= 20; i++) {
+            const x = o.x + (s.x - o.x) * i / 20, y = o.y + (s.y - o.y) * i / 20
+            if (document.elementFromPoint(x, y)?.closest("[data-seat-star]")) continue
+            a._updateHover({ type: "pointerup", clientX: x, clientY: y, pointerType: "mouse" })
+            if (!a._hover) return i
+          }
+          return 0
+        } finally { a._hover = keep }
+      }, [o, s] as const)
+      if (!bare) { tried.push(`${o.t}: an orb in reach the whole way`); continue }
+      got = { o, s }; break
+    }
+    expect(got, `premise: a hovered pair on Mount's page whose way to its star crosses its label with no orb in reach (${tried.join(" · ")})`).not.toBeNull()
+    const { o, s } = got
+    const S = await walkSteps(page, j, o, s, 20, o.idx)
+    const at = `${o.t} (hover/lit/press, * on the star): ${show(S)}`
+    expect(S.map((q) => q.h === o.idx), `hovered at every step (${at})`).toEqual(S.map(() => true))
+    expect(S.some((q) => q.press === -1 && !q.onStar), `premise: a step on its label with no orb in reach, where a press would close the page (${at})`).toBe(true)
+    expect(S.map(agrees), `lit only where a press selects it, at every step (${at})`).toEqual(S.map(() => true))
   })
 
   test("the ruleset flipped under a still pointer: the hovered node it no longer draws is no longer lit", async ({ page }) => {

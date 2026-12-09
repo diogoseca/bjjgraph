@@ -25773,7 +25773,7 @@ before this round, and fixed or recorded); what they found closes each finding's
   open. Figures, unchanged against 55a37d1fa: eager 395,776 B gzip, deferred 583,080 B raw (its ceiling), first hand 448,163 B,
   core 415,093 B; CLAUDE.md 39,592 (dev's), docs/Neural.md 74,015.
 
-## v1.394.0 — Hovering a node lights it as the selected node is lit (HOVER2), and a dashed pulse runs to it (HOVER3)
+## v1.399.0 — Hovering a node lights it as the selected node is lit (HOVER2), and a dashed pulse runs to it (HOVER3)
 
 **The asks.** The owner, 5 Dec 2026, on the v1.353.0 hover: "i dont see anything, maybe what you did was a miss, i was
 referring to the highlight of the current node, like the bloom around it and edges that light up" (a hover lit nothing
