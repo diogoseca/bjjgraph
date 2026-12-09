@@ -19,10 +19,11 @@ import { journey } from "../dsl"
  *   2. a mouse press on ≡ held across the landing opens the list (1440x900)
  *   3. a mouse press on the open card's Show held across the landing shows the answer, and the session keeps its rows: the
  *      press touched it (1440x900)
- * MUTANTS (built into the bundle, run against this file under the lock; each red on the named test, the file restored):
+ * MUTANTS (9 Dec 2026: built into the bundle, run against this whole file under the lock, the file restored byte for byte):
  *   LA  a landing with a card open draws the whole page again (`_practiceAppend`: `s.list &&` back)      → 1 (both sizes)
+ *       (and tests/practice_page.test.mjs, R409: "in place, its card open")
  *   LB  an element's blur lifts the press latch again (the window's capture `blur` releases on any target) → 3
- *   dev 64f06db2e (both)                                                                                   → 1, 2, 3
+ *   dev 8001486ec, the two together                                                                      → 1 (both sizes), 2, 3
  * NOT COVERED: a touch held across the landing (a hold of seconds is a long press, not a tap; the probe's 150 ms taps
  * straddling a released landing answered 6 of 6 on dev already); LA alone leaves 2 green (the latch then owes the landing to
  * the press) and LB alone leaves 2 green (≡ is kept in place): 2 is red only with both, as on dev.

@@ -26150,3 +26150,70 @@ button. Both layers stay.
 minutes): hover-lights 16 of 16, map-sleeps 28 of 28; the other 35 files that read the hover, a seat star or `_pressSelects`:
 629 passed, 9 skipped, 0 failed. The Mount's-page walk first failed its premise: Elbow Escape from Back had an orb in reach the
 whole way. It now picks a pair whose way crosses its label with nothing in reach.
+
+## v1.399.2 — A plan landing with a card open draws Practice again in place, and a mouse press holds the landing until its click (PLAN3; 9 Dec 2026)
+
+**The red.** Dev's own full run on v1.398.0 (64f06db2e) went red in gameplan-study-live.spec.ts :126, ≡ "not attached to the
+DOM" at the spec's `hit()` hop to the list; the re-run passed it; the hover PR's run (on the same dev) went red on :126, :219
+and :240 the same way. 4 reds in 3 runs of the file on CI.
+
+**Classified first (app × spec), by a real-time probe** (scratch: plan3/probe-taps.spec.ts; the study spec's own setup, the
+Mount review debt, the planner loaded first; CDP CPU 4x from the press on, no clock pumping):
+- the trace: PLAN2's value landing (`ready` → `_practiceValueLanded` → `_practiceAppend` with the plan taken back →
+  `renderSession`) came 1 to 9 s after the open (390x631: 2.4 to 4.7 s; 1440x900: about 9 s at 4x, 2 s at 1x) and made the
+  whole page again: Session details, the button and the refresh in `_masterSkeleton`, ≡ in `_masterMode`, 70 to 400 ms apart
+  inside one long task;
+- held presses, the landing let go mid-press (the "straddle"): a MOUSE press on ≡ lost its click 6 of 6 (1440x900): the latch
+  that owes a landing to a press in flight (`_panePress`) was false right after the press, because the press's own focus move
+  fired an element's `blur`, and the latch's lifters listen for `blur` in the window's capture phase, where every element's
+  blur passes (v1.230.1 added it for the window's blur). A FINGER moves focus at its click: 6 of 6 answered;
+- 100 ms taps spread over the landing window: 0 of 24 lost on dev, none of them straddling the landing; on e572de552 (before
+  PLAN2) 0 of 24 lost and ≡ never replaced: nothing drew the page again after the open.
+Verdict: APP FAULT (a mouse press on ≡ held across the landing is lost); the spec's multi-step read (visible, enabled, scroll,
+the point's element) meets the same redraw with no press at all, which is why CI saw it first.
+
+**The fix.**
+- `_practiceAppend`: a plan landing on the page draws it in place whenever the page is on screen: DRAW2's refill (v1.300.1,
+  until now only on the list as it opened) with a card open too, the card opened again by `_practiceReopen` (the L2 block
+  `_renderPractice` had, now one helper for both draws). ≡, the button, the belt, Belt lessons, More new cards and Session
+  details stay the elements they were; the session's cards, the queue and "Why these decks?" are drawn again.
+- the press latch's `blur` lifter releases on the window's own blur only.
+
+**The journey** (e2e/journeys/practice-landing-press.spec.ts, new). Its first draft booted the order fixture and went red at its
+premise on dev: that player's plan never prices a value (`value.status` "unused"), so no landing comes. It now opens on the
+study spec's own player (a fresh record, two Mount cards due today, the planner loaded first), measured first: the value is
+"pending" at the open in all four cases (both sizes, moves known or not); a fresh player opens on the cloze, so the journey
+marks the plan's moves known (`knowsPlanMoves`) and answers classic, for a card with its Show. A held press ends on the
+landing itself: a count on `_practiceValueLanded` that calls straight through (no rail, no clock).
+- dev 8001486ec: 4 of 4 red, each at its claim (all six controls new elements at both sizes; no list; no answer)
+- the fix: 4 of 4 green
+
+**The study file, 20 times a size** (gameplan-study-live.spec.ts, 4 tests, `--repeat-each=20`, local, under the shared lock):
+
+| tree | 1440x900 (mouse) | 390x631 (touch) |
+|---|---|---|
+| e572de552 (before PLAN2), x10 | 0 of 40 red | (not run) |
+| dev 64f06db2e (PLAN2) | 63 of 80 red (:126 17, :219 13, :240 18, :254 15; 40 "reachable" false at :39, 23 "not attached" at the scroll) | 1 of 80 red (:254, "not attached") |
+| the fix (on dev 8001486ec) | 0 of 80 red | 0 of 80 red |
+
+A detached element measures a zero rect, so "reachable" false at :39 is the same redraw as "not attached" one step later.
+
+**Nearest files on the fix** (the latch, the redraw or ≡: plan-start-standing, practice-card-first, practice-tap-plan,
+practice-order, practice-mix: 66 passed, 1 skipped by the spec's own rule at 390 touch; practice-page,
+share-list-hydration-press, share-mobile, master-cloze, session-scroll, master-list, map-cloze-place: 119 passed). Units:
+practice_page, gameplan_study_host_app, page_listeners, gameplan_runtime, hover_light: 50 of 50. The unit harness stubbed
+`renderSession` alone as the page's layout, so 15 practice_page tests met the real `_practiceRefill` on a stub list
+(`s.rows.replaceChildren is not a function`): the harness now stubs the in-place draw as a layout too, and R409's
+"laid out again, once" also reads that it was in place.
+
+**Mutants** (scratch plan3/mutants_p3.py: each built into the bundle and run against the whole journey, the file restored byte
+for byte after each (cmp), the clean bundle rebuilt last, rc 0):
+
+| mutant | the journey | units |
+|---|---|---|
+| LA: a landing with a card open draws the whole page again (`s.list &&` back) | 1 red at both sizes; 2 and 3 green | practice_page R409 "laid out ... once" in place: red (1 of 16) |
+| LB: an element's blur lifts the press latch (the window's capture `blur` on any target) | 3 red; 1 and 2 green | (not run) |
+| dev 8001486ec (both) | 1 (both sizes), 2 and 3 red | |
+
+2 is red only with both faults, as on dev: with LA alone the latch owes the landing to the press, which lands first; with LB
+alone ≡ is kept in place.

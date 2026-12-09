@@ -7720,7 +7720,9 @@ class Component extends DCLogic {
       // DRAW2: on the list as it opened (nothing open), in place: its drawn rows are kept; a card open is drawn again (L2), in
       // place too since PLAN3 (v1.399.2): `renderSession` made the whole page again, so ≡, the button, the belt, Belt lessons,
       // More new cards and Session details were new elements under the player (PLAN2's value landing, 1 to 9 s after a review
-      // day's open at 4x CPU, took ≡ from under a mouse press). The page is drawn whole only when it is not on screen
+      // day's open at 4x CPU, took ≡ from under a mouse press). The page is drawn whole only when it is not on screen. Pinned by
+      // e2e/journeys/practice-landing-press.spec.ts ("the value landing keeps the page's controls", both sizes) and
+      // tests/practice_page.test.mjs (R409, "in place, its card open")
       if (s.rows?.isConnected) this._practiceRefill(s); else this.renderSession();
     } else {
       for (const k of order) if (keys.has(k) && !s.keys.includes(k)) s.keys.push(k);
