@@ -26150,3 +26150,42 @@ button. Both layers stay.
 minutes): hover-lights 16 of 16, map-sleeps 28 of 28; the other 35 files that read the hover, a seat star or `_pressSelects`:
 629 passed, 9 skipped, 0 failed. The Mount's-page walk first failed its premise: Elbow Escape from Back had an orb in reach the
 whole way. It now picks a pair whose way crosses its label with nothing in reach.
+
+## v1.399.1 — legend-search reads the win bar's decision with its premise from one frame; map-sleeps' hand premise is bounded (LEGEND1; 9 Dec 2026)
+
+**The red.** Dev 64f06db2e's e2e-full, shard 2 re-run: legend-search.spec.ts:85 at 768 by touch, red at :102, "past the
+key's 3 s the win bar stays", received away and hidden. PR #513's reader had classified it (L-R3-2): WINBAR1 putting the
+bar away under the reader's column once a page is up, read by a claim that never re-read "the map alone".
+
+**Measured on dev's own build, 768 by touch (a scratch probe).**
+- **No app fault:** no read found the bar away while `_mapAlone()` was true (every probe read asserts it; 0 fired).
+- **At the :102 read the map is not alone, even unloaded.** The opening's card and article are on screen at 3.2 s in
+  every run, with the bar under the column. The bar still showed only because its decision (`updateUiShift`, at the top
+  of a frame) follows a page that came up by wall time one frame later.
+- **CI's red, by its mechanism:** a wall-time pause before the last pump (a loaded runner's gap between two evaluates)
+  lets the page come up first. Dev's read is then red with CI's exact values, 4 of 4; the fix is green, 4 of 4.
+- **The reader's fix as worded is red every time here.** Reading `_mapAlone()` beside the bar pairs a page-up premise
+  with the stale decision.
+
+**What ships (spec-only).**
+- **`barRead`** pumps one frame, then reads three things in ONE evaluate: the decision, "the map alone" and "under the
+  column". It reads the visibility 0.7 s later.
+  - The map alone: the bar STAYS (M3).
+  - A page up: WINBAR1 decides, away exactly where the bar falls under the column. At 1440 it never falls under the
+    column (asserted as a premise), so the 1440 read still demands that the bar stays.
+- **Both messages** carry "past the key's 3 s the win bar stays", the M3 mutant row's claim. No retry; no wait beyond the
+  one frame.
+- **Each run prints which branch ran.** In every run since, both widths took the page-up branch.
+- **`handSettles`** (map-sleeps) is bounded: from the hand first settled to the end of its quiet second takes at most
+  3,000 ms (L-R3-1). Measured 1.00 to 2.26 s over 25 calls, unloaded and loaded, on both builds.
+
+**Coverage kept: PR #513's M3 mutant (the bar away with the key).**
+- **The runner's row** is killed at its claim (1440, :102).
+- **At 768** the :102 read takes the page branch and passes; the free-roam claim "the map alone keeps the win bar" kills it.
+- **At 1440 the free-roam claim kills it too.** Shown in a proof-only copy with the two earlier reads made soft.
+
+**20 runs at 768 by touch under load** (map-cloze-place looping beside it), on the merged build:
+- dev's spec: 20 of 20 green; the branch's: 20 of 20 green, every run on the page-up branch. **The local load did not
+  reproduce CI's red,** so these counts show no regression, not the fix. The red is reproduced by its mechanism instead
+  (the wall-time pause above): dev's read red 4 of 4, the fix green 4 of 4.
+- map-sleeps under the same load: 28 of 28 green, the bound's premise held in every call.

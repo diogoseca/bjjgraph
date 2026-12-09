@@ -27,6 +27,8 @@ import { expect, test, type Page } from "@playwright/test"
  *     else in them waits for it. The stock claim was green 20 of 20 at --workers=1 on 6b1d4214c's build and every window of the
  *     stock file opened on a settled hand (probed), so it is a premise for a slower machine; with it 20 of 20. A mover that wakes
  *     the map more than once a second (M14's 23 wakes in 1.5 s) now goes red at that premise, not at the window (not re-run).
+ *     The premise is bounded (LEGEND1): the quiet second must end within 3 s of the hand first settling, so a mover the hand
+ *     starts cannot run on for most of the 20 s and still pass (1.0 to 2.3 s measured, loaded and unloaded).
  *       M0   `_frameFn` never sleeps                                          red at the boot's wait for sleep
  *       M13  the pulses on the wall clock (they move between the slept frame and the forced one)
  *                                                                             red at "the sleeping map is the map"
