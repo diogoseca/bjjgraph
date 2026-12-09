@@ -25887,7 +25887,12 @@ was aimed at; the journey now reads what a press chose before what it says, and 
   technique for now" when the list runs out first; "That is every technique your comparison ranked" for a comparison).
 - **One more fault, found by measuring M2:** `ready` handed both landings their plan INSIDE the warm-up's last slice (`_afterPress`
   runs its job at once), the long task fix-plan-warmup took out: an early press's last slice 327 to 370 ms at 4x. Both now run
-  in a task of their own (setTimeout 0): the warm-up's longest slice is 10 to 37 ms.
+  in a task of their own (setTimeout 0): the warm-up's longest slice is 10 to 37 ms. After dev's v1.395.0 merge practice-order's
+  bound on it ("no task of the warm-up runs over 50 ms", 4x CPU) read over in 4 of 32 runs on this branch (51 to 59 ms), dev 0
+  of 10 in a paired turn. `ready` itself still read the session inside that slice (`_practiceTouched`, today's answers), so its
+  whole body now runs in a task of its own too, and nothing of the app's runs in a timed slice. Paired again, 20 runs each,
+  sliceMax printed: this branch 25 to 48 ms, 0 of 20 over; dev's own neural/src at e572de552 23 to 55 ms, 2 of 20 over (52 and 55 ms). The bound sits in the tail of
+  both at this box's load; dev's gate, not changed here.
 - **Measured (4x CPU, gi, 390x631, the review-day fixture, three runs each; scratch probe, in-page):** the press's own task 135 to
   170 ms (round 1: 397 to 466 ms, the solve inside it), no solve in it; pressed before the price, the ten rows land 1.6 s after
   the press. The longest task in the 2.5 s after the press: 398 to 503 ms. It is NOT the press and not a solve: Chrome's
@@ -25903,4 +25908,16 @@ was aimed at; the journey now reads what a press chose before what it says, and 
   in the unit and at "the deck it opened says why", both; L10R (a later plan promising standing after a failure) and L1R
   (`canPrice` ignored) red in the unit; L7R (a second press writes the same line) red in the unit and at "a second press says it
   again", both; L9R (no stop words) red in the unit and at "it says why it stops" (mouse; the touch size skips that test); M4T
-  as above. The press-before-price and one-answer tests ran three times at both sizes, 12/12.
+  as above. The press-before-price and one-answer tests ran three times at both sizes, 12/12. On the merged tree (dev's
+  v1.395.0 in): M1R and M1T red again at the same assertions, both sizes; SB (unfolding the shelf no longer spends card first)
+  red at practice-card-first R1-1 at 390x631 ("Element is not attached to the DOM": card first opened a card under the
+  journey's press), its 1440 size green as expected (More's price lands before the fold there). LT (both landings back inside
+  `ready`) was red at practice-order's slices bound (472 and 467 ms) until `ready` moved out of the slice whole; it cannot be
+  now, so it is retired with the claim it pinned. RO (the re-open) and AC (the press listener) went with their code.
+- **Runs on the merged tree (local, under the build lock, in turns of at most 20 minutes):** the 11 files the sweep found red
+  and the round's own, 162 passed, 1 skipped by design, 1 red (the slices bound, above); the 13 other journey files that call
+  `startMaster` or `masterList`, 211 passed; the generated mid-locked-rows-inert, 1 passed; units 2,236 with one red, LEAK1's
+  listener gate (tests/page_listeners.test.mjs, new from dev) on the press listener, fixed through `_on` and then removed with it.
+- **Bytes, on dev v1.395.0 merged in:** deferred raw 586,531 B, +3,451 on dev's 583,080 (gameplan.js 75,499 -> 77,527, settings-ui.js
+  29,191 -> 30,614), the ceiling stepped to it in its own commit (13,469 B remain of the owner's 600,000); eager neural.js +2,363 B
+  raw, eager gzip 396,387 B (3,613 B under the action line); the build census's app rows re-seeded in their own commit.
