@@ -22,7 +22,11 @@ import { expect, test, type Page } from "@playwright/test"
  * goes red, as measured on 8 Dec (scratch/shared/sleep/mutants.py, every mutant's own run):
  *  1. ASLEEP AT REST, AND THE SLEEPING MAP IS THE MAP: after the boot no frame is drawn for 1.5 s of real time, and a frame
  *     forced then is, pixel for pixel, the canvas that was left. A mover that forgot to say it moves would differ there: the
- *     general gate for every animation the inventory might have missed, here on the boot's own board.
+ *     general gate for every animation the inventory might have missed, here on the boot's own board. Its window, and the first
+ *     of "due", `_again` and 13, opens once the page's own hand has settled (`handSettles`, 14's premise; 9 Dec 2026): nothing
+ *     else in them waits for it. The stock claim was green 20 of 20 at --workers=1 on 6b1d4214c's build and every window of the
+ *     stock file opened on a settled hand (probed), so it is a premise for a slower machine; with it 20 of 20. A mover that wakes
+ *     the map more than once a second (M14's 23 wakes in 1.5 s) now goes red at that premise, not at the window (not re-run).
  *       M0   `_frameFn` never sleeps                                          red at the boot's wait for sleep
  *       M13  the pulses on the wall clock (they move between the slept frame and the forced one)
  *                                                                             red at "the sleeping map is the map"
@@ -185,6 +189,30 @@ async function staysAsleep(page: Page, ms = 1500) {
   expect(s1.asleep).toBe(true)
 }
 
+/** THE PAGE'S OWN HAND SETTLES FIRST (the sync's verifier, 9 Dec 2026), a premise before a test's first window at rest: `boot`
+ *  returns on the map's first sleep, and the page's hand can still be arriving then: its win chances land (the value line's sort
+ *  press goes), and its choice cards' films are approved two at a time, each thumbnail's request aborted by the hermetic route
+ *  (the image hidden). Each is a DOM change and wakes the map, as it must, so a window opened on them goes red: claim 14's red
+ *  20 of 20 at --workers=1 on 10e498941's build ("a frame was drawn at rest", dom 2 to 4), and red with the index not held too.
+ *  It waits for the hand: its value line no longer working ("Preparing…", "Calculating…" or "Updating win chances…"), the films'
+ *  queue empty and none loading, every thumbnail done, then a quiet second asleep (20 s at most). It returns the wait in ms, or
+ *  -1: each caller expects it as a premise, the line after. The windows and every claim after it are unchanged. */
+async function handSettles(page: Page): Promise<number> {
+  return page.evaluate(async () => {
+    const a = (window as any).__neural, t0 = performance.now(), wait = (ms: number) => new Promise((done) => setTimeout(done, ms))
+    const said = () => document.querySelector("[data-choice-value-status]")?.textContent || ""
+    const hand = () => !/…$/.test(said()) && !(a._choiceMediaQueue || []).length && !a._choiceMediaActive
+      && [...document.querySelectorAll(".ng-choice-media img")].every((i) => (i as HTMLImageElement).complete)
+    while (performance.now() - t0 < 20_000) {
+      if (a._zz == null || !hand()) { await wait(20); continue }
+      const d = a._fr.drawn
+      await wait(1000)
+      if (a._fr.drawn === d && a._zz != null && hand()) return Math.round(performance.now() - t0)
+    }
+    return -1
+  })
+}
+
 /** THE SLEEPING MAP IS THE MAP: a frame forced while asleep draws exactly the canvas that was left */
 async function fixedPoint(page: Page) {
   await asleep(page)
@@ -229,6 +257,8 @@ const ringOn = (idx: number) => { const a = (window as any).__neural; a._session
 test.describe("the map sleeps when it is still (SLEEP1)", () => {
   test("asleep at rest, and the sleeping map is the map", async ({ page }) => {
     await boot(page)
+    const settled = await handSettles(page)
+    expect(settled, "premise: the page's hand settles, the map asleep through a quiet second").toBeGreaterThanOrEqual(0)
     await staysAsleep(page, 1500)
     await fixedPoint(page)
   })
@@ -259,6 +289,8 @@ test.describe("the map sleeps when it is still (SLEEP1)", () => {
 
   test("due: the pointer's label goes half a second after it stopped, with no event", async ({ page }) => {
     await boot(page)
+    const settled = await handSettles(page)
+    expect(settled, "premise: the page's hand settles, the map asleep through a quiet second").toBeGreaterThanOrEqual(0)
     const h = await restOnOrb(page)
     await expect.poll(() => named(page, h), { timeout: 2_000 }).toBe(true)
     const due0 = (await stats(page)).woke.due || 0
@@ -491,6 +523,8 @@ test.describe("the map sleeps when it is still (SLEEP1)", () => {
   // ── wakers the reader of PR #518 found missing or unbounded ────────────────────────────────────────────────────────────
   test("a waker run by every frame does not keep a still map awake (`_again`)", async ({ page }) => {
     await boot(page)
+    const settled = await handSettles(page)
+    expect(settled, "premise: the page's hand settles, the map asleep through a quiet second").toBeGreaterThanOrEqual(0)
     // a wrap of no size: every frame then finds the canvas the wrong size and calls `resize()`, which asks for a frame
     // (`requestFrame("resize")`) from inside the frame running, and returns (nothing to size)
     await page.evaluate(() => { (window as any).__neural.wrapRef.current.style.display = "none" })
@@ -642,6 +676,8 @@ test.describe("the map sleeps when it is still (SLEEP1)", () => {
     await boot(page, { path: "/Positions/Side-Control/Bottom" })
     await expect(page.locator('[data-reader][data-reader-ready="true"]'), "premise: the article is open").toBeVisible()
     await expect.poll(async () => (await index(page))?.shown, { message: "premise: its index stands beside it", timeout: 10_000 }).toBe(true)
+    const settled = await handSettles(page)
+    expect(settled, "premise: the page's hand settles, the map asleep through a quiet second").toBeGreaterThanOrEqual(0)
     await staysAsleep(page, 1500)
     await fixedPoint(page)
     // A SHORT SCREEN: the rows overflow the band, and its foot fades
@@ -678,26 +714,7 @@ test.describe("the map sleeps when it is still (SLEEP1)", () => {
     const LINKS = '[data-reader-body] > .ng-section-card[data-section-type="principle-links"]'
     expect(await page.locator(LINKS).count(), "premise: drawn without its Related principles, the index held").toBe(0)
     await expect.poll(async () => (await index(page))?.shown, { message: "premise: its index stands beside it", timeout: 10_000 }).toBe(true)
-    // THE PAGE'S OWN HAND SETTLES FIRST (the sync's verifier, 9 Dec 2026): `boot` returns on the map's first sleep, and this page's
-    // hand is still arriving then: its win chances land (the value line's sort press goes), and its choice cards' films are
-    // approved two at a time, each thumbnail's request aborted by the hermetic route (the image hidden). Each is a DOM change and
-    // wakes the map, as it must, so the window below opened on them: red 20 of 20 at --workers=1 on 10e498941's build ("a frame
-    // was drawn at rest", dom 2 to 4), and red with the index not held too. It waits now for the hand: its value line no longer
-    // working ("Preparing…", "Calculating…" or "Updating win chances…"), the films' queue empty and none loading, every thumbnail
-    // done, then a quiet second asleep. The window and every claim after it are unchanged.
-    const settled = await page.evaluate(async () => {
-      const a = (window as any).__neural, t0 = performance.now(), wait = (ms: number) => new Promise((done) => setTimeout(done, ms))
-      const said = () => document.querySelector("[data-choice-value-status]")?.textContent || ""
-      const hand = () => !/…$/.test(said()) && !(a._choiceMediaQueue || []).length && !a._choiceMediaActive
-        && [...document.querySelectorAll(".ng-choice-media img")].every((i) => (i as HTMLImageElement).complete)
-      while (performance.now() - t0 < 20_000) {
-        if (a._zz == null || !hand()) { await wait(20); continue }
-        const d = a._fr.drawn
-        await wait(1000)
-        if (a._fr.drawn === d && a._zz != null && hand()) return Math.round(performance.now() - t0)
-      }
-      return -1
-    })
+    const settled = await handSettles(page)
     expect(settled, "premise: the page's hand settles, the map asleep through a quiet second").toBeGreaterThanOrEqual(0)
     await staysAsleep(page, 1000)
     const rows0 = await page.locator(".ng-reader-toc-row").count()
