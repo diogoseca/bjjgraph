@@ -25741,3 +25741,34 @@ before this round, and fixed or recorded); what they found closes each finding's
   B gzip (unchanged), deferred 583,080 B raw (-19: reader.js 54,970 -> 54,951; its ceiling set to it), first hand 448,163 B,
   core 415,093 B (unchanged). `npm run ci:validate -- --keep-going`: 27 of 29 replayed, the two red the actionlint pair (no
   binary here), as before.
+- **The sync's last round (9 Dec 2026, LAB ANSWER 11 a).** THE SETTLE WAIT, ONE HELPER: claim 14's wait for the page's own hand
+  (the value line done, the films' queue empty, every thumbnail done, a quiet second asleep) is now `handSettles`, beside
+  `staysAsleep`: the same code, its comment moved with it. Claim 14 calls it, and so do claim 1, "due", `_again` and 13 before
+  their first window at rest (nothing else in them waits for the hand), each in the same two lines (the call and the premise's
+  expect): within the three lines 11 a allows. Left as they were: "a move played", the legend's key and the press beside the
+  drawer, whose first window opens 13 to 18 s in, after a whole move, Esc to free roam or the drawer's round trip. Stock claim 1
+  x20 at `--workers=1` (production mode): 20 passed, 0 red; the stock file once, instrumented (never committed): every window
+  opened on a settled hand and drew 0 frames, 23 passed. With the helper: claim 1 x20, 20 passed; the file whole twice, 23 and
+  23 passed. So beyond claim 14 it is a premise for a slower machine, not a fix of a red seen here. A mover waking the map more
+  than once a second (M14) now goes red at the premise, not the window (reasoned, not re-run). THE MERGE of dev e1560422d:
+  PR #520 v1.393.1 (SITEMAP1, each page's last commit as its sitemap date), PR #521 v1.393.2 (INDEXNOW1, the key file at the
+  site root and a refused ping failing its job; the census one file more) and PR #522 v1.393.3 (REDIR1, `_redirects` walked
+  sorted). Five files, six hunks, rerere replaying none: the version stays 1.395.0 (dev's new validate:sitemap-dates script
+  kept), the archive dev's three entries then this one, the census dev's with this branch's app rows, the archive's ceiling
+  2,413,038. D-316: dev's 2,363,038 is PR #520's own +50,000, the figure this PR had taken at v1.370.0, so 2,413,038 is now this
+  PR's ONE raise over dev's (budget_docs.json's note says so, after dev's note whole); the merged archive stood at 2,387,578
+  before this bullet and stands at 2,391,422 with it. Nothing under neural/ or e2e/ came from dev: the clean build is
+  byte-identical to the last (neural/dist and the served app, by sha256). Runs (port 8491): `npm run test:units` 2,234 of 2,234;
+  the Python tests CI runs (postprocessor_contract 51, redirect_limits 36, agent_discovery 2) OK; check_build_chains PASS;
+  `npm run ci:validate -- --keep-going` 27 of 29 (the actionlint pair: no binary here); validate:claudemd OK; the 19 other spec
+  files changed since 5f6f80373 at `--workers=2`, in three holds of the lock (A; BC; D): A 157 passed; BC 227 passed, 4 skipped
+  (esc-leaves-roll's own touch skips), 1 red; D 53 passed. THE ONE RED, legend-search's legend test at 768 by touch, at "past
+  the key's 3 s the win bar stays" (away, hidden): TIMING, in this branch's own claim (PR #513 M3, v1.370.0). Its screenshot has
+  the first landing's article column (Also known as, Often confused with, the card's question) on screen at the read, under the
+  bar, which WINBAR1 puts away there, as it must. The read is on the pumped clock (3.2 s of frames; the first reveal at 2.117 s
+  of them every time), and the column was laid out by then in the red run and not in the green ones (the bar not away), so its
+  arrival races the read under load. The test alone, instrumented (the spec back by sha256), 10 of 10 at each width at
+  `--workers=2`: the reveal at 2.117 s every time, the card on screen, the bar not away. Not fixed here: holding the reader to
+  make the read deterministic also moves the opening's landing (OPEN2's wait for its rows), so that hold wants its own round;
+  open. Figures, unchanged against 55a37d1fa: eager 395,776 B gzip, deferred 583,080 B raw (its ceiling), first hand 448,163 B,
+  core 415,093 B; CLAUDE.md 39,592 (dev's), docs/Neural.md 74,015.
