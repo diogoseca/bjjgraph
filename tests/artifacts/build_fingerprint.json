@@ -1,20 +1,9 @@
 {
  "_meta": {
-  "app_provenance": {
-   "command": "npm run regenerate:neural",
-   "esbuild": "0.27.0",
-   "git_head": "bdfa3604c2c0ef909b0bef5ae972035f9550268b",
-   "inputs": {
-    "tree": "39117e34ff625915b346c7422412f7978e56f07d"
-   },
-   "package_version": "1.393.0",
-   "rows_from": "neural/dist",
-   "schema": "app-assets-rebuild-v2"
-  },
-  "capture_tree": "/home/user/bjj-orchestrator/scratch/wording/capture/capwb4-d03c15e73/pr-wordb4-d03c15e73",
+  "capture_tree": "/home/user/bjj-orchestrator/scratch/shared/indexnow/capture/capin1-0cfe92fc7/pr-indexnow1-0cfe92fc7",
   "content_provenance": {
-   "capture_git_head": "d03c15e73db50b49aeaf9c8ccf003d962bed85b8",
-   "capture_id": "81f99641a8c54a17af891e18855bea2d",
+   "capture_git_head": "0cfe92fc7a9b8e996fbe6ea34324c885c89c8427",
+   "capture_id": "b8f6f48a725e4edbbed79082289e75c8",
    "content_clean_at_end": true,
    "content_clean_at_start": true,
    "content_files": 6331,
@@ -44,12 +33,12 @@
     }
    },
    "output_identity": {
-    "files": 15836,
-    "sha256": "c7779a3c751ea3c19e843f29b661b6925293b1aaa07d21bcdbe09383b943cc9f"
+    "files": 15837,
+    "sha256": "40d866daab1cf847cccb14b9c641416f9dcb3232d28550ed6036815908cef575"
    },
    "output_roots": [
-    "/home/user/bjj-orchestrator/qz/capture-origin-coherence-p2b/source/public",
-    "/home/user/bjj-orchestrator/scratch/wording/capture/capwb4-d03c15e73/pr-wordb4-d03c15e73"
+    "/home/user/bjj-orchestrator/qz/capin1-0cfe92fc7/source/public",
+    "/home/user/bjj-orchestrator/scratch/shared/indexnow/capture/capin1-0cfe92fc7/pr-indexnow1-0cfe92fc7"
    ],
    "schema": "quartz-content-provenance-v1",
    "state": "complete"
@@ -151,13 +140,13 @@
   "js": 41,
   "json_opaque": 4992,
   "json_semantic": 5,
-  "text_opaque": 4613,
+  "text_opaque": 4614,
   "text_semantic": 7,
   "xml": 2
  },
  "by_dir": {
   ".well-known": 2,
-  "<root>": 30,
+  "<root>": 31,
   "Learning": 27,
   "Positions": 541,
   "Principles": 64,
@@ -172,7 +161,7 @@
  "census": {
   "article_headings": 90051,
   "article_links": 194122,
-  "files": 15836,
+  "files": 15837,
   "gzip_files": 1,
   "head_links": 49199,
   "html_pages": 6142,
