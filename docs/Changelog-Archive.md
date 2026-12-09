@@ -25264,3 +25264,70 @@ three seeded shuffles):
 
 **Not done.** A source two files claim with two targets is still resolved silently, first in path order (0 today). The
 first-wins `seen` set does not report it.
+
+## v1.398.0 — Every pick of your next new technique prepares for a roll that starts standing, day one included; the scramble start shows in Settings as Coming soon (PLAN2; the owner's U270 a, 9 Dec 2026)
+
+**The owner, 9 Dec:** "can we do all ubiquitously now 'Rolls that start standing, as in a match / What it does now: takedowns
+and guard pulls first, then side control, closed guard and the back.' first and mark 'b / Rolls that start in a scramble on the
+ground / Side control, half guard and closed guard first; standing moves to the end. About 2 points better in a scramble, 1 to 2
+worse from standing.' as a coming soon tagged feature switch in settings? will that make it easier for caching algorithms, etc?"
+
+**What changed** (VISION1 had found one gap and one surface the value order did not reach):
+- DAY ONE. A record with no answer was `fail("empty")` in `ngPracticeItems`, so a brand-new player's first plan was today's
+  order, the weak spots (a roll from Anywhere, a loss counted double), and the plan said so (`practice_order_fallback` "empty").
+  It is now a session of new things like anyone's, priced by FLOW from standing at win chance only. The master list reads the same
+  builder, so such a record now owes 0 at every place instead of "not known".
+- "MORE NEW CARDS". With no comparison of the player's own it added the weak spots, "weakest first". It now adds decks by what
+  one new card adds to the chance of winning a roll from standing (`order.deckValue`, the solve today's new things were priced
+  by: no solve of its own), best first, worth more than nothing, none of today's; the button reads "More new cards · for rolls
+  that start standing". A comparison the player ran keeps its own ranking and words. On a DAY OF REVIEWS the open still prices
+  nothing (v1.340.0's rule; practice-order.spec.ts "opening with due cards never prices the value"), the button says the same
+  words (`morePrice`), and the player's press plans again with `more`: ONE solve, inside the press, then the decks by value.
+- SETTINGS → Practice (the group whose id is `flashcards`), after Answer mode: "New techniques prepare you for", two choice cards: "Rolls that start standing, as in a match" (chosen)
+  and "Rolls that start in a scramble on the ground", tagged "Coming soon", `aria-disabled`, reached by the arrows and never
+  chosen by a press, Space, Enter or an arrow; a press says why in a polite line. It reads nothing and writes nothing. The
+  owner's "About 2 points better…" is left out of the copy (a number that would need its own measurement on the day it ships),
+  and the row is not titled "Rolls start" (the Rolling group already has "Where the roll starts", a different setting).
+
+**Not changed:** My weak spots (U268 b), the comparison and its worker (the player declares its start), belt lessons (authored),
+what is due and when, any stored key. The weak-spots acceptance journey read the ranking off a fresh player's plan (D1); it
+now reads the ranking the plan holds, with its claims unchanged.
+
+**Measured:** tests/artifacts/plan_value_first20.json re-pinned: only "gi fresh" and "nogi fresh" moved (order oldest → worth, value
+none → ok, first Standing Position|Bottom, then Closed Guard|Bottom, Standing Position|Top); the other 12 sample players are
+byte-identical. "More new cards" with every deck worth something kept (~2,600 rows; gi 2,648, no-gi 2,420 for a new player) made
+a plan 5 to 7 times slower to build (28 to 46 ms against 5 to 6 ms, ~0.6 MB of rows, node, real wire), so it keeps 100 (ten
+presses), ranked once per order: 6 to 10 ms. Browser, gi, 390x631, three runs each (normal CPU / 4× slowed): a new player's
+value warm-up 366–446 ms in 10–11 slices / 1,443–1,580 ms in 28–34 slices, the longest 26 ms; the Practice tap to its plan
+150–164 / 609–684 ms; a review day's "More new cards" press, one solve in one task, 90–98 / 397–466 ms. Offline per single start
+(node, 5 solves, warm): standing gi 106 / no-gi 79 ms, side control 146 / 133, half guard 121 / 160, closed guard 135 / 100.
+The first full run of the 48 touched journey files: 670 passed, 5 red, all five specs pinning the old rule or reading the wrong
+line, corrected (and one real fault found by them: the count line's clause for the cards "More new cards" added still said
+"weakest first"; it now says "for rolls that start standing").
+
+**Specs that pinned the old rule, rewritten:** gameplan-learning-loop D1 (the owner's 30 Sep rule keeps its first half, "every
+player, a new one included, always has a plan"; "from the weak spots" gave way to U270 a), its no-gi defender test (the
+comparison's defender row led a no-answer plan only through the fallback; it is now reached through "More new cards", which keeps
+the comparison's ranking and opens the first deck it adds; the claim, role and reason kept, is unchanged), practice-mix claim 1
+(waits for the value, as a press that comes after it does), practice-order's no-answer case, practice-tap-plan (both presses wait
+for the value; the count line it reads is the value plan's), weak-spots-acceptance (reads the ranking the plan holds).
+
+**Found on the way, not changed:** at 1440x900 with a short list, "More new cards" stands about 220 px tall: `drillBtn` gives every
+button `flex:1`, and in Master the game's column it grows into the spare height. Read from source and seen on the PLAN2 sheet;
+not run on dev (PLAN2 changes only the button's words). One line would fix it (`more.style.flex = "none"`); a layout call.
+
+**Payload:** against dev's build of the same sources (`node neural/build/build.mjs` on a copy of dev's four files, gzip -9): neural.js
+(eager) +149 B raw, +38 B gzip; gameplan.js (deferred) +1,286 / +434; settings-ui.js (deferred, loads with Settings) +1,321 /
++389. The four MDP-bound game bundles differ by 1 or 2 gzip bytes (the manifest hash they carry), nothing else. The payload
+gate's eager and deferred figures: reports/planner.md, PLAN2.
+
+**Mutants:** each against a green control, the file restored byte for byte after (cmp), the clean bundle rebuilt.
+P1, the "empty" gate back in ngPracticeItems: 3 units red (the frozen first 20, More new cards by value, a record with no answer
+is a session) and the day-one journeys red at their premise, the value never priced for a record with no answer
+(plan-start-standing day one at both sizes, gameplan-learning-loop D1). P2, "More new cards" back to the weak spots: the
+plan_blend unit red (not run against a journey). P3, the scramble an ordinary choice (choiceCards' soon guards gone, the row
+storing like Answer mode): the Settings unit red, the journey red at "the press chooses nothing" by mouse and by touch. P3b, the
+arrows' guard alone gone, the row storing: the unit red, the journey red at "an arrow reaches the scramble and does not choose
+it" (the touch size presses no key and stays green). P4, the row writing its choice when drawn: 7 Settings units red, the
+journey red at "no setting's write stamp moved" at both sizes. A first P3 went red at "a press says why", before the claim it
+was aimed at; the journey now reads what a press chose before what it says, and P3b was added for the keyboard.
