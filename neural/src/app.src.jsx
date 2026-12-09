@@ -278,7 +278,7 @@ const NG_SLEEP_CALM = 3;
 // THE HOVER'S PULSES PER REST (HOVER6, the orchestrator's ruling on the reader's M2 of PR #511): a dash every 2.6 s while a
 // mouse rests on a lit node woke the map ~44% of the frames it drew before SLEEP1, for as long as the mouse stayed. So at
 // most this many per rest; then the way is drawn still (as under reduced motion) and the map sleeps. A new rest (any move,
-// or another node) counts again; a window that loses focus draws it still at once (`_winBlur`, attachInput).
+// or another node) counts again; a window that loses focus draws it still at once (`_winBlur`, `startLoop`).
 const NG_HOVER_PULSES = 3;
 const NG_CAM_REST_PX = 0.02;   // (SLEEP1) a camera this close to its target, in screen px, has arrived (`_camStep`)
 // The pulses (`_amb`) as motion: true keeps the map awake wherever one is drawn (ruling SLEEP1 Q1 (b)); false, the ruling (a).
@@ -24825,7 +24825,7 @@ class Component extends DCLogic {
   // the ONE seam, `requestFrame(why)`; the wakers (THE INVENTORY, each named where it calls it):
   //   input       every pointer (a touch's too), wheel, key, scroll and focus on the page (capture, on window: before any
   //               handler, so a handler always runs against a fresh clock, below); and the window's blur (the hover's way
-  //               drawn still, HOVER6, attachInput);
+  //               drawn still, HOVER6, beside them);
   //   css         a CSS transition or animation starting or ending anywhere on the page: a card sliding in moves the free
   //               band the camera frames (`_viewRect`) under no DOM mutation at all, so for 0.6 s after a start the frame is
   //               live ("css", in `_tick`), and its end wakes the map once more for the box where it came to rest;
@@ -24925,6 +24925,11 @@ class Component extends DCLogic {
     for (const e of ["pointerdown", "pointermove", "pointerup", "pointercancel", "pointerout", "wheel", "keydown", "keyup", "scroll", "focusin", "focusout"])
       this._on(window, e, wake, { capture: true, passive: true });
     for (const e of ["transitionrun", "animationstart", "transitionend", "animationend"]) this._on(window, e, css, true);
+    // a window that loses focus draws the hover's way still, and the map sleeps (HOVER6, the orchestrator's ruling on M2);
+    // focus back counts nothing until the next move (a new rest starts the pulses again). `blur`: the window's own, not an
+    // element's (those do not bubble to a listener on the window outside the capture phase)
+    this._on(window, "blur", (e) => { if (e.target === window) { this._winBlur = true; wake(); } });
+    this._on(window, "focus", (e) => { if (e.target === window) this._winBlur = false; });
     // a 2D canvas whose context the GPU lost is blank when it comes back, until a frame draws it (the reader of PR #518)
     if (this.canvas) this._on(this.canvas, "contextrestored", () => this.requestFrame("context"));
     this._on(document, "visibilitychange", () => this.requestFrame("shown"));
@@ -25365,11 +25370,6 @@ class Component extends DCLogic {
     // the pulse ran on beneath it (measured: a box mounted over the lit node, 3 s later still lit and pulsing, the map awake).
     // A label's star keeps its pair (`_updateHover`'s rule for a move).
     el.addEventListener("pointerover", (e) => { if (this._hover && e.target !== this.canvas && !e.target.closest?.("[data-seat-star]")) { this._hover = null; this.requestFrame("input"); } });
-    // a window that loses focus draws the hover's way still, and the map sleeps (HOVER6, the orchestrator's ruling on M2);
-    // focus back counts nothing until the next move (a new rest starts the pulses again). `blur`: the window's own, not an
-    // element's (those do not bubble to a listener on the window outside the capture phase)
-    this._on(window, "blur", (e) => { if (e.target === window) { this._winBlur = true; this.requestFrame("input"); } });
-    this._on(window, "focus", (e) => { if (e.target === window) this._winBlur = false; });
     el.addEventListener("wheel", (e) => {
       if (!this._graphInputOn()) { this._cancelGraphInput(); return; }
       if (this._landTarget(e.target)) return;
