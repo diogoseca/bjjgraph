@@ -25921,3 +25921,11 @@ was aimed at; the journey now reads what a press chose before what it says, and 
 - **Bytes, on dev v1.395.0 merged in:** deferred raw 586,531 B, +3,451 on dev's 583,080 (gameplan.js 75,499 -> 77,527, settings-ui.js
   29,191 -> 30,614), the ceiling stepped to it in its own commit (13,469 B remain of the owner's 600,000); eager neural.js +2,363 B
   raw, eager gzip 396,387 B (3,613 B under the action line); the build census's app rows re-seeded in their own commit.
+- **CI's shard 4, red on both rounds' heads (start-from.spec.ts, "the row ships in Settings → Rolling"):** its v1.165.0 promise
+  read "no 'coming soon' text anywhere in the modal", and since SET1 the modal draws every group at once, so Practice's new honest
+  "Coming soon" tripped it. A stale scope, not a break: it now reads the Rolling group (found, holding the row's three names, so
+  it cannot pass on nothing), every pill still live. Mutants on the scoped spec: SFL (v1.165.0's shape, the weak pill locked and
+  titled "Coming soon") red at "weak is not locked"; SFT (a "Coming soon" line back in Rolling, no pill locked) red at 'no "coming
+  soon" text in Rolling'. Why the survey missed it: it grepped the specs for the selectors and functions PLAN2 changes, never for
+  the words it adds; a spec asserting a phrase ABSENT across a shared surface names none of them. Round 1's CI run showed the
+  same red, unread before round 2. A change that adds visible words greps the specs for those words.
